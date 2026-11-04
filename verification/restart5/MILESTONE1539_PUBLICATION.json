@@ -1,0 +1,81 @@
+{
+  "created_at_utc": "2026-11-04T08:45:11.537519+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1538,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismLift"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismLift.lean",
+      "original_sha256": "1029f6c8b2ac25cf23f206975f001c1416c44d77c7d57db93bcf5d915490c3a1"
+    },
+    {
+      "path": "verification/restart5/CACHED_PROPOSITION_REFACTOR_PROVENANCE.json",
+      "original_sha256": "9ced5e6cc9cafd915aec99f1bbe3a4eb071412ce4304c18af7f5c197bc58557f"
+    },
+    {
+      "path": "verification/restart5/FINAL_LOCAL_UNFOLDING_PROVENANCE.json",
+      "original_sha256": "9e5321e8f7f49a8e69b48647445fefa9ac075765f8955174c2fb8ca6a74b09d3"
+    },
+    {
+      "path": "verification/restart5/M1539_WEAK_ORIGINAL_NATIVE_MORPHISM_LIFT_REVIEW.json",
+      "original_sha256": "977d7148fc6bae650647e7893a10d9f0feda016856e2d788e904f096c0a422a8"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1539.md",
+      "original_sha256": "c8542cab7466f1d0eebb06f8e3fc72db9e51fec35f79015c922a22b22eafd06d"
+    },
+    {
+      "path": "verification/restart5/WEAK_ORIGINAL_NATIVE_LIFT_PRIVATE_COHERENCE_POLICY.json",
+      "original_sha256": "233d28da7514182fcedfd21bd414e2ca1582c125a8154b8c0b103fb7fa031ad0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismLift.json",
+      "original_sha256": "b66e9186278c90370aea861b160e4a3bab69ddc8a3c0c9fb1753ab9ebbc64b4d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismLift.log",
+      "original_sha256": "a86f570a83134b59452b1e54c077b257248c0acc7f69ca835e352ef2afbfa0ff"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetWeakOriginalNativeMorphismLift-independent-20261104T084246Z.json",
+      "original_sha256": "447a5d45f86b8b3d1a9417dd10a6b13ec038731ccbadb7729f131c82829e9897"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetWeakOriginalNativeMorphismLift-independent-20261104T084246Z.log",
+      "original_sha256": "28fd4cfe92a1130131cd9055cbd7f8e6b894d2473d07f3e68146f391d31693bd"
+    },
+    {
+      "path": "verification/restart5/checks/weak-native-original-consumer-20261104T084250Z.json",
+      "original_sha256": "e95f046653d4ee5869165f160f5c011ccf4634610ef891dbc21e730dffacd300"
+    },
+    {
+      "path": "verification/restart5/checks/weak-native-original-consumer-20261104T084250Z.log",
+      "original_sha256": "b16247da9dfa97e6faca7ee8a495d94559e7006c88ef743dd5fd29e06ca56c06"
+    },
+    {
+      "path": "verification/restart5/checks/weak-native-two-private-inventory-20261104T084314Z.json",
+      "original_sha256": "afad2e22fa6735caec28006479065eb3c49cde66bc2a30be257430d0d5f38328"
+    },
+    {
+      "path": "verification/restart5/checks/weak-native-two-private-inventory-20261104T084314Z.log",
+      "original_sha256": "b3921c3261c8bd18318e83dba5ac6d6aab616857f94318c01b194546c16c5fda"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetWeakOriginalNativeMorphismLiftIndependent.lean",
+      "original_sha256": "2f149ea573a4305fe6ae563b1477301cb64beba6d4c0f0c16c8583a7353acdb9"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetWeakOriginalNativeMorphismLiftOriginalTypeConsumer.lean",
+      "original_sha256": "85a0b797eae8b344822161304a6227abf5dc6a775243304e2e07185df94271de"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetWeakOriginalNativeMorphismLiftTwoPrivateAliasesIndependent.lean",
+      "original_sha256": "2053e18c0b6e51b4f19e930e8bc713635865562a23b5e2d584f6392345f97747"
+    }
+  ]
+}

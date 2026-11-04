@@ -1,0 +1,3 @@
+# M1478 — Original finite-target operator lift and normal certificates
+
+From explicit legitimate normal-decomposition data, produce an upstairs normal automorphism and reductions to original operators with D/F squares, Q preimage and both surjectivities. Separate actual certificates prove ambient finite/free, native quotient finite/free, ideal action, D-generation and representation linearization. Canonical ambient tensor equivalence has literal tmul readback; no tensor-Q equivalence asserted. Named/independent and original-type consumer checked. No general group association or crystalline equivalence claim. Private beyond cutoff M1460.

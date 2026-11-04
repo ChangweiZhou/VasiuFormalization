@@ -1,0 +1,19 @@
+import RequestProject.Reuse.OriginalSubmoduleQuotientFactor
+#check VasiuICM.originalSubmoduleQuotient_torsion
+#print axioms VasiuICM.originalSubmoduleQuotient_torsion
+#check VasiuICM.originalSubmoduleQuotientModule
+#print axioms VasiuICM.originalSubmoduleQuotientModule
+#check VasiuICM.originalSubmoduleQuotientModule_mk_smul
+#print axioms VasiuICM.originalSubmoduleQuotientModule_mk_smul
+#check VasiuICM.originalSubmoduleQuotientFactor
+#print axioms VasiuICM.originalSubmoduleQuotientFactor
+#check VasiuICM.originalSubmoduleQuotientFactor_mk
+#print axioms VasiuICM.originalSubmoduleQuotientFactor_mk
+#check VasiuICM.originalSubmoduleQuotientFactor_projection
+#print axioms VasiuICM.originalSubmoduleQuotientFactor_projection
+#check VasiuICM.originalSubmoduleQuotientFactor_smul
+#print axioms VasiuICM.originalSubmoduleQuotientFactor_smul
+#check VasiuICM.originalSubmoduleQuotientFactor_surjective
+#print axioms VasiuICM.originalSubmoduleQuotientFactor_surjective
+#check VasiuICM.originalSubmoduleQuotientFactor_kernel
+#print axioms VasiuICM.originalSubmoduleQuotientFactor_kernel

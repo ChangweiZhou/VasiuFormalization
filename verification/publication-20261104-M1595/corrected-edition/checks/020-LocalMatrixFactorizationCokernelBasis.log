@@ -1,0 +1,31 @@
+import took 1.23s
+RequestProject/Reuse/LocalMatrixFactorizationCokernelBasis.lean:18:7: warning: unused variable `hE`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+instantiate metavars took 123ms
+RequestProject/Reuse/LocalMatrixFactorizationCokernelBasis.lean:71:7: warning: unused variable `hE`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'VasiuICM.localMatrixFactorization_exists_cokernelCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 179ms
+'VasiuICM.localMatrixFactorization_exists_nativeResidueBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 192ms
+cumulative profiling times:
+	.olean serialization 55.9ms
+	attribute application 0.0251ms
+	elaboration 397ms
+	fix level params 3.56ms
+	import 1.23s
+	initialization 29.5ms
+	instantiate metavars 130ms
+	interpretation 184ms
+	let-to-have transformation 0.0511ms
+	linting 5.47ms
+	parsing 5.12ms
+	process pre-definitions 5.68ms
+	share common exprs 7.93ms
+	tactic execution 368ms
+	type checking 78ms
+	typeclass inference 396ms

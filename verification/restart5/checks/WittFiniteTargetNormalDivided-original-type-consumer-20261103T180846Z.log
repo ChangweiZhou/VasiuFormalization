@@ -1,0 +1,29 @@
+import took 2.03s
+typeclass inference of Module took 136ms
+typeclass inference of Semiring took 196ms
+typeclass inference of Semiring took 194ms
+typeclass inference of Module took 286ms
+typeclass inference of Module took 169ms
+type checking took 217ms
+elaboration took 374ms
+'VasiuICM.wittFiniteTargetNormal_divided_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 995ms
+cumulative profiling times:
+	attribute application 1.02ms
+	compilation (IR) 14.9ms
+	compilation (LCNF base) 48.3ms
+	compilation (LCNF mono) 15.1ms
+	elaboration 1.46s
+	fix level params 1.01ms
+	import 2.03s
+	initialization 37.7ms
+	instantiate metavars 0.0313ms
+	interpretation 284ms
+	let-to-have transformation 0.089ms
+	linting 7.4ms
+	parsing 2.75ms
+	process pre-definitions 34.1ms
+	share common exprs 11.5ms
+	tactic execution 23.4ms
+	type checking 219ms
+	typeclass inference 2.27s

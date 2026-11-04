@@ -1,0 +1,35 @@
+import took 1.46s
+.olean serialization took 248ms
+RequestProject/Reuse/WittFinTwoWeakWindowBreuilObject.lean:19:7: warning: unused variable `hproj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module.Flat took 109ms
+typeclass inference of HSMul took 142ms
+tactic execution of Lean.Parser.Tactic.obtain took 494ms
+typeclass inference of Module.Flat took 116ms
+tactic execution of Lean.Parser.Tactic.obtain took 237ms
+tactic execution of Lean.Parser.Tactic.refine took 402ms
+tactic execution of Lean.Parser.Tactic.obtain took 310ms
+instantiate metavars took 821ms
+let-to-have transformation took 160ms
+type checking took 462ms
+elaboration took 672ms
+'VasiuICM.wittFinTwoWeakWindow_exists_breuilObjectRoundTrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 972ms
+cumulative profiling times:
+	.olean serialization 248ms
+	attribute application 0.0139ms
+	elaboration 1.64s
+	fix level params 20.3ms
+	import 1.46s
+	initialization 31.9ms
+	instantiate metavars 821ms
+	interpretation 199ms
+	let-to-have transformation 160ms
+	linting 5.87ms
+	parsing 5.79ms
+	process pre-definitions 30.4ms
+	share common exprs 40.7ms
+	tactic execution 1.82s
+	type checking 462ms
+	typeclass inference 2.8s

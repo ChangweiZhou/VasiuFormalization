@@ -1,0 +1,38 @@
+import took 1.41s
+typeclass inference of LinearOrder took 146ms
+VasiuICM.wittFiniteTargetEnlargedOriginal_exists_normalOperators.{uK, uP} (p : ℕ) [Fact (Nat.Prime p)] (k : Type uK)
+  [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (P : Type uP) [AddCommGroup P]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P] :
+  let A := VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯;
+  let I :=
+    RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+      RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn);
+  let σ := VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯;
+  have δ := VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp;
+  ∀ (Q : Submodule (↥A) P) (hIP : I • ⊤ ≤ Q),
+    Module.Projective (↥A ⧸ I) (P ⧸ Q) →
+      ∀ (D : ↥Q →ₛₗ[σ] P) (F : P →ₛₗ[σ] P),
+        (∀ (a : ↥I) (v : P) (q : ↥Q), ↑q = ↑a • v → D q = δ a • F v) →
+          Submodule.span (↥A) (Set.range ⇑D) = ⊤ →
+            ∃ r s e,
+              ∃ (hc : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion (↥A) I (Fin r) (Fin s)).range),
+                ∃ U,
+                  (∀ (q : ↥(VasiuICM.idealNormalInclusion (↥A) I (Fin r) (Fin s)).range),
+                      e ((VasiuICM.idealNormalSubmoduleDivided (↥A) I σ δ (Fin r) (Fin s) U) q) =
+                        D ((VasiuICM.normalCoordinateSubmoduleEquiv (↥A) P I (Fin r) (Fin s) Q e hc) q)) ∧
+                    ∀ (v : (Fin r → ↥A) × (Fin s → ↥A)),
+                      e ((VasiuICM.idealNormalFrobenius (↥A) σ (↑p) (Fin r) (Fin s) U) v) = F (e v)
+'VasiuICM.wittFiniteTargetEnlargedOriginal_exists_normalOperators' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 921ms
+cumulative profiling times:
+	elaboration 922ms
+	import 1.41s
+	initialization 29.8ms
+	interpretation 170ms
+	linting 0.46ms
+	parsing 0.0866ms
+	typeclass inference 157ms

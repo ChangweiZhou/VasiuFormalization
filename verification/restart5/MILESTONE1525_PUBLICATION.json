@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T04:12:01.509584+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1524,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittFiniteTargetWeakOriginalChosenLiftComparison"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetWeakOriginalChosenLiftComparison.lean",
+      "original_sha256": "9eaa0b1d8cb7a5a0f4dd443aaf89ff984306ea5a8410e561aa79b34d1ce24367"
+    },
+    {
+      "path": "verification/restart5/M1525_WEAK_ORIGINAL_CHOSEN_LIFT_COMPARISON_REVIEW.json",
+      "original_sha256": "298c2fe69d74389b277235678dfff6516e873697aa344b7665daea0548ce4d60"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1525.md",
+      "original_sha256": "7bb98452aa882c4f6489d17869c8fb4b5819de5239236b024ab36ff97162b423"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetWeakOriginalChosenLiftComparison.json",
+      "original_sha256": "b6c2e7d5d1358ab1e31ecdefd014025d391e3546ccb781c6316804a52f850bae"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetWeakOriginalChosenLiftComparison.log",
+      "original_sha256": "dd8f373eca1800f126d09e3afa35e1b717c5673cef8464e6ce4cb1edb91082c3"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetWeakOriginalChosenLiftComparison-independent-20261104T041048Z.json",
+      "original_sha256": "a57d7dd3037696121415cbd69fecfb2af67979b67d3f0a23f6602a9f7fa480d1"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetWeakOriginalChosenLiftComparison-independent-20261104T041048Z.log",
+      "original_sha256": "35e1f4b6de8cc00a4672ec7866cb126c3ad1a2c4dbe3d995d27fb074baa76935"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetWeakOriginalChosenLiftComparison-original-consumer-20261104T041052Z.json",
+      "original_sha256": "66c6bfe6e01c0d539a28b9b8be31806d7553cf4909d5bf06691b4cc4fe412682"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetWeakOriginalChosenLiftComparison-original-consumer-20261104T041052Z.log",
+      "original_sha256": "fe5c28dc2349abf9c1c9b46725d329488fcefcbb3bbe4f1188eeaaba6a522501"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetWeakOriginalChosenLiftComparisonIndependent.lean",
+      "original_sha256": "911b228d75e8e9948bd59aff0a38d44f80c2661df379c7dfe80f7cd8ba5b71e9"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetWeakOriginalChosenLiftComparisonOriginalTypeConsumer.lean",
+      "original_sha256": "bc668a0f3b188eb905641df947ad4bb3474f4806b7dee744c0c652a210785395"
+    }
+  ]
+}

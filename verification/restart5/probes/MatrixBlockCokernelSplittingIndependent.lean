@@ -1,0 +1,9 @@
+import RequestProject.Reuse.MatrixBlockCokernelSplitting
+set_option pp.universes true in
+#check VasiuICM.matrixBlockOneCokernelEquiv
+set_option pp.universes true in
+#check VasiuICM.matrixBlockScalarCokernelEquiv
+#print axioms VasiuICM.matrixBlockOneCokernelEquiv
+#print axioms VasiuICM.matrixBlockScalarCokernelEquiv
+#print axioms VasiuICM.matrixBlockOneCokernelEquiv_mk
+#print axioms VasiuICM.matrixBlockScalarCokernelEquiv_mk

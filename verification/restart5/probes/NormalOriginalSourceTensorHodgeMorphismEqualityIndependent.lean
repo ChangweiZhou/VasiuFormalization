@@ -1,0 +1,3 @@
+import RequestProject.Reuse.NormalOriginalSourceTensorHodgeMorphismEquality
+#check VasiuICM.normalOriginalSourceTensorHodgeMorphism_eq_of_ambient
+#print axioms VasiuICM.normalOriginalSourceTensorHodgeMorphism_eq_of_ambient

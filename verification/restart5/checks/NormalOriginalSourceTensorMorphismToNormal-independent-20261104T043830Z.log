@@ -1,0 +1,76 @@
+import took 1.26s
+VasiuICM.normalOriginalSourceTensor_morphism_to_normal_squares.{uA, uB, uL, uT, uL2, uT2, uP, uP2} (A : Type uA)
+  (B : Type uB) [CommRing A] [CommRing B] (f : A →+* B) (I : Ideal A) (J : Ideal B) (hf : Function.Surjective ⇑f)
+  (hIJ : Ideal.comap f J = I) (l : Type uL) (t : Type uT) (l' : Type uL2) (t' : Type uT2) [Fintype l] [Fintype t]
+  [Fintype l'] [Fintype t'] (P : Type uP) (P' : Type uP2) [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P']
+  (Q : Submodule A P) (Q' : Submodule A P') (e : ((l → A) × (t → A)) ≃ₗ[A] P) (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P')
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range)
+  (hQ' : Submodule.comap (↑e') Q' = (VasiuICM.idealNormalInclusion A I l' t').range) (τ : B →+* B) (δB : ↥J →ₛₗ[τ] B)
+  (θB : B) (U : ((l → A) × (t → A)) ≃ₗ[A] (l → A) × (t → A)) (U' : ((l' → A) × (t' → A)) ≃ₗ[A] (l' → A) × (t' → A))
+  (g : VasiuICM.ringHomTensorCarrier A B f P →ₗ[B] VasiuICM.ringHomTensorCarrier A B f P')
+  (gq :
+    ↥(VasiuICM.ringHomTensorMap A B f (↥Q) P Q.subtype).range →ₗ[B]
+      ↥(VasiuICM.ringHomTensorMap A B f (↥Q') P' Q'.subtype).range) :
+  (∀ (q : ↥(VasiuICM.ringHomTensorMap A B f (↥Q) P Q.subtype).range), ↑(gq q) = g ↑q) →
+    (∀ (q : ↥(VasiuICM.ringHomTensorMap A B f (↥Q) P Q.subtype).range),
+        g ((VasiuICM.normalOriginalSourceTensorDivided A B f I J l t P Q e hQ hIJ hf τ δB U) q) =
+          (VasiuICM.normalOriginalSourceTensorDivided A B f I J l' t' P' Q' e' hQ' hIJ hf τ δB U') (gq q)) →
+      (∀ (v : VasiuICM.ringHomTensorCarrier A B f P),
+          g ((VasiuICM.normalOriginalSourceTensorFrobenius A B f l t P e τ θB U) v) =
+            (VasiuICM.normalOriginalSourceTensorFrobenius A B f l' t' P' e' τ θB U') (g v)) →
+        (∀ (q : ↥(VasiuICM.idealNormalInclusion B J l t).range),
+            ↑((VasiuICM.normalCoordinateQMorphism B (VasiuICM.ringHomTensorCarrier A B f P)
+                    (VasiuICM.ringHomTensorCarrier A B f P') J l t l' t'
+                    (VasiuICM.ringHomTensorMap A B f (↥Q) P Q.subtype).range
+                    (VasiuICM.ringHomTensorMap A B f (↥Q') P' Q'.subtype).range
+                    (VasiuICM.normalOriginalSourceBaseChange A B f l t P e).symm
+                    (VasiuICM.normalOriginalSourceBaseChange A B f l' t' P' e').symm ⋯ ⋯ gq)
+                  q) =
+              (VasiuICM.normalCoordinateMorphism B (VasiuICM.ringHomTensorCarrier A B f P)
+                  (VasiuICM.ringHomTensorCarrier A B f P') l t l' t'
+                  (VasiuICM.normalOriginalSourceBaseChange A B f l t P e).symm
+                  (VasiuICM.normalOriginalSourceBaseChange A B f l' t' P' e').symm g)
+                ↑q) ∧
+          (∀ (q : ↥(VasiuICM.idealNormalInclusion B J l t).range),
+              (VasiuICM.normalCoordinateMorphism B (VasiuICM.ringHomTensorCarrier A B f P)
+                    (VasiuICM.ringHomTensorCarrier A B f P') l t l' t'
+                    (VasiuICM.normalOriginalSourceBaseChange A B f l t P e).symm
+                    (VasiuICM.normalOriginalSourceBaseChange A B f l' t' P' e').symm g)
+                  ((VasiuICM.idealNormalSubmoduleDivided B J τ δB l t
+                      (VasiuICM.finiteCoordinateAutomorphismReduction A B f l t U))
+                    q) =
+                (VasiuICM.idealNormalSubmoduleDivided B J τ δB l' t'
+                    (VasiuICM.finiteCoordinateAutomorphismReduction A B f l' t' U'))
+                  ((VasiuICM.normalCoordinateQMorphism B (VasiuICM.ringHomTensorCarrier A B f P)
+                      (VasiuICM.ringHomTensorCarrier A B f P') J l t l' t'
+                      (VasiuICM.ringHomTensorMap A B f (↥Q) P Q.subtype).range
+                      (VasiuICM.ringHomTensorMap A B f (↥Q') P' Q'.subtype).range
+                      (VasiuICM.normalOriginalSourceBaseChange A B f l t P e).symm
+                      (VasiuICM.normalOriginalSourceBaseChange A B f l' t' P' e').symm ⋯ ⋯ gq)
+                    q)) ∧
+            ∀ (v : (l → B) × (t → B)),
+              (VasiuICM.normalCoordinateMorphism B (VasiuICM.ringHomTensorCarrier A B f P)
+                    (VasiuICM.ringHomTensorCarrier A B f P') l t l' t'
+                    (VasiuICM.normalOriginalSourceBaseChange A B f l t P e).symm
+                    (VasiuICM.normalOriginalSourceBaseChange A B f l' t' P' e').symm g)
+                  ((VasiuICM.idealNormalFrobenius B τ θB l t
+                      (VasiuICM.finiteCoordinateAutomorphismReduction A B f l t U))
+                    v) =
+                (VasiuICM.idealNormalFrobenius B τ θB l' t'
+                    (VasiuICM.finiteCoordinateAutomorphismReduction A B f l' t' U'))
+                  ((VasiuICM.normalCoordinateMorphism B (VasiuICM.ringHomTensorCarrier A B f P)
+                      (VasiuICM.ringHomTensorCarrier A B f P') l t l' t'
+                      (VasiuICM.normalOriginalSourceBaseChange A B f l t P e).symm
+                      (VasiuICM.normalOriginalSourceBaseChange A B f l' t' P' e').symm g)
+                    v)
+'VasiuICM.normalOriginalSourceTensor_morphism_to_normal_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 184ms
+cumulative profiling times:
+	elaboration 184ms
+	import 1.26s
+	initialization 30.6ms
+	interpretation 145ms
+	linting 0.605ms
+	parsing 0.096ms

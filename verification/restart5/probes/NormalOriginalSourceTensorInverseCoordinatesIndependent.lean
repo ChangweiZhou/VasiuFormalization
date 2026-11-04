@@ -1,0 +1,5 @@
+import RequestProject.Reuse.NormalOriginalSourceTensorInverseCoordinates
+#check VasiuICM.normalOriginalSourceTensor_inverse_normalCoordinates
+#print axioms VasiuICM.normalOriginalSourceTensor_inverse_normalCoordinates
+#check VasiuICM.normalOriginalSourceTensor_inverse_hodgeEquiv
+#print axioms VasiuICM.normalOriginalSourceTensor_inverse_hodgeEquiv

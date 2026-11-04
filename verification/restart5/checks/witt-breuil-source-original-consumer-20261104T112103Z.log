@@ -1,0 +1,21 @@
+import took 1.42s
+/tmp/vasiu-arithmetic-base/WittCoordinatePrincipalWindowBreuilCokernelOriginalTypeConsumer.lean:7:13: warning: unused variable `hn`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module took 141ms
+type checking took 105ms
+elaboration took 722ms
+cumulative profiling times:
+	attribute application 0.0158ms
+	elaboration 723ms
+	fix level params 1.77ms
+	import 1.42s
+	initialization 29.3ms
+	instantiate metavars 0.0226ms
+	interpretation 180ms
+	linting 4.22ms
+	parsing 5.57ms
+	process pre-definitions 3.11ms
+	share common exprs 4.56ms
+	type checking 105ms
+	typeclass inference 4.41s

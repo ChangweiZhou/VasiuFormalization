@@ -1,0 +1,155 @@
+{
+  "status": "ACCEPTED_FULL_NORMAL_INDEPENDENT_ORIGINAL_CONSUMER_GATES",
+  "name": "wittFiniteTargetEnlargedOriginal_tensorOperatorPair_spec",
+  "source": "/tmp/vasiu-arithmetic-base/WittFiniteTargetEnlargedOriginalTensorChosenPair.lean",
+  "source_before_sha256": "2765783ee933644ada441bd713adf402cfc31d885b9c74b945fa441e64d408a2",
+  "candidate": "/tmp/vasiu-arithmetic-base/WittFiniteTargetEnlargedOriginalTensorChosenPairTwoExactBasenamesMetadataCandidate.lean",
+  "source_after_sha256": "af36cf8412056141253ef6ee958c0d340c9ce4c34197f12e2ecc9f0053295d25",
+  "consumer_unchanged_sha256": "5da23836fb4ca289ffd91b2e28bc51feb96e1c27b8a7a35da592cfb72ee5e253",
+  "reversal_exact_bytes": true,
+  "exact_change": "run_cmd Lean.modifyEnv fun env => Lean.LibrarySuggestions.nameDenyListExt.addEntry env \"wittFiniteTargetEnlargedOriginal_tensorOperatorPair_spec\"",
+  "scope": "Exactly specification and equality theorem basename components/descendants. Chosen definition remains unexcluded. No namespace exclusion.",
+  "unchanged": "All three names, full two-universe types/proofs/native actions, semicolon repair and consumer.",
+  "evidence": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T011920Z-ChosenPairRepairedNamedTimeout/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorChosenPair.json",
+      "receipt_sha256": "17af49927007750ddae181210ff89a315dfec2b2d3662e1e4aa2e657284cbe87",
+      "source_sha256": "2765783ee933644ada441bd713adf402cfc31d885b9c74b945fa441e64d408a2",
+      "log_sha256": "cf59f49615d13522393f8f887dc33729a0ea52ad440b9a8a6db82d55b392eda0",
+      "exit_code": 124,
+      "start_utc": "2026-11-04T01:16:12.509150+00:00",
+      "finish_utc": "2026-11-04T01:19:12.569873+00:00"
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/actual-tensor-chosen-pair-top-level-diagnostic-20261104T012231Z.json",
+      "receipt_sha256": "6e954542c133beb0de959906c208e11c7ed63a61fca16d794c7b9ac97435d30e",
+      "source_sha256": "442b3a554de4585a0456a2a30075007a3465aaf8c33a2c7559f7f2641a00835e",
+      "log_sha256": "ee0b1891ee84519d9150763d7ea4fff1fff725d8b15a2a8277f5c3b068b98b4d",
+      "exit_code": 0,
+      "start_utc": "2026-11-04T01:22:31.949188+00:00",
+      "finish_utc": "2026-11-04T01:22:55.428857+00:00"
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/chosen-pair-prefix1-output-root-corrected-20261104T012509Z.json",
+      "receipt_sha256": "af674d518226c8d808ce5fb5fa2d119273a6bd67b7b0d9df4c105e1b67040198",
+      "source_sha256": "316f9fa5614ef7031fb1f8311e5985bd56e32f4d8767c08bae4da440341e3465",
+      "log_sha256": "c38f9ee16d6f582b4aacd9848863481e80bb4e59d229bafff73aa39d01dfc577",
+      "exit_code": 0,
+      "start_utc": "2026-11-04T01:25:09.590258+00:00",
+      "finish_utc": "2026-11-04T01:25:16.428627+00:00"
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/chosen-pair-prefix2-output-20261104T012528Z.json",
+      "receipt_sha256": "fae3d308226777c7e9279021da90fbff5a419b5e42fc9d46d11fa063cb4a986c",
+      "source_sha256": "754167d72d921c7cd02cae59729e2f3072057f845c8a23a36ce37c679091ee6c",
+      "log_sha256": "64f981613df6dd5cd617a8f91a883a40142e9c9c4aea756b045f0380b329bd9e",
+      "exit_code": 124,
+      "start_utc": "2026-11-04T01:25:28.309444+00:00",
+      "finish_utc": "2026-11-04T01:28:28.370831+00:00"
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T013335Z-ChosenPairSpecOnlyMetadataTimeout/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorChosenPair.json",
+      "receipt_sha256": "35b967a86abee8f14e1b65c766d011b3d5b10f55c9af0e3fd58f10ea7d8b94a1",
+      "source_sha256": "877e153d5420261f82becc22e6b3bb5caf6747636a53d1c0403d5c2cc9158f3b",
+      "log_sha256": "735ae64d1ba642755aa1ea81390fc234af8b27517ca8f516644a8754db3ec5d4",
+      "exit_code": 124,
+      "start_utc": "2026-11-04T01:30:19.894353+00:00",
+      "finish_utc": "2026-11-04T01:33:19.949939+00:00"
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/chosen-pair-prefix2-spec-excluded-output-20261104T013444Z.json",
+      "receipt_sha256": "188c01b58fafeca722bbb3a84d1bc3f1627c1720fff0ddc74065d80061b1ca53",
+      "source_sha256": "377bfab1da36b678aa0d4fef118dbeabf4fe6b8ae06d90307f902e310705d4f7",
+      "log_sha256": "9a50312ea4b31362dab167c152d7a422a61ae4f0936219d82c8a194fd434561e",
+      "exit_code": 0,
+      "start_utc": "2026-11-04T01:34:44.101816+00:00",
+      "finish_utc": "2026-11-04T01:34:56.527199+00:00"
+    }
+  ],
+  "interpretation": "Rooted prefix1 succeeds; original prefix2 times out; spec-excluded prefix2 succeeds; full spec-only module times out. Supports additional equality-theorem exclusion as controlled candidate, not exact causal proof or acceptance.",
+  "diagnostic_wrapper_failure": "No-output compiler exit0 receipt persisted; wrapper subsequently failed decoding interleaved UTF8. Raw log hash verified, not treated as compiler failure.",
+  "excluded_nonproof_failure": "Initial prefix1 unrooted-path rejection retained separately and not counted as elaboration/export evidence.",
+  "source_mechanism": {
+    "Lean/LibrarySuggestions/Basic.lean:295-325": "nameDenyListExt component filtering",
+    "Lean/LibrarySuggestions/SymbolFrequency.lean:28-34,87-94": "Export filters denied premises before type frequencies",
+    "Lean/LibrarySuggestions/SineQuaNon.lean:73-81,103-112": "Export filters denied premises before trigger traversal"
+  },
+  "source_mechanism_root": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/src/lean",
+  "approval_state": "Both exact basenames approved; parent owns checkpoint gates and execution.",
+  "required_gates": [
+    "Full normal named output",
+    "All3 independent two-universe standard axioms",
+    "Unchanged semicolon-repaired full original-Type* consumer"
+  ],
+  "caps_unchanged": true,
+  "reviewer_compiled": false,
+  "approval_provenance": {
+    "time_utc": "2026-11-04T01:28:39Z",
+    "reported_confirmation": "Proceed controlled exact-basename exclusion with full normal independent original-type checks; preserve prefix outcomes.",
+    "scope": "Only wittFiniteTargetEnlargedOriginal_tensorOperatorPair_spec, not other declarations."
+  },
+  "names": [
+    "wittFiniteTargetEnlargedOriginal_tensorOperatorPair_spec",
+    "wittFiniteTargetEnlargedOriginal_tensorOperatorPair_eq_of_readbacks"
+  ],
+  "prior_spec_only_candidate": "/tmp/vasiu-arithmetic-base/WittFiniteTargetEnlargedOriginalTensorChosenPairExactBasenameMetadataCandidate.lean",
+  "prior_spec_only_sha256": "877e153d5420261f82becc22e6b3bb5caf6747636a53d1c0403d5c2cc9158f3b",
+  "additional_change": "run_cmd Lean.modifyEnv fun env => Lean.LibrarySuggestions.nameDenyListExt.addEntry env \"wittFiniteTargetEnlargedOriginal_tensorOperatorPair_eq_of_readbacks\"",
+  "additional_approval_provenance": {
+    "time_utc": "2026-11-04T01:35:06Z",
+    "reported_confirmation": "additional exact basename only with scoped evidence, preserve existing exclusion/alloriginal gates. Exactly spec + eq_of_readbacks; no definition exclusion."
+  },
+  "full_reversal": "Remove the two exact added run_cmd commands to restore semicolon-repaired SHA2765783ee933644ada441bd713adf402cfc31d885b9c74b945fa441e64d408a2 byte-for-byte.",
+  "accepted_gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorChosenPair.json",
+      "receipt_sha256": "79a9a97b85ac2c187c61b5713960f8b8bb1ead47f7651d9b5a2372a3745864cb",
+      "source_sha256": "af36cf8412056141253ef6ee958c0d340c9ce4c34197f12e2ecc9f0053295d25",
+      "log_sha256": "63f42c1e88e57237cf42f05985dae3a73b064cd7dfb34e84b9011f3cf550632c",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T01:36:44.815377+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenPair.olean",
+          "bytes": 715568,
+          "sha256": "436a23ddb0a385a01fd1db90e4fa0fe889f5c71c74fd931b775194d3e2b89715"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorPairUnique": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorPairUnique.olean",
+            "bytes": 1525400,
+            "sha256": "b169763e1351965589308bd0e036efbeac4103357eda01d07d7d2ef989866d7b"
+          }
+        ]
+      },
+      "utf8_replacement_characters": 0
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedOriginalTensorChosenPair-independent-20261104T013644Z.json",
+      "receipt_sha256": "d244731c1f9203d14f483c30c7c3acd95ef0774fbb59f4e6d7addb0cd07337bd",
+      "source_sha256": "5f5536d3617e067e2fe9d8354bbce3a69f5a8e66871b037894cb883578b719be",
+      "log_sha256": "5cea46d9fb09bfe4e95ca2eb2fa5629cbea72194dd0ae5e5631dd88b13ff71e5",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T01:36:49.883137+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "utf8_replacement_characters": 0
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/actual-tensor-chosen-pair-original-consumer-20261104T013649Z.json",
+      "receipt_sha256": "ca27addbda96b7bf9a0c3440c2022d3e71f0770cecc9886ee10a49c991503811",
+      "source_sha256": "5da23836fb4ca289ffd91b2e28bc51feb96e1c27b8a7a35da592cfb72ee5e253",
+      "log_sha256": "d41038bf439aafd59380b137a341cf48a4686ac4fd4677acb73966dae1bb977e",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T01:36:59.639178+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "utf8_replacement_characters": 0
+    }
+  ],
+  "accepted_source_sha256": "af36cf8412056141253ef6ee958c0d340c9ce4c34197f12e2ecc9f0053295d25",
+  "all_original_gates_verified": true,
+  "definition_remains_unexcluded": true
+}

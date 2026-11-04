@@ -1,0 +1,38 @@
+import took 1.69s
+GoodReductionJacobian.RelativeGroupLaw.augmentationSquareZeroPoint_kernel_readback.{u} (R : Type u) [CommRing.{u} R]
+  (G : AlgebraicGeometry.Scheme.{u}) (g : Quiver.Hom.{u, u + 1} G (AlgebraicGeometry.Spec.{u} (CommRingCat.of.{u} R)))
+  (LG : GoodReductionJacobian.RelativeGroupLaw.{u} R g) (H : CommRingCat.{u}) [Algebra.{u, u} R ↑H]
+  (ι : Quiver.Hom.{u, u + 1} (AlgebraicGeometry.Spec.{u} H) G) [AlgebraicGeometry.IsOpenImmersion.{u} ι]
+  (hιg :
+    Eq.{u + 1} (CategoryTheory.CategoryStruct.comp.{u, u + 1} ι g)
+      (AlgebraicGeometry.Spec.map.{u} (CommRingCat.ofHom.{u} (algebraMap.{u, u} R ↑H))))
+  (hιe :
+    Subset.{u} (Set.range.{u, u + 1} ⇑(GoodReductionJacobian.RelativeGroupLaw.kwUnitSection.{u} LG))
+      (Set.range.{u, u + 1} ⇑ι)) :
+  let ε := GoodReductionJacobian.RelativeGroupLaw.kwAug.{u} LG H ι hιg hιe;
+  let C :=
+    HasQuotient.Quotient.{u, u} (↑H) (HPow.hPow.{u, 0, u} (RingHom.ker.{u, u, u} (AlgHom.toRingHom.{u, u, u} ε)) 2);
+  let q := Ideal.Quotient.mkₐ.{u, u} R (HPow.hPow.{u, 0, u} (RingHom.ker.{u, u, u} (AlgHom.toRingHom.{u, u, u} ε)) 2);
+  have φ := CommRingCat.ofHom.{u} (AlgHom.toRingHom.{u, u, u} (AlgHom.kerSquareLift.{u, u, u} ε));
+  let t := AlgebraicGeometry.Spec.map.{u} (CommRingCat.ofHom.{u} (algebraMap.{u, u} R C));
+  have k :=
+    Subtype.mk.{u + 1}
+      (CategoryTheory.CategoryStruct.comp.{u, u + 1}
+        (AlgebraicGeometry.Spec.map.{u} (CommRingCat.ofHom.{u} (AlgHom.toRingHom.{u, u, u} q))) ι)
+      ⋯;
+  ∃ (hk : GoodReductionJacobian.RelativeGroupLaw.KwIsKerElt.{u} LG φ t k),
+    ∀ (hsurj : Function.Surjective.{u + 1, u + 1} ⇑(CategoryTheory.ConcreteCategory.hom.{u, u, u + 1, u} φ))
+      (hker : Eq.{u + 1} (HPow.hPow.{u, 0, u} (RingHom.ker.{u, u, u} (CommRingCat.Hom.hom.{u} φ)) 2) Bot.bot.{u})
+      (ht : Eq.{u + 1} (algebraMap.{u, u} R C) (CommRingCat.Hom.hom.{u} (AlgebraicGeometry.Spec.preimage.{u} t))),
+      Eq.{u + 1} (GoodReductionJacobian.RelativeGroupLaw.kwKerAlg.{u} LG H ι hιg hιe φ hsurj hker t ht k hk) q
+'GoodReductionJacobian.RelativeGroupLaw.augmentationSquareZeroPoint_kernel_readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 506ms
+cumulative profiling times:
+	elaboration 506ms
+	import 1.69s
+	initialization 28.8ms
+	interpretation 175ms
+	linting 0.485ms
+	parsing 0.109ms

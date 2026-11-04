@@ -1,0 +1,4 @@
+import RequestProject.Reuse.GroupAugmentationSquareZeroPoint
+set_option pp.universes true in
+#check GoodReductionJacobian.RelativeGroupLaw.augmentationSquareZeroPoint_diagrams
+#print axioms GoodReductionJacobian.RelativeGroupLaw.augmentationSquareZeroPoint_diagrams

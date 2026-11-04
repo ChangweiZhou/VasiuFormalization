@@ -1,0 +1,52 @@
+import took 1.8s
+VasiuICM.idealNormalLocallyNilpotent_exists_representation_lift.{u_1, u_2, u_3, u_4, u_5, u_6} (A : Type u_1)
+  (B : Type u_2) [CommRing A] [CommRing B] (r : A →+* B) (p : ℕ) (I : Ideal A) (J : Ideal B) (hKI : RingHom.ker r ≤ I)
+  (σ : A →+* A) (τ : B →+* B) (D0 : ↥I →ₛₗ[σ] A) (T : ↥(RingHom.ker r) →ₛₗ[σ] ↥(RingHom.ker r)) (l : Type u_3)
+  (t : Type u_4) (l2 : Type u_5) (t2 : Type u_6) [Fintype l] [Fintype t] [Fintype l2] [Fintype t2]
+  (U : ((l → A) × (t → A)) ≃ₗ[A] (l → A) × (t → A)) (U2 : ((l2 → A) × (t2 → A)) ≃ₗ[A] (l2 → A) × (t2 → A))
+  (hrsurj : Function.Surjective ⇑r) (hIJ : Ideal.comap r J = I) (hσK : ∀ (z : ↥(RingHom.ker r)), σ ↑z = ↑p * ↑(T z))
+  (hDK : ∀ (z : ↥(RingHom.ker r)), D0 ⟨↑z, ⋯⟩ = ↑(T z)) (hT : ∀ (z : ↥(RingHom.ker r)), ∃ s, (⇑T)^[s] z = 0)
+  (DB : ↥(VasiuICM.idealNormalInclusion B J l t).range →ₛₗ[τ] (l → B) × (t → B))
+  (FB : (l → B) × (t → B) →ₛₗ[τ] (l → B) × (t → B))
+  (D2B : ↥(VasiuICM.idealNormalInclusion B J l2 t2).range →ₛₗ[τ] (l2 → B) × (t2 → B))
+  (F2B : (l2 → B) × (t2 → B) →ₛₗ[τ] (l2 → B) × (t2 → B))
+  (hD :
+    ∀ (q : ↥(VasiuICM.idealNormalInclusion A I l t).range),
+      (VasiuICM.finiteCoordinateReduction A B r l t) ((VasiuICM.idealNormalSubmoduleDivided A I σ D0 l t U) q) =
+        DB ((VasiuICM.idealNormalSubmoduleReduction A B r I J l t hIJ) q))
+  (hF :
+    ∀ (v : (l → A) × (t → A)),
+      (VasiuICM.finiteCoordinateReduction A B r l t) ((VasiuICM.idealNormalFrobenius A σ (↑p) l t U) v) =
+        FB ((VasiuICM.finiteCoordinateReduction A B r l t) v))
+  (hD2 :
+    ∀ (q : ↥(VasiuICM.idealNormalInclusion A I l2 t2).range),
+      (VasiuICM.finiteCoordinateReduction A B r l2 t2) ((VasiuICM.idealNormalSubmoduleDivided A I σ D0 l2 t2 U2) q) =
+        D2B ((VasiuICM.idealNormalSubmoduleReduction A B r I J l2 t2 hIJ) q))
+  (hF2 :
+    ∀ (v : (l2 → A) × (t2 → A)),
+      (VasiuICM.finiteCoordinateReduction A B r l2 t2) ((VasiuICM.idealNormalFrobenius A σ (↑p) l2 t2 U2) v) =
+        F2B ((VasiuICM.finiteCoordinateReduction A B r l2 t2) v))
+  (g : (l → B) × (t → B) →ₗ[B] (l2 → B) × (t2 → B))
+  (gq : ↥(VasiuICM.idealNormalInclusion B J l t).range →ₗ[B] ↥(VasiuICM.idealNormalInclusion B J l2 t2).range)
+  (hg : ∀ (q : ↥(VasiuICM.idealNormalInclusion B J l t).range), ↑(gq q) = g ↑q)
+  (hgD : ∀ (q : ↥(VasiuICM.idealNormalInclusion B J l t).range), g (DB q) = D2B (gq q))
+  (hgF : ∀ (v : (l → B) × (t → B)), g (FB v) = F2B (g v)) :
+  ∃ f fq,
+    (∀ (q : ↥(VasiuICM.idealNormalInclusion A I l t).range), ↑(fq q) = f ↑q) ∧
+      f ∘ₛₗ VasiuICM.idealNormalRepresentation A σ l t U =
+          VasiuICM.idealNormalTargetRepresentation A I σ l t ((l2 → A) × (t2 → A))
+            (VasiuICM.idealNormalSubmoduleDivided A I σ D0 l2 t2 U2 ∘ₛₗ fq)
+            (VasiuICM.idealNormalFrobenius A σ (↑p) l2 t2 U2 ∘ₛₗ f) ∧
+        ∀ (v : (l → A) × (t → A)),
+          (VasiuICM.finiteCoordinateReduction A B r l2 t2) (f v) = g ((VasiuICM.finiteCoordinateReduction A B r l t) v)
+'VasiuICM.idealNormalLocallyNilpotent_exists_representation_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 421ms
+cumulative profiling times:
+	elaboration 421ms
+	import 1.8s
+	initialization 44.4ms
+	interpretation 232ms
+	linting 0.47ms
+	parsing 0.101ms

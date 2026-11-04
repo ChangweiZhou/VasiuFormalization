@@ -1,0 +1,43 @@
+{
+  "start_utc": "2026-11-04T15:23:39.370272+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/sources/RequestProject/Reuse/BreuilPairChoiceComparison.lean",
+  "source_sha256": "989d47444bf224aa084e1451d41438b35238acb36df028eb3c7a58d89dac719e",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/BreuilPairChoiceComparison.olean",
+    "RequestProject/Reuse/BreuilPairChoiceComparison.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.BreuilPairInverseComparison": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/BreuilPairInverseComparison.olean",
+      "sha256": "75f600537006d15a821d403af3448fba60930c0e8aa37e1e92a37988072df23e"
+    },
+    "RequestProject.Reuse.NativeTensorMorphismFunctorial": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/NativeTensorMorphismFunctorial.olean",
+      "sha256": "5a138bdae194e8e2f45504b87b7d8590d517926fb8502f527b8b53be18967207"
+    }
+  },
+  "kind": "named",
+  "purpose": "User-requested obsolete-comment removal, unchanged code tokens",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T15:23:41.683007+00:00",
+  "log_sha256": "3075a398fcce6490365df383a55e04a851a20596cd5ee3a451ef381a23543eec",
+  "artifacts": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/BreuilPairChoiceComparison.olean",
+      "sha256": "7f1cc27ba2a9afa1b59e9a0a2290593cf44e8d87001bb9165557535d57e41724",
+      "bytes": 362456
+    }
+  ]
+}

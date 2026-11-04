@@ -1,0 +1,674 @@
+{
+  "scope": "M1461\u2013M1595 only",
+  "policy": "Do not modify accepted proof bytes merely to clean drafting-time prose. Successful named, independent and full-consumer evidence in frozen manifests determines current acceptance. Historical candidate planning is not a claim that failed candidates were accepted.",
+  "accepted_sources_with_stale_headers": [
+    {
+      "source": "RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismLift.lean",
+      "sha256": "1029f6c8b2ac25cf23f206975f001c1416c44d77c7d57db93bcf5d915490c3a1",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismLift.json",
+      "receipt_sha256": "b66e9186278c90370aea861b160e4a3bab69ddc8a3c0c9fb1753ab9ebbc64b4d",
+      "exit_code": 0,
+      "log_sha256": "a86f570a83134b59452b1e54c077b257248c0acc7f69ca835e352ef2afbfa0ff",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismIdentity.lean",
+      "sha256": "49483f03b43414f01aa13821bb7419e955d7903d9285067cb84f7bdd7fcd51ed",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismIdentity.json",
+      "receipt_sha256": "868d69243ee2025820c73b4529f5cc3b4d584e241834d92269c22bc89de7782e",
+      "exit_code": 0,
+      "log_sha256": "76f8b3796308c5cc1a4742b797dccd58d5800b5b4f99d6d065b45e1b544668e3",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/NativeTensorMorphismPairComposition.lean",
+      "sha256": "de88179c654e0fd27ebde95455eb72e22cd8d32ae8d1fd29c3e0fb83c05ce0d4",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.NativeTensorMorphismPairComposition.json",
+      "receipt_sha256": "4feade49ea46ca722d5762ed726216fa30b212a2a0afbc7b0bca5c26ac74c222",
+      "exit_code": 0,
+      "log_sha256": "5af66c431e24c89319c6fc7f16b3fdea8b54c743fb0c2927e5ae2dbd163a956d",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismComposition.lean",
+      "sha256": "dadfa73835cbe34c2514e723490627f4c6bdb6889f4aa95898e111607a826b79",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismComposition.json",
+      "receipt_sha256": "b95824f0bf19d89ea31b308d9880ab6b9e653f5a2539424e1039b2bff8960007",
+      "exit_code": 0,
+      "log_sha256": "83973936431621c880dc44f6dde6b77ff521280e809e7b58d7ec42b8b2257741",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/OriginalWindowEquivInverseSquares.lean",
+      "sha256": "d3f229f396e5a61fa18784a6d40cb2df5b9459f968109f7b2a2fbb5bf8d1ab22",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.OriginalWindowEquivInverseSquares.json",
+      "receipt_sha256": "6d40c1e08d36139d582a673645ce8fe3d83e211ed867af942337bec4c0e4ce40",
+      "exit_code": 0,
+      "log_sha256": "f0343b50861c2544b7c4a36192136321ab06b7ec36affebc5570546a60ffc9eb",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFiniteTargetNormalLiftChosenInverseComparison.lean",
+      "sha256": "9e01bb277b7fe2e1784be487e72bdb48cfa6bfba7a6fb6d994dde8290a376bb0",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetNormalLiftChosenInverseComparison.json",
+      "receipt_sha256": "ed667c30c23e424079bf5ab6b1c645f0d73e1df9001ef437f65bfb74aec6b0d9",
+      "exit_code": 0,
+      "log_sha256": "9cd4747336927641d80d7c2b29799b005d6dfb1c9a69b7d29237df22aa5e74fb",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/GroupAugmentationSquareZeroPoint.lean",
+      "sha256": "710216883ed12efcd13cc78b489fa28da307cb6036ef336b84abc8d8f23a2cf0",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.GroupAugmentationSquareZeroPoint.json",
+      "receipt_sha256": "c48498e59d0168505899bf9e66924a29caa123693b19e8bf6c4b979dc5df584e",
+      "exit_code": 0,
+      "log_sha256": "d0206ef0ae17e9bb246c179ba26e78107caa39b03381515252e39057de3ec579",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/GroupAugmentationSquareZeroReadback.lean",
+      "sha256": "2c8da030425bfb6f1f265c09895eae7ba8c1713a36b984c3050e5e5a7bdaf659",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.GroupAugmentationSquareZeroReadback.json",
+      "receipt_sha256": "e711bac529b94ffa0838b6207d7bb38e359b3f048461468216af22ecf4d016fa",
+      "exit_code": 0,
+      "log_sha256": "ea11812c619e6dcaae0df954acea22c982047ddcf737103883d99cb23ae437ab",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/GroupAugmentationSquareZeroNsmul.lean",
+      "sha256": "2f7072b704a4afa16f706a6eabe21410238f0f373bbaf8821f4f8dc915ec89d2",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.GroupAugmentationSquareZeroNsmul.json",
+      "receipt_sha256": "567bfd34675f30d2b0560ea54d3a49cd73d3f08195135f49f111f39b01b1bb87",
+      "exit_code": 0,
+      "log_sha256": "8091306efc91f01869c30178f5a0cff7bc15d3dc24f3c382f91f0d6858b8bfd3",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/GroupAugmentationCotangentTorsion.lean",
+      "sha256": "4283124c0e8c3163a4f88a44d2c9bc484101662cc14c3a6d340ed07402c422bd",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.GroupAugmentationCotangentTorsion.json",
+      "receipt_sha256": "c32cf5148fef2a3f446894d3072026853b8e761cd550040e799ca504969a5a89",
+      "exit_code": 0,
+      "log_sha256": "a492d6df1be1cecc78c09178b7076a5ef691ac5d41fb8484eb0a31621f60b4ed",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/AffineCommGroupAugmentationCotangentTorsion.lean",
+      "sha256": "e19b6f701aa0fac232e8626ec8d87d1211066dedfb87f7f0e63ea60b96ca4411",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.AffineCommGroupAugmentationCotangentTorsion.json",
+      "receipt_sha256": "a4b3a3eece55ccdb5eb7d4e4750b098f6c00959c2ae7e7a8d58f6b5a049dc35c",
+      "exit_code": 0,
+      "log_sha256": "c275d4fe615d2d16d7dca767058f32461cbaccb380cc23c680336e2a9a295ff8",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/SplitAugmentationCotangentBaseChange.lean",
+      "sha256": "b7cc26a92dddae780e5e529e7c5d6c1c303a4e66e860d823e73a5521058eae84",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.SplitAugmentationCotangentBaseChange.json",
+      "receipt_sha256": "c2b9814be8461e70a8932b38ea2479e02147e1b328e98dcc93e620cf9ff58afc",
+      "exit_code": 0,
+      "log_sha256": "015bc2a6867e41de27f7676b3ec091a89db47bbe55b101e60f5b146ace62f605",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/PrincipalNormalBreuilPair.lean",
+      "sha256": "5f2254df5462855a711dca731d6abc47ef26b7751060586098cc8401cd905b02",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalBreuilPair.json",
+      "receipt_sha256": "f18ac63fc878d50b4013d4199bc6452aec4df7d0e17cdbe61e7e0620fc366c4e",
+      "exit_code": 0,
+      "log_sha256": "24b3c9101d9ee352601aacbc95e3b52a488626ecbd3cc9126d0db9c6984db1a7",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/PrincipalNormalBreuilCokernel.lean",
+      "sha256": "2beb269f59e4061339dab2d0c92e462aa9678c0d62f0d45b2f2e6ae34470dbad",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalBreuilCokernel.json",
+      "receipt_sha256": "e03948f1a1828c972c1bb85fc0647c7f5961d5d99c714669c11145cb38d48a1e",
+      "exit_code": 0,
+      "log_sha256": "350fd16e292a9d5783994d8fcaed3d76a15ef2cf4ad7730885154347e0e831f0",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/PrincipalNormalBreuilCokernelBasis.lean",
+      "sha256": "b5d469516cafaaeebae3e0db8905d7b916ba9d23b168928a644519a70249fbb8",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalBreuilCokernelBasis.json",
+      "receipt_sha256": "e986b61711e769d3f3301f9b167ea0570b9e877592b3c481078930a13a9a9a75",
+      "exit_code": 0,
+      "log_sha256": "8d7b60715d8c0de08ac8329c986057a5848a14ab9a39b6d309a1fffe88385570",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/PrincipalIdealNormalOperatorAdapter.lean",
+      "sha256": "dde1e28e01fd239225fa6fda51323cfaf3c8cf5a0e171bb510ce49ad0d89eedd",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.PrincipalIdealNormalOperatorAdapter.json",
+      "receipt_sha256": "58c6dc82a46466d95367e3a1ea5bd7fff543ba197d4d007089dc01d51f3d01f8",
+      "exit_code": 0,
+      "log_sha256": "7b344e9c397f38444c6b69a534f6b5bde7e29e0921f552f78bccaccc177d3400",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittCoordinatePrincipalWindowBreuilCokernel.lean",
+      "sha256": "caf158ab116a70e8e1a849227a060208c1d8eefa63f56d4624424b575a3817e7",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittCoordinatePrincipalWindowBreuilCokernel.json",
+      "receipt_sha256": "b8378cae515bc9d251966165b914abf9d79604cd815ad34b66181605a983e1fd",
+      "exit_code": 0,
+      "log_sha256": "2c54991107969546c5066e0a0d90bdebd33f078c8c83dd52e8b00f0c778d1eb3",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/BreuilCokernelReversePair.lean",
+      "sha256": "8d4d72792546b92b11142d38e0e9811710dd6e122a939b2012fd9477e01176d3",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.BreuilCokernelReversePair.json",
+      "receipt_sha256": "47c28bbf111587c8bfb582695a807d28439d5daed975ab3444567f1dfc953a23",
+      "exit_code": 0,
+      "log_sha256": "5d99b48665fc69a72ebd88b115f94b183a95ab7f9b049c57f2810fa810f90508",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFinTwoBreuilReversePair.lean",
+      "sha256": "b389733d703f5a3b135a179b02c38a353a6e6b31c84b079246b9f20eef5520f8",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoBreuilReversePair.json",
+      "receipt_sha256": "c924efc1714688b4d9220b314b028633474633c2ceb6f1a7e576368254e38f85",
+      "exit_code": 0,
+      "log_sha256": "d22999b2b7d5c4cf46026a261d2544fc6c9aa590d4fa3ef72147d6dbd08df154",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/LocalMatrixFactorizationUnitRow.lean",
+      "sha256": "691468b7df85dff25bb81e27873330ee6d93113d2dbe39903399c1ff4d85cf2c",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.LocalMatrixFactorizationUnitRow.json",
+      "receipt_sha256": "bba100350c410911614955de9ee48213255742365aeab2d0c4b701f83fd971c8",
+      "exit_code": 0,
+      "log_sha256": "704661442e108162a9c28e57091b20b90c6ede53a6c64cd3673dc9ad7abe544b",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFinTwoRelationNotSquare.lean",
+      "sha256": "d20cddf4b0955627d418c565a2ae8ebe85d617a2fc9a5c6a5bc0bb40391c967c",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoRelationNotSquare.json",
+      "receipt_sha256": "fedf9fcf6fe80f1748f71f84cb4dcfe895e8e124a24a7585378c1a6c9717a233",
+      "exit_code": 0,
+      "log_sha256": "93c03c3fb29aa49851f7ea681d0a07a9efeb63c5739574d920b4839977d92ddb",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/MatrixFactorizationUnitPivot.lean",
+      "sha256": "bfefea726236f5dfdeacbf050a3a30c25cc4f6179102f08dac3b87a90c5bf2de",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.MatrixFactorizationUnitPivot.json",
+      "receipt_sha256": "96fbb7a9b6d565cfa9e4afcf81dad77727146e457aa11be57fd138d1875c8e00",
+      "exit_code": 0,
+      "log_sha256": "4a6572b635b99b5821f837351acc9b7f4d7b591f405793c2cda533f3d7100442",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/MatrixIndependentChangeCokernel.lean",
+      "sha256": "e897303465224fb2414f5e43ed516ac81e33e6f6d943b03ca0d6a61332e444c5",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.MatrixIndependentChangeCokernel.json",
+      "receipt_sha256": "73f16cc82ac4e54ceb067b52cd8b6c35860ec3f4d51edd44e10401f60c6ae10c",
+      "exit_code": 0,
+      "log_sha256": "ff0d12a8d52df521b3f108061d51664913ff089b88809b83d234809cf44a1924",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/MatrixBlockCokernelSplitting.lean",
+      "sha256": "616cb31b171db6048857808b84a7c0e35f391055fe87d124fb1456220ffad9c1",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.MatrixBlockCokernelSplitting.json",
+      "receipt_sha256": "33c100994d99d77b3e23b043698126db1662010f65089c7177c6e399b677bd7e",
+      "exit_code": 0,
+      "log_sha256": "48862f653cc06ca36062b8468ee3b8919d7d80808e932dc1fda7b4b9bfe5c4e4",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/MatrixBlockCokernelResidue.lean",
+      "sha256": "74d16bf11151879050be75c4a2b07c9615126ede62a533a7bac12447b8fc764c",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.MatrixBlockCokernelResidue.json",
+      "receipt_sha256": "e29725892d2544c466f8fd5cd7fb08c100c96d997a2e83d9839da6aea6404eae",
+      "exit_code": 0,
+      "log_sha256": "cd8bf1f79428715a98d56f0c7d02a389de6739bd7af1cb5cffd7d59f6223c261",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/MatrixPivotReindexCokernel.lean",
+      "sha256": "9d0fe774d2048fa7824ee2eb9b8aba1cc563df0a6c302f85c8579661dd0871ad",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.MatrixPivotReindexCokernel.json",
+      "receipt_sha256": "2f1be701f3e0bea04062263ca726ff66ce48e1dbb33405d46fb0ec6cc41d3278",
+      "exit_code": 0,
+      "log_sha256": "4b5093695d16c2a83f9827bb8dc552ba060a87210120c88efa7830a6c2224c3d",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/LocalMatrixFactorizationCokernelBasis.lean",
+      "sha256": "7b48de32500e6c4d8507af03b63fc1b43c9897ae049739b20d7be483cf4d5d97",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.LocalMatrixFactorizationCokernelBasis.json",
+      "receipt_sha256": "f1dcef941d8a176a8391c766b9c4d86c598c9351555bde6c7c33f244fbec5d06",
+      "exit_code": 0,
+      "log_sha256": "aa56041511f33fa2516655e81db8c0c7d62997186f237be7a7aab93dcd2b787f",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFinTwoMatrixFactorizationCokernelBasis.lean",
+      "sha256": "993713bfbfc31b46a8a76d12c5f230fdd5fdcf27213d7d2f882b3805966f9084",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoMatrixFactorizationCokernelBasis.json",
+      "receipt_sha256": "a5282567985eabfe72481c13ebdee9adb103457dead942c19ce4601420b1588b",
+      "exit_code": 0,
+      "log_sha256": "58d539bfcff32bb73262f348a4ef626d834a89ca5e1aa1ffe5dba7893388b6ad",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/LocalBreuilCokernelResidueBasis.lean",
+      "sha256": "795e988c77ab9bac8616957f1f27b1f71457896868923d5b9df391a08728e78c",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.LocalBreuilCokernelResidueBasis.json",
+      "receipt_sha256": "24c0732fc1d76d0acfbe3e8e4353c467d5fcc5f37999000982afc4c28c9e535a",
+      "exit_code": 0,
+      "log_sha256": "1430cfe2c149d05ec6101673f516f993d17354566fe93a51651020ea69f3c677",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFinTwoBreuilCokernelResidueBasis.lean",
+      "sha256": "3f6b462e410f94412f96764a5f8e9e21420e21496465f159f58d3798c3790652",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoBreuilCokernelResidueBasis.json",
+      "receipt_sha256": "abd0cf5b9e693d472243d4879dc21fe54557ab584909895f5500b2de651319a4",
+      "exit_code": 0,
+      "log_sha256": "380e69788f2790c43adbbe1ec4cc7721d6b0fde129fd23e6c413c9ddb34a1e70",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/BreuilRangeWindowOperators.lean",
+      "sha256": "484ffae42e8544eb626f9bd0fd50c489b2f7330a86e67b03c185a0dc926b3d9a",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.BreuilRangeWindowOperators.json",
+      "receipt_sha256": "c34f2d5fe465dce37046c6d889ef7d0df5ada9ac4de3ce34d2b949ef7d5f5864",
+      "exit_code": 0,
+      "log_sha256": "514c04b491e8f979e2aad40f6c8916be6f844411f7b2ba65b4b6f5c586b66b81",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFinTwoBreuilRangeNormalCoordinates.lean",
+      "sha256": "66bb9ac241f75528c1fc48cb66161066da9b2b1a26fdeea649903acf02bcf0a4",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoBreuilRangeNormalCoordinates.json",
+      "receipt_sha256": "ded2445ceb4092004c5e57eda7824f1c2cc640f00143e308250dc4f4954f1ec8",
+      "exit_code": 0,
+      "log_sha256": "430c74a09131a547ed8da32814c5f5aad6e36acb8cd39acfb1c5f8223920b98f",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFinTwoBreuilRangeNormalOperators.lean",
+      "sha256": "b30be49cc4472ee0abf437c2c77fe87fe078ba3c7e68ad332a8c3f786e56f98d",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoBreuilRangeNormalOperators.json",
+      "receipt_sha256": "41dbf840baeb10aeabf2bf497ce4110640fd34db8f74b527259307a15e7d07a0",
+      "exit_code": 0,
+      "log_sha256": "9a8169f149435cccd8e544383382c10056540e3b06e829956a70a94f994fc351",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittBreuilRoundTripLinearization.lean",
+      "sha256": "5afcb94e7e5c4eafe98446167adc094bbe623fc2f02f482b0bde2ae01ef527f0",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittBreuilRoundTripLinearization.json",
+      "receipt_sha256": "3c89088e931e8e5af73aeec0172e63a1ddd33e2a6d4d4af8c58f3c38ca2077a1",
+      "exit_code": 0,
+      "log_sha256": "a211e10094d7490f990fa06ea04572332682b6c067c951499f79014b3d913178",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittBreuilRoundTripPairSquares.lean",
+      "sha256": "01e979bc3a267440ec8ea7b6ade3702d6ac856970096843cba6b76048e42ad4a",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittBreuilRoundTripPairSquares.json",
+      "receipt_sha256": "44e5bdf444d875c2d16e2ef0881d1029ff40964ad3dcf4594f356c6b4266d1dc",
+      "exit_code": 0,
+      "log_sha256": "fccac6bf54eeac1abced6fa0a3fa0aee01a874424ee33e85646703f8f6512da1",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/BreuilPairInverseComparison.lean",
+      "sha256": "4d25f87ee9699ceb0455733fa1cdc2f18768d6209faea7d8924e6b7b845fac1e",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.BreuilPairInverseComparison.json",
+      "receipt_sha256": "bbfb49216cacd697849a29e886b591c4147d4c74fe05696222dfada4d30b45f3",
+      "exit_code": 0,
+      "log_sha256": "91e55b22254b5b57dc01b5cb0218672438bd9ae8123585e888413f58fe64fa3c",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittBreuilRoundTripInverseSquares.lean",
+      "sha256": "19a34fa9034b8d5abb744d07ebd7594aac6f97cd9534511349ab7bb64317a2ca",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittBreuilRoundTripInverseSquares.json",
+      "receipt_sha256": "c424d010bd90aaa2973cf75099a8e94f2afe818e35edb2fcb0a46f660424a1b4",
+      "exit_code": 0,
+      "log_sha256": "92f370ff12bc101cd7908a9f4dc8a1206d0ffcf25201678e5a6a6c7e841ad78d",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/BreuilPairChoiceComparison.lean",
+      "sha256": "e5072811db4ecaef68c37c9ce7d57c58017f3b31befc3a6ce0055d128ef1383d",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.BreuilPairChoiceComparison.json",
+      "receipt_sha256": "33567364a37b9acc67975f187f64cb749a8614c96e438e99c8aae5c3df0589da",
+      "exit_code": 0,
+      "log_sha256": "b3753cc4203b74eb56db635e738548d4e9fd95d7b8a0518cf539c02dac006d76",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittBreuilRoundTripChoiceComparison.lean",
+      "sha256": "94fb72f5e78f0a6e74ae957a2fb2360b49a96a15bccc5fd42d70781497f286df",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittBreuilRoundTripChoiceComparison.json",
+      "receipt_sha256": "e6148fb938a2786df3dc8d8a159b2632ba9f8fcbecad2bf1c52eac76257b419b",
+      "exit_code": 0,
+      "log_sha256": "6acb544cb8ca7a71e15aba25702596b11b265b7fb84769037be26ae800b32fdb",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/BreuilRangeWindowMorphism.lean",
+      "sha256": "afd03e0ed15d9831bdeae807b0b2228988951b7cc8cf12b742cee58869d35fd4",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.BreuilRangeWindowMorphism.json",
+      "receipt_sha256": "e93c87d565b4e1100576eb92b72e9ebb106902763dc793d646722a8f475a37ce",
+      "exit_code": 0,
+      "log_sha256": "66cd8be37a82bd00f33881325c69ca98a94fff65f61aff8b2cdd51c74682a0c6",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittBreuilRangeWindowMorphism.lean",
+      "sha256": "9593980c641322e84eaaaa2ad5f66b22403f82e11f5614033bbd8e1247119e20",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittBreuilRangeWindowMorphism.json",
+      "receipt_sha256": "7d0f737a6ccb74633790e6a8350fe2dd0a55177028d068d7a751361c3c709dd0",
+      "exit_code": 0,
+      "log_sha256": "8866ba0099bc03900949c75f99d0cf727cb4e1f310e2506f8e2b1596cd929b98",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/BreuilRangeRestrictionFunctorial.lean",
+      "sha256": "6512c45586831498b6e98ceb87244b6e77e9fb1fb923adf3559fb611617f7776",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.BreuilRangeRestrictionFunctorial.json",
+      "receipt_sha256": "6eefde916026f0cf509653227f6b68e12f1c5f362e81c01b1659eef71edd724e",
+      "exit_code": 0,
+      "log_sha256": "d77fa3418c8fdb94b9893a24c755ec65e0ee332063cba0e52a8b74f3f56f043d",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittBreuilFixedFamilyRangeMorphism.lean",
+      "sha256": "445206e40b9619c5e58f8888e847a3c94826c401ae6ffbffcf07a614892aeaad",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittBreuilFixedFamilyRangeMorphism.json",
+      "receipt_sha256": "2cb407097e2836228c6af15d256e1d6daafc8dab0a583bf8c450c353ae9d9f07",
+      "exit_code": 0,
+      "log_sha256": "df2fc805fab01645ec6155f7a5ecfbc6cad50ada96f4d19e8b8076971dc0549a",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/BreuilRangeWindowFullness.lean",
+      "sha256": "3767d3661c02749cdfc2509df64268756e15a00379360047077676a3bfeeee12",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.BreuilRangeWindowFullness.json",
+      "receipt_sha256": "1e83f53470db3fca386627e53f60d48a2e558a57b9c35263b037e6ed11805d08",
+      "exit_code": 0,
+      "log_sha256": "56c488654b7073ecf80d6c1e4808d47688eb5e03e87152b8883b8b81c00be6bf",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittBreuilFixedFamilyFullFaithful.lean",
+      "sha256": "dfa18fd7f43961fca5f6ce101d7a136d7730d229e33c50aef6148e4432f5a1da",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittBreuilFixedFamilyFullFaithful.json",
+      "receipt_sha256": "786227742f71a0028aab965d621808694fecdb84084341596dbc886117c5d75e",
+      "exit_code": 0,
+      "log_sha256": "24a7fd0fb8c6859f45f5a1080972dbe9bf8b6094377adabbb518592f95de0294",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/PrincipalWindowRoundTrip.lean",
+      "sha256": "4ed0c41c8225b46e0c831c7dd53c7a4f2dad6af550d5528c000251aa9d3ef807",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.PrincipalWindowRoundTrip.json",
+      "receipt_sha256": "e483ab83a245ec98b2ab98be4c57aca8deadf5d590204e04ee991c82829ec704",
+      "exit_code": 0,
+      "log_sha256": "8486d08fb9e206f4f28929f247f2384c0f4891304c3ea0c9a674b5009b41ee84",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/PrincipalWindowRoundTripIdentification.lean",
+      "sha256": "579464ea67a1cd647056b4a89ffe2b24d0fa91c5fd4cca25bfad7542d9b12465",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.PrincipalWindowRoundTripIdentification.json",
+      "receipt_sha256": "42824de3e828f3d6af94b46f0e8a96d84d91b82d7d3af505e412b8ab7691db2b",
+      "exit_code": 0,
+      "log_sha256": "6faa0559d7c50d773a056752fb2e8f1afc7e050c5edb401660adcfe6a1c3bee0",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFinTwoPrincipalWindowRoundTrip.lean",
+      "sha256": "625929d77cfa5c9613c74595d590c9251c3668cf9d77e7b90c4f67fd3573f89e",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoPrincipalWindowRoundTrip.json",
+      "receipt_sha256": "7122840e3ea2fb5b66a28a12cebb8423b06b2f5bc8b72dddb0cb1aa3e0ced1bc",
+      "exit_code": 0,
+      "log_sha256": "b0f75c769a65d0a2a0acb80642ad11d4deef1d243e7cb68063fb2afe5de3e45b",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFinTwoWeakWindowRangeRoundTrip.lean",
+      "sha256": "43005de79f948b96e70c541d8456e1f6d6a4bb8a4fd576fc649fd92f4f02c1e2",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoWeakWindowRangeRoundTrip.json",
+      "receipt_sha256": "a347b4559bfc26f9d93d391340e31c96b60ce129a72b308450629e0002884380",
+      "exit_code": 0,
+      "log_sha256": "8b149a5c460f4b5364e40d3688381669433e7d0d996074f9252212d0bc6565c4",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFinTwoWeakWindowRangeRoundTripInverse.lean",
+      "sha256": "1cb6a7641f9703928684205feb5e483cd13ce02195251ef3ccb05b6f64891be3",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoWeakWindowRangeRoundTripInverse.json",
+      "receipt_sha256": "395337c4e8d0a53583825f4922ffda9e6f2ec145a881d9ef9da988050a69a4fb",
+      "exit_code": 0,
+      "log_sha256": "7fc7fca2dc728dee9e67192fcb3f2e8e98ec0f42b08237e7a88c0be5a630aa4b",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/BreuilConjugatedWindowMorphismLift.lean",
+      "sha256": "964375e6d7eae951ebd6e527ac525d9899cd0e005cc41bf27e51f12aff324aa8",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.BreuilConjugatedWindowMorphismLift.json",
+      "receipt_sha256": "f69ac5747eefecafa2300eb24e3903620b1b00d32ed31a31885c2153ed08ea19",
+      "exit_code": 0,
+      "log_sha256": "244717c0f2fe1497b8a8e335b0d6878931e7127b2f891b7d5487865ac7af513c",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFinTwoWeakWindowMorphismLift.lean",
+      "sha256": "a1e249abbce51a08ecc58c4f4278f015eaef1f236c6cfb988e77c6cd200093d4",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoWeakWindowMorphismLift.json",
+      "receipt_sha256": "1570c4bd9eb678bdc3e405e887d8ea6687b7cc5b34e47c9cb1084da6d26212b6",
+      "exit_code": 0,
+      "log_sha256": "73d20cd7fc7dbc8ae90eb2fca412e878e64db028da19906f79f63bb46b90268e",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/BreuilFixedComparisonLiftCoherence.lean",
+      "sha256": "a994716f95f9ce759ae6c8accb5d8e77f0d926844503d1584de9a3d1a1de1e1c",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.BreuilFixedComparisonLiftCoherence.json",
+      "receipt_sha256": "c5721f29563fb97e03736ae47e6006f26313731d911d9ed4c36a998794cdf6f5",
+      "exit_code": 0,
+      "log_sha256": "ebbad59ae211295c76b3e181658e8c1358586586b40c56ea98c670863b8a5eba",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFinTwoWeakWindowFixedFamily.lean",
+      "sha256": "bc86d8e8e8cb3e877f937b8ea819748812bd1057caa2c27a0efdfb17cf710b64",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoWeakWindowFixedFamily.json",
+      "receipt_sha256": "284d8eb8a9ca3fb1992369a5a1cba3a6d9949722792edec8cd551ba5d62d502f",
+      "exit_code": 0,
+      "log_sha256": "62b564b3ffcfec694e16d94069887a18f41ce057a731fec7b18f7e86abfa3abc",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFinTwoWeakWindowBreuilObject.lean",
+      "sha256": "6d0ba456b2849cc9380f12e915b36ced203e041163ee7fd233642939d0c32567",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoWeakWindowBreuilObject.json",
+      "receipt_sha256": "17b0a989a936807c6060c3d5f1bfea92750b0bb1a663c4cfb55f8dcd13d38d96",
+      "exit_code": 0,
+      "log_sha256": "2a7d87668d7c04879121646533988332fdd035369a02c9d509743a2a072a8ae2",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/BreuilWindowComparisonUniqueIso.lean",
+      "sha256": "edff26776f2b26f26e2da57dd3de3a92019d28dd2fa177d6f598895656a03906",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.BreuilWindowComparisonUniqueIso.json",
+      "receipt_sha256": "7ce68354ebfcd6be01e9d0f775ce7003eac95954fea22e9313d8c43147edd66c",
+      "exit_code": 0,
+      "log_sha256": "d4733a5bdfb9ee7646093ec5bb1caed9f4827bae5aad3d1701f80da2f299d607",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    },
+    {
+      "source": "RequestProject/Reuse/WittFinTwoWeakWindowChoiceIso.lean",
+      "sha256": "3e97bc1d02c628f0ca8f3b6790f5e2f4e38fc8ad3adf2c579edab4c8c58a4265",
+      "accepted_named_receipt": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoWeakWindowChoiceIso.json",
+      "receipt_sha256": "c3c384491f31623ff5e80dad9fc7be695ffc1b1ff60cbc36d4beb422e67c1d5d",
+      "exit_code": 0,
+      "log_sha256": "b4f8cd1f6197f556b8efbd690d6fb42051de282ff94fc296e81652af76709d93",
+      "status": "Accepted exact bytes; drafting-time UNCOMPILED header is stale."
+    }
+  ],
+  "historical_repair_records": [
+    {
+      "path": "verification/restart5/ACTUAL_ORIGINAL_COMPOSITION_METADATA_POLICY.json",
+      "sha256": "097b28daa1172d335cc485f34a203f5b3369f92f4ec91dcaaaeb411991a9a586",
+      "historical_status": "approved exact-basename metadata-only repair, uncompiled",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/WEAK_ORIGINAL_LIFT_METADATA_POLICY.json",
+      "sha256": "7c0c6aecf8e42e1e4bdb491f4f7c0fe3f5e6b7d9aa242d501828d6af02b47632",
+      "historical_status": "candidate uncompiled",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/WEAK_ORIGINAL_FULLNESS_METADATA_POLICY.json",
+      "sha256": "c0a2674670aefb0d5d1dfc57bbadf0d175f46e14c0ebebfa0bff2080659216b4",
+      "historical_status": "uncompiled exact-basename candidate",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/ENLARGED_ORIGINAL_NORMAL_METADATA_POLICY.json",
+      "sha256": "2b2488e43a7b34baa0921e213d7ea15beed564a84fcb9f284e302a75b2c2d34e",
+      "historical_status": "exact-basename candidate uncompiled",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/CONSUMER_PROOF_REFACTOR_PROVENANCE.json",
+      "sha256": "05622d7b0a0b2391914d48b8b515877079ca53195d79c5dd4ded9641d057f730",
+      "historical_status": "UNCOMPILED_TARGETED_SIMPLIFICATION_CONSUMER",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/PRIVATE_COHERENCE_HOLES_PRECHECK_AUDIT.json",
+      "sha256": "14445a7f323bb6d94ee4117e6d598b371e05a85c035eaf0a9204e2312d99923f",
+      "historical_status": "APPROVED_UNCOMPILED",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/ACTUAL_ORIGINAL_NATIVE_LIFT_PRIVATE_COHERENCE_POLICY.json",
+      "sha256": "14445a7f323bb6d94ee4117e6d598b371e05a85c035eaf0a9204e2312d99923f",
+      "historical_status": "APPROVED_UNCOMPILED",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/CACHED_PROPOSITION_REFACTOR_PROVENANCE.json",
+      "sha256": "9ced5e6cc9cafd915aec99f1bbe3a4eb071412ce4304c18af7f5c197bc58557f",
+      "historical_status": "APPROVED_UNCOMPILED_TRANSPARENT_CACHED_PROPOSITION",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/FINAL_LOCAL_UNFOLDING_PROVENANCE.json",
+      "sha256": "9e5321e8f7f49a8e69b48647445fefa9ac075765f8955174c2fb8ca6a74b09d3",
+      "historical_status": "UNCOMPILED_MEASURED_THREE_FRAME_LETS",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/WEAK_ORIGINAL_NATIVE_LIFT_PRIVATE_COHERENCE_POLICY.json",
+      "sha256": "233d28da7514182fcedfd21bd414e2ca1582c125a8154b8c0b103fb7fa031ad0",
+      "historical_status": "APPROVED_UNCOMPILED",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/COMPOSITION_PREAPPLY_PROVENANCE.json",
+      "sha256": "d0b26c6763e8eca5992f075723b35f9414b614ff31addaf4eeed18dbf79ac8d0",
+      "historical_status": "UNCOMPILED_PRE_APPLY_LOCAL_NORMALIZATION",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/SplitAugmentationCotangentBaseChangeProofRepair.json",
+      "sha256": "5f47af8b4be91c1ccd7d933e86579311ed8f3fbed7d5a65534a7bc16a6e1e696",
+      "historical_status": "uncompiled proof-only repair",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/M1565_FINITE_PIVOT_UNIVERSE_AUDIT.json",
+      "sha256": "ab1ef83eea6766cb7fd59021e9f8d0157cff1a2a542c4c676dbd95ecdcf8e28b",
+      "historical_status": "UNCOMPILED_PROOF_ONLY_REPAIR",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/M1567_EXPLICIT_LINEAR_EXT_AUDIT.json",
+      "sha256": "b53e9974ddf283cddeac01e756e6764fa79f40c97a0051ea059ac97d72185f53",
+      "historical_status": "UNCOMPILED_PROOF_ONLY_REPAIR",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/M1567_REVERSE_COMPOSITION_SIMP_AUDIT.json",
+      "sha256": "721a9603404d4e6f89c6a4c0c7208917d434d1d143262c5a44bc7956a31a0ce3",
+      "historical_status": "UNCOMPILED_PROOF_ONLY_REPAIR",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/M1569_EXPLICIT_IDENTITY_AUDIT.json",
+      "sha256": "63a1d82f7591304ed6993f6a9dd95cd37990044422fdd9b3e4902a4dc6a7950d",
+      "historical_status": "UNCOMPILED_EXPLICIT_IDENTITY_ELABORATION_ANNOTATIONS",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/M1569_TORSION_IMPORT_AUDIT.json",
+      "sha256": "6b5e8ff95984c7062126df0e789e9e42eafe60cfb9fc10cfa3102aab5b2b9a78",
+      "historical_status": "UNCOMPILED_IMPORT_ONLY_REPAIR",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/M1570_RANGE_NORMAL_DRAFT_AND_REPAIR_AUDIT.json",
+      "sha256": "3aeb5886174b63715b991e8a7873523b4fdaf5352e7f714ad9932595ba44e363",
+      "historical_status": "UNCOMPILED_TA_ONLY",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/M1577_SEMICOLON_REPAIR_AUDIT.json",
+      "sha256": "3c81aca69a1d0d325a20d37d0975845398b839b25835d889819dd435ff493151",
+      "historical_status": "UNCOMPILED_SYNTAX_REPAIR",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/M1579_TYPED_CONTAINMENT_AUDIT.json",
+      "sha256": "2f66a9d5bb851e53dbce702035ab00207820f5f821714cbe1e6a5af661a8db3d",
+      "historical_status": "UNCOMPILED_BINDER_ANNOTATION_REPAIR",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/M1586_DRAFT_STRENGTHENING_AUDIT.json",
+      "sha256": "7066fae4e930df28034bfc5935c108a8d64fddf1774c37990e1a8d7d0c55ef1f",
+      "historical_status": "UNCOMPILED_TA_ONLY",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/M1589_EXISTS_UNIQUE_GROUPING_AUDIT.json",
+      "sha256": "e0ac0d2918222eb3975751748062290220e9be4cb2338bb997a2cdb84df45ff4",
+      "historical_status": "UNCOMPILED_PROOF_ONLY_REPAIR",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    },
+    {
+      "path": "verification/restart5/M1595_IMPORT_REPAIR_AUDIT.json",
+      "sha256": "b3f89b71a266fe9d591b2375794eba6f2e63dc20d5ecdb90c7ae4db0518b9f94",
+      "historical_status": "UNCOMPILED_IMPORT_ONLY_REPAIR",
+      "current_interpretation": "Historical pre-execution repair/policy provenance only; acceptance is established by separate exact frozen successful receipts, not this historical status."
+    }
+  ],
+  "supersessions": {
+    "verification/restart5/PRIVATE_COHERENCE_HOLES_PRECHECK_AUDIT.json": [
+      {
+        "milestone": 1536,
+        "file": "vasiu-publication-recovery-20261101/milestone1536/verification/restart5/PRIVATE_COHERENCE_HOLES_PRECHECK_AUDIT.json",
+        "sha256": "93c83774bd8765e2e2ee592dcdb121586e95752965ce1d9fb239673470ced6fb"
+      },
+      {
+        "milestone": 1538,
+        "file": "vasiu-publication-recovery-20261101/milestone1538/verification/restart5/PRIVATE_COHERENCE_HOLES_PRECHECK_AUDIT.json",
+        "sha256": "14445a7f323bb6d94ee4117e6d598b371e05a85c035eaf0a9204e2312d99923f"
+      }
+    ]
+  },
+  "edition_status": "HISTORICAL ORIGINAL EDITION; 58 source comments now corrected and freshly checked. See corrected-edition."
+}

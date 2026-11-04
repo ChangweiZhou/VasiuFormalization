@@ -1,0 +1,28 @@
+import took 1.43s
+.olean serialization took 115ms
+RequestProject/Reuse/WittFinTwoBreuilRangeNormalOperators.lean:15:21: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+tactic execution of Lean.Parser.Tactic.obtain took 251ms
+instantiate metavars took 228ms
+type checking took 191ms
+elaboration took 515ms
+'VasiuICM.wittFinTwoBreuil_exists_rangeNormalOperators' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 912ms
+cumulative profiling times:
+	.olean serialization 115ms
+	attribute application 0.0135ms
+	elaboration 1.43s
+	fix level params 6.54ms
+	import 1.43s
+	initialization 29.4ms
+	instantiate metavars 228ms
+	interpretation 184ms
+	let-to-have transformation 69.2ms
+	linting 4.34ms
+	parsing 3.69ms
+	process pre-definitions 10.8ms
+	share common exprs 12.2ms
+	tactic execution 768ms
+	type checking 191ms
+	typeclass inference 446ms

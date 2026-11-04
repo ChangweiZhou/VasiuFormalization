@@ -1,0 +1,4 @@
+import RequestProject.Reuse.BreuilCokernelReversePair
+set_option pp.universes true in
+#check VasiuICM.breuilCokernel_existsUnique_reversePair
+#print axioms VasiuICM.breuilCokernel_existsUnique_reversePair

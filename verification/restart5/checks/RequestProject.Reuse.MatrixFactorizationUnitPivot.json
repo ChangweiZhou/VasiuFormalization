@@ -1,0 +1,93 @@
+{
+  "module": "RequestProject.Reuse.MatrixFactorizationUnitPivot",
+  "start_utc": "2026-11-04T11:51:54.136393+00:00",
+  "source_sha256": "bfefea726236f5dfdeacbf050a3a30c25cc4f6179102f08dac3b87a90c5bf2de",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/MatrixFactorizationUnitPivot.olean",
+    "RequestProject/Reuse/MatrixFactorizationUnitPivot.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.LinearAlgebra.Matrix.SchurComplement": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SchurComplement.ilean",
+        "bytes": 54134,
+        "sha256": "a6b8232ee21f2dbb001023c9f83cf2eb3390160745f2932c29aa3a9301a11baf"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SchurComplement.ilean.hash",
+        "bytes": 16,
+        "sha256": "0bf78a5acb97030105434cf59cfd7600cf89f0aef1c0e7128e09d350686164bb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SchurComplement.ir",
+        "bytes": 163248,
+        "sha256": "fb6485869a5e2576aea0ebad1bc95cc79a3c9b07032bebf8fcfdfbb641fa9ceb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SchurComplement.ir.hash",
+        "bytes": 16,
+        "sha256": "07b483bbe1ca159792cd375d96321e902b155040ad7ab2e026c1cfb2deac9090"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SchurComplement.olean",
+        "bytes": 529416,
+        "sha256": "2459dabdc45fd5d252d5b1d60178ce660def7cb1897ed8f66ff5cc73571c7ac4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SchurComplement.olean.hash",
+        "bytes": 16,
+        "sha256": "ffc7f825d6527492282de01039035557b7652acc1ec44ea89064cfb51a8c16c2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SchurComplement.olean.private",
+        "bytes": 1080336,
+        "sha256": "08660d7849598fe70b4a2b423526ea53152b71a50567e28e8c9168e825a37f49"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SchurComplement.olean.private.hash",
+        "bytes": 16,
+        "sha256": "4626680bda41b5520d1385225036daa630bd496cf35dce0670b6a2f3cdf0bd49"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SchurComplement.olean.server",
+        "bytes": 16960,
+        "sha256": "f789bcac4b86ee6ab0831c01aa18b2836fa438f8e11e5050f7acfe560a917191"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SchurComplement.olean.server.hash",
+        "bytes": 16,
+        "sha256": "60edad07e4208536b14a41333e3ebdce0e4ba7b3c50a625d47c938241c222d9e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/SchurComplement.trace",
+        "bytes": 247,
+        "sha256": "06e98d0b7ecee2402c0e39c2ddf80f397e6f32ef85cbb9d2a16062642c02800d"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T11:51:57.053007+00:00",
+  "log_sha256": "4a6572b635b99b5821f837351acc9b7f4d7b591f405793c2cda533f3d7100442",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/MatrixFactorizationUnitPivot.olean",
+      "bytes": 466632,
+      "sha256": "8aaf97ec230065534b54d2868767620d0ece652ec817be6310ead47be710fcf8"
+    }
+  ]
+}

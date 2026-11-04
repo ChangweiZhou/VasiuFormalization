@@ -1,0 +1,85 @@
+{
+  "milestone": "M1522",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NativeTensorOperatorPairComparison.lean",
+  "source_sha256": "e27332102df0d0c3fb9118f4ecb51ecd7789e590cc13284662bf59e39319c45d",
+  "ta_matches_production_and_draft": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NativeTensorOperatorPairComparison.json",
+      "receipt_sha256": "6cdfd89fdecb31891345595d2034953d8746c8a4fede4226160ba151a0bff736",
+      "source_sha256": "e27332102df0d0c3fb9118f4ecb51ecd7789e590cc13284662bf59e39319c45d",
+      "log_sha256": "559d2b543b16b4987dfc844f1183a052f2a5f7d6e947acc0ac52348084f1f755",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T03:34:16.131408+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeTensorOperatorPairComparison.olean",
+          "bytes": 181928,
+          "sha256": "7ffebd9c5cf29e36470bfc4f404fdf95e4d1c94eed1eee01eb946311bf1bd6a8"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.NormalOriginalSourceTensorHodgeSemilinearExt": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeSemilinearExt.olean",
+            "bytes": 136120,
+            "sha256": "4bbc17c2a11fcd030ba7c2ff7f87a2203d4ca34b880cb026cf235b68349abb9a"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NativeTensorOperatorPairComparison-independent-20261104T033416Z.json",
+      "receipt_sha256": "70562561daea135506604ea0ca520794d982eebd6e2ab57dcc9ce82f5f191862",
+      "source_sha256": "c848031c3cd8ab0918b535c92d88c30048c4f16e241c4d1d70a6ae6909df5238",
+      "log_sha256": "b71df69112c03734f18e0e7212ab9049697330b4cb54b5c201241d8cc11618ec",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T03:34:17.565263+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NativeTensorOperatorPairComparison-original-consumer-20261104T033417Z.json",
+      "receipt_sha256": "eb204b6b695935303367209296a003c656cb85d387f59823432987bcf32b910f",
+      "source_sha256": "3e78566b7305324370c95241436e8e68cfd23058d3ac0483d6180c8760ab3f30",
+      "log_sha256": "aa563ba7d208ed4a80d3591d9648f13616862baa3f168ccda601798ba6a28212",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T03:34:19.337826+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declaration": "nativeTensorOperatorPair_comparison_of_readbacks",
+  "independent_universes": [
+    "uA",
+    "uB",
+    "uX",
+    "uY"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_consumer_unchanged_sha256": "3e78566b7305324370c95241436e8e68cfd23058d3ac0483d6180c8760ab3f30",
+  "scope": "Abstract native tensor pair compares with lower operators through E/EQ given original reductions and literal pure-generator readbacks.",
+  "premises": "Upper X/lower Y and QX/QY, original FX/DX/FY/DY, original R/RQ F/D squares, ambient/Hodge equivalences E/EQ with pure readbacks, arbitrary native pair with original pure readbacks.",
+  "desired_native_square_assumed": false,
+  "proof": "Both native semilinear composite equalities derived by M1506 generator extensionality.",
+  "native_actions": "Four canonical native tensor local instances; Hodge carrier actual image of tensor subtype, no tensor-Q identification.",
+  "not_assumed": [
+    "Coordinates",
+    "Surjective f",
+    "Tensor-Q injectivity",
+    "Flatness"
+  ],
+  "metadata_exclusion": false,
+  "caps_unchanged": true,
+  "reviewer_compiled": false,
+  "remaining": [
+    "Actual abstract-upper chosen specialization",
+    "Rejected concrete normal-lift comparison and unchanged consumer",
+    "Group association/classification"
+  ]
+}

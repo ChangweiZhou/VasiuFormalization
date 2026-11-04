@@ -1,0 +1,37 @@
+import took 1.46s
+typeclass inference of LinearOrder took 138ms
+VasiuICM.wittFiniteTargetWeakOriginal_nativeMorphism_identity_iff.{uK, uP} (p : ℕ) [Fact (Nat.Prime p)] (k : Type uK)
+  [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (P : Type uP) [AddCommGroup P]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P] :
+  let A := VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯;
+  let B := VasiuICM.wittFiniteTargetRestrictedSubring p k n hn;
+  let f := VasiuICM.wittFiniteTargetStepMap p k n hn;
+  let I := RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔ RingHom.ker f;
+  let σ := VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯;
+  let δA := VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp;
+  ∀ (Q : Submodule (↥A) P) (hIP : I • ⊤ ≤ Q) (hproj : Module.Projective (↥A ⧸ I) (P ⧸ Q)) (D : ↥Q →ₛₗ[σ] P)
+    (F : P →ₛₗ[σ] P) (hact : ∀ (a : ↥I) (v : P) (q : ↥Q), ↑q = ↑a • v → D q = δA a • F v)
+    (hspan : Submodule.span (↥A) (Set.range ⇑D) = ⊤),
+    have ops := VasiuICM.wittFiniteTargetEnlargedOriginal_tensorOperatorPair p k n hn hp P Q hIP hproj D F hact hspan;
+    have IsIdentityLift := fun uv =>
+      (∀ (q : ↥Q), ↑(uv.2 q) = uv.1 ↑q) ∧
+        (∀ (q : ↥Q), uv.1 (D q) = D (uv.2 q)) ∧
+          (∀ (v : P), uv.1 (F v) = F (uv.1 v)) ∧
+            VasiuICM.ringHomTensorMap (↥A) (↥B) f P P uv.1 = LinearMap.id ∧
+              ∃ (hu : ∀ (q : ↥Q), uv.1 ↑q ∈ Q),
+                VasiuICM.normalOriginalSourceTensorHodgeMorphism (↥A) (↥B) f P P Q Q uv.1 hu = LinearMap.id;
+    ∀ (uv : (P →ₗ[↥A] P) × (↥Q →ₗ[↥A] ↥Q)), IsIdentityLift uv ↔ uv = (LinearMap.id, LinearMap.id)
+'VasiuICM.wittFiniteTargetWeakOriginal_nativeMorphism_identity_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.1s
+cumulative profiling times:
+	elaboration 1.1s
+	import 1.46s
+	initialization 30.4ms
+	interpretation 166ms
+	linting 0.392ms
+	parsing 0.0877ms
+	typeclass inference 148ms

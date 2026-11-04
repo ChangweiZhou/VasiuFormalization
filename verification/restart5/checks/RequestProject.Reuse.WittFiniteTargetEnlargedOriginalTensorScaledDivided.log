@@ -1,0 +1,40 @@
+import took 1.34s
+elaboration took 195ms
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorScaledDivided.lean:34:5: warning: unused variable `heD`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorScaledDivided.lean:37:5: warning: unused variable `heF`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorScaledDivided.lean:54:4: warning: Try this: intro A B f I J σ τ δA δB Q r s e hc U D F heD heF hIJ hf
+typeclass inference of Semiring took 151ms
+typeclass inference of Semiring took 140ms
+typeclass inference of Module took 189ms
+typeclass inference of Semiring took 157ms
+typeclass inference of Semiring took 145ms
+typeclass inference of Module took 201ms
+typeclass inference of HSMul took 241ms
+typeclass inference of Module took 100ms
+let-to-have transformation took 114ms
+type checking took 263ms
+elaboration took 440ms
+cumulative profiling times:
+	.olean serialization 7.65ms
+	attribute application 0.0206ms
+	compilation (IR) 1.78ms
+	compilation (LCNF base) 3.18ms
+	compilation (LCNF mono) 1.01ms
+	elaboration 636ms
+	fix level params 2ms
+	import 1.34s
+	initialization 30.2ms
+	instantiate metavars 9.16ms
+	interpretation 175ms
+	let-to-have transformation 114ms
+	linting 3.73ms
+	parsing 3.11ms
+	process pre-definitions 4.5ms
+	share common exprs 6.69ms
+	tactic execution 84.9ms
+	type checking 263ms
+	typeclass inference 4.95s

@@ -1,0 +1,64 @@
+import took 1.41s
+/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalLiftChosenInverseComparisonOriginalTypeConsumer.lean:16:8: warning: unused variable `σ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalLiftChosenInverseComparisonOriginalTypeConsumer.lean:21:9: warning: unused variable `chosenComparisonUpperRing`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalLiftChosenInverseComparisonOriginalTypeConsumer.lean:22:9: warning: unused variable `chosenComparisonLowerRing`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalLiftChosenInverseComparisonOriginalTypeConsumer.lean:23:9: warning: unused variable `chosenComparisonNormalModule`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalLiftChosenInverseComparisonOriginalTypeConsumer.lean:24:9: warning: unused variable `chosenComparisonHodgeModule`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Semiring took 144ms
+typeclass inference of Semiring took 132ms
+typeclass inference of Module took 187ms
+typeclass inference of Module took 219ms
+typeclass inference of Semiring took 142ms
+typeclass inference of Semiring took 131ms
+typeclass inference of Module took 185ms
+typeclass inference of Semiring took 148ms
+typeclass inference of Semiring took 138ms
+typeclass inference of Module took 200ms
+typeclass inference of Semiring took 146ms
+typeclass inference of Semiring took 148ms
+typeclass inference of Module took 205ms
+typeclass inference of Semiring took 143ms
+typeclass inference of Semiring took 134ms
+typeclass inference of Module took 187ms
+typeclass inference of Semiring took 142ms
+typeclass inference of Semiring took 136ms
+typeclass inference of Module took 190ms
+typeclass inference of HSMul took 539ms
+typeclass inference of HSMul took 576ms
+typeclass inference of Semiring took 145ms
+typeclass inference of Semiring took 137ms
+typeclass inference of Module took 196ms
+typeclass inference of Semiring took 151ms
+typeclass inference of Semiring took 141ms
+typeclass inference of Module took 204ms
+typeclass inference of AddCommMonoid took 153ms
+typeclass inference of CoeFun took 157ms
+typeclass inference of CoeT took 205ms
+typeclass inference of CoeFun took 156ms
+typeclass inference of CoeFun took 158ms
+type checking took 575ms
+elaboration took 55.4s
+cumulative profiling times:
+	attribute application 0.0197ms
+	elaboration 55.4s
+	fix level params 3.83ms
+	import 1.41s
+	initialization 29.5ms
+	instantiate metavars 0.0368ms
+	interpretation 174ms
+	linting 6.1ms
+	parsing 4.57ms
+	process pre-definitions 49.4ms
+	share common exprs 17.9ms
+	type checking 575ms
+	typeclass inference 11.9s

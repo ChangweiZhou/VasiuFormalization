@@ -1,0 +1,80 @@
+import took 1.66s
+elaboration took 225ms
+elaboration took 232ms
+elaboration took 219ms
+elaboration took 222ms
+elaboration took 242ms
+elaboration took 272ms
+typeclass inference of Module took 111ms
+typeclass inference of Module took 102ms
+elaboration took 345ms
+RequestProject/Reuse/WittFiniteTargetEnlargedNormalCertificates.lean:31:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittFiniteTargetEnlargedNormal_quotient_finite_free`:
+  [Fintype l]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype l] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+typeclass inference of AddCommMonoid took 141ms
+typeclass inference of Semiring took 493ms
+typeclass inference of Semiring took 502ms
+typeclass inference of Module took 292ms
+typeclass inference of Module took 104ms
+elaboration took 9.47s
+RequestProject/Reuse/WittFiniteTargetEnlargedNormalCertificates.lean:37:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittFiniteTargetEnlargedNormal_scalar_mem`:
+  [Fintype l]
+  [Fintype t]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype l] [Fintype t] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+typeclass inference of AddCommMonoid took 154ms
+typeclass inference of Semiring took 512ms
+typeclass inference of Semiring took 495ms
+typeclass inference of Module took 281ms
+typeclass inference of Module took 107ms
+typeclass inference of HSMul took 647ms
+elaboration took 3.89s
+RequestProject/Reuse/WittFiniteTargetEnlargedNormalCertificates.lean:41:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittFiniteTargetEnlargedNormal_ideal_action`:
+  [Fintype l]
+  [Fintype t]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype l] [Fintype t] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+typeclass inference of Module took 106ms
+typeclass inference of HSMul took 640ms
+elaboration took 20.1s
+elaboration took 21.2s
+typeclass inference of Module took 112ms
+typeclass inference of Module took 118ms
+typeclass inference of Module took 114ms
+typeclass inference of Module took 118ms
+typeclass inference of AddCommMonoid took 106ms
+typeclass inference of Module took 135ms
+elaboration took 131ms
+typeclass inference of Module took 163ms
+typeclass inference of Module took 155ms
+typeclass inference of OfNat took 187ms
+typeclass inference of HSMul took 860ms
+type checking took 112ms
+elaboration took 9.76s
+cumulative profiling times:
+	.olean serialization 26.8ms
+	attribute application 1.7ms
+	compilation (IR) 30.3ms
+	compilation (LCNF base) 142ms
+	compilation (LCNF mono) 38.2ms
+	elaboration 66.5s
+	fix level params 4.3ms
+	import 1.66s
+	initialization 37ms
+	instantiate metavars 0.955ms
+	interpretation 403ms
+	let-to-have transformation 26.5ms
+	linting 18.7ms
+	parsing 7.03ms
+	process pre-definitions 97.3ms
+	share common exprs 24.4ms
+	tactic execution 14.9ms
+	type checking 577ms
+	typeclass inference 14.3s

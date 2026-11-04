@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T04:18:35.112820+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1525,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NormalOriginalSourceTensorInverseCoordinates"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalOriginalSourceTensorInverseCoordinates.lean",
+      "original_sha256": "fbf4ae67c50140e2c28e6fa3f4c0a00e93e7a5dcd75bb2e2d01bbdc21ec12915"
+    },
+    {
+      "path": "verification/restart5/M1526_NORMAL_ORIGINAL_SOURCE_TENSOR_INVERSE_COORDINATES_REVIEW.json",
+      "original_sha256": "25138be4685390ff693deb331d7c2884146bb7a811397778d44136e3f144252f"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1526.md",
+      "original_sha256": "473a0183029217112957d3d91dc9781301e108a7d3329a9140560a95e4d4d3ef"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorInverseCoordinates-independent-20261104T041746Z.json",
+      "original_sha256": "68df930e63b7920dcbbb07cacb4ffe1921d801554cb8ccf040b4a0a7912bd283"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorInverseCoordinates-independent-20261104T041746Z.log",
+      "original_sha256": "f481feae545235c713e2b890647f13c0cda866030cd90b4dbed52dd6da32b675"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorInverseCoordinates-original-consumer-20261104T041748Z.json",
+      "original_sha256": "1608ebcf63b709186b8a5f2c4ecc0c704d9c21f96084d5311492cf13119dfca4"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorInverseCoordinates-original-consumer-20261104T041748Z.log",
+      "original_sha256": "32cebb5269450bc726ba4b8dc4a7ed154d11fe9c31c365ba9cd4975f686a0714"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorInverseCoordinates.json",
+      "original_sha256": "a66a79340a5cf85fd7c8ba3549b4ba9ed31c3324840bde81ccc1879c19312234"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorInverseCoordinates.log",
+      "original_sha256": "eee3b2f773d500a77c8dc5bc88b359a4535d9dcb569646d60e009dad1ea46e36"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorInverseCoordinatesIndependent.lean",
+      "original_sha256": "ebebd0ef72754371863e19f09031dafc2452e97bc72fdd9e2292d8c7b257cbcb"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorInverseCoordinatesOriginalTypeConsumer.lean",
+      "original_sha256": "7b4e6061a8195b86f091123e51b348b811317559954bb0f097505e1ec6f44702"
+    }
+  ]
+}

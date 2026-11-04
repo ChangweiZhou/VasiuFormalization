@@ -1,0 +1,3 @@
+# M1590 — Actual original weak-window morphism lift
+
+Selects both complete full-S reconstruction tuples before arbitrary original morphisms. Internally discharges target forward-map injectivity and all native comparison/readback inputs, obtaining unique original Breuil map plus ambient and canonical Hodge naturality squares from original carrier and divided compatibility. Three independent universes, full unchanged consumer, all gates first try. Native quotient projectivity remains an explicit original weak-window hypothesis. Fixed-family identity/composition coherence and arbitrary-output retention remain separate.

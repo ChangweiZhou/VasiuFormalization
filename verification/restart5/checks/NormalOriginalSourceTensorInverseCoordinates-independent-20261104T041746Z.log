@@ -1,0 +1,31 @@
+import took 1.13s
+VasiuICM.normalOriginalSourceTensor_inverse_normalCoordinates.{uA, uB, uL, uT, uP} (A : Type uA) (B : Type uB)
+  [CommRing A] [CommRing B] (f : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type uL) (t : Type uT) [Fintype l]
+  [Fintype t] (P : Type uP) [AddCommGroup P] [Module A P] (Q : Submodule A P) (e : ((l → A) × (t → A)) ≃ₗ[A] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range) (hIJ : Ideal.comap f J = I)
+  (hf : Function.Surjective ⇑f) :
+  Submodule.comap (↑(VasiuICM.normalOriginalSourceBaseChange A B f l t P e).symm)
+      (VasiuICM.ringHomTensorMap A B f (↥Q) P Q.subtype).range =
+    (VasiuICM.idealNormalInclusion B J l t).range
+'VasiuICM.normalOriginalSourceTensor_inverse_normalCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 170ms
+VasiuICM.normalOriginalSourceTensor_inverse_hodgeEquiv.{uA, uB, uL, uT, uP} (A : Type uA) (B : Type uB) [CommRing A]
+  [CommRing B] (f : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type uL) (t : Type uT) [Fintype l] [Fintype t]
+  (P : Type uP) [AddCommGroup P] [Module A P] (Q : Submodule A P) (e : ((l → A) × (t → A)) ≃ₗ[A] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range) (hIJ : Ideal.comap f J = I)
+  (hf : Function.Surjective ⇑f) :
+  VasiuICM.normalCoordinateSubmoduleEquiv B (VasiuICM.ringHomTensorCarrier A B f P) J l t
+      (VasiuICM.ringHomTensorMap A B f (↥Q) P Q.subtype).range
+      (VasiuICM.normalOriginalSourceBaseChange A B f l t P e).symm ⋯ =
+    (VasiuICM.normalOriginalSourceTensorHodgeEquiv A B f I J l t P Q e hQ hIJ hf).symm
+'VasiuICM.normalOriginalSourceTensor_inverse_hodgeEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 169ms
+cumulative profiling times:
+	elaboration 340ms
+	import 1.13s
+	initialization 29.5ms
+	interpretation 123ms
+	linting 0.617ms
+	parsing 0.169ms

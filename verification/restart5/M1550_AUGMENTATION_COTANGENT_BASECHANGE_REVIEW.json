@@ -1,0 +1,232 @@
+{
+  "milestone": "M1550",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/SplitAugmentationCotangentBaseChange.lean",
+  "source_sha256": "b7cc26a92dddae780e5e529e7c5d6c1c303a4e66e860d823e73a5521058eae84",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SplitAugmentationCotangentBaseChange.json",
+      "receipt_sha256": "c2b9814be8461e70a8932b38ea2479e02147e1b328e98dcc93e620cf9ff58afc",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/SplitAugmentationCotangentBaseChange.lean",
+      "source_sha256": "b7cc26a92dddae780e5e529e7c5d6c1c303a4e66e860d823e73a5521058eae84",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SplitAugmentationCotangentBaseChange.log",
+      "log_sha256": "015bc2a6867e41de27f7676b3ec091a89db47bbe55b101e60f5b146ace62f605",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T10:43:48.158584+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/SplitAugmentationCotangentBaseChange.olean",
+          "bytes": 482120,
+          "sha256": "afe7b1a775dba6c03e0babd7fad64ae06808f650bd88cb9faaf260f3f28b6ee6"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Vasiu.SplitAugmentationConormal": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Vasiu/SplitAugmentationConormal.olean",
+            "bytes": 188232,
+            "sha256": "75db2e8714a077e6c6e810e43d1e1d2ab29f1aaa38efc2dbcc3be026c1749357"
+          }
+        ],
+        "RequestProject.Vasiu.SplitPrincipalAugmentationBaseChange": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Vasiu/SplitPrincipalAugmentationBaseChange.olean",
+            "bytes": 322752,
+            "sha256": "4f465c6e4112e94d157a8327124461bb3a42f3abb2c633e0860d203232ab3a86"
+          }
+        ],
+        "Mathlib.RingTheory.Kaehler.TensorProduct": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.ilean",
+            "bytes": 47726,
+            "sha256": "55c22a3de9a6d8aae54a9eee5ce9368e80de27b8f398287ca51e8b6878a4ef29"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.ilean.hash",
+            "bytes": 16,
+            "sha256": "31f8b61fb1e547e66ef18379f4d78de56b78c4877b84f00a61e1b0a957dde7e5"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.ir",
+            "bytes": 1216,
+            "sha256": "49f5745f08c221533f42ec7d53748d944485ac5191a30ce10c0dcff4ff6bd495"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.ir.hash",
+            "bytes": 16,
+            "sha256": "ad274ff9e0f6d6b9aaae20180dca2fbe20b2672a2142d5376c18dce21f981c2a"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.olean",
+            "bytes": 702840,
+            "sha256": "fd87d56928c4459f295166e28e0da7c61968fab800c9b8a57dddb40f613e831f"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.olean.hash",
+            "bytes": 16,
+            "sha256": "96627315fa3fb7e0a7e8ed53f05b502607c293b60bfc3de361b5e5db4b00a4ab"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.olean.private",
+            "bytes": 1862616,
+            "sha256": "b7ecd903f52e39fa40205a5eb1c943079ee0abe8be8444d6c6df1686ed7edb71"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.olean.private.hash",
+            "bytes": 16,
+            "sha256": "86575bff3622d55879dea1bd2e9cf33bf62b1ddb89acd88bc2f424d6e6330e1d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.olean.server",
+            "bytes": 10248,
+            "sha256": "a01ecedca195ac4fe2f52fba0d03e4937cff7676848cbf5a5f32e44a29f89491"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.olean.server.hash",
+            "bytes": 16,
+            "sha256": "a8fcdb5663ee2cf8a2c1682d06772677f302cc8a6dc9fd1cd984e69c67ed9549"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.trace",
+            "bytes": 247,
+            "sha256": "a2e870451e3fb64bcaa55606a1bbd2c926dd6685a04f57f903b10eb1a8b307f2"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SplitAugmentationCotangentBaseChange.olean",
+        "RequestProject/Reuse/SplitAugmentationCotangentBaseChange.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/augmentation-basechange-independent-20261104T104348Z.json",
+      "receipt_sha256": "8adbdbe1194bb39b2de4d55510819e0e8abd628a3ba88e420a0055e0884fb4a3",
+      "source": "/tmp/vasiu-arithmetic-base/SplitAugmentationCotangentBaseChangeIndependent.lean",
+      "source_sha256": "0204f987a0ffe91c4cfb4609fb82e4f79e91fe244a884d1a70ca9eeb3568127c",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/augmentation-basechange-independent-20261104T104348Z.log",
+      "log_sha256": "33a934982878cedb6cd2ca4a1ffd8b96db67e4049b6b0e5eb92c94215a2d2e75",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T10:43:50.162627+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/SplitAugmentationCotangentBaseChangeIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/augmentation-basechange-original-consumer-20261104T104350Z.json",
+      "receipt_sha256": "9b30be805793144db40a579723237213e824083a6b948de49e493e2455a2bad9",
+      "source": "/tmp/vasiu-arithmetic-base/SplitAugmentationCotangentBaseChangeOriginalConsumer.lean",
+      "source_sha256": "11269086bb43452dfb1e835f759fad484dfce381d798e538d74052d752f428ce",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/augmentation-basechange-original-consumer-20261104T104350Z.log",
+      "log_sha256": "8ea14634473a9fe5175aeff2359f1315e55ad903cc1508d362c92454de335fe9",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T10:43:52.030030+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/SplitAugmentationCotangentBaseChangeOriginalConsumer.lean"
+      ]
+    }
+  ],
+  "declarations": [
+    "VasiuICM.splitAugmentationCotangentBaseChange",
+    "VasiuICM.splitAugmentationCotangentBaseChange_tmul_toCotangent"
+  ],
+  "universes": [
+    "uR",
+    "uH",
+    "uS"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/SplitAugmentationCotangentBaseChangeOriginalConsumer.lean",
+  "consumer_sha256": "11269086bb43452dfb1e835f759fad484dfce381d798e538d74052d752f428ce",
+  "original_invalid_consumer": "/tmp/vasiu-arithmetic-base/SplitAugmentationCotangentBaseChangeOriginalConsumerInitial.lean",
+  "original_invalid_consumer_sha256": "c6b2f247ea9b2997ea000ab37cc5c17f3fed60e342f7c54a6097ce7b35447efc",
+  "consumer_statement_check": "Both complete declaration signatures match consumer examples literally; consumer uses independent Type* ring binders. Initial consumer changed only kernel-membership proof, exact reversal verified.",
+  "consumer_proof_delta": {
+    "before": "          rw [baseChangedPrincipalAugmentation_tmul, x.property, map_zero, mul_zero]",
+    "after": "          have hx : \u03b5 x.1 = 0 := x.property\n          rw [baseChangedPrincipalAugmentation_tmul, hx, map_zero, mul_zero]",
+    "meaning": "Same subtype value 1 tensor x and same equality endpoints. Typed hx converts epsilon.toRingHom x = 0 to epsilon x = 0; no hypothesis or action changes."
+  },
+  "scope": "For an arbitrary split augmentation epsilon:H -> Alg[R] R and arbitrary R-algebra S, construct S-linear equivalence S tensor[R] (ker epsilon).Cotangent with (ker epsilonS).Cotangent. epsilonS is actual baseChangedPrincipalAugmentation. Prove literal class formula s tensor [x] maps to s times [1 tensor x].",
+  "assumptions": [
+    "CommRing R,H,S",
+    "Algebra R H",
+    "Algebra R S",
+    "epsilon:H -> Alg[R] R"
+  ],
+  "construction": [
+    "Existing splitAugmentationConormalEquiv epsilon, baseChanged to S",
+    "cancelBaseChange H R S S Omega",
+    "inverse cancelBaseChange H T S S Omega",
+    "congr refl (tensorKaehlerEquiv R S H T)",
+    "inverse splitAugmentationConormalEquiv epsilonS"
+  ],
+  "canonical_actions": "T=S tensor[R] H; H on T is canonical includeRight/rightAlgebra, explicitly pinned as SMul/Module to avoid left-factor inference after introducing H on S. H on R is epsilon, H on S is algebraMap R S composed epsilon, T on S is epsilonS. Tensor self action is multiplication from existing canonical CommRing, with matching semiring projections and Semiring.toModule pinned.",
+  "tower_proof": "Actual epsilonS(1 tensor h)=algebraMap R S(epsilon h) from baseChangedPrincipalAugmentation_tmul, not a supplied compatibility premise.",
+  "readback_proof": "Explicit baseChange_tmul, conormal class readbacks, cancellation/symmetric cancellation, congr_tmul and tensorKaehlerEquiv_tmul_D; final epsilonS alias reduction and apply_symm_apply, then scalar tensor formula.",
+  "no_assumptions": [
+    "flatness",
+    "projectivity",
+    "finite generation",
+    "principal kernel",
+    "smoothness"
+  ],
+  "retained_failures": "Initial augmentation rewrite/kernel proof, right-action diamond, baseChange API arity, tensor self-module diamond, unreduced generator and final cancellation failures retained by parent stopped snapshots673-678/quarantine. Exact successful source hash above; failed intermediate axioms are not promoted.",
+  "repair_audits": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/SplitAugmentationCotangentBaseChangeRightActionAudit.json",
+      "sha256": "a3202d5fd0ce092dee5b74268d25121b9be1544523c5374c2662bdaae639cc6f"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/SplitAugmentationCotangentBaseChangeSelfActionAudit.json",
+      "sha256": "34a2132d89ad22883a92ce91ac4b994b64b4e0049afd956274d238e18116d83e"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/SplitAugmentationCotangentBaseChangeStagedReadbackAudit.json",
+      "sha256": "829ea1966825275e9e2b95ca7a8da55a2e2f77e634730223feae382a4f9259a2"
+    }
+  ],
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_private_aliases": false,
+  "new_axioms": false,
+  "not_claimed": "No group base-change identification, Dieudonne/window module, Frobenius/divided structure or classification. This is augmentation-specific composition/readback of existing equivalences, not a new generic Kahler base-change theorem.",
+  "audit": "All source/receipt/log/toolchain/output/dependency hashes checked; standard axioms and independent universe declarations checked; no Lean execution or production edit."
+}

@@ -1,0 +1,217 @@
+{
+  "milestone": "M1551",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/PrincipalNormalBreuilPair.lean",
+  "source_sha256": "5f2254df5462855a711dca731d6abc47ef26b7751060586098cc8401cd905b02",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.PrincipalNormalBreuilPair.json",
+      "receipt_sha256": "f18ac63fc878d50b4013d4199bc6452aec4df7d0e17cdbe61e7e0620fc366c4e",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/PrincipalNormalBreuilPair.lean",
+      "source_sha256": "5f2254df5462855a711dca731d6abc47ef26b7751060586098cc8401cd905b02",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.PrincipalNormalBreuilPair.log",
+      "log_sha256": "24b3c9101d9ee352601aacbc95e3b52a488626ecbd3cc9126d0db9c6984db1a7",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T10:49:45.101177+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/PrincipalNormalBreuilPair.olean",
+          "bytes": 263464,
+          "sha256": "a24c53fd7dea1324727372c7cfcb9a3f91fbe29edc53aa94deeb2bb373c25151"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.PrincipalNormalRepresentationInverse": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/PrincipalNormalRepresentationInverse.olean",
+            "bytes": 309280,
+            "sha256": "69de4548d061ff85a2930628957ac17a7138150324f879ff57cbe8701599adca"
+          }
+        ],
+        "Mathlib.LinearAlgebra.Quotient.Basic": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.ilean",
+            "bytes": 49531,
+            "sha256": "d9861a74a73ba915fd8c4477da1633fc9b0ed6cf3502513021b23ab167689df3"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.ilean.hash",
+            "bytes": 16,
+            "sha256": "0ac0efc56562c66429ceafb78d7a888148eb96579f2d99bbe53a4eeb2ce48d1c"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.ir",
+            "bytes": 23352,
+            "sha256": "605796704e6669326f5e53f836b622fc6f239c0cf951cb55f971093b9fb5b146"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.ir.hash",
+            "bytes": 16,
+            "sha256": "277773e3aaee0c5bcfad38c05384bb86cb41adc29884c1bb1f686454a37f5e23"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean",
+            "bytes": 696752,
+            "sha256": "d5267519449b25bb4d46d6eae3884d7e001c73a9dfc8519b0c3b925dddbd8d55"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean.hash",
+            "bytes": 16,
+            "sha256": "d7901e76782b07e6b89d855a1d94d82b44d11b43216d08f4b3ff4448a0223556"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean.private",
+            "bytes": 478496,
+            "sha256": "5da9b3d337fca091fd23d885b30711c9e87cddf23bc95721f71a3c4e0dc50cb3"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean.private.hash",
+            "bytes": 16,
+            "sha256": "bafc74bda06e56f7264bd0dd4bd35a6ec44fb939c20154dee444c0f627029961"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean.server",
+            "bytes": 20296,
+            "sha256": "7236e1b569eba818b1d20d01e4d02b5a443dd2782eb35b9862b7c15ea3fe6a63"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean.server.hash",
+            "bytes": 16,
+            "sha256": "495d2a37b2be6de61cefcf9990ceeaebd8611999901314b4e8c064e686006023"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.trace",
+            "bytes": 247,
+            "sha256": "872122676dd2e07053f05ef1eb350c6521770e2206a98899e0c4fdfd3e0822c0"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/PrincipalNormalBreuilPair.olean",
+        "RequestProject/Reuse/PrincipalNormalBreuilPair.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/principal-breuil-pair-independent-20261104T104945Z.json",
+      "receipt_sha256": "cddbce871c2aae5790668dc2f40a1f9bea58f47e407591ab451e06ba6bc11331",
+      "source": "/tmp/vasiu-arithmetic-base/PrincipalNormalBreuilPairIndependent.lean",
+      "source_sha256": "e6123b3c494dc0dce237874b63a1512c00961c0e345956eb776e022f268a7525",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/principal-breuil-pair-independent-20261104T104945Z.log",
+      "log_sha256": "9b1cf63f8ed7e1d67c76e347b1a20132e84ea2b360d81057a9546f5d17fc99fc",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T10:49:47.090174+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/PrincipalNormalBreuilPairIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/principal-breuil-pair-original-consumer-20261104T104947Z.json",
+      "receipt_sha256": "eefc13ad0bead9e95834631b6a967efce8f80aa48cbeda15604440d26635b61d",
+      "source": "/tmp/vasiu-arithmetic-base/PrincipalNormalBreuilPairOriginalTypeConsumer.lean",
+      "source_sha256": "35de8dbce9dc9de9d1076d56f870047f86dcad41d230df18f622a9d33ffd3b74",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/principal-breuil-pair-original-consumer-20261104T104947Z.log",
+      "log_sha256": "b9ba1b791a0893d9f49b4dbd105fcb1be3923440cb197341f5b5b342584566b9",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T10:49:48.894665+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/PrincipalNormalBreuilPairOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "VasiuICM.principalNormalOperators_exists_breuilPair",
+  "universes": [
+    "uA",
+    "uL",
+    "uT",
+    "uI"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/PrincipalNormalBreuilPairOriginalTypeConsumer.lean",
+  "consumer_sha256": "35de8dbce9dc9de9d1076d56f870047f86dcad41d230df18f622a9d33ffd3b74",
+  "consumer_unchanged": true,
+  "full_statement_check": "Verbatim complete statement equality after four independent universe-name to Type* substitutions.",
+  "inputs": [
+    "CommRing A",
+    "A-modules L,T with AddCommGroup",
+    "E:A and ring endomorphism sigma",
+    "IsSMulRegular T E",
+    "actual PrincipalNormalOperators A L T E sigma",
+    "finite-indexed basis b of L product T"
+  ],
+  "construction": {
+    "U": "principalNormalRepresentationLinearEquiv from actual O.divided, its image-span law, finite basis and regularity",
+    "j": "principalNormalMap z=(z.1,E smul z.2)",
+    "c": "actual linear map z=(E smul z.1,z.2)",
+    "phi": "U.symm.toLinearMap.comp j",
+    "psi": "c.comp U.toLinearMap"
+  },
+  "proved": [
+    "psi.comp phi = E smul identity on L product T",
+    "phi.comp psi = E smul identity on literal Frobenius-twisted tensor carrier",
+    "phi injective, from j regularity and inverse-equivalence injectivity",
+    "E annihilates every class of literal tensor carrier quotient by range phi",
+    "phi of inverse actual principalNormalCoordinateEquiv(q) equals U.symm of literal q.val"
+  ],
+  "proof_details": "Both products reduce to j*c=c*j=E id and linear-equivalence inverse cancellation. Cokernel proof takes an actual quotient representative w; E*w=phi(psi w) lies in the range. Q readback follows from the same coordinate equivalence apply_symm_apply, not an assumed comparison.",
+  "scope": "Forward principal-normal window-to-Breuil operator construction toward Lau8.2. Finite basis is input; no desired operator/product/injectivity/cokernel premise.",
+  "repair": {
+    "old_source": "/tmp/vasiu-arithmetic-base/PrincipalNormalBreuilPairInitialCandidate.lean",
+    "old_source_sha256": "85ac5b0b260d9a2a2b2b69d4c97be7e11908fb5a024312af9dea42db4b4b39f6",
+    "before": "    apply Submodule.Quotient.mk_eq_zero.mpr",
+    "after": "    apply (Submodule.Quotient.mk_eq_zero (LinearMap.range \u03c6)).mpr",
+    "exact_reversal_verified": true,
+    "meaning": "Supply explicit range submodule argument required by installed mk_eq_zero API. No mathematical change."
+  },
+  "not_claimed": [
+    "Group-to-window association",
+    "Reverse Lau8.2",
+    "Finite-flat group classification",
+    "Isogeny cokernel descent",
+    "Any archival donor rechecked by this result"
+  ],
+  "archival_status": "Initial draft audit inspected extracted READONLY_NOT_RUNTIME5_RECHECKED source names/content; no matching construction found there. No archival donor used. Absence not asserted for all historical archives.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_private_aliases": false,
+  "new_axioms": false,
+  "audit": "Hash-verified all current source, receipts, logs, Lean binary, outputs and dependencies; independent universe/axiom and full consumer checks; no compiler execution or production edits."
+}

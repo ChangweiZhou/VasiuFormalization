@@ -1,0 +1,36 @@
+import took 1.6s
+.olean serialization took 176ms
+RequestProject/Reuse/WittBreuilRoundTripInverseSquares.lean:15:21: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittBreuilRoundTripInverseSquares.lean:19:7: warning: unused variable `ht`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module.Flat took 108ms
+tactic execution of Lean.Parser.Tactic.obtain took 357ms
+typeclass inference of Module.Flat took 108ms
+tactic execution of Lean.Parser.Tactic.refine took 118ms
+tactic execution of Lean.Parser.Tactic.exact took 189ms
+instantiate metavars took 372ms
+let-to-have transformation took 102ms
+type checking took 288ms
+elaboration took 590ms
+'VasiuICM.wittBreuil_exists_roundTripInverseSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.03s
+cumulative profiling times:
+	.olean serialization 176ms
+	attribute application 0.0169ms
+	elaboration 1.62s
+	fix level params 13ms
+	import 1.6s
+	initialization 29.7ms
+	instantiate metavars 372ms
+	interpretation 208ms
+	let-to-have transformation 102ms
+	linting 5.32ms
+	parsing 4.42ms
+	process pre-definitions 20.6ms
+	share common exprs 24.8ms
+	tactic execution 942ms
+	type checking 288ms
+	typeclass inference 1.64s

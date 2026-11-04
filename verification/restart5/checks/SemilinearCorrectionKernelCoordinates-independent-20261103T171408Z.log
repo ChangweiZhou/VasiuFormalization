@@ -1,0 +1,30 @@
+import took 1.73s
+VasiuICM.semilinearCorrection_basis_mem.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (M : Type u_2) (N : Type u_3) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module A N] {ι : Type u_4}
+  {κ : Type u_5} [Fintype ι] [Fintype κ] (b : Module.Basis ι A M) (c : Module.Basis κ A N) (Ψ : M →ₛₗ[σ] M)
+  (hΨ : Submodule.span A (Set.range ⇑Ψ) = ⊤) (η : M →ₛₗ[σ] N) (K : Ideal A) (hη : ∀ (v : M), η v ∈ K • ⊤) (j : ι)
+  (i : κ) : (c.repr ((VasiuICM.semilinearLinearizationCorrection A σ M N b Ψ hΨ η) (b j))) i ∈ K
+'VasiuICM.semilinearCorrection_basis_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 366ms
+VasiuICM.semilinearCorrectionKernelCoordinates.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (M : Type u_2) (N : Type u_3) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module A N] {ι : Type u_4}
+  {κ : Type u_5} [Fintype ι] [Fintype κ] (b : Module.Basis ι A M) (c : Module.Basis κ A N) (Ψ : M →ₛₗ[σ] M)
+  (hΨ : Submodule.span A (Set.range ⇑Ψ) = ⊤) (η : M →ₛₗ[σ] N) (K : Ideal A) (hη : ∀ (v : M), η v ∈ K • ⊤) : ι × κ → ↥K
+'VasiuICM.semilinearCorrectionKernelCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 393ms
+VasiuICM.semilinearCorrectionKernelCoordinates_coe.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (M : Type u_2) (N : Type u_3) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module A N] {ι : Type u_4}
+  {κ : Type u_5} [Fintype ι] [Fintype κ] (b : Module.Basis ι A M) (c : Module.Basis κ A N) (Ψ : M →ₛₗ[σ] M)
+  (hΨ : Submodule.span A (Set.range ⇑Ψ) = ⊤) (η : M →ₛₗ[σ] N) (K : Ideal A) (hη : ∀ (v : M), η v ∈ K • ⊤) (j : ι)
+  (i : κ) :
+  ↑(VasiuICM.semilinearCorrectionKernelCoordinates A σ M N b c Ψ hΨ η K hη (j, i)) =
+    (c.repr ((VasiuICM.semilinearLinearizationCorrection A σ M N b Ψ hΨ η) (b j))) i
+'VasiuICM.semilinearCorrectionKernelCoordinates_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 348ms
+cumulative profiling times:
+	elaboration 1.11s
+	import 1.73s
+	initialization 45ms
+	interpretation 198ms
+	linting 1.37ms
+	parsing 0.321ms

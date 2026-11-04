@@ -1,0 +1,30 @@
+{
+  "start_utc": "2026-11-04T15:33:56.542858+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/sources/verification/restart5/probes/WittFinTwoRelationNotSquareIndependent.lean",
+  "source_sha256": "b434e5aa7eac8f29dbb6a798db3890e397c0d7c73ec1015bbcd5ac9dfed95238",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart5/probes/WittFinTwoRelationNotSquareIndependent.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFinTwoRelationNotSquare": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/WittFinTwoRelationNotSquare.olean",
+      "sha256": "913c05cb927a84068775807b5197fff3fa680a745496a94e0d4ad6482257049d"
+    }
+  },
+  "kind": "independent_or_original_consumer",
+  "purpose": "User-requested obsolete-comment removal, unchanged code tokens",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T15:33:58.670831+00:00",
+  "log_sha256": "37e8cc1fab6971a20cb17033bf16e732d44b025c0601ef8111a361504fe5b080"
+}

@@ -1,0 +1,5 @@
+import RequestProject.Reuse.IdealNormalCanonicalReductionSquares
+#check VasiuICM.idealNormalCanonicalReduction_divided
+#print axioms VasiuICM.idealNormalCanonicalReduction_divided
+#check VasiuICM.idealNormalCanonicalReduction_frobenius
+#print axioms VasiuICM.idealNormalCanonicalReduction_frobenius

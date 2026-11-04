@@ -1,0 +1,34 @@
+import took 1.63s
+elaboration took 220ms
+RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismIdentity.lean:32:8: warning: unused variable `ops`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module took 116ms
+tactic execution of Lean.Parser.Tactic.refine took 334ms
+typeclass inference of Module took 118ms
+tactic execution of Lean.Parser.Tactic.refine took 360ms
+typeclass inference of Module took 205ms
+tactic execution of Lean.Parser.Tactic.exact took 250ms
+let-to-have transformation took 141ms
+type checking took 396ms
+elaboration took 430ms
+cumulative profiling times:
+	.olean serialization 9.58ms
+	attribute application 0.0232ms
+	compilation (IR) 1.42ms
+	compilation (LCNF base) 3.71ms
+	compilation (LCNF mono) 0.951ms
+	elaboration 650ms
+	fix level params 3.92ms
+	import 1.63s
+	initialization 31.4ms
+	instantiate metavars 72.4ms
+	interpretation 212ms
+	let-to-have transformation 141ms
+	linting 3.86ms
+	parsing 5.17ms
+	process pre-definitions 7.65ms
+	share common exprs 16.3ms
+	tactic execution 1.13s
+	type checking 396ms
+	typeclass inference 4.7s

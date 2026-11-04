@@ -1,0 +1,146 @@
+{
+  "milestone": "M1575",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittBreuilRoundTripInverseSquares.lean",
+  "source_sha256": "19a34fa9034b8d5abb744d07ebd7594aac6f97cd9534511349ab7bb64317a2ca",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittBreuilRoundTripInverseSquares.json",
+      "receipt_sha256": "c424d010bd90aaa2973cf75099a8e94f2afe818e35edb2fcb0a46f660424a1b4",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittBreuilRoundTripInverseSquares.lean",
+      "source_sha256": "19a34fa9034b8d5abb744d07ebd7594aac6f97cd9534511349ab7bb64317a2ca",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittBreuilRoundTripInverseSquares.log",
+      "log_sha256": "92f370ff12bc101cd7908a9f4dc8a1206d0ffcf25201678e5a6a6c7e841ad78d",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:21:12.074532+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittBreuilRoundTripInverseSquares.olean",
+          "bytes": 2598384,
+          "sha256": "87370283ecbcea122df5efaf751ac5fee4ca3dea0d177a5ac81ad625444c56cf"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WittBreuilRoundTripPairSquares": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittBreuilRoundTripPairSquares.olean",
+            "bytes": 2032192,
+            "sha256": "e912b32742c11dc59bdee4a67e18ed27bdcf8f47ba208485d8e623cb12f57b5c"
+          }
+        ],
+        "RequestProject.Reuse.BreuilPairInverseComparison": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilPairInverseComparison.olean",
+            "bytes": 186208,
+            "sha256": "d3a60cb589416467e2f5502ae9bedf31e7691d53a149542679156e42b48c3ae8"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittBreuilRoundTripInverseSquares.olean",
+        "RequestProject/Reuse/WittBreuilRoundTripInverseSquares.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-roundtrip-inverse-independent-20261104T132112Z.json",
+      "receipt_sha256": "269414b448e819a6bcec1691886be3680badcfa1e45307eea8a0a729ee33cd63",
+      "source": "/tmp/vasiu-arithmetic-base/WittBreuilRoundTripInverseSquaresIndependent.lean",
+      "source_sha256": "30831fcd35246a731a0c0f8a02aba2b967ffb453a4db8ca8e2b2a1c1accdf868",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-roundtrip-inverse-independent-20261104T132112Z.log",
+      "log_sha256": "78ed1845a0326619d392eb74bb6ed8d4dcda2f6f5820970cfc3eb8fd19222056",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:21:14.782409+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittBreuilRoundTripInverseSquaresIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-roundtrip-inverse-original-consumer-20261104T132114Z.json",
+      "receipt_sha256": "2d23f9cd350f504bea305ec4f16751f4df005289d7410c4b13c305a2d5e69010",
+      "source": "/tmp/vasiu-arithmetic-base/WittBreuilRoundTripInverseSquaresOriginalTypeConsumer.lean",
+      "source_sha256": "85e30ee2d424591c315cf4b215d8cde2a3ee94211b33110ed377675ece35af7c",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-roundtrip-inverse-original-consumer-20261104T132114Z.log",
+      "log_sha256": "8a7093b2fa4934d192bba9dbddc2d520030cac98de5389111ba0dc17b738b7fc",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:21:18.368932+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittBreuilRoundTripInverseSquaresOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "VasiuICM.wittBreuil_exists_roundTripInverseSquares",
+  "universes": [
+    "uK",
+    "uQ",
+    "uI"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/WittBreuilRoundTripInverseSquaresOriginalTypeConsumer.lean",
+  "consumer_sha256": "85e30ee2d424591c315cf4b215d8cde2a3ee94211b33110ed377675ece35af7c",
+  "consumer_unchanged": true,
+  "full_original_type_verified": true,
+  "draft_audit": "/tmp/vasiu-arithmetic-base/WittBreuilRoundTripInverseSquaresAuditUncompiled.json",
+  "draft_audit_sha256": "1b1180eefae47631b768fd9e12ea6118ae5adf635080ee9661d423310823b090",
+  "inputs": "Prime p, perfect characteristic-p field k, actual full S, E=p-X0 and Witt Frobenius sigma; independent finite-basis Q and basis index; arbitrary native Breuil phi with actual quotient E-torsion. No comparison-square or inverse-map premise.",
+  "same_tuple": "One invocation of M1573 produces r/s/e/U/O/a, original psi and all retained O/readback/forward-product/forward-square data. The literal same basis-defined Ulin and c=(E first,second) define phiForward and psiForward. No new coordinate choice.",
+  "inverse_proof": "Apply checked breuilPair_inverseComparison to actual V,Q,a, literal phiForward/psiForward and original phi/psi. Its two forward-square assumptions are discharged by M1573 results, not exposed as new hypotheses.",
+  "tensor_inverses": "a-sigma is native tensor map of a; b-sigma is native tensor map of a.symm. Both composites equal explicitly typed identities on their respective native tensor carriers.",
+  "squares": [
+    "a-sigma(phiForward v)=phi(a v)",
+    "a(psiForward z)=psi(a-sigma z)",
+    "b-sigma(phi q)=phiForward(a.symm q)",
+    "a.symm(psi z)=psiForward(b-sigma z)"
+  ],
+  "retained_data": "Actual O Frobenius/divided readbacks, phi(a v)=e(j v), e composed Ulin=a-sigma, and both original phi/psi E-identity products.",
+  "native_actions": "Coordinate product and original Q carriers remain distinct; canonical ringHomTensorAddCommGroup and ringHomTensorTargetModule on each side are unchanged.",
+  "not_claimed": [
+    "Equality of separate coordinate choices",
+    "Naturality or functor inverse laws",
+    "Category equivalence",
+    "Group/Dieudonne realization"
+  ],
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "audit": "Read-only exact receipt/source/log/compiler/output/dependency hash verification, unchanged full-Type consumer and three-universe standard-axiom inventory. No compiler/source edits."
+}

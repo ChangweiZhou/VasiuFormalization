@@ -1,0 +1,36 @@
+import took 1.29s
+VasiuICM.localBreuilCokernel_exists_nativeResidueBasis.{uA, uQ, uI} (A : Type uA) [CommRing.{uA} A] [IsDomain.{uA} A]
+  [IsLocalRing.{uA} A] (Q : Type uQ) [AddCommGroup.{uQ} Q] [Module.{uA, uQ} A Q] (ι : Type uI)
+  (b : Module.Basis.{uI, uA, uQ} ι A Q) [Finite.{uI + 1} ι] (E : A)
+  (hE : E ∉ HPow.hPow.{uA, 0, uA} (IsLocalRing.maximalIdeal.{uA} A) 2) (σ : RingHom.{uA, uA} A A)
+  (φ : LinearMap.{uA, uA, uQ, max uQ uA} (RingHom.id.{uA} A) Q (VasiuICM.ringHomTensorCarrier.{uA, uA, uQ} A A σ Q))
+  (ht :
+    Module.IsTorsionBy.{uA, max (max uA uQ) uQ uA} A
+      (HasQuotient.Quotient.{max uQ uA, max uA uQ} (VasiuICM.ringHomTensorCarrier.{uA, uA, uQ} A A σ Q)
+        (LinearMap.range.{uA, uA, uQ, max uA uQ} φ))
+      E) :
+  ∃ r,
+    And
+      (Nonempty.{max (max ((max (max uA uQ) uQ uA) + 1) (uA + 1)) 1}
+        (Module.Basis.{0, uA, max (max uA uQ) uQ uA} (Fin r)
+          (HasQuotient.Quotient.{uA, uA} A (Ideal.span.{uA} (singleton.{uA, uA} E)))
+          (HasQuotient.Quotient.{max uQ uA, max uA uQ} (VasiuICM.ringHomTensorCarrier.{uA, uA, uQ} A A σ Q)
+            (LinearMap.range.{uA, uA, uQ, max uA uQ} φ))))
+      (And
+        (Module.Finite.{uA, max (max uA uQ) uQ uA}
+          (HasQuotient.Quotient.{uA, uA} A (Ideal.span.{uA} (singleton.{uA, uA} E)))
+          (HasQuotient.Quotient.{max uQ uA, max uA uQ} (VasiuICM.ringHomTensorCarrier.{uA, uA, uQ} A A σ Q)
+            (LinearMap.range.{uA, uA, uQ, max uA uQ} φ)))
+        (Module.Free.{uA, max (max uA uQ) uQ uA}
+          (HasQuotient.Quotient.{uA, uA} A (Ideal.span.{uA} (singleton.{uA, uA} E)))
+          (HasQuotient.Quotient.{max uQ uA, max uA uQ} (VasiuICM.ringHomTensorCarrier.{uA, uA, uQ} A A σ Q)
+            (LinearMap.range.{uA, uA, uQ, max uA uQ} φ))))
+'VasiuICM.localBreuilCokernel_exists_nativeResidueBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 463ms
+cumulative profiling times:
+	elaboration 463ms
+	import 1.29s
+	initialization 29.3ms
+	interpretation 132ms
+	linting 0.461ms
+	parsing 0.1ms

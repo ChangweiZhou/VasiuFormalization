@@ -1,0 +1,117 @@
+{
+  "milestone": "M1504",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceTensorMorphismSquares.lean",
+  "source_sha256": "b05750629b8be48195beccb2471dfa89a820059892bd8dba319228f0c61c3b37",
+  "ta_matches_production_and_original_draft": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceTensorMorphismSquares.json",
+      "receipt_sha256": "daaecc0d6e43a739c253e81d8758d0200052da65bbf0c0cbbe6df98e78241156",
+      "source_sha256": "b05750629b8be48195beccb2471dfa89a820059892bd8dba319228f0c61c3b37",
+      "log_sha256": "80052864cdc96ebbc353590bb12c6e67e321ffb5d6939905595057005e4b3e5a",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:23:18.216276+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorMorphismSquares.olean",
+          "bytes": 680896,
+          "sha256": "20f56a61c413b6d5a09f06f38a5165e879684d6beacd282bd5a5d1bbaad68e7a"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.NormalOriginalSourceTensorMorphismIntertwining": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorMorphismIntertwining.olean",
+            "bytes": 186192,
+            "sha256": "4f01bf05dcb75f09b42c6caffa1fa6355a30ebf79e0ccf499a93e447d3f0e1e6"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalSourceTensorHodgeMorphism": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeMorphism.olean",
+            "bytes": 265656,
+            "sha256": "1f36f3f4dd8569e2ebe86ff4e6a2697ba77393ecc8fd1ad90d2b4f4b3e79d74a"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalSourceTensorHodgeCompatibility": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeCompatibility.olean",
+            "bytes": 112928,
+            "sha256": "f93ea8b3afa30080478caaf9681ae980e2a12b56c423786db42a4cfc7e5c9a7d"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalSourceMorphismSquares": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceMorphismSquares.olean",
+            "bytes": 645248,
+            "sha256": "ac1bd455af261a7de419c3af65b72e0e34d559fea91b03ff5a022ba1088ffbe1"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorMorphismSquares-independent-20261104T002318Z.json",
+      "receipt_sha256": "44fa967a0b426a75328a481c2d11144d6c7493ac0d013c0e27f1a5bd59a29ac3",
+      "source_sha256": "92842c4b4674ac139b1a4f195497c556c61f6094d34fefc6a741d5ffe270df04",
+      "log_sha256": "f68eb3cfb2dec5c84577dac8719fbd87bda17aa65e65ded373d9fd8f898e2000",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:23:20.152259+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/native-tensor-morphism-squares-original-consumer-20261104T002320Z.json",
+      "receipt_sha256": "6c879729436a0136746c8c2a7078f2a8b8e421e6a114e4ce3bd9b508acea85d2",
+      "source_sha256": "fe5453bf2a80b37141c1f5f14b558cde4918fc73b484e7b57b8251295d515641",
+      "log_sha256": "05851f08da59efe94ac7c028c89f8a0e5e6d45f1ee8a19a71809a77256c5ddaa",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:23:22.857499+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declarations": [
+    "normalOriginalSourceTensorHodgeMorphism_intertwining",
+    "normalOriginalSourceTensorMorphism_divided_square",
+    "normalOriginalSourceTensorMorphism_frobenius_square"
+  ],
+  "independent_universes": [
+    "uA",
+    "uB",
+    "uL",
+    "uT",
+    "uL2",
+    "uT2",
+    "uP",
+    "uP2"
+  ],
+  "axioms_each": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_consumer_unchanged_sha256": "fe5453bf2a80b37141c1f5f14b558cde4918fc73b484e7b57b8251295d515641",
+  "scope": "Native Hodge-morphism intertwining and concrete native divided/Frobenius operator squares.",
+  "explicit_premises": [
+    "Both source normal coordinates and automorphisms",
+    "Surjective f and exact ideal preimage",
+    "Original source-to-normal D/F reduction readbacks",
+    "Original linear g preserving Q",
+    "Original gq coe=g and gD=Dprime gq",
+    "Original gF=Fprime g"
+  ],
+  "not_assumed": [
+    "Desired native operator squares",
+    "Tensor Q injectivity",
+    "Flatness"
+  ],
+  "remaining": [
+    "Actual two-produced-tuple specialization discharging reduction readbacks",
+    "Coordinate-choice independence",
+    "Group association/classification"
+  ],
+  "metadata_exclusion": false,
+  "caps_unchanged": true,
+  "reviewer_compiled": false
+}

@@ -1,0 +1,31 @@
+import took 1.48s
+elaboration took 215ms
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenCertificates.lean:67:4: warning: Try this: intro hproj D F hact hD B f τ J δB
+typeclass inference of HSMul took 240ms
+typeclass inference of HSMul took 184ms
+typeclass inference of AddCommMonoid took 102ms
+tactic execution of Lean.Parser.Tactic.apply took 435ms
+tactic execution of Lean.Parser.Tactic.exact took 588ms
+let-to-have transformation took 230ms
+type checking took 240ms
+elaboration took 1.01s
+cumulative profiling times:
+	.olean serialization 9.31ms
+	attribute application 0.0212ms
+	compilation (IR) 1.46ms
+	compilation (LCNF base) 2.84ms
+	compilation (LCNF mono) 0.957ms
+	elaboration 1.22s
+	fix level params 2.24ms
+	import 1.48s
+	initialization 33ms
+	instantiate metavars 6.24ms
+	interpretation 198ms
+	let-to-have transformation 230ms
+	linting 3.49ms
+	parsing 4.9ms
+	process pre-definitions 4.57ms
+	share common exprs 11ms
+	tactic execution 1.11s
+	type checking 240ms
+	typeclass inference 5.56s

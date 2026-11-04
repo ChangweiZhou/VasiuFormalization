@@ -1,0 +1,13 @@
+import took 1.42s
+VasiuICM.basisLinearCoordinate_sum.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (N : Type u_2) [AddCommGroup N]
+  [Module A N] {ι : Type u_3} [Fintype ι] (b : Module.Basis ι A N) (f : N →ₗ[A] N) (v : N) (i : ι) :
+  (b.repr (f v)) i = ∑ r, (b.repr v) r * (b.repr (f (b r))) i
+'VasiuICM.basisLinearCoordinate_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 124ms
+cumulative profiling times:
+	elaboration 124ms
+	import 1.42s
+	initialization 46.3ms
+	interpretation 173ms
+	linting 0.448ms
+	parsing 0.1ms

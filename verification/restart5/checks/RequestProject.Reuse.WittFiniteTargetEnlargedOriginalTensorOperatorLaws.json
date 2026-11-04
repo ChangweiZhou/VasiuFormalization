@@ -1,0 +1,106 @@
+{
+  "module": "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorOperatorLaws",
+  "start_utc": "2026-11-03T23:52:07.704323+00:00",
+  "source_sha256": "eedbc3fda093bd1369215ddcedd6166141a8336d294ce7f5d512950526fbd79b",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorOperatorLaws.olean",
+    "RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorOperatorLaws.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.NormalOriginalSourceTensorHodgeIdealContainment": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeIdealContainment.olean",
+        "bytes": 157208,
+        "sha256": "2f0d30127172c6fd1d5d0a64ab3e78b6c29f1081ca8ce9fe8a949e72991647a2"
+      }
+    ],
+    "RequestProject.Reuse.NormalOriginalSourceTensorOperatorAction": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOperatorAction.olean",
+        "bytes": 182120,
+        "sha256": "d9360d91ef33d2a39f632ace8278ec9d80ae1f3c07c25466a7fc1d386e21fe18"
+      }
+    ],
+    "RequestProject.Reuse.NormalOriginalSourceTensorOperatorGeneration": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOperatorGeneration.olean",
+        "bytes": 382968,
+        "sha256": "68017ccd220b0e50f01b5e0c4080b49976eb804754bfdefb3846c3d1478f3ec0"
+      }
+    ],
+    "RequestProject.Reuse.WittFiniteTargetDividedReadbacks": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetDividedReadbacks.olean",
+        "bytes": 673200,
+        "sha256": "8a30ce8d6e6e8677f459b9b95f05d5177f28423ce00b53e971f4adc7e9483004"
+      }
+    ],
+    "RequestProject.Reuse.SemilinearMapSmulFromEq": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/SemilinearMapSmulFromEq.olean",
+        "bytes": 55712,
+        "sha256": "02660d31f4eb6cda9df915d2fd495ecfb9de78f744a06772f0458749d426f77b"
+      }
+    ],
+    "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalNormalOperators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalNormalOperators.olean",
+        "bytes": 325424,
+        "sha256": "d23a34b4fc42159c2af3ee7769ca8971d08c4958a5304bdb22907109116f4693"
+      }
+    ],
+    "RequestProject.Reuse.NormalOriginalSourceTensorOperators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOperators.olean",
+        "bytes": 477376,
+        "sha256": "615e98d5ee3933b267d18a408a169711848e7021159a2d8e0781e8984e5d22c9"
+      }
+    ],
+    "RequestProject.Reuse.WittFiniteTargetEnlargedStepDivided": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedStepDivided.olean",
+        "bytes": 754824,
+        "sha256": "539aee9b0264f75c87c40bc7d71780b9a02d6320c1ad93f8176560c569c43c90"
+      }
+    ],
+    "RequestProject.Reuse.WittFiniteTargetEnlargedKernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedKernel.olean",
+        "bytes": 410872,
+        "sha256": "839d727e488e7e233db398a03b7c1ad5be550bc6e5953227b18b00bee2849ad3"
+      }
+    ],
+    "RequestProject.Reuse.WittFiniteTargetStepReadbacks": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetStepReadbacks.olean",
+        "bytes": 609344,
+        "sha256": "207e963ae57070d396655a928f183aa1311d74e2755a69e3c2b1bd48bbb5077a"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T23:52:20.938070+00:00",
+  "log_sha256": "bbd0b4fa0d020935114b25405f2c2dc702b19939088fd593eb6ef1d14ae04df8",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorOperatorLaws.olean",
+      "bytes": 1642360,
+      "sha256": "56ac80953cd0be907e2e858397d357c5ced91f71d288878ea604c6fee3e7b598"
+    }
+  ]
+}

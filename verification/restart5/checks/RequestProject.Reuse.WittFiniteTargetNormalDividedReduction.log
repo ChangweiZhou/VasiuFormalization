@@ -1,0 +1,29 @@
+import took 2.07s
+elaboration took 260ms
+typeclass inference of Module took 111ms
+typeclass inference of Semiring took 183ms
+typeclass inference of Semiring took 168ms
+typeclass inference of Module took 261ms
+typeclass inference of Module took 133ms
+type checking took 238ms
+elaboration took 12.6s
+cumulative profiling times:
+	.olean serialization 14.9ms
+	attribute application 0.628ms
+	compilation (IR) 9.97ms
+	compilation (LCNF base) 51.2ms
+	compilation (LCNF mono) 11.3ms
+	elaboration 12.9s
+	fix level params 1.61ms
+	import 2.07s
+	initialization 41.8ms
+	instantiate metavars 3.92ms
+	interpretation 286ms
+	let-to-have transformation 78.9ms
+	linting 5.77ms
+	parsing 5.48ms
+	process pre-definitions 31.1ms
+	share common exprs 5.36ms
+	tactic execution 93ms
+	type checking 240ms
+	typeclass inference 1.9s

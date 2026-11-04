@@ -1,0 +1,128 @@
+{
+  "milestone": "M1548",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/GroupAugmentationCotangentTorsion.lean",
+  "source_sha256": "4283124c0e8c3163a4f88a44d2c9bc484101662cc14c3a6d340ed07402c422bd",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.GroupAugmentationCotangentTorsion.json",
+      "receipt_sha256": "c32cf5148fef2a3f446894d3072026853b8e761cd550040e799ca504969a5a89",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/GroupAugmentationCotangentTorsion.lean",
+      "source_sha256": "4283124c0e8c3163a4f88a44d2c9bc484101662cc14c3a6d340ed07402c422bd",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.GroupAugmentationCotangentTorsion.log",
+      "log_sha256": "a492d6df1be1cecc78c09178b7076a5ef691ac5d41fb8484eb0a31621f60b4ed",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T10:16:11.061930+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/GroupAugmentationCotangentTorsion.olean",
+          "bytes": 295480,
+          "sha256": "9f80e2b628f29a11989465bb0bc3a2147b262dbce385126db98f1469a136acee"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.GroupAugmentationSquareZeroNsmul": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/GroupAugmentationSquareZeroNsmul.olean",
+            "bytes": 260680,
+            "sha256": "bb379d8995be7921133afac930e66a881670c1288575b8703e3d306a4ec87cf9"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/GroupAugmentationCotangentTorsion.olean",
+        "RequestProject/Reuse/GroupAugmentationCotangentTorsion.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/group-augmentation-cotangent-independent-20261104T101611Z.json",
+      "receipt_sha256": "47f61d1597c5c4074d5219acd8e8e5e1145818cd42fbd5a873e144c1a6ee3d2b",
+      "source": "/tmp/vasiu-arithmetic-base/GroupAugmentationCotangentTorsionIndependent.lean",
+      "source_sha256": "9a6e0a47031063dc20fd4752cbfc26762fce65d312654bd9bb1d5801fbad8beb",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/group-augmentation-cotangent-independent-20261104T101611Z.log",
+      "log_sha256": "5f1df51ef2c19f4fbebed1fc122e4f6819e77cc95358d48e88587f59cc1acba0",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T10:16:13.468151+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/GroupAugmentationCotangentTorsionIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/group-augmentation-cotangent-original-consumer-20261104T101613Z.json",
+      "receipt_sha256": "a180bf448f6507f69f49860b5ca6d4c4583542bd42a7c19e2789a2f4f8106594",
+      "source": "/tmp/vasiu-arithmetic-base/GroupAugmentationCotangentTorsionOriginalTypeConsumer.lean",
+      "source_sha256": "900eeb0ba548dc458ec599233769d8a7c58e5773b955d5c6b351b9f76fd5ea97",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/group-augmentation-cotangent-original-consumer-20261104T101613Z.log",
+      "log_sha256": "77f17fbc559592552a4aa4b84ab10ae84fad24375270e2ad7548d40d743702bb",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T10:16:15.341615+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/GroupAugmentationCotangentTorsionOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "GoodReductionJacobian.RelativeGroupLaw.augmentationCotangent_nsmul_eq_zero_of_schemeNsmul_eq_zero",
+  "universes": [
+    "u"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/GroupAugmentationCotangentTorsionOriginalTypeConsumer.lean",
+  "consumer_sha256": "900eeb0ba548dc458ec599233769d8a7c58e5773b955d5c6b351b9f76fd5ea97",
+  "consumer_unchanged": true,
+  "statement_check": "Exact full consumer equality after common scheme/ring universe spelling substitution.",
+  "scope": "Given actual relative group law and affine open identity chart, actual equality schemeNsmul m = structural map composed with actual identity section implies m annihilates every element of augmentation cotangent K/K\u00b2.",
+  "hypotheses": "CommRing base and chart algebra, actual group law, open affine chart over base with identity in its image, natural m and actual scheme multiplication-zero equality. No field, smoothness, finite flatness, projectivity or desired scalar torsion premise.",
+  "canonical_proofs_internal": "Surjectivity of \u03b5.kerSquareLift derived via algebraMap and commutes; square-zero kernel via ker_kerSquareLift/cotangentIdeal_square; structural preimage proof via Spec.preimage_map. No extra hsurj/hker/ht assumptions in this theorem.",
+  "proof": "M1547 supplies actual m-fold quotient coordinate readback. Scheme multiplication-zero implies the m-fold canonical point equals identity, whose coordinate vanishes on K. Thus scalar m kills quotient image of each x in K. Surjectivity of toCotangent and its exact kernel K\u00b2 transfer to all cotangent classes. This is equivalent to the injective conormal inclusion into H/K\u00b2, using existing quotient membership criteria.",
+  "repairs": {
+    "final_change": "Only add rfl at two ordinary definitional residuals after rewrites, with exact reversal checked.",
+    "audit": "/tmp/vasiu-arithmetic-base/GroupAugmentationCotangentTorsionDefinitionalResidualAuditUncompiled.json",
+    "audit_sha256": "dd908378c086f67b52ee3841bc2d48b12392c765fa852998bb2a6be5fc823a83",
+    "earlier_change": "Kernel-property hx uses exact expanded augmentation and x.property, preserving full statement."
+  },
+  "not_claimed": "No scalar m torsion of the coordinate ring H. Cotangent is not identified with a Dieudonne/Breuil/window module. No Frobenius/divided operator, projectivity, rank/height or classification follows. No global preservation of the open chart under multiplication required.",
+  "metadata_exclusion": false,
+  "new_private_aliases": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "audit": "Read-only hashes of all source/receipt/log/binary/output/dependency artifacts, standard axioms, universe and unchanged full consumer verified. No compiler execution or accepted source edits."
+}

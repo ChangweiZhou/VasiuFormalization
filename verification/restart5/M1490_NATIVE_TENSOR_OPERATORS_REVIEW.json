@@ -1,0 +1,164 @@
+{
+  "milestone": "M1490",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceTensorOperators.lean",
+  "source_sha256": "38edaa963d195aa0e8a4c363c1c599e1e49211ee8a7c5dab7739aafadc22296d",
+  "ta_matches_production": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceTensorOperators.json",
+      "receipt_sha256": "0eb46914f3d65b645a20b64b2ee085bfbb38f9093642fc6c541d50436aeb920f",
+      "source_sha256": "38edaa963d195aa0e8a4c363c1c599e1e49211ee8a7c5dab7739aafadc22296d",
+      "log_sha256": "2fc7390863364d7b15e93c8f3fd7bc51d046c4dd5bc132f6bff7f0ec948ac16c",
+      "exit_code": 0,
+      "start_utc": "2026-11-03T22:00:30.531772+00:00",
+      "finish_utc": "2026-11-03T22:00:34.383942+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOperators.olean",
+          "bytes": 477376,
+          "sha256": "615e98d5ee3933b267d18a408a169711848e7021159a2d8e0781e8984e5d22c9"
+        }
+      ],
+      "dependencies_verified": {
+        "RequestProject.Reuse.NormalOriginalSourceTensorHodge": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodge.olean",
+            "bytes": 339944,
+            "sha256": "0ebb7b8a80b6ea7099ab901ce5a17552f236780bb97a71768b400c7380089d8d"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalSourceSquares": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceSquares.olean",
+            "bytes": 331280,
+            "sha256": "fc058fa34f91bab88cafb434e9df3332cb069aea43e9311ac87ba95758471a69"
+          }
+        ],
+        "RequestProject.Reuse.IdealNormalCanonicalReductionSquares": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalCanonicalReductionSquares.olean",
+            "bytes": 134536,
+            "sha256": "d00c1c38e9b8bcb35977a51453fa71d6e9aa26080d18b0558060abcc765d86fc"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorOperators-independent-20261103T220034Z.json",
+      "receipt_sha256": "155005473ca2d01873441b2516a7a7efc3d91c2803dbd11494ff2d83c592ba5e",
+      "source_sha256": "ba1d5c984032cb05a5fea8af76dbb4dbd1bb2f14be1aed6446537dc7cc771569",
+      "log_sha256": "8a2b6d67d0081077c86c13448fd58b20be43f8c0b2395fd09e553b38eafae6c0",
+      "exit_code": 0,
+      "start_utc": "2026-11-03T22:00:34.417717+00:00",
+      "finish_utc": "2026-11-03T22:00:37.000780+00:00",
+      "artifacts_verified": [],
+      "dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorOperators-original-consumer-20261103T220042Z.json",
+      "receipt_sha256": "eca4754429d1badd782e0c9d0fb85fcdee50d0d7df4f3bd61b588b620967adda",
+      "source_sha256": "784fcfca88dc70052af1f7017e8c568fca94700aad19ce660c6c22050f50616e",
+      "log_sha256": "d4cfe106073f7299967965745b0394d2b83a738525e0037f110343dfdefdf633",
+      "exit_code": 0,
+      "start_utc": "2026-11-03T22:00:42.401144+00:00",
+      "finish_utc": "2026-11-03T22:00:44.886150+00:00",
+      "artifacts_verified": [],
+      "dependencies_verified": {}
+    }
+  ],
+  "declarations": [
+    "normalOriginalSourceTensorHodgeGenerator",
+    "normalOriginalSourceTensorFrobenius",
+    "normalOriginalSourceTensorDivided",
+    "normalOriginalSourceTensorFrobenius_tmul_one",
+    "normalOriginalSourceTensorDivided_generator",
+    "normalOriginalSourceTensorFrobenius_tmul",
+    "normalOriginalSourceTensorDivided_smul_generator"
+  ],
+  "printed_universes": {
+    "normalOriginalSourceTensorHodgeGenerator": [
+      "uA",
+      "uB",
+      "uP"
+    ],
+    "normalOriginalSourceTensorFrobenius": [
+      "uA",
+      "uB",
+      "uL",
+      "uT",
+      "uP"
+    ],
+    "normalOriginalSourceTensorDivided": [
+      "uA",
+      "uB",
+      "uL",
+      "uT",
+      "uP"
+    ],
+    "normalOriginalSourceTensorFrobenius_tmul_one": [
+      "uA",
+      "uB",
+      "uL",
+      "uT",
+      "uP"
+    ],
+    "normalOriginalSourceTensorDivided_generator": [
+      "uA",
+      "uB",
+      "uL",
+      "uT",
+      "uP"
+    ],
+    "normalOriginalSourceTensorFrobenius_tmul": [
+      "uA",
+      "uB",
+      "uL",
+      "uT",
+      "uP"
+    ],
+    "normalOriginalSourceTensorDivided_smul_generator": [
+      "uA",
+      "uB",
+      "uL",
+      "uT",
+      "uP"
+    ]
+  },
+  "axioms_each": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_consumer_unchanged_sha256": "784fcfca88dc70052af1f7017e8c568fca94700aad19ce660c6c22050f50616e",
+  "proof_only_repair": {
+    "audit": "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorOperatorsTargetedReductionCandidateAudit.json",
+    "audit_sha256": "a67bc7fb1b4c60f34b9440c0ddc8152f07159a26111761272c0b85ca5026f145",
+    "reversal_sha256": "4e430539dde08dfede4d2cd48151a00c43d1f88dfd8d8578cc0e41ebc4e7f5d0",
+    "description": "Large change replaced by targeted simp-only operator definition/comp/coercion reductions. Scalar-action rewrite replaced by instantiated equality and simpa only mul_one. No declaration/type change."
+  },
+  "explicit_premises": [
+    "Surjective f and I=comap f J",
+    "Source coordinates e,hQ,U",
+    "Original source D/F normal readbacks heD/heF",
+    "f sigma=tau f",
+    "Ideal map underlying f and divided compatibility",
+    "f thetaA=thetaB"
+  ],
+  "native_scope": "PB is exact f.toAlgebra tensor; QB is actual image of baseChanged Q.subtype. F/D are semilinear conjugates via ambient E and image equivalence E_Q; pure/scaled original generator readbacks proved.",
+  "not_assumed": [
+    "Tensor Q inclusion injectivity",
+    "Flatness",
+    "Tensor Q equivalent to image"
+  ],
+  "no_new_window_or_group_promotion": true,
+  "excluded": [
+    "Actual weak-source producer specialization not included",
+    "Target window certificates not established here",
+    "Coordinate-choice independence not established here",
+    "No group association/classification"
+  ],
+  "metadata_exclusion": false,
+  "caps_unchanged": true,
+  "reviewer_compiled": false
+}

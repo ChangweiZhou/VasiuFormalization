@@ -1,0 +1,20 @@
+import took 1.5s
+/tmp/vasiu-arithmetic-base/WittFinTwoWeakWindowRangeRoundTripInverseOriginalTypeConsumer.lean:14:7: warning: unused variable `hproj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module.Flat took 109ms
+elaboration took 601ms
+cumulative profiling times:
+	attribute application 0.0142ms
+	elaboration 601ms
+	fix level params 0.994ms
+	import 1.5s
+	initialization 31.2ms
+	instantiate metavars 0.0197ms
+	interpretation 184ms
+	linting 2.78ms
+	parsing 3.32ms
+	process pre-definitions 2.26ms
+	share common exprs 3.11ms
+	type checking 51.1ms
+	typeclass inference 1.36s

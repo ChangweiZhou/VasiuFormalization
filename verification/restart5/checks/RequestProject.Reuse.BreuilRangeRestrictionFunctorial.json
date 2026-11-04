@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.BreuilRangeRestrictionFunctorial",
+  "start_utc": "2026-11-04T13:42:08.112061+00:00",
+  "source_sha256": "6512c45586831498b6e98ceb87244b6e77e9fb1fb923adf3559fb611617f7776",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/BreuilRangeRestrictionFunctorial.olean",
+    "RequestProject/Reuse/BreuilRangeRestrictionFunctorial.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.NativeTensorMorphismFunctorial": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeTensorMorphismFunctorial.olean",
+        "bytes": 178840,
+        "sha256": "5a138bdae194e8e2f45504b87b7d8590d517926fb8502f527b8b53be18967207"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T13:42:10.724330+00:00",
+  "log_sha256": "d77fa3418c8fdb94b9893a24c755ec65e0ee332063cba0e52a8b74f3f56f043d",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilRangeRestrictionFunctorial.olean",
+      "bytes": 314744,
+      "sha256": "8c66f77a2ac6293b43258e38c10a58c1740415034de213b87b39540454df2950"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittFiniteTargetOriginalWindowLift
+#check VasiuICM.wittFiniteTargetOriginalWindow_exists_lift
+#print axioms VasiuICM.wittFiniteTargetOriginalWindow_exists_lift

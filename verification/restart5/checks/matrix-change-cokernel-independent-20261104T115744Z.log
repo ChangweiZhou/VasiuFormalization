@@ -1,0 +1,22 @@
+import took 1.08s
+VasiuICM.matrixIndependentChange_exists_cokernelEquiv.{uA, uI} (A : Type uA) [CommRing.{uA} A] (ι : Type uI)
+  [Fintype.{uI} ι] [DecidableEq.{uI + 1} ι] (Φ D L R Li Ri : Matrix.{uI, uI, uA} ι ι A) :
+  Eq.{max (uA + 1) (uI + 1)} (HMul.hMul.{max uA uI, max uA uI, max uA uI} L Li) 1 →
+    Eq.{max (uA + 1) (uI + 1)} (HMul.hMul.{max uA uI, max uA uI, max uA uI} Li L) 1 →
+      Eq.{max (uA + 1) (uI + 1)} (HMul.hMul.{max uA uI, max uA uI, max uA uI} R Ri) 1 →
+        Eq.{max (uA + 1) (uI + 1)} (HMul.hMul.{max uA uI, max uA uI, max uA uI} Ri R) 1 →
+          Eq.{max (uA + 1) (uI + 1)} D
+              (HMul.hMul.{max uA uI, max uA uI, max uA uI} (HMul.hMul.{max uA uI, max uA uI, max uA uI} L Φ) R) →
+            ∃ C,
+              ∀ (x : ι → A),
+                Eq.{max (uA + 1) (uI + 1)} (C (Submodule.Quotient.mk.{uA, max uA uI} x))
+                  (Submodule.Quotient.mk.{uA, max uA uI} (Matrix.mulVec.{uA, uI, uI} L x))
+'VasiuICM.matrixIndependentChange_exists_cokernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 123ms
+cumulative profiling times:
+	elaboration 124ms
+	import 1.08s
+	initialization 31.3ms
+	interpretation 118ms
+	linting 0.462ms
+	parsing 0.107ms

@@ -1,0 +1,47 @@
+{
+  "start_utc": "2026-11-04T15:24:41.838199+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/sources/RequestProject/Reuse/WittBreuilRangeWindowMorphism.lean",
+  "source_sha256": "724db3d7154622a8eab0a2afa045ab719f5b7d3e1d8feae807673981314c0f76",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/WittBreuilRangeWindowMorphism.olean",
+    "RequestProject/Reuse/WittBreuilRangeWindowMorphism.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFinTwoDividedFrobenius": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/WittFinTwoDividedFrobenius.olean",
+      "sha256": "95a16a02d51f040702ffa0e735c733702178e4e3726ed5fdd70d68446077d256"
+    },
+    "RequestProject.Reuse.BreuilRangeWindowOperators": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/BreuilRangeWindowOperators.olean",
+      "sha256": "04930c675d54c2db46dc29e1734bd3a67f793e59c109c69a367201b97c64b242"
+    },
+    "RequestProject.Reuse.BreuilRangeWindowMorphism": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/BreuilRangeWindowMorphism.olean",
+      "sha256": "10ac9e3410b4f04fbd368afc785e9c47282313508e1c02908554b9b603c48d50"
+    }
+  },
+  "kind": "named",
+  "purpose": "User-requested obsolete-comment removal, unchanged code tokens",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T15:24:46.934062+00:00",
+  "log_sha256": "33a266cd4535a241344734e29732e13c676850db74f34a624be218de9ca4ada7",
+  "artifacts": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/WittBreuilRangeWindowMorphism.olean",
+      "sha256": "cf8f2b047c5dc039624d6f62fd17ebf9d9f0abc5c89fd9e13aca1e3be1701e6a",
+      "bytes": 1932824
+    }
+  ]
+}

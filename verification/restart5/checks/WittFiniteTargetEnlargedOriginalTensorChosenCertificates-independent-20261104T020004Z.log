@@ -1,0 +1,62 @@
+import took 1.4s
+typeclass inference of LinearOrder took 138ms
+VasiuICM.wittFiniteTargetEnlargedOriginal_tensorOperatorPair_certificates.{uK, uP} (p : ℕ) [Fact (Nat.Prime p)]
+  (k : Type uK) [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (P : Type uP) [AddCommGroup P]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P] :
+  let A := VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯;
+  let I :=
+    RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+      RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn);
+  let σ := VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯;
+  let δ := VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp;
+  ∀ (Q : Submodule (↥A) P) (hIP : I • ⊤ ≤ Q) (hproj : Module.Projective (↥A ⧸ I) (P ⧸ Q)) (D : ↥Q →ₛₗ[σ] P)
+    (F : P →ₛₗ[σ] P) (hact : ∀ (a : ↥I) (v : P) (q : ↥Q), ↑q = ↑a • v → D q = δ a • F v)
+    (hD : Submodule.span (↥A) (Set.range ⇑D) = ⊤),
+    let B := VasiuICM.wittFiniteTargetRestrictedSubring p k n hn;
+    let f := VasiuICM.wittFiniteTargetStepMap p k n hn;
+    have τ := VasiuICM.wittFiniteTargetFrobenius p k n hn;
+    let J := RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn);
+    have δB := VasiuICM.wittFiniteTargetDividedFrobenius p k n hn hp;
+    have ops := VasiuICM.wittFiniteTargetEnlargedOriginal_tensorOperatorPair p k n hn hp P Q hIP hproj D F hact hD;
+    ∃ (hcontain : J • ⊤ ≤ (VasiuICM.ringHomTensorMap (↥A) (↥B) f (↥Q) P Q.subtype).range),
+      (∀ (v : P),
+          ops.1 (VasiuICM.ringHomTensorTmul (↥A) (↥B) f P 1 v) = VasiuICM.ringHomTensorTmul (↥A) (↥B) f P 1 (F v)) ∧
+        (∀ (q : ↥Q),
+            ops.2 (VasiuICM.normalOriginalSourceTensorHodgeGenerator (↥A) (↥B) f P Q q) =
+              VasiuICM.ringHomTensorTmul (↥A) (↥B) f P 1 (D q)) ∧
+          (∀ (b : ↥B) (v : P),
+              ops.1 (VasiuICM.ringHomTensorTmul (↥A) (↥B) f P b v) =
+                τ b • VasiuICM.ringHomTensorTmul (↥A) (↥B) f P 1 (F v)) ∧
+            (∀ (b : ↥B) (q : ↥Q),
+                ops.2 (b • VasiuICM.normalOriginalSourceTensorHodgeGenerator (↥A) (↥B) f P Q q) =
+                  τ b • VasiuICM.ringHomTensorTmul (↥A) (↥B) f P 1 (D q)) ∧
+              (∀ (a : ↥J) (v : VasiuICM.ringHomTensorCarrier (↥A) (↥B) f P)
+                  (q : ↥(VasiuICM.ringHomTensorMap (↥A) (↥B) f (↥Q) P Q.subtype).range),
+                  ↑q = ↑a • v → ops.2 q = δB a • ops.1 v) ∧
+                Submodule.span (↥B) (Set.range ⇑ops.2) = ⊤ ∧
+                  Module.Finite (↥B) (VasiuICM.ringHomTensorCarrier (↥A) (↥B) f P) ∧
+                    Module.Free (↥B) (VasiuICM.ringHomTensorCarrier (↥A) (↥B) f P) ∧
+                      Module.Projective (↥B) (VasiuICM.ringHomTensorCarrier (↥A) (↥B) f P) ∧
+                        Module.Finite (↥B ⧸ J)
+                            (VasiuICM.ringHomTensorCarrier (↥A) (↥B) f P ⧸
+                              (VasiuICM.ringHomTensorMap (↥A) (↥B) f (↥Q) P Q.subtype).range) ∧
+                          Module.Free (↥B ⧸ J)
+                              (VasiuICM.ringHomTensorCarrier (↥A) (↥B) f P ⧸
+                                (VasiuICM.ringHomTensorMap (↥A) (↥B) f (↥Q) P Q.subtype).range) ∧
+                            Module.Projective (↥B ⧸ J)
+                              (VasiuICM.ringHomTensorCarrier (↥A) (↥B) f P ⧸
+                                (VasiuICM.ringHomTensorMap (↥A) (↥B) f (↥Q) P Q.subtype).range)
+'VasiuICM.wittFiniteTargetEnlargedOriginal_tensorOperatorPair_certificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 984ms
+cumulative profiling times:
+	elaboration 984ms
+	import 1.4s
+	initialization 29.2ms
+	interpretation 169ms
+	linting 0.382ms
+	parsing 0.106ms
+	typeclass inference 147ms

@@ -1,0 +1,125 @@
+{
+  "milestone": "M1524",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetNormalLiftChosenComparison.lean",
+  "source_sha256": "8436fa2fbf4b6182fd6eb7b45c4d41abe58f6ec0780acadfa2887f0c59e523b6",
+  "ta_matches_production": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetNormalLiftChosenComparison.json",
+      "receipt_sha256": "d96b52355604e3857485089c1f3f49601ef4a130fd145620b0758653f068eb86",
+      "source_sha256": "8436fa2fbf4b6182fd6eb7b45c4d41abe58f6ec0780acadfa2887f0c59e523b6",
+      "log_sha256": "242743811fb8dbb75067ee976919cb85e70f6841eada25c9d7be5cf7d4397546",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T04:06:21.187403+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalLiftChosenComparison.olean",
+          "bytes": 2156760,
+          "sha256": "1ede86789c796ff35e9cbb3de20cb1e26f6a87a93eb42968267a1ab3dd661ccd"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalChosenPairComparison": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalChosenPairComparison.olean",
+            "bytes": 472824,
+            "sha256": "b71168cbd0fd62e57fd6d4646de9b9bcbe77e2ef367d07376ff7104c82abf928"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedNormalTypedOperators": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedNormalTypedOperators.olean",
+            "bytes": 245752,
+            "sha256": "b6e292b62debd3648bf921ac0efe3deafef8cc8243daa4e95d4ccb8f37919346"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedNormalOriginalWindowCertificates": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedNormalOriginalWindowCertificates.olean",
+            "bytes": 261136,
+            "sha256": "639f717f9feb157da94aaa47dc687632d9e4e0dd0439928bac20ef0bc956419a"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorChosenPair": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenPair.olean",
+            "bytes": 715568,
+            "sha256": "436a23ddb0a385a01fd1db90e4fa0fe889f5c71c74fd931b775194d3e2b89715"
+          }
+        ],
+        "RequestProject.Reuse.NormalCoordinateOriginalTensorOperatorComparison": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateOriginalTensorOperatorComparison.olean",
+            "bytes": 405408,
+            "sha256": "3799c348b94391cafc66b43773005c953bc60f2161d7066568e23c9728234502"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetNormalLiftChosenComparison-independent-20261104T040621Z.json",
+      "receipt_sha256": "1cb5f29012e4381945f3631751cb5f1f4712fcaaa1c4e1c017e18679cd5a0790",
+      "source_sha256": "8f68deec7e94ad65f00a86480e18e7f81d8e4b6c921d5c8566550c6b10b0f569",
+      "log_sha256": "c6ad1f19f5fa4183aba2b3789cdf77954b030cbd2fbe454d8f41dacc1d45144c",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T04:06:25.036629+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetNormalLiftChosenComparison-original-consumer-20261104T040625Z.json",
+      "receipt_sha256": "e394eca8122d4eaf8853fcd15052a5e450e839a0aab52e2cc7d3d515d58f541e",
+      "source_sha256": "19dabaef5c0de1ed7b485f6dc009020b8d4b7fbfca7f2b29250b39cfb7d226ac",
+      "log_sha256": "5a4d94019026d0ec9762023de6089024f67f6a79ac099e6ca6c90106d7249622",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T04:06:50.646530+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declarations": [
+    "wittFiniteTargetNormalLift_chosen_comparison_cachedProposition",
+    "wittFiniteTargetNormalLift_chosen_comparison"
+  ],
+  "independent_universes": [
+    "uK",
+    "uL",
+    "uT",
+    "uP"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_consumer": "/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalLiftChosenComparisonOriginalTypeConsumer.lean",
+  "original_consumer_unchanged_sha256": "19dabaef5c0de1ed7b485f6dc009020b8d4b7fbfca7f2b29250b39cfb7d226ac",
+  "original_expression_equality_gate": "Unchanged consumer retains original idealNormalSubmoduleDivided/idealNormalFrobenius expressions and full unaliased proposition. Passing it checks definitional alignment of typed operators, canonical instance caches and transparent named proposition.",
+  "scope": "Given an upper normal automorphism U and lower original coordinates e with original reduction D/F squares, produce upper normal-window weak-input certificates and compare the actual chosen native pair to the original lower D/F through existing ambient/Hodge equivalences.",
+  "hypotheses": "Actual finite Witt step and original lower P/Q,e,hc,D,F; arbitrary finite independent l/t, upper U; original R/RQ reduction squares. Desired native chosen-pair squares are conclusions.",
+  "proof": "M1520 produces upper certificates. M1523 abstract actual chosen comparison yields both native composite equalities, discharged using ambient tmul-one and Hodge generator equivalence readbacks.",
+  "presentation": "Transparent cachedProposition definition contains entire target. Four local canonical inferInstance caches for CommRing A/B and Module A C/QC; same matching proof-local caches. Explicit local frame definitions replace invalid intro across zeta-reduced lets. No action replaced or abstracted into a new assumption.",
+  "repair_audits": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalLiftChosenComparisonCanonicalInstanceCacheAuditUncompiled.json",
+      "sha256": "810f786c8e0796b71334b45b89935da9575c3416ea7f4ed0386f24e7b5d0f66a"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalLiftChosenComparisonCachedNamedPropositionAuditUncompiled.json",
+      "sha256": "66b35bb2046d759ebc1895db10d0f55dc8b6fcbe303440903036da93718b6fe9"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalLiftChosenComparisonCachedNamedPropositionLocalInitAuditUncompiled.json",
+      "sha256": "fd6b2bd36d29568c9ec92a2f40d7ea31180894c1a5c42c796ca6fa78dd549930"
+    }
+  ],
+  "prior_failures": "Original concrete presentations exhausted fixed heartbeat budget; cached proposition-only succeeded but direct theorem still failed; named proposition exposed intro binder error, repaired by explicit local lets. Prior sources/logs remain preserved, not promoted.",
+  "metadata_exclusion_added": false,
+  "caps_unchanged": true,
+  "reviewer_compiled": false,
+  "remaining": [
+    "Selected weak-lift wrapper using M1485 witnesses remains separate.",
+    "This comparison does not establish arbitrary-upper-source fullness or a group association/classification."
+  ]
+}

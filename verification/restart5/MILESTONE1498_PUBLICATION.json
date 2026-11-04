@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-03T23:53:13.868091+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1497,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorOperatorLaws"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorOperatorLaws.lean",
+      "original_sha256": "eedbc3fda093bd1369215ddcedd6166141a8336d294ce7f5d512950526fbd79b"
+    },
+    {
+      "path": "verification/restart5/ACTUAL_ORIGINAL_TENSOR_OPERATOR_LAWS_METADATA_POLICY.json",
+      "original_sha256": "f6dc3907bd709604213da4978d35dcdb07a62037666fc7129196a38eccd2b12b"
+    },
+    {
+      "path": "verification/restart5/M1498_ACTUAL_TENSOR_OPERATOR_LAWS_REVIEW.json",
+      "original_sha256": "2e979b5347a75cce11862b7d07babcb05baf67293532fe9aa904fa82b7164d8d"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1498.md",
+      "original_sha256": "77f899af16bc1df5251caa479885a04f1df738ddf0115777114a3ea3985c4ca9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorOperatorLaws.json",
+      "original_sha256": "8da5b17fd8d8ad4426b130102c6d417f1a97cdbd04891124511d4bdfcc206c58"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorOperatorLaws.log",
+      "original_sha256": "bbd0b4fa0d020935114b25405f2c2dc702b19939088fd593eb6ef1d14ae04df8"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedOriginalTensorOperatorLaws-independent-20261103T235220Z.json",
+      "original_sha256": "15be2ac580f621b58bb7fa9be57809dfc134aea2f7ed7326b79e11fc9cb6fa13"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedOriginalTensorOperatorLaws-independent-20261103T235220Z.log",
+      "original_sha256": "8b4d5d92ee36511d344200fb3e76e3e84041f36acf63859077cc8121178fc09d"
+    },
+    {
+      "path": "verification/restart5/checks/actual-tensor-operator-laws-original-consumer-20261103T235223Z.json",
+      "original_sha256": "5be110fe53eb55eb568e26ebb47c5f2cee7a515019a206cfefc253aa39971e5c"
+    },
+    {
+      "path": "verification/restart5/checks/actual-tensor-operator-laws-original-consumer-20261103T235223Z.log",
+      "original_sha256": "14254f220241449da845e73dcdcd770be53bc7d3da3f8a1a4bfc99650a72e2aa"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetEnlargedOriginalTensorOperatorLawsIndependent.lean",
+      "original_sha256": "1f4a98f7259c0db43c0ab88ae66a9fb2fa324d50c25c6adf39807e91982fbae4"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetEnlargedOriginalTensorOperatorLawsOriginalTypeConsumer.lean",
+      "original_sha256": "cf80d56578a620552867480832c3483e678746d409023c0608cd5353da26301e"
+    }
+  ]
+}

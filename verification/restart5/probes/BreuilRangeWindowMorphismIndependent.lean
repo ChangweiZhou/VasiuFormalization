@@ -1,0 +1,4 @@
+import RequestProject.Reuse.BreuilRangeWindowMorphism
+set_option pp.universes true in
+#check VasiuICM.breuilRangeWindow_morphismSquares
+#print axioms VasiuICM.breuilRangeWindow_morphismSquares

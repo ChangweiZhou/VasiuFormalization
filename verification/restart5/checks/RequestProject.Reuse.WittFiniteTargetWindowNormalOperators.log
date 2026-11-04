@@ -1,0 +1,29 @@
+import took 1.96s
+elaboration took 244ms
+typeclass inference of Module took 157ms
+typeclass inference of Semiring took 252ms
+typeclass inference of Semiring took 219ms
+typeclass inference of Module took 202ms
+tactic execution of Lean.Parser.Tactic.refine took 162ms
+type checking took 294ms
+elaboration took 25.2s
+cumulative profiling times:
+	.olean serialization 27.5ms
+	attribute application 1.44ms
+	compilation (IR) 13.6ms
+	compilation (LCNF base) 92ms
+	compilation (LCNF mono) 21.2ms
+	elaboration 25.8s
+	fix level params 6.14ms
+	import 1.96s
+	initialization 39ms
+	instantiate metavars 30.1ms
+	interpretation 331ms
+	let-to-have transformation 0.493ms
+	linting 28.9ms
+	parsing 5.32ms
+	process pre-definitions 56.3ms
+	share common exprs 36.7ms
+	tactic execution 514ms
+	type checking 297ms
+	typeclass inference 6.58s

@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-03T19:45:17.230855+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1479,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittFiniteTargetOriginalMorphismUniquePair"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetOriginalMorphismUniquePair.lean",
+      "original_sha256": "b0ba37d4e907167aa7985ef17d0a49e5dfa1a1213cff5aec0065b94d24cf106a"
+    },
+    {
+      "path": "verification/restart5/M1480_ACTUAL_ORIGINAL_MORPHISM_PAIR_REVIEW.json",
+      "original_sha256": "20a8215d62aef1d7115929a0018d7a9f7bd9a1c1b489591fd08ad7159e0098d6"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1480.md",
+      "original_sha256": "258f5ac1af79eedae2c4a52f56c9525298f1fca1d201a51ed5bddc0db3793b55"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetOriginalMorphismUniquePair.json",
+      "original_sha256": "b5c6e782122e24a2235f45c8038d8df7b17df0bdf43dc3835783d6d60523b8be"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetOriginalMorphismUniquePair.log",
+      "original_sha256": "d67be66be585021c4ea58fdceb674bb9999072fa75d037e85f28773623a848af"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetOriginalMorphismUniquePair-independent-20261103T194333Z.json",
+      "original_sha256": "0a1365693229007b56c40235bc409d3e80343eecb496d4448fd9900f7adcdc60"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetOriginalMorphismUniquePair-independent-20261103T194333Z.log",
+      "original_sha256": "6b9b78623cb28c1ef49c87804d70a85a8649c2b3b5ffb9347832d980655a3db7"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetOriginalMorphismUniquePair-original-type-seven-universes-20261103T194347Z.json",
+      "original_sha256": "eb4da09a28babe3b8b66e2a1c04a7921a2884c83b9f767c8a4e540796cd2484c"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetOriginalMorphismUniquePair-original-type-seven-universes-20261103T194347Z.log",
+      "original_sha256": "a6810804e52341dd5eebcba5f1e12b9fbec89de9f546f96ad08864e1456b1493"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetOriginalMorphismUniquePairIndependent.lean",
+      "original_sha256": "d1c1179b78359906917180970014e694d024d11f80012a913b4b3db398176c0f"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetOriginalMorphismUniquePairOriginalTypeConsumer.lean",
+      "original_sha256": "8e7bc725463dbb9712c9a8637708215cd5b3e65899a28db626ad6f4c5fbb5aad"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.BreuilPairChoiceComparison",
+  "start_utc": "2026-11-04T13:24:34.009466+00:00",
+  "source_sha256": "e5072811db4ecaef68c37c9ce7d57c58017f3b31befc3a6ce0055d128ef1383d",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/BreuilPairChoiceComparison.olean",
+    "RequestProject/Reuse/BreuilPairChoiceComparison.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.BreuilPairInverseComparison": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilPairInverseComparison.olean",
+        "bytes": 186208,
+        "sha256": "d3a60cb589416467e2f5502ae9bedf31e7691d53a149542679156e42b48c3ae8"
+      }
+    ],
+    "RequestProject.Reuse.NativeTensorMorphismFunctorial": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeTensorMorphismFunctorial.olean",
+        "bytes": 178840,
+        "sha256": "5a138bdae194e8e2f45504b87b7d8590d517926fb8502f527b8b53be18967207"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T13:24:36.376657+00:00",
+  "log_sha256": "b3753cc4203b74eb56db635e738548d4e9fd95d7b8a0518cf539c02dac006d76",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilPairChoiceComparison.olean",
+      "bytes": 362464,
+      "sha256": "a0587bce16ce8c08774f61feaba8165415ae8154b8ae36fe590a2daea6a12458"
+    }
+  ]
+}

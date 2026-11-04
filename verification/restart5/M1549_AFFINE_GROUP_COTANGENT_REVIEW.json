@@ -1,0 +1,214 @@
+{
+  "milestone": "M1549",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/AffineCommGroupAugmentationCotangentTorsion.lean",
+  "source_sha256": "e19b6f701aa0fac232e8626ec8d87d1211066dedfb87f7f0e63ea60b96ca4411",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.AffineCommGroupAugmentationCotangentTorsion.json",
+      "receipt_sha256": "a4b3a3eece55ccdb5eb7d4e4750b098f6c00959c2ae7e7a8d58f6b5a049dc35c",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/AffineCommGroupAugmentationCotangentTorsion.lean",
+      "source_sha256": "e19b6f701aa0fac232e8626ec8d87d1211066dedfb87f7f0e63ea60b96ca4411",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.AffineCommGroupAugmentationCotangentTorsion.log",
+      "log_sha256": "c275d4fe615d2d16d7dca767058f32461cbaccb380cc23c680336e2a9a295ff8",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T10:23:52.032003+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/AffineCommGroupAugmentationCotangentTorsion.olean",
+          "bytes": 96408,
+          "sha256": "308380d0457f10c232adef570e2e2692faab824620ff69bd60e322a4375f04fa"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.GroupAugmentationCotangentTorsion": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/GroupAugmentationCotangentTorsion.olean",
+            "bytes": 295480,
+            "sha256": "9f80e2b628f29a11989465bb0bc3a2147b262dbce385126db98f1469a136acee"
+          }
+        ],
+        "RequestProject.Crystalline.AnthropicRelativeGroupLawBridge": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Crystalline/AnthropicRelativeGroupLawBridge.olean",
+            "bytes": 149136,
+            "sha256": "9390a3f2dca381a7a472bdff60c335745e35cb5747eb6ea954e2444eb8fb96a8"
+          }
+        ],
+        "Mathlib.AlgebraicGeometry.Morphisms.UnderlyingMap": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.ilean",
+            "bytes": 52854,
+            "sha256": "5f685cfe32e80188983f5812f4b2ff9320534a3ee32cec905b8de849097a3405"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.ilean.hash",
+            "bytes": 16,
+            "sha256": "fe34600eda66c835f6d319c61ab6b5864cdc0f2f78b21e0bd97946d8b1feba22"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.ir",
+            "bytes": 4048,
+            "sha256": "98cbb57fc862058e930b1fd1790788ee54e95afcbcb5ffba3306193c5653716d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.ir.hash",
+            "bytes": 16,
+            "sha256": "3a450c0f4613f8be2579c547efd6daba9af82b0dfa4f163b6e4d8a35a9081d24"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.olean",
+            "bytes": 152496,
+            "sha256": "cbedd7daaf6f71d026f6ea70927b172d48a0f40b22c31aadd86947225ce7782a"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.olean.hash",
+            "bytes": 16,
+            "sha256": "a44593c09b902b2e59a53a5b8bbdd060ef1d3020b51cc461be8ef7bcec001177"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.olean.private",
+            "bytes": 282832,
+            "sha256": "fa6e7cb7da6a8157479152e4fc4c209f0f52939cbe51fc9e8fdbd984dfbee977"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.olean.private.hash",
+            "bytes": 16,
+            "sha256": "e508fd7223ac4eafdfa7bb162ad16aaab64109231a51be1a0b4f5b7c64515b31"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.olean.server",
+            "bytes": 15472,
+            "sha256": "f9e645949c22b4f764256d8f1732b95d1cb14d64e3cc96f783de27f6e467bb09"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.olean.server.hash",
+            "bytes": 16,
+            "sha256": "36b212e648620e2c629406294596aebf1a0fe861b4e34bf49a7e2fdaa651989e"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.trace",
+            "bytes": 247,
+            "sha256": "83bc6817f1a17909dfa718de56b8036f606b223313ef60cc84eacf7713335bdc"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AffineCommGroupAugmentationCotangentTorsion.olean",
+        "RequestProject/Reuse/AffineCommGroupAugmentationCotangentTorsion.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/affine-group-cotangent-independent-20261104T102352Z.json",
+      "receipt_sha256": "b939719d2e7bed1c714bfcf986d380441794aa9ba46d4e6a37cb094639f641bf",
+      "source": "/tmp/vasiu-arithmetic-base/AffineCommGroupAugmentationCotangentTorsionIndependent.lean",
+      "source_sha256": "59b6661e7fe55fe6db39a7105b4ad68c16dd061181c396829838029fb26883de",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/affine-group-cotangent-independent-20261104T102352Z.log",
+      "log_sha256": "20c4dfe0f0a47bdaf99e222aede03511363d39e65667436c3fcadd036cec94d1",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T10:23:54.548841+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/AffineCommGroupAugmentationCotangentTorsionIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/affine-group-cotangent-original-consumer-20261104T102354Z.json",
+      "receipt_sha256": "f382700ced57e454e2296778756a7a0080f70aa7867192943c798305037a631f",
+      "source": "/tmp/vasiu-arithmetic-base/AffineCommGroupAugmentationCotangentTorsionOriginalTypeConsumer.lean",
+      "source_sha256": "dfed919f863db8a980b97dc74c2c8daf32ddb63d6d0dad86608befba67deaf95",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/affine-group-cotangent-original-consumer-20261104T102354Z.log",
+      "log_sha256": "7ef98763b8ab4c2ee3fde11af04b0967c00c43ce500449cfa979a9937911b57f",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T10:23:56.453733+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/AffineCommGroupAugmentationCotangentTorsionOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "VasiuICM.affineCommGroup_augmentationCotangent_nsmul_eq_zero",
+  "universes": [
+    "u"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/AffineCommGroupAugmentationCotangentTorsionOriginalTypeConsumer.lean",
+  "consumer_sha256": "dfed919f863db8a980b97dc74c2c8daf32ddb63d6d0dad86608befba67deaf95",
+  "consumer_unchanged": true,
+  "full_statement_verified": "Exact original consumer proposition after Type u to Type* spelling only, including internal canonical chart proofs.",
+  "scope": "For an actual affine commutative group scheme over Spec R, equality of actual multiplication-by-m with the zero group morphism implies m annihilates its augmentation cotangent.",
+  "hypotheses": [
+    "CommRing R",
+    "G : CommGroupSchemeOver (Spec R)",
+    "IsAffine G.carrier",
+    "m : Nat",
+    "G.mulByN m = G.hom composed G.one"
+  ],
+  "canonical_construction": "H is global sections of G.carrier; chart is isoSpec.inv; R-algebra structure comes from Spec.preimage(chart composed G.hom); chart-over-base equality follows from Spec.map_preimage; identity containment follows from the isomorphism homeomorphism surjectivity; augmentation is actual kwAug for the induced relative group law. All constructed internally, no supplied chart/augmentation.",
+  "proof": "Apply M1548 to canonical global affine chart. Existing toAnthropicRelativeGroupLaw_schemeNsmul translates actual multiplication; rewriting the supplied actual zero equality and congruence identifies the identity section.",
+  "repair": {
+    "original_source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T102212Z-AffineGroupCotangentInitial/AffineCommGroupAugmentationCotangentTorsion.lean",
+    "original_source_sha256": "f3f45efa540993c7ee67748dcce96e43590db01b917ed30e120901029c22dc30",
+    "deleted_lines": [
+      "  change G.one = (G.toAnthropicRelativeGroupLaw.one (\ud835\udfd9 (Spec (CommRingCat.of R)))).1",
+      "  exact G.toAnthropicRelativeGroupLaw_one.symm"
+    ],
+    "exact_reversal_verified": true,
+    "failure_history": "Initial redundant tactics after congr 1 closed the goal; quarantined AffineGroupCotangentInitial and retained source671."
+  },
+  "not_claimed": [
+    "No scalar torsion of coordinate ring H",
+    "No Dieudonne/display/window association",
+    "No Frobenius/divided operators",
+    "No rank or projectivity conclusion"
+  ],
+  "additional_assumptions_absent": [
+    "field",
+    "finite",
+    "flat",
+    "smooth",
+    "principal augmentation kernel"
+  ],
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_private_aliases": false,
+  "new_axioms": false,
+  "audit": "Source, original full consumer, all receipt/log/output/dependency and toolchain hashes verified without Lean execution. Stale UNCOMPILED source comment is provenance only; gate evidence establishes this exact source."
+}

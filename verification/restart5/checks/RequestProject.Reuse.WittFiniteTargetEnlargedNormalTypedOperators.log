@@ -1,0 +1,42 @@
+import took 1.9s
+RequestProject/Reuse/WittFiniteTargetEnlargedNormalTypedOperators.lean:16:8: warning: unused variable `δ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetEnlargedNormalTypedOperators.lean:17:6: warning: unused variable `U`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Semiring took 147ms
+typeclass inference of Semiring took 138ms
+typeclass inference of Module took 189ms
+typeclass inference of Module took 218ms
+let-to-have transformation took 121ms
+type checking took 138ms
+RequestProject/Reuse/WittFiniteTargetEnlargedNormalTypedOperators.lean:30:8: warning: unused variable `I`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetEnlargedNormalTypedOperators.lean:33:8: warning: unused variable `δ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetEnlargedNormalTypedOperators.lean:34:6: warning: unused variable `U`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+cumulative profiling times:
+	.olean serialization 20.9ms
+	attribute application 0.0464ms
+	compilation (IR) 1.99ms
+	compilation (LCNF base) 11.6ms
+	compilation (LCNF mono) 2.18ms
+	elaboration 87.5ms
+	fix level params 1.08ms
+	import 1.9s
+	initialization 44.9ms
+	instantiate metavars 1.26ms
+	interpretation 173ms
+	let-to-have transformation 236ms
+	linting 2.6ms
+	parsing 2.83ms
+	process pre-definitions 50.5ms
+	share common exprs 3.42ms
+	tactic execution 28.2ms
+	type checking 305ms
+	typeclass inference 2.1s

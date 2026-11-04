@@ -1,0 +1,113 @@
+{
+  "status": "CHECKED_ALL_THREE_GATES",
+  "scope": "one exact theorem basename only",
+  "basename": "wittFiniteTargetEnlargedOriginal_exists_chosenPair_normalIdentification",
+  "before": "932c789aecd7bc7fdc2e495d3a645956a6e95c4eaeca125e2b4f0f7f4bb028f4",
+  "after": "4db4e7404b417486904a6cb77ac1da2ed9c939b60f08b1cf9675cea27017dac3",
+  "unchanged": "theorem statement/proof/actions/two universes/caps/consumer",
+  "evidence": "named180s timeout; exact no-output source terminal0 10.3 seconds",
+  "diagnostic_not_acceptance": true,
+  "approval": "Parent 2026-11-04 04:52:28: Proceed exact-basename suggestion exclusion, unchanged full type/proof/actions/universes, require normal independent original consumer gates. Continue.",
+  "checked_gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalChosenPairNormalIdentification.json",
+      "receipt_sha256": "164b54245df66a78aca2a446b1a946e6602a533c842f98b8df7c5fbb7729bd2b",
+      "source_sha256": "4db4e7404b417486904a6cb77ac1da2ed9c939b60f08b1cf9675cea27017dac3",
+      "log_sha256": "de7be52727d0e3c98ffa9ee5a4eb87de5feaeb2a11127df57bb37a8700314e24",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T04:53:52.852851+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalChosenPairNormalIdentification.olean",
+          "bytes": 1250520,
+          "sha256": "9f70920940ab56a5e51a04d3e37542a5147020e751dc9a55569e484ff15bb2d4"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalNormalOperators": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalNormalOperators.olean",
+            "bytes": 325424,
+            "sha256": "d23a34b4fc42159c2af3ee7769ca8971d08c4958a5304bdb22907109116f4693"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorChosenPair": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenPair.olean",
+            "bytes": 715568,
+            "sha256": "436a23ddb0a385a01fd1db90e4fa0fe889f5c71c74fd931b775194d3e2b89715"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalSourceTensorOperators": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOperators.olean",
+            "bytes": 477376,
+            "sha256": "615e98d5ee3933b267d18a408a169711848e7021159a2d8e0781e8984e5d22c9"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedStepDivided": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedStepDivided.olean",
+            "bytes": 754824,
+            "sha256": "539aee9b0264f75c87c40bc7d71780b9a02d6320c1ad93f8176560c569c43c90"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedKernel": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedKernel.olean",
+            "bytes": 410872,
+            "sha256": "839d727e488e7e233db398a03b7c1ad5be550bc6e5953227b18b00bee2849ad3"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetStepReadbacks": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetStepReadbacks.olean",
+            "bytes": 609344,
+            "sha256": "207e963ae57070d396655a928f183aa1311d74e2755a69e3c2b1bd48bbb5077a"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedOriginalChosenPairNormalIdentification-independent-20261104T045352Z.json",
+      "receipt_sha256": "80acbb4b9ddd5eb30ba16cb7036c240ef47c0c75ec10860e8ea8120216ace037",
+      "source_sha256": "3e47cfe8ba4d2a5b8aef4ca47f3bb997ea8e585f13e671243a566750ec80c206",
+      "log_sha256": "6467839540e2db3e96f0f71fd4a643c5f8a27d8eeda7bfd96b00750f98459d67",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T04:53:55.567902+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedOriginalChosenPairNormalIdentification-original-consumer-20261104T045355Z.json",
+      "receipt_sha256": "4fca99478affd840707fe1af4f3b0b4da162c4a1b7e02545f0aeba911bd6fc59",
+      "source_sha256": "e43055a4633cc2a7f7a7ab09ce62bbfa3402c543e4b447948425ca19784f617f",
+      "log_sha256": "0378cb1ac6c91492429b020bab5e6e3e1cc1a1a271e00c1e0a5daf3d243f2554",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T04:54:00.862919+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "exact_byte_reversal_verified": true,
+  "consumer_unchanged_sha256": "e43055a4633cc2a7f7a7ab09ce62bbfa3402c543e4b447948425ca19784f617f",
+  "evidence_records": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T045005Z-actual-identification-direct-ext-timeout/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalChosenPairNormalIdentification.json",
+      "receipt_sha256": "062c81a9640c92f3ee21f534c5e61f1191b8c34ed8a7791bf5339ace3511997d",
+      "source_sha256": "932c789aecd7bc7fdc2e495d3a645956a6e95c4eaeca125e2b4f0f7f4bb028f4",
+      "log_sha256": "ba503e039fcde913cdbb71ac6666935d8bb8112573a1190afc3fedd43cb34cad",
+      "exit_code": 124,
+      "finish_utc": "2026-11-04T04:49:55.884235+00:00"
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/actual-identification-no-output-20261104T045110Z.json",
+      "receipt_sha256": "1405d42fbeeed166cc26f69246ca2517409d4ca70a7ceb4e71d4b9c2a40c7d54",
+      "source_sha256": "932c789aecd7bc7fdc2e495d3a645956a6e95c4eaeca125e2b4f0f7f4bb028f4",
+      "log_sha256": "f7c6513a2a09f8d5c6c322c9673004324b2495223e6ecfda01a524b3b2f9fb39",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T04:51:21.098068+00:00"
+    }
+  ],
+  "causal_limit": "Controlled export metadata intervention succeeded; exact prior timeout cause not established."
+}

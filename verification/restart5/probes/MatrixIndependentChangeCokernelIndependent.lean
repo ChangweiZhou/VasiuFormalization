@@ -1,0 +1,4 @@
+import RequestProject.Reuse.MatrixIndependentChangeCokernel
+set_option pp.universes true in
+#check VasiuICM.matrixIndependentChange_exists_cokernelEquiv
+#print axioms VasiuICM.matrixIndependentChange_exists_cokernelEquiv

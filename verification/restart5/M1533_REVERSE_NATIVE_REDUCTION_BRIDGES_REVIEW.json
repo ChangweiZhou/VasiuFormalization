@@ -1,0 +1,270 @@
+{
+  "milestone": "M1533",
+  "status": "PASS_ALL_SIX_GATES",
+  "modules": [
+    {
+      "module": "NormalOriginalSourceTensorReverseReduction",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceTensorReverseReduction.lean",
+      "source_sha256": "6e5d1c7097e9a2fcd0c2881cc7d10f39bb899082dfc80c1cb403bb6405cf2290",
+      "ta_matches_production": true,
+      "gates": [
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceTensorReverseReduction.json",
+          "receipt_sha256": "8e36a435c125cdd444fac7ce63e12d8d7212c067cbda87fd715cafbcc2030fdc",
+          "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceTensorReverseReduction.lean",
+          "source_sha256": "6e5d1c7097e9a2fcd0c2881cc7d10f39bb899082dfc80c1cb403bb6405cf2290",
+          "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceTensorReverseReduction.log",
+          "log_sha256": "fe4c53537e181adf8f44149e86a51584306a920dbede4483d63e28ec10382bfa",
+          "exit_code": 0,
+          "finish_utc": "2026-11-04T05:26:44.804691+00:00",
+          "artifacts_verified": [
+            {
+              "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorReverseReduction.olean",
+              "bytes": 249120,
+              "sha256": "de52916a7e74878cf927dadc68269e282a1456016e871ace99e342285a35384b"
+            }
+          ],
+          "direct_dependencies_verified": {
+            "RequestProject.Reuse.NormalOriginalSourceTensorMapEquality": [
+              {
+                "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorMapEquality.olean",
+                "bytes": 161416,
+                "sha256": "07c884370a537d96f498c923c8c0f5abeb443d09966c93202b6fe66d20fd2432"
+              }
+            ]
+          },
+          "command": [
+            "timeout",
+            "--kill-after=5s",
+            "180",
+            "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+            "--profile",
+            "-DElab.async=false",
+            "-j1",
+            "-M6500",
+            "-DmaxHeartbeats=200000",
+            "-DsynthInstance.maxHeartbeats=20000",
+            "-o",
+            "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorReverseReduction.olean",
+            "RequestProject/Reuse/NormalOriginalSourceTensorReverseReduction.lean"
+          ]
+        },
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorReverseReduction-independent-20261104T052644Z.json",
+          "receipt_sha256": "3937ebe7a8042bd8d225e6a5b3a051178c7f90c7c5ca0fa3299b34369b1c7da1",
+          "source": "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorReverseReductionIndependent.lean",
+          "source_sha256": "5615070ba9ea19ca3fde3281db92a7a79b0d69376aa098501be11e408745fe8d",
+          "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorReverseReduction-independent-20261104T052644Z.log",
+          "log_sha256": "ba076a217df5c688c7814dbd39b13626698bdd6cf006bbe3660955786a42e471",
+          "exit_code": 0,
+          "finish_utc": "2026-11-04T05:26:46.514819+00:00",
+          "artifacts_verified": [],
+          "direct_dependencies_verified": {},
+          "command": [
+            "timeout",
+            "--kill-after=5s",
+            "180",
+            "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+            "--profile",
+            "-DElab.async=false",
+            "-j1",
+            "-M6500",
+            "-DmaxHeartbeats=200000",
+            "-DsynthInstance.maxHeartbeats=20000",
+            "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorReverseReductionIndependent.lean"
+          ]
+        },
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorReverseReduction-original-type-20261104T052646Z.json",
+          "receipt_sha256": "be8f8234f4463c03c2a39b692baa6c5483e06fde301863cdd1da6ed5bd04bd98",
+          "source": "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorReverseReductionOriginalTypeConsumer.lean",
+          "source_sha256": "debe3fda9eea0662c3190bc1fccb478bba5290c0f06ee74405f9855b49273b35",
+          "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorReverseReduction-original-type-20261104T052646Z.log",
+          "log_sha256": "02aa07438cc97f2daf2960f66194fc75170cfcb20592c0b46e571bcee45bce36",
+          "exit_code": 0,
+          "finish_utc": "2026-11-04T05:26:48.409523+00:00",
+          "artifacts_verified": [],
+          "direct_dependencies_verified": {},
+          "command": [
+            "timeout",
+            "--kill-after=5s",
+            "180",
+            "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+            "--profile",
+            "-DElab.async=false",
+            "-j1",
+            "-M6500",
+            "-DmaxHeartbeats=200000",
+            "-DsynthInstance.maxHeartbeats=20000",
+            "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorReverseReductionOriginalTypeConsumer.lean"
+          ]
+        }
+      ],
+      "declarations": [
+        "normalOriginalSourceTensor_reduction_of_map_eq",
+        "normalOriginalSourceTensor_normal_reduction_of_map_eq"
+      ],
+      "independent_universes": [
+        "uA",
+        "uB",
+        "uL",
+        "uT",
+        "uL2",
+        "uT2",
+        "uP",
+        "uP2"
+      ],
+      "axioms_by_declaration": {
+        "normalOriginalSourceTensor_reduction_of_map_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "normalOriginalSourceTensor_normal_reduction_of_map_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "original_type_consumer": "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorReverseReductionOriginalTypeConsumer.lean",
+      "consumer_sha256": "debe3fda9eea0662c3190bc1fccb478bba5290c0f06ee74405f9855b49273b35",
+      "consumer_unchanged": true
+    },
+    {
+      "module": "NormalHodgeReductionOfAmbient",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalHodgeReductionOfAmbient.lean",
+      "source_sha256": "a3d8538833aa82d72f7e18d66b503b15c8a590652b31d4d86e66a3ebff05a7c6",
+      "ta_matches_production": true,
+      "gates": [
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalHodgeReductionOfAmbient.json",
+          "receipt_sha256": "437d038ff0e51bc8597de9e9b1930ea5d8206436fbf778eea1a447c7592f7df4",
+          "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalHodgeReductionOfAmbient.lean",
+          "source_sha256": "a3d8538833aa82d72f7e18d66b503b15c8a590652b31d4d86e66a3ebff05a7c6",
+          "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalHodgeReductionOfAmbient.log",
+          "log_sha256": "3149e3d961f0268b98d7389df098466709384a4f3ebb1b597faa8a936ea567d0",
+          "exit_code": 0,
+          "finish_utc": "2026-11-04T05:26:50.268844+00:00",
+          "artifacts_verified": [
+            {
+              "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalHodgeReductionOfAmbient.olean",
+              "bytes": 231424,
+              "sha256": "29dc6cc00265a8fbc569d107743cc2e5cba55fdd19cd4b8e3071ec4e3aa82d01"
+            }
+          ],
+          "direct_dependencies_verified": {
+            "RequestProject.Reuse.IdealNormalSubmoduleReduction": [
+              {
+                "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalSubmoduleReduction.olean",
+                "bytes": 205520,
+                "sha256": "a7d752d9e94bc900fd2f48f27be2c83f12f7706f760d53056f7271eb27731fa0"
+              }
+            ]
+          },
+          "command": [
+            "timeout",
+            "--kill-after=5s",
+            "180",
+            "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+            "--profile",
+            "-DElab.async=false",
+            "-j1",
+            "-M6500",
+            "-DmaxHeartbeats=200000",
+            "-DsynthInstance.maxHeartbeats=20000",
+            "-o",
+            "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalHodgeReductionOfAmbient.olean",
+            "RequestProject/Reuse/NormalHodgeReductionOfAmbient.lean"
+          ]
+        },
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalHodgeReductionOfAmbient-independent-20261104T052650Z.json",
+          "receipt_sha256": "fac443236cf74240c315f524b0a068e322a16b7b1b368c803db355f290c0e6bf",
+          "source": "/tmp/vasiu-arithmetic-base/NormalHodgeReductionOfAmbientIndependent.lean",
+          "source_sha256": "65e98d642c9814e61ce2203be75b2c245444806d7a2c644327be4fd9012bee8d",
+          "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalHodgeReductionOfAmbient-independent-20261104T052650Z.log",
+          "log_sha256": "6a431d75247ead77e1a47964f0a9197db6186ffaf9d7d28c6bde57fcf004b184",
+          "exit_code": 0,
+          "finish_utc": "2026-11-04T05:26:51.682760+00:00",
+          "artifacts_verified": [],
+          "direct_dependencies_verified": {},
+          "command": [
+            "timeout",
+            "--kill-after=5s",
+            "180",
+            "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+            "--profile",
+            "-DElab.async=false",
+            "-j1",
+            "-M6500",
+            "-DmaxHeartbeats=200000",
+            "-DsynthInstance.maxHeartbeats=20000",
+            "/tmp/vasiu-arithmetic-base/NormalHodgeReductionOfAmbientIndependent.lean"
+          ]
+        },
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalHodgeReductionOfAmbient-original-type-20261104T052651Z.json",
+          "receipt_sha256": "b01e65e509837379ac217f2609bf2316ba74073c57efd0ec6da405bd8e0e46bc",
+          "source": "/tmp/vasiu-arithmetic-base/NormalHodgeReductionOfAmbientOriginalTypeConsumer.lean",
+          "source_sha256": "6fd510c6921436f9cbac953b49bedfe344023457316b8fcc45330ccc6f1a4d73",
+          "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalHodgeReductionOfAmbient-original-type-20261104T052651Z.log",
+          "log_sha256": "55d8bf78ed04cf8753694e5b506198bc3975310a07c48dee1d75e7d70dc8ab7c",
+          "exit_code": 0,
+          "finish_utc": "2026-11-04T05:26:53.487198+00:00",
+          "artifacts_verified": [],
+          "direct_dependencies_verified": {},
+          "command": [
+            "timeout",
+            "--kill-after=5s",
+            "180",
+            "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+            "--profile",
+            "-DElab.async=false",
+            "-j1",
+            "-M6500",
+            "-DmaxHeartbeats=200000",
+            "-DsynthInstance.maxHeartbeats=20000",
+            "/tmp/vasiu-arithmetic-base/NormalHodgeReductionOfAmbientOriginalTypeConsumer.lean"
+          ]
+        }
+      ],
+      "declarations": [
+        "normalHodgeReduction_of_ambient_reduction"
+      ],
+      "independent_universes": [
+        "uA",
+        "uB",
+        "uL",
+        "uT",
+        "uL2",
+        "uT2"
+      ],
+      "axioms_by_declaration": {
+        "normalHodgeReduction_of_ambient_reduction": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "original_type_consumer": "/tmp/vasiu-arithmetic-base/NormalHodgeReductionOfAmbientOriginalTypeConsumer.lean",
+      "consumer_sha256": "6fd510c6921436f9cbac953b49bedfe344023457316b8fcc45330ccc6f1a4d73",
+      "consumer_unchanged": true
+    }
+  ],
+  "scope": {
+    "ambient": "Literal ringHomTensorMap u = g implies original-source reduction square and the finite-coordinate square of normalCoordinateMorphism u against inverse-coordinate conjugation of g. Eight independent universes; native carriers and actions unchanged.",
+    "hodge": "For arbitrary upper/lower normal ambient and Hodge maps, ambient reduction plus upper/lower subtype coherence implies the exact idealNormalSubmoduleReduction square. Six independent universes, explicit ideal-comap relation; no finite-index requirement.",
+    "integration": "Existing normalCoordinateQMorphism_coe supplies both coe laws for original/native morphism conjugation. No tensor Q/image identification or tensor-Q injectivity is used.",
+    "limits": "Generic reverse-reduction bridges only. Actual NormalNativeMorphismLift remains unaccepted; no arbitrary-upper fullness, group association or classification claimed."
+  },
+  "no_extra_assumptions": [
+    "No scalar surjectivity in ambient reverse bridge",
+    "No tensor-Q injectivity or flatness",
+    "No desired Hodge reduction square premise",
+    "No F/D operator laws needed"
+  ],
+  "repairs": "None. Both source drafts and original full-Type* consumers passed unchanged.",
+  "metadata_exclusions_added": false,
+  "caps_changed": false,
+  "audit_actions": "Verified all six receipts/logs, named outputs, direct dependency hashes/byte counts, binary hashes, source/TA equality, independent universe inventories and printed standard axioms. No compile or production edits."
+}

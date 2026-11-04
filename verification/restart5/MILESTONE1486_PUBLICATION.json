@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-03T21:40:08.176900+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1485,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittFiniteTargetWeakOriginalWindowsFullness"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetWeakOriginalWindowsFullness.lean",
+      "original_sha256": "628c98f3f27f18460218a8c9f0d0afa2cef6d6944fb5867a540fc856c626cacb"
+    },
+    {
+      "path": "verification/restart5/M1486_WEAK_ORIGINAL_FULLNESS_REVIEW.json",
+      "original_sha256": "667c190dbd17ad67fb701842f9dfc2a57bb2f1c0d1fa90c2e1e678e4ae2a1889"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1486.md",
+      "original_sha256": "13c9288f0555c71f3504562d51d5cdfc3897d316866a47b140b140142d7fc31c"
+    },
+    {
+      "path": "verification/restart5/WEAK_ORIGINAL_FULLNESS_METADATA_POLICY.json",
+      "original_sha256": "c0a2674670aefb0d5d1dfc57bbadf0d175f46e14c0ebebfa0bff2080659216b4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetWeakOriginalWindowsFullness.json",
+      "original_sha256": "087ca39671218053427e98e48dd2401de5ba75ab1502a6e2a571a249ecb3f430"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetWeakOriginalWindowsFullness.log",
+      "original_sha256": "fe2a5520e09bf1b8cec7125806a9508ae8382d605fd8a9ad4302d145ea71fe09"
+    },
+    {
+      "path": "verification/restart5/checks/WeakOriginalFullnessOriginalTypeConsumer-20261103T213949Z.json",
+      "original_sha256": "05450a9a7393f1dcea81ced7ac87fce83fb423bec339a064130571af345b3f62"
+    },
+    {
+      "path": "verification/restart5/checks/WeakOriginalFullnessOriginalTypeConsumer-20261103T213949Z.log",
+      "original_sha256": "5c8d7f656d3594237c38da81bee730d4c86ca67b27c7008d924c866613b0ce2c"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetWeakOriginalWindowsFullness-independent-20261103T213936Z.json",
+      "original_sha256": "d5c914eb1fa76f9f8da4f246e87cf6fbc22e9638763f1a1a3102a54c3f2b241c"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetWeakOriginalWindowsFullness-independent-20261103T213936Z.log",
+      "original_sha256": "3339cf46c4f1e96583855267bfcfc6781483ba883e5687ddb4ab6252c6ba08ea"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetWeakOriginalWindowsFullnessIndependent.lean",
+      "original_sha256": "d4ae7b18ebfb6e439c70b401095cb45cf9e91c9a56453acbfe5b8bd0456737dd"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetWeakOriginalWindowsFullnessOriginalTypeConsumer.lean",
+      "original_sha256": "da11c4abf5dab923dac8075ecfa532552df60974990bce841d223c19e3829349"
+    }
+  ]
+}

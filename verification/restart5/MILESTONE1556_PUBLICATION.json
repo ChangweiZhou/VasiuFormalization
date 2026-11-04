@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T11:29:24.012128+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1555,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.BreuilCokernelReversePair"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/BreuilCokernelReversePair.lean",
+      "original_sha256": "8d4d72792546b92b11142d38e0e9811710dd6e122a939b2012fd9477e01176d3"
+    },
+    {
+      "path": "verification/restart5/M1556_BREUIL_REVERSE_PAIR_REVIEW.json",
+      "original_sha256": "a4c99b292caf0a89559b2fd794ef6edacb64d5129c2a6619dbb69c17bbc721b1"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1556.md",
+      "original_sha256": "0085e61ef873b13a9fe8d7c8c3a7aa01bb394f66871f8af143d19b2736c1943c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.BreuilCokernelReversePair.json",
+      "original_sha256": "47c28bbf111587c8bfb582695a807d28439d5daed975ab3444567f1dfc953a23"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.BreuilCokernelReversePair.log",
+      "original_sha256": "5d99b48665fc69a72ebd88b115f94b183a95ab7f9b049c57f2810fa810f90508"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-reverse-pair-independent-20261104T112811Z.json",
+      "original_sha256": "cfb6212f8fcb7e8566fc29584c7fdca02ef95c1416c6069f3d423fe8581402b4"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-reverse-pair-independent-20261104T112811Z.log",
+      "original_sha256": "2191f37c9fa0a4a984b75f6b0a10d63c6062c465d830fd7ffa86570aa08bc77d"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-reverse-pair-original-consumer-20261104T112813Z.json",
+      "original_sha256": "db73ab3b21a6bb50b18bdbaf9014c7f9d771f92d9a3be649409f62d2ee82ca43"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-reverse-pair-original-consumer-20261104T112813Z.log",
+      "original_sha256": "f58a114789587c913bde182a769e472984d1afd30bb8f21f7edc6025a2e6d6da"
+    },
+    {
+      "path": "verification/restart5/probes/BreuilCokernelReversePairIndependent.lean",
+      "original_sha256": "fdc046af98ec775646e05dc07d7ed16f64e32d0745377f7e21db9b0e02e50e59"
+    },
+    {
+      "path": "verification/restart5/probes/BreuilCokernelReversePairOriginalTypeConsumer.lean",
+      "original_sha256": "527800743a8d3bfad33c411011272e1b4de7a047ad16c6480d11509ef6ba3da9"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+import took 1.18s
+VasiuICM.normalCoordinateOriginalTensorHodge_image.{uA, uB, uL, uT, uP} (A : Type uA) (B : Type uB) [CommRing A]
+  [CommRing B] (f : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type uL) (t : Type uT) [Fintype l] [Fintype t]
+  (P : Type uP) [AddCommGroup P] [Module B P] (Q : Submodule B P) (e : ((l → B) × (t → B)) ≃ₗ[B] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion B J l t).range) (hIJ : Ideal.comap f J = I)
+  (hf : Function.Surjective ⇑f) :
+  Submodule.map (↑(VasiuICM.normalCoordinateOriginalBaseChange A B f l t P e))
+      (VasiuICM.ringHomTensorMap A B f (↥(VasiuICM.idealNormalInclusion A I l t).range) ((l → A) × (t → A))
+          (VasiuICM.idealNormalInclusion A I l t).range.subtype).range =
+    Q
+'VasiuICM.normalCoordinateOriginalTensorHodge_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 171ms
+VasiuICM.normalCoordinateOriginalTensorHodgeEquiv.{uA, uB, uL, uT, uP} (A : Type uA) (B : Type uB) [CommRing A]
+  [CommRing B] (f : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type uL) (t : Type uT) [Fintype l] [Fintype t]
+  (P : Type uP) [AddCommGroup P] [Module B P] (Q : Submodule B P) (e : ((l → B) × (t → B)) ≃ₗ[B] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion B J l t).range) (hIJ : Ideal.comap f J = I)
+  (hf : Function.Surjective ⇑f) :
+  ↥(VasiuICM.ringHomTensorMap A B f (↥(VasiuICM.idealNormalInclusion A I l t).range) ((l → A) × (t → A))
+          (VasiuICM.idealNormalInclusion A I l t).range.subtype).range ≃ₗ[B]
+    ↥Q
+'VasiuICM.normalCoordinateOriginalTensorHodgeEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 171ms
+VasiuICM.normalCoordinateOriginalTensorHodgeEquiv_coe.{uA, uB, uL, uT, uP} (A : Type uA) (B : Type uB) [CommRing A]
+  [CommRing B] (f : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type uL) (t : Type uT) [Fintype l] [Fintype t]
+  (P : Type uP) [AddCommGroup P] [Module B P] (Q : Submodule B P) (e : ((l → B) × (t → B)) ≃ₗ[B] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion B J l t).range) (hIJ : Ideal.comap f J = I)
+  (hf : Function.Surjective ⇑f)
+  (q :
+    ↥(VasiuICM.ringHomTensorMap A B f (↥(VasiuICM.idealNormalInclusion A I l t).range) ((l → A) × (t → A))
+          (VasiuICM.idealNormalInclusion A I l t).range.subtype).range) :
+  ↑((VasiuICM.normalCoordinateOriginalTensorHodgeEquiv A B f I J l t P Q e hQ hIJ hf) q) =
+    (VasiuICM.normalCoordinateOriginalBaseChange A B f l t P e) ↑q
+'VasiuICM.normalCoordinateOriginalTensorHodgeEquiv_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 172ms
+VasiuICM.normalCoordinateOriginalTensorHodgeEquiv_tmul_one.{uA, uB, uL, uT, uP} (A : Type uA) (B : Type uB) [CommRing A]
+  [CommRing B] (f : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type uL) (t : Type uT) [Fintype l] [Fintype t]
+  (P : Type uP) [AddCommGroup P] [Module B P] (Q : Submodule B P) (e : ((l → B) × (t → B)) ≃ₗ[B] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion B J l t).range) (hIJ : Ideal.comap f J = I)
+  (hf : Function.Surjective ⇑f) (q : ↥(VasiuICM.idealNormalInclusion A I l t).range) :
+  (VasiuICM.normalCoordinateOriginalTensorHodgeEquiv A B f I J l t P Q e hQ hIJ hf)
+      ⟨VasiuICM.ringHomTensorTmul A B f ((l → A) × (t → A)) 1 ↑q, ⋯⟩ =
+    (VasiuICM.normalCoordinateOriginalQReduction A B f I J l t P Q e hQ hIJ) q
+'VasiuICM.normalCoordinateOriginalTensorHodgeEquiv_tmul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 171ms
+cumulative profiling times:
+	elaboration 686ms
+	import 1.18s
+	initialization 28.9ms
+	interpretation 141ms
+	linting 1.11ms
+	parsing 0.34ms

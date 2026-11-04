@@ -1,0 +1,149 @@
+{
+  "milestone": "M1544",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetNormalLiftChosenInverseComparison.lean",
+  "source_sha256": "9e01bb277b7fe2e1784be487e72bdb48cfa6bfba7a6fb6d994dde8290a376bb0",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetNormalLiftChosenInverseComparison.json",
+      "receipt_sha256": "ed667c30c23e424079bf5ab6b1c645f0d73e1df9001ef437f65bfb74aec6b0d9",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetNormalLiftChosenInverseComparison.lean",
+      "source_sha256": "9e01bb277b7fe2e1784be487e72bdb48cfa6bfba7a6fb6d994dde8290a376bb0",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetNormalLiftChosenInverseComparison.log",
+      "log_sha256": "9cd4747336927641d80d7c2b29799b005d6dfb1c9a69b7d29237df22aa5e74fb",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T09:48:32.507398+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalLiftChosenInverseComparison.olean",
+          "bytes": 983144,
+          "sha256": "dfb87389bb0deb66313dd52366939981ccf5cc778312e3d527f96a280ebcdfbb"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WittFiniteTargetNormalLiftChosenComparison": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalLiftChosenComparison.olean",
+            "bytes": 2156760,
+            "sha256": "1ede86789c796ff35e9cbb3de20cb1e26f6a87a93eb42968267a1ab3dd661ccd"
+          }
+        ],
+        "RequestProject.Reuse.OriginalWindowEquivInverseSquares": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalWindowEquivInverseSquares.olean",
+            "bytes": 102072,
+            "sha256": "7e4504fe63425956e00734b6d4b0533c7a2d23107014d19e710abdbd5435524d"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalLiftChosenInverseComparison.olean",
+        "RequestProject/Reuse/WittFiniteTargetNormalLiftChosenInverseComparison.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetNormalLiftChosenInverseComparison-independent-20261104T094832Z.json",
+      "receipt_sha256": "0419efb0b363c3fdab27c1b4eaaa939b0ddc455ca18e935f1a75358102d2507a",
+      "source": "/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalLiftChosenInverseComparisonIndependent.lean",
+      "source_sha256": "53dd1a0ffc42965cf1de175e44fc591944114d31ac0d64630f2dd9bf666f9c97",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetNormalLiftChosenInverseComparison-independent-20261104T094832Z.log",
+      "log_sha256": "183eab3856c6ec22601dd4f34150c46f341e4ed13abeed0df60a6a8def67dc64",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T09:48:36.404717+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalLiftChosenInverseComparisonIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/normal-lift-chosen-inverse-original-consumer-20261104T094836Z.json",
+      "receipt_sha256": "07e69537ee769ef577b9517f37e2fbf036972e3e6ae2af8fcfbc3054a16de355",
+      "source": "/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalLiftChosenInverseComparisonOriginalTypeConsumer.lean",
+      "source_sha256": "34401b380f67c8264f8ad8bf7c82e49ee712c1e7694ea90d62948828c4319d71",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/normal-lift-chosen-inverse-original-consumer-20261104T094836Z.log",
+      "log_sha256": "6ef1358d3ca77a05d2a09869868318350d57dde8e482b8ff88b44e623f1c6436",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T09:49:46.100867+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalLiftChosenInverseComparisonOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declarations": [
+    "wittFiniteTargetNormalLift_chosen_inverse_comparison_cachedProposition",
+    "wittFiniteTargetNormalLift_chosen_inverse_comparison"
+  ],
+  "independent_universes": [
+    "uK",
+    "uL",
+    "uT",
+    "uP"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalLiftChosenInverseComparisonOriginalTypeConsumer.lean",
+  "consumer_sha256": "34401b380f67c8264f8ad8bf7c82e49ee712c1e7694ea90d62948828c4319d71",
+  "consumer_unchanged": true,
+  "statement_check": "Full expanded original Type* consumer exactly matches cached-proposition telescope/body after named universe substitution. It includes the same four canonical inferInstance caches, not a cache-erased substitute. Both public declarations independently retain all four universes.",
+  "canonical_caches": [
+    "letI chosenComparisonUpperRing : CommRing A := inferInstance",
+    "letI chosenComparisonLowerRing : CommRing B := inferInstance",
+    "letI chosenComparisonNormalModule : Module A ((l \u2192 A) \u00d7 (t \u2192 A)) := inferInstance",
+    "letI chosenComparisonHodgeModule : Module A (LinearMap.range (idealNormalInclusion A I l t)) := inferInstance"
+  ],
+  "scope": "Actual enlarged Witt upper normal lift with arbitrary independent finite index types l/t and original lower module P. Given one fixed tuple e,hc,U and original reduction D/F squares, for every supplied upper hIP/projectivity/ideal-action/span certificate tuple, derive inverse coe/F/D compatibility for the chosen native tensor pair and the existing ambient/Hodge linear equivalences.",
+  "same_tuple": "No fresh existential witness selection, normalization, or second lift. The given e,hc,U and hIP/hproj/hact/hspan are used literally throughout. M1525 produces suitable witnesses at l=Fin r,t=Fin s; this theorem is the fixed-tuple inverse comparison, not another large existence wrapper.",
+  "premises": "Original source reduction squares hRD/hRF remain inputs. Desired native forward or inverse squares are NOT premises: actual chosenPair_comparison derives forward native squares from these original reduction laws and the pure-generator readbacks.",
+  "proof_dependencies": [
+    "wittFiniteTargetEnlargedOriginal_chosenPair_comparison",
+    "normalCoordinateOriginalBaseChange_tmul",
+    "normalCoordinateOriginalTensorHodgeEquiv_tmul_one",
+    "normalCoordinateOriginalTensorHodgeEquiv_coe",
+    "originalWindowEquiv_inverse_squares"
+  ],
+  "proof": "Derive forward map equalities internally with the actual chosen-pair comparison donor. Apply generic inverse-square theorem, supply native subtype compatibility, and evaluate forward map equalities via LinearMap.congr_fun.",
+  "actions": "Exact original upper normal operators (accepted typed aliases), actual frame maps/ideals, canonical quotient module from hIP, literal native tensor carriers and Hodge image, chosen native operator pair. Canonical caches use existing inferInstance terms; no alternative action, tensor-Q injectivity or flatness assumption.",
+  "metadata_exclusion": false,
+  "new_private_aliases": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "remaining_scope": "Together with M1525 this supplies two-sided object comparison for the finite-step weak-window restriction. No p-divisible-group association, group classification or categorical equivalence framework is claimed.",
+  "audit_actions": "Read/hash verification of all three source/receipt/log gates, named outputs/direct dependency artifacts and compiler binary; no compiler execution or accepted source edits. Stale UNCOMPILED comment retained unchanged."
+}

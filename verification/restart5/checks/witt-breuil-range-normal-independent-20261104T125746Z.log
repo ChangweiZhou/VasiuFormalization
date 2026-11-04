@@ -1,0 +1,56 @@
+import took 1.47s
+VasiuICM.wittFinTwoBreuil_exists_rangeNormalCoordinates.{uK, uQ, uI} (p : Nat) [Fact (Nat.Prime p)] (k : Type uK)
+  [Field.{uK} k] [CharP.{uK} k p] [PerfectRing.{uK} k p] :
+  let S := MvPowerSeries.{0, uK} (Fin 2) (WittVector.{uK} p k);
+  let E := HSub.hSub.{uK, uK, uK} (↑p) (MvPowerSeries.X.{0, uK} 0);
+  have σ := VasiuICM.wittPowerSeriesFrobenius.{uK} 2 p k;
+  ∀ (Q : Type uQ) [inst : AddCommGroup.{uQ} Q] [inst_1 : Module.{uK, uQ} S Q] (ι : Type uI)
+    (b : Module.Basis.{uI, uK, uQ} ι S Q) [Finite.{uI + 1} ι]
+    (φ : LinearMap.{uK, uK, uQ, max uQ uK} (RingHom.id.{uK} S) Q (VasiuICM.ringHomTensorCarrier.{uK, uK, uQ} S S σ Q))
+    (ht :
+      Module.IsTorsionBy.{uK, max (max uK uQ) uQ uK} S
+        (HasQuotient.Quotient.{max uQ uK, max uK uQ} (VasiuICM.ringHomTensorCarrier.{uK, uK, uQ} S S σ Q)
+          (LinearMap.range.{uK, uK, uQ, max uK uQ} φ))
+        E),
+    ∃ ψ D F,
+      And
+        (∀ (q : Q),
+          Eq.{max (uK + 1) (uQ + 1)} (D ((LinearMap.rangeRestrict.{uK, uK, uQ, max uK uQ} φ) q))
+            (VasiuICM.ringHomTensorTmul.{uK, uK, uQ} S S σ Q 1 q))
+        (And
+          (∀ (v : VasiuICM.ringHomTensorCarrier.{uK, uK, uQ} S S σ Q),
+            Eq.{max (uK + 1) (uQ + 1)} (F v) (VasiuICM.ringHomTensorTmul.{uK, uK, uQ} S S σ Q 1 (ψ v)))
+          (And
+            (∀ (a : ↥(Ideal.span.{uK} (singleton.{uK, uK} E))) (v : VasiuICM.ringHomTensorCarrier.{uK, uK, uQ} S S σ Q)
+              (q : ↥(LinearMap.range.{uK, uK, uQ, max uK uQ} φ)),
+              Eq.{max (uK + 1) (uQ + 1)} (↑q) (HSMul.hSMul.{uK, max uK uQ, max uK uQ} (↑a) v) →
+                Eq.{max (uK + 1) (uQ + 1)} (D q)
+                  (HSMul.hSMul.{uK, max uK uQ, max uK uQ} ((VasiuICM.wittFinTwoDividedFrobenius.{uK} p k) a) (F v)))
+            (And
+              (Eq.{max (uK + 1) (uQ + 1)}
+                (Submodule.span.{uK, max uK uQ} S (Set.range.{max uK uQ, max (uK + 1) (uQ + 1)} ⇑D))
+                Top.top.{max uK uQ})
+              (∃ (hIP :
+                LE.le.{max uK uQ}
+                  (HSMul.hSMul.{uK, max uK uQ, max uK uQ} (Ideal.span.{uK} (singleton.{uK, uK} E)) Top.top.{max uK uQ})
+                  (LinearMap.range.{uK, uK, uQ, max uK uQ} φ)),
+                And
+                  (Eq.{max (uK + 1) (uQ + 1)} (Module.IsTorsionBy.module.{uK, max uK uQ} ht)
+                    (VasiuICM.originalSubmoduleQuotientModule.{uK, max uQ uK} S
+                      (VasiuICM.ringHomTensorCarrier.{uK, uK, uQ} S S σ Q) (Ideal.span.{uK} (singleton.{uK, uK} E))
+                      (LinearMap.range.{uK, uK, uQ, max uK uQ} φ) hIP))
+                  (∃ r s e,
+                    Eq.{uK + 1}
+                      (Submodule.comap.{uK, uK, uK, max uK uQ} (↑e) (LinearMap.range.{uK, uK, uQ, max uK uQ} φ))
+                      (LinearMap.range.{uK, uK, uK, uK}
+                        (VasiuICM.idealNormalInclusion.{uK, 0, 0} S (Ideal.span.{uK} (singleton.{uK, uK} E)) (Fin r)
+                          (Fin s))))))))
+'VasiuICM.wittFinTwoBreuil_exists_rangeNormalCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 841ms
+cumulative profiling times:
+	elaboration 841ms
+	import 1.47s
+	initialization 33ms
+	interpretation 156ms
+	linting 0.478ms
+	parsing 0.129ms

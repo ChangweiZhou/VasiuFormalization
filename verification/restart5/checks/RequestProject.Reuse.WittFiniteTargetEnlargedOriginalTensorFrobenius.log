@@ -1,0 +1,47 @@
+import took 1.35s
+elaboration took 203ms
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorFrobenius.lean:27:8: warning: unused variable `δB`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorFrobenius.lean:33:5: warning: unused variable `heD`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorFrobenius.lean:36:5: warning: unused variable `heF`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorFrobenius.lean:38:8: warning: unused variable `hIJ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorFrobenius.lean:39:8: warning: unused variable `hf`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorFrobenius.lean:52:4: warning: Try this: intro A B f I J σ τ δA δB Q r s e hc U D F heD heF hIJ hf
+typeclass inference of Semiring took 154ms
+typeclass inference of Semiring took 137ms
+typeclass inference of Module took 196ms
+typeclass inference of Semiring took 159ms
+typeclass inference of Semiring took 146ms
+typeclass inference of Module took 202ms
+tactic execution of Lean.Parser.Tactic.exact took 408ms
+type checking took 278ms
+elaboration took 403ms
+cumulative profiling times:
+	.olean serialization 7.74ms
+	attribute application 0.0219ms
+	compilation (IR) 1.71ms
+	compilation (LCNF base) 3.32ms
+	compilation (LCNF mono) 1.04ms
+	elaboration 606ms
+	fix level params 1.84ms
+	import 1.35s
+	initialization 29.3ms
+	instantiate metavars 13.6ms
+	interpretation 185ms
+	let-to-have transformation 80.2ms
+	linting 5.36ms
+	parsing 3.69ms
+	process pre-definitions 4.54ms
+	share common exprs 5.85ms
+	tactic execution 564ms
+	type checking 278ms
+	typeclass inference 4.41s

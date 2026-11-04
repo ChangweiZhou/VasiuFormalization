@@ -1,0 +1,72 @@
+{
+  "milestone": "M1475",
+  "verdict": "PASS_ACTUAL_NORMAL_AUTOMORPHISM_LIFT",
+  "review_mode": "Exact-source semantic and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "JacobsonSurjectionMatrixLift",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/JacobsonSurjectionMatrixLift.lean",
+      "sha256": "219815cb9b819dd7be80d0a39ce9b797d6d65a94e690f306284d667310f733d3",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.JacobsonSurjectionMatrixLift.json",
+      "named_finish": "2026-11-03T18:36:50.061404+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/JacobsonSurjectionMatrixLift-independent-20261103T183650Z.json",
+      "independent_finish": "2026-11-03T18:36:52.099145+00:00",
+      "independent_consumer_sha256": "f88a5fde3f27b8ebea0b43933a16c31f14d3cf4a8ac8540641dfe8cd2cacba77",
+      "declarations": [
+        "jacobsonSurjection_unit_reflect",
+        "jacobsonSurjection_matrix_lift"
+      ],
+      "status": "PASS"
+    },
+    {
+      "module": "JacobsonBasisAutomorphismLift",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/JacobsonBasisAutomorphismLift.lean",
+      "sha256": "69929d85c96934167842b5b6fdb69a31b174b02093f336fd4b8f6c50336496c2",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.JacobsonBasisAutomorphismLift.json",
+      "named_finish": "2026-11-03T18:36:54.430570+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/JacobsonBasisAutomorphismLift-independent-20261103T183654Z.json",
+      "independent_finish": "2026-11-03T18:36:56.321950+00:00",
+      "independent_consumer_sha256": "9d63f8b485a832f08663e75176352d38b11e92f6edcce659c5ca5b036bdffee6",
+      "declarations": [
+        "jacobsonBasisAutomorphism_exists_lift"
+      ],
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetNormalAutomorphismLift",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetNormalAutomorphismLift.lean",
+      "sha256": "48d020220e94a16a6c4a9fc0fd98d7ac74e8ebca754283af26b976ce37b7f136",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetNormalAutomorphismLift.json",
+      "named_finish": "2026-11-03T18:37:31.125258+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetNormalAutomorphismLift-independent-20261103T183731Z.json",
+      "independent_finish": "2026-11-03T18:37:33.823360+00:00",
+      "independent_consumer_sha256": "354dcd6bb00036e5e9309adda7a8307e503ef44935a727a338e704c63c618808",
+      "declarations": [
+        "wittFiniteTargetNormalAutomorphism_exists_lift"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "original_type_consumer": {
+    "source": "/tmp/vasiu-arithmetic-base/WittFiniteTargetAutomorphismOriginalTypeConsumer.lean",
+    "sha256": "153021ba48bc97a039fe2da1eb50666129dd1ed7c80fe9ab66a1a767c8f01c7b",
+    "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetAutomorphism-original-type-consumer-20261103T183740Z.json",
+    "finish": "2026-11-03T18:37:45.762966+00:00",
+    "status": "PASS",
+    "exact_statement_text_matches": true
+  },
+  "scope": [
+    "Unit reflection is proved for a surjective commutative-ring map whose kernel lies in the Jacobson radical: lift an inverse of f(a), obtain ab-1 in the radical, deduce ab is a unit and then a is a unit. No local-ring hypothesis is used.",
+    "Matrix lift chooses preimages entrywise and reflects determinant invertibility through the preceding theorem. The basis automorphism lift transports this invertible matrix through the existing matrix/linear-map algebra equivalences and proves the exact semilinear reduction square by basis extensionality.",
+    "Actual finite-target specialization supplies ring surjectivity and the proved step-kernel containment in the Jacobson radical. For arbitrary supplied downstairs ordinary automorphism V it produces U and both the ambient reduction square and canonicalAutomorphismReduction(U)=V. No caller lifted automorphism or invertibility assumption beyond V being an automorphism is introduced.",
+    "The actual arithmetic scope requires prime p and n at least one, but no odd-prime bound. It assumes neither finite-target localness nor a square-zero Witt kernel nor containment of that kernel in the ordinary constant-coefficient ideal."
+  ],
+  "metadata": {
+    "suggestion_exclusions": "None in these three modules."
+  },
+  "limitations": [
+    "Fixed finite standard-product normal automorphism lift only. D/F object reduction squares are a separate uncompiled consumer.",
+    "No arbitrary-window equivalence, crystalline induction, inverse-limit construction or group association. Private continuation; public cutoff M1460."
+  ],
+  "verified": "Production/TA equality and named source hashes, complete independent inventories, consumer/log hashes and exit-zero/no-sorryAx checks verified. Original-type consumer matches the complete actual statement including its V binder."
+}

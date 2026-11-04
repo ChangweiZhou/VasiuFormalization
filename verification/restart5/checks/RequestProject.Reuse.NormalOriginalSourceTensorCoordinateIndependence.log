@@ -1,0 +1,27 @@
+import took 1.23s
+RequestProject/Reuse/NormalOriginalSourceTensorCoordinateIndependence.lean:21:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.normalOriginalSourceTensorFrobenius_eq_of_original_readbacks`:
+  hf
+  hIJ
+  hQ
+  hQ2
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hf hIJ hQ hQ2 in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+cumulative profiling times:
+	.olean serialization 81.1ms
+	attribute application 0.0227ms
+	elaboration 88.5ms
+	fix level params 0.65ms
+	import 1.23s
+	initialization 34.8ms
+	instantiate metavars 0.943ms
+	interpretation 165ms
+	let-to-have transformation 0.118ms
+	linting 3.33ms
+	parsing 3.32ms
+	process pre-definitions 0.984ms
+	share common exprs 1.58ms
+	tactic execution 27.7ms
+	type checking 38ms
+	typeclass inference 313ms

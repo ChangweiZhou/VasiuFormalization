@@ -1,0 +1,7 @@
+import RequestProject.Reuse.IdealNormalFeedbackValue
+#check VasiuICM.idealNormalFeedbackCoefficients
+#print axioms VasiuICM.idealNormalFeedbackCoefficients
+#check VasiuICM.idealNormalFeedbackValue
+#print axioms VasiuICM.idealNormalFeedbackValue
+#check VasiuICM.idealNormalFeedbackValue_coe
+#print axioms VasiuICM.idealNormalFeedbackValue_coe

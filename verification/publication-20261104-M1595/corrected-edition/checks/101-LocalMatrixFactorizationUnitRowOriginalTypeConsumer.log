@@ -1,0 +1,18 @@
+import took 1.16s
+verification/restart5/probes/LocalMatrixFactorizationUnitRowOriginalTypeConsumer.lean:6:15: warning: unused variable `hE`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+cumulative profiling times:
+	attribute application 0.0105ms
+	elaboration 5.38ms
+	fix level params 0.0409ms
+	import 1.16s
+	initialization 35ms
+	instantiate metavars 0.0354ms
+	interpretation 133ms
+	linting 0.769ms
+	parsing 0.439ms
+	process pre-definitions 0.169ms
+	share common exprs 0.0927ms
+	type checking 1.49ms
+	typeclass inference 17.3ms

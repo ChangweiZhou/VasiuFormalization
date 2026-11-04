@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T14:35:02.525995+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1590,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.BreuilFixedComparisonLiftCoherence"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/BreuilFixedComparisonLiftCoherence.lean",
+      "original_sha256": "a994716f95f9ce759ae6c8accb5d8e77f0d926844503d1584de9a3d1a1de1e1c"
+    },
+    {
+      "path": "verification/restart5/M1591_FIXED_COMPARISON_COHERENCE_REVIEW.json",
+      "original_sha256": "e07c40d7d17675746b45609f369435bdeef84fd605f2bf5547370963a5b1ca7f"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1591.md",
+      "original_sha256": "f13a0c4397fdd90238d4dfe212247055c9a269f6568eeb2ec4013bc48f2bbda6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.BreuilFixedComparisonLiftCoherence.json",
+      "original_sha256": "c5721f29563fb97e03736ae47e6006f26313731d911d9ed4c36a998794cdf6f5"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.BreuilFixedComparisonLiftCoherence.log",
+      "original_sha256": "ebbad59ae211295c76b3e181658e8c1358586586b40c56ea98c670863b8a5eba"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-fixed-comparison-lift-coherence-independent-20261104T143406Z.json",
+      "original_sha256": "6dad26bc2764abd138391c488a9af56ddbd0365d2778d42ba2d08d5aeeabe64a"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-fixed-comparison-lift-coherence-independent-20261104T143406Z.log",
+      "original_sha256": "0e77b5e8faab8b052eb15fcbfdc28ee7b507406ec9ae91314c2531de5c1b6a91"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-fixed-comparison-lift-coherence-original-consumer-20261104T143408Z.json",
+      "original_sha256": "ecb3d97e43a9d424f3434782b4e09ef6c0cbb101e459a02a5bf613b60a3a91cc"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-fixed-comparison-lift-coherence-original-consumer-20261104T143408Z.log",
+      "original_sha256": "d5ab3c9e5dd070f9317eb9a4bd7e2a1113ec133db31d24803b9f033cf028c53b"
+    },
+    {
+      "path": "verification/restart5/probes/BreuilFixedComparisonLiftCoherenceIndependent.lean",
+      "original_sha256": "edd497526359cdf7a1da84f663fc621f8461bacec8a0e2abc8582c98f3537467"
+    },
+    {
+      "path": "verification/restart5/probes/BreuilFixedComparisonLiftCoherenceOriginalTypeConsumer.lean",
+      "original_sha256": "dd00bb97c1ff32adbdab34e0df862d2a51f432ca4d23be351b96044f49c79a14"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "milestone": "M1498",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorOperatorLaws.lean",
+  "source_sha256": "eedbc3fda093bd1369215ddcedd6166141a8336d294ce7f5d512950526fbd79b",
+  "ta_matches_production": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorOperatorLaws.json",
+      "receipt_sha256": "8da5b17fd8d8ad4426b130102c6d417f1a97cdbd04891124511d4bdfcc206c58",
+      "source_sha256": "eedbc3fda093bd1369215ddcedd6166141a8336d294ce7f5d512950526fbd79b",
+      "log_sha256": "bbd0b4fa0d020935114b25405f2c2dc702b19939088fd593eb6ef1d14ae04df8",
+      "exit_code": 0,
+      "finish_utc": "2026-11-03T23:52:20.938070+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorOperatorLaws.olean",
+          "bytes": 1642360,
+          "sha256": "56ac80953cd0be907e2e858397d357c5ced91f71d288878ea604c6fee3e7b598"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.NormalOriginalSourceTensorHodgeIdealContainment": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeIdealContainment.olean",
+            "bytes": 157208,
+            "sha256": "2f0d30127172c6fd1d5d0a64ab3e78b6c29f1081ca8ce9fe8a949e72991647a2"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalSourceTensorOperatorAction": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOperatorAction.olean",
+            "bytes": 182120,
+            "sha256": "d9360d91ef33d2a39f632ace8278ec9d80ae1f3c07c25466a7fc1d386e21fe18"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalSourceTensorOperatorGeneration": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOperatorGeneration.olean",
+            "bytes": 382968,
+            "sha256": "68017ccd220b0e50f01b5e0c4080b49976eb804754bfdefb3846c3d1478f3ec0"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetDividedReadbacks": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetDividedReadbacks.olean",
+            "bytes": 673200,
+            "sha256": "8a30ce8d6e6e8677f459b9b95f05d5177f28423ce00b53e971f4adc7e9483004"
+          }
+        ],
+        "RequestProject.Reuse.SemilinearMapSmulFromEq": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/SemilinearMapSmulFromEq.olean",
+            "bytes": 55712,
+            "sha256": "02660d31f4eb6cda9df915d2fd495ecfb9de78f744a06772f0458749d426f77b"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalNormalOperators": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalNormalOperators.olean",
+            "bytes": 325424,
+            "sha256": "d23a34b4fc42159c2af3ee7769ca8971d08c4958a5304bdb22907109116f4693"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalSourceTensorOperators": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOperators.olean",
+            "bytes": 477376,
+            "sha256": "615e98d5ee3933b267d18a408a169711848e7021159a2d8e0781e8984e5d22c9"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedStepDivided": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedStepDivided.olean",
+            "bytes": 754824,
+            "sha256": "539aee9b0264f75c87c40bc7d71780b9a02d6320c1ad93f8176560c569c43c90"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedKernel": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedKernel.olean",
+            "bytes": 410872,
+            "sha256": "839d727e488e7e233db398a03b7c1ad5be550bc6e5953227b18b00bee2849ad3"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetStepReadbacks": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetStepReadbacks.olean",
+            "bytes": 609344,
+            "sha256": "207e963ae57070d396655a928f183aa1311d74e2755a69e3c2b1bd48bbb5077a"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedOriginalTensorOperatorLaws-independent-20261103T235220Z.json",
+      "receipt_sha256": "15be2ac580f621b58bb7fa9be57809dfc134aea2f7ed7326b79e11fc9cb6fa13",
+      "source_sha256": "1f4a98f7259c0db43c0ab88ae66a9fb2fa324d50c25c6adf39807e91982fbae4",
+      "log_sha256": "8b4d5d92ee36511d344200fb3e76e3e84041f36acf63859077cc8121178fc09d",
+      "exit_code": 0,
+      "finish_utc": "2026-11-03T23:52:23.620175+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/actual-tensor-operator-laws-original-consumer-20261103T235223Z.json",
+      "receipt_sha256": "5be110fe53eb55eb568e26ebb47c5f2cee7a515019a206cfefc253aa39971e5c",
+      "source_sha256": "cf80d56578a620552867480832c3483e678746d409023c0608cd5353da26301e",
+      "log_sha256": "14254f220241449da845e73dcdcd770be53bc7d3da3f8a1a4bfc99650a72e2aa",
+      "exit_code": 0,
+      "finish_utc": "2026-11-03T23:52:32.045315+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declaration": "wittFiniteTargetEnlargedOriginal_exists_tensorOperatorLaws",
+  "independent_universes": [
+    "uK",
+    "uP"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_consumer_unchanged_sha256": "cf80d56578a620552867480832c3483e678746d409023c0608cd5353da26301e",
+  "metadata_policy": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/ACTUAL_ORIGINAL_TENSOR_OPERATOR_LAWS_METADATA_POLICY.json",
+  "metadata_policy_sha256": "f6dc3907bd709604213da4978d35dcdb07a62037666fc7129196a38eccd2b12b",
+  "metadata_only_reversal_verified": true,
+  "pre_metadata_source_sha256": "4e111e0f440952123a536679818e33687e5bb1a987ff6431ec79c1eca5f4de6f",
+  "scope": "Actual enlarged finite-step original-source normalization and literal native PB/QB operator laws.",
+  "normalization": "Exactly one M1488 call produces r,s,e,hc,U,heD,heF; same tuple used throughout.",
+  "inputs": [
+    "Original finite-projective upper P",
+    "Original Q with hIP",
+    "P/Q projectivity under exact hIP-derived residue action",
+    "Original semilinear D/F with ideal-action and span-D laws"
+  ],
+  "conclusions": [
+    "Produced normal coordinates and source operator readbacks",
+    "All four pure/scaled native tensor F/D readbacks",
+    "J\u2022top\u2264QB for actual image QB",
+    "Lower ideal-action law on literal QB",
+    "Span of native divided operator range is top"
+  ],
+  "discharged_actual_premises": [
+    "Lower tau(a)=p*deltaB(a) via wittFiniteTargetDividedFrobenius_relation",
+    "a0=wittFiniteTargetVOne",
+    "deltaB(a0)=1 via wittFiniteTargetDividedFrobenius_VOne"
+  ],
+  "not_assumed": [
+    "Tensor Q injectivity",
+    "Flatness",
+    "Desired target law certificates"
+  ],
+  "excluded": [
+    "Target ambient/native quotient finite-projectivity certificates",
+    "Coordinate-choice independence",
+    "Group association/classification"
+  ],
+  "history": "Initial interrupted run is separate from the later genuine named180timeout; successful no-output diagnostic motivated approved exact-basename metadata candidate, not proof of exact timeout cause.",
+  "caps_unchanged": true,
+  "reviewer_compiled": false
+}

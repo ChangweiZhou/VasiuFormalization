@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T03:49:56.510320+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1522,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalChosenPairComparison"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetEnlargedOriginalChosenPairComparison.lean",
+      "original_sha256": "404f0c5a1142803d59698f4ff832dafa20d589135da294182c2795e2894f1d6a"
+    },
+    {
+      "path": "verification/restart5/ACTUAL_ABSTRACT_CHOSEN_PAIR_COMPARISON_METADATA_POLICY.json",
+      "original_sha256": "e6e2550db40071b8e4e414c97bf1eceba76100234b73df8876fbeab190d87e80"
+    },
+    {
+      "path": "verification/restart5/M1523_ACTUAL_ABSTRACT_CHOSEN_PAIR_COMPARISON_REVIEW.json",
+      "original_sha256": "fe13e6ec4077d5e26118781e0db343565034afbde5edfa10d52ca7ea1d7766f7"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1523.md",
+      "original_sha256": "211f936b84a6bf974bce595e6f7da203c92d40dadc7bf2642eb093013c23585e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalChosenPairComparison.json",
+      "original_sha256": "be96c3c853705867a008508dcba6b5cc741c3a6c9eaa6c79c9cac4f0c4167192"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalChosenPairComparison.log",
+      "original_sha256": "2435002fc755d415b9768cb19f1e0816afcfd4ed32d8b87898d37e57bf1e31ff"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedOriginalChosenPairComparison-independent-20261104T034842Z.json",
+      "original_sha256": "c30e215aa1798d25c6b516e4a2f2e9df8e1e7b01e3e7c9ee0e728722aa032a35"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedOriginalChosenPairComparison-independent-20261104T034842Z.log",
+      "original_sha256": "8044e8107be6c21df855185356880fbddc67670ee5adaed8888ba75f8d739b02"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedOriginalChosenPairComparison-original-consumer-20261104T034845Z.json",
+      "original_sha256": "43a14151697ad5739dd343b1597de9941c4c5d8634bd9f68a04f86429eda0bef"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedOriginalChosenPairComparison-original-consumer-20261104T034845Z.log",
+      "original_sha256": "9e0074d19d5c13ecaadc4730c72d6803ab5d810baf5cc6d68d9e957d26f47a11"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetEnlargedOriginalChosenPairComparisonIndependent.lean",
+      "original_sha256": "d0f1712f3b7b2db8bb467f5bd1e0fc705131fe82b615809a2d8d1723a0915698"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetEnlargedOriginalChosenPairComparisonOriginalTypeConsumer.lean",
+      "original_sha256": "5cb52610f432dff9bc0f221414330bf97055e0306cfdb02eec6f4617bbded312"
+    }
+  ]
+}

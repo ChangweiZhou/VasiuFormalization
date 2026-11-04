@@ -1,0 +1,37 @@
+import took 1.14s
+VasiuICM.breuilRangeWindow_existsUnique_originalMorphism.{uA, uQ, uR} (A : Type uA) [CommRing.{uA} A]
+  (σ : RingHom.{uA, uA} A A) (Q : Type uQ) [AddCommGroup.{uQ} Q] [Module.{uA, uQ} A Q] (R : Type uR)
+  [AddCommGroup.{uR} R] [Module.{uA, uR} A R]
+  (φ : LinearMap.{uA, uA, uQ, max uQ uA} (RingHom.id.{uA} A) Q (VasiuICM.ringHomTensorCarrier.{uA, uA, uQ} A A σ Q))
+  (φ' : LinearMap.{uA, uA, uR, max uR uA} (RingHom.id.{uA} A) R (VasiuICM.ringHomTensorCarrier.{uA, uA, uR} A A σ R))
+  (D :
+    LinearMap.{uA, uA, max uA uQ, max uQ uA} σ (↥(LinearMap.range.{uA, uA, uQ, max uA uQ} φ))
+      (VasiuICM.ringHomTensorCarrier.{uA, uA, uQ} A A σ Q))
+  (D' :
+    LinearMap.{uA, uA, max uA uR, max uR uA} σ (↥(LinearMap.range.{uA, uA, uR, max uA uR} φ'))
+      (VasiuICM.ringHomTensorCarrier.{uA, uA, uR} A A σ R))
+  (g :
+    LinearMap.{uA, uA, max uQ uA, max uR uA} (RingHom.id.{uA} A) (VasiuICM.ringHomTensorCarrier.{uA, uA, uQ} A A σ Q)
+      (VasiuICM.ringHomTensorCarrier.{uA, uA, uR} A A σ R)) :
+  Function.Injective.{uR + 1, max (uA + 1) (uR + 1)} ⇑φ' →
+    (∀ (q : Q),
+        Eq.{max (uA + 1) (uQ + 1)} (D ((LinearMap.rangeRestrict.{uA, uA, uQ, max uA uQ} φ) q))
+          (VasiuICM.ringHomTensorTmul.{uA, uA, uQ} A A σ Q 1 q)) →
+      (∀ (r : R),
+          Eq.{max (uA + 1) (uR + 1)} (D' ((LinearMap.rangeRestrict.{uA, uA, uR, max uA uR} φ') r))
+            (VasiuICM.ringHomTensorTmul.{uA, uA, uR} A A σ R 1 r)) →
+        (∀ (q : ↥(LinearMap.range.{uA, uA, uQ, max uA uQ} φ)),
+            Membership.mem.{max uA uR, max uA uR} (LinearMap.range.{uA, uA, uR, max uA uR} φ') (g ↑q)) →
+          (∀ (q : ↥(LinearMap.range.{uA, uA, uQ, max uA uQ} φ)) (q' : ↥(LinearMap.range.{uA, uA, uR, max uA uR} φ')),
+              Eq.{max (uA + 1) (uR + 1)} (↑q') (g ↑q) → Eq.{max (uA + 1) (uR + 1)} (g (D q)) (D' q')) →
+            ExistsUnique.{max (uQ + 1) (uR + 1)} fun f =>
+              And (Eq.{max (max (uA + 1) (uQ + 1)) (uR + 1)} (VasiuICM.ringHomTensorMap.{uA, uA, uQ, uR} A A σ Q R f) g)
+                (∀ (q : Q), Eq.{max (uA + 1) (uR + 1)} (g (φ q)) (φ' (f q)))
+'VasiuICM.breuilRangeWindow_existsUnique_originalMorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 55.2ms
+	import 1.14s
+	initialization 31ms
+	interpretation 130ms
+	linting 0.486ms
+	parsing 0.114ms

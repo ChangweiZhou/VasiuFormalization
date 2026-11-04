@@ -1,0 +1,19 @@
+import took 1.58s
+verification/restart5/probes/WittFinTwoBreuilRangeNormalCoordinatesOriginalTypeConsumer.lean:10:19: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+elaboration took 413ms
+cumulative profiling times:
+	attribute application 0.0113ms
+	elaboration 413ms
+	fix level params 0.393ms
+	import 1.58s
+	initialization 30.1ms
+	instantiate metavars 0.00937ms
+	interpretation 176ms
+	linting 1.92ms
+	parsing 1.59ms
+	process pre-definitions 0.483ms
+	share common exprs 0.851ms
+	type checking 26ms
+	typeclass inference 365ms

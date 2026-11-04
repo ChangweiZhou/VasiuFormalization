@@ -1,0 +1,220 @@
+{
+  "milestone": "M1496",
+  "status": "PASS_ALL_THREE_GATES_BOTH_MODULES",
+  "modules": [
+    {
+      "module": "NormalOriginalSourceTensorHodgeCompatibility",
+      "source_sha256": "6f583da3e3b238b28d0ffc5c70844287df5f03aa3a7f128fbdd850ba2a6dcaf1",
+      "ta_matches_production_and_original_draft": true,
+      "gates": [
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceTensorHodgeCompatibility.json",
+          "receipt_sha256": "0a378e9774c36924dc04f6f0552b7e9fa15d86fbb6214b80c719b9fc519cf377",
+          "source_sha256": "6f583da3e3b238b28d0ffc5c70844287df5f03aa3a7f128fbdd850ba2a6dcaf1",
+          "log_sha256": "5a59ad8f407329464d4e351b1f776203d92dc43c3c8959834d1ddaf87382274c",
+          "exit_code": 0,
+          "finish_utc": "2026-11-03T23:25:21.383109+00:00",
+          "artifacts_verified": [
+            {
+              "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeCompatibility.olean",
+              "bytes": 112928,
+              "sha256": "f93ea8b3afa30080478caaf9681ae980e2a12b56c423786db42a4cfc7e5c9a7d"
+            }
+          ],
+          "direct_dependencies_verified": {
+            "RequestProject.Reuse.NormalOriginalSourceTensorHodge": [
+              {
+                "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodge.olean",
+                "bytes": 339944,
+                "sha256": "0ebb7b8a80b6ea7099ab901ce5a17552f236780bb97a71768b400c7380089d8d"
+              }
+            ]
+          }
+        },
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorHodgeCompatibility-independent-20261103T232521Z.json",
+          "receipt_sha256": "bb89e1973b8cd7e94908d1cb3265c92337d7b9270ef62384e072062f0888345e",
+          "source_sha256": "3dbc59b1efe3e243df57d718624474c4493ef2d6ba633a37fc40f2bfbb947c7b",
+          "log_sha256": "1ec47b317cf0c3850d027eb370b6985347b07a827045f74e48a1bb1dd2cc3382",
+          "exit_code": 0,
+          "finish_utc": "2026-11-03T23:25:23.164909+00:00",
+          "artifacts_verified": [],
+          "direct_dependencies_verified": {}
+        },
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/native-hodge-compatibility-original-consumer-20261103T232523Z.json",
+          "receipt_sha256": "3b74fe5f415c8fb3850b6207609fca8d3dcbaab4cc062bf768ba08f9a712d415",
+          "source_sha256": "804584d6d386331b4e105b497f0685290c052916a9afe6cf215b7ceeef5f107d",
+          "log_sha256": "f8abcf4d0f70beabe73b21120573d9180b99e392ea787195a2a70c5cd2919472",
+          "exit_code": 0,
+          "finish_utc": "2026-11-03T23:25:25.048590+00:00",
+          "artifacts_verified": [],
+          "direct_dependencies_verified": {}
+        }
+      ],
+      "declarations": [
+        "normalOriginalSourceTensorHodgeEquiv_coe",
+        "normalOriginalSourceTensorHodgeEquiv_symm_coe"
+      ],
+      "independent_universes": [
+        "uA",
+        "uB",
+        "uL",
+        "uT",
+        "uP"
+      ],
+      "consumer_unchanged_sha256": "804584d6d386331b4e105b497f0685290c052916a9afe6cf215b7ceeef5f107d"
+    },
+    {
+      "module": "NormalOriginalSourceTensorHodgeIdealContainment",
+      "source_sha256": "c135822ad551b50f2445db8a3a72a5514f373a35c9065df9e639af50c1c2dc81",
+      "ta_matches_production_and_original_draft": true,
+      "gates": [
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceTensorHodgeIdealContainment.json",
+          "receipt_sha256": "8cdb1d95cab453598b65358a75f9b5f3e703f346151d654528ef0f93dbb82521",
+          "source_sha256": "c135822ad551b50f2445db8a3a72a5514f373a35c9065df9e639af50c1c2dc81",
+          "log_sha256": "e6ecbfe87a4f3cd3613af468ff6fb27c3358ad932c019c1964d6a93725b28bd2",
+          "exit_code": 0,
+          "finish_utc": "2026-11-03T23:25:27.081768+00:00",
+          "artifacts_verified": [
+            {
+              "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeIdealContainment.olean",
+              "bytes": 157208,
+              "sha256": "2f0d30127172c6fd1d5d0a64ab3e78b6c29f1081ca8ce9fe8a949e72991647a2"
+            }
+          ],
+          "direct_dependencies_verified": {
+            "RequestProject.Reuse.NormalOriginalSourceTensorHodgeCompatibility": [
+              {
+                "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeCompatibility.olean",
+                "bytes": 112928,
+                "sha256": "f93ea8b3afa30080478caaf9681ae980e2a12b56c423786db42a4cfc7e5c9a7d"
+              }
+            ],
+            "RequestProject.Reuse.IdealNormalSubmoduleOperators": [
+              {
+                "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalSubmoduleOperators.olean",
+                "bytes": 487080,
+                "sha256": "3ea6b8181830e90432fb2494069864ea7b03366b2ae7b188c19ba832be67c401"
+              }
+            ],
+            "Mathlib.RingTheory.Ideal.Operations": [
+              {
+                "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ilean",
+                "bytes": 171876,
+                "sha256": "ef22226e78254129933cc7d89f668b800c1930c74ff23020b3d5644545d5af2e"
+              },
+              {
+                "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ilean.hash",
+                "bytes": 16,
+                "sha256": "d4e138f95ffb4b6783222690ce9ef4f9cfd43f2d69b37076ae6d82066b82476c"
+              },
+              {
+                "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ir",
+                "bytes": 17584,
+                "sha256": "ff573a3fa1d05c532001a58a1c6c38436776e4418cd9e4f1b0451018c1dba0d9"
+              },
+              {
+                "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ir.hash",
+                "bytes": 16,
+                "sha256": "e4dcfb058adedbec8936e23a3cc88e7be42ddf944bdb858abbfd75cc2ac16b07"
+              },
+              {
+                "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean",
+                "bytes": 715152,
+                "sha256": "77ec51ed55777fea4bf3a888dc59f38b73f1bb4fb90283303f25e0aaba3ad3eb"
+              },
+              {
+                "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.hash",
+                "bytes": 16,
+                "sha256": "8743c43a766ed47efd54b28bfb32b004ee273d69372108f7fa3e692858972123"
+              },
+              {
+                "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.private",
+                "bytes": 2350160,
+                "sha256": "5bd874c0e00875d6012b9c8126dd06f3e728ec12e332f59e939e30c9b43a453d"
+              },
+              {
+                "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.private.hash",
+                "bytes": 16,
+                "sha256": "1844a664e556a8d576d9a36c1c217511493f2f3b0d2f77136218a1f24b4be410"
+              },
+              {
+                "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.server",
+                "bytes": 53512,
+                "sha256": "a3261d34eaebd63f732e3a013384e099f8824ad3ce38c8076a6cf9b2aaedc8a9"
+              },
+              {
+                "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.server.hash",
+                "bytes": 16,
+                "sha256": "a42ee051bd490688cc3ad6f9b56555a8fd39cc4d7fef52eee9b7e0827512693a"
+              },
+              {
+                "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.trace",
+                "bytes": 247,
+                "sha256": "8c0fd97716f1b4f7eda8ac8ca2aab7b9bce2ccee55449653c91cb3c4fe1d6cc2"
+              }
+            ]
+          }
+        },
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorHodgeIdealContainment-independent-20261103T232527Z.json",
+          "receipt_sha256": "a5a731f83746546d3e07e47bc7d9f59908e2392924cbdc81ead2cf9a2b038880",
+          "source_sha256": "94ec1839a8af08c0140d8f0f7ad44b44eda4f01f18be8e173118257899b12c32",
+          "log_sha256": "d9b5e8728dda6ef1a236d475df2c8f839ce6fed087feef5d73306ba18566b034",
+          "exit_code": 0,
+          "finish_utc": "2026-11-03T23:25:28.684441+00:00",
+          "artifacts_verified": [],
+          "direct_dependencies_verified": {}
+        },
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/native-hodge-ideal-containment-original-consumer-20261103T232528Z.json",
+          "receipt_sha256": "9afbb8d71613b0efd6dd4059d489dcf5462ff72b493072e462aac71d558fda30",
+          "source_sha256": "7c01f5fb9153e804ab77df9c82e01f5c323e2a0bcbe7928856b3cbd17921ef7f",
+          "log_sha256": "28d7256b3e80e9c17c2e312f28c9bbc6dc29bc802f32366b6ae32960bb730f27",
+          "exit_code": 0,
+          "finish_utc": "2026-11-03T23:25:30.337079+00:00",
+          "artifacts_verified": [],
+          "direct_dependencies_verified": {}
+        }
+      ],
+      "declarations": [
+        "normalOriginalSourceTensorHodge_ideal_smul_le"
+      ],
+      "independent_universes": [
+        "uA",
+        "uB",
+        "uL",
+        "uT",
+        "uP"
+      ],
+      "consumer_unchanged_sha256": "7c01f5fb9153e804ab77df9c82e01f5c323e2a0bcbe7928856b3cbd17921ef7f"
+    }
+  ],
+  "axioms_each": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Generic native tensor Hodge forward/inverse ambient compatibility and J\u2022top\u2264QB, where QB is range of the tensor subtype map.",
+  "premises": [
+    "Given original normal coordinates e/hQ",
+    "I=comap f J",
+    "Surjective f"
+  ],
+  "not_assumed": [
+    "Tensor Q injectivity",
+    "Flatness",
+    "Tensor Q equivalent to its image"
+  ],
+  "remaining": [
+    "Target operator ideal-action and span generation",
+    "Target finite-projective ambient and native quotient certificates",
+    "Coordinate-choice independence",
+    "Group association/classification"
+  ],
+  "metadata_exclusion": false,
+  "caps_unchanged": true,
+  "reviewer_compiled": false
+}

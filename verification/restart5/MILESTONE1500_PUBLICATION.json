@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T00:01:59.286741+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1499,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NormalOriginalSourceTensorQuotientFiniteFree"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalOriginalSourceTensorQuotientFiniteFree.lean",
+      "original_sha256": "acb89b45a9fe3514c7d29ea85a329adb9e1e79ae4828f32b711dfed59bb82429"
+    },
+    {
+      "path": "verification/restart5/M1500_NATIVE_TENSOR_QUOTIENT_FINITEFREE_REVIEW.json",
+      "original_sha256": "2b9a357eb508b59ffaef9d3163c249ab2e45f683d8a6cfbeb452403ec972b986"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1500.md",
+      "original_sha256": "9f76a41db205689b3b5c03c2ddb37c61fd18dd6bdf35452eb7fda51b0e54d83d"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorQuotientFiniteFree-independent-20261104T000110Z.json",
+      "original_sha256": "0bdb21fe2d883b782a349f297c0d36b98f2e26b9e377a664be06c13cbe8ea56f"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorQuotientFiniteFree-independent-20261104T000110Z.log",
+      "original_sha256": "34dabc7ab60e2d61af44b7bedacd58d9c3066e25422e7ae6e8fccafc10e272fb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorQuotientFiniteFree.json",
+      "original_sha256": "033eba589dd92b3621186d7f7c6d6e8ba34dcdf6cf70d748c4ed02ed1a9be303"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorQuotientFiniteFree.log",
+      "original_sha256": "15fc32f64d2c83746aa60653248a7562125f845037ffebbc310bcbfe4465c891"
+    },
+    {
+      "path": "verification/restart5/checks/native-tensor-quotient-finite-free-original-consumer-20261104T000112Z.json",
+      "original_sha256": "66306ded6b782b4ae146a67c434c6c90c7256abf9d5ac9cebdf8f5a042515d78"
+    },
+    {
+      "path": "verification/restart5/checks/native-tensor-quotient-finite-free-original-consumer-20261104T000112Z.log",
+      "original_sha256": "f831ec631a0c44de642a668414ae9e8681fef8a435aeaa2eab909922d98fe46b"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorQuotientFiniteFreeIndependent.lean",
+      "original_sha256": "d6b1e6eff4500482519b69c6a0769e7a914cd67672e0b9cacf8648b3f3a1f9bd"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorQuotientFiniteFreeOriginalTypeConsumer.lean",
+      "original_sha256": "726501548e2c3f5a9336d0cd3261f78e8823f1b05b5a428337c7680b7a02bbaa"
+    }
+  ]
+}

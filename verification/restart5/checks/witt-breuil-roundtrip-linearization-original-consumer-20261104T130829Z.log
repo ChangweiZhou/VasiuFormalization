@@ -1,0 +1,23 @@
+import took 1.47s
+/tmp/vasiu-arithmetic-base/WittBreuilRoundTripLinearizationOriginalTypeConsumer.lean:10:19: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittBreuilRoundTripLinearizationOriginalTypeConsumer.lean:14:7: warning: unused variable `ht`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module.Flat took 116ms
+elaboration took 341ms
+cumulative profiling times:
+	attribute application 0.0115ms
+	elaboration 341ms
+	fix level params 0.505ms
+	import 1.47s
+	initialization 30.4ms
+	instantiate metavars 0.0127ms
+	interpretation 172ms
+	linting 2.21ms
+	parsing 2.26ms
+	process pre-definitions 0.754ms
+	share common exprs 1.08ms
+	type checking 28.1ms
+	typeclass inference 722ms

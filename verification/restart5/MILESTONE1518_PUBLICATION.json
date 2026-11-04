@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T02:20:11.323005+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1517,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NormalCoordinateOriginalTensorOperatorComparison"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalCoordinateOriginalTensorOperatorComparison.lean",
+      "original_sha256": "2836244ed292ecebf737f12bdfda0b66f326e7f4c4a9421faa6506ddd69679de"
+    },
+    {
+      "path": "verification/restart5/M1518_NORMAL_ORIGINAL_TENSOR_OPERATOR_COMPARISON_REVIEW.json",
+      "original_sha256": "06ee31be86da0397b45f23581bf2e08c8413ff36f5e447f97c1bcd14a46b9f67"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1518.md",
+      "original_sha256": "cda1fe3a6f7c1b6bda4e8781628f87d0b10ca3d1df1c5eafe5e433c4740d10b5"
+    },
+    {
+      "path": "verification/restart5/checks/NormalCoordinateOriginalTensorOperatorComparison-independent-20261104T021900Z.json",
+      "original_sha256": "162814bf508eef0b33163a08e11121a98cb46c4d5fb87b04798047e31305224b"
+    },
+    {
+      "path": "verification/restart5/checks/NormalCoordinateOriginalTensorOperatorComparison-independent-20261104T021900Z.log",
+      "original_sha256": "ddb7ebb21ba469b90876b46d9bde08de78ce3af0f3dd00d9184683dc8894f046"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalCoordinateOriginalTensorOperatorComparison.json",
+      "original_sha256": "84242207d4882f2e7df7c568e682bd741400ceacbb0cb4390313603620fd6518"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalCoordinateOriginalTensorOperatorComparison.log",
+      "original_sha256": "164293747afb90084849cdcc5379c77c4d909a7dc3043540360ae1e9029e9a05"
+    },
+    {
+      "path": "verification/restart5/checks/normal-original-tensor-operator-comparison-original-consumer-20261104T021902Z.json",
+      "original_sha256": "016dffc4b5c6eba9099764bf9ad9a37f644496afba15fe373a1db2d21d1af30b"
+    },
+    {
+      "path": "verification/restart5/checks/normal-original-tensor-operator-comparison-original-consumer-20261104T021902Z.log",
+      "original_sha256": "a502915fec49b216e07c51d51cce41a548fed095bcc2c01119f20a04f929908e"
+    },
+    {
+      "path": "verification/restart5/probes/NormalCoordinateOriginalTensorOperatorComparisonIndependent.lean",
+      "original_sha256": "9eae41d9cacd4b6b129fdbb505900f04dddec4535dae88d5038228fbf9e6fe46"
+    },
+    {
+      "path": "verification/restart5/probes/NormalCoordinateOriginalTensorOperatorComparisonOriginalTypeConsumer.lean",
+      "original_sha256": "9e8e9131048df072d23987781fa41b9c65da7c119a24ef235555e26f0613b79f"
+    }
+  ]
+}

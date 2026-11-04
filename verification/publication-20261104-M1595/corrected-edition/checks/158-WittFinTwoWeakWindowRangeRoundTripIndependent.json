@@ -1,0 +1,30 @@
+{
+  "start_utc": "2026-11-04T15:36:00.652031+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/sources/verification/restart5/probes/WittFinTwoWeakWindowRangeRoundTripIndependent.lean",
+  "source_sha256": "af2ce138573bfa1aa95dabeea95d72d117fa5dd038be84eeba87631bd8982e19",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart5/probes/WittFinTwoWeakWindowRangeRoundTripIndependent.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFinTwoWeakWindowRangeRoundTrip": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/WittFinTwoWeakWindowRangeRoundTrip.olean",
+      "sha256": "edd0c7a5bcd2d91602ebfec538475f9b057b96756bbb710553f8f8750fe6249e"
+    }
+  },
+  "kind": "independent_or_original_consumer",
+  "purpose": "User-requested obsolete-comment removal, unchanged code tokens",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T15:36:03.201563+00:00",
+  "log_sha256": "697dc607721a00ea00ecb8c9ed0e841fee5be43b463ca8735075ccc3bed8b4b2"
+}

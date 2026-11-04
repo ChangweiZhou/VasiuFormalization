@@ -1,0 +1,122 @@
+{
+  "milestone": "M1543",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/OriginalWindowEquivInverseSquares.lean",
+  "source_sha256": "d3f229f396e5a61fa18784a6d40cb2df5b9459f968109f7b2a2fbb5bf8d1ab22",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.OriginalWindowEquivInverseSquares.json",
+      "receipt_sha256": "6d40c1e08d36139d582a673645ce8fe3d83e211ed867af942337bec4c0e4ce40",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/OriginalWindowEquivInverseSquares.lean",
+      "source_sha256": "d3f229f396e5a61fa18784a6d40cb2df5b9459f968109f7b2a2fbb5bf8d1ab22",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.OriginalWindowEquivInverseSquares.log",
+      "log_sha256": "f0343b50861c2544b7c4a36192136321ab06b7ec36affebc5570546a60ffc9eb",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T09:43:37.455155+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalWindowEquivInverseSquares.olean",
+          "bytes": 102072,
+          "sha256": "7e4504fe63425956e00734b6d4b0533c7a2d23107014d19e710abdbd5435524d"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.NormalCoordinateOriginalTensorOperatorComparison": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateOriginalTensorOperatorComparison.olean",
+            "bytes": 405408,
+            "sha256": "3799c348b94391cafc66b43773005c953bc60f2161d7066568e23c9728234502"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/OriginalWindowEquivInverseSquares.olean",
+        "RequestProject/Reuse/OriginalWindowEquivInverseSquares.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalWindowEquivInverseSquares-independent-20261104T094337Z.json",
+      "receipt_sha256": "454f44b4cef48bfbef313b9cd85038e459944209cff2872cb9f7ab8de178da17",
+      "source": "/tmp/vasiu-arithmetic-base/OriginalWindowEquivInverseSquaresIndependent.lean",
+      "source_sha256": "f553321f453fa09f7a55fbf8374d30a7ad230c9d2d851fa262971bd9c0a5320a",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalWindowEquivInverseSquares-independent-20261104T094337Z.log",
+      "log_sha256": "97e8cd4dbcfc953bdd9971bd51f0715803322618e53944885047f4fd4f247cfa",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T09:43:38.885446+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/OriginalWindowEquivInverseSquaresIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/window-equiv-inverse-original-consumer-20261104T094338Z.json",
+      "receipt_sha256": "8006e9d07d7373f6e36c98ab12723fb1e32dade6f40ab9be4915bc8b01dd6baa",
+      "source": "/tmp/vasiu-arithmetic-base/OriginalWindowEquivInverseSquaresOriginalTypeConsumer.lean",
+      "source_sha256": "8e8bff59060f6188ddc7f211d63d65e8e79074711508de702bca065fe6f43356",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/window-equiv-inverse-original-consumer-20261104T094338Z.log",
+      "log_sha256": "f6436ca7f38fcbb8b205ab8b5acbb5ff8716444d6ff229269a671bb7e2f0d3a9",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T09:43:40.440511+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/OriginalWindowEquivInverseSquaresOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "originalWindowEquiv_inverse_squares",
+  "universes": [
+    "uR",
+    "uX",
+    "uY"
+  ],
+  "axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/OriginalWindowEquivInverseSquaresOriginalTypeConsumer.lean",
+  "consumer_sha256": "8e8bff59060f6188ddc7f211d63d65e8e79074711508de702bca065fe6f43356",
+  "consumer_unchanged": true,
+  "statement_verified": "Full consumer proposition equals original theorem after independent Type* substitution.",
+  "scope": "For ambient R-linear equivalence E and actual submodule equivalence EQ with forward coe/F/D compatibility, derive inverse coe/F/D compatibility. Arbitrary semilinear operators over the same scalar endomorphism.",
+  "premises": "Forward comparison squares and both linear equivalences remain explicit generic premises. No existence, native comparison or actual Witt lift is established by this generic leaf alone.",
+  "proof": "Apply E.injective and forward square at inverse input; apply_symm_apply finishes each of the three clauses.",
+  "metadata_exclusion": false,
+  "private_aliases": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "remaining": "Actual M1525 specialization must discharge forward squares from existing donors using the same produced tuple. No group association/classification.",
+  "audit": "Source, receipt/log hashes, named artifacts/dependency bytes and hashes, compiler binary, independent universes/axioms and unchanged full consumer verified read-only. No compiler execution."
+}

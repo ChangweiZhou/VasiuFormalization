@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T00:17:37.395663+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1501,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NormalOriginalSourceTensorMorphismIntertwining"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalOriginalSourceTensorMorphismIntertwining.lean",
+      "original_sha256": "78fc480518dfb52f42b4432585b7cfa55dbdeccebcb9bf56d9326f317550c751"
+    },
+    {
+      "path": "verification/restart5/M1502_NATIVE_TENSOR_MORPHISM_INTERTWINING_REVIEW.json",
+      "original_sha256": "b5a95051db01bf98ac4df0148d7b6b041e0713572899436d17de1b7af3cb8bc8"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1502.md",
+      "original_sha256": "6b1d25e07d30461f3a6a1aafc7a6f3186ce56cc6d9ced5dfc06bd4ed3c1e1bfd"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorMorphismIntertwining-independent-20261104T001646Z.json",
+      "original_sha256": "89cc72923fc88bce359656a07a99d89c263a36d0e154dbed56b163895c25112c"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorMorphismIntertwining-independent-20261104T001646Z.log",
+      "original_sha256": "26946b0edc1fbb7bb110966911acf079f1a2f1f1a1635994499b305bd1880f5c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorMorphismIntertwining.json",
+      "original_sha256": "771139678ff09a72d6c5f938b4a12945deda9a35bdae694746ebc8c2ee301048"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorMorphismIntertwining.log",
+      "original_sha256": "d36a15144a0189909d88f12750a783bba2bfa2701109ff8e29d7ba99db99a305"
+    },
+    {
+      "path": "verification/restart5/checks/native-tensor-morphism-intertwining-original-consumer-20261104T001647Z.json",
+      "original_sha256": "3c0c4d812ccfe90828a455c1a1ee98a937a97f68af90ab6c092d84da528a9c21"
+    },
+    {
+      "path": "verification/restart5/checks/native-tensor-morphism-intertwining-original-consumer-20261104T001647Z.log",
+      "original_sha256": "1baa2a5514bc737142a3bb120510fe0a2bef39772403feb47ddbf0abc7ca75c5"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorMorphismIntertwiningIndependent.lean",
+      "original_sha256": "0772c8a6deaf1e8fc06f332ecd2464c2db38539de81f29a6a2b5a3d69c7a5b08"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorMorphismIntertwiningOriginalTypeConsumer.lean",
+      "original_sha256": "5635a23e4a0eab485ae8f35791af98538917aba1a6fd7738cb5cc88d484aa7a1"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "status": "UNCOMPILED_IMPORT_ONLY_REPAIR",
+  "original": "/tmp/vasiu-arithmetic-base/BreuilRangeWindowOperatorsMissingTorsionImportRejected.lean",
+  "original_sha256": "39a57965ca2578b7227387ebeb1b021bbb66e2b0035b8fc3aedb102b44a39180",
+  "candidate": "/tmp/vasiu-arithmetic-base/BreuilRangeWindowOperatorsTorsionImportCandidate.lean",
+  "candidate_sha256": "4e9fbe88c735ae6f1232e18ffefd3aca9a6957c7993204726def74522331225c",
+  "consumer": "/tmp/vasiu-arithmetic-base/BreuilRangeWindowOperatorsOriginalTypeConsumer.lean",
+  "consumer_sha256": "a3f0600b463e0430ac9424962030b1be5d983f93149514561c88b68ad6cab3e5",
+  "change": "Prepend exactly import Mathlib.Algebra.Module.Torsion.Basic; no other changed bytes. Consumer imports this module and needs no additional direct import.",
+  "exact_reversal": true,
+  "statement_proof_and_universes_unchanged": true,
+  "remaining_error_assessment": "Missing IsTorsionBy invalidates ht and inferred donor application; hpair.right universe mismatch is not independently established. Rerun required before any further repair or acceptance.",
+  "compiler_executed": false
+}

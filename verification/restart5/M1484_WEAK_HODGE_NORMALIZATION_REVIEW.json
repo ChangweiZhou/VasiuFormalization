@@ -1,0 +1,275 @@
+{
+  "milestone": "M1484",
+  "verdict": "PASS_WEAK_HODGE_NORMALIZATION_AND_NATIVE_QUOTIENT_ACTIONS",
+  "review_mode": "Read-only exact-source semantic, receipt/log/artifact/hash, universe and native-action audit. No reviewer compilation.",
+  "modules": [
+    {
+      "module": "OriginalSubmoduleQuotientFactor",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/OriginalSubmoduleQuotientFactor.lean",
+      "sha256": "e7d822c008b3f44f889081ec3a612c9e802729e8f0771fbdec8a5a3b5e1e965c",
+      "declarations": [
+        "originalSubmoduleQuotient_torsion",
+        "originalSubmoduleQuotientModule",
+        "originalSubmoduleQuotientModule_mk_smul",
+        "originalSubmoduleQuotientFactor",
+        "originalSubmoduleQuotientFactor_mk",
+        "originalSubmoduleQuotientFactor_projection",
+        "originalSubmoduleQuotientFactor_smul",
+        "originalSubmoduleQuotientFactor_surjective",
+        "originalSubmoduleQuotientFactor_kernel"
+      ],
+      "universes": {
+        "originalSubmoduleQuotient_torsion": [
+          "uA",
+          "uP"
+        ],
+        "originalSubmoduleQuotientModule": [
+          "uA",
+          "uP"
+        ],
+        "originalSubmoduleQuotientModule_mk_smul": [
+          "uA",
+          "uP"
+        ],
+        "originalSubmoduleQuotientFactor": [
+          "uA",
+          "uP"
+        ],
+        "originalSubmoduleQuotientFactor_mk": [
+          "uA",
+          "uP"
+        ],
+        "originalSubmoduleQuotientFactor_projection": [
+          "uA",
+          "uP"
+        ],
+        "originalSubmoduleQuotientFactor_smul": [
+          "uA",
+          "uP"
+        ],
+        "originalSubmoduleQuotientFactor_surjective": [
+          "uA",
+          "uP"
+        ],
+        "originalSubmoduleQuotientFactor_kernel": [
+          "uA",
+          "uP"
+        ]
+      },
+      "named": {
+        "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.OriginalSubmoduleQuotientFactor.json",
+        "receipt_sha256": "8a3a7307aeeedf359eaf253f06012e9d2c7f42681be1d7a5674630548f1bf797",
+        "log_sha256": "3eb5b63476df95913b1cdd0ccd55bb7aa2b0e8b207a70f06ff8b435344047fd4",
+        "finish": "2026-11-03T20:40:19.941603+00:00",
+        "status": "PASS"
+      },
+      "independent": {
+        "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalSubmoduleQuotientFactor-independent-20261103T204019Z.json",
+        "receipt_sha256": "c8523e23605eeb3cdb0f9c32a2d67e35985f917f211caccd74e07158889cf025",
+        "log_sha256": "8a6817b02fdc9a37a0a4b1563399f0e9218710406201517315e7b44a54f51107",
+        "finish": "2026-11-03T20:40:22.152842+00:00",
+        "status": "PASS",
+        "source_sha256": "ba1886988e73bf58ccb31d02cd11356f6e141a87b45930b71c7ed5a58fc00534",
+        "complete_inventory": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "original_type_consumer": {
+        "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalSubmoduleQuotientFactor-original-type-consumer-20261103T204032Z.json",
+        "receipt_sha256": "e4d2f0c15fa2b5535205cefd7f308ac2c14b2454f42a2a30dda4871f706b07d2",
+        "log_sha256": "8ab3d636ab2811535776c5e4022b2ede903a6d4544a67ced4738ee58a938bdb9",
+        "finish": "2026-11-03T20:40:34.159501+00:00",
+        "status": "PASS",
+        "source": "/tmp/vasiu-arithmetic-base/OriginalSubmoduleQuotientFactorOriginalTypeConsumer.lean",
+        "sha256": "333ba653089ddc1587bc2b585ee8c747b9eaa34c62b83cd9f4666c7f7903cbed",
+        "unchanged_from_initial_draft": true
+      },
+      "status": "PASS"
+    },
+    {
+      "module": "OriginalSubmoduleQuotientComplement",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/OriginalSubmoduleQuotientComplement.lean",
+      "sha256": "b88e851f055bd547fca1fdf717a4c6d6e9e40a87f0238a4e068a491e882f46a8",
+      "declarations": [
+        "originalSubmoduleQuotient_exists_section",
+        "originalSubmoduleQuotient_exists_complement"
+      ],
+      "universes": {
+        "originalSubmoduleQuotient_exists_section": [
+          "uA",
+          "uP"
+        ],
+        "originalSubmoduleQuotient_exists_complement": [
+          "uA",
+          "uP"
+        ]
+      },
+      "named": {
+        "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.OriginalSubmoduleQuotientComplement.json",
+        "receipt_sha256": "b0358274deafc47afa41a48f74e469d6359814c4065b102631e2607528a1a884",
+        "log_sha256": "5991e444bc7737d783edead17dc0045ce060518d3d0913669b48d88c2cad5827",
+        "finish": "2026-11-03T20:41:31.226603+00:00",
+        "status": "PASS"
+      },
+      "independent": {
+        "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalSubmoduleQuotientComplement-independent-20261103T204131Z.json",
+        "receipt_sha256": "100bbc68d59a4b2a04cef081e66386556d0705e8850b546fd1aaaf88d5ba6508",
+        "log_sha256": "1bc5f06a15b211db77ccd4eddc918c528b967cad3d50a646accebe21427a99e8",
+        "finish": "2026-11-03T20:41:33.154051+00:00",
+        "status": "PASS",
+        "source_sha256": "09337ca81fa9fea3990aed49cafb516f42a918aa8c624e95db6bcbfb0fce4a0e",
+        "complete_inventory": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "original_type_consumer": {
+        "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalSubmoduleQuotientComplement-original-type-consumer-20261103T204142Z.json",
+        "receipt_sha256": "2ed25c6ea87c08795157723fe3924962655653b0b0ac1501137c2b1ba490e78b",
+        "log_sha256": "cc2a35d7083a6d8d4c8efa7a46b000ae0a741c65949675fb2005b4f1891cff41",
+        "finish": "2026-11-03T20:41:44.210253+00:00",
+        "status": "PASS",
+        "source": "/tmp/vasiu-arithmetic-base/OriginalSubmoduleQuotientComplementOriginalTypeConsumer.lean",
+        "sha256": "579ff76a0cb8700576a66a0323cb7cb41bd8bc3fa9dea7f2226a06d48d75a340",
+        "unchanged_from_initial_draft": true
+      },
+      "status": "PASS"
+    },
+    {
+      "module": "OriginalWeakHodgeNormalCoordinates",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/OriginalWeakHodgeNormalCoordinates.lean",
+      "sha256": "9cd81ed0991876327f6117116e5b18b9cd16e56035d49d88e0deeca5b761d632",
+      "declarations": [
+        "originalWeakHodge_exists_normalCoordinates"
+      ],
+      "universes": {
+        "originalWeakHodge_exists_normalCoordinates": [
+          "uA",
+          "uP"
+        ]
+      },
+      "named": {
+        "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.OriginalWeakHodgeNormalCoordinates.json",
+        "receipt_sha256": "a7646ad903cdb30dd88a104302685cf362a06d528fcb54dc1edfd125ed24db62",
+        "log_sha256": "9e987f9494e8468d61bc5f154ad3180eacfe96c634dfe98b8adfa0b27b87992c",
+        "finish": "2026-11-03T20:41:53.768186+00:00",
+        "status": "PASS"
+      },
+      "independent": {
+        "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalWeakHodgeNormalCoordinates-independent-20261103T204153Z.json",
+        "receipt_sha256": "38e00f616870828decf537cdc2c0ba494f9ba50ed689000059c90d4ad673857a",
+        "log_sha256": "e39f9fe5e9ff0176031582918525ba4c4fcef4a10e293b7312d4813d768181a9",
+        "finish": "2026-11-03T20:41:56.398715+00:00",
+        "status": "PASS",
+        "source_sha256": "e95f7e116251dac1fcdb6c106b967ca0048423260c2feac6dd01a76b6bb34773",
+        "complete_inventory": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "original_type_consumer": {
+        "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/OriginalWeakHodgeNormalCoordinates-original-type-consumer-20261103T204201Z.json",
+        "receipt_sha256": "e2f94f46c103a6b34b415e27d1621b137006469e08b05b0211cc810ca9d2aa1e",
+        "log_sha256": "4a907c1a47fdd5a4425caff51c4fe65ddadf42f323c733c4ba08742d3c9eb19e",
+        "finish": "2026-11-03T20:42:03.284963+00:00",
+        "status": "PASS",
+        "source": "/tmp/vasiu-arithmetic-base/OriginalWeakHodgeNormalCoordinatesOriginalTypeConsumer.lean",
+        "sha256": "68b17a8f03c965bd1917e5f046980754bacbece676f984b98ef93e8ea785afe8",
+        "unchanged_from_initial_draft": true
+      },
+      "status": "PASS"
+    },
+    {
+      "module": "NormalCoordinateDecompositionReadback",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalCoordinateDecompositionReadback.lean",
+      "sha256": "f05675e921a4b6d149f8336798546714fdc0fcdd69f849b7f4778c7d1207d707",
+      "declarations": [
+        "idealNormalInclusion_range_eq_prod",
+        "normalCoordinate_original_decomposition"
+      ],
+      "universes": {
+        "idealNormalInclusion_range_eq_prod": [
+          "uA",
+          "uL",
+          "uT"
+        ],
+        "normalCoordinate_original_decomposition": [
+          "uA",
+          "uL",
+          "uT",
+          "uP"
+        ]
+      },
+      "named": {
+        "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalCoordinateDecompositionReadback.json",
+        "receipt_sha256": "cdd00869cdf48efb1076c90d318cfefd3512c787675397789605e272e3477c77",
+        "log_sha256": "8abc46a96fd27bfa1e5ecb41273ca745ea1b20b9cba83b386bc2b0155283446e",
+        "finish": "2026-11-03T20:42:14.070827+00:00",
+        "status": "PASS"
+      },
+      "independent": {
+        "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalCoordinateDecompositionReadback-independent-20261103T204214Z.json",
+        "receipt_sha256": "606ba934b29dc818dcd347875bcdac02e7a3a8e83913a56e991d501538534da1",
+        "log_sha256": "fd5a2c11357489fedb702da3c03c42aa892309fdc06be77354090b88b1292204",
+        "finish": "2026-11-03T20:42:15.924639+00:00",
+        "status": "PASS",
+        "source_sha256": "4a484957067b86682b0dce33c12c7967a3d89031acbb3ad5ead79eb0c05a19c6",
+        "complete_inventory": true,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "original_type_consumer": {
+        "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalCoordinateDecompositionReadback-original-type-consumer-20261103T204221Z.json",
+        "receipt_sha256": "58abc79e96c39d7c2113504b19058f275d1e57d7504c6782ea94b77878abbfd4",
+        "log_sha256": "74f9ac256a4adb7735a0b5404b9009fe2cf76a1c11ea0210e7c626bc7dc4d0f3",
+        "finish": "2026-11-03T20:42:23.804948+00:00",
+        "status": "PASS",
+        "source": "/tmp/vasiu-arithmetic-base/NormalCoordinateDecompositionReadbackOriginalTypeConsumer.lean",
+        "sha256": "700170285b3ee6fa4ad8655df77615eb6d5b0d6a5f5219c8cb400e01e35c76d4",
+        "unchanged_from_initial_draft": true
+      },
+      "status": "PASS"
+    }
+  ],
+  "total_declarations": 14,
+  "scope": [
+    "Factor leaf assumes only CommRing A, original A-module P, ideal I, original Q and I\u2022top\u2264Q. Canonical torsion-derived residue module on literal P/Q is a transparent definition used through local letI only. Native P/IP residue action remains the existing instance.",
+    "Native factor P/IP\u2192P/Q is A/I-linear, with literal mk/projection readbacks, separate original A-scalar compatibility, surjectivity and kernel=Q.map rho. rho is semilinear over Ideal.Quotient.mk I, so Q.map rho is correctly an A/I-submodule; its comap is the exact original A-submodule Q.",
+    "Quotient projectivity is required for precisely the hIP-derived local action on literal P/Q. Module.projective_lifting_property splits P/IP\u2192P/Q over A/I, not P\u2192P/Q over A. Produced section retains original A-scalar compatibility.",
+    "The id\u2212s\u2218f projection into ker f produces a genuine complement via LinearMap.isCompl_of_proj. Existing kernel and preimage laws identify it as complement of the original Hodge image with exact original Q readback. No caller complement or split map.",
+    "Weak normalization assumes local A, I\u2264Jac(A), finite-projective original P and native residue quotient projectivity. Initial basis is produced from identity retract of P, initial product coordinates use Fin0 and prodUnique, and originalHodge_exists_normalPreimage lifts the produced complement. Final finite ranks/e and exact Q.comap e normal range are produced without a basis, coordinates, complement or normal decomposition hypothesis.",
+    "Quotient finiteness is not an additional premise of the proof; projectivity suffices for splitting. The result applies in particular when the quotient is finite-projective.",
+    "Normal readback identifies normal range with top.prod(I\u2022top) via Pi.basisFun ideal coefficient criterion, then maps hc along surjective e to produce the literal original d/hQ equality.",
+    "Imported universe lists and unchanged Type* consumers retain independent A/P universes throughout quotient/normalization modules, and A/l/t/P universes in decomposition readback."
+  ],
+  "repairs": {
+    "module": "OriginalSubmoduleQuotientComplement",
+    "original_draft_sha256": "d2aabb0876789dec4b9accf2eeb5053a67316bb356ecbc9fc81e3202ae0a14ed",
+    "accepted_sha256": "b88e851f055bd547fca1fdf717a4c6d6e9e40a87f0238a4e068a491e882f46a8",
+    "exact_reverse_repair_hash_verified": true,
+    "changes": [
+      "Annotate ambiguous LinearMap.id in hmem as the endomorphism of P/IP over A/I.",
+      "Replace dependent rw at hc by congrArg on the proposition IsCompl V (ker pr), then .mp hc; this avoids rewriting the dependent pr type."
+    ],
+    "preserved": "Exact theorem statements, original consumers, native actions, hypotheses and conclusions. No axiom, sorry, metadata exclusion or cap change. Failed elaborations retained separately."
+  },
+  "excluded_work": {
+    "actual_weak_original_lift": "WittFiniteTargetWeakOriginalWindowLift remains uncompiled and is explicitly excluded from this acceptance and packet.",
+    "scope_boundary": "This milestone proves generic weak-module Hodge normalization and literal decomposition readback. It does not yet accept the actual finite-target operator-lift wrapper."
+  },
+  "limitations": [
+    "No group/window association, categorical equivalence, crystalline induction or inverse limit.",
+    "Private continuation; public cutoff remains M1460."
+  ],
+  "verified": "All four TA/production/named source hashes; named export artifact hashes; all twelve successful gate receipt/log hashes; complete 14-declaration standard-axiom inventory; independent printed universes; four unchanged native-action Type* consumers; exact reverse repair hash; no global competing action instance or metadata exclusion."
+}

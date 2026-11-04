@@ -1,0 +1,133 @@
+{
+  "milestone": "M1495",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorOperators.lean",
+  "source_sha256": "f8f205c912a30143f2d848cfc026b992944db989cddf5ff1d0abd0fe9fd15a4d",
+  "ta_matches_production": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorOperators.json",
+      "receipt_sha256": "d180221dd76a4a63294dae85716cd03cf9aa3ce2c5a947b04d79ff6e03562bca",
+      "source_sha256": "f8f205c912a30143f2d848cfc026b992944db989cddf5ff1d0abd0fe9fd15a4d",
+      "log_sha256": "30b55070c0ab272df53f0ce325a541b41f942a261e4eadf60a21c2e81fa6f716",
+      "exit_code": 0,
+      "finish_utc": "2026-11-03T23:21:47.137962+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorOperators.olean",
+          "bytes": 1337576,
+          "sha256": "b5537c32731f4de8d5936a038c4ccccc7972a1d85b7cc4a2a9c0d1c464daaf4b"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.SemilinearMapSmulFromEq": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/SemilinearMapSmulFromEq.olean",
+            "bytes": 55712,
+            "sha256": "02660d31f4eb6cda9df915d2fd495ecfb9de78f744a06772f0458749d426f77b"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalNormalOperators": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalNormalOperators.olean",
+            "bytes": 325424,
+            "sha256": "d23a34b4fc42159c2af3ee7769ca8971d08c4958a5304bdb22907109116f4693"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalSourceTensorOperators": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOperators.olean",
+            "bytes": 477376,
+            "sha256": "615e98d5ee3933b267d18a408a169711848e7021159a2d8e0781e8984e5d22c9"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedStepDivided": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedStepDivided.olean",
+            "bytes": 754824,
+            "sha256": "539aee9b0264f75c87c40bc7d71780b9a02d6320c1ad93f8176560c569c43c90"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedKernel": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedKernel.olean",
+            "bytes": 410872,
+            "sha256": "839d727e488e7e233db398a03b7c1ad5be550bc6e5953227b18b00bee2849ad3"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetStepReadbacks": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetStepReadbacks.olean",
+            "bytes": 609344,
+            "sha256": "207e963ae57070d396655a928f183aa1311d74e2755a69e3c2b1bd48bbb5077a"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedOriginalTensorOperators-independent-20261103T232147Z.json",
+      "receipt_sha256": "c239c00ad9e1be4b730a4914fc37e43fa3c4d27609aed2f9177d04fb1fb74e3e",
+      "source_sha256": "1ae07c9961fab793bfc2477eb8f4b6e474846cd2b0b0f4b090198adfabc2779c",
+      "log_sha256": "9fba34a3d5a1f8fceec44f8684a61f8e5f6772cbe0504743b922a731266a43f7",
+      "exit_code": 0,
+      "finish_utc": "2026-11-03T23:21:49.796921+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/actual-tensor-original-type-consumer-20261103T232149Z.json",
+      "receipt_sha256": "452c2516ee1e0811e8f658e33c013e0388a073f5e03c3a5b63c3bf4940c6722c",
+      "source_sha256": "98ebe839d475685ef2bf5cdbc00253600eb820e37e2fc52157f1361fc2506697",
+      "log_sha256": "5aba8865e52612aa6c6d7dc23c837b92d8b00460bbfd0477524a067a6e961ee2",
+      "exit_code": 0,
+      "finish_utc": "2026-11-03T23:21:56.651674+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declaration": "wittFiniteTargetEnlargedOriginal_exists_tensorOperators",
+  "independent_universes": [
+    "uK",
+    "uP"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer_unchanged_sha256": "98ebe839d475685ef2bf5cdbc00253600eb820e37e2fc52157f1361fc2506697",
+  "original_rejected_source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261103T220349Z-ActualTensorScaledRecDepth/WittFiniteTargetEnlargedOriginalTensorOperators.lean",
+  "original_rejected_sha256": "d89f9dfa0ff19ad162b6c984480f609f29e2a63ec0bde8fc7d35c41efb937a3f",
+  "original_full_statement_bytes_unchanged": true,
+  "metadata_policy": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/ACTUAL_ORIGINAL_TENSOR_OPERATORS_METADATA_POLICY.json",
+  "metadata_policy_sha256": "39953b51f30255377e6c145ceb3b23d4e18e0eb05d91953d5a10472012644892",
+  "metadata_only_reversal_verified": true,
+  "proof_repair": "Original first three generic readback branches retained. Final scaled-D uses goal-native apply semilinear_map_smul_eq_of_eq, then repeats original pure-D donor verbatim. No actual fixed-leaf instance conversion needed.",
+  "normalization": "M1488 invoked once, producing one r,s,e,hc,U,heD,heF tuple used for all conclusions.",
+  "inputs": [
+    "Original enlarged source finite-projective P",
+    "Q containing I\u2022top",
+    "P/Q projective under exact hIP-derived quotient action",
+    "Original semilinear D/F with ideal-action and span-D laws"
+  ],
+  "conclusions": [
+    "Produced source normal coordinates and automorphism with original heD/heF",
+    "Native PB tensor construction and QB image of tensor subtype",
+    "Pure F: FB(1\u2297v)=1\u2297Fv",
+    "Pure D: DB(generator q)=1\u2297Dq",
+    "Scaled F: FB(b\u2297v)=tau(b)\u2022(1\u2297Fv)",
+    "Scaled D: DB(b\u2022generator q)=tau(b)\u2022(1\u2297Dq)"
+  ],
+  "not_assumed": [
+    "Source normal coordinates or complement",
+    "Tensor Q injectivity or flatness",
+    "Target window certificates"
+  ],
+  "excluded": [
+    "Target window certificate still outstanding",
+    "Coordinate-choice independence",
+    "Group association/classification"
+  ],
+  "caps_unchanged": true,
+  "reviewer_compiled": false
+}

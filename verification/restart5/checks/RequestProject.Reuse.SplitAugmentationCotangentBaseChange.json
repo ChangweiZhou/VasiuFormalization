@@ -1,0 +1,107 @@
+{
+  "module": "RequestProject.Reuse.SplitAugmentationCotangentBaseChange",
+  "start_utc": "2026-11-04T10:43:42.404644+00:00",
+  "source_sha256": "b7cc26a92dddae780e5e529e7c5d6c1c303a4e66e860d823e73a5521058eae84",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SplitAugmentationCotangentBaseChange.olean",
+    "RequestProject/Reuse/SplitAugmentationCotangentBaseChange.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Vasiu.SplitAugmentationConormal": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/SplitAugmentationConormal.olean",
+        "bytes": 188232,
+        "sha256": "75db2e8714a077e6c6e810e43d1e1d2ab29f1aaa38efc2dbcc3be026c1749357"
+      }
+    ],
+    "RequestProject.Vasiu.SplitPrincipalAugmentationBaseChange": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Vasiu/SplitPrincipalAugmentationBaseChange.olean",
+        "bytes": 322752,
+        "sha256": "4f465c6e4112e94d157a8327124461bb3a42f3abb2c633e0860d203232ab3a86"
+      }
+    ],
+    "Mathlib.RingTheory.Kaehler.TensorProduct": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.ilean",
+        "bytes": 47726,
+        "sha256": "55c22a3de9a6d8aae54a9eee5ce9368e80de27b8f398287ca51e8b6878a4ef29"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.ilean.hash",
+        "bytes": 16,
+        "sha256": "31f8b61fb1e547e66ef18379f4d78de56b78c4877b84f00a61e1b0a957dde7e5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.ir",
+        "bytes": 1216,
+        "sha256": "49f5745f08c221533f42ec7d53748d944485ac5191a30ce10c0dcff4ff6bd495"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.ir.hash",
+        "bytes": 16,
+        "sha256": "ad274ff9e0f6d6b9aaae20180dca2fbe20b2672a2142d5376c18dce21f981c2a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.olean",
+        "bytes": 702840,
+        "sha256": "fd87d56928c4459f295166e28e0da7c61968fab800c9b8a57dddb40f613e831f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.olean.hash",
+        "bytes": 16,
+        "sha256": "96627315fa3fb7e0a7e8ed53f05b502607c293b60bfc3de361b5e5db4b00a4ab"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.olean.private",
+        "bytes": 1862616,
+        "sha256": "b7ecd903f52e39fa40205a5eb1c943079ee0abe8be8444d6c6df1686ed7edb71"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.olean.private.hash",
+        "bytes": 16,
+        "sha256": "86575bff3622d55879dea1bd2e9cf33bf62b1ddb89acd88bc2f424d6e6330e1d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.olean.server",
+        "bytes": 10248,
+        "sha256": "a01ecedca195ac4fe2f52fba0d03e4937cff7676848cbf5a5f32e44a29f89491"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.olean.server.hash",
+        "bytes": 16,
+        "sha256": "a8fcdb5663ee2cf8a2c1682d06772677f302cc8a6dc9fd1cd984e69c67ed9549"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Kaehler/TensorProduct.trace",
+        "bytes": 247,
+        "sha256": "a2e870451e3fb64bcaa55606a1bbd2c926dd6685a04f57f903b10eb1a8b307f2"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T10:43:48.158584+00:00",
+  "log_sha256": "015bc2a6867e41de27f7676b3ec091a89db47bbe55b101e60f5b146ace62f605",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/SplitAugmentationCotangentBaseChange.olean",
+      "bytes": 482120,
+      "sha256": "afe7b1a775dba6c03e0babd7fad64ae06808f650bd88cb9faaf260f3f28b6ee6"
+    }
+  ]
+}

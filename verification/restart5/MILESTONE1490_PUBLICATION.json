@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-03T22:02:02.930875+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1489,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NormalOriginalSourceTensorOperators"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalOriginalSourceTensorOperators.lean",
+      "original_sha256": "38edaa963d195aa0e8a4c363c1c599e1e49211ee8a7c5dab7739aafadc22296d"
+    },
+    {
+      "path": "verification/restart5/M1490_NATIVE_TENSOR_OPERATORS_REVIEW.json",
+      "original_sha256": "bde17cc375f5e915d11f26ee55757b963a3ee16a50bdf7d5b9ae1f51135a38b0"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1490.md",
+      "original_sha256": "cd08f73a8c747ca25fa0927311da6858e4fb56facfdba21ed50a39757a5ffe74"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorOperators-independent-20261103T220034Z.json",
+      "original_sha256": "155005473ca2d01873441b2516a7a7efc3d91c2803dbd11494ff2d83c592ba5e"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorOperators-independent-20261103T220034Z.log",
+      "original_sha256": "8a2b6d67d0081077c86c13448fd58b20be43f8c0b2395fd09e553b38eafae6c0"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorOperators-original-consumer-20261103T220042Z.json",
+      "original_sha256": "eca4754429d1badd782e0c9d0fb85fcdee50d0d7df4f3bd61b588b620967adda"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorOperators-original-consumer-20261103T220042Z.log",
+      "original_sha256": "d4cfe106073f7299967965745b0394d2b83a738525e0037f110343dfdefdf633"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorOperators.json",
+      "original_sha256": "0eb46914f3d65b645a20b64b2ee085bfbb38f9093642fc6c541d50436aeb920f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorOperators.log",
+      "original_sha256": "2fc7390863364d7b15e93c8f3fd7bc51d046c4dd5bc132f6bff7f0ec948ac16c"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorOperatorsIndependent.lean",
+      "original_sha256": "ba1d5c984032cb05a5fea8af76dbb4dbd1bb2f14be1aed6446537dc7cc771569"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorOperatorsOriginalTypeConsumer.lean",
+      "original_sha256": "784fcfca88dc70052af1f7017e8c568fca94700aad19ce660c6c22050f50616e"
+    }
+  ]
+}

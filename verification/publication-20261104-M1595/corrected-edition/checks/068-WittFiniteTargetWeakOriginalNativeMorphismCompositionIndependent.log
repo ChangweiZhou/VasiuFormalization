@@ -1,0 +1,41 @@
+import took 1.54s
+VasiuICM.wittFiniteTargetWeakOriginal_nativeMorphism_composition_iff_cachedProposition.{uK, uP1, uP2, uP3} (p : ℕ)
+  [Fact (Nat.Prime p)] (k : Type uK) [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p)
+  (P1 : Type uP1) (P2 : Type uP2) (P3 : Type uP3) [AddCommGroup P1]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P1]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P1]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P1] [AddCommGroup P2]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P2]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P2]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P2] [AddCommGroup P3]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P3]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P3]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P3] : Prop
+'VasiuICM.wittFiniteTargetWeakOriginal_nativeMorphism_composition_iff_cachedProposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.02s
+VasiuICM.wittFiniteTargetWeakOriginal_nativeMorphism_composition_iff.{uK, uP1, uP2, uP3} (p : ℕ) [Fact (Nat.Prime p)]
+  (k : Type uK) [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (P1 : Type uP1)
+  (P2 : Type uP2) (P3 : Type uP3) [AddCommGroup P1]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P1]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P1]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P1] [AddCommGroup P2]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P2]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P2]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P2] [AddCommGroup P3]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P3]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P3]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P3] :
+  VasiuICM.wittFiniteTargetWeakOriginal_nativeMorphism_composition_iff_cachedProposition p k n hn hp P1 P2 P3
+'VasiuICM.wittFiniteTargetWeakOriginal_nativeMorphism_composition_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.13s
+cumulative profiling times:
+	elaboration 2.15s
+	import 1.54s
+	initialization 32.9ms
+	interpretation 175ms
+	linting 0.647ms
+	parsing 0.181ms

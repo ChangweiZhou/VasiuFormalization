@@ -1,0 +1,5 @@
+import RequestProject.Reuse.NormalOriginalSourceTensorFiniteFree
+#check VasiuICM.normalOriginalSourceTensorBasis
+#print axioms VasiuICM.normalOriginalSourceTensorBasis
+#check VasiuICM.normalOriginalSourceTensor_finite_free
+#print axioms VasiuICM.normalOriginalSourceTensor_finite_free

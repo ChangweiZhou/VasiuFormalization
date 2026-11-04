@@ -1,0 +1,20 @@
+import took 1.23s
+instantiate metavars took 148ms
+'VasiuICM.breuilWindowComparisons_existsUnique_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 82.3ms
+	attribute application 0.0133ms
+	elaboration 140ms
+	fix level params 4.1ms
+	import 1.23s
+	initialization 30.1ms
+	instantiate metavars 148ms
+	interpretation 163ms
+	let-to-have transformation 0.127ms
+	linting 3.76ms
+	parsing 3.41ms
+	process pre-definitions 5.25ms
+	share common exprs 7.34ms
+	tactic execution 242ms
+	type checking 58.2ms
+	typeclass inference 347ms

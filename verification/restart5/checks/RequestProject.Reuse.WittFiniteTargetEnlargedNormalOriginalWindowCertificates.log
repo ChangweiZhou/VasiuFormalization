@@ -1,0 +1,30 @@
+import took 1.65s
+.olean serialization took 162s
+typeclass inference of Semiring took 150ms
+typeclass inference of Semiring took 138ms
+typeclass inference of Module took 188ms
+typeclass inference of HSMul took 154ms
+typeclass inference of Semiring took 147ms
+typeclass inference of Semiring took 140ms
+typeclass inference of Module took 184ms
+typeclass inference of HSMul took 560ms
+typeclass inference of HSMul took 528ms
+type checking took 128ms
+elaboration took 328ms
+cumulative profiling times:
+	.olean serialization 162s
+	attribute application 0.0149ms
+	elaboration 328ms
+	fix level params 1.09ms
+	import 1.65s
+	initialization 31.6ms
+	instantiate metavars 0.783ms
+	interpretation 159ms
+	let-to-have transformation 86.7ms
+	linting 1.9ms
+	parsing 2.47ms
+	process pre-definitions 1.18ms
+	share common exprs 4.84ms
+	tactic execution 75.4ms
+	type checking 128ms
+	typeclass inference 5.21s

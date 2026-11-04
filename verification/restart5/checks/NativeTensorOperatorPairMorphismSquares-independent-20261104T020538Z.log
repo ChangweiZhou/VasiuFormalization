@@ -1,0 +1,31 @@
+import took 1.24s
+VasiuICM.nativeTensorOperatorPair_morphism_squares.{uA, uB, uP, uP2} (A : Type uA) (B : Type uB) [CommRing A]
+  [CommRing B] (f : A →+* B) (P : Type uP) (P' : Type uP2) [AddCommGroup P] [Module A P] [AddCommGroup P'] [Module A P']
+  (Q : Submodule A P) (Q' : Submodule A P') (σ : A →+* A) (τ : B →+* B) (F : P →ₛₗ[σ] P) (D : ↥Q →ₛₗ[σ] P)
+  (F' : P' →ₛₗ[σ] P') (D' : ↥Q' →ₛₗ[σ] P') (g : P →ₗ[A] P') (hg : ∀ (q : ↥Q), g ↑q ∈ Q') (gq : ↥Q →ₗ[A] ↥Q')
+  (hcoe : ∀ (q : ↥Q), ↑(gq q) = g ↑q) (hgF : ∀ (v : P), g (F v) = F' (g v)) (hgD : ∀ (q : ↥Q), g (D q) = D' (gq q))
+  (ops :
+    (VasiuICM.ringHomTensorCarrier A B f P →ₛₗ[τ] VasiuICM.ringHomTensorCarrier A B f P) ×
+      (↥(VasiuICM.ringHomTensorMap A B f (↥Q) P Q.subtype).range →ₛₗ[τ] VasiuICM.ringHomTensorCarrier A B f P))
+  (ops' :
+    (VasiuICM.ringHomTensorCarrier A B f P' →ₛₗ[τ] VasiuICM.ringHomTensorCarrier A B f P') ×
+      (↥(VasiuICM.ringHomTensorMap A B f (↥Q') P' Q'.subtype).range →ₛₗ[τ] VasiuICM.ringHomTensorCarrier A B f P')) :
+  ((∀ (v : P), ops.1 (VasiuICM.ringHomTensorTmul A B f P 1 v) = VasiuICM.ringHomTensorTmul A B f P 1 (F v)) ∧
+      ∀ (q : ↥Q),
+        ops.2 (VasiuICM.normalOriginalSourceTensorHodgeGenerator A B f P Q q) =
+          VasiuICM.ringHomTensorTmul A B f P 1 (D q)) →
+    ((∀ (v : P'), ops'.1 (VasiuICM.ringHomTensorTmul A B f P' 1 v) = VasiuICM.ringHomTensorTmul A B f P' 1 (F' v)) ∧
+        ∀ (q : ↥Q'),
+          ops'.2 (VasiuICM.normalOriginalSourceTensorHodgeGenerator A B f P' Q' q) =
+            VasiuICM.ringHomTensorTmul A B f P' 1 (D' q)) →
+      VasiuICM.ringHomTensorMap A B f P P' g ∘ₛₗ ops.1 = ops'.1 ∘ₛₗ VasiuICM.ringHomTensorMap A B f P P' g ∧
+        VasiuICM.ringHomTensorMap A B f P P' g ∘ₛₗ ops.2 =
+          ops'.2 ∘ₛₗ VasiuICM.normalOriginalSourceTensorHodgeMorphism A B f P P' Q Q' g hg
+'VasiuICM.nativeTensorOperatorPair_morphism_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 57.5ms
+	import 1.24s
+	initialization 30.9ms
+	interpretation 139ms
+	linting 0.378ms
+	parsing 0.291ms

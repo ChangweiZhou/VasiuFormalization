@@ -1,0 +1,3 @@
+import RequestProject.Reuse.SemilinearMapSmulFromEq
+#check VasiuICM.semilinear_map_smul_eq_of_eq
+#print axioms VasiuICM.semilinear_map_smul_eq_of_eq

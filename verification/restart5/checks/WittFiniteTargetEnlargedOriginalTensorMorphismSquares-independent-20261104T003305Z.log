@@ -1,0 +1,90 @@
+import took 1.39s
+typeclass inference of LinearOrder took 137ms
+VasiuICM.wittFiniteTargetEnlargedOriginal_exists_tensorMorphismSquares.{uK, uP, uP2} (p : ℕ) [Fact (Nat.Prime p)]
+  (k : Type uK) [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (P : Type uP) [AddCommGroup P]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P] (P' : Type uP2) [AddCommGroup P']
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P']
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P']
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P'] :
+  let A := VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯;
+  let I :=
+    RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+      RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn);
+  let σ := VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯;
+  have δ := VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp;
+  ∀ (Q : Submodule (↥A) P) (hIP : I • ⊤ ≤ Q),
+    Module.Projective (↥A ⧸ I) (P ⧸ Q) →
+      ∀ (D : ↥Q →ₛₗ[σ] P) (F : P →ₛₗ[σ] P),
+        (∀ (a : ↥I) (v : P) (q : ↥Q), ↑q = ↑a • v → D q = δ a • F v) →
+          Submodule.span (↥A) (Set.range ⇑D) = ⊤ →
+            ∀ (Q' : Submodule (↥A) P') (hIP' : I • ⊤ ≤ Q'),
+              Module.Projective (↥A ⧸ I) (P' ⧸ Q') →
+                ∀ (D' : ↥Q' →ₛₗ[σ] P') (F' : P' →ₛₗ[σ] P'),
+                  (∀ (a : ↥I) (v : P') (q : ↥Q'), ↑q = ↑a • v → D' q = δ a • F' v) →
+                    Submodule.span (↥A) (Set.range ⇑D') = ⊤ →
+                      ∃ r s e,
+                        ∃ (hc : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion (↥A) I (Fin r) (Fin s)).range),
+                          ∃ U r' s' e',
+                            ∃ (hc' :
+                              Submodule.comap (↑e') Q' =
+                                (VasiuICM.idealNormalInclusion (↥A) I (Fin r') (Fin s')).range),
+                              ∃ U',
+                                (∀ (q : ↥(VasiuICM.idealNormalInclusion (↥A) I (Fin r) (Fin s)).range),
+                                    e ((VasiuICM.idealNormalSubmoduleDivided (↥A) I σ δ (Fin r) (Fin s) U) q) =
+                                      D ((VasiuICM.normalCoordinateSubmoduleEquiv (↥A) P I (Fin r) (Fin s) Q e hc) q)) ∧
+                                  (∀ (v : (Fin r → ↥A) × (Fin s → ↥A)),
+                                      e ((VasiuICM.idealNormalFrobenius (↥A) σ (↑p) (Fin r) (Fin s) U) v) = F (e v)) ∧
+                                    (∀ (q : ↥(VasiuICM.idealNormalInclusion (↥A) I (Fin r') (Fin s')).range),
+                                        e' ((VasiuICM.idealNormalSubmoduleDivided (↥A) I σ δ (Fin r') (Fin s') U') q) =
+                                          D'
+                                            ((VasiuICM.normalCoordinateSubmoduleEquiv (↥A) P' I (Fin r') (Fin s') Q' e'
+                                                hc')
+                                              q)) ∧
+                                      (∀ (v : (Fin r' → ↥A) × (Fin s' → ↥A)),
+                                          e' ((VasiuICM.idealNormalFrobenius (↥A) σ (↑p) (Fin r') (Fin s') U') v) =
+                                            F' (e' v)) ∧
+                                        let B := VasiuICM.wittFiniteTargetRestrictedSubring p k n hn;
+                                        let f := VasiuICM.wittFiniteTargetStepMap p k n hn;
+                                        let J := RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn);
+                                        let τ := VasiuICM.wittFiniteTargetFrobenius p k n hn;
+                                        have δB := VasiuICM.wittFiniteTargetDividedFrobenius p k n hn hp;
+                                        have hIJ := ⋯;
+                                        have hf := ⋯;
+                                        ∀ (g : P →ₗ[↥A] P') (hg : ∀ (q : ↥Q), g ↑q ∈ Q') (gq : ↥Q →ₗ[↥A] ↥Q'),
+                                          (∀ (q : ↥Q), ↑(gq q) = g ↑q) →
+                                            (∀ (q : ↥Q), g (D q) = D' (gq q)) →
+                                              (∀ (v : P), g (F v) = F' (g v)) →
+                                                (∀
+                                                    (q :
+                                                      ↥(VasiuICM.ringHomTensorMap (↥A) (↥B) f (↥Q) P Q.subtype).range),
+                                                    (VasiuICM.ringHomTensorMap (↥A) (↥B) f P P' g)
+                                                        ((VasiuICM.normalOriginalSourceTensorDivided ⋯ ⋯ f I J (Fin r)
+                                                            (Fin s) P Q e hc hIJ hf τ δB U)
+                                                          q) =
+                                                      (VasiuICM.normalOriginalSourceTensorDivided (↥A) (↥B) f I J
+                                                          (Fin r') (Fin s') P' Q' e' hc' hIJ hf τ δB U')
+                                                        ((VasiuICM.normalOriginalSourceTensorHodgeMorphism ⋯ ⋯ f P P' Q
+                                                            Q' g hg)
+                                                          q)) ∧
+                                                  ∀ (v : VasiuICM.ringHomTensorCarrier (↥A) (↥B) f P),
+                                                    (VasiuICM.ringHomTensorMap (↥A) (↥B) f P P' g)
+                                                        ((VasiuICM.normalOriginalSourceTensorFrobenius ⋯ ⋯ f (Fin r)
+                                                            (Fin s) P e τ ⋯ U)
+                                                          v) =
+                                                      (VasiuICM.normalOriginalSourceTensorFrobenius (↥A) (↥B) f (Fin r')
+                                                          (Fin s') P' e' τ (↑p) U')
+                                                        ((VasiuICM.ringHomTensorMap ⋯ ⋯ f P P' g) v)
+'VasiuICM.wittFiniteTargetEnlargedOriginal_exists_tensorMorphismSquares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 967ms
+cumulative profiling times:
+	elaboration 968ms
+	import 1.39s
+	initialization 29.2ms
+	interpretation 180ms
+	linting 0.49ms
+	parsing 0.0888ms
+	typeclass inference 147ms

@@ -1,0 +1,22 @@
+import took 1.22s
+'VasiuICM.matrixPivotReindex_exists_cokernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.matrixPivotReindex_exists_companionCokernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 46.6ms
+	attribute application 0.0246ms
+	congr simp thm 2.92ms
+	elaboration 220ms
+	fix level params 1.12ms
+	import 1.22s
+	initialization 30ms
+	instantiate metavars 14.1ms
+	interpretation 219ms
+	let-to-have transformation 9.48ms
+	linting 5.17ms
+	parsing 5.06ms
+	process pre-definitions 1.74ms
+	share common exprs 2.92ms
+	simp 36.2ms
+	tactic execution 207ms
+	type checking 79.7ms
+	typeclass inference 340ms

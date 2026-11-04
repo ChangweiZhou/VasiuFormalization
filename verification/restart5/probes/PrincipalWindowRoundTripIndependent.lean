@@ -1,0 +1,4 @@
+import RequestProject.Reuse.PrincipalWindowRoundTrip
+set_option pp.universes true in
+#check VasiuICM.principalWindow_exists_rangeRoundTrip
+#print axioms VasiuICM.principalWindow_exists_rangeRoundTrip

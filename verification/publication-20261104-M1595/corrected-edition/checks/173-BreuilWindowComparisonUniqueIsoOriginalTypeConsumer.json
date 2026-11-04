@@ -1,0 +1,30 @@
+{
+  "start_utc": "2026-11-04T15:36:48.165216+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/sources/verification/restart5/probes/BreuilWindowComparisonUniqueIsoOriginalTypeConsumer.lean",
+  "source_sha256": "36f0eddf0c079c60554b13c4994505464da8e1560a688f2f4450b21dfae0160d",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart5/probes/BreuilWindowComparisonUniqueIsoOriginalTypeConsumer.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.BreuilWindowComparisonUniqueIso": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/BreuilWindowComparisonUniqueIso.olean",
+      "sha256": "fc52e9e38536b774d85e309fc0c2d7c4844eaf698164bd176761ae5596f3a828"
+    }
+  },
+  "kind": "independent_or_original_consumer",
+  "purpose": "User-requested obsolete-comment removal, unchanged code tokens",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T15:36:49.969304+00:00",
+  "log_sha256": "2740c06479cc76f41dac70400f54ba29d9b300ac6b1983259bf918f0750e6328"
+}

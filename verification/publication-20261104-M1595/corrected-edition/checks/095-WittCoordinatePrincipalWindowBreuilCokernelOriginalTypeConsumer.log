@@ -1,0 +1,26 @@
+import took 1.51s
+verification/restart5/probes/WittCoordinatePrincipalWindowBreuilCokernelOriginalTypeConsumer.lean:7:13: warning: unused variable `hn`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module took 110ms
+typeclass inference of Module took 113ms
+typeclass inference of Module took 104ms
+typeclass inference of Module took 103ms
+typeclass inference of Module took 107ms
+typeclass inference of Module took 162ms
+type checking took 107ms
+elaboration took 747ms
+cumulative profiling times:
+	attribute application 0.0162ms
+	elaboration 748ms
+	fix level params 1.61ms
+	import 1.51s
+	initialization 31.8ms
+	instantiate metavars 0.0219ms
+	interpretation 187ms
+	linting 4.12ms
+	parsing 5.22ms
+	process pre-definitions 3.24ms
+	share common exprs 4.47ms
+	type checking 107ms
+	typeclass inference 4.86s

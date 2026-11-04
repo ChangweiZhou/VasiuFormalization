@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittBreuilRoundTripChoiceComparison
+set_option pp.universes true in
+#check VasiuICM.wittBreuil_roundTrip_choiceComparison
+#print axioms VasiuICM.wittBreuil_roundTrip_choiceComparison

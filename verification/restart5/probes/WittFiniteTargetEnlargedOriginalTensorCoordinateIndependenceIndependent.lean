@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorCoordinateIndependence
+#check VasiuICM.wittFiniteTargetEnlargedOriginal_tensorOperators_independent
+#print axioms VasiuICM.wittFiniteTargetEnlargedOriginal_tensorOperators_independent

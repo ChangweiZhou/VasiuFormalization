@@ -1,0 +1,3 @@
+# M1486 — Actual weak original-window fullness
+
+For the ordinary finite restricted Witt target (p>=3,n>=1), finite-projective original P, I P<=Q and projective P/Q under its exact derived quotient action produce both enlarged-upper lifts before all original morphisms, with original D/F reductions, Q-preimages and surjective ambient/Hodge reduction maps, then unique ambient/Hodge morphism pairs preserving both operators. No supplied normal decomposition. Scoped suggestion metadata exclusion only; original theorem/proof unchanged. No arbitrary-source comparison or group/window classification claim. Private beyond M1460.

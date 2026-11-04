@@ -1,0 +1,29 @@
+import took 1.67s
+elaboration took 195ms
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalChosenPairComparison.lean:54:4: warning: Try this: intro hproj DX FX hact hD B f τ
+typeclass inference of Module took 127ms
+tactic execution of Lean.Parser.Tactic.apply took 783ms
+tactic execution of Lean.Parser.Tactic.exact took 634ms
+let-to-have transformation took 206ms
+type checking took 256ms
+elaboration took 611ms
+cumulative profiling times:
+	.olean serialization 20.2ms
+	attribute application 0.0199ms
+	compilation (IR) 1.45ms
+	compilation (LCNF base) 3.03ms
+	compilation (LCNF mono) 0.9ms
+	elaboration 807ms
+	fix level params 2.95ms
+	import 1.67s
+	initialization 33.5ms
+	instantiate metavars 17.1ms
+	interpretation 196ms
+	let-to-have transformation 206ms
+	linting 2.85ms
+	parsing 3.19ms
+	process pre-definitions 5.72ms
+	share common exprs 8.95ms
+	tactic execution 1.51s
+	type checking 257ms
+	typeclass inference 4.16s

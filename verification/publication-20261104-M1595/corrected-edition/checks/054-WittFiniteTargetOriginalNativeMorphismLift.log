@@ -1,0 +1,62 @@
+import took 1.39s
+elaboration took 215ms
+RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.lean:56:7: warning: unused variable `heD`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.lean:58:7: warning: unused variable `heF`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.lean:59:7: warning: unused variable `heD'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.lean:61:7: warning: unused variable `heF'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.lean:102:127: warning: This simp argument is unused:
+  inferInstance
+
+Hint: Omit it from the simp argument list.
+  simp only [nativeLift_private_canonicalSubring_commSemiring_coherence,
+  ̲  ̲ ̲ ̲ ̲ ̲nativeLift_private_canonicalSubring_ring_coherence,̵ ̵i̵n̵f̵e̵r̵I̵n̵s̵t̵a̵n̵c̵e̵] at horiginal ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+typeclass inference of Semiring took 152ms
+typeclass inference of Semiring took 139ms
+typeclass inference of Module took 189ms
+typeclass inference of Semiring took 162ms
+typeclass inference of Semiring took 145ms
+typeclass inference of Module took 199ms
+typeclass inference of Module took 103ms
+typeclass inference of AddCommMonoid took 105ms
+typeclass inference of Module took 142ms
+typeclass inference of Module took 136ms
+tactic execution of Lean.Parser.Tactic.exact took 9.81s
+simp took 599ms
+simp took 641ms
+instantiate metavars took 120ms
+let-to-have transformation took 299ms
+type checking took 1.52s
+elaboration took 1.08s
+cumulative profiling times:
+	.olean serialization 82.9ms
+	attribute application 0.439ms
+	blocked (unaccounted) 16.1ms
+	compilation (IR) 1.46ms
+	compilation (LCNF base) 5.58ms
+	compilation (LCNF mono) 0.975ms
+	congr simp thm 30.3ms
+	elaboration 1.3s
+	fix level params 7.45ms
+	import 1.39s
+	initialization 29.6ms
+	instantiate metavars 120ms
+	interpretation 200ms
+	let-to-have transformation 299ms
+	linting 8.44ms
+	parsing 5.26ms
+	process pre-definitions 14.3ms
+	share common exprs 45ms
+	simp 1.24s
+	tactic execution 10s
+	type checking 1.52s
+	typeclass inference 7.09s

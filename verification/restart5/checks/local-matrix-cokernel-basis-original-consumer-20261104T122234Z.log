@@ -1,0 +1,21 @@
+import took 1.23s
+/tmp/vasiu-arithmetic-base/LocalMatrixFactorizationCokernelBasisOriginalTypeConsumer.lean:6:7: warning: unused variable `hE`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/LocalMatrixFactorizationCokernelBasisOriginalTypeConsumer.lean:15:7: warning: unused variable `hE`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+cumulative profiling times:
+	attribute application 0.0172ms
+	elaboration 20.6ms
+	fix level params 0.153ms
+	import 1.23s
+	initialization 30.7ms
+	instantiate metavars 0.0842ms
+	interpretation 147ms
+	linting 1.45ms
+	parsing 1.35ms
+	process pre-definitions 0.351ms
+	share common exprs 0.376ms
+	type checking 10.8ms
+	typeclass inference 81.7ms

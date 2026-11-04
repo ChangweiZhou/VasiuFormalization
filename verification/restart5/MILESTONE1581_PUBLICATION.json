@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T13:47:05.016096+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1580,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.WittBreuilFixedFamilyRangeMorphism"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittBreuilFixedFamilyRangeMorphism.lean",
+      "original_sha256": "445206e40b9619c5e58f8888e847a3c94826c401ae6ffbffcf07a614892aeaad"
+    },
+    {
+      "path": "verification/restart5/M1581_WITT_FIXED_FAMILY_REVIEW.json",
+      "original_sha256": "65fb8538b7a2b6b136fa598ad3483547f808c6afe3aaef1e7a4c3f277514760f"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1581.md",
+      "original_sha256": "0e0ce9dcd752cef834be26a0cb7dc1e30abbde0be9901518a8a1d3e68aeca993"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittBreuilFixedFamilyRangeMorphism.json",
+      "original_sha256": "2cb407097e2836228c6af15d256e1d6daafc8dab0a583bf8c450c353ae9d9f07"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittBreuilFixedFamilyRangeMorphism.log",
+      "original_sha256": "df2fc805fab01645ec6155f7a5ecfbc6cad50ada96f4d19e8b8076971dc0549a"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-fixed-family-range-independent-20261104T134605Z.json",
+      "original_sha256": "df3c03eaa677e63630cd38d2c8dedae27462c1afacf1c4225eea2c89d744ede8"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-fixed-family-range-independent-20261104T134605Z.log",
+      "original_sha256": "b0e1860b1d4da941cd8e975380ee19548f08ecbb227f8bfae6641bb7365cbb24"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-fixed-family-range-original-consumer-20261104T134608Z.json",
+      "original_sha256": "ff36ff208a9fae332e6663a99c1ed8f294d07356532eb96b7183d7135695a9cb"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-fixed-family-range-original-consumer-20261104T134608Z.log",
+      "original_sha256": "ab3525a259cc6e63050091ce838f8a53407b8e286e7206d039a5a5466302274b"
+    },
+    {
+      "path": "verification/restart5/probes/WittBreuilFixedFamilyRangeMorphismIndependent.lean",
+      "original_sha256": "1b18163307b429fb18748170598707776934d5dfb64fcd60c721299f3ed00fe8"
+    },
+    {
+      "path": "verification/restart5/probes/WittBreuilFixedFamilyRangeMorphismOriginalTypeConsumer.lean",
+      "original_sha256": "307b4031a3184d374ba1bcb3195b3e15d8aa30cef7705985474140d30d5a8b88"
+    }
+  ]
+}

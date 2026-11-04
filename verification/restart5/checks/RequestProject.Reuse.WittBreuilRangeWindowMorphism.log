@@ -1,0 +1,38 @@
+import took 1.43s
+.olean serialization took 119ms
+RequestProject/Reuse/WittBreuilRangeWindowMorphism.lean:17:21: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittBreuilRangeWindowMorphism.lean:18:21: warning: unused variable `b'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittBreuilRangeWindowMorphism.lean:25:7: warning: unused variable `ht`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittBreuilRangeWindowMorphism.lean:26:7: warning: unused variable `ht'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+tactic execution of Lean.Parser.Tactic.obtain took 147ms
+tactic execution of Lean.Parser.Tactic.obtain took 121ms
+instantiate metavars took 400ms
+type checking took 134ms
+elaboration took 745ms
+'VasiuICM.wittBreuil_exists_rangeWindowMorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 718ms
+cumulative profiling times:
+	.olean serialization 119ms
+	attribute application 0.0141ms
+	elaboration 1.46s
+	fix level params 9.17ms
+	import 1.43s
+	initialization 39.7ms
+	instantiate metavars 400ms
+	interpretation 184ms
+	let-to-have transformation 57.3ms
+	linting 6.68ms
+	parsing 3.63ms
+	process pre-definitions 13.9ms
+	share common exprs 27.9ms
+	tactic execution 532ms
+	type checking 134ms
+	typeclass inference 753ms

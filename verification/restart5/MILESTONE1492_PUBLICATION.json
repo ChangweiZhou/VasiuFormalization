@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-03T22:46:31.360920+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1491,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorFrobenius"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorFrobenius.lean",
+      "original_sha256": "ecb480189ceb909c9f793d07a1ef7aa2269536d528cd5744d47430cbf54c6f53"
+    },
+    {
+      "path": "verification/restart5/ACTUAL_FIXED_TENSOR_FROBENIUS_METADATA_POLICY.json",
+      "original_sha256": "78000b797415dcb811b24f27d7eb1f450909e83884824d992bb9c93d229fa8a1"
+    },
+    {
+      "path": "verification/restart5/M1492_ACTUAL_FIXED_TENSOR_FROBENIUS_REVIEW.json",
+      "original_sha256": "125442473f4eaffc8d0851d6be9fb29fea1122f2f5b3b6252f8da17577e8c913"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1492.md",
+      "original_sha256": "9e8959d5f828b2db0aa3f41e50a144abe8fa7cb8435fbf1996fa24c88ca15ef3"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFixedFrobenius-original-consumer-20261103T224523Z.json",
+      "original_sha256": "021b7b56e56ec278ab4a88bccb02ee1492f4fdc1af724df07839988444b9addb"
+    },
+    {
+      "path": "verification/restart5/checks/ActualFixedFrobenius-original-consumer-20261103T224523Z.log",
+      "original_sha256": "3c9c2439789a5e975677635aa0a8971051431cacced261efcca9fcba4f3e0deb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorFrobenius.json",
+      "original_sha256": "becb5928b52c809d25c96100c4c0df11e3d4c57bbc4ea2333447d1857c5c759a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorFrobenius.log",
+      "original_sha256": "1a65cd8d0c9d334434a69d568e92fb38fc6cdc864defc4fb846db475b7602484"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedOriginalTensorFrobenius-independent-20261103T224510Z.json",
+      "original_sha256": "1fc423e8a8fb841b6f35195cfa6b746b698b8985deb5773cd44a7080f4858371"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedOriginalTensorFrobenius-independent-20261103T224510Z.log",
+      "original_sha256": "dd949f6d4836d8e58ac38779428287f25edd297379b0237ed9e759a50605c25a"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetEnlargedOriginalTensorFrobeniusIndependent.lean",
+      "original_sha256": "3fbd29a5760842bec5a4f0722826b01fc4a83a13d26d841bcc1006b9455bdbb7"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetEnlargedOriginalTensorFrobeniusOriginalTypeConsumer.lean",
+      "original_sha256": "5dc50d57cd1af6d143b99c9aa93a6b427e817534e7ea2f593f03aa0d2388b79c"
+    }
+  ]
+}

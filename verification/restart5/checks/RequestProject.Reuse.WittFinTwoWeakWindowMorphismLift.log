@@ -1,0 +1,43 @@
+import took 1.63s
+.olean serialization took 486ms
+RequestProject/Reuse/WittFinTwoWeakWindowMorphismLift.lean:19:7: warning: unused variable `hproj1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFinTwoWeakWindowMorphismLift.lean:27:7: warning: unused variable `hproj2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module.Flat took 109ms
+typeclass inference of Module.Flat took 107ms
+tactic execution of Lean.Parser.Tactic.obtain took 634ms
+tactic execution of Lean.Parser.Tactic.obtain took 586ms
+typeclass inference of Module.Flat took 110ms
+typeclass inference of Module.Flat took 103ms
+tactic execution of Lean.Parser.Tactic.obtain took 314ms
+tactic execution of Lean.Parser.Tactic.obtain took 326ms
+tactic execution of Lean.Parser.Tactic.refine took 711ms
+tactic execution of Lean.Parser.Tactic.exact took 537ms
+instantiate metavars took 6.72s
+share common exprs took 211ms
+let-to-have transformation took 252ms
+type checking took 1.36s
+process pre-definitions took 131ms
+elaboration took 1.36s
+'VasiuICM.wittFinTwoWeakWindows_exists_morphismLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 964ms
+cumulative profiling times:
+	.olean serialization 486ms
+	attribute application 0.0365ms
+	elaboration 2.32s
+	fix level params 86.2ms
+	import 1.63s
+	initialization 31.3ms
+	instantiate metavars 6.72s
+	interpretation 243ms
+	let-to-have transformation 252ms
+	linting 10.7ms
+	parsing 8.89ms
+	process pre-definitions 131ms
+	share common exprs 211ms
+	tactic execution 3.52s
+	type checking 1.36s
+	typeclass inference 4.12s

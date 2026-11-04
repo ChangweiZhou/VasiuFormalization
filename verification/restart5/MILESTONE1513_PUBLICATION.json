@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T01:51:07.803079+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1512,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorPairCertificates"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorPairCertificates.lean",
+      "original_sha256": "5be628c859bfc3a76b882a41ce4709ca6cd4f9300c2db91a03188a0cba84b06c"
+    },
+    {
+      "path": "verification/restart5/M1513_ACTUAL_TENSOR_PAIR_CERTIFICATES_REVIEW.json",
+      "original_sha256": "d021525372a6bafd6e4f672a88214cb1901c9d6dc66f1383610e1b0cc5ae833c"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1513.md",
+      "original_sha256": "5fef0ec9d111dad60f2ca984628eb937f3b8983e468fea7388f13ff19142271d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorPairCertificates.json",
+      "original_sha256": "5e63c7a5794f50d77eb4b40803604be15bce815b8d4776dacb00b279cbac6c52"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorPairCertificates.log",
+      "original_sha256": "283072b8dd924e8a260e44897f5cfc7bc4c64e49fe0b10a9735126690fe77847"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedOriginalTensorPairCertificates-independent-20261104T015006Z.json",
+      "original_sha256": "805315941c26db59feec60d02836d20f36bc42ab0670f7f0a50bb0281b0679a7"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedOriginalTensorPairCertificates-independent-20261104T015006Z.log",
+      "original_sha256": "609d52414350c0edc46688bc3cdb0adef2545bcdd881890a33d6bb46cafe9893"
+    },
+    {
+      "path": "verification/restart5/checks/actual-tensor-pair-certificates-original-consumer-20261104T015009Z.json",
+      "original_sha256": "c54a80a993062e9053b2101d60914273d725a2f2c19918d16ae4fdb92506b467"
+    },
+    {
+      "path": "verification/restart5/checks/actual-tensor-pair-certificates-original-consumer-20261104T015009Z.log",
+      "original_sha256": "77082086643cca450ff0b324b1ae17b63c8150b3f3fe5e0542cc189deadfd21b"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetEnlargedOriginalTensorPairCertificatesIndependent.lean",
+      "original_sha256": "393ea7cde0169e237b034dd245a23beb589bfc3dda0812c497b97ab0f893ca05"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetEnlargedOriginalTensorPairCertificatesOriginalTypeConsumer.lean",
+      "original_sha256": "881439694ae7f29b7957a459847fef995a66e6c5c5311da3287cc97f0ca5c71c"
+    }
+  ]
+}

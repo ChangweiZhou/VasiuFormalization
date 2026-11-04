@@ -1,0 +1,30 @@
+import took 1.27s
+.olean serialization took 144ms
+RequestProject/Reuse/NormalOriginalSourceTensorMorphismToNormal.lean:71:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+RequestProject/Reuse/NormalOriginalSourceTensorMorphismToNormal.lean:76:8: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+tactic execution of Lean.Parser.Tactic.exact took 338ms
+type checking took 127ms
+elaboration took 259ms
+cumulative profiling times:
+	.olean serialization 144ms
+	attribute application 0.0143ms
+	congr simp thm 5.1ms
+	elaboration 274ms
+	fix level params 1.65ms
+	import 1.27s
+	initialization 28.7ms
+	instantiate metavars 9.96ms
+	interpretation 195ms
+	let-to-have transformation 0.189ms
+	linting 4.45ms
+	parsing 6.81ms
+	process pre-definitions 2.24ms
+	share common exprs 5.77ms
+	simp 27.4ms
+	tactic execution 789ms
+	type checking 127ms
+	typeclass inference 842ms

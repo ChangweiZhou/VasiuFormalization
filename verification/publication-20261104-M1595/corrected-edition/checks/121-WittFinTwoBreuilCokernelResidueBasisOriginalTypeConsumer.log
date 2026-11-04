@@ -1,0 +1,19 @@
+import took 1.34s
+verification/restart5/probes/WittFinTwoBreuilCokernelResidueBasisOriginalTypeConsumer.lean:10:19: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+elaboration took 184ms
+cumulative profiling times:
+	attribute application 0.00903ms
+	elaboration 184ms
+	fix level params 0.0834ms
+	import 1.34s
+	initialization 30.4ms
+	instantiate metavars 0.0267ms
+	interpretation 161ms
+	linting 1.22ms
+	parsing 1.08ms
+	process pre-definitions 0.29ms
+	share common exprs 0.247ms
+	type checking 7.97ms
+	typeclass inference 215ms

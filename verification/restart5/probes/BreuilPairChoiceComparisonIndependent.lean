@@ -1,0 +1,7 @@
+import RequestProject.Reuse.BreuilPairChoiceComparison
+set_option pp.universes true in
+#check VasiuICM.breuilPair_choiceComparison
+#print axioms VasiuICM.breuilPair_choiceComparison
+set_option pp.universes true in
+#check VasiuICM.breuilChoiceComparison_coherence
+#print axioms VasiuICM.breuilChoiceComparison_coherence

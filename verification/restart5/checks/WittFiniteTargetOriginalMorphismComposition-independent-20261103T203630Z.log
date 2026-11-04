@@ -1,0 +1,55 @@
+import took 1.8s
+typeclass inference of LinearOrder took 144ms
+VasiuICM.wittFiniteTargetOriginal_morphism_pair_composition.{uK, uL1, uT1, uL2, uT2, uL3, uT3, uM1, uM2, uM3} (p : ℕ)
+  [Fact (Nat.Prime p)] (k : Type uK) [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p)
+  (l1 : Type uL1) (t1 : Type uT1) (l2 : Type uL2) (t2 : Type uT2) (l3 : Type uL3) (t3 : Type uT3) [Fintype l1]
+  [Fintype t1] [Fintype l2] [Fintype t2] [Fintype l3] [Fintype t3] (M1 : Type uM1) (M2 : Type uM2) (M3 : Type uM3)
+  [AddCommGroup M1] [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) M1] [AddCommGroup M2]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) M2] [AddCommGroup M3]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) M3] :
+  let A := VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯;
+  let B := VasiuICM.wittFiniteTargetRestrictedSubring p k n hn;
+  let r := VasiuICM.wittFiniteTargetStepMap p k n hn;
+  let I := RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔ RingHom.ker r;
+  let J := RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn);
+  have hIJ := ⋯;
+  let σ := VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯;
+  have τ := VasiuICM.wittFiniteTargetFrobenius p k n hn;
+  have DA := VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp;
+  let P1 := (l1 → ↥A) × (t1 → ↥A);
+  let Q1 := (VasiuICM.idealNormalInclusion (↥A) I l1 t1).range;
+  let P2 := (l2 → ↥A) × (t2 → ↥A);
+  let Q2 := (VasiuICM.idealNormalInclusion (↥A) I l2 t2).range;
+  let P3 := (l3 → ↥A) × (t3 → ↥A);
+  let Q3 := (VasiuICM.idealNormalInclusion (↥A) I l3 t3).range;
+  ∀ (QM1 : Submodule (↥B) M1) (e1 : ((l1 → ↥B) × (t1 → ↥B)) ≃ₗ[↥B] M1)
+    (hc1 : Submodule.comap (↑e1) QM1 = (VasiuICM.idealNormalInclusion (↥B) J l1 t1).range) (U1 : P1 ≃ₗ[↥A] P1)
+    (D1 : ↥QM1 →ₛₗ[τ] M1) (F1 : M1 →ₛₗ[τ] M1) (QM2 : Submodule (↥B) M2) (e2 : ((l2 → ↥B) × (t2 → ↥B)) ≃ₗ[↥B] M2)
+    (hc2 : Submodule.comap (↑e2) QM2 = (VasiuICM.idealNormalInclusion (↥B) J l2 t2).range) (U2 : P2 ≃ₗ[↥A] P2)
+    (D2 : ↥QM2 →ₛₗ[τ] M2) (F2 : M2 →ₛₗ[τ] M2) (QM3 : Submodule (↥B) M3) (e3 : ((l3 → ↥B) × (t3 → ↥B)) ≃ₗ[↥B] M3)
+    (hc3 : Submodule.comap (↑e3) QM3 = (VasiuICM.idealNormalInclusion (↥B) J l3 t3).range) (U3 : P3 ≃ₗ[↥A] P3)
+    (D3 : ↥QM3 →ₛₗ[τ] M3) (F3 : M3 →ₛₗ[τ] M3),
+    have R1 := VasiuICM.normalCoordinateOriginalReduction (↥A) (↥B) r l1 t1 M1 e1;
+    have RQ1 := VasiuICM.normalCoordinateOriginalQReduction (↥A) (↥B) r I J l1 t1 M1 QM1 e1 hc1 hIJ;
+    have DU1 := VasiuICM.idealNormalSubmoduleDivided (↥A) I σ DA l1 t1 U1;
+    have FU1 := VasiuICM.idealNormalFrobenius (↥A) σ (↑p) l1 t1 U1;
+    have R2 := VasiuICM.normalCoordinateOriginalReduction (↥A) (↥B) r l2 t2 M2 e2;
+    have RQ2 := VasiuICM.normalCoordinateOriginalQReduction (↥A) (↥B) r I J l2 t2 M2 QM2 e2 hc2 hIJ;
+    have DU2 := VasiuICM.idealNormalSubmoduleDivided (↥A) I σ DA l2 t2 U2;
+    have FU2 := VasiuICM.idealNormalFrobenius (↥A) σ (↑p) l2 t2 U2;
+    have R3 := VasiuICM.normalCoordinateOriginalReduction (↥A) (↥B) r l3 t3 M3 e3;
+    have RQ3 := VasiuICM.normalCoordinateOriginalQReduction (↥A) (↥B) r I J l3 t3 M3 QM3 e3 hc3 hIJ;
+    have DU3 := VasiuICM.idealNormalSubmoduleDivided (↥A) I σ DA l3 t3 U3;
+    have FU3 := VasiuICM.idealNormalFrobenius (↥A) σ (↑p) l3 t3 U3;
+    (∀ (q : ↥Q1), R1 (DU1 q) = D1 (RQ1 q)) →
+      (∀ (v : P1), R1 (FU1 v) = F1 (R1 v)) → (∀ (q : ↥Q2), R2 ⋯ = D2 ⋯) → (∀ (v : P2), ⋯ = ⋯) → (∀ (q : ⋯), ⋯) → ⋯ → ⋯
+'VasiuICM.wittFiniteTargetOriginal_morphism_pair_composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.03s
+cumulative profiling times:
+	elaboration 1.03s
+	import 1.8s
+	initialization 32.7ms
+	interpretation 226ms
+	linting 0.6ms
+	parsing 0.0972ms
+	typeclass inference 156ms

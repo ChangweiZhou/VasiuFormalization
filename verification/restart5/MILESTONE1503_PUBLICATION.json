@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T00:20:49.444672+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1502,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NormalOriginalSourceTensorHodgeMorphism"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalOriginalSourceTensorHodgeMorphism.lean",
+      "original_sha256": "75594b79c79dc3cb7047fd5ea266501278271f791e357f7ee943edf4c057861e"
+    },
+    {
+      "path": "verification/restart5/M1503_NATIVE_TENSOR_HODGE_MORPHISM_REVIEW.json",
+      "original_sha256": "7c72884841745d65b273fadeb026269b2363e0f5fce8abf711541151a445da38"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1503.md",
+      "original_sha256": "bab18ee421fb369a1be58c2954a8ee09a56dc4254adf161c78665f0b0d935db2"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorHodgeMorphism-independent-20261104T001958Z.json",
+      "original_sha256": "81ce572f37fd4b009ce6611f642e18dc8d1b38ad2840e790337d03cf1c404ce9"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorHodgeMorphism-independent-20261104T001958Z.log",
+      "original_sha256": "be6b07d42f5232994fc94aaf793f48bbb2894063d4c3758e5f2c62d84f769872"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorHodgeMorphism.json",
+      "original_sha256": "dcebf6078ef01a8c8bdaf6e47fda4c54be22d343076923232406700626a3308d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorHodgeMorphism.log",
+      "original_sha256": "1810429ba3b27ff8771fe7632e8c98843e3d6beef63efe0c3950501a75eb5d54"
+    },
+    {
+      "path": "verification/restart5/checks/native-tensor-hodge-morphism-original-consumer-20261104T002000Z.json",
+      "original_sha256": "c36833ae5b7b7d574aada74676aea0583761478934e480a681250c06dba9e4e7"
+    },
+    {
+      "path": "verification/restart5/checks/native-tensor-hodge-morphism-original-consumer-20261104T002000Z.log",
+      "original_sha256": "005c2a1a684df9e51cd040d1d7a24935540401da7bf1515d28a61220a2433d1f"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorHodgeMorphismIndependent.lean",
+      "original_sha256": "f5c4019de658610397062ed1a283f032004f3baffc29a957716627224eb42167"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorHodgeMorphismOriginalTypeConsumer.lean",
+      "original_sha256": "03ca20753f799f4f6a0c1e4417e1bec73ce1df8ab69bd206c68c6b2d957e776c"
+    }
+  ]
+}

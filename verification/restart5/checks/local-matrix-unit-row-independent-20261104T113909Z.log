@@ -1,0 +1,15 @@
+import took 1.1s
+VasiuICM.localMatrixFactorization_exists_unit_in_row.{uA, uI} (A : Type uA) [CommRing.{uA} A] [IsLocalRing.{uA} A]
+  (ι : Type uI) [Fintype.{uI} ι] [DecidableEq.{uI + 1} ι] (E : A)
+  (hE : E ∉ HPow.hPow.{uA, 0, uA} (IsLocalRing.maximalIdeal.{uA} A) 2) (Φ Ψ : Matrix.{uI, uI, uA} ι ι A) :
+  Eq.{max (uA + 1) (uI + 1)} (HMul.hMul.{max uA uI, max uA uI, max uA uI} Φ Ψ)
+      (HSMul.hSMul.{uA, max uA uI, max uA uI} E 1) →
+    ∀ (i : ι), ∃ j, Or (IsUnit.{uA} (Φ i j)) (IsUnit.{uA} (Ψ j i))
+'VasiuICM.localMatrixFactorization_exists_unit_in_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 46.3ms
+	import 1.1s
+	initialization 37.8ms
+	interpretation 123ms
+	linting 0.443ms
+	parsing 0.107ms

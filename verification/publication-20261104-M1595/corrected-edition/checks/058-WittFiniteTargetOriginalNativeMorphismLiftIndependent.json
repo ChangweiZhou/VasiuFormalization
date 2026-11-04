@@ -1,0 +1,30 @@
+{
+  "start_utc": "2026-11-04T15:29:47.514177+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/sources/verification/restart5/probes/WittFiniteTargetOriginalNativeMorphismLiftIndependent.lean",
+  "source_sha256": "8d4d018280f00c05a18c1ca8a413cba4ac382a37bcb5c4013c968e48b27bf166",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart5/probes/WittFiniteTargetOriginalNativeMorphismLiftIndependent.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFiniteTargetOriginalNativeMorphismLift": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.olean",
+      "sha256": "f5056361779468db88bdef9c34ca06f443aeb7b54d87e9756184ad4db6265c6c"
+    }
+  },
+  "kind": "independent_or_original_consumer",
+  "purpose": "User-requested obsolete-comment removal, unchanged code tokens",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T15:29:49.984988+00:00",
+  "log_sha256": "4392559d68f76a82572c2db2861ba256a8ce1326d0a7895f80e273469e488368"
+}

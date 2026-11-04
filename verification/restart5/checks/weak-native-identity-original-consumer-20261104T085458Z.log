@@ -1,0 +1,20 @@
+import took 1.43s
+/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismIdentityOriginalTypeConsumer.lean:26:8: warning: unused variable `ops`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module took 110ms
+elaboration took 339ms
+cumulative profiling times:
+	attribute application 0.0147ms
+	elaboration 339ms
+	fix level params 1.36ms
+	import 1.43s
+	initialization 29.1ms
+	instantiate metavars 0.0223ms
+	interpretation 165ms
+	linting 2.09ms
+	parsing 2.05ms
+	process pre-definitions 2.47ms
+	share common exprs 4.25ms
+	type checking 77.2ms
+	typeclass inference 2.64s

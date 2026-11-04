@@ -1,0 +1,85 @@
+{
+  "milestone": "M1503",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceTensorHodgeMorphism.lean",
+  "source_sha256": "75594b79c79dc3cb7047fd5ea266501278271f791e357f7ee943edf4c057861e",
+  "ta_matches_production_and_original_draft": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceTensorHodgeMorphism.json",
+      "receipt_sha256": "dcebf6078ef01a8c8bdaf6e47fda4c54be22d343076923232406700626a3308d",
+      "source_sha256": "75594b79c79dc3cb7047fd5ea266501278271f791e357f7ee943edf4c057861e",
+      "log_sha256": "1810429ba3b27ff8771fe7632e8c98843e3d6beef63efe0c3950501a75eb5d54",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:19:58.715074+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeMorphism.olean",
+          "bytes": 265656,
+          "sha256": "1f36f3f4dd8569e2ebe86ff4e6a2697ba77393ecc8fd1ad90d2b4f4b3e79d74a"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.NormalOriginalSourceTensorOperators": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOperators.olean",
+            "bytes": 477376,
+            "sha256": "615e98d5ee3933b267d18a408a169711848e7021159a2d8e0781e8984e5d22c9"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorHodgeMorphism-independent-20261104T001958Z.json",
+      "receipt_sha256": "81ce572f37fd4b009ce6611f642e18dc8d1b38ad2840e790337d03cf1c404ce9",
+      "source_sha256": "f5c4019de658610397062ed1a283f032004f3baffc29a957716627224eb42167",
+      "log_sha256": "be6b07d42f5232994fc94aaf793f48bbb2894063d4c3758e5f2c62d84f769872",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:20:00.324904+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/native-tensor-hodge-morphism-original-consumer-20261104T002000Z.json",
+      "receipt_sha256": "c36833ae5b7b7d574aada74676aea0583761478934e480a681250c06dba9e4e7",
+      "source_sha256": "03ca20753f799f4f6a0c1e4417e1bec73ce1df8ab69bd206c68c6b2d957e776c",
+      "log_sha256": "005c2a1a684df9e51cd040d1d7a24935540401da7bf1515d28a61220a2433d1f",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:20:02.693144+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declarations": [
+    "normalOriginalSourceTensorMap_preserves_hodge",
+    "normalOriginalSourceTensorHodgeMorphism",
+    "normalOriginalSourceTensorHodgeMorphism_coe",
+    "normalOriginalSourceTensorHodgeMorphism_generator"
+  ],
+  "independent_universes": [
+    "uA",
+    "uB",
+    "uP",
+    "uP2"
+  ],
+  "axioms_each": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_consumer_unchanged_sha256": "03ca20753f799f4f6a0c1e4417e1bec73ce1df8ab69bd206c68c6b2d957e776c",
+  "scope": "Native tensor-map preservation of actual Hodge images, linear restriction QB\u2192QBprime, literal coe and original-generator readbacks.",
+  "premises": "Original linear g with g(Q) contained in Qprime only; no coordinates/ideals/surjectivity/operator hypotheses.",
+  "not_assumed": [
+    "Tensor Q injectivity",
+    "Flatness"
+  ],
+  "remaining": [
+    "Native operator squares",
+    "Choice independence",
+    "Group association/classification"
+  ],
+  "metadata_exclusion": false,
+  "caps_unchanged": true,
+  "reviewer_compiled": false
+}

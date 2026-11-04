@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T14:09:04.223861+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1585,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.WittFinTwoPrincipalWindowRoundTrip"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFinTwoPrincipalWindowRoundTrip.lean",
+      "original_sha256": "625929d77cfa5c9613c74595d590c9251c3668cf9d77e7b90c4f67fd3573f89e"
+    },
+    {
+      "path": "verification/restart5/M1586_DRAFT_STRENGTHENING_AUDIT.json",
+      "original_sha256": "7066fae4e930df28034bfc5935c108a8d64fddf1774c37990e1a8d7d0c55ef1f"
+    },
+    {
+      "path": "verification/restart5/M1586_WITT_PRINCIPAL_ROUNDTRIP_REVIEW.json",
+      "original_sha256": "f0d80ce40ddaaef916bc5280f348d3e354a4c738e8f4de8c9280eff283ee5f9f"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1586.md",
+      "original_sha256": "e9eb3994a223a0cf94e4e709a6dce676fd32bf868350d57c0884c5302b6cd2f4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoPrincipalWindowRoundTrip.json",
+      "original_sha256": "7122840e3ea2fb5b66a28a12cebb8423b06b2f5bc8b72dddb0cb1aa3e0ced1bc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoPrincipalWindowRoundTrip.log",
+      "original_sha256": "b0f75c769a65d0a2a0acb80642ad11d4deef1d243e7cb68063fb2afe5de3e45b"
+    },
+    {
+      "path": "verification/restart5/checks/witt-fin-two-principal-window-roundtrip-independent-20261104T140732Z.json",
+      "original_sha256": "bcf8976f432b98f996198448949bf7cae2839353e749c0250b4d6071c87e3b20"
+    },
+    {
+      "path": "verification/restart5/checks/witt-fin-two-principal-window-roundtrip-independent-20261104T140732Z.log",
+      "original_sha256": "ed98cfac5a65c5fe266ba2aadc5cf49866720632c954fbad591961306c678efc"
+    },
+    {
+      "path": "verification/restart5/checks/witt-fin-two-principal-window-roundtrip-original-consumer-20261104T140734Z.json",
+      "original_sha256": "3b482c572227ba1c44d618396dae00de94c64cbf50bda2c42f3d38ef641daa59"
+    },
+    {
+      "path": "verification/restart5/checks/witt-fin-two-principal-window-roundtrip-original-consumer-20261104T140734Z.log",
+      "original_sha256": "9b3db64cbd1d32bf188a330775b3f7a7b72aa154f7f1792231e1732ba9736dff"
+    },
+    {
+      "path": "verification/restart5/probes/WittFinTwoPrincipalWindowRoundTripIndependent.lean",
+      "original_sha256": "523f7935b2f4ef214e2c5f9c2e020fd5f55161c04b106f0b55f294f7903e422c"
+    },
+    {
+      "path": "verification/restart5/probes/WittFinTwoPrincipalWindowRoundTripOriginalTypeConsumer.lean",
+      "original_sha256": "b7ae9a88753386b2381666622faa26f66e194383d0ff08a2ed7cc9485fb5b056"
+    }
+  ]
+}

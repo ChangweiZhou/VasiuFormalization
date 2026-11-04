@@ -1,0 +1,120 @@
+{
+  "created_at_utc": "2026-11-03T17:19:45.556042+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1463,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.IdealNormalLocallyNilpotentCorrection",
+    "RequestProject.Reuse.FiniteCoordinateKernelMembership",
+    "RequestProject.Reuse.IdealNormalGivenRepresentationReadback",
+    "RequestProject.Reuse.IdealNormalMorphismDefectRange"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/FiniteCoordinateKernelMembership.lean",
+      "original_sha256": "da629ae008eef130b6c736be608130c656941c170f9d66306ded6c49df62192d"
+    },
+    {
+      "path": "RequestProject/Reuse/IdealNormalGivenRepresentationReadback.lean",
+      "original_sha256": "87dd13ae3fd9c070e7fadf245849ac655939dff6a773064070aa064d198beab9"
+    },
+    {
+      "path": "RequestProject/Reuse/IdealNormalLocallyNilpotentCorrection.lean",
+      "original_sha256": "7290d2a520f2a5338663f913d87a3a8d5543c6ad10fe0a1a7a8ea4f7b5023b9b"
+    },
+    {
+      "path": "RequestProject/Reuse/IdealNormalMorphismDefectRange.lean",
+      "original_sha256": "0702a44051bd646851eaca73fd0d77d47ee0dfc569d274f442a1c3ff746e0604"
+    },
+    {
+      "path": "verification/restart5/M1464_NORMAL_CORRECTION_EXISTENCE_REVIEW.json",
+      "original_sha256": "854418c2605395f902846966c64844b7df1255a40690841835ee13dd14e4f367"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1464.md",
+      "original_sha256": "3ac8b03ed8705981427efc7c079a5534b9e6c89ba5037df7fc9e6b1fb1036b04"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteCoordinateKernelMembership-independent-20261103T171733Z.json",
+      "original_sha256": "35d09668ed25f62fac7a31ffc99c86f3bc9d68315b9a69b89c3ddb0b0e468f5d"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteCoordinateKernelMembership-independent-20261103T171733Z.log",
+      "original_sha256": "76cc98bfaa9f1dfa838fd57e003b01214c673e40a35746eb1adc8a2137800e25"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalGivenRepresentationReadback-independent-20261103T171743Z.json",
+      "original_sha256": "059a532385602948401819bdff9e4f1d28a2d8bd70512cd675955751ff7438cf"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalGivenRepresentationReadback-independent-20261103T171743Z.log",
+      "original_sha256": "313ce307c76b1e5fce4de4bb9ec1ba1c79fbcb6033881de4afaa3cf530659b27"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalLocallyNilpotentCorrection-independent-20261103T171725Z.json",
+      "original_sha256": "c1c5b0e897793412c8a98d3c80dba39d89b4f0ba6bc8e4569e288f76cbcc341a"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalLocallyNilpotentCorrection-independent-20261103T171725Z.log",
+      "original_sha256": "303f92082b2f821a395b4adbd96d32681a9772a5577f3bc0c2a5523ac55b935a"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalMorphismDefectRange-independent-20261103T171753Z.json",
+      "original_sha256": "1ea6c890eb07100ade866e48c2b02346c37249847b9ab6013051a1b62ad28b68"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalMorphismDefectRange-independent-20261103T171753Z.log",
+      "original_sha256": "d09af37d4450de68a5a6f4eeae01691af65595c5dc66c1a67ac648dd535bbfe0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FiniteCoordinateKernelMembership.json",
+      "original_sha256": "7998cf5be8533a68f5fcfe9e4f4a7f051d76c9fd2be5616a3c007fa16d7d640b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FiniteCoordinateKernelMembership.log",
+      "original_sha256": "9cf0dab17452876b37a0855a19854363769db65c0210b02b2495e0b06077778a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalGivenRepresentationReadback.json",
+      "original_sha256": "438809f813239bf57c21a785cae00f1a93a36fb0eee6e06b8ba5d7e9385cb6d0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalGivenRepresentationReadback.log",
+      "original_sha256": "aad1b022de2ea53ee960faa50deeefcc398196650b1e4eb51bd91908845b5f5c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalLocallyNilpotentCorrection.json",
+      "original_sha256": "230b5eed90c4ad3a4d0f80f15e6ea008c8c043cf5d2a8ed95bd980ce066ca70e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalLocallyNilpotentCorrection.log",
+      "original_sha256": "6b02dd3eaaa7157c497f207732b92a22f24e308c88810579f658c04be78a8436"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalMorphismDefectRange.json",
+      "original_sha256": "33dfe9b53c9c6e49c6b1d6885c1e95c5c80dd8f3cfc45ccbe57e223347480a12"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalMorphismDefectRange.log",
+      "original_sha256": "001c1f8fc2ebea88fcf60ba783f7eb558e21398b0a4cc90f38fba1012f2e50f1"
+    },
+    {
+      "path": "verification/restart5/probes/FiniteCoordinateKernelMembershipIndependent.lean",
+      "original_sha256": "f641fe3335032dabaa9d030fc0b258eae0d79f267e123f3cac0ba3d579636b14"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalGivenRepresentationReadbackIndependent.lean",
+      "original_sha256": "4475d0c6ebfebc109039e8ed0ac391b998731a30f86f29882ab471e11a84ea5a"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalLocallyNilpotentCorrectionIndependent.lean",
+      "original_sha256": "46d6cecaa3ea5c88a6eea69f714153d07ce0d9d6c9c552e75727d8426d457f7e"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalMorphismDefectRangeIndependent.lean",
+      "original_sha256": "c7d6671321b69696a1642994626e70c4ddeabb39d44588e1fe7b49581448f5c0"
+    }
+  ]
+}

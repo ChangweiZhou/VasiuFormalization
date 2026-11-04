@@ -1,0 +1,13 @@
+import took 1.12s
+VasiuICM.ringHomTensorSemilinear_ext_tmul_one.{uA, uB, uP, uN} (A : Type uA) (B : Type uB) [CommRing A] [CommRing B]
+  (f : A →+* B) (P : Type uP) [AddCommGroup P] [Module A P] (N : Type uN) [AddCommGroup N] [Module B N] (τ : B →+* B)
+  (d1 d2 : VasiuICM.ringHomTensorCarrier A B f P →ₛₗ[τ] N) :
+  (∀ (v : P), d1 (VasiuICM.ringHomTensorTmul A B f P 1 v) = d2 (VasiuICM.ringHomTensorTmul A B f P 1 v)) → d1 = d2
+'VasiuICM.ringHomTensorSemilinear_ext_tmul_one' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 35.9ms
+	import 1.12s
+	initialization 28.9ms
+	interpretation 120ms
+	linting 0.335ms
+	parsing 0.0906ms

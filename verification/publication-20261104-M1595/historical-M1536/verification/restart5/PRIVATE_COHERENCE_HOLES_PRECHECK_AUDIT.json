@@ -1,0 +1,25 @@
+{
+  "status": "UNCOMPILED_SOURCE_MATCHED_TWO_PRIVATE_HOLES_CANDIDATE",
+  "artifacts": {
+    "/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalNativeMorphismLiftTwoPrivateCoherenceHolesCandidate.lean": "b67136c81ba8174a9483321ecc6073655048a8fc6f69290645cbee8fec57d922",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/diagnostic-sources/CanonicalSubringTwoPrivateHolesRflTagProbe.lean": "6c09ab635b24780f51ec5257acdb814547c915c24c224c3b2bfcdca337b0b725",
+    "/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalNativeMorphismLiftTwoPrivateHolesAliasesIndependent.lean": "ae92cd1da78845c383d481d2e423e40660e0e7bf5b80ffbeac988bc71af788e3"
+  },
+  "base": "/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalNativeMorphismLiftTwoPrivateCoherenceCandidate.lean",
+  "base_sha256": "bd2b4243703fbf506eacff11cd1c21b4f9ace764660b0e129c3ae879d84d8518",
+  "exact_reversal": true,
+  "changes": "Only two explicit inferInstance terms on first private alias RHS replaced by synthesis holes _ _. No other candidate bytes changed. Source-matched probe makes identical replacement; supplementary imported inventory bytes unchanged.",
+  "preserved": "Actual full statement, seven universes, proof including inferInstance simp, original consumer, second private alias, both syntactic := rfl bodies and accepted public helper unchanged. No extra tag or alias.",
+  "alias_source_sha256": "a4f06475a86baa4cad0936a331455697840cac08240dc797e09ecf10c3bdb25e",
+  "source_matched_probe": true,
+  "consumer_sha256": "7ca74ecb70756acc490afcade836b030b8555692fa8d20e2caa50159ec250baa",
+  "evidence": "Parent reports two-private probe cf627 passed with both tags true and only propext/Quot.sound; actual bd2b failed final exact109:10 maxRecDepth. Post-simp raw diagnostic961c intentional terminal1,85visited16differences292pending; first mismatch inferInstance wrappers remain in first alias RHS despite simp.",
+  "reason": "Synthesis holes ask elaboration to insert selected canonical instance terms directly instead of explicit inferInstance identity applications. Must validate resulting source-matched aliases, tags and axioms; not assumed to cure final conversion.",
+  "gates_required": [
+    "Source-matched two-alias probe with exact signatures, both defeq tags and axioms.",
+    "Actual normal named export.",
+    "Public independent universe/axiom inventory plus supplementary imported private inventory requiring exactly one of each alias, two total.",
+    "Unchanged original-Type* consumer."
+  ],
+  "limitations": "Unexecuted; no compile, production writes, cap changes, action replacement or new metadata scope. Diagnostic incomplete; no claim all residual mismatches resolved."
+}

@@ -1,0 +1,34 @@
+import took 1.47s
+VasiuICM.wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift_cachedProposition.{uK, uP, uP2} (p : ℕ)
+  [Fact (Nat.Prime p)] (k : Type uK) [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p)
+  (P : Type uP) (P' : Type uP2) [AddCommGroup P]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P] [AddCommGroup P']
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P']
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P']
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P'] : Prop
+'VasiuICM.wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift_cachedProposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.04s
+VasiuICM.wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift.{uK, uP, uP2} (p : ℕ) [Fact (Nat.Prime p)]
+  (k : Type uK) [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (P : Type uP) (P' : Type uP2)
+  [AddCommGroup P] [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P] [AddCommGroup P']
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P']
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P']
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P'] :
+  VasiuICM.wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift_cachedProposition p k n hn hp P P'
+'VasiuICM.wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.13s
+cumulative profiling times:
+	elaboration 2.17s
+	import 1.47s
+	initialization 30.1ms
+	interpretation 160ms
+	linting 0.759ms
+	parsing 0.181ms

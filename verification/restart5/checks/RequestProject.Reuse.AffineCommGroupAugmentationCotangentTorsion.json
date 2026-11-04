@@ -1,0 +1,107 @@
+{
+  "module": "RequestProject.Reuse.AffineCommGroupAugmentationCotangentTorsion",
+  "start_utc": "2026-11-04T10:23:49.936102+00:00",
+  "source_sha256": "e19b6f701aa0fac232e8626ec8d87d1211066dedfb87f7f0e63ea60b96ca4411",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AffineCommGroupAugmentationCotangentTorsion.olean",
+    "RequestProject/Reuse/AffineCommGroupAugmentationCotangentTorsion.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.GroupAugmentationCotangentTorsion": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/GroupAugmentationCotangentTorsion.olean",
+        "bytes": 295480,
+        "sha256": "9f80e2b628f29a11989465bb0bc3a2147b262dbce385126db98f1469a136acee"
+      }
+    ],
+    "RequestProject.Crystalline.AnthropicRelativeGroupLawBridge": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Crystalline/AnthropicRelativeGroupLawBridge.olean",
+        "bytes": 149136,
+        "sha256": "9390a3f2dca381a7a472bdff60c335745e35cb5747eb6ea954e2444eb8fb96a8"
+      }
+    ],
+    "Mathlib.AlgebraicGeometry.Morphisms.UnderlyingMap": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.ilean",
+        "bytes": 52854,
+        "sha256": "5f685cfe32e80188983f5812f4b2ff9320534a3ee32cec905b8de849097a3405"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.ilean.hash",
+        "bytes": 16,
+        "sha256": "fe34600eda66c835f6d319c61ab6b5864cdc0f2f78b21e0bd97946d8b1feba22"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.ir",
+        "bytes": 4048,
+        "sha256": "98cbb57fc862058e930b1fd1790788ee54e95afcbcb5ffba3306193c5653716d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.ir.hash",
+        "bytes": 16,
+        "sha256": "3a450c0f4613f8be2579c547efd6daba9af82b0dfa4f163b6e4d8a35a9081d24"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.olean",
+        "bytes": 152496,
+        "sha256": "cbedd7daaf6f71d026f6ea70927b172d48a0f40b22c31aadd86947225ce7782a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.olean.hash",
+        "bytes": 16,
+        "sha256": "a44593c09b902b2e59a53a5b8bbdd060ef1d3020b51cc461be8ef7bcec001177"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.olean.private",
+        "bytes": 282832,
+        "sha256": "fa6e7cb7da6a8157479152e4fc4c209f0f52939cbe51fc9e8fdbd984dfbee977"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.olean.private.hash",
+        "bytes": 16,
+        "sha256": "e508fd7223ac4eafdfa7bb162ad16aaab64109231a51be1a0b4f5b7c64515b31"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.olean.server",
+        "bytes": 15472,
+        "sha256": "f9e645949c22b4f764256d8f1732b95d1cb14d64e3cc96f783de27f6e467bb09"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.olean.server.hash",
+        "bytes": 16,
+        "sha256": "36b212e648620e2c629406294596aebf1a0fe861b4e34bf49a7e2fdaa651989e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/UnderlyingMap.trace",
+        "bytes": 247,
+        "sha256": "83bc6817f1a17909dfa718de56b8036f606b223313ef60cc84eacf7713335bdc"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T10:23:52.032003+00:00",
+  "log_sha256": "c275d4fe615d2d16d7dca767058f32461cbaccb380cc23c680336e2a9a295ff8",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/AffineCommGroupAugmentationCotangentTorsion.olean",
+      "bytes": 96408,
+      "sha256": "308380d0457f10c232adef570e2e2692faab824620ff69bd60e322a4375f04fa"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "milestone": "M1537",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceTensorOriginalMorphismLiftComposition.lean",
+  "source_sha256": "194bbb74c2a541647506e040bb429f798123094654e6e30306848f8c1bcc39fe",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceTensorOriginalMorphismLiftComposition.json",
+      "receipt_sha256": "18fa9b107e30b02b071b54f66ccd050cc866c43db175e20bf1f79feddd41349e",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceTensorOriginalMorphismLiftComposition.lean",
+      "source_sha256": "194bbb74c2a541647506e040bb429f798123094654e6e30306848f8c1bcc39fe",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceTensorOriginalMorphismLiftComposition.log",
+      "log_sha256": "4acf701346aee72ba8dcb22447175b4cab261f948e5cf00066e65edbb7b74005",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T06:49:54.405304+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOriginalMorphismLiftComposition.olean",
+          "bytes": 1818488,
+          "sha256": "16f9cca53fe06afebcdc520ad118a8d10b5d92ff2113d5804859bd4f8c11593b"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.NormalOriginalSourceTensorMorphismLiftComposition": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorMorphismLiftComposition.olean",
+            "bytes": 459840,
+            "sha256": "70d0e2ebec92ec6ed65612095b3ea21bc6244936c610baf165babf30d038f834"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalMorphismNativeRestriction": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalMorphismNativeRestriction.olean",
+            "bytes": 279744,
+            "sha256": "a15affa0613dfefd62dc8514b81c6053969936664a0a67f7a3bd4a177f51bb99"
+          }
+        ],
+        "RequestProject.Reuse.NormalCoordinateMorphismSquares": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateMorphismSquares.olean",
+            "bytes": 605008,
+            "sha256": "dfc859b598984a4f9e34b34fd300bab9270dc0d451b40480cdc58fec7044c937"
+          }
+        ],
+        "RequestProject.Reuse.NormalCoordinateMorphismPairInjectivity": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateMorphismPairInjectivity.olean",
+            "bytes": 407168,
+            "sha256": "385c85ec51223c89d3c9720484e4e442ff7645844e09d920bc7cc457b5b0084d"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalSourceTensorReverseReduction": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorReverseReduction.olean",
+            "bytes": 249120,
+            "sha256": "de52916a7e74878cf927dadc68269e282a1456016e871ace99e342285a35384b"
+          }
+        ],
+        "RequestProject.Reuse.IdealNormalMorphismQReduction": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalMorphismQReduction.olean",
+            "bytes": 717392,
+            "sha256": "be7385aba6ad47424d95691af15e317dca4bc5e17a702b80257ebb385e70e942"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOriginalMorphismLiftComposition.olean",
+        "RequestProject/Reuse/NormalOriginalSourceTensorOriginalMorphismLiftComposition.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorOriginalMorphismLiftComposition-independent-20261104T064954Z.json",
+      "receipt_sha256": "790ad816bca0cb7c29b984266da28035077d9622aa4da3d6c4fc7a6a46446c84",
+      "source": "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorOriginalMorphismLiftCompositionIndependent.lean",
+      "source_sha256": "dd6b7ba6427f94ded4bfd7d5be86eb1f12958f7e4930e1ae5c58f4bc196e314a",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorOriginalMorphismLiftComposition-independent-20261104T064954Z.log",
+      "log_sha256": "16eb2c62eda36c84bd69fd5acb2d156dbd1e96bc551818f003ea796e180b52f2",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T06:49:56.112548+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorOriginalMorphismLiftCompositionIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/original-native-composition-original-type-20261104T064956Z.json",
+      "receipt_sha256": "677f0211dcf0331bf112a27881b9540db4880ddd8bebdf6ba787a1816b4f5055",
+      "source": "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorOriginalMorphismLiftCompositionOriginalTypeConsumer.lean",
+      "source_sha256": "1fd8a2a80add0e1c5ee007be2f9d35b2449d0c4f817733ccf94203bbf40e079a",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/original-native-composition-original-type-20261104T064956Z.log",
+      "log_sha256": "a3536a6b87092bbdac881ef57fcd4f88178f18271386e8f49879859b1c0021d1",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T06:49:58.783029+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorOriginalMorphismLiftCompositionOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "normalOriginalSourceTensor_existsUnique_original_morphism_lift_of_normal",
+  "independent_universes": [
+    "uA",
+    "uB",
+    "uL",
+    "uT",
+    "uL2",
+    "uT2",
+    "uP",
+    "uP2"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorOriginalMorphismLiftCompositionOriginalTypeConsumer.lean",
+  "consumer_sha256": "1fd8a2a80add0e1c5ee007be2f9d35b2449d0c4f817733ccf94203bbf40e079a",
+  "consumer_unchanged": true,
+  "full_consumer_proposition_verified": "Theorem-owned telescope and conclusion byte-identical to example; section parameter list identical after replacing each explicit Type universe with separate Type*. Unused binder warnings do not remove the hlift premise or weaken the proposition.",
+  "scope": "Generic abstract original-upper pair lifting composition: for supplied A/B/frame data, surjective f, exact ideal preimage equality, finite normal coordinates of original modules/Hodge submodules, arbitrary U/Uprime and original D/F readbacks, native ambient/Hodge maps satisfying coe,D,F admit a unique original upper morphism pair satisfying original coe,D,F and literal native ambient tensor/Hodge restriction equalities. Native Hodge submodules remain images of tensor subtype maps.",
+  "conditional_premise": "RETAINED, NOT DISCHARGED: exact M1534 hlift premise for all normal V/Vprime and compatible lower normal g0/gq0, producing unique upper normal pair with five laws. No independent second faithfulness premise or desired original-pair lift assumed.",
+  "proof": "M1534 supplies normal fg/huniq; original conjugation, operator-square transport and M1531 give existence and literal native restrictions. Competitor coordinates satisfy coe/D/F; M1533 gives ambient reduction; goal-directed existing idealNormalMorphism_q_reduction derives Hodge reduction; huniq gives normal pair equality; M1532 injectivity and round trips give original pair equality.",
+  "repairs": "b208 inferred hqr0 whole-conjunct conversion failed;34e8 pointwise hqr0 q conversion failed.194bbb replaces that final application only with backwards q-reduction, then hc0/hdown.1/hr0. Full statement and consumer unchanged; rejected sources/audits preserved.",
+  "actions": "Exact native tensor group/module actions, no tensor-Q injectivity or flatness premise, no cap changes/metadata exclusions/private aliases added.",
+  "remaining_gap": "Actual seven-universe specialization2053 is still uncompiled/unaccepted and must discharge hlift using actual normal unique-pair donor. Producing normal data for arbitrary weak original objects and chosen-pair identification remains a further wrapper. No group association/classification claim.",
+  "actual_candidate": {
+    "path": "/tmp/vasiu-arithmetic-base/WittFiniteTargetOriginalNativeMorphismLiftAbstractCompositionCandidate.lean",
+    "sha256": "2053de031c8b832f43938f9db4b260b47547566ab5c58714b7e2d818bcffffa0",
+    "status": "UNTOUCHED_UNCOMPILED"
+  },
+  "audit_actions": "Read source/consumer, independently hash all receipts/logs/gate sources/named output/direct dependencies/toolchain binary, verify universe and axiom inventory. No compilation or production edits."
+}

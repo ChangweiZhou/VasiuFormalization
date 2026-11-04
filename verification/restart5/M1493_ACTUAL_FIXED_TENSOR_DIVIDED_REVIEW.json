@@ -1,0 +1,102 @@
+{
+  "milestone": "M1493",
+  "status": "PASS_ACTUAL_FIXED_PURE_D_ONLY",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorDivided.lean",
+  "source_sha256": "cd3179f71ae2513a8b682ed8c56adc062326721b898c8256c6ea44b8e11011b5",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorDivided.json",
+      "receipt_sha256": "32a35873f6eaa05b30f4e6ad2f5cb5da8865888e789d81a71f57976e29e8f6d5",
+      "source_sha256": "cd3179f71ae2513a8b682ed8c56adc062326721b898c8256c6ea44b8e11011b5",
+      "log_sha256": "b1719044b7e54ae8a927cb1bf8503a8fa7c2315ba71cba82ddde0420aca92e4e",
+      "exit_code": 0,
+      "finish_utc": "2026-11-03T22:54:08.493658+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorDivided.olean",
+          "bytes": 349480,
+          "sha256": "fc68b2f8aae6776bde0fba3f6bac9f58ae7d6dacb314153a2ef388a19965ae53"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.NormalOriginalSourceTensorOperators": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOperators.olean",
+            "bytes": 477376,
+            "sha256": "615e98d5ee3933b267d18a408a169711848e7021159a2d8e0781e8984e5d22c9"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedStepDivided": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedStepDivided.olean",
+            "bytes": 754824,
+            "sha256": "539aee9b0264f75c87c40bc7d71780b9a02d6320c1ad93f8176560c569c43c90"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedKernel": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedKernel.olean",
+            "bytes": 410872,
+            "sha256": "839d727e488e7e233db398a03b7c1ad5be550bc6e5953227b18b00bee2849ad3"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetStepReadbacks": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetStepReadbacks.olean",
+            "bytes": 609344,
+            "sha256": "207e963ae57070d396655a928f183aa1311d74e2755a69e3c2b1bd48bbb5077a"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedOriginalTensorDivided-independent-20261103T225408Z.json",
+      "receipt_sha256": "83e880a0a6e4b88d90135f5102ccf92cb18a3a24a968b532224f2af478614bcd",
+      "source_sha256": "30f51c28c31cefb0b56d79d6b92d843a9e8360b49b9fa11308a76ae97281436f",
+      "log_sha256": "1886fbb9937ce2ce6a0d34f01a5a9696a810d3f2c5b9280cb863db389abcc3e1",
+      "exit_code": 0,
+      "finish_utc": "2026-11-03T22:54:10.735006+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/ActualFixedDivided-original-consumer-20261103T225416Z.json",
+      "receipt_sha256": "228add446d6b640ed6c8024e5d7423cc7b8440de20a1a332e257f04bede94c92",
+      "source_sha256": "eba356c8e49ab9337cba0625ffd63a26da000d22d2364d120bf8231f9baa8250",
+      "log_sha256": "a210f39acf192e302b4fed41a356ea2d5bd247cfd3601b91b8622ba73d62298a",
+      "exit_code": 0,
+      "finish_utc": "2026-11-03T22:54:22.066907+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "universes": [
+    "uK",
+    "uP"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer_unchanged_sha256": "eba356c8e49ab9337cba0625ffd63a26da000d22d2364d120bf8231f9baa8250",
+  "metadata_policy": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/ACTUAL_FIXED_TENSOR_DIVIDED_METADATA_POLICY.json",
+  "metadata_policy_sha256": "09cef3d6eb2cf52a21ad0deb18e671f13edd393d402adc9f2171c72da0d7e2f3",
+  "exact_metadata_reversal_sha256": "7dfe75afd6b1b5cb49d866fd894bc32835299ce12555a071c867e81b7afa2776",
+  "scope": "Actual finite-step pure-D native Hodge-image generator readback at supplied SAME P/Q/r/s/e/hc/U/D/F/heD/heF tuple, no separate existential choice. Actual frame compatibility discharged.",
+  "actions": "Same native f.toAlgebra tensor actions and actual image of B tensor Q -> B tensor P. No tensor-Q injectivity/flatness assumption.",
+  "explicit_hypotheses": [
+    "Original upper module P,Q",
+    "Fixed source normal coordinates e,hc,U",
+    "Original D/F and both normal source readbacks",
+    "Prime/perfect k,n>=1,p>=3"
+  ],
+  "gaps": [
+    "Actual scaled-D conversion helper unaccepted",
+    "Original full weak-window tensor endpoint unaccepted",
+    "No target window certificates/choice independence/group association"
+  ],
+  "history": "Explicit boundary normal export180s timeout; exact-name no-o diagnostic passed; narrow metadata exclusion accepted all gates. Exact cause remains unproved.",
+  "reviewer_compiled": false,
+  "caps_unchanged": true
+}

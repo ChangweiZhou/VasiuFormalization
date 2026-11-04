@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittFiniteTargetNormalObjectLift",
+  "start_utc": "2026-11-03T18:42:54.508559+00:00",
+  "source_sha256": "9f501369f67ae735221b06fa4d997141053cf8ded24304510eb2560171d435b4",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalObjectLift.olean",
+    "RequestProject/Reuse/WittFiniteTargetNormalObjectLift.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFiniteTargetNormalAutomorphismLift": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalAutomorphismLift.olean",
+        "bytes": 565368,
+        "sha256": "1fe730b865089baeb79e7aa28c32f4a7ebc0e1d679d69604304b7660f4bbdc18"
+      }
+    ],
+    "RequestProject.Reuse.WittFiniteTargetNormalReductionSquares": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalReductionSquares.olean",
+        "bytes": 560400,
+        "sha256": "42c2799f58542c66c109699c59eb06db8e1249aead3b1644d8ac9d7aabe5291c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T18:43:04.367023+00:00",
+  "log_sha256": "6281ff0c0c80dd225c4fd9edf7c1d7ba3b1370e6af10521b4b725981405ce01c",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalObjectLift.olean",
+      "bytes": 787816,
+      "sha256": "e7f8f4a12b1596c0214307e9e9d33b660c547dc91386d2c895381f300eb492ce"
+    }
+  ]
+}

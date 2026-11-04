@@ -1,0 +1,83 @@
+{
+  "status": "CHECKED_ALL_THREE_GATES",
+  "basename": "wittFiniteTargetWeakOriginal_nativeMorphism_identity_iff",
+  "candidate": "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismIdentityMetadataCandidate.lean",
+  "candidate_sha256": "49483f03b43414f01aa13821bb7419e955d7903d9285067cb84f7bdd7fcd51ed",
+  "base": "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismIdentity.lean",
+  "base_sha256": "04fa4db1f0e3c1042dd56106a1a9c0f139d3f903f6e240f3e9bd12dcb8635e43",
+  "exact_reversal": true,
+  "inserted_text": "run_cmd Lean.modifyEnv fun env => Lean.LibrarySuggestions.nameDenyListExt.addEntry env \"wittFiniteTargetWeakOriginal_nativeMorphism_identity_iff\"\n\n",
+  "consumer": "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismIdentityOriginalTypeConsumer.lean",
+  "consumer_sha256": "56f597e71306ff81e8935b933ded3b53cd81d6553b6e9a4a4007d6cf131be734",
+  "evidence": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T085131Z-WeakNativeIdentityNamedTimeout/RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismIdentity.json",
+      "receipt_sha256": "9e52596362a238dcdda1b66d8d65fd6f9d48bddd564885244526567266af83a4",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T085131Z-WeakNativeIdentityNamedTimeout/RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismIdentity.log",
+      "log_sha256": "e652128d4d85f7fb1fddf3cc9fe3528e13855528ad3801ee38f63f3eb9ecdcac",
+      "exit_code": 124,
+      "source_sha256": "04fa4db1f0e3c1042dd56106a1a9c0f139d3f903f6e240f3e9bd12dcb8635e43",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismIdentity.olean",
+        "RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismIdentity.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/weak-native-identity-phase-20261104T085253Z.json",
+      "receipt_sha256": "abee99c3f4cc512115d2c95df16c264dee53cf725e9b7f77630609b14bf5d671",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/weak-native-identity-phase-20261104T085253Z.log",
+      "log_sha256": "65f6e678335dad481480795a4925bce478519cafcd6d3f22125216b014ba48b3",
+      "exit_code": 0,
+      "source_sha256": "a16e95d372ae82c12fd42d693a9d5528bd4717f5710b3375612155f4321d4cdb",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/diagnostic-sources/WeakOriginalNativeMorphismIdentityExactNamePhaseDiagnostic.lean"
+      ]
+    }
+  ],
+  "approval": "Parent explicitly relayed approval for sole exact-basename exclusion after successful exact-name no-output diagnostic. No other exclusion authorized.",
+  "source_grounding": "Lean/LibrarySuggestions/Basic.lean297-325 documents nameDenyListExt and checks equality against individual name components. The one complete theorem basename is inserted, not a broad prefix or namespace. This changes suggestion metadata, not theorem body/type or kernel axioms.",
+  "causal_limit": "Original normal named source hit genuine180s exit124 with import-only log; reversible instrumented exact-name no-output source passed all markers/check/axioms. This supports controlled candidate, not a proof that suggestion serialization uniquely caused timeout.",
+  "preserved": "Original04fa full theorem, proof, two universes/actions and consumer remain byte-identical after deleting one inserted metadata command. No private aliases, cap increases, new axioms, or source changes beyond that command.",
+  "required_gates": [
+    "Normal named export",
+    "Independent public full-universe standard-axiom audit",
+    "Unchanged original-Type* consumer"
+  ],
+  "execution": "No compile or production edit. Await parent source645 checkpoint before execution.",
+  "accepted_source_sha256": "49483f03b43414f01aa13821bb7419e955d7903d9285067cb84f7bdd7fcd51ed",
+  "gate_receipts": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismIdentity.json",
+      "sha256": "868d69243ee2025820c73b4529f5cc3b4d584e241834d92269c22bc89de7782e"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetWeakOriginalNativeMorphismIdentity-independent-20261104T085455Z.json",
+      "sha256": "7def861a89046d9c291c13c941eec3f10230e35726d5aa6866747c94eec03807"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/weak-native-identity-original-consumer-20261104T085458Z.json",
+      "sha256": "d66cdf3ce647feb99f5a2f3fb4ca99f6a502a9aadb31939fab0e192bb8c4a2f9"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+import took 1.46s
+VasiuICM.wittFinTwoBreuilCokernel_existsUnique_reversePair.{uK, uQ, uI} (p : Nat) [Fact (Nat.Prime p)] (k : Type uK)
+  [Field.{uK} k] [CharP.{uK} k p] [PerfectRing.{uK} k p] :
+  let S := MvPowerSeries.{0, uK} (Fin 2) (WittVector.{uK} p k);
+  have E := HSub.hSub.{uK, uK, uK} (↑p) (MvPowerSeries.X.{0, uK} 0);
+  have σ := VasiuICM.wittPowerSeriesFrobenius.{uK} 2 p k;
+  ∀ (Q : Type uQ) [inst : AddCommGroup.{uQ} Q] [inst_1 : Module.{uK, uQ} S Q] (ι : Type uI)
+    (b : Module.Basis.{uI, uK, uQ} ι S Q) [Finite.{uI + 1} ι]
+    (φ : LinearMap.{uK, uK, uQ, max uQ uK} (RingHom.id.{uK} S) Q (VasiuICM.ringHomTensorCarrier.{uK, uK, uQ} S S σ Q)),
+    (∀
+        (z :
+          HasQuotient.Quotient.{max uQ uK, max uK uQ} (VasiuICM.ringHomTensorCarrier.{uK, uK, uQ} S S σ Q)
+            (LinearMap.range.{uK, uK, uQ, max uK uQ} φ)),
+        Eq.{max (uK + 1) (uQ + 1)} (HSMul.hSMul.{uK, max uK uQ, max uK uQ} E z) 0) →
+      And (Function.Injective.{uQ + 1, max (uK + 1) (uQ + 1)} ⇑φ)
+        (ExistsUnique.{max (uK + 1) (uQ + 1)} fun ψ =>
+          And
+            (Eq.{max (uK + 1) (uQ + 1)} (φ ∘ₗ ψ)
+              (HSMul.hSMul.{uK, max uK uQ, max uK uQ} E LinearMap.id.{uK, max uK uQ}))
+            (Eq.{uQ + 1} (ψ ∘ₗ φ) (HSMul.hSMul.{uK, uQ, uQ} E LinearMap.id.{uK, uQ})))
+'VasiuICM.wittFinTwoBreuilCokernel_existsUnique_reversePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 695ms
+cumulative profiling times:
+	elaboration 695ms
+	import 1.46s
+	initialization 32.2ms
+	interpretation 150ms
+	linting 0.525ms
+	parsing 0.114ms

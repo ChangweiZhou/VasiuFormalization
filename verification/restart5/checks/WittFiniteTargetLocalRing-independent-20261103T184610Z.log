@@ -1,0 +1,12 @@
+import took 1.9s
+VasiuICM.wittFiniteTarget_isLocalRing.{u_1} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k] [CharP k p]
+  [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) : IsLocalRing ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)
+'VasiuICM.wittFiniteTarget_isLocalRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 773ms
+cumulative profiling times:
+	elaboration 774ms
+	import 1.9s
+	initialization 39.5ms
+	interpretation 196ms
+	linting 0.457ms
+	parsing 0.0958ms

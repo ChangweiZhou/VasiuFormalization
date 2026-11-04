@@ -1,0 +1,4 @@
+import RequestProject.Reuse.BreuilFixedComparisonLiftCoherence
+set_option pp.universes true in
+#check VasiuICM.breuilFixedComparison_lift_coherence
+#print axioms VasiuICM.breuilFixedComparison_lift_coherence

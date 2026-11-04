@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T02:37:52.485945+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1518,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.IdealNormalOriginalWindowCertificates"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/IdealNormalOriginalWindowCertificates.lean",
+      "original_sha256": "3f4d0514cf63a75ae6648ac22319e011559d4fbd1ad748fa84701b1db007a8af"
+    },
+    {
+      "path": "verification/restart5/M1519_IDEAL_NORMAL_ORIGINAL_WINDOW_CERTIFICATES_REVIEW.json",
+      "original_sha256": "a9e18d0168097f781a0c48763d0a1faa8abe1981f35322215681855cb7273f55"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1519.md",
+      "original_sha256": "08cb593bbda71176d6c43d7e3ab3413b0e1d1ccb7ff1dfd044b0e444bea4e0e8"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalOriginalWindowCertificates-independent-20261104T022251Z.json",
+      "original_sha256": "d600c9f9acab54e79c33a4cd9d1a08c0b0e2a64a8296042825c3cae9c356c668"
+    },
+    {
+      "path": "verification/restart5/checks/IdealNormalOriginalWindowCertificates-independent-20261104T022251Z.log",
+      "original_sha256": "6ef86cbaade1ebb706accc311b0a0891ab09f2c20c1136cc99ad34ba7b55afa3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalOriginalWindowCertificates.json",
+      "original_sha256": "7d9242ce10383dfdde6acbce0fbac67f3f3b0f512513828393d435fda968c36c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalOriginalWindowCertificates.log",
+      "original_sha256": "b5bb973e097861d7e5be6e8daf285a5b1759f51d98f4c6a35fb8af5e72f2c357"
+    },
+    {
+      "path": "verification/restart5/checks/ideal-normal-original-certificates-original-consumer-20261104T022253Z.json",
+      "original_sha256": "e715295f104587f6e45a73d1f18cfd51b46b229842bf6a6c001bcabd04f23f08"
+    },
+    {
+      "path": "verification/restart5/checks/ideal-normal-original-certificates-original-consumer-20261104T022253Z.log",
+      "original_sha256": "762307e8fa26e95ac4ccb65056a4c46789c466f877b02e83c624c57085580066"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalOriginalWindowCertificatesIndependent.lean",
+      "original_sha256": "4711d18713da95ffc10f307e7b71bed559ddf58d5e1934a70ade72a4ec6a566a"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalOriginalWindowCertificatesOriginalTypeConsumer.lean",
+      "original_sha256": "4eae73b2d48ce31fca37007695b3a118d5e940aa61571c4ad6971ad1167a7827"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+import RequestProject.Reuse.NativeTensorOperatorPairMorphismSquares
+#check VasiuICM.nativeTensorOperatorPair_morphism_squares
+#print axioms VasiuICM.nativeTensorOperatorPair_morphism_squares

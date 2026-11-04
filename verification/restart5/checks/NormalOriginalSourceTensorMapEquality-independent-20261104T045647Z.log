@@ -1,0 +1,25 @@
+import took 1.14s
+VasiuICM.normalOriginalSourceTensorMap_eq_of_reduction_square.{uA, uB, uL, uT, uL2, uT2, uP, uP2} (A : Type uA)
+  (B : Type uB) [CommRing A] [CommRing B] (f : A →+* B) (l : Type uL) (t : Type uT) (l' : Type uL2) (t' : Type uT2)
+  [Fintype l] [Fintype t] [Fintype l'] [Fintype t'] (P : Type uP) (P' : Type uP2) [AddCommGroup P] [Module A P]
+  [AddCommGroup P'] [Module A P'] (e : ((l → A) × (t → A)) ≃ₗ[A] P) (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P')
+  (u : P →ₗ[A] P') (g : VasiuICM.ringHomTensorCarrier A B f P →ₗ[B] VasiuICM.ringHomTensorCarrier A B f P') :
+  (∀ (v : P),
+      (VasiuICM.normalOriginalSourceReduction A B f l' t' P' e') (u v) =
+        (VasiuICM.normalCoordinateMorphism B (VasiuICM.ringHomTensorCarrier A B f P)
+            (VasiuICM.ringHomTensorCarrier A B f P') l t l' t'
+            (VasiuICM.normalOriginalSourceBaseChange A B f l t P e).symm
+            (VasiuICM.normalOriginalSourceBaseChange A B f l' t' P' e').symm g)
+          ((VasiuICM.normalOriginalSourceReduction A B f l t P e) v)) →
+    VasiuICM.ringHomTensorMap A B f P P' u = g
+'VasiuICM.normalOriginalSourceTensorMap_eq_of_reduction_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 156ms
+cumulative profiling times:
+	elaboration 156ms
+	import 1.14s
+	initialization 29.5ms
+	interpretation 125ms
+	linting 0.401ms
+	parsing 0.107ms

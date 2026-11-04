@@ -1,0 +1,107 @@
+{
+  "module": "RequestProject.Reuse.WittFiniteTargetLocalRing",
+  "start_utc": "2026-11-03T18:46:07.194869+00:00",
+  "source_sha256": "8c0b45c82ff32ff821e75b99c8b5c435da495d255d69f6fc45efe445d50080b5",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetLocalRing.olean",
+    "RequestProject/Reuse/WittFiniteTargetLocalRing.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFiniteTargetResidueHom": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetResidueHom.olean",
+        "bytes": 140928,
+        "sha256": "94327f5fec30cbb70633466417872157590774850c3bcfc36a0fb3d5bf4dddd0"
+      }
+    ],
+    "RequestProject.Reuse.WittFullToFiniteRestrictedSurjective": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFullToFiniteRestrictedSurjective.olean",
+        "bytes": 500888,
+        "sha256": "8760af6feb08c3075954e01db4251facf7a1e5b064b488664827a764030d7a9c"
+      }
+    ],
+    "Mathlib.RingTheory.LocalRing.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.ilean",
+        "bytes": 13198,
+        "sha256": "0fe8572e3055ad7762cafc192266f7619a674d2d42c57e81583180c3083fbff0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "119171fdec8878ad0aefba898419c43865d0e4351be743864f4d80b9c75e7ac7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.ir",
+        "bytes": 1216,
+        "sha256": "a9701d89d0a70b18457e26672690fe9e5f68758ec7e6ea5bad25d067beaa3546"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "2d2e1dc85d8d6ab2c3aef2bae473c1ced7bcc139ffcfac333a2573edc5459cf5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.olean",
+        "bytes": 68504,
+        "sha256": "34a2939276f0ebea1555d13b54dc9d9175d20a45ecfb1b7e602fc237898b4b39"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "1c6dfabb0af60e6cf49224c79aeb273c40a425b00977e969ece932beedeccadf"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.olean.private",
+        "bytes": 124784,
+        "sha256": "48e6de3fb9071c7e2d44d71a514e94056de3e1ee9b3e0ed4f7f6c36d60020733"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "4b95293a202a2af06db6b31aa974c8239d5f034ab5169ccd14d0c9c9362dbb50"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.olean.server",
+        "bytes": 5584,
+        "sha256": "423e72d39e19f7d11be0b94b307ac64206990ff8eff530f26bcbb3b480cc0a1f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "07dee5c96b3cbba02943554dfefe7fd7a856e2bc0ab1e4bb2b8f609e3a03d514"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.trace",
+        "bytes": 247,
+        "sha256": "0244f09e296b01b31bea3f600b97f5a471c23fc95ebcd7b30073403b941d27ab"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T18:46:10.061230+00:00",
+  "log_sha256": "c209fca458f1cbae2993dcbbd65aee0f448b9e23d47b253b9798ad023a7926b3",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetLocalRing.olean",
+      "bytes": 72816,
+      "sha256": "e7891114bb53e6fd41fe455c466063e903b147401ab850a67b4177de79ed9ae1"
+    }
+  ]
+}

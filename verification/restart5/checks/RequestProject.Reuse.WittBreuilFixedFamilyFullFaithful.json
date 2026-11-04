@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittBreuilFixedFamilyFullFaithful",
+  "start_utc": "2026-11-04T13:54:44.444395+00:00",
+  "source_sha256": "dfa18fd7f43961fca5f6ce101d7a136d7730d229e33c50aef6148e4432f5a1da",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittBreuilFixedFamilyFullFaithful.olean",
+    "RequestProject/Reuse/WittBreuilFixedFamilyFullFaithful.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittBreuilFixedFamilyRangeMorphism": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittBreuilFixedFamilyRangeMorphism.olean",
+        "bytes": 1309280,
+        "sha256": "4ded82e3dfe19d889387d6837db3b0bbcb52a11d2348ced08ed7a50e55879dac"
+      }
+    ],
+    "RequestProject.Reuse.BreuilRangeWindowFullness": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilRangeWindowFullness.olean",
+        "bytes": 219720,
+        "sha256": "71a2c57a169095c0f0ce74b788c948cd0ca3ece64ceaed4a1af54f878d28f84a"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T13:54:49.102406+00:00",
+  "log_sha256": "24a7fd0fb8c6859f45f5a1080972dbe9bf8b6094377adabbb518592f95de0294",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittBreuilFixedFamilyFullFaithful.olean",
+      "bytes": 1672368,
+      "sha256": "106d58d6f40ab1d5518635711649eb4145b9ed3a021eccfd6467d19c444a7c3e"
+    }
+  ]
+}

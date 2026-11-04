@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittFiniteTargetNormalLiftChosenComparison
+#check VasiuICM.wittFiniteTargetNormalLift_chosen_comparison_cachedProposition
+#print axioms VasiuICM.wittFiniteTargetNormalLift_chosen_comparison_cachedProposition
+#check VasiuICM.wittFiniteTargetNormalLift_chosen_comparison
+#print axioms VasiuICM.wittFiniteTargetNormalLift_chosen_comparison

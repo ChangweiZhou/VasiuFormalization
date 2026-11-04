@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T11:00:12.191716+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1552,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.PrincipalNormalBreuilCokernelBasis"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/PrincipalNormalBreuilCokernelBasis.lean",
+      "original_sha256": "b5d469516cafaaeebae3e0db8905d7b916ba9d23b168928a644519a70249fbb8"
+    },
+    {
+      "path": "verification/restart5/M1553_PRINCIPAL_BREUIL_COKERNEL_BASIS_REVIEW.json",
+      "original_sha256": "b3d5778b056a871d85dd8ae1687c8b198a0d8da0812cb3b5469ddf6d84636a30"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1553.md",
+      "original_sha256": "d9ab302e48b53fe24a74f5a409da980b203bb3ba59fbc22ca8de3d393df847dc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalBreuilCokernelBasis.json",
+      "original_sha256": "e986b61711e769d3f3301f9b167ea0570b9e877592b3c481078930a13a9a9a75"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.PrincipalNormalBreuilCokernelBasis.log",
+      "original_sha256": "8d7b60715d8c0de08ac8329c986057a5848a14ab9a39b6d309a1fffe88385570"
+    },
+    {
+      "path": "verification/restart5/checks/principal-breuil-basis-independent-20261104T105855Z.json",
+      "original_sha256": "c5adfa292a4e9eed9ffdf25f25aa32963a828545e62169a7aed881719487645e"
+    },
+    {
+      "path": "verification/restart5/checks/principal-breuil-basis-independent-20261104T105855Z.log",
+      "original_sha256": "b527de5e53a328d57a26c074e3fcc202e9f1a371d7aa462accc127aca60c5510"
+    },
+    {
+      "path": "verification/restart5/checks/principal-breuil-basis-original-consumer-20261104T105857Z.json",
+      "original_sha256": "2729475fa7d4e8b9ff18ac227adeacb69e92ef184c169df493984c9c50ba599a"
+    },
+    {
+      "path": "verification/restart5/checks/principal-breuil-basis-original-consumer-20261104T105857Z.log",
+      "original_sha256": "755fdc188e0994ea05c508cf89dacdf7f8d21c2c64835a468c1f8cba31847b9a"
+    },
+    {
+      "path": "verification/restart5/probes/PrincipalNormalBreuilCokernelBasisIndependent.lean",
+      "original_sha256": "5b5f8a8f617fab5c3eb2f259721ceeaff43f1bf146c5324a1c3e2ee5f143ba01"
+    },
+    {
+      "path": "verification/restart5/probes/PrincipalNormalBreuilCokernelBasisOriginalTypeConsumer.lean",
+      "original_sha256": "421ad79c5e4db69f5188f47f10805026a51da5800aa4e6fccbe8cce88b479ef8"
+    }
+  ]
+}

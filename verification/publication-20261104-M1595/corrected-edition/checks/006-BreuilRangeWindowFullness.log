@@ -1,0 +1,19 @@
+import took 1.2s
+'VasiuICM.breuilRangeWindow_existsUnique_originalMorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 51.2ms
+	attribute application 0.0113ms
+	elaboration 88.1ms
+	fix level params 0.704ms
+	import 1.2s
+	initialization 28.9ms
+	instantiate metavars 19ms
+	interpretation 151ms
+	let-to-have transformation 0.0914ms
+	linting 2.28ms
+	parsing 2.54ms
+	process pre-definitions 1.08ms
+	share common exprs 1.87ms
+	tactic execution 70.8ms
+	type checking 13.6ms
+	typeclass inference 211ms

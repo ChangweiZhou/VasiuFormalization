@@ -1,0 +1,86 @@
+{
+  "status": "PASS_INDEPENDENT_REVIEW_ALL_THREE_EXISTING_GATES",
+  "declaration": "VasiuICM.localMatrixFactorization_exists_unit_in_row",
+  "gates": [
+    {
+      "gate": "named",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.LocalMatrixFactorizationUnitRow.json",
+      "receipt_sha256": "bba100350c410911614955de9ee48213255742365aeab2d0c4b701f83fd971c8",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T11:39:09.426403+00:00",
+      "source_sha256": "691468b7df85dff25bb81e27873330ee6d93113d2dbe39903399c1ff4d85cf2c",
+      "source_matches_receipt": true,
+      "log_sha256": "704661442e108162a9c28e57091b20b90c6ede53a6c64cd3673dc9ad7abe544b",
+      "log_matches_receipt": true,
+      "artifacts": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/LocalMatrixFactorizationUnitRow.olean",
+          "sha256": "224546363c81d0e2638d64d7f1837580ba822042a2e70081d5bdd3f54000b805",
+          "matches_receipt": true,
+          "bytes_match": true
+        }
+      ],
+      "dependency_file_count": 33,
+      "all_dependency_hashes_match": true
+    },
+    {
+      "gate": "independent",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/local-matrix-unit-row-independent-20261104T113909Z.json",
+      "receipt_sha256": "6418c15e4ae09a6aae44c86ce2074224f850bd5b1865ecb8e53af505beb1abb8",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T11:39:10.813092+00:00",
+      "source_sha256": "d7aad53ee9b8c24faf2355c8b834efc258b5e08e2c49660b140f105ceb1e61dc",
+      "source_matches_receipt": true,
+      "log_sha256": "0cb771b94f78612b00f2bad9eb3c7434cb6780f4f4cc9ea40b3970b98d2e5654",
+      "log_matches_receipt": true,
+      "artifacts": [],
+      "dependency_file_count": 0,
+      "all_dependency_hashes_match": true
+    },
+    {
+      "gate": "original_type_consumer",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/local-matrix-unit-row-original-consumer-20261104T113910Z.json",
+      "receipt_sha256": "6ac7fa3f456b41faef2f9e51449c39532c3b3936652a325c9c4818a7a6fee304",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T11:39:12.251873+00:00",
+      "source_sha256": "7c4ea677eeb726971583245b2b8e816327ef294607817c5895c48a5eb4d937c4",
+      "source_matches_receipt": true,
+      "log_sha256": "260e910f586cf8b2358c2e8d5d224fe90008c6253f4a66625dd50635369fef78",
+      "log_matches_receipt": true,
+      "artifacts": [],
+      "dependency_file_count": 0,
+      "all_dependency_hashes_match": true
+    }
+  ],
+  "ta_matches_production": true,
+  "source_sha256": "691468b7df85dff25bb81e27873330ee6d93113d2dbe39903399c1ff4d85cf2c",
+  "original_consumer_sha256": "7c4ea677eeb726971583245b2b8e816327ef294607817c5895c48a5eb4d937c4",
+  "universes": {
+    "declared": [
+      "uA",
+      "uI"
+    ],
+    "independent_log_confirms": true,
+    "consumer_independent_Type_star": true
+  },
+  "hypotheses": "CommRing A, IsLocalRing A; independently universe-polymorphic finite decidable index; E not in maximalIdeal squared; one product equality Phi*Psi=E*identity. No nonempty/domain/Noetherian/second-product/regularity/freeness premise.",
+  "conclusion": "For every row i, some j has Phi[i,j] or Psi[j,i] a unit. Empty indexing makes universal conclusion vacuous; no illicit witness selection.",
+  "proof_review": "Negation gives every selected row/column entry in maximalIdeal; diagonal sum belongs to its square; product equation identifies diagonal with E, contradiction.",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sorry_or_admit_source_tokens": false,
+  "log_sorryAx": false,
+  "initial_failure": {
+    "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T113757Z-UnitRowSumMemNamespace/RequestProject.Reuse.LocalMatrixFactorizationUnitRow.json",
+    "receipt_sha256": "12cceefad64c35fb5bbf48cc3867013ed3f0de2653d52b29723bd73e160cbdac",
+    "exit_code": 1,
+    "quarantined": true,
+    "only_source_repair": "Ideal.sum_mem replaced by Submodule.sum_mem; original consumer unchanged"
+  },
+  "warnings": "Unused hE binder warning is theorem-type dependency lint only; proof explicitly applies hE. UNCOMPILED header and TA audit are stale drafting labels, not acceptance evidence. Review relies on receipts, matching logs, output and source hashes.",
+  "scope": "Unit-entry leaf only; no block pivot, induction, cokernel-freeness, classification or group association.",
+  "review_actions": "Read-only sources/receipts/logs/artifact hashing; this review JSON only. No compiler or production edit."
+}

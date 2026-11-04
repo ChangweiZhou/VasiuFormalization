@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T10:45:11.151539+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1549,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.SplitAugmentationCotangentBaseChange"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/SplitAugmentationCotangentBaseChange.lean",
+      "original_sha256": "b7cc26a92dddae780e5e529e7c5d6c1c303a4e66e860d823e73a5521058eae84"
+    },
+    {
+      "path": "verification/restart5/M1550_AUGMENTATION_COTANGENT_BASECHANGE_REVIEW.json",
+      "original_sha256": "0ef3d0b791db947674dbee9781cc7caa871567167e5af42003648b9c729eef43"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1550.md",
+      "original_sha256": "c187a5a0e56ae3ad35b8aa88a24f93908c66648628c84e499208fc59cc561ed0"
+    },
+    {
+      "path": "verification/restart5/SplitAugmentationCotangentBaseChangeProofRepair.json",
+      "original_sha256": "5f47af8b4be91c1ccd7d933e86579311ed8f3fbed7d5a65534a7bc16a6e1e696"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.SplitAugmentationCotangentBaseChange.json",
+      "original_sha256": "c2b9814be8461e70a8932b38ea2479e02147e1b328e98dcc93e620cf9ff58afc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.SplitAugmentationCotangentBaseChange.log",
+      "original_sha256": "015bc2a6867e41de27f7676b3ec091a89db47bbe55b101e60f5b146ace62f605"
+    },
+    {
+      "path": "verification/restart5/checks/augmentation-basechange-independent-20261104T104348Z.json",
+      "original_sha256": "8adbdbe1194bb39b2de4d55510819e0e8abd628a3ba88e420a0055e0884fb4a3"
+    },
+    {
+      "path": "verification/restart5/checks/augmentation-basechange-independent-20261104T104348Z.log",
+      "original_sha256": "33a934982878cedb6cd2ca4a1ffd8b96db67e4049b6b0e5eb92c94215a2d2e75"
+    },
+    {
+      "path": "verification/restart5/checks/augmentation-basechange-original-consumer-20261104T104350Z.json",
+      "original_sha256": "9b30be805793144db40a579723237213e824083a6b948de49e493e2455a2bad9"
+    },
+    {
+      "path": "verification/restart5/checks/augmentation-basechange-original-consumer-20261104T104350Z.log",
+      "original_sha256": "8ea14634473a9fe5175aeff2359f1315e55ad903cc1508d362c92454de335fe9"
+    },
+    {
+      "path": "verification/restart5/probes/SplitAugmentationCotangentBaseChangeIndependent.lean",
+      "original_sha256": "0204f987a0ffe91c4cfb4609fb82e4f79e91fe244a884d1a70ca9eeb3568127c"
+    },
+    {
+      "path": "verification/restart5/probes/SplitAugmentationCotangentBaseChangeOriginalConsumer.lean",
+      "original_sha256": "11269086bb43452dfb1e835f759fad484dfce381d798e538d74052d752f428ce"
+    }
+  ]
+}

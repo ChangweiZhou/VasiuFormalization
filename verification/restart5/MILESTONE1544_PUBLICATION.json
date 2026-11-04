@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T09:50:46.164055+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1543,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.WittFiniteTargetNormalLiftChosenInverseComparison"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetNormalLiftChosenInverseComparison.lean",
+      "original_sha256": "9e01bb277b7fe2e1784be487e72bdb48cfa6bfba7a6fb6d994dde8290a376bb0"
+    },
+    {
+      "path": "verification/restart5/M1544_NORMAL_LIFT_CHOSEN_INVERSE_REVIEW.json",
+      "original_sha256": "d48488ff454e0b48e17c02d19839bf54422896e89569ca5666e0f24c63f9f445"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1544.md",
+      "original_sha256": "7071771d5b8a03e47c78d4c8a0cb710195393f951e6770ae0b070c41064774cd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetNormalLiftChosenInverseComparison.json",
+      "original_sha256": "ed667c30c23e424079bf5ab6b1c645f0d73e1df9001ef437f65bfb74aec6b0d9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetNormalLiftChosenInverseComparison.log",
+      "original_sha256": "9cd4747336927641d80d7c2b29799b005d6dfb1c9a69b7d29237df22aa5e74fb"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetNormalLiftChosenInverseComparison-independent-20261104T094832Z.json",
+      "original_sha256": "0419efb0b363c3fdab27c1b4eaaa939b0ddc455ca18e935f1a75358102d2507a"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetNormalLiftChosenInverseComparison-independent-20261104T094832Z.log",
+      "original_sha256": "183eab3856c6ec22601dd4f34150c46f341e4ed13abeed0df60a6a8def67dc64"
+    },
+    {
+      "path": "verification/restart5/checks/normal-lift-chosen-inverse-original-consumer-20261104T094836Z.json",
+      "original_sha256": "07e69537ee769ef577b9517f37e2fbf036972e3e6ae2af8fcfbc3054a16de355"
+    },
+    {
+      "path": "verification/restart5/checks/normal-lift-chosen-inverse-original-consumer-20261104T094836Z.log",
+      "original_sha256": "6ef1358d3ca77a05d2a09869868318350d57dde8e482b8ff88b44e623f1c6436"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetNormalLiftChosenInverseComparisonIndependent.lean",
+      "original_sha256": "53dd1a0ffc42965cf1de175e44fc591944114d31ac0d64630f2dd9bf666f9c97"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetNormalLiftChosenInverseComparisonOriginalTypeConsumer.lean",
+      "original_sha256": "34401b380f67c8264f8ad8bf7c82e49ee712c1e7694ea90d62948828c4319d71"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+import took 1.34s
+.olean serialization took 146ms
+RequestProject/Reuse/WittBreuilFixedFamilyFullFaithful.lean:15:25: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittBreuilFixedFamilyFullFaithful.lean:20:7: warning: unused variable `ht`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+tactic execution of Lean.Parser.Tactic.obtain took 292ms
+tactic execution of Lean.Parser.Tactic.refine took 129ms
+instantiate metavars took 159ms
+let-to-have transformation took 101ms
+type checking took 226ms
+elaboration took 513ms
+'VasiuICM.wittBreuil_exists_fixedFamilyFullFaithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 706ms
+cumulative profiling times:
+	.olean serialization 146ms
+	attribute application 0.014ms
+	elaboration 1.22s
+	fix level params 7.38ms
+	import 1.34s
+	initialization 28.7ms
+	instantiate metavars 159ms
+	interpretation 190ms
+	let-to-have transformation 101ms
+	linting 7.05ms
+	parsing 5.33ms
+	process pre-definitions 11.5ms
+	share common exprs 12ms
+	tactic execution 550ms
+	type checking 226ms
+	typeclass inference 565ms

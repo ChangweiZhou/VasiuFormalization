@@ -1,0 +1,52 @@
+import took 2.03s
+/tmp/vasiu-arithmetic-base/WittFiniteTargetOriginalMorphismUniquePairOriginalTypeConsumer.lean:25:8: warning: unused variable `DB`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Semiring took 168ms
+typeclass inference of Semiring took 154ms
+typeclass inference of Module took 229ms
+typeclass inference of Module took 111ms
+typeclass inference of Semiring took 177ms
+typeclass inference of Semiring took 157ms
+typeclass inference of Module took 220ms
+typeclass inference of Module took 117ms
+typeclass inference of Module took 106ms
+typeclass inference of Module took 102ms
+typeclass inference of Semiring took 158ms
+typeclass inference of Semiring took 168ms
+typeclass inference of Module took 245ms
+typeclass inference of Module took 104ms
+typeclass inference of Module took 109ms
+typeclass inference of Semiring took 160ms
+typeclass inference of Semiring took 155ms
+typeclass inference of Module took 216ms
+typeclass inference of Module took 113ms
+typeclass inference of Module took 122ms
+typeclass inference of Module took 129ms
+typeclass inference of Module took 105ms
+typeclass inference of Module took 119ms
+typeclass inference of Module took 303ms
+typeclass inference of Semiring took 111ms
+typeclass inference of Module took 361ms
+tactic execution of Lean.Parser.Tactic.exact took 8.94s
+type checking took 259ms
+elaboration took 827ms
+cumulative profiling times:
+	attribute application 1.61ms
+	compilation (IR) 13.8ms
+	compilation (LCNF base) 98.2ms
+	compilation (LCNF mono) 21.8ms
+	elaboration 1.12s
+	fix level params 4.84ms
+	import 2.03s
+	initialization 57.3ms
+	instantiate metavars 0.0695ms
+	interpretation 412ms
+	let-to-have transformation 0.28ms
+	linting 15.5ms
+	parsing 5.8ms
+	process pre-definitions 49.2ms
+	share common exprs 27ms
+	tactic execution 8.94s
+	type checking 264ms
+	typeclass inference 10.3s

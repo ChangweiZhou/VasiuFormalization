@@ -1,0 +1,141 @@
+{
+  "milestone": "M1583",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittBreuilFixedFamilyFullFaithful.lean",
+  "source_sha256": "dfa18fd7f43961fca5f6ce101d7a136d7730d229e33c50aef6148e4432f5a1da",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittBreuilFixedFamilyFullFaithful.json",
+      "receipt_sha256": "786227742f71a0028aab965d621808694fecdb84084341596dbc886117c5d75e",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittBreuilFixedFamilyFullFaithful.lean",
+      "source_sha256": "dfa18fd7f43961fca5f6ce101d7a136d7730d229e33c50aef6148e4432f5a1da",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittBreuilFixedFamilyFullFaithful.log",
+      "log_sha256": "24a7fd0fb8c6859f45f5a1080972dbe9bf8b6094377adabbb518592f95de0294",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:54:49.102406+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittBreuilFixedFamilyFullFaithful.olean",
+          "bytes": 1672368,
+          "sha256": "106d58d6f40ab1d5518635711649eb4145b9ed3a021eccfd6467d19c444a7c3e"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WittBreuilFixedFamilyRangeMorphism": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittBreuilFixedFamilyRangeMorphism.olean",
+            "bytes": 1309280,
+            "sha256": "4ded82e3dfe19d889387d6837db3b0bbcb52a11d2348ced08ed7a50e55879dac"
+          }
+        ],
+        "RequestProject.Reuse.BreuilRangeWindowFullness": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilRangeWindowFullness.olean",
+            "bytes": 219720,
+            "sha256": "71a2c57a169095c0f0ce74b788c948cd0ca3ece64ceaed4a1af54f878d28f84a"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittBreuilFixedFamilyFullFaithful.olean",
+        "RequestProject/Reuse/WittBreuilFixedFamilyFullFaithful.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-fixed-family-full-faithful-independent-20261104T135449Z.json",
+      "receipt_sha256": "ddac39aa2e1cc40ad4c2b597f7d498ccec46ea68070d7e8015f671cfe6b00810",
+      "source": "/tmp/vasiu-arithmetic-base/WittBreuilFixedFamilyFullFaithfulIndependent.lean",
+      "source_sha256": "dad034a4e3cacfd0cff9c162e81d94843f481cfdf23ea51bc4e571e549adeae6",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-fixed-family-full-faithful-independent-20261104T135449Z.log",
+      "log_sha256": "71d50e4464d624ec487aff9fc82ad6a7208c6e99a03c4aa9ec211cf46e552f71",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:54:51.445052+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittBreuilFixedFamilyFullFaithfulIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-fixed-family-full-faithful-original-consumer-20261104T135451Z.json",
+      "receipt_sha256": "211fdd329ab5d411730ee1c883b080bb8ac8ab8ddfe34caea0e40842f455cd09",
+      "source": "/tmp/vasiu-arithmetic-base/WittBreuilFixedFamilyFullFaithfulOriginalTypeConsumer.lean",
+      "source_sha256": "409c72a870c3b771ed0510c4df4b4825e64c4e391ab307adcc8d9abb7eaa453c",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-fixed-family-full-faithful-original-consumer-20261104T135451Z.log",
+      "log_sha256": "ccc6eed585aba39c929f5f8a0c388a446b903527cf0cdbc711c54738c0bf70ee",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:54:54.184297+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittBreuilFixedFamilyFullFaithfulOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "VasiuICM.wittBreuil_exists_fixedFamilyFullFaithful",
+  "universes": [
+    "uK",
+    "uJ",
+    "uQ",
+    "uI"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/WittBreuilFixedFamilyFullFaithfulOriginalTypeConsumer.lean",
+  "consumer_sha256": "409c72a870c3b771ed0510c4df4b4825e64c4e391ab307adcc8d9abb7eaa453c",
+  "consumer_unchanged": true,
+  "full_original_type_verified": true,
+  "draft_audit": "/tmp/vasiu-arithmetic-base/WittBreuilFixedFamilyFullFaithfulAuditUncompiled.json",
+  "draft_audit_sha256": "3859f6127d874475f67b7364d4d6c9a748a192d5cb1beb98248fe94ecd63891d",
+  "inputs": "Actual full-S Witt frame and arbitrary indexed family of finite-basis Breuil modules, with actual quotient E-torsion. No injectivity, operator, or normal-form premise.",
+  "fixed_family": "Invokes M1581 once and retains the exact same dependent psi/D/F families and every object/morphism/identity/composition certificate. No reselection per object pair or morphism; middle operators remain identical.",
+  "target_injectivity": "For each target index j, checked reverse-pair theorem M1556 is applied using actual full-S domain and E-nonzero donors plus supplied quotient torsion. Only injectivity is used; no new operator family chosen.",
+  "fullness": "For arbitrary A-linear ambient g between native tensor carriers, range preservation and divided-operator compatibility imply exists unique original linear f with tensorMap f=g and original phi square. No tensor-form assumption on g. M1582 applied with pure D readbacks retained from the same M1581 object certificates.",
+  "faithfulness": "If two original morphisms satisfy their phi squares and have equal tensor maps, they are equal by target phi injectivity and extensionality. Not asserted for arbitrary incompatible linear maps.",
+  "coherence_retained": "Canonical range restriction coe/generator/D/F squares, identity and composition remain part of the result for these same fixed objects. Fullness uses no F-square premise; after recovering f the retained morphism result supplies compatibility.",
+  "native_actions": "Exactly indexed canonical ringHomTensor modules and actual range subtype actions; no alternative scalar actions or quotient carrier changes.",
+  "not_claimed": [
+    "Formal category equivalence",
+    "Group/Dieudonne realization",
+    "Essential surjectivity for a separately defined category in this theorem"
+  ],
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "audit": "Read-only source/receipt/log/compiler/artifact/direct-dependency hash verification, unchanged full-Type consumer, four independent universes and standard axioms; no compilation or source edits."
+}

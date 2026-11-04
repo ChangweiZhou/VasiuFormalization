@@ -1,0 +1,23 @@
+import took 1.45s
+/tmp/vasiu-arithmetic-base/WittFiniteTargetEnlargedOriginalTensorChosenMorphismSquaresOriginalTypeConsumer.lean:36:8: warning: unused variable `τ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittFiniteTargetEnlargedOriginalTensorChosenMorphismSquaresOriginalTypeConsumer.lean:48:25: warning: unused variable `hcoe`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+type checking took 172ms
+elaboration took 754ms
+cumulative profiling times:
+	attribute application 0.014ms
+	elaboration 754ms
+	fix level params 2.71ms
+	import 1.45s
+	initialization 29.2ms
+	instantiate metavars 0.0389ms
+	interpretation 178ms
+	linting 3.31ms
+	parsing 2.81ms
+	process pre-definitions 4.42ms
+	share common exprs 7.35ms
+	type checking 172ms
+	typeclass inference 3.67s

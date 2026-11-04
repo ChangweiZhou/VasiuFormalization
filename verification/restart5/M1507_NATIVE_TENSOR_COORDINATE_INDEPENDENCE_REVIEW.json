@@ -1,0 +1,91 @@
+{
+  "milestone": "M1507",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceTensorCoordinateIndependence.lean",
+  "source_sha256": "a8137c7dd48ce5c5a0c4cfd00164b424c65fbd34af7cbe852c5e34bed467fd2c",
+  "ta_matches_production_and_original_draft": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceTensorCoordinateIndependence.json",
+      "receipt_sha256": "8f71fdb2cf90c9bfe23fe4f7435bce16cbb21341e64fc33ea1098256d51a9bb0",
+      "source_sha256": "a8137c7dd48ce5c5a0c4cfd00164b424c65fbd34af7cbe852c5e34bed467fd2c",
+      "log_sha256": "29f926056fd78303bb86ce7354dd931e428e6fecd96a96942cb12e131957629b",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:40:02.506482+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorCoordinateIndependence.olean",
+          "bytes": 144312,
+          "sha256": "a3245f8fa6fb4a26d548c173244c87c975d1ab7c74b1c070a7f8859e91923cd2"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.NormalOriginalSourceTensorHodgeSemilinearExt": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeSemilinearExt.olean",
+            "bytes": 136120,
+            "sha256": "4bbc17c2a11fcd030ba7c2ff7f87a2203d4ca34b880cb026cf235b68349abb9a"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorCoordinateIndependence-independent-20261104T004002Z.json",
+      "receipt_sha256": "94771eb15047cb7671fe7a1aed01030a992d9da2fccc3fc0eca0f3ec03ba5a03",
+      "source_sha256": "d47d598ac83d97e09e0e3343d71a1f4ef5957c961dce7ca4a73a2e70ed004bd6",
+      "log_sha256": "9892236496dacf4c167044fa0cf5db68213ccfb23bcc3bfcc5c16760e2daa964",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:40:04.277600+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/native-tensor-coordinate-independence-original-consumer-20261104T004004Z.json",
+      "receipt_sha256": "740c1b4bc3f2909a980c6c353cb7f9d836bdbfb85e666f5aaef60fed4099849d",
+      "source_sha256": "43cb92f09ea534e5f5fd74f78ff76d7dfe2c25adb25d6db4bda54f1a37c809f4",
+      "log_sha256": "39fef27d52ffddb26b98b76769470b9534295c5af7ea4b6a7c5499620a7e786f",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:40:06.147389+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declarations": [
+    "normalOriginalSourceTensorFrobenius_eq_of_original_readbacks",
+    "normalOriginalSourceTensorDivided_eq_of_original_readbacks"
+  ],
+  "independent_universes": [
+    "uA",
+    "uB",
+    "uL",
+    "uT",
+    "uL2",
+    "uT2",
+    "uP"
+  ],
+  "axioms_each": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_consumer_unchanged_sha256": "43cb92f09ea534e5f5fd74f78ff76d7dfe2c25adb25d6db4bda54f1a37c809f4",
+  "scope": "Literal equality of concrete native F/D maps for arbitrary two coordinate index types/equivalences/automorphisms on same P,Q.",
+  "premises": [
+    "Each construction has common original pure F or D readbacks",
+    "Source normal-coordinate data and existing concrete operator constructor requirements"
+  ],
+  "native_actions": "Exact same PB and QB=image tensor subtype, no alternate module actions.",
+  "not_assumed": [
+    "Desired native operator equality",
+    "Tensor Q injectivity",
+    "Flatness"
+  ],
+  "remaining": [
+    "Actual arbitrary-choice original readback discharge",
+    "Combined choice-independent restriction packet",
+    "Group association/classification"
+  ],
+  "metadata_exclusion": false,
+  "caps_unchanged": true,
+  "reviewer_compiled": false
+}

@@ -1,0 +1,24 @@
+import took 1.69s
+.olean serialization took 127ms
+typeclass inference of Module.Flat took 109ms
+typeclass inference of Module.Flat took 106ms
+elaboration took 544ms
+'VasiuICM.wittFinTwoPrincipalWindow_exists_rangeRoundTrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 595ms
+cumulative profiling times:
+	.olean serialization 127ms
+	attribute application 0.0138ms
+	elaboration 1.14s
+	fix level params 1.06ms
+	import 1.69s
+	initialization 28.6ms
+	instantiate metavars 0.424ms
+	interpretation 190ms
+	let-to-have transformation 63.9ms
+	linting 3.06ms
+	parsing 3.8ms
+	process pre-definitions 0.536ms
+	share common exprs 3.44ms
+	tactic execution 89.7ms
+	type checking 56.4ms
+	typeclass inference 2.11s

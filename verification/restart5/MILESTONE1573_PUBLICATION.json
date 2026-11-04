@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T13:15:19.462572+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1572,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.WittBreuilRoundTripPairSquares"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittBreuilRoundTripPairSquares.lean",
+      "original_sha256": "01e979bc3a267440ec8ea7b6ade3702d6ac856970096843cba6b76048e42ad4a"
+    },
+    {
+      "path": "verification/restart5/M1573_WITT_ROUNDTRIP_PAIR_REVIEW.json",
+      "original_sha256": "407f07c83483eecb005c4628f4fd9c04a814ef6abb884d9ab2366e8796751a1d"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1573.md",
+      "original_sha256": "3ca7feb26b4bb05de83dbed4b6bd1b0afc3fe6e631e0b1ffabf0ec4295a2c311"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittBreuilRoundTripPairSquares.json",
+      "original_sha256": "44e5bdf444d875c2d16e2ef0881d1029ff40964ad3dcf4594f356c6b4266d1dc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittBreuilRoundTripPairSquares.log",
+      "original_sha256": "fccac6bf54eeac1abced6fa0a3fa0aee01a874424ee33e85646703f8f6512da1"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-roundtrip-pair-independent-20261104T131200Z.json",
+      "original_sha256": "eee23fce8f398e8a3fcf5c4514f41eeed47eba2babd70e553541e337a413b09f"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-roundtrip-pair-independent-20261104T131200Z.log",
+      "original_sha256": "c84e42b6c57cf1083c2799f9e934ebaadabb050e874fde1fdad80275eb210806"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-roundtrip-pair-original-consumer-20261104T131203Z.json",
+      "original_sha256": "78c1d1edbaf3b8439a587f64e84cada2f6fb09361b9f848139f339319b1383a4"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-roundtrip-pair-original-consumer-20261104T131203Z.log",
+      "original_sha256": "e493196f65da57bb789d03d78d629976fa47cfbbe7102648ed96c8433ba674ae"
+    },
+    {
+      "path": "verification/restart5/probes/WittBreuilRoundTripPairSquaresIndependent.lean",
+      "original_sha256": "ab11947a581f3f98f91a4225f644c61da79849aceca0e131043065d0aae145f5"
+    },
+    {
+      "path": "verification/restart5/probes/WittBreuilRoundTripPairSquaresOriginalTypeConsumer.lean",
+      "original_sha256": "e0d59bbc4314b23b17daa8f8b43a20d015ad1cec98bd1380574df2f4fba2b2ca"
+    }
+  ]
+}

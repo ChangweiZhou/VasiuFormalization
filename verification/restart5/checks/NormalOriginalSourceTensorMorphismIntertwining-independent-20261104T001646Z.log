@@ -1,0 +1,18 @@
+import took 1.14s
+VasiuICM.normalOriginalSourceTensorMap_intertwining.{uA, uB, uL, uT, uL2, uT2, uP, uP2} (A : Type uA) (B : Type uB)
+  [CommRing A] [CommRing B] (f : A →+* B) (l : Type uL) (t : Type uT) (l' : Type uL2) (t' : Type uT2) [Fintype l]
+  [Fintype t] [Fintype l'] [Fintype t'] (P : Type uP) (P' : Type uP2) [AddCommGroup P] [Module A P] [AddCommGroup P']
+  [Module A P'] (e : ((l → A) × (t → A)) ≃ₗ[A] P) (e' : ((l' → A) × (t' → A)) ≃ₗ[A] P') (g : P →ₗ[A] P')
+  (x : VasiuICM.ringHomTensorCarrier A B f P) :
+  (VasiuICM.normalOriginalSourceBaseChange A B f l' t' P' e') ((VasiuICM.ringHomTensorMap A B f P P' g) x) =
+    (VasiuICM.normalOriginalSourceMorphismReduction A B f l t l' t' P P' e e' g)
+      ((VasiuICM.normalOriginalSourceBaseChange A B f l t P e) x)
+'VasiuICM.normalOriginalSourceTensorMap_intertwining' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 159ms
+cumulative profiling times:
+	elaboration 159ms
+	import 1.14s
+	initialization 32.7ms
+	interpretation 124ms
+	linting 0.393ms
+	parsing 0.101ms

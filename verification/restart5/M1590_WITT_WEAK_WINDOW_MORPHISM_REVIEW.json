@@ -1,0 +1,454 @@
+{
+  "milestone": "M1590",
+  "status": "PASS_INDEPENDENT_REVIEW_ALL_THREE_EXISTING_GATES",
+  "review_mode": "Read-only review of existing compiler gates, current source, full consumer, probe, outputs, dependency bytes/hashes and compiler hash; no compiler or accepted source edits.",
+  "named_gate": {
+    "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoWeakWindowMorphismLift.json",
+    "receipt_sha256": "1570c4bd9eb678bdc3e405e887d8ea6687b7cc5b34e47c9cb1084da6d26212b6",
+    "exit_code": 0,
+    "finish_utc": "2026-11-04T14:30:32.642134+00:00",
+    "source_sha256": "a1e249abbce51a08ecc58c4f4278f015eaef1f236c6cfb988e77c6cd200093d4",
+    "source_matches": true,
+    "log_sha256": "73d20cd7fc7dbc8ae90eb2fca412e878e64db028da19906f79f63bb46b90268e",
+    "log_matches": true,
+    "artifacts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoWeakWindowMorphismLift.olean",
+        "bytes": 10718704,
+        "sha256": "297fc03ded497ed477516fb275476b461b911a02fc4c8df19578289d1e6bb734",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ],
+    "direct_dependencies": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoWeakWindowRangeRoundTripInverse.olean",
+        "bytes": 2808320,
+        "sha256": "9627ebabadf4564e216cfacf412d5f6c9d898128866ccbe6d9c2de3469c5551c",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilConjugatedWindowMorphismLift.olean",
+        "bytes": 555416,
+        "sha256": "c805adab843efae4b9f8114b6a1dd40018c156676794f4b153ae3e914573b4bc",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ]
+  },
+  "focused_gates": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-weak-window-morphism-lift-independent-20261104T143032Z.json",
+      "receipt_sha256": "7c3e8ab2178f10260e6b9dc5f147e9d8fc6d6638575809c2221c80830692d7d9",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T14:30:35.299638+00:00",
+      "source_sha256": "b3e6cabd43c3439b77e80f931ca2b55a71901e7d3b3d699301cb2cec480db52d",
+      "source_matches": true,
+      "log_sha256": "a7aaa887bb24a0ea55eb2c7437e1bbc2cfb7a5a74890aa19a4244d74ec872f69",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-weak-window-morphism-lift-original-consumer-20261104T143035Z.json",
+      "receipt_sha256": "78bdfc49826b74ca335b70bfde82b4faf8041baa55212926f83b1f08708cae6b",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T14:30:41.915492+00:00",
+      "source_sha256": "d4bb12fc4d1947a4711dbb7ff207d811965c4ccb0284e6c11afc34742d8cee7e",
+      "source_matches": true,
+      "log_sha256": "dadc95ef7055b715fb81daf56319997b7653795363fc806a58e2d32541d37672",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    }
+  ],
+  "compiler_checks": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoWeakWindowMorphismLift.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "compiler_hash_matches": true,
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFinTwoWeakWindowMorphismLift.olean",
+        "RequestProject/Reuse/WittFinTwoWeakWindowMorphismLift.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-weak-window-morphism-lift-independent-20261104T143032Z.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "compiler_hash_matches": true,
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFinTwoWeakWindowMorphismLiftIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-weak-window-morphism-lift-original-consumer-20261104T143035Z.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "compiler_hash_matches": true,
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFinTwoWeakWindowMorphismLiftOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "fresh_donor_checks": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoWeakWindowRangeRoundTripInverse.json",
+      "receipt_sha256": "395337c4e8d0a53583825f4922ffda9e6f2ec145a881d9ef9da988050a69a4fb",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T14:20:04.180214+00:00",
+      "source_sha256": "1cb6a7641f9703928684205feb5e483cd13ce02195251ef3ccb05b6f64891be3",
+      "source_matches": true,
+      "log_sha256": "7fc7fca2dc728dee9e67192fcb3f2e8e98ec0f42b08237e7a88c0be5a630aa4b",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoWeakWindowRangeRoundTripInverse.olean",
+          "bytes": 2808320,
+          "sha256": "9627ebabadf4564e216cfacf412d5f6c9d898128866ccbe6d9c2de3469c5551c",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoWeakWindowRangeRoundTrip.olean",
+          "bytes": 2735824,
+          "sha256": "193de121716d3ee88ba2e178f0e82e21e8c5873020859019618790fbc386b4fd",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalWindowEquivInverseSquares.olean",
+          "bytes": 102072,
+          "sha256": "7e4504fe63425956e00734b6d4b0533c7a2d23107014d19e710abdbd5435524d",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BreuilConjugatedWindowMorphismLift.json",
+      "receipt_sha256": "f69ac5747eefecafa2300eb24e3903620b1b00d32ed31a31885c2153ed08ea19",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T14:26:18.282915+00:00",
+      "source_sha256": "964375e6d7eae951ebd6e527ac525d9899cd0e005cc41bf27e51f12aff324aa8",
+      "source_matches": true,
+      "log_sha256": "244717c0f2fe1497b8a8e335b0d6878931e7127b2f891b7d5487865ac7af513c",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilConjugatedWindowMorphismLift.olean",
+          "bytes": 555416,
+          "sha256": "c805adab843efae4b9f8114b6a1dd40018c156676794f4b153ae3e914573b4bc",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilRangeWindowFullness.olean",
+          "bytes": 219720,
+          "sha256": "71a2c57a169095c0f0ce74b788c948cd0ca3ece64ceaed4a1af54f878d28f84a",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilRangeRestrictionFunctorial.olean",
+          "bytes": 314744,
+          "sha256": "8c66f77a2ac6293b43258e38c10a58c1740415034de213b87b39540454df2950",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittPrincipalNormalFrobenius.json",
+      "receipt_sha256": "c2caeacf4be2f472cad841183c5ceb82052f7239908e6d47dbeb5252ebb70417",
+      "exit_code": 0,
+      "finish_utc": "2026-11-03T05:37:03.590454+00:00",
+      "source_sha256": "b4b0bae46381bebed06f1c6c9976e2cdf7760a018bf4829b15f20f282448b0fc",
+      "source_matches": true,
+      "log_sha256": "058702ad38c13fc6481224cd40878d54c655ff7ef96a8c6d461918d8c4fc97b8",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittPrincipalNormalFrobenius.olean",
+          "bytes": 404008,
+          "sha256": "0a99c23c2c9a49d76f16a51f3852cc3de8f02193932a3972bd1ee8d875aa9a95",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/PrincipalNormalFrobeniusRelations.olean",
+          "bytes": 233864,
+          "sha256": "d17d00e993b18530ffc1a4978566e44d902aad1b8fd7358311f3a155b1310383",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoDividedFrobenius.olean",
+          "bytes": 432248,
+          "sha256": "95a16a02d51f040702ffa0e735c733702178e4e3726ed5fdd70d68446077d256",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.PrincipalNormalCoordinates.json",
+      "receipt_sha256": "7583400234f29c4dc22e71b4cd74719b823a098ea617e9bdc91e88dbd1efcdd4",
+      "exit_code": 0,
+      "finish_utc": "2026-11-03T05:34:35.516262+00:00",
+      "source_sha256": "e2c03d23db515c2dc9567f988a8321e77d56dbeeaed8beba66d77e663b320492",
+      "source_matches": true,
+      "log_sha256": "7df2646f0850631b96b5a3c8097c4f095e0855a9e88554869f414f765265ec68",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/PrincipalNormalCoordinates.olean",
+          "bytes": 172216,
+          "sha256": "3f057ae4b033fbe769ae5253ec0b23075e54f1dba2d21a19cf3d7791fbd86603",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.ilean",
+          "bytes": 15118,
+          "sha256": "508a69f5ceadf9be6baf21875c069b2ce87a09544276db99008479ee51b4b0c4",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.ilean.hash",
+          "bytes": 16,
+          "sha256": "8f3c952dccea6e36ac714e891ee3b78a8bef77c1e0b4fbddba61fd3b0331f22e",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.ir",
+          "bytes": 1824,
+          "sha256": "df9c83984ae40dee21af916ce921d4495424badf850344990b21acbfea7654e8",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.ir.hash",
+          "bytes": 16,
+          "sha256": "91c6b1b37896040c59e64596b34e39610449175c931d17afe0a0df77b111b890",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.olean",
+          "bytes": 64304,
+          "sha256": "0d83d199318e243b4e10307cba0b0392f8e8283a2881ee6947ba2c96be51d3d7",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.olean.hash",
+          "bytes": 16,
+          "sha256": "bae3e81ec5c8e647237922c2c5fbe603d6fe2db6c7f639ccf20330aa6133c030",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.olean.private",
+          "bytes": 214472,
+          "sha256": "464985cfcc1949b2c8fb8358fd3ef27a9a5fa7f26d4718ab0297d4c8c040dc07",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.olean.private.hash",
+          "bytes": 16,
+          "sha256": "7255b1699060596bea59b539083f09899352bb4ed90df5f08a4680ed561aa1a2",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.olean.server",
+          "bytes": 5720,
+          "sha256": "cc7ae010feb675649b05ccffc898ad56d5004844402a09d39f73c2113a1c0b06",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.olean.server.hash",
+          "bytes": 16,
+          "sha256": "4fea14452b09070dbbc7c3113aa9fa3f7ac5c4a0b1cf772722b06f2ad6bbeafb",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.trace",
+          "bytes": 247,
+          "sha256": "8976c33eac0f07673f21e72637b9b3dfbe59ecff393f732e10c986e07b7f031a",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ilean",
+          "bytes": 94457,
+          "sha256": "4e83a688ecfd0fb151404a31f1ade82891b13a5b84e1a4dd69dbe4aca62aab6f",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ilean.hash",
+          "bytes": 16,
+          "sha256": "82d6cb5f4bb1f4ba9d7471103eb326f76ca494a5b55a182dc955e75f08ec875c",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ir",
+          "bytes": 50400,
+          "sha256": "f5e0e75ac0b63c1bdb26a2051e0ba99066eebaedaa4a63212aa05cc356bd9d4e",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ir.hash",
+          "bytes": 16,
+          "sha256": "b6ba560726aebcf351fac4541a5ee3ed0bb97ce9298e2744c777660b8a28ac0f",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean",
+          "bytes": 1428352,
+          "sha256": "275a677a7ff79e7a3f2bb643a9963831506a5ca72e9c2b53fe93574c7d768fd9",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.hash",
+          "bytes": 16,
+          "sha256": "146ad43554875cdaf9076ef508ad3016ac6eecb63771779ab3e4143dc41870da",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.private",
+          "bytes": 1436304,
+          "sha256": "caa81a29e33cf6bfbd065bc9182249f6767017097e29ac97c6e4e3330baec8f8",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.private.hash",
+          "bytes": 16,
+          "sha256": "cc287bb466817d964756fdc84ebe44af9343abe74bb56f905070028440927a97",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.server",
+          "bytes": 44168,
+          "sha256": "58c95da6e40f7ec9da1b28c192dd019bd4b898fac60ff24386139aef01f14a9d",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.server.hash",
+          "bytes": 16,
+          "sha256": "c820c57e6347707341f8ed0f7bf3ad6d81ac029f8660906d4aaecdf6da4f9367",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.trace",
+          "bytes": 247,
+          "sha256": "a61f5398040530cb18ff35dd138396269a3db7f67cf50d136a346854e9579c76",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    }
+  ],
+  "source_original_consumer_probe_unchanged_from_precompile_audit": true,
+  "universes": [
+    "uK",
+    "uP1",
+    "uP2"
+  ],
+  "standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "no_sorry_admit_or_sorryAx": true,
+  "inputs": "Two original finite projective modules over actual full S with Hodge submodules containing I*P, explicit native quotient-projectivity, original D/F with ideal action and D-span. Actual E=p-X0 and actual Witt power-series sigma.",
+  "quantifier_order": "Both complete r,s,e,hc,O,H,Drev,Frev tuples are selected before forall g,gQ. All original forward/inverse and pure-tensor readbacks retained.",
+  "morphism_premises": [
+    "g:P1 ->L[S] P2 and gQ:Q1 ->L[S] Q2",
+    "gQ underlying carrier equals g on Q1",
+    "Original D square g(D1 q)=D2(gQ q)"
+  ],
+  "internally_discharged": [
+    "Target phi2 injective via Ulin2.symm.injective.comp principalNormalMap_injective using actual wittPrincipalNormal_regular",
+    "B1/H1 and B2/H2 carrier comparisons supplied by same produced tuples",
+    "Both D comparison squares supplied by same produced tuples",
+    "Both pure-tensor D readbacks supplied by same produced tuples"
+  ],
+  "derived_conclusions": [
+    "Unique f:V1 ->L[S] V2",
+    "Native tensorMap f equals B2.symm.comp g.comp B1",
+    "Original phi square",
+    "Ambient naturality B2(tensorMap f z)=g(B1 z)",
+    "Hodge naturality for every proof hf of phi square using actual breuilRangeRestriction"
+  ],
+  "not_assumed": [
+    "Supplied coordinates or principal operators",
+    "Comparison squares",
+    "Tensor form of g",
+    "Target phi injectivity",
+    "Morphism Frobenius square, unnecessary for this conclusion",
+    "Extra domain or regularity hypothesis",
+    "p>=3"
+  ],
+  "boundaries": [
+    "Identity/composition coherence not yet included.",
+    "Arbitrary-valid independently chosen reverse-output retention not included.",
+    "No category packaging or group/display realization.",
+    "No finite quotient S/Jn transfer."
+  ],
+  "nonblocking_note": "Historical UNCOMPILED draft labels remain; current terminal-zero receipts provide acceptance evidence."
+}

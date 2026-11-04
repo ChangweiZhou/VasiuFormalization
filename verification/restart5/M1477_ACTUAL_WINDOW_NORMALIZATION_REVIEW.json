@@ -1,0 +1,66 @@
+{
+  "milestone": "M1477",
+  "verdict": "PASS_ACTUAL_ORDINARY_WINDOW_NORMALIZATION",
+  "review_mode": "Exact-source semantic and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "WittFiniteTargetLocalRing",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetLocalRing.lean",
+      "sha256": "8c0b45c82ff32ff821e75b99c8b5c435da495d255d69f6fc45efe445d50080b5",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetLocalRing.json",
+      "named_finish": "2026-11-03T18:46:10.061230+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetLocalRing-independent-20261103T184610Z.json",
+      "independent_finish": "2026-11-03T18:46:13.103423+00:00",
+      "independent_consumer_sha256": "bfdcd38024bc1316b24619d4c17846764922b58403404f93412d4e4725e8ef84",
+      "declarations": [
+        "wittFiniteTarget_isLocalRing"
+      ],
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetWindowNormalOperators",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetWindowNormalOperators.lean",
+      "sha256": "014a9da01f62ca5bd2fae91cbd3fa7f8433a3adb9c935f51653554a68bca774d",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetWindowNormalOperators.json",
+      "named_finish": "2026-11-03T18:53:53.638858+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetWindowNormalOperators-independent-20261103T185353Z.json",
+      "independent_finish": "2026-11-03T18:53:57.187773+00:00",
+      "independent_consumer_sha256": "810cf9ea927976a0df36678f5f920667b35f20763ca38d9736bf270d5ee1844f",
+      "declarations": [
+        "wittFiniteTargetWindow_exists_normalOperators"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "original_type_consumer": {
+    "source": "/tmp/vasiu-arithmetic-base/WittFiniteTargetWindowNormalOriginalTypeConsumer.lean",
+    "sha256": "95fea7844dc75657fb0d13f77e3d7251554ed4c52ec67b5d6fe6d7e6d782a496",
+    "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetWindowNormal-original-type-consumer-20261103T185357Z.json",
+    "finish": "2026-11-03T18:54:08.933617+00:00",
+    "status": "PASS",
+    "exact_statement_text_matches": true
+  },
+  "scope": [
+    "Actual finite target localness is produced from residue-map nontriviality and the full restricted local ring via the canonical surjection. No target localness or p-regularity premise is added.",
+    "Normalization takes genuine finite-projective original P, an explicit legitimate normal decomposition d:L\u00d7T\u2243P with literal Q=map d(top\u00d7I top), and original semilinear D/F satisfying ideal action and D-image generation. Produced localness supplies finite bases/coordinates e and hc; original action/generation transport to coordinates; actual ordinary sigma=pF1 and VOne with F1(VOne)=1 supply operator recovery.",
+    "Finite ranks, coordinate equivalence, literal Q-coordinate equality and ordinary automorphism U are produced, with exact original D/F readbacks. No caller basis, coordinate equivalence or U is assumed."
+  ],
+  "metadata": {
+    "policy": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/ACTUAL_WINDOW_NORMALIZATION_METADATA_POLICY.json",
+    "sha256": "09e6bd79d8ea71be7ba36768dce6da987b452e2f3cc611c317f1e2f3dc4602ef",
+    "name_component": "wittFiniteTargetWindow_exists_normalOperators",
+    "before_sha256": "a316e2f6ef4fd7c8d6fb0aad3c3fd52bc5c4c8bd8d7a4b10697b72c97501d89d",
+    "after_sha256": "014a9da01f62ca5bd2fae91cbd3fa7f8433a3adb9c935f51653554a68bca774d",
+    "removing_only_command_recovers_before_hash": true,
+    "effect": "Supported suggestion-index name-component exclusion only. No theorem/proof/action/kernel or cap change."
+  },
+  "history": [
+    "First normalization named attempt was interrupted by runtime restart with no terminal receipt or artifacts; not called a timeout or mathematical rejection. Exact interrupted source/log retained under normalization-interrupted-20261103T185151Z.",
+    "Exact no-export diagnostic succeeded before the metadata-only candidate. Marked diagnostic was prepared but not executed. Subsequent named, independent and original-type consumer checks are the accepted evidence."
+  ],
+  "limitations": [
+    "Normal decomposition d/hQ is legitimate explicit input; this does not construct a complement or decomposition from weaker quotient axioms.",
+    "Ordinary finite-target original operators only. No arbitrary-window equivalence, crystalline induction, inverse limit or group association. Private continuation; public cutoff M1460."
+  ],
+  "verified": "Production/TA and named hashes, complete independent declaration inventory, log/source hashes, zero exits, no sorryAx, exact original-type consumer and metadata-only byte delta verified."
+}

@@ -1,0 +1,4 @@
+import RequestProject.Reuse.LocalBreuilCokernelResidueBasis
+set_option pp.universes true in
+#check VasiuICM.localBreuilCokernel_exists_nativeResidueBasis
+#print axioms VasiuICM.localBreuilCokernel_exists_nativeResidueBasis

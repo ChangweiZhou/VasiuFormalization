@@ -1,0 +1,3 @@
+import RequestProject.Reuse.IdealNormalKernelMorphismZero
+#check VasiuICM.idealNormalKernelMorphism_eq_zero
+#print axioms VasiuICM.idealNormalKernelMorphism_eq_zero

@@ -1,0 +1,19 @@
+{
+  "status": "APPROVED_UNCOMPILED",
+  "artifacts": {
+    "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismLiftWholePairEqMpPrivateCoherenceCandidate.lean": "afacc0db16c06ed6fc21954eb74451f0341bf184f83bac8d169bf4d7463f429f",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/diagnostic-sources/WeakOriginalNativeLiftTwoPrivateCoherenceTagProbe.lean": "6c09ab635b24780f51ec5257acdb814547c915c24c224c3b2bfcdca337b0b725",
+    "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismLiftTwoPrivateAliasesIndependent.lean": "2053e18c0b6e51b4f19e930e8bc713635865562a23b5e2d584f6392345f97747"
+  },
+  "base": "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismLiftWholePairEqMpCandidate.lean",
+  "base_sha256": "39699d6c4c27fcf54902a94bd79658ae42c20ce58bacdb0e96cc899383108776",
+  "exact_reversal": true,
+  "change": "Reuse exactly M1536 two private syntactic rfl canonical projection aliases. Refine Eq.mp htransport with input-proof hole, apply identical coherence/inferInstance simp only to horiginalLift and that expected input goal, then exact horiginalLift. No new equality or field rewrite.",
+  "evidence": "Parent reports39699 htransport inferred successfully; failure125:27 at horiginalLift input conversion in Eq.mp. Candidate targets this precise input-proof boundary.",
+  "private_scope": "Exactly two copied aliases, one universe each, no public helper modifications. Source-matched tag probe; imported inventory filters exact _private.RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismLift. prefix, not imported parents.",
+  "consumer_sha256": "85a0b797eae8b344822161304a6227abf5dc6a775243304e2e07185df94271de",
+  "preserved": "Actual three-universe full statement, all weak inputs, exact quotient/native actions and one tuple per object. No suggestion exclusion/cap or production change.",
+  "risks": "Eq.mp goal matching and coherence simp inside LiftPred may still need reduction or encounter other conversions. No guaranteed cure or acceptance claim.",
+  "required": "Source-matched tags/axioms, normal/public independent/original consumer and module-filtered private inventory. Parent sole compiler; reviewer has not compiled.",
+  "approval": "Parent confirms same two private canonical aliases with full statement/actions/universes and normal/public/private/original gates."
+}

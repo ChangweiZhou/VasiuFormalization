@@ -1,0 +1,33 @@
+import took 1.45s
+typeclass inference of Semiring took 146ms
+typeclass inference of Semiring took 136ms
+typeclass inference of Module took 176ms
+typeclass inference of Semiring took 148ms
+typeclass inference of Semiring took 138ms
+typeclass inference of Module took 178ms
+typeclass inference of Semiring took 151ms
+typeclass inference of Semiring took 145ms
+typeclass inference of Module took 191ms
+typeclass inference of Semiring took 152ms
+typeclass inference of Semiring took 140ms
+typeclass inference of Module took 194ms
+typeclass inference of Module took 198ms
+typeclass inference of Module took 204ms
+tactic execution of Lean.Parser.Tactic.exact took 207ms
+type checking took 274ms
+elaboration took 757ms
+cumulative profiling times:
+	attribute application 0.0151ms
+	elaboration 757ms
+	fix level params 3.93ms
+	import 1.45s
+	initialization 30ms
+	instantiate metavars 0.0343ms
+	interpretation 190ms
+	linting 3.22ms
+	parsing 4.64ms
+	process pre-definitions 0.486ms
+	share common exprs 16ms
+	tactic execution 207ms
+	type checking 274ms
+	typeclass inference 7.58s

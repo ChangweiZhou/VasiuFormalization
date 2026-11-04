@@ -1,0 +1,23 @@
+{
+  "status": "APPROVED_UNCOMPILED",
+  "artifacts": {
+    "/tmp/vasiu-arithmetic-base/WittFiniteTargetOriginalNativeMorphismLiftTwoPrivateCoherenceCandidate.lean": "c0e4b537d88ff4654b603a120e7a050395425d669375552b3be6da707c02da46",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/diagnostic-sources/OriginalNativeLiftTwoPrivateCoherenceTagProbe.lean": "6c09ab635b24780f51ec5257acdb814547c915c24c224c3b2bfcdca337b0b725",
+    "/tmp/vasiu-arithmetic-base/WittFiniteTargetOriginalNativeMorphismLiftTwoPrivateAliasesIndependent.lean": "11d3a788b59b1b161a7e6427344d99162bb6ce61302eeb54db07c4fbe26c2bb5"
+  },
+  "base": "/tmp/vasiu-arithmetic-base/WittFiniteTargetOriginalNativeMorphismLiftAbstractCompositionCandidate.lean",
+  "base_sha256": "2053de031c8b832f43938f9db4b260b47547566ab5c58714b7e2d818bcffffa0",
+  "alias_donor": "/tmp/vasiu-arithmetic-base/WittFiniteTargetNormalNativeMorphismLiftTwoPrivateCoherenceHolesCandidate.lean",
+  "alias_donor_sha256": "b67136c81ba8174a9483321ecc6073655048a8fc6f69290645cbee8fec57d922",
+  "aliases_byte_identical": true,
+  "alias_source_sha256": "a4f06475a86baa4cad0936a331455697840cac08240dc797e09ecf10c3bdb25e",
+  "exact_reversal": true,
+  "change": "Copy exactly the two M1536 private syntactic rfl aliases, including holes on semiring RHS; same simp only with inferInstance at horiginal and goal, before final exact. No suggestion exclusion.",
+  "inventory": "Two aliases restricted to exact _private.RequestProject.Reuse.WittFiniteTargetOriginalNativeMorphismLift. module prefix, preventing counting imported M1536 private aliases sharing suffixes. Requires exactly one per suffix, both tags true, reports universe parameters and axioms.",
+  "consumer_sha256": "06e969172f074e41221dce9ca38cf46f88d71ee8d9a5db21f881067baaf6dbf4",
+  "preserved": "Actual full seven-universe statement, all other proof bytes, original consumer06e969, accepted helpers and production untouched.",
+  "evidence": "Parent reports2053 donor construction passed, final exact horiginal88:10 maxRecDepth. Reuse is structurally analogous to M1536 but not yet measured or accepted here.",
+  "required": "Source601 verified before parent execution; source-matched tag probe; normal/public independent/original consumer and exact-module-filtered supplemental private inventory. No suggestion exclusion or extra aliases/tags/caps authorized.",
+  "scope": "Uncompiled original-upper transport with all normal-lifting premises internally discharged. No group association claim.",
+  "approval": "Parent confirms approval of exactly same two private reflexivity aliases, inventory/all gates, unchanged types/actions/caps; parent sole compiler after source601 verified."
+}

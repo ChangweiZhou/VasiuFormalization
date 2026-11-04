@@ -1,0 +1,29 @@
+import took 1.59s
+.olean serialization took 61.5s
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorPairUnique.lean:45:4: warning: Try this: intro hproj D F hact hD B f τ
+typeclass inference of Module took 108ms
+typeclass inference of Module took 190ms
+tactic execution of Lean.Parser.Tactic.apply took 306ms
+tactic execution of Lean.Parser.Tactic.obtain took 231ms
+tactic execution of Lean.Parser.Tactic.exact took 384ms
+tactic execution of Lean.Parser.Tactic.exact took 342ms
+instantiate metavars took 215ms
+type checking took 779ms
+elaboration took 353ms
+cumulative profiling times:
+	.olean serialization 61.5s
+	attribute application 0.0145ms
+	elaboration 353ms
+	fix level params 8.49ms
+	import 1.59s
+	initialization 30.9ms
+	instantiate metavars 215ms
+	interpretation 196ms
+	let-to-have transformation 82.8ms
+	linting 3.55ms
+	parsing 3.53ms
+	process pre-definitions 11.8ms
+	share common exprs 29.9ms
+	tactic execution 1.56s
+	type checking 779ms
+	typeclass inference 4.01s

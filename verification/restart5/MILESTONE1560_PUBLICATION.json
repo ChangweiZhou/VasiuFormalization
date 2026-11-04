@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T11:53:33.603219+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1559,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.MatrixFactorizationUnitPivot"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/MatrixFactorizationUnitPivot.lean",
+      "original_sha256": "bfefea726236f5dfdeacbf050a3a30c25cc4f6179102f08dac3b87a90c5bf2de"
+    },
+    {
+      "path": "verification/restart5/M1560_MATRIX_UNIT_PIVOT_REVIEW.json",
+      "original_sha256": "aeec353d27613fc98ae5cedeebb391c6a23c0bb9622178b81ceaec35cf48de23"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1560.md",
+      "original_sha256": "16e7d65d43e4e184c8395aaa7462798cba1adc95f4e25996fa85ecbd244ddbe4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MatrixFactorizationUnitPivot.json",
+      "original_sha256": "96fbb7a9b6d565cfa9e4afcf81dad77727146e457aa11be57fd138d1875c8e00"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MatrixFactorizationUnitPivot.log",
+      "original_sha256": "4a6572b635b99b5821f837351acc9b7f4d7b591f405793c2cda533f3d7100442"
+    },
+    {
+      "path": "verification/restart5/checks/matrix-unit-pivot-independent-20261104T115157Z.json",
+      "original_sha256": "b3c3fb0490a10943f24b77b3417867fbfd1011779641dec04a6fd50c75965719"
+    },
+    {
+      "path": "verification/restart5/checks/matrix-unit-pivot-independent-20261104T115157Z.log",
+      "original_sha256": "e02a7c9a4b657efab6b29a4c9a330c9bb0818261cf798fe94b5e0a901161bcb4"
+    },
+    {
+      "path": "verification/restart5/checks/matrix-unit-pivot-original-consumer-20261104T115158Z.json",
+      "original_sha256": "ad3ad7f9450aabfa2e67bc5c63236bb7d89b70009b066c6f2c0b48c2a3756732"
+    },
+    {
+      "path": "verification/restart5/checks/matrix-unit-pivot-original-consumer-20261104T115158Z.log",
+      "original_sha256": "a611f70b6e71e3fd7eee0d2c48b04d0406bc4606eb002e86b0171e71a0c04c17"
+    },
+    {
+      "path": "verification/restart5/probes/MatrixFactorizationUnitPivotIndependent.lean",
+      "original_sha256": "43cffd56f7458b6e83bf488a201621e3c041cd28005e9e5fa10fb030c4510385"
+    },
+    {
+      "path": "verification/restart5/probes/MatrixFactorizationUnitPivotOriginalTypeConsumer.lean",
+      "original_sha256": "b7e1ec68719b7bc304898271218c5804945d09e96fdd5f842a6c1a17221491e7"
+    }
+  ]
+}

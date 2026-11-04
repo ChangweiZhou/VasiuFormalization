@@ -1,0 +1,128 @@
+{
+  "milestone": "M1509",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NativeTensorMorphismFunctorial.lean",
+  "source_sha256": "5e367f9f7d55995a6bcda5e5c8972011e282f4f11899d8c570b932bc5f3aa9fc",
+  "ta_matches_production_and_original_draft": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NativeTensorMorphismFunctorial.json",
+      "receipt_sha256": "0d20faa1ac4be561818f398d86d712e6d65507e111d265294537e8e612941ccc",
+      "source_sha256": "5e367f9f7d55995a6bcda5e5c8972011e282f4f11899d8c570b932bc5f3aa9fc",
+      "log_sha256": "ae5c4b8eceba4d3bbeee0986d95cd39585163e1938548a715cdde8ba3d7a3343",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:53:56.221872+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeTensorMorphismFunctorial.olean",
+          "bytes": 178840,
+          "sha256": "5a138bdae194e8e2f45504b87b7d8590d517926fb8502f527b8b53be18967207"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.NormalOriginalSourceTensorHodgeMorphism": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeMorphism.olean",
+            "bytes": 265656,
+            "sha256": "1f36f3f4dd8569e2ebe86ff4e6a2697ba77393ecc8fd1ad90d2b4f4b3e79d74a"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NativeTensorMorphismFunctorial-independent-20261104T005356Z.json",
+      "receipt_sha256": "25a599c42cd10ea8e1271a86dd17ccfd1d0581ec8bbf7c5c644aae311133b4e9",
+      "source_sha256": "1f3e7842f44d4a267797922b57948f556e5ba2bc29bddf87bb178928743a6636",
+      "log_sha256": "a3e360e91fbb4bb9a9bf8bed7b1f02f7326d3b7325238bfa26ec5153580eaea7",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:53:57.839124+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/native-tensor-morphism-functorial-original-consumer-20261104T005357Z.json",
+      "receipt_sha256": "9d401a35e055647de386f3311ff33ea7e8888cfb7a8051fbc78cbcde0118ba64",
+      "source_sha256": "1be04a1e1d85c55bba64e380d480fdc37ef841450e94a5c376be3a505c16dfc6",
+      "log_sha256": "3f6c0c06a9a4259ae5dfe72810b5ea6a20d3a1753dc602e3b387cc3855ef0baa",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:53:59.789522+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declarations": [
+    "ringHomTensorMap_id",
+    "ringHomTensorMap_comp",
+    "normalOriginalSourceTensorHodgeMorphism_id",
+    "normalOriginalSourceTensorHodgeMorphism_comp"
+  ],
+  "independent_universes": {
+    "ringHomTensorMap_id": [
+      "uA",
+      "uB",
+      "uP"
+    ],
+    "ringHomTensorMap_comp": [
+      "uA",
+      "uB",
+      "uP",
+      "uP1",
+      "uP2"
+    ],
+    "normalOriginalSourceTensorHodgeMorphism_id": [
+      "uA",
+      "uB",
+      "uP"
+    ],
+    "normalOriginalSourceTensorHodgeMorphism_comp": [
+      "uA",
+      "uB",
+      "uP",
+      "uP1",
+      "uP2"
+    ]
+  },
+  "axioms": {
+    "ringHomTensorMap_id": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ringHomTensorMap_comp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "normalOriginalSourceTensorHodgeMorphism_id": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "normalOriginalSourceTensorHodgeMorphism_comp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "original_consumer_unchanged_sha256": "1be04a1e1d85c55bba64e380d480fdc37ef841450e94a5c376be3a505c16dfc6",
+  "scope": "Literal native tensor-map and Hodge-image restriction identity/composition.",
+  "premises": "Only original map preservation Q\u2192Q1\u2192Q2 for Hodge laws.",
+  "literal_middle": "Same P1/Q1 and native tensor action used in both factors; no replacement middle lift.",
+  "donors": [
+    "LinearMap.baseChange_id",
+    "LinearMap.baseChange_comp",
+    "Subtype.ext"
+  ],
+  "not_assumed": [
+    "Functoriality",
+    "Coordinate choices",
+    "Surjectivity",
+    "Tensor Q injectivity",
+    "Flatness"
+  ],
+  "remaining": [
+    "Coordinate-free object restriction definitions and combined certificate/morphism packet",
+    "Group association/classification"
+  ],
+  "metadata_exclusion": false,
+  "caps_unchanged": true,
+  "reviewer_compiled": false
+}

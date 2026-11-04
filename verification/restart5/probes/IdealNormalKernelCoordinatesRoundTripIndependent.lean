@@ -1,0 +1,5 @@
+import RequestProject.Reuse.IdealNormalKernelCoordinatesRoundTrip
+#check VasiuICM.idealNormalKernelMapCoordinates_roundTrip
+#print axioms VasiuICM.idealNormalKernelMapCoordinates_roundTrip
+#check VasiuICM.idealNormalKernelMapCoordinates_restriction_roundTrip
+#print axioms VasiuICM.idealNormalKernelMapCoordinates_restriction_roundTrip

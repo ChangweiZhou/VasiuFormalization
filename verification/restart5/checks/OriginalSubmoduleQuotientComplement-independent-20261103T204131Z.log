@@ -1,0 +1,26 @@
+import took 1.41s
+VasiuICM.originalSubmoduleQuotient_exists_section.{uA, uP} (A : Type uA) (P : Type uP) [CommRing A] [AddCommGroup P]
+  [Module A P] (I : Ideal A) (Q : Submodule A P) (hIP : I • ⊤ ≤ Q) :
+  Module.Projective (A ⧸ I) (P ⧸ Q) →
+    ∃ s,
+      VasiuICM.originalSubmoduleQuotientFactor A P I Q hIP ∘ₗ s = LinearMap.id ∧
+        ∀ (a : A) (x : P ⧸ Q), s (a • x) = a • s x
+'VasiuICM.originalSubmoduleQuotient_exists_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 109ms
+VasiuICM.originalSubmoduleQuotient_exists_complement.{uA, uP} (A : Type uA) (P : Type uP) [CommRing A] [AddCommGroup P]
+  [Module A P] (I : Ideal A) (Q : Submodule A P) (hIP : I • ⊤ ≤ Q) :
+  Module.Projective (A ⧸ I) (P ⧸ Q) →
+    ∃ W,
+      IsCompl (Submodule.map (VasiuICM.idealProductQuotientProjection A P I) Q) W ∧
+        Submodule.comap (VasiuICM.idealProductQuotientProjection A P I)
+            (Submodule.map (VasiuICM.idealProductQuotientProjection A P I) Q) =
+          Q
+'VasiuICM.originalSubmoduleQuotient_exists_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 117ms
+cumulative profiling times:
+	elaboration 226ms
+	import 1.41s
+	initialization 35.2ms
+	interpretation 155ms
+	linting 0.707ms
+	parsing 0.21ms

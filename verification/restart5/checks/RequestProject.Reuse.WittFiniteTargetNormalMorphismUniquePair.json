@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittFiniteTargetNormalMorphismUniquePair",
+  "start_utc": "2026-11-03T18:32:15.730938+00:00",
+  "source_sha256": "86fb7646304ecf1ed5ebae83b056f1bdfd3edc00bdd51ba2b5ffc32fe32073bb",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalMorphismUniquePair.olean",
+    "RequestProject/Reuse/WittFiniteTargetNormalMorphismUniquePair.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFiniteTargetNormalMorphismLift": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalMorphismLift.olean",
+        "bytes": 1298224,
+        "sha256": "7cb17b283e8cfacc2d407835503e0a9b1d88823a8246a66423341e561c1eacd4"
+      }
+    ],
+    "RequestProject.Reuse.WittFiniteTargetNormalMorphismUnique": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalMorphismUnique.olean",
+        "bytes": 738280,
+        "sha256": "237ee423a1ebf638414a61d46828b0726faa50971dd7e1f9749b2e62980d7014"
+      }
+    ],
+    "RequestProject.Reuse.IdealNormalMorphismQReduction": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalMorphismQReduction.olean",
+        "bytes": 717392,
+        "sha256": "be7385aba6ad47424d95691af15e317dca4bc5e17a702b80257ebb385e70e942"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T18:32:54.538443+00:00",
+  "log_sha256": "c508b57c907aeec9e9de347995ce6cabdccce5c81af0f83d332560022d9ace9e",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalMorphismUniquePair.olean",
+      "bytes": 1813664,
+      "sha256": "bad262b4a02b885c0aeb2d47c58367a975ee736e9a0a3e37ad30a66dc0464a8b"
+    }
+  ]
+}

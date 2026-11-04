@@ -1,0 +1,85 @@
+import took 1.24s
+RequestProject/Reuse/MatrixFactorizationUnitPivot.lean:35:14: warning: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  simp [ai, M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵ ̵Matrix.mul_smul, smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/MatrixFactorizationUnitPivot.lean:35:31: warning: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [ai, Matrix.smul_mul, M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵ ̵smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/MatrixFactorizationUnitPivot.lean:38:14: warning: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  simp [ai, M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵ ̵Matrix.mul_smul, smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/MatrixFactorizationUnitPivot.lean:38:31: warning: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [ai, Matrix.smul_mul, M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵ ̵smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/MatrixFactorizationUnitPivot.lean:50:45: warning: This simp argument is unused:
+  Matrix.mul_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [L, Li, Matrix.fromBlocks_multiply, M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵a̵s̵s̵o̵c̵,̵ ̵haa]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/MatrixFactorizationUnitPivot.lean:76:14: warning: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵ ̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵[̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲m̲u̲l̲,̲ hLLi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/MatrixFactorizationUnitPivot.lean:76:31: warning: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  simp [Matrix.mul_smul, M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵ ̵hLLi]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/MatrixFactorizationUnitPivot.lean:85:14: warning: This simp argument is unused:
+  Matrix.mul_smul
+
+Hint: Omit it from the simp argument list.
+  simp [̵M̵a̵t̵r̵i̵x̵.̵m̵u̵l̵_̵s̵m̵u̵l̵,̵ ̵M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵[̲M̲a̲t̲r̲i̲x̲.̲s̲m̲u̲l̲_̲m̲u̲l̲,̲ hRiR]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/MatrixFactorizationUnitPivot.lean:85:31: warning: This simp argument is unused:
+  Matrix.smul_mul
+
+Hint: Omit it from the simp argument list.
+  simp [Matrix.mul_smul, M̵a̵t̵r̵i̵x̵.̵s̵m̵u̵l̵_̵m̵u̵l̵,̵ ̵hRiR]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.matrixFactorization_unitPivot_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 52.9ms
+	attribute application 0.0133ms
+	blocked (unaccounted) 0.853ms
+	congr simp thm 10.3ms
+	elaboration 118ms
+	fix level params 1.55ms
+	import 1.24s
+	initialization 28.4ms
+	instantiate metavars 51.2ms
+	interpretation 207ms
+	let-to-have transformation 0.0289ms
+	linting 5.26ms
+	parsing 5.78ms
+	process pre-definitions 2.74ms
+	share common exprs 5.06ms
+	simp 476ms
+	tactic execution 114ms
+	type checking 47.3ms
+	typeclass inference 491ms

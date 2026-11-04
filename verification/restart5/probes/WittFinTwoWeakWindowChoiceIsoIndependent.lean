@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittFinTwoWeakWindowChoiceIso
+set_option pp.universes true in
+#check VasiuICM.wittFinTwoWeakWindow_validComparisons_existsUnique_iso
+#print axioms VasiuICM.wittFinTwoWeakWindow_validComparisons_existsUnique_iso

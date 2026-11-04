@@ -1,0 +1,19 @@
+{
+  "status": "UNCOMPILED_TARGETED_SIMPLIFICATION_CONSUMER",
+  "source": "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorInverseOperatorReadbacksOriginalTypeConsumerInferredDonorCandidate.lean",
+  "source_sha256": "8e42ef46641f55017196fa38523b27a758e77989d0822b993e11de680f0f4349",
+  "candidate": "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorInverseOperatorReadbacksOriginalTypeConsumerProjectionSimpCandidate.lean",
+  "candidate_sha256": "1a5caa7808e94e468dc92fb6ea4db1d458464479e0f4853f47e2d00a93c91728",
+  "exact_edit": "Replace only final exact hread in each example with simpa only of its native operator definition, LinearMap.comp_apply, LinearEquiv.coe_coe, LinearEquiv.apply_symm_apply; D also includes fully instantiated inverse_hodgeEquiv.",
+  "statements_TypeStar_universes_instances_unchanged": true,
+  "donor_still_inferred_and_used": true,
+  "exact_reversal": true,
+  "raw_evidence": "F traversal2907pairs,0differences,pending0; D4000pairs,0differences,pending27. Both intentionally failed diagnostics, not proofs.",
+  "raw_limitations": "Application head comparison used constant names and arity but did not compare constant universe-level arguments there. Metadata was stripped; local lets not unfolded. F completion therefore does not establish full raw Expr equality or definitional equality; D traversal remains incomplete.",
+  "rationale": "Canonical operator definitions are known conjugations, and listed coercion/composition reductions plus equivalence cancellations should expose small equalities before comparing inferred donor and target. This is a bounded proof-only experiment, not an established causal diagnosis.",
+  "risk": "Simplifier may still encounter expensive conversion before or during normalization; no success implied.",
+  "compiled": false,
+  "caps_changed": false,
+  "metadata_changed": false,
+  "source_module_changed": false
+}

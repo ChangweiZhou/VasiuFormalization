@@ -1,0 +1,3 @@
+import RequestProject.Reuse.NormalHodgeReductionOfAmbient
+#check VasiuICM.normalHodgeReduction_of_ambient_reduction
+#print axioms VasiuICM.normalHodgeReduction_of_ambient_reduction

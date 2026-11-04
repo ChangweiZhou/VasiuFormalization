@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-03T18:16:57.562539+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1469,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittFiniteTargetNormalRepresentationLift"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetNormalRepresentationLift.lean",
+      "original_sha256": "357f3a845b26a593329bacb81b41e3e5e2c6e64042e8048d66fa5805d7840eb4"
+    },
+    {
+      "path": "verification/restart5/M1470_ACTUAL_REPRESENTATION_LIFT_REVIEW.json",
+      "original_sha256": "213f980e344c0b0c5f0c199bd2e4990569ce3d473e09b51b03d14c745b5d21e4"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1470.md",
+      "original_sha256": "e1dc26d2406855fd28a01f5d9c1c8ace06c966bd60d85ec8cc338ed9809366e7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetNormalRepresentationLift.json",
+      "original_sha256": "9c4faf0281eeb20bfc1292496cbe57a7967de56414093d581931206321007d20"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetNormalRepresentationLift.log",
+      "original_sha256": "d7ad8ee00846fe9726e3e1f9deddffd8b0053ca10781a778e2dbf515890fecac"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetNormalRepresentationLift-independent-20261103T181530Z.json",
+      "original_sha256": "e9ea12e2fdfa7b6c991fcddd30d60e1a2a59f88c25177ab268a4e10fc820d213"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetNormalRepresentationLift-independent-20261103T181530Z.log",
+      "original_sha256": "472554b88bfc0158ee62113c260508195af42e09af4f8f2fbefeff776150c9fe"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetRepresentation-original-type-consumer-20261103T181603Z.json",
+      "original_sha256": "15b34d71543c3829ddadea01a8920c701482bcc6711db0e6f9a0fc195dbd2206"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetRepresentation-original-type-consumer-20261103T181603Z.log",
+      "original_sha256": "6ab48767c2201ebae45063d9c1ee5ba3e35d6249dd2a0863c1cc5f1f5514d007"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetNormalRepresentationLiftIndependent.lean",
+      "original_sha256": "7dc3f5124a12f4aa0b9261b2290095c3ddbc19f36eb2c377835407bd7b46665d"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetRepresentationOriginalTypeConsumer.lean",
+      "original_sha256": "72cd1efab2ecf296070bf5c74a843d49de098b5cd41d45fb62c46539576c4ade"
+    }
+  ]
+}

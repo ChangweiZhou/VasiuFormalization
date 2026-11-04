@@ -1,0 +1,142 @@
+{
+  "milestone": "M1540",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismIdentity.lean",
+  "source_sha256": "49483f03b43414f01aa13821bb7419e955d7903d9285067cb84f7bdd7fcd51ed",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismIdentity.json",
+      "receipt_sha256": "868d69243ee2025820c73b4529f5cc3b4d584e241834d92269c22bc89de7782e",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismIdentity.lean",
+      "source_sha256": "49483f03b43414f01aa13821bb7419e955d7903d9285067cb84f7bdd7fcd51ed",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismIdentity.log",
+      "log_sha256": "76f8b3796308c5cc1a4742b797dccd58d5800b5b4f99d6d065b45e1b544668e3",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T08:54:55.748245+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismIdentity.olean",
+          "bytes": 665920,
+          "sha256": "132bd58e91a45f8935b7315c64bfab55faf2c7e600d65512433a49c1c1f3f7f4"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismLift": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismLift.olean",
+            "bytes": 4075320,
+            "sha256": "032b4965da4662f1ec4f5a9d248468ad7f5cdb1aaccdcd9affcfa666e7e0ca96"
+          }
+        ],
+        "RequestProject.Reuse.NativeTensorMorphismFunctorial": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeTensorMorphismFunctorial.olean",
+            "bytes": 178840,
+            "sha256": "5a138bdae194e8e2f45504b87b7d8590d517926fb8502f527b8b53be18967207"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismIdentity.olean",
+        "RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismIdentity.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetWeakOriginalNativeMorphismIdentity-independent-20261104T085455Z.json",
+      "receipt_sha256": "7def861a89046d9c291c13c941eec3f10230e35726d5aa6866747c94eec03807",
+      "source": "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismIdentityIndependent.lean",
+      "source_sha256": "9e7dd2f161deb3fd10b479bf767dc2e9b828284f46d55c441e9c93f66b4acf7a",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetWeakOriginalNativeMorphismIdentity-independent-20261104T085455Z.log",
+      "log_sha256": "5a86e1a67fd3a83a61caf7b41189e5adc3d411e8b73dcacf43b53918540359c3",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T08:54:58.586554+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismIdentityIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/weak-native-identity-original-consumer-20261104T085458Z.json",
+      "receipt_sha256": "d66cdf3ce647feb99f5a2f3fb4ca99f6a502a9aadb31939fab0e192bb8c4a2f9",
+      "source": "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismIdentityOriginalTypeConsumer.lean",
+      "source_sha256": "56f597e71306ff81e8935b933ded3b53cd81d6553b6e9a4a4007d6cf131be734",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/weak-native-identity-original-consumer-20261104T085458Z.log",
+      "log_sha256": "714bfee534a562fa4c8765eb7a2993132706a0225ec9c1fc4ff64aa7c54a15c3",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T08:55:03.425888+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismIdentityOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "wittFiniteTargetWeakOriginal_nativeMorphism_identity_iff",
+  "independent_universes": [
+    "uK",
+    "uP"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismIdentityOriginalTypeConsumer.lean",
+  "consumer_sha256": "56f597e71306ff81e8935b933ded3b53cd81d6553b6e9a4a4007d6cf131be734",
+  "consumer_unchanged": true,
+  "statement_check": "Verbatim full theorem statement equals original consumer after replacing named independent universes by Type*. Removing sole metadata command restores original04fa source exactly.",
+  "scope": "One arbitrary weak original enlarged-upper window, exact original module/Hodge submodule and hIP-derived residue-projective action, D/F action and span laws. An original ambient/Hodge pair satisfies all five identity lift laws iff it is literally (LinearMap.id,LinearMap.id). Native source and target are the same object and chosen operator pair.",
+  "five_laws": [
+    "Original subtype coherence",
+    "Original divided operator square",
+    "Original Frobenius square",
+    "Literal native ambient tensor map equals identity",
+    "Existence of Hodge preservation proof whose literal native Hodge image restriction equals identity"
+  ],
+  "proof": "M1539 instantiated on same object twice produces actual unique lift internally; native coe/D/F identity squares reflexive. M1509 ringHomTensorMap_id and normalOriginalSourceTensorHodgeMorphism_id certify identity witness. Two uses of uniqueness identify any lift; reverse implication substitutes identity. No chosen lift definition or uniqueness premise.",
+  "metadata": {
+    "policy": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/WEAK_ORIGINAL_NATIVE_IDENTITY_METADATA_POLICY.json",
+    "policy_sha256": "2d36fe11cee949317bf8d7ee824f2a04ea2575d86ea5823e361ff1694349cdad",
+    "sole_basename": "wittFiniteTargetWeakOriginal_nativeMorphism_identity_iff",
+    "approved": true,
+    "exact_source_reversal": true,
+    "history": "Original named180s124, reversible exact-name no-output diagnostic0 with markers/check/axioms, then approved one-basename candidate all3gates0. No unique causal attribution to metadata."
+  },
+  "new_private_aliases": false,
+  "new_axioms": false,
+  "cap_changes": false,
+  "remaining_gap": "Composition coherence for three arbitrary weak objects remains separate; no category framework, group association or classification claim.",
+  "audit_actions": "Verified receipts, gate source/log hashes, binary, output/dependency hashes, full original consumer, two-universe standard-axiom inventory and exact metadata reversal; no compilation or accepted source edit."
+}

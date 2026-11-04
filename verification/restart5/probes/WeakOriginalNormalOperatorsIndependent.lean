@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WeakOriginalNormalOperators
+#check VasiuICM.weakOriginalWindow_exists_normalOperators
+#print axioms VasiuICM.weakOriginalWindow_exists_normalOperators

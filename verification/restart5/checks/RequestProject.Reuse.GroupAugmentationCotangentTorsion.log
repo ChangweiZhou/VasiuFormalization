@@ -1,0 +1,24 @@
+import took 1.58s
+RequestProject/Reuse/GroupAugmentationCotangentTorsion.lean:50:6: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+cumulative profiling times:
+	.olean serialization 89.5ms
+	attribute application 0.0131ms
+	congr simp thm 1.95ms
+	dsimp 0.95ms
+	elaboration 19.8ms
+	fix level params 1.6ms
+	import 1.58s
+	initialization 28.1ms
+	instantiate metavars 22.9ms
+	interpretation 194ms
+	let-to-have transformation 0.774ms
+	linting 2.87ms
+	parsing 2.26ms
+	process pre-definitions 1.85ms
+	share common exprs 3.26ms
+	simp 11.5ms
+	tactic execution 194ms
+	type checking 46ms
+	typeclass inference 275ms

@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T11:47:34.784829+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1558,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.WittFinTwoRelationNotSquare"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFinTwoRelationNotSquare.lean",
+      "original_sha256": "d20cddf4b0955627d418c565a2ae8ebe85d617a2fc9a5c6a5bc0bb40391c967c"
+    },
+    {
+      "path": "verification/restart5/M1559_WITT_RELATION_NOT_SQUARE_REVIEW.json",
+      "original_sha256": "0b9a54c6edc068c9153afb122a9a6d1810246231797af596913af029171de33e"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1559.md",
+      "original_sha256": "b1bd3bf5c371aca437872c1df490de0ea0d4331720ac2091f0b0182da7012741"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoRelationNotSquare.json",
+      "original_sha256": "fedf9fcf6fe80f1748f71f84cb4dcfe895e8e124a24a7585378c1a6c9717a233"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoRelationNotSquare.log",
+      "original_sha256": "93c03c3fb29aa49851f7ea681d0a07a9efeb63c5739574d920b4839977d92ddb"
+    },
+    {
+      "path": "verification/restart5/checks/witt-relation-not-square-independent-20261104T114622Z.json",
+      "original_sha256": "4b4d27a5c78e7e660e62926350bdac522ca67ba7a91b849c36528a750656f043"
+    },
+    {
+      "path": "verification/restart5/checks/witt-relation-not-square-independent-20261104T114622Z.log",
+      "original_sha256": "f7ffd55eaeec98190f41dbd3c9e28711df53deabc0ff4f458a94ddb39b9e0fa6"
+    },
+    {
+      "path": "verification/restart5/checks/witt-relation-not-square-original-consumer-20261104T114624Z.json",
+      "original_sha256": "5c0d015dac63918f8fc20c5439284970d9836d5e719e656348db80137442fa4f"
+    },
+    {
+      "path": "verification/restart5/checks/witt-relation-not-square-original-consumer-20261104T114624Z.log",
+      "original_sha256": "4911ddb477b265505017da444bc27b5c54620d7e5847e28e6e7481074afc2bff"
+    },
+    {
+      "path": "verification/restart5/probes/WittFinTwoRelationNotSquareIndependent.lean",
+      "original_sha256": "b434e5aa7eac8f29dbb6a798db3890e397c0d7c73ec1015bbcd5ac9dfed95238"
+    },
+    {
+      "path": "verification/restart5/probes/WittFinTwoRelationNotSquareOriginalTypeConsumer.lean",
+      "original_sha256": "aabb482ecbf9dbaa8ad1d29df6ffea4fb73f9ef42d81eca788f1c3da0e53ff4f"
+    }
+  ]
+}

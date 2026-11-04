@@ -1,0 +1,107 @@
+{
+  "created_at_utc": "2026-11-03T18:38:54.053572+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1474,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.JacobsonSurjectionMatrixLift",
+    "RequestProject.Reuse.JacobsonBasisAutomorphismLift",
+    "RequestProject.Reuse.WittFiniteTargetNormalAutomorphismLift"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/JacobsonBasisAutomorphismLift.lean",
+      "original_sha256": "69929d85c96934167842b5b6fdb69a31b174b02093f336fd4b8f6c50336496c2"
+    },
+    {
+      "path": "RequestProject/Reuse/JacobsonSurjectionMatrixLift.lean",
+      "original_sha256": "219815cb9b819dd7be80d0a39ce9b797d6d65a94e690f306284d667310f733d3"
+    },
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetNormalAutomorphismLift.lean",
+      "original_sha256": "48d020220e94a16a6c4a9fc0fd98d7ac74e8ebca754283af26b976ce37b7f136"
+    },
+    {
+      "path": "verification/restart5/M1475_ACTUAL_AUTOMORPHISM_LIFT_REVIEW.json",
+      "original_sha256": "d95b0ad32314e63f2a429661a672f8a00e37a2a19b87a90baa7cc37a67b80cd0"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1475.md",
+      "original_sha256": "c5b90a002a356e73782ad40344794ae7c238a620e0e35d1b0b52b93c9ed8dca1"
+    },
+    {
+      "path": "verification/restart5/checks/JacobsonBasisAutomorphismLift-independent-20261103T183654Z.json",
+      "original_sha256": "0b1eba4131eb8f4376a4d4dcf065974a5cc68c1aabc4c5d25f4949bdc575d274"
+    },
+    {
+      "path": "verification/restart5/checks/JacobsonBasisAutomorphismLift-independent-20261103T183654Z.log",
+      "original_sha256": "377c6ac00033f2f15f80cea0d0214c2ba62d7d04e7d085514ad254b5e7085044"
+    },
+    {
+      "path": "verification/restart5/checks/JacobsonSurjectionMatrixLift-independent-20261103T183650Z.json",
+      "original_sha256": "1796c400a448a9715fbc19f53361cdce08ac18936af43270f96e8347819182c6"
+    },
+    {
+      "path": "verification/restart5/checks/JacobsonSurjectionMatrixLift-independent-20261103T183650Z.log",
+      "original_sha256": "37edb8ab1b298990620ac4e604b5857a48844f5f44b7092c8e86d78a01f0de85"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.JacobsonBasisAutomorphismLift.json",
+      "original_sha256": "a0e5d6b4e4459a9bcd0bb719453c344a49f80badfccdc7f0dbf21b82025284e6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.JacobsonBasisAutomorphismLift.log",
+      "original_sha256": "d6caf7632d0247294b80621d4e54655c91dd1b55cce7cd68669ccd033cc4d75e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.JacobsonSurjectionMatrixLift.json",
+      "original_sha256": "ff9bfc031a20aa3295fdc4cf19b41dc30ba0a6844a8b8e9cfd7945b7e816b459"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.JacobsonSurjectionMatrixLift.log",
+      "original_sha256": "686de4a1cf7e84bfb793dabda3b03a1ea7599148f853538be3a79b10fa9edcd6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetNormalAutomorphismLift.json",
+      "original_sha256": "38bf16be4e591a1618832dd39303e134f39274515eadb67156277dace6afedcf"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetNormalAutomorphismLift.log",
+      "original_sha256": "13d206e9ed190f78dd2b78ae81881687001bde43b5e26b98aa033757b72b8b72"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetAutomorphism-original-type-consumer-20261103T183740Z.json",
+      "original_sha256": "126db8ac5cc65d87655e797db46613f9212f4820c266eb0c7d7faa69e6d33a33"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetAutomorphism-original-type-consumer-20261103T183740Z.log",
+      "original_sha256": "9ab429fcab81b7c94870d1adf275d2f83078a9410c69b70a0260a36c6380d1b5"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetNormalAutomorphismLift-independent-20261103T183731Z.json",
+      "original_sha256": "7d380ca07fdc421f7462bc97be3a2918ce44a8c653a40ee9a36b9a32c6b1cd38"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetNormalAutomorphismLift-independent-20261103T183731Z.log",
+      "original_sha256": "f846f45a30b7cf7e539efaf4d609510e0618dc7b5d66a0715ef6879c82add94e"
+    },
+    {
+      "path": "verification/restart5/probes/JacobsonBasisAutomorphismLiftIndependent.lean",
+      "original_sha256": "9d63f8b485a832f08663e75176352d38b11e92f6edcce659c5ca5b036bdffee6"
+    },
+    {
+      "path": "verification/restart5/probes/JacobsonSurjectionMatrixLiftIndependent.lean",
+      "original_sha256": "f88a5fde3f27b8ebea0b43933a16c31f14d3cf4a8ac8540641dfe8cd2cacba77"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetAutomorphismOriginalTypeConsumer.lean",
+      "original_sha256": "153021ba48bc97a039fe2da1eb50666129dd1ed7c80fe9ab66a1a767c8f01c7b"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetNormalAutomorphismLiftIndependent.lean",
+      "original_sha256": "354dcd6bb00036e5e9309adda7a8307e503ef44935a727a338e704c63c618808"
+    }
+  ]
+}

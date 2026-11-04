@@ -1,0 +1,51 @@
+import took 1.1s
+RequestProject/Reuse/MatrixBlockCokernelSplitting.lean:36:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.matrixBlockOneProjection_surjective`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Reuse/MatrixBlockCokernelSplitting.lean:42:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.matrixBlockScalarProjection_surjective`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Reuse/MatrixBlockCokernelSplitting.lean:49:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.matrixBlockOneProjection_ker`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Reuse/MatrixBlockCokernelSplitting.lean:70:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.matrixBlockScalarProjection_ker`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'VasiuICM.matrixBlockOneCokernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.matrixBlockScalarCokernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 103ms
+cumulative profiling times:
+	.olean serialization 65.9ms
+	attribute application 7.44ms
+	blocked (unaccounted) 4.49ms
+	compilation (IR) 2.69ms
+	compilation (LCNF base) 16.5ms
+	compilation (LCNF mono) 4.52ms
+	congr simp thm 6.59ms
+	elaboration 356ms
+	fix level params 2.45ms
+	import 1.1s
+	initialization 32.3ms
+	instantiate metavars 5.71ms
+	interpretation 177ms
+	let-to-have transformation 0.784ms
+	linting 6.32ms
+	parsing 6.01ms
+	process pre-definitions 33.2ms
+	share common exprs 4.84ms
+	simp 195ms
+	tactic execution 243ms
+	type checking 178ms
+	typeclass inference 696ms

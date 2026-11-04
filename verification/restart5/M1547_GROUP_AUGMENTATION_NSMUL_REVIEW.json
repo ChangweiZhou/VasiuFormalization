@@ -1,0 +1,129 @@
+{
+  "milestone": "M1547",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/GroupAugmentationSquareZeroNsmul.lean",
+  "source_sha256": "2f7072b704a4afa16f706a6eabe21410238f0f373bbaf8821f4f8dc915ec89d2",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.GroupAugmentationSquareZeroNsmul.json",
+      "receipt_sha256": "567bfd34675f30d2b0560ea54d3a49cd73d3f08195135f49f111f39b01b1bb87",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/GroupAugmentationSquareZeroNsmul.lean",
+      "source_sha256": "2f7072b704a4afa16f706a6eabe21410238f0f373bbaf8821f4f8dc915ec89d2",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.GroupAugmentationSquareZeroNsmul.log",
+      "log_sha256": "8091306efc91f01869c30178f5a0cff7bc15d3dc24f3c382f91f0d6858b8bfd3",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T10:10:45.437449+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/GroupAugmentationSquareZeroNsmul.olean",
+          "bytes": 260680,
+          "sha256": "bb379d8995be7921133afac930e66a881670c1288575b8703e3d306a4ec87cf9"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.GroupAugmentationSquareZeroReadback": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/GroupAugmentationSquareZeroReadback.olean",
+            "bytes": 166344,
+            "sha256": "cdf11e35d1e50465fd26558e656ac4a98af04486995f51976353879271bb45ba"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/GroupAugmentationSquareZeroNsmul.olean",
+        "RequestProject/Reuse/GroupAugmentationSquareZeroNsmul.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/group-augmentation-nsmul-independent-20261104T101045Z.json",
+      "receipt_sha256": "a75bc0a9d0f8d0ed38bc4b5df869b48ea1b55dd986442f6088cc423f82403d3a",
+      "source": "/tmp/vasiu-arithmetic-base/GroupAugmentationSquareZeroNsmulIndependent.lean",
+      "source_sha256": "9594ecf893d35236da958bc850d4b7f49c2e78be87fb606b4ba6afb494e4eaf3",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/group-augmentation-nsmul-independent-20261104T101045Z.log",
+      "log_sha256": "b1b841018acb54f73fa8d7b194dff41abbbc085db63972b5b65b01482bf48bd5",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T10:10:47.827829+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/GroupAugmentationSquareZeroNsmulIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/group-augmentation-nsmul-original-consumer-20261104T101047Z.json",
+      "receipt_sha256": "fe053167bafb5ff6f485ea7e94085ff276bcfee9a7a05f551b0016a4127271a0",
+      "source": "/tmp/vasiu-arithmetic-base/GroupAugmentationSquareZeroNsmulOriginalTypeConsumer.lean",
+      "source_sha256": "14169f0f223104fc017523410d8152f3e425ce5d5deaf5a7b059b3ce07d52324",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/group-augmentation-nsmul-original-consumer-20261104T101047Z.log",
+      "log_sha256": "83b1ae34152592811738ee664af10a21d455da39e0c7e12d9670ded3a0d86f90",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T10:10:49.857451+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/GroupAugmentationSquareZeroNsmulOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "GoodReductionJacobian.RelativeGroupLaw.augmentationSquareZeroPoint_nsmul_readback",
+  "universes": [
+    "u"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/GroupAugmentationSquareZeroNsmulOriginalTypeConsumer.lean",
+  "consumer_sha256": "14169f0f223104fc017523410d8152f3e425ce5d5deaf5a7b059b3ce07d52324",
+  "consumer_unchanged": true,
+  "statement_check": "Full consumer exactly matches theorem after shared ring/scheme universe spelling substitution.",
+  "scope": "Canonical augmentation square-zero point k on actual group/open affine identity chart: produce hk, identify (m-fold k).val with k.val composed with actual schemeNsmul m, and prove extracted quotient-valued coordinate map sends every x in augmentation ideal to m times its literal quotient class.",
+  "open_chart_boundary": "No hypothesis that schemeNsmul preserves the whole open chart. Existing square-zero kernel-point closure under nsmul and range containment guarantee each near-identity multiple has its chart extraction. No global coordinate endomorphism H\u2192H introduced.",
+  "proof_parameters": "hsurj,hker,ht remain universally quantified proofs required by existing kwKerAlg API; canonical proofs available as documented at M1546. No desired scalar readback assumed.",
+  "proof": "M1546 gives literal quotient readback; nsmul_coe_eq_comp_schemeNsmul gives actual morphism equality. Existing kerAlg_nsmul_sub and kerAlg_one yield the scalar formula on the augmentation ideal, whose augmentation vanishes.",
+  "proof_repair": {
+    "old": "    have hx : \u03b5 (x : H) = 0 := (RingHom.mem_ker \u03b5.toRingHom).mp x.property",
+    "new": "    have hx : (kwAug LG H \u03b9 h\u03b9g h\u03b9e) (x : H) = 0 := x.property",
+    "exact_reversal_verified": true,
+    "failed_source_sha256": "45be1392db5266f8b33b2e3c011b0ccfc230982eceeba1e71566af6763daa75e",
+    "reason": "Replace invalid explicit RingHom.mem_ker application with subtype property at exact expanded augmentation target; no mathematical statement change."
+  },
+  "metadata_exclusion": false,
+  "new_private_aliases": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "remaining": "Scalar torsion on cotangent from actual schemeNsmul=zero remains next pending theorem. No Dieudonne/Breuil/window association or H-linear multiplication endomorphism claimed.",
+  "audit": "All source/receipt/log/output/dependency/binary hashes, shared universe, standard axioms and unchanged full consumer checked read-only; no compilation or production edits."
+}

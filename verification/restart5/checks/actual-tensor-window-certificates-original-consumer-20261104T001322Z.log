@@ -1,0 +1,25 @@
+import took 1.47s
+typeclass inference of Semiring took 145ms
+typeclass inference of Semiring took 134ms
+typeclass inference of Module took 182ms
+typeclass inference of HSMul took 236ms
+typeclass inference of Module took 103ms
+typeclass inference of AddCommMonoid took 106ms
+typeclass inference of Module took 102ms
+typeclass inference of AddCommMonoid took 107ms
+type checking took 220ms
+elaboration took 1.61s
+cumulative profiling times:
+	attribute application 0.0148ms
+	elaboration 1.61s
+	fix level params 2.48ms
+	import 1.47s
+	initialization 29.5ms
+	instantiate metavars 0.0398ms
+	interpretation 192ms
+	linting 4.56ms
+	parsing 4.36ms
+	process pre-definitions 6.08ms
+	share common exprs 11.3ms
+	type checking 220ms
+	typeclass inference 6.12s

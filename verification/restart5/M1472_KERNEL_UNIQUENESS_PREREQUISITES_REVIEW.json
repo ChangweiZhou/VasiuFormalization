@@ -1,0 +1,64 @@
+{
+  "milestone": "M1472",
+  "verdict": "PASS_PREREQUISITES_ONLY",
+  "review_mode": "Exact-source semantic and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "IdealNormalKernelCoordinatesRoundTrip",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealNormalKernelCoordinatesRoundTrip.lean",
+      "sha256": "eba44bc96851413242da4f77745e7a24e36cd5d301c68fe1999848bb48df7a61",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealNormalKernelCoordinatesRoundTrip.json",
+      "named_finish": "2026-11-03T18:22:54.709738+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealNormalKernelCoordinatesRoundTrip-independent-20261103T182254Z.json",
+      "independent_finish": "2026-11-03T18:22:57.181679+00:00",
+      "independent_consumer_sha256": "6fee7bcc1fc6a90a1f9eb2e3ad67cda51bfff841de0ecfb9d3704222352c2e13",
+      "declarations": [
+        "idealNormalKernelMapCoordinates_roundTrip",
+        "idealNormalKernelMapCoordinates_restriction_roundTrip"
+      ],
+      "status": "PASS"
+    },
+    {
+      "module": "IdealNormalKernelMorphismZero",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealNormalKernelMorphismZero.lean",
+      "sha256": "a7a6afbcac384fc79b3d65bebb1fce7faa080fa835a28ffccd63a34009e9725e",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealNormalKernelMorphismZero.json",
+      "named_finish": "2026-11-03T18:23:02.007672+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealNormalKernelMorphismZero-independent-20261103T182302Z.json",
+      "independent_finish": "2026-11-03T18:23:04.382178+00:00",
+      "independent_consumer_sha256": "3b05e21109632322e38a65e090c99015173ad6510c46793303434e708b95d2cd",
+      "declarations": [
+        "idealNormalKernelMorphism_eq_zero"
+      ],
+      "status": "PASS"
+    },
+    {
+      "module": "IdealNormalMorphismRepresentationForward",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealNormalMorphismRepresentationForward.lean",
+      "sha256": "e32b85ab77c83b3a1030d1cf2e6d7cab9c80f677556674f658f6a32e70e15d66",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealNormalMorphismRepresentationForward.json",
+      "named_finish": "2026-11-03T18:23:06.882224+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealNormalMorphismRepresentationForward-independent-20261103T182306Z.json",
+      "independent_finish": "2026-11-03T18:23:08.731996+00:00",
+      "independent_consumer_sha256": "7ee5b9720865e46dec7affa0e4360b0a7bfa4ddf9aefbc05042561b363d30d47",
+      "declarations": [
+        "idealNormalMorphism_representation_of_laws"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "scope": [
+    "Kernel basis-coordinate round-trip recovers any genuine linear map whose basis coordinates lie in K, and recovers its literal Q restriction from the coe readback. No coefficient formula is assumed.",
+    "Kernel-valued compatible normal morphism vanishing derives the feedback fixed point from representation compatibility via the round-trip, linearization-correction uniqueness, and proved feedback coefficient formula. Existing locally nilpotent coefficient correction uniqueness at zero forces both maps zero. Kernel scalar laws and pointwise local nilpotence remain explicit legitimate generic premises.",
+    "Forward D/F commutation implies representation compatibility directly by map_add. It requires no generator, ideal-action axiom, generation or finite index hypothesis."
+  ],
+  "failure_history": [
+    "IdealNormalLocallyNilpotentMorphismUnique is NOT in this accepted packet. Its first check reached heartbeat200000 in the difference-law proof at a congrArg2/trans application with map_sub placeholders. Quarantined DifferenceMapSubHeartbeat.",
+    "Minimal proposed repair names the literal target D/F maps in map_sub, types evaluated source law equalities explicitly, and infers map_sub separately before transitivity. This changes no mathematical statement, scalar action or cap; repaired difference theorem is not accepted by this review."
+  ],
+  "limitations": [
+    "These generic prerequisites do not yet promote the difference-uniqueness theorem, actual finite-target uniqueness or a unique-lift endpoint.",
+    "No crystalline equivalence, inverse limit or group association. Private continuation; public cutoff M1460."
+  ],
+  "verified": "Production=TA bytes, named source hashes, complete independent declaration inventory, consumer/log hashes, exit-zero and no-sorryAx checks verified."
+}

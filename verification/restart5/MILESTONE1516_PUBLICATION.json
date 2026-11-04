@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T02:12:36.803550+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1515,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorChosenMorphismSquares"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenMorphismSquares.lean",
+      "original_sha256": "2cd6da11c2932276efad5291c366d4e905b261d81244a3a44b82ba0bb1c60105"
+    },
+    {
+      "path": "verification/restart5/M1516_ACTUAL_CHOSEN_MORPHISM_SQUARES_REVIEW.json",
+      "original_sha256": "09fdac64f541165c6fbdbbefbd053c588369c4cbbdcace09cd9da2a07f449a98"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1516.md",
+      "original_sha256": "5967d19807bf3861ae6ae00a1fb024d6655408ffd1b561b0a6d68131656dc134"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorChosenMorphismSquares.json",
+      "original_sha256": "43d42ee8a2ee3b812de367c954652680ba555d053e58703932f4f9afebe4d457"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorChosenMorphismSquares.log",
+      "original_sha256": "ccbea3698ed28f988f14e6f524e79b78483e76110c3be69400dc46f3abf5412f"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedOriginalTensorChosenMorphismSquares-independent-20261104T021144Z.json",
+      "original_sha256": "b3348de45186f151c51992cb9d1b9b5cc05b84a976f33bf76268da1d21f74dcb"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetEnlargedOriginalTensorChosenMorphismSquares-independent-20261104T021144Z.log",
+      "original_sha256": "d1f73f418b96730c35773e32c6bc3965edc7f7df41323b9c846d774db4d3f404"
+    },
+    {
+      "path": "verification/restart5/checks/actual-chosen-morphism-squares-original-consumer-20261104T021147Z.json",
+      "original_sha256": "49ddb1637dfc3d4b3006c517f776110cc8d55c05f47fb121521b3a627a074828"
+    },
+    {
+      "path": "verification/restart5/checks/actual-chosen-morphism-squares-original-consumer-20261104T021147Z.log",
+      "original_sha256": "aa1ce56272b3f3241a1e03ca671e4561d111268b9de73fa24296546f75584295"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetEnlargedOriginalTensorChosenMorphismSquaresIndependent.lean",
+      "original_sha256": "e7131d26ccfcb198e620c888e6942b59d22f711404a9380e9d72bf30d9af91ba"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetEnlargedOriginalTensorChosenMorphismSquaresOriginalTypeConsumer.lean",
+      "original_sha256": "f2ce1010c6139672910bee9a2969ff7198848c4d8ea77d09657c6ca724308168"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+import took 1.67s
+typeclass inference of Nonempty took 157ms
+typeclass inference of Nonempty took 128ms
+cumulative profiling times:
+	.olean serialization 80.1ms
+	attribute application 3.95ms
+	blocked (unaccounted) 11.9ms
+	compilation (IR) 10.1ms
+	compilation (LCNF base) 44.1ms
+	compilation (LCNF mono) 15.9ms
+	congr simp thm 4.3ms
+	elaboration 160ms
+	fix level params 0.789ms
+	import 1.67s
+	initialization 37.7ms
+	instantiate metavars 0.553ms
+	interpretation 264ms
+	let-to-have transformation 0.296ms
+	linting 9.66ms
+	parsing 4.09ms
+	process pre-definitions 34.5ms
+	share common exprs 2.89ms
+	simp 85.2ms
+	tactic execution 56.8ms
+	type checking 91.1ms
+	typeclass inference 1.13s

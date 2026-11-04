@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-03T22:37:58.959976+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1490,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.SemilinearMapSmulFromEq"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/SemilinearMapSmulFromEq.lean",
+      "original_sha256": "d0dee150e3244abd9602395ef870806a1662acba4d58ee26c93e6c06d50b31b1"
+    },
+    {
+      "path": "verification/restart5/M1491_SEMILINEAR_SCALED_EQUALITY_REVIEW.json",
+      "original_sha256": "1efd24c595808150ca45e67c55db684bca954fcfc1d4d75c066f7ab9a64d3b41"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1491.md",
+      "original_sha256": "cda70a625f241f0e782102a28b8aaa50d4ed85b25d9241c5f5856335c3360bcd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.SemilinearMapSmulFromEq.json",
+      "original_sha256": "82be85220822943556011b6079eaa9e97e6298d70b903a7c6a821f1b9de8ced8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.SemilinearMapSmulFromEq.log",
+      "original_sha256": "2c280691b2f4feba7304dd9b559548fe91bcb0a4a256cd78c2140fc9279e61eb"
+    },
+    {
+      "path": "verification/restart5/checks/SemilinearMapSmulFromEq-independent-20261103T223531Z.json",
+      "original_sha256": "0133fad3fc5bf4cb97db9569c1fc727a64aea57738dc1d85a5dce7383c82a324"
+    },
+    {
+      "path": "verification/restart5/checks/SemilinearMapSmulFromEq-independent-20261103T223531Z.log",
+      "original_sha256": "c47de4318579d8ff88773da811a16a486b05d5bce7cc44711fdd571c68e968f5"
+    },
+    {
+      "path": "verification/restart5/checks/SemilinearMapSmulFromEq-original-consumer-20261103T223540Z.json",
+      "original_sha256": "de2d80fa4751942de780195dffa5cb88c68aa91d6c8184e4671d070c34ee96f7"
+    },
+    {
+      "path": "verification/restart5/checks/SemilinearMapSmulFromEq-original-consumer-20261103T223540Z.log",
+      "original_sha256": "ff276c6cfa57c55fd23117bced880648fa82e2ef086d07a5a0cd8fd83ef57005"
+    },
+    {
+      "path": "verification/restart5/probes/SemilinearMapSmulFromEqIndependent.lean",
+      "original_sha256": "4d89dd72ffd70c03f9b649fd3e100ed889a503d254514faf922da7f47164ca4f"
+    },
+    {
+      "path": "verification/restart5/probes/SemilinearMapSmulFromEqOriginalTypeConsumer.lean",
+      "original_sha256": "464255ecb8bd1e9a99c4572ca3cb7255802077a25736f4b607b9deb60d55a8ed"
+    }
+  ]
+}

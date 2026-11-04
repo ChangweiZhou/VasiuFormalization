@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittBreuilFixedFamilyFullFaithful
+set_option pp.universes true in
+#check VasiuICM.wittBreuil_exists_fixedFamilyFullFaithful
+#print axioms VasiuICM.wittBreuil_exists_fixedFamilyFullFaithful

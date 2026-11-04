@@ -1,0 +1,56 @@
+import took 1.42s
+elaboration took 198ms
+elaboration took 204ms
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenPair.lean:25:7: warning: unused variable `hproj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenPair.lean:27:7: warning: unused variable `hact`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenPair.lean:28:7: warning: unused variable `hD`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenPair.lean:45:4: warning: Try this: intro hproj D F hact hD B f τ
+typeclass inference of AddCommMonoid took 105ms
+typeclass inference of Module took 137ms
+tactic execution of Lean.Parser.Tactic.exact took 101ms
+let-to-have transformation took 662ms
+type checking took 307ms
+elaboration took 240ms
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenPair.lean:73:8: warning: unused variable `τ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenPair.lean:90:4: warning: Try this: intro hproj D F hact hD B f τ
+typeclass inference of Module took 102ms
+tactic execution of Lean.Parser.Tactic.exact took 2.21s
+let-to-have transformation took 142ms
+type checking took 185ms
+elaboration took 388ms
+RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenPair.lean:136:4: warning: Try this: intro hproj D F hact hD B f τ
+typeclass inference of Module took 118ms
+typeclass inference of AddCommMonoid took 108ms
+typeclass inference of Module took 141ms
+tactic execution of Lean.Parser.Tactic.exact took 1.05s
+let-to-have transformation took 132ms
+type checking took 239ms
+elaboration took 462ms
+cumulative profiling times:
+	.olean serialization 20.4ms
+	attribute application 0.0578ms
+	compilation (IR) 3.13ms
+	compilation (LCNF base) 8.97ms
+	compilation (LCNF mono) 1.81ms
+	elaboration 1.49s
+	fix level params 6.27ms
+	import 1.42s
+	initialization 37.4ms
+	instantiate metavars 49ms
+	interpretation 247ms
+	let-to-have transformation 1e+03ms
+	linting 7.97ms
+	parsing 9.6ms
+	process pre-definitions 75.9ms
+	share common exprs 19ms
+	tactic execution 3.77s
+	type checking 843ms
+	typeclass inference 9.1s

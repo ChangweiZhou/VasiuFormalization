@@ -1,0 +1,68 @@
+import took 1.52s
+VasiuICM.wittFinTwoWeakWindow_exists_rangeRoundTrip.{uK, uP} (p : Nat) [Fact (Nat.Prime p)] (k : Type uK) [Field.{uK} k]
+  [CharP.{uK} k p] [PerfectRing.{uK} k p] :
+  let S := MvPowerSeries.{0, uK} (Fin 2) (WittVector.{uK} p k);
+  let E := HSub.hSub.{uK, uK, uK} (↑p) (MvPowerSeries.X.{0, uK} 0);
+  have σ := VasiuICM.wittPowerSeriesFrobenius.{uK} 2 p k;
+  let I := Ideal.span.{uK} (singleton.{uK, uK} E);
+  ∀ (P : Type uP) [inst : AddCommGroup.{uP} P] [inst_1 : Module.{uK, uP} S P] [Module.Finite.{uK, uP} S P]
+    [Module.Projective.{uK, uP} S P] (Q : Submodule.{uK, uP} S P)
+    (hIP : LE.le.{uP} (HSMul.hSMul.{uK, uP, uP} I Top.top.{uP}) Q),
+    Module.Projective.{uK, uP} (HasQuotient.Quotient.{uK, uK} S I) (HasQuotient.Quotient.{uP, uP} P Q) →
+      ∀ (D : LinearMap.{uK, uK, uP, uP} σ (↥Q) P) (F : LinearMap.{uK, uK, uP, uP} σ P P),
+        (∀ (a : ↥I) (v : P) (q : ↥Q),
+            Eq.{uP + 1} (↑q) (HSMul.hSMul.{uK, uP, uP} (↑a) v) →
+              Eq.{uP + 1} (D q) (HSMul.hSMul.{uK, uP, uP} ((VasiuICM.wittFinTwoDividedFrobenius.{uK} p k) a) (F v))) →
+          Eq.{uP + 1} (Submodule.span.{uK, uP} S (Set.range.{uP, uP + 1} ⇑D)) Top.top.{uP} →
+            ∃ r s e,
+              ∃ (hc :
+                Eq.{uK + 1} (Submodule.comap.{uK, uK, uK, uP} (↑e) Q)
+                  (LinearMap.range.{uK, uK, uK, uK} (VasiuICM.idealNormalInclusion.{uK, 0, 0} S I (Fin r) (Fin s)))),
+                ∃ O,
+                  And
+                    (∀ (v : Prod.{uK, uK} (Fin r → S) (Fin s → S)),
+                      Eq.{uP + 1} (e ((VasiuICM.PrincipalNormalOperators.frobenius.{uK, uK, uK} O) v)) (F (e v)))
+                    (And
+                      (∀
+                        (q :
+                          ↥(LinearMap.range.{uK, uK, uK, uK}
+                              (VasiuICM.principalNormalMap.{uK, uK, uK} S (Fin r → S) (Fin s → S) E))),
+                        Eq.{uP + 1} (e ((VasiuICM.PrincipalNormalOperators.divided.{uK, uK, uK} O) q))
+                          (D
+                            ((VasiuICM.normalCoordinateSubmoduleEquiv.{uK, uP, 0, 0} S P I (Fin r) (Fin s) Q e hc)
+                              ((VasiuICM.principalIdealNormalHodgeEquiv.{uK, 0, 0} S (Fin r) (Fin s) E) q))))
+                      (let V := Prod.{uK, uK} (Fin r → S) (Fin s → S);
+                      have Ulin :=
+                        VasiuICM.principalNormalRepresentationLinearEquiv.{uK, uK, uK, 0} S (Fin r → S) (Fin s → S) E σ
+                          ⋯ O
+                          (Module.Basis.prod.{0, 0, uK, uK, uK} (Pi.basisFun.{uK, 0} S (Fin r))
+                            (Pi.basisFun.{uK, 0} S (Fin s)));
+                      have j := VasiuICM.principalNormalMap.{uK, uK, uK} S (Fin r → S) (Fin s → S) E;
+                      have c :=
+                        LinearMap.prodMap.{uK, uK, uK, uK, uK} (HSMul.hSMul.{uK, uK, uK} E LinearMap.id.{uK, uK})
+                          LinearMap.id.{uK, uK};
+                      have φ := ↑(LinearEquiv.symm.{uK, uK, uK, uK} Ulin) ∘ₗ j;
+                      have ψ := c ∘ₗ ↑Ulin;
+                      have B := Ulin ≪≫ₗ e;
+                      ∃ H Drev Frev,
+                        And (Eq.{uK + 1} (φ ∘ₗ ψ) (HSMul.hSMul.{uK, uK, uK} E LinearMap.id.{uK, uK}))
+                          (And (∀ (q : ↥(LinearMap.range.{uK, uK, uK, uK} φ)), Eq.{uP + 1} (↑(H q)) (B ↑q))
+                            (And
+                              (∀ (v : Prod.{uK, uK} (Fin r → S) (Fin s → S)),
+                                Eq.{uK + 1} (Drev ((LinearMap.rangeRestrict.{uK, uK, uK, uK} φ) v))
+                                  (VasiuICM.ringHomTensorTmul.{uK, uK, uK} S S σ V 1 v))
+                              (And
+                                (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uK} S S σ V),
+                                  Eq.{uK + 1} (Frev z) (VasiuICM.ringHomTensorTmul.{uK, uK, uK} S S σ V 1 (ψ z)))
+                                (And (∀ (q : ↥(LinearMap.range.{uK, uK, uK, uK} φ)), Eq.{uP + 1} (B (Drev q)) (D (H q)))
+                                  (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uK} S S σ V),
+                                    Eq.{uP + 1} (B (Frev z)) (F (B z)))))))))
+'VasiuICM.wittFinTwoWeakWindow_exists_rangeRoundTrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 841ms
+cumulative profiling times:
+	elaboration 841ms
+	import 1.52s
+	initialization 30.9ms
+	interpretation 177ms
+	linting 0.494ms
+	parsing 0.105ms

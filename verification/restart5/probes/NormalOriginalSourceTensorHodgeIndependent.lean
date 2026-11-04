@@ -1,0 +1,7 @@
+import RequestProject.Reuse.NormalOriginalSourceTensorHodge
+#check VasiuICM.normalOriginalSourceTensorHodge_image
+#print axioms VasiuICM.normalOriginalSourceTensorHodge_image
+#check VasiuICM.normalOriginalSourceTensorHodgeEquiv
+#print axioms VasiuICM.normalOriginalSourceTensorHodgeEquiv
+#check VasiuICM.normalOriginalSourceTensorHodgeEquiv_tmul_one
+#print axioms VasiuICM.normalOriginalSourceTensorHodgeEquiv_tmul_one

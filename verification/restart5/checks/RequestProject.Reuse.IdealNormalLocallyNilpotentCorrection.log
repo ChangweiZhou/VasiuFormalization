@@ -1,0 +1,36 @@
+import took 1.57s
+.olean serialization took 115ms
+RequestProject/Reuse/IdealNormalLocallyNilpotentCorrection.lean:72:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+RequestProject/Reuse/IdealNormalLocallyNilpotentCorrection.lean:75:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+tactic execution of Lean.Parser.Tactic.refine took 183ms
+tactic execution of Lean.Parser.Tactic.refine took 490ms
+tactic execution of Lean.Parser.Tactic.refine took 261ms
+tactic execution of Lean.Parser.Tactic.refine took 136ms
+type checking took 175ms
+elaboration took 112ms
+cumulative profiling times:
+	.olean serialization 115ms
+	attribute application 1.85ms
+	compilation (IR) 16ms
+	compilation (LCNF base) 108ms
+	compilation (LCNF mono) 26.8ms
+	congr simp thm 2.84ms
+	elaboration 382ms
+	fix level params 4.25ms
+	import 1.57s
+	initialization 36.9ms
+	instantiate metavars 16.4ms
+	interpretation 312ms
+	let-to-have transformation 0.417ms
+	linting 17.8ms
+	parsing 5.65ms
+	process pre-definitions 63.3ms
+	share common exprs 10.6ms
+	simp 31ms
+	tactic execution 1.36s
+	type checking 180ms
+	typeclass inference 991ms

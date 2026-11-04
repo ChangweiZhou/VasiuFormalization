@@ -1,0 +1,29 @@
+import took 1.43s
+/tmp/vasiu-arithmetic-base/WittFiniteTargetEnlargedOriginalTensorMorphismSquaresOriginalTypeConsumer.lean:64:25: warning: unused variable `hcoe`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Semiring took 146ms
+typeclass inference of Semiring took 137ms
+typeclass inference of Module took 188ms
+typeclass inference of Semiring took 149ms
+typeclass inference of Semiring took 141ms
+typeclass inference of Module took 185ms
+typeclass inference of Semiring took 147ms
+typeclass inference of Semiring took 136ms
+typeclass inference of Module took 191ms
+type checking took 273ms
+elaboration took 1.6s
+cumulative profiling times:
+	attribute application 0.0156ms
+	elaboration 1.6s
+	fix level params 3.5ms
+	import 1.43s
+	initialization 28.6ms
+	instantiate metavars 0.0456ms
+	interpretation 187ms
+	linting 5.21ms
+	parsing 4.91ms
+	process pre-definitions 8.28ms
+	share common exprs 12.1ms
+	type checking 273ms
+	typeclass inference 7.14s

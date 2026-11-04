@@ -1,0 +1,232 @@
+{
+  "milestone": "M1588",
+  "status": "PASS_INDEPENDENT_REVIEW_ALL_THREE_EXISTING_GATES",
+  "review_mode": "Read-only receipt/source/log/output/dependency/compiler verification; no compiler or accepted edits. Only this requested review JSON written.",
+  "named_gate": {
+    "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoWeakWindowRangeRoundTripInverse.json",
+    "receipt_sha256": "395337c4e8d0a53583825f4922ffda9e6f2ec145a881d9ef9da988050a69a4fb",
+    "exit_code": 0,
+    "finish_utc": "2026-11-04T14:20:04.180214+00:00",
+    "source_sha256": "1cb6a7641f9703928684205feb5e483cd13ce02195251ef3ccb05b6f64891be3",
+    "source_matches": true,
+    "log_sha256": "7fc7fca2dc728dee9e67192fcb3f2e8e98ec0f42b08237e7a88c0be5a630aa4b",
+    "log_matches": true,
+    "artifacts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoWeakWindowRangeRoundTripInverse.olean",
+        "bytes": 2808320,
+        "sha256": "9627ebabadf4564e216cfacf412d5f6c9d898128866ccbe6d9c2de3469c5551c",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ],
+    "direct_dependencies": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoWeakWindowRangeRoundTrip.olean",
+        "bytes": 2735824,
+        "sha256": "193de121716d3ee88ba2e178f0e82e21e8c5873020859019618790fbc386b4fd",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalWindowEquivInverseSquares.olean",
+        "bytes": 102072,
+        "sha256": "7e4504fe63425956e00734b6d4b0533c7a2d23107014d19e710abdbd5435524d",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ]
+  },
+  "focused_gates": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-weak-window-range-roundtrip-inverse-independent-20261104T142004Z.json",
+      "receipt_sha256": "6f7eff7775c1bdc60276b61415ad4135fb388500c7f4b53f170d239d02f1a98a",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T14:20:06.927198+00:00",
+      "source_sha256": "b4755fda5843de8b281a812b6c23a74b134c0fb688b3a9992c06760ddd8ad1e8",
+      "source_matches": true,
+      "log_sha256": "5f09b78190206dfe0aad64285359ba20aa479a072695733000084c26d11efd83",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-weak-window-range-roundtrip-inverse-original-consumer-20261104T142006Z.json",
+      "receipt_sha256": "2709a66c791fb24d3a54a4d4d6a4fb00228b05d3f0abd226b668f642ec41fb8b",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T14:20:10.763359+00:00",
+      "source_sha256": "00733f13f414cde70aa94faa1c0979324b86bdadcd86104b0c7750d87a1f3ce6",
+      "source_matches": true,
+      "log_sha256": "c97030d995c9af566cf0ed70b8f0fef549ec25d8c2bd16928249ec444274c3f7",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    }
+  ],
+  "compiler_checks": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoWeakWindowRangeRoundTripInverse.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFinTwoWeakWindowRangeRoundTripInverse.olean",
+        "RequestProject/Reuse/WittFinTwoWeakWindowRangeRoundTripInverse.lean"
+      ],
+      "compiler_hash_matches": true
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-weak-window-range-roundtrip-inverse-independent-20261104T142004Z.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFinTwoWeakWindowRangeRoundTripInverseIndependent.lean"
+      ],
+      "compiler_hash_matches": true
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-weak-window-range-roundtrip-inverse-original-consumer-20261104T142006Z.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFinTwoWeakWindowRangeRoundTripInverseOriginalTypeConsumer.lean"
+      ],
+      "compiler_hash_matches": true
+    }
+  ],
+  "fresh_donor_checks": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoWeakWindowRangeRoundTrip.json",
+      "receipt_sha256": "a347b4559bfc26f9d93d391340e31c96b60ce129a72b308450629e0002884380",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T14:11:54.382893+00:00",
+      "source_sha256": "43005de79f948b96e70c541d8456e1f6d6a4bb8a4fd576fc649fd92f4f02c1e2",
+      "source_matches": true,
+      "log_sha256": "8b149a5c460f4b5364e40d3688381669433e7d0d996074f9252212d0bc6565c4",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoWeakWindowRangeRoundTrip.olean",
+          "bytes": 2735824,
+          "sha256": "193de121716d3ee88ba2e178f0e82e21e8c5873020859019618790fbc386b4fd",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoPrincipalWindowRoundTrip.olean",
+          "bytes": 214936,
+          "sha256": "81feaef4fb61f92d9a00f14bc696b8d5ca762114a4058e8adbce135bc1aec935",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WeakOriginalNormalOperators.olean",
+          "bytes": 355488,
+          "sha256": "37b5d0c046d044b99a821d37d8227fe3e3add74987130a965b9b67ca98a06904",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/PrincipalIdealNormalOperatorAdapter.olean",
+          "bytes": 437200,
+          "sha256": "127517c5f3e22f5097428eb68810a0fa681f42bb149fff8fe05a0a9ce01f5cae",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.OriginalWindowEquivInverseSquares.json",
+      "receipt_sha256": "6d40c1e08d36139d582a673645ce8fe3d83e211ed867af942337bec4c0e4ce40",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T09:43:37.455155+00:00",
+      "source_sha256": "d3f229f396e5a61fa18784a6d40cb2df5b9459f968109f7b2a2fbb5bf8d1ab22",
+      "source_matches": true,
+      "log_sha256": "f0343b50861c2544b7c4a36192136321ab06b7ec36affebc5570546a60ffc9eb",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalWindowEquivInverseSquares.olean",
+          "bytes": 102072,
+          "sha256": "7e4504fe63425956e00734b6d4b0533c7a2d23107014d19e710abdbd5435524d",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateOriginalTensorOperatorComparison.olean",
+          "bytes": 405408,
+          "sha256": "3799c348b94391cafc66b43773005c953bc60f2161d7066568e23c9728234502",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    }
+  ],
+  "source_consumer_probe_unchanged_since_initial_draft": true,
+  "original_consumer_full_statement_Type_star": true,
+  "universes": [
+    "uK independent residue field",
+    "uP independent original ambient module"
+  ],
+  "standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "no_sorry_admit_or_sorryAx": true,
+  "prior_statement_retention": "Exact byte comparison verifies M1587 statement retained after declaration rename and addition of exactly three inverse clauses. No input changed.",
+  "same_tuple_proof": "M1587 invoked once. Returned r,s,e,hc,O,H,Drev,Frev and every original readback retained. originalWindowEquiv_inverse_squares invoked on actual B=Ulin.trans e and H with existing hcoe,hFsq,hDsq; derived inverse clauses returned in same existential tuple.",
+  "new_conclusions": [
+    "H.symm underlying carrier agrees with B.symm",
+    "B.symm(F y)=Frev(B.symm y)",
+    "B.symm(D q)=Drev(H.symm q)"
+  ],
+  "no_added_premises": [
+    "No inverse squares",
+    "No second independently chosen tuple",
+    "No tensor faithfulness",
+    "No new regularity/domain/freeness or p>=3 assumption"
+  ],
+  "actual_scope": "Full S=MvPowerSeries(Fin2)(WittVector p k), E=p-X0, actual Witt power-series Frobenius; original finite projective P and Q with native quotient projectivity, original D/F ideal action and D span.",
+  "boundaries": [
+    "Naturality remains separate.",
+    "Arbitrary-valid independently chosen reverse-output retention remains separate.",
+    "No category-equivalence packaging or group/window realization conclusion.",
+    "No S/Jn transfer."
+  ],
+  "nonblocking_notes": [
+    "Unused-variable hproj statement linter is harmless; proof explicitly passes hproj to M1587.",
+    "Historical UNCOMPILED header is superseded by existing successful gate evidence."
+  ]
+}

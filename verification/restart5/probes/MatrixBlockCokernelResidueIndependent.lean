@@ -1,0 +1,7 @@
+import RequestProject.Reuse.MatrixBlockCokernelResidue
+set_option pp.universes true in
+#check VasiuICM.matrixBlockOneCokernel_exists_residueEquiv
+#print axioms VasiuICM.matrixBlockOneCokernel_exists_residueEquiv
+set_option pp.universes true in
+#check VasiuICM.matrixBlockScalarCokernel_exists_residueEquiv
+#print axioms VasiuICM.matrixBlockScalarCokernel_exists_residueEquiv

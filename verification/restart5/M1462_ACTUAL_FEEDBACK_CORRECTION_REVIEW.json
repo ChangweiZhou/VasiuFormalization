@@ -1,0 +1,69 @@
+{
+  "milestone": "M1462",
+  "verdict": "PASS",
+  "review_mode": "Exact-source semantic, declaration inventory and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "IdealNormalFeedbackCorrection",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealNormalFeedbackCorrection.lean",
+      "sha256": "45277da2196d2a570624cdd3f6f0ae344a1d632f715118cada737febd8467a1a",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealNormalFeedbackCorrection.json",
+      "named_finish": "2026-11-03T17:05:38.731705+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealNormalFeedbackCorrection-independent-20261103T170538Z.json",
+      "independent_finish": "2026-11-03T17:05:41.484414+00:00",
+      "independent_consumer_sha256": "d9c2b83d6bc41ac7ed6aaefde2e8534b415ffe0048a6382efe0278067ec54283",
+      "declarations": [
+        "idealNormalFeedbackAddHom",
+        "idealNormalFeedbackAddHom_apply",
+        "idealNormalFeedbackAddHom_locally_nilpotent",
+        "idealNormalFeedbackCorrection_existsUnique"
+      ],
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetFeedbackCorrection",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetFeedbackCorrection.lean",
+      "sha256": "bc786150bd6b6bd2e8a1b041f9d5ac63d0323427ddc8a9278b0e1bde19cd6472",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetFeedbackCorrection.json",
+      "named_finish": "2026-11-03T17:08:22.892850+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetFeedbackCorrection-independent-20261103T170822Z.json",
+      "independent_finish": "2026-11-03T17:08:26.814179+00:00",
+      "independent_consumer_sha256": "9866c40741995e050fd0fac134e5f952dfbf0677c53a3fa674c396bb5f840f46",
+      "declarations": [
+        "wittFiniteTargetFeedback_locally_nilpotent",
+        "wittFiniteTargetFeedbackCorrection_existsUnique"
+      ],
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetFeedbackIdentification",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetFeedbackIdentification.lean",
+      "sha256": "d81dd2a7415ebd7c3b136d397bc8793d12968f96ae97bd119d44370583313c8a",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetFeedbackIdentification.json",
+      "named_finish": "2026-11-03T17:10:18.418715+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetFeedbackIdentification-independent-20261103T171018Z.json",
+      "independent_finish": "2026-11-03T17:10:21.380158+00:00",
+      "independent_consumer_sha256": "ae93eb01a907e3aaa537277e14bffdc02e893f83a9582cf22f8cfd811ba350ff",
+      "declarations": [
+        "wittFiniteTargetFeedback_identification"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "scope": [
+    "Generic feedback value is bundled as an additive hom. Its pointwise local nilpotence is derived from the explicit coefficient matrix and the scalar operator T, then the accepted additive id-minus-operator solver produces a unique solution for every coefficient defect w.",
+    "Actual finite-target specialization discharges scalar T local nilpotence using the accepted actual relative divided operator. U/Uprime are ordinary normal automorphism inputs; w is arbitrary coefficient data. No nilpotence of feedback is supplied by caller.",
+    "Actual feedback identification specializes the accepted generic coefficient equation to the same Bup,K,sigma,T and enlarged divided D. K<=Iup sup K, sigma|K=pT and D|K=T are internally discharged by accepted scalar donors. Type-level H/hKI/D/T lets retain exact carriers/actions.",
+    "Identification proves that the explicit K-valued operator is the coordinate expression of the existing L(Phi(delta)) construction. It does not assume that coefficient formula."
+  ],
+  "not_claimed": [
+    "No all-input morphism reconstruction or actual defect production in this packet; the next two generic reconstruction drafts remain uncompiled.",
+    "No initial morphism lift, crystalline equivalence, inverse-limit realization or group association/classification.",
+    "No global uniform nilpotence exponent, target p-regularity or general ramified p-h model."
+  ],
+  "failure_history": [
+    "All three modules in this batch passed without reported proof repairs at unchanged caps. Actual export cost is not mistaken for a mathematical obstruction."
+  ],
+  "publication_scope": "Private continuation beyond the separately authorized M1460 publication cutoff.",
+  "verification": "Production/TA byte equality, named source hashes, latest complete independent consumer/log hashes and successful exits verified. Complete declaration inventory appears in consumers; no sorryAx."
+}

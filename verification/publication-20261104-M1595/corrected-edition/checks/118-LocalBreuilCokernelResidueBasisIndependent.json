@@ -1,0 +1,30 @@
+{
+  "start_utc": "2026-11-04T15:34:24.305279+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/sources/verification/restart5/probes/LocalBreuilCokernelResidueBasisIndependent.lean",
+  "source_sha256": "9d4f5dfc7fe31e4df35bc24329a20a38da4727fab3b91750ac193ea32c69e171",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart5/probes/LocalBreuilCokernelResidueBasisIndependent.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.LocalBreuilCokernelResidueBasis": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/LocalBreuilCokernelResidueBasis.olean",
+      "sha256": "88364bcf19fe5d1a696094fcfd662ab6604b9c85ac0e9a3ecf44bc5db51a64e5"
+    }
+  },
+  "kind": "independent_or_original_consumer",
+  "purpose": "User-requested obsolete-comment removal, unchanged code tokens",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T15:34:26.282045+00:00",
+  "log_sha256": "f882c74c13a72646da309153124941918e0ce6e55778678b421225528ce3c7c6"
+}

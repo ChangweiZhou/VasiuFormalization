@@ -1,0 +1,32 @@
+import took 1.38s
+RequestProject/Reuse/WittFinTwoRelationNotSquare.lean:53:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+RequestProject/Reuse/WittFinTwoRelationNotSquare.lean:59:47: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only [map_neg, MvPowerSeries.coeff_X,̵ ̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'VasiuICM.wittFinTwoRelation_not_mem_maximalIdeal_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 444ms
+cumulative profiling times:
+	.olean serialization 61.7ms
+	attribute application 0.0131ms
+	congr simp thm 3.47ms
+	elaboration 452ms
+	fix level params 0.467ms
+	import 1.38s
+	initialization 33.4ms
+	instantiate metavars 3.85ms
+	interpretation 174ms
+	let-to-have transformation 3.43ms
+	linting 6.33ms
+	parsing 2.89ms
+	process pre-definitions 0.937ms
+	share common exprs 1.34ms
+	simp 33.5ms
+	tactic execution 187ms
+	type checking 35.2ms
+	typeclass inference 415ms

@@ -1,0 +1,100 @@
+{
+  "module": "RequestProject.Reuse.NormalCoordinateOriginalTensorHodge",
+  "start_utc": "2026-11-04T02:15:20.230143+00:00",
+  "source_sha256": "63b6b9c63b4149bf879f188414390094c1e285b1a8cb080a395af7adc0bc316d",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateOriginalTensorHodge.olean",
+    "RequestProject/Reuse/NormalCoordinateOriginalTensorHodge.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.NormalCoordinateOriginalBaseChange": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateOriginalBaseChange.olean",
+        "bytes": 255568,
+        "sha256": "4547b53d8f3bcac0391a6b3953f4157a40a76b49be6018537a4ea625dc7f56d5"
+      }
+    ],
+    "Mathlib.Algebra.Module.Submodule.Equiv": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Submodule/Equiv.ilean",
+        "bytes": 26550,
+        "sha256": "8c4edd037c26e93c41d20c799a2e23400afb811c2f56812547fd11913dbc651d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Submodule/Equiv.ilean.hash",
+        "bytes": 16,
+        "sha256": "993505771d22c5913b9255de777357de69be299ec15be0c7725d6c9f6856e36c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Submodule/Equiv.ir",
+        "bytes": 16856,
+        "sha256": "464d4c89a2e51c3fcad19a83984f8f8fe3ba8a017f44ff0736ab848a4a55934f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Submodule/Equiv.ir.hash",
+        "bytes": 16,
+        "sha256": "1fbe362d9206bc26d6e30be3e697ed601cdd6402d9aaf494cb6b0527e7152378"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Submodule/Equiv.olean",
+        "bytes": 713224,
+        "sha256": "ec0cd118e2f687ed5f1bfbae6d88f2acd0cc700386b5f76eec7168480584eb02"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Submodule/Equiv.olean.hash",
+        "bytes": 16,
+        "sha256": "9ee1dcf9ad9e730233792e957490b346c5685fdbca25bcc6a173e8f143e2e832"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Submodule/Equiv.olean.private",
+        "bytes": 359752,
+        "sha256": "4244797aa51514dbd934108a85df327ad1d060f5a6dc51f97f71a14f5164e781"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Submodule/Equiv.olean.private.hash",
+        "bytes": 16,
+        "sha256": "20d74503533330a398373c7a00685f5c82e27e5ca0fc624854cd920d25225d52"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Submodule/Equiv.olean.server",
+        "bytes": 13408,
+        "sha256": "ec3f7cfeefeb37907251f985075da6ecb71a1f6634e4fc1f8cb8cc7c83e1a403"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Submodule/Equiv.olean.server.hash",
+        "bytes": 16,
+        "sha256": "e9088f475847b763286d9e14d9a722f7400ed58d8b807199339bed27add1139e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Submodule/Equiv.trace",
+        "bytes": 247,
+        "sha256": "77b243bf1848de3dbed0c7465525ba42109f4ece16374e1078fdea9a10ee39ad"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T02:15:25.545437+00:00",
+  "log_sha256": "d077913cc589e7dfbcaf166775e1d6d32c2ef4530843767076c4bf1d5537e88f",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateOriginalTensorHodge.olean",
+      "bytes": 369216,
+      "sha256": "328356ae054a554afd29ab223625bf686b557775d01d3edbc2d1d08db1e5fc94"
+    }
+  ]
+}

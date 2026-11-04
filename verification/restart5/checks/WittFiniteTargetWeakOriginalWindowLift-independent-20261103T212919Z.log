@@ -1,0 +1,43 @@
+import took 1.38s
+typeclass inference of LinearOrder took 133ms
+VasiuICM.wittFiniteTargetWeakOriginalWindow_exists_lift.{uK, uP} (p : ℕ) [Fact (Nat.Prime p)] (k : Type uK) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (P : Type uP) [AddCommGroup P]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) P]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) P]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) P] :
+  let B := VasiuICM.wittFiniteTargetRestrictedSubring p k n hn;
+  let A := VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯;
+  let J := RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn);
+  have τ := VasiuICM.wittFiniteTargetFrobenius p k n hn;
+  have F1 := VasiuICM.wittFiniteTargetDividedFrobenius p k n hn hp;
+  ∀ (Q : Submodule (↥B) P) (hIP : J • ⊤ ≤ Q),
+    Module.Projective (↥B ⧸ J) (P ⧸ Q) →
+      ∀ (D : ↥Q →ₛₗ[τ] P) (F : P →ₛₗ[τ] P),
+        (∀ (a : ↥J) (v : P) (q : ↥Q), ↑q = ↑a • v → D q = F1 a • F v) →
+          Submodule.span (↥B) (Set.range ⇑D) = ⊤ →
+            let f := VasiuICM.wittFiniteTargetStepMap p k n hn;
+            let I := RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔ RingHom.ker f;
+            have hIJ := ⋯;
+            let σ := VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯;
+            have DA := VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp;
+            ∃ r s e,
+              ∃ (hc : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion (↥B) J (Fin r) (Fin s)).range),
+                ∃ U,
+                  have R := VasiuICM.normalCoordinateOriginalReduction (↥A) (↥B) f (Fin r) (Fin s) P e;
+                  have RQ := VasiuICM.normalCoordinateOriginalQReduction (↥A) (↥B) f I J (Fin r) (Fin s) P Q e hc hIJ;
+                  (∀ (q : ↥(VasiuICM.idealNormalInclusion (↥A) I (Fin r) (Fin s)).range),
+                      R ((VasiuICM.idealNormalSubmoduleDivided (↥A) I σ DA (Fin r) (Fin s) U) q) = D (RQ q)) ∧
+                    (∀ (v : (Fin r → ↥A) × (Fin s → ↥A)),
+                        R ((VasiuICM.idealNormalFrobenius (↥A) σ (↑p) (Fin r) (Fin s) U) v) = F (R v)) ∧
+                      Submodule.comap R Q = (VasiuICM.idealNormalInclusion (↥A) I (Fin r) (Fin s)).range ∧
+                        Function.Surjective ⇑R ∧ Function.Surjective ⇑RQ
+'VasiuICM.wittFiniteTargetWeakOriginalWindow_exists_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 972ms
+cumulative profiling times:
+	elaboration 972ms
+	import 1.38s
+	initialization 28.8ms
+	interpretation 166ms
+	linting 0.424ms
+	parsing 0.0849ms
+	typeclass inference 143ms

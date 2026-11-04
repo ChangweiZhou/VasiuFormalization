@@ -1,0 +1,3 @@
+import RequestProject.Reuse.NativeTensorMorphismPairComposition
+#check VasiuICM.nativeTensorMorphismPair_composition_iff_of_unique_lift
+#print axioms VasiuICM.nativeTensorMorphismPair_composition_iff_of_unique_lift

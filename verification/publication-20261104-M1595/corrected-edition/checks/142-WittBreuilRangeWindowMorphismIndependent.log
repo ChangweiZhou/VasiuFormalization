@@ -1,0 +1,100 @@
+import took 1.45s
+VasiuICM.wittBreuil_exists_rangeWindowMorphism.{uK, uQ, uR, uI, uJ} (p : Nat) [Fact (Nat.Prime p)] (k : Type uK)
+  [Field.{uK} k] [CharP.{uK} k p] [PerfectRing.{uK} k p] :
+  let S := MvPowerSeries.{0, uK} (Fin 2) (WittVector.{uK} p k);
+  let E := HSub.hSub.{uK, uK, uK} (↑p) (MvPowerSeries.X.{0, uK} 0);
+  have σ := VasiuICM.wittPowerSeriesFrobenius.{uK} 2 p k;
+  ∀ (Q : Type uQ) [inst : AddCommGroup.{uQ} Q] [inst_1 : Module.{uK, uQ} S Q] (R : Type uR)
+    [inst_2 : AddCommGroup.{uR} R] [inst_3 : Module.{uK, uR} S R] (ι : Type uI) (b : Module.Basis.{uI, uK, uQ} ι S Q)
+    [Finite.{uI + 1} ι] (κ : Type uJ) (b' : Module.Basis.{uJ, uK, uR} κ S R) [Finite.{uJ + 1} κ]
+    (φ : LinearMap.{uK, uK, uQ, max uQ uK} (RingHom.id.{uK} S) Q (VasiuICM.ringHomTensorCarrier.{uK, uK, uQ} S S σ Q))
+    (φ' : LinearMap.{uK, uK, uR, max uR uK} (RingHom.id.{uK} S) R (VasiuICM.ringHomTensorCarrier.{uK, uK, uR} S S σ R)),
+    Module.IsTorsionBy.{uK, max (max uK uQ) uQ uK} S
+        (HasQuotient.Quotient.{max uQ uK, max uK uQ} (VasiuICM.ringHomTensorCarrier.{uK, uK, uQ} S S σ Q)
+          (LinearMap.range.{uK, uK, uQ, max uK uQ} φ))
+        E →
+      Module.IsTorsionBy.{uK, max (max uK uR) uR uK} S
+          (HasQuotient.Quotient.{max uR uK, max uK uR} (VasiuICM.ringHomTensorCarrier.{uK, uK, uR} S S σ R)
+            (LinearMap.range.{uK, uK, uR, max uK uR} φ'))
+          E →
+        ∃ ψ ψ' D F D' F',
+          And
+            (And
+              (Eq.{max (uK + 1) (uQ + 1)} (φ ∘ₗ ψ)
+                (HSMul.hSMul.{uK, max uK uQ, max uK uQ} E LinearMap.id.{uK, max uK uQ}))
+              (And (Eq.{uQ + 1} (ψ ∘ₗ φ) (HSMul.hSMul.{uK, uQ, uQ} E LinearMap.id.{uK, uQ}))
+                (And
+                  (∀ (q : Q),
+                    Eq.{max (uK + 1) (uQ + 1)} (D ((LinearMap.rangeRestrict.{uK, uK, uQ, max uK uQ} φ) q))
+                      (VasiuICM.ringHomTensorTmul.{uK, uK, uQ} S S σ Q 1 q))
+                  (And
+                    (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uQ} S S σ Q),
+                      Eq.{max (uK + 1) (uQ + 1)} (F z) (VasiuICM.ringHomTensorTmul.{uK, uK, uQ} S S σ Q 1 (ψ z)))
+                    (And
+                      (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uQ} S S σ Q),
+                        Membership.mem.{max uK uQ, max uK uQ} (LinearMap.range.{uK, uK, uQ, max uK uQ} φ)
+                          (HSMul.hSMul.{uK, max uK uQ, max uK uQ} E z))
+                      (And
+                        (∀ (a : ↥(Ideal.span.{uK} (singleton.{uK, uK} E)))
+                          (v : VasiuICM.ringHomTensorCarrier.{uK, uK, uQ} S S σ Q)
+                          (q : ↥(LinearMap.range.{uK, uK, uQ, max uK uQ} φ)),
+                          Eq.{max (uK + 1) (uQ + 1)} (↑q) (HSMul.hSMul.{uK, max uK uQ, max uK uQ} (↑a) v) →
+                            Eq.{max (uK + 1) (uQ + 1)} (D q)
+                              (HSMul.hSMul.{uK, max uK uQ, max uK uQ} ((VasiuICM.wittFinTwoDividedFrobenius.{uK} p k) a)
+                                (F v)))
+                        (Eq.{max (uK + 1) (uQ + 1)}
+                          (Submodule.span.{uK, max uK uQ} S (Set.range.{max uK uQ, max (uK + 1) (uQ + 1)} ⇑D))
+                          Top.top.{max uK uQ})))))))
+            (And
+              (And
+                (Eq.{max (uK + 1) (uR + 1)} (φ' ∘ₗ ψ')
+                  (HSMul.hSMul.{uK, max uK uR, max uK uR} E LinearMap.id.{uK, max uK uR}))
+                (And (Eq.{uR + 1} (ψ' ∘ₗ φ') (HSMul.hSMul.{uK, uR, uR} E LinearMap.id.{uK, uR}))
+                  (And
+                    (∀ (q : R),
+                      Eq.{max (uK + 1) (uR + 1)} (D' ((LinearMap.rangeRestrict.{uK, uK, uR, max uK uR} φ') q))
+                        (VasiuICM.ringHomTensorTmul.{uK, uK, uR} S S σ R 1 q))
+                    (And
+                      (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uR} S S σ R),
+                        Eq.{max (uK + 1) (uR + 1)} (F' z) (VasiuICM.ringHomTensorTmul.{uK, uK, uR} S S σ R 1 (ψ' z)))
+                      (And
+                        (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uR} S S σ R),
+                          Membership.mem.{max uK uR, max uK uR} (LinearMap.range.{uK, uK, uR, max uK uR} φ')
+                            (HSMul.hSMul.{uK, max uK uR, max uK uR} E z))
+                        (And
+                          (∀ (a : ↥(Ideal.span.{uK} (singleton.{uK, uK} E)))
+                            (v : VasiuICM.ringHomTensorCarrier.{uK, uK, uR} S S σ R)
+                            (q : ↥(LinearMap.range.{uK, uK, uR, max uK uR} φ')),
+                            Eq.{max (uK + 1) (uR + 1)} (↑q) (HSMul.hSMul.{uK, max uK uR, max uK uR} (↑a) v) →
+                              Eq.{max (uK + 1) (uR + 1)} (D' q)
+                                (HSMul.hSMul.{uK, max uK uR, max uK uR}
+                                  ((VasiuICM.wittFinTwoDividedFrobenius.{uK} p k) a) (F' v)))
+                          (Eq.{max (uK + 1) (uR + 1)}
+                            (Submodule.span.{uK, max uK uR} S (Set.range.{max uK uR, max (uK + 1) (uR + 1)} ⇑D'))
+                            Top.top.{max uK uR})))))))
+              (∀ (f : LinearMap.{uK, uK, uQ, uR} (RingHom.id.{uK} S) Q R),
+                have fσ := VasiuICM.ringHomTensorMap.{uK, uK, uQ, uR} S S σ Q R f;
+                (∀ (q : Q), Eq.{max (uK + 1) (uR + 1)} (fσ (φ q)) (φ' (f q))) →
+                  And (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uQ} S S σ Q), Eq.{uR + 1} (f (ψ z)) (ψ' (fσ z)))
+                    (∃ h,
+                      And
+                        (∀ (q : ↥(LinearMap.range.{uK, uK, uQ, max uK uQ} φ)),
+                          Eq.{max (uK + 1) (uR + 1)} (↑(h q)) (fσ ↑q))
+                        (And
+                          (∀ (q : Q),
+                            Eq.{max (uK + 1) (uR + 1)} (h ((LinearMap.rangeRestrict.{uK, uK, uQ, max uK uQ} φ) q))
+                              ((LinearMap.rangeRestrict.{uK, uK, uR, max uK uR} φ') (f q)))
+                          (And
+                            (∀ (q : ↥(LinearMap.range.{uK, uK, uQ, max uK uQ} φ)),
+                              Eq.{max (uK + 1) (uR + 1)} (fσ (D q)) (D' (h q)))
+                            (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uQ} S S σ Q),
+                              Eq.{max (uK + 1) (uR + 1)} (fσ (F z)) (F' (fσ z))))))))
+'VasiuICM.wittBreuil_exists_rangeWindowMorphism' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 738ms
+cumulative profiling times:
+	elaboration 738ms
+	import 1.45s
+	initialization 31.6ms
+	interpretation 198ms
+	linting 0.462ms
+	parsing 0.114ms

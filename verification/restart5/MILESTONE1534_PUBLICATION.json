@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T05:52:41.080021+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1533,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.NormalOriginalSourceTensorMorphismLiftComposition"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalOriginalSourceTensorMorphismLiftComposition.lean",
+      "original_sha256": "5b552287a59d9dc07cf87fb47d0b5b6b802d6f431ab7f4c6e04dff577f9d0c33"
+    },
+    {
+      "path": "verification/restart5/M1534_NATIVE_LIFT_COMPOSITION_REVIEW.json",
+      "original_sha256": "1c67bad74e684954ab016edfa4d8975998cb90117209ea58f2449f2b21d040dc"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1534.md",
+      "original_sha256": "180cebce61d199121c06b541ff9a0788a360935e383aee4d34664f311bb2a4d3"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorMorphismLiftComposition-independent-20261104T055132Z.json",
+      "original_sha256": "0c42df7f52c5cf0690def21e9a80fbcb4591eaf2f35ae27f120e153ce77aae26"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorMorphismLiftComposition-independent-20261104T055132Z.log",
+      "original_sha256": "3d448a2a009962d178a3e915b3c36d54ffbbc0c530d4f7e183eb82b47f512b24"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorMorphismLiftComposition.json",
+      "original_sha256": "05dc8e896a331bb8e1a2a67161ea46683adabb3be7c104a33933333e545c2fbf"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorMorphismLiftComposition.log",
+      "original_sha256": "da5faf44d1ef3226d0da693e4da58bda24eb9787b3ea612c497e18446e9fd532"
+    },
+    {
+      "path": "verification/restart5/checks/normal-native-lift-composition-original-type-20261104T055134Z.json",
+      "original_sha256": "b9369c67c57e255fe1e9c380c7571cfa857bb0b467d2ed6ae336e8e1ee9e0f9b"
+    },
+    {
+      "path": "verification/restart5/checks/normal-native-lift-composition-original-type-20261104T055134Z.log",
+      "original_sha256": "35013f758e3adbebfefd015d46547b8fe610a625f775d01bde943cbabf64834d"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorMorphismLiftCompositionIndependent.lean",
+      "original_sha256": "9e497feff732297ef0f4a401eaf3c005627ddd6e88d0f38cba5715dab016969f"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorMorphismLiftCompositionOriginalTypeConsumer.lean",
+      "original_sha256": "c39b1dc9dfcedfca4469f59e8d8c54ab7a1bd257c40c5d5a10a50734a4cd60c6"
+    }
+  ]
+}

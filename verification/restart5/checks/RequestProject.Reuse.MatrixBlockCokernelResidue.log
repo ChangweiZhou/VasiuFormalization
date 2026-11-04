@@ -1,0 +1,24 @@
+import took 1.31s
+typeclass inference of ZeroHomClass took 156ms
+typeclass inference of ZeroHomClass took 166ms
+'VasiuICM.matrixBlockOneCokernel_exists_residueEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 114ms
+'VasiuICM.matrixBlockScalarCokernel_exists_residueEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 118ms
+cumulative profiling times:
+	.olean serialization 55.7ms
+	attribute application 0.024ms
+	elaboration 288ms
+	fix level params 1.5ms
+	import 1.31s
+	initialization 33.5ms
+	instantiate metavars 28.8ms
+	interpretation 183ms
+	let-to-have transformation 0.0787ms
+	linting 5.02ms
+	parsing 3.98ms
+	process pre-definitions 2.32ms
+	share common exprs 9.43ms
+	tactic execution 405ms
+	type checking 86ms
+	typeclass inference 1.38s

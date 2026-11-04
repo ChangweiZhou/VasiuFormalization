@@ -1,0 +1,3 @@
+import RequestProject.Reuse.NormalOriginalSourceTensorMorphismIntertwining
+#check VasiuICM.normalOriginalSourceTensorMap_intertwining
+#print axioms VasiuICM.normalOriginalSourceTensorMap_intertwining

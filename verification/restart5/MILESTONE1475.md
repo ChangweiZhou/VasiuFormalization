@@ -1,0 +1,3 @@
+# M1475 — Actual finite-target normal automorphism lifting
+
+Surjective maps with Jacobson kernel reflect units, hence lift invertible matrices and basis automorphisms. The actual finite-target step supplies both surjectivity and its proved Jacobson-kernel bound. Every supplied downstairs normal automorphism has a produced upstairs automorphism with literal coordinate square and canonical reduction equality. No localness, square-zero kernel, ordinary-I kernel inclusion or prior lift assumed. All-prime algebraic scope; normal divided object certification remains later. Named/independent and actual original-type checks retained. Private beyond cutoffM1460.

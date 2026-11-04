@@ -1,0 +1,49 @@
+import took 1.7s
+typeclass inference of LinearOrder took 191ms
+VasiuICM.wittFiniteTargetFeedback_identification.{u_1, u_2, u_3, u_4, u_5} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1)
+  [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (l : Type u_2) (t : Type u_3)
+  (l' : Type u_4) (t' : Type u_5) [Fintype l] [Fintype t] [Fintype l'] [Fintype t'] :
+  let H :=
+    RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+      RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn);
+  have hKI := ⋯;
+  have D0 := VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp;
+  have T0 := VasiuICM.wittFiniteTargetRelativeDivided p k n hn;
+  ∀
+    (U :
+      ((l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+          (t →
+            ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1)
+                ⋯))) ≃ₗ[↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)]
+        (l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+          (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)))
+    (U' :
+      ((l' → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+          (t' →
+            ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1)
+                ⋯))) ≃ₗ[↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)]
+        (l' → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+          (t' → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)))
+    (x : (l ⊕ t) × (l' ⊕ t') → ↥(RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))) (j : l ⊕ t) (i : l' ⊕ t'),
+    ↑(VasiuICM.idealNormalFeedbackValue (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) p
+          (RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn)) (VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯)
+          T0 l t l' t' U U' x (j, i)) =
+      (((Pi.basisFun (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) l').prod
+              (Pi.basisFun (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) t')).repr
+          ((VasiuICM.idealNormalFeedbackLinearMap (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) p H
+              (RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn)) hKI
+              (VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯) D0 l t l' t' U U' x)
+            (((Pi.basisFun (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) l).prod
+                (Pi.basisFun (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) t))
+              j)))
+        i
+'VasiuICM.wittFiniteTargetFeedback_identification' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 911ms
+cumulative profiling times:
+	elaboration 911ms
+	import 1.7s
+	initialization 40.8ms
+	interpretation 197ms
+	linting 0.797ms
+	parsing 0.131ms
+	typeclass inference 205ms

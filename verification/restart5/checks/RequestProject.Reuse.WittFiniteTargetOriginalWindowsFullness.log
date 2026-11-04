@@ -1,0 +1,75 @@
+import took 1.98s
+elaboration took 243ms
+RequestProject/Reuse/WittFiniteTargetOriginalWindowsFullness.lean:27:5: warning: unused variable `hQ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetOriginalWindowsFullness.lean:28:5: warning: unused variable `hQ2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetOriginalWindowsFullness.lean:31:5: warning: unused variable `hact`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetOriginalWindowsFullness.lean:32:5: warning: unused variable `hact2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetOriginalWindowsFullness.lean:33:5: warning: unused variable `hD`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetOriginalWindowsFullness.lean:34:5: warning: unused variable `hD2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module took 109ms
+typeclass inference of Module took 103ms
+typeclass inference of Semiring took 294ms
+typeclass inference of Semiring took 284ms
+typeclass inference of Module took 259ms
+typeclass inference of Module took 124ms
+typeclass inference of Semiring took 276ms
+typeclass inference of Semiring took 293ms
+typeclass inference of Module took 284ms
+typeclass inference of Module took 141ms
+typeclass inference of Module took 152ms
+typeclass inference of Module took 151ms
+typeclass inference of Semiring took 178ms
+typeclass inference of Semiring took 158ms
+typeclass inference of Module took 222ms
+typeclass inference of Module took 128ms
+typeclass inference of Semiring took 202ms
+typeclass inference of Semiring took 152ms
+typeclass inference of Module took 244ms
+typeclass inference of Module took 106ms
+typeclass inference of Module took 105ms
+typeclass inference of Module took 102ms
+typeclass inference of Module took 112ms
+typeclass inference of Module took 120ms
+typeclass inference of Module took 268ms
+typeclass inference of Module took 258ms
+tactic execution of Lean.Parser.Tactic.obtain took 525ms
+tactic execution of Lean.Parser.Tactic.obtain took 520ms
+tactic execution of Lean.Parser.Tactic.refine took 775ms
+tactic execution of Lean.Parser.Tactic.exact took 7.83s
+instantiate metavars took 664ms
+share common exprs took 120ms
+let-to-have transformation took 156ms
+type checking took 1.6s
+elaboration took 1.35s
+cumulative profiling times:
+	.olean serialization 92.1ms
+	attribute application 0.0297ms
+	compilation (IR) 1.47ms
+	compilation (LCNF base) 3.7ms
+	compilation (LCNF mono) 1.13ms
+	elaboration 1.6s
+	fix level params 51.8ms
+	import 1.98s
+	initialization 37.9ms
+	instantiate metavars 664ms
+	interpretation 318ms
+	let-to-have transformation 156ms
+	linting 22.6ms
+	parsing 17.6ms
+	process pre-definitions 63.2ms
+	share common exprs 120ms
+	tactic execution 9.74s
+	type checking 1.6s
+	typeclass inference 12.1s

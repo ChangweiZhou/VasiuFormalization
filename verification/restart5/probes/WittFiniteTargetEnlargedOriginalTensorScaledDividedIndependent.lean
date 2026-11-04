@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorScaledDivided
+#check VasiuICM.wittFiniteTargetEnlargedOriginalTensor_scaled_divided_of_pure
+#print axioms VasiuICM.wittFiniteTargetEnlargedOriginalTensor_scaled_divided_of_pure

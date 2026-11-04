@@ -1,0 +1,42 @@
+import took 1.3s
+VasiuICM.localMatrixFactorization_exists_cokernelCoordinates.{uA} (A : Type uA) [CommRing.{uA} A] [IsLocalRing.{uA} A]
+  (E : A) (hE : E ∉ HPow.hPow.{uA, 0, uA} (IsLocalRing.maximalIdeal.{uA} A) 2) (n : Nat)
+  (Φ Ψ : Matrix.{0, 0, uA} (Fin n) (Fin n) A) :
+  Eq.{uA + 1} (HMul.hMul.{uA, uA, uA} Φ Ψ) (HSMul.hSMul.{uA, uA, uA} E 1) →
+    Eq.{uA + 1} (HMul.hMul.{uA, uA, uA} Ψ Φ) (HSMul.hSMul.{uA, uA, uA} E 1) →
+      ∃ r,
+        And (LE.le.{0} r n)
+          (Nonempty.{uA + 1}
+            (LinearEquiv.{uA, uA, uA, uA} (RingHom.id.{uA} A) (VasiuICM.matrixBlockCokernel.{uA, 0} A (Fin n) Φ)
+              (Fin r → HasQuotient.Quotient.{uA, uA} A (Ideal.span.{uA} (singleton.{uA, uA} E)))))
+'VasiuICM.localMatrixFactorization_exists_cokernelCoordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 179ms
+VasiuICM.localMatrixFactorization_exists_nativeResidueBasis.{uA} (A : Type uA) [CommRing.{uA} A] [IsLocalRing.{uA} A]
+  (E : A) (hE : E ∉ HPow.hPow.{uA, 0, uA} (IsLocalRing.maximalIdeal.{uA} A) 2) (n : Nat)
+  (Φ Ψ : Matrix.{0, 0, uA} (Fin n) (Fin n) A) :
+  Eq.{uA + 1} (HMul.hMul.{uA, uA, uA} Φ Ψ) (HSMul.hSMul.{uA, uA, uA} E 1) →
+    Eq.{uA + 1} (HMul.hMul.{uA, uA, uA} Ψ Φ) (HSMul.hSMul.{uA, uA, uA} E 1) →
+      ∃ (ht : Module.IsTorsionBy.{uA, uA} A (VasiuICM.matrixBlockCokernel.{uA, 0} A (Fin n) Φ) E),
+        ∃ r,
+          And (LE.le.{0} r n)
+            (And
+              (Nonempty.{uA + 1}
+                (Module.Basis.{0, uA, uA} (Fin r)
+                  (HasQuotient.Quotient.{uA, uA} A (Ideal.span.{uA} (singleton.{uA, uA} E)))
+                  (VasiuICM.matrixBlockCokernel.{uA, 0} A (Fin n) Φ)))
+              (And
+                (Module.Finite.{uA, uA} (HasQuotient.Quotient.{uA, uA} A (Ideal.span.{uA} (singleton.{uA, uA} E)))
+                  (VasiuICM.matrixBlockCokernel.{uA, 0} A (Fin n) Φ))
+                (Module.Free.{uA, uA} (HasQuotient.Quotient.{uA, uA} A (Ideal.span.{uA} (singleton.{uA, uA} E)))
+                  (VasiuICM.matrixBlockCokernel.{uA, 0} A (Fin n) Φ))))
+'VasiuICM.localMatrixFactorization_exists_nativeResidueBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 196ms
+cumulative profiling times:
+	elaboration 376ms
+	import 1.3s
+	initialization 36.2ms
+	interpretation 144ms
+	linting 0.829ms
+	parsing 0.207ms

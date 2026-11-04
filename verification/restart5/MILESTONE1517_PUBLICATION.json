@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T02:16:16.913815+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1516,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NormalCoordinateOriginalTensorHodge"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalCoordinateOriginalTensorHodge.lean",
+      "original_sha256": "63b6b9c63b4149bf879f188414390094c1e285b1a8cb080a395af7adc0bc316d"
+    },
+    {
+      "path": "verification/restart5/M1517_NORMAL_ORIGINAL_TENSOR_HODGE_REVIEW.json",
+      "original_sha256": "80e9d059361f8a65f5dc6756bebe58be658e7f8628e0b7fe757ed6e68f8fd3b4"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1517.md",
+      "original_sha256": "dd7a79596a597f4ded8d9a975c6d82b8b58b38c33a5be60f66a53d1f34468383"
+    },
+    {
+      "path": "verification/restart5/checks/NormalCoordinateOriginalTensorHodge-independent-20261104T021525Z.json",
+      "original_sha256": "c6b1cc4c0d52123197e273324f9fc1767b01e9f403034562f67a82fb9ec10734"
+    },
+    {
+      "path": "verification/restart5/checks/NormalCoordinateOriginalTensorHodge-independent-20261104T021525Z.log",
+      "original_sha256": "9c07e13bb2434cf35085aeb5e07bda090c55611e5390edc8e1102516329616a4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalCoordinateOriginalTensorHodge.json",
+      "original_sha256": "f7b212ea0e9314a65e4e6b90d14ea7ddd7421d3019b4f34c84a5842cd6e71464"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalCoordinateOriginalTensorHodge.log",
+      "original_sha256": "d077913cc589e7dfbcaf166775e1d6d32c2ef4530843767076c4bf1d5537e88f"
+    },
+    {
+      "path": "verification/restart5/checks/normal-original-tensor-hodge-original-consumer-20261104T021527Z.json",
+      "original_sha256": "e3d9fc5f1fd12869b8fda4e0cd8288ac0261e98cea71885b6a0f344d08eaf3e9"
+    },
+    {
+      "path": "verification/restart5/checks/normal-original-tensor-hodge-original-consumer-20261104T021527Z.log",
+      "original_sha256": "1e8786fb5a23276d9cc81b05f0b917bda3b281cdcfa2973538d9174ee84666bc"
+    },
+    {
+      "path": "verification/restart5/probes/NormalCoordinateOriginalTensorHodgeIndependent.lean",
+      "original_sha256": "48f9a3742502b1998043031630f0614b7f666ef0d5804442bd11d04682ae52ac"
+    },
+    {
+      "path": "verification/restart5/probes/NormalCoordinateOriginalTensorHodgeOriginalTypeConsumer.lean",
+      "original_sha256": "219bd12d9b5317e40b669fe874a644a51224c3051e3964a17ee75269dc5f06c9"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "milestone": "M1520",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetEnlargedNormalOriginalWindowCertificates.lean",
+  "source_sha256": "f2b9ee49220f71fa9e19130babedaf48bd8baec1334f9e98702e6ea908a57506",
+  "ta_matches_production_and_draft": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedNormalOriginalWindowCertificates.json",
+      "receipt_sha256": "2dbe13a5ed9946591233ea3261dbe03b9c084ac23c75252b064770dca8a3587a",
+      "source_sha256": "f2b9ee49220f71fa9e19130babedaf48bd8baec1334f9e98702e6ea908a57506",
+      "log_sha256": "f9dcc96c76d0104347f3420edb01fddaae7ff34cf76127b21ff046dd030a9171",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T02:43:48.765957+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedNormalOriginalWindowCertificates.olean",
+          "bytes": 261136,
+          "sha256": "639f717f9feb157da94aaa47dc687632d9e4e0dd0439928bac20ef0bc956419a"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.IdealNormalOriginalWindowCertificates": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalOriginalWindowCertificates.olean",
+            "bytes": 222928,
+            "sha256": "ceb8a58f86995e46a21121e8f27ec7ea1b8b9f3cfbde85311cc550235cef28c6"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedRelation": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedRelation.olean",
+            "bytes": 510112,
+            "sha256": "e7c437ba3b11189065e5e5f010fd0886322219614c55cd1e3659df9723acd1c9"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedGenerator": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedGenerator.olean",
+            "bytes": 594824,
+            "sha256": "716f2aa3c11fcd998d2f1db636a322d9ee9c4c5c7813d868417e497a0ec38a7d"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedNormalOriginalWindowCertificates-independent-20261104T024348Z.json",
+      "receipt_sha256": "103d836afba84673df03289c587c66d70e2629cb45f0fdc49d2420bcbda36fc7",
+      "source_sha256": "207dc40d00bd6a972e6626bf253db2b3b75af43a216295b2f176528faab35c12",
+      "log_sha256": "ace7d51628080b66c25e6b910c30d74d6d1f1b95faface6d351e10f2b7288c8e",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T02:43:51.019083+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedNormalOriginalWindowCertificates-original-consumer-20261104T024351Z.json",
+      "receipt_sha256": "e83c4166c11637f656dcb924e4e8c4c513ea7b08a6ad131b4238f9f7f5541f0a",
+      "source_sha256": "6fcf10daec09e5923255694bd18d940887922b6d75b54be011e5b7c7eb6ef452",
+      "log_sha256": "c011783e5bac959a60db3551191d9decf880bfa76bdf2518064c8411178ff9d1",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T02:43:58.325211+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declaration": "wittFiniteTargetEnlargedNormal_originalWindow_certificates",
+  "independent_universes": [
+    "uK",
+    "uL",
+    "uT"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_consumer_unchanged_sha256": "6fcf10daec09e5923255694bd18d940887922b6d75b54be011e5b7c7eb6ef452",
+  "scope": "Actual enlarged upper finite Witt normal window has all weak-window input certificates for arbitrary finite l/t and arbitrary U.",
+  "inputs": "Prime p\u22653, perfect characteristic-p field k, n\u22651, independently-universed finite l/t and arbitrary upper-coordinate automorphism U.",
+  "actual_donors": [
+    "wittFiniteTargetEnlargedDivided_frobenius_relation p k n hn hp",
+    "wittFiniteTargetEnlargedGenerator p k n hn hp",
+    "wittFiniteTargetEnlargedGenerator_divided p k n hn hp"
+  ],
+  "certificates": [
+    "Ambient finite/free/projective",
+    "Produced enlarged-ideal containment",
+    "Canonical quotient finite/free/projective",
+    "Ideal action for arbitrary Hodge q",
+    "Divided span generation"
+  ],
+  "canonical_quotient_action": "originalSubmoduleQuotientModule A C I Q0 hIP, justified by M1519 proved alignment; no action equivalence assumed.",
+  "not_assumed": [
+    "Localness/Jacobson premises",
+    "Desired certificates",
+    "Normal lift comparison"
+  ],
+  "metadata_exclusion": false,
+  "diagnostic_executed": false,
+  "diagnostic_promoted": false,
+  "caps_unchanged": true,
+  "reviewer_compiled": false,
+  "remaining": [
+    "Fixed-normal-lift chosen comparison",
+    "M1485 selected-lift chosen comparison",
+    "Arbitrary-upper-source fullness",
+    "Group association/classification"
+  ]
+}

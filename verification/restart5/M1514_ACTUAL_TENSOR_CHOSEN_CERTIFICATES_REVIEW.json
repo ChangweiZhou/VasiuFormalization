@@ -1,0 +1,96 @@
+{
+  "milestone": "M1514",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenCertificates.lean",
+  "source_sha256": "c67d147db5469994073a31c3ae0f64d2dec413991ff08326f14276057ebaecdf",
+  "ta_matches_production": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorChosenCertificates.json",
+      "receipt_sha256": "db36c288e96a30f5a79c5e8885b3ed3bdb45249241c17b5959f43bd655cfa5e9",
+      "source_sha256": "c67d147db5469994073a31c3ae0f64d2dec413991ff08326f14276057ebaecdf",
+      "log_sha256": "af0fb6d02f7c3a37a52bef4fced47d3aae685a1a7de8982365026a4de7116489",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T02:00:04.292839+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenCertificates.olean",
+          "bytes": 430240,
+          "sha256": "68e9bceb27e34789ad57461f62ec936dd9d569dafe6a5c40cbf4b04e9e41d757"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorChosenPair": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenPair.olean",
+            "bytes": 715568,
+            "sha256": "436a23ddb0a385a01fd1db90e4fa0fe889f5c71c74fd931b775194d3e2b89715"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorPairCertificates": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorPairCertificates.olean",
+            "bytes": 2846096,
+            "sha256": "f00df4040c16cccffab8ae62d778c7fc78454650bfe706e14f2820216f577e45"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedOriginalTensorChosenCertificates-independent-20261104T020004Z.json",
+      "receipt_sha256": "66caa7c5f97d8a3e8a468bc1bf7d849acab0af8fbed5f7c0ee241bedbb91d570",
+      "source_sha256": "6ca30c3ce47d13c06376df5301cd66ad3e22668692f242ccdaf3f8623bef1958",
+      "log_sha256": "de9aa6a3d2b284e69d231d831f7e2365f6a2aa2a0250d1aae1d0f006481318fb",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T02:00:06.953748+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/actual-tensor-chosen-certificates-original-consumer-20261104T020007Z.json",
+      "receipt_sha256": "1e5a7ea9216e207c104edbd8f8cb73b63538446131a90f59794e35276e18c198",
+      "source_sha256": "573409750926470309653d8acbb0c580b1ec5373b0ba0252be5526b03c086a38",
+      "log_sha256": "97394fc8bf519b1e77770da92b5ad71b5bff85778a8fafe234a7fbc7dbbe5f09",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T02:00:15.009411+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declaration": "wittFiniteTargetEnlargedOriginal_tensorOperatorPair_certificates",
+  "independent_universes": [
+    "uK",
+    "uP"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_consumer_unchanged_sha256": "573409750926470309653d8acbb0c580b1ec5373b0ba0252be5526b03c086a38",
+  "scope": "Actual coordinate-free chosen native operator pair has all target window certificates.",
+  "proof": "M1513 applied to literal M1512 chosen native pair; original pure readbacks discharged by M1512 specification. No fresh coordinate choice.",
+  "original_inputs": "Full weak finiteprojective enlarged source hypotheses, Q/hIP/native quotient projectivity and original D/F action/span.",
+  "certificates": [
+    "Produced J\u2022top\u2264QB proof",
+    "Pure F/D readbacks",
+    "Scaled F/D readbacks",
+    "Ideal action",
+    "Divided span generation",
+    "Ambient finite/free/projective",
+    "Quotient finite/free/projective"
+  ],
+  "native_actions": "Exact canonical tensor local instances, literal PB and QB=image tensor subtype; quotient originalSubmoduleQuotientModule B PB J QB hcontain.",
+  "metadata_policy": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/ACTUAL_ORIGINAL_TENSOR_CHOSEN_CERTIFICATES_METADATA_POLICY.json",
+  "metadata_policy_sha256": "6c8b68fffe7e57a6e9f51ed5a0ccaf18c8a25defc11f9fa8265969a2d034f995",
+  "metadata_scope": [
+    "wittFiniteTargetEnlargedOriginal_tensorOperatorPair_certificates"
+  ],
+  "metadata_exact_reversal": true,
+  "caps_unchanged": true,
+  "reviewer_compiled": false,
+  "remaining": [
+    "Chosen-pair native morphism squares and identity/composition packet",
+    "Group association/classification"
+  ]
+}

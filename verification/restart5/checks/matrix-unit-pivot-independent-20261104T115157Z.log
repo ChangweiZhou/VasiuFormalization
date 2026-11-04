@@ -1,0 +1,33 @@
+import took 1.18s
+VasiuICM.matrixFactorization_unitPivot_blocks.{uA, u_1} (A : Type uA) [CommRing.{uA} A] (n : Nat) (E : A)
+  (Φ Ψ : Matrix.{u_1, u_1, uA} (Sum.{u_1, 0} PUnit.{u_1 + 1} (Fin n)) (Sum.{u_1, 0} PUnit.{u_1 + 1} (Fin n)) A) :
+  IsUnit.{uA} (Φ (Sum.inl.{u_1, 0} PUnit.unit.{u_1 + 1}) (Sum.inl.{u_1, 0} PUnit.unit.{u_1 + 1})) →
+    Eq.{max (uA + 1) (u_1 + 1)} (HMul.hMul.{max uA u_1, max uA u_1, max uA u_1} Φ Ψ)
+        (HSMul.hSMul.{uA, max uA u_1, max uA u_1} E 1) →
+      Eq.{max (uA + 1) (u_1 + 1)} (HMul.hMul.{max uA u_1, max uA u_1, max uA u_1} Ψ Φ)
+          (HSMul.hSMul.{uA, max uA u_1, max uA u_1} E 1) →
+        ∃ L R Li Ri Φ₁ Ψ₁,
+          And (Eq.{max (uA + 1) (u_1 + 1)} (HMul.hMul.{max uA u_1, max uA u_1, max uA u_1} L Li) 1)
+            (And (Eq.{max (uA + 1) (u_1 + 1)} (HMul.hMul.{max uA u_1, max uA u_1, max uA u_1} Li L) 1)
+              (And (Eq.{max (uA + 1) (u_1 + 1)} (HMul.hMul.{max uA u_1, max uA u_1, max uA u_1} R Ri) 1)
+                (And (Eq.{max (uA + 1) (u_1 + 1)} (HMul.hMul.{max uA u_1, max uA u_1, max uA u_1} Ri R) 1)
+                  (And
+                    (Eq.{max (uA + 1) (u_1 + 1)}
+                      (HMul.hMul.{max uA u_1, max uA u_1, max uA u_1}
+                        (HMul.hMul.{max uA u_1, max uA u_1, max uA u_1} L Φ) R)
+                      (Matrix.fromBlocks.{u_1, 0, u_1, 0, uA} 1 0 0 Φ₁))
+                    (And
+                      (Eq.{max (uA + 1) (u_1 + 1)}
+                        (HMul.hMul.{max uA u_1, max uA u_1, max uA u_1}
+                          (HMul.hMul.{max uA u_1, max uA u_1, max uA u_1} Ri Ψ) Li)
+                        (Matrix.fromBlocks.{u_1, 0, u_1, 0, uA} (HSMul.hSMul.{uA, max uA u_1, max uA u_1} E 1) 0 0 Ψ₁))
+                      (And (Eq.{uA + 1} (HMul.hMul.{uA, uA, uA} Φ₁ Ψ₁) (HSMul.hSMul.{uA, uA, uA} E 1))
+                        (Eq.{uA + 1} (HMul.hMul.{uA, uA, uA} Ψ₁ Φ₁) (HSMul.hSMul.{uA, uA, uA} E 1))))))))
+'VasiuICM.matrixFactorization_unitPivot_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 93.7ms
+	import 1.18s
+	initialization 28.5ms
+	interpretation 129ms
+	linting 0.483ms
+	parsing 0.102ms

@@ -1,0 +1,41 @@
+import took 1.43s
+VasiuICM.principalWindow_exists_rangeRoundTrip.{uA, uL, uT, uI} (A : Type uA) (L : Type uL) (T : Type uT)
+  [CommRing.{uA} A] [AddCommGroup.{uL} L] [Module.{uA, uL} A L] [AddCommGroup.{uT} T] [Module.{uA, uT} A T] (E : A)
+  (σ : RingHom.{uA, uA} A A) (hE : IsSMulRegular.{uA, uT} T E)
+  (O : VasiuICM.PrincipalNormalOperators.{uA, uL, uT} A L T E σ) (ι : Type uI)
+  (b : Module.Basis.{uI, uA, max uT uL} ι A (Prod.{uL, uT} L T)) [Finite.{uI + 1} ι] :
+  have Ulin := VasiuICM.principalNormalRepresentationLinearEquiv.{uA, uL, uT, uI} A L T E σ hE O b;
+  let j := VasiuICM.principalNormalMap.{uA, uL, uT} A L T E;
+  have c :=
+    LinearMap.prodMap.{uA, uL, uT, uL, uT} (HSMul.hSMul.{uA, uL, uL} E LinearMap.id.{uA, uL}) LinearMap.id.{uA, uT};
+  have φ := ↑(LinearEquiv.symm.{uA, uA, max (max uA uL) uT, max uL uT} Ulin) ∘ₗ j;
+  have ψ := c ∘ₗ ↑Ulin;
+  ∃ h Drev Frev,
+    And
+      (∀ (q : ↥(LinearMap.range.{uA, uA, max uL uT, max (max uA uL) uT} φ)),
+        Eq.{max (uL + 1) (uT + 1)} (↑(h q)) (Ulin ↑q))
+      (And
+        (∀ (v : Prod.{uL, uT} L T),
+          Eq.{max (max (uA + 1) (uL + 1)) (uT + 1)}
+            (Drev ((LinearMap.rangeRestrict.{uA, uA, max uL uT, max (max uA uL) uT} φ) v))
+            (VasiuICM.ringHomTensorTmul.{uA, uA, max uT uL} A A σ (Prod.{uL, uT} L T) 1 v))
+        (And
+          (∀ (z : VasiuICM.ringHomTensorCarrier.{uA, uA, max uT uL} A A σ (Prod.{uL, uT} L T)),
+            Eq.{max (max (uA + 1) (uL + 1)) (uT + 1)} (Frev z)
+              (VasiuICM.ringHomTensorTmul.{uA, uA, max uT uL} A A σ (Prod.{uL, uT} L T) 1 (ψ z)))
+          (And
+            (∀ (q : ↥(LinearMap.range.{uA, uA, max uL uT, max (max uA uL) uT} φ)),
+              Eq.{max (uL + 1) (uT + 1)} (Ulin (Drev q))
+                ((VasiuICM.PrincipalNormalOperators.divided.{uA, uL, uT} O) (h q)))
+            (∀ (z : VasiuICM.ringHomTensorCarrier.{uA, uA, max uT uL} A A σ (Prod.{uL, uT} L T)),
+              Eq.{max (uL + 1) (uT + 1)} (Ulin (Frev z))
+                ((VasiuICM.PrincipalNormalOperators.frobenius.{uA, uL, uT} O) (Ulin z))))))
+'VasiuICM.principalWindow_exists_rangeRoundTrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 270ms
+cumulative profiling times:
+	elaboration 270ms
+	import 1.43s
+	initialization 34.5ms
+	interpretation 155ms
+	linting 0.489ms
+	parsing 0.106ms

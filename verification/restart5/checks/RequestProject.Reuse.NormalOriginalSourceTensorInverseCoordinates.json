@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.NormalOriginalSourceTensorInverseCoordinates",
+  "start_utc": "2026-11-04T04:17:44.712250+00:00",
+  "source_sha256": "fbf4ae67c50140e2c28e6fa3f4c0a00e93e7a5dcd75bb2e2d01bbdc21ec12915",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorInverseCoordinates.olean",
+    "RequestProject/Reuse/NormalOriginalSourceTensorInverseCoordinates.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.NormalOriginalSourceTensorHodgeCompatibility": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeCompatibility.olean",
+        "bytes": 112928,
+        "sha256": "f93ea8b3afa30080478caaf9681ae980e2a12b56c423786db42a4cfc7e5c9a7d"
+      }
+    ],
+    "RequestProject.Reuse.NormalCoordinateMorphismSquares": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateMorphismSquares.olean",
+        "bytes": 605008,
+        "sha256": "dfc859b598984a4f9e34b34fd300bab9270dc0d451b40480cdc58fec7044c937"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T04:17:46.941073+00:00",
+  "log_sha256": "eee3b2f773d500a77c8dc5bc88b359a4535d9dcb569646d60e009dad1ea46e36",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorInverseCoordinates.olean",
+      "bytes": 181704,
+      "sha256": "990ed6b5b74230f0736a0606df69f17e7137690b01cc1f4e43ecdbc9d2ff4471"
+    }
+  ]
+}

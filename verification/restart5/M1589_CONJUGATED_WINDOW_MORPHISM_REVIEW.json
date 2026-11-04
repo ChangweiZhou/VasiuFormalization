@@ -1,0 +1,145 @@
+{
+  "milestone": "M1589",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/BreuilConjugatedWindowMorphismLift.lean",
+  "source_sha256": "964375e6d7eae951ebd6e527ac525d9899cd0e005cc41bf27e51f12aff324aa8",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BreuilConjugatedWindowMorphismLift.json",
+      "receipt_sha256": "f69ac5747eefecafa2300eb24e3903620b1b00d32ed31a31885c2153ed08ea19",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/BreuilConjugatedWindowMorphismLift.lean",
+      "source_sha256": "964375e6d7eae951ebd6e527ac525d9899cd0e005cc41bf27e51f12aff324aa8",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BreuilConjugatedWindowMorphismLift.log",
+      "log_sha256": "244717c0f2fe1497b8a8e335b0d6878931e7127b2f891b7d5487865ac7af513c",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T14:26:18.282915+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilConjugatedWindowMorphismLift.olean",
+          "bytes": 555416,
+          "sha256": "c805adab843efae4b9f8114b6a1dd40018c156676794f4b153ae3e914573b4bc"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.BreuilRangeWindowFullness": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilRangeWindowFullness.olean",
+            "bytes": 219720,
+            "sha256": "71a2c57a169095c0f0ce74b788c948cd0ca3ece64ceaed4a1af54f878d28f84a"
+          }
+        ],
+        "RequestProject.Reuse.BreuilRangeRestrictionFunctorial": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilRangeRestrictionFunctorial.olean",
+            "bytes": 314744,
+            "sha256": "8c66f77a2ac6293b43258e38c10a58c1740415034de213b87b39540454df2950"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/BreuilConjugatedWindowMorphismLift.olean",
+        "RequestProject/Reuse/BreuilConjugatedWindowMorphismLift.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/breuil-conjugated-window-morphism-lift-independent-20261104T142618Z.json",
+      "receipt_sha256": "acb5b4f0cb2243f355ab1e705ea572b85450fd9dda674d104fc7e96ab34760aa",
+      "source": "/tmp/vasiu-arithmetic-base/BreuilConjugatedWindowMorphismLiftIndependent.lean",
+      "source_sha256": "7e55469bf61e2a111fdc3c13d9c9649235c92d8bd627cc4e8ac0c9ca3f87321a",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/breuil-conjugated-window-morphism-lift-independent-20261104T142618Z.log",
+      "log_sha256": "1053fb326e94df0247983e0d032ea14e3e65e67ad814f2184e391e6bd2d0bf56",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T14:26:19.802888+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/BreuilConjugatedWindowMorphismLiftIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/breuil-conjugated-window-morphism-lift-original-consumer-20261104T142619Z.json",
+      "receipt_sha256": "1ac611d21d9c2bbbe6d5d79b09cc85fe093e26e2608c5783c3c11b9652c19a1f",
+      "source": "/tmp/vasiu-arithmetic-base/BreuilConjugatedWindowMorphismLiftOriginalTypeConsumer.lean",
+      "source_sha256": "229c810d3f5bce8ed4b8c3562d7136cca6aaeb3846b42659ffb60e3f67e4ca02",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/breuil-conjugated-window-morphism-lift-original-consumer-20261104T142619Z.log",
+      "log_sha256": "3dc62f76230e214e6a9a4907f0a7b7ecf33876b117de92c18992606bed405fe6",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T14:26:21.687273+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/BreuilConjugatedWindowMorphismLiftOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "VasiuICM.breuilWindowComparison_existsUnique_originalMorphism",
+  "universes": [
+    "uA",
+    "uV",
+    "uW",
+    "uP",
+    "uR"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/BreuilConjugatedWindowMorphismLiftOriginalTypeConsumer.lean",
+  "consumer_sha256": "229c810d3f5bce8ed4b8c3562d7136cca6aaeb3846b42659ffb60e3f67e4ca02",
+  "consumer_unchanged": true,
+  "full_original_type_verified": true,
+  "repair_audit": "/tmp/vasiu-arithmetic-base/BreuilConjugatedWindowMorphismLiftExistsUniqueGroupingAudit.json",
+  "repair_audit_sha256": "e0ac0d2918222eb3975751748062290220e9be4cb2338bb997a2cdb84df45ff4",
+  "archived_repair_audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1589_EXISTS_UNIQUE_GROUPING_AUDIT.json",
+  "archived_repair_audit_sha256": "e0ac0d2918222eb3975751748062290220e9be4cb2338bb997a2cdb84df45ff4",
+  "repair": "Only ExistsUnique obtain-pattern grouping changed to separate conjunctive predicate from uniqueness function. Exact reversal to retained failed source; no statement change.",
+  "inputs": "Commutative ring, endomorphism, independent V/W and original ambient P/R; actual phi1/phi2 and divided maps; ambient and Hodge equivalences B1/B2,H1/H2 with coe and divided compatibility; target phi2 injectivity and pure D readbacks. Original g,gQ preserve coe and divided operators.",
+  "derived_compatibility": "Construct g0=B2.symm g B1 and h0=H2.symm gQ H1. Prove h0 coe equality, g0 D1=D2 h0, range preservation and arbitrary-target-subtype D compatibility. None assumed as new hypotheses.",
+  "fullness": "Checked M1582 recovers unique f with literal tensorMap f=g0 and original phi square. No tensor-form premise or supplied f.",
+  "naturality": "Derives B2 tensorMap(f)=g B1 and H2 canonicalRangeRestriction(f)=gQ H1, for every proof of the original phi square. These desired f squares are outputs.",
+  "uniqueness": "Any f satisfying enlarged output predicate is unique by M1582 uniqueness using its tensor equality and phi square.",
+  "actual_discharge_gap": "Actual original weak-window application still must instantiate all B/H, pure-readback and target-injectivity inputs from the SAME checked object tuples. This generic theorem does not select those tuples or discharge full-S object hypotheses.",
+  "not_claimed": [
+    "Actual same-family naturality endpoint",
+    "Identity/composition of recovered lifts",
+    "Category equivalence",
+    "Group realization"
+  ],
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "failed_initial_source_preserved": true,
+  "audit": "Read-only exact source/receipt/log/compiler/artifact/direct-dependency hashes, unchanged full-Type consumer, five independent universes/std3 and proof-only grouping reversal. No compilation/source edits."
+}

@@ -1,0 +1,19 @@
+import took 1.13s
+VasiuICM.normalOriginalSourceTensorBasis.{uA, uB, uL, uT, uP} (A : Type uA) (B : Type uB) [CommRing A] [CommRing B]
+  (f : A →+* B) (l : Type uL) (t : Type uT) [Fintype l] [Fintype t] (P : Type uP) [AddCommGroup P] [Module A P]
+  (e : ((l → A) × (t → A)) ≃ₗ[A] P) : Module.Basis (l ⊕ t) B (VasiuICM.ringHomTensorCarrier A B f P)
+'VasiuICM.normalOriginalSourceTensorBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 142ms
+VasiuICM.normalOriginalSourceTensor_finite_free.{uA, uB, uL, uT, uP} (A : Type uA) (B : Type uB) [CommRing A]
+  [CommRing B] (f : A →+* B) (l : Type uL) (t : Type uT) [Fintype l] [Fintype t] (P : Type uP) [AddCommGroup P]
+  [Module A P] (e : ((l → A) × (t → A)) ≃ₗ[A] P) :
+  Module.Finite B (VasiuICM.ringHomTensorCarrier A B f P) ∧ Module.Free B (VasiuICM.ringHomTensorCarrier A B f P)
+'VasiuICM.normalOriginalSourceTensor_finite_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 150ms
+cumulative profiling times:
+	elaboration 292ms
+	import 1.13s
+	initialization 28.6ms
+	interpretation 130ms
+	linting 0.644ms
+	parsing 0.17ms

@@ -1,0 +1,93 @@
+{
+  "milestone": "M1521",
+  "status": "PASS_ALL_THREE_GATES_TWO_DEFINITIONS_ONLY",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetEnlargedNormalTypedOperators.lean",
+  "source_sha256": "ba2e9a1100347403000f1156c175aa92432f6b021b01a8b24fc28009fbe3ba46",
+  "ta_matches_production": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedNormalTypedOperators.json",
+      "receipt_sha256": "2bb87c37c28afead6642d93af62e765b61cb2c4813f790b74a2b283ef073ef08",
+      "source_sha256": "ba2e9a1100347403000f1156c175aa92432f6b021b01a8b24fc28009fbe3ba46",
+      "log_sha256": "214714487dd6f1d5c100947022037f67432dc93af7acfc6f8127ab07f5ec1ca2",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T03:29:07.244476+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedNormalTypedOperators.olean",
+          "bytes": 245752,
+          "sha256": "b6e292b62debd3648bf921ac0efe3deafef8cc8243daa4e95d4ccb8f37919346"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.IdealNormalSubmoduleOperators": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalSubmoduleOperators.olean",
+            "bytes": 487080,
+            "sha256": "3ea6b8181830e90432fb2494069864ea7b03366b2ae7b188c19ba832be67c401"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedGenerator": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedGenerator.olean",
+            "bytes": 594824,
+            "sha256": "716f2aa3c11fcd998d2f1db636a322d9ee9c4c5c7813d868417e497a0ec38a7d"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedNormalTypedOperators-independent-20261104T032907Z.json",
+      "receipt_sha256": "c200a1dc91e88357aca5728fa0d656995f024946d935d9ea0e4aa9c9706355a8",
+      "source_sha256": "601b124de3c22459335dde4c6c5a258ab2ac077633261ae0ef266b5719e35cb6",
+      "log_sha256": "dcce8af1738494d3dfa9ff589537f7e6d5eb38383e558d1878c3d0e6e0ec365c",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T03:29:10.383096+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedNormalTypedOperators-original-consumer-20261104T032910Z.json",
+      "receipt_sha256": "a16ac4f9053034d4d19669f77a2b42b9bd5dcf31eea7ac59c5c523def734f90b",
+      "source_sha256": "4b40108eaea39fe334298ecc230d05b376e79ccedd4f95e7163cfb977c88f8bc",
+      "log_sha256": "f1052a8f7ed71818dabc95baa4f8e2aa36f08cdb012e4776523b405076cc1892",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T03:29:14.428588+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declarations": [
+    "wittFiniteTargetEnlargedNormalDivided",
+    "wittFiniteTargetEnlargedNormalFrobenius"
+  ],
+  "independent_universes": [
+    "uK",
+    "uL",
+    "uT"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_two_definition_consumer_unchanged_sha256": "4b40108eaea39fe334298ecc230d05b376e79ccedd4f95e7163cfb977c88f8bc",
+  "original_declaration_prefix_byte_identical": true,
+  "scope": "Typed actual enlarged upper normal divided and Frobenius operators with exact original carrier/Hodge action signatures.",
+  "definitions": "Bodies are original idealNormalSubmoduleDivided and idealNormalFrobenius expressions, not conjugated or replaced actions.",
+  "indices": "Arbitrary independently-universed finite l/t, not only Fin ranks.",
+  "not_promoted": [
+    "Original four-declaration alias module",
+    "Named D_eq/F_eq exports",
+    "Failed fixed-normal chosen comparison endpoint"
+  ],
+  "four_declaration_status": "Unresolved export; two definitions accepted separately. Prefix3 interrupted without terminal receipt, not counted as timeout.",
+  "metadata_exclusion": false,
+  "caps_unchanged": true,
+  "reviewer_compiled": false,
+  "remaining": [
+    "Original fixed-normal chosen comparison consumer",
+    "Selected-lift comparison",
+    "Group association/classification"
+  ]
+}

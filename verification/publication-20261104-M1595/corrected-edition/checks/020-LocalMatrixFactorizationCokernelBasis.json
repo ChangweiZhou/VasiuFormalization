@@ -1,0 +1,67 @@
+{
+  "start_utc": "2026-11-04T15:24:01.204622+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/sources/RequestProject/Reuse/LocalMatrixFactorizationCokernelBasis.lean",
+  "source_sha256": "82d323fdf91992c8c3c5b8e036f0dcf80ccda2e6fafebaa3862d7d65d3dfc569",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/LocalMatrixFactorizationCokernelBasis.olean",
+    "RequestProject/Reuse/LocalMatrixFactorizationCokernelBasis.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.LocalMatrixFactorizationUnitRow": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/LocalMatrixFactorizationUnitRow.olean",
+      "sha256": "24233d30e5b323ee4a5d947ebdd2d1561ef941350140910dd34b46967f4b7cba"
+    },
+    "RequestProject.Reuse.MatrixFactorizationUnitPivot": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/MatrixFactorizationUnitPivot.olean",
+      "sha256": "ed1c37d4f3f12d5ff7b73483a1074840fd96a21e935113d07612e54cb34842e1"
+    },
+    "RequestProject.Reuse.MatrixIndependentChangeCokernel": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/MatrixIndependentChangeCokernel.olean",
+      "sha256": "ca327d7b5c540dde490574de4843531e28026811b6192fe77837faa95e375901"
+    },
+    "RequestProject.Reuse.MatrixBlockCokernelSplitting": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/MatrixBlockCokernelSplitting.olean",
+      "sha256": "fb7fd69bcc6faf3624c951c7de58c6a6ad10c3c932d2a836f9efafbb63c13134"
+    },
+    "RequestProject.Reuse.MatrixPivotReindexCokernel": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/MatrixPivotReindexCokernel.olean",
+      "sha256": "b23fb51354c594d3fef0e10fdad5435b994cda251d385b05394b6de7aad1d16c"
+    },
+    "Mathlib.Algebra.Module.Torsion.Basic": {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean",
+      "sha256": "04eadca348aa402a2d24ec6b1c1baf6216c175c3e8d102806d555df516358756"
+    },
+    "Mathlib.LinearAlgebra.StdBasis": {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.olean",
+      "sha256": "f49ef2e070bf233fab249316fb2e4d6c2add34eabacd218a0d5b60416383a265"
+    },
+    "Mathlib.LinearAlgebra.FreeModule.Finite.Basic": {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.olean",
+      "sha256": "869373d85d33521575357c295a7c1ffbb7aa258db4cee08924a0ccc56536b214"
+    }
+  },
+  "kind": "named",
+  "purpose": "User-requested obsolete-comment removal, unchanged code tokens",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T15:24:04.172826+00:00",
+  "log_sha256": "37bbe2229efaf0d635bf0721d62ce5a012c51dca536a414af8ca47bf9c65847d",
+  "artifacts": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/LocalMatrixFactorizationCokernelBasis.olean",
+      "sha256": "1d463770c9aa0d01a8e6ee3523a0216f060e10778aa97f9eaf2c20dc0c1d2836",
+      "bytes": 876232
+    }
+  ]
+}

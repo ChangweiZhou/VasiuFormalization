@@ -1,0 +1,3 @@
+# M1480 — Original morphism pairs
+
+For original downstairs objects and genuine operator-compatible morphisms, the exact original reduction squares determine a unique upstairs ambient/Hodge pair with both D/F laws and ambient/Hodge reduction readbacks. Native actions and independent universes are retained. Ordinary named export, independent standard-axiom inventory and unchanged original-type consumer passed. Earlier section-boundary timeouts and the rejected shared-universe rewrite remain separate history; diagnostics alone were not acceptance. No group association or full classification is claimed. Private beyond cutoff M1460.

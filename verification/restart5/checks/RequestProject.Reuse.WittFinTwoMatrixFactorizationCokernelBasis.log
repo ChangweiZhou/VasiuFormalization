@@ -1,0 +1,22 @@
+import took 1.47s
+'VasiuICM.wittFinTwoMatrixFactorization_exists_nativeResidueBasis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 480ms
+cumulative profiling times:
+	.olean serialization 54.7ms
+	attribute application 0.0295ms
+	elaboration 523ms
+	fix level params 0.117ms
+	import 1.47s
+	initialization 32.4ms
+	instantiate metavars 0.308ms
+	interpretation 156ms
+	let-to-have transformation 41.1ms
+	linting 1.36ms
+	parsing 1.17ms
+	process pre-definitions 0.306ms
+	share common exprs 0.345ms
+	tactic execution 54.7ms
+	type checking 20.1ms
+	typeclass inference 206ms

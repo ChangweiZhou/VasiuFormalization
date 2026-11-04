@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittFinTwoRelationNotSquare
+set_option pp.universes true in
+#check VasiuICM.wittFinTwoRelation_not_mem_maximalIdeal_sq
+#print axioms VasiuICM.wittFinTwoRelation_not_mem_maximalIdeal_sq

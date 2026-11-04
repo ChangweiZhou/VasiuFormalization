@@ -1,0 +1,167 @@
+{
+  "milestone": "M1571",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFinTwoBreuilRangeNormalOperators.lean",
+  "source_sha256": "b30be49cc4472ee0abf437c2c77fe87fe078ba3c7e68ad332a8c3f786e56f98d",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoBreuilRangeNormalOperators.json",
+      "receipt_sha256": "41dbf840baeb10aeabf2bf497ce4110640fd34db8f74b527259307a15e7d07a0",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFinTwoBreuilRangeNormalOperators.lean",
+      "source_sha256": "b30be49cc4472ee0abf437c2c77fe87fe078ba3c7e68ad332a8c3f786e56f98d",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoBreuilRangeNormalOperators.log",
+      "log_sha256": "9a8169f149435cccd8e544383382c10056540e3b06e829956a70a94f994fc351",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:01:41.718746+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoBreuilRangeNormalOperators.olean",
+          "bytes": 1549176,
+          "sha256": "7f0fc881978d879e1d458784219a2c943cdd918a59b41d9ab932e0b5144cb5d4"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WittFinTwoBreuilRangeNormalCoordinates": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoBreuilRangeNormalCoordinates.olean",
+            "bytes": 1104688,
+            "sha256": "7f8dbcbe2a3c8c3569a6284b0ea49b2b8b2ef28a656527de1769680b41acfb34"
+          }
+        ],
+        "RequestProject.Reuse.WeakOriginalNormalOperators": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WeakOriginalNormalOperators.olean",
+            "bytes": 355488,
+            "sha256": "37b5d0c046d044b99a821d37d8227fe3e3add74987130a965b9b67ca98a06904"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFinTwoBreuilRangeNormalOperators.olean",
+        "RequestProject/Reuse/WittFinTwoBreuilRangeNormalOperators.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-range-operators-independent-20261104T130141Z.json",
+      "receipt_sha256": "19a9cc4b63fd8e13b4f665f00c1efa2d0629adc8e115ea303ec0c9762b69186a",
+      "source": "/tmp/vasiu-arithmetic-base/WittFinTwoBreuilRangeNormalOperatorsIndependent.lean",
+      "source_sha256": "2e7f0030f6522d78d88c1fc4d7a6947a336c63e54c54934cf8c55feb789d1529",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-range-operators-independent-20261104T130141Z.log",
+      "log_sha256": "851bcf5edbb4598e1d6dde0cb4bd03dd6522d2e4072a9ef0dfe371ab06c0c13a",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:01:44.351539+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFinTwoBreuilRangeNormalOperatorsIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-range-operators-original-consumer-20261104T130144Z.json",
+      "receipt_sha256": "2cda82116165bd5c1bd838874916a5e3e4a8a033c719dc66bc4182eff84b754e",
+      "source": "/tmp/vasiu-arithmetic-base/WittFinTwoBreuilRangeNormalOperatorsOriginalTypeConsumer.lean",
+      "source_sha256": "94987cd4939f563eb67facad5616e7d0df4bc315f0fe1d6744b8c55ebc4f70e8",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-range-operators-original-consumer-20261104T130144Z.log",
+      "log_sha256": "fb02c700345f42624a70c03e75e11271291073df8b1613e4bd8f348a4ab64d65",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:01:46.978144+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFinTwoBreuilRangeNormalOperatorsOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "VasiuICM.wittFinTwoBreuil_exists_rangeNormalOperators",
+  "universes": [
+    "uK",
+    "uQ",
+    "uI"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/WittFinTwoBreuilRangeNormalOperatorsOriginalTypeConsumer.lean",
+  "consumer_sha256": "94987cd4939f563eb67facad5616e7d0df4bc315f0fe1d6744b8c55ebc4f70e8",
+  "consumer_unchanged": true,
+  "full_original_type_verified": true,
+  "draft_audit": "/tmp/vasiu-arithmetic-base/WittFinTwoBreuilRangeNormalOperatorsAuditUncompiled.json",
+  "draft_audit_sha256": "3a4dc3f0570753fb6e792ef011f06e07c34cd919ae03c877709b876cdc299d7c",
+  "source_dependencies": [
+    {
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFinTwoBreuilRangeNormalCoordinates.lean",
+      "sha256": "66bb9ac241f75528c1fc48cb66161066da9b2b1a26fdeea649903acf02bcf0a4"
+    },
+    {
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WeakOriginalNormalOperators.lean",
+      "sha256": "20240aa80765f2d4542ee3c254ecbc690e9367d7c88359782b1684779ebccc8f"
+    },
+    {
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalCoordinateOperatorTransport.lean",
+      "sha256": "4a21f50ee29d9ddc06f3d50d6cd1afa348ee30d7314be643f684df8a9fc64d35"
+    },
+    {
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealNormalGivenOperatorsRecovery.lean",
+      "sha256": "812a06ddc5af06d4552fc6a160065c1b34335e86a49ec5be9a3e5999b459230e"
+    },
+    {
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFinTwoDividedFrobenius.lean",
+      "sha256": "4fbdb88982fb0580b05d7477f0be43abf992cbac85aadd0f671c55f802a4d3cc"
+    }
+  ],
+  "inputs": "Prime p, perfect characteristic-p field k, full S=W(k)[[X0,X1]], E=p-X0, actual Witt Frobenius sigma; independent Q with finite basis indexed by independent type; actual phi:Q -> native sigma-tensor Q and actual quotient E-torsion. No extra normal-form or operator-square hypothesis.",
+  "same_tuple": "M1570 is invoked once to produce psi,D,F,hIP,ht.module alignment,r,s,e,hc. All are retained. U is derived on exactly those coordinates, not a second coordinate choice.",
+  "construction": "D0 and F0 are normalCoordinateDivided/Frobenius from actual D/F. normalCoordinateOperators_ideal_action and normalCoordinateDivided_span discharge recovery conditions. idealNormalGivenAutomorphism constructs U; idealNormalGivenOperators_recover and original coordinate readbacks prove the two output squares.",
+  "frame": "theta=sigma(E), not p. Actual wittFinTwoDividedFrobenius_relation and generator supply scalar relation and divided generator value one.",
+  "outputs": [
+    "Actual original D and F generator readbacks retained.",
+    "Principal ideal action and span generation retained.",
+    "Actual H=range phi containment and equality of native ht.module with originalSubmoduleQuotientModule retained.",
+    "Same e identifies H with literal ideal-normal inclusion image.",
+    "Recovered U gives divided readback through normalCoordinateSubmoduleEquiv and Frobenius readback through e."
+  ],
+  "native_actions": "No replaced module action or quotient carrier; native tensor and H subtype actions are unchanged.",
+  "remaining_gaps": [
+    "Identification of forward Breuil construction from recovered normal window with original phi.",
+    "Reverse/forward functor inverse and choice-independence laws.",
+    "Group/Dieudonne association or realization."
+  ],
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "audit": "Read-only verification of exact source, consumer, independent inventory, compiler, logs, output artifacts and direct dependency hashes; no compiler/source edits."
+}

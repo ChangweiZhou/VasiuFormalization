@@ -1,0 +1,409 @@
+{
+  "milestone": "M1568",
+  "status": "PASS_INDEPENDENT_REVIEW_FREEZE_READY",
+  "named_gate": {
+    "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoBreuilCokernelResidueBasis.json",
+    "receipt_sha256": "abd0cf5b9e693d472243d4879dc21fe54557ab584909895f5500b2de651319a4",
+    "exit_code": 0,
+    "finish_utc": "2026-11-04T12:37:23.646263+00:00",
+    "source_sha256": "3f6b462e410f94412f96764a5f8e9e21420e21496465f159f58d3798c3790652",
+    "source_matches": true,
+    "log_sha256": "380e69788f2790c43adbbe1ec4cc7721d6b0fde129fd23e6c413c9ddb34a1e70",
+    "log_matches": true,
+    "artifacts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoBreuilCokernelResidueBasis.olean",
+        "bytes": 77592,
+        "sha256": "7d25bd5cdebbff91ac23771e6f5e28be71812e7c7a2189d9b61547f761fa3a46",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ],
+    "direct_dependencies": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalBreuilCokernelResidueBasis.olean",
+        "bytes": 453752,
+        "sha256": "339aaad7243658f6d9da82edba5197371daa719afa251a1b011217cac050f4e6",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoRelationNotSquare.olean",
+        "bytes": 175560,
+        "sha256": "d2572319d6f647873837231c3b268e51b5fbd7c5b8bdd5df7e1404fa07145397",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ]
+  },
+  "focused_gates": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-cokernel-basis-independent-20261104T123723Z.json",
+      "receipt_sha256": "3775c9f9c684458f670a8329d746d5b40221fed10c5b7c85442be5f8775b10da",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:37:25.922047+00:00",
+      "source_sha256": "838924da8c5769cf32721b8b99d9dd5a46aff0f89e4765f42d7f0388d3d986e6",
+      "source_matches": true,
+      "log_sha256": "f5b04a4a8baba6b558fc190cfd4760ae8c03d5faba3d33916e3d731c65072ecf",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-cokernel-basis-original-consumer-20261104T123725Z.json",
+      "receipt_sha256": "93be2bf2ba54d2932fd9fa511a2b48db3151e6c02f170053e936a40d84810a65",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:37:27.857640+00:00",
+      "source_sha256": "0a566f7bf9c712aed4a89b4b2b10deef59c1ef1816b0ca83f68715368966373d",
+      "source_matches": true,
+      "log_sha256": "279ecf8ed5ca11eca293f070c2e34d6e9c7193ba2d7f27221a8ef272eac882a7",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    }
+  ],
+  "compiler_hash_checks": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoBreuilCokernelResidueBasis.json",
+      "compiler_path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-cokernel-basis-independent-20261104T123723Z.json",
+      "compiler_path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-cokernel-basis-original-consumer-20261104T123725Z.json",
+      "compiler_path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    }
+  ],
+  "fresh_donor_receipts": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.LocalBreuilCokernelResidueBasis.json",
+      "receipt_sha256": "24c0732fc1d76d0acfbe3e8e4353c467d5fcc5f37999000982afc4c28c9e535a",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:33:30.211648+00:00",
+      "source_sha256": "795e988c77ab9bac8616957f1f27b1f71457896868923d5b9df391a08728e78c",
+      "source_matches": true,
+      "log_sha256": "1430cfe2c149d05ec6101673f516f993d17354566fe93a51651020ea69f3c677",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalBreuilCokernelResidueBasis.olean",
+          "bytes": 453752,
+          "sha256": "339aaad7243658f6d9da82edba5197371daa719afa251a1b011217cac050f4e6",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilCokernelReversePair.olean",
+          "bytes": 241312,
+          "sha256": "c60b64176956fa9d92d238f89592c15fa19f2b3bf08445002e660b8c2603df35",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalMatrixFactorizationCokernelBasis.olean",
+          "bytes": 876296,
+          "sha256": "8d6e976d7145542977c8228e080046c74d7f2bf557499c8784be5b1c30b24f02",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoRelationNotSquare.json",
+      "receipt_sha256": "fedf9fcf6fe80f1748f71f84cb4dcfe895e8e124a24a7585378c1a6c9717a233",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T11:46:22.157068+00:00",
+      "source_sha256": "d20cddf4b0955627d418c565a2ae8ebe85d617a2fc9a5c6a5bc0bb40391c967c",
+      "source_matches": true,
+      "log_sha256": "93c03c3fb29aa49851f7ea681d0a07a9efeb63c5739574d920b4839977d92ddb",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoRelationNotSquare.olean",
+          "bytes": 175560,
+          "sha256": "d2572319d6f647873837231c3b268e51b5fbd7c5b8bdd5df7e1404fa07145397",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoDividedFrobenius.olean",
+          "bytes": 432248,
+          "sha256": "95a16a02d51f040702ffa0e735c733702178e4e3726ed5fdd70d68446077d256",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/PowerSeriesVariableIdealOrder.olean",
+          "bytes": 124160,
+          "sha256": "d264eac90eee91141595e84a93befcbb37fe6254770e5f81dd088cd704c8e667",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoDividedFrobenius.json",
+      "receipt_sha256": "5d892256b0f3372a7234e5f0845a78048858ea29d3b73c7e7612c2959d5b073b",
+      "exit_code": 0,
+      "finish_utc": "2026-11-03T05:19:33.207367+00:00",
+      "source_sha256": "4fbdb88982fb0580b05d7477f0be43abf992cbac85aadd0f671c55f802a4d3cc",
+      "source_matches": true,
+      "log_sha256": "8459b57d6b1366d214d23e760ac2a31432d3f7a7e5f645d2d754e619b8637255",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoDividedFrobenius.olean",
+          "bytes": 432248,
+          "sha256": "95a16a02d51f040702ffa0e735c733702178e4e3726ed5fdd70d68446077d256",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/PrincipalDividedFrobenius.olean",
+          "bytes": 115040,
+          "sha256": "ec0454198edf45ce92aafdbc2360f0b0d623e609bf50c454d780076b7d912977",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittPowerSeriesFrobeniusReduction.olean",
+          "bytes": 302192,
+          "sha256": "bb2ff698e7b448e6b3472b70a2630787db2d225a1777e4fae3e0f5fa94862a48",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NYLLPowerSeriesComplete.olean",
+          "bytes": 1040016,
+          "sha256": "f7f63b5415a52dff8725ce14c9165b7987636fc352ce92211a6e5c166382d373",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.ilean",
+          "bytes": 14688,
+          "sha256": "7a9420c62aa49d684b4edaa73f0b751fae47170bf37f09ce80d09c0814354adb",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.ilean.hash",
+          "bytes": 16,
+          "sha256": "2c6a3717bbee1986865cd2a6c0f95a2f830f1346755a3dd81a3056b2604e49cd",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.ir",
+          "bytes": 28128,
+          "sha256": "292a52d65ae1d8d301ec910ad91a562b99e759626a9822b9e8109c792374b288",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.ir.hash",
+          "bytes": 16,
+          "sha256": "4107908d94f0aacd767efcdb968a56c51038589df94e6494d953c18fdb29ea93",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.olean",
+          "bytes": 132280,
+          "sha256": "5f140e7aee50a679629be9bb7aad14297de31b1a5aa349cd9dcfba10c5f0e534",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.olean.hash",
+          "bytes": 16,
+          "sha256": "af5b2bb9ea7c2f038fb120aa9d88e296233339cd75f451959e847f89c4f7936c",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.olean.private",
+          "bytes": 401952,
+          "sha256": "ee7c48a627010211daca0b66a419e752012b009b4c9a2f20760b674eed03b730",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.olean.private.hash",
+          "bytes": 16,
+          "sha256": "f6d1ccb8dff3455dfe6ae6885ee8e9db8f5da553b523f3ef531d76ceb5d82c0d",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.olean.server",
+          "bytes": 6096,
+          "sha256": "d7838493b92184ce53f0d60431159451f0e972380615903a786d8b70220d9c4d",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.olean.server.hash",
+          "bytes": 16,
+          "sha256": "6a3c1a53235b46cdd5369cb282d9fec76e1132a063ee65d0832d6407245432df",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.trace",
+          "bytes": 247,
+          "sha256": "f78bce61b1f54bf7c0675872882244ee88e173dd6b93a14049e28e4de26de64a",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.ilean",
+          "bytes": 23583,
+          "sha256": "02cc409eb6715db0680fd47cc805042f006d070135739fda6bd9cb425f0e8d26",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.ilean.hash",
+          "bytes": 16,
+          "sha256": "87d1ad495a714b7a41aa99c12b941359caaeb902ca5b92b72206e824ef74f8df",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.ir",
+          "bytes": 1400,
+          "sha256": "86a5d0857bed523057e2d99fc3e97393a24169f6440971f675b9286d3b162373",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.ir.hash",
+          "bytes": 16,
+          "sha256": "c52097a32b13633ccddbe61491038496a4a6021b76f747cbf81dcb62fcefa034",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.olean",
+          "bytes": 73368,
+          "sha256": "12bd0bf46510dbc5b6103c8aaa13219bfe8cbb895a1e5dfff1ec678dfd182e9a",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.olean.hash",
+          "bytes": 16,
+          "sha256": "c844c67feaa39ce3be29aa135f2e7d245216047ced1afbb0bc3be7fd1fcc8ca3",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.olean.private",
+          "bytes": 253544,
+          "sha256": "aca979ac13f84b61fa42c8263b394ce814b1e9bd937fda62019d58f7245c2800",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.olean.private.hash",
+          "bytes": 16,
+          "sha256": "e5f8ea1875902be1a235b90639846a6c328146be7e55b085a68ba0b9dcc75e71",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.olean.server",
+          "bytes": 6064,
+          "sha256": "6a8a408177c4996bf4f38762bd28ecb462f674b6cfd46d8db7a0bb828b004ba1",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.olean.server.hash",
+          "bytes": 16,
+          "sha256": "7b6eb2468bfe2df431f8981379af0a7a1863a41496338352795feb1533ae13de",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPowerSeries/NoZeroDivisors.trace",
+          "bytes": 247,
+          "sha256": "958075754067504d4da6137d9f65987e3da67e19109fcb46ff13b6147fa1adeb",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    }
+  ],
+  "initial_source_consumer_probe_unchanged": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittFinTwoBreuilCokernelResidueBasis.lean",
+      "sha256": "3f6b462e410f94412f96764a5f8e9e21420e21496465f159f58d3798c3790652"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittFinTwoBreuilCokernelResidueBasisOriginalTypeConsumer.lean",
+      "sha256": "0a566f7bf9c712aed4a89b4b2b10deef59c1ef1816b0ca83f68715368966373d"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittFinTwoBreuilCokernelResidueBasisIndependent.lean",
+      "sha256": "838924da8c5769cf32721b8b99d9dd5a46aff0f89e4765f42d7f0388d3d986e6"
+    }
+  ],
+  "universes": "Independent compiled probe explicitly reports uK,uQ,uI, matching arbitrary coefficient field, original module Q and original finite basis index. No universe collapse.",
+  "exact_hypotheses": [
+    "p prime",
+    "k perfect field of characteristic p",
+    "Q arbitrary AddCommGroup with S-module",
+    "iota finite, b a basis of Q over S",
+    "phi actual S-linear map Q to native Frobenius tensor target",
+    "ht:Module.IsTorsionBy S (native target/range phi) E"
+  ],
+  "actual_data": {
+    "S": "MvPowerSeries (Fin 2) (WittVector p k)",
+    "E": "(p:S)-MvPowerSeries.X(0:Fin2)",
+    "sigma": "wittPowerSeriesFrobenius 2 p k",
+    "target": "ringHomTensorCarrier S S sigma Q with ringHomTensorAddCommGroup and ringHomTensorTargetModule",
+    "residue_action": "Exactly supplied ht.module on the actual cokernel of phi; no alternate torsion witness/action."
+  },
+  "discharged": {
+    "domain": "Explicit letI:IsDomain S := wittFinTwo_isDomain p k.",
+    "locality": "Actual full power-series locality inferred by successful checked application, no supplied local-ring premise.",
+    "relation": "E=p-X0, E outside maximal-ideal square proved by current M1559 donor, no added premise.",
+    "frobenius": "Exactly wittPowerSeriesFrobenius 2 p k, not an arbitrary replacement endomorphism.",
+    "tensor": "Source Q and native ringHomTensorAddCommGroup/ringHomTensorTargetModule preserved.",
+    "residue": "Supplied ht remains binder and its exact ht.module controls result. No replacement torsion witness or scalar action."
+  },
+  "result": "Actual cokernel of arbitrary supplied Breuil map admits a Fin r basis, Module.Finite and Module.Free over S/(E). Source basis b is supplied only for Q; cokernel freeness is proved.",
+  "standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_no_sorry_or_admit": true,
+  "successful_logs_no_sorryAx": true,
+  "nonblocking_notes": [
+    "Unused binder b lint in consumer: result type does not mention b, but theorem proof uses its source-basis data.",
+    "Source retains stale UNCOMPILED draft header; new successful receipts are authoritative."
+  ],
+  "scope_limits": [
+    "No group/window realization or equivalence conclusion.",
+    "No finite-quotient-domain inference.",
+    "No rank bound claimed by this arbitrary-map specialization."
+  ],
+  "actions": "Only review JSON written in recovery notes. No compiler, production source edits or publication."
+}

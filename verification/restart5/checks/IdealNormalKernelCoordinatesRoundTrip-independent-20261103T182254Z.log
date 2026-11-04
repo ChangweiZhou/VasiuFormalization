@@ -1,0 +1,36 @@
+import took 1.75s
+VasiuICM.idealNormalKernelMapCoordinates_roundTrip.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) [CommRing A] (K : Ideal A)
+  (l : Type u_2) (t : Type u_3) (l2 : Type u_4) (t2 : Type u_5) [Fintype l] [Fintype t] [Fintype l2] [Fintype t2]
+  (d : (l → A) × (t → A) →ₗ[A] (l2 → A) × (t2 → A))
+  (hd :
+    ∀ (j : l ⊕ t) (i : l2 ⊕ t2),
+      (((Pi.basisFun A l2).prod (Pi.basisFun A t2)).repr (d (((Pi.basisFun A l).prod (Pi.basisFun A t)) j))) i ∈ K) :
+  VasiuICM.idealNormalKernelColumnMap A K l t l2 t2
+      (VasiuICM.idealNormalFeedbackColumns A K l t l2 t2
+        (VasiuICM.idealNormalKernelMapCoordinates A K l t l2 t2 d hd)) =
+    d
+'VasiuICM.idealNormalKernelMapCoordinates_roundTrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 166ms
+VasiuICM.idealNormalKernelMapCoordinates_restriction_roundTrip.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) [CommRing A]
+  (I K : Ideal A) (hKI : K ≤ I) (l : Type u_2) (t : Type u_3) (l2 : Type u_4) (t2 : Type u_5) [Fintype l] [Fintype t]
+  [Fintype l2] [Fintype t2] (d : (l → A) × (t → A) →ₗ[A] (l2 → A) × (t2 → A))
+  (hd :
+    ∀ (j : l ⊕ t) (i : l2 ⊕ t2),
+      (((Pi.basisFun A l2).prod (Pi.basisFun A t2)).repr (d (((Pi.basisFun A l).prod (Pi.basisFun A t)) j))) i ∈ K)
+  (dq : ↥(VasiuICM.idealNormalInclusion A I l t).range →ₗ[A] ↥(VasiuICM.idealNormalInclusion A I l2 t2).range)
+  (hcoe : ∀ (q : ↥(VasiuICM.idealNormalInclusion A I l t).range), ↑(dq q) = d ↑q) :
+  VasiuICM.idealNormalKernelColumnRestriction A I K hKI l t l2 t2
+      (VasiuICM.idealNormalFeedbackColumns A K l t l2 t2
+        (VasiuICM.idealNormalKernelMapCoordinates A K l t l2 t2 d hd)) =
+    dq
+'VasiuICM.idealNormalKernelMapCoordinates_restriction_roundTrip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 170ms
+cumulative profiling times:
+	elaboration 337ms
+	import 1.75s
+	initialization 41.8ms
+	interpretation 195ms
+	linting 0.725ms
+	parsing 0.43ms

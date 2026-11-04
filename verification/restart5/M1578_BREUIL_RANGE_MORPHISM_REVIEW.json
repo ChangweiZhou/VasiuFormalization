@@ -1,0 +1,160 @@
+{
+  "milestone": "M1578",
+  "status": "PASS_INDEPENDENT_REVIEW_FREEZE_READY",
+  "named_gate": {
+    "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BreuilRangeWindowMorphism.json",
+    "receipt_sha256": "e93c87d565b4e1100576eb92b72e9ebb106902763dc793d646722a8f475a37ce",
+    "exit_code": 0,
+    "finish_utc": "2026-11-04T13:33:18.865576+00:00",
+    "source_sha256": "afd03e0ed15d9831bdeae807b0b2228988951b7cc8cf12b742cee58869d35fd4",
+    "source_matches": true,
+    "log_sha256": "66cd8be37a82bd00f33881325c69ca98a94fff65f61aff8b2cdd51c74682a0c6",
+    "log_matches": true,
+    "artifacts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilRangeWindowMorphism.olean",
+        "bytes": 277320,
+        "sha256": "6523908ac28973fb6ce8acf682104382936fad893b0025727382cc56bb6cdf5c",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ],
+    "direct_dependencies": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomScalarExtensionData.olean",
+        "bytes": 138944,
+        "sha256": "89edb79ba9a776b067a51dffa853587014a5c63c304b8e8c16acedbdc6bf8595",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ]
+  },
+  "focused_gates": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/breuil-range-window-morphism-independent-20261104T133318Z.json",
+      "receipt_sha256": "497dff091906de2b47920b168681e0a0e562d7577fe447adf5b758e3eaf271a3",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:33:20.388605+00:00",
+      "source_sha256": "52bea17cbd97adad0cca68be11395c17723b6e19a19f6e5e6679f84b12e078ef",
+      "source_matches": true,
+      "log_sha256": "a8ec89b0b907b4fade8f1e30c0bc9accc210ffd8b74805cd3290f3849cebad1a",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/breuil-range-window-morphism-original-consumer-20261104T133320Z.json",
+      "receipt_sha256": "bc9a9fafe48cfb8d56d167bedb651fe5efbc65ae127419c334afe9aac2847a4c",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:33:22.153403+00:00",
+      "source_sha256": "10f089150b2263d7f5cdc3b49bfca7fdd960a2b2a287c29f7b2ff1f9cbdff7aa",
+      "source_matches": true,
+      "log_sha256": "645e76ba02d58298152899816fdc659a30ba38b7a6837bfc879f0114eb02c736",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    }
+  ],
+  "compiler_hash_checks": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BreuilRangeWindowMorphism.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/breuil-range-window-morphism-independent-20261104T133318Z.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/breuil-range-window-morphism-original-consumer-20261104T133320Z.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    }
+  ],
+  "unchanged_source_consumer_probe": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/BreuilRangeWindowMorphism.lean",
+      "sha256": "afd03e0ed15d9831bdeae807b0b2228988951b7cc8cf12b742cee58869d35fd4"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/BreuilRangeWindowMorphismOriginalTypeConsumer.lean",
+      "sha256": "10f089150b2263d7f5cdc3b49bfca7fdd960a2b2a287c29f7b2ff1f9cbdff7aa"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/BreuilRangeWindowMorphismIndependent.lean",
+      "sha256": "52bea17cbd97adad0cca68be11395c17723b6e19a19f6e5e6679f84b12e078ef"
+    }
+  ],
+  "fresh_direct_donor": {
+    "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RingHomScalarExtensionData.json",
+    "receipt_sha256": "2426e02ed528e0e9ad0d59cc8ccce20a67135b9c9a6a51dcaa263b2c23603715",
+    "exit_code": 0,
+    "finish_utc": "2026-11-03T01:06:49.165929+00:00",
+    "source_sha256": "c8659b424438aa7fd99be6a2f14368f0171ef22259cf400eeb0a63fcd90da0ce",
+    "source_matches": true,
+    "log_sha256": "71e7cccddf24e41d1d4341d88345578cf223a776601f857527d85245ceaf9314",
+    "log_matches": true,
+    "artifacts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomScalarExtensionData.olean",
+        "bytes": 138944,
+        "sha256": "89edb79ba9a776b067a51dffa853587014a5c63c304b8e8c16acedbdc6bf8595",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ],
+    "direct_dependencies": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/CanonicalScalarExtensionAction.olean",
+        "bytes": 102544,
+        "sha256": "528d64a37e39213b61a436b3c1219ba9339062c7bf427ffb1df4e02bb4b7f670",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/ScalarExtensionAnnihilators.olean",
+        "bytes": 177568,
+        "sha256": "597b6a4c78cc7bac105a097a1d0f4c7c5002fd5a65fe1ad2950001224057c992",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ]
+  },
+  "universes": "Independent uA,uQ,uR confirmed by compiled probe.",
+  "exact_inputs": [
+    "Actual native phi/psi,phiPrime/psiPrime",
+    "Target phiPrime injective, supplied by checked reverse-pair theorem for actual application",
+    "phi psi=E id and phiPrime psiPrime=E id, supplied by M1569/M1556",
+    "Native D(phi(q))=1 tensor q and F(z)=1 tensor psi(z) readbacks for both pairs, supplied by M1569",
+    "f:Q->R and original square tensorMap(f) phi=phiPrime f"
+  ],
+  "derived_results": [
+    "Companion square f psi=psiPrime tensorMap(f), by target phiPrime injectivity",
+    "Actual range morphism h with literal coercion tensorMap(f) and generator readback h(phi(q))=phiPrime(f(q))",
+    "D square tensorMap(f) D=DPrime h",
+    "F square tensorMap(f) F=FPrime tensorMap(f)"
+  ],
+  "proof_review": [
+    "Companion square proved by applying target phiPrime injectivity, rewriting original phi square, both right product identities and scalar linearity.",
+    "Range containment proven by an actual phi preimage and original phi square.",
+    "Actual h is codRestrict of tensorMap(f).comp range(phi).subtype, with definitional coercion and proved generator readback.",
+    "D square proven by choosing actual phi preimage of range element and using both D pure-tensor readbacks plus tensorMap_tmul.",
+    "F square follows from both F readbacks, tensorMap_tmul and derived psi square."
+  ],
+  "not_assumed": [
+    "Companion square",
+    "Range map or range preservation",
+    "D/F morphism squares"
+  ],
+  "native_actions": "Both ringHomTensorAddCommGroup and ringHomTensorTargetModule explicitly installed for original modules; tensorMap is actual native base-change map.",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_no_sorry_or_admit": true,
+  "successful_logs_no_sorryAx": true,
+  "scope": "Generic actual-range operator morphism from a Breuil square. Actual full-S assembly must supply existing injectivity/products/readbacks. No category equivalence, identity/composition theorem or group association claimed.",
+  "actions": "Only review JSON written; no compiler/source edits."
+}

@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorMorphismSquares
+#check VasiuICM.wittFiniteTargetEnlargedOriginal_exists_tensorMorphismSquares
+#print axioms VasiuICM.wittFiniteTargetEnlargedOriginal_exists_tensorMorphismSquares

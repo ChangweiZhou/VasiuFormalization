@@ -1,0 +1,19 @@
+import took 1.18s
+/tmp/vasiu-arithmetic-base/NativeTensorMorphismPairCompositionOriginalTypeConsumer.lean:34:7: warning: unused variable `hlift13`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+elaboration took 371ms
+cumulative profiling times:
+	attribute application 0.0126ms
+	elaboration 371ms
+	fix level params 1.5ms
+	import 1.18s
+	initialization 30.1ms
+	instantiate metavars 0.0423ms
+	interpretation 166ms
+	linting 4.52ms
+	parsing 5.02ms
+	process pre-definitions 2.95ms
+	share common exprs 3.99ms
+	type checking 46.1ms
+	typeclass inference 1.26s

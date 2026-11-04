@@ -1,0 +1,181 @@
+{
+  "milestone": "M1539",
+  "status": "PASS_ALL_FOUR_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismLift.lean",
+  "source_sha256": "1029f6c8b2ac25cf23f206975f001c1416c44d77c7d57db93bcf5d915490c3a1",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismLift.json",
+      "receipt_sha256": "b66e9186278c90370aea861b160e4a3bab69ddc8a3c0c9fb1753ab9ebbc64b4d",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismLift.lean",
+      "source_sha256": "1029f6c8b2ac25cf23f206975f001c1416c44d77c7d57db93bcf5d915490c3a1",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismLift.log",
+      "log_sha256": "a86f570a83134b59452b1e54c077b257248c0acc7f69ca835e352ef2afbfa0ff",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T08:42:46.549964+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismLift.olean",
+          "bytes": 4075320,
+          "sha256": "032b4965da4662f1ec4f5a9d248468ad7f5cdb1aaccdcd9affcfa666e7e0ca96"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WittFiniteTargetOriginalNativeMorphismLift": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.olean",
+            "bytes": 1079224,
+            "sha256": "f5056361779468db88bdef9c34ca06f443aeb7b54d87e9756184ad4db6265c6c"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalChosenPairNormalIdentification": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalChosenPairNormalIdentification.olean",
+            "bytes": 1250520,
+            "sha256": "9f70920940ab56a5e51a04d3e37542a5147020e751dc9a55569e484ff15bb2d4"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismLift.olean",
+        "RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismLift.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetWeakOriginalNativeMorphismLift-independent-20261104T084246Z.json",
+      "receipt_sha256": "447a5d45f86b8b3d1a9417dd10a6b13ec038731ccbadb7729f131c82829e9897",
+      "source": "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismLiftIndependent.lean",
+      "source_sha256": "2f149ea573a4305fe6ae563b1477301cb64beba6d4c0f0c16c8583a7353acdb9",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetWeakOriginalNativeMorphismLift-independent-20261104T084246Z.log",
+      "log_sha256": "28fd4cfe92a1130131cd9055cbd7f8e6b894d2473d07f3e68146f391d31693bd",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T08:42:50.489913+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismLiftIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/weak-native-original-consumer-20261104T084250Z.json",
+      "receipt_sha256": "e95f046653d4ee5869165f160f5c011ccf4634610ef891dbc21e730dffacd300",
+      "source": "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismLiftOriginalTypeConsumer.lean",
+      "source_sha256": "85a0b797eae8b344822161304a6227abf5dc6a775243304e2e07185df94271de",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/weak-native-original-consumer-20261104T084250Z.log",
+      "log_sha256": "b16247da9dfa97e6faca7ee8a495d94559e7006c88ef743dd5fd29e06ca56c06",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T08:43:14.228298+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismLiftOriginalTypeConsumer.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/weak-native-two-private-inventory-20261104T084314Z.json",
+      "receipt_sha256": "afad2e22fa6735caec28006479065eb3c49cde66bc2a30be257430d0d5f38328",
+      "source": "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismLiftTwoPrivateAliasesIndependent.lean",
+      "source_sha256": "2053e18c0b6e51b4f19e930e8bc713635865562a23b5e2d584f6392345f97747",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/weak-native-two-private-inventory-20261104T084314Z.log",
+      "log_sha256": "b3921c3261c8bd18318e83dba5ac6d6aab616857f94318c01b194546c16c5fda",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T08:43:19.686444+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismLiftTwoPrivateAliasesIndependent.lean"
+      ]
+    }
+  ],
+  "public_declarations": [
+    "wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift_cachedProposition",
+    "wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift"
+  ],
+  "independent_universes": [
+    "uK",
+    "uP",
+    "uP2"
+  ],
+  "public_axioms": {
+    "wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift_cachedProposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "consumer": "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismLiftOriginalTypeConsumer.lean",
+  "consumer_sha256": "85a0b797eae8b344822161304a6227abf5dc6a775243304e2e07185df94271de",
+  "consumer_unchanged": true,
+  "proposition_audit": "Transparent cached proposition body, after removing exactly ten canonical inferInstance cache lines, matches original consumer body byte-for-byte. Both public declarations checked at three independent universes; unchanged full Type* consumer passed.",
+  "private_inventory": {
+    "exact_module_prefix": "_private.RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismLift.",
+    "count": 2,
+    "universes_each": [
+      "uCoherence"
+    ],
+    "defeq_tags_each": true,
+    "axioms_each": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scope": "Approved canonical subring CommSemiring and Ring projection reflexivity aliases only; no alternate actions."
+  },
+  "scope": "Arbitrary two weak original windows over actual enlarged upper finite Witt frame, with finite-projective original modules, Q containing enlarged ideal times ambient module, quotient projectivity for each exact hIP-derived residue action, original D/F ideal-action and divided-span axioms. For every compatible morphism of their chosen literal native tensor reductions, there exists a unique original upper ambient/Hodge morphism pair preserving coe,D,F and realizing exactly the native ambient tensor map and Hodge image restriction.",
+  "conclusion_detail": "The unique pair satisfies original subtype coherence and D/F squares, literal ringHomTensorMap equality, and existence of the submodule preservation proof whose literal native Hodge restriction equals supplied gq. Native Hodge carrier is image of tensor subtype; no tensor-Q injectivity or flatness premise.",
+  "normalization": "M1529 chosen-pair normal identification invoked once for each object before native morphism binders. Same produced witnesses feed M1538 actual original native lift. Pair equality transports the whole morphism proposition; no coordinates/complements/U/readbacks or desired pair equality supplied by user hypotheses. Actual normal lifting premise already discharged in M1538.",
+  "proof_repairs": "Transparent canonical-cache proposition and local exact frame initialization; Eq.mp/congrArg2 whole-pair transport; goal-directed pointwise D argument. Scoped canonical coherence, four generated cached-proposition proof deltas (_proof_2,_proof_3,_proof_5,_proof_4), explicit canonical local cache unfolding on both sides, inferInstance delta, and final A/B/f local alias unfolding resolve conversion. No operator implementation substitution.",
+  "generated_auxiliaries": "These are compiler-generated theorem values, not new assumptions. Delta unfolds only four exact selected declarations; original full consumer gate validates unchanged statement.",
+  "metadata_exclusions_added": false,
+  "caps_changed": false,
+  "new_axioms": false,
+  "failure_history": "Earlier pair rewrites hit heartbeats; whole-telescope and pointwise conversions hit recursion limits. Failed proof and diagnostic checkpoints retained by parent. Bounded DAG diagnostic completed zero differences modulo local aliases but was not accepted as proof. Only ordinary named/public/original/private successful gates establish this result.",
+  "remaining_scope": "This proves arbitrary-upper weak-object native morphism fullness and faithfulness for the chosen restriction. It does not prove group/window association, group classification, or a complete categorical equivalence. Essential-surjectivity comparison is separate M1525.",
+  "next_step": "Inspect existing NativeTensorMorphismFunctorial (M1509) before adding any identity/composition wrapper. A useful next theorem can identify unique original lifts of native identity/composites using M1539 uniqueness plus existing literal native functoriality; avoid duplicating generic map identity/composition.",
+  "audit_actions": "Read-only hash audit of all four receipts/logs/sources, output/dependency bytes and Lean binary; source/consumer/proposition/universe/axiom/private scope verified. No compilation or accepted source edits."
+}

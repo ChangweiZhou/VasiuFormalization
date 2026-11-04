@@ -1,0 +1,52 @@
+{
+  "milestone": "M1466",
+  "verdict": "PASS_ACCEPTED_PREREQUISITES_ONLY",
+  "review_mode": "Exact-source semantic and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "IdealNormalCanonicalReductionSquares",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealNormalCanonicalReductionSquares.lean",
+      "sha256": "8795e6e8da74f7c1e0194dde1e133db04753541cc846d60738bca9a5a7baa9f2",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealNormalCanonicalReductionSquares.json",
+      "named_finish": "2026-11-03T17:26:53.064461+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/IdealNormalCanonicalReductionSquares-independent-20261103T172653Z.json",
+      "independent_finish": "2026-11-03T17:26:55.398866+00:00",
+      "independent_consumer_sha256": "e88cf64a72c474fd0a46051e88d665b173e87259b4d57acd3a23b451c2e45b82",
+      "declarations": [
+        "idealNormalCanonicalReduction_divided",
+        "idealNormalCanonicalReduction_frobenius"
+      ],
+      "status": "PASS"
+    },
+    {
+      "module": "WittFiniteTargetEnlargedGenerator",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetEnlargedGenerator.lean",
+      "sha256": "e732eb8621f38f0b10bac38cb6e2b0385a583abacf403d213fc64c08e9c4f49c",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedGenerator.json",
+      "named_finish": "2026-11-03T17:31:39.941377+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedGenerator-independent-20261103T173139Z.json",
+      "independent_finish": "2026-11-03T17:31:43.982045+00:00",
+      "independent_consumer_sha256": "0be5bf25bd4dba7f2156e4f31b025a3aefac47c6c9a8964f2944cfa0a87ea58f",
+      "declarations": [
+        "wittFiniteTargetEnlargedGenerator",
+        "wittFiniteTargetEnlargedGenerator_divided"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "scope": [
+    "Generic canonical reduction squares produce the normal-matrix compatibility from finiteCoordinateAutomorphismReduction_readback. Divided reduction retains genuine scalar Frobenius, divided-map, and ideal comap hypotheses; Frobenius reduction retains scalar Frobenius and theta compatibility. No caller hU is required.",
+    "Actual enlarged generator is precisely the existing upper ordinary VOne included by submoduleSupAddition(VOne,0). Its divided value one is derived from the accepted enlarged-left readback and ordinary F1(VOne)=1. No choice, new action or scalar law is assumed."
+  ],
+  "failure_history": [
+    "Actual WittFiniteTargetNormalReductionSquares first rejected uninferred Ideal.comap arguments; six placeholders were replaced by the identical explicit I,J,sigma,tau,D,G already present in its statement.",
+    "The corrected actual-square named run then hit the fixed 180-second wall, exit124 at 17:30:40 with import-only log. It is quarantined as ActualSquareWallCap and is NOT accepted in this packet. Import-only output does not establish whether elaboration, proof checking or export dominated.",
+    "FiniteNormalReductionSquaresPhaseDiagnostic.lean is unexecuted: it adds only Lean import, declaration/body/end markers and axiom print. Removing those additions mechanically recovers the corrected actual source exactly. No diagnostic success is claimed."
+  ],
+  "limitations": [
+    "Actual normal reduction squares, the actual representation lift, and any actual final morphism lift remain unaccepted at this boundary.",
+    "No full uniqueness, crystalline equivalence, inverse-limit construction or group association is claimed.",
+    "Private continuation only; public cutoff remains M1460."
+  ],
+  "verified": "Production=TA bytes, named source hashes, all declaration checks/axiom inventory in independent consumers, consumer and log hashes, exit-zero receipts and absence of sorryAx verified."
+}

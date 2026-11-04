@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T00:54:43.470385+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1508,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NativeTensorMorphismFunctorial"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NativeTensorMorphismFunctorial.lean",
+      "original_sha256": "5e367f9f7d55995a6bcda5e5c8972011e282f4f11899d8c570b932bc5f3aa9fc"
+    },
+    {
+      "path": "verification/restart5/M1509_NATIVE_TENSOR_MORPHISM_FUNCTORIAL_REVIEW.json",
+      "original_sha256": "d0e89e815f1d493130025dae87f924c38c421ae5db2b7ce221ae0018d7e87a38"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1509.md",
+      "original_sha256": "3ee5caabf6e7adbf2e6a5b098f29cb243bb5eff776c73ce411217f7bb2cd39b8"
+    },
+    {
+      "path": "verification/restart5/checks/NativeTensorMorphismFunctorial-independent-20261104T005356Z.json",
+      "original_sha256": "25a599c42cd10ea8e1271a86dd17ccfd1d0581ec8bbf7c5c644aae311133b4e9"
+    },
+    {
+      "path": "verification/restart5/checks/NativeTensorMorphismFunctorial-independent-20261104T005356Z.log",
+      "original_sha256": "a3e360e91fbb4bb9a9bf8bed7b1f02f7326d3b7325238bfa26ec5153580eaea7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeTensorMorphismFunctorial.json",
+      "original_sha256": "0d20faa1ac4be561818f398d86d712e6d65507e111d265294537e8e612941ccc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeTensorMorphismFunctorial.log",
+      "original_sha256": "ae5c4b8eceba4d3bbeee0986d95cd39585163e1938548a715cdde8ba3d7a3343"
+    },
+    {
+      "path": "verification/restart5/checks/native-tensor-morphism-functorial-original-consumer-20261104T005357Z.json",
+      "original_sha256": "9d401a35e055647de386f3311ff33ea7e8888cfb7a8051fbc78cbcde0118ba64"
+    },
+    {
+      "path": "verification/restart5/checks/native-tensor-morphism-functorial-original-consumer-20261104T005357Z.log",
+      "original_sha256": "3f6c0c06a9a4259ae5dfe72810b5ea6a20d3a1753dc602e3b387cc3855ef0baa"
+    },
+    {
+      "path": "verification/restart5/probes/NativeTensorMorphismFunctorialIndependent.lean",
+      "original_sha256": "1f3e7842f44d4a267797922b57948f556e5ba2bc29bddf87bb178928743a6636"
+    },
+    {
+      "path": "verification/restart5/probes/NativeTensorMorphismFunctorialOriginalTypeConsumer.lean",
+      "original_sha256": "1be04a1e1d85c55bba64e380d480fdc37ef841450e94a5c376be3a505c16dfc6"
+    }
+  ]
+}

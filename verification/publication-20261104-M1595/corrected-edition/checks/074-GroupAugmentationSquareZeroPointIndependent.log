@@ -1,0 +1,38 @@
+import took 1.73s
+GoodReductionJacobian.RelativeGroupLaw.augmentationSquareZeroPoint_diagrams.{u} (R : Type u) [CommRing.{u} R]
+  (G : AlgebraicGeometry.Scheme.{u}) (g : Quiver.Hom.{u, u + 1} G (AlgebraicGeometry.Spec.{u} (CommRingCat.of.{u} R)))
+  (LG : GoodReductionJacobian.RelativeGroupLaw.{u} R g) (H : CommRingCat.{u}) [Algebra.{u, u} R ↑H]
+  (ι : Quiver.Hom.{u, u + 1} (AlgebraicGeometry.Spec.{u} H) G) [AlgebraicGeometry.IsOpenImmersion.{u} ι]
+  (hιg :
+    Eq.{u + 1} (CategoryTheory.CategoryStruct.comp.{u, u + 1} ι g)
+      (AlgebraicGeometry.Spec.map.{u} (CommRingCat.ofHom.{u} (algebraMap.{u, u} R ↑H))))
+  (hιe :
+    Subset.{u} (Set.range.{u, u + 1} ⇑(GoodReductionJacobian.RelativeGroupLaw.kwUnitSection.{u} LG))
+      (Set.range.{u, u + 1} ⇑ι)) :
+  have ε := GoodReductionJacobian.RelativeGroupLaw.kwAug.{u} LG H ι hιg hιe;
+  let C :=
+    HasQuotient.Quotient.{u, u} (↑H) (HPow.hPow.{u, 0, u} (RingHom.ker.{u, u, u} (AlgHom.toRingHom.{u, u, u} ε)) 2);
+  have q := Ideal.Quotient.mkₐ.{u, u} R (HPow.hPow.{u, 0, u} (RingHom.ker.{u, u, u} (AlgHom.toRingHom.{u, u, u} ε)) 2);
+  have point :=
+    CategoryTheory.CategoryStruct.comp.{u, u + 1}
+      (AlgebraicGeometry.Spec.map.{u} (CommRingCat.ofHom.{u} (AlgHom.toRingHom.{u, u, u} q))) ι;
+  And
+    (Eq.{u + 1} (CategoryTheory.CategoryStruct.comp.{u, u + 1} point g)
+      (AlgebraicGeometry.Spec.map.{u} (CommRingCat.ofHom.{u} (algebraMap.{u, u} R C))))
+    (Eq.{u + 1}
+      (CategoryTheory.CategoryStruct.comp.{u, u + 1}
+        (AlgebraicGeometry.Spec.map.{u}
+          (CommRingCat.ofHom.{u} (AlgHom.toRingHom.{u, u, u} (AlgHom.kerSquareLift.{u, u, u} ε))))
+        point)
+      (GoodReductionJacobian.RelativeGroupLaw.kwUnitSection.{u} LG))
+'GoodReductionJacobian.RelativeGroupLaw.augmentationSquareZeroPoint_diagrams' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 526ms
+cumulative profiling times:
+	elaboration 526ms
+	import 1.73s
+	initialization 40.4ms
+	interpretation 171ms
+	linting 0.536ms
+	parsing 0.129ms

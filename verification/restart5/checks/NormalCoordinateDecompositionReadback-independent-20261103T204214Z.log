@@ -1,0 +1,18 @@
+import took 1.35s
+VasiuICM.idealNormalInclusion_range_eq_prod.{uA, uL, uT} (A : Type uA) [CommRing A] (I : Ideal A) (l : Type uL)
+  (t : Type uT) [Fintype l] [Fintype t] : (VasiuICM.idealNormalInclusion A I l t).range = ⊤.prod (I • ⊤)
+'VasiuICM.idealNormalInclusion_range_eq_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 116ms
+VasiuICM.normalCoordinate_original_decomposition.{uA, uL, uT, uP} (A : Type uA) [CommRing A] (I : Ideal A) (l : Type uL)
+  (t : Type uT) [Fintype l] [Fintype t] (P : Type uP) [AddCommGroup P] [Module A P] (Q : Submodule A P)
+  (e : ((l → A) × (t → A)) ≃ₗ[A] P) (hc : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range) :
+  Q = Submodule.map (↑e) (⊤.prod (I • ⊤))
+'VasiuICM.normalCoordinate_original_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 117ms
+cumulative profiling times:
+	elaboration 233ms
+	import 1.35s
+	initialization 31.2ms
+	interpretation 139ms
+	linting 0.693ms
+	parsing 0.185ms

@@ -1,0 +1,3 @@
+import RequestProject.Reuse.OriginalWindowEquivInverseSquares
+#check VasiuICM.originalWindowEquiv_inverse_squares
+#print axioms VasiuICM.originalWindowEquiv_inverse_squares

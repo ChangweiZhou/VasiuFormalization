@@ -1,0 +1,114 @@
+{
+  "module": "RequestProject.Reuse.NormalOriginalSourceTensorQuotientEquiv",
+  "start_utc": "2026-11-03T23:57:33.449022+00:00",
+  "source_sha256": "f9573dbca4b4dc27f4d2026e0db114eb5b431ce5662b1bffd6101f38ac7ed274",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorQuotientEquiv.olean",
+    "RequestProject/Reuse/NormalOriginalSourceTensorQuotientEquiv.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.NormalOriginalSourceTensorHodgeIdealContainment": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeIdealContainment.olean",
+        "bytes": 157208,
+        "sha256": "2f0d30127172c6fd1d5d0a64ab3e78b6c29f1081ca8ce9fe8a949e72991647a2"
+      }
+    ],
+    "RequestProject.Reuse.OriginalSubmoduleQuotientFactor": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalSubmoduleQuotientFactor.olean",
+        "bytes": 245552,
+        "sha256": "1d94c6b338d1f8c335334308ece64dc9bbb74b5fde43ba167a8a758f2812439a"
+      }
+    ],
+    "RequestProject.Reuse.IdealNormalQuotientAction": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalQuotientAction.olean",
+        "bytes": 443648,
+        "sha256": "413fee8d873490c9b017c31928e3473646f198f525b842b93794952ea3873cdd"
+      }
+    ],
+    "Mathlib.LinearAlgebra.Quotient.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.ilean",
+        "bytes": 49531,
+        "sha256": "d9861a74a73ba915fd8c4477da1633fc9b0ed6cf3502513021b23ab167689df3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "0ac0efc56562c66429ceafb78d7a888148eb96579f2d99bbe53a4eeb2ce48d1c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.ir",
+        "bytes": 23352,
+        "sha256": "605796704e6669326f5e53f836b622fc6f239c0cf951cb55f971093b9fb5b146"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "277773e3aaee0c5bcfad38c05384bb86cb41adc29884c1bb1f686454a37f5e23"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean",
+        "bytes": 696752,
+        "sha256": "d5267519449b25bb4d46d6eae3884d7e001c73a9dfc8519b0c3b925dddbd8d55"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "d7901e76782b07e6b89d855a1d94d82b44d11b43216d08f4b3ff4448a0223556"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean.private",
+        "bytes": 478496,
+        "sha256": "5da9b3d337fca091fd23d885b30711c9e87cddf23bc95721f71a3c4e0dc50cb3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "bafc74bda06e56f7264bd0dd4bd35a6ec44fb939c20154dee444c0f627029961"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean.server",
+        "bytes": 20296,
+        "sha256": "7236e1b569eba818b1d20d01e4d02b5a443dd2782eb35b9862b7c15ea3fe6a63"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "495d2a37b2be6de61cefcf9990ceeaebd8611999901314b4e8c064e686006023"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.trace",
+        "bytes": 247,
+        "sha256": "872122676dd2e07053f05ef1eb350c6521770e2206a98899e0c4fdfd3e0822c0"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T23:57:36.738323+00:00",
+  "log_sha256": "9eed65406cae948d286a3eebc87b0ab1cef9ed036d8676ae2b86d90f1e67069c",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorQuotientEquiv.olean",
+      "bytes": 332776,
+      "sha256": "17dbc3e0f91147057faf308e4b85c72da6ccb276e71fd4e248c1338aa59d6d8e"
+    }
+  ]
+}

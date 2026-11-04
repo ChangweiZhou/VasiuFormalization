@@ -1,0 +1,183 @@
+{
+  "milestone": "M1576",
+  "status": "PASS_INDEPENDENT_REVIEW_FREEZE_READY",
+  "named_gate": {
+    "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BreuilPairChoiceComparison.json",
+    "receipt_sha256": "33567364a37b9acc67975f187f64cb749a8614c96e438e99c8aae5c3df0589da",
+    "exit_code": 0,
+    "finish_utc": "2026-11-04T13:24:36.376657+00:00",
+    "source_sha256": "e5072811db4ecaef68c37c9ce7d57c58017f3b31befc3a6ce0055d128ef1383d",
+    "source_matches": true,
+    "log_sha256": "b3753cc4203b74eb56db635e738548d4e9fd95d7b8a0518cf539c02dac006d76",
+    "log_matches": true,
+    "artifacts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilPairChoiceComparison.olean",
+        "bytes": 362464,
+        "sha256": "a0587bce16ce8c08774f61feaba8165415ae8154b8ae36fe590a2daea6a12458",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ],
+    "direct_dependencies": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilPairInverseComparison.olean",
+        "bytes": 186208,
+        "sha256": "d3a60cb589416467e2f5502ae9bedf31e7691d53a149542679156e42b48c3ae8",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeTensorMorphismFunctorial.olean",
+        "bytes": 178840,
+        "sha256": "5a138bdae194e8e2f45504b87b7d8590d517926fb8502f527b8b53be18967207",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ]
+  },
+  "focused_gates": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/breuil-pair-choice-comparison-independent-20261104T132436Z.json",
+      "receipt_sha256": "35b247474116bde43fa18d475461898ce0aa61e1630211864a750e3c7cf1d074",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:24:37.888691+00:00",
+      "source_sha256": "cef1639ae7c4bd52ba7a4e59895783bc1336cf894114a3b03dc1f26b9c68a469",
+      "source_matches": true,
+      "log_sha256": "6503ddd284f38aa8d4bba47e6babb9386dc7066964f420a5e910b51a720880cb",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/breuil-pair-choice-comparison-original-consumer-20261104T132437Z.json",
+      "receipt_sha256": "0284a689a3d39b7e90a6b20556499036ec9c9899834ba11485afd1cc02845fe7",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:24:39.541195+00:00",
+      "source_sha256": "7a91a38f6ff360c57460b1ba6bcc3787e22c4dfa408aec2d4f41792f2b758d37",
+      "source_matches": true,
+      "log_sha256": "c6cfaccd9ab4b6b9eadbbf41ada9c14576a2d01301d67a3cdedf7fe28217aea2",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    }
+  ],
+  "compiler_hash_checks": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BreuilPairChoiceComparison.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/breuil-pair-choice-comparison-independent-20261104T132436Z.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/breuil-pair-choice-comparison-original-consumer-20261104T132437Z.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    }
+  ],
+  "initial_source_consumer_probe_unchanged": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/BreuilPairChoiceComparison.lean",
+      "sha256": "e5072811db4ecaef68c37c9ce7d57c58017f3b31befc3a6ce0055d128ef1383d"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/BreuilPairChoiceComparisonOriginalTypeConsumer.lean",
+      "sha256": "7a91a38f6ff360c57460b1ba6bcc3787e22c4dfa408aec2d4f41792f2b758d37"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/BreuilPairChoiceComparisonIndependent.lean",
+      "sha256": "cef1639ae7c4bd52ba7a4e59895783bc1336cf894114a3b03dc1f26b9c68a469"
+    }
+  ],
+  "fresh_donor_receipts": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BreuilPairInverseComparison.json",
+      "receipt_sha256": "bbfb49216cacd697849a29e886b591c4147d4c74fe05696222dfada4d30b45f3",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:17:43.861007+00:00",
+      "source_sha256": "4d25f87ee9699ceb0455733fa1cdc2f18768d6209faea7d8924e6b7b845fac1e",
+      "source_matches": true,
+      "log_sha256": "91e55b22254b5b57dc01b5cb0218672438bd9ae8123585e888413f58fe64fa3c",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilPairInverseComparison.olean",
+          "bytes": 186208,
+          "sha256": "d3a60cb589416467e2f5502ae9bedf31e7691d53a149542679156e42b48c3ae8",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomTensorSemilinearExt.olean",
+          "bytes": 113072,
+          "sha256": "3d2bd3cb8eda591df2f93f28d8b7fd7f142d49d448047ef0e90768634b56fa59",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NativeTensorMorphismFunctorial.json",
+      "receipt_sha256": "0d20faa1ac4be561818f398d86d712e6d65507e111d265294537e8e612941ccc",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:53:56.221872+00:00",
+      "source_sha256": "5e367f9f7d55995a6bcda5e5c8972011e282f4f11899d8c570b932bc5f3aa9fc",
+      "source_matches": true,
+      "log_sha256": "ae5c4b8eceba4d3bbeee0986d95cd39585163e1938548a715cdde8ba3d7a3343",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeTensorMorphismFunctorial.olean",
+          "bytes": 178840,
+          "sha256": "5a138bdae194e8e2f45504b87b7d8590d517926fb8502f527b8b53be18967207",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeMorphism.olean",
+          "bytes": 265656,
+          "sha256": "1f36f3f4dd8569e2ebe86ff4e6a2697ba77393ecc8fd1ad90d2b4f4b3e79d74a",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    }
+  ],
+  "universes": "Pair theorem independent uA,uV,uW,uQ; coherence additionally independent uX. Confirmed by compiled probe.",
+  "hypotheses": "Commutative A, ring endomorphism sigma, arbitrary source modules V/W and original Q, actual a1/a2 source equivalences, both pairs and their four established comparison squares with common original phi/psi. No conclusion square or uniqueness premise.",
+  "conclusions": [
+    "a2(c(v))=a1(v)",
+    "cSigma=tensorMap(a2.symm).comp tensorMap(a1)",
+    "cSigma(phi1 v)=phi2(c v)",
+    "c(psi1 z)=psi2(cSigma z)",
+    "Uniqueness of linear comparison satisfying a2 d=a1",
+    "a1.trans a1.symm=refl",
+    "Comparison inverse is a2.trans a1.symm",
+    "c12.trans c23=c13 and corresponding native tensor composition law"
+  ],
+  "proof_review": [
+    "Native c=a1.trans a2.symm.",
+    "cSigma decomposition uses existing ringHomTensorMap_comp.",
+    "Pair squares use M1574 inverse comparison for a2 composed with supplied forward squares for a1.",
+    "Uniqueness is among all A-linear d with a2(d(v))=a1(v), proved by injectivity of a2.",
+    "Source identity/inverse/composition and native tensor composition proved, no equality of distinct coordinate carriers."
+  ],
+  "common_psi_boundary": "Explicit single original psi binder. Distinct original reverse-pair witnesses must first be identified by checked uniqueness; this theorem does not discharge that application glue.",
+  "axioms_note": "See exact standard axiom outputs copied below.",
+  "axiom_outputs": [
+    "'VasiuICM.breuilPair_choiceComparison' depends on axioms: [propext, Quot.sound]",
+    "'VasiuICM.breuilChoiceComparison_coherence' depends on axioms: [propext, Quot.sound]"
+  ],
+  "source_no_sorry_or_admit": true,
+  "successful_logs_no_sorryAx": true,
+  "scope": "Choice comparison relative to original pair and source/tensor coherence. No full category equivalence, raw coordinate equality, or arbitrary-original morphism transport claim.",
+  "actions": "Only recovery review JSON written; no compiler/source edits."
+}

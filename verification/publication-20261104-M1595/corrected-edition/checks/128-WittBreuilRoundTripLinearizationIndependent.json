@@ -1,0 +1,30 @@
+{
+  "start_utc": "2026-11-04T15:34:46.907503+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/sources/verification/restart5/probes/WittBreuilRoundTripLinearizationIndependent.lean",
+  "source_sha256": "7931ea86871f57dbdb44ddb95a34e722fc2daad2293d12631d5f6adcdd4bdd9c",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart5/probes/WittBreuilRoundTripLinearizationIndependent.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittBreuilRoundTripLinearization": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/WittBreuilRoundTripLinearization.olean",
+      "sha256": "1187529006aca3e5c041e93c070f18caaa1c5b973a74713206dda88c3ca1d1ea"
+    }
+  },
+  "kind": "independent_or_original_consumer",
+  "purpose": "User-requested obsolete-comment removal, unchanged code tokens",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T15:34:49.553236+00:00",
+  "log_sha256": "34a53408e13a95e2f0d76c9491242cc2d1f2adfef78e5059f63acb5456f605cb"
+}

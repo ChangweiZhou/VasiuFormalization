@@ -1,0 +1,26 @@
+import took 1.33s
+RequestProject/Reuse/BreuilRangeWindowOperators.lean:15:21: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/BreuilRangeWindowOperators.lean:20:7: warning: unused variable `ht`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'VasiuICM.breuilCokernel_exists_rangeWindowOperators' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 462ms
+cumulative profiling times:
+	.olean serialization 64.4ms
+	attribute application 0.0136ms
+	elaboration 510ms
+	fix level params 1.46ms
+	import 1.33s
+	initialization 29.7ms
+	instantiate metavars 43.7ms
+	interpretation 194ms
+	let-to-have transformation 0.0623ms
+	linting 5.19ms
+	parsing 3.25ms
+	process pre-definitions 2.36ms
+	share common exprs 3.22ms
+	tactic execution 185ms
+	type checking 35ms
+	typeclass inference 369ms

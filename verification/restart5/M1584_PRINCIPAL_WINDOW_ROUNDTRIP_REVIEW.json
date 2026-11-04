@@ -1,0 +1,206 @@
+{
+  "milestone": "M1584",
+  "status": "PASS_INDEPENDENT_REVIEW_FREEZE_READY",
+  "named_gate": {
+    "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.PrincipalWindowRoundTrip.json",
+    "receipt_sha256": "e483ab83a245ec98b2ab98be4c57aca8deadf5d590204e04ee991c82829ec704",
+    "exit_code": 0,
+    "finish_utc": "2026-11-04T13:59:16.244135+00:00",
+    "source_sha256": "4ed0c41c8225b46e0c831c7dd53c7a4f2dad6af550d5528c000251aa9d3ef807",
+    "source_matches": true,
+    "log_sha256": "8486d08fb9e206f4f28929f247f2384c0f4891304c3ea0c9a674b5009b41ee84",
+    "log_matches": true,
+    "artifacts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/PrincipalWindowRoundTrip.olean",
+        "bytes": 302984,
+        "sha256": "91a6da118eb1e1341ab3e6f0cf5afc74bd2d06c662bc912e63d9928b4ba306c1",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ],
+    "direct_dependencies": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/PrincipalNormalRepresentationInverse.olean",
+        "bytes": 309280,
+        "sha256": "69de4548d061ff85a2930628957ac17a7138150324f879ff57cbe8701599adca",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/ScalarExtensionSemilinear.olean",
+        "bytes": 165304,
+        "sha256": "f2414fdedada2b8a70b234df2a3989273b18df1f0299fa9f03925130b051f049",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ]
+  },
+  "focused_gates": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/principal-window-round-trip-independent-20261104T135916Z.json",
+      "receipt_sha256": "1a5f41790cfd587c34d55be6870a6b21b7a48a2bcbfe55edc2125513df5fd381",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:59:18.175437+00:00",
+      "source_sha256": "70d053e7e5860dcce3533dfbb4a32e58bdb36e3c1066cc989a2f8a379a8e3cfd",
+      "source_matches": true,
+      "log_sha256": "f4755f82592882636c21885da8342cb6946b63689db6d81a6411a7f35f4e5519",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/principal-window-round-trip-original-consumer-20261104T135918Z.json",
+      "receipt_sha256": "66228f59895fa68b7274afb6cdd6a27f3bc169097f16270d7ec9f969d719e7bc",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T13:59:20.070928+00:00",
+      "source_sha256": "61899416984efca4ef5ffc8035db11005236ff0aaa05b637ea2437a0d6d04e62",
+      "source_matches": true,
+      "log_sha256": "571f78f3bfd025c4717a27e0f48c54570c2f4fcfd0c07bbd01493cfde139ccd2",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    }
+  ],
+  "compiler_hash_checks": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.PrincipalWindowRoundTrip.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/principal-window-round-trip-independent-20261104T135916Z.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/principal-window-round-trip-original-consumer-20261104T135918Z.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    }
+  ],
+  "unchanged_source_fullconsumer_probe": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/PrincipalWindowRoundTrip.lean",
+      "sha256": "4ed0c41c8225b46e0c831c7dd53c7a4f2dad6af550d5528c000251aa9d3ef807"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/PrincipalWindowRoundTripOriginalTypeConsumer.lean",
+      "sha256": "61899416984efca4ef5ffc8035db11005236ff0aaa05b637ea2437a0d6d04e62"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/PrincipalWindowRoundTripIndependent.lean",
+      "sha256": "70d053e7e5860dcce3533dfbb4a32e58bdb36e3c1066cc989a2f8a379a8e3cfd"
+    }
+  ],
+  "fresh_direct_donors": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.PrincipalNormalRepresentationInverse.json",
+      "receipt_sha256": "96b850f0b0f34af39de8ab5d1f7e5a7b0c4831fe462951b858821976b6fe21bb",
+      "exit_code": 0,
+      "finish_utc": "2026-11-03T05:51:52.604594+00:00",
+      "source_sha256": "55501d503fe9ad9f7407401c951bb0ad0b4b38ea306bb2795f532e31dfe6fe9b",
+      "source_matches": true,
+      "log_sha256": "819efd8644cf26ce756b740cd8ddc25f9f9ff4d825e1ce4e2db16d75de4d80ad",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/PrincipalNormalRepresentationInverse.olean",
+          "bytes": 309280,
+          "sha256": "69de4548d061ff85a2930628957ac17a7138150324f879ff57cbe8701599adca",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/PrincipalNormalOperators.olean",
+          "bytes": 373016,
+          "sha256": "4e58947a979a69bea431c5267d7fa679db2dcbf8f884f6b709905a0c52687b95",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/FrobeniusLinearizationBasis.olean",
+          "bytes": 89496,
+          "sha256": "6e682dedb411ad56c48a6ff5a406a227edbd806eb5f7f66947604c87181c4014",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.ScalarExtensionSemilinear.json",
+      "receipt_sha256": "98cb9cc3f5899209553319958f4d96c14a1ceca8b451c54b4513b4914d5c4250",
+      "exit_code": 0,
+      "finish_utc": "2026-11-03T05:40:11.220186+00:00",
+      "source_sha256": "0eb8013aa45da84437659c2316643693ff4d8dd32c4598a2bdd28e806ccc3577",
+      "source_matches": true,
+      "log_sha256": "4fc9c88ab346d5cb6f9aab3b99c6bdcb586a5020fe0cb38f5de2f74cc381f908",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/ScalarExtensionSemilinear.olean",
+          "bytes": 165304,
+          "sha256": "f2414fdedada2b8a70b234df2a3989273b18df1f0299fa9f03925130b051f049",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/ScalarExtensionGeneration.olean",
+          "bytes": 126616,
+          "sha256": "d73835edb297386c95c7ffa120362cc5c228a16afe99112f396dc384cb19db26",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    }
+  ],
+  "universes": "Four independent uA,uL,uT,uI confirmed by compiled probe.",
+  "exact_inputs": [
+    "Commutative A",
+    "A-modules L,T",
+    "E:A and sigma:A->A",
+    "IsSMulRegular T E",
+    "Actual PrincipalNormalOperators O",
+    "Finite basis of L\u00d7T"
+  ],
+  "actual_constructions": {
+    "Ulin": "principalNormalRepresentationLinearEquiv of supplied O and basis",
+    "j": "principalNormalMap(l,t)=(l,E t)",
+    "c": "prodMap(E smul id_L,id_T)",
+    "phi": "Ulin.symm.comp j",
+    "psi": "c.comp Ulin",
+    "er": "LinearEquiv.ofInjective phi, injectivity derived from hE and Ulin",
+    "h": "er.symm.trans principalNormalCoordinateEquiv",
+    "Drev": "oneTensor.comp er.symm",
+    "Frev": "oneTensor.comp psi"
+  },
+  "proved": [
+    "h carrier equals Ulin restricted to actual range phi",
+    "Drev(phi.rangeRestrict v)=1 tensor v",
+    "Frev(z)=1 tensor psi(z)",
+    "Ulin(Drev q)=O.divided(h q)",
+    "Ulin(Frev z)=O.frobenius(Ulin z)"
+  ],
+  "proof_review": [
+    "phi injection derived from Ulin.symm and actual principalNormalMap regularity.",
+    "h is actual range equivalence er.symm.trans coord.",
+    "Drev and Frev explicitly constructed as oneTensor composed with inverse-range and explicit psi, respectively.",
+    "Carrier h coercion uses actual Ulin cancellation.",
+    "D comparison uses Ulin pure-tensor formula.",
+    "F comparison uses coordinate(c(v))=principalNormalIdealSMul1(v) and original O ideal action at1.",
+    "No window-isomorphism or comparison-square assumption."
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_no_sorry_or_admit": true,
+  "successful_logs_no_sorryAx": true,
+  "scope": "Explicit constructed reverse operators on actual forward-pair range, generic fixed principal decomposition. Not yet comparison with arbitrary independently produced reverse tuple; not actual arbitrary full-S original-window assembly or category equivalence.",
+  "actions": "Only review JSON written; no compiler/source changes."
+}

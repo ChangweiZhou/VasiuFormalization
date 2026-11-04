@@ -1,0 +1,22 @@
+import took 1.45s
+'VasiuICM.principalNormalOperators_exists_breuilPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 286ms
+cumulative profiling times:
+	.olean serialization 75.2ms
+	attribute application 0.0144ms
+	congr simp thm 1.03ms
+	elaboration 321ms
+	fix level params 0.759ms
+	import 1.45s
+	initialization 32.7ms
+	instantiate metavars 17.5ms
+	interpretation 185ms
+	let-to-have transformation 10.7ms
+	linting 3.04ms
+	parsing 2.88ms
+	process pre-definitions 1.29ms
+	share common exprs 2.42ms
+	simp 5.81ms
+	tactic execution 164ms
+	type checking 32.9ms
+	typeclass inference 543ms

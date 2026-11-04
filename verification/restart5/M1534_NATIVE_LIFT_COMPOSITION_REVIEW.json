@@ -1,0 +1,134 @@
+{
+  "milestone": "M1534",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceTensorMorphismLiftComposition.lean",
+  "source_sha256": "5b552287a59d9dc07cf87fb47d0b5b6b802d6f431ab7f4c6e04dff577f9d0c33",
+  "ta_matches_production": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceTensorMorphismLiftComposition.json",
+      "receipt_sha256": "05dc8e896a331bb8e1a2a67161ea46683adabb3be7c104a33933333e545c2fbf",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceTensorMorphismLiftComposition.lean",
+      "source_sha256": "5b552287a59d9dc07cf87fb47d0b5b6b802d6f431ab7f4c6e04dff577f9d0c33",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceTensorMorphismLiftComposition.log",
+      "log_sha256": "da5faf44d1ef3226d0da693e4da58bda24eb9787b3ea612c497e18446e9fd532",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T05:51:32.579578+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorMorphismLiftComposition.olean",
+          "bytes": 459840,
+          "sha256": "70d0e2ebec92ec6ed65612095b3ea21bc6244936c610baf165babf30d038f834"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.NormalOriginalSourceTensorMorphismToNormal": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorMorphismToNormal.olean",
+            "bytes": 322256,
+            "sha256": "e4a78dd4cb6a57c0a1a23744a727f301a1a609829896335d8ba5b1dfa58872ee"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorMorphismLiftComposition.olean",
+        "RequestProject/Reuse/NormalOriginalSourceTensorMorphismLiftComposition.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorMorphismLiftComposition-independent-20261104T055132Z.json",
+      "receipt_sha256": "0c42df7f52c5cf0690def21e9a80fbcb4591eaf2f35ae27f120e153ce77aae26",
+      "source": "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorMorphismLiftCompositionIndependent.lean",
+      "source_sha256": "9e497feff732297ef0f4a401eaf3c005627ddd6e88d0f38cba5715dab016969f",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorMorphismLiftComposition-independent-20261104T055132Z.log",
+      "log_sha256": "3d448a2a009962d178a3e915b3c36d54ffbbc0c530d4f7e183eb82b47f512b24",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T05:51:34.180797+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorMorphismLiftCompositionIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/normal-native-lift-composition-original-type-20261104T055134Z.json",
+      "receipt_sha256": "b9369c67c57e255fe1e9c380c7571cfa857bb0b467d2ed6ae336e8e1ee9e0f9b",
+      "source": "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorMorphismLiftCompositionOriginalTypeConsumer.lean",
+      "source_sha256": "c39b1dc9dfcedfca4469f59e8d8c54ab7a1bd257c40c5d5a10a50734a4cd60c6",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/normal-native-lift-composition-original-type-20261104T055134Z.log",
+      "log_sha256": "35013f758e3adbebfefd015d46547b8fe610a625f775d01bde943cbabf64834d",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T05:51:36.938455+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorMorphismLiftCompositionOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "normalOriginalSourceTensor_existsUnique_morphism_lift_of_normal",
+  "independent_universes": [
+    "uA",
+    "uB",
+    "uL",
+    "uT",
+    "uL2",
+    "uT2",
+    "uP",
+    "uP2"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_type_consumer": "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorMorphismLiftCompositionOriginalTypeConsumer.lean",
+  "consumer_sha256": "c39b1dc9dfcedfca4469f59e8d8c54ab7a1bd257c40c5d5a10a50734a4cd60c6",
+  "consumer_unchanged": true,
+  "generic_theorem_and_consumer_statement_segment_verbatim_equal": true,
+  "scope": "Generic composition of normal native-to-coordinate morphism square transport with an explicit assumed normal pair lifting interface. Literal native tensor carriers and image Hodge submodules, original module actions, arbitrary supplied normal coordinates and U/Uprime retained.",
+  "premises": {
+    "frame": "CommRing A/B; ring hom f; ideals I/J; explicit f surjective and comap equality; sigma/tau, divided maps deltaA/deltaB and scalars thetaA/thetaB. No assertion these are an actual Witt frame in this generic theorem.",
+    "objects": "Original modules P/Pprime, submodules Q/Qprime, finite independent index types, equivalences e/eprime and exact normal Hodge preimages.",
+    "normal_lift": "hlift universally quantifies arbitrary V/Vprime and lower normal g0/gq0 with coe,D,F laws, and returns unique upper normal pair with coe,D,F and both reductions. This substantive lifting premise is explicitly assumed, NOT proved or omitted.",
+    "native_morphism": "Native g/gq preserve subtype inclusion and both constructed native operators; conclusion is unique normal upper pair for their coordinate conjugates."
+  },
+  "proof": "Infer all three normal morphism laws via accepted normalOriginalSourceTensor_morphism_to_normal_squares; invoke hlift U Uprime on exactly the resulting g0/gq0 and laws. No actual donor or typeclass axiom manufactured.",
+  "actual_status": "Actual WittFiniteTargetNormalNativeMorphismLiftGenericCompositionCandidate has not run. Its intended discharge of hlift with wittFiniteTargetNormal_existsUnique_morphism_pair remains an uncompiled application. No actual normal/native/original fullness promotion.",
+  "metadata_exclusions_added": false,
+  "caps_changed": false,
+  "repairs": "None; generic draft and original consumer passed unchanged.",
+  "no_classification_claim": true,
+  "audit_actions": "Read-only source/premise review and hash verification of all receipts/logs, named output/direct dependency, toolchain binary, independent universe/axiom inventory and original consumer. No compilation or production edits."
+}

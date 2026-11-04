@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittFiniteTargetEnlargedNormalTypedOperators",
+  "start_utc": "2026-11-04T03:29:02.202744+00:00",
+  "source_sha256": "ba2e9a1100347403000f1156c175aa92432f6b021b01a8b24fc28009fbe3ba46",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedNormalTypedOperators.olean",
+    "RequestProject/Reuse/WittFiniteTargetEnlargedNormalTypedOperators.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.IdealNormalSubmoduleOperators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealNormalSubmoduleOperators.olean",
+        "bytes": 487080,
+        "sha256": "3ea6b8181830e90432fb2494069864ea7b03366b2ae7b188c19ba832be67c401"
+      }
+    ],
+    "RequestProject.Reuse.WittFiniteTargetEnlargedGenerator": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedGenerator.olean",
+        "bytes": 594824,
+        "sha256": "716f2aa3c11fcd998d2f1db636a322d9ee9c4c5c7813d868417e497a0ec38a7d"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T03:29:07.244476+00:00",
+  "log_sha256": "214714487dd6f1d5c100947022037f67432dc93af7acfc6f8127ab07f5ec1ca2",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedNormalTypedOperators.olean",
+      "bytes": 245752,
+      "sha256": "b6e292b62debd3648bf921ac0efe3deafef8cc8243daa4e95d4ccb8f37919346"
+    }
+  ]
+}

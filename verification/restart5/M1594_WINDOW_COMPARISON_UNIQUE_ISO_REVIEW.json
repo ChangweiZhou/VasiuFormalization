@@ -1,0 +1,135 @@
+{
+  "milestone": "M1594",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/BreuilWindowComparisonUniqueIso.lean",
+  "source_sha256": "edff26776f2b26f26e2da57dd3de3a92019d28dd2fa177d6f598895656a03906",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BreuilWindowComparisonUniqueIso.json",
+      "receipt_sha256": "7ce68354ebfcd6be01e9d0f775ce7003eac95954fea22e9313d8c43147edd66c",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/BreuilWindowComparisonUniqueIso.lean",
+      "source_sha256": "edff26776f2b26f26e2da57dd3de3a92019d28dd2fa177d6f598895656a03906",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BreuilWindowComparisonUniqueIso.log",
+      "log_sha256": "d4733a5bdfb9ee7646093ec5bb1caed9f4827bae5aad3d1701f80da2f299d607",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T14:46:12.400019+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilWindowComparisonUniqueIso.olean",
+          "bytes": 929576,
+          "sha256": "7de969b643b7335189ab7fffdbdee8e657f947a834e75e24af48843bdeb30de0"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.BreuilConjugatedWindowMorphismLift": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilConjugatedWindowMorphismLift.olean",
+            "bytes": 555416,
+            "sha256": "c805adab843efae4b9f8114b6a1dd40018c156676794f4b153ae3e914573b4bc"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/BreuilWindowComparisonUniqueIso.olean",
+        "RequestProject/Reuse/BreuilWindowComparisonUniqueIso.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/breuil-window-comparison-unique-iso-independent-20261104T144612Z.json",
+      "receipt_sha256": "3b1c8ca15db7d48048ac4d241db68390b4d84abbf40c4bc940e847d747c41b4f",
+      "source": "/tmp/vasiu-arithmetic-base/BreuilWindowComparisonUniqueIsoIndependent.lean",
+      "source_sha256": "a210a94f22263d9aff10d2d9e1087eaa870374f3d27601f3100a1115f192457a",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/breuil-window-comparison-unique-iso-independent-20261104T144612Z.log",
+      "log_sha256": "d4a18682438e1da15c6902527239d0327cb3a2492b951a7b18f879009f0aa6f5",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T14:46:14.019013+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/BreuilWindowComparisonUniqueIsoIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/breuil-window-comparison-unique-iso-original-consumer-20261104T144614Z.json",
+      "receipt_sha256": "d7d14c483665dbba5f022b0bf1cf9c860a9906bc4d81c4693290d249a75a9329",
+      "source": "/tmp/vasiu-arithmetic-base/BreuilWindowComparisonUniqueIsoOriginalTypeConsumer.lean",
+      "source_sha256": "36f0eddf0c079c60554b13c4994505464da8e1560a688f2f4450b21dfae0160d",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/breuil-window-comparison-unique-iso-original-consumer-20261104T144614Z.log",
+      "log_sha256": "ec98d7380f7b086f1c54a25378a0aed0274182df7799b10cca577c7a97eef076",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T14:46:15.841079+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/BreuilWindowComparisonUniqueIsoOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "VasiuICM.breuilWindowComparisons_existsUnique_iso",
+  "universes": [
+    "uA",
+    "uV",
+    "uW",
+    "uP"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/BreuilWindowComparisonUniqueIsoOriginalTypeConsumer.lean",
+  "consumer_sha256": "36f0eddf0c079c60554b13c4994505464da8e1560a688f2f4450b21dfae0160d",
+  "consumer_unchanged": true,
+  "full_original_type_verified": true,
+  "draft_audit": "/tmp/vasiu-arithmetic-base/BreuilWindowComparisonUniqueIsoAuditUncompiled.json",
+  "draft_audit_sha256": "a9be283baefe0fdf5608dd808f8dde8987f2cf2ee6a88eb8ed36e0811e9edf1e",
+  "inputs": "Two valid ambient/Hodge comparisons to same original P/X/DP; coe and D squares, pure D readbacks and both phi injectivities. V/W universes independent. No original isomorphism or desired Breuil comparison assumed.",
+  "construction": "M1589 applied to identity P/X both ways produces f12/f21. Phi/B injectivity and naturality prove both linear composites identity. Typed LinearEquiv.ofLinear packages isomorphism. Both directions retain phi squares and ambient/canonical Hodge naturality. M1589 uniqueness proves unique isomorphism.",
+  "inverse_laws": "Both composites are proved equal to identity using original phi injectivity and common ambient comparison injectivity, then packaged by LinearEquiv.ofLinear. No tensor faithfulness premise.",
+  "outputs": "Unique original A-linear equivalence V to W, forward and inverse phi squares, ambient naturality in both directions, and canonical Hodge restriction naturality in both directions for every compatible proof witness.",
+  "uniqueness": "M1589 uniqueness applied to the forward linear map; candidate ambient naturality derives the required literal tensor conjugation equality. No raw coordinate equality or supplied isomorphism.",
+  "family_gap": "This is the objectwise generic comparison. Actual two-family validity discharge and naturality for morphisms remain separate: compare composites over the same original morphism by unique lift, with family choices fixed before morphisms.",
+  "object_membership_boundary": "Actual reconstructed phi quotient E-torsion follows phi psi=Eid; its native finite-free residue cokernel can then be certified via checked wittFinTwoBreuilCokernel_exists_nativeResidueBasis with Pi basis. These membership certificates are not assumed or bundled in this generic comparison lemma.",
+  "not_claimed": [
+    "Category equivalence",
+    "Group or Dieudonne realization",
+    "Raw equality of independently chosen coordinates",
+    "Finite-free cokernel established by this comparison theorem"
+  ],
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "audit": "Read-only source/receipt/log/compiler/artifact/direct-dependency hashes checked; production equals original draft; full-Type consumer exactly preserved; four independent universes and standard axioms. No Lean execution or accepted source edits."
+}

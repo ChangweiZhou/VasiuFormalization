@@ -1,0 +1,93 @@
+{
+  "module": "RequestProject.Reuse.SemilinearMapSmulFromEq",
+  "start_utc": "2026-11-03T22:35:30.483278+00:00",
+  "source_sha256": "d0dee150e3244abd9602395ef870806a1662acba4d58ee26c93e6c06d50b31b1",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SemilinearMapSmulFromEq.olean",
+    "RequestProject/Reuse/SemilinearMapSmulFromEq.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.Algebra.Module.LinearMap.Defs": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.ilean",
+        "bytes": 82147,
+        "sha256": "50a4370c963615be1c3a2f37c3cfa9ea8593d4679a113e37ea9a476682d194c4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.ilean.hash",
+        "bytes": 16,
+        "sha256": "6b134ce8a9eb6163a156e1b901dbd8816e9578c5f257287e7ab3af9c3e133457"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.ir",
+        "bytes": 135088,
+        "sha256": "ceb1471070e46478f08d15e8e30f6a555dd2935231e1f6e5e9510dd32895894d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.ir.hash",
+        "bytes": 16,
+        "sha256": "6e724252ec19179cf5e0a1a9f4277da4697977c05dd02410990e5964cf73f0e4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.olean",
+        "bytes": 1480960,
+        "sha256": "792ce1adf2660b4e38c5ddd990dbca65cb84322e30978cdb7100852d2329719b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.olean.hash",
+        "bytes": 16,
+        "sha256": "61d6c2674bbb4a49f4133a6bfca469e4133dce556f2cbdd0119c79d74fe58f5a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.olean.private",
+        "bytes": 895664,
+        "sha256": "16f71e7185cfcd1e03db89b900ff2aeb0a3f2c6e5d3f935ba0c87be300142cdc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.olean.private.hash",
+        "bytes": 16,
+        "sha256": "17bb7194610aa6a539627dc4d1597208bddf24d3a1cff3336a46907b17b48d75"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.olean.server",
+        "bytes": 52600,
+        "sha256": "b6d325becc662d05cf1000102eec1ef0e06c67a0e99c52088aa11bb5463f33f9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.olean.server.hash",
+        "bytes": 16,
+        "sha256": "7e343588d01640d291cb8aad68bc05480d559e7ae6f5c596a606635f86ad4a02"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.trace",
+        "bytes": 247,
+        "sha256": "f0fae08eb2c4a4bb61ddef0beb48eb8aaace847005abac9dc805f023252ceffc"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-03T22:35:31.570953+00:00",
+  "log_sha256": "2c280691b2f4feba7304dd9b559548fe91bcb0a4a256cd78c2140fc9279e61eb",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/SemilinearMapSmulFromEq.olean",
+      "bytes": 55712,
+      "sha256": "02660d31f4eb6cda9df915d2fd495ecfb9de78f744a06772f0458749d426f77b"
+    }
+  ]
+}

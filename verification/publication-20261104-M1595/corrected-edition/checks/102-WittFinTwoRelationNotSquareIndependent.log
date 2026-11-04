@@ -1,0 +1,14 @@
+import took 1.41s
+VasiuICM.wittFinTwoRelation_not_mem_maximalIdeal_sq.{uK} (p : Nat) [Fact (Nat.Prime p)] (k : Type uK) [Field.{uK} k]
+  [CharP.{uK} k p] [PerfectRing.{uK} k p] :
+  let S := MvPowerSeries.{0, uK} (Fin 2) (WittVector.{uK} p k);
+  HSub.hSub.{uK, uK, uK} (↑p) (MvPowerSeries.X.{0, uK} 0) ∉ HPow.hPow.{uK, 0, uK} (IsLocalRing.maximalIdeal.{uK} S) 2
+'VasiuICM.wittFinTwoRelation_not_mem_maximalIdeal_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 464ms
+cumulative profiling times:
+	elaboration 465ms
+	import 1.41s
+	initialization 32.6ms
+	interpretation 146ms
+	linting 0.506ms
+	parsing 0.109ms

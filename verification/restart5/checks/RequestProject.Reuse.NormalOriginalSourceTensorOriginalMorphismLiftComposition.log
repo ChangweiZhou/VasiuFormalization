@@ -1,0 +1,39 @@
+import took 1.16s
+.olean serialization took 225ms
+RequestProject/Reuse/NormalOriginalSourceTensorOriginalMorphismLiftComposition.lean:48:7: warning: unused variable `heD`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/NormalOriginalSourceTensorOriginalMorphismLiftComposition.lean:50:7: warning: unused variable `heF`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/NormalOriginalSourceTensorOriginalMorphismLiftComposition.lean:51:7: warning: unused variable `heD'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/NormalOriginalSourceTensorOriginalMorphismLiftComposition.lean:53:7: warning: unused variable `heF'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+tactic execution of Lean.Parser.Tactic.obtain took 105ms
+tactic execution of Lean.Parser.Tactic.refine took 160ms
+instantiate metavars took 215ms
+type checking took 230ms
+elaboration took 243ms
+cumulative profiling times:
+	.olean serialization 225ms
+	attribute application 0.015ms
+	blocked (unaccounted) 30.2ms
+	congr simp thm 5.96ms
+	elaboration 257ms
+	fix level params 11.8ms
+	import 1.16s
+	initialization 29.3ms
+	instantiate metavars 215ms
+	interpretation 208ms
+	let-to-have transformation 0.348ms
+	linting 21.2ms
+	parsing 8.75ms
+	process pre-definitions 14.4ms
+	share common exprs 29.7ms
+	simp 61.7ms
+	tactic execution 701ms
+	type checking 230ms
+	typeclass inference 937ms

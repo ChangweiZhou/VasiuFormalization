@@ -1,0 +1,26 @@
+import took 1.29s
+'VasiuICM.breuilRangeRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.breuilRangeRestriction_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.breuilRangeRestriction_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.breuilRangeRestriction_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.breuilRangeRestriction_composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 96.1ms
+	attribute application 3.78ms
+	compilation (IR) 1.62ms
+	compilation (LCNF base) 5.15ms
+	compilation (LCNF mono) 1.93ms
+	elaboration 348ms
+	fix level params 1.29ms
+	import 1.29s
+	initialization 28.7ms
+	instantiate metavars 0.912ms
+	interpretation 190ms
+	let-to-have transformation 0.367ms
+	linting 6.83ms
+	parsing 5.3ms
+	process pre-definitions 12ms
+	share common exprs 2.73ms
+	tactic execution 101ms
+	type checking 44.1ms
+	typeclass inference 411ms

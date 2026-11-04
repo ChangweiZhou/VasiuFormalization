@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T12:10:00.150294+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1562,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.MatrixBlockCokernelResidue"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/MatrixBlockCokernelResidue.lean",
+      "original_sha256": "74d16bf11151879050be75c4a2b07c9615126ede62a533a7bac12447b8fc764c"
+    },
+    {
+      "path": "verification/restart5/M1563_MATRIX_BLOCK_RESIDUE_REVIEW.json",
+      "original_sha256": "77a69c5542b703a202491443382d40ad7e1da44fae6c923b955a7602b04bf826"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1563.md",
+      "original_sha256": "f4743a1c81d9155499bc318bc03ad21ba3674ccda8f200ec12ffd767fd20c1f1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MatrixBlockCokernelResidue.json",
+      "original_sha256": "e29725892d2544c466f8fd5cd7fb08c100c96d997a2e83d9839da6aea6404eae"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MatrixBlockCokernelResidue.log",
+      "original_sha256": "cd8bf1f79428715a98d56f0c7d02a389de6739bd7af1cb5cffd7d59f6223c261"
+    },
+    {
+      "path": "verification/restart5/checks/matrix-block-residue-independent-20261104T120846Z.json",
+      "original_sha256": "79cc957a51d99342d2e87744718c6b99beeb2ef949143a8fc69e775a4af823ea"
+    },
+    {
+      "path": "verification/restart5/checks/matrix-block-residue-independent-20261104T120846Z.log",
+      "original_sha256": "cbe4f945538cbc007d166aeadb48f027ed6c615d77bd7c083294a56696e8d1ec"
+    },
+    {
+      "path": "verification/restart5/checks/matrix-block-residue-original-consumer-20261104T120847Z.json",
+      "original_sha256": "26a32948c6b3d61b38ec04070ea61eb81bb1374780ec06d30faa51074b5c00a5"
+    },
+    {
+      "path": "verification/restart5/checks/matrix-block-residue-original-consumer-20261104T120847Z.log",
+      "original_sha256": "fb6a802801b1886ed1428e42435687deff8bc82ce3415c809ddd0134f9fad166"
+    },
+    {
+      "path": "verification/restart5/probes/MatrixBlockCokernelResidueIndependent.lean",
+      "original_sha256": "1ecc8b92c951b0d274b9d00e81c6587057570ac6d3552a24879e29855ce152a3"
+    },
+    {
+      "path": "verification/restart5/probes/MatrixBlockCokernelResidueOriginalTypeConsumer.lean",
+      "original_sha256": "0ef15c051f5daf4e780370d913335f663abc1dff32b855436bb5d91176280b25"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+import took 1.52s
+VasiuICM.idealNormalMorphism_representation_of_laws.{u_1, u_2, u_3, u_4} (A : Type u_1) [CommRing A] (I : Ideal A)
+  (σ : A →+* A) (l : Type u_2) (t : Type u_3) (N : Type u_4) [AddCommGroup N] [Module A N]
+  (D : ↥(VasiuICM.idealNormalInclusion A I l t).range →ₛₗ[σ] (l → A) × (t → A))
+  (F : (l → A) × (t → A) →ₛₗ[σ] (l → A) × (t → A)) (Q2 : Submodule A N) (D2 : ↥Q2 →ₛₗ[σ] N) (F2 : N →ₛₗ[σ] N)
+  (f : (l → A) × (t → A) →ₗ[A] N) (fq : ↥(VasiuICM.idealNormalInclusion A I l t).range →ₗ[A] ↥Q2)
+  (hD : f ∘ₛₗ D = D2 ∘ₛₗ fq) (hF : f ∘ₛₗ F = F2 ∘ₛₗ f) :
+  f ∘ₛₗ VasiuICM.idealNormalGivenRepresentation A I σ l t D F =
+    VasiuICM.idealNormalTargetRepresentation A I σ l t N (D2 ∘ₛₗ fq) (F2 ∘ₛₗ f)
+'VasiuICM.idealNormalMorphism_representation_of_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 18.6ms
+	import 1.52s
+	initialization 38.1ms
+	interpretation 166ms
+	linting 0.422ms
+	parsing 0.0961ms

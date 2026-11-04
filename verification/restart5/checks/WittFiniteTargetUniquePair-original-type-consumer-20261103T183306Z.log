@@ -1,0 +1,45 @@
+import took 1.79s
+typeclass inference of Semiring took 160ms
+typeclass inference of Semiring took 162ms
+typeclass inference of Module took 241ms
+typeclass inference of Module took 119ms
+typeclass inference of Semiring took 181ms
+typeclass inference of Semiring took 166ms
+typeclass inference of Module took 212ms
+typeclass inference of Module took 108ms
+typeclass inference of Semiring took 176ms
+typeclass inference of Semiring took 160ms
+typeclass inference of Module took 206ms
+typeclass inference of Module took 106ms
+typeclass inference of Semiring took 174ms
+typeclass inference of Semiring took 152ms
+typeclass inference of Module took 253ms
+typeclass inference of Module took 104ms
+typeclass inference of Module took 118ms
+typeclass inference of Module took 219ms
+typeclass inference of Module took 231ms
+typeclass inference of Module took 226ms
+typeclass inference of Module took 241ms
+type checking took 245ms
+elaboration took 601ms
+'VasiuICM.wittFiniteTargetNormal_existsUnique_morphism_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 984ms
+cumulative profiling times:
+	attribute application 1.3ms
+	compilation (IR) 13.9ms
+	compilation (LCNF base) 69.9ms
+	compilation (LCNF mono) 18.6ms
+	elaboration 1.73s
+	fix level params 3.3ms
+	import 1.79s
+	initialization 39.1ms
+	instantiate metavars 0.0595ms
+	interpretation 324ms
+	let-to-have transformation 0.181ms
+	linting 12.1ms
+	parsing 4.15ms
+	process pre-definitions 37.9ms
+	share common exprs 17.1ms
+	tactic execution 44.5ms
+	type checking 248ms
+	typeclass inference 7.38s

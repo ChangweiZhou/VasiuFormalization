@@ -1,0 +1,42 @@
+import took 1.29s
+.olean serialization took 180ms
+RequestProject/Reuse/NormalOriginalSourceTensorOperators.lean:69:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.normalOriginalSourceTensorFrobenius_tmul_one`:
+  hIJ
+  hf
+  hi
+  hδ
+  heD
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hIJ hf hi hδ heD in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+RequestProject/Reuse/NormalOriginalSourceTensorOperators.lean:91:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.normalOriginalSourceTensorDivided_generator`:
+  hθ
+  heF
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hθ heF in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+cumulative profiling times:
+	.olean serialization 180ms
+	attribute application 0.0847ms
+	blocked (unaccounted) 60.2ms
+	compilation (IR) 1.85ms
+	compilation (LCNF base) 7.66ms
+	compilation (LCNF mono) 3.7ms
+	congr simp thm 11ms
+	elaboration 294ms
+	fix level params 2.92ms
+	import 1.29s
+	initialization 29.2ms
+	instantiate metavars 3.05ms
+	interpretation 222ms
+	let-to-have transformation 0.43ms
+	linting 7.78ms
+	parsing 6.31ms
+	process pre-definitions 25.5ms
+	share common exprs 7.42ms
+	simp 35.7ms
+	tactic execution 223ms
+	type checking 202ms
+	typeclass inference 1.17s

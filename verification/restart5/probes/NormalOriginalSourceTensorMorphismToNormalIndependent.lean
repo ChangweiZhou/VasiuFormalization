@@ -1,0 +1,3 @@
+import RequestProject.Reuse.NormalOriginalSourceTensorMorphismToNormal
+#check VasiuICM.normalOriginalSourceTensor_morphism_to_normal_squares
+#print axioms VasiuICM.normalOriginalSourceTensor_morphism_to_normal_squares

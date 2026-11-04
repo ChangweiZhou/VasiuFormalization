@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T09:44:56.124918+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1542,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.OriginalWindowEquivInverseSquares"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/OriginalWindowEquivInverseSquares.lean",
+      "original_sha256": "d3f229f396e5a61fa18784a6d40cb2df5b9459f968109f7b2a2fbb5bf8d1ab22"
+    },
+    {
+      "path": "verification/restart5/M1543_WINDOW_EQUIV_INVERSE_SQUARES_REVIEW.json",
+      "original_sha256": "b76399cb22b35b6c14418713aa8f70df62a83b6d2f4e699424fc6f9bf3740158"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1543.md",
+      "original_sha256": "85f2422a961c7794048f81ab68085712c83e9959ec2c69383accc558e07bdef8"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalWindowEquivInverseSquares-independent-20261104T094337Z.json",
+      "original_sha256": "454f44b4cef48bfbef313b9cd85038e459944209cff2872cb9f7ab8de178da17"
+    },
+    {
+      "path": "verification/restart5/checks/OriginalWindowEquivInverseSquares-independent-20261104T094337Z.log",
+      "original_sha256": "97e8cd4dbcfc953bdd9971bd51f0715803322618e53944885047f4fd4f247cfa"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalWindowEquivInverseSquares.json",
+      "original_sha256": "6d40c1e08d36139d582a673645ce8fe3d83e211ed867af942337bec4c0e4ce40"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.OriginalWindowEquivInverseSquares.log",
+      "original_sha256": "f0343b50861c2544b7c4a36192136321ab06b7ec36affebc5570546a60ffc9eb"
+    },
+    {
+      "path": "verification/restart5/checks/window-equiv-inverse-original-consumer-20261104T094338Z.json",
+      "original_sha256": "8006e9d07d7373f6e36c98ab12723fb1e32dade6f40ab9be4915bc8b01dd6baa"
+    },
+    {
+      "path": "verification/restart5/checks/window-equiv-inverse-original-consumer-20261104T094338Z.log",
+      "original_sha256": "f6436ca7f38fcbb8b205ab8b5acbb5ff8716444d6ff229269a671bb7e2f0d3a9"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalWindowEquivInverseSquaresIndependent.lean",
+      "original_sha256": "f553321f453fa09f7a55fbf8374d30a7ad230c9d2d851fa262971bd9c0a5320a"
+    },
+    {
+      "path": "verification/restart5/probes/OriginalWindowEquivInverseSquaresOriginalTypeConsumer.lean",
+      "original_sha256": "8e8bff59060f6188ddc7f211d63d65e8e79074711508de702bca065fe6f43356"
+    }
+  ]
+}

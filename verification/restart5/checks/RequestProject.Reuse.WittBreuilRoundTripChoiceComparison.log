@@ -1,0 +1,35 @@
+import took 1.47s
+.olean serialization took 163ms
+RequestProject/Reuse/WittBreuilRoundTripChoiceComparison.lean:16:21: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittBreuilRoundTripChoiceComparison.lean:20:7: warning: unused variable `ht`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module.Flat took 120ms
+typeclass inference of Module.Flat took 106ms
+tactic execution of Lean.Parser.Tactic.obtain took 119ms
+tactic execution of Lean.Parser.Tactic.obtain took 193ms
+instantiate metavars took 123ms
+let-to-have transformation took 118ms
+type checking took 119ms
+elaboration took 724ms
+'VasiuICM.wittBreuil_roundTrip_choiceComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 733ms
+cumulative profiling times:
+	.olean serialization 163ms
+	attribute application 0.0141ms
+	elaboration 1.46s
+	fix level params 3.41ms
+	import 1.47s
+	initialization 44.1ms
+	instantiate metavars 123ms
+	interpretation 202ms
+	let-to-have transformation 118ms
+	linting 6.17ms
+	parsing 6.19ms
+	process pre-definitions 5.06ms
+	share common exprs 7.29ms
+	tactic execution 655ms
+	type checking 119ms
+	typeclass inference 2.6s

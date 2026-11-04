@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T13:30:41.492265+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1576,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.WittBreuilRoundTripChoiceComparison"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittBreuilRoundTripChoiceComparison.lean",
+      "original_sha256": "94fb72f5e78f0a6e74ae957a2fb2360b49a96a15bccc5fd42d70781497f286df"
+    },
+    {
+      "path": "verification/restart5/M1577_SEMICOLON_REPAIR_AUDIT.json",
+      "original_sha256": "3c81aca69a1d0d325a20d37d0975845398b839b25835d889819dd435ff493151"
+    },
+    {
+      "path": "verification/restart5/M1577_WITT_ROUNDTRIP_CHOICE_REVIEW.json",
+      "original_sha256": "cd07a0144a4b40015b8e23f41c1ea3f75f8b10fb73a18b55ced89dfa5d397f89"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1577.md",
+      "original_sha256": "a1d90dc777c432eda24104acdfd9931b5f3c5d07dfbacbee289cecd147fde946"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittBreuilRoundTripChoiceComparison.json",
+      "original_sha256": "e6148fb938a2786df3dc8d8a159b2632ba9f8fcbecad2bf1c52eac76257b419b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittBreuilRoundTripChoiceComparison.log",
+      "original_sha256": "6acb544cb8ca7a71e15aba25702596b11b265b7fb84769037be26ae800b32fdb"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-roundtrip-choice-independent-20261104T132939Z.json",
+      "original_sha256": "4b64455a6a03283febdd342af8e969a029410cc6ce9594d99a44cc7db7cb195f"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-roundtrip-choice-independent-20261104T132939Z.log",
+      "original_sha256": "ba2d4a24997242debd5417ae31a956ffbcc2317e82c01802cb5f95b7c6674e17"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-roundtrip-choice-original-consumer-20261104T132942Z.json",
+      "original_sha256": "e6ea7ce7a44fed11012d12996116863e63e409e07e42db49e098c92c253fc404"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-roundtrip-choice-original-consumer-20261104T132942Z.log",
+      "original_sha256": "a0d294d86676ea563d6fbc7f1e595cb47d0b018842fa02888b64fdaa209d34f4"
+    },
+    {
+      "path": "verification/restart5/probes/WittBreuilRoundTripChoiceComparisonIndependent.lean",
+      "original_sha256": "ea4c1d169df58e51dfb17d8732336fb70c13b490a22e8f393c9ab25439038752"
+    },
+    {
+      "path": "verification/restart5/probes/WittBreuilRoundTripChoiceComparisonOriginalTypeConsumer.lean",
+      "original_sha256": "6aeefb83b7b91c4297df29c58ec7103405f5ae51aadefaf5f165ec076613c7f2"
+    }
+  ]
+}

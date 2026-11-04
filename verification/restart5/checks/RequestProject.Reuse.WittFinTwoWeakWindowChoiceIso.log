@@ -1,0 +1,34 @@
+import took 1.45s
+.olean serialization took 200ms
+RequestProject/Reuse/WittFinTwoWeakWindowChoiceIso.lean:60:2: warning: Try this: intro p _ k _ _ _ S E σ P _ _ Q D r1 s1 r2 s2 e1 e2 O1 O2 V1
+RequestProject/Reuse/WittFinTwoWeakWindowChoiceIso.lean:64:2: warning: Try this: intro Ulin1 φ1 B1 V2
+RequestProject/Reuse/WittFinTwoWeakWindowChoiceIso.lean:68:2: warning: Try this: intro Ulin2 φ2 B2 H1 H2 Drev1 Drev2 hcoe1 hcoe2 hD1 hD2 hread1 hread2
+typeclass inference of Module.Flat took 107ms
+typeclass inference of Module.Flat took 107ms
+typeclass inference of Module.Flat took 116ms
+typeclass inference of Module.Flat took 124ms
+tactic execution of Lean.Parser.Tactic.exact took 176ms
+let-to-have transformation took 130ms
+typeclass inference of Module.Flat took 109ms
+elaboration took 731ms
+'VasiuICM.wittFinTwoWeakWindow_validComparisons_existsUnique_iso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 607ms
+cumulative profiling times:
+	.olean serialization 200ms
+	attribute application 0.0135ms
+	elaboration 1.34s
+	fix level params 1.73ms
+	import 1.45s
+	initialization 30.1ms
+	instantiate metavars 21.3ms
+	interpretation 223ms
+	let-to-have transformation 130ms
+	linting 3.57ms
+	parsing 3.98ms
+	process pre-definitions 2.11ms
+	share common exprs 5.7ms
+	tactic execution 446ms
+	type checking 88.5ms
+	typeclass inference 3.29s

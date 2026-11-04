@@ -1,0 +1,214 @@
+{
+  "milestone": "M1538",
+  "status": "PASS_ALL_FOUR_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.lean",
+  "source_sha256": "e3bc35267732dd384ba33c378d9b4f62eda44192122a440aa3129037dc144f79",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetOriginalNativeMorphismLift.json",
+      "receipt_sha256": "4f20c06f2348e36df646dc996138fef2be35a6d16ba75f1f6bac9afcf669290b",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.lean",
+      "source_sha256": "e3bc35267732dd384ba33c378d9b4f62eda44192122a440aa3129037dc144f79",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetOriginalNativeMorphismLift.log",
+      "log_sha256": "52808ffd6d6f37721954a70227fd2098ba23e9c6eadedc1bee7fff7a7c4cf306",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T07:03:00.475216+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.olean",
+          "bytes": 1079224,
+          "sha256": "f5056361779468db88bdef9c34ca06f443aeb7b54d87e9756184ad4db6265c6c"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.NormalOriginalSourceTensorOriginalMorphismLiftComposition": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOriginalMorphismLiftComposition.olean",
+            "bytes": 1818488,
+            "sha256": "16f9cca53fe06afebcdc520ad118a8d10b5d92ff2113d5804859bd4f8c11593b"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetNormalNativeMorphismLift": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalNativeMorphismLift.olean",
+            "bytes": 1004752,
+            "sha256": "47d79bc535d2dbdc538bd9e2908411699c5677ebd566835d08293b34dea8f8e5"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalMorphismNativeRestriction": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalMorphismNativeRestriction.olean",
+            "bytes": 279744,
+            "sha256": "a15affa0613dfefd62dc8514b81c6053969936664a0a67f7a3bd4a177f51bb99"
+          }
+        ],
+        "RequestProject.Reuse.NormalCoordinateMorphismSquares": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateMorphismSquares.olean",
+            "bytes": 605008,
+            "sha256": "dfc859b598984a4f9e34b34fd300bab9270dc0d451b40480cdc58fec7044c937"
+          }
+        ],
+        "RequestProject.Reuse.NormalCoordinateMorphismPairInjectivity": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateMorphismPairInjectivity.olean",
+            "bytes": 407168,
+            "sha256": "385c85ec51223c89d3c9720484e4e442ff7645844e09d920bc7cc457b5b0084d"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalSourceTensorReverseReduction": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorReverseReduction.olean",
+            "bytes": 249120,
+            "sha256": "de52916a7e74878cf927dadc68269e282a1456016e871ace99e342285a35384b"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.olean",
+        "RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetOriginalNativeMorphismLift-independent-20261104T070300Z.json",
+      "receipt_sha256": "1e9e2b99ae4a2465418d6658ee3a350d9f9423e8cba5fc4beca725b8f722b192",
+      "source": "/tmp/vasiu-arithmetic-base/WittFiniteTargetOriginalNativeMorphismLiftIndependent.lean",
+      "source_sha256": "8d4d018280f00c05a18c1ca8a413cba4ac382a37bcb5c4013c968e48b27bf166",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetOriginalNativeMorphismLift-independent-20261104T070300Z.log",
+      "log_sha256": "ba68efeea8c4288321a5cd01873682099731f1ff9dcc26a1cfe44d3d06e321fb",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T07:03:03.003629+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFiniteTargetOriginalNativeMorphismLiftIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/actual-original-native-lift-original-type-20261104T070303Z.json",
+      "receipt_sha256": "bbc509489d1170cd728191079a4923f9aad4373f99adbb00704bedc1740e4dd2",
+      "source": "/tmp/vasiu-arithmetic-base/WittFiniteTargetOriginalNativeMorphismLiftOriginalTypeConsumer.lean",
+      "source_sha256": "06e969172f074e41221dce9ca38cf46f88d71ee8d9a5db21f881067baaf6dbf4",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/actual-original-native-lift-original-type-20261104T070303Z.log",
+      "log_sha256": "22f09c08b838d851d8d429ae9180f2ac029e407cc09aecc6a910a270f04a8e3d",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T07:03:13.186039+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFiniteTargetOriginalNativeMorphismLiftOriginalTypeConsumer.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/actual-original-native-lift-private-inventory-20261104T070313Z.json",
+      "receipt_sha256": "9a036c3950e7e0d8d63ef21406a51dd3f1549fee8e538a0cbd39f2259100e52e",
+      "source": "/tmp/vasiu-arithmetic-base/WittFiniteTargetOriginalNativeMorphismLiftTwoPrivateAliasesIndependent.lean",
+      "source_sha256": "11d3a788b59b1b161a7e6427344d99162bb6ce61302eeb54db07c4fbe26c2bb5",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/actual-original-native-lift-private-inventory-20261104T070313Z.log",
+      "log_sha256": "20ffb722f2029ec98e7a611767e1e42320d38ccaf582c8315fa1744e927f8212",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T07:03:18.364230+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittFiniteTargetOriginalNativeMorphismLiftTwoPrivateAliasesIndependent.lean"
+      ]
+    }
+  ],
+  "public_declaration": "wittFiniteTargetOriginal_existsUnique_nativeMorphism_lift",
+  "independent_universes": [
+    "uK",
+    "uL",
+    "uT",
+    "uL2",
+    "uT2",
+    "uP",
+    "uP2"
+  ],
+  "public_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "private_inventory": {
+    "exact_module_prefix": "_private.RequestProject.Reuse.WittFiniteTargetOriginalNativeMorphismLift.",
+    "exact_count": 2,
+    "each_universes": [
+      "uCoherence"
+    ],
+    "each_defeq_tag": true,
+    "each_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "scope": "Exactly two private canonical subring projection rfl equalities reused from M1536, semiring RHS synthesis holes; imported M1536 aliases excluded from count. No alternate actions or extra axioms."
+  },
+  "consumer": "/tmp/vasiu-arithmetic-base/WittFiniteTargetOriginalNativeMorphismLiftOriginalTypeConsumer.lean",
+  "consumer_sha256": "06e969172f074e41221dce9ca38cf46f88d71ee8d9a5db21f881067baaf6dbf4",
+  "consumer_unchanged": true,
+  "statement_verification": "Exact full theorem proposition matches original df48 draft byte-for-byte; full consumer matches after replacing each named Type universe with independent Type*.",
+  "scope": "Actual enlarged-upper to ordinary-lower finite Witt frame: supplied normal coordinates for original P/Q and Pprime/Qprime, arbitrary normal U/Uprime, and original D/F readbacks. Every literal native tensor ambient/Hodge morphism pair with coe,D,F squares has a unique original upper pair satisfying original coe,D,F and literal ambient tensorMap equality plus native Hodge restriction equality.",
+  "hypotheses": "Prime p, perfect characteristic-p field k, n>=1,p>=3; seven independent universes; finite independent coordinate types; exact Hodge preimage equalities and original operator normalization readbacks remain supplied. No tensor-Q injectivity, flatness, extra complement, desired original lift or desired pair equality assumed.",
+  "normal_lifting_premise": "DISCHARGED internally: abstract M1537 helper inferred before original D/F and native morphism telescope; its hlift obligation supplied by wittFiniteTargetNormal_existsUnique_morphism_pair for all V/Vprime. No conditional hlift remains in actual statement.",
+  "proof": "M1537 provides original transport/restriction/uniqueness; two private canonical coherence rfl rules and inferInstance normalize horiginal and goal before exact.",
+  "metadata": {
+    "policy": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/ACTUAL_ORIGINAL_NATIVE_LIFT_METADATA_POLICY.json",
+    "policy_sha256": "c1ac8546d5721b49db0fd52d935c99d6af8c8fd6f8c01360ece97becaabf100b",
+    "single_basename": "wittFiniteTargetOriginal_existsUnique_nativeMorphism_lift",
+    "exact_reversal_to_c0e4": true,
+    "private_policy": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/ACTUAL_ORIGINAL_NATIVE_LIFT_PRIVATE_COHERENCE_POLICY.json",
+    "private_policy_sha256": "14445a7f323bb6d94ee4117e6d598b371e05a85c035eaf0a9204e2312d99923f",
+    "status_note": "Policy originally says unexecuted; this review independently establishes all four gates. No source or policy edits made during this read-only audit.",
+    "causal_limit": "Named180s timeout and identical-source no-output23.2s success motivated controlled exact-basename exclusion, not a proven unique export-stall cause."
+  },
+  "history": "Original complete and inferred-partial actual donor applications failed on native hgD conversion. Abstract2053 synthesized donor but final exact failed. Approved two-private candidate c0e4 named timeout; identical no-output passed. Only exact single-basename metadata added for accepted e3bc. Earlier evidence retained.",
+  "caps_changed": false,
+  "remaining_gap": "No produced weak-object normalization in this theorem. Next310679 wrapper must invoke M1529 once per arbitrary upper object and transport chosen-pair squares; it remains uncompiled. No group association, classification, or complete categorical equivalence claim.",
+  "next_wrapper": {
+    "path": "/tmp/vasiu-arithmetic-base/WittFiniteTargetWeakOriginalNativeMorphismLift.lean",
+    "sha256": "310679a7ef4d0f549ce865cecea27b455e55f6e79d5bdafab4ae399ef7ef92c1",
+    "status": "UNTOUCHED_UNCOMPILED"
+  },
+  "audit_actions": "Read and hash four receipts/logs/gate sources, output/dependencies, binary, full original statement/consumer, public/private inventories and exact metadata reversal. No compilation or source edits."
+}

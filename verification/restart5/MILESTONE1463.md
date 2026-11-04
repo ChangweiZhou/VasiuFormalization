@@ -1,0 +1,3 @@
+# M1463 — All-input feedback reconstruction
+
+The coefficient correction equation implies the original all-input linear map equation, by basis extensionality and exact coordinate readbacks. Coordinates of Lη are produced from its proved ideal-valued range. Evaluation on Ψ and literal addition of compatible ambient/Q maps yield the representation compatibility equation. Three named and independent audits pass; the parser-only local-notation binder collision and alpha-renaming are retained. Generic assembly, actual defect-range production and group association remain separate. Private beyond publication cutoff M1460.

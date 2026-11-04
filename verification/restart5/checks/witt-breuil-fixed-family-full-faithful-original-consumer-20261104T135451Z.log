@@ -1,0 +1,22 @@
+import took 1.37s
+/tmp/vasiu-arithmetic-base/WittBreuilFixedFamilyFullFaithfulOriginalTypeConsumer.lean:10:23: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittBreuilFixedFamilyFullFaithfulOriginalTypeConsumer.lean:15:7: warning: unused variable `ht`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+elaboration took 493ms
+cumulative profiling times:
+	attribute application 0.0127ms
+	elaboration 493ms
+	fix level params 0.698ms
+	import 1.37s
+	initialization 38.4ms
+	instantiate metavars 0.0121ms
+	interpretation 199ms
+	linting 4.2ms
+	parsing 4.24ms
+	process pre-definitions 1.16ms
+	share common exprs 1.87ms
+	type checking 34.2ms
+	typeclass inference 498ms

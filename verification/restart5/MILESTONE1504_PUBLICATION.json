@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T00:24:01.207883+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1503,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NormalOriginalSourceTensorMorphismSquares"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalOriginalSourceTensorMorphismSquares.lean",
+      "original_sha256": "b05750629b8be48195beccb2471dfa89a820059892bd8dba319228f0c61c3b37"
+    },
+    {
+      "path": "verification/restart5/M1504_NATIVE_TENSOR_MORPHISM_SQUARES_REVIEW.json",
+      "original_sha256": "bbc6df968f76b28a7045d6fcc6ad2e90c8c31f9d419827ff007ec5ff12c73abe"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1504.md",
+      "original_sha256": "9dddd5e778e9ab9b111882af842fb05a0ab0057b330213fc04becdd3ab115abe"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorMorphismSquares-independent-20261104T002318Z.json",
+      "original_sha256": "44fa967a0b426a75328a481c2d11144d6c7493ac0d013c0e27f1a5bd59a29ac3"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorMorphismSquares-independent-20261104T002318Z.log",
+      "original_sha256": "f68eb3cfb2dec5c84577dac8719fbd87bda17aa65e65ded373d9fd8f898e2000"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorMorphismSquares.json",
+      "original_sha256": "daaecc0d6e43a739c253e81d8758d0200052da65bbf0c0cbbe6df98e78241156"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorMorphismSquares.log",
+      "original_sha256": "80052864cdc96ebbc353590bb12c6e67e321ffb5d6939905595057005e4b3e5a"
+    },
+    {
+      "path": "verification/restart5/checks/native-tensor-morphism-squares-original-consumer-20261104T002320Z.json",
+      "original_sha256": "6c879729436a0136746c8c2a7078f2a8b8e421e6a114e4ce3bd9b508acea85d2"
+    },
+    {
+      "path": "verification/restart5/checks/native-tensor-morphism-squares-original-consumer-20261104T002320Z.log",
+      "original_sha256": "05851f08da59efe94ac7c028c89f8a0e5e6d45f1ee8a19a71809a77256c5ddaa"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorMorphismSquaresIndependent.lean",
+      "original_sha256": "92842c4b4674ac139b1a4f195497c556c61f6094d34fefc6a741d5ffe270df04"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorMorphismSquaresOriginalTypeConsumer.lean",
+      "original_sha256": "fe5453bf2a80b37141c1f5f14b558cde4918fc73b484e7b57b8251295d515641"
+    }
+  ]
+}

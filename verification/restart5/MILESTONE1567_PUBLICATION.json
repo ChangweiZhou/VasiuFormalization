@@ -1,0 +1,65 @@
+{
+  "created_at_utc": "2026-11-04T12:34:36.036097+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1566,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.LocalBreuilCokernelResidueBasis"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/LocalBreuilCokernelResidueBasis.lean",
+      "original_sha256": "795e988c77ab9bac8616957f1f27b1f71457896868923d5b9df391a08728e78c"
+    },
+    {
+      "path": "verification/restart5/M1567_EXPLICIT_LINEAR_EXT_AUDIT.json",
+      "original_sha256": "b53e9974ddf283cddeac01e756e6764fa79f40c97a0051ea059ac97d72185f53"
+    },
+    {
+      "path": "verification/restart5/M1567_LOCAL_BREUIL_COKERNEL_BASIS_REVIEW.json",
+      "original_sha256": "af85fc51444294ac1aeba2c95ad852ff726127e875faa56ee3507d3436c3ed1a"
+    },
+    {
+      "path": "verification/restart5/M1567_REVERSE_COMPOSITION_SIMP_AUDIT.json",
+      "original_sha256": "721a9603404d4e6f89c6a4c0c7208917d434d1d143262c5a44bc7956a31a0ce3"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1567.md",
+      "original_sha256": "268369a0245b5f16859489a67cd84d167b93c0461f4804773748f994144725a1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LocalBreuilCokernelResidueBasis.json",
+      "original_sha256": "24c0732fc1d76d0acfbe3e8e4353c467d5fcc5f37999000982afc4c28c9e535a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.LocalBreuilCokernelResidueBasis.log",
+      "original_sha256": "1430cfe2c149d05ec6101673f516f993d17354566fe93a51651020ea69f3c677"
+    },
+    {
+      "path": "verification/restart5/checks/local-breuil-cokernel-basis-independent-20261104T123330Z.json",
+      "original_sha256": "35597bc869c2d72d63ef498123f7e6edfbe14361b1b03cc225087110e1c436d1"
+    },
+    {
+      "path": "verification/restart5/checks/local-breuil-cokernel-basis-independent-20261104T123330Z.log",
+      "original_sha256": "87509e304dd015787f7491582003d6d541c6e85c15cdae4f60f6a0fea9760c0a"
+    },
+    {
+      "path": "verification/restart5/checks/local-breuil-cokernel-basis-original-consumer-20261104T123332Z.json",
+      "original_sha256": "d3627e65a1262d337c3e698948555a6610076500ff0c39c5278c88be4db76222"
+    },
+    {
+      "path": "verification/restart5/checks/local-breuil-cokernel-basis-original-consumer-20261104T123332Z.log",
+      "original_sha256": "ef02e213551c4ddde8c0039e753ef222dd39bb2f7c9efcf30402b37bc59e63c9"
+    },
+    {
+      "path": "verification/restart5/probes/LocalBreuilCokernelResidueBasisIndependent.lean",
+      "original_sha256": "9d4f5dfc7fe31e4df35bc24329a20a38da4727fab3b91750ac193ea32c69e171"
+    },
+    {
+      "path": "verification/restart5/probes/LocalBreuilCokernelResidueBasisOriginalTypeConsumer.lean",
+      "original_sha256": "c55676d45f88d5601c6a417fcfc379fcfdfd700862c718ff23bf68ee6a5d0e8f"
+    }
+  ]
+}

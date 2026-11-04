@@ -1,0 +1,226 @@
+import took 1.28s
+def VasiuICM.splitAugmentationCotangentBaseChange.{uR, uH, uS} : {R : Type uR} →
+  {H : Type uH} →
+    {S : Type uS} →
+      [inst : CommRing R] →
+        [inst_1 : CommRing H] →
+          [inst_2 : CommRing S] →
+            [inst_3 : Algebra R H] →
+              [inst_4 : Algebra R S] →
+                (ε : H →ₐ[R] R) →
+                  TensorProduct R S (RingHom.ker ε.toRingHom).Cotangent ≃ₗ[S]
+                    (RingHom.ker (VasiuICM.baseChangedPrincipalAugmentation ε).toRingHom).Cotangent :=
+fun {R} {H} {S} [CommRing R] [CommRing H] [CommRing S] [Algebra R H] [Algebra R S] ε =>
+  let T := TensorProduct R S H;
+  let εS := VasiuICM.baseChangedPrincipalAugmentation ε;
+  (LinearEquiv.baseChange R S (RingHom.ker ε.toRingHom).Cotangent (TensorProduct H R Ω[H⁄R])
+        (VasiuICM.splitAugmentationConormalEquiv ε)).trans
+    ((TensorProduct.AlgebraTensorModule.cancelBaseChange H R S S Ω[H⁄R]).trans
+      ((TensorProduct.AlgebraTensorModule.cancelBaseChange H T S S Ω[H⁄R]).symm.trans
+        ((TensorProduct.AlgebraTensorModule.congr (LinearEquiv.refl S S)
+              (KaehlerDifferential.tensorKaehlerEquiv R S H T)).trans
+          (VasiuICM.splitAugmentationConormalEquiv εS).symm)))
+'VasiuICM.splitAugmentationCotangentBaseChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 290ms
+theorem VasiuICM.splitAugmentationCotangentBaseChange_tmul_toCotangent.{uR, uH, uS} : ∀ {R : Type uR} {H : Type uH}
+  {S : Type uS} [inst : CommRing R] [inst_1 : CommRing H] [inst_2 : CommRing S] [inst_3 : Algebra R H]
+  [inst_4 : Algebra R S] (ε : H →ₐ[R] R) (s : S) (x : ↥(RingHom.ker ε.toRingHom)),
+  (VasiuICM.splitAugmentationCotangentBaseChange ε) (s ⊗ₜ[R] (RingHom.ker ε.toRingHom).toCotangent x) =
+    s • (RingHom.ker (VasiuICM.baseChangedPrincipalAugmentation ε).toRingHom).toCotangent ⟨1 ⊗ₜ[R] ↑x, ⋯⟩ :=
+fun {R} {H} {S} [CommRing R] [CommRing H] [CommRing S] [Algebra R H] [Algebra R S] ε s x =>
+  let T := TensorProduct R S H;
+  let εS := VasiuICM.baseChangedPrincipalAugmentation ε;
+  let xS :=
+    ⟨1 ⊗ₜ[R] ↑x,
+      id
+        (have hx := x.property;
+        Eq.mpr (id (congrArg (fun _a => _a = 0) (VasiuICM.baseChangedPrincipalAugmentation_tmul ε 1 ↑x)))
+          (Eq.mpr (id (congrArg (fun _a => 1 * (algebraMap R S) _a = 0) hx))
+            (Eq.mpr (id (congrArg (fun _a => 1 * _a = 0) (map_zero (algebraMap R S))))
+              (Eq.mpr (id (congrArg (fun _a => _a = 0) (mul_zero 1))) (Eq.refl 0)))))⟩;
+  id
+    (LinearEquiv.injective (VasiuICM.splitAugmentationConormalEquiv εS)
+      (Eq.mpr
+        (id
+          (congrArg
+            (Eq
+              ((VasiuICM.splitAugmentationConormalEquiv εS)
+                ((VasiuICM.splitAugmentationConormalEquiv (VasiuICM.baseChangedPrincipalAugmentation ε)).symm
+                  ((TensorProduct.AlgebraTensorModule.congr (LinearEquiv.refl S S)
+                      (KaehlerDifferential.tensorKaehlerEquiv R S H (TensorProduct R S H)))
+                    ((TensorProduct.AlgebraTensorModule.cancelBaseChange H (TensorProduct R S H) S S Ω[H⁄R]).symm
+                      ((TensorProduct.AlgebraTensorModule.cancelBaseChange H R S S Ω[H⁄R])
+                        ((LinearEquiv.baseChange R S (RingHom.ker ε.toRingHom).Cotangent (TensorProduct H R Ω[H⁄R])
+                            (VasiuICM.splitAugmentationConormalEquiv ε))
+                          (s ⊗ₜ[R] (RingHom.ker ε.toRingHom).toCotangent x))))))))
+            (map_smul (VasiuICM.splitAugmentationConormalEquiv εS) s ((RingHom.ker εS.toRingHom).toCotangent xS))))
+        (Eq.mpr
+          (id
+            (congrArg
+              (fun _a =>
+                (VasiuICM.splitAugmentationConormalEquiv εS)
+                    ((VasiuICM.splitAugmentationConormalEquiv (VasiuICM.baseChangedPrincipalAugmentation ε)).symm
+                      ((TensorProduct.AlgebraTensorModule.congr (LinearEquiv.refl S S)
+                          (KaehlerDifferential.tensorKaehlerEquiv R S H (TensorProduct R S H)))
+                        ((TensorProduct.AlgebraTensorModule.cancelBaseChange H (TensorProduct R S H) S S Ω[H⁄R]).symm
+                          ((TensorProduct.AlgebraTensorModule.cancelBaseChange H R S S Ω[H⁄R]) _a)))) =
+                  s • (VasiuICM.splitAugmentationConormalEquiv εS) ((RingHom.ker εS.toRingHom).toCotangent xS))
+              (LinearEquiv.baseChange_tmul R S (RingHom.ker ε.toRingHom).Cotangent (TensorProduct H R Ω[H⁄R])
+                (VasiuICM.splitAugmentationConormalEquiv ε) s ((RingHom.ker ε.toRingHom).toCotangent x))))
+          (Eq.mpr
+            (id
+              (congrArg
+                (fun _a =>
+                  (VasiuICM.splitAugmentationConormalEquiv εS)
+                      ((VasiuICM.splitAugmentationConormalEquiv (VasiuICM.baseChangedPrincipalAugmentation ε)).symm
+                        ((TensorProduct.AlgebraTensorModule.congr (LinearEquiv.refl S S)
+                            (KaehlerDifferential.tensorKaehlerEquiv R S H (TensorProduct R S H)))
+                          ((TensorProduct.AlgebraTensorModule.cancelBaseChange H (TensorProduct R S H) S S Ω[H⁄R]).symm
+                            ((TensorProduct.AlgebraTensorModule.cancelBaseChange H R S S Ω[H⁄R]) (s ⊗ₜ[R] _a))))) =
+                    s • (VasiuICM.splitAugmentationConormalEquiv εS) ((RingHom.ker εS.toRingHom).toCotangent xS))
+                (VasiuICM.splitAugmentationConormalEquiv_toCotangent ε x)))
+            (Eq.mpr
+              (id
+                (congrArg
+                  (fun _a =>
+                    (VasiuICM.splitAugmentationConormalEquiv εS)
+                        ((VasiuICM.splitAugmentationConormalEquiv (VasiuICM.baseChangedPrincipalAugmentation ε)).symm
+                          ((TensorProduct.AlgebraTensorModule.congr (LinearEquiv.refl S S)
+                              (KaehlerDifferential.tensorKaehlerEquiv R S H (TensorProduct R S H)))
+                            ((TensorProduct.AlgebraTensorModule.cancelBaseChange H (TensorProduct R S H) S S
+                                  Ω[H⁄R]).symm
+                              _a))) =
+                      s • (VasiuICM.splitAugmentationConormalEquiv εS) ((RingHom.ker εS.toRingHom).toCotangent xS))
+                  (TensorProduct.AlgebraTensorModule.cancelBaseChange_tmul H R S s ((KaehlerDifferential.D R H) ↑x) 1)))
+              (Eq.mpr
+                (id
+                  (congrArg
+                    (fun _a =>
+                      (VasiuICM.splitAugmentationConormalEquiv εS)
+                          ((VasiuICM.splitAugmentationConormalEquiv (VasiuICM.baseChangedPrincipalAugmentation ε)).symm
+                            ((TensorProduct.AlgebraTensorModule.congr (LinearEquiv.refl S S)
+                                (KaehlerDifferential.tensorKaehlerEquiv R S H (TensorProduct R S H)))
+                              ((TensorProduct.AlgebraTensorModule.cancelBaseChange H (TensorProduct R S H) S S
+                                    Ω[H⁄R]).symm
+                                (_a ⊗ₜ[H] (KaehlerDifferential.D R H) ↑x)))) =
+                        s • (VasiuICM.splitAugmentationConormalEquiv εS) ((RingHom.ker εS.toRingHom).toCotangent xS))
+                    (one_smul R s)))
+                (Eq.mpr
+                  (id
+                    (congrArg
+                      (fun _a =>
+                        (VasiuICM.splitAugmentationConormalEquiv εS)
+                            ((VasiuICM.splitAugmentationConormalEquiv
+                                  (VasiuICM.baseChangedPrincipalAugmentation ε)).symm
+                              ((TensorProduct.AlgebraTensorModule.congr (LinearEquiv.refl S S)
+                                  (KaehlerDifferential.tensorKaehlerEquiv R S H (TensorProduct R S H)))
+                                _a)) =
+                          s • (VasiuICM.splitAugmentationConormalEquiv εS) ((RingHom.ker εS.toRingHom).toCotangent xS))
+                      (TensorProduct.AlgebraTensorModule.cancelBaseChange_symm_tmul H (TensorProduct R S H) S s
+                        ((KaehlerDifferential.D R H) ↑x))))
+                  (Eq.mpr
+                    (id
+                      (congrArg
+                        (fun _a =>
+                          (VasiuICM.splitAugmentationConormalEquiv εS)
+                              ((VasiuICM.splitAugmentationConormalEquiv
+                                    (VasiuICM.baseChangedPrincipalAugmentation ε)).symm
+                                _a) =
+                            s •
+                              (VasiuICM.splitAugmentationConormalEquiv εS) ((RingHom.ker εS.toRingHom).toCotangent xS))
+                        (TensorProduct.AlgebraTensorModule.congr_tmul (LinearEquiv.refl S S)
+                          (KaehlerDifferential.tensorKaehlerEquiv R S H (TensorProduct R S H)) s
+                          (1 ⊗ₜ[H] (KaehlerDifferential.D R H) ↑x))))
+                    (Eq.mpr
+                      (id
+                        (congrArg
+                          (fun _a =>
+                            (VasiuICM.splitAugmentationConormalEquiv εS)
+                                ((VasiuICM.splitAugmentationConormalEquiv
+                                      (VasiuICM.baseChangedPrincipalAugmentation ε)).symm
+                                  (_a ⊗ₜ[TensorProduct R S H]
+                                    (KaehlerDifferential.tensorKaehlerEquiv R S H (TensorProduct R S H))
+                                      (1 ⊗ₜ[H] (KaehlerDifferential.D R H) ↑x))) =
+                              s •
+                                (VasiuICM.splitAugmentationConormalEquiv εS)
+                                  ((RingHom.ker εS.toRingHom).toCotangent xS))
+                          (LinearEquiv.refl_apply s)))
+                      (Eq.mpr
+                        (id
+                          (congrArg
+                            (fun _a =>
+                              (VasiuICM.splitAugmentationConormalEquiv εS)
+                                  ((VasiuICM.splitAugmentationConormalEquiv
+                                        (VasiuICM.baseChangedPrincipalAugmentation ε)).symm
+                                    (s ⊗ₜ[TensorProduct R S H] _a)) =
+                                s •
+                                  (VasiuICM.splitAugmentationConormalEquiv εS)
+                                    ((RingHom.ker εS.toRingHom).toCotangent xS))
+                            (KaehlerDifferential.tensorKaehlerEquiv_tmul_D R S H (TensorProduct R S H) 1 ↑x)))
+                        (Eq.mpr
+                          (id
+                            (congrArg
+                              (fun _a =>
+                                (VasiuICM.splitAugmentationConormalEquiv εS)
+                                    ((VasiuICM.splitAugmentationConormalEquiv
+                                          (VasiuICM.baseChangedPrincipalAugmentation ε)).symm
+                                      (s ⊗ₜ[TensorProduct R S H] _a)) =
+                                  s •
+                                    (VasiuICM.splitAugmentationConormalEquiv εS)
+                                      ((RingHom.ker εS.toRingHom).toCotangent xS))
+                              (one_smul (TensorProduct R S H)
+                                ((KaehlerDifferential.D S (TensorProduct R S H))
+                                  ((algebraMap H (TensorProduct R S H)) ↑x)))))
+                          (Eq.mpr
+                            (id
+                              (congrArg
+                                (fun _a =>
+                                  (VasiuICM.splitAugmentationConormalEquiv εS)
+                                      ((VasiuICM.splitAugmentationConormalEquiv
+                                            (VasiuICM.baseChangedPrincipalAugmentation ε)).symm
+                                        (s ⊗ₜ[TensorProduct R S H]
+                                          (KaehlerDifferential.D S (TensorProduct R S H))
+                                            ((algebraMap H (TensorProduct R S H)) ↑x))) =
+                                    s • _a)
+                                (VasiuICM.splitAugmentationConormalEquiv_toCotangent εS xS)))
+                            (id
+                              (Eq.mpr
+                                (id
+                                  (congrArg (fun _a => _a = s • 1 ⊗ₜ[T] (KaehlerDifferential.D S T) ↑xS)
+                                    (LinearEquiv.apply_symm_apply
+                                      (VasiuICM.splitAugmentationConormalEquiv
+                                        (VasiuICM.baseChangedPrincipalAugmentation ε))
+                                      (s ⊗ₜ[TensorProduct R S H]
+                                        (KaehlerDifferential.D S (TensorProduct R S H))
+                                          ((algebraMap H (TensorProduct R S H)) ↑x)))))
+                                (id
+                                  (Eq.mpr
+                                    (id
+                                      (congrArg (fun _a => s ⊗ₜ[T] (KaehlerDifferential.D S T) (1 ⊗ₜ[R] ↑x) = _a)
+                                        (TensorProduct.smul_tmul' s 1 ((KaehlerDifferential.D S T) (1 ⊗ₜ[R] ↑x)))))
+                                    (Eq.mpr
+                                      (id
+                                        (congrArg
+                                          (fun _a =>
+                                            s ⊗ₜ[T] (KaehlerDifferential.D S T) (1 ⊗ₜ[R] ↑x) =
+                                              _a ⊗ₜ[T] (KaehlerDifferential.D S T) (1 ⊗ₜ[R] ↑x))
+                                          (smul_eq_mul s 1)))
+                                      (Eq.mpr
+                                        (id
+                                          (congrArg
+                                            (fun _a =>
+                                              s ⊗ₜ[T] (KaehlerDifferential.D S T) (1 ⊗ₜ[R] ↑x) =
+                                                _a ⊗ₜ[T] (KaehlerDifferential.D S T) (1 ⊗ₜ[R] ↑x))
+                                            (mul_one s)))
+                                        (Eq.refl (s ⊗ₜ[T] (KaehlerDifferential.D S T) (1 ⊗ₜ[R] ↑x)))))))))))))))))))))
+'VasiuICM.splitAugmentationCotangentBaseChange_tmul_toCotangent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 284ms
+cumulative profiling times:
+	elaboration 573ms
+	import 1.28s
+	initialization 30ms
+	interpretation 144ms
+	linting 0.703ms
+	parsing 0.206ms

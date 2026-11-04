@@ -1,0 +1,14 @@
+import took 1.59s
+VasiuICM.finiteCoordinateReduction_mem_kernel_product.{u_1, u_2, u_3, u_4} (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (r : A →+* B) (l : Type u_3) (t : Type u_4) [Fintype l] [Fintype t] (v : (l → A) × (t → A)) :
+  v ∈ VasiuICM.idealModuleProduct A ((l → A) × (t → A)) (RingHom.ker r) ↔
+    (VasiuICM.finiteCoordinateReduction A B r l t) v = 0
+'VasiuICM.finiteCoordinateReduction_mem_kernel_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 126ms
+cumulative profiling times:
+	elaboration 126ms
+	import 1.59s
+	initialization 40.9ms
+	interpretation 153ms
+	linting 0.442ms
+	parsing 0.0992ms

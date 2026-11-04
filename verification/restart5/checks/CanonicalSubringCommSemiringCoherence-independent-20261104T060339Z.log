@@ -1,0 +1,11 @@
+import took 795ms
+VasiuICM.canonicalSubring_commSemiring_coherence.{uR} (R : Type uR) [inst : CommRing R] (s : Subring R) :
+  CommRing.toCommSemiring = SubsemiringClass.toCommSemiring s
+'VasiuICM.canonicalSubring_commSemiring_coherence' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 14.5ms
+	import 795ms
+	initialization 28.8ms
+	interpretation 83.9ms
+	linting 0.336ms
+	parsing 0.0857ms

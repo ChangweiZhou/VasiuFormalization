@@ -1,0 +1,15 @@
+import took 1.39s
+VasiuICM.jacobsonBasisAutomorphism_exists_lift.{u_1, u_2, u_3, u_4, u_5} (A : Type u_1) (B : Type u_2) [CommRing A]
+  [CommRing B] (f : A →+* B) (M : Type u_3) (N : Type u_4) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module B N]
+  (ι : Type u_5) [Fintype ι] (b : Module.Basis ι A M) (c : Module.Basis ι B N) (r : M →ₛₗ[f] N)
+  (hf : Function.Surjective ⇑f) (hk : RingHom.ker f ≤ Ring.jacobson A) (hr : ∀ (i : ι), r (b i) = c i) (V : N ≃ₗ[B] N) :
+  ∃ U, ∀ (v : M), r (U v) = V (r v)
+'VasiuICM.jacobsonBasisAutomorphism_exists_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 208ms
+cumulative profiling times:
+	elaboration 208ms
+	import 1.39s
+	initialization 37.3ms
+	interpretation 148ms
+	linting 0.475ms
+	parsing 0.0991ms

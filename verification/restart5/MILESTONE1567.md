@@ -1,0 +1,3 @@
+# M1567 — Actual Breuil-map native residue basis
+
+For a local domain with E outside maximal-ideal square, a supplied finite basis of Q and E annihilating the literal cokernel of an arbitrary map Q to its sigma twist, constructs a native residue basis and finite/freeness. E nonzero and complementary reverse map are derived. Actual original cokernel is transported through faithful column matrix coordinates, then upgraded once under the supplied ht.module. No free-cokernel, injectivity or reverse-map premise. Original consumer and three universes unchanged; two proof-only elaboration repairs documented, failures preserved. No group realization.

@@ -1,0 +1,22 @@
+import took 1.42s
+verification/restart5/probes/WittBreuilFixedFamilyRangeMorphismOriginalTypeConsumer.lean:10:23: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+verification/restart5/probes/WittBreuilFixedFamilyRangeMorphismOriginalTypeConsumer.lean:15:7: warning: unused variable `ht`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+elaboration took 412ms
+cumulative profiling times:
+	attribute application 0.0129ms
+	elaboration 412ms
+	fix level params 0.756ms
+	import 1.42s
+	initialization 32.9ms
+	instantiate metavars 0.0111ms
+	interpretation 177ms
+	linting 3.96ms
+	parsing 3.61ms
+	process pre-definitions 0.952ms
+	share common exprs 1.7ms
+	type checking 32.1ms
+	typeclass inference 453ms

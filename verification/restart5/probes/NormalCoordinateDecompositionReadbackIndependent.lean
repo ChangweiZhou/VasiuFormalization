@@ -1,0 +1,5 @@
+import RequestProject.Reuse.NormalCoordinateDecompositionReadback
+#check VasiuICM.idealNormalInclusion_range_eq_prod
+#print axioms VasiuICM.idealNormalInclusion_range_eq_prod
+#check VasiuICM.normalCoordinate_original_decomposition
+#print axioms VasiuICM.normalCoordinate_original_decomposition

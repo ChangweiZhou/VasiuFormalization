@@ -1,0 +1,19 @@
+import took 1.19s
+verification/restart5/probes/NativeTensorMorphismPairCompositionOriginalTypeConsumer.lean:34:7: warning: unused variable `hlift13`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+elaboration took 361ms
+cumulative profiling times:
+	attribute application 0.0137ms
+	elaboration 361ms
+	fix level params 1.46ms
+	import 1.19s
+	initialization 34.2ms
+	instantiate metavars 0.0363ms
+	interpretation 167ms
+	linting 4.44ms
+	parsing 4.8ms
+	process pre-definitions 2.84ms
+	share common exprs 3.57ms
+	type checking 44.4ms
+	typeclass inference 1.21s

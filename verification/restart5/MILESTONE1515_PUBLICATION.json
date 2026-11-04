@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T02:06:28.380681+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1514,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NativeTensorOperatorPairMorphismSquares"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NativeTensorOperatorPairMorphismSquares.lean",
+      "original_sha256": "f124cfa9895e9e5d11b9340f5eb770a3c4f782141b2f7ec422f5d87951a64277"
+    },
+    {
+      "path": "verification/restart5/M1515_NATIVE_TENSOR_PAIR_MORPHISM_SQUARES_REVIEW.json",
+      "original_sha256": "8efbd417ba614f6b1fb052de100f303da0fec00dc40c31e3ed07964b7ec964e4"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1515.md",
+      "original_sha256": "c39b586f5475b282e9fee3d904c104960f36ed0fcbd2bb18eb99e21ffa6ebc55"
+    },
+    {
+      "path": "verification/restart5/checks/NativeTensorOperatorPairMorphismSquares-independent-20261104T020538Z.json",
+      "original_sha256": "487f2821bdf663e69034929fc5ebd2cf086642c156d4a5f16590e8e240ded040"
+    },
+    {
+      "path": "verification/restart5/checks/NativeTensorOperatorPairMorphismSquares-independent-20261104T020538Z.log",
+      "original_sha256": "d67009f0e3f77e96ac7b991703a1f53aa624eb499cd3506928e909cff74896c8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeTensorOperatorPairMorphismSquares.json",
+      "original_sha256": "89a188228883376ee69734b300ea91d378661f3a55de50403e9b3c5353e8fdfd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeTensorOperatorPairMorphismSquares.log",
+      "original_sha256": "3f01db8414aa7380febe48b2e9ab745876a965f63408fe8bc381c22241cefac0"
+    },
+    {
+      "path": "verification/restart5/checks/native-pair-morphism-squares-original-consumer-20261104T020539Z.json",
+      "original_sha256": "b4449cc29967ebafae23c20aec85fd66420654f0d4e4a18f1cb6634619c76023"
+    },
+    {
+      "path": "verification/restart5/checks/native-pair-morphism-squares-original-consumer-20261104T020539Z.log",
+      "original_sha256": "680b8b7be3a1082af3c7731d8fd2252ae2459b36db9d4223eda5c4fa2a62eaf9"
+    },
+    {
+      "path": "verification/restart5/probes/NativeTensorOperatorPairMorphismSquaresIndependent.lean",
+      "original_sha256": "6068a8e9561eac3cac187cda44c650ed92b71fdda29ed28a8812dcd27a9e1ad8"
+    },
+    {
+      "path": "verification/restart5/probes/NativeTensorOperatorPairMorphismSquaresOriginalTypeConsumer.lean",
+      "original_sha256": "c6b4a3ee213e6d195918abb4855edfa0869b5b3fd58d73b7647ccd8cc2359a07"
+    }
+  ]
+}

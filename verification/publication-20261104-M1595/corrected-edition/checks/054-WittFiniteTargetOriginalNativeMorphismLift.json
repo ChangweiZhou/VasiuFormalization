@@ -1,0 +1,59 @@
+{
+  "start_utc": "2026-11-04T15:28:17.390807+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/sources/RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.lean",
+  "source_sha256": "5beeb60cc8414ded1551a1bebff991b17016f8ff092e3b03dd42b22ecbbd3612",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.olean",
+    "RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.NormalOriginalSourceTensorOriginalMorphismLiftComposition": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/NormalOriginalSourceTensorOriginalMorphismLiftComposition.olean",
+      "sha256": "16f9cca53fe06afebcdc520ad118a8d10b5d92ff2113d5804859bd4f8c11593b"
+    },
+    "RequestProject.Reuse.WittFiniteTargetNormalNativeMorphismLift": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/WittFiniteTargetNormalNativeMorphismLift.olean",
+      "sha256": "47d79bc535d2dbdc538bd9e2908411699c5677ebd566835d08293b34dea8f8e5"
+    },
+    "RequestProject.Reuse.NormalOriginalMorphismNativeRestriction": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/NormalOriginalMorphismNativeRestriction.olean",
+      "sha256": "a15affa0613dfefd62dc8514b81c6053969936664a0a67f7a3bd4a177f51bb99"
+    },
+    "RequestProject.Reuse.NormalCoordinateMorphismSquares": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/NormalCoordinateMorphismSquares.olean",
+      "sha256": "dfc859b598984a4f9e34b34fd300bab9270dc0d451b40480cdc58fec7044c937"
+    },
+    "RequestProject.Reuse.NormalCoordinateMorphismPairInjectivity": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/NormalCoordinateMorphismPairInjectivity.olean",
+      "sha256": "385c85ec51223c89d3c9720484e4e442ff7645844e09d920bc7cc457b5b0084d"
+    },
+    "RequestProject.Reuse.NormalOriginalSourceTensorReverseReduction": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/NormalOriginalSourceTensorReverseReduction.olean",
+      "sha256": "de52916a7e74878cf927dadc68269e282a1456016e871ace99e342285a35384b"
+    }
+  },
+  "kind": "named",
+  "purpose": "User-requested obsolete-comment removal, unchanged code tokens",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T15:28:40.931870+00:00",
+  "log_sha256": "50b652e104523801322f345e8ba0d2a7f8708a081d5dafd7d53cb2ca6a5851a2",
+  "artifacts": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/WittFiniteTargetOriginalNativeMorphismLift.olean",
+      "sha256": "f5056361779468db88bdef9c34ca06f443aeb7b54d87e9756184ad4db6265c6c",
+      "bytes": 1079224
+    }
+  ]
+}

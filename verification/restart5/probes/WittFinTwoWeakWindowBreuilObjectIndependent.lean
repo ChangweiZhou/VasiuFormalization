@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittFinTwoWeakWindowBreuilObject
+set_option pp.universes true in
+#check VasiuICM.wittFinTwoWeakWindow_exists_breuilObjectRoundTrip
+#print axioms VasiuICM.wittFinTwoWeakWindow_exists_breuilObjectRoundTrip

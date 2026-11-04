@@ -1,0 +1,30 @@
+{
+  "start_utc": "2026-11-04T15:34:15.054919+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/sources/verification/restart5/probes/MatrixPivotReindexCokernelOriginalTypeConsumer.lean",
+  "source_sha256": "f459ce8c8b3f68fef462c1c27d53082b7ec6193a7b27e1be3a807c426e4c7fe1",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "verification/restart5/probes/MatrixPivotReindexCokernelOriginalTypeConsumer.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.MatrixPivotReindexCokernel": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/MatrixPivotReindexCokernel.olean",
+      "sha256": "b23fb51354c594d3fef0e10fdad5435b994cda251d385b05394b6de7aad1d16c"
+    }
+  },
+  "kind": "independent_or_original_consumer",
+  "purpose": "User-requested obsolete-comment removal, unchanged code tokens",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T15:34:16.732133+00:00",
+  "log_sha256": "1a65262269a8a4d1a71c053c15405b12fd3d07839a79774744de542fd75066a0"
+}

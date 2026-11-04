@@ -1,0 +1,46 @@
+import took 1.43s
+typeclass inference of LinearOrder took 136ms
+VasiuICM.wittFiniteTargetEnlargedOriginal_exists_chosenPair_normalIdentification.{uK, uP} (p : ℕ) [Fact (Nat.Prime p)]
+  (k : Type uK) [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (P : Type uP) [AddCommGroup P]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) P] :
+  let A := VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯;
+  let I :=
+    RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+      RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn);
+  let σ := VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯;
+  let δ := VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp;
+  ∀ (Q : Submodule (↥A) P) (hIP : I • ⊤ ≤ Q) (hproj : Module.Projective (↥A ⧸ I) (P ⧸ Q)) (D : ↥Q →ₛₗ[σ] P)
+    (F : P →ₛₗ[σ] P) (hact : ∀ (a : ↥I) (v : P) (q : ↥Q), ↑q = ↑a • v → D q = δ a • F v)
+    (hD : Submodule.span (↥A) (Set.range ⇑D) = ⊤),
+    ∃ r s e,
+      ∃ (hc : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion (↥A) I (Fin r) (Fin s)).range),
+        ∃ U,
+          (∀ (q : ↥(VasiuICM.idealNormalInclusion (↥A) I (Fin r) (Fin s)).range),
+              e ((VasiuICM.idealNormalSubmoduleDivided (↥A) I σ δ (Fin r) (Fin s) U) q) =
+                D ((VasiuICM.normalCoordinateSubmoduleEquiv (↥A) P I (Fin r) (Fin s) Q e hc) q)) ∧
+            (∀ (v : (Fin r → ↥A) × (Fin s → ↥A)),
+                e ((VasiuICM.idealNormalFrobenius (↥A) σ (↑p) (Fin r) (Fin s) U) v) = F (e v)) ∧
+              let B := VasiuICM.wittFiniteTargetRestrictedSubring p k n hn;
+              let f := VasiuICM.wittFiniteTargetStepMap p k n hn;
+              let J := RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn);
+              let τ := VasiuICM.wittFiniteTargetFrobenius p k n hn;
+              have δB := VasiuICM.wittFiniteTargetDividedFrobenius p k n hn hp;
+              have hIJ := ⋯;
+              have hf := ⋯;
+              (VasiuICM.normalOriginalSourceTensorFrobenius (↥A) (↥B) f (Fin r) (Fin s) P e τ (↑p) U,
+                  VasiuICM.normalOriginalSourceTensorDivided (↥A) (↥B) f I J (Fin r) (Fin s) P Q e hc hIJ hf τ δB U) =
+                VasiuICM.wittFiniteTargetEnlargedOriginal_tensorOperatorPair p k n hn hp P Q hIP hproj D F hact hD
+'VasiuICM.wittFiniteTargetEnlargedOriginal_exists_chosenPair_normalIdentification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 993ms
+cumulative profiling times:
+	elaboration 993ms
+	import 1.43s
+	initialization 29.1ms
+	interpretation 181ms
+	linting 0.397ms
+	parsing 0.0907ms
+	typeclass inference 146ms

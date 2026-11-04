@@ -1,0 +1,19 @@
+import took 1.18s
+'VasiuICM.breuilRangeWindow_morphismSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 62.3ms
+	attribute application 0.0129ms
+	elaboration 122ms
+	fix level params 1.01ms
+	import 1.18s
+	initialization 30.9ms
+	instantiate metavars 28.7ms
+	interpretation 189ms
+	let-to-have transformation 3.2ms
+	linting 3ms
+	parsing 2.71ms
+	process pre-definitions 1.39ms
+	share common exprs 2.49ms
+	tactic execution 101ms
+	type checking 16.7ms
+	typeclass inference 314ms

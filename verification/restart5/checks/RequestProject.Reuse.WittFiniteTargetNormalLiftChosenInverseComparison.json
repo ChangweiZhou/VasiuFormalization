@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittFiniteTargetNormalLiftChosenInverseComparison",
+  "start_utc": "2026-11-04T09:47:29.998236+00:00",
+  "source_sha256": "9e01bb277b7fe2e1784be487e72bdb48cfa6bfba7a6fb6d994dde8290a376bb0",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalLiftChosenInverseComparison.olean",
+    "RequestProject/Reuse/WittFiniteTargetNormalLiftChosenInverseComparison.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittFiniteTargetNormalLiftChosenComparison": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalLiftChosenComparison.olean",
+        "bytes": 2156760,
+        "sha256": "1ede86789c796ff35e9cbb3de20cb1e26f6a87a93eb42968267a1ab3dd661ccd"
+      }
+    ],
+    "RequestProject.Reuse.OriginalWindowEquivInverseSquares": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalWindowEquivInverseSquares.olean",
+        "bytes": 102072,
+        "sha256": "7e4504fe63425956e00734b6d4b0533c7a2d23107014d19e710abdbd5435524d"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T09:48:32.507398+00:00",
+  "log_sha256": "9cd4747336927641d80d7c2b29799b005d6dfb1c9a69b7d29237df22aa5e74fb",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetNormalLiftChosenInverseComparison.olean",
+      "bytes": 983144,
+      "sha256": "dfb87389bb0deb66313dd52366939981ccf5cc778312e3d527f96a280ebcdfbb"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+import took 1.29s
+typeclass inference of Semiring took 155ms
+typeclass inference of Semiring took 138ms
+typeclass inference of Module took 203ms
+typeclass inference of HSMul took 160ms
+typeclass inference of Module took 102ms
+typeclass inference of Semiring took 154ms
+typeclass inference of Semiring took 147ms
+typeclass inference of Module took 199ms
+typeclass inference of HSMul took 565ms
+typeclass inference of HSMul took 520ms
+elaboration took 294ms
+cumulative profiling times:
+	attribute application 0.0143ms
+	elaboration 295ms
+	fix level params 1.03ms
+	import 1.29s
+	initialization 29.4ms
+	instantiate metavars 0.0177ms
+	interpretation 151ms
+	linting 1.66ms
+	parsing 2.19ms
+	process pre-definitions 2.15ms
+	share common exprs 4.47ms
+	type checking 76.8ms
+	typeclass inference 5.31s

@@ -1,0 +1,81 @@
+import took 1.81s
+typeclass inference of LinearOrder took 220ms
+VasiuICM.wittFiniteTargetNormal_morphism_unique.{u_1, u_2, u_3, u_4, u_5} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1)
+  [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (l : Type u_2) (t : Type u_3)
+  (l2 : Type u_4) (t2 : Type u_5) [Fintype l] [Fintype t] [Fintype l2] [Fintype t2] :
+  let r := VasiuICM.wittFiniteTargetStepMap p k n hn;
+  let I := RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔ RingHom.ker r;
+  let σ := VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯;
+  have D := VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp;
+  let Q := (VasiuICM.idealNormalInclusion (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) I l t).range;
+  let Q2 := (VasiuICM.idealNormalInclusion (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) I l2 t2).range;
+  ∀
+    (U :
+      ((l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+          (t →
+            ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1)
+                ⋯))) ≃ₗ[↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)]
+        (l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+          (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)))
+    (U2 :
+      ((l2 → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+          (t2 →
+            ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1)
+                ⋯))) ≃ₗ[↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)]
+        (l2 → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+          (t2 → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)))
+    (f1 f2 :
+      (l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+          (t →
+            ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1)
+                ⋯)) →ₗ[↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)]
+        (l2 → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+          (t2 → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)))
+    (fq1 fq2 : ↥Q →ₗ[↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)] ↥Q2),
+    (∀ (q : ↥Q), ↑(fq1 q) = f1 ↑q) →
+      (∀ (q : ↥Q), ↑(fq2 q) = f2 ↑q) →
+        f1 ∘ₛₗ
+              VasiuICM.idealNormalSubmoduleDivided (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) I σ D l
+                t U =
+            VasiuICM.idealNormalSubmoduleDivided (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) I σ D l2
+                t2 U2 ∘ₛₗ
+              fq1 →
+          f2 ∘ₛₗ
+                VasiuICM.idealNormalSubmoduleDivided (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) I σ D
+                  l t U =
+              VasiuICM.idealNormalSubmoduleDivided (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) I σ D
+                  l2 t2 U2 ∘ₛₗ
+                fq2 →
+            f1 ∘ₛₗ
+                  VasiuICM.idealNormalFrobenius (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) σ (↑p) l t
+                    U =
+                VasiuICM.idealNormalFrobenius (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) σ (↑p) l2 t2
+                    U2 ∘ₛₗ
+                  f1 →
+              f2 ∘ₛₗ
+                    VasiuICM.idealNormalFrobenius (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) σ (↑p) l
+                      t U =
+                  VasiuICM.idealNormalFrobenius (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) σ (↑p) l2
+                      t2 U2 ∘ₛₗ
+                    f2 →
+                (∀
+                    (v :
+                      (l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+                        (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))),
+                    (VasiuICM.finiteCoordinateReduction (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+                          (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) r l2 t2)
+                        (f1 v) =
+                      (VasiuICM.finiteCoordinateReduction (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+                          (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) r l2 t2)
+                        (f2 v)) →
+                  f1 = f2 ∧ fq1 = fq2
+'VasiuICM.wittFiniteTargetNormal_morphism_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 878ms
+cumulative profiling times:
+	elaboration 878ms
+	import 1.81s
+	initialization 32.7ms
+	interpretation 224ms
+	linting 0.503ms
+	parsing 0.103ms
+	typeclass inference 233ms

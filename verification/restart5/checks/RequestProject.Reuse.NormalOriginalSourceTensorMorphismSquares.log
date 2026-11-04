@@ -1,0 +1,33 @@
+import took 1.16s
+.olean serialization took 280ms
+type checking took 103ms
+RequestProject/Reuse/NormalOriginalSourceTensorMorphismSquares.lean:86:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.normalOriginalSourceTensorMorphism_frobenius_square`:
+  hIJ
+  hQ
+  hQ'
+  hg
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hIJ hQ hQ' hg in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+tactic execution of Lean.Parser.Tactic.exact took 101ms
+cumulative profiling times:
+	.olean serialization 280ms
+	attribute application 0.0413ms
+	blocked (unaccounted) 50.4ms
+	congr simp thm 36.3ms
+	elaboration 222ms
+	fix level params 2.28ms
+	import 1.16s
+	initialization 32.2ms
+	instantiate metavars 5.75ms
+	interpretation 190ms
+	let-to-have transformation 0.289ms
+	linting 9.18ms
+	parsing 6.17ms
+	process pre-definitions 3.17ms
+	share common exprs 6.16ms
+	simp 87.5ms
+	tactic execution 353ms
+	type checking 220ms
+	typeclass inference 896ms

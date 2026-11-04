@@ -1,0 +1,42 @@
+import took 1.43s
+typeclass inference of LinearOrder took 154ms
+VasiuICM.wittFiniteTargetEnlargedOriginal_chosenPair_comparison.{uK, uX, uY} (p : ℕ) [Fact (Nat.Prime p)] (k : Type uK)
+  [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (X : Type uX) [AddCommGroup X]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) X]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) X]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) X] :
+  let A := VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯;
+  let I :=
+    RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+      RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn);
+  let σ := VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯;
+  let δ := VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp;
+  ∀ (QX : Submodule (↥A) X) (hIP : I • ⊤ ≤ QX) (hproj : Module.Projective (↥A ⧸ I) (X ⧸ QX)) (DX : ↥QX →ₛₗ[σ] X)
+    (FX : X →ₛₗ[σ] X) (hact : ∀ (a : ↥I) (v : X) (q : ↥QX), ↑q = ↑a • v → DX q = δ a • FX v)
+    (hD : Submodule.span (↥A) (Set.range ⇑DX) = ⊤),
+    let B := VasiuICM.wittFiniteTargetRestrictedSubring p k n hn;
+    let f := VasiuICM.wittFiniteTargetStepMap p k n hn;
+    let τ := VasiuICM.wittFiniteTargetFrobenius p k n hn;
+    ∀ (Y : Type uY) [inst : AddCommGroup Y] [inst_1 : Module (↥B) Y] (QY : Submodule (↥B) Y) (FY : Y →ₛₗ[τ] Y)
+      (DY : ↥QY →ₛₗ[τ] Y) (R : X →ₛₗ[f] Y) (RQ : ↥QX →ₛₗ[f] ↥QY),
+      (∀ (x : X), R (FX x) = FY (R x)) →
+        (∀ (q : ↥QX), R (DX q) = DY (RQ q)) →
+          ∀ (E : VasiuICM.ringHomTensorCarrier (↥A) (↥B) f X ≃ₗ[↥B] Y)
+            (EQ : ↥(VasiuICM.ringHomTensorMap (↥A) (↥B) f (↥QX) X QX.subtype).range ≃ₗ[↥B] ↥QY),
+            (∀ (x : X), E (VasiuICM.ringHomTensorTmul (↥A) (↥B) f X 1 x) = R x) →
+              (∀ (q : ↥QX), EQ (VasiuICM.normalOriginalSourceTensorHodgeGenerator (↥A) (↥B) f X QX q) = RQ q) →
+                have ops :=
+                  VasiuICM.wittFiniteTargetEnlargedOriginal_tensorOperatorPair p k n hn hp X QX hIP hproj DX FX hact hD;
+                ↑E ∘ₛₗ ops.1 = FY ∘ₛₗ ↑E ∧ ↑E ∘ₛₗ ops.2 = DY ∘ₛₗ ↑EQ
+'VasiuICM.wittFiniteTargetEnlargedOriginal_chosenPair_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 961ms
+cumulative profiling times:
+	elaboration 961ms
+	import 1.43s
+	initialization 29.7ms
+	interpretation 169ms
+	linting 0.384ms
+	parsing 0.0872ms
+	typeclass inference 165ms

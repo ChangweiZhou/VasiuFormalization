@@ -1,0 +1,14 @@
+{
+  "status": "UNCOMPILED_PROOF_ONLY_REPAIR",
+  "original": "/tmp/vasiu-arithmetic-base/BreuilConjugatedWindowMorphismLiftExistsUniqueGroupingRejected.lean",
+  "original_sha256": "14697c0738eb29a530a47a305ee16608e43c83db4fec8d8225e08fb423447b02",
+  "candidate": "/tmp/vasiu-arithmetic-base/BreuilConjugatedWindowMorphismLiftExistsUniqueGroupingCandidate.lean",
+  "candidate_sha256": "964375e6d7eae951ebd6e527ac525d9899cd0e005cc41bf27e51f12aff324aa8",
+  "consumer": "/tmp/vasiu-arithmetic-base/BreuilConjugatedWindowMorphismLiftOriginalTypeConsumer.lean",
+  "consumer_sha256": "229c810d3f5bce8ed4b8c3562d7136cca6aaeb3846b42659ffb60e3f67e4ca02",
+  "old_bytes": "  obtain \u27e8f, hftensor, hfphi, huniq\u27e9 := breuilRangeWindow_existsUnique_originalMorphism",
+  "new_bytes": "  obtain \u27e8f, \u27e8hftensor, hfphi\u27e9, huniq\u27e9 := breuilRangeWindow_existsUnique_originalMorphism",
+  "exact_reversal_verified": true,
+  "scope": "Explicitly group conjunctive existence predicate separately from ExistsUnique uniqueness function. Full statement, consumer, actions and five universes unchanged.",
+  "compiler_executed": false
+}

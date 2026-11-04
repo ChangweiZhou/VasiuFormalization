@@ -1,0 +1,3 @@
+# M1465 — Produced normal representation lift and operator laws
+
+From surjective scalar reduction, genuine normal operator reduction diagrams and downstairs morphism laws, the initial Q-preserving lift and its defect range are produced, then locally nilpotent correction gives an exact representation lift preserving reduction. A separate adapter recovers both D/F laws using the global scalar relation and a divided generator. Neither defect range nor target-operator annihilation is assumed. Two named and independent audits pass after exact notation-scoping/intermediate-RHS repairs. Actual finite-step specialization and uniqueness remain separate. Private beyond publication cutoff M1460.

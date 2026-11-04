@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittFiniteTargetLocalRing
+#check VasiuICM.wittFiniteTarget_isLocalRing
+#print axioms VasiuICM.wittFiniteTarget_isLocalRing

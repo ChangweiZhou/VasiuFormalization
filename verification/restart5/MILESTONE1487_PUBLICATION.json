@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-03T21:44:29.272246+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1486,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WeakOriginalNormalOperators"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WeakOriginalNormalOperators.lean",
+      "original_sha256": "20240aa80765f2d4542ee3c254ecbc690e9367d7c88359782b1684779ebccc8f"
+    },
+    {
+      "path": "verification/restart5/M1487_WEAK_SOURCE_NORMAL_OPERATORS_REVIEW.json",
+      "original_sha256": "27675d77e84864aa6bff73de7f13a05d4aa59ab188d8dd0b52b9cf4b730de20f"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1487.md",
+      "original_sha256": "7f4e42fbdafb621f56b752962caf26b1df724c32fc9de5887ab4e69531a0d7a0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WeakOriginalNormalOperators.json",
+      "original_sha256": "36595ed8332b5a24d28c8be65276c0d8b4edca9dd6ee6c1cf4e0511074b12d1f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WeakOriginalNormalOperators.log",
+      "original_sha256": "0ba3f24768ea776c0d1c167c5fe4e83a5f109fc8afa09bf220a39738173fbfdd"
+    },
+    {
+      "path": "verification/restart5/checks/WeakOriginalNormalOperators-independent-20261103T214310Z.json",
+      "original_sha256": "9fdbbf01d57ec29abe382791b614b1067a9e88275ebac83b0a081432529da69a"
+    },
+    {
+      "path": "verification/restart5/checks/WeakOriginalNormalOperators-independent-20261103T214310Z.log",
+      "original_sha256": "31800ec46c805d6777d24d6b2f378e1baf4f41d67f454d0765493d6573a679f4"
+    },
+    {
+      "path": "verification/restart5/checks/WeakOriginalNormalOperatorsOriginalTypeConsumer-20261103T214322Z.json",
+      "original_sha256": "137a057be99ee1d6e8d3218bdb4a7252d2becbf3e75d61227f1cdbe62b42a0f5"
+    },
+    {
+      "path": "verification/restart5/checks/WeakOriginalNormalOperatorsOriginalTypeConsumer-20261103T214322Z.log",
+      "original_sha256": "cd5502d57e7711aff0f923a0f538e8f2bc515143d123dbceae270497b9f9df51"
+    },
+    {
+      "path": "verification/restart5/probes/WeakOriginalNormalOperatorsIndependent.lean",
+      "original_sha256": "2eb538a80fec644ee59264979e3eea7b084d294252cc2ce2adda93e616dcf0c2"
+    },
+    {
+      "path": "verification/restart5/probes/WeakOriginalNormalOperatorsOriginalTypeConsumer.lean",
+      "original_sha256": "5f75954f6d52804a824924e3c0ba144eb1af16e64b1956bf5f78276e03fe8aa8"
+    }
+  ]
+}

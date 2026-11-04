@@ -1,0 +1,25 @@
+import took 1.59s
+VasiuICM.wittFiniteTargetNormalLift_chosen_inverse_comparison_cachedProposition.{uK, uL, uT, uP} (p : ℕ)
+  [Fact (Nat.Prime p)] (k : Type uK) [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p)
+  (l : Type uL) (t : Type uT) [Fintype l] [Fintype t] (P : Type uP) [AddCommGroup P]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) P] : Prop
+'VasiuICM.wittFiniteTargetNormalLift_chosen_inverse_comparison_cachedProposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.01s
+VasiuICM.wittFiniteTargetNormalLift_chosen_inverse_comparison.{uK, uL, uT, uP} (p : ℕ) [Fact (Nat.Prime p)]
+  (k : Type uK) [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (l : Type uL) (t : Type uT)
+  [Fintype l] [Fintype t] (P : Type uP) [AddCommGroup P]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) P] :
+  VasiuICM.wittFiniteTargetNormalLift_chosen_inverse_comparison_cachedProposition p k n hn hp l t P
+'VasiuICM.wittFiniteTargetNormalLift_chosen_inverse_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 997ms
+cumulative profiling times:
+	elaboration 2s
+	import 1.59s
+	initialization 33.6ms
+	interpretation 165ms
+	linting 0.685ms
+	parsing 0.193ms

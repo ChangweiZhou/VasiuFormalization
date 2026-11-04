@@ -1,0 +1,103 @@
+import took 1.42s
+VasiuICM.wittFinTwoWeakWindow_validComparisons_existsUnique_iso.{uK, uP} (p : Nat) [Fact (Nat.Prime p)] (k : Type uK)
+  [Field.{uK} k] [CharP.{uK} k p] [PerfectRing.{uK} k p] :
+  let S := MvPowerSeries.{0, uK} (Fin 2) (WittVector.{uK} p k);
+  let E := HSub.hSub.{uK, uK, uK} (↑p) (MvPowerSeries.X.{0, uK} 0);
+  have σ := VasiuICM.wittPowerSeriesFrobenius.{uK} 2 p k;
+  ∀ (P : Type uP) [inst : AddCommGroup.{uP} P] [inst_1 : Module.{uK, uP} S P] (Q : Submodule.{uK, uP} S P)
+    (D : LinearMap.{uK, uK, uP, uP} σ (↥Q) P) (r1 s1 r2 s2 : Nat)
+    (e1 : LinearEquiv.{uK, uK, uK, uP} (RingHom.id.{uK} S) (Prod.{uK, uK} (Fin r1 → S) (Fin s1 → S)) P)
+    (e2 : LinearEquiv.{uK, uK, uK, uP} (RingHom.id.{uK} S) (Prod.{uK, uK} (Fin r2 → S) (Fin s2 → S)) P)
+    (O1 : VasiuICM.PrincipalNormalOperators.{uK, uK, uK} S (Fin r1 → S) (Fin s1 → S) E σ)
+    (O2 : VasiuICM.PrincipalNormalOperators.{uK, uK, uK} S (Fin r2 → S) (Fin s2 → S) E σ),
+    let V1 := Prod.{uK, uK} (Fin r1 → S) (Fin s1 → S);
+    let Ulin1 :=
+      VasiuICM.principalNormalRepresentationLinearEquiv.{uK, uK, uK, 0} S (Fin r1 → S) (Fin s1 → S) E σ ⋯ O1
+        (Module.Basis.prod.{0, 0, uK, uK, uK} (Pi.basisFun.{uK, 0} S (Fin r1)) (Pi.basisFun.{uK, 0} S (Fin s1)));
+    let φ1 :=
+      ↑(LinearEquiv.symm.{uK, uK, uK, uK} Ulin1) ∘ₗ
+        VasiuICM.principalNormalMap.{uK, uK, uK} S (Fin r1 → S) (Fin s1 → S) E;
+    have B1 := Ulin1 ≪≫ₗ e1;
+    let V2 := Prod.{uK, uK} (Fin r2 → S) (Fin s2 → S);
+    let Ulin2 :=
+      VasiuICM.principalNormalRepresentationLinearEquiv.{uK, uK, uK, 0} S (Fin r2 → S) (Fin s2 → S) E σ ⋯ O2
+        (Module.Basis.prod.{0, 0, uK, uK, uK} (Pi.basisFun.{uK, 0} S (Fin r2)) (Pi.basisFun.{uK, 0} S (Fin s2)));
+    let φ2 :=
+      ↑(LinearEquiv.symm.{uK, uK, uK, uK} Ulin2) ∘ₗ
+        VasiuICM.principalNormalMap.{uK, uK, uK} S (Fin r2 → S) (Fin s2 → S) E;
+    have B2 := Ulin2 ≪≫ₗ e2;
+    ∀ (H1 : LinearEquiv.{uK, uK, uK, uP} (RingHom.id.{uK} S) ↥(LinearMap.range.{uK, uK, uK, uK} φ1) ↥Q)
+      (H2 : LinearEquiv.{uK, uK, uK, uP} (RingHom.id.{uK} S) ↥(LinearMap.range.{uK, uK, uK, uK} φ2) ↥Q)
+      (Drev1 :
+        LinearMap.{uK, uK, uK, uK} σ (↥(LinearMap.range.{uK, uK, uK, uK} φ1))
+          (VasiuICM.ringHomTensorCarrier.{uK, uK, uK} S S σ V1))
+      (Drev2 :
+        LinearMap.{uK, uK, uK, uK} σ (↥(LinearMap.range.{uK, uK, uK, uK} φ2))
+          (VasiuICM.ringHomTensorCarrier.{uK, uK, uK} S S σ V2)),
+      (∀ (q : ↥(LinearMap.range.{uK, uK, uK, uK} φ1)), Eq.{uP + 1} (↑(H1 q)) (B1 ↑q)) →
+        (∀ (q : ↥(LinearMap.range.{uK, uK, uK, uK} φ2)), Eq.{uP + 1} (↑(H2 q)) (B2 ↑q)) →
+          (∀ (q : ↥(LinearMap.range.{uK, uK, uK, uK} φ1)), Eq.{uP + 1} (B1 (Drev1 q)) (D (H1 q))) →
+            (∀ (q : ↥(LinearMap.range.{uK, uK, uK, uK} φ2)), Eq.{uP + 1} (B2 (Drev2 q)) (D (H2 q))) →
+              (∀ (v : Prod.{uK, uK} (Fin r1 → S) (Fin s1 → S)),
+                  Eq.{uK + 1} (Drev1 ((LinearMap.rangeRestrict.{uK, uK, uK, uK} φ1) v))
+                    (VasiuICM.ringHomTensorTmul.{uK, uK, uK} S S σ V1 1 v)) →
+                (∀ (v : Prod.{uK, uK} (Fin r2 → S) (Fin s2 → S)),
+                    Eq.{uK + 1} (Drev2 ((LinearMap.rangeRestrict.{uK, uK, uK, uK} φ2) v))
+                      (VasiuICM.ringHomTensorTmul.{uK, uK, uK} S S σ V2 1 v)) →
+                  ExistsUnique.{uK + 1} fun a =>
+                    And
+                      (∀ (v : Prod.{uK, uK} (Fin r1 → S) (Fin s1 → S)),
+                        Eq.{uK + 1} ((VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ V1 V2 ↑a) (φ1 v)) (φ2 (a v)))
+                      (And
+                        (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uK} S S σ V1),
+                          Eq.{uP + 1} (B2 ((VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ V1 V2 ↑a) z)) (B1 z))
+                        (And
+                          (∀
+                            (hf :
+                              ∀ (v : Prod.{uK, uK} (Fin r1 → S) (Fin s1 → S)),
+                                Eq.{uK + 1} ((VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ V1 V2 ↑a) (φ1 v))
+                                  (φ2 (a v)))
+                            (q : ↥(LinearMap.range.{uK, uK, uK, uK} φ1)),
+                            Eq.{uP + 1} (H2 ((VasiuICM.breuilRangeRestriction.{uK, uK, uK} S σ V1 V2 φ1 φ2 (↑a) hf) q))
+                              (H1 q))
+                          (And
+                            (∀ (w : Prod.{uK, uK} (Fin r2 → S) (Fin s2 → S)),
+                              Eq.{uK + 1}
+                                ((VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ V2 V1
+                                    ↑(LinearEquiv.symm.{uK, uK, uK, uK} a))
+                                  (φ2 w))
+                                (φ1 ((LinearEquiv.symm.{uK, uK, uK, uK} a) w)))
+                            (And
+                              (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uK} S S σ V2),
+                                Eq.{uP + 1}
+                                  (B1
+                                    ((VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ V2 V1
+                                        ↑(LinearEquiv.symm.{uK, uK, uK, uK} a))
+                                      z))
+                                  (B2 z))
+                              (∀
+                                (hf :
+                                  ∀ (w : Prod.{uK, uK} (Fin r2 → S) (Fin s2 → S)),
+                                    Eq.{uK + 1}
+                                      ((VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ V2 V1
+                                          ↑(LinearEquiv.symm.{uK, uK, uK, uK} a))
+                                        (φ2 w))
+                                      (φ1 ((LinearEquiv.symm.{uK, uK, uK, uK} a) w)))
+                                (q : ↥(LinearMap.range.{uK, uK, uK, uK} φ2)),
+                                Eq.{uP + 1}
+                                  (H1
+                                    ((VasiuICM.breuilRangeRestriction.{uK, uK, uK} S σ V2 V1 φ2 φ1
+                                        (↑(LinearEquiv.symm.{uK, uK, uK, uK} a)) hf)
+                                      q))
+                                  (H2 q))))))
+'VasiuICM.wittFinTwoWeakWindow_validComparisons_existsUnique_iso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 575ms
+cumulative profiling times:
+	elaboration 576ms
+	import 1.42s
+	initialization 32.5ms
+	interpretation 173ms
+	linting 0.519ms
+	parsing 0.106ms

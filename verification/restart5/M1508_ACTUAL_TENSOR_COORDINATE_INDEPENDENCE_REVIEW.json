@@ -1,0 +1,111 @@
+{
+  "milestone": "M1508",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorCoordinateIndependence.lean",
+  "source_sha256": "f4288b53011426e56da01f48e4a891c5051fefdf9865e9433e2c3e018abdd45e",
+  "ta_matches_production": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorCoordinateIndependence.json",
+      "receipt_sha256": "ff48ec2a6adaec9f1ca2fc166fc35155bf573bb9a10b49b8ffa93a296c65af3d",
+      "source_sha256": "f4288b53011426e56da01f48e4a891c5051fefdf9865e9433e2c3e018abdd45e",
+      "log_sha256": "a7403efa527f25ca40328ef7a91f55fbbe9d6a98c1ad217eefc22bd6f832391c",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:49:52.392159+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorCoordinateIndependence.olean",
+          "bytes": 429752,
+          "sha256": "a45bb259eed912bca3eac3f6fc2800d9d065e7d137f901e4abd4f74fb473dedd"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.NormalOriginalSourceTensorCoordinateIndependence": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorCoordinateIndependence.olean",
+            "bytes": 144312,
+            "sha256": "a3245f8fa6fb4a26d548c173244c87c975d1ab7c74b1c070a7f8859e91923cd2"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedStepDivided": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedStepDivided.olean",
+            "bytes": 754824,
+            "sha256": "539aee9b0264f75c87c40bc7d71780b9a02d6320c1ad93f8176560c569c43c90"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedKernel": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedKernel.olean",
+            "bytes": 410872,
+            "sha256": "839d727e488e7e233db398a03b7c1ad5be550bc6e5953227b18b00bee2849ad3"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetStepReadbacks": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetStepReadbacks.olean",
+            "bytes": 609344,
+            "sha256": "207e963ae57070d396655a928f183aa1311d74e2755a69e3c2b1bd48bbb5077a"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedOriginalTensorCoordinateIndependence-independent-20261104T004952Z.json",
+      "receipt_sha256": "939c06f1807d4b547a20325791dccc33f6d85edbf0563ad7bfee32e16ff41f75",
+      "source_sha256": "f05c8a2458312dca521f905a670489fc89ae1f99f9448ed09950ea60d6345ffb",
+      "log_sha256": "d50486fa49959530c358c06e888ea41fb3f5a66f1a8ec2b200bbe5d87028cdcf",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:49:54.724623+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/actual-tensor-coordinate-independence-original-consumer-20261104T004954Z.json",
+      "receipt_sha256": "ab7ceade5030a4cb3fd12fbfac8e6b149f772b9850da00eff030011fe9115f35",
+      "source_sha256": "48a7c11652c22552e67c2631159e340d3d5afada0d2d9815506772f08065c143",
+      "log_sha256": "7fe24e6420d884bdd8a1449ff5aebe4d29717388933538f39f4542e622eb7aad",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:50:02.083733+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declaration": "wittFiniteTargetEnlargedOriginal_tensorOperators_independent",
+  "independent_universes": [
+    "uK",
+    "uP",
+    "uL",
+    "uT",
+    "uL2",
+    "uT2"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_consumer_unchanged_sha256": "48a7c11652c22552e67c2631159e340d3d5afada0d2d9815506772f08065c143",
+  "metadata_policy": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/ACTUAL_ORIGINAL_TENSOR_COORDINATE_INDEPENDENCE_METADATA_POLICY.json",
+  "metadata_policy_sha256": "afdf7542f3ec840d17b6b669581237615ab99f85012b485ea89b826c02d2ac14",
+  "metadata_only_reversal_verified": true,
+  "scope": "Actual arbitrary-choice equality of literal native divided and Frobenius operators on same original P,Q,D,F, allowing independent finite coordinate index types.",
+  "premises": [
+    "Arbitrary two source normal coordinate equivalences and automorphisms",
+    "Each choice has original source D/F normal readbacks"
+  ],
+  "discharged": "Both original pure tensor readbacks derived from actual step ideal/Frobenius/divided compatibility, not assumed.",
+  "native_actions": "Same PB and actual QB=image tensor subtype with exact canonical actions.",
+  "not_assumed": [
+    "Desired operator equality",
+    "Tensor Q injectivity",
+    "Flatness",
+    "Only one selected pair of choices"
+  ],
+  "remaining": [
+    "Choice-independent restriction definitions and combined object/morphism packet",
+    "Group association/classification"
+  ],
+  "caps_unchanged": true,
+  "reviewer_compiled": false
+}

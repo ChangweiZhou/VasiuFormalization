@@ -1,0 +1,3 @@
+import RequestProject.Reuse.NormalOriginalSourceTensorMapEquality
+#check VasiuICM.normalOriginalSourceTensorMap_eq_of_reduction_square
+#print axioms VasiuICM.normalOriginalSourceTensorMap_eq_of_reduction_square

@@ -1,0 +1,120 @@
+{
+  "milestone": "M1505",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorMorphismSquares.lean",
+  "source_sha256": "9304135989d9e2d3b9b19610d14f5037aca1c7ee6448e1d8b85d43eb8d4e1e2e",
+  "ta_matches_production": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorMorphismSquares.json",
+      "receipt_sha256": "473b220f7e77b588064577780436761d9d444b6a991bcfad11c9632882635780",
+      "source_sha256": "9304135989d9e2d3b9b19610d14f5037aca1c7ee6448e1d8b85d43eb8d4e1e2e",
+      "log_sha256": "82339ef2c927a62e51e8f105d6b78096a826a6ca8d5b03b466ddb1b6fc28359c",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:33:05.528733+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorMorphismSquares.olean",
+          "bytes": 3028504,
+          "sha256": "5bb6226799da205061185564b7efd7c4bf83016574301f2aadc3fff61a21c5cd"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalNormalOperators": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalNormalOperators.olean",
+            "bytes": 325424,
+            "sha256": "d23a34b4fc42159c2af3ee7769ca8971d08c4958a5304bdb22907109116f4693"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalSourceTensorMorphismSquares": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorMorphismSquares.olean",
+            "bytes": 680896,
+            "sha256": "20f56a61c413b6d5a09f06f38a5165e879684d6beacd282bd5a5d1bbaad68e7a"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedStepDivided": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedStepDivided.olean",
+            "bytes": 754824,
+            "sha256": "539aee9b0264f75c87c40bc7d71780b9a02d6320c1ad93f8176560c569c43c90"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedKernel": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedKernel.olean",
+            "bytes": 410872,
+            "sha256": "839d727e488e7e233db398a03b7c1ad5be550bc6e5953227b18b00bee2849ad3"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetStepReadbacks": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetStepReadbacks.olean",
+            "bytes": 609344,
+            "sha256": "207e963ae57070d396655a928f183aa1311d74e2755a69e3c2b1bd48bbb5077a"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedOriginalTensorMorphismSquares-independent-20261104T003305Z.json",
+      "receipt_sha256": "d054a4309cd432a8e6666d3dee96e1298bea92e5ebc5c4a154d2ad330afb371a",
+      "source_sha256": "3e7c7d9823d16b6534a2a9d9bddd2d74a5ee82e047c28c2448db57e05b57eff6",
+      "log_sha256": "3e8d4c71026503895a7efd7d21cddba04868f229a8ced28339af692185a8909d",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:33:08.163016+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/actual-tensor-morphism-squares-original-consumer-20261104T003308Z.json",
+      "receipt_sha256": "dd8a809027dd5e14f365faa6678cf8441ed79b84b8a24cbc1ee60f7a49f249ab",
+      "source_sha256": "ea3164ec48f6b9208fae26cceb5898f2d88470bc29cb84cea64d40718d015612",
+      "log_sha256": "6c02b6a3ea7a71e52e7d44c24d1b5f13a3a1502d4f69e9d2aea54ea430661f5e",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:33:19.001317+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declaration": "wittFiniteTargetEnlargedOriginal_exists_tensorMorphismSquares",
+  "independent_universes": [
+    "uK",
+    "uP",
+    "uP2"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_consumer_unchanged_sha256": "ea3164ec48f6b9208fae26cceb5898f2d88470bc29cb84cea64d40718d015612",
+  "metadata_policy": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/ACTUAL_ORIGINAL_TENSOR_MORPHISM_SQUARES_METADATA_POLICY.json",
+  "metadata_policy_sha256": "1a33d988f1af4aaf4cb9af8ae8d2f7b58fc355956fdbefad6116e1ff6291eb3b",
+  "metadata_only_reversal_verified": true,
+  "scope": "Actual two-original-weak-source finite-step native tensor divided and Frobenius morphism squares.",
+  "quantifiers": "Each original object normalized exactly once by M1488; both tuples precede all original g/gq.",
+  "original_assumptions": [
+    "Each upper P finite-projective and Q contains I\u2022top",
+    "Each native P/Q projective under its exact hIP-derived action",
+    "Each original D/F satisfies ideal-action and span-D",
+    "Original g preserves Q",
+    "Original gq coe=g",
+    "Original gD=Dprime gq and gF=Fprime g"
+  ],
+  "discharged": "Original-to-normal reduction readbacks derived from produced heD/heF plus actual step Frobenius/divided compatibility and map_natCast; no desired native square assumed.",
+  "native_actions": "Exact tensor-map g, actual Hodge-image restriction and existing concrete native D/F definitions.",
+  "not_assumed": [
+    "Tensor Q injectivity",
+    "Flatness",
+    "Source coordinate choices as input"
+  ],
+  "excluded": [
+    "Coordinate-choice independence",
+    "Combined simultaneous full target certificate/morphism packet",
+    "Group association/classification"
+  ],
+  "caps_unchanged": true,
+  "reviewer_compiled": false
+}

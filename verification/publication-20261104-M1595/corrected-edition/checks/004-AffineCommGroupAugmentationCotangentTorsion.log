@@ -1,0 +1,21 @@
+import took 1.74s
+RequestProject/Reuse/AffineCommGroupAugmentationCotangentTorsion.lean:21:14: warning: unused variable `hx`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+cumulative profiling times:
+	.olean serialization 82.2ms
+	attribute application 0.0137ms
+	elaboration 30.5ms
+	fix level params 0.2ms
+	import 1.74s
+	initialization 31.7ms
+	instantiate metavars 0.605ms
+	interpretation 200ms
+	let-to-have transformation 6.6ms
+	linting 2.05ms
+	parsing 1.11ms
+	process pre-definitions 0.358ms
+	share common exprs 0.475ms
+	tactic execution 70.6ms
+	type checking 25.1ms
+	typeclass inference 59.2ms

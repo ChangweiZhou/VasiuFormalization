@@ -1,0 +1,21 @@
+import took 1.42s
+verification/restart5/probes/BreuilCokernelReversePairOriginalTypeConsumer.lean:7:19: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+verification/restart5/probes/BreuilCokernelReversePairOriginalTypeConsumer.lean:8:15: warning: unused variable `hE`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+cumulative profiling times:
+	attribute application 0.00906ms
+	elaboration 20ms
+	fix level params 0.0831ms
+	import 1.42s
+	initialization 31.4ms
+	instantiate metavars 0.0197ms
+	interpretation 162ms
+	linting 1.3ms
+	parsing 0.768ms
+	process pre-definitions 0.223ms
+	share common exprs 0.201ms
+	type checking 2.44ms
+	typeclass inference 91.2ms

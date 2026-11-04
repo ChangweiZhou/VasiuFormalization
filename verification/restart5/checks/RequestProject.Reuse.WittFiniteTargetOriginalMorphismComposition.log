@@ -1,0 +1,63 @@
+import took 1.82s
+elaboration took 239ms
+typeclass inference of Semiring took 165ms
+typeclass inference of Semiring took 165ms
+typeclass inference of Module took 220ms
+typeclass inference of Semiring took 170ms
+typeclass inference of Semiring took 163ms
+typeclass inference of Module took 220ms
+typeclass inference of Module took 105ms
+typeclass inference of Semiring took 170ms
+typeclass inference of Semiring took 150ms
+typeclass inference of Module took 213ms
+typeclass inference of Module took 101ms
+typeclass inference of Semiring took 156ms
+typeclass inference of Semiring took 145ms
+typeclass inference of Module took 189ms
+typeclass inference of Module took 102ms
+typeclass inference of Module took 109ms
+typeclass inference of Semiring took 155ms
+typeclass inference of Semiring took 142ms
+typeclass inference of Module took 210ms
+typeclass inference of Semiring took 159ms
+typeclass inference of Semiring took 164ms
+typeclass inference of Module took 212ms
+typeclass inference of Module took 113ms
+typeclass inference of Module took 128ms
+typeclass inference of Module took 101ms
+typeclass inference of Module took 109ms
+typeclass inference of Module took 110ms
+typeclass inference of Module took 252ms
+typeclass inference of Module took 246ms
+typeclass inference of Module took 115ms
+typeclass inference of Module took 255ms
+tactic execution of Lean.Parser.Tactic.intro took 112ms
+tactic execution of Lean.Parser.Tactic.refine took 951ms
+typeclass inference of Module took 109ms
+typeclass inference of Module took 106ms
+typeclass inference of Module took 110ms
+tactic execution of Lean.Parser.Tactic.exact took 8.36s
+instantiate metavars took 246ms
+let-to-have transformation took 399ms
+type checking took 957ms
+elaboration took 1.72s
+cumulative profiling times:
+	.olean serialization 36.8ms
+	attribute application 0.0286ms
+	compilation (IR) 2.6ms
+	compilation (LCNF base) 4.25ms
+	compilation (LCNF mono) 1.01ms
+	elaboration 1.96s
+	fix level params 10.9ms
+	import 1.82s
+	initialization 32.2ms
+	instantiate metavars 246ms
+	interpretation 293ms
+	let-to-have transformation 399ms
+	linting 6.36ms
+	parsing 8.35ms
+	process pre-definitions 18.8ms
+	share common exprs 47.6ms
+	tactic execution 9.56s
+	type checking 957ms
+	typeclass inference 13.1s

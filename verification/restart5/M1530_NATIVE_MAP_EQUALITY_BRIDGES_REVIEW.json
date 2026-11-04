@@ -1,0 +1,172 @@
+{
+  "milestone": "M1530",
+  "status": "PASS_ALL_SIX_GATES",
+  "modules": [
+    {
+      "module": "NormalOriginalSourceTensorMapEquality",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceTensorMapEquality.lean",
+      "source_sha256": "304b383a299684d5e4051bf7a35f41aefb1dd465d9e99d18dd842ca49157f94e",
+      "gates": [
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceTensorMapEquality.json",
+          "receipt_sha256": "b4e5dd5ac444bea72d98e4b893d166c4ec9d3cc6c36e3ba057ce46bffe7d867d",
+          "source_sha256": "304b383a299684d5e4051bf7a35f41aefb1dd465d9e99d18dd842ca49157f94e",
+          "log_sha256": "997a70b54c878db8f2bd6002e6082aa02ae50f65b521adf5aa30cf00e569eb0e",
+          "exit_code": 0,
+          "finish_utc": "2026-11-04T04:56:47.942602+00:00",
+          "artifacts_verified": [
+            {
+              "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorMapEquality.olean",
+              "bytes": 161416,
+              "sha256": "07c884370a537d96f498c923c8c0f5abeb443d09966c93202b6fe66d20fd2432"
+            }
+          ],
+          "direct_dependencies_verified": {
+            "RequestProject.Reuse.NormalOriginalSourceBaseChange": [
+              {
+                "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceBaseChange.olean",
+                "bytes": 118160,
+                "sha256": "6664daff38972fb11ad1ab7753775b5d9f0189237fcb1f8cee9573c841604d97"
+              }
+            ],
+            "RequestProject.Reuse.NormalCoordinateMorphismTransport": [
+              {
+                "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateMorphismTransport.olean",
+                "bytes": 575344,
+                "sha256": "05872fbc896d736bcae47991b948592db58d5feeb5bbad0145bbf6dcd49151dd"
+              }
+            ],
+            "RequestProject.Reuse.RingHomTensorSemilinearExt": [
+              {
+                "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomTensorSemilinearExt.olean",
+                "bytes": 113072,
+                "sha256": "3d2bd3cb8eda591df2f93f28d8b7fd7f142d49d448047ef0e90768634b56fa59"
+              }
+            ]
+          }
+        },
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorMapEquality-independent-20261104T045647Z.json",
+          "receipt_sha256": "1e7fa13d2d8b05a123a225613e765135e751904dfa93d7a6ef268a2b52e6931b",
+          "source_sha256": "c7ec6777a0bb09f5076d2d9a302aae8077b7151fa225d404994df3899b5225d7",
+          "log_sha256": "5137f3a9cc02808d06033be35cd50e1672306afad0e61ff117a76f3a14348f93",
+          "exit_code": 0,
+          "finish_utc": "2026-11-04T04:56:49.471197+00:00",
+          "artifacts_verified": [],
+          "direct_dependencies_verified": {}
+        },
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorMapEquality-original-consumer-20261104T045649Z.json",
+          "receipt_sha256": "21daa841613d175fe1b83f10eaf7cc8237585920192e48d6b80df8b116a12753",
+          "source_sha256": "e4eab668ea223b8ace30aff8de198c14e270486c8ce5370d7d53716dcf1b222e",
+          "log_sha256": "a5f9c24e7d6f5248806bf3acfbb859d7d1fe14ef7bc9a1f31e59589ca333409e",
+          "exit_code": 0,
+          "finish_utc": "2026-11-04T04:56:51.198998+00:00",
+          "artifacts_verified": [],
+          "direct_dependencies_verified": {}
+        }
+      ],
+      "declaration": "normalOriginalSourceTensorMap_eq_of_reduction_square",
+      "independent_universes": [
+        "uA",
+        "uB",
+        "uL",
+        "uT",
+        "uL2",
+        "uT2",
+        "uP",
+        "uP2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "original_consumer": "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorMapEqualityOriginalTypeConsumer.lean",
+      "original_consumer_unchanged_sha256": "e4eab668ea223b8ace30aff8de198c14e270486c8ce5370d7d53716dcf1b222e"
+    },
+    {
+      "module": "NormalOriginalSourceTensorHodgeMorphismEquality",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceTensorHodgeMorphismEquality.lean",
+      "source_sha256": "ca6777f9cbd800b4e31fdd286c0c7267907ab3ad241789d1b1b825ac90e465de",
+      "gates": [
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceTensorHodgeMorphismEquality.json",
+          "receipt_sha256": "ad2eda6b9add2b845d1fc399fd781014d6eeed271e7fb72f32f572136efe1809",
+          "source_sha256": "ca6777f9cbd800b4e31fdd286c0c7267907ab3ad241789d1b1b825ac90e465de",
+          "log_sha256": "7335e46a5642369f18bd72a5b3d2c035ec6dd536763e6679e1a2934646e6f705",
+          "exit_code": 0,
+          "finish_utc": "2026-11-04T04:56:53.273305+00:00",
+          "artifacts_verified": [
+            {
+              "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeMorphismEquality.olean",
+              "bytes": 118712,
+              "sha256": "b8c28932a50be09fac13bbf22fb5aba69dd455c79f4e1a74d24596e7da1b27f5"
+            }
+          ],
+          "direct_dependencies_verified": {
+            "RequestProject.Reuse.NormalOriginalSourceTensorHodgeMorphism": [
+              {
+                "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeMorphism.olean",
+                "bytes": 265656,
+                "sha256": "1f36f3f4dd8569e2ebe86ff4e6a2697ba77393ecc8fd1ad90d2b4f4b3e79d74a"
+              }
+            ]
+          }
+        },
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorHodgeMorphismEquality-independent-20261104T045653Z.json",
+          "receipt_sha256": "2c4d5b56bf74dd41504a361791ab0166a65d1fa55152ecd92262fb902c0c7e7f",
+          "source_sha256": "99e7ac3255f6e0b0873a6496383193927d13c36618df95f429a9723d24a66b50",
+          "log_sha256": "23cae333e3c54e413dce031745c76d99dc53fca3cd90e11afce1ac50ddfbeab0",
+          "exit_code": 0,
+          "finish_utc": "2026-11-04T04:56:54.760908+00:00",
+          "artifacts_verified": [],
+          "direct_dependencies_verified": {}
+        },
+        {
+          "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorHodgeMorphismEquality-original-consumer-20261104T045654Z.json",
+          "receipt_sha256": "5fc7f225f12fad8999dd20e0bd91c9e0c54c562ff97e36ac081ac9320083be74",
+          "source_sha256": "e0111eade6089e6906ea0dd6893bd1a8342bcbdae3954d5b9b0f963bba104b11",
+          "log_sha256": "367cd122356d2fdb051d433546a39ca883efce339db90118b5e8d16b61dcb047",
+          "exit_code": 0,
+          "finish_utc": "2026-11-04T04:56:56.707043+00:00",
+          "artifacts_verified": [],
+          "direct_dependencies_verified": {}
+        }
+      ],
+      "declaration": "normalOriginalSourceTensorHodgeMorphism_eq_of_ambient",
+      "independent_universes": [
+        "uA",
+        "uB",
+        "uP",
+        "uP2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "original_consumer": "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorHodgeMorphismEqualityOriginalTypeConsumer.lean",
+      "original_consumer_unchanged_sha256": "e0111eade6089e6906ea0dd6893bd1a8342bcbdae3954d5b9b0f963bba104b11"
+    }
+  ],
+  "ambient_scope": "Original source reduction square for upper u versus inverse-coordinate conjugate of arbitrary native g implies literal ringHomTensorMap u=g. Explicit original ambient coordinate equivalences, no scalar surjectivity, Hodge or operator premise.",
+  "hodge_scope": "Upper u preserves Q; literal tensorMap u=g and arbitrary native gq subtype compatibility imply existing native Hodge image restriction of u equals gq.",
+  "native_actions": "Canonical native tensor local group/module instances; Hodge carriers are ranges of tensor subtype.",
+  "not_assumed": [
+    "Tensor-Q injectivity",
+    "Flatness",
+    "Scalar-map surjectivity in either bridge",
+    "Desired upstairs lift existence"
+  ],
+  "proof": "Ambient equality by native tensor generator extensionality, ambient equivalence injectivity and reduction readbacks. Hodge equality by explicit LinearMap.ext/Subtype.ext, coercion readback and pointwise ambient equality.",
+  "sources_unchanged_from_drafts": true,
+  "metadata_exclusion_added": false,
+  "caps_unchanged": true,
+  "reviewer_compiled": false,
+  "remaining": [
+    "Actual arbitrary-upper morphism lift/uniqueness assembly remains separate.",
+    "No group association or classification claim."
+  ]
+}

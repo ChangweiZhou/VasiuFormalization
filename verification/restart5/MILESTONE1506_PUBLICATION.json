@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-04T00:37:42.228196+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1505,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.RingHomTensorSemilinearExt",
+    "RequestProject.Reuse.NormalOriginalSourceTensorHodgeSemilinearExt"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalOriginalSourceTensorHodgeSemilinearExt.lean",
+      "original_sha256": "c8497172c7d8c03873477b69f761d672f12fff3311849e63c0f32ec8e23212de"
+    },
+    {
+      "path": "RequestProject/Reuse/RingHomTensorSemilinearExt.lean",
+      "original_sha256": "e7948a272861fa1e407bd67e05024f932213503bd9ff110859eab4043839ddb2"
+    },
+    {
+      "path": "verification/restart5/M1506_NATIVE_TENSOR_SEMILINEAR_EXT_REVIEW.json",
+      "original_sha256": "2f7d13d9f1b54942b8ada744610882e8d35703c3dbdcf1a9a4087d2b3c525466"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1506.md",
+      "original_sha256": "dd5a54b9c13e537cbec404613cc3eae0010bbe306e5d24be4b0a12e8ce202663"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorHodgeSemilinearExt-independent-20261104T003647Z.json",
+      "original_sha256": "e4669e76860eb275c4cfc9fb65a3adabcda6550c91ccbd0c104439d29a531429"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorHodgeSemilinearExt-independent-20261104T003647Z.log",
+      "original_sha256": "987807faaa22fffe9d365d13987dffa072ffa63f41adaceabfa6e39ac13d35d9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorHodgeSemilinearExt.json",
+      "original_sha256": "301d281d5d156710df362b10bd23a514fb52785fbcfb34b2ad3b2fd64649131c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorHodgeSemilinearExt.log",
+      "original_sha256": "df209e4b31cbf804cf3584029578b0eeb976ce061317b548f230a83b83c5f594"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomTensorSemilinearExt.json",
+      "original_sha256": "b51dc911902bda7aa6fb4460c8ad917e5adcd3cc449a8596bc78186be48ab84e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomTensorSemilinearExt.log",
+      "original_sha256": "0b80e09f757a40141562c38eebb53b783c4cf580fda20f58173e3e8986023e47"
+    },
+    {
+      "path": "verification/restart5/checks/RingHomTensorSemilinearExt-independent-20261104T003642Z.json",
+      "original_sha256": "20131f4b8503fa9e05bc14d79b0b7f7b0e314161ac8e0e88e4c01e418a77699c"
+    },
+    {
+      "path": "verification/restart5/checks/RingHomTensorSemilinearExt-independent-20261104T003642Z.log",
+      "original_sha256": "24c4adf26f9b37c4b23ab6c46f38280a8816cd7fbb3da8ec28f879bf92889e85"
+    },
+    {
+      "path": "verification/restart5/checks/native-hodge-semilinear-ext-original-consumer-20261104T003648Z.json",
+      "original_sha256": "d1dde66eac9dc11ad9a30418d03ad7eae10e3fe4c7eb4570a04fd0ce0ee5fed4"
+    },
+    {
+      "path": "verification/restart5/checks/native-hodge-semilinear-ext-original-consumer-20261104T003648Z.log",
+      "original_sha256": "22cb9c691eb74be075da9c52860f5ba657a30bba2f535dc11d7c80b676dd9301"
+    },
+    {
+      "path": "verification/restart5/checks/native-tensor-semilinear-ext-original-consumer-20261104T003644Z.json",
+      "original_sha256": "dbfb5954de1b74bbe736c5bfc02ac12d6180f912f10b1229afac01a5b1cd412d"
+    },
+    {
+      "path": "verification/restart5/checks/native-tensor-semilinear-ext-original-consumer-20261104T003644Z.log",
+      "original_sha256": "47bf48da1e74e4476b9b8f8eb6d2b7d6a49702ec03efb1ea7572892dd25e4d7b"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorHodgeSemilinearExtIndependent.lean",
+      "original_sha256": "4a3ddc82c6c2c20bcabf3f824b6816428324a55ddcfce94c6b1ed052ba9848b3"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorHodgeSemilinearExtOriginalTypeConsumer.lean",
+      "original_sha256": "afd659f87732907334007d53f9b1d495689589063d8251d41b2a0b4891cecac1"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomTensorSemilinearExtIndependent.lean",
+      "original_sha256": "3070b247407beceedfe72d49dd275f05a45bd97cd66210f49a59a9a536d0bcb9"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomTensorSemilinearExtOriginalTypeConsumer.lean",
+      "original_sha256": "d574aa13ca74ece509156d51c587187929308150957297df2c6ca1ba2817f2c6"
+    }
+  ]
+}

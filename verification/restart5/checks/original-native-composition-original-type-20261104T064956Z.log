@@ -1,0 +1,28 @@
+import took 1.2s
+/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorOriginalMorphismLiftCompositionOriginalTypeConsumer.lean:42:7: warning: unused variable `heD`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorOriginalMorphismLiftCompositionOriginalTypeConsumer.lean:44:7: warning: unused variable `heF`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorOriginalMorphismLiftCompositionOriginalTypeConsumer.lean:45:7: warning: unused variable `heD'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorOriginalMorphismLiftCompositionOriginalTypeConsumer.lean:47:7: warning: unused variable `heF'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+elaboration took 240ms
+cumulative profiling times:
+	attribute application 0.0143ms
+	elaboration 254ms
+	fix level params 1.9ms
+	import 1.2s
+	initialization 29.6ms
+	instantiate metavars 0.157ms
+	interpretation 174ms
+	linting 7.18ms
+	parsing 5.35ms
+	process pre-definitions 4.58ms
+	share common exprs 6.27ms
+	type checking 55.5ms
+	typeclass inference 792ms

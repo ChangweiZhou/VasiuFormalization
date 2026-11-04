@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T03:35:16.066243+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1521,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NativeTensorOperatorPairComparison"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NativeTensorOperatorPairComparison.lean",
+      "original_sha256": "e27332102df0d0c3fb9118f4ecb51ecd7789e590cc13284662bf59e39319c45d"
+    },
+    {
+      "path": "verification/restart5/M1522_NATIVE_TENSOR_OPERATOR_PAIR_COMPARISON_REVIEW.json",
+      "original_sha256": "ff767d24def6515397d579abfb8b1c59df26d37ea53505ab55204562eae303e9"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1522.md",
+      "original_sha256": "55436e40e1585fcda9d83a597275979dafac42b713ab93aab84488cffc9b1707"
+    },
+    {
+      "path": "verification/restart5/checks/NativeTensorOperatorPairComparison-independent-20261104T033416Z.json",
+      "original_sha256": "70562561daea135506604ea0ca520794d982eebd6e2ab57dcc9ce82f5f191862"
+    },
+    {
+      "path": "verification/restart5/checks/NativeTensorOperatorPairComparison-independent-20261104T033416Z.log",
+      "original_sha256": "b71df69112c03734f18e0e7212ab9049697330b4cb54b5c201241d8cc11618ec"
+    },
+    {
+      "path": "verification/restart5/checks/NativeTensorOperatorPairComparison-original-consumer-20261104T033417Z.json",
+      "original_sha256": "eb204b6b695935303367209296a003c656cb85d387f59823432987bcf32b910f"
+    },
+    {
+      "path": "verification/restart5/checks/NativeTensorOperatorPairComparison-original-consumer-20261104T033417Z.log",
+      "original_sha256": "aa563ba7d208ed4a80d3591d9648f13616862baa3f168ccda601798ba6a28212"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeTensorOperatorPairComparison.json",
+      "original_sha256": "6cdfd89fdecb31891345595d2034953d8746c8a4fede4226160ba151a0bff736"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NativeTensorOperatorPairComparison.log",
+      "original_sha256": "559d2b543b16b4987dfc844f1183a052f2a5f7d6e947acc0ac52348084f1f755"
+    },
+    {
+      "path": "verification/restart5/probes/NativeTensorOperatorPairComparisonIndependent.lean",
+      "original_sha256": "c848031c3cd8ab0918b535c92d88c30048c4f16e241c4d1d70a6ae6909df5238"
+    },
+    {
+      "path": "verification/restart5/probes/NativeTensorOperatorPairComparisonOriginalTypeConsumer.lean",
+      "original_sha256": "3e78566b7305324370c95241436e8e68cfd23058d3ac0483d6180c8760ab3f30"
+    }
+  ]
+}

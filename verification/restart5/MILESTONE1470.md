@@ -1,0 +1,3 @@
+# M1470 — Actual enlarged finite-target representation lift
+
+For the literal finite-target step and canonically reduced normal automorphisms, a genuine downstairs D/F morphism has an upstairs representation-compatible lift with exact ambient reduction. Actual step surjectivity, kernel scalar relations, local nilpotence and reduction squares are discharged internally; initial lift and defect range are produced, not caller premises. Normal named export, independent standard-axiom audit and exact original-type consumer checked. No upstairs D/F-law, uniqueness, crystalline equivalence or group-association claim here. Private beyond public cutoff M1460.

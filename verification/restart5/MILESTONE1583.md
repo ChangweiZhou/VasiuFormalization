@@ -1,0 +1,3 @@
+# M1583 — Actual fixed-family full faithfulness
+
+The same full-S Witt object tuples are selected once and retain original complementary products, D/F readbacks, containment, ideal action, span, morphism squares and identity/composition. Arbitrary ambient linear maps preserving ranges and D uniquely descend to original Breuil morphisms; native tensor equality is derived, target injectivity discharged internally. Faithfulness does not assume tensor faithfulness. Four independent universes, normal/independent/original consumer all pass unchanged first try. No group or crystalline equivalence claimed.

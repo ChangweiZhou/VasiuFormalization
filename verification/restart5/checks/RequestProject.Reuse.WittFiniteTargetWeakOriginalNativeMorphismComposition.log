@@ -1,0 +1,60 @@
+import took 1.76s
+.olean serialization took 2.29s
+RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismComposition.lean:28:9: warning: unused variable `compositionUpperRing`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismComposition.lean:29:9: warning: unused variable `compositionLowerRing`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismComposition.lean:30:9: warning: unused variable `compositionOriginalModule1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismComposition.lean:31:9: warning: unused variable `compositionOriginalModule2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetWeakOriginalNativeMorphismComposition.lean:32:9: warning: unused variable `compositionOriginalModule3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module took 103ms
+typeclass inference of Module took 104ms
+typeclass inference of Module took 102ms
+typeclass inference of Module took 107ms
+typeclass inference of Module took 129ms
+typeclass inference of Module took 116ms
+typeclass inference of Module took 109ms
+typeclass inference of Module took 109ms
+typeclass inference of AddCommMonoid took 101ms
+typeclass inference of Module took 131ms
+typeclass inference of Module took 140ms
+typeclass inference of Module took 117ms
+typeclass inference of Module took 134ms
+typeclass inference of CoeFun took 123ms
+let-to-have transformation took 1.29s
+type checking took 378ms
+elaboration took 2.29s
+tactic execution of Lean.Parser.Tactic.refine took 205ms
+tactic execution of Lean.Parser.Tactic.refine took 201ms
+tactic execution of Lean.Parser.Tactic.refine took 207ms
+tactic execution of Lean.Parser.Tactic.refine took 336ms
+tactic execution of Lean.Parser.Tactic.refine took 306ms
+tactic execution of Lean.Parser.Tactic.apply took 2s
+tactic execution of Lean.Parser.Tactic.exact took 1.73s
+instantiate metavars took 199ms
+type checking took 1.24s
+cumulative profiling times:
+	.olean serialization 2.29s
+	attribute application 0.0284ms
+	elaboration 2.38s
+	fix level params 16.8ms
+	import 1.76s
+	initialization 32.1ms
+	instantiate metavars 199ms
+	interpretation 241ms
+	let-to-have transformation 1.29s
+	linting 46.1ms
+	parsing 9.14ms
+	process pre-definitions 97.8ms
+	share common exprs 56.8ms
+	tactic execution 5.77s
+	type checking 1.77s
+	typeclass inference 10s

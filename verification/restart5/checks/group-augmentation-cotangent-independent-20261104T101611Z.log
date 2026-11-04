@@ -1,0 +1,30 @@
+import took 1.56s
+GoodReductionJacobian.RelativeGroupLaw.augmentationCotangent_nsmul_eq_zero_of_schemeNsmul_eq_zero.{u} (R : Type u)
+  [CommRing.{u} R] (G : AlgebraicGeometry.Scheme.{u})
+  (g : Quiver.Hom.{u, u + 1} G (AlgebraicGeometry.Spec.{u} (CommRingCat.of.{u} R)))
+  (LG : GoodReductionJacobian.RelativeGroupLaw.{u} R g) (H : CommRingCat.{u}) [Algebra.{u, u} R ↑H]
+  (ι : Quiver.Hom.{u, u + 1} (AlgebraicGeometry.Spec.{u} H) G) [AlgebraicGeometry.IsOpenImmersion.{u} ι]
+  (hιg :
+    Eq.{u + 1} (CategoryTheory.CategoryStruct.comp.{u, u + 1} ι g)
+      (AlgebraicGeometry.Spec.map.{u} (CommRingCat.ofHom.{u} (algebraMap.{u, u} R ↑H))))
+  (hιe :
+    Subset.{u} (Set.range.{u, u + 1} ⇑(GoodReductionJacobian.RelativeGroupLaw.kwUnitSection.{u} LG))
+      (Set.range.{u, u + 1} ⇑ι)) :
+  have ε := GoodReductionJacobian.RelativeGroupLaw.kwAug.{u} LG H ι hιg hιe;
+  ∀ (m : Nat),
+    Eq.{u + 1} (GoodReductionJacobian.RelativeGroupLaw.schemeNsmul.{u} LG m)
+        (CategoryTheory.CategoryStruct.comp.{u, u + 1} g
+          (GoodReductionJacobian.RelativeGroupLaw.kwUnitSection.{u} LG)) →
+      ∀ (ω : Ideal.Cotangent.{u} (RingHom.ker.{u, u, u} (AlgHom.toRingHom.{u, u, u} ε))),
+        Eq.{u + 1} (HSMul.hSMul.{0, u, u} m ω) 0
+'GoodReductionJacobian.RelativeGroupLaw.augmentationCotangent_nsmul_eq_zero_of_schemeNsmul_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 545ms
+cumulative profiling times:
+	elaboration 545ms
+	import 1.56s
+	initialization 32.2ms
+	interpretation 162ms
+	linting 0.492ms
+	parsing 0.107ms

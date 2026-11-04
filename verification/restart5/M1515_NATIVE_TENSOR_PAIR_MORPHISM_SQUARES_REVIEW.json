@@ -1,0 +1,93 @@
+{
+  "milestone": "M1515",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NativeTensorOperatorPairMorphismSquares.lean",
+  "source_sha256": "f124cfa9895e9e5d11b9340f5eb770a3c4f782141b2f7ec422f5d87951a64277",
+  "ta_matches_production": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NativeTensorOperatorPairMorphismSquares.json",
+      "receipt_sha256": "89a188228883376ee69734b300ea91d378661f3a55de50403e9b3c5353e8fdfd",
+      "source_sha256": "f124cfa9895e9e5d11b9340f5eb770a3c4f782141b2f7ec422f5d87951a64277",
+      "log_sha256": "3f01db8414aa7380febe48b2e9ab745876a965f63408fe8bc381c22241cefac0",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T02:05:38.150839+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeTensorOperatorPairMorphismSquares.olean",
+          "bytes": 282216,
+          "sha256": "36474815438ee2cd0fde32bdb2a44ca8405bbcf7c6fd8bb74ae7d57bbedf55d3"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.NormalOriginalSourceTensorHodgeMorphism": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeMorphism.olean",
+            "bytes": 265656,
+            "sha256": "1f36f3f4dd8569e2ebe86ff4e6a2697ba77393ecc8fd1ad90d2b4f4b3e79d74a"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalSourceTensorHodgeSemilinearExt": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeSemilinearExt.olean",
+            "bytes": 136120,
+            "sha256": "4bbc17c2a11fcd030ba7c2ff7f87a2203d4ca34b880cb026cf235b68349abb9a"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NativeTensorOperatorPairMorphismSquares-independent-20261104T020538Z.json",
+      "receipt_sha256": "487f2821bdf663e69034929fc5ebd2cf086642c156d4a5f16590e8e240ded040",
+      "source_sha256": "6068a8e9561eac3cac187cda44c650ed92b71fdda29ed28a8812dcd27a9e1ad8",
+      "log_sha256": "d67009f0e3f77e96ac7b991703a1f53aa624eb499cd3506928e909cff74896c8",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T02:05:39.690387+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/native-pair-morphism-squares-original-consumer-20261104T020539Z.json",
+      "receipt_sha256": "b4449cc29967ebafae23c20aec85fd66420654f0d4e4a18f1cb6634619c76023",
+      "source_sha256": "c6b4a3ee213e6d195918abb4855edfa0869b5b3fd58d73b7647ccd8cc2359a07",
+      "log_sha256": "680b8b7be3a1082af3c7731d8fd2252ae2459b36db9d4223eda5c4fa2a62eaf9",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T02:05:41.598952+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declaration": "nativeTensorOperatorPair_morphism_squares",
+  "independent_universes": [
+    "uA",
+    "uB",
+    "uP",
+    "uP2"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_consumer_unchanged_sha256": "c6b4a3ee213e6d195918abb4855edfa0869b5b3fd58d73b7647ccd8cc2359a07",
+  "scope": "Literal native F/D semilinear composite squares for arbitrary pairs with original pure readbacks.",
+  "inputs": "Original g/gq, hg preservation, hcoe and original F/D squares; both native pairs have pure readbacks.",
+  "repair": "include gq hcoe hgF hgD in restores intended section hypotheses already supplied by unchanged full original-Type* consumer; exact reversal verified; no additional assumptions beyond intended consumer.",
+  "native_actions": "Eight canonical local tensor instances; literal PB and Hodge image QB, no tensor-Q identification.",
+  "proof": "M1506 ambient/Hodge semilinear ext, native tensor pure map and M1503 Hodge generator readbacks, Subtype.ext for gq coherence.",
+  "not_assumed": [
+    "Coordinates",
+    "Surjective f",
+    "Tensor-Q injectivity",
+    "Flatness",
+    "Desired native squares"
+  ],
+  "metadata_exclusion": false,
+  "caps_unchanged": true,
+  "reviewer_compiled": false,
+  "remaining": [
+    "Actual chosen-pair specialization",
+    "Chosen pair identity/composition packet",
+    "Group association/classification"
+  ]
+}

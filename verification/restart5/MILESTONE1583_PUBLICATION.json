@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T13:55:53.933036+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1582,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.WittBreuilFixedFamilyFullFaithful"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittBreuilFixedFamilyFullFaithful.lean",
+      "original_sha256": "dfa18fd7f43961fca5f6ce101d7a136d7730d229e33c50aef6148e4432f5a1da"
+    },
+    {
+      "path": "verification/restart5/M1583_WITT_FIXED_FAMILY_FULL_FAITHFUL_REVIEW.json",
+      "original_sha256": "5e008b104887b985c43cf2462d139444513d98ef46f9b4e32ba0690e7d2d5e37"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1583.md",
+      "original_sha256": "8680e6a63a7471bdf149dc207e6dd72394e8a787d89f64804a3eb9083234bddd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittBreuilFixedFamilyFullFaithful.json",
+      "original_sha256": "786227742f71a0028aab965d621808694fecdb84084341596dbc886117c5d75e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittBreuilFixedFamilyFullFaithful.log",
+      "original_sha256": "24a7fd0fb8c6859f45f5a1080972dbe9bf8b6094377adabbb518592f95de0294"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-fixed-family-full-faithful-independent-20261104T135449Z.json",
+      "original_sha256": "ddac39aa2e1cc40ad4c2b597f7d498ccec46ea68070d7e8015f671cfe6b00810"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-fixed-family-full-faithful-independent-20261104T135449Z.log",
+      "original_sha256": "71d50e4464d624ec487aff9fc82ad6a7208c6e99a03c4aa9ec211cf46e552f71"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-fixed-family-full-faithful-original-consumer-20261104T135451Z.json",
+      "original_sha256": "211fdd329ab5d411730ee1c883b080bb8ac8ab8ddfe34caea0e40842f455cd09"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-fixed-family-full-faithful-original-consumer-20261104T135451Z.log",
+      "original_sha256": "ccc6eed585aba39c929f5f8a0c388a446b903527cf0cdbc711c54738c0bf70ee"
+    },
+    {
+      "path": "verification/restart5/probes/WittBreuilFixedFamilyFullFaithfulIndependent.lean",
+      "original_sha256": "dad034a4e3cacfd0cff9c162e81d94843f481cfdf23ea51bc4e571e549adeae6"
+    },
+    {
+      "path": "verification/restart5/probes/WittBreuilFixedFamilyFullFaithfulOriginalTypeConsumer.lean",
+      "original_sha256": "409c72a870c3b771ed0510c4df4b4825e64c4e391ab307adcc8d9abb7eaa453c"
+    }
+  ]
+}

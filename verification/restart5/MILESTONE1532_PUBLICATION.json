@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T05:20:24.191403+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1531,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.NormalCoordinateMorphismPairInjectivity"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalCoordinateMorphismPairInjectivity.lean",
+      "original_sha256": "0577e2e0cfce3329a608a77b93cd74a1a5edf28575611f075c456b70fb9e94c8"
+    },
+    {
+      "path": "verification/restart5/M1532_NORMAL_COORDINATE_MORPHISM_PAIR_INJECTIVITY_REVIEW.json",
+      "original_sha256": "5f2b0e9bf94e1f90d34fd13ac4c88ee5ad2500d369561d959fb8a7a5c76d1378"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1532.md",
+      "original_sha256": "748f68a501a89b418af3e5b123285c6c84c2f7dcbd3d64b5568b6b359702f0cd"
+    },
+    {
+      "path": "verification/restart5/checks/NormalCoordinateMorphismPairInjectivity-independent-20261104T051907Z.json",
+      "original_sha256": "6c0e2a7709f6c28c1fdd348600e2ada187bd444f6deb7e08168293d743845c07"
+    },
+    {
+      "path": "verification/restart5/checks/NormalCoordinateMorphismPairInjectivity-independent-20261104T051907Z.log",
+      "original_sha256": "3c147afd5782fbc279dacdbc9879d6aefb30d9232cd369e8bf7480ac0dc83198"
+    },
+    {
+      "path": "verification/restart5/checks/NormalCoordinateMorphismPairInjectivity-original-type-20261104T051909Z.json",
+      "original_sha256": "bee58ccd379eb022706e7c19497ba2bc938ec4b8791ff117b46b5e817082768a"
+    },
+    {
+      "path": "verification/restart5/checks/NormalCoordinateMorphismPairInjectivity-original-type-20261104T051909Z.log",
+      "original_sha256": "a34f79a110600fda8fb341f8429aaeedd80fc5e839140dfac89a4cd00cc952a6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalCoordinateMorphismPairInjectivity.json",
+      "original_sha256": "ccd94243db084fc9204e39245d95a891e577918db3cc40805e54c957b8f1a523"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalCoordinateMorphismPairInjectivity.log",
+      "original_sha256": "cf89fc696bd31fccf45dd6003855d2b22c2c1b0cb4991b4328efa0a39e185310"
+    },
+    {
+      "path": "verification/restart5/probes/NormalCoordinateMorphismPairInjectivityIndependent.lean",
+      "original_sha256": "37557b9474001dfd024665d63d8f544dd8ef64720446daf16300bbbb1ab8ded8"
+    },
+    {
+      "path": "verification/restart5/probes/NormalCoordinateMorphismPairInjectivityOriginalTypeConsumer.lean",
+      "original_sha256": "daa7fdb035824401fa09e453cf69b6b9a54e753d881bf8773930d750f53ac37b"
+    }
+  ]
+}

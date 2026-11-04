@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.NormalCoordinateMorphismPairInjectivity",
+  "start_utc": "2026-11-04T05:19:05.902946+00:00",
+  "source_sha256": "0577e2e0cfce3329a608a77b93cd74a1a5edf28575611f075c456b70fb9e94c8",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateMorphismPairInjectivity.olean",
+    "RequestProject/Reuse/NormalCoordinateMorphismPairInjectivity.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.NormalCoordinateMorphismSquares": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateMorphismSquares.olean",
+        "bytes": 605008,
+        "sha256": "dfc859b598984a4f9e34b34fd300bab9270dc0d451b40480cdc58fec7044c937"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T05:19:07.907088+00:00",
+  "log_sha256": "cf89fc696bd31fccf45dd6003855d2b22c2c1b0cb4991b4328efa0a39e185310",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalCoordinateMorphismPairInjectivity.olean",
+      "bytes": 407168,
+      "sha256": "385c85ec51223c89d3c9720484e4e442ff7645844e09d920bc7cc457b5b0084d"
+    }
+  ]
+}

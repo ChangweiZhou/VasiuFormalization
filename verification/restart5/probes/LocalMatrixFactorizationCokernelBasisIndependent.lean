@@ -1,0 +1,7 @@
+import RequestProject.Reuse.LocalMatrixFactorizationCokernelBasis
+set_option pp.universes true in
+#check VasiuICM.localMatrixFactorization_exists_cokernelCoordinates
+#print axioms VasiuICM.localMatrixFactorization_exists_cokernelCoordinates
+set_option pp.universes true in
+#check VasiuICM.localMatrixFactorization_exists_nativeResidueBasis
+#print axioms VasiuICM.localMatrixFactorization_exists_nativeResidueBasis

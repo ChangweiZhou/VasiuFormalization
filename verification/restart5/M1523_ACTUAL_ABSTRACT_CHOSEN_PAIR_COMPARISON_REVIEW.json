@@ -1,0 +1,97 @@
+{
+  "milestone": "M1523",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalChosenPairComparison.lean",
+  "source_sha256": "404f0c5a1142803d59698f4ff832dafa20d589135da294182c2795e2894f1d6a",
+  "ta_matches_production": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalChosenPairComparison.json",
+      "receipt_sha256": "be96c3c853705867a008508dcba6b5cc741c3a6c9eaa6c79c9cac4f0c4167192",
+      "source_sha256": "404f0c5a1142803d59698f4ff832dafa20d589135da294182c2795e2894f1d6a",
+      "log_sha256": "2435002fc755d415b9768cb19f1e0816afcfd4ed32d8b87898d37e57bf1e31ff",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T03:48:42.585486+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalChosenPairComparison.olean",
+          "bytes": 472824,
+          "sha256": "b71168cbd0fd62e57fd6d4646de9b9bcbe77e2ef367d07376ff7104c82abf928"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorChosenPair": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorChosenPair.olean",
+            "bytes": 715568,
+            "sha256": "436a23ddb0a385a01fd1db90e4fa0fe889f5c71c74fd931b775194d3e2b89715"
+          }
+        ],
+        "RequestProject.Reuse.NativeTensorOperatorPairComparison": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NativeTensorOperatorPairComparison.olean",
+            "bytes": 181928,
+            "sha256": "7ffebd9c5cf29e36470bfc4f404fdf95e4d1c94eed1eee01eb946311bf1bd6a8"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedOriginalChosenPairComparison-independent-20261104T034842Z.json",
+      "receipt_sha256": "c30e215aa1798d25c6b516e4a2f2e9df8e1e7b01e3e7c9ee0e728722aa032a35",
+      "source_sha256": "d0f1712f3b7b2db8bb467f5bd1e0fc705131fe82b615809a2d8d1723a0915698",
+      "log_sha256": "8044e8107be6c21df855185356880fbddc67670ee5adaed8888ba75f8d739b02",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T03:48:45.257762+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedOriginalChosenPairComparison-original-consumer-20261104T034845Z.json",
+      "receipt_sha256": "43a14151697ad5739dd343b1597de9941c4c5d8634bd9f68a04f86429eda0bef",
+      "source_sha256": "5cb52610f432dff9bc0f221414330bf97055e0306cfdb02eec6f4617bbded312",
+      "log_sha256": "9e0074d19d5c13ecaadc4730c72d6803ab5d810baf5cc6d68d9e957d26f47a11",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T03:48:50.993642+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declaration": "wittFiniteTargetEnlargedOriginal_chosenPair_comparison",
+  "independent_universes": [
+    "uK",
+    "uX",
+    "uY"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "original_consumer": "/tmp/vasiu-arithmetic-base/WittFiniteTargetEnlargedOriginalChosenPairComparisonOriginalTypeConsumer.lean",
+  "original_consumer_unchanged_sha256": "5cb52610f432dff9bc0f221414330bf97055e0306cfdb02eec6f4617bbded312",
+  "scope": "Actual enlarged-frame chosen native pair compares through ambient E and Hodge EQ with abstract lower original operators. Both native semilinear composite squares are conclusions.",
+  "hypotheses": "Original finite-projective upper X, QX containing enlarged ideal times X; quotient projectivity under exact hIP-derived canonical action; original DX/FX action and generation laws. Abstract lower Y/QY/FY/DY, original reductions R/RQ with original F/D squares, and E/EQ with literal pure-generator readbacks.",
+  "proof": "Apply checked M1522 generic native pair comparison, discharge pure readbacks with M1512 actual chosen-pair specification. No supplied coordinates and no desired native squares assumed.",
+  "native_actions": "Original quotient module under hIP; four canonical native tensor local instances. Hodge carrier is range of tensor subtype, not tensor Q identified with its image.",
+  "metadata": {
+    "policy": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/ACTUAL_ABSTRACT_CHOSEN_PAIR_COMPARISON_METADATA_POLICY.json",
+    "policy_sha256": "e6e2550db40071b8e4e414c97bf1eceba76100234b73df8876fbeab190d87e80",
+    "exact_basename": "wittFiniteTargetEnlargedOriginal_chosenPair_comparison",
+    "exact_byte_reversal_verified": true,
+    "before_sha256": "03380d4217280f29ccbb29e8efda29ded6c721d5bdb91b6cc2c6e2856eccff91",
+    "theorem_type_proof_actions_unchanged": true,
+    "approval": {
+      "time_utc": "2026-11-04T03:44:32Z",
+      "reported_confirmation": "Proceed single exact-basename suggestion exclusion with unchanged theorem/proof/actions/universes and all normal independent original gates. Continue."
+    },
+    "causality": "Export-only evidence supports this controlled candidate; exact prior timeout cause not proved."
+  },
+  "caps_unchanged": true,
+  "reviewer_compiled": false,
+  "remaining": [
+    "Concrete normal-lift chosen comparison and its unchanged original consumer remain unresolved.",
+    "Selected-lift comparison does not establish arbitrary-upper-source fullness.",
+    "No group association or classification claim."
+  ]
+}

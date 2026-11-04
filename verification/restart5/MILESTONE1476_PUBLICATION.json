@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-03T18:43:56.629650+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1475,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.WittFiniteTargetNormalObjectLift"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFiniteTargetNormalObjectLift.lean",
+      "original_sha256": "9f501369f67ae735221b06fa4d997141053cf8ded24304510eb2560171d435b4"
+    },
+    {
+      "path": "verification/restart5/M1476_ACTUAL_OBJECT_LIFT_REVIEW.json",
+      "original_sha256": "b413eb2e5aa30a6fe2516ac8b23b567d5d363539c837ba10f9373f87dbc90326"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1476.md",
+      "original_sha256": "a769342cad502833704e0c7401e6fc4190c90ad9b2a119f0023f3b37f0dbb802"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetNormalObjectLift.json",
+      "original_sha256": "be9fbfe547ed7d0e3fb96ada778527cfe113b4227c74b870dc8d2abf9d426f6a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFiniteTargetNormalObjectLift.log",
+      "original_sha256": "6281ff0c0c80dd225c4fd9edf7c1d7ba3b1370e6af10521b4b725981405ce01c"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetNormalObjectLift-independent-20261103T184304Z.json",
+      "original_sha256": "004e6294bee317dcc8079ab1664d4f53f2ed75237b81f144c5df032ab807b836"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetNormalObjectLift-independent-20261103T184304Z.log",
+      "original_sha256": "2f0088205d91fe574b0c8846ac7aee957f3392145cccf7d8c8bf503cf74fd3dd"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetObject-original-type-consumer-20261103T184307Z.json",
+      "original_sha256": "97f173f548b398eb0b7416a68457dae0d90c547cd0ca33b43a49a34cc37d2c73"
+    },
+    {
+      "path": "verification/restart5/checks/WittFiniteTargetObject-original-type-consumer-20261103T184307Z.log",
+      "original_sha256": "e9dc9b7cacd846da252dbf70b24d617e2bbb707416cb0ebf4dbdcbd884bcbf22"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetNormalObjectLiftIndependent.lean",
+      "original_sha256": "2d0c55d019be41aca002c126904c10af6dbb345d4aa0f9df9e637928c97da495"
+    },
+    {
+      "path": "verification/restart5/probes/WittFiniteTargetObjectOriginalTypeConsumer.lean",
+      "original_sha256": "ebf46d73ed2c4c3f1272e7036c3eb1779fbda3f0ef75c7d23281700b836481e1"
+    }
+  ]
+}

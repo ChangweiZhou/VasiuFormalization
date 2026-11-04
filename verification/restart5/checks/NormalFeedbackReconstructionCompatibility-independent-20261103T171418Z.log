@@ -1,0 +1,30 @@
+import took 2.02s
+VasiuICM.semilinearCorrection_reconstruction_comp.{u_1, u_2, u_3, u_4} (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (M : Type u_2) (N : Type u_3) [AddCommGroup M] [Module A M] [AddCommGroup N] [Module A N] {ι : Type u_4} [Finite ι]
+  (b : Module.Basis ι A M) (Ψ : M →ₛₗ[σ] M) (hΨ : Submodule.span A (Set.range ⇑Ψ) = ⊤) (φ η : M →ₛₗ[σ] N)
+  (δ : M →ₗ[A] N)
+  (hδ :
+    δ - VasiuICM.semilinearLinearizationCorrection A σ M N b Ψ hΨ φ =
+      VasiuICM.semilinearLinearizationCorrection A σ M N b Ψ hΨ η) :
+  δ ∘ₛₗ Ψ - φ = η
+'VasiuICM.semilinearCorrection_reconstruction_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 388ms
+VasiuICM.idealNormalFeedback_add_representation.{u_1, u_3, u_5, u_6} (A : Type u_1) [CommRing A] (σ : A →+* A)
+  (N : Type u_3) [AddCommGroup N] [Module A N] (I : Ideal A) (l : Type u_5) (t : Type u_6)
+  (Ψ0 : (l → A) × (t → A) →ₛₗ[σ] (l → A) × (t → A)) (Q' : Submodule A N) (D' : ↥Q' →ₛₗ[σ] N) (F' : N →ₛₗ[σ] N)
+  (f0 δ : (l → A) × (t → A) →ₗ[A] N) (fq0 δq : ↥(VasiuICM.idealNormalInclusion A I l t).range →ₗ[A] ↥Q')
+  (hf0 : ∀ (q : ↥(VasiuICM.idealNormalInclusion A I l t).range), ↑(fq0 q) = f0 ↑q)
+  (hδq : ∀ (q : ↥(VasiuICM.idealNormalInclusion A I l t).range), ↑(δq q) = δ ↑q)
+  (hcor :
+    δ ∘ₛₗ Ψ0 - VasiuICM.idealNormalTargetRepresentation A I σ l t N (D' ∘ₛₗ δq) (F' ∘ₛₗ δ) =
+      VasiuICM.idealNormalTargetRepresentation A I σ l t N (D' ∘ₛₗ fq0) (F' ∘ₛₗ f0) - f0 ∘ₛₗ Ψ0) :
+  (∀ (q : ↥(VasiuICM.idealNormalInclusion A I l t).range), ↑((fq0 + δq) q) = (f0 + δ) ↑q) ∧
+    (f0 + δ) ∘ₛₗ Ψ0 = VasiuICM.idealNormalTargetRepresentation A I σ l t N (D' ∘ₛₗ (fq0 + δq)) (F' ∘ₛₗ (f0 + δ))
+'VasiuICM.idealNormalFeedback_add_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 414ms
+	import 2.02s
+	initialization 56.3ms
+	interpretation 216ms
+	linting 0.985ms
+	parsing 0.226ms

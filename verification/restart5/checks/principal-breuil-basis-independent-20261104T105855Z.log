@@ -1,0 +1,63 @@
+import took 1.36s
+VasiuICM.principalNormalOperators_exists_breuilPair_cokernel_basis.{uA, uL, uT, uI, uK} (A : Type uA) (L : Type uL)
+  (T : Type uT) [CommRing.{uA} A] [AddCommGroup.{uL} L] [Module.{uA, uL} A L] [AddCommGroup.{uT} T]
+  [Module.{uA, uT} A T] (E : A) (σ : RingHom.{uA, uA} A A) (hE : IsSMulRegular.{uA, uT} T E)
+  (O : VasiuICM.PrincipalNormalOperators.{uA, uL, uT} A L T E σ) (ι : Type uI)
+  (b : Module.Basis.{uI, uA, max uT uL} ι A (Prod.{uL, uT} L T)) [Finite.{uI + 1} ι] (κ : Type uK)
+  (bT : Module.Basis.{uK, uA, uT} κ A T) [Finite.{uK + 1} κ] :
+  have U := VasiuICM.principalNormalRepresentationLinearEquiv.{uA, uL, uT, uI} A L T E σ hE O b;
+  ∃ φ ψ,
+    And (Eq.{max (uL + 1) (uT + 1)} (ψ ∘ₗ φ) (HSMul.hSMul.{uA, max uL uT, max uL uT} E LinearMap.id.{uA, max uL uT}))
+      (And
+        (Eq.{max (max (uA + 1) (uL + 1)) (uT + 1)} (φ ∘ₗ ψ)
+          (HSMul.hSMul.{uA, max (max uA uL) uT, max (max uA uL) uT} E LinearMap.id.{uA, max (max uA uL) uT}))
+        (And (Function.Injective.{max (uL + 1) (uT + 1), max (max (uA + 1) (uL + 1)) (uT + 1)} ⇑φ)
+          (And
+            (∀
+              (q :
+                ↥(LinearMap.range.{uA, uA, max uL uT, max uL uT} (VasiuICM.principalNormalMap.{uA, uL, uT} A L T E))),
+              Eq.{max (max (uA + 1) (uL + 1)) (uT + 1)}
+                (φ
+                  ((LinearEquiv.symm.{uA, uA, max uL uT, max uL uT}
+                      (VasiuICM.principalNormalCoordinateEquiv.{uA, uL, uT} A L T E hE))
+                    q))
+                ((LinearEquiv.symm.{uA, uA, max (max uA uL) uT, max uL uT} U) ↑q))
+            (∃ (ht :
+              Module.IsTorsionBy.{uA, max (max (max uA uL) uT) (max uT uL) uA} A
+                (HasQuotient.Quotient.{max (max uT uL) uA, max (max uA uL) uT}
+                  (VasiuICM.ringHomTensorCarrier.{uA, uA, max uT uL} A A σ (Prod.{uL, uT} L T))
+                  (LinearMap.range.{uA, uA, max uL uT, max (max uA uL) uT} φ))
+                E),
+              ∃ C,
+                And
+                  (∀ (z : VasiuICM.ringHomTensorCarrier.{uA, uA, max uT uL} A A σ (Prod.{uL, uT} L T)),
+                    Eq.{uT + 1} (C (Submodule.Quotient.mk.{uA, max (max uA uL) uT} z))
+                      (Submodule.Quotient.mk.{uA, uT} (U z).2))
+                  (∃ β,
+                    And
+                      (∀ (i : κ),
+                        Eq.{max (max (uA + 1) (uL + 1)) (uT + 1)} (β i)
+                          (Submodule.Quotient.mk.{uA, max (max uA uL) uT}
+                            ((LinearEquiv.symm.{uA, uA, max (max uA uL) uT, max uL uT} U) (Prod.mk.{uL, uT} 0 (bT i)))))
+                      (And
+                        (Module.Finite.{uA, max (max (max uA uL) uT) (max uT uL) uA}
+                          (HasQuotient.Quotient.{uA, uA} A (Ideal.span.{uA} (singleton.{uA, uA} E)))
+                          (HasQuotient.Quotient.{max (max uT uL) uA, max (max uA uL) uT}
+                            (VasiuICM.ringHomTensorCarrier.{uA, uA, max uT uL} A A σ (Prod.{uL, uT} L T))
+                            (LinearMap.range.{uA, uA, max uL uT, max (max uA uL) uT} φ)))
+                        (Module.Free.{uA, max (max (max uA uL) uT) (max uT uL) uA}
+                          (HasQuotient.Quotient.{uA, uA} A (Ideal.span.{uA} (singleton.{uA, uA} E)))
+                          (HasQuotient.Quotient.{max (max uT uL) uA, max (max uA uL) uT}
+                            (VasiuICM.ringHomTensorCarrier.{uA, uA, max uT uL} A A σ (Prod.{uL, uT} L T))
+                            (LinearMap.range.{uA, uA, max uL uT, max (max uA uL) uT} φ)))))))))
+'VasiuICM.principalNormalOperators_exists_breuilPair_cokernel_basis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 304ms
+cumulative profiling times:
+	elaboration 304ms
+	import 1.36s
+	initialization 38.9ms
+	interpretation 154ms
+	linting 0.455ms
+	parsing 0.128ms

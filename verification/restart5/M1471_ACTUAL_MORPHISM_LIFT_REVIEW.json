@@ -1,0 +1,46 @@
+{
+  "milestone": "M1471",
+  "verdict": "PASS_ACTUAL_NORMAL_MORPHISM_LIFT",
+  "review_mode": "Exact-source semantic and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "WittFiniteTargetNormalMorphismLift",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetNormalMorphismLift.lean",
+      "sha256": "4fefb334a9b2ae73f1dc48206885d37311039c917b10d54481098e93f46b7255",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetNormalMorphismLift.json",
+      "named_finish": "2026-11-03T18:20:09.167346+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetNormalMorphismLift-independent-20261103T182009Z.json",
+      "independent_finish": "2026-11-03T18:20:12.281682+00:00",
+      "independent_consumer_sha256": "70b9a043400bb87bf62ff411c5cf5e9eec4ca8c1455951e8cba985531edbaeca",
+      "declarations": [
+        "wittFiniteTargetNormal_exists_morphism_lift"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "original_type_consumer": {
+    "source": "/tmp/vasiu-arithmetic-base/WittFiniteTargetMorphismOriginalTypeConsumer.lean",
+    "sha256": "d284565e93a39e0a0c92aa1f7498e8afe08b14b8c656f0414a39289768c34977",
+    "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetMorphism-original-type-consumer-20261103T182018Z.json",
+    "finish": "2026-11-03T18:20:30.382251+00:00",
+    "status": "PASS",
+    "exact_statement_text_matches": true
+  },
+  "scope": [
+    "Actual enlarged finite-target step. Inputs remain prime/perfect-field hypotheses, n>=1, p>=3, finite coordinate indices, upstairs U/U2 and genuine downstairs g/gq with coe and D/F commutation. Downstairs normal operators use canonical automorphism reduction.",
+    "Accepted actual representation lift internally produces f/fq, coe, representation compatibility and ambient reduction: actual scalar laws, pointwise nilpotence, reduction squares, initial lift and defect range are not caller premises.",
+    "This endpoint upgrades representation compatibility to BOTH actual divided and Frobenius commutation using the GLOBAL enlarged relation sigma(a)=p*D(a) for every ideal element and the produced included VOne with D(e)=1. It does not infer that global law from the kernel relation.",
+    "Conclusion: genuine ambient/Q morphism pair, coe readback, both operator laws and exact ambient reduction. Same canonical actions and literal enlarged ideal."
+  ],
+  "metadata": {
+    "command": "run_cmd Lean.modifyEnv fun env => Lean.LibrarySuggestions.nameDenyListExt.addEntry env \"wittFiniteTargetNormal_exists_morphism_lift\"",
+    "scope": "Approved distinctive name-component suggestion exclusion, including descendants sharing that component; no namespace/module exclusion.",
+    "effect": "Suggestion/signature-frequency metadata only, not theorem type/proof/kernel checking or actions; no cache manipulation or cap increase."
+  },
+  "limitations": [
+    "Existence only; uniqueness and final full-faithfulness assembly remain subsequent work.",
+    "Literal linear-model finite targets; no crystalline equivalence, inverse limit or group association.",
+    "Private continuation; public cutoff remains M1460."
+  ],
+  "verified": "Production/TA equality, named hash, complete independent inventory, consumer/log hashes, standard-axiom/no-sorryAx audit and exact original-type consumer statement verified."
+}

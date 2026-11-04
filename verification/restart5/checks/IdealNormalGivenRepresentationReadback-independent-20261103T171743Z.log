@@ -1,0 +1,15 @@
+import took 1.63s
+VasiuICM.idealNormalGivenRepresentation_normal.{u_1, u_2, u_3} (A : Type u_1) [CommRing A] (I : Ideal A) (σ : A →+* A)
+  (D : ↥I →ₛₗ[σ] A) (θ : A) (l : Type u_2) (t : Type u_3) [Fintype l] [Fintype t]
+  (U : ((l → A) × (t → A)) ≃ₗ[A] (l → A) × (t → A)) :
+  VasiuICM.idealNormalGivenRepresentation A I σ l t (VasiuICM.idealNormalSubmoduleDivided A I σ D l t U)
+      (VasiuICM.idealNormalFrobenius A σ θ l t U) =
+    VasiuICM.idealNormalRepresentation A σ l t U
+'VasiuICM.idealNormalGivenRepresentation_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 26.4ms
+	import 1.63s
+	initialization 44.7ms
+	interpretation 173ms
+	linting 0.508ms
+	parsing 0.322ms

@@ -1,0 +1,20 @@
+import took 1.1s
+'VasiuICM.matrixIndependentChange_exists_cokernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 127ms
+cumulative profiling times:
+	.olean serialization 36.1ms
+	attribute application 0.0172ms
+	elaboration 146ms
+	fix level params 0.367ms
+	import 1.1s
+	initialization 32ms
+	instantiate metavars 6ms
+	interpretation 155ms
+	let-to-have transformation 0.0461ms
+	linting 2.68ms
+	parsing 1.75ms
+	process pre-definitions 0.679ms
+	share common exprs 1.26ms
+	tactic execution 113ms
+	type checking 36.5ms
+	typeclass inference 136ms

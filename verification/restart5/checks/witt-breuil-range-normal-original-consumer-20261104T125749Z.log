@@ -1,0 +1,19 @@
+import took 1.42s
+/tmp/vasiu-arithmetic-base/WittFinTwoBreuilRangeNormalCoordinatesOriginalTypeConsumer.lean:10:19: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+elaboration took 398ms
+cumulative profiling times:
+	attribute application 0.0123ms
+	elaboration 399ms
+	fix level params 0.38ms
+	import 1.42s
+	initialization 28.7ms
+	instantiate metavars 0.00784ms
+	interpretation 172ms
+	linting 2.26ms
+	parsing 1.78ms
+	process pre-definitions 0.542ms
+	share common exprs 0.957ms
+	type checking 27.7ms
+	typeclass inference 362ms

@@ -1,0 +1,431 @@
+{
+  "milestone": "M1564",
+  "status": "PASS_INDEPENDENT_REVIEW_ALL_THREE_EXISTING_GATES",
+  "mode": "Read-only existing source/receipt/log/artifact review; no compiler.",
+  "named": {
+    "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.MatrixPivotReindexCokernel.json",
+    "receipt_sha256": "2f1be701f3e0bea04062263ca726ff66ce48e1dbb33405d46fb0ec6cc41d3278",
+    "exit_code": 0,
+    "finish_utc": "2026-11-04T12:14:36.119013+00:00",
+    "source_sha256": "9d0fe774d2048fa7824ee2eb9b8aba1cc563df0a6c302f85c8579661dd0871ad",
+    "source_matches": true,
+    "log_sha256": "4b5093695d16c2a83f9827bb8dc552ba060a87210120c88efa7830a6c2224c3d",
+    "log_matches": true,
+    "artifacts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/MatrixPivotReindexCokernel.olean",
+        "bytes": 313256,
+        "sha256": "257f56fe668a3ab7ac6d3154ba68bcdd7f06b2faf59acef3b9cc9d99a3a32ad7",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ],
+    "direct_dependencies": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.ilean",
+        "bytes": 52300,
+        "sha256": "e1b55a821ab161c7fecc6e697d9c821cdca6ea8469c7ff26431b44d9ed093822",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "ccc922bc2e3339fac9ce65e213cd9e06413f489e51fc6b17c07fa18ba704bd62",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.ir",
+        "bytes": 36080,
+        "sha256": "87f9c50d46062003bd8eb9d8f35dcf489bfd2338a872a8074c8065e2c5ac93f1",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "08a3676c6623ececc974ade47d7225c6196c5510148e1093936bc101465db9ae",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.olean",
+        "bytes": 248008,
+        "sha256": "84ca9d44f269b50bdc98d8f941f42d711ffceaa7c88d6286a49a37b519251c98",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "95ca2bbf1eae5724490e9086759e48d2324f285f9e5c51136df2318b877376c8",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.olean.private",
+        "bytes": 364344,
+        "sha256": "0fcb952e335292bba90aedf3e760138432f02abf73a32267829fe4ab60be8fd3",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "2af40afd70f5f0cad6e674f61dba6aa4264f46c69a7447e28935aa8738b42f51",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.olean.server",
+        "bytes": 23400,
+        "sha256": "f5785b922f489dd52beab4cc250a6c1e9b87e5a3bcd0e5be248f2de70e1ab3d0",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "341a0a8dca37b4050fb9d556b002a1a277520b06746662663d775c1f996aa62e",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Fin/Basic.trace",
+        "bytes": 247,
+        "sha256": "96d48483b9f90fd0a296dd3b8f871266289a75b45052727907e9587516a20f72",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Option.ilean",
+        "bytes": 27775,
+        "sha256": "eb3c42f5a69bd668d0e032ce181860b05a41660321f762ccf0432aae5347ae89",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Option.ilean.hash",
+        "bytes": 16,
+        "sha256": "42068da0c7351af2fa5c7ea8a028c9e998e1670d39a85aa70a504d78c8c36106",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Option.ir",
+        "bytes": 18992,
+        "sha256": "df9048228f97f6daaccf2624b6a453a1ff0fee7e9ee31b54913fbcdbdd8241df",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Option.ir.hash",
+        "bytes": 16,
+        "sha256": "b7b8e997ceeb204502cccdfe4ffc472c0f1da7178cf62818f1abec3b00140541",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Option.olean",
+        "bytes": 189712,
+        "sha256": "63e16d7bfd3acdfcbbe9f076051de53d16a47cb5ba714991e5130b8b4db92ef9",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Option.olean.hash",
+        "bytes": 16,
+        "sha256": "774d0c9e093a67b04d578cc74efaccb67cdd70c1c75b4c29d84d816837f3dab6",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Option.olean.private",
+        "bytes": 238328,
+        "sha256": "3f8b7b46899e686ca8614ac089b7ff4c9ddb31a78e7031308db4f3dadc6df79e",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Option.olean.private.hash",
+        "bytes": 16,
+        "sha256": "bbf7c6c2e774cc07ca13a776a3e9023635e190a453b4b7709e6580d470f8fc29",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Option.olean.server",
+        "bytes": 12944,
+        "sha256": "fe67efc37f142c819f0f6fee984fe8c309031057ff253f56e7f3c17c2049a9c9",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Option.olean.server.hash",
+        "bytes": 16,
+        "sha256": "72714d546848f4d46af6c97dbc72f99b43174bd275218638dcc2410017a7b811",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Logic/Equiv/Option.trace",
+        "bytes": 247,
+        "sha256": "ac1221a3f3a3392c0330e21d2e0348b1b12a34754e7ecba68f836725769f4086",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/ToLin.ilean",
+        "bytes": 125128,
+        "sha256": "d8c41dda3ebaa7c5a47bebc40d36f0b5c2a88e0af2e6d6c7de24cae18877caee",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/ToLin.ilean.hash",
+        "bytes": 16,
+        "sha256": "2d01c095f6d64614ed65e7a54d3f98d62485615c9d9621835a02cbeacacf6fb0",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/ToLin.ir",
+        "bytes": 39344,
+        "sha256": "3a1a29cfc02ad83a1ae1d2d243f5bbf2fdab7ca80962f80a72bf0f92ec60ce37",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/ToLin.ir.hash",
+        "bytes": 16,
+        "sha256": "0006ffa5a5735597ed27e1a60f4290ff1f589cfa0700f2330fa4acf1a35ec2ed",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/ToLin.olean",
+        "bytes": 2015976,
+        "sha256": "3c7cb1ecadc9c575c17384b92edb406339d7a6a5271edde42de8042b09f3642b",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/ToLin.olean.hash",
+        "bytes": 16,
+        "sha256": "e47a5a9084bfb4c43f3a722f94864f09b72e8be63254db4df6de90d1f4944763",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/ToLin.olean.private",
+        "bytes": 1895368,
+        "sha256": "bda6b78c875cf6ceafdcaca9f7285c53cbe9d1b89b30c6b81bbc63fa6389c314",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/ToLin.olean.private.hash",
+        "bytes": 16,
+        "sha256": "18c06c4d7110289f29cb9767ce3ca7d35ef65f071f794e0902763a2860fd81fc",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/ToLin.olean.server",
+        "bytes": 53344,
+        "sha256": "c42b8176b8a69f0e97d96fd6a7dcf7f0af53e064cfb4ec6a10891c7bb476f6d0",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/ToLin.olean.server.hash",
+        "bytes": 16,
+        "sha256": "de54d4b4944b1292add51c40b47a3a20a3866c6fadd9abce8fbd5472b5295a02",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Matrix/ToLin.trace",
+        "bytes": 247,
+        "sha256": "82805bdf883c889b65779c8bb2e618682a3c9175bd616e112709f9e58713fad5",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.ilean",
+        "bytes": 49531,
+        "sha256": "d9861a74a73ba915fd8c4477da1633fc9b0ed6cf3502513021b23ab167689df3",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "0ac0efc56562c66429ceafb78d7a888148eb96579f2d99bbe53a4eeb2ce48d1c",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.ir",
+        "bytes": 23352,
+        "sha256": "605796704e6669326f5e53f836b622fc6f239c0cf951cb55f971093b9fb5b146",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "277773e3aaee0c5bcfad38c05384bb86cb41adc29884c1bb1f686454a37f5e23",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean",
+        "bytes": 696752,
+        "sha256": "d5267519449b25bb4d46d6eae3884d7e001c73a9dfc8519b0c3b925dddbd8d55",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "d7901e76782b07e6b89d855a1d94d82b44d11b43216d08f4b3ff4448a0223556",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean.private",
+        "bytes": 478496,
+        "sha256": "5da9b3d337fca091fd23d885b30711c9e87cddf23bc95721f71a3c4e0dc50cb3",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "bafc74bda06e56f7264bd0dd4bd35a6ec44fb939c20154dee444c0f627029961",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean.server",
+        "bytes": 20296,
+        "sha256": "7236e1b569eba818b1d20d01e4d02b5a443dd2782eb35b9862b7c15ea3fe6a63",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "495d2a37b2be6de61cefcf9990ceeaebd8611999901314b4e8c064e686006023",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Basic.trace",
+        "bytes": 247,
+        "sha256": "872122676dd2e07053f05ef1eb350c6521770e2206a98899e0c4fdfd3e0822c0",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ]
+  },
+  "focused": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/matrix-pivot-reindex-independent-20261104T121436Z.json",
+      "receipt_sha256": "c9b7814a7c8737765e22f0bca88478fd1cecd305c73c0286a526c5e9bc827e36",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:14:37.634614+00:00",
+      "source_sha256": "a41170b074890a455cda28ba9e27648bcc98485c20efe8809c3fd935a589f8f2",
+      "source_matches": true,
+      "log_sha256": "9b29457b32a217555f31e1078278a12ee99fe11331f891aec86c3a6885ab76bb",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/matrix-pivot-reindex-original-consumer-20261104T121437Z.json",
+      "receipt_sha256": "1e79178cdef05b92393bb20ab1419edefc56c0dbeb8e684fda9af136f89100e2",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:14:39.267260+00:00",
+      "source_sha256": "f459ce8c8b3f68fef462c1c27d53082b7ec6193a7b27e1be3a807c426e4c7fe1",
+      "source_matches": true,
+      "log_sha256": "75eabe57e4745b229b6331afe37d292f552407c6ca5251810304fad8d30357e5",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    }
+  ],
+  "original_combined_consumer_unchanged": true,
+  "consumer_sha256": "f459ce8c8b3f68fef462c1c27d53082b7ec6193a7b27e1be3a807c426e4c7fe1",
+  "universes": {
+    "main": "uA plus independently generalized PUnit universe u_1. Fin indices are Type 0; no collapse of ring universe.",
+    "companion": "uB plus two independently generalized singleton universes u_1 and u_2 for eRow and eCol respectively. Allows rectangular cross-carrier matrix after reindex; compatible with same-universe main witnesses."
+  },
+  "main_exact_hypotheses": [
+    "CommRing A",
+    "n:Nat",
+    "E:A",
+    "Phi,Psi matrices on Fin(n+1)",
+    "i,j:Fin(n+1)",
+    "IsUnit(Phi i j)",
+    "Phi*Psi=E smul 1",
+    "Psi*Phi=E smul 1"
+  ],
+  "main_results": [
+    "Actual eRow/eCol send singleton to i/j.",
+    "Actual residual indices sent to i.succAbove/j.succAbove.",
+    "Phi0=Phi.submatrix eRow eCol, Psi0=Psi.submatrix eCol eRow.",
+    "Unit top-left and both E-product identities.",
+    "Actual cross-carrier quotient equivalence for coker Phi, literal class formula [x] -> [x composed eRow]."
+  ],
+  "companion_exact_hypotheses": [
+    "CommRing A",
+    "n:Nat",
+    "Psi matrix on Fin(n+1)",
+    "eRow/eCol actual equivalences to Fin(n+1)"
+  ],
+  "companion_results": [
+    "Coker Psi equivalent to quotient by range (Psi.submatrix eCol eRow).mulVecLin.",
+    "Literal class formula [x] -> [x composed eCol].",
+    "No unit, product, regularity, local-ring, torsion or freeness premise."
+  ],
+  "proof_review": "Both transports reuse Submodule.Quotient.equiv with actual function-coordinate equivalences; mulVecLin_submatrix and range_comp_of_range_eq_top prove exact mapped ranges.",
+  "standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_no_sorry_or_admit": true,
+  "successful_logs_no_sorryAx": true,
+  "repair_diff": [
+    "--- ",
+    "+++ ",
+    "@@ -50,11 +50,13 @@",
+    "   have hp0 : \u03a6\u2080 * \u03a8\u2080 = E \u2022 1 := by",
+    "     change \u03a6.submatrix eRow eCol * \u03a8.submatrix eCol eRow = _",
+    "     rw [Matrix.submatrix_mul_equiv \u03a6 \u03a8 eRow eCol eRow, hp,",
+    "-      Matrix.submatrix_smul, Matrix.submatrix_one_equiv]",
+    "+      Matrix.submatrix_smul]",
+    "+    simp only [Pi.smul_apply, Matrix.submatrix_one_equiv]",
+    "   have hp0' : \u03a8\u2080 * \u03a6\u2080 = E \u2022 1 := by",
+    "     change \u03a8.submatrix eCol eRow * \u03a6.submatrix eRow eCol = _",
+    "     rw [Matrix.submatrix_mul_equiv \u03a8 \u03a6 eCol eRow eCol, hp',",
+    "-      Matrix.submatrix_smul, Matrix.submatrix_one_equiv]",
+    "+      Matrix.submatrix_smul]",
+    "+    simp only [Pi.smul_apply, Matrix.submatrix_one_equiv]",
+    "   let eV := LinearEquiv.funCongrLeft A A eRow",
+    "   let eU := LinearEquiv.funCongrLeft A A eCol",
+    "   have hlin : \u03a6\u2080.mulVecLin ="
+  ],
+  "quarantined_failure": {
+    "receipt": "vasiu-isolated5-20261031/verification/restart5/rejected/20261104T121319Z-ReindexSubmatrixScalarApplication/RequestProject.Reuse.MatrixPivotReindexCokernel.json",
+    "sha256": "5a182527589dac0b04c783deb273de1857cc40eab7b0bf9d42ca4bb0928c9666",
+    "exit_code": 1,
+    "source_sha256": "3685f21284e92ec33972d40c7a4aa6d413ecfb4d9a144d3fbeea71b03cb10d60",
+    "not_accepted": true
+  },
+  "scope": "A-linear reindex transports only. No residue-linearity, finite-freeness, induction or group realization claim.",
+  "actions": "Only recovery review JSON written. No production edits or compiler."
+}

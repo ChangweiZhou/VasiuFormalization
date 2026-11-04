@@ -1,0 +1,25 @@
+import took 1.42s
+/tmp/vasiu-arithmetic-base/WittFinTwoWeakWindowMorphismLiftOriginalTypeConsumer.lean:14:7: warning: unused variable `hproj1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittFinTwoWeakWindowMorphismLiftOriginalTypeConsumer.lean:22:7: warning: unused variable `hproj2`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module.Flat took 107ms
+typeclass inference of Module.Flat took 102ms
+type checking took 117ms
+elaboration took 1.68s
+cumulative profiling times:
+	attribute application 0.018ms
+	elaboration 1.68s
+	fix level params 2.62ms
+	import 1.42s
+	initialization 30.1ms
+	instantiate metavars 0.0245ms
+	interpretation 198ms
+	linting 8.58ms
+	parsing 6.29ms
+	process pre-definitions 6.22ms
+	share common exprs 8.81ms
+	type checking 117ms
+	typeclass inference 3.02s

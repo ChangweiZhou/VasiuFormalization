@@ -1,0 +1,39 @@
+{
+  "start_utc": "2026-11-04T15:23:29.982530+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/sources/RequestProject/Reuse/BreuilRangeRestrictionFunctorial.lean",
+  "source_sha256": "f2c1fe75f3644da66fca178412fc4286ac7fd2d2b3c7bc1fa39983d9c4313128",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/BreuilRangeRestrictionFunctorial.olean",
+    "RequestProject/Reuse/BreuilRangeRestrictionFunctorial.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.NativeTensorMorphismFunctorial": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/NativeTensorMorphismFunctorial.olean",
+      "sha256": "5a138bdae194e8e2f45504b87b7d8590d517926fb8502f527b8b53be18967207"
+    }
+  },
+  "kind": "named",
+  "purpose": "User-requested obsolete-comment removal, unchanged code tokens",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T15:23:32.524162+00:00",
+  "log_sha256": "7a3ef8ef2e0b8cd870f02621d726b7bed7d238f9a8a77ea4dcebb21726fd47ec",
+  "artifacts": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/BreuilRangeRestrictionFunctorial.olean",
+      "sha256": "71db5c453d0ca7f01a3bed1ee2136cf2b9d93b9a30a0ee9ced50fefe4a09ac2a",
+      "bytes": 314728
+    }
+  ]
+}

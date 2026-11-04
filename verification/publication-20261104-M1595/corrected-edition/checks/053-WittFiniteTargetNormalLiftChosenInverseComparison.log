@@ -1,0 +1,102 @@
+import took 1.63s
+.olean serialization took 279ms
+RequestProject/Reuse/WittFiniteTargetNormalLiftChosenInverseComparison.lean:20:8: warning: unused variable `σ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetNormalLiftChosenInverseComparison.lean:25:9: warning: unused variable `chosenComparisonUpperRing`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetNormalLiftChosenInverseComparison.lean:26:9: warning: unused variable `chosenComparisonLowerRing`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetNormalLiftChosenInverseComparison.lean:27:9: warning: unused variable `chosenComparisonNormalModule`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittFiniteTargetNormalLiftChosenInverseComparison.lean:28:9: warning: unused variable `chosenComparisonHodgeModule`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Semiring took 246ms
+typeclass inference of Semiring took 138ms
+typeclass inference of Module took 309ms
+typeclass inference of Module took 229ms
+typeclass inference of Semiring took 144ms
+typeclass inference of Semiring took 129ms
+typeclass inference of Module took 190ms
+typeclass inference of Semiring took 143ms
+typeclass inference of Semiring took 133ms
+typeclass inference of Module took 189ms
+typeclass inference of Semiring took 143ms
+typeclass inference of Semiring took 134ms
+typeclass inference of Module took 189ms
+typeclass inference of Semiring took 142ms
+typeclass inference of Semiring took 132ms
+typeclass inference of Module took 188ms
+typeclass inference of Semiring took 146ms
+typeclass inference of Semiring took 146ms
+typeclass inference of Module took 203ms
+typeclass inference of HSMul took 579ms
+typeclass inference of HSMul took 660ms
+typeclass inference of Semiring took 161ms
+typeclass inference of Semiring took 155ms
+typeclass inference of Module took 218ms
+typeclass inference of Semiring took 157ms
+typeclass inference of Semiring took 151ms
+typeclass inference of Module took 217ms
+typeclass inference of AddCommMonoid took 168ms
+typeclass inference of CoeFun took 167ms
+typeclass inference of CoeT took 205ms
+typeclass inference of CoeFun took 159ms
+typeclass inference of CoeFun took 160ms
+let-to-have transformation took 994ms
+type checking took 682ms
+process pre-definitions took 102ms
+elaboration took 1.11s
+typeclass inference of Semiring took 154ms
+typeclass inference of Semiring took 142ms
+typeclass inference of Module took 210ms
+typeclass inference of Module took 240ms
+typeclass inference of Semiring took 153ms
+typeclass inference of Semiring took 141ms
+typeclass inference of Module took 211ms
+typeclass inference of Semiring took 158ms
+typeclass inference of Semiring took 141ms
+typeclass inference of Module took 206ms
+typeclass inference of Semiring took 158ms
+typeclass inference of Semiring took 145ms
+typeclass inference of Module took 227ms
+typeclass inference of Semiring took 157ms
+typeclass inference of Semiring took 155ms
+typeclass inference of Module took 213ms
+tactic execution of Lean.Parser.Tactic.exact took 134ms
+tactic execution of Lean.Parser.Tactic.refine took 1.03s
+typeclass inference of Semiring took 144ms
+typeclass inference of Semiring took 134ms
+typeclass inference of Module took 194ms
+typeclass inference of AddCommMonoid took 239ms
+tactic execution of Lean.Parser.Tactic.apply took 7.84s
+tactic execution of Lean.Parser.Tactic.exact took 174ms
+tactic execution of Lean.Parser.Tactic.exact took 6.55s
+typeclass inference of AddCommMonoid took 162ms
+typeclass inference of Module took 388ms
+tactic execution of Lean.Parser.Tactic.exact took 17.9s
+instantiate metavars took 113ms
+type checking took 2.59s
+cumulative profiling times:
+	.olean serialization 279ms
+	attribute application 0.029ms
+	congr simp thm 1.7ms
+	elaboration 1.19s
+	fix level params 6.86ms
+	import 1.63s
+	initialization 31.9ms
+	instantiate metavars 113ms
+	interpretation 212ms
+	let-to-have transformation 994ms
+	linting 28.3ms
+	parsing 10.2ms
+	process pre-definitions 108ms
+	share common exprs 28.7ms
+	simp 20.8ms
+	tactic execution 34.1s
+	type checking 3.63s
+	typeclass inference 21.2s

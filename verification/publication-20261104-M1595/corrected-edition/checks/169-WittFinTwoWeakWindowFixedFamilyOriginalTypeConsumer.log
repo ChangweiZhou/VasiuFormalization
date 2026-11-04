@@ -1,0 +1,21 @@
+import took 1.49s
+verification/restart5/probes/WittFinTwoWeakWindowFixedFamilyOriginalTypeConsumer.lean:16:7: warning: unused variable `hproj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module.Flat took 104ms
+type checking took 149ms
+elaboration took 1.28s
+cumulative profiling times:
+	attribute application 0.0155ms
+	elaboration 1.28s
+	fix level params 2.75ms
+	import 1.49s
+	initialization 32.9ms
+	instantiate metavars 0.021ms
+	interpretation 211ms
+	linting 6.58ms
+	parsing 7.69ms
+	process pre-definitions 6.14ms
+	share common exprs 8.68ms
+	type checking 149ms
+	typeclass inference 3.74s

@@ -1,0 +1,35 @@
+{
+  "milestone": "M1467",
+  "verdict": "PASS_FROBENIUS_COMPONENT_ONLY",
+  "review_mode": "Exact-source semantic and receipt/hash review; no reviewer compilation.",
+  "modules": [
+    {
+      "module": "WittFiniteTargetNormalFrobeniusReduction",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittFiniteTargetNormalFrobeniusReduction.lean",
+      "sha256": "deb73e81001887a48b0e9780ea7a5fef0f6737c48ad462dc3b1d3d63bae7def2",
+      "named_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetNormalFrobeniusReduction.json",
+      "named_finish": "2026-11-03T17:46:41.053167+00:00",
+      "independent_receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetNormalFrobeniusReduction-independent-20261103T174641Z.json",
+      "independent_finish": "2026-11-03T17:46:44.151043+00:00",
+      "independent_consumer_sha256": "828b89bc1ad5e23ceacbd1c15d189936b4fae24176ecd793f020a60f002cfcc0",
+      "declarations": [
+        "wittFiniteTargetNormal_frobenius_reduction"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "scope": [
+    "Actual Frobenius normal reduction square with the literal finite-target step and canonical downstairs basis-reduced automorphism. Scalar Frobenius compatibility and theta=p transport are discharged by the existing step Frobenius square and map_natCast. No caller matrix square or downstairs automorphism is assumed.",
+    "This is exactly the Frobenius component of the earlier joint statement, retaining its type-level aliases and donor application; it does not establish the divided component."
+  ],
+  "failure_history": [
+    "Joint actual square and split divided component each reached fixed 180-second wall with import-only output. The retained-let divided proof also reached the same wall at 17:45:12 and remains quarantined RetainedLetDividedWallCap.",
+    "Clean no-o exact joint diagnostic previously passed with markers and standard axioms; the first diagnostic had a doccomment marker placement error and is retained separately. No-o success is not named export acceptance.",
+    "Named-output phase diagnostic for the exact retained-let divided source is drafted but unexecuted, with flushed START/BODY/DECL_DONE/AXIOMS_DONE markers. No assertion about the internal bottleneck is made."
+  ],
+  "limitations": [
+    "Only the actual F component is accepted here. Divided reduction, joint conjunction, and actual representation lift remain unaccepted.",
+    "No crystalline equivalence, inverse limit or group association. Private continuation; public cutoff M1460."
+  ],
+  "verified": "Exact production/TA and receipt hashes, complete declaration audit, consumer/log hashes, exit-zero receipts, standard-axiom output and absence of sorryAx checked."
+}

@@ -1,0 +1,196 @@
+{
+  "milestone": "M1563",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/MatrixBlockCokernelResidue.lean",
+  "source_sha256": "74d16bf11151879050be75c4a2b07c9615126ede62a533a7bac12447b8fc764c",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.MatrixBlockCokernelResidue.json",
+      "receipt_sha256": "e29725892d2544c466f8fd5cd7fb08c100c96d997a2e83d9839da6aea6404eae",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/MatrixBlockCokernelResidue.lean",
+      "source_sha256": "74d16bf11151879050be75c4a2b07c9615126ede62a533a7bac12447b8fc764c",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.MatrixBlockCokernelResidue.log",
+      "log_sha256": "cd8bf1f79428715a98d56f0c7d02a389de6739bd7af1cb5cffd7d59f6223c261",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:08:46.271405+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/MatrixBlockCokernelResidue.olean",
+          "bytes": 278264,
+          "sha256": "ec6ff032a3edbc7cb6b2b96cd42d575e05d1cdc2e124f3fdffa25b7aa1a13eb5"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.MatrixBlockCokernelSplitting": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/MatrixBlockCokernelSplitting.olean",
+            "bytes": 486792,
+            "sha256": "0a512766965906ee729999e00134ff179d7f4598e34229cbfff0b4d91e562ba3"
+          }
+        ],
+        "Mathlib.Algebra.Module.Torsion.Basic": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ilean",
+            "bytes": 98460,
+            "sha256": "257fbe7606019dedbf64b0682189ff8d0b853a8f61c5a1382ae4712c5466a80b"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ilean.hash",
+            "bytes": 16,
+            "sha256": "1b03e7b494d5ae7a2b23b56b645a440e78f822d9ab66ed15f3720417cac75b19"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ir",
+            "bytes": 43888,
+            "sha256": "43b795fc43e4264196b86ad7f8af4feffc64da13893d083a9f6897aeb019fca9"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ir.hash",
+            "bytes": 16,
+            "sha256": "4e4f72e5d4f8c348b6a4749f8eb111b9f66dcf97cb78e06577a740e098bffffc"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean",
+            "bytes": 677544,
+            "sha256": "04eadca348aa402a2d24ec6b1c1baf6216c175c3e8d102806d555df516358756"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.hash",
+            "bytes": 16,
+            "sha256": "47384e7b1e80a6ff14d769380dc2f74f82397f0217a5c47ab97f408eae29b460"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.private",
+            "bytes": 1188512,
+            "sha256": "7a765af7bc5593b088d02b57751c061caf385233bc3dcd7fd282911ca7522da4"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.private.hash",
+            "bytes": 16,
+            "sha256": "3f5f7eedfd6991390cdfbebd58f0f74fbca08543636e46f404c17710cb4286ca"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.server",
+            "bytes": 37792,
+            "sha256": "78a514fed78c0714f941a29554b8e472bfb4b75460421f10103d34d8a84ecaaa"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.server.hash",
+            "bytes": 16,
+            "sha256": "00442753c4783b54873e2024a80add072007922a21be06d69f5949035f02b25f"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.trace",
+            "bytes": 247,
+            "sha256": "31f50e34b85a4b13e565b451113a202290693455b12e649eb6f14ebda849b637"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/MatrixBlockCokernelResidue.olean",
+        "RequestProject/Reuse/MatrixBlockCokernelResidue.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/matrix-block-residue-independent-20261104T120846Z.json",
+      "receipt_sha256": "79cc957a51d99342d2e87744718c6b99beeb2ef949143a8fc69e775a4af823ea",
+      "source": "/tmp/vasiu-arithmetic-base/MatrixBlockCokernelResidueIndependent.lean",
+      "source_sha256": "1ecc8b92c951b0d274b9d00e81c6587057570ac6d3552a24879e29855ce152a3",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/matrix-block-residue-independent-20261104T120846Z.log",
+      "log_sha256": "cbe4f945538cbc007d166aeadb48f027ed6c615d77bd7c083294a56696e8d1ec",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:08:47.936881+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/MatrixBlockCokernelResidueIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/matrix-block-residue-original-consumer-20261104T120847Z.json",
+      "receipt_sha256": "26a32948c6b3d61b38ec04070ea61eb81bb1374780ec06d30faa51074b5c00a5",
+      "source": "/tmp/vasiu-arithmetic-base/MatrixBlockCokernelResidueOriginalTypeConsumer.lean",
+      "source_sha256": "0ef15c051f5daf4e780370d913335f663abc1dff32b855436bb5d91176280b25",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/matrix-block-residue-original-consumer-20261104T120847Z.log",
+      "log_sha256": "fb6a802801b1886ed1428e42435687deff8bc82ce3415c809ddd0134f9fad166",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:08:49.723470+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/MatrixBlockCokernelResidueOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declarations": [
+    "VasiuICM.matrixBlockOneCokernel_exists_residueEquiv",
+    "VasiuICM.matrixBlockScalarCokernel_exists_residueEquiv"
+  ],
+  "universes_each": [
+    "uA",
+    "uI",
+    "u_1"
+  ],
+  "universe_note": "Independent PUnit universe retained in both declarations.",
+  "axioms_each": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/MatrixBlockCokernelResidueOriginalTypeConsumer.lean",
+  "consumer_sha256": "0ef15c051f5daf4e780370d913335f663abc1dff32b855436bb5d91176280b25",
+  "full_original_types_verified": true,
+  "consumer_unchanged": true,
+  "initial_source": "/tmp/vasiu-arithmetic-base/MatrixBlockCokernelResidueInitialCandidate.lean",
+  "initial_source_sha256": "458470b97a10ffb706ac5388e8ec61f91ea2195875e5505ca6c13131206a982a",
+  "repair_exact_bytes_verified": true,
+  "repair": "Only explicit implicit-element binder ht1 (x := ...) in two uses, and removal of redundant Algebra.smul_def rewrite. Quotient multiplication change succeeds directly. Initial failure preserved.",
+  "inputs": "Arbitrary commutative A, finite independent index, actual B/E, and E-torsion of actual residual quotient by range B.mulVecLin. No freeness premise.",
+  "outputs": "Internally derived E-torsion of actual diag1 or diagE cokernel; residue-linear equivalence to residual cokernel, or A/(E) times residual cokernel, with literal quotient representative readbacks.",
+  "actions": "Source uses derived ht.module; residual uses supplied ht1.module; scalar-block first factor uses standard residue-ring self action and ordinary product action. No transported replacement module.",
+  "proof": "Derives block torsion through injectivity of checked A-linear block splitting; E kills residue first factor by membership in span E. Lifts each residue scalar to an A representative and invokes original A-linear map_smul.",
+  "literal_readbacks": [
+    "diag1 class [x] maps to [x composed Sum.inr]",
+    "diagE class [x] maps to ([x(inl unit)],[x composed Sum.inr])"
+  ],
+  "not_claimed": [
+    "Finite/free cokernel",
+    "Induction or classification",
+    "Group association"
+  ],
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "audit": "All source/receipt/log/compiler/artifact/dependency hashes verified; both unchanged full consumer statements and implicit universes checked. No Lean execution or production edits."
+}

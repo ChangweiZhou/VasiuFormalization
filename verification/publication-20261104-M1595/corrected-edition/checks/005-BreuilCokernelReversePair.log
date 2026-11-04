@@ -1,0 +1,26 @@
+import took 1.3s
+RequestProject/Reuse/BreuilCokernelReversePair.lean:15:21: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/BreuilCokernelReversePair.lean:16:15: warning: unused variable `hE`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'VasiuICM.breuilCokernel_existsUnique_reversePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 473ms
+cumulative profiling times:
+	.olean serialization 47.8ms
+	attribute application 0.0112ms
+	elaboration 494ms
+	fix level params 0.955ms
+	import 1.3s
+	initialization 32.7ms
+	instantiate metavars 16.1ms
+	interpretation 162ms
+	let-to-have transformation 0.0276ms
+	linting 4.23ms
+	parsing 2.46ms
+	process pre-definitions 1.24ms
+	share common exprs 2.16ms
+	tactic execution 175ms
+	type checking 21.8ms
+	typeclass inference 307ms

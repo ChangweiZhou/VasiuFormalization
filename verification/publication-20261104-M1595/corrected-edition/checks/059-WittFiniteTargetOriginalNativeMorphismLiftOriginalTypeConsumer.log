@@ -1,0 +1,38 @@
+import took 1.41s
+verification/restart5/probes/WittFiniteTargetOriginalNativeMorphismLiftOriginalTypeConsumer.lean:35:7: warning: unused variable `heD`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+verification/restart5/probes/WittFiniteTargetOriginalNativeMorphismLiftOriginalTypeConsumer.lean:37:7: warning: unused variable `heF`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+verification/restart5/probes/WittFiniteTargetOriginalNativeMorphismLiftOriginalTypeConsumer.lean:38:7: warning: unused variable `heD'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+verification/restart5/probes/WittFiniteTargetOriginalNativeMorphismLiftOriginalTypeConsumer.lean:40:7: warning: unused variable `heF'`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Semiring took 160ms
+typeclass inference of Semiring took 143ms
+typeclass inference of Module took 212ms
+typeclass inference of Semiring took 163ms
+typeclass inference of Semiring took 153ms
+typeclass inference of Module took 207ms
+typeclass inference of Module took 105ms
+typeclass inference of Module took 131ms
+typeclass inference of Module took 129ms
+type checking took 248ms
+elaboration took 1.08s
+cumulative profiling times:
+	attribute application 0.0163ms
+	elaboration 1.08s
+	fix level params 3.22ms
+	import 1.41s
+	initialization 30.7ms
+	instantiate metavars 0.037ms
+	interpretation 175ms
+	linting 5.58ms
+	parsing 3.57ms
+	process pre-definitions 8.33ms
+	share common exprs 12.6ms
+	type checking 248ms
+	typeclass inference 7.13s

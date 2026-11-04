@@ -1,0 +1,4 @@
+import RequestProject.Reuse.GroupAugmentationSquareZeroReadback
+set_option pp.universes true in
+#check GoodReductionJacobian.RelativeGroupLaw.augmentationSquareZeroPoint_kernel_readback
+#print axioms GoodReductionJacobian.RelativeGroupLaw.augmentationSquareZeroPoint_kernel_readback

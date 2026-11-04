@@ -1,0 +1,115 @@
+import took 1.46s
+VasiuICM.principalNormalMap_range_eq_idealNormal.{uA, uL, uT} (A : Type uA) [CommRing.{uA} A] (l : Type uL)
+  (t : Type uT) (E : A) :
+  Eq.{max (max (uA + 1) (uL + 1)) (uT + 1)}
+    (LinearMap.range.{uA, uA, max (max uA uL) uT, max (max uA uL) uT}
+      (VasiuICM.principalNormalMap.{uA, max uA uL, max uA uT} A (l → A) (t → A) E))
+    (LinearMap.range.{uA, uA, max (max uA uL) uT, max (max uA uL) uT}
+      (VasiuICM.idealNormalInclusion.{uA, uL, uT} A (Ideal.span.{uA} (singleton.{uA, uA} E)) l t))
+'VasiuICM.principalNormalMap_range_eq_idealNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalIdealNormalHodgeEquiv.{uA, uL, uT} (A : Type uA) [CommRing.{uA} A] (l : Type uL) (t : Type uT)
+  (E : A) :
+  LinearEquiv.{uA, uA, max (max uA uL) uT, max (max uA uL) uT} (RingHom.id.{uA} A)
+    ↥(LinearMap.range.{uA, uA, max (max uA uL) uT, max (max uA uL) uT}
+        (VasiuICM.principalNormalMap.{uA, max uA uL, max uA uT} A (l → A) (t → A) E))
+    ↥(LinearMap.range.{uA, uA, max (max uA uL) uT, max (max uA uL) uT}
+        (VasiuICM.idealNormalInclusion.{uA, uL, uT} A (Ideal.span.{uA} (singleton.{uA, uA} E)) l t))
+'VasiuICM.principalIdealNormalHodgeEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalIdealNormalHodgeEquiv_coe.{uA, uL, uT} (A : Type uA) [CommRing.{uA} A] (l : Type uL) (t : Type uT)
+  (E : A)
+  (q :
+    ↥(LinearMap.range.{uA, uA, max (max uA uL) uT, max (max uA uL) uT}
+        (VasiuICM.principalNormalMap.{uA, max uA uL, max uA uT} A (l → A) (t → A) E))) :
+  Eq.{max (max (uA + 1) (uL + 1)) (uT + 1)} ↑((VasiuICM.principalIdealNormalHodgeEquiv.{uA, uL, uT} A l t E) q) ↑q
+'VasiuICM.principalIdealNormalHodgeEquiv_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalOperatorsOfIdealNormal.{uA, uL, uT} (A : Type uA) [CommRing.{uA} A] (l : Type uL) (t : Type uT)
+  (E : A) (σ : RingHom.{uA, uA} A A) (δ : LinearMap.{uA, uA, uA, uA} σ (↥(Ideal.span.{uA} (singleton.{uA, uA} E))) A)
+  (D0 :
+    LinearMap.{uA, uA, max (max uA uL) uT, max (max uA uT) uA uL} σ
+      (↥(LinearMap.range.{uA, uA, max (max uA uL) uT, max (max uA uL) uT}
+          (VasiuICM.idealNormalInclusion.{uA, uL, uT} A (Ideal.span.{uA} (singleton.{uA, uA} E)) l t)))
+      (Prod.{max uA uL, max uA uT} (l → A) (t → A)))
+  (F0 :
+    LinearMap.{uA, uA, max (max uA uT) uA uL, max (max uA uT) uA uL} σ (Prod.{max uA uL, max uA uT} (l → A) (t → A))
+      (Prod.{max uA uL, max uA uT} (l → A) (t → A)))
+  (hδ : Eq.{uA + 1} (δ (VasiuICM.principalIdealGenerator.{uA} A E)) 1)
+  (hact :
+    ∀ (a : ↥(Ideal.span.{uA} (singleton.{uA, uA} E))) (v : Prod.{max uA uL, max uA uT} (l → A) (t → A)),
+      Eq.{max (max (uA + 1) (uL + 1)) (uT + 1)}
+        (D0
+          (VasiuICM.idealNormalSubmoduleScalarElement.{uA, uL, uT} A (Ideal.span.{uA} (singleton.{uA, uA} E)) l t a v))
+        (HSMul.hSMul.{uA, max (max uA uL) uT, max (max uA uL) uT} (δ a) (F0 v)))
+  (hD :
+    Eq.{max (max (uA + 1) (uL + 1)) (uT + 1)}
+      (Submodule.span.{uA, max (max uA uL) uT} A
+        (Set.range.{max (max uA uL) uT, max (max (uA + 1) (uL + 1)) (uT + 1)} ⇑D0))
+      Top.top.{max (max uA uL) uT}) :
+  VasiuICM.PrincipalNormalOperators.{uA, max uA uL, max uA uT} A (l → A) (t → A) E σ
+'VasiuICM.principalOperatorsOfIdealNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalOperatorsOfIdealNormal_frobenius.{uA, uL, uT} (A : Type uA) [CommRing.{uA} A] (l : Type uL)
+  (t : Type uT) (E : A) (σ : RingHom.{uA, uA} A A)
+  (δ : LinearMap.{uA, uA, uA, uA} σ (↥(Ideal.span.{uA} (singleton.{uA, uA} E))) A)
+  (D0 :
+    LinearMap.{uA, uA, max (max uA uL) uT, max (max uA uT) uA uL} σ
+      (↥(LinearMap.range.{uA, uA, max (max uA uL) uT, max (max uA uL) uT}
+          (VasiuICM.idealNormalInclusion.{uA, uL, uT} A (Ideal.span.{uA} (singleton.{uA, uA} E)) l t)))
+      (Prod.{max uA uL, max uA uT} (l → A) (t → A)))
+  (F0 :
+    LinearMap.{uA, uA, max (max uA uT) uA uL, max (max uA uT) uA uL} σ (Prod.{max uA uL, max uA uT} (l → A) (t → A))
+      (Prod.{max uA uL, max uA uT} (l → A) (t → A)))
+  (hδ : Eq.{uA + 1} (δ (VasiuICM.principalIdealGenerator.{uA} A E)) 1)
+  (hact :
+    ∀ (a : ↥(Ideal.span.{uA} (singleton.{uA, uA} E))) (v : Prod.{max uA uL, max uA uT} (l → A) (t → A)),
+      Eq.{max (max (uA + 1) (uL + 1)) (uT + 1)}
+        (D0
+          (VasiuICM.idealNormalSubmoduleScalarElement.{uA, uL, uT} A (Ideal.span.{uA} (singleton.{uA, uA} E)) l t a v))
+        (HSMul.hSMul.{uA, max (max uA uL) uT, max (max uA uL) uT} (δ a) (F0 v)))
+  (hD :
+    Eq.{max (max (uA + 1) (uL + 1)) (uT + 1)}
+      (Submodule.span.{uA, max (max uA uL) uT} A
+        (Set.range.{max (max uA uL) uT, max (max (uA + 1) (uL + 1)) (uT + 1)} ⇑D0))
+      Top.top.{max (max uA uL) uT}) :
+  Eq.{max (max (uA + 1) (uL + 1)) (uT + 1)}
+    (VasiuICM.PrincipalNormalOperators.frobenius.{uA, max uA uL, max uA uT}
+      (VasiuICM.principalOperatorsOfIdealNormal.{uA, uL, uT} A l t E σ δ D0 F0 hδ hact hD))
+    F0
+'VasiuICM.principalOperatorsOfIdealNormal_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.principalOperatorsOfIdealNormal_divided.{uA, uL, uT} (A : Type uA) [CommRing.{uA} A] (l : Type uL)
+  (t : Type uT) (E : A) (σ : RingHom.{uA, uA} A A)
+  (δ : LinearMap.{uA, uA, uA, uA} σ (↥(Ideal.span.{uA} (singleton.{uA, uA} E))) A)
+  (D0 :
+    LinearMap.{uA, uA, max (max uA uL) uT, max (max uA uT) uA uL} σ
+      (↥(LinearMap.range.{uA, uA, max (max uA uL) uT, max (max uA uL) uT}
+          (VasiuICM.idealNormalInclusion.{uA, uL, uT} A (Ideal.span.{uA} (singleton.{uA, uA} E)) l t)))
+      (Prod.{max uA uL, max uA uT} (l → A) (t → A)))
+  (F0 :
+    LinearMap.{uA, uA, max (max uA uT) uA uL, max (max uA uT) uA uL} σ (Prod.{max uA uL, max uA uT} (l → A) (t → A))
+      (Prod.{max uA uL, max uA uT} (l → A) (t → A)))
+  (hδ : Eq.{uA + 1} (δ (VasiuICM.principalIdealGenerator.{uA} A E)) 1)
+  (hact :
+    ∀ (a : ↥(Ideal.span.{uA} (singleton.{uA, uA} E))) (v : Prod.{max uA uL, max uA uT} (l → A) (t → A)),
+      Eq.{max (max (uA + 1) (uL + 1)) (uT + 1)}
+        (D0
+          (VasiuICM.idealNormalSubmoduleScalarElement.{uA, uL, uT} A (Ideal.span.{uA} (singleton.{uA, uA} E)) l t a v))
+        (HSMul.hSMul.{uA, max (max uA uL) uT, max (max uA uL) uT} (δ a) (F0 v)))
+  (hD :
+    Eq.{max (max (uA + 1) (uL + 1)) (uT + 1)}
+      (Submodule.span.{uA, max (max uA uL) uT} A
+        (Set.range.{max (max uA uL) uT, max (max (uA + 1) (uL + 1)) (uT + 1)} ⇑D0))
+      Top.top.{max (max uA uL) uT})
+  (q :
+    ↥(LinearMap.range.{uA, uA, max (max uA uL) uT, max (max uA uL) uT}
+        (VasiuICM.principalNormalMap.{uA, max uA uL, max uA uT} A (l → A) (t → A) E))) :
+  Eq.{max (max (uA + 1) (uL + 1)) (uT + 1)}
+    ((VasiuICM.PrincipalNormalOperators.divided.{uA, max uA uL, max uA uT}
+        (VasiuICM.principalOperatorsOfIdealNormal.{uA, uL, uT} A l t E σ δ D0 F0 hδ hact hD))
+      q)
+    (D0 ((VasiuICM.principalIdealNormalHodgeEquiv.{uA, uL, uT} A l t E) q))
+'VasiuICM.principalOperatorsOfIdealNormal_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 107ms
+	import 1.46s
+	initialization 28.7ms
+	interpretation 172ms
+	linting 1.41ms
+	parsing 0.461ms

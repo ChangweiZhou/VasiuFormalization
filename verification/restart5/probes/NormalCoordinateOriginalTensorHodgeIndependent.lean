@@ -1,0 +1,9 @@
+import RequestProject.Reuse.NormalCoordinateOriginalTensorHodge
+#check VasiuICM.normalCoordinateOriginalTensorHodge_image
+#print axioms VasiuICM.normalCoordinateOriginalTensorHodge_image
+#check VasiuICM.normalCoordinateOriginalTensorHodgeEquiv
+#print axioms VasiuICM.normalCoordinateOriginalTensorHodgeEquiv
+#check VasiuICM.normalCoordinateOriginalTensorHodgeEquiv_coe
+#print axioms VasiuICM.normalCoordinateOriginalTensorHodgeEquiv_coe
+#check VasiuICM.normalCoordinateOriginalTensorHodgeEquiv_tmul_one
+#print axioms VasiuICM.normalCoordinateOriginalTensorHodgeEquiv_tmul_one

@@ -1,0 +1,26 @@
+import took 1.41s
+PRIVATE_ALIAS name=_private.RequestProject.Reuse.WittFiniteTargetOriginalNativeMorphismLift.0.VasiuICM.nativeLift_private_canonicalSubring_commSemiring_coherence; defeq=true; universes=[uCoherence]
+PRIVATE_ALIAS_AXIOMS [propext, Quot.sound]
+PRIVATE_ALIAS name=_private.RequestProject.Reuse.WittFiniteTargetOriginalNativeMorphismLift.0.VasiuICM.nativeLift_private_canonicalSubring_ring_coherence; defeq=true; universes=[uCoherence]
+PRIVATE_ALIAS_AXIOMS [propext, Quot.sound]
+PRIVATE_ALIAS_COUNT_VERIFIED=2
+interpretation of _private._stdin.0._eval._boxed took 3.17s
+elaboration took 223ms
+cumulative profiling times:
+	attribute application 0.0133ms
+	compilation (IR) 7.46ms
+	compilation (LCNF base) 48.7ms
+	compilation (LCNF mono) 9.18ms
+	elaboration 223ms
+	fix level params 0.0256ms
+	import 1.41s
+	initialization 33.9ms
+	instantiate metavars 0.00316ms
+	interpretation 3.32s
+	let-to-have transformation 0.00966ms
+	linting 0.98ms
+	parsing 0.63ms
+	process pre-definitions 8.6ms
+	share common exprs 0.309ms
+	type checking 0.662ms
+	typeclass inference 20.5ms

@@ -1,0 +1,175 @@
+import took 1.6s
+typeclass inference of LinearOrder took 198ms
+typeclass inference of LinearOrder took 167ms
+typeclass inference of LinearOrder took 197ms
+typeclass inference of LinearOrder took 164ms
+typeclass inference of LinearOrder took 177ms
+typeclass inference of LinearOrder took 168ms
+VasiuICM.wittFiniteTargetEnlargedNormal_ambient_finite_free.{u_1, u_2, u_3} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1)
+  [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (l : Type u_2) (t : Type u_3) [Fintype l] [Fintype t] :
+  Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+      ((l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+        (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))) ∧
+    Module.Free (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+      ((l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+        (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)))
+'VasiuICM.wittFiniteTargetEnlargedNormal_ambient_finite_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 614ms
+VasiuICM.wittFiniteTargetEnlargedNormal_quotient_finite_free.{u_1, u_2, u_3} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1)
+  [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (l : Type u_2) (t : Type u_3) [Fintype l] [Fintype t] :
+  Module.Finite
+      (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯) ⧸
+        RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+          RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))
+      (((l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+          (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))) ⧸
+        (VasiuICM.idealNormalInclusion (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+            (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+              RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))
+            l t).range) ∧
+    Module.Free
+      (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯) ⧸
+        RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+          RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))
+      (((l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+          (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))) ⧸
+        (VasiuICM.idealNormalInclusion (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+            (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+              RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))
+            l t).range)
+'VasiuICM.wittFiniteTargetEnlargedNormal_quotient_finite_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 739ms
+VasiuICM.wittFiniteTargetEnlargedNormal_scalar_mem.{u_1, u_2, u_3} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1) [Field k]
+  [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (l : Type u_2) (t : Type u_3) [Fintype l] [Fintype t]
+  (a :
+    ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+        RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn)))
+  (v :
+    (l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+      (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))) :
+  ↑a • v ∈
+    (VasiuICM.idealNormalInclusion (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+        (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+          RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))
+        l t).range
+'VasiuICM.wittFiniteTargetEnlargedNormal_scalar_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 728ms
+VasiuICM.wittFiniteTargetEnlargedNormal_ideal_action.{u_1, u_2, u_3} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1)
+  [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (l : Type u_2) (t : Type u_3) [Fintype l]
+  [Fintype t]
+  (U :
+    ((l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+        (t →
+          ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1)
+              ⋯))) ≃ₗ[↥(VasiuICM.typeclass inference of LinearOrder took 153ms
+wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)]
+      (l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+        (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)))
+  (a :
+    ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+        RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn)))
+  (v :
+    (l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+      (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))) :
+  (VasiuICM.idealNormalSubmoduleDivided (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+        (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+          RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))
+        (VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯) (VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp) l t U)
+      (VasiuICM.idealNormalSubmoduleScalarElement (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+        (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+          RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))
+        l t a v) =
+    (VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp) a •
+      (VasiuICM.idealNormalFrobenius (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+          (VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯) (↑p) l t U)
+        v
+'VasiuICM.wittFiniteTargetEnlargedNormal_ideal_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 734ms
+VasiuICM.wittFiniteTargetEnlargedNormal_submodule_span.{u_1, u_2, u_3} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1)
+  [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (l : Type u_2) (t : Type u_3) [Fintype l]
+  [Fintype t]
+  (U :
+    ((l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+        (t →
+          ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1)
+              ⋯))) ≃ₗ[↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)]
+      (l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+        (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))) :
+  Submodule.span (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+      (Set.range
+        ⇑(VasiuICM.idealNormalSubmoduleDivided (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+            (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+              RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))
+            (VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯) (VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp) l
+            t U)) =
+    ⊤
+'VasiuICM.wittFiniteTargetEnlargedNormal_submodule_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 744ms
+VasiuICM.wittFiniteTargetEnlargedNormal_linearization.{u_1, u_2, u_3} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1)
+  [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (l : Type u_2) (t : Type u_3) [Fintype l] [Fintype t]
+  (U :
+    ((l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+        (t →
+          ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1)
+              ⋯))) ≃ₗ[↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)]
+      (l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+        (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))) :
+  VasiuICM.ringHomTensorCarrier (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+      (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) (VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯)
+      ((l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+        (t →
+          ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1)
+              ⋯))) ≃ₗ[↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)]
+    (l → ↥(VasiuICM.wittFintypeclass inference of LinearOrder took 161ms
+iteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+      (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+'VasiuICM.wittFiniteTargetEnlargedNormal_linearization' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 777ms
+VasiuICM.wittFiniteTargetEnlargedNormal_linearization_readback.{u_1, u_2, u_3} (p : ℕ) [Fact (Nat.Prime p)]
+  (k : Type u_1) [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (l : Type u_2) (t : Type u_3)
+  [Fintype l] [Fintype t]
+  (U :
+    ((l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+        (t →
+          ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1)
+              ⋯))) ≃ₗ[↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)]
+      (l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+        (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)))
+  (a : ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+  (v :
+    (l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+      (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))) :
+  (VasiuICM.wittFiniteTargetEnlargedNormal_linearization p k n l t U)
+      (VasiuICM.ringHomTensorTmul (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+        (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) (VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯)
+        ((l → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)) ×
+          (t → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯)))
+        a v) =
+    a •
+      ((VasiuICM.idealNormalSubmoduleDivided (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+            (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+              RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))
+            (VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯) (VasiuICM.wittFiniteTargetEnlargedDivided p k n hn hp) l
+            t U)
+          ((VasiuICM.idealNormalCoordinateEquiv (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+              (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k (n + 1) ⋯) ⊔
+                RingHom.ker (VasiuICM.wittFiniteTargetStepMap p k n hn))
+              l t)
+            (v.1, 0)) +
+        (VasiuICM.idealNormalFrobenius (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k (n + 1) ⋯))
+            (VasiuICM.wittFiniteTargetFrobenius p k (n + 1) ⋯) (↑p) l t U)
+          (0, v.2))
+'VasiuICM.wittFiniteTargetEnlargedNormal_linearization_readback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 835ms
+cumulative profiling times:
+	elaboration 5.17s
+	import 1.6s
+	initialization 31.3ms
+	interpretation 287ms
+	linting 2.37ms
+	parsing 0.703ms
+	typeclass inference 1.44s

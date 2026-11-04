@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T06:51:06.679497+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1536,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.NormalOriginalSourceTensorOriginalMorphismLiftComposition"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalOriginalSourceTensorOriginalMorphismLiftComposition.lean",
+      "original_sha256": "194bbb74c2a541647506e040bb429f798123094654e6e30306848f8c1bcc39fe"
+    },
+    {
+      "path": "verification/restart5/M1537_ORIGINAL_NATIVE_COMPOSITION_REVIEW.json",
+      "original_sha256": "1d9e8eff772b60ed36fb3a0c9d3417ac92f1142f68e129002c9ccf488916b4d7"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1537.md",
+      "original_sha256": "8e20cd2b19b4c55b401074d5a3ddf2647fadc3c22c5007759b9bd509f9b8382f"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorOriginalMorphismLiftComposition-independent-20261104T064954Z.json",
+      "original_sha256": "790ad816bca0cb7c29b984266da28035077d9622aa4da3d6c4fc7a6a46446c84"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorOriginalMorphismLiftComposition-independent-20261104T064954Z.log",
+      "original_sha256": "16eb2c62eda36c84bd69fd5acb2d156dbd1e96bc551818f003ea796e180b52f2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorOriginalMorphismLiftComposition.json",
+      "original_sha256": "18fa9b107e30b02b071b54f66ccd050cc866c43db175e20bf1f79feddd41349e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorOriginalMorphismLiftComposition.log",
+      "original_sha256": "4acf701346aee72ba8dcb22447175b4cab261f948e5cf00066e65edbb7b74005"
+    },
+    {
+      "path": "verification/restart5/checks/original-native-composition-original-type-20261104T064956Z.json",
+      "original_sha256": "677f0211dcf0331bf112a27881b9540db4880ddd8bebdf6ba787a1816b4f5055"
+    },
+    {
+      "path": "verification/restart5/checks/original-native-composition-original-type-20261104T064956Z.log",
+      "original_sha256": "a3536a6b87092bbdac881ef57fcd4f88178f18271386e8f49879859b1c0021d1"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorOriginalMorphismLiftCompositionIndependent.lean",
+      "original_sha256": "dd6b7ba6427f94ded4bfd7d5be86eb1f12958f7e4930e1ae5c58f4bc196e314a"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorOriginalMorphismLiftCompositionOriginalTypeConsumer.lean",
+      "original_sha256": "1fd8a2a80add0e1c5ee007be2f9d35b2449d0c4f817733ccf94203bbf40e079a"
+    }
+  ]
+}

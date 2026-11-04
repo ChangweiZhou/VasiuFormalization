@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T10:17:14.744724+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1547,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.GroupAugmentationCotangentTorsion"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/GroupAugmentationCotangentTorsion.lean",
+      "original_sha256": "4283124c0e8c3163a4f88a44d2c9bc484101662cc14c3a6d340ed07402c422bd"
+    },
+    {
+      "path": "verification/restart5/M1548_GROUP_COTANGENT_TORSION_REVIEW.json",
+      "original_sha256": "ce9f8345d28db9babd05e218ae17bb0ba79dcd517e74155b98fa5ea01d5232da"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1548.md",
+      "original_sha256": "c425f963fbcd151402d316eb29f7d4987dfc654e8eff6e958fa38b554c0a4b65"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.GroupAugmentationCotangentTorsion.json",
+      "original_sha256": "c32cf5148fef2a3f446894d3072026853b8e761cd550040e799ca504969a5a89"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.GroupAugmentationCotangentTorsion.log",
+      "original_sha256": "a492d6df1be1cecc78c09178b7076a5ef691ac5d41fb8484eb0a31621f60b4ed"
+    },
+    {
+      "path": "verification/restart5/checks/group-augmentation-cotangent-independent-20261104T101611Z.json",
+      "original_sha256": "47f61d1597c5c4074d5219acd8e8e5e1145818cd42fbd5a873e144c1a6ee3d2b"
+    },
+    {
+      "path": "verification/restart5/checks/group-augmentation-cotangent-independent-20261104T101611Z.log",
+      "original_sha256": "5f1df51ef2c19f4fbebed1fc122e4f6819e77cc95358d48e88587f59cc1acba0"
+    },
+    {
+      "path": "verification/restart5/checks/group-augmentation-cotangent-original-consumer-20261104T101613Z.json",
+      "original_sha256": "a180bf448f6507f69f49860b5ca6d4c4583542bd42a7c19e2789a2f4f8106594"
+    },
+    {
+      "path": "verification/restart5/checks/group-augmentation-cotangent-original-consumer-20261104T101613Z.log",
+      "original_sha256": "77f17fbc559592552a4aa4b84ab10ae84fad24375270e2ad7548d40d743702bb"
+    },
+    {
+      "path": "verification/restart5/probes/GroupAugmentationCotangentTorsionIndependent.lean",
+      "original_sha256": "9a6e0a47031063dc20fd4752cbfc26762fce65d312654bd9bb1d5801fbad8beb"
+    },
+    {
+      "path": "verification/restart5/probes/GroupAugmentationCotangentTorsionOriginalTypeConsumer.lean",
+      "original_sha256": "900eeb0ba548dc458ec599233769d8a7c58e5773b955d5c6b351b9f76fd5ea97"
+    }
+  ]
+}

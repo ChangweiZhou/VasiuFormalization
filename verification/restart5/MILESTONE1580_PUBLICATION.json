@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T13:42:58.894510+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1579,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.BreuilRangeRestrictionFunctorial"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/BreuilRangeRestrictionFunctorial.lean",
+      "original_sha256": "6512c45586831498b6e98ceb87244b6e77e9fb1fb923adf3559fb611617f7776"
+    },
+    {
+      "path": "verification/restart5/M1580_BREUIL_RANGE_FUNCTORIAL_REVIEW.json",
+      "original_sha256": "2c7c3f45e42227314515aeb5e31042f25810ae93b2dac1e96d9c82f6a5ef663a"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1580.md",
+      "original_sha256": "6c2d29c0886b4d0601fbdffa58e80060cc38332ea4efb9870dd5668227dbed19"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.BreuilRangeRestrictionFunctorial.json",
+      "original_sha256": "6eefde916026f0cf509653227f6b68e12f1c5f362e81c01b1659eef71edd724e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.BreuilRangeRestrictionFunctorial.log",
+      "original_sha256": "d77fa3418c8fdb94b9893a24c755ec65e0ee332063cba0e52a8b74f3f56f043d"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-range-restriction-functorial-independent-20261104T134210Z.json",
+      "original_sha256": "a86ab0a944640d5774dfc5deeda276e41c6250c9f43358d2c7576bb55f97fe6e"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-range-restriction-functorial-independent-20261104T134210Z.log",
+      "original_sha256": "1ddf48ca6a321ab7ec12fed5c91a89846d3167b3eed0666407e19c8520caa20e"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-range-restriction-functorial-original-consumer-20261104T134212Z.json",
+      "original_sha256": "166d4f947db96e66e682951493e91a678e5ae6ab4094a471e2493666a4782fc4"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-range-restriction-functorial-original-consumer-20261104T134212Z.log",
+      "original_sha256": "4fcc4fbe4baa0ab3752b3700ffab6e1bbaff921eecfda990409978ee318647e0"
+    },
+    {
+      "path": "verification/restart5/probes/BreuilRangeRestrictionFunctorialIndependent.lean",
+      "original_sha256": "24d3a7967f966ff7e6eed26769fdef8378f6d6539c3d7afc5ae0f2406585905a"
+    },
+    {
+      "path": "verification/restart5/probes/BreuilRangeRestrictionFunctorialOriginalTypeConsumer.lean",
+      "original_sha256": "c292865f08d44d30a00e3c2075b3e36afa37ad9a67e220749179a7e44d11d7d5"
+    }
+  ]
+}

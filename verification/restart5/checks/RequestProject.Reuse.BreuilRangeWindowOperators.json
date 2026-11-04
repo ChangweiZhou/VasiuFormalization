@@ -1,0 +1,114 @@
+{
+  "module": "RequestProject.Reuse.BreuilRangeWindowOperators",
+  "start_utc": "2026-11-04T12:45:47.733919+00:00",
+  "source_sha256": "484ffae42e8544eb626f9bd0fd50c489b2f7330a86e67b03c185a0dc926b3d9a",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/BreuilRangeWindowOperators.olean",
+    "RequestProject/Reuse/BreuilRangeWindowOperators.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.Algebra.Module.Torsion.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ilean",
+        "bytes": 98460,
+        "sha256": "257fbe7606019dedbf64b0682189ff8d0b853a8f61c5a1382ae4712c5466a80b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "1b03e7b494d5ae7a2b23b56b645a440e78f822d9ab66ed15f3720417cac75b19"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ir",
+        "bytes": 43888,
+        "sha256": "43b795fc43e4264196b86ad7f8af4feffc64da13893d083a9f6897aeb019fca9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "4e4f72e5d4f8c348b6a4749f8eb111b9f66dcf97cb78e06577a740e098bffffc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean",
+        "bytes": 677544,
+        "sha256": "04eadca348aa402a2d24ec6b1c1baf6216c175c3e8d102806d555df516358756"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "47384e7b1e80a6ff14d769380dc2f74f82397f0217a5c47ab97f408eae29b460"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.private",
+        "bytes": 1188512,
+        "sha256": "7a765af7bc5593b088d02b57751c061caf385233bc3dcd7fd282911ca7522da4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "3f5f7eedfd6991390cdfbebd58f0f74fbca08543636e46f404c17710cb4286ca"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.server",
+        "bytes": 37792,
+        "sha256": "78a514fed78c0714f941a29554b8e472bfb4b75460421f10103d34d8a84ecaaa"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "00442753c4783b54873e2024a80add072007922a21be06d69f5949035f02b25f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.trace",
+        "bytes": 247,
+        "sha256": "31f50e34b85a4b13e565b451113a202290693455b12e649eb6f14ebda849b637"
+      }
+    ],
+    "RequestProject.Reuse.BreuilCokernelReversePair": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilCokernelReversePair.olean",
+        "bytes": 241312,
+        "sha256": "c60b64176956fa9d92d238f89592c15fa19f2b3bf08445002e660b8c2603df35"
+      }
+    ],
+    "RequestProject.Reuse.PrincipalDividedFrobenius": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/PrincipalDividedFrobenius.olean",
+        "bytes": 115040,
+        "sha256": "ec0454198edf45ce92aafdbc2360f0b0d623e609bf50c454d780076b7d912977"
+      }
+    ],
+    "RequestProject.Reuse.ScalarExtensionSemilinear": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/ScalarExtensionSemilinear.olean",
+        "bytes": 165304,
+        "sha256": "f2414fdedada2b8a70b234df2a3989273b18df1f0299fa9f03925130b051f049"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T12:45:50.467313+00:00",
+  "log_sha256": "514c04b491e8f979e2aad40f6c8916be6f844411f7b2ba65b4b6f5c586b66b81",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilRangeWindowOperators.olean",
+      "bytes": 439808,
+      "sha256": "2c0afae16035c27d0bfea87cd299506d4894dbd891c75141b8af31e649da0d2b"
+    }
+  ]
+}

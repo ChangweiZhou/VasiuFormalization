@@ -1,0 +1,100 @@
+{
+  "module": "RequestProject.Reuse.GroupAugmentationSquareZeroPoint",
+  "start_utc": "2026-11-04T10:01:14.547671+00:00",
+  "source_sha256": "710216883ed12efcd13cc78b489fa28da307cb6036ef336b84abc8d8f23a2cf0",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/GroupAugmentationSquareZeroPoint.olean",
+    "RequestProject/Reuse/GroupAugmentationSquareZeroPoint.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.AnthropicRelativeGroupLawSquareZero": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AnthropicRelativeGroupLawSquareZero.olean",
+        "bytes": 1535712,
+        "sha256": "e92fd47fc214c1a3bb0db56b1515339030afeb9851a11906080691653514dfd3"
+      }
+    ],
+    "Mathlib.RingTheory.Smooth.Kaehler": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Smooth/Kaehler.ilean",
+        "bytes": 53708,
+        "sha256": "af8f954efc58c5a2a5ff62dc1c71e1937dc02dee7e553d2fe7ad62ba1ba1f238"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Smooth/Kaehler.ilean.hash",
+        "bytes": 16,
+        "sha256": "bd5049471c7386136d997d5952b945d0ca97292533e35630ac79545a843e0e7e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Smooth/Kaehler.ir",
+        "bytes": 4680,
+        "sha256": "2c3036316c84b200dc416e7521db75a3a6c531a57af41806b132789738f45e40"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Smooth/Kaehler.ir.hash",
+        "bytes": 16,
+        "sha256": "838f59ba2fd32517ab77cf7e9513d88b7908c9e2efb390f15b207f6049f6844d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Smooth/Kaehler.olean",
+        "bytes": 1204480,
+        "sha256": "557c0858a78e20f4ee9a38c20a295c9380cd97fed5cbd9f5d200861cfd53a209"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Smooth/Kaehler.olean.hash",
+        "bytes": 16,
+        "sha256": "87837f07cda0cf001b64527e8fff1d4d85b2ccce45517f1e3030834edf309fac"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Smooth/Kaehler.olean.private",
+        "bytes": 2677704,
+        "sha256": "ca841c47397c4a57cddda641722dd732d2d4fce9667d1e306bbfddeb0ca3e54d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Smooth/Kaehler.olean.private.hash",
+        "bytes": 16,
+        "sha256": "93f92e09f32d57b69ca21827af097fd8631d328b3ba266d602315642ba523785"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Smooth/Kaehler.olean.server",
+        "bytes": 11064,
+        "sha256": "7bcb0dc6adbdb5e1a8c3ed77ccbc082504318a0279962e4b71de02916c7157cb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Smooth/Kaehler.olean.server.hash",
+        "bytes": 16,
+        "sha256": "1ce8de0bff6e9f5f762b91fe9fe7caa4ee25614d0eeff2d0a92e37d7af6668b5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Smooth/Kaehler.trace",
+        "bytes": 247,
+        "sha256": "4c364378fa4860c42b226bc1d3359ef0c64124a5907ff78e734f400b1d274909"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T10:01:16.694744+00:00",
+  "log_sha256": "d0206ef0ae17e9bb246c179ba26e78107caa39b03381515252e39057de3ec579",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/GroupAugmentationSquareZeroPoint.olean",
+      "bytes": 101480,
+      "sha256": "366c43a5963f04c26ffed28e398e21cfbc4a0ae2592a56c22365a915dcca9b23"
+    }
+  ]
+}

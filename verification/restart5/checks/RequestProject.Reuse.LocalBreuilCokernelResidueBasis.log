@@ -1,0 +1,28 @@
+import took 1.4s
+RequestProject/Reuse/LocalBreuilCokernelResidueBasis.lean:12:21: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/LocalBreuilCokernelResidueBasis.lean:13:15: warning: unused variable `hE`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'VasiuICM.localBreuilCokernel_exists_nativeResidueBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 486ms
+cumulative profiling times:
+	.olean serialization 48.5ms
+	attribute application 0.0136ms
+	congr simp thm 6.31ms
+	elaboration 515ms
+	fix level params 1.86ms
+	import 1.4s
+	initialization 32.3ms
+	instantiate metavars 45.2ms
+	interpretation 197ms
+	let-to-have transformation 0.0238ms
+	linting 5.74ms
+	parsing 3.72ms
+	process pre-definitions 2.67ms
+	share common exprs 4.39ms
+	simp 35.3ms
+	tactic execution 372ms
+	type checking 60.1ms
+	typeclass inference 684ms

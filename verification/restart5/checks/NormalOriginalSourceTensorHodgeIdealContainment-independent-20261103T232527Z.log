@@ -1,0 +1,15 @@
+import took 1.18s
+VasiuICM.normalOriginalSourceTensorHodge_ideal_smul_le.{uA, uB, uL, uT, uP} (A : Type uA) (B : Type uB) [CommRing A]
+  [CommRing B] (f : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type uL) (t : Type uT) [Fintype l] [Fintype t]
+  (P : Type uP) [AddCommGroup P] [Module A P] (Q : Submodule A P) (e : ((l → A) × (t → A)) ≃ₗ[A] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion A I l t).range) (hIJ : Ideal.comap f J = I)
+  (hf : Function.Surjective ⇑f) : J • ⊤ ≤ (VasiuICM.ringHomTensorMap A B f (↥Q) P Q.subtype).range
+'VasiuICM.normalOriginalSourceTensorHodge_ideal_smul_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 174ms
+cumulative profiling times:
+	elaboration 174ms
+	import 1.18s
+	initialization 31.9ms
+	interpretation 129ms
+	linting 0.416ms
+	parsing 0.0895ms

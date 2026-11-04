@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-04T04:57:51.056239+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1529,
+  "parent_commit": "68f0cece80fe53bad0959a47c2285f2daadc8675",
+  "modules": [
+    "RequestProject.Reuse.NormalOriginalSourceTensorMapEquality",
+    "RequestProject.Reuse.NormalOriginalSourceTensorHodgeMorphismEquality"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalOriginalSourceTensorHodgeMorphismEquality.lean",
+      "original_sha256": "ca6777f9cbd800b4e31fdd286c0c7267907ab3ad241789d1b1b825ac90e465de"
+    },
+    {
+      "path": "RequestProject/Reuse/NormalOriginalSourceTensorMapEquality.lean",
+      "original_sha256": "304b383a299684d5e4051bf7a35f41aefb1dd465d9e99d18dd842ca49157f94e"
+    },
+    {
+      "path": "verification/restart5/M1530_NATIVE_MAP_EQUALITY_BRIDGES_REVIEW.json",
+      "original_sha256": "66d45437d79e05e6391fe4b05e3e508715b42e9cbe32edd8c246581e8ffc2926"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1530.md",
+      "original_sha256": "fd24f093a36b3fbb7402a6e505c2d20bc568a17fe69a0e59212d9e3f0cacdf7e"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorHodgeMorphismEquality-independent-20261104T045653Z.json",
+      "original_sha256": "2c4d5b56bf74dd41504a361791ab0166a65d1fa55152ecd92262fb902c0c7e7f"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorHodgeMorphismEquality-independent-20261104T045653Z.log",
+      "original_sha256": "23cae333e3c54e413dce031745c76d99dc53fca3cd90e11afce1ac50ddfbeab0"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorHodgeMorphismEquality-original-consumer-20261104T045654Z.json",
+      "original_sha256": "5fc7f225f12fad8999dd20e0bd91c9e0c54c562ff97e36ac081ac9320083be74"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorHodgeMorphismEquality-original-consumer-20261104T045654Z.log",
+      "original_sha256": "367cd122356d2fdb051d433546a39ca883efce339db90118b5e8d16b61dcb047"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorMapEquality-independent-20261104T045647Z.json",
+      "original_sha256": "1e7fa13d2d8b05a123a225613e765135e751904dfa93d7a6ef268a2b52e6931b"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorMapEquality-independent-20261104T045647Z.log",
+      "original_sha256": "5137f3a9cc02808d06033be35cd50e1672306afad0e61ff117a76f3a14348f93"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorMapEquality-original-consumer-20261104T045649Z.json",
+      "original_sha256": "21daa841613d175fe1b83f10eaf7cc8237585920192e48d6b80df8b116a12753"
+    },
+    {
+      "path": "verification/restart5/checks/NormalOriginalSourceTensorMapEquality-original-consumer-20261104T045649Z.log",
+      "original_sha256": "a5f9c24e7d6f5248806bf3acfbb859d7d1fe14ef7bc9a1f31e59589ca333409e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorHodgeMorphismEquality.json",
+      "original_sha256": "ad2eda6b9add2b845d1fc399fd781014d6eeed271e7fb72f32f572136efe1809"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorHodgeMorphismEquality.log",
+      "original_sha256": "7335e46a5642369f18bd72a5b3d2c035ec6dd536763e6679e1a2934646e6f705"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorMapEquality.json",
+      "original_sha256": "b4e5dd5ac444bea72d98e4b893d166c4ec9d3cc6c36e3ba057ce46bffe7d867d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalOriginalSourceTensorMapEquality.log",
+      "original_sha256": "997a70b54c878db8f2bd6002e6082aa02ae50f65b521adf5aa30cf00e569eb0e"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorHodgeMorphismEqualityIndependent.lean",
+      "original_sha256": "99e7ac3255f6e0b0873a6496383193927d13c36618df95f429a9723d24a66b50"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorHodgeMorphismEqualityOriginalTypeConsumer.lean",
+      "original_sha256": "e0111eade6089e6906ea0dd6893bd1a8342bcbdae3954d5b9b0f963bba104b11"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorMapEqualityIndependent.lean",
+      "original_sha256": "c7ec6777a0bb09f5076d2d9a302aae8077b7151fa225d404994df3899b5225d7"
+    },
+    {
+      "path": "verification/restart5/probes/NormalOriginalSourceTensorMapEqualityOriginalTypeConsumer.lean",
+      "original_sha256": "e4eab668ea223b8ace30aff8de198c14e270486c8ce5370d7d53716dcf1b222e"
+    }
+  ]
+}

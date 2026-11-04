@@ -1,0 +1,339 @@
+{
+  "milestone": "M1565",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/LocalMatrixFactorizationCokernelBasis.lean",
+  "source_sha256": "7b48de32500e6c4d8507af03b63fc1b43c9897ae049739b20d7be483cf4d5d97",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.LocalMatrixFactorizationCokernelBasis.json",
+      "receipt_sha256": "f1dcef941d8a176a8391c766b9c4d86c598c9351555bde6c7c33f244fbec5d06",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/LocalMatrixFactorizationCokernelBasis.lean",
+      "source_sha256": "7b48de32500e6c4d8507af03b63fc1b43c9897ae049739b20d7be483cf4d5d97",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.LocalMatrixFactorizationCokernelBasis.log",
+      "log_sha256": "aa56041511f33fa2516655e81db8c0c7d62997186f237be7a7aab93dcd2b787f",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:22:32.712545+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalMatrixFactorizationCokernelBasis.olean",
+          "bytes": 876296,
+          "sha256": "8d6e976d7145542977c8228e080046c74d7f2bf557499c8784be5b1c30b24f02"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.LocalMatrixFactorizationUnitRow": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalMatrixFactorizationUnitRow.olean",
+            "bytes": 93472,
+            "sha256": "224546363c81d0e2638d64d7f1837580ba822042a2e70081d5bdd3f54000b805"
+          }
+        ],
+        "RequestProject.Reuse.MatrixFactorizationUnitPivot": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/MatrixFactorizationUnitPivot.olean",
+            "bytes": 466632,
+            "sha256": "8aaf97ec230065534b54d2868767620d0ece652ec817be6310ead47be710fcf8"
+          }
+        ],
+        "RequestProject.Reuse.MatrixIndependentChangeCokernel": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/MatrixIndependentChangeCokernel.olean",
+            "bytes": 143680,
+            "sha256": "c117ae250bf96221439950ee3f8fb9c1543477d7c9d806ecf1d497fce637bcbc"
+          }
+        ],
+        "RequestProject.Reuse.MatrixBlockCokernelSplitting": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/MatrixBlockCokernelSplitting.olean",
+            "bytes": 486792,
+            "sha256": "0a512766965906ee729999e00134ff179d7f4598e34229cbfff0b4d91e562ba3"
+          }
+        ],
+        "RequestProject.Reuse.MatrixPivotReindexCokernel": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/MatrixPivotReindexCokernel.olean",
+            "bytes": 313256,
+            "sha256": "257f56fe668a3ab7ac6d3154ba68bcdd7f06b2faf59acef3b9cc9d99a3a32ad7"
+          }
+        ],
+        "Mathlib.Algebra.Module.Torsion.Basic": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ilean",
+            "bytes": 98460,
+            "sha256": "257fbe7606019dedbf64b0682189ff8d0b853a8f61c5a1382ae4712c5466a80b"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ilean.hash",
+            "bytes": 16,
+            "sha256": "1b03e7b494d5ae7a2b23b56b645a440e78f822d9ab66ed15f3720417cac75b19"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ir",
+            "bytes": 43888,
+            "sha256": "43b795fc43e4264196b86ad7f8af4feffc64da13893d083a9f6897aeb019fca9"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ir.hash",
+            "bytes": 16,
+            "sha256": "4e4f72e5d4f8c348b6a4749f8eb111b9f66dcf97cb78e06577a740e098bffffc"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean",
+            "bytes": 677544,
+            "sha256": "04eadca348aa402a2d24ec6b1c1baf6216c175c3e8d102806d555df516358756"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.hash",
+            "bytes": 16,
+            "sha256": "47384e7b1e80a6ff14d769380dc2f74f82397f0217a5c47ab97f408eae29b460"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.private",
+            "bytes": 1188512,
+            "sha256": "7a765af7bc5593b088d02b57751c061caf385233bc3dcd7fd282911ca7522da4"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.private.hash",
+            "bytes": 16,
+            "sha256": "3f5f7eedfd6991390cdfbebd58f0f74fbca08543636e46f404c17710cb4286ca"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.server",
+            "bytes": 37792,
+            "sha256": "78a514fed78c0714f941a29554b8e472bfb4b75460421f10103d34d8a84ecaaa"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.server.hash",
+            "bytes": 16,
+            "sha256": "00442753c4783b54873e2024a80add072007922a21be06d69f5949035f02b25f"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.trace",
+            "bytes": 247,
+            "sha256": "31f50e34b85a4b13e565b451113a202290693455b12e649eb6f14ebda849b637"
+          }
+        ],
+        "Mathlib.LinearAlgebra.StdBasis": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.ilean",
+            "bytes": 18437,
+            "sha256": "8e3b8ca32e148ea964058f53e3a59a34a7b268f0c1850e543a3741cd6df3c904"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.ilean.hash",
+            "bytes": 16,
+            "sha256": "57025321d090f2da59f28d5985cedc23d33f7a2ea10635b0d4a0c3968b970eaa"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.ir",
+            "bytes": 1616,
+            "sha256": "a8f01959452124434c565ca46a833b6cb61b592118e569eb7f3a676d866a531a"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.ir.hash",
+            "bytes": 16,
+            "sha256": "f53408b98b1ae4e6cb7579fcc3a895ebfe88b3ccf75dfee2a0e7dc3a4af5a4c3"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.olean",
+            "bytes": 176120,
+            "sha256": "f49ef2e070bf233fab249316fb2e4d6c2add34eabacd218a0d5b60416383a265"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.olean.hash",
+            "bytes": 16,
+            "sha256": "9eebc62d93c48592b26a71034c98eb47e04986cbca6e92dae9e5f45e374c37cd"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.olean.private",
+            "bytes": 315272,
+            "sha256": "7c9d4dbd72d7161d1df059871c9b86ad270e561445161370fa6364e89952cef1"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.olean.private.hash",
+            "bytes": 16,
+            "sha256": "070c1cbf5c81b8c2a5052b611e73be0e7e5a35afd67ec5e341bedd5afc1cdca9"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.olean.server",
+            "bytes": 8680,
+            "sha256": "7a7242cc144e64c13b92fe7b7e3ff093cee7bb5c97d3d48af907c7b0e9a005ad"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.olean.server.hash",
+            "bytes": 16,
+            "sha256": "d37dee896a3f1324760d2e49c25d1d9a6ea04e2650c14351fc3f060a642e9827"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.trace",
+            "bytes": 247,
+            "sha256": "85d4b2a28f98ccf3170c2ce5f475210f25f15d3391c9b1b15999273fc7372f3b"
+          }
+        ],
+        "Mathlib.LinearAlgebra.FreeModule.Finite.Basic": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.ilean",
+            "bytes": 5482,
+            "sha256": "9f7513a783ff8d451ee832a81c0bf312be7d228d8d370154320629f6ee3b5fe9"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.ilean.hash",
+            "bytes": 16,
+            "sha256": "f06f55af3e3777ecf8d1ab321041cb39ecd0f7ca141d2fb3f83cf87b2f1cd1d6"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.ir",
+            "bytes": 1488,
+            "sha256": "1dcc7a639aa6ea711af14c11c7b70de3e10885b00f71865c0d60918896d27970"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.ir.hash",
+            "bytes": 16,
+            "sha256": "3af6e43275dcafe5a120803323c1ca5ca5341b291fb623caa0c1a8282a37ba2d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.olean",
+            "bytes": 53280,
+            "sha256": "869373d85d33521575357c295a7c1ffbb7aa258db4cee08924a0ccc56536b214"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.olean.hash",
+            "bytes": 16,
+            "sha256": "870fd931e5508fc23f4b4933a4c1637c740261903d91374c90d6e4f9b86be4bf"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.olean.private",
+            "bytes": 34024,
+            "sha256": "9baf35242809738fd9352c07b6e78680f8aa2f15c18175098c27d03fae1f38dc"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.olean.private.hash",
+            "bytes": 16,
+            "sha256": "e180b8be1d43eb881afda84b41d5fdbb9a89bede82e4cf7ed7a661e50b7e316f"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.olean.server",
+            "bytes": 3736,
+            "sha256": "65dc7bab5c3538d0b8f274176abb7b8901327df89b6d4cd9e6153f1b1fe044cc"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.olean.server.hash",
+            "bytes": 16,
+            "sha256": "71eaf886d0544cf0a82b044ffd4b5a1cc8844faaf1bb70be53cd100ce3018c84"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.trace",
+            "bytes": 247,
+            "sha256": "bafcad27d1b7e6f06f56e096790286d2512809eb1cf6d04003660ad54b40efc2"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/LocalMatrixFactorizationCokernelBasis.olean",
+        "RequestProject/Reuse/LocalMatrixFactorizationCokernelBasis.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/local-matrix-cokernel-basis-independent-20261104T122232Z.json",
+      "receipt_sha256": "497563412a21543343c1bb8aa1d9c19f0fc7d0c9f6407c247c400a3a4d1c828a",
+      "source": "/tmp/vasiu-arithmetic-base/LocalMatrixFactorizationCokernelBasisIndependent.lean",
+      "source_sha256": "0b8e9b333876f0c6373e761087d38580015f205b926cdfbb20e010c82fadc0b6",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/local-matrix-cokernel-basis-independent-20261104T122232Z.log",
+      "log_sha256": "735e4ba2311fa9abd24c07c3bb1130cf9a11fce98a514371890fd35b428a9a30",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:22:34.483650+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/LocalMatrixFactorizationCokernelBasisIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/local-matrix-cokernel-basis-original-consumer-20261104T122234Z.json",
+      "receipt_sha256": "7f0784d49e4f1e776409e714033cf90028726eb491ef6b8773db6677b0f0cedd",
+      "source": "/tmp/vasiu-arithmetic-base/LocalMatrixFactorizationCokernelBasisOriginalTypeConsumer.lean",
+      "source_sha256": "e2c34103f81ec25220426ad3d0ae40c44e61d1ca80a7ffaa75b2de012b6fa3d5",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/local-matrix-cokernel-basis-original-consumer-20261104T122234Z.log",
+      "log_sha256": "80ce6b327f4637d8eb8414764b01c1d5a830b1b65ea872081a6827031f54efd7",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:22:36.090553+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/LocalMatrixFactorizationCokernelBasisOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declarations": [
+    "VasiuICM.localMatrixFactorization_exists_cokernelCoordinates",
+    "VasiuICM.localMatrixFactorization_exists_nativeResidueBasis"
+  ],
+  "universes_each": [
+    "uA"
+  ],
+  "axioms_each": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/LocalMatrixFactorizationCokernelBasisOriginalTypeConsumer.lean",
+  "consumer_sha256": "e2c34103f81ec25220426ad3d0ae40c44e61d1ca80a7ffaa75b2de012b6fa3d5",
+  "full_original_types_verified": true,
+  "consumer_unchanged": true,
+  "initial_source": "/tmp/vasiu-arithmetic-base/LocalMatrixFactorizationCokernelBasisInitialUniverseRejected.lean",
+  "initial_source_sha256": "786fb48fdc7166b0e166fecfc882ad9a7e527ba2e7ce2b2f40486bc3759cfe65",
+  "repair_audit": "/tmp/vasiu-arithmetic-base/LocalMatrixFactorizationCokernelBasisFinitePivotUniverseAudit.json",
+  "repair_audit_sha256": "ab1ef83eea6766cb7fd59021e9f8d0157cff1a2a542c4c676dbd95ecdcf8e28b",
+  "repair_exact_bytes_verified": true,
+  "repair": "Exactly four proof-local Phi0/Psi0 Matrix type annotations anchor PUnit.{1}:Type 0. Public full types unchanged. Prior unresolved local-universe failure retained. No public universe collapsed.",
+  "inputs": "Arbitrary commutative local ring A, actual E outside maximalIdeal(A)^2, actual Phi/Psi on Fin n with both products E id. No domain, regularity, Noetherianity, supplied normal form, injectivity or cokernel freeness.",
+  "first_conclusion": "Existence of r<=n and an A-linear equivalence from actual coker Phi.mulVecLin to Fin r -> A/(E).",
+  "second_conclusion": "Derives actual cokernel E-torsion ht, installs native ht.module and produces Fin r residue basis plus Module.Finite/Free certificates, r<=n.",
+  "rank_zero": "Actual Fin0 vector module and its quotient are subsingletons; ofSubsingleton gives rank-zero coordinate equivalence.",
+  "phi_unit_branch": "Row-unit lemma at index0, independent reindex, actual unit pivot, L/R cokernel change, unit-block split and IH on residual B,C. Rank unchanged.",
+  "psi_unit_branch": "Reindex swapped Psi/Phi at j,0 but use companion theorem on original Phi with same er/ec, hence class map through ec. Original Phi0=Phi.submatrix ec er. Pivot output transforms it by Ri on left and Li on right; inverseLeft=R and inverseRight=L with hypotheses hRiR,hRRi,hLiL,hLLi. Scalar-block quotient splits into residue singleton plus coker C. IH called C,B using hCB,hBC, not the swapped cokernel. Rank increases by one.",
+  "finite_coordinate_assembly": "piOptionEquivProd inverse and funCongrLeft along finSuccEquiv r identify residue singleton times Fin r coordinates with Fin(r+1) coordinates. Both rank inequalities are explicit.",
+  "native_actions": "Induction composes only A-linear actual quotient maps. Final ht is proved directly from Phi*Psi=Eid with range witness Psi.mulVec x. A single residue-scalar representative lift upgrades the A-linear coordinate equivalence under ht.module and standard residue-function action. Pi.basisFun maps back along ebar.symm. No transported substitute action.",
+  "dependencies": "All direct-dependency artifacts in every receipt hashed; accepted reindex and companion outputs are included in checked closure, no pending dependency remains in this acceptance. Source historical UNCOMPILED comment is not an outcome claim.",
+  "not_claimed": [
+    "Group/window realization or classification",
+    "Any domain property of finite Witt quotients",
+    "General projective-dimension/depth theorem",
+    "Canonical or choice-independent basis"
+  ],
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "audit": "All three terminal receipts, source/log/compiler/artifact/dependency hashes, two full original consumer types, public universes and exact repair checked read-only; no compiler or source edits."
+}

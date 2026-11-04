@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T13:22:10.575538+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1574,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.WittBreuilRoundTripInverseSquares"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittBreuilRoundTripInverseSquares.lean",
+      "original_sha256": "19a34fa9034b8d5abb744d07ebd7594aac6f97cd9534511349ab7bb64317a2ca"
+    },
+    {
+      "path": "verification/restart5/M1575_WITT_ROUNDTRIP_INVERSE_REVIEW.json",
+      "original_sha256": "54b98d6b0cc0fd6ce6999f31d2ab52a1d64f129c7fbdafafb29909719feb94f3"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1575.md",
+      "original_sha256": "6cd25c83af519a62cbc7754ce7f35dfc896b6e03608c6fceaebb9ec88be6914b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittBreuilRoundTripInverseSquares.json",
+      "original_sha256": "c424d010bd90aaa2973cf75099a8e94f2afe818e35edb2fcb0a46f660424a1b4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittBreuilRoundTripInverseSquares.log",
+      "original_sha256": "92f370ff12bc101cd7908a9f4dc8a1206d0ffcf25201678e5a6a6c7e841ad78d"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-roundtrip-inverse-independent-20261104T132112Z.json",
+      "original_sha256": "269414b448e819a6bcec1691886be3680badcfa1e45307eea8a0a729ee33cd63"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-roundtrip-inverse-independent-20261104T132112Z.log",
+      "original_sha256": "78ed1845a0326619d392eb74bb6ed8d4dcda2f6f5820970cfc3eb8fd19222056"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-roundtrip-inverse-original-consumer-20261104T132114Z.json",
+      "original_sha256": "2d23f9cd350f504bea305ec4f16751f4df005289d7410c4b13c305a2d5e69010"
+    },
+    {
+      "path": "verification/restart5/checks/witt-breuil-roundtrip-inverse-original-consumer-20261104T132114Z.log",
+      "original_sha256": "8a7093b2fa4934d192bba9dbddc2d520030cac98de5389111ba0dc17b738b7fc"
+    },
+    {
+      "path": "verification/restart5/probes/WittBreuilRoundTripInverseSquaresIndependent.lean",
+      "original_sha256": "30831fcd35246a731a0c0f8a02aba2b967ffb453a4db8ca8e2b2a1c1accdf868"
+    },
+    {
+      "path": "verification/restart5/probes/WittBreuilRoundTripInverseSquaresOriginalTypeConsumer.lean",
+      "original_sha256": "85e30ee2d424591c315cf4b215d8cde2a3ee94211b33110ed377675ece35af7c"
+    }
+  ]
+}

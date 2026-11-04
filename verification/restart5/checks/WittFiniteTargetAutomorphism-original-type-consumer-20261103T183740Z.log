@@ -1,0 +1,24 @@
+import took 1.89s
+typeclass inference of Module took 129ms
+typeclass inference of Module took 108ms
+'VasiuICM.wittFiniteTargetNormalAutomorphism_exists_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 923ms
+cumulative profiling times:
+	attribute application 1.48ms
+	compilation (IR) 13.2ms
+	compilation (LCNF base) 90.7ms
+	compilation (LCNF mono) 24.6ms
+	elaboration 1.19s
+	fix level params 0.669ms
+	import 1.89s
+	initialization 33ms
+	instantiate metavars 0.09ms
+	interpretation 314ms
+	let-to-have transformation 0.216ms
+	linting 9.13ms
+	parsing 2.09ms
+	process pre-definitions 65.5ms
+	share common exprs 3.82ms
+	tactic execution 8.26ms
+	type checking 60.7ms
+	typeclass inference 1.14s

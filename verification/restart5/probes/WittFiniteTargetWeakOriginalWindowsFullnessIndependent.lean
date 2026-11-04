@@ -1,0 +1,3 @@
+import RequestProject.Reuse.WittFiniteTargetWeakOriginalWindowsFullness
+#check VasiuICM.wittFiniteTargetWeakOriginalWindows_exists_lifts_and_unique_morphisms
+#print axioms VasiuICM.wittFiniteTargetWeakOriginalWindows_exists_lifts_and_unique_morphisms

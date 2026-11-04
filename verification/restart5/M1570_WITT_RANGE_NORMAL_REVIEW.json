@@ -1,0 +1,495 @@
+{
+  "milestone": "M1570",
+  "status": "PASS_INDEPENDENT_REVIEW_FREEZE_READY",
+  "named_gate": {
+    "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoBreuilRangeNormalCoordinates.json",
+    "receipt_sha256": "ded2445ceb4092004c5e57eda7824f1c2cc640f00143e308250dc4f4954f1ec8",
+    "exit_code": 0,
+    "finish_utc": "2026-11-04T12:57:46.833222+00:00",
+    "source_sha256": "66bb9ac241f75528c1fc48cb66161066da9b2b1a26fdeea649903acf02bcf0a4",
+    "source_matches": true,
+    "log_sha256": "430c74a09131a547ed8da32814c5f5aad6e36acb8cd39acfb1c5f8223920b98f",
+    "log_matches": true,
+    "artifacts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoBreuilRangeNormalCoordinates.olean",
+        "bytes": 1104688,
+        "sha256": "7f8dbcbe2a3c8c3569a6284b0ea49b2b8b2ef28a656527de1769680b41acfb34",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ],
+    "direct_dependencies": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoBreuilCokernelResidueBasis.olean",
+        "bytes": 77592,
+        "sha256": "7d25bd5cdebbff91ac23771e6f5e28be71812e7c7a2189d9b61547f761fa3a46",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilRangeWindowOperators.olean",
+        "bytes": 439808,
+        "sha256": "2c0afae16035c27d0bfea87cd299506d4894dbd891c75141b8af31e649da0d2b",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalWeakHodgeNormalCoordinates.olean",
+        "bytes": 224760,
+        "sha256": "3164220d0a4abc67c5b67ce7fd55cb95d59ff02fecc9c0163d2ad3ec7803a815",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ]
+  },
+  "focused_gates": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-range-normal-independent-20261104T125746Z.json",
+      "receipt_sha256": "6f3db3d478f692e4117287dac9de45680c56cdf2a18819754bca5ef99c48ee1a",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:57:49.427216+00:00",
+      "source_sha256": "5a8a520fd3e824d27d315b06797510541571c87fdaca5eec3ecb05ff13d33d5a",
+      "source_matches": true,
+      "log_sha256": "4fade1d4bcfb8ee546a49c0f1771df0e6123ac26890c67d2310bee587408764c",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-range-normal-original-consumer-20261104T125749Z.json",
+      "receipt_sha256": "def808063aa1160c504921310e69bf269f8c6391f792f788e924adde68b641db",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:57:51.946619+00:00",
+      "source_sha256": "981493b6b9ecc25c6028016ac947ab1835d5ba5d53838b5a831b4793bdf94e74",
+      "source_matches": true,
+      "log_sha256": "d910d903694df6829e955863652c893e990d5116e791552ae035cba223d8162a",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    }
+  ],
+  "compiler_hash_checks": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoBreuilRangeNormalCoordinates.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-range-normal-independent-20261104T125746Z.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-range-normal-original-consumer-20261104T125749Z.json",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    }
+  ],
+  "current_direct_donor_receipts": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoBreuilCokernelResidueBasis.json",
+      "receipt_sha256": "abd0cf5b9e693d472243d4879dc21fe54557ab584909895f5500b2de651319a4",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:37:23.646263+00:00",
+      "source_sha256": "3f6b462e410f94412f96764a5f8e9e21420e21496465f159f58d3798c3790652",
+      "source_matches": true,
+      "log_sha256": "380e69788f2790c43adbbe1ec4cc7721d6b0fde129fd23e6c413c9ddb34a1e70",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoBreuilCokernelResidueBasis.olean",
+          "bytes": 77592,
+          "sha256": "7d25bd5cdebbff91ac23771e6f5e28be71812e7c7a2189d9b61547f761fa3a46",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalBreuilCokernelResidueBasis.olean",
+          "bytes": 453752,
+          "sha256": "339aaad7243658f6d9da82edba5197371daa719afa251a1b011217cac050f4e6",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoRelationNotSquare.olean",
+          "bytes": 175560,
+          "sha256": "d2572319d6f647873837231c3b268e51b5fbd7c5b8bdd5df7e1404fa07145397",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BreuilRangeWindowOperators.json",
+      "receipt_sha256": "c34f2d5fe465dce37046c6d889ef7d0df5ada9ac4de3ce34d2b949ef7d5f5864",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:45:50.467313+00:00",
+      "source_sha256": "484ffae42e8544eb626f9bd0fd50c489b2f7330a86e67b03c185a0dc926b3d9a",
+      "source_matches": true,
+      "log_sha256": "514c04b491e8f979e2aad40f6c8916be6f844411f7b2ba65b4b6f5c586b66b81",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilRangeWindowOperators.olean",
+          "bytes": 439808,
+          "sha256": "2c0afae16035c27d0bfea87cd299506d4894dbd891c75141b8af31e649da0d2b",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ilean",
+          "bytes": 98460,
+          "sha256": "257fbe7606019dedbf64b0682189ff8d0b853a8f61c5a1382ae4712c5466a80b",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ilean.hash",
+          "bytes": 16,
+          "sha256": "1b03e7b494d5ae7a2b23b56b645a440e78f822d9ab66ed15f3720417cac75b19",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ir",
+          "bytes": 43888,
+          "sha256": "43b795fc43e4264196b86ad7f8af4feffc64da13893d083a9f6897aeb019fca9",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ir.hash",
+          "bytes": 16,
+          "sha256": "4e4f72e5d4f8c348b6a4749f8eb111b9f66dcf97cb78e06577a740e098bffffc",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean",
+          "bytes": 677544,
+          "sha256": "04eadca348aa402a2d24ec6b1c1baf6216c175c3e8d102806d555df516358756",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.hash",
+          "bytes": 16,
+          "sha256": "47384e7b1e80a6ff14d769380dc2f74f82397f0217a5c47ab97f408eae29b460",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.private",
+          "bytes": 1188512,
+          "sha256": "7a765af7bc5593b088d02b57751c061caf385233bc3dcd7fd282911ca7522da4",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.private.hash",
+          "bytes": 16,
+          "sha256": "3f5f7eedfd6991390cdfbebd58f0f74fbca08543636e46f404c17710cb4286ca",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.server",
+          "bytes": 37792,
+          "sha256": "78a514fed78c0714f941a29554b8e472bfb4b75460421f10103d34d8a84ecaaa",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.server.hash",
+          "bytes": 16,
+          "sha256": "00442753c4783b54873e2024a80add072007922a21be06d69f5949035f02b25f",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.trace",
+          "bytes": 247,
+          "sha256": "31f50e34b85a4b13e565b451113a202290693455b12e649eb6f14ebda849b637",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilCokernelReversePair.olean",
+          "bytes": 241312,
+          "sha256": "c60b64176956fa9d92d238f89592c15fa19f2b3bf08445002e660b8c2603df35",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/PrincipalDividedFrobenius.olean",
+          "bytes": 115040,
+          "sha256": "ec0454198edf45ce92aafdbc2360f0b0d623e609bf50c454d780076b7d912977",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/ScalarExtensionSemilinear.olean",
+          "bytes": 165304,
+          "sha256": "f2414fdedada2b8a70b234df2a3989273b18df1f0299fa9f03925130b051f049",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.OriginalWeakHodgeNormalCoordinates.json",
+      "receipt_sha256": "a7646ad903cdb30dd88a104302685cf362a06d528fcb54dc1edfd125ed24db62",
+      "exit_code": 0,
+      "finish_utc": "2026-11-03T20:41:53.768186+00:00",
+      "source_sha256": "9cd81ed0991876327f6117116e5b18b9cd16e56035d49d88e0deeca5b761d632",
+      "source_matches": true,
+      "log_sha256": "9e987f9494e8468d61bc5f154ad3180eacfe96c634dfe98b8adfa0b27b87992c",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalWeakHodgeNormalCoordinates.olean",
+          "bytes": 224760,
+          "sha256": "3164220d0a4abc67c5b67ce7fd55cb95d59ff02fecc9c0163d2ad3ec7803a815",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalSubmoduleQuotientComplement.olean",
+          "bytes": 195368,
+          "sha256": "207fef279cf98c32320f94eb0293209e4f9bfb2c7e72bfa602f1e268c7b534d6",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalProjectiveSummandBasis.olean",
+          "bytes": 64744,
+          "sha256": "387c7f2f954a59562d1c89bf78ac2937696b2ca36c468d851dd74f4d12e8cb3f",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalHodgeNormalPreimage.olean",
+          "bytes": 206008,
+          "sha256": "81f83c98dc403fa7e2b87151d12f7b00a23213dd720f62ec6da039a9a8660296",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ilean",
+          "bytes": 94457,
+          "sha256": "4e83a688ecfd0fb151404a31f1ade82891b13a5b84e1a4dd69dbe4aca62aab6f",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ilean.hash",
+          "bytes": 16,
+          "sha256": "82d6cb5f4bb1f4ba9d7471103eb326f76ca494a5b55a182dc955e75f08ec875c",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ir",
+          "bytes": 50400,
+          "sha256": "f5e0e75ac0b63c1bdb26a2051e0ba99066eebaedaa4a63212aa05cc356bd9d4e",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.ir.hash",
+          "bytes": 16,
+          "sha256": "b6ba560726aebcf351fac4541a5ee3ed0bb97ce9298e2744c777660b8a28ac0f",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean",
+          "bytes": 1428352,
+          "sha256": "275a677a7ff79e7a3f2bb643a9963831506a5ca72e9c2b53fe93574c7d768fd9",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.hash",
+          "bytes": 16,
+          "sha256": "146ad43554875cdaf9076ef508ad3016ac6eecb63771779ab3e4143dc41870da",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.private",
+          "bytes": 1436304,
+          "sha256": "caa81a29e33cf6bfbd065bc9182249f6767017097e29ac97c6e4e3330baec8f8",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.private.hash",
+          "bytes": 16,
+          "sha256": "cc287bb466817d964756fdc84ebe44af9343abe74bb56f905070028440927a97",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.server",
+          "bytes": 44168,
+          "sha256": "58c95da6e40f7ec9da1b28c192dd019bd4b898fac60ff24386139aef01f14a9d",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.olean.server.hash",
+          "bytes": 16,
+          "sha256": "c820c57e6347707341f8ed0f7bf3ad6d81ac029f8660906d4aaecdf6da4f9367",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Prod.trace",
+          "bytes": 247,
+          "sha256": "a61f5398040530cb18ff35dd138396269a3db7f67cf50d136a346854e9579c76",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    }
+  ],
+  "unchanged_consumer_and_probe": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittFinTwoBreuilRangeNormalCoordinatesOriginalTypeConsumer.lean",
+      "sha256": "981493b6b9ecc25c6028016ac947ab1835d5ba5d53838b5a831b4793bdf94e74"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittFinTwoBreuilRangeNormalCoordinatesIndependent.lean",
+      "sha256": "5a8a520fd3e824d27d315b06797510541571c87fdaca5eec3ecb05ff13d33d5a"
+    }
+  ],
+  "universe": "Compiled independent probe confirms three independent uK,uQ,uI.",
+  "hypotheses": "Prime p; perfect characteristic-p field k; supplied arbitrary S-module Q with finite basis; actual Breuil map phi into native Frobenius tensor target; supplied E-torsion ht on actual cokernel. No cokernel freeness, normal form, p>=3 or module-alignment premise.",
+  "substantive_verification": [
+    "Actual P=native Frobenius tensor carrier; H=range phi.",
+    "D and F supplied by M1569 retain literal D(phi(q))=1 tensor q and F(v)=1 tensor psi(v).",
+    "Ideal action uses actual wittFinTwoDividedFrobenius; frame theta remains sigma(E), not p.",
+    "D span=top retained.",
+    "hIP derived from actual E-containment and principal-ideal divisibility.",
+    "Explicit equality ht.module=originalSubmoduleQuotientModule proved with Module.ext' and quotient scalar representatives; equality is exported in theorem conclusion.",
+    "Native quotient projectivity obtained from M1568 free module after rewriting the proved module equality.",
+    "Actual hI from le_sup_left.trans(wittFinTwoRelation_prime_le_jacobson p k).",
+    "Finite/projective P supplied by actual tensor basis, not a new hypothesis.",
+    "Produced r,s,e have exact H.comap e=range idealNormalInclusion."
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "no_sorry_or_admit": true,
+  "successful_logs_no_sorryAx": true,
+  "parser_only_rejected_variants": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/rejected/20261104T125446Z-WittBreuilRangeNormalType/RequestProject.Reuse.WittFinTwoBreuilRangeNormalCoordinates.json",
+      "receipt_sha256": "fdcad4bb417b2b8debdbff2c6c86188062eeb7d2b8ed5c1e0b6829501e107e6f",
+      "source_sha256": "06406459ee721d9cb4e8d44836c2a06ef2907a7955145bc92c9d29acaa20c549",
+      "log_sha256": "c4cd7ace2adefb07517b6ebb16d379d8dbb5ee15c2d822b31a8dabb030cfe930",
+      "exit_code": 1,
+      "diff_to_accepted": [
+        "--- ",
+        "+++ ",
+        "@@ -62,9 +62,8 @@",
+        "   letI : Module.Finite S P := Module.Finite.of_basis bp",
+        "   letI : Module.Free S P := Module.Free.of_basis bp",
+        "   letI : Module.Projective S P := inferInstance",
+        "-  have hproj : letI := originalSubmoduleQuotientModule S P",
+        "-      (Ideal.span {E}) (LinearMap.range \u03c6) hIP",
+        "-      Module.Projective (S \u29f8 Ideal.span {E}) (P \u29f8 LinearMap.range \u03c6) := by",
+        "+  have hproj : (letI := originalSubmoduleQuotientModule S P (Ideal.span {E}) (LinearMap.range \u03c6) hIP;",
+        "+    Module.Projective (S \u29f8 Ideal.span {E}) (P \u29f8 LinearMap.range \u03c6)) := by",
+        "     rw [\u2190 hmod]",
+        "     letI := ht.module",
+        "     letI := hfree"
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/rejected/20261104T125634Z-WittBreuilRangeNormalLetLayout/RequestProject.Reuse.WittFinTwoBreuilRangeNormalCoordinates.json",
+      "receipt_sha256": "34f630f607a59d5d3f432e1c2e2b3bf7763b6028dcf625e2b616b19ce2c7e658",
+      "source_sha256": "3c8a59c29d1f0d55ab43a0ffe7212505e0ed7c60a37862f1d9062f440d75c003",
+      "log_sha256": "f54603157bb58f5928b9dd9519d18416941d3871d7daba49f2cb74513f94f401",
+      "exit_code": 1,
+      "diff_to_accepted": [
+        "--- ",
+        "+++ ",
+        "@@ -62,9 +62,8 @@",
+        "   letI : Module.Finite S P := Module.Finite.of_basis bp",
+        "   letI : Module.Free S P := Module.Free.of_basis bp",
+        "   letI : Module.Projective S P := inferInstance",
+        "-  have hproj : (letI := originalSubmoduleQuotientModule S P",
+        "-      (Ideal.span {E}) (LinearMap.range \u03c6) hIP;",
+        "-      Module.Projective (S \u29f8 Ideal.span {E}) (P \u29f8 LinearMap.range \u03c6)) := by",
+        "+  have hproj : (letI := originalSubmoduleQuotientModule S P (Ideal.span {E}) (LinearMap.range \u03c6) hIP;",
+        "+    Module.Projective (S \u29f8 Ideal.span {E}) (P \u29f8 LinearMap.range \u03c6)) := by",
+        "     rw [\u2190 hmod]",
+        "     letI := ht.module",
+        "     letI := hfree"
+      ]
+    }
+  ],
+  "repair_history_from_TA_audit": [
+    {
+      "status": "UNCOMPILED_REPAIR_CANDIDATE",
+      "reason": "Missing explicit terminator after multiline letI assignment in hproj proposition caused next expression to parse as continued application.",
+      "change": "Parenthesize letI proposition and add semicolon after hIP. No mathematical hypothesis, theorem conclusion or consumer changed.",
+      "prior_sha256": "06406459ee721d9cb4e8d44836c2a06ef2907a7955145bc92c9d29acaa20c549",
+      "source_sha256": "3c8a59c29d1f0d55ab43a0ffe7212505e0ed7c60a37862f1d9062f440d75c003",
+      "consumer_unchanged_sha256": "981493b6b9ecc25c6028016ac947ab1835d5ba5d53838b5a831b4793bdf94e74",
+      "diff": [
+        "--- ",
+        "+++ ",
+        "@@ -62,9 +62,9 @@",
+        "   letI : Module.Finite S P := Module.Finite.of_basis bp",
+        "   letI : Module.Free S P := Module.Free.of_basis bp",
+        "   letI : Module.Projective S P := inferInstance",
+        "-  have hproj : letI := originalSubmoduleQuotientModule S P",
+        "-      (Ideal.span {E}) (LinearMap.range \u03c6) hIP",
+        "-      Module.Projective (S \u29f8 Ideal.span {E}) (P \u29f8 LinearMap.range \u03c6) := by",
+        "+  have hproj : (letI := originalSubmoduleQuotientModule S P",
+        "+      (Ideal.span {E}) (LinearMap.range \u03c6) hIP;",
+        "+      Module.Projective (S \u29f8 Ideal.span {E}) (P \u29f8 LinearMap.range \u03c6)) := by",
+        "     rw [\u2190 hmod]",
+        "     letI := ht.module",
+        "     letI := hfree"
+      ]
+    },
+    {
+      "status": "UNCOMPILED_SECOND_REPAIR",
+      "reason": "Multiline letI RHS continued left of inline letI layout column. Entire assignment now placed on one line, with explicit semicolon and parentheses.",
+      "prior_sha256": "3c8a59c29d1f0d55ab43a0ffe7212505e0ed7c60a37862f1d9062f440d75c003",
+      "source_sha256": "66bb9ac241f75528c1fc48cb66161066da9b2b1a26fdeea649903acf02bcf0a4",
+      "consumer_unchanged_sha256": "981493b6b9ecc25c6028016ac947ab1835d5ba5d53838b5a831b4793bdf94e74",
+      "diff": [
+        "--- ",
+        "+++ ",
+        "@@ -62,9 +62,8 @@",
+        "   letI : Module.Finite S P := Module.Finite.of_basis bp",
+        "   letI : Module.Free S P := Module.Free.of_basis bp",
+        "   letI : Module.Projective S P := inferInstance",
+        "-  have hproj : (letI := originalSubmoduleQuotientModule S P",
+        "-      (Ideal.span {E}) (LinearMap.range \u03c6) hIP;",
+        "-      Module.Projective (S \u29f8 Ideal.span {E}) (P \u29f8 LinearMap.range \u03c6)) := by",
+        "+  have hproj : (letI := originalSubmoduleQuotientModule S P (Ideal.span {E}) (LinearMap.range \u03c6) hIP;",
+        "+    Module.Projective (S \u29f8 Ideal.span {E}) (P \u29f8 LinearMap.range \u03c6)) := by",
+        "     rw [\u2190 hmod]",
+        "     letI := ht.module",
+        "     letI := hfree"
+      ]
+    }
+  ],
+  "scope": "Hodge normal decomposition and original operators. Does not yet export normal-coordinate U/operator readbacks or a group realization.",
+  "actions": "Only review JSON written; no compiler or production edit."
+}

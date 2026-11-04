@@ -1,0 +1,21 @@
+import took 1.22s
+/tmp/vasiu-arithmetic-base/BreuilRangeWindowOperatorsOriginalTypeConsumer.lean:7:19: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/BreuilRangeWindowOperatorsOriginalTypeConsumer.lean:12:7: warning: unused variable `ht`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+cumulative profiling times:
+	attribute application 0.00989ms
+	elaboration 41.5ms
+	fix level params 0.279ms
+	import 1.22s
+	initialization 35.8ms
+	instantiate metavars 0.279ms
+	interpretation 134ms
+	linting 1.68ms
+	parsing 1.16ms
+	process pre-definitions 0.324ms
+	share common exprs 0.424ms
+	type checking 5.79ms
+	typeclass inference 178ms

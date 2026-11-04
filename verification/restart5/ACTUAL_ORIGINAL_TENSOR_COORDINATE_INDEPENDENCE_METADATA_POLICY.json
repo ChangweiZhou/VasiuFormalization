@@ -1,0 +1,125 @@
+{
+  "status": "ACCEPTED_NORMAL_INDEPENDENT_ORIGINAL_CONSUMER_GATES",
+  "name": "wittFiniteTargetEnlargedOriginal_tensorOperators_independent",
+  "source": "/tmp/vasiu-arithmetic-base/WittFiniteTargetEnlargedOriginalTensorCoordinateIndependence.lean",
+  "source_before_sha256": "3d2c1ebfda5131a962232b1cde6e0451d1f94a0e7c15d4a9dbb7375801fa4a21",
+  "candidate": "/tmp/vasiu-arithmetic-base/WittFiniteTargetEnlargedOriginalTensorCoordinateIndependenceExactBasenameMetadataCandidate.lean",
+  "source_after_sha256": "f4288b53011426e56da01f48e4a891c5051fefdf9865e9433e2c3e018abdd45e",
+  "consumer_unchanged_sha256": "48a7c11652c22552e67c2631159e340d3d5afada0d2d9815506772f08065c143",
+  "reversal_exact_bytes": true,
+  "exact_change": "run_cmd Lean.modifyEnv fun env => Lean.LibrarySuggestions.nameDenyListExt.addEntry env \"wittFiniteTargetEnlargedOriginal_tensorOperators_independent\"",
+  "scope": "One exact basename component/descendants, no namespace-wide exclusion, kernel bypass or cap change.",
+  "unchanged": "Full six-independent-universe theorem and proof, arbitrary two index/coordinate choices, original D/F/source readbacks, literal native actions and original consumer.",
+  "evidence": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T004654Z-ActualCoordinateIndependenceNamedTimeout/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorCoordinateIndependence.json",
+      "receipt_sha256": "5545ec8a46bb1d08f090eb09cbeb9f20672440bc0b29154fa92f0f374241888a",
+      "source_sha256": "3d2c1ebfda5131a962232b1cde6e0451d1f94a0e7c15d4a9dbb7375801fa4a21",
+      "log_sha256": "9d3608746854d19650a67f8a0b479ad8be67be0206831356b774d0a4088c810b",
+      "exit_code": 124,
+      "start_utc": "2026-11-04T00:43:13.381697+00:00",
+      "finish_utc": "2026-11-04T00:46:13.435143+00:00"
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/actual-tensor-coordinate-independence-exact-name-diagnostic-20261104T004801Z.json",
+      "receipt_sha256": "eb1bfd68d1678baa7a02418038fb0c4ffbf578c7590a797c43f91a6990cedf06",
+      "source_sha256": "8803c5ae147e2b7285b051feb70c6d9b4b595f203dbec19d19973bd5e3c526ee",
+      "log_sha256": "91265b2167b8981a14884a8797a998eac6cfe5ed5abdcad1d8e44a7943880c56",
+      "exit_code": 0,
+      "start_utc": "2026-11-04T00:48:01.025815+00:00",
+      "finish_utc": "2026-11-04T00:48:12.891425+00:00"
+    }
+  ],
+  "interpretation": "Named export terminal124 after180s; exact-name no-output diagnostic terminal0 with all readback/uniqueness/declaration/check/axiom markers. Controlled metadata candidate justified; exact cause not proved.",
+  "source_mechanism": {
+    "Lean/LibrarySuggestions/Basic.lean:295-325": "nameDenyListExt component filtering",
+    "Lean/LibrarySuggestions/SymbolFrequency.lean:28-34,87-94": "Export filters denied premises before type frequencies",
+    "Lean/LibrarySuggestions/SineQuaNon.lean:73-81,103-112": "Export filters denied premises before trigger traversal"
+  },
+  "source_mechanism_root": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/src/lean",
+  "approval_provenance": {
+    "source": "Parent collaboration assignment received2026-11-04T00:48:37Z",
+    "reported_confirmation": "Parent approved exact-basename exclusion for actual coordinate-independence.",
+    "exact_approval_time": "Not supplied; message-received time is not asserted as grant time."
+  },
+  "approval_state": "Approved; await source493 remote gate before sole compiler run.",
+  "required": [
+    "Source493 gate",
+    "Normal named unchanged caps",
+    "Independent universes/axioms",
+    "Unchanged original-Type* consumer",
+    "Review/freeze/cache/source"
+  ],
+  "not_claimed": [
+    "Accepted actual independence endpoint before all gates",
+    "Group association/classification"
+  ],
+  "reviewer_compiled": false,
+  "accepted_gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorCoordinateIndependence.json",
+      "receipt_sha256": "ff48ec2a6adaec9f1ca2fc166fc35155bf573bb9a10b49b8ffa93a296c65af3d",
+      "source_sha256": "f4288b53011426e56da01f48e4a891c5051fefdf9865e9433e2c3e018abdd45e",
+      "log_sha256": "a7403efa527f25ca40328ef7a91f55fbbe9d6a98c1ad217eefc22bd6f832391c",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:49:52.392159+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedOriginalTensorCoordinateIndependence.olean",
+          "bytes": 429752,
+          "sha256": "a45bb259eed912bca3eac3f6fc2800d9d065e7d137f901e4abd4f74fb473dedd"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.NormalOriginalSourceTensorCoordinateIndependence": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorCoordinateIndependence.olean",
+            "bytes": 144312,
+            "sha256": "a3245f8fa6fb4a26d548c173244c87c975d1ab7c74b1c070a7f8859e91923cd2"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedStepDivided": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedStepDivided.olean",
+            "bytes": 754824,
+            "sha256": "539aee9b0264f75c87c40bc7d71780b9a02d6320c1ad93f8176560c569c43c90"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetEnlargedKernel": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetEnlargedKernel.olean",
+            "bytes": 410872,
+            "sha256": "839d727e488e7e233db398a03b7c1ad5be550bc6e5953227b18b00bee2849ad3"
+          }
+        ],
+        "RequestProject.Reuse.WittFiniteTargetStepReadbacks": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFiniteTargetStepReadbacks.olean",
+            "bytes": 609344,
+            "sha256": "207e963ae57070d396655a928f183aa1311d74e2755a69e3c2b1bd48bbb5077a"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/WittFiniteTargetEnlargedOriginalTensorCoordinateIndependence-independent-20261104T004952Z.json",
+      "receipt_sha256": "939c06f1807d4b547a20325791dccc33f6d85edbf0563ad7bfee32e16ff41f75",
+      "source_sha256": "f05c8a2458312dca521f905a670489fc89ae1f99f9448ed09950ea60d6345ffb",
+      "log_sha256": "d50486fa49959530c358c06e888ea41fb3f5a66f1a8ec2b200bbe5d87028cdcf",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:49:54.724623+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/actual-tensor-coordinate-independence-original-consumer-20261104T004954Z.json",
+      "receipt_sha256": "ab7ceade5030a4cb3fd12fbfac8e6b149f772b9850da00eff030011fe9115f35",
+      "source_sha256": "48a7c11652c22552e67c2631159e340d3d5afada0d2d9815506772f08065c143",
+      "log_sha256": "7fe24e6420d884bdd8a1449ff5aebe4d29717388933538f39f4542e622eb7aad",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T00:50:02.083733+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ]
+}

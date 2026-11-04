@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T10:06:22.732330+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1545,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.GroupAugmentationSquareZeroReadback"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/GroupAugmentationSquareZeroReadback.lean",
+      "original_sha256": "2c8da030425bfb6f1f265c09895eae7ba8c1713a36b984c3050e5e5a7bdaf659"
+    },
+    {
+      "path": "verification/restart5/M1546_GROUP_AUGMENTATION_READBACK_REVIEW.json",
+      "original_sha256": "049b9fbdeaadad2680321eab2a2fb04ba739e1fce572dcabcc41b9cf6f51eaa3"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1546.md",
+      "original_sha256": "347636fecb9abfd121e42a422fb5fd645c4f5e79d76b7ee14d7be520125d873b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.GroupAugmentationSquareZeroReadback.json",
+      "original_sha256": "e711bac529b94ffa0838b6207d7bb38e359b3f048461468216af22ecf4d016fa"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.GroupAugmentationSquareZeroReadback.log",
+      "original_sha256": "ea11812c619e6dcaae0df954acea22c982047ddcf737103883d99cb23ae437ab"
+    },
+    {
+      "path": "verification/restart5/checks/group-augmentation-readback-independent-20261104T100509Z.json",
+      "original_sha256": "8e7d54e8e6c387a119d70a0f8e488cfdc83bbfc5423b5710f0649c97b89be116"
+    },
+    {
+      "path": "verification/restart5/checks/group-augmentation-readback-independent-20261104T100509Z.log",
+      "original_sha256": "3283f66f4a6a8d65a3b1e4ee59e716eec3faca88333578a3430d25f274320867"
+    },
+    {
+      "path": "verification/restart5/checks/group-augmentation-readback-original-consumer-20261104T100511Z.json",
+      "original_sha256": "b7510e4093359c55d83a5251f78323f5f0772f2d98bdeae970a71e8d7ef5fe8b"
+    },
+    {
+      "path": "verification/restart5/checks/group-augmentation-readback-original-consumer-20261104T100511Z.log",
+      "original_sha256": "7668ee5801cf9defcd824022615313cf5d069c8a867702e06b083eaba2cee9da"
+    },
+    {
+      "path": "verification/restart5/probes/GroupAugmentationSquareZeroReadbackIndependent.lean",
+      "original_sha256": "3f355023830cc1013dca55a4b0c92324211326be6b20d425b3bf8de25fb10b57"
+    },
+    {
+      "path": "verification/restart5/probes/GroupAugmentationSquareZeroReadbackOriginalTypeConsumer.lean",
+      "original_sha256": "19ee2ad888c428e2b8f12fa2242d9aaf5f892001ce3c96d802c8aa4c898793b7"
+    }
+  ]
+}

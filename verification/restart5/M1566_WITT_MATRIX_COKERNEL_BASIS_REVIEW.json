@@ -1,0 +1,452 @@
+{
+  "milestone": "M1566",
+  "status": "PASS_INDEPENDENT_REVIEW_FREEZE_READY",
+  "named_gate": {
+    "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoMatrixFactorizationCokernelBasis.json",
+    "receipt_sha256": "a5282567985eabfe72481c13ebdee9adb103457dead942c19ce4601420b1588b",
+    "exit_code": 0,
+    "finish_utc": "2026-11-04T12:26:45.286115+00:00",
+    "source_sha256": "993713bfbfc31b46a8a76d12c5f230fdd5fdcf27213d7d2f882b3805966f9084",
+    "source_matches": true,
+    "log_sha256": "58d539bfcff32bb73262f348a4ef626d834a89ca5e1aa1ffe5dba7893388b6ad",
+    "log_matches": true,
+    "artifacts": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoMatrixFactorizationCokernelBasis.olean",
+        "bytes": 82472,
+        "sha256": "29fe03907a2e352386a9f84ac3bdd50dde04e81347605741640c341d5d304d64",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ],
+    "direct_dependencies": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalMatrixFactorizationCokernelBasis.olean",
+        "bytes": 876296,
+        "sha256": "8d6e976d7145542977c8228e080046c74d7f2bf557499c8784be5b1c30b24f02",
+        "hash_matches": true,
+        "bytes_match": true
+      },
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoRelationNotSquare.olean",
+        "bytes": 175560,
+        "sha256": "d2572319d6f647873837231c3b268e51b5fbd7c5b8bdd5df7e1404fa07145397",
+        "hash_matches": true,
+        "bytes_match": true
+      }
+    ]
+  },
+  "focused_gates": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-matrix-cokernel-basis-independent-20261104T122645Z.json",
+      "receipt_sha256": "3aab1f7d16b780ddda8e03714e69b147fde055253a0b33bd499f9f929d732cd0",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:26:47.386469+00:00",
+      "source_sha256": "3e70bcb1cd5a83fdaf275ee9e6d0348da054aec51eb6d1058b81d4df90853177",
+      "source_matches": true,
+      "log_sha256": "8cb284415d85c8785ce0d8cc9d849898e0f2669ad880efcb37ec042e348ea74f",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-matrix-cokernel-basis-original-consumer-20261104T122647Z.json",
+      "receipt_sha256": "d27f826807565e9d87a38e2200d5f6e047bafb88b8d019880f945ad445a43b49",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:26:49.223683+00:00",
+      "source_sha256": "037350b972f7946f9636a100f4766a482693b40d2e5f8e661ce8d5e38ceb6390",
+      "source_matches": true,
+      "log_sha256": "3f8cc0163c99e911ed82b2ec4fe25bcf4368aaee6b16b23d8af18bcd9678b229",
+      "log_matches": true,
+      "artifacts": [],
+      "direct_dependencies": []
+    }
+  ],
+  "compiler_hash_checks": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoMatrixFactorizationCokernelBasis.json",
+      "compiler_path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-matrix-cokernel-basis-independent-20261104T122645Z.json",
+      "compiler_path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/witt-matrix-cokernel-basis-original-consumer-20261104T122647Z.json",
+      "compiler_path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "matches": true
+    }
+  ],
+  "fresh_direct_donor_receipts": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.LocalMatrixFactorizationCokernelBasis.json",
+      "receipt_sha256": "f1dcef941d8a176a8391c766b9c4d86c598c9351555bde6c7c33f244fbec5d06",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T12:22:32.712545+00:00",
+      "source_sha256": "7b48de32500e6c4d8507af03b63fc1b43c9897ae049739b20d7be483cf4d5d97",
+      "source_matches": true,
+      "log_sha256": "aa56041511f33fa2516655e81db8c0c7d62997186f237be7a7aab93dcd2b787f",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalMatrixFactorizationCokernelBasis.olean",
+          "bytes": 876296,
+          "sha256": "8d6e976d7145542977c8228e080046c74d7f2bf557499c8784be5b1c30b24f02",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/LocalMatrixFactorizationUnitRow.olean",
+          "bytes": 93472,
+          "sha256": "224546363c81d0e2638d64d7f1837580ba822042a2e70081d5bdd3f54000b805",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/MatrixFactorizationUnitPivot.olean",
+          "bytes": 466632,
+          "sha256": "8aaf97ec230065534b54d2868767620d0ece652ec817be6310ead47be710fcf8",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/MatrixIndependentChangeCokernel.olean",
+          "bytes": 143680,
+          "sha256": "c117ae250bf96221439950ee3f8fb9c1543477d7c9d806ecf1d497fce637bcbc",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/MatrixBlockCokernelSplitting.olean",
+          "bytes": 486792,
+          "sha256": "0a512766965906ee729999e00134ff179d7f4598e34229cbfff0b4d91e562ba3",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/MatrixPivotReindexCokernel.olean",
+          "bytes": 313256,
+          "sha256": "257f56fe668a3ab7ac6d3154ba68bcdd7f06b2faf59acef3b9cc9d99a3a32ad7",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ilean",
+          "bytes": 98460,
+          "sha256": "257fbe7606019dedbf64b0682189ff8d0b853a8f61c5a1382ae4712c5466a80b",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ilean.hash",
+          "bytes": 16,
+          "sha256": "1b03e7b494d5ae7a2b23b56b645a440e78f822d9ab66ed15f3720417cac75b19",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ir",
+          "bytes": 43888,
+          "sha256": "43b795fc43e4264196b86ad7f8af4feffc64da13893d083a9f6897aeb019fca9",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.ir.hash",
+          "bytes": 16,
+          "sha256": "4e4f72e5d4f8c348b6a4749f8eb111b9f66dcf97cb78e06577a740e098bffffc",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean",
+          "bytes": 677544,
+          "sha256": "04eadca348aa402a2d24ec6b1c1baf6216c175c3e8d102806d555df516358756",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.hash",
+          "bytes": 16,
+          "sha256": "47384e7b1e80a6ff14d769380dc2f74f82397f0217a5c47ab97f408eae29b460",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.private",
+          "bytes": 1188512,
+          "sha256": "7a765af7bc5593b088d02b57751c061caf385233bc3dcd7fd282911ca7522da4",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.private.hash",
+          "bytes": 16,
+          "sha256": "3f5f7eedfd6991390cdfbebd58f0f74fbca08543636e46f404c17710cb4286ca",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.server",
+          "bytes": 37792,
+          "sha256": "78a514fed78c0714f941a29554b8e472bfb4b75460421f10103d34d8a84ecaaa",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.olean.server.hash",
+          "bytes": 16,
+          "sha256": "00442753c4783b54873e2024a80add072007922a21be06d69f5949035f02b25f",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Torsion/Basic.trace",
+          "bytes": 247,
+          "sha256": "31f50e34b85a4b13e565b451113a202290693455b12e649eb6f14ebda849b637",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.ilean",
+          "bytes": 18437,
+          "sha256": "8e3b8ca32e148ea964058f53e3a59a34a7b268f0c1850e543a3741cd6df3c904",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.ilean.hash",
+          "bytes": 16,
+          "sha256": "57025321d090f2da59f28d5985cedc23d33f7a2ea10635b0d4a0c3968b970eaa",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.ir",
+          "bytes": 1616,
+          "sha256": "a8f01959452124434c565ca46a833b6cb61b592118e569eb7f3a676d866a531a",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.ir.hash",
+          "bytes": 16,
+          "sha256": "f53408b98b1ae4e6cb7579fcc3a895ebfe88b3ccf75dfee2a0e7dc3a4af5a4c3",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.olean",
+          "bytes": 176120,
+          "sha256": "f49ef2e070bf233fab249316fb2e4d6c2add34eabacd218a0d5b60416383a265",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.olean.hash",
+          "bytes": 16,
+          "sha256": "9eebc62d93c48592b26a71034c98eb47e04986cbca6e92dae9e5f45e374c37cd",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.olean.private",
+          "bytes": 315272,
+          "sha256": "7c9d4dbd72d7161d1df059871c9b86ad270e561445161370fa6364e89952cef1",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.olean.private.hash",
+          "bytes": 16,
+          "sha256": "070c1cbf5c81b8c2a5052b611e73be0e7e5a35afd67ec5e341bedd5afc1cdca9",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.olean.server",
+          "bytes": 8680,
+          "sha256": "7a7242cc144e64c13b92fe7b7e3ff093cee7bb5c97d3d48af907c7b0e9a005ad",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.olean.server.hash",
+          "bytes": 16,
+          "sha256": "d37dee896a3f1324760d2e49c25d1d9a6ea04e2650c14351fc3f060a642e9827",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/StdBasis.trace",
+          "bytes": 247,
+          "sha256": "85d4b2a28f98ccf3170c2ce5f475210f25f15d3391c9b1b15999273fc7372f3b",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.ilean",
+          "bytes": 5482,
+          "sha256": "9f7513a783ff8d451ee832a81c0bf312be7d228d8d370154320629f6ee3b5fe9",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.ilean.hash",
+          "bytes": 16,
+          "sha256": "f06f55af3e3777ecf8d1ab321041cb39ecd0f7ca141d2fb3f83cf87b2f1cd1d6",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.ir",
+          "bytes": 1488,
+          "sha256": "1dcc7a639aa6ea711af14c11c7b70de3e10885b00f71865c0d60918896d27970",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.ir.hash",
+          "bytes": 16,
+          "sha256": "3af6e43275dcafe5a120803323c1ca5ca5341b291fb623caa0c1a8282a37ba2d",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.olean",
+          "bytes": 53280,
+          "sha256": "869373d85d33521575357c295a7c1ffbb7aa258db4cee08924a0ccc56536b214",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.olean.hash",
+          "bytes": 16,
+          "sha256": "870fd931e5508fc23f4b4933a4c1637c740261903d91374c90d6e4f9b86be4bf",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.olean.private",
+          "bytes": 34024,
+          "sha256": "9baf35242809738fd9352c07b6e78680f8aa2f15c18175098c27d03fae1f38dc",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.olean.private.hash",
+          "bytes": 16,
+          "sha256": "e180b8be1d43eb881afda84b41d5fdbb9a89bede82e4cf7ed7a661e50b7e316f",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.olean.server",
+          "bytes": 3736,
+          "sha256": "65dc7bab5c3538d0b8f274176abb7b8901327df89b6d4cd9e6153f1b1fe044cc",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.olean.server.hash",
+          "bytes": 16,
+          "sha256": "71eaf886d0544cf0a82b044ffd4b5a1cc8844faaf1bb70be53cd100ce3018c84",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/FreeModule/Finite/Basic.trace",
+          "bytes": 247,
+          "sha256": "bafcad27d1b7e6f06f56e096790286d2512809eb1cf6d04003660ad54b40efc2",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFinTwoRelationNotSquare.json",
+      "receipt_sha256": "fedf9fcf6fe80f1748f71f84cb4dcfe895e8e124a24a7585378c1a6c9717a233",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T11:46:22.157068+00:00",
+      "source_sha256": "d20cddf4b0955627d418c565a2ae8ebe85d617a2fc9a5c6a5bc0bb40391c967c",
+      "source_matches": true,
+      "log_sha256": "93c03c3fb29aa49851f7ea681d0a07a9efeb63c5739574d920b4839977d92ddb",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoRelationNotSquare.olean",
+          "bytes": 175560,
+          "sha256": "d2572319d6f647873837231c3b268e51b5fbd7c5b8bdd5df7e1404fa07145397",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoDividedFrobenius.olean",
+          "bytes": 432248,
+          "sha256": "95a16a02d51f040702ffa0e735c733702178e4e3726ed5fdd70d68446077d256",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/PowerSeriesVariableIdealOrder.olean",
+          "bytes": 124160,
+          "sha256": "d264eac90eee91141595e84a93befcbb37fe6254770e5f81dd088cd704c8e667",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    }
+  ],
+  "unchanged_from_initial_TA_audit": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittFinTwoMatrixFactorizationCokernelBasis.lean",
+      "sha256": "993713bfbfc31b46a8a76d12c5f230fdd5fdcf27213d7d2f882b3805966f9084"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittFinTwoMatrixFactorizationCokernelBasisOriginalTypeConsumer.lean",
+      "sha256": "037350b972f7946f9636a100f4766a482693b40d2e5f8e661ce8d5e38ceb6390"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittFinTwoMatrixFactorizationCokernelBasisIndependent.lean",
+      "sha256": "3e70bcb1cd5a83fdaf275ee9e6d0348da054aec51eb6d1058b81d4df90853177"
+    }
+  ],
+  "universe": "Compiled independent probe explicitly reports uK; k:Type uK unrestricted. Fin indices in Type0.",
+  "hypotheses": [
+    "p:Nat",
+    "Fact p.Prime",
+    "k:Type uK",
+    "Field k",
+    "CharP k p",
+    "PerfectRing k p",
+    "n:Nat",
+    "Phi/Psi matrices on Fin n over full S=MvPowerSeries(Fin2)(WittVector p k)",
+    "Phi*Psi=E smul 1",
+    "Psi*Phi=E smul 1"
+  ],
+  "discharged_obligations": {
+    "actual_locality": "Full-S local ring instance inferred successfully from checked Witt/MvPowerSeries imports. No locality premise on S added.",
+    "actual_relation": "E=(p:S)-X0; E outside maximal-ideal square supplied by wittFinTwoRelation_not_mem_maximalIdeal_sq p k, not a hypothesis.",
+    "native_action": "Conclusion uses existential actual torsion proof ht and exactly letI:=ht.module; obtained directly from M1565 without alternate action.",
+    "basis": "Actual cokernel of Phi.mulVecLin has Fin r basis over S/(E), r<=n, plus Module.Finite and Module.Free."
+  },
+  "standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_no_sorry_or_admit": true,
+  "successful_logs_no_sorryAx": true,
+  "first_try_unchanged": true,
+  "scope": "Actual full-S arbitrary matrix factorization cokernel theorem. Does not yet coordinate arbitrary Breuil maps, construct windows, or associate groups. No finite-quotient domain inference.",
+  "actions": "Only this recovery review JSON written. No compiler, production edits, metadata/cap changes or publication."
+}

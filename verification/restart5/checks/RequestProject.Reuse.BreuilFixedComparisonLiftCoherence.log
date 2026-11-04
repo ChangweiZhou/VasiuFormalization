@@ -1,0 +1,19 @@
+import took 1.28s
+'VasiuICM.breuilFixedComparison_lift_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 77.5ms
+	attribute application 0.0125ms
+	elaboration 129ms
+	fix level params 1.17ms
+	import 1.28s
+	initialization 30.9ms
+	instantiate metavars 26.6ms
+	interpretation 165ms
+	let-to-have transformation 16.1ms
+	linting 4.45ms
+	parsing 4.62ms
+	process pre-definitions 1.93ms
+	share common exprs 3.07ms
+	tactic execution 103ms
+	type checking 35.3ms
+	typeclass inference 263ms

@@ -1,0 +1,43 @@
+{
+  "start_utc": "2026-11-04T15:24:22.935152+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/sources/RequestProject/Reuse/PrincipalNormalBreuilCokernel.lean",
+  "source_sha256": "763a1a7bd5d035c93dac85789880bdffd9410810d548599124ea02628e31f9d2",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/PrincipalNormalBreuilCokernel.olean",
+    "RequestProject/Reuse/PrincipalNormalBreuilCokernel.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.PrincipalNormalBreuilPair": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/PrincipalNormalBreuilPair.olean",
+      "sha256": "5623cde11827fc48ca847f9dec0610bbfbc71b0dbaafdb62b3c92f91bc4170f1"
+    },
+    "RequestProject.Reuse.PrincipalNormalQuotient": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/PrincipalNormalQuotient.olean",
+      "sha256": "d4052f90c8ef73534a368aca2ae102be883116ee98598ca9105b52bcc6595c19"
+    }
+  },
+  "kind": "named",
+  "purpose": "User-requested obsolete-comment removal, unchanged code tokens",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T15:24:25.799169+00:00",
+  "log_sha256": "21ae7730b14a7750792e16ee518478ce8871a56b35405f8ca07e1db6093a040a",
+  "artifacts": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/comment-cleanup-M1595/lib/RequestProject/Reuse/PrincipalNormalBreuilCokernel.olean",
+      "sha256": "ea685ac6e4ed4dbd520d9323e184611c642f56b62ba20caa4a996450134fdebb",
+      "bytes": 532344
+    }
+  ]
+}

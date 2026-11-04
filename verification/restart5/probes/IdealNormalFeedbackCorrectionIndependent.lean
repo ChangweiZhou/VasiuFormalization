@@ -1,0 +1,9 @@
+import RequestProject.Reuse.IdealNormalFeedbackCorrection
+#check VasiuICM.idealNormalFeedbackAddHom
+#print axioms VasiuICM.idealNormalFeedbackAddHom
+#check VasiuICM.idealNormalFeedbackAddHom_apply
+#print axioms VasiuICM.idealNormalFeedbackAddHom_apply
+#check VasiuICM.idealNormalFeedbackAddHom_locally_nilpotent
+#print axioms VasiuICM.idealNormalFeedbackAddHom_locally_nilpotent
+#check VasiuICM.idealNormalFeedbackCorrection_existsUnique
+#print axioms VasiuICM.idealNormalFeedbackCorrection_existsUnique

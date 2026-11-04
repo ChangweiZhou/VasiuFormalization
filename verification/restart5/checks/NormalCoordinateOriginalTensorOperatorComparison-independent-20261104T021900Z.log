@@ -1,0 +1,42 @@
+import took 1.17s
+VasiuICM.normalCoordinateOriginalTensorOperators_comparison.{uA, uB, uL, uT, uP} (A : Type uA) (B : Type uB)
+  [CommRing A] [CommRing B] (f : A →+* B) (I : Ideal A) (J : Ideal B) (l : Type uL) (t : Type uT) [Fintype l]
+  [Fintype t] (P : Type uP) [AddCommGroup P] [Module B P] (Q : Submodule B P) (e : ((l → B) × (t → B)) ≃ₗ[B] P)
+  (hQ : Submodule.comap (↑e) Q = (VasiuICM.idealNormalInclusion B J l t).range) (hIJ : Ideal.comap f J = I)
+  (hf : Function.Surjective ⇑f) (σ : A →+* A) (τ : B →+* B) (FA : (l → A) × (t → A) →ₛₗ[σ] (l → A) × (t → A))
+  (DA : ↥(VasiuICM.idealNormalInclusion A I l t).range →ₛₗ[σ] (l → A) × (t → A)) (FB : P →ₛₗ[τ] P) (DB : ↥Q →ₛₗ[τ] P)
+  (hRF :
+    ∀ (v : (l → A) × (t → A)),
+      (VasiuICM.normalCoordinateOriginalReduction A B f l t P e) (FA v) =
+        FB ((VasiuICM.normalCoordinateOriginalReduction A B f l t P e) v))
+  (hRD :
+    ∀ (q : ↥(VasiuICM.idealNormalInclusion A I l t).range),
+      (VasiuICM.normalCoordinateOriginalReduction A B f l t P e) (DA q) =
+        DB ((VasiuICM.normalCoordinateOriginalQReduction A B f I J l t P Q e hQ hIJ) q))
+  (ops :
+    (VasiuICM.ringHomTensorCarrier A B f ((l → A) × (t → A)) →ₛₗ[τ]
+        VasiuICM.ringHomTensorCarrier A B f ((l → A) × (t → A))) ×
+      (↥(VasiuICM.ringHomTensorMap A B f (↥(VasiuICM.idealNormalInclusion A I l t).range) ((l → A) × (t → A))
+              (VasiuICM.idealNormalInclusion A I l t).range.subtype).range →ₛₗ[τ]
+        VasiuICM.ringHomTensorCarrier A B f ((l → A) × (t → A)))) :
+  ((∀ (v : (l → A) × (t → A)),
+        ops.1 (VasiuICM.ringHomTensorTmul A B f ((l → A) × (t → A)) 1 v) =
+          VasiuICM.ringHomTensorTmul A B f ((l → A) × (t → A)) 1 (FA v)) ∧
+      ∀ (q : ↥(VasiuICM.idealNormalInclusion A I l t).range),
+        ops.2
+            (VasiuICM.normalOriginalSourceTensorHodgeGenerator A B f ((l → A) × (t → A))
+              (VasiuICM.idealNormalInclusion A I l t).range q) =
+          VasiuICM.ringHomTensorTmul A B f ((l → A) × (t → A)) 1 (DA q)) →
+    ↑(VasiuICM.normalCoordinateOriginalBaseChange A B f l t P e) ∘ₛₗ ops.1 =
+        FB ∘ₛₗ ↑(VasiuICM.normalCoordinateOriginalBaseChange A B f l t P e) ∧
+      ↑(VasiuICM.normalCoordinateOriginalBaseChange A B f l t P e) ∘ₛₗ ops.2 =
+        DB ∘ₛₗ ↑(VasiuICM.normalCoordinateOriginalTensorHodgeEquiv A B f I J l t P Q e hQ hIJ hf)
+'VasiuICM.normalCoordinateOriginalTensorOperators_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 175ms
+cumulative profiling times:
+	elaboration 175ms
+	import 1.17s
+	initialization 29ms
+	interpretation 130ms
+	linting 0.397ms
+	parsing 0.0903ms

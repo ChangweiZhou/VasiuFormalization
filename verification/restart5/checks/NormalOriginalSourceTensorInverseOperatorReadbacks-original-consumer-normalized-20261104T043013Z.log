@@ -1,0 +1,25 @@
+import took 1.17s
+/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorInverseOperatorReadbacksOriginalTypeConsumer.lean:26:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorInverseOperatorReadbacksOriginalTypeConsumer.lean:48:2: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+cumulative profiling times:
+	attribute application 0.0273ms
+	blocked (unaccounted) 8.22ms
+	congr simp thm 8.63ms
+	elaboration 78.9ms
+	fix level params 0.639ms
+	import 1.17s
+	initialization 29.4ms
+	instantiate metavars 1.61ms
+	interpretation 148ms
+	linting 2.59ms
+	parsing 2.36ms
+	process pre-definitions 1.61ms
+	share common exprs 1.98ms
+	simp 39ms
+	tactic execution 24.5ms
+	type checking 86.4ms
+	typeclass inference 251ms

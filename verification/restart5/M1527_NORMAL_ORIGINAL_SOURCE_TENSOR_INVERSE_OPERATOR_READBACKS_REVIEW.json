@@ -1,0 +1,117 @@
+{
+  "milestone": "M1527",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NormalOriginalSourceTensorInverseOperatorReadbacks.lean",
+  "source_sha256": "1828f8830c43b3a6daf09acb9366ecb288b7f492a3917092ac413dfc577baca5",
+  "ta_matches_production": true,
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalOriginalSourceTensorInverseOperatorReadbacks.json",
+      "receipt_sha256": "8de68c5b56d33b5249c2c031e96690f8a7592c99dc9893d9ed159bd1be22d39f",
+      "source_sha256": "1828f8830c43b3a6daf09acb9366ecb288b7f492a3917092ac413dfc577baca5",
+      "log_sha256": "568c15fac5a0700f0c2a9c536f4b8ef145c1b97e5163e560b7c16020d0525281",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T04:22:12.757816+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorInverseOperatorReadbacks.olean",
+          "bytes": 170504,
+          "sha256": "d0f8ea9d7be8dc32b85d595df1233b6a011956519b2b9621efa752db86c9cff9"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.NormalOriginalSourceTensorOperators": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOperators.olean",
+            "bytes": 477376,
+            "sha256": "615e98d5ee3933b267d18a408a169711848e7021159a2d8e0781e8984e5d22c9"
+          }
+        ],
+        "RequestProject.Reuse.NormalOriginalSourceTensorInverseCoordinates": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorInverseCoordinates.olean",
+            "bytes": 181704,
+            "sha256": "990ed6b5b74230f0736a0606df69f17e7137690b01cc1f4e43ecdbc9d2ff4471"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorInverseOperatorReadbacks-independent-20261104T042212Z.json",
+      "receipt_sha256": "5519445bc767494ecb7bc8cbbc0ffbd3a7ebc075104eaf6aface8e4b29d6ccc1",
+      "source_sha256": "13d48b00dfcf9c0c40cad47f9ecd8b69915b35cfa1ea4b0f4a6afa1529886698",
+      "log_sha256": "df7482b9f9c32fafd67f081cf631b8380b9dd8a76b06a0db05ff8481c555d5d1",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T04:22:14.595235+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorInverseOperatorReadbacks-original-consumer-normalized-20261104T043013Z.json",
+      "receipt_sha256": "191e0ca9475e6ce63e6ea7fde0e01762c2190c0b9f8eeef55475969d3ed416ce",
+      "source_sha256": "1a5caa7808e94e468dc92fb6ea4db1d458464479e0f4853f47e2d00a93c91728",
+      "log_sha256": "892daecb6ac35eeb88a0aea0ad42ed47b1258c9bbefa5e929010a63da04d3b18",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T04:30:14.970711+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "declarations": [
+    "normalOriginalSourceTensor_inverse_frobenius_readback",
+    "normalOriginalSourceTensor_inverse_divided_readback"
+  ],
+  "independent_universes": [
+    "uA",
+    "uB",
+    "uL",
+    "uT",
+    "uP"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/NormalOriginalSourceTensorInverseOperatorReadbacksOriginalTypeConsumer.lean",
+  "consumer_sha256": "1a5caa7808e94e468dc92fb6ea4db1d458464479e0f4853f47e2d00a93c91728",
+  "consumer_status": "FULL_ORIGINAL_STATEMENT_BYTES_UNCHANGED_PROOF_REFACTORED",
+  "original_direct_consumer_sha256": "c3332ebd79fb6ccd465775f145e5a33888f24f84f0b132a73772d73e6cd7e8c7",
+  "consumer_statement_verification": "Both complete statement segments, including native letI constructors and all original Type* variable declarations, retained. Only proof bodies changed.",
+  "consumer_refactor": "Canonical local letI, pointwise intro, inferred have hread, then scoped simpa only of native operator definition/composition/coercion/equivalence cancellation using hread; D includes fully instantiated inverse_hodgeEquiv.",
+  "approval": "Parent relayed approval: Consumer proof refactor with verbatim full statement and independent universes is acceptable; retain prior failed consumer and document exact changed bytes. Continue.",
+  "failed_consumers_preserved": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorInverseOperatorReadbacks-original-consumer-20261104T042214Z.json",
+      "receipt_sha256": "8bdeedfd3ef2effe2810d0d77ca25f8f7c67a04c3c5e69df65fe24904b99fcb7",
+      "source_sha256": "c3332ebd79fb6ccd465775f145e5a33888f24f84f0b132a73772d73e6cd7e8c7",
+      "log_sha256": "74ddbd57cf1f86694a926d5c603389dec8a9d4430380c7a8898ec861f7f0d983",
+      "exit_code": 1
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorInverseOperatorReadbacks-original-consumer-repair-20261104T042401Z.json",
+      "receipt_sha256": "009203a3dfec6b7ce8130d67b876059d25fc5a7087b0ec73647363493d66fb9c",
+      "source_sha256": "516d187d731c96543f89a9e7722a79fddd185bc815063b10753681433aa0d476",
+      "log_sha256": "67378ba4f90438d3f21c439e08f9bd7d984ba458ade1df5a8b294582a89316fc",
+      "exit_code": 1
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/NormalOriginalSourceTensorInverseOperatorReadbacks-original-consumer-inferred-20261104T042535Z.json",
+      "receipt_sha256": "7971a981e549463b514ae5fe66c4a04766b33f55f9391d4c984cc588554332e9",
+      "source_sha256": "8e42ef46641f55017196fa38523b27a758e77989d0822b993e11de680f0f4349",
+      "log_sha256": "e0e9484a0f084ae14d8cf28a4c038e07ef165b444f1c40d1939f4c0ef5a1e986",
+      "exit_code": 1
+    }
+  ],
+  "source_repair": "Instantiate all arguments to inverse_hodgeEquiv in the D rewrite; F declaration unchanged. No theorem statement weakened.",
+  "scope": "Constructed native tensor F/D have inverse-coordinate readbacks against ordinary lower normal F/D. D uses exact induced normalCoordinateSubmoduleEquiv from M1526.",
+  "premises": "Arbitrary upper U and explicit source ambient coordinates e; D additionally source Hodge hQ, scalar surjectivity hf and ideal equality hIJ. No original D/F readback premise needed for these constructed operators.",
+  "native_actions": "Existing canonical native tensor actions; Hodge is actual tensor-subtype image. No tensor-Q injectivity or flatness.",
+  "metadata_exclusion_added": false,
+  "caps_unchanged": true,
+  "reviewer_compiled": false,
+  "remaining": [
+    "Generic native morphism to normal morphism transport draft remains uncompiled.",
+    "Actual chosen-pair identification and arbitrary-upper fullness remain separate; no group classification."
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "milestone": "M1491",
+  "status": "PASS_ALL_THREE_GATES_GENERIC_HELPER_ONLY",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/SemilinearMapSmulFromEq.lean",
+  "source_sha256": "d0dee150e3244abd9602395ef870806a1662acba4d58ee26c93e6c06d50b31b1",
+  "declaration": "VasiuICM.semilinear_map_smul_eq_of_eq",
+  "independent_universes": [
+    "uR",
+    "uS",
+    "uM",
+    "uN"
+  ],
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SemilinearMapSmulFromEq.json",
+      "receipt_sha256": "82be85220822943556011b6079eaa9e97e6298d70b903a7c6a821f1b9de8ced8",
+      "exit_code": 0,
+      "source_sha256": "d0dee150e3244abd9602395ef870806a1662acba4d58ee26c93e6c06d50b31b1",
+      "log_sha256": "2c280691b2f4feba7304dd9b559548fe91bcb0a4a256cd78c2140fc9279e61eb",
+      "finish_utc": "2026-11-03T22:35:31.570953+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/SemilinearMapSmulFromEq.olean",
+          "bytes": 55712,
+          "sha256": "02660d31f4eb6cda9df915d2fd495ecfb9de78f744a06772f0458749d426f77b"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "Mathlib.Algebra.Module.LinearMap.Defs": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.ilean",
+            "bytes": 82147,
+            "sha256": "50a4370c963615be1c3a2f37c3cfa9ea8593d4679a113e37ea9a476682d194c4"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.ilean.hash",
+            "bytes": 16,
+            "sha256": "6b134ce8a9eb6163a156e1b901dbd8816e9578c5f257287e7ab3af9c3e133457"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.ir",
+            "bytes": 135088,
+            "sha256": "ceb1471070e46478f08d15e8e30f6a555dd2935231e1f6e5e9510dd32895894d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.ir.hash",
+            "bytes": 16,
+            "sha256": "6e724252ec19179cf5e0a1a9f4277da4697977c05dd02410990e5964cf73f0e4"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.olean",
+            "bytes": 1480960,
+            "sha256": "792ce1adf2660b4e38c5ddd990dbca65cb84322e30978cdb7100852d2329719b"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.olean.hash",
+            "bytes": 16,
+            "sha256": "61d6c2674bbb4a49f4133a6bfca469e4133dce556f2cbdd0119c79d74fe58f5a"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.olean.private",
+            "bytes": 895664,
+            "sha256": "16f71e7185cfcd1e03db89b900ff2aeb0a3f2c6e5d3f935ba0c87be300142cdc"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.olean.private.hash",
+            "bytes": 16,
+            "sha256": "17bb7194610aa6a539627dc4d1597208bddf24d3a1cff3336a46907b17b48d75"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.olean.server",
+            "bytes": 52600,
+            "sha256": "b6d325becc662d05cf1000102eec1ef0e06c67a0e99c52088aa11bb5463f33f9"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.olean.server.hash",
+            "bytes": 16,
+            "sha256": "7e343588d01640d291cb8aad68bc05480d559e7ae6f5c596a606635f86ad4a02"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/LinearMap/Defs.trace",
+            "bytes": 247,
+            "sha256": "f0fae08eb2c4a4bb61ddef0beb48eb8aaace847005abac9dc805f023252ceffc"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/SemilinearMapSmulFromEq-independent-20261103T223531Z.json",
+      "receipt_sha256": "0133fad3fc5bf4cb97db9569c1fc727a64aea57738dc1d85a5dce7383c82a324",
+      "exit_code": 0,
+      "source_sha256": "4d89dd72ffd70c03f9b649fd3e100ed889a503d254514faf922da7f47164ca4f",
+      "log_sha256": "c47de4318579d8ff88773da811a16a486b05d5bce7cc44711fdd571c68e968f5",
+      "finish_utc": "2026-11-03T22:35:32.609931+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/SemilinearMapSmulFromEq-original-consumer-20261103T223540Z.json",
+      "receipt_sha256": "de2d80fa4751942de780195dffa5cb88c68aa91d6c8184e4671d070c34ee96f7",
+      "exit_code": 0,
+      "source_sha256": "464255ecb8bd1e9a99c4572ca3cb7255802077a25736f4b607b9deb60d55a8ed",
+      "log_sha256": "ff276c6cfa57c55fd23117bced880648fa82e2ef086d07a5a0cd8fd83ef57005",
+      "finish_utc": "2026-11-03T22:35:41.855306+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {}
+    }
+  ],
+  "independent_log": "import took 840ms\nVasiuICM.semilinear_map_smul_eq_of_eq.{uR, uS, uM, uN} {R : Type uR} {S : Type uS} [Semiring R] [Semiring S]\n  {M : Type uM} {N : Type uN} [AddCommMonoid M] [AddCommMonoid N] [Module R M] [Module S N] {\u03c3 : R \u2192+* S}\n  {g : M \u2192\u209b\u2097[\u03c3] N} {b : R} {x : M} {y : N} (h : g x = y) : g (b \u2022 x) = \u03c3 b \u2022 y\n'VasiuICM.semilinear_map_smul_eq_of_eq' does not depend on any axioms\ncumulative profiling times:\n\telaboration 4.09ms\n\timport 840ms\n\tinitialization 30.1ms\n\tinterpretation 93.9ms\n\tlinting 0.311ms\n\tparsing 0.0857ms\n",
+  "consumer_unchanged_sha256": "464255ecb8bd1e9a99c4572ca3cb7255802077a25736f4b607b9deb60d55a8ed",
+  "statement": "For a semilinear g and h:g x=y, derive g(b smul x)=sigma(b) smul y. Map/action/b/x/y parameters implicit for backward application from target.",
+  "proof": "map_smul followed by congrArg and Eq.trans; no new axiom, instance or assumed functoriality.",
+  "scope_excludes": [
+    "All actual finite-target fixed-witness leaves remain unaccepted",
+    "Rejected full original tensor endpoint remains unaccepted",
+    "No window certificates",
+    "No group association/classification"
+  ],
+  "metadata_exclusion": false,
+  "caps_unchanged": true,
+  "reviewer_compiled": false,
+  "axioms": [],
+  "axiom_audit": "Independent kernel print reports no axioms."
+}

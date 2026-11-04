@@ -1,0 +1,54 @@
+import took 2.02s
+VasiuICM.wittFiniteTargetWindow_exists_normalOperators.{u_1, u_2, u_3, u_4} (p : ℕ) [Fact (Nat.Prime p)] (k : Type u_1)
+  [Field k] [CharP k p] [PerfectRing k p] (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p) (P : Type u_2) (L : Type u_3) (T : Type u_4)
+  [AddCommGroup P] [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) P] [AddCommGroup L]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) L] [AddCommGroup T]
+  [Module (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) T]
+  [Module.Finite (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) P]
+  [Module.Projective (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) P]
+  (Q : Submodule (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) P)
+  (d : (L × T) ≃ₗ[↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)] P)
+  (hQ : Q = Submodule.map (↑d) (⊤.prod (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn) • ⊤)))
+  (D : ↥Q →ₛₗ[VasiuICM.wittFiniteTargetFrobenius p k n hn] P) (F : P →ₛₗ[VasiuICM.wittFiniteTargetFrobenius p k n hn] P)
+  (hact :
+    ∀ (a : ↥(RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn))) (v : P) (q : ↥Q),
+      ↑q = ↑a • v → D q = (VasiuICM.wittFiniteTargetDividedFrobenius p k n hn hp) a • F v)
+  (hD : Submodule.span (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) (Set.range ⇑D) = ⊤) :
+  ∃ r s e,
+    ∃ (hc :
+      Submodule.comap (↑e) Q =
+        (VasiuICM.idealNormalInclusion (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn))
+            (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn)) (Fin r) (Fin s)).range),
+      ∃ U,
+        (∀
+            (q :
+              ↥(VasiuICM.idealNormalInclusion (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn))
+                    (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn)) (Fin r) (Fin s)).range),
+            e
+                ((VasiuICM.idealNormalSubmoduleDivided (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn))
+                    (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn))
+                    (VasiuICM.wittFiniteTargetFrobenius p k n hn)
+                    (VasiuICM.wittFiniteTargetDividedFrobenius p k n hn hp) (Fin r) (Fin s) U)
+                  q) =
+              D
+                ((VasiuICM.normalCoordinateSubmoduleEquiv (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) P
+                    (RingHom.ker (VasiuICM.wittFiniteTargetConstantCoeff p k n hn)) (Fin r) (Fin s) Q e hc)
+                  q)) ∧
+          ∀
+            (v :
+              (Fin r → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn)) ×
+                (Fin s → ↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn))),
+            e
+                ((VasiuICM.idealNormalFrobenius (↥(VasiuICM.wittFiniteTargetRestrictedSubring p k n hn))
+                    (VasiuICM.wittFiniteTargetFrobenius p k n hn) (↑p) (Fin r) (Fin s) U)
+                  v) =
+              F (e v)
+'VasiuICM.wittFiniteTargetWindow_exists_normalOperators' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.15s
+cumulative profiling times:
+	elaboration 1.15s
+	import 2.02s
+	initialization 37.1ms
+	interpretation 205ms
+	linting 0.709ms
+	parsing 0.118ms
