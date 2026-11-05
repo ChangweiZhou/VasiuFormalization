@@ -1,0 +1,35 @@
+{
+  "status": "Proposed only; original TA candidate unmodified; no compiler",
+  "original": {
+    "path": "/tmp/vasiu-arithmetic-base/WittBreuilAdditiveRangePresentationBeforeRangeRestrictRepair.lean",
+    "sha256": "c3b30bd369306a093d7e0bf30d17c7eca6658ad3efff0979f91e680bba908789"
+  },
+  "proposed": {
+    "path": "/tmp/vasiu-arithmetic-base/WittBreuilAdditiveRangePresentationRangeRestrictRepairCandidate.lean",
+    "sha256": "8bc796e22cbc5f0c2d9b35249ff0eec9bbd2f21a114fceaf896cb8f0e0511217"
+  },
+  "consumer_unchanged": {
+    "path": "/tmp/vasiu-arithmetic-base/WittBreuilAdditiveRangePresentationOriginalTypeConsumer.lean",
+    "sha256": "bf9b7debec61b4bdb79e9a21107e7673bd8cdd80668a7458e4b1dfcaf8e8d4aa"
+  },
+  "probe_unchanged": {
+    "path": "/tmp/vasiu-arithmetic-base/WittBreuilAdditiveRangePresentationIndependent.lean",
+    "sha256": "82176ff38ab1c3449d5f8feab4d4536d3899a21b5a038a0db816e7efefc3df1f"
+  },
+  "diff": "--- WittBreuilAdditiveRangePresentation.lean\n+++ WittBreuilAdditiveRangePresentationRangeRestrictRepairCandidate.lean\n@@ -53,10 +53,12 @@\n     have hq : \u03c6.rangeRestrict a = q := Subtype.ext ha\n     refine \u27e8a, ?_\u27e9\n     simp only [\u2190 hq, windowAdditiveDifferential_apply, hD, breuilAdditiveRelation_apply]\n+    rfl\n \n   \u00b7 rintro x \u27e8q, rfl\u27e9\n     refine \u27e8\u03c6.rangeRestrict q, ?_\u27e9\n     simp only [windowAdditiveDifferential_apply, hD, breuilAdditiveRelation_apply]\n+    rfl\n \n \n /-- Actual full-S range-window operators retain their axioms and yield the original-generator presentation. -/\n@@ -97,6 +99,7 @@\n   refine \u27e8\u03c8, D, F, hp, hpback, hD, hF, hcontain, hact, hspan, ?_, ?_\u27e9\n   \u00b7 intro q\n     simp only [windowAdditiveDifferential_apply, hD]\n+    rfl\n \n   \u00b7 exact breuilRangeWindow_additiveRelation_range S \u03c3 Q \u03c6 D hD\n end VasiuICM\n",
+  "evidence": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T223402Z-M1660RangeRestrictCoercionFailure/RequestProject.Reuse.WittBreuilAdditiveRangePresentation.json",
+      "sha256": "f1ebb291eed0bb30f59846a9bb6c4852334eb4ea27e517caa7dc8c5438567751"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T223402Z-M1660RangeRestrictCoercionFailure/RequestProject.Reuse.WittBreuilAdditiveRangePresentation.log",
+      "sha256": "951bc5d7d05de2f44730d917f24ebf51792f0537a95c38dd94b8eac2cbc00c24"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T223402Z-M1660RangeRestrictCoercionFailure/WittBreuilAdditiveRangePresentation.lean",
+      "sha256": "c3b30bd369306a093d7e0bf30d17c7eca6658ad3efff0979f91e680bba908789"
+    }
+  ],
+  "reason": "Three exact residuals differ only by subtype coercion of phi.rangeRestrict. Add rfl after each existing simp only; no other bytes, theorem/action/premise change."
+}

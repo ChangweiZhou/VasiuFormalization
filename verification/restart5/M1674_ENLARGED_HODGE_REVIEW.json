@@ -1,0 +1,133 @@
+{
+  "review": "M1674 independent read-only source and receipt review",
+  "reviewed_at_utc": "2026-11-04T23:58:09.677458+00:00",
+  "verdict": "PASS for stated algebraic lemmas; not a full Vasiu endpoint proof",
+  "method": "Inspected source, native tensor/action definitions and existing compiler receipts. Independently compared full theorem propositions and recomputed hashes. No compiler rerun and no proof source changes.",
+  "source_hashes": {
+    "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedHodgeIndependent.lean": "3219ce52fca73726325dbb9b62a3033499ce6c352aa646e5048a3e011d3ce45b",
+    "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedHodgeOriginalTypeConsumer.lean": "35474d83e18856121fc74a4e48699cf6cb99e171755f7a0a8469874c1691b68d",
+    "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedHodge.lean": "34e0f230e2eb0b29e021816dd515d14f0b25a028eabe1276cd6df1cc64f33e0b"
+  },
+  "receipt_evidence": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalTensorEnlargedHodge.json",
+      "receipt_sha256": "156be83e87ee0fb044e7dff50599f5c78bc8859f801c775406ea15b76401b7d5",
+      "exit_code": 0,
+      "verified_files": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalTensorEnlargedHodge.log",
+          "sha256": "b9dfda8815a41900991a734a1fe209dc92a1893f8fda9c77371a65f36ecce298",
+          "match": true
+        },
+        {
+          "path": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedHodge.lean",
+          "sha256": "34e0f230e2eb0b29e021816dd515d14f0b25a028eabe1276cd6df1cc64f33e0b",
+          "match": true
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedHodge.olean",
+          "sha256": "a97914ab472177055fff102e6f5b3977120784602ec1a5d068ab7d5791acfdf5",
+          "hash_match": true,
+          "size_match": true
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceBaseChange.olean",
+          "sha256": "6664daff38972fb11ad1ab7753775b5d9f0189237fcb1f8cee9573c841604d97",
+          "hash_match": true,
+          "size_match": true
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IdealNormalIdealEnlargement.olean",
+          "sha256": "7208c073330a6e6cfa57fc1c63cef4362f9eb09d1bd3151a0e21e24de64fdd5b",
+          "hash_match": true,
+          "size_match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/normal-tensor-enlarged-hodge-independent-20261104T235532Z.json",
+      "receipt_sha256": "6a99abe15d9431e9b219ab20786d1c92d0bf9adfae57f3f3045ff7ace6950654",
+      "exit_code": 0,
+      "verified_files": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/normal-tensor-enlarged-hodge-independent-20261104T235532Z.log",
+          "sha256": "c689357ebec9d53c151706e7d15b758a6c4b3b32a87e8dde96e8e192dbf7bb8c",
+          "match": true
+        },
+        {
+          "path": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedHodgeIndependent.lean",
+          "sha256": "3219ce52fca73726325dbb9b62a3033499ce6c352aa646e5048a3e011d3ce45b",
+          "match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/normal-tensor-enlarged-hodge-original-consumer-20261104T235534Z.json",
+      "receipt_sha256": "8e474b37b097c7a2dda38d1157c96ee000ce64e522a2e753b59f5a57bcae2977",
+      "exit_code": 0,
+      "verified_files": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/normal-tensor-enlarged-hodge-original-consumer-20261104T235534Z.log",
+          "sha256": "9f6c33ecbe484bdd0cd0eda2e08dbb9ff6e1924e16c3b3626fda26fc192f2376",
+          "match": true
+        },
+        {
+          "path": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedHodgeOriginalTypeConsumer.lean",
+          "sha256": "35474d83e18856121fc74a4e48699cf6cb99e171755f7a0a8469874c1691b68d",
+          "match": true
+        }
+      ]
+    }
+  ],
+  "signature_checks": {
+    "five_independent_universes": [
+      "uA",
+      "uB",
+      "uL",
+      "uT",
+      "uP"
+    ],
+    "theorems": [
+      "VasiuICM.normalTensorEnlargedHodge_image",
+      "VasiuICM.normalTensorEnlargedHodge_native"
+    ],
+    "full_consumer_propositions_literally_equal_to_source": true,
+    "hypotheses_preserved": [
+      "hQ : Q.comap e.toLinearMap = LinearMap.range (idealNormalInclusion A I l t)",
+      "hIJ : I \u2264 Ideal.comap f J"
+    ],
+    "all_four_native_instance_lets_preserved": true,
+    "named_source_matches_reviewed_source": true
+  },
+  "native_action_checks": {
+    "carrier": "B \u2297[A] P, using f.toAlgebra",
+    "module": "TensorProduct.leftModule; not an action transported from coordinate space",
+    "definitions_inspected": [
+      "/tmp/vasiu-arithmetic-base/RingHomScalarExtensionData.lean",
+      "/tmp/vasiu-arithmetic-base/CanonicalScalarExtensionAction.lean",
+      "/tmp/vasiu-arithmetic-base/NormalOriginalSourceBaseChange.lean"
+    ]
+  },
+  "axiom_checks": {
+    "no_sorry_admit_or_custom_axiom_tokens_in_three_reviewed_files": true,
+    "printed_transitive_axioms_for_both_theorems": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": {
+    "proved": "Scalar-extension image enlargement under supplied finite normal-form equivalence e, supplied normal-form identity hQ, and ideal preservation hIJ. Both the mapped-image formulation and native tensor-carrier enlargement formulation are checked.",
+    "not_required": [
+      "surjectivity of f",
+      "flatness"
+    ],
+    "not_proved": "Construction of the geometric normal-form inputs, global geometric descent, or the full Vasiu endpoint. This review certifies only these two algebraic lemmas and their original-type consumer."
+  },
+  "proposal_status_note": "M1674_CONSUMER_FULL_STATEMENT_AUDIT_WORKER.json is a historical proposal-only audit. Its proposed content exactly matches the active consumer. Its no-compiler / active-unchanged label is superseded by current files and successful 23:55 receipts; original evidence was preserved.",
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+    "matches_all_three_receipts": true
+  }
+}

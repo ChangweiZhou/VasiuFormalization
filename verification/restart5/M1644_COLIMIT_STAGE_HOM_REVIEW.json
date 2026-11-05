@@ -1,0 +1,185 @@
+{
+  "milestone": "M1644",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityColimitStageHom.lean",
+  "source_sha256": "f2cc119e17b6d745c2db197fa11019c5c2324ff213a0087e4602188a1d62e578",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityColimitStageHom.json",
+      "receipt_sha256": "28a13822c520f897acccfef79a66fdc9841e1e7c5841d83a154f50d79f5db2ed",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityColimitStageHom.lean",
+      "source_sha256": "f2cc119e17b6d745c2db197fa11019c5c2324ff213a0087e4602188a1d62e578",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityColimitStageHom.log",
+      "log_sha256": "35b538f7458342eecbeebc337a21ddcf0f938bedae920ee1fdb45e8e8edb65ae",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T20:49:17.335190+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitStageHom.olean",
+          "bytes": 156568,
+          "sha256": "73ba731ff8c405353fd1e423c9aef0c0ac4fe9af6073e7cd6091004a334b42db"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityColimitCommGroup": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitCommGroup.olean",
+            "bytes": 288944,
+            "sha256": "09f1768f4d439501258d28d855b0ca1beffd3998f59973e2fbce80ee870ea448"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitStageHom.olean",
+        "RequestProject/Reuse/RootsOfUnityColimitStageHom.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-stage-hom-independent-20261104T204917Z.json",
+      "receipt_sha256": "8444d659b5ebd880457265c0bf7c070ea77422ff0aab5829a41e85ff1710c050",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitStageHomIndependent.lean",
+      "source_sha256": "3541b160f838937382a2bad5cce2e131c652a65f8b210ffd8a58f184c63d969f",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-stage-hom-independent-20261104T204917Z.log",
+      "log_sha256": "552a92871262d83f6ed057b20fd92c2f14323a06eb2fadc05a061af228738647",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T20:49:23.367315+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitStageHomIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-stage-hom-original-consumer-20261104T204923Z.json",
+      "receipt_sha256": "4ac979013eef6f15d7d940543a9da3b49cdc60d59fcfe1a62dc92eb8914ba0fc",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitStageHomOriginalTypeConsumer.lean",
+      "source_sha256": "468d7c13c53f035e9f1a44b3595603a5cd1ad622fe10bcc87bb640b120b7d1bb",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-stage-hom-original-consumer-20261104T204923Z.log",
+      "log_sha256": "9ba291d1143fdf80e2d599838f57523c5fa0b478ce1d74bebaa189076ee1f312",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T20:49:26.061389+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitStageHomOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerColimit\u03b9_isMonHom",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerColimitStage",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerColimitStage_underlying",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerColimitStage_naturality",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerCommGroupCocone",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitStageHomIndependent.lean",
+  "probe_sha256": "3541b160f838937382a2bad5cce2e131c652a65f8b210ffd8a58f184c63d969f",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitStageHomOriginalTypeConsumer.lean",
+  "consumer_sha256": "468d7c13c53f035e9f1a44b3595603a5cd1ad622fe10bcc87bb640b120b7d1bb",
+  "consumer_unchanged": true,
+  "consumer_coverage": "All five complete original public interfaces at independent arbitrary u, including actual IsMonHom, bundled inclusion, underlying readback, naturality and cocone.",
+  "inputs": "Arbitrary commutative R/common u and nonzero natural p. No supplied stage homomorphism, group structure, cocone compatibility or colimit-existence hypothesis.",
+  "construction": "Private unit-stage comparison identifies the existing colim lax monoidal unit with its canonical terminal-stage arrow by terminal uniqueness. Unit and multiplication compatibility of literal colimit.\u03b9 are derived from colimit.\u03b9_map and the M1642 inverse product comparison stage formula for the exact M1643 transported group.",
+  "same_arrows": "Bundled stage arrow uses precisely rootsUnityPrimePowerColimit\u03b9, with underlying equality rfl. Naturality follows from actual colimit.w and faithful group forgetfulness, producing a cocone on the pre-existing M1641 internal-group diagram with M1643 colimit group as point.",
+  "private_helper": {
+    "name": "rootsUnity_colim_unit_stage",
+    "count": 1,
+    "scope": "Canonical colimit unit-stage equality, no new axiom/action. Checked in named module; public dependency axioms independently inventoried, not separately named in probe."
+  },
+  "repair": {
+    "audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1644_COCONE_FIELD_ESCAPE_AUDIT.json",
+    "audit_sha256": "438e5d9e52bad4a87781d55c5fbfc701c6917c80cedef0312184fda8e1c4bc8a",
+    "old_source_sha256": "12fa727b712e19d36ac37b5bc07ad9c078fe61e823c4b22cab8719794e345db3",
+    "exact_reversal_verified": true,
+    "description": "Only Cocone field identifier iota escaped to avoid the open MonObj inverse notation. All signature/proof/operation/consumer bytes otherwise unchanged.",
+    "historical_status": "Pre-run uncompiled audit retained; fresh receipts establish acceptance."
+  },
+  "universe_axioms": "Five public declarations independently checked at arbitrary common u and exactly standard three axioms. Same Type(u+1) sheaf values/site/group carrier.",
+  "boundary": "Actual canonical stage homomorphisms and internal-group cocone. Internal-group colimit universal property and divisibility are not proved here. No general realization or group/window association claim.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Fresh three terminal-zero source-bound gates, production/TA equality and source/log/compiler/output/all receipt-listed direct dependency hashes verified. No compilation or source edits."
+}

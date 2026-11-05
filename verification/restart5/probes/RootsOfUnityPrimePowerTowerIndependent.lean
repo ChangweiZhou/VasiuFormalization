@@ -1,0 +1,22 @@
+import RequestProject.Reuse.RootsOfUnityPrimePowerTower
+set_option pp.universes true
+#check @VasiuICM.rootsUnityPrimePowerComparison
+#print axioms VasiuICM.rootsUnityPrimePowerComparison
+#check @VasiuICM.rootsUnityPrimePowerComparison_spec
+#print axioms VasiuICM.rootsUnityPrimePowerComparison_spec
+#check @VasiuICM.rootsUnityPrimePowerTower
+#print axioms VasiuICM.rootsUnityPrimePowerTower
+#check @VasiuICM.rootsUnityPrimePowerTower_stage
+#print axioms VasiuICM.rootsUnityPrimePowerTower_stage
+#check @VasiuICM.rootsUnityPrimePowerTower_transition
+#print axioms VasiuICM.rootsUnityPrimePowerTower_transition
+#check @VasiuICM.rootsUnityPrimePowerTower_coordinate
+#print axioms VasiuICM.rootsUnityPrimePowerTower_coordinate
+#check @VasiuICM.rootsUnityPrimePowerTower_transitionOver
+#print axioms VasiuICM.rootsUnityPrimePowerTower_transitionOver
+#check @VasiuICM.rootsUnityPrimePowerTower_transition_isMonHom
+#print axioms VasiuICM.rootsUnityPrimePowerTower_transition_isMonHom
+#check @VasiuICM.rootsUnityPrimePowerTower_torsionIso
+#print axioms VasiuICM.rootsUnityPrimePowerTower_torsionIso
+#check @VasiuICM.rootsUnityPrimePowerTower_comparison
+#print axioms VasiuICM.rootsUnityPrimePowerTower_comparison

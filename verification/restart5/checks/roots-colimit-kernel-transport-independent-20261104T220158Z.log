@@ -1,0 +1,65 @@
+import took 1.69s
+VasiuICM.rootsUnityColimitTailKernel_isPullback.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p] (r : Nat) :
+  CategoryTheory.IsPullback.{u + 1, u + 2}
+    (CategoryTheory.Functor.map.{u + 1, u + 1, u + 2, u + 2} CategoryTheory.Limits.colim.{0, 0, u + 1, u + 2}
+      (VasiuICM.rootsUnityPrimePowerConstantToTail.{u} R p r))
+    (CategoryTheory.Functor.map.{u + 1, u + 1, u + 2, u + 2} CategoryTheory.Limits.colim.{0, 0, u + 1, u + 2}
+      (CategoryTheory.SemiCartesianMonoidalCategory.toUnit.{u + 1, u + 2}
+        (CategoryTheory.Functor.obj.{u + 1, u + 1, u + 2, u + 2} (CategoryTheory.Functor.const.{0, u + 1, 0, u + 2} Nat)
+          (CategoryTheory.CommGrp.X.{u + 1, u + 2}
+            (VasiuICM.rootsUnityCommGroupSheaf.{u} R (HPow.hPow.{0, 0, 0} p r))))))
+    (CategoryTheory.Functor.map.{u + 1, u + 1, u + 2, u + 2} CategoryTheory.Limits.colim.{0, 0, u + 1, u + 2}
+      (VasiuICM.rootsUnityTailNativePower.{u} R p r))
+    (CategoryTheory.Functor.map.{u + 1, u + 1, u + 2, u + 2} CategoryTheory.Limits.colim.{0, 0, u + 1, u + 2}
+      (VasiuICM.rootsUnityTailNativeUnit.{u} R p r))
+'VasiuICM.rootsUnityColimitTailKernel_isPullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.14s
+VasiuICM.rootsUnityColimitTailPower_native.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p] (r : Nat) :
+  Eq.{u + 2}
+    (CategoryTheory.CategoryStruct.comp.{u + 1, u + 2}
+      (CategoryTheory.Functor.map.{u + 1, u + 1, u + 2, u + 2} CategoryTheory.Limits.colim.{0, 0, u + 1, u + 2}
+        (VasiuICM.rootsUnityTailNativePower.{u} R p r))
+      (CategoryTheory.Iso.hom.{u + 1, u + 2} (VasiuICM.rootsUnityPrimePowerTailColimitIso.{u} R p r)))
+    (CategoryTheory.CategoryStruct.comp.{u + 1, u + 2}
+      (CategoryTheory.Iso.hom.{u + 1, u + 2} (VasiuICM.rootsUnityPrimePowerTailColimitIso.{u} R p r))
+      (HPow.hPow.{u + 1, 0, u + 1}
+        (CategoryTheory.CategoryStruct.id.{u + 1, u + 2}
+          (CategoryTheory.CommGrp.X.{u + 1, u + 2} (VasiuICM.rootsUnityPrimePowerColimitCommGroup.{u} R p)))
+        (HPow.hPow.{0, 0, 0} p r)))
+'VasiuICM.rootsUnityColimitTailPower_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 778ms
+VasiuICM.rootsUnityColimitTailUnit_native.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p] (r : Nat) :
+  Eq.{u + 2}
+    (CategoryTheory.CategoryStruct.comp.{u + 1, u + 2}
+      (CategoryTheory.Functor.map.{u + 1, u + 1, u + 2, u + 2} CategoryTheory.Limits.colim.{0, 0, u + 1, u + 2}
+        (VasiuICM.rootsUnityTailNativeUnit.{u} R p r))
+      (CategoryTheory.Iso.hom.{u + 1, u + 2} (VasiuICM.rootsUnityPrimePowerTailColimitIso.{u} R p r)))
+    (CategoryTheory.CategoryStruct.comp.{u + 1, u + 2}
+      (CategoryTheory.Iso.hom.{u + 1, u + 2} (VasiuICM.rootsUnityNatColimitUnitIso.{u} R))
+      CategoryTheory.MonObj.one.{u + 1, u + 2})
+'VasiuICM.rootsUnityColimitTailUnit_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 775ms
+VasiuICM.rootsUnityColimitTailKernel_terminal.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p] (r : Nat) :
+  Eq.{u + 2}
+    (CategoryTheory.CategoryStruct.comp.{u + 1, u + 2}
+      (CategoryTheory.Functor.map.{u + 1, u + 1, u + 2, u + 2} CategoryTheory.Limits.colim.{0, 0, u + 1, u + 2}
+        (CategoryTheory.SemiCartesianMonoidalCategory.toUnit.{u + 1, u + 2}
+          (CategoryTheory.Functor.obj.{u + 1, u + 1, u + 2, u + 2}
+            (CategoryTheory.Functor.const.{0, u + 1, 0, u + 2} Nat)
+            (CategoryTheory.CommGrp.X.{u + 1, u + 2}
+              (VasiuICM.rootsUnityCommGroupSheaf.{u} R (HPow.hPow.{0, 0, 0} p r))))))
+      (CategoryTheory.Iso.hom.{u + 1, u + 2} (VasiuICM.rootsUnityNatColimitUnitIso.{u} R)))
+    (CategoryTheory.SemiCartesianMonoidalCategory.toUnit.{u + 1, u + 2}
+      (CategoryTheory.Limits.colimit.{0, 0, u + 1, u + 2}
+        (CategoryTheory.Functor.obj.{u + 1, u + 1, u + 2, u + 2} (CategoryTheory.Functor.const.{0, u + 1, 0, u + 2} Nat)
+          (CategoryTheory.CommGrp.X.{u + 1, u + 2}
+            (VasiuICM.rootsUnityCommGroupSheaf.{u} R (HPow.hPow.{0, 0, 0} p r))))))
+'VasiuICM.rootsUnityColimitTailKernel_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 765ms
+cumulative profiling times:
+	elaboration 3.46s
+	import 1.69s
+	initialization 29ms
+	interpretation 174ms
+	linting 1.29ms
+	parsing 0.368ms

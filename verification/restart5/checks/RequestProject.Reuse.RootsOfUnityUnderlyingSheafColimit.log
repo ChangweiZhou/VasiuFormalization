@@ -1,0 +1,25 @@
+import took 1.72s
+.olean serialization took 100ms
+elaboration took 389ms
+typeclass inference of CategoryTheory.Limits.HasBinaryProduct took 103ms
+tactic execution of Lean.Parser.Tactic.exact took 277ms
+cumulative profiling times:
+	.olean serialization 100ms
+	attribute application 0.151ms
+	compilation (IR) 4.82ms
+	compilation (LCNF base) 23.8ms
+	compilation (LCNF mono) 1.8ms
+	elaboration 479ms
+	fix level params 0.949ms
+	import 1.72s
+	initialization 30.1ms
+	instantiate metavars 0.433ms
+	interpretation 223ms
+	let-to-have transformation 4.61ms
+	linting 4.6ms
+	parsing 6.57ms
+	process pre-definitions 26.1ms
+	share common exprs 3.28ms
+	tactic execution 429ms
+	type checking 46.1ms
+	typeclass inference 3.02s

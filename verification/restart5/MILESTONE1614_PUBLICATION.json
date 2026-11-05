@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T17:00:00.857952+00:00",
+  "status": "checked-local; same bounded kernel group comparison; post-publication cutoff",
+  "parent_milestone": 1613,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.BoundedKernelTorsionGroupIso"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/BoundedKernelTorsionGroupIso.lean",
+      "original_sha256": "03a62eff775f53ce710619e17707916b3da55c087a1c9c4922e1918fbe8e31df"
+    },
+    {
+      "path": "verification/restart5/M1614_BOUNDED_KERNEL_GROUP_REVIEW.json",
+      "original_sha256": "6c83f9c8aa7625ae6624aa4370a4bd99bac0f13336e40f09757ca590ccc18bf1"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1614.md",
+      "original_sha256": "63958ecc96170ac2980daf9ed07f109dd0fc1d04d34f847bcdfc6719c32beb00"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.BoundedKernelTorsionGroupIso.json",
+      "original_sha256": "4ec14b77c6a0812e1ea123fdce64e5664cc9b16979765b80e8513a5b0d0da936"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.BoundedKernelTorsionGroupIso.log",
+      "original_sha256": "5c4b3a338e1017e399d1e7fc0b984f4918a946a7a569483cb7e0f2cdc0ce2c3d"
+    },
+    {
+      "path": "verification/restart5/checks/bounded-kernel-torsion-group-independent-20261104T165853Z.json",
+      "original_sha256": "e18acd6d73a9a3475a76bedd94521abe763236e4ba3c0b3f3c22ef49497e7e1f"
+    },
+    {
+      "path": "verification/restart5/checks/bounded-kernel-torsion-group-independent-20261104T165853Z.log",
+      "original_sha256": "9b1b7ebc29417a7188dacb647d871ef4cf5398a137476d38d2adf7b0500a8b04"
+    },
+    {
+      "path": "verification/restart5/checks/bounded-kernel-torsion-group-original-consumer-20261104T165856Z.json",
+      "original_sha256": "9e350e2fe0b0e58b69d84a58a6ed7919ab66cf288cf939c6f46677950f6a26d9"
+    },
+    {
+      "path": "verification/restart5/checks/bounded-kernel-torsion-group-original-consumer-20261104T165856Z.log",
+      "original_sha256": "710245106ab6783aa120636807d60d08f47545af03df43f1f5fff81f2b595a65"
+    },
+    {
+      "path": "verification/restart5/probes/BoundedKernelTorsionGroupIsoIndependent.lean",
+      "original_sha256": "8d4c70ddcf49f883717c147dfa79d69fcccf576d36b7d72075ffc245e377f88c"
+    },
+    {
+      "path": "verification/restart5/probes/BoundedKernelTorsionGroupIsoOriginalTypeConsumer.lean",
+      "original_sha256": "15708a69784ba4a830fddcfdb70ae9c4870a9947753a7a9c357c6da6ac7ffd74"
+    }
+  ]
+}

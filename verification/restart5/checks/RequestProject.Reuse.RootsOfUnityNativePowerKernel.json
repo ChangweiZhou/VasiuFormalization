@@ -1,0 +1,107 @@
+{
+  "module": "RequestProject.Reuse.RootsOfUnityNativePowerKernel",
+  "start_utc": "2026-11-04T21:47:06.623215+00:00",
+  "source_sha256": "e23a28f4fb1da32e6a40ff32d854e7a3ad24e9a1ede4d488fd0b565de4e4126d",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityNativePowerKernel.olean",
+    "RequestProject/Reuse/RootsOfUnityNativePowerKernel.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RootsOfUnityCommGroupKernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityCommGroupKernel.olean",
+        "bytes": 246664,
+        "sha256": "43e7391e6b819d2c32367c93cb3dd1e87fab14c832a0112e18c8f0523c070c9a"
+      }
+    ],
+    "RequestProject.Reuse.RootsOfUnityPrimePowerSheafDiagram": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPrimePowerSheafDiagram.olean",
+        "bytes": 280120,
+        "sha256": "9bb73d3da9dfe642e81c3b4cc6cdbf081a47571685e4d6b9854ede9fcd02bd11"
+      }
+    ],
+    "Mathlib.CategoryTheory.Limits.Constructions.EpiMono": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.ilean",
+        "bytes": 11455,
+        "sha256": "9133167236ba6527c11926ef42aac2d20ebec8980d61ca48db80551ace4fe1f8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.ilean.hash",
+        "bytes": 16,
+        "sha256": "6744b2dcdca6ceb54bfc08fb26a9c07c1d72774e4425500b964f6fecaf998a74"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.ir",
+        "bytes": 1512,
+        "sha256": "5e7d085ead5d9aa4e416afa021fcbf350940aaa5f25fad8027ae479145d13a5a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.ir.hash",
+        "bytes": 16,
+        "sha256": "aad81cce822f6cae368e17125605d6c22e18fbed7e3a55da7e8e006296cc2c8f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.olean",
+        "bytes": 81288,
+        "sha256": "51ccb1fe41a740103225cd5760bda48b86a09daa937a274bf34826440f298c8e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.olean.hash",
+        "bytes": 16,
+        "sha256": "8aa49e5574137c59b753eeb8cc16ae6428b87964fb73912b8471b4457f1727ed"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.olean.private",
+        "bytes": 39552,
+        "sha256": "a062109fe29e7c094b3dff92ad887eab9002e8b6f29f6fb4955de7e9f1bb2f11"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.olean.private.hash",
+        "bytes": 16,
+        "sha256": "dff07a5a099069f18b1d083ca015d587dd41c4343d907da9f7576744cfe196d8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.olean.server",
+        "bytes": 5056,
+        "sha256": "ab3a4809af8f4cd437e6ca83b8fbd822159dbd6540ba330df15bf31b75c5b77b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.olean.server.hash",
+        "bytes": 16,
+        "sha256": "48fded453c5d1489b98ac90d8ae14990f855824d8ee4c0aa2d738e78dafc89b4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.trace",
+        "bytes": 247,
+        "sha256": "128deef3a32c797195d04ec95151e5785eebfe7c4858a1612e7e99f169a4eb59"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T21:47:11.372232+00:00",
+  "log_sha256": "a43156bce32d5c9725bc0fc5a80fb33f7c9c5f0b8f48198348410ec98c43f1b7",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityNativePowerKernel.olean",
+      "bytes": 257328,
+      "sha256": "430d3852c13a6dffe5d2fe1a8398525257764c4c4910206b14e46ccc83b3f926"
+    }
+  ]
+}

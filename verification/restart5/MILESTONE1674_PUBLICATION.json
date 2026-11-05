@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T23:58:29.800780+00:00",
+  "status": "checked-local; enlarged tensor Hodge module; post-publication cutoff",
+  "parent_milestone": 1673,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.NormalTensorEnlargedHodge"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalTensorEnlargedHodge.lean",
+      "original_sha256": "34e0f230e2eb0b29e021816dd515d14f0b25a028eabe1276cd6df1cc64f33e0b"
+    },
+    {
+      "path": "verification/restart5/M1674_ENLARGED_HODGE_REVIEW.json",
+      "original_sha256": "cde21ed35e080c875d5eb602630b2a9492e0827fdc3cf50cbfd69c622471f102"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1674.md",
+      "original_sha256": "16602bda27d6dfdfbf7679f67f80470ec0debb6010d5e6753bb6f565fb663165"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalTensorEnlargedHodge.json",
+      "original_sha256": "156be83e87ee0fb044e7dff50599f5c78bc8859f801c775406ea15b76401b7d5"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalTensorEnlargedHodge.log",
+      "original_sha256": "b9dfda8815a41900991a734a1fe209dc92a1893f8fda9c77371a65f36ecce298"
+    },
+    {
+      "path": "verification/restart5/checks/normal-tensor-enlarged-hodge-independent-20261104T235532Z.json",
+      "original_sha256": "6a99abe15d9431e9b219ab20786d1c92d0bf9adfae57f3f3045ff7ace6950654"
+    },
+    {
+      "path": "verification/restart5/checks/normal-tensor-enlarged-hodge-independent-20261104T235532Z.log",
+      "original_sha256": "c689357ebec9d53c151706e7d15b758a6c4b3b32a87e8dde96e8e192dbf7bb8c"
+    },
+    {
+      "path": "verification/restart5/checks/normal-tensor-enlarged-hodge-original-consumer-20261104T235534Z.json",
+      "original_sha256": "8e474b37b097c7a2dda38d1157c96ee000ce64e522a2e753b59f5a57bcae2977"
+    },
+    {
+      "path": "verification/restart5/checks/normal-tensor-enlarged-hodge-original-consumer-20261104T235534Z.log",
+      "original_sha256": "9f6c33ecbe484bdd0cd0eda2e08dbb9ff6e1924e16c3b3626fda26fc192f2376"
+    },
+    {
+      "path": "verification/restart5/probes/NormalTensorEnlargedHodgeIndependent.lean",
+      "original_sha256": "3219ce52fca73726325dbb9b62a3033499ce6c352aa646e5048a3e011d3ce45b"
+    },
+    {
+      "path": "verification/restart5/probes/NormalTensorEnlargedHodgeOriginalTypeConsumer.lean",
+      "original_sha256": "35474d83e18856121fc74a4e48699cf6cb99e171755f7a0a8469874c1691b68d"
+    }
+  ]
+}

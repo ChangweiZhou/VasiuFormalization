@@ -1,0 +1,23 @@
+{
+  "start_utc": "2026-11-05T00:13:56.684117+00:00",
+  "source": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedTargetOperatorSquaresIndependent.lean",
+  "source_sha256": "7822cd4040fdde71ab8cb4a97eaac83bf072ebeea09c59a6aa81f4f2d7921a71",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedTargetOperatorSquaresIndependent.lean"
+  ],
+  "mode": "focused probe-only with supported phase profiling",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T00:13:58.620465+00:00",
+  "log_sha256": "e9e753807c03a8ecf6b557d56a3c53469781e63736b4a958e3871732d4d2f5de"
+}

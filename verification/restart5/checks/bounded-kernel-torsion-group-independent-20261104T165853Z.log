@@ -1,0 +1,82 @@
+import took 1.59s
+@VasiuICM.CommGroupSchemeOver.boundedKernel_exists_torsionRestrictionGroupIso.{u_1} : ∀
+  {S : AlgebraicGeometry.Scheme.{u_1}} (G H : VasiuICM.CommGroupSchemeOver.{u_1} S)
+  (f :
+    Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.overObj.{u_1} G)
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} H))
+  [inst : CategoryTheory.IsMonHom.{u_1, u_1 + 1} f]
+  (h :
+    Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.overObj.{u_1} H)
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} G))
+  [inst_1 : CategoryTheory.IsMonHom.{u_1, u_1 + 1} h] (p r k : Nat) (hrk : LE.le.{0} r k)
+  (hf :
+    Eq.{u_1 + 1} (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} f h)
+      (VasiuICM.CommGroupSchemeOver.mulByNOver.{u_1} G (HPow.hPow.{0, 0, 0} p r))),
+  let fn := VasiuICM.CommGroupSchemeOver.intrinsicTorsionHomOver.{u_1} G H f (HPow.hPow.{0, 0, 0} p k);
+  let K0 := VasiuICM.CommGroupSchemeOver.morphismKernel.{u_1} G H f;
+  let K1 :=
+    VasiuICM.CommGroupSchemeOver.morphismKernel.{u_1}
+      (VasiuICM.CommGroupSchemeOver.torsion.{u_1} G (HPow.hPow.{0, 0, 0} p k))
+      (VasiuICM.CommGroupSchemeOver.torsion.{u_1} H (HPow.hPow.{0, 0, 0} p k)) fn;
+  ∃ e,
+    ∃ (he :
+      Eq.{u_1 + 1}
+        (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (CategoryTheory.Iso.hom.{u_1, u_1 + 1} e)
+          (VasiuICM.GroupSchemeOver.hom.{u_1} (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} K0)))
+        (VasiuICM.GroupSchemeOver.hom.{u_1} (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} K1))),
+      And
+        (Eq.{u_1 + 1}
+          (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (CategoryTheory.Iso.hom.{u_1, u_1 + 1} e)
+            (VasiuICM.CommGroupSchemeOver.morphismKernelIncl.{u_1} G H f))
+          (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1}
+            (VasiuICM.CommGroupSchemeOver.morphismKernelIncl.{u_1}
+              (VasiuICM.CommGroupSchemeOver.torsion.{u_1} G (HPow.hPow.{0, 0, 0} p k))
+              (VasiuICM.CommGroupSchemeOver.torsion.{u_1} H (HPow.hPow.{0, 0, 0} p k)) fn)
+            (VasiuICM.CommGroupSchemeOver.torsionIncl.{u_1} G (HPow.hPow.{0, 0, 0} p k))))
+        (And
+          (Eq.{u_1 + 1}
+            (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (CategoryTheory.Iso.inv.{u_1, u_1 + 1} e)
+              (VasiuICM.CommGroupSchemeOver.morphismKernelIncl.{u_1}
+                (VasiuICM.CommGroupSchemeOver.torsion.{u_1} G (HPow.hPow.{0, 0, 0} p k))
+                (VasiuICM.CommGroupSchemeOver.torsion.{u_1} H (HPow.hPow.{0, 0, 0} p k)) fn))
+            (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1}
+              (VasiuICM.CommGroupSchemeOver.morphismKernelToPrimePowerTorsion.{u_1} G H f h p r hf)
+              (VasiuICM.CommGroupSchemeOver.torsionInclusionOfDvd.{u_1} G ⋯)))
+          (And
+            (Eq.{u_1 + 1}
+              (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (CategoryTheory.Iso.inv.{u_1, u_1 + 1} e)
+                (VasiuICM.GroupSchemeOver.hom.{u_1} (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} K1)))
+              (VasiuICM.GroupSchemeOver.hom.{u_1} (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} K0)))
+            (And
+              (have eS := CategoryTheory.Over.isoMk.{u_1, u_1 + 1} e he;
+              And (CategoryTheory.IsMonHom.{u_1, u_1 + 1} (CategoryTheory.Iso.hom.{u_1, u_1 + 1} eS))
+                (CategoryTheory.IsMonHom.{u_1, u_1 + 1} (CategoryTheory.Iso.inv.{u_1, u_1 + 1} eS)))
+              (And
+                (Iff
+                  (AlgebraicGeometry.IsFinite.{u_1}
+                    (VasiuICM.GroupSchemeOver.hom.{u_1} (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} K1)))
+                  (AlgebraicGeometry.IsFinite.{u_1}
+                    (VasiuICM.GroupSchemeOver.hom.{u_1} (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} K0))))
+                (And
+                  (Iff
+                    (AlgebraicGeometry.Flat.{u_1}
+                      (VasiuICM.GroupSchemeOver.hom.{u_1} (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} K1)))
+                    (AlgebraicGeometry.Flat.{u_1}
+                      (VasiuICM.GroupSchemeOver.hom.{u_1} (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} K0))))
+                  (Iff
+                    (AlgebraicGeometry.LocallyOfFinitePresentation.{u_1}
+                      (VasiuICM.GroupSchemeOver.hom.{u_1} (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} K1)))
+                    (AlgebraicGeometry.LocallyOfFinitePresentation.{u_1}
+                      (VasiuICM.GroupSchemeOver.hom.{u_1}
+                        (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} K0)))))))))
+'VasiuICM.CommGroupSchemeOver.boundedKernel_exists_torsionRestrictionGroupIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.04s
+cumulative profiling times:
+	elaboration 1.04s
+	import 1.59s
+	initialization 29.5ms
+	interpretation 179ms
+	linting 0.533ms
+	parsing 0.113ms

@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittBreuilAdditiveRangePresentation",
+  "start_utc": "2026-11-04T22:35:27.013225+00:00",
+  "source_sha256": "8bc796e22cbc5f0c2d9b35249ff0eec9bbd2f21a114fceaf896cb8f0e0511217",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittBreuilAdditiveRangePresentation.olean",
+    "RequestProject/Reuse/WittBreuilAdditiveRangePresentation.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WindowAdditiveOperatorCokernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WindowAdditiveOperatorCokernel.olean",
+        "bytes": 298056,
+        "sha256": "ea876a105b82ef50204c12e267015713289c5561345b490dcbbeb4b0659b3527"
+      }
+    ],
+    "RequestProject.Reuse.WittFinTwoDividedFrobenius": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoDividedFrobenius.olean",
+        "bytes": 432248,
+        "sha256": "95a16a02d51f040702ffa0e735c733702178e4e3726ed5fdd70d68446077d256"
+      }
+    ],
+    "RequestProject.Reuse.BreuilRangeWindowOperators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilRangeWindowOperators.olean",
+        "bytes": 439808,
+        "sha256": "2c0afae16035c27d0bfea87cd299506d4894dbd891c75141b8af31e649da0d2b"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T22:35:30.257602+00:00",
+  "log_sha256": "6ed4f4442d9fd4833093fb23a36873cb61d2211e7a798b065992c98def759404",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittBreuilAdditiveRangePresentation.olean",
+      "bytes": 823904,
+      "sha256": "7ad1ace8e307b35b6a3afc2a1766b55610aa1ed014923970085a109165043daf"
+    }
+  ]
+}

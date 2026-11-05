@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPOriginalTestUnique",
+  "start_utc": "2026-11-05T00:24:56.080140+00:00",
+  "source_sha256": "387288b4616ff987f327d60c64ed0766f58f562b8381784c910f82e741fea16e",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalTestUnique.olean",
+    "RequestProject/Reuse/WittCharPOriginalTestUnique.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPOriginalTestOperators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalTestOperators.olean",
+        "bytes": 833232,
+        "sha256": "744f5c0576f8c71cf4f334d2cd8f86f35b8db759e3ce1b3d2ed00be58b6720bd"
+      }
+    ],
+    "RequestProject.Reuse.NormalTensorEnlargedSemilinearExt": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedSemilinearExt.olean",
+        "bytes": 362440,
+        "sha256": "3ddf2913a5636b4d497b2c9ad8847580bb7adb5937fdd83ed9d4e7acb293b1a8"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T00:25:01.872249+00:00",
+  "log_sha256": "8ad48cd3eeabe0ba7f3c4fed3c9b12d29ad77fe94dd994ec9864e9014fb87d1e",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalTestUnique.olean",
+      "bytes": 573728,
+      "sha256": "8b285ad3729998c7bd3ab04dba26429e2e2b6d31976411037e7a704f88286970"
+    }
+  ]
+}

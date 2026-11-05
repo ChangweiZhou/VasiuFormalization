@@ -1,0 +1,14 @@
+import RequestProject.Reuse.RootsOfUnitySheafKernelDiagram
+set_option pp.universes true
+#check @VasiuICM.rootsUnityPowerKernel_isPullback
+#print axioms VasiuICM.rootsUnityPowerKernel_isPullback
+#check @VasiuICM.rootsUnityOriginalCommGrpKernelInclusion
+#print axioms VasiuICM.rootsUnityOriginalCommGrpKernelInclusion
+#check @VasiuICM.rootsUnityCommGroupSheafKernelInclusion
+#print axioms VasiuICM.rootsUnityCommGroupSheafKernelInclusion
+#check @VasiuICM.rootsUnityCommGroupSheafKernelInclusion_underlying
+#print axioms VasiuICM.rootsUnityCommGroupSheafKernelInclusion_underlying
+#check @VasiuICM.rootsUnitySheafKernel_diagram
+#print axioms VasiuICM.rootsUnitySheafKernel_diagram
+#check @VasiuICM.rootsUnitySheafKernel_existsUnique_lift
+#print axioms VasiuICM.rootsUnitySheafKernel_existsUnique_lift

@@ -1,0 +1,225 @@
+{
+  "milestone": "M1669",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedQuotient.lean",
+  "source_sha256": "71a73feebc62fac6b9e30c4ccf577d91db8733e1164904d838074c7fcee6b5d0",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedQuotient.json",
+      "receipt_sha256": "fad978544c192ee7ced964d0aa67ce7d056194556e623fea3da785e3618117c4",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedQuotient.lean",
+      "source_sha256": "71a73feebc62fac6b9e30c4ccf577d91db8733e1164904d838074c7fcee6b5d0",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedQuotient.log",
+      "log_sha256": "5656257d7134e9bdbd964a765159b821b169453f84a0662343f8f9ba542fb55f",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T23:28:30.439964+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedQuotient.olean",
+          "bytes": 560504,
+          "sha256": "54e4ae9b2ceeb7af355135c4dee3d1ba3c9372b764434eefb2cff098533463da"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WittCharPRestrictedDividedFrobenius": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedDividedFrobenius.olean",
+            "bytes": 661080,
+            "sha256": "428371c0761416daec627bb4cb03fabae86f929904cb52735b95d93144448980"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedQuotient.olean",
+        "RequestProject/Reuse/WittCharPRestrictedQuotient.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-quotient-independent-20261104T232830Z.json",
+      "receipt_sha256": "f31357f3ced6b36b2554ebacf57a8c686bdc022bcc4a7a1cb48f48ed35615e5e",
+      "source": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedQuotientIndependent.lean",
+      "source_sha256": "70844c5ae67e147fe91f7f526759cab21e74d2b24e3b40dffa24e5be73f34644",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-quotient-independent-20261104T232830Z.log",
+      "log_sha256": "ee31af3e3bc900984def1668df6e71d8853f0e0e5fe7a4e11bc3b2bd0faead5d",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T23:28:35.176690+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedQuotientIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-quotient-original-consumer-20261104T232835Z.json",
+      "receipt_sha256": "bba287d3e74639163490bed9e4ad21d45cbc0c29cb815c55114cb703812e206d",
+      "source": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedQuotientOriginalTypeConsumer.lean",
+      "source_sha256": "830cda1150e2e7ca164542104bb987e1f1fa58d73f6cd938d8a2d25214e4834b",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-quotient-original-consumer-20261104T232835Z.log",
+      "log_sha256": "1c43ca2aacf15f262588439d77e6a31b121a5d7553ed6bb95734deeded6c8ac4",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T23:28:37.695777+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedQuotientOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.wittCharPResidueSection_head",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedHeadLift",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedHeadLift_coe",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedHeadLift_head",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedConstantCoeff_surjective",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedQuotientEquiv",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedQuotientEquiv_mk",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedQuotientEquiv_symm",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedQuotientIndependent.lean",
+  "probe_sha256": "70844c5ae67e147fe91f7f526759cab21e74d2b24e3b40dffa24e5be73f34644",
+  "consumer": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedQuotientOriginalTypeConsumer.lean",
+  "consumer_sha256": "830cda1150e2e7ca164542104bb987e1f1fa58d73f6cd938d8a2d25214e4834b",
+  "consumer_unchanged": true,
+  "consumer_coverage": "All eight complete original interfaces: section-head residue formula, literal head lift and readbacks, derived constant-coefficient surjectivity, native kernel quotient ring equivalence and forward/inverse formulas.",
+  "inputs": "Prime p, characteristic-p commutative A, independent perfect characteristic-p field k, actual surjective residue rho and nilpotent kernel bound. No supplied head surjectivity or section A->restricted ring.",
+  "head_lift": "delta([rho(a)]) + [a-head(delta([rho(a)]))] in the actual restricted subring. Actual section splitting proves the correction lies in ker rho; existing restricted-ideal Teichmuller membership proves this element belongs. Head readback follows from additivity of constantCoeff and the literal Teichmuller zero coefficient.",
+  "surjectivity_quotient": "The constructed head lift witnesses surjectivity of the existing restricted constant-coefficient ring hom. Its quotientKerEquivOfSurjective produces the native quotient B/I ring equivalence to A; I is exactly its zero-head kernel. Forward readback is rfl; inverse equals the quotient class of that same literal lift by equivalence injectivity and its head formula.",
+  "lift_boundary": "The head lift is only a function. No additivity/multiplicativity or coefficient-ring section is claimed. Quotient equivalence is a ring equivalence derived separately from the actual surjective ring hom.",
+  "universe_axioms": "Eight public declarations at two independent universes uA/uK, exactly propext/Classical.choice/Quot.sound; no private declarations.",
+  "worker_audit": {
+    "path": "/tmp/vasiu-arithmetic-base/M1669_RESTRICTED_QUOTIENT_AUDIT_WORKER.json",
+    "sha256": "7f1fc6ebf393ce89f6c56df146751854373699e39c814433c1bbfe8e618012f0",
+    "artifact_and_donor_hashes_verified": true,
+    "historical_status": "UNCOMPILED worker status retained as pre-run provenance; fresh gates establish acceptance."
+  },
+  "stdout": {
+    "path": "/tmp/witt-char-p-restricted-quotient.stdout",
+    "sha256": "6abaa1d56fd23be7da50917609fe2453c2240bee07e1d32c63b122f138b0bcb8"
+  },
+  "boundary": "Native zero-head quotient identified with A in characteristic p. No mixed-characteristic extension, remaining frame axioms, display construction or BT realization assertion.",
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Three fresh source-bound terminal-zero receipts; production/TA equality, unchanged full consumer and all source/log/compiler/output/receipt-listed direct dependency hashes verified. No compilation or source edits."
+}

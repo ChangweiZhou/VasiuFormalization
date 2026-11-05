@@ -1,0 +1,423 @@
+{
+  "milestone": "M1621",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Crystalline/PDivisibleTower.lean",
+  "source_sha256": "c1217e575b4deabeb205c4380a14a01dabd119c1f287cdc9edfff31c9c4b743f",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Crystalline.PDivisibleTower.json",
+      "receipt_sha256": "c49e016335841253f1479058bf1318b4c17d32cb9cddec171431d0307ecbc386",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Crystalline/PDivisibleTower.lean",
+      "source_sha256": "c1217e575b4deabeb205c4380a14a01dabd119c1f287cdc9edfff31c9c4b743f",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Crystalline.PDivisibleTower.log",
+      "log_sha256": "53920fd7d86fecc566186dc87e446371a6834a08c6ad4c4b25700e69b94409cf",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T17:52:57.045607+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Crystalline/PDivisibleTower.olean",
+          "bytes": 172768,
+          "sha256": "aed892a918aaf0d889425c850d31118c2ddef90013bc35b3561f62bbecbb0a65"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Crystalline.AbelianSchemeCore": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Crystalline/AbelianSchemeCore.olean",
+            "bytes": 126456,
+            "sha256": "b23fe4c80f3657bdf8324379f756b8f10257d9a1b5988990b4216bc1eb97ed0f"
+          }
+        ],
+        "RequestProject.Crystalline.IntrinsicTorsionDivisibility": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Crystalline/IntrinsicTorsionDivisibility.olean",
+            "bytes": 106744,
+            "sha256": "1d2145e5d0a456f69b2dbbdd988329f1aa8cf869d8f8c619437208b2ca4a9445"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Crystalline/PDivisibleTower.olean",
+        "RequestProject/Crystalline/PDivisibleTower.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/pdivisible-tower-independent-20261104T175257Z.json",
+      "receipt_sha256": "eb0a3696cf6bceeb32448c125da6015529cb1b7a2f955bb33012297c74c20016",
+      "source": "/tmp/vasiu-arithmetic-base/PDivisibleTowerIndependent.lean",
+      "source_sha256": "7987d6247ec89524ba63ac9bc32a19c67016b3de19e5e784714b7cd1fd89bb49",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/pdivisible-tower-independent-20261104T175257Z.log",
+      "log_sha256": "913b404b0a92917c00b964152db51eed03a7b5c5eb1e9afed2b8d9f9dfad6764",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T17:53:18.763615+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/PDivisibleTowerIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/pdivisible-tower-original-consumer-20261104T175318Z.json",
+      "receipt_sha256": "b873654e8117b75a2754070607ede9e21582cb990e98abb7fb7327394ab9cb43",
+      "source": "/tmp/vasiu-arithmetic-base/PDivisibleTowerOriginalTypeConsumer.lean",
+      "source_sha256": "8fcdafc77563f9c98cf5d8fc67154cb24916ca566729640cc55020842c81af76",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/pdivisible-tower-original-consumer-20261104T175318Z.log",
+      "log_sha256": "de3384af323c7df6a7b1658bc660d99c88f423206df41dbd86a072f2f53b2d1a",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T17:53:20.794811+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/PDivisibleTowerOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.one_comp_mulByN",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsionMap",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsionMap_comp_incl",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsionMap_comp_struct",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.isClosedImmersion_torsionMap",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsionMulBy",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsionMulBy_comp_incl",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsionMulBy_comp_struct",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsionIncl_comp_mulByN_self",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.TorsionTowerData",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.TorsionTowerData.mk",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.TorsionTowerData.stage",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.TorsionTowerData.transition",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.TorsionTowerData.transition_hom",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.TorsionTowerData.transition_isClosedImmersion",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.AbelianSchemeCore.torsionStage",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.AbelianSchemeCore.torsionStage_carrier",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.AbelianSchemeCore.torsionStage_hom",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.AbelianSchemeCore.torsionTransition",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.AbelianSchemeCore.torsionMulByP",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.AbelianSchemeCore.torsionTransition_comp_incl",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.AbelianSchemeCore.torsionMulByP_comp_incl",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.AbelianSchemeCore.torsionMulByP_comp_hom",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.AbelianSchemeCore.pDivisibleTorsionTower",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.AbelianSchemeCore.pDivisibleTorsionTower_stage",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.AbelianSchemeCore.pDivisibleTorsionTower_transition",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/PDivisibleTowerIndependent.lean",
+  "probe_sha256": "7987d6247ec89524ba63ac9bc32a19c67016b3de19e5e784714b7cd1fd89bb49",
+  "consumer": "/tmp/vasiu-arithmetic-base/PDivisibleTowerOriginalTypeConsumer.lean",
+  "consumer_sha256": "8fcdafc77563f9c98cf5d8fc67154cb24916ca566729640cc55020842c81af76",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Twenty-one examples retain all original exported theorem/definition interfaces and construct the tower record from its exact fields. Probe covers 26 exported entries including inherited one_comp_mulByN and generated structure constructor/projections.",
+  "archive": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/current-source-recovery-20261104T161350Z.zip",
+    "member": "READONLY_NOT_RUNTIME5_RECHECKED/abelian-pdivisible/PDivisibleTower.lean",
+    "original_source": "/tmp/vasiu-arithmetic-base/PDivisibleTowerArchiveOriginal.lean",
+    "original_sha256": "5339d73788c6bf9d47885db571b3d4eb7a8e4d17b6b52900401a8874f5df0967",
+    "exact_archive_bytes_verified": true
+  },
+  "compatibility": {
+    "audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1621_TOWER_COMPATIBILITY_AUDIT.json",
+    "audit_sha256": "639ce22a1184ae0ac68dcf825efda4881968e6a50c420e5c422bbbbea20befd3",
+    "scope": "Only accepted IntrinsicTorsionDivisibility import added and duplicate one_comp_mulByN declaration/doc comment removed. All remaining bytes preserved. Inherited theorem remains available and is independently probed and consumed.",
+    "exact_reversal_verified": true,
+    "authorization": "Parent explicitly approved this exact compatibility scope.",
+    "historical_status": "Uncompiled archival audit preserved; fresh three gates, not archival provenance, establish acceptance."
+  },
+  "construction": "Actual torsionMap and torsionMulBy are pullback lifts with literal inclusion/structure readbacks. Closed immersion of torsionMap requires IsSeparated G.hom. AbelianSchemeCore stages are actual kernels A[p^n]; transition and reverse multiplication-by-p maps are defined from the generic lifts, with literal readbacks and over-base identities. Separatedness from the abelian scheme supplies tower transition closed immersions.",
+  "inputs": "Arbitrary Scheme universe u; generic commutative group G with divisibility or product-index equality; separatedness only for closed immersion. Actual abelian-scheme tower accepts arbitrary natural p without primality premise.",
+  "record_boundary": "TorsionTowerData contains only stages, transition Scheme morphisms, over-base equality and closed immersions. It has no transition IsMonHom field, no rank/height, no finite-flat stage axiom, no fppf epimorphism/exactness or sheaf colimit/p-divisibility. Historical pDivisible naming is not acceptance of these additional properties.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Arbitrary universe and exact standard axiom inventory; source/receipt/log/compiler/output/direct-dependency hashes verified against current closure. No compilation or accepted source edits."
+}

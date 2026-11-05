@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T18:09:09.337398+00:00",
+  "status": "checked-local; exact archived finite-stage record recheck; post-publication cutoff",
+  "parent_milestone": 1623,
+  "parent_commit": "372ddec608979e1162407b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.RootsOfUnityCoordinateBasis"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RootsOfUnityCoordinateBasis.lean",
+      "original_sha256": "e79329a2dfac411f62af282d112f75d6cefb6f79b5af2bb463dab46913eb7346"
+    },
+    {
+      "path": "verification/restart5/M1624_COORDINATE_BASIS_DRAFT_AUDIT.json",
+      "original_sha256": "38de5d82a84203635cb36ebd772c4cd22cce2d1f134f7e890e0965b8f6522ecd"
+    },
+    {
+      "path": "verification/restart5/M1624_COORDINATE_BASIS_REVIEW.json",
+      "original_sha256": "36df881266c15c6965bc9b8808b37dcae8ea0dc35263f0632d9ae46c5934357d"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1624.md",
+      "original_sha256": "8e3bcd0ca5548cee5cec6eadf185c10591b3fc67057275263f0429c9a4324557"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityCoordinateBasis.json",
+      "original_sha256": "4ca4058a292e1beefad1463767fc67a42bb674c53d4fe5305e07380c53dcab4c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityCoordinateBasis.log",
+      "original_sha256": "400fffcebb05398344e58f3c88991fa28cb7a3464dac89ba9de0e1d93a66c053"
+    },
+    {
+      "path": "verification/restart5/checks/roots-coordinate-basis-independent-20261104T180809Z.json",
+      "original_sha256": "664b2f9a9c4dd4a3dda79da94ba4cf61db0e9c6c4c97f5923845952e9eb479d5"
+    },
+    {
+      "path": "verification/restart5/checks/roots-coordinate-basis-independent-20261104T180809Z.log",
+      "original_sha256": "29196ab590a5bc4f5f6008e8db58b1f6bd925975d2e3d8e995817ba2300f5d6e"
+    },
+    {
+      "path": "verification/restart5/checks/roots-coordinate-basis-original-consumer-20261104T180812Z.json",
+      "original_sha256": "317b8b8823876d81fd73a780a5174bb6c0699d0c6e0ec324218d8e2b430be2d2"
+    },
+    {
+      "path": "verification/restart5/checks/roots-coordinate-basis-original-consumer-20261104T180812Z.log",
+      "original_sha256": "cb90d526bb60a1d740b42321a2067e4c329043833fc90d534b20cd2b8fb0f404"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityCoordinateBasisIndependent.lean",
+      "original_sha256": "7c1f242aa5ce37f184b45019aff258d07a584cc55428a97dca57cbd04a61b3ff"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityCoordinateBasisOriginalTypeConsumer.lean",
+      "original_sha256": "274240773580462c06bf7a4b7369ae2056e0169f2c7bf9dcc5a24877c3475033"
+    }
+  ]
+}

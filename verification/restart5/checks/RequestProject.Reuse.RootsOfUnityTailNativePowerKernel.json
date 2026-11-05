@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.RootsOfUnityTailNativePowerKernel",
+  "start_utc": "2026-11-04T21:51:09.510473+00:00",
+  "source_sha256": "ef0c8354ab77fc174db382d513a32f7fdcf996703011853ef95095bf955feeb5",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityTailNativePowerKernel.olean",
+    "RequestProject/Reuse/RootsOfUnityTailNativePowerKernel.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RootsOfUnityNativePowerKernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityNativePowerKernel.olean",
+        "bytes": 257328,
+        "sha256": "430d3852c13a6dffe5d2fe1a8398525257764c4c4910206b14e46ccc83b3f926"
+      }
+    ],
+    "RequestProject.Reuse.RootsOfUnityColimitTailComparison": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitTailComparison.olean",
+        "bytes": 146376,
+        "sha256": "51a25e97b490a4053abf6d98b088b0751b21a52a84e864760cc6f43d06bae16f"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T21:51:14.712186+00:00",
+  "log_sha256": "521f9479821b6645a40f40058bca6106baf04d001d89db9199f8f247d2ddc15b",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityTailNativePowerKernel.olean",
+      "bytes": 122480,
+      "sha256": "f81618a2c9012c0d06f122dc647518d0a83d6427d3e98174f65f62b0982d2aec"
+    }
+  ]
+}

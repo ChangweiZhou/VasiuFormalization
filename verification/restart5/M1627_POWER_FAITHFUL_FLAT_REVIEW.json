@@ -1,0 +1,240 @@
+{
+  "milestone": "M1627",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPowerMapFaithfullyFlat.lean",
+  "source_sha256": "2323390336ebe191d2d210320b605131f311f85e3f858d6815c9aaacabe9f68a",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPowerMapFaithfullyFlat.json",
+      "receipt_sha256": "a68626db08bcd720883db0a81fcd52fc6b7ad433075604bff472bf04939a2fbd",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPowerMapFaithfullyFlat.lean",
+      "source_sha256": "2323390336ebe191d2d210320b605131f311f85e3f858d6815c9aaacabe9f68a",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPowerMapFaithfullyFlat.log",
+      "log_sha256": "7a3440c4f3b56297d81c3cfa88c593c9ffb0c38af4b91ba0d8b00afa146e6e17",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:22:26.573387+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerMapFaithfullyFlat.olean",
+          "bytes": 158448,
+          "sha256": "51420d661bc2ff42a7d4a16c6a762615602b153c502f884de0788373a74ac6d5"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityPowerRootEquiv": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerRootEquiv.olean",
+            "bytes": 181112,
+            "sha256": "7ca61c2a8f0a7514b7d08194419b99b5e6ddeedf35d579fe684ea09122fec3b9"
+          }
+        ],
+        "Mathlib.RingTheory.Flat.FaithfullyFlat.Basic": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.ilean",
+            "bytes": 67964,
+            "sha256": "827089c13e54b2211b65bb71a2f8cad03b76cc7cba3255375dd2a97783a04766"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.ilean.hash",
+            "bytes": 16,
+            "sha256": "bf8a1cf4bedc1be6a5ef532d7b63e908cbd7eb5efe0ad4a931b8e4071d45c829"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.ir",
+            "bytes": 1304,
+            "sha256": "1162b2284ad3c63b14cd60b8c53e1d7dc041bc8ebc20e127422e50b6ec075a8c"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.ir.hash",
+            "bytes": 16,
+            "sha256": "8723ca7f24eb1a1af8a0b7b553b0a4dea326dc8ed0cce79d4f744e03c1423ede"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.olean",
+            "bytes": 256840,
+            "sha256": "7d68c27670c9faf8f41e2a43ce61d81e2556bfae57b8c20d051cb520768e0c67"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.olean.hash",
+            "bytes": 16,
+            "sha256": "bed8103d845beeab55af036d6ba2c22203c4112db4105a59844819d8c154f9c6"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.olean.private",
+            "bytes": 1403320,
+            "sha256": "39bd790926376f7272f4d5788eee6ba516892ce6673be1956e7c3a0f86b6312c"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.olean.private.hash",
+            "bytes": 16,
+            "sha256": "a523ae72cc4b6ec8233bb681f72dd097475df503caced66c4f3b22899e12f0e7"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.olean.server",
+            "bytes": 18360,
+            "sha256": "ceee0d7b99f6b426b098bc9808dbdfbe54dc33afaa2214379d72c5fb33954a62"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.olean.server.hash",
+            "bytes": 16,
+            "sha256": "04980c91966ce70c0fe6809c1a79fb4f9f4fe1cb7067d85d8ca7a0a883279666"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/FaithfullyFlat/Basic.trace",
+            "bytes": 247,
+            "sha256": "7be01c0335ebbf9c80a15ca6ecfacb1a7ac8c35c96dfba7d6c92384efb0cb310"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerMapFaithfullyFlat.olean",
+        "RequestProject/Reuse/RootsOfUnityPowerMapFaithfullyFlat.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-faithfully-flat-independent-20261104T182226Z.json",
+      "receipt_sha256": "f502e97727603a039226c4a24a4dca3bd45df77e12ce70652882fe0f7b919377",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerMapFaithfullyFlatIndependent.lean",
+      "source_sha256": "d6a782c76347bd3431f59523d12c75849b9e908fbaed3b4d466842ae439d4079",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-faithfully-flat-independent-20261104T182226Z.log",
+      "log_sha256": "423913300695624558f9741d1617a3b164e11c690cfeb32c3018ec573544c79a",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:22:30.690466+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerMapFaithfullyFlatIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-faithfully-flat-original-consumer-20261104T182230Z.json",
+      "receipt_sha256": "6080be7e53d13607e127911eb134f60f38e0aaab50245ae200a8bf4ffd5a24bf",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerMapFaithfullyFlatOriginalTypeConsumer.lean",
+      "source_sha256": "45add859c5e686947823eee8019984ceff23b572b2ff5eb961655987a60c068b",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-faithfully-flat-original-consumer-20261104T182230Z.log",
+      "log_sha256": "1637605f20b073591f175ae24acf2085ae7fdbe3de2a16154c3b42202d95c565",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:22:32.684126+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerMapFaithfullyFlatOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityPowerRootCover_faithfullyFlat",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerAlgebra_faithfullyFlat",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerAlgHom_faithfullyFlat",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerMap",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerMap_finite_flat_surjective_lfp",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerMapFaithfullyFlatIndependent.lean",
+  "probe_sha256": "d6a782c76347bd3431f59523d12c75849b9e908fbaed3b4d466842ae439d4079",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerMapFaithfullyFlatOriginalTypeConsumer.lean",
+  "consumer_sha256": "45add859c5e686947823eee8019984ceff23b572b2ff5eb961655987a60c068b",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Five complete examples cover cover faithful flatness, canonical power action faithful flatness, literal RingHom property, actual Spec map, and finite/flat/surjective/LFP conjunction.",
+  "inputs": "Arbitrary commutative R/common universe u, naturals m,n, and only m != 0 for faithful-flatness and geometry. No nontriviality, n positivity, invertibility, domain or primality premise.",
+  "zero_ring": "Splits on the actual coefficient algebra B=rootsUnityAlgebra R n. If subsingleton, Flat is already derived and the proper-submodule criterion is vacuous because every submodule is top. No illicit positive-dimensional claim in this branch.",
+  "positive_dimension": "If B nontrivial, actual monic root power basis has dimension m via natDegree; m != 0 constructs an element of Fin dim. Faithfulness is transported from a nonempty finite free module via its literal basis representation. Positive dimension is derived, not an input.",
+  "canonical_action": "Cover uses native B action. M1626 explicit relative equivalence transfers to rootsUnityAlgebra R(m*n) with rootsUnityPowerAlgebra defined by the actual power RingHom, not an arbitrary transported action.",
+  "scheme_geometry": "rootsUnityPowerMap is exactly Spec of rootsUnityPowerAlgHom. Module finite and algebra finite presentation transfer through the same relative equivalence. flat_and_surjective_SpecMap_iff gives actual flatness and topological surjectivity from RingHom faithful flatness. All four properties refer to this identical Spec map.",
+  "repair": {
+    "audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1627_FAITHFUL_FLAT_CONSTRUCTOR_AUDIT.json",
+    "audit_sha256": "670a7272d0c7cf50ca18d5bac0a1b0139d2c914c3791a2d0778bf8415154071b",
+    "old_source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T182121Z-FaithfulFlatConstructor/RootsOfUnityPowerMapFaithfullyFlat.lean",
+    "old_source_sha256": "5ac397513fae951ac998e397f044bf453a7be50abc3591c48498e3d4849598fd",
+    "exact_reversal_verified": true,
+    "changes": "Only install already-derived Flat as letI and use named submodule_ne_top constructor field in subsingleton branch. Same contradiction and all theorem/action/universe/consumer bytes otherwise preserved.",
+    "historical_status": "Initial named failure/proposed audit retained; fresh receipts establish acceptance."
+  },
+  "boundary": "Actual finite flat surjective locally-finitely-presented affine power map. Does not yet prove compatibility with represented group operations, identify this map with intrinsic multiplication, or construct sheaf p-divisibility.",
+  "universe": "One arbitrary common universe u, five declarations standard three axioms.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "All fresh source-bound named/independent/full-consumer receipts, source/probe/consumer/log/compiler/output/direct-dependency hashes verified. No compilation or accepted source edits."
+}

@@ -1,0 +1,60 @@
+{
+  "created_at_utc": "2026-11-04T23:34:20.456845+00:00",
+  "status": "checked-local; actual restricted Witt Jacobson containment; post-publication cutoff",
+  "parent_milestone": 1669,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.WittCharPRestrictedJacobson"
+  ],
+  "official_dependencies": [
+    "Mathlib.RingTheory.WittVector.DiscreteValuationRing",
+    "Mathlib.RingTheory.Jacobson.Ideal"
+  ],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPRestrictedJacobson.lean",
+      "original_sha256": "e82b28b2634af406ea40f25ae4ad9e6f19447226c83804c7b8a6896df9b5b3a6"
+    },
+    {
+      "path": "verification/restart5/M1670_CHAR_P_RESTRICTED_JACOBSON_REVIEW.json",
+      "original_sha256": "421eedf590d057f574c5e9253c19ada63f018ab893ab1b9b4c1dfff02b09d1cf"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1670.md",
+      "original_sha256": "215501304de85974546f160d9da6ca99f14a25f6f9688edda0e7e6bc8f80d8f3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedJacobson.json",
+      "original_sha256": "13180c9bdf691da2e143bbd79021a7a5a3b0ef97939add02e3399ee91d513c85"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedJacobson.log",
+      "original_sha256": "bf76e746a0653c4f511c34c9c5563716f45f258c95602bacaded718c5ad005e6"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-restricted-jacobson-independent-20261104T233257Z.json",
+      "original_sha256": "ca37e336a3ed68c16bd93416e72eeb72f1d5406ec25379aeb0232bc686d445db"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-restricted-jacobson-independent-20261104T233257Z.log",
+      "original_sha256": "e14144e64851421bd85271a96d3fe7ec2ee5a1f20736e3495859f8e6009c13e1"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-restricted-jacobson-original-consumer-20261104T233301Z.json",
+      "original_sha256": "10ed5dbad7601d8ec1400b81d70f418654a911fe184bd638aa95e649b2f09a69"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-restricted-jacobson-original-consumer-20261104T233301Z.log",
+      "original_sha256": "a2b81bbc21088c5e8551c747a14504948351dbfa013044bbf1b6e1f6fa4844f9"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedJacobsonIndependent.lean",
+      "original_sha256": "10c4c6cecc28c8a54d20b21e9bc7b5d04d6e96685129a5ca99fe926708ac70aa"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedJacobsonOriginalTypeConsumer.lean",
+      "original_sha256": "a25df8040930a142ca84811164f7e6b68ba8f5d790c0cbe7c65ef88f0531f3b7"
+    }
+  ]
+}

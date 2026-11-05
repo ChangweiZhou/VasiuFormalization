@@ -1,4 +1,5 @@
 import RequestProject.Crystalline.AbelianSchemeCore
+import RequestProject.Crystalline.IntrinsicTorsionDivisibility
 
 /-!
 # The actual `p`-divisible torsion tower of an abelian scheme
@@ -48,14 +49,6 @@ namespace VasiuICM
 namespace CommGroupSchemeOver
 
 variable {S : Scheme.{u}} (G : CommGroupSchemeOver S)
-
-/-- The identity section is killed by multiplication by `n`. -/
-lemma one_comp_mulByN (n : ℕ) : G.one ≫ G.mulByN n = G.one := by
-  have h1 : (1 : 𝟙_ (Over S) ⟶ G.overObj) = η[G.overObj] := by
-    rw [Hom.one_def, toUnit_unique (toUnit (𝟙_ (Over S))) (𝟙 _), Category.id_comp]
-  have h : (1 : 𝟙_ (Over S) ⟶ G.overObj) ≫ G.mulByNOver n = 1 := MonObj.one_comp _
-  rw [h1] at h
-  exact congrArg CommaMorphism.left h
 
 /-- **The actual inclusion `G[m] ⟶ G[m']` for `m ∣ m'`.** -/
 def torsionMap {m m' : ℕ} (h : m ∣ m') : G.torsionCarrier m ⟶ G.torsionCarrier m' :=

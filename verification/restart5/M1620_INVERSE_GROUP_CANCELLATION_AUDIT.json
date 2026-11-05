@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-04T17:47:38.379417+00:00",
+  "status": "named exit1: redundant rfl after closed goal and local inverse-hom inference failure; no acceptance",
+  "old_source_sha256": "dce90a61c5f96ff385caf1cf1529db3ae0c6d0b424932d73f9b4c7e24587ed45",
+  "repair_source_sha256": "2cabb1520a8aed078b75afa2b163b89a21c68c0a2b3623352eeaa9b099c43cee",
+  "edit": "remove redundant rfl; derive inverse group compatibility explicitly by cancellation through already proven monomorphic group inclusion and exact inverse readback",
+  "consumer_changed": false,
+  "caps_changed": false,
+  "repair_execution": "unexecuted",
+  "accepted": "M1619/cache575"
+}

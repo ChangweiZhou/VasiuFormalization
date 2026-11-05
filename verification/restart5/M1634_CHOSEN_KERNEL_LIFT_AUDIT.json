@@ -1,0 +1,41 @@
+{
+  "status": "UNCOMPILED_PROOF_ONLY_REPAIR",
+  "reason": "ExistsUnique was eliminated by obtain into the data subtype required by PullbackCone.isLimitAux'. Select its witness once with Classical.choose and retain both choose_spec conjuncts.",
+  "changes": "One proof-local obtain replaced by have hex, let l := Classical.choose hex, and the two choose_spec projections. All theorem statements, actions, universes, subsequent proof steps and consumer/probe unchanged.",
+  "original_source_sha256": "640cf62c90bcad60300dd57e497ad2601d4a7ea0ef21c978bb935caf7adb64a9",
+  "candidate_source_sha256": "8c0be3dc529a7f9b8fb9ec9ed2b18fe44808dec49a05e275439c7e1d4c2f7132",
+  "production_untouched": true,
+  "compiler_run": false,
+  "failure_preserved": true,
+  "files": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnitySheafKernelDiagramBeforeChosenLiftRepair.lean",
+      "sha256": "640cf62c90bcad60300dd57e497ad2601d4a7ea0ef21c978bb935caf7adb64a9"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnitySheafKernelDiagram.lean",
+      "sha256": "8c0be3dc529a7f9b8fb9ec9ed2b18fe44808dec49a05e275439c7e1d4c2f7132"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnitySheafKernelDiagramChosenLiftRepair.diff",
+      "sha256": "a4cc7688ebdb439e776f97c810becd28b3d0b621ce696c6338c98014ac822dee"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnitySheafKernelDiagramOriginalTypeConsumer.lean",
+      "sha256": "45ab218d4ddf3fad6142eb11cbdead436a7b070eb46e0bac0f7e8503a2caf6a4"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnitySheafKernelDiagramIndependent.lean",
+      "sha256": "eed08fc0ed9a5e5e852669d61e804d8ea941b11be5033feb094c5b26abe47a0b"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T191039Z-KernelLiftPropElimination/RequestProject.Reuse.RootsOfUnitySheafKernelDiagram.log",
+      "sha256": "16186a7306f08c50796cd2283c521df8adc96dfbcb96c3ef8caa2881aeeef887"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T191039Z-KernelLiftPropElimination/RequestProject.Reuse.RootsOfUnitySheafKernelDiagram.json",
+      "sha256": "38e58c9f8ee834af7dc078ad1ebd25213a091f1c136483600d0c3c274e72c26f"
+    }
+  ],
+  "scope": "Same actual scheme kernel pullback, transported Type-sheaf pullback with terminal corner and epi, plus unique lift. No categorical CommGrp kernel or group-sheaf exactness assertion."
+}

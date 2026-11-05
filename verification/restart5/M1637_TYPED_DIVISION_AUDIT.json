@@ -1,0 +1,39 @@
+{
+  "status": "UNCOMPILED_PROOF_ONLY_REPAIR",
+  "compiler_run": false,
+  "production_edits": false,
+  "change": "After GrpObj.div_comp and hxy' rewrites, use exact div_self' (y \u226b q), the installed Group identity (Algebra/Group/Defs.lean:1198), rather than div_self from division-with-zero APIs.",
+  "original_source_sha256": "437f209e8ead0ba41dcd5b7bf5242627cc3998b3191358f178839fa472765de3",
+  "candidate_source_sha256": "a315b629a9c16f902dcc593a1f4605ebf2b4ce32b5b70243ff97796f8c6d5d9f",
+  "unchanged": "All statements/actions/universes, consumer/probe and other proof lines.",
+  "files": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnitySheafQuotientDescentBeforeTypedDivisionRepair.lean",
+      "sha256": "437f209e8ead0ba41dcd5b7bf5242627cc3998b3191358f178839fa472765de3"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnitySheafQuotientDescent.lean",
+      "sha256": "a315b629a9c16f902dcc593a1f4605ebf2b4ce32b5b70243ff97796f8c6d5d9f"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnitySheafQuotientDescentTypedDivisionRepair.diff",
+      "sha256": "c207158da9b7073b78ad6b781b3cfda8ca0b429a60c104d10187d030153b0621"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnitySheafQuotientDescentOriginalTypeConsumer.lean",
+      "sha256": "b62a42ca02a98081c3ea9ebecc7fb2b8d0f9c3fc2b5673f49f4c501e7c1b0a50"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnitySheafQuotientDescentIndependent.lean",
+      "sha256": "79443c1398e668b97a6cbd60a33f6135301abd9874552b1b7e3277f574a56570"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T193954Z-M1637TypedDivisionCancellation/RequestProject.Reuse.RootsOfUnitySheafQuotientDescent.log",
+      "sha256": "0b7602a62a1cb1b36a913d2ee0089c9cdea38717f877b1042f505eed9803e38a"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T193954Z-M1637TypedDivisionCancellation/RequestProject.Reuse.RootsOfUnitySheafQuotientDescent.json",
+      "sha256": "fd7571dea060b60d517aeaa162f43d90dc9e02a4e669d562b2737186625a542c"
+    }
+  ]
+}

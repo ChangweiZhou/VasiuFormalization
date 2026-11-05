@@ -1,0 +1,258 @@
+{
+  "milestone": "M1626",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPowerRootEquiv.lean",
+  "source_sha256": "65b1c99487fd80285ef531f06d383e3e5f7472e0201a895d0f945ecf89ffbdf0",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPowerRootEquiv.json",
+      "receipt_sha256": "2afaab509435d707844366b34093315abdf1afadfdb96566546e932e39b232ea",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPowerRootEquiv.lean",
+      "source_sha256": "65b1c99487fd80285ef531f06d383e3e5f7472e0201a895d0f945ecf89ffbdf0",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPowerRootEquiv.log",
+      "log_sha256": "a99ebde8cb3c13bf25a9ceebecc5d7476aebc5a08fa445c6547588bfc2852288",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:17:10.619882+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerRootEquiv.olean",
+          "bytes": 181112,
+          "sha256": "7ca61c2a8f0a7514b7d08194419b99b5e6ddeedf35d579fe684ea09122fec3b9"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityPowerRootCover": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerRootCover.olean",
+            "bytes": 181192,
+            "sha256": "07efbae6a813762c5cf393e08e3729fbf277e6ab82d66fe5598aeb84e5367ab6"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerRootEquiv.olean",
+        "RequestProject/Reuse/RootsOfUnityPowerRootEquiv.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-root-equiv-independent-20261104T181710Z.json",
+      "receipt_sha256": "70c10a3de181f8f95871b214402db0df918b135a4cf58ebd79bed1a1f554f936",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerRootEquivIndependent.lean",
+      "source_sha256": "5ff54fa97860a24d0138e65146ad74c9bed0dadd141e8db748611904ee8e901c",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-root-equiv-independent-20261104T181710Z.log",
+      "log_sha256": "b7fd2ea85f899325425291952cd56d436665c657cb7f249ae176b12731ee8016",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:17:14.318684+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerRootEquivIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-root-equiv-original-consumer-20261104T181714Z.json",
+      "receipt_sha256": "c8462c640c9fc122cd110ba4eda947255be73c7b1f12af28df148f1ff2fea8d2",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerRootEquivOriginalTypeConsumer.lean",
+      "source_sha256": "3eeb657c970ae349b9aa3445d99c2e6fed785a90bfc0c36c3a77216877a0925a",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-root-equiv-original-consumer-20261104T181714Z.log",
+      "log_sha256": "c084a255f25e4b2b1802539ed40fcbf392d4242d4c4d4c6e33f38dda3e9c23d7",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:17:16.541107+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerRootEquivOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityPowerRootDesc",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerRootDesc_root",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerRootDesc_algebraMap",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerRootDesc_comp_lift",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerRootLift_comp_desc",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerRootEquiv",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerRootEquiv_root",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerRootEquiv_symm_root",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerAlgebra",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerRootRelativeEquiv",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerRootRelativeEquiv_underlying",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerRootRelativeEquiv_root",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerRootEquivIndependent.lean",
+  "probe_sha256": "5ff54fa97860a24d0138e65146ad74c9bed0dadd141e8db748611904ee8e901c",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerRootEquivOriginalTypeConsumer.lean",
+  "consumer_sha256": "3eeb657c970ae349b9aa3445d99c2e6fed785a90bfc0c36c3a77216877a0925a",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Twelve full-type examples exactly cover every declaration, including both inverse laws, both coordinate directions, coefficient readback, relative action and underlying equivalence equality.",
+  "inputs": "Arbitrary commutative R in universe u; arbitrary natural m,n. No nonzero, Nontrivial, invertibility, field or domain premise.",
+  "construction": "Explicit descending map substitutes root_mn for relative root and the actual power map on coefficients. Existing cover lift is its inverse: one composition checked on absolute root, the other on both coefficient algebra and relative root. AlgEquiv.ofAlgHom packages these literal maps.",
+  "relative_action": "rootsUnityPowerAlgebra is exactly the actual power-coordinate RingHom.toAlgebra. Coefficient readback upgrades the same RingEquiv to an algebra equivalence over rootsUnityAlgebra R n; underlying equality is rfl. No arbitrary transported scalar action.",
+  "repair": {
+    "audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1626_COEFFICIENT_COERCION_AUDIT.json",
+    "audit_sha256": "7a5f0e327f2a37cbc3b1e280273241be5b79c1f2ea3ab7675e0ad1448b038768",
+    "old_source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T181557Z-RootCoverCoefficientCoercion/RootsOfUnityPowerRootEquiv.lean",
+    "old_source_sha256": "3685c265defb8a3bb8c6f148746d68743e634cdf73258ecc568fa7bea043029d",
+    "exact_reversal_verified": true,
+    "changes": "Only evaluate polynomial coefficients, explicitly change identical RingHom/AlgHom coercion application, then apply the existing root readback and sub_self. Statement/action/universe/consumer/caps unchanged.",
+    "historical_status": "Initial named failure retained; audit proposed status is provenance, fresh three gates establish acceptance."
+  },
+  "boundary": "Actual absolute and relative algebra equivalence. Does not itself assert faithful flatness, spectrum surjectivity, fppf power-map property or group compatibility.",
+  "universe": "One arbitrary common universe u; twelve declarations standard three axioms.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Fresh source-bound named/independent/full-consumer terminal-zero receipts; exact source/probe/consumer/log/compiler/output/direct-dependency hashes verified. No compilation or accepted source edits."
+}

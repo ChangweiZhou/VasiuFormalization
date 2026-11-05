@@ -1,0 +1,10 @@
+import RequestProject.Reuse.IdealNormalSubmoduleMap
+set_option pp.universes true
+#check @VasiuICM.idealNormalSubmoduleMap
+#print axioms VasiuICM.idealNormalSubmoduleMap
+#check @VasiuICM.idealNormalSubmoduleMap_coe
+#print axioms VasiuICM.idealNormalSubmoduleMap_coe
+#check @VasiuICM.idealNormalSubmoduleMap_coordinate
+#print axioms VasiuICM.idealNormalSubmoduleMap_coordinate
+#check @VasiuICM.idealNormalSubmoduleMap_divided
+#print axioms VasiuICM.idealNormalSubmoduleMap_divided

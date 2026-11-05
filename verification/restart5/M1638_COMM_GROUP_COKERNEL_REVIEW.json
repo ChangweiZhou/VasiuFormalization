@@ -1,0 +1,418 @@
+{
+  "milestone": "M1638",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityCommGroupCokernel.lean",
+  "source_sha256": "958cd07e3f05eb3eb4f1ba8d8d2ababe9e48a33561b088fd6a7365991d1b9664",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityCommGroupCokernel.json",
+      "receipt_sha256": "93feaec95373ba807515ea0cdbc20db34c05159561df82ea1ac2c98183647019",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityCommGroupCokernel.lean",
+      "source_sha256": "958cd07e3f05eb3eb4f1ba8d8d2ababe9e48a33561b088fd6a7365991d1b9664",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityCommGroupCokernel.log",
+      "log_sha256": "46d9b8c4363f9ed74f4a9694aa04c05c97b454e77bbc011b02a1506dfca7fd36",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T19:47:43.738535+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityCommGroupCokernel.olean",
+          "bytes": 191232,
+          "sha256": "19a05cbc5addc7496b93c53e286bda36348df65c0992bd4ab76f68eefc046131"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnitySheafQuotientDescent": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnitySheafQuotientDescent.olean",
+            "bytes": 206400,
+            "sha256": "43a0b65b0e32b82e772fe39afd260a1f4ab451efe3aff1975402df500b7e26a3"
+          }
+        ],
+        "Mathlib.CategoryTheory.Sites.CartesianClosed": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianClosed.ilean",
+            "bytes": 4265,
+            "sha256": "ecb0a2042a50d4b39f335f1d129a7403770a4b197bd6da3d1040258cc75c300f"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianClosed.ilean.hash",
+            "bytes": 16,
+            "sha256": "1a733f753dc8a51e6922a9fe928a0e04b39d90ffed13d949661b5cf000814a8f"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianClosed.ir",
+            "bytes": 1600,
+            "sha256": "4c25e99e5fd50813469e72eaac373e77605f545a3d44b8d34b733231c7d1f51e"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianClosed.ir.hash",
+            "bytes": 16,
+            "sha256": "9ed8f8cb16b3a5123f6484364ca847537bbae4389ffd43ae3249880181aa4f35"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianClosed.olean",
+            "bytes": 86392,
+            "sha256": "6da0176344b4beaaf0d25ae6e169291650ebdbe4d09d824de75de85048d777d4"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianClosed.olean.hash",
+            "bytes": 16,
+            "sha256": "3f0f4ca234c10e43c1a9139f033b3e2bc585b30118c57a3bd5f8055f50a47bc0"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianClosed.olean.private",
+            "bytes": 12616,
+            "sha256": "ea767379c750a0d991e0077ab4d6ea4a0ae3fbb6f45052f8588a6e46cc9b3e44"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianClosed.olean.private.hash",
+            "bytes": 16,
+            "sha256": "fe755bf2d9e0f27ec877821551ad5da593379d439d584acf2d28553bd90471b1"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianClosed.olean.server",
+            "bytes": 2832,
+            "sha256": "83cc1bfb85209dea5c6db36ea5c36b8c2fe9c0e190d2ab31fa95238a00e27fd8"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianClosed.olean.server.hash",
+            "bytes": 16,
+            "sha256": "d88fefed683d70548f225cc0d18d28aaea9e68bcc05881ef93085c78ae59da9c"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianClosed.trace",
+            "bytes": 247,
+            "sha256": "c556f2d1a5997810f4389fb534dd3cc33b5b51559c34f38f9c73f2d6a1e1bf84"
+          }
+        ],
+        "Mathlib.CategoryTheory.Monoidal.Closed.FunctorToTypes": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.ilean",
+            "bytes": 6606,
+            "sha256": "3a74d7c2779820512672f623aeb72bb1016edc90f11e60dbe37c2944402c7a47"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.ilean.hash",
+            "bytes": 16,
+            "sha256": "3a06d9aac21e53acfbae3dfc1251101ba60a9919a019f47c0711b0b34a39b889"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.ir",
+            "bytes": 17984,
+            "sha256": "ff5c50cfee301e5625a77b4d9400dcc36f1e382d7b9ee1707c8543c1de0967e2"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.ir.hash",
+            "bytes": 16,
+            "sha256": "f92a5c5ca2a547d5812b9082f9ebbea84f4bf370fd9e9dd202f49956ebcc2148"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.olean",
+            "bytes": 183488,
+            "sha256": "bad595a8cf4ea40a79e6b172e7855b8339dc153d8fb830463c05bb2ec38c71aa"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.olean.hash",
+            "bytes": 16,
+            "sha256": "ba9ecec16e2efc50ed801ae0def48fc754a4d0cebf0d7d27469a5d23ad5cea64"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.olean.private",
+            "bytes": 125168,
+            "sha256": "71618e7770760989e4b92dd3734045babd8b9470c3cfa826477035908476bbb1"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.olean.private.hash",
+            "bytes": 16,
+            "sha256": "2c00d22fa115bcc47c462bb0bb35b902c74bbf6eab322f5fc9cbc6dca601b97a"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.olean.server",
+            "bytes": 5240,
+            "sha256": "3602195719892bd0e37208e6a37b8845c8ffc38393cce2c8bf84585942fb3e15"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.olean.server.hash",
+            "bytes": 16,
+            "sha256": "cf4a53c6eccfc4ca208ba203f6104916cd9369f8fdaac3a687ee1a6022b7e172"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.trace",
+            "bytes": 247,
+            "sha256": "08c1913d94d09728d25fb77834cc97cc494905dbb15b43a1dfebee11347177db"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityCommGroupCokernel.olean",
+        "RequestProject/Reuse/RootsOfUnityCommGroupCokernel.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-comm-group-cokernel-independent-20261104T194743Z.json",
+      "receipt_sha256": "9cf74609b6f24c7f6785ad91616ed8781f3a325859b4be0b2176f8f0e4ee0604",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityCommGroupCokernelIndependent.lean",
+      "source_sha256": "d7e870f137761bfaba2e0a82fbcab142857f9ddc8be197c4b66bcd5e46b1f000",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-comm-group-cokernel-independent-20261104T194743Z.log",
+      "log_sha256": "232acf20d97c3290d5044d4aea1a0bff00ec481baa4dda702f1bd712475c0653",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T19:47:52.496851+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityCommGroupCokernelIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-comm-group-cokernel-original-consumer-20261104T194752Z.json",
+      "receipt_sha256": "397bea4636c3434367ad0c81e97dcea458020b38187df468d699954968e9661d",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityCommGroupCokernelOriginalTypeConsumer.lean",
+      "source_sha256": "72fd399fc302ebba0efc46b9f3c72e1e66b8435bf8a1e3970476f2cfbb5a9c8c",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-comm-group-cokernel-original-consumer-20261104T194752Z.log",
+      "log_sha256": "eb88adb01407e150a944026a9dcb63d8e9e234caacf0373eb5f6f38f87a7ffba",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T19:47:54.462026+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityCommGroupCokernelOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityPowerSheaf_tensor_epi",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnitySheafQuotientDesc_isMonHom",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityCommGroupQuotient_existsUnique_desc",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityCommGroupCokernelCofork",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityCommGroupCokernelIsColimit",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityCommGroupCokernelCofork_\u03c0",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityCommGroupCokernelIndependent.lean",
+  "probe_sha256": "d7e870f137761bfaba2e0a82fbcab142857f9ddc8be197c4b66bcd5e46b1f000",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityCommGroupCokernelOriginalTypeConsumer.lean",
+  "consumer_sha256": "72fd399fc302ebba0efc46b9f3c72e1e66b8435bf8a1e3970476f2cfbb5a9c8c",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Six full original examples covering tensor epi, compatibility, full unique group descent, cofork, IsColimit and literal arrow readback.",
+  "inputs": "Arbitrary commutative R/common universe u and nonzero natural m,n. Compatibility theorem takes an actual underlying descent equation q composed d=e; existence theorem instead takes only a group map e killing the actual inclusion and derives d and its compatibility. Cokernel theorem has no additional input premise.",
+  "tensor_epi": "Existing presheaf/sheaf closedness on the unchanged Type(u+1) category makes tensorLeft preserve epis. Canonical braiding gives tensorRight preservation; factorization q tensor q=(q whisker G) composed (H whisker q) derives product epi from the established underlying q epi.",
+  "group_descent": "Unit compatibility follows from q and e unit laws and the descent equation. Multiplication compatibility follows by cancellation of the derived q tensor q epi. Underlying M1637 descent is bundled on the original group carriers; uniqueness follows by the same power epi.",
+  "cokernel": "CokernelCofork.of\u03c0 uses the literal existing power map and M1636 zero composition. Its IsColimit is derived from unique internal-group descent, not assumed. Arrow readback is rfl; same inclusion, power, group law, opt-in zero and site retained.",
+  "repair": {
+    "audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1638_CLOSED_UNIVERSE_AUDIT.json",
+    "audit_sha256": "b2cd2d1705c33dc70fab3436b363ad915376a5104da8dc733025da601b3b3b59",
+    "old_source_sha256": "e31e0d41ed3520e91dc56b816c6909dfe87c8f41eaddc92b34f9850702cab469",
+    "exact_reversal_verified": true,
+    "description": "Only two proof-local existing MonoidalClosed witnesses inserted. Auxiliary FunctorToTypes parameter set to 0; public coefficient universe u and sheaf Type(u+1) unchanged. All other bytes including consumer/probe unchanged.",
+    "failed_evidence": [
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T194549Z-M1638ClosedUniverseWitness/RequestProject.Reuse.RootsOfUnityCommGroupCokernel.log",
+        "sha256": "761e7d76b14691ffc64cfd773a6da0544c39f9853a4bace3fe08414514623647"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T194549Z-M1638ClosedUniverseWitness/RequestProject.Reuse.RootsOfUnityCommGroupCokernel.json",
+        "sha256": "e81140d591caeff64d390be9ff4855a2fd7fdb947a3f2eeba5a7ca51c437b7b8"
+      }
+    ]
+  },
+  "official_restoration": {
+    "audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/SHEAF_CLOSED_OFFICIAL_RESTORATION.json",
+    "audit_sha256": "50cb23f395834ad65fb0917ab192ec4379940a280b93885e6613729bca830eb6",
+    "eight_archive_members_bytes_sha256_independently_verified": true,
+    "entries": {
+      "Mathlib.CategoryTheory.Monoidal.Closed.FunctorToTypes": {
+        "archive": "/workspace/scratch/cbb599bc73b9/arith-recovery-20261008T0033/cache-quarantine/official-lean428-remaining-cache-5546-20261006.zip",
+        "base_is_mathlib": true,
+        "base_prefix": ".",
+        "bytes": 26528,
+        "cache_name": "a609af8d8edd9719.ltar",
+        "header_content_hash_le_hex": "bc2ff488ee6c6d3a",
+        "ltr_format": "LTR3",
+        "member": "arith-restart-20261006T1635/cache-controls/cache-downloads/a609af8d8edd9719.ltar",
+        "sha256": "159623211e2504961d3d3510d682a4aba5f8dd4ffba807cdf40ba18f40e91e40",
+        "trace": "./.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Closed/FunctorToTypes.trace"
+      },
+      "Mathlib.CategoryTheory.Functor.FunctorHom": {
+        "archive": "/workspace/scratch/cbb599bc73b9/arith-recovery-20261008T0033/cache-quarantine/official-lean428-remaining-cache-5546-20261006.zip",
+        "base_is_mathlib": true,
+        "base_prefix": ".",
+        "bytes": 64205,
+        "cache_name": "f4d753b6dc8afc70.ltar",
+        "header_content_hash_le_hex": "0e3086ef725d9bdd",
+        "ltr_format": "LTR3",
+        "member": "arith-restart-20261006T1635/cache-controls/cache-downloads/f4d753b6dc8afc70.ltar",
+        "sha256": "05d8a812b36c5efbe2fd2ca3a6973a2861267096f2f40017d0214dc5ca4b09fe",
+        "trace": "./.lake/build/lib/lean/Mathlib/CategoryTheory/Functor/FunctorHom.trace"
+      },
+      "Mathlib.CategoryTheory.Enriched.Basic": {
+        "archive": "/workspace/scratch/cbb599bc73b9/arith-recovery-20261008T0033/cache-quarantine/official-lean428-remaining-cache-5546-20261006.zip",
+        "base_is_mathlib": true,
+        "base_prefix": ".",
+        "bytes": 131282,
+        "cache_name": "7202cef7876e008c.ltar",
+        "header_content_hash_le_hex": "7c1747cc877cc38c",
+        "ltr_format": "LTR3",
+        "member": "arith-restart-20261006T1635/cache-controls/cache-downloads/7202cef7876e008c.ltar",
+        "sha256": "bc414d12fbd016042faff269cb97f9c0c6f332e73b30f4dc29d35651f58f6aab",
+        "trace": "./.lake/build/lib/lean/Mathlib/CategoryTheory/Enriched/Basic.trace"
+      },
+      "Mathlib.CategoryTheory.Monoidal.Center": {
+        "archive": "/workspace/scratch/cbb599bc73b9/arith-recovery-20261008T0033/cache-quarantine/official-lean428-remaining-cache-5546-20261006.zip",
+        "base_is_mathlib": true,
+        "base_prefix": ".",
+        "bytes": 108433,
+        "cache_name": "49786d4bd29c5ec4.ltar",
+        "header_content_hash_le_hex": "c8fd01318cfec448",
+        "ltr_format": "LTR3",
+        "member": "arith-restart-20261006T1635/cache-controls/cache-downloads/49786d4bd29c5ec4.ltar",
+        "sha256": "8b56e0b05b9e8a23c06e541ac68cd535ec1eb6e990de28d0e774dcb9880ffc3d",
+        "trace": "./.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Center.trace"
+      },
+      "Mathlib.CategoryTheory.Monoidal.Types.Coyoneda": {
+        "archive": "/workspace/scratch/cbb599bc73b9/arith-recovery-20261008T0033/cache-quarantine/official-lean428-remaining-cache-5546-20261006.zip",
+        "base_is_mathlib": true,
+        "base_prefix": ".",
+        "bytes": 16178,
+        "cache_name": "a3f3379f68ef4f7a.ltar",
+        "header_content_hash_le_hex": "49baeabfc2145db4",
+        "ltr_format": "LTR3",
+        "member": "arith-restart-20261006T1635/cache-controls/cache-downloads/a3f3379f68ef4f7a.ltar",
+        "sha256": "1954d28e27cb9014b45731e905af67d5eec92a6e1c2969de6bdd50fd16d7d221",
+        "trace": "./.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Types/Coyoneda.trace"
+      },
+      "Mathlib.CategoryTheory.Sites.CartesianClosed": {
+        "archive": "/workspace/scratch/cbb599bc73b9/arith-recovery-20261008T0033/cache-quarantine/official-lean428-remaining-cache-5546-20261006.zip",
+        "base_is_mathlib": true,
+        "base_prefix": ".",
+        "bytes": 9313,
+        "cache_name": "4a33dc191ffee518.ltar",
+        "header_content_hash_le_hex": "eb66b6687e196cce",
+        "ltr_format": "LTR3",
+        "member": "arith-restart-20261006T1635/cache-controls/cache-downloads/4a33dc191ffee518.ltar",
+        "sha256": "f0c110ea2b03241a10383a5c52aba8e3d0362b312a675ad1631bd265ebcef726",
+        "trace": "./.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianClosed.trace"
+      },
+      "Mathlib.CategoryTheory.Monoidal.Closed.Ideal": {
+        "archive": "/workspace/scratch/cbb599bc73b9/arith-recovery-20261008T0033/cache-quarantine/official-lean428-remaining-cache-5546-20261006.zip",
+        "base_is_mathlib": true,
+        "base_prefix": ".",
+        "bytes": 38297,
+        "cache_name": "c642f9e1d35c979b.ltar",
+        "header_content_hash_le_hex": "46814b2d43507f4f",
+        "ltr_format": "LTR3",
+        "member": "arith-restart-20261006T1635/cache-controls/cache-downloads/c642f9e1d35c979b.ltar",
+        "sha256": "0aa74bc05f5575ce041563fcb1852192e96df5c2d561e321b421e8a3cae9ac2e",
+        "trace": "./.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Closed/Ideal.trace"
+      },
+      "Mathlib.CategoryTheory.Subterminal": {
+        "archive": "/workspace/scratch/cbb599bc73b9/arith-recovery-20261008T0033/cache-quarantine/official-lean428-remaining-cache-5546-20261006.zip",
+        "base_is_mathlib": true,
+        "base_prefix": ".",
+        "bytes": 20725,
+        "cache_name": "ea212dbfb49b30e8.ltar",
+        "header_content_hash_le_hex": "4a22dba96f95eb79",
+        "ltr_format": "LTR3",
+        "member": "arith-restart-20261006T1635/cache-controls/cache-downloads/ea212dbfb49b30e8.ltar",
+        "sha256": "6ed44d17562d9ddb255b4fb2ae69136022fcab9277c1cc29ccd8fdc352586231",
+        "trace": "./.lake/build/lib/lean/Mathlib/CategoryTheory/Subterminal.trace"
+      }
+    }
+  },
+  "universe_axioms": "Six independently inventoried declarations, each one arbitrary common universe and exactly standard propext/Classical.choice/Quot.sound.",
+  "boundary": "Actual internal commutative-group categorical cokernel proved, complementing M1636 kernel. No bundled ShortComplex.ShortExact or homology assertion, general group realization or group/window association claimed here.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Fresh named/independent/full-consumer terminal-zero gates; production/TA equality and source/log/compiler/output/all receipt-listed direct dependency hashes verified. No compilation or accepted source edits."
+}

@@ -1,0 +1,291 @@
+{
+  "milestone": "M1639",
+  "status": "PASS_ALL_FOUR_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPowerTransitionNaturality.lean",
+  "source_sha256": "f449122bbfde6bf5b761d9ef60bd85dfc62482ed383d350686faa1519c12cb27",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPowerTransitionNaturality.json",
+      "receipt_sha256": "a56e17ff3c577328f6a97c593958d5f058fd3c97cdcd82a4ba0533ffdd2767d6",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPowerTransitionNaturality.lean",
+      "source_sha256": "f449122bbfde6bf5b761d9ef60bd85dfc62482ed383d350686faa1519c12cb27",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPowerTransitionNaturality.log",
+      "log_sha256": "3ae476000e7bd399fdbca1a84f6e843c8bf8769fed7568d6e86070522446d367",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T20:04:27.309420+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerTransitionNaturality.olean",
+          "bytes": 240920,
+          "sha256": "3baef3ff555b6ade192aea4b8e60696a147de41d4bad3a4834ebe47d1a90ffab"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityPowerCommGroupSheaf": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerCommGroupSheaf.olean",
+            "bytes": 109128,
+            "sha256": "c369f74342de87059bac9ede5300e7551e0b68d716e1aec91da20ac86e59ba51"
+          }
+        ],
+        "RequestProject.Reuse.RootsOfUnityPrimePowerTower": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPrimePowerTower.olean",
+            "bytes": 122744,
+            "sha256": "70b6db831bfecd6da6246b95e3746ed5838b2d965671b762f1d2884668fcb752"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerTransitionNaturality.olean",
+        "RequestProject/Reuse/RootsOfUnityPowerTransitionNaturality.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-independent-20261104T200427Z.json",
+      "receipt_sha256": "9aa678e0428d0dc16bbcab8e0d1afe29d10c12b072ad6b06554de065e0ee0e20",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturalityIndependent.lean",
+      "source_sha256": "4250c712e1408135b7717aeee841e964374178b7a0368ad915b26ea67f8fc30a",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-independent-20261104T200427Z.log",
+      "log_sha256": "eaf51ec17db4f3432529d2ee9a52a8ec9ead144473cbd071221baf5ecccd6405",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T20:04:34.915548+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturalityIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-original-consumer-20261104T200434Z.json",
+      "receipt_sha256": "0284cabc96578d70acb29a29f262ca45d92ef2a8c486d47b4ecec339de198dd6",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturalityOriginalTypeConsumer.lean",
+      "source_sha256": "f6c1903318ebcbaf73600385f307149f1c2d074864fb0b93f01638c0d5c6b41e",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-original-consumer-20261104T200434Z.log",
+      "log_sha256": "fde2936aa2b066363511cd6130bcf05bcdec34096765ba453d3c45294f27dc47",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T20:04:37.064642+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturalityOriginalTypeConsumer.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-action-readback-20261104T200437Z.json",
+      "receipt_sha256": "a35cc37d137d617e245aae9c878c013e881fcfac12dd9a45244ffcd422b7df40",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturalityActionReadbackConsumer.lean",
+      "source_sha256": "552969740ef7cbff4a25504b49fa14d02167d4200ee357ffda7a1ed6b58000c7",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-action-readback-20261104T200437Z.log",
+      "log_sha256": "f2484788a9a8c8940e2a08d9f95f20331c63651ec68e5142ff1e21ee6d727ee1",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T20:04:39.072449+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturalityActionReadbackConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityPowerAlgHom_inclusion_naturality",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerMapOver_inclusion_naturality",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerSheaf_inclusion_naturality",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerDown",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerDown_isMonHom",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerDown_transition",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerDown_point_value",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturalityIndependent.lean",
+  "probe_sha256": "4250c712e1408135b7717aeee841e964374178b7a0368ad915b26ea67f8fc30a",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturalityOriginalTypeConsumer.lean",
+  "consumer_sha256": "f6c1903318ebcbaf73600385f307149f1c2d074864fb0b93f01638c0d5c6b41e",
+  "consumer_unchanged": true,
+  "action_consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturalityActionReadbackConsumer.lean",
+  "action_consumer_sha256": "552969740ef7cbff4a25504b49fa14d02167d4200ee357ffda7a1ed6b58000c7",
+  "original_six_signatures_byte_identical": true,
+  "inputs": "Arbitrary commutative R/common universe u. Coordinate naturality accepts any m and a divisibility a|b. Over/sheaf naturality requires the corresponding nonzero exponents. Concrete tower only requires nonzero p, not primality.",
+  "construction": "Coordinate power/inclusion naturality follows on the actual root generator; Over naturality follows on actual represented points; the fixed sheafification preserves that same square. Downward map on the existing prime-power tower is the literal pth-power morphism transported along pow_succ-prime, preserving original stage group structures and commuting with actual upward transitions.",
+  "private_helpers": {
+    "names": [
+      "rootsUnityPowerOverTransport",
+      "rootsUnityPowerOverTransport_self",
+      "rootsUnityPowerOverTransport_point_value",
+      "rootsUnityPowerOverTransport_isMonHom",
+      "rootsUnityPowerOverTransport_naturality"
+    ],
+    "count": 5,
+    "method": "Equality elimination only: substitute source exponent equality and apply the existing literal power map, point readback, group compatibility and naturality. Reflexive transport equality is rfl. No metadata tag, additional premise, alternate group structure or axiom.",
+    "inventory_boundary": "Five private declarations checked within successful named module; public dependency axioms checked independently. They were not separately named in the independent probe."
+  },
+  "literal_action": "New arbitrary Over-test-scheme readback proves precisely pth power on the represented unit value, with a separate successful full-type consumer. This certifies the intended operation rather than treating arbitrary transported arrows as interchangeable.",
+  "repair": {
+    "audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1639_TYPED_TOWER_TRANSPORT_AUDIT.json",
+    "audit_sha256": "cc833908f651063f323f18b8e2a1a11807d9cbe976e8195998324e5395b1386f",
+    "old_source_sha256": "70a95572fadfbdbe96ffa253b109640bf81a5faba0f6a437d1e9b50dcf5700f3",
+    "original_six_signatures_unchanged": true,
+    "diagnostics": [
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-no-output-20261104T195552Z.json",
+        "sha256": "167eab0ed294913bdebf42793f072ae1dc0bb0bc56c5cbd37d1d07987ae12d59",
+        "exit_code": 124,
+        "source_sha256": "70a95572fadfbdbe96ffa253b109640bf81a5faba0f6a437d1e9b50dcf5700f3",
+        "finish_utc": "2026-11-04T19:58:53.086181+00:00"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-prefix60-20261104T200031Z.json",
+        "sha256": "eb554d04d7510b55b59f01ccd4ee0960fba66576b211e4abb60bb9f45b290c14",
+        "exit_code": 1,
+        "source_sha256": "696f70decc0efe616aa3fec92ad25c4329479f23068739d10855ae99ae69a738",
+        "finish_utc": "2026-11-04T20:00:34.582198+00:00"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-prefix47-20261104T200009Z.json",
+        "sha256": "84c14fbe53c7c6f48ec91acc1defa9d12548d6eb32c2454df329b100516a350e",
+        "exit_code": 0,
+        "source_sha256": "a5b4a9d923fba6b656f0f56b3c87c2202e39f7cb6f97a2484d1b41d4198aaa90",
+        "finish_utc": "2026-11-04T20:00:13.257672+00:00"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-prefix54-20261104T200021Z.json",
+        "sha256": "9e343f4baa49ce64a06589f8cfecc61bebae70b2c821ed8262a19ac2b17cfc23",
+        "exit_code": 0,
+        "source_sha256": "cd024b4eeb357670d93d45a0f971a245cce7ad58e6931984d3ebea478cdedd40",
+        "finish_utc": "2026-11-04T20:00:23.897291+00:00"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T195424Z-M1639NamedTimeout/RequestProject.Reuse.RootsOfUnityPowerTransitionNaturality.json",
+        "sha256": "96c2413202ad1c621a0edad81b21ac5eff511ba1d602f5d78f18aebde3acb34e",
+        "exit_code": 124,
+        "source_sha256": "70a95572fadfbdbe96ffa253b109640bf81a5faba0f6a437d1e9b50dcf5700f3",
+        "finish_utc": "2026-11-04T19:54:20.425655+00:00"
+      }
+    ],
+    "description": "Replaced simplifier-generated dependent equality transport by typed equality-elimination helpers. The original full consumer remains exact; probe only appends new action readback.",
+    "causal_limit": "Original named and unchanged no-output runs timed out; prefixes47/54 passed, prefix60 exposed a real IsMonHom transport mismatch. No claim that that error explains the full-run timeout."
+  },
+  "universe_axioms": "Seven public declarations independently checked at one arbitrary common universe with standard propext/Classical.choice/Quot.sound only.",
+  "boundary": "Literal finite-stage power/inclusion and tower transition compatibility. No colimit p-divisible group, global divisibility, rank/height or general group realization claim.",
+  "historical_stdout_note": {
+    "path": "/tmp/roots-power-transition.stdout",
+    "audit_sha256": "c5d5cf1bd42d22d48af26a3a97467bc7e175a80391cb5c731de1ec911f4b177d",
+    "current_sha256": "12e9fede2d9e5ea27bfe1e5d08f0c0587466b74f979190ce14cbd12969654ec0",
+    "interpretation": "Reused mutable stdout differs from pre-run audit. Historical quarantined named log/receipt and all other listed diagnostic evidence hashes still match; current acceptance relies on fresh source-bound receipts, not this reused stdout."
+  },
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "All four fresh terminal-zero receipts source/log/compiler/output/direct-dependency hashes verified. Current production equals TA. Original signatures and audit evidence verified without compiler or source edits."
+}

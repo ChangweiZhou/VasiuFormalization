@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T20:16:02.389265+00:00",
+  "status": "checked-local; coherent actual prime-power sheaf diagram; post-publication cutoff",
+  "parent_milestone": 1640,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.RootsOfUnityPrimePowerSheafDiagram"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RootsOfUnityPrimePowerSheafDiagram.lean",
+      "original_sha256": "e4b9ee0aaef045c4beeb8cca5636c2506c3817cf88cdc00d016f77e3049171e9"
+    },
+    {
+      "path": "verification/restart5/M1641_NATURALITY_BINDER_AUDIT.json",
+      "original_sha256": "254a3da5bf515fc66a0ce8f4da7b3010ce4c5368e0079a99d7e5923b6b7498b6"
+    },
+    {
+      "path": "verification/restart5/M1641_PRIME_POWER_SHEAF_DIAGRAM_REVIEW.json",
+      "original_sha256": "4b1fcf7bd81f2c85404aebb6214de9ddc44eb5a0ba7ec3baf1ae5ebcc96d6591"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1641.md",
+      "original_sha256": "0e0c47a7f525106df1fb2ac87fdec4e096a4fece9dd71d085d387f6ff48db5e8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityPrimePowerSheafDiagram.json",
+      "original_sha256": "bc2aef9d5bdfaf000d87a55ad228568aaaa033731cf90f3c998f02300c067148"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityPrimePowerSheafDiagram.log",
+      "original_sha256": "7a3bd4cd1608e817013eb4c1fa5af0f0117ca2001703099f12f08a02477d96f4"
+    },
+    {
+      "path": "verification/restart5/checks/roots-prime-power-sheaf-diagram-independent-20261104T201441Z.json",
+      "original_sha256": "a342147ab81aac23048925a8fb35d007ccde5bae0e865b4b51e510b7d1a9c8aa"
+    },
+    {
+      "path": "verification/restart5/checks/roots-prime-power-sheaf-diagram-independent-20261104T201441Z.log",
+      "original_sha256": "c9a1118938bd7c3917e6e44d8dc870dd02e2a66364d45f76cb82a8686b93d92f"
+    },
+    {
+      "path": "verification/restart5/checks/roots-prime-power-sheaf-diagram-original-consumer-20261104T201454Z.json",
+      "original_sha256": "c4ba98f3a1df5816f1f68257f51c708b4dd465d94064f1a57f151dda957c705e"
+    },
+    {
+      "path": "verification/restart5/checks/roots-prime-power-sheaf-diagram-original-consumer-20261104T201454Z.log",
+      "original_sha256": "970c2d46e5810a87c0e8ba381439a951244813151dacb55530c1162f64bb9f78"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityPrimePowerSheafDiagramIndependent.lean",
+      "original_sha256": "7c8b5bb455788c3244330d7254bf162751c399f157607f7cb858561648e1fb0f"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityPrimePowerSheafDiagramOriginalTypeConsumer.lean",
+      "original_sha256": "3b062c1f0d15cd2ddc2ff34ec196c3d4dce48884923f44185ac933266de5962e"
+    }
+  ]
+}

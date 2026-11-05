@@ -1,0 +1,12 @@
+import RequestProject.Reuse.WittCharPRestrictedLocalRing
+set_option pp.universes true
+#check @VasiuICM.wittTest_isUnit_iff_residue
+#print axioms VasiuICM.wittTest_isUnit_iff_residue
+#check @VasiuICM.wittTest_isLocalRing
+#print axioms VasiuICM.wittTest_isLocalRing
+#check @VasiuICM.wittCharPRestrictedResidue
+#print axioms VasiuICM.wittCharPRestrictedResidue
+#check @VasiuICM.wittCharPRestricted_isUnit_iff_residue
+#print axioms VasiuICM.wittCharPRestricted_isUnit_iff_residue
+#check @VasiuICM.wittCharPRestricted_isLocalRing
+#print axioms VasiuICM.wittCharPRestricted_isLocalRing

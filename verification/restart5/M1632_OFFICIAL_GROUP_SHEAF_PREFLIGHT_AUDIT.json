@@ -1,0 +1,10 @@
+{
+  "status": "wrapper preflight missing official dependency, no Lean invocation/named receipt; exact official artifacts restored, source unchanged and unexecuted",
+  "source_sha256": "5dbf0fff57b6ece002ed6b4668f9f02a33cfd95432537e024db5f71c070c0bab",
+  "restoration": "GROUP_SHEAF_OFFICIAL_RESTORATION.json",
+  "restored_modules": [
+    "Mathlib.CategoryTheory.Monoidal.CommGrp_",
+    "Mathlib.CategoryTheory.Sites.CartesianMonoidal"
+  ],
+  "no_statement_action_universe_cap_changes": true
+}

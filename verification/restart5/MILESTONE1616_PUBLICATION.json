@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T17:22:56.348444+00:00",
+  "status": "checked-local; relative affine global sections equivalence; post-publication cutoff",
+  "parent_milestone": 1615,
+  "parent_commit": "372ddec608979e1161607b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.RelativeAffineGlobalSectionsEquiv"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RelativeAffineGlobalSectionsEquiv.lean",
+      "original_sha256": "6d00d5645f922e5b6893d4ba754ce4f296b1986ce1830a7b3c61e47ec6a52b91"
+    },
+    {
+      "path": "verification/restart5/M1616_ADJUNCTION_PROJECTION_AUDIT.json",
+      "original_sha256": "a767beac582fd4dbb2d93522148eb7269507875820aa943665efc8897e7af4cb"
+    },
+    {
+      "path": "verification/restart5/M1616_RELATIVE_AFFINE_REVIEW.json",
+      "original_sha256": "087efe0b026c20bd9f65cb04ea3f92f25fc58f850879cc5095bbadb596da8fcc"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1616.md",
+      "original_sha256": "24199fabc1010026f0945d6b0396957c9317e8d6a73679b534ddf69d9184f52b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RelativeAffineGlobalSectionsEquiv.json",
+      "original_sha256": "db0bf83ea8d4a394b84409636272efb1e7c3019f11004f129da48bd89bb87153"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RelativeAffineGlobalSectionsEquiv.log",
+      "original_sha256": "b34ba664e9249f41d7683f9624fce781aea0ad1223cc39bcff79f17a2a28b809"
+    },
+    {
+      "path": "verification/restart5/checks/relative-affine-global-sections-independent-20261104T172126Z.json",
+      "original_sha256": "d1ab32cc1a73be1c420f66f1332e90bc4e7a337066c80ad33340352eca9da686"
+    },
+    {
+      "path": "verification/restart5/checks/relative-affine-global-sections-independent-20261104T172126Z.log",
+      "original_sha256": "2456dd09d8f042813a2b7e63d34cbee625b6f7177c5fd4802af2ef846587585c"
+    },
+    {
+      "path": "verification/restart5/checks/relative-affine-global-sections-original-consumer-20261104T172133Z.json",
+      "original_sha256": "13c1e21f16e89d88a25da46b20c42e36a82bb1665f7b26a6dbf8dad1dee4acdf"
+    },
+    {
+      "path": "verification/restart5/checks/relative-affine-global-sections-original-consumer-20261104T172133Z.log",
+      "original_sha256": "697aaee798a680f116ea50534866f7e9926b378ef5d4246f871750c5e052c1aa"
+    },
+    {
+      "path": "verification/restart5/probes/RelativeAffineGlobalSectionsEquivIndependent.lean",
+      "original_sha256": "c11833a130f6b3919043b2b24a17fb9d293c6569f80dd62d46ca86653d749af0"
+    },
+    {
+      "path": "verification/restart5/probes/RelativeAffineGlobalSectionsEquivOriginalTypeConsumer.lean",
+      "original_sha256": "471982d52af523cfa99024de52e695b2c0f17cb0f71303109c475bde7083bf44"
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "milestone": "M1629",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPowerLocalLift.lean",
+  "source_sha256": "57fc3a8b378373d4a848c69edde54927f1b4662c4a666b60c32ae5281ed4e0cf",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPowerLocalLift.json",
+      "receipt_sha256": "26c9f021ee0c75951683a5e5b1c70119f3bd1d32e7e5d9771058e70013a68e5c",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPowerLocalLift.lean",
+      "source_sha256": "57fc3a8b378373d4a848c69edde54927f1b4662c4a666b60c32ae5281ed4e0cf",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPowerLocalLift.log",
+      "log_sha256": "91e5abdc743bdb66afe23f5b774ca6aa473a715471a75aacaac100495f602f3f",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:33:27.522467+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerLocalLift.olean",
+          "bytes": 144648,
+          "sha256": "1b8fd0d97baf36f0420c18652245d3a1fc44da496a301bc0ad9e18a1b973c69b"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityPowerGroupMorphism": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerGroupMorphism.olean",
+            "bytes": 216176,
+            "sha256": "bb5f83a094c0f985ca8f3b25d30caea7c1b4cef9829bc0d642970154a98c8122"
+          }
+        ],
+        "Mathlib.AlgebraicGeometry.Sites.Pretopology": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Sites/Pretopology.ilean",
+            "bytes": 20751,
+            "sha256": "c9dbf782bc63c3bd02cf4afa137986d217a5cff2426d8287779164a1c31dd41f"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Sites/Pretopology.ilean.hash",
+            "bytes": 16,
+            "sha256": "333b4b7b914b9dd3fd9ca8fe5e81739f303883e47742724afd918282d68656a9"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Sites/Pretopology.ir",
+            "bytes": 3016,
+            "sha256": "338a406b8ab54c9a152565ad4d304c760ca95bf575fb9264f160d16c0499d696"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Sites/Pretopology.ir.hash",
+            "bytes": 16,
+            "sha256": "eb80297bc89a897691d3a43cc515559ce8c2249855ff0c858aed198b4886ccc0"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Sites/Pretopology.olean",
+            "bytes": 118320,
+            "sha256": "703123ca2a162ea67802da7aa408704da0944a889c21e181c36f19e70f2ab879"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Sites/Pretopology.olean.hash",
+            "bytes": 16,
+            "sha256": "6bc869924a606ac256461c2a0fb15282555cf86b81b1a2ea13f61e1d9e5d8ee7"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Sites/Pretopology.olean.private",
+            "bytes": 95424,
+            "sha256": "945ac0cb135897f1c8c0cef428ddc3b12d38287ab25e4c67512639eb563109d9"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Sites/Pretopology.olean.private.hash",
+            "bytes": 16,
+            "sha256": "ac32f760848aa092e474efd6413a6bfc78e133fdd31bc3eaeb2c286b50b4496c"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Sites/Pretopology.olean.server",
+            "bytes": 11216,
+            "sha256": "a7d0a25cc73a58e3b9cb58e6aecbec3e1ed6142997458dd3ebf1d9540826c134"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Sites/Pretopology.olean.server.hash",
+            "bytes": 16,
+            "sha256": "ce1ed4cd4e5789b7a7962ebcb8db0e37b98ebcbc10d1e7c31258246819041a2d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Sites/Pretopology.trace",
+            "bytes": 247,
+            "sha256": "2aff23ac146cfe7f0ce4ae34421498bf0bc0311deb3f86421619379792cca658"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerLocalLift.olean",
+        "RequestProject/Reuse/RootsOfUnityPowerLocalLift.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-local-lift-independent-20261104T183327Z.json",
+      "receipt_sha256": "a8cb2f21df505308860c3c399e74941518eb091171c185e06f860b2cdf4e4888",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerLocalLiftIndependent.lean",
+      "source_sha256": "dff996234a74385790d9d72a49a717f35109a42545c5be14fa31688e176c835d",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-local-lift-independent-20261104T183327Z.log",
+      "log_sha256": "54f9524fde11c59e2528c9a041ae155499d52ccd23e2dc5081bf52706f701d4f",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:33:35.693388+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerLocalLiftIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-local-lift-original-consumer-20261104T183335Z.json",
+      "receipt_sha256": "a1a406ea3f796b2600ed822dbf80e92feaf59ee38fbbead85cc4f97d9231d873",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerLocalLiftOriginalTypeConsumer.lean",
+      "source_sha256": "c88dc75ac691773ebfb3a2bdd57addf755d4aa850f1ba0923c9c179d820b54c5",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-local-lift-original-consumer-20261104T183335Z.log",
+      "log_sha256": "29b5c72959adc510767b4006ad08288ec293df0e3f93084fb7cb9c66c2d0426f",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:33:37.636758+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerLocalLiftOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityPowerLiftCarrier",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerLiftCover",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerLiftOver",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerLiftProjection",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerLiftPoint",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerLiftPoint_square",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerLiftCover_geometry",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerLiftCover_mem_precoverage",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerLocalLiftIndependent.lean",
+  "probe_sha256": "dff996234a74385790d9d72a49a717f35109a42545c5be14fa31688e176c835d",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerLocalLiftOriginalTypeConsumer.lean",
+  "consumer_sha256": "c88dc75ac691773ebfb3a2bdd57addf755d4aa850f1ba0923c9c179d820b54c5",
+  "consumer_unchanged": true,
+  "inputs": "Arbitrary commutative R/common Scheme universe u; nonzero m,n; arbitrary Over test scheme Y and actual point a of mu_n. No affine Y, invertibility, nontriviality or primality premise.",
+  "construction": "Literal pullback of rootsUnityPowerMap along a.left. Cover is pullback.snd; its base structure is cover composed Y.hom. Lifted point is pullback.fst with over-base proof from power-map compatibility and Over.w a. The lift square is exactly pullback.condition.",
+  "geometry": "Finite, flat, surjective and locally finitely presented cover projection follow by base change of the same M1627 power map. No substitute morphism or scalar action.",
+  "coverage": "Presieve.singleton of this identical projection belongs to Scheme.precoverage(Flat intersect LocallyOfFinitePresentation), by actual surjectivity and both properties. This is a literal singleton precoverage certificate, not an asserted sheaf-colimit theorem.",
+  "preflight": {
+    "audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1629_OFFICIAL_SITE_PREFLIGHT_AUDIT.json",
+    "audit_sha256": "fc3f64628076c078fea987881be732ca44f182e1a0d51b6711d55495450d05cc",
+    "restoration_audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/ROOTS_SITES_OFFICIAL_RESTORATION.json",
+    "restoration_audit_sha256": "e515c3a186c8d0b43bc7b87ff8458935af1896a31a4574b10420bdae8a14348c",
+    "official_cache_entry": {
+      "archive": "/workspace/scratch/cbb599bc73b9/arith-recovery-20261008T0033/cache-quarantine/official-lean428-remaining-cache-5546-20261006.zip",
+      "base_is_mathlib": true,
+      "base_prefix": ".",
+      "bytes": 19692,
+      "cache_name": "4049d1c28057fbaa.ltar",
+      "header_content_hash_le_hex": "ce33d43e29cc6117",
+      "ltr_format": "LTR3",
+      "member": "arith-restart-20261006T1635/cache-controls/cache-downloads/4049d1c28057fbaa.ltar",
+      "sha256": "16c12640e8af47703ead093d659599419976d4cba4ec7141d1d2d15da1063635",
+      "trace": "./.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Sites/Pretopology.trace"
+    },
+    "archive_member_hash_reverified": true,
+    "interpretation": "Earlier failure was dependency preflight only, not a Lean theorem failure; historical unexecuted status preserved. Current gates bind unchanged source to restored official dependency. Current imported artifact hashes independently checked in receipts.",
+    "tool_hash_from_restoration_audit": "08546cc20f71916656df14ee0dee03e908530f7370ebfaaf276f3d8e8c548d9f"
+  },
+  "boundary": "Constructive local lift on arbitrary test schemes with finite flat surjective LFP singleton cover. No global pointwise surjectivity without base change, no chosen sheaf colimit or p-divisible-group classification.",
+  "universe": "One arbitrary common universe u; eight declarations standard three axioms.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Fresh named/independent/full-original-consumer terminal-zero gates, source/probe/consumer/log/compiler/output/direct-dependency hashes verified. No compilation, restoration or accepted source edits by reviewer."
+}

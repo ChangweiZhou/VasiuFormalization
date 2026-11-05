@@ -1,0 +1,74 @@
+import took 1.22s
+VasiuICM.normalTensorEnlargedOperators_coordinate_independent.{u_1, u_2, u_3, u_4, u_5, u_6,
+  u_7} : ∀ (A : Type u_1) (B : Type u_2) [inst : CommRing.{u_1} A] [inst_1 : CommRing.{u_2} B]
+  (f : RingHom.{u_1, u_2} A B) (I : Ideal.{u_1} A) (J : Ideal.{u_2} B)
+  (hIJ : LE.le.{u_1} I (Ideal.comap.{u_1, u_2, max u_1 u_2} f J)) (l : Type u_3) (t : Type u_4) (l2 : Type u_5)
+  (t2 : Type u_6) [inst_2 : Fintype.{u_3} l] [inst_3 : Fintype.{u_4} t] [inst_4 : Fintype.{u_5} l2]
+  [inst_5 : Fintype.{u_6} t2] (P : Type u_7) [inst_6 : AddCommGroup.{u_7} P] [inst_7 : Module.{u_1, u_7} A P]
+  (Q : Submodule.{u_1, u_7} A P)
+  (e :
+    LinearEquiv.{u_1, u_1, max (max u_1 u_4) u_1 u_3, u_7} (RingHom.id.{u_1} A)
+      (Prod.{max u_1 u_3, max u_1 u_4} (l → A) (t → A)) P)
+  (e2 :
+    LinearEquiv.{u_1, u_1, max (max u_1 u_6) u_1 u_5, u_7} (RingHom.id.{u_1} A)
+      (Prod.{max u_1 u_5, max u_1 u_6} (l2 → A) (t2 → A)) P)
+  (hQ :
+    Eq.{max (max (u_1 + 1) (u_3 + 1)) (u_4 + 1)} (Submodule.comap.{u_1, u_1, max (max u_1 u_3) u_4, u_7} (↑e) Q)
+      (LinearMap.range.{u_1, u_1, max (max u_1 u_3) u_4, max (max u_1 u_3) u_4}
+        (VasiuICM.idealNormalInclusion.{u_1, u_3, u_4} A I l t)))
+  (hQ2 :
+    Eq.{max (max (u_1 + 1) (u_5 + 1)) (u_6 + 1)} (Submodule.comap.{u_1, u_1, max (max u_1 u_5) u_6, u_7} (↑e2) Q)
+      (LinearMap.range.{u_1, u_1, max (max u_1 u_5) u_6, max (max u_1 u_5) u_6}
+        (VasiuICM.idealNormalInclusion.{u_1, u_5, u_6} A I l2 t2)))
+  (τ : RingHom.{u_2, u_2} B B) (δB : LinearMap.{u_2, u_2, u_2, u_2} τ (↥J) B) (θB : B)
+  (U :
+    LinearEquiv.{u_1, u_1, max (max u_1 u_4) u_1 u_3, max (max u_1 u_4) u_1 u_3} (RingHom.id.{u_1} A)
+      (Prod.{max u_1 u_3, max u_1 u_4} (l → A) (t → A)) (Prod.{max u_1 u_3, max u_1 u_4} (l → A) (t → A)))
+  (U2 :
+    LinearEquiv.{u_1, u_1, max (max u_1 u_6) u_1 u_5, max (max u_1 u_6) u_1 u_5} (RingHom.id.{u_1} A)
+      (Prod.{max u_1 u_5, max u_1 u_6} (l2 → A) (t2 → A)) (Prod.{max u_1 u_5, max u_1 u_6} (l2 → A) (t2 → A)))
+  (σ : RingHom.{u_1, u_1} A A) (δA : LinearMap.{u_1, u_1, u_1, u_1} σ (↥I) A) (θA : A) (iMap : ↥I → ↥J),
+  (∀ (a : ↥I), Eq.{u_2 + 1} (↑(iMap a)) (f ↑a)) →
+    (∀ (a : A), Eq.{u_2 + 1} (f (σ a)) (τ (f a))) →
+      (∀ (a : ↥I), Eq.{u_2 + 1} (f (δA a)) (δB (iMap a))) →
+        Eq.{u_2 + 1} (f θA) θB →
+          (∀ (a : ↥J), Eq.{u_2 + 1} (τ ↑a) (HMul.hMul.{u_2, u_2, u_2} θB (δB a))) →
+            ∀ (D : LinearMap.{u_1, u_1, u_7, u_7} σ (↥Q) P) (F : LinearMap.{u_1, u_1, u_7, u_7} σ P P),
+              (∀
+                  (q :
+                    ↥(LinearMap.range.{u_1, u_1, max (max u_1 u_3) u_4, max (max u_1 u_3) u_4}
+                        (VasiuICM.idealNormalInclusion.{u_1, u_3, u_4} A I l t))),
+                  Eq.{u_7 + 1} (e ((VasiuICM.idealNormalSubmoduleDivided.{u_1, u_3, u_4} A I σ δA l t U) q))
+                    (D ((VasiuICM.normalCoordinateSubmoduleEquiv.{u_1, u_7, u_3, u_4} A P I l t Q e hQ) q))) →
+                (∀ (v : Prod.{max u_1 u_3, max u_1 u_4} (l → A) (t → A)),
+                    Eq.{u_7 + 1} (e ((VasiuICM.idealNormalFrobenius.{u_1, u_3, u_4} A σ θA l t U) v)) (F (e v))) →
+                  (∀
+                      (q :
+                        ↥(LinearMap.range.{u_1, u_1, max (max u_1 u_5) u_6, max (max u_1 u_5) u_6}
+                            (VasiuICM.idealNormalInclusion.{u_1, u_5, u_6} A I l2 t2))),
+                      Eq.{u_7 + 1} (e2 ((VasiuICM.idealNormalSubmoduleDivided.{u_1, u_5, u_6} A I σ δA l2 t2 U2) q))
+                        (D ((VasiuICM.normalCoordinateSubmoduleEquiv.{u_1, u_7, u_5, u_6} A P I l2 t2 Q e2 hQ2) q))) →
+                    (∀ (v : Prod.{max u_1 u_5, max u_1 u_6} (l2 → A) (t2 → A)),
+                        Eq.{u_7 + 1} (e2 ((VasiuICM.idealNormalFrobenius.{u_1, u_5, u_6} A σ θA l2 t2 U2) v))
+                          (F (e2 v))) →
+                      And
+                        (Eq.{max (u_2 + 1) (u_7 + 1)}
+                          (VasiuICM.normalOriginalSourceTensorFrobenius.{u_1, u_2, u_3, u_4, u_7} A B f l t P e τ θB U)
+                          (VasiuICM.normalOriginalSourceTensorFrobenius.{u_1, u_2, u_5, u_6, u_7} A B f l2 t2 P e2 τ θB
+                            U2))
+                        (Eq.{max (u_2 + 1) (u_7 + 1)}
+                          (VasiuICM.normalTensorEnlargedDivided.{u_1, u_2, u_3, u_4, u_7} A B f I J l t P Q e hQ hIJ τ
+                            δB U)
+                          (VasiuICM.normalTensorEnlargedDivided.{u_1, u_2, u_5, u_6, u_7} A B f I J l2 t2 P Q e2 hQ2 hIJ
+                            τ δB U2))
+'VasiuICM.normalTensorEnlargedOperators_coordinate_independent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 199ms
+cumulative profiling times:
+	elaboration 201ms
+	import 1.22s
+	initialization 30.8ms
+	interpretation 135ms
+	linting 0.52ms
+	parsing 0.132ms

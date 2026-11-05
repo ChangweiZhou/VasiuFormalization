@@ -1,0 +1,65 @@
+{
+  "created_at_utc": "2026-11-04T19:48:56.318371+00:00",
+  "status": "checked-local; actual internal-group categorical cokernel; post-publication cutoff",
+  "parent_milestone": 1637,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.RootsOfUnityCommGroupCokernel"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RootsOfUnityCommGroupCokernel.lean",
+      "original_sha256": "958cd07e3f05eb3eb4f1ba8d8d2ababe9e48a33561b088fd6a7365991d1b9664"
+    },
+    {
+      "path": "verification/restart5/M1638_CLOSED_UNIVERSE_AUDIT.json",
+      "original_sha256": "b2cd2d1705c33dc70fab3436b363ad915376a5104da8dc733025da601b3b3b59"
+    },
+    {
+      "path": "verification/restart5/M1638_COMM_GROUP_COKERNEL_REVIEW.json",
+      "original_sha256": "2ee2f9c8e74b9b2debc22bcdb565928b983d82a4b8b5e160778f5a4a23da8dcf"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1638.md",
+      "original_sha256": "f532af8bd5432a973740b8d3da950a134fa8f7ac6255aa82d221937fe9d6a957"
+    },
+    {
+      "path": "verification/restart5/SHEAF_CLOSED_OFFICIAL_RESTORATION.json",
+      "original_sha256": "50cb23f395834ad65fb0917ab192ec4379940a280b93885e6613729bca830eb6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityCommGroupCokernel.json",
+      "original_sha256": "93feaec95373ba807515ea0cdbc20db34c05159561df82ea1ac2c98183647019"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityCommGroupCokernel.log",
+      "original_sha256": "46d9b8c4363f9ed74f4a9694aa04c05c97b454e77bbc011b02a1506dfca7fd36"
+    },
+    {
+      "path": "verification/restart5/checks/roots-comm-group-cokernel-independent-20261104T194743Z.json",
+      "original_sha256": "9cf74609b6f24c7f6785ad91616ed8781f3a325859b4be0b2176f8f0e4ee0604"
+    },
+    {
+      "path": "verification/restart5/checks/roots-comm-group-cokernel-independent-20261104T194743Z.log",
+      "original_sha256": "232acf20d97c3290d5044d4aea1a0bff00ec481baa4dda702f1bd712475c0653"
+    },
+    {
+      "path": "verification/restart5/checks/roots-comm-group-cokernel-original-consumer-20261104T194752Z.json",
+      "original_sha256": "397bea4636c3434367ad0c81e97dcea458020b38187df468d699954968e9661d"
+    },
+    {
+      "path": "verification/restart5/checks/roots-comm-group-cokernel-original-consumer-20261104T194752Z.log",
+      "original_sha256": "eb88adb01407e150a944026a9dcb63d8e9e234caacf0373eb5f6f38f87a7ffba"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityCommGroupCokernelIndependent.lean",
+      "original_sha256": "d7e870f137761bfaba2e0a82fbcab142857f9ddc8be197c4b66bcd5e46b1f000"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityCommGroupCokernelOriginalTypeConsumer.lean",
+      "original_sha256": "72fd399fc302ebba0efc46b9f3c72e1e66b8435bf8a1e3970476f2cfbb5a9c8c"
+    }
+  ]
+}

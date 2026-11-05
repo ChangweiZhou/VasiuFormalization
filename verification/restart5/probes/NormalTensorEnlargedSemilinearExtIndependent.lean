@@ -1,0 +1,6 @@
+import RequestProject.Reuse.NormalTensorEnlargedSemilinearExt
+set_option pp.universes true
+#check @VasiuICM.normalTensorEnlargedDivided_ext
+#print axioms VasiuICM.normalTensorEnlargedDivided_ext
+#check @VasiuICM.normalTensorEnlargedOperators_unique
+#print axioms VasiuICM.normalTensorEnlargedOperators_unique

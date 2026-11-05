@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.NormalTensorEnlargedHodgeTargetChange",
+  "start_utc": "2026-11-05T00:13:03.342623+00:00",
+  "source_sha256": "dbb294ed0e9e8413af8e411fb748ae7597f81979b49632959d69b89fd53d86d2",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedHodgeTargetChange.olean",
+    "RequestProject/Reuse/NormalTensorEnlargedHodgeTargetChange.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.NormalTensorTargetChange": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalTensorTargetChange.olean",
+        "bytes": 233680,
+        "sha256": "8ed4b8d648b95a2a10b3370f8cce43b8c98e641422f987ba3c840f0cb3f7da93"
+      }
+    ],
+    "RequestProject.Reuse.NormalTensorEnlargedOperatorSquares": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedOperatorSquares.olean",
+        "bytes": 526648,
+        "sha256": "40bace916fb8048d232a43de7b2c4265890282f4df953f84e8352f146a303f42"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T00:13:06.703015+00:00",
+  "log_sha256": "1403483850cb4a3996680c8832c0e84dd3f5e6c7076c9c8bdea07b83d3aab99c",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedHodgeTargetChange.olean",
+      "bytes": 213616,
+      "sha256": "dc43f99d89e7e03aae9be4d31a04599a15227584adc7bb5f66c1e29fe409daed"
+    }
+  ]
+}

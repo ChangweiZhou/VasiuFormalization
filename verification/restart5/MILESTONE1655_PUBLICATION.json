@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T22:12:23.963112+00:00",
+  "status": "checked-local; actual internal commutative-group kernel; post-publication cutoff",
+  "parent_milestone": 1654,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.RootsOfUnityColimitCommGroupKernel"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RootsOfUnityColimitCommGroupKernel.lean",
+      "original_sha256": "e7ae26f7c813a64db68d41b205ba498701e8f1396da669c5a116abb51884c77f"
+    },
+    {
+      "path": "verification/restart5/M1655_COLIMIT_COMM_GROUP_KERNEL_REVIEW.json",
+      "original_sha256": "40b14ce5c8fd2a5548f70a06d3461a6627e14289423e9939799fd9fcf6e5c231"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1655.md",
+      "original_sha256": "c90f09ed9bd5e0dbbc83f122999dd16e572a9dfff9f494434bafe6a022f65da0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityColimitCommGroupKernel.json",
+      "original_sha256": "8a97fb6e3f678f4b6d5a0f8618e36a398142a598e4bd1bdf59c184961637fb29"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityColimitCommGroupKernel.log",
+      "original_sha256": "6334485b4ed9510c7e2a158b7d1ee7b2902485b7b942dc59b610d851a57d05c5"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-comm-group-kernel-independent-20261104T221107Z.json",
+      "original_sha256": "54774c19ae59f3ad0549108956671a2a8b91cf421081aec546f6f286fb70796a"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-comm-group-kernel-independent-20261104T221107Z.log",
+      "original_sha256": "079d077a33b5d4753a503aeb66ab62a5c2632bf2c94e90e34041734f9675be89"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-comm-group-kernel-original-consumer-20261104T221118Z.json",
+      "original_sha256": "4e2cea7ac5adfc33327a7d7f6bcf83840410cd94f12cb8f128bc5c1b4a04b794"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-comm-group-kernel-original-consumer-20261104T221118Z.log",
+      "original_sha256": "dfc6edd27e80903dff898bb27bc80433e49da4e384c74ebd593dd3bee667a03f"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityColimitCommGroupKernelIndependent.lean",
+      "original_sha256": "dff16f44f8e948f1cedd81d9275bfbf7f96b909cadc22460b83bc23377239d26"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityColimitCommGroupKernelOriginalTypeConsumer.lean",
+      "original_sha256": "c63e6e62efa08dce94a367e9d01c26482cf18b0b243b6eb6c540e93dffaa0a52"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "milestone": "M1655",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityColimitCommGroupKernel.lean",
+  "source_sha256": "e7ae26f7c813a64db68d41b205ba498701e8f1396da669c5a116abb51884c77f",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityColimitCommGroupKernel.json",
+      "receipt_sha256": "8a97fb6e3f678f4b6d5a0f8618e36a398142a598e4bd1bdf59c184961637fb29",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityColimitCommGroupKernel.lean",
+      "source_sha256": "e7ae26f7c813a64db68d41b205ba498701e8f1396da669c5a116abb51884c77f",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityColimitCommGroupKernel.log",
+      "log_sha256": "6334485b4ed9510c7e2a158b7d1ee7b2902485b7b942dc59b610d851a57d05c5",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T22:11:07.880098+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitCommGroupKernel.olean",
+          "bytes": 201112,
+          "sha256": "ffe542e96abb28ce4ac2ed886052b142af7ddf3a3509bbfd601d6a1c59223847"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityColimitFiniteKernel": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitFiniteKernel.olean",
+            "bytes": 143848,
+            "sha256": "189352863534e3b2b276849a997a0d3cc2f8a3bd541d0cf99901f21746d1e2a2"
+          }
+        ],
+        "RequestProject.Reuse.RootsOfUnityColimitStageMono": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitStageMono.olean",
+            "bytes": 121192,
+            "sha256": "88861710edbf60063b1cab5df1f3b5a58db7c1bc6c2dcd08b132a59eef0edb79"
+          }
+        ],
+        "RequestProject.Reuse.RootsOfUnityCommGroupKernel": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityCommGroupKernel.olean",
+            "bytes": 246664,
+            "sha256": "43e7391e6b819d2c32367c93cb3dd1e87fab14c832a0112e18c8f0523c070c9a"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitCommGroupKernel.olean",
+        "RequestProject/Reuse/RootsOfUnityColimitCommGroupKernel.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-comm-group-kernel-independent-20261104T221107Z.json",
+      "receipt_sha256": "54774c19ae59f3ad0549108956671a2a8b91cf421081aec546f6f286fb70796a",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupKernelIndependent.lean",
+      "source_sha256": "dff16f44f8e948f1cedd81d9275bfbf7f96b909cadc22460b83bc23377239d26",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-comm-group-kernel-independent-20261104T221107Z.log",
+      "log_sha256": "079d077a33b5d4753a503aeb66ab62a5c2632bf2c94e90e34041734f9675be89",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T22:11:18.326133+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupKernelIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-comm-group-kernel-original-consumer-20261104T221118Z.json",
+      "receipt_sha256": "4e2cea7ac5adfc33327a7d7f6bcf83840410cd94f12cb8f128bc5c1b4a04b794",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupKernelOriginalTypeConsumer.lean",
+      "source_sha256": "c63e6e62efa08dce94a367e9d01c26482cf18b0b243b6eb6c540e93dffaa0a52",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-comm-group-kernel-original-consumer-20261104T221118Z.log",
+      "log_sha256": "dfc6edd27e80903dff898bb27bc80433e49da4e384c74ebd593dd3bee667a03f",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T22:11:20.478868+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupKernelOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityColimitPrimePower_isMonHom",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityColimitPrimePower",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityColimitPrimePower_underlying",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityColimitCommGroupKernel_comp_zero",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityColimitCommGroupKernel_existsUnique_lift",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityColimitCommGroupKernelFork",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityColimitCommGroupKernelIsLimit",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityColimitCommGroupKernelFork_\u03b9",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupKernelIndependent.lean",
+  "probe_sha256": "dff16f44f8e948f1cedd81d9275bfbf7f96b909cadc22460b83bc23377239d26",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupKernelOriginalTypeConsumer.lean",
+  "consumer_sha256": "c63e6e62efa08dce94a367e9d01c26482cf18b0b243b6eb6c540e93dffaa0a52",
+  "consumer_unchanged": true,
+  "consumer_coverage": "All eight complete original interfaces: native power IsMonHom, bundle/readback, zero composite, unique internal-group lift, exact KernelFork, its IsLimit and literal inclusion readback.",
+  "inputs": "Arbitrary commutative R at common u, nonzero natural p, arbitrary r including zero. A tested internal-group arrow requires only its actual composite with native p^r multiplication to be zero. No supplied stage Mono, homomorphism structure for the lift, or kernel premise.",
+  "power": "Existing native commutative group structure gives IsMonHom for the Hom-monoid p^r power of identity. Bundling retains its literal underlying morphism by rfl, not a replacement endomorphism.",
+  "zero": "Uses the existing scoped canonical zero morphism of the same internal group law. The literal stage composite is zero by M1654 pullback commutativity and underlying group hom extensionality.",
+  "lift": "Forget the tested group map, obtain its unique underlying sheaf lift from M1654, then derive unit and multiplication compatibility by cancelling the same stage inclusion using M1649 Mono and existing stage IsMonHom. Bundle this lift; underlying uniqueness and faithful hom extensionality give unique internal-group lift.",
+  "kernel": "KernelFork.of\u03b9 uses the original rootsUnityPrimePowerColimitStage and proved zero composite. KernelFork.IsLimit.of\u03b9-prime uses derived stage Mono and the actual unique lift, selected once with Classical.choose. Fork inclusion readback is rfl.",
+  "actions_universes": "Same Flat/LFP over site, Type(u+1), arbitrary common u, native colimit group/stage maps and canonical scoped zero. No change of group action or carrier.",
+  "universe_axioms": "Eight public declarations independently checked at arbitrary common u and exactly propext/Classical.choice/Quot.sound; no private declarations.",
+  "boundary": "Actual internal-CommGrp categorical kernel of native p^r multiplication is established on the original finite-stage inclusion. No general realization, group classification, or additional short-exact/homology packaging is asserted.",
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Three fresh source-bound terminal-zero receipts; production/TA equality, unchanged full consumer and all source/log/compiler/output/receipt-listed direct dependency hashes verified. No compilation or source edits."
+}

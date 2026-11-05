@@ -1,0 +1,4 @@
+import RequestProject.Reuse.BreuilCrossFamilyComparisonNaturality
+set_option pp.universes true in
+#check VasiuICM.breuilCrossFamilyComparison_naturality
+#print axioms VasiuICM.breuilCrossFamilyComparison_naturality

@@ -1,0 +1,68 @@
+import took 1.5s
+VasiuICM.rootsUnityLargeRepresentable.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (n : Nat) →
+      [NeZero.{0} n] →
+        CategoryTheory.Functor.{u_1, u_1 + 1, u_1 + 1, u_1 + 2}
+          (Opposite.{u_1 + 2}
+            (CategoryTheory.Over.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R))))
+          (Type (u_1 + 1))
+'VasiuICM.rootsUnityLargeRepresentable' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 675ms
+VasiuICM.rootsUnityLargePowerMap.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (m n : Nat) →
+      [inst_1 : NeZero.{0} m] →
+        [inst_2 : NeZero.{0} n] →
+          Quiver.Hom.{u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityLargeRepresentable.{u_1} R (HMul.hMul.{0, 0, 0} m n))
+            (VasiuICM.rootsUnityLargeRepresentable.{u_1} R n)
+'VasiuICM.rootsUnityLargePowerMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 682ms
+VasiuICM.rootsUnityLargePowerMap_down.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m n : Nat)
+  [inst_1 : NeZero.{0} m] [inst_2 : NeZero.{0} n]
+  (Y : CategoryTheory.Over.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R)))
+  (a :
+    Quiver.Hom.{u_1, u_1 + 1} Y
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1}
+        (VasiuICM.rootsUnityCommGroupScheme.{u_1} R (HMul.hMul.{0, 0, 0} m n)))),
+  Eq.{u_1 + 1}
+    (ULift.down.{u_1 + 1, u_1}
+      (CategoryTheory.NatTrans.app.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityLargePowerMap.{u_1} R m n)
+        (Opposite.op.{u_1 + 2} Y) (ULift.up.{u_1 + 1, u_1} a)))
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} a (VasiuICM.rootsUnityPowerMapOver.{u_1} R m n))
+'VasiuICM.rootsUnityLargePowerMap_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 687ms
+VasiuICM.rootsUnityLargePowerMap_isLocallySurjective.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m n : Nat)
+  [inst_1 : NeZero.{0} m] [inst_2 : NeZero.{0} n],
+  CategoryTheory.Presheaf.IsLocallySurjective.{u_1, u_1 + 1, u_1 + 1, u_1 + 2, u_1 + 1, u_1 + 1}
+    (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R) (VasiuICM.rootsUnityLargePowerMap.{u_1} R m n)
+'VasiuICM.rootsUnityLargePowerMap_isLocallySurjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.07s
+VasiuICM.rootsUnityPowerSheafificationMap.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (m n : Nat) →
+      [inst_1 : NeZero.{0} m] →
+        [inst_2 : NeZero.{0} n] →
+          Quiver.Hom.{u_1 + 1, u_1 + 2}
+            (CategoryTheory.Functor.obj.{u_1 + 1, u_1 + 1, u_1 + 2, u_1 + 2}
+              (CategoryTheory.presheafToSheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2}
+                (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R) (Type (u_1 + 1)))
+              (VasiuICM.rootsUnityLargeRepresentable.{u_1} R (HMul.hMul.{0, 0, 0} m n)))
+            (CategoryTheory.Functor.obj.{u_1 + 1, u_1 + 1, u_1 + 2, u_1 + 2}
+              (CategoryTheory.presheafToSheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2}
+                (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R) (Type (u_1 + 1)))
+              (VasiuICM.rootsUnityLargeRepresentable.{u_1} R n))
+'VasiuICM.rootsUnityPowerSheafificationMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 712ms
+VasiuICM.rootsUnityPowerSheafificationMap_epi.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m n : Nat)
+  [inst_1 : NeZero.{0} m] [inst_2 : NeZero.{0} n],
+  CategoryTheory.Epi.{u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityPowerSheafificationMap.{u_1} R m n)
+'VasiuICM.rootsUnityPowerSheafificationMap_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.15s
+cumulative profiling times:
+	elaboration 4.98s
+	import 1.5s
+	initialization 29.3ms
+	interpretation 175ms
+	linting 2.12ms
+	parsing 0.625ms

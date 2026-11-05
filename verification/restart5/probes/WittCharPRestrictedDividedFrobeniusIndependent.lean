@@ -1,0 +1,26 @@
+import RequestProject.Reuse.WittCharPRestrictedDividedFrobenius
+set_option pp.universes true
+#check @VasiuICM.wittCharPRestrictedSubring_verschiebung_reflect
+#print axioms VasiuICM.wittCharPRestrictedSubring_verschiebung_reflect
+#check @VasiuICM.wittCharPRestrictedConstantCoeff
+#print axioms VasiuICM.wittCharPRestrictedConstantCoeff
+#check @VasiuICM.wittCharPRestrictedKernelToFull
+#print axioms VasiuICM.wittCharPRestrictedKernelToFull
+#check @VasiuICM.wittCharPRestrictedKernelTail_mem
+#print axioms VasiuICM.wittCharPRestrictedKernelTail_mem
+#check @VasiuICM.wittCharPRestrictedDividedFrobenius
+#print axioms VasiuICM.wittCharPRestrictedDividedFrobenius
+#check @VasiuICM.wittCharPRestrictedDividedFrobenius_coe
+#print axioms VasiuICM.wittCharPRestrictedDividedFrobenius_coe
+#check @VasiuICM.wittCharPRestrictedVElement
+#print axioms VasiuICM.wittCharPRestrictedVElement
+#check @VasiuICM.wittCharPRestrictedDividedFrobenius_verschiebung
+#print axioms VasiuICM.wittCharPRestrictedDividedFrobenius_verschiebung
+#check @VasiuICM.wittCharPRestrictedDividedFrobenius_VElement
+#print axioms VasiuICM.wittCharPRestrictedDividedFrobenius_VElement
+#check @VasiuICM.wittCharPRestrictedDividedFrobenius_relation
+#print axioms VasiuICM.wittCharPRestrictedDividedFrobenius_relation
+#check @VasiuICM.wittCharPRestrictedDividedFrobenius_VOne
+#print axioms VasiuICM.wittCharPRestrictedDividedFrobenius_VOne
+#check @VasiuICM.wittCharPRestrictedDividedFrobenius_span_range
+#print axioms VasiuICM.wittCharPRestrictedDividedFrobenius_span_range

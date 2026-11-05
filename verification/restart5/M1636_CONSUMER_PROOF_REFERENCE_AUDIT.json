@@ -1,0 +1,38 @@
+{
+  "status": "UNCOMPILED_CONSUMER_PROOF_ONLY_REPAIR",
+  "compiler_run": false,
+  "production_edits": false,
+  "source_unchanged_sha256": "f33f54aacc05802cd3a7f33da7b158ca44e8b1f4d1ca1e935a647a98c9bd9224",
+  "probe_unchanged_sha256": "f366c5025aacc4efc9ed1823dcdf5bfdffa33b3a0ef306709da564b0a8619257",
+  "old_consumer_sha256": "6a6fa1011062ebf6111ac343eeeb849512d623bf0e0c0f7db8cbeaade3fb84bd",
+  "new_consumer_sha256": "d7899ffe3a2391984c0e7c8154baac8c14c9000d12cff94637a9c4a6f675bf2f",
+  "changes": [
+    "Consumer line23 exact VasiuICM.rootsUnitySheafKernel_unit_alignment R n T b.",
+    "Consumer line40 exact VasiuICM.rootsUnityCommGroupKernel_epi R m n."
+  ],
+  "unchanged": "Every statement, binder, universe, group/site/action and all other consumer bytes; named source and independent probe unchanged. Names qualified to distinguish consumer theorem names from imported declarations.",
+  "cause": "Draft consumer extraction grouped across declarations with := rfl, attaching wrong proof references to the following theorem. The exact full original consumer is preserved; no statement weakening.",
+  "quarantine_directory": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T193339Z-M1636ConsumerBinderGrouping",
+  "files": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1636_ORIGINAL_CONSUMER_BEFORE_PROOF_REFERENCE_REPAIR.lean",
+      "sha256": "6a6fa1011062ebf6111ac343eeeb849512d623bf0e0c0f7db8cbeaade3fb84bd"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnityCommGroupKernelOriginalTypeConsumer.lean",
+      "sha256": "d7899ffe3a2391984c0e7c8154baac8c14c9000d12cff94637a9c4a6f675bf2f"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1636_CONSUMER_PROOF_REFERENCE_REPAIR.diff",
+      "sha256": "29841a1ecff0390d002bba9e7c96adb6f127db0b15d5b6a19d27ae80fdcd8387"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnityCommGroupKernel.lean",
+      "sha256": "f33f54aacc05802cd3a7f33da7b158ca44e8b1f4d1ca1e935a647a98c9bd9224"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnityCommGroupKernelIndependent.lean",
+      "sha256": "f366c5025aacc4efc9ed1823dcdf5bfdffa33b3a0ef306709da564b0a8619257"
+    }
+  ]
+}

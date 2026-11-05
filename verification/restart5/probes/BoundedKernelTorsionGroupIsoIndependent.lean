@@ -1,0 +1,4 @@
+import RequestProject.Reuse.BoundedKernelTorsionGroupIso
+set_option pp.universes true
+#check @VasiuICM.CommGroupSchemeOver.boundedKernel_exists_torsionRestrictionGroupIso
+#print axioms VasiuICM.CommGroupSchemeOver.boundedKernel_exists_torsionRestrictionGroupIso

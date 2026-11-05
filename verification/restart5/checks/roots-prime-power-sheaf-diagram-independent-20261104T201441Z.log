@@ -1,0 +1,131 @@
+import took 1.68s
+VasiuICM.rootsUnityInclusionOver_refl.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (a : Nat)
+  [inst_1 : NeZero.{0} a],
+  Eq.{u_1 + 1} (VasiuICM.rootsUnityInclusionOver.{u_1} R ⋯)
+    (CategoryTheory.CategoryStruct.id.{u_1, u_1 + 1}
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} (VasiuICM.rootsUnityCommGroupScheme.{u_1} R a)))
+'VasiuICM.rootsUnityInclusionOver_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 693ms
+VasiuICM.rootsUnityInclusionOver_trans.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] {a b c : Nat}
+  [inst_1 : NeZero.{0} a] [inst_2 : NeZero.{0} b] [inst_3 : NeZero.{0} c] (hab : Dvd.dvd.{0} a b)
+  (hbc : Dvd.dvd.{0} b c),
+  Eq.{u_1 + 1}
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.rootsUnityInclusionOver.{u_1} R hab)
+      (VasiuICM.rootsUnityInclusionOver.{u_1} R hbc))
+    (VasiuICM.rootsUnityInclusionOver.{u_1} R ⋯)
+'VasiuICM.rootsUnityInclusionOver_trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 679ms
+VasiuICM.rootsUnityOriginalGroupInclusion.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    {a b : Nat} →
+      [inst_1 : NeZero.{0} a] →
+        [inst_2 : NeZero.{0} b] →
+          Dvd.dvd.{0} a b →
+            Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.rootsUnityOriginalCommGrp.{u_1} R a)
+              (VasiuICM.rootsUnityOriginalCommGrp.{u_1} R b)
+'VasiuICM.rootsUnityOriginalGroupInclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 686ms
+VasiuICM.rootsUnityOriginalPrimePowerDiagram.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (p : Nat) →
+      [NeZero.{0} p] →
+        CategoryTheory.Functor.{0, u_1, 0, u_1 + 1} Nat
+          (CategoryTheory.CommGrp.{u_1, u_1 + 1}
+            (CategoryTheory.Over.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R))))
+'VasiuICM.rootsUnityOriginalPrimePowerDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 663ms
+VasiuICM.rootsUnityOriginalPrimePowerDiagram_transition.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (r : Nat),
+  Eq.{u_1 + 1}
+    (CategoryTheory.Functor.map.{u_1, u_1, u_1 + 1, u_1 + 1}
+      (CategoryTheory.CommGrp.forget.{u_1, u_1 + 1}
+        (CategoryTheory.Over.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R))))
+      (CategoryTheory.Functor.map.{0, u_1, 0, u_1 + 1} (VasiuICM.rootsUnityOriginalPrimePowerDiagram.{u_1} R p)
+        (CategoryTheory.homOfLE.{0} ⋯)))
+    (VasiuICM.rootsUnityPrimePowerTower_transitionOver.{u_1} R p r)
+'VasiuICM.rootsUnityOriginalPrimePowerDiagram_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 958ms
+VasiuICM.rootsUnityNatSuccessor : CategoryTheory.Functor.{0, 0, 0, 0} Nat Nat
+'VasiuICM.rootsUnityNatSuccessor' does not depend on any axioms
+VasiuICM.rootsUnityPrimePowerDown_naturality.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] {r s : Nat} (hrs : LE.le.{0} r s),
+  Eq.{u_1 + 1}
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.rootsUnityInclusionOver.{u_1} R ⋯)
+      (VasiuICM.rootsUnityPrimePowerDown.{u_1} R p s))
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.rootsUnityPrimePowerDown.{u_1} R p r)
+      (VasiuICM.rootsUnityInclusionOver.{u_1} R ⋯))
+'VasiuICM.rootsUnityPrimePowerDown_naturality' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 960ms
+VasiuICM.rootsUnityOriginalPrimePowerDown.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (p : Nat) →
+      [inst_1 : NeZero.{0} p] →
+        Quiver.Hom.{u_1, u_1 + 1}
+          (CategoryTheory.Functor.comp.{0, 0, u_1, 0, 0, u_1 + 1} VasiuICM.rootsUnityNatSuccessor
+            (VasiuICM.rootsUnityOriginalPrimePowerDiagram.{u_1} R p))
+          (VasiuICM.rootsUnityOriginalPrimePowerDiagram.{u_1} R p)
+'VasiuICM.rootsUnityOriginalPrimePowerDown' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 963ms
+VasiuICM.rootsUnityPrimePowerSheafDiagram.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (p : Nat) →
+      [NeZero.{0} p] →
+        CategoryTheory.Functor.{0, u_1 + 1, 0, u_1 + 2} Nat
+          (CategoryTheory.CommGrp.{u_1 + 1, u_1 + 2}
+            (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+              (Type (u_1 + 1))))
+'VasiuICM.rootsUnityPrimePowerSheafDiagram' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 746ms
+VasiuICM.rootsUnityPrimePowerSheafDiagram_obj.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (r : Nat),
+  Eq.{u_1 + 3}
+    (CategoryTheory.Functor.obj.{0, u_1 + 1, 0, u_1 + 2} (VasiuICM.rootsUnityPrimePowerSheafDiagram.{u_1} R p) r)
+    (VasiuICM.rootsUnityCommGroupSheaf.{u_1} R (HPow.hPow.{0, 0, 0} p r))
+'VasiuICM.rootsUnityPrimePowerSheafDiagram_obj' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 751ms
+VasiuICM.rootsUnityPrimePowerSheafDiagram_map.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] {r s : Nat} (hrs : LE.le.{0} r s),
+  Eq.{u_1 + 2}
+    (CategoryTheory.Functor.map.{u_1 + 1, u_1 + 1, u_1 + 2, u_1 + 2}
+      (CategoryTheory.CommGrp.forget.{u_1 + 1, u_1 + 2}
+        (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+          (Type (u_1 + 1))))
+      (CategoryTheory.Functor.map.{0, u_1 + 1, 0, u_1 + 2} (VasiuICM.rootsUnityPrimePowerSheafDiagram.{u_1} R p)
+        (CategoryTheory.homOfLE.{0} hrs)))
+    (CategoryTheory.Functor.map.{u_1, u_1 + 1, u_1 + 1, u_1 + 2}
+      (CategoryTheory.ObjectProperty.FullSubcategory.obj.{u_1 + 1, u_1 + 2}
+        (VasiuICM.rootsUnityLeftExactSheafification.{u_1} R))
+      (VasiuICM.rootsUnityInclusionOver.{u_1} R ⋯))
+'VasiuICM.rootsUnityPrimePowerSheafDiagram_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 768ms
+VasiuICM.rootsUnityPrimePowerSheafDown.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (p : Nat) →
+      [inst_1 : NeZero.{0} p] →
+        Quiver.Hom.{u_1 + 1, u_1 + 2}
+          (CategoryTheory.Functor.comp.{0, 0, u_1 + 1, 0, 0, u_1 + 2} VasiuICM.rootsUnityNatSuccessor
+            (VasiuICM.rootsUnityPrimePowerSheafDiagram.{u_1} R p))
+          (VasiuICM.rootsUnityPrimePowerSheafDiagram.{u_1} R p)
+'VasiuICM.rootsUnityPrimePowerSheafDown' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.09s
+VasiuICM.rootsUnityPrimePowerSheafDown_app.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (r : Nat),
+  Eq.{u_1 + 2}
+    (CategoryTheory.Functor.map.{u_1 + 1, u_1 + 1, u_1 + 2, u_1 + 2}
+      (CategoryTheory.CommGrp.forget.{u_1 + 1, u_1 + 2}
+        (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+          (Type (u_1 + 1))))
+      (CategoryTheory.NatTrans.app.{0, u_1 + 1, 0, u_1 + 2} (VasiuICM.rootsUnityPrimePowerSheafDown.{u_1} R p) r))
+    (CategoryTheory.Functor.map.{u_1, u_1 + 1, u_1 + 1, u_1 + 2}
+      (CategoryTheory.ObjectProperty.FullSubcategory.obj.{u_1 + 1, u_1 + 2}
+        (VasiuICM.rootsUnityLeftExactSheafification.{u_1} R))
+      (VasiuICM.rootsUnityPrimePowerDown.{u_1} R p r))
+'VasiuICM.rootsUnityPrimePowerSheafDown_app' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.09s
+cumulative profiling times:
+	elaboration 10.1s
+	import 1.68s
+	initialization 31ms
+	interpretation 210ms
+	linting 3.7ms
+	parsing 1.31ms

@@ -1,0 +1,131 @@
+{
+  "created_at_utc": "2026-11-05T00:15:48.084145+00:00",
+  "status": "checked-local; changing-target Hodge and operator squares; post-publication cutoff",
+  "parent_milestone": 1679,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.FiniteCoordinateTargetComposition",
+    "RequestProject.Reuse.NormalTensorEnlargedHodgeTargetChange",
+    "RequestProject.Reuse.NormalTensorEnlargedTargetOperatorSquares"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/FiniteCoordinateTargetComposition.lean",
+      "original_sha256": "94fe9e1fda1bf7b5b0bc4c3db0a5bd823b62e36d158d76f86cb8eb8369dada7f"
+    },
+    {
+      "path": "RequestProject/Reuse/NormalTensorEnlargedHodgeTargetChange.lean",
+      "original_sha256": "dbb294ed0e9e8413af8e411fb748ae7597f81979b49632959d69b89fd53d86d2"
+    },
+    {
+      "path": "RequestProject/Reuse/NormalTensorEnlargedTargetOperatorSquares.lean",
+      "original_sha256": "ad2800623b00758cc4d0d6645b087837301dce25ff41dee5b705c47ab33f2b2f"
+    },
+    {
+      "path": "verification/restart5/M1680_ENLARGED_TARGET_OPERATOR_SQUARES_REVIEW.json",
+      "original_sha256": "b2252b9db32ef70fe2a52c495570a12035ce16e98681d8683e8559611f8ff77c"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1680.md",
+      "original_sha256": "650ee9a3834b5a347a7efb8f99fc90f6f18dbc5d5235162d1352fae99b776e9c"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteCoordinateTargetComposition-consumer-20261105T001350Z.json",
+      "original_sha256": "0ac86ce75873d8e74dbe5fabb25c44d6882fd58ea2446d21b6ffd4d4cf4abbbe"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteCoordinateTargetComposition-consumer-20261105T001350Z.log",
+      "original_sha256": "d19ec5acdae8a8105d0d036e9aefe893ea568cc16d4d9d31e5fd3b69f47a1132"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteCoordinateTargetComposition-independent-20261105T001349Z.json",
+      "original_sha256": "bf3f7c0db3abd62b727e655cec1962eac22393e4efb306f3e38c5fbfcd6606bd"
+    },
+    {
+      "path": "verification/restart5/checks/FiniteCoordinateTargetComposition-independent-20261105T001349Z.log",
+      "original_sha256": "9b3b6cd464ab0939cb8d79f7d5d410e1efa1372fc76c5626346caf364f35ecc2"
+    },
+    {
+      "path": "verification/restart5/checks/NormalTensorEnlargedHodgeTargetChange-consumer-20261105T001354Z.json",
+      "original_sha256": "cf359a3cd07452d75f647c272585e471e68506b16dc75676e269be96b49e01e0"
+    },
+    {
+      "path": "verification/restart5/checks/NormalTensorEnlargedHodgeTargetChange-consumer-20261105T001354Z.log",
+      "original_sha256": "1f39a4df60434e635926ccda1e55cffec4b4520e1c37d9fc5c49ea4cbe7475f3"
+    },
+    {
+      "path": "verification/restart5/checks/NormalTensorEnlargedHodgeTargetChange-independent-20261105T001352Z.json",
+      "original_sha256": "cc579b16d958d82ccd64513f233a61e7e67ee4aa81361344c8fe756c84ac29d8"
+    },
+    {
+      "path": "verification/restart5/checks/NormalTensorEnlargedHodgeTargetChange-independent-20261105T001352Z.log",
+      "original_sha256": "b90822013215be2ba4d816c118045a46a1a7eb2ce901afa22d6b77195618f68d"
+    },
+    {
+      "path": "verification/restart5/checks/NormalTensorEnlargedTargetOperatorSquares-consumer-20261105T001407Z.json",
+      "original_sha256": "a77a190b4d763af7e652b34d5eff57d0d44ce7222081fa092e175f50a82404fc"
+    },
+    {
+      "path": "verification/restart5/checks/NormalTensorEnlargedTargetOperatorSquares-consumer-20261105T001407Z.log",
+      "original_sha256": "efb7b738092b5253ebf0ff5f6108f5a758b937058f0f6c28b44c84e5fb8ebd64"
+    },
+    {
+      "path": "verification/restart5/checks/NormalTensorEnlargedTargetOperatorSquares-independent-20261105T001356Z.json",
+      "original_sha256": "a0ef1e6ebf500b25a49781961c4696b282a246f12b7c8c2336c6a283ed550bee"
+    },
+    {
+      "path": "verification/restart5/checks/NormalTensorEnlargedTargetOperatorSquares-independent-20261105T001356Z.log",
+      "original_sha256": "e9e753807c03a8ecf6b557d56a3c53469781e63736b4a958e3871732d4d2f5de"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FiniteCoordinateTargetComposition.json",
+      "original_sha256": "c8df90aad07928ce6277526a25121014d19e15efb643abd694e384866093968d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FiniteCoordinateTargetComposition.log",
+      "original_sha256": "208b84ceb6a7ad321a414cfe80ab7ad26a408510ffc97a39987fe695406f50ae"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalTensorEnlargedHodgeTargetChange.json",
+      "original_sha256": "0111cda3c80e0991e9dbfbb5ba86302b69f43e47b417a23fc0beedb813e2fd13"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalTensorEnlargedHodgeTargetChange.log",
+      "original_sha256": "1403483850cb4a3996680c8832c0e84dd3f5e6c7076c9c8bdea07b83d3aab99c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalTensorEnlargedTargetOperatorSquares.json",
+      "original_sha256": "2cf88d5eddecf7a1fa3a469fffea071fa833f878a8ea82afaece42b44442d89f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalTensorEnlargedTargetOperatorSquares.log",
+      "original_sha256": "855a8736dc40fdda4c1d3e2bdac8511aeba2a9750a046c8cb6632e67b54f1394"
+    },
+    {
+      "path": "verification/restart5/probes/FiniteCoordinateTargetCompositionIndependent.lean",
+      "original_sha256": "4e7028aa464aae365651534e5717ab8f8fea7a65faabf86aba91e0f233ac4bbd"
+    },
+    {
+      "path": "verification/restart5/probes/FiniteCoordinateTargetCompositionOriginalTypeConsumer.lean",
+      "original_sha256": "220a2e591151b07888a231d06dd1d73bfb9ab6745182a0bc96671a29f3e57da7"
+    },
+    {
+      "path": "verification/restart5/probes/NormalTensorEnlargedHodgeTargetChangeIndependent.lean",
+      "original_sha256": "db123a39e19bad198d16cf0e53d5218203fd6cc1730ac8d39cac8209937935b1"
+    },
+    {
+      "path": "verification/restart5/probes/NormalTensorEnlargedHodgeTargetChangeOriginalTypeConsumer.lean",
+      "original_sha256": "625ae4270379af9b2e83bf595b73db15d4f6eb0aca2436e017e914d8e716a78e"
+    },
+    {
+      "path": "verification/restart5/probes/NormalTensorEnlargedTargetOperatorSquaresIndependent.lean",
+      "original_sha256": "7822cd4040fdde71ab8cb4a97eaac83bf072ebeea09c59a6aa81f4f2d7921a71"
+    },
+    {
+      "path": "verification/restart5/probes/NormalTensorEnlargedTargetOperatorSquaresOriginalTypeConsumer.lean",
+      "original_sha256": "d8272cadcd4564543ce93690ec1635bc67d4d5702bc3c332806413521568806b"
+    }
+  ]
+}

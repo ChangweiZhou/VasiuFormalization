@@ -1,0 +1,424 @@
+{
+  "milestone": "M1615",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityAffineGeometry.lean",
+  "source_sha256": "06e3fe4f971ab90dda56a671d57162a36a597a10b9bd0cbaad8a1b87e9026878",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityAffineGeometry.json",
+      "receipt_sha256": "8753eb32b68d082ea09c1c375a1adc737d8d7b854ac3b3802852f6602525cd3c",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityAffineGeometry.lean",
+      "source_sha256": "06e3fe4f971ab90dda56a671d57162a36a597a10b9bd0cbaad8a1b87e9026878",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityAffineGeometry.log",
+      "log_sha256": "faeeb0124deb076f7b8e8e54c98993285b97666024091aa5da1b7787abd34b24",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T17:12:46.422680+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityAffineGeometry.olean",
+          "bytes": 222280,
+          "sha256": "5bc45b6d2aafcbec676f5ebe3bb99ce524370f84b3539cd0f7ead6c8e04b03c5"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "Mathlib.RingTheory.AdjoinRoot": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.ilean",
+            "bytes": 148447,
+            "sha256": "d04110b876ee0ae9cb7229678c183a3fa8bc1fa73ae6e860d5b30bc860e3cc14"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.ilean.hash",
+            "bytes": 16,
+            "sha256": "618241592d76268fce9a00c24b45d519974b7ef0ddbf8d1dc305af88e2630380"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.ir",
+            "bytes": 9400,
+            "sha256": "592cfbd82e36a21edfe5ce38b715ef470e158b1c6e72eb371ff825d3c2df6347"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.ir.hash",
+            "bytes": 16,
+            "sha256": "f997473bdd931935c552105a585e1e14357c217f02ac4c9a74ebf789e7621457"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.olean",
+            "bytes": 1098808,
+            "sha256": "65df5678811c9d0d2e6b031671c5a8d3b91aad3828745bb7a5d9b7925218218f"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.olean.hash",
+            "bytes": 16,
+            "sha256": "4dd982f4dfb23c2a42a4cf10fafc36eea16fa17445dfb923cfaac209b49f0eb6"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.olean.private",
+            "bytes": 1383328,
+            "sha256": "d90b7bdccf0d776bb4f2b8cf03f9d8f7e5b3907877f9940e5b6c05fe9e89349c"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.olean.private.hash",
+            "bytes": 16,
+            "sha256": "9e3ff5385d32254f8f4236de71db8a9a81bdf7b611c20e2467f30613e100ede3"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.olean.server",
+            "bytes": 48192,
+            "sha256": "1c7f5b6e76a5539f9fafd44f29baabb71527e0fa4a5f78443c671a460975d14c"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.olean.server.hash",
+            "bytes": 16,
+            "sha256": "f9884a96c39a18a157e35cdeb9a40d9de9ff067294f058f62988e49e9f9acea7"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/AdjoinRoot.trace",
+            "bytes": 247,
+            "sha256": "7cc52f08da874f72b3d479c7ae95bc7c88eaeacf6a9d7285b2e7c3f9b18e7ae0"
+          }
+        ],
+        "Mathlib.AlgebraicGeometry.Morphisms.Finite": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Finite.ilean",
+            "bytes": 48857,
+            "sha256": "7350a2214520b48e53506152cd791dfadebb5060395e39ff77387496813acad3"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Finite.ilean.hash",
+            "bytes": 16,
+            "sha256": "f338fa3311cca1a557e2519df127e600d448b502737772c4d42fc77095f7c6fb"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Finite.ir",
+            "bytes": 1640,
+            "sha256": "7f0cf4189ec2076f27734f1ece5c41b11fc2480cdb62e2ca8f208ea9d06b409a"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Finite.ir.hash",
+            "bytes": 16,
+            "sha256": "758ee836d5a7d1f3dc8af86b20fb215b1b66ef2405aa560b01a9f1404f8b70ae"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Finite.olean",
+            "bytes": 124104,
+            "sha256": "b608dd2a78f49cd19089f8478f07add3f1ecd3bf10abf6ba95aed17dec019e5b"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Finite.olean.hash",
+            "bytes": 16,
+            "sha256": "db5f47139ff87e991f707f2c9d647c948378c10619080deb6ecaadd0b33e6a52"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Finite.olean.private",
+            "bytes": 233728,
+            "sha256": "5338a72f7206e73178dfdaddee067f5ae821c73549883f9a601f23931e18185a"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Finite.olean.private.hash",
+            "bytes": 16,
+            "sha256": "489c3e77f690edd16dc121f44d8d0b0003f73424c1ee06b834e03f5610c16397"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Finite.olean.server",
+            "bytes": 10392,
+            "sha256": "9e0dc5ae8e953f4b2ba79e1958b91823cd22294362320e5bd4c98e399b9f5531"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Finite.olean.server.hash",
+            "bytes": 16,
+            "sha256": "139678b4dd2fdfd7af50e15282a33e8cd39798cb8f8975ea0c8f443bb294d360"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Finite.trace",
+            "bytes": 247,
+            "sha256": "71a9aadcc86c541af98f0d257f7d539de7cf34f906389d26dd41d28f2722d0e4"
+          }
+        ],
+        "Mathlib.AlgebraicGeometry.Morphisms.Flat": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.ilean",
+            "bytes": 100967,
+            "sha256": "97f5a1195e50f6799e26807f5a7168bec99ef19676625d3fd5ccef8dd2c66c9b"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.ilean.hash",
+            "bytes": 16,
+            "sha256": "1db44c458cce07933218190fb4d7250eaf4ce95bd54d04f6323724be761840c0"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.ir",
+            "bytes": 8584,
+            "sha256": "82a618a311aa44fbadd227a9fa4b3a071d08c89b60232c50ab2c79ce51f2b0d0"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.ir.hash",
+            "bytes": 16,
+            "sha256": "6965e006538b077650fa931483a1f2e36fd1ffe45110f0c2c6cda3672da51f0f"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.olean",
+            "bytes": 271672,
+            "sha256": "0cfdb47eb7b17ac3a5a9ffd34f9d22c0917b00c5feaa503df8e28fbc7e364c19"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.olean.hash",
+            "bytes": 16,
+            "sha256": "67bf5bbd2b60bd5a58ea9a3214055c9a12e10c454a82fe55e8dc89cbc001e8b0"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.olean.private",
+            "bytes": 3811512,
+            "sha256": "02778653882834464cd6fef0dad9ba91998107b067867ed1e100ed6e4e141d63"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.olean.private.hash",
+            "bytes": 16,
+            "sha256": "a84c8de720483daf46b19a3e9b04b1007f147beef71cdfd33c828baad595b3a4"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.olean.server",
+            "bytes": 13488,
+            "sha256": "ddb0c3a88adaf07a6c02c45e87d8c0321c20c19eec098a10e2ef483107512880"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.olean.server.hash",
+            "bytes": 16,
+            "sha256": "e85ace573c54172b59f544cea3edba7f31668f35ace544c3536f96b236c3b316"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Flat.trace",
+            "bytes": 247,
+            "sha256": "bc38441bf7ae769f638a7654b0591009be705e25b5a271576ab44a998b0516bf"
+          }
+        ],
+        "Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FinitePresentation.ilean",
+            "bytes": 33284,
+            "sha256": "10f2e232e6e62469af59c59872ceff777ce86403290ba2445e1a36f9351f7ae4"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FinitePresentation.ilean.hash",
+            "bytes": 16,
+            "sha256": "a3cf4993ab1f1be2b477a8df81b19ac0a9f4179a0a5aa10c8ecc5dc068bad93b"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FinitePresentation.ir",
+            "bytes": 1808,
+            "sha256": "5116f37b0ec3a036dcdaeb09b96ee619d473dfda9cdc3a7392487067baccec21"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FinitePresentation.ir.hash",
+            "bytes": 16,
+            "sha256": "8bcec833d5119e0833e798d12b89db3ec6a5fcaa23a0b4ba4db4c7cbda602dcf"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FinitePresentation.olean",
+            "bytes": 96248,
+            "sha256": "33500c18e2d893c5d329c80421a78ba7c8b9c7ab53f5ca62e858d63ac161740c"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FinitePresentation.olean.hash",
+            "bytes": 16,
+            "sha256": "4f4ca2f438f242148103968f4b02b78dadc3d10783009e97ed74dd8fa427db47"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FinitePresentation.olean.private",
+            "bytes": 209784,
+            "sha256": "4baecdd3d0b98677382303199363f43b63434cfe4869bf5abdb866f0f37fb535"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FinitePresentation.olean.private.hash",
+            "bytes": 16,
+            "sha256": "728b6ca72f7f5025cdd1178b82f848c66593a6531e0814c09eb4587e8ec789b7"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FinitePresentation.olean.server",
+            "bytes": 8184,
+            "sha256": "a6f299278797975962603a3b78ebce54837c8e839d842a54a416ea7059f7d057"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FinitePresentation.olean.server.hash",
+            "bytes": 16,
+            "sha256": "a40fe55412e6cdb5b114db15ab0405ef0fadc8e1f829b790ad32638377ce11db"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FinitePresentation.trace",
+            "bytes": 247,
+            "sha256": "945995e0cee6f4c29a61193a94bd03773072c9d7a32f46fe58abef2e6e554185"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityAffineGeometry.olean",
+        "RequestProject/Reuse/RootsOfUnityAffineGeometry.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-unity-affine-geometry-independent-20261104T171246Z.json",
+      "receipt_sha256": "b2aa5a108b7044be9bb22c7cbeb5b2f6493813b54171c6a1fd0f2c65ce898893",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityAffineGeometryIndependent.lean",
+      "source_sha256": "b6e3493df9f11e7b12128f285dc3f45a0d2bf0babd4fb7f65944777169363815",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-unity-affine-geometry-independent-20261104T171246Z.log",
+      "log_sha256": "09b717939bff6469944a2016afa496ff0ad7e2b9043daab7a6e4d202449b1080",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T17:12:50.220840+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityAffineGeometryIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-unity-affine-geometry-original-consumer-20261104T171250Z.json",
+      "receipt_sha256": "b7d2ebd7fec5bcc93850a5d05067c725aa2306613afe3ba7e6291eb2c229e81b",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityAffineGeometryOriginalTypeConsumer.lean",
+      "source_sha256": "70c71f95eb6e3ef927637cd673051290922f0d346fbab1707fd927bd94db79bf",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-unity-affine-geometry-original-consumer-20261104T171250Z.log",
+      "log_sha256": "df782fa273edf04bbe338084be9b864d9eefd1681c896c55f3c82a458b199563",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T17:12:52.113709+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityAffineGeometryOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityAlgebra",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityStructure",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityAlgebra_root_pow",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityAlgebraHomEquiv",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityAlgebraHomEquiv_apply",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityAlgebraHomEquiv_symm_root",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityStructure_finite_flat_lfp",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityAffineGeometryOriginalTypeConsumer.lean",
+  "consumer_sha256": "70c71f95eb6e3ef927637cd673051290922f0d346fbab1707fd927bd94db79bf",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Six examples: canonical root relation, independent-universe algebra-hom equivalence, both generator readbacks, full finite/free/finite-flat-LFP theorem and p-power specialization.",
+  "construction": "Actual AdjoinRoot of X^n-1, actual Spec map of its algebraMap. Algebra-hom equivalence evaluates the canonical root, inverse uses AdjoinRoot.liftAlgHom with the supplied root relation.",
+  "geometry": "For arbitrary commutative R and n nonzero, monic X^n-1 supplies Module.Free and Module.Finite. Actual Spec structure map is finite, flat from free module, and locally of finite presentation via the single polynomial quotient.",
+  "inputs": "Root and universal-property results allow arbitrary n, independent R and B universes, and Algebra R B. Geometry adds only n != 0. No invertibility, field, nontriviality, characteristic, primality, or reducedness premise.",
+  "repair": {
+    "audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1615_ROOT_AND_SPEC_PROJECTION_AUDIT.json",
+    "audit_sha256": "c61081b3f222ab3f8e656645cedfa2404f542c64b53ce716494669b6c9afa73c",
+    "old_source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T170347Z-RootRelationAndSpecProjection/RootsOfUnityAffineGeometry.lean",
+    "old_source_sha256": "d346e710bbf18c1e3bc820c5d58d7e3024add5caf8b4542cbf8b8920bb3d23d0",
+    "exact_reversal_verified": true,
+    "changes": "Two simpa proofs add sub_eq_zero; three Spec projection goals explicitly change to corresponding algebraMap properties. All changes proof-only; full statements and original consumer unchanged.",
+    "historical_audit_status": "Retained unexecuted/failure provenance; fresh terminal receipts establish acceptance."
+  },
+  "boundary": "Affine algebra universal property and actual scheme geometry only. No group scheme operations, Hopf compatibility, torsion-group identification, etaleness, or p-divisible-group claim.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "All seven public declarations independently checked at intended universes with standard three axioms. Source/receipt/log/compiler/output/direct-dependency hashes verified. No compiler execution or accepted source edits."
+}

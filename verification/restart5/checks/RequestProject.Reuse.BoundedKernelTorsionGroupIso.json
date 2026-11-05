@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.BoundedKernelTorsionGroupIso",
+  "start_utc": "2026-11-04T16:58:50.779550+00:00",
+  "source_sha256": "03a62eff775f53ce710619e17707916b3da55c087a1c9c4922e1918fbe8e31df",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/BoundedKernelTorsionGroupIso.olean",
+    "RequestProject/Reuse/BoundedKernelTorsionGroupIso.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.BoundedKernelTorsionRestrictionIso": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/BoundedKernelTorsionRestrictionIso.olean",
+        "bytes": 154832,
+        "sha256": "b4e130b485f0356f782677b91f3c5fb5e7af1f47dc98bf6769c79422ff6e099e"
+      }
+    ],
+    "RequestProject.Reuse.CommGroupSchemeKernelGeometry": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/CommGroupSchemeKernelGeometry.olean",
+        "bytes": 82360,
+        "sha256": "0c67a00810f5c2ee1fead5ea93befe3dff88dbfe146320a6fca8b85496d30913"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T16:58:53.349678+00:00",
+  "log_sha256": "5c4b3a338e1017e399d1e7fc0b984f4918a946a7a569483cb7e0f2cdc0ce2c3d",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/BoundedKernelTorsionGroupIso.olean",
+      "bytes": 205872,
+      "sha256": "f46a1b8e5667161b2be16142534017dd7da3603e830cf01278a9529caf67e050"
+    }
+  ]
+}

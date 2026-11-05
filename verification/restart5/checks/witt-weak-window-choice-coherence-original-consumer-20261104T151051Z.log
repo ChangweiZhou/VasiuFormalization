@@ -1,0 +1,17 @@
+import took 1.45s
+typeclass inference of Module.Flat took 109ms
+elaboration took 451ms
+cumulative profiling times:
+	attribute application 0.0141ms
+	elaboration 451ms
+	fix level params 0.928ms
+	import 1.45s
+	initialization 29.6ms
+	instantiate metavars 0.0109ms
+	interpretation 186ms
+	linting 2.2ms
+	parsing 3.26ms
+	process pre-definitions 1.72ms
+	share common exprs 2.73ms
+	type checking 76.9ms
+	typeclass inference 2.06s

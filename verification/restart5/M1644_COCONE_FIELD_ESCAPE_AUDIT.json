@@ -1,0 +1,14 @@
+{
+  "status": "UNCOMPILED parser-only repair",
+  "change": "Escape Cocone field \u03b9 as \u00ab\u03b9\u00bb under open scoped MonObj, whose inverse notation otherwise consumes the field token. All signatures/proofs/operations/consumer unchanged.",
+  "before_sha256": "12fa727b712e19d36ac37b5bc07ad9c078fe61e823c4b22cab8719794e345db3",
+  "after_sha256": "f2cc119e17b6d745c2db197fa11019c5c2324ff213a0087e4602188a1d62e578",
+  "files": {
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitStageHom.lean": "f2cc119e17b6d745c2db197fa11019c5c2324ff213a0087e4602188a1d62e578",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitStageHomIndependent.lean": "3541b160f838937382a2bad5cce2e131c652a65f8b210ffd8a58f184c63d969f",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitStageHomOriginalTypeConsumer.lean": "468d7c13c53f035e9f1a44b3595603a5cd1ad622fe10bcc87bb640b120b7d1bb",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T204720Z-M1644StageComparisonProofFailure/RequestProject.Reuse.RootsOfUnityColimitStageHom.log": "bcba6364455bf42bf861b6e43428a84943ba874d36d4cffbe8993210830a36fe",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T204720Z-M1644StageComparisonProofFailure/RootsOfUnityColimitStageHom.lean": "12fa727b712e19d36ac37b5bc07ad9c078fe61e823c4b22cab8719794e345db3",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T204720Z-M1644StageComparisonProofFailure/RequestProject.Reuse.RootsOfUnityColimitStageHom.json": "6caa0fa02932c7bd30990049795d40890138f008d7e0d731bcb3e3c03aefbd02"
+  }
+}

@@ -1,0 +1,52 @@
+import took 1.68s
+VasiuICM.rootsUnityCommGroupColimitUnderlyingDesc.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p]
+  (c : CategoryTheory.Limits.Cocone.{0, u + 1, 0, u + 2} (VasiuICM.rootsUnityPrimePowerSheafDiagram.{u} R p)) :
+  Quiver.Hom.{u + 1, u + 2}
+    (CategoryTheory.CommGrp.X.{u + 1, u + 2} (VasiuICM.rootsUnityPrimePowerColimitCommGroup.{u} R p))
+    (CategoryTheory.CommGrp.X.{u + 1, u + 2} (CategoryTheory.Limits.Cocone.pt.{0, u + 1, 0, u + 2} c))
+'VasiuICM.rootsUnityCommGroupColimitUnderlyingDesc' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 799ms
+VasiuICM.rootsUnityCommGroupColimitUnderlyingDesc_fac.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p]
+  (c : CategoryTheory.Limits.Cocone.{0, u + 1, 0, u + 2} (VasiuICM.rootsUnityPrimePowerSheafDiagram.{u} R p))
+  (r : Nat) :
+  Eq.{u + 2}
+    (CategoryTheory.CategoryStruct.comp.{u + 1, u + 2} (VasiuICM.rootsUnityPrimePowerColimitι.{u} R p r)
+      (VasiuICM.rootsUnityCommGroupColimitUnderlyingDesc.{u} R p c))
+    (CategoryTheory.Functor.map.{u + 1, u + 1, u + 2, u + 2}
+      (CategoryTheory.CommGrp.forget.{u + 1, u + 2}
+        (CategoryTheory.Sheaf.{u, u + 1, u + 1, u + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u} R) (Type (u + 1))))
+      (CategoryTheory.NatTrans.app.{0, u + 1, 0, u + 2} (CategoryTheory.Limits.Cocone.ι.{0, u + 1, 0, u + 2} c) r))
+'VasiuICM.rootsUnityCommGroupColimitUnderlyingDesc_fac' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 846ms
+VasiuICM.rootsUnityCommGroupColimitUnderlyingDesc_isMonHom.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p]
+  (c : CategoryTheory.Limits.Cocone.{0, u + 1, 0, u + 2} (VasiuICM.rootsUnityPrimePowerSheafDiagram.{u} R p)) :
+  CategoryTheory.IsMonHom.{u + 1, u + 2} (VasiuICM.rootsUnityCommGroupColimitUnderlyingDesc.{u} R p c)
+'VasiuICM.rootsUnityCommGroupColimitUnderlyingDesc_isMonHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 807ms
+VasiuICM.rootsUnityCommGroupColimitDesc.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p]
+  (c : CategoryTheory.Limits.Cocone.{0, u + 1, 0, u + 2} (VasiuICM.rootsUnityPrimePowerSheafDiagram.{u} R p)) :
+  Quiver.Hom.{u + 1, u + 2} (VasiuICM.rootsUnityPrimePowerColimitCommGroup.{u} R p)
+    (CategoryTheory.Limits.Cocone.pt.{0, u + 1, 0, u + 2} c)
+'VasiuICM.rootsUnityCommGroupColimitDesc' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 792ms
+VasiuICM.rootsUnityCommGroupColimitDesc_underlying.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p]
+  (c : CategoryTheory.Limits.Cocone.{0, u + 1, 0, u + 2} (VasiuICM.rootsUnityPrimePowerSheafDiagram.{u} R p)) :
+  Eq.{u + 2}
+    (CategoryTheory.Functor.map.{u + 1, u + 1, u + 2, u + 2}
+      (CategoryTheory.CommGrp.forget.{u + 1, u + 2}
+        (CategoryTheory.Sheaf.{u, u + 1, u + 1, u + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u} R) (Type (u + 1))))
+      (VasiuICM.rootsUnityCommGroupColimitDesc.{u} R p c))
+    (VasiuICM.rootsUnityCommGroupColimitUnderlyingDesc.{u} R p c)
+'VasiuICM.rootsUnityCommGroupColimitDesc_underlying' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 818ms
+VasiuICM.rootsUnityPrimePowerCommGroupIsColimit.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p] :
+  CategoryTheory.Limits.IsColimit.{0, u + 1, 0, u + 2} (VasiuICM.rootsUnityPrimePowerCommGroupCocone.{u} R p)
+'VasiuICM.rootsUnityPrimePowerCommGroupIsColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 777ms
+cumulative profiling times:
+	elaboration 4.84s
+	import 1.68s
+	initialization 36.9ms
+	interpretation 185ms
+	linting 2.12ms
+	parsing 0.695ms

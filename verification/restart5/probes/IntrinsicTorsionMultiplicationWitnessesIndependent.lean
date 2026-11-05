@@ -1,0 +1,8 @@
+import RequestProject.Reuse.IntrinsicTorsionMultiplicationWitnesses
+set_option pp.universes true
+#check @VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_mulByN
+#print axioms VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_mulByN
+#check @VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_comp_eq_mulByN
+#print axioms VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_comp_eq_mulByN
+#check @VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_twoSided_primePower
+#print axioms VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_twoSided_primePower

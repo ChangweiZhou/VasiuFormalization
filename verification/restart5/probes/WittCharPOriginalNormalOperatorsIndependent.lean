@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPOriginalNormalOperators
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginal_exists_normalOperators
+#print axioms VasiuICM.wittCharPOriginal_exists_normalOperators

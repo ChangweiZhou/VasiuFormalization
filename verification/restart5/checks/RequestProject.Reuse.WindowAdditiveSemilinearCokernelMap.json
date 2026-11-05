@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.WindowAdditiveSemilinearCokernelMap",
+  "start_utc": "2026-11-05T00:37:51.442897+00:00",
+  "source_sha256": "d91f37dafebcc6e463985b0161de805408b71aef9b51354f9c0f2620f9c7b11d",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WindowAdditiveSemilinearCokernelMap.olean",
+    "RequestProject/Reuse/WindowAdditiveSemilinearCokernelMap.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WindowAdditiveSemilinearCokernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WindowAdditiveSemilinearCokernel.olean",
+        "bytes": 121840,
+        "sha256": "e6bbad179e41d6ec31348d9c96e886842cca7e5071f4bd158826a364007dac11"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T00:37:53.113025+00:00",
+  "log_sha256": "8ddc8810322b62fb127f0aff4e8875b1c83155e9a5f1718599a91faa75b23054",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WindowAdditiveSemilinearCokernelMap.olean",
+      "bytes": 256912,
+      "sha256": "c1c824e10a75f3b4274ef7c2b4332acb72cd29f31b617444b9f4b85106a9cf8d"
+    }
+  ]
+}

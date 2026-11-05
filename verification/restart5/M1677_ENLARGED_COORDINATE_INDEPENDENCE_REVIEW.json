@@ -1,0 +1,247 @@
+{
+  "review": "M1677 independent read-only source and receipt review",
+  "reviewed_at_utc": "2026-11-05T00:07:49.918318+00:00",
+  "verdict": "PASS for conditional uniqueness and actual coordinate independence of native operator pair",
+  "method": "Read six active sources; compare full declaration statements, inspect printed signatures and axioms, recompute source/log/binary/artifact/dependency hashes. No compilation or proof edits.",
+  "modules": {
+    "NormalTensorEnlargedSemilinearExt": {
+      "declarations": {
+        "normalTensorEnlargedDivided_ext": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "normalTensorEnlargedOperators_unique": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedSemilinearExt.lean": {
+          "sha256": "2dd3611de5f5962f2a635ac4888a8535653113f10e10a123dec69f110609579d",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedSemilinearExtIndependent.lean": {
+          "sha256": "91307c92e47176d6bc067c30048e5f1b5b899111290cce8168d034213bccf11c",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedSemilinearExtOriginalTypeConsumer.lean": {
+          "sha256": "3e2eb08e1d78cd71b99776dcf018e3eb4679339f4e6bafd68833dd413054cfa5",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalTensorEnlargedSemilinearExt.json",
+          "sha256": "934bd4b7e94709d1a31d17d63ba04ff6dcc7e2bba9a6d09d5729bb8bc2fb09ee",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalTensorEnlargedSemilinearExt.log",
+              "sha256": "73b0dd44692fbbedfa63b661862762e546545de724ba905219b4117c4e690245",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedSemilinearExt.lean",
+              "sha256": "2dd3611de5f5962f2a635ac4888a8535653113f10e10a123dec69f110609579d",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedSemilinearExt.olean",
+              "sha256": "3ddf2913a5636b4d497b2c9ad8847580bb7adb5937fdd83ed9d4e7acb293b1a8",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedOperatorSquares.olean",
+              "sha256": "40bace916fb8048d232a43de7b2c4265890282f4df953f84e8352f146a303f42",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeSemilinearExt.olean",
+              "sha256": "4bbc17c2a11fcd030ba7c2ff7f87a2203d4ca34b880cb026cf235b68349abb9a",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/enlarged-ext-independent-20261105T000501Z.json",
+          "sha256": "615bdae20e637d93eba46f04244c6ea6ef1d7df1938474deed0a0dd0fb91d673",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/enlarged-ext-independent-20261105T000501Z.log",
+              "sha256": "e2024688ad1b28ef9ec6c6341646c0c0342872cf86040124526118c33426dfa7",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedSemilinearExtIndependent.lean",
+              "sha256": "91307c92e47176d6bc067c30048e5f1b5b899111290cce8168d034213bccf11c",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/enlarged-ext-consumer-20261105T000503Z.json",
+          "sha256": "a4e8d27773218029ba156c4e9ff86ac70a64aaba85925d60f302fa874068ca4f",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/enlarged-ext-consumer-20261105T000503Z.log",
+              "sha256": "ead2cc7e70d6d2cfc447cd91675f93997a41d63b415c1fe12b4875cc30c1472e",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedSemilinearExtOriginalTypeConsumer.lean",
+              "sha256": "3e2eb08e1d78cd71b99776dcf018e3eb4679339f4e6bafd68833dd413054cfa5",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    },
+    "NormalTensorEnlargedCoordinateIndependence": {
+      "declarations": {
+        "normalTensorEnlargedOperators_coordinate_independent": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedCoordinateIndependence.lean": {
+          "sha256": "dd2143d31e32d0b3323094690d849fed4456be445b5d402214a9cb5886c8ec94",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedCoordinateIndependenceIndependent.lean": {
+          "sha256": "ad53eb563b49b90aa372445c4955ecd9a2c94d5bd2be57e8abdfcdaed78766e2",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedCoordinateIndependenceOriginalTypeConsumer.lean": {
+          "sha256": "75fbeee7a82dc37c02704f4739dd840118c933c0a69ad134637af444aca10346",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalTensorEnlargedCoordinateIndependence.json",
+          "sha256": "382c5d783cc29da0fdbdcdd94cfb2d83530031d6382f7b1619c198f8b3634605",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalTensorEnlargedCoordinateIndependence.log",
+              "sha256": "597ab5c63a22ea4a63b59eed9739312604aa954e8a5a39bc0163acbd6c64ac80",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedCoordinateIndependence.lean",
+              "sha256": "dd2143d31e32d0b3323094690d849fed4456be445b5d402214a9cb5886c8ec94",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedCoordinateIndependence.olean",
+              "sha256": "0a3f58b6e03f983f7dbf5885a2ec7419450e863f17e2e3a6b3164d2b243f8787",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedSemilinearExt.olean",
+              "sha256": "3ddf2913a5636b4d497b2c9ad8847580bb7adb5937fdd83ed9d4e7acb293b1a8",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/enlarged-choice-independent-20261105T000601Z.json",
+          "sha256": "df152f844b0626ca24f014efa10c9dec5d46ffcfd5e83c67da651d4e2019294e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/enlarged-choice-independent-20261105T000601Z.log",
+              "sha256": "5613f9ac2ea91a7c09fced87f7eb6221139880e4ecc2bd4255976360c8245574",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedCoordinateIndependenceIndependent.lean",
+              "sha256": "ad53eb563b49b90aa372445c4955ecd9a2c94d5bd2be57e8abdfcdaed78766e2",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/enlarged-choice-consumer-20261105T000603Z.json",
+          "sha256": "2cc11dc08ded204a690498fdfdd0eeaa1c90742108c85d5549a262f0f68503bd",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/enlarged-choice-consumer-20261105T000603Z.log",
+              "sha256": "2dce8460797ac0fc50bfd66646b951f8a78899af5cafa850592420d6f387e725",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedCoordinateIndependenceOriginalTypeConsumer.lean",
+              "sha256": "75fbeee7a82dc37c02704f4739dd840118c933c0a69ad134637af444aca10346",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "entire_variable_context_and_include_list_identical": true
+    }
+  },
+  "scope": {
+    "extensionality": "Semilinear maps on range(tensor Q.subtype) \u2294 J \u2022 top are equal if they agree on original 1 \u2297 q generators and ideal multiples a \u2022 v. Proof uses tensor generator uniqueness, ideal scalar induction and sup decomposition. No normal coordinates needed.",
+    "pair_uniqueness": "F equality follows from original one-tensor readbacks; D equality follows from enlarged-generator agreement and a shared \u03b4-weighted ideal action. Equality is actual semilinear-map equality, not just readback or conjugacy.",
+    "coordinate_independence": "Two supplied compatible normal forms e,U and e2,U2 on the same P,Q yield equal target F,D on common native carriers. Both must realize the same source D,F. Four native tensor instances retained.",
+    "assumptions": [
+      "CommRing A,B and arbitrary ring hom f; ideal inclusion hIJ : I \u2264 Ideal.comap f J",
+      "Four finite coordinate types l,t,l2,t2; equivalences e,e2; BOTH certificates hQ and hQ2 for the same Q",
+      "Source \u03c3,\u03b4A,\u03b8A and target \u03c4,\u03b4B,\u03b8B; automorphisms U,U2",
+      "iMap : I \u2192 J with hi identifying its underlying values with f",
+      "h\u03c3 : f(\u03c3 a)=\u03c4(f a); h\u03b4 : f(\u03b4A a)=\u03b4B(iMap a); h\u03b8 : f \u03b8A=\u03b8B",
+      "Target frame compatibility h\u03b8B : \u03c4 a=\u03b8B*\u03b4B a for all a:J",
+      "Common source D,F and all FOUR realization certificates heD,heF,heD2,heF2"
+    ],
+    "qualification": "Not independence for arbitrary unrelated coordinate automorphisms: independence is conditional on the stated common source operators and compatible frames.",
+    "not_required": [
+      "Surjectivity of f",
+      "Exact equality I = Ideal.comap f J",
+      "Flatness",
+      "Witness \u03b4B a0 = 1"
+    ],
+    "not_proved": [
+      "Existence of coordinates, frame compatibility or realization certificates",
+      "Representability",
+      "Group or p-divisible group realization",
+      "Geometric descent/extension or full Vasiu endpoint"
+    ]
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  }
+}

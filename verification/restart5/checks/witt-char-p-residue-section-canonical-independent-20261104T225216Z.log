@@ -1,0 +1,40 @@
+import took 1.28s
+VasiuICM.wittCharPResidueSection_frobenius.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (N : Nat)
+  (hN : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1})
+  (x : WittVector.{u_2} p k),
+  Eq.{u_1 + 1} ((VasiuICM.wittCharPResidueSection.{u_1, u_2} p A k ρ hρ N hN) (WittVector.frobenius.{u_2} x))
+    (WittVector.frobenius.{u_1} ((VasiuICM.wittCharPResidueSection.{u_1, u_2} p A k ρ hρ N hN) x))
+'VasiuICM.wittCharPResidueSection_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 366ms
+VasiuICM.wittCharPResidueSection_unique.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (N : Nat)
+  (hN : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1})
+  (s : RingHom.{u_2, u_1} (WittVector.{u_2} p k) (WittVector.{u_1} p A)),
+  Eq.{u_2 + 1} (RingHom.comp.{u_2, u_1, u_2} (WittVector.map.{u_1, u_2} ρ) s)
+      (RingHom.id.{u_2} (WittVector.{u_2} p k)) →
+    (∀ (x : WittVector.{u_2} p k), Eq.{u_1 + 1} (s (WittVector.frobenius.{u_2} x)) (WittVector.frobenius.{u_1} (s x))) →
+      Eq.{max (u_1 + 1) (u_2 + 1)} s (VasiuICM.wittCharPResidueSection.{u_1, u_2} p A k ρ hρ N hN)
+'VasiuICM.wittCharPResidueSection_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 364ms
+VasiuICM.wittCharPResidueSection_exponent_independent.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (N M : Nat)
+  (hN : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1})
+  (hM : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) M) Bot.bot.{u_1}),
+  Eq.{max (u_1 + 1) (u_2 + 1)} (VasiuICM.wittCharPResidueSection.{u_1, u_2} p A k ρ hρ N hN)
+    (VasiuICM.wittCharPResidueSection.{u_1, u_2} p A k ρ hρ M hM)
+'VasiuICM.wittCharPResidueSection_exponent_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 363ms
+cumulative profiling times:
+	elaboration 1.09s
+	import 1.28s
+	initialization 29.1ms
+	interpretation 140ms
+	linting 1.03ms
+	parsing 0.427ms

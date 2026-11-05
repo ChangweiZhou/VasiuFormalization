@@ -1,0 +1,214 @@
+{
+  "module": "RequestProject.Reuse.RootsOfUnityPowerCommGroupSheaf",
+  "start_utc": "2026-11-04T18:58:54.209936+00:00",
+  "source_sha256": "9dfa19e59d3a3981e7d57502c483cff8a0ce941c7d29aa5b53ff41c70aa5673d",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerCommGroupSheaf.olean",
+    "RequestProject/Reuse/RootsOfUnityPowerCommGroupSheaf.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RootsOfUnityPowerSheafificationEpi": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerSheafificationEpi.olean",
+        "bytes": 144432,
+        "sha256": "a0c92105fb062aed9dbfb1ee5385f01adf8648a318d78ec035da59c28fed7d9f"
+      }
+    ],
+    "Mathlib.CategoryTheory.Sites.CartesianMonoidal": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.ilean",
+        "bytes": 17151,
+        "sha256": "e58a9c59ccb8fa8696a679dd167d2994e686db352c446e0bb6e7054f818594cb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.ilean.hash",
+        "bytes": 16,
+        "sha256": "e644ec75c0b90da78eafe251fc6c473685f1e2b62ed692073f0e9a99a8cb08de"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.ir",
+        "bytes": 1296,
+        "sha256": "8e7ad76e38a86933a52b00063e66f608e2230b4480010f4928f0c686a43765e1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.ir.hash",
+        "bytes": 16,
+        "sha256": "144357e823f54706146aaf0f4852e65c2f6679f97ecf5e61c38e8dea05bb5e01"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.olean",
+        "bytes": 159216,
+        "sha256": "69814efd589e7971e3741c2670c9d748c3d8b1692b08b1616aa5299a502428ca"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.olean.hash",
+        "bytes": 16,
+        "sha256": "f6d645f5a840c27b53f120549c017fa5782bd4069f082a0cfc2407e3b2155cc7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.olean.private",
+        "bytes": 66232,
+        "sha256": "d8852eb813776e264f1a703ccfd7c56cce95d8c1ef806d89e91facaaa296a71d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.olean.private.hash",
+        "bytes": 16,
+        "sha256": "353c28b5bef0b960bfbcd64cbe284cc2c590988f7d5b4253bf1ba55c69d36685"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.olean.server",
+        "bytes": 6048,
+        "sha256": "f96a93fcca1685a424e615af5219e4850dfbf862aa69ff5dac78fbd0aa79b819"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.olean.server.hash",
+        "bytes": 16,
+        "sha256": "9d09006417296100036f69f577477da7636dfa24b42351b8994a2b54e8bb8df3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.trace",
+        "bytes": 247,
+        "sha256": "3be43e4c0b6165646f049b3d5e3b6f103b599a699e622291d60c438d2ea33aad"
+      }
+    ],
+    "Mathlib.CategoryTheory.Limits.Yoneda": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.ilean",
+        "bytes": 33011,
+        "sha256": "317fea26eaddc7fa9bb46c0ce9db6eb3bcd7c01343e90dabf02860acab41f332"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.ilean.hash",
+        "bytes": 16,
+        "sha256": "6237c71f9f4ac3236dca5ebf304b1abea38634c53ab29977bf37ea544cd5e6e6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.ir",
+        "bytes": 13656,
+        "sha256": "9da898222dbdc848a70e547ac4acb17ecd0991bbb987c50e7ecd044f4ed2985d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.ir.hash",
+        "bytes": 16,
+        "sha256": "3edbcb6378cdea5bd67b7dc7a521010fe9218e73f5701d16698a370f6a66dbb6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.olean",
+        "bytes": 233320,
+        "sha256": "8b3dd2713e9a5c34bee921f92c6cd524d64f2faf841d4c7e05b2bdc0bec92b9b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.olean.hash",
+        "bytes": 16,
+        "sha256": "93f652efd19a5b14617ccb3fc0fcb0f8a6cddc64049eeb5dd08d81ab0a168476"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.olean.private",
+        "bytes": 181280,
+        "sha256": "74b87e31d0bc9c49e3bd514aea21c7b9933a8260cdf9e6c4c67eb937dd887f2a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.olean.private.hash",
+        "bytes": 16,
+        "sha256": "2b4bbd965a896b9bcfb54dadb6650e4341d57bcc76a53fbac1f87ddce15451ad"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.olean.server",
+        "bytes": 11152,
+        "sha256": "33317c464df8ef3ed92cbbfb3c0f74c97d80d0e673199fbf864b4676e1abbda6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.olean.server.hash",
+        "bytes": 16,
+        "sha256": "05f218cb046819a3d8cdcfe0e46ed02960af72b3a3a6139b46be9262337a83cf"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.trace",
+        "bytes": 247,
+        "sha256": "d4c2802e117d1272603672b78a378227999b599fd0fd0a7481357bbed124a99f"
+      }
+    ],
+    "Mathlib.CategoryTheory.Monoidal.CommGrp_": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.ilean",
+        "bytes": 45226,
+        "sha256": "2ae704be952f0173b58a03031734fc424ed9e19709ec3cf31a7cd6a53ccca543"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.ilean.hash",
+        "bytes": 16,
+        "sha256": "4c6112ff770c0c58f770142b922ef597bca7c0a73496865b17af93d844f6a1a0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.ir",
+        "bytes": 55912,
+        "sha256": "c455e4e0eb07392dd2b1f3592f55dc171e4e1199eb63541c3f5b9311c5f8c4e3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.ir.hash",
+        "bytes": 16,
+        "sha256": "248a5e893d3b386c1fbfdcd5f887ed9617a5a6ee93ccc385e18da7923f163689"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.olean",
+        "bytes": 670016,
+        "sha256": "41f0a2d8fbe35e974b1a8bc087c071349e06570e74456a447fdefe289a1522a4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.olean.hash",
+        "bytes": 16,
+        "sha256": "6ee119420c6be1d2401bfe8263d642268147a8288fd6fe89c2006b5379a78fba"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.olean.private",
+        "bytes": 322288,
+        "sha256": "07b461cb411ea503d1994be7460942d61977c8b470f99971acff760b20727cfa"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.olean.private.hash",
+        "bytes": 16,
+        "sha256": "8c1d49042b61094a1ace89278afb5add2ba51e609874c4272a4e18a0d49996c6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.olean.server",
+        "bytes": 25352,
+        "sha256": "d7cc416c59322de90d7e1b7d69a3f64be346362f2a7cabe634504f9faf42814b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.olean.server.hash",
+        "bytes": 16,
+        "sha256": "6b1b223c0b62a079ed220ed4248acfb78f1863d3e6a879692f9e358ffa5ecb01"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.trace",
+        "bytes": 247,
+        "sha256": "00902e8db34013d88034b7cf54287f2d2c8c5d6ee3304f1f7017b856fb36c4c9"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T18:58:57.279115+00:00",
+  "log_sha256": "cf1faacfa061cc8d7ad98f7f9bb517ac6bcf8a55ec7c8e44f430539e65b2454f",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerCommGroupSheaf.olean",
+      "bytes": 109128,
+      "sha256": "c369f74342de87059bac9ede5300e7551e0b68d716e1aec91da20ac86e59ba51"
+    }
+  ]
+}

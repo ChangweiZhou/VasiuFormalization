@@ -1,0 +1,342 @@
+{
+  "milestone": "M1672",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedLocalRing.lean",
+  "source_sha256": "77367a27a5c14f9d1572ee62c32cb9b9512c97458aa79a68cce69c5014863213",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedLocalRing.json",
+      "receipt_sha256": "58e1b957766052a7542d070741f6469c5fc226dc64b043ec257771950241b0a3",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedLocalRing.log",
+      "verified_receipt": {
+        "module": "RequestProject.Reuse.WittCharPRestrictedLocalRing",
+        "start_utc": "2026-11-04T23:42:33.978827+00:00",
+        "source_sha256": "77367a27a5c14f9d1572ee62c32cb9b9512c97458aa79a68cce69c5014863213",
+        "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+        "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+        "command": [
+          "timeout",
+          "--kill-after=5s",
+          "180",
+          "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+          "--profile",
+          "-DElab.async=false",
+          "-j1",
+          "-M6500",
+          "-DmaxHeartbeats=200000",
+          "-DsynthInstance.maxHeartbeats=20000",
+          "-o",
+          "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedLocalRing.olean",
+          "RequestProject/Reuse/WittCharPRestrictedLocalRing.lean"
+        ],
+        "direct_dependencies": {
+          "RequestProject.Reuse.WittCharPRestrictedJacobson": [
+            {
+              "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedJacobson.olean",
+              "bytes": 510912,
+              "sha256": "09de90e6633ae6ea6b5947eb37a96a5de2afa7e7fee18136a2c2846916207b2f"
+            }
+          ],
+          "Mathlib.RingTheory.Ideal.Quotient.Nilpotent": [
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Nilpotent.ilean",
+              "bytes": 9587,
+              "sha256": "3c4c471a459895a3a1216055cf3e49d3bb5a2f5cb958c83d031bd73963f9309e"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Nilpotent.ilean.hash",
+              "bytes": 16,
+              "sha256": "477ac40147194cc3c10c61e59442c69d81f8febb18e6ad90fed09146120a0e97"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Nilpotent.ir",
+              "bytes": 1296,
+              "sha256": "18348581d92884e22ed9dd9c14fd764a524caf011f186633e563fb57cd0a5530"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Nilpotent.ir.hash",
+              "bytes": 16,
+              "sha256": "a154ec7272693897f120e7b359eaf67ec3906045f1647aacf2bbba8259c448e9"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Nilpotent.olean",
+              "bytes": 62224,
+              "sha256": "1794517029527f3d908cb9af221263577768cd791c37465162e9e9586d2463eb"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Nilpotent.olean.hash",
+              "bytes": 16,
+              "sha256": "78552de1e835bd4a809fee8b7698f175e8f482d8a12656cd6f184f30c141e02b"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Nilpotent.olean.private",
+              "bytes": 170816,
+              "sha256": "79cf6e4b8d6bceb22ef5773676d8723d394eb406d81049d076a3556c5f363fc4"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Nilpotent.olean.private.hash",
+              "bytes": 16,
+              "sha256": "c0796536b2826fdb242c71ea4cad727b4a39dc7b0fb0d1e416a5bcbdee36494b"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Nilpotent.olean.server",
+              "bytes": 3440,
+              "sha256": "dcca2e3daeabcb80a0eb1e8a7137e505ac0a130fce2ce2ee347b7d4253bd1238"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Nilpotent.olean.server.hash",
+              "bytes": 16,
+              "sha256": "7a82dd705200afeeba712f1d55d35f9075be9ae967fce768636b5c0b7f56c2ae"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Nilpotent.trace",
+              "bytes": 247,
+              "sha256": "44bb9320c71f762bad99e892113a2af58dc33888bb006242a08094c1c00ee6cc"
+            }
+          ],
+          "Mathlib.RingTheory.LocalRing.Basic": [
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.ilean",
+              "bytes": 13198,
+              "sha256": "0fe8572e3055ad7762cafc192266f7619a674d2d42c57e81583180c3083fbff0"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.ilean.hash",
+              "bytes": 16,
+              "sha256": "119171fdec8878ad0aefba898419c43865d0e4351be743864f4d80b9c75e7ac7"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.ir",
+              "bytes": 1216,
+              "sha256": "a9701d89d0a70b18457e26672690fe9e5f68758ec7e6ea5bad25d067beaa3546"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.ir.hash",
+              "bytes": 16,
+              "sha256": "2d2e1dc85d8d6ab2c3aef2bae473c1ced7bcc139ffcfac333a2573edc5459cf5"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.olean",
+              "bytes": 68504,
+              "sha256": "34a2939276f0ebea1555d13b54dc9d9175d20a45ecfb1b7e602fc237898b4b39"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.olean.hash",
+              "bytes": 16,
+              "sha256": "1c6dfabb0af60e6cf49224c79aeb273c40a425b00977e969ece932beedeccadf"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.olean.private",
+              "bytes": 124784,
+              "sha256": "48e6de3fb9071c7e2d44d71a514e94056de3e1ee9b3e0ed4f7f6c36d60020733"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.olean.private.hash",
+              "bytes": 16,
+              "sha256": "4b95293a202a2af06db6b31aa974c8239d5f034ab5169ccd14d0c9c9362dbb50"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.olean.server",
+              "bytes": 5584,
+              "sha256": "423e72d39e19f7d11be0b94b307ac64206990ff8eff530f26bcbb3b480cc0a1f"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.olean.server.hash",
+              "bytes": 16,
+              "sha256": "07dee5c96b3cbba02943554dfefe7fd7a856e2bc0ab1e4bb2b8f609e3a03d514"
+            },
+            {
+              "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.trace",
+              "bytes": 247,
+              "sha256": "0244f09e296b01b31bea3f600b97f5a471c23fc95ebcd7b30073403b941d27ab"
+            }
+          ]
+        },
+        "runtime": "isolated5",
+        "old_runtime4_outcome": "unknown",
+        "exit_code": 0,
+        "finish_utc": "2026-11-04T23:42:36.437142+00:00",
+        "log_sha256": "2008e60cbddd98c4c8ab084df1d0c8770074492c3d1ebc609bc76257f119bb5a",
+        "artifacts": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedLocalRing.olean",
+            "bytes": 412224,
+            "sha256": "82ed3e65c773ce43a35389988bfb10272419c7350e2db5f601fc77d7bd2a6b50"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-local-ring-independent-20261104T234236Z.json",
+      "receipt_sha256": "3eafc508b799546cbfc5cc76b4d5e2aec2f2196c3ef06e6728b497262ca3b2a6",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-local-ring-independent-20261104T234236Z.log",
+      "verified_receipt": {
+        "start_utc": "2026-11-04T23:42:36.469925+00:00",
+        "source": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedLocalRingIndependent.lean",
+        "source_sha256": "84d338a5af9e4cc095557817667878f579714f4c10de7897db0c1b223b1a1dbd",
+        "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+        "command": [
+          "timeout",
+          "--kill-after=5s",
+          "180",
+          "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+          "--profile",
+          "-DElab.async=false",
+          "-j1",
+          "-M6500",
+          "-DmaxHeartbeats=200000",
+          "-DsynthInstance.maxHeartbeats=20000",
+          "/tmp/vasiu-arithmetic-base/WittCharPRestrictedLocalRingIndependent.lean"
+        ],
+        "mode": "focused probe-only with supported phase profiling",
+        "exit_code": 0,
+        "finish_utc": "2026-11-04T23:42:39.416307+00:00",
+        "log_sha256": "467aaa1c4285cba191c020767f0543c5a81164d33c418851452e445e12dcc6c4"
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-local-ring-original-consumer-20261104T234239Z.json",
+      "receipt_sha256": "12a8dc72ba985e95b1cbed88093930729ad54c462e9890bd0d1b7f053b870a45",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-local-ring-original-consumer-20261104T234239Z.log",
+      "verified_receipt": {
+        "start_utc": "2026-11-04T23:42:39.444515+00:00",
+        "source": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedLocalRingOriginalTypeConsumer.lean",
+        "source_sha256": "1d70c88eb06f1fca3f7bd9e0e3b6c5d5b76cb2878d3477df92adf8b71c77925d",
+        "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+        "command": [
+          "timeout",
+          "--kill-after=5s",
+          "180",
+          "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+          "--profile",
+          "-DElab.async=false",
+          "-j1",
+          "-M6500",
+          "-DmaxHeartbeats=200000",
+          "-DsynthInstance.maxHeartbeats=20000",
+          "/tmp/vasiu-arithmetic-base/WittCharPRestrictedLocalRingOriginalTypeConsumer.lean"
+        ],
+        "mode": "focused probe-only with supported phase profiling",
+        "exit_code": 0,
+        "finish_utc": "2026-11-04T23:42:41.400409+00:00",
+        "log_sha256": "338d9be7341373e6c1d67d66d05022d1a5aef5cc7c9a2afaa9a61938bf048d37"
+      }
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.wittTest_isUnit_iff_residue",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittTest_isLocalRing",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedResidue",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestricted_isUnit_iff_residue",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestricted_isLocalRing",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedLocalRingIndependent.lean",
+  "probe_sha256": "84d338a5af9e4cc095557817667878f579714f4c10de7897db0c1b223b1a1dbd",
+  "consumer": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedLocalRingOriginalTypeConsumer.lean",
+  "consumer_sha256": "1d70c88eb06f1fca3f7bd9e0e3b6c5d5b76cb2878d3477df92adf8b71c77925d",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Five full signatures: generic residue-unit criterion and locality, literal restricted residue ring hom, restricted residue-unit criterion and locality.",
+  "generic_inputs": "CommRing A, Field k, actual surjective rho and nilpotent kernel bound only. Generic leaves require no p, characteristic, perfection or locality input.",
+  "generic_argument": "Transport a nonzero residue unit through the inverse actual quotientKerEquivOfSurjective, then apply official IsNilpotent.isUnit_quotient_mk_iff. Derive IsLocalRing A from the unit-or-unit criterion when a+b=1; Nontrivial A follows from rho into a field.",
+  "restricted_argument": "Residue is literally rho composed with the already constructed restricted head ring hom. Compose M1670 native head-unit iff with generic residue-unit iff. Derive IsLocalRing B by the same sum-one residue argument and Nontrivial B from its actual residue map.",
+  "instance_scope": "The conclusions are theorems, not global instances. Only proof-local Nontrivial witnesses are installed. No ring/module/action replacement and no supplied locality, perfection of A or p-regularity.",
+  "universe_axioms": "Five public declarations at two independent universes, exactly propext/Classical.choice/Quot.sound; no private declarations.",
+  "worker_audit": {
+    "path": "/tmp/vasiu-arithmetic-base/M1672_RESTRICTED_LOCALITY_AUDIT_WORKER.json",
+    "sha256": "43c363974adf84875fbf250ff72f1768817bbdef2b4f3b72f1ae44c6a16cea5f",
+    "artifacts_and_dependencies_verified": true,
+    "dependencies": {
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedJacobson.lean": {
+        "exists": true,
+        "sha256": "e82b28b2634af406ea40f25ae4ad9e6f19447226c83804c7b8a6896df9b5b3a6"
+      },
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedJacobson.olean": {
+        "exists": true,
+        "sha256": "09de90e6633ae6ea6b5947eb37a96a5de2afa7e7fee18136a2c2846916207b2f"
+      },
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/Mathlib/RingTheory/Ideal/Quotient/Nilpotent.lean": {
+        "exists": true,
+        "sha256": "33831030046bb5f02d17231e1020d51521429bbd569b9a3f4d710be3f85cc0ab"
+      },
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Nilpotent.olean": {
+        "exists": true,
+        "sha256": "1794517029527f3d908cb9af221263577768cd791c37465162e9e9586d2463eb"
+      },
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/Mathlib/RingTheory/LocalRing/Basic.lean": {
+        "exists": true,
+        "sha256": "ae156443cc93a97bdddd3e62a6deeefeba01149d69cbb39f5453c8d53ac75052"
+      },
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Basic.olean": {
+        "exists": true,
+        "sha256": "34a2939276f0ebea1555d13b54dc9d9175d20a45ecfb1b7e602fc237898b4b39"
+      }
+    },
+    "historical_status": "UNCOMPILED retained as pre-run provenance; fresh successful gates establish acceptance."
+  },
+  "official_scope": "Exact installed Quotient.Nilpotent and LocalRing.Basic sources/oleans match worker hashes, and receipt-listed direct artifacts match. No build/restoration or additional archival provenance assertion.",
+  "stdout": {
+    "path": "/tmp/witt-char-p-restricted-local-ring.stdout",
+    "sha256": "b6ecb95c90288c6dca9455fabd1df1cfd71bfd0a72a8785fc9e27e8c65005c61"
+  },
+  "boundary": "Actual characteristic-p restricted ring locality. Frame packaging, mixed-characteristic restricted rings and general realization remain separate.",
+  "first_try": true,
+  "cap_changes": false,
+  "metadata_exclusion": false,
+  "new_axioms": false,
+  "audit": "All three fresh receipts source-bound and terminal zero; source/log/compiler/output/direct dependency hashes, production/TA equality and full unchanged consumer checked. No compilation or source edits."
+}

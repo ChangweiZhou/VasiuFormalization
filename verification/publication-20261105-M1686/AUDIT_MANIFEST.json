@@ -1,0 +1,72 @@
+{
+  "cutoff": "M1596\u2013M1686",
+  "parent": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "inventory_parts": [
+    {
+      "path": "verification/publication-20261105-M1686/FILE_HASHES_00.json",
+      "bytes": 44474,
+      "sha256": "567a5380e10cd77aa1cdcdcc2fea14e9b57742e612d19da2e7dbe76b9a53b184",
+      "git_blob_sha": "78c456286a4af44e9140017f86c9b1df9330e078"
+    },
+    {
+      "path": "verification/publication-20261105-M1686/FILE_HASHES_01.json",
+      "bytes": 43359,
+      "sha256": "6cf59bb2d1a65d92158c54575a216cc2e377e8aa58ea1630410fba17f258f2e1",
+      "git_blob_sha": "85daef222022ebc106fcbd63af410ab1a5db3845"
+    },
+    {
+      "path": "verification/publication-20261105-M1686/FILE_HASHES_02.json",
+      "bytes": 46705,
+      "sha256": "5e478c04a0833e56e344abee1d27c4c4c6ed9e2834334401847f65d32f6692c2",
+      "git_blob_sha": "708b9cf97d0f5c712bc41bcab26ffeeb521542ee"
+    },
+    {
+      "path": "verification/publication-20261105-M1686/FILE_HASHES_03.json",
+      "bytes": 49642,
+      "sha256": "7e789ff57d22dd9d409bc8cdbd68ff7ce8a613e580441d75d07136275df0e83f",
+      "git_blob_sha": "f996ae6960002df52bfa319a0e0235cbfb6a39af"
+    },
+    {
+      "path": "verification/publication-20261105-M1686/FILE_HASHES_04.json",
+      "bytes": 50243,
+      "sha256": "d6070b03ac7be289767a27b14be183e1308bd97a468839db4d26a0bbc12f1576",
+      "git_blob_sha": "a9e2a4e82858f7bdc8478de5cec2f4c14d5052db"
+    },
+    {
+      "path": "verification/publication-20261105-M1686/FILE_HASHES_05.json",
+      "bytes": 50934,
+      "sha256": "bbc1fab799c8500578ed64755b6d11b06ed2358f2e6aaf85d30a47f2b2477bfc",
+      "git_blob_sha": "73525c7780857146b81e0c71eb04a0cb1ea98e37"
+    },
+    {
+      "path": "verification/publication-20261105-M1686/FILE_HASHES_06.json",
+      "bytes": 48491,
+      "sha256": "93467d3ce43b74af1bae83236789a5011d429465ac112468440fc405f167623d",
+      "git_blob_sha": "b4e07ac711e8498757dbaaca8fd8a858c8452183"
+    },
+    {
+      "path": "verification/publication-20261105-M1686/FILE_HASHES_07.json",
+      "bytes": 1922,
+      "sha256": "5cc1deda535264d0596ae0e5339768789d7383b6514b120bcfbfa46ed946512f",
+      "git_blob_sha": "24f98492dc1dd7a3906f53b9487077071ce4c847"
+    }
+  ],
+  "unchanged_packet_paths": [
+    "RequestProject/Crystalline/PDivisibleGroup.lean",
+    "RequestProject/Crystalline/TorsionHom.lean"
+  ],
+  "verification": {
+    "frozen_packet_hashes": "all91 verified",
+    "import_closure_modules": 270,
+    "missing_imports": [],
+    "source_differences_from_frozen_cutoff": [],
+    "changed_sources_with_exact_successful_named_receipts": 101,
+    "local_compiled_output_hash_matches": 101,
+    "successful_source_and_log_bound_execution_receipts": 310,
+    "whole_repository_build": false,
+    "status_erratum": "verification/publication-20261105-M1686/STATUS_ERRATUM.json",
+    "preserved_previously_corrected_dependency_comments": 26
+  },
+  "excluded": "M1687+, failed and unfinished candidates, private recovery archives, secrets and compiled artifacts.",
+  "scope_and_gaps": "verification/publication-20261105-M1686/M1686_PUBLICATION_SCOPE.md"
+}

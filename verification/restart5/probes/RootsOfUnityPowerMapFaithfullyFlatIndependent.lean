@@ -1,0 +1,12 @@
+import RequestProject.Reuse.RootsOfUnityPowerMapFaithfullyFlat
+set_option pp.universes true
+#check @VasiuICM.rootsUnityPowerRootCover_faithfullyFlat
+#print axioms VasiuICM.rootsUnityPowerRootCover_faithfullyFlat
+#check @VasiuICM.rootsUnityPowerAlgebra_faithfullyFlat
+#print axioms VasiuICM.rootsUnityPowerAlgebra_faithfullyFlat
+#check @VasiuICM.rootsUnityPowerAlgHom_faithfullyFlat
+#print axioms VasiuICM.rootsUnityPowerAlgHom_faithfullyFlat
+#check @VasiuICM.rootsUnityPowerMap
+#print axioms VasiuICM.rootsUnityPowerMap
+#check @VasiuICM.rootsUnityPowerMap_finite_flat_surjective_lfp
+#print axioms VasiuICM.rootsUnityPowerMap_finite_flat_surjective_lfp

@@ -1,0 +1,12 @@
+import RequestProject.Reuse.RootsOfUnityTailKernelDiagram
+set_option pp.universes true
+#check VasiuICM.rootsUnityTailNativeUnit
+#print axioms VasiuICM.rootsUnityTailNativeUnit
+#check VasiuICM.rootsUnityTailNativeUnit_app
+#print axioms VasiuICM.rootsUnityTailNativeUnit_app
+#check VasiuICM.rootsUnityTailKernel_toUnit_app
+#print axioms VasiuICM.rootsUnityTailKernel_toUnit_app
+#check VasiuICM.rootsUnityTailKernel_square
+#print axioms VasiuICM.rootsUnityTailKernel_square
+#check VasiuICM.rootsUnityTailKernel_isPullback
+#print axioms VasiuICM.rootsUnityTailKernel_isPullback

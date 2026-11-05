@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.RootsOfUnityPowerGroupMorphism",
+  "start_utc": "2026-11-04T18:26:50.288302+00:00",
+  "source_sha256": "76980edd2f50139e4a690b00bda23e5cc2e19e6d686facafb8225dcfa8f6e33f",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerGroupMorphism.olean",
+    "RequestProject/Reuse/RootsOfUnityPowerGroupMorphism.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RootsOfUnityPowerMapFaithfullyFlat": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerMapFaithfullyFlat.olean",
+        "bytes": 158448,
+        "sha256": "51420d661bc2ff42a7d4a16c6a762615602b153c502f884de0788373a74ac6d5"
+      }
+    ],
+    "RequestProject.Reuse.RootsOfUnityDivisibilityInclusion": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityDivisibilityInclusion.olean",
+        "bytes": 224832,
+        "sha256": "2d011c34a206d9f6335ebaecbbde3e778f968ecf246b9bad64c5276ee07bba7a"
+      }
+    ],
+    "RequestProject.Reuse.RootsOfUnityIntrinsicMultiplication": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityIntrinsicMultiplication.olean",
+        "bytes": 135384,
+        "sha256": "2b6a162d3a4040b1b9c2608d1d645227ab587bbd15a5dfca6b2993ca1aa03940"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T18:26:53.768516+00:00",
+  "log_sha256": "4f97278cf7a664b1b6a927e48ffcf2328c21af22d882605420d4060f65a16a85",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerGroupMorphism.olean",
+      "bytes": 216176,
+      "sha256": "bb5f83a094c0f985ca8f3b25d30caea7c1b4cef9829bc0d642970154a98c8122"
+    }
+  ]
+}

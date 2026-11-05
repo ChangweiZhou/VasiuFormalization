@@ -1,0 +1,45 @@
+{
+  "status": "UNCOMPILED_PROOF_ONLY_REPAIR",
+  "compiler_run": false,
+  "production_edits": false,
+  "theorem_signatures_byte_identical": true,
+  "original_source_sha256": "ae04114d6176f81e3439f6464cab4c20cede544b2f5580e1433b3816940b66ba",
+  "candidate_source_sha256": "d67fb7e1e1631a507beb62f363a54901e7d1661f913b1bbc0eb6f0bc83963d8b",
+  "changes": [
+    "Type underlying inclusion j and arrow aa at the original CommGrp.X carriers; recover canonical IsMonHom from their existing Mon.Hom.isMonHom_hom fields, and use hlj in cancellation.",
+    "Give the existing unique sheaf lift a typed alias l at the original group carrier before deriving its compatibility; do not replace any group structure.",
+    "Expand U.map_comp and expose literal l in the factorization proof.",
+    "Install Mono explicitly for exact U.map inclusion projections in uniqueness and mono/epi proofs."
+  ],
+  "unchanged": "All theorem statements/actions/universes, full original consumer and independent probe. No new hypothesis, group law, choice of kernel or terminal object.",
+  "files": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnityCommGroupKernelLiftBeforeCanonicalRepair.lean",
+      "sha256": "ae04114d6176f81e3439f6464cab4c20cede544b2f5580e1433b3816940b66ba"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnityCommGroupKernelLift.lean",
+      "sha256": "d67fb7e1e1631a507beb62f363a54901e7d1661f913b1bbc0eb6f0bc83963d8b"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnityCommGroupKernelLiftCanonicalRepair.diff",
+      "sha256": "72fa664a8e4584b638c7524f50df1aebcb52cd41a22fc744b98ac27d9ea2e2a1"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnityCommGroupKernelLiftOriginalTypeConsumer.lean",
+      "sha256": "c5c2b5cfd93be0025cdbc6b4affaef846f57ee3d6befbc7f8a869ecfbdd437ba"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnityCommGroupKernelLiftIndependent.lean",
+      "sha256": "f90d0d142712d3b1df75ec7f2c8f249bda3b34e5d27beb08751dfe3ea0b9b5e0"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T192434Z-M1635CanonicalGroupLift/RequestProject.Reuse.RootsOfUnityCommGroupKernelLift.log",
+      "sha256": "42df2b559d3946999cc8e2cbf47a5b98ace9fadff537e98e20800e27058f8a2b"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T192434Z-M1635CanonicalGroupLift/RequestProject.Reuse.RootsOfUnityCommGroupKernelLift.json",
+      "sha256": "64dabe6393e2d65d9bf1be35ad61ecf3fb4d2f9ebdb2ce10e041819122a88c28"
+    }
+  ]
+}

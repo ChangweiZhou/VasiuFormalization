@@ -1,0 +1,177 @@
+{
+  "milestone": "M1651",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityTailNativePowerKernel.lean",
+  "source_sha256": "ef0c8354ab77fc174db382d513a32f7fdcf996703011853ef95095bf955feeb5",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityTailNativePowerKernel.json",
+      "receipt_sha256": "d42d58843a0e348b902504a60a6feb3214e9affd539a7070bab5397c81518a9e",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityTailNativePowerKernel.lean",
+      "source_sha256": "ef0c8354ab77fc174db382d513a32f7fdcf996703011853ef95095bf955feeb5",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityTailNativePowerKernel.log",
+      "log_sha256": "521f9479821b6645a40f40058bca6106baf04d001d89db9199f8f247d2ddc15b",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T21:51:14.712186+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityTailNativePowerKernel.olean",
+          "bytes": 122480,
+          "sha256": "f81618a2c9012c0d06f122dc647518d0a83d6427d3e98174f65f62b0982d2aec"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityNativePowerKernel": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityNativePowerKernel.olean",
+            "bytes": 257328,
+            "sha256": "430d3852c13a6dffe5d2fe1a8398525257764c4c4910206b14e46ccc83b3f926"
+          }
+        ],
+        "RequestProject.Reuse.RootsOfUnityColimitTailComparison": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitTailComparison.olean",
+            "bytes": 146376,
+            "sha256": "51a25e97b490a4053abf6d98b088b0751b21a52a84e864760cc6f43d06bae16f"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityTailNativePowerKernel.olean",
+        "RequestProject/Reuse/RootsOfUnityTailNativePowerKernel.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-tail-native-power-kernel-independent-20261104T215114Z.json",
+      "receipt_sha256": "7054f467cc35669bdb01547f9944cf13cb180615808d7825fc27167ea78382da",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityTailNativePowerKernelIndependent.lean",
+      "source_sha256": "10643773ef05561d292dc689921938429d7c726f717764d8a0a5114177dc1dfb",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-tail-native-power-kernel-independent-20261104T215114Z.log",
+      "log_sha256": "72c54633acbee390bef26b4a49ebfed827acd0a351fb378347360e731009a4ad",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T21:51:20.578991+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityTailNativePowerKernelIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-tail-native-power-kernel-original-consumer-20261104T215120Z.json",
+      "receipt_sha256": "53cdd7dc1303347c10c73d9692fdfa9cf8e1214aeb3c71dd77445fca36535a4a",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityTailNativePowerKernelOriginalTypeConsumer.lean",
+      "source_sha256": "56d3cae15a09077fd6c5bea0a29903a8b9be1cf93bf4b41d31fa9285a3527eac",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-tail-native-power-kernel-original-consumer-20261104T215120Z.log",
+      "log_sha256": "6e65a9174dc1e154602a6cf3de843a2f405babc9d421375e206f5b65a1eff0d8",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T21:51:22.805764+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityTailNativePowerKernelOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityTailNativePowerKernel_component",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityTailNativePower",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityTailNativePower_app",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityTailNativePower_component_isPullback",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityTailNativePowerKernelIndependent.lean",
+  "probe_sha256": "10643773ef05561d292dc689921938429d7c726f717764d8a0a5114177dc1dfb",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityTailNativePowerKernelOriginalTypeConsumer.lean",
+  "consumer_sha256": "56d3cae15a09077fd6c5bea0a29903a8b9be1cf93bf4b41d31fa9285a3527eac",
+  "consumer_unchanged": true,
+  "consumer_coverage": "All four full original interfaces: literal component pullback, actual tail natural endomorphism, exact component formula, pullback with that same endomorphism.",
+  "inputs": "Arbitrary commutative R at common u; nonzero natural p; arbitrary r,k including zero. No primality, kernel, Mono or naturality premise.",
+  "private_inventory": [
+    {
+      "name": "rootsUnity_nativeKernel_transport",
+      "role": "Equality elimination N=m*n transports the existing native finite kernel theorem, with the original divisibility witness; no altered arrow or native action.",
+      "evidence": "Compiled in named source; transitive axioms covered by public component theorem. Not separately probed."
+    }
+  ],
+  "component_construction": "Rewrite only the checked literal constant-to-tail component, then specialize native kernel transport using pow_add p r k and actual power divisibility. Native identity section and p^r power on mu_(p^(r+k)) are retained.",
+  "naturality": "Existing tail map is the literal mapped prime-power transition and inherits its existing IsMonHom certificate. MonObj.comp_pow and pow_comp identify both sides with the same native Hom power of that transition. No naturality assumption or tensor-faithfulness premise.",
+  "actions": "Same existing tail diagram, fixed sheaf site, canonical group operations and Type(u+1). Power is native Hom-monoid multiplication, not categorical iteration. App formula is rfl; final pullback reuses the exact constructed endomorphism.",
+  "universe_axioms": "Four public declarations independently checked with arbitrary common u and exactly propext/Classical.choice/Quot.sound.",
+  "boundary": "Component pullbacks and coherent native tail endomorphism established. Whole-diagram pullback, transport through colimit, finite colimit-kernel identification and general realization remain separate.",
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Three fresh source-bound terminal-zero receipts; production/TA equality and all source/log/compiler/output and receipt-listed direct dependency hashes verified. No compilation or source edits."
+}

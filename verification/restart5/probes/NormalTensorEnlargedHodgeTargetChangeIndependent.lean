@@ -1,0 +1,8 @@
+import RequestProject.Reuse.NormalTensorEnlargedHodgeTargetChange
+set_option pp.universes true
+#check @VasiuICM.normalTensorEnlargedHodgeTargetChange
+#print axioms VasiuICM.normalTensorEnlargedHodgeTargetChange
+#check @VasiuICM.normalTensorEnlargedHodgeTargetChange_coe
+#print axioms VasiuICM.normalTensorEnlargedHodgeTargetChange_coe
+#check @VasiuICM.normalTensorEnlargedHodgeTargetChange_generator
+#print axioms VasiuICM.normalTensorEnlargedHodgeTargetChange_generator

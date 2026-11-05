@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-04T17:03:47.511810+00:00",
+  "status": "named exit1: subtraction-equality simplification and categorical ring-hom projection mismatch; no acceptance",
+  "old_source_sha256": "d346e710bbf18c1e3bc820c5d58d7e3024add5caf8b4542cbf8b8920bb3d23d0",
+  "repair_source_sha256": "06e3fe4f971ab90dda56a671d57162a36a597a10b9bd0cbaad8a1b87e9026878",
+  "edit": "add sub_eq_zero to two root-relation simpa proofs; explicitly change the three Spec ring-hom projection goals to the definitionally equal algebraMap properties",
+  "consumer_changed": false,
+  "caps_changed": false,
+  "repair_execution": "unexecuted",
+  "accepted": "M1614/cache570"
+}

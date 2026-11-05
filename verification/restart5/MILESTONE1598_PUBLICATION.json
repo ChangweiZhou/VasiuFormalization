@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T15:07:56.595609+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1597,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.BreuilWindowComparisonChoiceCoherence"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/BreuilWindowComparisonChoiceCoherence.lean",
+      "original_sha256": "d4adc3179a45fbe6d51e308362bfcb8df316e502c41b2e92f8d2c4ce56dbaf99"
+    },
+    {
+      "path": "verification/restart5/M1598_WINDOW_CHOICE_COHERENCE_REVIEW.json",
+      "original_sha256": "6f0c7a2dc738c184a04617aa2bd4e3c2003feff951f101b1fc8041613e1330bf"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1598.md",
+      "original_sha256": "96fb03a4850ef05e3bacfd7acf55dd690f572bf1f921f6158c3367e57ca257e0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.BreuilWindowComparisonChoiceCoherence.json",
+      "original_sha256": "e95208dc0f853c313cb62c83045bc40d1fed9a0fa18ee0846a3d1479dc7ea421"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.BreuilWindowComparisonChoiceCoherence.log",
+      "original_sha256": "e651c73d4771ffdc4be4d120ede151ca87af2a1add8e345da3732be79aecd5fe"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-window-comparison-choice-coherence-independent-20261104T150702Z.json",
+      "original_sha256": "09fba0ef84fa0c59050c3a26a34660cc114a292f9ae9fbef10173f7cda16e736"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-window-comparison-choice-coherence-independent-20261104T150702Z.log",
+      "original_sha256": "9bfd9d203cf736627044f4e356c7c13e4601da895075040b4f2c50eadc70ac48"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-window-comparison-choice-coherence-original-consumer-20261104T150704Z.json",
+      "original_sha256": "e176a3aadc8ec6ebdc6d15fbb73f33e777a7ade61e27cba9bebdd5183dd06637"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-window-comparison-choice-coherence-original-consumer-20261104T150704Z.log",
+      "original_sha256": "1be1ee9c49a8fc77191c5034cd2aa4507ad4a913d1dbbb453cb4dd8edab4ae25"
+    },
+    {
+      "path": "verification/restart5/probes/BreuilWindowComparisonChoiceCoherenceIndependent.lean",
+      "original_sha256": "a4a1f52f4602e0e64f9564ab76067647e6d4b7f8bf13b61f85ba5af12cadfad3"
+    },
+    {
+      "path": "verification/restart5/probes/BreuilWindowComparisonChoiceCoherenceOriginalTypeConsumer.lean",
+      "original_sha256": "1607471f9f6d1fdc24ab4bca8bbf8c1aadd46a69500d7a17fa3592e1fd287283"
+    }
+  ]
+}

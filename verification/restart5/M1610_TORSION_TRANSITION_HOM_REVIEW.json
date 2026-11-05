@@ -1,0 +1,176 @@
+{
+  "milestone": "M1610",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IntrinsicTorsionTransitionHom.lean",
+  "source_sha256": "795ecda6fd52aa5aa344cc559a3bb7ddb1f8e427e36d8673d3d75d075426dc9f",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IntrinsicTorsionTransitionHom.json",
+      "receipt_sha256": "ae56c03371626f3273a1b2d43838f623233b77edb8cc8fe506f7b3c919947263",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IntrinsicTorsionTransitionHom.lean",
+      "source_sha256": "795ecda6fd52aa5aa344cc559a3bb7ddb1f8e427e36d8673d3d75d075426dc9f",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IntrinsicTorsionTransitionHom.log",
+      "log_sha256": "8bed6348d298574f28577be5f529af89e23ac08c331cc5cc492a3b75a38e2394",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T16:41:12.867480+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/IntrinsicTorsionTransitionHom.olean",
+          "bytes": 83064,
+          "sha256": "6f04b0390d52896d5d5120836b0d81878a92f8e8ba279838ffb50ed9582a2be0"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Crystalline.TorsionHom": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Crystalline/TorsionHom.olean",
+            "bytes": 113464,
+            "sha256": "1b80c9d87815974706ceae4a0b95413eaecb7f317c2414a80936e4eb880a433d"
+          }
+        ],
+        "RequestProject.Crystalline.IntrinsicTorsionDivisibility": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Crystalline/IntrinsicTorsionDivisibility.olean",
+            "bytes": 106744,
+            "sha256": "1d2145e5d0a456f69b2dbbdd988329f1aa8cf869d8f8c619437208b2ca4a9445"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IntrinsicTorsionTransitionHom.olean",
+        "RequestProject/Reuse/IntrinsicTorsionTransitionHom.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/intrinsic-torsion-transition-hom-independent-20261104T164112Z.json",
+      "receipt_sha256": "898bdf48045a328c0ad43ecbb5c5b8d5f46c50361b0cbdf50bcdcd34e142a0a4",
+      "source": "/tmp/vasiu-arithmetic-base/IntrinsicTorsionTransitionHomIndependent.lean",
+      "source_sha256": "39663c68229ed8c35304ee22c4f346aa002b9b3985a4605b02ae462b0a45bb88",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/intrinsic-torsion-transition-hom-independent-20261104T164112Z.log",
+      "log_sha256": "b90a53b5638a5aa22305b968f7dbe17d8e26efeaf69c93ca5b44ae0508f92721",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T16:41:17.602440+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/IntrinsicTorsionTransitionHomIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/intrinsic-torsion-transition-hom-original-consumer-20261104T164117Z.json",
+      "receipt_sha256": "1d0f0aeb17024f47984fff4e4141966c347090d6361fa082a38ca6298bc2d784",
+      "source": "/tmp/vasiu-arithmetic-base/IntrinsicTorsionTransitionHomOriginalTypeConsumer.lean",
+      "source_sha256": "b26d52b6a69a86ec050bdbc8b63c95220332cbf0f37d70c452b85a9a5fb0b1af",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/intrinsic-torsion-transition-hom-original-consumer-20261104T164117Z.log",
+      "log_sha256": "19428561a5b986f49f1958d4d1eb5ba11e51a271eef854b40040a0da9c1ad236",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T16:41:19.531963+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/IntrinsicTorsionTransitionHomOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsionInclusionOfDvdOver",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsionInclusionOfDvdOver_left",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsionInclusionOfDvdOver_comp_incl",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsionInclusionOfDvdOver_isMonHom",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/IntrinsicTorsionTransitionHomOriginalTypeConsumer.lean",
+  "consumer_sha256": "b26d52b6a69a86ec050bdbc8b63c95220332cbf0f37d70c452b85a9a5fb0b1af",
+  "consumer_unchanged": true,
+  "consumer_scope": "All four source interfaces checked independently at arbitrary Scheme.{uConsumer}, with only G and m divides n.",
+  "repair_audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1610_OVER_LEFT_MONO_AUDIT.json",
+  "repair_audit_sha256": "d9da562fcc66d651586cb1f446d3ab66f82bbe6c1b343c0a8ef4384542596afe",
+  "repair_verified": "Only expose Mono of literal Over.left via change to G.torsionIncl n and existing instance, before Over.mono_of_mono_left. Exact reversal recovers rejected source SHA; no new premise or mathematical action.",
+  "inputs": "Arbitrary commutative group scheme G over Scheme.{u}; naturals m/n and m divides n.",
+  "construction": "Use existing actual torsionInclusionOfDvd and its over-S law to define the Over morphism. Its literal left readback and composite with torsion inclusion agree with the original smaller-torsion inclusion. Accepted mono_torsionIncl gives cancellable target inclusion; pointwise identity/multiplication preservation follows by cancellation and MonObj.one_comp/mul_comp.",
+  "outputs": "Actual divisibility transition is a group-preserving morphism over the base, with literal carrier and factorization readbacks.",
+  "not_assumed": [
+    "Group compatibility of the transition",
+    "Additional mono premise",
+    "Separatedness",
+    "Flatness or finiteness",
+    "Primality",
+    "A p-divisible-group tower"
+  ],
+  "scope": "This supplies actual group compatibility for existing intrinsic torsion transitions; no full p-divisible/display realization claim.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Four declaration universe/axiom inventories; unchanged complete consumer; exact source/receipt/log/compiler/output/direct-dependency hashes verified. No compiler execution or accepted source edits."
+}

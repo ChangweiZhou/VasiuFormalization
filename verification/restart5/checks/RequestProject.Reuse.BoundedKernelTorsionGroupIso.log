@@ -1,0 +1,22 @@
+import took 1.69s
+typeclass inference of CategoryTheory.Mono took 101ms
+cumulative profiling times:
+	.olean serialization 82ms
+	attribute application 0.012ms
+	congr simp thm 1.07ms
+	dsimp 2.97ms
+	elaboration 44.4ms
+	fix level params 0.719ms
+	import 1.69s
+	initialization 34.4ms
+	instantiate metavars 5.95ms
+	interpretation 199ms
+	let-to-have transformation 6.19ms
+	linting 3.76ms
+	parsing 3.15ms
+	process pre-definitions 1.3ms
+	share common exprs 1.59ms
+	simp 15.4ms
+	tactic execution 135ms
+	type checking 25.8ms
+	typeclass inference 234ms

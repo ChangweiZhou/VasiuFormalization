@@ -1,0 +1,190 @@
+import took 1.51s
+VasiuICM.wittFinTwoWeakWindows_exists_certifiedFixedFamily.{uK, uJ, uP} (p : Nat) [Fact (Nat.Prime p)] (k : Type uK)
+  [Field.{uK} k] [CharP.{uK} k p] [PerfectRing.{uK} k p] :
+  let S := MvPowerSeries.{0, uK} (Fin 2) (WittVector.{uK} p k);
+  let E := HSub.hSub.{uK, uK, uK} (↑p) (MvPowerSeries.X.{0, uK} 0);
+  have σ := VasiuICM.wittPowerSeriesFrobenius.{uK} 2 p k;
+  let I := Ideal.span.{uK} (singleton.{uK, uK} E);
+  ∀ (J : Type uJ) (P : J → Type uP) [inst : (i : J) → AddCommGroup.{uP} (P i)]
+    [inst_1 : (i : J) → Module.{uK, uP} S (P i)] [∀ (i : J), Module.Finite.{uK, uP} S (P i)]
+    [∀ (i : J), Module.Projective.{uK, uP} S (P i)] (Q : (i : J) → Submodule.{uK, uP} S (P i))
+    (hIP : ∀ (i : J), LE.le.{uP} (HSMul.hSMul.{uK, uP, uP} I Top.top.{uP}) (Q i)),
+    (∀ (i : J),
+        Module.Projective.{uK, uP} (HasQuotient.Quotient.{uK, uK} S I) (HasQuotient.Quotient.{uP, uP} (P i) (Q i))) →
+      ∀ (D : (i : J) → LinearMap.{uK, uK, uP, uP} σ (↥(Q i)) (P i))
+        (F : (i : J) → LinearMap.{uK, uK, uP, uP} σ (P i) (P i)),
+        (∀ (i : J) (a : ↥I) (v : P i) (q : ↥(Q i)),
+            Eq.{uP + 1} (↑q) (HSMul.hSMul.{uK, uP, uP} (↑a) v) →
+              Eq.{uP + 1} ((D i) q)
+                (HSMul.hSMul.{uK, uP, uP} ((VasiuICM.wittFinTwoDividedFrobenius.{uK} p k) a) ((F i) v))) →
+          (∀ (i : J), Eq.{uP + 1} (Submodule.span.{uK, uP} S (Set.range.{uP, uP + 1} ⇑(D i))) Top.top.{uP}) →
+            ∃ r s e,
+              ∃ (hc :
+                ∀ (i : J),
+                  Eq.{uK + 1} (Submodule.comap.{uK, uK, uK, uP} (↑(e i)) (Q i))
+                    (LinearMap.range.{uK, uK, uK, uK}
+                      (VasiuICM.idealNormalInclusion.{uK, 0, 0} S I (Fin (r i)) (Fin (s i))))),
+                ∃ O,
+                  And
+                    (∀ (i : J) (v : Prod.{uK, uK} (Fin (r i) → S) (Fin (s i) → S)),
+                      Eq.{uP + 1} ((e i) ((VasiuICM.PrincipalNormalOperators.frobenius.{uK, uK, uK} (O i)) v))
+                        ((F i) ((e i) v)))
+                    (And
+                      (∀ (i : J)
+                        (q :
+                          ↥(LinearMap.range.{uK, uK, uK, uK}
+                              (VasiuICM.principalNormalMap.{uK, uK, uK} S (Fin (r i) → S) (Fin (s i) → S) E))),
+                        Eq.{uP + 1} ((e i) ((VasiuICM.PrincipalNormalOperators.divided.{uK, uK, uK} (O i)) q))
+                          ((D i)
+                            ((VasiuICM.normalCoordinateSubmoduleEquiv.{uK, uP, 0, 0} S (P i) I (Fin (r i)) (Fin (s i))
+                                (Q i) (e i) ⋯)
+                              ((VasiuICM.principalIdealNormalHodgeEquiv.{uK, 0, 0} S (Fin (r i)) (Fin (s i)) E) q))))
+                      (let V := fun i => Prod.{uK, uK} (Fin (r i) → S) (Fin (s i) → S);
+                      let T := fun i => VasiuICM.ringHomTensorCarrier.{uK, uK, uK} S S σ (V i);
+                      let Ulin := fun i =>
+                        VasiuICM.principalNormalRepresentationLinearEquiv.{uK, uK, uK, 0} S (Fin (r i) → S)
+                          (Fin (s i) → S) E σ ⋯ (O i)
+                          (Module.Basis.prod.{0, 0, uK, uK, uK} (Pi.basisFun.{uK, 0} S (Fin (r i)))
+                            (Pi.basisFun.{uK, 0} S (Fin (s i))));
+                      let j := fun i => VasiuICM.principalNormalMap.{uK, uK, uK} S (Fin (r i) → S) (Fin (s i) → S) E;
+                      have c := fun i =>
+                        LinearMap.prodMap.{uK, uK, uK, uK, uK} (HSMul.hSMul.{uK, uK, uK} E LinearMap.id.{uK, uK})
+                          LinearMap.id.{uK, uK};
+                      let φ := fun i => ↑(LinearEquiv.symm.{uK, uK, uK, uK} (Ulin i)) ∘ₗ j i;
+                      have ψ := fun i => c i ∘ₗ ↑(Ulin i);
+                      have B := fun i => Ulin i ≪≫ₗ e i;
+                      ∃ H Drev Frev,
+                        And
+                          (∀ (i : J),
+                            And (Eq.{uK + 1} (φ i ∘ₗ ψ i) (HSMul.hSMul.{uK, uK, uK} E LinearMap.id.{uK, uK}))
+                              (And
+                                (∀ (q : ↥(LinearMap.range.{uK, uK, uK, uK} (φ i))), Eq.{uP + 1} (↑((H i) q)) ((B i) ↑q))
+                                (And
+                                  (∀ (v : Prod.{uK, uK} (Fin (r i) → S) (Fin (s i) → S)),
+                                    Eq.{uK + 1} ((Drev i) ((LinearMap.rangeRestrict.{uK, uK, uK, uK} (φ i)) v))
+                                      (VasiuICM.ringHomTensorTmul.{uK, uK, uK} S S σ (V i) 1 v))
+                                  (And
+                                    (∀ (z : T i),
+                                      Eq.{uK + 1} ((Frev i) z)
+                                        (VasiuICM.ringHomTensorTmul.{uK, uK, uK} S S σ (V i) 1 ((ψ i) z)))
+                                    (And
+                                      (∀ (q : ↥(LinearMap.range.{uK, uK, uK, uK} (φ i))),
+                                        Eq.{uP + 1} ((B i) ((Drev i) q)) ((D i) ((H i) q)))
+                                      (And (∀ (z : T i), Eq.{uP + 1} ((B i) ((Frev i) z)) ((F i) ((B i) z)))
+                                        (And
+                                          (∀ (q : ↥(Q i)),
+                                            Eq.{uK + 1} (↑((LinearEquiv.symm.{uK, uK, uK, uP} (H i)) q))
+                                              ((LinearEquiv.symm.{uK, uK, uK, uP} (B i)) ↑q))
+                                          (And
+                                            (∀ (y : P i),
+                                              Eq.{uK + 1} ((LinearEquiv.symm.{uK, uK, uK, uP} (B i)) ((F i) y))
+                                                ((Frev i) ((LinearEquiv.symm.{uK, uK, uK, uP} (B i)) y)))
+                                            (∀ (q : ↥(Q i)),
+                                              Eq.{uK + 1} ((LinearEquiv.symm.{uK, uK, uK, uP} (B i)) ((D i) q))
+                                                ((Drev i) ((LinearEquiv.symm.{uK, uK, uK, uP} (H i)) q)))))))))))
+                          (And
+                            (∀ (i j : J) (g : LinearMap.{uK, uK, uP, uP} (RingHom.id.{uK} S) (P i) (P j))
+                              (gQ : LinearMap.{uK, uK, uP, uP} (RingHom.id.{uK} S) ↥(Q i) ↥(Q j)),
+                              (∀ (q : ↥(Q i)), Eq.{uP + 1} (↑(gQ q)) (g ↑q)) →
+                                (∀ (q : ↥(Q i)), Eq.{uP + 1} (g ((D i) q)) ((D j) (gQ q))) →
+                                  have g0 := (↑(LinearEquiv.symm.{uK, uK, uK, uP} (B j)) ∘ₗ g) ∘ₗ ↑(B i);
+                                  ExistsUnique.{uK + 1} fun f =>
+                                    And
+                                      (Eq.{uK + 1} (VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ (V i) (V j) f) g0)
+                                      (And
+                                        (∀ (v : Prod.{uK, uK} (Fin (r i) → S) (Fin (s i) → S)),
+                                          Eq.{uK + 1}
+                                            ((VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ (V i) (V j) f) ((φ i) v))
+                                            ((φ j) (f v)))
+                                        (And
+                                          (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uK} S S σ (V i)),
+                                            Eq.{uP + 1} ((B j) ⋯) (g ⋯))
+                                          (∀
+                                            (hf :
+                                              ∀ (v : Prod.{uK, uK} (Fin (r i) → S) (Fin (s i) → S)), Eq.{uK + 1} ⋯ ⋯)
+                                            (q : ↥⋯), Eq.{uP + 1} ⋯ ⋯))))
+                            (And
+                              (And
+                                (∀ (i j : J) (g : LinearMap.{uK, uK, uP, uP} (RingHom.id.{uK} S) (P i) (P j))
+                                  (f1 f2 : LinearMap.{uK, uK, uK, uK} (RingHom.id.{uK} S) (V i) (V j)),
+                                  (∀ (v : Prod.{uK, uK} (Fin (r i) → S) (Fin (s i) → S)),
+                                      Eq.{uK + 1}
+                                        ((VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ (V i) (V j) f1) ((φ i) v))
+                                        ((φ j) (f1 v))) →
+                                    (∀ (v : Prod.{uK, uK} (Fin (r i) → S) (Fin (s i) → S)),
+                                        Eq.{uK + 1}
+                                          ((VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ (V i) (V j) f2) ((φ i) v))
+                                          ((φ j) (f2 v))) →
+                                      (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uK} S S σ (V i)),
+                                          Eq.{uP + 1}
+                                            ((B j)
+                                              ((VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ (V i) (V j) f1) z))
+                                            (g ((B i) z))) →
+                                        (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uK} S S σ (V i)),
+                                            Eq.{uP + 1}
+                                              ((B j)
+                                                ((VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ (V i) (V j) f2) z))
+                                              (g ((B i) z))) →
+                                          Eq.{uK + 1} f1 f2)
+                                (And
+                                  (∀ (i : J) (f : LinearMap.{uK, uK, uK, uK} (RingHom.id.{uK} S) (V i) (V i)),
+                                    (∀ (v : Prod.{uK, uK} (Fin (r i) → S) (Fin (s i) → S)),
+                                        Eq.{uK + 1}
+                                          ((VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ (V i) (V i) f) ((φ i) v))
+                                          ((φ i) (f v))) →
+                                      (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uK} S S σ (V i)),
+                                          Eq.{uP + 1}
+                                            ((B i) ((VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ (V i) (V i) f) z))
+                                            ((B i) z)) →
+                                        Eq.{uK + 1} f LinearMap.id.{uK, uK})
+                                  (∀ (i j l : J) (g12 : LinearMap.{uK, uK, uP, uP} (RingHom.id.{uK} S) (P i) (P j))
+                                    (g23 : LinearMap.{uK, uK, uP, uP} (RingHom.id.{uK} S) (P j) (P l))
+                                    (f12 : LinearMap.{uK, uK, uK, uK} (RingHom.id.{uK} S) (V i) (V j))
+                                    (f23 : LinearMap.{uK, uK, uK, uK} (RingHom.id.{uK} S) (V j) (V l))
+                                    (hf12 :
+                                      ∀ (v : Prod.{uK, uK} (Fin (r i) → S) (Fin (s i) → S)),
+                                        Eq.{uK + 1}
+                                          ((VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ (V i) (V j) f12) ((φ i) v))
+                                          ((φ j) (f12 v)))
+                                    (hf23 :
+                                      ∀ (v : Prod.{uK, uK} (Fin (r j) → S) (Fin (s j) → S)),
+                                        Eq.{uK + 1}
+                                          ((VasiuICM.ringHomTensorMap.{uK, uK, uK, uK} S S σ (V j) (V l) f23) ((φ j) v))
+                                          ((φ l) (f23 v))),
+                                    (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uK} S S σ (V i)),
+                                        Eq.{uP + 1} ((B j) ⋯) (g12 ⋯)) →
+                                      (∀ (z : VasiuICM.ringHomTensorCarrier.{uK, uK, uK} S S σ (V j)),
+                                          Eq.{uP + 1} ⋯ ⋯) →
+                                        ∃ (hfcomp : ∀ (v : Prod.{uK, uK} (Fin (r i) → S) (Fin (s i) → S)), ⋯),
+                                          And ⋯ ⋯)))
+                              (And (∀ (i : J), Function.Injective.{uK + 1, uK + 1} ⇑(φ i))
+                                (∃ (ht :
+                                  ∀ (i : J),
+                                    Module.IsTorsionBy.{uK, uK} S
+                                      (HasQuotient.Quotient.{uK, uK} (T i) (LinearMap.range.{uK, uK, uK, uK} (φ i))) E),
+                                  ∀ (i : J),
+                                    ∃ d,
+                                      And
+                                        (Nonempty.{uK + 1}
+                                          (Module.Basis.{0, uK, uK} (Fin d)
+                                            (HasQuotient.Quotient.{uK, uK} S (Ideal.span.{uK} (singleton.{uK, uK} E)))
+                                            (HasQuotient.Quotient.{uK, uK} (T i)
+                                              (LinearMap.range.{uK, uK, uK, uK} (φ i)))))
+                                        (And
+                                          (Module.Finite.{uK, uK}
+                                            (HasQuotient.Quotient.{uK, uK} S (Ideal.span.{uK} (singleton.{uK, uK} E)))
+                                            (HasQuotient.Quotient.{uK, uK} (T i)
+                                              (LinearMap.range.{uK, uK, uK, uK} (φ i))))
+                                          (Module.Free.{uK, uK}
+                                            (HasQuotient.Quotient.{uK, uK} S (Ideal.span.{uK} (singleton.{uK, uK} E)))
+                                            (HasQuotient.Quotient.{uK, uK} (T i)
+                                              (LinearMap.range.{uK, uK, uK, uK} (φ i)))))))))))
+'VasiuICM.wittFinTwoWeakWindows_exists_certifiedFixedFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 954ms
+cumulative profiling times:
+	elaboration 955ms
+	import 1.51s
+	initialization 30.9ms
+	interpretation 195ms
+	linting 0.487ms
+	parsing 0.107ms

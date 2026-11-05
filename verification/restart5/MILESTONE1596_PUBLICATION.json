@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T14:57:47.323709+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1595,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.BreuilCrossFamilyComparisonNaturality"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/BreuilCrossFamilyComparisonNaturality.lean",
+      "original_sha256": "e659e7f3d0adff18eb963ff3fe7fb0a327c20c0842a087ab45b0b331cf47f1cb"
+    },
+    {
+      "path": "verification/restart5/M1596_CROSS_FAMILY_NATURALITY_REVIEW.json",
+      "original_sha256": "368c08ddbb339a17274685a3458f5bf76d79256f6f18f3f378590a7201bd960f"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1596.md",
+      "original_sha256": "c41311cc6bdd57b8c09af42cb7d34e0b31ae56440a9b5c635bfc06aca8f92961"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.BreuilCrossFamilyComparisonNaturality.json",
+      "original_sha256": "193d9bbff4fc70e43b78f3ec68c7b4ebc12759e47bbdb10554a6c8d50257fdd0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.BreuilCrossFamilyComparisonNaturality.log",
+      "original_sha256": "3d2db3473e8544a5582cfe4f3e8d5a89cf695abb6ae1d6a394e5a744d7373137"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-cross-family-comparison-naturality-independent-20261104T145625Z.json",
+      "original_sha256": "92063c2e10ace601f67ffd7dedf524937d20fe692d02076aa83a50b377e0a588"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-cross-family-comparison-naturality-independent-20261104T145625Z.log",
+      "original_sha256": "9795358f8a0f4a13d1f672350eacd5701277cc33769ba8f2a65ac17cb7f6c79f"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-cross-family-comparison-naturality-original-consumer-20261104T145627Z.json",
+      "original_sha256": "b34dabdef0ab9b60dee5dc88660906fa10fa5715104644a243b1861f4f9cbacd"
+    },
+    {
+      "path": "verification/restart5/checks/breuil-cross-family-comparison-naturality-original-consumer-20261104T145627Z.log",
+      "original_sha256": "5a6f77fb6cb0be6466c5e5e93f5a9de44360d9a1c3fce47836c1ba62cd15a1ff"
+    },
+    {
+      "path": "verification/restart5/probes/BreuilCrossFamilyComparisonNaturalityIndependent.lean",
+      "original_sha256": "5a8b47f4be825400b19508807bff38a46653b197bece3fa29120473019d32b5b"
+    },
+    {
+      "path": "verification/restart5/probes/BreuilCrossFamilyComparisonNaturalityOriginalTypeConsumer.lean",
+      "original_sha256": "6c2953b99c4c9bb2f800865d18b10c2911f9ab2b006919ac6a9f848c7bca1bbe"
+    }
+  ]
+}

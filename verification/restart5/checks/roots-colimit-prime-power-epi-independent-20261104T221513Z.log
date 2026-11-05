@@ -1,0 +1,53 @@
+import took 1.74s
+VasiuICM.rootsUnityColimitPrimePower_zero.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p],
+  Eq.{u_1 + 2} (VasiuICM.rootsUnityColimitPrimePower.{u_1} R p 0)
+    (CategoryTheory.CategoryStruct.id.{u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityPrimePowerColimitCommGroup.{u_1} R p))
+'VasiuICM.rootsUnityColimitPrimePower_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 804ms
+VasiuICM.rootsUnityColimitPrimePower_underlying_succ.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (r : Nat),
+  Eq.{u_1 + 2}
+    (HPow.hPow.{u_1 + 1, 0, u_1 + 1}
+      (CategoryTheory.CategoryStruct.id.{u_1 + 1, u_1 + 2}
+        (CategoryTheory.CommGrp.X.{u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityPrimePowerColimitCommGroup.{u_1} R p)))
+      (HPow.hPow.{0, 0, 0} p (HAdd.hAdd.{0, 0, 0} r 1)))
+    (CategoryTheory.CategoryStruct.comp.{u_1 + 1, u_1 + 2}
+      (HPow.hPow.{u_1 + 1, 0, u_1 + 1}
+        (CategoryTheory.CategoryStruct.id.{u_1 + 1, u_1 + 2}
+          (CategoryTheory.CommGrp.X.{u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityPrimePowerColimitCommGroup.{u_1} R p)))
+        (HPow.hPow.{0, 0, 0} p r))
+      (HPow.hPow.{u_1 + 1, 0, u_1 + 1}
+        (CategoryTheory.CategoryStruct.id.{u_1 + 1, u_1 + 2}
+          (CategoryTheory.CommGrp.X.{u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityPrimePowerColimitCommGroup.{u_1} R p)))
+        p))
+'VasiuICM.rootsUnityColimitPrimePower_underlying_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 790ms
+VasiuICM.rootsUnityColimitPrimePower_succ.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (r : Nat),
+  Eq.{u_1 + 2} (VasiuICM.rootsUnityColimitPrimePower.{u_1} R p (HAdd.hAdd.{0, 0, 0} r 1))
+    (CategoryTheory.CategoryStruct.comp.{u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityColimitPrimePower.{u_1} R p r)
+      (VasiuICM.rootsUnityColimitPower.{u_1} R p))
+'VasiuICM.rootsUnityColimitPrimePower_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 800ms
+VasiuICM.rootsUnityColimitPrimePower_underlying_epi.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (r : Nat),
+  CategoryTheory.Epi.{u_1 + 1, u_1 + 2}
+    (HPow.hPow.{u_1 + 1, 0, u_1 + 1}
+      (CategoryTheory.CategoryStruct.id.{u_1 + 1, u_1 + 2}
+        (CategoryTheory.CommGrp.X.{u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityPrimePowerColimitCommGroup.{u_1} R p)))
+      (HPow.hPow.{0, 0, 0} p r))
+'VasiuICM.rootsUnityColimitPrimePower_underlying_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.19s
+VasiuICM.rootsUnityColimitPrimePower_epi.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (r : Nat),
+  CategoryTheory.Epi.{u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityColimitPrimePower.{u_1} R p r)
+'VasiuICM.rootsUnityColimitPrimePower_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.19s
+cumulative profiling times:
+	elaboration 4.77s
+	import 1.74s
+	initialization 29ms
+	interpretation 194ms
+	linting 1.7ms
+	parsing 0.582ms

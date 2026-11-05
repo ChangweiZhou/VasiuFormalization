@@ -1,0 +1,8 @@
+import RequestProject.Reuse.RootsOfUnityStructureFaithfullyFlat
+set_option pp.universes true
+#check @VasiuICM.rootsUnityAlgebra_faithfullyFlat
+#print axioms VasiuICM.rootsUnityAlgebra_faithfullyFlat
+#check @VasiuICM.rootsUnityStructure_flat_surjective
+#print axioms VasiuICM.rootsUnityStructure_flat_surjective
+#check @VasiuICM.rootsUnityStructure_finite_flat_surjective_lfp
+#print axioms VasiuICM.rootsUnityStructure_finite_flat_surjective_lfp

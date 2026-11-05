@@ -1,0 +1,12 @@
+import RequestProject.Reuse.RootsOfUnityColimitStageHom
+set_option pp.universes true
+#check VasiuICM.rootsUnityPrimePowerColimitι_isMonHom
+#print axioms VasiuICM.rootsUnityPrimePowerColimitι_isMonHom
+#check VasiuICM.rootsUnityPrimePowerColimitStage
+#print axioms VasiuICM.rootsUnityPrimePowerColimitStage
+#check VasiuICM.rootsUnityPrimePowerColimitStage_underlying
+#print axioms VasiuICM.rootsUnityPrimePowerColimitStage_underlying
+#check VasiuICM.rootsUnityPrimePowerColimitStage_naturality
+#print axioms VasiuICM.rootsUnityPrimePowerColimitStage_naturality
+#check VasiuICM.rootsUnityPrimePowerCommGroupCocone
+#print axioms VasiuICM.rootsUnityPrimePowerCommGroupCocone

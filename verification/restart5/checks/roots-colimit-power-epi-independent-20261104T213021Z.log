@@ -1,0 +1,61 @@
+import took 1.8s
+VasiuICM.rootsUnityColimitPower_isMonHom.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p] :
+  CategoryTheory.IsMonHom.{u + 1, u + 2}
+    (HPow.hPow.{u + 1, 0, u + 1}
+      (CategoryTheory.CategoryStruct.id.{u + 1, u + 2}
+        (CategoryTheory.CommGrp.X.{u + 1, u + 2} (VasiuICM.rootsUnityPrimePowerColimitCommGroup.{u} R p)))
+      p)
+'VasiuICM.rootsUnityColimitPower_isMonHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 845ms
+VasiuICM.rootsUnityColimitPower.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p] :
+  Quiver.Hom.{u + 1, u + 2} (VasiuICM.rootsUnityPrimePowerColimitCommGroup.{u} R p)
+    (VasiuICM.rootsUnityPrimePowerColimitCommGroup.{u} R p)
+'VasiuICM.rootsUnityColimitPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 813ms
+VasiuICM.rootsUnityColimitPower_underlying.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p] :
+  Eq.{u + 2}
+    (CategoryTheory.Functor.map.{u + 1, u + 1, u + 2, u + 2}
+      (CategoryTheory.CommGrp.forget.{u + 1, u + 2}
+        (CategoryTheory.Sheaf.{u, u + 1, u + 1, u + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u} R) (Type (u + 1))))
+      (VasiuICM.rootsUnityColimitPower.{u} R p))
+    (HPow.hPow.{u + 1, 0, u + 1}
+      (CategoryTheory.CategoryStruct.id.{u + 1, u + 2}
+        (CategoryTheory.CommGrp.X.{u + 1, u + 2} (VasiuICM.rootsUnityPrimePowerColimitCommGroup.{u} R p)))
+      p)
+'VasiuICM.rootsUnityColimitPower_underlying' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 818ms
+VasiuICM.rootsUnityColimitPower_stage_square.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p] (r : Nat) :
+  Eq.{u + 2}
+    (CategoryTheory.CategoryStruct.comp.{u + 1, u + 2}
+      (CategoryTheory.Functor.map.{u + 1, u + 1, u + 2, u + 2}
+        (CategoryTheory.CommGrp.forget.{u + 1, u + 2}
+          (CategoryTheory.Sheaf.{u, u + 1, u + 1, u + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u} R) (Type (u + 1))))
+        (CategoryTheory.NatTrans.app.{0, u + 1, 0, u + 2} (VasiuICM.rootsUnityPrimePowerSheafDown.{u} R p) r))
+      (VasiuICM.rootsUnityPrimePowerColimitι.{u} R p r))
+    (CategoryTheory.CategoryStruct.comp.{u + 1, u + 2}
+      (VasiuICM.rootsUnityPrimePowerColimitι.{u} R p (HAdd.hAdd.{0, 0, 0} r 1))
+      (HPow.hPow.{u + 1, 0, u + 1}
+        (CategoryTheory.CategoryStruct.id.{u + 1, u + 2}
+          (CategoryTheory.CommGrp.X.{u + 1, u + 2} (VasiuICM.rootsUnityPrimePowerColimitCommGroup.{u} R p)))
+        p))
+'VasiuICM.rootsUnityColimitPower_stage_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.17s
+VasiuICM.rootsUnityColimitPower_underlying_epi.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p] :
+  CategoryTheory.Epi.{u + 1, u + 2}
+    (HPow.hPow.{u + 1, 0, u + 1}
+      (CategoryTheory.CategoryStruct.id.{u + 1, u + 2}
+        (CategoryTheory.CommGrp.X.{u + 1, u + 2} (VasiuICM.rootsUnityPrimePowerColimitCommGroup.{u} R p)))
+      p)
+'VasiuICM.rootsUnityColimitPower_underlying_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.16s
+VasiuICM.rootsUnityColimitPower_epi.{u} (R : Type u) [CommRing.{u} R] (p : Nat) [NeZero.{0} p] :
+  CategoryTheory.Epi.{u + 1, u + 2} (VasiuICM.rootsUnityColimitPower.{u} R p)
+'VasiuICM.rootsUnityColimitPower_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.18s
+cumulative profiling times:
+	elaboration 5.99s
+	import 1.8s
+	initialization 29.3ms
+	interpretation 193ms
+	linting 2.21ms
+	parsing 0.656ms

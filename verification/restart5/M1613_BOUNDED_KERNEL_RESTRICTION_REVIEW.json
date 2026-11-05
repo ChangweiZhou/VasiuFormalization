@@ -1,0 +1,137 @@
+{
+  "milestone": "M1613",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/BoundedKernelTorsionRestrictionIso.lean",
+  "source_sha256": "ad792d632fa3794dfcbca83bb6e4a0bb6bbbae034d04ee64ac85ffabc769b68f",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BoundedKernelTorsionRestrictionIso.json",
+      "receipt_sha256": "4b414bce8aa01bc730e4aef8c71b282c55912ba121444018578cb9f28731997b",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/BoundedKernelTorsionRestrictionIso.lean",
+      "source_sha256": "ad792d632fa3794dfcbca83bb6e4a0bb6bbbae034d04ee64ac85ffabc769b68f",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BoundedKernelTorsionRestrictionIso.log",
+      "log_sha256": "0540b032746b00061b5817fad17e0ede4ce6e6c7c4df41e93bbed15dfbeda923",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T16:52:18.196012+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/BoundedKernelTorsionRestrictionIso.olean",
+          "bytes": 154832,
+          "sha256": "b4e130b485f0356f782677b91f3c5fb5e7af1f47dc98bf6769c79422ff6e099e"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.IntrinsicTorsionMorphism": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/IntrinsicTorsionMorphism.olean",
+            "bytes": 177744,
+            "sha256": "007527db0e4f00c42dc73d17cc276e2da877bab73a86425678f0dd755e07126c"
+          }
+        ],
+        "RequestProject.Reuse.CommGroupSchemeKernelPrimePowerTorsion": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/CommGroupSchemeKernelPrimePowerTorsion.olean",
+            "bytes": 127208,
+            "sha256": "a117ba26991d4a2f312439730f59b8864fd25dc206ef88014f2de6ba67ffa1bb"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/BoundedKernelTorsionRestrictionIso.olean",
+        "RequestProject/Reuse/BoundedKernelTorsionRestrictionIso.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/bounded-kernel-torsion-restriction-independent-20261104T165218Z.json",
+      "receipt_sha256": "89848b0e1fc937cfe65a5be0a519826f59a21ea61a62fb746102350109dda13a",
+      "source": "/tmp/vasiu-arithmetic-base/BoundedKernelTorsionRestrictionIsoIndependent.lean",
+      "source_sha256": "d8d5247c4698ee977b5db229669ef5595b977915f30eb07cb49148445dbad9b9",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/bounded-kernel-torsion-restriction-independent-20261104T165218Z.log",
+      "log_sha256": "fda5f0d7a93f2c2cb612786875282ee50cddf1b582e94571f04a7bd75a7102ef",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T16:52:20.726939+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/BoundedKernelTorsionRestrictionIsoIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/bounded-kernel-torsion-restriction-original-consumer-20261104T165220Z.json",
+      "receipt_sha256": "c01d5129fa12c7c1c1b6f73aa4165e8b0cdbc218df55805c0835570610bffdbc",
+      "source": "/tmp/vasiu-arithmetic-base/BoundedKernelTorsionRestrictionIsoOriginalTypeConsumer.lean",
+      "source_sha256": "28625b115135fd49bd014ed0bb6f2054df1236d02c37a6961fa389b42f8b37c0",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/bounded-kernel-torsion-restriction-original-consumer-20261104T165220Z.log",
+      "log_sha256": "368453d40a36a47c874fd32bac5034dcda54e63d543e86efdeef056f70f9605b",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T16:52:22.609293+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/BoundedKernelTorsionRestrictionIsoOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "VasiuICM.CommGroupSchemeOver.boundedKernel_exists_torsionRestrictionIso",
+  "universes": [
+    "u"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/BoundedKernelTorsionRestrictionIsoOriginalTypeConsumer.lean",
+  "consumer_sha256": "28625b115135fd49bd014ed0bb6f2054df1236d02c37a6961fa389b42f8b37c0",
+  "consumer_unchanged": true,
+  "inputs": "Arbitrary commutative group schemes G/H over Scheme.{u}, group-preserving f/h, naturals p/r/k, r<=k and original ambient f composed h=[p^r].",
+  "construction": "Forward map is the pullback lift obtained from the restricted-kernel inclusion followed by G[p^k] inclusion. Reverse uses the already derived kernel(f) factor into G[p^r], actual divisibility transition to G[p^k], and another pullback lift. Pullback hom_ext plus torsion-inclusion mono prove both inverse laws.",
+  "outputs": "Actual Scheme isomorphism ker(f restricted at p^k) to ker(f); four readbacks: forward inclusion and structure, inverse inclusion as bounded factor composed divisibility transition, inverse structure.",
+  "not_assumed": [
+    "A kernel comparison or inverse",
+    "A stage identity",
+    "Flatness",
+    "Finiteness",
+    "Presentation of kernel",
+    "Primality of p",
+    "The opposite ambient h composed f identity"
+  ],
+  "boundary": "Isomorphism is explicitly of schemes with over-base and inclusion readbacks, not yet separately packaged as a group-object isomorphism. No finite-flat/group classification follows without further hypotheses.",
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Arbitrary Scheme universe and standard axioms; unchanged original consumer; exact source/receipt/log/compiler/output/direct-dependency hashes verified. No compiler execution or accepted source edits."
+}

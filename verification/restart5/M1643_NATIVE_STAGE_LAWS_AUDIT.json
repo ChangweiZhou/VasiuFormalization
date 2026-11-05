@@ -1,0 +1,16 @@
+{
+  "status": "UNCOMPILED proof-only repair; no acceptance",
+  "change": "Explicit native stage .X argument in three MonObj laws avoids inference on diagram.obj; remove trailing tactics after inverse convert already closes each goal.",
+  "unchanged": "All signatures, native operations, universes, site, consumer and independent probe.",
+  "before_sha256": "025d2e4a75eeb3d0be17095f5ecf2115f17790a5ff09fe79f8e0ab634b50d94b",
+  "after_sha256": "3b3c6ac06be690a9dd4c9c6271c4d73f87119dfaf051d904de6dc0758a9c8d65",
+  "files": {
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroup.lean": "3b3c6ac06be690a9dd4c9c6271c4d73f87119dfaf051d904de6dc0758a9c8d65",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupNativeStageRepair.diff": "ab14bf80dbb53b79ca50342f76a0659ffd84f2c1a1e34ba074298ee2283f5092",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupIndependent.lean": "7562174a07f43662b908655ccf9f1696f883aabffa619540318cbd8b0766b3e4",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupOriginalTypeConsumer.lean": "115b56ccdc12031c6382a0af27e9868cf77455f3d4a48d2f4f2d1e5f080043e0",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T204033Z-M1643InverseTerminalProofFailure/RootsOfUnityColimitCommGroup.lean": "025d2e4a75eeb3d0be17095f5ecf2115f17790a5ff09fe79f8e0ab634b50d94b",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T204033Z-M1643InverseTerminalProofFailure/RequestProject.Reuse.RootsOfUnityColimitCommGroup.json": "60ee55cd43db072684a49edb4462393add799d5c1a7345c49aeea3f38cf5e807",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T204033Z-M1643InverseTerminalProofFailure/RequestProject.Reuse.RootsOfUnityColimitCommGroup.log": "4e0cbb2860f4b2c8ba33d6e034f45f08ac1e78f28c8a1dda456b50defc0c0b4a"
+  }
+}

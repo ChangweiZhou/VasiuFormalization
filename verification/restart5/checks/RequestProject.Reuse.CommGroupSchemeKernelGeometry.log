@@ -1,0 +1,24 @@
+import took 1.65s
+RequestProject/Reuse/CommGroupSchemeKernelGeometry.lean:15:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.CommGroupSchemeOver.morphismKernelIncl_isClosedImmersion`:
+  [IsMonHom f]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsMonHom f] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+cumulative profiling times:
+	.olean serialization 78.4ms
+	attribute application 0.0398ms
+	elaboration 36.8ms
+	fix level params 0.238ms
+	import 1.65s
+	initialization 30.7ms
+	instantiate metavars 0.115ms
+	interpretation 192ms
+	let-to-have transformation 0.0538ms
+	linting 3.4ms
+	parsing 2.97ms
+	process pre-definitions 0.997ms
+	share common exprs 0.665ms
+	tactic execution 38.5ms
+	type checking 7.67ms
+	typeclass inference 112ms

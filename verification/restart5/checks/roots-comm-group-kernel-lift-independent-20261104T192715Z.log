@@ -1,0 +1,81 @@
+import took 1.51s
+VasiuICM.rootsUnitySheafKernelInclusion_mono.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m n : Nat)
+  [inst_1 : NeZero.{0} m] [inst_2 : NeZero.{0} n],
+  CategoryTheory.Mono.{u_1 + 1, u_1 + 2}
+    (CategoryTheory.Functor.map.{u_1, u_1 + 1, u_1 + 1, u_1 + 2}
+      (CategoryTheory.ObjectProperty.FullSubcategory.obj.{u_1 + 1, u_1 + 2}
+        (VasiuICM.rootsUnityLeftExactSheafification.{u_1} R))
+      (VasiuICM.rootsUnityInclusionOver.{u_1} R ⋯))
+'VasiuICM.rootsUnitySheafKernelInclusion_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.16s
+VasiuICM.rootsUnitySheafKernelLift_isMonHom.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m n : Nat)
+  [inst_1 : NeZero.{0} m] [inst_2 : NeZero.{0} n]
+  (T :
+    CategoryTheory.CommGrp.{u_1 + 1, u_1 + 2}
+      (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+        (Type (u_1 + 1))))
+  (a : Quiver.Hom.{u_1 + 1, u_1 + 2} T (VasiuICM.rootsUnityCommGroupSheaf.{u_1} R (HMul.hMul.{0, 0, 0} m n)))
+  (l :
+    Quiver.Hom.{u_1 + 1, u_1 + 2} (CategoryTheory.CommGrp.X.{u_1 + 1, u_1 + 2} T)
+      (CategoryTheory.CommGrp.X.{u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityCommGroupSheaf.{u_1} R m))),
+  Eq.{u_1 + 2}
+      (CategoryTheory.CategoryStruct.comp.{u_1 + 1, u_1 + 2} l
+        (CategoryTheory.Functor.map.{u_1 + 1, u_1 + 1, u_1 + 2, u_1 + 2}
+          (CategoryTheory.CommGrp.forget.{u_1 + 1, u_1 + 2}
+            (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+              (Type (u_1 + 1))))
+          (VasiuICM.rootsUnityCommGroupSheafKernelInclusion.{u_1} R m n)))
+      (CategoryTheory.Functor.map.{u_1 + 1, u_1 + 1, u_1 + 2, u_1 + 2}
+        (CategoryTheory.CommGrp.forget.{u_1 + 1, u_1 + 2}
+          (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+            (Type (u_1 + 1))))
+        a) →
+    CategoryTheory.IsMonHom.{u_1 + 1, u_1 + 2} l
+'VasiuICM.rootsUnitySheafKernelLift_isMonHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.18s
+VasiuICM.rootsUnityCommGroupKernel_existsUnique_lift.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m n : Nat)
+  [inst_1 : NeZero.{0} m] [inst_2 : NeZero.{0} n],
+  let F :=
+    CategoryTheory.ObjectProperty.FullSubcategory.obj.{u_1 + 1, u_1 + 2}
+      (VasiuICM.rootsUnityLeftExactSheafification.{u_1} R);
+  ∀
+    (T :
+      CategoryTheory.CommGrp.{u_1 + 1, u_1 + 2}
+        (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+          (Type (u_1 + 1))))
+    (a : Quiver.Hom.{u_1 + 1, u_1 + 2} T (VasiuICM.rootsUnityCommGroupSheaf.{u_1} R (HMul.hMul.{0, 0, 0} m n)))
+    (b :
+      Quiver.Hom.{u_1 + 1, u_1 + 2} (CategoryTheory.CommGrp.X.{u_1 + 1, u_1 + 2} T)
+        (CategoryTheory.Functor.obj.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} F
+          (CategoryTheory.MonoidalCategoryStruct.tensorUnit.{u_1, u_1 + 1}
+            (CategoryTheory.Over.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R)))))),
+    Eq.{u_1 + 2}
+        (CategoryTheory.CategoryStruct.comp.{u_1 + 1, u_1 + 2}
+          (CategoryTheory.Functor.map.{u_1 + 1, u_1 + 1, u_1 + 2, u_1 + 2}
+            (CategoryTheory.CommGrp.forget.{u_1 + 1, u_1 + 2}
+              (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+                (Type (u_1 + 1))))
+            a)
+          (CategoryTheory.Functor.map.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} F (VasiuICM.rootsUnityPowerMapOver.{u_1} R m n)))
+        (CategoryTheory.CategoryStruct.comp.{u_1 + 1, u_1 + 2} b
+          (CategoryTheory.Functor.map.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} F CategoryTheory.MonObj.one.{u_1, u_1 + 1})) →
+      ExistsUnique.{u_1 + 2} fun l =>
+        Eq.{u_1 + 2}
+          (CategoryTheory.CategoryStruct.comp.{u_1 + 1, u_1 + 2} l
+            (VasiuICM.rootsUnityCommGroupSheafKernelInclusion.{u_1} R m n))
+          a
+'VasiuICM.rootsUnityCommGroupKernel_existsUnique_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.16s
+VasiuICM.rootsUnityCommGroupKernel_mono_epi.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m n : Nat)
+  [inst_1 : NeZero.{0} m] [inst_2 : NeZero.{0} n],
+  And (CategoryTheory.Mono.{u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityCommGroupSheafKernelInclusion.{u_1} R m n))
+    (CategoryTheory.Epi.{u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityCommGroupSheafPower.{u_1} R m n))
+'VasiuICM.rootsUnityCommGroupKernel_mono_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.17s
+cumulative profiling times:
+	elaboration 4.67s
+	import 1.51s
+	initialization 28.7ms
+	interpretation 173ms
+	linting 1.43ms
+	parsing 0.444ms

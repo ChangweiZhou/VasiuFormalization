@@ -1,0 +1,8 @@
+import RequestProject.Reuse.RootsOfUnityIntrinsicTorsionIso
+set_option pp.universes true
+#check @VasiuICM.rootsUnityInclusion_existsUnique_lift
+#check @VasiuICM.rootsUnityInclusion_comp_mulByN
+#check @VasiuICM.rootsUnity_exists_intrinsicTorsionIso
+#print axioms VasiuICM.rootsUnityInclusion_existsUnique_lift
+#print axioms VasiuICM.rootsUnityInclusion_comp_mulByN
+#print axioms VasiuICM.rootsUnity_exists_intrinsicTorsionIso

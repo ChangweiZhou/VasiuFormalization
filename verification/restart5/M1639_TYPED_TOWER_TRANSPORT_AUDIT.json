@@ -1,0 +1,153 @@
+{
+  "status": "UNCOMPILED_TRANSPORT_REPAIR",
+  "compiler_run": false,
+  "production_edits": false,
+  "original_declaration_signatures_byte_identical": true,
+  "original_consumer_unchanged_sha256": "f6c1903318ebcbaf73600385f307149f1c2d074864fb0b93f01638c0d5c6b41e",
+  "original_source_sha256": "70a95572fadfbdbe96ffa253b109640bf81a5faba0f6a437d1e9b50dcf5700f3",
+  "candidate_source_sha256": "f449122bbfde6bf5b761d9ef60bd85dfc62482ed383d350686faa1519c12cb27",
+  "observed_diagnosis": "Exact original prefix47 and54 passed; prefix60 failed with equality.mpr power-map versus original power-map IsMonHom mismatch. Whole named and unchanged no-output checks timed out. No claim that prefix60 error explains the full timeout.",
+  "repair": "Replace simplifier-generated equality.mpr downward-map implementation by a private exponent-transport helper using equality elimination. Derive native IsMonHom and naturality by the same equality elimination, no full tower unfolding. Original source/target types and pth-power operation unchanged.",
+  "private_helpers": [
+    "rootsUnityPowerOverTransport",
+    "rootsUnityPowerOverTransport_self",
+    "rootsUnityPowerOverTransport_point_value",
+    "rootsUnityPowerOverTransport_isMonHom",
+    "rootsUnityPowerOverTransport_naturality"
+  ],
+  "action_readback": "Added rootsUnityPrimePowerDown_point_value on arbitrary test schemes, derived from original rootsUnityPowerMap_point_value through the same transport, with its own full consumer. Private reflexive transport readback is rfl.",
+  "probe_change": "Original probe preserved; appended check/axioms for the new action readback only.",
+  "files": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturalityBeforeTypedTransportRepair.lean",
+      "sha256": "70a95572fadfbdbe96ffa253b109640bf81a5faba0f6a437d1e9b50dcf5700f3"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturality.lean",
+      "sha256": "f449122bbfde6bf5b761d9ef60bd85dfc62482ed383d350686faa1519c12cb27"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturalityTypedTransportRepair.diff",
+      "sha256": "7c19b61094f744aa6c6d0cb44f49fe83a074eff91762d1fb62935057563feccf"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturalityOriginalTypeConsumer.lean",
+      "sha256": "f6c1903318ebcbaf73600385f307149f1c2d074864fb0b93f01638c0d5c6b41e"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturalityIndependentBeforeTypedTransportRepair.lean",
+      "sha256": "f1c1daff3b855a2584dde9bfe982f6fa788d79ef01f2495cafbcf921638794df"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturalityIndependent.lean",
+      "sha256": "4250c712e1408135b7717aeee841e964374178b7a0368ad915b26ea67f8fc30a"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerTransitionNaturalityActionReadbackConsumer.lean",
+      "sha256": "552969740ef7cbff4a25504b49fa14d02167d4200ee357ffda7a1ed6b58000c7"
+    }
+  ],
+  "diagnostic_receipts": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-no-output-20261104T195552Z.json",
+      "sha256": "167eab0ed294913bdebf42793f072ae1dc0bb0bc56c5cbd37d1d07987ae12d59",
+      "exit_code": 124,
+      "source_sha256": "70a95572fadfbdbe96ffa253b109640bf81a5faba0f6a437d1e9b50dcf5700f3",
+      "finish_utc": "2026-11-04T19:58:53.086181+00:00"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-prefix60-20261104T200031Z.json",
+      "sha256": "eb554d04d7510b55b59f01ccd4ee0960fba66576b211e4abb60bb9f45b290c14",
+      "exit_code": 1,
+      "source_sha256": "696f70decc0efe616aa3fec92ad25c4329479f23068739d10855ae99ae69a738",
+      "finish_utc": "2026-11-04T20:00:34.582198+00:00"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-prefix47-20261104T200009Z.json",
+      "sha256": "84c14fbe53c7c6f48ec91acc1defa9d12548d6eb32c2454df329b100516a350e",
+      "exit_code": 0,
+      "source_sha256": "a5b4a9d923fba6b656f0f56b3c87c2202e39f7cb6f97a2484d1b41d4198aaa90",
+      "finish_utc": "2026-11-04T20:00:13.257672+00:00"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-prefix54-20261104T200021Z.json",
+      "sha256": "9e343f4baa49ce64a06589f8cfecc61bebae70b2c821ed8262a19ac2b17cfc23",
+      "exit_code": 0,
+      "source_sha256": "cd024b4eeb357670d93d45a0f971a245cce7ad58e6931984d3ebea478cdedd40",
+      "finish_utc": "2026-11-04T20:00:23.897291+00:00"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T195424Z-M1639NamedTimeout/RequestProject.Reuse.RootsOfUnityPowerTransitionNaturality.json",
+      "sha256": "96c2413202ad1c621a0edad81b21ac5eff511ba1d602f5d78f18aebde3acb34e",
+      "exit_code": 124,
+      "source_sha256": "70a95572fadfbdbe96ffa253b109640bf81a5faba0f6a437d1e9b50dcf5700f3",
+      "finish_utc": "2026-11-04T19:54:20.425655+00:00"
+    }
+  ],
+  "diagnostic_artifacts": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-prefix54-20261104T200021Z.log",
+      "sha256": "93fc34eca40c80f919d7f2ad9025adc2f9eca30bc7459328805fa138582fc17a"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-no-output-20261104T195552Z.json",
+      "sha256": "167eab0ed294913bdebf42793f072ae1dc0bb0bc56c5cbd37d1d07987ae12d59"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-prefix60-20261104T200031Z.log",
+      "sha256": "0e39837fc210664b40e1e7295d6fb887d809b09eda9538c2ac4224eed698b237"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-prefix47-20261104T200009Z.log",
+      "sha256": "ab15602f0b3602d90fbcc348cd9f892a44144a5bd3a5ad5dec1450c21f6fd928"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-prefix60-20261104T200031Z.json",
+      "sha256": "eb554d04d7510b55b59f01ccd4ee0960fba66576b211e4abb60bb9f45b290c14"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-prefix47-20261104T200009Z.json",
+      "sha256": "84c14fbe53c7c6f48ec91acc1defa9d12548d6eb32c2454df329b100516a350e"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-no-output-20261104T195552Z.log",
+      "sha256": "f7654c6ef0be418446b5fd82b1c47861e51589c9add5b85770133d59c0198911"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-transition-prefix54-20261104T200021Z.json",
+      "sha256": "9e343f4baa49ce64a06589f8cfecc61bebae70b2c821ed8262a19ac2b17cfc23"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T195424Z-M1639NamedTimeout/RequestProject.Reuse.RootsOfUnityPowerTransitionNaturality.log",
+      "sha256": "1f8ff7d3902cde07721f3d55baeb6ce5371a484d1b57872d4b43388765393df4"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T195424Z-M1639NamedTimeout/RootsOfUnityPowerTransitionNaturality.lean",
+      "sha256": "70a95572fadfbdbe96ffa253b109640bf81a5faba0f6a437d1e9b50dcf5700f3"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T195424Z-M1639NamedTimeout/RequestProject.Reuse.RootsOfUnityPowerTransitionNaturality.json",
+      "sha256": "96c2413202ad1c621a0edad81b21ac5eff511ba1d602f5d78f18aebde3acb34e"
+    },
+    {
+      "path": "/tmp/roots-power-transition-prefix60.stdout",
+      "sha256": "a8acd9f7d810f118a3f52f31c215270ecd317d8350e63b36cd9f727623ffeb71"
+    },
+    {
+      "path": "/tmp/roots-power-transition-prefix54.stdout",
+      "sha256": "9b53fbbd527e88cc173279d14e9f5efab13e96732d7a6b6660dabe4a1361ddff"
+    },
+    {
+      "path": "/tmp/roots-power-transition-prefix47.stdout",
+      "sha256": "e24eb30118fb75d7897f1e57ac4b9e3076fe8b9a42c0317c3624eef7336b305c"
+    },
+    {
+      "path": "/tmp/roots-power-transition-no-output.stdout",
+      "sha256": "7a3dc31ce40f65d88b7ef7a1c877529d6d06645c3412126bd418b1a6731068ee"
+    },
+    {
+      "path": "/tmp/roots-power-transition.stdout",
+      "sha256": "c5d5cf1bd42d22d48af26a3a97467bc7e175a80391cb5c731de1ec911f4b177d"
+    }
+  ]
+}

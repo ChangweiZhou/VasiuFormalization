@@ -1,0 +1,12 @@
+{
+  "utc": "2026-11-04T16:20:06.453210+00:00",
+  "status": "named exit1: proof-only section witnesses h and hcomp not included, later applications mis-typed; no acceptance",
+  "old_source_sha256": "7f649aa0d6a6e5ef68ec9000b21c38afc95e04b7bb7d94c3962a72555777a8d6",
+  "repair_source_sha256": "cf1ee42e206b65f8c9e1cdae132a0fb7f5efac411bcd48d3a40bb4bea942b308",
+  "edit": "include h hcomp after their section declaration; original full consumer already requires these supplied actual morphism/composition witnesses",
+  "proof_text_changed": false,
+  "consumer_changed": false,
+  "caps_changed": false,
+  "repair_execution": "unexecuted",
+  "accepted": "M1606/cache562"
+}

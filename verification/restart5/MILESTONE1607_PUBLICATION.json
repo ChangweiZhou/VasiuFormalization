@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T16:22:31.210404+00:00",
+  "status": "checked-local; actual kernel torsion factor; post-publication cutoff",
+  "parent_milestone": 1606,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.CommGroupSchemeKernelPrimePowerTorsion"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/CommGroupSchemeKernelPrimePowerTorsion.lean",
+      "original_sha256": "cf1ee42e206b65f8c9e1cdae132a0fb7f5efac411bcd48d3a40bb4bea942b308"
+    },
+    {
+      "path": "verification/restart5/M1607_KERNEL_TORSION_FACTOR_REVIEW.json",
+      "original_sha256": "c73405f12e0003566caf459e47800c17b56046be512b28fb3cefb6912143e51f"
+    },
+    {
+      "path": "verification/restart5/M1607_SECTION_WITNESS_INCLUSION_AUDIT.json",
+      "original_sha256": "c34050670aef010f65291691c5e66b6d34ff9121e93ec07539deabed9290e916"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1607.md",
+      "original_sha256": "3f86c37c55a6d68a3b84c9ba789a22a067b378f8e2bb906adc6d224492f0c27c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.CommGroupSchemeKernelPrimePowerTorsion.json",
+      "original_sha256": "ebfef6ac45517fc0c1c9242338d7f90b997ff3fcca650951b7760e46c92186a8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.CommGroupSchemeKernelPrimePowerTorsion.log",
+      "original_sha256": "db610001d3088ab6bb170b9cbe3596b2391242e2e27842bc8822350d37a40d92"
+    },
+    {
+      "path": "verification/restart5/checks/comm-group-scheme-kernel-prime-power-torsion-independent-20261104T162117Z.json",
+      "original_sha256": "0634a6e005d2853c7076c2666b4e5666110a5cbcdf68adafd287f3f89391869a"
+    },
+    {
+      "path": "verification/restart5/checks/comm-group-scheme-kernel-prime-power-torsion-independent-20261104T162117Z.log",
+      "original_sha256": "6b07be448dc318cb23d317b5490b01cad03157ee49440fe2eda4309d09f39afd"
+    },
+    {
+      "path": "verification/restart5/checks/comm-group-scheme-kernel-prime-power-torsion-original-consumer-20261104T162123Z.json",
+      "original_sha256": "ef84e9c56971cafa2a358c867b40acde3d83f11a1d59522f65b3157cc9799d26"
+    },
+    {
+      "path": "verification/restart5/checks/comm-group-scheme-kernel-prime-power-torsion-original-consumer-20261104T162123Z.log",
+      "original_sha256": "12c861b1cf73ea6893c8e663c331f2499f5ca75e4f2dd19d9639e7233072f15b"
+    },
+    {
+      "path": "verification/restart5/probes/CommGroupSchemeKernelPrimePowerTorsionIndependent.lean",
+      "original_sha256": "6e977518b8b65c02f38ec34e93366cf58518577c87ff63ae630bc8ce49df8018"
+    },
+    {
+      "path": "verification/restart5/probes/CommGroupSchemeKernelPrimePowerTorsionOriginalTypeConsumer.lean",
+      "original_sha256": "a04304c6b69045d35d65a7ee8485036225ce46c6a7065fbb80102f2f0d1808f5"
+    }
+  ]
+}

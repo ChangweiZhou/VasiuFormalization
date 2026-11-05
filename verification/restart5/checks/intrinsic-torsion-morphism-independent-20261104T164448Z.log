@@ -1,0 +1,172 @@
+import took 1.56s
+@VasiuICM.CommGroupSchemeOver.mulByN_comp_groupHom.{u_1} : ∀ {S : AlgebraicGeometry.Scheme.{u_1}}
+  (G H : VasiuICM.CommGroupSchemeOver.{u_1} S)
+  (f :
+    Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.overObj.{u_1} G)
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} H))
+  [CategoryTheory.IsMonHom.{u_1, u_1 + 1} f] (n : Nat),
+  Eq.{u_1 + 1}
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.mulByN.{u_1} G n)
+      (CategoryTheory.CommaMorphism.left.{u_1, 0, u_1, u_1 + 1, 0, u_1 + 1} f))
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1}
+      (CategoryTheory.CommaMorphism.left.{u_1, 0, u_1, u_1 + 1, 0, u_1 + 1} f)
+      (VasiuICM.CommGroupSchemeOver.mulByN.{u_1} H n))
+'VasiuICM.CommGroupSchemeOver.mulByN_comp_groupHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 643ms
+@VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom.{u_1} : {S : AlgebraicGeometry.Scheme.{u_1}} →
+  (G H : VasiuICM.CommGroupSchemeOver.{u_1} S) →
+    (f :
+        Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.overObj.{u_1} G)
+          (VasiuICM.CommGroupSchemeOver.overObj.{u_1} H)) →
+      [CategoryTheory.IsMonHom.{u_1, u_1 + 1} f] →
+        (n : Nat) →
+          Quiver.Hom.{u_1, u_1 + 1}
+            (VasiuICM.GroupSchemeOver.carrier.{u_1}
+              (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} (VasiuICM.CommGroupSchemeOver.torsion.{u_1} G n)))
+            (VasiuICM.GroupSchemeOver.carrier.{u_1}
+              (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} (VasiuICM.CommGroupSchemeOver.torsion.{u_1} H n)))
+'VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 667ms
+@VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_incl.{u_1} : ∀ {S : AlgebraicGeometry.Scheme.{u_1}}
+  (G H : VasiuICM.CommGroupSchemeOver.{u_1} S)
+  (f :
+    Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.overObj.{u_1} G)
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} H))
+  [inst : CategoryTheory.IsMonHom.{u_1, u_1 + 1} f] (n : Nat),
+  Eq.{u_1 + 1}
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom.{u_1} G H f n)
+      (VasiuICM.CommGroupSchemeOver.torsionIncl.{u_1} H n))
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.torsionIncl.{u_1} G n)
+      (CategoryTheory.CommaMorphism.left.{u_1, 0, u_1, u_1 + 1, 0, u_1 + 1} f))
+'VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_incl' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 674ms
+@VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_over.{u_1} : ∀ {S : AlgebraicGeometry.Scheme.{u_1}}
+  (G H : VasiuICM.CommGroupSchemeOver.{u_1} S)
+  (f :
+    Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.overObj.{u_1} G)
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} H))
+  [inst : CategoryTheory.IsMonHom.{u_1, u_1 + 1} f] (n : Nat),
+  Eq.{u_1 + 1}
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom.{u_1} G H f n)
+      (VasiuICM.GroupSchemeOver.hom.{u_1}
+        (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} (VasiuICM.CommGroupSchemeOver.torsion.{u_1} H n))))
+    (VasiuICM.GroupSchemeOver.hom.{u_1}
+      (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} (VasiuICM.CommGroupSchemeOver.torsion.{u_1} G n)))
+'VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 670ms
+@VasiuICM.CommGroupSchemeOver.intrinsicTorsionHomOver.{u_1} : {S : AlgebraicGeometry.Scheme.{u_1}} →
+  (G H : VasiuICM.CommGroupSchemeOver.{u_1} S) →
+    (f :
+        Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.overObj.{u_1} G)
+          (VasiuICM.CommGroupSchemeOver.overObj.{u_1} H)) →
+      [CategoryTheory.IsMonHom.{u_1, u_1 + 1} f] →
+        (n : Nat) →
+          Quiver.Hom.{u_1, u_1 + 1}
+            (VasiuICM.CommGroupSchemeOver.overObj.{u_1} (VasiuICM.CommGroupSchemeOver.torsion.{u_1} G n))
+            (VasiuICM.CommGroupSchemeOver.overObj.{u_1} (VasiuICM.CommGroupSchemeOver.torsion.{u_1} H n))
+'VasiuICM.CommGroupSchemeOver.intrinsicTorsionHomOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 687ms
+@VasiuICM.CommGroupSchemeOver.intrinsicTorsionHomOver_left.{u_1} : ∀ {S : AlgebraicGeometry.Scheme.{u_1}}
+  (G H : VasiuICM.CommGroupSchemeOver.{u_1} S)
+  (f :
+    Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.overObj.{u_1} G)
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} H))
+  [inst : CategoryTheory.IsMonHom.{u_1, u_1 + 1} f] (n : Nat),
+  Eq.{u_1 + 1}
+    (CategoryTheory.CommaMorphism.left.{u_1, 0, u_1, u_1 + 1, 0, u_1 + 1}
+      (VasiuICM.CommGroupSchemeOver.intrinsicTorsionHomOver.{u_1} G H f n))
+    (VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom.{u_1} G H f n)
+'VasiuICM.CommGroupSchemeOver.intrinsicTorsionHomOver_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 711ms
+@VasiuICM.CommGroupSchemeOver.intrinsicTorsionHomOver_comp_incl.{u_1} : ∀ {S : AlgebraicGeometry.Scheme.{u_1}}
+  (G H : VasiuICM.CommGroupSchemeOver.{u_1} S)
+  (f :
+    Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.overObj.{u_1} G)
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} H))
+  [inst : CategoryTheory.IsMonHom.{u_1, u_1 + 1} f] (n : Nat),
+  Eq.{u_1 + 1}
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1}
+      (VasiuICM.CommGroupSchemeOver.intrinsicTorsionHomOver.{u_1} G H f n)
+      (VasiuICM.CommGroupSchemeOver.torsionInclOver.{u_1} H n))
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.torsionInclOver.{u_1} G n) f)
+'VasiuICM.CommGroupSchemeOver.intrinsicTorsionHomOver_comp_incl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 683ms
+@VasiuICM.CommGroupSchemeOver.intrinsicTorsionHomOver_isMonHom.{u_1} : ∀ {S : AlgebraicGeometry.Scheme.{u_1}}
+  (G H : VasiuICM.CommGroupSchemeOver.{u_1} S)
+  (f :
+    Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.overObj.{u_1} G)
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} H))
+  [inst : CategoryTheory.IsMonHom.{u_1, u_1 + 1} f] (n : Nat),
+  CategoryTheory.IsMonHom.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.intrinsicTorsionHomOver.{u_1} G H f n)
+'VasiuICM.CommGroupSchemeOver.intrinsicTorsionHomOver_isMonHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 671ms
+@VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_unique.{u_1} : ∀ {S : AlgebraicGeometry.Scheme.{u_1}}
+  (G H : VasiuICM.CommGroupSchemeOver.{u_1} S)
+  (f :
+    Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.overObj.{u_1} G)
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} H))
+  [inst : CategoryTheory.IsMonHom.{u_1, u_1 + 1} f] (n : Nat)
+  (a :
+    Quiver.Hom.{u_1, u_1 + 1}
+      (VasiuICM.GroupSchemeOver.carrier.{u_1}
+        (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} (VasiuICM.CommGroupSchemeOver.torsion.{u_1} G n)))
+      (VasiuICM.GroupSchemeOver.carrier.{u_1}
+        (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} (VasiuICM.CommGroupSchemeOver.torsion.{u_1} H n)))),
+  Eq.{u_1 + 1}
+      (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} a (VasiuICM.CommGroupSchemeOver.torsionIncl.{u_1} H n))
+      (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.torsionIncl.{u_1} G n)
+        (CategoryTheory.CommaMorphism.left.{u_1, 0, u_1, u_1 + 1, 0, u_1 + 1} f)) →
+    Eq.{u_1 + 1} a (VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom.{u_1} G H f n)
+'VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 656ms
+@VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_id.{u_1} : ∀ {S : AlgebraicGeometry.Scheme.{u_1}}
+  (G : VasiuICM.CommGroupSchemeOver.{u_1} S) (n : Nat),
+  Eq.{u_1 + 1}
+    (VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom.{u_1} G G
+      (CategoryTheory.CategoryStruct.id.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.overObj.{u_1} G)) n)
+    (CategoryTheory.CategoryStruct.id.{u_1, u_1 + 1}
+      (VasiuICM.GroupSchemeOver.carrier.{u_1}
+        (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} (VasiuICM.CommGroupSchemeOver.torsion.{u_1} G n))))
+'VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 662ms
+@VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_comp.{u_1} : ∀ {S : AlgebraicGeometry.Scheme.{u_1}}
+  (G H : VasiuICM.CommGroupSchemeOver.{u_1} S)
+  (f :
+    Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.overObj.{u_1} G)
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} H))
+  [inst : CategoryTheory.IsMonHom.{u_1, u_1 + 1} f] (n : Nat) (K : VasiuICM.CommGroupSchemeOver.{u_1} S)
+  (g :
+    Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.overObj.{u_1} H)
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} K))
+  [inst_1 : CategoryTheory.IsMonHom.{u_1, u_1 + 1} g],
+  Eq.{u_1 + 1}
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom.{u_1} G H f n)
+      (VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom.{u_1} H K g n))
+    (VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom.{u_1} G K (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} f g)
+      n)
+'VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 663ms
+@VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_transition.{u_1} : ∀ {S : AlgebraicGeometry.Scheme.{u_1}}
+  (G H : VasiuICM.CommGroupSchemeOver.{u_1} S)
+  (f :
+    Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.overObj.{u_1} G)
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} H))
+  [inst : CategoryTheory.IsMonHom.{u_1, u_1 + 1} f] (n : Nat) {m : Nat} (hmn : Dvd.dvd.{0} m n),
+  Eq.{u_1 + 1}
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.torsionInclusionOfDvd.{u_1} G hmn)
+      (VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom.{u_1} G H f n))
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom.{u_1} G H f m)
+      (VasiuICM.CommGroupSchemeOver.torsionInclusionOfDvd.{u_1} H hmn))
+'VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 653ms
+cumulative profiling times:
+	elaboration 8.04s
+	import 1.56s
+	initialization 31.4ms
+	interpretation 206ms
+	linting 3.89ms
+	parsing 1.36ms

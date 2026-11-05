@@ -1,0 +1,22 @@
+import took 1.13s
+'VasiuICM.awayLocalizedSurjection_exists_cokernelPowerTorsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 131ms
+cumulative profiling times:
+	.olean serialization 44.3ms
+	attribute application 0.012ms
+	elaboration 145ms
+	fix level params 0.773ms
+	import 1.13s
+	initialization 33.8ms
+	instantiate metavars 8.57ms
+	interpretation 142ms
+	let-to-have transformation 10.3ms
+	linting 2.12ms
+	parsing 1.51ms
+	process pre-definitions 1.03ms
+	share common exprs 1.2ms
+	tactic execution 77.3ms
+	type checking 23ms
+	typeclass inference 237ms

@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T19:07:28.245794+00:00",
+  "status": "checked-local; exact archived finite-stage record recheck; post-publication cutoff",
+  "parent_milestone": 1632,
+  "parent_commit": "372ddec608979e1163307b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.RootsOfUnityPowerKernelIso"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RootsOfUnityPowerKernelIso.lean",
+      "original_sha256": "d76253c9dd69a1bae75713abf2b759380638e0dcc0c742387c83704dcbf53803"
+    },
+    {
+      "path": "verification/restart5/M1633_POWER_KERNEL_DRAFT_AUDIT.json",
+      "original_sha256": "00a885f4405222b97ba8024256edeca590e6fa99286ddea1b2ba371bb5b41115"
+    },
+    {
+      "path": "verification/restart5/M1633_POWER_KERNEL_REVIEW.json",
+      "original_sha256": "1fd5b03bc8e50d6437a4396202979c930ce67fbbd6c170175b60546dc261c8c9"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1633.md",
+      "original_sha256": "dc070a45afe97bca810a394178177032033a676164c0434f97378a89b2fbcf5e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityPowerKernelIso.json",
+      "original_sha256": "23d8b7cd430acdcefcbf37b302057634ed70d5288b21127bdf8efe80f8989c90"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityPowerKernelIso.log",
+      "original_sha256": "519fc19f6aac1dddb78647fef633845852d646e2afd748578207e4b8024e3dab"
+    },
+    {
+      "path": "verification/restart5/checks/roots-power-kernel-iso-independent-20261104T190327Z.json",
+      "original_sha256": "2b63cea2a0d253cabb26669cad8db927c9c8d4c4590d7f420399ae4bedd238bb"
+    },
+    {
+      "path": "verification/restart5/checks/roots-power-kernel-iso-independent-20261104T190327Z.log",
+      "original_sha256": "faf37185eea1258370bb4191e149b2a845380b81eb02915ee01cd84ecab57a61"
+    },
+    {
+      "path": "verification/restart5/checks/roots-power-kernel-iso-original-consumer-20261104T190331Z.json",
+      "original_sha256": "c86d991feaa8a3f48f4fd6ea0a835435f6bdaaffd2664f8267af286638d56ab7"
+    },
+    {
+      "path": "verification/restart5/checks/roots-power-kernel-iso-original-consumer-20261104T190331Z.log",
+      "original_sha256": "48a1c3af14de2e785837f559af5205d87e6efc2a933c38ecba54406065d27d42"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityPowerKernelIsoIndependent.lean",
+      "original_sha256": "516d7f069081263d5481b1025860d178060d901bf08ec5b32f7833deec04938e"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityPowerKernelIsoOriginalTypeConsumer.lean",
+      "original_sha256": "1dbc416f3e1a10e9b769dd27369d48f048fbdc99dee53f44a3f821460b125147"
+    }
+  ]
+}

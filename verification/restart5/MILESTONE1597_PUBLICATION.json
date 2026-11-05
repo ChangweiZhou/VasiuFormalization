@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T15:03:56.581050+00:00",
+  "status": "checked-local; produced finite coordinate quotient frames; post-publication cutoff",
+  "parent_milestone": 1596,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.WittFinTwoWeakWindowCrossFamilyNaturality"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFinTwoWeakWindowCrossFamilyNaturality.lean",
+      "original_sha256": "a7ed66b9f99933464edfb080bc7bbb907618541ecd90eb073d97bdb168cf4e46"
+    },
+    {
+      "path": "verification/restart5/M1597_WITT_CROSS_FAMILY_NATURALITY_REVIEW.json",
+      "original_sha256": "bafff2794b8c821ce0f62cbda344050b7eab2384e1249e12b905317f7339f00e"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1597.md",
+      "original_sha256": "b8bc38be094261cd5feb3000e1d08d0d56be9ae4e6f09dde1e3db5764eb27ac0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoWeakWindowCrossFamilyNaturality.json",
+      "original_sha256": "5f93bf933366ce78cab0d336285ff976707b8df282129d33595832f938dbc3c8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoWeakWindowCrossFamilyNaturality.log",
+      "original_sha256": "6fc523e469f1b973cff8a60384e4e7cce8187e9c7f38c6d8687c776d1bde695d"
+    },
+    {
+      "path": "verification/restart5/checks/witt-weak-window-cross-family-naturality-independent-20261104T150103Z.json",
+      "original_sha256": "923440aa808bf8249e54ebbede70d7234b852aa2c4628436179fb4e9380a6fb1"
+    },
+    {
+      "path": "verification/restart5/checks/witt-weak-window-cross-family-naturality-independent-20261104T150103Z.log",
+      "original_sha256": "4ad89aad2bfc9411c4af1bd4bb3715f65cc9a82985a21717732e16e214585241"
+    },
+    {
+      "path": "verification/restart5/checks/witt-weak-window-cross-family-naturality-original-consumer-20261104T150106Z.json",
+      "original_sha256": "af7c1b83542f2cc0830e24f14341f28133f94508f5789f6535943dbb54e888b1"
+    },
+    {
+      "path": "verification/restart5/checks/witt-weak-window-cross-family-naturality-original-consumer-20261104T150106Z.log",
+      "original_sha256": "98dbb79af9ff73d9ad9b7b2b43be7d655f324bcd271043fc2a7562a85f63cb01"
+    },
+    {
+      "path": "verification/restart5/probes/WittFinTwoWeakWindowCrossFamilyNaturalityIndependent.lean",
+      "original_sha256": "031650303273da2d70ee59d97bddc149dffaba3ee1fac1ea681db36cabe7f12e"
+    },
+    {
+      "path": "verification/restart5/probes/WittFinTwoWeakWindowCrossFamilyNaturalityOriginalTypeConsumer.lean",
+      "original_sha256": "5b527f7b4a75a7bad49c4888b354534a70720894dbefe69a4a9535ac75927038"
+    }
+  ]
+}

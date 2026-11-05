@@ -1,0 +1,108 @@
+import took 1.45s
+VasiuICM.normalTensorEnlargedHodgeGenerator.{u_1, u_2,
+  u_3} : (A : Type u_1) →
+  (B : Type u_2) →
+    [inst : CommRing.{u_1} A] →
+      [inst_1 : CommRing.{u_2} B] →
+        (f : RingHom.{u_1, u_2} A B) →
+          (J : Ideal.{u_2} B) →
+            (P : Type u_3) →
+              [inst_2 : AddCommGroup.{u_3} P] →
+                [inst_3 : Module.{u_1, u_3} A P] →
+                  (Q : Submodule.{u_1, u_3} A P) →
+                    ↥Q →
+                      ↥(LinearMap.range.{u_2, u_2, max u_2 u_3, max u_2 u_3}
+                            (VasiuICM.ringHomTensorMap.{u_1, u_2, u_3, u_3} A B f (↥Q) P
+                              (Submodule.subtype.{u_1, u_3} Q)) ⊔
+                          HSMul.hSMul.{u_2, max u_2 u_3, max u_2 u_3} J Top.top.{max u_2 u_3})
+'VasiuICM.normalTensorEnlargedHodgeGenerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.normalTensorEnlargedHodgeGenerator_normal.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (A : Type u_1) (B : Type u_2) [inst : CommRing.{u_1} A] [inst_1 : CommRing.{u_2} B]
+  (f : RingHom.{u_1, u_2} A B) (I : Ideal.{u_1} A) (J : Ideal.{u_2} B) (l : Type u_3) (t : Type u_4)
+  [inst_2 : Fintype.{u_3} l] [inst_3 : Fintype.{u_4} t] (P : Type u_5) [inst_4 : AddCommGroup.{u_5} P]
+  [inst_5 : Module.{u_1, u_5} A P] (Q : Submodule.{u_1, u_5} A P)
+  (e :
+    LinearEquiv.{u_1, u_1, max (max u_1 u_4) u_1 u_3, u_5} (RingHom.id.{u_1} A)
+      (Prod.{max u_1 u_3, max u_1 u_4} (l → A) (t → A)) P)
+  (hQ :
+    Eq.{max (max (u_1 + 1) (u_3 + 1)) (u_4 + 1)} (Submodule.comap.{u_1, u_1, max (max u_1 u_3) u_4, u_5} (↑e) Q)
+      (LinearMap.range.{u_1, u_1, max (max u_1 u_3) u_4, max (max u_1 u_3) u_4}
+        (VasiuICM.idealNormalInclusion.{u_1, u_3, u_4} A I l t)))
+  (hIJ : LE.le.{u_1} I (Ideal.comap.{u_1, u_2, max u_1 u_2} f J))
+  (q :
+    ↥(LinearMap.range.{u_1, u_1, max (max u_1 u_3) u_4, max (max u_1 u_3) u_4}
+        (VasiuICM.idealNormalInclusion.{u_1, u_3, u_4} A I l t))),
+  Eq.{max (max (u_2 + 1) (u_3 + 1)) (u_4 + 1)}
+    ((VasiuICM.normalTensorEnlargedHodgeEquiv.{u_1, u_2, u_3, u_4, u_5} A B f I J l t P Q e hQ hIJ)
+      (VasiuICM.normalTensorEnlargedHodgeGenerator.{u_1, u_2, u_5} A B f J P Q
+        ((VasiuICM.normalCoordinateSubmoduleEquiv.{u_1, u_5, u_3, u_4} A P I l t Q e hQ) q)))
+    ((VasiuICM.idealNormalSubmoduleMap.{u_1, u_2, u_3, u_4} A B f I J l t hIJ) q)
+'VasiuICM.normalTensorEnlargedHodgeGenerator_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 207ms
+VasiuICM.normalTensorEnlargedDivided_generator.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (A : Type u_1) (B : Type u_2) [inst : CommRing.{u_1} A] [inst_1 : CommRing.{u_2} B]
+  (f : RingHom.{u_1, u_2} A B) (I : Ideal.{u_1} A) (J : Ideal.{u_2} B) (l : Type u_3) (t : Type u_4)
+  [inst_2 : Fintype.{u_3} l] [inst_3 : Fintype.{u_4} t] (P : Type u_5) [inst_4 : AddCommGroup.{u_5} P]
+  [inst_5 : Module.{u_1, u_5} A P] (Q : Submodule.{u_1, u_5} A P)
+  (e :
+    LinearEquiv.{u_1, u_1, max (max u_1 u_4) u_1 u_3, u_5} (RingHom.id.{u_1} A)
+      (Prod.{max u_1 u_3, max u_1 u_4} (l → A) (t → A)) P)
+  (hQ :
+    Eq.{max (max (u_1 + 1) (u_3 + 1)) (u_4 + 1)} (Submodule.comap.{u_1, u_1, max (max u_1 u_3) u_4, u_5} (↑e) Q)
+      (LinearMap.range.{u_1, u_1, max (max u_1 u_3) u_4, max (max u_1 u_3) u_4}
+        (VasiuICM.idealNormalInclusion.{u_1, u_3, u_4} A I l t)))
+  (hIJ : LE.le.{u_1} I (Ideal.comap.{u_1, u_2, max u_1 u_2} f J)) (σ : RingHom.{u_1, u_1} A A)
+  (τ : RingHom.{u_2, u_2} B B) (δA : LinearMap.{u_1, u_1, u_1, u_1} σ (↥I) A)
+  (δB : LinearMap.{u_2, u_2, u_2, u_2} τ (↥J) B)
+  (U :
+    LinearEquiv.{u_1, u_1, max (max u_1 u_4) u_1 u_3, max (max u_1 u_4) u_1 u_3} (RingHom.id.{u_1} A)
+      (Prod.{max u_1 u_3, max u_1 u_4} (l → A) (t → A)) (Prod.{max u_1 u_3, max u_1 u_4} (l → A) (t → A)))
+  (iMap : ↥I → ↥J),
+  (∀ (a : ↥I), Eq.{u_2 + 1} (↑(iMap a)) (f ↑a)) →
+    (∀ (a : A), Eq.{u_2 + 1} (f (σ a)) (τ (f a))) →
+      (∀ (a : ↥I), Eq.{u_2 + 1} (f (δA a)) (δB (iMap a))) →
+        ∀ (D : LinearMap.{u_1, u_1, u_5, u_5} σ (↥Q) P),
+          (∀
+              (q :
+                ↥(LinearMap.range.{u_1, u_1, max (max u_1 u_3) u_4, max (max u_1 u_3) u_4}
+                    (VasiuICM.idealNormalInclusion.{u_1, u_3, u_4} A I l t))),
+              Eq.{u_5 + 1} (e ((VasiuICM.idealNormalSubmoduleDivided.{u_1, u_3, u_4} A I σ δA l t U) q))
+                (D ((VasiuICM.normalCoordinateSubmoduleEquiv.{u_1, u_5, u_3, u_4} A P I l t Q e hQ) q))) →
+            ∀ (q : ↥Q),
+              Eq.{max (u_2 + 1) (u_5 + 1)}
+                ((VasiuICM.normalTensorEnlargedDivided.{u_1, u_2, u_3, u_4, u_5} A B f I J l t P Q e hQ hIJ τ δB U)
+                  (VasiuICM.normalTensorEnlargedHodgeGenerator.{u_1, u_2, u_5} A B f J P Q q))
+                (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_5} A B f P 1 (D q))
+'VasiuICM.normalTensorEnlargedDivided_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 227ms
+VasiuICM.normalTensorArbitraryFrobenius_tmul_one.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (A : Type u_1) (B : Type u_2) [inst : CommRing.{u_1} A] [inst_1 : CommRing.{u_2} B]
+  (f : RingHom.{u_1, u_2} A B) (l : Type u_3) (t : Type u_4) [inst_2 : Fintype.{u_3} l] [inst_3 : Fintype.{u_4} t]
+  (P : Type u_5) [inst_4 : AddCommGroup.{u_5} P] [inst_5 : Module.{u_1, u_5} A P]
+  (e :
+    LinearEquiv.{u_1, u_1, max (max u_1 u_4) u_1 u_3, u_5} (RingHom.id.{u_1} A)
+      (Prod.{max u_1 u_3, max u_1 u_4} (l → A) (t → A)) P)
+  (σ : RingHom.{u_1, u_1} A A) (τ : RingHom.{u_2, u_2} B B) (θA : A) (θB : B)
+  (U :
+    LinearEquiv.{u_1, u_1, max (max u_1 u_4) u_1 u_3, max (max u_1 u_4) u_1 u_3} (RingHom.id.{u_1} A)
+      (Prod.{max u_1 u_3, max u_1 u_4} (l → A) (t → A)) (Prod.{max u_1 u_3, max u_1 u_4} (l → A) (t → A))),
+  (∀ (a : A), Eq.{u_2 + 1} (f (σ a)) (τ (f a))) →
+    Eq.{u_2 + 1} (f θA) θB →
+      ∀ (F : LinearMap.{u_1, u_1, u_5, u_5} σ P P),
+        (∀ (v : Prod.{max u_1 u_3, max u_1 u_4} (l → A) (t → A)),
+            Eq.{u_5 + 1} (e ((VasiuICM.idealNormalFrobenius.{u_1, u_3, u_4} A σ θA l t U) v)) (F (e v))) →
+          ∀ (v : P),
+            Eq.{max (u_2 + 1) (u_5 + 1)}
+              ((VasiuICM.normalOriginalSourceTensorFrobenius.{u_1, u_2, u_3, u_4, u_5} A B f l t P e τ θB U)
+                (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_5} A B f P 1 v))
+              (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_5} A B f P 1 (F v))
+'VasiuICM.normalTensorArbitraryFrobenius_tmul_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 200ms
+cumulative profiling times:
+	elaboration 699ms
+	import 1.45s
+	initialization 32.8ms
+	interpretation 219ms
+	linting 1.5ms
+	parsing 0.45ms
+	typeclass inference 0.789ms

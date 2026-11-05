@@ -1,0 +1,221 @@
+{
+  "milestone": "M1671",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedFrobeniusModP.lean",
+  "source_sha256": "48c7caabd635714d07dc96897023871d9687a239953e0776cbe5c4535e62422c",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusModP.json",
+      "receipt_sha256": "5039f6989e958519aaae172d307bb6e73b9d4955d62d470a3f90a0075ac6bbee",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusModP.log",
+      "verified_receipt": {
+        "module": "RequestProject.Reuse.WittCharPRestrictedFrobeniusModP",
+        "start_utc": "2026-11-04T23:38:10.524082+00:00",
+        "source_sha256": "48c7caabd635714d07dc96897023871d9687a239953e0776cbe5c4535e62422c",
+        "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+        "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+        "command": [
+          "timeout",
+          "--kill-after=5s",
+          "180",
+          "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+          "--profile",
+          "-DElab.async=false",
+          "-j1",
+          "-M6500",
+          "-DmaxHeartbeats=200000",
+          "-DsynthInstance.maxHeartbeats=20000",
+          "-o",
+          "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusModP.olean",
+          "RequestProject/Reuse/WittCharPRestrictedFrobeniusModP.lean"
+        ],
+        "direct_dependencies": {
+          "RequestProject.Reuse.WittCharPRestrictedOperators": [
+            {
+              "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedOperators.olean",
+              "bytes": 290088,
+              "sha256": "a92991991972bd25e5f9bec7fdb6ab9494db15a4837e36d6179e364c477197d8"
+            }
+          ],
+          "RequestProject.Reuse.WittCoefficientCanonicalDelta": [
+            {
+              "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCoefficientCanonicalDelta.olean",
+              "bytes": 234792,
+              "sha256": "deeb7dabd443f8073b8240d01a175011d4c8c675784e49da7fd67b41bbf68246"
+            }
+          ],
+          "RequestProject.Reuse.FrobeniusModPrimeSquareDecomposition": [
+            {
+              "path": ".lake/build/lib/lean/RequestProject/Reuse/FrobeniusModPrimeSquareDecomposition.olean",
+              "bytes": 190960,
+              "sha256": "2332ac641bb39ede34626f2f4f5f611875d66fe0f190c903d835378a6fedef19"
+            }
+          ]
+        },
+        "runtime": "isolated5",
+        "old_runtime4_outcome": "unknown",
+        "exit_code": 0,
+        "finish_utc": "2026-11-04T23:38:14.745684+00:00",
+        "log_sha256": "7d8496f5b29dbcac9d5ddf8ea4022fe9ef616aa22eec4d5d3d27a1477aa86271",
+        "artifacts": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusModP.olean",
+            "bytes": 724752,
+            "sha256": "3e0cb29152f7a895c2e409fdfe353078e413310ae6af63b1b09d01f2e9ac9aa2"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-frobenius-mod-p-independent-20261104T233814Z.json",
+      "receipt_sha256": "fa5a5c9fd6b3b5566a5a4bf2d4319feed5777649116e0bac0be38d79cbcce8e2",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-frobenius-mod-p-independent-20261104T233814Z.log",
+      "verified_receipt": {
+        "start_utc": "2026-11-04T23:38:14.775814+00:00",
+        "source": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusModPIndependent.lean",
+        "source_sha256": "16d2ce4120475695368a9e0efcbf9448610ebb2b3689701745d8f01b9a34e7c9",
+        "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+        "command": [
+          "timeout",
+          "--kill-after=5s",
+          "180",
+          "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+          "--profile",
+          "-DElab.async=false",
+          "-j1",
+          "-M6500",
+          "-DmaxHeartbeats=200000",
+          "-DsynthInstance.maxHeartbeats=20000",
+          "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusModPIndependent.lean"
+        ],
+        "mode": "focused probe-only with supported phase profiling",
+        "exit_code": 0,
+        "finish_utc": "2026-11-04T23:38:18.363614+00:00",
+        "log_sha256": "bb29477c7fd23f85776091c863fef8dc8a595b48a520e8946213b370bd418cfd"
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-frobenius-mod-p-original-consumer-20261104T233818Z.json",
+      "receipt_sha256": "17491adf72c408dba54ce9f31d31b604bc720332528f0185aa2878960b637a61",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-frobenius-mod-p-original-consumer-20261104T233818Z.log",
+      "verified_receipt": {
+        "start_utc": "2026-11-04T23:38:18.393269+00:00",
+        "source": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusModPOriginalTypeConsumer.lean",
+        "source_sha256": "a06acad1ec7e20277666cebe30a96bdcae8181f90c957fe2d5904768a2f6e403",
+        "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+        "command": [
+          "timeout",
+          "--kill-after=5s",
+          "180",
+          "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+          "--profile",
+          "-DElab.async=false",
+          "-j1",
+          "-M6500",
+          "-DmaxHeartbeats=200000",
+          "-DsynthInstance.maxHeartbeats=20000",
+          "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusModPOriginalTypeConsumer.lean"
+        ],
+        "mode": "focused probe-only with supported phase profiling",
+        "exit_code": 0,
+        "finish_utc": "2026-11-04T23:38:20.973087+00:00",
+        "log_sha256": "485e324401129f3a347d875db175125a2ff8ec8b34e19944e085bf9efada980b"
+      }
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.wittCharPRestrictedSection",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedIdealElement",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedSection_frobenius_mod",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestricted_verschiebung_mul",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestricted_frobenius_mod_p",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusModPIndependent.lean",
+  "probe_sha256": "16d2ce4120475695368a9e0efcbf9448610ebb2b3689701745d8f01b9a34e7c9",
+  "consumer": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusModPOriginalTypeConsumer.lean",
+  "consumer_sha256": "a06acad1ec7e20277666cebe30a96bdcae8181f90c957fe2d5904768a2f6e403",
+  "consumer_unchanged": true,
+  "consumer_coverage": "All five full original interfaces: restricted section ring hom, restricted-ideal embedding, section Frobenius congruence, V-product identity, and actual native Frobenius modulo p.",
+  "inputs": "Prime p including 2; characteristic-p commutative A; independent perfect characteristic-p residue field k; surjective rho with nilpotent kernel. No p-regularity or supplied decomposition/divisibility.",
+  "native_witnesses": "Coefficient donor supplies b in W(k); applying the produced section and its Frobenius compatibility yields restrictedSection(b) in B as the p-divisibility witness. Extract actual membership witness v=w-delta(a); Teichmuller(v0) and shift(v) are restricted-ideal elements embedded in B using zero-section witnesses. Actual Teichmuller-shift decomposition proves w=(section(a)+Teichmuller(v0))+V(shift(v)).",
+  "argument": "Teichmuller correction satisfies F(c)=c^p exactly in char p. Quotient by native span{p} and add_pow_char combine it with section congruence, treating unit-p/top-ideal separately. Native F(Vx) and (Vx)^2 have witnesses x and V(x*x) in B. The reused square-decomposition donor uses only p>=2, including p=2. No full-Witt-only divisibility is substituted for native ideal membership.",
+  "universe_axioms": "Five public declarations, two independent universes, exactly propext/Classical.choice/Quot.sound; no private declarations.",
+  "worker_audit": {
+    "path": "/tmp/vasiu-arithmetic-base/M1671_RESTRICTED_FROBENIUS_MOD_P_AUDIT_WORKER.json",
+    "sha256": "dd00bb6aa4858ccbedad1b77cdc5d6cc5d422bd3484151b94d148a24e39f6a91",
+    "artifact_and_donor_hashes_verified": true,
+    "donors": {
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedOperators.lean": "d746cb1cb597a0dab482fd407a57dbad47182b0f9eb7c80428d3041053997fc2",
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCoefficientCanonicalDelta.lean": "1bc8744d0d5b002d71f845f7fe74913cbee5542aa237eca0c473546a3912a47c",
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/FrobeniusModPrimeSquareDecomposition.lean": "a6d2c09a03bba1c11d65de5f5e89c61e8bd728480b01159bf05edd7e350e06fb",
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittTeichmullerShiftDecomposition.lean": "93c4eeb4dca42d4fba6e67d1f6773997c3e11c4ab0e34a8562a48c09c6f99365",
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittRestrictedShiftFrobenius.lean": "1a7430ed5642aa5fbed202820852467b60a4c9e8cd3f43a4eea85dba1722954c"
+    },
+    "historical_status": "UNCOMPILED is retained pre-run provenance; fresh gates establish acceptance."
+  },
+  "stdout": {
+    "path": "/tmp/witt-char-p-restricted-frobenius-mod-p.stdout",
+    "sha256": "3c7ca9eeb90bbb278be54d69dcfaceecccfe12a58790942efcbf4cb579999c8c"
+  },
+  "boundary": "Characteristic-p native restricted Frobenius congruence only. No mixed-characteristic extension, packaged frame or generalized display/BT realization claim.",
+  "first_try": true,
+  "cap_changes": false,
+  "metadata_exclusion": false,
+  "new_axioms": false,
+  "audit": "Production/TA equality and full consumer verified; all receipt-bound source/log/compiler/output/direct dependency hashes checked. No compilation or source edits."
+}

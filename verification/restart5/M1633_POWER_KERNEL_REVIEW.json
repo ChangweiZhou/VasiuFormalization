@@ -1,0 +1,165 @@
+{
+  "milestone": "M1633",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPowerKernelIso.lean",
+  "source_sha256": "d76253c9dd69a1bae75713abf2b759380638e0dcc0c742387c83704dcbf53803",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPowerKernelIso.json",
+      "receipt_sha256": "23d8b7cd430acdcefcbf37b302057634ed70d5288b21127bdf8efe80f8989c90",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPowerKernelIso.lean",
+      "source_sha256": "d76253c9dd69a1bae75713abf2b759380638e0dcc0c742387c83704dcbf53803",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPowerKernelIso.log",
+      "log_sha256": "519fc19f6aac1dddb78647fef633845852d646e2afd748578207e4b8024e3dab",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T19:03:27.272468+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerKernelIso.olean",
+          "bytes": 259792,
+          "sha256": "67e37fbef7677d11341a477f28c66317ecf5a7065dc58c08989742365677e365"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityPowerGroupMorphism": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerGroupMorphism.olean",
+            "bytes": 216176,
+            "sha256": "bb5f83a094c0f985ca8f3b25d30caea7c1b4cef9829bc0d642970154a98c8122"
+          }
+        ],
+        "RequestProject.Reuse.RootsOfUnityIntrinsicTorsionIso": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityIntrinsicTorsionIso.olean",
+            "bytes": 294928,
+            "sha256": "d6eca30ad8c556a3b665e87e2d4ae5bd710252e5605c76a55ad15755e27e4da5"
+          }
+        ],
+        "RequestProject.Reuse.CommGroupSchemeKernel": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/CommGroupSchemeKernel.olean",
+            "bytes": 393960,
+            "sha256": "62aea9648c7fc0eb9ea7ea01db79dc6141b27005e7e6da0e58451bf791da38ce"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerKernelIso.olean",
+        "RequestProject/Reuse/RootsOfUnityPowerKernelIso.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-kernel-iso-independent-20261104T190327Z.json",
+      "receipt_sha256": "2b63cea2a0d253cabb26669cad8db927c9c8d4c4590d7f420399ae4bedd238bb",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerKernelIsoIndependent.lean",
+      "source_sha256": "516d7f069081263d5481b1025860d178060d901bf08ec5b32f7833deec04938e",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-kernel-iso-independent-20261104T190327Z.log",
+      "log_sha256": "faf37185eea1258370bb4191e149b2a845380b81eb02915ee01cd84ecab57a61",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T19:03:31.297129+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerKernelIsoIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-kernel-iso-original-consumer-20261104T190331Z.json",
+      "receipt_sha256": "c86d991feaa8a3f48f4fd6ea0a835435f6bdaaffd2664f8267af286638d56ab7",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerKernelIsoOriginalTypeConsumer.lean",
+      "source_sha256": "1dbc416f3e1a10e9b769dd27369d48f048fbdc99dee53f44a3f821460b125147",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-kernel-iso-original-consumer-20261104T190331Z.log",
+      "log_sha256": "48a1c3af14de2e785837f559af5205d87e6efc2a933c38ecba54406065d27d42",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T19:03:33.254706+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerKernelIsoOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityKernelInclusion_comp_power",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerKernel_existsUnique_lift",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnity_exists_powerKernelIso",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerKernelIsoIndependent.lean",
+  "probe_sha256": "516d7f069081263d5481b1025860d178060d901bf08ec5b32f7833deec04938e",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerKernelIsoOriginalTypeConsumer.lean",
+  "consumer_sha256": "1dbc416f3e1a10e9b769dd27369d48f048fbdc99dee53f44a3f821460b125147",
+  "consumer_unchanged": true,
+  "inputs": "Arbitrary commutative R/common universe u and nonzero m,n. Universal lift additionally takes arbitrary Over test scheme Y, actual a into mu_mn and its power-killed equation a composed powerMapOver=1.",
+  "construction": "Literal inclusion mu_m -> mu_mn is killed by power mu_mn -> mu_n via represented point readback. For any killed point, composition with mu_n inclusion derives intrinsic [m]-annihilation; M1620 unique lift through literal mu_m inclusion applies. Actual kernel is M1606 pullback kernel with its represented group structure, not a supplied candidate.",
+  "isomorphism": "Forward map is kernel representability applied to literal killed inclusion; inverse is the derived unique lift of actual kernel inclusion. Both inverse laws follow by cancellation through the original kernel inclusion and literal closed immersion. Returned Over iso retains both inclusion readbacks and separately proved IsMonHom for hom/inv.",
+  "actions": "Exact original coordinate power map, divisibility inclusion, represented group structures and actual pullback kernel preserved. No affine test-object, comparison iso, inverse or desired square premise.",
+  "boundary": "Scheme/Over kernel comparison certified as group-compatible. No sheafified kernel identification or short exact sequence claimed here; no invertibility, primality, flat inclusion or group/window association claim.",
+  "universe": "One arbitrary common universe u; all three declarations standard three axioms.",
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Fresh named/independent/full-original-consumer terminal-zero receipts; source/probe/consumer/log/compiler/output/direct-dependency hashes verified. No compilation or accepted source edits."
+}

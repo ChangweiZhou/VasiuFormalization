@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T20:09:57.148631+00:00",
+  "status": "checked-local; actual downward-stage local divisibility; post-publication cutoff",
+  "parent_milestone": 1639,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.RootsOfUnityPrimePowerLocalDivisibility"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RootsOfUnityPrimePowerLocalDivisibility.lean",
+      "original_sha256": "01fcd28a8fe51d70e31728b1fb50c7863e04637b0ddc7d3b016c564f79438349"
+    },
+    {
+      "path": "verification/restart5/M1640_PRIME_POWER_LOCAL_DIVISIBILITY_REVIEW.json",
+      "original_sha256": "6541c741a3b9f2db587561c982d7e0122474974af0dcb920ef57d5114a79f52c"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1640.md",
+      "original_sha256": "31f9731a93338a4c04a0991cdd5fd346710396031d4df153723c17fe16b1636f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityPrimePowerLocalDivisibility.json",
+      "original_sha256": "7c9cd024e3684143b094cee33a6a04f7c977dbf21de701915aa16a30492fcf78"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityPrimePowerLocalDivisibility.log",
+      "original_sha256": "105d48968501d702c075dfb4cef4ffc9e8a586c44515c7dbc645148d31ad6629"
+    },
+    {
+      "path": "verification/restart5/checks/roots-prime-power-local-divisibility-independent-20261104T200901Z.json",
+      "original_sha256": "5dc5aa9a1082243e17d3db785134061944e1b5e716d48b06fd0aa27b9be354be"
+    },
+    {
+      "path": "verification/restart5/checks/roots-prime-power-local-divisibility-independent-20261104T200901Z.log",
+      "original_sha256": "c340393798f8648fc6153e955fccf8d0f98fb1d4ba5f05da6d8c7e9b188f2947"
+    },
+    {
+      "path": "verification/restart5/checks/roots-prime-power-local-divisibility-original-consumer-20261104T200905Z.json",
+      "original_sha256": "632c333152ca04b2063bd9b2eea85399b3779b024f02e3a00671971228efdadb"
+    },
+    {
+      "path": "verification/restart5/checks/roots-prime-power-local-divisibility-original-consumer-20261104T200905Z.log",
+      "original_sha256": "82bcad61e7f37dedf09d0a14627c10f8cba9e7e78758e531f72788fa8880a4c3"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityPrimePowerLocalDivisibilityIndependent.lean",
+      "original_sha256": "f8034be3cba1264290680b41e80534adfe4c3f6399ccfd370d276b3dfca011a0"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityPrimePowerLocalDivisibilityOriginalTypeConsumer.lean",
+      "original_sha256": "3f004c4060bac8dfc9a051b73c6165eb267d5ac7c1a7d84243665d9d928cb2a6"
+    }
+  ]
+}

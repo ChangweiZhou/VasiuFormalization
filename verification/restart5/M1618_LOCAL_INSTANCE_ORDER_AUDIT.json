@@ -1,0 +1,12 @@
+{
+  "utc": "2026-11-04T17:30:02.040645+00:00",
+  "status": "named exit1: represented group instance declared after rewrite needing it; no acceptance",
+  "old_source_sha256": "1d1711ad3afb3e29b2d37d79fbf54e7cdb7f8eaa3e0cb133faaa1141b6276a96",
+  "repair_source_sha256": "2fd6100ca957165a40ecd4f25885136ed5136101bff083fe1459e6e94d3f960e",
+  "edit_old": "  rw [CommGroupSchemeOver.mulByNOver, MonObj.comp_pow, Category.comp_id]\n  letI := rootsUnityGrpObj R n",
+  "edit_new": "  letI := rootsUnityGrpObj R n\n  rw [CommGroupSchemeOver.mulByNOver, MonObj.comp_pow, Category.comp_id]",
+  "consumer_changed": false,
+  "caps_changed": false,
+  "repair_execution": "unexecuted",
+  "accepted": "M1617/cache573"
+}

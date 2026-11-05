@@ -1,0 +1,77 @@
+import took 982ms
+@VasiuICM.windowAdditiveSemilinearCokernelMap.{u_1, u_2, u_3,
+    u_4} : {A : Type u_1} →
+  {B : Type u_2} →
+    [inst : CommRing.{u_1} A] →
+      [inst_1 : CommRing.{u_2} B] →
+        {σ : RingHom.{u_1, u_1} A A} →
+          {τ : RingHom.{u_2, u_2} B B} →
+            {r : RingHom.{u_1, u_2} A B} →
+              {P : Type u_3} →
+                [inst_2 : AddCommGroup.{u_3} P] →
+                  [inst_3 : Module.{u_1, u_3} A P] →
+                    {P' : Type u_4} →
+                      [inst_4 : AddCommGroup.{u_4} P'] →
+                        [inst_5 : Module.{u_2, u_4} B P'] →
+                          (Q : Submodule.{u_1, u_3} A P) →
+                            (D : LinearMap.{u_1, u_1, u_3, u_3} σ (↥Q) P) →
+                              (Q' : Submodule.{u_2, u_4} B P') →
+                                (D' : LinearMap.{u_2, u_2, u_4, u_4} τ (↥Q') P') →
+                                  (f : LinearMap.{u_1, u_2, u_3, u_4} r P P') →
+                                    (fQ : LinearMap.{u_1, u_2, u_3, u_4} r ↥Q ↥Q') →
+                                      (∀ (q : ↥Q), Eq.{u_4 + 1} (↑(fQ q)) (f ↑q)) →
+                                        (∀ (q : ↥Q), Eq.{u_4 + 1} (f (D q)) (D' (fQ q))) →
+                                          AddMonoidHom.{u_3, u_4} (VasiuICM.windowAdditiveCokernel.{u_1, u_3} Q D)
+                                            (VasiuICM.windowAdditiveCokernel.{u_2, u_4} Q' D')
+'VasiuICM.windowAdditiveSemilinearCokernelMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.windowAdditiveSemilinearCokernelMap_mk.{u_1, u_2, u_3,
+    u_4} : ∀ {A : Type u_1} {B : Type u_2} [inst : CommRing.{u_1} A] [inst_1 : CommRing.{u_2} B]
+  {σ : RingHom.{u_1, u_1} A A} {τ : RingHom.{u_2, u_2} B B} {r : RingHom.{u_1, u_2} A B} {P : Type u_3}
+  [inst_2 : AddCommGroup.{u_3} P] [inst_3 : Module.{u_1, u_3} A P] {P' : Type u_4} [inst_4 : AddCommGroup.{u_4} P']
+  [inst_5 : Module.{u_2, u_4} B P'] (Q : Submodule.{u_1, u_3} A P) (D : LinearMap.{u_1, u_1, u_3, u_3} σ (↥Q) P)
+  (Q' : Submodule.{u_2, u_4} B P') (D' : LinearMap.{u_2, u_2, u_4, u_4} τ (↥Q') P')
+  (f : LinearMap.{u_1, u_2, u_3, u_4} r P P') (fQ : LinearMap.{u_1, u_2, u_3, u_4} r ↥Q ↥Q')
+  (hQ : ∀ (q : ↥Q), Eq.{u_4 + 1} (↑(fQ q)) (f ↑q)) (hD : ∀ (q : ↥Q), Eq.{u_4 + 1} (f (D q)) (D' (fQ q))) (x : P),
+  Eq.{u_4 + 1}
+    ((VasiuICM.windowAdditiveSemilinearCokernelMap.{u_1, u_2, u_3, u_4} Q D Q' D' f fQ hQ hD)
+      ((QuotientAddGroup.mk'.{u_3} (AddMonoidHom.range.{u_3, u_3} (VasiuICM.windowAdditiveDifferential.{u_1, u_3} Q D)))
+        x))
+    ((QuotientAddGroup.mk'.{u_4} (AddMonoidHom.range.{u_4, u_4} (VasiuICM.windowAdditiveDifferential.{u_2, u_4} Q' D')))
+      (f x))
+'VasiuICM.windowAdditiveSemilinearCokernelMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.windowAdditiveSemilinearCokernelMap_id.{u_1,
+    u_2} : ∀ {A : Type u_1} [inst : CommRing.{u_1} A] {σ : RingHom.{u_1, u_1} A A} {P : Type u_2}
+  [inst_1 : AddCommGroup.{u_2} P] [inst_2 : Module.{u_1, u_2} A P] (Q : Submodule.{u_1, u_2} A P)
+  (D : LinearMap.{u_1, u_1, u_2, u_2} σ (↥Q) P),
+  Eq.{u_2 + 1}
+    (VasiuICM.windowAdditiveSemilinearCokernelMap.{u_1, u_1, u_2, u_2} Q D Q D LinearMap.id.{u_1, u_2}
+      LinearMap.id.{u_1, u_2} ⋯ ⋯)
+    (AddMonoidHom.id.{u_2} (VasiuICM.windowAdditiveCokernel.{u_1, u_2} Q D))
+'VasiuICM.windowAdditiveSemilinearCokernelMap_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.windowAdditiveSemilinearCokernelMap_comp.{u_1, u_2, u_3, u_4, u_5,
+    u_6} : ∀ {A : Type u_1} {B : Type u_2} {C : Type u_3} [inst : CommRing.{u_1} A] [inst_1 : CommRing.{u_2} B]
+  [inst_2 : CommRing.{u_3} C] {σ : RingHom.{u_1, u_1} A A} {τ : RingHom.{u_2, u_2} B B} {υ : RingHom.{u_3, u_3} C C}
+  {r : RingHom.{u_1, u_2} A B} {s : RingHom.{u_2, u_3} B C} {P : Type u_4} [inst_3 : AddCommGroup.{u_4} P]
+  [inst_4 : Module.{u_1, u_4} A P] {P' : Type u_5} [inst_5 : AddCommGroup.{u_5} P'] [inst_6 : Module.{u_2, u_5} B P']
+  {P'' : Type u_6} [inst_7 : AddCommGroup.{u_6} P''] [inst_8 : Module.{u_3, u_6} C P''] (Q : Submodule.{u_1, u_4} A P)
+  (D : LinearMap.{u_1, u_1, u_4, u_4} σ (↥Q) P) (Q' : Submodule.{u_2, u_5} B P')
+  (D' : LinearMap.{u_2, u_2, u_5, u_5} τ (↥Q') P') (Q'' : Submodule.{u_3, u_6} C P'')
+  (D'' : LinearMap.{u_3, u_3, u_6, u_6} υ (↥Q'') P'') (f : LinearMap.{u_1, u_2, u_4, u_5} r P P')
+  (fQ : LinearMap.{u_1, u_2, u_4, u_5} r ↥Q ↥Q') (g : LinearMap.{u_2, u_3, u_5, u_6} s P' P'')
+  (gQ : LinearMap.{u_2, u_3, u_5, u_6} s ↥Q' ↥Q'') (hQ : ∀ (q : ↥Q), Eq.{u_5 + 1} (↑(fQ q)) (f ↑q))
+  (hD : ∀ (q : ↥Q), Eq.{u_5 + 1} (f (D q)) (D' (fQ q))) (kQ : ∀ (q : ↥Q'), Eq.{u_6 + 1} (↑(gQ q)) (g ↑q))
+  (kD : ∀ (q : ↥Q'), Eq.{u_6 + 1} (g (D' q)) (D'' (gQ q))),
+  Eq.{max (u_4 + 1) (u_6 + 1)}
+    (AddMonoidHom.comp.{u_4, u_5, u_6}
+      (VasiuICM.windowAdditiveSemilinearCokernelMap.{u_2, u_3, u_5, u_6} Q' D' Q'' D'' g gQ kQ kD)
+      (VasiuICM.windowAdditiveSemilinearCokernelMap.{u_1, u_2, u_4, u_5} Q D Q' D' f fQ hQ hD))
+    (VasiuICM.windowAdditiveSemilinearCokernelMap.{u_1, u_3, u_4, u_6} Q D Q'' D''
+      (LinearMap.comp.{u_1, u_2, u_3, u_4, u_5, u_6} g f) (LinearMap.comp.{u_1, u_2, u_3, u_4, u_5, u_6} gQ fQ) ⋯ ⋯)
+'VasiuICM.windowAdditiveSemilinearCokernelMap_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 87.7ms
+	import 982ms
+	initialization 32.7ms
+	interpretation 112ms
+	linting 1.01ms
+	parsing 0.331ms

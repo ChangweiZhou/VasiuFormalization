@@ -1,0 +1,100 @@
+{
+  "module": "RequestProject.Reuse.RootsOfUnitySheafQuotientDescent",
+  "start_utc": "2026-11-04T19:41:52.463671+00:00",
+  "source_sha256": "a315b629a9c16f902dcc593a1f4605ebf2b4ce32b5b70243ff97796f8c6d5d9f",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnitySheafQuotientDescent.olean",
+    "RequestProject/Reuse/RootsOfUnitySheafQuotientDescent.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RootsOfUnityCommGroupKernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityCommGroupKernel.olean",
+        "bytes": 246664,
+        "sha256": "43e7391e6b819d2c32367c93cb3dd1e87fab14c832a0112e18c8f0523c070c9a"
+      }
+    ],
+    "Mathlib.CategoryTheory.Sites.RegularEpi": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/RegularEpi.ilean",
+        "bytes": 14702,
+        "sha256": "6726872ee89bb37f68ddfa340df19b3ba03fa36084e81c1d3e884683f8e8e101"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/RegularEpi.ilean.hash",
+        "bytes": 16,
+        "sha256": "290c0a1b2d94dfb2ebab221f02690d0b0e196e726d496e7fec65404dd5c4b8cc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/RegularEpi.ir",
+        "bytes": 1728,
+        "sha256": "cd2117c523ed1792d53a1d6bb38ad2c866796c0284c921a8dcd6d05672772203"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/RegularEpi.ir.hash",
+        "bytes": 16,
+        "sha256": "e6dc51b2ba795a2e0161b8b8462c298de2f67a12dd5963423a5a3f868b5b4a19"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/RegularEpi.olean",
+        "bytes": 54216,
+        "sha256": "5e2e9dbd1ecb6c54f352d573d8533f9edcdc2a4aee9ef414f15b60ebf0562d7b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/RegularEpi.olean.hash",
+        "bytes": 16,
+        "sha256": "5f94bd5d2dbe84453a4b21c512a9388d8171cd76430767d26f274049347e9db3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/RegularEpi.olean.private",
+        "bytes": 177208,
+        "sha256": "75bd0840d5b0dbb390e852b40a12d80e039ec61c1bc762b59faf43f4a6269bf1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/RegularEpi.olean.private.hash",
+        "bytes": 16,
+        "sha256": "e57f83f705030c247012607856cd8aa5ece4ba9e29b9c38fd1bd4b0edee3fc65"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/RegularEpi.olean.server",
+        "bytes": 4160,
+        "sha256": "e087da842dc6c6e51fe600dc24001e536d1204009da9d63b63d97f26371d4615"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/RegularEpi.olean.server.hash",
+        "bytes": 16,
+        "sha256": "12e13850ab4e8739698466d3aa00d689609ba70452db026ac34b72828e7a4872"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/RegularEpi.trace",
+        "bytes": 247,
+        "sha256": "16df3d451ae41e2000d8b483609aeec899151e98f5c0375e31e4ae09557753dd"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T19:41:55.958569+00:00",
+  "log_sha256": "65433fc29e9a9c9e9b21c13602f83770dc84b1739392c88cf1e62df02dcea257",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnitySheafQuotientDescent.olean",
+      "bytes": 206400,
+      "sha256": "43a0b65b0e32b82e772fe39afd260a1f4ab451efe3aff1975402df500b7e26a3"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.RootsOfUnityPrimePowerLocalDivisibility",
+  "start_utc": "2026-11-04T20:08:59.315478+00:00",
+  "source_sha256": "01fcd28a8fe51d70e31728b1fb50c7863e04637b0ddc7d3b016c564f79438349",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPrimePowerLocalDivisibility.olean",
+    "RequestProject/Reuse/RootsOfUnityPrimePowerLocalDivisibility.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RootsOfUnityPowerTransitionNaturality": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerTransitionNaturality.olean",
+        "bytes": 240920,
+        "sha256": "3baef3ff555b6ade192aea4b8e60696a147de41d4bad3a4834ebe47d1a90ffab"
+      }
+    ],
+    "RequestProject.Reuse.RootsOfUnityPowerLocalLift": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerLocalLift.olean",
+        "bytes": 144648,
+        "sha256": "1b8fd0d97baf36f0420c18652245d3a1fc44da496a301bc0ad9e18a1b973c69b"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T20:09:01.829214+00:00",
+  "log_sha256": "105d48968501d702c075dfb4cef4ffc9e8a586c44515c7dbc645148d31ad6629",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPrimePowerLocalDivisibility.olean",
+      "bytes": 236936,
+      "sha256": "d1a751cbd18f350f3d7e4c6d15b8c055bbf0b1534251f93e9240e394d585ad63"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+import took 1.48s
+VasiuICM.wittFinTwoBreuilIsogeny_exists_cokernelOperators.{uK, uQ0, uQ1, uI0, uI1} (p : Nat) [Fact (Nat.Prime p)]
+  (k : Type uK) [Field.{uK} k] [CharP.{uK} k p] [PerfectRing.{uK} k p] :
+  let S := MvPowerSeries.{0, uK} (Fin 2) (WittVector.{uK} p k);
+  have E := HSub.hSub.{uK, uK, uK} (↑p) (MvPowerSeries.X.{0, uK} 0);
+  have σ := VasiuICM.wittPowerSeriesFrobenius.{uK} 2 p k;
+  ∀ (Q0 : Type uQ0) (Q1 : Type uQ1) [inst : AddCommGroup.{uQ0} Q0] [inst_1 : Module.{uK, uQ0} S Q0]
+    [inst_2 : AddCommGroup.{uQ1} Q1] [inst_3 : Module.{uK, uQ1} S Q1] (ι0 : Type uI0) (ι1 : Type uI1)
+    [Finite.{uI0 + 1} ι0] [Finite.{uI1 + 1} ι1] (b0 : Module.Basis.{uI0, uK, uQ0} ι0 S Q0)
+    (b1 : Module.Basis.{uI1, uK, uQ1} ι1 S Q1),
+    let T0 := VasiuICM.ringHomTensorCarrier.{uK, uK, uQ0} S S σ Q0;
+    let T1 := VasiuICM.ringHomTensorCarrier.{uK, uK, uQ1} S S σ Q1;
+    ∀ (φ0 : LinearMap.{uK, uK, uQ0, max uK uQ0} (RingHom.id.{uK} S) Q0 T0)
+      (φ1 : LinearMap.{uK, uK, uQ1, max uK uQ1} (RingHom.id.{uK} S) Q1 T1)
+      (g : LinearMap.{uK, uK, uQ0, uQ1} (RingHom.id.{uK} S) Q0 Q1),
+      (∀ (z : HasQuotient.Quotient.{max uK uQ0, max uK uQ0} T0 (LinearMap.range.{uK, uK, uQ0, max uK uQ0} φ0)),
+          Eq.{max (uK + 1) (uQ0 + 1)} (HSMul.hSMul.{uK, max uK uQ0, max uK uQ0} E z) 0) →
+        (∀ (z : HasQuotient.Quotient.{max uK uQ1, max uK uQ1} T1 (LinearMap.range.{uK, uK, uQ1, max uK uQ1} φ1)),
+            Eq.{max (uK + 1) (uQ1 + 1)} (HSMul.hSMul.{uK, max uK uQ1, max uK uQ1} E z) 0) →
+          have gσ := VasiuICM.ringHomTensorMap.{uK, uK, uQ0, uQ1} S S σ Q0 Q1 g;
+          (∀ (q : Q0), Eq.{max (uK + 1) (uQ1 + 1)} (gσ (φ0 q)) (φ1 (g q))) →
+            Function.Bijective.{max (uK + 1) (uQ0 + 1), max (uK + 1) (uQ1 + 1)}
+                ⇑((IsLocalizedModule.map.{uK, uQ0, max uK uQ0, uQ1, max uK uQ1} (Submonoid.powers.{uK} ↑p)
+                      (LocalizedModule.mkLinearMap.{uK, uQ0} (Submonoid.powers.{uK} ↑p) Q0)
+                      (LocalizedModule.mkLinearMap.{uK, uQ1} (Submonoid.powers.{uK} ↑p) Q1))
+                    g) →
+              let M := HasQuotient.Quotient.{uQ1, uQ1} Q1 (LinearMap.range.{uK, uK, uQ0, uQ1} g);
+              let N :=
+                HasQuotient.Quotient.{max uK uQ1, max uK uQ1} T1 (LinearMap.range.{uK, uK, max uK uQ0, max uK uQ1} gσ);
+              And (Function.Injective.{uQ0 + 1, uQ1 + 1} ⇑g)
+                (And
+                  (Function.Exact.{uQ0, uQ1, uQ1} ⇑g ⇑(Submodule.mkQ.{uK, uQ1} (LinearMap.range.{uK, uK, uQ0, uQ1} g)))
+                  (And
+                    (Function.Surjective.{uQ1 + 1, uQ1 + 1}
+                      ⇑(Submodule.mkQ.{uK, uQ1} (LinearMap.range.{uK, uK, uQ0, uQ1} g)))
+                    (And (Module.Finite.{uK, uQ1} S M)
+                      (∃ n,
+                        And (Module.IsTorsionBy.{uK, uQ1} S M (HPow.hPow.{uK, 0, uK} (↑p) n))
+                          (∃ ψ0 ψ1,
+                            And (Function.Injective.{uQ0 + 1, max (uK + 1) (uQ0 + 1)} ⇑φ0)
+                              (And (Function.Injective.{uQ1 + 1, max (uK + 1) (uQ1 + 1)} ⇑φ1)
+                                (And
+                                  (Eq.{max (uK + 1) (uQ0 + 1)} (φ0 ∘ₗ ψ0)
+                                    (HSMul.hSMul.{uK, max uK uQ0, max uK uQ0} E LinearMap.id.{uK, max uK uQ0}))
+                                  (And (Eq.{uQ0 + 1} (ψ0 ∘ₗ φ0) (HSMul.hSMul.{uK, uQ0, uQ0} E LinearMap.id.{uK, uQ0}))
+                                    (And
+                                      (Eq.{max (uK + 1) (uQ1 + 1)} (φ1 ∘ₗ ψ1)
+                                        (HSMul.hSMul.{uK, max uK uQ1, max uK uQ1} E LinearMap.id.{uK, max uK uQ1}))
+                                      (And
+                                        (Eq.{uQ1 + 1} (ψ1 ∘ₗ φ1) (HSMul.hSMul.{uK, uQ1, uQ1} E LinearMap.id.{uK, uQ1}))
+                                        (And (∀ (z : T0), Eq.{uQ1 + 1} (g (ψ0 z)) (ψ1 (gσ z)))
+                                          (∃ C Φ Ψ,
+                                            And
+                                              (∀ (z : T1),
+                                                Eq.{max (uK + 1) (uQ1 + 1)}
+                                                  (C (Submodule.Quotient.mk.{uK, max uK uQ1} z))
+                                                  ((VasiuICM.ringHomTensorMap.{uK, uK, uQ1, uQ1} S S σ Q1 M
+                                                      (Submodule.mkQ.{uK, uQ1} ⋯))
+                                                    z))
+                                              (And
+                                                (∀ (a : S) (q : Q1),
+                                                  Eq.{max (uK + 1) (uQ1 + 1)} (C ⋯)
+                                                    (VasiuICM.ringHomTensorTmul.{uK, uK, uQ1} S S σ M a ⋯))
+                                                (And (∀ (q : Q1), Eq.{max (uK + 1) (uQ1 + 1)} (Φ ⋯) (C ⋯))
+                                                  (And (∀ (z : T1), Eq.{uQ1 + 1} ⋯ ⋯)
+                                                    (And (Eq.{max (uK + 1) (uQ1 + 1)} ⋯ ⋯)
+                                                      (Eq.{uQ1 + 1} ⋯ ⋯)))))))))))))))))
+'VasiuICM.wittFinTwoBreuilIsogeny_exists_cokernelOperators' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 735ms
+cumulative profiling times:
+	elaboration 735ms
+	import 1.48s
+	initialization 29.1ms
+	interpretation 161ms
+	linting 0.561ms
+	parsing 0.105ms

@@ -1,0 +1,16 @@
+import RequestProject.Reuse.WittCharPRestrictedFrameData
+set_option pp.universes true
+#check @VasiuICM.wittCharPRestrictedFrameData
+#print axioms VasiuICM.wittCharPRestrictedFrameData
+#check @VasiuICM.wittCharPRestrictedFrameData_divided
+#print axioms VasiuICM.wittCharPRestrictedFrameData_divided
+#check @VasiuICM.wittCharPRestrictedFrameData_theta
+#print axioms VasiuICM.wittCharPRestrictedFrameData_theta
+#check @VasiuICM.wittCharPRestrictedFrameQuotient
+#print axioms VasiuICM.wittCharPRestrictedFrameQuotient
+#check @VasiuICM.wittCharPRestrictedFrameQuotient_mk
+#print axioms VasiuICM.wittCharPRestrictedFrameQuotient_mk
+#check @VasiuICM.wittCharPRestrictedFrameQuotient_symm
+#print axioms VasiuICM.wittCharPRestrictedFrameQuotient_symm
+#check @VasiuICM.wittCharPRestrictedFrameData_VOne
+#print axioms VasiuICM.wittCharPRestrictedFrameData_VOne

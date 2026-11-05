@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T17:14:52.617762+00:00",
+  "status": "checked-local; actual affine roots of unity geometry; post-publication cutoff",
+  "parent_milestone": 1614,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.RootsOfUnityAffineGeometry"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RootsOfUnityAffineGeometry.lean",
+      "original_sha256": "06e3fe4f971ab90dda56a671d57162a36a597a10b9bd0cbaad8a1b87e9026878"
+    },
+    {
+      "path": "verification/restart5/M1615_ROOTS_UNITY_GEOMETRY_REVIEW.json",
+      "original_sha256": "719dea9ceae1c10a7dcc5ec1551e0032edd48ba739d05e2daf10f0e5e16c5eaa"
+    },
+    {
+      "path": "verification/restart5/M1615_ROOT_AND_SPEC_PROJECTION_AUDIT.json",
+      "original_sha256": "c61081b3f222ab3f8e656645cedfa2404f542c64b53ce716494669b6c9afa73c"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1615.md",
+      "original_sha256": "2dc1e8ef2533626f434c1cc3ce88391c8b7dadc6c79af0a314ec1e3156eb2b04"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityAffineGeometry.json",
+      "original_sha256": "8753eb32b68d082ea09c1c375a1adc737d8d7b854ac3b3802852f6602525cd3c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityAffineGeometry.log",
+      "original_sha256": "faeeb0124deb076f7b8e8e54c98993285b97666024091aa5da1b7787abd34b24"
+    },
+    {
+      "path": "verification/restart5/checks/roots-unity-affine-geometry-independent-20261104T171246Z.json",
+      "original_sha256": "b2aa5a108b7044be9bb22c7cbeb5b2f6493813b54171c6a1fd0f2c65ce898893"
+    },
+    {
+      "path": "verification/restart5/checks/roots-unity-affine-geometry-independent-20261104T171246Z.log",
+      "original_sha256": "09b717939bff6469944a2016afa496ff0ad7e2b9043daab7a6e4d202449b1080"
+    },
+    {
+      "path": "verification/restart5/checks/roots-unity-affine-geometry-original-consumer-20261104T171250Z.json",
+      "original_sha256": "b7d2ebd7fec5bcc93850a5d05067c725aa2306613afe3ba7e6291eb2c229e81b"
+    },
+    {
+      "path": "verification/restart5/checks/roots-unity-affine-geometry-original-consumer-20261104T171250Z.log",
+      "original_sha256": "df782fa273edf04bbe338084be9b864d9eefd1681c896c55f3c82a458b199563"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityAffineGeometryIndependent.lean",
+      "original_sha256": "b6e3493df9f11e7b12128f285dc3f45a0d2bf0babd4fb7f65944777169363815"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityAffineGeometryOriginalTypeConsumer.lean",
+      "original_sha256": "70c71f95eb6e3ef927637cd673051290922f0d346fbab1707fd927bd94db79bf"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+import took 1.43s
+/tmp/vasiu-arithmetic-base/WittFinTwoBreuilIsogenyCokernelOriginalTypeConsumer.lean:13:7: warning: unused variable `b0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittFinTwoBreuilIsogenyCokernelOriginalTypeConsumer.lean:13:35: warning: unused variable `b1`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+elaboration took 457ms
+cumulative profiling times:
+	attribute application 0.0122ms
+	elaboration 458ms
+	fix level params 0.739ms
+	import 1.43s
+	initialization 30.3ms
+	instantiate metavars 0.0277ms
+	interpretation 173ms
+	linting 3.49ms
+	parsing 2.4ms
+	process pre-definitions 0.957ms
+	share common exprs 1.54ms
+	type checking 29.6ms
+	typeclass inference 944ms

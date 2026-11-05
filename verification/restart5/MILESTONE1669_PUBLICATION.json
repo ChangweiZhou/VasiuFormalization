@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T23:30:36.416303+00:00",
+  "status": "checked-local; actual restricted Witt zero-head quotient; post-publication cutoff",
+  "parent_milestone": 1668,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.WittCharPRestrictedQuotient"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPRestrictedQuotient.lean",
+      "original_sha256": "71a73feebc62fac6b9e30c4ccf577d91db8733e1164904d838074c7fcee6b5d0"
+    },
+    {
+      "path": "verification/restart5/M1669_CHAR_P_RESTRICTED_QUOTIENT_REVIEW.json",
+      "original_sha256": "27e374f744525c72a59cf79efd123a50c503ba5b40f971362410a25fe007ddf6"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1669.md",
+      "original_sha256": "ea8611a8480ee00cdc1b693e782031a9fd3aad9d036fbc2bab86de2616f783e3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedQuotient.json",
+      "original_sha256": "fad978544c192ee7ced964d0aa67ce7d056194556e623fea3da785e3618117c4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedQuotient.log",
+      "original_sha256": "5656257d7134e9bdbd964a765159b821b169453f84a0662343f8f9ba542fb55f"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-restricted-quotient-independent-20261104T232830Z.json",
+      "original_sha256": "f31357f3ced6b36b2554ebacf57a8c686bdc022bcc4a7a1cb48f48ed35615e5e"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-restricted-quotient-independent-20261104T232830Z.log",
+      "original_sha256": "ee31af3e3bc900984def1668df6e71d8853f0e0e5fe7a4e11bc3b2bd0faead5d"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-restricted-quotient-original-consumer-20261104T232835Z.json",
+      "original_sha256": "bba287d3e74639163490bed9e4ad21d45cbc0c29cb815c55114cb703812e206d"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-restricted-quotient-original-consumer-20261104T232835Z.log",
+      "original_sha256": "1c43ca2aacf15f262588439d77e6a31b121a5d7553ed6bb95734deeded6c8ac4"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedQuotientIndependent.lean",
+      "original_sha256": "70844c5ae67e147fe91f7f526759cab21e74d2b24e3b40dffa24e5be73f34644"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedQuotientOriginalTypeConsumer.lean",
+      "original_sha256": "830cda1150e2e7ca164542104bb987e1f1fa58d73f6cd938d8a2d25214e4834b"
+    }
+  ]
+}

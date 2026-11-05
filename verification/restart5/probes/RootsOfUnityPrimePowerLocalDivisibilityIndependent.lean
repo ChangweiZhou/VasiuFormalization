@@ -1,0 +1,6 @@
+import RequestProject.Reuse.RootsOfUnityPrimePowerLocalDivisibility
+set_option pp.universes true
+#check @VasiuICM.rootsUnityPrimePowerDown_geometry
+#print axioms VasiuICM.rootsUnityPrimePowerDown_geometry
+#check @VasiuICM.rootsUnityPrimePowerDown_exists_local_lift
+#print axioms VasiuICM.rootsUnityPrimePowerDown_exists_local_lift

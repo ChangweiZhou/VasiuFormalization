@@ -1,0 +1,8 @@
+{
+  "status": "proposed-unexecuted proof-only coefficient coercion normalization",
+  "old_source_sha256": "3685c265defb8a3bb8c6f148746d68743e634cdf73258ecc568fa7bea043029d",
+  "new_source_sha256": "65b1c99487fd80285ef531f06d383e3e5f7472e0201a895d0f945ecf89ffbdf0",
+  "change": "Normalize eval2 first, change only ringhom coercion application into identical AlgHom application, then existing generator theorem and sub_self. Full statements, actions, universes, consumer and caps unchanged.",
+  "original_run": "52289 terminal1; named failed, probes not executed",
+  "old_fragment": "simp only [eval\u2082_sub, eval\u2082_pow, eval\u2082_X, eval\u2082_C, rootsUnityPowerAlgHom_root, sub_self])"
+}

@@ -1,0 +1,31 @@
+import took 1.35s
+RequestProject/Reuse/WittCharPResidueSection.lean:14:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittResidueKernel_frobeniusPower_zero`:
+  [CharP k p]
+  [PerfectRing k p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP k p] [PerfectRing k p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+cumulative profiling times:
+	.olean serialization 67.3ms
+	attribute application 0.0549ms
+	blocked (unaccounted) 2.93ms
+	compilation (IR) 0.894ms
+	compilation (LCNF base) 5.24ms
+	compilation (LCNF mono) 0.973ms
+	congr simp thm 2.31ms
+	elaboration 86.5ms
+	fix level params 0.822ms
+	import 1.35s
+	initialization 29.4ms
+	instantiate metavars 0.978ms
+	interpretation 177ms
+	let-to-have transformation 0.365ms
+	linting 4.97ms
+	parsing 4.8ms
+	process pre-definitions 10.8ms
+	share common exprs 1.92ms
+	simp 17.2ms
+	tactic execution 69.9ms
+	type checking 51.6ms
+	typeclass inference 237ms

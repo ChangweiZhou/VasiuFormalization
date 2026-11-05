@@ -1,0 +1,92 @@
+import took 1.5s
+VasiuICM.rootsUnityPowerSheaf_effectiveEpi.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m n : Nat)
+  [inst_1 : NeZero.{0} m] [inst_2 : NeZero.{0} n],
+  CategoryTheory.EffectiveEpi.{u_1 + 1, u_1 + 2}
+    (CategoryTheory.Functor.map.{u_1 + 1, u_1 + 1, u_1 + 2, u_1 + 2}
+      (CategoryTheory.CommGrp.forget.{u_1 + 1, u_1 + 2}
+        (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+          (Type (u_1 + 1))))
+      (VasiuICM.rootsUnityCommGroupSheafPower.{u_1} R m n))
+'VasiuICM.rootsUnityPowerSheaf_effectiveEpi' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.15s
+VasiuICM.rootsUnitySheafQuotient_fibre_invariance.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m n : Nat)
+  [inst_1 : NeZero.{0} m] [inst_2 : NeZero.{0} n]
+  (T :
+    CategoryTheory.CommGrp.{u_1 + 1, u_1 + 2}
+      (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+        (Type (u_1 + 1))))
+  (e : Quiver.Hom.{u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityCommGroupSheaf.{u_1} R (HMul.hMul.{0, 0, 0} m n)) T),
+  Eq.{u_1 + 2}
+      (CategoryTheory.CategoryStruct.comp.{u_1 + 1, u_1 + 2}
+        (VasiuICM.rootsUnityCommGroupSheafKernelInclusion.{u_1} R m n) e)
+      0 →
+    ∀
+      (Z :
+        CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+          (Type (u_1 + 1)))
+      (x y :
+        Quiver.Hom.{u_1 + 1, u_1 + 2} Z
+          (CategoryTheory.CommGrp.X.{u_1 + 1, u_1 + 2}
+            (VasiuICM.rootsUnityCommGroupSheaf.{u_1} R (HMul.hMul.{0, 0, 0} m n)))),
+      Eq.{u_1 + 2}
+          (CategoryTheory.CategoryStruct.comp.{u_1 + 1, u_1 + 2} x
+            (CategoryTheory.Functor.map.{u_1 + 1, u_1 + 1, u_1 + 2, u_1 + 2}
+              (CategoryTheory.CommGrp.forget.{u_1 + 1, u_1 + 2}
+                (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+                  (Type (u_1 + 1))))
+              (VasiuICM.rootsUnityCommGroupSheafPower.{u_1} R m n)))
+          (CategoryTheory.CategoryStruct.comp.{u_1 + 1, u_1 + 2} y
+            (CategoryTheory.Functor.map.{u_1 + 1, u_1 + 1, u_1 + 2, u_1 + 2}
+              (CategoryTheory.CommGrp.forget.{u_1 + 1, u_1 + 2}
+                (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+                  (Type (u_1 + 1))))
+              (VasiuICM.rootsUnityCommGroupSheafPower.{u_1} R m n))) →
+        Eq.{u_1 + 2}
+          (CategoryTheory.CategoryStruct.comp.{u_1 + 1, u_1 + 2} x
+            (CategoryTheory.Functor.map.{u_1 + 1, u_1 + 1, u_1 + 2, u_1 + 2}
+              (CategoryTheory.CommGrp.forget.{u_1 + 1, u_1 + 2}
+                (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+                  (Type (u_1 + 1))))
+              e))
+          (CategoryTheory.CategoryStruct.comp.{u_1 + 1, u_1 + 2} y
+            (CategoryTheory.Functor.map.{u_1 + 1, u_1 + 1, u_1 + 2, u_1 + 2}
+              (CategoryTheory.CommGrp.forget.{u_1 + 1, u_1 + 2}
+                (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+                  (Type (u_1 + 1))))
+              e))
+'VasiuICM.rootsUnitySheafQuotient_fibre_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.15s
+VasiuICM.rootsUnitySheafQuotient_existsUnique_desc.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m n : Nat)
+  [inst_1 : NeZero.{0} m] [inst_2 : NeZero.{0} n]
+  (T :
+    CategoryTheory.CommGrp.{u_1 + 1, u_1 + 2}
+      (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+        (Type (u_1 + 1))))
+  (e : Quiver.Hom.{u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityCommGroupSheaf.{u_1} R (HMul.hMul.{0, 0, 0} m n)) T),
+  Eq.{u_1 + 2}
+      (CategoryTheory.CategoryStruct.comp.{u_1 + 1, u_1 + 2}
+        (VasiuICM.rootsUnityCommGroupSheafKernelInclusion.{u_1} R m n) e)
+      0 →
+    ExistsUnique.{u_1 + 2} fun d =>
+      Eq.{u_1 + 2}
+        (CategoryTheory.CategoryStruct.comp.{u_1 + 1, u_1 + 2}
+          (CategoryTheory.Functor.map.{u_1 + 1, u_1 + 1, u_1 + 2, u_1 + 2}
+            (CategoryTheory.CommGrp.forget.{u_1 + 1, u_1 + 2}
+              (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+                (Type (u_1 + 1))))
+            (VasiuICM.rootsUnityCommGroupSheafPower.{u_1} R m n))
+          d)
+        (CategoryTheory.Functor.map.{u_1 + 1, u_1 + 1, u_1 + 2, u_1 + 2}
+          (CategoryTheory.CommGrp.forget.{u_1 + 1, u_1 + 2}
+            (CategoryTheory.Sheaf.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} (VasiuICM.rootsUnityFlatLfpOverTopology.{u_1} R)
+              (Type (u_1 + 1))))
+          e)
+'VasiuICM.rootsUnitySheafQuotient_existsUnique_desc' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.16s
+cumulative profiling times:
+	elaboration 3.45s
+	import 1.5s
+	initialization 28.4ms
+	interpretation 170ms
+	linting 1.12ms
+	parsing 0.324ms

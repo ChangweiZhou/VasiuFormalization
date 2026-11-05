@@ -1,0 +1,26 @@
+import took 1.4s
+RequestProject/Reuse/WittNilpotentKernelFrobenius.lean:12:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.wittQuotientKernel_coeff_mem`:
+  [CharP A p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP A p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+cumulative profiling times:
+	.olean serialization 52.3ms
+	attribute application 0.0195ms
+	congr simp thm 0.373ms
+	elaboration 16.5ms
+	fix level params 0.256ms
+	import 1.4s
+	initialization 29ms
+	instantiate metavars 0.17ms
+	interpretation 147ms
+	let-to-have transformation 0.0407ms
+	linting 2.99ms
+	parsing 2.05ms
+	process pre-definitions 0.708ms
+	share common exprs 0.576ms
+	simp 7.37ms
+	tactic execution 25.3ms
+	type checking 13ms
+	typeclass inference 54.9ms

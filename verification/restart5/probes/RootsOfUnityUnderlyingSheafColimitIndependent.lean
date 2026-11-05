@@ -1,0 +1,26 @@
+import RequestProject.Reuse.RootsOfUnityUnderlyingSheafColimit
+set_option pp.universes true
+#check @VasiuICM.rootsUnityNatSheafColimitLeftExact
+#print axioms VasiuICM.rootsUnityNatSheafColimitLeftExact
+#check @VasiuICM.rootsUnityPrimePowerUnderlyingDiagram
+#print axioms VasiuICM.rootsUnityPrimePowerUnderlyingDiagram
+#check @VasiuICM.rootsUnityPrimePowerUnderlyingColimit
+#print axioms VasiuICM.rootsUnityPrimePowerUnderlyingColimit
+#check @VasiuICM.rootsUnityPrimePowerUnderlyingCocone
+#print axioms VasiuICM.rootsUnityPrimePowerUnderlyingCocone
+#check @VasiuICM.rootsUnityPrimePowerUnderlyingIsColimit
+#print axioms VasiuICM.rootsUnityPrimePowerUnderlyingIsColimit
+#check @VasiuICM.rootsUnityPrimePowerColimitι
+#print axioms VasiuICM.rootsUnityPrimePowerColimitι
+#check @VasiuICM.rootsUnityPrimePowerColimitι_transition
+#print axioms VasiuICM.rootsUnityPrimePowerColimitι_transition
+#check @VasiuICM.rootsUnityNatColimitProductIso
+#print axioms VasiuICM.rootsUnityNatColimitProductIso
+#check @VasiuICM.rootsUnityNatColimitProductIso_stage
+#print axioms VasiuICM.rootsUnityNatColimitProductIso_stage
+#check @VasiuICM.rootsUnityNatColimitProductIso_inv_stage
+#print axioms VasiuICM.rootsUnityNatColimitProductIso_inv_stage
+#check @VasiuICM.rootsUnityNatColimitUnitIso
+#print axioms VasiuICM.rootsUnityNatColimitUnitIso
+#check @VasiuICM.rootsUnityNatColimitUnitIso_stage
+#print axioms VasiuICM.rootsUnityNatColimitUnitIso_stage

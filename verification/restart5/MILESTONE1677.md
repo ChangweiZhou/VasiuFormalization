@@ -1,0 +1,3 @@
+# M1677 — Native enlarged operator uniqueness and coordinate independence
+
+Original one-tensor generators and ideal-action values determine semilinear maps on the entire actual enlarged Hodge carrier. The resulting pair-uniqueness theorem yields equality of constructed F and D from two normal-coordinate presentations of the same original operators. Neither surjectivity nor exact ideal-comap equality is required. Both normal certificates and frame-map compatibilities remain explicit inputs. Three declarations across two modules; all named/full-type/axiom gates and independent review passed. No representability, general group realization or purity endpoint is implied.

@@ -1,0 +1,130 @@
+import took 1.55s
+VasiuICM.rootsUnityPrimePowerComparison.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (p : Nat) →
+      [inst_1 : NeZero.{0} p] →
+        (n : Nat) →
+          CategoryTheory.Iso.{u_1, u_1 + 1}
+            (VasiuICM.CommGroupSchemeOver.overObj.{u_1}
+              (VasiuICM.rootsUnityCommGroupScheme.{u_1} R (HPow.hPow.{0, 0, 0} p n)))
+            (VasiuICM.CommGroupSchemeOver.overObj.{u_1}
+              (VasiuICM.CommGroupSchemeOver.torsion.{u_1}
+                (VasiuICM.rootsUnityCommGroupScheme.{u_1} R (HPow.hPow.{0, 0, 0} p (HAdd.hAdd.{0, 0, 0} n 1)))
+                (HPow.hPow.{0, 0, 0} p n)))
+'VasiuICM.rootsUnityPrimePowerComparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 699ms
+VasiuICM.rootsUnityPrimePowerComparison_spec.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (n : Nat),
+  And
+    (Eq.{u_1 + 1}
+      (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1}
+        (CategoryTheory.Iso.hom.{u_1, u_1 + 1} (VasiuICM.rootsUnityPrimePowerComparison.{u_1} R p n))
+        (VasiuICM.CommGroupSchemeOver.torsionInclOver.{u_1}
+          (VasiuICM.rootsUnityCommGroupScheme.{u_1} R (HPow.hPow.{0, 0, 0} p (HAdd.hAdd.{0, 0, 0} n 1)))
+          (HPow.hPow.{0, 0, 0} p n)))
+      (VasiuICM.rootsUnityInclusionOver.{u_1} R ⋯))
+    (And
+      (Eq.{u_1 + 1}
+        (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1}
+          (CategoryTheory.Iso.inv.{u_1, u_1 + 1} (VasiuICM.rootsUnityPrimePowerComparison.{u_1} R p n))
+          (VasiuICM.rootsUnityInclusionOver.{u_1} R ⋯))
+        (VasiuICM.CommGroupSchemeOver.torsionInclOver.{u_1}
+          (VasiuICM.rootsUnityCommGroupScheme.{u_1} R (HPow.hPow.{0, 0, 0} p (HAdd.hAdd.{0, 0, 0} n 1)))
+          (HPow.hPow.{0, 0, 0} p n)))
+      (And
+        (CategoryTheory.IsMonHom.{u_1, u_1 + 1}
+          (CategoryTheory.Iso.hom.{u_1, u_1 + 1} (VasiuICM.rootsUnityPrimePowerComparison.{u_1} R p n)))
+        (CategoryTheory.IsMonHom.{u_1, u_1 + 1}
+          (CategoryTheory.Iso.inv.{u_1, u_1 + 1} (VasiuICM.rootsUnityPrimePowerComparison.{u_1} R p n)))))
+'VasiuICM.rootsUnityPrimePowerComparison_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 704ms
+VasiuICM.rootsUnityPrimePowerTower.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (p : Nat) →
+      [NeZero.{0} p] → VasiuICM.PDivisibleGroup.{u_1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R)) p
+'VasiuICM.rootsUnityPrimePowerTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 966ms
+VasiuICM.rootsUnityPrimePowerTower_stage.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (n : Nat),
+  Eq.{u_1 + 2} (VasiuICM.PDivisibleGroup.stage.{u_1} (VasiuICM.rootsUnityPrimePowerTower.{u_1} R p) n)
+    (VasiuICM.rootsUnityCommGroupScheme.{u_1} R (HPow.hPow.{0, 0, 0} p n))
+'VasiuICM.rootsUnityPrimePowerTower_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.01s
+VasiuICM.rootsUnityPrimePowerTower_transition.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (n : Nat),
+  Eq.{u_1 + 1} (VasiuICM.PDivisibleGroup.transition.{u_1} (VasiuICM.rootsUnityPrimePowerTower.{u_1} R p) n)
+    (AlgebraicGeometry.Spec.map.{u_1}
+      (CommRingCat.ofHom.{u_1} (AlgHom.toRingHom.{u_1, u_1, u_1} (VasiuICM.rootsUnityInclusionAlgHom.{u_1} R ⋯))))
+'VasiuICM.rootsUnityPrimePowerTower_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 994ms
+VasiuICM.rootsUnityPrimePowerTower_coordinate.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [NeZero.{0} p] (n : Nat),
+  Eq.{u_1 + 1}
+    ((VasiuICM.rootsUnityInclusionAlgHom.{u_1} R ⋯)
+      (AdjoinRoot.root.{u_1}
+        (HSub.hSub.{u_1, u_1, u_1}
+          (HPow.hPow.{u_1, 0, u_1} Polynomial.X.{u_1} (HPow.hPow.{0, 0, 0} p (HAdd.hAdd.{0, 0, 0} n 1))) 1)))
+    (AdjoinRoot.root.{u_1}
+      (HSub.hSub.{u_1, u_1, u_1} (HPow.hPow.{u_1, 0, u_1} Polynomial.X.{u_1} (HPow.hPow.{0, 0, 0} p n)) 1))
+'VasiuICM.rootsUnityPrimePowerTower_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 141ms
+VasiuICM.rootsUnityPrimePowerTower_transitionOver.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (p : Nat) →
+      [inst_1 : NeZero.{0} p] →
+        (n : Nat) →
+          Quiver.Hom.{u_1, u_1 + 1}
+            (VasiuICM.CommGroupSchemeOver.overObj.{u_1}
+              (VasiuICM.PDivisibleGroup.stage.{u_1} (VasiuICM.rootsUnityPrimePowerTower.{u_1} R p) n))
+            (VasiuICM.CommGroupSchemeOver.overObj.{u_1}
+              (VasiuICM.PDivisibleGroup.stage.{u_1} (VasiuICM.rootsUnityPrimePowerTower.{u_1} R p)
+                (HAdd.hAdd.{0, 0, 0} n 1)))
+'VasiuICM.rootsUnityPrimePowerTower_transitionOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 987ms
+VasiuICM.rootsUnityPrimePowerTower_transition_isMonHom.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (n : Nat),
+  CategoryTheory.IsMonHom.{u_1, u_1 + 1} (VasiuICM.rootsUnityPrimePowerTower_transitionOver.{u_1} R p n)
+'VasiuICM.rootsUnityPrimePowerTower_transition_isMonHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 990ms
+VasiuICM.rootsUnityPrimePowerTower_torsionIso.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (n : Nat),
+  Eq.{u_1 + 1} (VasiuICM.PDivisibleGroup.torsionIso.{u_1} (VasiuICM.rootsUnityPrimePowerTower.{u_1} R p) n)
+    (CategoryTheory.Functor.mapIso.{u_1, u_1 + 1, u_1 + 1, u_1}
+      (CategoryTheory.Over.forget.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R)))
+      (VasiuICM.rootsUnityPrimePowerComparison.{u_1} R p n))
+'VasiuICM.rootsUnityPrimePowerTower_torsionIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 994ms
+VasiuICM.rootsUnityPrimePowerTower_comparison.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (n : Nat),
+  And
+    (Eq.{u_1 + 1}
+      (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1}
+        (CategoryTheory.Iso.hom.{u_1, u_1 + 1} (VasiuICM.rootsUnityPrimePowerComparison.{u_1} R p n))
+        (VasiuICM.CommGroupSchemeOver.torsionInclOver.{u_1}
+          (VasiuICM.PDivisibleGroup.stage.{u_1} (VasiuICM.rootsUnityPrimePowerTower.{u_1} R p)
+            (HAdd.hAdd.{0, 0, 0} n 1))
+          (HPow.hPow.{0, 0, 0} p n)))
+      (VasiuICM.rootsUnityPrimePowerTower_transitionOver.{u_1} R p n))
+    (And
+      (Eq.{u_1 + 1}
+        (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1}
+          (CategoryTheory.Iso.inv.{u_1, u_1 + 1} (VasiuICM.rootsUnityPrimePowerComparison.{u_1} R p n))
+          (VasiuICM.rootsUnityPrimePowerTower_transitionOver.{u_1} R p n))
+        (VasiuICM.CommGroupSchemeOver.torsionInclOver.{u_1}
+          (VasiuICM.PDivisibleGroup.stage.{u_1} (VasiuICM.rootsUnityPrimePowerTower.{u_1} R p)
+            (HAdd.hAdd.{0, 0, 0} n 1))
+          (HPow.hPow.{0, 0, 0} p n)))
+      (And
+        (CategoryTheory.IsMonHom.{u_1, u_1 + 1}
+          (CategoryTheory.Iso.hom.{u_1, u_1 + 1} (VasiuICM.rootsUnityPrimePowerComparison.{u_1} R p n)))
+        (CategoryTheory.IsMonHom.{u_1, u_1 + 1}
+          (CategoryTheory.Iso.inv.{u_1, u_1 + 1} (VasiuICM.rootsUnityPrimePowerComparison.{u_1} R p n)))))
+'VasiuICM.rootsUnityPrimePowerTower_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 987ms
+cumulative profiling times:
+	elaboration 8.47s
+	import 1.55s
+	initialization 28.6ms
+	interpretation 195ms
+	linting 3.15ms
+	parsing 1.05ms

@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittNilpotentKernelFrobenius
+set_option pp.universes true
+#check @VasiuICM.wittQuotientKernel_coeff_mem
+#print axioms VasiuICM.wittQuotientKernel_coeff_mem
+#check @VasiuICM.wittQuotientKernel_frobenius_iterate_zero_of_bound
+#print axioms VasiuICM.wittQuotientKernel_frobenius_iterate_zero_of_bound
+#check @VasiuICM.wittQuotientKernel_frobenius_iterate_zero
+#print axioms VasiuICM.wittQuotientKernel_frobenius_iterate_zero

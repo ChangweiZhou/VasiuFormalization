@@ -1,0 +1,69 @@
+{
+  "created_at_utc": "2026-11-04T20:44:05.663763+00:00",
+  "status": "checked-local; actual internal group on underlying sheaf colimit; post-publication cutoff",
+  "parent_milestone": 1642,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.RootsOfUnityColimitCommGroup"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RootsOfUnityColimitCommGroup.lean",
+      "original_sha256": "3b3c6ac06be690a9dd4c9c6271c4d73f87119dfaf051d904de6dc0758a9c8d65"
+    },
+    {
+      "path": "verification/restart5/M1643_APP_FUNEXT_AUDIT.json",
+      "original_sha256": "83f65d4c0dc02acc860e479905880c93256e0a6317c909ced5dcc868d8d1b6f4"
+    },
+    {
+      "path": "verification/restart5/M1643_COLIMIT_COMM_GROUP_REVIEW.json",
+      "original_sha256": "82a9951e1ae4b6b2b0edbe3f0afdb79fbc96877304b25fb1fa65926beab550cb"
+    },
+    {
+      "path": "verification/restart5/M1643_NATIVE_STAGE_LAWS_AUDIT.json",
+      "original_sha256": "3c4acd08ef95c8d92856f38d6b80059615ae4332f46122ed7d3518b9deb1ec1d"
+    },
+    {
+      "path": "verification/restart5/M1643_POINTWISE_GROUP_PROOF_AUDIT.json",
+      "original_sha256": "69f2206109e0c7a05ff5976dfcc0f180ec0acbd198bb44be684902be84ac8f13"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1643.md",
+      "original_sha256": "c682dd5523c43922608047cc9e92a34c906db8a2b8b1649c734d5973128df977"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityColimitCommGroup.json",
+      "original_sha256": "d5a555dc3dad485d5a0d5d8a6a26e4dac04b71d49315d0e6b24f207626f753df"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityColimitCommGroup.log",
+      "original_sha256": "acc53cf98b6d1953efe3f4265356e92c4800aea8fa50c8015cbfdaaf0defdb58"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-comm-group-independent-20261104T204255Z.json",
+      "original_sha256": "eda6ac960a27382c439cd87bbaf4bc6937651ee7a99e278c003fdefd23d806b5"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-comm-group-independent-20261104T204255Z.log",
+      "original_sha256": "bf16ec5be34702f2d53e315b46932ab68e5c5ec7e0ce42588661f4a94437241a"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-comm-group-original-consumer-20261104T204303Z.json",
+      "original_sha256": "ec43acc4d1df05e91f2044da53a54ccc9fcbf6fa24054f6afc95087e1d88ef80"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-comm-group-original-consumer-20261104T204303Z.log",
+      "original_sha256": "33aeffcb15ed04720525cb04c15ac28a08a06913c673c85eb25f00fdd583ebaa"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityColimitCommGroupIndependent.lean",
+      "original_sha256": "7562174a07f43662b908655ccf9f1696f883aabffa619540318cbd8b0766b3e4"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityColimitCommGroupOriginalTypeConsumer.lean",
+      "original_sha256": "115b56ccdc12031c6382a0af27e9868cf77455f3d4a48d2f4f2d1e5f080043e0"
+    }
+  ]
+}

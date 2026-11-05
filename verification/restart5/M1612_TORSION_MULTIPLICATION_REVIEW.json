@@ -1,0 +1,155 @@
+{
+  "milestone": "M1612",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IntrinsicTorsionMultiplicationWitnesses.lean",
+  "source_sha256": "9972429a682d7760ada009421f8b3f012b127a98f146d5af066f76d5cc4c00fe",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IntrinsicTorsionMultiplicationWitnesses.json",
+      "receipt_sha256": "e933ddc24e26d9f936ee5a72e6b9a1f1344f426214d48d7bdfc6c5e19362ff95",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IntrinsicTorsionMultiplicationWitnesses.lean",
+      "source_sha256": "9972429a682d7760ada009421f8b3f012b127a98f146d5af066f76d5cc4c00fe",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IntrinsicTorsionMultiplicationWitnesses.log",
+      "log_sha256": "4d5752913e988c3a349727df207aca5b5ea13a21196b2234454af8a8a4e33812",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T16:48:25.415049+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/IntrinsicTorsionMultiplicationWitnesses.olean",
+          "bytes": 82680,
+          "sha256": "8245ad9e526a469e5e592c7dfcae7187deef05c1d7bdcc83084edfea0c3bef5e"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.IntrinsicTorsionMorphism": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/IntrinsicTorsionMorphism.olean",
+            "bytes": 177744,
+            "sha256": "007527db0e4f00c42dc73d17cc276e2da877bab73a86425678f0dd755e07126c"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IntrinsicTorsionMultiplicationWitnesses.olean",
+        "RequestProject/Reuse/IntrinsicTorsionMultiplicationWitnesses.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/intrinsic-torsion-multiplication-independent-20261104T164825Z.json",
+      "receipt_sha256": "86d0a84a162b12e2be6e9890a25799ddf8d2a574297e5d88bc0d6ed2658727dc",
+      "source": "/tmp/vasiu-arithmetic-base/IntrinsicTorsionMultiplicationWitnessesIndependent.lean",
+      "source_sha256": "c7bc969c9b283092196203e84a390ea00e76b596f7ed73c26d99e81f035f05fe",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/intrinsic-torsion-multiplication-independent-20261104T164825Z.log",
+      "log_sha256": "8cbb30b616efa1f96aafba1daa4363131ceae7c40e054aedb105b0251a270fb1",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T16:48:29.360460+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/IntrinsicTorsionMultiplicationWitnessesIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/intrinsic-torsion-multiplication-original-consumer-20261104T164829Z.json",
+      "receipt_sha256": "caf57b4fd5883eb92c6448dc1ccb108b77458765b122271f90d0f161e2662c1d",
+      "source": "/tmp/vasiu-arithmetic-base/IntrinsicTorsionMultiplicationWitnessesOriginalTypeConsumer.lean",
+      "source_sha256": "2e25701967b8d8c2b0e58b2972d90d098d94ea0b98e9de654661555681016926",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/intrinsic-torsion-multiplication-original-consumer-20261104T164829Z.log",
+      "log_sha256": "026608ec2b3a00e431746b5f4866c19fc821f3292e7ff35539279d2104557e3b",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T16:48:31.292775+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/IntrinsicTorsionMultiplicationWitnessesOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_mulByN",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_comp_eq_mulByN",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.intrinsicTorsionHom_twoSided_primePower",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/IntrinsicTorsionMultiplicationWitnessesOriginalTypeConsumer.lean",
+  "consumer_sha256": "2e25701967b8d8c2b0e58b2972d90d098d94ea0b98e9de654661555681016926",
+  "consumer_unchanged": true,
+  "consumer_scope": "All three interfaces checked at arbitrary Scheme.{uConsumer} with original ambient witnesses and independent natural level/multiplier parameters.",
+  "inputs": "Actual group-preserving f/h over S; multiplication restriction needs only G and natural n/m. Composite theorem assumes only original ambient f composed h=[m]; two-sided prime-power theorem assumes the two original ambient identities.",
+  "construction": "Cancel actual mono torsion inclusion. Its literal restriction readbacks turn the stage composites into original f.left/h.left composition, then ambient multiplier identities and torsion multiplication compatibility prove the desired stage identities.",
+  "outputs": "Restriction of actual multiplication is multiplication on the same torsion group; a one-sided original multiplier identity restricts; both original p^r composite identities restrict on the same G[p^k]/H[p^k] carriers.",
+  "not_assumed": [
+    "Stage composite or multiplication identities",
+    "Stage inverse maps",
+    "Finiteness or flatness of torsion",
+    "Primality of p",
+    "Group/display realization"
+  ],
+  "boundary": "Bounded multiplication identities are not ordinary inverse identities unless further hypotheses identify that multiplication with identity. Original ambient witnesses remain explicit; no construction of them is claimed.",
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "All three declaration universe/axiom inventories, unchanged original consumer, exact source/receipt/log/compiler/output/direct-dependency hashes verified. No compiler execution or source edits."
+}

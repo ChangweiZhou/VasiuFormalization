@@ -1,0 +1,63 @@
+{
+  "created_at_utc": "2026-11-04T22:25:48.761913+00:00",
+  "status": "checked-local; faithfully flat original structure map; post-publication cutoff",
+  "parent_milestone": 1657,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.RootsOfUnityStructureFaithfullyFlat"
+  ],
+  "official_dependencies": [
+    "Mathlib.RingTheory.Flat.FaithfullyFlat.Basic"
+  ],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RootsOfUnityStructureFaithfullyFlat.lean",
+      "original_sha256": "9d24c0f82d9460798bfece909bae4129274d2f9e6e30fbc247695ed1724a8e4b"
+    },
+    {
+      "path": "verification/restart5/M1658_FAITHFULLY_FLAT_BRIDGE_AUDIT.json",
+      "original_sha256": "9b61d093a49a9764bfb4d56937a928cbeb342374d91496b15edf6efcdd36603f"
+    },
+    {
+      "path": "verification/restart5/M1658_STRUCTURE_FAITHFULLY_FLAT_REVIEW.json",
+      "original_sha256": "2c6490a5d5876b2456ecf08f920c3d97dc0420e00b4981af4f94faff0c37e3c7"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1658.md",
+      "original_sha256": "0ca3830da1b7b47c2e9c50a968868bbca1151cbc8a4ad5c934bbc3078b548d82"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityStructureFaithfullyFlat.json",
+      "original_sha256": "c3a1f86f78cdf6df7dc032aef32a27a4799d191ccbced36fb38986f70a959247"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityStructureFaithfullyFlat.log",
+      "original_sha256": "e2ecdc7ffe6baa3b3bda0e3093522b6ecc2cc53ad09fa05ddb58c19fb2f391c8"
+    },
+    {
+      "path": "verification/restart5/checks/roots-structure-faithfully-flat-independent-20261104T222433Z.json",
+      "original_sha256": "165da86f2dd1524c89214b7a4bd32b5e1a2a0eb8da7189ac0c0b13e5f2fe91a5"
+    },
+    {
+      "path": "verification/restart5/checks/roots-structure-faithfully-flat-independent-20261104T222433Z.log",
+      "original_sha256": "57bb8235f8bace297ba33af128bf783bb9165661484dba0fd26b6431046cedb7"
+    },
+    {
+      "path": "verification/restart5/checks/roots-structure-faithfully-flat-original-consumer-20261104T222437Z.json",
+      "original_sha256": "22dff98803724a3f49f5682af0ebb48135910aa067981e3c881009f811dabc8f"
+    },
+    {
+      "path": "verification/restart5/checks/roots-structure-faithfully-flat-original-consumer-20261104T222437Z.log",
+      "original_sha256": "2c5efcb102c8392021c8a4627fa4ead9d001970c6b11144d2fec1dbb99336f44"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityStructureFaithfullyFlatIndependent.lean",
+      "original_sha256": "4f1cf5f60f99828e2248bc8a69a482050ba227bc9260221e9dbde660552879cd"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityStructureFaithfullyFlatOriginalTypeConsumer.lean",
+      "original_sha256": "b0db4183f7b56f84e71c8cc9d68a5d113d44667a5cc7b518e5bd08cf63f82bf0"
+    }
+  ]
+}

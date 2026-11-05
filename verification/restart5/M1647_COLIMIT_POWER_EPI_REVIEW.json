@@ -1,0 +1,199 @@
+{
+  "milestone": "M1647",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityColimitPowerEpi.lean",
+  "source_sha256": "27004e7a5c61309d3cdf6d8eec6155740f47699b9e2d7d1931a00aec72b9fd31",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityColimitPowerEpi.json",
+      "receipt_sha256": "994f81b969af2fb5e1c8b6d0f523ad8e06314bf23da1f79b8b8ff79d688ac2f9",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityColimitPowerEpi.lean",
+      "source_sha256": "27004e7a5c61309d3cdf6d8eec6155740f47699b9e2d7d1931a00aec72b9fd31",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityColimitPowerEpi.log",
+      "log_sha256": "df345ce332e57a1841f949a761c381b469cfd5909619c13972746aa629377035",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T21:30:21.858359+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitPowerEpi.olean",
+          "bytes": 161016,
+          "sha256": "2673eef7eeeafbd8e210b0dc674d64eacad40cf176fc67620ef8e924a3793c30"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityCommGroupColimit": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityCommGroupColimit.olean",
+            "bytes": 210384,
+            "sha256": "b9e9f9888ef1ebe5db5b0007833abf2706f04e097755bcacbcc06acd44133f6e"
+          }
+        ],
+        "RequestProject.Reuse.RootsOfUnitySheafDownwardPower": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnitySheafDownwardPower.olean",
+            "bytes": 244096,
+            "sha256": "d414f28f0bc358aa6d8c57103cd47ac3e1525196e0298f14f62b7204038bfe19"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitPowerEpi.olean",
+        "RequestProject/Reuse/RootsOfUnityColimitPowerEpi.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-power-epi-independent-20261104T213021Z.json",
+      "receipt_sha256": "f287ccdccb3750c3f4a4c3755abd712c5e4d6f13ef5d2b4b61f831b774c4f6f7",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitPowerEpiIndependent.lean",
+      "source_sha256": "132a2e005474226818305375ad4191519824f4b15e745f870443f1d75267fc6a",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-power-epi-independent-20261104T213021Z.log",
+      "log_sha256": "309334565009ba863aabc49fbb2193e6a7a0bbfd29eff28b37bd2e1297ad1795",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T21:30:30.004662+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitPowerEpiIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-power-epi-original-consumer-20261104T213030Z.json",
+      "receipt_sha256": "79fb5a9fc978aeb777f3d385525350c730d00f3d9fb205bf4668cc0cc3b417b6",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitPowerEpiOriginalTypeConsumer.lean",
+      "source_sha256": "de030d8650f5406d4dca175a546695be2f664a7b2903d7ea3b1a48af80542b45",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-power-epi-original-consumer-20261104T213030Z.log",
+      "log_sha256": "c9d438b72f1771705f60c7d12172cf984ede0a0cefb37febac4363415e00a514",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T21:30:32.259518+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitPowerEpiOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityColimitPower_isMonHom",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityColimitPower",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityColimitPower_underlying",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityColimitPower_stage_square",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityColimitPower_underlying_epi",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityColimitPower_epi",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitPowerEpiIndependent.lean",
+  "probe_sha256": "132a2e005474226818305375ad4191519824f4b15e745f870443f1d75267fc6a",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitPowerEpiOriginalTypeConsumer.lean",
+  "consumer_sha256": "de030d8650f5406d4dca175a546695be2f664a7b2903d7ea3b1a48af80542b45",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Six original full propositions/definitions, including native Hom-group identity power, exact stored downward square, and both epi statements.",
+  "inputs": "Arbitrary commutative R/common u and nonzero natural p. No action, group compatibility, epi, colimit-existence or divisibility premise.",
+  "native_power": "Power is the pointwise Hom-monoid pth power of identity on the exact M1643 colimit group carrier, not categorical composition iteration. Its IsMonHom is derived using the already existing commutative monoid object structure and bundled monoid-hom power. Bundled group arrow has rfl underlying readback.",
+  "stage_square": "Uses exact stored downward arrow and upward transition, their M1646 power-composite equation, canonical colimit.w, and M1644 native stage IsMonHom. Typed native pre/postcomposition power identities yield the literal square.",
+  "epi": "For arbitrary two target sheaf arrows equal after native power, underlying colimit.hom_ext reduces equality to each stage. Precompose the stored downward epi and apply the proved stage square; cancellation yields stage equality. Internal group epi follows from the same underlying epi via forgetful reflection. No supplied epi assumption.",
+  "repair": {
+    "audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1647_NATIVE_POWER_INSTANCE_AUDIT.json",
+    "audit_sha256": "c758b939e14bbf766917041ca9cffdc12a43b65618ee34abacf54114701cb94c",
+    "old_source_sha256": "34d138e57c086e9d209d9ad0b5dcce1cac260d05e50ae377802430a8027bca3b",
+    "signatures_byte_identical": true,
+    "description": "One local instance exposes existing L.comm on L.toMon.X; generic power rewriting replaced by explicitly typed equalities on the original native carriers. No altered action, group law, statement or consumer.",
+    "diff_sha256": "0254d2b54e0bfc7323109a83d855c50e3af4424d7fd17b936203f8d8d5a4607c"
+  },
+  "universe_axioms": "Six public declarations at arbitrary common u, standard propext/Classical.choice/Quot.sound only. Same Flat-intersection-LFP over-site and Type(u+1) sheaves.",
+  "boundary": "Native pth-power endomorphism on the actual internal-group colimit is epi. Local-surjectivity interpretation, kernel/stage identification and general realization remain separate.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Fresh three source-bound terminal-zero receipts, production/TA equality and all source/log/compiler/output/receipt-listed direct dependency hashes verified. No compilation or accepted-source edits."
+}

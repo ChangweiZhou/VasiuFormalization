@@ -1,0 +1,6 @@
+import RequestProject.Reuse.NormalTensorEnlargedAdditiveTargetCoherence
+set_option pp.universes true
+#check @VasiuICM.normalTensorEnlargedAdditiveTargetMap_id
+#print axioms VasiuICM.normalTensorEnlargedAdditiveTargetMap_id
+#check @VasiuICM.normalTensorEnlargedAdditiveTargetMap_comp
+#print axioms VasiuICM.normalTensorEnlargedAdditiveTargetMap_comp

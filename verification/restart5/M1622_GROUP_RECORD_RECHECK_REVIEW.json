@@ -1,0 +1,324 @@
+{
+  "milestone": "M1622",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Crystalline/PDivisibleGroup.lean",
+  "source_sha256": "5a56c764c2e2b01740280ade549e011aaf361654bba75bf287ea28341a32a6e6",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Crystalline.PDivisibleGroup.json",
+      "receipt_sha256": "dcd1abd3cc704a71a59d857ead90d15a22f110b512fa5a33839bf5618d32bac4",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Crystalline/PDivisibleGroup.lean",
+      "source_sha256": "5a56c764c2e2b01740280ade549e011aaf361654bba75bf287ea28341a32a6e6",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Crystalline.PDivisibleGroup.log",
+      "log_sha256": "0388b2b84976d9b74a5efe78899d32e15bd857888815d5a0da61fa1390c04961",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T17:58:09.421095+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Crystalline/PDivisibleGroup.olean",
+          "bytes": 218792,
+          "sha256": "ea1ead0d56fb4a4340a91ab600c22025425305a9cc87c6cfa5a6e3f635030bc4"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Crystalline.PDivisibleTower": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Crystalline/PDivisibleTower.olean",
+            "bytes": 172768,
+            "sha256": "aed892a918aaf0d889425c850d31118c2ddef90013bc35b3561f62bbecbb0a65"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Crystalline/PDivisibleGroup.olean",
+        "RequestProject/Crystalline/PDivisibleGroup.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/pdivisible-group-independent-20261104T175809Z.json",
+      "receipt_sha256": "1f83260e5bce87631bea26c6b1bcacc5f077dce735dcfe027183f55f3ece3a2a",
+      "source": "/tmp/vasiu-arithmetic-base/PDivisibleGroupIndependent.lean",
+      "source_sha256": "6beac2ff852dee22646e5328d130dc47ccf500bb3e2e0a0f604d1b9bade05ef9",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/pdivisible-group-independent-20261104T175809Z.log",
+      "log_sha256": "ea354c7e726eb743dfd63ad8f4cada469beab89924f23aac7c4540de2cf7588a",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T17:58:23.172963+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/PDivisibleGroupIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/pdivisible-group-original-consumer-20261104T175823Z.json",
+      "receipt_sha256": "19cf87bfe22f60df9370c3752df3f0ce680b4d6a6bff6ea254462bd78da49532",
+      "source": "/tmp/vasiu-arithmetic-base/PDivisibleGroupOriginalTypeConsumer.lean",
+      "source_sha256": "0805752e282e4b0564e7c6542c234b710d3d7248d1640a223a683c711e6270f9",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/pdivisible-group-original-consumer-20261104T175823Z.log",
+      "log_sha256": "3fbe83e326169fdde21d20fabbf608e5c057aaa6890ea46e73761f8afdf4de6f",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T17:58:25.164031+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/PDivisibleGroupOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.PDivisibleGroup",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.PDivisibleGroup.mk",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.PDivisibleGroup.stage",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.PDivisibleGroup.finiteLocallyFree",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.PDivisibleGroup.transition",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.PDivisibleGroup.transition_hom",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.PDivisibleGroup.transition_isClosedImmersion",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.PDivisibleGroup.killed_by",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.PDivisibleGroup.torsionIso",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.PDivisibleGroup.torsionIso_comp_incl",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.PDivisibleGroup.toTorsionTowerData",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.PDivisibleGroup.trivialTorsionHom",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.PDivisibleGroup.trivialTorsionIso",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.PDivisibleGroup.trivialTorsionIso_hom_comp_struct",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.PDivisibleGroup.trivial",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.trivial_mulByN",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.trivial_one",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/PDivisibleGroupIndependent.lean",
+  "probe_sha256": "6beac2ff852dee22646e5328d130dc47ccf500bb3e2e0a0f604d1b9bade05ef9",
+  "consumer": "/tmp/vasiu-arithmetic-base/PDivisibleGroupOriginalTypeConsumer.lean",
+  "consumer_sha256": "0805752e282e4b0564e7c6542c234b710d3d7248d1640a223a683c711e6270f9",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Eight examples reconstruct all eight fields and check underlying tower, trivial multiplication/unit, torsion hom/isomorphism/structure readback and trivial record. Seventeen independent entries include constructor and every field projection.",
+  "archive": {
+    "audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1622_GROUP_ARCHIVE_AUDIT.json",
+    "audit_sha256": "cb7dbea7048bed288e9827306c255404f1334a439f309fc146fa62bbd45daa2b",
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/current-source-recovery-20261104T161350Z.zip",
+    "member": "READONLY_NOT_RUNTIME5_RECHECKED/abelian-pdivisible/PDivisibleGroup.lean",
+    "original_source": "/tmp/vasiu-arithmetic-base/PDivisibleGroupArchiveOriginal.lean",
+    "original_sha256": "5a56c764c2e2b01740280ade549e011aaf361654bba75bf287ea28341a32a6e6",
+    "preserved_original_byte_identical": true,
+    "zip_member_reverified_now": true
+  },
+  "universes": "Arbitrary Scheme universe u; arbitrary natural p, no primality premise.",
+  "record_fields": [
+    "stage",
+    "finiteLocallyFree",
+    "transition",
+    "transition_hom",
+    "transition_isClosedImmersion",
+    "killed_by",
+    "torsionIso",
+    "torsionIso_comp_incl"
+  ],
+  "constructions": "Underlying TorsionTowerData; actual trivial multiplication/unit; pullback trivial torsion isomorphism with structure readback; trivial inhabitant satisfying every field.",
+  "limits": "Historical Barsotti-Tate wording does not supply absent fields. No rank/height, fppf epimorphic multiplication maps, sheaf colimit/divisibility or transition IsMonHom. torsionIso is a Scheme iso with inclusion compatibility, not an independently specified group iso.",
+  "finiteLocallyFree_meaning": "Project predicate is finite AND flat AND locally of finite presentation. No rank formula is extracted.",
+  "dependency_boundary": "Fresh checks use current accepted M1621 compatibility Tower. Archival pending status is provenance, not acceptance evidence.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Exact unchanged preserved archive source and three fresh source-bound gates; current compiler/output/direct-dependency/log hashes verified. No compilation or accepted source edits."
+}

@@ -1,0 +1,433 @@
+{
+  "milestone": "M1632",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPowerCommGroupSheaf.lean",
+  "source_sha256": "9dfa19e59d3a3981e7d57502c483cff8a0ce941c7d29aa5b53ff41c70aa5673d",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPowerCommGroupSheaf.json",
+      "receipt_sha256": "81e26d4378aee4b07c874ebd0c76492a04e0e6037fe257dfa89201aa3cc35eda",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPowerCommGroupSheaf.lean",
+      "source_sha256": "9dfa19e59d3a3981e7d57502c483cff8a0ce941c7d29aa5b53ff41c70aa5673d",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPowerCommGroupSheaf.log",
+      "log_sha256": "cf1faacfa061cc8d7ad98f7f9bb517ac6bcf8a55ec7c8e44f430539e65b2454f",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:58:57.279115+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerCommGroupSheaf.olean",
+          "bytes": 109128,
+          "sha256": "c369f74342de87059bac9ede5300e7551e0b68d716e1aec91da20ac86e59ba51"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityPowerSheafificationEpi": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerSheafificationEpi.olean",
+            "bytes": 144432,
+            "sha256": "a0c92105fb062aed9dbfb1ee5385f01adf8648a318d78ec035da59c28fed7d9f"
+          }
+        ],
+        "Mathlib.CategoryTheory.Sites.CartesianMonoidal": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.ilean",
+            "bytes": 17151,
+            "sha256": "e58a9c59ccb8fa8696a679dd167d2994e686db352c446e0bb6e7054f818594cb"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.ilean.hash",
+            "bytes": 16,
+            "sha256": "e644ec75c0b90da78eafe251fc6c473685f1e2b62ed692073f0e9a99a8cb08de"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.ir",
+            "bytes": 1296,
+            "sha256": "8e7ad76e38a86933a52b00063e66f608e2230b4480010f4928f0c686a43765e1"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.ir.hash",
+            "bytes": 16,
+            "sha256": "144357e823f54706146aaf0f4852e65c2f6679f97ecf5e61c38e8dea05bb5e01"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.olean",
+            "bytes": 159216,
+            "sha256": "69814efd589e7971e3741c2670c9d748c3d8b1692b08b1616aa5299a502428ca"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.olean.hash",
+            "bytes": 16,
+            "sha256": "f6d645f5a840c27b53f120549c017fa5782bd4069f082a0cfc2407e3b2155cc7"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.olean.private",
+            "bytes": 66232,
+            "sha256": "d8852eb813776e264f1a703ccfd7c56cce95d8c1ef806d89e91facaaa296a71d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.olean.private.hash",
+            "bytes": 16,
+            "sha256": "353c28b5bef0b960bfbcd64cbe284cc2c590988f7d5b4253bf1ba55c69d36685"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.olean.server",
+            "bytes": 6048,
+            "sha256": "f96a93fcca1685a424e615af5219e4850dfbf862aa69ff5dac78fbd0aa79b819"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.olean.server.hash",
+            "bytes": 16,
+            "sha256": "9d09006417296100036f69f577477da7636dfa24b42351b8994a2b54e8bb8df3"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/CartesianMonoidal.trace",
+            "bytes": 247,
+            "sha256": "3be43e4c0b6165646f049b3d5e3b6f103b599a699e622291d60c438d2ea33aad"
+          }
+        ],
+        "Mathlib.CategoryTheory.Limits.Yoneda": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.ilean",
+            "bytes": 33011,
+            "sha256": "317fea26eaddc7fa9bb46c0ce9db6eb3bcd7c01343e90dabf02860acab41f332"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.ilean.hash",
+            "bytes": 16,
+            "sha256": "6237c71f9f4ac3236dca5ebf304b1abea38634c53ab29977bf37ea544cd5e6e6"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.ir",
+            "bytes": 13656,
+            "sha256": "9da898222dbdc848a70e547ac4acb17ecd0991bbb987c50e7ecd044f4ed2985d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.ir.hash",
+            "bytes": 16,
+            "sha256": "3edbcb6378cdea5bd67b7dc7a521010fe9218e73f5701d16698a370f6a66dbb6"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.olean",
+            "bytes": 233320,
+            "sha256": "8b3dd2713e9a5c34bee921f92c6cd524d64f2faf841d4c7e05b2bdc0bec92b9b"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.olean.hash",
+            "bytes": 16,
+            "sha256": "93f652efd19a5b14617ccb3fc0fcb0f8a6cddc64049eeb5dd08d81ab0a168476"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.olean.private",
+            "bytes": 181280,
+            "sha256": "74b87e31d0bc9c49e3bd514aea21c7b9933a8260cdf9e6c4c67eb937dd887f2a"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.olean.private.hash",
+            "bytes": 16,
+            "sha256": "2b4bbd965a896b9bcfb54dadb6650e4341d57bcc76a53fbac1f87ddce15451ad"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.olean.server",
+            "bytes": 11152,
+            "sha256": "33317c464df8ef3ed92cbbfb3c0f74c97d80d0e673199fbf864b4676e1abbda6"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.olean.server.hash",
+            "bytes": 16,
+            "sha256": "05f218cb046819a3d8cdcfe0e46ed02960af72b3a3a6139b46be9262337a83cf"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Yoneda.trace",
+            "bytes": 247,
+            "sha256": "d4c2802e117d1272603672b78a378227999b599fd0fd0a7481357bbed124a99f"
+          }
+        ],
+        "Mathlib.CategoryTheory.Monoidal.CommGrp_": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.ilean",
+            "bytes": 45226,
+            "sha256": "2ae704be952f0173b58a03031734fc424ed9e19709ec3cf31a7cd6a53ccca543"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.ilean.hash",
+            "bytes": 16,
+            "sha256": "4c6112ff770c0c58f770142b922ef597bca7c0a73496865b17af93d844f6a1a0"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.ir",
+            "bytes": 55912,
+            "sha256": "c455e4e0eb07392dd2b1f3592f55dc171e4e1199eb63541c3f5b9311c5f8c4e3"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.ir.hash",
+            "bytes": 16,
+            "sha256": "248a5e893d3b386c1fbfdcd5f887ed9617a5a6ee93ccc385e18da7923f163689"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.olean",
+            "bytes": 670016,
+            "sha256": "41f0a2d8fbe35e974b1a8bc087c071349e06570e74456a447fdefe289a1522a4"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.olean.hash",
+            "bytes": 16,
+            "sha256": "6ee119420c6be1d2401bfe8263d642268147a8288fd6fe89c2006b5379a78fba"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.olean.private",
+            "bytes": 322288,
+            "sha256": "07b461cb411ea503d1994be7460942d61977c8b470f99971acff760b20727cfa"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.olean.private.hash",
+            "bytes": 16,
+            "sha256": "8c1d49042b61094a1ace89278afb5add2ba51e609874c4272a4e18a0d49996c6"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.olean.server",
+            "bytes": 25352,
+            "sha256": "d7cc416c59322de90d7e1b7d69a3f64be346362f2a7cabe634504f9faf42814b"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.olean.server.hash",
+            "bytes": 16,
+            "sha256": "6b1b223c0b62a079ed220ed4248acfb78f1863d3e6a879692f9e358ffa5ecb01"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/CommGrp_.trace",
+            "bytes": 247,
+            "sha256": "00902e8db34013d88034b7cf54287f2d2c8c5d6ee3304f1f7017b856fb36c4c9"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerCommGroupSheaf.olean",
+        "RequestProject/Reuse/RootsOfUnityPowerCommGroupSheaf.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-comm-group-sheaf-independent-20261104T185857Z.json",
+      "receipt_sha256": "9c81e6a2424e1da492856c5e8f698e28d42f80c2e03226aa145220769a52b87a",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerCommGroupSheafIndependent.lean",
+      "source_sha256": "072c9bcf6eee3c6b8b1ef402eaba03841c04d965c9790f6f25acfbfcbae1b78e",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-comm-group-sheaf-independent-20261104T185857Z.log",
+      "log_sha256": "9a4306bb56d57c193e088c4a99ca2ae88dc1a6de9f6a3bc4a6de28400e4f15a5",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:59:07.770743+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerCommGroupSheafIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-comm-group-sheaf-original-consumer-20261104T185907Z.json",
+      "receipt_sha256": "da7800e6a98fbdd1adfc65d8254b642850b0701d053e9743bde5f35914e6e05e",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerCommGroupSheafOriginalTypeConsumer.lean",
+      "source_sha256": "cd414fe1781cdb8b1f36984e0f982e2e5b5e7c7cff12b5ed11f120fd491011d3",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-comm-group-sheaf-original-consumer-20261104T185907Z.log",
+      "log_sha256": "9659ec13636e076161ddc76c916c2e4e82fec30e9c68e802bc21ef845993a743",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:59:09.872935+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerCommGroupSheafOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityLeftExactSheafification",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityCommGroupSheafFunctor",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityOriginalCommGrp",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityCommGroupSheaf",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityCommGroupSheaf_underlying",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityOriginalCommGrpPower",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityCommGroupSheafPower",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityCommGroupSheafPower_underlying",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityCommGroupSheafPower_underlying_epi",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityCommGroupSheafPower_epi",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityTypeSheafBraided",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerCommGroupSheafIndependent.lean",
+  "probe_sha256": "072c9bcf6eee3c6b8b1ef402eaba03841c04d965c9790f6f25acfbfcbae1b78e",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerCommGroupSheafOriginalTypeConsumer.lean",
+  "consumer_sha256": "cd414fe1781cdb8b1f36984e0f982e2e5b5e7c7cff12b5ed11f120fd491011d3",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Twelve full-type examples cover left-exact functor, CommGrp transport, original and sheafified group objects, literal underlying sheaf, GrpObj/commutativity instances, original/sheafified power morphisms, literal underlying arrow and both epi certificates.",
+  "repair": {
+    "audits": [
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1632_GROUP_TRANSPORT_REPAIR_AUDIT.json",
+        "sha256": "8c54746cee87cd17386872f15fbdf221dbdd0852efba07db3f9d961235e03da0",
+        "changes": [
+          "Replace only leftExactFunctor witness inferInstance with explicitly typed inferInstanceAs PreservesFiniteLimits for the identical composite functor. leftExactFunctor is a reducible predicate, not itself a typeclass.",
+          "Add a named instance for BraidedCategory of this exact sheaf category using installed BraidedCategory.ofCartesianMonoidalCategory, with existing Cartesian structure unchanged. Export is required for unchanged consumer CommGrp types; this is not a new mathematical assumption.",
+          "Every pre-existing declaration statement, all map definitions/readbacks, scalar actions, site and u+1 universe unchanged. No sheaf/group exactness hypothesis added."
+        ]
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1632_FINITE_LIMIT_WITNESS_AUDIT.json",
+        "sha256": "b0f46460fc0f44ce3a1342f8f4fbeaa389903d3257ba53eaad0016042a9600e4",
+        "changes": "Only the proof term of the existing left-exactness field changes. All declaration types, existing canonical braiding, source and target functors, site/actions, u+1 value universes, consumer and probe remain unchanged."
+      }
+    ],
+    "old_source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T185329Z-GroupTransportPackaging/RootsOfUnityPowerCommGroupSheaf.lean",
+    "old_source_sha256": "5dbf0fff57b6ece002ed6b4668f9f02a33cfd95432537e024db5f71c070c0bab",
+    "intermediate_source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T185644Z-FiniteLimitWitness/RootsOfUnityPowerCommGroupSheaf.lean",
+    "intermediate_source_sha256": "3e55e7f01de9629c5c982765654113ebf9b8750ffc89532adfc85f6527fb4e84",
+    "both_exact_reversals_verified": true,
+    "interpretation": "Canonical Cartesian braiding is derived from existing Cartesian structure and exported for unchanged CommGrp consumer. Existing composite finite-limit preservation is explicitly supplied by comp_preservesFiniteLimits. No new hypothesis or altered functor/site; ten original declarations plus derived braiding instance all checked."
+  },
+  "construction": "uliftYoneda followed by the same Type(u+1) presheafToSheaf is bundled left exact via existing limit-preservation laws. mapCommGrpFunctor transports actual represented group objects and the original power morphism with its proved IsMonHom.",
+  "literal_identity": "Underlying sheaf and underlying transported arrow equal the exact M1631 objects/map by rfl. Underlying epi is the M1631 certificate; faithful forgetting reflects epi, yielding actual Epi in internal CommGrp of this sheaf category.",
+  "universes": "Arbitrary native u with Type(u+1) sheaf values; exact original Flat-intersection-LFP Over topology.",
+  "inputs": "Arbitrary commutative R and nonzero m,n for group objects/power map. No added sheafness, group-operation, exactness or limit-preservation premise.",
+  "boundary": "Actual internal commutative-group morphism and epimorphism with unchanged underlying sheaf/map. No kernel identification, short exact sequence, sheaf colimit or full p-divisibility theorem.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Fresh named/independent/full-original-consumer terminal-zero gates; all eleven entries arbitrary u/standard axioms; source/probe/consumer/log/compiler/output/direct-dependency and repair donor hashes verified. No compilation or accepted source edits."
+}

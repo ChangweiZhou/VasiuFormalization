@@ -1,0 +1,508 @@
+{
+  "status": "UNCOMPILED_TA_ONLY_ARCHIVE_RECHECK_CANDIDATE",
+  "archive": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/current-source-recovery-20261104T161350Z.zip",
+  "archive_member": "READONLY_NOT_RUNTIME5_RECHECKED/abelian-pdivisible/PDivisibleTower.lean",
+  "files": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/PDivisibleTowerArchiveOriginal.lean",
+      "sha256": "5339d73788c6bf9d47885db571b3d4eb7a8e4d17b6b52900401a8874f5df0967"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/PDivisibleTower.lean",
+      "sha256": "c1217e575b4deabeb205c4380a14a01dabd119c1f287cdc9edfff31c9c4b743f"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/PDivisibleTowerOriginalTypeConsumer.lean",
+      "sha256": "8fcdafc77563f9c98cf5d8fc67154cb24916ca566729640cc55020842c81af76"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/PDivisibleTowerIndependent.lean",
+      "sha256": "7987d6247ec89524ba63ac9bc32a19c67016b3de19e5e784714b7cd1fd89bb49"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/PDivisibleTowerCompatibility.diff",
+      "sha256": "31ea65cab85f13922a145c60b894acd3fe6bf8a64862862c37c3cd1fdca910c4"
+    }
+  ],
+  "change_scope": "Only add accepted IntrinsicTorsionDivisibility import and delete duplicate one_comp_mulByN declaration, including its doc comment; all other bytes unchanged.",
+  "exported_interface": [
+    "CommGroupSchemeOver.one_comp_mulByN",
+    "CommGroupSchemeOver.torsionMap",
+    "CommGroupSchemeOver.torsionMap_comp_incl",
+    "CommGroupSchemeOver.torsionMap_comp_struct",
+    "CommGroupSchemeOver.isClosedImmersion_torsionMap",
+    "CommGroupSchemeOver.torsionMulBy",
+    "CommGroupSchemeOver.torsionMulBy_comp_incl",
+    "CommGroupSchemeOver.torsionMulBy_comp_struct",
+    "CommGroupSchemeOver.torsionIncl_comp_mulByN_self",
+    "TorsionTowerData",
+    "TorsionTowerData.mk",
+    "TorsionTowerData.stage",
+    "TorsionTowerData.transition",
+    "TorsionTowerData.transition_hom",
+    "TorsionTowerData.transition_isClosedImmersion",
+    "AbelianSchemeCore.torsionStage",
+    "AbelianSchemeCore.torsionStage_carrier",
+    "AbelianSchemeCore.torsionStage_hom",
+    "AbelianSchemeCore.torsionTransition",
+    "AbelianSchemeCore.torsionMulByP",
+    "AbelianSchemeCore.torsionTransition_comp_incl",
+    "AbelianSchemeCore.torsionMulByP_comp_incl",
+    "AbelianSchemeCore.torsionMulByP_comp_hom",
+    "AbelianSchemeCore.pDivisibleTorsionTower",
+    "AbelianSchemeCore.pDivisibleTorsionTower_stage",
+    "AbelianSchemeCore.pDivisibleTorsionTower_transition"
+  ],
+  "accepted_donors": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Crystalline.AbelianSchemeCore.json",
+      "receipt_sha256": "a232cf989aeefcdee7884bdd8647d0323cd2ff766c8d9411f9452ca2f55a9e65",
+      "exit_code": 0,
+      "finish_utc": "2026-10-31T20:15:17.207766+00:00",
+      "source_sha256": "3142fac8ab32ef3b7720a551db7a0f89bf7af8935bce2138a718e461ce289d7a",
+      "source_matches": true,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Crystalline/AbelianSchemeCore.olean",
+          "bytes": 126456,
+          "sha256": "b23fe4c80f3657bdf8324379f756b8f10257d9a1b5988990b4216bc1eb97ed0f",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.ilean",
+          "bytes": 75843,
+          "sha256": "00a3e2c58a9d8e3c65eda8ef9de91dc8236eb9076e052c1704de6e36ebc22533",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.ilean.hash",
+          "bytes": 16,
+          "sha256": "f92a1fce526fc45094066d4e779283f2d0adc992ae9b07d6679364b9d00f38ed",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.ir",
+          "bytes": 3568,
+          "sha256": "a65034b84155d37c90ad24206c5ef989155a83623a7fd5c4adabc3d23058f1d8",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.ir.hash",
+          "bytes": 16,
+          "sha256": "bf9e59762ed758ad05d7fcbfff3221890ec8df52c49bfc17e89254ff7b5201ab",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean",
+          "bytes": 153576,
+          "sha256": "f18e48914e52933156ab930395c35481e8f3cf2e7a9d4e5a669563a34c7694ba",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean.hash",
+          "bytes": 16,
+          "sha256": "9c201845a005049b9448a8dc37338dd9e058037321f319e2c66e85ac3e913923",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean.private",
+          "bytes": 953088,
+          "sha256": "162d74a5ce37d061ffa46a3bbc7719d86f785a4b19f4eb86ebf02b79c3ca58d6",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean.private.hash",
+          "bytes": 16,
+          "sha256": "a750dab6f76393b0515e360cb83a1f3f86ac223cca8c1f09b4428aa03c87af9b",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean.server",
+          "bytes": 17664,
+          "sha256": "5a156d64587853e104b79e528ba7b8901fd498ff0a3325f98b80dfc9d032966b",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.olean.server.hash",
+          "bytes": 16,
+          "sha256": "6cc3208e1b6fe14e271a4e941682b42946b1edecad0081b4a108b4dba4b815c8",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Smooth.trace",
+          "bytes": 247,
+          "sha256": "94fab33f2bede942013d5fe36cc8d26a334a2a674c3a72c7d9ff2a093bb8b7cb",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.ilean",
+          "bytes": 29948,
+          "sha256": "7546b5d9a0faa6e3313cc4ca514467d012a2c668b27ca69f88fc11cd524abb1e",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.ilean.hash",
+          "bytes": 16,
+          "sha256": "00a60f6ade66a73a0f75beeb8b562ab3f2036efd2134415cd59c94e2f0bec238",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.ir",
+          "bytes": 1152,
+          "sha256": "282bc2ec34bf4379b7f55538f79f3aac6c2e4583c77fe8284b68fa4852e34fae",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.ir.hash",
+          "bytes": 16,
+          "sha256": "0842ab90fabfc56e569927f499c57f0230eaddbfced6c9058bde51ce92db482b",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.olean",
+          "bytes": 107952,
+          "sha256": "509f4f754ea241f5a86ee0e3f7508ac8f02e837e35056dafb98a52574dfff17d",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.olean.hash",
+          "bytes": 16,
+          "sha256": "3f5e936c5e0b24d9a636c0feba8632d2b519b21c1f12a0c34d7f9729245e201b",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.olean.private",
+          "bytes": 145280,
+          "sha256": "ee86fedf5d90b0abb4093bb76bf3e6447c136eb1036d40113f1f91718a3ace27",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.olean.private.hash",
+          "bytes": 16,
+          "sha256": "4895ac43fe03233fb6fc74eebf51f65013c3841a18df4b4582fea3b2165c7c0c",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.olean.server",
+          "bytes": 10568,
+          "sha256": "81ad385dc0d58ef97abb0c05f622e42b1a6966fbccf22c1a0d3134aa55a77475",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.olean.server.hash",
+          "bytes": 16,
+          "sha256": "b15939ade5456502757f8a90ffd411ff1cd7ad78337f46fa1de139be278daa65",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Proper.trace",
+          "bytes": 247,
+          "sha256": "c3e3e3ebc9309c7e88d3257aacd47f8f361a017af1a470a5c93f7f55c7ad2b43",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.ilean",
+          "bytes": 85898,
+          "sha256": "fcee7ae795f385a61a1c2aa24040458e284369ffcb568d682a11c9b3cccc6a80",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.ilean.hash",
+          "bytes": 16,
+          "sha256": "3c93ab686ac18f36a3b20493077e47c0f71e8a3bec047fe154b055e6fba416f5",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.ir",
+          "bytes": 8376,
+          "sha256": "85c33c123be3eea74a786d887bebfa4874596659892ef4512c42d44a91e62cc6",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.ir.hash",
+          "bytes": 16,
+          "sha256": "f48d469ab2a744a8a99b97ffb1f60ef9509c4b1f67447f6558eb9aeb0f8a0113",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.olean",
+          "bytes": 487312,
+          "sha256": "b9e886f3ede08e41d6071b73cb9a7091703074789f9082aa9c6089a450c9aa80",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.olean.hash",
+          "bytes": 16,
+          "sha256": "ccfe8e4de2fdae477bdfe166c7228786cf78860562588ddf774b5a1e679648b6",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.olean.private",
+          "bytes": 747360,
+          "sha256": "6de0b47316c79ab40156732325c63b16e48dccbb5ef3796d60578c3bd62c287c",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.olean.private.hash",
+          "bytes": 16,
+          "sha256": "83b890cb74b6c2ba0521911b4851fe35773414e4acae5bbf1e1da2b5e22a5546",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.olean.server",
+          "bytes": 23328,
+          "sha256": "9862619ff5e470055885f4fc5fc4db994399bc423d23b77b32e10634ad8fba90",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.olean.server.hash",
+          "bytes": 16,
+          "sha256": "e24143ad39bf71ef97ac7535f11b2327575d989242e0f4ee0f196c94bbeea7b0",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/FieldTheory/IsAlgClosed/Basic.trace",
+          "bytes": 247,
+          "sha256": "f6ac24fc9fbefff25f14f646f91aa3b39839b7d8233d3107910738a84a50c3eb",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Crystalline/TorsionScheme.olean",
+          "bytes": 398072,
+          "sha256": "2acde1f0f820c932be54fc625685c1e5af9cdb2500b9ece42634645c06606364",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Crystalline.IntrinsicTorsionDivisibility.json",
+      "receipt_sha256": "945d4186e854a9faf5a3e1909267e26e1610fef95ed9ccb79993d9936138353e",
+      "exit_code": 0,
+      "finish_utc": "2026-10-31T19:30:05.630890+00:00",
+      "source_sha256": "6fcbe9f88222d0294726dc836bdd446b01bf65df2f742f6f293e0010f4e55fab",
+      "source_matches": true,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "log_matches": true,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Crystalline/IntrinsicTorsionDivisibility.olean",
+          "bytes": 106744,
+          "sha256": "1d2145e5d0a456f69b2dbbdd988329f1aa8cf869d8f8c619437208b2ca4a9445",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ],
+      "direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Crystalline/TorsionScheme.olean",
+          "bytes": 398072,
+          "sha256": "2acde1f0f820c932be54fc625685c1e5af9cdb2500b9ece42634645c06606364",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Etale.ilean",
+          "bytes": 25611,
+          "sha256": "ff05035ccea1a7ac4a822aeedb358db8fcf63faac4a422b4b93b691ddc1c636b",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Etale.ilean.hash",
+          "bytes": 16,
+          "sha256": "803f73917611023e1fc0eddc10a5d62e0f8230a6441a8d2d7c8863ad446adefa",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Etale.ir",
+          "bytes": 14040,
+          "sha256": "997c17d550c05aa603ff28312e5e699ca1b28b7581506b32c30b16867fe94bcc",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Etale.ir.hash",
+          "bytes": 16,
+          "sha256": "8eb111b8413123488c587758af7c855c91f5a6f83e6a2151505b1214ee51e3a0",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Etale.olean",
+          "bytes": 113728,
+          "sha256": "bb61adf0037003d067d2e32c6a20386e41e2e7c09df6fe3919a0f8917a723d06",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Etale.olean.hash",
+          "bytes": 16,
+          "sha256": "fed59b7ba0ee641796c2a33285043205dc4e421b71d706e8bac678b4e21b1d3e",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Etale.olean.private",
+          "bytes": 98784,
+          "sha256": "412502f3a4328ae7a6c587174870c851cd22ed6f6fba7a938df10e2d29aab3b6",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Etale.olean.private.hash",
+          "bytes": 16,
+          "sha256": "4718985c0a72891fcf02aa20d622af94cf4601300495012633ad89ea43b437c8",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Etale.olean.server",
+          "bytes": 10992,
+          "sha256": "f0ae66e31559944672910ad143917685e7fcb1ca26ff4088c95f45e9d18d8c07",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Etale.olean.server.hash",
+          "bytes": 16,
+          "sha256": "22802949ebb7bbfcb0b0f4cbc03c1921c894ebfa51ac3d983613b890ddab0a82",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/Etale.trace",
+          "bytes": 247,
+          "sha256": "923a12a89bfd301a6a6cffa52bc639a9f08a316dff7f39fe4f7141258e63a8c9",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FlatMono.ilean",
+          "bytes": 9300,
+          "sha256": "b02ecab4d16b517b31fce32b2faecf9c46583b0ceb388568892df414a94a2938",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FlatMono.ilean.hash",
+          "bytes": 16,
+          "sha256": "0ee8874c9d05571775a70aa3c7af61be4e51e10bf7e22953d2c357a420717575",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FlatMono.ir",
+          "bytes": 1048,
+          "sha256": "5b3a844ad7688846a70112a0f31d41627ba9fc9007d1508782b3bfd94d74b716",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FlatMono.ir.hash",
+          "bytes": 16,
+          "sha256": "3d095f43762ec8a9a9e2c79e41126dd3e174375794f4975fe203ec7ae1cf5a19",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FlatMono.olean",
+          "bytes": 45048,
+          "sha256": "09dc0b2a400ce2bb5d7b1b20db26e0abc7ba558b1187a09a4adae67d2b240792",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FlatMono.olean.hash",
+          "bytes": 16,
+          "sha256": "dd2a9f7ab521e4fe15c1856702d653fd39e609444dbc8308c51803c4ff05c5b0",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FlatMono.olean.private",
+          "bytes": 86176,
+          "sha256": "5a6aced10764d164673a406e4cd834c667af6e088aeb2b978da3f2b6dcb4d32c",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FlatMono.olean.private.hash",
+          "bytes": 16,
+          "sha256": "329825a1c30022d89aa7570b9983e284a2b029e445999106b81fd171a5a97179",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FlatMono.olean.server",
+          "bytes": 3608,
+          "sha256": "8f9c81a3af1f82a556a8476ec12e1f6bcf2d1e685fdd9d51be4e901b3a212d15",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FlatMono.olean.server.hash",
+          "bytes": 16,
+          "sha256": "b082d81f488ced88bf7d98ea5794d6b9ac7817a7bfef1ffbdc0f7be06d75f77c",
+          "hash_matches": true,
+          "bytes_match": true
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/FlatMono.trace",
+          "bytes": 247,
+          "sha256": "9e0feb5aaf08f012eee9fbb8e16ad8166d3cc0d29f856bdf2675ff5b7c8e2757",
+          "hash_matches": true,
+          "bytes_match": true
+        }
+      ]
+    }
+  ],
+  "pending_dependency": "None beyond current accepted direct donors; candidate itself needs all three checks.",
+  "record_limits": [
+    "Historical names and source comments are preserved, but these are only finite-stage records, not full Barsotti-Tate sheaf foundations.",
+    "Neither TorsionTowerData nor PDivisibleGroup asserts transition IsMonHom.",
+    "PDivisibleGroup omits rank/height, fppf epimorphic power maps, sheaf colimits and sheaf p-divisibility.",
+    "IsFiniteLocallyFreeMorphism is defined as finite AND flat AND locally of finite presentation; no rank theorem is extracted."
+  ],
+  "possible_proof_only_recheck_issue": "PDivisibleTower IsClosedImmersion.of_comp may need explicit Mono/separated inference for the target torsion inclusion; no preemptive change made.",
+  "execution": "No compilation, restoration to production, downloads or publication."
+}

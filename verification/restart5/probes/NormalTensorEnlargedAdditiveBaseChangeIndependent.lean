@@ -1,0 +1,8 @@
+import RequestProject.Reuse.NormalTensorEnlargedAdditiveBaseChange
+set_option pp.universes true
+#check @VasiuICM.normalTensorEnlargedAdditive_range_le
+#print axioms VasiuICM.normalTensorEnlargedAdditive_range_le
+#check @VasiuICM.normalTensorEnlargedAdditiveBaseChange
+#print axioms VasiuICM.normalTensorEnlargedAdditiveBaseChange
+#check @VasiuICM.normalTensorEnlargedAdditiveBaseChange_mk
+#print axioms VasiuICM.normalTensorEnlargedAdditiveBaseChange_mk

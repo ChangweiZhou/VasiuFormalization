@@ -1,0 +1,181 @@
+{
+  "review": "M1675 independent read-only source and receipt review",
+  "reviewed_at_utc": "2026-11-04T23:59:08.294143+00:00",
+  "verdict": "PASS for conditional algebraic construction, ideal action identity and span generation; no representability or group-realization conclusion",
+  "method": "Read source and consumers, independently compare all five complete declaration types (including local hypotheses), inspect printed signatures and transitive axioms, and recompute current receipt-linked hashes. No compiler rerun or source modification.",
+  "source_hashes": {
+    "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedOperatorsOriginalTypeConsumer.lean": "0faf739278688a1a6d54c8f6fd62157b47b17f3e9b4fd62dc1bc1c2c16045fa9",
+    "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedOperatorsIndependent.lean": "6ca7840909580cdf1bb89103d2b2d80bf256e9fec0dd0fe59ef662411064bb00",
+    "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedOperators.lean": "e758f85dfc86111ea09c76ff0a440edb2418681b213ca70d37f2d022839cf06f"
+  },
+  "receipt_evidence": [
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalTensorEnlargedOperators.json",
+      "receipt_sha256": "5f014d211dcf13d82bf0c8e0dd11f042e9ae19bcab7f03830d9718842b2ef0ff",
+      "exit_code": 0,
+      "verified_files": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalTensorEnlargedOperators.log",
+          "sha256": "d86a1bf557c544a96be58bcc03ef247273d2872bd3cbd485d7f45728ef5c643f",
+          "match": true
+        },
+        {
+          "path": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedOperators.lean",
+          "sha256": "e758f85dfc86111ea09c76ff0a440edb2418681b213ca70d37f2d022839cf06f",
+          "match": true
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedOperators.olean",
+          "sha256": "239793517c83f97598911841b7b5dedec38e7cf82f6859510ad9e94883341e6b",
+          "hash_match": true,
+          "size_match": true
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedHodge.olean",
+          "sha256": "a97914ab472177055fff102e6f5b3977120784602ec1a5d068ab7d5791acfdf5",
+          "hash_match": true,
+          "size_match": true
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOperators.olean",
+          "sha256": "615e98d5ee3933b267d18a408a169711848e7021159a2d8e0781e8984e5d22c9",
+          "hash_match": true,
+          "size_match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/enlarged-operators-independent-20261104T235738Z.json",
+      "receipt_sha256": "808679a994480ad64a29a25cb833a294dad0b73db9b5fdc1e261fe75183b03f9",
+      "exit_code": 0,
+      "verified_files": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/enlarged-operators-independent-20261104T235738Z.log",
+          "sha256": "1798c6d7af6cb6283e33ee013a058967363e666c8bb944dcc72bf2873882185d",
+          "match": true
+        },
+        {
+          "path": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedOperatorsIndependent.lean",
+          "sha256": "6ca7840909580cdf1bb89103d2b2d80bf256e9fec0dd0fe59ef662411064bb00",
+          "match": true
+        }
+      ]
+    },
+    {
+      "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/enlarged-operators-original-consumer-20261104T235759Z.json",
+      "receipt_sha256": "c375e2e092710f56f99e6fb451481d76288292640f2372470bbd16d44192796c",
+      "exit_code": 0,
+      "verified_files": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/enlarged-operators-original-consumer-20261104T235759Z.log",
+          "sha256": "2432126365bd7214d86ade907c7231df262f50c1e31bd107211b1caea66f97a2",
+          "match": true
+        },
+        {
+          "path": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedOperatorsOriginalTypeConsumer.lean",
+          "sha256": "0faf739278688a1a6d54c8f6fd62157b47b17f3e9b4fd62dc1bc1c2c16045fa9",
+          "match": true
+        }
+      ]
+    }
+  ],
+  "full_consumer_declaration_types_literally_equal": {
+    "normalTensorEnlargedHodgeEquiv": true,
+    "normalTensorEnlargedHodgeEquiv_coe": true,
+    "normalTensorEnlargedDivided": true,
+    "normalTensorEnlargedOperators_ideal_action": true,
+    "normalTensorEnlargedDivided_span": true
+  },
+  "five_independent_universes": [
+    "uA",
+    "uB",
+    "uL",
+    "uT",
+    "uP"
+  ],
+  "named_source_identical": true,
+  "assumptions": {
+    "common": [
+      "CommRing A and B; ring homomorphism f : A \u2192+* B",
+      "Ideals I and J with hIJ : I \u2264 Ideal.comap f J",
+      "Finite index types l and t",
+      "A-module P and Q : Submodule A P",
+      "Supplied linear equivalence e : ((l \u2192 A) \u00d7 (t \u2192 A)) \u2243\u2097[A] P",
+      "hQ : Q.comap e.toLinearMap = LinearMap.range (idealNormalInclusion A I l t)"
+    ],
+    "divided_operator": [
+      "\u03c4 : B \u2192+* B",
+      "\u03b4B : J \u2192\u209b\u2097[\u03c4] B",
+      "Supplied A-linear coordinate automorphism U"
+    ],
+    "ideal_action": [
+      "\u03b8B : B",
+      "h\u03b8 : \u2200 a : J, \u03c4 (a : B) = \u03b8B * \u03b4B a",
+      "Input q in enlarged Hodge module with underlying q = (a : B) \u2022 v"
+    ],
+    "span_generation": [
+      "a0 : J",
+      "ha0 : \u03b4B a0 = 1"
+    ],
+    "not_assumed": [
+      "Surjectivity of f",
+      "Flatness",
+      "Surjectivity of \u03c4"
+    ],
+    "not_claimed": "Span generation does not assert set-theoretic surjectivity of the semilinear divided operator."
+  },
+  "native_carrier_and_action": "Enlarged Hodge module is literally range(tensor Q.subtype) \u2294 J \u2022 top inside the native B \u2297[A] P carrier. Four native tensor instances are retained. Restriction equivalence comes from M1674; divided operator is conjugated through that equivalence without redefining the native target module action.",
+  "scope": {
+    "proved": [
+      "Restriction equivalence from actual enlarged Hodge submodule to target normal-form range",
+      "Coe readback for this equivalence",
+      "Semilinear divided operator on enlarged native submodule",
+      "Ideal action compatibility under h\u03b8",
+      "B-linear span of divided image is top under \u03b4B a0 = 1"
+    ],
+    "remaining_gaps": [
+      "No representability theorem or representing scheme/functor is constructed here.",
+      "No group scheme or p-divisible group realization is constructed; Frobenius/divided-operator notation does not establish such realization.",
+      "Normal-form coordinates, ideal-preserving map, semilinear \u03b4B, automorphism U and normalization witness are supplied, not produced from geometric data.",
+      "No full Vasiu endpoint, geometric extension/descent theorem, or equivalence-of-categories conclusion follows from this file alone."
+    ]
+  },
+  "source_token_audit": {
+    "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedOperatorsOriginalTypeConsumer.lean": [],
+    "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedOperatorsIndependent.lean": [],
+    "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedOperators.lean": []
+  },
+  "axiom_checks": {
+    "normalTensorEnlargedHodgeEquiv": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "normalTensorEnlargedHodgeEquiv_coe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "normalTensorEnlargedDivided": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "normalTensorEnlargedOperators_ideal_action": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "normalTensorEnlargedDivided_span": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+    "matches_all_receipts": true
+  },
+  "historical_failure_scope": "Earlier focused failures and preserved RejectedTheoremKind/TypeCoercionFailure candidates are not certified by this review. Verdict applies only to the three active named files and selected successful receipts."
+}

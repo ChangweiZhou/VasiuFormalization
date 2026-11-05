@@ -1,0 +1,106 @@
+import took 1.53s
+VasiuICM.rootsUnityPowerLiftCarrier.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    Nat →
+      (n : Nat) →
+        [inst_1 : NeZero.{0} n] →
+          (Y : CategoryTheory.Over.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R))) →
+            Quiver.Hom.{u_1, u_1 + 1} Y
+                (VasiuICM.CommGroupSchemeOver.overObj.{u_1} (VasiuICM.rootsUnityCommGroupScheme.{u_1} R n)) →
+              AlgebraicGeometry.Scheme.{u_1}
+'VasiuICM.rootsUnityPowerLiftCarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 718ms
+VasiuICM.rootsUnityPowerLiftCover.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (m n : Nat) →
+      [inst_1 : NeZero.{0} n] →
+        (Y : CategoryTheory.Over.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R))) →
+          (a :
+              Quiver.Hom.{u_1, u_1 + 1} Y
+                (VasiuICM.CommGroupSchemeOver.overObj.{u_1} (VasiuICM.rootsUnityCommGroupScheme.{u_1} R n))) →
+            Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.rootsUnityPowerLiftCarrier.{u_1} R m n Y a)
+              (CategoryTheory.Comma.left.{u_1, 0, u_1, u_1 + 1, 0, u_1 + 1} Y)
+'VasiuICM.rootsUnityPowerLiftCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 685ms
+VasiuICM.rootsUnityPowerLiftOver.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    Nat →
+      (n : Nat) →
+        [inst_1 : NeZero.{0} n] →
+          (Y : CategoryTheory.Over.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R))) →
+            Quiver.Hom.{u_1, u_1 + 1} Y
+                (VasiuICM.CommGroupSchemeOver.overObj.{u_1} (VasiuICM.rootsUnityCommGroupScheme.{u_1} R n)) →
+              CategoryTheory.Over.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R))
+'VasiuICM.rootsUnityPowerLiftOver' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 704ms
+VasiuICM.rootsUnityPowerLiftProjection.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (m n : Nat) →
+      [inst_1 : NeZero.{0} n] →
+        (Y : CategoryTheory.Over.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R))) →
+          (a :
+              Quiver.Hom.{u_1, u_1 + 1} Y
+                (VasiuICM.CommGroupSchemeOver.overObj.{u_1} (VasiuICM.rootsUnityCommGroupScheme.{u_1} R n))) →
+            Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.rootsUnityPowerLiftOver.{u_1} R m n Y a) Y
+'VasiuICM.rootsUnityPowerLiftProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 686ms
+VasiuICM.rootsUnityPowerLiftPoint.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (m n : Nat) →
+      [inst_1 : NeZero.{0} m] →
+        [inst_2 : NeZero.{0} n] →
+          (Y : CategoryTheory.Over.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R))) →
+            (a :
+                Quiver.Hom.{u_1, u_1 + 1} Y
+                  (VasiuICM.CommGroupSchemeOver.overObj.{u_1} (VasiuICM.rootsUnityCommGroupScheme.{u_1} R n))) →
+              Quiver.Hom.{u_1, u_1 + 1} (VasiuICM.rootsUnityPowerLiftOver.{u_1} R m n Y a)
+                (VasiuICM.CommGroupSchemeOver.overObj.{u_1}
+                  (VasiuICM.rootsUnityCommGroupScheme.{u_1} R (HMul.hMul.{0, 0, 0} m n)))
+'VasiuICM.rootsUnityPowerLiftPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 688ms
+VasiuICM.rootsUnityPowerLiftPoint_square.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m n : Nat)
+  [inst_1 : NeZero.{0} m] [inst_2 : NeZero.{0} n]
+  (Y : CategoryTheory.Over.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R)))
+  (a :
+    Quiver.Hom.{u_1, u_1 + 1} Y
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} (VasiuICM.rootsUnityCommGroupScheme.{u_1} R n))),
+  Eq.{u_1 + 1}
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.rootsUnityPowerLiftPoint.{u_1} R m n Y a)
+      (VasiuICM.rootsUnityPowerMapOver.{u_1} R m n))
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.rootsUnityPowerLiftProjection.{u_1} R m n Y a) a)
+'VasiuICM.rootsUnityPowerLiftPoint_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 674ms
+VasiuICM.rootsUnityPowerLiftCover_geometry.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m n : Nat) [NeZero.{0} m]
+  [inst_2 : NeZero.{0} n]
+  (Y : CategoryTheory.Over.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R)))
+  (a :
+    Quiver.Hom.{u_1, u_1 + 1} Y
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} (VasiuICM.rootsUnityCommGroupScheme.{u_1} R n))),
+  And (AlgebraicGeometry.IsFinite.{u_1} (VasiuICM.rootsUnityPowerLiftCover.{u_1} R m n Y a))
+    (And (AlgebraicGeometry.Flat.{u_1} (VasiuICM.rootsUnityPowerLiftCover.{u_1} R m n Y a))
+      (And (AlgebraicGeometry.Surjective.{u_1} (VasiuICM.rootsUnityPowerLiftCover.{u_1} R m n Y a))
+        (AlgebraicGeometry.LocallyOfFinitePresentation.{u_1} (VasiuICM.rootsUnityPowerLiftCover.{u_1} R m n Y a))))
+'VasiuICM.rootsUnityPowerLiftCover_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.05s
+VasiuICM.rootsUnityPowerLiftCover_mem_precoverage.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m n : Nat)
+  [NeZero.{0} m] [inst_2 : NeZero.{0} n]
+  (Y : CategoryTheory.Over.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R)))
+  (a :
+    Quiver.Hom.{u_1, u_1 + 1} Y
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1} (VasiuICM.rootsUnityCommGroupScheme.{u_1} R n))),
+  Membership.mem.{u_1 + 1, u_1 + 1}
+    (CategoryTheory.Precoverage.coverings.{u_1, u_1 + 1}
+      (AlgebraicGeometry.Scheme.precoverage.{u_1}
+        (@AlgebraicGeometry.Flat.{u_1} ⊓ @AlgebraicGeometry.LocallyOfFinitePresentation.{u_1}))
+      (CategoryTheory.Comma.left.{u_1, 0, u_1, u_1 + 1, 0, u_1 + 1} Y))
+    (CategoryTheory.Presieve.singleton.{u_1, u_1 + 1} (VasiuICM.rootsUnityPowerLiftCover.{u_1} R m n Y a))
+'VasiuICM.rootsUnityPowerLiftCover_mem_precoverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.08s
+cumulative profiling times:
+	elaboration 6.29s
+	import 1.53s
+	initialization 28.6ms
+	interpretation 206ms
+	linting 2.52ms
+	parsing 0.765ms
+	typeclass inference 0.907ms

@@ -1,0 +1,12 @@
+import RequestProject.Reuse.RootsOfUnityCoordinateBasisAnyBase
+set_option pp.universes true
+#check @VasiuICM.rootsUnityCoordinateBasisAnyBase
+#print axioms VasiuICM.rootsUnityCoordinateBasisAnyBase
+#check @VasiuICM.rootsUnityCoordinateBasisAnyBase_eq
+#print axioms VasiuICM.rootsUnityCoordinateBasisAnyBase_eq
+#check @VasiuICM.rootsUnityCoordinateBasisAnyBase_apply
+#print axioms VasiuICM.rootsUnityCoordinateBasisAnyBase_apply
+#check @VasiuICM.rootsUnityCoordinateEquivAnyBase
+#print axioms VasiuICM.rootsUnityCoordinateEquivAnyBase
+#check @VasiuICM.rootsUnityCoordinateEquivAnyBase_symm_apply
+#print axioms VasiuICM.rootsUnityCoordinateEquivAnyBase_symm_apply

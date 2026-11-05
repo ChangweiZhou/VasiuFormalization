@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.NormalOriginalSourceTensorHodgeSemilinearTargetExt",
+  "start_utc": "2026-11-05T00:33:25.483549+00:00",
+  "source_sha256": "e98881b76dd7d8538861ca8fdbc338465ad0603ae8e86568d3dbe3155124f1f3",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeSemilinearTargetExt.olean",
+    "RequestProject/Reuse/NormalOriginalSourceTensorHodgeSemilinearTargetExt.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RingHomTensorSemilinearTargetExt": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomTensorSemilinearTargetExt.olean",
+        "bytes": 116200,
+        "sha256": "7c2a975898da76b9f5690b40f255820db237fccddb15b5855a14dbad4ddc1a73"
+      }
+    ],
+    "RequestProject.Reuse.NormalOriginalSourceTensorOperators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorOperators.olean",
+        "bytes": 477376,
+        "sha256": "615e98d5ee3933b267d18a408a169711848e7021159a2d8e0781e8984e5d22c9"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T00:33:27.374153+00:00",
+  "log_sha256": "a801d8f853960d4f02f98672dfb8cbfb3416bbccac45f913be37307c3b4c8c08",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceTensorHodgeSemilinearTargetExt.olean",
+      "bytes": 138280,
+      "sha256": "2727c1af4782456de70b7d854006d2a9e099d6af5ff0b2201346995e1bc2cc97"
+    }
+  ]
+}

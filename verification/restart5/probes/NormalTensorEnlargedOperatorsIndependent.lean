@@ -1,0 +1,12 @@
+import RequestProject.Reuse.NormalTensorEnlargedOperators
+set_option pp.universes true
+#check @VasiuICM.normalTensorEnlargedHodgeEquiv
+#print axioms VasiuICM.normalTensorEnlargedHodgeEquiv
+#check @VasiuICM.normalTensorEnlargedHodgeEquiv_coe
+#print axioms VasiuICM.normalTensorEnlargedHodgeEquiv_coe
+#check @VasiuICM.normalTensorEnlargedDivided
+#print axioms VasiuICM.normalTensorEnlargedDivided
+#check @VasiuICM.normalTensorEnlargedOperators_ideal_action
+#print axioms VasiuICM.normalTensorEnlargedOperators_ideal_action
+#check @VasiuICM.normalTensorEnlargedDivided_span
+#print axioms VasiuICM.normalTensorEnlargedDivided_span

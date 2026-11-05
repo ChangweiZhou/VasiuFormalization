@@ -1,0 +1,345 @@
+{
+  "milestone": "M1670",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedJacobson.lean",
+  "source_sha256": "e82b28b2634af406ea40f25ae4ad9e6f19447226c83804c7b8a6896df9b5b3a6",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedJacobson.json",
+      "receipt_sha256": "13180c9bdf691da2e143bbd79021a7a5a3b0ef97939add02e3399ee91d513c85",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedJacobson.lean",
+      "source_sha256": "e82b28b2634af406ea40f25ae4ad9e6f19447226c83804c7b8a6896df9b5b3a6",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedJacobson.log",
+      "log_sha256": "bf76e746a0653c4f511c34c9c5563716f45f258c95602bacaded718c5ad005e6",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T23:32:57.924444+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedJacobson.olean",
+          "bytes": 510912,
+          "sha256": "09de90e6633ae6ea6b5947eb37a96a5de2afa7e7fee18136a2c2846916207b2f"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WittCharPRestrictedDividedFrobenius": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedDividedFrobenius.olean",
+            "bytes": 661080,
+            "sha256": "428371c0761416daec627bb4cb03fabae86f929904cb52735b95d93144448980"
+          }
+        ],
+        "RequestProject.Reuse.WittSectionRestrictedInverse": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittSectionRestrictedInverse.olean",
+            "bytes": 154224,
+            "sha256": "890496d58ccb0597005cac52cdced672da1c2029d4751db0f095096c39540459"
+          }
+        ],
+        "Mathlib.RingTheory.WittVector.DiscreteValuationRing": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.ilean",
+            "bytes": 14688,
+            "sha256": "7a9420c62aa49d684b4edaa73f0b751fae47170bf37f09ce80d09c0814354adb"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.ilean.hash",
+            "bytes": 16,
+            "sha256": "2c6a3717bbee1986865cd2a6c0f95a2f830f1346755a3dd81a3056b2604e49cd"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.ir",
+            "bytes": 28128,
+            "sha256": "292a52d65ae1d8d301ec910ad91a562b99e759626a9822b9e8109c792374b288"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.ir.hash",
+            "bytes": 16,
+            "sha256": "4107908d94f0aacd767efcdb968a56c51038589df94e6494d953c18fdb29ea93"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.olean",
+            "bytes": 132280,
+            "sha256": "5f140e7aee50a679629be9bb7aad14297de31b1a5aa349cd9dcfba10c5f0e534"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.olean.hash",
+            "bytes": 16,
+            "sha256": "af5b2bb9ea7c2f038fb120aa9d88e296233339cd75f451959e847f89c4f7936c"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.olean.private",
+            "bytes": 401952,
+            "sha256": "ee7c48a627010211daca0b66a419e752012b009b4c9a2f20760b674eed03b730"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.olean.private.hash",
+            "bytes": 16,
+            "sha256": "f6d1ccb8dff3455dfe6ae6885ee8e9db8f5da553b523f3ef531d76ceb5d82c0d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.olean.server",
+            "bytes": 6096,
+            "sha256": "d7838493b92184ce53f0d60431159451f0e972380615903a786d8b70220d9c4d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.olean.server.hash",
+            "bytes": 16,
+            "sha256": "6a3c1a53235b46cdd5369cb282d9fec76e1132a063ee65d0832d6407245432df"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.trace",
+            "bytes": 247,
+            "sha256": "f78bce61b1f54bf7c0675872882244ee88e173dd6b93a14049e28e4de26de64a"
+          }
+        ],
+        "Mathlib.RingTheory.Jacobson.Ideal": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.ilean",
+            "bytes": 48306,
+            "sha256": "60eb280ca016eb0b7c4c14753e967b902db6e9303ed50e2cf221fe63c8a9f008"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.ilean.hash",
+            "bytes": 16,
+            "sha256": "ca4bed59abc4bd2fd90c89f61438de7f74fb347659059ff41962ceddbc9d9e90"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.ir",
+            "bytes": 3056,
+            "sha256": "42c9fb5086ebdc7770eaa032ea3a18d98c7bedbbd0a276620802181db6f8be31"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.ir.hash",
+            "bytes": 16,
+            "sha256": "44d30fff13013cb74c73348a1926dd17ec2210bf34e040f7019b97399a037bf8"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.olean",
+            "bytes": 137352,
+            "sha256": "517225f2a77d515a48a50c084863f277c9e623efa4e99a1d2160b63e51966f09"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.olean.hash",
+            "bytes": 16,
+            "sha256": "295cf4bca62254078a6ed544e9264229e9c5a0ac12999b532db887e2f3d690d3"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.olean.private",
+            "bytes": 659488,
+            "sha256": "75d7d998c5ba121dfb5d1e19676988cd586aec0f09be4dd3d45bfb423782d5e3"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.olean.private.hash",
+            "bytes": 16,
+            "sha256": "3a0c334d40e07f58aca51ea82cd89bd1a027428bf5c3901c0269e2eeb960b697"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.olean.server",
+            "bytes": 14224,
+            "sha256": "3d6506589662216fc7f21c3fa8c8f34fbfb0c83ca9df1378f61e1fbf0ff8250d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.olean.server.hash",
+            "bytes": 16,
+            "sha256": "171aaebb1f08b11ce125100119697f440538e4e4b16bcf1c12eb77e748a27ae1"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.trace",
+            "bytes": 247,
+            "sha256": "91a6f660fb975eabf93a0a900d10391062065bd0bde878361db9c38f36407a67"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedJacobson.olean",
+        "RequestProject/Reuse/WittCharPRestrictedJacobson.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-jacobson-independent-20261104T233257Z.json",
+      "receipt_sha256": "ca37e336a3ed68c16bd93416e72eeb72f1d5406ec25379aeb0232bc686d445db",
+      "source": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedJacobsonIndependent.lean",
+      "source_sha256": "10c4c6cecc28c8a54d20b21e9bc7b5d04d6e96685129a5ca99fe926708ac70aa",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-jacobson-independent-20261104T233257Z.log",
+      "log_sha256": "e14144e64851421bd85271a96d3fe7ec2ee5a1f20736e3495859f8e6009c13e1",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T23:33:01.766452+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedJacobsonIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-jacobson-original-consumer-20261104T233301Z.json",
+      "receipt_sha256": "10ed5dbad7601d8ec1400b81d70f418654a911fe184bd638aa95e649b2f09a69",
+      "source": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedJacobsonOriginalTypeConsumer.lean",
+      "source_sha256": "a25df8040930a142ca84811164f7e6b68ba8f5d790c0cbe7c65ef88f0531f3b7",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-jacobson-original-consumer-20261104T233301Z.log",
+      "log_sha256": "a2b81bbc21088c5e8551c747a14504948351dbfa013044bbf1b6e1f6fa4844f9",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T23:33:04.124908+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedJacobsonOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.wittCharPRestricted_isUnit_iff_head",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestricted_prime_mem_kernel",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestricted_kernel_le_jacobson",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestricted_kernel_prime_join",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestricted_kernel_prime_le_jacobson",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedJacobsonIndependent.lean",
+  "probe_sha256": "10c4c6cecc28c8a54d20b21e9bc7b5d04d6e96685129a5ca99fe926708ac70aa",
+  "consumer": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedJacobsonOriginalTypeConsumer.lean",
+  "consumer_sha256": "a25df8040930a142ca84811164f7e6b68ba8f5d790c0cbe7c65ef88f0531f3b7",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Five complete original signatures: native head-unit iff, p in actual head kernel, kernel Jacobson containment, join with span(p) equal to kernel, and join Jacobson containment.",
+  "inputs": "Prime p, characteristic-p commutative A, independent perfect characteristic-p residue field k, surjective residue rho with nilpotent kernel bound. No p-regularity, locality, or perfection of A premise.",
+  "unit_criterion": "Forward maps native units through actual constantCoeff. Reverse constructs the full-Witt unit using WittVector.mkUnit from the head unit, then applies existing restricted inverse closure with the produced residue section and its proved splitting. No alternate ring or supplied inverse closure.",
+  "jacobson": "For z in actual zero-head kernel and every native restricted y, head(z*y+1)=1. The proved unit criterion and Ideal.mem_jacobson_bot imply I <= Ring.jacobson B.",
+  "prime_join": "map_natCast and CharP A p give p in I, hence span{p} <= I and I join span{p}=I. This is not a claim that p=0 in the Witt subring or that I is principal.",
+  "universe_axioms": "Five public declarations, two independent universes, exactly propext/Classical.choice/Quot.sound; no private declarations.",
+  "worker_audit": {
+    "path": "/tmp/vasiu-arithmetic-base/M1670_RESTRICTED_JACOBSON_AUDIT_WORKER.json",
+    "sha256": "a3d42e3c78542a79bb0ab1b8093f8fcb24bea50c04a5565684f97a38b7eabb29",
+    "artifact_hashes_verified": true,
+    "dependencies_verified": {
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedDividedFrobenius.lean": {
+        "exists": true,
+        "sha256": "ea96cedd1947a4b645aee3200e3d7019c8623281d9ab4b7299a96c4dceaa99dd"
+      },
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedDividedFrobenius.olean": {
+        "exists": true,
+        "sha256": "428371c0761416daec627bb4cb03fabae86f929904cb52735b95d93144448980"
+      },
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittSectionRestrictedInverse.lean": {
+        "exists": true,
+        "sha256": "b1b83fa700c6ac743b5d796c0dc10cd5b03d971faf4a4c9ef77644b946b124d6"
+      },
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittSectionRestrictedInverse.olean": {
+        "exists": true,
+        "sha256": "890496d58ccb0597005cac52cdced672da1c2029d4751db0f095096c39540459"
+      },
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/Mathlib/RingTheory/WittVector/DiscreteValuationRing.lean": {
+        "exists": true,
+        "sha256": "433f92e2cd5bc2dcef5b61b414b60d293ad0a1c4cf11605116602902bbac4474"
+      },
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/DiscreteValuationRing.olean": {
+        "exists": true,
+        "sha256": "5f140e7aee50a679629be9bb7aad14297de31b1a5aa349cd9dcfba10c5f0e534"
+      },
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/Mathlib/RingTheory/Jacobson/Ideal.lean": {
+        "exists": true,
+        "sha256": "0e1c2d86ba8bd1c301d2cc2ffda601135cb0b0b81267fb139c2f60c6ae63b987"
+      },
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Jacobson/Ideal.olean": {
+        "exists": true,
+        "sha256": "517225f2a77d515a48a50c084863f277c9e623efa4e99a1d2160b63e51966f09"
+      }
+    },
+    "historical_status": "UNCOMPILED draft audit retained; fresh terminal receipts establish acceptance."
+  },
+  "official_dependencies": "Installed direct Mathlib DiscreteValuationRing and Jacobson.Ideal source/olean hashes match worker inventory; receipt-listed dependency artifacts also verified. No compiler/build/restoration performed, and no additional archive-provenance claim.",
+  "stdout": {
+    "path": "/tmp/witt-char-p-restricted-jacobson.stdout",
+    "sha256": "acdcd72f63c3cd318c50ebbb4152846cfd2b69a6aa95b1f53092c1e7225016aa"
+  },
+  "boundary": "Characteristic-p restricted Witt unit/Jacobson results only. No mixed-characteristic extension, Frobenius-mod-p frame axiom, display or BT realization claim.",
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Three fresh source-bound terminal-zero receipts; production/TA equality, full unchanged consumer, all source/log/compiler/output/receipt-listed direct dependency hashes verified. No compilation or source edits."
+}

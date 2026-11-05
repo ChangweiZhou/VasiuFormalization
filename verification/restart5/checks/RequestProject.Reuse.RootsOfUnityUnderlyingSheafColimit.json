@@ -1,0 +1,214 @@
+{
+  "module": "RequestProject.Reuse.RootsOfUnityUnderlyingSheafColimit",
+  "start_utc": "2026-11-04T20:27:12.188621+00:00",
+  "source_sha256": "211f65bb9b5887f7f484a5bc5272821e1c71ff068ed1f6baf12ab11fb7b043fa",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityUnderlyingSheafColimit.olean",
+    "RequestProject/Reuse/RootsOfUnityUnderlyingSheafColimit.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RootsOfUnityPrimePowerSheafDiagram": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPrimePowerSheafDiagram.olean",
+        "bytes": 280120,
+        "sha256": "9bb73d3da9dfe642e81c3b4cc6cdbf081a47571685e4d6b9854ede9fcd02bd11"
+      }
+    ],
+    "Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Types": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Types.ilean",
+        "bytes": 1036,
+        "sha256": "983e4c45ec76cecf54cd857131a3f018611de7a70709b8322c679d2675496ded"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Types.ilean.hash",
+        "bytes": 16,
+        "sha256": "d3b0be392765d48643f8478b3d460b1383413edd3fcc0847ec02af43714d1ff1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Types.ir",
+        "bytes": 1320,
+        "sha256": "8d81ccb2cabcd74a59a83bf2e2bc041bbddedf51685cce294e952d056a55adb3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Types.ir.hash",
+        "bytes": 16,
+        "sha256": "29171e29806cc4ca4506961a2448711a2c086f35d0fc3e44200182cdec720d97"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Types.olean",
+        "bytes": 38984,
+        "sha256": "f6604be8d3ca93e9e760a61a7310ad1f1ddcecff1e47ef793392e79683f3ccf6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Types.olean.hash",
+        "bytes": 16,
+        "sha256": "6e0227daed3e3b819102ad6d13240371de44d6b893e08dc89944a79eac02502f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Types.olean.private",
+        "bytes": 4080,
+        "sha256": "d15498efa6a28545f0dbd9885619b3b77e248a7062dc1fdad1923a3649b61e63"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Types.olean.private.hash",
+        "bytes": 16,
+        "sha256": "7cbec9847dc7cbce99f049c59d3de5c87401e74f0d70473d3a30d504622b521e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Types.olean.server",
+        "bytes": 2824,
+        "sha256": "032bdac3c31a91128bc57769e367d3236ba63b845b5858836b588377a4e572a8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Types.olean.server.hash",
+        "bytes": 16,
+        "sha256": "01c6e1179680f411c1cd1da327264e3de178c36052191a981da66c74e5503411"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Types.trace",
+        "bytes": 247,
+        "sha256": "698c399870d88107a2664fb6188de8ceda98118ed4245658827b621dc8017d13"
+      }
+    ],
+    "Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Sheaf.ilean",
+        "bytes": 12699,
+        "sha256": "3cdfa9b9b28e3876ea45f1137057dca5468df33435d675747cc7efeed1284215"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Sheaf.ilean.hash",
+        "bytes": 16,
+        "sha256": "e59198d0dceb291d4796272eca5c3312859f6e8f470edb183aa8526e257d5567"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Sheaf.ir",
+        "bytes": 1744,
+        "sha256": "25305dc366e8f8ffbf3b812e93fe2c1d5ed83fffd6b3fece05aeb12fcb2b8bb5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Sheaf.ir.hash",
+        "bytes": 16,
+        "sha256": "a0141c09913511c1f74326b2bc9451f3a0b7e939623494f629edf29610480ebf"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Sheaf.olean",
+        "bytes": 67688,
+        "sha256": "7e8012c5e6223401de5d1435eecc703f07b79f2afd5c506fd032e1dbfe7a58b7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Sheaf.olean.hash",
+        "bytes": 16,
+        "sha256": "87ddd5df7d3ec96927f2d80cba028fd7a83f57739dcac16f5d67537e4d72be6f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Sheaf.olean.private",
+        "bytes": 34712,
+        "sha256": "a4ef862e719d4ac22ef4bae1bdaa31f31608746af94c21b6bb7c37ce97e4bcd0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Sheaf.olean.private.hash",
+        "bytes": 16,
+        "sha256": "1f151ba7d4a1ad9b87bcee34684a9f06417da0b6f9e4e27a06c5e30e4b10177e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Sheaf.olean.server",
+        "bytes": 4248,
+        "sha256": "86df4cdbec357922c26a67e1d8a8a64b0a24ec6259688329cc65142bc7861ab1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Sheaf.olean.server.hash",
+        "bytes": 16,
+        "sha256": "500d2eb1164a8e36cfe8d528612a877c5a931309ace5bb1d32902c73239043c1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Abelian/GrothendieckAxioms/Sheaf.trace",
+        "bytes": 247,
+        "sha256": "e85e9a6299e8a65072bcc3a8d16f08f2364078bf8e952506044b776f89b5f44d"
+      }
+    ],
+    "Mathlib.CategoryTheory.Monoidal.Cartesian.FunctorCategory": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Cartesian/FunctorCategory.ilean",
+        "bytes": 30075,
+        "sha256": "3e0c5c2f2fa247474954381578d65a20c8c190c40c68e5be994cab91a9fb88b2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Cartesian/FunctorCategory.ilean.hash",
+        "bytes": 16,
+        "sha256": "cca1ac49cd4e30fba807e5c7a1530e8d8cd92daf50addc2e49bf9a72d63dd384"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Cartesian/FunctorCategory.ir",
+        "bytes": 59832,
+        "sha256": "fe73ca15205763242d79551d62c75d6b79dd0ac30fdeef0f4e488f6cd2d560ee"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Cartesian/FunctorCategory.ir.hash",
+        "bytes": 16,
+        "sha256": "4030ca144487158dd90cab29ca78c4a572c2cc7553ecc3f2877f32e0b69ebfcc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Cartesian/FunctorCategory.olean",
+        "bytes": 312224,
+        "sha256": "0dad27865ef2d946a8cd965b6e6091819412e86845d6ea52212046a28f957077"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Cartesian/FunctorCategory.olean.hash",
+        "bytes": 16,
+        "sha256": "716de917a6f35d87687640632cafca160c8d7dc728460fc92f0333e64a0c61cc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Cartesian/FunctorCategory.olean.private",
+        "bytes": 252688,
+        "sha256": "d2aa061c51b8ff2af06771525a82ae137767e0ef3bac5cd4e281bf7f24a1d9fa"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Cartesian/FunctorCategory.olean.private.hash",
+        "bytes": 16,
+        "sha256": "4193bd5c3b2e54b804a487f0b39c32a061d81c019decec0552cf74df07a29cb6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Cartesian/FunctorCategory.olean.server",
+        "bytes": 10976,
+        "sha256": "10e98541ebfaa54a2fcf0f2f2ec1385989fb9034229872c56b2983ad39dd86b4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Cartesian/FunctorCategory.olean.server.hash",
+        "bytes": 16,
+        "sha256": "f1215e329765e27cf3cf6658582fc1a62c16ddedbec474f32f3c42a4f779508f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Monoidal/Cartesian/FunctorCategory.trace",
+        "bytes": 247,
+        "sha256": "5b61b5082f28409929d973cc1646c2e8bb7931de5036fddca7b38ed62d8fdb85"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T20:27:18.413115+00:00",
+  "log_sha256": "dc68d66f4e23c894248e928bc29cb7c08d69bcc87c0a9f3519990c228aac0da9",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityUnderlyingSheafColimit.olean",
+      "bytes": 170088,
+      "sha256": "0a4b45115ecf1a3675944b2a37d94e1b135e8302fb2a45566e0a47c6b34c9f45"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "module": "RequestProject.Reuse.RootsOfUnityGroupScheme",
+  "start_utc": "2026-11-04T17:25:34.589988+00:00",
+  "source_sha256": "8ed206af7ec819244bab5e0adbd3429d1fe5ea901069dfc75ef3c3df4ab65445",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityGroupScheme.olean",
+    "RequestProject/Reuse/RootsOfUnityGroupScheme.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RootsOfUnityAffineGeometry": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityAffineGeometry.olean",
+        "bytes": 222280,
+        "sha256": "5bc45b6d2aafcbec676f5ebe3bb99ce524370f84b3539cd0f7ead6c8e04b03c5"
+      }
+    ],
+    "RequestProject.Reuse.RelativeAffineGlobalSectionsEquiv": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RelativeAffineGlobalSectionsEquiv.olean",
+        "bytes": 265208,
+        "sha256": "6f1b58a47e4ce35b5454072c86e5479a501c0bec4c470ff8913881e3a2193742"
+      }
+    ],
+    "RequestProject.Crystalline.GroupSchemeOver": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Crystalline/GroupSchemeOver.olean",
+        "bytes": 700584,
+        "sha256": "6bf4dbd6aeef753009649f158daab3641de5e4212a49a462c3402a1370b658ff"
+      }
+    ],
+    "Mathlib.RingTheory.RootsOfUnity.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RootsOfUnity/Basic.ilean",
+        "bytes": 40230,
+        "sha256": "76bdfee689bdeb9ac6ad01ed53e8789e4b2cf0b758d958546eb36c9aefd5ae0f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RootsOfUnity/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "66cc65145f83c8582f79b4240cbaff14f667749f14f8ea005b5fb230fed43043"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RootsOfUnity/Basic.ir",
+        "bytes": 15680,
+        "sha256": "c648fc17f09f874dcb09b1c8864e4c76b8577be905d53ff5daba0b17e2b3d60b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RootsOfUnity/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "8c4a5552469ab644fb88fc047beb599ff62243d8b9c2a26cd2ca2d89855fcfd1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RootsOfUnity/Basic.olean",
+        "bytes": 387856,
+        "sha256": "5871d4b9349175e39888991aa30936371c749b53ce8d4292d0154b94980cd7c5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RootsOfUnity/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "7a4ff0e30642afac84e4047f7205be654f0452a19601139eb5012150bd09b3e2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RootsOfUnity/Basic.olean.private",
+        "bytes": 310720,
+        "sha256": "990ee1b1663435d89d484712703ecd1dcce7fd9ebd8b59822d8a1a2f8b70b0c8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RootsOfUnity/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "c4536fd356c31fe282e71a0d3d6e327f30dabccac4436a96b9fdfcc98b7a2c5c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RootsOfUnity/Basic.olean.server",
+        "bytes": 14320,
+        "sha256": "673dc82bd66fea7f9ffd29bae23bd59041f9668ebc53b31bed793c3775eb7af2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RootsOfUnity/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "3c89f73fb85f10ed9c0c4cb21ab1057a78d7d4a630b5b0610193ad989059bc36"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/RootsOfUnity/Basic.trace",
+        "bytes": 247,
+        "sha256": "49748ed03bd2ec643904a9d0da2fa108f2dac00d18c00e12693309f1dab196e0"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T17:25:37.679101+00:00",
+  "log_sha256": "30a3a8d1d6b3f3523703957ac1836e7d6e6902e9de34ab8c67fd54a07c393315",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityGroupScheme.olean",
+      "bytes": 314416,
+      "sha256": "664958593f11a4004b6e02e9535fac93e16ee3c3f765517f7302f10b3661c9f1"
+    }
+  ]
+}

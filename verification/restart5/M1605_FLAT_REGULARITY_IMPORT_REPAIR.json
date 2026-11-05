@@ -1,0 +1,12 @@
+{
+  "utc": "2026-11-04T16:07:48.335614+00:00",
+  "status": "named exit1 unknown Module.Flat.isSMulRegular_of_isRegular; no acceptance, failure-only sorryAx quarantined",
+  "old_source_sha256": "3fb07b74bc9c500fef402ff61587ce22f4813aac6c2db8038647c88c395f289d",
+  "repair_source_sha256": "aa7c2fbaf90a820a4f3da369ad5151a931565111a707c96f63b19f5b1a65ed94",
+  "edit": "prepend import Mathlib.RingTheory.Flat.TorsionFree only; entire prior source bytes retained unchanged after import",
+  "repair_execution": "unexecuted",
+  "donor": "Mathlib/RingTheory/Flat/TorsionFree.lean line51",
+  "consumer_changed": false,
+  "caps_changed": false,
+  "accepted": "M1604/cache560"
+}

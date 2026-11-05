@@ -1,0 +1,175 @@
+{
+  "milestone": "M1657",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityCoordinateBasisAnyBase.lean",
+  "source_sha256": "8b089dc4a3674bf2b519a9636a9ea752d90f5583937af3728b4394c0a394f061",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityCoordinateBasisAnyBase.json",
+      "receipt_sha256": "f40b71823f361d75e1acf04d358d34040221219c19bdec768397c7f2f877c342",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityCoordinateBasisAnyBase.lean",
+      "source_sha256": "8b089dc4a3674bf2b519a9636a9ea752d90f5583937af3728b4394c0a394f061",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityCoordinateBasisAnyBase.log",
+      "log_sha256": "7b9bb94b57849ab2f263f2d7fb9096bf59fc715ecb82ed3635ba5c035df18fdb",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T22:18:51.401627+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityCoordinateBasisAnyBase.olean",
+          "bytes": 115368,
+          "sha256": "d8752e6063d825bf0c63985639265ec222c37ebc6b81c02c626c77a7408aafe5"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityCoordinateBasis": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityCoordinateBasis.olean",
+            "bytes": 105032,
+            "sha256": "0b3d0de1a8477708cc832d9fbbf33c7db7170bf774b22e4e733fa774252d139c"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityCoordinateBasisAnyBase.olean",
+        "RequestProject/Reuse/RootsOfUnityCoordinateBasisAnyBase.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-coordinate-basis-any-base-independent-20261104T221851Z.json",
+      "receipt_sha256": "c12f76ec91c2276c5238e1d28cdb009914292725ef7e9b5fed1f2d9820244e32",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityCoordinateBasisAnyBaseIndependent.lean",
+      "source_sha256": "35b66a6358fa45d53e3cc62fc33975f5fa3f3642f2ac7095797632f0d1282189",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-coordinate-basis-any-base-independent-20261104T221851Z.log",
+      "log_sha256": "fac740a92a6753a8ebf1a92f2d28a9d00ab33ce796fe1595af627c5aeacece44",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T22:18:54.129406+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityCoordinateBasisAnyBaseIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-coordinate-basis-any-base-original-consumer-20261104T221854Z.json",
+      "receipt_sha256": "3ccf71b9998b00036222261394f554ad8a797ca5c6a9c8e510394ef16a62eb17",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityCoordinateBasisAnyBaseOriginalTypeConsumer.lean",
+      "source_sha256": "3c9954fb64548e102d00aa87053896c1a88e6aa9c1371a9e2e273089d90dbee9",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-coordinate-basis-any-base-original-consumer-20261104T221854Z.log",
+      "log_sha256": "abe5c41ec8b3f8b31147693d7cbf800f0b231ad7b999d085d1118617fad3f178",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T22:18:56.156261+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityCoordinateBasisAnyBaseOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityCoordinateBasisAnyBase",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityCoordinateBasisAnyBase_eq",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityCoordinateBasisAnyBase_apply",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityCoordinateEquivAnyBase",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityCoordinateEquivAnyBase_symm_apply",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityCoordinateBasisAnyBaseIndependent.lean",
+  "probe_sha256": "35b66a6358fa45d53e3cc62fc33975f5fa3f3642f2ac7095797632f0d1282189",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityCoordinateBasisAnyBaseOriginalTypeConsumer.lean",
+  "consumer_sha256": "3c9954fb64548e102d00aa87053896c1a88e6aa9c1371a9e2e273089d90dbee9",
+  "consumer_unchanged": true,
+  "consumer_coverage": "All five original full interfaces: Fin n basis, equality to earlier basis over nontrivial R, literal root powers, native R-linear coefficient equivalence and inverse sum.",
+  "inputs": "Arbitrary commutative R at arbitrary u and nonzero natural n. Nontrivial R appears only in the comparison theorem with the prior nontrivial-base basis.",
+  "basis": "Classical split on Nontrivial R. Nontrivial branch is exactly rootsUnityCoordinateBasis R n; otherwise derive Subsingleton R and construct Basis.ofRepr from Module.subsingletonEquiv on the actual rootsUnityAlgebra. No alternate algebra or scalar action.",
+  "root_formula": "Nontrivial branch uses the checked original root-power formula; subsingleton branch proves the same literal formula by uniqueness in the actual algebra.",
+  "coordinates": "Basis.equivFun gives the actual R-linear equivalence to Fin n coefficients. Its inverse is exactly the finite sum of coefficients acting on AdjoinRoot.root(X^n-1)^i, via equivFun_symm_apply and the same basis-vector formula.",
+  "zero_ring_boundary": "A Fin n-indexed basis and coefficient equivalence are valid for the zero ring. No numerical finrank=n or positive dimension assertion is made; this does not extend the prior numerical finrank theorem to trivial bases.",
+  "universe_axioms": "Five public declarations independently checked at arbitrary common u with exactly propext/Classical.choice/Quot.sound; no private declarations.",
+  "scope": "Literal coordinate basis and evaluation inverse over every commutative base, not a scheme-height, rank-invariant or group-realization claim.",
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Three fresh source-bound terminal-zero receipts; production/TA equality, unchanged full consumer and all source/log/compiler/output/receipt-listed direct dependency hashes verified. No compilation or source edits."
+}

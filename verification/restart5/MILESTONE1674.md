@@ -1,0 +1,3 @@
+# M1674 — Enlarged tensor Hodge module
+
+For an arbitrary ideal-preserving ring map, the actual tensor image of the original normal Hodge submodule plus the target ideal times the ambient module is exactly the target normal Hodge submodule under the existing tensor equivalence. Assumes the original normal coordinates e, hQ and ideal preservation hIJ; no surjectivity or exact ideal-comap equality. Both full statements retain five independent universes and native tensor actions. Named build, independent standard-axiom probe and full-type consumers passed. No F/F1 extension, representability, general group realization or purity conclusion.

@@ -1,0 +1,19 @@
+import took 1.23s
+VasiuICM.ringHomTensorSemilinearTarget_ext_tmul_one.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (A : Type u_1) (B : Type u_2) [inst : CommRing.{u_1} A] [inst_1 : CommRing.{u_2} B]
+  (f : RingHom.{u_1, u_2} A B) (P : Type u_4) [inst_2 : AddCommGroup.{u_4} P] [inst_3 : Module.{u_1, u_4} A P]
+  (C : Type u_3) [inst_4 : CommRing.{u_3} C] (N : Type u_5) [inst_5 : AddCommGroup.{u_5} N]
+  [inst_6 : Module.{u_3, u_5} C N] (τ : RingHom.{u_2, u_3} B C)
+  (d1 d2 : LinearMap.{u_2, u_3, max u_4 u_2, u_5} τ (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_4} A B f P) N),
+  (∀ (v : P),
+      Eq.{u_5 + 1} (d1 (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_4} A B f P 1 v))
+        (d2 (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_4} A B f P 1 v))) →
+    Eq.{max (max (u_2 + 1) (u_5 + 1)) (u_4 + 1)} d1 d2
+'VasiuICM.ringHomTensorSemilinearTarget_ext_tmul_one' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 37.7ms
+	import 1.23s
+	initialization 28.2ms
+	interpretation 127ms
+	linting 0.425ms
+	parsing 0.109ms

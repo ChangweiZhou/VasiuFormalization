@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T16:10:30.781533+00:00",
+  "status": "checked-local; actual full-S isogeny cokernel; post-publication cutoff",
+  "parent_milestone": 1604,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.WittFinTwoBreuilIsogenyCokernel"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFinTwoBreuilIsogenyCokernel.lean",
+      "original_sha256": "aa7c2fbaf90a820a4f3da369ad5151a931565111a707c96f63b19f5b1a65ed94"
+    },
+    {
+      "path": "verification/restart5/M1605_FLAT_REGULARITY_IMPORT_REPAIR.json",
+      "original_sha256": "b6075c56796018dec30f26abe4bcd4e5e26259a2ecca5ad34bd5510c6899711a"
+    },
+    {
+      "path": "verification/restart5/M1605_WITT_ISOGENY_COKERNEL_REVIEW.json",
+      "original_sha256": "2bd6ca2b3529325ab479bd5716554c6b422e3ab82906adf31ea9041cef865cd5"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1605.md",
+      "original_sha256": "5af0776e29778dcdab054b6265cffdfb36c1beb7b5b65f591b73f919dcb39eb1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoBreuilIsogenyCokernel.json",
+      "original_sha256": "43b293de6784f789dabc77e7844a22250ff1dc45693eafc83b70fcdd13ff98cd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFinTwoBreuilIsogenyCokernel.log",
+      "original_sha256": "ccca9fbb160c62a44ae0adfceb8d22b5ba604d1cfb7d52b56055993b38c70987"
+    },
+    {
+      "path": "verification/restart5/checks/witt-fin-two-breuil-isogeny-cokernel-independent-20261104T160910Z.json",
+      "original_sha256": "412f3ca7e838d032c7573e94010cbb5f707f9642dd2bbe0f19932bf58e145084"
+    },
+    {
+      "path": "verification/restart5/checks/witt-fin-two-breuil-isogeny-cokernel-independent-20261104T160910Z.log",
+      "original_sha256": "5e09382fd57cb62c3ff4184b219edec20ae2230b683b806c9cb436bfeb1ef740"
+    },
+    {
+      "path": "verification/restart5/checks/witt-fin-two-breuil-isogeny-cokernel-original-consumer-20261104T160912Z.json",
+      "original_sha256": "6ccabfc028d0d1638fc70a1dff069be4cb96c18a751be0af57143d041b8d346e"
+    },
+    {
+      "path": "verification/restart5/checks/witt-fin-two-breuil-isogeny-cokernel-original-consumer-20261104T160912Z.log",
+      "original_sha256": "dd7e4fe271fcb59df2291ff2ffa06c535b0dbd07700cd9f6142c2c4a254b4c0c"
+    },
+    {
+      "path": "verification/restart5/probes/WittFinTwoBreuilIsogenyCokernelIndependent.lean",
+      "original_sha256": "2f5f454a3d02000df24cb1c38ec4b49bc2ba87a2d43e8e184946ae655fc6fce9"
+    },
+    {
+      "path": "verification/restart5/probes/WittFinTwoBreuilIsogenyCokernelOriginalTypeConsumer.lean",
+      "original_sha256": "07d9f2a0483aec9e8ced8986e4ee1be3a58529f8b9fc5d5de952339db3a687d1"
+    }
+  ]
+}

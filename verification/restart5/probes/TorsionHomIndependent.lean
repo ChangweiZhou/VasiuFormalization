@@ -1,0 +1,18 @@
+import RequestProject.Crystalline.TorsionHom
+set_option pp.universes true
+#check @VasiuICM.CommGroupSchemeOver.torsionInclOver
+#print axioms VasiuICM.CommGroupSchemeOver.torsionInclOver
+#check @VasiuICM.CommGroupSchemeOver.torsionInclOver_left
+#print axioms VasiuICM.CommGroupSchemeOver.torsionInclOver_left
+#check @VasiuICM.CommGroupSchemeOver.isMonHom_torsionInclOver
+#print axioms VasiuICM.CommGroupSchemeOver.isMonHom_torsionInclOver
+#check @VasiuICM.CommGroupSchemeOver.torsion_mulByN_comp_torsionIncl
+#print axioms VasiuICM.CommGroupSchemeOver.torsion_mulByN_comp_torsionIncl
+#check @VasiuICM.CommGroupSchemeOver.torsion_one_comp_torsionIncl
+#print axioms VasiuICM.CommGroupSchemeOver.torsion_one_comp_torsionIncl
+#check @VasiuICM.CommGroupSchemeOver.isSplitMono_one
+#print axioms VasiuICM.CommGroupSchemeOver.isSplitMono_one
+#check @VasiuICM.CommGroupSchemeOver.mono_torsionIncl
+#print axioms VasiuICM.CommGroupSchemeOver.mono_torsionIncl
+#check @VasiuICM.CommGroupSchemeOver.torsion_mulByN_self
+#print axioms VasiuICM.CommGroupSchemeOver.torsion_mulByN_self

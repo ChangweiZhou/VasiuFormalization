@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.NormalTensorEnlargedAdditiveTargetCoherence",
+  "start_utc": "2026-11-05T00:31:50.011276+00:00",
+  "source_sha256": "da9d233612cbe7d01898b9a63dac05ccc2f4d8b7ce9a4e39c014ba5dc25cbe30",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedAdditiveTargetCoherence.olean",
+    "RequestProject/Reuse/NormalTensorEnlargedAdditiveTargetCoherence.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.NormalTensorEnlargedAdditiveTargetMap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedAdditiveTargetMap.olean",
+        "bytes": 503256,
+        "sha256": "34622e5afdb05bb4aacd8bd4d5e8a1b809154faac038039e9e01ad2db456f1eb"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T00:31:54.504525+00:00",
+  "log_sha256": "9214304c14326ec9c3565b82a9f24c24620984c0972e8e79e4480c364a45d3c3",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedAdditiveTargetCoherence.olean",
+      "bytes": 458144,
+      "sha256": "9254f0591e842a7f1c34e1f443023ae49978159851bee6465f70242991cfe55c"
+    }
+  ]
+}

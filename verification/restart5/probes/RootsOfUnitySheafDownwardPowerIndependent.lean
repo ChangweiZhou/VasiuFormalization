@@ -1,0 +1,8 @@
+import RequestProject.Reuse.RootsOfUnitySheafDownwardPower
+set_option pp.universes true
+#check VasiuICM.rootsUnityPrimePowerSheafDown_underlying_epi
+#print axioms VasiuICM.rootsUnityPrimePowerSheafDown_underlying_epi
+#check VasiuICM.rootsUnityPrimePowerSheafDown_epi
+#print axioms VasiuICM.rootsUnityPrimePowerSheafDown_epi
+#check VasiuICM.rootsUnityPrimePowerSheafDown_comp_transition
+#print axioms VasiuICM.rootsUnityPrimePowerSheafDown_comp_transition

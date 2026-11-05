@@ -1,0 +1,330 @@
+{
+  "milestone": "M1631",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPowerSheafificationEpi.lean",
+  "source_sha256": "3328f6b100f6e0d6521e35a57222374c30b7f1630846336333f50a7e48fe04cb",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPowerSheafificationEpi.json",
+      "receipt_sha256": "82268a29b0838d2996f0ba9890d54ce36fea210c8879ea8eef5d6a3a73a120e8",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPowerSheafificationEpi.lean",
+      "source_sha256": "3328f6b100f6e0d6521e35a57222374c30b7f1630846336333f50a7e48fe04cb",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPowerSheafificationEpi.log",
+      "log_sha256": "e40cd1e1e18d32819f32e94b4ff6bbeb003447f9a76846d1017802f7f2c8781e",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:47:44.314858+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerSheafificationEpi.olean",
+          "bytes": 144432,
+          "sha256": "a0c92105fb062aed9dbfb1ee5385f01adf8648a318d78ec035da59c28fed7d9f"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityPowerLocallySurjective": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerLocallySurjective.olean",
+            "bytes": 120008,
+            "sha256": "2df183fd896a9db1d59dacd11987b46fbdf4b38913e4a6c85c2563fdea86d550"
+          }
+        ],
+        "Mathlib.CategoryTheory.Sites.LeftExact": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LeftExact.ilean",
+            "bytes": 60751,
+            "sha256": "8d611b7772b34aae2cee456bcf2ec46e9e441cf80a0988476e2330200cd5add0"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LeftExact.ilean.hash",
+            "bytes": 16,
+            "sha256": "cbc86e4f9a74a19624e1a8e34b4a92ff624a737601be54f51690ed456df65832"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LeftExact.ir",
+            "bytes": 1496,
+            "sha256": "097274891549fd3e9a8183a17e392d14c9738aaef8ae9a0787a2cec071b0cd33"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LeftExact.ir.hash",
+            "bytes": 16,
+            "sha256": "9dc3b2bebb4145a679e43410bab21bbf5b69a845d73cfc6fc6b339190832fd21"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LeftExact.olean",
+            "bytes": 329808,
+            "sha256": "19ddf882a37a985084b2743fde7e2309813f580bcd0a51541e2c080c494e86fa"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LeftExact.olean.hash",
+            "bytes": 16,
+            "sha256": "503605b65546c5fe3825a72c8ff47ce6e4db623c6b1b43ec94b26a7c988dae32"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LeftExact.olean.private",
+            "bytes": 677760,
+            "sha256": "5330f8d2b79f6ad1240fc5ed3b795524886b6bc29c82269f362166eae8cfe478"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LeftExact.olean.private.hash",
+            "bytes": 16,
+            "sha256": "bdf3524b7a73f0f67f400d7975733238f138e29d5a82f6e6ade1f97e5ea047b5"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LeftExact.olean.server",
+            "bytes": 9872,
+            "sha256": "3c0bc5b59040dd5b6a1757a38ccb1f03a87e6826654c4cb8e1c6e4cfede7a9ef"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LeftExact.olean.server.hash",
+            "bytes": 16,
+            "sha256": "56f89c887d9cafed5da3c7f56c78f46fa65d4d4fac6e4fe7363370724f51ec0a"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LeftExact.trace",
+            "bytes": 247,
+            "sha256": "a8ce2a0a6f035227b140d6dcbc60d28e31fd920ec2b48f433fa6547ef2ec7f70"
+          }
+        ],
+        "Mathlib.CategoryTheory.Sites.LocallyBijective": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LocallyBijective.ilean",
+            "bytes": 29861,
+            "sha256": "e7de8ec136f0b5f70a1fad77159db1be55d65873d4c6479177c9ca35391f9801"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LocallyBijective.ilean.hash",
+            "bytes": 16,
+            "sha256": "2b85a4ac8055e85051e86ee9e51b21e7c8fb1f52f202cb0b9ff61838cffb5029"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LocallyBijective.ir",
+            "bytes": 1152,
+            "sha256": "663e35824660f5d5e7faec684e6951ac4e3122723441208dbfde5147abde03d2"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LocallyBijective.ir.hash",
+            "bytes": 16,
+            "sha256": "cfa34cad14457783cb794459751e6a10d6e32bc8db7aaa949c6b6ad8971da3b8"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LocallyBijective.olean",
+            "bytes": 94880,
+            "sha256": "cd73dbe63bf9044860ab4dbf96dfb39c2165e2458e5dc85fa3536269392e81f7"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LocallyBijective.olean.hash",
+            "bytes": 16,
+            "sha256": "f5df6b5c0d22bab679422056c61016d793e520200bb143417df5bc3ec7b9b4cd"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LocallyBijective.olean.private",
+            "bytes": 174024,
+            "sha256": "887a9d631d2eb4fc572eb9eeab71fd1199cac48ee624a43598f6b6043d685bba"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LocallyBijective.olean.private.hash",
+            "bytes": 16,
+            "sha256": "19621d1a9062d11bb79ac02b4d69a15d16307b7b121b0d8810857b4100c66a4d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LocallyBijective.olean.server",
+            "bytes": 7328,
+            "sha256": "0713bf5dbaff26956306965ef18fd9b6bb0e789b7327d73dd0520ef2d8d2022b"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LocallyBijective.olean.server.hash",
+            "bytes": 16,
+            "sha256": "0424e7c80894dbf7dbdf1a8787095b57ca62886262c8100451907712e485ca9a"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Sites/LocallyBijective.trace",
+            "bytes": 247,
+            "sha256": "e265b1e45bd344b77a3b22e75b4227642a154e0a21e95ac97950f7256e1772bf"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerSheafificationEpi.olean",
+        "RequestProject/Reuse/RootsOfUnityPowerSheafificationEpi.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-sheafification-epi-independent-20261104T184744Z.json",
+      "receipt_sha256": "c88e6fcc99813cafcc902cc3bf93dd39471711814b92354b3ea9fb730853fa94",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerSheafificationEpiIndependent.lean",
+      "source_sha256": "428e14f046ad7b489008e5cd0918b34afaf3993846bbb035a01e8d6680509899",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-sheafification-epi-independent-20261104T184744Z.log",
+      "log_sha256": "e13841cf374928ac993c686608dc5df3aa43e536dce618f6a2d747124c5602f3",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:47:51.116927+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerSheafificationEpiIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-sheafification-epi-original-consumer-20261104T184751Z.json",
+      "receipt_sha256": "e267995b3c4120a810690a2e51c5c33397c0e5e5464fec7a233b6c09ad7e92eb",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerSheafificationEpiOriginalTypeConsumer.lean",
+      "source_sha256": "01d540efb621de4267d00cf74b05c8a8393820486c8ba6e216a4b6f41f1a9043",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-power-sheafification-epi-original-consumer-20261104T184751Z.log",
+      "log_sha256": "5fc769b65d3dd74cb9a31fc1ec45e339191123bbb85fe010e0e959aa0215d345",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:47:53.054198+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerSheafificationEpiOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityLargeRepresentable",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityLargePowerMap",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityLargePowerMap_down",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityLargePowerMap_isLocallySurjective",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerSheafificationMap",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPowerSheafificationMap_epi",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerSheafificationEpiIndependent.lean",
+  "probe_sha256": "428e14f046ad7b489008e5cd0918b34afaf3993846bbb035a01e8d6680509899",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityPowerSheafificationEpiOriginalTypeConsumer.lean",
+  "consumer_sha256": "01d540efb621de4267d00cf74b05c8a8393820486c8ba6e216a4b6f41f1a9043",
+  "consumer_unchanged": false,
+  "consumer_change": "Only unresolved whiskerRight qualified as Functor.whiskerRight in exact-expression check; intended full expression, universes and mathematical content unchanged.",
+  "consumer_coverage": "Seven examples cover lifted representable, lifted map, literal ULift.down readback, local surjectivity, sheafification map, epi, and exact rfl presheafToSheaf.map/whiskerRight expression.",
+  "repair": {
+    "audits": [
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1631_CONSUMER_NAMESPACE_AUDIT.json",
+        "sha256": "7e6e978422eb0fb38abb77f50f041e0a65494a0d48030dbfe61b6a85724348a8",
+        "contents": {
+          "status": "proposed-unexecuted original-consumer namespace resolution only",
+          "old_consumer_sha256": "1eca89d8874d9f195be2f1f02ab8e9e01857f99d3ddb20a9e654841cbfd3127a",
+          "new_consumer_sha256": "01d540efb621de4267d00cf74b05c8a8393820486c8ba6e216a4b6f41f1a9043",
+          "original_run": "41678 named0 and independent0; full consumer1, no acceptance",
+          "change": "Only qualify unresolved whiskerRight with its installed Functor namespace in exact map-expression consumer. Same explicit ulift universe u+1/u, source and all theorem types/actions/caps unchanged. Historical original consumer preserved separately."
+        }
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1631_WHISKER_NAMESPACE_AUDIT.json",
+        "sha256": "d2a151b0a6e2c4d16225a7f71155e340b18c77135643acb5b64598cb9a8760af",
+        "contents": {
+          "status": "proposed-unexecuted namespace qualification repair",
+          "old_source_sha256": "219f3f758b0569b83da1757e4e981d40f501f40cf2b02352974ebd4ca9635b19",
+          "new_source_sha256": "3328f6b100f6e0d6521e35a57222374c30b7f1630846336333f50a7e48fe04cb",
+          "original_run": "4583 named terminal1; probes not executed",
+          "change": "Qualify existing whiskerRight as Functor.whiskerRight, matching installed namespace. No change to map intent, site, type universes, consumer, proof actions or caps; downstream errors not presumed resolved until recheck."
+        }
+      }
+    ],
+    "old_source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T184352Z-WhiskerNamespace/RootsOfUnityPowerSheafificationEpi.lean",
+    "old_source_sha256": "219f3f758b0569b83da1757e4e981d40f501f40cf2b02352974ebd4ca9635b19",
+    "original_unqualified_consumer": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1631_ORIGINAL_CONSUMER_UNQUALIFIED.lean",
+    "original_consumer_sha256": "1eca89d8874d9f195be2f1f02ab8e9e01857f99d3ddb20a9e654841cbfd3127a",
+    "both_exact_reversals_verified": true,
+    "changes": "Only namespace qualification, once in source and once in consumer. Historical named failure and later consumer-only failure retained. No action/site/cap change."
+  },
+  "universes": "Arbitrary native Scheme universe u. Yoneda values originally Type u explicitly lifted via uliftFunctor.{u+1,u} to Type(u+1). No collapsed universe or changed site.",
+  "site_and_map": "Exactly rootsUnityFlatLfpOverTopology R. Large map is Functor.whiskerRight of the actual power representable map with ULift; down of its application is literally a composed powerMapOver.",
+  "proof": "Image sieve of a lifted section equals the original image sieve after down; lifting witnesses up/down proves equality, retaining local surjectivity. Compose with the sheafification unit and use unit naturality to derive sheaf-map local surjectivity, hence Epi of the actual presheafToSheaf.map.",
+  "inputs": "Arbitrary CommRing R, nonzero m,n. No sheafness or subcanonicality hypothesis on the original representables.",
+  "boundary": "Epimorphism in ordinary Type(u+1)-valued sheaves after sheafification. Not an assertion that original representables are sheaves, nor an epimorphism/exact sequence in group sheaves, sheaf p-divisibility, or classification.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "All six public declarations arbitrary u with standard axioms. Fresh named/independent/full-original-intent consumer gates and source/log/compiler/artifact/direct-dependency hashes verified. No compilation or accepted source edits."
+}

@@ -1,0 +1,100 @@
+{
+  "module": "RequestProject.Reuse.RootsOfUnityCommGroupKernel",
+  "start_utc": "2026-11-04T19:35:34.929276+00:00",
+  "source_sha256": "f33f54aacc05802cd3a7f33da7b158ca44e8b1f4d1ca1e935a647a98c9bd9224",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityCommGroupKernel.olean",
+    "RequestProject/Reuse/RootsOfUnityCommGroupKernel.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RootsOfUnityCommGroupKernelLift": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityCommGroupKernelLift.olean",
+        "bytes": 196864,
+        "sha256": "6231fc21f8453fe688b4050ca891d9e1d9e02671b5d000e1300a1adeedb094f3"
+      }
+    ],
+    "Mathlib.CategoryTheory.Limits.Shapes.Kernels": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Kernels.ilean",
+        "bytes": 147966,
+        "sha256": "567740e1d4aa6ab052d9d62cb0b69a89f41cf89c44dcaf15f27d820a25b445c7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Kernels.ilean.hash",
+        "bytes": 16,
+        "sha256": "9d5d9b14e0b70755b54fb858a65339e0e51b1f85feed4355d64d9097fd861cca"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Kernels.ir",
+        "bytes": 83152,
+        "sha256": "2f33a7bd30af8a2476d35756953a6953fdc6d10dffe3e9ace8f0011998c686ae"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Kernels.ir.hash",
+        "bytes": 16,
+        "sha256": "ec43cd5426ded45cdc91f8db7c27f9c41085b95361f01f4bcf12d5ff6206b513"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Kernels.olean",
+        "bytes": 1510552,
+        "sha256": "d019531e9dfa3bf3f3296c79ff07a09753d3127031af5ef7ecd7dbddcffb4ac5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Kernels.olean.hash",
+        "bytes": 16,
+        "sha256": "5239fc15336bd92ed498fe9ce34cfbb0beaa99a3e13a5aaef45e57b9b2f954eb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Kernels.olean.private",
+        "bytes": 1352176,
+        "sha256": "9f7f993c1b93e6c9183669183b873bf1207e35d2348f29488cfafd8ddc2c9e1c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Kernels.olean.private.hash",
+        "bytes": 16,
+        "sha256": "8a4960c18f4eef524fa9eb817a64515afea17d73303b8e05652d4226a67c4065"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Kernels.olean.server",
+        "bytes": 66024,
+        "sha256": "51f592e84b0a0fc13284b2656f91e4d582c7373c0546b8d10779e47aaf819511"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Kernels.olean.server.hash",
+        "bytes": 16,
+        "sha256": "899b437d8151b36cf36dd4d01f576a6e1678b62a5ff2fcbca3ac7bb3eb7b1c8c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Shapes/Kernels.trace",
+        "bytes": 247,
+        "sha256": "d1b7f0afbffd6b502f126734fe2c5765c21f362ac4c852085f937365b2f2c698"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T19:35:38.707944+00:00",
+  "log_sha256": "760ba634343c10bb1d4fa2e9548494fb61b35f353ff59454e0b73d241fd24a22",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityCommGroupKernel.olean",
+      "bytes": 246664,
+      "sha256": "43e7391e6b819d2c32367c93cb3dd1e87fab14c832a0112e18c8f0523c070c9a"
+    }
+  ]
+}

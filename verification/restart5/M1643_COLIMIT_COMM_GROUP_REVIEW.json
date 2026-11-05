@@ -1,0 +1,297 @@
+{
+  "milestone": "M1643",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityColimitCommGroup.lean",
+  "source_sha256": "3b3c6ac06be690a9dd4c9c6271c4d73f87119dfaf051d904de6dc0758a9c8d65",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityColimitCommGroup.json",
+      "receipt_sha256": "d5a555dc3dad485d5a0d5d8a6a26e4dac04b71d49315d0e6b24f207626f753df",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityColimitCommGroup.lean",
+      "source_sha256": "3b3c6ac06be690a9dd4c9c6271c4d73f87119dfaf051d904de6dc0758a9c8d65",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityColimitCommGroup.log",
+      "log_sha256": "acc53cf98b6d1953efe3f4265356e92c4800aea8fa50c8015cbfdaaf0defdb58",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T20:42:55.290595+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitCommGroup.olean",
+          "bytes": 288944,
+          "sha256": "09f1768f4d439501258d28d855b0ca1beffd3998f59973e2fbce80ee870ea448"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityUnderlyingSheafColimit": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityUnderlyingSheafColimit.olean",
+            "bytes": 170088,
+            "sha256": "0a4b45115ecf1a3675944b2a37d94e1b135e8302fb2a45566e0a47c6b34c9f45"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitCommGroup.olean",
+        "RequestProject/Reuse/RootsOfUnityColimitCommGroup.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-comm-group-independent-20261104T204255Z.json",
+      "receipt_sha256": "eda6ac960a27382c439cd87bbaf4bc6937651ee7a99e278c003fdefd23d806b5",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupIndependent.lean",
+      "source_sha256": "7562174a07f43662b908655ccf9f1696f883aabffa619540318cbd8b0766b3e4",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-comm-group-independent-20261104T204255Z.log",
+      "log_sha256": "bf16ec5be34702f2d53e315b46932ab68e5c5ec7e0ce42588661f4a94437241a",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T20:43:03.946107+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-comm-group-original-consumer-20261104T204303Z.json",
+      "receipt_sha256": "ec43acc4d1df05e91f2044da53a54ccc9fcbf6fa24054f6afc95087e1d88ef80",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupOriginalTypeConsumer.lean",
+      "source_sha256": "115b56ccdc12031c6382a0af27e9868cf77455f3d4a48d2f4f2d1e5f080043e0",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-comm-group-original-consumer-20261104T204303Z.log",
+      "log_sha256": "33aeffcb15ed04720525cb04c15ac28a08a06913c673c85eb25f00fdd583ebaa",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T20:43:20.746356+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityDiagramBraided",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerDiagramGrpObj",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerDiagram_comm",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerDiagramCommGroup",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerColimitCommGroup",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerColimitCommGroup_carrier",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerDiagram_one_app",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerDiagram_mul_app",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerDiagram_inv_app",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupIndependent.lean",
+  "probe_sha256": "7562174a07f43662b908655ccf9f1696f883aabffa619540318cbd8b0766b3e4",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupOriginalTypeConsumer.lean",
+  "consumer_sha256": "115b56ccdc12031c6382a0af27e9868cf77455f3d4a48d2f4f2d1e5f080043e0",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Nine full original interfaces with arbitrary u, including canonical diagram braiding, actual GrpObj and commutativity, bundled group diagram/colimit, literal carrier and three native operation readbacks.",
+  "inputs": "Arbitrary commutative R/common u and nonzero natural p. No supplied group structure, operation naturality, stage homomorphism or colimit existence hypothesis.",
+  "construction": "Native original stage one/multiplication/inverse define natural transformations on the actual underlying diagram. Naturality uses existing stage-map IsMonHom fields, not alternative group actions. Group and commutative laws follow componentwise from original stage laws. Canonical diagram braiding is Cartesian.",
+  "colimit": "The derived M1642 left-exact colim functor transports this actual internal commutative group through mapCommGrpFunctor. Its carrier is literally the previously constructed underlying sheaf colimit by rfl. Diagram operation readbacks at each stage are rfl. Same Flat-intersection-LFP over-site and Type(u+1) retained.",
+  "private_helpers": {
+    "names": [
+      "rootsUnity_diagram_tensor_app",
+      "rootsUnity_diagram_whiskerRight_app",
+      "rootsUnity_diagram_whiskerLeft_app",
+      "rootsUnity_diagram_lift_app",
+      "rootsUnity_diagram_braiding_app"
+    ],
+    "count": 5,
+    "scope": "Cartesian component formulas for tensor, two whiskers, lift and braiding, proved by projection identities. Checked inside named module; public closure axioms independently checked, private names not separately probed."
+  },
+  "repairs": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1643_POINTWISE_GROUP_PROOF_AUDIT.json",
+      "sha256": "69f2206109e0c7a05ff5976dfcc0f180ec0acbd198bb44be684902be84ac8f13",
+      "contents": {
+        "status": "UNCOMPILED proof-only repair; no acceptance claim",
+        "source_before": "f4a26011affab2a8bf260c922438939eb3a3fc0f7406046ce2e5a5653b4e8c53",
+        "source_after": "becaa4d20f68e321985dbea524472e74a61df6cd94472aca4476cb546efb4917",
+        "changes": [
+          "Replace six recursive ext r invocations with explicit NatTrans.ext followed by intro r, keeping goals as stage sheaf arrows.",
+          "In each of three operation naturality proofs type the existing native arrow between exact stage .X carriers and install its existing .hom.hom.isMonHom_hom certificate. Use this same arrow for one/mul/inverse naturality."
+        ],
+        "unchanged": [
+          "All declaration signatures, canonical operations, universes and site.",
+          "Full original consumer and independent probe."
+        ],
+        "diagnosis": "Full quarantined log read: includes missing IsMonHom at lines66/72 as well as inverse native GrpObj inference and six over-recursive ext proofs.",
+        "files": {
+          "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroup.lean": "becaa4d20f68e321985dbea524472e74a61df6cd94472aca4476cb546efb4917",
+          "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupOriginalTypeConsumer.lean": "115b56ccdc12031c6382a0af27e9868cf77455f3d4a48d2f4f2d1e5f080043e0",
+          "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupIndependent.lean": "7562174a07f43662b908655ccf9f1696f883aabffa619540318cbd8b0766b3e4",
+          "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupPointwiseRepair.diff": "ef44a192c955646aae37e7ce14502c4e33dd7103087a122bc244d52fc88051c1",
+          "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T203515Z-M1643PointwiseGroupProofFailure/RootsOfUnityColimitCommGroup.lean": "f4a26011affab2a8bf260c922438939eb3a3fc0f7406046ce2e5a5653b4e8c53",
+          "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T203515Z-M1643PointwiseGroupProofFailure/RequestProject.Reuse.RootsOfUnityColimitCommGroup.json": "3c50ebba3cd454590940ce57dfb552a6cf691f280825774a3fabf5659920b6a4",
+          "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T203515Z-M1643PointwiseGroupProofFailure/RequestProject.Reuse.RootsOfUnityColimitCommGroup.log": "cf804adf3ad2d8449908cb610b7753a02e334e1804e7d8a93bcf05e1b65d22d8"
+        }
+      }
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1643_APP_FUNEXT_AUDIT.json",
+      "sha256": "83f65d4c0dc02acc860e479905880c93256e0a6317c909ced5dcc868d8d1b6f4",
+      "contents": {
+        "status": "UNCOMPILED proof-only repair; no acceptance",
+        "change": "Replace six intro r with funext r after NatTrans.ext, which leaves equality of app functions. No statement, operation, universe, consumer or probe change.",
+        "before_sha256": "becaa4d20f68e321985dbea524472e74a61df6cd94472aca4476cb546efb4917",
+        "after_sha256": "025d2e4a75eeb3d0be17095f5ecf2115f17790a5ff09fe79f8e0ab634b50d94b",
+        "files": {
+          "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroup.lean": "025d2e4a75eeb3d0be17095f5ecf2115f17790a5ff09fe79f8e0ab634b50d94b",
+          "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupAppFunextRepair.diff": "b047ab9432a06a172ede80a2da41312980683720a05fc174ef6131850c6c31b0",
+          "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupIndependent.lean": "7562174a07f43662b908655ccf9f1696f883aabffa619540318cbd8b0766b3e4",
+          "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupOriginalTypeConsumer.lean": "115b56ccdc12031c6382a0af27e9868cf77455f3d4a48d2f4f2d1e5f080043e0",
+          "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T203814Z-M1643CanonicalStageGroupFailure/RootsOfUnityColimitCommGroup.lean": "becaa4d20f68e321985dbea524472e74a61df6cd94472aca4476cb546efb4917",
+          "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T203814Z-M1643CanonicalStageGroupFailure/RequestProject.Reuse.RootsOfUnityColimitCommGroup.json": "e43546265cb9bb27998e0a1519bef5adb77a1cbfae7f073779d507300d4d3f40",
+          "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T203814Z-M1643CanonicalStageGroupFailure/RequestProject.Reuse.RootsOfUnityColimitCommGroup.log": "4c2d57f29ad85317ab9bc4adab931099644b7cec2b57b9da775f9c9629dfdd8f"
+        }
+      }
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1643_NATIVE_STAGE_LAWS_AUDIT.json",
+      "sha256": "3c4acd08ef95c8d92856f38d6b80059615ae4332f46122ed7d3518b9deb1ec1d",
+      "contents": {
+        "status": "UNCOMPILED proof-only repair; no acceptance",
+        "change": "Explicit native stage .X argument in three MonObj laws avoids inference on diagram.obj; remove trailing tactics after inverse convert already closes each goal.",
+        "unchanged": "All signatures, native operations, universes, site, consumer and independent probe.",
+        "before_sha256": "025d2e4a75eeb3d0be17095f5ecf2115f17790a5ff09fe79f8e0ab634b50d94b",
+        "after_sha256": "3b3c6ac06be690a9dd4c9c6271c4d73f87119dfaf051d904de6dc0758a9c8d65",
+        "files": {
+          "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroup.lean": "3b3c6ac06be690a9dd4c9c6271c4d73f87119dfaf051d904de6dc0758a9c8d65",
+          "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupNativeStageRepair.diff": "ab14bf80dbb53b79ca50342f76a0659ffd84f2c1a1e34ba074298ee2283f5092",
+          "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupIndependent.lean": "7562174a07f43662b908655ccf9f1696f883aabffa619540318cbd8b0766b3e4",
+          "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitCommGroupOriginalTypeConsumer.lean": "115b56ccdc12031c6382a0af27e9868cf77455f3d4a48d2f4f2d1e5f080043e0",
+          "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T204033Z-M1643InverseTerminalProofFailure/RootsOfUnityColimitCommGroup.lean": "025d2e4a75eeb3d0be17095f5ecf2115f17790a5ff09fe79f8e0ab634b50d94b",
+          "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T204033Z-M1643InverseTerminalProofFailure/RequestProject.Reuse.RootsOfUnityColimitCommGroup.json": "60ee55cd43db072684a49edb4462393add799d5c1a7345c49aeea3f38cf5e807",
+          "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T204033Z-M1643InverseTerminalProofFailure/RequestProject.Reuse.RootsOfUnityColimitCommGroup.log": "4e0cbb2860f4b2c8ba33d6e034f45f08ac1e78f28c8a1dda456b50defc0c0b4a"
+        }
+      }
+    }
+  ],
+  "signatures_unchanged_across_repairs": true,
+  "repair_scope": "Typed existing stage arrows and existing IsMonHom certificates, explicit NatTrans.ext then corrected funext for app-function equality. Explicit native stage .X arguments in three MonObj laws and removal of already-closed inverse proof tails. No operation or statement changes.",
+  "universe_axioms": "Nine public declarations independently checked at arbitrary common u with standard propext/Classical.choice/Quot.sound only.",
+  "boundary": "Actual internal commutative-group structure on the literal underlying colimit established. Stage inclusion IsMonHom, internal-group colimit universal property and colimit divisibility remain open here. No general realization/group-window association claim.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Fresh named/independent/full-consumer terminal-zero receipts, current production equals TA, source/log/compiler/output/all receipt-listed direct dependency hashes verified. No compiler or accepted-source edits."
+}

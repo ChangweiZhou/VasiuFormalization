@@ -1,0 +1,146 @@
+{
+  "milestone": "M1614",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/BoundedKernelTorsionGroupIso.lean",
+  "source_sha256": "03a62eff775f53ce710619e17707916b3da55c087a1c9c4922e1918fbe8e31df",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BoundedKernelTorsionGroupIso.json",
+      "receipt_sha256": "4ec14b77c6a0812e1ea123fdce64e5664cc9b16979765b80e8513a5b0d0da936",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/BoundedKernelTorsionGroupIso.lean",
+      "source_sha256": "03a62eff775f53ce710619e17707916b3da55c087a1c9c4922e1918fbe8e31df",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BoundedKernelTorsionGroupIso.log",
+      "log_sha256": "5c4b3a338e1017e399d1e7fc0b984f4918a946a7a569483cb7e0f2cdc0ce2c3d",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T16:58:53.349678+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/BoundedKernelTorsionGroupIso.olean",
+          "bytes": 205872,
+          "sha256": "f46a1b8e5667161b2be16142534017dd7da3603e830cf01278a9529caf67e050"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.BoundedKernelTorsionRestrictionIso": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/BoundedKernelTorsionRestrictionIso.olean",
+            "bytes": 154832,
+            "sha256": "b4e130b485f0356f782677b91f3c5fb5e7af1f47dc98bf6769c79422ff6e099e"
+          }
+        ],
+        "RequestProject.Reuse.CommGroupSchemeKernelGeometry": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/CommGroupSchemeKernelGeometry.olean",
+            "bytes": 82360,
+            "sha256": "0c67a00810f5c2ee1fead5ea93befe3dff88dbfe146320a6fca8b85496d30913"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/BoundedKernelTorsionGroupIso.olean",
+        "RequestProject/Reuse/BoundedKernelTorsionGroupIso.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/bounded-kernel-torsion-group-independent-20261104T165853Z.json",
+      "receipt_sha256": "e18acd6d73a9a3475a76bedd94521abe763236e4ba3c0b3f3c22ef49497e7e1f",
+      "source": "/tmp/vasiu-arithmetic-base/BoundedKernelTorsionGroupIsoIndependent.lean",
+      "source_sha256": "8d4c70ddcf49f883717c147dfa79d69fcccf576d36b7d72075ffc245e377f88c",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/bounded-kernel-torsion-group-independent-20261104T165853Z.log",
+      "log_sha256": "9b1b7ebc29417a7188dacb647d871ef4cf5398a137476d38d2adf7b0500a8b04",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T16:58:56.301731+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/BoundedKernelTorsionGroupIsoIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/bounded-kernel-torsion-group-original-consumer-20261104T165856Z.json",
+      "receipt_sha256": "9e350e2fe0b0e58b69d84a58a6ed7919ab66cf288cf939c6f46677950f6a26d9",
+      "source": "/tmp/vasiu-arithmetic-base/BoundedKernelTorsionGroupIsoOriginalTypeConsumer.lean",
+      "source_sha256": "15708a69784ba4a830fddcfdb70ae9c4870a9947753a7a9c357c6da6ac7ffd74",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/bounded-kernel-torsion-group-original-consumer-20261104T165856Z.log",
+      "log_sha256": "710245106ab6783aa120636807d60d08f47545af03df43f1f5fff81f2b595a65",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T16:58:58.228786+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/BoundedKernelTorsionGroupIsoOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "VasiuICM.CommGroupSchemeOver.boundedKernel_exists_torsionRestrictionGroupIso",
+  "universes": [
+    "u"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/BoundedKernelTorsionGroupIsoOriginalTypeConsumer.lean",
+  "consumer_sha256": "15708a69784ba4a830fddcfdb70ae9c4870a9947753a7a9c357c6da6ac7ffd74",
+  "consumer_unchanged": true,
+  "full_statement_equal_to_consumer": true,
+  "inputs": "Arbitrary commutative group schemes G/H over Scheme.{u}; group-preserving f/h; natural p/r/k with r<=k and original ambient f composed h=[p^r]. Exactly the M1613 inputs, with no geometry or comparison premise.",
+  "same_comparison": "Exactly one invocation of boundedKernel_exists_torsionRestrictionIso produces e. The conclusion returns this identical e, retaining its forward inclusion, forward structure (existential he), inverse inclusion and inverse structure readbacks.",
+  "group_certification": "Over.isoMk e he uses the same over-base comparison. Forward group compatibility follows by canceling the mono original kernel inclusion and its known group compatibility together with the stage torsion inclusion. Inverse compatibility follows from the group-preserving isomorphism instance. Mono comes from the pullback of the group unit section; no extra mono hypothesis.",
+  "geometry": "Finiteness, flatness, and local finite presentation of the two structure morphisms are equivalent by composition with e or e inverse and their explicit over-base identities. No unconditional geometry conclusion.",
+  "outputs": [
+    "Same scheme isomorphism and all four M1613 readbacks",
+    "Forward and inverse IsMonHom over S",
+    "IsFinite structure equivalence",
+    "Flat structure equivalence",
+    "LocallyOfFinitePresentation structure equivalence"
+  ],
+  "not_assumed": [
+    "An inverse or comparison isomorphism",
+    "Stage identities",
+    "Flatness",
+    "Finiteness",
+    "Local finite presentation",
+    "Primality",
+    "Opposite ambient h composed f multiplication identity"
+  ],
+  "boundary": "Group-compatible over-base isomorphism for a bounded kernel and the kernel of the actual torsion restriction. This is not an unconditional finite-flat theorem, p-divisible construction, display association, or classification.",
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Named/public-independent/full-original-consumer terminal-zero receipts, logs, source, compiler binary, output artifacts and direct dependencies independently hash-verified. No compiler or accepted source edits."
+}

@@ -1,0 +1,11 @@
+{
+  "status": "Audited exact one-line bridge applied after authoritative source857; all three gates passed original66820 terminal0",
+  "original_source_sha256": "1352ae048130ae66e6d1acb851717b379c9fa1fe87b406b1e173e5d6cada6ba9",
+  "consumer_sha256": "b0db4183f7b56f84e71c8cc9d68a5d113d44667a5cc7b518e5bd08cf63f82bf0",
+  "quarantine": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T222302Z-M1658FaithfullyFlatBridgeFailure",
+  "error": "Line25 Module.FaithfullyFlat certificate does not match RingHom.FaithfullyFlat of algebraMap at Spec criterion.",
+  "proposal": "Replace exact rootsUnityAlgebra_faithfullyFlat R n with exact (RingHom.faithfullyFlat_algebraMap_iff).mpr (rootsUnityAlgebra_faithfullyFlat R n).",
+  "preserved": "All statements, native algebraMap, original structure map, universes and full consumer unchanged; no new assumption or cap.",
+  "accepted_source_sha256": "9d24c0f82d9460798bfece909bae4129274d2f9e6e30fbc247695ed1724a8e4b",
+  "extra_change_tactic": "Not used; exact original one-line proposal sufficed"
+}

@@ -1,0 +1,12 @@
+import RequestProject.Reuse.RootsOfUnityColimitFiniteKernel
+set_option pp.universes true
+#check VasiuICM.rootsUnityConstantStageColimitIso
+#print axioms VasiuICM.rootsUnityConstantStageColimitIso
+#check VasiuICM.rootsUnityConstantStageColimitIso_stage
+#print axioms VasiuICM.rootsUnityConstantStageColimitIso_stage
+#check VasiuICM.rootsUnityColimitKernel_inclusion_native
+#print axioms VasiuICM.rootsUnityColimitKernel_inclusion_native
+#check VasiuICM.rootsUnityColimitFiniteKernel_isPullback
+#print axioms VasiuICM.rootsUnityColimitFiniteKernel_isPullback
+#check VasiuICM.rootsUnityColimitFiniteKernel_existsUnique_lift
+#print axioms VasiuICM.rootsUnityColimitFiniteKernel_existsUnique_lift

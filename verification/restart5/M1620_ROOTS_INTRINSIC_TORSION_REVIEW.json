@@ -1,0 +1,165 @@
+{
+  "milestone": "M1620",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityIntrinsicTorsionIso.lean",
+  "source_sha256": "2cabb1520a8aed078b75afa2b163b89a21c68c0a2b3623352eeaa9b099c43cee",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityIntrinsicTorsionIso.json",
+      "receipt_sha256": "6377e1e629baf8f5d234e42b04b1e19602c009241a612832d44b1817386fd760",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityIntrinsicTorsionIso.lean",
+      "source_sha256": "2cabb1520a8aed078b75afa2b163b89a21c68c0a2b3623352eeaa9b099c43cee",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityIntrinsicTorsionIso.log",
+      "log_sha256": "e553abc0480bd0e6b01883e18aec413a858ed933a732346d2f3c48c59dc5693f",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T17:48:43.474101+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityIntrinsicTorsionIso.olean",
+          "bytes": 294928,
+          "sha256": "d6eca30ad8c556a3b665e87e2d4ae5bd710252e5605c76a55ad15755e27e4da5"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityDivisibilityInclusion": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityDivisibilityInclusion.olean",
+            "bytes": 224832,
+            "sha256": "2d011c34a206d9f6335ebaecbbde3e778f968ecf246b9bad64c5276ee07bba7a"
+          }
+        ],
+        "RequestProject.Reuse.RootsOfUnityIntrinsicMultiplication": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityIntrinsicMultiplication.olean",
+            "bytes": 135384,
+            "sha256": "2b6a162d3a4040b1b9c2608d1d645227ab587bbd15a5dfca6b2993ca1aa03940"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityIntrinsicTorsionIso.olean",
+        "RequestProject/Reuse/RootsOfUnityIntrinsicTorsionIso.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-unity-intrinsic-torsion-independent-20261104T174843Z.json",
+      "receipt_sha256": "9e1e8b50b1e5cacf9572c404ab5f92298eb5e25ba2b4c354130e6c21d42354dd",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityIntrinsicTorsionIsoIndependent.lean",
+      "source_sha256": "0fbe487c599ca3d6124daf40aa9219b1f3ada2af63f4752ba4cbf7e446694985",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-unity-intrinsic-torsion-independent-20261104T174843Z.log",
+      "log_sha256": "e88096823c6126599b176c118bff7037efe3f40e38e619b8cb048a3ddfa256b1",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T17:48:47.326722+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityIntrinsicTorsionIsoIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-unity-intrinsic-torsion-original-consumer-20261104T174847Z.json",
+      "receipt_sha256": "6f9a235c3f69596461990f78525693dc8d115e8276f7ea236f193be59d265598",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityIntrinsicTorsionIsoOriginalTypeConsumer.lean",
+      "source_sha256": "1dcc85baad35cd5523ff67787553b03d1978cf0a353af607e8545ee9c1ba860a",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-unity-intrinsic-torsion-original-consumer-20261104T174847Z.log",
+      "log_sha256": "37333aed5597c995f6956abbd6e41057e778ea1669a40d17f145bfd68ebad54d",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T17:48:49.200235+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityIntrinsicTorsionIsoOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityInclusion_existsUnique_lift",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityInclusion_comp_mulByN",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnity_exists_intrinsicTorsionIso",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityIntrinsicTorsionIsoIndependent.lean",
+  "probe_sha256": "0fbe487c599ca3d6124daf40aa9219b1f3ada2af63f4752ba4cbf7e446694985",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityIntrinsicTorsionIsoOriginalTypeConsumer.lean",
+  "consumer_sha256": "1dcc85baad35cd5523ff67787553b03d1978cf0a353af607e8545ee9c1ba860a",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Three complete theorem statements plus literal Scheme inclusion readbacks projected from the same Over isomorphism.",
+  "inputs": "Arbitrary commutative R/common universe u; nonzero m,n and m divides n. Universal lift accepts arbitrary Over test scheme Y and only the actual killed-point equation a composed [m]=1.",
+  "construction": "Killed-point power relation gives the same global unit as an mth root; represented equivalence supplies its unique lift through the literal inclusion. The inclusion itself is killed by m. Intrinsic torsion representability produces the forward map, the universal lift produces its inverse. Both inverse laws are proved by cancellation through the two actual monomorphic inclusions. Forward and inverse group compatibility are separately derived by pointwise cancellation.",
+  "outputs": "Actual Over isomorphism mu_m to (mu_n)[m], forward inclusion equals the literal divisibility inclusion, inverse inclusion equals the intrinsic torsion inclusion, and IsMonHom for both maps.",
+  "repair": {
+    "audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1620_INVERSE_GROUP_CANCELLATION_AUDIT.json",
+    "audit_sha256": "6ea918ff188b8cb243056e647728c78c97b827147376b66923d47b4304c66d47",
+    "old_source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T174738Z-RedundantTacticAndInverseHomInference/RootsOfUnityIntrinsicTorsionIso.lean",
+    "old_source_sha256": "dce90a61c5f96ff385caf1cf1529db3ae0c6d0b424932d73f9b4c7e24587ed45",
+    "exact_reversal_verified": true,
+    "changes": "Remove one redundant rfl; explicitly prove inverse IsMonHom by cancellation using existing Mono j and inverse readback hb. No extra premise or changed declaration type/consumer.",
+    "historical_audit_status": "Prior failed/unexecuted provenance retained; fresh terminal gates establish acceptance."
+  },
+  "boundary": "No affine test-scheme, invertibility, primality or flat-inclusion premise. No p-divisible-tower construction, transition surjectivity or group/window association is claimed.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Three declarations at arbitrary common universe with standard axioms; exact source/receipt/log/compiler/output/direct-dependency hashes verified. No compilation or accepted source edits."
+}

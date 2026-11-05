@@ -1,0 +1,20 @@
+import RequestProject.Reuse.RootsOfUnityColimitTailComparison
+set_option pp.universes true
+#check VasiuICM.rootsUnityNatTail
+#print axioms VasiuICM.rootsUnityNatTail
+#check VasiuICM.rootsUnityNatTail_final
+#print axioms VasiuICM.rootsUnityNatTail_final
+#check VasiuICM.rootsUnityPrimePowerTailDiagram
+#print axioms VasiuICM.rootsUnityPrimePowerTailDiagram
+#check VasiuICM.rootsUnityPrimePowerTailColimitIso
+#print axioms VasiuICM.rootsUnityPrimePowerTailColimitIso
+#check VasiuICM.rootsUnityPrimePowerTailColimitIso_stage
+#print axioms VasiuICM.rootsUnityPrimePowerTailColimitIso_stage
+#check VasiuICM.rootsUnityPrimePowerTailColimitIso_inv_stage
+#print axioms VasiuICM.rootsUnityPrimePowerTailColimitIso_inv_stage
+#check VasiuICM.rootsUnityPrimePowerConstantToTail
+#print axioms VasiuICM.rootsUnityPrimePowerConstantToTail
+#check VasiuICM.rootsUnityPrimePowerConstantToTail_app
+#print axioms VasiuICM.rootsUnityPrimePowerConstantToTail_app
+#check VasiuICM.rootsUnityPrimePowerConstantToTail_colimit_stage
+#print axioms VasiuICM.rootsUnityPrimePowerConstantToTail_colimit_stage

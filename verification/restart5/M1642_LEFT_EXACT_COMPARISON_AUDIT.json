@@ -1,0 +1,23 @@
+{
+  "status": "UNCOMPILED proof-packaging repair; no acceptance claim",
+  "source_before_sha256": "9b2d34d35ee8781d2a051217f3a8091d75b5403e945cf1cd8d1af4cd1837e6fd",
+  "source_after_sha256": "1549c3b01d451c19e314aabb1cdeb87ddf24d0041fc0396c041fca5b6357805f",
+  "changes": [
+    "Explicitly type existing inferred PreservesFiniteLimits witness rather than invoking inferInstance at the reducible non-class leftExactFunctor predicate.",
+    "Qualify only two CartesianMonoidalCategory product comparison projection lemmas."
+  ],
+  "unchanged": [
+    "All declaration signatures, universes, canonical site, actions, colimit functor and stage readback statements.",
+    "Full original-type consumer and independent probe."
+  ],
+  "files": {
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityUnderlyingSheafColimit.lean": "1549c3b01d451c19e314aabb1cdeb87ddf24d0041fc0396c041fca5b6357805f",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityUnderlyingSheafColimitOriginalTypeConsumer.lean": "b23305d5ac1f7bf983951299015eebf5c0b3ec3ee780784a5cf9c480afc0f99c",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityUnderlyingSheafColimitIndependent.lean": "776c7907da16fe418074f32ac1388148dac6dd4e0cadca1033beb5a087ea8814",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityUnderlyingSheafColimitLeftExactRepair.diff": "ebb8c4655375c1bd0d6bfe4ef8afba044d6cc8a8f083ae67c50fe314ddc2606b",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T202313Z-M1642LeftExactComparisonPackaging/RootsOfUnityUnderlyingSheafColimit.lean": "9b2d34d35ee8781d2a051217f3a8091d75b5403e945cf1cd8d1af4cd1837e6fd",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T202313Z-M1642LeftExactComparisonPackaging/RequestProject.Reuse.RootsOfUnityUnderlyingSheafColimit.log": "bd36ac1612e71b4510a2a1682c9d1cc17ad704445f4a97671367f0aa9090be3d",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T202313Z-M1642LeftExactComparisonPackaging/RequestProject.Reuse.RootsOfUnityUnderlyingSheafColimit.json": "bac61dd31044b2a5d9ebe5b71b7fa570e6384809e5e40f8be9c42794de2de302"
+  },
+  "diagnosis": "Read exact quarantined named log: only line20 non-class inference and line70/72 ambiguous projection names. No compilation performed."
+}

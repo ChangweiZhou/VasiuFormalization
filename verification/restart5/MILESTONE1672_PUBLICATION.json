@@ -1,0 +1,60 @@
+{
+  "created_at_utc": "2026-11-04T23:43:52.293058+00:00",
+  "status": "checked-local; actual characteristic-p test-ring locality; post-publication cutoff",
+  "parent_milestone": 1671,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.WittCharPRestrictedLocalRing"
+  ],
+  "official_dependencies": [
+    "Mathlib.RingTheory.Ideal.Quotient.Nilpotent",
+    "Mathlib.RingTheory.LocalRing.Basic"
+  ],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPRestrictedLocalRing.lean",
+      "original_sha256": "77367a27a5c14f9d1572ee62c32cb9b9512c97458aa79a68cce69c5014863213"
+    },
+    {
+      "path": "verification/restart5/M1672_CHAR_P_RESTRICTED_LOCALITY_REVIEW.json",
+      "original_sha256": "b0dfab3ce9026d03004cab05aa1b8deadc1cc9582b357125745d67a29008b2f2"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1672.md",
+      "original_sha256": "29f146c55d89d6403e9749aa8f0787e2453803d19a82520da60b513230611723"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedLocalRing.json",
+      "original_sha256": "58e1b957766052a7542d070741f6469c5fc226dc64b043ec257771950241b0a3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedLocalRing.log",
+      "original_sha256": "2008e60cbddd98c4c8ab084df1d0c8770074492c3d1ebc609bc76257f119bb5a"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-restricted-local-ring-independent-20261104T234236Z.json",
+      "original_sha256": "3eafc508b799546cbfc5cc76b4d5e2aec2f2196c3ef06e6728b497262ca3b2a6"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-restricted-local-ring-independent-20261104T234236Z.log",
+      "original_sha256": "467aaa1c4285cba191c020767f0543c5a81164d33c418851452e445e12dcc6c4"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-restricted-local-ring-original-consumer-20261104T234239Z.json",
+      "original_sha256": "12a8dc72ba985e95b1cbed88093930729ad54c462e9890bd0d1b7f053b870a45"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-restricted-local-ring-original-consumer-20261104T234239Z.log",
+      "original_sha256": "338d9be7341373e6c1d67d66d05022d1a5aef5cc7c9a2afaa9a61938bf048d37"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedLocalRingIndependent.lean",
+      "original_sha256": "84d338a5af9e4cc095557817667878f579714f4c10de7897db0c1b223b1a1dbd"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedLocalRingOriginalTypeConsumer.lean",
+      "original_sha256": "1d70c88eb06f1fca3f7bd9e0e3b6c5d5b76cb2878d3477df92adf8b71c77925d"
+    }
+  ]
+}

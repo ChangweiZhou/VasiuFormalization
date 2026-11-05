@@ -1,0 +1,14 @@
+import RequestProject.Reuse.RootsOfUnityColimitStageMono
+set_option pp.universes true
+#check VasiuICM.rootsUnityPrimePowerConstantToTail_app_mono
+#print axioms VasiuICM.rootsUnityPrimePowerConstantToTail_app_mono
+#check VasiuICM.rootsUnityPrimePowerConstantToTail_mono
+#print axioms VasiuICM.rootsUnityPrimePowerConstantToTail_mono
+#check VasiuICM.rootsUnityPrimePowerConstantToTail_colim_mono
+#print axioms VasiuICM.rootsUnityPrimePowerConstantToTail_colim_mono
+#check VasiuICM.rootsUnityPrimePowerConstantStage_ι_retraction
+#print axioms VasiuICM.rootsUnityPrimePowerConstantStage_ι_retraction
+#check VasiuICM.rootsUnityPrimePowerColimitι_mono
+#print axioms VasiuICM.rootsUnityPrimePowerColimitι_mono
+#check VasiuICM.rootsUnityPrimePowerColimitStage_mono
+#print axioms VasiuICM.rootsUnityPrimePowerColimitStage_mono

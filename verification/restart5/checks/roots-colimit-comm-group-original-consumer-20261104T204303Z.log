@@ -1,0 +1,37 @@
+import took 1.58s
+typeclass inference of CategoryTheory.MonObj took 654ms
+type checking took 1.39s
+elaboration took 234ms
+typeclass inference of CategoryTheory.BraidedCategory took 673ms
+type checking took 1.38s
+elaboration took 263ms
+typeclass inference of CategoryTheory.BraidedCategory took 686ms
+typeclass inference of CategoryTheory.MonObj took 1.15s
+type checking took 1.43s
+elaboration took 322ms
+typeclass inference of CategoryTheory.BraidedCategory took 700ms
+typeclass inference of CategoryTheory.MonObj took 1.15s
+type checking took 1.43s
+elaboration took 351ms
+typeclass inference of CategoryTheory.BraidedCategory took 705ms
+typeclass inference of CategoryTheory.GrpObj took 476ms
+type checking took 1.49s
+elaboration took 305ms
+cumulative profiling times:
+	attribute application 0.0841ms
+	compilation (IR) 1.73ms
+	compilation (LCNF base) 5.97ms
+	compilation (LCNF mono) 0.604ms
+	elaboration 1.48s
+	fix level params 0.221ms
+	import 1.58s
+	initialization 29.2ms
+	instantiate metavars 0.156ms
+	interpretation 189ms
+	let-to-have transformation 0.349ms
+	linting 3.02ms
+	parsing 2.09ms
+	process pre-definitions 4.22ms
+	share common exprs 0.531ms
+	type checking 7.12s
+	typeclass inference 6.26s

@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T00:08:21.475606+00:00",
+  "status": "checked-local; enlarged coordinate independence; post-publication cutoff",
+  "parent_milestone": 1676,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.NormalTensorEnlargedSemilinearExt",
+    "RequestProject.Reuse.NormalTensorEnlargedCoordinateIndependence"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalTensorEnlargedCoordinateIndependence.lean",
+      "original_sha256": "dd2143d31e32d0b3323094690d849fed4456be445b5d402214a9cb5886c8ec94"
+    },
+    {
+      "path": "RequestProject/Reuse/NormalTensorEnlargedSemilinearExt.lean",
+      "original_sha256": "2dd3611de5f5962f2a635ac4888a8535653113f10e10a123dec69f110609579d"
+    },
+    {
+      "path": "verification/restart5/M1677_ENLARGED_COORDINATE_INDEPENDENCE_REVIEW.json",
+      "original_sha256": "81e0ecc8b796bab9a7b3320704397353a063d76fe23fc688fb5fb98d5113d4de"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1677.md",
+      "original_sha256": "cfe499203bb51b0b841e333d0581f6f1f8b4b669d1e1e1f1341d1be03fb251c1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalTensorEnlargedCoordinateIndependence.json",
+      "original_sha256": "382c5d783cc29da0fdbdcdd94cfb2d83530031d6382f7b1619c198f8b3634605"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalTensorEnlargedCoordinateIndependence.log",
+      "original_sha256": "597ab5c63a22ea4a63b59eed9739312604aa954e8a5a39bc0163acbd6c64ac80"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalTensorEnlargedSemilinearExt.json",
+      "original_sha256": "934bd4b7e94709d1a31d17d63ba04ff6dcc7e2bba9a6d09d5729bb8bc2fb09ee"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalTensorEnlargedSemilinearExt.log",
+      "original_sha256": "73b0dd44692fbbedfa63b661862762e546545de724ba905219b4117c4e690245"
+    },
+    {
+      "path": "verification/restart5/checks/enlarged-choice-consumer-20261105T000603Z.json",
+      "original_sha256": "2cc11dc08ded204a690498fdfdd0eeaa1c90742108c85d5549a262f0f68503bd"
+    },
+    {
+      "path": "verification/restart5/checks/enlarged-choice-consumer-20261105T000603Z.log",
+      "original_sha256": "2dce8460797ac0fc50bfd66646b951f8a78899af5cafa850592420d6f387e725"
+    },
+    {
+      "path": "verification/restart5/checks/enlarged-choice-independent-20261105T000601Z.json",
+      "original_sha256": "df152f844b0626ca24f014efa10c9dec5d46ffcfd5e83c67da651d4e2019294e"
+    },
+    {
+      "path": "verification/restart5/checks/enlarged-choice-independent-20261105T000601Z.log",
+      "original_sha256": "5613f9ac2ea91a7c09fced87f7eb6221139880e4ecc2bd4255976360c8245574"
+    },
+    {
+      "path": "verification/restart5/checks/enlarged-ext-consumer-20261105T000503Z.json",
+      "original_sha256": "a4e8d27773218029ba156c4e9ff86ac70a64aaba85925d60f302fa874068ca4f"
+    },
+    {
+      "path": "verification/restart5/checks/enlarged-ext-consumer-20261105T000503Z.log",
+      "original_sha256": "ead2cc7e70d6d2cfc447cd91675f93997a41d63b415c1fe12b4875cc30c1472e"
+    },
+    {
+      "path": "verification/restart5/checks/enlarged-ext-independent-20261105T000501Z.json",
+      "original_sha256": "615bdae20e637d93eba46f04244c6ea6ef1d7df1938474deed0a0dd0fb91d673"
+    },
+    {
+      "path": "verification/restart5/checks/enlarged-ext-independent-20261105T000501Z.log",
+      "original_sha256": "e2024688ad1b28ef9ec6c6341646c0c0342872cf86040124526118c33426dfa7"
+    },
+    {
+      "path": "verification/restart5/probes/NormalTensorEnlargedCoordinateIndependenceIndependent.lean",
+      "original_sha256": "ad53eb563b49b90aa372445c4955ecd9a2c94d5bd2be57e8abdfcdaed78766e2"
+    },
+    {
+      "path": "verification/restart5/probes/NormalTensorEnlargedCoordinateIndependenceOriginalTypeConsumer.lean",
+      "original_sha256": "75fbeee7a82dc37c02704f4739dd840118c933c0a69ad134637af444aca10346"
+    },
+    {
+      "path": "verification/restart5/probes/NormalTensorEnlargedSemilinearExtIndependent.lean",
+      "original_sha256": "91307c92e47176d6bc067c30048e5f1b5b899111290cce8168d034213bccf11c"
+    },
+    {
+      "path": "verification/restart5/probes/NormalTensorEnlargedSemilinearExtOriginalTypeConsumer.lean",
+      "original_sha256": "3e2eb08e1d78cd71b99776dcf018e3eb4679339f4e6bafd68833dd413054cfa5"
+    }
+  ]
+}

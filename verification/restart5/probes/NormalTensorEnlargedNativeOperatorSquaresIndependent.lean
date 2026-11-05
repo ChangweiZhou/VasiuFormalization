@@ -1,0 +1,4 @@
+import RequestProject.Reuse.NormalTensorEnlargedNativeOperatorSquares
+set_option pp.universes true
+#check @VasiuICM.normalTensorEnlarged_native_operator_squares
+#print axioms VasiuICM.normalTensorEnlarged_native_operator_squares

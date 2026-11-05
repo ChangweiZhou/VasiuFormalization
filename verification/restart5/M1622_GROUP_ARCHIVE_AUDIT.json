@@ -1,0 +1,57 @@
+{
+  "status": "UNCOMPILED_TA_ONLY_ARCHIVE_RECHECK_CANDIDATE",
+  "archive": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/current-source-recovery-20261104T161350Z.zip",
+  "archive_member": "READONLY_NOT_RUNTIME5_RECHECKED/abelian-pdivisible/PDivisibleGroup.lean",
+  "files": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/PDivisibleGroupArchiveOriginal.lean",
+      "sha256": "5a56c764c2e2b01740280ade549e011aaf361654bba75bf287ea28341a32a6e6"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/PDivisibleGroup.lean",
+      "sha256": "5a56c764c2e2b01740280ade549e011aaf361654bba75bf287ea28341a32a6e6"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/PDivisibleGroupOriginalTypeConsumer.lean",
+      "sha256": "0805752e282e4b0564e7c6542c234b710d3d7248d1640a223a683c711e6270f9"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/PDivisibleGroupIndependent.lean",
+      "sha256": "6beac2ff852dee22646e5328d130dc47ccf500bb3e2e0a0f604d1b9bade05ef9"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/PDivisibleGroupCompatibility.diff",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "change_scope": "Source byte-for-byte identical to archived original. No proof, statement, import or comment edits.",
+  "exported_interface": [
+    "PDivisibleGroup",
+    "PDivisibleGroup.mk",
+    "PDivisibleGroup.stage",
+    "PDivisibleGroup.finiteLocallyFree",
+    "PDivisibleGroup.transition",
+    "PDivisibleGroup.transition_hom",
+    "PDivisibleGroup.transition_isClosedImmersion",
+    "PDivisibleGroup.killed_by",
+    "PDivisibleGroup.torsionIso",
+    "PDivisibleGroup.torsionIso_comp_incl",
+    "PDivisibleGroup.toTorsionTowerData",
+    "PDivisibleGroup.trivialTorsionHom",
+    "PDivisibleGroup.trivialTorsionIso",
+    "PDivisibleGroup.trivialTorsionIso_hom_comp_struct",
+    "PDivisibleGroup.trivial",
+    "CommGroupSchemeOver.trivial_mulByN",
+    "CommGroupSchemeOver.trivial_one"
+  ],
+  "accepted_donors": [],
+  "pending_dependency": "PDivisibleTower compatibility candidate requires all three checks before this module.",
+  "record_limits": [
+    "Historical names and source comments are preserved, but these are only finite-stage records, not full Barsotti-Tate sheaf foundations.",
+    "Neither TorsionTowerData nor PDivisibleGroup asserts transition IsMonHom.",
+    "PDivisibleGroup omits rank/height, fppf epimorphic power maps, sheaf colimits and sheaf p-divisibility.",
+    "IsFiniteLocallyFreeMorphism is defined as finite AND flat AND locally of finite presentation; no rank theorem is extracted."
+  ],
+  "possible_proof_only_recheck_issue": "PDivisibleTower IsClosedImmersion.of_comp may need explicit Mono/separated inference for the target torsion inclusion; no preemptive change made.",
+  "execution": "No compilation, restoration to production, downloads or publication."
+}

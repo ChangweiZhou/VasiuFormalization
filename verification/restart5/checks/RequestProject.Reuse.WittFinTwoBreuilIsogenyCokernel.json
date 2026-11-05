@@ -1,0 +1,121 @@
+{
+  "module": "RequestProject.Reuse.WittFinTwoBreuilIsogenyCokernel",
+  "start_utc": "2026-11-04T16:09:04.076465+00:00",
+  "source_sha256": "aa7c2fbaf90a820a4f3da369ad5151a931565111a707c96f63b19f5b1a65ed94",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFinTwoBreuilIsogenyCokernel.olean",
+    "RequestProject/Reuse/WittFinTwoBreuilIsogenyCokernel.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.RingTheory.Flat.TorsionFree": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.ilean",
+        "bytes": 15118,
+        "sha256": "508a69f5ceadf9be6baf21875c069b2ce87a09544276db99008479ee51b4b0c4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.ilean.hash",
+        "bytes": 16,
+        "sha256": "8f3c952dccea6e36ac714e891ee3b78a8bef77c1e0b4fbddba61fd3b0331f22e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.ir",
+        "bytes": 1824,
+        "sha256": "df9c83984ae40dee21af916ce921d4495424badf850344990b21acbfea7654e8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.ir.hash",
+        "bytes": 16,
+        "sha256": "91c6b1b37896040c59e64596b34e39610449175c931d17afe0a0df77b111b890"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.olean",
+        "bytes": 64304,
+        "sha256": "0d83d199318e243b4e10307cba0b0392f8e8283a2881ee6947ba2c96be51d3d7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.olean.hash",
+        "bytes": 16,
+        "sha256": "bae3e81ec5c8e647237922c2c5fbe603d6fe2db6c7f639ccf20330aa6133c030"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.olean.private",
+        "bytes": 214472,
+        "sha256": "464985cfcc1949b2c8fb8358fd3ef27a9a5fa7f26d4718ab0297d4c8c040dc07"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.olean.private.hash",
+        "bytes": 16,
+        "sha256": "7255b1699060596bea59b539083f09899352bb4ed90df5f08a4680ed561aa1a2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.olean.server",
+        "bytes": 5720,
+        "sha256": "cc7ae010feb675649b05ccffc898ad56d5004844402a09d39f73c2113a1c0b06"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.olean.server.hash",
+        "bytes": 16,
+        "sha256": "4fea14452b09070dbbc7c3113aa9fa3f7ac5c4a0b1cf772722b06f2ad6bbeafb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/TorsionFree.trace",
+        "bytes": 247,
+        "sha256": "8976c33eac0f07673f21e72637b9b3dfbe59ecff393f732e10c986e07b7f031a"
+      }
+    ],
+    "RequestProject.Reuse.WittFinTwoBreuilReversePair": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoBreuilReversePair.olean",
+        "bytes": 86160,
+        "sha256": "385ab7f901c660eca0e2b54f3db1aeb63de389934f0e4e20fdd8bbaea62297dd"
+      }
+    ],
+    "RequestProject.Reuse.BreuilMorphismCokernelOperators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilMorphismCokernelOperators.olean",
+        "bytes": 552176,
+        "sha256": "2114918d46f075ecdd850f936286191915caa77efba9e88877705bf6a8068c2d"
+      }
+    ],
+    "RequestProject.Reuse.AwayLocalizedSurjectionCokernelTorsion": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AwayLocalizedSurjectionCokernelTorsion.olean",
+        "bytes": 209472,
+        "sha256": "f633167684033514f5385bb689b505b1e01f3e73efb351308afd7bdc31e41536"
+      }
+    ],
+    "RequestProject.Reuse.AwayLocalizedInjectivityDescent": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AwayLocalizedInjectivityDescent.olean",
+        "bytes": 131976,
+        "sha256": "6f9dc30da79e4d9cce49e9ca15a52ef48d55e13bcd9416d5e815a88437bdfac0"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T16:09:10.242457+00:00",
+  "log_sha256": "ccca9fbb160c62a44ae0adfceb8d22b5ba604d1cfb7d52b56055993b38c70987",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoBreuilIsogenyCokernel.olean",
+      "bytes": 1687600,
+      "sha256": "541947ba79209e96be017f5d4db7df0fda20f5eaaecd79e56db1f4b242aa21a1"
+    }
+  ]
+}

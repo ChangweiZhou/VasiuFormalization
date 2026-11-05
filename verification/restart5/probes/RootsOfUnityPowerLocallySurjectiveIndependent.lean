@@ -1,0 +1,12 @@
+import RequestProject.Reuse.RootsOfUnityPowerLocallySurjective
+set_option pp.universes true
+#check @VasiuICM.rootsUnityFlatLfpPretopology
+#print axioms VasiuICM.rootsUnityFlatLfpPretopology
+#check @VasiuICM.rootsUnityFlatLfpTopology
+#print axioms VasiuICM.rootsUnityFlatLfpTopology
+#check @VasiuICM.rootsUnityFlatLfpOverTopology
+#print axioms VasiuICM.rootsUnityFlatLfpOverTopology
+#check @VasiuICM.rootsUnityPowerRepresentableMap
+#print axioms VasiuICM.rootsUnityPowerRepresentableMap
+#check @VasiuICM.rootsUnityPowerRepresentableMap_isLocallySurjective
+#print axioms VasiuICM.rootsUnityPowerRepresentableMap_isLocallySurjective

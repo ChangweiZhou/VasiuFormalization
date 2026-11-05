@@ -1,0 +1,4 @@
+import RequestProject.Reuse.AwayLocalizedInjectivityDescent
+set_option pp.universes true in
+#check VasiuICM.awayLocalizedMap_injective_of_source_regular
+#print axioms VasiuICM.awayLocalizedMap_injective_of_source_regular

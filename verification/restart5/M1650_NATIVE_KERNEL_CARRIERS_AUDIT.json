@@ -1,0 +1,21 @@
+{
+  "status": "UNCOMPILED proof-only native-carrier repair",
+  "before_sha256": "213d5df62c351eb00765fc3c7e89bb44de129d2a6f8dd947f44924fc89aa1756",
+  "after_sha256": "e23a28f4fb1da32e6a40ff32d854e7a3ad24e9a1ede4d488fd0b565de4e4126d",
+  "change": "Type existing j and q aliases between original rootsUnityCommGroupSheaf .X carriers, retaining exactly the same F.map expressions. This exposes existing native group/MonObj instances for one and one_comp.",
+  "unchanged": [
+    "All theorem signatures, native operations/site/universes and actual morphisms.",
+    "Original full consumer and independent probe."
+  ],
+  "diagnosis": "Full exact quarantined named log read: missing OfNat Hom1 and MonObj on hidden F.obj target. No compiler invoked.",
+  "files": {
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityNativePowerKernel.lean": "e23a28f4fb1da32e6a40ff32d854e7a3ad24e9a1ede4d488fd0b565de4e4126d",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityNativePowerKernelBeforeNativeCarrierRepair.lean": "213d5df62c351eb00765fc3c7e89bb44de129d2a6f8dd947f44924fc89aa1756",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityNativePowerKernelNativeCarrierRepair.diff": "3401b5e949bf5e4f508d25d077c02cd7c0f2a5cfeb969d57fc166260a13b7dd6",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityNativePowerKernelOriginalTypeConsumer.lean": "be467c9ab7e2dfd4c1276971c65c8ea940d71299597ed4935faf96166d6e61a6",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityNativePowerKernelIndependent.lean": "d77fcecf4dc473b0e13b8797e3f546c48be377aabe5251c1da67ec90f9950840",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T214507Z-M1650NativeKernelProofFailure/RootsOfUnityNativePowerKernel.lean": "213d5df62c351eb00765fc3c7e89bb44de129d2a6f8dd947f44924fc89aa1756",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T214507Z-M1650NativeKernelProofFailure/RequestProject.Reuse.RootsOfUnityNativePowerKernel.json": "7e36d22f0e8432b7baef4958d1b9cc69147f17ccd0066c5adcce2c558ba80742",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T214507Z-M1650NativeKernelProofFailure/RequestProject.Reuse.RootsOfUnityNativePowerKernel.log": "68bc6e9181bb75f7bb6563ff60c750743046a76ae9bcca38291e1642a0f4b0ad"
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "milestone": "M1649",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityColimitStageMono.lean",
+  "source_sha256": "1fc0a9980afecbd0b6fc25103fe8341898c03987248175eb0d8e0bafc94b3d1a",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityColimitStageMono.json",
+      "receipt_sha256": "9a91e2f0f5a70dcbe76063a6662ef6093c0b2cca2cd2fe54d0985bd219a49ad8",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityColimitStageMono.lean",
+      "source_sha256": "1fc0a9980afecbd0b6fc25103fe8341898c03987248175eb0d8e0bafc94b3d1a",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityColimitStageMono.log",
+      "log_sha256": "571e6bec79fa78aa8103858ba4c9139e8d1d47dafa452544fdbeb52d881afff1",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T21:37:58.321383+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitStageMono.olean",
+          "bytes": 121192,
+          "sha256": "88861710edbf60063b1cab5df1f3b5a58db7c1bc6c2dcd08b132a59eef0edb79"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityColimitTailComparison": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitTailComparison.olean",
+            "bytes": 146376,
+            "sha256": "51a25e97b490a4053abf6d98b088b0751b21a52a84e864760cc6f43d06bae16f"
+          }
+        ],
+        "Mathlib.CategoryTheory.Limits.Constructions.EpiMono": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.ilean",
+            "bytes": 11455,
+            "sha256": "9133167236ba6527c11926ef42aac2d20ebec8980d61ca48db80551ace4fe1f8"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.ilean.hash",
+            "bytes": 16,
+            "sha256": "6744b2dcdca6ceb54bfc08fb26a9c07c1d72774e4425500b964f6fecaf998a74"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.ir",
+            "bytes": 1512,
+            "sha256": "5e7d085ead5d9aa4e416afa021fcbf350940aaa5f25fad8027ae479145d13a5a"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.ir.hash",
+            "bytes": 16,
+            "sha256": "aad81cce822f6cae368e17125605d6c22e18fbed7e3a55da7e8e006296cc2c8f"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.olean",
+            "bytes": 81288,
+            "sha256": "51ccb1fe41a740103225cd5760bda48b86a09daa937a274bf34826440f298c8e"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.olean.hash",
+            "bytes": 16,
+            "sha256": "8aa49e5574137c59b753eeb8cc16ae6428b87964fb73912b8471b4457f1727ed"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.olean.private",
+            "bytes": 39552,
+            "sha256": "a062109fe29e7c094b3dff92ad887eab9002e8b6f29f6fb4955de7e9f1bb2f11"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.olean.private.hash",
+            "bytes": 16,
+            "sha256": "dff07a5a099069f18b1d083ca015d587dd41c4343d907da9f7576744cfe196d8"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.olean.server",
+            "bytes": 5056,
+            "sha256": "ab3a4809af8f4cd437e6ca83b8fbd822159dbd6540ba330df15bf31b75c5b77b"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.olean.server.hash",
+            "bytes": 16,
+            "sha256": "48fded453c5d1489b98ac90d8ae14990f855824d8ee4c0aa2d738e78dafc89b4"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.trace",
+            "bytes": 247,
+            "sha256": "128deef3a32c797195d04ec95151e5785eebfe7c4858a1612e7e99f169a4eb59"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityColimitStageMono.olean",
+        "RequestProject/Reuse/RootsOfUnityColimitStageMono.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-stage-mono-independent-20261104T213758Z.json",
+      "receipt_sha256": "bf6e2d9ceafb996cadf8c2944338a4182d01e5e89c997d4a14dd6342b2c9c714",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitStageMonoIndependent.lean",
+      "source_sha256": "1219a161b18be5d86632a5ed32087c5bb72c58c84dc007b3b715209ca25eced1",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-stage-mono-independent-20261104T213758Z.log",
+      "log_sha256": "85c66224904a31da7e5f8763bdb7e4ef43135f13f2ef57b041834ae72e5ed780",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T21:38:05.051904+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitStageMonoIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-stage-mono-original-consumer-20261104T213805Z.json",
+      "receipt_sha256": "26b33505a79d1419a8e45879b1470645c5cfcd81449a9cff30b41159c903f89e",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitStageMonoOriginalTypeConsumer.lean",
+      "source_sha256": "7c1c951f9862903dbff969b4fb27c0eeeeac0fbc4be29a57c47305524c46bfd7",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-colimit-stage-mono-original-consumer-20261104T213805Z.log",
+      "log_sha256": "9ea9cc323047c21064e9123754ec56912ecfb0774e349e024c8749759f048704",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T21:38:07.094968+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitStageMonoOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerConstantToTail_app_mono",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerConstantToTail_mono",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerConstantToTail_colim_mono",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerConstantStage_\u03b9_retraction",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerColimit\u03b9_mono",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerColimitStage_mono",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitStageMonoIndependent.lean",
+  "probe_sha256": "1219a161b18be5d86632a5ed32087c5bb72c58c84dc007b3b715209ca25eced1",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitStageMonoOriginalTypeConsumer.lean",
+  "consumer_sha256": "7c1c951f9862903dbff969b4fb27c0eeeeac0fbc4be29a57c47305524c46bfd7",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Six complete original interfaces covering component/natural-transformation/colim monicity, literal retraction, actual underlying inclusion and bundled stage monicity.",
+  "inputs": "Arbitrary commutative R/common u and nonzero natural p, arbitrary stages. No supplied Mono, colimit exactness, retraction or geometry premise.",
+  "construction": "Actual root divisibility inclusion is a closed immersion, hence mono on schemes and Over. Existing left-exact sheafification preserves that mono, proving each component of the literal constant-to-tail transformation mono. NatTrans.mono_of_mono_app derives transformation mono; derived M1642 finite-limit preservation gives mono after colim.",
+  "stage_factorization": "Constant-stage colimit inclusion has canonical retraction to constant cocone by colimit.\u03b9_desc, hence is mono. Compose it with the colim transformation mono and actual M1648 tail comparison iso. Literal stage-factorization readback identifies the composite with the original canonical stage inclusion; no replacement arrow.",
+  "internal_group": "Same bundled stage map is mono by its exact underlying readback and faithful forgetful reflection. Native groups, site and Type(u+1) unchanged.",
+  "universe_axioms": "Six public declarations independently checked at arbitrary common u and exactly standard propext/Classical.choice/Quot.sound.",
+  "official_direct_source": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/Mathlib/CategoryTheory/Limits/Constructions/EpiMono.lean",
+    "sha256": "ebf2df43997823520d384dd3ef08f0b1ea301fd50801cf0991a161ea410e141e",
+    "artifacts": "All named-receipt direct artifacts individually verified; no build or restoration performed.",
+    "provenance_boundary": "Installed source/artifact identity checked; no unverified archival-origin assertion."
+  },
+  "boundary": "Actual stage maps into the existing colimit are monic. Finite-stage kernel identification and general group realization remain open separately.",
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Three fresh source-bound terminal-zero receipts, production/TA equality and all source/log/compiler/output/receipt-listed direct dependency hashes verified. No compilation or accepted-source edits."
+}

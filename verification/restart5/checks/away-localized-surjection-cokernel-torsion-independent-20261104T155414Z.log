@@ -1,0 +1,23 @@
+import took 1.12s
+VasiuICM.awayLocalizedSurjection_exists_cokernelPowerTorsion.{uA, uM, uN} (A : Type uA) [CommRing.{uA} A] (M : Type uM)
+  (N : Type uN) [AddCommGroup.{uM} M] [Module.{uA, uM} A M] [AddCommGroup.{uN} N] [Module.{uA, uN} A N]
+  [Module.Finite.{uA, uN} A N] (t : A) (g : LinearMap.{uA, uA, uM, uN} (RingHom.id.{uA} A) M N) :
+  have U := Submonoid.powers.{uA} t;
+  Function.Surjective.{max (uA + 1) (uM + 1), max (uA + 1) (uN + 1)}
+      ⇑((IsLocalizedModule.map.{uA, uM, max uA uM, uN, max uA uN} U (LocalizedModule.mkLinearMap.{uA, uM} U M)
+            (LocalizedModule.mkLinearMap.{uA, uN} U N))
+          g) →
+    ∃ n,
+      Module.IsTorsionBy.{uA, uN} A (HasQuotient.Quotient.{uN, uN} N (LinearMap.range.{uA, uA, uM, uN} g))
+        (HPow.hPow.{uA, 0, uA} t n)
+'VasiuICM.awayLocalizedSurjection_exists_cokernelPowerTorsion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 129ms
+cumulative profiling times:
+	elaboration 129ms
+	import 1.12s
+	initialization 29.9ms
+	interpretation 122ms
+	linting 0.508ms
+	parsing 0.102ms

@@ -1,0 +1,21 @@
+import took 1.56s
+/tmp/vasiu-arithmetic-base/WittFinTwoWeakWindowCertifiedFixedFamilyOriginalTypeConsumer.lean:16:7: warning: unused variable `hproj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module.Flat took 124ms
+type checking took 164ms
+elaboration took 1.39s
+cumulative profiling times:
+	attribute application 0.0154ms
+	elaboration 1.39s
+	fix level params 2.82ms
+	import 1.56s
+	initialization 30.2ms
+	instantiate metavars 0.0237ms
+	interpretation 224ms
+	linting 7.22ms
+	parsing 8.61ms
+	process pre-definitions 6.3ms
+	share common exprs 8.68ms
+	type checking 164ms
+	typeclass inference 4.5s

@@ -1,0 +1,24 @@
+{
+  "status": "UNCOMPILED narrow native-instance proof repair",
+  "before_sha256": "34d138e57c086e9d209d9ad0b5dcce1cac260d05e50ae377802430a8027bca3b",
+  "after_sha256": "27004e7a5c61309d3cdf6d8eec6155740f47699b9e2d7d1931a00aec72b9fd31",
+  "changes": [
+    "Expose existing L.comm at the projected L.toMon.X before forming the native power of the bundled monoid identity.",
+    "Replace generic pow_comp rewrite search with explicitly typed source/target native carrier equality hipow and typed precomposition equality hicomp. Then rewrite only those proven equalities."
+  ],
+  "unchanged": [
+    "Every declaration signature, native action, universe/site and stage square.",
+    "Full original consumer and independent probe."
+  ],
+  "diagnosis": "Read quarantined exact log: HPow on L.toMon endomorphisms missing; generic pow_comp rewrite cannot infer IsMonHom i. No compile performed.",
+  "files": {
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitPowerEpi.lean": "27004e7a5c61309d3cdf6d8eec6155740f47699b9e2d7d1931a00aec72b9fd31",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitPowerEpiBeforeNativeInstanceRepair.lean": "34d138e57c086e9d209d9ad0b5dcce1cac260d05e50ae377802430a8027bca3b",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitPowerEpiNativeInstanceRepair.diff": "0254d2b54e0bfc7323109a83d855c50e3af4424d7fd17b936203f8d8d5a4607c",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitPowerEpiOriginalTypeConsumer.lean": "de030d8650f5406d4dca175a546695be2f664a7b2903d7ea3b1a48af80542b45",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnityColimitPowerEpiIndependent.lean": "132a2e005474226818305375ad4191519824f4b15e745f870443f1d75267fc6a",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T212754Z-M1647TypedPowerCancellationFailure/RootsOfUnityColimitPowerEpi.lean": "34d138e57c086e9d209d9ad0b5dcce1cac260d05e50ae377802430a8027bca3b",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T212754Z-M1647TypedPowerCancellationFailure/RequestProject.Reuse.RootsOfUnityColimitPowerEpi.json": "d5b8310b3567ddff5d7278a83f7e06161840cbd6ae82d91b2df43d021c333036",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T212754Z-M1647TypedPowerCancellationFailure/RequestProject.Reuse.RootsOfUnityColimitPowerEpi.log": "e47e735323e9d15a4454d552cbb84df94121638fd7e6b7bd59028a8bf65cb18c"
+  }
+}

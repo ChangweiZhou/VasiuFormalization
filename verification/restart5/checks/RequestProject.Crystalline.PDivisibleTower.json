@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Crystalline.PDivisibleTower",
+  "start_utc": "2026-11-04T17:52:54.547286+00:00",
+  "source_sha256": "c1217e575b4deabeb205c4380a14a01dabd119c1f287cdc9edfff31c9c4b743f",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Crystalline/PDivisibleTower.olean",
+    "RequestProject/Crystalline/PDivisibleTower.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Crystalline.AbelianSchemeCore": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Crystalline/AbelianSchemeCore.olean",
+        "bytes": 126456,
+        "sha256": "b23fe4c80f3657bdf8324379f756b8f10257d9a1b5988990b4216bc1eb97ed0f"
+      }
+    ],
+    "RequestProject.Crystalline.IntrinsicTorsionDivisibility": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Crystalline/IntrinsicTorsionDivisibility.olean",
+        "bytes": 106744,
+        "sha256": "1d2145e5d0a456f69b2dbbdd988329f1aa8cf869d8f8c619437208b2ca4a9445"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T17:52:57.045607+00:00",
+  "log_sha256": "53920fd7d86fecc566186dc87e446371a6834a08c6ad4c4b25700e69b94409cf",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Crystalline/PDivisibleTower.olean",
+      "bytes": 172768,
+      "sha256": "aed892a918aaf0d889425c850d31118c2ddef90013bc35b3561f62bbecbb0a65"
+    }
+  ]
+}

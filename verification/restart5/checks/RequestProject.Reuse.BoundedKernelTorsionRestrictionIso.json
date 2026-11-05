@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.BoundedKernelTorsionRestrictionIso",
+  "start_utc": "2026-11-04T16:52:15.838805+00:00",
+  "source_sha256": "ad792d632fa3794dfcbca83bb6e4a0bb6bbbae034d04ee64ac85ffabc769b68f",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/BoundedKernelTorsionRestrictionIso.olean",
+    "RequestProject/Reuse/BoundedKernelTorsionRestrictionIso.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.IntrinsicTorsionMorphism": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IntrinsicTorsionMorphism.olean",
+        "bytes": 177744,
+        "sha256": "007527db0e4f00c42dc73d17cc276e2da877bab73a86425678f0dd755e07126c"
+      }
+    ],
+    "RequestProject.Reuse.CommGroupSchemeKernelPrimePowerTorsion": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/CommGroupSchemeKernelPrimePowerTorsion.olean",
+        "bytes": 127208,
+        "sha256": "a117ba26991d4a2f312439730f59b8864fd25dc206ef88014f2de6ba67ffa1bb"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T16:52:18.196012+00:00",
+  "log_sha256": "0540b032746b00061b5817fad17e0ede4ce6e6c7c4df41e93bbed15dfbeda923",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/BoundedKernelTorsionRestrictionIso.olean",
+      "bytes": 154832,
+      "sha256": "b4e130b485f0356f782677b91f3c5fb5e7af1f47dc98bf6769c79422ff6e099e"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "milestone": "M1660",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittBreuilAdditiveRangePresentation.lean",
+  "source_sha256": "8bc796e22cbc5f0c2d9b35249ff0eec9bbd2f21a114fceaf896cb8f0e0511217",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittBreuilAdditiveRangePresentation.json",
+      "receipt_sha256": "d4b37bb45bde4bef52bf1ece96e9fb7f9d6f7a68c3f71a3c5242d797fd9e64c5",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittBreuilAdditiveRangePresentation.lean",
+      "source_sha256": "8bc796e22cbc5f0c2d9b35249ff0eec9bbd2f21a114fceaf896cb8f0e0511217",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittBreuilAdditiveRangePresentation.log",
+      "log_sha256": "6ed4f4442d9fd4833093fb23a36873cb61d2211e7a798b065992c98def759404",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T22:35:30.257602+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittBreuilAdditiveRangePresentation.olean",
+          "bytes": 823904,
+          "sha256": "7ad1ace8e307b35b6a3afc2a1766b55610aa1ed014923970085a109165043daf"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WindowAdditiveOperatorCokernel": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WindowAdditiveOperatorCokernel.olean",
+            "bytes": 298056,
+            "sha256": "ea876a105b82ef50204c12e267015713289c5561345b490dcbbeb4b0659b3527"
+          }
+        ],
+        "RequestProject.Reuse.WittFinTwoDividedFrobenius": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittFinTwoDividedFrobenius.olean",
+            "bytes": 432248,
+            "sha256": "95a16a02d51f040702ffa0e735c733702178e4e3726ed5fdd70d68446077d256"
+          }
+        ],
+        "RequestProject.Reuse.BreuilRangeWindowOperators": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilRangeWindowOperators.olean",
+            "bytes": 439808,
+            "sha256": "2c0afae16035c27d0bfea87cd299506d4894dbd891c75141b8af31e649da0d2b"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittBreuilAdditiveRangePresentation.olean",
+        "RequestProject/Reuse/WittBreuilAdditiveRangePresentation.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-additive-range-presentation-independent-20261104T223530Z.json",
+      "receipt_sha256": "58e9c3a2f69868efb3a6bb4a458f5df16c42dd49907f70fd1993e5fe8a3a5def",
+      "source": "/tmp/vasiu-arithmetic-base/WittBreuilAdditiveRangePresentationIndependent.lean",
+      "source_sha256": "82176ff38ab1c3449d5f8feab4d4536d3899a21b5a038a0db816e7efefc3df1f",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-additive-range-presentation-independent-20261104T223530Z.log",
+      "log_sha256": "3c06087c3c29bbba856ab799a7955ed4fd9d8fb1465e751c9bb1e72b2f118262",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T22:35:32.827834+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittBreuilAdditiveRangePresentationIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-additive-range-presentation-original-consumer-20261104T223532Z.json",
+      "receipt_sha256": "5a2d198e1e3354feeae30d940f82d9b37e7cb943b7587290c5ae64000f92d2e7",
+      "source": "/tmp/vasiu-arithmetic-base/WittBreuilAdditiveRangePresentationOriginalTypeConsumer.lean",
+      "source_sha256": "bf9b7debec61b4bdb79e9a21107e7673bd8cdd80668a7458e4b1dfcaf8e8d4aa",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-breuil-additive-range-presentation-original-consumer-20261104T223532Z.log",
+      "log_sha256": "f1f9f9b8b0b7fa7e1b726f1b432999d2a045cbbaed4c65d64add1b68be249f60",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T22:35:35.443831+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittBreuilAdditiveRangePresentationOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.breuilAdditiveRelation",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.breuilAdditiveRelation_apply",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.breuilRangeWindow_additiveRelation_range",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittBreuil_exists_additiveRangePresentation",
+      "universes": [
+        "u_1",
+        "u_2",
+        "u_3"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/WittBreuilAdditiveRangePresentationIndependent.lean",
+  "probe_sha256": "82176ff38ab1c3449d5f8feab4d4536d3899a21b5a038a0db816e7efefc3df1f",
+  "consumer": "/tmp/vasiu-arithmetic-base/WittBreuilAdditiveRangePresentationOriginalTypeConsumer.lean",
+  "consumer_sha256": "bf9b7debec61b4bdb79e9a21107e7673bd8cdd80668a7458e4b1dfcaf8e8d4aa",
+  "consumer_unchanged": true,
+  "consumer_coverage": "All four complete original interfaces, including the entire full-S existential tuple and every original product/operator/action/generation clause.",
+  "generic_relation": "Actual additive map from original Breuil Q to native sigma-twist is canonical tensor semilinear map minus original phi. Element readback is literally 1 tensor q minus phi(q).",
+  "range_equality": "For any native D with its stated pure-generator readback, equality of actual additive ranges follows in both directions from the surjective rangeRestrict representation. No injectivity, normal form or replacement carrier is needed for this generic lemma.",
+  "full_S_inputs": "Prime p, perfect characteristic-p field k; full S=W(k)[[X0,X1]], E=p-X0, actual wittPowerSeriesFrobenius; arbitrary finite basis of original Q and E-torsion of actual coker(phi). No supplied psi, D, F, product or generation premise.",
+  "full_S_construction": "Derives domain and E nonzero from checked full-S donors; invokes breuilCokernel_exists_rangeWindowOperators once to produce the same psi,D,F. Retains both E-products, D/F pure readbacks, E-containment, exact wittFinTwoDividedFrobenius ideal action and D image span. Appends the original-generator differential formula and exact additive relation-range equality.",
+  "frame_boundary": "Uses the actual principal divided Frobenius and native sigma. No identification of theta=sigma(E) with p is asserted; this is not an enlarged restricted-Witt-frame or BT realization result.",
+  "universe_axioms": "Four independently declared universe roles uA,uQ,uK,uI: generic declarations use independent uA/uQ and actual full-S theorem uses independent uK/uQ/uI. First two declarations use propext/Quot.sound; last two standard propext/Classical.choice/Quot.sound. No private declarations.",
+  "repair": {
+    "audit": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1660_RANGE_RESTRICT_COERCION_AUDIT.json",
+    "audit_sha256": "4cc51dfaaa131b09ba6c6e16c5b42be505ec4b8b8e6ae18a9b13644cba4edd8c",
+    "before_sha256": "c3b30bd369306a093d7e0bf30d17c7eca6658ad3efff0979f91e680bba908789",
+    "exact_reversal_verified": true,
+    "change": "Exactly three indented rfl lines after existing simp only close rangeRestrict subtype-coercion residuals. No other accepted-source bytes differ from preserved original.",
+    "status_note": "Proposed-only wording retained as pre-run provenance; fresh gates establish acceptance.",
+    "historical_evidence": "All original/proposed/consumer/probe and quarantined failure file hashes in audit verified."
+  },
+  "boundary": "Exact additive presentation of internally constructed full-S range-window operators. Not an S-linear additive differential quotient, not a proof of injectivity/exactness of that additive differential, not display base change or group realization.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Three fresh source-bound terminal-zero receipts; production/TA equality, unchanged full consumer and all source/log/compiler/output/receipt-listed direct dependency hashes verified. No compilation or source edits."
+}

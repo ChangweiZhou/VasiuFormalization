@@ -1,0 +1,60 @@
+import took 1.28s
+VasiuICM.wittTest_isUnit_iff_residue.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (k : Type u_2) [inst_1 : Field.{u_2} k]
+  (ρ : RingHom.{u_1, u_2} A k),
+  Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ →
+    ∀ (N : Nat),
+      Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1} →
+        ∀ (a : A), Iff (IsUnit.{u_1} a) (Ne.{u_2 + 1} (ρ a) 0)
+'VasiuICM.wittTest_isUnit_iff_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.wittTest_isLocalRing.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (k : Type u_2) [inst_1 : Field.{u_2} k]
+  (ρ : RingHom.{u_1, u_2} A k),
+  Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ →
+    ∀ (N : Nat),
+      Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1} →
+        IsLocalRing.{u_1} A
+'VasiuICM.wittTest_isLocalRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.wittCharPRestrictedResidue.{u_1,
+  u_2} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [inst_2 : CharP.{u_1} A p] →
+          (k : Type u_2) →
+            [inst_3 : Field.{u_2} k] →
+              [inst_4 : CharP.{u_2} k p] →
+                [inst_5 : PerfectRing.{u_2} k p] →
+                  (ρ : RingHom.{u_1, u_2} A k) →
+                    (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) →
+                      (N : Nat) →
+                        (hN :
+                            Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N)
+                              Bot.bot.{u_1}) →
+                          RingHom.{u_1, u_2} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ N hN)) k
+'VasiuICM.wittCharPRestrictedResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 398ms
+VasiuICM.wittCharPRestricted_isUnit_iff_residue.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (N : Nat)
+  (hN : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1})
+  (w : ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ N hN)),
+  Iff (IsUnit.{u_1} w) (Ne.{u_2 + 1} ((VasiuICM.wittCharPRestrictedResidue.{u_1, u_2} p A k ρ hρ N hN) w) 0)
+'VasiuICM.wittCharPRestricted_isUnit_iff_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 414ms
+VasiuICM.wittCharPRestricted_isLocalRing.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (N : Nat)
+  (hN : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1}),
+  IsLocalRing.{u_1} ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ N hN)
+'VasiuICM.wittCharPRestricted_isLocalRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 413ms
+cumulative profiling times:
+	elaboration 1.4s
+	import 1.28s
+	initialization 29.8ms
+	interpretation 144ms
+	linting 1.65ms
+	parsing 0.472ms

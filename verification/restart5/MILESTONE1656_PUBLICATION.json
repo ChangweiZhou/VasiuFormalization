@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T22:16:14.729663+00:00",
+  "status": "checked-local; all-exponent native prime-power epimorphy; post-publication cutoff",
+  "parent_milestone": 1655,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.RootsOfUnityColimitPrimePowerEpi"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RootsOfUnityColimitPrimePowerEpi.lean",
+      "original_sha256": "8177ead164b92a73de3e5da1ff71dcb329a6932c9379b81f8f4a127d556a9814"
+    },
+    {
+      "path": "verification/restart5/M1656_COLIMIT_PRIME_POWER_EPI_REVIEW.json",
+      "original_sha256": "2f023a1326cab7ed562b7fb098fddb7221259245a123b9e35a2e470e2b123c36"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1656.md",
+      "original_sha256": "8159dc7c7ebe65b842cac28ae1f08e0b2786d75227106cf0b64d150ac32ca9fd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityColimitPrimePowerEpi.json",
+      "original_sha256": "a2da9361281d1a6843364012897f577627714375f1fde08f830858484ce171b8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityColimitPrimePowerEpi.log",
+      "original_sha256": "fc5eff936a71e90d2a7955f43a4e7297329e52d1b1029769d6bdb61e069973ce"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-prime-power-epi-independent-20261104T221513Z.json",
+      "original_sha256": "a417d91fafae1691190a717f3a3c0974ab0809a69734f45a51e3e3ad18bde7b4"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-prime-power-epi-independent-20261104T221513Z.log",
+      "original_sha256": "1b93296a845a475a07cc64bbfd04c6c3a0cbaa2f27474d7f0fd7a6597ccbb193"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-prime-power-epi-original-consumer-20261104T221520Z.json",
+      "original_sha256": "147b36da0ee6736530e6c5f572c0bc5866f0e3554ada5543d062cb226b77cfe1"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-prime-power-epi-original-consumer-20261104T221520Z.log",
+      "original_sha256": "6b7b76318a2dd02e0036eab85c67275be2527c33efc5bef491b986c31ac11262"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityColimitPrimePowerEpiIndependent.lean",
+      "original_sha256": "2784bee9782464c32c78558b5458a98a114c67f59d669e85a1f4ba235050eb24"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityColimitPrimePowerEpiOriginalTypeConsumer.lean",
+      "original_sha256": "92a476b2f6cb0c0bb05d18e2b203548c2a9abbb0d6aa3a9d6684322ff48e56b6"
+    }
+  ]
+}

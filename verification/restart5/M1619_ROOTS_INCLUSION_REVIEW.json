@@ -1,0 +1,298 @@
+{
+  "milestone": "M1619",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityDivisibilityInclusion.lean",
+  "source_sha256": "02b79e6e19da5d9f71736405493406c92cdfba834fe0dfce7af872b0ba1c3400",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityDivisibilityInclusion.json",
+      "receipt_sha256": "9d8f599349daf1f9abe57be77f033fc88b3c0c7afdb2a72dd7507594e828f0af",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityDivisibilityInclusion.lean",
+      "source_sha256": "02b79e6e19da5d9f71736405493406c92cdfba834fe0dfce7af872b0ba1c3400",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityDivisibilityInclusion.log",
+      "log_sha256": "bc338588486862b0a04f87efafbb19e619856f3f0a920ce7eb6bb1797e5993b1",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T17:38:04.003392+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityDivisibilityInclusion.olean",
+          "bytes": 224832,
+          "sha256": "2d011c34a206d9f6335ebaecbbde3e778f968ecf246b9bad64c5276ee07bba7a"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityGroupScheme": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityGroupScheme.olean",
+            "bytes": 314416,
+            "sha256": "664958593f11a4004b6e02e9535fac93e16ee3c3f765517f7302f10b3661c9f1"
+          }
+        ],
+        "RequestProject.Crystalline.KernelGroupObject": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Crystalline/KernelGroupObject.olean",
+            "bytes": 548952,
+            "sha256": "74c0041b08a6018a84101ff04d60580720756dbab28d67a32d60a656e177779a"
+          }
+        ],
+        "Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/ClosedImmersion.ilean",
+            "bytes": 103152,
+            "sha256": "9937d3428cc444c2b6b950f3782a8968c584a8c5d4f69e53f25b3ae03d1ff10d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/ClosedImmersion.ilean.hash",
+            "bytes": 16,
+            "sha256": "6551d1d1cdd88b96172f79b372a7d0742cf8729c5a9e418869632c222d6a84a6"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/ClosedImmersion.ir",
+            "bytes": 1736,
+            "sha256": "755e9caf400a6c6cadedb1d7b072b09e441a6f179ab16c1d5729a8a58ab0bf49"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/ClosedImmersion.ir.hash",
+            "bytes": 16,
+            "sha256": "47c7bf01a7c2a3518ec63698ed0bb0151d3d8bc04620a6f86c449532a4d7b89d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/ClosedImmersion.olean",
+            "bytes": 286136,
+            "sha256": "0a7076851f300a4d0cc9b3288c38b295cb42fa85924b89c95faeb55346c86077"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/ClosedImmersion.olean.hash",
+            "bytes": 16,
+            "sha256": "ab34b6bbf6dbe31414cd02883c209819d8d03ef216ad4488374646f0a6b8f601"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/ClosedImmersion.olean.private",
+            "bytes": 757928,
+            "sha256": "d06039d70889a08e2772cbf920769a802d0f04fe6008e32499f5e856dc6942c3"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/ClosedImmersion.olean.private.hash",
+            "bytes": 16,
+            "sha256": "74126e47aeb728b8fc60796d4878db6dd4610fab85b79a77cfde5bdd87a51155"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/ClosedImmersion.olean.server",
+            "bytes": 18488,
+            "sha256": "6d68216e115d3edca7e9bf2d2c5d6db4039438a97a4c2d6a4803d5d70d573a9e"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/ClosedImmersion.olean.server.hash",
+            "bytes": 16,
+            "sha256": "77dcdd858674a7e88c8a64dc20de4309414a30109d66065cf3d9318705188266"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/AlgebraicGeometry/Morphisms/ClosedImmersion.trace",
+            "bytes": 247,
+            "sha256": "fcf1cf1eb2278f53324132a26bb65eb2989ee1a3f63cb6c5d043a02c257be0f5"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityDivisibilityInclusion.olean",
+        "RequestProject/Reuse/RootsOfUnityDivisibilityInclusion.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-unity-divisibility-independent-20261104T173804Z.json",
+      "receipt_sha256": "613708727334a7247e9ce177ea8f3594b828d6283c1eaec9a9cb845f213038e5",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityDivisibilityInclusionIndependent.lean",
+      "source_sha256": "695650f45758c69eb9769dff01905aea46b1a7802e2ea087bd33676b1d250ae6",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-unity-divisibility-independent-20261104T173804Z.log",
+      "log_sha256": "1ba741b133daf13e561c3e2e033575f2d8373f91e297d21b31d7795065c5e8eb",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T17:38:09.886720+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityDivisibilityInclusionIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-unity-divisibility-original-consumer-20261104T173809Z.json",
+      "receipt_sha256": "2f6ac230dcb63257752b2607b540e2efe434515caa940a5a0e71ca4aa309fa55",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityDivisibilityInclusionOriginalTypeConsumer.lean",
+      "source_sha256": "8f57f7837ff4f538fecffc1ab7af9242c9cfe6b6f6b121d55c7dcee15805587e",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-unity-divisibility-original-consumer-20261104T173809Z.log",
+      "log_sha256": "9bef0b472778e9e58aabd2b95e047c0210fcbb6942ca2372156157a8365fc3f8",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T17:38:11.889439+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityDivisibilityInclusionOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityInclusionAlgHom",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityInclusionAlgHom_root",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityInclusionAlgHom_surjective",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityInclusion",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityInclusion_over",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityInclusion_isClosedImmersion",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityInclusionOver",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityInclusion_point_value",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityInclusionOver_isMonHom",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityDivisibilityInclusionIndependent.lean",
+  "probe_sha256": "695650f45758c69eb9769dff01905aea46b1a7802e2ea087bd33676b1d250ae6",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityDivisibilityInclusionOriginalTypeConsumer.lean",
+  "consumer_sha256": "8f57f7837ff4f538fecffc1ab7af9242c9cfe6b6f6b121d55c7dcee15805587e",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Eight examples cover coordinate algebra map and generator, surjectivity, over-base identity, closed immersion, actual Over map, literal point value, and group compatibility. Scheme-map definition separately inventoried.",
+  "inputs": "Arbitrary commutative R/common universe u and natural m dividing n. Algebra map/surjectivity/scheme map/closed immersion do not require nonzero orders. Actual represented group statements add NeZero m and NeZero n.",
+  "construction": "AdjoinRoot lift sends root_n to root_m, with power relation derived from divisibility. Polynomial representatives give coordinate surjectivity. Spec of that literal map defines the closed immersion mu_m to mu_n; algebra-map compatibility gives the over-base equation. Actual global-section root values remain unchanged on every Over test scheme; pointwise injectivity then proves group compatibility.",
+  "outputs": "Coordinate root_n-to-root_m surjection, actual over-base closed immersion, represented-point unchanged-value readback, and IsMonHom for the same Over morphism.",
+  "repair": {
+    "audits": [
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1619_COERCION_BETA_AUDIT.json",
+        "sha256": "324f882f034641d94065ad0a201b41e8215a5894ac46468448b98491aef74c80"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1619_UNIT_REFLEXIVITY_AUDIT.json",
+        "sha256": "d27e641ad23d049052941d0affa8ccb3bbb36205ceb35e8ea9675651deab1bd2"
+      }
+    ],
+    "old_source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T173527Z-CoercionBetaRewrite/RootsOfUnityDivisibilityInclusion.lean",
+    "old_source_sha256": "1c85c6a00fbdea94f8be2eca73e0b5b164cdabe030732c4f9e9a1335db0fd16c",
+    "intermediate_source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T173656Z-UnitCoercionReflexivity/RootsOfUnityDivisibilityInclusion.lean",
+    "intermediate_source_sha256": "e0fc8ab3dadfb5f1ae4dd8782167a14e4ddc8812c50726455abf2012b83cafd0",
+    "exact_reversals_verified": true,
+    "changes": "Two dsimp only insertions expose coercion beta redexes; one rfl closes unit-coercion reflexivity. No statement/action/consumer changes.",
+    "historical_audit_status": "Failure/unexecuted provenance retained separately; fresh receipts establish acceptance."
+  },
+  "boundary": "No assertion that the inclusion is flat, no etaleness or order-invertibility premise, and no p-divisible tower or group/window equivalence. Finite-flat structure of each group must not be confused with flatness of this inclusion.",
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Nine declarations at arbitrary common universe with standard axioms. All source/receipt/log/compiler/output/direct-dependency hashes verified. No compilation or accepted-source edits."
+}

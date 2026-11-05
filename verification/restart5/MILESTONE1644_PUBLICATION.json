@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T20:50:06.141247+00:00",
+  "status": "checked-local; canonical stage homomorphisms into actual colimit group; post-publication cutoff",
+  "parent_milestone": 1643,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.RootsOfUnityColimitStageHom"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RootsOfUnityColimitStageHom.lean",
+      "original_sha256": "f2cc119e17b6d745c2db197fa11019c5c2324ff213a0087e4602188a1d62e578"
+    },
+    {
+      "path": "verification/restart5/M1644_COCONE_FIELD_ESCAPE_AUDIT.json",
+      "original_sha256": "438e5d9e52bad4a87781d55c5fbfc701c6917c80cedef0312184fda8e1c4bc8a"
+    },
+    {
+      "path": "verification/restart5/M1644_COLIMIT_STAGE_HOM_REVIEW.json",
+      "original_sha256": "32930269a482bce4147d98834862b5dcf52bf9ec423a7b1cb162db70412e73a5"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1644.md",
+      "original_sha256": "2505aaeba805b23b563e39d0510e3088a96336f24f4a40efd19a7796c2d52961"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityColimitStageHom.json",
+      "original_sha256": "28a13822c520f897acccfef79a66fdc9841e1e7c5841d83a154f50d79f5db2ed"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityColimitStageHom.log",
+      "original_sha256": "35b538f7458342eecbeebc337a21ddcf0f938bedae920ee1fdb45e8e8edb65ae"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-stage-hom-independent-20261104T204917Z.json",
+      "original_sha256": "8444d659b5ebd880457265c0bf7c070ea77422ff0aab5829a41e85ff1710c050"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-stage-hom-independent-20261104T204917Z.log",
+      "original_sha256": "552a92871262d83f6ed057b20fd92c2f14323a06eb2fadc05a061af228738647"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-stage-hom-original-consumer-20261104T204923Z.json",
+      "original_sha256": "4ac979013eef6f15d7d940543a9da3b49cdc60d59fcfe1a62dc92eb8914ba0fc"
+    },
+    {
+      "path": "verification/restart5/checks/roots-colimit-stage-hom-original-consumer-20261104T204923Z.log",
+      "original_sha256": "9ba291d1143fdf80e2d599838f57523c5fa0b478ce1d74bebaa189076ee1f312"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityColimitStageHomIndependent.lean",
+      "original_sha256": "3541b160f838937382a2bad5cce2e131c652a65f8b210ffd8a58f184c63d969f"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityColimitStageHomOriginalTypeConsumer.lean",
+      "original_sha256": "468d7c13c53f035e9f1a44b3595603a5cd1ad622fe10bcc87bb640b120b7d1bb"
+    }
+  ]
+}

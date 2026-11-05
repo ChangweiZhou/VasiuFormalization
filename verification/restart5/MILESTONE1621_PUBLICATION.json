@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T17:54:40.282488+00:00",
+  "status": "checked-local; audited torsion tower donor recheck; post-publication cutoff",
+  "parent_milestone": 1620,
+  "parent_commit": "372ddec608979e1162107b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Crystalline.PDivisibleTower"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Crystalline/PDivisibleTower.lean",
+      "original_sha256": "c1217e575b4deabeb205c4380a14a01dabd119c1f287cdc9edfff31c9c4b743f"
+    },
+    {
+      "path": "verification/restart5/M1621_TOWER_COMPATIBILITY_AUDIT.json",
+      "original_sha256": "639ce22a1184ae0ac68dcf825efda4881968e6a50c420e5c422bbbbea20befd3"
+    },
+    {
+      "path": "verification/restart5/M1621_TOWER_RECHECK_REVIEW.json",
+      "original_sha256": "f10e806b9fcf4a234d2e4509c579a2d6145a0b201abe69e6505b46125210b3b7"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1621.md",
+      "original_sha256": "0521fb1d51e414b6792826b9397c1f3a92502c71c0fd3554eb1d7d0be38890de"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Crystalline.PDivisibleTower.json",
+      "original_sha256": "c49e016335841253f1479058bf1318b4c17d32cb9cddec171431d0307ecbc386"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Crystalline.PDivisibleTower.log",
+      "original_sha256": "53920fd7d86fecc566186dc87e446371a6834a08c6ad4c4b25700e69b94409cf"
+    },
+    {
+      "path": "verification/restart5/checks/pdivisible-tower-independent-20261104T175257Z.json",
+      "original_sha256": "eb0a3696cf6bceeb32448c125da6015529cb1b7a2f955bb33012297c74c20016"
+    },
+    {
+      "path": "verification/restart5/checks/pdivisible-tower-independent-20261104T175257Z.log",
+      "original_sha256": "913b404b0a92917c00b964152db51eed03a7b5c5eb1e9afed2b8d9f9dfad6764"
+    },
+    {
+      "path": "verification/restart5/checks/pdivisible-tower-original-consumer-20261104T175318Z.json",
+      "original_sha256": "b873654e8117b75a2754070607ede9e21582cb990e98abb7fb7327394ab9cb43"
+    },
+    {
+      "path": "verification/restart5/checks/pdivisible-tower-original-consumer-20261104T175318Z.log",
+      "original_sha256": "de3384af323c7df6a7b1658bc660d99c88f423206df41dbd86a072f2f53b2d1a"
+    },
+    {
+      "path": "verification/restart5/probes/PDivisibleTowerIndependent.lean",
+      "original_sha256": "7987d6247ec89524ba63ac9bc32a19c67016b3de19e5e784714b7cd1fd89bb49"
+    },
+    {
+      "path": "verification/restart5/probes/PDivisibleTowerOriginalTypeConsumer.lean",
+      "original_sha256": "8fcdafc77563f9c98cf5d8fc67154cb24916ca566729640cc55020842c81af76"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+import RequestProject.Reuse.WittCharPRestrictedJacobson
+set_option pp.universes true
+#check @VasiuICM.wittCharPRestricted_isUnit_iff_head
+#print axioms VasiuICM.wittCharPRestricted_isUnit_iff_head
+#check @VasiuICM.wittCharPRestricted_prime_mem_kernel
+#print axioms VasiuICM.wittCharPRestricted_prime_mem_kernel
+#check @VasiuICM.wittCharPRestricted_kernel_le_jacobson
+#print axioms VasiuICM.wittCharPRestricted_kernel_le_jacobson
+#check @VasiuICM.wittCharPRestricted_kernel_prime_join
+#print axioms VasiuICM.wittCharPRestricted_kernel_prime_join
+#check @VasiuICM.wittCharPRestricted_kernel_prime_le_jacobson
+#print axioms VasiuICM.wittCharPRestricted_kernel_prime_le_jacobson

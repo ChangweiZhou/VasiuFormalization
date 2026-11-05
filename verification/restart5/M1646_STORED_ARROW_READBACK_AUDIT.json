@@ -1,0 +1,26 @@
+{
+  "status": "UNCOMPILED trial typed-boundary proof repair",
+  "before_sha256": "061459117b9fc68296b34ed38e7e3309f20af47cc5e8800b803683c4c21604a5",
+  "after_sha256": "7e8285c9a6e03fbd9635c7df2d23add128cd1ed1b2fcee7ff57ea55be4c0fe72",
+  "changes": [
+    "Rewrite underlying epi target with accepted rootsUnityPrimePowerSheafDown_app before helper specialization.",
+    "Rewrite composite target with accepted rootsUnityPrimePowerSheafDown_app and rootsUnityPrimePowerSheafDiagram_map before helper specialization."
+  ],
+  "unchanged": [
+    "All signatures, actual native arrows/actions, universe and site.",
+    "Private helper and proof, full original consumer, independent probe."
+  ],
+  "diagnostic_scope": "Typed private helper passes; focused prefix adding public underlying epi timed out at180 seconds. These readback rewrites are a trial explicit boundary, not an established causal explanation of timeout.",
+  "files": {
+    "/tmp/vasiu-arithmetic-base/RootsOfUnitySheafDownwardPower.lean": "7e8285c9a6e03fbd9635c7df2d23add128cd1ed1b2fcee7ff57ea55be4c0fe72",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnitySheafDownwardPowerBeforeStoredReadbackRepair.lean": "061459117b9fc68296b34ed38e7e3309f20af47cc5e8800b803683c4c21604a5",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnitySheafDownwardPowerStoredReadbackRepair.diff": "93fc2cc07698d5cc60c91dce48573221f36cd8128c076438e9da0eb6b9396b57",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnitySheafDownwardPowerOriginalTypeConsumer.lean": "887c3a5a871ba4f07f2deaf760d5016ddd8085ac2aada62aa9022f94be731c5f",
+    "/tmp/vasiu-arithmetic-base/RootsOfUnitySheafDownwardPowerIndependent.lean": "8c8c2d1e0daac57a03455f1a9a090ccb7f64502d77f9174d7a20200899736493",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-sheaf-downward-power-typed-underlying-20261104T211901Z.log": "de64436f111588a0f2134a0a7f70e71718c85179d761adbbeefd2fec52309512",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-sheaf-downward-power-typed-helper-20261104T211849Z.log": "2b17a675169a8b4d92a1c27bd7d41a1614d7ee3eebfe2fe190d2fe93ffa41480",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-sheaf-downward-power-typed-helper-20261104T211849Z.json": "648a104afd54ed8ac355acbd75f4a2a490e800203667aa634dd399f6e477fb6c",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-sheaf-downward-power-typed-underlying-20261104T211901Z.json": "00c7b395b300e6fd34fb2f2013b2e6c39b7850000391cf26a49b362965be3747"
+  },
+  "actions": "No compilation or production edits."
+}

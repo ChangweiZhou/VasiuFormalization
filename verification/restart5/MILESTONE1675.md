@@ -1,0 +1,3 @@
+# M1675 — Native enlarged tensor operators
+
+Restricts the existing ambient equivalence to the actual enlarged tensor Hodge submodule and transports divided Frobenius onto that carrier. Proves its native ideal-action identity under the target theta relation and generation under a target ideal element with divided image 1. Retains original e, hQ, ideal preservation, target operators and normal automorphism U. Five declarations/five universes; named build, independent standard-axiom probe, full-type consumers and independent review pass. No original divided-operator compatibility, representability, general group realization or purity conclusion.

@@ -1,0 +1,83 @@
+import took 1.6s
+VasiuICM.rootsUnityPowerAlgHom_inclusion_naturality.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m : Nat)
+  {a b : Nat} (hab : Dvd.dvd.{0} a b),
+  Eq.{u_1 + 1}
+    (AlgHom.comp.{u_1, u_1, u_1, u_1} (VasiuICM.rootsUnityInclusionAlgHom.{u_1} R ⋯)
+      (VasiuICM.rootsUnityPowerAlgHom.{u_1} R m b))
+    (AlgHom.comp.{u_1, u_1, u_1, u_1} (VasiuICM.rootsUnityPowerAlgHom.{u_1} R m a)
+      (VasiuICM.rootsUnityInclusionAlgHom.{u_1} R hab))
+'VasiuICM.rootsUnityPowerAlgHom_inclusion_naturality' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 154ms
+VasiuICM.rootsUnityPowerMapOver_inclusion_naturality.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m : Nat)
+  {a b : Nat} [inst_1 : NeZero.{0} m] [inst_2 : NeZero.{0} a] [inst_3 : NeZero.{0} b] (hab : Dvd.dvd.{0} a b),
+  Eq.{u_1 + 1}
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.rootsUnityInclusionOver.{u_1} R ⋯)
+      (VasiuICM.rootsUnityPowerMapOver.{u_1} R m b))
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.rootsUnityPowerMapOver.{u_1} R m a)
+      (VasiuICM.rootsUnityInclusionOver.{u_1} R hab))
+'VasiuICM.rootsUnityPowerMapOver_inclusion_naturality' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 695ms
+VasiuICM.rootsUnityPowerSheaf_inclusion_naturality.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (m : Nat)
+  {a b : Nat} [inst_1 : NeZero.{0} m] [inst_2 : NeZero.{0} a] [inst_3 : NeZero.{0} b] (hab : Dvd.dvd.{0} a b),
+  let F :=
+    CategoryTheory.ObjectProperty.FullSubcategory.obj.{u_1 + 1, u_1 + 2}
+      (VasiuICM.rootsUnityLeftExactSheafification.{u_1} R);
+  Eq.{u_1 + 2}
+    (CategoryTheory.CategoryStruct.comp.{u_1 + 1, u_1 + 2}
+      (CategoryTheory.Functor.map.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} F (VasiuICM.rootsUnityInclusionOver.{u_1} R ⋯))
+      (CategoryTheory.Functor.map.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} F (VasiuICM.rootsUnityPowerMapOver.{u_1} R m b)))
+    (CategoryTheory.CategoryStruct.comp.{u_1 + 1, u_1 + 2}
+      (CategoryTheory.Functor.map.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} F (VasiuICM.rootsUnityPowerMapOver.{u_1} R m a))
+      (CategoryTheory.Functor.map.{u_1, u_1 + 1, u_1 + 1, u_1 + 2} F (VasiuICM.rootsUnityInclusionOver.{u_1} R hab)))
+'VasiuICM.rootsUnityPowerSheaf_inclusion_naturality' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 742ms
+VasiuICM.rootsUnityPrimePowerDown.{u_1} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (p : Nat) →
+      [inst_1 : NeZero.{0} p] →
+        (r : Nat) →
+          Quiver.Hom.{u_1, u_1 + 1}
+            (VasiuICM.CommGroupSchemeOver.overObj.{u_1}
+              (VasiuICM.PDivisibleGroup.stage.{u_1} (VasiuICM.rootsUnityPrimePowerTower.{u_1} R p)
+                (HAdd.hAdd.{0, 0, 0} r 1)))
+            (VasiuICM.CommGroupSchemeOver.overObj.{u_1}
+              (VasiuICM.PDivisibleGroup.stage.{u_1} (VasiuICM.rootsUnityPrimePowerTower.{u_1} R p) r))
+'VasiuICM.rootsUnityPrimePowerDown' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.05s
+VasiuICM.rootsUnityPrimePowerDown_isMonHom.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (r : Nat),
+  CategoryTheory.IsMonHom.{u_1, u_1 + 1} (VasiuICM.rootsUnityPrimePowerDown.{u_1} R p r)
+'VasiuICM.rootsUnityPrimePowerDown_isMonHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.01s
+VasiuICM.rootsUnityPrimePowerDown_transition.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (r : Nat),
+  Eq.{u_1 + 1}
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1}
+      (VasiuICM.rootsUnityPrimePowerTower_transitionOver.{u_1} R p (HAdd.hAdd.{0, 0, 0} r 1))
+      (VasiuICM.rootsUnityPrimePowerDown.{u_1} R p (HAdd.hAdd.{0, 0, 0} r 1)))
+    (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} (VasiuICM.rootsUnityPrimePowerDown.{u_1} R p r)
+      (VasiuICM.rootsUnityPrimePowerTower_transitionOver.{u_1} R p r))
+'VasiuICM.rootsUnityPrimePowerDown_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.01s
+VasiuICM.rootsUnityPrimePowerDown_point_value.{u_1} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (p : Nat)
+  [inst_1 : NeZero.{0} p] (r : Nat)
+  (Y : CategoryTheory.Over.{u_1, u_1 + 1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} R)))
+  (a :
+    Quiver.Hom.{u_1, u_1 + 1} Y
+      (VasiuICM.CommGroupSchemeOver.overObj.{u_1}
+        (VasiuICM.PDivisibleGroup.stage.{u_1} (VasiuICM.rootsUnityPrimePowerTower.{u_1} R p)
+          (HAdd.hAdd.{0, 0, 0} r 1)))),
+  Eq.{u_1 + 1}
+    (↑↑((VasiuICM.rootsUnitySchemePointEquiv.{u_1} R (HPow.hPow.{0, 0, 0} p r) Y)
+          (CategoryTheory.CategoryStruct.comp.{u_1, u_1 + 1} a (VasiuICM.rootsUnityPrimePowerDown.{u_1} R p r))))
+    (HPow.hPow.{u_1, 0, u_1}
+      (↑↑((VasiuICM.rootsUnitySchemePointEquiv.{u_1} R (HPow.hPow.{0, 0, 0} p (HAdd.hAdd.{0, 0, 0} r 1)) Y) a)) p)
+'VasiuICM.rootsUnityPrimePowerDown_point_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 985ms
+cumulative profiling times:
+	elaboration 5.65s
+	import 1.6s
+	initialization 30.9ms
+	interpretation 191ms
+	linting 2.14ms
+	parsing 0.654ms

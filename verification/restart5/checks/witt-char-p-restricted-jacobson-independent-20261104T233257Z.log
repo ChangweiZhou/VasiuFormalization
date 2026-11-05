@@ -1,0 +1,60 @@
+import took 1.28s
+typeclass inference of LinearOrder took 140ms
+typeclass inference of LinearOrder took 139ms
+VasiuICM.wittCharPRestricted_isUnit_iff_head.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (N : Nat)
+  (hN : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1})
+  (w : ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ N hN)),
+  Iff (IsUnit.{u_1} w) (IsUnit.{u_1} ((VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ N hN) w))
+'VasiuICM.wittCharPRestricted_isUnit_iff_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 399ms
+VasiuICM.wittCharPRestricted_prime_mem_kernel.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (N : Nat)
+  (hN : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1}),
+  Membership.mem.{u_1, u_1}
+    (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ N hN)) ↑p
+'VasiuICM.wittCharPRestricted_prime_mem_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 377ms
+VasiuICM.wittCharPRestricted_kernel_le_jacobson.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (N : Nat)
+  (hN : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1}),
+  LE.le.{u_1} (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ N hN))
+    (Ring.jacobson.{u_1} ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ N hN))
+'VasiuICM.wittCharPRestricted_kernel_le_jacobson' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 403ms
+VasiuICM.wittCharPRestricted_kernel_prime_join.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (N : Nat)
+  (hN : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1}),
+  Eq.{u_1 + 1}
+    (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ N hN) ⊔
+      Ideal.span.{u_1} (singleton.{u_1, u_1} ↑p))
+    (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ N hN))
+'VasiuICM.wittCharPRestricted_kernel_prime_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 377ms
+VasiuICM.wittCharPRestricted_kernel_prime_le_jacobson.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (N : Nat)
+  (hN : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1}),
+  LE.le.{u_1}
+    (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ N hN) ⊔
+      Ideal.span.{u_1} (singleton.{u_1, u_1} ↑p))
+    (Ring.jacobson.{u_1} ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ N hN))
+'VasiuICM.wittCharPRestricted_kernel_prime_le_jacobson' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 414ms
+cumulative profiling times:
+	elaboration 1.97s
+	import 1.28s
+	initialization 30.2ms
+	interpretation 156ms
+	linting 1.57ms
+	parsing 0.477ms
+	typeclass inference 289ms

@@ -1,0 +1,10 @@
+import RequestProject.Reuse.RootsOfUnityCommGroupKernelLift
+set_option pp.universes true
+#check @VasiuICM.rootsUnitySheafKernelInclusion_mono
+#print axioms VasiuICM.rootsUnitySheafKernelInclusion_mono
+#check @VasiuICM.rootsUnitySheafKernelLift_isMonHom
+#print axioms VasiuICM.rootsUnitySheafKernelLift_isMonHom
+#check @VasiuICM.rootsUnityCommGroupKernel_existsUnique_lift
+#print axioms VasiuICM.rootsUnityCommGroupKernel_existsUnique_lift
+#check @VasiuICM.rootsUnityCommGroupKernel_mono_epi
+#print axioms VasiuICM.rootsUnityCommGroupKernel_mono_epi

@@ -1,0 +1,65 @@
+{
+  "created_at_utc": "2026-11-04T19:43:03.588837+00:00",
+  "status": "checked-local; derived actual underlying sheaf quotient descent; post-publication cutoff",
+  "parent_milestone": 1636,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.RootsOfUnitySheafQuotientDescent"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RootsOfUnitySheafQuotientDescent.lean",
+      "original_sha256": "a315b629a9c16f902dcc593a1f4605ebf2b4ce32b5b70243ff97796f8c6d5d9f"
+    },
+    {
+      "path": "verification/restart5/M1637_SHEAF_QUOTIENT_DESCENT_REVIEW.json",
+      "original_sha256": "ceca40b4fa01cd11a5514899e32fcb91b2e70ddf338c13a277e51708989ed491"
+    },
+    {
+      "path": "verification/restart5/M1637_TYPED_DIVISION_AUDIT.json",
+      "original_sha256": "57775969d2a66c4f031f80c4e59c5eaf612ab908d8160298b8cbd65fe031efe0"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1637.md",
+      "original_sha256": "bf23a11e14af44e037326b25db10ef27c74b03aebfcf72f65570ae61a8e27800"
+    },
+    {
+      "path": "verification/restart5/REGULAR_EPI_OFFICIAL_RESTORATION.json",
+      "original_sha256": "4d310aa6ec771dc14b5751cc4889b796e3e30660437767829368e56c6c7bb3fa"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnitySheafQuotientDescent.json",
+      "original_sha256": "3a60919139077df293f39d53072d5802bc8819be2ef1e33800e9ca3d69c9ded0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnitySheafQuotientDescent.log",
+      "original_sha256": "65433fc29e9a9c9e9b21c13602f83770dc84b1739392c88cf1e62df02dcea257"
+    },
+    {
+      "path": "verification/restart5/checks/roots-sheaf-quotient-descent-independent-20261104T194155Z.json",
+      "original_sha256": "42017404d0d36be0e87583f93b53332bf83cdd326a93712bcb16c8805ef9f86c"
+    },
+    {
+      "path": "verification/restart5/checks/roots-sheaf-quotient-descent-independent-20261104T194155Z.log",
+      "original_sha256": "ea085f4b01d6bedd07e776a002ffd8438121af495e49c52468b8b5d32a0cccb0"
+    },
+    {
+      "path": "verification/restart5/checks/roots-sheaf-quotient-descent-original-consumer-20261104T194201Z.json",
+      "original_sha256": "213663bc7582d097950649c69bbafbb5e5ddb8cae31caa933b0e44126ecf9641"
+    },
+    {
+      "path": "verification/restart5/checks/roots-sheaf-quotient-descent-original-consumer-20261104T194201Z.log",
+      "original_sha256": "9987c8bc5842fedbf54980268a7fe81de9a09ab31693ea6f7719bb523699efaf"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnitySheafQuotientDescentIndependent.lean",
+      "original_sha256": "79443c1398e668b97a6cbd60a33f6135301abd9874552b1b7e3277f574a56570"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnitySheafQuotientDescentOriginalTypeConsumer.lean",
+      "original_sha256": "b62a42ca02a98081c3ea9ebecc7fb2b8d0f9c3fc2b5673f49f4c501e7c1b0a50"
+    }
+  ]
+}

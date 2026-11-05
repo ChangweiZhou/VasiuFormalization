@@ -1,0 +1,252 @@
+{
+  "milestone": "M1673",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedFrameData.lean",
+  "source_sha256": "e561b2674daa11af56c4cb17d0f2610f5ebb064e424059ae8aee844b5ef077a1",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrameData.json",
+      "receipt_sha256": "c07056d11aa5b452f6e7d153092b81aa76649075ced468d73e3165b0f716981b",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrameData.log",
+      "verified_receipt": {
+        "module": "RequestProject.Reuse.WittCharPRestrictedFrameData",
+        "start_utc": "2026-11-04T23:46:16.351459+00:00",
+        "source_sha256": "e561b2674daa11af56c4cb17d0f2610f5ebb064e424059ae8aee844b5ef077a1",
+        "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+        "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+        "command": [
+          "timeout",
+          "--kill-after=5s",
+          "180",
+          "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+          "--profile",
+          "-DElab.async=false",
+          "-j1",
+          "-M6500",
+          "-DmaxHeartbeats=200000",
+          "-DsynthInstance.maxHeartbeats=20000",
+          "-o",
+          "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrameData.olean",
+          "RequestProject/Reuse/WittCharPRestrictedFrameData.lean"
+        ],
+        "direct_dependencies": {
+          "RequestProject.Reuse.FrobeniusFrameData": [
+            {
+              "path": ".lake/build/lib/lean/RequestProject/Reuse/FrobeniusFrameData.olean",
+              "bytes": 204600,
+              "sha256": "5994b5b28b2356d6f125e9c38a3ac010c765d21aa1757555643573c767401ae1"
+            }
+          ],
+          "RequestProject.Reuse.WittCharPRestrictedQuotient": [
+            {
+              "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedQuotient.olean",
+              "bytes": 560504,
+              "sha256": "54e4ae9b2ceeb7af355135c4dee3d1ba3c9372b764434eefb2cff098533463da"
+            }
+          ],
+          "RequestProject.Reuse.WittCharPRestrictedJacobson": [
+            {
+              "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedJacobson.olean",
+              "bytes": 510912,
+              "sha256": "09de90e6633ae6ea6b5947eb37a96a5de2afa7e7fee18136a2c2846916207b2f"
+            }
+          ],
+          "RequestProject.Reuse.WittCharPRestrictedFrobeniusModP": [
+            {
+              "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusModP.olean",
+              "bytes": 724752,
+              "sha256": "3e0cb29152f7a895c2e409fdfe353078e413310ae6af63b1b09d01f2e9ac9aa2"
+            }
+          ]
+        },
+        "runtime": "isolated5",
+        "old_runtime4_outcome": "unknown",
+        "exit_code": 0,
+        "finish_utc": "2026-11-04T23:46:19.277210+00:00",
+        "log_sha256": "2eda91f12987b8d17f358e3870315a883f6b0c1ff35e488af965c432b808237c",
+        "artifacts": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrameData.olean",
+            "bytes": 519504,
+            "sha256": "ab6e6e9b650be5424803aef28c3a71d0662364411bfcfae0213efa75dc711ad6"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-frame-data-independent-20261104T234619Z.json",
+      "receipt_sha256": "ff3b8c6f038d3c49eae1e77e53fca33d852c48ffa211f8ce2a17092e880f875e",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-frame-data-independent-20261104T234619Z.log",
+      "verified_receipt": {
+        "start_utc": "2026-11-04T23:46:19.309207+00:00",
+        "source": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrameDataIndependent.lean",
+        "source_sha256": "87cfdd98cd0c8ceb8fef7e6f41e032069f95f6c5c456cbad41a150c930727d13",
+        "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+        "command": [
+          "timeout",
+          "--kill-after=5s",
+          "180",
+          "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+          "--profile",
+          "-DElab.async=false",
+          "-j1",
+          "-M6500",
+          "-DmaxHeartbeats=200000",
+          "-DsynthInstance.maxHeartbeats=20000",
+          "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrameDataIndependent.lean"
+        ],
+        "mode": "focused probe-only with supported phase profiling",
+        "exit_code": 0,
+        "finish_utc": "2026-11-04T23:46:23.901148+00:00",
+        "log_sha256": "3100186055c1741ecf3f17e6c700ed53b0d3a1e640af1221dd033598291b6862"
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-frame-data-original-consumer-20261104T234623Z.json",
+      "receipt_sha256": "54047099a738f337f21ce6c999f3a96dd6387b472b070593611e056b5e600399",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-restricted-frame-data-original-consumer-20261104T234623Z.log",
+      "verified_receipt": {
+        "start_utc": "2026-11-04T23:46:23.933958+00:00",
+        "source": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrameDataOriginalTypeConsumer.lean",
+        "source_sha256": "13e3132f023cfdc9985bf7ea6f523eb36064cd52c237e61a2b3299cada390a89",
+        "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+        "command": [
+          "timeout",
+          "--kill-after=5s",
+          "180",
+          "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+          "--profile",
+          "-DElab.async=false",
+          "-j1",
+          "-M6500",
+          "-DmaxHeartbeats=200000",
+          "-DsynthInstance.maxHeartbeats=20000",
+          "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrameDataOriginalTypeConsumer.lean"
+        ],
+        "mode": "focused probe-only with supported phase profiling",
+        "exit_code": 0,
+        "finish_utc": "2026-11-04T23:46:26.630221+00:00",
+        "log_sha256": "a8bcb8238fe543ac26ab6f14f8c64824c5b4ae55b5c43940285f1f42dc8452b9"
+      }
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.wittCharPRestrictedFrameData",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedFrameData_divided",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedFrameData_theta",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedFrameQuotient",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedFrameQuotient_mk",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedFrameQuotient_symm",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedFrameData_VOne",
+      "universes": [
+        "u_1",
+        "u_2"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrameDataIndependent.lean",
+  "probe_sha256": "87cfdd98cd0c8ceb8fef7e6f41e032069f95f6c5c456cbad41a150c930727d13",
+  "consumer": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrameDataOriginalTypeConsumer.lean",
+  "consumer_sha256": "13e3132f023cfdc9985bf7ea6f523eb36064cd52c237e61a2b3299cada390a89",
+  "consumer_unchanged": true,
+  "consumer_coverage": "All seven full signatures: original frame record, literal divided projection, theta relation, actual quotient equivalence, forward/inverse quotient formulas and VOne readback.",
+  "inputs": "Original characteristic-p restricted ring inputs only: prime p, CommRing A with CharP A p, independent perfect characteristic-p field k, surjective rho and nilpotent kernel bound. No supplied frame, locality or p-regularity premise.",
+  "record": "Existing FrobeniusFrameData has exactly divided, image_span, frobenius_mod and jacobson. Instantiated on the same native B, zero-head ideal I and Frobenius F with existing native F1. All four fields are discharged by accepted donors; no replacement structure/actions.",
+  "readbacks": "Divided projection is rfl. F(z)=p*F1(z) and F1(V1)=1 are retained separately; theta is not a field of this record. Quotient B/I ring equivalence is the existing actual head quotient; forward quotient-class formula is head(w), inverse is the quotient class of the literal constructed HeadLift(a). HeadLift is not claimed to be a ring map.",
+  "universe_axioms": "Seven public declarations, two independent universes, exactly propext/Classical.choice/Quot.sound; no private declarations.",
+  "worker_audit": {
+    "path": "/tmp/vasiu-arithmetic-base/M1673_RESTRICTED_FRAME_AUDIT_WORKER.json",
+    "sha256": "fb48fb34e8bfc1f28a300f405cfb2dd0e356a309ba6abd4a545d9bbec0ffac1c",
+    "all_artifact_and_dependency_hashes_verified": true,
+    "dependencies": {
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/FrobeniusFrameData.lean": "103f8f569d4397fa18df2ae6cbdd875d21f2cff392d80e4c18f4e9030c7e91e0",
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedDividedFrobenius.lean": "ea96cedd1947a4b645aee3200e3d7019c8623281d9ab4b7299a96c4dceaa99dd",
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedQuotient.lean": "71a73feebc62fac6b9e30c4ccf577d91db8733e1164904d838074c7fcee6b5d0",
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedJacobson.lean": "e82b28b2634af406ea40f25ae4ad9e6f19447226c83804c7b8a6896df9b5b3a6",
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedFrobeniusModP.lean": "48c7caabd635714d07dc96897023871d9687a239953e0776cbe5c4535e62422c"
+    },
+    "historical_status": "UNCOMPILED retained as drafting provenance; fresh receipts establish acceptance."
+  },
+  "stdout": {
+    "path": "/tmp/witt-char-p-restricted-frame-data.stdout",
+    "sha256": "740fd5a7aeb0077a3ae012c206bd70cba597bf88ec13e84d0e2c78fec5d3fee7"
+  },
+  "boundary": "Exact algebraic four-field frame packaging only. No topology/completeness/V-nilpotence, mixed-characteristic extension, crystalline comparison, display equivalence or general group realization claim.",
+  "first_try": true,
+  "cap_changes": false,
+  "metadata_exclusion": false,
+  "new_axioms": false,
+  "audit": "All three source-bound terminal-zero gates; production/TA equality, unchanged full consumer, all source/log/compiler/output/direct dependency hashes verified. No compilation or source edits."
+}

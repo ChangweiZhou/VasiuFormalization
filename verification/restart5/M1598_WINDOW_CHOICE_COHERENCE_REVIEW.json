@@ -1,0 +1,136 @@
+{
+  "milestone": "M1598",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/BreuilWindowComparisonChoiceCoherence.lean",
+  "source_sha256": "d4adc3179a45fbe6d51e308362bfcb8df316e502c41b2e92f8d2c4ce56dbaf99",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BreuilWindowComparisonChoiceCoherence.json",
+      "receipt_sha256": "e95208dc0f853c313cb62c83045bc40d1fed9a0fa18ee0846a3d1479dc7ea421",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/BreuilWindowComparisonChoiceCoherence.lean",
+      "source_sha256": "d4adc3179a45fbe6d51e308362bfcb8df316e502c41b2e92f8d2c4ce56dbaf99",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.BreuilWindowComparisonChoiceCoherence.log",
+      "log_sha256": "e651c73d4771ffdc4be4d120ede151ca87af2a1add8e345da3732be79aecd5fe",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T15:07:02.878266+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilWindowComparisonChoiceCoherence.olean",
+          "bytes": 892360,
+          "sha256": "26ea601d97781d7183da2b8e01c28938450d4239af4e6ce4d3107d20b4c542ee"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.BreuilWindowComparisonUniqueIso": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilWindowComparisonUniqueIso.olean",
+            "bytes": 929576,
+            "sha256": "7de969b643b7335189ab7fffdbdee8e657f947a834e75e24af48843bdeb30de0"
+          }
+        ],
+        "RequestProject.Reuse.BreuilFixedComparisonLiftCoherence": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/BreuilFixedComparisonLiftCoherence.olean",
+            "bytes": 342640,
+            "sha256": "cc0f4f1ebe14e594c649a29e592d702d0da0403d4adf37a4c490ef18c653e573"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/BreuilWindowComparisonChoiceCoherence.olean",
+        "RequestProject/Reuse/BreuilWindowComparisonChoiceCoherence.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/breuil-window-comparison-choice-coherence-independent-20261104T150702Z.json",
+      "receipt_sha256": "09fba0ef84fa0c59050c3a26a34660cc114a292f9ae9fbef10173f7cda16e736",
+      "source": "/tmp/vasiu-arithmetic-base/BreuilWindowComparisonChoiceCoherenceIndependent.lean",
+      "source_sha256": "a4a1f52f4602e0e64f9564ab76067647e6d4b7f8bf13b61f85ba5af12cadfad3",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/breuil-window-comparison-choice-coherence-independent-20261104T150702Z.log",
+      "log_sha256": "9bfd9d203cf736627044f4e356c7c13e4601da895075040b4f2c50eadc70ac48",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T15:07:04.368972+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/BreuilWindowComparisonChoiceCoherenceIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/breuil-window-comparison-choice-coherence-original-consumer-20261104T150704Z.json",
+      "receipt_sha256": "e176a3aadc8ec6ebdc6d15fbb73f33e777a7ade61e27cba9bebdd5183dd06637",
+      "source": "/tmp/vasiu-arithmetic-base/BreuilWindowComparisonChoiceCoherenceOriginalTypeConsumer.lean",
+      "source_sha256": "1607471f9f6d1fdc24ab4bca8bbf8c1aadd46a69500d7a17fa3592e1fd287283",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/breuil-window-comparison-choice-coherence-original-consumer-20261104T150704Z.log",
+      "log_sha256": "1be1ee9c49a8fc77191c5034cd2aa4507ad4a913d1dbbb453cb4dd8edab4ae25",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T15:07:06.174152+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/BreuilWindowComparisonChoiceCoherenceOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "declaration": "VasiuICM.breuilWindowComparisons_exists_coherentFamily",
+  "universes": [
+    "uA",
+    "uJ",
+    "uV",
+    "uP"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/BreuilWindowComparisonChoiceCoherenceOriginalTypeConsumer.lean",
+  "consumer_sha256": "1607471f9f6d1fdc24ab4bca8bbf8c1aadd46a69500d7a17fa3592e1fd287283",
+  "consumer_unchanged": true,
+  "full_original_type_verified": true,
+  "draft_audit": "/tmp/vasiu-arithmetic-base/BreuilWindowComparisonChoiceCoherenceAuditUncompiled.json",
+  "draft_audit_sha256": "3d1a5ee5651a8ebcaacaaa62ad61a4f38e84b7043ff8888e750ff422c0d43494",
+  "inputs": "Fixed family of independent module carriers V_i, phi_i, D_i and ambient/Hodge equivalences B_i/H_i to one original P/X/DP; actual coe and D comparisons, phi injectivity and pure D readbacks. No comparison isomorphism or coherence premise.",
+  "construction": "M1594 produces a unique comparison isomorphism for each ordered pair. Classical choice fixes these comparisons once. M1591 uniqueness/identity/composition applied to identity original maps derives self identity and triple composition; the latter yields reverse equals inverse.",
+  "outputs": "Comparison family with phi and ambient squares, canonical Hodge naturality for every proof witness, self identity, reverse symmetry, and triple composition.",
+  "scope": "Hodge naturality retained from M1594. Explicit equality of composite Hodge restriction maps can be obtained from accepted breuilRangeRestriction_composition; not added as a separate conclusion. Actual Witt family discharge and object membership/category packaging remain separate.",
+  "choice_scope": "Comparisons are constructed by choosing the unique M1594 isomorphism for each ordered pair. They are not hypotheses. Fixed validity data for the original family remain explicit.",
+  "proof_check": "Self comparison is identity by M1591 identity uniqueness. Triple comparison equals composite by M1591 composite uniqueness. Reverse equals inverse by cancellation using triple and identity. Hodge naturality for every phi-square proof is retained directly from each M1594 comparison. No raw carrier equality, tensor faithfulness, or assumed coherence law.",
+  "publication": "Private work after the frozen M1595 cutoff; no publication performed.",
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "audit": "Exact production/draft equality; source, receipt, log, compiler, output and direct-dependency hashes verified for all three gates. Full original Type* consumer unchanged; four independent universes and standard axioms. No Lean execution or accepted source edits."
+}

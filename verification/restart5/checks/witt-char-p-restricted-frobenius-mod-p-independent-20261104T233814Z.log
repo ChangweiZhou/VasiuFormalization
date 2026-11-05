@@ -1,0 +1,86 @@
+import took 1.35s
+VasiuICM.wittCharPRestrictedSection.{u_1,
+  u_2} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [inst_2 : CharP.{u_1} A p] →
+          (k : Type u_2) →
+            [inst_3 : Field.{u_2} k] →
+              [inst_4 : CharP.{u_2} k p] →
+                [inst_5 : PerfectRing.{u_2} k p] →
+                  (ρ : RingHom.{u_1, u_2} A k) →
+                    (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) →
+                      (N : Nat) →
+                        (hN :
+                            Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N)
+                              Bot.bot.{u_1}) →
+                          RingHom.{u_2, u_1} (WittVector.{u_2} p k)
+                            ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ N hN)
+'VasiuICM.wittCharPRestrictedSection' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 383ms
+VasiuICM.wittCharPRestrictedIdealElement.{u_1,
+  u_2} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [inst_2 : CharP.{u_1} A p] →
+          (k : Type u_2) →
+            [inst_3 : Field.{u_2} k] →
+              [inst_4 : CharP.{u_2} k p] →
+                [inst_5 : PerfectRing.{u_2} k p] →
+                  (ρ : RingHom.{u_1, u_2} A k) →
+                    (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) →
+                      (N : Nat) →
+                        (hN :
+                            Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N)
+                              Bot.bot.{u_1}) →
+                          (v : WittVector.{u_1} p A) →
+                            VasiuICM.wittIdealRestricted.{u_1} p A (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) v →
+                              ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ N hN)
+'VasiuICM.wittCharPRestrictedIdealElement' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 392ms
+VasiuICM.wittCharPRestrictedSection_frobenius_mod.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (N : Nat)
+  (hN : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1})
+  (a : WittVector.{u_2} p k),
+  Membership.mem.{u_1, u_1} (Ideal.span.{u_1} (singleton.{u_1, u_1} ↑p))
+    (HSub.hSub.{u_1, u_1, u_1}
+      ((VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ N hN)
+        ((VasiuICM.wittCharPRestrictedSection.{u_1, u_2} p A k ρ hρ N hN) a))
+      (HPow.hPow.{u_1, 0, u_1} ((VasiuICM.wittCharPRestrictedSection.{u_1, u_2} p A k ρ hρ N hN) a) p))
+'VasiuICM.wittCharPRestrictedSection_frobenius_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 386ms
+VasiuICM.wittCharPRestricted_verschiebung_mul.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (N : Nat)
+  (hN : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1})
+  (x y : ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ N hN)),
+  Eq.{u_1 + 1}
+    (HMul.hMul.{u_1, u_1, u_1} ((VasiuICM.wittCharPRestrictedVerschiebung.{u_1, u_2} p A k ρ hρ N hN) x)
+      ((VasiuICM.wittCharPRestrictedVerschiebung.{u_1, u_2} p A k ρ hρ N hN) y))
+    (HMul.hMul.{u_1, u_1, u_1} (↑p)
+      ((VasiuICM.wittCharPRestrictedVerschiebung.{u_1, u_2} p A k ρ hρ N hN) (HMul.hMul.{u_1, u_1, u_1} x y)))
+'VasiuICM.wittCharPRestricted_verschiebung_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 392ms
+VasiuICM.wittCharPRestricted_frobenius_mod_p.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (N : Nat)
+  (hN : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1})
+  (w : ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ N hN)),
+  Membership.mem.{u_1, u_1} (Ideal.span.{u_1} (singleton.{u_1, u_1} ↑p))
+    (HSub.hSub.{u_1, u_1, u_1} ((VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ N hN) w)
+      (HPow.hPow.{u_1, 0, u_1} w p))
+'VasiuICM.wittCharPRestricted_frobenius_mod_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 404ms
+cumulative profiling times:
+	elaboration 1.96s
+	import 1.35s
+	initialization 31.4ms
+	interpretation 159ms
+	linting 1.63ms
+	parsing 0.5ms

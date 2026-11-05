@@ -1,0 +1,31 @@
+import took 1.39s
+RequestProject/Reuse/WittBreuilAdditiveRangePresentation.lean:71:21: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittBreuilAdditiveRangePresentation.lean:75:7: warning: unused variable `ht`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+tactic execution of Lean.Parser.Tactic.obtain took 112ms
+elaboration took 399ms
+cumulative profiling times:
+	.olean serialization 95.8ms
+	attribute application 0.0403ms
+	compilation (IR) 1.57ms
+	compilation (LCNF base) 3.48ms
+	compilation (LCNF mono) 1.68ms
+	congr simp thm 2.6ms
+	elaboration 427ms
+	fix level params 3.16ms
+	import 1.39s
+	initialization 28.7ms
+	instantiate metavars 76.3ms
+	interpretation 184ms
+	let-to-have transformation 33.8ms
+	linting 4.59ms
+	parsing 13.5ms
+	process pre-definitions 7.58ms
+	share common exprs 6.01ms
+	simp 22.6ms
+	tactic execution 262ms
+	type checking 62.3ms
+	typeclass inference 500ms

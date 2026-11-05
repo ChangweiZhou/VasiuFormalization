@@ -1,0 +1,19 @@
+import took 1.06s
+VasiuICM.awayLocalizedMap_injective_of_source_regular.{uA, uM, uN} (A : Type uA) [CommRing.{uA} A] (M : Type uM)
+  (N : Type uN) [AddCommGroup.{uM} M] [Module.{uA, uM} A M] [AddCommGroup.{uN} N] [Module.{uA, uN} A N] (t : A)
+  (g : LinearMap.{uA, uA, uM, uN} (RingHom.id.{uA} A) M N) :
+  IsSMulRegular.{uA, uM} M t →
+    have U := Submonoid.powers.{uA} t;
+    Function.Injective.{max (uA + 1) (uM + 1), max (uA + 1) (uN + 1)}
+        ⇑((IsLocalizedModule.map.{uA, uM, max uA uM, uN, max uA uN} U (LocalizedModule.mkLinearMap.{uA, uM} U M)
+              (LocalizedModule.mkLinearMap.{uA, uN} U N))
+            g) →
+      Function.Injective.{uM + 1, uN + 1} ⇑g
+'VasiuICM.awayLocalizedMap_injective_of_source_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 47.3ms
+	import 1.06s
+	initialization 37.2ms
+	interpretation 117ms
+	linting 0.526ms
+	parsing 0.108ms

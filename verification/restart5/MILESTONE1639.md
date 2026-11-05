@@ -1,0 +1,3 @@
+# M1639 — Literal power-map tower compatibility
+
+Coordinate and over-base power maps commute with divisibility inclusions and the fixed sheafification. Actual downward p-power maps on the existing tower preserve native group structure and commute with transitions. Private equality-elimination transports repair an observed prefix type error; original six signatures/full consumer unchanged, and arbitrary-test pth-power action is separately checked. Original whole-file timeouts and prefix evidence retained without causal overclaim. All four gates/review passed. General group/display realization remains open.

@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T16:36:47.378926+00:00",
+  "status": "checked-local; fresh torsion homomorphism donor; post-publication cutoff",
+  "parent_milestone": 1608,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Crystalline.TorsionHom"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Crystalline/TorsionHom.lean",
+      "original_sha256": "96e94fc2d9c788a7ea1963646f9171db44ab832932396c256194a90429111f06"
+    },
+    {
+      "path": "verification/restart5/M1609_ARCHIVE_EXTRACTION_AUDIT.json",
+      "original_sha256": "59be011f230b8500e72c29807310b597911f5377873dbc58b6f5fc4ddd9f6645"
+    },
+    {
+      "path": "verification/restart5/M1609_TORSION_HOM_RECHECK_REVIEW.json",
+      "original_sha256": "e9768124d9c27f992e145caa79cabe788c6ed1224f0f5ae985a92c87d32b698e"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1609.md",
+      "original_sha256": "d346751e6ff2ac1750075b530bd6c18012d247f0e5163a3de6ba40c89e19b14c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Crystalline.TorsionHom.json",
+      "original_sha256": "fde4929444fb74d878f3bdaf6a6f84f13927c999d0ca86e8cd9e8423f9f75971"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Crystalline.TorsionHom.log",
+      "original_sha256": "1f0a59c25536b03ee5c9d04ff392978d2d1c3b2c61ec6112438b20cfad9bebe5"
+    },
+    {
+      "path": "verification/restart5/checks/archived-torsion-hom-independent-20261104T163542Z.json",
+      "original_sha256": "530593f31c863a5a1c4dab4f989110c4170ff3a9a945b361cebfb3bad5cf8bc7"
+    },
+    {
+      "path": "verification/restart5/checks/archived-torsion-hom-independent-20261104T163542Z.log",
+      "original_sha256": "1d337153789119fa01a3da30c7ec24461230223a3c6a9a0513a9bca68af51a29"
+    },
+    {
+      "path": "verification/restart5/checks/archived-torsion-hom-original-consumer-20261104T163549Z.json",
+      "original_sha256": "34ab5a3c6050b481271b68f45c060ec4e2977c0ff2453ad990d92328ddd98cbb"
+    },
+    {
+      "path": "verification/restart5/checks/archived-torsion-hom-original-consumer-20261104T163549Z.log",
+      "original_sha256": "68467eca94916c0830621d51a2b9c4e092751f3641aee89430d2e146c0324f6f"
+    },
+    {
+      "path": "verification/restart5/probes/TorsionHomIndependent.lean",
+      "original_sha256": "d52543dc78fa77373ebf6c4184669bd587f57cbd55724f0144e38fb91d0d8b84"
+    },
+    {
+      "path": "verification/restart5/probes/TorsionHomOriginalTypeConsumer.lean",
+      "original_sha256": "3430e0e53fbb289eea82691eb734df52a142f6b93eb56b9a7ceb9f367669c46f"
+    }
+  ]
+}

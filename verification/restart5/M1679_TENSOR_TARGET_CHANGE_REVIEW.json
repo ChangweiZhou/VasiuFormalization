@@ -1,0 +1,262 @@
+{
+  "review": "M1679 independent read-only source and receipt review",
+  "reviewed_at_utc": "2026-11-05T00:12:26.679898+00:00",
+  "verdict": "PASS for changing-target semilinear extensionality and conditional native tensor target-change construction/coherence",
+  "method": "Read six active files; compare all full consumer declarations including local instance lets, inspect printed universes and axioms, recompute source/log/binary/artifact/dependency hashes. No compilation or proof source edits.",
+  "modules": {
+    "RingHomTensorSemilinearTargetExt": {
+      "declarations": {
+        "ringHomTensorSemilinearTarget_ext_tmul_one": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/RingHomTensorSemilinearTargetExt.lean": {
+          "sha256": "69e0cb2ce622f877518a81435f45fe64a4d893cc0b7deb6279f72256e77c7b84",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/RingHomTensorSemilinearTargetExtIndependent.lean": {
+          "sha256": "d10d85f7fe3cae17a683a3956e1983755b63a9a7cfa73e80b4168c7d6de90f3e",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/RingHomTensorSemilinearTargetExtOriginalTypeConsumer.lean": {
+          "sha256": "d5fc7a977eb5048cb413a45cc2545f01165b2bb95fb9043502f69395dc7e1681",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RingHomTensorSemilinearTargetExt.json",
+          "sha256": "e4a232b028b3787d10ca3725814e294c19b843bd359a2ec02d3ea2c8d48fc8aa",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RingHomTensorSemilinearTargetExt.log",
+              "sha256": "53529bd92f3ca713a7aa59599412a5c191870e5bbe657b9417c28a49a10bc0c2",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/RingHomTensorSemilinearTargetExt.lean",
+              "sha256": "69e0cb2ce622f877518a81435f45fe64a4d893cc0b7deb6279f72256e77c7b84",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorSemilinearTargetExt.olean",
+              "sha256": "7c2a975898da76b9f5690b40f255820db237fccddb15b5855a14dbad4ddc1a73",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalOriginalSourceBaseChange.olean",
+              "sha256": "6664daff38972fb11ad1ab7753775b5d9f0189237fcb1f8cee9573c841604d97",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/RingHomTensorSemilinearTargetExt-independent-20261105T001104Z.json",
+          "sha256": "72445ee449659944acbbd71a8a2f52befc642759ce2906bd6509ab3439789f97",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/RingHomTensorSemilinearTargetExt-independent-20261105T001104Z.log",
+              "sha256": "2e992cc8ba929d94089dc5b415a862c988c745404c6c5862e228edd7289a800e",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/RingHomTensorSemilinearTargetExtIndependent.lean",
+              "sha256": "d10d85f7fe3cae17a683a3956e1983755b63a9a7cfa73e80b4168c7d6de90f3e",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/RingHomTensorSemilinearTargetExt-consumer-20261105T001106Z.json",
+          "sha256": "b454b9cafe86e2247fc12237cdaf876c7c4184bed8f8d11e001d6725d1fd4f7b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/RingHomTensorSemilinearTargetExt-consumer-20261105T001106Z.log",
+              "sha256": "60bf3792b55b9691e1d0bc56f4a2b45ac82736c07c50ba6119314f0f666a829e",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/RingHomTensorSemilinearTargetExtOriginalTypeConsumer.lean",
+              "sha256": "d5fc7a977eb5048cb413a45cc2545f01165b2bb95fb9043502f69395dc7e1681",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    },
+    "NormalTensorTargetChange": {
+      "declarations": {
+        "normalTensorTargetChange": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "normalTensorTargetChange_tmul": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "normalTensorTargetChange_id": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "normalTensorTargetChange_coordinate_independent": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 8,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "normalTensorTargetChange_comp": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/NormalTensorTargetChange.lean": {
+          "sha256": "c27ca517b7bf5dbf824938f76611c89c6ff384e82af601fe6134b4f1eb810b69",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/NormalTensorTargetChangeIndependent.lean": {
+          "sha256": "7ed4ad0b017202b133a8b4d8390231e1fd98e6c443da8f30b3ea827024e1a2a9",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/NormalTensorTargetChangeOriginalTypeConsumer.lean": {
+          "sha256": "d9e488082820cfb163f983ff2aa4a54ba7540807f26fe27c63ec024cae4f7841",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalTensorTargetChange.json",
+          "sha256": "60174458281b2ee454e097080a36e3623a84b87164d655687ea07e9ccd8a2862",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalTensorTargetChange.log",
+              "sha256": "7ca2f667cce18939b66e9ae217059bc1137bd595d489511b960923cd049fed6c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NormalTensorTargetChange.lean",
+              "sha256": "c27ca517b7bf5dbf824938f76611c89c6ff384e82af601fe6134b4f1eb810b69",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorTargetChange.olean",
+              "sha256": "8ed4b8d648b95a2a10b3370f8cce43b8c98e641422f987ba3c840f0cb3f7da93",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorSemilinearTargetExt.olean",
+              "sha256": "7c2a975898da76b9f5690b40f255820db237fccddb15b5855a14dbad4ddc1a73",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/NormalTensorTargetChange-independent-20261105T001107Z.json",
+          "sha256": "ea0ee9dbf3e6c9a1b89588b8c8f5ee9340d24a5c12d186201e6c856148f0fff2",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/NormalTensorTargetChange-independent-20261105T001107Z.log",
+              "sha256": "0237671bdd67874fcc92cbcebfc45805066738283e038502026585fb60756511",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NormalTensorTargetChangeIndependent.lean",
+              "sha256": "7ed4ad0b017202b133a8b4d8390231e1fd98e6c443da8f30b3ea827024e1a2a9",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/NormalTensorTargetChange-consumer-20261105T001110Z.json",
+          "sha256": "c470008c7903c3cb19ff7b0c3a32afe4f8145abbb70919f9c9149500fa7d6848",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/NormalTensorTargetChange-consumer-20261105T001110Z.log",
+              "sha256": "8a83c0bb34b96835b3628cdd2c64d2e2fd37d259d59e75fa93c9afaf9ade0d93",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NormalTensorTargetChangeOriginalTypeConsumer.lean",
+              "sha256": "d9e488082820cfb163f983ff2aa4a54ba7540807f26fe27c63ec024cae4f7841",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "scope": {
+    "changing_target_ext": "For arbitrary target commutative ring C and C-module N, two \u03c4:B\u2192C semilinear maps from the native tensor carrier agree if they agree on every 1 tensor v. Tensor induction and native target scalar action prove extensionality. No finite normal coordinates needed.",
+    "native_map": "Given finite coordinate equivalence e, constructs a g-semilinear map B tensor_A P \u2192 C tensor_A P using coordinate reduction and the existing native base-change equivalences. The definition itself does not require g composed with f = h.",
+    "pure_tensor_readback": "Under hgf : \u2200a, g(f a)=h a, the map sends b tensor v to g(b) tensor v. This compatibility is essential to interpreting the coordinate construction as literal coefficient change.",
+    "identity": "When g=id and h=f, target change is actual LinearMap.id.",
+    "coordinate_independence": "Under hgf, any second finite coordinate equivalence e2 gives the same native semilinear map.",
+    "composition": "For the same coordinate equivalence e, coordinate-defined target changes compose through arbitrary intermediate target structures. No ring-map triangle hypothesis is needed for this coordinate coherence; literal coefficient-change interpretation still uses the triangle condition where invoked. RingHomCompTriple g k (k.comp g) is locally derived as \u27e8rfl\u27e9 in statement and proof, not an extra supplied assumption.",
+    "assumptions": [
+      "CommRing structures and stated ring homomorphisms",
+      "A-module P and finite-coordinate equivalence e for target-change construction",
+      "hgf only for pure-tensor readback and coordinate independence",
+      "Second finite coordinate equivalence e2 for coordinate independence",
+      "Fourth commutative ring D and maps k:C\u2192D, j:A\u2192D for composition"
+    ],
+    "native_actions": "Original native add-group and target module instances retained; both source and target tensor carriers retain their declared A-actions f and h.",
+    "not_proved": [
+      "Hodge submodule preservation",
+      "Compatibility with Frobenius or divided operators F/D",
+      "Representability, group realization or geometric descent",
+      "Full Vasiu endpoint"
+    ],
+    "historical_failures": "Verdict applies to the active files and selected successful receipts only; initial composition inference failure evidence is not modified or certified."
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  }
+}

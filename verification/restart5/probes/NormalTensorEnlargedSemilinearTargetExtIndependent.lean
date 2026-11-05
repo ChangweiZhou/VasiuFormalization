@@ -1,0 +1,4 @@
+import RequestProject.Reuse.NormalTensorEnlargedSemilinearTargetExt
+set_option pp.universes true
+#check @VasiuICM.normalTensorEnlargedDivided_target_ext
+#print axioms VasiuICM.normalTensorEnlargedDivided_target_ext

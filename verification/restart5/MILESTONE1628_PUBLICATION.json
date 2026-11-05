@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T18:28:11.421759+00:00",
+  "status": "checked-local; exact archived finite-stage record recheck; post-publication cutoff",
+  "parent_milestone": 1627,
+  "parent_commit": "372ddec608979e1162807b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.RootsOfUnityPowerGroupMorphism"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RootsOfUnityPowerGroupMorphism.lean",
+      "original_sha256": "76980edd2f50139e4a690b00bda23e5cc2e19e6d686facafb8225dcfa8f6e33f"
+    },
+    {
+      "path": "verification/restart5/M1628_POWER_GROUP_DRAFT_AUDIT.json",
+      "original_sha256": "9cf2f4f131dec7bf6d3f1e6c350a95548bdc7db3fd2c1dbdd92286ed7ad86f01"
+    },
+    {
+      "path": "verification/restart5/M1628_POWER_GROUP_REVIEW.json",
+      "original_sha256": "d8e1627037fd4bb99dee2479bd8f5e9253f5ca7e82f2211b3bb5b9016fb9b5b5"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1628.md",
+      "original_sha256": "7c71dbddbbb7b4900c7fe595be8cfc5cff0c09cb7fe1e05215b34ddfd0545d56"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityPowerGroupMorphism.json",
+      "original_sha256": "b4d1b25ccc8174c11aaa83d051c77eeb9547345123b675a7320b6ab5156fef94"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityPowerGroupMorphism.log",
+      "original_sha256": "4f97278cf7a664b1b6a927e48ffcf2328c21af22d882605420d4060f65a16a85"
+    },
+    {
+      "path": "verification/restart5/checks/roots-power-group-morphism-independent-20261104T182653Z.json",
+      "original_sha256": "0abb2209f6b86535d1e152ab9d9d2111182c953d1e6b99310ef661497654c0ad"
+    },
+    {
+      "path": "verification/restart5/checks/roots-power-group-morphism-independent-20261104T182653Z.log",
+      "original_sha256": "69bce101b17927c4f30b8e4e4b89c0fde9d4d4695fb188f6a956746cb288aed2"
+    },
+    {
+      "path": "verification/restart5/checks/roots-power-group-morphism-original-consumer-20261104T182659Z.json",
+      "original_sha256": "2a354372cf32c2b6a116843cfa4496c4150afa39d6a715dde9c7fa4d30fbb6f7"
+    },
+    {
+      "path": "verification/restart5/checks/roots-power-group-morphism-original-consumer-20261104T182659Z.log",
+      "original_sha256": "5aa797113b269dc3abc04ab17d6b974990810ad1ee956500791d38eaa7a88331"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityPowerGroupMorphismIndependent.lean",
+      "original_sha256": "3528a733cf5113b3cbaff80767eae1f36b3a354192926c21e49d6ac6f5576150"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityPowerGroupMorphismOriginalTypeConsumer.lean",
+      "original_sha256": "7aa6b0341cb8edf081f19e4251c6d702beaca83cf73c4e79826025ddc356464e"
+    }
+  ]
+}

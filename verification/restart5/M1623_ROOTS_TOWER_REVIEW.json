@@ -1,0 +1,236 @@
+{
+  "milestone": "M1623",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPrimePowerTower.lean",
+  "source_sha256": "3c325cf3ca7466309a692375c2a57d2551526b4fec8b60fb0118ecccf49324df",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPrimePowerTower.json",
+      "receipt_sha256": "9544c3b6ff08745b1036c8732367401da5fcd328daa1a55bfc3fc99cc4bebded",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityPrimePowerTower.lean",
+      "source_sha256": "3c325cf3ca7466309a692375c2a57d2551526b4fec8b60fb0118ecccf49324df",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityPrimePowerTower.log",
+      "log_sha256": "da6594560bec2fe5bb645606555428de67910630a0c394cefdf4a7aebca12021",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:04:26.916124+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPrimePowerTower.olean",
+          "bytes": 122744,
+          "sha256": "70b6db831bfecd6da6246b95e3746ed5838b2d965671b762f1d2884668fcb752"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Crystalline.PDivisibleGroup": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Crystalline/PDivisibleGroup.olean",
+            "bytes": 218792,
+            "sha256": "ea1ead0d56fb4a4340a91ab600c22025425305a9cc87c6cfa5a6e3f635030bc4"
+          }
+        ],
+        "RequestProject.Reuse.RootsOfUnityIntrinsicTorsionIso": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityIntrinsicTorsionIso.olean",
+            "bytes": 294928,
+            "sha256": "d6eca30ad8c556a3b665e87e2d4ae5bd710252e5605c76a55ad15755e27e4da5"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPrimePowerTower.olean",
+        "RequestProject/Reuse/RootsOfUnityPrimePowerTower.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-prime-power-tower-independent-20261104T180426Z.json",
+      "receipt_sha256": "1e786dd9f4bbbbc6f9e6f4baec504b5371fdfe2c17e0e4bfb5086cc24a5b3ff9",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPrimePowerTowerIndependent.lean",
+      "source_sha256": "d07c91ace45c3c7d46f51eb05f182983d62a7fb2ef72efd5b6457ca0568d6ff9",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-prime-power-tower-independent-20261104T180426Z.log",
+      "log_sha256": "fc84eab2c6bdb5ae91f2b13c378fd411d42c0f08b023bf1b1e3a56586806f5cd",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:04:37.286363+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPrimePowerTowerIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-prime-power-tower-original-consumer-20261104T180437Z.json",
+      "receipt_sha256": "e6cbc3f8cdb9bf9edc8be2b135311179f334a0e1194e2ccc414b17a035cc0fd5",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityPrimePowerTowerOriginalTypeConsumer.lean",
+      "source_sha256": "4314460cd8c7d2635d39cf65c6dfa03fac5108994bd1cb7e85f9c47892ac6886",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-prime-power-tower-original-consumer-20261104T180437Z.log",
+      "log_sha256": "6a1ecf90d4f59dc51f816250d813b9bf7f6e3b964b9bdd42d683df561b0e6e05",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T18:04:39.426321+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityPrimePowerTowerOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerComparison",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerComparison_spec",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerTower",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerTower_stage",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerTower_transition",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerTower_coordinate",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerTower_transitionOver",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerTower_transition_isMonHom",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerTower_torsionIso",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityPrimePowerTower_comparison",
+      "universes": [
+        "u_1"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityPrimePowerTowerIndependent.lean",
+  "probe_sha256": "d07c91ace45c3c7d46f51eb05f182983d62a7fb2ef72efd5b6457ca0568d6ff9",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityPrimePowerTowerOriginalTypeConsumer.lean",
+  "consumer_sha256": "4314460cd8c7d2635d39cf65c6dfa03fac5108994bd1cb7e85f9c47892ac6886",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Fourteen full-type examples cover all ten public entries plus finite/flat/LFP stages, closed transitions, annihilation and stored torsion-inclusion compatibility.",
+  "inputs": "Arbitrary commutative R in Scheme universe u; natural p with NeZero p. No primality, invertibility, affine test-object or characteristic premise.",
+  "construction": "Stage n is exactly the represented roots-of-unity group of order p^n. Transition is the literal Spec map sending later root to unchanged earlier root. Finite/flat/LFP, over-base equality, closed immersion and annihilation are discharged from checked actual geometry/multiplication donors.",
+  "same_choice": "rootsUnityPrimePowerComparison chooses one M1620 Over isomorphism per stage; choose_spec refers to the identical choice. Stored torsionIso is exactly its image under Over.forget, proven by rfl. Both inclusion readbacks and both IsMonHom certificates concern this same selected comparison.",
+  "group_certificates": "Actual transitionOver is separately proved IsMonHom; forward and inverse comparison maps are separately retained as IsMonHom, beyond what the finite-stage record itself requires.",
+  "universe": "One arbitrary common native universe u; all ten declarations standard three axioms.",
+  "boundary": "Constructs the exact project PDivisibleGroup finite-stage record. Does not establish rank/height, fppf epimorphic multiplication maps, sheaf colimit/p-divisibility or group/window association. No flatness of closed transition is asserted. n=0 stage is order p^0=1, covered by the same definitions.",
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Fresh source-bound named/independent/full-consumer terminal-zero receipts; exact source/probe/consumer/log/compiler/output/direct-dependency hashes verified. No compilation or accepted source edits."
+}

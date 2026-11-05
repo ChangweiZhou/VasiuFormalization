@@ -1,0 +1,289 @@
+{
+  "milestone": "M1652",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityTailKernelDiagram.lean",
+  "source_sha256": "0fbb92d2934f053972b134ac2c738ae64611a761ddad7a7bf528c676218c7f79",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityTailKernelDiagram.json",
+      "receipt_sha256": "c7a1b89e67812bedc29936af09f87580cae70b97fe57f595c3270b915581bb56",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/RootsOfUnityTailKernelDiagram.lean",
+      "source_sha256": "0fbb92d2934f053972b134ac2c738ae64611a761ddad7a7bf528c676218c7f79",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RootsOfUnityTailKernelDiagram.log",
+      "log_sha256": "69624a94052327e0284073baf2ca9c01eb1a9705625ce8fff3697b348351b9d6",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T21:57:52.240276+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityTailKernelDiagram.olean",
+          "bytes": 136224,
+          "sha256": "a7d321908a2e2fbced6253cc1ec76a0db5d40d77df7c5e5ddc58adf0171cd30e"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.RootsOfUnityTailNativePowerKernel": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityTailNativePowerKernel.olean",
+            "bytes": 122480,
+            "sha256": "f81618a2c9012c0d06f122dc647518d0a83d6427d3e98174f65f62b0982d2aec"
+          }
+        ],
+        "Mathlib.CategoryTheory.Limits.FunctorCategory.Basic": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/FunctorCategory/Basic.ilean",
+            "bytes": 84128,
+            "sha256": "374472d607d880b73f094e3384ab17fcb4a5945551fb587a88ef870b42e7ca1d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/FunctorCategory/Basic.ilean.hash",
+            "bytes": 16,
+            "sha256": "54defb6a79db6e9f84fa898679dbf2f349f68ab041b660673a09c740497e2bf3"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/FunctorCategory/Basic.ir",
+            "bytes": 31136,
+            "sha256": "f16bd3f5afb634094f3cae55ac531df5a6f7f3274e367b55a6cb2fca0893654d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/FunctorCategory/Basic.ir.hash",
+            "bytes": 16,
+            "sha256": "66708b4226a1f988649602a1ebbb843e2bc55501d75784c8a048e12c8d175b70"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/FunctorCategory/Basic.olean",
+            "bytes": 814952,
+            "sha256": "4d100026dea8c5d5a7e0fed05c2c80b94b7f8a3aae1320bc95687321e24a958f"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/FunctorCategory/Basic.olean.hash",
+            "bytes": 16,
+            "sha256": "ba96d702c639bf0ce469306e3e03db9216923ffc6ce3a8efe0726e44ff9f980e"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/FunctorCategory/Basic.olean.private",
+            "bytes": 700552,
+            "sha256": "508155c0787a0f1fee8031bd1cab7ee1dbbf2994f1f16199ef1816a1bb803114"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/FunctorCategory/Basic.olean.private.hash",
+            "bytes": 16,
+            "sha256": "11ac328d76717023644878954416a738c0c43ddc75c35f2bc373729f2238eeec"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/FunctorCategory/Basic.olean.server",
+            "bytes": 27736,
+            "sha256": "fcfe248820054b6431e438b1abc4bbded37b3b6eb117c0ff5abbd43752888e96"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/FunctorCategory/Basic.olean.server.hash",
+            "bytes": 16,
+            "sha256": "09a997dbfc64013e70d0d314e0766cde01738e0ea49ec2848361f29b9b7c8039"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/FunctorCategory/Basic.trace",
+            "bytes": 247,
+            "sha256": "db387cce6d375527c0825e4e20c8c333d8418135d574ed921c8456b3ddd8b957"
+          }
+        ],
+        "Mathlib.CategoryTheory.Limits.Preserves.Shapes.Pullbacks": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.ilean",
+            "bytes": 51730,
+            "sha256": "bcaf702d74d8a71a31fd45947c47b5b7db05282614a404ca81a3a8bb281a7c18"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.ilean.hash",
+            "bytes": 16,
+            "sha256": "581282361017aa49f31515533a7b4dad160ca4c8320cf61356c81a16938c899d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.ir",
+            "bytes": 38664,
+            "sha256": "2ff4e5e5def3e230cde1f0b61b54b8f11158ce34a419e6842de271a61eea574c"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.ir.hash",
+            "bytes": 16,
+            "sha256": "d8c674425d1a0a7d88ba1017dbcece34c26332a543df10219772cedbf079d86f"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.olean",
+            "bytes": 339720,
+            "sha256": "8c37b2bd8a2692a5b49b279456b9145ca5ff1d16235ab0525366c2e613eeace8"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.olean.hash",
+            "bytes": 16,
+            "sha256": "064a07b78c8f52cc6f3ca656a8aa6063dea31c5d62c3a69e600b102ba02e5825"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.olean.private",
+            "bytes": 247696,
+            "sha256": "cc20e5fc9e46976ecbf2f91a7c0feb6d009edfaf4eb75479d279544d2d60dbbf"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.olean.private.hash",
+            "bytes": 16,
+            "sha256": "6827febe27bf7ddaa1813f028ff5842b02216a60b9ff353e67e87ef547a3aa92"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.olean.server",
+            "bytes": 15136,
+            "sha256": "20110af5f17e21d6f9df74118e970df741cdd6fc6441ab6b3cc471f70bcc1f93"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.olean.server.hash",
+            "bytes": 16,
+            "sha256": "458bd71b638414d183668826359c295e144e7f649a0a8915cb34e590fe52431d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.trace",
+            "bytes": 247,
+            "sha256": "31babdacd99bbd8f4398278aaada1e6994cf1a8e280e19fd977e03b67ec77146"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityTailKernelDiagram.olean",
+        "RequestProject/Reuse/RootsOfUnityTailKernelDiagram.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-tail-kernel-diagram-independent-20261104T215752Z.json",
+      "receipt_sha256": "34b3efbbebd96dfc4ee440f0ca534bf9a1b58ba24e5f5030a698d41e98e08def",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityTailKernelDiagramIndependent.lean",
+      "source_sha256": "a7d0ac990750b93ea24e56c71126fb15120a5b3ee1d3ad1484bbbf244af6a2bf",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-tail-kernel-diagram-independent-20261104T215752Z.log",
+      "log_sha256": "2704dd6aac0d929cbb44c620ef9295ed98456de8d6095c9a5d10a5c17df2422d",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T21:57:58.857095+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityTailKernelDiagramIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-tail-kernel-diagram-original-consumer-20261104T215758Z.json",
+      "receipt_sha256": "9ebc8e1f8c1f5cd73af405e99a2e8870a54f4eb98f381ebc520039528d3aa5e3",
+      "source": "/tmp/vasiu-arithmetic-base/RootsOfUnityTailKernelDiagramOriginalTypeConsumer.lean",
+      "source_sha256": "83d07c860865663d8855ffd5cb792bdd5634fe78b9a857234b234e4585eaf440",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/roots-tail-kernel-diagram-original-consumer-20261104T215758Z.log",
+      "log_sha256": "9bfcae9c8cc06336aca059ba0686890804ea7bb8df388956f380140826f51834",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T21:58:01.089481+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/RootsOfUnityTailKernelDiagramOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.rootsUnityTailNativeUnit",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityTailNativeUnit_app",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityTailKernel_toUnit_app",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityTailKernel_square",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.rootsUnityTailKernel_isPullback",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/RootsOfUnityTailKernelDiagramIndependent.lean",
+  "probe_sha256": "a7d0ac990750b93ea24e56c71126fb15120a5b3ee1d3ad1484bbbf244af6a2bf",
+  "consumer": "/tmp/vasiu-arithmetic-base/RootsOfUnityTailKernelDiagramOriginalTypeConsumer.lean",
+  "consumer_sha256": "83d07c860865663d8855ffd5cb792bdd5634fe78b9a857234b234e4585eaf440",
+  "consumer_unchanged": true,
+  "consumer_coverage": "All five complete original interfaces with exact native unit natural transformation, component readbacks, square and functor-category pullback.",
+  "inputs": "Arbitrary commutative R at common u; nonzero natural p; arbitrary r and k. No kernel, naturality, limiting-square, Mono or exactness premise.",
+  "native_unit": "Native identity sections define the tail natural transformation. Naturality follows from the already constructed transition IsMonHom; app formula is rfl. The actual functor-category terminal map component equals the native terminal arrow by terminal uniqueness.",
+  "square": "NatTrans.ext reduces the literal constant-to-tail inclusion/native power square to the checked M1651 component pullback equation after only the terminal-arrow readback.",
+  "limit": "Constructs the PullbackCone on those same arrows. evaluationJointlyReflectsLimits and PullbackCone.isLimitMapConeEquiv reduce its limiting property to each existing M1651 component IsLimit. The constant-stage kernel object is not replaced.",
+  "actions_universes": "Same rootsUnityPrimePowerTailDiagram, native group unit and power, original Flat/LFP over topology and Type(u+1), arbitrary common u.",
+  "universe_axioms": "Five public declarations independently checked at arbitrary common u with exactly propext/Classical.choice/Quot.sound; no private declarations.",
+  "boundary": "Actual limiting kernel square in the original functor category is established. Transport through the colimit and identification of its finite-stage kernel remain separate; no general realization claim.",
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Three fresh source-bound terminal-zero receipts, production/TA equality, unchanged full consumer, and all source/log/compiler/output/receipt-listed direct dependency hashes verified. No compilation or source edits."
+}

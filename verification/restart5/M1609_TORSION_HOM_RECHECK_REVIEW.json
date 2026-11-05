@@ -1,0 +1,207 @@
+{
+  "milestone": "M1609",
+  "status": "PASS_ALL_THREE_FRESH_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Crystalline/TorsionHom.lean",
+  "source_sha256": "96e94fc2d9c788a7ea1963646f9171db44ab832932396c256194a90429111f06",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Crystalline.TorsionHom.json",
+      "receipt_sha256": "fde4929444fb74d878f3bdaf6a6f84f13927c999d0ca86e8cd9e8423f9f75971",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Crystalline/TorsionHom.lean",
+      "source_sha256": "96e94fc2d9c788a7ea1963646f9171db44ab832932396c256194a90429111f06",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Crystalline.TorsionHom.log",
+      "log_sha256": "1f0a59c25536b03ee5c9d04ff392978d2d1c3b2c61ec6112438b20cfad9bebe5",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T16:35:42.404698+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Crystalline/TorsionHom.olean",
+          "bytes": 113464,
+          "sha256": "1b80c9d87815974706ceae4a0b95413eaecb7f317c2414a80936e4eb880a433d"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Crystalline.TorsionScheme": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Crystalline/TorsionScheme.olean",
+            "bytes": 398072,
+            "sha256": "2acde1f0f820c932be54fc625685c1e5af9cdb2500b9ece42634645c06606364"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Crystalline/TorsionHom.olean",
+        "RequestProject/Crystalline/TorsionHom.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/archived-torsion-hom-independent-20261104T163542Z.json",
+      "receipt_sha256": "530593f31c863a5a1c4dab4f989110c4170ff3a9a945b361cebfb3bad5cf8bc7",
+      "source": "/tmp/vasiu-arithmetic-base/TorsionHomIndependent.lean",
+      "source_sha256": "d52543dc78fa77373ebf6c4184669bd587f57cbd55724f0144e38fb91d0d8b84",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/archived-torsion-hom-independent-20261104T163542Z.log",
+      "log_sha256": "1d337153789119fa01a3da30c7ec24461230223a3c6a9a0513a9bca68af51a29",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T16:35:49.568646+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/TorsionHomIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/archived-torsion-hom-original-consumer-20261104T163549Z.json",
+      "receipt_sha256": "34ab5a3c6050b481271b68f45c060ec4e2977c0ff2453ad990d92328ddd98cbb",
+      "source": "/tmp/vasiu-arithmetic-base/TorsionHomOriginalTypeConsumer.lean",
+      "source_sha256": "3430e0e53fbb289eea82691eb734df52a142f6b93eb56b9a7ceb9f367669c46f",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/archived-torsion-hom-original-consumer-20261104T163549Z.log",
+      "log_sha256": "68467eca94916c0830621d51a2b9c4e092751f3641aee89430d2e146c0324f6f",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T16:35:51.414484+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/TorsionHomOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsionInclOver",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsionInclOver_left",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.isMonHom_torsionInclOver",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsion_mulByN_comp_torsionIncl",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsion_one_comp_torsionIncl",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.isSplitMono_one",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.mono_torsionIncl",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "VasiuICM.CommGroupSchemeOver.torsion_mulByN_self",
+      "universes": [
+        "u"
+      ],
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ],
+  "consumer": "/tmp/vasiu-arithmetic-base/TorsionHomOriginalTypeConsumer.lean",
+  "consumer_sha256": "3430e0e53fbb289eea82691eb734df52a142f6b93eb56b9a7ceb9f367669c46f",
+  "consumer_unchanged_since_fresh_draft": true,
+  "consumer_completeness": "Eight independent original-interface examples cover all eight source declarations: Over inclusion, left readback, actual IsMonHom, multiplication compatibility, unit compatibility, split unit mono, torsion inclusion mono and actual killed-by identity. Arbitrary Scheme.{uConsumer}.",
+  "extraction_audit": "/tmp/vasiu-arithmetic-base/TorsionHomAuditUncompiled.json",
+  "extraction_audit_sha256": "59be011f230b8500e72c29807310b597911f5377873dbc58b6f5fc4ddd9f6645",
+  "archive_member_verified": "READONLY_NOT_RUNTIME5_RECHECKED/abelian-pdivisible/TorsionHom.lean",
+  "archive_path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/current-source-recovery-20261104T161350Z.zip",
+  "source_identical_to_archive_member": true,
+  "acceptance_basis": "Fresh named, independent and full original-consumer terminal0 evidence, not archival status or extraction provenance.",
+  "construction": "Apply checked kernel representability criterion to the torsion inclusion to obtain actual group-hom structure. Group-hom multiplication/unit compatibility follows. Identity section is split mono; its torsion pullback inclusion is mono without separatedness. Cancel that mono against existing kernel equation to derive multiplication by n equals unit composed structure on G[n].",
+  "scope": "Arbitrary commutative group scheme G over Scheme.{u}, arbitrary n/k. No finite, flat, separatedness or prime premise. The actual killed-by equality is one required p-divisible structure property, not construction of a p-divisible group or full classification.",
+  "source_changes": false,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "All eight declaration inventories, source-bound fresh receipts, source/log/compiler/output/direct-dependency hashes and fresh full consumer verified. Exact archive member bytes compared read-only; no compiler execution or accepted-source edits."
+}

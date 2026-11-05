@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-04T22:53:23.973606+00:00",
+  "status": "checked-local; characteristic-p section canonicality; post-publication cutoff",
+  "parent_milestone": 1662,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.WittCharPResidueSectionCanonical"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPResidueSectionCanonical.lean",
+      "original_sha256": "0e3f6e35e94c4c77abaaa0e938463ababaf3407a740e8f9f65be3bea5b809a36"
+    },
+    {
+      "path": "verification/restart5/M1663_CHAR_P_SECTION_CANONICAL_REVIEW.json",
+      "original_sha256": "796f61b20ca25a609604abd541a69753829c8e586ebf5a306b9318d2dae9f964"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1663.md",
+      "original_sha256": "6461fa3a369f6feb2e94f525632b8474e51a93cbeb9e475840a10d979f37a957"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPResidueSectionCanonical.json",
+      "original_sha256": "a19588ebf82c39c5cef29746ad73ff1fdd315aca0d444b02ffa32463e6841944"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPResidueSectionCanonical.log",
+      "original_sha256": "acc777e3340202d3b1166707e324703b6f16a25e26f9c8ac12e722accd33f3f5"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-residue-section-canonical-independent-20261104T225216Z.json",
+      "original_sha256": "37d12330b7f833e7ae19ead9b186d30202e405c7b3f10de8bc759950d15c0c5e"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-residue-section-canonical-independent-20261104T225216Z.log",
+      "original_sha256": "e1026bd974a9dfd96c8c7c27b89f9ddda52c5ef2392375f39cef670f7ae4d674"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-residue-section-canonical-original-consumer-20261104T225218Z.json",
+      "original_sha256": "04ae7ea4b04c3f9d39cf1be513ca701b784cc6315f189d83c4ec2d787b3c8321"
+    },
+    {
+      "path": "verification/restart5/checks/witt-char-p-residue-section-canonical-original-consumer-20261104T225218Z.log",
+      "original_sha256": "892f7b2d94ac3e69cd5c240869930152a16d4b7035aac7b8f459a9360a2b4f13"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPResidueSectionCanonicalIndependent.lean",
+      "original_sha256": "c6e3712312dd1b77904246f61bb0833681ddf70cb44910fd622f8bcd57ff7d9b"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPResidueSectionCanonicalOriginalTypeConsumer.lean",
+      "original_sha256": "3ae838ebc4c655ae7da81578ae1a1c8a316c1c1024e5abe844d1e4ce2ec53ebf"
+    }
+  ]
+}

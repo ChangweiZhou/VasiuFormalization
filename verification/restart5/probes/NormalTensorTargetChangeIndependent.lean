@@ -1,0 +1,12 @@
+import RequestProject.Reuse.NormalTensorTargetChange
+set_option pp.universes true
+#check @VasiuICM.normalTensorTargetChange
+#print axioms VasiuICM.normalTensorTargetChange
+#check @VasiuICM.normalTensorTargetChange_tmul
+#print axioms VasiuICM.normalTensorTargetChange_tmul
+#check @VasiuICM.normalTensorTargetChange_id
+#print axioms VasiuICM.normalTensorTargetChange_id
+#check @VasiuICM.normalTensorTargetChange_coordinate_independent
+#print axioms VasiuICM.normalTensorTargetChange_coordinate_independent
+#check @VasiuICM.normalTensorTargetChange_comp
+#print axioms VasiuICM.normalTensorTargetChange_comp

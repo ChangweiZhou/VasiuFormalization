@@ -1,0 +1,153 @@
+{
+  "milestone": "M1664",
+  "status": "PASS_ALL_THREE_GATES",
+  "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPResidueSectionNaturality.lean",
+  "source_sha256": "3dd3917737ce0ac6233f2ac34d0bb52b34a74a2dae98424f5640a2750838b35b",
+  "gates": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPResidueSectionNaturality.json",
+      "receipt_sha256": "a4d37d1047f06fe9bb1bca7c02b3ff15665e21945d8d04603633fc0dc6d8ca09",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPResidueSectionNaturality.lean",
+      "source_sha256": "3dd3917737ce0ac6233f2ac34d0bb52b34a74a2dae98424f5640a2750838b35b",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPResidueSectionNaturality.log",
+      "log_sha256": "19adc9273d8ef9e83758a3ebad71d3f5b5ab350923fe684141f8ee4158d7f835",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T22:55:46.468811+00:00",
+      "artifacts_verified": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPResidueSectionNaturality.olean",
+          "bytes": 230000,
+          "sha256": "0809fe95e89d58f6f2eb0b95020a25b208c439e802904ff9c71bc97fa0f9cbba"
+        }
+      ],
+      "direct_dependencies_verified": {
+        "RequestProject.Reuse.WittCharPResidueSectionCanonical": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPResidueSectionCanonical.olean",
+            "bytes": 156800,
+            "sha256": "f6bd3e3aa04062db3473967b3da39936ac0b9b0fa0ac5b1d50bccf7fe23c1260"
+          }
+        ]
+      },
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPResidueSectionNaturality.olean",
+        "RequestProject/Reuse/WittCharPResidueSectionNaturality.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-residue-section-naturality-independent-20261104T225546Z.json",
+      "receipt_sha256": "bc0491ff4918f640f5c3a76ccf04b81eacd4ed4204348f1a62f4a1c70792e7e2",
+      "source": "/tmp/vasiu-arithmetic-base/WittCharPResidueSectionNaturalityIndependent.lean",
+      "source_sha256": "c1b532ba7e5a1e5ee914d5f950846dad5f4b4d931bc63228e9503eda2fed3a7e",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-residue-section-naturality-independent-20261104T225546Z.log",
+      "log_sha256": "3cb3b6fb7145aec9f03e1ba0a84c15169c8288fcf1a9e13abf1c7e8268e6af8c",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T22:55:48.931870+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittCharPResidueSectionNaturalityIndependent.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-residue-section-naturality-original-consumer-20261104T225548Z.json",
+      "receipt_sha256": "0cd7090060da20c075e1d96f70b44d47d4bd7c3346e07b5a2d9bfab5e9e01816",
+      "source": "/tmp/vasiu-arithmetic-base/WittCharPResidueSectionNaturalityOriginalTypeConsumer.lean",
+      "source_sha256": "a8637ec060deaec644bb948d822dcaafcc9cc5e082e5dab0ef5d9410a8decea4",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/witt-char-p-residue-section-naturality-original-consumer-20261104T225548Z.log",
+      "log_sha256": "14278c703332adb44800e35ec02ddd3cbab53c215316670ed3b2e528109ca292",
+      "exit_code": 0,
+      "finish_utc": "2026-11-04T22:55:50.772193+00:00",
+      "artifacts_verified": [],
+      "direct_dependencies_verified": {},
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-arithmetic-base/WittCharPResidueSectionNaturalityOriginalTypeConsumer.lean"
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "name": "VasiuICM.wittCharP_perfectLift_unique",
+      "universes": [
+        "u_1",
+        "u_2",
+        "u_3"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPResidueSection_naturality",
+      "universes": [
+        "u_1",
+        "u_2",
+        "u_3",
+        "u_4"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "probe": "/tmp/vasiu-arithmetic-base/WittCharPResidueSectionNaturalityIndependent.lean",
+  "probe_sha256": "c1b532ba7e5a1e5ee914d5f950846dad5f4b4d931bc63228e9503eda2fed3a7e",
+  "consumer": "/tmp/vasiu-arithmetic-base/WittCharPResidueSectionNaturalityOriginalTypeConsumer.lean",
+  "consumer_sha256": "a8637ec060deaec644bb948d822dcaafcc9cc5e082e5dab0ef5d9410a8decea4",
+  "consumer_unchanged": true,
+  "consumer_coverage": "Both complete original statements: explicit compatible-lift uniqueness across target residue kernel and naturality of actual constructed sections for a genuine residue square.",
+  "auxiliary_inputs": "Prime p, characteristic-p B, perfect characteristic-p fields k/l, rho:B->l with nilpotent kernel. Two ring lifts from W(k) require explicit Frobenius compatibility and equal residues, but rho need not be surjective in this uniqueness lemma.",
+  "uniqueness": "Use source perfect Frobenius power surjectivity to write x=F^M(y). Difference s(y)-t(y) lies in actual target residue kernel; derived M1662 annihilation kills its F^M. Iterated compatibility then proves equality of the lifts. No assumed target operator bound beyond ideal nilpotence.",
+  "naturality_inputs": "Independent characteristic-p A/B and perfect residue fields k/l; actual surjective residue maps with independent nilpotence bounds N/M; arbitrary ambient f:A->B and residue t:k->l satisfying rhoB.comp f=t.comp rhoA. No surjectivity of f or t, supplied section naturality or common exponent.",
+  "naturality": "Apply compatible-lift uniqueness to map(f) composed with source section and target section composed with map(t). Derived section Frobenius compatibility and coefficientwise Witt-map Frobenius naturality discharge both compatibility obligations. Genuine residue square plus actual splitting laws discharge equal residues.",
+  "private_inventory": [
+    {
+      "name": "wittMap_frobenius_charP",
+      "role": "Coefficientwise characteristic-p Frobenius naturality for the actual Witt ring map.",
+      "evidence": "Compiled in named source and covered transitively by the public naturality axiom report; not separately probed."
+    }
+  ],
+  "universe_axioms": "Four independent universe roles uA/uB/uK/uL; uniqueness retains three, naturality all four. Both public declarations use exactly propext/Classical.choice/Quot.sound.",
+  "boundary": "Naturality of constructed characteristic-p nilpotent residue sections with changing perfect residue fields. No mixed-characteristic section, restricted-Witt finite-support ring or display/BT realization claim.",
+  "first_try": true,
+  "metadata_exclusion": false,
+  "cap_changes": false,
+  "new_axioms": false,
+  "publication": "Private post-M1595 work.",
+  "audit": "Three fresh source-bound terminal-zero receipts; production/TA equality, unchanged full consumer and all source/log/compiler/output/receipt-listed direct dependency hashes verified. No compilation or source edits."
+}

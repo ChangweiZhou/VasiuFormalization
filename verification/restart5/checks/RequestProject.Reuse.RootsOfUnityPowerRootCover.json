@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.RootsOfUnityPowerRootCover",
+  "start_utc": "2026-11-04T18:11:48.538965+00:00",
+  "source_sha256": "ed4a69ff581d1d5b241775ef2ef57f6d798532348d50dd4a6505a3ca87cf683f",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerRootCover.olean",
+    "RequestProject/Reuse/RootsOfUnityPowerRootCover.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RootsOfUnityAffineGeometry": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityAffineGeometry.olean",
+        "bytes": 222280,
+        "sha256": "5bc45b6d2aafcbec676f5ebe3bb99ce524370f84b3539cd0f7ead6c8e04b03c5"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-04T18:11:53.032966+00:00",
+  "log_sha256": "f9dc60e10f55735018daf244e6e9c13940ab97e4233880e84d4785ffd561f31f",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/RootsOfUnityPowerRootCover.olean",
+      "bytes": 181192,
+      "sha256": "07efbae6a813762c5cf393e08e3729fbf277e6ab82d66fe5598aeb84e5367ab6"
+    }
+  ]
+}

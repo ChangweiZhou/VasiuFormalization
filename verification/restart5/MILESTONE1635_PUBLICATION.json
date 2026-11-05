@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T19:28:17.383202+00:00",
+  "status": "checked-local; internal group-compatible unique lift; post-publication cutoff",
+  "parent_milestone": 1634,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.RootsOfUnityCommGroupKernelLift"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RootsOfUnityCommGroupKernelLift.lean",
+      "original_sha256": "d67fb7e1e1631a507beb62f363a54901e7d1661f913b1bbc0eb6f0bc83963d8b"
+    },
+    {
+      "path": "verification/restart5/M1635_CANONICAL_LIFT_REPAIR_AUDIT.json",
+      "original_sha256": "a07780c07342f0c5255f225822a95e32805b28d382def55ed73da391523174f8"
+    },
+    {
+      "path": "verification/restart5/M1635_COMM_GROUP_KERNEL_LIFT_REVIEW.json",
+      "original_sha256": "8ac3863d81fd0011615f2e04e9ecff7f7c65d20b125421916658a81310164695"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1635.md",
+      "original_sha256": "b7205e6dd406f605ceea359296386f7ae361f9ce5562357bccbec16542bba6b1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityCommGroupKernelLift.json",
+      "original_sha256": "517e37abb0d0b0faf3f077113a45d5837fb2ff498da4ce91749b831b5cb6a2ad"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityCommGroupKernelLift.log",
+      "original_sha256": "37d10d564fab2a20f7c0de3f15fd2c061a35c2088fd4bf8c2f2f319a0b675986"
+    },
+    {
+      "path": "verification/restart5/checks/roots-comm-group-kernel-lift-independent-20261104T192715Z.json",
+      "original_sha256": "2abf51f90a05b3279b0ee385d50450069a0afa04fafd22788bedf4aa8d693b3c"
+    },
+    {
+      "path": "verification/restart5/checks/roots-comm-group-kernel-lift-independent-20261104T192715Z.log",
+      "original_sha256": "d32553ab8bdfb1a433ff074399ca2402ee94ee0469f2681ca3509c83a3aad420"
+    },
+    {
+      "path": "verification/restart5/checks/roots-comm-group-kernel-lift-original-consumer-20261104T192721Z.json",
+      "original_sha256": "6dce117770a47f581bac12dbe2a0dba5f630ae31bd5470b08a17f7f06f9e97de"
+    },
+    {
+      "path": "verification/restart5/checks/roots-comm-group-kernel-lift-original-consumer-20261104T192721Z.log",
+      "original_sha256": "d7fe154d63d6013b2de8fd0225a7e1cce9576d961b5ab4b306bef5c933441d5e"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityCommGroupKernelLiftIndependent.lean",
+      "original_sha256": "f90d0d142712d3b1df75ec7f2c8f249bda3b34e5d27beb08751dfe3ea0b9b5e0"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityCommGroupKernelLiftOriginalTypeConsumer.lean",
+      "original_sha256": "c5c2b5cfd93be0025cdbc6b4affaef846f57ee3d6befbc7f8a869ecfbdd437ba"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+import took 1.52s
+.olean serialization took 528ms
+RequestProject/Reuse/WittFinTwoWeakWindowCertifiedFixedFamily.lean:20:7: warning: unused variable `hproj`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of Module.Flat took 106ms
+tactic execution of Lean.Parser.Tactic.obtain took 1.35s
+typeclass inference of Module.Flat took 107ms
+tactic execution of Lean.Parser.Tactic.obtain took 489ms
+typeclass inference of Module.Flat took 101ms
+tactic execution of Lean.Parser.Tactic.refine took 748ms
+tactic execution of Lean.Parser.Tactic.exact took 107ms
+instantiate metavars took 2.04s
+share common exprs took 163ms
+let-to-have transformation took 469ms
+type checking took 2.06s
+process pre-definitions took 107ms
+elaboration took 1.37s
+'VasiuICM.wittFinTwoWeakWindows_exists_certifiedFixedFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.03s
+cumulative profiling times:
+	.olean serialization 528ms
+	attribute application 0.0166ms
+	elaboration 2.4s
+	fix level params 81.7ms
+	import 1.52s
+	initialization 30.3ms
+	instantiate metavars 2.04s
+	interpretation 247ms
+	let-to-have transformation 469ms
+	linting 9.94ms
+	parsing 11.5ms
+	process pre-definitions 107ms
+	share common exprs 163ms
+	tactic execution 3.28s
+	type checking 2.06s
+	typeclass inference 6.43s

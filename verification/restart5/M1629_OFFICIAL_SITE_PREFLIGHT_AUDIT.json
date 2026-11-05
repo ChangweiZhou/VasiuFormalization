@@ -1,0 +1,9 @@
+{
+  "status": "wrapper preflight missing dependency; no Lean invocation or named receipt; official dependency now restored, original source unchanged and unexecuted",
+  "source_sha256": "57fc3a8b378373d4a848c69edde54927f1b4662c4a666b60c32ae5281ed4e0cf",
+  "restoration": "ROOTS_SITES_OFFICIAL_RESTORATION.json",
+  "restored_modules": [
+    "Mathlib.AlgebraicGeometry.Sites.Pretopology"
+  ],
+  "no_statement_action_universe_cap_changes": true
+}

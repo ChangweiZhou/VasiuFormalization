@@ -1,0 +1,21 @@
+import RequestProject.Reuse.RootsOfUnityCommGroupKernel
+set_option pp.universes true
+open scoped VasiuICM.RootsUnityKernel
+#check @VasiuICM.RootsUnityKernel.zeroMorphisms
+#print axioms VasiuICM.RootsUnityKernel.zeroMorphisms
+#check @VasiuICM.rootsUnityCommGroupZero
+#print axioms VasiuICM.rootsUnityCommGroupZero
+#check @VasiuICM.rootsUnityCommGroup_zero_underlying
+#print axioms VasiuICM.rootsUnityCommGroup_zero_underlying
+#check @VasiuICM.rootsUnitySheafKernel_unit_alignment
+#print axioms VasiuICM.rootsUnitySheafKernel_unit_alignment
+#check @VasiuICM.rootsUnityCommGroupKernel_comp_zero
+#print axioms VasiuICM.rootsUnityCommGroupKernel_comp_zero
+#check @VasiuICM.rootsUnityCommGroupKernelFork
+#print axioms VasiuICM.rootsUnityCommGroupKernelFork
+#check @VasiuICM.rootsUnityCommGroupKernelIsLimit
+#print axioms VasiuICM.rootsUnityCommGroupKernelIsLimit
+#check @VasiuICM.rootsUnityCommGroupKernelFork_ι
+#print axioms VasiuICM.rootsUnityCommGroupKernelFork_ι
+#check @VasiuICM.rootsUnityCommGroupKernel_epi
+#print axioms VasiuICM.rootsUnityCommGroupKernel_epi

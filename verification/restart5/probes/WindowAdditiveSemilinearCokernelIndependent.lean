@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WindowAdditiveSemilinearCokernel
+set_option pp.universes true
+#check @VasiuICM.windowAdditiveDifferential_range_le_semilinear
+#print axioms VasiuICM.windowAdditiveDifferential_range_le_semilinear

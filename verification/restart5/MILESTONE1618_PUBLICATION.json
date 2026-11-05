@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T17:32:22.669650+00:00",
+  "status": "checked-local; intrinsic roots of unity multiplication; post-publication cutoff",
+  "parent_milestone": 1617,
+  "parent_commit": "372ddec608979e1161807b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.RootsOfUnityIntrinsicMultiplication"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RootsOfUnityIntrinsicMultiplication.lean",
+      "original_sha256": "2fd6100ca957165a40ecd4f25885136ed5136101bff083fe1459e6e94d3f960e"
+    },
+    {
+      "path": "verification/restart5/M1618_LOCAL_INSTANCE_ORDER_AUDIT.json",
+      "original_sha256": "07d309078dc4a6573debf2d9390bdea7d27965e910faa5ef6a9137c841f1c500"
+    },
+    {
+      "path": "verification/restart5/M1618_ROOTS_MULTIPLICATION_REVIEW.json",
+      "original_sha256": "d4994feb2cbecac04d5172007deb2153784cef5d61181fdc70d33c7562d8b93b"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1618.md",
+      "original_sha256": "6319df1d0f4af20e4726f26e2924b25bfb4808f9d3d41f3c56257d853fdc05da"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityIntrinsicMultiplication.json",
+      "original_sha256": "1377b56ea1730c6024d3ffe85309fe1de402a37e6cd616bfe041908e8b3472cd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RootsOfUnityIntrinsicMultiplication.log",
+      "original_sha256": "2da1f9a60103fe12d5183f92e3af242d230c7c04ae51869eeff36282e242c980"
+    },
+    {
+      "path": "verification/restart5/checks/roots-unity-intrinsic-multiplication-independent-20261104T173115Z.json",
+      "original_sha256": "c4d1941256d75cf7eaca16ac8ac0cd6983d7b266770c0d3805d3677baefe3945"
+    },
+    {
+      "path": "verification/restart5/checks/roots-unity-intrinsic-multiplication-independent-20261104T173115Z.log",
+      "original_sha256": "bf911ea946a43b51f614af99e764189d764b186c53f5918f5e7ccadc27ad71ae"
+    },
+    {
+      "path": "verification/restart5/checks/roots-unity-intrinsic-multiplication-original-consumer-20261104T173119Z.json",
+      "original_sha256": "049e80a9df9ddaaa6c25d5da0ff07bc996010daa535f16371e5920260965ba63"
+    },
+    {
+      "path": "verification/restart5/checks/roots-unity-intrinsic-multiplication-original-consumer-20261104T173119Z.log",
+      "original_sha256": "893f3487a8f8d012644b97c717acaac7941b361cef25891a84383c8d2fa9e0ca"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityIntrinsicMultiplicationIndependent.lean",
+      "original_sha256": "5703d644270d01bb80ee4165cdf1b1fd214447838ad10a2434153f5407a0e976"
+    },
+    {
+      "path": "verification/restart5/probes/RootsOfUnityIntrinsicMultiplicationOriginalTypeConsumer.lean",
+      "original_sha256": "0cbafb446847cde37df5dbc2f25a43de2a608b9bd5760fcb23512af18f7e1f62"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "status": "Named failure preserved; namespace correction unexecuted",
+  "original_source_sha256": "a5b2bb4ac96c49fa08d861a25ec0dd6ae18a5314667d92e055a31b6f2ca2a682",
+  "consumer_sha256": "6de41a5d05155c7de129d6432ed72775c156afc7a5831a716a4806891e81e890",
+  "quarantine": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T224652Z-M1662RingEquivPowerFailure",
+  "error": "Unknown RingEquiv.coe_pow, subsequent change fails because equiv power not rewritten.",
+  "proposal": "Replace only RingEquiv.coe_pow with installed RingAut.coe_pow (Aut.lean namespace line34/theorem line86).",
+  "preserved": "Statements, source-specific assumptions, original maps/actions/universes, full consumer and caps unchanged."
+}

@@ -1,0 +1,61 @@
+{
+  "created_at_utc": "2026-11-04T16:16:41.740332+00:00",
+  "status": "checked-local; actual commutative group kernel; post-publication cutoff",
+  "parent_milestone": 1605,
+  "parent_commit": "372ddec608979e1161507b636c7853737c57ed03",
+  "modules": [
+    "RequestProject.Reuse.CommGroupSchemeKernel"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/CommGroupSchemeKernel.lean",
+      "original_sha256": "4dabf1a072efe5cb4d8b4b10d940a47a4b1296689f3db29464ff9e4fc9811af9"
+    },
+    {
+      "path": "verification/restart5/M1606_COMM_GROUP_KERNEL_REVIEW.json",
+      "original_sha256": "ad5b984814fd15770ffc980b6944b118ede48156b22cdd3fb1b1a07d32c5531a"
+    },
+    {
+      "path": "verification/restart5/M1606_OVER_PROJECTION_REWRITE_AUDIT.json",
+      "original_sha256": "0071b30307488b27d5cb8f107bbac7c0ee2e26ec84f3b48978cd5988b3d640e0"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1606.md",
+      "original_sha256": "975c0540ce546f4f9b7057cc6b6eaf2f8a183be495bffd3fe505d60c2a87f8f4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.CommGroupSchemeKernel.json",
+      "original_sha256": "66538959497eafb044bab65e024363b7f26559f0d81de78ee1671f3530685930"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.CommGroupSchemeKernel.log",
+      "original_sha256": "7d5a5d7d0b3c5ea5c91db7d6aa79b800ee8ac9de04dd2d78ba853ea7663cb562"
+    },
+    {
+      "path": "verification/restart5/checks/comm-group-scheme-kernel-independent-20261104T161500Z.json",
+      "original_sha256": "c36fb65e203b08f9f25740b8342f77f7159ba920aa37bfb668ca4d9d0f0c310b"
+    },
+    {
+      "path": "verification/restart5/checks/comm-group-scheme-kernel-independent-20261104T161500Z.log",
+      "original_sha256": "dc2e4937e5ad3c65c43a2d8e358dc61de55cce66da95a88ebae6f385dc09f1b2"
+    },
+    {
+      "path": "verification/restart5/checks/comm-group-scheme-kernel-original-consumer-20261104T161511Z.json",
+      "original_sha256": "0d7a78d1c183c594360e6a7bb18de26cf6983c38b5c1496fc43ceff3547a0901"
+    },
+    {
+      "path": "verification/restart5/checks/comm-group-scheme-kernel-original-consumer-20261104T161511Z.log",
+      "original_sha256": "1e53cd6f7ad1c7f8fa6efb724400ec16b651860cedf0b91752d12ce7d49cad3c"
+    },
+    {
+      "path": "verification/restart5/probes/CommGroupSchemeKernelIndependent.lean",
+      "original_sha256": "69d4ff4e327f18170ba40ba547e99d93cf4f11a3167b819751769632892ba70b"
+    },
+    {
+      "path": "verification/restart5/probes/CommGroupSchemeKernelOriginalTypeConsumer.lean",
+      "original_sha256": "1f098be83e82b3d541e4785c98f251fca947b3b563ce79aaacac28e4cc8c92e0"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# M1676 — Arbitrary-map original operator compatibility
+
+Constructs the native ideal-normal submodule map under ideal preservation alone and derives its divided-operator square. The original enlarged Hodge generator agrees with that map, and the native enlarged divided map recovers the original D on one-tensors. Frobenius similarly recovers original F without surjectivity or exact-comap assumptions. Original coordinates, normal operator certificates and frame-map compatibilities remain explicit. Eight declarations across two modules; all named/full-type/axiom gates and independent review passed. No representability, general group realization or global purity endpoint.

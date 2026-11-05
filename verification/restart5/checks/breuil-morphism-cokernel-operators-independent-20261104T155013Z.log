@@ -1,0 +1,54 @@
+import took 1.14s
+VasiuICM.breuilMorphism_exists_cokernelOperators.{uA, uQ0, uQ1} (A : Type uA) [CommRing.{uA} A]
+  (σ : RingHom.{uA, uA} A A) (E : A) (Q0 : Type uQ0) (Q1 : Type uQ1) [AddCommGroup.{uQ0} Q0] [Module.{uA, uQ0} A Q0]
+  [AddCommGroup.{uQ1} Q1] [Module.{uA, uQ1} A Q1] :
+  let T0 := VasiuICM.ringHomTensorCarrier.{uA, uA, uQ0} A A σ Q0;
+  let T1 := VasiuICM.ringHomTensorCarrier.{uA, uA, uQ1} A A σ Q1;
+  ∀ (φ0 : LinearMap.{uA, uA, uQ0, max uA uQ0} (RingHom.id.{uA} A) Q0 T0)
+    (ψ0 : LinearMap.{uA, uA, max uA uQ0, uQ0} (RingHom.id.{uA} A) T0 Q0)
+    (φ1 : LinearMap.{uA, uA, uQ1, max uA uQ1} (RingHom.id.{uA} A) Q1 T1)
+    (ψ1 : LinearMap.{uA, uA, max uA uQ1, uQ1} (RingHom.id.{uA} A) T1 Q1)
+    (g : LinearMap.{uA, uA, uQ0, uQ1} (RingHom.id.{uA} A) Q0 Q1),
+    (∀ (z : T0), Eq.{max (uA + 1) (uQ0 + 1)} (φ0 (ψ0 z)) (HSMul.hSMul.{uA, max uA uQ0, max uA uQ0} E z)) →
+      (∀ (z : T1), Eq.{max (uA + 1) (uQ1 + 1)} (φ1 (ψ1 z)) (HSMul.hSMul.{uA, max uA uQ1, max uA uQ1} E z)) →
+        Function.Injective.{uQ1 + 1, max (uA + 1) (uQ1 + 1)} ⇑φ1 →
+          have gσ := VasiuICM.ringHomTensorMap.{uA, uA, uQ0, uQ1} A A σ Q0 Q1 g;
+          (∀ (q : Q0), Eq.{max (uA + 1) (uQ1 + 1)} (gσ (φ0 q)) (φ1 (g q))) →
+            let M := HasQuotient.Quotient.{uQ1, uQ1} Q1 (LinearMap.range.{uA, uA, uQ0, uQ1} g);
+            let N :=
+              HasQuotient.Quotient.{max uA uQ1, max uA uQ1} T1 (LinearMap.range.{uA, uA, max uA uQ0, max uA uQ1} gσ);
+            And (∀ (z : T0), Eq.{uQ1 + 1} (g (ψ0 z)) (ψ1 (gσ z)))
+              (∃ C Φ Ψ,
+                And
+                  (∀ (z : T1),
+                    Eq.{max (uA + 1) (uQ1 + 1)} (C (Submodule.Quotient.mk.{uA, max uA uQ1} z))
+                      ((VasiuICM.ringHomTensorMap.{uA, uA, uQ1, uQ1} A A σ Q1 M
+                          (Submodule.mkQ.{uA, uQ1} (LinearMap.range.{uA, uA, uQ0, uQ1} g)))
+                        z))
+                  (And
+                    (∀ (a : A) (q : Q1),
+                      Eq.{max (uA + 1) (uQ1 + 1)}
+                        (C
+                          (Submodule.Quotient.mk.{uA, max uA uQ1}
+                            (VasiuICM.ringHomTensorTmul.{uA, uA, uQ1} A A σ Q1 a q)))
+                        (VasiuICM.ringHomTensorTmul.{uA, uA, uQ1} A A σ M a (Submodule.Quotient.mk.{uA, uQ1} q)))
+                    (And
+                      (∀ (q : Q1),
+                        Eq.{max (uA + 1) (uQ1 + 1)} (Φ (Submodule.Quotient.mk.{uA, uQ1} q))
+                          (C (Submodule.Quotient.mk.{uA, max uA uQ1} (φ1 q))))
+                      (And
+                        (∀ (z : T1),
+                          Eq.{uQ1 + 1} (Ψ (C (Submodule.Quotient.mk.{uA, max uA uQ1} z)))
+                            (Submodule.Quotient.mk.{uA, uQ1} (ψ1 z)))
+                        (And
+                          (Eq.{max (uA + 1) (uQ1 + 1)} (Φ ∘ₗ Ψ)
+                            (HSMul.hSMul.{uA, max uA uQ1, max uA uQ1} E LinearMap.id.{uA, max uA uQ1}))
+                          (Eq.{uQ1 + 1} (Ψ ∘ₗ Φ) (HSMul.hSMul.{uA, uQ1, uQ1} E LinearMap.id.{uA, uQ1})))))))
+'VasiuICM.breuilMorphism_exists_cokernelOperators' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 82.1ms
+	import 1.14s
+	initialization 30.6ms
+	interpretation 128ms
+	linting 0.47ms
+	parsing 0.103ms
