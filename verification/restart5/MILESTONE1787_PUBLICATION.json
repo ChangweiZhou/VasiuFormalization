@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T09:54:21.503945+00:00",
+  "status": "checked-local; actual full twisted Verschiebung; post-publication cutoff",
+  "parent_milestone": 1786,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPOriginalFullTwistedVerschiebung"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalFullTwistedVerschiebung.lean",
+      "original_sha256": "59ac8564e60a5d5d366f367d241200ed3f62088ee877f8ab18973adeef55558f"
+    },
+    {
+      "path": "verification/restart5/M1787_ACTUAL_FULL_TWISTED_VERSCHIEBUNG_REVIEW.json",
+      "original_sha256": "e8a9decef7387a51ea9851768a6dcd8b35155a977f89395717b7daeb3cb3779f"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1787.md",
+      "original_sha256": "067f93e5b2da28ee12491f563c10b3733a77c441ad7b906dff35d2f3d74ad729"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalFullTwistedVerschiebung.json",
+      "original_sha256": "dda3b2ad62c19aee59eec120753414d2b19e18ab231aa1133d906d4fd21aa841"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalFullTwistedVerschiebung.log",
+      "original_sha256": "b47ab90478e3a976e58a4699e8cdf47c1b1b0fd1efa33f84b91c2d8e44fcc551"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-full-twisted-verschiebung-independent-20261105T095308Z.json",
+      "original_sha256": "06446bb555afe4290b8523d6a6ffdd07bfca9563891577692c155dc4c9c50079"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-full-twisted-verschiebung-independent-20261105T095308Z.log",
+      "original_sha256": "9a62ba6fca9c7c99ebc016f3c18fb3f6669372679d640f030058a6134a244f47"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-full-twisted-verschiebung-original-type-consumer-20261105T095315Z.json",
+      "original_sha256": "17483043d26144a0c8bb7b6689ed8eb73e57943b5bcc84cba77711afcd151552"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-full-twisted-verschiebung-original-type-consumer-20261105T095315Z.log",
+      "original_sha256": "a6205dd769aa38885188e24c69b4a4adcd8192e889a0c189cdcffc056a6886dd"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalFullTwistedVerschiebungIndependent.lean",
+      "original_sha256": "172f953b9c194558fcabb0afaee885d47cd9ffaa5e75db2f397f208f000ece0a"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalFullTwistedVerschiebungOriginalTypeConsumer.lean",
+      "original_sha256": "cd401f074915fc1fd0487c1654e24bb957f481ff3e1cf6593ce14b4c1d5326b6"
+    }
+  ]
+}

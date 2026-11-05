@@ -1,0 +1,480 @@
+{
+  "review": "M1744 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T06:14:55.267702+00:00",
+  "verdict": "PASS for actual fixed-squarezero module tangent objects maps and natural additive comparison",
+  "method": "Read-only 22 full consumer/native type/universe/axiom and 9 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "SquareZeroModuleAlgebra": {
+      "declarations": {
+        "Carrier": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": []
+        },
+        "carrierAddCommGroup": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": []
+        },
+        "carrierNonUnitalCommRing": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext"
+          ]
+        },
+        "carrierModule": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext"
+          ]
+        },
+        "mul_eq_zero": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext"
+          ]
+        },
+        "carrierTower": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext"
+          ]
+        },
+        "carrierSMulComm": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext"
+          ]
+        },
+        "linearEquiv": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "ofModule": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": []
+        },
+        "linearEquiv_ofModule": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "map": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext"
+          ]
+        },
+        "map_apply": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext"
+          ]
+        },
+        "map_id": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext"
+          ]
+        },
+        "map_comp": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "augmentation_square_zero": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/SquareZeroModuleAlgebra.lean": {
+          "sha256": "1344cce2cc017030c32f2d269c7e538eac8d7bae0a5025f458ccde6c38d80011",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/SquareZeroModuleAlgebraIndependent.lean": {
+          "sha256": "adaf982950152472b01fbd8b1bc9667d883f685dbc9ce38c2c453ba6ecaeb623",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/SquareZeroModuleAlgebraOriginalTypeConsumer.lean": {
+          "sha256": "3e93218570c72ae0dd428d797c91b666fd7483d73c1e9005873ab4ec1ee03f66",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SquareZeroModuleAlgebra.json",
+          "sha256": "b71204ca899c4f24a263cf9b9b28403bc79381352ceee60d1eb3e6df1b44b9c3",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SquareZeroModuleAlgebra.log",
+              "sha256": "ca4383924fe80ba9a442153f7be447934bc01fc2944346d1245f6ef92c924c5d",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/SquareZeroModuleAlgebra.lean",
+              "sha256": "1344cce2cc017030c32f2d269c7e538eac8d7bae0a5025f458ccde6c38d80011",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SquareZeroModuleAlgebra.olean",
+              "sha256": "b4ab3585859a8257c8cd28fcc6295c596f98b2110e00e91acd41fd893192ad15",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestAlgebra.olean",
+              "sha256": "3a7f0e423b063750366e9dcede5840c1bc214aa46ebd230016b160c373890b7e",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1744-SquareZeroModuleAlgebra-Independent-20261105T061203Z.json",
+          "sha256": "80f39fd4cbe2728b70fdf68d1a1d825f4154218ff954d8eea42529250a9ec04a",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1744-SquareZeroModuleAlgebra-Independent-20261105T061203Z.log",
+              "sha256": "01d4d11ec9a79d1f16bd68ad7879b47ecef52fc0d74c44bba304fdb7319ed819",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/SquareZeroModuleAlgebraIndependent.lean",
+              "sha256": "adaf982950152472b01fbd8b1bc9667d883f685dbc9ce38c2c453ba6ecaeb623",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1744-SquareZeroModuleAlgebra-OriginalTypeConsumer-20261105T061204Z.json",
+          "sha256": "9fd5234f17fb5e36ce36ef84a41afca22a6121391a6b51a4385bd91520edbe23",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1744-SquareZeroModuleAlgebra-OriginalTypeConsumer-20261105T061204Z.log",
+              "sha256": "a40f2e1b9f7c21c3aff397eea0fc6cd9c9bfc4703208f60e77bbc1953c054573",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/SquareZeroModuleAlgebraOriginalTypeConsumer.lean",
+              "sha256": "3e93218570c72ae0dd428d797c91b666fd7483d73c1e9005873ab4ec1ee03f66",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "context_audit": {
+        "variable_blocks_identical": true,
+        "include_omit_lists_identical": true,
+        "local_instances_identical_modulo_name": true,
+        "full_native_let_blocks_compared": true
+      }
+    },
+    "WittCharPModuleTangentObject": {
+      "declarations": {
+        "wittCharPModuleTangent": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPModuleTangentGenerator": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPModuleTangentEquiv": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPModuleTangentEquiv_generator": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentObject.lean": {
+          "sha256": "69708cc5721103ee83728366ccbb53309a91e04e2bb45eb0f2f733f71729ecbe",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentObjectIndependent.lean": {
+          "sha256": "e67febf5a7aa79488d669576e56fde4920e5e6dd9a39f46976c31c7a5500b5e6",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentObjectOriginalTypeConsumer.lean": {
+          "sha256": "c4827412e45b0058456d7d4030732a045d916e3d55714b6f1fddc9423331175a",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPModuleTangentObject.json",
+          "sha256": "34ec20a1f5d5f54dadc42a46331e2ac8ff9bf434c993bc8ea562401fcf28e44d",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPModuleTangentObject.log",
+              "sha256": "6a10e479a3aa63ee8f5fcff21092677a7eb63f8f6b3eb90beb7d01fafe835e93",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentObject.lean",
+              "sha256": "69708cc5721103ee83728366ccbb53309a91e04e2bb45eb0f2f733f71729ecbe",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPModuleTangentObject.olean",
+              "sha256": "c5730c544bfc706326063deedd5981b967fb61cd57cfe17c9e107beeaed149b9",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SquareZeroModuleAlgebra.olean",
+              "sha256": "b4ab3585859a8257c8cd28fcc6295c596f98b2110e00e91acd41fd893192ad15",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationTangentScalarDescent.olean",
+              "sha256": "ffd9058a0364c492fe4159f1d80d1c5a0dd257a2927b82dcae5ef43209f8e7e3",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1744-WittCharPModuleTangentObject-Independent-20261105T061206Z.json",
+          "sha256": "b95a823a13385ea2e7841a22f3549f46443caf0704eace10560e958dbed5a6b3",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1744-WittCharPModuleTangentObject-Independent-20261105T061206Z.log",
+              "sha256": "a8042a92abcdea6aad2d8a9637d7e03d49d3053a39955320a992f8ec4e18576d",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentObjectIndependent.lean",
+              "sha256": "e67febf5a7aa79488d669576e56fde4920e5e6dd9a39f46976c31c7a5500b5e6",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1744-WittCharPModuleTangentObject-OriginalTypeConsumer-20261105T061212Z.json",
+          "sha256": "89ab596c0ccf54d8ec09c2b472f18bf1e93751bc722d6bbba378c28ad65f167c",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1744-WittCharPModuleTangentObject-OriginalTypeConsumer-20261105T061212Z.log",
+              "sha256": "694a78b55e5c081dc90a1ba6dc37ccee08c827205f78a8a0b3612e37600199ae",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentObjectOriginalTypeConsumer.lean",
+              "sha256": "c4827412e45b0058456d7d4030732a045d916e3d55714b6f1fddc9423331175a",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "context_audit": {
+        "variable_blocks_identical": true,
+        "include_omit_lists_identical": true,
+        "local_instances_identical_modulo_name": true,
+        "full_native_let_blocks_compared": true
+      }
+    },
+    "WittCharPModuleTangentMaps": {
+      "declarations": {
+        "wittCharPModuleTangentMap": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPModuleTangentMap_generator": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPModuleTangentEquiv_natural": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentMaps.lean": {
+          "sha256": "8f3ad2c1ae717ea26e2c3d694abe003bfaa99c3347b169cc7046f44996cb8908",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentMapsIndependent.lean": {
+          "sha256": "e3efb43d332a383b691e6091ac5bd1b6a28226dad9524a39323257306cd02c7c",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentMapsOriginalTypeConsumer.lean": {
+          "sha256": "7cef146c52fe97bdf6b6225b266ae44466f6e8accea40d8f76aa131d6e9cda6d",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPModuleTangentMaps.json",
+          "sha256": "8446dce7f044ea12691902d616dd2847f521b3b689980748ec943a919a71db3a",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPModuleTangentMaps.log",
+              "sha256": "6afb3373313bb74f585734f4ec6c3f447436fb9d85b3d90bfc6039a66d43d16c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentMaps.lean",
+              "sha256": "8f3ad2c1ae717ea26e2c3d694abe003bfaa99c3347b169cc7046f44996cb8908",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPModuleTangentMaps.olean",
+              "sha256": "9e466dabfbc98cb33d1fdd2f407ab8fafa1e729dc777449dc81151cb7150d9c9",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPModuleTangentObject.olean",
+              "sha256": "c5730c544bfc706326063deedd5981b967fb61cd57cfe17c9e107beeaed149b9",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1744-WittCharPModuleTangentMaps-Independent-20261105T061220Z.json",
+          "sha256": "62f1ba33b8780bffdf69c45f33c75010b83a280871b7e82c4b39676140e8e56f",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1744-WittCharPModuleTangentMaps-Independent-20261105T061220Z.log",
+              "sha256": "03d3aaf9045dab408a86c96bd790b1713777a4501e381f55b92ccf946d302393",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentMapsIndependent.lean",
+              "sha256": "e3efb43d332a383b691e6091ac5bd1b6a28226dad9524a39323257306cd02c7c",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1744-WittCharPModuleTangentMaps-OriginalTypeConsumer-20261105T061225Z.json",
+          "sha256": "c65a4f271f5ecea6d686a77a61b7326cc93962f565342316af41dd30cf2b1a00",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1744-WittCharPModuleTangentMaps-OriginalTypeConsumer-20261105T061225Z.log",
+              "sha256": "2007db73f8f9b1bcf1007bc8e50165398e79467bf7c7bc7ac5ac2a7d8a175dde",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentMapsOriginalTypeConsumer.lean",
+              "sha256": "7cef146c52fe97bdf6b6225b266ae44466f6e8accea40d8f76aa131d6e9cda6d",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "context_audit": {
+        "variable_blocks_identical": true,
+        "include_omit_lists_identical": true,
+        "local_instances_identical_modulo_name": true,
+        "full_native_let_blocks_compared": true
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "carrier": "Dedicated Carrier M has underlying M with original additive group and A-module; nonunital commutative multiplication is zero. Native A/multiplication tower and scalar commutation are proved. linearEquiv is underlying A-linear identity.",
+    "carrier_maps": "A-linear f gives an actual nonunital A-algebra map between zero-product carriers. Multiplicativity follows from f(0)=0; apply/id/comp are literal readbacks.",
+    "squarezero": "Unitization augmentation kernel square is bottom by fst=0 for each factor and zero carrier products in snd multiplication. Thus every module supplies its own bound2 proof without a user nilpotence assumption.",
+    "actual_object": "wittCharPModuleTangent is existing actual restricted-Witt relative cokernel on Carrier M at augmentation bound2/residue bound n*2. The pointwise generator is actual quotient mk of pureHead(ofModule m) tensor u.",
+    "comparison": "Actual squarezero A-tangent AddEquiv followed by carrier linear identity.rTensor gives G(Carrier M) \u2243+ M tensor_A V. Generator sends (m,u) to m tensor (1 tensor [u]). No G module instance is introduced.",
+    "actual_maps": "Defined from actual Unitization cokernel map induced by carrier(f), not by transport through the tensor equivalence. Actual mk/purehead readbacks prove generator formula.",
+    "naturality": "Specializes accepted actual A-tangent naturality; final proof establishes carrier identity.rTensor=refl via TensorProduct.congr_refl_refl separately for M,N. This repairs coercion elaboration without replacing actual maps or altering hypotheses.",
+    "assumptions": "All original char-p/perfect-residue base n/hn, finite/projective P,hIP,hproj,D,F,hact,hD remain. M,N are arbitrary additive A-modules, not required finite/projective. Squarezero and test bounds are derived at fixed2.",
+    "scope_limits": [
+      "No actual G directsum theorem is accepted here.",
+      "No packaged tangent functor identity/composition in this group.",
+      "No formal-group representability."
+    ],
+    "universes": "Carrier declarations individually audited (one to four universes); all four actual object declarations have four and all three map declarations five. All fifteen carrier declarations include the five exported instance definitions in the full-type audit."
+  }
+}

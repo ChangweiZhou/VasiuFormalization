@@ -1,0 +1,45 @@
+import took 1.09s
+VasiuNilpotentSplitTest.squareZero_mul_eq_zero.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (X : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} X]
+  [inst_2 : Module.{u_1, u_2} A X] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A X X]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A X X],
+  Eq.{(max u_1 u_2) + 1}
+      (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+        (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A X)) 2)
+      Bot.bot.{max u_1 u_2} →
+    ∀ (x y : X), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} x y) 0
+'VasiuNilpotentSplitTest.squareZero_mul_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuNilpotentSplitTest.squareZeroScalarMap.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (X : Type u_2) →
+      [inst_1 : NonUnitalCommRing.{u_2} X] →
+        [inst_2 : Module.{u_1, u_2} A X] →
+          [inst_3 : IsScalarTower.{u_1, u_2, u_2} A X X] →
+            [inst_4 : SMulCommClass.{u_1, u_2, u_2} A X X] →
+              Eq.{(max u_1 u_2) + 1}
+                  (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+                    (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A X))
+                    2)
+                  Bot.bot.{max u_1 u_2} →
+                A → NonUnitalAlgHom.{u_1, u_1, u_2, u_2} (MonoidHom.id.{u_1} A) X X
+'VasiuNilpotentSplitTest.squareZeroScalarMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuNilpotentSplitTest.squareZeroScalarMap_apply.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (X : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} X]
+  [inst_2 : Module.{u_1, u_2} A X] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A X X]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A X X]
+  (h2 :
+    Eq.{(max u_1 u_2) + 1}
+      (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+        (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A X)) 2)
+      Bot.bot.{max u_1 u_2})
+  (a : A) (x : X),
+  Eq.{u_2 + 1} ((VasiuNilpotentSplitTest.squareZeroScalarMap.{u_1, u_2} A X h2 a) x) (HSMul.hSMul.{u_1, u_2, u_2} a x)
+'VasiuNilpotentSplitTest.squareZeroScalarMap_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 134ms
+	import 1.09s
+	initialization 28.1ms
+	interpretation 121ms
+	linting 0.958ms
+	parsing 0.269ms

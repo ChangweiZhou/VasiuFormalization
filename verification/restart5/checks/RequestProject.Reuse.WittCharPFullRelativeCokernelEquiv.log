@@ -1,0 +1,41 @@
+import took 1.52s
+.olean serialization took 4.84s
+typeclass inference of Add took 226ms
+typeclass inference of Add took 206ms
+typeclass inference of CoeT took 134ms
+typeclass inference of AddCommMonoid took 161ms
+typeclass inference of CoeT took 113ms
+typeclass inference of AddCommGroup took 121ms
+typeclass inference of AddCommGroup took 115ms
+typeclass inference of AddCommGroup took 105ms
+typeclass inference of AddCommMonoid took 108ms
+typeclass inference of SMul took 122ms
+typeclass inference of Module took 369ms
+tactic execution of Lean.Parser.Tactic.exact took 1.71s
+type checking took 593ms
+elaboration took 495ms
+typeclass inference of CoeFun took 428ms
+typeclass inference of CoeFun took 147ms
+typeclass inference of CoeFun took 122ms
+type checking took 398ms
+elaboration took 491ms
+cumulative profiling times:
+	.olean serialization 4.84s
+	attribute application 0.0332ms
+	compilation (IR) 1.48ms
+	compilation (LCNF base) 11.3ms
+	compilation (LCNF mono) 2.46ms
+	elaboration 1.03s
+	fix level params 3.24ms
+	import 1.52s
+	initialization 31.1ms
+	instantiate metavars 24.2ms
+	interpretation 369ms
+	let-to-have transformation 0.951ms
+	linting 16.3ms
+	parsing 29.4ms
+	process pre-definitions 76.5ms
+	share common exprs 8.6ms
+	tactic execution 2.37s
+	type checking 1.11s
+	typeclass inference 13s

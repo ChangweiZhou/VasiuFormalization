@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPAugmentationNilFunctorExact
+set_option pp.universes true
+#check @VasiuICM.wittCharPAugmentationNilFunctor_map_shortExact
+#print axioms VasiuICM.wittCharPAugmentationNilFunctor_map_shortExact

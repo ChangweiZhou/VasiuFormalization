@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPOriginalCanonicalTestOperators
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalCanonicalTestOperators
+#print axioms VasiuICM.wittCharPOriginalCanonicalTestOperators
+#check @VasiuICM.wittCharPOriginalCanonicalTestOperators_spec
+#print axioms VasiuICM.wittCharPOriginalCanonicalTestOperators_spec

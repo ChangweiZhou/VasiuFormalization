@@ -1,0 +1,205 @@
+{
+  "created_at_utc": "2026-11-05T02:22:45.674803+00:00",
+  "status": "checked-local; original nonsplit kernel and Hodge bridges; post-publication cutoff",
+  "parent_milestone": 1705,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.IdealCoefficientTensorKernel",
+    "RequestProject.Reuse.WittCharPArbitraryRelativeTail",
+    "RequestProject.Reuse.WittCharPArbitraryRelativeTensorShift",
+    "RequestProject.Reuse.WittCharPOriginalIdealHodgeInduction",
+    "RequestProject.Reuse.WittCharPOriginalCoefficientKernel"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/IdealCoefficientTensorKernel.lean",
+      "original_sha256": "6546fbabc6a9c581ad45ed49ca7171d96ea57001054f95a0a97cde9a90b803ac"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPArbitraryRelativeTail.lean",
+      "original_sha256": "25339724edc968fdcc6b0719509d40c322541034e8bf708f9093a6c0d74e4e95"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPArbitraryRelativeTensorShift.lean",
+      "original_sha256": "03d7059168e8f9722974dafb7a0f3425ce106df8af337f36f4e45caee009ece7"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalCoefficientKernel.lean",
+      "original_sha256": "d0ebaa33a6acdba7ef6fc3b402cfb3af9d808d8f803515349c324df3a3934830"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalIdealHodgeInduction.lean",
+      "original_sha256": "e9fef7adbb3fff99fbb832f0ad299ac31ea485dd42144da8312ad633d4c66b4c"
+    },
+    {
+      "path": "verification/restart5/M1706_ORIGINAL_NONSPLIT_KERNEL_HODGE_REVIEW.json",
+      "original_sha256": "f8ec5eca5fec4f9baf9456943fa2f386fb092e3eae990013d6ad1f0e1864c433"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1706.md",
+      "original_sha256": "3ac2ff6fdd30eff335a52098f6c87f6b2bb6c03f13d391cc55ac27d85f7fdcf5"
+    },
+    {
+      "path": "verification/restart5/checks/IdealCoefficientTensorKernel-consumer-20261105T021851Z.json",
+      "original_sha256": "fc8bc7af02b459f18fd492e20f5c1c44eec581fbdb4cb512960e32a8df95e606"
+    },
+    {
+      "path": "verification/restart5/checks/IdealCoefficientTensorKernel-consumer-20261105T021851Z.log",
+      "original_sha256": "4735b8ab000f9c2a8bc202737e6de0f2b207ee52bc98abb385439ec020c0c17f"
+    },
+    {
+      "path": "verification/restart5/checks/IdealCoefficientTensorKernel-independent-20261105T021849Z.json",
+      "original_sha256": "c3ed01b7fed9b707e09b43538ab4d41ccad5e318e536846b193b5c79eb2c311c"
+    },
+    {
+      "path": "verification/restart5/checks/IdealCoefficientTensorKernel-independent-20261105T021849Z.log",
+      "original_sha256": "f6bf9709fa9ebe8fe9d1105fa2b0fc7f403b262e8d2ae90f38e3b4c7c6331ec7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealCoefficientTensorKernel.json",
+      "original_sha256": "86afcb02c6e218824d6c79e3e8458751102e47118916da80398643559ac19850"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealCoefficientTensorKernel.log",
+      "original_sha256": "2546251e7367cbdf560558e40ac50426f902deb7f3e5a0da53e0a29759f226a7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPArbitraryRelativeTail.json",
+      "original_sha256": "8534158559cf76ae1c68853c706c67708b137b4caa63be3d428761be4ecd73f1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPArbitraryRelativeTail.log",
+      "original_sha256": "90080a7ebfa123b7bdaa950b997a5ae3eac56eae1a3c86d165460bfaab1ee095"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPArbitraryRelativeTensorShift.json",
+      "original_sha256": "7d4876a2958eb3e143e794c1b33a756a84b4d6e5508a13f7c7cd1de775652611"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPArbitraryRelativeTensorShift.log",
+      "original_sha256": "b62743cf9dbc17e6dbb0516e97796771b0b495819535ac5d86f75f0537f99032"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalCoefficientKernel.json",
+      "original_sha256": "6256695907e6587405648e4867512974481fccb1a651fccf7c4b7f9bc9a9e32c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalCoefficientKernel.log",
+      "original_sha256": "72c224ebb36244945ed374a0f0350ad8d3b4313e61d58609f1f4dbc8685e951a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalIdealHodgeInduction.json",
+      "original_sha256": "04ba81174c91988ff2fcf182284579a210d95851e842e88dc01f5f7715d2f0d0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalIdealHodgeInduction.log",
+      "original_sha256": "e678478460ada0122f2ad82e828d22e1fd46feca81733031fad275356510e7b0"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeTail-consumer-20261105T021859Z.json",
+      "original_sha256": "dc3bea490a01f60f960c5cbfd960bbeedb688b52ebb147bb7d2b53d919eaade6"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeTail-consumer-20261105T021859Z.log",
+      "original_sha256": "a543b4a911a8248666865a7012e6cd4d02db78fe8880c742290a8318d4351361"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeTail-independent-20261105T021855Z.json",
+      "original_sha256": "5369aa9a85fda0271f4163c576abbdbe5a04edbb833780df08b972d25121dab6"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeTail-independent-20261105T021855Z.log",
+      "original_sha256": "7bb5afbfda70a1b8d964e34496c5683902aed6973f77a4d74960ef5977dedf25"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeTensorShift-consumer-20261105T021938Z.json",
+      "original_sha256": "181a1f582bec49a4acc4e4422fbd2a21014cbf6d897db424ab9982ebd10dd96b"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeTensorShift-consumer-20261105T021938Z.log",
+      "original_sha256": "8b24981eed18825dd6c761fd87cbced41bdef4840a7b2811751c45b1db743ad5"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeTensorShift-independent-20261105T021934Z.json",
+      "original_sha256": "793c1496301db86cfa7eb39f296bc5c9597291d6b264354d9f58db130ac130c3"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeTensorShift-independent-20261105T021934Z.log",
+      "original_sha256": "e936e2ee331d49b707290034445ddf7c5484c48d8eb3fec1849e82aaadc06fc2"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPOriginalIdealHodgeInduction-consumer-20261105T021951Z.json",
+      "original_sha256": "fcc7a7bf46c712cb5e8ba14f683d91c38808b490efdf3f10c3613eaf3d95b986"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPOriginalIdealHodgeInduction-consumer-20261105T021951Z.log",
+      "original_sha256": "21bd74f8eb5dea1acff63b8336d20b1212383e7675b13a99cdb843411123f6ea"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPOriginalIdealHodgeInduction-independent-20261105T021947Z.json",
+      "original_sha256": "ac4173d38831b08a7724bc639e70da6ad42e108eae5c2f58b18c1979e3ca291e"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPOriginalIdealHodgeInduction-independent-20261105T021947Z.log",
+      "original_sha256": "af51e568127374abd0f1b64d43cb599f26a8ab2b1e5a390b3f4812a434cbcec5"
+    },
+    {
+      "path": "verification/restart5/checks/original-coefficient-kernel-consumer-20261105T022119Z.json",
+      "original_sha256": "f08a9817646a783d23e208db4c9f6492a9bed0dfd76e7acc3fd87b5ca1cb7c35"
+    },
+    {
+      "path": "verification/restart5/checks/original-coefficient-kernel-consumer-20261105T022119Z.log",
+      "original_sha256": "a43b57c8c57276d13fb9e27bc73bef0fb603c3dae0c5cdf53df1c644033d8111"
+    },
+    {
+      "path": "verification/restart5/checks/original-coefficient-kernel-independent-20261105T022116Z.json",
+      "original_sha256": "c3a19e8e414945fa8d33e341d53cf95dbb06645719c125280f9f486d2b95464c"
+    },
+    {
+      "path": "verification/restart5/checks/original-coefficient-kernel-independent-20261105T022116Z.log",
+      "original_sha256": "dd60bac2615f17831d9ffaf602ddf6d7626ac2419b8550d25937b601f1274792"
+    },
+    {
+      "path": "verification/restart5/probes/IdealCoefficientTensorKernelIndependent.lean",
+      "original_sha256": "b7b9dc67011ce687cd8ca31fabefcb6d71843c482008d4720e11f16f4dc3acee"
+    },
+    {
+      "path": "verification/restart5/probes/IdealCoefficientTensorKernelOriginalTypeConsumer.lean",
+      "original_sha256": "fb9c4d7ee4776219d5c067ca2150d4dce61b8e0551ef37ab27e040f578bfe174"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPArbitraryRelativeTailIndependent.lean",
+      "original_sha256": "b7cef1595fff172451e7ff71bc0949b150437375f7f3501357f3a98faedbfde4"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPArbitraryRelativeTailOriginalTypeConsumer.lean",
+      "original_sha256": "761b0446ee96f917cba22356930e0b3c6687e2625f4f9ac4a87a25c00d06dd5e"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPArbitraryRelativeTensorShiftIndependent.lean",
+      "original_sha256": "94a78d9ca1a3ca534fcf04e3e65ffafe27e4d292141b4261da4b93c8119250d7"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPArbitraryRelativeTensorShiftOriginalTypeConsumer.lean",
+      "original_sha256": "dab666ee140d4ec7ccf25d047608f04b9efcfa1311155a03001ec216f87bea4a"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalCoefficientKernelIndependent.lean",
+      "original_sha256": "3e45645d4112a419da6282f8b993404a1a7c3da079e9d3ec5d3fbeee26205728"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalCoefficientKernelOriginalTypeConsumer.lean",
+      "original_sha256": "107fe7953ab4f412df66c7d8aa2b09264509288068d00635e20d25ff4e89bc2b"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalIdealHodgeInductionIndependent.lean",
+      "original_sha256": "69be54fa936916b1c747ee1e6a27180ef93ccdce66c4e7759c6d83ef0e6353ba"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalIdealHodgeInductionOriginalTypeConsumer.lean",
+      "original_sha256": "0626e7dcca412bfd439bb4c23f8b4c85a4b5a9a677bc57de44c2a2a99f5e5283"
+    }
+  ]
+}

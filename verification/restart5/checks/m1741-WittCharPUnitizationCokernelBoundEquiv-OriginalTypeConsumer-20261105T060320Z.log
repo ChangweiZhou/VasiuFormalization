@@ -1,0 +1,45 @@
+import took 1.52s
+typeclass inference of Add took 364ms
+typeclass inference of Add took 327ms
+type checking took 240ms
+elaboration took 114ms
+typeclass inference of CoeFun took 564ms
+typeclass inference of CoeFun took 490ms
+let-to-have transformation took 744ms
+type checking took 318ms
+elaboration took 170ms
+typeclass inference of CoeFun took 617ms
+typeclass inference of CoeFun took 303ms
+typeclass inference of CoeFun took 305ms
+let-to-have transformation took 816ms
+type checking took 384ms
+elaboration took 502ms
+typeclass inference of CoeFun took 384ms
+let-to-have transformation took 357ms
+type checking took 235ms
+elaboration took 137ms
+typeclass inference of CoeFun took 720ms
+typeclass inference of CoeFun took 526ms
+typeclass inference of CoeFun took 483ms
+let-to-have transformation took 891ms
+type checking took 407ms
+elaboration took 220ms
+cumulative profiling times:
+	attribute application 0.451ms
+	compilation (IR) 0.875ms
+	compilation (LCNF base) 2.71ms
+	compilation (LCNF mono) 0.229ms
+	elaboration 1.24s
+	fix level params 7.08ms
+	import 1.52s
+	initialization 29.4ms
+	instantiate metavars 0.102ms
+	interpretation 258ms
+	let-to-have transformation 2.81s
+	linting 16.9ms
+	parsing 10.7ms
+	process pre-definitions 28.7ms
+	share common exprs 15.5ms
+	tactic execution 104ms
+	type checking 1.6s
+	typeclass inference 9.12s

@@ -1,0 +1,97 @@
+import took 1.09s
+VasiuICM.splitRingReductionTensorKernelInclusion.{u_1, u_2,
+  u_3} : (R : Type u_1) →
+  (S : Type u_2) →
+    [inst : CommRing.{u_1} R] →
+      [inst_1 : CommRing.{u_2} S] →
+        (i : RingHom.{u_1, u_2} R S) →
+          (ε : RingHom.{u_2, u_1} S R) →
+            Eq.{u_1 + 1} (RingHom.comp.{u_1, u_2, u_1} ε i) (RingHom.id.{u_1} R) →
+              (P : Type u_3) →
+                [inst_2 : AddCommGroup.{u_3} P] →
+                  [inst_3 : Module.{u_1, u_3} R P] →
+                    LinearMap.{u_1, u_1, max u_3 u_2, max u_3 u_2} (RingHom.id.{u_1} R)
+                      (TensorProduct.{u_1, u_2, u_3} R (↥(RingHom.ker.{u_2, u_1, max u_1 u_2} ε)) P)
+                      (TensorProduct.{u_1, u_2, u_3} R S P)
+'VasiuICM.splitRingReductionTensorKernelInclusion' depends on axioms: [propext, Quot.sound]
+VasiuICM.splitRingReductionTensorKernelInclusion_injective.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  (i : RingHom.{u_1, u_2} R S) (ε : RingHom.{u_2, u_1} S R)
+  (h : Eq.{u_1 + 1} (RingHom.comp.{u_1, u_2, u_1} ε i) (RingHom.id.{u_1} R)) (P : Type u_3)
+  [inst_2 : AddCommGroup.{u_3} P] [inst_3 : Module.{u_1, u_3} R P],
+  Function.Injective.{max (u_2 + 1) (u_3 + 1), max (u_2 + 1) (u_3 + 1)}
+    ⇑(VasiuICM.splitRingReductionTensorKernelInclusion.{u_1, u_2, u_3} R S i ε h P)
+'VasiuICM.splitRingReductionTensorKernelInclusion_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.splitRingReductionTensorKernelInclusion_range.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  (i : RingHom.{u_1, u_2} R S) (ε : RingHom.{u_2, u_1} S R)
+  (h : Eq.{u_1 + 1} (RingHom.comp.{u_1, u_2, u_1} ε i) (RingHom.id.{u_1} R)) (P : Type u_3)
+  [inst_2 : AddCommGroup.{u_3} P] [inst_3 : Module.{u_1, u_3} R P],
+  Eq.{max (u_2 + 1) (u_3 + 1)}
+    (LinearMap.range.{u_1, u_1, max u_2 u_3, max u_2 u_3}
+      (VasiuICM.splitRingReductionTensorKernelInclusion.{u_1, u_2, u_3} R S i ε h P))
+    (LinearMap.ker.{u_1, u_1, max u_2 u_3, max u_1 u_3}
+      (LinearMap.rTensor.{u_1, u_3, u_2, u_1} P (VasiuICM.splitRingReductionLinear.{u_1, u_2} R S i ε h)))
+'VasiuICM.splitRingReductionTensorKernelInclusion_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.splitRingReductionTensorKernelInclusion_tmul.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  (i : RingHom.{u_1, u_2} R S) (ε : RingHom.{u_2, u_1} S R)
+  (h : Eq.{u_1 + 1} (RingHom.comp.{u_1, u_2, u_1} ε i) (RingHom.id.{u_1} R)) (P : Type u_3)
+  [inst_2 : AddCommGroup.{u_3} P] [inst_3 : Module.{u_1, u_3} R P] (j : ↥(RingHom.ker.{u_2, u_1, max u_1 u_2} ε))
+  (x : P),
+  Eq.{max (u_2 + 1) (u_3 + 1)}
+    ((VasiuICM.splitRingReductionTensorKernelInclusion.{u_1, u_2, u_3} R S i ε h P)
+      (TensorProduct.tmul.{u_1, u_2, u_3} R j x))
+    (TensorProduct.tmul.{u_1, u_2, u_3} R (↑j) x)
+'VasiuICM.splitRingReductionTensorKernelInclusion_tmul' depends on axioms: [propext, Quot.sound]
+VasiuICM.splitRingReductionTensorToModule.{u_1, u_2,
+  u_3} : (R : Type u_1) →
+  (S : Type u_2) →
+    [inst : CommRing.{u_1} R] →
+      [inst_1 : CommRing.{u_2} S] →
+        (i : RingHom.{u_1, u_2} R S) →
+          (ε : RingHom.{u_2, u_1} S R) →
+            Eq.{u_1 + 1} (RingHom.comp.{u_1, u_2, u_1} ε i) (RingHom.id.{u_1} R) →
+              (P : Type u_3) →
+                [inst_2 : AddCommGroup.{u_3} P] →
+                  [inst_3 : Module.{u_1, u_3} R P] →
+                    LinearMap.{u_1, u_1, max u_3 u_2, u_3} (RingHom.id.{u_1} R) (TensorProduct.{u_1, u_2, u_3} R S P) P
+'VasiuICM.splitRingReductionTensorToModule' depends on axioms: [propext, Quot.sound]
+VasiuICM.splitRingReductionTensorToModule_tmul.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  (i : RingHom.{u_1, u_2} R S) (ε : RingHom.{u_2, u_1} S R)
+  (h : Eq.{u_1 + 1} (RingHom.comp.{u_1, u_2, u_1} ε i) (RingHom.id.{u_1} R)) (P : Type u_3)
+  [inst_2 : AddCommGroup.{u_3} P] [inst_3 : Module.{u_1, u_3} R P] (s : S) (x : P),
+  Eq.{u_3 + 1}
+    ((VasiuICM.splitRingReductionTensorToModule.{u_1, u_2, u_3} R S i ε h P) (TensorProduct.tmul.{u_1, u_2, u_3} R s x))
+    (HSMul.hSMul.{u_1, u_3, u_3} (ε s) x)
+'VasiuICM.splitRingReductionTensorToModule_tmul' depends on axioms: [propext, Quot.sound]
+VasiuICM.splitRingReductionTensorToModule_ker.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  (i : RingHom.{u_1, u_2} R S) (ε : RingHom.{u_2, u_1} S R)
+  (h : Eq.{u_1 + 1} (RingHom.comp.{u_1, u_2, u_1} ε i) (RingHom.id.{u_1} R)) (P : Type u_3)
+  [inst_2 : AddCommGroup.{u_3} P] [inst_3 : Module.{u_1, u_3} R P],
+  Eq.{max (u_2 + 1) (u_3 + 1)}
+    (LinearMap.ker.{u_1, u_1, max u_2 u_3, u_3} (VasiuICM.splitRingReductionTensorToModule.{u_1, u_2, u_3} R S i ε h P))
+    (LinearMap.ker.{u_1, u_1, max u_2 u_3, max u_1 u_3}
+      (LinearMap.rTensor.{u_1, u_3, u_2, u_1} P (VasiuICM.splitRingReductionLinear.{u_1, u_2} R S i ε h)))
+'VasiuICM.splitRingReductionTensorToModule_ker' depends on axioms: [propext, Quot.sound]
+VasiuICM.splitRingReductionTensorKernelInclusion_range_toModule.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  (i : RingHom.{u_1, u_2} R S) (ε : RingHom.{u_2, u_1} S R)
+  (h : Eq.{u_1 + 1} (RingHom.comp.{u_1, u_2, u_1} ε i) (RingHom.id.{u_1} R)) (P : Type u_3)
+  [inst_2 : AddCommGroup.{u_3} P] [inst_3 : Module.{u_1, u_3} R P],
+  Eq.{max (u_2 + 1) (u_3 + 1)}
+    (LinearMap.range.{u_1, u_1, max u_2 u_3, max u_2 u_3}
+      (VasiuICM.splitRingReductionTensorKernelInclusion.{u_1, u_2, u_3} R S i ε h P))
+    (LinearMap.ker.{u_1, u_1, max u_2 u_3, u_3} (VasiuICM.splitRingReductionTensorToModule.{u_1, u_2, u_3} R S i ε h P))
+'VasiuICM.splitRingReductionTensorKernelInclusion_range_toModule' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	elaboration 317ms
+	import 1.09s
+	initialization 28.5ms
+	interpretation 140ms
+	linting 2.1ms
+	parsing 0.672ms

@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPModuleTangentMaps
+set_option pp.universes true
+#check @VasiuICM.wittCharPModuleTangentMap
+#print axioms VasiuICM.wittCharPModuleTangentMap
+#check @VasiuICM.wittCharPModuleTangentMap_generator
+#print axioms VasiuICM.wittCharPModuleTangentMap_generator
+#check @VasiuICM.wittCharPModuleTangentEquiv_natural
+#print axioms VasiuICM.wittCharPModuleTangentEquiv_natural

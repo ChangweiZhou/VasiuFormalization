@@ -1,0 +1,168 @@
+{
+  "created_at_utc": "2026-11-05T04:37:28.976026+00:00",
+  "status": "checked-local; actual Unitization nested complex and reflection donors; post-publication cutoff",
+  "parent_milestone": 1727,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPUnitizationKernelCoefficients",
+    "RequestProject.Reuse.NormalTensorHodgeReflection",
+    "RequestProject.Reuse.WittCharPUnitizationKernelHodgeObject",
+    "RequestProject.Reuse.WittCharPUnitizationNestedMaps"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NormalTensorHodgeReflection.lean",
+      "original_sha256": "3a79c63a138464764b37a75596fd1994af4726f44ada36d2f93e2395204459d3"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationKernelCoefficients.lean",
+      "original_sha256": "e6e38cbde6178509fe804707ba64bf152a6fe09f7995df2db7fd883538af9535"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationKernelHodgeObject.lean",
+      "original_sha256": "c896bac7a857749c6e2c99d5ff517246decfae707d9a13d51ae2d718c01b4c91"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationNestedMaps.lean",
+      "original_sha256": "533654a877f29a1661aa485d06cf214047fdcbe2ec82a1c72874f9f250d0b225"
+    },
+    {
+      "path": "verification/restart5/M1728_ACTUAL_UNITIZATION_NESTED_COMPLEX_REVIEW.json",
+      "original_sha256": "7a2f5ecdb30add25947ccb8fc9efba6b1515c43e5777ed450ad3429a176cb8d2"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1728.md",
+      "original_sha256": "76be6550801f0330417ba8de52618e390382a0f46a32874fa432e3c15cff2398"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalTensorHodgeReflection.json",
+      "original_sha256": "a7d1a5b56d1ad92a6b198b601519115efe09317e839374534b8d08ea21d10f06"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NormalTensorHodgeReflection.log",
+      "original_sha256": "27c4dd512f5a77a60317e7c97c0f7d75d16c78d5d971276d3ae58da190ed784d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationKernelCoefficients.json",
+      "original_sha256": "d3c99c77d7cb011264488a830c4a0f5378ddf4c01a0aaf571b787288def1425f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationKernelCoefficients.log",
+      "original_sha256": "26faf825eb004b2ef8a3d007bfbf492f194c995534c4cada874793bb9f298832"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationKernelHodgeObject.json",
+      "original_sha256": "c80004ceaa68cae13f14144aa85178948fafa401f78c2ced48879c41de022ddb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationKernelHodgeObject.log",
+      "original_sha256": "70d5a8e759f1b9350f60a2201eb4dba84291fff10c73777d090e57c05cceb6ef"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationNestedMaps.json",
+      "original_sha256": "9572030023a1baad5d755f1127934674129b7b8fb330691e86d9c56272ea8d41"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationNestedMaps.log",
+      "original_sha256": "cf557c61cc853d5abac8048f88b46187ff19d3b73cc27b1693d1a2bfaa5edaed"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-NormalTensorHodgeReflection-Independent-20261105T043449Z.json",
+      "original_sha256": "cb0f8c49ab6a2574393a3517cb2df00ebacf146ca1c92d583dcc11fbf0b3c3ba"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-NormalTensorHodgeReflection-Independent-20261105T043449Z.log",
+      "original_sha256": "d64b1c700a530a657d950c6bda9d2d498fdb1c0aa4f18b95be4f50212fa46e7a"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-NormalTensorHodgeReflection-OriginalTypeConsumer-20261105T043451Z.json",
+      "original_sha256": "47140596edf3c59db735576ba03137cafd16fd9c9b37d2f976b9216a2a9e21b4"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-NormalTensorHodgeReflection-OriginalTypeConsumer-20261105T043451Z.log",
+      "original_sha256": "52694a86e08e78ada26c9509aa2282ac91a9d108287d538c84d3d7038eddbb69"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-WittCharPUnitizationKernelCoefficients-Independent-20261105T043441Z.json",
+      "original_sha256": "e08272a2b5ab5935fe49f08540529fd1ffc3c92119d05c7ab4a0b697db36f5b4"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-WittCharPUnitizationKernelCoefficients-Independent-20261105T043441Z.log",
+      "original_sha256": "916e50e0128220e118dc979f9b1e1fd521bcefbf5c501d60280b268cf9a4c1db"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-WittCharPUnitizationKernelCoefficients-OriginalTypeConsumer-20261105T043444Z.json",
+      "original_sha256": "0309200daa3a14e1a0c26e8bc094250df0f7476054d8428ccb8b76004d7221f8"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-WittCharPUnitizationKernelCoefficients-OriginalTypeConsumer-20261105T043444Z.log",
+      "original_sha256": "d1c049aa01afb47c8ba83cd488794d08c3470987d56619fd0eb4f6cecccb2cfe"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-WittCharPUnitizationKernelHodgeObject-Independent-20261105T043453Z.json",
+      "original_sha256": "dfe16acf95d69204897b91c58179dc57b97e6e6aeafc4814809aba679b8a442d"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-WittCharPUnitizationKernelHodgeObject-Independent-20261105T043453Z.log",
+      "original_sha256": "13ff43c901e3017a98481c34a0379482ea845e3e539628d0da2c330b4d21f077"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-WittCharPUnitizationKernelHodgeObject-OriginalTypeConsumer-20261105T043456Z.json",
+      "original_sha256": "e37b88f47f9f234f2e1eb65fa39cb8a90bf4a937330b44e69b4938cb7b254072"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-WittCharPUnitizationKernelHodgeObject-OriginalTypeConsumer-20261105T043456Z.log",
+      "original_sha256": "429c2ac297f163384369179bbe368fbb821f89bc0bf8d2ac6a797a93326412e7"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-WittCharPUnitizationNestedMaps-Independent-20261105T043541Z.json",
+      "original_sha256": "a88335c19a5ce0ac05064c6b526331132a73cfc2947317140bf1a397dbe05780"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-WittCharPUnitizationNestedMaps-Independent-20261105T043541Z.log",
+      "original_sha256": "197cbfdd0554128630b1fcd6df34580fae4b2ea8eb9760de89319af7e7e10d9c"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-WittCharPUnitizationNestedMaps-OriginalTypeConsumer-20261105T043545Z.json",
+      "original_sha256": "b9f48cde77bb7ef64524bc0bc9a8d82ca723c6f70d386a5b247ff7bfd06ec7e7"
+    },
+    {
+      "path": "verification/restart5/checks/m1728-prereq-WittCharPUnitizationNestedMaps-OriginalTypeConsumer-20261105T043545Z.log",
+      "original_sha256": "fe0faf1777642cb1fcc33d5e241d15ec1d4443d158331e1932b1bde355bffc5b"
+    },
+    {
+      "path": "verification/restart5/probes/NormalTensorHodgeReflectionIndependent.lean",
+      "original_sha256": "cddddb4b71491331c70d653b367be28c87c8927d6b15f77d0375519a18495bba"
+    },
+    {
+      "path": "verification/restart5/probes/NormalTensorHodgeReflectionOriginalTypeConsumer.lean",
+      "original_sha256": "09dd684911e9e24d27f0ad8fb791a255f1ee3c3168a2aa95db21f0fab26c1c8d"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationKernelCoefficientsIndependent.lean",
+      "original_sha256": "0c02e69316a8b900a6c2a9c6f22ddd9ae622f1a1a9d42388f437c8df1a32ab08"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationKernelCoefficientsOriginalTypeConsumer.lean",
+      "original_sha256": "6cf2ac051105977495f3847479233ed2fc2df0013d5a4a4238ca6a1e56adebf6"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationKernelHodgeObjectIndependent.lean",
+      "original_sha256": "8e8e87822ff9875c0c7081588d3df29d6b77e2ddff8e4a2be05530529ef8c8dd"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationKernelHodgeObjectOriginalTypeConsumer.lean",
+      "original_sha256": "9bb058db4d3707a52c33d6f1ea071eb2b22efc626d80fcb45fe13e67988697ee"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationNestedMapsIndependent.lean",
+      "original_sha256": "cb3341a09e8be092683003d17509e6d929a353aab2c7818c235fff4be3c37114"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationNestedMapsOriginalTypeConsumer.lean",
+      "original_sha256": "18f6532b74fd8bdd7d00e151bab4a527b7b0ada2c2cfeef7c074c714aa60f7fb"
+    }
+  ]
+}

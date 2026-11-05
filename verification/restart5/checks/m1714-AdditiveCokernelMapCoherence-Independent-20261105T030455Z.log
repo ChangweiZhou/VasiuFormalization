@@ -1,0 +1,31 @@
+import took 979ms
+VasiuICM.additiveDifferentialCokernelMap_id.{u_1,
+  u_2} : ∀ (Q : Type u_1) (P : Type u_2) [inst : AddCommGroup.{u_1} Q] [inst_1 : AddCommGroup.{u_2} P]
+  (δ : AddMonoidHom.{u_1, u_2} Q P),
+  Eq.{u_2 + 1}
+    (VasiuICM.additiveDifferentialCokernelMap.{u_1, u_2, u_1, u_2} Q P Q P δ δ (AddMonoidHom.id.{u_2} P)
+      (AddMonoidHom.id.{u_1} Q) ⋯)
+    (AddMonoidHom.id.{u_2} (HasQuotient.Quotient.{u_2, u_2} P (AddMonoidHom.range.{u_1, u_2} δ)))
+'VasiuICM.additiveDifferentialCokernelMap_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.additiveDifferentialCokernelMap_comp.{u_1, u_2, u_3, u_4, u_5,
+  u_6} : ∀ (Q : Type u_1) (P : Type u_2) [inst : AddCommGroup.{u_1} Q] [inst_1 : AddCommGroup.{u_2} P]
+  (δ : AddMonoidHom.{u_1, u_2} Q P) (Q' : Type u_3) (P' : Type u_4) (Q'' : Type u_5) (P'' : Type u_6)
+  [inst_2 : AddCommGroup.{u_3} Q'] [inst_3 : AddCommGroup.{u_4} P'] [inst_4 : AddCommGroup.{u_5} Q'']
+  [inst_5 : AddCommGroup.{u_6} P''] (δ' : AddMonoidHom.{u_3, u_4} Q' P') (δ'' : AddMonoidHom.{u_5, u_6} Q'' P'')
+  (f : AddMonoidHom.{u_2, u_4} P P') (fQ : AddMonoidHom.{u_1, u_3} Q Q')
+  (hc : ∀ (q : Q), Eq.{u_4 + 1} (f (δ q)) (δ' (fQ q))) (g : AddMonoidHom.{u_4, u_6} P' P'')
+  (gQ : AddMonoidHom.{u_3, u_5} Q' Q'') (hc' : ∀ (q : Q'), Eq.{u_6 + 1} (g (δ' q)) (δ'' (gQ q))),
+  Eq.{max (u_2 + 1) (u_6 + 1)}
+    (AddMonoidHom.comp.{u_2, u_4, u_6}
+      (VasiuICM.additiveDifferentialCokernelMap.{u_3, u_4, u_5, u_6} Q' P' Q'' P'' δ' δ'' g gQ hc')
+      (VasiuICM.additiveDifferentialCokernelMap.{u_1, u_2, u_3, u_4} Q P Q' P' δ δ' f fQ hc))
+    (VasiuICM.additiveDifferentialCokernelMap.{u_1, u_2, u_5, u_6} Q P Q'' P'' δ δ''
+      (AddMonoidHom.comp.{u_2, u_4, u_6} g f) (AddMonoidHom.comp.{u_1, u_3, u_5} gQ fQ) ⋯)
+'VasiuICM.additiveDifferentialCokernelMap_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 36.1ms
+	import 979ms
+	initialization 31.2ms
+	interpretation 105ms
+	linting 0.783ms
+	parsing 0.178ms

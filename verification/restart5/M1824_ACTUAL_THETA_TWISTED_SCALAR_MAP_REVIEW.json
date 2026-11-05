@@ -1,0 +1,159 @@
+{
+  "review": "M1824 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T11:29:25.290556+00:00",
+  "verdict": "PASS for Actual theta twisted scalar map",
+  "method": "Read-only 4 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPFrobeniusNilThetaScalar": {
+      "declarations": {
+        "wittCharPFrobeniusNilTheta_scalar_square": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFrobeniusNilTheta_scalar_apply": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFrobeniusNilThetaLinearMap": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFrobeniusNilThetaLinearMap_coe": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaScalar.lean": {
+          "sha256": "37fcd5816d63aff73c27eb08d2792653bf2879b756c7f88a5a04df5ebf727bc0",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaScalarIndependent.lean": {
+          "sha256": "d5e24ff1b94e89564b587c457ea734a2f2630f053eaf1b121458fe128d9c229f",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaScalarOriginalTypeConsumer.lean": {
+          "sha256": "449300772f48fc7f4910284e3b6fd002303b99ee330b9f81459323d9fc051502",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaScalar.json",
+          "sha256": "51e6b91d36718d08669442a1e9750bead4b7598ea2f80facf9bd442b34007fa0",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaScalar.log",
+              "sha256": "44a08aa73e66c2ae494b5c56a6a458d58f36a6240ddfaa322928b006f0d999d5",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaScalar.lean",
+              "sha256": "37fcd5816d63aff73c27eb08d2792653bf2879b756c7f88a5a04df5ebf727bc0",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaScalar.olean",
+              "sha256": "c1ead21afbfa81122e6c73c5cf7db0519826e8f6ca67df7d163375d2a537a9ca",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/FrobeniusNilTestNilpotence.olean",
+              "sha256": "9cf406f85a4169b9fc3f8d4b652f903edd2dfbe7da04e76e3315f1c5f365238f",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedOperators.olean",
+              "sha256": "a92991991972bd25e5f9bec7fdb6ab9494db15a4837e36d6179e364c477197d8",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittRestrictedCoefficientIdealLinear.olean",
+              "sha256": "5d4c5b2f6c8dd67f20faa3f76051ffe46ead4133d7ad7a5cc89294a9ae115351",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt_frobenius_nil_theta_scalar_independent-20261105T112842Z.json",
+          "sha256": "de6acdfba1183708174ecc4044e0bbe2d689728e81a30f601c82bd1e8cf4fa41",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt_frobenius_nil_theta_scalar_independent-20261105T112842Z.log",
+              "sha256": "bc525ee5d80b4070bf45f607c17f6e2367e94138799b25a9662602207bd43f32",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaScalarIndependent.lean",
+              "sha256": "d5e24ff1b94e89564b587c457ea734a2f2630f053eaf1b121458fe128d9c229f",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt_frobenius_nil_theta_scalar_consumer-20261105T112845Z.json",
+          "sha256": "bb28afad4bb9c060531749b9e56be6ae2c0712d89e9f7610094ea873adad68be",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt_frobenius_nil_theta_scalar_consumer-20261105T112845Z.log",
+              "sha256": "32f771e7c86610d986d8a6a09b39a941f26f237f6c3fb4e16ffd0368802ac288",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaScalarOriginalTypeConsumer.lean",
+              "sha256": "449300772f48fc7f4910284e3b6fd002303b99ee330b9f81459323d9fc051502",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "variable_contexts_identical": true,
+    "scalar_square": "W(theta) after twisted-test section equals original-test section after restricted sigma. Proof uses actual restricted Frobenius coe and characteristic-p Witt Frobenius=map Frobenius, then actual theta-section identity on each coefficient.",
+    "native_actions": "Source compHom through W(section_twisted).comp restricted_subtype. Target compHom through (W(section_original).comp restricted_subtype).comp restricted_sigma, explicitly not the untwisted target action. Both native lets repeated exactly in full consumers.",
+    "linear_map": "Existing restricted ideal coefficient linear map specialized using derived scalar square and actual theta augmentation containment; forward coe is literal W(theta), rfl.",
+    "assumptions": "Prime p, CharP A, perfect CharP residue field k, surjective residue map and bound (ker rho)^n=0 retained. Genuine X nonunital commutative algebra with A-module/tower/commuting actions. No augmentation nilpotence bound, no Perfect A, no sigma surjectivity/flatness.",
+    "scope_limits": [
+      "Native twisted-target linear map, not yet a linear equivalence",
+      "No tensor/Hodge/operator comparison",
+      "No global theta injection or geometric endpoint"
+    ]
+  }
+}

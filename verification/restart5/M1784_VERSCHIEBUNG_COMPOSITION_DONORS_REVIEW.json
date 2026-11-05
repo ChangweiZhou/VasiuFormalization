@@ -1,0 +1,138 @@
+{
+  "review": "M1784 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T09:44:52.539037+00:00",
+  "verdict": "PASS for generic native Verschiebung Frobenius linearization composite identities",
+  "method": "Read-only 2 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "VerschiebungLinearizationCompositions": {
+      "declarations": {
+        "verschiebungLinearization_comp_frobenius_of_readback": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "frobeniusLinearization_comp_verschiebung_of_readback": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/VerschiebungLinearizationCompositions.lean": {
+          "sha256": "4ab36d49bddd47e09aacbf33fe7b4e9314f5871ee56ba87a8ec20730d0d627dd",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/VerschiebungLinearizationCompositionsIndependent.lean": {
+          "sha256": "dae03e3075073ca1a6db47c3b99ed5ecd9f75d780fa974eabd860f057f8f8497",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/VerschiebungLinearizationCompositionsOriginalTypeConsumer.lean": {
+          "sha256": "05028080ef86ef262b88dc7cd59927993af1883b0a4d9f4a8a084a4b9a85c8a9",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.VerschiebungLinearizationCompositions.json",
+          "sha256": "7bbff968749d44d760b15a1c3a7e88bc96f09ab5928636e08640c444ae716b6b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.VerschiebungLinearizationCompositions.log",
+              "sha256": "1cd13a08b52beee00903119325b2eb4d259829eba1d7cf34c259d46a4ac60a4e",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/VerschiebungLinearizationCompositions.lean",
+              "sha256": "4ab36d49bddd47e09aacbf33fe7b4e9314f5871ee56ba87a8ec20730d0d627dd",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/VerschiebungLinearizationCompositions.olean",
+              "sha256": "a033f070c85129d9a9113ee364367c35ca2f4d84862ab7b808b9ad83d7eb44dd",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorSemilinearTargetExt.olean",
+              "sha256": "7c2a975898da76b9f5690b40f255820db237fccddb15b5855a14dbad4ddc1a73",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/ScalarExtensionLinearization.olean",
+              "sha256": "845e0a0aa6253b36d32093381ece30357d2c31210817e311bf33c3b514c6706c",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1784-VerschiebungLinearizationCompositions-Independent-20261105T094250Z.json",
+          "sha256": "32d4042cff4e29462d7285ed1556e3b07c7ddf6411bcef3477fc85d62ded49a2",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1784-VerschiebungLinearizationCompositions-Independent-20261105T094250Z.log",
+              "sha256": "cf522baa7e433e68a068f7c260343b28b2f6dc9ca89ad390be8ec57477ff6eb6",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/VerschiebungLinearizationCompositionsIndependent.lean",
+              "sha256": "dae03e3075073ca1a6db47c3b99ed5ecd9f75d780fa974eabd860f057f8f8497",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1784-VerschiebungLinearizationCompositions-OriginalTypeConsumer-20261105T094252Z.json",
+          "sha256": "ca9d38f678cf73ab63622b5ff4fbb4075ae02e38011eeef476a478a5cd21b8d2",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1784-VerschiebungLinearizationCompositions-OriginalTypeConsumer-20261105T094252Z.log",
+              "sha256": "665eb69cb85f269ed50e27eb228bc1b4ea535e985761e42813309e843a16a03d",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/VerschiebungLinearizationCompositionsOriginalTypeConsumer.lean",
+              "sha256": "05028080ef86ef262b88dc7cd59927993af1883b0a4d9f4a8a084a4b9a85c8a9",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "context_audit": {
+    "complete_variable_context_identical": true,
+    "include_lists_identical": true,
+    "universes_identical": true,
+    "complete_native_tensor_letI_signatures_identical": true
+  },
+  "mathematical_audit": {
+    "setup": "Arbitrary commutative W, ring endomorphism sigma, W-module P, sigma-semilinear F and scalar theta. Both declarations have two independent universes.",
+    "first_composite": "Any actual W-linear V:P\u2192native sigma-twisted tensor with V(Fx)=theta\u2022(1\u2297x) satisfies V.comp(Fsharp)=theta\u2022id on the twisted tensor. Proof tests native linear maps on 1\u2297x through ringHomTensorSemilinearTarget_ext_tmul_one. No Q, D or D-span premise.",
+    "second_composite": "Adds Q,D, source span(range D)=top and explicit F(q)=theta\u2022D(q). Any V with V(Dq)=1\u2297q satisfies Fsharp.comp(V)=theta\u2022id on P. Proof uses LinearMap.ext_on_range and actual linearization puretensor evaluation. F-readback is not an additional premise for this direction.",
+    "scope_limits": [
+      "Conditional generic donor; no V existence or canonical full-Witt specialization",
+      "No cancellation or inversion of theta, no regularity or invertibility assumption",
+      "No nilpotence, category equivalence, hats removal or geometric conclusion"
+    ],
+    "verification": "Two exact original native signatures including ringHomTensorAddCommGroup/TargetModule, context/includes, universe heads, standard axioms and three current source/log/binary/artifact/direct-dependency chains verified read-only. No compiler or proof-source edits."
+  }
+}

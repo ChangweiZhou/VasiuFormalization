@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPFullRelativeHodgeEquiv
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullRelativeHodgeEquiv
+#print axioms VasiuICM.wittCharPFullRelativeHodgeEquiv
+#check @VasiuICM.wittCharPFullRelativeHodgeEquiv_coe
+#print axioms VasiuICM.wittCharPFullRelativeHodgeEquiv_coe

@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPOriginalCanonicalTestSquares
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalCanonicalTestMaps_operators
+#print axioms VasiuICM.wittCharPOriginalCanonicalTestMaps_operators

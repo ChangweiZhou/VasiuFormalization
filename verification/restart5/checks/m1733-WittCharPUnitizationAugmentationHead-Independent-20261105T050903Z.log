@@ -1,0 +1,100 @@
+import took 1.5s
+VasiuICM.wittCharPUnitizationAugmentationHead.{u_1, u_2,
+  u_3} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [inst_2 : CharP.{u_1} A p] →
+          (k : Type u_2) →
+            [inst_3 : Field.{u_2} k] →
+              [inst_4 : CharP.{u_2} k p] →
+                [inst_5 : PerfectRing.{u_2} k p] →
+                  (ρ : RingHom.{u_1, u_2} A k) →
+                    (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) →
+                      (n : Nat) →
+                        (hn :
+                            Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n)
+                              Bot.bot.{u_1}) →
+                          (X : Type u_3) →
+                            [inst_6 : NonUnitalCommRing.{u_3} X] →
+                              [inst_7 : Module.{u_1, u_3} A X] →
+                                [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X] →
+                                  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] →
+                                    (d : Nat) →
+                                      (hd :
+                                          Eq.{max (u_1 + 1) (u_3 + 1)}
+                                            (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+                                              (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+                                                (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X))
+                                              d)
+                                            Bot.bot.{max u_1 u_3}) →
+                                        LinearMap.{u_1, u_1, max u_1 u_3, u_3}
+                                          (RingHom.id.{u_1}
+                                            ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                                          (↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p (Unitization.{u_1, u_3} A X)
+                                              (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+                                                (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X))))
+                                          X
+'VasiuICM.wittCharPUnitizationAugmentationHead' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 402ms
+VasiuICM.wittCharPUnitizationAugmentationHead_apply.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (z :
+    ↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p (Unitization.{u_1, u_3} A X)
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)))),
+  Eq.{u_3 + 1} ((VasiuICM.wittCharPUnitizationAugmentationHead.{u_1, u_2, u_3} p A k ρ hρ n hn X d hd) z)
+    (Unitization.snd.{u_1, u_3} (WittVector.coeff.{max u_1 u_3} (↑z) 0))
+'VasiuICM.wittCharPUnitizationAugmentationHead_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 403ms
+VasiuICM.wittCharPUnitizationAugmentationHead_surjective.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3}),
+  Function.Surjective.{max (u_1 + 1) (u_3 + 1), u_3 + 1}
+    ⇑(VasiuICM.wittCharPUnitizationAugmentationHead.{u_1, u_2, u_3} p A k ρ hρ n hn X d hd)
+'VasiuICM.wittCharPUnitizationAugmentationHead_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 407ms
+VasiuICM.wittCharPUnitizationAugmentationHead_eq_zero_iff.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (z :
+    ↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p (Unitization.{u_1, u_3} A X)
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)))),
+  Iff (Eq.{u_3 + 1} ((VasiuICM.wittCharPUnitizationAugmentationHead.{u_1, u_2, u_3} p A k ρ hρ n hn X d hd) z) 0)
+    (Eq.{max (u_1 + 1) (u_3 + 1)} (WittVector.coeff.{max u_1 u_3} (↑z) 0) 0)
+'VasiuICM.wittCharPUnitizationAugmentationHead_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 413ms
+cumulative profiling times:
+	elaboration 1.63s
+	import 1.5s
+	initialization 28.9ms
+	interpretation 164ms
+	linting 1.36ms
+	parsing 0.416ms

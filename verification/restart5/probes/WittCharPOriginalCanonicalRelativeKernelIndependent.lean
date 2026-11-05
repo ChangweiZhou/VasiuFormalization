@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittCharPOriginalCanonicalRelativeKernel
+
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalCanonicalTestMaps_zero_iff_relative_range
+#print axioms VasiuICM.wittCharPOriginalCanonicalTestMaps_zero_iff_relative_range

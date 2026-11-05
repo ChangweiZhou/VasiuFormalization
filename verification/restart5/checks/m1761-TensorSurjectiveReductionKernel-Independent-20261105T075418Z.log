@@ -1,0 +1,70 @@
+import took 1.23s
+VasiuICM.tensorSurjectiveReduction.{u_1, u_2, u_3, u_4,
+  u_5} : (R : Type u_1) →
+  (S : Type u_2) →
+    (B : Type u_3) →
+      [inst : CommRing.{u_1} R] →
+        [inst_1 : CommRing.{u_2} S] →
+          [inst_2 : CommRing.{u_3} B] →
+            [inst_3 : Algebra.{u_1, u_2} R S] →
+              [inst_4 : Algebra.{u_1, u_3} R B] →
+                (c : AlgHom.{u_1, u_2, u_3} R S B) →
+                  (P : Type u_4) →
+                    [inst_5 : AddCommGroup.{u_4} P] →
+                      [inst_6 : Module.{u_1, u_4} R P] →
+                        (V : Type u_5) →
+                          [inst_7 : AddCommGroup.{u_5} V] →
+                            [inst_8 : Module.{u_1, u_5} R V] →
+                              LinearMap.{u_1, u_1, u_4, u_5} (RingHom.id.{u_1} R) P V →
+                                LinearMap.{u_2, u_3, max u_4 u_2, max u_5 u_3} (AlgHom.toRingHom.{u_1, u_2, u_3} c)
+                                  (TensorProduct.{u_1, u_2, u_4} R S P) (TensorProduct.{u_1, u_3, u_5} R B V)
+'VasiuICM.tensorSurjectiveReduction' depends on axioms: [propext, Quot.sound]
+VasiuICM.tensorSurjectiveReduction_tmul.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (R : Type u_1) (S : Type u_2) (B : Type u_3) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  [inst_2 : CommRing.{u_3} B] [inst_3 : Algebra.{u_1, u_2} R S] [inst_4 : Algebra.{u_1, u_3} R B]
+  (c : AlgHom.{u_1, u_2, u_3} R S B) (P : Type u_4) [inst_5 : AddCommGroup.{u_4} P] [inst_6 : Module.{u_1, u_4} R P]
+  (V : Type u_5) [inst_7 : AddCommGroup.{u_5} V] [inst_8 : Module.{u_1, u_5} R V]
+  (d : LinearMap.{u_1, u_1, u_4, u_5} (RingHom.id.{u_1} R) P V) (s : S) (x : P),
+  Eq.{max (u_3 + 1) (u_5 + 1)}
+    ((VasiuICM.tensorSurjectiveReduction.{u_1, u_2, u_3, u_4, u_5} R S B c P V d)
+      (TensorProduct.tmul.{u_1, u_2, u_4} R s x))
+    (TensorProduct.tmul.{u_1, u_3, u_5} R (c s) (d x))
+'VasiuICM.tensorSurjectiveReduction_tmul' depends on axioms: [propext, Quot.sound]
+VasiuICM.tensorSurjectiveReduction_surjective.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (R : Type u_1) (S : Type u_2) (B : Type u_3) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  [inst_2 : CommRing.{u_3} B] [inst_3 : Algebra.{u_1, u_2} R S] [inst_4 : Algebra.{u_1, u_3} R B]
+  (c : AlgHom.{u_1, u_2, u_3} R S B) (P : Type u_4) [inst_5 : AddCommGroup.{u_4} P] [inst_6 : Module.{u_1, u_4} R P]
+  (V : Type u_5) [inst_7 : AddCommGroup.{u_5} V] [inst_8 : Module.{u_1, u_5} R V]
+  (d : LinearMap.{u_1, u_1, u_4, u_5} (RingHom.id.{u_1} R) P V),
+  Function.Surjective.{u_2 + 1, u_3 + 1} ⇑c →
+    Function.Surjective.{u_4 + 1, u_5 + 1} ⇑d →
+      Function.Surjective.{max (u_4 + 1) (u_2 + 1), max (u_3 + 1) (u_5 + 1)}
+        ⇑(VasiuICM.tensorSurjectiveReduction.{u_1, u_2, u_3, u_4, u_5} R S B c P V d)
+'VasiuICM.tensorSurjectiveReduction_surjective' depends on axioms: [propext, Quot.sound]
+VasiuICM.tensorSurjectiveReduction_kernel.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (R : Type u_1) (S : Type u_2) (B : Type u_3) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  [inst_2 : CommRing.{u_3} B] [inst_3 : Algebra.{u_1, u_2} R S] [inst_4 : Algebra.{u_1, u_3} R B]
+  (c : AlgHom.{u_1, u_2, u_3} R S B) (P : Type u_4) [inst_5 : AddCommGroup.{u_4} P] [inst_6 : Module.{u_1, u_4} R P]
+  (V : Type u_5) [inst_7 : AddCommGroup.{u_5} V] [inst_8 : Module.{u_1, u_5} R V]
+  (d : LinearMap.{u_1, u_1, u_4, u_5} (RingHom.id.{u_1} R) P V),
+  Function.Surjective.{u_2 + 1, u_3 + 1} ⇑c →
+    Function.Surjective.{u_4 + 1, u_5 + 1} ⇑d →
+      ∀ (Q : Submodule.{u_1, u_4} R P),
+        Eq.{u_4 + 1} Q (LinearMap.ker.{u_1, u_1, u_4, u_5} d) →
+          Eq.{max (u_4 + 1) (u_2 + 1)}
+            (LinearMap.range.{u_2, u_2, max u_4 u_2, max u_4 u_2}
+                (LinearMap.baseChange.{u_1, u_2, u_4, u_4} S (Submodule.subtype.{u_1, u_4} Q)) ⊔
+              HSMul.hSMul.{u_2, max u_4 u_2, max u_4 u_2}
+                (RingHom.ker.{u_2, u_3, max u_3 u_2} (AlgHom.toRingHom.{u_1, u_2, u_3} c)) Top.top.{max u_4 u_2})
+            (LinearMap.ker.{u_2, u_3, max u_4 u_2, max u_3 u_5}
+              (VasiuICM.tensorSurjectiveReduction.{u_1, u_2, u_3, u_4, u_5} R S B c P V d))
+'VasiuICM.tensorSurjectiveReduction_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 121ms
+cumulative profiling times:
+	elaboration 221ms
+	import 1.23s
+	initialization 31.6ms
+	interpretation 146ms
+	linting 1.23ms
+	parsing 0.45ms
+	typeclass inference 1.03ms

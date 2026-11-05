@@ -1,0 +1,20 @@
+import took 1.53s
+elaboration took 154ms
+let-to-have transformation took 148ms
+elaboration took 527ms
+cumulative profiling times:
+	attribute application 0.0269ms
+	elaboration 716ms
+	fix level params 1.76ms
+	import 1.53s
+	initialization 31.7ms
+	instantiate metavars 0.198ms
+	interpretation 208ms
+	let-to-have transformation 153ms
+	linting 5.31ms
+	parsing 4.94ms
+	process pre-definitions 1.8ms
+	share common exprs 4.58ms
+	tactic execution 30.4ms
+	type checking 125ms
+	typeclass inference 2.23s

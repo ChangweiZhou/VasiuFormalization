@@ -1,0 +1,32 @@
+import took 1.56s
+typeclass inference of CoeFun took 168ms
+typeclass inference of HSub took 107ms
+typeclass inference of HSub took 128ms
+type checking took 468ms
+elaboration took 787ms
+typeclass inference of Add took 142ms
+typeclass inference of Add took 411ms
+type checking took 240ms
+elaboration took 299ms
+typeclass inference of CoeFun took 479ms
+typeclass inference of CoeFun took 294ms
+type checking took 312ms
+elaboration took 489ms
+cumulative profiling times:
+	attribute application 0.422ms
+	compilation (IR) 0.995ms
+	compilation (LCNF base) 2.99ms
+	compilation (LCNF mono) 0.228ms
+	elaboration 1.65s
+	fix level params 3.22ms
+	import 1.56s
+	initialization 29.3ms
+	instantiate metavars 0.103ms
+	interpretation 222ms
+	let-to-have transformation 14.9ms
+	linting 7.45ms
+	parsing 7.62ms
+	process pre-definitions 24.1ms
+	share common exprs 8.59ms
+	type checking 1.04s
+	typeclass inference 5.89s

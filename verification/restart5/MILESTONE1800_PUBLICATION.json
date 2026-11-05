@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T10:22:35.397807+00:00",
+  "status": "checked-local; TwistedVerschiebungStepNaturality; post-publication cutoff",
+  "parent_milestone": 1799,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeQuotient"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeQuotient.lean",
+      "original_sha256": "c42ab03e7870097f52116f3786476f90adcd5f49588fbbd1b5a0901312cd24c4"
+    },
+    {
+      "path": "verification/restart5/M1800_ACTUAL_FROBENIUS_BASE_CHANGE_QUOTIENT_REVIEW.json",
+      "original_sha256": "8528b141869f788e2dd2ad56870db0b38e367b907f304aa2e53d0088adbb31e3"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1800.md",
+      "original_sha256": "2312b66959637baa39ddc12e0cb0d5a07596c4635725e5a8f4f34a195653ced2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeQuotient.json",
+      "original_sha256": "24d248c9f806b381463c7d5ef779f14606a74f156c4016f6a0756595379593da"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeQuotient.log",
+      "original_sha256": "0acf829cfde8b2a89f3152875d0b676006815c608a1d1ff593834520645141b6"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-quotient-consumer-20261105T102102Z.json",
+      "original_sha256": "c20015e72d0b3c8c8c4a9aa50362b21c05b312aad691f5b81407ab2ecb252712"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-quotient-consumer-20261105T102102Z.log",
+      "original_sha256": "9b0c3b85ad7d0e446ac9b5b51b806ed346e7e2ab7f63c6a33ce91f84239b9047"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-quotient-independent-20261105T102059Z.json",
+      "original_sha256": "ffd9b845259d81a612483f343dddbb66c82e6491a12c0af430f43dc350ac2960"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-quotient-independent-20261105T102059Z.log",
+      "original_sha256": "c41cb8ea490114eac05a9a79ceb457c774f2e054ace504ee4163817bb39dd274"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalFrobeniusBaseChangeQuotientIndependent.lean",
+      "original_sha256": "7fd675b54c9ccd14c7d43869f83b8e5a631a5f673b63168b5ced4fc8e6f14208"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalFrobeniusBaseChangeQuotientOriginalTypeConsumer.lean",
+      "original_sha256": "feb7b9a77a109971cb81eb7579f106c1fb06835cda9f5013b868457d6e92b1ac"
+    }
+  ]
+}

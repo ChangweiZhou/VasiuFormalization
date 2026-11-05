@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPCompatibleRelativeTensorSurjective
+set_option pp.universes true
+#check @VasiuICM.wittCharPCompatibleRelativeTensorMap_surjective
+#print axioms VasiuICM.wittCharPCompatibleRelativeTensorMap_surjective

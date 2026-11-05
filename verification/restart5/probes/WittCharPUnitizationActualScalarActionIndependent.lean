@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPUnitizationActualScalarAction
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationSquareZeroATangentEquiv_scalarMap
+#print axioms VasiuICM.wittCharPUnitizationSquareZeroATangentEquiv_scalarMap
+#check @VasiuICM.wittCharPUnitizationSquareZeroCokernelModule
+#print axioms VasiuICM.wittCharPUnitizationSquareZeroCokernelModule
+#check @VasiuICM.wittCharPUnitizationSquareZeroCokernelModule_smul
+#print axioms VasiuICM.wittCharPUnitizationSquareZeroCokernelModule_smul

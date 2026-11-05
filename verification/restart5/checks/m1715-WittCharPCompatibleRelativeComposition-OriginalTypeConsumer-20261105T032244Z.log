@@ -1,0 +1,41 @@
+import took 1.57s
+elaboration took 143ms
+/tmp/vasiu-arithmetic-base/WittCharPCompatibleRelativeCompositionOriginalTypeConsumer.lean:59:0: warning: automatically included section variable(s) unused in theorem `WittCharPCompatibleRelativeCompositionOriginalConsumer.wittCharPCompatibleRelativeTensorComposite_eq_map_originalType`:
+  [Module.Finite (↥(wittCharPRestrictedSubring p A k ρA hA N hN)) P]
+  [Module.Projective (↥(wittCharPRestrictedSubring p A k ρA hA N hN)) P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Module.Finite (↥(wittCharPRestrictedSubring p A k ρA hA N hN))
+  P] [Module.Projective (↥(wittCharPRestrictedSubring p A k ρA hA N hN)) P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+elaboration took 174ms
+typeclass inference of Module took 236ms
+typeclass inference of Module took 243ms
+type checking took 117ms
+elaboration took 667ms
+typeclass inference of Module took 101ms
+typeclass inference of CoeFun took 235ms
+typeclass inference of CoeT took 259ms
+type checking took 155ms
+elaboration took 833ms
+type checking took 166ms
+elaboration took 588ms
+cumulative profiling times:
+	attribute application 0.102ms
+	compilation (IR) 1.53ms
+	compilation (LCNF base) 5.59ms
+	compilation (LCNF mono) 0.653ms
+	elaboration 2.5s
+	fix level params 4.52ms
+	import 1.57s
+	initialization 29ms
+	instantiate metavars 0.181ms
+	interpretation 469ms
+	let-to-have transformation 1.02ms
+	linting 27.5ms
+	parsing 43.3ms
+	process pre-definitions 46.1ms
+	share common exprs 11.2ms
+	tactic execution 75.8ms
+	type checking 516ms
+	typeclass inference 13.1s

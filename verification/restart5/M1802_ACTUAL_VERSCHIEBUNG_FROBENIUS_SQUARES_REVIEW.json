@@ -1,0 +1,178 @@
+{
+  "review": "M1802 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T10:31:30.770571+00:00",
+  "verdict": "PASS for actual canonical Verschiebung Hodge restriction and Frobenius base-change operator squares",
+  "method": "Read-only 5 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPOriginalFrobeniusVerschiebungMorphism": {
+      "declarations": {
+        "wittCharPOriginalFullWittVerschiebung_mem_frobeniusHodge": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalFullWittVerschiebungToFrobeniusHodge": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalFrobeniusBaseChange_divided_verschiebung": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalFrobeniusBaseChange_frobenius_square": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalFrobeniusBaseChange_divided_square": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusVerschiebungMorphism.lean": {
+          "sha256": "b557ae3b1bf90ef5f88a3692e69c2b6a223d24670d22edec0f84ceea516eb10e",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusVerschiebungMorphismIndependent.lean": {
+          "sha256": "14e9db6c804052d81ea3a799af310a64b0d83c89e606b16595c479cbaad1186e",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusVerschiebungMorphismOriginalTypeConsumer.lean": {
+          "sha256": "597c0e498c87415d7e2e02332635dc621e31becbc9a50ceccd7838d95eaa7f90",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalFrobeniusVerschiebungMorphism.json",
+          "sha256": "a18cdfe52c87e61e338d9959f5862d639a3313e0d03aa0112f721fa6d5808d2a",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalFrobeniusVerschiebungMorphism.log",
+              "sha256": "26faa7b1af6c1c1fa342ec989b448505b6298c7e6002779986152704964f5fea",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusVerschiebungMorphism.lean",
+              "sha256": "b557ae3b1bf90ef5f88a3692e69c2b6a223d24670d22edec0f84ceea516eb10e",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusVerschiebungMorphism.olean",
+              "sha256": "0375acfae8208bb88fc7f3ad9b8528679eea7e7a4484497353fb4fe963f0e586",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeCanonical.olean",
+              "sha256": "4b6a7b21ad503907f4127c0afe551ac000147cd28d39aaccfe38f31ac8e1356c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullVerschiebungCanonical.olean",
+              "sha256": "d789827b3049691deaedcf61ba84b908405200a2f5279119bf417520f8106531",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullFrobeniusRelation.olean",
+              "sha256": "85cc8f1881a11774245101b34fb9068224f3a244d2670b2e8e60ddd88dbf9133",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-verschiebung-morphism-independent-20261105T103040Z.json",
+          "sha256": "aed4bc30e4834372feb12233748cab29468be4b27f00d745ed19477652d57c00",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-verschiebung-morphism-independent-20261105T103040Z.log",
+              "sha256": "9c8a13d85188f3b533d82777d55f00eeee270ba0dfb5c8a8260adf6aab7a7a13",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusVerschiebungMorphismIndependent.lean",
+              "sha256": "14e9db6c804052d81ea3a799af310a64b0d83c89e606b16595c479cbaad1186e",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-verschiebung-morphism-original-consumer-20261105T103046Z.json",
+          "sha256": "2dbe25dc9ba3da3367a349519b866970bee58dce86f2d100ab8042e7a617f52b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-verschiebung-morphism-original-consumer-20261105T103046Z.log",
+              "sha256": "f8f203c0ec82dfb874aa7e64c1f64613df4fff889b7e1e6d01fdd82ddd7e1e54",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusVerschiebungMorphismOriginalTypeConsumer.lean",
+              "sha256": "597c0e498c87415d7e2e02332635dc621e31becbc9a50ceccd7838d95eaa7f90",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "context_audit": {
+    "variable_blocks_identical": true,
+    "universe_declarations_identical": true,
+    "include_omit_identical": true
+  },
+  "mathematical_audit": {
+    "assumptions": "All original characteristic-p weak-window setup retained: prime p (including 2), commutative CharP A, perfect CharP residue field, surjective rho with nilpotent residue-kernel bound; finite projective restricted-Witt P, Q containing I.P, original semilinear D/F, ideal action and D-generation, native P/Q projectivity over WA/I. No normal-coordinate, target-square, Frobenius-flatness or optional-nilpotence premise.",
+    "native_objects": "Source is actual full Pprime=W(A) tensor_WA P, source Qprime actual enlarged Hodge, source operators actual canonical full pair. Target is literal W(A) tensor_sigma Pprime with explicitly typed enlarged Hodge Qsigma and canonical Frobenius base-change pair. The exported restriction is actual canonical W(A)-linear V.codRestrict Qsigma, not a replacement map.",
+    "hodge_membership": "Uses actual full D-span and V(Dq)=1 tensor q. Hodge-generator membership proves range(D) lies in Qsigma.comap V; span equals top, hence every V(x) belongs to Qsigma. This is stronger than preservation on source Qprime alone.",
+    "strengthened_divided": "Constructs actual sigma-semilinear eta(x)=1 tensor x with native tensor balance and outer target scalar action. Extensionality on actual D-range, V(Dq)=actual Hodge generator q, and target divided generator readback give Dsigma(Vrestricted x)=1 tensor x for every x.",
+    "frobenius_square": "Equality Fsigma.comp V=V.comp Ffull proved on actual source D-range. Uses target F one-tensor readback, source Ffull|Qprime=p Dfull, V(Ffull y)=p.(1 tensor y), tensor balance and sigma(p)=p. No cancellation or inversion of p.",
+    "divided_square": "For q in Qprime, strengthened divided identity followed by V(Dfull q)=1 tensor q proves Dsigma(Vrestricted q)=V(Dfull q).",
+    "repair": "Prior untyped Hodge lattice and same-ring tensor action failures preserved. Final explicit Submodule annotations and native source action inside eta proof leave actual objects/maps and hypotheses intact. No increased caps or inferred root-cause beyond observed repairs.",
+    "exclusions": [
+      "Raw Hodge restriction and actual F/D squares only; no bundled WeakFrameWindow.Hom declaration in this packet.",
+      "No target functor, categorical naturality, or window equivalence.",
+      "No automatic optional nilpotence, mixed-characteristic generalization, geometric realization, or purity."
+    ]
+  },
+  "historical_failures_preserved": [
+    "WittCharPOriginalFrobeniusVerschiebungMorphismFailedNativeTypes.lean"
+  ]
+}

@@ -1,0 +1,82 @@
+import took 1.23s
+simp took 108ms
+type checking took 109ms
+elaboration took 134ms
+VasiuICM.ringHomTensorFlatten_normalCoordinates.{u_1, u_2, u_3, u_4, u_5,
+  u_6} : ∀ (R : Type u_1) (S : Type u_2) (T : Type u_3) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  [inst_2 : CommRing.{u_3} T] (i : RingHom.{u_1, u_2} R S) (j : RingHom.{u_2, u_3} S T) (l : Type u_4) (n : Type u_5)
+  [inst_3 : Fintype.{u_4} l] [inst_4 : Fintype.{u_5} n] (P : Type u_6) [inst_5 : AddCommGroup.{u_6} P]
+  [inst_6 : Module.{u_1, u_6} R P]
+  (e :
+    LinearEquiv.{u_1, u_1, max (max u_5 u_1) u_4 u_1, u_6} (RingHom.id.{u_1} R)
+      (Prod.{max u_4 u_1, max u_5 u_1} (l → R) (n → R)) P)
+  (z :
+    VasiuICM.ringHomTensorCarrier.{u_2, u_3, max u_6 u_2} S T j
+      (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_6} R S i P)),
+  Eq.{max (max (u_4 + 1) (u_5 + 1)) (u_3 + 1)}
+    ((VasiuICM.normalOriginalSourceBaseChange.{u_1, u_3, u_4, u_5, u_6} R T (RingHom.comp.{u_1, u_2, u_3} j i) l n P e)
+      ((VasiuICM.ringHomTensorFlatten.{u_1, u_2, u_3, u_6} R S T i j P) z))
+    ((VasiuICM.normalOriginalSourceBaseChange.{u_2, u_3, u_4, u_5, max u_6 u_2} S T j l n
+        (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_6} R S i P)
+        (LinearEquiv.symm.{u_2, u_2, max u_6 u_2, max (max u_4 u_5) u_2}
+          (VasiuICM.normalOriginalSourceBaseChange.{u_1, u_2, u_4, u_5, u_6} R S i l n P e)))
+      z)
+'VasiuICM.ringHomTensorFlatten_normalCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 169ms
+VasiuICM.ringHomTensorFlatten_enlargedHodge_mem_iff.{u_1, u_2, u_3, u_4, u_5,
+  u_6} : ∀ (R : Type u_1) (S : Type u_2) (T : Type u_3) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  [inst_2 : CommRing.{u_3} T] (i : RingHom.{u_1, u_2} R S) (j : RingHom.{u_2, u_3} S T) (l : Type u_4) (n : Type u_5)
+  [Fintype.{u_4} l] [Fintype.{u_5} n] (P : Type u_6) [inst_5 : AddCommGroup.{u_6} P] [inst_6 : Module.{u_1, u_6} R P]
+  (e :
+    LinearEquiv.{u_1, u_1, max (max u_5 u_1) u_4 u_1, u_6} (RingHom.id.{u_1} R)
+      (Prod.{max u_4 u_1, max u_5 u_1} (l → R) (n → R)) P)
+  (I : Ideal.{u_1} R) (J : Ideal.{u_2} S) (K : Ideal.{u_3} T) (Q : Submodule.{u_1, u_6} R P),
+  Eq.{max (max (u_4 + 1) (u_5 + 1)) (u_1 + 1)} (Submodule.comap.{u_1, u_1, max (max u_4 u_5) u_1, u_6} (↑e) Q)
+      (LinearMap.range.{u_1, u_1, max (max u_4 u_5) u_1, max (max u_4 u_5) u_1}
+        (VasiuICM.idealNormalInclusion.{u_1, u_4, u_5} R I l n)) →
+    LE.le.{u_1} I (Ideal.comap.{u_1, u_2, max u_1 u_2} i J) →
+      LE.le.{u_2} J (Ideal.comap.{u_2, u_3, max u_2 u_3} j K) →
+        let QS :=
+          LinearMap.range.{u_2, u_2, max u_6 u_2, max u_6 u_2}
+              (VasiuICM.ringHomTensorMap.{u_1, u_2, u_6, u_6} R S i (↥Q) P (Submodule.subtype.{u_1, u_6} Q)) ⊔
+            HSMul.hSMul.{u_2, max u_6 u_2, max u_6 u_2} J Top.top.{max u_6 u_2};
+        ∀
+          (z :
+            VasiuICM.ringHomTensorCarrier.{u_2, u_3, max u_6 u_2} S T j
+              (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_6} R S i P)),
+          Iff
+            (Membership.mem.{max u_6 u_3, max u_6 u_3}
+              (LinearMap.range.{u_3, u_3, max u_6 u_3, max u_6 u_3}
+                  (VasiuICM.ringHomTensorMap.{u_1, u_3, u_6, u_6} R T (RingHom.comp.{u_1, u_2, u_3} j i) (↥Q) P
+                    (Submodule.subtype.{u_1, u_6} Q)) ⊔
+                HSMul.hSMul.{u_3, max u_6 u_3, max u_6 u_3} K Top.top.{max u_6 u_3})
+              ((VasiuICM.ringHomTensorFlatten.{u_1, u_2, u_3, u_6} R S T i j P) z))
+            (Membership.mem.{max (max u_6 u_2) u_3, max (max u_6 u_2) u_3}
+              (LinearMap.range.{u_3, u_3, max (max u_6 u_2) u_3, max (max u_6 u_2) u_3}
+                  (VasiuICM.ringHomTensorMap.{u_2, u_3, max u_6 u_2, max u_6 u_2} S T j (↥QS)
+                    (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_6} R S i P) (Submodule.subtype.{u_2, max u_6 u_2} QS)) ⊔
+                HSMul.hSMul.{u_3, max (max u_6 u_2) u_3, max (max u_6 u_2) u_3} K Top.top.{max (max u_6 u_2) u_3})
+              z)
+'VasiuICM.ringHomTensorFlatten_enlargedHodge_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 196ms
+cumulative profiling times:
+	.olean serialization 70.3ms
+	attribute application 0.0516ms
+	blocked (unaccounted) 6.52ms
+	congr simp thm 13.3ms
+	dsimp 3.84ms
+	elaboration 535ms
+	fix level params 3.26ms
+	import 1.23s
+	initialization 29.9ms
+	instantiate metavars 31.9ms
+	interpretation 211ms
+	let-to-have transformation 39.6ms
+	linting 8.99ms
+	parsing 7.58ms
+	process pre-definitions 5.15ms
+	share common exprs 8.09ms
+	simp 260ms
+	tactic execution 902ms
+	type checking 165ms
+	typeclass inference 1.22s

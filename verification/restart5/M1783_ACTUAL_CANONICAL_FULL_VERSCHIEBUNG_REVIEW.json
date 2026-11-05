@@ -1,0 +1,153 @@
+{
+  "review": "M1783 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T09:41:41.519098+00:00",
+  "verdict": "PASS for actual canonical full Verschiebung choice specification and uniqueness",
+  "method": "Read-only 3 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPOriginalFullVerschiebungCanonical": {
+      "declarations": {
+        "wittCharPOriginalFullWittVerschiebung": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalFullWittVerschiebung_spec": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalFullWittVerschiebung_unique": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalFullVerschiebungCanonical.lean": {
+          "sha256": "7055213fefa30572e63ae4726e4f0bf2377e2bdff83f25875fcdb2931fd1343d",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalFullVerschiebungCanonicalIndependent.lean": {
+          "sha256": "5624be32fd0ae6bfcedbd6ad91753ae46e01573845d35c7c3d31c2dd85c2bd99",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalFullVerschiebungCanonicalOriginalTypeConsumer.lean": {
+          "sha256": "e7c3eaaa64fc6952d33ad21bd816c158cbe2f265440e7db16c20eb40d134c7b3",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalFullVerschiebungCanonical.json",
+          "sha256": "b12811b6820269bd1051ffac5a587484f0c7ce03f2cfb52004ebc702860c3acb",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalFullVerschiebungCanonical.log",
+              "sha256": "1f7e269c8bed4ba650567522142d12f4b756ee8067d60c106a2231e37611d577",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalFullVerschiebungCanonical.lean",
+              "sha256": "7055213fefa30572e63ae4726e4f0bf2377e2bdff83f25875fcdb2931fd1343d",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullVerschiebungCanonical.olean",
+              "sha256": "d789827b3049691deaedcf61ba84b908405200a2f5279119bf417520f8106531",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullVerschiebungExists.olean",
+              "sha256": "5f60b23f70207fd06c69c30d1fed2743026d41a935beb266de9bcb40b745fdb9",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/VerschiebungLinearizationUniqueness.olean",
+              "sha256": "3c43d1c3a7564e1c949594b58dc441812853098061256a93d4c3d9232284c80d",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1783-WittCharPOriginalFullVerschiebungCanonical-Independent-20261105T094048Z.json",
+          "sha256": "dcd1c7a5149da2a0288abfb67367805d9c13a35b475a840e3a38bd3f6600c038",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1783-WittCharPOriginalFullVerschiebungCanonical-Independent-20261105T094048Z.log",
+              "sha256": "5c9db1fd055e385ead788ea6ad6a40109ba6b6e925952575dcf876c50d8c1b37",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalFullVerschiebungCanonicalIndependent.lean",
+              "sha256": "5624be32fd0ae6bfcedbd6ad91753ae46e01573845d35c7c3d31c2dd85c2bd99",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1783-WittCharPOriginalFullVerschiebungCanonical-OriginalTypeConsumer-20261105T094052Z.json",
+          "sha256": "009b0f0bdcefa85b5ec9b458c9e2757de426d3dd8caba00939df47a9986a4f07",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1783-WittCharPOriginalFullVerschiebungCanonical-OriginalTypeConsumer-20261105T094052Z.log",
+              "sha256": "432a626ff5ae1246659d6d5cfc549992f750c3fa33dbe149d4565f55e46a0712",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalFullVerschiebungCanonicalOriginalTypeConsumer.lean",
+              "sha256": "e7c3eaaa64fc6952d33ad21bd816c158cbe2f265440e7db16c20eb40d134c7b3",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "context_audit": {
+        "variable_context_identical": true,
+        "include_omit_identical": true,
+        "universes_identical": true
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "assumptions": "Prime p including 2; characteristic-p CommRing A, perfect characteristic-p residue field k, surjective rho and nilpotent residue bound; finite projective restricted-Witt P, Hodge containment I\u2022P\u2264Q, original semilinear D/F with ideal action and D-span, and native quotient projectivity over WA/I. No supplied normal coordinates, full V, target square, p inversion or nilpotence premise.",
+    "native_target": "Pprime is literal W(A)\u2297WA P with native target-W(A) action. V is W(A)-linear Pprime\u2192W(A)\u2297Frobenius,W(A)Pprime. All native Q/P tensor additive/target-module lets and the second Frobenius-twisted tensor lets are retained in full consumer signatures; original quotient action also literal.",
+    "scope_limits": [
+      "No actual p-composite theorem exported in this packet",
+      "No actual V morphism-naturality theorem exported here",
+      "No V nilpotence or iterated Frobenius-twist nilpotence",
+      "No p inversion, full F-linearization invertibility, category equivalence or hat removal",
+      "No schemes, p-divisibility, mixed-characteristic, representation or purity conclusion"
+    ],
+    "verification": "Complete full native consumer signatures and contexts/includes, three-universe heads and standard axioms verified. Current source/log/binary/artifact/direct-dependency hash chains pass. Reviewer ran no compiler and changed no proof source.",
+    "canonical": "Defines actual canonical V by Classical.choose from M1782; spec is choose_spec and contains both arbitrary-scalar D/F readbacks unchanged.",
+    "uniqueness": "For any two actual W(A)-linear candidates, only unit-scalar D readbacks are required to conclude equality. Invokes generic uniqueness with actual canonical full D-span extracted from its checked spec; no extra D-span premise or F readback is imposed on the candidates.",
+    "choice_independence": "Existence plus this uniqueness means the chosen operator is uniquely characterized by its D readback. No fresh coordinate choice is part of the exported definition assumptions.",
+    "historical_failure": "Syntax-only spec-indentation failed candidate retained; current source and exact full companions accepted independently."
+  }
+}

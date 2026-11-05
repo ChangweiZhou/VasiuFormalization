@@ -1,0 +1,66 @@
+{
+  "created_at_utc": "2026-11-05T01:34:09.585617+00:00",
+  "status": "checked-local; genuine nilpotent split test algebra; post-publication cutoff",
+  "parent_milestone": 1697,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.NilpotentSplitTestAlgebra"
+  ],
+  "official_dependencies": [
+    "Mathlib.Algebra.Algebra.Unitization",
+    "Mathlib.Algebra.Star.NonUnitalSubalgebra",
+    "Mathlib.Algebra.Star.Prod",
+    "Mathlib.Algebra.Star.Center"
+  ],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NilpotentSplitTestAlgebra.lean",
+      "original_sha256": "3e46db78a109276e31eb357b0cbc162d2841ef4a1a79d3c7d3583151e8f5f0eb"
+    },
+    {
+      "path": "verification/restart5/M1698_NILPOTENT_SPLIT_TEST_REVIEW.json",
+      "original_sha256": "7acfb33761946f11d994e97837c9fbca16d9cee6efa5d89b2ddf54979ec05a19"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1698.md",
+      "original_sha256": "367c5dfd5ff7ad52417d261d4ae53428e59b89b833cea67ecd9d56af5869ce73"
+    },
+    {
+      "path": "verification/restart5/UNITIZATION_OFFICIAL_RESTORATION.json",
+      "original_sha256": "672944a32a9b0827ac574bec5ba2f193bb93ae40397453d5dbcd9784c0e839b4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NilpotentSplitTestAlgebra.json",
+      "original_sha256": "d75f749c4682feb5e562b9cced33ad85c6fbce8b164f891edaded2509f4e5ca3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NilpotentSplitTestAlgebra.log",
+      "original_sha256": "2cf38a7a5bafc684bc0285f056f4b347d91405677a27d37adbcd66fedafdc415"
+    },
+    {
+      "path": "verification/restart5/checks/nilpotent-split-test-full-consumer-20261105T013214Z.json",
+      "original_sha256": "1d9a508a8cea8121b0691c8025924ded92c27c6c20de558c8210047a33a01f07"
+    },
+    {
+      "path": "verification/restart5/checks/nilpotent-split-test-full-consumer-20261105T013214Z.log",
+      "original_sha256": "656da8e26d8eee4440591c191c88f9cd49c887868614e477feb2b3f447197b8b"
+    },
+    {
+      "path": "verification/restart5/checks/nilpotent-split-test-full-independent-20261105T013213Z.json",
+      "original_sha256": "1a6ef55e18f4f5bcebe40a4e609f64a9eb3751f2b36e655045b0d7ed0e094106"
+    },
+    {
+      "path": "verification/restart5/checks/nilpotent-split-test-full-independent-20261105T013213Z.log",
+      "original_sha256": "1277847c12dd51d18209cd8d187e469fc4f9b96c8976997c39e7786bf0d12a3e"
+    },
+    {
+      "path": "verification/restart5/probes/NilpotentSplitTestAlgebraIndependent.lean",
+      "original_sha256": "404b601f9682e5d60c24705e9a67945541df680b7e25db6df6924e037d7d068a"
+    },
+    {
+      "path": "verification/restart5/probes/NilpotentSplitTestAlgebraOriginalTypeConsumer.lean",
+      "original_sha256": "94eec7422a9c7a9533bcdd4e22a90ca8ed6ed77d76c3aa1261af80a76336494f"
+    }
+  ]
+}

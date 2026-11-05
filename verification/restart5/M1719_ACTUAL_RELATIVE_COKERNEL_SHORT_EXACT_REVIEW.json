@@ -1,0 +1,149 @@
+{
+  "review": "M1719 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T03:47:19.341278+00:00",
+  "verdict": "PASS for actual nested relative additive cokernel short exact sequence",
+  "method": "Read-only three full consumer/native type/universe/axiom and three source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPRelativeCokernelExactness": {
+      "declarations": {
+        "wittCharPRelativeNestedCokernelMap_injective": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRelativeNestedCokernelMap_range_kernel": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRelativeCokernel_shortExact": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPRelativeCokernelExactness.lean": {
+          "sha256": "5ebd5a96befe2ac0261a1272e1261da25c5dfdea20250e4dae33981d279b3555",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRelativeCokernelExactnessIndependent.lean": {
+          "sha256": "b6394f73c554439a23ba6dc0dfc5a1416ddbbf14cee872d4e1298617941bcbeb",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRelativeCokernelExactnessOriginalTypeConsumer.lean": {
+          "sha256": "2333607e9c9d07c92b261c3d5f2a994d07cf723052987fc45fe4f34c60744ca4",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRelativeCokernelExactness.json",
+          "sha256": "8ff77d64f8aebcd6ba767592ea5bc91e5ec8229ae266d4455d1bb91f52aa84c0",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRelativeCokernelExactness.log",
+              "sha256": "a53d603d24faf1a2adefe73d009d5373fb126b0f75fa43cd1ad988debf2074ed",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRelativeCokernelExactness.lean",
+              "sha256": "5ebd5a96befe2ac0261a1272e1261da25c5dfdea20250e4dae33981d279b3555",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRelativeCokernelExactness.olean",
+              "sha256": "d8265e567298f0d2445ff499098b0a957bdf309f7ac9cf5e17a56d55fce916ce",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRelativeNestedDifferential.olean",
+              "sha256": "3a5d183b53e1cb12df63439376d00be4ba2423dfa1d22611064dc74da06b786b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRelativeSurjectivity.olean",
+              "sha256": "bab3dbac03620233d80eab59b045cd8387b60c6044bce587be14beb72402f155",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRelativeDifferentialInjectivity.olean",
+              "sha256": "25eb002baa9257cc068f524c123772e4fefb4ab547966e0ec5dd9e2bd6e5d3d3",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1719-WittCharPRelativeCokernelExactness-Independent-20261105T034534Z.json",
+          "sha256": "5b8a1e79217b5c97d297ba67447f6e8bfa8df804af393ccceeb9264ab2ba373b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1719-WittCharPRelativeCokernelExactness-Independent-20261105T034534Z.log",
+              "sha256": "19f34f47f499fbd2e05c7e753c1b17c5728440757ff5a495c52d4cc4f2a35d30",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRelativeCokernelExactnessIndependent.lean",
+              "sha256": "b6394f73c554439a23ba6dc0dfc5a1416ddbbf14cee872d4e1298617941bcbeb",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1719-WittCharPRelativeCokernelExactness-OriginalTypeConsumer-20261105T034539Z.json",
+          "sha256": "e116b21b32d2cc45a89f17e8e1a351e2dd57a243a32b048d5836476b01ed195d",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1719-WittCharPRelativeCokernelExactness-OriginalTypeConsumer-20261105T034539Z.log",
+              "sha256": "1ee7367a68b455a78cbdee156f8af5066f2b8a39864d699bf97f10e9d3608e80",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRelativeCokernelExactnessOriginalTypeConsumer.lean",
+              "sha256": "2333607e9c9d07c92b261c3d5f2a994d07cf723052987fc45fe4f34c60744ca4",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "all_variable_blocks_identical_modulo_whitespace": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "scope": {
+    "sequence": "Actual additive cokernels G_rel(B\u2192C) \u2192 G_rel(B\u2192A) \u2192 G_rel(C\u2192A), with a=b.comp q and compatible residue maps. The first map is actual nested ideal inclusion and the second actual compatible relative map.",
+    "left_injective": "No q-surjectivity hypothesis. Instantiates generic cokernel injection with actual left tensor injection, actual tensor/Hodge range=kernel, both actual differential squares, and right actual relative differential injection derived from original residue nilpotence. No supplied exact rows or extra nilpotence exponent.",
+    "middle_exact": "Requires q surjective. Actual tensor range=kernel and actual right Hodge-map surjectivity discharge the generic cokernel diagram chase.",
+    "short_exact": "Conjunction of actual left map injectivity, equality of its range with right map kernel, and actual right map surjectivity. The latter comes from original-data cokernel surjectivity. All three components are proved, not hypotheses.",
+    "assumptions": "All original characteristic-p test-ring/perfect-field/surjective residue-map/nilpotent residue-bound data remain, as do finite/projective P, Hodge containment, quotient projectivity, original D/F ideal action and D-generation. No section/retraction or supplied normal coordinates. hq only exported for middle exactness and shortExact.",
+    "native_objects": "All full statements retain native scalar/tensor instances and actual relative differentials. Proof-local H0/H1/H2, X0/X1/X2 and maps are literal abbreviations of these objects, not replacement inputs.",
+    "limits": "This is nested relative cokernel exactness. It does not identify G_rel(B\u2192C) with the functor evaluated on a nonunital kernel, does not prove full exactness on Nil_A, and establishes no representability, group realization, mixed-characteristic or purity endpoint."
+  },
+  "preservation": "Read-only review; no compiler/source edits. Split proof and typed generic intermediate repair accepted only through current successful gates; earlier scope/type/heartbeat failures preserved and excluded. No resource-cap increase claimed or inferred from proof success."
+}

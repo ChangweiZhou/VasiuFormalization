@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T05:33:46.821798+00:00",
+  "status": "checked-local; actual Hodge/head tensor quotient; post-publication cutoff",
+  "parent_milestone": 1734,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPUnitizationHodgeHeadQuotient"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationHodgeHeadQuotient.lean",
+      "original_sha256": "f24255b73c9ce208624ef53a81effc3886735fbebedeaa04a57d4db65309c890"
+    },
+    {
+      "path": "verification/restart5/M1735_ACTUAL_HODGE_HEAD_TENSOR_QUOTIENT_REVIEW.json",
+      "original_sha256": "d0d8f845ff96ea7f350db8713219d2a1bbdaab8d81a6762bc8c057d73a9a8100"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1735.md",
+      "original_sha256": "b356dda845da3fc1b70e5f8ab3786e0b6bd75e404427d94b488c867b1c9d3e45"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationHodgeHeadQuotient.json",
+      "original_sha256": "8dfd9ff0deee4fc1ab369a2d649ae0f882455c4b9b8fe37783564cb9c0b356bf"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationHodgeHeadQuotient.log",
+      "original_sha256": "ec97a9e4767b54fea5ac3fc97673ff5c684a034e2ec0fbc875b4cd17980cf79b"
+    },
+    {
+      "path": "verification/restart5/checks/m1735-WittCharPUnitizationHodgeHeadQuotient-Independent-20261105T053014Z.json",
+      "original_sha256": "8e62c3709fe4f06b40b9744f5d52608cb9be4e995fa7e8a3c1b28f807fa62599"
+    },
+    {
+      "path": "verification/restart5/checks/m1735-WittCharPUnitizationHodgeHeadQuotient-Independent-20261105T053014Z.log",
+      "original_sha256": "cf76b48af38adbe50bdf255677428251a875bc939fd20fcc8f0d5157b24b04e4"
+    },
+    {
+      "path": "verification/restart5/checks/m1735-WittCharPUnitizationHodgeHeadQuotient-OriginalTypeConsumer-20261105T053019Z.json",
+      "original_sha256": "59fc4f2013934ff9dcba052c7bd7ec977a322a19e14d75a8a002a747831d2cdc"
+    },
+    {
+      "path": "verification/restart5/checks/m1735-WittCharPUnitizationHodgeHeadQuotient-OriginalTypeConsumer-20261105T053019Z.log",
+      "original_sha256": "89086c5b844457ac3138512185fd5db5ffa24202584df952267aac86ff8d4b7d"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationHodgeHeadQuotientIndependent.lean",
+      "original_sha256": "3c05db12742f4c236023f95dfa17e4d578d78425f69462b08abb2038a28585ab"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationHodgeHeadQuotientOriginalTypeConsumer.lean",
+      "original_sha256": "9a4dfdd4524d08552c5aa7c434f98858854bedaddf8e9866bac112652ec7faa4"
+    }
+  ]
+}

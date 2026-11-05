@@ -1,0 +1,3 @@
+# M1766 — Actual same-hat relative Hodge equivalence
+
+The literal full relative ideal tensor inclusion is constructed, with injectivity from source projectivity. Actual restricted and nested-full common reductions agree on the same-hat tensor equivalence by pure-tensor readbacks. Their established Hodge kernels give actual relative preimage equivalence, and restriction yields the native WA-linear Hodge equivalence with literal E coercion readback. Seven declarations/nine gates. The Hodge equivalence needs no operator or projectivity premise; projectivity belongs only to inclusion injectivity. No supplied Hodge equality, full-kernel identification, relative differential/cokernel comparison or purity claim. Private beyond M1686.

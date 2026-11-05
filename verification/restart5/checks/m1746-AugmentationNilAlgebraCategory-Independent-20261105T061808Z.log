@@ -1,0 +1,110 @@
+import took 1.12s
+VasiuICM.AugmentationNilAlgebra.{u_1, u_2} : (A : Type u_1) → [CommRing.{u_1} A] → Type (max u_1 (u_2 + 1))
+'VasiuICM.AugmentationNilAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.augmentationNilCoeSort.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    CoeSort.{max (u_1 + 1) (u_2 + 2), u_2 + 2} (VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A) (Type u_2)
+'VasiuICM.augmentationNilCoeSort' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.AugmentationNilAlgebra.of.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (X : Type u_2) →
+      [inst_1 : NonUnitalCommRing.{u_2} X] →
+        [inst_2 : Module.{u_1, u_2} A X] →
+          [inst_3 : IsScalarTower.{u_1, u_2, u_2} A X X] →
+            [inst_4 : SMulCommClass.{u_1, u_2, u_2} A X X] →
+              (∃ d,
+                  Eq.{max (u_1 + 1) (u_2 + 1)}
+                    (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+                      (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}
+                        (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A X))
+                      d)
+                    Bot.bot.{max u_1 u_2}) →
+                VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A
+'VasiuICM.AugmentationNilAlgebra.of' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.augmentationNilCategory.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    CategoryTheory.Category.{u_2, max u_1 (u_2 + 1)} (VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A)
+'VasiuICM.augmentationNilCategory' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.augmentationNil_id_apply.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A)
+  (x : VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} X),
+  Eq.{u_2 + 1}
+    ((CategoryTheory.ConcreteCategory.hom.{u_2, u_2, max u_1 (u_2 + 1), u_2}
+        (CategoryTheory.CategoryStruct.id.{u_2, max u_1 (u_2 + 1)} X))
+      x)
+    x
+'VasiuICM.augmentationNil_id_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.augmentationNil_comp_apply.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (X Y Z : VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A)
+  (f : Quiver.Hom.{u_2, max u_1 (u_2 + 1)} X Y) (g : Quiver.Hom.{u_2, max u_1 (u_2 + 1)} Y Z)
+  (x : VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} X),
+  Eq.{u_2 + 1}
+    ((CategoryTheory.ConcreteCategory.hom.{u_2, u_2, max u_1 (u_2 + 1), u_2}
+        (CategoryTheory.CategoryStruct.comp.{u_2, max u_1 (u_2 + 1)} f g))
+      x)
+    ((CategoryTheory.ConcreteCategory.hom.{u_2, u_2, max u_1 (u_2 + 1), u_2} g)
+      ((CategoryTheory.ConcreteCategory.hom.{u_2, u_2, max u_1 (u_2 + 1), u_2} f) x))
+'VasiuICM.augmentationNil_comp_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.augmentationNilConcreteCategory.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    CategoryTheory.ConcreteCategory.{u_2, u_2, max u_1 (u_2 + 1), u_2} (VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A)
+      fun X Y =>
+      NonUnitalAlgHom.{u_1, u_1, u_2, u_2} (MonoidHom.id.{u_1} A) (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} X)
+        (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} Y)
+'VasiuICM.augmentationNilConcreteCategory' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.AugmentationNilAlgebra.mk.{u_1,
+    u_2} : {A : Type u_1} →
+  [inst : CommRing.{u_1} A] →
+    (carrier : Type u_2) →
+      [ringStructure : NonUnitalCommRing.{u_2} carrier] →
+        [moduleStructure : Module.{u_1, u_2} A carrier] →
+          [scalarTower : IsScalarTower.{u_1, u_2, u_2} A carrier carrier] →
+            [commutingScalars : SMulCommClass.{u_1, u_2, u_2} A carrier carrier] →
+              (∃ d,
+                  Eq.{max (u_1 + 1) (u_2 + 1)}
+                    (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+                      (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}
+                        (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A carrier))
+                      d)
+                    Bot.bot.{max u_1 u_2}) →
+                VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A
+@VasiuICM.AugmentationNilAlgebra.carrier.{u_1,
+    u_2} : {A : Type u_1} → [inst : CommRing.{u_1} A] → VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A → Type u_2
+@VasiuICM.AugmentationNilAlgebra.ringStructure.{u_1,
+    u_2} : {A : Type u_1} →
+  [inst : CommRing.{u_1} A] →
+    (self : VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A) →
+      NonUnitalCommRing.{u_2} (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} self)
+@VasiuICM.AugmentationNilAlgebra.moduleStructure.{u_1,
+    u_2} : {A : Type u_1} →
+  [inst : CommRing.{u_1} A] →
+    (self : VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A) →
+      Module.{u_1, u_2} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} self)
+@VasiuICM.AugmentationNilAlgebra.scalarTower.{u_1,
+    u_2} : ∀ {A : Type u_1} [inst : CommRing.{u_1} A] (self : VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A),
+  IsScalarTower.{u_1, u_2, u_2} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} self)
+    (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} self)
+@VasiuICM.AugmentationNilAlgebra.commutingScalars.{u_1,
+    u_2} : ∀ {A : Type u_1} [inst : CommRing.{u_1} A] (self : VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A),
+  SMulCommClass.{u_1, u_2, u_2} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} self)
+    (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} self)
+@VasiuICM.AugmentationNilAlgebra.nilpotent.{u_1,
+    u_2} : ∀ {A : Type u_1} [inst : CommRing.{u_1} A] (self : VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A),
+  ∃ d,
+    Eq.{max (u_1 + 1) (u_2 + 1)}
+      (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+        (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} self)))
+        d)
+      Bot.bot.{max u_1 u_2}
+cumulative profiling times:
+	elaboration 204ms
+	import 1.12s
+	initialization 30.2ms
+	interpretation 141ms
+	linting 2.31ms
+	parsing 0.808ms

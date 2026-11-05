@@ -1,0 +1,23 @@
+{
+  "start_utc": "2026-11-05T11:46:32.901959+00:00",
+  "source": "/tmp/vasiu-arithmetic-base/RingHomCoefficientTensorCoordinatesOriginalTypeConsumer.lean",
+  "source_sha256": "8eba846cca2c6540247ccf501a9b5c5921cb8250beacd7c852df4859e37d3ffb",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/tmp/vasiu-arithmetic-base/RingHomCoefficientTensorCoordinatesOriginalTypeConsumer.lean"
+  ],
+  "mode": "focused probe-only with supported phase profiling",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T11:46:34.804849+00:00",
+  "log_sha256": "dbbb64733bbe10ec0fd3edf041891d971afd33a723464a0a396f80dd9c83c4ef"
+}

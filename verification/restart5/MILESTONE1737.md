@@ -1,0 +1,3 @@
+# M1737 — Actual square-zero tangent generators
+
+The actual correction quotient and native Hodge/head quotient give an additive equivalence G(X) with X tensor_WA (P/Q). Pure-head generators have zero shift, and the actual Unitization map has a checked target tangent formula on pure-head generators. Eight declarations/nine gates, including generic additive extensionality on tensor-quotient generators. The tangent equivalence retains source square-zero; the map generator formula only needs target square-zero. Global naturality remains an unaccepted separate draft. Original weak-window data remain. No additive Teichmuller section, differential linearity, A-tensor descent, unbounded functor packaging or formal-group endpoint is claimed. Private beyond M1686.

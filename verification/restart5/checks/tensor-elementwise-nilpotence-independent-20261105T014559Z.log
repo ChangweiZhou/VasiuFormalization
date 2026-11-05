@@ -1,0 +1,46 @@
+import took 1.02s
+VasiuICM.tensorSemilinearOperator.{uR, uJ, uP} (R : Type uR) [CommRing.{uR} R] (σ : RingHom.{uR, uR} R R) (J : Type uJ)
+  [AddCommGroup.{uJ} J] [Module.{uR, uJ} R J] (P : Type uP) [AddCommGroup.{uP} P] [Module.{uR, uP} R P]
+  (δ : LinearMap.{uR, uR, uJ, uJ} σ J J) (F : LinearMap.{uR, uR, uP, uP} σ P P) :
+  LinearMap.{uR, uR, max uP uJ, max uP uJ} σ (TensorProduct.{uR, uJ, uP} R J P) (TensorProduct.{uR, uJ, uP} R J P)
+'VasiuICM.tensorSemilinearOperator' depends on axioms: [propext, Quot.sound]
+VasiuICM.tensorSemilinearOperator_tmul.{uR, uJ, uP} (R : Type uR) [CommRing.{uR} R] (σ : RingHom.{uR, uR} R R)
+  (J : Type uJ) [AddCommGroup.{uJ} J] [Module.{uR, uJ} R J] (P : Type uP) [AddCommGroup.{uP} P] [Module.{uR, uP} R P]
+  (δ : LinearMap.{uR, uR, uJ, uJ} σ J J) (F : LinearMap.{uR, uR, uP, uP} σ P P) (j : J) (x : P) :
+  Eq.{max (uJ + 1) (uP + 1)}
+    ((VasiuICM.tensorSemilinearOperator.{uR, uJ, uP} R σ J P δ F) (TensorProduct.tmul.{uR, uJ, uP} R j x))
+    (TensorProduct.tmul.{uR, uJ, uP} R (δ j) (F x))
+'VasiuICM.tensorSemilinearOperator_tmul' depends on axioms: [propext, Quot.sound]
+VasiuICM.tensorSemilinearOperator_iterate_tmul.{uR, uJ, uP} (R : Type uR) [CommRing.{uR} R] (σ : RingHom.{uR, uR} R R)
+  (J : Type uJ) [AddCommGroup.{uJ} J] [Module.{uR, uJ} R J] (P : Type uP) [AddCommGroup.{uP} P] [Module.{uR, uP} R P]
+  (δ : LinearMap.{uR, uR, uJ, uJ} σ J J) (F : LinearMap.{uR, uR, uP, uP} σ P P) (n : Nat) (j : J) (x : P) :
+  Eq.{max (uJ + 1) (uP + 1)}
+    (Nat.iterate.{max (uJ + 1) (uP + 1)} (⇑(VasiuICM.tensorSemilinearOperator.{uR, uJ, uP} R σ J P δ F)) n
+      (TensorProduct.tmul.{uR, uJ, uP} R j x))
+    (TensorProduct.tmul.{uR, uJ, uP} R (Nat.iterate.{uJ + 1} (⇑δ) n j) (Nat.iterate.{uP + 1} (⇑F) n x))
+'VasiuICM.tensorSemilinearOperator_iterate_tmul' depends on axioms: [propext, Quot.sound]
+VasiuICM.tensorSemilinearOperator_elementwiseNilpotent.{uR, uJ, uP} (R : Type uR) [CommRing.{uR} R]
+  (σ : RingHom.{uR, uR} R R) (J : Type uJ) [AddCommGroup.{uJ} J] [Module.{uR, uJ} R J] (P : Type uP)
+  [AddCommGroup.{uP} P] [Module.{uR, uP} R P] (δ : LinearMap.{uR, uR, uJ, uJ} σ J J)
+  (F : LinearMap.{uR, uR, uP, uP} σ P P) (hδ : ∀ (j : J), ∃ n, Eq.{uJ + 1} (Nat.iterate.{uJ + 1} (⇑δ) n j) 0)
+  (z : TensorProduct.{uR, uJ, uP} R J P) :
+  ∃ n,
+    Eq.{max (uJ + 1) (uP + 1)}
+      (Nat.iterate.{max (uJ + 1) (uP + 1)} (⇑(VasiuICM.tensorSemilinearOperator.{uR, uJ, uP} R σ J P δ F)) n z) 0
+'VasiuICM.tensorSemilinearOperator_elementwiseNilpotent' depends on axioms: [propext, Quot.sound]
+VasiuICM.tensorSemilinearOperator_correction_bijective.{uR, uJ, uP} (R : Type uR) [CommRing.{uR} R]
+  (σ : RingHom.{uR, uR} R R) (J : Type uJ) [AddCommGroup.{uJ} J] [Module.{uR, uJ} R J] (P : Type uP)
+  [AddCommGroup.{uP} P] [Module.{uR, uP} R P] (δ : LinearMap.{uR, uR, uJ, uJ} σ J J)
+  (F : LinearMap.{uR, uR, uP, uP} σ P P) (hδ : ∀ (j : J), ∃ n, Eq.{uJ + 1} (Nat.iterate.{uJ + 1} (⇑δ) n j) 0) :
+  Function.Bijective.{max (uJ + 1) (uP + 1), max (uJ + 1) (uP + 1)}
+    ⇑(VasiuICM.additiveCorrection.{max uP uJ} (TensorProduct.{uR, uJ, uP} R J P)
+        (LinearMap.toAddMonoidHom.{uR, uR, max uJ uP, max uJ uP}
+          (VasiuICM.tensorSemilinearOperator.{uR, uJ, uP} R σ J P δ F)))
+'VasiuICM.tensorSemilinearOperator_correction_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 189ms
+	import 1.02s
+	initialization 29.7ms
+	interpretation 113ms
+	linting 1.27ms
+	parsing 0.37ms

@@ -1,0 +1,31 @@
+import took 999ms
+VasiuICM.additiveGeneratorFactorization.{u_1, u_2, u_3,
+  u_4} : ∀ (T : Type u_1) (A : Type u_2) (B : Type u_3) (C : Type u_4) [inst : AddCommGroup.{u_2} A]
+  [inst_1 : AddCommGroup.{u_3} B] [inst_2 : AddCommGroup.{u_4} C] (mk : T → A) (e : AddEquiv.{u_2, u_3} A B)
+  (j : AddMonoidHom.{u_3, u_4} B C) (f : AddMonoidHom.{u_2, u_4} A C),
+  Function.Surjective.{u_1 + 1, u_2 + 1} mk →
+    (∀ (t : T), Eq.{u_4 + 1} (j (e (mk t))) (f (mk t))) → ∀ (a : A), Eq.{u_4 + 1} (j (e a)) (f a)
+'VasiuICM.additiveGeneratorFactorization' depends on axioms: [Quot.sound]
+VasiuICM.additiveGeneratorFactorization_injective.{u_1, u_2, u_3,
+  u_4} : ∀ (T : Type u_1) (A : Type u_2) (B : Type u_3) (C : Type u_4) [inst : AddCommGroup.{u_2} A]
+  [inst_1 : AddCommGroup.{u_3} B] [inst_2 : AddCommGroup.{u_4} C] (mk : T → A) (e : AddEquiv.{u_2, u_3} A B)
+  (j : AddMonoidHom.{u_3, u_4} B C) (f : AddMonoidHom.{u_2, u_4} A C),
+  Function.Surjective.{u_1 + 1, u_2 + 1} mk →
+    (∀ (t : T), Eq.{u_4 + 1} (j (e (mk t))) (f (mk t))) →
+      Function.Injective.{u_3 + 1, u_4 + 1} ⇑j → Function.Injective.{u_2 + 1, u_4 + 1} ⇑f
+'VasiuICM.additiveGeneratorFactorization_injective' depends on axioms: [Quot.sound]
+VasiuICM.additiveGeneratorFactorization_range.{u_1, u_2, u_3,
+  u_4} : ∀ (T : Type u_1) (A : Type u_2) (B : Type u_3) (C : Type u_4) [inst : AddCommGroup.{u_2} A]
+  [inst_1 : AddCommGroup.{u_3} B] [inst_2 : AddCommGroup.{u_4} C] (mk : T → A) (e : AddEquiv.{u_2, u_3} A B)
+  (j : AddMonoidHom.{u_3, u_4} B C) (f : AddMonoidHom.{u_2, u_4} A C),
+  Function.Surjective.{u_1 + 1, u_2 + 1} mk →
+    (∀ (t : T), Eq.{u_4 + 1} (j (e (mk t))) (f (mk t))) →
+      Eq.{u_4 + 1} (AddMonoidHom.range.{u_2, u_4} f) (AddMonoidHom.range.{u_3, u_4} j)
+'VasiuICM.additiveGeneratorFactorization_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 12.1ms
+	import 999ms
+	initialization 32.4ms
+	interpretation 106ms
+	linting 0.683ms
+	parsing 0.218ms

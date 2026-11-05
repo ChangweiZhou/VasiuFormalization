@@ -1,0 +1,33 @@
+import took 1.19s
+VasiuICM.ringHomTensorIdentityEquiv.{u_1,
+  u_2} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (h : RingHom.{u_1, u_1} R R) →
+      Eq.{u_1 + 1} h (RingHom.id.{u_1} R) →
+        (P : Type u_2) →
+          [inst_1 : AddCommGroup.{u_2} P] →
+            [inst_2 : Module.{u_1, u_2} R P] →
+              LinearEquiv.{u_1, u_1, max u_2 u_1, u_2} (RingHom.id.{u_1} R)
+                (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} R R h P) P
+'VasiuICM.ringHomTensorIdentityEquiv' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorIdentityEquiv_tmul.{u_1,
+  u_2} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (h : RingHom.{u_1, u_1} R R)
+  (hh : Eq.{u_1 + 1} h (RingHom.id.{u_1} R)) (P : Type u_2) [inst_1 : AddCommGroup.{u_2} P]
+  [inst_2 : Module.{u_1, u_2} R P] (r : R) (x : P),
+  Eq.{u_2 + 1}
+    ((VasiuICM.ringHomTensorIdentityEquiv.{u_1, u_2} R h hh P) (VasiuICM.ringHomTensorTmul.{u_1, u_1, u_2} R R h P r x))
+    (HSMul.hSMul.{u_1, u_2, u_2} r x)
+'VasiuICM.ringHomTensorIdentityEquiv_tmul' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorIdentityEquiv_injective.{u_1,
+  u_2} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (h : RingHom.{u_1, u_1} R R)
+  (hh : Eq.{u_1 + 1} h (RingHom.id.{u_1} R)) (P : Type u_2) [inst_1 : AddCommGroup.{u_2} P]
+  [inst_2 : Module.{u_1, u_2} R P],
+  Function.Injective.{max (u_1 + 1) (u_2 + 1), u_2 + 1} ⇑(VasiuICM.ringHomTensorIdentityEquiv.{u_1, u_2} R h hh P)
+'VasiuICM.ringHomTensorIdentityEquiv_injective' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 117ms
+	import 1.19s
+	initialization 29.2ms
+	interpretation 128ms
+	linting 0.849ms
+	parsing 0.269ms

@@ -1,0 +1,136 @@
+{
+  "review": "M1829 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T11:43:57.098408+00:00",
+  "verdict": "PASS for Actual theta Frobenius and divided compatibility",
+  "method": "Read-only 2 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPFrobeniusNilThetaOperators": {
+      "declarations": {
+        "wittCharPFrobeniusNilThetaLinearEquiv_frobenius": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFrobeniusNilThetaLinearEquiv_divided": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaOperators.lean": {
+          "sha256": "99ce8b9c94cc01a1cf14e1a2cce08a1023b6959bbc04afb5da9aee0c78066893",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaOperatorsIndependent.lean": {
+          "sha256": "34ac44f1fb8c8716aa0c46999824e4b4ab170ec1c51c69460fb1f488ea352122",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaOperatorsOriginalTypeConsumer.lean": {
+          "sha256": "419683b3c46153fb4127922d92f1cedc0ce06f4d54796268fc5396a8ce29c2bd",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaOperators.json",
+          "sha256": "c50026cf952c4692018a230a72a216f419e1a82b24aa66be46471fad8cf86600",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaOperators.log",
+              "sha256": "fbde7dae267d4bd7e991010c6702c49f456909160ba2cef860cb7997eb5b7e8e",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaOperators.lean",
+              "sha256": "99ce8b9c94cc01a1cf14e1a2cce08a1023b6959bbc04afb5da9aee0c78066893",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaOperators.olean",
+              "sha256": "2c82f815b2d5b132656a7ec2fd6a8c0e87b47fa58ba592ef429d4a705d45e09b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaZeroHead.olean",
+              "sha256": "a0fe34fcdd8e53e6f8fde922abfa1961470e228f780923e3e570434faca12341",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFullKernelMap.olean",
+              "sha256": "544727168b21b12f0607ab69bdd0ac91b724adf08b4c50f0aa77a976a9b1c5c5",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-nil-operators-independent-20261105T113936Z.json",
+          "sha256": "73ef56af887e8d854762b61000546df6a6b0f5942310261d2885f0d460cf1646",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-nil-operators-independent-20261105T113936Z.log",
+              "sha256": "142da0bccd0c5093bf54aa19c6b673dccb8d5a31c95a4550193be24f8342a623",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaOperatorsIndependent.lean",
+              "sha256": "34ac44f1fb8c8716aa0c46999824e4b4ab170ec1c51c69460fb1f488ea352122",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-nil-operators-consumer-20261105T113939Z.json",
+          "sha256": "90c9e0806b5a0489a8332639cf33127028943230fdae01ec5d96d410742d379e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-nil-operators-consumer-20261105T113939Z.log",
+              "sha256": "a921dbf5a20ed5772d59cd80fa1ae7a6b734bac96aefa9f7d3c8ebeac9db9136",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaOperatorsOriginalTypeConsumer.lean",
+              "sha256": "419683b3c46153fb4127922d92f1cedc0ce06f4d54796268fc5396a8ce29c2bd",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "contexts_and_native_CharP_proofs_identical": true,
+    "frobenius": "Literal W(theta)(F(z))=F(E(z)) from full Witt map Frobenius naturality and literal E forward-coe. Values are ambient Witt vectors, not claimed closed in a finite-support operator domain.",
+    "divided": "Input z is finite-support augmentation vector with explicit coeff0=0. Actual divided maps are on full constant kernels; target witness obtained from M1827 coefficient-zero iff. Existing full kernel map divided naturality proves equality, with only proof-irrelevant subtype witness conversion.",
+    "native_actions": "E uses source section action and target section action precomposed restricted sigma; full consumer signatures preserve both letI. Characteristic of both genuine Unitizations derived by existing characteristic theorem.",
+    "assumptions": "Original characteristic-p/perfect-residue/surjective residue and nilpotent residue bound, genuine X algebra/tower/commuting actions, explicit augmentation d/hd; two three-universe theorems.",
+    "exclusions": [
+      "No Frobenius/divided closure theorem for finite-support ideals",
+      "No blanket tail identity or removal of zero-head condition",
+      "No squarezero assumption or nilpotence conclusion",
+      "No Hodge/differential compatibility or geometric realization"
+    ]
+  }
+}

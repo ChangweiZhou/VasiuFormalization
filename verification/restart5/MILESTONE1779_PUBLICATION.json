@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T09:30:58.982953+00:00",
+  "status": "checked-local; generic coordinate Verschiebung linearization; post-publication cutoff",
+  "parent_milestone": 1778,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.IdealNormalVerschiebungLinearization"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/IdealNormalVerschiebungLinearization.lean",
+      "original_sha256": "5825fbd4220aa4cedc0b290be6feaf8e6f34abd7a398275dfbba7f2f86acb8a6"
+    },
+    {
+      "path": "verification/restart5/M1779_GENERIC_VERSCHIEBUNG_LINEARIZATION_REVIEW.json",
+      "original_sha256": "d604689070fac279c32937b9543a57b80198231c8c4028a7b031c828dd02b580"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1779.md",
+      "original_sha256": "23213bdf5b060d0a1108c4d8a835bb92c27d7db762d312b8103e74f582d84918"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalVerschiebungLinearization.json",
+      "original_sha256": "b1638185a7539269779e33305a157fed10168ed3da5d2840c649da1d6a06bc89"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.IdealNormalVerschiebungLinearization.log",
+      "original_sha256": "19677409ebabd226a33b967a9d57345ce8986f3ff03efab843f0ff41097cce67"
+    },
+    {
+      "path": "verification/restart5/checks/m1779-IdealNormalVerschiebungLinearization-Independent-20261105T092926Z.json",
+      "original_sha256": "b48fcbfe2deeae5cab59202302855bea4662b96c15183bbadbfd84ff7a509c95"
+    },
+    {
+      "path": "verification/restart5/checks/m1779-IdealNormalVerschiebungLinearization-Independent-20261105T092926Z.log",
+      "original_sha256": "f65db8135dec2757704090d8f2796c75f9eb8eaebf9ebd97005d67634cc357da"
+    },
+    {
+      "path": "verification/restart5/checks/m1779-IdealNormalVerschiebungLinearization-OriginalTypeConsumer-20261105T092930Z.json",
+      "original_sha256": "62610ed2097a56735b1f63677696811f7735a1ce1f30ccaa5bd6772d883ef2b5"
+    },
+    {
+      "path": "verification/restart5/checks/m1779-IdealNormalVerschiebungLinearization-OriginalTypeConsumer-20261105T092930Z.log",
+      "original_sha256": "17cb7aa172be3cc7f08044b1bb5b0ee497fa539ab7ea8b6c98c6d2456bc35373"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalVerschiebungLinearizationIndependent.lean",
+      "original_sha256": "951c7e336f93d92f5788ed52e57484e2a9cf5399bb78d45381563b666eb470fb"
+    },
+    {
+      "path": "verification/restart5/probes/IdealNormalVerschiebungLinearizationOriginalTypeConsumer.lean",
+      "original_sha256": "733e2b15c9437b6e852dbbfadfbbfe7b799057fa4d5a02b175dd8ab1a739146e"
+    }
+  ]
+}

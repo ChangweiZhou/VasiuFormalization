@@ -1,0 +1,89 @@
+import took 1.11s
+VasiuICM.nilpotentKernelQuotient.{u_1,
+  u_2} : (B : Type u_1) →
+  (C : Type u_2) →
+    [inst : CommRing.{u_1} B] →
+      [inst_1 : CommRing.{u_2} C] →
+        (g : RingHom.{u_1, u_2} B C) →
+          (n : Nat) →
+            RingHom.{u_1, u_1} B
+              (HasQuotient.Quotient.{u_1, u_1} B (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} g) n))
+'VasiuICM.nilpotentKernelQuotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.nilpotentKernelFactor.{u_1,
+  u_2} : (B : Type u_1) →
+  (C : Type u_2) →
+    [inst : CommRing.{u_1} B] →
+      [inst_1 : CommRing.{u_2} C] →
+        (g : RingHom.{u_1, u_2} B C) →
+          (n : Nat) →
+            LE.le.{0} 1 n →
+              RingHom.{u_1, u_2}
+                (HasQuotient.Quotient.{u_1, u_1} B (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} g) n))
+                C
+'VasiuICM.nilpotentKernelFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.nilpotentKernelFactor_comp.{u_1,
+  u_2} : ∀ (B : Type u_1) (C : Type u_2) [inst : CommRing.{u_1} B] [inst_1 : CommRing.{u_2} C]
+  (g : RingHom.{u_1, u_2} B C) (n : Nat) (hn : LE.le.{0} 1 n),
+  Eq.{max (u_1 + 1) (u_2 + 1)}
+    (RingHom.comp.{u_1, u_1, u_2} (VasiuICM.nilpotentKernelFactor.{u_1, u_2} B C g n hn)
+      (VasiuICM.nilpotentKernelQuotient.{u_1, u_2} B C g n))
+    g
+'VasiuICM.nilpotentKernelFactor_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.nilpotentKernelQuotient_surjective.{u_1,
+  u_2} : ∀ (B : Type u_1) (C : Type u_2) [inst : CommRing.{u_1} B] [inst_1 : CommRing.{u_2} C]
+  (g : RingHom.{u_1, u_2} B C) (n : Nat),
+  Function.Surjective.{u_1 + 1, u_1 + 1} ⇑(VasiuICM.nilpotentKernelQuotient.{u_1, u_2} B C g n)
+'VasiuICM.nilpotentKernelQuotient_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.nilpotentKernelQuotient_kernel.{u_1,
+  u_2} : ∀ (B : Type u_1) (C : Type u_2) [inst : CommRing.{u_1} B] [inst_1 : CommRing.{u_2} C]
+  (g : RingHom.{u_1, u_2} B C) (n : Nat),
+  Eq.{u_1 + 1} (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.nilpotentKernelQuotient.{u_1, u_2} B C g n))
+    (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} g) n)
+'VasiuICM.nilpotentKernelQuotient_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.nilpotentKernelQuotient_kernel_square_zero.{u_1,
+  u_2} : ∀ (B : Type u_1) (C : Type u_2) [inst : CommRing.{u_1} B] [inst_1 : CommRing.{u_2} C]
+  (g : RingHom.{u_1, u_2} B C) (n : Nat),
+  LE.le.{0} 1 n →
+    Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} g) (HAdd.hAdd.{0, 0, 0} n 1))
+        Bot.bot.{u_1} →
+      Eq.{u_1 + 1}
+        (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.nilpotentKernelQuotient.{u_1, u_2} B C g n)) 2)
+        Bot.bot.{u_1}
+'VasiuICM.nilpotentKernelQuotient_kernel_square_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.nilpotentKernelFactor_kernel.{u_1,
+  u_2} : ∀ (B : Type u_1) (C : Type u_2) [inst : CommRing.{u_1} B] [inst_1 : CommRing.{u_2} C]
+  (g : RingHom.{u_1, u_2} B C) (n : Nat) (hn : LE.le.{0} 1 n),
+  Eq.{u_1 + 1} (RingHom.ker.{u_1, u_2, max u_1 u_2} (VasiuICM.nilpotentKernelFactor.{u_1, u_2} B C g n hn))
+    (Ideal.map.{u_1, u_1, u_1} (VasiuICM.nilpotentKernelQuotient.{u_1, u_2} B C g n)
+      (RingHom.ker.{u_1, u_2, max u_1 u_2} g))
+'VasiuICM.nilpotentKernelFactor_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.nilpotentKernelFactor_kernel_pow.{u_1,
+  u_2} : ∀ (B : Type u_1) (C : Type u_2) [inst : CommRing.{u_1} B] [inst_1 : CommRing.{u_2} C]
+  (g : RingHom.{u_1, u_2} B C) (n : Nat) (hn : LE.le.{0} 1 n),
+  Eq.{u_1 + 1}
+    (HPow.hPow.{u_1, 0, u_1}
+      (RingHom.ker.{u_1, u_2, max u_1 u_2} (VasiuICM.nilpotentKernelFactor.{u_1, u_2} B C g n hn)) n)
+    Bot.bot.{u_1}
+'VasiuICM.nilpotentKernelFactor_kernel_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 42.1ms
+	attribute application 0.0548ms
+	compilation (IR) 0.452ms
+	compilation (LCNF base) 2.72ms
+	compilation (LCNF mono) 0.596ms
+	congr simp thm 0.221ms
+	elaboration 473ms
+	fix level params 0.479ms
+	import 1.11s
+	initialization 28.4ms
+	instantiate metavars 0.19ms
+	interpretation 167ms
+	let-to-have transformation 0.642ms
+	linting 4.95ms
+	parsing 2.77ms
+	process pre-definitions 5.43ms
+	share common exprs 0.855ms
+	simp 0.904ms
+	tactic execution 34.4ms
+	type checking 33.3ms
+	typeclass inference 145ms

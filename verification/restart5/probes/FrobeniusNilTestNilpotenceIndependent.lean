@@ -1,0 +1,12 @@
+import RequestProject.Reuse.FrobeniusNilTestNilpotence
+set_option pp.universes true
+#check @VasiuFrobeniusNilTest.theta_augmentation_map_le
+#print axioms VasiuFrobeniusNilTest.theta_augmentation_map_le
+#check @VasiuFrobeniusNilTest.augmentation_pow_eq_bot
+#print axioms VasiuFrobeniusNilTest.augmentation_pow_eq_bot
+#check @VasiuFrobeniusNilTest.augmentation_pow_succ_eq_bot
+#print axioms VasiuFrobeniusNilTest.augmentation_pow_succ_eq_bot
+#check @VasiuFrobeniusNilTest.augmentation_nilpotent
+#print axioms VasiuFrobeniusNilTest.augmentation_nilpotent
+#check @VasiuFrobeniusNilTest.nilObject
+#print axioms VasiuFrobeniusNilTest.nilObject

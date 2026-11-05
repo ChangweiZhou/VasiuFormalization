@@ -1,0 +1,204 @@
+{
+  "review": "M1693 independent read-only source and receipt review",
+  "reviewed_at_utc": "2026-11-05T01:14:30.648976+00:00",
+  "verdict": "PASS for normalized actual canonical additive composition",
+  "publication_status": "Private later work; publication cutoff remains M1686.",
+  "method": "Read source/probe/full consumer; compare five complete types and variable context; verify printed universes/axioms and three receipt source/log/binary/artifact/dependency hash chains. No compilation, global build, proof source edits or cap changes.",
+  "modules": {
+    "WittCharPOriginalCanonicalAdditiveComposition": {
+      "declarations": {
+        "wittCharPOriginalCanonicalCompositeAdditiveMap": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 9,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalCanonicalCompositeAdditiveMap_mk": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 9,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalCanonicalSequentialAdditiveMap": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 9,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalCanonicalSequentialAdditiveMap_mk": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 9,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalCanonicalAdditiveMap_comp": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 9,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalAdditiveComposition.lean": {
+          "sha256": "e2f97bc3f9addf59927d673758f4d2654b72515421b5a31731a0f783ec6549b5",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalAdditiveCompositionIndependent.lean": {
+          "sha256": "a014526059c891e42f596d60d58a37e0f408e7ab9580d59b423400ffd70d3312",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalAdditiveCompositionOriginalTypeConsumer.lean": {
+          "sha256": "db137093aee83f9cb8b8fd67d284e87732a0e5912f0c08aabc93d2e51bcd9b7c",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalCanonicalAdditiveComposition.json",
+          "sha256": "b6d94ff85918322e31009966ac14bfe3d0fb720e4bcf65863cc26f2fc5ab7193",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalCanonicalAdditiveComposition.log",
+              "sha256": "f42e6495dfcb84ff20b741f795e9bc8308060ac844b3e8f0f587e14fba99314a",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalAdditiveComposition.lean",
+              "sha256": "e2f97bc3f9addf59927d673758f4d2654b72515421b5a31731a0f783ec6549b5",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCanonicalAdditiveComposition.olean",
+              "sha256": "483a6cec4ffaa27b46b50ae502b6e41e83f7d3327b4d56f3c61fdf6ac51fd8ae",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCanonicalTestComposition.olean",
+              "sha256": "d670a343b4f1cb682522a9c10dc842451c24ccd8017d99cff84cc0352cd2213d",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCanonicalTestAdditiveMap.olean",
+              "sha256": "11ae4b41b9a6f9f47bcdad6e3db5a25d402f695d05d3b5ad9d5322fec517a1b3",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalNormalOperators.olean",
+              "sha256": "0fd2a3f24ab6dd1403a5632536e306387165d951a41b54fb440382fb11d4a51a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedHodgeTargetChange.olean",
+              "sha256": "dc43f99d89e7e03aae9be4d31a04599a15227584adc7bb5f66c1e29fe409daed",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/canonical-additive-composition-independent-20261105T010946Z.json",
+          "sha256": "0a45d2ed587d7a5c585ccca5a8ff8944c3c242726a2249a1728ce44935b47713",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/canonical-additive-composition-independent-20261105T010946Z.log",
+              "sha256": "35b0a772928662f8877810ef548f678a9c3cbc8eb74be800b4180e60789c6305",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalAdditiveCompositionIndependent.lean",
+              "sha256": "a014526059c891e42f596d60d58a37e0f408e7ab9580d59b423400ffd70d3312",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/canonical-additive-composition-consumer-20261105T010952Z.json",
+          "sha256": "79c7e32c70aa5cd44082781d4cba7a4d77bef3ad929a3c775d02da474edb94f8",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/canonical-additive-composition-consumer-20261105T010952Z.log",
+              "sha256": "70881f52d68158534733318b954afa40c27b806c3bc02bf8e20293a5fb4da8aa",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalAdditiveCompositionOriginalTypeConsumer.lean",
+              "sha256": "db137093aee83f9cb8b8fd67d284e87732a0e5912f0c08aabc93d2e51bcd9b7c",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "entire_variable_context_and_include_list_identical": true
+    }
+  },
+  "scope": {
+    "direct": "Actual M1689 map for composite test B to E normalized by simpa only [RingHom.comp_assoc]. Not defined as sequential composite.",
+    "sequential": "Actual composition of M1689 maps B to C and C to E, normalized by simpa only [RingHom.comp_assoc]. Not defined as direct map.",
+    "mk": "Direct mk yields class of direct canonical ambient map. Sequential mk yields class of sequential canonical ambient maps, avoiding premature dependent-type comparison. Both derive from actual M1689 mk theorem.",
+    "hom_equality": "AddMonoidHom.ext and quotient induction, explicit QuotientAddGroup.mk prime representative form, both mk formulas, then congrArg and M1692 actual ambient composition prove sequential=direct.",
+    "normalization": "Accepted equality is between explicitly typed normalized actual maps; normalization bridges reside in their definitions. No supplied map equality, coordinates, U, operators, or compatibility squares.",
+    "native_instances": "Complete source/consumer statements retain original quotient-module let and all sixteen written native tensor instances, covering B,C and both E parenthesizations, plus canonical opB/opE lets. Unused C lets are eliminated from direct exported types.",
+    "assumptions": [
+      "Prime p including 2; characteristic-p base/test rings and perfect characteristic-p residue fields",
+      "A,B,E residue surjectivity and nilpotent-kernel bounds",
+      "Compatible adjacent base/residue squares hft,hgs,hrv",
+      "Original finite/projective P, Q containing source ideal times P, original semilinear D/F with hact and span(range D)=top",
+      "P/Q projective over source frame modulo ideal using original quotient action",
+      "Sequential maps/mk and final equality additionally require midpoint hC,L,hL; direct map/mk omit these unused midpoint surjectivity/nilpotence arguments but retain C,m,rhoC and residue factorization data"
+    ],
+    "not_proved": [
+      "General mixed-characteristic result",
+      "Quotient module action, tensor-cokernel commutation or general base-change isomorphism",
+      "Representability, group/p-divisible realization, geometric descent, purity or full Vasiu endpoint"
+    ]
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "preserved_historical_candidates": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalAdditiveCompositionRewriteFailure.lean",
+      "sha256": "e37104ab6acfde3dee7948d6dbea78df13f1a2dc49e4cb5bccd55961bca799bf"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalAdditiveCompositionTypeFailure.lean",
+      "sha256": "0512bf2148f2062f701cb047e161fed72a004c6c336aa4863ecabf49836de759"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalAdditiveCompositionParameterFailure.lean",
+      "sha256": "385db8c272cb99f52e913eb5172855433e32ad5637ece4ca7b87c04e75fd3924"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalAdditiveCompositionSequentialMkTimeout.lean",
+      "sha256": "857149a867fcb5a2b66a64828d28367b4180ac2435a3b8c899887e31f86d0de1"
+    }
+  ],
+  "printed_midpoint_assumptions": "Printed direct map/mk types omit hC,L,hL. Printed sequential definition retains anonymous rhoC surjectivity and ker(rhoC)^L=bottom arrows and grouped (N M L : Nat); sequential mk/final equality retain these requirements too. Binder names may be erased in printing, so absence of a named binder is not absence of its hypothesis."
+}

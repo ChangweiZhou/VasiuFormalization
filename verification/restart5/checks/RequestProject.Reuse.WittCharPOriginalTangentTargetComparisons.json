@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPOriginalTangentTargetComparisons",
+  "start_utc": "2026-11-05T06:06:08.376553+00:00",
+  "source_sha256": "367b9662d5ad97a9e24eb349a5d8bbdfc98408da4e09d6faaa8604969278c464",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalTangentTargetComparisons.olean",
+    "RequestProject/Reuse/WittCharPOriginalTangentTargetComparisons.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.TensorTargetDirectSumUnit": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/TensorTargetDirectSumUnit.olean",
+        "bytes": 130064,
+        "sha256": "e640827b77687fe2770de2aa0b39674efb521d4a827e77900319fc856293a824"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalTangentModule": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalTangentModule.olean",
+        "bytes": 362896,
+        "sha256": "eec78ca63962cfb67915edf951db481f932701067d6cf0b3eea90dde1559cfa7"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T06:06:16.401370+00:00",
+  "log_sha256": "08329635d244623bbb0b2d682e05dcb565728e704d0bf465a495e5affd45dd53",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalTangentTargetComparisons.olean",
+      "bytes": 196520,
+      "sha256": "03f8286e0e0768401558970e709489c64721647811bc5e9c0b0be581a6fcb433"
+    }
+  ]
+}

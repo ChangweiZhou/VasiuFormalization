@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPUnitizationCokernelBoundNaturality
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationCokernelBoundEquiv_natural
+#print axioms VasiuICM.wittCharPUnitizationCokernelBoundEquiv_natural

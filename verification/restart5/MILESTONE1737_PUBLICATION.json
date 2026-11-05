@@ -1,0 +1,131 @@
+{
+  "created_at_utc": "2026-11-05T05:45:56.860995+00:00",
+  "status": "checked-local; actual square-zero tangent generators; post-publication cutoff",
+  "parent_milestone": 1736,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPUnitizationSquareZeroTangent",
+    "RequestProject.Reuse.TensorQuotientAddHomExt",
+    "RequestProject.Reuse.WittCharPUnitizationTangentGenerators"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/TensorQuotientAddHomExt.lean",
+      "original_sha256": "668aafd529a115f1746e6f9c2a57d860c8eff33c5048045664304b5fd4fe899d"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationSquareZeroTangent.lean",
+      "original_sha256": "387a8ffa0c863d32bbd9982c1e97750cb00aad8c1506f90019e3462d41dd3a7c"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationTangentGenerators.lean",
+      "original_sha256": "47f9dfedc49bcb8ef7d0ba4a7ddd86b0f829dfb8158befd3c33534bd8b0dbd54"
+    },
+    {
+      "path": "verification/restart5/M1737_ACTUAL_SQUAREZERO_TANGENT_GENERATORS_REVIEW.json",
+      "original_sha256": "aff84fa764e73d2f3f847928b93d326f938b91206776f2645a19224077e355b2"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1737.md",
+      "original_sha256": "4af74d5e25c1ea3e619997726def459f844a5f89bf71328c2e75e6840bd01c46"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.TensorQuotientAddHomExt.json",
+      "original_sha256": "24b5c2e7eb48dd9b1784e364cfa773bfa65732ebde2eb16aa4cb622df469fcf8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.TensorQuotientAddHomExt.log",
+      "original_sha256": "09f3eb1a659e9fbc79a199f4526cf5a978f22d2fcc8c4dcb94fed40335559030"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationSquareZeroTangent.json",
+      "original_sha256": "16f7f7d437030a3fff6033e8d059b6f7ba861480ac5d1d5d278c329b09f39669"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationSquareZeroTangent.log",
+      "original_sha256": "6de29bbf4ea7fb1c7e6c620352a127cac357de5d62af490a1525470bad221c3f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationTangentGenerators.json",
+      "original_sha256": "4f15e49e9980c0a5abea097611e6dc2832465a74465ea3266e6a15e4281b17da"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationTangentGenerators.log",
+      "original_sha256": "dc050c547c4d0085232edbd5ab347695a59b9ae1f9b040cbb958bf77f76065ef"
+    },
+    {
+      "path": "verification/restart5/checks/m1737-TensorQuotientAddHomExt-Independent-20261105T054424Z.json",
+      "original_sha256": "19c269ca218e8be0ec4ee3745f313ac55330c19d8c7d78a20e72b7853577cd70"
+    },
+    {
+      "path": "verification/restart5/checks/m1737-TensorQuotientAddHomExt-Independent-20261105T054424Z.log",
+      "original_sha256": "f35345d8f976ccccec5cbd99e842169cf2b6271335332e29743e4f5e1cb42943"
+    },
+    {
+      "path": "verification/restart5/checks/m1737-TensorQuotientAddHomExt-OriginalTypeConsumer-20261105T054425Z.json",
+      "original_sha256": "9b5bcaf085d08867cb1f574618c4531263b439ad4e7a11f4b66017270bd6800b"
+    },
+    {
+      "path": "verification/restart5/checks/m1737-TensorQuotientAddHomExt-OriginalTypeConsumer-20261105T054425Z.log",
+      "original_sha256": "b6ab534ba7a4b80e7602cb34ee958acb726da5b858fa3adf4b9caac5076cd3a1"
+    },
+    {
+      "path": "verification/restart5/checks/m1737-WittCharPUnitizationSquareZeroTangent-Independent-20261105T054410Z.json",
+      "original_sha256": "9c5c3cf80cbe9cbe0992452f91a32e86d46c9a2de0ca6e9b809af2903360c45b"
+    },
+    {
+      "path": "verification/restart5/checks/m1737-WittCharPUnitizationSquareZeroTangent-Independent-20261105T054410Z.log",
+      "original_sha256": "cbb19200904b024d8436bfe03d6ae8d5e5fe4a1fab8994601e21f9316bb44739"
+    },
+    {
+      "path": "verification/restart5/checks/m1737-WittCharPUnitizationSquareZeroTangent-OriginalTypeConsumer-20261105T054415Z.json",
+      "original_sha256": "a82736f0415c00755e34d16160835077a565ce3f58dc1e5bb289fa1b6b8025a8"
+    },
+    {
+      "path": "verification/restart5/checks/m1737-WittCharPUnitizationSquareZeroTangent-OriginalTypeConsumer-20261105T054415Z.log",
+      "original_sha256": "605af5a6dd88de1026f7b2e7e5ccc1bc0c4f0f0f7f91b3be3d1883861c71cae9"
+    },
+    {
+      "path": "verification/restart5/checks/m1737-WittCharPUnitizationTangentGenerators-Independent-20261105T054427Z.json",
+      "original_sha256": "6559c06a8409c16368aaf8bbca3fe77e917914b7668f125f0865468a307bc150"
+    },
+    {
+      "path": "verification/restart5/checks/m1737-WittCharPUnitizationTangentGenerators-Independent-20261105T054427Z.log",
+      "original_sha256": "f4f768e1e1d81e9ddb3b09fc3f77cc2b708a01aff073de7565a4a5884aada491"
+    },
+    {
+      "path": "verification/restart5/checks/m1737-WittCharPUnitizationTangentGenerators-OriginalTypeConsumer-20261105T054431Z.json",
+      "original_sha256": "dba0bf61a704599054e16d8b21379f74ecb8efd835e5979e53bf3aa92fc85344"
+    },
+    {
+      "path": "verification/restart5/checks/m1737-WittCharPUnitizationTangentGenerators-OriginalTypeConsumer-20261105T054431Z.log",
+      "original_sha256": "d7255d2af448bee373784b179982c72978b1b51baaa8c01d4a915ed2be0aab17"
+    },
+    {
+      "path": "verification/restart5/probes/TensorQuotientAddHomExtIndependent.lean",
+      "original_sha256": "dae8d939a736b150ee22637fd0a9932004f7388ca0043a8b67a33a02f760cde5"
+    },
+    {
+      "path": "verification/restart5/probes/TensorQuotientAddHomExtOriginalTypeConsumer.lean",
+      "original_sha256": "7f03cfef148d03f80cc98053e3fd1b9b0ab1b51239a3147e43a88b02a6823c58"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationSquareZeroTangentIndependent.lean",
+      "original_sha256": "f0eae4e6ee08b3b9ae41b437a1e27c5c3925ff8c2ebd26e9f00fc05a7abe1a4f"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationSquareZeroTangentOriginalTypeConsumer.lean",
+      "original_sha256": "c2c3b430724d347db2a449a601f6df54cad82e867b655705c2985e4f75e6d24e"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationTangentGeneratorsIndependent.lean",
+      "original_sha256": "46638c0d60370c23e4b8c6eac2fa092431517817e2a616cf6b8f9f4aaa20135f"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationTangentGeneratorsOriginalTypeConsumer.lean",
+      "original_sha256": "e932274c6d04639da0ba1bbe84094e6270dce3cbccb7297d6c85eebf7781293d"
+    }
+  ]
+}

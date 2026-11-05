@@ -1,0 +1,4 @@
+import RequestProject.Reuse.SplitRingRelativeHodgeInduction
+set_option pp.universes true
+#check @VasiuICM.splitRingRelativeHodge_induction
+#print axioms VasiuICM.splitRingRelativeHodge_induction

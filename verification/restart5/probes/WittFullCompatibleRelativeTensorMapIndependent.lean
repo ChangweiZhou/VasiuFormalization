@@ -1,0 +1,12 @@
+import RequestProject.Reuse.WittFullCompatibleRelativeTensorMap
+set_option pp.universes true
+#check @VasiuICM.wittCompatibleRelative_kernel_map_le
+#print axioms VasiuICM.wittCompatibleRelative_kernel_map_le
+#check @VasiuICM.wittFullCompatibleRelativeCoefficientMap
+#print axioms VasiuICM.wittFullCompatibleRelativeCoefficientMap
+#check @VasiuICM.wittFullCompatibleRelativeCoefficientMap_coe
+#print axioms VasiuICM.wittFullCompatibleRelativeCoefficientMap_coe
+#check @VasiuICM.wittFullCompatibleRelativeTensorMap
+#print axioms VasiuICM.wittFullCompatibleRelativeTensorMap
+#check @VasiuICM.wittFullCompatibleRelativeTensorMap_tmul
+#print axioms VasiuICM.wittFullCompatibleRelativeTensorMap_tmul

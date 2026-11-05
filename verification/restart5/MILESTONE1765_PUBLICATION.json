@@ -1,0 +1,131 @@
+{
+  "created_at_utc": "2026-11-05T08:11:16.327243+00:00",
+  "status": "checked-local; actual full-test comparison squares; post-publication cutoff",
+  "parent_milestone": 1764,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPFullTestComparisonMapsExists",
+    "RequestProject.Reuse.WittCharPFullTestComparisonMaps",
+    "RequestProject.Reuse.WittCharPFullTestComparisonSquares"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPFullTestComparisonMaps.lean",
+      "original_sha256": "9a8262280474730eb5b892fc61c42b2cab4fcdfec66d420ea03ebbd107d89ab7"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPFullTestComparisonMapsExists.lean",
+      "original_sha256": "feda791f82753f96a5bc118d6cbbe22e476fa14caeb6851290e9251081af062b"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPFullTestComparisonSquares.lean",
+      "original_sha256": "3128fa8c961fd05628364850810671827bfb2a7d0abe630a424a4043a3e5460c"
+    },
+    {
+      "path": "verification/restart5/M1765_ACTUAL_FULL_TEST_COMPARISON_SQUARES_REVIEW.json",
+      "original_sha256": "b9b197baf391d23c1077b7e7873a6d57d9c0c05ce73ed42261427572ac820ac9"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1765.md",
+      "original_sha256": "c0c99e876005f671db29b7786b9122497fb1dee5849aa84addbcb60de295d38b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullTestComparisonMaps.json",
+      "original_sha256": "55e643fc9d8f19b08756a30cc870a0383c4c34255c2b716d431a28bfdf5aa544"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullTestComparisonMaps.log",
+      "original_sha256": "113f98653289119c8f393f1ccb1d2f93b22cdb6046e49789fa088dfe1f4cc997"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullTestComparisonMapsExists.json",
+      "original_sha256": "9e2d97cb610439d69b32c61a251eea58384cc098e61dae9187830d0f7c624747"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullTestComparisonMapsExists.log",
+      "original_sha256": "68a119a98f2b8cc9c113d80c235efefd34bff8ff5d410b68b5594c139c004718"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullTestComparisonSquares.json",
+      "original_sha256": "ba54d7a1c2d91fe7b49f3e486b154f950514bf5a011633030a4cf3160216d72a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullTestComparisonSquares.log",
+      "original_sha256": "70b8c5efc88d3e7300bd4603f38e64f7425c3a72e941398f6228c2fc57ad6fab"
+    },
+    {
+      "path": "verification/restart5/checks/m1765-WittCharPFullTestComparisonMaps-Independent-20261105T080625Z.json",
+      "original_sha256": "52ab98710ba922a07527f511e4dbe8973b3c28a3e14c2632be45e10cfb96cc5b"
+    },
+    {
+      "path": "verification/restart5/checks/m1765-WittCharPFullTestComparisonMaps-Independent-20261105T080625Z.log",
+      "original_sha256": "62c242f0d25a0bb946ac8389d5fbd0168a02bbd6ae54bec39a44308c50524606"
+    },
+    {
+      "path": "verification/restart5/checks/m1765-WittCharPFullTestComparisonMaps-OriginalTypeConsumer-20261105T080629Z.json",
+      "original_sha256": "ca951ccc2e87fe4b736b0c3aedf5e6a2af8f3f1b4d5d0766c229cd1026fd0eec"
+    },
+    {
+      "path": "verification/restart5/checks/m1765-WittCharPFullTestComparisonMaps-OriginalTypeConsumer-20261105T080629Z.log",
+      "original_sha256": "f18a77bf4f451c13130881c09919b3bc88c0c7bb79929faf2c3af2d9e40917ed"
+    },
+    {
+      "path": "verification/restart5/checks/m1765-WittCharPFullTestComparisonMapsExists-Independent-20261105T080618Z.json",
+      "original_sha256": "dda8c208e23f61bf5cabfef9553ed96d1c6190544ea5c7e515b2d56457a7a2e7"
+    },
+    {
+      "path": "verification/restart5/checks/m1765-WittCharPFullTestComparisonMapsExists-Independent-20261105T080618Z.log",
+      "original_sha256": "c4881551092d33a1c8a8b9da5bda1a1272abf15f9de3f27a6752a466ef426b34"
+    },
+    {
+      "path": "verification/restart5/checks/m1765-WittCharPFullTestComparisonMapsExists-OriginalTypeConsumer-20261105T080620Z.json",
+      "original_sha256": "6fb7db9526b895e141325cf43d17931d452a9de318b35cb9dfffcbe82a5f9769"
+    },
+    {
+      "path": "verification/restart5/checks/m1765-WittCharPFullTestComparisonMapsExists-OriginalTypeConsumer-20261105T080620Z.log",
+      "original_sha256": "68f9f9b9d337494fdbcc477ab3c026fcbd4f98492750d284d0eb17cd054ed69d"
+    },
+    {
+      "path": "verification/restart5/checks/m1765-WittCharPFullTestComparisonSquares-Independent-20261105T080636Z.json",
+      "original_sha256": "644dfa74202e9e91ffe68fd4b3db41695f3a1dda5e3144208d873580621feabd"
+    },
+    {
+      "path": "verification/restart5/checks/m1765-WittCharPFullTestComparisonSquares-Independent-20261105T080636Z.log",
+      "original_sha256": "7da93c91fbefe3eef3a21897dcef2082c706a280b4be19973d66cbf8ab563627"
+    },
+    {
+      "path": "verification/restart5/checks/m1765-WittCharPFullTestComparisonSquares-OriginalTypeConsumer-20261105T080638Z.json",
+      "original_sha256": "b53738be1fb0d5944f446f4791f836c99bca83017d0673842f7960775a9e607d"
+    },
+    {
+      "path": "verification/restart5/checks/m1765-WittCharPFullTestComparisonSquares-OriginalTypeConsumer-20261105T080638Z.log",
+      "original_sha256": "79950be97ed962931d5e0d891805eb263ca89a4ff131eff5ad61d240287cd05b"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullTestComparisonMapsExistsIndependent.lean",
+      "original_sha256": "fa1e11ee410e15bb67ffcbca02cf6cee7c9d2eff46da5450477c7d1cc62fa6f4"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullTestComparisonMapsExistsOriginalTypeConsumer.lean",
+      "original_sha256": "138c227da0a4600d29afb1c869533f32c4bbe627dc2ec3193a39d43a0f272a0b"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullTestComparisonMapsIndependent.lean",
+      "original_sha256": "158b015e3d337b837af0a0e0cec51757c8271b210eed874fb849c38d925971c6"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullTestComparisonMapsOriginalTypeConsumer.lean",
+      "original_sha256": "ac22dc2e5004b33a873ac99318505eae5c3bfb982e72ecb9e48acf6e21a5f867"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullTestComparisonSquaresIndependent.lean",
+      "original_sha256": "81b7fd5f20898b238f5c3b18ffffa8baeaf9e33bdb41bb83cd7ab2d7d4a649dc"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullTestComparisonSquaresOriginalTypeConsumer.lean",
+      "original_sha256": "f73651511d50bd2e68f6c9146fef5f62a670344b482c6df86f800a0240279a72"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+import took 1.57s
+.olean serialization took 21.8s
+typeclass inference of CoeFun took 699ms
+tactic execution of Lean.Parser.Tactic.refine took 205ms
+tactic execution of Lean.Parser.Tactic.refine took 126ms
+tactic execution of Lean.Parser.Tactic.refine took 128ms
+tactic execution of Lean.Parser.Tactic.refine took 129ms
+typeclass inference of AddGroup took 245ms
+typeclass inference of AddGroup took 104ms
+typeclass inference of AddGroup took 249ms
+typeclass inference of AddGroup took 118ms
+typeclass inference of CoeFun took 440ms
+typeclass inference of AddCommGroup took 264ms
+typeclass inference of AddCommGroup took 376ms
+typeclass inference of AddCommGroup took 400ms
+typeclass inference of AddCommGroup took 306ms
+typeclass inference of AddGroup took 238ms
+typeclass inference of AddGroup took 120ms
+typeclass inference of AddGroup took 243ms
+typeclass inference of AddGroup took 119ms
+typeclass inference of AddSubgroup.Normal took 254ms
+tactic execution of Lean.Parser.Tactic.exact took 1.69s
+type checking took 1.3s
+elaboration took 1.05s
+typeclass inference of AddGroup took 345ms
+typeclass inference of AddGroup took 290ms
+typeclass inference of AddGroup took 387ms
+typeclass inference of AddGroup took 350ms
+typeclass inference of AddZeroClass took 387ms
+typeclass inference of AddZeroClass took 427ms
+tactic execution of Lean.Parser.Tactic.refine took 209ms
+tactic execution of Lean.Parser.Tactic.refine took 126ms
+tactic execution of Lean.Parser.Tactic.refine took 128ms
+tactic execution of Lean.Parser.Tactic.refine took 131ms
+typeclass inference of AddGroup took 263ms
+typeclass inference of AddGroup took 123ms
+typeclass inference of AddGroup took 277ms
+typeclass inference of AddGroup took 117ms
+typeclass inference of CoeFun took 456ms
+typeclass inference of AddCommGroup took 333ms
+typeclass inference of AddCommGroup took 118ms
+typeclass inference of AddCommGroup took 115ms
+typeclass inference of AddCommGroup took 424ms
+typeclass inference of AddCommGroup took 105ms
+typeclass inference of AddCommGroup took 469ms
+typeclass inference of AddCommGroup took 355ms
+typeclass inference of AddGroup took 252ms
+typeclass inference of AddGroup took 125ms
+typeclass inference of AddGroup took 261ms
+typeclass inference of AddGroup took 126ms
+typeclass inference of AddSubgroup.Normal took 258ms
+tactic execution of Lean.Parser.Tactic.refine took 1.25s
+tactic execution of Lean.Parser.Tactic.refine took 220ms
+tactic execution of Lean.Parser.Tactic.refine took 243ms
+tactic execution of Lean.Parser.Tactic.exact took 1.06s
+type checking took 1.89s
+elaboration took 1.27s
+typeclass inference of CoeFun took 788ms
+tactic execution of Lean.Parser.Tactic.refine took 193ms
+tactic execution of Lean.Parser.Tactic.refine took 126ms
+tactic execution of Lean.Parser.Tactic.refine took 133ms
+tactic execution of Lean.Parser.Tactic.refine took 133ms
+tactic execution of Lean.Parser.Tactic.apply took 369ms
+tactic execution of Lean.Parser.Tactic.exact took 214ms
+type checking took 692ms
+elaboration took 937ms
+typeclass inference of CoeFun took 790ms
+typeclass inference of AddGroup took 322ms
+typeclass inference of AddGroup took 269ms
+typeclass inference of AddCommGroup took 111ms
+typeclass inference of AddCommGroup took 102ms
+typeclass inference of AddGroup took 423ms
+typeclass inference of AddGroup took 383ms
+typeclass inference of AddZeroClass took 415ms
+typeclass inference of AddZeroClass took 458ms
+typeclass inference of CoeFun took 695ms
+tactic execution of Lean.Parser.Tactic.refine took 200ms
+tactic execution of Lean.Parser.Tactic.refine took 128ms
+tactic execution of Lean.Parser.Tactic.refine took 129ms
+tactic execution of Lean.Parser.Tactic.refine took 128ms
+type checking took 1.12s
+elaboration took 1.41s
+cumulative profiling times:
+	.olean serialization 21.8s
+	attribute application 1.96ms
+	elaboration 4.85s
+	fix level params 10.6ms
+	import 1.57s
+	initialization 30.6ms
+	instantiate metavars 33.3ms
+	interpretation 427ms
+	let-to-have transformation 1.63ms
+	linting 22.9ms
+	parsing 41.9ms
+	process pre-definitions 13.4ms
+	share common exprs 29.3ms
+	tactic execution 7.55s
+	type checking 5.03s
+	typeclass inference 28.1s

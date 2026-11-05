@@ -1,0 +1,25 @@
+import took 1.69s
+.olean serialization took 114ms
+typeclass inference of LinearMap.CompatibleSMul took 145ms
+typeclass inference of LinearMap.CompatibleSMul took 144ms
+typeclass inference of LinearMap.CompatibleSMul took 156ms
+typeclass inference of LinearMap.CompatibleSMul took 185ms
+tactic execution of Lean.Parser.Tactic.exact took 122ms
+cumulative profiling times:
+	.olean serialization 114ms
+	attribute application 0.0594ms
+	compilation (LCNF base) 5.41ms
+	elaboration 286ms
+	fix level params 1.05ms
+	import 1.69s
+	initialization 36.9ms
+	instantiate metavars 2.12ms
+	interpretation 218ms
+	let-to-have transformation 36ms
+	linting 7.01ms
+	parsing 11ms
+	process pre-definitions 14.9ms
+	share common exprs 2.78ms
+	tactic execution 455ms
+	type checking 233ms
+	typeclass inference 4.93s

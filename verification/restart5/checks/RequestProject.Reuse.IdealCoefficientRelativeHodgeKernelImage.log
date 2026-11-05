@@ -1,0 +1,64 @@
+import took 1.31s
+.olean serialization took 155ms
+typeclass inference of CoeFun took 116ms
+typeclass inference of CoeFun took 117ms
+typeclass inference of ZeroHomClass took 119ms
+typeclass inference of ZeroHomClass took 114ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 140ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 114ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 143ms
+type checking took 160ms
+elaboration took 240ms
+VasiuICM.idealCoefficientRelativeHodgeMap_kernel_image.{u_1, u_2, u_3, u_4, u_5,
+  u_6} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (l : Type u_4) (n : Type u_5) [inst_1 : Fintype.{u_4} l]
+  [inst_2 : Fintype.{u_5} n] (P : Type u_6) [inst_3 : AddCommGroup.{u_6} P] [inst_4 : Module.{u_1, u_6} R P]
+  (e :
+    LinearEquiv.{u_1, u_1, max (max u_5 u_1) u_4 u_1, u_6} (RingHom.id.{u_1} R)
+      (Prod.{max u_4 u_1, max u_5 u_1} (l → R) (n → R)) P)
+  (S : Type u_2) (T : Type u_3) [inst_5 : CommRing.{u_2} S] [inst_6 : CommRing.{u_3} T] (f : RingHom.{u_1, u_2} R S)
+  (g : RingHom.{u_2, u_3} S T) (h : RingHom.{u_1, u_3} R T) (hgf : ∀ (r : R), Eq.{u_3 + 1} (g (f r)) (h r))
+  (K J : Ideal.{u_2} S) (KT JT : Ideal.{u_3} T) (hK : LE.le.{u_2} K (Ideal.comap.{u_2, u_3, max u_2 u_3} g KT))
+  (hJ : LE.le.{u_2} J (Ideal.comap.{u_2, u_3, max u_2 u_3} g JT)) (I : Ideal.{u_1} R) (Q : Submodule.{u_1, u_6} R P)
+  (hQ :
+    Eq.{max (max (u_4 + 1) (u_5 + 1)) (u_1 + 1)} (Submodule.comap.{u_1, u_1, max (max u_4 u_5) u_1, u_6} (↑e) Q)
+      (LinearMap.range.{u_1, u_1, max (max u_4 u_5) u_1, max (max u_4 u_5) u_1}
+        (VasiuICM.idealNormalInclusion.{u_1, u_4, u_5} R I l n)))
+  (hIJ : LE.le.{u_1} I (Ideal.comap.{u_1, u_2, max u_1 u_2} f J))
+  (hIJT : LE.le.{u_1} I (Ideal.comap.{u_1, u_3, max u_1 u_3} h JT))
+  (x :
+    ↥(VasiuICM.ringHomTensorRelativeHodge.{u_1, u_2, u_6, max u_6 u_2} R S f P (TensorProduct.{u_1, u_2, u_6} R (↥K) P)
+        (LinearMap.range.{u_2, u_2, max u_6 u_2, max u_6 u_2}
+            (VasiuICM.ringHomTensorMap.{u_1, u_2, u_6, u_6} R S f (↥Q) P (Submodule.subtype.{u_1, u_6} Q)) ⊔
+          HSMul.hSMul.{u_2, max u_6 u_2, max u_6 u_2} J Top.top.{max u_6 u_2})
+        (VasiuICM.idealCoefficientTensorInclusion.{u_1, u_2, u_6} R P S f K))),
+  Iff
+    (Eq.{max (u_6 + 1) (u_3 + 1)}
+      ((VasiuICM.idealCoefficientRelativeHodgeMap.{u_1, u_2, u_3, u_4, u_5, u_6} R l n P e S T f g h hgf K J KT JT hK hJ
+          I Q hQ hIJ hIJT)
+        x)
+      0)
+    (∃ y,
+      Eq.{max (u_6 + 1) (u_2 + 1)}
+        ((VasiuICM.idealCoefficientRelativeHodgeMap.{u_1, u_2, u_2, u_4, u_5, u_6} R l n P e S S f (RingHom.id.{u_2} S)
+            f ⋯ (K ⊓ RingHom.ker.{u_2, u_3, max u_2 u_3} g) J K J ⋯ ⋯ I Q hQ hIJ hIJ)
+          y)
+        x)
+'VasiuICM.idealCoefficientRelativeHodgeMap_kernel_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 219ms
+cumulative profiling times:
+	.olean serialization 155ms
+	attribute application 0.0136ms
+	elaboration 472ms
+	fix level params 2.35ms
+	import 1.31s
+	initialization 60.2ms
+	instantiate metavars 54ms
+	interpretation 205ms
+	let-to-have transformation 0.125ms
+	linting 4.32ms
+	parsing 5.11ms
+	process pre-definitions 2.98ms
+	share common exprs 9.11ms
+	tactic execution 787ms
+	type checking 160ms
+	typeclass inference 2.03s

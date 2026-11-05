@@ -1,0 +1,35 @@
+import took 1.58s
+.olean serialization took 14.1s
+typeclass inference of AddCommMonoid took 132ms
+typeclass inference of AddZero took 163ms
+tactic execution of Lean.Parser.Tactic.exact took 112ms
+type checking took 161ms
+elaboration took 498ms
+typeclass inference of AddCommMonoid took 141ms
+typeclass inference of CoeFun took 106ms
+tactic execution of Lean.Parser.Tactic.exact took 179ms
+type checking took 183ms
+elaboration took 1.49s
+typeclass inference of CoeFun took 121ms
+typeclass inference of CoeFun took 191ms
+typeclass inference of CoeFun took 246ms
+type checking took 359ms
+elaboration took 739ms
+cumulative profiling times:
+	.olean serialization 14.1s
+	attribute application 0.0472ms
+	compilation (LCNF base) 7.54ms
+	elaboration 2.78s
+	fix level params 4.1ms
+	import 1.58s
+	initialization 31.1ms
+	instantiate metavars 39.7ms
+	interpretation 463ms
+	let-to-have transformation 0.977ms
+	linting 25.6ms
+	parsing 51.5ms
+	process pre-definitions 47.9ms
+	share common exprs 14.4ms
+	tactic execution 1.21s
+	type checking 779ms
+	typeclass inference 16.7s

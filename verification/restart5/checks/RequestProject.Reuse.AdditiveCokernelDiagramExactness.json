@@ -1,0 +1,150 @@
+{
+  "module": "RequestProject.Reuse.AdditiveCokernelDiagramExactness",
+  "start_utc": "2026-11-05T03:02:23.627557+00:00",
+  "source_sha256": "23f68f3eb0db09d481f17c62e577a8907d8ebd809c36ee83714460e33d7b770f",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AdditiveCokernelDiagramExactness.olean",
+    "RequestProject/Reuse/AdditiveCokernelDiagramExactness.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.GroupTheory.QuotientGroup.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/QuotientGroup/Basic.ilean",
+        "bytes": 54758,
+        "sha256": "f154a136fc9f6b130866c684797a59866d2eede00e7c283169c8720d13af7554"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/QuotientGroup/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "f628aff262b56dc5d8c171d69580bea08616cd593632d0e540fd8cd1104c3b9a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/QuotientGroup/Basic.ir",
+        "bytes": 52152,
+        "sha256": "081d04ab00a8d695a551eee597c6c29cddb3f0d8874d0761baf5f0f05d7f661a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/QuotientGroup/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "93b475f80851758bd46450e7287c6af7ff1e0f5c9509a50ae246ec31b098169e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/QuotientGroup/Basic.olean",
+        "bytes": 855064,
+        "sha256": "4ce537a36c156f927238f0b75a9112f6cda8b4f59b5ad823f98523fc4d9daab4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/QuotientGroup/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "1606191bc70e7cdad52cfc1d64419271d9301a4180e0bfa8240fe832a5cf8563"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/QuotientGroup/Basic.olean.private",
+        "bytes": 764704,
+        "sha256": "3e3bbc765cd3130c2b46fe07b74082bbfb7d88ebfdf92d3cf91a15d2b077ea62"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/QuotientGroup/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "a02122691ca7cf646eb9485d56c5f6f7cef7acd81b42e8952541a727ef681fef"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/QuotientGroup/Basic.olean.server",
+        "bytes": 31216,
+        "sha256": "59f0398f5e58bd289cad5bec7919d8995ac2f415ae0fd2118c3d8960a94cbf6c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/QuotientGroup/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "534896290cb25d77854b3163d5f9a814c1ca2d4affb78388a690f0b64303b408"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/GroupTheory/QuotientGroup/Basic.trace",
+        "bytes": 247,
+        "sha256": "8a688829639d6d1f527c48580d3e5f3d545c294998ecd96f94688eb6229569c2"
+      }
+    ],
+    "Mathlib.Algebra.Group.Hom.Instances": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Hom/Instances.ilean",
+        "bytes": 32663,
+        "sha256": "74958075eb37c44c36db124db9f3b86587d40d41077f52924b417cdd6507e23c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Hom/Instances.ilean.hash",
+        "bytes": 16,
+        "sha256": "135167f8fc168a0277080cb5ce3450ef4d09177b5bdb428cfa68769a0b3ab640"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Hom/Instances.ir",
+        "bytes": 33360,
+        "sha256": "1ba8b3e7e5b36eec6c4ca2f94d1648ee3a4ede62ea789cdb30526bfbd517c2df"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Hom/Instances.ir.hash",
+        "bytes": 16,
+        "sha256": "4a4fc542f08587efaaca25ebe2edabac430cd2a3b914cabd7d4b431f7ff84833"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Hom/Instances.olean",
+        "bytes": 753624,
+        "sha256": "4ec34232e167cb819e8e56e5ff744e0cd7461965b42390189795296ae45c2d2a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Hom/Instances.olean.hash",
+        "bytes": 16,
+        "sha256": "ef989dcbab6a61b026b882d75af94280408aa8e57fc7ac82610ae9dc01641391"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Hom/Instances.olean.private",
+        "bytes": 224096,
+        "sha256": "dce7e8198a3dc789ed15142639f5bb15edac2970c61fd654a12d4e18099f065c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Hom/Instances.olean.private.hash",
+        "bytes": 16,
+        "sha256": "057f1c78a3da1b71827c19885366795d7a26d9cce83d20cd0ff12f9852403b5c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Hom/Instances.olean.server",
+        "bytes": 25984,
+        "sha256": "7af82273789f9a435904c0df6ec19e223f4db0d9b568ccb069bb6707fe44516e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Hom/Instances.olean.server.hash",
+        "bytes": 16,
+        "sha256": "d9d54fe6195b84385cff09bb0f10ad34e987cac791bf59586b772b6fac291fd8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Hom/Instances.trace",
+        "bytes": 247,
+        "sha256": "30c18dc1d40d40f89b020c7e3feaf6346c340149f613bec86e4b5ae81a0aa743"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T03:02:25.343681+00:00",
+  "log_sha256": "6ac3dda7a7a5b127a8250ea86a20c96c0c64d1dddb586599c83d3bc492cfe34a",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/AdditiveCokernelDiagramExactness.olean",
+      "bytes": 294208,
+      "sha256": "62ece5d10b107117308b8fec1f92af7e47cdad9e62eeaf065530f54ed5a2351c"
+    }
+  ]
+}

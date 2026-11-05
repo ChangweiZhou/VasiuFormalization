@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T04:58:50.591308+00:00",
+  "status": "checked-local; actual kernel differential comparison; post-publication cutoff",
+  "parent_milestone": 1729,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPUnitizationKernelDifferentialComparison"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationKernelDifferentialComparison.lean",
+      "original_sha256": "bd04366f625ba4da751cd37b033bc06b2b53a38a77e2076a48ddbbbb8ab79f47"
+    },
+    {
+      "path": "verification/restart5/M1730_ACTUAL_KERNEL_DIFFERENTIAL_COMPARISON_REVIEW.json",
+      "original_sha256": "b49ea9906d2bea88908bfcff5a165e289785d9899093f4ca7d6e3f53b1a1927a"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1730.md",
+      "original_sha256": "c745f4c04fa9558a8c590f65fc304792cc99c17c7bfe2bc91b4fc367a121cbc3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationKernelDifferentialComparison.json",
+      "original_sha256": "39d938d154251fe20579f40343477580b652ea7781ff212f44c8db63a63403b6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationKernelDifferentialComparison.log",
+      "original_sha256": "02a1ee67713d9c54aac7a0b00eafd0572af4834b39fc2ad4b1fdf3919cee3f9c"
+    },
+    {
+      "path": "verification/restart5/checks/m1730-WittCharPUnitizationKernelDifferentialComparison-Independent-20261105T045645Z.json",
+      "original_sha256": "45ad58c140c15a159e209d79d6f15fa5b023117d77dbbbb4ca9cde3098dae287"
+    },
+    {
+      "path": "verification/restart5/checks/m1730-WittCharPUnitizationKernelDifferentialComparison-Independent-20261105T045645Z.log",
+      "original_sha256": "92bc016921b92265e912e1460bb76074be9fe9e6da920376d66de25214c97465"
+    },
+    {
+      "path": "verification/restart5/checks/m1730-WittCharPUnitizationKernelDifferentialComparison-OriginalTypeConsumer-20261105T045648Z.json",
+      "original_sha256": "cf5f2d25a832338cfe5407542dbb0b7d80c45090e16773b1bb6f1fbb654843a7"
+    },
+    {
+      "path": "verification/restart5/checks/m1730-WittCharPUnitizationKernelDifferentialComparison-OriginalTypeConsumer-20261105T045648Z.log",
+      "original_sha256": "d7e3d5a9b2dbb82a0f22d2decfcacc0d60eb32e1f5d7970cd653ae383b4012e4"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationKernelDifferentialComparisonIndependent.lean",
+      "original_sha256": "4bf481f7ace85ec5d2a4ca3627adb5b63111b07e18116a40f96081ffc2f5d36b"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationKernelDifferentialComparisonOriginalTypeConsumer.lean",
+      "original_sha256": "f523fb5c300e58cd2b3881eb3471ac7cc491dd0fc0a10a1acba19589c05a89a2"
+    }
+  ]
+}

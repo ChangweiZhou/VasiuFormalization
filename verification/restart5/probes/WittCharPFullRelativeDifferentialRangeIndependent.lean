@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPFullRelativeDifferentialRange
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullRelativeAmbientDifferential_square
+#print axioms VasiuICM.wittCharPFullRelativeAmbientDifferential_square
+#check @VasiuICM.wittCharPFullRelativeAmbientDifferential_mem_range
+#print axioms VasiuICM.wittCharPFullRelativeAmbientDifferential_mem_range

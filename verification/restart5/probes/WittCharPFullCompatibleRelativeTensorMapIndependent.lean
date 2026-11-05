@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPFullCompatibleRelativeTensorMap
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullCompatibleRelativeTensorMap
+#print axioms VasiuICM.wittCharPFullCompatibleRelativeTensorMap
+#check @VasiuICM.wittCharPFullCompatibleRelativeTensorMap_tmul
+#print axioms VasiuICM.wittCharPFullCompatibleRelativeTensorMap_tmul

@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPRelativeWindowTensorMap
+set_option pp.universes true
+#check @VasiuICM.wittCharPRelativeWindowTensorMap
+#print axioms VasiuICM.wittCharPRelativeWindowTensorMap
+#check @VasiuICM.wittCharPRelativeWindowTensorMap_tmul
+#print axioms VasiuICM.wittCharPRelativeWindowTensorMap_tmul
+#check @VasiuICM.wittCharPRelativeWindowTensorMap_inclusion
+#print axioms VasiuICM.wittCharPRelativeWindowTensorMap_inclusion

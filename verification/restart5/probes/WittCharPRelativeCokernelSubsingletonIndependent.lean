@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPRelativeCokernelSubsingleton
+set_option pp.universes true
+#check @VasiuICM.wittCharPRelativeCokernel_subsingleton_of_injective
+#print axioms VasiuICM.wittCharPRelativeCokernel_subsingleton_of_injective

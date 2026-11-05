@@ -1,0 +1,21 @@
+import took 1.52s
+.olean serialization took 644ms
+typeclass inference of CoeFun took 112ms
+elaboration took 204ms
+cumulative profiling times:
+	.olean serialization 644ms
+	attribute application 0.0139ms
+	elaboration 252ms
+	fix level params 0.89ms
+	import 1.52s
+	initialization 28.7ms
+	instantiate metavars 0.0482ms
+	interpretation 202ms
+	let-to-have transformation 0.132ms
+	linting 4.63ms
+	parsing 4.05ms
+	process pre-definitions 0.79ms
+	share common exprs 2.11ms
+	tactic execution 21ms
+	type checking 76.2ms
+	typeclass inference 1.37s

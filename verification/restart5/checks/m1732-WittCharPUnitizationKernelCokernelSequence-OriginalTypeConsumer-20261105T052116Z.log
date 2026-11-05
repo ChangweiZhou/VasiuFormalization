@@ -1,0 +1,41 @@
+import took 1.55s
+typeclass inference of CoeFun took 625ms
+type checking took 368ms
+elaboration took 866ms
+typeclass inference of AddGroup took 346ms
+typeclass inference of AddGroup took 273ms
+typeclass inference of AddGroup took 350ms
+typeclass inference of AddGroup took 303ms
+typeclass inference of AddZeroClass took 295ms
+typeclass inference of AddZeroClass took 343ms
+type checking took 635ms
+elaboration took 980ms
+typeclass inference of CoeFun took 723ms
+type checking took 377ms
+elaboration took 773ms
+typeclass inference of CoeFun took 744ms
+typeclass inference of AddGroup took 284ms
+typeclass inference of AddGroup took 241ms
+typeclass inference of AddGroup took 396ms
+typeclass inference of AddGroup took 314ms
+typeclass inference of AddZeroClass took 299ms
+typeclass inference of AddZeroClass took 311ms
+typeclass inference of CoeFun took 576ms
+type checking took 610ms
+elaboration took 1.2s
+cumulative profiling times:
+	attribute application 2.25ms
+	elaboration 4s
+	fix level params 5.49ms
+	import 1.55s
+	initialization 29.6ms
+	instantiate metavars 0.12ms
+	interpretation 307ms
+	let-to-have transformation 1.8ms
+	linting 14.3ms
+	parsing 17.9ms
+	process pre-definitions 4.03ms
+	share common exprs 12.2ms
+	tactic execution 88ms
+	type checking 2s
+	typeclass inference 13.5s

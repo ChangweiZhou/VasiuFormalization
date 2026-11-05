@@ -1,0 +1,65 @@
+import took 1.32s
+VasiuICM.wittNilpotentIdealQuotientMap.{u_1} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        (K K' : Ideal.{u_1} A) →
+          LinearMap.{u_1, u_1, u_1, u_1} (WittVector.map.{u_1, u_1} (Ideal.Quotient.mk.{u_1} K'))
+            ↥(VasiuICM.wittRestrictedIdeal.{u_1} p A K)
+            ↥(VasiuICM.wittRestrictedIdeal.{u_1} p (HasQuotient.Quotient.{u_1, u_1} A K')
+                (Ideal.map.{u_1, u_1, u_1} (Ideal.Quotient.mk.{u_1} K') K))
+'VasiuICM.wittNilpotentIdealQuotientMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 322ms
+VasiuICM.wittNilpotentIdealQuotientMap_surjective.{u_1} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1)
+  [inst_1 : CommRing.{u_1} A] (K K' : Ideal.{u_1} A) (n : Nat),
+  Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} K n) Bot.bot.{u_1} →
+    Function.Surjective.{u_1 + 1, u_1 + 1} ⇑(VasiuICM.wittNilpotentIdealQuotientMap.{u_1} p A K K')
+'VasiuICM.wittNilpotentIdealQuotientMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 322ms
+VasiuICM.wittNilpotentIdealQuotientMap_zero_head_surjective.{u_1} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)]
+  (A : Type u_1) [inst_1 : CommRing.{u_1} A] (K K' : Ideal.{u_1} A) (n : Nat),
+  Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} K n) Bot.bot.{u_1} →
+    ∀
+      (w :
+        ↥(VasiuICM.wittRestrictedIdeal.{u_1} p (HasQuotient.Quotient.{u_1, u_1} A K')
+            (Ideal.map.{u_1, u_1, u_1} (Ideal.Quotient.mk.{u_1} K') K))),
+      Eq.{u_1 + 1} (WittVector.coeff.{u_1} (↑w) 0) 0 →
+        ∃ u,
+          And (Eq.{u_1 + 1} (WittVector.coeff.{u_1} (↑u) 0) 0)
+            (Eq.{u_1 + 1} ((VasiuICM.wittNilpotentIdealQuotientMap.{u_1} p A K K') u) w)
+'VasiuICM.wittNilpotentIdealQuotientMap_zero_head_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 317ms
+VasiuICM.wittNilpotentIdealQuotient_kernel_ideal.{u_1} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1)
+  [inst_1 : CommRing.{u_1} A] (K K' : Ideal.{u_1} A),
+  LE.le.{u_1} K' K →
+    ∀ (n : Nat),
+      Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} K n) Bot.bot.{u_1} →
+        Eq.{u_1 + 1}
+          (RingHom.ker.{u_1, u_1, u_1} (WittVector.map.{u_1, u_1} (Ideal.Quotient.mk.{u_1} K')) ⊓
+            VasiuICM.wittRestrictedIdeal.{u_1} p A K)
+          (VasiuICM.wittRestrictedIdeal.{u_1} p A K')
+'VasiuICM.wittNilpotentIdealQuotient_kernel_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 314ms
+cumulative profiling times:
+	.olean serialization 71.9ms
+	attribute application 0.758ms
+	blocked (unaccounted) 5.89ms
+	compilation (IR) 0.399ms
+	compilation (LCNF base) 1.38ms
+	compilation (LCNF mono) 0.241ms
+	congr simp thm 0.838ms
+	elaboration 1.36s
+	fix level params 1.26ms
+	import 1.32s
+	initialization 29.7ms
+	instantiate metavars 0.65ms
+	interpretation 206ms
+	let-to-have transformation 0.731ms
+	linting 6.24ms
+	parsing 4.05ms
+	process pre-definitions 3.78ms
+	share common exprs 1.84ms
+	simp 6.63ms
+	tactic execution 46.4ms
+	type checking 44.6ms
+	typeclass inference 186ms

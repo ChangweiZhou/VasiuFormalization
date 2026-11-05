@@ -1,0 +1,136 @@
+import took 934ms
+@VasiuICM.relativeKernelEquiv.{u_1, u_2, u_3,
+    u_4} : {R : Type u_1} →
+  {L : Type u_2} →
+    {P : Type u_3} →
+      {A : Type u_4} →
+        [inst : CommRing.{u_1} R] →
+          [inst_1 : AddCommGroup.{u_2} L] →
+            [inst_2 : Module.{u_1, u_2} R L] →
+              [inst_3 : AddCommGroup.{u_3} P] →
+                [inst_4 : Module.{u_1, u_3} R P] →
+                  [inst_5 : AddCommGroup.{u_4} A] →
+                    [inst_6 : Module.{u_1, u_4} R A] →
+                      (j : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) L P) →
+                        Function.Injective.{u_2 + 1, u_3 + 1} ⇑j →
+                          (r : LinearMap.{u_1, u_1, u_3, u_4} (RingHom.id.{u_1} R) P A) →
+                            Eq.{u_3 + 1} (LinearMap.range.{u_1, u_1, u_2, u_3} j)
+                                (LinearMap.ker.{u_1, u_1, u_3, u_4} r) →
+                              LinearEquiv.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) L
+                                ↥(LinearMap.ker.{u_1, u_1, u_3, u_4} r)
+'VasiuICM.relativeKernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.relativeKernelEquiv_apply.{u_1, u_2, u_3,
+    u_4} : ∀ {R : Type u_1} {L : Type u_2} {P : Type u_3} {A : Type u_4} [inst : CommRing.{u_1} R]
+  [inst_1 : AddCommGroup.{u_2} L] [inst_2 : Module.{u_1, u_2} R L] [inst_3 : AddCommGroup.{u_3} P]
+  [inst_4 : Module.{u_1, u_3} R P] [inst_5 : AddCommGroup.{u_4} A] [inst_6 : Module.{u_1, u_4} R A]
+  (j : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) L P) (hj : Function.Injective.{u_2 + 1, u_3 + 1} ⇑j)
+  (r : LinearMap.{u_1, u_1, u_3, u_4} (RingHom.id.{u_1} R) P A)
+  (hr : Eq.{u_3 + 1} (LinearMap.range.{u_1, u_1, u_2, u_3} j) (LinearMap.ker.{u_1, u_1, u_3, u_4} r)) (x : L),
+  Eq.{u_3 + 1} (↑((VasiuICM.relativeKernelEquiv.{u_1, u_2, u_3, u_4} j hj r hr) x)) (j x)
+'VasiuICM.relativeKernelEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.relativeKernelEquiv_symm_apply.{u_1, u_2, u_3,
+    u_4} : ∀ {R : Type u_1} {L : Type u_2} {P : Type u_3} {A : Type u_4} [inst : CommRing.{u_1} R]
+  [inst_1 : AddCommGroup.{u_2} L] [inst_2 : Module.{u_1, u_2} R L] [inst_3 : AddCommGroup.{u_3} P]
+  [inst_4 : Module.{u_1, u_3} R P] [inst_5 : AddCommGroup.{u_4} A] [inst_6 : Module.{u_1, u_4} R A]
+  (j : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) L P) (hj : Function.Injective.{u_2 + 1, u_3 + 1} ⇑j)
+  (r : LinearMap.{u_1, u_1, u_3, u_4} (RingHom.id.{u_1} R) P A)
+  (hr : Eq.{u_3 + 1} (LinearMap.range.{u_1, u_1, u_2, u_3} j) (LinearMap.ker.{u_1, u_1, u_3, u_4} r))
+  (x : ↥(LinearMap.ker.{u_1, u_1, u_3, u_4} r)),
+  Eq.{u_3 + 1}
+    (j ((LinearEquiv.symm.{u_1, u_1, u_2, u_3} (VasiuICM.relativeKernelEquiv.{u_1, u_2, u_3, u_4} j hj r hr)) x)) ↑x
+'VasiuICM.relativeKernelEquiv_symm_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.relativeKernelEquiv_reduction_zero.{u_1, u_2, u_3,
+    u_4} : ∀ {R : Type u_1} {L : Type u_2} {P : Type u_3} {A : Type u_4} [inst : CommRing.{u_1} R]
+  [inst_1 : AddCommGroup.{u_2} L] [inst_2 : Module.{u_1, u_2} R L] [inst_3 : AddCommGroup.{u_3} P]
+  [inst_4 : Module.{u_1, u_3} R P] [inst_5 : AddCommGroup.{u_4} A] [inst_6 : Module.{u_1, u_4} R A]
+  (j : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) L P)
+  (r : LinearMap.{u_1, u_1, u_3, u_4} (RingHom.id.{u_1} R) P A),
+  Eq.{u_3 + 1} (LinearMap.range.{u_1, u_1, u_2, u_3} j) (LinearMap.ker.{u_1, u_1, u_3, u_4} r) →
+    ∀ (x : L), Eq.{u_4 + 1} (r (j x)) 0
+'VasiuICM.relativeKernelEquiv_reduction_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.relativeAdditiveOperator.{u_1, u_2, u_3,
+    u_4} : {R : Type u_1} →
+  {L : Type u_2} →
+    {P : Type u_3} →
+      {A : Type u_4} →
+        [inst : CommRing.{u_1} R] →
+          [inst_1 : AddCommGroup.{u_2} L] →
+            [inst_2 : Module.{u_1, u_2} R L] →
+              [inst_3 : AddCommGroup.{u_3} P] →
+                [inst_4 : Module.{u_1, u_3} R P] →
+                  [inst_5 : AddCommGroup.{u_4} A] →
+                    [inst_6 : Module.{u_1, u_4} R A] →
+                      (j : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) L P) →
+                        Function.Injective.{u_2 + 1, u_3 + 1} ⇑j →
+                          (r : LinearMap.{u_1, u_1, u_3, u_4} (RingHom.id.{u_1} R) P A) →
+                            Eq.{u_3 + 1} (LinearMap.range.{u_1, u_1, u_2, u_3} j)
+                                (LinearMap.ker.{u_1, u_1, u_3, u_4} r) →
+                              (F : AddMonoidHom.{u_3, u_3} P P) →
+                                (∀ (x : P), Eq.{u_4 + 1} (r x) 0 → Eq.{u_4 + 1} (r (F x)) 0) →
+                                  AddMonoidHom.{u_2, u_2} L L
+'VasiuICM.relativeAdditiveOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.relativeHodgeAdditiveOperator.{u_1, u_2, u_3,
+    u_4} : {R : Type u_1} →
+  {L : Type u_2} →
+    {P : Type u_3} →
+      {A : Type u_4} →
+        [inst : CommRing.{u_1} R] →
+          [inst_1 : AddCommGroup.{u_2} L] →
+            [inst_2 : Module.{u_1, u_2} R L] →
+              [inst_3 : AddCommGroup.{u_3} P] →
+                [inst_4 : Module.{u_1, u_3} R P] →
+                  [inst_5 : AddCommGroup.{u_4} A] →
+                    [inst_6 : Module.{u_1, u_4} R A] →
+                      (j : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) L P) →
+                        Function.Injective.{u_2 + 1, u_3 + 1} ⇑j →
+                          (r : LinearMap.{u_1, u_1, u_3, u_4} (RingHom.id.{u_1} R) P A) →
+                            Eq.{u_3 + 1} (LinearMap.range.{u_1, u_1, u_2, u_3} j)
+                                (LinearMap.ker.{u_1, u_1, u_3, u_4} r) →
+                              (Q : Submodule.{u_1, u_3} R P) →
+                                (D : AddMonoidHom.{u_3, u_3} (↥Q) P) →
+                                  (∀ (q : ↥Q), Eq.{u_4 + 1} (r ↑q) 0 → Eq.{u_4 + 1} (r (D q)) 0) →
+                                    AddMonoidHom.{u_2, u_2} (↥(Submodule.comap.{u_1, u_1, u_2, u_3} j Q)) L
+'VasiuICM.relativeHodgeAdditiveOperator' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.relativeAdditiveOperator_readback.{u_1, u_2, u_3,
+    u_4} : ∀ {R : Type u_1} {L : Type u_2} {P : Type u_3} {A : Type u_4} [inst : CommRing.{u_1} R]
+  [inst_1 : AddCommGroup.{u_2} L] [inst_2 : Module.{u_1, u_2} R L] [inst_3 : AddCommGroup.{u_3} P]
+  [inst_4 : Module.{u_1, u_3} R P] [inst_5 : AddCommGroup.{u_4} A] [inst_6 : Module.{u_1, u_4} R A]
+  (j : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) L P) (hj : Function.Injective.{u_2 + 1, u_3 + 1} ⇑j)
+  (r : LinearMap.{u_1, u_1, u_3, u_4} (RingHom.id.{u_1} R) P A)
+  (hr : Eq.{u_3 + 1} (LinearMap.range.{u_1, u_1, u_2, u_3} j) (LinearMap.ker.{u_1, u_1, u_3, u_4} r))
+  (F : AddMonoidHom.{u_3, u_3} P P) (hF : ∀ (x : P), Eq.{u_4 + 1} (r x) 0 → Eq.{u_4 + 1} (r (F x)) 0) (x : L),
+  Eq.{u_3 + 1} (j ((VasiuICM.relativeAdditiveOperator.{u_1, u_2, u_3, u_4} j hj r hr F hF) x)) (F (j x))
+'VasiuICM.relativeAdditiveOperator_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.relativeHodgeAdditiveOperator_readback.{u_1, u_2, u_3,
+    u_4} : ∀ {R : Type u_1} {L : Type u_2} {P : Type u_3} {A : Type u_4} [inst : CommRing.{u_1} R]
+  [inst_1 : AddCommGroup.{u_2} L] [inst_2 : Module.{u_1, u_2} R L] [inst_3 : AddCommGroup.{u_3} P]
+  [inst_4 : Module.{u_1, u_3} R P] [inst_5 : AddCommGroup.{u_4} A] [inst_6 : Module.{u_1, u_4} R A]
+  (j : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) L P) (hj : Function.Injective.{u_2 + 1, u_3 + 1} ⇑j)
+  (r : LinearMap.{u_1, u_1, u_3, u_4} (RingHom.id.{u_1} R) P A)
+  (hr : Eq.{u_3 + 1} (LinearMap.range.{u_1, u_1, u_2, u_3} j) (LinearMap.ker.{u_1, u_1, u_3, u_4} r))
+  (Q : Submodule.{u_1, u_3} R P) (D : AddMonoidHom.{u_3, u_3} (↥Q) P)
+  (hD : ∀ (q : ↥Q), Eq.{u_4 + 1} (r ↑q) 0 → Eq.{u_4 + 1} (r (D q)) 0) (q : ↥(Submodule.comap.{u_1, u_1, u_2, u_3} j Q)),
+  Eq.{u_3 + 1} (j ((VasiuICM.relativeHodgeAdditiveOperator.{u_1, u_2, u_3, u_4} j hj r hr Q D hD) q))
+    (D (Subtype.mk.{u_3 + 1} (j ↑q) ⋯))
+'VasiuICM.relativeHodgeAdditiveOperator_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.relativeHodgeAdditiveOperator_sub_readback.{u_1, u_2, u_3,
+    u_4} : ∀ {R : Type u_1} {L : Type u_2} {P : Type u_3} {A : Type u_4} [inst : CommRing.{u_1} R]
+  [inst_1 : AddCommGroup.{u_2} L] [inst_2 : Module.{u_1, u_2} R L] [inst_3 : AddCommGroup.{u_3} P]
+  [inst_4 : Module.{u_1, u_3} R P] [inst_5 : AddCommGroup.{u_4} A] [inst_6 : Module.{u_1, u_4} R A]
+  (j : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) L P) (hj : Function.Injective.{u_2 + 1, u_3 + 1} ⇑j)
+  (r : LinearMap.{u_1, u_1, u_3, u_4} (RingHom.id.{u_1} R) P A)
+  (hr : Eq.{u_3 + 1} (LinearMap.range.{u_1, u_1, u_2, u_3} j) (LinearMap.ker.{u_1, u_1, u_3, u_4} r))
+  (Q : Submodule.{u_1, u_3} R P) (D : AddMonoidHom.{u_3, u_3} (↥Q) P)
+  (hD : ∀ (q : ↥Q), Eq.{u_4 + 1} (r ↑q) 0 → Eq.{u_4 + 1} (r (D q)) 0) (q : ↥(Submodule.comap.{u_1, u_1, u_2, u_3} j Q)),
+  Eq.{u_3 + 1}
+    (j
+      (HSub.hSub.{u_2, u_2, u_2} ((VasiuICM.relativeHodgeAdditiveOperator.{u_1, u_2, u_3, u_4} j hj r hr Q D hD) q) ↑q))
+    (HSub.hSub.{u_3, u_3, u_3} (D (Subtype.mk.{u_3 + 1} (j ↑q) ⋯)) (j ↑q))
+'VasiuICM.relativeHodgeAdditiveOperator_sub_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 135ms
+	import 934ms
+	initialization 34.8ms
+	interpretation 124ms
+	linting 1.85ms
+	parsing 0.624ms

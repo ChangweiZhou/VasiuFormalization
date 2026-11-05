@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T09:46:04.080169+00:00",
+  "status": "checked-local; native Verschiebung composition donors; post-publication cutoff",
+  "parent_milestone": 1783,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.VerschiebungLinearizationCompositions"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/VerschiebungLinearizationCompositions.lean",
+      "original_sha256": "4ab36d49bddd47e09aacbf33fe7b4e9314f5871ee56ba87a8ec20730d0d627dd"
+    },
+    {
+      "path": "verification/restart5/M1784_VERSCHIEBUNG_COMPOSITION_DONORS_REVIEW.json",
+      "original_sha256": "b528fcaffa698871e47b9e15b02a200bae595d484c3f8f7ce4f73214b1cdf0a3"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1784.md",
+      "original_sha256": "730339c20fa7e3a5c635b514d574008ef75ff8f53061c43fe9f308d44369d3fb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.VerschiebungLinearizationCompositions.json",
+      "original_sha256": "7bbff968749d44d760b15a1c3a7e88bc96f09ab5928636e08640c444ae716b6b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.VerschiebungLinearizationCompositions.log",
+      "original_sha256": "1cd13a08b52beee00903119325b2eb4d259829eba1d7cf34c259d46a4ac60a4e"
+    },
+    {
+      "path": "verification/restart5/checks/m1784-VerschiebungLinearizationCompositions-Independent-20261105T094250Z.json",
+      "original_sha256": "32d4042cff4e29462d7285ed1556e3b07c7ddf6411bcef3477fc85d62ded49a2"
+    },
+    {
+      "path": "verification/restart5/checks/m1784-VerschiebungLinearizationCompositions-Independent-20261105T094250Z.log",
+      "original_sha256": "cf522baa7e433e68a068f7c260343b28b2f6dc9ca89ad390be8ec57477ff6eb6"
+    },
+    {
+      "path": "verification/restart5/checks/m1784-VerschiebungLinearizationCompositions-OriginalTypeConsumer-20261105T094252Z.json",
+      "original_sha256": "ca9d38f678cf73ab63622b5ff4fbb4075ae02e38011eeef476a478a5cd21b8d2"
+    },
+    {
+      "path": "verification/restart5/checks/m1784-VerschiebungLinearizationCompositions-OriginalTypeConsumer-20261105T094252Z.log",
+      "original_sha256": "665eb69cb85f269ed50e27eb228bc1b4ea535e985761e42813309e843a16a03d"
+    },
+    {
+      "path": "verification/restart5/probes/VerschiebungLinearizationCompositionsIndependent.lean",
+      "original_sha256": "dae03e3075073ca1a6db47c3b99ed5ecd9f75d780fa974eabd860f057f8f8497"
+    },
+    {
+      "path": "verification/restart5/probes/VerschiebungLinearizationCompositionsOriginalTypeConsumer.lean",
+      "original_sha256": "05028080ef86ef262b88dc7cd59927993af1883b0a4d9f4a8a084a4b9a85c8a9"
+    }
+  ]
+}

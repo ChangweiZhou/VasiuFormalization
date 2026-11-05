@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPCompatibleRelativeCokernelSurjective",
+  "start_utc": "2026-11-05T03:24:07.791132+00:00",
+  "source_sha256": "7f5fb60a7519f0909afba3aa1684131f000e13580518f4321ea464dd8824273d",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPCompatibleRelativeCokernelSurjective.olean",
+    "RequestProject/Reuse/WittCharPCompatibleRelativeCokernelSurjective.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPCompatibleRelativeDifferential": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPCompatibleRelativeDifferential.olean",
+        "bytes": 913880,
+        "sha256": "147ba1aaf92f43d1bc853043ba60d3a08004c0e5666a12c8bf103e193e559c81"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPCompatibleRelativeTensorSurjective": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPCompatibleRelativeTensorSurjective.olean",
+        "bytes": 348440,
+        "sha256": "d051e2a67a7a3e8aeedaabb81ca8d762e033ac3331f0673b774cacc069298db0"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T03:24:24.759764+00:00",
+  "log_sha256": "5f7d979b77421139eba30acc185b11edf4da9188707ed16d5e5c112b88e02127",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPCompatibleRelativeCokernelSurjective.olean",
+      "bytes": 306416,
+      "sha256": "9530ac589dc299c0453b5bdafb37d9097a5fb2b078ab3d6cbdcf616f3146cd9e"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPRelativeNestedDifferential
+set_option pp.universes true
+#check @VasiuICM.wittCharPRelativeNestedDifferential_square
+#print axioms VasiuICM.wittCharPRelativeNestedDifferential_square
+#check @VasiuICM.wittCharPRelativeNestedCokernelMap
+#print axioms VasiuICM.wittCharPRelativeNestedCokernelMap

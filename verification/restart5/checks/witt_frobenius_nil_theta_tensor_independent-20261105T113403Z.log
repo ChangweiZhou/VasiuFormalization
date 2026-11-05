@@ -1,0 +1,176 @@
+import took 1.49s
+def VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv.{uA, uK, uX, uP} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type uA) →
+      [inst_1 : CommRing.{uA} A] →
+        [inst_2 : CharP.{uA} A p] →
+          (k : Type uK) →
+            [inst_3 : Field.{uK} k] →
+              [inst_4 : CharP.{uK} k p] →
+                [inst_5 : PerfectRing.{uK} k p] →
+                  (ρ : RingHom.{uA, uK} A k) →
+                    (hρ : Function.Surjective.{uA + 1, uK + 1} ⇑ρ) →
+                      (n : Nat) →
+                        (hn : Eq.{uA + 1} (HPow.hPow.{uA, 0, uA} (RingHom.ker.{uA, uK, max uA uK} ρ) n) Bot.bot.{uA}) →
+                          (X : Type uX) →
+                            [inst_6 : NonUnitalCommRing.{uX} X] →
+                              [inst_7 : Module.{uA, uX} A X] →
+                                [inst_8 : IsScalarTower.{uA, uX, uX} A X X] →
+                                  [inst_9 : SMulCommClass.{uA, uX, uX} A X X] →
+                                    (d : Nat) →
+                                      Eq.{max (uA + 1) (uX + 1)}
+                                          (HPow.hPow.{max uA uX, 0, max uA uX}
+                                            (RingHom.ker.{max uA uX, uA, max uA uX}
+                                              (VasiuNilpotentSplitTest.augmentation.{uA, uX} A X))
+                                            d)
+                                          Bot.bot.{max uA uX} →
+                                        (P : Type uP) →
+                                          [inst_10 : AddCommGroup.{uP} P] →
+                                            [inst_11 :
+                                                Module.{uA, uP}
+                                                  (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn)) P] →
+                                              AddEquiv.{max uP uA uX, max (max uP uA) uA uX}
+                                                (TensorProduct.{uA, max uA uX, uP}
+                                                  (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+                                                  (↥(VasiuICM.wittRestrictedIdeal.{max uX uA} p
+                                                      (Unitization.{uA, uX} A
+                                                        (VasiuFrobeniusNilTest.Carrier.{uA, uX} A p X))
+                                                      (RingHom.ker.{max uA uX, uA, max uA uX}
+                                                        (VasiuNilpotentSplitTest.augmentation.{uA, uX} A
+                                                          (VasiuFrobeniusNilTest.Carrier.{uA, uX} A p X)))))
+                                                  P)
+                                                (TensorProduct.{uA, max uA uX, max uP uA}
+                                                  (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+                                                  (↥(VasiuICM.wittRestrictedIdeal.{max uX uA} p
+                                                      (Unitization.{uA, uX} A X)
+                                                      (RingHom.ker.{max uA uX, uA, max uA uX}
+                                                        (VasiuNilpotentSplitTest.augmentation.{uA, uX} A X))))
+                                                  (VasiuICM.ringHomTensorCarrier.{uA, uA, uP}
+                                                    (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+                                                    (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+                                                    (VasiuICM.wittCharPRestrictedFrobenius.{uA, uK} p A k ρ hρ n hn)
+                                                    P)) :=
+fun p [Fact (Nat.Prime p)] A [CommRing.{uA} A] [CharP.{uA} A p] k [Field.{uK} k] [CharP.{uK} k p] [PerfectRing.{uK} k p]
+    ρ hρ n hn X [NonUnitalCommRing.{uX} X] [Module.{uA, uX} A X] [IsScalarTower.{uA, uX, uX} A X X]
+    [SMulCommClass.{uA, uX, uX} A X X] d hd P [AddCommGroup.{uP} P]
+    [Module.{uA, uP} (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn)) P] =>
+  VasiuICM.ringHomCoefficientTensorEquiv.{uA, uA, max uX uA, max uA uX, max uA uX, uP}
+    (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+    (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+    (WittVector.{max uX uA} p (Unitization.{uA, uX} A X))
+    (VasiuICM.wittCharPRestrictedFrobenius.{uA, uK} p A k ρ hρ n hn)
+    (RingHom.comp.{uA, uA, max uA uX} (WittVector.map.{uA, max uA uX} (VasiuNilpotentSplitTest.sectionMap.{uA, uX} A X))
+      (Subring.subtype.{uA} (VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn)))
+    (↥(VasiuICM.wittRestrictedIdeal.{max uX uA} p
+        (Unitization.{uA, uX} A (VasiuFrobeniusNilTest.Carrier.{uA, uX} A p X))
+        (RingHom.ker.{max uA uX, uA, max uA uX}
+          (VasiuNilpotentSplitTest.augmentation.{uA, uX} A (VasiuFrobeniusNilTest.Carrier.{uA, uX} A p X)))))
+    (↥(VasiuICM.wittRestrictedIdeal.{max uX uA} p (Unitization.{uA, uX} A X)
+        (RingHom.ker.{max uA uX, uA, max uA uX} (VasiuNilpotentSplitTest.augmentation.{uA, uX} A X))))
+    P (VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv.{uA, uK, uX} p A k ρ hρ n hn X d hd)
+'VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 515ms
+theorem VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv_tmul.{uA, uK, uX, uP} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)]
+  (A : Type uA) [inst_1 : CommRing.{uA} A] [inst_2 : CharP.{uA} A p] (k : Type uK) [inst_3 : Field.{uK} k]
+  [inst_4 : CharP.{uK} k p] [inst_5 : PerfectRing.{uK} k p] (ρ : RingHom.{uA, uK} A k)
+  (hρ : Function.Surjective.{uA + 1, uK + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{uA + 1} (HPow.hPow.{uA, 0, uA} (RingHom.ker.{uA, uK, max uA uK} ρ) n) Bot.bot.{uA}) (X : Type uX)
+  [inst_6 : NonUnitalCommRing.{uX} X] [inst_7 : Module.{uA, uX} A X] [inst_8 : IsScalarTower.{uA, uX, uX} A X X]
+  [inst_9 : SMulCommClass.{uA, uX, uX} A X X] (d : Nat)
+  (hd :
+    Eq.{max (uA + 1) (uX + 1)}
+      (HPow.hPow.{max uA uX, 0, max uA uX}
+        (RingHom.ker.{max uA uX, uA, max uA uX} (VasiuNilpotentSplitTest.augmentation.{uA, uX} A X)) d)
+      Bot.bot.{max uA uX})
+  (P : Type uP) [inst_10 : AddCommGroup.{uP} P]
+  [inst_11 : Module.{uA, uP} (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn)) P]
+  (z :
+    ↥(VasiuICM.wittRestrictedIdeal.{max uX uA} p (Unitization.{uA, uX} A (VasiuFrobeniusNilTest.Carrier.{uA, uX} A p X))
+        (RingHom.ker.{max uA uX, uA, max uA uX}
+          (VasiuNilpotentSplitTest.augmentation.{uA, uX} A (VasiuFrobeniusNilTest.Carrier.{uA, uX} A p X)))))
+  (x : P),
+  Eq.{max (max (uA + 1) (uP + 1)) (uX + 1)}
+    ((VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv.{uA, uK, uX, uP} p A k ρ hρ n hn X d hd P)
+      (TensorProduct.tmul.{uA, max uA uX, uP} (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn)) z x))
+    (TensorProduct.tmul.{uA, max uA uX, max uA uP} (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+      ((VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv.{uA, uK, uX} p A k ρ hρ n hn X d hd) z)
+      (VasiuICM.ringHomTensorTmul.{uA, uA, uP} (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+        (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+        (VasiuICM.wittCharPRestrictedFrobenius.{uA, uK} p A k ρ hρ n hn) P 1 x)) :=
+fun p [Fact (Nat.Prime p)] A [CommRing.{uA} A] [CharP.{uA} A p] k [Field.{uK} k] [CharP.{uK} k p] [PerfectRing.{uK} k p]
+    ρ hρ n hn X [NonUnitalCommRing.{uX} X] [Module.{uA, uX} A X] [IsScalarTower.{uA, uX, uX} A X X]
+    [SMulCommClass.{uA, uX, uX} A X X] d hd P [AddCommGroup.{uP} P]
+    [Module.{uA, uP} (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn)) P] z x =>
+  VasiuICM.ringHomCoefficientTensorEquiv_tmul.{uA, uA, max uX uA, max uA uX, max uA uX, uP}
+    (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+    (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+    (WittVector.{max uX uA} p (Unitization.{uA, uX} A X))
+    (VasiuICM.wittCharPRestrictedFrobenius.{uA, uK} p A k ρ hρ n hn)
+    (RingHom.comp.{uA, uA, max uA uX} (WittVector.map.{uA, max uA uX} (VasiuNilpotentSplitTest.sectionMap.{uA, uX} A X))
+      (Subring.subtype.{uA} (VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn)))
+    (↥(VasiuICM.wittRestrictedIdeal.{max uX uA} p
+        (Unitization.{uA, uX} A (VasiuFrobeniusNilTest.Carrier.{uA, uX} A p X))
+        (RingHom.ker.{max uA uX, uA, max uA uX}
+          (VasiuNilpotentSplitTest.augmentation.{uA, uX} A (VasiuFrobeniusNilTest.Carrier.{uA, uX} A p X)))))
+    (↥(VasiuICM.wittRestrictedIdeal.{max uX uA} p (Unitization.{uA, uX} A X)
+        (RingHom.ker.{max uA uX, uA, max uA uX} (VasiuNilpotentSplitTest.augmentation.{uA, uX} A X))))
+    P (VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv.{uA, uK, uX} p A k ρ hρ n hn X d hd) z x
+'VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv_tmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 440ms
+theorem VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv_symm_tmul.{uA, uK, uX, uP} : ∀ (p : Nat)
+  [inst : Fact (Nat.Prime p)] (A : Type uA) [inst_1 : CommRing.{uA} A] [inst_2 : CharP.{uA} A p] (k : Type uK)
+  [inst_3 : Field.{uK} k] [inst_4 : CharP.{uK} k p] [inst_5 : PerfectRing.{uK} k p] (ρ : RingHom.{uA, uK} A k)
+  (hρ : Function.Surjective.{uA + 1, uK + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{uA + 1} (HPow.hPow.{uA, 0, uA} (RingHom.ker.{uA, uK, max uA uK} ρ) n) Bot.bot.{uA}) (X : Type uX)
+  [inst_6 : NonUnitalCommRing.{uX} X] [inst_7 : Module.{uA, uX} A X] [inst_8 : IsScalarTower.{uA, uX, uX} A X X]
+  [inst_9 : SMulCommClass.{uA, uX, uX} A X X] (d : Nat)
+  (hd :
+    Eq.{max (uA + 1) (uX + 1)}
+      (HPow.hPow.{max uA uX, 0, max uA uX}
+        (RingHom.ker.{max uA uX, uA, max uA uX} (VasiuNilpotentSplitTest.augmentation.{uA, uX} A X)) d)
+      Bot.bot.{max uA uX})
+  (P : Type uP) [inst_10 : AddCommGroup.{uP} P]
+  [inst_11 : Module.{uA, uP} (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn)) P]
+  (z :
+    ↥(VasiuICM.wittRestrictedIdeal.{max uX uA} p (Unitization.{uA, uX} A X)
+        (RingHom.ker.{max uA uX, uA, max uA uX} (VasiuNilpotentSplitTest.augmentation.{uA, uX} A X))))
+  (a : ↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn)) (x : P),
+  Eq.{max (max (uA + 1) (uP + 1)) (uX + 1)}
+    ((AddEquiv.symm.{max (max uA uP) uX, max (max uA uP) uX}
+        (VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv.{uA, uK, uX, uP} p A k ρ hρ n hn X d hd P))
+      (TensorProduct.tmul.{uA, max uA uX, max uA uP} (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn)) z
+        (VasiuICM.ringHomTensorTmul.{uA, uA, uP} (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+          (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+          (VasiuICM.wittCharPRestrictedFrobenius.{uA, uK} p A k ρ hρ n hn) P a x)))
+    (TensorProduct.tmul.{uA, max uA uX, uP} (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+      ((LinearEquiv.symm.{uA, uA, max uA uX, max uA uX}
+          (VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv.{uA, uK, uX} p A k ρ hρ n hn X d hd))
+        (HSMul.hSMul.{uA, max uA uX, max uA uX} a z))
+      x) :=
+fun p [Fact (Nat.Prime p)] A [CommRing.{uA} A] [CharP.{uA} A p] k [Field.{uK} k] [CharP.{uK} k p] [PerfectRing.{uK} k p]
+    ρ hρ n hn X [NonUnitalCommRing.{uX} X] [Module.{uA, uX} A X] [IsScalarTower.{uA, uX, uX} A X X]
+    [SMulCommClass.{uA, uX, uX} A X X] d hd P [AddCommGroup.{uP} P]
+    [Module.{uA, uP} (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn)) P] z a x =>
+  VasiuICM.ringHomCoefficientTensorEquiv_symm_tmul.{uA, uA, max uX uA, max uA uX, max uA uX, uP}
+    (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+    (↥(VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn))
+    (WittVector.{max uX uA} p (Unitization.{uA, uX} A X))
+    (VasiuICM.wittCharPRestrictedFrobenius.{uA, uK} p A k ρ hρ n hn)
+    (RingHom.comp.{uA, uA, max uA uX} (WittVector.map.{uA, max uA uX} (VasiuNilpotentSplitTest.sectionMap.{uA, uX} A X))
+      (Subring.subtype.{uA} (VasiuICM.wittCharPRestrictedSubring.{uA, uK} p A k ρ hρ n hn)))
+    (↥(VasiuICM.wittRestrictedIdeal.{max uX uA} p
+        (Unitization.{uA, uX} A (VasiuFrobeniusNilTest.Carrier.{uA, uX} A p X))
+        (RingHom.ker.{max uA uX, uA, max uA uX}
+          (VasiuNilpotentSplitTest.augmentation.{uA, uX} A (VasiuFrobeniusNilTest.Carrier.{uA, uX} A p X)))))
+    (↥(VasiuICM.wittRestrictedIdeal.{max uX uA} p (Unitization.{uA, uX} A X)
+        (RingHom.ker.{max uA uX, uA, max uA uX} (VasiuNilpotentSplitTest.augmentation.{uA, uX} A X))))
+    P (VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv.{uA, uK, uX} p A k ρ hρ n hn X d hd) z a x
+'VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv_symm_tmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 441ms
+cumulative profiling times:
+	elaboration 1.4s
+	import 1.49s
+	initialization 41ms
+	interpretation 188ms
+	linting 1.02ms
+	parsing 0.297ms

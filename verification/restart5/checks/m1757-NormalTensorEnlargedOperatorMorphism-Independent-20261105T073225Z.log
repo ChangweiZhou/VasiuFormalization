@@ -1,0 +1,83 @@
+import took 1.27s
+VasiuICM.normalTensorEnlargedOperators_intertwine.{u_1, u_2, u_3,
+  u_4} : ∀ (A : Type u_1) (B : Type u_2) [inst : CommRing.{u_1} A] [inst_1 : CommRing.{u_2} B]
+  (f : RingHom.{u_1, u_2} A B) (J : Ideal.{u_2} B) (P : Type u_3) (P' : Type u_4) [inst_2 : AddCommGroup.{u_3} P]
+  [inst_3 : Module.{u_1, u_3} A P] [inst_4 : AddCommGroup.{u_4} P'] [inst_5 : Module.{u_1, u_4} A P']
+  (Q : Submodule.{u_1, u_3} A P) (Q' : Submodule.{u_1, u_4} A P') (σ : RingHom.{u_1, u_1} A A)
+  (τ : RingHom.{u_2, u_2} B B) (g : LinearMap.{u_1, u_1, u_3, u_4} (RingHom.id.{u_1} A) P P')
+  (hg : ∀ (q : ↥Q), Membership.mem.{u_4, u_4} Q' (g ↑q)) (F : LinearMap.{u_1, u_1, u_3, u_3} σ P P)
+  (F' : LinearMap.{u_1, u_1, u_4, u_4} σ P' P') (D : LinearMap.{u_1, u_1, u_3, u_3} σ (↥Q) P)
+  (D' : LinearMap.{u_1, u_1, u_4, u_4} σ (↥Q') P')
+  (FT :
+    LinearMap.{u_2, u_2, max u_3 u_2, max u_3 u_2} τ (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_3} A B f P)
+      (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_3} A B f P))
+  (FT' :
+    LinearMap.{u_2, u_2, max u_4 u_2, max u_4 u_2} τ (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_4} A B f P')
+      (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_4} A B f P'))
+  (DT :
+    LinearMap.{u_2, u_2, max u_2 u_3, max u_3 u_2} τ
+      (↥(LinearMap.range.{u_2, u_2, max u_2 u_3, max u_2 u_3}
+            (VasiuICM.ringHomTensorMap.{u_1, u_2, u_3, u_3} A B f (↥Q) P (Submodule.subtype.{u_1, u_3} Q)) ⊔
+          HSMul.hSMul.{u_2, max u_2 u_3, max u_2 u_3} J Top.top.{max u_2 u_3}))
+      (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_3} A B f P))
+  (DT' :
+    LinearMap.{u_2, u_2, max u_2 u_4, max u_4 u_2} τ
+      (↥(LinearMap.range.{u_2, u_2, max u_2 u_4, max u_2 u_4}
+            (VasiuICM.ringHomTensorMap.{u_1, u_2, u_4, u_4} A B f (↥Q') P' (Submodule.subtype.{u_1, u_4} Q')) ⊔
+          HSMul.hSMul.{u_2, max u_2 u_4, max u_2 u_4} J Top.top.{max u_2 u_4}))
+      (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_4} A B f P'))
+  (δ : LinearMap.{u_2, u_2, u_2, u_2} τ (↥J) B),
+  (∀ (v : P),
+      Eq.{max (u_2 + 1) (u_3 + 1)} (FT (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_3} A B f P 1 v))
+        (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_3} A B f P 1 (F v))) →
+    (∀ (v : P'),
+        Eq.{max (u_2 + 1) (u_4 + 1)} (FT' (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_4} A B f P' 1 v))
+          (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_4} A B f P' 1 (F' v))) →
+      (∀ (q : ↥Q),
+          Eq.{max (u_2 + 1) (u_3 + 1)} (DT (VasiuICM.normalTensorEnlargedHodgeGenerator.{u_1, u_2, u_3} A B f J P Q q))
+            (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_3} A B f P 1 (D q))) →
+        (∀ (q : ↥Q'),
+            Eq.{max (u_2 + 1) (u_4 + 1)}
+              (DT' (VasiuICM.normalTensorEnlargedHodgeGenerator.{u_1, u_2, u_4} A B f J P' Q' q))
+              (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_4} A B f P' 1 (D' q))) →
+          (∀ (a : ↥J) (v : VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_3} A B f P)
+              (q :
+                ↥(LinearMap.range.{u_2, u_2, max u_2 u_3, max u_2 u_3}
+                      (VasiuICM.ringHomTensorMap.{u_1, u_2, u_3, u_3} A B f (↥Q) P (Submodule.subtype.{u_1, u_3} Q)) ⊔
+                    HSMul.hSMul.{u_2, max u_2 u_3, max u_2 u_3} J Top.top.{max u_2 u_3})),
+              Eq.{max (u_2 + 1) (u_3 + 1)} (↑q) (HSMul.hSMul.{u_2, max u_2 u_3, max u_2 u_3} (↑a) v) →
+                Eq.{max (u_2 + 1) (u_3 + 1)} (DT q) (HSMul.hSMul.{u_2, max u_2 u_3, max u_2 u_3} (δ a) (FT v))) →
+            (∀ (a : ↥J) (v : VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_4} A B f P')
+                (q :
+                  ↥(LinearMap.range.{u_2, u_2, max u_2 u_4, max u_2 u_4}
+                        (VasiuICM.ringHomTensorMap.{u_1, u_2, u_4, u_4} A B f (↥Q') P'
+                          (Submodule.subtype.{u_1, u_4} Q')) ⊔
+                      HSMul.hSMul.{u_2, max u_2 u_4, max u_2 u_4} J Top.top.{max u_2 u_4})),
+                Eq.{max (u_2 + 1) (u_4 + 1)} (↑q) (HSMul.hSMul.{u_2, max u_2 u_4, max u_2 u_4} (↑a) v) →
+                  Eq.{max (u_2 + 1) (u_4 + 1)} (DT' q) (HSMul.hSMul.{u_2, max u_2 u_4, max u_2 u_4} (δ a) (FT' v))) →
+              (∀ (v : P), Eq.{u_4 + 1} (g (F v)) (F' (g v))) →
+                (∀ (q : ↥Q), Eq.{u_4 + 1} (g (D q)) (D' (Subtype.mk.{u_4 + 1} (g ↑q) ⋯))) →
+                  And
+                    (∀ (v : VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_3} A B f P),
+                      Eq.{max (u_2 + 1) (u_4 + 1)}
+                        ((VasiuICM.ringHomTensorMap.{u_1, u_2, u_3, u_4} A B f P P' g) (FT v))
+                        (FT' ((VasiuICM.ringHomTensorMap.{u_1, u_2, u_3, u_4} A B f P P' g) v)))
+                    (∀
+                      (q :
+                        ↥(LinearMap.range.{u_2, u_2, max u_2 u_3, max u_2 u_3}
+                              (VasiuICM.ringHomTensorMap.{u_1, u_2, u_3, u_3} A B f (↥Q) P
+                                (Submodule.subtype.{u_1, u_3} Q)) ⊔
+                            HSMul.hSMul.{u_2, max u_2 u_3, max u_2 u_3} J Top.top.{max u_2 u_3})),
+                      Eq.{max (u_2 + 1) (u_4 + 1)}
+                        ((VasiuICM.ringHomTensorMap.{u_1, u_2, u_3, u_4} A B f P P' g) (DT q))
+                        (DT'
+                          ((VasiuICM.normalTensorEnlargedHodgeMorphism.{u_1, u_2, u_3, u_4} A B f J P P' Q Q' g hg) q)))
+'VasiuICM.normalTensorEnlargedOperators_intertwine' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 74.3ms
+	import 1.27s
+	initialization 28.9ms
+	interpretation 167ms
+	linting 0.57ms
+	parsing 0.128ms
+	typeclass inference 1.61ms

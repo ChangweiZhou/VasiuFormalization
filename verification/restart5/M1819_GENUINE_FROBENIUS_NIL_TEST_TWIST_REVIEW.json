@@ -1,0 +1,272 @@
+{
+  "review": "M1819 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T11:21:54.807903+00:00",
+  "verdict": "PASS for Genuine Frobenius nil test twist",
+  "method": "Read-only 12 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "FrobeniusNilTestTwist": {
+      "declarations": {
+        "Carrier": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": []
+        },
+        "carrierRing": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": []
+        },
+        "carrierModule": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "carrierTower": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "carrierSMulComm": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "of": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": []
+        },
+        "of_mul": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "Quot.sound"
+          ]
+        },
+        "smul_of": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "frobeniusValue": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "inr_frobeniusValue": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "frobeniusHom": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "frobeniusHom_apply": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/FrobeniusNilTestTwist.lean": {
+          "sha256": "0bec99722e7b55f65fb10de53cdcbd511df33573ab0ea01c5ec6412d75e3b7c3",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/FrobeniusNilTestTwistIndependent.lean": {
+          "sha256": "a5035673c720e3be6b431474a96027dd9370c4fd0df6167d30d1d0c083502194",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/FrobeniusNilTestTwistOriginalTypeConsumer.lean": {
+          "sha256": "7d283ddc1ab258b3137836e72664c8b2732363b78ef2b096b2d518d05d97678a",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.FrobeniusNilTestTwist.json",
+          "sha256": "9ee8e80abcd97d044c08f8f0ae6b24f0cdd48ef6604467e7fbf457e4eb1479c8",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.FrobeniusNilTestTwist.log",
+              "sha256": "b5abbe6502c587286e2965b995e50b86459c6593a7aabd841f408011892fe96e",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/FrobeniusNilTestTwist.lean",
+              "sha256": "0bec99722e7b55f65fb10de53cdcbd511df33573ab0ea01c5ec6412d75e3b7c3",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/FrobeniusNilTestTwist.olean",
+              "sha256": "d3625a564fbe1259e91ee24fc96a0621915ebac0b746975331edc4322adb9ae0",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestMap.olean",
+              "sha256": "45dbdfd26bb42779a16fb01cbe4f0e9bac1f872f9b53587be78b9f6e85d39e82",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Frobenius.ilean",
+              "sha256": "bc2d2c12e594c4541c1e1c28f17950c20f3321993b02137f7809af6ddb547085",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Frobenius.ilean.hash",
+              "sha256": "e6200bce2dcfbde6119af0246f4eedad5c7f716db32d6735e906e7114574f7c8",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Frobenius.ir",
+              "sha256": "ff411e45e3dea0300104e21e455f4e402a8529ea265a3eb1d83ca000801e1192",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Frobenius.ir.hash",
+              "sha256": "dfcbbac635e685af6f3a6645f6709e2cb195fca4e848913f1068852effa969ae",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Frobenius.olean",
+              "sha256": "066aa43c7a09134997e18f6f8abfbd70207e316dadde3fbb5202f6cb76cc91ca",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Frobenius.olean.hash",
+              "sha256": "38a9d8c2c514798c20529b1e9cb65c24dab145c4b410d48b7f9e511f919c3e94",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Frobenius.olean.private",
+              "sha256": "f50c2cc56397b815795e893b9f0124730886aa288feeac3de5a1a08e2cedb087",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Frobenius.olean.private.hash",
+              "sha256": "2a0f97c31ebd6546e3a7539363c5d3a1d517427dab67c4c533ba809bffe292a2",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Frobenius.olean.server",
+              "sha256": "0b24d4742e071877193b25df1282dac7c01017f57a79c6a621b0d2860ae55360",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Frobenius.olean.server.hash",
+              "sha256": "0d09528e4337e2a05db8ac9296797877a784b3a68f6b2242997a4f117a479195",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Frobenius.trace",
+              "sha256": "1632d01977ac48f5cde0f7a4ed31964b7c7b1d26994eb0edfa04703ea22e8a47",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-nil-test-twist-independent-20261105T111917Z.json",
+          "sha256": "0a5fcb039bef1ae45fbc760a6e3620c182374ec43c14420ce52ab09f08894d22",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-nil-test-twist-independent-20261105T111917Z.log",
+              "sha256": "a4afc740b22cf2e105f3489fab9d066cde7656f186ff1787ce727630438604ae",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/FrobeniusNilTestTwistIndependent.lean",
+              "sha256": "a5035673c720e3be6b431474a96027dd9370c4fd0df6167d30d1d0c083502194",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-nil-test-twist-consumer-20261105T111920Z.json",
+          "sha256": "7476472e456cb935e493f767c11741db5b41f29068905396c5f909bb44631f0f",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-nil-test-twist-consumer-20261105T111920Z.log",
+              "sha256": "ce08b89adc0cd87c900671052507728b87b73478af499cb3afe45c305c7ab252",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/FrobeniusNilTestTwistOriginalTypeConsumer.lean",
+              "sha256": "7d283ddc1ab258b3137836e72664c8b2732363b78ef2b096b2d518d05d97678a",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "carrier": "Carrier is the original X type and original nonunital commutative ring, not zero multiplication. of is AddEquiv.refl and multiplicative by rfl.",
+    "action": "carrierModule is exactly Module.compHom X (frobenius A p), hence a acts as original a^p. Tower and commuting-smul derived from explicitly named original ht/hc evaluated at Frobenius(a), avoiding circular instance inference.",
+    "frobenius": "Value is snd of actual Frobenius on genuine Unitization A X. Augmentation compatibility proves fst zero; inr readback identifies literal upstairs Frobenius. Additivity/multiplicativity and twisted A-linearity follow by inr injectivity and actual Frobenius laws.",
+    "consumer": "All twelve full types plus four native instance types checked; full NonUnitalAlgHom rebuild explicitly consumes toFun, zero, add, mul, smul fields. Same original variable context and identical Unitization characteristic proof under consumer-local name.",
+    "exported_scope": "Two universes each. Carrier needs no instances; carrierRing/of/of_mul only original nonunital ring. Module/smul readback need CommRing A, prime p, CharP A and original Module; tower only ht and commuting-smul only hc. Value/hom/readbacks retain both original ht and hc.",
+    "exclusions": [
+      "No CharP X premise",
+      "No nilpotence or squarezero premise or conclusion",
+      "No theta comparison, Phi, Witt coefficient equivalence, or geometric endpoint"
+    ],
+    "history": "Failed native compatibility attempts retained; acceptance current explicit ht/hc proofs only."
+  }
+}

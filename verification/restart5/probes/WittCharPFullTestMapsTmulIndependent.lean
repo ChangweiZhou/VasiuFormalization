@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPFullTestMapsTmul
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalFullTestMaps_tmul
+#print axioms VasiuICM.wittCharPOriginalFullTestMaps_tmul

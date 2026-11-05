@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCharPModuleTangentLinear",
+  "start_utc": "2026-11-05T06:25:54.619778+00:00",
+  "source_sha256": "55c0606e8174bfb0059f5aa1212142ea78de89367fb3ce08b3c30ab811c0d198",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPModuleTangentLinear.olean",
+    "RequestProject/Reuse/WittCharPModuleTangentLinear.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPModuleTangentMaps": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPModuleTangentMaps.olean",
+        "bytes": 1212544,
+        "sha256": "9e466dabfbc98cb33d1fdd2f407ab8fafa1e729dc777449dc81151cb7150d9c9"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPUnitizationActualScalarAction": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationActualScalarAction.olean",
+        "bytes": 591072,
+        "sha256": "1c421b163e05277efc3a428ee98de2d09ec560ee7d61f7557c09c75005b709be"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalTangentTargetComparisons": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalTangentTargetComparisons.olean",
+        "bytes": 196520,
+        "sha256": "03f8286e0e0768401558970e709489c64721647811bc5e9c0b0be581a6fcb433"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T06:26:26.109578+00:00",
+  "log_sha256": "00abc7e7eb7b1416ecb2c8ce26938c4a797b7acf262cf3ee703d9c0ca8c43331",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPModuleTangentLinear.olean",
+      "bytes": 1483728,
+      "sha256": "9ba5c43d7bf619f22c598703b1bd0333b046a8ea827b0c995eb0944a2ac9dfd9"
+    }
+  ]
+}

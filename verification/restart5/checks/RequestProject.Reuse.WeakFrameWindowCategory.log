@@ -1,0 +1,105 @@
+import took 1.24s
+VasiuICM.WeakFrameWindow.{u_1,
+  u_2} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (I : Ideal.{u_1} R) →
+      (σ : RingHom.{u_1, u_1} R R) → LinearMap.{u_1, u_1, u_1, u_1} σ (↥I) R → Type (max (u_2 + 1) u_1)
+'VasiuICM.WeakFrameWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 107ms
+VasiuICM.weakFrameWindowCoeSort.{u_1,
+  u_2} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (I : Ideal.{u_1} R) →
+      (σ : RingHom.{u_1, u_1} R R) →
+        (δ : LinearMap.{u_1, u_1, u_1, u_1} σ (↥I) R) →
+          CoeSort.{max (u_2 + 2) (u_1 + 1), u_2 + 2} (VasiuICM.WeakFrameWindow.{u_1, u_2} R I σ δ) (Type u_2)
+'VasiuICM.weakFrameWindowCoeSort' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 106ms
+VasiuICM.WeakFrameWindowHom.{u_1,
+  u_2} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (I : Ideal.{u_1} R) →
+      (σ : RingHom.{u_1, u_1} R R) →
+        (δ : LinearMap.{u_1, u_1, u_1, u_1} σ (↥I) R) →
+          VasiuICM.WeakFrameWindow.{u_1, u_2} R I σ δ → VasiuICM.WeakFrameWindow.{u_1, u_2} R I σ δ → Type u_2
+'VasiuICM.WeakFrameWindowHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 108ms
+VasiuICM.weakFrameWindowHom_ext.{u_1,
+  u_2} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (I : Ideal.{u_1} R) (σ : RingHom.{u_1, u_1} R R)
+  (δ : LinearMap.{u_1, u_1, u_1, u_1} σ (↥I) R) (X Y : VasiuICM.WeakFrameWindow.{u_1, u_2} R I σ δ)
+  (a b : VasiuICM.WeakFrameWindowHom.{u_1, u_2} R I σ δ X Y),
+  Eq.{u_2 + 1} (VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} a)
+      (VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} b) →
+    Eq.{u_2 + 1} a b
+'VasiuICM.weakFrameWindowHom_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 108ms
+VasiuICM.weakFrameWindowHomId.{u_1,
+  u_2} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (I : Ideal.{u_1} R) →
+      (σ : RingHom.{u_1, u_1} R R) →
+        (δ : LinearMap.{u_1, u_1, u_1, u_1} σ (↥I) R) →
+          (X : VasiuICM.WeakFrameWindow.{u_1, u_2} R I σ δ) → VasiuICM.WeakFrameWindowHom.{u_1, u_2} R I σ δ X X
+'VasiuICM.weakFrameWindowHomId' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 104ms
+VasiuICM.weakFrameWindowHomComp.{u_1,
+  u_2} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (I : Ideal.{u_1} R) →
+      (σ : RingHom.{u_1, u_1} R R) →
+        (δ : LinearMap.{u_1, u_1, u_1, u_1} σ (↥I) R) →
+          (X Y Z : VasiuICM.WeakFrameWindow.{u_1, u_2} R I σ δ) →
+            VasiuICM.WeakFrameWindowHom.{u_1, u_2} R I σ δ X Y →
+              VasiuICM.WeakFrameWindowHom.{u_1, u_2} R I σ δ Y Z → VasiuICM.WeakFrameWindowHom.{u_1, u_2} R I σ δ X Z
+'VasiuICM.weakFrameWindowHomComp' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 104ms
+VasiuICM.weakFrameWindowCategory.{u_1,
+  u_2} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (I : Ideal.{u_1} R) →
+      (σ : RingHom.{u_1, u_1} R R) →
+        (δ : LinearMap.{u_1, u_1, u_1, u_1} σ (↥I) R) →
+          CategoryTheory.Category.{u_2, max (u_2 + 1) u_1} (VasiuICM.WeakFrameWindow.{u_1, u_2} R I σ δ)
+'VasiuICM.weakFrameWindowCategory' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 109ms
+VasiuICM.weakFrameWindow_id_linear.{u_1,
+  u_2} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (I : Ideal.{u_1} R) (σ : RingHom.{u_1, u_1} R R)
+  (δ : LinearMap.{u_1, u_1, u_1, u_1} σ (↥I) R) (X : VasiuICM.WeakFrameWindow.{u_1, u_2} R I σ δ),
+  Eq.{u_2 + 1}
+    (VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} (CategoryTheory.CategoryStruct.id.{u_2, max (u_2 + 1) u_1} X))
+    LinearMap.id.{u_1, u_2}
+'VasiuICM.weakFrameWindow_id_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 106ms
+VasiuICM.weakFrameWindow_comp_linear.{u_1,
+  u_2} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (I : Ideal.{u_1} R) (σ : RingHom.{u_1, u_1} R R)
+  (δ : LinearMap.{u_1, u_1, u_1, u_1} σ (↥I) R) (X Y Z : Vas.olean serialization took 181ms
+iuICM.WeakFrameWindow.{u_1, u_2} R I σ δ)
+  (a : Quiver.Hom.{u_2, max (u_2 + 1) u_1} X Y) (b : Quiver.Hom.{u_2, max (u_2 + 1) u_1} Y Z),
+  Eq.{u_2 + 1}
+    (VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2}
+      (CategoryTheory.CategoryStruct.comp.{u_2, max (u_2 + 1) u_1} a b))
+    (VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} b ∘ₗ VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} a)
+'VasiuICM.weakFrameWindow_comp_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 107ms
+cumulative profiling times:
+	.olean serialization 181ms
+	attribute application 6.09ms
+	compilation (IR) 1.55ms
+	compilation (LCNF base) 4.73ms
+	compilation (LCNF mono) 1.17ms
+	congr simp thm 16.7ms
+	elaboration 1.14s
+	fix level params 0.858ms
+	import 1.24s
+	initialization 28.9ms
+	instantiate metavars 1.99ms
+	interpretation 215ms
+	let-to-have transformation 0.21ms
+	linting 8.65ms
+	parsing 4.92ms
+	process pre-definitions 23.3ms
+	share common exprs 1.62ms
+	simp 2.3ms
+	tactic execution 48.5ms
+	type checking 324ms
+	typeclass inference 283ms

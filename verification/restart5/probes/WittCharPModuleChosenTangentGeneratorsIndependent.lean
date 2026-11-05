@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPModuleChosenTangentGenerators
+set_option pp.universes true
+#check @VasiuICM.wittCharPModuleChosenTangentGenerator
+#print axioms VasiuICM.wittCharPModuleChosenTangentGenerator
+#check @VasiuICM.wittCharPModuleChosenTangentEquiv_generator
+#print axioms VasiuICM.wittCharPModuleChosenTangentEquiv_generator

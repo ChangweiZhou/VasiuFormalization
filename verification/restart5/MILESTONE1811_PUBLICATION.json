@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T10:49:18.889193+00:00",
+  "status": "checked-local; TwistedVerschiebungStepNaturality; post-publication cutoff",
+  "parent_milestone": 1810,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPOriginalTestWindowMorphism"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalTestWindowMorphism.lean",
+      "original_sha256": "0949b658383c6ab25f211431d4fa76cae2562dddde5f6695dcfee76ac21ef287"
+    },
+    {
+      "path": "verification/restart5/M1811_ACTUAL_TEST_WINDOW_MORPHISM_SQUARES_REVIEW.json",
+      "original_sha256": "81d82646bcd0b01fea17e715fe6fd2d2567130e888de0bae456815b3bbfb1c41"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1811.md",
+      "original_sha256": "7c803faf5cfcb5978fe9a669e0941d2412af19bd71fdce928e63038e3a2c7eef"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalTestWindowMorphism.json",
+      "original_sha256": "76d81bf0beba8278bc61a39aff29673c378c5a3b731235fabfb28afe3d9ac3a7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalTestWindowMorphism.log",
+      "original_sha256": "4cc430a43d79bd3bee4154e5e0659dae812648e5dce582af943bfc541fdc846b"
+    },
+    {
+      "path": "verification/restart5/checks/test-window-morphism-consumer-20261105T104746Z.json",
+      "original_sha256": "9523c5c4bbeee78e8cd44e4a06be020e680ef2dcc243ebedcb2548a96564591e"
+    },
+    {
+      "path": "verification/restart5/checks/test-window-morphism-consumer-20261105T104746Z.log",
+      "original_sha256": "e811f1ccaaeabff74b8283da451c897757c62cdac7bfac8a90589f93d8bd4b8c"
+    },
+    {
+      "path": "verification/restart5/checks/test-window-morphism-independent-20261105T104744Z.json",
+      "original_sha256": "f067a69ad016a4173fafd75f0693ce2c80021c9bfeeaebfc1ba7bc61e0f19bc0"
+    },
+    {
+      "path": "verification/restart5/checks/test-window-morphism-independent-20261105T104744Z.log",
+      "original_sha256": "3b2cc4c56ddffcd8a5622eec2d3ad2193804d9562c4d35a029a38624c4c215e5"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalTestWindowMorphismIndependent.lean",
+      "original_sha256": "290678dde065ee99883491050ae2abbfa529d8cbaa317e4f418eec24f8f2804c"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalTestWindowMorphismOriginalTypeConsumer.lean",
+      "original_sha256": "9839d280fa0dbd91ffcf705daab0eea3ce8215910080b743e4121c92f96098ee"
+    }
+  ]
+}

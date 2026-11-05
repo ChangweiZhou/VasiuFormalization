@@ -1,0 +1,117 @@
+import took 1.4s
+VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_coeff_zero_iff.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (z :
+    ↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p
+        (Unitization.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X))
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X))))),
+  Iff
+    (Eq.{max (u_1 + 1) (u_3 + 1)}
+      (WittVector.coeff.{max u_1 u_3}
+        (↑((VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn X d hd) z)) 0)
+      0)
+    (Eq.{max (u_1 + 1) (u_3 + 1)} (WittVector.coeff.{max u_1 u_3} (↑z) 0) 0)
+'VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_coeff_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 406ms
+VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_mem_constantKernel_iff.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (z :
+    ↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p
+        (Unitization.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X))
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X))))),
+  Iff
+    (Membership.mem.{max u_1 u_3, max u_1 u_3}
+      (RingHom.ker.{max u_1 u_3, max u_1 u_3, max u_1 u_3} WittVector.constantCoeff.{max u_1 u_3})
+      ↑((VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn X d hd) z))
+    (Membership.mem.{max u_1 u_3, max u_1 u_3}
+      (RingHom.ker.{max u_1 u_3, max u_1 u_3, max u_1 u_3} WittVector.constantCoeff.{max u_1 u_3}) ↑z)
+'VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_mem_constantKernel_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 429ms
+VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_symm_coeff_zero_iff.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (z :
+    ↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p (Unitization.{u_1, u_3} A X)
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)))),
+  Iff
+    (Eq.{max (u_1 + 1) (u_3 + 1)}
+      (WittVector.coeff.{max u_1 u_3}
+        (↑((LinearEquiv.symm.{u_1, u_1, max u_1 u_3, max u_1 u_3}
+              (VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn X d hd))
+            z))
+        0)
+      0)
+    (Eq.{max (u_1 + 1) (u_3 + 1)} (WittVector.coeff.{max u_1 u_3} (↑z) 0) 0)
+'VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_symm_coeff_zero_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 410ms
+VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_symm_mem_constantKernel_iff.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (z :
+    ↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p (Unitization.{u_1, u_3} A X)
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)))),
+  Iff
+    (Membership.mem.{max u_1 u_3, max u_1 u_3}
+      (RingHom.ker.{max u_1 u_3, max u_1 u_3, max u_1 u_3} WittVector.constantCoeff.{max u_1 u_3})
+      ↑((LinearEquiv.symm.{u_1, u_1, max u_1 u_3, max u_1 u_3}
+            (VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn X d hd))
+          z))
+    (Membership.mem.{max u_1 u_3, max u_1 u_3}
+      (RingHom.ker.{max u_1 u_3, max u_1 u_3, max u_1 u_3} WittVector.constantCoeff.{max u_1 u_3}) ↑z)
+'VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_symm_mem_constantKernel_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 399ms
+cumulative profiling times:
+	elaboration 1.65s
+	import 1.4s
+	initialization 32.4ms
+	interpretation 158ms
+	linting 1.39ms
+	parsing 0.396ms

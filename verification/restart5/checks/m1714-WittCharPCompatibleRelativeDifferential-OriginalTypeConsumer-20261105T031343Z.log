@@ -1,0 +1,43 @@
+import took 1.52s
+typeclass inference of CoeFun took 109ms
+typeclass inference of CoeFun took 112ms
+typeclass inference of CoeFun took 173ms
+type checking took 168ms
+elaboration took 499ms
+typeclass inference of AddGroup took 137ms
+typeclass inference of AddGroup took 149ms
+typeclass inference of AddGroup took 146ms
+typeclass inference of AddGroup took 136ms
+typeclass inference of AddZero took 178ms
+typeclass inference of AddZero took 175ms
+type checking took 153ms
+elaboration took 415ms
+typeclass inference of CoeFun took 356ms
+typeclass inference of AddGroup took 137ms
+typeclass inference of AddGroup took 124ms
+typeclass inference of AddSubgroup.Normal took 105ms
+typeclass inference of CoeFun took 102ms
+typeclass inference of AddGroup took 144ms
+typeclass inference of AddGroup took 128ms
+typeclass inference of AddSubgroup.Normal took 102ms
+typeclass inference of CoeFun took 108ms
+type checking took 180ms
+elaboration took 491ms
+cumulative profiling times:
+	attribute application 0.0488ms
+	compilation (IR) 0.76ms
+	compilation (LCNF base) 2.69ms
+	compilation (LCNF mono) 0.29ms
+	elaboration 1.48s
+	fix level params 4ms
+	import 1.52s
+	initialization 29ms
+	instantiate metavars 0.0854ms
+	interpretation 309ms
+	let-to-have transformation 1.64ms
+	linting 14.5ms
+	parsing 19.2ms
+	process pre-definitions 31.4ms
+	share common exprs 9.48ms
+	type checking 516ms
+	typeclass inference 9.83s

@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCharPOriginalFrobeniusVerschiebungMorphism",
+  "start_utc": "2026-11-05T10:30:06.835536+00:00",
+  "source_sha256": "b557ae3b1bf90ef5f88a3692e69c2b6a223d24670d22edec0f84ceea516eb10e",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusVerschiebungMorphism.olean",
+    "RequestProject/Reuse/WittCharPOriginalFrobeniusVerschiebungMorphism.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeCanonical": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeCanonical.olean",
+        "bytes": 507352,
+        "sha256": "4b6a7b21ad503907f4127c0afe551ac000147cd28d39aaccfe38f31ac8e1356c"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalFullVerschiebungCanonical": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullVerschiebungCanonical.olean",
+        "bytes": 309808,
+        "sha256": "d789827b3049691deaedcf61ba84b908405200a2f5279119bf417520f8106531"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalFullFrobeniusRelation": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullFrobeniusRelation.olean",
+        "bytes": 277824,
+        "sha256": "85cc8f1881a11774245101b34fb9068224f3a244d2670b2e8e60ddd88dbf9133"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T10:30:39.988959+00:00",
+  "log_sha256": "26faa7b1af6c1c1fa342ec989b448505b6298c7e6002779986152704964f5fea",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusVerschiebungMorphism.olean",
+      "bytes": 631520,
+      "sha256": "0375acfae8208bb88fc7f3ad9b8528679eea7e7a4484497353fb4fe963f0e586"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+import took 1.22s
+VasiuICM.idealCoefficientHodge_induction.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (l : Type u_3) (t : Type u_4) [Fintype.{u_3} l] [Fintype.{u_4} t]
+  (P : Type u_5) [inst_3 : AddCommGroup.{u_5} P] [inst_4 : Module.{u_1, u_5} R P]
+  (e :
+    LinearEquiv.{u_1, u_1, max (max u_1 u_4) u_3 u_1, u_5} (RingHom.id.{u_1} R)
+      (Prod.{max u_3 u_1, max u_1 u_4} (l → R) (t → R)) P)
+  (S : Type u_2) [inst_5 : CommRing.{u_2} S] (f : RingHom.{u_1, u_2} R S) (K : Ideal.{u_2} S) (I : Ideal.{u_1} R)
+  (J : Ideal.{u_2} S) (Q : Submodule.{u_1, u_5} R P),
+  Eq.{max (max (u_3 + 1) (u_1 + 1)) (u_4 + 1)} (Submodule.comap.{u_1, u_1, max (max u_3 u_1) u_4, u_5} (↑e) Q)
+      (LinearMap.range.{u_1, u_1, max (max u_3 u_1) u_4, max (max u_3 u_1) u_4}
+        (VasiuICM.idealNormalInclusion.{u_1, u_3, u_4} R I l t)) →
+    LE.le.{u_1} I (Ideal.comap.{u_1, u_2, max u_1 u_2} f J) →
+      ∀ (H : TensorProduct.{u_1, u_2, u_5} R (↥K) P → Prop),
+        H 0 →
+          (∀ (x y : TensorProduct.{u_1, u_2, u_5} R (↥K) P),
+              H x → H y → H (HAdd.hAdd.{max u_5 u_2, max u_5 u_2, max u_5 u_2} x y)) →
+            (∀ (k : ↥K) (q : ↥Q), H (TensorProduct.tmul.{u_1, u_2, u_5} R k ↑q)) →
+              (∀ (k : ↥K) (x : P), Membership.mem.{u_2, u_2} J ↑k → H (TensorProduct.tmul.{u_1, u_2, u_5} R k x)) →
+                ∀ (y : TensorProduct.{u_1, u_2, u_5} R (↥K) P),
+                  Membership.mem.{max u_5 u_2, max u_5 u_2}
+                      (LinearMap.range.{u_2, u_2, max u_5 u_2, max u_5 u_2}
+                          (VasiuICM.ringHomTensorMap.{u_1, u_2, u_5, u_5} R S f (↥Q) P
+                            (Submodule.subtype.{u_1, u_5} Q)) ⊔
+                        HSMul.hSMul.{u_2, max u_5 u_2, max u_5 u_2} J Top.top.{max u_5 u_2})
+                      ((VasiuICM.idealCoefficientTensorInclusion.{u_1, u_2, u_5} R P S f K) y) →
+                    H y
+'VasiuICM.idealCoefficientHodge_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 199ms
+cumulative profiling times:
+	elaboration 200ms
+	import 1.22s
+	initialization 29.2ms
+	interpretation 133ms
+	linting 0.49ms
+	parsing 0.112ms
+	typeclass inference 0.809ms

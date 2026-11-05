@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPRelativeWindowTensorNaturality
+set_option pp.universes true
+#print VasiuICM.wittCharPRelativeWindowTensorMap_natural
+#print axioms VasiuICM.wittCharPRelativeWindowTensorMap_natural

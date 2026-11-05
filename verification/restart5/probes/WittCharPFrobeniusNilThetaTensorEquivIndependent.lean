@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPFrobeniusNilThetaTensorEquiv
+set_option pp.universes true
+#print VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv
+#print VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv_tmul
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv_tmul
+#print VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv_symm_tmul
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv_symm_tmul

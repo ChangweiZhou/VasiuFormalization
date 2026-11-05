@@ -1,0 +1,59 @@
+import took 1.64s
+VasiuICM.wittCharPUnitizationRelativeHodge_coordinates.{u_1, u_2, u_3, u_4, u_5,
+  u_6} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (P : Type u_4) [inst_10 : AddCommGroup.{u_4} P]
+  [inst_11 : Module.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P) (ιL : Type u_5)
+  (ιT : Type u_6) [inst_12 : Fintype.{u_5} ιL] [inst_13 : Fintype.{u_6} ιT]
+  (e :
+    LinearEquiv.{u_1, u_1, max (max u_1 u_6) u_1 u_5, u_4}
+      (RingHom.id.{u_1} ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (Prod.{max u_1 u_5, max u_1 u_6} (ιL → ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (ιT → ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)))
+      P),
+  Eq.{max (max (u_1 + 1) (u_5 + 1)) (u_6 + 1)} (Submodule.comap.{u_1, u_1, max (max u_1 u_5) u_6, u_4} (↑e) Q)
+      (LinearMap.range.{u_1, u_1, max (max u_1 u_5) u_6, max (max u_1 u_5) u_6}
+        (VasiuICM.idealNormalInclusion.{u_1, u_5, u_6}
+          (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+          (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)) ιL ιT)) →
+    ∀
+      (w :
+        TensorProduct.{u_1, max u_1 u_3, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+          (↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p (Unitization.{u_1, u_3} A X)
+              (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X))))
+          P),
+      Iff
+        (Membership.mem.{max (max u_1 u_4) u_3, max (max u_1 u_4) u_3}
+          (VasiuICM.wittCharPUnitizationRelativeHodge.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn X d hd P Q) w)
+        (∀ (a : ιT),
+          Eq.{max (u_1 + 1) (u_3 + 1)}
+            (WittVector.coeff.{max u_1 u_3}
+              (↑(((VasiuICM.normalCoefficientTensorEquiv.{u_1, max u_1 u_3, u_5, u_6, u_4}
+                        (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                        (↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p (Unitization.{u_1, u_3} A X)
+                            (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+                              (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X))))
+                        ιL ιT P e)
+                      w).2
+                  a))
+              0)
+            0)
+'VasiuICM.wittCharPUnitizationRelativeHodge_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 471ms
+cumulative profiling times:
+	elaboration 473ms
+	import 1.64s
+	initialization 29.1ms
+	interpretation 160ms
+	linting 0.507ms
+	parsing 0.114ms

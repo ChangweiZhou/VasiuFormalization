@@ -1,0 +1,91 @@
+import took 1.17s
+VasiuFrobeniusNilTest.theta_augmentation_map_le.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X]
+  [ht : IsScalarTower.{u_1, u_2, u_2} A X X] [hc : SMulCommClass.{u_1, u_2, u_2} A X X],
+  LE.le.{max u_1 u_2}
+    (Ideal.map.{max u_1 u_2, max u_1 u_2, max u_1 u_2} (VasiuFrobeniusNilTest.theta.{u_1, u_2} A p X)
+      (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}
+        (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X))))
+    (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A X))
+'VasiuFrobeniusNilTest.theta_augmentation_map_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 138ms
+VasiuFrobeniusNilTest.augmentation_pow_eq_bot.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X]
+  [ht : IsScalarTower.{u_1, u_2, u_2} A X X] [hc : SMulCommClass.{u_1, u_2, u_2} A X X] (d : Nat),
+  LT.lt.{0} 0 d →
+    Eq.{max (u_1 + 1) (u_2 + 1)}
+        (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+          (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A X)) d)
+        Bot.bot.{max u_1 u_2} →
+      Eq.{max (u_1 + 1) (u_2 + 1)}
+        (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+          (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}
+            (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X)))
+          d)
+        Bot.bot.{max u_1 u_2}
+'VasiuFrobeniusNilTest.augmentation_pow_eq_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 160ms
+VasiuFrobeniusNilTest.augmentation_pow_succ_eq_bot.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X]
+  [ht : IsScalarTower.{u_1, u_2, u_2} A X X] [hc : SMulCommClass.{u_1, u_2, u_2} A X X] (d : Nat),
+  Eq.{max (u_1 + 1) (u_2 + 1)}
+      (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+        (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A X)) d)
+      Bot.bot.{max u_1 u_2} →
+    Eq.{max (u_1 + 1) (u_2 + 1)}
+      (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+        (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X)))
+        (HAdd.hAdd.{0, 0, 0} d 1))
+      Bot.bot.{max u_1 u_2}
+'VasiuFrobeniusNilTest.augmentation_pow_succ_eq_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 157ms
+VasiuFrobeniusNilTest.augmentation_nilpotent.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X]
+  [ht : IsScalarTower.{u_1, u_2, u_2} A X X] [hc : SMulCommClass.{u_1, u_2, u_2} A X X],
+  (∃ d,
+      Eq.{max (u_1 + 1) (u_2 + 1)}
+        (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+          (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A X)) d)
+        Bot.bot.{max u_1 u_2}) →
+    ∃ d,
+      Eq.{max (u_1 + 1) (u_2 + 1)}
+        (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+          (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}
+            (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X)))
+          d)
+        Bot.bot.{max u_1 u_2}
+'VasiuFrobeniusNilTest.augmentation_nilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 157ms
+VasiuFrobeniusNilTest.nilObject.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (p : Nat) →
+      [Fact (Nat.Prime p)] →
+        [CharP.{u_1} A p] →
+          (X : Type u_2) →
+            [inst_3 : NonUnitalCommRing.{u_2} X] →
+              [inst_4 : Module.{u_1, u_2} A X] →
+                [ht : IsScalarTower.{u_1, u_2, u_2} A X X] →
+                  [hc : SMulCommClass.{u_1, u_2, u_2} A X X] →
+                    (∃ d,
+                        Eq.{max (u_1 + 1) (u_2 + 1)}
+                          (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+                            (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}
+                              (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A X))
+                            d)
+                          Bot.bot.{max u_1 u_2}) →
+                      VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A
+'VasiuFrobeniusNilTest.nilObject' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 157ms
+cumulative profiling times:
+	elaboration 770ms
+	import 1.17s
+	initialization 30.3ms
+	interpretation 136ms
+	linting 1.55ms
+	parsing 0.486ms

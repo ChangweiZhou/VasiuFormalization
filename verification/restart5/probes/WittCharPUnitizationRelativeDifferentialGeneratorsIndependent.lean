@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPUnitizationRelativeDifferentialGenerators
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationRelativeDifferential_hodge_tmul
+#print axioms VasiuICM.wittCharPUnitizationRelativeDifferential_hodge_tmul
+#check @VasiuICM.wittCharPUnitizationRelativeDifferential_zeroHead_tmul
+#print axioms VasiuICM.wittCharPUnitizationRelativeDifferential_zeroHead_tmul

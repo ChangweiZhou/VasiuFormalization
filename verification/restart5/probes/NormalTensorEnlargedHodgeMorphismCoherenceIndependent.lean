@@ -1,0 +1,6 @@
+import RequestProject.Reuse.NormalTensorEnlargedHodgeMorphismCoherence
+set_option pp.universes true
+#check @VasiuICM.normalTensorEnlargedHodgeMorphism_id
+#print axioms VasiuICM.normalTensorEnlargedHodgeMorphism_id
+#check @VasiuICM.normalTensorEnlargedHodgeMorphism_comp
+#print axioms VasiuICM.normalTensorEnlargedHodgeMorphism_comp

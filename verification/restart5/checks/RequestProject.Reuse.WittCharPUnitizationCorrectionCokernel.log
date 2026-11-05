@@ -1,0 +1,321 @@
+import took 1.56s
+typeclass inference of CoeFun took 174ms
+typeclass inference of HSub took 108ms
+typeclass inference of HSub took 128ms
+typeclass inference of Module took 125ms
+tactic execution of Lean.Parser.Tactic.refine took 106ms
+tactic execution of Lean.Parser.Tactic.refine took 123ms
+tactic execution of Lean.Parser.Tactic.refine took 135ms
+tactic execution of Lean.Parser.Tactic.refine took 134ms
+tactic execution of Lean.Parser.Tactic.refine took 138ms
+tactic execution of Lean.Parser.Tactic.refine took 138ms
+tactic execution of Lean.Parser.Tactic.refine took 136ms
+tactic execution of Lean.Parser.Tactic.refine took 138ms
+tactic execution of Lean.Parser.Tactic.refine took 268ms
+tactic execution of Lean.Parser.Tactic.refine took 234ms
+tactic execution of Lean.Parser.Tactic.refine took 234ms
+tactic execution of Lean.Parser.Tactic.exact took 687ms
+type checking took 1.37s
+elaboration took 683ms
+typeclass inference of Add took 132ms
+typeclass inference of Add took 419ms
+tactic execution of Lean.Parser.Tactic.refine took 132ms
+tactic execution of Lean.Parser.Tactic.exact took 1.27s
+type checking took 101ms
+type checking took 1.51s
+elaboration took 293ms
+typeclass inference of CoeFun took 510ms
+typeclass inference of CoeFun took 297ms
+tactic execution of Lean.Parser.Tactic.refine took 130ms
+tactic execution of Lean.Parser.Tactic.exact took 1.41s
+type checking took 1.56s
+elaboration took 492ms
+VasiuICM.wittCharPUnitizationRelativeDifferential_eq_shift_sub.{u_1, u_2, u_3,
+  u_4} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (h2 :
+    Eq.{(max u_1 u_3) + 1}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) 2)
+      Bot.bot.{max u_1 u_3})
+  (P : Type u_4) [inst_10 : AddCommGroup.{u_4} P]
+  [inst_11 : Module.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_12 : Module.Finite.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_13 : Module.Projective.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_4}
+      (HSMul.hSMul.{u_1, u_4, u_4}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_4})
+      Q)
+  (D : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P)
+  (F : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P P)
+  (hact :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P) (q : ↥Q),
+      Eq.{u_4 + 1} (↑q) (HSMul.hSMul.{u_1, u_4, u_4} (↑a) v) →
+        Eq.{u_4 + 1} (D q)
+          (HSMul.hSMul.{u_1, u_4, u_4} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F v)))
+  (hD :
+    Eq.{u_4 + 1}
+      (Submodule.span.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_4, u_4 + 1} ⇑D))
+      Top.top.{u_4})
+  (hproj :
+    Module.Projective.{u_1, u_4}
+      (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (HasQuotient.Quotient.{u_4, u_4} P Q))
+  (q : ↥(VasiuICM.wittCharPUnitizationRelativeHodge.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn X d hd P Q)),
+  Eq.{max (max (u_1 + 1) (u_4 + 1)) (u_3 + 1)}
+    ((VasiuICM.wittCharPRelativeDifferential.{u_1, max u_3 u_1, u_2, u_2, u_4, u_1, u_2} p A k
+        (Unitization.{u_1, u_3} A X) k ρ hρ (VasiuNilpotentSplitTest.residue.{u_1, u_3, u_2} A X ρ) ⋯ n
+        (HMul.hMul.{0, 0, 0} n d) hn ⋯ (VasiuNilpotentSplitTest.sectionMap.{u_1, u_3} A X) (RingHom.id.{u_2} k) ⋯ A k ρ
+        hρ n hn (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X) (RingHom.id.{u_2} k) ⋯ P Q hIP D F hact hD hproj)
+      q)
+    (HSub.hSub.{max (max u_1 u_4) u_3, max (max u_1 u_4) u_3, max (max u_1 u_4) u_3}
+      ((VasiuICM.wittCharPArbitraryRelativeTensorShift.{u_1, u_2, max u_3 u_1, u_2, u_4, u_1} p A k
+          (Unitization.{u_1, u_3} A X) k ρ hρ (VasiuNilpotentSplitTest.residue.{u_1, u_3, u_2} A X ρ) ⋯ n
+          (HMul.hMul.{0, 0, 0} n d) hn ⋯ (VasiuNilpotentSplitTest.sectionMap.{u_1, u_3} A X) (RingHom.id.{u_2} k) ⋯ A
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X) h2 P F)
+        ↑q)
+      ↑q)
+'VasiuICM.wittCharPUnitizationRelativeDifferential_eq_shift_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 954ms
+VasiuICM.wittCharPUnitizationCorrectionCokernelEquiv.{u_1, u_2, u_3,
+  u_4} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [inst_2 : CharP.{u_1} A p] →
+          (k : Type u_2) →
+            [inst_3 : Field.{u_2} k] →
+              [inst_4 : CharP.{u_2} k p] →
+                [inst_5 : PerfectRing.{u_2} k p] →
+                  (ρ : RingHom.{u_1, u_2} A k) →
+                    (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) →
+                      (n : Nat) →
+                        (hn :
+                            Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n)
+                              Bot.bot.{u_1}) →
+                          (X : Type u_3) →
+                            [inst_6 : NonUnitalCommRing.{u_3} X] →
+                              [inst_7 : Module.{u_1, u_3} A X] →
+                                [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X] →
+                                  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] →
+                                    (d : Nat) →
+                                      (hd :
+                                          Eq.{max (u_1 + 1) (u_3 + 1)}
+                                            (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+                                              (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+                                                (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X))
+                                              d)
+                                            Bot.bot.{max u_1 u_3}) →
+                                        Eq.{(max u_1 u_3) + 1}
+                                            (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+                                              (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+                                                (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X))
+                                              2)
+                                            Bot.bot.{max u_1 u_3} →
+                                          (P : Type u_4) →
+                                            [inst_10 : AddCommGroup.{u_4} P] →
+                                              [inst_11 :
+                                                  Module.{u_1, u_4}
+                                                    (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                                                    P] →
+                                                [inst_12 :
+                                                    Module.Finite.{u_1, u_4}
+                                                      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n
+                                                          hn))
+                                                      P] →
+                                                  [inst_13 :
+                                                      Module.Projective.{u_1, u_4}
+                                                        (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n
+                                                            hn))
+                                                        P] →
+                                                    (Q :
+                                                        Submodule.{u_1, u_4}
+                                                          (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n
+                                                              hn))
+                                                          P) →
+                                                      (hIP :
+                                                          LE.le.{u_4}
+                                                            (HSMul.hSMul.{u_1, u_4, u_4}
+                                                              (RingHom.ker.{u_1, u_1, u_1}
+                                                                (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p
+                                                                  A k ρ hρ n hn))
+                                                              Top.top.{u_4})
+                                                            Q) →
+                                                        (D :
+                                                            LinearMap.{u_1, u_1, u_4, u_4}
+                                                              (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ
+                                                                hρ n hn)
+                                                              (↥Q) P) →
+                                                          (F :
+                                                              LinearMap.{u_1, u_1, u_4, u_4}
+                                                                (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k
+                                                                  ρ hρ n hn)
+                                                                P P) →
+                                                            (hact :
+                                                                ∀
+                                                                  (a :
+                                                                    ↥(RingHom.ker.{u_1, u_1, u_1}
+                                                                        (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1,
+                                                                            u_2}
+                                                                          p A k ρ hρ n hn)))
+                                                                  (v : P) (q : ↥Q),
+                                                                  Eq.{u_4 + 1} (↑q)
+                                                                      (HSMul.hSMul.{u_1, u_4, u_4} (↑a) v) →
+                                                                    Eq.{u_4 + 1} (D q)
+                                                                      (HSMul.hSMul.{u_1, u_4, u_4}
+                                                                        ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1,
+                                                                              u_2}
+                                                                            p A k ρ hρ n hn)
+                                                                          a)
+                                                                        (F v))) →
+                                                              (hD :
+                                                                  Eq.{u_4 + 1}
+                                                                    (Submodule.span.{u_1, u_4}
+                                                                      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2}
+                                                                          p A k ρ hρ n hn))
+                                                                      (Set.range.{u_4, u_4 + 1} ⇑D))
+                                                                    Top.top.{u_4}) →
+                                                                (hproj :
+                                                                    Module.Projective.{u_1, u_4}
+                                                                      (HasQuotient.Quotient.{u_1, u_1}
+                                                                        (↥(VasiuICM.wittCharPRestrictedSubring.{u_1,
+                                                                              u_2}
+                                                                            p A k ρ hρ n hn))
+                                                                        (RingHom.ker.{u_1, u_1, u_1}
+                                                                          (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1,
+                                                                              u_2}
+                                                                            p A k ρ hρ n hn)))
+                                                                      (HasQuotient.Quotient.{u_4, u_4} P Q)) →
+                                                                  AddEquiv.{max (max (max u_1 u_4) u_3) u_4 u_1 u_3,
+                                                                      max (max u_4 u_3) u_1}
+                                                                    (HasQuotient.Quotient.{max u_4 u_1 u_3,
+                                                                        max (max u_1 u_4) u_3}
+                                                                      (TensorProduct.{u_1, max u_1 u_3, u_4}
+                                                                        (↥(VasiuICM.wittCharPRestrictedSubring.{u_1,
+                                                                              u_2}
+                                                                            p A k ρ hρ n hn))
+                                                                        (↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p
+                                                                            (Unitization.{u_1, u_3} A X)
+                                                                            (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+                                                                              (VasiuNilpotentSplitTest.augmentation.{u_1,
+                                                                                  u_3}
+                                                                                A X))))
+                                                                        P)
+                                                                      (Submodule.toAddSubgroup.{u_1,
+                                                                          max (max u_1 u_4) u_3}
+                                                                        (VasiuICM.wittCharPUnitizationRelativeHodge.{u_1,
+                                                                            u_2, u_3, u_4}
+                                                                          p A k ρ hρ n hn X d hd P Q)))
+                                                                    (VasiuICM.wittCharPUnitizationRelativeCokernel.{u_1,
+                                                                        u_2, u_3, u_4}
+                                                                      p A k ρ hρ n hn X d hd P Q hIP D F hact hD hproj)
+'VasiuICM.wittCharPUnitizationCorrectionCokernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 953ms
+VasiuICM.wittCharPUnitizationCorrectionCokernelEquiv_mk.{u_1, u_2, u_3,
+  u_4} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (h2 :
+    Eq.{(max u_1 u_3) + 1}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) 2)
+      Bot.bot.{max u_1 u_3})
+  (P : Type u_4) [inst_10 : AddCommGroup.{u_4} P]
+  [inst_11 : Module.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_12 : Module.Finite.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_13 : Module.Projective.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_4}
+      (HSMul.hSMul.{u_1, u_4, u_4}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_4})
+      Q)
+  (D : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P)
+  (F : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P P)
+  (hact :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P) (q : ↥Q),
+      Eq.{u_4 + 1} (↑q) (HSMul.hSMul.{u_1, u_4, u_4} (↑a) v) →
+        Eq.{u_4 + 1} (D q)
+          (HSMul.hSMul.{u_1, u_4, u_4} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F v)))
+  (hD :
+    Eq.{u_4 + 1}
+      (Submodule.span.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_4, u_4 + 1} ⇑D))
+      Top.top.{u_4})
+  (hproj :
+    Module.Projective.{u_1, u_4}
+      (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (HasQuotient.Quotient.{u_4, u_4} P Q))
+  (z :
+    TensorProduct.{u_1, max u_1 u_3, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p (Unitization.{u_1, u_3} A X)
+          (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X))))
+      P),
+  Eq.{max (max (u_1 + 1) (u_4 + 1)) (u_3 + 1)}
+    ((VasiuICM.wittCharPUnitizationCorrectionCokernelEquiv.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn X d hd h2 P Q hIP D F
+        hact hD hproj)
+      ((QuotientAddGroup.mk'.{max (max u_1 u_4) u_3}
+          (Submodule.toAddSubgroup.{u_1, max (max u_1 u_4) u_3}
+            (VasiuICM.wittCharPUnitizationRelativeHodge.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn X d hd P Q)))
+        z))
+    ((VasiuICM.wittCharPUnitizationRelativeCokernelMk.{u_1, u_2, u_3, u_4} p A k ρ h.olean serialization took 2.25s
+ρ n hn X d hd P Q hIP D F hact hD
+        hproj)
+      (HSub.hSub.{max (max u_1 u_4) u_3, max (max u_1 u_4) u_3, max (max u_1 u_4) u_3} z
+        ((VasiuICM.wittCharPArbitraryRelativeTensorShift.{u_1, u_2, max u_3 u_1, u_2, u_4, u_1} p A k
+            (Unitization.{u_1, u_3} A X) k ρ hρ (VasiuNilpotentSplitTest.residue.{u_1, u_3, u_2} A X ρ) ⋯ n
+            (HMul.hMul.{0, 0, 0} n d) hn ⋯ (VasiuNilpotentSplitTest.sectionMap.{u_1, u_3} A X) (RingHom.id.{u_2} k) ⋯ A
+            (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X) h2 P F)
+          z)))
+'VasiuICM.wittCharPUnitizationCorrectionCokernelEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.06s
+cumulative profiling times:
+	.olean serialization 2.25s
+	attribute application 0.42ms
+	compilation (IR) 1.29ms
+	compilation (LCNF base) 10.1ms
+	compilation (LCNF mono) 2.77ms
+	elaboration 4.51s
+	fix level params 4.39ms
+	import 1.56s
+	initialization 39.7ms
+	instantiate metavars 21.9ms
+	interpretation 357ms
+	let-to-have transformation 1.11ms
+	linting 13.3ms
+	parsing 20ms
+	process pre-definitions 51.7ms
+	share common exprs 14.4ms
+	tactic execution 5.61s
+	type checking 4.59s
+	typeclass inference 9.14s

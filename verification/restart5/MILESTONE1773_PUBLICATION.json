@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T08:59:07.633716+00:00",
+  "status": "checked-local; actual full relative differential and cokernel maps; post-publication cutoff",
+  "parent_milestone": 1772,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPFullCompatibleRelativeDifferential",
+    "RequestProject.Reuse.WittCharPFullCompatibleRelativeCokernelMap"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPFullCompatibleRelativeCokernelMap.lean",
+      "original_sha256": "9324af609d8f671b55e6af2ecd47b380a8728be3370ab3dd28158288f561a1dd"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPFullCompatibleRelativeDifferential.lean",
+      "original_sha256": "c3adbbee243922d7bec12792122ee9e06c0e7839933aeea3e74a013db66f990e"
+    },
+    {
+      "path": "verification/restart5/M1773_ACTUAL_FULL_RELATIVE_DIFFERENTIAL_COKERNEL_MAP_REVIEW.json",
+      "original_sha256": "8005ef6acb1b542e87ff88fc8f69a975c1937406c1355f0912b425bc8e23559a"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1773.md",
+      "original_sha256": "7922bbeb22e60d09fac43e393f76ed7c4fd04d13031cc7f64ad5e632152ffcbd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullCompatibleRelativeCokernelMap.json",
+      "original_sha256": "1f0452f0c7386a1654f295005ca67f0381fb9f229a267e4f693de86ed421e933"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullCompatibleRelativeCokernelMap.log",
+      "original_sha256": "da49b4eab91cec25790dbfe0a7bc9dc382159208c5495be18a8629236278ec3c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullCompatibleRelativeDifferential.json",
+      "original_sha256": "54b7c57a78a62a5b81f6808dda1960e6715381f89c05c1be6d27ddf491342ce1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullCompatibleRelativeDifferential.log",
+      "original_sha256": "5d0614ee9a96077a3e4bb2db35b0524bc42280b0dffd0892a84fdc1d251421fb"
+    },
+    {
+      "path": "verification/restart5/checks/m1773-WittCharPFullCompatibleRelativeCokernelMap-Independent-20261105T085724Z.json",
+      "original_sha256": "eda60554ed0027d5057d6aa19b103d044d874c69a6aeb108581666928ea47da0"
+    },
+    {
+      "path": "verification/restart5/checks/m1773-WittCharPFullCompatibleRelativeCokernelMap-Independent-20261105T085724Z.log",
+      "original_sha256": "e579fd0dcd6b32f81ca55ce05455bcf1abe800a184722d44168e488e76ede454"
+    },
+    {
+      "path": "verification/restart5/checks/m1773-WittCharPFullCompatibleRelativeCokernelMap-OriginalTypeConsumer-20261105T085728Z.json",
+      "original_sha256": "e4de37a7da4eccd0915f27cafd40e6a2bb65005955143a5e24ce6f30179a468a"
+    },
+    {
+      "path": "verification/restart5/checks/m1773-WittCharPFullCompatibleRelativeCokernelMap-OriginalTypeConsumer-20261105T085728Z.log",
+      "original_sha256": "4dfcd25802aa7488c6c01b29cd7a0ed2630e8c8cdf1b5b492a47d5a45677400f"
+    },
+    {
+      "path": "verification/restart5/checks/m1773-WittCharPFullCompatibleRelativeDifferential-Independent-20261105T085713Z.json",
+      "original_sha256": "d10608f9fbcd6b74575356d4b1c0f76fd4699378c5406a193bf449b5002e527f"
+    },
+    {
+      "path": "verification/restart5/checks/m1773-WittCharPFullCompatibleRelativeDifferential-Independent-20261105T085713Z.log",
+      "original_sha256": "3f3d4310079a96bce3c696b76c74c004b5c536c3651b3c98cbfc8777b73bcce1"
+    },
+    {
+      "path": "verification/restart5/checks/m1773-WittCharPFullCompatibleRelativeDifferential-OriginalTypeConsumer-20261105T085715Z.json",
+      "original_sha256": "6199d73819447c4e9447403ea67af528975269b68b1ed8f0917ee0e7829ba101"
+    },
+    {
+      "path": "verification/restart5/checks/m1773-WittCharPFullCompatibleRelativeDifferential-OriginalTypeConsumer-20261105T085715Z.log",
+      "original_sha256": "23fec94bcf985723981b71740af7528762b0d1842e69eb973c13805e11ad3c4b"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullCompatibleRelativeCokernelMapIndependent.lean",
+      "original_sha256": "6fd88db8e20d1758d4c07b07383df3b8e4654463a3eee751bc485fafa8262723"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullCompatibleRelativeCokernelMapOriginalTypeConsumer.lean",
+      "original_sha256": "c6a689afddf31ffa27abeda743b5cf1141dc3b1c62bacd52770b9529599c0bb1"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullCompatibleRelativeDifferentialIndependent.lean",
+      "original_sha256": "e293f5ca38c270e2eaac085c980915ef2264916e4fe65b7df8507dfe5eb15778"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullCompatibleRelativeDifferentialOriginalTypeConsumer.lean",
+      "original_sha256": "1db58b8f2b338a40bef6ab45d6016f727ec0edbd2f2cb59703ffc909e0f8331f"
+    }
+  ]
+}

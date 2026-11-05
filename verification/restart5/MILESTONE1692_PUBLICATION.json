@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T01:02:09.604446+00:00",
+  "status": "checked-local; canonical native test composition; post-publication cutoff",
+  "parent_milestone": 1691,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPOriginalCanonicalTestComposition"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalCanonicalTestComposition.lean",
+      "original_sha256": "e54454076690332b98596b06e623cb5170f2363ce91c20197c2cde89f47ea556"
+    },
+    {
+      "path": "verification/restart5/M1692_CANONICAL_TEST_COMPOSITION_REVIEW.json",
+      "original_sha256": "cdb2d17b046cb5a123ff1337ab20bc2fdcb94084e532e4076650c393968964b6"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1692.md",
+      "original_sha256": "cdd4d73ade1a3aaeab7daf3488dd6cae45c7971f6d9f3983ee008790d238a0e0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalCanonicalTestComposition.json",
+      "original_sha256": "82696eab44232d7361fcb3023d5a42f1e1afc15ac7c5e79c95897ce05bbc3207"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalCanonicalTestComposition.log",
+      "original_sha256": "2e15f22bdb94fb43003f1f080f7c1edec5a4c0f0d7d4ac707847cb8f9a3ff6fc"
+    },
+    {
+      "path": "verification/restart5/checks/canonical-composition-consumer-20261105T010105Z.json",
+      "original_sha256": "4d1e77764ee3029d51eab6b32351a610b0742a32ed5fc04f493673863809ad7d"
+    },
+    {
+      "path": "verification/restart5/checks/canonical-composition-consumer-20261105T010105Z.log",
+      "original_sha256": "8ddfaa2c684d174a5e90a0a32ec9814b925e39a2941d1c685e868505db081578"
+    },
+    {
+      "path": "verification/restart5/checks/canonical-composition-independent-20261105T010101Z.json",
+      "original_sha256": "31e88e5252380b5af7e7199e284b0073ef6292b887a942196569bb44faa0b7a6"
+    },
+    {
+      "path": "verification/restart5/checks/canonical-composition-independent-20261105T010101Z.log",
+      "original_sha256": "8ab9c38610081b0b06884ddc3d6107f67156c1ad9be2e6a7390e5a3a0b3df568"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalCanonicalTestCompositionIndependent.lean",
+      "original_sha256": "4552bd00ff769fd937249393fdd1a2d0d32c3cf200f2dc14385b21d55098fe1b"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalCanonicalTestCompositionOriginalTypeConsumer.lean",
+      "original_sha256": "d9fc75334540021fa82eae8cca2836f0dd802a3b60ffe6d751d27b6c144917a1"
+    }
+  ]
+}

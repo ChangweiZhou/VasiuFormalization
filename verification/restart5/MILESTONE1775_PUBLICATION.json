@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T09:15:56.704994+00:00",
+  "status": "checked-local; independent map functor packaging; post-publication cutoff",
+  "parent_milestone": 1774,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.AddCommGrpFunctorOfNaturalMaps"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/AddCommGrpFunctorOfNaturalMaps.lean",
+      "original_sha256": "62712d99ed1b5866ee653f41a32703a43b79295078156d18a8182a5689bcfb9e"
+    },
+    {
+      "path": "verification/restart5/M1775_INDEPENDENT_MAP_FUNCTOR_PACKAGING_REVIEW.json",
+      "original_sha256": "0003dd76170dac1aab051f50815bdb5ccaeb85656938cccd5d2fbf933a882c54"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1775.md",
+      "original_sha256": "af0e6561650fd87e3f3d15848ba4a9f6b947701736e15767ec338306d78161ff"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AddCommGrpFunctorOfNaturalMaps.json",
+      "original_sha256": "42e9e0851f2799de7e07a6c268d64507739bf4f301b91a0d8a90eaead6062146"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AddCommGrpFunctorOfNaturalMaps.log",
+      "original_sha256": "261e51136b8c76324f901c22cc248a7282b1f8bc1f816d302f7f277622dd3bda"
+    },
+    {
+      "path": "verification/restart5/checks/m1775-AddCommGrpFunctorOfNaturalMaps-Independent-20261105T090408Z.json",
+      "original_sha256": "e63f6a28f479dd08320a3ac9050af857c9eaf6a0d32dad15ba539d777d37b950"
+    },
+    {
+      "path": "verification/restart5/checks/m1775-AddCommGrpFunctorOfNaturalMaps-Independent-20261105T090408Z.log",
+      "original_sha256": "8d911856d08e7aed283dc43a656577b5ac64de50c5a119777de5bedcac3ec35d"
+    },
+    {
+      "path": "verification/restart5/checks/m1775-full-field-consumer-20261105T091412Z.json",
+      "original_sha256": "c6bd6afadfe3a80301a05413f11635a04129cfca9d4a9d50675ccc20d23f4659"
+    },
+    {
+      "path": "verification/restart5/checks/m1775-full-field-consumer-20261105T091412Z.log",
+      "original_sha256": "d1a8032f9b3efb4fa3971963facb3080eff1eb5775c0e4bdd609fb60f0be0f61"
+    },
+    {
+      "path": "verification/restart5/probes/AddCommGrpFunctorOfNaturalMapsIndependent.lean",
+      "original_sha256": "b5390297a6e8006a770be34f46fb67f57c1805524fc627882ef6cd24fd7d9383"
+    },
+    {
+      "path": "verification/restart5/probes/AddCommGrpFunctorOfNaturalMapsOriginalTypeConsumer.lean",
+      "original_sha256": "043bbb74fc699603de5e9b35175074ea57e786376688d7a00b27bcfba9b6ebdf"
+    }
+  ]
+}

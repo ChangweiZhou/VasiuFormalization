@@ -1,0 +1,3 @@
+# M1710 — Actual relative Hodge quotient lifts
+
+Compatible augmentation kernels have actual restricted-Witt quotient maps with ordinary and zero-head-preserving lifts. Quotient residue maps retain surjectivity and the same nilpotence bound. Generic native relative Hodge kernel equals the image from the intersection with the coefficient-map kernel, without lift assumptions. Original weak-window data internally supplies coordinates and actual coefficient lifts to prove every target relative Hodge tensor has a source preimage matching the canonical Hodge map after ambient inclusion. No section or assumed Hodge surjectivity. Fifteen declarations, fifteen gates and independent review pass. General nilpotent differential injectivity is still separate. Private beyond M1686.

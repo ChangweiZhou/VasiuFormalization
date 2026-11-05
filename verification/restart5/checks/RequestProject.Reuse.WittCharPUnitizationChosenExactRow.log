@@ -1,0 +1,51 @@
+import took 1.58s
+.olean serialization took 10.8s
+typeclass inference of CoeFun took 684ms
+typeclass inference of Add took 393ms
+typeclass inference of AddCommGroup took 127ms
+typeclass inference of Add took 449ms
+typeclass inference of FunLike took 649ms
+typeclass inference of AddHomClass took 732ms
+typeclass inference of AddCommGroup took 262ms
+typeclass inference of AddCommGroup took 346ms
+typeclass inference of AddCommGroup took 396ms
+typeclass inference of AddCommGroup took 332ms
+tactic execution of Lean.Parser.Tactic.exact took 477ms
+type checking took 1.06s
+elaboration took 7.58s
+typeclass inference of AddGroup took 327ms
+typeclass inference of AddGroup took 333ms
+typeclass inference of AddGroup took 391ms
+typeclass inference of AddGroup took 390ms
+typeclass inference of AddZeroClass took 375ms
+typeclass inference of AddZeroClass took 359ms
+typeclass inference of Add took 408ms
+typeclass inference of AddCommGroup took 106ms
+typeclass inference of AddCommGroup took 145ms
+typeclass inference of Add took 536ms
+typeclass inference of FunLike took 735ms
+typeclass inference of AddHomClass took 783ms
+typeclass inference of AddCommGroup took 264ms
+typeclass inference of AddCommGroup took 325ms
+typeclass inference of AddCommGroup took 402ms
+typeclass inference of AddCommGroup took 339ms
+tactic execution of Lean.Parser.Tactic.exact took 543ms
+type checking took 1.3s
+elaboration took 8.48s
+cumulative profiling times:
+	.olean serialization 10.8s
+	attribute application 2.6ms
+	elaboration 16.5s
+	fix level params 4.69ms
+	import 1.58s
+	initialization 29.4ms
+	instantiate metavars 7.07ms
+	interpretation 304ms
+	let-to-have transformation 1.72ms
+	linting 13.4ms
+	parsing 10.1ms
+	process pre-definitions 6.39ms
+	share common exprs 14.7ms
+	tactic execution 1.04s
+	type checking 2.37s
+	typeclass inference 18.5s

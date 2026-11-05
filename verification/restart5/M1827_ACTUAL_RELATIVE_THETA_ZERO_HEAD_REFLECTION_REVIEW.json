@@ -1,0 +1,147 @@
+{
+  "review": "M1827 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T11:42:45.136446+00:00",
+  "verdict": "PASS for Actual relative theta zero-head reflection",
+  "method": "Read-only 4 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPFrobeniusNilThetaZeroHead": {
+      "declarations": {
+        "wittCharPFrobeniusNilThetaLinearEquiv_coeff_zero_iff": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFrobeniusNilThetaLinearEquiv_mem_constantKernel_iff": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFrobeniusNilThetaLinearEquiv_symm_coeff_zero_iff": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFrobeniusNilThetaLinearEquiv_symm_mem_constantKernel_iff": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaZeroHead.lean": {
+          "sha256": "ac1711120d9ed74f781cc3b126d5cb2f7c6536ed3df6e0253c9bef6fbcc5dc17",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaZeroHeadIndependent.lean": {
+          "sha256": "bcb6942788157bb06d3ef2081bb8d2163576d828bf565f240d5467d64ac469fa",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaZeroHeadOriginalTypeConsumer.lean": {
+          "sha256": "30057a4a1a2d117d28e4dacb7bf2eb04157cf5490e57a5f64429e9252feb4962",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaZeroHead.json",
+          "sha256": "885b21ccb933364a574dacb218267feb29a225d26b6c002ee8159c12317df4eb",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaZeroHead.log",
+              "sha256": "6d5d7a40471830ba7e00701442ea7e7bd271fe0357212b51226d857bc6d97e22",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaZeroHead.lean",
+              "sha256": "ac1711120d9ed74f781cc3b126d5cb2f7c6536ed3df6e0253c9bef6fbcc5dc17",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaZeroHead.olean",
+              "sha256": "a0fe34fcdd8e53e6f8fde922abfa1961470e228f780923e3e570434faca12341",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaLinearEquiv.olean",
+              "sha256": "8dd39e6205810f324e1c4cb2a12e1539eac8cb79771b412550f235dee46ede90",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-nil-zero-head-independent-20261105T113701Z.json",
+          "sha256": "005a4838d1a2e819a67acf3653087f459df386181b6f89ecc9eeb222a0eacf09",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-nil-zero-head-independent-20261105T113701Z.log",
+              "sha256": "c4f5d698acac9bca12084e252bd1dccee53317c8c55dc4a9cc3513c456071b05",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaZeroHeadIndependent.lean",
+              "sha256": "bcb6942788157bb06d3ef2081bb8d2163576d828bf565f240d5467d64ac469fa",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-nil-zero-head-consumer-20261105T113704Z.json",
+          "sha256": "8d281efdab014132cb878fd84e157dbd56f296b86318ae4ade7d56e8c991c721",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-nil-zero-head-consumer-20261105T113704Z.log",
+              "sha256": "72b8d8baf5f3a44c3a4659819ef00ead8c866405f695319cdf0d0e200656f57d",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaZeroHeadOriginalTypeConsumer.lean",
+              "sha256": "30057a4a1a2d117d28e4dacb7bf2eb04157cf5490e57a5f64429e9252feb4962",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "native_contexts_identical": true,
+    "reflection": "Forward coefficient-zero iff uses theta_kernel_injective on coeff 0 with z.property.1 0 and zero membership in augmentation ideal. Reverse uses map_zero. Thus reflection is confined to finite-support augmentation coefficients, not arbitrary ambient Unitization.",
+    "inverse": "Apply forward iff to E.symm z and rewrite apply_symm_apply, then reverse iff. Both constantCoeff-kernel formulations are the same coefficient-zero condition.",
+    "actions": "All four types retain source section compHom and target original section compHom precomposed restricted sigma; actual linear equivalence with d/hd unchanged.",
+    "assumptions": "Original characteristic-p/perfect-residue/base nilpotence setup, genuine X algebra/tower/commuting actions, explicit augmentation bound d/hd; three universes each.",
+    "exclusions": [
+      "No arbitrary ambient zero-head reflection",
+      "No Hodge preservation/equivalence",
+      "No operator closure or geometric conclusion"
+    ]
+  }
+}

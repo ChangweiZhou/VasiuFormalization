@@ -1,0 +1,242 @@
+{
+  "created_at_utc": "2026-11-05T02:32:22.966945+00:00",
+  "status": "checked-local; nonsplit square-zero relative differential injectivity; post-publication cutoff",
+  "parent_milestone": 1707,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPArbitraryRelativeShiftHodgeZero",
+    "RequestProject.Reuse.WittCharPOriginalArbitraryRelativeHodgeGeneratorZero",
+    "RequestProject.Reuse.WittCharPArbitraryRelativeZeroHeadAgreement",
+    "RequestProject.Reuse.WittCharPNonsplitRelativeShiftAssembly",
+    "RequestProject.Reuse.WittCharPNonsplitRelativeShiftAgreement",
+    "RequestProject.Reuse.WittCharPNonsplitRelativeDifferentialInjective"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPArbitraryRelativeShiftHodgeZero.lean",
+      "original_sha256": "f5d6ad69a844d0cb6e3901eef1341f92cc73645105c939ad5a720738e98e246b"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPArbitraryRelativeZeroHeadAgreement.lean",
+      "original_sha256": "3982721e534c3696fcc2add67ebc5e88c36ad229e38960b0924ae0011525532f"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPNonsplitRelativeDifferentialInjective.lean",
+      "original_sha256": "2cbbd240223b8dad5c1c2ff0e2df71db25447f79cb4118c87bc2dc03515ca476"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPNonsplitRelativeShiftAgreement.lean",
+      "original_sha256": "c25b26d9bbe39f7176f696d93b90a330aab81adc7a5a826a08d0a78840f73ef6"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPNonsplitRelativeShiftAssembly.lean",
+      "original_sha256": "a3f139ab9c94741daa0d9f7c6ecb066e2f78e281eadeabea130757f48aded0af"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalArbitraryRelativeHodgeGeneratorZero.lean",
+      "original_sha256": "4eb12c0b461edc0de2f83aa7546b5323033f5919bcb04ca005b82b34bde7bdac"
+    },
+    {
+      "path": "verification/restart5/M1708_NONSPLIT_RELATIVE_DIFFERENTIAL_INJECTIVITY_REVIEW.json",
+      "original_sha256": "1e837888987447795b2455fc67c225d298a0e34bd6dec163fb27ad29e8d91dc2"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1708.md",
+      "original_sha256": "e5d5fb4c870e6aad21f14b0814c078526d7a77405df318305b2180c6ad280266"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPArbitraryRelativeShiftHodgeZero.json",
+      "original_sha256": "cee17e45d27af80d84535aae4e6d964a6a7109733d47befd5a1a33dc55d2bb88"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPArbitraryRelativeShiftHodgeZero.log",
+      "original_sha256": "b88c3a99560d85b091c0d399213bf808dbd1642df5fa86b0db394b3849753a45"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPArbitraryRelativeZeroHeadAgreement.json",
+      "original_sha256": "d415d6f29c03f3e7e23c87964d0bbc66a650d309e6d42632635aeb5530702620"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPArbitraryRelativeZeroHeadAgreement.log",
+      "original_sha256": "122da45ad63516fa4844841346d2f22af3e829d69e5e2ad2ffa286dea97ccf90"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPNonsplitRelativeDifferentialInjective.json",
+      "original_sha256": "fccdb3a5782d9a91705350875c54b42df48a5c843706732ceabcd1111eb9c434"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPNonsplitRelativeDifferentialInjective.log",
+      "original_sha256": "07c8dc30d1d91277ed8eef7cf7ce5ad1a4d0ba43d46100d9948fa4e80648dba8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPNonsplitRelativeShiftAgreement.json",
+      "original_sha256": "2d56c62ac8cb0cf4c548da906f815101ffac2dd49cf71d35ca7e70f06346cdb9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPNonsplitRelativeShiftAgreement.log",
+      "original_sha256": "452078c583c987108b4402a4fc2dd311fd5724581c890969af2875b10794b939"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPNonsplitRelativeShiftAssembly.json",
+      "original_sha256": "e26641e61a6ccd088c9456c020cf650aee7530d08710cbdfc0fb6c6995c57b51"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPNonsplitRelativeShiftAssembly.log",
+      "original_sha256": "0dd8ded0b8a980771915a44a12a5fdcb0aea5401a5ec158499a572ce939f82f8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalArbitraryRelativeHodgeGeneratorZero.json",
+      "original_sha256": "d92ef68c618afa3fb16c0f15cc30ce4e4c244febd839effb0317326324ea5458"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalArbitraryRelativeHodgeGeneratorZero.log",
+      "original_sha256": "0f20cc81e6eeffd7faf451c54cdad21fa410d627cbd26414362c24a3c27a71b5"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeShiftHodgeZero-consumer-20261105T023023Z.json",
+      "original_sha256": "aa3733148a1520092786b754e718738ce50aa7a8d7c2ea0aa750688f54f2c82e"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeShiftHodgeZero-consumer-20261105T023023Z.log",
+      "original_sha256": "af637196f867de8fd509c0653487941f68b32cb615b52547432f5498fd79db58"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeShiftHodgeZero-independent-20261105T023021Z.json",
+      "original_sha256": "3ad26d299b18743af6e8bd4acb2962a13b41ccf5467f615ac014591c7d4ebe26"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeShiftHodgeZero-independent-20261105T023021Z.log",
+      "original_sha256": "e66fc4d807a9acc15787a036b2d315aa84947ad8fb9f3ec3aeda773348ee4a50"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeZeroHeadAgreement-consumer-20261105T023037Z.json",
+      "original_sha256": "75b70ad236d35efde0568a8ea25bb804643a4226b7304908d910a44c88d7e8cf"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeZeroHeadAgreement-consumer-20261105T023037Z.log",
+      "original_sha256": "422d8c162e9d246db595db9c7dd556e7256a0069699a2801c16518d7c71872c1"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeZeroHeadAgreement-independent-20261105T023034Z.json",
+      "original_sha256": "d1885a1fec865fea9b9770b7488be4e2122f9ae250abb83eb5aea2113a4249c3"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPArbitraryRelativeZeroHeadAgreement-independent-20261105T023034Z.log",
+      "original_sha256": "71644f22383b5a7555fe0c31f707edd961c44751ddea8a2c0a548ebe89f10747"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPNonsplitRelativeDifferentialInjective-consumer-20261105T023103Z.json",
+      "original_sha256": "97efc3da581ee7051077d67a5772890f5d4048175254bb2d8dc86806d379485a"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPNonsplitRelativeDifferentialInjective-consumer-20261105T023103Z.log",
+      "original_sha256": "ff684c919456b83542055a3789b04ebbb72ad65956a7fb5e20ac0854a0dd16eb"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPNonsplitRelativeDifferentialInjective-independent-20261105T023100Z.json",
+      "original_sha256": "74c9e8906a96e0d7e7276e8dea717c7bff1a5cedc035c440f88676939c4ce692"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPNonsplitRelativeDifferentialInjective-independent-20261105T023100Z.log",
+      "original_sha256": "3d23da2d22a88e926258f52f21083804db1ce5bd0794b847ea7c3871ca08affc"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPNonsplitRelativeShiftAgreement-consumer-20261105T023055Z.json",
+      "original_sha256": "6994ffdd10f2833787d045d5c6689dc204e6b51e98aa7976125cac092c207b0f"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPNonsplitRelativeShiftAgreement-consumer-20261105T023055Z.log",
+      "original_sha256": "20f929c99189e8436735d2fa286fa3c7eeb6f0ae963ba0a01552372b55d3cc99"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPNonsplitRelativeShiftAgreement-independent-20261105T023052Z.json",
+      "original_sha256": "036a03f4a649ec8f0de6c622feb5f8d23ca8c51f868ede8e3d2c975c92633955"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPNonsplitRelativeShiftAgreement-independent-20261105T023052Z.log",
+      "original_sha256": "9a393b3dbcfb556db9b25342f169a23971849b53d97ee963718238f67eebd775"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPNonsplitRelativeShiftAssembly-consumer-20261105T023047Z.json",
+      "original_sha256": "7b747f2e00650f8dc552509b788fec9d9f231e3f39b1225d59d0b6251a701284"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPNonsplitRelativeShiftAssembly-consumer-20261105T023047Z.log",
+      "original_sha256": "33a6eea5029e31be433cb129cb2b8db1f8ce90a5ad4d706386457f1652dfcd15"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPNonsplitRelativeShiftAssembly-independent-20261105T023044Z.json",
+      "original_sha256": "3c047c9e57312f4b58ceaaf77d44bbade73e6ed7e87fb4c0bf4daa6a6ca36259"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPNonsplitRelativeShiftAssembly-independent-20261105T023044Z.log",
+      "original_sha256": "495c1d09c5bc92645f73b3679e613f104ad77023c016a8fa6eae10b6d565ba1f"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPOriginalArbitraryRelativeHodgeGeneratorZero-consumer-20261105T023029Z.json",
+      "original_sha256": "6bb71e24271f1168c04008c34406f6536bb64f2048610bd36520ac82167352dc"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPOriginalArbitraryRelativeHodgeGeneratorZero-consumer-20261105T023029Z.log",
+      "original_sha256": "fbcf73dfc5471075d2f6e99b735e100dbd6f3d617351e32abad3e193c851e06f"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPOriginalArbitraryRelativeHodgeGeneratorZero-independent-20261105T023026Z.json",
+      "original_sha256": "0a628c4a8d7fbe9c78472672f97dc385730f82f348a2359e8d1c036e85711924"
+    },
+    {
+      "path": "verification/restart5/checks/WittCharPOriginalArbitraryRelativeHodgeGeneratorZero-independent-20261105T023026Z.log",
+      "original_sha256": "c33d9b4875947ffb8ddd2759519d49b3adbb9c46cf78db9de1e20dbf02108d18"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPArbitraryRelativeShiftHodgeZeroIndependent.lean",
+      "original_sha256": "43f15b41c1a88e08d354771620881dc9fb7ea506c82b6602e773d5712741ade0"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPArbitraryRelativeShiftHodgeZeroOriginalTypeConsumer.lean",
+      "original_sha256": "761714c012c74ae4abbb774fccae47dda6931c803f1630cc39703fe6af47d057"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPArbitraryRelativeZeroHeadAgreementIndependent.lean",
+      "original_sha256": "674a46262d0f60a778ab443ca3132c575e635d2ffce6fce641782d59aba7cd7f"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPArbitraryRelativeZeroHeadAgreementOriginalTypeConsumer.lean",
+      "original_sha256": "5bfd46f2a91058cd27f88861ed6d852b7074d37164a272cc0d4bf1411ed781ff"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPNonsplitRelativeDifferentialInjectiveIndependent.lean",
+      "original_sha256": "5c2df784108ca0e493c82240bff6915aaa501d15cb45c4963ec0d74be81783e4"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPNonsplitRelativeDifferentialInjectiveOriginalTypeConsumer.lean",
+      "original_sha256": "6f18a461fcae824c6421947c77496a2c325f84c22e20c73e821fb4e12ab52e3e"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPNonsplitRelativeShiftAgreementIndependent.lean",
+      "original_sha256": "a9bb8869370150582314ce185eb1f53437502de2a1bf94bae8138fdd0f588347"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPNonsplitRelativeShiftAgreementOriginalTypeConsumer.lean",
+      "original_sha256": "2d34ca43679a762eae016fc489f437019a6b33d95858cbad4543aff3a098b04f"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPNonsplitRelativeShiftAssemblyIndependent.lean",
+      "original_sha256": "8d516c66cb0d102d44ef06661dd377c870a8c1390c57007c327e0f9cecb1e6e3"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPNonsplitRelativeShiftAssemblyOriginalTypeConsumer.lean",
+      "original_sha256": "1e335e6b07815bfdca20a4c99ca59c014a47454ded82c4e3ed0cdac2a5c895ac"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalArbitraryRelativeHodgeGeneratorZeroIndependent.lean",
+      "original_sha256": "96e1ae4f50665458f2e0ad28bc6e4f613a2b312eef072456df06dc73b5b13478"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalArbitraryRelativeHodgeGeneratorZeroOriginalTypeConsumer.lean",
+      "original_sha256": "fcc09dd36b415690a17d530cb135e1ec29c5ca56022bb9193edfd2f146fd4006"
+    }
+  ]
+}

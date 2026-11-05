@@ -1,0 +1,25 @@
+import took 1.23s
+.olean serialization took 116ms
+tactic execution of Lean.Parser.Tactic.change took 384ms
+typeclass inference of CoeFun took 122ms
+typeclass inference of CoeT took 131ms
+elaboration took 138ms
+cumulative profiling times:
+	.olean serialization 116ms
+	attribute application 0.0282ms
+	congr simp thm 3.22ms
+	elaboration 188ms
+	fix level params 1.11ms
+	import 1.23s
+	initialization 29.5ms
+	instantiate metavars 2.35ms
+	interpretation 163ms
+	let-to-have transformation 0.202ms
+	linting 3.61ms
+	parsing 3.58ms
+	process pre-definitions 1.53ms
+	share common exprs 2.41ms
+	simp 43ms
+	tactic execution 446ms
+	type checking 107ms
+	typeclass inference 978ms

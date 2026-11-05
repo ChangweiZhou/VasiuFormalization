@@ -1,0 +1,28 @@
+import took 1.45s
+VasiuICM.projectiveIdealCoefficientTensorInclusion_injective.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S] (P : Type u_3)
+  [inst_2 : AddCommGroup.{u_3} P] [inst_3 : Module.{u_1, u_3} R P] [Module.Projective.{u_1, u_3} R P]
+  (f : RingHom.{u_1, u_2} R S) (K : Ideal.{u_2} S),
+  Function.Injective.{max (u_3 + 1) (u_2 + 1), max (u_3 + 1) (u_2 + 1)}
+    ⇑(VasiuICM.idealCoefficientTensorInclusion.{u_1, u_2, u_3} R P S f K)
+'VasiuICM.projectiveIdealCoefficientTensorInclusion_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 198ms
+cumulative profiling times:
+	.olean serialization 66.3ms
+	attribute application 0.0099ms
+	elaboration 209ms
+	fix level params 0.104ms
+	import 1.45s
+	initialization 33.5ms
+	instantiate metavars 0.16ms
+	interpretation 147ms
+	let-to-have transformation 0.0175ms
+	linting 1.43ms
+	parsing 1.01ms
+	process pre-definitions 0.284ms
+	share common exprs 0.255ms
+	tactic execution 41ms
+	type checking 6.25ms
+	typeclass inference 78.7ms

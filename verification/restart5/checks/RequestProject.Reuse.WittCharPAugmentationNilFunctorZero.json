@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPAugmentationNilFunctorZero",
+  "start_utc": "2026-11-05T06:34:37.317566+00:00",
+  "source_sha256": "d9ab919a460cb87d2c6271405f64cdd2bf6e2003542d7e529a35bb89df7c8322",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorZero.olean",
+    "RequestProject/Reuse/WittCharPAugmentationNilFunctorZero.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPAugmentationNilFunctor": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctor.olean",
+        "bytes": 961640,
+        "sha256": "ce55a2096034de2e487c23fcd956e6d49fc01f5773a1191ddad6767e5d5aad33"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPUnitizationRelativeCokernelZero": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationRelativeCokernelZero.olean",
+        "bytes": 153016,
+        "sha256": "0595920445cf4e283a7ba24c52a242e1dec1a2be01bafaf4f691a672ad018e86"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T06:34:40.382250+00:00",
+  "log_sha256": "e89f734404026c555b662a962adc75c93b1b6e55fced282bb6821e7154da63db",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorZero.olean",
+      "bytes": 133624,
+      "sha256": "fb77ac64bed3aa07dc62cf7f51ec67aa4e34d2f46f2b9c956357b7546368dcca"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPOriginalRestrictedFrobeniusQuotient
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalRestrictedFrobenius_quotient_finite_projective
+#print axioms VasiuICM.wittCharPOriginalRestrictedFrobenius_quotient_finite_projective

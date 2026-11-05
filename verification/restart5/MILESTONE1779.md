@@ -1,0 +1,3 @@
+# M1779 — Generic coordinate Verschiebung linearization
+
+Native Frobenius-twisted coordinate equivalence and the supplied normal linear equivalence construct V-sharp by opposite diagonal scaling. Actual coordinate D/F readbacks and both compositions with Frobenius linearization equal scalar theta are proved. Only the D-readback uses sigma(a)=theta*F1(a). Eleven declarations/three gates. No inverse to Frobenius, cancellation/inversion of theta, or nilpotence is assumed. This retains explicit coordinate data; actual canonical full-Witt specialization, uniqueness and naturality remain separate. No p-divisibility or purity claim. Private beyond M1686.

@@ -1,0 +1,104 @@
+import took 1.15s
+VasiuNilpotentSplitTest.exactKernelRestriction.{u_1, u_2, u_3,
+  u_4} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (Z : Type u_2) →
+      [inst_1 : NonUnitalCommRing.{u_2} Z] →
+        [inst_2 : Module.{u_1, u_2} A Z] →
+          (X : Type u_3) →
+            [inst_3 : NonUnitalCommRing.{u_3} X] →
+              [inst_4 : Module.{u_1, u_3} A X] →
+                (Y : Type u_4) →
+                  [inst_5 : NonUnitalCommRing.{u_4} Y] →
+                    [inst_6 : Module.{u_1, u_4} A Y] →
+                      [inst_7 : IsScalarTower.{u_1, u_4, u_4} A Y Y] →
+                        [inst_8 : SMulCommClass.{u_1, u_4, u_4} A Y Y] →
+                          (i : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) Z X) →
+                            (q : NonUnitalAlgHom.{u_1, u_1, u_3, u_4} (MonoidHom.id.{u_1} A) X Y) →
+                              Eq.{u_3 + 1} (Set.range.{u_3, u_2 + 1} ⇑i) (setOf.{u_3} fun x => Eq.{u_4 + 1} (q x) 0) →
+                                NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) Z
+                                  ↥(VasiuNilpotentSplitTest.kernelAlgebra.{u_1, u_3, u_4} A X Y q)
+'VasiuNilpotentSplitTest.exactKernelRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuNilpotentSplitTest.exactKernelRestriction_bijective.{u_1, u_2, u_3,
+  u_4} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (Z : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} Z]
+  [inst_2 : Module.{u_1, u_2} A Z] (X : Type u_3) [inst_3 : NonUnitalCommRing.{u_3} X] [inst_4 : Module.{u_1, u_3} A X]
+  (Y : Type u_4) [inst_5 : NonUnitalCommRing.{u_4} Y] [inst_6 : Module.{u_1, u_4} A Y]
+  [inst_7 : IsScalarTower.{u_1, u_4, u_4} A Y Y] [inst_8 : SMulCommClass.{u_1, u_4, u_4} A Y Y]
+  (i : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) Z X)
+  (q : NonUnitalAlgHom.{u_1, u_1, u_3, u_4} (MonoidHom.id.{u_1} A) X Y)
+  (hex : Eq.{u_3 + 1} (Set.range.{u_3, u_2 + 1} ⇑i) (setOf.{u_3} fun x => Eq.{u_4 + 1} (q x) 0)),
+  Function.Injective.{u_2 + 1, u_3 + 1} ⇑i →
+    Function.Bijective.{u_2 + 1, u_3 + 1}
+      ⇑(VasiuNilpotentSplitTest.exactKernelRestriction.{u_1, u_2, u_3, u_4} A Z X Y i q hex)
+'VasiuNilpotentSplitTest.exactKernelRestriction_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuNilpotentSplitTest.exactKernelInverse.{u_1, u_2, u_3,
+  u_4} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (Z : Type u_2) →
+      [inst_1 : NonUnitalCommRing.{u_2} Z] →
+        [inst_2 : Module.{u_1, u_2} A Z] →
+          (X : Type u_3) →
+            [inst_3 : NonUnitalCommRing.{u_3} X] →
+              [inst_4 : Module.{u_1, u_3} A X] →
+                (Y : Type u_4) →
+                  [inst_5 : NonUnitalCommRing.{u_4} Y] →
+                    [inst_6 : Module.{u_1, u_4} A Y] →
+                      [inst_7 : IsScalarTower.{u_1, u_4, u_4} A Y Y] →
+                        [inst_8 : SMulCommClass.{u_1, u_4, u_4} A Y Y] →
+                          (i : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) Z X) →
+                            (q : NonUnitalAlgHom.{u_1, u_1, u_3, u_4} (MonoidHom.id.{u_1} A) X Y) →
+                              Eq.{u_3 + 1} (Set.range.{u_3, u_2 + 1} ⇑i) (setOf.{u_3} fun x => Eq.{u_4 + 1} (q x) 0) →
+                                Function.Injective.{u_2 + 1, u_3 + 1} ⇑i →
+                                  NonUnitalAlgHom.{u_1, u_1, u_3, u_2} (MonoidHom.id.{u_1} A)
+                                    (↥(VasiuNilpotentSplitTest.kernelAlgebra.{u_1, u_3, u_4} A X Y q)) Z
+'VasiuNilpotentSplitTest.exactKernelInverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuNilpotentSplitTest.exactKernelInverse_left.{u_1, u_2, u_3,
+  u_4} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (Z : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} Z]
+  [inst_2 : Module.{u_1, u_2} A Z] (X : Type u_3) [inst_3 : NonUnitalCommRing.{u_3} X] [inst_4 : Module.{u_1, u_3} A X]
+  (Y : Type u_4) [inst_5 : NonUnitalCommRing.{u_4} Y] [inst_6 : Module.{u_1, u_4} A Y]
+  [inst_7 : IsScalarTower.{u_1, u_4, u_4} A Y Y] [inst_8 : SMulCommClass.{u_1, u_4, u_4} A Y Y]
+  (i : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) Z X)
+  (q : NonUnitalAlgHom.{u_1, u_1, u_3, u_4} (MonoidHom.id.{u_1} A) X Y)
+  (hex : Eq.{u_3 + 1} (Set.range.{u_3, u_2 + 1} ⇑i) (setOf.{u_3} fun x => Eq.{u_4 + 1} (q x) 0))
+  (hi : Function.Injective.{u_2 + 1, u_3 + 1} ⇑i) (z : Z),
+  Eq.{u_2 + 1}
+    ((VasiuNilpotentSplitTest.exactKernelInverse.{u_1, u_2, u_3, u_4} A Z X Y i q hex hi)
+      ((VasiuNilpotentSplitTest.exactKernelRestriction.{u_1, u_2, u_3, u_4} A Z X Y i q hex) z))
+    z
+'VasiuNilpotentSplitTest.exactKernelInverse_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuNilpotentSplitTest.exactKernelInverse_right.{u_1, u_2, u_3,
+  u_4} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (Z : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} Z]
+  [inst_2 : Module.{u_1, u_2} A Z] (X : Type u_3) [inst_3 : NonUnitalCommRing.{u_3} X] [inst_4 : Module.{u_1, u_3} A X]
+  (Y : Type u_4) [inst_5 : NonUnitalCommRing.{u_4} Y] [inst_6 : Module.{u_1, u_4} A Y]
+  [inst_7 : IsScalarTower.{u_1, u_4, u_4} A Y Y] [inst_8 : SMulCommClass.{u_1, u_4, u_4} A Y Y]
+  (i : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) Z X)
+  (q : NonUnitalAlgHom.{u_1, u_1, u_3, u_4} (MonoidHom.id.{u_1} A) X Y)
+  (hex : Eq.{u_3 + 1} (Set.range.{u_3, u_2 + 1} ⇑i) (setOf.{u_3} fun x => Eq.{u_4 + 1} (q x) 0))
+  (hi : Function.Injective.{u_2 + 1, u_3 + 1} ⇑i)
+  (z : ↥(VasiuNilpotentSplitTest.kernelAlgebra.{u_1, u_3, u_4} A X Y q)),
+  Eq.{u_3 + 1}
+    ((VasiuNilpotentSplitTest.exactKernelRestriction.{u_1, u_2, u_3, u_4} A Z X Y i q hex)
+      ((VasiuNilpotentSplitTest.exactKernelInverse.{u_1, u_2, u_3, u_4} A Z X Y i q hex hi) z))
+    z
+'VasiuNilpotentSplitTest.exactKernelInverse_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuNilpotentSplitTest.subtype_comp_exactKernelRestriction.{u_1, u_2, u_3,
+  u_4} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (Z : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} Z]
+  [inst_2 : Module.{u_1, u_2} A Z] (X : Type u_3) [inst_3 : NonUnitalCommRing.{u_3} X] [inst_4 : Module.{u_1, u_3} A X]
+  (Y : Type u_4) [inst_5 : NonUnitalCommRing.{u_4} Y] [inst_6 : Module.{u_1, u_4} A Y]
+  [inst_7 : IsScalarTower.{u_1, u_4, u_4} A Y Y] [inst_8 : SMulCommClass.{u_1, u_4, u_4} A Y Y]
+  (i : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) Z X)
+  (q : NonUnitalAlgHom.{u_1, u_1, u_3, u_4} (MonoidHom.id.{u_1} A) X Y)
+  (hex : Eq.{u_3 + 1} (Set.range.{u_3, u_2 + 1} ⇑i) (setOf.{u_3} fun x => Eq.{u_4 + 1} (q x) 0)),
+  Eq.{max (u_3 + 1) (u_2 + 1)}
+    (NonUnitalAlgHom.comp.{u_1, u_1, u_2, u_3, u_3, u_1}
+      (NonUnitalSubalgebraClass.subtype.{u_3, u_1, u_3} (VasiuNilpotentSplitTest.kernelAlgebra.{u_1, u_3, u_4} A X Y q))
+      (VasiuNilpotentSplitTest.exactKernelRestriction.{u_1, u_2, u_3, u_4} A Z X Y i q hex))
+    i
+'VasiuNilpotentSplitTest.subtype_comp_exactKernelRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 197ms
+	import 1.15s
+	initialization 29.7ms
+	interpretation 135ms
+	linting 1.4ms
+	parsing 0.471ms

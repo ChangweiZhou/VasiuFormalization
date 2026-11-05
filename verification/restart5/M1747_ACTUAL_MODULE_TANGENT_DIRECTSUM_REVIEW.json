@@ -1,0 +1,280 @@
+{
+  "review": "M1747 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T06:28:42.686829+00:00",
+  "verdict": "PASS for actual canonical module tangent direct sum map is bijective",
+  "method": "Read-only 7 full consumer/native type/universe/axiom and 6 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "TensorTargetCanonicalDirectSum": {
+      "declarations": {
+        "tensorTargetDirectSumLeft_map_inclusion": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "tensorTargetCanonicalDirectSum_square": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "tensorTargetCanonicalDirectSum_bijective": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/TensorTargetCanonicalDirectSum.lean": {
+          "sha256": "1f25cde05b3c9e169dab57ca386c0a3e56e61c6f4c775435f5ab4a7c3dd5c221",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/TensorTargetCanonicalDirectSumIndependent.lean": {
+          "sha256": "7022e6fd7151215ed02852fb39891f6a320ac908656e2809c143f7fd635b6c22",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/TensorTargetCanonicalDirectSumOriginalTypeConsumer.lean": {
+          "sha256": "21ed4fdc1b47a1c2871dc704282b98e1c0142e52c9bd36a3d26e336902db2b26",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TensorTargetCanonicalDirectSum.json",
+          "sha256": "4c7ef945bf244444534e5db0f3b4b65349fd6fee653151c5567a80e0a8b205f2",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TensorTargetCanonicalDirectSum.log",
+              "sha256": "879e0d5db5f4cb3f87341a7a7ac1f521e25536a502f581fd4a4f7fa6174afb23",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TensorTargetCanonicalDirectSum.lean",
+              "sha256": "1f25cde05b3c9e169dab57ca386c0a3e56e61c6f4c775435f5ab4a7c3dd5c221",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TensorTargetCanonicalDirectSum.olean",
+              "sha256": "aed1bfd0b26bd8f8c8a1b6efb0cbc861872559be6cadec6343aaef8b98af2fd4",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TensorTargetDirectSumUnit.olean",
+              "sha256": "e640827b77687fe2770de2aa0b39674efb521d4a827e77900319fc856293a824",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1747-TensorTargetCanonicalDirectSum-Independent-20261105T062647Z.json",
+          "sha256": "f4b01e40cc602d28c0c08e597c5d61441f503fc97169c6db982c585c9d916ae3",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1747-TensorTargetCanonicalDirectSum-Independent-20261105T062647Z.log",
+              "sha256": "a9eda6f29a470137ba6e2b2af5daefb26b89acef5018471f502e75ab856835b0",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TensorTargetCanonicalDirectSumIndependent.lean",
+              "sha256": "7022e6fd7151215ed02852fb39891f6a320ac908656e2809c143f7fd635b6c22",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1747-TensorTargetCanonicalDirectSum-OriginalTypeConsumer-20261105T062648Z.json",
+          "sha256": "180c52ced20225c007360a74cb348271e701ce3c185a6257b3687de9ef086b91",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1747-TensorTargetCanonicalDirectSum-OriginalTypeConsumer-20261105T062648Z.log",
+              "sha256": "92ef4acdf7548ce520aadbbf7ee7de64976a9ef0b18b94c1cd63026caa629e7c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TensorTargetCanonicalDirectSumOriginalTypeConsumer.lean",
+              "sha256": "21ed4fdc1b47a1c2871dc704282b98e1c0142e52c9bd36a3d26e336902db2b26",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "context_audit": {
+        "variable_blocks_identical": true,
+        "include_omit_lists_identical": true,
+        "local_instances_identical_modulo_name": true,
+        "full_native_let_blocks_compared": true
+      }
+    },
+    "WittCharPModuleTangentDirectSum": {
+      "declarations": {
+        "wittCharPModuleTangentDirectSumMap": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPModuleTangentDirectSumMap_summand": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPModuleTangentDirectSumMap_comparison": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPModuleTangentDirectSumMap_bijective": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentDirectSum.lean": {
+          "sha256": "862b696c7e46f1c8892a156d197710622e06fd0d4253006edd8d63331abf5951",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentDirectSumIndependent.lean": {
+          "sha256": "ddcb4647d26f0d819c09ddc1a87eb217f9967a8710e69d143eef96a4b4eb4718",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentDirectSumOriginalTypeConsumer.lean": {
+          "sha256": "70260a402ab8714a36e8aad24201bc834daedcbce03af3e72f0156b50b93e180",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPModuleTangentDirectSum.json",
+          "sha256": "e86f10b824643ab69909665963264b17f3ac8776cccf3751002101f83bd4ff42",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPModuleTangentDirectSum.log",
+              "sha256": "7b4f046651ffb79ee31c51a6a99b02873664c576078510667411192e982c7d4b",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentDirectSum.lean",
+              "sha256": "862b696c7e46f1c8892a156d197710622e06fd0d4253006edd8d63331abf5951",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPModuleTangentDirectSum.olean",
+              "sha256": "51752258f6686b6d571383bfc6bd58e50b087acb21635db1f1b7aeaa6535afc5",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TensorTargetCanonicalDirectSum.olean",
+              "sha256": "aed1bfd0b26bd8f8c8a1b6efb0cbc861872559be6cadec6343aaef8b98af2fd4",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPModuleTangentMaps.olean",
+              "sha256": "9e466dabfbc98cb33d1fdd2f407ab8fafa1e729dc777449dc81151cb7150d9c9",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1747-WittCharPModuleTangentDirectSum-Independent-20261105T062650Z.json",
+          "sha256": "3ab57c6dbc7198190c4631c84e328705d775c184c325147b54aa9aef991e8ef1",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1747-WittCharPModuleTangentDirectSum-Independent-20261105T062650Z.log",
+              "sha256": "bd381017fc5425f57b8dc2a30d22f8c6561fbbfe64c72ad0629de2b46ead10d3",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentDirectSumIndependent.lean",
+              "sha256": "ddcb4647d26f0d819c09ddc1a87eb217f9967a8710e69d143eef96a4b4eb4718",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1747-WittCharPModuleTangentDirectSum-OriginalTypeConsumer-20261105T062656Z.json",
+          "sha256": "6245e3e79b8c8a894a813b2b2808947b4949f962307b45e18432fbfbee4564e2",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1747-WittCharPModuleTangentDirectSum-OriginalTypeConsumer-20261105T062656Z.log",
+              "sha256": "267e716a42ed126851185d841c7d21ff55c1a6def8ada6d6f88eb993b73f3ac0",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPModuleTangentDirectSumOriginalTypeConsumer.lean",
+              "sha256": "70260a402ab8714a36e8aad24201bc834daedcbce03af3e72f0156b50b93e180",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "context_audit": {
+        "variable_blocks_identical": true,
+        "include_omit_lists_identical": true,
+        "local_instances_identical_modulo_name": true,
+        "full_native_let_blocks_compared": true
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "generic_donor": "Assumes additive comparisons e_i:G_i~M_i tensor V and E:H~(directsum M_i) tensor V, plus supplied square for component maps f_i. DirectSum induction proves the square for canonical toAddMonoid(f_i); invertibility of tensor distribution and directsum(e_i) gives bijectivity.",
+    "actual_map": "Defined as DirectSum.toAddMonoid of actual wittCharPModuleTangentMap at each native linear inclusion DirectSum.lof. Not a map defined by transporting a tensor isomorphism. Summand readback is the actual component map.",
+    "actual_square": "Instantiates generic square using previously established actual tangent naturality for every linear inclusion. Thus no actual comparison square is assumed.",
+    "actual_bijectivity": "Canonical directsum(tG(M_i))->tG(directsum M_i) is bijective. Applies to arbitrary indexed families with DecidableEq, including infinite families; no finiteness assumption on modules or index.",
+    "assumptions": "Original fixed char-p/perfect residue n/hn and weak-window finite/projective P,hIP,hproj,D,F,hact,hD remain. Fixed2 zero-product carriers provide test nilpotence.",
+    "limits": [
+      "This is module tangent fixed2 directsum preservation, not general G preservation for arbitrary nilpotent algebra coproducts.",
+      "No chosen-bound category functor to fixed2 tangent identification yet.",
+      "No formal-group representability."
+    ],
+    "universes": "Generic inclusion4,square6,bijective6; all four actual declarations5."
+  }
+}

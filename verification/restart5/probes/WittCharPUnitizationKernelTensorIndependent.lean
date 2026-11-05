@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPUnitizationKernelTensor
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationKernelTensorEquiv
+#print axioms VasiuICM.wittCharPUnitizationKernelTensorEquiv
+#check @VasiuICM.wittCharPUnitizationKernelTensorEquiv_tmul
+#print axioms VasiuICM.wittCharPUnitizationKernelTensorEquiv_tmul
+#check @VasiuICM.wittCharPUnitizationKernelTensorEquiv_factorization
+#print axioms VasiuICM.wittCharPUnitizationKernelTensorEquiv_factorization

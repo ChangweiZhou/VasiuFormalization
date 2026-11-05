@@ -1,0 +1,40 @@
+import took 1.53s
+typeclass inference of Module took 108ms
+typeclass inference of Module took 102ms
+elaboration took 676ms
+typeclass inference of Module took 139ms
+typeclass inference of Module took 112ms
+typeclass inference of AddZero took 347ms
+typeclass inference of AddZero took 358ms
+type checking took 387ms
+elaboration took 2.4s
+typeclass inference of Module took 133ms
+typeclass inference of Module took 153ms
+typeclass inference of CoeFun took 678ms
+typeclass inference of CoeFun took 299ms
+typeclass inference of CoeFun took 326ms
+type checking took 517ms
+elaboration took 2.68s
+typeclass inference of Module took 125ms
+typeclass inference of Module took 141ms
+type checking took 123ms
+elaboration took 844ms
+cumulative profiling times:
+	attribute application 0.822ms
+	compilation (IR) 1.65ms
+	compilation (LCNF base) 6.08ms
+	compilation (LCNF mono) 0.496ms
+	elaboration 6.75s
+	fix level params 3.59ms
+	import 1.53s
+	initialization 28.4ms
+	instantiate metavars 0.101ms
+	interpretation 381ms
+	let-to-have transformation 1.08ms
+	linting 20.2ms
+	parsing 31.9ms
+	process pre-definitions 44.9ms
+	share common exprs 8.09ms
+	tactic execution 65.5ms
+	type checking 1.14s
+	typeclass inference 14.2s

@@ -1,0 +1,8 @@
+import RequestProject.Reuse.SemilinearResidueQuotientEquiv
+set_option pp.universes true
+#check @VasiuICM.semilinearResidueQuotientEquiv
+#print axioms VasiuICM.semilinearResidueQuotientEquiv
+#check @VasiuICM.semilinearResidueQuotientEquiv_mk
+#print axioms VasiuICM.semilinearResidueQuotientEquiv_mk
+#check @VasiuICM.semilinearResidueQuotient_projective
+#print axioms VasiuICM.semilinearResidueQuotient_projective

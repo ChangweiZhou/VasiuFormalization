@@ -1,0 +1,27 @@
+import took 1.56s
+typeclass inference of CoeFun took 167ms
+typeclass inference of HSub took 103ms
+tactic execution of Lean.Parser.Tactic.exact took 153ms
+type checking took 484ms
+elaboration took 522ms
+typeclass inference of CoeFun took 196ms
+typeclass inference of HSub took 109ms
+tactic execution of Lean.Parser.Tactic.exact took 139ms
+type checking took 485ms
+elaboration took 538ms
+cumulative profiling times:
+	attribute application 0.424ms
+	elaboration 1.13s
+	fix level params 2.47ms
+	import 1.56s
+	initialization 28.3ms
+	instantiate metavars 0.0515ms
+	interpretation 215ms
+	let-to-have transformation 0.0534ms
+	linting 6.93ms
+	parsing 6.32ms
+	process pre-definitions 2.54ms
+	share common exprs 5.3ms
+	tactic execution 293ms
+	type checking 971ms
+	typeclass inference 3.21s

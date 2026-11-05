@@ -1,0 +1,3 @@
+# M1763 — Actual common reduction kernels
+
+Restricted, nested full-Witt and flattened full-B ambient modules have actual surjective reductions to the same literal B tensor_A(P/Q), with pure-tensor readbacks. Each native enlarged Hodge submodule is proved equal to the corresponding reduction kernel. No source projectivity, flatness or operator assumptions are added. Twelve declarations/nine gates. Comparison between reductions, actual relative Hodge preimage equivalence and differential comparison remain separate. No full-Witt kernel identification with finite-support vectors, hat removal, realization or purity claim. Private beyond M1686.

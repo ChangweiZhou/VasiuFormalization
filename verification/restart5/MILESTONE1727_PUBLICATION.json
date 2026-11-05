@@ -1,0 +1,131 @@
+{
+  "created_at_utc": "2026-11-05T04:31:37.912032+00:00",
+  "status": "checked-local; actual Unitization Hodge and differential maps; post-publication cutoff",
+  "parent_milestone": 1726,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPCompatibleRelativeHodgeNormalized",
+    "RequestProject.Reuse.WittCharPUnitizationRelativeHodgeObject",
+    "RequestProject.Reuse.WittCharPUnitizationRelativeHodgeMaps"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPCompatibleRelativeHodgeNormalized.lean",
+      "original_sha256": "9ebaa0194993d9aeb4ff46d20e04ad7e92e1960179e35e40bd22cd65d3df6be7"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationRelativeHodgeMaps.lean",
+      "original_sha256": "37b619a79c69975197fa2c46d1a13231fd9ec792b7a7933281a331f3e841c58f"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationRelativeHodgeObject.lean",
+      "original_sha256": "da2db1134491165065af3e17fa3b6502cd6fc810ac49222b617b7fd6fc4018ab"
+    },
+    {
+      "path": "verification/restart5/M1727_ACTUAL_UNITIZATION_HODGE_DIFFERENTIAL_MAPS_REVIEW.json",
+      "original_sha256": "eebfb70c905c3614be89074ba85c0c695613ff9bfc3187c68b738595b3e98a1c"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1727.md",
+      "original_sha256": "7ff3c52e16c2ad9befe10265c1a2c31ba6eedfa527a04f0f372987a9fdecf1a0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPCompatibleRelativeHodgeNormalized.json",
+      "original_sha256": "0281b0a7dadec514dff06fde7a5cec827e28b169fd9c5c103e77851ea4fbd73b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPCompatibleRelativeHodgeNormalized.log",
+      "original_sha256": "e252a63d81770235eae988cfbb4eacbc542ca89a0efdfa9c34ca40e0994fb22b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationRelativeHodgeMaps.json",
+      "original_sha256": "8839c22ceff420f4c671468280efca46c6ea42063bbf924ec9d3022b783be3e0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationRelativeHodgeMaps.log",
+      "original_sha256": "c376114768e142c637b270123cdd001dcba06afb66cafd21eded5f1c33d0c372"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationRelativeHodgeObject.json",
+      "original_sha256": "9698a2af4fd1743f53b3dd582e5af81ec538e8184467dcb4eefa90be561fe943"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationRelativeHodgeObject.log",
+      "original_sha256": "280c415183da24febe6134caccd1984ec47da812e957925a16a569a01e1a6b5f"
+    },
+    {
+      "path": "verification/restart5/checks/m1727-WittCharPCompatibleRelativeHodgeNormalized-Independent-20261105T042904Z.json",
+      "original_sha256": "ea97d17f9300bbc2543821c3dbc7350ff2214b0d644c7eddc59a8f43fef7999d"
+    },
+    {
+      "path": "verification/restart5/checks/m1727-WittCharPCompatibleRelativeHodgeNormalized-Independent-20261105T042904Z.log",
+      "original_sha256": "94c101dcff5233fbbcfc9274c1c0d4b6ea9cc79bd5076462aef0eae850211487"
+    },
+    {
+      "path": "verification/restart5/checks/m1727-WittCharPCompatibleRelativeHodgeNormalized-OriginalTypeConsumer-20261105T042908Z.json",
+      "original_sha256": "af7aa29286b3ef691f104d53446c698a03eacde266919a8a3465b148a5be19bf"
+    },
+    {
+      "path": "verification/restart5/checks/m1727-WittCharPCompatibleRelativeHodgeNormalized-OriginalTypeConsumer-20261105T042908Z.log",
+      "original_sha256": "666347f6310b9562827e89edb27b573e7e908a0b14d6a9bf099c82ece1b88615"
+    },
+    {
+      "path": "verification/restart5/checks/m1727-WittCharPUnitizationRelativeHodgeMaps-Independent-20261105T043019Z.json",
+      "original_sha256": "8ca6f722de468281ee2e843ec65eb4f9646b2c92796496ce10ad237d4f7ed97c"
+    },
+    {
+      "path": "verification/restart5/checks/m1727-WittCharPUnitizationRelativeHodgeMaps-Independent-20261105T043019Z.log",
+      "original_sha256": "ffd6234a68ed0b0db2e928e1ec17400c56a390325e261d25345ea25e1a7c8e1c"
+    },
+    {
+      "path": "verification/restart5/checks/m1727-WittCharPUnitizationRelativeHodgeMaps-OriginalTypeConsumer-20261105T043023Z.json",
+      "original_sha256": "0dea7dee4fd1d1c2e7998a13cd7a1f9807cfdb166171df33797d6c9acbc5fe92"
+    },
+    {
+      "path": "verification/restart5/checks/m1727-WittCharPUnitizationRelativeHodgeMaps-OriginalTypeConsumer-20261105T043023Z.log",
+      "original_sha256": "ce062eb88559bac8cd35c1a0e5042a832d2bd632095a651f4ea22f692fbdb2c1"
+    },
+    {
+      "path": "verification/restart5/checks/m1727-WittCharPUnitizationRelativeHodgeObject-Independent-20261105T042922Z.json",
+      "original_sha256": "52b431d4f7a7e31073f3d57be401d0ada621445a53ca305d418a5ce35cfee93c"
+    },
+    {
+      "path": "verification/restart5/checks/m1727-WittCharPUnitizationRelativeHodgeObject-Independent-20261105T042922Z.log",
+      "original_sha256": "e0326f3c8c2c914caeca5c9d0e0f0004174d83d59643494e01f10c56684b55a9"
+    },
+    {
+      "path": "verification/restart5/checks/m1727-WittCharPUnitizationRelativeHodgeObject-OriginalTypeConsumer-20261105T042924Z.json",
+      "original_sha256": "94db58d4a571100e43c51996e9c890f89f0a104c567b8cbdb11aed7829830e25"
+    },
+    {
+      "path": "verification/restart5/checks/m1727-WittCharPUnitizationRelativeHodgeObject-OriginalTypeConsumer-20261105T042924Z.log",
+      "original_sha256": "d944ce9965a0f77178dfb0010ea9a096c19f3a14220786ddbfde1a6d1f43a40f"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPCompatibleRelativeHodgeNormalizedIndependent.lean",
+      "original_sha256": "4e0f9e57d2e258aac7be4e16250e00bd6f7356cb1237814b38952ac00dfff0fa"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPCompatibleRelativeHodgeNormalizedOriginalTypeConsumer.lean",
+      "original_sha256": "43cdc7406f93aaae022b77a883b6d1a79a05564b98ff792bbfc1dd5e786a952d"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationRelativeHodgeMapsIndependent.lean",
+      "original_sha256": "71f9c7806c4e104a1fcda77417cad387242e0d32f4a96691871c0486d0e84356"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationRelativeHodgeMapsOriginalTypeConsumer.lean",
+      "original_sha256": "3c96a9ee87f4dd6f5bc40cdf3233550d2f2949cbedcd48660124a43023b53a28"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationRelativeHodgeObjectIndependent.lean",
+      "original_sha256": "a4ccf50e29c41975e713a7bf6185ea8545af9a7f66329ed9bd365105363bfa90"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationRelativeHodgeObjectOriginalTypeConsumer.lean",
+      "original_sha256": "647db6764c9cc5c450001a9949378d43d2527318cef1b5d015cbcf4bf8c0e2ce"
+    }
+  ]
+}

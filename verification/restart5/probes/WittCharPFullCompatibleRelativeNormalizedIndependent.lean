@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPFullCompatibleRelativeNormalized
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullCompatibleRelativeTensorMapNormalized
+#print axioms VasiuICM.wittCharPFullCompatibleRelativeTensorMapNormalized
+#check @VasiuICM.wittCharPFullCompatibleRelativeCokernelMapNormalized
+#print axioms VasiuICM.wittCharPFullCompatibleRelativeCokernelMapNormalized
+#check @VasiuICM.wittCharPFullCompatibleRelativeCokernelMapNormalized_mk
+#print axioms VasiuICM.wittCharPFullCompatibleRelativeCokernelMapNormalized_mk

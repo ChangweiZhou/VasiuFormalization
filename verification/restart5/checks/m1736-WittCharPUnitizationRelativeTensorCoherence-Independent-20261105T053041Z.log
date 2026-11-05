@@ -1,0 +1,65 @@
+import took 1.56s
+VasiuICM.wittCharPUnitizationRelativeTensorMap_id.{u_1, u_2, u_3,
+  u_4} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (P : Type u_4) [inst_10 : AddCommGroup.{u_4} P]
+  [inst_11 : Module.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P],
+  Eq.{max (max (u_1 + 1) (u_4 + 1)) (u_3 + 1)}
+    (VasiuICM.wittCharPUnitizationRelativeTensorMap.{u_1, u_2, u_3, u_3, u_4} p A k ρ hρ n hn X d hd P X d hd
+      (NonUnitalAlgHom.id.{u_1, u_3} A X))
+    LinearMap.id.{u_1, max (max u_1 u_4) u_3}
+'VasiuICM.wittCharPUnitizationRelativeTensorMap_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 443ms
+VasiuICM.wittCharPUnitizationRelativeTensorMap_comp.{u_1, u_2, u_3, u_4, u_5,
+  u_6} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (P : Type u_6) [inst_10 : AddCommGroup.{u_6} P]
+  [inst_11 : Module.{u_1, u_6} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P] (Y : Type u_4)
+  [inst_12 : NonUnitalCommRing.{u_4} Y] [inst_13 : Module.{u_1, u_4} A Y]
+  [inst_14 : IsScalarTower.{u_1, u_4, u_4} A Y Y] [inst_15 : SMulCommClass.{u_1, u_4, u_4} A Y Y] (e : Nat)
+  (he :
+    Eq.{max (u_1 + 1) (u_4 + 1)}
+      (HPow.hPow.{max u_1 u_4, 0, max u_1 u_4}
+        (RingHom.ker.{max u_1 u_4, u_1, max u_1 u_4} (VasiuNilpotentSplitTest.augmentation.{u_1, u_4} A Y)) e)
+      Bot.bot.{max u_1 u_4})
+  (φ : NonUnitalAlgHom.{u_1, u_1, u_3, u_4} (MonoidHom.id.{u_1} A) X Y) (Z : Type u_5)
+  [inst_16 : NonUnitalCommRing.{u_5} Z] [inst_17 : Module.{u_1, u_5} A Z]
+  [inst_18 : IsScalarTower.{u_1, u_5, u_5} A Z Z] [inst_19 : SMulCommClass.{u_1, u_5, u_5} A Z Z] (j : Nat)
+  (hj :
+    Eq.{max (u_1 + 1) (u_5 + 1)}
+      (HPow.hPow.{max u_1 u_5, 0, max u_1 u_5}
+        (RingHom.ker.{max u_1 u_5, u_1, max u_1 u_5} (VasiuNilpotentSplitTest.augmentation.{u_1, u_5} A Z)) j)
+      Bot.bot.{max u_1 u_5})
+  (ψ : NonUnitalAlgHom.{u_1, u_1, u_4, u_5} (MonoidHom.id.{u_1} A) Y Z),
+  Eq.{max (max (max (u_1 + 1) (u_6 + 1)) (u_3 + 1)) (u_5 + 1)}
+    (VasiuICM.wittCharPUnitizationRelativeTensorMap.{u_1, u_2, u_4, u_5, u_6} p A k ρ hρ n hn Y e he P Z j hj ψ ∘ₗ
+      VasiuICM.wittCharPUnitizationRelativeTensorMap.{u_1, u_2, u_3, u_4, u_6} p A k ρ hρ n hn X d hd P Y e he φ)
+    (VasiuICM.wittCharPUnitizationRelativeTensorMap.{u_1, u_2, u_3, u_5, u_6} p A k ρ hρ n hn X d hd P Z j hj
+      (NonUnitalAlgHom.comp.{u_1, u_1, u_3, u_4, u_5, u_1} ψ φ))
+'VasiuICM.wittCharPUnitizationRelativeTensorMap_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 450ms
+cumulative profiling times:
+	elaboration 895ms
+	import 1.56s
+	initialization 31ms
+	interpretation 167ms
+	linting 0.778ms
+	parsing 0.207ms

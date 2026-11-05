@@ -1,0 +1,712 @@
+{
+  "review": "M1696 independent source and receipt review",
+  "reviewed_at_utc": "2026-11-05T01:24:43.683922+00:00",
+  "verdict": "PASS for native split ring tensor kernel inclusion, injectivity, exact range and normalized reduction",
+  "method": "Read-only complete consumer comparison, universes/axioms and receipt hash chains. No compiler or source edits.",
+  "modules": {
+    "SplitRingReductionLinear": {
+      "declarations": {
+        "splitRingReductionLinear": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "splitRingSectionLinear": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext"
+          ]
+        },
+        "splitRingReduction_section": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "splitRingReductionKernelEquiv": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/SplitRingReductionLinear.lean": {
+          "sha256": "657f1ad807f8497f88e4a4e044257529d67ececa76bbab94eccdd1677d376880",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/SplitRingReductionLinearIndependent.lean": {
+          "sha256": "a8dcd9f3706e55320701b1e4786b78cc1a32c0356af468fd269a5f902a1ca94c",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/SplitRingReductionLinearOriginalTypeConsumer.lean": {
+          "sha256": "d00df6ec3b7ab1edc71c16eaf3ee7b7848af49e05ea6c4d4c339aca26ddfcf8f",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SplitRingReductionLinear.json",
+          "sha256": "6a4f0742826f7eb7ca8471e76eae37850dfb2e097f6f229abb2bf4b776e4ca6e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SplitRingReductionLinear.log",
+              "sha256": "47ba3334e5f74535557cb70f3c219c1b528819792b807557022d18b4cf452483",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/SplitRingReductionLinear.lean",
+              "sha256": "657f1ad807f8497f88e4a4e044257529d67ececa76bbab94eccdd1677d376880",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SplitRingReductionLinear.olean",
+              "sha256": "76e617bc4c0c799ab30c9b69ca23d64e23f1901edd1ebf8476d389ea633aa944",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ilean",
+              "sha256": "54e793451d295778321e4cbc7564ea44a81211d0e286e87a5145f8288a9f04b8",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ilean.hash",
+              "sha256": "f70ce7c4f8a35d0d9632764bc46c81fcfb078b0f05f01b280c06594e8ee3b65d",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ir",
+              "sha256": "e6d157bb4722f625e373cd2257902fdf205776b7c1085d07d590002b55aa6268",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ir.hash",
+              "sha256": "56575fd682f72abc1cbbf9bd4989b46605edadd6b3ee7d6335cdf48c7911f34e",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean",
+              "sha256": "1499d576fcfcef5140fcb4e7e02237d1055e33c88129396ae633307531abbb6c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.hash",
+              "sha256": "4fb978c7252d5dbf791865c539ffb88f7fffb6b36b4084119a4d0c9f844e1291",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.private",
+              "sha256": "e44b4043c2846e912a731e6ccc099e50c46bd2784e9e7a199eb52de4250d13ad",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.private.hash",
+              "sha256": "62890dbfa5b1a795fbc2277c179fd2f1fc742ee3e3544276719ac74bb49574c1",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.server",
+              "sha256": "552cd72b276877398a4c2655be3a34c00dc77e0666e01938e1669ebafbb14903",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.server.hash",
+              "sha256": "2abdfc510cebf3e70c0e5e78b474c70469e9c3730966719b87de60c2d9e38e41",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.trace",
+              "sha256": "89b3cddc05839ca374478b2b1a9ec438c3f65b1e000904fc55c3806caf7f4903",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ilean",
+              "sha256": "f9ea0d1c6e15b94519866178d2b4d72b0a6b92c908b2812f87e5ad0c8184107b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ilean.hash",
+              "sha256": "a39eaa801e225614233fee1042d0f3a0d68b9d3b18092be4ac4d52fc4dbf1b9c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ir",
+              "sha256": "aff82fa8e0e03d4ede2362115b07cd93689ea900b324ce52a6b9b22dc59ac6a2",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ir.hash",
+              "sha256": "db1a0e5b84803fb42527ccbe16898e304c4823f767b00a3424fc27df1eadc58e",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean",
+              "sha256": "65cb4d3e3b9ca3f13db4ead7621912b58d013b1285ee6f366554d273c249cfa1",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.hash",
+              "sha256": "3a9433172e1bf1f72cd115c820c7000ca4d0c868adb22723e638a564b07cc0c8",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.private",
+              "sha256": "258e97836eea88c76a9812020713a4f5be7d672478f1cc7b9a5128b1558a2e05",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.private.hash",
+              "sha256": "8e216be63c31ecfae52e5afbf9e515080a00d4498607274ff7eaa640a1ecd582",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.server",
+              "sha256": "fa052469c2e2b298eeb6d16ef68152ac7b68e3d0a96e39eee3d9551037d483b2",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.server.hash",
+              "sha256": "65a41f4f9a9e2d091fc4eadc25347fb45a77828793f2a6624d76f5d2fdc96773",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.trace",
+              "sha256": "a7d2ade34954bafee07b35fdb23c307881ec0aa5f116155650db3121ad361904",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/split-ring-reduction-independent-20261105T012130Z.json",
+          "sha256": "2385c078f62dfcdee688a173951c55c5fec0fadff4c96d836e2b95f67faf29cc",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/split-ring-reduction-independent-20261105T012130Z.log",
+              "sha256": "454e7909fcd25cb5f634e703509ac8f1c4d928a6a557a3874e88b9c4a1b4ab73",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/SplitRingReductionLinearIndependent.lean",
+              "sha256": "a8dcd9f3706e55320701b1e4786b78cc1a32c0356af468fd269a5f902a1ca94c",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/split-ring-reduction-consumer-20261105T012131Z.json",
+          "sha256": "2dd84f30dd153b855b28af47a0a1fe8845f9bf0f41316784c4fa9bda9cc64786",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/split-ring-reduction-consumer-20261105T012131Z.log",
+              "sha256": "c40c0c38d744c7d68f0f76de999c0f79ba9a6f0f48d28e496334c27ae2599ed3",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/SplitRingReductionLinearOriginalTypeConsumer.lean",
+              "sha256": "d00df6ec3b7ab1edc71c16eaf3ee7b7848af49e05ea6c4d4c339aca26ddfcf8f",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    },
+    "SplitReductionTensorKernel": {
+      "declarations": {
+        "splitReductionKernelProjection": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "splitReductionKernelProjection_apply": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "splitReductionKernelProjection_subtype": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "splitReductionKernelProjection_complement": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "splitReductionTensorKernel_injective": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "splitReductionTensorKernel_range": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "splitReductionTensorKernel_tmul": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/SplitReductionTensorKernel.lean": {
+          "sha256": "1461ba0e3272ac8a5203f3185094bee789bd7a29e00096e2b041c98090ed8255",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/SplitReductionTensorKernelIndependent.lean": {
+          "sha256": "30bdc1a058ef5b3ccfca75bc0d51ac028f9b0e7d88bac5c56ff664ff3324df45",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/SplitReductionTensorKernelOriginalTypeConsumer.lean": {
+          "sha256": "7b380b138f5dd95e65bdb7212d38299462eb920793dfa11bbe6e45c7368af8b7",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SplitReductionTensorKernel.json",
+          "sha256": "e479b92afcac40f167b11a54dbf53fa258b7a6ae5356f70a1cc9471d194aefb2",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SplitReductionTensorKernel.log",
+              "sha256": "2c1fb9f794cba020f6589682d20f6ec1051a724bd29827d35f64e3e12ca504ad",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/SplitReductionTensorKernel.lean",
+              "sha256": "1461ba0e3272ac8a5203f3185094bee789bd7a29e00096e2b041c98090ed8255",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SplitReductionTensorKernel.olean",
+              "sha256": "12b1abceb8e3c3eda2d5e8f229cdfb51c9d9d3f7c69d9fe770ae84cffb687d01",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ilean",
+              "sha256": "54e793451d295778321e4cbc7564ea44a81211d0e286e87a5145f8288a9f04b8",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ilean.hash",
+              "sha256": "f70ce7c4f8a35d0d9632764bc46c81fcfb078b0f05f01b280c06594e8ee3b65d",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ir",
+              "sha256": "e6d157bb4722f625e373cd2257902fdf205776b7c1085d07d590002b55aa6268",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ir.hash",
+              "sha256": "56575fd682f72abc1cbbf9bd4989b46605edadd6b3ee7d6335cdf48c7911f34e",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean",
+              "sha256": "1499d576fcfcef5140fcb4e7e02237d1055e33c88129396ae633307531abbb6c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.hash",
+              "sha256": "4fb978c7252d5dbf791865c539ffb88f7fffb6b36b4084119a4d0c9f844e1291",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.private",
+              "sha256": "e44b4043c2846e912a731e6ccc099e50c46bd2784e9e7a199eb52de4250d13ad",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.private.hash",
+              "sha256": "62890dbfa5b1a795fbc2277c179fd2f1fc742ee3e3544276719ac74bb49574c1",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.server",
+              "sha256": "552cd72b276877398a4c2655be3a34c00dc77e0666e01938e1669ebafbb14903",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.server.hash",
+              "sha256": "2abdfc510cebf3e70c0e5e78b474c70469e9c3730966719b87de60c2d9e38e41",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.trace",
+              "sha256": "89b3cddc05839ca374478b2b1a9ec438c3f65b1e000904fc55c3806caf7f4903",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/split-tensor-kernel-independent-import-20261105T012203Z.json",
+          "sha256": "98b8da9bc68c52e08731e78ab047b1b2e7245c05f405f398e19b3bbc1aebd532",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/split-tensor-kernel-independent-import-20261105T012203Z.log",
+              "sha256": "f3a16f2f98a420fd2fdfc9936127820c17baac82a526943cdb1f60fab1204567",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/SplitReductionTensorKernelIndependent.lean",
+              "sha256": "30bdc1a058ef5b3ccfca75bc0d51ac028f9b0e7d88bac5c56ff664ff3324df45",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/split-tensor-kernel-consumer-20261105T012204Z.json",
+          "sha256": "85ab0584595ff5b1f7cdf6ba7ebfe81b3bddce08f69b0a6e7f7712233e1bd64e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/split-tensor-kernel-consumer-20261105T012204Z.log",
+              "sha256": "d365880da29185ae438ff2aeb5739f8b0a157ce73347454be850259f77b8b312",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/SplitReductionTensorKernelOriginalTypeConsumer.lean",
+              "sha256": "7b380b138f5dd95e65bdb7212d38299462eb920793dfa11bbe6e45c7368af8b7",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    },
+    "SplitRingReductionTensorKernel": {
+      "declarations": {
+        "splitRingReductionTensorKernelInclusion": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "splitRingReductionTensorKernelInclusion_injective": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "splitRingReductionTensorKernelInclusion_range": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "splitRingReductionTensorKernelInclusion_tmul": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "splitRingReductionTensorToModule": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "splitRingReductionTensorToModule_tmul": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "splitRingReductionTensorToModule_ker": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "splitRingReductionTensorKernelInclusion_range_toModule": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/SplitRingReductionTensorKernel.lean": {
+          "sha256": "26caef80b29b600662486d45b95d8b1166bc977b60def7866aeefe30e6a47fcc",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/SplitRingReductionTensorKernelIndependent.lean": {
+          "sha256": "e8d4d3579fccfd287b0b6eefb744e8e19d229e09423e0c9bb30d49e002c27f68",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/SplitRingReductionTensorKernelOriginalTypeConsumer.lean": {
+          "sha256": "165ceb280d1f80352721d12af88ddce0ac1d42fdbac5397c5b0bded8297c2adf",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SplitRingReductionTensorKernel.json",
+          "sha256": "bc28a7d27fb52a4b4f14796f0171a4c06894ea651c6450f70d4fa7a943eeca5d",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SplitRingReductionTensorKernel.log",
+              "sha256": "b18bd72b37e2cd8d9d58f5c90068dfdcaa9795e669adf842d82593fa99b8f848",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/SplitRingReductionTensorKernel.lean",
+              "sha256": "26caef80b29b600662486d45b95d8b1166bc977b60def7866aeefe30e6a47fcc",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SplitRingReductionTensorKernel.olean",
+              "sha256": "0774e0e291142a8f03212f4d0f5175aa44ab1514af3f227b3194759276046978",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SplitRingReductionLinear.olean",
+              "sha256": "76e617bc4c0c799ab30c9b69ca23d64e23f1901edd1ebf8476d389ea633aa944",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SplitReductionTensorKernel.olean",
+              "sha256": "12b1abceb8e3c3eda2d5e8f229cdfb51c9d9d3f7c69d9fe770ae84cffb687d01",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Associator.ilean",
+              "sha256": "ba2a73c567f49ef5ace93d3335f8377ba8d3b37052d41ec61ffd94a6a58fba89",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Associator.ilean.hash",
+              "sha256": "234e4c8298f8778d87d07b7b3a4a81f52f756df71214bbbd0e01f3ed4fe28959",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Associator.ir",
+              "sha256": "2e1ae6bd24ba58cd92158ffae56ce1a8e2d8b6e831bcdb9c6956009a4e72cb6b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Associator.ir.hash",
+              "sha256": "43361b03d73f6324d2331c636d36a2b6e51b25bcc634f4e0d811993950abd372",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Associator.olean",
+              "sha256": "335475f0e18873796accef745db6ac7977a2ea17607b7d7c212b2744a512c531",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Associator.olean.hash",
+              "sha256": "1cb77598eddb4ef999503d1bda6f780f7fce4f1683256f56a240a12df92e8ff7",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Associator.olean.private",
+              "sha256": "23553c5b59483a1d7cac6096daa6feaec08c86f6db000a516466941d419cd1e1",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Associator.olean.private.hash",
+              "sha256": "d701f49c360aaa057c0aeab1990d804e608252c2f8939d979f655be29b1ea82b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Associator.olean.server",
+              "sha256": "93d5ecce46836edcd7583b177836343191648cf5e8a3d0d8f008b0d986cf7673",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Associator.olean.server.hash",
+              "sha256": "3b0fb5ac9211f47c69a6fe80759e39aba82ae31e957075e4279a3ec78020b141",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Associator.trace",
+              "sha256": "6cd066366af0bac0518b27b6a7d4077d939d050d55ab4b6c68ef55fe3070ab52",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/split-ring-tensor-independent-20261105T012353Z.json",
+          "sha256": "d185c78b4c4b26d9ef2968e49b6b576941fd140eb534d7105ecb377ff0cb4ff6",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/split-ring-tensor-independent-20261105T012353Z.log",
+              "sha256": "e7f4c4385de89919bc10867ed6a2d962342553abd2d4249fd269c7cadc660e9d",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/SplitRingReductionTensorKernelIndependent.lean",
+              "sha256": "e8d4d3579fccfd287b0b6eefb744e8e19d229e09423e0c9bb30d49e002c27f68",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/split-ring-tensor-consumer-20261105T012355Z.json",
+          "sha256": "bbc0199c297fa62bdfc76f2ac88e53be90cc202f5f0e9ca152b823da76ff969f",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/split-ring-tensor-consumer-20261105T012355Z.log",
+              "sha256": "89dcb81ec2ab8734afc6f6a61bea846e8a472979fc6b0fa663985b2a23800cf0",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/SplitRingReductionTensorKernelOriginalTypeConsumer.lean",
+              "sha256": "165ceb280d1f80352721d12af88ddce0ac1d42fdbac5397c5b0bded8297c2adf",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "publication_status": "Private later work; cutoff remains M1686.",
+  "scope": {
+    "ring": "Given commutative R,S, ring maps i:R\u2192S and epsilon:S\u2192R, and epsilon.comp i=id, constructs native R-linear reduction under Module.compHom S i, linear section, split identity and native ideal-kernel to linear-kernel equivalence. Section alone drops epsilon and splitting hypothesis.",
+    "linear_tensor": "Given arbitrary split R-linear epsilon:S\u2192A and i:A\u2192S with epsilon.comp i=id, projection x\u21a6x-i(epsilon x) proves tensor kernel inclusion injective and range exactly kernel(epsilon.rTensor P). No flatness or projectivity of P required. Generic tmul theorem omits i/hi.",
+    "ring_tensor": "Uses native Module.compHom on S and ker epsilon. Actual kernel ideal tensor inclusion is rTensor of native kernel equivalence followed by kernel subtype; injectivity and exact range follow generic split lemmas. Pure tensors map literally j\u2297x \u21a6 j\u2297x.",
+    "normalized_reduction": "TensorProduct.lid comp epsilon.rTensor gives S\u2297R P\u2192P with formula epsilon(s)\u2022x. Unit equivalence preserves kernel, giving exact image of native ideal tensor inclusion as this normalized kernel.",
+    "assumptions": "Splitting is supplied explicitly, not derived. Rings commutative; P any additive commutative group/R-module. Generic lemma likewise arbitrary additive modules S,A.",
+    "not_proved": [
+      "Actual restricted Witt specialization (separate M1697)",
+      "Unsplit tensor exactness",
+      "Operator-complex comparison",
+      "Representability, group/p-divisible realization, purity or Vasiu endpoint"
+    ]
+  },
+  "context_audit": "Variable and instance contexts read in source/consumers; generic include i hi and omit i hi preserved, native compHom lets retained in full type comparison.",
+  "excluded_failed_probe": {
+    "receipt": "vasiu-isolated5-20261031/verification/restart5/focused/split-tensor-kernel-independent-20261105T012139Z.json",
+    "exit_code": 1,
+    "log_sha256": "85f399b38b702ef0ca95fdf453f33a3c84c001be8e9cc14da525f8f2b3f727ad",
+    "reason": "Unknown declarations in probe missing named import. Successful replacement explicitly imports RequestProject.Reuse.SplitReductionTensorKernel. Old source hash not asserted to match current repaired probe."
+  }
+}

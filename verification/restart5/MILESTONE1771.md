@@ -1,0 +1,3 @@
+# M1771 — Actual full relative tensor and Hodge maps
+
+The literal finite-support Witt coefficient map is W(A)-linear and tensors with Pprime to give the actual full relative tensor map. Its E comparison square is proved on pure tensors. The full relative Hodge map is the literal subtype restriction, with coercion rfl; E_Q and accepted restricted Hodge preservation are used only to prove membership. Twelve declarations/fifteen gates. No conjugation-defined full tensor or Hodge map, supplied square, or retraction assumption. Full relative differential square, induced cokernel map and actual naturality remain separate. No hat removal or purity claim. Private beyond M1686.

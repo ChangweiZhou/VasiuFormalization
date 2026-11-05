@@ -1,0 +1,43 @@
+import took 1.49s
+typeclass inference of AddZero took 111ms
+type checking took 101ms
+elaboration took 576ms
+typeclass inference of CoeFun took 133ms
+let-to-have transformation took 144ms
+type checking took 162ms
+elaboration took 1.04s
+typeclass inference of AddZero took 104ms
+typeclass inference of AddZero took 121ms
+elaboration took 621ms
+typeclass inference of CoeFun took 139ms
+let-to-have transformation took 172ms
+type checking took 188ms
+elaboration took 976ms
+/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalAdditiveCompositionOriginalTypeConsumer.lean:154:6: warning: unused variable `opB`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalAdditiveCompositionOriginalTypeConsumer.lean:155:6: warning: unused variable `opE`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+let-to-have transformation took 107ms
+type checking took 158ms
+elaboration took 576ms
+cumulative profiling times:
+	attribute application 0.0788ms
+	compilation (IR) 1.63ms
+	compilation (LCNF base) 5.55ms
+	compilation (LCNF mono) 0.709ms
+	elaboration 3.86s
+	fix level params 8.52ms
+	import 1.49s
+	initialization 29ms
+	instantiate metavars 0.134ms
+	interpretation 480ms
+	let-to-have transformation 550ms
+	linting 34.6ms
+	parsing 52.8ms
+	process pre-definitions 66.5ms
+	share common exprs 25.9ms
+	tactic execution 137ms
+	type checking 720ms
+	typeclass inference 13.7s

@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittCharPOriginalNilpotentFixedPoint
+
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalCanonicalNilpotent_fixedPoint_zero
+#print axioms VasiuICM.wittCharPOriginalCanonicalNilpotent_fixedPoint_zero

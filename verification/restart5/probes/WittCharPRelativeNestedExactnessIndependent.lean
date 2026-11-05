@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPRelativeNestedExactness
+set_option pp.universes true
+#check @VasiuICM.wittCharPRelativeNestedTensor_injective
+#print axioms VasiuICM.wittCharPRelativeNestedTensor_injective
+#check @VasiuICM.wittCharPRelativeNestedTensor_range_kernel
+#print axioms VasiuICM.wittCharPRelativeNestedTensor_range_kernel
+#check @VasiuICM.wittCharPRelativeNestedHodge_range_kernel
+#print axioms VasiuICM.wittCharPRelativeNestedHodge_range_kernel

@@ -1,0 +1,12 @@
+import RequestProject.Reuse.WittCharPUnitizationHodgeHeadQuotient
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationRelativeHodge_tmul_right
+#print axioms VasiuICM.wittCharPUnitizationRelativeHodge_tmul_right
+#check @VasiuICM.wittCharPUnitizationRelativeHodge_tmul_head_kernel
+#print axioms VasiuICM.wittCharPUnitizationRelativeHodge_tmul_head_kernel
+#check @VasiuICM.wittCharPUnitizationRelativeHodge_eq_tensor_ranges
+#print axioms VasiuICM.wittCharPUnitizationRelativeHodge_eq_tensor_ranges
+#check @VasiuICM.wittCharPUnitizationHodgeHeadQuotientEquiv
+#print axioms VasiuICM.wittCharPUnitizationHodgeHeadQuotientEquiv
+#check @VasiuICM.wittCharPUnitizationHodgeHeadQuotientEquiv_tmul
+#print axioms VasiuICM.wittCharPUnitizationHodgeHeadQuotientEquiv_tmul

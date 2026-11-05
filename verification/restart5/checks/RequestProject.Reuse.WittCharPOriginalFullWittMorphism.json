@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPOriginalFullWittMorphism",
+  "start_utc": "2026-11-05T07:30:34.466760+00:00",
+  "source_sha256": "a9523f7171474d72034840b7d56b4148b0d899814ba056b98eb3d6c227487272",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullWittMorphism.olean",
+    "RequestProject/Reuse/WittCharPOriginalFullWittMorphism.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPOriginalFullWittCanonical": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullWittCanonical.olean",
+        "bytes": 539976,
+        "sha256": "cffbaa3173148ae04b8f635c17b7c918f39325bc94186d85051cb02b320b9d0b"
+      }
+    ],
+    "RequestProject.Reuse.NormalTensorEnlargedOperatorMorphism": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedOperatorMorphism.olean",
+        "bytes": 406944,
+        "sha256": "7f06b7cbfea306f7bc477e285b9c18a4501518ac56a8dde4f5196efd06962a7b"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T07:30:42.236235+00:00",
+  "log_sha256": "6cbf4d80fc4fe01f37c8b77bfc9d1c080d56967d4bfc9ad59c37c0ba57ad1ce2",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullWittMorphism.olean",
+      "bytes": 420496,
+      "sha256": "dd891bbbdcaa8bd4d2a7086e302b127bc0636517c69579da5c9eb00b6a0aab9f"
+    }
+  ]
+}

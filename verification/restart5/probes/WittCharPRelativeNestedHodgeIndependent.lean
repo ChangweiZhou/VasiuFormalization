@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPRelativeNestedHodge
+set_option pp.universes true
+#check @VasiuICM.wittCharPRelativeNestedHodgeMap
+#print axioms VasiuICM.wittCharPRelativeNestedHodgeMap

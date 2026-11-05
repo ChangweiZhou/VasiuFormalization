@@ -1,0 +1,14 @@
+import RequestProject.Reuse.WittRestrictedIdealCharPOperators
+set_option pp.universes true
+#check @VasiuICM.wittRestrictedIdealCharPFrobenius
+#print axioms VasiuICM.wittRestrictedIdealCharPFrobenius
+#check @VasiuICM.wittRestrictedIdealCharPFrobenius_coe
+#print axioms VasiuICM.wittRestrictedIdealCharPFrobenius_coe
+#check @VasiuICM.wittRestrictedIdealCharPFrobenius_coeff
+#print axioms VasiuICM.wittRestrictedIdealCharPFrobenius_coeff
+#check @VasiuICM.wittRestrictedIdealZeroHeadDivided
+#print axioms VasiuICM.wittRestrictedIdealZeroHeadDivided
+#check @VasiuICM.wittRestrictedIdealZeroHeadDivided_coe
+#print axioms VasiuICM.wittRestrictedIdealZeroHeadDivided_coe
+#check @VasiuICM.wittRestrictedIdealZeroHeadDivided_coeff
+#print axioms VasiuICM.wittRestrictedIdealZeroHeadDivided_coeff

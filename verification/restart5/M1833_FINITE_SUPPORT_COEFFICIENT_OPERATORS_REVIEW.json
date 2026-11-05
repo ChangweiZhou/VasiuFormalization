@@ -1,0 +1,177 @@
+{
+  "review": "M1833 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T12:00:20.705127+00:00",
+  "verdict": "PASS for Finite-support coefficient operators",
+  "method": "Read-only 6 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittRestrictedIdealCharPOperators": {
+      "declarations": {
+        "wittRestrictedIdealCharPFrobenius": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittRestrictedIdealCharPFrobenius_coe": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittRestrictedIdealCharPFrobenius_coeff": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittRestrictedIdealZeroHeadDivided": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittRestrictedIdealZeroHeadDivided_coe": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittRestrictedIdealZeroHeadDivided_coeff": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittRestrictedIdealCharPOperators.lean": {
+          "sha256": "54ecf2836344e7441639b7dcd276c1b5c525320097d0caa89b2bd4c009d91aa9",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittRestrictedIdealCharPOperatorsIndependent.lean": {
+          "sha256": "7132404f029deb0e7fb6e23ad16ed4dc5b24c2c7324830ab706712e1391b3cef",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittRestrictedIdealCharPOperatorsOriginalTypeConsumer.lean": {
+          "sha256": "6b52feb2f713920fc5fe024b7dd474202c9840825a7f7e64ee3e58a5538bd29b",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittRestrictedIdealCharPOperators.json",
+          "sha256": "bc1b98c9586973c9cbabd0cc05ae8ee6c488db75576a9f32b95b0b9fb7b48a68",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittRestrictedIdealCharPOperators.log",
+              "sha256": "b7215321d28950c80841ccb8ad3294dcee6c8ffab5d0fdaf2165b4a0b1185eb3",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittRestrictedIdealCharPOperators.lean",
+              "sha256": "54ecf2836344e7441639b7dcd276c1b5c525320097d0caa89b2bd4c009d91aa9",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittRestrictedIdealCharPOperators.olean",
+              "sha256": "688fd433fc3902ab2580b08ba127c48559c1e274540e884cb4375af426a2aa69",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittRestrictedIdealMap.olean",
+              "sha256": "8ae786e3deae7e840d7ebbc6f835912325182b2347c8b3a24767385763b51511",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittRestrictedShiftFrobenius.olean",
+              "sha256": "415059bcb52d709e1d0dfc6a97b1b6af071199c6942381ce331d0e8708f29a2b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittKernelDividedFrobenius.olean",
+              "sha256": "a0dc214ef371fb53636659657024009fd1cc45cb06119df3117d2a65e996f8d1",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-ideal-charp-operators-independent-20261105T115950Z.json",
+          "sha256": "c36457cfd5216dbc12259efe3ffc0e9543e7aee8fa64f455ba8d3ac4e9fa28d9",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-ideal-charp-operators-independent-20261105T115950Z.log",
+              "sha256": "34f68db616b8b68db1c8c61d8a8ae827d6d31a10b922a876c2ccc872391ca7f2",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittRestrictedIdealCharPOperatorsIndependent.lean",
+              "sha256": "7132404f029deb0e7fb6e23ad16ed4dc5b24c2c7324830ab706712e1391b3cef",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-ideal-charp-operators-consumer-20261105T115954Z.json",
+          "sha256": "e517e7adf185dd2cc7a3b77a016c605504761e43a12afa41d87f18d27a609d0e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-ideal-charp-operators-consumer-20261105T115954Z.log",
+              "sha256": "da94bef5a3c0e91a72adf7de1c889927c9026a77a5f9f0c3c8743b31a0e4b996",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittRestrictedIdealCharPOperatorsOriginalTypeConsumer.lean",
+              "sha256": "6b52feb2f713920fc5fe024b7dd474202c9840825a7f7e64ee3e58a5538bd29b",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "native_contexts_identical": true,
+    "frobenius": "Under explicit CharP A p, actual Witt Frobenius equals map(Frobenius A); ideal J preserved by positive prime power and existing restricted-ideal map theorem preserves finite support. Constructor coe is literal Witt Frobenius; coefficient formula z_i^p.",
+    "divided": "For arbitrary CommRing A and explicit z_0=0, actual wittKernelDividedFrobenius on constant-kernel subtype equals shift 1 coefficientwise. Existing unrestricted shift closure proves membership in same finite-support ideal. Coe is literal divided map, coefficient formula z_(i+1).",
+    "exported_scope": "Prime p and arbitrary ideal J; only first three declarations require CharP. Last three have no CharP premise. One universe all six. No nilpotence, squarezero or p-regularity assumptions.",
+    "exclusions": [
+      "No bundled additive/semilinear coefficient operator laws in this packet",
+      "No inverse-V formula without zero-head input",
+      "No actual window/relative differential or geometric claim"
+    ],
+    "history": "Initial warning-only checked version preserved; current source54ecf2836344e7441639b7dcd276c1b5c525320097d0caa89b2bd4c009d91aa9 has explicit trimmed characteristic scope and clean full consumers."
+  }
+}

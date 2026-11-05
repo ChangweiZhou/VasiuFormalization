@@ -1,0 +1,151 @@
+{
+  "review": "M1797 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T10:16:55.407597+00:00",
+  "verdict": "PASS for actual Frobenius base-change operator existence with four specifications",
+  "method": "Read-only 1 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPOriginalFrobeniusBaseChangeOperators": {
+      "declarations": {
+        "wittCharPOriginal_exists_frobeniusBaseChangeOperators": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeOperators.lean": {
+          "sha256": "291b3bd191bbd79b1ce2e094e40dbf1d1c284073588974791a91c6cb0f7e5546",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeOperatorsIndependent.lean": {
+          "sha256": "7998b6f8ebf1b89b97923621c0b2ad509a771b350c0c0681da7a2087b44e39ab",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeOperatorsOriginalTypeConsumer.lean": {
+          "sha256": "47271635ef92e47dffabd4fc63db7d0c33ec3ba8d60e0dc0ffab5489f9fd7388",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeOperators.json",
+          "sha256": "f3cff09b94367cfa529913df992af2cd18cd414e0bb8915a1d4f323c0726e665",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeOperators.log",
+              "sha256": "1971fe43792ce323b9439146ba0eb1dce4cca30448be06c976a6dbed4c7d1872",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeOperators.lean",
+              "sha256": "291b3bd191bbd79b1ce2e094e40dbf1d1c284073588974791a91c6cb0f7e5546",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeOperators.olean",
+              "sha256": "3c576f3159affcc7d6291e4953a4ab9002b8961f28f0c80d8d4cabc5e06e5e9b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullNormalOperators.olean",
+              "sha256": "deb721967919609314c97c1d7e5c27135f19ccaf1b7e95a93b9d6d48aacb79a7",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFullFrobeniusStrictFrame.olean",
+              "sha256": "30cb0a917e1d9451fbd6b960223e57aa823822b0a65101521ea372f4c3436760",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedOperatorSquares.olean",
+              "sha256": "40bace916fb8048d232a43de7b2c4265890282f4df953f84e8352f146a303f42",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-base-change-operators-independent-20261105T101617Z.json",
+          "sha256": "f438f5ca455f31b78176f27f434fbf2f72e8a397eb4d3f9e784772dde5f0bb1e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-base-change-operators-independent-20261105T101617Z.log",
+              "sha256": "24c383844d89122a65d39078a033fce4888c11d5ac397e40475acdc3e7dde2ec",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeOperatorsIndependent.lean",
+              "sha256": "7998b6f8ebf1b89b97923621c0b2ad509a771b350c0c0681da7a2087b44e39ab",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-base-change-operators-original-type-consumer-20261105T101619Z.json",
+          "sha256": "587d3e39df07373f01049078be438d32b969b60d29922d4334d409d74d0ecee1",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-base-change-operators-original-type-consumer-20261105T101619Z.log",
+              "sha256": "bf25507cf11193fe867cb2b551d08cb7cc78da91eafb951fc80daf2f1cf1a3b4",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeOperatorsOriginalTypeConsumer.lean",
+              "sha256": "47271635ef92e47dffabd4fc63db7d0c33ec3ba8d60e0dc0ffab5489f9fd7388",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "context_audit": {
+    "variable_blocks_identical": true,
+    "universe_declarations_identical": true,
+    "include_omit_identical": true
+  },
+  "mathematical_audit": {
+    "assumptions": "Prime p (including 2); characteristic-p commutative A; characteristic-p perfect residue field k; surjective rho with specified nilpotent residue-kernel bound n; finite projective original restricted-Witt module P; Q containing I.P; original semilinear D/F with ideal action hact and D-span hD; native quotient P/Q projective over restricted WA/I via originalSubmoduleQuotientModule. No new target projectivity or normal-coordinate premise.",
+    "native_objects": "Pprime is the literal ringHomTensorCarrier WA W(A) inclusion P, with native target module action. Qprime is explicitly typed as image(W(A) tensor Q -> Pprime) sup I.top. Target is literal W(A) tensor_sigma Pprime, with native outer W(A) action; target Hodge is image(tensor_sigma Qprime) sup I.top. Both FT and DT are sigma-semilinear. Consumer preserves the complete nested types and all eight tensor additive/module letI binders, plus the quotient-action binder.",
+    "coordinate_bridge": "Obtains r,s,c,cQ,U,hcoe,hFc,hDc from actual full normal-coordinate theorem; sets e=c.symm. Proves Qprime.comap(e)=range idealNormalInclusion in both directions using cQ and hcoe. Derives heF and heD from actual canonical F/D coordinate readbacks, not supplied squares.",
+    "frame_bridge": "Derives I<=comap sigma I from characteristic-p full kernel Frobenius membership; uses actual subtype Frobenius and divided compatibility, sigma commuting with itself, and map_natCast for p. No Frobenius flatness, surjectivity, inverse, or cancellation of p.",
+    "conclusions": [
+      "Existence of FT and DT on the actual Frobenius base-change tensor/Hodge objects.",
+      "FT(1 tensor v)=1 tensor actual canonical full F(v).",
+      "DT(actual enlarged Hodge generator q)=1 tensor actual canonical full D(q).",
+      "DT(a.v)=full divided Frobenius(a).FT(v) for every actual ideal coefficient and compatible Hodge element.",
+      "The W(A)-span of DT range is top, derived with actual V(1) and its divided readback."
+    ],
+    "proof_repair": "Final D-generator branch stores the checked generic donor as hg and uses convert hg using 1. Current complete gates pass without residual goals. This records the observed repair only; no unproved hidden-instance root cause is asserted.",
+    "exclusions": [
+      "No uniqueness or chosen/canonical target operator pair in this packet.",
+      "No target quotient-projectivity theorem or bundled target window.",
+      "No assertion Fr=V-sharp is a window morphism.",
+      "No nilpotence, Frobenius flatness, inverse, general mixed-characteristic result, representation, or purity."
+    ],
+    "historical_failures_preserved": [
+      "WittCharPOriginalFrobeniusBaseChangeOperatorsFailedGeneratorExpectedType.lean",
+      "WittCharPOriginalFrobeniusBaseChangeOperatorsFailedGeneratorUnfold.lean",
+      "WittCharPOriginalFrobeniusBaseChangeOperatorsFailedGeneratorDepth.lean",
+      "WittCharPOriginalFrobeniusBaseChangeOperatorsFailedHodgeType.lean"
+    ]
+  }
+}

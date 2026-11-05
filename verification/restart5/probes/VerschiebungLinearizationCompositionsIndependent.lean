@@ -1,0 +1,6 @@
+import RequestProject.Reuse.VerschiebungLinearizationCompositions
+set_option pp.universes true
+#check @VasiuICM.verschiebungLinearization_comp_frobenius_of_readback
+#print axioms VasiuICM.verschiebungLinearization_comp_frobenius_of_readback
+#check @VasiuICM.frobeniusLinearization_comp_verschiebung_of_readback
+#print axioms VasiuICM.frobeniusLinearization_comp_verschiebung_of_readback

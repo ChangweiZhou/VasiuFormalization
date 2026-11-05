@@ -1,0 +1,107 @@
+{
+  "module": "RequestProject.Reuse.SquareZeroModuleNilEmbedding",
+  "start_utc": "2026-11-05T06:38:58.645518+00:00",
+  "source_sha256": "cc90eb59b353b3fa0c2caf90cff2cc650b69e3b650799fd07369035984413ae2",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SquareZeroModuleNilEmbedding.olean",
+    "RequestProject/Reuse/SquareZeroModuleNilEmbedding.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.SquareZeroModuleAlgebra": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/SquareZeroModuleAlgebra.olean",
+        "bytes": 226688,
+        "sha256": "b4ab3585859a8257c8cd28fcc6295c596f98b2110e00e91acd41fd893192ad15"
+      }
+    ],
+    "RequestProject.Reuse.AugmentationNilAlgebraCategory": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AugmentationNilAlgebraCategory.olean",
+        "bytes": 325192,
+        "sha256": "e7a34c76ef90ba7e964d02cc30e65e32832ebae0389d80077b373e4c17c0b2a5"
+      }
+    ],
+    "Mathlib.Algebra.Category.ModuleCat.Basic": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/ModuleCat/Basic.ilean",
+        "bytes": 66532,
+        "sha256": "658ac8419ef0b34c5c275ab6bee72d01b12e8d451bf5b2a9f95907216b99cd7c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/ModuleCat/Basic.ilean.hash",
+        "bytes": 16,
+        "sha256": "d3c4d4b56dc461672699cd36566bb96f95e8872f6111edf34fd8abc6fb3c0d19"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/ModuleCat/Basic.ir",
+        "bytes": 74400,
+        "sha256": "12118a5a7cc395c215b02f82423194922c644ef161b72bc1b74618317a6e8337"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/ModuleCat/Basic.ir.hash",
+        "bytes": 16,
+        "sha256": "2a293a59a473ae1374f8030871a7e5dcc5061ce4be00de7c9f98e89f9c58beba"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/ModuleCat/Basic.olean",
+        "bytes": 977696,
+        "sha256": "4b701820cd3040ada04fb2d7ce5d9a85a7e571d6db32e78c613491a09788d326"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/ModuleCat/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "5ae8241597ab909ed6d631f3690efa371e603327ece693e4a069b8c3e8bce8e6"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/ModuleCat/Basic.olean.private",
+        "bytes": 406760,
+        "sha256": "af31b280daef54d4221142c52183160e60edd4c879427e7391ade892b1618d9e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/ModuleCat/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "c80ef76e789efb790f859fead7c8c38aff2e540310e7ab4c0c7cf81e9ab99461"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/ModuleCat/Basic.olean.server",
+        "bytes": 33176,
+        "sha256": "197d446a0c3984d3e91c78bad1748e72e05f43d2a77fe160a52ee0aecf3d3dfe"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/ModuleCat/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "19c894a57819f4b5cde20cdb96db8fbdc9806106daceda4395815d27916c308e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/ModuleCat/Basic.trace",
+        "bytes": 247,
+        "sha256": "256ee000d5c474d708aa689a4578ccd01d571e103efa10b220b34f663e96d36c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T06:39:00.539219+00:00",
+  "log_sha256": "604354a715acd5ac52bf697e98bc8d6848306a85e879d33e0eb32ccdafee9ba7",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/SquareZeroModuleNilEmbedding.olean",
+      "bytes": 127032,
+      "sha256": "9cd284238d31b8ac57924d08e55eec555456cf4274d0b79af5b6aa5e835c1974"
+    }
+  ]
+}

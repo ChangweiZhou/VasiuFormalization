@@ -1,0 +1,23 @@
+import took 991ms
+VasiuICM.addEquivTransportScalar_eq.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : Semiring.{u_1} A] (G : Type u_2) [inst_1 : AddCommGroup.{u_2} G] (H : Type u_3)
+  [inst_2 : AddCommGroup.{u_3} H] [inst_3 : Module.{u_1, u_3} A H] (e : AddEquiv.{u_2, u_3} G H) (a : A) (z w : G),
+  Eq.{u_3 + 1} (e w) (HSMul.hSMul.{u_1, u_3, u_3} a (e z)) → Eq.{u_2 + 1} (HSMul.hSMul.{u_1, u_2, u_2} a z) w
+'VasiuICM.addEquivTransportScalar_eq' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 18.4ms
+	attribute application 0.00723ms
+	elaboration 11ms
+	fix level params 0.0616ms
+	import 991ms
+	initialization 34.9ms
+	instantiate metavars 0.0957ms
+	interpretation 112ms
+	let-to-have transformation 0.0141ms
+	linting 1.24ms
+	parsing 0.724ms
+	process pre-definitions 0.182ms
+	share common exprs 0.135ms
+	tactic execution 6.42ms
+	type checking 1.46ms
+	typeclass inference 48.3ms

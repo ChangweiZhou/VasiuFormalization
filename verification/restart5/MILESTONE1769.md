@@ -1,0 +1,3 @@
+# M1769 — Actual full-test target maps
+
+Actual full constant-kernel maps and inverse-V naturality supply coefficient compatibility. Original weak-window data uniquely produce ambient/Hodge maps between independent full-B/full-C test objects, with coefficient W(g), original-generator and Hodge-coercion readbacks. F/D squares are derived from independent canonical specs, and pure tensors map by w tensor x to W(g)(w) tensor x. Nine declarations/fifteen gates. No conjugated replacement maps or supplied operator squares. Relative/cokernel naturality, equivalence of window categories and purity remain separate. Private beyond M1686.

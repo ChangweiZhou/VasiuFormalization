@@ -1,0 +1,27 @@
+import took 1.36s
+elaboration took 401ms
+typeclass inference of Module took 248ms
+typeclass inference of Module took 235ms
+elaboration took 439ms
+typeclass inference of CoeFun took 214ms
+typeclass inference of CoeT took 209ms
+elaboration took 414ms
+cumulative profiling times:
+	attribute application 0.0471ms
+	compilation (IR) 0.877ms
+	compilation (LCNF base) 2.68ms
+	compilation (LCNF mono) 0.277ms
+	elaboration 1.3s
+	fix level params 2.23ms
+	import 1.36s
+	initialization 29.3ms
+	instantiate metavars 0.016ms
+	interpretation 261ms
+	let-to-have transformation 0.395ms
+	linting 12ms
+	parsing 14.8ms
+	process pre-definitions 16.7ms
+	share common exprs 5.36ms
+	tactic execution 38.2ms
+	type checking 216ms
+	typeclass inference 7.07s

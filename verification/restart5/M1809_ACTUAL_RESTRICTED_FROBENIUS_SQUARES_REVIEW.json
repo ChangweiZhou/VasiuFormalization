@@ -1,0 +1,178 @@
+{
+  "review": "M1809 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T10:44:39.119236+00:00",
+  "verdict": "PASS for Actual restricted Verschiebung Hodge membership and Frobenius/divided squares",
+  "method": "Read-only 5 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPOriginalRestrictedVerschiebungMorphism": {
+      "declarations": {
+        "wittCharPOriginalRestrictedVerschiebung_mem_frobeniusHodge": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalRestrictedVerschiebungToFrobeniusHodge": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalRestrictedFrobeniusBaseChange_divided_verschiebung": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalRestrictedFrobeniusBaseChange_frobenius_square": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalRestrictedFrobeniusBaseChange_divided_square": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedVerschiebungMorphism.lean": {
+          "sha256": "a56670e1025653f5f2e598a976704c8a0509377d9388b5e7fbfdeae67b3a3a90",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedVerschiebungMorphismIndependent.lean": {
+          "sha256": "32eb5e1858937766c99ce41976edf7bae1c2599469f1f551af25eeb942c44e99",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedVerschiebungMorphismOriginalTypeConsumer.lean": {
+          "sha256": "dcf2193b37f81995d63c52472ba66dba9490d09a251f1c6cbb0116bd049852c5",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalRestrictedVerschiebungMorphism.json",
+          "sha256": "7b0592aebda2d5639f248815e102a154cc5c2192202b9749521df888f4ce84a5",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalRestrictedVerschiebungMorphism.log",
+              "sha256": "8d6805567780644d151ec9dc0ad07e4c523c2a612797846b8d66a93d26b4e9ec",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedVerschiebungMorphism.lean",
+              "sha256": "a56670e1025653f5f2e598a976704c8a0509377d9388b5e7fbfdeae67b3a3a90",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedVerschiebungMorphism.olean",
+              "sha256": "492671647bf449130e26be7bca258e1c7724f4108a6311dd879b91e197458281",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedFrobeniusCanonical.olean",
+              "sha256": "2281f907d0c0e4a516c015204aaedb51bf01125e4f7001a0c50775f04d36ba18",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedVerschiebungCanonical.olean",
+              "sha256": "ad63b91c792e2ada56c5b7ecfa6e5bcf13c0668d6150583713868eb4b93141aa",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPWeakWindowFrobeniusRelation.olean",
+              "sha256": "ac8c6a97e39222a78d2deab3f312f0becca85b5b3262fb82b3650633425340b6",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-fr-independent-20261105T104230Z.json",
+          "sha256": "ce9f1e18ce5d89d0ccb525625ecd01d4291427297c20d7c8095b220762f885cf",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-fr-independent-20261105T104230Z.log",
+              "sha256": "0a9a8dd2d5dd0f65ad13078b5bd7b81baa0180c59b5e7ae62651bbcacad7b53b",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedVerschiebungMorphismIndependent.lean",
+              "sha256": "32eb5e1858937766c99ce41976edf7bae1c2599469f1f551af25eeb942c44e99",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-fr-consumer-20261105T104236Z.json",
+          "sha256": "4357a88ed47d932e0574b1ac3f82fe73bd79e8315c1c975214a326dcbd5f4e2c",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-fr-consumer-20261105T104236Z.log",
+              "sha256": "2274c7d39a199ce3055e732c86a00bc14c23bc88feac5173510126d713cf9165",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedVerschiebungMorphismOriginalTypeConsumer.lean",
+              "sha256": "dcf2193b37f81995d63c52472ba66dba9490d09a251f1c6cbb0116bd049852c5",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "context_audit": {
+    "variable_blocks_identical": true,
+    "universe_declarations_identical": true,
+    "include_omit_lists_identical": true,
+    "all_five_exported_signatures": "Retain original finite/projective P, hIP, D/F, hact, hD and explicit hproj for P/Q over WA/I. The native originalSubmoduleQuotientModule let and all four tensor additive/outer target-module lets match the full consumers.",
+    "consumer_parser_note": "Only inline proof RHS delimiters normalized in audit memory. No source or consumer edits."
+  },
+  "mathematical_audit": {
+    "notation": "WA is the actual characteristic-p restricted Witt ring; sigma is its actual restricted Frobenius; I is ker restricted constant coefficient; T is WA tensor along sigma with original P; H is image(tensor Q -> T) plus I times ambient T.",
+    "membership": "Source hD spans P. On D(q), canonical restricted V equals 1 tensor q by its checked specification, which is an actual enlarged Hodge generator. The span/comap argument proves V(P) lies in H.",
+    "hodge_map": "The map to H is literally canonical restricted V.codRestrict with derived membership, not an independently chosen or transported map.",
+    "stronger_divided_identity": "D_sigma(V_to_H(x)) = 1 tensor x for every x in P. Both sides are sigma-semilinear maps. Extensionality on the source D-range reduces to canonical V readback, subtype equality to the actual generator, and the independently canonical target D generator specification.",
+    "native_eta": "The proof of additivity for eta(x)=1 tensor x explicitly installs sigma.toAlgebra and its source Module via Algebra.toModule. Semilinearity uses ringHomTensor_balance and the native outer ringHomTensorTarget_smul, avoiding a same-ring identity-action substitution.",
+    "frobenius_square": "F_sigma(V(x))=V(F(x)) derived by source D-span. On D(q), target F generator readback, original F(q)=p D(q), canonical V(F(y))=p(1 tensor y), tensor balance, and sigma(p)=p give equality. No p inversion or cancellation.",
+    "divided_square": "D_sigma(V_to_H(q))=V(D(q)) follows by the stronger identity on q and canonical V D-readback.",
+    "scope": "Actual restricted-only raw Frobenius and divided squares under the original weak-window assumptions. No full-Witt extension is used to define these maps or prove these squares.",
+    "exclusions": [
+      "No bundled restricted target window or Hom is constructed in this module.",
+      "No Frobenius flatness, surjectivity, inverse, PerfectRing A, or new normal-coordinate premise.",
+      "No nilpotence conclusion for V, no equivalence of window categories, no geometric realization or purity endpoint."
+    ]
+  }
+}

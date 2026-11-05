@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPFullCoefficientQuotient
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullCoefficientQuotientEquiv
+#print axioms VasiuICM.wittCharPFullCoefficientQuotientEquiv
+#check @VasiuICM.wittCharPFullCoefficientQuotientEquiv_mk
+#print axioms VasiuICM.wittCharPFullCoefficientQuotientEquiv_mk
+#check @VasiuICM.wittCharPFullCoefficientQuotient_projective
+#print axioms VasiuICM.wittCharPFullCoefficientQuotient_projective

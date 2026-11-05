@@ -1,0 +1,9 @@
+import RequestProject.Reuse.WittCharPCompatibleRelativeTensorReadback
+
+set_option pp.universes true
+#check @VasiuICM.wittCompatibleAugmentationRelativeMap
+#print axioms VasiuICM.wittCompatibleAugmentationRelativeMap
+#check @VasiuICM.wittCompatibleAugmentationRelativeMap_coe
+#print axioms VasiuICM.wittCompatibleAugmentationRelativeMap_coe
+#check @VasiuICM.wittCharPCompatibleRelativeTensorMap_tmul
+#print axioms VasiuICM.wittCharPCompatibleRelativeTensorMap_tmul

@@ -1,0 +1,72 @@
+import took 1.32s
+elaboration took 104ms
+elaboration took 120ms
+VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_frobenius.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (z :
+    ↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p
+        (Unitization.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X))
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X))))),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    ((WittVector.map.{max u_1 u_3, max u_1 u_3} (VasiuFrobeniusNilTest.theta.{u_1, u_3} A p X))
+      (WittVector.frobenius.{max u_1 u_3} ↑z))
+    (WittVector.frobenius.{max u_1 u_3}
+      ↑((VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn X d hd) z))
+'VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 408ms
+VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_divided.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (z :
+    ↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p
+        (Unitization.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X))
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X)))))
+  (h0 : Eq.{max (u_1 + 1) (u_3 + 1)} (WittVector.coeff.{max u_1 u_3} (↑z) 0) 0),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    ((WittVector.map.{max u_1 u_3, max u_1 u_3} (VasiuFrobeniusNilTest.theta.{u_1, u_3} A p X))
+      ((VasiuICM.wittKernelDividedFrobenius.{max u_3 u_1} p
+          (Unitization.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X)))
+        (Subtype.mk.{max (u_1 + 1) (u_3 + 1)} (↑z) h0)))
+    ((VasiuICM.wittKernelDividedFrobenius.{max u_3 u_1} p (Unitization.{u_1, u_3} A X))
+      (Subtype.mk.{max (u_1 + 1) (u_3 + 1)}
+        ↑((VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn X d hd) z) ⋯))
+'VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 410ms
+cumulative profiling times:
+	.olean serialization 98.9ms
+	attribute application 0.759ms
+	elaboration 1.07s
+	fix level params 0.712ms
+	import 1.32s
+	initialization 29.9ms
+	instantiate metavars 0.197ms
+	interpretation 197ms
+	let-to-have transformation 0.508ms
+	linting 4.45ms
+	parsing 5.15ms
+	process pre-definitions 1.16ms
+	share common exprs 1.58ms
+	tactic execution 169ms
+	type checking 140ms
+	typeclass inference 1.25s

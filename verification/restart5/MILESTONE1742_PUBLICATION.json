@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T06:06:16.744299+00:00",
+  "status": "checked-local; actual chosen-bound cokernel API; post-publication cutoff",
+  "parent_milestone": 1741,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPUnitizationCokernelBoundNaturality",
+    "RequestProject.Reuse.WittCharPUnitizationChosenCokernel"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationChosenCokernel.lean",
+      "original_sha256": "b473037f0eae6c1e5dc82a82721d5d1832d29381acde6f0f62d767b4553a01d5"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationCokernelBoundNaturality.lean",
+      "original_sha256": "b03105d132b501b2edb46ee9ca5668c7d4dbd351f2d815c210446801aea477a2"
+    },
+    {
+      "path": "verification/restart5/M1742_ACTUAL_CHOSEN_BOUND_COKERNEL_API_REVIEW.json",
+      "original_sha256": "1a4b7c3d523c1a477ff76c4ee6b55206c64e36fd5a38c3c30a548fa39626283e"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1742.md",
+      "original_sha256": "1f8961341fc2a14d7d1a93affa926dead846ddce3e77725f4156282273cdd2a7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationChosenCokernel.json",
+      "original_sha256": "ca4c79441db5030286ec35aa9073b10f9b78cfa9120e886be929daf875168165"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationChosenCokernel.log",
+      "original_sha256": "c4f4d3f7b9e454298e07292fe7d1d974d7d1458cc66ceb886a2751aeece6677a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationCokernelBoundNaturality.json",
+      "original_sha256": "05011a6f220197e894c7e5881b2fad32c5de331c15ca80c62b955cc1753de8ef"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationCokernelBoundNaturality.log",
+      "original_sha256": "1d35728669d98e25d18f029408585609b44d7735c8c321e8240e7192f843d5c5"
+    },
+    {
+      "path": "verification/restart5/checks/m1742-WittCharPUnitizationChosenCokernel-Independent-20261105T060351Z.json",
+      "original_sha256": "a9fc45adf8fbc3a5a77a0ddb9793e1173cae61d986bb13f16a74b91eed2e7546"
+    },
+    {
+      "path": "verification/restart5/checks/m1742-WittCharPUnitizationChosenCokernel-Independent-20261105T060351Z.log",
+      "original_sha256": "4a5d99d4abc9716a9abb3ea48afd6f35bebe5aff3c3c5e169c0117daec970042"
+    },
+    {
+      "path": "verification/restart5/checks/m1742-WittCharPUnitizationChosenCokernel-OriginalTypeConsumer-20261105T060359Z.json",
+      "original_sha256": "53befc8d25fea36523cb694ed72450c91e67772607c35656e7cf3bbd7adb5805"
+    },
+    {
+      "path": "verification/restart5/checks/m1742-WittCharPUnitizationChosenCokernel-OriginalTypeConsumer-20261105T060359Z.log",
+      "original_sha256": "032a049e77cf7d681412e75c165bd97359faa728e03c7d1250875ade69759b4c"
+    },
+    {
+      "path": "verification/restart5/checks/m1742-WittCharPUnitizationCokernelBoundNaturality-Independent-20261105T060337Z.json",
+      "original_sha256": "1d68804f091875c46259bf378ecd89c7ce19c5d4e24117e09653a81d04833875"
+    },
+    {
+      "path": "verification/restart5/checks/m1742-WittCharPUnitizationCokernelBoundNaturality-Independent-20261105T060337Z.log",
+      "original_sha256": "499cfc5093257a239ce9d52e2f9449b0122672119b783e8110f7e746e23c3bbe"
+    },
+    {
+      "path": "verification/restart5/checks/m1742-WittCharPUnitizationCokernelBoundNaturality-OriginalTypeConsumer-20261105T060340Z.json",
+      "original_sha256": "f49c9cb72bba4971ff9c9ea0548dff59dd1b6e4c1bfd02baad8f5d3eaacb621b"
+    },
+    {
+      "path": "verification/restart5/checks/m1742-WittCharPUnitizationCokernelBoundNaturality-OriginalTypeConsumer-20261105T060340Z.log",
+      "original_sha256": "5e60b18e3e15e60043ea5c0958a56160065af0d6db7a79145feff2b4b27e66ab"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationChosenCokernelIndependent.lean",
+      "original_sha256": "dceb0c635b0ab99d540c0a88bdb7a9a4c1a8fc89c0f43c5ea3e8fad03dc5cd78"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationChosenCokernelOriginalTypeConsumer.lean",
+      "original_sha256": "d642a56663605c2382c71e6aa80dcd0a2080ee8e8d642397becf777ce81f0490"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationCokernelBoundNaturalityIndependent.lean",
+      "original_sha256": "61d8527272cdb10cf5d259064b252ed89085f0d368f55701347a523ecd3374c8"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationCokernelBoundNaturalityOriginalTypeConsumer.lean",
+      "original_sha256": "25062a9db59f7a78783abf7213de09faab7d1b6978e357cff33f0d6bee7a6a80"
+    }
+  ]
+}

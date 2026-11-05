@@ -1,0 +1,164 @@
+import took 1.16s
+VasiuFrobeniusNilTest.theta.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (p : Nat) →
+      [inst_1 : Fact (Nat.Prime p)] →
+        [inst_2 : CharP.{u_1} A p] →
+          (X : Type u_2) →
+            [inst_3 : NonUnitalCommRing.{u_2} X] →
+              [inst_4 : Module.{u_1, u_2} A X] →
+                RingHom.{max u_2 u_1, max u_2 u_1}
+                  (Unitization.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X))
+                  (Unitization.{u_1, u_2} A X)
+'VasiuFrobeniusNilTest.theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 149ms
+VasiuFrobeniusNilTest.theta_fst.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X]
+  (x : Unitization.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X)),
+  Eq.{u_1 + 1} (Unitization.fst.{u_1, u_2} ((VasiuFrobeniusNilTest.theta.{u_1, u_2} A p X) x))
+    ((frobenius.{u_1} A p) (Unitization.fst.{u_1, u_2} x))
+'VasiuFrobeniusNilTest.theta_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 121ms
+VasiuFrobeniusNilTest.theta_snd.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X]
+  (x : Unitization.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X)),
+  Eq.{u_2 + 1} (Unitization.snd.{u_1, u_2} ((VasiuFrobeniusNilTest.theta.{u_1, u_2} A p X) x))
+    ((AddEquiv.symm.{u_2, u_2} (VasiuFrobeniusNilTest.of.{u_1, u_2} A p X)) (Unitization.snd.{u_1, u_2} x))
+'VasiuFrobeniusNilTest.theta_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 124ms
+VasiuFrobeniusNilTest.theta_inr.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X] (x : X),
+  Eq.{max (u_1 + 1) (u_2 + 1)}
+    ((VasiuFrobeniusNilTest.theta.{u_1, u_2} A p X) ↑((VasiuFrobeniusNilTest.of.{u_1, u_2} A p X) x)) ↑x
+'VasiuFrobeniusNilTest.theta_inr' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 122ms
+VasiuFrobeniusNilTest.augmentation_theta.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X]
+  [ht : IsScalarTower.{u_1, u_2, u_2} A X X] [hc : SMulCommClass.{u_1, u_2, u_2} A X X],
+  Eq.{max (u_1 + 1) (u_2 + 1)}
+    (RingHom.comp.{max u_1 u_2, max u_1 u_2, u_1} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A X)
+      (VasiuFrobeniusNilTest.theta.{u_1, u_2} A p X))
+    (RingHom.comp.{max u_1 u_2, u_1, u_1} (frobenius.{u_1} A p)
+      (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X)))
+'VasiuFrobeniusNilTest.augmentation_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 126ms
+VasiuFrobeniusNilTest.theta_section.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X],
+  Eq.{max (u_1 + 1) (u_2 + 1)}
+    (RingHom.comp.{u_1, max u_1 u_2, max u_1 u_2} (VasiuFrobeniusNilTest.theta.{u_1, u_2} A p X)
+      (VasiuNilpotentSplitTest.sectionMap.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X)))
+    (RingHom.comp.{u_1, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.sectionMap.{u_1, u_2} A X) (frobenius.{u_1} A p))
+'VasiuFrobeniusNilTest.theta_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 128ms
+VasiuFrobeniusNilTest.phi.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (p : Nat) →
+      [inst_1 : Fact (Nat.Prime p)] →
+        [inst_2 : CharP.{u_1} A p] →
+          (X : Type u_2) →
+            [inst_3 : NonUnitalCommRing.{u_2} X] →
+              [inst_4 : Module.{u_1, u_2} A X] →
+                [ht : IsScalarTower.{u_1, u_2, u_2} A X X] →
+                  [hc : SMulCommClass.{u_1, u_2, u_2} A X X] →
+                    RingHom.{max u_2 u_1, max u_2 u_1} (Unitization.{u_1, u_2} A X)
+                      (Unitization.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X))
+'VasiuFrobeniusNilTest.phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 139ms
+VasiuFrobeniusNilTest.phi_fst.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X]
+  [ht : IsScalarTower.{u_1, u_2, u_2} A X X] [hc : SMulCommClass.{u_1, u_2, u_2} A X X]
+  (x : Unitization.{u_1, u_2} A X),
+  Eq.{u_1 + 1} (Unitization.fst.{u_1, u_2} ((VasiuFrobeniusNilTest.phi.{u_1, u_2} A p X) x))
+    (Unitization.fst.{u_1, u_2} x)
+'VasiuFrobeniusNilTest.phi_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 140ms
+VasiuFrobeniusNilTest.phi_snd.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X]
+  [ht : IsScalarTower.{u_1, u_2, u_2} A X X] [hc : SMulCommClass.{u_1, u_2, u_2} A X X]
+  (x : Unitization.{u_1, u_2} A X),
+  Eq.{u_2 + 1} (Unitization.snd.{u_1, u_2} ((VasiuFrobeniusNilTest.phi.{u_1, u_2} A p X) x))
+    ((VasiuFrobeniusNilTest.of.{u_1, u_2} A p X)
+      (VasiuFrobeniusNilTest.frobeniusValue.{u_1, u_2} A p X (Unitization.snd.{u_1, u_2} x)))
+'VasiuFrobeniusNilTest.phi_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 139ms
+VasiuFrobeniusNilTest.augmentation_phi.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X]
+  [ht : IsScalarTower.{u_1, u_2, u_2} A X X] [hc : SMulCommClass.{u_1, u_2, u_2} A X X],
+  Eq.{max (u_1 + 1) (u_2 + 1)}
+    (RingHom.comp.{max u_1 u_2, max u_1 u_2, u_1}
+      (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X))
+      (VasiuFrobeniusNilTest.phi.{u_1, u_2} A p X))
+    (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A X)
+'VasiuFrobeniusNilTest.augmentation_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 141ms
+VasiuFrobeniusNilTest.phi_section.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X]
+  [ht : IsScalarTower.{u_1, u_2, u_2} A X X] [hc : SMulCommClass.{u_1, u_2, u_2} A X X],
+  Eq.{max (u_1 + 1) (u_2 + 1)}
+    (RingHom.comp.{u_1, max u_1 u_2, max u_1 u_2} (VasiuFrobeniusNilTest.phi.{u_1, u_2} A p X)
+      (VasiuNilpotentSplitTest.sectionMap.{u_1, u_2} A X))
+    (VasiuNilpotentSplitTest.sectionMap.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X))
+'VasiuFrobeniusNilTest.phi_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 138ms
+VasiuFrobeniusNilTest.theta_phi.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X]
+  [ht : IsScalarTower.{u_1, u_2, u_2} A X X] [hc : SMulCommClass.{u_1, u_2, u_2} A X X],
+  Eq.{max (u_1 + 1) (u_2 + 1)}
+    (RingHom.comp.{max u_1 u_2, max u_1 u_2, max u_1 u_2} (VasiuFrobeniusNilTest.theta.{u_1, u_2} A p X)
+      (VasiuFrobeniusNilTest.phi.{u_1, u_2} A p X))
+    (frobenius.{max u_2 u_1} (Unitization.{u_1, u_2} A X) p)
+'VasiuFrobeniusNilTest.theta_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 138ms
+VasiuFrobeniusNilTest.theta_kernel_injective.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X]
+  [ht : IsScalarTower.{u_1, u_2, u_2} A X X] [hc : SMulCommClass.{u_1, u_2, u_2} A X X]
+  (x y : Unitization.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X)),
+  Membership.mem.{max u_1 u_2, max u_1 u_2}
+      (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}
+        (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X)))
+      x →
+    Membership.mem.{max u_1 u_2, max u_1 u_2}
+        (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X)))
+        y →
+      Eq.{max (u_1 + 1) (u_2 + 1)} ((VasiuFrobeniusNilTest.theta.{u_1, u_2} A p X) x)
+          ((VasiuFrobeniusNilTest.theta.{u_1, u_2} A p X) y) →
+        Eq.{max (u_1 + 1) (u_2 + 1)} x y
+'VasiuFrobeniusNilTest.theta_kernel_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 130ms
+VasiuFrobeniusNilTest.theta_kernel_lift.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : Type u_2) [inst_3 : NonUnitalCommRing.{u_2} X] [inst_4 : Module.{u_1, u_2} A X]
+  [ht : IsScalarTower.{u_1, u_2, u_2} A X X] [hc : SMulCommClass.{u_1, u_2, u_2} A X X]
+  (y : Unitization.{u_1, u_2} A X),
+  Membership.mem.{max u_1 u_2, max u_1 u_2}
+      (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A X)) y →
+    ∃ x,
+      And
+        (Membership.mem.{max u_1 u_2, max u_1 u_2}
+          (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}
+            (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_2} A p X)))
+          x)
+        (Eq.{max (u_1 + 1) (u_2 + 1)} ((VasiuFrobeniusNilTest.theta.{u_1, u_2} A p X) x) y)
+'VasiuFrobeniusNilTest.theta_kernel_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 130ms
+cumulative profiling times:
+	elaboration 1.87s
+	import 1.16s
+	initialization 29.9ms
+	interpretation 168ms
+	linting 3.92ms
+	parsing 1.35ms

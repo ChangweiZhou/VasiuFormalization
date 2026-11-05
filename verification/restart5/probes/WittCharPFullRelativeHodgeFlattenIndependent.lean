@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPFullRelativeHodgeFlatten
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullRelativeHodgeToFlattened
+#print axioms VasiuICM.wittCharPFullRelativeHodgeToFlattened
+#check @VasiuICM.wittCharPFullRelativeHodgeToFlattened_coe
+#print axioms VasiuICM.wittCharPFullRelativeHodgeToFlattened_coe
+#check @VasiuICM.wittCharPFullRelativeHodgeToFlattened_equiv
+#print axioms VasiuICM.wittCharPFullRelativeHodgeToFlattened_equiv

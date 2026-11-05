@@ -1,0 +1,24 @@
+import took 1.54s
+.olean serialization took 588ms
+typeclass inference of HSMul took 319ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 134ms
+type checking took 101ms
+elaboration took 250ms
+elaboration took 270ms
+cumulative profiling times:
+	.olean serialization 588ms
+	attribute application 0.0278ms
+	elaboration 557ms
+	fix level params 3.75ms
+	import 1.54s
+	initialization 33ms
+	instantiate metavars 21.6ms
+	interpretation 262ms
+	let-to-have transformation 0.259ms
+	linting 9.12ms
+	parsing 13.5ms
+	process pre-definitions 5ms
+	share common exprs 14.3ms
+	tactic execution 831ms
+	type checking 193ms
+	typeclass inference 4.75s

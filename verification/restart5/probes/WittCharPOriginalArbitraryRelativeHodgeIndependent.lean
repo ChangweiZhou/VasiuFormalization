@@ -1,0 +1,9 @@
+import RequestProject.Reuse.WittCharPOriginalArbitraryRelativeHodge
+set_option pp.universes true
+
+#check @VasiuICM.wittCharPOriginalArbitraryRelativeTensor_injective
+#print axioms VasiuICM.wittCharPOriginalArbitraryRelativeTensor_injective
+#check @VasiuICM.wittCharPOriginalArbitraryRelativeHodge_induction
+#print axioms VasiuICM.wittCharPOriginalArbitraryRelativeHodge_induction
+#check @VasiuICM.wittCharPOriginalArbitraryRelativeTensor_range_kernel
+#print axioms VasiuICM.wittCharPOriginalArbitraryRelativeTensor_range_kernel

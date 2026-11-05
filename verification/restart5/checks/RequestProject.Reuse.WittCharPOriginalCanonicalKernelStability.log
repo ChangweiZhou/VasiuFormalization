@@ -1,0 +1,33 @@
+import took 1.51s
+.olean serialization took 1.82s
+RequestProject/Reuse/WittCharPOriginalCanonicalKernelStability.lean:44:6: warning: unused variable `opC`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of ZeroHomClass took 110ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 125ms
+type checking took 164ms
+elaboration took 360ms
+RequestProject/Reuse/WittCharPOriginalCanonicalKernelStability.lean:87:6: warning: unused variable `opC`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 173ms
+type checking took 169ms
+elaboration took 390ms
+cumulative profiling times:
+	.olean serialization 1.82s
+	attribute application 0.0293ms
+	dsimp 24.2ms
+	elaboration 791ms
+	fix level params 6.06ms
+	import 1.51s
+	initialization 29.9ms
+	instantiate metavars 56.4ms
+	interpretation 308ms
+	let-to-have transformation 131ms
+	linting 28.8ms
+	parsing 15.9ms
+	process pre-definitions 8.8ms
+	share common exprs 21.6ms
+	tactic execution 1.04s
+	type checking 333ms
+	typeclass inference 5.29s

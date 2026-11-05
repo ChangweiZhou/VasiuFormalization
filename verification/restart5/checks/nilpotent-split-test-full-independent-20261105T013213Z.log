@@ -1,0 +1,104 @@
+import took 1.14s
+VasiuNilpotentSplitTest.TestAlgebra.{u_1, u_2} (A : Type u_1) (N : Type u_2) : Type (max u_1 u_2)
+'VasiuNilpotentSplitTest.TestAlgebra' does not depend on any axioms
+VasiuNilpotentSplitTest.augmentation.{u_1, u_2} (A : Type u_1) (N : Type u_2) [CommRing.{u_1} A]
+  [NonUnitalCommRing.{u_2} N] [Module.{u_1, u_2} A N] [IsScalarTower.{u_1, u_2, u_2} A N N]
+  [SMulCommClass.{u_1, u_2, u_2} A N N] :
+  RingHom.{max u_2 u_1, u_1} (VasiuNilpotentSplitTest.TestAlgebra.{u_1, u_2} A N) A
+'VasiuNilpotentSplitTest.augmentation' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.sectionMap.{u_1, u_2} (A : Type u_1) (N : Type u_2) [CommRing.{u_1} A]
+  [NonUnitalCommRing.{u_2} N] [Module.{u_1, u_2} A N] :
+  RingHom.{u_1, max u_2 u_1} A (VasiuNilpotentSplitTest.TestAlgebra.{u_1, u_2} A N)
+'VasiuNilpotentSplitTest.sectionMap' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.augmentation_section.{u_1, u_2} (A : Type u_1) (N : Type u_2) [CommRing.{u_1} A]
+  [NonUnitalCommRing.{u_2} N] [Module.{u_1, u_2} A N] [IsScalarTower.{u_1, u_2, u_2} A N N]
+  [SMulCommClass.{u_1, u_2, u_2} A N N] (a : A) :
+  Eq.{u_1 + 1}
+    ((VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A N) ((VasiuNilpotentSplitTest.sectionMap.{u_1, u_2} A N) a)) a
+'VasiuNilpotentSplitTest.augmentation_section' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.augmentation_section_comp.{u_1, u_2} (A : Type u_1) (N : Type u_2) [CommRing.{u_1} A]
+  [NonUnitalCommRing.{u_2} N] [Module.{u_1, u_2} A N] [IsScalarTower.{u_1, u_2, u_2} A N N]
+  [SMulCommClass.{u_1, u_2, u_2} A N N] :
+  Eq.{u_1 + 1}
+    (RingHom.comp.{u_1, max u_1 u_2, u_1} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A N)
+      (VasiuNilpotentSplitTest.sectionMap.{u_1, u_2} A N))
+    (RingHom.id.{u_1} A)
+'VasiuNilpotentSplitTest.augmentation_section_comp' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.augmentation_surjective.{u_1, u_2} (A : Type u_1) (N : Type u_2) [CommRing.{u_1} A]
+  [NonUnitalCommRing.{u_2} N] [Module.{u_1, u_2} A N] [IsScalarTower.{u_1, u_2, u_2} A N N]
+  [SMulCommClass.{u_1, u_2, u_2} A N N] :
+  Function.Surjective.{max (u_1 + 1) (u_2 + 1), u_1 + 1} ⇑(VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A N)
+'VasiuNilpotentSplitTest.augmentation_surjective' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.section_injective.{u_1, u_2} (A : Type u_1) (N : Type u_2) [CommRing.{u_1} A]
+  [NonUnitalCommRing.{u_2} N] [Module.{u_1, u_2} A N] [IsScalarTower.{u_1, u_2, u_2} A N N]
+  [SMulCommClass.{u_1, u_2, u_2} A N N] :
+  Function.Injective.{u_1 + 1, max (u_1 + 1) (u_2 + 1)} ⇑(VasiuNilpotentSplitTest.sectionMap.{u_1, u_2} A N)
+'VasiuNilpotentSplitTest.section_injective' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.additiveSplitting.{u_1, u_2} (A : Type u_1) (N : Type u_2) [CommRing.{u_1} A]
+  [NonUnitalCommRing.{u_2} N] :
+  AddEquiv.{max u_2 u_1, max u_2 u_1} (VasiuNilpotentSplitTest.TestAlgebra.{u_1, u_2} A N) (Prod.{u_1, u_2} A N)
+'VasiuNilpotentSplitTest.additiveSplitting' does not depend on any axioms
+VasiuNilpotentSplitTest.multiplication_snd.{u_1, u_2} (A : Type u_1) (N : Type u_2) [CommRing.{u_1} A]
+  [NonUnitalCommRing.{u_2} N] [Module.{u_1, u_2} A N] [IsScalarTower.{u_1, u_2, u_2} A N N]
+  [SMulCommClass.{u_1, u_2, u_2} A N N] (x y : VasiuNilpotentSplitTest.TestAlgebra.{u_1, u_2} A N) :
+  Eq.{u_2 + 1} (Unitization.snd.{u_1, u_2} (HMul.hMul.{max u_1 u_2, max u_1 u_2, max u_1 u_2} x y))
+    (HAdd.hAdd.{u_2, u_2, u_2}
+      (HAdd.hAdd.{u_2, u_2, u_2}
+        (HSMul.hSMul.{u_1, u_2, u_2} (Unitization.fst.{u_1, u_2} x) (Unitization.snd.{u_1, u_2} y))
+        (HSMul.hSMul.{u_1, u_2, u_2} (Unitization.fst.{u_1, u_2} y) (Unitization.snd.{u_1, u_2} x)))
+      (HMul.hMul.{u_2, u_2, u_2} (Unitization.snd.{u_1, u_2} x) (Unitization.snd.{u_1, u_2} y)))
+'VasiuNilpotentSplitTest.multiplication_snd' does not depend on any axioms
+VasiuNilpotentSplitTest.augmentation_kernel_iff.{u_1, u_2} (A : Type u_1) (N : Type u_2) [CommRing.{u_1} A]
+  [NonUnitalCommRing.{u_2} N] [Module.{u_1, u_2} A N] [IsScalarTower.{u_1, u_2, u_2} A N N]
+  [SMulCommClass.{u_1, u_2, u_2} A N N] (x : VasiuNilpotentSplitTest.TestAlgebra.{u_1, u_2} A N) :
+  Iff
+    (Membership.mem.{max u_1 u_2, max u_1 u_2}
+      (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A N)) x)
+    (Eq.{u_1 + 1} (Unitization.fst.{u_1, u_2} x) 0)
+'VasiuNilpotentSplitTest.augmentation_kernel_iff' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.augmentation_kernel_coordinates.{u_1, u_2} (A : Type u_1) (N : Type u_2) [CommRing.{u_1} A]
+  [NonUnitalCommRing.{u_2} N] [Module.{u_1, u_2} A N] [IsScalarTower.{u_1, u_2, u_2} A N N]
+  [SMulCommClass.{u_1, u_2, u_2} A N N] (x : VasiuNilpotentSplitTest.TestAlgebra.{u_1, u_2} A N) :
+  Iff
+    (Membership.mem.{max u_1 u_2, max u_1 u_2}
+      (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A N)) x)
+    (∃ y, Eq.{max (u_1 + 1) (u_2 + 1)} x ↑y)
+'VasiuNilpotentSplitTest.augmentation_kernel_coordinates' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.characteristic.{u_1, u_2} (A : Type u_1) (N : Type u_2) [CommRing.{u_1} A]
+  [NonUnitalCommRing.{u_2} N] [Module.{u_1, u_2} A N] [IsScalarTower.{u_1, u_2, u_2} A N N]
+  [SMulCommClass.{u_1, u_2, u_2} A N N] (p : Nat) [CharP.{u_1} A p] :
+  CharP.{max u_2 u_1} (VasiuNilpotentSplitTest.TestAlgebra.{u_1, u_2} A N) p
+'VasiuNilpotentSplitTest.characteristic' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.residue.{u_1, u_2, u_3} (A : Type u_1) (N : Type u_2) [CommRing.{u_1} A]
+  [NonUnitalCommRing.{u_2} N] [Module.{u_1, u_2} A N] [IsScalarTower.{u_1, u_2, u_2} A N N]
+  [SMulCommClass.{u_1, u_2, u_2} A N N] {k : Type u_3} [CommRing.{u_3} k] (ρ : RingHom.{u_1, u_3} A k) :
+  RingHom.{max u_2 u_1, u_3} (VasiuNilpotentSplitTest.TestAlgebra.{u_1, u_2} A N) k
+'VasiuNilpotentSplitTest.residue' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.residue_surjective.{u_1, u_2, u_3} (A : Type u_1) (N : Type u_2) [CommRing.{u_1} A]
+  [NonUnitalCommRing.{u_2} N] [Module.{u_1, u_2} A N] [IsScalarTower.{u_1, u_2, u_2} A N N]
+  [SMulCommClass.{u_1, u_2, u_2} A N N] {k : Type u_3} [CommRing.{u_3} k] (ρ : RingHom.{u_1, u_3} A k)
+  (hρ : Function.Surjective.{u_1 + 1, u_3 + 1} ⇑ρ) :
+  Function.Surjective.{max (u_1 + 1) (u_2 + 1), u_3 + 1} ⇑(VasiuNilpotentSplitTest.residue.{u_1, u_2, u_3} A N ρ)
+'VasiuNilpotentSplitTest.residue_surjective' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.residue_kernel_pow_eq_bot.{u_1, u_2, u_3} (A : Type u_1) (N : Type u_2) [CommRing.{u_1} A]
+  [NonUnitalCommRing.{u_2} N] [Module.{u_1, u_2} A N] [IsScalarTower.{u_1, u_2, u_2} A N N]
+  [SMulCommClass.{u_1, u_2, u_2} A N N] {k : Type u_3} [CommRing.{u_3} k] (ρ : RingHom.{u_1, u_3} A k) (n m : Nat)
+  (hbase : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_3, max u_1 u_3} ρ) n) Bot.bot.{u_1})
+  (hnil :
+    Eq.{max (u_1 + 1) (u_2 + 1)}
+      (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+        (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A N)) m)
+      Bot.bot.{max u_1 u_2}) :
+  Eq.{max (u_1 + 1) (u_2 + 1)}
+    (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+      (RingHom.ker.{max u_1 u_2, u_3, max (max u_1 u_2) u_3} (VasiuNilpotentSplitTest.residue.{u_1, u_2, u_3} A N ρ))
+      (HMul.hMul.{0, 0, 0} n m))
+    Bot.bot.{max u_1 u_2}
+'VasiuNilpotentSplitTest.residue_kernel_pow_eq_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 152ms
+	import 1.14s
+	initialization 29.5ms
+	interpretation 142ms
+	linting 2.86ms
+	parsing 0.891ms

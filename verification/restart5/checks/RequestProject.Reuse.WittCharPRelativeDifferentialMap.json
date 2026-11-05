@@ -1,0 +1,64 @@
+{
+  "module": "RequestProject.Reuse.WittCharPRelativeDifferentialMap",
+  "start_utc": "2026-11-05T03:01:58.097269+00:00",
+  "source_sha256": "05e805d3940820331b92e2d739084dc3e193a4f1a8f10e5552a4e21aab5307f3",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRelativeDifferentialMap.olean",
+    "RequestProject/Reuse/WittCharPRelativeDifferentialMap.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.AdditiveRangeLift": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AdditiveRangeLift.olean",
+        "bytes": 70832,
+        "sha256": "8bef094c8261e3a8c1f4e60d35f064b127bc4c451f78e6d28c62b18014bc112a"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalCanonicalRelativeKernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCanonicalRelativeKernel.olean",
+        "bytes": 771920,
+        "sha256": "d3067ad368c82c4ddf9d238e4bfb4fdacacff32577249b4152103fb28979bf07"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalCanonicalKernelStability": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCanonicalKernelStability.olean",
+        "bytes": 542192,
+        "sha256": "d24b80da157ef86beeb0a25762984083d3f6786ddd5e6e3702404d0e3557f389"
+      }
+    ],
+    "RequestProject.Reuse.RingHomTensorRelativeHodge": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomTensorRelativeHodge.olean",
+        "bytes": 192472,
+        "sha256": "d9daf9364d65ce6df587826ed5501011e928e4bf835b44ca9f043023b272f990"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T03:02:23.582650+00:00",
+  "log_sha256": "0b2dc953d5005d719013992751d9be7dd3b109a2d3b74748a74726aaadde2b52",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRelativeDifferentialMap.olean",
+      "bytes": 636032,
+      "sha256": "03e354f498ab4ccac35651193a7e52b5e3076e38080109683287bba8ef13589e"
+    }
+  ]
+}

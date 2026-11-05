@@ -1,0 +1,205 @@
+{
+  "created_at_utc": "2026-11-05T06:58:04.184294+00:00",
+  "status": "checked-local; actual chosen arbitrary exact row; post-publication cutoff",
+  "parent_milestone": 1750,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.NilpotentSplitTestExactKernelIso",
+    "RequestProject.Reuse.WittCharPUnitizationChosenMapBijective",
+    "RequestProject.Reuse.WittCharPUnitizationChosenExactRowFactorization",
+    "RequestProject.Reuse.WittCharPUnitizationChosenExactRow",
+    "RequestProject.Reuse.WittCharPAugmentationNilFunctorExact"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/NilpotentSplitTestExactKernelIso.lean",
+      "original_sha256": "d22563cf6b69263715b0fd5fe0f5c54b56b9fb141ee1cda025f574be850c4c07"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPAugmentationNilFunctorExact.lean",
+      "original_sha256": "dd3e4fee7a4ef64c2ae989887879c535efdea7141578ef64a38cbf4cd67ec3b5"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationChosenExactRow.lean",
+      "original_sha256": "6f52c4f9b65e48265bac800c19dacee3688c0a704b05168f189e2a0eb8601ce6"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationChosenExactRowFactorization.lean",
+      "original_sha256": "43ff1ba112abfcb342c341817283214d4831575610fbea8c1a6d066ed5f0ae36"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationChosenMapBijective.lean",
+      "original_sha256": "5f2bf04cc86c26378d6329443d4ca6e1a5cb33308ee1e415fce713bc7b6d921a"
+    },
+    {
+      "path": "verification/restart5/M1751_ACTUAL_CHOSEN_ARBITRARY_EXACT_ROW_REVIEW.json",
+      "original_sha256": "a9c54a2bc3da5723e8ee224d17c84430c204531d80b6e34d881e8de6c99ad25f"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1751.md",
+      "original_sha256": "8b5f689f58fd273023a175aca102a8e4559eb4d38c9f2732fe9f50ced92f4438"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NilpotentSplitTestExactKernelIso.json",
+      "original_sha256": "28745c413fda6fd875b9c3cead38d9d999e5d361fc99f92c3db6d42bad9f6976"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NilpotentSplitTestExactKernelIso.log",
+      "original_sha256": "98daddbb52276294ac70fa9cffb1283d439a77ca8216639341b97de77fc156b7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPAugmentationNilFunctorExact.json",
+      "original_sha256": "370bbdba4eb797cbb37609780c523263a5b793957d40bb40c4c246572305400b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPAugmentationNilFunctorExact.log",
+      "original_sha256": "b04abe7c56e145bc99b265cadfb3c8d6e4b8a46e7ffa5d538d70f1f345a98540"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationChosenExactRow.json",
+      "original_sha256": "5ac68a792ea0b55dc4c4160fa59556e6bef93b83720ca5edccbdf22afe819efd"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationChosenExactRow.log",
+      "original_sha256": "63edfd8a714a685cc3abbd5b4d1ed014757be62a8461f8dc72c6e60c9c17bd35"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationChosenExactRowFactorization.json",
+      "original_sha256": "cbb9920f02d8eef3c1c8ff5934a27b96ae89fe5fbfbfbbb2f9b599f5ca3a6d9b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationChosenExactRowFactorization.log",
+      "original_sha256": "304b9526a1f927bff9b68d767a7a0dd4066ef6aebeedcd79907109dce39cb28b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationChosenMapBijective.json",
+      "original_sha256": "b54c6d79b6b0d6b880f9fe036729389915e80db1f2b72f0355428704fc9ef8d6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationChosenMapBijective.log",
+      "original_sha256": "a23c491d2284d0822e5dfd5c7c58d36688b8aecd0c0e6fe3805f051b692316dc"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-NilpotentSplitTestExactKernelIso-Independent-20261105T065451Z.json",
+      "original_sha256": "8d1b56a656b87611c5c7b8bf587a7618f7118ded55f96075ba453563b9b10469"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-NilpotentSplitTestExactKernelIso-Independent-20261105T065451Z.log",
+      "original_sha256": "a2dc8011377c950ea7fd67d182ca496f05492a4e9f3ca67a72d3447aa359083c"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-NilpotentSplitTestExactKernelIso-OriginalTypeConsumer-20261105T065452Z.json",
+      "original_sha256": "6d970447e9f4bbcbad5149bc8f804a1bdf314c25ae0b2f5bb42d7dfce8bbf222"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-NilpotentSplitTestExactKernelIso-OriginalTypeConsumer-20261105T065452Z.log",
+      "original_sha256": "e0e38f294b2bffeec23347f1b2f6fb91715ba9c9d8ff40d7afcc7e47bf592c45"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPAugmentationNilFunctorExact-Independent-20261105T065537Z.json",
+      "original_sha256": "ccddf09abb91f9d2a0c983cae100a3fe90473a991e0f189b775aaf8cbaafbaa4"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPAugmentationNilFunctorExact-Independent-20261105T065537Z.log",
+      "original_sha256": "1c710c26201e77bda5143efe18d8d08fd37457615b30e23496039d1273a1cadd"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPAugmentationNilFunctorExact-OriginalTypeConsumer-20261105T065540Z.json",
+      "original_sha256": "fbad0b708e8bffcf4d40a404b25849292af7106ce77db37f3dad4dbd8cc194fe"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPAugmentationNilFunctorExact-OriginalTypeConsumer-20261105T065540Z.log",
+      "original_sha256": "54a2a2205f05677b18fcb2c957ff347ab492311028333ff30bfe4152f309032f"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPUnitizationChosenExactRow-Independent-20261105T065518Z.json",
+      "original_sha256": "cf9249299d9bdabc2cd9cfa9a14152224360811b010e07badcef2d43817b1caf"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPUnitizationChosenExactRow-Independent-20261105T065518Z.log",
+      "original_sha256": "0a903c3de84534956fd71d63187cf3c61cb4b8807892f02013f40baedce26b17"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPUnitizationChosenExactRow-OriginalTypeConsumer-20261105T065523Z.json",
+      "original_sha256": "47ba0a3aedbdddedf8bfab48219323d335d2c0af23ec3c3d5f8dc3c4c3652636"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPUnitizationChosenExactRow-OriginalTypeConsumer-20261105T065523Z.log",
+      "original_sha256": "d70eea7db09d89511094ed8cab0c9c7a61b227b6f0c3e5082852ac66299fb735"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPUnitizationChosenExactRowFactorization-Independent-20261105T065503Z.json",
+      "original_sha256": "05a45263800e92dab9c51f54a38ee5791943e0b82376b754071d3bfea8c05565"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPUnitizationChosenExactRowFactorization-Independent-20261105T065503Z.log",
+      "original_sha256": "862d0dbdf59b500455db909fbb24ba753ebd42bb9849f0a96aa4cd40dca4d057"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPUnitizationChosenExactRowFactorization-OriginalTypeConsumer-20261105T065506Z.json",
+      "original_sha256": "f227d2883b6a0fe1bd4bf55ecad900c2e13fdf65a07a6d4da70333ea37526d35"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPUnitizationChosenExactRowFactorization-OriginalTypeConsumer-20261105T065506Z.log",
+      "original_sha256": "f3229559329f9cc1412e640e2bb9fdf5c41fea5065cbb30b15ca22f83daaf039"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPUnitizationChosenMapBijective-Independent-20261105T065455Z.json",
+      "original_sha256": "343657e0dcdebc1df8844794d1129f40208e514e54a319e7df61e71ef0b900c1"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPUnitizationChosenMapBijective-Independent-20261105T065455Z.log",
+      "original_sha256": "f01800bbec37a71df0a89e7106db1719f68b0ec0f2e005091ed496fc25324a80"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPUnitizationChosenMapBijective-OriginalTypeConsumer-20261105T065458Z.json",
+      "original_sha256": "3746ba7ffd476a5e8609b7598a936bf837fc87bc25a9085aa77dc5020dd33110"
+    },
+    {
+      "path": "verification/restart5/checks/m1751-WittCharPUnitizationChosenMapBijective-OriginalTypeConsumer-20261105T065458Z.log",
+      "original_sha256": "f05e452092aa94042b544ccbb02793ed93f0c0817ba84a47522583df0fc691f7"
+    },
+    {
+      "path": "verification/restart5/probes/NilpotentSplitTestExactKernelIsoIndependent.lean",
+      "original_sha256": "67a25153dba5412d41fef35afb8eeefb70fa190dccd3f8124648e7dcea0275ca"
+    },
+    {
+      "path": "verification/restart5/probes/NilpotentSplitTestExactKernelIsoOriginalTypeConsumer.lean",
+      "original_sha256": "af105be2eb849722fc9de313c9452a65e80483d77ad4a3d36d16ade122a1c0ab"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPAugmentationNilFunctorExactIndependent.lean",
+      "original_sha256": "b2a93c992a7a1fd89a7ed175d907dc2dce5599a1b4d802b44e234bbb532f861c"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPAugmentationNilFunctorExactOriginalTypeConsumer.lean",
+      "original_sha256": "b39d603ac7274cd8cb3e65d67802a848d61e9f13292074c3bbe81b4b5a82a633"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationChosenExactRowFactorizationIndependent.lean",
+      "original_sha256": "0108a902b9d233c135fbe244c2b3cd3ebba2ebf574d2348fa64d4b6c714fef2f"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationChosenExactRowFactorizationOriginalTypeConsumer.lean",
+      "original_sha256": "9c4258ee7fb18d53708963c4d6ea082a6844e55b6c70b3b2b86a43d8ef8c891f"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationChosenExactRowIndependent.lean",
+      "original_sha256": "5f564a01a347b8919f0e05d5e5d2cd5ab50bf68906f796730173c22d4400160a"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationChosenExactRowOriginalTypeConsumer.lean",
+      "original_sha256": "a07215563bb2e32115c80356123adfa83aadc5393882df5ecc9808cec5c17f6a"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationChosenMapBijectiveIndependent.lean",
+      "original_sha256": "b26ab9c8dbd76addefc3cc5272c879ba46b549c39b7b245e72e706b580002a60"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationChosenMapBijectiveOriginalTypeConsumer.lean",
+      "original_sha256": "7ee902ea59b4154283fd2f65c02eb404f2e5b3eb6a773ce33c4faa0d9fdee0a3"
+    }
+  ]
+}

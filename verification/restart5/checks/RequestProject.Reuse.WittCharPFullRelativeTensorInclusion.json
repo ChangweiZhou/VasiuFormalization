@@ -1,0 +1,64 @@
+{
+  "module": "RequestProject.Reuse.WittCharPFullRelativeTensorInclusion",
+  "start_utc": "2026-11-05T08:07:05.421849+00:00",
+  "source_sha256": "1e465be0b35488eb4db36e31c9fb367cd45dcc34f22c5840fb43cb44b40b45ab",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFullRelativeTensorInclusion.olean",
+    "RequestProject/Reuse/WittCharPFullRelativeTensorInclusion.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPFullCoefficientFiniteProjective": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFullCoefficientFiniteProjective.olean",
+        "bytes": 76880,
+        "sha256": "9959e0e1a16fb6ce2612feb99b80a9674e0dd8f1c4889b029cc65d8f8b39bcea"
+      }
+    ],
+    "RequestProject.Reuse.WittRestrictedIdeal": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittRestrictedIdeal.olean",
+        "bytes": 117344,
+        "sha256": "af130c2409d6adebcf35ed11f073b06498d931bfabee441d5821db8387c6ffee"
+      }
+    ],
+    "RequestProject.Reuse.ProjectiveIdealCoefficientTensorInclusion": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/ProjectiveIdealCoefficientTensorInclusion.olean",
+        "bytes": 72120,
+        "sha256": "533be14ee3e1f0983f70d0074599409d8b5294415ff5ec83d33068e6ea447b41"
+      }
+    ],
+    "RequestProject.Reuse.RingHomTensorRelativeHodge": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomTensorRelativeHodge.olean",
+        "bytes": 192472,
+        "sha256": "d9daf9364d65ce6df587826ed5501011e928e4bf835b44ca9f043023b272f990"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T08:07:08.008990+00:00",
+  "log_sha256": "53fee7a5ba9c243100b75f6b26c636257460a271bd0191085f3f7e98da2f37b4",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFullRelativeTensorInclusion.olean",
+      "bytes": 115168,
+      "sha256": "42c8ccb014e8661a8aadbba63113d582374b077e16ca694594c25fa5a44d1d45"
+    }
+  ]
+}

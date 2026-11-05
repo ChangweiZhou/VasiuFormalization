@@ -1,0 +1,30 @@
+import took 1.28s
+VasiuICM.wittFullKernelVElement.{u_1} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] → WittVector.{u_1} p A → ↥(RingHom.ker.{u_1, u_1, u_1} WittVector.constantCoeff.{u_1})
+'VasiuICM.wittFullKernelVElement' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 343ms
+VasiuICM.wittFullKernelVElement_coe.{u_1} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1)
+  [inst_1 : CommRing.{u_1} A] (w : WittVector.{u_1} p A),
+  Eq.{u_1 + 1} (↑(VasiuICM.wittFullKernelVElement.{u_1} p A w)) (WittVector.verschiebung.{u_1} w)
+'VasiuICM.wittFullKernelVElement_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 358ms
+VasiuICM.wittFullKernelDivided_VElement.{u_1} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1)
+  [inst_1 : CommRing.{u_1} A] (w : WittVector.{u_1} p A),
+  Eq.{u_1 + 1} ((VasiuICM.wittKernelDividedFrobenius.{u_1} p A) (VasiuICM.wittFullKernelVElement.{u_1} p A w)) w
+'VasiuICM.wittFullKernelDivided_VElement' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 358ms
+VasiuICM.wittFullKernelDivided_relation.{u_1} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1)
+  [inst_1 : CommRing.{u_1} A] (z : ↥(RingHom.ker.{u_1, u_1, u_1} WittVector.constantCoeff.{u_1})),
+  Eq.{u_1 + 1} (WittVector.frobenius.{u_1} ↑z)
+    (HMul.hMul.{u_1, u_1, u_1} (↑p) ((VasiuICM.wittKernelDividedFrobenius.{u_1} p A) z))
+'VasiuICM.wittFullKernelDivided_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 355ms
+cumulative profiling times:
+	elaboration 1.42s
+	import 1.28s
+	initialization 32.6ms
+	interpretation 141ms
+	linting 1.26ms
+	parsing 0.391ms

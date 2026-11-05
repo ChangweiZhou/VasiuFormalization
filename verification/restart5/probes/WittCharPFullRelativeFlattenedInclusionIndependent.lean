@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPFullRelativeFlattenedInclusion
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullRelativeFlattenedInclusion
+#print axioms VasiuICM.wittCharPFullRelativeFlattenedInclusion
+#check @VasiuICM.wittCharPFullRelativeFlattenedInclusion_injective
+#print axioms VasiuICM.wittCharPFullRelativeFlattenedInclusion_injective

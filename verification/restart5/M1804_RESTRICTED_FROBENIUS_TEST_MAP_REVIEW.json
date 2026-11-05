@@ -1,0 +1,154 @@
+{
+  "review": "M1804 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T10:35:07.589242+00:00",
+  "verdict": "PASS for restricted Frobenius test-map and divided compatibility equalities",
+  "method": "Read-only 4 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPRestrictedFrobeniusTestMap": {
+      "declarations": {
+        "wittCharPFrobenius_residue_square": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestrictedMap_frobenius_eq": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestrictedFrobeniusIdealMap_coe": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestrictedFrobenius_divided": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusTestMap.lean": {
+          "sha256": "3a621c02f4ff2774586a1e8d3c4e66fbfe282743d9eac295497ecb4af7aa97e3",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusTestMapIndependent.lean": {
+          "sha256": "398e512b9f30fe9b0ed34449b2e2ec8bd0263f46556e2d6091512abe8a9d0eae",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusTestMapOriginalTypeConsumer.lean": {
+          "sha256": "81896bde1db13b103cc6f0fe0e6fe97f7ce94a2213c8bd23bd4f719a6f6cbedd",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusTestMap.json",
+          "sha256": "94d7e8aa5407fa2dc4fee85bf0e4cfa249712d3d1f5045162899abd12eac7f12",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusTestMap.log",
+              "sha256": "6cd7fb935aed57538a24cd891fe7aa4961305f817a1804a97fb57d6786ab7754",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusTestMap.lean",
+              "sha256": "3a621c02f4ff2774586a1e8d3c4e66fbfe282743d9eac295497ecb4af7aa97e3",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusTestMap.olean",
+              "sha256": "4c218afc9c560e9332393ecd15162b4c217d586afa40e68fb7d0ef9b062cb865",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedDividedNaturality.olean",
+              "sha256": "6cf4a360fea3141af76d57946be1e278a44a8d75d921212fd25ba64b8991840c",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-restricted-frobenius-test-map-independent-20261105T103358Z.json",
+          "sha256": "be1a5dfb31d787bb88da83a2763604e9746ca14f4720c0295cc80ae9d6392049",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-restricted-frobenius-test-map-independent-20261105T103358Z.log",
+              "sha256": "9b856d174185d36a895b5ec7df2e8a9897d3c1eee112c2ddae71179b2485a917",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusTestMapIndependent.lean",
+              "sha256": "398e512b9f30fe9b0ed34449b2e2ec8bd0263f46556e2d6091512abe8a9d0eae",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-restricted-frobenius-test-map-original-consumer-20261105T103401Z.json",
+          "sha256": "477d6be1ec9bdf43cc2646e0be186c33b66afb70f57812f74a059c58ddba24ff",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-restricted-frobenius-test-map-original-consumer-20261105T103401Z.log",
+              "sha256": "dddc2562ce3eded15e6616346ddc0785d95e4c8ee7c66275ef949e84d0b7d67b",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusTestMapOriginalTypeConsumer.lean",
+              "sha256": "81896bde1db13b103cc6f0fe0e6fe97f7ce94a2213c8bd23bd4f719a6f6cbedd",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "context_audit": {
+    "variable_blocks_identical": true,
+    "universe_declarations_identical": true,
+    "include_omit_identical": true
+  },
+  "mathematical_audit": {
+    "residue_square": "rho.comp(frobenius A p)=(frobenius k p).comp rho by map_pow. PerfectRing k explicitly omitted; unused surjectivity/nilpotence parameters do not enter this declaration. Native full consumer has the same omission.",
+    "restricted_ring_equality": "Actual restricted test map induced by the ring Frobenius of A and k equals the existing restricted Witt Frobenius as RingHom. Uses subtype extensionality and characteristic-p WittVector.frobenius_eq_map_frobenius. No PerfectRing A premise.",
+    "ideal_map": "Actual restricted ideal map has underlying restricted-ring value equal to restricted Frobenius of the ideal element. This is literal subtype coercion compatibility, not a newly assumed ideal-map equality.",
+    "divided_square": "Applies existing restricted-map divided naturality, then RingHom.congr_fun of the proved ring-hom equality at the divided value and transitivity. Avoids dependent rewriting of the ideal-map type while preserving the actual ideal map.",
+    "assumptions": "Last three declarations retain prime p, CharP commutative A, perfect CharP residue field k, surjective rho and specified nilpotent residue-kernel bound, as required by the existing restricted-Witt objects. No module/window/operator hypotheses.",
+    "exclusions": [
+      "Coefficient/frame equalities only; no Frobenius surjectivity, flatness, inverse, or perfectness of A.",
+      "No new window functor, natural transformation, nilpotence, representation, or purity."
+    ]
+  },
+  "historical_failures_preserved": [
+    "WittCharPRestrictedFrobeniusTestMapFailedDependentRewrite.lean"
+  ]
+}

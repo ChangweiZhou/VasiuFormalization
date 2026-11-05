@@ -1,0 +1,64 @@
+{
+  "module": "RequestProject.Reuse.WittCharPFullRelativeCokernelNaturality",
+  "start_utc": "2026-11-05T09:03:23.567857+00:00",
+  "source_sha256": "dbb5dceeb527f582236e7f76ab508aee94fd5cffde4bb0e5e474b292a1526b7e",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFullRelativeCokernelNaturality.olean",
+    "RequestProject/Reuse/WittCharPFullRelativeCokernelNaturality.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPFullCompatibleRelativeCokernelMap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFullCompatibleRelativeCokernelMap.olean",
+        "bytes": 580144,
+        "sha256": "2d661c8922308b2efd90355e138f83617184333d265865e75789a68b5a22cd77"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPFullRelativeCokernelEquiv": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFullRelativeCokernelEquiv.olean",
+        "bytes": 542920,
+        "sha256": "2917e8f75f1daa906d9a243aaeee1aec12649b9a42330eab005eaa461315042c"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPCompatibleRelativeDifferential": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPCompatibleRelativeDifferential.olean",
+        "bytes": 913880,
+        "sha256": "147ba1aaf92f43d1bc853043ba60d3a08004c0e5666a12c8bf103e193e559c81"
+      }
+    ],
+    "RequestProject.Reuse.AdditiveDifferentialCokernelEquivNaturality": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AdditiveDifferentialCokernelEquivNaturality.olean",
+        "bytes": 114992,
+        "sha256": "5aa493b8f32451d7ab64c9513c6411051d22f7b41977f1a44cde5276ddc22a07"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T09:03:48.822023+00:00",
+  "log_sha256": "e8b9375abbdc96db55681ed943ebb754e8c8af6af3ce7b81e564737cdcc80f2f",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFullRelativeCokernelNaturality.olean",
+      "bytes": 1097944,
+      "sha256": "26cb324e69b701d7ebbef9e642f148041eaf71957ac6c23f5ebc9aab451ca637"
+    }
+  ]
+}

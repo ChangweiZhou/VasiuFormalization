@@ -1,0 +1,157 @@
+{
+  "module": "RequestProject.Reuse.TwistedVerschiebungOptionalNilpotence",
+  "start_utc": "2026-11-05T10:09:07.415918+00:00",
+  "source_sha256": "d83d2e66691cbaad74011e548cbf261c9ef6a6d99d32ed844e09c037c99f2227",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungOptionalNilpotence.olean",
+    "RequestProject/Reuse/TwistedVerschiebungOptionalNilpotence.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.TwistedVerschiebungIteration": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungIteration.olean",
+        "bytes": 129704,
+        "sha256": "d9a8877ecefb98216e1607a2fb9bfc57ec91e3596d1b113fecc828edfd03a245"
+      }
+    ],
+    "Mathlib.RingTheory.Ideal.Operations": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ilean",
+        "bytes": 171876,
+        "sha256": "ef22226e78254129933cc7d89f668b800c1930c74ff23020b3d5644545d5af2e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ilean.hash",
+        "bytes": 16,
+        "sha256": "d4e138f95ffb4b6783222690ce9ef4f9cfd43f2d69b37076ae6d82066b82476c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ir",
+        "bytes": 17584,
+        "sha256": "ff573a3fa1d05c532001a58a1c6c38436776e4418cd9e4f1b0451018c1dba0d9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ir.hash",
+        "bytes": 16,
+        "sha256": "e4dcfb058adedbec8936e23a3cc88e7be42ddf944bdb858abbfd75cc2ac16b07"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean",
+        "bytes": 715152,
+        "sha256": "77ec51ed55777fea4bf3a888dc59f38b73f1bb4fb90283303f25e0aaba3ad3eb"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.hash",
+        "bytes": 16,
+        "sha256": "8743c43a766ed47efd54b28bfb32b004ee273d69372108f7fa3e692858972123"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.private",
+        "bytes": 2350160,
+        "sha256": "5bd874c0e00875d6012b9c8126dd06f3e728ec12e332f59e939e30c9b43a453d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.private.hash",
+        "bytes": 16,
+        "sha256": "1844a664e556a8d576d9a36c1c217511493f2f3b0d2f77136218a1f24b4be410"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.server",
+        "bytes": 53512,
+        "sha256": "a3261d34eaebd63f732e3a013384e099f8824ad3ce38c8076a6cf9b2aaedc8a9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.server.hash",
+        "bytes": 16,
+        "sha256": "a42ee051bd490688cc3ad6f9b56555a8fd39cc4d7fef52eee9b7e0827512693a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.trace",
+        "bytes": 247,
+        "sha256": "8c0fd97716f1b4f7eda8ac8ca2aab7b9bce2ccee55449653c91cb3c4fe1d6cc2"
+      }
+    ],
+    "Mathlib.LinearAlgebra.Quotient.Defs": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.ilean",
+        "bytes": 27912,
+        "sha256": "53b91dc219444212f75c17787587f94f11135a20ace36898e5e5bcbfad24ed40"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.ilean.hash",
+        "bytes": 16,
+        "sha256": "b739c3adafdd737c31907a74ddc2c0b7efeb228579d48d9ccef9e6cf8136fb21"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.ir",
+        "bytes": 18648,
+        "sha256": "4302232d76de3c0215fd5040b3645d9d5c87ca823a7d171ddb21421dc9db4af0"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.ir.hash",
+        "bytes": 16,
+        "sha256": "4abeca10b2d27fcd682eb3336d2af472422d8c9c76569821daf133c1a43e5a9a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.olean",
+        "bytes": 335888,
+        "sha256": "2f5304000ca9b902c772937be81441cb34a9ab802654699bf18b2c1d4e3b7ee4"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.olean.hash",
+        "bytes": 16,
+        "sha256": "0aede98ce1fe056da10dd928234b73da428f98732001169c67fce183ef24da9d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.olean.private",
+        "bytes": 138944,
+        "sha256": "d8ec9bbffd9bdc55dbb4a7ed823bcc193bd90170f13a2c1a1ed3053360829837"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.olean.private.hash",
+        "bytes": 16,
+        "sha256": "d716a23cb97b55dd41075f22c070158294106bbfc8fdb44fd8d09144a2a0c53c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.olean.server",
+        "bytes": 14936,
+        "sha256": "0bc8a8f5e5557f4496a4e24d95200be9cbfed75ec592eb1dc90b2076003648d9"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.olean.server.hash",
+        "bytes": 16,
+        "sha256": "cc8c5cd01ead298b96338c303e73274b950e25412862ecc5ff40148eae0ee57c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.trace",
+        "bytes": 247,
+        "sha256": "c6d9cb2f3868157d4a5d08e835ceaa10e6542c3b85b53d7e9811f2654547416c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T10:09:10.186969+00:00",
+  "log_sha256": "1e117efdf34780673b730fe64cd3daa413f7764f3aeecee12dea19ca84d31e2b",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungOptionalNilpotence.olean",
+      "bytes": 157360,
+      "sha256": "669612388b352f44d03a3e013e7ddc44d2935f0f2f4dc6067a9a32216bc0b654"
+    }
+  ]
+}

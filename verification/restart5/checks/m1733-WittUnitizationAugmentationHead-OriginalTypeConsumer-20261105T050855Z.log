@@ -1,0 +1,19 @@
+import took 1.29s
+cumulative profiling times:
+	attribute application 0.0416ms
+	compilation (IR) 0.676ms
+	compilation (LCNF base) 1.53ms
+	compilation (LCNF mono) 0.166ms
+	elaboration 147ms
+	fix level params 0.402ms
+	import 1.29s
+	initialization 32.1ms
+	instantiate metavars 0.0366ms
+	interpretation 150ms
+	let-to-have transformation 0.21ms
+	linting 2.41ms
+	parsing 2.45ms
+	process pre-definitions 2.6ms
+	share common exprs 0.924ms
+	type checking 43.3ms
+	typeclass inference 402ms

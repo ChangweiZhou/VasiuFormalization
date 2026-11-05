@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCharPUnitizationRelativeHodgeCoordinates",
+  "start_utc": "2026-11-05T11:53:35.809094+00:00",
+  "source_sha256": "073388474b6cecb3240b483385a597d6757d636e4d576aa10ef0c5511dfc217b",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationRelativeHodgeCoordinates.olean",
+    "RequestProject/Reuse/WittCharPUnitizationRelativeHodgeCoordinates.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPUnitizationRelativeHodgeObject": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationRelativeHodgeObject.olean",
+        "bytes": 279520,
+        "sha256": "45f7c62cc4aa80ae3564385e2b0f258bf2fad140e386a705cdfd3ee385dbe446"
+      }
+    ],
+    "RequestProject.Reuse.ModuleCoefficientHodgeCoordinates": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/ModuleCoefficientHodgeCoordinates.olean",
+        "bytes": 406360,
+        "sha256": "3a67c2cf427440edffa6b8104baf597528d78746e0ae8630f3f39b31dd64f715"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPRestrictedDividedNaturality": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedDividedNaturality.olean",
+        "bytes": 1016216,
+        "sha256": "6cf4a360fea3141af76d57946be1e278a44a8d75d921212fd25ba64b8991840c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T11:53:49.838230+00:00",
+  "log_sha256": "1955d0018a6abaef6ea75c102e22c52036e5180cee7a8fc115b881d843a93570",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationRelativeHodgeCoordinates.olean",
+      "bytes": 359288,
+      "sha256": "342e122cf0826bb096a60e9790b8f15cfb6babbdf1b5569f8df45fd4d9c91f87"
+    }
+  ]
+}

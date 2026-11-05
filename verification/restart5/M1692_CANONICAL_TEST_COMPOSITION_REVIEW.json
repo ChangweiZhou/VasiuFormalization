@@ -1,0 +1,151 @@
+{
+  "review": "M1692 independent read-only source and receipt review",
+  "reviewed_at_utc": "2026-11-05T01:01:40.397789+00:00",
+  "verdict": "PASS for actual canonical ambient and enlarged Hodge pointwise composition",
+  "publication_status": "Private later work beyond M1686 cutoff.",
+  "method": "Read active source/probe/consumer; compare full signatures and variable context; verify printed universes/axioms and three successful receipt source/log/binary/artifact/dependency hash chains. No compiler run, global build or source edits.",
+  "modules": {
+    "WittCharPOriginalCanonicalTestComposition": {
+      "declarations": {
+        "wittCharPOriginalCanonicalTestMaps_comp_apply": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 9,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalCanonicalTestMaps_comp_hodge": {
+          "full_consumer_statement_identical": true,
+          "universe_count": 9,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalTestComposition.lean": {
+          "sha256": "e54454076690332b98596b06e623cb5170f2363ce91c20197c2cde89f47ea556",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalTestCompositionIndependent.lean": {
+          "sha256": "4552bd00ff769fd937249393fdd1a2d0d32c3cf200f2dc14385b21d55098fe1b",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalTestCompositionOriginalTypeConsumer.lean": {
+          "sha256": "d9fc75334540021fa82eae8cca2836f0dd802a3b60ffe6d751d27b6c144917a1",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalCanonicalTestComposition.json",
+          "sha256": "82696eab44232d7361fcb3023d5a42f1e1afc15ac7c5e79c95897ce05bbc3207",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalCanonicalTestComposition.log",
+              "sha256": "2e15f22bdb94fb43003f1f080f7c1edec5a4c0f0d7d4ac707847cb8f9a3ff6fc",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalTestComposition.lean",
+              "sha256": "e54454076690332b98596b06e623cb5170f2363ce91c20197c2cde89f47ea556",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCanonicalTestComposition.olean",
+              "sha256": "d670a343b4f1cb682522a9c10dc842451c24ccd8017d99cff84cc0352cd2213d",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCanonicalTestMaps.olean",
+              "sha256": "5d176d9752249ea649a358e3024c0a00079daa07818bd7f13965ee379f70eef7",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalNormalOperators.olean",
+              "sha256": "0fd2a3f24ab6dd1403a5632536e306387165d951a41b54fb440382fb11d4a51a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedHodgeTargetChange.olean",
+              "sha256": "dc43f99d89e7e03aae9be4d31a04599a15227584adc7bb5f66c1e29fe409daed",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/canonical-composition-independent-20261105T010101Z.json",
+          "sha256": "31e88e5252380b5af7e7199e284b0073ef6292b887a942196569bb44faa0b7a6",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/canonical-composition-independent-20261105T010101Z.log",
+              "sha256": "8ab9c38610081b0b06884ddc3d6107f67156c1ad9be2e6a7390e5a3a0b3df568",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalTestCompositionIndependent.lean",
+              "sha256": "4552bd00ff769fd937249393fdd1a2d0d32c3cf200f2dc14385b21d55098fe1b",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/canonical-composition-consumer-20261105T010105Z.json",
+          "sha256": "4d1e77764ee3029d51eab6b32351a610b0742a32ed5fc04f493673863809ad7d",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/canonical-composition-consumer-20261105T010105Z.log",
+              "sha256": "8ddfaa2c684d174a5e90a0a32ec9814b925e39a2941d1c685e868505db081578",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalCanonicalTestCompositionOriginalTypeConsumer.lean",
+              "sha256": "d9fc75334540021fa82eae8cca2836f0dd802a3b60ffe6d751d27b6c144917a1",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "entire_variable_context_and_include_list_identical": true
+    }
+  },
+  "scope": {
+    "ambient": "For A to B to C to E test chain, proves MCE.1(MBC.1 x)=MBE.1 x for every actual native B tensor. Tensor induction uses native target scalar formula, semilinearity, three canonical original-generator specs and actual restricted Witt map composition. No supplied map equality.",
+    "hodge": "Proves MCE.2(MBC.2 q)=MBE.2 q on actual enlarged Hodge module using subtype extensionality, all three H-coe specs and ambient composition.",
+    "associativity": "Both parenthesizations of final ring/residue composition appear explicitly; compatible residue squares are derived from adjacent squares, not assumed separately.",
+    "native_instances": "Full statements retain original quotient-module instance, sixteen native tensor AddCommGroup/target-module instances covering B,C and both E parenthesizations, plus local MBC/MCE/MBE lets.",
+    "assumptions": [
+      "Prime p including 2; characteristic-p A,B,C,E and perfect characteristic-p residue fields k,l,m,n",
+      "Four surjective residue maps with explicit nilpotent-kernel power bounds",
+      "Adjacent maps f,t,hft; g,s,hgs; r,v,hrv",
+      "Original finite/projective P over actual source restricted Witt frame",
+      "Q contains source ideal times P",
+      "Source semilinear D,F with original ideal action hact and span(range D)=top",
+      "Projectivity of P/Q over source frame modulo ideal under original quotient action"
+    ],
+    "not_proved": [
+      "Canonical additive quotient composition: separate candidate, not accepted here",
+      "General mixed-characteristic result",
+      "Representability, group/p-divisible realization, geometric descent, purity or full Vasiu endpoint"
+    ]
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  }
+}

@@ -1,0 +1,31 @@
+import took 1.19s
+VasiuICM.splitRingRelativeHodge_induction.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  (i : RingHom.{u_1, u_2} R S) (ε : RingHom.{u_2, u_1} S R)
+  (h : Eq.{u_1 + 1} (RingHom.comp.{u_1, u_2, u_1} ε i) (RingHom.id.{u_1} R)) (P : Type u_3)
+  [inst_2 : AddCommGroup.{u_3} P] [inst_3 : Module.{u_1, u_3} R P] (Q : Submodule.{u_1, u_3} R P) (I : Ideal.{u_2} S),
+  (∀ (a : S), Membership.mem.{u_2, u_2} I a → Membership.mem.{u_2, u_2} I (i (ε a))) →
+    have QS :=
+      LinearMap.range.{u_2, u_2, max u_2 u_3, max u_2 u_3}
+          (VasiuICM.ringHomTensorMap.{u_1, u_2, u_3, u_3} R S i (↥Q) P (Submodule.subtype.{u_1, u_3} Q)) ⊔
+        HSMul.hSMul.{u_2, max u_2 u_3, max u_2 u_3} I Top.top.{max u_2 u_3};
+    ∀ (H : TensorProduct.{u_1, u_2, u_3} R (↥(RingHom.ker.{u_2, u_1, max u_1 u_2} ε)) P → Prop),
+      H 0 →
+        (∀ (x y : TensorProduct.{u_1, u_2, u_3} R (↥(RingHom.ker.{u_2, u_1, max u_1 u_2} ε)) P),
+            H x → H y → H (HAdd.hAdd.{max u_2 u_3, max u_2 u_3, max u_2 u_3} x y)) →
+          (∀ (k : ↥(RingHom.ker.{u_2, u_1, max u_1 u_2} ε)) (q : ↥Q), H (TensorProduct.tmul.{u_1, u_2, u_3} R k ↑q)) →
+            (∀ (k : ↥(RingHom.ker.{u_2, u_1, max u_1 u_2} ε)) (x : P),
+                Membership.mem.{u_2, u_2} I ↑k → H (TensorProduct.tmul.{u_1, u_2, u_3} R k x)) →
+              ∀ (y : TensorProduct.{u_1, u_2, u_3} R (↥(RingHom.ker.{u_2, u_1, max u_1 u_2} ε)) P),
+                Membership.mem.{max u_2 u_3, max u_2 u_3} QS
+                    ((VasiuICM.splitRingReductionTensorKernelInclusion.{u_1, u_2, u_3} R S i ε h P) y) →
+                  H y
+'VasiuICM.splitRingRelativeHodge_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 70.6ms
+	import 1.19s
+	initialization 31.1ms
+	interpretation 137ms
+	linting 0.535ms
+	parsing 0.112ms
+	typeclass inference 0.721ms

@@ -1,0 +1,10 @@
+import RequestProject.Reuse.WittCharPFullFrobeniusStrictFrame
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullKernelFrobenius_mem
+#print axioms VasiuICM.wittCharPFullKernelFrobenius_mem
+#check @VasiuICM.wittCharPFullKernelFrobenius
+#print axioms VasiuICM.wittCharPFullKernelFrobenius
+#check @VasiuICM.wittCharPFullKernelFrobenius_coe
+#print axioms VasiuICM.wittCharPFullKernelFrobenius_coe
+#check @VasiuICM.wittCharPFullKernelFrobenius_divided
+#print axioms VasiuICM.wittCharPFullKernelFrobenius_divided

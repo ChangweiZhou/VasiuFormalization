@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPCompatibleRelativeHodgeNormalized
+set_option pp.universes true
+#check @VasiuICM.wittCharPCompatibleRelativeHodgeMapNormalized
+#print axioms VasiuICM.wittCharPCompatibleRelativeHodgeMapNormalized
+#check @VasiuICM.wittCharPCompatibleRelativeHodgeMapNormalized_coe
+#print axioms VasiuICM.wittCharPCompatibleRelativeHodgeMapNormalized_coe
+#check @VasiuICM.wittCharPCompatibleRelativeDifferentialNormalized_square
+#print axioms VasiuICM.wittCharPCompatibleRelativeDifferentialNormalized_square

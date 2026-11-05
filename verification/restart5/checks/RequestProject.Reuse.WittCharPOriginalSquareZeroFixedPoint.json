@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPOriginalSquareZeroFixedPoint",
+  "start_utc": "2026-11-05T02:45:02.268217+00:00",
+  "source_sha256": "bfa622175fa4850d2fd632cedbf16c715273b10474373b79032a26749bbd77e7",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalSquareZeroFixedPoint.olean",
+    "RequestProject/Reuse/WittCharPOriginalSquareZeroFixedPoint.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPOriginalCanonicalRelativeKernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCanonicalRelativeKernel.olean",
+        "bytes": 771920,
+        "sha256": "d3067ad368c82c4ddf9d238e4bfb4fdacacff32577249b4152103fb28979bf07"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPNonsplitRelativeFixedPoint": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPNonsplitRelativeFixedPoint.olean",
+        "bytes": 488728,
+        "sha256": "8e5f80dfd3ca8b5ea385ad68a25a3048dd02b583984b43367b85bacd0854d7bb"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T02:45:09.201800+00:00",
+  "log_sha256": "3ae4a1a1fdc565f0ffdba76f90f9251b0147d2dadc22f1844895750c8549e4ec",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalSquareZeroFixedPoint.olean",
+      "bytes": 290400,
+      "sha256": "f9967d00bbbebcc04c57128f4d640a2f8d5029fbda17e50e1ee33458b5f8f775"
+    }
+  ]
+}

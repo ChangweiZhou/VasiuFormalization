@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T11:44:17.039784+00:00",
+  "status": "checked-local; nested enlarged Hodge flattening; post-publication cutoff",
+  "parent_milestone": 1827,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.RingHomTensorEnlargedHodgeFlatten"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RingHomTensorEnlargedHodgeFlatten.lean",
+      "original_sha256": "13a205536912a13aae08467b9ca280e44d0ca01efe81c0517173c94a17326e88"
+    },
+    {
+      "path": "verification/restart5/M1828_NESTED_ENLARGED_HODGE_FLATTENING_REVIEW.json",
+      "original_sha256": "edd9b1a223c9295ba2edc9227f35f18f4f7c94223ad3a0fb7e2785b0e3964b26"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1828.md",
+      "original_sha256": "47d74e33940e8f35d3539eb0e0a94176e293f3d987ed9f29e00a898ceaf981e5"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomTensorEnlargedHodgeFlatten.json",
+      "original_sha256": "a94d21ea1df176c46e4dec5a824e844ef3f8290bd50af508504ed582a4cd160b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomTensorEnlargedHodgeFlatten.log",
+      "original_sha256": "b006d65faae5e858ae6417553bc6d89fe70f1f22807ddb6d116d3886c618ee1c"
+    },
+    {
+      "path": "verification/restart5/checks/m1828-flatten-consumer-20261105T114128Z.json",
+      "original_sha256": "37ff4a9e13d107c03e0a471a5c2a62a8e11100609704845aab3e1c207e6ab0aa"
+    },
+    {
+      "path": "verification/restart5/checks/m1828-flatten-consumer-20261105T114128Z.log",
+      "original_sha256": "0409987143b6478524797c37495bc6ce90153aae6f85e4f3a785f2b28c0ab7b7"
+    },
+    {
+      "path": "verification/restart5/checks/m1828-flatten-independent-20261105T114126Z.json",
+      "original_sha256": "b0751093bf37621a05c5e69376ed71eba1e06b1fc2a152debc2c70419d7a33b6"
+    },
+    {
+      "path": "verification/restart5/checks/m1828-flatten-independent-20261105T114126Z.log",
+      "original_sha256": "c69c9f47b831a582cad02f9c9daf20a86ac7bbbad5805e541cbf95d29bef4940"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomTensorEnlargedHodgeFlattenIndependent.lean",
+      "original_sha256": "cb3fbef7f4394cd344085af5e3dd9cffac6280a63b10868970dcb664f23eaf5b"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomTensorEnlargedHodgeFlattenOriginalTypeConsumer.lean",
+      "original_sha256": "6bbd3f421699d293e34c53aceff4a343ef4bf571775bd1a92bb8640877ba6019"
+    }
+  ]
+}

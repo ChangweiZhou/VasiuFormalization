@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T10:29:29.373026+00:00",
+  "status": "checked-local; TwistedVerschiebungStepNaturality; post-publication cutoff",
+  "parent_milestone": 1800,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.RingHomTensorFiniteProjective",
+    "RequestProject.Reuse.WittCharPFrobeniusBaseChangeWindow"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RingHomTensorFiniteProjective.lean",
+      "original_sha256": "72ac73c9b6e9cbf95fad74362d717726e2587f3c3c43ba4da791e2d0b304c280"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPFrobeniusBaseChangeWindow.lean",
+      "original_sha256": "ef5b5c8733d90e263f63e7341c5fafcc11387dab49162d82afc5b20ca79a9793"
+    },
+    {
+      "path": "verification/restart5/M1801_ACTUAL_FROBENIUS_TARGET_WINDOW_REVIEW.json",
+      "original_sha256": "07c7e7937f9b6d092a0008bf9724198e0ae17b667836969afa1c283445663b47"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1801.md",
+      "original_sha256": "d5ca66e007d257dedd958fa0b0976812ca7f6529a98568df69eb246e4cb12e14"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomTensorFiniteProjective.json",
+      "original_sha256": "4b244c34fa4800a3a72213c4a47963cbde9271c0b5feedbb0ffcb230a8239f3a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomTensorFiniteProjective.log",
+      "original_sha256": "b167997187de16821a26ecf3502aaa618942176e97db69daa22ac65da7096f84"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFrobeniusBaseChangeWindow.json",
+      "original_sha256": "b5c91ed7fd8f2dd9f3223bb0d7dc493916c47701385c40ab1bf9f67fd882271c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFrobeniusBaseChangeWindow.log",
+      "original_sha256": "ce2efda76de4f076334e2bdf75729e1a7e0f620f6881e08b068290f2b6b8a86f"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-window-consumer-20261105T102738Z.json",
+      "original_sha256": "e22dc41b0ef7fe1f53a0c13c5a6d445b378d50a09244c130c1e530f9403ee8a4"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-window-consumer-20261105T102738Z.log",
+      "original_sha256": "b49e861a8f3deea0b2905693471354942ea0a03354bb7a8ebee05da4dac2b654"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-window-independent-20261105T102732Z.json",
+      "original_sha256": "8160dee9e016c2ab7d00732d1f1deb4e1136559caa96dd0e6a5058c49cf2a091"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-window-independent-20261105T102732Z.log",
+      "original_sha256": "3583a8011061d3f645f66ba8677a32e43c6e783994d81c5608e1057319c44f92"
+    },
+    {
+      "path": "verification/restart5/checks/tensor-finite-projective-consumer-20261105T102545Z.json",
+      "original_sha256": "c7d7ded5e9b83f3e4a4d2a5fdb7376731a9c2e6c037100a4a423f4e060f3b72a"
+    },
+    {
+      "path": "verification/restart5/checks/tensor-finite-projective-consumer-20261105T102545Z.log",
+      "original_sha256": "f900a510336e507970eec0be4b33b58325137eacb7eb282368de99343dc73e90"
+    },
+    {
+      "path": "verification/restart5/checks/tensor-finite-projective-independent-20261105T102543Z.json",
+      "original_sha256": "7188f6f55f7862cb2bf0f1a6d6ade37939e2f0f44990d2b04031f84ea15cc94b"
+    },
+    {
+      "path": "verification/restart5/checks/tensor-finite-projective-independent-20261105T102543Z.log",
+      "original_sha256": "4cf7b89b2b5b285aaf235fcbf38bd8323e71937d6dcfc2a11d81521c8f58edf9"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomTensorFiniteProjectiveIndependent.lean",
+      "original_sha256": "225c55d75a38a52b1909c1386807eb031d97d529dff59f31057e9884b18dcbdf"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomTensorFiniteProjectiveOriginalTypeConsumer.lean",
+      "original_sha256": "e17c9fa84bec7c73b974bff724ef34c9084e070939bd625547910cc602cd3bf2"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFrobeniusBaseChangeWindowIndependent.lean",
+      "original_sha256": "073c861d6262db717e3ead497f7c4777fd8dd18983fda725a764d8b5a5d76245"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFrobeniusBaseChangeWindowOriginalTypeConsumer.lean",
+      "original_sha256": "11de99ab9dcb78e1b68c8ddf6c8d2e348ed3e5a0514ed71c9e32af1ef50aa64a"
+    }
+  ]
+}

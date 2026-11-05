@@ -1,0 +1,3 @@
+# M1713 — Actual relative additive differential
+
+The actual canonical D-minus-inclusion on the literal relative Hodge preimage lands in the finite-support relative tensor image, using canonical kernel stability and kernel-image comparison. The injective ambient realization constructs the unique additive lift, with literal differential readback. Nilpotence of the actual coefficient-map kernel makes this relative AddMonoidHom injective. No coordinates, splitting, range-preservation premise or supplied relative operator. Seven declarations across three modules, nine gates and independent review pass. Relative cokernel functor/exactness and formal-group representability remain separate. Private beyond M1686.

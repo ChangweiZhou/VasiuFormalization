@@ -1,0 +1,48 @@
+import took 1.53s
+typeclass inference of AddCommGroup took 246ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 130ms
+type checking took 169ms
+elaboration took 294ms
+typeclass inference of AddZeroClass took 322ms
+typeclass inference of AddZeroClass took 202ms
+typeclass inference of AddZeroClass took 317ms
+typeclass inference of AddZeroClass took 227ms
+typeclass inference of AddCommGroup took 236ms
+typeclass inference of AddCommGroup took 146ms
+typeclass inference of AddCommGroup took 299ms
+typeclass inference of AddCommGroup took 204ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 115ms
+type checking took 459ms
+elaboration took 456ms
+typeclass inference of Add took 431ms
+typeclass inference of Add took 287ms
+typeclass inference of AddZeroClass took 171ms
+typeclass inference of AddZeroClass took 254ms
+typeclass inference of AddZeroClass took 261ms
+typeclass inference of AddZeroClass took 347ms
+typeclass inference of AddCommGroup took 165ms
+typeclass inference of AddCommGroup took 240ms
+typeclass inference of AddCommGroup took 205ms
+typeclass inference of AddCommGroup took 295ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 137ms
+type checking took 568ms
+elaboration took 459ms
+cumulative profiling times:
+	attribute application 0.137ms
+	compilation (IR) 1.9ms
+	compilation (LCNF base) 5.86ms
+	compilation (LCNF mono) 0.429ms
+	elaboration 1.82s
+	fix level params 5.93ms
+	import 1.53s
+	initialization 29.1ms
+	instantiate metavars 0.624ms
+	interpretation 291ms
+	let-to-have transformation 0.308ms
+	linting 14ms
+	parsing 11ms
+	process pre-definitions 31.7ms
+	share common exprs 19.1ms
+	tactic execution 560ms
+	type checking 1.54s
+	typeclass inference 10.3s

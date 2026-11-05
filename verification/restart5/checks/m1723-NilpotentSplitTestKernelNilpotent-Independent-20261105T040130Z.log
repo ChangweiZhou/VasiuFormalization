@@ -1,0 +1,57 @@
+import took 1.19s
+VasiuNilpotentSplitTest.map_kernel_le_augmentation.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (N' : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} N']
+  [inst_6 : Module.{u_1, u_3} A N'] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A N' N']
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A N' N']
+  (φ : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) N N'),
+  LE.le.{max u_1 u_2}
+    (RingHom.ker.{max u_1 u_2, max u_1 u_3, max (max u_1 u_2) u_3}
+      (VasiuNilpotentSplitTest.map.{u_1, u_2, u_3} A N N' φ))
+    (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A N))
+'VasiuNilpotentSplitTest.map_kernel_le_augmentation' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.map_kernel_pow_eq_bot.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (N' : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} N']
+  [inst_6 : Module.{u_1, u_3} A N'] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A N' N']
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A N' N']
+  (φ : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) N N') (d : Nat),
+  Eq.{max (u_1 + 1) (u_2 + 1)}
+      (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+        (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A N)) d)
+      Bot.bot.{max u_1 u_2} →
+    Eq.{max (u_1 + 1) (u_2 + 1)}
+      (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+        (RingHom.ker.{max u_1 u_2, max u_1 u_3, max (max u_1 u_2) u_3}
+          (VasiuNilpotentSplitTest.map.{u_1, u_2, u_3} A N N' φ))
+        d)
+      Bot.bot.{max u_1 u_2}
+'VasiuNilpotentSplitTest.map_kernel_pow_eq_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuNilpotentSplitTest.kernel_augmentation_pow_eq_bot.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (N' : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} N']
+  [inst_6 : Module.{u_1, u_3} A N'] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A N' N']
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A N' N']
+  (φ : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) N N') (d : Nat),
+  Eq.{max (u_1 + 1) (u_2 + 1)}
+      (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+        (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A N)) d)
+      Bot.bot.{max u_1 u_2} →
+    Eq.{max (u_1 + 1) (u_2 + 1)}
+      (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+        (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A
+            ↥(VasiuNilpotentSplitTest.kernelAlgebra.{u_1, u_2, u_3} A N N' φ)))
+        d)
+      Bot.bot.{max u_1 u_2}
+'VasiuNilpotentSplitTest.kernel_augmentation_pow_eq_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 142ms
+	import 1.19s
+	initialization 31.1ms
+	interpretation 136ms
+	linting 0.979ms
+	parsing 0.278ms

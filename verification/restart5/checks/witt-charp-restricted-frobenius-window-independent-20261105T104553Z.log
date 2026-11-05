@@ -1,0 +1,123 @@
+import took 1.57s
+VasiuICM.wittCharPRestrictedFrobeniusWindow.{u_1, u_2,
+  u_3} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [inst_2 : CharP.{u_1} A p] →
+          (k : Type u_2) →
+            [inst_3 : Field.{u_2} k] →
+              [inst_4 : CharP.{u_2} k p] →
+                [inst_5 : PerfectRing.{u_2} k p] →
+                  (ρ : RingHom.{u_1, u_2} A k) →
+                    (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) →
+                      (n : Nat) →
+                        (hn :
+                            Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n)
+                              Bot.bot.{u_1}) →
+                          VasiuICM.WeakFrameWindow.{u_1, max u_1 u_3}
+                              (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                              (RingHom.ker.{u_1, u_1, u_1}
+                                (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+                              (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+                              (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) →
+                            VasiuICM.WeakFrameWindow.{u_1, max u_1 u_3}
+                              (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                              (RingHom.ker.{u_1, u_1, u_1}
+                                (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+                              (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+                              (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+'VasiuICM.wittCharPRestrictedFrobeniusWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 783ms
+VasiuICM.wittCharPRestrictedFrobeniusWindow_carrier.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (X :
+    VasiuICM.WeakFrameWindow.{u_1, max u_1 u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn)),
+  Eq.{max (u_1 + 2) (u_3 + 2)}
+    (VasiuICM.WeakFrameWindow.carrier.{u_1, max u_1 u_3}
+      (VasiuICM.wittCharPRestrictedFrobeniusWindow.{u_1, u_2, u_3} p A k ρ hρ n hn X))
+    (VasiuICM.ringHomTensorCarrier.{u_1, u_1, max u_1 u_3}
+      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, max u_1 u_3} X))
+'VasiuICM.wittCharPRestrictedFrobeniusWindow_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 780ms
+VasiuICM.wittCharPRestrictedFrobeniusWindow_hodge.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (X :
+    VasiuICM.WeakFrameWindow.{u_1, max u_1 u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn)),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    (VasiuICM.WeakFrameWindow.hodge.{u_1, max u_1 u_3}
+      (VasiuICM.wittCharPRestrictedFrobeniusWindow.{u_1, u_2, u_3} p A k ρ hρ n hn X))
+    (LinearMap.range.{u_1, u_1, max u_1 u_3, max u_1 u_3}
+        (VasiuICM.ringHomTensorMap.{u_1, u_1, max u_1 u_3, max u_1 u_3}
+          (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+          (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+          (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+          (↥(VasiuICM.WeakFrameWindow.hodge.{u_1, max u_1 u_3} X))
+          (VasiuICM.WeakFrameWindow.carrier.{u_1, max u_1 u_3} X)
+          (Submodule.subtype.{u_1, max u_1 u_3} (VasiuICM.WeakFrameWindow.hodge.{u_1, max u_1 u_3} X))) ⊔
+      HSMul.hSMul.{u_1, max u_1 u_3, max u_1 u_3}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{max u_1 u_3})
+'VasiuICM.wittCharPRestrictedFrobeniusWindow_hodge' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 815ms
+VasiuICM.wittCharPRestrictedFrobeniusWindow_frobenius.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (X :
+    VasiuICM.WeakFrameWindow.{u_1, max u_1 u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn)),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    (VasiuICM.WeakFrameWindow.frobenius.{u_1, max u_1 u_3}
+      (VasiuICM.wittCharPRestrictedFrobeniusWindow.{u_1, u_2, u_3} p A k ρ hρ n hn X))
+    (VasiuICM.wittCharPOriginalRestrictedFrobeniusOperators.{u_1, u_2, max u_1 u_3} p A k ρ hρ n hn
+        (VasiuICM.WeakFrameWindow.carrier.{u_1, max u_1 u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, max u_1 u_3} X) ⋯
+        (VasiuICM.WeakFrameWindow.divided.{u_1, max u_1 u_3} X)
+        (VasiuICM.WeakFrameWindow.frobenius.{u_1, max u_1 u_3} X) ⋯ ⋯ ⋯).1
+'VasiuICM.wittCharPRestrictedFrobeniusWindow_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 783ms
+VasiuICM.wittCharPRestrictedFrobeniusWindow_divided.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (X :
+    VasiuICM.WeakFrameWindow.{u_1, max u_1 u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn)),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    (VasiuICM.WeakFrameWindow.divided.{u_1, max u_1 u_3}
+      (VasiuICM.wittCharPRestrictedFrobeniusWindow.{u_1, u_2, u_3} p A k ρ hρ n hn X))
+    (VasiuICM.wittCharPOriginalRestrictedFrobeniusOperators.{u_1, u_2, max u_1 u_3} p A k ρ hρ n hn
+        (VasiuICM.WeakFrameWindow.carrier.{u_1, max u_1 u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, max u_1 u_3} X) ⋯
+        (VasiuICM.WeakFrameWindow.divided.{u_1, max u_1 u_3} X)
+        (VasiuICM.WeakFrameWindow.frobenius.{u_1, max u_1 u_3} X) ⋯ ⋯ ⋯).2
+'VasiuICM.wittCharPRestrictedFrobeniusWindow_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 773ms
+cumulative profiling times:
+	elaboration 3.94s
+	import 1.57s
+	initialization 28.6ms
+	interpretation 198ms
+	linting 1.72ms
+	parsing 0.504ms
+	typeclass inference 1.21ms

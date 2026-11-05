@@ -1,0 +1,14 @@
+import RequestProject.Reuse.NilpotentSplitTestExactKernelIso
+set_option pp.universes true
+#check @VasiuNilpotentSplitTest.exactKernelRestriction
+#print axioms VasiuNilpotentSplitTest.exactKernelRestriction
+#check @VasiuNilpotentSplitTest.exactKernelRestriction_bijective
+#print axioms VasiuNilpotentSplitTest.exactKernelRestriction_bijective
+#check @VasiuNilpotentSplitTest.exactKernelInverse
+#print axioms VasiuNilpotentSplitTest.exactKernelInverse
+#check @VasiuNilpotentSplitTest.exactKernelInverse_left
+#print axioms VasiuNilpotentSplitTest.exactKernelInverse_left
+#check @VasiuNilpotentSplitTest.exactKernelInverse_right
+#print axioms VasiuNilpotentSplitTest.exactKernelInverse_right
+#check @VasiuNilpotentSplitTest.subtype_comp_exactKernelRestriction
+#print axioms VasiuNilpotentSplitTest.subtype_comp_exactKernelRestriction

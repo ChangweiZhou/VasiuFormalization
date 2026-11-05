@@ -1,0 +1,131 @@
+{
+  "created_at_utc": "2026-11-05T07:44:07.489509+00:00",
+  "status": "checked-local; actual full Witt finite/projective quotient; post-publication cutoff",
+  "parent_milestone": 1757,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPFullCoefficientFiniteProjective",
+    "RequestProject.Reuse.SemilinearResidueQuotientEquiv",
+    "RequestProject.Reuse.WittCharPFullCoefficientQuotient"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/SemilinearResidueQuotientEquiv.lean",
+      "original_sha256": "707410468e8e15ae146e3a5af24ce636e68004e1a4d9104ff45f02b086964327"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPFullCoefficientFiniteProjective.lean",
+      "original_sha256": "e831ac8f40eb5d53d944e355f6ef36fd5b6052d0337e3eebed3d7920b5aa868d"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPFullCoefficientQuotient.lean",
+      "original_sha256": "81b41a389043334384d0c42467a0aa3fdb272f158d6bdf18c11d2891f95797a7"
+    },
+    {
+      "path": "verification/restart5/M1758_ACTUAL_FULL_WITT_FINITE_PROJECTIVE_QUOTIENT_REVIEW.json",
+      "original_sha256": "270252e6609554c2d731e8f74581f81c66960f37307bf4e6567173c0f90625d0"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1758.md",
+      "original_sha256": "22a0ef2d0048a4dc3db10410fd793826d85b6e974bd481362875872a0487f43e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.SemilinearResidueQuotientEquiv.json",
+      "original_sha256": "86143871ab94f0505bc0da0071d1020296002fe84c83ea2fc4351e213be27cfc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.SemilinearResidueQuotientEquiv.log",
+      "original_sha256": "602ca960ebfd509ba4ce7e18feeb65debb33f43735a63fd424cb247f7b2ee154"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullCoefficientFiniteProjective.json",
+      "original_sha256": "2b88c25cc7adc0033a2368e60dfe058d9a47939a8ded09cdbb8fef1b4a07b4ca"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullCoefficientFiniteProjective.log",
+      "original_sha256": "dd7bf2fd4467bcfd094fc5e9eccf59c3d29623e212cb386de9fdd7ea3f272872"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullCoefficientQuotient.json",
+      "original_sha256": "7f72e33be5c1e5506927c48124f7b4ee72bae16c179b6a1d8ae603565dff465e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullCoefficientQuotient.log",
+      "original_sha256": "f690d5bcef599e02265f56a7e18eb2eea8158519cde7db587ce37757669ef3df"
+    },
+    {
+      "path": "verification/restart5/checks/m1758-SemilinearResidueQuotientEquiv-Independent-20261105T074256Z.json",
+      "original_sha256": "6ef58a5ea820c68a0bb360f2210a1c4765f3e484262652aadcf24e36ea11925d"
+    },
+    {
+      "path": "verification/restart5/checks/m1758-SemilinearResidueQuotientEquiv-Independent-20261105T074256Z.log",
+      "original_sha256": "163bcf2faabe67a8936e6df8c4ee7097b01362ae7bbddddc9aadff2e1835a361"
+    },
+    {
+      "path": "verification/restart5/checks/m1758-SemilinearResidueQuotientEquiv-OriginalTypeConsumer-20261105T074257Z.json",
+      "original_sha256": "00313f60138e781d810640b64aed03d9db051ced4aa19210d98d0172fa702bba"
+    },
+    {
+      "path": "verification/restart5/checks/m1758-SemilinearResidueQuotientEquiv-OriginalTypeConsumer-20261105T074257Z.log",
+      "original_sha256": "4f4c0c23bb2d691a86b1a969082d0c9e3987f1cd257640486356baaf69a5d041"
+    },
+    {
+      "path": "verification/restart5/checks/m1758-WittCharPFullCoefficientFiniteProjective-Independent-20261105T074251Z.json",
+      "original_sha256": "547347d71e26df3eb9416b90675b8ddbbfa9dfc2e306bcfdee013850993bd403"
+    },
+    {
+      "path": "verification/restart5/checks/m1758-WittCharPFullCoefficientFiniteProjective-Independent-20261105T074251Z.log",
+      "original_sha256": "ddd0d455ce72053c4461fb87776aa0f173ade08dbe28f621eb196cbcad44aace"
+    },
+    {
+      "path": "verification/restart5/checks/m1758-WittCharPFullCoefficientFiniteProjective-OriginalTypeConsumer-20261105T074254Z.json",
+      "original_sha256": "db6f1c1b8af90c07054cf2e1d647585cbdd1e3955889e2f351ed7bcc9cde66e7"
+    },
+    {
+      "path": "verification/restart5/checks/m1758-WittCharPFullCoefficientFiniteProjective-OriginalTypeConsumer-20261105T074254Z.log",
+      "original_sha256": "3bb21dec265f75b800a28766e1b368925c141f5a41ffd1db522dd91b5de634a9"
+    },
+    {
+      "path": "verification/restart5/checks/m1758-WittCharPFullCoefficientQuotient-Independent-20261105T074259Z.json",
+      "original_sha256": "4fed908c2d41c6933ec10acec05672e2d2c26ae841d88e3cdddfc4f5fc1181e4"
+    },
+    {
+      "path": "verification/restart5/checks/m1758-WittCharPFullCoefficientQuotient-Independent-20261105T074259Z.log",
+      "original_sha256": "14756a10092c8283ff11d36d45694c137971bd40e7fc7ce598c3b34a00ffb173"
+    },
+    {
+      "path": "verification/restart5/checks/m1758-WittCharPFullCoefficientQuotient-OriginalTypeConsumer-20261105T074302Z.json",
+      "original_sha256": "88dde0e9b779959ac9ee48504a6415a558530adcca76e906a93afda8e1f0362e"
+    },
+    {
+      "path": "verification/restart5/checks/m1758-WittCharPFullCoefficientQuotient-OriginalTypeConsumer-20261105T074302Z.log",
+      "original_sha256": "1b3fc66717fb4cf4ae33e4e2e12f94d4de9f39fe9757c1927253d675337ba3d1"
+    },
+    {
+      "path": "verification/restart5/probes/SemilinearResidueQuotientEquivIndependent.lean",
+      "original_sha256": "f548f336f67cf74c973e472fede679d8f327bb731c68c1714382bee3deb9ecb1"
+    },
+    {
+      "path": "verification/restart5/probes/SemilinearResidueQuotientEquivOriginalTypeConsumer.lean",
+      "original_sha256": "1910b3e29b83e1566053a77c417b8873bb5942a36c6cf64ac19ff5d63121ac24"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullCoefficientFiniteProjectiveIndependent.lean",
+      "original_sha256": "2e0ac9833ca151a2e481954e77d8f7612606b18cfe780f8ac27933d9faf52fc5"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullCoefficientFiniteProjectiveOriginalTypeConsumer.lean",
+      "original_sha256": "37c59b029d62327122f6923e4c4e332128e08c6f805a4d1f8fbdfb8c3725bad8"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullCoefficientQuotientIndependent.lean",
+      "original_sha256": "ced10a31c25a1f0ba0bca920c218646849e21a226da00f6d7615282c954fc5e4"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullCoefficientQuotientOriginalTypeConsumer.lean",
+      "original_sha256": "b52cb6f45ecc9eea9a6ba7065537cf108bbaa93f334a875dea2eac7e5200a3f3"
+    }
+  ]
+}

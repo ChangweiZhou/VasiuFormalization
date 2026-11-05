@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T01:21:06.204956+00:00",
+  "status": "checked-local; restricted relative kernel linear comparison; post-publication cutoff",
+  "parent_milestone": 1694,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPRestrictedRelativeKernelLinear"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPRestrictedRelativeKernelLinear.lean",
+      "original_sha256": "24caf55a3673883a87a73f663738a520dc81698f743838c282f7515cf96c3594"
+    },
+    {
+      "path": "verification/restart5/M1695_RESTRICTED_RELATIVE_LINEAR_REVIEW.json",
+      "original_sha256": "f487563f09a9ad2b2192e57e8b78ddf3200b48c18e6520f6c4fae844b89387f5"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1695.md",
+      "original_sha256": "92abd523396b0fac1c024860987955d26dea9206b93fcc0b04570a5116b0ab72"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedRelativeKernelLinear.json",
+      "original_sha256": "8359971f5519dd8c321e4bcdf00e622b2c076e37eb756a5db92dd494263f4ae0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedRelativeKernelLinear.log",
+      "original_sha256": "a89ec971df49c3abd9b8d6a80ad347c4d8e47c2f252c66e5cc69279bf4a8d3f1"
+    },
+    {
+      "path": "verification/restart5/checks/relative-kernel-linear-consumer-20261105T011940Z.json",
+      "original_sha256": "cdfe0d698d2ae1f713d0c2a61c3cb542fd937354f2e7c947be966764c3e3c01d"
+    },
+    {
+      "path": "verification/restart5/checks/relative-kernel-linear-consumer-20261105T011940Z.log",
+      "original_sha256": "ab74111009694066a6db74681e60115fdaaeaf4ec2e9f5a6d08d5a708e3ffa18"
+    },
+    {
+      "path": "verification/restart5/checks/relative-kernel-linear-independent-20261105T011938Z.json",
+      "original_sha256": "a4d31800c8e6ab1ae801b6d465d0bcb842ba4daf422d7bc615b73e208d8df8c2"
+    },
+    {
+      "path": "verification/restart5/checks/relative-kernel-linear-independent-20261105T011938Z.log",
+      "original_sha256": "5e1f0c4d34bc8ebbe391a9df1a803e8990b7943ed41b886f22c2de993996ff76"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedRelativeKernelLinearIndependent.lean",
+      "original_sha256": "008fc21ee790c58c146def45129f4e4d77f6c7379f32a90de90ab6e68ad175e3"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedRelativeKernelLinearOriginalTypeConsumer.lean",
+      "original_sha256": "50642982411e1124997c3570f74ddf42e7b29770ed3e85c536fac6999de93795"
+    }
+  ]
+}

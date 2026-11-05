@@ -1,0 +1,114 @@
+import took 1.35s
+VasiuICM.wittCharPFullCoefficientReduction.{u_1, u_2,
+  u_3} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [inst_2 : CharP.{u_1} A p] →
+          (k : Type u_2) →
+            [inst_3 : Field.{u_2} k] →
+              [inst_4 : CharP.{u_2} k p] →
+                [inst_5 : PerfectRing.{u_2} k p] →
+                  (ρ : RingHom.{u_1, u_2} A k) →
+                    (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) →
+                      (n : Nat) →
+                        (hn :
+                            Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n)
+                              Bot.bot.{u_1}) →
+                          (P : Type u_3) →
+                            [inst_6 : AddCommGroup.{u_3} P] →
+                              [inst_7 :
+                                  Module.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                                    P] →
+                                (Q :
+                                    Submodule.{u_1, u_3}
+                                      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P) →
+                                  (hIP :
+                                      LE.le.{u_3}
+                                        (HSMul.hSMul.{u_1, u_3, u_3}
+                                          (RingHom.ker.{u_1, u_1, u_1}
+                                            (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+                                          Top.top.{u_3})
+                                        Q) →
+                                    LinearMap.{u_1, u_1, max u_3 u_1, u_3} WittVector.constantCoeff.{u_1}
+                                      (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_3}
+                                        (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                                        (WittVector.{u_1} p A)
+                                        (VasiuICM.wittCharPFullCoefficientInclusion.{u_1, u_2} p A k ρ hρ n hn) P)
+                                      (HasQuotient.Quotient.{u_3, u_3} P Q)
+'VasiuICM.wittCharPFullCoefficientReduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 451ms
+VasiuICM.wittCharPFullCoefficientReduction_tmul.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (P : Type u_3)
+  [inst_6 : AddCommGroup.{u_3} P]
+  [inst_7 : Module.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_3}
+      (HSMul.hSMul.{u_1, u_3, u_3}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_3})
+      Q)
+  (w : WittVector.{u_1} p A) (x : P),
+  Eq.{u_3 + 1}
+    ((VasiuICM.wittCharPFullCoefficientReduction.{u_1, u_2, u_3} p A k ρ hρ n hn P Q hIP)
+      (VasiuICM.ringHomTensorTmul.{u_1, u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (WittVector.{u_1} p A) (VasiuICM.wittCharPFullCoefficientInclusion.{u_1, u_2} p A k ρ hρ n hn) P w x))
+    (HSMul.hSMul.{u_1, u_3, u_3} (WittVector.constantCoeff.{u_1} w) ((Submodule.mkQ.{u_1, u_3} Q) x))
+'VasiuICM.wittCharPFullCoefficientReduction_tmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 437ms
+VasiuICM.wittCharPFullCoefficientReduction_surjective.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (P : Type u_3)
+  [inst_6 : AddCommGroup.{u_3} P]
+  [inst_7 : Module.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_3}
+      (HSMul.hSMul.{u_1, u_3, u_3}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_3})
+      Q),
+  Function.Surjective.{max (u_1 + 1) (u_3 + 1), u_3 + 1}
+    ⇑(VasiuICM.wittCharPFullCoefficientReduction.{u_1, u_2, u_3} p A k ρ hρ n hn P Q hIP)
+'VasiuICM.wittCharPFullCoefficientReduction_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 436ms
+VasiuICM.wittCharPFullCoefficientReduction_kernel.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (P : Type u_3)
+  [inst_6 : AddCommGroup.{u_3} P]
+  [inst_7 : Module.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_3}
+      (HSMul.hSMul.{u_1, u_3, u_3}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_3})
+      Q),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    (LinearMap.range.{u_1, u_1, max u_1 u_3, max u_1 u_3}
+        (VasiuICM.ringHomTensorMap.{u_1, u_1, u_3, u_3}
+          (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) (WittVector.{u_1} p A)
+          (VasiuICM.wittCharPFullCoefficientInclusion.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P
+          (Submodule.subtype.{u_1, u_3} Q)) ⊔
+      HSMul.hSMul.{u_1, max u_1 u_3, max u_1 u_3} (RingHom.ker.{u_1, u_1, u_1} WittVector.constantCoeff.{u_1})
+        Top.top.{max u_1 u_3})
+    (LinearMap.ker.{u_1, u_1, max u_1 u_3, u_3}
+      (VasiuICM.wittCharPFullCoefficientReduction.{u_1, u_2, u_3} p A k ρ hρ n hn P Q hIP))
+'VasiuICM.wittCharPFullCoefficientReduction_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 453ms
+cumulative profiling times:
+	elaboration 1.78s
+	import 1.35s
+	initialization 30.1ms
+	interpretation 159ms
+	linting 1.55ms
+	parsing 0.401ms
+	typeclass inference 0.865ms

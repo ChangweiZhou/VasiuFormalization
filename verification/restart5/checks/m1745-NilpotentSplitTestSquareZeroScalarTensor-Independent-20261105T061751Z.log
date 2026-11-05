@@ -1,0 +1,27 @@
+import took 1.17s
+VasiuNilpotentSplitTest.squareZeroScalarTensor_apply.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (X : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} X]
+  [inst_2 : Module.{u_1, u_2} A X] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A X X]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A X X]
+  (h2 :
+    Eq.{(max u_1 u_2) + 1}
+      (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+        (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2} (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A X)) 2)
+      Bot.bot.{max u_1 u_2})
+  (V : Type u_3) [inst_5 : AddCommGroup.{u_3} V] [inst_6 : Module.{u_1, u_3} A V] (a : A)
+  (z : TensorProduct.{u_1, u_2, u_3} A X V),
+  Eq.{max (u_3 + 1) (u_2 + 1)}
+    ((TensorProduct.map.{u_1, u_1, u_2, u_3, u_2, u_3}
+        (LinearMap.mk.{u_1, u_1, u_2, u_2}
+          (AddHom.mk.{u_2, u_2} ⇑(VasiuNilpotentSplitTest.squareZeroScalarMap.{u_1, u_2} A X h2 a) ⋯) ⋯)
+        LinearMap.id.{u_1, u_3})
+      z)
+    (HSMul.hSMul.{u_1, max u_3 u_2, max u_3 u_2} a z)
+'VasiuNilpotentSplitTest.squareZeroScalarTensor_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 67.2ms
+	import 1.17s
+	initialization 29.2ms
+	interpretation 120ms
+	linting 0.552ms
+	parsing 0.109ms

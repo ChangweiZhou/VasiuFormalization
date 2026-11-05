@@ -1,0 +1,57 @@
+import took 1.25s
+VasiuICM.verschiebungLinearization_unique.{u_1,
+  u_2} : ∀ (W : Type u_1) [inst : CommRing.{u_1} W] (σ : RingHom.{u_1, u_1} W W) (P : Type u_2)
+  [inst_1 : AddCommGroup.{u_2} P] [inst_2 : Module.{u_1, u_2} W P] (Q : Submodule.{u_1, u_2} W P)
+  (D : LinearMap.{u_1, u_1, u_2, u_2} σ (↥Q) P),
+  Eq.{u_2 + 1} (Submodule.span.{u_1, u_2} W (Set.range.{u_2, u_2 + 1} ⇑D)) Top.top.{u_2} →
+    ∀
+      (V₁ V₂ :
+        LinearMap.{u_1, u_1, u_2, max u_2 u_1} (RingHom.id.{u_1} W) P
+          (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} W W σ P)),
+      (∀ (q : ↥Q), Eq.{max (u_2 + 1) (u_1 + 1)} (V₁ (D q)) (VasiuICM.ringHomTensorTmul.{u_1, u_1, u_2} W W σ P 1 ↑q)) →
+        (∀ (q : ↥Q),
+            Eq.{max (u_2 + 1) (u_1 + 1)} (V₂ (D q)) (VasiuICM.ringHomTensorTmul.{u_1, u_1, u_2} W W σ P 1 ↑q)) →
+          Eq.{max (u_2 + 1) (u_1 + 1)} V₁ V₂
+'VasiuICM.verschiebungLinearization_unique' depends on axioms: [propext, Quot.sound]
+VasiuICM.verschiebungLinearization_natural.{u_1, u_2,
+  u_3} : ∀ (W : Type u_1) [inst : CommRing.{u_1} W] (σ : RingHom.{u_1, u_1} W W) (P : Type u_2)
+  [inst_1 : AddCommGroup.{u_2} P] [inst_2 : Module.{u_1, u_2} W P] (Q : Submodule.{u_1, u_2} W P)
+  (D : LinearMap.{u_1, u_1, u_2, u_2} σ (↥Q) P),
+  Eq.{u_2 + 1} (Submodule.span.{u_1, u_2} W (Set.range.{u_2, u_2 + 1} ⇑D)) Top.top.{u_2} →
+    ∀ (P₂ : Type u_3) [inst_3 : AddCommGroup.{u_3} P₂] [inst_4 : Module.{u_1, u_3} W P₂]
+      (Q₂ : Submodule.{u_1, u_3} W P₂) (D₂ : LinearMap.{u_1, u_1, u_3, u_3} σ (↥Q₂) P₂)
+      (a : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} W) P P₂)
+      (aQ : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} W) ↥Q ↥Q₂),
+      (∀ (q : ↥Q), Eq.{u_3 + 1} (↑(aQ q)) (a ↑q)) →
+        (∀ (q : ↥Q), Eq.{u_3 + 1} (a (D q)) (D₂ (aQ q))) →
+          ∀
+            (V₁ :
+              LinearMap.{u_1, u_1, u_2, max u_2 u_1} (RingHom.id.{u_1} W) P
+                (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} W W σ P))
+            (V₂ :
+              LinearMap.{u_1, u_1, u_3, max u_3 u_1} (RingHom.id.{u_1} W) P₂
+                (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_3} W W σ P₂)),
+            (∀ (q : ↥Q),
+                Eq.{max (u_2 + 1) (u_1 + 1)} (V₁ (D q)) (VasiuICM.ringHomTensorTmul.{u_1, u_1, u_2} W W σ P 1 ↑q)) →
+              (∀ (q : ↥Q₂),
+                  Eq.{max (u_3 + 1) (u_1 + 1)} (V₂ (D₂ q)) (VasiuICM.ringHomTensorTmul.{u_1, u_1, u_3} W W σ P₂ 1 ↑q)) →
+                Eq.{max (max (u_2 + 1) (u_3 + 1)) (u_1 + 1)}
+                  (VasiuICM.ringHomTensorMap.{u_1, u_1, u_2, u_3} W W σ P P₂ a ∘ₗ V₁) (V₂ ∘ₗ a)
+'VasiuICM.verschiebungLinearization_natural' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 52.7ms
+	attribute application 0.017ms
+	elaboration 135ms
+	fix level params 0.6ms
+	import 1.25s
+	initialization 29.8ms
+	instantiate metavars 1.02ms
+	interpretation 169ms
+	let-to-have transformation 0.0688ms
+	linting 2.94ms
+	parsing 2.29ms
+	process pre-definitions 0.914ms
+	share common exprs 1.02ms
+	tactic execution 24ms
+	type checking 11ms
+	typeclass inference 183ms

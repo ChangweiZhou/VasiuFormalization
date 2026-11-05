@@ -1,0 +1,36 @@
+import took 933ms
+VasiuICM.addEquivTransportLinear.{u_1, u_2,
+  u_3} : (A : Type u_1) →
+  [inst : Semiring.{u_1} A] →
+    (G : Type u_2) →
+      [inst_1 : AddCommGroup.{u_2} G] →
+        (H : Type u_3) →
+          [inst_2 : AddCommGroup.{u_3} H] →
+            [inst_3 : Module.{u_1, u_3} A H] →
+              (e : AddEquiv.{u_2, u_3} G H) → LinearEquiv.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} A) G H
+'VasiuICM.addEquivTransportLinear' depends on axioms: [propext, Quot.sound]
+VasiuICM.addEquivTransportLinear_apply.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : Semiring.{u_1} A] (G : Type u_2) [inst_1 : AddCommGroup.{u_2} G] (H : Type u_3)
+  [inst_2 : AddCommGroup.{u_3} H] [inst_3 : Module.{u_1, u_3} A H] (e : AddEquiv.{u_2, u_3} G H) (z : G),
+  Eq.{u_3 + 1} ((VasiuICM.addEquivTransportLinear.{u_1, u_2, u_3} A G H e) z) (e z)
+'VasiuICM.addEquivTransportLinear_apply' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 18ms
+	attribute application 0.0193ms
+	compilation (IR) 0.897ms
+	compilation (LCNF base) 2.94ms
+	compilation (LCNF mono) 0.688ms
+	elaboration 21.8ms
+	fix level params 0.1ms
+	import 933ms
+	initialization 29.6ms
+	instantiate metavars 0.0681ms
+	interpretation 110ms
+	let-to-have transformation 0.0345ms
+	linting 1.63ms
+	parsing 1.15ms
+	process pre-definitions 3.82ms
+	share common exprs 0.19ms
+	tactic execution 8.61ms
+	type checking 3.73ms
+	typeclass inference 60.2ms

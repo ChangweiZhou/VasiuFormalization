@@ -1,0 +1,3 @@
+# M1773 — Actual full relative differential and cokernel maps
+
+The literal full tensor/Hodge maps commute with the independently realized full relative differentials. The square is derived through actual E/E_Q comparison and the accepted restricted differential square, not assumed. Quotient descent therefore defines the actual full relative cokernel map, with literal generator readback. Three declarations/six gates. No conjugation-defined maps, supplied target square, cokernel-equivalence naturality or coherence claim in this boundary. No hat removal or global purity claim. Private beyond M1686.

@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T10:21:16.425302+00:00",
+  "status": "checked-local; actual full Verschiebung identities and naturality; post-publication cutoff",
+  "parent_milestone": 1798,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeUnique",
+    "RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeCanonical"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeCanonical.lean",
+      "original_sha256": "c2401543409ebdf5b1976288ae02a686056d0c1cba1cf98363a483ca27854f09"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeUnique.lean",
+      "original_sha256": "2891dd1ca14ff2a5dbd79fb55a9ad4aef93c2e93e904cf537f2072996f87f82a"
+    },
+    {
+      "path": "verification/restart5/M1799_ACTUAL_CANONICAL_FROBENIUS_BASE_CHANGE_OPERATORS_REVIEW.json",
+      "original_sha256": "ca9dfad862f71b4f4ab66990db2593fe0a331e70b4b944253449faeced1c39fc"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1799.md",
+      "original_sha256": "51eebc034ed11986edda434a740fa2cf82b01c16367d1cc872634794270a5f38"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeCanonical.json",
+      "original_sha256": "0783783835065aba619566cd600f81e751e954afb60c6e8dac5b5000894f4f24"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeCanonical.log",
+      "original_sha256": "6ab3635e4dcff5159cef17817e88bd4bbfe34c79a15adb29ef2fdbc04a6affab"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeUnique.json",
+      "original_sha256": "6842aec33b434cac554135b9fb9101e18569f682827b58ac96865d22a55d427a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeUnique.log",
+      "original_sha256": "ede2a766595ca916e32ddc3ab5ca7e8f7683dd30720cefd99aa9d9c67090bacb"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-frobenius-base-change-canonical-independent-20261105T101941Z.json",
+      "original_sha256": "687b64b371623e21b04e52d86f6a40468630df05daf6004dc2e701bc20bc2540"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-frobenius-base-change-canonical-independent-20261105T101941Z.log",
+      "original_sha256": "b4ae07b2e8369dac1ff837d5c7565d93457df5c709dc3313faae418e7f07d6d7"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-frobenius-base-change-canonical-original-type-consumer-20261105T101945Z.json",
+      "original_sha256": "3bdf0f1c377dc354324be40123f6312c71bee9197a62a3f50458b4469765b537"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-frobenius-base-change-canonical-original-type-consumer-20261105T101945Z.log",
+      "original_sha256": "574ae4dd5281a4db732503e540d7a10f9960fc83e4d2ce0dae83614a229b1c12"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-frobenius-base-change-unique-independent-20261105T101839Z.json",
+      "original_sha256": "016fcd4eb98c3e17176847523c57c0aa8bf36cf5d90e2a779838e7274d16d6bc"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-frobenius-base-change-unique-independent-20261105T101839Z.log",
+      "original_sha256": "5e0b05e558b582d2a65943ccb294be200639a03685ba1e66978a1ec31c1a123f"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-frobenius-base-change-unique-original-type-consumer-20261105T101842Z.json",
+      "original_sha256": "44ad850522da81316a04d38a54c6891d92765c9791dbee1904138d6c26d485a8"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-frobenius-base-change-unique-original-type-consumer-20261105T101842Z.log",
+      "original_sha256": "e926e0efa42797eb3b578c34ff085bcc3892ff1c814cb3f94b5130233100a2a3"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalFrobeniusBaseChangeCanonicalIndependent.lean",
+      "original_sha256": "b91bca15c31ab50c3dbd2441b07c56e4ed414eaed995ccd4651b37a1cfc0804f"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalFrobeniusBaseChangeCanonicalOriginalTypeConsumer.lean",
+      "original_sha256": "f8e2a1633c313e6484623a8e6c7002d121d21ea0869cc23a4440b061aa42cac2"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalFrobeniusBaseChangeUniqueIndependent.lean",
+      "original_sha256": "3579e42e744f057793494571c230662ce549fbbe2d7de46747a3adc911e7e797"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalFrobeniusBaseChangeUniqueOriginalTypeConsumer.lean",
+      "original_sha256": "cd29a92729ec6ad0748da7154153006bc7f2911e25b01a8b136823386eed12c9"
+    }
+  ]
+}

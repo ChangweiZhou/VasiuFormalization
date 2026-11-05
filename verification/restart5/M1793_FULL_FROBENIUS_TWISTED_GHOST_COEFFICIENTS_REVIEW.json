@@ -1,0 +1,216 @@
+{
+  "review": "M1793 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T10:07:44.316620+00:00",
+  "verdict": "PASS for actual full Witt twisted ghost coefficient identities",
+  "method": "Read-only 4 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittFullTwistedCoefficientGhost": {
+      "declarations": {
+        "wittFullTwistedCoefficientPower_constant": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittFullTwistedCoefficientPower_constant_charP": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittFull_p_mem_constantKernel": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittFull_constantKernel_sup_p": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittFullTwistedCoefficientGhost.lean": {
+          "sha256": "a7506e4439048a7712c345b88c4d88fe04d285582ea0bbd7c066b763d28e6f4f",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittFullTwistedCoefficientGhostIndependent.lean": {
+          "sha256": "8ad945ab293b314269778d45037291fc5e3039744ab5e421c04cd2171e12d4f3",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittFullTwistedCoefficientGhostOriginalTypeConsumer.lean": {
+          "sha256": "571c8055d6ad3d714cbe73889fbb4f83949026d0bbb7b0fcd31d8a8734ab5234",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFullTwistedCoefficientGhost.json",
+          "sha256": "49e55c7b3b131b9e3993533e1cef8f3c3da9cf58cdb2d717451aa5a0f236d77c",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittFullTwistedCoefficientGhost.log",
+              "sha256": "2f164c76e1221bb0b569da1407ca6dbbc2dbaf05fc7577b65e6709f98791dc07",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittFullTwistedCoefficientGhost.lean",
+              "sha256": "a7506e4439048a7712c345b88c4d88fe04d285582ea0bbd7c066b763d28e6f4f",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFullTwistedCoefficientGhost.olean",
+              "sha256": "f0dc0947b29b62ed525b0946924f3b86986d8a517465d518d8ba6a439a33f388",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungIteration.olean",
+              "sha256": "d9a8877ecefb98216e1607a2fb9bfc57ec91e3596d1b113fecc828edfd03a245",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Frobenius.ilean",
+              "sha256": "f85809db449d4f521e3ff5cb901f34ad1f1031b5d6cb94d618a05511bbfe704e",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Frobenius.ilean.hash",
+              "sha256": "e1f4bd97516ecc3dace2dc6c31d74406b31d5c8371cbc9a5585a0c7088b8ec28",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Frobenius.ir",
+              "sha256": "ca93d04d0909649eade4bfb5b6ef1ec0e5748efc0a411630d91ec683ba40164f",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Frobenius.ir.hash",
+              "sha256": "171527f46c0c1ef5ce003a1a1d6a711b8fbc707bb7a9c981946774051df71b47",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Frobenius.olean",
+              "sha256": "bd6bd2a189113fdb0f2d138b76c9e688c7eac826157bf0a1a51342e8990b6235",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Frobenius.olean.hash",
+              "sha256": "46719cb61204b051123eaa7577bd08512ecc2de5a22ae9fa907698458d5ed986",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Frobenius.olean.private",
+              "sha256": "3be73909384b6c74a7015d9bfe5261acee9ec854829b51b5cc2b6128071edc65",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Frobenius.olean.private.hash",
+              "sha256": "2ce4765855422558b7c0c07ad72156242dd5fe38b6f3704cf5fee13517870698",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Frobenius.olean.server",
+              "sha256": "d9c388a1c6d9cee86d7321510c0ef083c8c8f8f428baef7c9b81c7d758405316",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Frobenius.olean.server.hash",
+              "sha256": "efe385f49a1f70dd3af2f0133beeb1daa79a08a7d3158d7bf297e83fea5dddbd",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/WittVector/Frobenius.trace",
+              "sha256": "2a5a1abb89d904063ccae9058269ec60daca196d60e5c8427d862febaf261e9e",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-full-twisted-coefficient-ghost-independent-20261105T100658Z.json",
+          "sha256": "99fe1781d04aaa0fad342ed647adf2da359bf3d6f39e5d0a5320deb73558de59",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-full-twisted-coefficient-ghost-independent-20261105T100658Z.log",
+              "sha256": "915e954162ceb6b68d718033348c82f1e56c431399543b82c2194603e1e9f572",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittFullTwistedCoefficientGhostIndependent.lean",
+              "sha256": "8ad945ab293b314269778d45037291fc5e3039744ab5e421c04cd2171e12d4f3",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-full-twisted-coefficient-ghost-original-type-consumer-20261105T100701Z.json",
+          "sha256": "d0ce8d2451c78ad700c1af4284d60bb67c87dd5ea9c5c1c68b8a8e5376dbf370",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-full-twisted-coefficient-ghost-original-type-consumer-20261105T100701Z.log",
+              "sha256": "c717534156c72d7f72aa3163a757816d3ae7fac5114752d758cd628c16c9756c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittFullTwistedCoefficientGhostOriginalTypeConsumer.lean",
+              "sha256": "571c8055d6ad3d714cbe73889fbb4f83949026d0bbb7b0fcd31d8a8734ab5234",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "context_audit": {
+    "complete_variables_identical": true,
+    "universe_identical": true,
+    "CharP_only_explicit_on_last_three_statements": true
+  },
+  "mathematical_audit": {
+    "general_ghost": "For prime p and arbitrary CommRing A, constantCoeff composed with recursively ordered full Witt Frobenius coefficient power n equals actual ghostComponent n as RingHoms. Induction uses ghostComponent_frobenius; no CharP or perfectness needed.",
+    "characteristic_p": "With explicit CharP A p, the same evaluation is head(x)^(p^n), derived from coeff_frobenius_charP. It is not asserted equal to head(x), and A need not be perfect.",
+    "kernel": "Under CharP, full Witt natural p maps to zero by constantCoeff; hence p lies in I=ker(constantCoeff), and I sup Ideal.span{p}=I. Does not assert p=0 in W(A).",
+    "scope_limits": [
+      "Coefficient identities only; no nilpotence of actual V or ghost=head for n>0",
+      "No perfect-A assumption, p inversion, finite-support hat removal or geometric conclusion"
+    ],
+    "verification": "Four exact full statements/contexts with one universe each, standard axioms and three current named/probe/consumer source/log/binary/artifact/dependency chains verified read-only. No compiler or proof-source edits."
+  }
+}

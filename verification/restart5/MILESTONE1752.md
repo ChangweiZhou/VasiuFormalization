@@ -1,0 +1,3 @@
+# M1752 — Chosen tangent linear and direct sums
+
+Actual bound comparison and naturality transfer the genuine scalar action, linear tensor comparison and finite/projective tangent value to the chosen functor tangent. Its canonical directsum map is formed from actual chosen maps of linear inclusions, and its comparison square proves bijectivity. Fourteen declarations/fifteen gates, including generic scalar-transport readback and a typed cache of the actual additive tensor comparison. No replacement directsum map or assumed naturality; full source criterion and geometric endpoints are separate. Original weak-window/base-residue hypotheses remain where required. Private beyond M1686.

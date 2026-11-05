@@ -1,0 +1,29 @@
+import took 1.32s
+VasiuICM.ringHomCoefficientTensorEquiv_coordinates.{u_1, u_2, u_3, u_4, u_5, u_6, u_7,
+  u_8} : ∀ (R : Type u_1) (S : Type u_2) (T : Type u_3) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  [inst_2 : CommRing.{u_3} T] (i : RingHom.{u_1, u_2} R S) (g : RingHom.{u_2, u_3} S T) (C : Type u_4)
+  [inst_3 : AddCommGroup.{u_4} C] [inst_4 : Module.{u_1, u_4} R C] (K : Type u_5) [inst_5 : AddCommGroup.{u_5} K]
+  [inst_6 : Module.{u_3, u_5} T K] (l : Type u_7) (n : Type u_8) [inst_7 : Fintype.{u_7} l] [inst_8 : Fintype.{u_8} n]
+  (P : Type u_6) [inst_9 : AddCommGroup.{u_6} P] [inst_10 : Module.{u_1, u_6} R P]
+  (eP :
+    LinearEquiv.{u_1, u_1, max (max u_8 u_1) u_7 u_1, u_6} (RingHom.id.{u_1} R)
+      (Prod.{max u_7 u_1, max u_8 u_1} (l → R) (n → R)) P)
+  (eC : LinearEquiv.{u_1, u_1, u_4, u_5} (RingHom.id.{u_1} R) C K) (z : TensorProduct.{u_1, u_4, u_6} R C P),
+  Eq.{max (max (u_5 + 1) (u_7 + 1)) (u_8 + 1)}
+    ((VasiuICM.normalCoefficientTensorEquiv.{u_2, u_5, u_7, u_8, max u_6 u_2} S K l n
+        (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_6} R S i P)
+        (LinearEquiv.symm.{u_2, u_2, max u_6 u_2, max (max u_7 u_8) u_2}
+          (VasiuICM.normalOriginalSourceBaseChange.{u_1, u_2, u_7, u_8, u_6} R S i l n P eP)))
+      ((VasiuICM.ringHomCoefficientTensorEquiv.{u_1, u_2, u_3, u_4, u_5, u_6} R S T i g C K P eC) z))
+    (Prod.mk.{max u_5 u_7, max u_5 u_8}
+      (fun a => eC (((VasiuICM.normalCoefficientTensorEquiv.{u_1, u_4, u_7, u_8, u_6} R C l n P eP) z).1 a)) fun a =>
+      eC (((VasiuICM.normalCoefficientTensorEquiv.{u_1, u_4, u_7, u_8, u_6} R C l n P eP) z).2 a))
+'VasiuICM.ringHomCoefficientTensorEquiv_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 185ms
+cumulative profiling times:
+	elaboration 186ms
+	import 1.32s
+	initialization 29.7ms
+	interpretation 140ms
+	linting 0.51ms
+	parsing 0.109ms

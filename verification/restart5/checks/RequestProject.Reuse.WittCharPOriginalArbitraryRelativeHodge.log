@@ -1,0 +1,31 @@
+import took 1.57s
+.olean serialization took 281ms
+tactic execution of Lean.Parser.Tactic.exact took 141ms
+elaboration took 147ms
+typeclass inference of ZeroHomClass took 148ms
+typeclass inference of ZeroHomClass took 108ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 125ms
+type checking took 144ms
+elaboration took 406ms
+tactic execution of Lean.Parser.Tactic.change took 152ms
+elaboration took 230ms
+cumulative profiling times:
+	.olean serialization 281ms
+	attribute application 0.0458ms
+	blocked (unaccounted) 28.6ms
+	congr simp thm 14.8ms
+	elaboration 816ms
+	fix level params 3.59ms
+	import 1.57s
+	initialization 32.7ms
+	instantiate metavars 49.7ms
+	interpretation 292ms
+	let-to-have transformation 0.268ms
+	linting 12.4ms
+	parsing 17.4ms
+	process pre-definitions 4.89ms
+	share common exprs 13ms
+	simp 129ms
+	tactic execution 1.14s
+	type checking 286ms
+	typeclass inference 9.43s

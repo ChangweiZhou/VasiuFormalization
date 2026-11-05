@@ -1,0 +1,8 @@
+import RequestProject.Reuse.RingHomTensorSplitReductionComparison
+set_option pp.universes true
+#check @VasiuICM.ringHomTensorSplitReduction_tmul
+#print axioms VasiuICM.ringHomTensorSplitReduction_tmul
+#check @VasiuICM.ringHomTensorSplitReductionComparison
+#print axioms VasiuICM.ringHomTensorSplitReductionComparison
+#check @VasiuICM.ringHomTensorSplitReduction_zero_iff
+#print axioms VasiuICM.ringHomTensorSplitReduction_zero_iff

@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittRestrictedCoefficientIdealLinear
+set_option pp.universes true
+#check @VasiuICM.wittRestrictedCoefficientIdealLinearMap
+#print axioms VasiuICM.wittRestrictedCoefficientIdealLinearMap
+#check @VasiuICM.wittRestrictedCoefficientIdealLinearEquiv
+#print axioms VasiuICM.wittRestrictedCoefficientIdealLinearEquiv
+#check @VasiuICM.wittRestrictedCoefficientIdealLinearEquiv_coe
+#print axioms VasiuICM.wittRestrictedCoefficientIdealLinearEquiv_coe

@@ -1,0 +1,10 @@
+import RequestProject.Reuse.WittCharPRestrictedCommonReduction
+set_option pp.universes true
+#check @VasiuICM.wittCharPRestrictedCommonReduction
+#print axioms VasiuICM.wittCharPRestrictedCommonReduction
+#check @VasiuICM.wittCharPRestrictedCommonReduction_tmul
+#print axioms VasiuICM.wittCharPRestrictedCommonReduction_tmul
+#check @VasiuICM.wittCharPRestrictedCommonReduction_surjective
+#print axioms VasiuICM.wittCharPRestrictedCommonReduction_surjective
+#check @VasiuICM.wittCharPRestrictedCommonReduction_kernel
+#print axioms VasiuICM.wittCharPRestrictedCommonReduction_kernel

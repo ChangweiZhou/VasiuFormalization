@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCharPFullCompatibleRelativeCokernelMap",
+  "start_utc": "2026-11-05T08:56:08.971677+00:00",
+  "source_sha256": "9324af609d8f671b55e6af2ecd47b380a8728be3370ab3dd28158288f561a1dd",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFullCompatibleRelativeCokernelMap.olean",
+    "RequestProject/Reuse/WittCharPFullCompatibleRelativeCokernelMap.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPFullCompatibleRelativeDifferential": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFullCompatibleRelativeDifferential.olean",
+        "bytes": 1253640,
+        "sha256": "41a79b33884b25835ff741114669ae98b88d5dff99d51dd25bdd38a9bca8cc8d"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPFullRelativeCokernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFullRelativeCokernel.olean",
+        "bytes": 505240,
+        "sha256": "37e9e64b6447d1cd26f335781ca90fc22046edc666f3889fd7ba92659cba055c"
+      }
+    ],
+    "RequestProject.Reuse.AdditiveCokernelDiagramExactness": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AdditiveCokernelDiagramExactness.olean",
+        "bytes": 294208,
+        "sha256": "62ece5d10b107117308b8fec1f92af7e47cdad9e62eeaf065530f54ed5a2351c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T08:56:48.586367+00:00",
+  "log_sha256": "da49b4eab91cec25790dbfe0a7bc9dc382159208c5495be18a8629236278ec3c",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFullCompatibleRelativeCokernelMap.olean",
+      "bytes": 580144,
+      "sha256": "2d661c8922308b2efd90355e138f83617184333d265865e75789a68b5a22cd77"
+    }
+  ]
+}

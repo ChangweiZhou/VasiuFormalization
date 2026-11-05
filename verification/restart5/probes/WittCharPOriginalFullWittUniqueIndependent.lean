@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPOriginalFullWittUnique
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginal_existsUnique_fullWittOperators
+#print axioms VasiuICM.wittCharPOriginal_existsUnique_fullWittOperators

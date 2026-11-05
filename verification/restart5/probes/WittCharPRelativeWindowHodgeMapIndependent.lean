@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPRelativeWindowHodgeMap
+set_option pp.universes true
+#check @VasiuICM.wittCharPRelativeWindowHodgeMap_preserves
+#print axioms VasiuICM.wittCharPRelativeWindowHodgeMap_preserves
+#check @VasiuICM.wittCharPRelativeWindowHodgeMap
+#print axioms VasiuICM.wittCharPRelativeWindowHodgeMap
+#check @VasiuICM.wittCharPRelativeWindowHodgeMap_coe
+#print axioms VasiuICM.wittCharPRelativeWindowHodgeMap_coe

@@ -1,0 +1,457 @@
+{
+  "review": "M1759 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T07:47:37.390733+00:00",
+  "verdict": "PASS for native weak-frame-window category and enlarged Hodge coherence",
+  "method": "Read-only eleven explicit public declarations (two structures, two instances, two definitions and five theorems across both modules), all full types including constructors/fields/native instances; universe and axiom audit; six current source/log/binary/artifact/dependency hash chains. No compiler or proof-source edits.",
+  "modules": {
+    "NormalTensorEnlargedHodgeMorphismCoherence": {
+      "declarations": {
+        "normalTensorEnlargedHodgeMorphism_id": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "normalTensorEnlargedHodgeMorphism_comp": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedHodgeMorphismCoherence.lean": {
+          "sha256": "99dd84185be467bf9865aef57f2f12cadf153393cd5dbcff4e76870a87218a89",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedHodgeMorphismCoherenceIndependent.lean": {
+          "sha256": "d855a38e58b80dd52c8dfef8ef15d7659e5c41671f6a3c99305403ca437f6f0a",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedHodgeMorphismCoherenceOriginalTypeConsumer.lean": {
+          "sha256": "90085a4f4886c615e11eafc0d81d511843748f6c57540aea775b947baf863cd1",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalTensorEnlargedHodgeMorphismCoherence.json",
+          "sha256": "e431ca343b66e509149b26c9ba67e0970e816c619f06349d0246edb6e1d762b3",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NormalTensorEnlargedHodgeMorphismCoherence.log",
+              "sha256": "094d499d70b8c9b88b59931166aff1f57f8e6179412598577a4cdf6d4ea4026d",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedHodgeMorphismCoherence.lean",
+              "sha256": "99dd84185be467bf9865aef57f2f12cadf153393cd5dbcff4e76870a87218a89",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedHodgeMorphismCoherence.olean",
+              "sha256": "fdeafbca690de552d9b22c2b4d34f8e15ad8f17ae830ab0a6d794f0263e6855d",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedHodgeMorphism.olean",
+              "sha256": "a3dd2d1147a55abc300b8117d690fba87cf751cfd7fc6c1d50b9bb59819f351f",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NativeTensorMorphismFunctorial.olean",
+              "sha256": "5a138bdae194e8e2f45504b87b7d8590d517926fb8502f527b8b53be18967207",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1759-NormalTensorEnlargedHodgeMorphismCoherence-Independent-20261105T074553Z.json",
+          "sha256": "f7ddcc4376cd73f54ac595b933fe93f591cb36699670d96237f678b6df454b06",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1759-NormalTensorEnlargedHodgeMorphismCoherence-Independent-20261105T074553Z.log",
+              "sha256": "11f96b217eab30741e946c29f160b6746fe5e5e8905b88cf63013222174ff748",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedHodgeMorphismCoherenceIndependent.lean",
+              "sha256": "d855a38e58b80dd52c8dfef8ef15d7659e5c41671f6a3c99305403ca437f6f0a",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1759-NormalTensorEnlargedHodgeMorphismCoherence-OriginalTypeConsumer-20261105T074554Z.json",
+          "sha256": "e94e26791fca6a4d44588bccc6fb48d4fc674096c134f0a40fd09a5564ef8c79",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1759-NormalTensorEnlargedHodgeMorphismCoherence-OriginalTypeConsumer-20261105T074554Z.log",
+              "sha256": "9436597fca8b6f88c4b74a9ad5b1203898fa66f3533173e21039fc1d30c122ca",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NormalTensorEnlargedHodgeMorphismCoherenceOriginalTypeConsumer.lean",
+              "sha256": "90085a4f4886c615e11eafc0d81d511843748f6c57540aea775b947baf863cd1",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true
+    },
+    "WeakFrameWindowCategory": {
+      "declarations": {
+        "WeakFrameWindow": {
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "full_consumer": "Manually inspected explicit original types and applications; complete window/Hom constructors and every projection are consumed."
+        },
+        "weakFrameWindowCoeSort": {
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "full_consumer": "Manually inspected explicit original types and applications; complete window/Hom constructors and every projection are consumed."
+        },
+        "WeakFrameWindowHom": {
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "full_consumer": "Manually inspected explicit original types and applications; complete window/Hom constructors and every projection are consumed."
+        },
+        "weakFrameWindowHom_ext": {
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "full_consumer": "Manually inspected explicit original types and applications; complete window/Hom constructors and every projection are consumed."
+        },
+        "weakFrameWindowHomId": {
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "full_consumer": "Manually inspected explicit original types and applications; complete window/Hom constructors and every projection are consumed."
+        },
+        "weakFrameWindowHomComp": {
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "full_consumer": "Manually inspected explicit original types and applications; complete window/Hom constructors and every projection are consumed."
+        },
+        "weakFrameWindowCategory": {
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "full_consumer": "Manually inspected explicit original types and applications; complete window/Hom constructors and every projection are consumed."
+        },
+        "weakFrameWindow_id_linear": {
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "full_consumer": "Manually inspected explicit original types and applications; complete window/Hom constructors and every projection are consumed."
+        },
+        "weakFrameWindow_comp_linear": {
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "full_consumer": "Manually inspected explicit original types and applications; complete window/Hom constructors and every projection are consumed."
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WeakFrameWindowCategory.lean": {
+          "sha256": "bfbcb4df2c91bed45449e9818a5518a2dd2ddd5835dab29cd0137ef425346e43",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WeakFrameWindowCategoryIndependent.lean": {
+          "sha256": "678a29a43b2af8f5de089584a0136c273f916ec3d6b30965d56a98c7d1645328",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WeakFrameWindowCategoryOriginalTypeConsumer.lean": {
+          "sha256": "bea5133142f275f36bfd1d929e0810d903a0c462e40d27f14da5daca41f58c74",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WeakFrameWindowCategory.json",
+          "sha256": "d041684f1dc440114de187c650719df4e8018e0ed83a21cadfd11bbfeb76f89b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WeakFrameWindowCategory.log",
+              "sha256": "5b5c4ecefa59976e9e972fd517dede945ec12cc02ecef1c3b265ca73ea80834c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WeakFrameWindowCategory.lean",
+              "sha256": "bfbcb4df2c91bed45449e9818a5518a2dd2ddd5835dab29cd0137ef425346e43",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WeakFrameWindowCategory.olean",
+              "sha256": "c20d5da3048fb158ef11393a95bcd017f695505756285c21abe353e8be8b58d0",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/OriginalSubmoduleQuotientFactor.olean",
+              "sha256": "1d94c6b338d1f8c335334308ece64dc9bbb74b5fde43ba167a8a758f2812439a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ilean",
+              "sha256": "e7a38fe46d49ac3c09653807d938cdf71ab38248372cf914c229a25e5b6a7218",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ilean.hash",
+              "sha256": "bf94cd1d243a1e9bff8b3d95d8920fd89cf84515b70d4f5ee4fa26bd518f363b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ir",
+              "sha256": "834690e4981eb482352408e2cf46f991349bb71a7b951d7a1c6b603d41275eef",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ir.hash",
+              "sha256": "ff579a1e6d92f3f5e0a41551c2c6ecf553689da9fb2df9ddaeae1f3167389a84",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean",
+              "sha256": "4d951dd83f510fd57b001bac804c991446df279cd33e05069b92ac6da2c3f864",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.hash",
+              "sha256": "8e9828b4af9a94b26e0c86c388113200fe044e232259cb114806368b65893555",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.private",
+              "sha256": "f80b410d424a28658973cf7a42c361766518d722fd550c8343235af211b8d8e2",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.private.hash",
+              "sha256": "25c1b9b4062eb27606b4065ee292f0cb5c28ba2741deb2c12fb9de94ac0b67dd",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.server",
+              "sha256": "524054867983850c522ed7d8e19c0c1ef796276290c2c8950aefa656eedb4f07",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.server.hash",
+              "sha256": "b5739dff59eb8470d7b8e35fd87f60ae73a5e0956cdc7ad88ed417012908ad4a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.trace",
+              "sha256": "f28c25caa2c2f4bb5b0eb33f0c299d6e62098af80495d3fa52bcff3d10d2a244",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Category/Basic.ilean",
+              "sha256": "217eef418decf87b77e21668adb4a15cbc2ba78181844ab5bb8abfd557d9b7b7",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Category/Basic.ilean.hash",
+              "sha256": "082754b8a535778b9e4b2d7535b5d8ba9e0a3417db274d49544582fa365af19c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Category/Basic.ir",
+              "sha256": "02752e5cf17b86fc747e01657296d217b6412bb91a4547c64019aac85c68e740",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Category/Basic.ir.hash",
+              "sha256": "2543b2010b2518663241d78468f8141910280e9d08d64d0374d331b759b01b35",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Category/Basic.olean",
+              "sha256": "774574ed202ceecc3667eb443474de12672a2808c95cfb5ee5678ccc19399d21",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Category/Basic.olean.hash",
+              "sha256": "89e1daa9131455ceb157a5eb0bbd105612c78fa837f025fd910a8ad30b001eef",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Category/Basic.olean.private",
+              "sha256": "35dfde2051b4230f96ae027e681d3d76f9a6906b2e8f308edf571041c907628b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Category/Basic.olean.private.hash",
+              "sha256": "d890fa127dd5cd4815f004ccfede9595f3af842eeb91bee01b56c9cf55d669a8",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Category/Basic.olean.server",
+              "sha256": "5e291e289bfbca24ab4cfdadc2122bd5c4a34896c42f8a750f9aacbde08a619b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Category/Basic.olean.server.hash",
+              "sha256": "d7435446b95b8c19bb7a25eb28f6c7897a38a66b2f6b6160d2ab1e044b1781d6",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Category/Basic.trace",
+              "sha256": "c1eaff9176dae1a0525bb0760650999e3cd8d2b702e1ed80ebe2ddf4bd92c210",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1759-WeakFrameWindowCategory-Independent-20261105T074556Z.json",
+          "sha256": "9d837a2f79fb58fb70fb40cb93137bb78f957a8032399ceafa09862fbb192258",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1759-WeakFrameWindowCategory-Independent-20261105T074556Z.log",
+              "sha256": "feaec1c35c213d716a9ae0b241843416f82eb51f606b82f5c378504725a45472",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WeakFrameWindowCategoryIndependent.lean",
+              "sha256": "678a29a43b2af8f5de089584a0136c273f916ec3d6b30965d56a98c7d1645328",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1759-weak-frame-category-constructor-consumer-20261105T074702Z.json",
+          "sha256": "0003b16472f55926a5a06b301e3fdc354989d0b887329816d84c0be67305f5dd",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1759-weak-frame-category-constructor-consumer-20261105T074702Z.log",
+              "sha256": "b51c8236d17754c3b636fc7aa47b0e797c6173199f10103db427770d5f3db688",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WeakFrameWindowCategoryOriginalTypeConsumer.lean",
+              "sha256": "bea5133142f275f36bfd1d929e0810d903a0c462e40d27f14da5daca41f58c74",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "record_fields_verified": [
+        "carrier",
+        "addStructure",
+        "moduleStructure",
+        "finiteModule",
+        "projectiveModule",
+        "hodge",
+        "ideal_hodge",
+        "quotient_projective with native originalSubmoduleQuotientModule",
+        "divided",
+        "frobenius",
+        "ideal_action",
+        "divided_span"
+      ],
+      "hom_fields_verified": [
+        "toLinearMap",
+        "preserves_hodge",
+        "frobenius_comm",
+        "divided_comm with dependent subtype"
+      ],
+      "instance_and_constructor_audit": "Exact instances AddCommGroup, Module, Finite, Projective exposed by accepted fields; native inference through coerced X used throughout. Full object constructor consumes original P,Q,hIP,hproj,D,F,hact,hD, with no extra field. Full Hom constructor consumes actual linear map and its three compatibility laws. CoeSort, Category, identity/composition and ext are explicitly consumed.",
+      "universe_audit": "Object Type(max uR (uP+1)); Hom Type uP at explicit WeakFrameWindowHom.{uR,uP}. Scalar and carrier universes independent; morphism source/target carriers same uP. Rejected max-uR-uP implicit Hom consumer preserved separately."
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "scope": {
+    "coherence": "Actual enlarged-Hodge restriction of tensor identity is identity; restriction of tensor composite is composite of restrictions. Derived by subtype ext and native ambient tensor id/comp, not replacement maps. Identity has three universes, composition five.",
+    "category": "Weak windows over arbitrary fixed CommRing R, ideal I, endomorphism sigma and sigma-semilinear delta:I\u2192R. Full object carries finite projective module, Hodge with IP containment, native quotient projectivity over R/I, D/F, ideal action and D-span. Hom is actual R-linear map preserving Hodge and commuting with F/D. Identity and composition built using actual linear identity/composition; category laws by linear-map ext/proof irrelevance.",
+    "no_extra_frame_axioms": "No sigma(I)=p delta, nilpotence, surjectivity or existence assumptions needed merely to form this category. Does not assert objects exist for arbitrary scalar data.",
+    "excluded": [
+      "No full-Witt extension functor yet",
+      "No full faithfulness, essential surjectivity or equivalence",
+      "No geometric realization, p-divisibility or purity"
+    ]
+  },
+  "historical_failure": "Failed original category composition endpoint and first explicit-universe consumer excluded; refreshed consumer SHA bea5133142f275f36bfd1d929e0810d903a0c462e40d27f14da5daca41f58c74 accepted. Failure archive history/20261105T074655Z-WeakFrameWindowConsumerUniverse preserved."
+}

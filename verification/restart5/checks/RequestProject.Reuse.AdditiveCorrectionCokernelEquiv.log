@@ -1,0 +1,43 @@
+import took 1.06s
+.olean serialization took 101ms
+VasiuICM.additiveCorrection_subtype_range.{u_1} : ∀ (L : Type u_1) [inst : AddCommGroup.{u_1} L]
+  (H : AddSubgroup.{u_1} L), Eq.{u_1 + 1} (AddMonoidHom.range.{u_1, u_1} (AddSubgroup.subtype.{u_1} H)) H
+'VasiuICM.additiveCorrection_subtype_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.additiveCorrectionCokernelEquiv.{u_1} : (L : Type u_1) →
+  [inst : AddCommGroup.{u_1} L] →
+    (H : AddSubgroup.{u_1} L) →
+      (U : AddMonoidHom.{u_1, u_1} L L) →
+        (δ : AddMonoidHom.{u_1, u_1} (↥H) L) →
+          Function.Bijective.{u_1 + 1, u_1 + 1} ⇑(VasiuICM.additiveCorrection.{u_1} L U) →
+            (∀ (h : ↥H), Eq.{u_1 + 1} (δ h) (HSub.hSub.{u_1, u_1, u_1} (U ↑h) ↑h)) →
+              AddEquiv.{u_1, u_1} (HasQuotient.Quotient.{u_1, u_1} L H)
+                (HasQuotient.Quotient.{u_1, u_1} L (AddMonoidHom.range.{u_1, u_1} δ))
+'VasiuICM.additiveCorrectionCokernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.additiveCorrectionCokernelEquiv_mk.{u_1} : ∀ (L : Type u_1) [inst : AddCommGroup.{u_1} L]
+  (H : AddSubgroup.{u_1} L) (U : AddMonoidHom.{u_1, u_1} L L) (δ : AddMonoidHom.{u_1, u_1} (↥H) L)
+  (hU : Function.Bijective.{u_1 + 1, u_1 + 1} ⇑(VasiuICM.additiveCorrection.{u_1} L U))
+  (hδ : ∀ (h : ↥H), Eq.{u_1 + 1} (δ h) (HSub.hSub.{u_1, u_1, u_1} (U ↑h) ↑h)) (x : L),
+  Eq.{u_1 + 1} ((VasiuICM.additiveCorrectionCokernelEquiv.{u_1} L H U δ hU hδ) ((QuotientAddGroup.mk'.{u_1} H) x))
+    ((QuotientAddGroup.mk'.{u_1} (AddMonoidHom.range.{u_1, u_1} δ)) (HSub.hSub.{u_1, u_1, u_1} x (U x)))
+'VasiuICM.additiveCorrectionCokernelEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 101ms
+	attribute application 0.0285ms
+	compilation (IR) 0.51ms
+	compilation (LCNF base) 2.74ms
+	compilation (LCNF mono) 0.903ms
+	elaboration 83.8ms
+	fix level params 0.29ms
+	import 1.06s
+	initialization 28.9ms
+	instantiate metavars 0.314ms
+	interpretation 142ms
+	let-to-have transformation 8.81ms
+	linting 2.7ms
+	norm_num 1.47ms
+	parsing 1.87ms
+	process pre-definitions 7.16ms
+	share common exprs 0.678ms
+	tactic execution 35.9ms
+	type checking 24.4ms
+	typeclass inference 125ms

@@ -1,0 +1,188 @@
+{
+  "review": "M1720 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T03:49:05.776892+00:00",
+  "verdict": "PASS for genuine unitization map and coherence",
+  "method": "Read-only ten full consumer/native type/universe/axiom and three source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "NilpotentSplitTestMap": {
+      "declarations": {
+        "map": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "map_fst": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "map_snd": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "map_inr": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "augmentation_map": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "map_section": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "map_residue": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "map_id": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "map_comp": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "map_surjective": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/NilpotentSplitTestMap.lean": {
+          "sha256": "33bd69732352105f90e8f056b1d549a19781763c76ca115debe3235da0fd3824",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/NilpotentSplitTestMapIndependent.lean": {
+          "sha256": "e027b06a245c40852b28f56fd34b171c5be5c140d864709de4e13bcae35bd1ab",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/NilpotentSplitTestMapOriginalTypeConsumer.lean": {
+          "sha256": "8fe4fd455b0d2642ffd50d384199cb8bfeccf0ecf76c599f44b941baf8b34af6",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestMap.json",
+          "sha256": "1f064b6b47b91a5920c1a8fe620abc2beceb7d87612f9bb6b661bcf4b13a4e34",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestMap.log",
+              "sha256": "1ca60e84a2da3a0272ac06979657e0f9d5c2b1e046e524084e54cbae6375a97e",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NilpotentSplitTestMap.lean",
+              "sha256": "33bd69732352105f90e8f056b1d549a19781763c76ca115debe3235da0fd3824",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestMap.olean",
+              "sha256": "45dbdfd26bb42779a16fb01cbe4f0e9bac1f872f9b53587be78b9f6e85d39e82",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestAlgebra.olean",
+              "sha256": "3a7f0e423b063750366e9dcede5840c1bc214aa46ebd230016b160c373890b7e",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1720-NilpotentSplitTestMap-Independent-20261105T034703Z.json",
+          "sha256": "24b05fd01085e33556e7a744ce26296692d237aede5f21573584c6519ed9582e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1720-NilpotentSplitTestMap-Independent-20261105T034703Z.log",
+              "sha256": "92115a4f6e530784a5c8481eb00032adb9dd7665aa3043226957e3d334c692b2",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NilpotentSplitTestMapIndependent.lean",
+              "sha256": "e027b06a245c40852b28f56fd34b171c5be5c140d864709de4e13bcae35bd1ab",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1720-NilpotentSplitTestMap-OriginalTypeConsumer-20261105T034705Z.json",
+          "sha256": "ffe4c00e6a3f34a218263177bded390aded41af5c9226271b628bbcbdff677fd",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1720-NilpotentSplitTestMap-OriginalTypeConsumer-20261105T034705Z.log",
+              "sha256": "7a1110a52fe9f889fd9a51df86b241c8989e793f8cf6e07308c03b0c8b58a21f",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NilpotentSplitTestMapOriginalTypeConsumer.lean",
+              "sha256": "8fe4fd455b0d2642ffd50d384199cb8bfeccf0ecf76c599f44b941baf8b34af6",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "all_variable_blocks_identical_modulo_whitespace": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "scope": {
+    "construction": "Genuine native Unitization A N \u2192+* Unitization A N\u2032 from nonunital A-algebra homomorphism \u03c6 by the universal unitization extension of inr\u2218\u03c6. This uses ordinary Unitization multiplication, retaining the N\u00d7N product term; it is not a square-zero extension.",
+    "readbacks": "Map has literal coordinates (a,n)\u21a6(a,\u03c6 n), respects inr, augmentation and section, and commutes with residue using identity on the residue ring.",
+    "coherence": "Identity and composition proved by coordinate extensionality. Surjectivity of \u03c6 implies surjectivity of the unitization map by lifting the second coordinate and preserving the first.",
+    "assumptions": "A is a commutative ring; N,N\u2032,N\u2033 are nonunital commutative rings with A-modules, IsScalarTower A N N and SMulCommClass A N N. Maps are NonUnitalAlgHom, so multiplication and A-linearity are required. Residue statement only assumes a commutative residue ring and ring homomorphism. No nilpotence, square-zero, characteristic-p, perfectness or residue-surjectivity assumptions.",
+    "limits": "Unitization ring maps/readbacks/coherence only. No actual relative cokernel functor specialization, kernel-algebra comparison, exactness on Nil_A or representability."
+  },
+  "preservation": "Read-only source/type/universe/axiom/hash audit, no compilation or source edits. Companion moves later variable blocks before declarations; all block content remains identical and all full signatures match."
+}

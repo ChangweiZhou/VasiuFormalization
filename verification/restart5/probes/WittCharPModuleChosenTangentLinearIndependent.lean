@@ -1,0 +1,14 @@
+import RequestProject.Reuse.WittCharPModuleChosenTangentLinear
+set_option pp.universes true
+#check @VasiuICM.wittCharPModuleChosenTangentModule
+#print axioms VasiuICM.wittCharPModuleChosenTangentModule
+#check @VasiuICM.wittCharPModuleChosenTangentModule_smul
+#print axioms VasiuICM.wittCharPModuleChosenTangentModule_smul
+#check @VasiuICM.wittCharPModuleChosenTangentLinearEquiv
+#print axioms VasiuICM.wittCharPModuleChosenTangentLinearEquiv
+#check @VasiuICM.wittCharPModuleChosenTangentLinearEquiv_apply
+#print axioms VasiuICM.wittCharPModuleChosenTangentLinearEquiv_apply
+#check @VasiuICM.wittCharPModuleChosenTangentAtBaseEquiv
+#print axioms VasiuICM.wittCharPModuleChosenTangentAtBaseEquiv
+#check @VasiuICM.wittCharPModuleChosenTangentAtBase_finite_projective
+#print axioms VasiuICM.wittCharPModuleChosenTangentAtBase_finite_projective

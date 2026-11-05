@@ -1,0 +1,14 @@
+import RequestProject.Reuse.TensorResidueQuotientKernel
+set_option pp.universes true
+#check @VasiuICM.tensorResidueQuotientLinear
+#print axioms VasiuICM.tensorResidueQuotientLinear
+#check @VasiuICM.tensorResidueQuotientLinear_tmul
+#print axioms VasiuICM.tensorResidueQuotientLinear_tmul
+#check @VasiuICM.tensorResidueQuotientReduction
+#print axioms VasiuICM.tensorResidueQuotientReduction
+#check @VasiuICM.tensorResidueQuotientReduction_tmul
+#print axioms VasiuICM.tensorResidueQuotientReduction_tmul
+#check @VasiuICM.tensorResidueQuotientReduction_surjective
+#print axioms VasiuICM.tensorResidueQuotientReduction_surjective
+#check @VasiuICM.tensorResidueQuotientReduction_kernel
+#print axioms VasiuICM.tensorResidueQuotientReduction_kernel

@@ -1,0 +1,12 @@
+import RequestProject.Reuse.WittCharPOriginalTangentTargetComparisons
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalTangentDirectSum
+#print axioms VasiuICM.wittCharPOriginalTangentDirectSum
+#check @VasiuICM.wittCharPOriginalTangentDirectSum_summand
+#print axioms VasiuICM.wittCharPOriginalTangentDirectSum_summand
+#check @VasiuICM.wittCharPOriginalTangentUnit
+#print axioms VasiuICM.wittCharPOriginalTangentUnit
+#check @VasiuICM.wittCharPOriginalTangentUnit_tmul
+#print axioms VasiuICM.wittCharPOriginalTangentUnit_tmul
+#check @VasiuICM.wittCharPOriginalTangent_finite_projective
+#print axioms VasiuICM.wittCharPOriginalTangent_finite_projective

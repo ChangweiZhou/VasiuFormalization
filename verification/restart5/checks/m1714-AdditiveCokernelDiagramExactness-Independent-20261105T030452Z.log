@@ -1,0 +1,75 @@
+import took 937ms
+VasiuICM.additiveDifferentialCokernelMap.{u_1, u_2, u_3,
+  u_4} : (Q : Type u_1) →
+  (P : Type u_2) →
+    (Q' : Type u_3) →
+      (P' : Type u_4) →
+        [inst : AddCommGroup.{u_1} Q] →
+          [inst_1 : AddCommGroup.{u_2} P] →
+            [inst_2 : AddCommGroup.{u_3} Q'] →
+              [inst_3 : AddCommGroup.{u_4} P'] →
+                (δ : AddMonoidHom.{u_1, u_2} Q P) →
+                  (δ' : AddMonoidHom.{u_3, u_4} Q' P') →
+                    (f : AddMonoidHom.{u_2, u_4} P P') →
+                      (fQ : AddMonoidHom.{u_1, u_3} Q Q') →
+                        (∀ (q : Q), Eq.{u_4 + 1} (f (δ q)) (δ' (fQ q))) →
+                          AddMonoidHom.{u_2, u_4} (HasQuotient.Quotient.{u_2, u_2} P (AddMonoidHom.range.{u_1, u_2} δ))
+                            (HasQuotient.Quotient.{u_4, u_4} P' (AddMonoidHom.range.{u_3, u_4} δ'))
+'VasiuICM.additiveDifferentialCokernelMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.additiveDifferentialCokernelMap_mk.{u_1, u_2, u_3,
+  u_4} : ∀ (Q : Type u_1) (P : Type u_2) (Q' : Type u_3) (P' : Type u_4) [inst : AddCommGroup.{u_1} Q]
+  [inst_1 : AddCommGroup.{u_2} P] [inst_2 : AddCommGroup.{u_3} Q'] [inst_3 : AddCommGroup.{u_4} P']
+  (δ : AddMonoidHom.{u_1, u_2} Q P) (δ' : AddMonoidHom.{u_3, u_4} Q' P') (f : AddMonoidHom.{u_2, u_4} P P')
+  (fQ : AddMonoidHom.{u_1, u_3} Q Q') (hc : ∀ (q : Q), Eq.{u_4 + 1} (f (δ q)) (δ' (fQ q))) (x : P),
+  Eq.{u_4 + 1}
+    ((VasiuICM.additiveDifferentialCokernelMap.{u_1, u_2, u_3, u_4} Q P Q' P' δ δ' f fQ hc)
+      ((QuotientAddGroup.mk'.{u_2} (AddMonoidHom.range.{u_1, u_2} δ)) x))
+    ((QuotientAddGroup.mk'.{u_4} (AddMonoidHom.range.{u_3, u_4} δ')) (f x))
+'VasiuICM.additiveDifferentialCokernelMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.additiveDifferentialCokernelMap_surjective.{u_1, u_2, u_3,
+  u_4} : ∀ (Q : Type u_1) (P : Type u_2) (Q' : Type u_3) (P' : Type u_4) [inst : AddCommGroup.{u_1} Q]
+  [inst_1 : AddCommGroup.{u_2} P] [inst_2 : AddCommGroup.{u_3} Q'] [inst_3 : AddCommGroup.{u_4} P']
+  (δ : AddMonoidHom.{u_1, u_2} Q P) (δ' : AddMonoidHom.{u_3, u_4} Q' P') (f : AddMonoidHom.{u_2, u_4} P P')
+  (fQ : AddMonoidHom.{u_1, u_3} Q Q') (hc : ∀ (q : Q), Eq.{u_4 + 1} (f (δ q)) (δ' (fQ q))),
+  Function.Surjective.{u_2 + 1, u_4 + 1} ⇑f →
+    Function.Surjective.{u_2 + 1, u_4 + 1}
+      ⇑(VasiuICM.additiveDifferentialCokernelMap.{u_1, u_2, u_3, u_4} Q P Q' P' δ δ' f fQ hc)
+'VasiuICM.additiveDifferentialCokernelMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.additiveDifferentialCokernelMap_injective.{u_1, u_2, u_3, u_4, u_5,
+  u_6} : ∀ (Q : Type u_1) (P : Type u_2) (Q' : Type u_3) (P' : Type u_4) [inst : AddCommGroup.{u_1} Q]
+  [inst_1 : AddCommGroup.{u_2} P] [inst_2 : AddCommGroup.{u_3} Q'] [inst_3 : AddCommGroup.{u_4} P']
+  (δ : AddMonoidHom.{u_1, u_2} Q P) (δ' : AddMonoidHom.{u_3, u_4} Q' P') (f : AddMonoidHom.{u_2, u_4} P P')
+  (fQ : AddMonoidHom.{u_1, u_3} Q Q') (hc : ∀ (q : Q), Eq.{u_4 + 1} (f (δ q)) (δ' (fQ q))) (Q'' : Type u_5)
+  (P'' : Type u_6) [inst_4 : AddCommGroup.{u_5} Q''] [inst_5 : AddCommGroup.{u_6} P'']
+  (δ'' : AddMonoidHom.{u_5, u_6} Q'' P'') (g : AddMonoidHom.{u_4, u_6} P' P'') (gQ : AddMonoidHom.{u_3, u_5} Q' Q''),
+  (∀ (q : Q'), Eq.{u_6 + 1} (g (δ' q)) (δ'' (gQ q))) →
+    Function.Injective.{u_2 + 1, u_4 + 1} ⇑f →
+      Eq.{u_4 + 1} (AddMonoidHom.range.{u_2, u_4} f) (AddMonoidHom.ker.{u_4, u_6} g) →
+        Eq.{u_3 + 1} (AddMonoidHom.range.{u_1, u_3} fQ) (AddMonoidHom.ker.{u_3, u_5} gQ) →
+          Function.Injective.{u_5 + 1, u_6 + 1} ⇑δ'' →
+            Function.Injective.{u_2 + 1, u_4 + 1}
+              ⇑(VasiuICM.additiveDifferentialCokernelMap.{u_1, u_2, u_3, u_4} Q P Q' P' δ δ' f fQ hc)
+'VasiuICM.additiveDifferentialCokernelMap_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.additiveDifferentialCokernelMap_range_kernel.{u_1, u_2, u_3, u_4, u_5,
+  u_6} : ∀ (Q : Type u_1) (P : Type u_2) (Q' : Type u_3) (P' : Type u_4) [inst : AddCommGroup.{u_1} Q]
+  [inst_1 : AddCommGroup.{u_2} P] [inst_2 : AddCommGroup.{u_3} Q'] [inst_3 : AddCommGroup.{u_4} P']
+  (δ : AddMonoidHom.{u_1, u_2} Q P) (δ' : AddMonoidHom.{u_3, u_4} Q' P') (f : AddMonoidHom.{u_2, u_4} P P')
+  (fQ : AddMonoidHom.{u_1, u_3} Q Q') (hc : ∀ (q : Q), Eq.{u_4 + 1} (f (δ q)) (δ' (fQ q))) (Q'' : Type u_5)
+  (P'' : Type u_6) [inst_4 : AddCommGroup.{u_5} Q''] [inst_5 : AddCommGroup.{u_6} P'']
+  (δ'' : AddMonoidHom.{u_5, u_6} Q'' P'') (g : AddMonoidHom.{u_4, u_6} P' P'') (gQ : AddMonoidHom.{u_3, u_5} Q' Q'')
+  (hc' : ∀ (q : Q'), Eq.{u_6 + 1} (g (δ' q)) (δ'' (gQ q))),
+  Eq.{u_4 + 1} (AddMonoidHom.range.{u_2, u_4} f) (AddMonoidHom.ker.{u_4, u_6} g) →
+    Function.Surjective.{u_3 + 1, u_5 + 1} ⇑gQ →
+      Eq.{u_4 + 1}
+        (AddMonoidHom.range.{u_2, u_4}
+          (VasiuICM.additiveDifferentialCokernelMap.{u_1, u_2, u_3, u_4} Q P Q' P' δ δ' f fQ hc))
+        (AddMonoidHom.ker.{u_4, u_6}
+          (VasiuICM.additiveDifferentialCokernelMap.{u_3, u_4, u_5, u_6} Q' P' Q'' P'' δ' δ'' g gQ hc'))
+'VasiuICM.additiveDifferentialCokernelMap_range_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 81.6ms
+	import 937ms
+	initialization 30.3ms
+	interpretation 110ms
+	linting 1.14ms
+	parsing 0.365ms

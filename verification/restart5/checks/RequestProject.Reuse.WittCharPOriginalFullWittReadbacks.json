@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPOriginalFullWittReadbacks",
+  "start_utc": "2026-11-05T07:19:51.720281+00:00",
+  "source_sha256": "f68aa79fce8cd0c4b1ea56f8338a400e6e156e5f073bafbdebcf13a75691d253",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullWittReadbacks.olean",
+    "RequestProject/Reuse/WittCharPOriginalFullWittReadbacks.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPOriginalFullWittUnique": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullWittUnique.olean",
+        "bytes": 481184,
+        "sha256": "7fea46a33ad070f2a22e1533c54e0026e857c7825088a10131c19d6c8daebb45"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPFullWittVGenerators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFullWittVGenerators.olean",
+        "bytes": 255760,
+        "sha256": "76a6f27372fdc23e3daa6aaa8bda72acc75317acfcbce71f4f248e5b8d6f2cd6"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T07:19:57.089829+00:00",
+  "log_sha256": "ae60fe5c42f8d89f2dbedea269bf238333a63d20b65bb684f02788094f7bb8ef",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullWittReadbacks.olean",
+      "bytes": 360200,
+      "sha256": "8b23919e2477941900130980223bd221550b487434e6df7af70ee568538426ee"
+    }
+  ]
+}

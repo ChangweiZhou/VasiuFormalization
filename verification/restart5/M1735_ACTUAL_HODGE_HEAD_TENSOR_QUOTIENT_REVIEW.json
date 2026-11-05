@@ -1,0 +1,246 @@
+{
+  "review": "M1735 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T05:31:49.331125+00:00",
+  "verdict": "PASS for actual native Hodge head tensor quotient equivalence",
+  "method": "Read-only 5 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPUnitizationHodgeHeadQuotient": {
+      "declarations": {
+        "wittCharPUnitizationRelativeHodge_tmul_right": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPUnitizationRelativeHodge_tmul_head_kernel": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPUnitizationRelativeHodge_eq_tensor_ranges": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPUnitizationHodgeHeadQuotientEquiv": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPUnitizationHodgeHeadQuotientEquiv_tmul": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPUnitizationHodgeHeadQuotient.lean": {
+          "sha256": "f24255b73c9ce208624ef53a81effc3886735fbebedeaa04a57d4db65309c890",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPUnitizationHodgeHeadQuotientIndependent.lean": {
+          "sha256": "3c05db12742f4c236023f95dfa17e4d578d78425f69462b08abb2038a28585ab",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPUnitizationHodgeHeadQuotientOriginalTypeConsumer.lean": {
+          "sha256": "9a4dfdd4524d08552c5aa7c434f98858854bedaddf8e9866bac112652ec7faa4",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPUnitizationHodgeHeadQuotient.json",
+          "sha256": "8dfd9ff0deee4fc1ab369a2d649ae0f882455c4b9b8fe37783564cb9c0b356bf",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPUnitizationHodgeHeadQuotient.log",
+              "sha256": "ec97a9e4767b54fea5ac3fc97673ff5c684a034e2ec0fbc875b4cd17980cf79b",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationHodgeHeadQuotient.lean",
+              "sha256": "f24255b73c9ce208624ef53a81effc3886735fbebedeaa04a57d4db65309c890",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationHodgeHeadQuotient.olean",
+              "sha256": "97d91d1a15328c54f14f8382acf7df43f9b344a9e617f0462af1c046c455cfe9",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationAugmentationHead.olean",
+              "sha256": "9dbd6b57d4ed28f2b0d2e1bfd34de9808a248b6b81040fecd355a90eb53cc205",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationRelativeHodgeObject.olean",
+              "sha256": "45f7c62cc4aa80ae3564385e2b0f258bf2fad140e386a705cdfd3ee385dbe446",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalArbitraryRelativeHodge.olean",
+              "sha256": "0021ad2ae54fdc1c0f2c6acba4c6aa1089d87680a47a6d057189138b8027c349",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Quotient.ilean",
+              "sha256": "a958c3d002c4b43ec95f4e0cdaecb2c1d7fd1a54f7433a8af326e2b2714eb9cf",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Quotient.ilean.hash",
+              "sha256": "6facefce8b0ca17010c9ab459a81897420f8ccd340fec48fca86f07b9b51629d",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Quotient.ir",
+              "sha256": "7554c6a283da957000c668ca6350718a7704cfa521c6e6e1c05e1b8f6b4e27c2",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Quotient.ir.hash",
+              "sha256": "c1d879ccc334ea1fcd97ffab11f68440c9dc15269c2e0cb6cac9ab9a9949e135",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Quotient.olean",
+              "sha256": "93f12269e4690e060ccbac4ca63c1b460351449308b05cbf58ba1dd6b510cef9",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Quotient.olean.hash",
+              "sha256": "1753fc89e7a91c638787af344dc4d4232424388c781e83c6c29fe25a4a8a7c2b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Quotient.olean.private",
+              "sha256": "3fa2d23388f6ef99bb18868ba8488e8fc22051703563070919b7dae5b3980a48",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Quotient.olean.private.hash",
+              "sha256": "8008cda91742c86d06b3cfea6ac9a6324e4e6b9d3eb6d9cb317ddc035b5ac89b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Quotient.olean.server",
+              "sha256": "ba646e3c59ec1772f50d73f48172966394e8fbab9e779a7bdc6e0f84ca7d717d",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Quotient.olean.server.hash",
+              "sha256": "2faa2b8cee41188d22d66bfd0705a0350fce0fa201898168eb481a6bc29a41a9",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Quotient.trace",
+              "sha256": "bf0798120595b853221fea226e4206277864f86c2f89775affec4839c8d4866b",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1735-WittCharPUnitizationHodgeHeadQuotient-Independent-20261105T053014Z.json",
+          "sha256": "8e62c3709fe4f06b40b9744f5d52608cb9be4e995fa7e8a3c1b28f807fa62599",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1735-WittCharPUnitizationHodgeHeadQuotient-Independent-20261105T053014Z.log",
+              "sha256": "cf76b48af38adbe50bdf255677428251a875bc939fd20fcc8f0d5157b24b04e4",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationHodgeHeadQuotientIndependent.lean",
+              "sha256": "3c05db12742f4c236023f95dfa17e4d578d78425f69462b08abb2038a28585ab",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1735-WittCharPUnitizationHodgeHeadQuotient-OriginalTypeConsumer-20261105T053019Z.json",
+          "sha256": "59fc4f2013934ff9dcba052c7bd7ec977a322a19e14d75a8a002a747831d2cdc",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1735-WittCharPUnitizationHodgeHeadQuotient-OriginalTypeConsumer-20261105T053019Z.log",
+              "sha256": "89086c5b844457ac3138512185fd5db5ffa24202584df952267aac86ff8d4b7d",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationHodgeHeadQuotientOriginalTypeConsumer.lean",
+              "sha256": "9a4dfdd4524d08552c5aa7c434f98858854bedaddf8e9866bac112652ec7faa4",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "context_audit": {
+        "variable_blocks_identical": true,
+        "omit_include_lists_identical": true,
+        "local_instance": "Source and consumer use the identical CharP type and characteristic construction; only the local instance name has Consumer appended.",
+        "native_actions": "Restricted WA section map gives the ambient algebra/module and relative ideal compHom action. The native tensor source/target/tower instances are explicit. X carries compHom through the actual restricted constant coefficient. The quotient projectivity input uses originalSubmoduleQuotientModule."
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "first_two": "Pure tensors J tensor Q and ker(head) tensor P belong to the actual Hodge preimage. These declarations omit unused finite/projective P instances and do not require hIP or quotient projectivity. The zero-head proof uses the actual restricted kernel equivalence and zerohead iff, then ideal-times-ambient membership.",
+    "hodge_equality": "Actual original-data Hodge induction proves H is the sum of ranges of ker(head).subtype tensor id and id tensor Q.subtype. The reverse inclusion is proved by tensor induction from the first two membership lemmas. No generation is assumed.",
+    "quotient_equivalence": "Submodule.quotEquivOfEq followed by quotientTensorQuotientEquiv inverse and the surjective native head quotient equivalence tensored with P/Q gives a WA-linear L/H equivalence to X tensor_WA (P/Q).",
+    "generator_readback": "The equivalence sends the class of z tensor u to head(z) tensor [u], by definitional reduction.",
+    "assumptions": "Prime p, characteristic-p base and perfect residue field, residue surjectivity and n/hn; genuine Unitization X with augmentation bound d/hd. Last three retain finite/projective P, hIP and projectivity of P/Q over WA/ker(constant).",
+    "not_required": [
+      "squarezero h2",
+      "D or F",
+      "flatness of Q",
+      "additive Teichmuller section"
+    ],
+    "scope_limits": [
+      "No differential-cokernel module structure asserted.",
+      "No bound independence, packaged Nil_A functor, tangent naturality or representability."
+    ],
+    "universes": "Four independent universes in each of all five checked declarations."
+  }
+}

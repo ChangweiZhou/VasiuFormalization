@@ -1,0 +1,83 @@
+import took 1.58s
+.olean serialization took 6.23s
+typeclass inference of AddCommGroup took 104ms
+typeclass inference of AddZero took 387ms
+typeclass inference of AddZero took 383ms
+typeclass inference of AddCommGroup took 108ms
+typeclass inference of AddZero took 448ms
+typeclass inference of AddZero took 393ms
+tactic execution of Lean.Parser.Tactic.exact took 844ms
+let-to-have transformation took 1.04s
+type checking took 1.56s
+elaboration took 871ms
+VasiuICM.wittCharPModuleChosenTangentMap_functor_map.{u_1, u_2, u_3,
+  u_4} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (P : Type u_4)
+  [inst_6 : AddCommGroup.{u_4} P]
+  [inst_7 : Module.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_8 : Module.Finite.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_9 : Module.Projective.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_4}
+      (HSMul.hSMul.{u_1, u_4, u_4}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_4})
+      Q)
+  (D : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P)
+  (F : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P P)
+  (hact :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P) (q : ↥Q),
+      Eq.{u_4 + 1} (↑q) (HSMul.hSMul.{u_1, u_4, u_4} (↑a) v) →
+        Eq.{u_4 + 1} (D q)
+          (HSMul.hSMul.{u_1, u_4, u_4} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F v)))
+  (hD :
+    Eq.{u_4 + 1}
+      (Submodule.span.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_4, u_4 + 1} ⇑D))
+      Top.top.{u_4})
+  (M : Type u_3) [inst_10 : AddCommGroup.{u_3} M] [inst_11 : Module.{u_1, u_3} A M] (N : Type u_3)
+  [inst_12 : AddCommGroup.{u_3} N] [inst_13 : Module.{u_1, u_3} A N]
+  (f : LinearMap.{u_1, u_1, u_3, u_3} (RingHom.id.{u_1} A) M N)
+  (hproj :
+    Module.Projective.{u_1, u_4}
+      (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (HasQuotient.Quotient.{u_4, u_4} P Q)),
+  let source := VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn P Q hIP D F hact hD M hproj;
+  let target := VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn P Q hIP D F hact hD N hproj;
+  have actual :=
+    AddCommGrpCat.Hom.hom.{max (max u_1 u_3) u_4}
+      (CategoryTheory.Functor.map.{u_3, max (max u_1 u_4) u_3, max u_1 (u_3 + 1),
+          max (max (u_1 + 1) (u_4 + 1)) (u_3 + 1)}
+        (Functor.comp.{u_3, u_3, max (max u_1 u_4) u_3, max u_1 (u_3 + 1), max u_1 (u_3 + 1),
+            max (max (u_1 + 1) (u_4 + 1)) (u_3 + 1)}
+          (VasiuICM.squareZeroModuleNilFunctor.{u_1, u_3} A)
+          (VasiuICM.wittCharPAugmentationNilFunctor.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn P Q hIP D F hact hD hproj))
+        (ModuleCat.ofHom.{u_3, u_1} f));
+  have native :=
+    VasiuICM.wittCharPModuleChosenTangentMap.{u_1, u_2, u_3, u_3, u_4} p A k ρ hρ n hn P Q hIP D F hact hD M N f hproj;
+  Eq.{max (max (u_1 + 1) (u_3 + 1)) (u_4 + 1)} actual native
+'VasiuICM.wittCharPModuleChosenTangentMap_functor_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1s
+cumulative profiling times:
+	.olean serialization 6.23s
+	attribute application 0.582ms
+	elaboration 2.03s
+	fix level params 2.29ms
+	import 1.58s
+	initialization 35ms
+	instantiate metavars 1.73ms
+	interpretation 240ms
+	let-to-have transformation 1.04s
+	linting 6.33ms
+	parsing 4ms
+	process pre-definitions 3.58ms
+	share common exprs 4.68ms
+	tactic execution 858ms
+	type checking 1.57s
+	typeclass inference 4.59s

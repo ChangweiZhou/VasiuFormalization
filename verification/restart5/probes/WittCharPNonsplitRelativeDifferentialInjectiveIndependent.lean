@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPNonsplitRelativeDifferentialInjective
+set_option pp.universes true
+#check @VasiuICM.wittCharPNonsplitRelativeDifferential_injective
+#print axioms VasiuICM.wittCharPNonsplitRelativeDifferential_injective

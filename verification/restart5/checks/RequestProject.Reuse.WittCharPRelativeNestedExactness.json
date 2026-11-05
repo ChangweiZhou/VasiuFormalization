@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCharPRelativeNestedExactness",
+  "start_utc": "2026-11-05T03:32:56.402402+00:00",
+  "source_sha256": "dddee17dc9054092f157482d9d70b11b24fbf9c3e2eaa642f38a178353d6f5f0",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRelativeNestedExactness.olean",
+    "RequestProject/Reuse/WittCharPRelativeNestedExactness.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPRelativeNestedHodge": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRelativeNestedHodge.olean",
+        "bytes": 769408,
+        "sha256": "2664d543591ebfb9b450d7bb247a08e6a89e24f0b5c5f5d67f017c4f24da02b4"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPCompatibleRelativeMaps": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPCompatibleRelativeMaps.olean",
+        "bytes": 2273944,
+        "sha256": "ddade7582f0384b30434149dff56e3c4aa098064e08575d63f4c61f65a554500"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalCanonicalRelativeKernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCanonicalRelativeKernel.olean",
+        "bytes": 771920,
+        "sha256": "d3067ad368c82c4ddf9d238e4bfb4fdacacff32577249b4152103fb28979bf07"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T03:33:16.439573+00:00",
+  "log_sha256": "d531d19f150f863452ebfaa8e497da25139477fa3804cfdf60d1fc128e67169b",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRelativeNestedExactness.olean",
+      "bytes": 868680,
+      "sha256": "cdc9049b1b5b0d37efd82cafe7cc45ec75989e2910264e3dbc67721bf4c323ee"
+    }
+  ]
+}

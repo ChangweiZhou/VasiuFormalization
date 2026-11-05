@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPOriginalRelativeSurjectivity
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalCompatibleRelativeTensorMap_surjective
+#print axioms VasiuICM.wittCharPOriginalCompatibleRelativeTensorMap_surjective
+#check @VasiuICM.wittCharPOriginalCompatibleRelativeHodgeMap_surjective
+#print axioms VasiuICM.wittCharPOriginalCompatibleRelativeHodgeMap_surjective
+#check @VasiuICM.wittCharPOriginalCompatibleRelativeCokernelMap_surjective
+#print axioms VasiuICM.wittCharPOriginalCompatibleRelativeCokernelMap_surjective

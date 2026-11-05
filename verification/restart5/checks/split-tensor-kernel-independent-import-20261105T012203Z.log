@@ -1,0 +1,85 @@
+import took 973ms
+@VasiuICM.splitReductionKernelProjection.{u_1, u_2,
+    u_3} : {R : Type u_1} →
+  {S : Type u_2} →
+    {A : Type u_3} →
+      [inst : CommRing.{u_1} R] →
+        [inst_1 : AddCommGroup.{u_2} S] →
+          [inst_2 : Module.{u_1, u_2} R S] →
+            [inst_3 : AddCommGroup.{u_3} A] →
+              [inst_4 : Module.{u_1, u_3} R A] →
+                (ε : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) S A) →
+                  (i : LinearMap.{u_1, u_1, u_3, u_2} (RingHom.id.{u_1} R) A S) →
+                    Eq.{u_3 + 1} (ε ∘ₗ i) LinearMap.id.{u_1, u_3} →
+                      LinearMap.{u_1, u_1, u_2, u_2} (RingHom.id.{u_1} R) S ↥(LinearMap.ker.{u_1, u_1, u_2, u_3} ε)
+'VasiuICM.splitReductionKernelProjection' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.splitReductionKernelProjection_apply.{u_1, u_2,
+    u_3} : ∀ {R : Type u_1} {S : Type u_2} {A : Type u_3} [inst : CommRing.{u_1} R] [inst_1 : AddCommGroup.{u_2} S]
+  [inst_2 : Module.{u_1, u_2} R S] [inst_3 : AddCommGroup.{u_3} A] [inst_4 : Module.{u_1, u_3} R A]
+  (ε : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) S A)
+  (i : LinearMap.{u_1, u_1, u_3, u_2} (RingHom.id.{u_1} R) A S) (hi : Eq.{u_3 + 1} (ε ∘ₗ i) LinearMap.id.{u_1, u_3})
+  (x : S),
+  Eq.{u_2 + 1} (↑((VasiuICM.splitReductionKernelProjection.{u_1, u_2, u_3} ε i hi) x))
+    (HSub.hSub.{u_2, u_2, u_2} x (i (ε x)))
+'VasiuICM.splitReductionKernelProjection_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.splitReductionKernelProjection_subtype.{u_1, u_2,
+    u_3} : ∀ {R : Type u_1} {S : Type u_2} {A : Type u_3} [inst : CommRing.{u_1} R] [inst_1 : AddCommGroup.{u_2} S]
+  [inst_2 : Module.{u_1, u_2} R S] [inst_3 : AddCommGroup.{u_3} A] [inst_4 : Module.{u_1, u_3} R A]
+  (ε : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) S A)
+  (i : LinearMap.{u_1, u_1, u_3, u_2} (RingHom.id.{u_1} R) A S) (hi : Eq.{u_3 + 1} (ε ∘ₗ i) LinearMap.id.{u_1, u_3}),
+  Eq.{u_2 + 1}
+    (VasiuICM.splitReductionKernelProjection.{u_1, u_2, u_3} ε i hi ∘ₗ
+      Submodule.subtype.{u_1, u_2} (LinearMap.ker.{u_1, u_1, u_2, u_3} ε))
+    LinearMap.id.{u_1, u_2}
+'VasiuICM.splitReductionKernelProjection_subtype' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.splitReductionKernelProjection_complement.{u_1, u_2,
+    u_3} : ∀ {R : Type u_1} {S : Type u_2} {A : Type u_3} [inst : CommRing.{u_1} R] [inst_1 : AddCommGroup.{u_2} S]
+  [inst_2 : Module.{u_1, u_2} R S] [inst_3 : AddCommGroup.{u_3} A] [inst_4 : Module.{u_1, u_3} R A]
+  (ε : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) S A)
+  (i : LinearMap.{u_1, u_1, u_3, u_2} (RingHom.id.{u_1} R) A S) (hi : Eq.{u_3 + 1} (ε ∘ₗ i) LinearMap.id.{u_1, u_3}),
+  Eq.{u_2 + 1}
+    (Submodule.subtype.{u_1, u_2} (LinearMap.ker.{u_1, u_1, u_2, u_3} ε) ∘ₗ
+      VasiuICM.splitReductionKernelProjection.{u_1, u_2, u_3} ε i hi)
+    (HSub.hSub.{u_2, u_2, u_2} LinearMap.id.{u_1, u_2} (i ∘ₗ ε))
+'VasiuICM.splitReductionKernelProjection_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.splitReductionTensorKernel_injective.{u_1, u_2, u_3,
+    u_4} : ∀ {R : Type u_1} {S : Type u_2} {A : Type u_3} [inst : CommRing.{u_1} R] [inst_1 : AddCommGroup.{u_2} S]
+  [inst_2 : Module.{u_1, u_2} R S] [inst_3 : AddCommGroup.{u_3} A] [inst_4 : Module.{u_1, u_3} R A]
+  (ε : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) S A)
+  (i : LinearMap.{u_1, u_1, u_3, u_2} (RingHom.id.{u_1} R) A S),
+  Eq.{u_3 + 1} (ε ∘ₗ i) LinearMap.id.{u_1, u_3} →
+    ∀ (P : Type u_4) [inst_5 : AddCommGroup.{u_4} P] [inst_6 : Module.{u_1, u_4} R P],
+      Function.Injective.{max (u_2 + 1) (u_4 + 1), max (u_2 + 1) (u_4 + 1)}
+        ⇑(LinearMap.rTensor.{u_1, u_4, u_2, u_2} P
+            (Submodule.subtype.{u_1, u_2} (LinearMap.ker.{u_1, u_1, u_2, u_3} ε)))
+'VasiuICM.splitReductionTensorKernel_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.splitReductionTensorKernel_range.{u_1, u_2, u_3,
+    u_4} : ∀ {R : Type u_1} {S : Type u_2} {A : Type u_3} [inst : CommRing.{u_1} R] [inst_1 : AddCommGroup.{u_2} S]
+  [inst_2 : Module.{u_1, u_2} R S] [inst_3 : AddCommGroup.{u_3} A] [inst_4 : Module.{u_1, u_3} R A]
+  (ε : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) S A)
+  (i : LinearMap.{u_1, u_1, u_3, u_2} (RingHom.id.{u_1} R) A S),
+  Eq.{u_3 + 1} (ε ∘ₗ i) LinearMap.id.{u_1, u_3} →
+    ∀ (P : Type u_4) [inst_5 : AddCommGroup.{u_4} P] [inst_6 : Module.{u_1, u_4} R P],
+      Eq.{max (u_2 + 1) (u_4 + 1)}
+        (LinearMap.range.{u_1, u_1, max u_2 u_4, max u_2 u_4}
+          (LinearMap.rTensor.{u_1, u_4, u_2, u_2} P
+            (Submodule.subtype.{u_1, u_2} (LinearMap.ker.{u_1, u_1, u_2, u_3} ε))))
+        (LinearMap.ker.{u_1, u_1, max u_2 u_4, max u_3 u_4} (LinearMap.rTensor.{u_1, u_4, u_2, u_3} P ε))
+'VasiuICM.splitReductionTensorKernel_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.splitReductionTensorKernel_tmul.{u_1, u_2, u_3,
+    u_4} : ∀ {R : Type u_1} {S : Type u_2} {A : Type u_3} [inst : CommRing.{u_1} R] [inst_1 : AddCommGroup.{u_2} S]
+  [inst_2 : Module.{u_1, u_2} R S] [inst_3 : AddCommGroup.{u_3} A] [inst_4 : Module.{u_1, u_3} R A]
+  (ε : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) S A) (P : Type u_4) [inst_5 : AddCommGroup.{u_4} P]
+  [inst_6 : Module.{u_1, u_4} R P] (j : ↥(LinearMap.ker.{u_1, u_1, u_2, u_3} ε)) (x : P),
+  Eq.{max (u_2 + 1) (u_4 + 1)}
+    ((LinearMap.rTensor.{u_1, u_4, u_2, u_2} P (Submodule.subtype.{u_1, u_2} (LinearMap.ker.{u_1, u_1, u_2, u_3} ε)))
+      (TensorProduct.tmul.{u_1, u_2, u_4} R j x))
+    (TensorProduct.tmul.{u_1, u_2, u_4} R (↑j) x)
+'VasiuICM.splitReductionTensorKernel_tmul' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 153ms
+	import 973ms
+	initialization 29.2ms
+	interpretation 125ms
+	linting 1.98ms
+	parsing 0.693ms

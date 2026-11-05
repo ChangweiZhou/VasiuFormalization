@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T00:52:38.748975+00:00",
+  "status": "checked-local; canonical actual additive test map; post-publication cutoff",
+  "parent_milestone": 1688,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPOriginalCanonicalTestAdditiveMap"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalCanonicalTestAdditiveMap.lean",
+      "original_sha256": "ef32dac2c323dedf508e729c425a7f46bdbcbb406b308dedc2d7bc009978c57a"
+    },
+    {
+      "path": "verification/restart5/M1689_CANONICAL_ADDITIVE_MAP_REVIEW.json",
+      "original_sha256": "93393c428631aeaa06dece784775e45a7f35241999674c99b064bcf73a4d072a"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1689.md",
+      "original_sha256": "11d777fbfc91e7a8f4579137f32b91bb4547faa5cb93c37345644e9453299b19"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalCanonicalTestAdditiveMap.json",
+      "original_sha256": "9805dfde8ba6e7219eef6bf1faf37a29695c0c33b95b11244012ca009341c743"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalCanonicalTestAdditiveMap.log",
+      "original_sha256": "c459dc23541e3b4ec7c07a9c682f342de0092151c507c118f36d54b3a8a7b86f"
+    },
+    {
+      "path": "verification/restart5/checks/canonical-additive-consumer-20261105T005054Z.json",
+      "original_sha256": "f4d63eb84bde17637f9163684d57150db59971cb08c4ca944adf63018e925516"
+    },
+    {
+      "path": "verification/restart5/checks/canonical-additive-consumer-20261105T005054Z.log",
+      "original_sha256": "d255f6872454f9fdfea78a1139b498d72c870b586f550eae558265c93b3ca413"
+    },
+    {
+      "path": "verification/restart5/checks/canonical-additive-independent-20261105T005050Z.json",
+      "original_sha256": "d623fcad148fa39a8fea44b44e2d2432f412bd31a32737d1a21a356acf7dfa78"
+    },
+    {
+      "path": "verification/restart5/checks/canonical-additive-independent-20261105T005050Z.log",
+      "original_sha256": "45287650e8b801b1d30ebbc7da1cf38bd9a509a811ab87830a5ecedc6a5b5d0d"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalCanonicalTestAdditiveMapIndependent.lean",
+      "original_sha256": "784f4c179f9f65402d6d1167e14a0d2c0eefd4707bccff1923843f96828892e9"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalCanonicalTestAdditiveMapOriginalTypeConsumer.lean",
+      "original_sha256": "8a9f6320fd5bbf118d758cb330e028849ad8cc4bbf9a384a20273f4ba14a66f9"
+    }
+  ]
+}

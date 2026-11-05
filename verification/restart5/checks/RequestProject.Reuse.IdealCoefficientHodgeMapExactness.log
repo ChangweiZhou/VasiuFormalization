@@ -1,0 +1,38 @@
+import took 1.27s
+VasiuICM.idealCoefficientHodgeMap.{u_1, u_2, u_3,
+  u_4} : (S : Type u_1) →
+  (T : Type u_2) →
+    [inst : CommRing.{u_1} S] →
+      [inst_1 : CommRing.{u_2} T] →
+        (g : RingHom.{u_1, u_2} S T) →
+          (K J : Ideal.{u_1} S) →
+            (KT JT : Ideal.{u_2} T) →
+              LE.le.{u_1} K (Ideal.comap.{u_1, u_2, max u_1 u_2} g KT) →
+                LE.le.{u_1} J (Ideal.comap.{u_1, u_2, max u_1 u_2} g JT) →
+                  (l : Type u_3) →
+                    (t : Type u_4) →
+                      LinearMap.{u_1, u_2, max (max u_1 u_4) u_1 u_3, max (max u_2 u_4) u_2 u_3} g
+                        (Prod.{max u_1 u_3, max u_1 u_4} (l → ↥K) (t → ↥(K ⊓ J)))
+                        (Prod.{max u_2 u_3, max u_2 u_4} (l → ↥KT) (t → ↥(KT ⊓ JT)))
+'VasiuICM.idealCoefficientHodgeMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.idealCoefficientHodgeMap_kernel_iff' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 73.9ms
+	attribute application 1.2ms
+	compilation (IR) 0.659ms
+	compilation (LCNF base) 4.68ms
+	compilation (LCNF mono) 1.35ms
+	elaboration 87.5ms
+	fix level params 1.22ms
+	import 1.27s
+	initialization 29.2ms
+	instantiate metavars 0.934ms
+	interpretation 178ms
+	let-to-have transformation 0.236ms
+	linting 3.73ms
+	parsing 3.59ms
+	process pre-definitions 18.3ms
+	share common exprs 1.97ms
+	tactic execution 52.7ms
+	type checking 50.6ms
+	typeclass inference 199ms

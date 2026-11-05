@@ -1,0 +1,131 @@
+{
+  "created_at_utc": "2026-11-05T07:28:33.720864+00:00",
+  "status": "checked-local; actual full Witt reduction kernel; post-publication cutoff",
+  "parent_milestone": 1755,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.TensorIdealRange",
+    "RequestProject.Reuse.TensorResidueQuotientKernel",
+    "RequestProject.Reuse.WittCharPFullCoefficientReduction"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/TensorIdealRange.lean",
+      "original_sha256": "43ac751c8d926d4220909d617e2d60f491248377bb8221abd20d34628d4bd7be"
+    },
+    {
+      "path": "RequestProject/Reuse/TensorResidueQuotientKernel.lean",
+      "original_sha256": "f4de8f818d0ff58ddae513eb4ede5fac8605150d2a6bfef08394011124ea143a"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPFullCoefficientReduction.lean",
+      "original_sha256": "c5c5d18bb9b88dac45171430c63ca233a8359cdd7fba2baff5173abd1998c9fa"
+    },
+    {
+      "path": "verification/restart5/M1756_ACTUAL_FULL_WITT_REDUCTION_KERNEL_REVIEW.json",
+      "original_sha256": "fe2a7ac79f8644b9c37515bb86a078e6dde9a3b4a51542187221c1618235f8c2"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1756.md",
+      "original_sha256": "c7edb83b1e52bd4b0fd61e9fc7f9ae63e876d8f073dcec45d100ae02a4fe8504"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.TensorIdealRange.json",
+      "original_sha256": "054e74c82135a3f4c5738d7d2f67ad2c950d63665700ee3f42ac0d67f46cc69a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.TensorIdealRange.log",
+      "original_sha256": "44d0211d2afeed66614749992048d73451f31426b1970fe7ab333a15bfa1e780"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.TensorResidueQuotientKernel.json",
+      "original_sha256": "6ff95631d1f692ec3176e9eac1225f8732608ca52a253f98509812711f5aaf41"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.TensorResidueQuotientKernel.log",
+      "original_sha256": "22e5fc88fffaebb7eba602f283954da40ac88a67e960266593e50705ea3201c5"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullCoefficientReduction.json",
+      "original_sha256": "f88b1ce904b1098cab8828dd920377b27a93c96fde8f9fb99116138197f6e875"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFullCoefficientReduction.log",
+      "original_sha256": "dda4915688d6a6993f4595f0ea2d7e40ada0d60be61afac637942ba9de008b8f"
+    },
+    {
+      "path": "verification/restart5/checks/m1756-TensorIdealRange-Independent-20261105T072656Z.json",
+      "original_sha256": "012752aba4305cd180a3ec24f064ab06159923fa46be932f1cc7f379e7fedc40"
+    },
+    {
+      "path": "verification/restart5/checks/m1756-TensorIdealRange-Independent-20261105T072656Z.log",
+      "original_sha256": "ad9a7ff9629d8cabaa833c5b3979236d1b694d526a3119f752dd04a1e88677df"
+    },
+    {
+      "path": "verification/restart5/checks/m1756-TensorIdealRange-OriginalTypeConsumer-20261105T072657Z.json",
+      "original_sha256": "74afeee6e53ca1acebcd2f9e8cd38109906b1a93fca3d2e880a8dee4a19c4b9f"
+    },
+    {
+      "path": "verification/restart5/checks/m1756-TensorIdealRange-OriginalTypeConsumer-20261105T072657Z.log",
+      "original_sha256": "18cf9e7df56db7275aaaafc54bacfc4b68835ae5662890272f5486a3be27c44a"
+    },
+    {
+      "path": "verification/restart5/checks/m1756-TensorResidueQuotientKernel-Independent-20261105T072659Z.json",
+      "original_sha256": "cdff284b43d8b8fd4a8f28a7a76a3f46411e7c754de703a7ff34085cc699309e"
+    },
+    {
+      "path": "verification/restart5/checks/m1756-TensorResidueQuotientKernel-Independent-20261105T072659Z.log",
+      "original_sha256": "1d215720a925cd51ce728e1112ebd12df0bc000e18dc63b664f16b8523bee409"
+    },
+    {
+      "path": "verification/restart5/checks/m1756-TensorResidueQuotientKernel-OriginalTypeConsumer-20261105T072700Z.json",
+      "original_sha256": "353c2ce74eae05c44f5900b7070ce8aca0577cf8d50e75de49ddbc576378dc50"
+    },
+    {
+      "path": "verification/restart5/checks/m1756-TensorResidueQuotientKernel-OriginalTypeConsumer-20261105T072700Z.log",
+      "original_sha256": "672725308bd8e08ce73f958aaf05f1a92d315baca4ae6e48d801120f34ac43e4"
+    },
+    {
+      "path": "verification/restart5/checks/m1756-WittCharPFullCoefficientReduction-Independent-20261105T072703Z.json",
+      "original_sha256": "262e5b84962f46c865fdc3e60cbba42841a66b143fc6e678a5eb109de52a2760"
+    },
+    {
+      "path": "verification/restart5/checks/m1756-WittCharPFullCoefficientReduction-Independent-20261105T072703Z.log",
+      "original_sha256": "0f2de5b4667ad9c504ba8a9cb487dbb383fba7f05cc0828208abf2638c9a5fe6"
+    },
+    {
+      "path": "verification/restart5/checks/m1756-WittCharPFullCoefficientReduction-OriginalTypeConsumer-20261105T072706Z.json",
+      "original_sha256": "249d43b5d18f2da6e85405835b0b10dfabf77e394dedd5d4167b1dcf25c799c5"
+    },
+    {
+      "path": "verification/restart5/checks/m1756-WittCharPFullCoefficientReduction-OriginalTypeConsumer-20261105T072706Z.log",
+      "original_sha256": "1954c9b7f2a7769a81393b6b856a9801f9b79716bce3ba86e69bd29ccee38bcb"
+    },
+    {
+      "path": "verification/restart5/probes/TensorIdealRangeIndependent.lean",
+      "original_sha256": "5073aaa6067e6ddde342821cf26247bb0c2e35ffbb2137cb7ceb6246ea0f1baf"
+    },
+    {
+      "path": "verification/restart5/probes/TensorIdealRangeOriginalTypeConsumer.lean",
+      "original_sha256": "5a31a08d2e39770271cc4b798c5732a12fabbbf543588078f9318a48565bea70"
+    },
+    {
+      "path": "verification/restart5/probes/TensorResidueQuotientKernelIndependent.lean",
+      "original_sha256": "234ffd56da740693b6ffced96292ec14d6d0452ab81ee693752bf3d6b0dc863d"
+    },
+    {
+      "path": "verification/restart5/probes/TensorResidueQuotientKernelOriginalTypeConsumer.lean",
+      "original_sha256": "d46f57c81170166fa1393bf181df30e92efb3e7763054a1aea5fa011e124140f"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullCoefficientReductionIndependent.lean",
+      "original_sha256": "7fa02314d3603eb3cea03c4e1207ad1dff69afff7789f1f6937dc16c712ab9e2"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFullCoefficientReductionOriginalTypeConsumer.lean",
+      "original_sha256": "bfc5bdf601bfe9f072ef2be965e212d2447b6ffb00df162a4ae848e35fc2e0a6"
+    }
+  ]
+}

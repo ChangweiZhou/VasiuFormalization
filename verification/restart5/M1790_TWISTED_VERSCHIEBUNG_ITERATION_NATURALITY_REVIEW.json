@@ -1,0 +1,129 @@
+{
+  "review": "M1790 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T10:01:10.191066+00:00",
+  "verdict": "PASS for generic genuine dependent iteration naturality",
+  "method": "Read-only 1 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "TwistedVerschiebungIterationNaturality": {
+      "declarations": {
+        "twistedVerschiebungIterate_natural": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/TwistedVerschiebungIterationNaturality.lean": {
+          "sha256": "e90197e7c567d5818c3de7b14dc41816b9c4a7d7789d0b570c3a77ffb75a954c",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/TwistedVerschiebungIterationNaturalityIndependent.lean": {
+          "sha256": "6770d32d4a89759751e5a2925c17c21b4a4347abf56a50ff1d6c70e0cae280ca",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/TwistedVerschiebungIterationNaturalityOriginalTypeConsumer.lean": {
+          "sha256": "1f0ef38c7e6b2276f315228fbc3c5c7db4888a48f5d3c428c76bf661e8570cb9",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TwistedVerschiebungIterationNaturality.json",
+          "sha256": "a59eb608aff26ec3fb4a6d75105d3b3f2dec6c509b56cf042c9981a6b82a6c73",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TwistedVerschiebungIterationNaturality.log",
+              "sha256": "3f7b489d16c08d772d604840482b5594271e88144d2be6a46ab14f284922e47b",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TwistedVerschiebungIterationNaturality.lean",
+              "sha256": "e90197e7c567d5818c3de7b14dc41816b9c4a7d7789d0b570c3a77ffb75a954c",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungIterationNaturality.olean",
+              "sha256": "81326301b8d52b2de91bb002d20b840434d791003edfbc0d510e633e9db1f356",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungIteration.olean",
+              "sha256": "d9a8877ecefb98216e1607a2fb9bfc57ec91e3596d1b113fecc828edfd03a245",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungStepNaturality.olean",
+              "sha256": "14203d53d8a8a7dee0bbab4deaf1ea78ccaaba403555c48c5c38a6b24799fb3c",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-verschiebung-iteration-naturality-independent-20261105T095906Z.json",
+          "sha256": "408e4b5e1bb672a4d7c96331f094bc40170d6ff6ef65eae56c104dcdadae3edc",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-verschiebung-iteration-naturality-independent-20261105T095906Z.log",
+              "sha256": "4ec82fc8c0b6edfec4f5a585e1764235f29b2c2d26e988276b2ad526b5a3e56a",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TwistedVerschiebungIterationNaturalityIndependent.lean",
+              "sha256": "6770d32d4a89759751e5a2925c17c21b4a4347abf56a50ff1d6c70e0cae280ca",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-verschiebung-iteration-naturality-original-type-consumer-20261105T095907Z.json",
+          "sha256": "e34546b05e08c0dbcb65ace616c04e2f0544ea88d6f288011dde125df1fdb054",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-verschiebung-iteration-naturality-original-type-consumer-20261105T095907Z.log",
+              "sha256": "72d2a233e946d850bc5aa0f1acfc8a9c0919c4168f0f566ce128290f3a66d25c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TwistedVerschiebungIterationNaturalityOriginalTypeConsumer.lean",
+              "sha256": "1f0ef38c7e6b2276f315228fbc3c5c7db4888a48f5d3c428c76bf661e8570cb9",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "context_audit": {
+    "complete_variables_identical": true,
+    "universes_identical": true,
+    "complete_dependent_native_tensor_actions_preserved": true
+  },
+  "mathematical_audit": {
+    "statement": "For arbitrary W/sigma, P/P2, W-linear a and supplied V/V2 satisfying the original native sigma-tensor V-square, proves for every n that map_power(n)(a).comp Iterate(V,n)=Iterate(V2,n).comp a. Three independent universes; all n-dependent source and target native tensor actions retained.",
+    "proof": "Nat induction. Base uses actual identity-twist tensor-unit and map_tmul. Successor instantiates derived step naturality at tau=power(n), evaluates on Iterate(V,n,x), then composes with induction equality by congrArg and transitivity. Local native n/n+1/composite tensor actions explicitly installed; no extra all-n square premise.",
+    "scope_limits": [
+      "Generic conditional naturality from supplied one-step V-square",
+      "No actual canonical full-Witt specialization in this packet",
+      "No nilpotence or first/second coherence claim",
+      "No inversion, carrier-erasing Function.iterate, category equivalence or geometric conclusion"
+    ],
+    "verification": "Exact complete consumer type/context, three-universe head, standard axioms and current named/independent/full-consumer source/log/binary/artifact/dependency chains verified. Failed native-instance/transitivity variants retained; no proof-source edits or compiler run."
+  }
+}

@@ -1,0 +1,65 @@
+import took 1.23s
+VasiuICM.idealCoefficientHodgeMap.{u_1, u_2, u_3,
+  u_4} : (S : Type u_1) →
+  (T : Type u_2) →
+    [inst : CommRing.{u_1} S] →
+      [inst_1 : CommRing.{u_2} T] →
+        (g : RingHom.{u_1, u_2} S T) →
+          (K J : Ideal.{u_1} S) →
+            (KT JT : Ideal.{u_2} T) →
+              LE.le.{u_1} K (Ideal.comap.{u_1, u_2, max u_1 u_2} g KT) →
+                LE.le.{u_1} J (Ideal.comap.{u_1, u_2, max u_1 u_2} g JT) →
+                  (l : Type u_3) →
+                    (t : Type u_4) →
+                      LinearMap.{u_1, u_2, max (max u_1 u_4) u_1 u_3, max (max u_2 u_4) u_2 u_3} g
+                        (Prod.{max u_1 u_3, max u_1 u_4} (l → ↥K) (t → ↥(K ⊓ J)))
+                        (Prod.{max u_2 u_3, max u_2 u_4} (l → ↥KT) (t → ↥(KT ⊓ JT)))
+'VasiuICM.idealCoefficientHodgeMap' depends on axioms: [propext, Quot.sound]
+VasiuICM.idealCoefficientHodgeMap_fst.{u_1, u_2, u_3,
+  u_4} : ∀ (S : Type u_1) (T : Type u_2) [inst : CommRing.{u_1} S] [inst_1 : CommRing.{u_2} T]
+  (g : RingHom.{u_1, u_2} S T) (K J : Ideal.{u_1} S) (KT JT : Ideal.{u_2} T)
+  (hK : LE.le.{u_1} K (Ideal.comap.{u_1, u_2, max u_1 u_2} g KT))
+  (hJ : LE.le.{u_1} J (Ideal.comap.{u_1, u_2, max u_1 u_2} g JT)) (l : Type u_3) (t : Type u_4)
+  (x : Prod.{max u_1 u_3, max u_1 u_4} (l → ↥K) (t → ↥(K ⊓ J))) (a : l),
+  Eq.{u_2 + 1} (↑(((VasiuICM.idealCoefficientHodgeMap.{u_1, u_2, u_3, u_4} S T g K J KT JT hK hJ l t) x).1 a))
+    (g ↑(x.1 a))
+'VasiuICM.idealCoefficientHodgeMap_fst' depends on axioms: [propext, Quot.sound]
+VasiuICM.idealCoefficientHodgeMap_snd.{u_1, u_2, u_3,
+  u_4} : ∀ (S : Type u_1) (T : Type u_2) [inst : CommRing.{u_1} S] [inst_1 : CommRing.{u_2} T]
+  (g : RingHom.{u_1, u_2} S T) (K J : Ideal.{u_1} S) (KT JT : Ideal.{u_2} T)
+  (hK : LE.le.{u_1} K (Ideal.comap.{u_1, u_2, max u_1 u_2} g KT))
+  (hJ : LE.le.{u_1} J (Ideal.comap.{u_1, u_2, max u_1 u_2} g JT)) (l : Type u_3) (t : Type u_4)
+  (x : Prod.{max u_1 u_3, max u_1 u_4} (l → ↥K) (t → ↥(K ⊓ J))) (b : t),
+  Eq.{u_2 + 1} (↑(((VasiuICM.idealCoefficientHodgeMap.{u_1, u_2, u_3, u_4} S T g K J KT JT hK hJ l t) x).2 b))
+    (g ↑(x.2 b))
+'VasiuICM.idealCoefficientHodgeMap_snd' depends on axioms: [propext, Quot.sound]
+VasiuICM.idealCoefficientHodgeMap_surjective.{u_1, u_2, u_3,
+  u_4} : ∀ (S : Type u_1) (T : Type u_2) [inst : CommRing.{u_1} S] [inst_1 : CommRing.{u_2} T]
+  (g : RingHom.{u_1, u_2} S T) (K J : Ideal.{u_1} S) (KT JT : Ideal.{u_2} T)
+  (hK : LE.le.{u_1} K (Ideal.comap.{u_1, u_2, max u_1 u_2} g KT))
+  (hJ : LE.le.{u_1} J (Ideal.comap.{u_1, u_2, max u_1 u_2} g JT)) (l : Type u_3) (t : Type u_4),
+  (∀ (y : ↥KT), ∃ x, Eq.{u_2 + 1} (g ↑x) ↑y) →
+    (∀ (y : ↥(KT ⊓ JT)), ∃ x, Eq.{u_2 + 1} (g ↑x) ↑y) →
+      Function.Surjective.{max (max (u_1 + 1) (u_3 + 1)) (u_4 + 1), max (max (u_2 + 1) (u_3 + 1)) (u_4 + 1)}
+        ⇑(VasiuICM.idealCoefficientHodgeMap.{u_1, u_2, u_3, u_4} S T g K J KT JT hK hJ l t)
+'VasiuICM.idealCoefficientHodgeMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.idealCoefficientHodgeMap_kernel_iff.{u_1, u_2, u_3,
+  u_4} : ∀ (S : Type u_1) (T : Type u_2) [inst : CommRing.{u_1} S] [inst_1 : CommRing.{u_2} T]
+  (g : RingHom.{u_1, u_2} S T) (K J : Ideal.{u_1} S) (KT JT : Ideal.{u_2} T)
+  (hK : LE.le.{u_1} K (Ideal.comap.{u_1, u_2, max u_1 u_2} g KT))
+  (hJ : LE.le.{u_1} J (Ideal.comap.{u_1, u_2, max u_1 u_2} g JT)) (l : Type u_3) (t : Type u_4)
+  (x : Prod.{max u_1 u_3, max u_1 u_4} (l → ↥K) (t → ↥(K ⊓ J))),
+  Iff
+    (Eq.{max (max (u_2 + 1) (u_3 + 1)) (u_4 + 1)}
+      ((VasiuICM.idealCoefficientHodgeMap.{u_1, u_2, u_3, u_4} S T g K J KT JT hK hJ l t) x) 0)
+    (And (∀ (a : l), Membership.mem.{u_1, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} g) ↑(x.1 a))
+      (∀ (b : t), Membership.mem.{u_1, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} g) ↑(x.2 b)))
+'VasiuICM.idealCoefficientHodgeMap_kernel_iff' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 51.4ms
+	import 1.23s
+	initialization 30.4ms
+	interpretation 152ms
+	linting 1.03ms
+	parsing 0.395ms
+	typeclass inference 4.21ms

@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPFrobeniusNilThetaHodgeEquiv
+set_option pp.universes true
+#check @VasiuICM.wittCharPFrobeniusNilThetaHodgeEquiv
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaHodgeEquiv
+#check @VasiuICM.wittCharPFrobeniusNilThetaHodgeEquiv_coe
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaHodgeEquiv_coe
+#check @VasiuICM.wittCharPFrobeniusNilThetaHodgeEquiv_symm_coe
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaHodgeEquiv_symm_coe

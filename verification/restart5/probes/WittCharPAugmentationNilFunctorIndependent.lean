@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPAugmentationNilFunctor
+set_option pp.universes true
+#check @VasiuICM.wittCharPAugmentationNilFunctor
+#print axioms VasiuICM.wittCharPAugmentationNilFunctor

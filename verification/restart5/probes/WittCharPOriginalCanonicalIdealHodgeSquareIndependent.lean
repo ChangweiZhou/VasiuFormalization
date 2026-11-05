@@ -1,0 +1,7 @@
+import RequestProject.Reuse.WittCharPOriginalCanonicalIdealHodgeSquare
+
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalCanonicalIdealTensor_square
+#print axioms VasiuICM.wittCharPOriginalCanonicalIdealTensor_square
+#check @VasiuICM.wittCharPOriginalCanonicalRelativeHodge_square
+#print axioms VasiuICM.wittCharPOriginalCanonicalRelativeHodge_square

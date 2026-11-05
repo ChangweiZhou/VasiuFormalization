@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPOriginalRelativeOperators
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalRelativeOperators
+#print axioms VasiuICM.wittCharPOriginalRelativeOperators
+#check @VasiuICM.wittCharPOriginalRelativeOperators_readback
+#print axioms VasiuICM.wittCharPOriginalRelativeOperators_readback

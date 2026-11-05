@@ -1,0 +1,176 @@
+import took 1.22s
+VasiuICM.augmentationNilTangent.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    CategoryTheory.Functor.{u_1, u_2, u_1 + 1, u_2 + 1} (VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+        AddCommGrpCat.{u_2} →
+      ModuleCat.{u_1, u_1} A → Type u_2
+'VasiuICM.augmentationNilTangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.augmentationNilTangentMap.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (G :
+        CategoryTheory.Functor.{u_1, u_2, u_1 + 1, u_2 + 1} (VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+          AddCommGrpCat.{u_2}) →
+      (M N : ModuleCat.{u_1, u_1} A) →
+        Quiver.Hom.{u_1, u_1 + 1} M N →
+          AddMonoidHom.{u_2, u_2} (VasiuICM.augmentationNilTangent.{u_1, u_2} A G M)
+            (VasiuICM.augmentationNilTangent.{u_1, u_2} A G N)
+'VasiuICM.augmentationNilTangentMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.augmentationNilTangentDirectSumMap.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (G :
+        CategoryTheory.Functor.{u_1, u_2, u_1 + 1, u_2 + 1} (VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+          AddCommGrpCat.{u_2}) →
+      (ι : Type u_1) →
+        [DecidableEq.{u_1 + 1} ι] →
+          (M : ι → ModuleCat.{u_1, u_1} A) →
+            AddMonoidHom.{max u_2 u_1, u_2}
+              (DirectSum.{u_1, u_2} ι fun i => VasiuICM.augmentationNilTangent.{u_1, u_2} A G (M i))
+              (VasiuICM.augmentationNilTangent.{u_1, u_2} A G
+                (ModuleCat.of.{u_1, u_1} A (DirectSum.{u_1, u_1} ι fun i => ↑(M i))))
+'VasiuICM.augmentationNilTangentDirectSumMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 119ms
+VasiuICM.augmentationNilTangentDirectSumMap_summand.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A]
+  (G :
+    CategoryTheory.Functor.{u_1, u_2, u_1 + 1, u_2 + 1} (VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+      AddCommGrpCat.{u_2})
+  (ι : Type u_1) [inst_1 : DecidableEq.{u_1 + 1} ι] (M : ι → ModuleCat.{u_1, u_1} A) (i : ι)
+  (z : VasiuICM.augmentationNilTangent.{u_1, u_2} A G (M i)),
+  Eq.{u_2 + 1}
+    ((VasiuICM.augmentationNilTangentDirectSumMap.{u_1, u_2} A G ι M)
+      ((DirectSum.of.{u_1, u_2} (fun i => VasiuICM.augmentationNilTangent.{u_1, u_2} A G (M i)) i) z))
+    ((VasiuICM.augmentationNilTangentMap.{u_1, u_2} A G (M i)
+        (ModuleCat.of.{u_1, u_1} A (DirectSum.{u_1, u_1} ι fun i => ↑(M i)))
+        (ModuleCat.ofHom.{u_1, u_1} (DirectSum.lof.{u_1, u_1, u_1} A ι (fun i => ↑(M i)) i)))
+      z)
+'VasiuICM.augmentationNilTangentDirectSumMap_summand' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 124ms
+VasiuICM.AugmentationNilDef80Criterion.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    CategoryTheory.Functor.{u_1, u_2, u_1 + 1, u_2 + 1} (VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+        AddCommGrpCat.{u_2} →
+      Type (max (u_1 + 1) u_2)
+'VasiuICM.AugmentationNilDef80Criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 130ms
+@VasiuICM.AugmentationNilDef80Criterion.mk.{u_1,
+    u_2} : {A : Type u_1} →
+  [inst : CommRing.{u_1} A] →
+    {G :
+        CategoryTheory.Functor.{u_1, u_2, u_1 + 1, u_2 + 1} (VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+          AddCommGrpCat.{u_2}} →
+      (∀ (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+          [Subsingleton.{u_1 + 1} (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)],
+          Subsingleton.{u_2 + 1} ↑(CategoryTheory.Functor.obj.{u_1, u_2, u_1 + 1, u_2 + 1} G X)) →
+        (∀ (Z X Y : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A) (i : Quiver.Hom.{u_1, u_1 + 1} Z X)
+            (q : Quiver.Hom.{u_1, u_1 + 1} X Y),
+            Function.Injective.{u_1 + 1, u_1 + 1} ⇑(CategoryTheory.ConcreteCategory.hom.{u_1, u_1, u_1 + 1, u_1} i) →
+              Function.Surjective.{u_1 + 1, u_1 + 1} ⇑(CategoryTheory.ConcreteCategory.hom.{u_1, u_1, u_1 + 1, u_1} q) →
+                Eq.{u_1 + 1}
+                    (Set.range.{u_1, u_1 + 1} ⇑(CategoryTheory.ConcreteCategory.hom.{u_1, u_1, u_1 + 1, u_1} i))
+                    (setOf.{u_1} fun x =>
+                      Eq.{u_1 + 1} ((CategoryTheory.ConcreteCategory.hom.{u_1, u_1, u_1 + 1, u_1} q) x) 0) →
+                  And
+                    (Function.Injective.{u_2 + 1, u_2 + 1}
+                      ⇑(AddCommGrpCat.Hom.hom.{u_2} (CategoryTheory.Functor.map.{u_1, u_2, u_1 + 1, u_2 + 1} G i)))
+                    (And
+                      (Eq.{u_2 + 1}
+                        (AddMonoidHom.range.{u_2, u_2}
+                          (AddCommGrpCat.Hom.hom.{u_2} (CategoryTheory.Functor.map.{u_1, u_2, u_1 + 1, u_2 + 1} G i)))
+                        (AddMonoidHom.ker.{u_2, u_2}
+                          (AddCommGrpCat.Hom.hom.{u_2} (CategoryTheory.Functor.map.{u_1, u_2, u_1 + 1, u_2 + 1} G q))))
+                      (Function.Surjective.{u_2 + 1, u_2 + 1}
+                        ⇑(AddCommGrpCat.Hom.hom.{u_2}
+                            (CategoryTheory.Functor.map.{u_1, u_2, u_1 + 1, u_2 + 1} G q))))) →
+          (tangent_module :
+              (M : ModuleCat.{u_1, u_1} A) → Module.{u_1, u_2} A (VasiuICM.augmentationNilTangent.{u_1, u_2} A G M)) →
+            (∀ (M : ModuleCat.{u_1, u_1} A) (a : A) (z : VasiuICM.augmentationNilTangent.{u_1, u_2} A G M),
+                Eq.{u_2 + 1} (HSMul.hSMul.{u_1, u_2, u_2} a z)
+                  ((VasiuICM.augmentationNilTangentMap.{u_1, u_2} A G M M
+                      (ModuleCat.ofHom.{u_1, u_1} (HSMul.hSMul.{u_1, u_1, u_1} a LinearMap.id.{u_1, u_1})))
+                    z)) →
+              (∀ (ι : Type u_1) [inst_1 : DecidableEq.{u_1 + 1} ι] (M : ι → ModuleCat.{u_1, u_1} A),
+                  Function.Bijective.{max (u_1 + 1) (u_2 + 1), u_2 + 1}
+                    ⇑(VasiuICM.augmentationNilTangentDirectSumMap.{u_1, u_2} A G ι M)) →
+                And
+                    (Module.Finite.{u_1, u_2} A
+                      (VasiuICM.augmentationNilTangent.{u_1, u_2} A G (ModuleCat.of.{u_1, u_1} A A)))
+                    (Module.Projective.{u_1, u_2} A
+                      (VasiuICM.augmentationNilTangent.{u_1, u_2} A G (ModuleCat.of.{u_1, u_1} A A))) →
+                  VasiuICM.AugmentationNilDef80Criterion.{u_1, u_2} A G
+@VasiuICM.AugmentationNilDef80Criterion.zero.{u_1,
+    u_2} : ∀ {A : Type u_1} [inst : CommRing.{u_1} A]
+  {G :
+    CategoryTheory.Functor.{u_1, u_2, u_1 + 1, u_2 + 1} (VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+      AddCommGrpCat.{u_2}}
+  (self : VasiuICM.AugmentationNilDef80Criterion.{u_1, u_2} A G) (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+  [Subsingleton.{u_1 + 1} (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)],
+  Subsingleton.{u_2 + 1} ↑(CategoryTheory.Functor.obj.{u_1, u_2, u_1 + 1, u_2 + 1} G X)
+@VasiuICM.AugmentationNilDef80Criterion.exact_row.{u_1,
+    u_2} : ∀ {A : Type u_1} [inst : CommRing.{u_1} A]
+  {G :
+    CategoryTheory.Functor.{u_1, u_2, u_1 + 1, u_2 + 1} (VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+      AddCommGrpCat.{u_2}}
+  (self : VasiuICM.AugmentationNilDef80Criterion.{u_1, u_2} A G) (Z X Y : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+  (i : Quiver.Hom.{u_1, u_1 + 1} Z X) (q : Quiver.Hom.{u_1, u_1 + 1} X Y),
+  Function.Injective.{u_1 + 1, u_1 + 1} ⇑(CategoryTheory.ConcreteCategory.hom.{u_1, u_1, u_1 + 1, u_1} i) →
+    Function.Surjective.{u_1 + 1, u_1 + 1} ⇑(CategoryTheory.ConcreteCategory.hom.{u_1, u_1, u_1 + 1, u_1} q) →
+      Eq.{u_1 + 1} (Set.range.{u_1, u_1 + 1} ⇑(CategoryTheory.ConcreteCategory.hom.{u_1, u_1, u_1 + 1, u_1} i))
+          (setOf.{u_1} fun x => Eq.{u_1 + 1} ((CategoryTheory.ConcreteCategory.hom.{u_1, u_1, u_1 + 1, u_1} q) x) 0) →
+        And
+          (Function.Injective.{u_2 + 1, u_2 + 1}
+            ⇑(AddCommGrpCat.Hom.hom.{u_2} (CategoryTheory.Functor.map.{u_1, u_2, u_1 + 1, u_2 + 1} G i)))
+          (And
+            (Eq.{u_2 + 1}
+              (AddMonoidHom.range.{u_2, u_2}
+                (AddCommGrpCat.Hom.hom.{u_2} (CategoryTheory.Functor.map.{u_1, u_2, u_1 + 1, u_2 + 1} G i)))
+              (AddMonoidHom.ker.{u_2, u_2}
+                (AddCommGrpCat.Hom.hom.{u_2} (CategoryTheory.Functor.map.{u_1, u_2, u_1 + 1, u_2 + 1} G q))))
+            (Function.Surjective.{u_2 + 1, u_2 + 1}
+              ⇑(AddCommGrpCat.Hom.hom.{u_2} (CategoryTheory.Functor.map.{u_1, u_2, u_1 + 1, u_2 + 1} G q))))
+@VasiuICM.AugmentationNilDef80Criterion.tangent_module.{u_1,
+    u_2} : {A : Type u_1} →
+  [inst : CommRing.{u_1} A] →
+    {G :
+        CategoryTheory.Functor.{u_1, u_2, u_1 + 1, u_2 + 1} (VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+          AddCommGrpCat.{u_2}} →
+      VasiuICM.AugmentationNilDef80Criterion.{u_1, u_2} A G →
+        (M : ModuleCat.{u_1, u_1} A) → Module.{u_1, u_2} A (VasiuICM.augmentationNilTangent.{u_1, u_2} A G M)
+@VasiuICM.AugmentationNilDef80Criterion.tangent_scalar.{u_1,
+    u_2} : ∀ {A : Type u_1} [inst : CommRing.{u_1} A]
+  {G :
+    CategoryTheory.Functor.{u_1, u_2, u_1 + 1, u_2 + 1} (VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+      AddCommGrpCat.{u_2}}
+  (self : VasiuICM.AugmentationNilDef80Criterion.{u_1, u_2} A G) (M : ModuleCat.{u_1, u_1} A) (a : A)
+  (z : VasiuICM.augmentationNilTangent.{u_1, u_2} A G M),
+  Eq.{u_2 + 1} (HSMul.hSMul.{u_1, u_2, u_2} a z)
+    ((VasiuICM.augmentationNilTangentMap.{u_1, u_2} A G M M
+        (ModuleCat.ofHom.{u_1, u_1} (HSMul.hSMul.{u_1, u_1, u_1} a LinearMap.id.{u_1, u_1})))
+      z)
+@VasiuICM.AugmentationNilDef80Criterion.tangent_directSum.{u_1,
+    u_2} : ∀ {A : Type u_1} [inst : CommRing.{u_1} A]
+  {G :
+    CategoryTheory.Functor.{u_1, u_2, u_1 + 1, u_2 + 1} (VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+      AddCommGrpCat.{u_2}}
+  (self : VasiuICM.AugmentationNilDef80Criterion.{u_1, u_2} A G) (ι : Type u_1) [inst_1 : DecidableEq.{u_1 + 1} ι]
+  (M : ι → ModuleCat.{u_1, u_1} A),
+  Function.Bijective.{max (u_1 + 1) (u_2 + 1), u_2 + 1}
+    ⇑(VasiuICM.augmentationNilTangentDirectSumMap.{u_1, u_2} A G ι M)
+@VasiuICM.AugmentationNilDef80Criterion.tangent_base_finite_projective.{u_1,
+    u_2} : ∀ {A : Type u_1} [inst : CommRing.{u_1} A]
+  {G :
+    CategoryTheory.Functor.{u_1, u_2, u_1 + 1, u_2 + 1} (VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+      AddCommGrpCat.{u_2}}
+  (self : VasiuICM.AugmentationNilDef80Criterion.{u_1, u_2} A G),
+  And (Module.Finite.{u_1, u_2} A (VasiuICM.augmentationNilTangent.{u_1, u_2} A G (ModuleCat.of.{u_1, u_1} A A)))
+    (Module.Projective.{u_1, u_2} A (VasiuICM.augmentationNilTangent.{u_1, u_2} A G (ModuleCat.of.{u_1, u_1} A A)))
+cumulative profiling times:
+	elaboration 479ms
+	import 1.22s
+	initialization 32.9ms
+	interpretation 151ms
+	linting 2.56ms
+	parsing 0.661ms

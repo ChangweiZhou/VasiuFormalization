@@ -1,0 +1,3 @@
+# M1764 — Independent full-test operators
+
+Original restricted weak-window hypotheses produce normal coordinates internally and uniquely construct full-B operators on flattened W(B) tensor_WA P with the literal enlarged original-Q Hodge submodule. Full coefficient frame compatibility supplies original-generator readbacks, full ideal action and divided span. Canonical operators are selected from the proved unique pair, not defined by transport through a comparison. Nine declarations/twelve gates. Original characteristic-p/perfect-residue test hypotheses remain; no F/V nilpotence, relative differential comparison, equivalence or purity claim. Private beyond M1686.

@@ -1,0 +1,136 @@
+{
+  "review": "M1828 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T11:43:36.135372+00:00",
+  "verdict": "PASS for Nested enlarged Hodge flattening",
+  "method": "Read-only 2 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "RingHomTensorEnlargedHodgeFlatten": {
+      "declarations": {
+        "ringHomTensorFlatten_normalCoordinates": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "ringHomTensorFlatten_enlargedHodge_mem_iff": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/RingHomTensorEnlargedHodgeFlatten.lean": {
+          "sha256": "13a205536912a13aae08467b9ca280e44d0ca01efe81c0517173c94a17326e88",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/RingHomTensorEnlargedHodgeFlattenIndependent.lean": {
+          "sha256": "cb3fbef7f4394cd344085af5e3dd9cffac6280a63b10868970dcb664f23eaf5b",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/RingHomTensorEnlargedHodgeFlattenOriginalTypeConsumer.lean": {
+          "sha256": "6bbd3f421699d293e34c53aceff4a343ef4bf571775bd1a92bb8640877ba6019",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RingHomTensorEnlargedHodgeFlatten.json",
+          "sha256": "a94d21ea1df176c46e4dec5a824e844ef3f8290bd50af508504ed582a4cd160b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RingHomTensorEnlargedHodgeFlatten.log",
+              "sha256": "b006d65faae5e858ae6417553bc6d89fe70f1f22807ddb6d116d3886c618ee1c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/RingHomTensorEnlargedHodgeFlatten.lean",
+              "sha256": "13a205536912a13aae08467b9ca280e44d0ca01efe81c0517173c94a17326e88",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorEnlargedHodgeFlatten.olean",
+              "sha256": "1b43bd50e0cb854840012f730ee29b7c516c8385e234561da4a6fcfa22ffcf31",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorFlatten.olean",
+              "sha256": "c30f997ebbab9a6aa9fc02ccd1ce6b5e5ec8bca5b1ca8f9ae352d13c840dcf4c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedHodge.olean",
+              "sha256": "a97914ab472177055fff102e6f5b3977120784602ec1a5d068ab7d5791acfdf5",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1828-flatten-independent-20261105T114126Z.json",
+          "sha256": "b0751093bf37621a05c5e69376ed71eba1e06b1fc2a152debc2c70419d7a33b6",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1828-flatten-independent-20261105T114126Z.log",
+              "sha256": "c69c9f47b831a582cad02f9c9daf20a86ac7bbbad5805e541cbf95d29bef4940",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/RingHomTensorEnlargedHodgeFlattenIndependent.lean",
+              "sha256": "cb3fbef7f4394cd344085af5e3dd9cffac6280a63b10868970dcb664f23eaf5b",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1828-flatten-consumer-20261105T114128Z.json",
+          "sha256": "37ff4a9e13d107c03e0a471a5c2a62a8e11100609704845aab3e1c207e6ab0aa",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1828-flatten-consumer-20261105T114128Z.log",
+              "sha256": "0409987143b6478524797c37495bc6ce90153aae6f85e4f3a785f2b28c0ab7b7",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/RingHomTensorEnlargedHodgeFlattenOriginalTypeConsumer.lean",
+              "sha256": "6bbd3f421699d293e34c53aceff4a343ef4bf571775bd1a92bb8640877ba6019",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "context_and_includes_identical": true,
+    "coordinates": "Actual nested-to-direct flattening commutes with normal coordinate equivalences; double tensor induction reduces to ring-map multiplication and scalar commutativity on coordinates.",
+    "hodge": "QS is literal image(S tensor Q)+J ambient. Derives its normal certificate from existing enlarged-Hodge theorem, derives I\u2192K compatibility from hIJ/hJK, then identifies direct and nested enlarged Hodge with identical idealNormalInclusion(T,K) range through coordinate square. No Hodge reflection premise.",
+    "native_types": "All native tensor additive groups/outer modules for P,Q,QS retained. Full example consumers matched exact source statement bytes modulo whitespace and declaration names. Six universes both.",
+    "hypotheses": "Supplied finite normal coordinate equivalence e, hQ for original I-Hodge, and ideal preservation I\u2192J\u2192K. No surjectivity/flatness assumption; no D/F.",
+    "exclusions": [
+      "No actual theta Hodge specialization",
+      "No arbitrary ambient theta reflection",
+      "No operator/differential or geometric claim"
+    ],
+    "history": "Native tmul rewrite and unused QS proof-let repair failures retained; final statements and native actions unchanged."
+  }
+}

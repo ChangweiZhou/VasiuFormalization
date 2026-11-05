@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPCompatibleRelativeNormalizedInclusion
+set_option pp.universes true
+#check @VasiuICM.wittCharPCompatibleRelativeTensorMapNormalized_normal_inclusion
+#print axioms VasiuICM.wittCharPCompatibleRelativeTensorMapNormalized_normal_inclusion

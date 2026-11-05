@@ -1,0 +1,141 @@
+{
+  "review": "M1791 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T10:03:02.663485+00:00",
+  "verdict": "PASS for generic native dependent iteration first and second coherence",
+  "method": "Read-only 3 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "TwistedVerschiebungIterationCoherence": {
+      "declarations": {
+        "ringHomTensorFlatten_identity_outer": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "twistedVerschiebungIterate_one": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "twistedVerschiebungIterate_two": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/TwistedVerschiebungIterationCoherence.lean": {
+          "sha256": "c0400ff9fd037304cfba8314cb54d3985bd0bf4ef212d7c91dc417f786e676f4",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/TwistedVerschiebungIterationCoherenceIndependent.lean": {
+          "sha256": "15b151f1fa82ebacbff39b0aaad3da0fd9b8868e003ce3cd146bf4e78fc61cb8",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/TwistedVerschiebungIterationCoherenceOriginalTypeConsumer.lean": {
+          "sha256": "ecb1af8832cab1a0e417f75b99771255f6a608519c92601cc40be4d0bb7bc1dc",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TwistedVerschiebungIterationCoherence.json",
+          "sha256": "9beaa221879600ce14c3d37658f8a0240c1117ee1ab033091817d2f7a8109815",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TwistedVerschiebungIterationCoherence.log",
+              "sha256": "52259ef7088b170026e625b758c609a3102a386bc85289b8fd06b04c9717c65c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TwistedVerschiebungIterationCoherence.lean",
+              "sha256": "c0400ff9fd037304cfba8314cb54d3985bd0bf4ef212d7c91dc417f786e676f4",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungIterationCoherence.olean",
+              "sha256": "2d8ccd66f3626a67e0130828a08fa3bb5ab0ac1f0941a26f9e8b09b21452e3db",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungIteration.olean",
+              "sha256": "d9a8877ecefb98216e1607a2fb9bfc57ec91e3596d1b113fecc828edfd03a245",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorSemilinearTargetExt.olean",
+              "sha256": "7c2a975898da76b9f5690b40f255820db237fccddb15b5855a14dbad4ddc1a73",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-verschiebung-coherence-independent-20261105T100224Z.json",
+          "sha256": "9434f309fa5cc412e17a33482c0b0e75d23c0e9557a7147860f799e73b81b75f",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-verschiebung-coherence-independent-20261105T100224Z.log",
+              "sha256": "759611363bce727f9476588a98095d1b9b975d027db0048eb131d1e816dda8cf",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TwistedVerschiebungIterationCoherenceIndependent.lean",
+              "sha256": "15b151f1fa82ebacbff39b0aaad3da0fd9b8868e003ce3cd146bf4e78fc61cb8",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-verschiebung-coherence-consumer-20261105T100226Z.json",
+          "sha256": "e95e4eb30c45c787cd052c17a0aecf28020c9b18429a329ef0d6db28ac2604fb",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-verschiebung-coherence-consumer-20261105T100226Z.log",
+              "sha256": "668bbad6f779e8d4da5bd5b349c6341fa863fc44f86b67afac808e57018a2034",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TwistedVerschiebungIterationCoherenceOriginalTypeConsumer.lean",
+              "sha256": "ecb1af8832cab1a0e417f75b99771255f6a608519c92601cc40be4d0bb7bc1dc",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "context_audit": {
+    "complete_variables_identical": true,
+    "universes_identical": true,
+    "native_identity_and_composite_twist_actions_preserved": true
+  },
+  "mathematical_audit": {
+    "identity_outer": "Proves native flatten_sigma,id applied to identity tensor unit of any z in W\u2297sigma P equals z. Proof establishes actual linear-map equality by native tensor-one extensionality, literal flatten/unit readbacks and final rfl normalization of id.comp sigma; not assumed carrier equality.",
+    "first": "Derives actual dependent Iterate(V,1)=V as native linear maps by zero/successor formulas, step generator formula and identity-outer lemma.",
+    "second": "Derives actual dependent Iterate(V,2)=previously defined Second(V) using successor and first coherence, then rfl. Exact power1/power2 native tensor instances present in proof. No replacement definitions of iteration or Second.",
+    "scope": "Generic arbitrary W/sigma/P/V, three declarations with two universes each. No additional compatibility, invertibility or nilpotence premises; no actual canonical full specialization or geometric claim.",
+    "verification": "All complete native consumers/contexts, universes, standard axioms and current source/log/binary/artifact/dependency chains verified. Failed normalization variants preserved; no root-cause assertion beyond observed native-instance/rfl repair. No compiler or proof-source edits."
+  }
+}

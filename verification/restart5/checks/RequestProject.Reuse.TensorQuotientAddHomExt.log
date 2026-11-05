@@ -1,0 +1,28 @@
+import took 1.1s
+VasiuICM.tensorQuotientAddHom_ext.{u_1, u_2, u_3,
+  u_4} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (X : Type u_2) [inst_1 : AddCommGroup.{u_2} X]
+  [inst_2 : Module.{u_1, u_2} R X] (P : Type u_3) [inst_3 : AddCommGroup.{u_3} P] [inst_4 : Module.{u_1, u_3} R P]
+  (Q : Submodule.{u_1, u_3} R P) (Z : Type u_4) [inst_5 : AddCommGroup.{u_4} Z]
+  (f g : AddMonoidHom.{max u_3 u_2, u_4} (TensorProduct.{u_1, u_2, u_3} R X (HasQuotient.Quotient.{u_3, u_3} P Q)) Z),
+  (∀ (a : X) (u : P),
+      Eq.{u_4 + 1} (f (tmul.{u_1, u_2, u_3} R a (Submodule.Quotient.mk.{u_1, u_3} u)))
+        (g (tmul.{u_1, u_2, u_3} R a (Submodule.Quotient.mk.{u_1, u_3} u)))) →
+    ∀ (v : TensorProduct.{u_1, u_2, u_3} R X (HasQuotient.Quotient.{u_3, u_3} P Q)), Eq.{u_4 + 1} (f v) (g v)
+'VasiuICM.tensorQuotientAddHom_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 31.1ms
+	attribute application 0.0105ms
+	elaboration 34.1ms
+	fix level params 0.155ms
+	import 1.1s
+	initialization 30.6ms
+	instantiate metavars 0.121ms
+	interpretation 130ms
+	let-to-have transformation 0.0192ms
+	linting 1.91ms
+	parsing 1.06ms
+	process pre-definitions 0.341ms
+	share common exprs 0.311ms
+	tactic execution 14ms
+	type checking 2.83ms
+	typeclass inference 72.7ms

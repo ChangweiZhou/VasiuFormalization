@@ -1,0 +1,37 @@
+import took 1.54s
+typeclass inference of AddCommGroup took 258ms
+typeclass inference of AddCommGroup took 220ms
+typeclass inference of AddCommGroup took 108ms
+typeclass inference of AddCommGroup took 211ms
+tactic execution of Lean.Parser.Tactic.exact took 474ms
+type checking took 354ms
+type checking took 321ms
+type checking took 759ms
+type checking took 559ms
+process pre-definitions took 209ms
+elaboration took 112ms
+typeclass inference of AddCommGroup took 287ms
+typeclass inference of AddCommGroup took 266ms
+typeclass inference of AddCommGroup took 224ms
+tactic execution of Lean.Parser.Tactic.exact took 716ms
+type checking took 632ms
+process pre-definitions took 217ms
+elaboration took 150ms
+cumulative profiling times:
+	.olean serialization 31.6ms
+	attribute application 0.042ms
+	compilation (LCNF base) 33.4ms
+	elaboration 292ms
+	fix level params 2.62ms
+	import 1.54s
+	initialization 30ms
+	instantiate metavars 2.17ms
+	interpretation 192ms
+	let-to-have transformation 0.865ms
+	linting 14.7ms
+	parsing 3.81ms
+	process pre-definitions 427ms
+	share common exprs 4.66ms
+	tactic execution 1.21s
+	type checking 2.9s
+	typeclass inference 3.42s

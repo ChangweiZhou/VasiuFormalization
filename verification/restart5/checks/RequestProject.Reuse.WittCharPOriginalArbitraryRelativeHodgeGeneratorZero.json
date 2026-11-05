@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCharPOriginalArbitraryRelativeHodgeGeneratorZero",
+  "start_utc": "2026-11-05T02:26:45.026265+00:00",
+  "source_sha256": "4eb12c0b461edc0de2f83aa7546b5323033f5919bcb04ca005b82b34bde7bdac",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalArbitraryRelativeHodgeGeneratorZero.olean",
+    "RequestProject/Reuse/WittCharPOriginalArbitraryRelativeHodgeGeneratorZero.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPArbitraryRelativeTensorInclusion": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPArbitraryRelativeTensorInclusion.olean",
+        "bytes": 272464,
+        "sha256": "65d56f04818b50e2736773ac3f27a5c85a65fd70d543f44a135bb06b8382afcd"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalRelativeOperators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRelativeOperators.olean",
+        "bytes": 1019392,
+        "sha256": "e5e8d71b3996152a78cf604161dfbaf03a0a39f5944fa4cc498a6323fb116454"
+      }
+    ],
+    "RequestProject.Reuse.WittSquareZeroRelativeScalars": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittSquareZeroRelativeScalars.olean",
+        "bytes": 134312,
+        "sha256": "f541862a4a8a38bb497e9dabd2362399892b31d6a3773ec2dba263f6f3db14f1"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T02:26:53.926302+00:00",
+  "log_sha256": "0f20cc81e6eeffd7faf451c54cdad21fa410d627cbd26414362c24a3c27a71b5",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalArbitraryRelativeHodgeGeneratorZero.olean",
+      "bytes": 393336,
+      "sha256": "af6bf73aec62c7d24bfb73f161b892aa831ef02dfbc1deceaa87985b011d2be3"
+    }
+  ]
+}

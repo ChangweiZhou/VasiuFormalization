@@ -1,0 +1,25 @@
+import took 1.42s
+elaboration took 106ms
+elaboration took 113ms
+typeclass inference of CoeT took 164ms
+elaboration took 117ms
+elaboration took 114ms
+cumulative profiling times:
+	attribute application 0.0835ms
+	compilation (IR) 2.11ms
+	compilation (LCNF base) 5.13ms
+	compilation (LCNF mono) 1.11ms
+	elaboration 595ms
+	fix level params 2.87ms
+	import 1.42s
+	initialization 60.9ms
+	instantiate metavars 0.35ms
+	interpretation 208ms
+	let-to-have transformation 0.557ms
+	linting 7.49ms
+	parsing 6.32ms
+	process pre-definitions 29.4ms
+	share common exprs 9.65ms
+	tactic execution 150ms
+	type checking 225ms
+	typeclass inference 3.25s

@@ -1,0 +1,12 @@
+import RequestProject.Reuse.IdealCoefficientHodgeMapExactness
+set_option pp.universes true
+#check @VasiuICM.idealCoefficientHodgeMap
+#print axioms VasiuICM.idealCoefficientHodgeMap
+#check @VasiuICM.idealCoefficientHodgeMap_fst
+#print axioms VasiuICM.idealCoefficientHodgeMap_fst
+#check @VasiuICM.idealCoefficientHodgeMap_snd
+#print axioms VasiuICM.idealCoefficientHodgeMap_snd
+#check @VasiuICM.idealCoefficientHodgeMap_surjective
+#print axioms VasiuICM.idealCoefficientHodgeMap_surjective
+#check @VasiuICM.idealCoefficientHodgeMap_kernel_iff
+#print axioms VasiuICM.idealCoefficientHodgeMap_kernel_iff

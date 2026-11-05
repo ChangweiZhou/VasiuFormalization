@@ -1,0 +1,31 @@
+import took 1.16s
+VasiuICM.ringHomTensor_finite.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  (f : RingHom.{u_1, u_2} R S) (M : Type u_3) [inst_2 : AddCommGroup.{u_3} M] [inst_3 : Module.{u_1, u_3} R M]
+  [Module.Finite.{u_1, u_3} R M],
+  Module.Finite.{u_2, max u_3 u_2} S (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_3} R S f M)
+'VasiuICM.ringHomTensor_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.ringHomTensor_projective.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  (f : RingHom.{u_1, u_2} R S) (M : Type u_3) [inst_2 : AddCommGroup.{u_3} M] [inst_3 : Module.{u_1, u_3} R M]
+  [Module.Projective.{u_1, u_3} R M],
+  Module.Projective.{u_2, max u_3 u_2} S (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_3} R S f M)
+'VasiuICM.ringHomTensor_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 153ms
+cumulative profiling times:
+	.olean serialization 49.3ms
+	attribute application 0.0151ms
+	elaboration 248ms
+	fix level params 0.0835ms
+	import 1.16s
+	initialization 31.5ms
+	instantiate metavars 0.0604ms
+	interpretation 144ms
+	let-to-have transformation 0.018ms
+	linting 2ms
+	parsing 1.17ms
+	process pre-definitions 0.308ms
+	share common exprs 0.157ms
+	tactic execution 8.58ms
+	type checking 9.63ms
+	typeclass inference 75.1ms

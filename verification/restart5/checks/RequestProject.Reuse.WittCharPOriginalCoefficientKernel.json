@@ -1,0 +1,71 @@
+{
+  "module": "RequestProject.Reuse.WittCharPOriginalCoefficientKernel",
+  "start_utc": "2026-11-05T02:21:12.964721+00:00",
+  "source_sha256": "d0ebaa33a6acdba7ef6fc3b402cfb3af9d808d8f803515349c324df3a3934830",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCoefficientKernel.olean",
+    "RequestProject/Reuse/WittCharPOriginalCoefficientKernel.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.IdealCoefficientTensorKernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealCoefficientTensorKernel.olean",
+        "bytes": 489368,
+        "sha256": "d618766c295e27d084517d04352deebca9efbf9a00c6737b2279d3407c085a2f"
+      }
+    ],
+    "RequestProject.Reuse.OriginalWeakHodgeNormalCoordinates": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/OriginalWeakHodgeNormalCoordinates.olean",
+        "bytes": 224760,
+        "sha256": "3164220d0a4abc67c5b67ce7fd55cb95d59ff02fecc9c0163d2ad3ec7803a815"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPRestrictedLocalRing": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedLocalRing.olean",
+        "bytes": 412224,
+        "sha256": "82ed3e65c773ce43a35389988bfb10272419c7350e2db5f601fc77d7bd2a6b50"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPRestrictedFrameData": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrameData.olean",
+        "bytes": 519504,
+        "sha256": "ab6e6e9b650be5424803aef28c3a71d0662364411bfcfae0213efa75dc711ad6"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPRestrictedDividedNaturality": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedDividedNaturality.olean",
+        "bytes": 1016216,
+        "sha256": "6cf4a360fea3141af76d57946be1e278a44a8d75d921212fd25ba64b8991840c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T02:21:16.721625+00:00",
+  "log_sha256": "72c224ebb36244945ed374a0f0350ad8d3b4313e61d58609f1f4dbc8685e951a",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCoefficientKernel.olean",
+      "bytes": 220464,
+      "sha256": "313505d319a80565588e8130d08c203e4390bc33836eeb25b0e321d17919dc83"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPOriginalCanonicalTestAdditiveMap
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalCanonicalTestAdditiveMap
+#print axioms VasiuICM.wittCharPOriginalCanonicalTestAdditiveMap
+#check @VasiuICM.wittCharPOriginalCanonicalTestAdditiveMap_mk
+#print axioms VasiuICM.wittCharPOriginalCanonicalTestAdditiveMap_mk

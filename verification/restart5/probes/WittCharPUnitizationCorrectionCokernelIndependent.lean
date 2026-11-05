@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPUnitizationCorrectionCokernel
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationRelativeDifferential_eq_shift_sub
+#print axioms VasiuICM.wittCharPUnitizationRelativeDifferential_eq_shift_sub
+#check @VasiuICM.wittCharPUnitizationCorrectionCokernelEquiv
+#print axioms VasiuICM.wittCharPUnitizationCorrectionCokernelEquiv
+#check @VasiuICM.wittCharPUnitizationCorrectionCokernelEquiv_mk
+#print axioms VasiuICM.wittCharPUnitizationCorrectionCokernelEquiv_mk

@@ -1,0 +1,37 @@
+import took 1.52s
+.olean serialization took 3.39s
+typeclass inference of CoeFun took 317ms
+typeclass inference of CoeFun took 328ms
+tactic execution of Lean.Parser.Tactic.refine took 129ms
+typeclass inference of CoeFun took 371ms
+let-to-have transformation took 417ms
+type checking took 404ms
+elaboration took 352ms
+typeclass inference of CoeFun took 354ms
+tactic execution of Lean.Parser.Tactic.refine took 132ms
+typeclass inference of AddGroup took 256ms
+typeclass inference of AddGroup took 112ms
+typeclass inference of AddGroup took 248ms
+typeclass inference of AddGroup took 118ms
+typeclass inference of AddSubgroup.Normal took 231ms
+tactic execution of Lean.Parser.Tactic.exact took 494ms
+let-to-have transformation took 350ms
+type checking took 545ms
+elaboration took 325ms
+cumulative profiling times:
+	.olean serialization 3.39s
+	attribute application 1.17ms
+	elaboration 932ms
+	fix level params 3.12ms
+	import 1.52s
+	initialization 28.8ms
+	instantiate metavars 6.19ms
+	interpretation 256ms
+	let-to-have transformation 767ms
+	linting 12.1ms
+	parsing 9.05ms
+	process pre-definitions 5.61ms
+	share common exprs 7.37ms
+	tactic execution 856ms
+	type checking 954ms
+	typeclass inference 7.15s

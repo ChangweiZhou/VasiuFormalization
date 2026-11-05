@@ -1,0 +1,26 @@
+import took 1.51s
+typeclass inference of Module took 105ms
+elaboration took 1.16s
+typeclass inference of Module took 131ms
+typeclass inference of AddZero took 362ms
+type checking took 226ms
+elaboration took 1.28s
+cumulative profiling times:
+	attribute application 0.523ms
+	compilation (IR) 0.839ms
+	compilation (LCNF base) 2.62ms
+	compilation (LCNF mono) 0.226ms
+	elaboration 2.49s
+	fix level params 1.3ms
+	import 1.51s
+	initialization 32.2ms
+	instantiate metavars 0.065ms
+	interpretation 244ms
+	let-to-have transformation 0.473ms
+	linting 8.38ms
+	parsing 12.9ms
+	process pre-definitions 26.4ms
+	share common exprs 3.05ms
+	tactic execution 20.2ms
+	type checking 291ms
+	typeclass inference 4.47s

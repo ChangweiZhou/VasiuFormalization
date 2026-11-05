@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPFullCompatibleRelativeHodgeMap
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullCompatibleRelativeHodgeMap
+#print axioms VasiuICM.wittCharPFullCompatibleRelativeHodgeMap
+#check @VasiuICM.wittCharPFullCompatibleRelativeHodgeMap_coe
+#print axioms VasiuICM.wittCharPFullCompatibleRelativeHodgeMap_coe
+#check @VasiuICM.wittCharPFullCompatibleRelativeHodgeMap_comparison
+#print axioms VasiuICM.wittCharPFullCompatibleRelativeHodgeMap_comparison

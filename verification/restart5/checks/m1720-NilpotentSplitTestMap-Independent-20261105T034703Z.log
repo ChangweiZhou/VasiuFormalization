@@ -1,0 +1,123 @@
+import took 1.17s
+VasiuNilpotentSplitTest.map.{u_1, u_2,
+  u_3} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (N : Type u_2) →
+      [inst_1 : NonUnitalCommRing.{u_2} N] →
+        [inst_2 : Module.{u_1, u_2} A N] →
+          [IsScalarTower.{u_1, u_2, u_2} A N N] →
+            [SMulCommClass.{u_1, u_2, u_2} A N N] →
+              (N' : Type u_3) →
+                [inst_5 : NonUnitalCommRing.{u_3} N'] →
+                  [inst_6 : Module.{u_1, u_3} A N'] →
+                    [IsScalarTower.{u_1, u_3, u_3} A N' N'] →
+                      [SMulCommClass.{u_1, u_3, u_3} A N' N'] →
+                        NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) N N' →
+                          RingHom.{max u_2 u_1, max u_3 u_1} (Unitization.{u_1, u_2} A N) (Unitization.{u_1, u_3} A N')
+'VasiuNilpotentSplitTest.map' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.map_fst.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (N' : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} N']
+  [inst_6 : Module.{u_1, u_3} A N'] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A N' N']
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A N' N']
+  (φ : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) N N') (x : Unitization.{u_1, u_2} A N),
+  Eq.{u_1 + 1} (Unitization.fst.{u_1, u_3} ((VasiuNilpotentSplitTest.map.{u_1, u_2, u_3} A N N' φ) x))
+    (Unitization.fst.{u_1, u_2} x)
+'VasiuNilpotentSplitTest.map_fst' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.map_snd.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (N' : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} N']
+  [inst_6 : Module.{u_1, u_3} A N'] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A N' N']
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A N' N']
+  (φ : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) N N') (x : Unitization.{u_1, u_2} A N),
+  Eq.{u_3 + 1} (Unitization.snd.{u_1, u_3} ((VasiuNilpotentSplitTest.map.{u_1, u_2, u_3} A N N' φ) x))
+    (φ (Unitization.snd.{u_1, u_2} x))
+'VasiuNilpotentSplitTest.map_snd' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.map_inr.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (N' : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} N']
+  [inst_6 : Module.{u_1, u_3} A N'] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A N' N']
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A N' N']
+  (φ : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) N N') (x : N),
+  Eq.{max (u_1 + 1) (u_3 + 1)} ((VasiuNilpotentSplitTest.map.{u_1, u_2, u_3} A N N' φ) ↑x) ↑(φ x)
+'VasiuNilpotentSplitTest.map_inr' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.augmentation_map.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (N' : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} N']
+  [inst_6 : Module.{u_1, u_3} A N'] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A N' N']
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A N' N']
+  (φ : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) N N'),
+  Eq.{max (u_1 + 1) (u_2 + 1)}
+    (RingHom.comp.{max u_1 u_2, max u_1 u_3, u_1} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A N')
+      (VasiuNilpotentSplitTest.map.{u_1, u_2, u_3} A N N' φ))
+    (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A N)
+'VasiuNilpotentSplitTest.augmentation_map' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.map_section.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (N' : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} N']
+  [inst_6 : Module.{u_1, u_3} A N'] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A N' N']
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A N' N']
+  (φ : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) N N'),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    (RingHom.comp.{u_1, max u_1 u_2, max u_1 u_3} (VasiuNilpotentSplitTest.map.{u_1, u_2, u_3} A N N' φ)
+      (VasiuNilpotentSplitTest.sectionMap.{u_1, u_2} A N))
+    (VasiuNilpotentSplitTest.sectionMap.{u_1, u_3} A N')
+'VasiuNilpotentSplitTest.map_section' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.map_residue.{u_1, u_2, u_3,
+  u_4} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (N' : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} N']
+  [inst_6 : Module.{u_1, u_3} A N'] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A N' N']
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A N' N']
+  (φ : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) N N') (k : Type u_4) [inst_9 : CommRing.{u_4} k]
+  (ρ : RingHom.{u_1, u_4} A k),
+  Eq.{max (max (u_1 + 1) (u_2 + 1)) (u_4 + 1)}
+    (RingHom.comp.{max u_1 u_2, max u_1 u_3, u_4} (VasiuNilpotentSplitTest.residue.{u_1, u_3, u_4} A N' ρ)
+      (VasiuNilpotentSplitTest.map.{u_1, u_2, u_3} A N N' φ))
+    (RingHom.comp.{max u_1 u_2, u_4, u_4} (RingHom.id.{u_4} k) (VasiuNilpotentSplitTest.residue.{u_1, u_2, u_4} A N ρ))
+'VasiuNilpotentSplitTest.map_residue' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.map_id.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N],
+  Eq.{max (u_1 + 1) (u_2 + 1)} (VasiuNilpotentSplitTest.map.{u_1, u_2, u_2} A N N (NonUnitalAlgHom.id.{u_1, u_2} A N))
+    (RingHom.id.{max u_2 u_1} (Unitization.{u_1, u_2} A N))
+'VasiuNilpotentSplitTest.map_id' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.map_comp.{u_1, u_2, u_3,
+  u_4} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (N' : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} N']
+  [inst_6 : Module.{u_1, u_3} A N'] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A N' N']
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A N' N']
+  (φ : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) N N') (N'' : Type u_4)
+  [inst_9 : NonUnitalCommRing.{u_4} N''] [inst_10 : Module.{u_1, u_4} A N'']
+  [inst_11 : IsScalarTower.{u_1, u_4, u_4} A N'' N''] [inst_12 : SMulCommClass.{u_1, u_4, u_4} A N'' N'']
+  (ψ : NonUnitalAlgHom.{u_1, u_1, u_3, u_4} (MonoidHom.id.{u_1} A) N' N''),
+  Eq.{max (max (u_1 + 1) (u_2 + 1)) (u_4 + 1)}
+    (RingHom.comp.{max u_1 u_2, max u_1 u_3, max u_1 u_4} (VasiuNilpotentSplitTest.map.{u_1, u_3, u_4} A N' N'' ψ)
+      (VasiuNilpotentSplitTest.map.{u_1, u_2, u_3} A N N' φ))
+    (VasiuNilpotentSplitTest.map.{u_1, u_2, u_4} A N N'' (NonUnitalAlgHom.comp.{u_1, u_1, u_2, u_3, u_4, u_1} ψ φ))
+'VasiuNilpotentSplitTest.map_comp' depends on axioms: [propext, Quot.sound]
+VasiuNilpotentSplitTest.map_surjective.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (N' : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} N']
+  [inst_6 : Module.{u_1, u_3} A N'] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A N' N']
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A N' N']
+  (φ : NonUnitalAlgHom.{u_1, u_1, u_2, u_3} (MonoidHom.id.{u_1} A) N N'),
+  Function.Surjective.{u_2 + 1, u_3 + 1} ⇑φ →
+    Function.Surjective.{max (u_1 + 1) (u_2 + 1), max (u_1 + 1) (u_3 + 1)}
+      ⇑(VasiuNilpotentSplitTest.map.{u_1, u_2, u_3} A N N' φ)
+'VasiuNilpotentSplitTest.map_surjective' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 160ms
+	import 1.17s
+	initialization 30.2ms
+	interpretation 155ms
+	linting 2.19ms
+	parsing 0.767ms

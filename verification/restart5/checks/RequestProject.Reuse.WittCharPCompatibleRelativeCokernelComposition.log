@@ -1,0 +1,64 @@
+import took 1.59s
+.olean serialization took 26s
+typeclass inference of AddGroup took 131ms
+typeclass inference of AddGroup took 127ms
+typeclass inference of AddGroup took 133ms
+typeclass inference of AddGroup took 134ms
+typeclass inference of AddZero took 183ms
+typeclass inference of AddZero took 183ms
+typeclass inference of AddZero took 206ms
+typeclass inference of AddZero took 232ms
+typeclass inference of AddZero took 185ms
+tactic execution of Lean.Parser.Tactic.simpa took 138ms
+type checking took 178ms
+type checking took 190ms
+type checking took 174ms
+type checking took 184ms
+type checking took 523ms
+process pre-definitions took 119ms
+elaboration took 593ms
+typeclass inference of CoeFun took 357ms
+typeclass inference of AddGroup took 127ms
+typeclass inference of AddGroup took 120ms
+typeclass inference of AddSubgroup.Normal took 103ms
+typeclass inference of CoeFun took 104ms
+typeclass inference of CoeFun took 250ms
+typeclass inference of CoeFun took 106ms
+typeclass inference of CoeFun took 395ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 1.64s
+congr simp thm took 315ms
+simp took 646ms
+tactic execution of Lean.Parser.Tactic.simpa took 410ms
+instantiate metavars took 112ms
+type checking took 515ms
+elaboration took 1.11s
+typeclass inference of AddZero took 235ms
+typeclass inference of AddZero took 213ms
+typeclass inference of AddGroup took 135ms
+typeclass inference of AddGroup took 124ms
+tactic execution of Lean.Parser.Tactic.obtain took 1.64s
+type checking took 342ms
+elaboration took 892ms
+cumulative profiling times:
+	.olean serialization 26s
+	attribute application 0.051ms
+	blocked (unaccounted) 704ms
+	compilation (IR) 0.766ms
+	compilation (LCNF base) 15.1ms
+	compilation (LCNF mono) 2.77ms
+	congr simp thm 329ms
+	elaboration 2.7s
+	fix level params 10.1ms
+	import 1.59s
+	initialization 31ms
+	instantiate metavars 153ms
+	interpretation 557ms
+	let-to-have transformation 1.21ms
+	linting 34.1ms
+	parsing 58.3ms
+	process pre-definitions 128ms
+	share common exprs 28.8ms
+	simp 790ms
+	tactic execution 5.24s
+	type checking 2.21s
+	typeclass inference 17.9s

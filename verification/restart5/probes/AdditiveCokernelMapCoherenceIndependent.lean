@@ -1,0 +1,6 @@
+import RequestProject.Reuse.AdditiveCokernelMapCoherence
+set_option pp.universes true
+#check @VasiuICM.additiveDifferentialCokernelMap_id
+#print axioms VasiuICM.additiveDifferentialCokernelMap_id
+#check @VasiuICM.additiveDifferentialCokernelMap_comp
+#print axioms VasiuICM.additiveDifferentialCokernelMap_comp

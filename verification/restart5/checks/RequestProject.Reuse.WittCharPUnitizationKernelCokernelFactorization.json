@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.WittCharPUnitizationKernelCokernelFactorization",
+  "start_utc": "2026-11-05T05:13:05.043491+00:00",
+  "source_sha256": "71cd59203e2819a4e6559d5ddb997378c45341998fbff7cd91c3c08572688c5f",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationKernelCokernelFactorization.olean",
+    "RequestProject/Reuse/WittCharPUnitizationKernelCokernelFactorization.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPUnitizationKernelCokernelEquiv": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationKernelCokernelEquiv.olean",
+        "bytes": 903704,
+        "sha256": "7248bdc870e93585c5a9beea7a01bd20e29fa8accba1fe4b1001187b78ed8d0d"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T05:13:39.851863+00:00",
+  "log_sha256": "8cf47145a6b7bfe7d46d20a07ab4da8e84c4099ce86d2013ec11f58db9fc6271",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationKernelCokernelFactorization.olean",
+      "bytes": 712256,
+      "sha256": "4753375e67d17668de1623e64b436482b35108a6cced542f055262fd030f6d7e"
+    }
+  ]
+}

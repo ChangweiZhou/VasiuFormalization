@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPUnitizationRelativeHodgeMaps",
+  "start_utc": "2026-11-05T04:29:29.943968+00:00",
+  "source_sha256": "37b619a79c69975197fa2c46d1a13231fd9ec792b7a7933281a331f3e841c58f",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationRelativeHodgeMaps.olean",
+    "RequestProject/Reuse/WittCharPUnitizationRelativeHodgeMaps.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPUnitizationRelativeHodgeObject": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationRelativeHodgeObject.olean",
+        "bytes": 279520,
+        "sha256": "45f7c62cc4aa80ae3564385e2b0f258bf2fad140e386a705cdfd3ee385dbe446"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPCompatibleRelativeHodgeNormalized": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPCompatibleRelativeHodgeNormalized.olean",
+        "bytes": 778416,
+        "sha256": "8d0340405d5b9a6049a26b6914c30978da9c7df4e7a289562b5b0deee898c7d0"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T04:30:18.975740+00:00",
+  "log_sha256": "c376114768e142c637b270123cdd001dcba06afb66cafd21eded5f1c33d0c372",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationRelativeHodgeMaps.olean",
+      "bytes": 527040,
+      "sha256": "8bcae3006aa6a41216ac7d78f6bddfd3804171d1dca281a1c8826ebd8ffa2cb3"
+    }
+  ]
+}

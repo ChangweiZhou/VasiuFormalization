@@ -1,0 +1,257 @@
+{
+  "review": "M1799 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T10:20:38.460654+00:00",
+  "verdict": "PASS for actual unique canonical Frobenius base-change operators and four specifications",
+  "method": "Read-only 4 full consumer/native type/universe/axiom and 6 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPOriginalFrobeniusBaseChangeUnique": {
+      "declarations": {
+        "wittCharPOriginal_existsUnique_frobeniusBaseChangeOperators": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeUnique.lean": {
+          "sha256": "2891dd1ca14ff2a5dbd79fb55a9ad4aef93c2e93e904cf537f2072996f87f82a",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeUniqueIndependent.lean": {
+          "sha256": "3579e42e744f057793494571c230662ce549fbbe2d7de46747a3adc911e7e797",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeUniqueOriginalTypeConsumer.lean": {
+          "sha256": "cd29a92729ec6ad0748da7154153006bc7f2911e25b01a8b136823386eed12c9",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeUnique.json",
+          "sha256": "6842aec33b434cac554135b9fb9101e18569f682827b58ac96865d22a55d427a",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeUnique.log",
+              "sha256": "ede2a766595ca916e32ddc3ab5ca7e8f7683dd30720cefd99aa9d9c67090bacb",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeUnique.lean",
+              "sha256": "2891dd1ca14ff2a5dbd79fb55a9ad4aef93c2e93e904cf537f2072996f87f82a",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeUnique.olean",
+              "sha256": "0738afd8e6126b93996028efd73113d8a5b8a2d285cd01b082295ce4120eafb8",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeOperators.olean",
+              "sha256": "3c576f3159affcc7d6291e4953a4ab9002b8961f28f0c80d8d4cabc5e06e5e9b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedSemilinearExt.olean",
+              "sha256": "3ddf2913a5636b4d497b2c9ad8847580bb7adb5937fdd83ed9d4e7acb293b1a8",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-base-change-unique-independent-20261105T101839Z.json",
+          "sha256": "016fcd4eb98c3e17176847523c57c0aa8bf36cf5d90e2a779838e7274d16d6bc",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-base-change-unique-independent-20261105T101839Z.log",
+              "sha256": "5e0b05e558b582d2a65943ccb294be200639a03685ba1e66978a1ec31c1a123f",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeUniqueIndependent.lean",
+              "sha256": "3579e42e744f057793494571c230662ce549fbbe2d7de46747a3adc911e7e797",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-base-change-unique-original-type-consumer-20261105T101842Z.json",
+          "sha256": "44ad850522da81316a04d38a54c6891d92765c9791dbee1904138d6c26d485a8",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-base-change-unique-original-type-consumer-20261105T101842Z.log",
+              "sha256": "e926e0efa42797eb3b578c34ff085bcc3892ff1c814cb3f94b5130233100a2a3",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeUniqueOriginalTypeConsumer.lean",
+              "sha256": "cd29a92729ec6ad0748da7154153006bc7f2911e25b01a8b136823386eed12c9",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "historical_failures_preserved": []
+    },
+    "WittCharPOriginalFrobeniusBaseChangeCanonical": {
+      "declarations": {
+        "wittCharPOriginalFrobeniusBaseChangeOperators": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalFrobeniusBaseChangeOperators_spec": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalFrobeniusBaseChangeOperators_unique": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeCanonical.lean": {
+          "sha256": "c2401543409ebdf5b1976288ae02a686056d0c1cba1cf98363a483ca27854f09",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeCanonicalIndependent.lean": {
+          "sha256": "b91bca15c31ab50c3dbd2441b07c56e4ed414eaed995ccd4651b37a1cfc0804f",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeCanonicalOriginalTypeConsumer.lean": {
+          "sha256": "f8e2a1633c313e6484623a8e6c7002d121d21ea0869cc23a4440b061aa42cac2",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeCanonical.json",
+          "sha256": "0783783835065aba619566cd600f81e751e954afb60c6e8dac5b5000894f4f24",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeCanonical.log",
+              "sha256": "6ab3635e4dcff5159cef17817e88bd4bbfe34c79a15adb29ef2fdbc04a6affab",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeCanonical.lean",
+              "sha256": "c2401543409ebdf5b1976288ae02a686056d0c1cba1cf98363a483ca27854f09",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeCanonical.olean",
+              "sha256": "4b6a7b21ad503907f4127c0afe551ac000147cd28d39aaccfe38f31ac8e1356c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeUnique.olean",
+              "sha256": "0738afd8e6126b93996028efd73113d8a5b8a2d285cd01b082295ce4120eafb8",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-base-change-canonical-independent-20261105T101941Z.json",
+          "sha256": "687b64b371623e21b04e52d86f6a40468630df05daf6004dc2e701bc20bc2540",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-base-change-canonical-independent-20261105T101941Z.log",
+              "sha256": "b4ae07b2e8369dac1ff837d5c7565d93457df5c709dc3313faae418e7f07d6d7",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeCanonicalIndependent.lean",
+              "sha256": "b91bca15c31ab50c3dbd2441b07c56e4ed414eaed995ccd4651b37a1cfc0804f",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-base-change-canonical-original-type-consumer-20261105T101945Z.json",
+          "sha256": "3bdf0f1c377dc354324be40123f6312c71bee9197a62a3f50458b4469765b537",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-original-frobenius-base-change-canonical-original-type-consumer-20261105T101945Z.log",
+              "sha256": "574ae4dd5281a4db732503e540d7a10f9960fc83e4d2ce0dae83614a229b1c12",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalFrobeniusBaseChangeCanonicalOriginalTypeConsumer.lean",
+              "sha256": "f8e2a1633c313e6484623a8e6c7002d121d21ea0869cc23a4440b061aa42cac2",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "historical_failures_preserved": []
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "context_audit": {
+    "WittCharPOriginalFrobeniusBaseChangeUnique": {
+      "variable_blocks_identical": true,
+      "universe_declarations_identical": true,
+      "include_omit_identical": true
+    },
+    "WittCharPOriginalFrobeniusBaseChangeCanonical": {
+      "variable_blocks_identical": true,
+      "universe_declarations_identical": true,
+      "include_omit_identical": true
+    }
+  },
+  "mathematical_audit": {
+    "assumptions": "All original characteristic-p weak-window data retained: prime p including 2, commutative CharP A, perfect CharP residue field k, surjective rho with nilpotent kernel bound, finite projective restricted-Witt P, Q containing I.P, original D/F ideal action and D-span, native quotient P/Q projectivity over WA/I. hact and hD explicitly included. No supplied target coordinates, operators, target squares, or Frobenius flatness/surjectivity.",
+    "native_types": "The full source Pprime is W(A) tensor_WA P with actual enlarged Qprime. The target is W(A) tensor_sigma Pprime, with actual Hodge image(tensor_sigma Qprime) sup I.top. Both operators are sigma-semilinear. All declarations preserve the original quotient-module letI plus four full-source and four sigma-tensor native additive/module letI binders. Complete expanded consumer types match.",
+    "unique_existence": "M1797 supplies FT,DT and the four specifications. Any alternative pair has the same F on one-tensors and D on actual Hodge generators by those readbacks. normalTensorEnlargedOperators_unique combines these with both ideal-action laws; Prod.ext proves equality. The D-span clause remains in the exported predicate but is not needed for this extensionality proof.",
+    "canonical_exports": [
+      "Actual operator pair chosen with Classical.choose from unique existence.",
+      "choose_spec proves the complete four-spec conjunction for the chosen pair: F readback, D Hodge-generator readback, ideal action, and full target D-span.",
+      "An arbitrary actual pair satisfying that complete predicate equals the chosen pair by ExistsUnique.unique."
+    ],
+    "exclusions": [
+      "No target quotient-projectivity result or bundled Frobenius-base-change window in this packet.",
+      "No Fr=V-sharp morphism, iterate-window equivalence, or Frobenius flatness result.",
+      "No automatic optional nilpotence, mixed-characteristic generalization, representation, or purity."
+    ]
+  }
+}

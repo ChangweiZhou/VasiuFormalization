@@ -1,0 +1,3 @@
+# M1780 — Actual full canonical normal coordinates
+
+Original restricted weak-window data produce normal coordinates and a linear equivalence internally. Base change and the existing four full-operator specs, followed by uniqueness, yield a native full coordinate/Hodge package and F/D readbacks for the actual canonical full pair. Separately, scalar extension of a linear equivalence is target-ring linear with literal pure-tensor readback under the specified coefficient map, suitable for Frobenius-twisted transport. Three declarations/six gates. No new normal-form premise, Frobenius inverse, p cancellation or nilpotence. Actual V-sharp construction remains next. Private beyond M1686.

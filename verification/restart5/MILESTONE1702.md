@@ -1,0 +1,3 @@
+# M1702 — Square-zero relative tensor shift
+
+The finite-support relative coefficient tail is semilinear and elementwise nilpotent for a square-zero coefficient kernel. Native scalar restriction produces the actual restricted-source tensor shift, with literal pure-tensor readback and elementwise nilpotence, hence id-minus-shift bijective. Tail agrees with native divided Frobenius only on explicit zero-head ideal elements. Twenty-two declarations across four modules, twelve gates and independent review pass. Crucially, agreement with actual relative D on the Hodge preimage is not yet proved; correction bijectivity is not differential exactness. Private beyond M1686.

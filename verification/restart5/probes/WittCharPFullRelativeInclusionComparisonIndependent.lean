@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPFullRelativeInclusionComparison
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullRelativeTensorInclusion_comparison
+#print axioms VasiuICM.wittCharPFullRelativeTensorInclusion_comparison

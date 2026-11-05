@@ -1,0 +1,43 @@
+import took 1.12s
+theorem VasiuICM.ideal_pow_eq_bot_of_injOn.{uA, uB} : ∀ (A : Type uA) (B : Type uB) [inst : CommRing.{uA} A]
+  [inst_1 : CommRing.{uB} B] (f : RingHom.{uA, uB} A B) (J : Ideal.{uA} A) (K : Ideal.{uB} B),
+  LE.le.{uB} (Ideal.map.{uA, uB, max uA uB} f J) K →
+    Set.InjOn.{uA, uB} ⇑f ↑J →
+      ∀ (d : Nat),
+        LT.lt.{0} 0 d →
+          Eq.{uB + 1} (HPow.hPow.{uB, 0, uB} K d) Bot.bot.{uB} → Eq.{uA + 1} (HPow.hPow.{uA, 0, uA} J d) Bot.bot.{uA} :=
+fun A B [CommRing.{uA} A] [CommRing.{uB} B] f J K hmap hf d hd hK =>
+  le_antisymm.{uA}
+    (fun ⦃x⦄ hx =>
+      have hxJ := Ideal.pow_le_self.{uA} (Nat.ne_of_gt hd) hx;
+      have hpow :=
+        Eq.mpr.{0}
+          (id.{0}
+            (congrArg.{uB + 1, 1} (fun _a => LE.le.{uB} _a (HPow.hPow.{uB, 0, uB} K d))
+              (Ideal.map_pow.{uA, uB, max uA uB} f J d)))
+          (pow_le_pow_left'.{uB} hmap d);
+      have hfx :=
+        have hm := hpow (Ideal.mem_map_of_mem.{uA, uB, max uA uB} f hx);
+        Eq.mp.{0} (congrArg.{uB + 1, 1} (fun _a => Membership.mem.{uB, uB} _a (f x)) hK) hm;
+      id.{0}
+        (hf hxJ (Ideal.zero_mem.{uA} J) (Eq.trans.{uB + 1} hfx (Eq.symm.{uB + 1} (map_zero.{uA, uB, max uA uB} f)))))
+    bot_le.{uA}
+'VasiuICM.ideal_pow_eq_bot_of_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem VasiuICM.ideal_pow_succ_eq_bot_of_injOn.{uA, uB} : ∀ (A : Type uA) (B : Type uB) [inst : CommRing.{uA} A]
+  [inst_1 : CommRing.{uB} B] (f : RingHom.{uA, uB} A B) (J : Ideal.{uA} A) (K : Ideal.{uB} B),
+  LE.le.{uB} (Ideal.map.{uA, uB, max uA uB} f J) K →
+    Set.InjOn.{uA, uB} ⇑f ↑J →
+      ∀ (d : Nat),
+        Eq.{uB + 1} (HPow.hPow.{uB, 0, uB} K d) Bot.bot.{uB} →
+          Eq.{uA + 1} (HPow.hPow.{uA, 0, uA} J (HAdd.hAdd.{0, 0, 0} d 1)) Bot.bot.{uA} :=
+fun A B [CommRing.{uA} A] [CommRing.{uB} B] f J K hmap hf d hK =>
+  VasiuICM.ideal_pow_eq_bot_of_injOn.{uA, uB} A B f J K hmap hf (HAdd.hAdd.{0, 0, 0} d 1) (Nat.zero_lt_succ d)
+    (le_antisymm.{uB} (LE.le.trans.{uB} (Ideal.pow_le_pow_right.{uB} (Nat.le_succ d)) (le_of_eq.{uB} hK)) bot_le.{uB})
+'VasiuICM.ideal_pow_succ_eq_bot_of_injOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 86.3ms
+	import 1.12s
+	initialization 28.9ms
+	interpretation 117ms
+	linting 0.682ms
+	parsing 0.218ms

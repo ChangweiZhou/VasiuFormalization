@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPRelativeZeroHeadAgreement
+set_option pp.universes true
+#check @VasiuICM.wittCharPRelativeTensorShift_zeroHead_agreement
+#print axioms VasiuICM.wittCharPRelativeTensorShift_zeroHead_agreement
+#check @VasiuICM.wittCharPRelativeTensorShift_zeroHead_exists
+#print axioms VasiuICM.wittCharPRelativeTensorShift_zeroHead_exists

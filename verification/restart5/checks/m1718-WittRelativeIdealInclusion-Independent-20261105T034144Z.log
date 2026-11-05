@@ -1,0 +1,58 @@
+import took 1.27s
+VasiuICM.wittRelativeIdealInclusionLinear.{u_1,
+  u_2} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (R : Type u_1) →
+      [inst_1 : CommRing.{u_1} R] →
+        (B : Type u_2) →
+          [inst_2 : CommRing.{u_2} B] →
+            (s : RingHom.{u_1, u_2} R (WittVector.{u_2} p B)) →
+              (K L : Ideal.{u_2} B) →
+                LE.le.{u_2} K L →
+                  LinearMap.{u_1, u_1, u_2, u_2} (RingHom.id.{u_1} R) ↥(VasiuICM.wittRestrictedIdeal.{u_2} p B K)
+                    ↥(VasiuICM.wittRestrictedIdeal.{u_2} p B L)
+'VasiuICM.wittRelativeIdealInclusionLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 307ms
+VasiuICM.wittRelativeIdealInclusionLinear_coe.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (R : Type u_1) [inst_1 : CommRing.{u_1} R] (B : Type u_2)
+  [inst_2 : CommRing.{u_2} B] (s : RingHom.{u_1, u_2} R (WittVector.{u_2} p B)) (K L : Ideal.{u_2} B)
+  (hKL : LE.le.{u_2} K L) (z : ↥(VasiuICM.wittRestrictedIdeal.{u_2} p B K)),
+  Eq.{u_2 + 1} ↑((VasiuICM.wittRelativeIdealInclusionLinear.{u_1, u_2} p R B s K L hKL) z) ↑z
+'VasiuICM.wittRelativeIdealInclusionLinear_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 315ms
+VasiuICM.wittRelativeIdealInclusionTensor.{u_1, u_2,
+  u_3} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (R : Type u_1) →
+      [inst_1 : CommRing.{u_1} R] →
+        (B : Type u_2) →
+          [inst_2 : CommRing.{u_2} B] →
+            (s : RingHom.{u_1, u_2} R (WittVector.{u_2} p B)) →
+              (K L : Ideal.{u_2} B) →
+                LE.le.{u_2} K L →
+                  (P : Type u_3) →
+                    [inst_3 : AddCommGroup.{u_3} P] →
+                      [inst_4 : Module.{u_1, u_3} R P] →
+                        LinearMap.{u_1, u_1, max u_3 u_2, max u_3 u_2} (RingHom.id.{u_1} R)
+                          (TensorProduct.{u_1, u_2, u_3} R (↥(VasiuICM.wittRestrictedIdeal.{u_2} p B K)) P)
+                          (TensorProduct.{u_1, u_2, u_3} R (↥(VasiuICM.wittRestrictedIdeal.{u_2} p B L)) P)
+'VasiuICM.wittRelativeIdealInclusionTensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 328ms
+VasiuICM.wittRelativeIdealInclusionTensor_tmul.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (R : Type u_1) [inst_1 : CommRing.{u_1} R] (B : Type u_2)
+  [inst_2 : CommRing.{u_2} B] (s : RingHom.{u_1, u_2} R (WittVector.{u_2} p B)) (K L : Ideal.{u_2} B)
+  (hKL : LE.le.{u_2} K L) (P : Type u_3) [inst_3 : AddCommGroup.{u_3} P] [inst_4 : Module.{u_1, u_3} R P]
+  (z : ↥(VasiuICM.wittRestrictedIdeal.{u_2} p B K)) (x : P),
+  Eq.{max (u_2 + 1) (u_3 + 1)}
+    ((VasiuICM.wittRelativeIdealInclusionTensor.{u_1, u_2, u_3} p R B s K L hKL P)
+      (TensorProduct.tmul.{u_1, u_2, u_3} R z x))
+    (TensorProduct.tmul.{u_1, u_2, u_3} R ((VasiuICM.wittRelativeIdealInclusionLinear.{u_1, u_2} p R B s K L hKL) z) x)
+'VasiuICM.wittRelativeIdealInclusionTensor_tmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 351ms
+cumulative profiling times:
+	elaboration 1.3s
+	import 1.27s
+	initialization 30.4ms
+	interpretation 144ms
+	linting 1.43ms
+	parsing 0.403ms

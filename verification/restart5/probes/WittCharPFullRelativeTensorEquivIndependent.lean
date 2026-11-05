@@ -1,0 +1,12 @@
+import RequestProject.Reuse.WittCharPFullRelativeTensorEquiv
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullRelativeScalar_compat
+#print axioms VasiuICM.wittCharPFullRelativeScalar_compat
+#check @VasiuICM.wittCharPFullRelativeScalarTower
+#print axioms VasiuICM.wittCharPFullRelativeScalarTower
+#check @VasiuICM.wittCharPFullRelativeTensorEquiv
+#print axioms VasiuICM.wittCharPFullRelativeTensorEquiv
+#check @VasiuICM.wittCharPFullRelativeTensorEquiv_tmul
+#print axioms VasiuICM.wittCharPFullRelativeTensorEquiv_tmul
+#check @VasiuICM.wittCharPFullRelativeTensorEquiv_symm_tmul
+#print axioms VasiuICM.wittCharPFullRelativeTensorEquiv_symm_tmul

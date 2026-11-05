@@ -1,0 +1,9 @@
+import RequestProject.Reuse.WittCharPCompatibleRelativeCokernelIdentity
+
+set_option pp.universes true
+#check @VasiuICM.wittCharPCompatibleRelativeCokernelIdentity
+#print axioms VasiuICM.wittCharPCompatibleRelativeCokernelIdentity
+#check @VasiuICM.wittCharPCompatibleRelativeCokernelIdentity_mk
+#print axioms VasiuICM.wittCharPCompatibleRelativeCokernelIdentity_mk
+#check @VasiuICM.wittCharPCompatibleRelativeCokernelIdentity_eq_id
+#print axioms VasiuICM.wittCharPCompatibleRelativeCokernelIdentity_eq_id

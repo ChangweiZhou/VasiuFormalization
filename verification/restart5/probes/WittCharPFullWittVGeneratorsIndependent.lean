@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPFullWittVGenerators
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullWittVGenerator
+#print axioms VasiuICM.wittCharPFullWittVGenerator
+#check @VasiuICM.wittCharPFullWittVGenerator_coe
+#print axioms VasiuICM.wittCharPFullWittVGenerator_coe
+#check @VasiuICM.wittCharPFullWittVGenerator_readback
+#print axioms VasiuICM.wittCharPFullWittVGenerator_readback

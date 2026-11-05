@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T10:08:22.335164+00:00",
+  "status": "checked-local; TwistedVerschiebungStepNaturality; post-publication cutoff",
+  "parent_milestone": 1792,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittFullTwistedCoefficientGhost"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittFullTwistedCoefficientGhost.lean",
+      "original_sha256": "a7506e4439048a7712c345b88c4d88fe04d285582ea0bbd7c066b763d28e6f4f"
+    },
+    {
+      "path": "verification/restart5/M1793_FULL_FROBENIUS_TWISTED_GHOST_COEFFICIENTS_REVIEW.json",
+      "original_sha256": "2a5ed579d0613c705fc2980b854d308781117f04316be5e6953d82b0bc915cb1"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1793.md",
+      "original_sha256": "07a1302ea1cd23216630718e67279d2396c4e3ca150130aa7f6ec5e58a552cdb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFullTwistedCoefficientGhost.json",
+      "original_sha256": "49e55c7b3b131b9e3993533e1cef8f3c3da9cf58cdb2d717451aa5a0f236d77c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittFullTwistedCoefficientGhost.log",
+      "original_sha256": "2f164c76e1221bb0b569da1407ca6dbbc2dbaf05fc7577b65e6709f98791dc07"
+    },
+    {
+      "path": "verification/restart5/checks/witt-full-twisted-coefficient-ghost-independent-20261105T100658Z.json",
+      "original_sha256": "99fe1781d04aaa0fad342ed647adf2da359bf3d6f39e5d0a5320deb73558de59"
+    },
+    {
+      "path": "verification/restart5/checks/witt-full-twisted-coefficient-ghost-independent-20261105T100658Z.log",
+      "original_sha256": "915e954162ceb6b68d718033348c82f1e56c431399543b82c2194603e1e9f572"
+    },
+    {
+      "path": "verification/restart5/checks/witt-full-twisted-coefficient-ghost-original-type-consumer-20261105T100701Z.json",
+      "original_sha256": "d0ce8d2451c78ad700c1af4284d60bb67c87dd5ea9c5c1c68b8a8e5376dbf370"
+    },
+    {
+      "path": "verification/restart5/checks/witt-full-twisted-coefficient-ghost-original-type-consumer-20261105T100701Z.log",
+      "original_sha256": "c717534156c72d7f72aa3163a757816d3ae7fac5114752d758cd628c16c9756c"
+    },
+    {
+      "path": "verification/restart5/probes/WittFullTwistedCoefficientGhostIndependent.lean",
+      "original_sha256": "8ad945ab293b314269778d45037291fc5e3039744ab5e421c04cd2171e12d4f3"
+    },
+    {
+      "path": "verification/restart5/probes/WittFullTwistedCoefficientGhostOriginalTypeConsumer.lean",
+      "original_sha256": "571c8055d6ad3d714cbe73889fbb4f83949026d0bbb7b0fcd31d8a8734ab5234"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+import took 1.07s
+VasiuICM.tensorTargetDirectSumLeft.{u_1, u_2, u_3,
+  u_4} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (ι : Type u_2) →
+      [DecidableEq.{u_2 + 1} ι] →
+        (M : ι → Type u_3) →
+          [inst_2 : (i : ι) → AddCommGroup.{u_3} (M i)] →
+            [inst_3 : (i : ι) → Module.{u_1, u_3} A (M i)] →
+              (V : Type u_4) →
+                [inst_4 : AddCommGroup.{u_4} V] →
+                  [inst_5 : Module.{u_1, u_4} A V] →
+                    LinearEquiv.{u_1, u_1, max u_4 u_3 u_2, max (max u_4 u_3) u_2} (RingHom.id.{u_1} A)
+                      (TensorProduct.{u_1, max u_3 u_2, u_4} A (DirectSum.{u_2, u_3} ι fun i => M i) V)
+                      (DirectSum.{u_2, max u_4 u_3} ι fun i => TensorProduct.{u_1, u_3, u_4} A (M i) V)
+'VasiuICM.tensorTargetDirectSumLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 114ms
+VasiuICM.tensorTargetDirectSumLeft_summand.{u_1, u_2, u_3,
+  u_4} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (ι : Type u_2) [inst_1 : DecidableEq.{u_2 + 1} ι] (M : ι → Type u_3)
+  [inst_2 : (i : ι) → AddCommGroup.{u_3} (M i)] [inst_3 : (i : ι) → Module.{u_1, u_3} A (M i)] (V : Type u_4)
+  [inst_4 : AddCommGroup.{u_4} V] [inst_5 : Module.{u_1, u_4} A V] (i : ι) (m : M i) (v : V),
+  Eq.{max (max (u_2 + 1) (u_3 + 1)) (u_4 + 1)}
+    ((VasiuICM.tensorTargetDirectSumLeft.{u_1, u_2, u_3, u_4} A ι M V)
+      (TensorProduct.tmul.{u_1, max u_2 u_3, u_4} A ((DirectSum.lof.{u_1, u_2, u_3} A ι M i) m) v))
+    ((DirectSum.lof.{u_1, u_2, max u_4 u_3} A ι (fun i => TensorProduct.{u_1, u_3, u_4} A (M i) V) i)
+      (TensorProduct.tmul.{u_1, u_3, u_4} A m v))
+'VasiuICM.tensorTargetDirectSumLeft_summand' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 115ms
+VasiuICM.tensorTargetDirectSumRight.{u_1, u_2, u_3,
+  u_4} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (ι : Type u_2) →
+      [DecidableEq.{u_2 + 1} ι] →
+        (M : ι → Type u_3) →
+          [inst_2 : (i : ι) → AddCommGroup.{u_3} (M i)] →
+            [inst_3 : (i : ι) → Module.{u_1, u_3} A (M i)] →
+              (V : Type u_4) →
+                [inst_4 : AddCommGroup.{u_4} V] →
+                  [inst_5 : Module.{u_1, u_4} A V] →
+                    LinearEquiv.{u_1, u_1, max (max u_3 u_2) u_4, max (max u_3 u_4) u_2} (RingHom.id.{u_1} A)
+                      (TensorProduct.{u_1, u_4, max u_3 u_2} A V (DirectSum.{u_2, u_3} ι fun i => M i))
+                      (DirectSum.{u_2, max u_3 u_4} ι fun i => TensorProduct.{u_1, u_4, u_3} A V (M i))
+'VasiuICM.tensorTargetDirectSumRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 116ms
+VasiuICM.tensorTargetDirectSumRight_summand.{u_1, u_2, u_3,
+  u_4} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (ι : Type u_2) [inst_1 : DecidableEq.{u_2 + 1} ι] (M : ι → Type u_3)
+  [inst_2 : (i : ι) → AddCommGroup.{u_3} (M i)] [inst_3 : (i : ι) → Module.{u_1, u_3} A (M i)] (V : Type u_4)
+  [inst_4 : AddCommGroup.{u_4} V] [inst_5 : Module.{u_1, u_4} A V] (i : ι) (m : M i) (v : V),
+  Eq.{max (max (u_2 + 1) (u_3 + 1)) (u_4 + 1)}
+    ((VasiuICM.tensorTargetDirectSumRight.{u_1, u_2, u_3, u_4} A ι M V)
+      (TensorProduct.tmul.{u_1, u_4, max u_2 u_3} A v ((DirectSum.lof.{u_1, u_2, u_3} A ι M i) m)))
+    ((DirectSum.lof.{u_1, u_2, max u_3 u_4} A ι (fun i => TensorProduct.{u_1, u_4, u_3} A V (M i)) i)
+      (TensorProduct.tmul.{u_1, u_4, u_3} A v m))
+'VasiuICM.tensorTargetDirectSumRight_summand' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 117ms
+VasiuICM.tensorTargetUnit.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (V : Type u_2) →
+      [inst_1 : AddCommGroup.{u_2} V] →
+        [inst_2 : Module.{u_1, u_2} A V] →
+          LinearEquiv.{u_1, u_1, max u_2 u_1, u_2} (RingHom.id.{u_1} A) (TensorProduct.{u_1, u_1, u_2} A A V) V
+'VasiuICM.tensorTargetUnit' depends on axioms: [propext, Quot.sound]
+VasiuICM.tensorTargetUnit_tmul.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (V : Type u_2) [inst_1 : AddCommGroup.{u_2} V]
+  [inst_2 : Module.{u_1, u_2} A V] (a : A) (v : V),
+  Eq.{u_2 + 1} ((VasiuICM.tensorTargetUnit.{u_1, u_2} A V) (TensorProduct.tmul.{u_1, u_1, u_2} A a v))
+    (HSMul.hSMul.{u_1, u_2, u_2} a v)
+'VasiuICM.tensorTargetUnit_tmul' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 523ms
+	import 1.07s
+	initialization 31.4ms
+	interpretation 126ms
+	linting 1.78ms
+	parsing 0.674ms

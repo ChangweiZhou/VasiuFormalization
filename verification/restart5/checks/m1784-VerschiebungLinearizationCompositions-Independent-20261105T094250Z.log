@@ -1,0 +1,34 @@
+import took 1.27s
+VasiuICM.verschiebungLinearization_comp_frobenius_of_readback.{u_1,
+  u_2} : ∀ (W : Type u_1) [inst : CommRing.{u_1} W] (σ : RingHom.{u_1, u_1} W W) (P : Type u_2)
+  [inst_1 : AddCommGroup.{u_2} P] [inst_2 : Module.{u_1, u_2} W P] (F : LinearMap.{u_1, u_1, u_2, u_2} σ P P) (θ : W)
+  (V :
+    LinearMap.{u_1, u_1, u_2, max u_2 u_1} (RingHom.id.{u_1} W) P
+      (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} W W σ P)),
+  (∀ (x : P),
+      Eq.{max (u_2 + 1) (u_1 + 1)} (V (F x))
+        (HSMul.hSMul.{u_1, max u_2 u_1, max u_2 u_1} θ (VasiuICM.ringHomTensorTmul.{u_1, u_1, u_2} W W σ P 1 x))) →
+    Eq.{max (u_2 + 1) (u_1 + 1)} (V ∘ₗ VasiuICM.ringHomTensorLinearization.{u_1, u_1, u_2, u_2} W W σ P P F)
+      (HSMul.hSMul.{u_1, max u_2 u_1, max u_2 u_1} θ LinearMap.id.{u_1, max u_2 u_1})
+'VasiuICM.verschiebungLinearization_comp_frobenius_of_readback' depends on axioms: [propext, Quot.sound]
+VasiuICM.frobeniusLinearization_comp_verschiebung_of_readback.{u_1,
+  u_2} : ∀ (W : Type u_1) [inst : CommRing.{u_1} W] (σ : RingHom.{u_1, u_1} W W) (P : Type u_2)
+  [inst_1 : AddCommGroup.{u_2} P] [inst_2 : Module.{u_1, u_2} W P] (F : LinearMap.{u_1, u_1, u_2, u_2} σ P P) (θ : W)
+  (Q : Submodule.{u_1, u_2} W P) (D : LinearMap.{u_1, u_1, u_2, u_2} σ (↥Q) P),
+  Eq.{u_2 + 1} (Submodule.span.{u_1, u_2} W (Set.range.{u_2, u_2 + 1} ⇑D)) Top.top.{u_2} →
+    (∀ (q : ↥Q), Eq.{u_2 + 1} (F ↑q) (HSMul.hSMul.{u_1, u_2, u_2} θ (D q))) →
+      ∀
+        (V :
+          LinearMap.{u_1, u_1, u_2, max u_2 u_1} (RingHom.id.{u_1} W) P
+            (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} W W σ P)),
+        (∀ (q : ↥Q), Eq.{max (u_2 + 1) (u_1 + 1)} (V (D q)) (VasiuICM.ringHomTensorTmul.{u_1, u_1, u_2} W W σ P 1 ↑q)) →
+          Eq.{u_2 + 1} (VasiuICM.ringHomTensorLinearization.{u_1, u_1, u_2, u_2} W W σ P P F ∘ₗ V)
+            (HSMul.hSMul.{u_1, u_2, u_2} θ LinearMap.id.{u_1, u_2})
+'VasiuICM.frobeniusLinearization_comp_verschiebung_of_readback' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 81.5ms
+	import 1.27s
+	initialization 29.9ms
+	interpretation 133ms
+	linting 0.665ms
+	parsing 0.189ms

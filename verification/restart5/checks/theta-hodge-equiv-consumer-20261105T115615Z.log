@@ -1,0 +1,39 @@
+import took 1.57s
+type checking took 102ms
+elaboration took 398ms
+typeclass inference of CoeFun took 115ms
+typeclass inference of CoeT took 125ms
+type checking took 168ms
+elaboration took 501ms
+typeclass inference of CoeT took 135ms
+type checking took 163ms
+elaboration took 565ms
+tactic execution of Lean.Parser.Tactic.refine took 148ms
+tactic execution of Lean.Parser.Tactic.refine took 140ms
+typeclass inference of CoeFun took 162ms
+typeclass inference of CoeFun took 114ms
+tactic execution of Lean.Parser.Tactic.exact took 111ms
+type checking took 247ms
+type checking took 250ms
+type checking took 222ms
+type checking took 250ms
+elaboration took 444ms
+cumulative profiling times:
+	attribute application 0.863ms
+	compilation (IR) 1.82ms
+	compilation (LCNF base) 12.1ms
+	compilation (LCNF mono) 2.19ms
+	elaboration 1.97s
+	fix level params 3.37ms
+	import 1.57s
+	initialization 28.6ms
+	instantiate metavars 1.29ms
+	interpretation 302ms
+	let-to-have transformation 1.82ms
+	linting 11.8ms
+	parsing 19.5ms
+	process pre-definitions 93.9ms
+	share common exprs 8.56ms
+	tactic execution 441ms
+	type checking 1.5s
+	typeclass inference 7.24s

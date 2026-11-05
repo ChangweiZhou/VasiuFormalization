@@ -1,0 +1,22 @@
+import took 1.51s
+typeclass inference of Module took 104ms
+elaboration took 269ms
+elaboration took 402ms
+cumulative profiling times:
+	attribute application 0.0333ms
+	compilation (IR) 0.814ms
+	compilation (LCNF base) 2.5ms
+	compilation (LCNF mono) 0.25ms
+	elaboration 705ms
+	fix level params 1.89ms
+	import 1.51s
+	initialization 29.6ms
+	instantiate metavars 0.0518ms
+	interpretation 223ms
+	let-to-have transformation 44.1ms
+	linting 7.18ms
+	parsing 9.22ms
+	process pre-definitions 20.1ms
+	share common exprs 5.1ms
+	type checking 143ms
+	typeclass inference 3.82s

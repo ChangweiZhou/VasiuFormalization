@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPNonsplitRelativeFixedPoint
+set_option pp.universes true
+#check @VasiuICM.wittCharPNonsplitRelative_fixedPoint_zero_of_mem_range
+#print axioms VasiuICM.wittCharPNonsplitRelative_fixedPoint_zero_of_mem_range

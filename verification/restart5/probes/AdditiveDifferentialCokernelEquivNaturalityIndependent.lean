@@ -1,0 +1,4 @@
+import RequestProject.Reuse.AdditiveDifferentialCokernelEquivNaturality
+set_option pp.universes true
+#check @VasiuICM.additiveDifferentialCokernelEquiv_natural
+#print axioms VasiuICM.additiveDifferentialCokernelEquiv_natural

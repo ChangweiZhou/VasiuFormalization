@@ -1,0 +1,18 @@
+import RequestProject.Reuse.SplitRingReductionTensorKernel
+set_option pp.universes true
+#check @VasiuICM.splitRingReductionTensorKernelInclusion
+#print axioms VasiuICM.splitRingReductionTensorKernelInclusion
+#check @VasiuICM.splitRingReductionTensorKernelInclusion_injective
+#print axioms VasiuICM.splitRingReductionTensorKernelInclusion_injective
+#check @VasiuICM.splitRingReductionTensorKernelInclusion_range
+#print axioms VasiuICM.splitRingReductionTensorKernelInclusion_range
+#check @VasiuICM.splitRingReductionTensorKernelInclusion_tmul
+#print axioms VasiuICM.splitRingReductionTensorKernelInclusion_tmul
+#check @VasiuICM.splitRingReductionTensorToModule
+#print axioms VasiuICM.splitRingReductionTensorToModule
+#check @VasiuICM.splitRingReductionTensorToModule_tmul
+#print axioms VasiuICM.splitRingReductionTensorToModule_tmul
+#check @VasiuICM.splitRingReductionTensorToModule_ker
+#print axioms VasiuICM.splitRingReductionTensorToModule_ker
+#check @VasiuICM.splitRingReductionTensorKernelInclusion_range_toModule
+#print axioms VasiuICM.splitRingReductionTensorKernelInclusion_range_toModule

@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCharPOriginalCanonicalKernelStability",
+  "start_utc": "2026-11-05T01:32:17.074719+00:00",
+  "source_sha256": "0dd44176f2d3f15a0223d319abf5d31bc991f5cffac05a4c9f2df98b4ce9bab9",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCanonicalKernelStability.olean",
+    "RequestProject/Reuse/WittCharPOriginalCanonicalKernelStability.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPOriginalCanonicalTestSquares": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCanonicalTestSquares.olean",
+        "bytes": 647344,
+        "sha256": "7110edd2c73aa7ed7d4da36da6753fcd1716824721009a611d2f10f7916cf321"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalNormalOperators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalNormalOperators.olean",
+        "bytes": 197416,
+        "sha256": "0fd2a3f24ab6dd1403a5632536e306387165d951a41b54fb440382fb11d4a51a"
+      }
+    ],
+    "RequestProject.Reuse.NormalTensorEnlargedHodgeTargetChange": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedHodgeTargetChange.olean",
+        "bytes": 213616,
+        "sha256": "dc43f99d89e7e03aae9be4d31a04599a15227584adc7bb5f66c1e29fe409daed"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T01:32:28.618510+00:00",
+  "log_sha256": "ca36d331b9f2875cf4c9ce747715d9e13e6625e7e02b0f89ac3cb8ef72f68a59",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCanonicalKernelStability.olean",
+      "bytes": 542192,
+      "sha256": "d24b80da157ef86beeb0a25762984083d3f6786ddd5e6e3702404d0e3557f389"
+    }
+  ]
+}

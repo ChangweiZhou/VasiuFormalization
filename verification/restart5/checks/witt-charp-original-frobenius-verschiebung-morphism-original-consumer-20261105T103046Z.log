@@ -1,0 +1,27 @@
+import took 1.54s
+typeclass inference of AddCommMonoid took 143ms
+elaboration took 292ms
+typeclass inference of AddCommMonoid took 134ms
+elaboration took 279ms
+elaboration took 294ms
+elaboration took 229ms
+elaboration took 353ms
+cumulative profiling times:
+	attribute application 0.0673ms
+	compilation (IR) 0.811ms
+	compilation (LCNF base) 2.33ms
+	compilation (LCNF mono) 0.204ms
+	elaboration 1.47s
+	fix level params 3.5ms
+	import 1.54s
+	initialization 29.5ms
+	instantiate metavars 0.0881ms
+	interpretation 321ms
+	let-to-have transformation 0.674ms
+	linting 13.9ms
+	parsing 23.9ms
+	process pre-definitions 18.2ms
+	share common exprs 10.2ms
+	tactic execution 43.2ms
+	type checking 323ms
+	typeclass inference 9.97s

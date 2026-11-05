@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPUnitizationTangentNaturality
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationSquareZeroTangentEquiv_natural
+#print axioms VasiuICM.wittCharPUnitizationSquareZeroTangentEquiv_natural

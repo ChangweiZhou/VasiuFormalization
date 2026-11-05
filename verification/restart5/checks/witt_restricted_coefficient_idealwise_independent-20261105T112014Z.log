@@ -1,0 +1,102 @@
+import took 1.27s
+theorem VasiuICM.wittRestrictedCoefficientIdealMap_injective_of_injOn.{uA, uB} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)]
+  (A : Type uA) (B : Type uB) [inst_1 : CommRing.{uA} A] [inst_2 : CommRing.{uB} B] (f : RingHom.{uA, uB} A B)
+  (J : Ideal.{uA} A) (K : Ideal.{uB} B) (hmap : LE.le.{uB} (Ideal.map.{uA, uB, max uA uB} f J) K),
+  Set.InjOn.{uA, uB} ⇑f ↑J →
+    Function.Injective.{uA + 1, uB + 1} ⇑(VasiuICM.wittRestrictedCoefficientIdealMap.{uA, uB} p A B f J K hmap) :=
+fun p [Fact (Nat.Prime p)] A B [CommRing.{uA} A] [CommRing.{uB} B] f J K hmap hf ⦃x y⦄ hxy =>
+  Subtype.ext.{uA + 1}
+    (WittVector.ext.{uA} fun i =>
+      hf (And.left (Subtype.property.{uA + 1} x) i) (And.left (Subtype.property.{uA + 1} y) i)
+        (congrArg.{uB + 1, uB + 1} (fun z => WittVector.coeff.{uB} (↑z) i) hxy))
+'VasiuICM.wittRestrictedCoefficientIdealMap_injective_of_injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 302ms
+def VasiuICM.wittRestrictedCoefficientIdealLinearEquivOfInjOn.{uR, uA, uB} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (R : Type uR) →
+      [inst_1 : CommRing.{uR} R] →
+        (A : Type uA) →
+          (B : Type uB) →
+            [inst_2 : CommRing.{uA} A] →
+              [inst_3 : CommRing.{uB} B] →
+                (f : RingHom.{uA, uB} A B) →
+                  (J : Ideal.{uA} A) →
+                    (K : Ideal.{uB} B) →
+                      LE.le.{uB} (Ideal.map.{uA, uB, max uA uB} f J) K →
+                        (α : RingHom.{uR, uA} R (WittVector.{uA} p A)) →
+                          (β : RingHom.{uR, uB} R (WittVector.{uB} p B)) →
+                            Eq.{max (uB + 1) (uR + 1)} (RingHom.comp.{uR, uA, uB} (WittVector.map.{uA, uB} f) α) β →
+                              Set.InjOn.{uA, uB} ⇑f ↑J →
+                                (∀ (y : B),
+                                    Membership.mem.{uB, uB} K y →
+                                      ∃ x, And (Membership.mem.{uA, uA} J x) (Eq.{uB + 1} (f x) y)) →
+                                  (n : Nat) →
+                                    Eq.{uB + 1} (HPow.hPow.{uB, 0, uB} K n) Bot.bot.{uB} →
+                                      LinearEquiv.{uR, uR, uA, uB} (RingHom.id.{uR} R)
+                                        ↥(VasiuICM.wittRestrictedIdeal.{uA} p A J)
+                                        ↥(VasiuICM.wittRestrictedIdeal.{uB} p B K) :=
+fun p [Fact (Nat.Prime p)] R [CommRing.{uR} R] A B [CommRing.{uA} A] [CommRing.{uB} B] f J K hmap α β hαβ hf hlift n
+    hn =>
+  LinearEquiv.ofBijective.{uR, uR, uA, uB}
+    (VasiuICM.wittRestrictedCoefficientIdealLinearMap.{uR, uA, uB} p R A B f J K hmap α β hαβ) ⋯
+'VasiuICM.wittRestrictedCoefficientIdealLinearEquivOfInjOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 306ms
+theorem VasiuICM.wittRestrictedCoefficientIdealLinearEquivOfInjOn_coe.{uR, uA, uB} : ∀ (p : Nat)
+  [inst : Fact (Nat.Prime p)] (R : Type uR) [inst_1 : CommRing.{uR} R] (A : Type uA) (B : Type uB)
+  [inst_2 : CommRing.{uA} A] [inst_3 : CommRing.{uB} B] (f : RingHom.{uA, uB} A B) (J : Ideal.{uA} A) (K : Ideal.{uB} B)
+  (hmap : LE.le.{uB} (Ideal.map.{uA, uB, max uA uB} f J) K) (α : RingHom.{uR, uA} R (WittVector.{uA} p A))
+  (β : RingHom.{uR, uB} R (WittVector.{uB} p B))
+  (hαβ : Eq.{max (uB + 1) (uR + 1)} (RingHom.comp.{uR, uA, uB} (WittVector.map.{uA, uB} f) α) β)
+  (hf : Set.InjOn.{uA, uB} ⇑f ↑J)
+  (hlift : ∀ (y : B), Membership.mem.{uB, uB} K y → ∃ x, And (Membership.mem.{uA, uA} J x) (Eq.{uB + 1} (f x) y))
+  (n : Nat) (hn : Eq.{uB + 1} (HPow.hPow.{uB, 0, uB} K n) Bot.bot.{uB})
+  (z : ↥(VasiuICM.wittRestrictedIdeal.{uA} p A J)),
+  Eq.{uB + 1}
+    (↑((VasiuICM.wittRestrictedCoefficientIdealLinearEquivOfInjOn.{uR, uA, uB} p R A B f J K hmap α β hαβ hf hlift n hn)
+        z))
+    ((WittVector.map.{uA, uB} f) ↑z) :=
+fun p [Fact (Nat.Prime p)] R [CommRing.{uR} R] A B [CommRing.{uA} A] [CommRing.{uB} B] f J K hmap α β hαβ hf hlift n hn
+    z =>
+  Eq.refl.{uB + 1}
+    ↑((VasiuICM.wittRestrictedCoefficientIdealLinearEquivOfInjOn.{uR, uA, uB} p R A B f J K hmap α β hαβ hf hlift n hn)
+        z)
+'VasiuICM.wittRestrictedCoefficientIdealLinearEquivOfInjOn_coe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 308ms
+theorem VasiuICM.wittRestrictedCoefficientIdealLinearEquivOfInjOn_symm_coe.{uR, uA, uB} : ∀ (p : Nat)
+  [inst : Fact (Nat.Prime p)] (R : Type uR) [inst_1 : CommRing.{uR} R] (A : Type uA) (B : Type uB)
+  [inst_2 : CommRing.{uA} A] [inst_3 : CommRing.{uB} B] (f : RingHom.{uA, uB} A B) (J : Ideal.{uA} A) (K : Ideal.{uB} B)
+  (hmap : LE.le.{uB} (Ideal.map.{uA, uB, max uA uB} f J) K) (α : RingHom.{uR, uA} R (WittVector.{uA} p A))
+  (β : RingHom.{uR, uB} R (WittVector.{uB} p B))
+  (hαβ : Eq.{max (uB + 1) (uR + 1)} (RingHom.comp.{uR, uA, uB} (WittVector.map.{uA, uB} f) α) β)
+  (hf : Set.InjOn.{uA, uB} ⇑f ↑J)
+  (hlift : ∀ (y : B), Membership.mem.{uB, uB} K y → ∃ x, And (Membership.mem.{uA, uA} J x) (Eq.{uB + 1} (f x) y))
+  (n : Nat) (hn : Eq.{uB + 1} (HPow.hPow.{uB, 0, uB} K n) Bot.bot.{uB})
+  (z : ↥(VasiuICM.wittRestrictedIdeal.{uB} p B K)),
+  Eq.{uB + 1}
+    ((WittVector.map.{uA, uB} f)
+      ↑((LinearEquiv.symm.{uR, uR, uA, uB}
+            (VasiuICM.wittRestrictedCoefficientIdealLinearEquivOfInjOn.{uR, uA, uB} p R A B f J K hmap α β hαβ hf hlift
+              n hn))
+          z))
+    ↑z :=
+fun p [Fact (Nat.Prime p)] R [CommRing.{uR} R] A B [CommRing.{uA} A] [CommRing.{uB} B] f J K hmap α β hαβ hf hlift n hn
+    z =>
+  congrArg.{uB + 1, uB + 1} (fun w => ↑w)
+    (LinearEquiv.apply_symm_apply.{uR, uR, uA, uB}
+      (VasiuICM.wittRestrictedCoefficientIdealLinearEquivOfInjOn.{uR, uA, uB} p R A B f J K hmap α β hαβ hf hlift n hn)
+      z)
+'VasiuICM.wittRestrictedCoefficientIdealLinearEquivOfInjOn_symm_coe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 306ms
+cumulative profiling times:
+	elaboration 1.22s
+	import 1.27s
+	initialization 30.8ms
+	interpretation 140ms
+	linting 1.29ms
+	parsing 0.403ms

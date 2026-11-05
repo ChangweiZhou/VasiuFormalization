@@ -1,0 +1,703 @@
+{
+  "review": "M1758 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T07:43:21.705402+00:00",
+  "verdict": "PASS for actual full-Witt ambient finite/projectivity and residue quotient equivalence/projectivity",
+  "method": "Read-only 8 full consumer/native type/universe/axiom and 9 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPFullCoefficientFiniteProjective": {
+      "declarations": {
+        "wittCharPFullCoefficient_finite": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFullCoefficient_projective": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPFullCoefficientFiniteProjective.lean": {
+          "sha256": "e831ac8f40eb5d53d944e355f6ef36fd5b6052d0337e3eebed3d7920b5aa868d",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFullCoefficientFiniteProjectiveIndependent.lean": {
+          "sha256": "2e0ac9833ca151a2e481954e77d8f7612606b18cfe780f8ac27933d9faf52fc5",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFullCoefficientFiniteProjectiveOriginalTypeConsumer.lean": {
+          "sha256": "37c59b029d62327122f6923e4c4e332128e08c6f805a4d1f8fbdfb8c3725bad8",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFullCoefficientFiniteProjective.json",
+          "sha256": "2b88c25cc7adc0033a2368e60dfe058d9a47939a8ded09cdbb8fef1b4a07b4ca",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFullCoefficientFiniteProjective.log",
+              "sha256": "dd7bf2fd4467bcfd094fc5e9eccf59c3d29623e212cb386de9fdd7ea3f272872",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFullCoefficientFiniteProjective.lean",
+              "sha256": "e831ac8f40eb5d53d944e355f6ef36fd5b6052d0337e3eebed3d7920b5aa868d",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFullCoefficientFiniteProjective.olean",
+              "sha256": "9959e0e1a16fb6ce2612feb99b80a9674e0dd8f1c4889b029cc65d8f8b39bcea",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFullCoefficientFrame.olean",
+              "sha256": "79df415af07659de6c892eb25dbda2bebf22e6a702a8d6727968ea9dd7308bc9",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomScalarExtensionData.olean",
+              "sha256": "89edb79ba9a776b067a51dffa853587014a5c63c304b8e8c16acedbdc6bf8595",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Finite.ilean",
+              "sha256": "5cfc1b9322480d0c45f4662fec599bb5bca6831a42b36d688a79f70282d93bc5",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Finite.ilean.hash",
+              "sha256": "2790369d5196ba9cb3b56e3b06ddf187c9605d9cc1b256cd3bc099e1cc97e54b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Finite.ir",
+              "sha256": "06cfeb768a9c0c0764077f2520e7fb7238b95f8e8873e3be33ff1e4869bc1ee6",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Finite.ir.hash",
+              "sha256": "05c5514b6b9e4afb93db9f89ba167051b14802ae32ef63bbb532cd0be872eb8c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Finite.olean",
+              "sha256": "ebb94afb774c859d9561b75ee1e2080845bc8e9cfd4ecd341c46ac2cabec2dc2",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Finite.olean.hash",
+              "sha256": "851d8d52bb625cb9f339c18778dac461efe32949472c6566313e4267a147c456",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Finite.olean.private",
+              "sha256": "de06a602364ad7bc2eff646d6377003ae1165137082468e92964b1857cd33242",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Finite.olean.private.hash",
+              "sha256": "ee71b5238f9986609801a5d0ad9e892fb2c223d48ca8cb087594522d9e909215",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Finite.olean.server",
+              "sha256": "553a8536b7eefac6651aa0d292ac440bc5fbde79f86a67326904132d73e4cc32",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Finite.olean.server.hash",
+              "sha256": "b49eddbefb150c428b4a2d2e69b989fb2911c4f9c5dec18b1f6293b8846415dc",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/TensorProduct/Finite.trace",
+              "sha256": "e0822aedebcd7becd5e76d10a6e1de39966188f335b2fda6df320254f28de65b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ilean",
+              "sha256": "e7a38fe46d49ac3c09653807d938cdf71ab38248372cf914c229a25e5b6a7218",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ilean.hash",
+              "sha256": "bf94cd1d243a1e9bff8b3d95d8920fd89cf84515b70d4f5ee4fa26bd518f363b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ir",
+              "sha256": "834690e4981eb482352408e2cf46f991349bb71a7b951d7a1c6b603d41275eef",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ir.hash",
+              "sha256": "ff579a1e6d92f3f5e0a41551c2c6ecf553689da9fb2df9ddaeae1f3167389a84",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean",
+              "sha256": "4d951dd83f510fd57b001bac804c991446df279cd33e05069b92ac6da2c3f864",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.hash",
+              "sha256": "8e9828b4af9a94b26e0c86c388113200fe044e232259cb114806368b65893555",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.private",
+              "sha256": "f80b410d424a28658973cf7a42c361766518d722fd550c8343235af211b8d8e2",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.private.hash",
+              "sha256": "25c1b9b4062eb27606b4065ee292f0cb5c28ba2741deb2c12fb9de94ac0b67dd",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.server",
+              "sha256": "524054867983850c522ed7d8e19c0c1ef796276290c2c8950aefa656eedb4f07",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.server.hash",
+              "sha256": "b5739dff59eb8470d7b8e35fd87f60ae73a5e0956cdc7ad88ed417012908ad4a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.trace",
+              "sha256": "f28c25caa2c2f4bb5b0eb33f0c299d6e62098af80495d3fa52bcff3d10d2a244",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1758-WittCharPFullCoefficientFiniteProjective-Independent-20261105T074251Z.json",
+          "sha256": "547347d71e26df3eb9416b90675b8ddbbfa9dfc2e306bcfdee013850993bd403",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1758-WittCharPFullCoefficientFiniteProjective-Independent-20261105T074251Z.log",
+              "sha256": "ddd0d455ce72053c4461fb87776aa0f173ade08dbe28f621eb196cbcad44aace",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFullCoefficientFiniteProjectiveIndependent.lean",
+              "sha256": "2e0ac9833ca151a2e481954e77d8f7612606b18cfe780f8ac27933d9faf52fc5",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1758-WittCharPFullCoefficientFiniteProjective-OriginalTypeConsumer-20261105T074254Z.json",
+          "sha256": "db6f1c1b8af90c07054cf2e1d647585cbdd1e3955889e2f351ed7bcc9cde66e7",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1758-WittCharPFullCoefficientFiniteProjective-OriginalTypeConsumer-20261105T074254Z.log",
+              "sha256": "3bb21dec265f75b800a28766e1b368925c141f5a41ffd1db522dd91b5de634a9",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFullCoefficientFiniteProjectiveOriginalTypeConsumer.lean",
+              "sha256": "37c59b029d62327122f6923e4c4e332128e08c6f805a4d1f8fbdfb8c3725bad8",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_and_include_omit_identical": true
+    },
+    "SemilinearResidueQuotientEquiv": {
+      "declarations": {
+        "semilinearResidueQuotientEquiv": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "semilinearResidueQuotientEquiv_mk": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "semilinearResidueQuotient_projective": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/SemilinearResidueQuotientEquiv.lean": {
+          "sha256": "707410468e8e15ae146e3a5af24ce636e68004e1a4d9104ff45f02b086964327",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/SemilinearResidueQuotientEquivIndependent.lean": {
+          "sha256": "f548f336f67cf74c973e472fede679d8f327bb731c68c1714382bee3deb9ecb1",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/SemilinearResidueQuotientEquivOriginalTypeConsumer.lean": {
+          "sha256": "1910b3e29b83e1566053a77c417b8873bb5942a36c6cf64ac19ff5d63121ac24",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SemilinearResidueQuotientEquiv.json",
+          "sha256": "86143871ab94f0505bc0da0071d1020296002fe84c83ea2fc4351e213be27cfc",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.SemilinearResidueQuotientEquiv.log",
+              "sha256": "602ca960ebfd509ba4ce7e18feeb65debb33f43735a63fd424cb247f7b2ee154",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/SemilinearResidueQuotientEquiv.lean",
+              "sha256": "707410468e8e15ae146e3a5af24ce636e68004e1a4d9104ff45f02b086964327",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SemilinearResidueQuotientEquiv.olean",
+              "sha256": "962c5154138b877b0d8937ff91060baf7027b9ed72bb9b2cd1f4dee3eddbc1df",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/OriginalSubmoduleQuotientFactor.olean",
+              "sha256": "1d94c6b338d1f8c335334308ece64dc9bbb74b5fde43ba167a8a758f2812439a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.ilean",
+              "sha256": "5c994e530adcb2615e3b769e92dba5ef8ab04433ba3540b2d9a047835544ddff",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.ilean.hash",
+              "sha256": "e821636db79c773375f1abebb49cbff0fffd5a80f15f6f01ae7616fb9d3a3a21",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.ir",
+              "sha256": "fd30220a4b08ec307ce3d19e1c13082bb26bb83c65fc5b89088f82abd3e852b6",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.ir.hash",
+              "sha256": "9f42e871c8d89bfa3965b90c79f869f18312cb04110b9da62a6939a851139fff",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.olean",
+              "sha256": "3f158df1d6fb48e49e14abcca7f60362e3c1ca7defcf4c194408fba0715be2fe",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.olean.hash",
+              "sha256": "b1f04149343d3be5e3ef6b44b1a1635f46908a6e58901143f314d3748bc053e7",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.olean.private",
+              "sha256": "422b87db881c5ed2b335cdc6a15e3257ae0635bc538c0766e82e45bed0836b42",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.olean.private.hash",
+              "sha256": "62319b6aee98602227d7db011c69a4b5a8c842b0bb2c6ba01659e0f29fe81d18",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.olean.server",
+              "sha256": "370e77d69de17d9ef346b087ddea9adc7bf46eba6756052f0c4e0692e9c6be60",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.olean.server.hash",
+              "sha256": "c2b8018de67fbe68d706ed51d8b089aa101a0d0a353cf6d8d159b6758cfe0d39",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Isomorphisms.trace",
+              "sha256": "3438dfad76f326c93d1949d1b9e037199ba8dec9caae7f3a322325c4f1fb8725",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ilean",
+              "sha256": "243496bbd47b73e0bdc5e791f81a04eab96b1cb7492e3a0f1b8704d3d75e77c6",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ilean.hash",
+              "sha256": "2ca9dc91315aba5b05e067123dde43111c966423d2c81ce4ab50d523939263fe",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ir",
+              "sha256": "b8bd4c00aa2c9daf8ea172084b6239565ec4318a1ca6eb1c049654a88a4aeade",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ir.hash",
+              "sha256": "f03ce02bc67780051c81dcadb1cbaacc11783de6ee449adc42e76e381a7b3b59",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean",
+              "sha256": "ec57902d4edbd8322c9adc3d405c4d674d8ef6d65b45fe1bdca925b46c1cf8b8",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.hash",
+              "sha256": "99d3cc14dfa8c2e2cb1d1f738821483bc6a5c68c35c262dbe6b88c6e34a3fe47",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.private",
+              "sha256": "ceac64c89f86420e6b44a85aec074e1f5b525f9315e4de3eb6d2e99dabea1cf8",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.private.hash",
+              "sha256": "768183cdd38655c62479708bda4e19d93e8d1a250fa31205b26861c9f2e0938f",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.server",
+              "sha256": "645d7a7340f909ee000646a21c38832a3bb41d0dafa27d648c3efa749428c177",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.server.hash",
+              "sha256": "c00929894a7583bfcc8a1f0ed3f8c7c75e9ec9bdbee4f5b0b81784ad0fdd9d4a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.trace",
+              "sha256": "58b1a3885bdbb505dbb2a313a82bb7e739d170b9d7d252a5e28d1ba21ca161a4",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ilean",
+              "sha256": "e7a38fe46d49ac3c09653807d938cdf71ab38248372cf914c229a25e5b6a7218",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ilean.hash",
+              "sha256": "bf94cd1d243a1e9bff8b3d95d8920fd89cf84515b70d4f5ee4fa26bd518f363b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ir",
+              "sha256": "834690e4981eb482352408e2cf46f991349bb71a7b951d7a1c6b603d41275eef",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ir.hash",
+              "sha256": "ff579a1e6d92f3f5e0a41551c2c6ecf553689da9fb2df9ddaeae1f3167389a84",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean",
+              "sha256": "4d951dd83f510fd57b001bac804c991446df279cd33e05069b92ac6da2c3f864",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.hash",
+              "sha256": "8e9828b4af9a94b26e0c86c388113200fe044e232259cb114806368b65893555",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.private",
+              "sha256": "f80b410d424a28658973cf7a42c361766518d722fd550c8343235af211b8d8e2",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.private.hash",
+              "sha256": "25c1b9b4062eb27606b4065ee292f0cb5c28ba2741deb2c12fb9de94ac0b67dd",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.server",
+              "sha256": "524054867983850c522ed7d8e19c0c1ef796276290c2c8950aefa656eedb4f07",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.server.hash",
+              "sha256": "b5739dff59eb8470d7b8e35fd87f60ae73a5e0956cdc7ad88ed417012908ad4a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.trace",
+              "sha256": "f28c25caa2c2f4bb5b0eb33f0c299d6e62098af80495d3fa52bcff3d10d2a244",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1758-SemilinearResidueQuotientEquiv-Independent-20261105T074256Z.json",
+          "sha256": "6ef58a5ea820c68a0bb360f2210a1c4765f3e484262652aadcf24e36ea11925d",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1758-SemilinearResidueQuotientEquiv-Independent-20261105T074256Z.log",
+              "sha256": "163bcf2faabe67a8936e6df8c4ee7097b01362ae7bbddddc9aadff2e1835a361",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/SemilinearResidueQuotientEquivIndependent.lean",
+              "sha256": "f548f336f67cf74c973e472fede679d8f327bb731c68c1714382bee3deb9ecb1",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1758-SemilinearResidueQuotientEquiv-OriginalTypeConsumer-20261105T074257Z.json",
+          "sha256": "00313f60138e781d810640b64aed03d9db051ced4aa19210d98d0172fa702bba",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1758-SemilinearResidueQuotientEquiv-OriginalTypeConsumer-20261105T074257Z.log",
+              "sha256": "4f4c0c23bb2d691a86b1a969082d0c9e3987f1cd257640486356baaf69a5d041",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/SemilinearResidueQuotientEquivOriginalTypeConsumer.lean",
+              "sha256": "1910b3e29b83e1566053a77c417b8873bb5942a36c6cf64ac19ff5d63121ac24",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_and_include_omit_identical": true
+    },
+    "WittCharPFullCoefficientQuotient": {
+      "declarations": {
+        "wittCharPFullCoefficientQuotientEquiv": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFullCoefficientQuotientEquiv_mk": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFullCoefficientQuotient_projective": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPFullCoefficientQuotient.lean": {
+          "sha256": "81b41a389043334384d0c42467a0aa3fdb272f158d6bdf18c11d2891f95797a7",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFullCoefficientQuotientIndependent.lean": {
+          "sha256": "ced10a31c25a1f0ba0bca920c218646849e21a226da00f6d7615282c954fc5e4",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFullCoefficientQuotientOriginalTypeConsumer.lean": {
+          "sha256": "b52cb6f45ecc9eea9a6ba7065537cf108bbaa93f334a875dea2eac7e5200a3f3",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFullCoefficientQuotient.json",
+          "sha256": "7f72e33be5c1e5506927c48124f7b4ee72bae16c179b6a1d8ae603565dff465e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFullCoefficientQuotient.log",
+              "sha256": "f690d5bcef599e02265f56a7e18eb2eea8158519cde7db587ce37757669ef3df",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFullCoefficientQuotient.lean",
+              "sha256": "81b41a389043334384d0c42467a0aa3fdb272f158d6bdf18c11d2891f95797a7",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFullCoefficientQuotient.olean",
+              "sha256": "096ee49c26ec0e40c019df559b595f1e7bce928120b133d0ab9007ada2745179",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SemilinearResidueQuotientEquiv.olean",
+              "sha256": "962c5154138b877b0d8937ff91060baf7027b9ed72bb9b2cd1f4dee3eddbc1df",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFullCoefficientReduction.olean",
+              "sha256": "a92c9faab9418283fe18a9e8f0649b2b2f53fff7b0df298e783167ca1f1a97d6",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1758-WittCharPFullCoefficientQuotient-Independent-20261105T074259Z.json",
+          "sha256": "4fed908c2d41c6933ec10acec05672e2d2c26ae841d88e3cdddfc4f5fc1181e4",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1758-WittCharPFullCoefficientQuotient-Independent-20261105T074259Z.log",
+              "sha256": "14756a10092c8283ff11d36d45694c137971bd40e7fc7ce598c3b34a00ffb173",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFullCoefficientQuotientIndependent.lean",
+              "sha256": "ced10a31c25a1f0ba0bca920c218646849e21a226da00f6d7615282c954fc5e4",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1758-WittCharPFullCoefficientQuotient-OriginalTypeConsumer-20261105T074302Z.json",
+          "sha256": "88dde0e9b779959ac9ee48504a6415a558530adcca76e906a93afda8e1f0362e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1758-WittCharPFullCoefficientQuotient-OriginalTypeConsumer-20261105T074302Z.log",
+              "sha256": "1b3fc66717fb4cf4ae33e4e2e12f94d4de9f39fe9757c1927253d675337ba3d1",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFullCoefficientQuotientOriginalTypeConsumer.lean",
+              "sha256": "b52cb6f45ecc9eea9a6ba7065537cf108bbaa93f334a875dea2eac7e5200a3f3",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_and_include_omit_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "ambient": "Finite and projective scalar extension are separate declarations: finite P implies finite W(A) tensor_WA P, projective P implies projective tensor. Native ringHomTensor structures are identified with standard tensor structures using actual inclusion.toAlgebra; standard scalar extension instances supply the results. No flatness or inclusion surjectivity.",
+    "generic_donor": "Given surjective c:S\u2192A, surjective c-semilinear r:M\u2192N, Q=ker r and ker(c)M\u2264Q, the quotient retains originalSubmoduleQuotientModule over S/ker c; N retains its A-module. Internally restrict N through Module.compHom c, apply quotient-kernel linear equivalence, and verify residue semilinearity using quotient representatives. Mk readback is literal r. Projective N over A transfers back by inverse residue ring equivalence. All kernel/surjectivity premises explicit.",
+    "actual_quotient": "Qprime is the same literal enlarged Hodge sum as M1756. Native W(A)/I_full action uses le_sup_right, not transported substitute. Actual r, its surjectivity and Qprime=ker r from M1756 instantiate the donor. Equivalence is semilinear along full constantCoeff quotientKerEquiv, sends [z] to actual reduction(z), and targets P/Q with established descended A-action.",
+    "projectivity": "Actual quotient projectivity requires original WA/I quotient hproj. Accepted original tangent quotient theorem first produces Projective A(P/Q); generic ring-equivalence transfer produces Projective W(A)/I_full(Pfull/Qprime). No claim P/Q is projective over WA, nor need for P finite/projective in this quotient declaration.",
+    "assumptions": "Actual characteristic-p/perfect residue setup with prime p, surjective rho and explicit kernel nilpotence bound. Ambient leaves require only respective P finite or projective. Quotient equivalence/mk require arbitrary WA-module P, Q and hIP; quotient projectivity additionally original WA/I hproj. No D/F, normal coordinates, Artinian or flatness premise.",
+    "excluded": [
+      "No full-Witt category equivalence or essential surjectivity",
+      "No relative-hat removal or Fin2 reduction",
+      "No geometric realization, p-divisibility or purity",
+      "No assertion of inclusion surjectivity"
+    ]
+  }
+}

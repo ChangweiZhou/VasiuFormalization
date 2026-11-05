@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeOperators",
+  "start_utc": "2026-11-05T10:16:03.688776+00:00",
+  "source_sha256": "291b3bd191bbd79b1ce2e094e40dbf1d1c284073588974791a91c6cb0f7e5546",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeOperators.olean",
+    "RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeOperators.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPOriginalFullNormalOperators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullNormalOperators.olean",
+        "bytes": 1035112,
+        "sha256": "deb721967919609314c97c1d7e5c27135f19ccaf1b7e95a93b9d6d48aacb79a7"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPFullFrobeniusStrictFrame": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFullFrobeniusStrictFrame.olean",
+        "bytes": 88872,
+        "sha256": "30cb0a917e1d9451fbd6b960223e57aa823822b0a65101521ea372f4c3436760"
+      }
+    ],
+    "RequestProject.Reuse.NormalTensorEnlargedOperatorSquares": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedOperatorSquares.olean",
+        "bytes": 526648,
+        "sha256": "40bace916fb8048d232a43de7b2c4265890282f4df953f84e8352f146a303f42"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T10:16:16.969395+00:00",
+  "log_sha256": "1971fe43792ce323b9439146ba0eb1dce4cca30448be06c976a6dbed4c7d1872",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeOperators.olean",
+      "bytes": 1102400,
+      "sha256": "3c576f3159affcc7d6291e4953a4ab9002b8961f28f0c80d8d4cabc5e06e5e9b"
+    }
+  ]
+}

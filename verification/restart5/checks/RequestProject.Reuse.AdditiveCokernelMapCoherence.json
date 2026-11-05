@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.AdditiveCokernelMapCoherence",
+  "start_utc": "2026-11-05T03:04:51.498002+00:00",
+  "source_sha256": "4e5801b30789c951cb75441dd9c968fb0418d7068a27874b60e34eb4ddf4befd",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AdditiveCokernelMapCoherence.olean",
+    "RequestProject/Reuse/AdditiveCokernelMapCoherence.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.AdditiveCokernelDiagramExactness": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/AdditiveCokernelDiagramExactness.olean",
+        "bytes": 294208,
+        "sha256": "62ece5d10b107117308b8fec1f92af7e47cdad9e62eeaf065530f54ed5a2351c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T03:04:52.881587+00:00",
+  "log_sha256": "126792fb53340bde962af00f50e53db2b94c2dab6f83bf9a611bdff8b83cdf1e",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/AdditiveCokernelMapCoherence.olean",
+      "bytes": 131848,
+      "sha256": "9306298e71a6a5024408f0d187a634c2954f2f538343914edefe1e1bc19a0d17"
+    }
+  ]
+}

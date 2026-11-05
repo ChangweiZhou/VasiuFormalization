@@ -1,0 +1,30 @@
+import took 1.25s
+VasiuICM.normalTensorEnlargedHodgeMorphism_id.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) (B : Type u_2) [inst : CommRing.{u_1} A] [inst_1 : CommRing.{u_2} B]
+  (f : RingHom.{u_1, u_2} A B) (J : Ideal.{u_2} B) (P : Type u_3) [inst_2 : AddCommGroup.{u_3} P]
+  [inst_3 : Module.{u_1, u_3} A P] (Q : Submodule.{u_1, u_3} A P),
+  Eq.{max (u_2 + 1) (u_3 + 1)}
+    (VasiuICM.normalTensorEnlargedHodgeMorphism.{u_1, u_2, u_3, u_3} A B f J P P Q Q LinearMap.id.{u_1, u_3} ⋯)
+    LinearMap.id.{u_2, max u_2 u_3}
+'VasiuICM.normalTensorEnlargedHodgeMorphism_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.normalTensorEnlargedHodgeMorphism_comp.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (A : Type u_1) (B : Type u_2) [inst : CommRing.{u_1} A] [inst_1 : CommRing.{u_2} B]
+  (f : RingHom.{u_1, u_2} A B) (J : Ideal.{u_2} B) (P : Type u_3) [inst_2 : AddCommGroup.{u_3} P]
+  [inst_3 : Module.{u_1, u_3} A P] (P1 : Type u_4) (P2 : Type u_5) [inst_4 : AddCommGroup.{u_4} P1]
+  [inst_5 : Module.{u_1, u_4} A P1] [inst_6 : AddCommGroup.{u_5} P2] [inst_7 : Module.{u_1, u_5} A P2]
+  (Q : Submodule.{u_1, u_3} A P) (Q1 : Submodule.{u_1, u_4} A P1) (Q2 : Submodule.{u_1, u_5} A P2)
+  (g : LinearMap.{u_1, u_1, u_3, u_4} (RingHom.id.{u_1} A) P P1)
+  (h : LinearMap.{u_1, u_1, u_4, u_5} (RingHom.id.{u_1} A) P1 P2) (hg : ∀ (q : ↥Q), Membership.mem.{u_4, u_4} Q1 (g ↑q))
+  (hh : ∀ (q : ↥Q1), Membership.mem.{u_5, u_5} Q2 (h ↑q)),
+  Eq.{max (max (u_2 + 1) (u_3 + 1)) (u_5 + 1)}
+    (VasiuICM.normalTensorEnlargedHodgeMorphism.{u_1, u_2, u_3, u_5} A B f J P P2 Q Q2 (h ∘ₗ g) ⋯)
+    (VasiuICM.normalTensorEnlargedHodgeMorphism.{u_1, u_2, u_4, u_5} A B f J P1 P2 Q1 Q2 h hh ∘ₗ
+      VasiuICM.normalTensorEnlargedHodgeMorphism.{u_1, u_2, u_3, u_4} A B f J P P1 Q Q1 g hg)
+'VasiuICM.normalTensorEnlargedHodgeMorphism_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 141ms
+	import 1.25s
+	initialization 28.8ms
+	interpretation 137ms
+	linting 0.842ms
+	parsing 0.209ms

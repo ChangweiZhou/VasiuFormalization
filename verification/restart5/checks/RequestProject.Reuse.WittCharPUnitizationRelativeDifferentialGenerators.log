@@ -1,0 +1,72 @@
+import took 1.54s
+.olean serialization took 1.84s
+typeclass inference of CoeFun took 164ms
+typeclass inference of Module took 124ms
+tactic execution of Lean.Parser.Tactic.refine took 107ms
+typeclass inference of Module took 398ms
+tactic execution of Lean.Parser.Tactic.refine took 120ms
+tactic execution of Lean.Parser.Tactic.refine took 134ms
+tactic execution of Lean.Parser.Tactic.refine took 134ms
+tactic execution of Lean.Parser.Tactic.refine took 141ms
+tactic execution of Lean.Parser.Tactic.refine took 135ms
+tactic execution of Lean.Parser.Tactic.refine took 134ms
+tactic execution of Lean.Parser.Tactic.refine took 135ms
+tactic execution of Lean.Parser.Tactic.refine took 143ms
+tactic execution of Lean.Parser.Tactic.refine took 205ms
+tactic execution of Lean.Parser.Tactic.refine took 275ms
+tactic execution of Lean.Parser.Tactic.refine took 216ms
+tactic execution of Lean.Parser.Tactic.refine took 311ms
+tactic execution of Lean.Parser.Tactic.apply took 209ms
+typeclass inference of CoeFun took 197ms
+tactic execution of Lean.Parser.Tactic.change took 310ms
+tactic execution of Lean.Parser.Tactic.refine took 243ms
+typeclass inference of CoeFun took 191ms
+tactic execution of Lean.Parser.Tactic.change took 754ms
+typeclass inference of AddMonoidHomClass took 107ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 789ms
+type checking took 1.25s
+elaboration took 580ms
+typeclass inference of CoeFun took 189ms
+typeclass inference of HSub took 117ms
+typeclass inference of Module took 129ms
+tactic execution of Lean.Parser.Tactic.refine took 111ms
+typeclass inference of Module took 379ms
+tactic execution of Lean.Parser.Tactic.refine took 122ms
+tactic execution of Lean.Parser.Tactic.refine took 124ms
+tactic execution of Lean.Parser.Tactic.refine took 138ms
+tactic execution of Lean.Parser.Tactic.refine took 137ms
+tactic execution of Lean.Parser.Tactic.refine took 134ms
+tactic execution of Lean.Parser.Tactic.refine took 138ms
+tactic execution of Lean.Parser.Tactic.refine took 139ms
+tactic execution of Lean.Parser.Tactic.refine took 137ms
+tactic execution of Lean.Parser.Tactic.refine took 194ms
+tactic execution of Lean.Parser.Tactic.refine took 278ms
+tactic execution of Lean.Parser.Tactic.refine took 212ms
+tactic execution of Lean.Parser.Tactic.refine took 381ms
+tactic execution of Lean.Parser.Tactic.apply took 243ms
+typeclass inference of CoeFun took 214ms
+tactic execution of Lean.Parser.Tactic.change took 325ms
+tactic execution of Lean.Parser.Tactic.refine took 242ms
+typeclass inference of CoeFun took 208ms
+tactic execution of Lean.Parser.Tactic.change took 775ms
+typeclass inference of AddMonoidHomClass took 109ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 922ms
+type checking took 1.28s
+elaboration took 632ms
+cumulative profiling times:
+	.olean serialization 1.84s
+	attribute application 0.406ms
+	elaboration 1.28s
+	fix level params 8.1ms
+	import 1.54s
+	initialization 28.5ms
+	instantiate metavars 176ms
+	interpretation 359ms
+	let-to-have transformation 0.574ms
+	linting 17.5ms
+	parsing 34ms
+	process pre-definitions 10.5ms
+	share common exprs 32.7ms
+	tactic execution 10.4s
+	type checking 2.53s
+	typeclass inference 13.5s

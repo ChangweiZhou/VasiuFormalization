@@ -1,0 +1,400 @@
+{
+  "review": "M1707 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T02:27:55.821679+00:00",
+  "verdict": "PASS for actual nonsplit relative tensor kernel/Hodge generation and conditional coordinate Hodge exactness",
+  "method": "Read-only eleven full consumer/native type/universe/axiom and nine source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPArbitraryRelativeTensorInclusion": {
+      "declarations": {
+        "wittCharPArbitraryRelativeKernelEquiv": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPArbitraryRelativeTensorInclusion": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPArbitraryRelativeTensorInclusion_tmul": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPArbitraryRelativeTensorInclusion.lean": {
+          "sha256": "a28b46b6736b6e7fa33ff841bbfb4da3c998d0f0bdf72074fdf71f885ee886d8",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPArbitraryRelativeTensorInclusionIndependent.lean": {
+          "sha256": "3500906011947f3fdb2b6748d17c8191af3b2cf38667ae485d12bbe748a4d6a2",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPArbitraryRelativeTensorInclusionOriginalTypeConsumer.lean": {
+          "sha256": "a93109b04f233c981c24341a037b06f0111d714b2dd442656242acd7cf00cc59",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPArbitraryRelativeTensorInclusion.json",
+          "sha256": "e05ce232c790984ea8156d9b64e973ec7c4c3622ea49bf9a20801a4be5643c0a",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPArbitraryRelativeTensorInclusion.log",
+              "sha256": "1f78894f3f984b12771f5640dd30d7538492e30dad3629af6d2c807f793a5a69",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPArbitraryRelativeTensorInclusion.lean",
+              "sha256": "a28b46b6736b6e7fa33ff841bbfb4da3c998d0f0bdf72074fdf71f885ee886d8",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPArbitraryRelativeTensorInclusion.olean",
+              "sha256": "65d56f04818b50e2736773ac3f27a5c85a65fd70d543f44a135bb06b8382afcd",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedRelativeKernelLinear.olean",
+              "sha256": "251fd9af263da4420d23c3988aa8e1b9276b9ae3b9501f074f20c683eaf32f35",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IdealCoefficientHodgeCoordinates.olean",
+              "sha256": "4e9d6e9b6f39922f6477b4781413c68ee23615a10aeed7397308289edcb3e5ad",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/WittCharPArbitraryRelativeTensorInclusion-independent-20261105T022542Z.json",
+          "sha256": "b9e417a48cb3960bdccdbd171d4317b1505b8d7dcf403691fdeb5f4046cb466a",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/WittCharPArbitraryRelativeTensorInclusion-independent-20261105T022542Z.log",
+              "sha256": "abab00f64256eb9d4c53c488c7262aafe144048348135a5dd022298d171f4c2d",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPArbitraryRelativeTensorInclusionIndependent.lean",
+              "sha256": "3500906011947f3fdb2b6748d17c8191af3b2cf38667ae485d12bbe748a4d6a2",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/WittCharPArbitraryRelativeTensorInclusion-consumer-20261105T022545Z.json",
+          "sha256": "abbdc339c80feccead3556f018b6da9124529b0c18f298faf56f5d29994ac627",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/WittCharPArbitraryRelativeTensorInclusion-consumer-20261105T022545Z.log",
+              "sha256": "86ab7c75c6baa7a7eb027473656e887dd306bf3bd1743f3d8c89cdba77ae08d9",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPArbitraryRelativeTensorInclusionOriginalTypeConsumer.lean",
+              "sha256": "a93109b04f233c981c24341a037b06f0111d714b2dd442656242acd7cf00cc59",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    },
+    "WittCharPOriginalArbitraryRelativeHodge": {
+      "declarations": {
+        "wittCharPOriginalArbitraryRelativeTensor_injective": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalArbitraryRelativeHodge_induction": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalArbitraryRelativeTensor_range_kernel": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 7,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalArbitraryRelativeHodge.lean": {
+          "sha256": "094d8416d9d2b8cff044e898f643ccb327a3a2b986dfbdd05d8a400edb4dcea6",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalArbitraryRelativeHodgeIndependent.lean": {
+          "sha256": "805baa4fa80c30bb9ab94bce8a95e11a6db57fff9e756d3b840f35c94d62fa2c",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalArbitraryRelativeHodgeOriginalTypeConsumer.lean": {
+          "sha256": "372eafe84dbebdf26b58f4fd017b03077e703b80e2b6820862b7463216ddb885",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalArbitraryRelativeHodge.json",
+          "sha256": "87e38822788bcb2fb524cff2c1be9470895ea9e782abcb9913ef2d8573dfe297",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalArbitraryRelativeHodge.log",
+              "sha256": "0f717e5d95a34ded04278589aab64afd934b67ff9352517ca51c84e15057893b",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalArbitraryRelativeHodge.lean",
+              "sha256": "094d8416d9d2b8cff044e898f643ccb327a3a2b986dfbdd05d8a400edb4dcea6",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalArbitraryRelativeHodge.olean",
+              "sha256": "0021ad2ae54fdc1c0f2c6acba4c6aa1089d87680a47a6d057189138b8027c349",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPArbitraryRelativeTensorInclusion.olean",
+              "sha256": "65d56f04818b50e2736773ac3f27a5c85a65fd70d543f44a135bb06b8382afcd",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalIdealHodgeInduction.olean",
+              "sha256": "c4b812a1e3c580474cd5d9155d99795055f881256e50887562f0272c3e573c42",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCoefficientKernel.olean",
+              "sha256": "313505d319a80565588e8130d08c203e4390bc33836eeb25b0e321d17919dc83",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/original-arbitrary-relative-hodge-universes-20261105T022737Z.json",
+          "sha256": "e8d8cc4d0a29ee919056a053e5ce9e24006c53e876d727a759c60578b90300a8",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/original-arbitrary-relative-hodge-universes-20261105T022737Z.log",
+              "sha256": "090fcf2e3533640c09c65d8cf3e5848869e3dabd37a4e9eed6911f808b83db81",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalArbitraryRelativeHodgeIndependent.lean",
+              "sha256": "805baa4fa80c30bb9ab94bce8a95e11a6db57fff9e756d3b840f35c94d62fa2c",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/WittCharPOriginalArbitraryRelativeHodge-consumer-20261105T022607Z.json",
+          "sha256": "272f7d3cdfffcaa4272b59d5c7707908d855ddcadf4aa10ec01da5151ac4f4d6",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/WittCharPOriginalArbitraryRelativeHodge-consumer-20261105T022607Z.log",
+              "sha256": "9bfb24d867dd07eb2748e7abe69f1540f0ebce064a033d91aff79c3a8e45a3f8",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalArbitraryRelativeHodgeOriginalTypeConsumer.lean",
+              "sha256": "372eafe84dbebdf26b58f4fd017b03077e703b80e2b6820862b7463216ddb885",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    },
+    "IdealCoefficientHodgeMapExactness": {
+      "declarations": {
+        "idealCoefficientHodgeMap": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "idealCoefficientHodgeMap_fst": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "idealCoefficientHodgeMap_snd": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "idealCoefficientHodgeMap_surjective": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "idealCoefficientHodgeMap_kernel_iff": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/IdealCoefficientHodgeMapExactness.lean": {
+          "sha256": "ef77f3c4a08e677dfb334d686077b798a4c36781008508128330accc8d7cd13a",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/IdealCoefficientHodgeMapExactnessIndependent.lean": {
+          "sha256": "68feeb5611978a38e29df332ca59e2b3012e9e2ea9787ad6e64e75dd91e347d1",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/IdealCoefficientHodgeMapExactnessOriginalTypeConsumer.lean": {
+          "sha256": "03c38172f13d29cb6fa58daa263aff17b8ff776df03a0a2002446ff46f1aae43",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealCoefficientHodgeMapExactness.json",
+          "sha256": "cf9887e9c086e1ecae0ddb3d16a6e13495645ee0d8c361cc07635d9543602813",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealCoefficientHodgeMapExactness.log",
+              "sha256": "141400d5979f5b685b3dcc638bc9befbfcf5934298c277438be2d26ff4cd8122",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/IdealCoefficientHodgeMapExactness.lean",
+              "sha256": "ef77f3c4a08e677dfb334d686077b798a4c36781008508128330accc8d7cd13a",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IdealCoefficientHodgeMapExactness.olean",
+              "sha256": "732f720b70ccf7121cc262b23325a908bc1f9a4a6470d604119f52b5669cd195",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IdealCoefficientHodgeCoordinates.olean",
+              "sha256": "4e9d6e9b6f39922f6477b4781413c68ee23615a10aeed7397308289edcb3e5ad",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/IdealCoefficientHodgeMapExactness-independent-20261105T022615Z.json",
+          "sha256": "eac11cb812207b4d5514368825ef10f45bdb3c7196f37168399d42eaf0bf027b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/IdealCoefficientHodgeMapExactness-independent-20261105T022615Z.log",
+              "sha256": "84309c1fdd473adfb13df48816e22377328afe87f2bfac96ff43a0a9aeeae5bb",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/IdealCoefficientHodgeMapExactnessIndependent.lean",
+              "sha256": "68feeb5611978a38e29df332ca59e2b3012e9e2ea9787ad6e64e75dd91e347d1",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/IdealCoefficientHodgeMapExactness-consumer-20261105T022617Z.json",
+          "sha256": "d3bfb6ee7620edcbb80cad668f514dd80f83244ce86ee3a2361666d70b07ccca",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/IdealCoefficientHodgeMapExactness-consumer-20261105T022617Z.log",
+              "sha256": "bc979fb46f1ae67342533ee7a03af71226beebdac0534937631dec7004021d3f",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/IdealCoefficientHodgeMapExactnessOriginalTypeConsumer.lean",
+              "sha256": "03c38172f13d29cb6fa58daa263aff17b8ff776df03a0a2002446ff46f1aae43",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "counts": {
+    "modules": 3,
+    "declarations": 11,
+    "accepted_gates": 9
+  },
+  "context_audit": "All eleven full consumer types and initial variable contexts match modulo whitespace/namespace. Includes native source/target compHom actions, original quotient module and dependent quotient projectivity, target module instances, actual restricted-map kernel and finite-support ideal tensor domains. Inclusion module later P variable is identical. No supplied coordinate equivalence or tensor-kernel equality in actual original-data leaves.",
+  "scope": {
+    "actual_kernel": "Actual restricted Witt map kernel linearly equivalent over actual source restricted ring to wittRestrictedIdeal p B (ker g). Derived from existing kernel equivalence, with literal underlying Witt data; no section or surjectivity g. Actual A/B/C characteristic-p, perfect residue fields, surjective residue maps and nilpotent residue kernels retained.",
+    "tensor": "Defines native relative inclusion using inverse actual kernel equivalence tensored with P followed by literal kernel tensor inclusion; tmul readback is literal coefficient through inverse equivalence. No finite/projective P required to define it.",
+    "original_hodge": "Original finite/projective P, hIP, quotient projectivity yield actual relative tensor injection, range equal actual coefficient reduction kernel, and Hodge induction from j tensor q plus zero-head j tensor x. Coordinates are derived internally via prior donors, not supplied. No F/D, splitting or square-zero assumption.",
+    "coordinate_exactness": "Separate map on (l\u2192K)\u00d7(t\u2192K\u2229J) to (l\u2192KT)\u00d7(t\u2192KT\u2229JT), native g-semilinearity, literal coordinate readbacks, exact coordinatewise kernel iff. Surjectivity assumes separate coefficient lifts for KT and KT\u2229JT. Index types arbitrary, no Fintype. Does not prove those lift hypotheses for actual test maps or identify this map with an actual relative Hodge map.",
+    "limits": "No nonsplit operator agreement/differential injectivity, nilpotent induction, actual relative Hodge quotient surjectivity, group realization, representability or Vasiu geometric endpoint."
+  },
+  "probe_refresh": "Original Hodge Independent initially omitted pp.universes and printed binder universes only. Refreshed source-bound explicit pp.universes receipt original-arbitrary-relative-hodge-universes-20261105T022737Z is accepted; all three declaration heads have seven universes. Earlier probe preserved by worker, not relied on for universe-head validation. No proof source changed."
+}

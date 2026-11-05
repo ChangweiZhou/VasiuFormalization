@@ -1,0 +1,10 @@
+import RequestProject.Reuse.TensorSurjectiveReductionKernel
+set_option pp.universes true
+#check @VasiuICM.tensorSurjectiveReduction
+#print axioms VasiuICM.tensorSurjectiveReduction
+#check @VasiuICM.tensorSurjectiveReduction_tmul
+#print axioms VasiuICM.tensorSurjectiveReduction_tmul
+#check @VasiuICM.tensorSurjectiveReduction_surjective
+#print axioms VasiuICM.tensorSurjectiveReduction_surjective
+#check @VasiuICM.tensorSurjectiveReduction_kernel
+#print axioms VasiuICM.tensorSurjectiveReduction_kernel

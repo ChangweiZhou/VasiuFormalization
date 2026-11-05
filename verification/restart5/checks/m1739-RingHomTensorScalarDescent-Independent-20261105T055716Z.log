@@ -1,0 +1,49 @@
+import took 1.04s
+VasiuICM.ringHomCompModuleTower.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (A : Type u_2) [inst_1 : CommRing.{u_2} A]
+  (c : RingHom.{u_1, u_2} R A) (X : Type u_3) [inst_2 : AddCommGroup.{u_3} X] [inst_3 : Module.{u_2, u_3} A X],
+  IsScalarTower.{u_1, u_2, u_3} R A X
+'VasiuICM.ringHomCompModuleTower' depends on axioms: [propext]
+VasiuICM.ringHomTensorScalarDescent.{u_1, u_2, u_3,
+  u_4} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (A : Type u_2) →
+      [inst_1 : CommRing.{u_2} A] →
+        (c : RingHom.{u_1, u_2} R A) →
+          (X : Type u_3) →
+            [inst_2 : AddCommGroup.{u_3} X] →
+              [inst_3 : Module.{u_2, u_3} A X] →
+                (V : Type u_4) →
+                  [inst_4 : AddCommGroup.{u_4} V] →
+                    [inst_5 : Module.{u_1, u_4} R V] →
+                      LinearEquiv.{u_2, u_2, max u_4 u_3, max (max u_4 u_2) u_3} (RingHom.id.{u_2} A)
+                        (TensorProduct.{u_1, u_3, u_4} R X V)
+                        (TensorProduct.{u_2, u_3, max u_4 u_2} A X (TensorProduct.{u_1, u_2, u_4} R A V))
+'VasiuICM.ringHomTensorScalarDescent' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorScalarDescent_tmul.{u_1, u_2, u_3,
+  u_4} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (A : Type u_2) [inst_1 : CommRing.{u_2} A]
+  (c : RingHom.{u_1, u_2} R A) (X : Type u_3) [inst_2 : AddCommGroup.{u_3} X] [inst_3 : Module.{u_2, u_3} A X]
+  (V : Type u_4) [inst_4 : AddCommGroup.{u_4} V] [inst_5 : Module.{u_1, u_4} R V] (x : X) (v : V),
+  Eq.{max (max (u_2 + 1) (u_4 + 1)) (u_3 + 1)}
+    ((VasiuICM.ringHomTensorScalarDescent.{u_1, u_2, u_3, u_4} R A c X V) (TensorProduct.tmul.{u_1, u_3, u_4} R x v))
+    (TensorProduct.tmul.{u_2, u_3, max u_4 u_2} A x (TensorProduct.tmul.{u_1, u_2, u_4} R 1 v))
+'VasiuICM.ringHomTensorScalarDescent_tmul' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorScalarDescent_natural.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (A : Type u_2) [inst_1 : CommRing.{u_2} A]
+  (c : RingHom.{u_1, u_2} R A) (X : Type u_3) [inst_2 : AddCommGroup.{u_3} X] [inst_3 : Module.{u_2, u_3} A X]
+  (V : Type u_5) [inst_4 : AddCommGroup.{u_5} V] [inst_5 : Module.{u_1, u_5} R V] (Y : Type u_4)
+  [inst_6 : AddCommGroup.{u_4} Y] [inst_7 : Module.{u_2, u_4} A Y]
+  (φ : LinearMap.{u_2, u_2, u_3, u_4} (RingHom.id.{u_2} A) X Y) (z : TensorProduct.{u_1, u_3, u_5} R X V),
+  Eq.{max (max (u_2 + 1) (u_5 + 1)) (u_4 + 1)}
+    ((VasiuICM.ringHomTensorScalarDescent.{u_1, u_2, u_4, u_5} R A c Y V)
+      ((TensorProduct.map.{u_1, u_1, u_3, u_5, u_4, u_5} (↑R φ) LinearMap.id.{u_1, u_5}) z))
+    ((TensorProduct.map.{u_2, u_2, u_3, max u_2 u_5, u_4, max u_2 u_5} φ LinearMap.id.{u_2, max u_2 u_5})
+      ((VasiuICM.ringHomTensorScalarDescent.{u_1, u_2, u_3, u_5} R A c X V) z))
+'VasiuICM.ringHomTensorScalarDescent_natural' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 155ms
+	import 1.04s
+	initialization 32.9ms
+	interpretation 117ms
+	linting 1.11ms
+	parsing 0.352ms

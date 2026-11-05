@@ -1,0 +1,3 @@
+# M1767 — Actual full relative flattening squares
+
+Native nested-to-flat tensor equivalences have literal pure-tensor readbacks. The actual restricted-to-full ambient comparison on pure tensors yields the inclusion square flatten(jfull(E z))=comparison(jrestricted z). An additive realization of the nested full relative Hodge into the independent flattened Hodge has proved literal ambient coercion and its E_Q square. Eleven declarations/fifteen gates. The Hodge realization is not an equivalence onto the whole flattened Hodge; actual relative differential and cokernel comparison remain separate. No full-kernel identification, hat removal, realization or purity claim. Private beyond M1686.

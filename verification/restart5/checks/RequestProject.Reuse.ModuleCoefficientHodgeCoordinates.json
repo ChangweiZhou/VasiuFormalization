@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.ModuleCoefficientHodgeCoordinates",
+  "start_utc": "2026-11-05T11:46:03.787071+00:00",
+  "source_sha256": "e7593705f6290f0d34a307757f216ab5c5cccf7424007b34e1cbd2f0510d7206",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/ModuleCoefficientHodgeCoordinates.olean",
+    "RequestProject/Reuse/ModuleCoefficientHodgeCoordinates.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.IdealCoefficientHodgeCoordinates": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealCoefficientHodgeCoordinates.olean",
+        "bytes": 602592,
+        "sha256": "4e9d6e9b6f39922f6477b4781413c68ee23615a10aeed7397308289edcb3e5ad"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T11:46:07.241162+00:00",
+  "log_sha256": "28e4b328110191ab10f7afc6db219e698b413e4edc7cb79916dd96b606b6464e",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/ModuleCoefficientHodgeCoordinates.olean",
+      "bytes": 406360,
+      "sha256": "3a67c2cf427440edffa6b8104baf597528d78746e0ae8630f3f39b31dd64f715"
+    }
+  ]
+}

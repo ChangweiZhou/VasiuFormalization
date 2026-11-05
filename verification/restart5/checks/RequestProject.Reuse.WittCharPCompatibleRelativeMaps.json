@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCharPCompatibleRelativeMaps",
+  "start_utc": "2026-11-05T03:07:05.039971+00:00",
+  "source_sha256": "df98ab047f396e2faca1762b50d5845702f65f6bccb7c669f414711598395e86",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPCompatibleRelativeMaps.olean",
+    "RequestProject/Reuse/WittCharPCompatibleRelativeMaps.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPCompatibleAugmentationKernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPCompatibleAugmentationKernel.olean",
+        "bytes": 626136,
+        "sha256": "bd7294efff6ff5865344bffd54d0f1a0c238740b8bc5371621450f8ca916a371"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalCanonicalIdealHodgeSquare": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCanonicalIdealHodgeSquare.olean",
+        "bytes": 504672,
+        "sha256": "de37140e7187fd0bbf35b5037029b7a0f23e50828d4651f62c2494b8ce099798"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPArbitraryRelativeTensorInclusion": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPArbitraryRelativeTensorInclusion.olean",
+        "bytes": 272464,
+        "sha256": "65d56f04818b50e2736773ac3f27a5c85a65fd70d543f44a135bb06b8382afcd"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T03:07:35.853210+00:00",
+  "log_sha256": "5c93928317c2c70ca3a881b83fa32f3a49d833a617d6267f8db88385f5039093",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPCompatibleRelativeMaps.olean",
+      "bytes": 2273944,
+      "sha256": "ddade7582f0384b30434149dff56e3c4aa098064e08575d63f4c61f65a554500"
+    }
+  ]
+}

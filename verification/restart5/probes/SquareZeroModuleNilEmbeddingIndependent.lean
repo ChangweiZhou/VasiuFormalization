@@ -1,0 +1,10 @@
+import RequestProject.Reuse.SquareZeroModuleNilEmbedding
+set_option pp.universes true
+#check @VasiuICM.squareZeroModuleNilObject
+#print axioms VasiuICM.squareZeroModuleNilObject
+#check @VasiuICM.squareZeroModuleNilFunctor
+#print axioms VasiuICM.squareZeroModuleNilFunctor
+#check @VasiuICM.squareZeroModuleNilFunctor_obj
+#print axioms VasiuICM.squareZeroModuleNilFunctor_obj
+#check @VasiuICM.squareZeroModuleNilFunctor_map_apply
+#print axioms VasiuICM.squareZeroModuleNilFunctor_map_apply

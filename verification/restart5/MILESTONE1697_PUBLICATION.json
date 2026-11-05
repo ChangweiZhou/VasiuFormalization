@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T01:29:33.831870+00:00",
+  "status": "checked-local; actual relative Witt tensor kernel; post-publication cutoff",
+  "parent_milestone": 1696,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPRestrictedSplitReduction"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPRestrictedSplitReduction.lean",
+      "original_sha256": "25f2ec52496e052c2ba4b17f124d8599dafdb5601d155791b0e0453b0cd83831"
+    },
+    {
+      "path": "verification/restart5/M1697_ACTUAL_WITT_RELATIVE_TENSOR_REVIEW.json",
+      "original_sha256": "7da09f57efde774612b4927307340411d7a58ab18bd7e863f24f8e0f79c82aad"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1697.md",
+      "original_sha256": "ebdf913658f15a21aacfcd216dbb5c63a33ea85a6c5db6780a4a0772d96f0086"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedSplitReduction.json",
+      "original_sha256": "8f6b9c47624cb411a6acda6817a3593784f3b9de6f86930c6a389f1475e2cca4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedSplitReduction.log",
+      "original_sha256": "287945ba4c3e64c4a4bc4705729be92c2fa6479bd59393b69be903b4439b7344"
+    },
+    {
+      "path": "verification/restart5/checks/witt-split-tensor-consumer-20261105T012751Z.json",
+      "original_sha256": "f73ceeb56df4a9c220dc24ac52454acf4994423e619f3a88496f3ba3d51b7e47"
+    },
+    {
+      "path": "verification/restart5/checks/witt-split-tensor-consumer-20261105T012751Z.log",
+      "original_sha256": "29b8186532282507354a3091a35278903efa89dd845c18671c42f9614beb73c3"
+    },
+    {
+      "path": "verification/restart5/checks/witt-split-tensor-independent-20261105T012747Z.json",
+      "original_sha256": "4cbe4256e845fb246687217a2f10e906e4eb1300556448a043c4e00aa2550fc7"
+    },
+    {
+      "path": "verification/restart5/checks/witt-split-tensor-independent-20261105T012747Z.log",
+      "original_sha256": "6757a9ca584bfd4ecb3ce89c26f0575366017efd2100038e2df7e6cd41f21756"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedSplitReductionIndependent.lean",
+      "original_sha256": "81ee535a9f8455e692dcc106e980c2ee9c0de23469c290b094f6a9e379e6f75e"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedSplitReductionOriginalTypeConsumer.lean",
+      "original_sha256": "8bde65690f3fae6bbde1c78c90a8518901c1c2ccfc2d80b2833061b8f2b81641"
+    }
+  ]
+}

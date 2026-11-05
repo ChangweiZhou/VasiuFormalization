@@ -1,0 +1,95 @@
+import took 1.53s
+.olean serialization took 2.85s
+typeclass inference of Module took 107ms
+typeclass inference of Module took 108ms
+typeclass inference of Module took 130ms
+tactic execution of Lean.Parser.Tactic.refine took 112ms
+tactic execution of Lean.Parser.Tactic.refine took 133ms
+typeclass inference of Module took 142ms
+tactic execution of Lean.Parser.Tactic.refine took 117ms
+tactic execution of Lean.Parser.Tactic.refine took 132ms
+tactic execution of Lean.Parser.Tactic.exact took 293ms
+type checking took 202ms
+elaboration took 734ms
+typeclass inference of Module took 137ms
+typeclass inference of Module took 101ms
+typeclass inference of AddZero took 352ms
+typeclass inference of AddZero took 373ms
+typeclass inference of Module took 128ms
+tactic execution of Lean.Parser.Tactic.refine took 111ms
+tactic execution of Lean.Parser.Tactic.refine took 131ms
+tactic execution of Lean.Parser.Tactic.refine took 141ms
+tactic execution of Lean.Parser.Tactic.refine took 141ms
+tactic execution of Lean.Parser.Tactic.refine took 139ms
+tactic execution of Lean.Parser.Tactic.refine took 143ms
+tactic execution of Lean.Parser.Tactic.refine took 133ms
+tactic execution of Lean.Parser.Tactic.refine took 138ms
+typeclass inference of Module took 138ms
+tactic execution of Lean.Parser.Tactic.refine took 114ms
+tactic execution of Lean.Parser.Tactic.refine took 130ms
+tactic execution of Lean.Parser.Tactic.refine took 144ms
+tactic execution of Lean.Parser.Tactic.refine took 145ms
+tactic execution of Lean.Parser.Tactic.refine took 143ms
+tactic execution of Lean.Parser.Tactic.refine took 152ms
+tactic execution of Lean.Parser.Tactic.refine took 144ms
+tactic execution of Lean.Parser.Tactic.refine took 144ms
+tactic execution of Lean.Parser.Tactic.exact took 576ms
+type checking took 501ms
+elaboration took 2.45s
+typeclass inference of Module took 144ms
+typeclass inference of Module took 164ms
+typeclass inference of CoeFun took 649ms
+typeclass inference of CoeFun took 326ms
+typeclass inference of CoeFun took 324ms
+typeclass inference of Module took 135ms
+tactic execution of Lean.Parser.Tactic.refine took 118ms
+tactic execution of Lean.Parser.Tactic.refine took 125ms
+tactic execution of Lean.Parser.Tactic.refine took 137ms
+tactic execution of Lean.Parser.Tactic.refine took 137ms
+tactic execution of Lean.Parser.Tactic.refine took 136ms
+tactic execution of Lean.Parser.Tactic.refine took 146ms
+tactic execution of Lean.Parser.Tactic.refine took 144ms
+tactic execution of Lean.Parser.Tactic.refine took 146ms
+typeclass inference of Module took 133ms
+tactic execution of Lean.Parser.Tactic.refine took 117ms
+tactic execution of Lean.Parser.Tactic.refine took 127ms
+tactic execution of Lean.Parser.Tactic.refine took 139ms
+tactic execution of Lean.Parser.Tactic.refine took 133ms
+tactic execution of Lean.Parser.Tactic.refine took 136ms
+tactic execution of Lean.Parser.Tactic.refine took 141ms
+tactic execution of Lean.Parser.Tactic.refine took 136ms
+tactic execution of Lean.Parser.Tactic.refine took 141ms
+tactic execution of Lean.Parser.Tactic.exact took 857ms
+type checking took 664ms
+elaboration took 2.88s
+typeclass inference of Module took 137ms
+typeclass inference of Module took 144ms
+typeclass inference of Module took 135ms
+tactic execution of Lean.Parser.Tactic.refine took 115ms
+tactic execution of Lean.Parser.Tactic.refine took 126ms
+typeclass inference of Module took 133ms
+tactic execution of Lean.Parser.Tactic.refine took 111ms
+tactic execution of Lean.Parser.Tactic.refine took 128ms
+tactic execution of Lean.Parser.Tactic.exact took 275ms
+type checking took 244ms
+elaboration took 910ms
+cumulative profiling times:
+	.olean serialization 2.85s
+	attribute application 0.846ms
+	compilation (IR) 1.61ms
+	compilation (LCNF base) 9.01ms
+	compilation (LCNF mono) 1.35ms
+	elaboration 7.12s
+	fix level params 4.29ms
+	import 1.53s
+	initialization 29.5ms
+	instantiate metavars 1.61ms
+	interpretation 550ms
+	let-to-have transformation 1.4ms
+	linting 31.4ms
+	parsing 65.1ms
+	process pre-definitions 63.9ms
+	share common exprs 10.8ms
+	tactic execution 7.99s
+	type checking 1.66s
+	typeclass inference 21.7s

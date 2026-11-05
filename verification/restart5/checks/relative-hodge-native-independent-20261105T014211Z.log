@@ -1,0 +1,59 @@
+import took 1.33s
+VasiuICM.ringHomTensorSourceModule.{uR, uS, uP} (R : Type uR) (S : Type uS) [CommRing.{uR} R] [CommRing.{uS} S]
+  (i : RingHom.{uR, uS} R S) (P : Type uP) [AddCommGroup.{uP} P] [Module.{uR, uP} R P] :
+  Module.{uR, max uP uS} R (VasiuICM.ringHomTensorCarrier.{uR, uS, uP} R S i P)
+'VasiuICM.ringHomTensorSourceModule' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorSourceModule_eq_compHomTensor.{uR, uS, uP} (R : Type uR) (S : Type uS) [CommRing.{uR} R]
+  [CommRing.{uS} S] (i : RingHom.{uR, uS} R S) (P : Type uP) [AddCommGroup.{uP} P] [Module.{uR, uP} R P] :
+  Eq.{max (max (uP + 1) (uR + 1)) (uS + 1)} (VasiuICM.ringHomTensorSourceModule.{uR, uS, uP} R S i P)
+    (inferInstanceAs.{max ((max uP uS) + 1) (uR + 1)} (Module.{uR, max uP uS} R (TensorProduct.{uR, uS, uP} R S P)))
+'VasiuICM.ringHomTensorSourceModule_eq_compHomTensor' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorSourceTargetTower.{uR, uS, uP} (R : Type uR) (S : Type uS) [CommRing.{uR} R] [CommRing.{uS} S]
+  (i : RingHom.{uR, uS} R S) (P : Type uP) [AddCommGroup.{uP} P] [Module.{uR, uP} R P] :
+  IsScalarTower.{uR, uS, max uP uS} R S (VasiuICM.ringHomTensorCarrier.{uR, uS, uP} R S i P)
+'VasiuICM.ringHomTensorSourceTargetTower' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorSource_smul.{uR, uS, uP} (R : Type uR) (S : Type uS) [CommRing.{uR} R] [CommRing.{uS} S]
+  (i : RingHom.{uR, uS} R S) (P : Type uP) [AddCommGroup.{uP} P] [Module.{uR, uP} R P] (r : R) (s : S) (x : P) :
+  Eq.{max (uP + 1) (uS + 1)} (SMul.smul.{uR, max uP uS} r (VasiuICM.ringHomTensorTmul.{uR, uS, uP} R S i P s x))
+    (VasiuICM.ringHomTensorTmul.{uR, uS, uP} R S i P (HMul.hMul.{uS, uS, uS} (i r) s) x)
+'VasiuICM.ringHomTensorSource_smul' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorRelativeHodge.{uR, uS, uP, uL} (R : Type uR) (S : Type uS) [CommRing.{uR} R] [CommRing.{uS} S]
+  (i : RingHom.{uR, uS} R S) (P : Type uP) [AddCommGroup.{uP} P] [Module.{uR, uP} R P] (L : Type uL)
+  [AddCommGroup.{uL} L] [Module.{uR, uL} R L]
+  (Q : Submodule.{uS, max uP uS} S (VasiuICM.ringHomTensorCarrier.{uR, uS, uP} R S i P))
+  (j : LinearMap.{uR, uR, uL, max uP uS} (RingHom.id.{uR} R) L (VasiuICM.ringHomTensorCarrier.{uR, uS, uP} R S i P)) :
+  Submodule.{uR, uL} R L
+'VasiuICM.ringHomTensorRelativeHodge' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorRelativeHodge_mem.{uR, uS, uP, uL} (R : Type uR) (S : Type uS) [CommRing.{uR} R] [CommRing.{uS} S]
+  (i : RingHom.{uR, uS} R S) (P : Type uP) [AddCommGroup.{uP} P] [Module.{uR, uP} R P] (L : Type uL)
+  [AddCommGroup.{uL} L] [Module.{uR, uL} R L]
+  (Q : Submodule.{uS, max uP uS} S (VasiuICM.ringHomTensorCarrier.{uR, uS, uP} R S i P))
+  (j : LinearMap.{uR, uR, uL, max uP uS} (RingHom.id.{uR} R) L (VasiuICM.ringHomTensorCarrier.{uR, uS, uP} R S i P))
+  (x : L) :
+  Iff (Membership.mem.{uL, uL} (VasiuICM.ringHomTensorRelativeHodge.{uR, uS, uP, uL} R S i P L Q j) x)
+    (Membership.mem.{max uP uS, max uP uS} Q (j x))
+'VasiuICM.ringHomTensorRelativeHodge_mem' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorRelativeHodgeToHodge.{uR, uS, uP, uL} (R : Type uR) (S : Type uS) [CommRing.{uR} R]
+  [CommRing.{uS} S] (i : RingHom.{uR, uS} R S) (P : Type uP) [AddCommGroup.{uP} P] [Module.{uR, uP} R P] (L : Type uL)
+  [AddCommGroup.{uL} L] [Module.{uR, uL} R L]
+  (Q : Submodule.{uS, max uP uS} S (VasiuICM.ringHomTensorCarrier.{uR, uS, uP} R S i P))
+  (j : LinearMap.{uR, uR, uL, max uP uS} (RingHom.id.{uR} R) L (VasiuICM.ringHomTensorCarrier.{uR, uS, uP} R S i P)) :
+  LinearMap.{uR, uR, uL, max uP uS} (RingHom.id.{uR} R)
+    ↥(VasiuICM.ringHomTensorRelativeHodge.{uR, uS, uP, uL} R S i P L Q j)
+    ↥(Submodule.restrictScalars.{uR, uS, max uP uS} R Q)
+'VasiuICM.ringHomTensorRelativeHodgeToHodge' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorRelativeHodgeToHodge_coe.{uR, uS, uP, uL} (R : Type uR) (S : Type uS) [CommRing.{uR} R]
+  [CommRing.{uS} S] (i : RingHom.{uR, uS} R S) (P : Type uP) [AddCommGroup.{uP} P] [Module.{uR, uP} R P] (L : Type uL)
+  [AddCommGroup.{uL} L] [Module.{uR, uL} R L]
+  (Q : Submodule.{uS, max uP uS} S (VasiuICM.ringHomTensorCarrier.{uR, uS, uP} R S i P))
+  (j : LinearMap.{uR, uR, uL, max uP uS} (RingHom.id.{uR} R) L (VasiuICM.ringHomTensorCarrier.{uR, uS, uP} R S i P))
+  (x : ↥(VasiuICM.ringHomTensorRelativeHodge.{uR, uS, uP, uL} R S i P L Q j)) :
+  Eq.{max (uP + 1) (uS + 1)} (↑((VasiuICM.ringHomTensorRelativeHodgeToHodge.{uR, uS, uP, uL} R S i P L Q j) x)) (j ↑x)
+'VasiuICM.ringHomTensorRelativeHodgeToHodge_coe' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 309ms
+	import 1.33s
+	initialization 32.6ms
+	interpretation 144ms
+	linting 2.11ms
+	parsing 0.729ms

@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPFullCompatibleRelativeDifferential
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullCompatibleRelativeDifferential_square
+#print axioms VasiuICM.wittCharPFullCompatibleRelativeDifferential_square

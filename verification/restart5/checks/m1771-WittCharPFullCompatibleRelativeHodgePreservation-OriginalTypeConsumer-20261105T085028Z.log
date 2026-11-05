@@ -1,0 +1,19 @@
+import took 1.5s
+typeclass inference of AddCommMonoid took 134ms
+typeclass inference of AddCommMonoid took 137ms
+elaboration took 811ms
+cumulative profiling times:
+	attribute application 0.0164ms
+	elaboration 880ms
+	fix level params 0.941ms
+	import 1.5s
+	initialization 28.9ms
+	instantiate metavars 0.0419ms
+	interpretation 271ms
+	let-to-have transformation 0.517ms
+	linting 10.3ms
+	parsing 15.3ms
+	process pre-definitions 2.45ms
+	share common exprs 3.1ms
+	type checking 85.7ms
+	typeclass inference 5.63s

@@ -1,0 +1,54 @@
+import took 1.3s
+VasiuICM.wittCharPFrobenius_residue_square.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] (ρ : RingHom.{u_1, u_2} A k),
+  Eq.{max (u_1 + 1) (u_2 + 1)} (RingHom.comp.{u_1, u_1, u_2} ρ (frobenius.{u_1} A p))
+    (RingHom.comp.{u_1, u_2, u_2} (frobenius.{u_2} k p) ρ)
+'VasiuICM.wittCharPFrobenius_residue_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 122ms
+VasiuICM.wittCharPRestrictedMap_frobenius_eq.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}),
+  Eq.{u_1 + 1}
+    (VasiuICM.wittCharPRestrictedMap.{u_1, u_1, u_2, u_2} p A k A k ρ hρ ρ hρ n n hn hn (frobenius.{u_1} A p)
+      (frobenius.{u_2} k p) ⋯)
+    (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+'VasiuICM.wittCharPRestrictedMap_frobenius_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 384ms
+VasiuICM.wittCharPRestrictedFrobeniusIdealMap_coe.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (z : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))),
+  Eq.{u_1 + 1}
+    (↑((VasiuICM.wittCharPRestrictedIdealMap.{u_1, u_1, u_2, u_2} p A k A k ρ hρ ρ hρ n n hn hn (frobenius.{u_1} A p)
+          (frobenius.{u_2} k p) ⋯)
+        z))
+    ((VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) ↑z)
+'VasiuICM.wittCharPRestrictedFrobeniusIdealMap_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 392ms
+VasiuICM.wittCharPRestrictedFrobenius_divided.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (z : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))),
+  Eq.{u_1 + 1}
+    ((VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) z))
+    ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      ((VasiuICM.wittCharPRestrictedIdealMap.{u_1, u_1, u_2, u_2} p A k A k ρ hρ ρ hρ n n hn hn (frobenius.{u_1} A p)
+          (frobenius.{u_2} k p) ⋯)
+        z))
+'VasiuICM.wittCharPRestrictedFrobenius_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 400ms
+cumulative profiling times:
+	elaboration 1.3s
+	import 1.3s
+	initialization 29.5ms
+	interpretation 147ms
+	linting 1.33ms
+	parsing 0.399ms

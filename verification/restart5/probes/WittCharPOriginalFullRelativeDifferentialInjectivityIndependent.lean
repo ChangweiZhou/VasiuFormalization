@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPOriginalFullRelativeDifferentialInjectivity
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalFullRelativeDifferential_injective
+#print axioms VasiuICM.wittCharPOriginalFullRelativeDifferential_injective

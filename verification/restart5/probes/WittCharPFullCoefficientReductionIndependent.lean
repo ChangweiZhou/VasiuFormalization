@@ -1,0 +1,10 @@
+import RequestProject.Reuse.WittCharPFullCoefficientReduction
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullCoefficientReduction
+#print axioms VasiuICM.wittCharPFullCoefficientReduction
+#check @VasiuICM.wittCharPFullCoefficientReduction_tmul
+#print axioms VasiuICM.wittCharPFullCoefficientReduction_tmul
+#check @VasiuICM.wittCharPFullCoefficientReduction_surjective
+#print axioms VasiuICM.wittCharPFullCoefficientReduction_surjective
+#check @VasiuICM.wittCharPFullCoefficientReduction_kernel
+#print axioms VasiuICM.wittCharPFullCoefficientReduction_kernel

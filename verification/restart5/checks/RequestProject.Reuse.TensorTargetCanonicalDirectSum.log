@@ -1,0 +1,67 @@
+import took 1.07s
+VasiuICM.tensorTargetDirectSumLeft_map_inclusion.{u_1, u_2, u_3,
+  u_4} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (ι : Type u_2) [inst_1 : DecidableEq.{u_2 + 1} ι] (M : ι → Type u_3)
+  [inst_2 : (i : ι) → AddCommGroup.{u_3} (M i)] [inst_3 : (i : ι) → Module.{u_1, u_3} A (M i)] (V : Type u_4)
+  [inst_4 : AddCommGroup.{u_4} V] [inst_5 : Module.{u_1, u_4} A V] (i : ι)
+  (z : TensorProduct.{u_1, u_3, u_4} A (M i) V),
+  Eq.{max (max (u_2 + 1) (u_3 + 1)) (u_4 + 1)}
+    ((VasiuICM.tensorTargetDirectSumLeft.{u_1, u_2, u_3, u_4} A ι M V)
+      ((TensorProduct.map.{u_1, u_1, u_3, u_4, max u_2 u_3, u_4} (lof.{u_1, u_2, u_3} A ι M i) LinearMap.id.{u_1, u_4})
+        z))
+    ((lof.{u_1, u_2, max u_4 u_3} A ι (fun i => TensorProduct.{u_1, u_3, u_4} A (M i) V) i) z)
+'VasiuICM.tensorTargetDirectSumLeft_map_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 127ms
+VasiuICM.tensorTargetCanonicalDirectSum_square.{u_1, u_2, u_3, u_4, u_5,
+  u_6} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (ι : Type u_2) [inst_1 : DecidableEq.{u_2 + 1} ι] (M : ι → Type u_3)
+  [inst_2 : (i : ι) → AddCommGroup.{u_3} (M i)] [inst_3 : (i : ι) → Module.{u_1, u_3} A (M i)] (V : Type u_4)
+  [inst_4 : AddCommGroup.{u_4} V] [inst_5 : Module.{u_1, u_4} A V] (G : ι → Type u_5)
+  [inst_6 : (i : ι) → AddCommGroup.{u_5} (G i)] (H : Type u_6) [inst_7 : AddCommGroup.{u_6} H]
+  (e : (i : ι) → AddEquiv.{u_5, max u_4 u_3} (G i) (TensorProduct.{u_1, u_3, u_4} A (M i) V))
+  (E : AddEquiv.{u_6, max u_4 u_3 u_2} H (TensorProduct.{u_1, max u_3 u_2, u_4} A (⨁ (i : ι), M i) V))
+  (f : (i : ι) → AddMonoidHom.{u_5, u_6} (G i) H),
+  (∀ (i : ι) (x : G i),
+      Eq.{max (max (u_2 + 1) (u_3 + 1)) (u_4 + 1)} (E ((f i) x))
+        ((TensorProduct.map.{u_1, u_1, u_3, u_4, max u_2 u_3, u_4} (lof.{u_1, u_2, u_3} A ι M i)
+            LinearMap.id.{u_1, u_4})
+          ((e i) x))) →
+    ∀ (z : ⨁ (i : ι), G i),
+      Eq.{max (max (u_2 + 1) (u_3 + 1)) (u_4 + 1)}
+        ((VasiuICM.tensorTargetDirectSumLeft.{u_1, u_2, u_3, u_4} A ι M V) (E ((toAddMonoid.{u_2, u_5, u_6} f) z)))
+        ((DFinsupp.mapRange.addEquiv.{u_2, u_5, max u_3 u_4} e) z)
+'VasiuICM.tensorTargetCanonicalDirectSum_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 129ms
+VasiuICM.tensorTargetCanonicalDirectSum_bijective.{u_1, u_2, u_3, u_4, u_5,
+  u_6} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (ι : Type u_2) [inst_1 : DecidableEq.{u_2 + 1} ι] (M : ι → Type u_3)
+  [inst_2 : (i : ι) → AddCommGroup.{u_3} (M i)] [inst_3 : (i : ι) → Module.{u_1, u_3} A (M i)] (V : Type u_4)
+  [inst_4 : AddCommGroup.{u_4} V] [inst_5 : Module.{u_1, u_4} A V] (G : ι → Type u_5)
+  [inst_6 : (i : ι) → AddCommGroup.{u_5} (G i)] (H : Type u_6) [inst_7 : AddCommGroup.{u_6} H]
+  (e : (i : ι) → AddEquiv.{u_5, max u_4 u_3} (G i) (TensorProduct.{u_1, u_3, u_4} A (M i) V))
+  (E : AddEquiv.{u_6, max u_4 u_3 u_2} H (TensorProduct.{u_1, max u_3 u_2, u_4} A (⨁ (i : ι), M i) V))
+  (f : (i : ι) → AddMonoidHom.{u_5, u_6} (G i) H),
+  (∀ (i : ι) (x : G i),
+      Eq.{max (max (u_2 + 1) (u_3 + 1)) (u_4 + 1)} (E ((f i) x))
+        ((TensorProduct.map.{u_1, u_1, u_3, u_4, max u_2 u_3, u_4} (lof.{u_1, u_2, u_3} A ι M i)
+            LinearMap.id.{u_1, u_4})
+          ((e i) x))) →
+    Function.Bijective.{max (u_5 + 1) (u_2 + 1), u_6 + 1} ⇑(toAddMonoid.{u_2, u_5, u_6} f)
+'VasiuICM.tensorTargetCanonicalDirectSum_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 131ms
+cumulative profiling times:
+	.olean serialization 49.3ms
+	attribute application 0.0311ms
+	congr simp thm 3.47ms
+	elaboration 434ms
+	fix level params 1.48ms
+	import 1.07s
+	initialization 33.4ms
+	instantiate metavars 0.85ms
+	interpretation 159ms
+	let-to-have transformation 0.0791ms
+	linting 3.98ms
+	parsing 2.91ms
+	process pre-definitions 2.07ms
+	share common exprs 2.93ms
+	simp 38.7ms
+	tactic execution 83.4ms
+	type checking 71.2ms
+	typeclass inference 571ms

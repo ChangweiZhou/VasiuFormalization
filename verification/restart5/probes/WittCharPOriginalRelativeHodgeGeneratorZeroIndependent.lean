@@ -1,0 +1,5 @@
+import RequestProject.Reuse.WittCharPOriginalRelativeHodgeGeneratorZero
+
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalDivided_hodge_relative_tmul_zero
+#print axioms VasiuICM.wittCharPOriginalDivided_hodge_relative_tmul_zero

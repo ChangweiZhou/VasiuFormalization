@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T11:35:26.360827+00:00",
+  "status": "checked-local; actual Frobenius relative tensor equivalence; post-publication cutoff",
+  "parent_milestone": 1825,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.RingHomCoefficientTensorEquiv",
+    "RequestProject.Reuse.WittCharPFrobeniusNilThetaTensorEquiv"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RingHomCoefficientTensorEquiv.lean",
+      "original_sha256": "ef34db9db4de4d0cefcbc4e65b8bce325a874d696b4febceee5d3ce4af127e3f"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPFrobeniusNilThetaTensorEquiv.lean",
+      "original_sha256": "1dcd4c1114f386137da029692edda0a6882b5daa8498ade0f2d3c0a9f31e11de"
+    },
+    {
+      "path": "verification/restart5/M1826_ACTUAL_FROBENIUS_RELATIVE_TENSOR_EQUIVALENCE_REVIEW.json",
+      "original_sha256": "f58e8b24e29792937d1388a10fb36a7e4bef30529ad15692cc680f3cafddd71a"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1826.md",
+      "original_sha256": "47545741fd7f23211c4e62c4e9af78628654b892864735188ee40a11e62a0708"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomCoefficientTensorEquiv.json",
+      "original_sha256": "90593b8b6b051139a767dbfe10ba3f11a9be16a446c238db1f7ab018fd52dbba"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomCoefficientTensorEquiv.log",
+      "original_sha256": "0f584fc66e667a792f2104a18cd84cff5f5a270bc44dbc57b99ef706f58feaa3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFrobeniusNilThetaTensorEquiv.json",
+      "original_sha256": "f432ead690f011af675e2805137f21f50708af4758f2167d5fe96592ca1b5b3e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFrobeniusNilThetaTensorEquiv.log",
+      "original_sha256": "f3312be79c8a03a626faabd1d59d4655810c60daf5d66d4206ba898d07f31caa"
+    },
+    {
+      "path": "verification/restart5/checks/ringhom_coefficient_tensor_equiv_consumer-20261105T113316Z.json",
+      "original_sha256": "39fcf824e4bee74d368954111fe2b15694bbe84c7d6f42d754aede124772a28f"
+    },
+    {
+      "path": "verification/restart5/checks/ringhom_coefficient_tensor_equiv_consumer-20261105T113316Z.log",
+      "original_sha256": "b4f625431d3495857fe6e2d22669e93dd9a363815c652aa7741daf0edae0759f"
+    },
+    {
+      "path": "verification/restart5/checks/ringhom_coefficient_tensor_equiv_independent-20261105T113315Z.json",
+      "original_sha256": "aca8968ff578234958dc7c69d96c84f8475bcc3f2735416a14910843442d1c49"
+    },
+    {
+      "path": "verification/restart5/checks/ringhom_coefficient_tensor_equiv_independent-20261105T113315Z.log",
+      "original_sha256": "e9064afd5ff5041e3d569f0e54c07a1989bb470bd2eb44e8b243f1111d82367d"
+    },
+    {
+      "path": "verification/restart5/checks/witt_frobenius_nil_theta_tensor_consumer-20261105T113406Z.json",
+      "original_sha256": "1c98afd3ff84b0bfeecfc00c1e823549435328250e93b8a553aa8b916880e787"
+    },
+    {
+      "path": "verification/restart5/checks/witt_frobenius_nil_theta_tensor_consumer-20261105T113406Z.log",
+      "original_sha256": "973c755b9fb285a004c09a5ca11a24e3003c7e18569b2ac34184906d784ab9a2"
+    },
+    {
+      "path": "verification/restart5/checks/witt_frobenius_nil_theta_tensor_independent-20261105T113403Z.json",
+      "original_sha256": "2278757df53285eac1399df2e6e3bff0b43d2f5ca8cbf3654c6c394ce43ac52d"
+    },
+    {
+      "path": "verification/restart5/checks/witt_frobenius_nil_theta_tensor_independent-20261105T113403Z.log",
+      "original_sha256": "d096b4334aa85f065612da1855dc0541a5447a1c732e12295b02a46017082870"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomCoefficientTensorEquivIndependent.lean",
+      "original_sha256": "9cc009b435ee885beb6d4a68ba209a724cfcd5e899dd40cd61038c3b2ef1044a"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomCoefficientTensorEquivOriginalTypeConsumer.lean",
+      "original_sha256": "54000b534abfcf788a8ea60dd83ab06a05c1b53be0489ff19484e70ce9afa4b3"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFrobeniusNilThetaTensorEquivIndependent.lean",
+      "original_sha256": "1dc9ac97deb43361eb53ea2582953e9f85904f9f1a5b92f0848d25f3d5262232"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFrobeniusNilThetaTensorEquivOriginalTypeConsumer.lean",
+      "original_sha256": "018f54f0dcf7841d69fac1c8a931fa79c30346bbce6faba1d68beafa74c2984b"
+    }
+  ]
+}

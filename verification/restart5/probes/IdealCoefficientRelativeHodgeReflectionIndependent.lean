@@ -1,0 +1,6 @@
+import RequestProject.Reuse.IdealCoefficientRelativeHodgeReflection
+set_option pp.universes true
+#check @VasiuICM.idealCoefficientChangeTensor_hodge_mem_iff
+#print axioms VasiuICM.idealCoefficientChangeTensor_hodge_mem_iff
+#check @VasiuICM.idealCoefficientChangeTensor_zero_kernel_hodge_mem_iff
+#print axioms VasiuICM.idealCoefficientChangeTensor_zero_kernel_hodge_mem_iff

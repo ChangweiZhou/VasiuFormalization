@@ -1,0 +1,100 @@
+import took 1.53s
+typeclass inference of CoeFun took 668ms
+typeclass inference of CoeFun took 528ms
+typeclass inference of CoeFun took 537ms
+typeclass inference of CoeFun took 577ms
+tactic execution of Lean.Parser.Tactic.exact took 983ms
+type checking took 640ms
+elaboration took 750ms
+VasiuICM.wittCharPUnitizationChosenWindowCokernelMap_natural.{u_1, u_2, u_3, u_4, u_5,
+  u_6} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X]
+  (hNX :
+    ∃ d,
+      Eq.{max (u_1 + 1) (u_3 + 1)}
+        (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+          (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+        Bot.bot.{max u_1 u_3})
+  (P : Type u_5) [inst_10 : AddCommGroup.{u_5} P]
+  [inst_11 : Module.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_12 : Module.Finite.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_13 : Module.Projective.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_5}
+      (HSMul.hSMul.{u_1, u_5, u_5}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_5})
+      Q)
+  (D : LinearMap.{u_1, u_1, u_5, u_5} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P)
+  (F : LinearMap.{u_1, u_1, u_5, u_5} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P P)
+  (hact :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P) (q : ↥Q),
+      Eq.{u_5 + 1} (↑q) (HSMul.hSMul.{u_1, u_5, u_5} (↑a) v) →
+        Eq.{u_5 + 1} (D q)
+          (HSMul.hSMul.{u_1, u_5, u_5} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F v)))
+  (hD :
+    Eq.{u_5 + 1}
+      (Submodule.span.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_5, u_5 + 1} ⇑D))
+      Top.top.{u_5})
+  (P2 : Type u_6) [inst_14 : AddCommGroup.{u_6} P2]
+  [inst_15 : Module.{u_1, u_6} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P2]
+  [inst_16 : Module.Finite.{u_1, u_6} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P2]
+  [inst_17 : Module.Projective.{u_1, u_6} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P2]
+  (Q2 : Submodule.{u_1, u_6} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P2)
+  (hIP2 :
+    LE.le.{u_6}
+      (HSMul.hSMul.{u_1, u_6, u_6}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_6})
+      Q2)
+  (D2 : LinearMap.{u_1, u_1, u_6, u_6} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q2) P2)
+  (F2 : LinearMap.{u_1, u_1, u_6, u_6} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P2 P2)
+  (hact2 :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P2) (q : ↥Q2),
+      Eq.{u_6 + 1} (↑q) (HSMul.hSMul.{u_1, u_6, u_6} (↑a) v) →
+        Eq.{u_6 + 1} (D2 q)
+          (HSMul.hSMul.{u_1, u_6, u_6} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F2 v)))
+  (hD2 :
+    Eq.{u_6 + 1}
+      (Submodule.span.{u_.olean serialization took 16.9s
+1, u_6} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_6, u_6 + 1} ⇑D2))
+      Top.top.{u_6})
+  (a :
+    LinearMap.{u_1, u_1, u_5, u_6} (RingHom.id.{u_1} ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      P P2)
+  (ha : ∀ (q : ↥Q), Membership.mem.{u_6, u_6} Q2 (a ↑q)) (haF : ∀ (v : P), Eq.{u_6 + 1} (a (F v)) (F2 (a v)))
+  (haD : ∀ (q : ↥Q), Eq.{u_6 + 1} (a (D q)) (D2 (Subtype.mk.{u_6 + 1} (a ↑q) ⋯))) (Y : Type u_4)
+  [inst_18 : NonUnitalCommRing.{u_4} Y] [inst_19 : Module.{u_1, u_4} A Y]
+  [inst_20 : IsScalarTower.{u_1, u_4, u_4} A Y Y] [inst_21 : SMulCommClass.{u_1, u_4, u_4} A Y Y] (hNY : ⋯), ⋯
+'VasiuICM.wittCharPUnitizationChosenWindowCokernelMap_natural' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 978ms
+cumulative profiling times:
+	.olean serialization 16.9s
+	attribute application 0.797ms
+	elaboration 2.06s
+	fix level params 2.17ms
+	import 1.53s
+	initialization 29.8ms
+	instantiate metavars 0.235ms
+	interpretation 271ms
+	let-to-have transformation 0.42ms
+	linting 12.7ms
+	parsing 5.61ms
+	process pre-definitions 1.91ms
+	share common exprs 6.67ms
+	tactic execution 1.01s
+	type checking 644ms
+	typeclass inference 6.91s

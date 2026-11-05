@@ -1,0 +1,25 @@
+import took 1.5s
+.olean serialization took 1.43s
+tactic execution of Lean.Parser.Tactic.simpa took 200ms
+type checking took 223ms
+elaboration took 393ms
+cumulative profiling times:
+	.olean serialization 1.43s
+	attribute application 0.0144ms
+	blocked (unaccounted) 125ms
+	congr simp thm 120ms
+	elaboration 445ms
+	fix level params 4.37ms
+	import 1.5s
+	initialization 29.5ms
+	instantiate metavars 5.97ms
+	interpretation 243ms
+	let-to-have transformation 0.243ms
+	linting 8.12ms
+	parsing 10.7ms
+	process pre-definitions 4.93ms
+	share common exprs 9.41ms
+	simp 48.8ms
+	tactic execution 492ms
+	type checking 256ms
+	typeclass inference 3.24s

@@ -1,0 +1,10 @@
+import RequestProject.Reuse.WittCharPUnitizationKernelCokernelSequence
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationKernelCokernelMap_injective
+#print axioms VasiuICM.wittCharPUnitizationKernelCokernelMap_injective
+#check @VasiuICM.wittCharPUnitizationKernelCokernelMap_range_kernel
+#print axioms VasiuICM.wittCharPUnitizationKernelCokernelMap_range_kernel
+#check @VasiuICM.wittCharPUnitizationCokernelMap_surjective
+#print axioms VasiuICM.wittCharPUnitizationCokernelMap_surjective
+#check @VasiuICM.wittCharPUnitizationKernelCokernel_shortExact
+#print axioms VasiuICM.wittCharPUnitizationKernelCokernel_shortExact

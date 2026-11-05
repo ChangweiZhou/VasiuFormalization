@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.WittCharPModuleChosenTangentGenerators",
+  "start_utc": "2026-11-05T06:46:30.348283+00:00",
+  "source_sha256": "300f3b670b5989493c1e7d077e06225e82083ee940235d6a95712cf469f7f536",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPModuleChosenTangentGenerators.olean",
+    "RequestProject/Reuse/WittCharPModuleChosenTangentGenerators.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPModuleChosenTangent": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPModuleChosenTangent.olean",
+        "bytes": 756624,
+        "sha256": "ca4c6c2d0a40752b560a6ffd6cf6cf3a525eb954d39cb9572d495f8bd64f87b7"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T06:46:45.947219+00:00",
+  "log_sha256": "272318f130e45087a797b2795f153fe5f3551dedf09727cdf20d2ac6595a68cd",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPModuleChosenTangentGenerators.olean",
+      "bytes": 941544,
+      "sha256": "bfd76ff9dee32a1ba7de7e5a1f59cf9bb31c4dabf6ba191c346d8cc884e04b33"
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "review": "M1745 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T06:19:14.643268+00:00",
+  "verdict": "PASS for actual squarezero cokernel scalar action agrees with actual scalar algebra map",
+  "method": "Read-only seven full native declarations and nine current gate hash-chain audit. No compiler/source edits.",
+  "modules": {
+    "NilpotentSplitTestSquareZeroScalar": {
+      "declarations": {
+        "squareZero_mul_eq_zero": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "squareZeroScalarMap": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "squareZeroScalarMap_apply": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/NilpotentSplitTestSquareZeroScalar.lean": {
+          "sha256": "0d813be54daaa412bb17860ed60cb99ad20f8d8cf2b9b7fdaf2a6a68c046af28",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/NilpotentSplitTestSquareZeroScalarIndependent.lean": {
+          "sha256": "0ccef35fcda7b8968faffb8f3da219956e0607303f1159424ae4eb6fb1bdd428",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/NilpotentSplitTestSquareZeroScalarOriginalTypeConsumer.lean": {
+          "sha256": "05e8746f5a550cfeb38e599166abf242ca6d9f6a88bee06dec5df45dd3447ce7",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestSquareZeroScalar.json",
+          "sha256": "d65bffdf5be5c2e1e6345723be9915122d7dba8ddd6da53994874bac065f92f6",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestSquareZeroScalar.log",
+              "sha256": "3826ec1e7d0720896aeb639f7a7537795353af5c9a2173c0e3e235a9975b5477",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NilpotentSplitTestSquareZeroScalar.lean",
+              "sha256": "0d813be54daaa412bb17860ed60cb99ad20f8d8cf2b9b7fdaf2a6a68c046af28",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestSquareZeroScalar.olean",
+              "sha256": "627ab22b1786c4aca2a4b7fe8a9fcbd890fb7f98c656b8affec4176859a58453",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestMap.olean",
+              "sha256": "45dbdfd26bb42779a16fb01cbe4f0e9bac1f872f9b53587be78b9f6e85d39e82",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1745-NilpotentSplitTestSquareZeroScalar-Independent-20261105T061748Z.json",
+          "sha256": "2768d3513645e21d9614bb7ea8071813359304307b921ec39173caded398b47b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1745-NilpotentSplitTestSquareZeroScalar-Independent-20261105T061748Z.log",
+              "sha256": "740958b55781e17953ad6fc8116897bfced61bd2bdbd3c6bcbc6af5dda1a92db",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NilpotentSplitTestSquareZeroScalarIndependent.lean",
+              "sha256": "0ccef35fcda7b8968faffb8f3da219956e0607303f1159424ae4eb6fb1bdd428",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1745-NilpotentSplitTestSquareZeroScalar-OriginalTypeConsumer-20261105T061750Z.json",
+          "sha256": "3387fae3752c66b9c4e96d6cdf527b1210251c7a359a98fb40d59b510999ce36",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1745-NilpotentSplitTestSquareZeroScalar-OriginalTypeConsumer-20261105T061750Z.log",
+              "sha256": "3083f8eac63a83971d2f0119f88c1c205b507caf67e4ad48166c516bd1f8f9f1",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NilpotentSplitTestSquareZeroScalarOriginalTypeConsumer.lean",
+              "sha256": "05e8746f5a550cfeb38e599166abf242ca6d9f6a88bee06dec5df45dd3447ce7",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true,
+      "include_omit_audit": "Source include h2 on zero-product proof and hact/hD on actual declarations retained in consumer."
+    },
+    "NilpotentSplitTestSquareZeroScalarTensor": {
+      "declarations": {
+        "squareZeroScalarTensor_apply": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/NilpotentSplitTestSquareZeroScalarTensor.lean": {
+          "sha256": "efa941708da25ce0ab6ccd93458ee47234b204ab2aafa97ffd2133a82f715088",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/NilpotentSplitTestSquareZeroScalarTensorIndependent.lean": {
+          "sha256": "13435aa44bf03c85fe9dc091fb2804a0cfef1c1f1ae20f0e53de14e18cffcce5",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/NilpotentSplitTestSquareZeroScalarTensorOriginalTypeConsumer.lean": {
+          "sha256": "e398529540d77b9989d6b222b2bb6a980cbd6ee463500d7d3e069fef75f00307",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestSquareZeroScalarTensor.json",
+          "sha256": "d1f4bb66608f47035fd16806133c2f48bb9466e11650a3ea0b083acd2607d23a",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestSquareZeroScalarTensor.log",
+              "sha256": "8a9c958dd6813265f61fef3010da9ef2dc81ba0a4311d0abe0979b99b8004277",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NilpotentSplitTestSquareZeroScalarTensor.lean",
+              "sha256": "efa941708da25ce0ab6ccd93458ee47234b204ab2aafa97ffd2133a82f715088",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestSquareZeroScalarTensor.olean",
+              "sha256": "e9a15238ff1cbb5285481d3674254c1ed2eb5d55d00d2d15349a8eda4675458f",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestSquareZeroScalar.olean",
+              "sha256": "627ab22b1786c4aca2a4b7fe8a9fcbd890fb7f98c656b8affec4176859a58453",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Basic.ilean",
+              "sha256": "5026020beeaee644717d119c85a856b628b07dce18de63c5668e75263c06da1a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Basic.ilean.hash",
+              "sha256": "1287c8287d9361ef1fadacce8bc9db17f67c97afb4c13e244cdfdf7d14877918",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Basic.ir",
+              "sha256": "5074c12f036bedfdd0cae1275f247e4cb44a86858f3ac545849604fca1249c57",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Basic.ir.hash",
+              "sha256": "383dca55e93e189cdd62721f864bc22fa813931e8a578e97858d9764f7e4f19e",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Basic.olean",
+              "sha256": "dd01419ad11c9d27ad3470b178f0fcd67ed51525ed844f46ef54ff8e410e69b5",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Basic.olean.hash",
+              "sha256": "b63513015cb177e5832a62977f40eb19c5a6b67addef51e1508f955a373cdda1",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Basic.olean.private",
+              "sha256": "3b387aa8d02f0cc4554c90aa46d7e2dd7758978350921c63e0dbc73f2b794bc6",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Basic.olean.private.hash",
+              "sha256": "bfd08d4a0630f1b4eb332bd71ba0d168d74fbfd181466dfa153f07e29764d266",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Basic.olean.server",
+              "sha256": "0977595d963e1973d28e670ad255d36a46a0d2b6f6fa1139d8bab43105f9b86d",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Basic.olean.server.hash",
+              "sha256": "be3e7de6158331af3b75b3eec61329bb28b8e08b93131c023bd4b5134a397cd7",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Basic.trace",
+              "sha256": "c337f916aef089256a4678ec51d8b75e0b0f6cf89aba6ea364325198741d5676",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1745-NilpotentSplitTestSquareZeroScalarTensor-Independent-20261105T061751Z.json",
+          "sha256": "47edb5cad8e867155ad3813834b4619d98647f50472c7ca6b2129ca7aa9cfb51",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1745-NilpotentSplitTestSquareZeroScalarTensor-Independent-20261105T061751Z.log",
+              "sha256": "be0b8c9788f856eec568838a5ff6c287e966330cfb79f895614b55f90bde96c8",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NilpotentSplitTestSquareZeroScalarTensorIndependent.lean",
+              "sha256": "13435aa44bf03c85fe9dc091fb2804a0cfef1c1f1ae20f0e53de14e18cffcce5",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1745-NilpotentSplitTestSquareZeroScalarTensor-OriginalTypeConsumer-20261105T061753Z.json",
+          "sha256": "5597e398ab7a2ca0eebb586205bc0f9a55773c68e6dfcfb032c51fb54c60eb24",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1745-NilpotentSplitTestSquareZeroScalarTensor-OriginalTypeConsumer-20261105T061753Z.log",
+              "sha256": "dd71356e738d89ec8b22be12ff4dc0b397b249ec6ad1db05db50bf156be257c5",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/NilpotentSplitTestSquareZeroScalarTensorOriginalTypeConsumer.lean",
+              "sha256": "e398529540d77b9989d6b222b2bb6a980cbd6ee463500d7d3e069fef75f00307",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true,
+      "include_omit_audit": "Source include h2 on zero-product proof and hact/hD on actual declarations retained in consumer."
+    },
+    "WittCharPUnitizationActualScalarAction": {
+      "declarations": {
+        "wittCharPUnitizationSquareZeroATangentEquiv_scalarMap": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPUnitizationSquareZeroCokernelModule": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPUnitizationSquareZeroCokernelModule_smul": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPUnitizationActualScalarAction.lean": {
+          "sha256": "590bad110270e76f1fa15e1698f512c994892b5fe47ff44bf76c7b08ea4be1f3",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPUnitizationActualScalarActionIndependent.lean": {
+          "sha256": "e6f3efebe16e8e1a525c290f6bc6990643d93199dd30f84b1f22c89fbaee9745",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPUnitizationActualScalarActionOriginalTypeConsumer.lean": {
+          "sha256": "0de5cf62620622af1930ecb907fb1bf054af6b9a7ccb42136ccbf68a755f3a6e",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPUnitizationActualScalarAction.json",
+          "sha256": "3574f7b8e866df16aae160b648ab52ee9a553d184b33d0e7a8e69bc02a4378ef",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPUnitizationActualScalarAction.log",
+              "sha256": "b196d5ffb6a7298f454e7a48051cac7ae816bb189148e3632324beb8f963ee4c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationActualScalarAction.lean",
+              "sha256": "590bad110270e76f1fa15e1698f512c994892b5fe47ff44bf76c7b08ea4be1f3",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationActualScalarAction.olean",
+              "sha256": "1c421b163e05277efc3a428ee98de2d09ec560ee7d61f7557c09c75005b709be",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationTangentScalarDescent.olean",
+              "sha256": "ffd9058a0364c492fe4159f1d80d1c5a0dd257a2927b82dcae5ef43209f8e7e3",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestSquareZeroScalarTensor.olean",
+              "sha256": "e9a15238ff1cbb5285481d3674254c1ed2eb5d55d00d2d15349a8eda4675458f",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.ilean",
+              "sha256": "0f6caf4f3ec466e3a6be5e0df04501770538e284963cbd6ea0eab91a28f926c2",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.ilean.hash",
+              "sha256": "4c840b6456a45b9f1c68bbe2a9586e944eab4293ad92aceb676e9a76069ca8fc",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.ir",
+              "sha256": "75b50b99d2570b780a3475b10f3390ecb172ae7a41183f0f13cd44b5e19e2478",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.ir.hash",
+              "sha256": "dd37e4a404ca45ad9a16578d15b38a9b731e1d02f14fd1eb20793109de087c7a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.olean",
+              "sha256": "f124903413a520dffc118e57ade6e91312d9f4179c888d04ff10149e4325ef90",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.olean.hash",
+              "sha256": "0ee7a85de108c12e425e43f9a66aa94f269290b5abe8f3ee131edad7d073157c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.olean.private",
+              "sha256": "002cfb2b085bd0695a2b054186b959a4645745e8b02a5cdc7ac55b0090125247",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.olean.private.hash",
+              "sha256": "a55e09c0ad9a59e7c8ccbd1173d54e4e421f9a576b2ef433fc2cfaa447baab12",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.olean.server",
+              "sha256": "9d0ae3ad983531ad3b983534694adb23ed335c090629cd33a1a9be93cdfcf70b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.olean.server.hash",
+              "sha256": "e57f2af9ee9bc6ed3edf67b081311c98843d59d0a22e0151693947f0e65f6b59",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.trace",
+              "sha256": "2ced14910f024f83ff13e03551f60dc38afe3a915cc25faa6495c14ab7a86fee",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1745-WittCharPUnitizationActualScalarAction-Independent-20261105T061754Z.json",
+          "sha256": "9c0a10ad5466c0ea79c9da9e431ed186333c4fce86945703e2e17fc338e9484e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1745-WittCharPUnitizationActualScalarAction-Independent-20261105T061754Z.log",
+              "sha256": "0ca385935c4b072eef1c36ff0e30162a49c1719bb1e229e135aa3e89a73656c8",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationActualScalarActionIndependent.lean",
+              "sha256": "e6f3efebe16e8e1a525c290f6bc6990643d93199dd30f84b1f22c89fbaee9745",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1745-WittCharPUnitizationActualScalarAction-OriginalTypeConsumer-20261105T061759Z.json",
+          "sha256": "c5675ee1ca44d0d41ea020df184ff72dd702eacc76fa8a08d66cb6a58f225dfb",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1745-WittCharPUnitizationActualScalarAction-OriginalTypeConsumer-20261105T061759Z.log",
+              "sha256": "c58c36b02f8b70424547c1c74cb99762433f6e2799992abde72a0a3c7812fa60",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationActualScalarActionOriginalTypeConsumer.lean",
+              "sha256": "0de5cf62620622af1930ecb907fb1bf054af6b9a7ccb42136ccbf68a755f3a6e",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true,
+      "include_omit_audit": "Source include h2 on zero-product proof and hact/hD on actual declarations retained in consumer."
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "squarezero": "Actual augmentation ideal squarezero forces products in X to vanish using Unitization.inr_mul/injectivity. Therefore x->a smul x is an actual nonunital A-algebra map, with scalar commutation proving A-linearity.",
+    "tensor": "Tensor map of that genuine scalar hom equals canonical scalar action, by tensor induction.",
+    "actual_scalar_square": "Specializes actual tangent naturality to scalarHom and composes tensor scalar readback. Actual G scalar map is the existing induced cokernel map, not an assumed or transported replacement.",
+    "module": "AddEquiv.module transfers A-module structure from X tensor_A V to the existing additive group G. Scalar readback applies tangent.injective and shows transported a smul z equals literal Gmap(scalarHom a)(z).",
+    "hypotheses": "Source h2, original augmentation d/hd and residue n/hn, char-p/perfect residue and original finite/projective/weak-window data remain.",
+    "limits": [
+      "No assertion actual differential delta is A-linear.",
+      "No general nonsquarezero scalar module structure.",
+      "No geometric representability."
+    ],
+    "universes": "Scalar donors2,2,2; tensor donor3; actual three declarations4 each."
+  }
+}

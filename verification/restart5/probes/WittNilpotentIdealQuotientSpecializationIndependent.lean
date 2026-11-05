@@ -1,0 +1,19 @@
+import RequestProject.Reuse.WittNilpotentIdealQuotientSpecialization
+
+set_option pp.universes true
+#check @VasiuICM.wittNilpotentIdealQuotientMap
+#print axioms VasiuICM.wittNilpotentIdealQuotientMap
+#check @VasiuICM.wittNilpotentIdealQuotientMap_coeff
+#print axioms VasiuICM.wittNilpotentIdealQuotientMap_coeff
+#check @VasiuICM.wittNilpotentIdealQuotient_image_pow
+#print axioms VasiuICM.wittNilpotentIdealQuotient_image_pow
+#check @VasiuICM.wittNilpotentIdealQuotientMap_surjective
+#print axioms VasiuICM.wittNilpotentIdealQuotientMap_surjective
+#check @VasiuICM.wittNilpotentIdealQuotientMap_zero_head_surjective
+#print axioms VasiuICM.wittNilpotentIdealQuotientMap_zero_head_surjective
+#check @VasiuICM.wittNilpotentIdealQuotientMap_kernel_iff
+#print axioms VasiuICM.wittNilpotentIdealQuotientMap_kernel_iff
+#check @VasiuICM.wittRestrictedIdeal_mono_of_le
+#print axioms VasiuICM.wittRestrictedIdeal_mono_of_le
+#check @VasiuICM.wittNilpotentIdealQuotient_kernel_ideal
+#print axioms VasiuICM.wittNilpotentIdealQuotient_kernel_ideal

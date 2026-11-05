@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPOriginalFullVerschiebungCanonical",
+  "start_utc": "2026-11-05T09:39:55.642828+00:00",
+  "source_sha256": "7055213fefa30572e63ae4726e4f0bf2377e2bdff83f25875fcdb2931fd1343d",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullVerschiebungCanonical.olean",
+    "RequestProject/Reuse/WittCharPOriginalFullVerschiebungCanonical.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPOriginalFullVerschiebungExists": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullVerschiebungExists.olean",
+        "bytes": 694224,
+        "sha256": "5f60b23f70207fd06c69c30d1fed2743026d41a935beb266de9bcb40b745fdb9"
+      }
+    ],
+    "RequestProject.Reuse.VerschiebungLinearizationUniqueness": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/VerschiebungLinearizationUniqueness.olean",
+        "bytes": 153488,
+        "sha256": "3c43d1c3a7564e1c949594b58dc441812853098061256a93d4c3d9232284c80d"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T09:40:03.292654+00:00",
+  "log_sha256": "1f7e269c8bed4ba650567522142d12f4b756ee8067d60c106a2231e37611d577",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullVerschiebungCanonical.olean",
+      "bytes": 309808,
+      "sha256": "d789827b3049691deaedcf61ba84b908405200a2f5279119bf417520f8106531"
+    }
+  ]
+}

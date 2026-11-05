@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPUnitizationKernelHodge
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationKernelTensor_hodge_mem_iff
+#print axioms VasiuICM.wittCharPUnitizationKernelTensor_hodge_mem_iff
+#check @VasiuICM.wittCharPUnitizationKernelHodgeEquiv
+#print axioms VasiuICM.wittCharPUnitizationKernelHodgeEquiv
+#check @VasiuICM.wittCharPUnitizationKernelHodgeEquiv_coe
+#print axioms VasiuICM.wittCharPUnitizationKernelHodgeEquiv_coe

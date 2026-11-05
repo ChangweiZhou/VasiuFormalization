@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPUnitizationFullRelativeCokernelMaps
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationFullRelativeTensorMap
+#print axioms VasiuICM.wittCharPUnitizationFullRelativeTensorMap
+#check @VasiuICM.wittCharPUnitizationFullRelativeCokernelMap
+#print axioms VasiuICM.wittCharPUnitizationFullRelativeCokernelMap
+#check @VasiuICM.wittCharPUnitizationFullRelativeCokernelMap_mk
+#print axioms VasiuICM.wittCharPUnitizationFullRelativeCokernelMap_mk

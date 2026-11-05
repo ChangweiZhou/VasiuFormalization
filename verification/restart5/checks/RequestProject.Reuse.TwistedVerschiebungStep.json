@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.TwistedVerschiebungStep",
+  "start_utc": "2026-11-05T09:51:36.698499+00:00",
+  "source_sha256": "1dc0abb711452851f25b5bd30d8811b94836ee95c9e375a9fc51f70e900c863e",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungStep.olean",
+    "RequestProject/Reuse/TwistedVerschiebungStep.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RingHomTensorFlatten": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomTensorFlatten.olean",
+        "bytes": 140432,
+        "sha256": "c30f997ebbab9a6aa9fc02ccd1ce6b5e5ec8bca5b1ca8f9ae352d13c840dcf4c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T09:51:38.798295+00:00",
+  "log_sha256": "5a3da29ed0b7bc25e05ae97a7841eb149979470da3d73a2795df831efbf2fcdd",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungStep.olean",
+      "bytes": 99744,
+      "sha256": "6e98f6c86a5d3f96dd261543d3ff21f3925e1ef3f722115f4ac5e76fbbdf4c14"
+    }
+  ]
+}

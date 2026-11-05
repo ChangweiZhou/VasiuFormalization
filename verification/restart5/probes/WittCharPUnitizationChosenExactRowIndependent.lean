@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPUnitizationChosenExactRow
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationChosenExactRow_injective
+#print axioms VasiuICM.wittCharPUnitizationChosenExactRow_injective
+#check @VasiuICM.wittCharPUnitizationChosenExactRow_range_kernel
+#print axioms VasiuICM.wittCharPUnitizationChosenExactRow_range_kernel

@@ -1,0 +1,132 @@
+{
+  "review": "M1811 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T10:48:32.930845+00:00",
+  "verdict": "PASS for Actual restricted test operator covariance under an original window morphism",
+  "method": "Read-only 1 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPOriginalTestWindowMorphism": {
+      "declarations": {
+        "wittCharPOriginalCanonicalTestOperators_window_intertwine": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 6,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalTestWindowMorphism.lean": {
+          "sha256": "0949b658383c6ab25f211431d4fa76cae2562dddde5f6695dcfee76ac21ef287",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalTestWindowMorphismIndependent.lean": {
+          "sha256": "290678dde065ee99883491050ae2abbfa529d8cbaa317e4f418eec24f8f2804c",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalTestWindowMorphismOriginalTypeConsumer.lean": {
+          "sha256": "9839d280fa0dbd91ffcf705daab0eea3ce8215910080b743e4121c92f96098ee",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalTestWindowMorphism.json",
+          "sha256": "76d81bf0beba8278bc61a39aff29673c378c5a3b731235fabfb28afe3d9ac3a7",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalTestWindowMorphism.log",
+              "sha256": "4cc430a43d79bd3bee4154e5e0659dae812648e5dce582af943bfc541fdc846b",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalTestWindowMorphism.lean",
+              "sha256": "0949b658383c6ab25f211431d4fa76cae2562dddde5f6695dcfee76ac21ef287",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalTestWindowMorphism.olean",
+              "sha256": "20b2b4d8cac3c99eddbd68fc446952d6f8a807506635b0d177341f49899622ae",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalCanonicalTestOperators.olean",
+              "sha256": "2fc40c3c0008e46d9c595eae88f6598413027cc8e21f75c7a0b45927f3ef14af",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedOperatorMorphism.olean",
+              "sha256": "7f06b7cbfea306f7bc477e285b9c18a4501518ac56a8dde4f5196efd06962a7b",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/test-window-morphism-independent-20261105T104744Z.json",
+          "sha256": "f067a69ad016a4173fafd75f0693ce2c80021c9bfeeaebfc1ba7bc61e0f19bc0",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/test-window-morphism-independent-20261105T104744Z.log",
+              "sha256": "3b2cc4c56ddffcd8a5622eec2d3ad2193804d9562c4d35a029a38624c4c215e5",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalTestWindowMorphismIndependent.lean",
+              "sha256": "290678dde065ee99883491050ae2abbfa529d8cbaa317e4f418eec24f8f2804c",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/test-window-morphism-consumer-20261105T104746Z.json",
+          "sha256": "9523c5c4bbeee78e8cd44e4a06be020e680ef2dcc243ebedcb2548a96564591e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/test-window-morphism-consumer-20261105T104746Z.log",
+              "sha256": "e811f1ccaaeabff74b8283da451c897757c62cdac7bfac8a90589f93d8bd4b8c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalTestWindowMorphismOriginalTypeConsumer.lean",
+              "sha256": "9839d280fa0dbd91ffcf705daab0eea3ce8215910080b743e4121c92f96098ee",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "context_audit": {
+    "variable_blocks_universes_include_omit_identical": true,
+    "universe_scope": "Six independent universes uA,uK,uB,uL,uP,uP2; no common carrier universe restriction in this raw theorem.",
+    "native_actions": "Two originalSubmoduleQuotientModule lets, explicit hproj/hproj2, and eight native tensor additive/outer target module lets on Q,P,Q2,P2 along the actual restricted test map are retained in the complete consumer.",
+    "parser_note": "Only inline consumer proof RHS delimiter normalized in memory; no Lean source edits."
+  },
+  "mathematical_audit": {
+    "assumptions": "Both original weak-window datasets over the same restricted WA: finite/projective P and P2, their Hodge containments and native quotient projectivities, original D/F and D2/F2 ideal actions and generation. Original WA-linear a preserves Q and satisfies original F/D intertwining haF/haD. Both characteristic-p base/residue setups, perfect residue fields, residue surjectivities, nilpotent residue bounds, arbitrary test f:A->B and t:k->kappa with residue square hft remain explicit.",
+    "maps": "Actual ambient map is ringHomTensorMap along the actual restricted test map, applied to original a. Hodge map is the accepted normalTensorEnlargedHodgeMorphism, the literal restriction of this tensor map to enlarged Hodge submodules.",
+    "proof": "Fetch both independently canonical restricted test operator specifications. Supply their original F and D generator readbacks and ideal-action laws to normalTensorEnlargedOperators_intertwine, together with original haF/haD. The target F and D squares are derived, not assumed. D-generation remains in the original setup to construct the canonical pairs but is not separately used in the generic intertwining step.",
+    "conclusion": "Conjunction of actual ambient tensor-a F intertwining and enlarged-Hodge D intertwining for two original windows at one arbitrary compatible test.",
+    "exclusions": [
+      "No extra target-square, normal-coordinate, test-map surjectivity or flatness premise.",
+      "No arbitrary full-Witt input-window extension or full-Witt equivalence.",
+      "No relative finite-support operator/cokernel map or natural transformation is constructed here.",
+      "No optional nilpotence, geometric realization or purity endpoint."
+    ]
+  }
+}

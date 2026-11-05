@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPRelativeWindowTensorNaturality",
+  "start_utc": "2026-11-05T10:58:55.765166+00:00",
+  "source_sha256": "6e9442f7f2731a10930bc210745523ca980c18593331eb5948c70d10a71fff6b",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRelativeWindowTensorNaturality.olean",
+    "RequestProject/Reuse/WittCharPRelativeWindowTensorNaturality.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPCompatibleRelativeTensorReadback": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPCompatibleRelativeTensorReadback.olean",
+        "bytes": 265880,
+        "sha256": "c0dc9e4f9b8cf6c4fe13a3ccff3b231ea48faaa2bd1c9655024f75d76306bd2e"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPRelativeWindowTensorMap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRelativeWindowTensorMap.olean",
+        "bytes": 407128,
+        "sha256": "56049e40b1a9a6b2b1f31b13a5b3a0c007eb994884813019746dbb019b3feb06"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T10:59:00.587562+00:00",
+  "log_sha256": "cb0a0798d502755f0a84c728bd80a956fcbe38fe3c7070dae3841432ad6a915b",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRelativeWindowTensorNaturality.olean",
+      "bytes": 393848,
+      "sha256": "8ca02a4dab388aaa7f51e8a902cc412792a82a46a7c6ebe931f16c22c41ab1ee"
+    }
+  ]
+}

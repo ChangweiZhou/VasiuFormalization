@@ -1,0 +1,44 @@
+import took 1.39s
+VasiuICM.wittFullKernelMap.{u_1,
+  u_2} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (B : Type u_1) →
+      [inst_1 : CommRing.{u_1} B] →
+        (C : Type u_2) →
+          [inst_2 : CommRing.{u_2} C] →
+            (g : RingHom.{u_1, u_2} B C) →
+              LinearMap.{u_1, u_2, u_1, u_2} (WittVector.map.{u_1, u_2} g)
+                ↥(RingHom.ker.{u_1, u_1, u_1} WittVector.constantCoeff.{u_1})
+                ↥(RingHom.ker.{u_2, u_2, u_2} WittVector.constantCoeff.{u_2})
+'VasiuICM.wittFullKernelMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 292ms
+VasiuICM.wittFullKernelMap_coe.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (B : Type u_1) [inst_1 : CommRing.{u_1} B] (C : Type u_2)
+  [inst_2 : CommRing.{u_2} C] (g : RingHom.{u_1, u_2} B C)
+  (z : ↥(RingHom.ker.{u_1, u_1, u_1} WittVector.constantCoeff.{u_1})),
+  Eq.{u_2 + 1} (↑((VasiuICM.wittFullKernelMap.{u_1, u_2} p B C g) z)) ((WittVector.map.{u_1, u_2} g) ↑z)
+'VasiuICM.wittFullKernelMap_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 288ms
+VasiuICM.wittFullKernelMap_divided.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (B : Type u_1) [inst_1 : CommRing.{u_1} B] (C : Type u_2)
+  [inst_2 : CommRing.{u_2} C] (g : RingHom.{u_1, u_2} B C)
+  (z : ↥(RingHom.ker.{u_1, u_1, u_1} WittVector.constantCoeff.{u_1})),
+  Eq.{u_2 + 1} ((WittVector.map.{u_1, u_2} g) ((VasiuICM.wittKernelDividedFrobenius.{u_1} p B) z))
+    ((VasiuICM.wittKernelDividedFrobenius.{u_2} p C) ((VasiuICM.wittFullKernelMap.{u_1, u_2} p B C g) z))
+'VasiuICM.wittFullKernelMap_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 355ms
+VasiuICM.wittFullKernelMap_frobenius.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (B : Type u_1) [inst_1 : CommRing.{u_1} B] (C : Type u_2)
+  [inst_2 : CommRing.{u_2} C] (g : RingHom.{u_1, u_2} B C) [CharP.{u_1} B p] [CharP.{u_2} C p]
+  (z : WittVector.{u_1} p B),
+  Eq.{u_2 + 1} ((WittVector.map.{u_1, u_2} g) (WittVector.frobenius.{u_1} z))
+    (WittVector.frobenius.{u_2} ((WittVector.map.{u_1, u_2} g) z))
+'VasiuICM.wittFullKernelMap_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 347ms
+cumulative profiling times:
+	elaboration 1.28s
+	import 1.39s
+	initialization 29.4ms
+	interpretation 151ms
+	linting 1.37ms
+	parsing 0.391ms

@@ -1,0 +1,156 @@
+import took 1.38s
+VasiuICM.wittCharPOriginalTangentDirectSum.{u_1, u_2, u_3, u_4,
+  u_5} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [inst_2 : CharP.{u_1} A p] →
+          (k : Type u_2) →
+            [inst_3 : Field.{u_2} k] →
+              [inst_4 : CharP.{u_2} k p] →
+                [inst_5 : PerfectRing.{u_2} k p] →
+                  (ρ : RingHom.{u_1, u_2} A k) →
+                    (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) →
+                      (n : Nat) →
+                        (hn :
+                            Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n)
+                              Bot.bot.{u_1}) →
+                          (P : Type u_3) →
+                            [inst_6 : AddCommGroup.{u_3} P] →
+                              [inst_7 :
+                                  Module.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                                    P] →
+                                (Q :
+                                    Submodule.{u_1, u_3}
+                                      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P) →
+                                  (ι : Type u_4) →
+                                    [DecidableEq.{u_4 + 1} ι] →
+                                      (M : ι → Type u_5) →
+                                        [inst_9 : (i : ι) → AddCommGroup.{u_5} (M i)] →
+                                          [inst_10 : (i : ι) → Module.{u_1, u_5} A (M i)] →
+                                            LinearEquiv.{u_1, u_1, max (max u_3 u_1) u_5 u_4,
+                                                max (max (max u_3 u_1) u_5) u_4}
+                                              (RingHom.id.{u_1} A)
+                                              (TensorProduct.{u_1, max u_5 u_4, max u_3 u_1} A
+                                                (DirectSum.{u_4, u_5} ι fun i => M i)
+                                                (TensorProduct.{u_1, u_1, u_3}
+                                                  (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) A
+                                                  (HasQuotient.Quotient.{u_3, u_3} P Q)))
+                                              (DirectSum.{u_4, max (max u_3 u_1) u_5} ι fun i =>
+                                                TensorProduct.{u_1, u_5, max u_3 u_1} A (M i)
+                                                  (TensorProduct.{u_1, u_1, u_3}
+                                                    (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                                                    A (HasQuotient.Quotient.{u_3, u_3} P Q)))
+'VasiuICM.wittCharPOriginalTangentDirectSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 411ms
+VasiuICM.wittCharPOriginalTangentDirectSum_summand.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (P : Type u_3)
+  [inst_6 : AddCommGroup.{u_3} P]
+  [inst_7 : Module.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P) (ι : Type u_4)
+  [inst_8 : DecidableEq.{u_4 + 1} ι] (M : ι → Type u_5) [inst_9 : (i : ι) → AddCommGroup.{u_5} (M i)]
+  [inst_10 : (i : ι) → Module.{u_1, u_5} A (M i)] (i : ι) (m : M i)
+  (v :
+    TensorProduct.{u_1, u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) A
+      (HasQuotient.Quotient.{u_3, u_3} P Q)),
+  Eq.{max (max (max (u_1 + 1) (u_3 + 1)) (u_4 + 1)) (u_5 + 1)}
+    ((VasiuICM.wittCharPOriginalTangentDirectSum.{u_1, u_2, u_3, u_4, u_5} p A k ρ hρ n hn P Q ι M)
+      (TensorProduct.tmul.{u_1, max u_4 u_5, max u_1 u_3} A ((DirectSum.lof.{u_1, u_4, u_5} A ι M i) m) v))
+    ((DirectSum.lof.{u_1, u_4, max (max u_3 u_1) u_5} A ι
+        (fun i =>
+          TensorProduct.{u_1, u_5, max u_3 u_1} A (M i)
+            (TensorProduct.{u_1, u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) A
+              (HasQuotient.Quotient.{u_3, u_3} P Q)))
+        i)
+      (TensorProduct.tmul.{u_1, u_5, max u_1 u_3} A m v))
+'VasiuICM.wittCharPOriginalTangentDirectSum_summand' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 408ms
+VasiuICM.wittCharPOriginalTangentUnit.{u_1, u_2,
+  u_3} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [inst_2 : CharP.{u_1} A p] →
+          (k : Type u_2) →
+            [inst_3 : Field.{u_2} k] →
+              [inst_4 : CharP.{u_2} k p] →
+                [inst_5 : PerfectRing.{u_2} k p] →
+                  (ρ : RingHom.{u_1, u_2} A k) →
+                    (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) →
+                      (n : Nat) →
+                        (hn :
+                            Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n)
+                              Bot.bot.{u_1}) →
+                          (P : Type u_3) →
+                            [inst_6 : AddCommGroup.{u_3} P] →
+                              [inst_7 :
+                                  Module.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                                    P] →
+                                (Q :
+                                    Submodule.{u_1, u_3}
+                                      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P) →
+                                  LinearEquiv.{u_1, u_1, max u_3 u_1, max u_3 u_1} (RingHom.id.{u_1} A)
+                                    (TensorProduct.{u_1, u_1, max u_3 u_1} A A
+                                      (TensorProduct.{u_1, u_1, u_3}
+                                        (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) A
+                                        (HasQuotient.Quotient.{u_3, u_3} P Q)))
+                                    (TensorProduct.{u_1, u_1, u_3}
+                                      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) A
+                                      (HasQuotient.Quotient.{u_3, u_3} P Q))
+'VasiuICM.wittCharPOriginalTangentUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 409ms
+VasiuICM.wittCharPOriginalTangentUnit_tmul.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (P : Type u_3)
+  [inst_6 : AddCommGroup.{u_3} P]
+  [inst_7 : Module.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P) (a : A)
+  (v :
+    TensorProduct.{u_1, u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) A
+      (HasQuotient.Quotient.{u_3, u_3} P Q)),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    ((VasiuICM.wittCharPOriginalTangentUnit.{u_1, u_2, u_3} p A k ρ hρ n hn P Q)
+      (TensorProduct.tmul.{u_1, u_1, max u_1 u_3} A a v))
+    (HSMul.hSMul.{u_1, max u_1 u_3, max u_1 u_3} a v)
+'VasiuICM.wittCharPOriginalTangentUnit_tmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 432ms
+VasiuICM.wittCharPOriginalTangent_finite_projective.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (P : Type u_3)
+  [inst_6 : AddCommGroup.{u_3} P]
+  [inst_7 : Module.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [Module.Finite.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_3}
+      (HSMul.hSMul.{u_1, u_3, u_3}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_3})
+      Q),
+  Module.Projective.{u_1, u_3}
+      (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (HasQuotient.Quotient.{u_3, u_3} P Q) →
+    And
+      (Module.Finite.{u_1, max u_3 u_1} A
+        (TensorProduct.{u_1, u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) A
+          (HasQuotient.Quotient.{u_3, u_3} P Q)))
+      (Module.Projective.{u_1, max u_3 u_1} A
+        (TensorProduct.{u_1, u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) A
+          (HasQuotient.Quotient.{u_3, u_3} P Q)))
+'VasiuICM.wittCharPOriginalTangent_finite_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 441ms
+cumulative profiling times:
+	elaboration 2.1s
+	import 1.38s
+	initialization 28.8ms
+	interpretation 159ms
+	linting 1.59ms
+	parsing 0.609ms

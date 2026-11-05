@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPUnitizationKernelDifferentialComparison
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationKernelHodge_factorization
+#print axioms VasiuICM.wittCharPUnitizationKernelHodge_factorization
+#check @VasiuICM.wittCharPUnitizationKernelDifferential_square
+#print axioms VasiuICM.wittCharPUnitizationKernelDifferential_square

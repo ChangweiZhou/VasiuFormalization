@@ -1,0 +1,15 @@
+import RequestProject.Reuse.IdealCoefficientRelativeHodgeNaturality
+set_option pp.universes true
+
+#check @VasiuICM.idealCoefficientChangeLinear
+#print axioms VasiuICM.idealCoefficientChangeLinear
+#check @VasiuICM.idealCoefficientChangeTensor
+#print axioms VasiuICM.idealCoefficientChangeTensor
+#check @VasiuICM.idealCoefficientChangeTensor_coordinates
+#print axioms VasiuICM.idealCoefficientChangeTensor_coordinates
+#check @VasiuICM.idealCoefficientRelativeHodgeMap
+#print axioms VasiuICM.idealCoefficientRelativeHodgeMap
+#check @VasiuICM.idealCoefficientRelativeHodgeMap_coordinates
+#print axioms VasiuICM.idealCoefficientRelativeHodgeMap_coordinates
+#check @VasiuICM.idealCoefficientRelativeHodgeMap_surjective
+#print axioms VasiuICM.idealCoefficientRelativeHodgeMap_surjective

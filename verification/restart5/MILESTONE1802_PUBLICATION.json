@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T10:32:20.268636+00:00",
+  "status": "checked-local; TwistedVerschiebungStepNaturality; post-publication cutoff",
+  "parent_milestone": 1801,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPOriginalFrobeniusVerschiebungMorphism"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalFrobeniusVerschiebungMorphism.lean",
+      "original_sha256": "b557ae3b1bf90ef5f88a3692e69c2b6a223d24670d22edec0f84ceea516eb10e"
+    },
+    {
+      "path": "verification/restart5/M1802_ACTUAL_VERSCHIEBUNG_FROBENIUS_SQUARES_REVIEW.json",
+      "original_sha256": "584231c90864faf6a723899425aa9c89b4fc192546f3e4b5c2b17ff18ea6aa03"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1802.md",
+      "original_sha256": "5f76751ff23514c5d25fd8690515d639358ba471b60f620f332ff1eac65596fb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalFrobeniusVerschiebungMorphism.json",
+      "original_sha256": "a18cdfe52c87e61e338d9959f5862d639a3313e0d03aa0112f721fa6d5808d2a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalFrobeniusVerschiebungMorphism.log",
+      "original_sha256": "26faa7b1af6c1c1fa342ec989b448505b6298c7e6002779986152704964f5fea"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-frobenius-verschiebung-morphism-independent-20261105T103040Z.json",
+      "original_sha256": "aed4bc30e4834372feb12233748cab29468be4b27f00d745ed19477652d57c00"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-frobenius-verschiebung-morphism-independent-20261105T103040Z.log",
+      "original_sha256": "9c8a13d85188f3b533d82777d55f00eeee270ba0dfb5c8a8260adf6aab7a7a13"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-frobenius-verschiebung-morphism-original-consumer-20261105T103046Z.json",
+      "original_sha256": "2dbe25dc9ba3da3367a349519b866970bee58dce86f2d100ab8042e7a617f52b"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-frobenius-verschiebung-morphism-original-consumer-20261105T103046Z.log",
+      "original_sha256": "f8f203c0ec82dfb874aa7e64c1f64613df4fff889b7e1e6d01fdd82ddd7e1e54"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalFrobeniusVerschiebungMorphismIndependent.lean",
+      "original_sha256": "14e9db6c804052d81ea3a799af310a64b0d83c89e606b16595c479cbaad1186e"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalFrobeniusVerschiebungMorphismOriginalTypeConsumer.lean",
+      "original_sha256": "597c0e498c87415d7e2e02332635dc621e31becbc9a50ceccd7838d95eaa7f90"
+    }
+  ]
+}

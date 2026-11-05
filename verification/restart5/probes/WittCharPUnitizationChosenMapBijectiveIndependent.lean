@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPUnitizationChosenMapBijective
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationChosenCokernelMap_bijective
+#print axioms VasiuICM.wittCharPUnitizationChosenCokernelMap_bijective

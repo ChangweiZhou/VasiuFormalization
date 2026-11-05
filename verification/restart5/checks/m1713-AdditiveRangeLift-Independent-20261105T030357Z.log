@@ -1,0 +1,35 @@
+import took 909ms
+@VasiuICM.additiveRangeLift.{u_1, u_2,
+    u_3} : {L : Type u_1} →
+  {P : Type u_2} →
+    {X : Type u_3} →
+      [inst : AddCommGroup.{u_1} L] →
+        [inst_1 : AddCommGroup.{u_2} P] →
+          [inst_2 : AddCommGroup.{u_3} X] →
+            (j : AddMonoidHom.{u_1, u_2} L P) →
+              Function.Injective.{u_1 + 1, u_2 + 1} ⇑j →
+                (f : AddMonoidHom.{u_3, u_2} X P) →
+                  (∀ (x : X), Membership.mem.{u_2, u_2} (AddMonoidHom.range.{u_1, u_2} j) (f x)) →
+                    AddMonoidHom.{u_3, u_1} X L
+'VasiuICM.additiveRangeLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.additiveRangeLift_readback.{u_1, u_2,
+    u_3} : ∀ {L : Type u_1} {P : Type u_2} {X : Type u_3} [inst : AddCommGroup.{u_1} L] [inst_1 : AddCommGroup.{u_2} P]
+  [inst_2 : AddCommGroup.{u_3} X] (j : AddMonoidHom.{u_1, u_2} L P) (hj : Function.Injective.{u_1 + 1, u_2 + 1} ⇑j)
+  (f : AddMonoidHom.{u_3, u_2} X P) (hf : ∀ (x : X), Membership.mem.{u_2, u_2} (AddMonoidHom.range.{u_1, u_2} j) (f x))
+  (x : X), Eq.{u_2 + 1} (j ((VasiuICM.additiveRangeLift.{u_1, u_2, u_3} j hj f hf) x)) (f x)
+'VasiuICM.additiveRangeLift_readback' depends on axioms: [propext, Classical.choice, Quot.sound]
+@VasiuICM.additiveRangeLift_unique.{u_1, u_2,
+    u_3} : ∀ {L : Type u_1} {P : Type u_2} {X : Type u_3} [inst : AddCommGroup.{u_1} L] [inst_1 : AddCommGroup.{u_2} P]
+  [inst_2 : AddCommGroup.{u_3} X] (j : AddMonoidHom.{u_1, u_2} L P) (hj : Function.Injective.{u_1 + 1, u_2 + 1} ⇑j)
+  (f : AddMonoidHom.{u_3, u_2} X P) (hf : ∀ (x : X), Membership.mem.{u_2, u_2} (AddMonoidHom.range.{u_1, u_2} j) (f x))
+  (g : AddMonoidHom.{u_3, u_1} X L),
+  (∀ (x : X), Eq.{u_2 + 1} (j (g x)) (f x)) →
+    Eq.{max (u_1 + 1) (u_3 + 1)} g (VasiuICM.additiveRangeLift.{u_1, u_2, u_3} j hj f hf)
+'VasiuICM.additiveRangeLift_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 26.9ms
+	import 909ms
+	initialization 31.3ms
+	interpretation 99.5ms
+	linting 0.729ms
+	parsing 0.279ms

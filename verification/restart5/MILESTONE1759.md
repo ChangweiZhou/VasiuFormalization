@@ -1,0 +1,3 @@
+# M1759 — Native weak-frame window category
+
+Actual enlarged-Hodge restrictions satisfy identity and composition via native tensor coherence. The generic fixed-scalar-data weak-window category retains finite/projective carriers, literal Hodge submodules, native quotient projectivity, F/D and ideal-action/generation fields. Morphisms are actual linear maps preserving Hodge and intertwining F/D; category laws are derived from linear-map equality. Eleven exported declarations/six gates, with full dependent record field and constructor consumers. No coefficient-extension functor, equivalence, realization or purity claim in this boundary. Private beyond M1686.

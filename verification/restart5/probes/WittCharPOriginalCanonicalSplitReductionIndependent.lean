@@ -1,0 +1,10 @@
+import RequestProject.Reuse.WittCharPOriginalCanonicalSplitReduction
+set_option pp.universes true
+#check @VasiuICM.wittCharPRestrictedCompositeMap_identity
+#print axioms VasiuICM.wittCharPRestrictedCompositeMap_identity
+#check @VasiuICM.wittCharPOriginalCanonicalSplitReduction_compare
+#print axioms VasiuICM.wittCharPOriginalCanonicalSplitReduction_compare
+#check @VasiuICM.wittCharPOriginalCanonicalSplitReduction_zero_iff
+#print axioms VasiuICM.wittCharPOriginalCanonicalSplitReduction_zero_iff
+#check @VasiuICM.wittCharPOriginalCanonicalSplitReduction_kernel_operators
+#print axioms VasiuICM.wittCharPOriginalCanonicalSplitReduction_kernel_operators

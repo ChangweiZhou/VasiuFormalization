@@ -1,0 +1,1082 @@
+[
+  {
+    "path": "CURRENT_FRONTIER.md",
+    "bytes": 82595,
+    "sha256": "4d11ee875ceb4aa711f64fe07f57b3b68e34b3283647f3408d525b52b686c0ad",
+    "git_blob_sha": "cf1fbc8fd47148781003abe1656e36158722fe4e"
+  },
+  {
+    "path": "RequestProject/Reuse/AddCommGrpFunctorOfNaturalMaps.lean",
+    "bytes": 1906,
+    "sha256": "62712d99ed1b5866ee653f41a32703a43b79295078156d18a8182a5689bcfb9e",
+    "git_blob_sha": "6b784b27d32fb8d0ba65f899154e0fb21581f985"
+  },
+  {
+    "path": "RequestProject/Reuse/AddEquivTransportLinear.lean",
+    "bytes": 832,
+    "sha256": "4504f889daf4067b125c9d1c9853c9ff7e9d89f0ae82e4815254649a5d7bb719",
+    "git_blob_sha": "8c4ef3bce0d72f23d4c79414cf66d33ca0682495"
+  },
+  {
+    "path": "RequestProject/Reuse/AddEquivTransportScalar.lean",
+    "bytes": 603,
+    "sha256": "ecb4c8167b3cc35ef01142655feeb7852aad48b2bf32bbf1fc67b9dc8a8342cf",
+    "git_blob_sha": "9dce4af1c9e7d2dae38496c227cd452ad2ebe4e6"
+  },
+  {
+    "path": "RequestProject/Reuse/AdditiveCokernelDiagramExactness.lean",
+    "bytes": 3787,
+    "sha256": "23f68f3eb0db09d481f17c62e577a8907d8ebd809c36ee83714460e33d7b770f",
+    "git_blob_sha": "55ec1575f2b3cc735b449552ac34ffdf8affacdc"
+  },
+  {
+    "path": "RequestProject/Reuse/AdditiveCokernelMapCoherence.lean",
+    "bytes": 1495,
+    "sha256": "4e5801b30789c951cb75441dd9c968fb0418d7068a27874b60e34eb4ddf4befd",
+    "git_blob_sha": "f08d17597b8d1cd723e01ec9e031253888812bf1"
+  },
+  {
+    "path": "RequestProject/Reuse/AdditiveCorrectionCokernelEquiv.lean",
+    "bytes": 1714,
+    "sha256": "13acff389535cb69fad3d2e8868b6eb66b9fb94fa48e7df7808d60d4ff34d658",
+    "git_blob_sha": "ce108d2372bf5ec27a2f1da07905a0f3ed2976d7"
+  },
+  {
+    "path": "RequestProject/Reuse/AdditiveDifferentialCokernelEquiv.lean",
+    "bytes": 1822,
+    "sha256": "4a18b5e50d46dbedda3f9f949b9b0e17b62699ce7c13ae64fa5d64675b351149",
+    "git_blob_sha": "90fc66cbc7241b8d5f6a040514995db310ed97e0"
+  },
+  {
+    "path": "RequestProject/Reuse/AdditiveDifferentialCokernelEquivNaturality.lean",
+    "bytes": 1786,
+    "sha256": "06cd8a2f089cd6e9b8bb17363c9d01c3efe5a938bb9aec64ed3b985f49ac4a68",
+    "git_blob_sha": "3a7e2caed38d5c0382798b0ef34a143fa23341e8"
+  },
+  {
+    "path": "RequestProject/Reuse/AdditiveGeneratorFactorization.lean",
+    "bytes": 1324,
+    "sha256": "df402f5df3c59e5f7589e8318a43d79ebf8afd9bc918b1b5850edb22ebdc8b7b",
+    "git_blob_sha": "64e3d30f4a27475021696e78474908cb6f3f1216"
+  },
+  {
+    "path": "RequestProject/Reuse/AdditiveRangeLift.lean",
+    "bytes": 1161,
+    "sha256": "35c8c6d4f0c68e6911e0ba362180696db2593a192591aacba2e9223de9732e5b",
+    "git_blob_sha": "8e899229360215228122e376abe627477ec7d0a7"
+  },
+  {
+    "path": "RequestProject/Reuse/AdditiveTwoFamilyComparison.lean",
+    "bytes": 1426,
+    "sha256": "02287e54844f646596f444e4654c2e0bea720a47392e0423885e8ae1bef350a4",
+    "git_blob_sha": "fac33313446a8a84d014eeb5626b82e9aba8a2da"
+  },
+  {
+    "path": "RequestProject/Reuse/AugmentationNilAlgebraCategory.lean",
+    "bytes": 2283,
+    "sha256": "6b46f439154810630854d20b5c6c99a64a008d376f01e3f2536559778b006d19",
+    "git_blob_sha": "e8fa6c1745152540ae10459714fb93b1a7f236dc"
+  },
+  {
+    "path": "RequestProject/Reuse/AugmentationNilDef80Criterion.lean",
+    "bytes": 3548,
+    "sha256": "693c4d6e49a532d4395503ea114efb35ff54c8faecf4516a2ee01b0a9bedbadc",
+    "git_blob_sha": "2b27fe380b36abef81ff43880b8d3dc527efa119"
+  },
+  {
+    "path": "RequestProject/Reuse/FrobeniusNilTestCoefficientAddEquiv.lean",
+    "bytes": 4308,
+    "sha256": "c90c86922f7763963dc0bdb10ea7d18b5076d80e480aeb8a71984feec0396abc",
+    "git_blob_sha": "4b82604cc9cdb2917841f7bbcb1519937ed44345"
+  },
+  {
+    "path": "RequestProject/Reuse/FrobeniusNilTestNilpotence.lean",
+    "bytes": 3036,
+    "sha256": "01e7ac1db07ecc0c73c383e770bf8390eee610e6cca958e48d3d8f1f77f5cfa4",
+    "git_blob_sha": "33b0a201a4fee2b753f88c04052b1c60f8b19cec"
+  },
+  {
+    "path": "RequestProject/Reuse/FrobeniusNilTestTwist.lean",
+    "bytes": 4459,
+    "sha256": "0bec99722e7b55f65fb10de53cdcbd511df33573ab0ea01c5ec6412d75e3b7c3",
+    "git_blob_sha": "efd5d500657af998df5116646bbabfa143418d0c"
+  },
+  {
+    "path": "RequestProject/Reuse/FrobeniusNilTestUnitization.lean",
+    "bytes": 6129,
+    "sha256": "e31fe1876f870eec461bd0b5549191195476834220547687e792e0fcf9c52f3a",
+    "git_blob_sha": "4e86e5798a6b2dfb35932ae05b51d237eeb73588"
+  },
+  {
+    "path": "RequestProject/Reuse/IdealCoefficientHodgeCoordinates.lean",
+    "bytes": 6363,
+    "sha256": "0d0542a23d90ae1e58c6514fa517eaff4be00ddee4c00096e9d9d1b7593c3b42",
+    "git_blob_sha": "ff6ba856502d1d54813d3eb890ad50c3641346a9"
+  },
+  {
+    "path": "RequestProject/Reuse/IdealCoefficientHodgeInduction.lean",
+    "bytes": 4275,
+    "sha256": "9eea2cc18152f810d9cda6babfdd8ca33e1b64df529611d900d096513326ffd0",
+    "git_blob_sha": "b701ce65bb6d8f7ef60ba629cbf6eaa21bb2e04c"
+  },
+  {
+    "path": "RequestProject/Reuse/IdealCoefficientHodgeMapExactness.lean",
+    "bytes": 2740,
+    "sha256": "ef77f3c4a08e677dfb334d686077b798a4c36781008508128330accc8d7cd13a",
+    "git_blob_sha": "7f8bfad017c2340e10108d327e342e027277d39f"
+  },
+  {
+    "path": "RequestProject/Reuse/IdealCoefficientRelativeHodgeEquiv.lean",
+    "bytes": 6548,
+    "sha256": "30718b140d8d1af690bc8cb35ff4ff28cbe21a3459ce3dcd13a75ff534a0374e",
+    "git_blob_sha": "91c81d36e6b883bbfd653e1f9d82203049933bef"
+  },
+  {
+    "path": "RequestProject/Reuse/IdealCoefficientRelativeHodgeInclusionSquare.lean",
+    "bytes": 3986,
+    "sha256": "f3c210804bacce6556e06cf631adaa4ceae439bf527427b158c71c732dd2ba14",
+    "git_blob_sha": "4a520027786cb9272323a93004183616b7c0bb03"
+  },
+  {
+    "path": "RequestProject/Reuse/IdealCoefficientRelativeHodgeKernelImage.lean",
+    "bytes": 5201,
+    "sha256": "ff2cf2aabc30ba68a7d34e6bc7438b56c9a6245fc93e90aa67819f4493566486",
+    "git_blob_sha": "cec7cce409605825b01972d5b16a2dd37e9093fa"
+  },
+  {
+    "path": "RequestProject/Reuse/IdealCoefficientRelativeHodgeNaturality.lean",
+    "bytes": 9888,
+    "sha256": "0f915663bf31d3c5970efc6f9351f8441a9953b4b80cbb0f6ee12e1a03a8ca38",
+    "git_blob_sha": "424c80caa22d9cc5237d648dc02796b9dbeb4cff"
+  },
+  {
+    "path": "RequestProject/Reuse/IdealCoefficientRelativeHodgeReflection.lean",
+    "bytes": 6849,
+    "sha256": "f14a59f02cb6f477d4ed2ca1f97080547baf47eb38bddfb96ec9bdd30eecc9f5",
+    "git_blob_sha": "cd067761839ab30ecec11439d1706ba54d425e0a"
+  },
+  {
+    "path": "RequestProject/Reuse/IdealCoefficientTensorKernel.lean",
+    "bytes": 4015,
+    "sha256": "6546fbabc6a9c581ad45ed49ca7171d96ea57001054f95a0a97cde9a90b803ac",
+    "git_blob_sha": "19a2875c79afa1e1ddbd75749067fffa57bb2103"
+  },
+  {
+    "path": "RequestProject/Reuse/IdealNormalVerschiebungLinearization.lean",
+    "bytes": 8773,
+    "sha256": "5825fbd4220aa4cedc0b290be6feaf8e6f34abd7a398275dfbba7f2f86acb8a6",
+    "git_blob_sha": "e248b6bebc08f471634a4f55bbc4cd4d9a0967fa"
+  },
+  {
+    "path": "RequestProject/Reuse/IdealwiseInjectiveNilpotence.lean",
+    "bytes": 1038,
+    "sha256": "8940b4257d5b53a218db3de0fb57de011b3399dc649ae53afba7d2cdc4880278",
+    "git_blob_sha": "d07f1967b5fff0266e2bc24ad98fd84a115f0795"
+  },
+  {
+    "path": "RequestProject/Reuse/ModuleCoefficientHodgeCoordinates.lean",
+    "bytes": 3223,
+    "sha256": "e7593705f6290f0d34a307757f216ab5c5cccf7424007b34e1cbd2f0510d7206",
+    "git_blob_sha": "488be2e9fa4e000b43abae3c228b184aa019de88"
+  },
+  {
+    "path": "RequestProject/Reuse/NilpotentKernelFactorization.lean",
+    "bytes": 2542,
+    "sha256": "17fef3a6836a32f36115f86a1b49a1f5c9f94b97daabff94fd2a58d6fb2d7818",
+    "git_blob_sha": "13c64602d625486007cf976bc29e82e97e639ed9"
+  },
+  {
+    "path": "RequestProject/Reuse/NilpotentResidueQuotient.lean",
+    "bytes": 1209,
+    "sha256": "0c6a2d055aa97913f0d9271ae4548c28c503c958e5a05d200df1f74ebc1e159c",
+    "git_blob_sha": "13238c83bbaf2b49b379baaa3326f22d323e4d7c"
+  },
+  {
+    "path": "RequestProject/Reuse/NilpotentSplitTestAlgebra.lean",
+    "bytes": 3259,
+    "sha256": "3e46db78a109276e31eb357b0cbc162d2841ef4a1a79d3c7d3583151e8f5f0eb",
+    "git_blob_sha": "d04fd7a10eaaaec501313071fdcae6c195ba8ab8"
+  },
+  {
+    "path": "RequestProject/Reuse/NilpotentSplitTestExactKernelIso.lean",
+    "bytes": 2954,
+    "sha256": "d22563cf6b69263715b0fd5fe0f5c54b56b9fb141ee1cda025f574be850c4c07",
+    "git_blob_sha": "27c1864861257d6c26a2f582f998c2ab3cac3572"
+  },
+  {
+    "path": "RequestProject/Reuse/NilpotentSplitTestKernel.lean",
+    "bytes": 4387,
+    "sha256": "e8c15bff98335aa003aa830ea5c13c6582d5374980432c848669dcaa10d45878",
+    "git_blob_sha": "2b946506145a265249197d60bbe76c0e06d190a5"
+  },
+  {
+    "path": "RequestProject/Reuse/NilpotentSplitTestKernelNilpotent.lean",
+    "bytes": 1428,
+    "sha256": "13d741d25957c72f9a55084470b028174cb203605b989d8e9dbb41c4273d4e70",
+    "git_blob_sha": "b613d34ce42a699c8a6ed807114a7570f6f047e3"
+  },
+  {
+    "path": "RequestProject/Reuse/NilpotentSplitTestMap.lean",
+    "bytes": 2625,
+    "sha256": "33bd69732352105f90e8f056b1d549a19781763c76ca115debe3235da0fd3824",
+    "git_blob_sha": "43221d446979999f7452f434b70c446e7379f05f"
+  },
+  {
+    "path": "RequestProject/Reuse/NilpotentSplitTestSquareZeroScalar.lean",
+    "bytes": 1567,
+    "sha256": "0d813be54daaa412bb17860ed60cb99ad20f8d8cf2b9b7fdaf2a6a68c046af28",
+    "git_blob_sha": "def9d45bb65a25cbbc543c63fac96559554be43a"
+  },
+  {
+    "path": "RequestProject/Reuse/NilpotentSplitTestSquareZeroScalarTensor.lean",
+    "bytes": 1185,
+    "sha256": "efa941708da25ce0ab6ccd93458ee47234b204ab2aafa97ffd2133a82f715088",
+    "git_blob_sha": "ce3995a0802ec838d5cfc3557ab0ab4d8ecc42e2"
+  },
+  {
+    "path": "RequestProject/Reuse/NormalTensorEnlargedHodgeMorphism.lean",
+    "bytes": 6556,
+    "sha256": "6605e5e8c4f1ca982ef53a7fc787471ee22f32928264bf70bfb6085b29016b8c",
+    "git_blob_sha": "9dcb17b915a1ac959e3c674d1fa8fa3d4c0b86fa"
+  },
+  {
+    "path": "RequestProject/Reuse/NormalTensorEnlargedHodgeMorphismCoherence.lean",
+    "bytes": 3381,
+    "sha256": "99dd84185be467bf9865aef57f2f12cadf153393cd5dbcff4e76870a87218a89",
+    "git_blob_sha": "1f316ab4ac4f12cb006270bf9f4f47027f9bbea9"
+  },
+  {
+    "path": "RequestProject/Reuse/NormalTensorEnlargedOperatorMorphism.lean",
+    "bytes": 5384,
+    "sha256": "86a04da35048b275deae376f3f3ce4301013dec122b503179c94369b60cbecda",
+    "git_blob_sha": "549d20361c632593688cbf6f23980628f5a5dfdc"
+  },
+  {
+    "path": "RequestProject/Reuse/NormalTensorEnlargedQuotient.lean",
+    "bytes": 8849,
+    "sha256": "5bfed66edba557edad030077790404c16014e352c85a05a06f5202ac8ee6b2b9",
+    "git_blob_sha": "43a86c2a9eaeb8a77428dcb2d9886622ffe58bfe"
+  },
+  {
+    "path": "RequestProject/Reuse/NormalTensorHodgeReflection.lean",
+    "bytes": 5588,
+    "sha256": "3a79c63a138464764b37a75596fd1994af4726f44ada36d2f93e2395204459d3",
+    "git_blob_sha": "da3d3c4c67184e2b5ad70caffac8a1913d04183a"
+  },
+  {
+    "path": "RequestProject/Reuse/ProjectiveIdealCoefficientTensorInclusion.lean",
+    "bytes": 1088,
+    "sha256": "b1dd8ba6c3ea559b95711fe2bb611a8afd012bee81133788b5e30a424ff8e43f",
+    "git_blob_sha": "99a107e33863d2183b94e74c308bc8effdd7993d"
+  },
+  {
+    "path": "RequestProject/Reuse/RelativeAdditiveOperatorTransport.lean",
+    "bytes": 3007,
+    "sha256": "bb586f2c0e7be9b1a537b752a433614516f38e1101da2cffb7c05604320746c9",
+    "git_blob_sha": "dd4a9fea8437332ed4af67c294ed8e45a5cdb6f3"
+  },
+  {
+    "path": "RequestProject/Reuse/RingHomCoefficientTensorCoordinates.lean",
+    "bytes": 2260,
+    "sha256": "e02c08fa34336dd1aa03064fec7c1fcc8833448c112a2c0beb3efcf0005d2820",
+    "git_blob_sha": "54f28f32ed75f12f8abad735612a2c347f22ae3a"
+  },
+  {
+    "path": "RequestProject/Reuse/RingHomCoefficientTensorEquiv.lean",
+    "bytes": 2671,
+    "sha256": "ef34db9db4de4d0cefcbc4e65b8bce325a874d696b4febceee5d3ce4af127e3f",
+    "git_blob_sha": "d282fb13b0694b4b82df76e0b01d80d019ce26bb"
+  },
+  {
+    "path": "RequestProject/Reuse/RingHomTensorEnlargedHodgeFlatten.lean",
+    "bytes": 8123,
+    "sha256": "13a205536912a13aae08467b9ca280e44d0ca01efe81c0517173c94a17326e88",
+    "git_blob_sha": "74ea9fce65525a270e4313b9f2784ecd0de7795f"
+  },
+  {
+    "path": "RequestProject/Reuse/RingHomTensorFiniteProjective.lean",
+    "bytes": 1308,
+    "sha256": "72ac73c9b6e9cbf95fad74362d717726e2587f3c3c43ba4da791e2d0b304c280",
+    "git_blob_sha": "ed05d8f7ac9de5b3302bc8389899d4a8002da26c"
+  },
+  {
+    "path": "RequestProject/Reuse/RingHomTensorFlatten.lean",
+    "bytes": 3575,
+    "sha256": "1b4e35560da0b6f34f9014b69e9ea34cd5e1fb6b3bc2d1db8304c0ebbb89f463",
+    "git_blob_sha": "3bc3353db0d255f5bc629b02998139008504d4bd"
+  },
+  {
+    "path": "RequestProject/Reuse/RingHomTensorIdentityEquiv.lean",
+    "bytes": 1073,
+    "sha256": "49d7fa4164e41a5d17c5900d480eef6cbf3b0fef5d5093bbeab3c55abc5dcc1f",
+    "git_blob_sha": "47f32149014a640561023c2f7146d9c16a50dd10"
+  },
+  {
+    "path": "RequestProject/Reuse/RingHomTensorLinearEquiv.lean",
+    "bytes": 1134,
+    "sha256": "69aa0371285e79fc354d8b37521517e70299548fece63d57f9c5a86bde1e11a0",
+    "git_blob_sha": "cea9115d1b2647eb32fcdfb407f214b071ded379"
+  },
+  {
+    "path": "RequestProject/Reuse/RingHomTensorRelativeHodge.lean",
+    "bytes": 4187,
+    "sha256": "e75f4848c18f2a5a43b0b6ad08c5386d2bccfff87bd04bf6a48532eb80b66a04",
+    "git_blob_sha": "f4bbc624666f2e098921e48444d3055bb79bc998"
+  },
+  {
+    "path": "RequestProject/Reuse/RingHomTensorScalarDescent.lean",
+    "bytes": 2669,
+    "sha256": "03087d1b6fc29300b56bfe1dee62f442d5f7075a10a9a3885cf626a146646d9f",
+    "git_blob_sha": "81feed811251e98086130eabf386c7deb916a1e5"
+  },
+  {
+    "path": "RequestProject/Reuse/RingHomTensorSplitReductionComparison.lean",
+    "bytes": 3003,
+    "sha256": "c978675853bf2e8df91cb8f4dec80e20261597a76cce45ed03a7f87fcd3e7ee1",
+    "git_blob_sha": "88a7edcbec37068b8c8d30e1998ad73b1422df6b"
+  },
+  {
+    "path": "RequestProject/Reuse/SemilinearResidueQuotientEquiv.lean",
+    "bytes": 2192,
+    "sha256": "707410468e8e15ae146e3a5af24ce636e68004e1a4d9104ff45f02b086964327",
+    "git_blob_sha": "614cf828aeb133bcb15b9f8d4ad628bca53e3fc4"
+  },
+  {
+    "path": "RequestProject/Reuse/SplitReductionTensorKernel.lean",
+    "bytes": 3156,
+    "sha256": "1461ba0e3272ac8a5203f3185094bee789bd7a29e00096e2b041c98090ed8255",
+    "git_blob_sha": "e2c0f5522f7c13970e159d187e9dc6d376973ec3"
+  },
+  {
+    "path": "RequestProject/Reuse/SplitRingReductionLinear.lean",
+    "bytes": 1778,
+    "sha256": "657f1ad807f8497f88e4a4e044257529d67ececa76bbab94eccdd1677d376880",
+    "git_blob_sha": "706445080b40b8363f62e9cce9f70b9bf9ea8ed6"
+  },
+  {
+    "path": "RequestProject/Reuse/SplitRingReductionTensorKernel.lean",
+    "bytes": 4423,
+    "sha256": "26caef80b29b600662486d45b95d8b1166bc977b60def7866aeefe30e6a47fcc",
+    "git_blob_sha": "d212098f5aaf666262b1020ae592b56ba159da17"
+  },
+  {
+    "path": "RequestProject/Reuse/SplitRingRelativeHodgeInduction.lean",
+    "bytes": 3362,
+    "sha256": "77720fac5828dbd612ee1cd3f638743f8bbc1431821a7b557d4a359af9729909",
+    "git_blob_sha": "b3b8b86686324122c54907ff007f9542ea96f3c8"
+  },
+  {
+    "path": "RequestProject/Reuse/SplitRingRelativeProjection.lean",
+    "bytes": 3645,
+    "sha256": "b02ae1f85e71704a746ebf95fbffec1152747b29888f583fcfe93369e2f0b249",
+    "git_blob_sha": "d4db7241ae7efcb86e9e7852c931afc9d7f3cf5b"
+  },
+  {
+    "path": "RequestProject/Reuse/SquareZeroModuleAlgebra.lean",
+    "bytes": 4019,
+    "sha256": "1344cce2cc017030c32f2d269c7e538eac8d7bae0a5025f458ccde6c38d80011",
+    "git_blob_sha": "00cb12c638b76a5a5a71b9a03716b307556477bf"
+  },
+  {
+    "path": "RequestProject/Reuse/SquareZeroModuleNilEmbedding.lean",
+    "bytes": 1671,
+    "sha256": "cc90eb59b353b3fa0c2caf90cff2cc650b69e3b650799fd07369035984413ae2",
+    "git_blob_sha": "85dad5ee2f3f95f6225ef446481d2558a979401d"
+  },
+  {
+    "path": "RequestProject/Reuse/TensorIdealRange.lean",
+    "bytes": 1847,
+    "sha256": "43ac751c8d926d4220909d617e2d60f491248377bb8221abd20d34628d4bd7be",
+    "git_blob_sha": "a92656cb99e93f1887787f96a8b682df866d5a1d"
+  },
+  {
+    "path": "RequestProject/Reuse/TensorQuotientAddEquivExt.lean",
+    "bytes": 1221,
+    "sha256": "6ea08805d7b790963ce817e721bd40150d5464c6b439516f672498d9e3534533",
+    "git_blob_sha": "3ff97aff13861679d9480472c866d0fd7c84c561"
+  },
+  {
+    "path": "RequestProject/Reuse/TensorQuotientAddHomExt.lean",
+    "bytes": 1002,
+    "sha256": "668aafd529a115f1746e6f9c2a57d860c8eff33c5048045664304b5fd4fe899d",
+    "git_blob_sha": "e3826079d2bf9ce193eaf51852f7ca99fc607939"
+  },
+  {
+    "path": "RequestProject/Reuse/TensorResidueQuotientKernel.lean",
+    "bytes": 3193,
+    "sha256": "f4de8f818d0ff58ddae513eb4ede5fac8605150d2a6bfef08394011124ea143a",
+    "git_blob_sha": "c77f41414940c032a54aa46bde957d03053f9850"
+  },
+  {
+    "path": "RequestProject/Reuse/TensorResidueTargetEquiv.lean",
+    "bytes": 1220,
+    "sha256": "ee56adefa4112d79cb76c9d261a0c1fe113c7d4552ff1f06fc4b3c08a18de14d",
+    "git_blob_sha": "bb82132c41bbc16e4b4d35a108ab7e3feecb544a"
+  },
+  {
+    "path": "RequestProject/Reuse/TensorSemilinearElementwiseNilpotent.lean",
+    "bytes": 3082,
+    "sha256": "154eea39e4266e8f25d6e6706a6714019e3d54954a5a7c490e5e24ae03bb91ea",
+    "git_blob_sha": "822ff38c5f9a8fe723d26373a2fe0a31fd6215ca"
+  },
+  {
+    "path": "RequestProject/Reuse/TensorSurjectiveReductionKernel.lean",
+    "bytes": 2492,
+    "sha256": "c3c81fa356fab9fc885b38e48b8ab64c802c027e98709b0d2add790c4516e24d",
+    "git_blob_sha": "be0fb2a923f1d4ff082a35081a7da1a3e5006841"
+  },
+  {
+    "path": "RequestProject/Reuse/TensorTargetCanonicalDirectSum.lean",
+    "bytes": 2648,
+    "sha256": "1f25cde05b3c9e169dab57ca386c0a3e56e61c6f4c775435f5ab4a7c3dd5c221",
+    "git_blob_sha": "3d761fc1bb4d1af837a4ee6b3c4def7302daeabe"
+  },
+  {
+    "path": "RequestProject/Reuse/TensorTargetDirectSumUnit.lean",
+    "bytes": 1946,
+    "sha256": "c8475e4bd4f68e619f5a0e253d79a351c407b094c77e13bd8d09aa969f65167c",
+    "git_blob_sha": "f838c40b5786326ada5565ea4e48c41d1b8aa31f"
+  },
+  {
+    "path": "RequestProject/Reuse/TwistedVerschiebungIteration.lean",
+    "bytes": 5063,
+    "sha256": "59f237c30afa71b86d48bc7296dd36752fa1043d35790d9c24e2ca882e2f1ca7",
+    "git_blob_sha": "218281be2e58ae839206a9fd973990c49f1eb81b"
+  },
+  {
+    "path": "RequestProject/Reuse/TwistedVerschiebungIterationCoherence.lean",
+    "bytes": 4058,
+    "sha256": "c0400ff9fd037304cfba8314cb54d3985bd0bf4ef212d7c91dc417f786e676f4",
+    "git_blob_sha": "a08b95b333591393eee0ecfc0eb530004721d17a"
+  },
+  {
+    "path": "RequestProject/Reuse/TwistedVerschiebungIterationNaturality.lean",
+    "bytes": 3494,
+    "sha256": "e90197e7c567d5818c3de7b14dc41816b9c4a7d7789d0b570c3a77ffb75a954c",
+    "git_blob_sha": "2218cb48c2bb24e1baf2b1a832abc383cf056b30"
+  },
+  {
+    "path": "RequestProject/Reuse/TwistedVerschiebungOptionalNilpotence.lean",
+    "bytes": 4902,
+    "sha256": "d83d2e66691cbaad74011e548cbf261c9ef6a6d99d32ed844e09c037c99f2227",
+    "git_blob_sha": "16090bfb0565c0c0edb8bd1e9817e214082f796d"
+  },
+  {
+    "path": "RequestProject/Reuse/TwistedVerschiebungStep.lean",
+    "bytes": 5303,
+    "sha256": "1dc0abb711452851f25b5bd30d8811b94836ee95c9e375a9fc51f70e900c863e",
+    "git_blob_sha": "a9c2f5d0201c318401c32316c726940ae4a021bc"
+  },
+  {
+    "path": "RequestProject/Reuse/TwistedVerschiebungStepNaturality.lean",
+    "bytes": 6219,
+    "sha256": "aa96e45d7a61ce71f07be5ed8e7d28345ce64bc9488e2106fff9211a134d3c6f",
+    "git_blob_sha": "6eff7997ccf206ed957395cdfcb4548b298448d8"
+  },
+  {
+    "path": "RequestProject/Reuse/VerschiebungLinearizationCompositions.lean",
+    "bytes": 2302,
+    "sha256": "4ab36d49bddd47e09aacbf33fe7b4e9314f5871ee56ba87a8ec20730d0d627dd",
+    "git_blob_sha": "d2bd58cefa726467b0c796feaf1ae912dc266481"
+  },
+  {
+    "path": "RequestProject/Reuse/VerschiebungLinearizationUniqueness.lean",
+    "bytes": 2404,
+    "sha256": "64243095a84ecc691fc82098abd8ce6f093112ed8f8678a89d5ce6d4ce119fa4",
+    "git_blob_sha": "4bd4b63d759c3b7bd8737d996d213960cb698f8c"
+  },
+  {
+    "path": "RequestProject/Reuse/WeakFrameWindowCategory.lean",
+    "bytes": 4444,
+    "sha256": "bfbcb4df2c91bed45449e9818a5518a2dd2ddd5835dab29cd0137ef425346e43",
+    "git_blob_sha": "f84e04d09fd036494d46f1aaa6f61e2d98046abc"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPArbitraryRelativeShiftHodgeZero.lean",
+    "bytes": 3270,
+    "sha256": "f5d6ad69a844d0cb6e3901eef1341f92cc73645105c939ad5a720738e98e246b",
+    "git_blob_sha": "ea40c8cd6aa7de9a840a6e673627e3c355c1ebc8"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPArbitraryRelativeTail.lean",
+    "bytes": 3827,
+    "sha256": "25339724edc968fdcc6b0719509d40c322541034e8bf708f9093a6c0d74e4e95",
+    "git_blob_sha": "df25febc43bf128adad04930038a1dad5031eac5"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPArbitraryRelativeTensorInclusion.lean",
+    "bytes": 5328,
+    "sha256": "a28b46b6736b6e7fa33ff841bbfb4da3c998d0f0bdf72074fdf71f885ee886d8",
+    "git_blob_sha": "9b7eef210ba753f6a9a0e7063a52278219979ddf"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPArbitraryRelativeTensorShift.lean",
+    "bytes": 4994,
+    "sha256": "03d7059168e8f9722974dafb7a0f3425ce106df8af337f36f4e45caee009ece7",
+    "git_blob_sha": "7c72b588863933e941e7fff720ffa06c55792dd6"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPArbitraryRelativeZeroHeadAgreement.lean",
+    "bytes": 18678,
+    "sha256": "3982721e534c3696fcc2add67ebc5e88c36ad229e38960b0924ae0011525532f",
+    "git_blob_sha": "376e2df67cc257b4e3be6c50a344db3cc5126a05"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPAugmentationNilDef80.lean",
+    "bytes": 4908,
+    "sha256": "e4fa021edf2479bdd60097638bc7a975e9c3e4d8862f1398afbaa9b58f95ab3b",
+    "git_blob_sha": "090712c39238f1e4407024a5ee0b9ac62d88ad2e"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPAugmentationNilFunctor.lean",
+    "bytes": 2903,
+    "sha256": "90cde0b75c907e103d246dce1cccc71cf7b7c59306e26112e56536013fdd9583",
+    "git_blob_sha": "4cf7879e66e922ce40d7ed34c14767d7b67bac97"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPAugmentationNilFunctorExact.lean",
+    "bytes": 3005,
+    "sha256": "dd3e4fee7a4ef64c2ae989887879c535efdea7141578ef64a38cbf4cd67ec3b5",
+    "git_blob_sha": "881099f8ef33a547347485065595b099e595892c"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPAugmentationNilFunctorReadback.lean",
+    "bytes": 2341,
+    "sha256": "b3ea90028dc6f978247c4ec36a5a3ec1c9edf464eb01daa5b02f2ec1e768dd2f",
+    "git_blob_sha": "f46ec5a0e31ad2435e0c198f10faa390a4b4a7b6"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPAugmentationNilFunctorZero.lean",
+    "bytes": 2312,
+    "sha256": "d9ab919a460cb87d2c6271405f64cdd2bf6e2003542d7e529a35bb89df7c8322",
+    "git_blob_sha": "6a02b3efd61d959d472c159d1ec5952c8babce4b"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPAugmentationNilWindowNatTrans.lean",
+    "bytes": 4619,
+    "sha256": "2a3f8436bdff494d4b274bcd93451e6049f4c507da2c958b26682f3430d54151",
+    "git_blob_sha": "d87b8221504e0757bd741cc52c35ea4e78f252b0"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPCompatibleAugmentationKernel.lean",
+    "bytes": 4935,
+    "sha256": "d283b0de585170692c1a3decc0c71173c0a518a3e69c759c1f514716ea860092",
+    "git_blob_sha": "d1a74d5b3d3f4acd5653a74ed524d615de5fda6b"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPCompatibleRelativeCokernelComposition.lean",
+    "bytes": 48405,
+    "sha256": "6ad47e92ef9e05746e012e6bfcb2e43eaa6fe827d8b13ac65299d82dccdce969",
+    "git_blob_sha": "c9c10b6590b59a19b4c325c157377f2df82f212d"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPCompatibleRelativeCokernelIdentity.lean",
+    "bytes": 15055,
+    "sha256": "ba4c860c59027815d30e064f64f4bb92210f7fe4fc54e91b628ead7be1c95279",
+    "git_blob_sha": "71f218a830db89bd991bc6186c3cfba455337b34"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPCompatibleRelativeCokernelSurjective.lean",
+    "bytes": 13875,
+    "sha256": "7f5fb60a7519f0909afba3aa1684131f000e13580518f4321ea464dd8824273d",
+    "git_blob_sha": "c81952ca10dffd0a69c4cd85c70a7e05544298cf"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPCompatibleRelativeComposition.lean",
+    "bytes": 61846,
+    "sha256": "d726b4e3665a8df864145c743ba98ed19433f553fcff8ef8071a5ee04428e65a",
+    "git_blob_sha": "3179bec1673dc3aff44b21c729a1d17e29191133"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPCompatibleRelativeDifferential.lean",
+    "bytes": 35940,
+    "sha256": "67ebf1566c6f708d5c597788a4b8edc95b472a26502ccf1a7f08ad02aadb1108",
+    "git_blob_sha": "123e0f8c1c25cd6e1352657c97f6732947eee98d"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPCompatibleRelativeHodgeNormalized.lean",
+    "bytes": 29564,
+    "sha256": "9ebaa0194993d9aeb4ff46d20e04ad7e92e1960179e35e40bd22cd65d3df6be7",
+    "git_blob_sha": "5e3dee940d0cb4fd1c1f3bd7ede16495d74e243f"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPCompatibleRelativeHodgeSurjective.lean",
+    "bytes": 19635,
+    "sha256": "c849ea4f183f7586e9f98994cf424e383df6ed9956d1593e9a814240ed86185e",
+    "git_blob_sha": "da525d869a7b59232aed6165a954001c9caaead7"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPCompatibleRelativeIdentity.lean",
+    "bytes": 21324,
+    "sha256": "f62b830d9b988aefc9942e36c5d924ea3f8aa4a4170d4d30d7be1aa2533d52a1",
+    "git_blob_sha": "d8a02cb94efe516643e7a1749ea44d0dc12c9bd4"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPCompatibleRelativeMaps.lean",
+    "bytes": 40550,
+    "sha256": "df98ab047f396e2faca1762b50d5845702f65f6bccb7c669f414711598395e86",
+    "git_blob_sha": "82c7187f493af1399608174bdda9b9a124ba84e0"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPCompatibleRelativeNormalized.lean",
+    "bytes": 24196,
+    "sha256": "330c28609ddb281900fa030815ff0be56af272725067d74f2e226f6d65083a0f",
+    "git_blob_sha": "ecb69f063f95867ba3a1097579e241170cae6fe7"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPCompatibleRelativeNormalizedInclusion.lean",
+    "bytes": 11396,
+    "sha256": "35588d823cf1d6e64707fba2a5f49825cfce037d48b54e89074b42ce26f51517",
+    "git_blob_sha": "3cb175044e5b43080bea0464c4181f665360edb6"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPCompatibleRelativeNormalizedProperties.lean",
+    "bytes": 17580,
+    "sha256": "67b3afff1705b16dd6c6d42f26cdf442001f51d519678f80baf05037a1ffaea7",
+    "git_blob_sha": "0e5eb7c8a1d3826dfb7fa204627a5bdf78af2ba3"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPCompatibleRelativeTensorReadback.lean",
+    "bytes": 5340,
+    "sha256": "313e5a007d2012d8e54237481223bd762618cb6abf6fbcf545ea4939d36e9ae5",
+    "git_blob_sha": "31f9b0bcfc4de21ceecaf6298b0801c9ed16a52e"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPCompatibleRelativeTensorSurjective.lean",
+    "bytes": 5339,
+    "sha256": "6e044a6c0a8cd01ca0985114348acec60e3a7b9a9fa5755bade61cfd379a37cc",
+    "git_blob_sha": "a79f57ffcc3d40e29ec4fa33133a5a674c6107b5"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFrobeniusBaseChangeWindow.lean",
+    "bytes": 34358,
+    "sha256": "ef5b5c8733d90e263f63e7341c5fafcc11387dab49162d82afc5b20ca79a9793",
+    "git_blob_sha": "856e28c10bdb8a586a966a5af372f338896b5a1a"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFrobeniusNilThetaHodgeComparison.lean",
+    "bytes": 14452,
+    "sha256": "ca4bd0aa8cfd4dc62724db66104a4e7be6f39c995d8bb34b54605789a02698df",
+    "git_blob_sha": "6135c9240fd0698a61ba263dd7bc90b6a2ba176e"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFrobeniusNilThetaHodgeEquiv.lean",
+    "bytes": 23852,
+    "sha256": "04cb5441fd4ddb918be747075796a5db628664f5553f86baae0ba7d9ed484e6a",
+    "git_blob_sha": "d3fc3db9e08d49ef26c251b2e5e1bd23e5bc31e4"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFrobeniusNilThetaLinearEquiv.lean",
+    "bytes": 10104,
+    "sha256": "0cebaf8d932926a9fa4e282f963b8ee8e5e0194a26b03bc64ebd5f3960259501",
+    "git_blob_sha": "234b798af9b2a6cd33456df404155a17fb469fa7"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFrobeniusNilThetaOperators.lean",
+    "bytes": 5708,
+    "sha256": "99ce8b9c94cc01a1cf14e1a2cce08a1023b6959bbc04afb5da9aee0c78066893",
+    "git_blob_sha": "8c08f174399211e6a754b9d6cad0f1bc5a6e0172"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFrobeniusNilThetaScalar.lean",
+    "bytes": 5720,
+    "sha256": "37fcd5816d63aff73c27eb08d2792653bf2879b756c7f88a5a04df5ebf727bc0",
+    "git_blob_sha": "0e69da2b53f21f6304fac994830773e8c59e5cbd"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFrobeniusNilThetaTensorEquiv.lean",
+    "bytes": 10629,
+    "sha256": "1dcd4c1114f386137da029692edda0a6882b5daa8498ade0f2d3c0a9f31e11de",
+    "git_blob_sha": "8fc7cc70649303c2cfd3118e8e193522b8ad8602"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFrobeniusNilThetaZeroHead.lean",
+    "bytes": 9852,
+    "sha256": "ac1711120d9ed74f781cc3b126d5cb2f7c6536ed3df6e0253c9bef6fbcc5dc17",
+    "git_blob_sha": "505b55ad3b40890dd414e4f73f5fa39fdb194f1b"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFrobeniusWindowMorphism.lean",
+    "bytes": 11033,
+    "sha256": "0cb150892790fa5cc410b457b7aa527a2a7bf00005231853aac4aa2749d6583f",
+    "git_blob_sha": "99e6fb4f013873f338b11479227f86c687dcdaa8"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullAmbientFlatten.lean",
+    "bytes": 10088,
+    "sha256": "ea6f34a71353363d1267819da70e4f027e97992764fc829178adec3707243865",
+    "git_blob_sha": "5abefd7c84fc89dc66fe6bfafc8ec08ee3df13da"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullAugmentationNilFunctor.lean",
+    "bytes": 4279,
+    "sha256": "d7cb2317d30ada17516eda00fe037f9e4274c2536adb8799f03290cc1922522f",
+    "git_blob_sha": "2fd12c12fa58a433a3956e6a33c782f656f87489"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullBCommonReduction.lean",
+    "bytes": 14792,
+    "sha256": "bb5432b4db7d9b014326ba66620a2d10e71a5d255f8b1b4f15460b8fa98231aa",
+    "git_blob_sha": "f381419d574ea6d324fac91b65124f4220c98559"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullCoefficientFiniteProjective.lean",
+    "bytes": 2871,
+    "sha256": "e831ac8f40eb5d53d944e355f6ef36fd5b6052d0337e3eebed3d7920b5aa868d",
+    "git_blob_sha": "174471cca0f755b951f29dbf143bbed4cd3113cb"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullCoefficientFrame.lean",
+    "bytes": 3126,
+    "sha256": "c4984ddd0adf4980b7ae0d429de7c6caa370db1e48bee9338829de00c509fea7",
+    "git_blob_sha": "6d48cae085cb2161c7d2745f10e41d2f8ac3ba4a"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullCoefficientQuotient.lean",
+    "bytes": 20742,
+    "sha256": "81b41a389043334384d0c42467a0aa3fdb272f158d6bdf18c11d2891f95797a7",
+    "git_blob_sha": "226b24a546a1a56ca5a36e375648ee23259093e0"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullCoefficientReduction.lean",
+    "bytes": 10723,
+    "sha256": "c5c5d18bb9b88dac45171430c63ca233a8359cdd7fba2baff5173abd1998c9fa",
+    "git_blob_sha": "2bc8574b52ebfd34f713d1e205df5dfb8df40bf4"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullCoefficientWindow.lean",
+    "bytes": 6297,
+    "sha256": "52492938e3fa43853672d35ff954fcece185d73d914ecf67ccc6c51ae6d0c2ba",
+    "git_blob_sha": "f1155db7c99d919a4dc6f47e4e467151574e0f16"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullCoefficientWindowFunctor.lean",
+    "bytes": 11546,
+    "sha256": "82b077737d4da54e662df97ef3728ef4f3f8b779a98a43121e7e19d596888408",
+    "git_blob_sha": "11521aaee19fef4873b051041e095cf9e6aca735"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullCommonReduction.lean",
+    "bytes": 31363,
+    "sha256": "91ba6b0ff68d50cdc9e5357f343c4dbb4228fda5717463a821e50db782c54d4b",
+    "git_blob_sha": "e496dec32ceffdffc6ea5e5a6b78f0e3f542e076"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullCompatibleRelativeCokernelMap.lean",
+    "bytes": 51404,
+    "sha256": "9324af609d8f671b55e6af2ecd47b380a8728be3370ab3dd28158288f561a1dd",
+    "git_blob_sha": "552d3c0d74a6ca924ffaaab56739d169f4bdfb1c"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullCompatibleRelativeDifferential.lean",
+    "bytes": 26238,
+    "sha256": "c3adbbee243922d7bec12792122ee9e06c0e7839933aeea3e74a013db66f990e",
+    "git_blob_sha": "b0e46d728ae7c4aefec28c34ef8bb5d3daf5cdcd"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullCompatibleRelativeHodgeMap.lean",
+    "bytes": 68758,
+    "sha256": "2fa676428236c3819c9384a37af9c9de208c5887be4b0b25e8632b6dfb68a131",
+    "git_blob_sha": "28eca25e02cf975774ba2663ca9fe1dc9a6040bb"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullCompatibleRelativeHodgePreservation.lean",
+    "bytes": 27800,
+    "sha256": "6dfcbe7c3e392187a0cb70573dde9e67ebc96918fdb867cfebd2a55b82b9d060",
+    "git_blob_sha": "fa5ef9312fd0ccf9be88523a264166cd99199655"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullCompatibleRelativeNormalized.lean",
+    "bytes": 58181,
+    "sha256": "510c408020a7449aa9be74b124fd228839dbed69d3740ac644f937e3e189b7a4",
+    "git_blob_sha": "73887f56c3f0a5475d32dbd61cba6ecaff2a106a"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullCompatibleRelativeTensorComparison.lean",
+    "bytes": 6542,
+    "sha256": "dc9ca1c8273d1d6ecde218a6db565604f8f38ce79532651d5a1c692f7669c2d2",
+    "git_blob_sha": "532baa72940cee2ff8e2107012f6f31b1bfab255"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullCompatibleRelativeTensorMap.lean",
+    "bytes": 4258,
+    "sha256": "ef6bfdda16a090ba7b5967cbe331538c69282c52802d3017966f39b722eba293",
+    "git_blob_sha": "285778dcab26002c021018dd99919120eabb7c34"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullFrobeniusStrictFrame.lean",
+    "bytes": 1854,
+    "sha256": "e8ccfadbc6c1c1a809223686efd014c703b61824e9d9a7ccdf2cecf18c164805",
+    "git_blob_sha": "7ba30c677ec424bdc84aec54d1d1be6eab570746"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullRelativeAmbientDifferential.lean",
+    "bytes": 36969,
+    "sha256": "024b4458926bc10e5e80dcd0ecc4dbb253256d219eac65d6639332d597a8d673",
+    "git_blob_sha": "db14ac787ccfb37e173f4d9e27388586b1302582"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullRelativeCokernel.lean",
+    "bytes": 25766,
+    "sha256": "0d3d807153c6347c559a25c73d99149fdc5ae107e288fcdb78dce4dbd22936b5",
+    "git_blob_sha": "7a1b23841854e32c1929e529063d67eda9b66b52"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullRelativeCokernelEquiv.lean",
+    "bytes": 29730,
+    "sha256": "34c5a93ad22a0d9cb5175f389e94ec4c4e8806439b7313c93b78fec69076205a",
+    "git_blob_sha": "8e9af941ac49fe334ed400f1fc08a27b04fb0d05"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullRelativeCokernelNaturality.lean",
+    "bytes": 15130,
+    "sha256": "dbb5dceeb527f582236e7f76ab508aee94fd5cffde4bb0e5e474b292a1526b7e",
+    "git_blob_sha": "b11bc5aa40d2769e3a081ddb62c26cd6bce9bde6"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullRelativeCokernelNaturalityNormalized.lean",
+    "bytes": 4403,
+    "sha256": "f377cf01af017be114e1149b70e2c9e4627147c3188472112707da9d9ec7cd12",
+    "git_blob_sha": "b79e2e28adf485e9f29f5b4e33c5c214f9bb438e"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullRelativeDifferentialInjective.lean",
+    "bytes": 14640,
+    "sha256": "3ae53d7c27bb238b5e0c7a262eb9593c64a12759989e0f432253820bc17cda0c",
+    "git_blob_sha": "eaf3bd35a0e8445c3e8c7d0498d3a22ddf272046"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullRelativeDifferentialMap.lean",
+    "bytes": 43887,
+    "sha256": "afe3a9839b178e4eef234f6d0611c6b53974e3bae663d3a6af7b4ada3cf47c2c",
+    "git_blob_sha": "7dcb83f8929ccc546e6ee1cad51f8589290a9b1b"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullRelativeDifferentialRange.lean",
+    "bytes": 31018,
+    "sha256": "e3dd3bc5699139f05cf41e2bd8f1fad35905f6f10ee8b8f72538d2e0d6273fac",
+    "git_blob_sha": "624ae847e7fe108f927053eac44ffa0522833ac8"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullRelativeFlattenedInclusion.lean",
+    "bytes": 7590,
+    "sha256": "ea0f92622707f72ecb21f6792ed0889448a718a895b3b43f23176f766628b2a9",
+    "git_blob_sha": "c3c03593687c0c4700e9f7465830b45a1c303fe6"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullRelativeHodgeComparison.lean",
+    "bytes": 24915,
+    "sha256": "4d9efb7d8b671db54d71b34ff8a949f8b00aedf6b3b633ee3ed798b7813db6e2",
+    "git_blob_sha": "6b51f70ac5e043195d80c70bbe57709fd3e31f6e"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullRelativeHodgeEquiv.lean",
+    "bytes": 25891,
+    "sha256": "7d7b6b8439c0b42628a75951884279e1afcabb59c8d3d8c1ebebdc29f7925120",
+    "git_blob_sha": "6512202344a43efdc3c943ef3cfcc70de2ebd012"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullRelativeHodgeFlatten.lean",
+    "bytes": 52735,
+    "sha256": "05676b9546e4317ef44f0cbe5d74af94b8428a269c4b75a594940a1d9f2a1ab4",
+    "git_blob_sha": "27468748ca0fb8fd23390da4976158f2a7e444e0"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullRelativeInclusionComparison.lean",
+    "bytes": 11495,
+    "sha256": "8c2852b2efb374a346d106f6ad8057cf40336f1901a42c6af65af8a0734398ea",
+    "git_blob_sha": "207eb10e3f862ec45bf16c9d60cad9abc03c01d2"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullRelativeTensorEquiv.lean",
+    "bytes": 8463,
+    "sha256": "97726cf4a7545b2f7ea35d0d286d6a8c9950b746459dc2ea93b749f49f626d83",
+    "git_blob_sha": "bcd7f34f5c8cd37df2dd7602e7156ce07655f0b8"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullRelativeTensorInclusion.lean",
+    "bytes": 9713,
+    "sha256": "1e465be0b35488eb4db36e31c9fb367cd45dcc34f22c5840fb43cb44b40b45ab",
+    "git_blob_sha": "d86b38c2bfd6975769d387bc0395b2a0b1981d96"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullTestCoefficientFrame.lean",
+    "bytes": 3135,
+    "sha256": "d127d6664ebc3c28ad4e40b5b589273e74baa9bc3bfcd2afac4d58cff00636a3",
+    "git_blob_sha": "77240cbac75305bf6c694dec7a7793f39842ea6e"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullTestComparisonMaps.lean",
+    "bytes": 13533,
+    "sha256": "9a8262280474730eb5b892fc61c42b2cab4fcdfec66d420ea03ebbd107d89ab7",
+    "git_blob_sha": "564c21de14eeb6057f8e241ec436f39911033a26"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullTestComparisonMapsExists.lean",
+    "bytes": 16127,
+    "sha256": "feda791f82753f96a5bc118d6cbbe22e476fa14caeb6851290e9251081af062b",
+    "git_blob_sha": "a33e6820458cd8a9a274ee721731485ac9e18f86"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullTestComparisonSquares.lean",
+    "bytes": 9534,
+    "sha256": "3128fa8c961fd05628364850810671827bfb2a7d0abe630a424a4043a3e5460c",
+    "git_blob_sha": "8b43159d6fcaccde6ef78d9b3defdc927883c662"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullTestComparisonTmul.lean",
+    "bytes": 7917,
+    "sha256": "7dd929ee4c0905eef4d547257fc2aebe613593349893a95fb964a8d69f029cc8",
+    "git_blob_sha": "aaa3d8ecbcf6c412da67e8ac369412c74304aa06"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullTestMaps.lean",
+    "bytes": 14944,
+    "sha256": "582cd87526864f46a2f05742df5af3340b291d6f473ce488dd7906ff9d0cce5f",
+    "git_blob_sha": "550883da1f687eaca2fe1fcbdce9d0603fcfe4ae"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullTestMapsExists.lean",
+    "bytes": 17564,
+    "sha256": "6530fc0f96bd117cfd21538f1d3cf35f8ad2c105e374ed85184f172903cae2cc",
+    "git_blob_sha": "fb47692a76adabc47118dc06eb5520e6687913e0"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullTestMapsSquares.lean",
+    "bytes": 10007,
+    "sha256": "77e246aedc1545c79524ac94ef06fad39f928b168d9d350dbc191e41007bcb40",
+    "git_blob_sha": "6d598ccb7180c33b032a6d7f8cada135b807edb5"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullTestMapsTmul.lean",
+    "bytes": 8819,
+    "sha256": "956275c12b41e30a93f311b535968aa0ddb0a85039ccaa1ede2bb9628d1b1cc0",
+    "git_blob_sha": "4fed8ab18af80b02bc22e1a32d1091081582cb24"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPFullWittVGenerators.lean",
+    "bytes": 10465,
+    "sha256": "a0f5143c6a36465b9d10fb10d057172f09118401bb05ba44072b1c3229a7bb91",
+    "git_blob_sha": "6da2f59d26d1568c70b0e0781e2c9efad0cc9a7e"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPModuleChosenTangent.lean",
+    "bytes": 9546,
+    "sha256": "8b3985e25dfcfbcae76c684a36a9d5fd40e5694dbf5172b4ee8840072675efde",
+    "git_blob_sha": "2af0f63d3b19abc7ea6ab4cf7229882dcf403261"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPModuleChosenTangentDirectSum.lean",
+    "bytes": 8826,
+    "sha256": "71935ef6364b6a5f23cef122eaa4addceb0d9f0ceebb79b29fa394b09fa2af84",
+    "git_blob_sha": "770c4976d614c110aa85ecb6242d696ea4aa4858"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPModuleChosenTangentFunctorReadback.lean",
+    "bytes": 3380,
+    "sha256": "cf75a2a3c462c89878e12823e8da8c7911e5169cf7e739bb16557b111e80c9b6",
+    "git_blob_sha": "c62b167669cdc5639317ec34d4a27bd8362ba672"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPModuleChosenTangentGenerators.lean",
+    "bytes": 11779,
+    "sha256": "300f3b670b5989493c1e7d077e06225e82083ee940235d6a95712cf469f7f536",
+    "git_blob_sha": "024f39c03ae34500e0ab2b6dbd97cb91a6592ed5"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPModuleChosenTangentLinear.lean",
+    "bytes": 11824,
+    "sha256": "50f3aee0680aa6eff75b6f807918f792908924f7750a78492eeffc0240cbdda6",
+    "git_blob_sha": "010e0f5876fb3013cebb6581749f42589bc6adc9"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPModuleChosenTangentTensorEquiv.lean",
+    "bytes": 2773,
+    "sha256": "3ebac1937661edc283e673696ff78ae8e84a3bd666e36527efcfccaaedca1311",
+    "git_blob_sha": "297d15497d24ed2f89a10fb0c70bf7d2a91fb8ab"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPModuleTangentDirectSum.lean",
+    "bytes": 7915,
+    "sha256": "862b696c7e46f1c8892a156d197710622e06fd0d4253006edd8d63331abf5951",
+    "git_blob_sha": "eda8a4de2cd1b6ed03356ae8668f60c8f73d0f58"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPModuleTangentLinear.lean",
+    "bytes": 11050,
+    "sha256": "55c0606e8174bfb0059f5aa1212142ea78de89367fb3ce08b3c30ab811c0d198",
+    "git_blob_sha": "441ddde5ef692f57ef6c5c2a1121645e7872fd23"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPModuleTangentMaps.lean",
+    "bytes": 25260,
+    "sha256": "8f3ad2c1ae717ea26e2c3d694abe003bfaa99c3347b169cc7046f44996cb8908",
+    "git_blob_sha": "99c10993142f865558513bce83f908627fb815e8"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPModuleTangentObject.lean",
+    "bytes": 18481,
+    "sha256": "69708cc5721103ee83728366ccbb53309a91e04e2bb45eb0f2f733f71729ecbe",
+    "git_blob_sha": "94dcfc4b89624176e679d1058521da8538ff9973"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPNilpotentQuotientTestData.lean",
+    "bytes": 3725,
+    "sha256": "8864b872c695ce52bc98e7d46454e5a20a7796c7074008cbffcf2dff7a4a287e",
+    "git_blob_sha": "c4b2d91d05b99a2df5ef235a15502b8487807c76"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPNilpotentRelativeDifferentialInjective.lean",
+    "bytes": 11411,
+    "sha256": "f57fd15b8c82db6cbc7b16b1b4717f8e16985186da22087230a9149ed66ade52",
+    "git_blob_sha": "33af5d11121640a3672b6019dcd8bb0e257c8600"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPNonsplitRelativeDifferentialInjective.lean",
+    "bytes": 9718,
+    "sha256": "2cbbd240223b8dad5c1c2ff0e2df71db25447f79cb4118c87bc2dc03515ca476",
+    "git_blob_sha": "22b70d8efb673883836b8e176c82a95b37bd84d5"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPNonsplitRelativeFixedPoint.lean",
+    "bytes": 10931,
+    "sha256": "dd797c2e8649b0385c07688a4ca10d87df867a93791325f628f1c17c2eef8509",
+    "git_blob_sha": "da894d6c3df78ec2995b238f3d3dae097eb50e8c"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPNonsplitRelativeShiftAgreement.lean",
+    "bytes": 8765,
+    "sha256": "c25b26d9bbe39f7176f696d93b90a330aab81adc7a5a826a08d0a78840f73ef6",
+    "git_blob_sha": "8298cd0dc83d651bc07799c8729cf062c0363417"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPNonsplitRelativeShiftAssembly.lean",
+    "bytes": 10684,
+    "sha256": "a3f139ab9c94741daa0d9f7c6ecb066e2f78e281eadeabea130757f48aded0af",
+    "git_blob_sha": "efcfdda57541e0815d9deadf72e798c156964aea"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPOriginalArbitraryRelativeHodge.lean",
+    "bytes": 17520,
+    "sha256": "094d8416d9d2b8cff044e898f643ccb327a3a2b986dfbdd05d8a400edb4dcea6",
+    "git_blob_sha": "51f11c157f349e6bb82c26f42391f9c850a7c7ca"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPOriginalArbitraryRelativeHodgeGeneratorZero.lean",
+    "bytes": 9649,
+    "sha256": "4eb12c0b461edc0de2f83aa7546b5323033f5919bcb04ca005b82b34bde7bdac",
+    "git_blob_sha": "8416e61901eb94e17026e1e8f4c1df54186c700a"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPOriginalCanonicalAdditiveComposition.lean",
+    "bytes": 73094,
+    "sha256": "e2f97bc3f9addf59927d673758f4d2654b72515421b5a31731a0f783ec6549b5",
+    "git_blob_sha": "3226446cfe67cebc35e483ab0e1fc6363f8de22e"
+  },
+  {
+    "path": "RequestProject/Reuse/WittCharPOriginalCanonicalCoordinates.lean",
+    "bytes": 15031,
+    "sha256": "28791b2113acaa8a09eeca8d7711fde6a4ffd2746631a5f49f4dfae23c9ca1a4",
+    "git_blob_sha": "d7495242e69ea9aa2b53f165b50d202a2eef5ffb"
+  }
+]

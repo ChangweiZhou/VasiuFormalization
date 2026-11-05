@@ -1,0 +1,62 @@
+import took 1.31s
+VasiuICM.semilinearResidueQuotientEquiv.{u_1, u_2, u_3,
+  u_4} : (S : Type u_1) →
+  (A : Type u_2) →
+    [inst : CommRing.{u_1} S] →
+      [inst_1 : CommRing.{u_2} A] →
+        (c : RingHom.{u_1, u_2} S A) →
+          (hc : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑c) →
+            (M : Type u_3) →
+              [inst_2 : AddCommGroup.{u_3} M] →
+                [inst_3 : Module.{u_1, u_3} S M] →
+                  (N : Type u_4) →
+                    [inst_4 : AddCommGroup.{u_4} N] →
+                      [inst_5 : Module.{u_2, u_4} A N] →
+                        (r : LinearMap.{u_1, u_2, u_3, u_4} c M N) →
+                          Function.Surjective.{u_3 + 1, u_4 + 1} ⇑r →
+                            (Q : Submodule.{u_1, u_3} S M) →
+                              Eq.{u_3 + 1} Q (LinearMap.ker.{u_1, u_2, u_3, u_4} r) →
+                                (hIQ :
+                                    LE.le.{u_3}
+                                      (HSMul.hSMul.{u_1, u_3, u_3} (RingHom.ker.{u_1, u_2, max u_2 u_1} c)
+                                        Top.top.{u_3})
+                                      Q) →
+                                  LinearEquiv.{u_1, u_2, u_3, u_4}
+                                    (↑(RingHom.quotientKerEquivOfSurjective.{u_1, u_2} hc))
+                                    (HasQuotient.Quotient.{u_3, u_3} M Q) N
+'VasiuICM.semilinearResidueQuotientEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.semilinearResidueQuotientEquiv_mk.{u_1, u_2, u_3,
+  u_4} : ∀ (S : Type u_1) (A : Type u_2) [inst : CommRing.{u_1} S] [inst_1 : CommRing.{u_2} A]
+  (c : RingHom.{u_1, u_2} S A) (hc : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑c) (M : Type u_3)
+  [inst_2 : AddCommGroup.{u_3} M] [inst_3 : Module.{u_1, u_3} S M] (N : Type u_4) [inst_4 : AddCommGroup.{u_4} N]
+  [inst_5 : Module.{u_2, u_4} A N] (r : LinearMap.{u_1, u_2, u_3, u_4} c M N)
+  (hr : Function.Surjective.{u_3 + 1, u_4 + 1} ⇑r) (Q : Submodule.{u_1, u_3} S M)
+  (hQ : Eq.{u_3 + 1} Q (LinearMap.ker.{u_1, u_2, u_3, u_4} r))
+  (hIQ : LE.le.{u_3} (HSMul.hSMul.{u_1, u_3, u_3} (RingHom.ker.{u_1, u_2, max u_2 u_1} c) Top.top.{u_3}) Q) (x : M),
+  Eq.{u_4 + 1}
+    ((VasiuICM.semilinearResidueQuotientEquiv.{u_1, u_2, u_3, u_4} S A c hc M N r hr Q hQ hIQ)
+      (Submodule.Quotient.mk.{u_1, u_3} x))
+    (r x)
+'VasiuICM.semilinearResidueQuotientEquiv_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.semilinearResidueQuotient_projective.{u_1, u_2, u_3,
+  u_4} : ∀ (S : Type u_1) (A : Type u_2) [inst : CommRing.{u_1} S] [inst_1 : CommRing.{u_2} A]
+  (c : RingHom.{u_1, u_2} S A),
+  Function.Surjective.{u_1 + 1, u_2 + 1} ⇑c →
+    ∀ (M : Type u_3) [inst_2 : AddCommGroup.{u_3} M] [inst_3 : Module.{u_1, u_3} S M] (N : Type u_4)
+      [inst_4 : AddCommGroup.{u_4} N] [inst_5 : Module.{u_2, u_4} A N] (r : LinearMap.{u_1, u_2, u_3, u_4} c M N),
+      Function.Surjective.{u_3 + 1, u_4 + 1} ⇑r →
+        ∀ (Q : Submodule.{u_1, u_3} S M),
+          Eq.{u_3 + 1} Q (LinearMap.ker.{u_1, u_2, u_3, u_4} r) →
+            ∀ (hIQ : LE.le.{u_3} (HSMul.hSMul.{u_1, u_3, u_3} (RingHom.ker.{u_1, u_2, max u_2 u_1} c) Top.top.{u_3}) Q)
+              [Module.Projective.{u_2, u_4} A N],
+              Module.Projective.{u_1, u_3} (HasQuotient.Quotient.{u_1, u_1} S (RingHom.ker.{u_1, u_2, max u_2 u_1} c))
+                (HasQuotient.Quotient.{u_3, u_3} M Q)
+'VasiuICM.semilinearResidueQuotient_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 120ms
+cumulative profiling times:
+	elaboration 257ms
+	import 1.31s
+	initialization 28.7ms
+	interpretation 153ms
+	linting 1.02ms
+	parsing 0.307ms

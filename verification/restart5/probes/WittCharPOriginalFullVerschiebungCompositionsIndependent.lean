@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPOriginalFullVerschiebungCompositions
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalFullWittVerschiebung_comp_frobenius
+#print axioms VasiuICM.wittCharPOriginalFullWittVerschiebung_comp_frobenius
+#check @VasiuICM.wittCharPOriginalFullWittFrobenius_comp_verschiebung
+#print axioms VasiuICM.wittCharPOriginalFullWittFrobenius_comp_verschiebung

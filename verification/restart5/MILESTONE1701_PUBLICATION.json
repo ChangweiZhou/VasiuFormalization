@@ -1,0 +1,131 @@
+{
+  "created_at_utc": "2026-11-05T01:48:40.375519+00:00",
+  "status": "checked-local; actual relative additive operators; post-publication cutoff",
+  "parent_milestone": 1700,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.RingHomTensorRelativeHodge",
+    "RequestProject.Reuse.RelativeAdditiveOperatorTransport",
+    "RequestProject.Reuse.WittCharPOriginalRelativeOperators"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RelativeAdditiveOperatorTransport.lean",
+      "original_sha256": "bb586f2c0e7be9b1a537b752a433614516f38e1101da2cffb7c05604320746c9"
+    },
+    {
+      "path": "RequestProject/Reuse/RingHomTensorRelativeHodge.lean",
+      "original_sha256": "e75f4848c18f2a5a43b0b6ad08c5386d2bccfff87bd04bf6a48532eb80b66a04"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalRelativeOperators.lean",
+      "original_sha256": "daf41399ef94fcd5d71356c519d5ff5fb41c9791161ffe786d4526b3cf66541c"
+    },
+    {
+      "path": "verification/restart5/M1701_NATIVE_RELATIVE_OPERATOR_TRANSPORT_REVIEW.json",
+      "original_sha256": "ba199e37b998236e1c1d0a0a47daa1996b730335bf6fda2a6ab3fba2fff4d03d"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1701.md",
+      "original_sha256": "584b50c9628842d1d883772781bef36f690d92a7067a40493d865fb1eefc10c2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RelativeAdditiveOperatorTransport.json",
+      "original_sha256": "ebfa07fab325a231cc4c6e36cf18d6412c0adebc82b7a193115f629dde57313a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RelativeAdditiveOperatorTransport.log",
+      "original_sha256": "a0ce39e54ce3f36ef7efa2de4d48641abc5c254a4ad2f5fed6f7cddb8aabd285"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomTensorRelativeHodge.json",
+      "original_sha256": "bcfaf16b44ec6b7f80fec3a8a56568de9f91cf9924b4a96b5475ee3999a04e86"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomTensorRelativeHodge.log",
+      "original_sha256": "bb5bcd9a02cab4f8dc9de78cd30abb840bf888ed92502cca4cfed7fd36a2dfc0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalRelativeOperators.json",
+      "original_sha256": "9da59026ebe1a3827fc6c57791f1fe6afae5af427eb3ab39cec6f01e62544d4f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalRelativeOperators.log",
+      "original_sha256": "dd35b8afeae88bf1d6fbd9e9d269ca89a288a62a1092521a7f0c412955225e1b"
+    },
+    {
+      "path": "verification/restart5/checks/actual-relative-operators-consumer-20261105T014645Z.json",
+      "original_sha256": "c7ca9b9d3d1ae6fba5a5e90522e7db951a33dd772829c28c723df67c6d1ac60e"
+    },
+    {
+      "path": "verification/restart5/checks/actual-relative-operators-consumer-20261105T014645Z.log",
+      "original_sha256": "40342db136a21aaa39880d5d511c950a7bf9911c2daa5b11eca45d0351bd3d76"
+    },
+    {
+      "path": "verification/restart5/checks/actual-relative-operators-independent-20261105T014641Z.json",
+      "original_sha256": "892ee01e6d9d6a35b6e5f5d96b421abf65a3bc5eebfaf9cd1e0eb1347be5153e"
+    },
+    {
+      "path": "verification/restart5/checks/actual-relative-operators-independent-20261105T014641Z.log",
+      "original_sha256": "22ffbf68f233f16393d8c749aef26413846fe4c8f14dc99fc42c93072ccac953"
+    },
+    {
+      "path": "verification/restart5/checks/relative-hodge-native-consumer-20261105T014213Z.json",
+      "original_sha256": "5e12176c214571c48753225b84375caa96bc093dfb436a6a12fabdd8858f2d83"
+    },
+    {
+      "path": "verification/restart5/checks/relative-hodge-native-consumer-20261105T014213Z.log",
+      "original_sha256": "71d605dcf97c0769f7a81f72d153cb2d0c85fa0769bb329d6a60540dd059efe0"
+    },
+    {
+      "path": "verification/restart5/checks/relative-hodge-native-independent-20261105T014211Z.json",
+      "original_sha256": "3080b2b503d4b73a4e6cf177db1daeed1b68e4be8caf3539fdc8e7327c2d042d"
+    },
+    {
+      "path": "verification/restart5/checks/relative-hodge-native-independent-20261105T014211Z.log",
+      "original_sha256": "8967f97588b6c987efbcb88731a881f25158664a6f5b2a17dd08aa3e8ff46bda"
+    },
+    {
+      "path": "verification/restart5/checks/relative-operator-transport-consumer-20261105T014310Z.json",
+      "original_sha256": "9f47169bc777c3ad6004281fa597e6f2f17811badda27d3b638cd70fe2cce4ab"
+    },
+    {
+      "path": "verification/restart5/checks/relative-operator-transport-consumer-20261105T014310Z.log",
+      "original_sha256": "27a68ac3f850404179b03a4b10ff6ddbfecacc79daad5e9515bcabf7747c6734"
+    },
+    {
+      "path": "verification/restart5/checks/relative-operator-transport-independent-named-20261105T014309Z.json",
+      "original_sha256": "5aee0def9a722ee526b91951e6e9c83a6cffa8ab0c01fe6a1fbd6f148ca11b44"
+    },
+    {
+      "path": "verification/restart5/checks/relative-operator-transport-independent-named-20261105T014309Z.log",
+      "original_sha256": "04f557a3e925b57e5a6c671c4d7285c7c12c3c73cbb149630551057b416d06a0"
+    },
+    {
+      "path": "verification/restart5/probes/RelativeAdditiveOperatorTransportIndependent.lean",
+      "original_sha256": "295a458e0b9c858d845cedd7c2a4570dd7917ff10e48d488cb74b153d736b1df"
+    },
+    {
+      "path": "verification/restart5/probes/RelativeAdditiveOperatorTransportOriginalTypeConsumer.lean",
+      "original_sha256": "a46d6d40a85c057c50bc4ff71dcabfa1cfa7cfc955be8be0ae200392c479af5d"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomTensorRelativeHodgeIndependent.lean",
+      "original_sha256": "232464413ab101cf714c29dddf3bbb28735f673181c396bae41d883cbb70b281"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomTensorRelativeHodgeOriginalTypeConsumer.lean",
+      "original_sha256": "311351d6d4a09f12a34a1550a8dae3958b32a796e226f7e21a24c804ad8d7615"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalRelativeOperatorsIndependent.lean",
+      "original_sha256": "5e4d4b4a6191d0f36a046e52dc957e3ab6bb7c0720455cbc2292c353119b37c9"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalRelativeOperatorsOriginalTypeConsumer.lean",
+      "original_sha256": "6ab540c082110f238a9899c30e4507ed3bff20600476159286eee5a96d31deb3"
+    }
+  ]
+}

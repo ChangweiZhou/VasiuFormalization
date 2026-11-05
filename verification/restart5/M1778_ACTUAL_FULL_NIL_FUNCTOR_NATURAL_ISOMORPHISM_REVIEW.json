@@ -1,0 +1,360 @@
+{
+  "review": "M1778 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T09:25:11.290726+00:00",
+  "verdict": "PASS for actual chosen full cokernel functor and natural isomorphism",
+  "method": "Read-only 6 full consumer/native type/universe/axiom and 6 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPUnitizationFullChosenCokernel": {
+      "declarations": {
+        "wittCharPUnitizationFullChosenCokernel": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPUnitizationFullChosenCokernelMap": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPUnitizationFullChosenCokernelEquiv": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPUnitizationFullChosenCokernelEquiv_natural": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPUnitizationFullChosenCokernel.lean": {
+          "sha256": "8376b92dd800ff80b24071649a97549fef67a74e5f89c785044f7556f1ce46f6",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPUnitizationFullChosenCokernelIndependent.lean": {
+          "sha256": "ea774f1af1b47e41169d5af84aca67152961c6ae0d98436f68163a2e06ae847e",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPUnitizationFullChosenCokernelOriginalTypeConsumer.lean": {
+          "sha256": "c7ebcb512e885dd0493fe88589835db701e84c216906e6912b9027cba4222262",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPUnitizationFullChosenCokernel.json",
+          "sha256": "eb5aea188defd46eab068b134d48dddf9ccec07739cca90ee0fad3639a229c5d",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPUnitizationFullChosenCokernel.log",
+              "sha256": "dd63e9bb5cfca04aa1c0a867df19120b6ac8712c7275a739cd1b9d1eb1274861",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationFullChosenCokernel.lean",
+              "sha256": "8376b92dd800ff80b24071649a97549fef67a74e5f89c785044f7556f1ce46f6",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationFullChosenCokernel.olean",
+              "sha256": "cec76dcab9c81aefa9bbc7a6d9fcaca31c474a03ffdcf0824f05f0683b439fd3",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationFullRelativeCokernelNaturality.olean",
+              "sha256": "575d3f06382e4ab66c5e3e99e0d63eaaf55ca7e9c35212fc72291561d6164cf9",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationChosenCokernel.olean",
+              "sha256": "ac543a9791526592994cb21656f795315be06461707b3c40b6ef87ac58fc9b85",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.ilean",
+              "sha256": "936b4c96cdb89ad659b9e43165d9eb3372826e3baf9d413a6b4159f790832cd6",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.ilean.hash",
+              "sha256": "289dbe0f0702bcfdb7c4ecd2984757101efa5fb00abb5ffb4e316f15e090bd00",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.ir",
+              "sha256": "84ca40e3c0b76b7a9ce2680336c5f767a04848ffd09532bc3e35efda09752eb4",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.ir.hash",
+              "sha256": "db4f7fec157d0615e79938b9b7290cb9c5906a0ad0fa8d56da36894d5d71c74e",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.olean",
+              "sha256": "3c9d6d769dc3d40874faa6f9689f80dcc4b1f328bcf16312496072e818558d9d",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.olean.hash",
+              "sha256": "177f2fe835198fd8d4f13eaf88b11103d4b078e9f5ef0b35b4910aac3a96e256",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.olean.private",
+              "sha256": "10f7492b35f63c42fa9cf5c8bc96378c031cd66f584b1ee8cc21e5400340ed53",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.olean.private.hash",
+              "sha256": "1cf6603fc08c572c2ad92267d540b2fa5c28618d694bd2d7d26e553b7551c49a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.olean.server",
+              "sha256": "027e0a94451ffe866d03d2c35a8dfbb3a9437dd73dd77a4b543ecd3d47bb5f6c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.olean.server.hash",
+              "sha256": "d4cfcd19fd0df905b74481df12c9e234f729a8c02b315bab7d0da73ffc8a3f94",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.trace",
+              "sha256": "e80aff9604e776ea75ae7d030bde2d975fa8803519082febb7014309276ed7ff",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1778-WittCharPUnitizationFullChosenCokernel-Independent-20261105T092406Z.json",
+          "sha256": "c3b63414277bae845fd8fb78298ee3ac5825a65eed613ae0785216c61e3b0107",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1778-WittCharPUnitizationFullChosenCokernel-Independent-20261105T092406Z.log",
+              "sha256": "774c0a805b00e55188738291a4588c48f680aef27ef5c733d596acd4cf58b663",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationFullChosenCokernelIndependent.lean",
+              "sha256": "ea774f1af1b47e41169d5af84aca67152961c6ae0d98436f68163a2e06ae847e",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1778-WittCharPUnitizationFullChosenCokernel-OriginalTypeConsumer-20261105T092412Z.json",
+          "sha256": "38c1bacc6e36aeb1bd9818757e48dafee64527135ea17a70795a4913072a228e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1778-WittCharPUnitizationFullChosenCokernel-OriginalTypeConsumer-20261105T092412Z.log",
+              "sha256": "f7ec74a631aaafd49299ec8c5f80b9b0157893333a3c0a410c4eebded01b6404",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationFullChosenCokernelOriginalTypeConsumer.lean",
+              "sha256": "c7ebcb512e885dd0493fe88589835db701e84c216906e6912b9027cba4222262",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "context_audit": {
+        "variable_context_identical_except_explicit_field_test_objects": true,
+        "include_omit_identical": true,
+        "native_local_instances_identical_modulo_names": true,
+        "universe_declarations_identical": true
+      }
+    },
+    "WittCharPFullAugmentationNilFunctor": {
+      "declarations": {
+        "wittCharPFullAugmentationNilFunctor": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFullAugmentationNilFunctorIso": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPFullAugmentationNilFunctor.lean": {
+          "sha256": "d7cb2317d30ada17516eda00fe037f9e4274c2536adb8799f03290cc1922522f",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFullAugmentationNilFunctorIndependent.lean": {
+          "sha256": "b6e025de5d2b1104d9aaced7dfd52e1708709dfd6da87247cd3791cadb67d2d0",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFullAugmentationNilFunctorOriginalTypeConsumer.lean": {
+          "sha256": "4b195946c16a9d6ed54f772a1d79356570d314758e48ca4d620da0fedcb3626c",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFullAugmentationNilFunctor.json",
+          "sha256": "4cfb75512013c199d9d862b72809eff143f9290984b7a5181453b2805f897dac",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFullAugmentationNilFunctor.log",
+              "sha256": "978d68905bbedbc838a5441d6889170de18bbd540acfb17b7fbfca9ae53e8ff5",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFullAugmentationNilFunctor.lean",
+              "sha256": "d7cb2317d30ada17516eda00fe037f9e4274c2536adb8799f03290cc1922522f",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFullAugmentationNilFunctor.olean",
+              "sha256": "03fe97724ba01a3eef392a0989c9f6ba946796676bef7796422727e173ea44d6",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationFullChosenCokernel.olean",
+              "sha256": "cec76dcab9c81aefa9bbc7a6d9fcaca31c474a03ffdcf0824f05f0683b439fd3",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorReadback.olean",
+              "sha256": "a7c2f317f788886ff68b93d8204d66f0eef06bc40f41534f4af545a189f6974e",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AddCommGrpFunctorOfNaturalMaps.olean",
+              "sha256": "869c7982bb2afbe0b55e627dfff92ef21ba22e942dbdfb9c92ba369afb272721",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1778-WittCharPFullAugmentationNilFunctor-Independent-20261105T092425Z.json",
+          "sha256": "eaf635cfeb8d017d65a03fbbfa943ea7be6d8e2c80c19872994e890fe3195983",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1778-WittCharPFullAugmentationNilFunctor-Independent-20261105T092425Z.log",
+              "sha256": "7366172ee4bb652d4a37b02e6ece9de1dd3632646303eb3b26a71036d1f8e5a4",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFullAugmentationNilFunctorIndependent.lean",
+              "sha256": "b6e025de5d2b1104d9aaced7dfd52e1708709dfd6da87247cd3791cadb67d2d0",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1778-WittCharPFullAugmentationNilFunctor-OriginalTypeConsumer-20261105T092429Z.json",
+          "sha256": "02f9ee1fb727ada3e703024da2883076a158100b5fb89169f7d067564d54914f",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1778-WittCharPFullAugmentationNilFunctor-OriginalTypeConsumer-20261105T092429Z.log",
+              "sha256": "404ac4a7a07ad2756fadc6b90680bfdc9f047f18f177f59f644895fbb4bacd57",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFullAugmentationNilFunctorOriginalTypeConsumer.lean",
+              "sha256": "4b195946c16a9d6ed54f772a1d79356570d314758e48ca4d620da0fedcb3626c",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "context_audit": {
+        "variable_context_identical_except_explicit_field_test_objects": true,
+        "include_omit_identical": true,
+        "native_local_instances_identical_modulo_names": true,
+        "universe_declarations_identical": true
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "chosen_objects": "The actual full chosen quotient uses Classical.choose hNX and choose_spec hNX in the accepted bounded full quotient. Its additive map is the literal bounded full map at source/target chosen bounds. The equivalence is the actual bounded restricted/full AddEquiv at the same chosen bound. Naturality specializes M1777; no choice reduction or independently assumed square.",
+    "functor": "Actual AugmentationNilAlgebra.{uA,uX} A to AddCommGrpCat.{max uA uX uP}. addCommGrpFunctorOfNaturalMaps receives existing restricted functor, independently defined actual full objects/maps, actual component AddEquivs, and proved chosen naturality. Identity/composition are derived by the generic donor, not assumed or implemented with conjugated replacement maps.",
+    "natural_isomorphism": "The bundled isomorphism is from the original restricted augmentation-nil functor to the actual full functor. Components are literal chosen AddEquivs, inverse components their symm. Both naturality directions and inverse laws checked in field consumers.",
+    "field_consumer_coverage": [
+      "Literal full functor obj equals actual chosen full quotient",
+      "Literal functor map.hom equals actual chosen full additive map",
+      "Iso hom component equals actual chosen AddEquiv.toAddMonoidHom",
+      "Iso inverse component equals symm.toAddMonoidHom",
+      "hom component followed by inverse is identity",
+      "inverse component followed by hom is identity",
+      "hom naturality for actual categorical morphism",
+      "inverse naturality for actual categorical morphism"
+    ],
+    "native_actions": "All declaration consumers match complete types including native originalSubmoduleQuotientModule and hproj. Each of eight field consumers independently introduces that same explicit native quotient action and hproj; no inferred generic replacement action. Actual nonunital algebra/category native instances retained.",
+    "assumptions": "Original characteristic-p/perfect-residue/nilpotent-base-bound weak-window data, finite/projective P, Hodge containment, D/F ideal action and D-span, quotient projectivity. Objects carry genuine augmentation nilpotence existence witnesses. Core object/equivalence have four universes; cross-universe map/naturality five; categorical functor/iso four, common source/target carrier universe uX.",
+    "exclusions": [
+      "No identification of full Witt kernel with finite-support ideal",
+      "No V-sharp or nilpotence of full operators",
+      "No equivalence of window categories",
+      "No new schemes, p-divisibility, mixed-characteristic, representation or purity theorem"
+    ],
+    "failure_preservation": "Failed field consumer with non-inferable hIP local instance retained. Current explicit quotient-let/hproj field consumer is source-hash bound to successful latest gate; no proof-source edits or compiler run by reviewer."
+  }
+}

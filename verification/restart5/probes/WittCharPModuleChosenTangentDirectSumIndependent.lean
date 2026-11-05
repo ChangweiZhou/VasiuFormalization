@@ -1,0 +1,10 @@
+import RequestProject.Reuse.WittCharPModuleChosenTangentDirectSum
+set_option pp.universes true
+#check @VasiuICM.wittCharPModuleChosenTangentDirectSumMap
+#print axioms VasiuICM.wittCharPModuleChosenTangentDirectSumMap
+#check @VasiuICM.wittCharPModuleChosenTangentDirectSumMap_summand
+#print axioms VasiuICM.wittCharPModuleChosenTangentDirectSumMap_summand
+#check @VasiuICM.wittCharPModuleChosenTangentDirectSumMap_comparison
+#print axioms VasiuICM.wittCharPModuleChosenTangentDirectSumMap_comparison
+#check @VasiuICM.wittCharPModuleChosenTangentDirectSumMap_bijective
+#print axioms VasiuICM.wittCharPModuleChosenTangentDirectSumMap_bijective

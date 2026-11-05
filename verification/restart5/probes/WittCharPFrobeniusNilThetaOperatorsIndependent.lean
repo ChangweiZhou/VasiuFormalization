@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPFrobeniusNilThetaOperators
+set_option pp.universes true
+#check @VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_frobenius
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_frobenius
+#check @VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_divided
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_divided

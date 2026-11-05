@@ -1,0 +1,36 @@
+import took 1.58s
+typeclass inference of Module took 109ms
+elaboration took 1.23s
+typeclass inference of Module took 128ms
+elaboration took 1.25s
+typeclass inference of Module took 140ms
+typeclass inference of Module took 166ms
+typeclass inference of Module took 164ms
+elaboration took 1.33s
+typeclass inference of Module took 144ms
+typeclass inference of AddCommMonoid took 142ms
+typeclass inference of Module took 177ms
+elaboration took 1.37s
+typeclass inference of Module took 143ms
+typeclass inference of CoeFun took 191ms
+typeclass inference of Module took 160ms
+type checking took 108ms
+elaboration took 1.34s
+cumulative profiling times:
+	attribute application 0.423ms
+	compilation (IR) 1.26ms
+	compilation (LCNF base) 2.55ms
+	compilation (LCNF mono) 0.247ms
+	elaboration 6.56s
+	fix level params 1.92ms
+	import 1.58s
+	initialization 28.9ms
+	instantiate metavars 0.137ms
+	interpretation 355ms
+	let-to-have transformation 2.44ms
+	linting 18ms
+	parsing 30.7ms
+	process pre-definitions 13.9ms
+	share common exprs 5.28ms
+	type checking 451ms
+	typeclass inference 12s

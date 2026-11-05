@@ -1,0 +1,52 @@
+import took 1.31s
+VasiuICM.wittRestrictedIdealCharPFrobenius.{u_1} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        (J : Ideal.{u_1} A) →
+          [CharP.{u_1} A p] → ↥(VasiuICM.wittRestrictedIdeal.{u_1} p A J) → ↥(VasiuICM.wittRestrictedIdeal.{u_1} p A J)
+'VasiuICM.wittRestrictedIdealCharPFrobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 381ms
+VasiuICM.wittRestrictedIdealCharPFrobenius_coe.{u_1} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1)
+  [inst_1 : CommRing.{u_1} A] (J : Ideal.{u_1} A) [inst_2 : CharP.{u_1} A p]
+  (z : ↥(VasiuICM.wittRestrictedIdeal.{u_1} p A J)),
+  Eq.{u_1 + 1} (↑(VasiuICM.wittRestrictedIdealCharPFrobenius.{u_1} p A J z)) (WittVector.frobenius.{u_1} ↑z)
+'VasiuICM.wittRestrictedIdealCharPFrobenius_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 367ms
+VasiuICM.wittRestrictedIdealCharPFrobenius_coeff.{u_1} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1)
+  [inst_1 : CommRing.{u_1} A] (J : Ideal.{u_1} A) [inst_2 : CharP.{u_1} A p]
+  (z : ↥(VasiuICM.wittRestrictedIdeal.{u_1} p A J)) (i : Nat),
+  Eq.{u_1 + 1} (WittVector.coeff.{u_1} (↑(VasiuICM.wittRestrictedIdealCharPFrobenius.{u_1} p A J z)) i)
+    (HPow.hPow.{u_1, 0, u_1} (WittVector.coeff.{u_1} (↑z) i) p)
+'VasiuICM.wittRestrictedIdealCharPFrobenius_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 365ms
+VasiuICM.wittRestrictedIdealZeroHeadDivided.{u_1} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        (J : Ideal.{u_1} A) →
+          (z : ↥(VasiuICM.wittRestrictedIdeal.{u_1} p A J)) →
+            Eq.{u_1 + 1} (WittVector.coeff.{u_1} (↑z) 0) 0 → ↥(VasiuICM.wittRestrictedIdeal.{u_1} p A J)
+'VasiuICM.wittRestrictedIdealZeroHeadDivided' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 370ms
+VasiuICM.wittRestrictedIdealZeroHeadDivided_coe.{u_1} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1)
+  [inst_1 : CommRing.{u_1} A] (J : Ideal.{u_1} A) (z : ↥(VasiuICM.wittRestrictedIdeal.{u_1} p A J))
+  (h0 : Eq.{u_1 + 1} (WittVector.coeff.{u_1} (↑z) 0) 0),
+  Eq.{u_1 + 1} (↑(VasiuICM.wittRestrictedIdealZeroHeadDivided.{u_1} p A J z h0))
+    ((VasiuICM.wittKernelDividedFrobenius.{u_1} p A) (Subtype.mk.{u_1 + 1} (↑z) h0))
+'VasiuICM.wittRestrictedIdealZeroHeadDivided_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 372ms
+VasiuICM.wittRestrictedIdealZeroHeadDivided_coeff.{u_1} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1)
+  [inst_1 : CommRing.{u_1} A] (J : Ideal.{u_1} A) (z : ↥(VasiuICM.wittRestrictedIdeal.{u_1} p A J))
+  (h0 : Eq.{u_1 + 1} (WittVector.coeff.{u_1} (↑z) 0) 0) (i : Nat),
+  Eq.{u_1 + 1} (WittVector.coeff.{u_1} (↑(VasiuICM.wittRestrictedIdealZeroHeadDivided.{u_1} p A J z h0)) i)
+    (WittVector.coeff.{u_1} (↑z) (HAdd.hAdd.{0, 0, 0} i 1))
+'VasiuICM.wittRestrictedIdealZeroHeadDivided_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 373ms
+cumulative profiling times:
+	elaboration 2.23s
+	import 1.31s
+	initialization 36.1ms
+	interpretation 148ms
+	linting 1.81ms
+	parsing 0.603ms

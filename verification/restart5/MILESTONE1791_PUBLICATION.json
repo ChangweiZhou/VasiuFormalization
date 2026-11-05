@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T10:03:42.544792+00:00",
+  "status": "checked-local; TwistedVerschiebungStepNaturality; post-publication cutoff",
+  "parent_milestone": 1790,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.TwistedVerschiebungIterationCoherence"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/TwistedVerschiebungIterationCoherence.lean",
+      "original_sha256": "c0400ff9fd037304cfba8314cb54d3985bd0bf4ef212d7c91dc417f786e676f4"
+    },
+    {
+      "path": "verification/restart5/M1791_TWISTED_VERSCHIEBUNG_ITERATION_COHERENCE_REVIEW.json",
+      "original_sha256": "237c63905a3b941e65df18846e93af8a7a4c204d61ed08f2f6e41764d776ab38"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1791.md",
+      "original_sha256": "5584d7d3fdd97d1ad12c4ddb6ee4ae55c404d2877272efe6a3df79fca32343d3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.TwistedVerschiebungIterationCoherence.json",
+      "original_sha256": "9beaa221879600ce14c3d37658f8a0240c1117ee1ab033091817d2f7a8109815"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.TwistedVerschiebungIterationCoherence.log",
+      "original_sha256": "52259ef7088b170026e625b758c609a3102a386bc85289b8fd06b04c9717c65c"
+    },
+    {
+      "path": "verification/restart5/checks/twisted-verschiebung-coherence-consumer-20261105T100226Z.json",
+      "original_sha256": "e95e4eb30c45c787cd052c17a0aecf28020c9b18429a329ef0d6db28ac2604fb"
+    },
+    {
+      "path": "verification/restart5/checks/twisted-verschiebung-coherence-consumer-20261105T100226Z.log",
+      "original_sha256": "668bbad6f779e8d4da5bd5b349c6341fa863fc44f86b67afac808e57018a2034"
+    },
+    {
+      "path": "verification/restart5/checks/twisted-verschiebung-coherence-independent-20261105T100224Z.json",
+      "original_sha256": "9434f309fa5cc412e17a33482c0b0e75d23c0e9557a7147860f799e73b81b75f"
+    },
+    {
+      "path": "verification/restart5/checks/twisted-verschiebung-coherence-independent-20261105T100224Z.log",
+      "original_sha256": "759611363bce727f9476588a98095d1b9b975d027db0048eb131d1e816dda8cf"
+    },
+    {
+      "path": "verification/restart5/probes/TwistedVerschiebungIterationCoherenceIndependent.lean",
+      "original_sha256": "15b151f1fa82ebacbff39b0aaad3da0fd9b8868e003ce3cd146bf4e78fc61cb8"
+    },
+    {
+      "path": "verification/restart5/probes/TwistedVerschiebungIterationCoherenceOriginalTypeConsumer.lean",
+      "original_sha256": "ecb1af8832cab1a0e417f75b99771255f6a608519c92601cc40be4d0bb7bc1dc"
+    }
+  ]
+}

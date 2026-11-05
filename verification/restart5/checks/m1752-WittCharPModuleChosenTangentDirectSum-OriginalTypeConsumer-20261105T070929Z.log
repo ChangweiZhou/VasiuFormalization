@@ -1,0 +1,54 @@
+import took 1.56s
+typeclass inference took 232ms
+typeclass inference took 112ms
+typeclass inference took 416ms
+typeclass inference took 284ms
+typeclass inference of AddZero took 754ms
+typeclass inference of AddCommGroup took 125ms
+typeclass inference of AddCommGroup took 133ms
+typeclass inference of AddZero took 427ms
+type checking took 560ms
+elaboration took 204ms
+typeclass inference of CoeFun took 1.12s
+typeclass inference took 236ms
+typeclass inference took 105ms
+typeclass inference took 403ms
+typeclass inference of CoeFun took 662ms
+typeclass inference of CoeFun took 679ms
+type checking took 862ms
+elaboration took 695ms
+typeclass inference took 242ms
+typeclass inference took 119ms
+typeclass inference took 462ms
+typeclass inference of CoeFun took 463ms
+typeclass inference of CoeFun took 1.12s
+typeclass inference took 329ms
+typeclass inference took 231ms
+typeclass inference took 155ms
+typeclass inference took 105ms
+typeclass inference took 452ms
+typeclass inference took 104ms
+typeclass inference of CoeFun took 572ms
+type checking took 914ms
+elaboration took 525ms
+typeclass inference of CoeFun took 1.11s
+type checking took 602ms
+elaboration took 559ms
+cumulative profiling times:
+	attribute application 0.0754ms
+	compilation (IR) 0.785ms
+	compilation (LCNF base) 2.6ms
+	compilation (LCNF mono) 0.233ms
+	elaboration 2.04s
+	fix level params 6.3ms
+	import 1.56s
+	initialization 29.5ms
+	instantiate metavars 0.117ms
+	interpretation 217ms
+	let-to-have transformation 6.01ms
+	linting 9.8ms
+	parsing 5.68ms
+	process pre-definitions 38.7ms
+	share common exprs 18.3ms
+	type checking 2.95s
+	typeclass inference 14.3s

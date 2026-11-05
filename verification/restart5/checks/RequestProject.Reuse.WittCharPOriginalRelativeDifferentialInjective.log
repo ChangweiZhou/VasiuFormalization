@@ -1,0 +1,29 @@
+import took 2.15s
+.olean serialization took 1.19s
+typeclass inference of Module took 101ms
+typeclass inference of CoeT took 102ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 421ms
+let-to-have transformation took 112ms
+type checking took 213ms
+elaboration took 391ms
+cumulative profiling times:
+	.olean serialization 1.19s
+	attribute application 0.0179ms
+	blocked (unaccounted) 177ms
+	congr simp thm 59ms
+	dsimp 7.35ms
+	elaboration 443ms
+	fix level params 2.23ms
+	import 2.15s
+	initialization 29ms
+	instantiate metavars 31.6ms
+	interpretation 266ms
+	let-to-have transformation 112ms
+	linting 6.55ms
+	parsing 14.5ms
+	process pre-definitions 3.37ms
+	share common exprs 9.23ms
+	simp 49.6ms
+	tactic execution 727ms
+	type checking 213ms
+	typeclass inference 3.81s

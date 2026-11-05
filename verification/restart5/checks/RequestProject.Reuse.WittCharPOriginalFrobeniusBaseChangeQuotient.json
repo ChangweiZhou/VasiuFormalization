@@ -1,0 +1,114 @@
+{
+  "module": "RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeQuotient",
+  "start_utc": "2026-11-05T10:20:48.559178+00:00",
+  "source_sha256": "c42ab03e7870097f52116f3786476f90adcd5f49588fbbd1b5a0901312cd24c4",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeQuotient.olean",
+    "RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeQuotient.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPOriginalFullNormalOperators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullNormalOperators.olean",
+        "bytes": 1035112,
+        "sha256": "deb721967919609314c97c1d7e5c27135f19ccaf1b7e95a93b9d6d48aacb79a7"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPFullFrobeniusStrictFrame": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFullFrobeniusStrictFrame.olean",
+        "bytes": 88872,
+        "sha256": "30cb0a917e1d9451fbd6b960223e57aa823822b0a65101521ea372f4c3436760"
+      }
+    ],
+    "RequestProject.Reuse.NormalTensorEnlargedQuotient": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NormalTensorEnlargedQuotient.olean",
+        "bytes": 395680,
+        "sha256": "551586c8e9b7b0633e8d521168f03c5b80834c812611fed97265ea823a407d78"
+      }
+    ],
+    "Mathlib.Algebra.Module.Projective": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ilean",
+        "bytes": 25354,
+        "sha256": "e7a38fe46d49ac3c09653807d938cdf71ab38248372cf914c229a25e5b6a7218"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ilean.hash",
+        "bytes": 16,
+        "sha256": "bf94cd1d243a1e9bff8b3d95d8920fd89cf84515b70d4f5ee4fa26bd518f363b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ir",
+        "bytes": 1456,
+        "sha256": "834690e4981eb482352408e2cf46f991349bb71a7b951d7a1c6b603d41275eef"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.ir.hash",
+        "bytes": 16,
+        "sha256": "ff579a1e6d92f3f5e0a41551c2c6ecf553689da9fb2df9ddaeae1f3167389a84"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean",
+        "bytes": 158336,
+        "sha256": "4d951dd83f510fd57b001bac804c991446df279cd33e05069b92ac6da2c3f864"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.hash",
+        "bytes": 16,
+        "sha256": "8e9828b4af9a94b26e0c86c388113200fe044e232259cb114806368b65893555"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.private",
+        "bytes": 680808,
+        "sha256": "f80b410d424a28658973cf7a42c361766518d722fd550c8343235af211b8d8e2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.private.hash",
+        "bytes": 16,
+        "sha256": "25c1b9b4062eb27606b4065ee292f0cb5c28ba2741deb2c12fb9de94ac0b67dd"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.server",
+        "bytes": 10464,
+        "sha256": "524054867983850c522ed7d8e19c0c1ef796276290c2c8950aefa656eedb4f07"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.olean.server.hash",
+        "bytes": 16,
+        "sha256": "b5739dff59eb8470d7b8e35fd87f60ae73a5e0956cdc7ad88ed417012908ad4a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/Projective.trace",
+        "bytes": 247,
+        "sha256": "f28c25caa2c2f4bb5b0eb33f0c299d6e62098af80495d3fa52bcff3d10d2a244"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T10:20:59.769473+00:00",
+  "log_sha256": "0acf829cfde8b2a89f3152875d0b676006815c608a1d1ff593834520645141b6",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeQuotient.olean",
+      "bytes": 657392,
+      "sha256": "41797085531528af63bed8ca4363317b3c980f3f336c412ec5ca03743e797c8a"
+    }
+  ]
+}

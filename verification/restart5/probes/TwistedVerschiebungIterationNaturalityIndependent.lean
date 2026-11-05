@@ -1,0 +1,4 @@
+import RequestProject.Reuse.TwistedVerschiebungIterationNaturality
+set_option pp.universes true
+#check @VasiuICM.twistedVerschiebungIterate_natural
+#print axioms VasiuICM.twistedVerschiebungIterate_natural

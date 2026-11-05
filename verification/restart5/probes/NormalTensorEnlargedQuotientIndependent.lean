@@ -1,0 +1,14 @@
+import RequestProject.Reuse.NormalTensorEnlargedQuotient
+set_option pp.universes true
+#check @VasiuICM.normalTensorEnlargedQuotientEquiv
+#print axioms VasiuICM.normalTensorEnlargedQuotientEquiv
+#check @VasiuICM.normalTensorEnlargedQuotientResidueEquiv
+#print axioms VasiuICM.normalTensorEnlargedQuotientResidueEquiv
+#check @VasiuICM.normalTensorEnlargedQuotientCoordinates
+#print axioms VasiuICM.normalTensorEnlargedQuotientCoordinates
+#check @VasiuICM.normalTensorEnlargedQuotientCoordinates_mk
+#print axioms VasiuICM.normalTensorEnlargedQuotientCoordinates_mk
+#check @VasiuICM.normalTensorEnlargedQuotientBasis
+#print axioms VasiuICM.normalTensorEnlargedQuotientBasis
+#check @VasiuICM.normalTensorEnlargedQuotient_finite_free
+#print axioms VasiuICM.normalTensorEnlargedQuotient_finite_free

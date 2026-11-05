@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T11:04:17.682471+00:00",
+  "status": "checked-local; TwistedVerschiebungStepNaturality; post-publication cutoff",
+  "parent_milestone": 1814,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPRelativeWindowCokernelNaturality"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPRelativeWindowCokernelNaturality.lean",
+      "original_sha256": "366a36d905a09554d8b74f50689ed086a883983f03aee623b981b538c4e613d6"
+    },
+    {
+      "path": "verification/restart5/M1815_ACTUAL_RELATIVE_WINDOW_COKERNEL_NATURALITY_REVIEW.json",
+      "original_sha256": "ba06db81fa7810edfa63773bf030f98a7be583ee12f5143e4ac18096ee183484"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1815.md",
+      "original_sha256": "99ff84519776c124992454d00320986478a1b0070be4e2b675534e63faced075"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRelativeWindowCokernelNaturality.json",
+      "original_sha256": "9e94e3d30d5e552e339c38a71c3af664d039d414c6ecded312e6304c0f3497b5"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRelativeWindowCokernelNaturality.log",
+      "original_sha256": "eb26a0e24d280c44b6054593876cdd0bcde4bfe237f5d4636ab7b007dfc7b1f8"
+    },
+    {
+      "path": "verification/restart5/checks/relative-window-cokernel-naturality-consumer-20261105T110216Z.json",
+      "original_sha256": "55f8773d63f5d2bd65b45b81fe6c02bd70cd3e9eaa6e83c42c6634da9769f4dc"
+    },
+    {
+      "path": "verification/restart5/checks/relative-window-cokernel-naturality-consumer-20261105T110216Z.log",
+      "original_sha256": "375cfd661117fe4fb306f6aeb44b8e528c1153a3887763e1c5a1a3c0eca74463"
+    },
+    {
+      "path": "verification/restart5/checks/relative-window-cokernel-naturality-independent-20261105T110213Z.json",
+      "original_sha256": "0f077803b6b7c1d2a8568b3f1df1b928394be717287b451293ba2c508d1791e6"
+    },
+    {
+      "path": "verification/restart5/checks/relative-window-cokernel-naturality-independent-20261105T110213Z.log",
+      "original_sha256": "7e2b3fe02ad184cc01b7807e98209bc337950431f659ef1c1c0ba38acfd057d3"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRelativeWindowCokernelNaturalityIndependent.lean",
+      "original_sha256": "00dcb67d2713813208e7ff2c7654e0c2bbf53ef4aa4fd9cbbe40d795ed23556f"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRelativeWindowCokernelNaturalityOriginalTypeConsumer.lean",
+      "original_sha256": "d9fc4a74e85832b7a7ae9ec76d5c4ee765895a51994359366aac32ef7765e678"
+    }
+  ]
+}

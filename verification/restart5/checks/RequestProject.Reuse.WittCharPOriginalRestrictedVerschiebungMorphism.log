@@ -1,0 +1,312 @@
+import took 1.48s
+elaboration took 128ms
+elaboration took 134ms
+elaboration took 120ms
+elaboration took 113ms
+elaboration took 124ms
+VasiuICM.wittCharPOriginalRestrictedVerschiebung_mem_frobeniusHodge.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (P : Type u_3)
+  [inst_6 : AddCommGroup.{u_3} P]
+  [inst_7 : Module.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_8 : Module.Finite.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_9 : Module.Projective.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_3}
+      (HSMul.hSMul.{u_1, u_3, u_3}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_3})
+      Q)
+  (D : LinearMap.{u_1, u_1, u_3, u_3} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P)
+  (F : LinearMap.{u_1, u_1, u_3, u_3} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P P)
+  (hact :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P) (q : ↥Q),
+      Eq.{u_3 + 1} (↑q) (HSMul.hSMul.{u_1, u_3, u_3} (↑a) v) →
+        Eq.{u_3 + 1} (D q)
+          (HSMul.hSMul.{u_1, u_3, u_3} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F v)))
+  (hD :
+    Eq.{u_3 + 1}
+      (Submodule.span.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_3, u_3 + 1} ⇑D))
+      Top.top.{u_3})
+  (hproj :
+    Module.Projective.{u_1, u_3}
+      (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (HasQuotient.Quotient.{u_3, u_3} P Q))
+  (x : P),
+  Membership.mem.{max u_1 u_3, max u_1 u_3}
+    (LinearMap.range.{u_1, u_1, max u_1 u_3, max u_1 u_3}
+        (VasiuICM.ringHomTensorMap.{u_1, u_1, u_3, u_3}
+          (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+          (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+          (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P (Submodule.subtype.{u_1, u_3} Q)) ⊔
+      HSMul.hSMul.{u_1, max u_1 u_3, max u_1 u_3}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{max u_1 u_3})
+    ((VasiuICM.wittCharPOriginalRestrictedVerschiebung.{u_1, u_2, u_3} p A k ρ hρ n hn P Q hIP D F hact hD hproj) x)
+'VasiuICM.wittCharPOriginalRestrictedVerschiebung_mem_frobeniusHodge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 841ms
+VasiuICM.wittCharPOriginalRestrictedVerschiebungToFrobeniusHodge.{u_1, u_2,
+  u_3} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [inst_2 : CharP.{u_1} A p] →
+          (k : Type u_2) →
+            [inst_3 : Field.{u_2} k] →
+              [inst_4 : CharP.{u_2} k p] →
+                [inst_5 : PerfectRing.{u_2} k p] →
+                  (ρ : RingHom.{u_1, u_2} A k) →
+                    (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) →
+                      (n : Nat) →
+                        (hn :
+                            Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n)
+                              Bot.bot.{u_1}) →
+                          (P : Type u_3) →
+                            [inst_6 : AddCommGroup.{u_3} P] →
+                              [inst_7 :
+                                  Module.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                                    P] →
+                                [Module.Finite.{u_1, u_3}
+                                      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P] →
+                                  [Module.Projective.{u_1, u_3}
+                                        (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P] →
+                                    (Q :
+                                        Submodule.{u_1, u_3}
+                                          (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P) →
+                                      (hIP :
+                                          LE.le.{u_3}
+                                            (HSMul.hSMul.{u_1, u_3, u_3}
+                                              (RingHom.ker.{u_1, u_1, u_1}
+                                                (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+                                              Top.top.{u_3})
+                                            Q) →
+                                        (D :
+                                            LinearMap.{u_1, u_1, u_3, u_3}
+                                              (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q)
+                                              P) →
+                                          (F :
+                                              LinearMap.{u_1, u_1, u_3, u_3}
+                                                (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P
+                                                P) →
+                                            (∀
+                                                (a :
+                                                  ↥(RingHom.ker.{u_1, u_1, u_1}
+                                                      (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n
+                                                        hn)))
+                                                (v : P) (q : ↥Q),
+                                                Eq.{u_3 + 1} (↑q) (HSMul.hSMul.{u_1, u_3, u_3} (↑a) v) →
+                                                  Eq.{u_3 + 1} (D q)
+                                                    (HSMul.hSMul.{u_1, u_3, u_3}
+                                                      ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ
+                                                          hρ n hn)
+                                                        a)
+                                                      (F v))) →
+                                              Eq.{u_3 + 1}
+                                                  (Submodule.span.{u_1, u_3}
+                                                    (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                                                    (Set.range.{u_3, u_3 + 1} ⇑D))
+                                                  Top.top.{u_3} →
+                                                Module.Projective.{u_1, u_3}
+                                                    (HasQuotient.Quotient.{u_1, u_1}
+                                                      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n
+                                                          hn))
+                                                      (RingHom.ker.{u_1, u_1, u_1}
+                                                        (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ
+                                                          n hn)))
+                                                    (HasQuotient.Quotient.{u_3, u_3} P Q) →
+                                                  LinearMap.{u_1, u_1, u_3, max u_1 u_3}
+                                                    (RingHom.id.{u_1}
+                                                      ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                                                    P
+                                                    ↥(LinearMap.range.{u_1, u_1, max u_1 u_3, max u_1 u_3}
+                                                          (VasiuICM.ringHomTensorMap.{u_1, u_1, u_3, u_3}
+                                                            (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ
+                                                                n hn))
+                                                            (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ
+                                                                n hn))
+                                                            (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ
+                                                              n hn)
+                                                            (↥Q) P (Submodule.subtype.{u_1, u_3} Q)) ⊔
+                                                        HSMul.hSMul.{u_1, max u_1 u_3, max u_1 u_3}
+                                                          (RingHom.ker.{u_1, u_1, u_1}
+                                                            (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k
+                                                              ρ hρ n hn))
+                                                          Top.top.{max u_1 u_3})
+'VasiuICM.wittCharPOriginalRestrictedVerschiebungToFrobeniusHodge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 850ms
+VasiuICM.wittCharPOriginalRestrictedFrobeniusBaseChange_divided_verschiebung.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (P : Type u_3)
+  [inst_6 : AddCommGroup.{u_3} P]
+  [inst_7 : Module.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_8 : Module.Finite.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_9 : Module.Projective.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_3}
+      (HSMul.hSMul.{u_1, u_3, u_3}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_3})
+      Q)
+  (D : LinearMap.{u_1, u_1, u_3, u_3} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P)
+  (F : LinearMap.{u_1, u_1, u_3, u_3} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P P)
+  (hact :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P) (q : ↥Q),
+      Eq.{u_3 + 1} (↑q) (HSMul.hSMul.{u_1, u_3, u_3} (↑a) v) →
+        Eq.{u_3 + 1} (D q)
+          (HSMul.hSMul.{u_1, u_3, u_3} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F v)))
+  (hD :
+    Eq.{u_3 + 1}
+      (Submodule.span.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_3, u_3 + 1} ⇑D))
+      Top.top.{u_3})
+  (hproj :
+    Module.Projective.{u_1, u_3}
+      (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (HasQuotient.Quotient.{u_3, u_3} P Q))
+  (x : P),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    ((VasiuICM.wittCharPOriginalRestrictedFrobeniusOperators.{u_1, u_2, u_3} p A k ρ hρ n hn P Q hIP D F hact hD
+          hproj).2
+      ((VasiuICM.wittCharPOriginalRestrictedVerschiebungToFrobeniusHodge.{u_1, u_2, u_3} p A k ρ hρ n hn P Q hIP D F
+          hact hD hproj)
+        x))
+    (VasiuICM.ringHomTensorTmul.{u_1, u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P 1 x)
+'VasiuICM.wittCharPOriginalRestrictedFrobeniusBaseChange_divided_verschiebung' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 907ms
+VasiuICM.wittCharPOriginalRestrictedFrobeniusBaseChange_frobenius_square.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (P : Type u_3)
+  [inst_6 : AddCommGroup.{u_3} P]
+  [inst_7 : Module.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_8 : Module.Finite.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_9 : Module.Projective.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_3}
+      (HSMul.hSMul.{u_1, u_3, u_3}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_3})
+      Q)
+  (D : LinearMap.{u_1, u_1, u_3, u_3} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P)
+  (F : LinearMap.{u_1, u_1, u_3, u_3} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P P)
+  (hact :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P) (q : ↥Q),
+      Eq.{u_3 + 1} (↑q) (HSMul.hSMul.{u_1, u_3, u_3} (↑a) v) →
+        Eq.{u_3 + 1} (D q)
+          (HSMul.hSMul.{u_1, u_3, u_3} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F v)))
+  (hD :
+    Eq.{u_3 + 1}
+      (Submodule.span.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_3, u_3 + 1} ⇑D))
+      Top.top.{u_3})
+  (hproj :
+    Module.Projective.{u_1, u_3}
+      (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (HasQuotient.Quotient.{u_3, u_3} P Q))
+  (x : P),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    ((VasiuICM.wittCharPOriginalRestrictedFrobeniusOperators.{u_1, u_2, u_3} p A k ρ hρ n hn P Q hIP D F hact hD
+          hproj).1
+      ((VasiuICM.wittCharPOriginalRestrictedVerschiebung.{u_1, u_2, u_3} p A k ρ hρ n hn P Q hIP D F hact hD hproj) x))
+    ((VasiuICM.wittCharPOriginalRestrictedVerschiebung.{u_1, u_2, u_3} p A k ρ hρ n hn P Q hIP D F hact hD hproj) (F x))
+'VasiuICM.wittCharPOriginalRestrictedFrobeniusBaseChange_frobenius_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 906ms
+VasiuICM.wittCharPOriginalRestrictedFrobeniusBaseChange_divided_square.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : .olean serialization took 1s
+RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (P : Type u_3)
+  [inst_6 : AddCommGroup.{u_3} P]
+  [inst_7 : Module.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_8 : Module.Finite.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_9 : Module.Projective.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_3}
+      (HSMul.hSMul.{u_1, u_3, u_3}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_3})
+      Q)
+  (D : LinearMap.{u_1, u_1, u_3, u_3} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P)
+  (F : LinearMap.{u_1, u_1, u_3, u_3} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P P)
+  (hact :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P) (q : ↥Q),
+      Eq.{u_3 + 1} (↑q) (HSMul.hSMul.{u_1, u_3, u_3} (↑a) v) →
+        Eq.{u_3 + 1} (D q)
+          (HSMul.hSMul.{u_1, u_3, u_3} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F v)))
+  (hD :
+    Eq.{u_3 + 1}
+      (Submodule.span.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_3, u_3 + 1} ⇑D))
+      Top.top.{u_3})
+  (hproj :
+    Module.Projective.{u_1, u_3}
+      (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (HasQuotient.Quotient.{u_3, u_3} P Q))
+  (q : ↥Q),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    ((VasiuICM.wittCharPOriginalRestrictedFrobeniusOperators.{u_1, u_2, u_3} p A k ρ hρ n hn P Q hIP D F hact hD
+          hproj).2
+      ((VasiuICM.wittCharPOriginalRestrictedVerschiebungToFrobeniusHodge.{u_1, u_2, u_3} p A k ρ hρ n hn P Q hIP D F
+          hact hD hproj)
+        ↑q))
+    ((VasiuICM.wittCharPOriginalRestrictedVerschiebung.{u_1, u_2, u_3} p A k ρ hρ n hn P Q hIP D F hact hD hproj) (D q))
+'VasiuICM.wittCharPOriginalRestrictedFrobeniusBaseChange_divided_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 962ms
+cumulative profiling times:
+	.olean serialization 1s
+	attribute application 0.0779ms
+	blocked (unaccounted) 27.6ms
+	compilation (IR) 0.612ms
+	compilation (LCNF base) 4.36ms
+	compilation (LCNF mono) 0.54ms
+	congr simp thm 32.8ms
+	elaboration 5.12s
+	fix level params 5.45ms
+	import 1.48s
+	initialization 31.8ms
+	instantiate metavars 30.5ms
+	interpretation 382ms
+	let-to-have transformation 0.61ms
+	linting 17.4ms
+	parsing 23.3ms
+	process pre-definitions 25.6ms
+	share common exprs 20.2ms
+	simp 82.1ms
+	tactic execution 1.12s
+	type checking 355ms
+	typeclass inference 7.74s

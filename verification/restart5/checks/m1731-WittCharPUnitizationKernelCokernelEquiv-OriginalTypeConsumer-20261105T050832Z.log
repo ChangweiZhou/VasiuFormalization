@@ -1,0 +1,47 @@
+import took 1.55s
+typeclass inference of AddGroup took 213ms
+typeclass inference of AddGroup took 101ms
+typeclass inference of AddGroup took 245ms
+typeclass inference of AddZero took 493ms
+typeclass inference of AddZero took 354ms
+tactic execution of Lean.Parser.Tactic.exact took 147ms
+type checking took 331ms
+elaboration took 823ms
+typeclass inference of AddGroup took 282ms
+typeclass inference of AddGroup took 125ms
+typeclass inference of AddGroup took 286ms
+typeclass inference of AddGroup took 119ms
+typeclass inference of Add took 415ms
+typeclass inference of Add took 446ms
+tactic execution of Lean.Parser.Tactic.exact took 142ms
+type checking took 412ms
+elaboration took 876ms
+typeclass inference of CoeFun took 769ms
+typeclass inference of CoeFun took 388ms
+typeclass inference of AddGroup took 215ms
+typeclass inference of AddGroup took 278ms
+typeclass inference of AddGroup took 103ms
+typeclass inference of AddSubgroup.Normal took 255ms
+typeclass inference of CoeFun took 242ms
+tactic execution of Lean.Parser.Tactic.exact took 140ms
+type checking took 590ms
+elaboration took 1.17s
+cumulative profiling times:
+	attribute application 2.28ms
+	compilation (IR) 1.68ms
+	compilation (LCNF base) 6.52ms
+	compilation (LCNF mono) 0.507ms
+	elaboration 3.02s
+	fix level params 4.66ms
+	import 1.55s
+	initialization 28.9ms
+	instantiate metavars 0.105ms
+	interpretation 289ms
+	let-to-have transformation 2.23ms
+	linting 11.5ms
+	parsing 14.7ms
+	process pre-definitions 58.4ms
+	share common exprs 13.1ms
+	tactic execution 429ms
+	type checking 1.37s
+	typeclass inference 12.4s

@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T10:39:30.242400+00:00",
+  "status": "checked-local; TwistedVerschiebungStepNaturality; post-publication cutoff",
+  "parent_milestone": 1805,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPOriginalRestrictedFrobeniusOperators"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalRestrictedFrobeniusOperators.lean",
+      "original_sha256": "7a33626f6b9198063839c3859caf616e25dc2a5a6a9cb8b9c3362ae2ad51a7b5"
+    },
+    {
+      "path": "verification/restart5/M1806_ACTUAL_RESTRICTED_FROBENIUS_UNIQUE_OPERATORS_REVIEW.json",
+      "original_sha256": "f5720716bbc9e9b91c546eff296a71b8a8cf6379fd028f529b1948066ed0a51a"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1806.md",
+      "original_sha256": "5c380d2716af22f1e26aba4669b8f7583b0d7d5c4e7ec1b7f35397c0c1ca5a0a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalRestrictedFrobeniusOperators.json",
+      "original_sha256": "b950ab489fd54f413123cf470cc395b5c611e9d95b57ed64dfff75f109006274"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalRestrictedFrobeniusOperators.log",
+      "original_sha256": "877a671174bbd2199bcb3a6d0e0472471bb7c174fb6952ec98d8e7cc3f2b63bc"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-restricted-frobenius-operators-independent-20261105T103733Z.json",
+      "original_sha256": "a448d4e873a30f066aaa7b3e3f71a3b795ee1fe7b55cf0ffa405ca5418f57ea3"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-restricted-frobenius-operators-independent-20261105T103733Z.log",
+      "original_sha256": "26e91e33a7868f1ba6f57d4598f8f4ade785835be4a55a8bd8a4df7dad520805"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-restricted-frobenius-operators-original-consumer-20261105T103735Z.json",
+      "original_sha256": "f19e58f7048625e6b51445ca221c7714056d40cb0ec9416015b0ea8c72de3bc1"
+    },
+    {
+      "path": "verification/restart5/checks/witt-charp-original-restricted-frobenius-operators-original-consumer-20261105T103735Z.log",
+      "original_sha256": "ec92c6d782f4c21063cc0d558e1804f0bdc7b0c7ea3f3cd05a792410d9c70e1d"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalRestrictedFrobeniusOperatorsIndependent.lean",
+      "original_sha256": "d3ba139c82e5e53060d170619e69e13aa0273a0968e07b857548516b0290b658"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalRestrictedFrobeniusOperatorsOriginalTypeConsumer.lean",
+      "original_sha256": "bda791fa570770de6a3c47a1cd42267669c2baf7dc051804796cec34ee6d2a14"
+    }
+  ]
+}

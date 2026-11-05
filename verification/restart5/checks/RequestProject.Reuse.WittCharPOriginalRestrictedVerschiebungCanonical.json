@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPOriginalRestrictedVerschiebungCanonical",
+  "start_utc": "2026-11-05T10:39:14.161904+00:00",
+  "source_sha256": "e721e966a9b96657691a7351a5541f0dc40a13dd73dfa377843eb1294d05c571",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedVerschiebungCanonical.olean",
+    "RequestProject/Reuse/WittCharPOriginalRestrictedVerschiebungCanonical.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPOriginalRestrictedVerschiebungExists": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedVerschiebungExists.olean",
+        "bytes": 575728,
+        "sha256": "c0c6b68585150a1df4457d30bf77d6e937db2e61493b6a84dcd45dfd1f178e62"
+      }
+    ],
+    "RequestProject.Reuse.VerschiebungLinearizationUniqueness": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/VerschiebungLinearizationUniqueness.olean",
+        "bytes": 153488,
+        "sha256": "3c43d1c3a7564e1c949594b58dc441812853098061256a93d4c3d9232284c80d"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T10:39:21.270940+00:00",
+  "log_sha256": "c124a3cb372a34dfdf22b5da0b7b00fcfcbcaa4835c120d2f9b1f58f2f682875",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedVerschiebungCanonical.olean",
+      "bytes": 244912,
+      "sha256": "ad63b91c792e2ada56c5b7ecfa6e5bcf13c0668d6150583713868eb4b93141aa"
+    }
+  ]
+}

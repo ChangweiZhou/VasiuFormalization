@@ -1,0 +1,116 @@
+import took 1.52s
+VasiuICM.wittCharPOriginalIdealTensor_injective.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_3) [inst_3 : Field.{u_3} k] [inst_4 : CharP.{u_3} k p] [inst_5 : PerfectRing.{u_3} k p] (B : Type u_2)
+  [inst_6 : CommRing.{u_2} B] [inst_7 : CharP.{u_2} B p] (l : Type u_4) [inst_8 : Field.{u_4} l]
+  [inst_9 : CharP.{u_4} l p] [inst_10 : PerfectRing.{u_4} l p] (ρA : RingHom.{u_1, u_3} A k)
+  (hA : Function.Surjective.{u_1 + 1, u_3 + 1} ⇑ρA) (ρB : RingHom.{u_2, u_4} B l)
+  (hB : Function.Surjective.{u_2 + 1, u_4 + 1} ⇑ρB) (N M : Nat)
+  (hN : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_3, max u_1 u_3} ρA) N) Bot.bot.{u_1})
+  (hM : Eq.{u_2 + 1} (HPow.hPow.{u_2, 0, u_2} (RingHom.ker.{u_2, u_4, max u_2 u_4} ρB) M) Bot.bot.{u_2})
+  (f : RingHom.{u_1, u_2} A B) (t : RingHom.{u_3, u_4} k l)
+  (hft : Eq.{max (u_1 + 1) (u_4 + 1)} (RingHom.comp.{u_1, u_2, u_4} ρB f) (RingHom.comp.{u_1, u_3, u_4} t ρA))
+  (P : Type u_5) [inst_11 : AddCommGroup.{u_5} P]
+  [inst_12 : Module.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN)) P]
+  [Module.Finite.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN)) P]
+  [Module.Projective.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN)) P]
+  (Q : Submodule.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN)) P)
+  (hIP :
+    LE.le.{u_5}
+      (HSMul.hSMul.{u_1, u_5, u_5}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_3} p A k ρA hA N hN))
+        Top.top.{u_5})
+      Q)
+  (K : Ideal.{u_2} ↥(VasiuICM.wittCharPRestrictedSubring.{u_2, u_4} p B l ρB hB M hM)),
+  Module.Projective.{u_1, u_5}
+      (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN))
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_3} p A k ρA hA N hN)))
+      (HasQuotient.Quotient.{u_5, u_5} P Q) →
+    Function.Injective.{max (u_2 + 1) (u_5 + 1), max (u_2 + 1) (u_5 + 1)}
+      ⇑(VasiuICM.idealCoefficientTensorInclusion.{u_1, u_2, u_5}
+          (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN)) P
+          (↥(VasiuICM.wittCharPRestrictedSubring.{u_2, u_4} p B l ρB hB M hM))
+          (VasiuICM.wittCharPRestrictedMap.{u_1, u_2, u_3, u_4} p A k B l ρA hA ρB hB N M hN hM f t hft) K)
+'VasiuICM.wittCharPOriginalIdealTensor_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 733ms
+VasiuICM.wittCharPOriginalIdealHodge_induction.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_3) [inst_3 : Field.{u_3} k] [inst_4 : CharP.{u_3} k p] [inst_5 : PerfectRing.{u_3} k p] (B : Type u_2)
+  [inst_6 : CommRing.{u_2} B] [inst_7 : CharP.{u_2} B p] (l : Type u_4) [inst_8 : Field.{u_4} l]
+  [inst_9 : CharP.{u_4} l p] [inst_10 : PerfectRing.{u_4} l p] (ρA : RingHom.{u_1, u_3} A k)
+  (hA : Function.Surjective.{u_1 + 1, u_3 + 1} ⇑ρA) (ρB : RingHom.{u_2, u_4} B l)
+  (hB : Function.Surjective.{u_2 + 1, u_4 + 1} ⇑ρB) (N M : Nat)
+  (hN : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_3, max u_1 u_3} ρA) N) Bot.bot.{u_1})
+  (hM : Eq.{u_2 + 1} (HPow.hPow.{u_2, 0, u_2} (RingHom.ker.{u_2, u_4, max u_2 u_4} ρB) M) Bot.bot.{u_2})
+  (f : RingHom.{u_1, u_2} A B) (t : RingHom.{u_3, u_4} k l)
+  (hft : Eq.{max (u_1 + 1) (u_4 + 1)} (RingHom.comp.{u_1, u_2, u_4} ρB f) (RingHom.comp.{u_1, u_3, u_4} t ρA))
+  (P : Type u_5) [inst_11 : AddCommGroup.{u_5} P]
+  [inst_12 : Module.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN)) P]
+  [Module.Finite.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN)) P]
+  [Module.Projective.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN)) P]
+  (Q : Submodule.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN)) P)
+  (hIP :
+    LE.le.{u_5}
+      (HSMul.hSMul.{u_1, u_5, u_5}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_3} p A k ρA hA N hN))
+        Top.top.{u_5})
+      Q)
+  (K : Ideal.{u_2} ↥(VasiuICM.wittCharPRestrictedSubring.{u_2, u_4} p B l ρB hB M hM)),
+  Module.Projective.{u_1, u_5}
+      (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN))
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_3} p A k ρA hA N hN)))
+      (HasQuotient.Quotient.{u_5, u_5} P Q) →
+    ∀
+      (H :
+        TensorProduct.{u_1, u_2, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN)) (↥K) P →
+          Prop),
+      H 0 →
+        (∀
+            (x y :
+              TensorProduct.{u_1, u_2, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN)) (↥K)
+                P),
+            H x → H y → H (HAdd.hAdd.{max u_2 u_5, max u_2 u_5, max u_2 u_5} x y)) →
+          (∀ (z : ↥K) (q : ↥Q),
+              H
+                (TensorProduct.tmul.{u_1, u_2, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN))
+                  z ↑q)) →
+            (∀ (z : ↥K) (x : P),
+                Membership.mem.{u_2, u_2}
+                    (RingHom.ker.{u_2, u_2, u_2}
+                      (VasiuICM.wittCharPRestrictedConstantCoeff.{u_2, u_4} p B l ρB hB M hM))
+                    ↑z →
+                  H
+                    (TensorProduct.tmul.{u_1, u_2, u_5}
+                      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN)) z x)) →
+              ∀
+                (y :
+                  TensorProduct.{u_1, u_2, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN))
+                    (↥K) P),
+                Membership.mem.{max u_2 u_5, max u_2 u_5}
+                    (LinearMap.range.{u_2, u_2, max u_2 u_5, max u_2 u_5}
+                        (VasiuICM.ringHomTensorMap.{u_1, u_2, u_5, u_5}
+                          (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN))
+                          (↥(VasiuICM.wittCharPRestrictedSubring.{u_2, u_4} p B l ρB hB M hM))
+                          (VasiuICM.wittCharPRestrictedMap.{u_1, u_2, u_3, u_4} p A k B l ρA hA ρB hB N M hN hM f t hft)
+                          (↥Q) P (Submodule.subtype.{u_1, u_5} Q)) ⊔
+                      HSMul.hSMul.{u_2, max u_2 u_5, max u_2 u_5}
+                        (RingHom.ker.{u_2, u_2, u_2}
+                          (VasiuICM.wittCharPRestrictedConstantCoeff.{u_2, u_4} p B l ρB hB M hM))
+                        Top.top.{max u_2 u_5})
+                    ((VasiuICM.idealCoefficientTensorInclusion.{u_1, u_2, u_5}
+                        (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_3} p A k ρA hA N hN)) P
+                        (↥(VasiuICM.wittCharPRestrictedSubring.{u_2, u_4} p B l ρB hB M hM))
+                        (VasiuICM.wittCharPRestrictedMap.{u_1, u_2, u_3, u_4} p A k B l ρA hA ρB hB N M hN hM f t hft)
+                        K)
+                      y) →
+                  H y
+'VasiuICM.wittCharPOriginalIdealHodge_induction' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 777ms
+cumulative profiling times:
+	elaboration 1.51s
+	import 1.52s
+	initialization 29.8ms
+	interpretation 183ms
+	linting 0.763ms
+	parsing 0.204ms
+	typeclass inference 1.27ms

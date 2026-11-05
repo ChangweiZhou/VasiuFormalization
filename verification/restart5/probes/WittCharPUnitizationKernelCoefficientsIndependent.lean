@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPUnitizationKernelCoefficients
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationKernelRestricted_scalar_square
+#print axioms VasiuICM.wittCharPUnitizationKernelRestricted_scalar_square
+#check @VasiuICM.wittCharPUnitizationKernelRestricted_constant_square
+#print axioms VasiuICM.wittCharPUnitizationKernelRestricted_constant_square
+#check @VasiuICM.wittCharPUnitizationKernelRestricted_kernel_le
+#print axioms VasiuICM.wittCharPUnitizationKernelRestricted_kernel_le

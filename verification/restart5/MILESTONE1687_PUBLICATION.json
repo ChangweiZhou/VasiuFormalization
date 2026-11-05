@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T00:43:13.772934+00:00",
+  "status": "checked-local; unique native characteristic-p test maps; post-publication cutoff",
+  "parent_milestone": 1686,
+  "parent_commit": "9864074e4b539c037e7a9e27a6b41d3ad3fe9864",
+  "modules": [
+    "RequestProject.Reuse.WittCharPOriginalTestMaps"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalTestMaps.lean",
+      "original_sha256": "affbb96b2d67e6c1d73ba2b802faa102ef641d8be85a3404eb185b4de99de25e"
+    },
+    {
+      "path": "verification/restart5/M1687_CHARP_ORIGINAL_TEST_MAPS_REVIEW.json",
+      "original_sha256": "264a7c52e0c0871c959435faabea894fbbeaa4db231149fe4b5bac2b6f530e79"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1687.md",
+      "original_sha256": "ba4e8a5ef8ae6928767c1df375a2997668e85925ac05c653ae61683ae72c8a8e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalTestMaps.json",
+      "original_sha256": "c9b7560e2bb307ee17a6a76bf4207b48c958491050b367c3515d3c73058caf0e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalTestMaps.log",
+      "original_sha256": "834c03b37d45f82ca5c06c3b99938e6c121cabba73588fe8d10eb63cb87d7f32"
+    },
+    {
+      "path": "verification/restart5/checks/charp-original-test-maps-consumer-20261105T004159Z.json",
+      "original_sha256": "3e85dc7322767f4df7b800ccffa36b29be760f77651ec1fd019edf3206099cf9"
+    },
+    {
+      "path": "verification/restart5/checks/charp-original-test-maps-consumer-20261105T004159Z.log",
+      "original_sha256": "00e027230a4f4d08c40cc33fd7bf77d197d801f54f9ff7eac8924f609fadfc2c"
+    },
+    {
+      "path": "verification/restart5/checks/charp-original-test-maps-independent-20261105T004156Z.json",
+      "original_sha256": "0e5179496f39270fe23550d9d04a9867034be19dedf2903f970b9ab037349e7d"
+    },
+    {
+      "path": "verification/restart5/checks/charp-original-test-maps-independent-20261105T004156Z.log",
+      "original_sha256": "9f1af10629f24db56b244782c86656c2d05ab31431405cfed150f164f53ff798"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalTestMapsIndependent.lean",
+      "original_sha256": "bf3cd6f55eed0e9479107c8a2f4d824b11a9beb3d33659d166a08231138f9507"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalTestMapsOriginalTypeConsumer.lean",
+      "original_sha256": "8981ab2fcf102d07971452174f1845d97d10efc1a42752b2486eb4e5316aae7b"
+    }
+  ]
+}

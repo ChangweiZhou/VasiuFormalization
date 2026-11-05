@@ -1,0 +1,19 @@
+import RequestProject.Reuse.RingHomTensorRelativeHodge
+
+set_option pp.universes true
+#check VasiuICM.ringHomTensorSourceModule
+#print axioms VasiuICM.ringHomTensorSourceModule
+#check VasiuICM.ringHomTensorSourceModule_eq_compHomTensor
+#print axioms VasiuICM.ringHomTensorSourceModule_eq_compHomTensor
+#check VasiuICM.ringHomTensorSourceTargetTower
+#print axioms VasiuICM.ringHomTensorSourceTargetTower
+#check VasiuICM.ringHomTensorSource_smul
+#print axioms VasiuICM.ringHomTensorSource_smul
+#check VasiuICM.ringHomTensorRelativeHodge
+#print axioms VasiuICM.ringHomTensorRelativeHodge
+#check VasiuICM.ringHomTensorRelativeHodge_mem
+#print axioms VasiuICM.ringHomTensorRelativeHodge_mem
+#check VasiuICM.ringHomTensorRelativeHodgeToHodge
+#print axioms VasiuICM.ringHomTensorRelativeHodgeToHodge
+#check VasiuICM.ringHomTensorRelativeHodgeToHodge_coe
+#print axioms VasiuICM.ringHomTensorRelativeHodgeToHodge_coe

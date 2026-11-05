@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPModuleChosenTangentFunctorReadback
+set_option pp.universes true
+#check @VasiuICM.wittCharPModuleChosenTangentMap_functor_map
+#print axioms VasiuICM.wittCharPModuleChosenTangentMap_functor_map

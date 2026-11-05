@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T12:17:08.153019+00:00",
+  "status": "checked-local; actual relative differential generator readbacks; post-publication cutoff",
+  "parent_milestone": 1833,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPOriginalCanonicalTestDividedGenerators",
+    "RequestProject.Reuse.WittCharPUnitizationRelativeDifferentialGenerators"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalCanonicalTestDividedGenerators.lean",
+      "original_sha256": "20cd077e56202c1bf7aba310e21fb0287c24d75693c5a0489f2be2034d515f38"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationRelativeDifferentialGenerators.lean",
+      "original_sha256": "b313f6398154a6be91a817adfc4e1f64b33b76427e71e53ce69c7c0577d317a3"
+    },
+    {
+      "path": "verification/restart5/M1834_ACTUAL_RELATIVE_DIFFERENTIAL_GENERATOR_READBACKS_REVIEW.json",
+      "original_sha256": "b35239ddd77461738ecdeee287e648f35f7744741b8b589541c548b3e85ccd5e"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1834.md",
+      "original_sha256": "e1bc944ec395a52f131318c69d212c6a7491fe07000256ffb654945061dcbbff"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalCanonicalTestDividedGenerators.json",
+      "original_sha256": "2fede567596a5f1583f49de61dc65f618974acef1f49480267c370481a3ba189"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalCanonicalTestDividedGenerators.log",
+      "original_sha256": "c44b66e3c0d9f1af8c5abd1d59d1210a3c98762c79c12242d1f0b1980512f2d4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationRelativeDifferentialGenerators.json",
+      "original_sha256": "5707ab3f9c40f7316afac718e8ead7f8a9cc0a20b08541e131c7469f17a659ba"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationRelativeDifferentialGenerators.log",
+      "original_sha256": "2a19f196cb340907cad5e4bb50d606f86e56f3f253df8cbf99bd62fa0912838b"
+    },
+    {
+      "path": "verification/restart5/checks/m1834-test-divided-consumer-20261105T120921Z.json",
+      "original_sha256": "84bbbea1e4cbd5d2a88db17b310af1a3a3b5cf5efb578d399a33ad67ab8cd0ec"
+    },
+    {
+      "path": "verification/restart5/checks/m1834-test-divided-consumer-20261105T120921Z.log",
+      "original_sha256": "8a580061d8e86dae5bcfa69bc706eaae82c5c0af4d2886d0e7afe53f1b08bdcc"
+    },
+    {
+      "path": "verification/restart5/checks/m1834-test-divided-independent-20261105T120918Z.json",
+      "original_sha256": "04391269a0308c1d4ec5e26a37720b4672fd8d233ca14d6041d2c6d9a76fe052"
+    },
+    {
+      "path": "verification/restart5/checks/m1834-test-divided-independent-20261105T120918Z.log",
+      "original_sha256": "ba27a39260e6fe3e8b7573102016e67747eb6a543e39914019d7eba70e867f2c"
+    },
+    {
+      "path": "verification/restart5/checks/m1834-unitization-delta-consumer-20261105T121213Z.json",
+      "original_sha256": "ef29e6e1c3d00d99a98f0cfe39cadb501e9626824aab124928238608ad53aeea"
+    },
+    {
+      "path": "verification/restart5/checks/m1834-unitization-delta-consumer-20261105T121213Z.log",
+      "original_sha256": "ef6a57c08da980c1470b9d6824ffc129281d1db3d5f2aa97a4cb6dff6b986108"
+    },
+    {
+      "path": "verification/restart5/checks/m1834-unitization-delta-independent-20261105T121209Z.json",
+      "original_sha256": "1a3361d503f1916826cab03781625aed3d22f8b512a044d4e7210f77a9872364"
+    },
+    {
+      "path": "verification/restart5/checks/m1834-unitization-delta-independent-20261105T121209Z.log",
+      "original_sha256": "3f634b4ac820cf7c8d7a111399f54e69a1768e034254a0e85e2de182b709cdf9"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalCanonicalTestDividedGeneratorsIndependent.lean",
+      "original_sha256": "1f32f4cbe4d85f7042be316d4bf8b307ba404aed89051a9421c11267218c40d0"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalCanonicalTestDividedGeneratorsOriginalTypeConsumer.lean",
+      "original_sha256": "41fac361df35f67a6b159745485ebb16b570fc1583002023ad754f3603c8000e"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationRelativeDifferentialGeneratorsIndependent.lean",
+      "original_sha256": "7618d6cc1ef162751faab8f3f2ddc3f5ee58069521660f8c63f3af9707760294"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationRelativeDifferentialGeneratorsOriginalTypeConsumer.lean",
+      "original_sha256": "21997f169283af2f9ed2d85972e85131a1536441a41913ae4200251c745f140d"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "utc": "2026-11-05T01:26:30.453078+00:00",
+  "modules": [
+    "Mathlib.Algebra.Algebra.Unitization",
+    "Mathlib.Algebra.Star.NonUnitalSubalgebra",
+    "Mathlib.Algebra.Star.Prod",
+    "Mathlib.Algebra.Star.Center"
+  ],
+  "exact_official_cache_entries": {
+    "Mathlib.Algebra.Algebra.Unitization": {
+      "archive": "/workspace/scratch/cbb599bc73b9/arith-recovery-20261008T0033/cache-quarantine/official-lean428-remaining-cache-5546-20261006.zip",
+      "base_is_mathlib": true,
+      "base_prefix": ".",
+      "bytes": 139341,
+      "cache_name": "e92f381e15c6ff8c.ltar",
+      "header_content_hash_le_hex": "f75d8e14ee6b43cd",
+      "ltr_format": "LTR3",
+      "member": "arith-restart-20261006T1635/cache-controls/cache-downloads/e92f381e15c6ff8c.ltar",
+      "sha256": "981258a86f93a564281bf721ff5fe4a7a63e0a2178833a0e43431f25a5eb1c7e",
+      "trace": "./.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.trace"
+    },
+    "Mathlib.Algebra.Star.NonUnitalSubalgebra": {
+      "archive": "/workspace/scratch/cbb599bc73b9/arith-recovery-20261008T0033/cache-quarantine/official-lean428-remaining-cache-5546-20261006.zip",
+      "base_is_mathlib": true,
+      "base_prefix": ".",
+      "bytes": 165457,
+      "cache_name": "f2178e388b06c451.ltar",
+      "header_content_hash_le_hex": "7da51cae7600b4ef",
+      "ltr_format": "LTR3",
+      "member": "arith-restart-20261006T1635/cache-controls/cache-downloads/f2178e388b06c451.ltar",
+      "sha256": "4c2c4272f5cfd37046a08c45fcce2e8c37f0f2a7de8043225df4e728971132da",
+      "trace": "./.lake/build/lib/lean/Mathlib/Algebra/Star/NonUnitalSubalgebra.trace"
+    },
+    "Mathlib.Algebra.Star.Prod": {
+      "archive": "/workspace/scratch/cbb599bc73b9/arith-recovery-20261008T0033/cache-quarantine/official-lean428-remaining-cache-5546-20261006.zip",
+      "base_is_mathlib": true,
+      "base_prefix": ".",
+      "bytes": 11539,
+      "cache_name": "e0b49e6856f42f25.ltar",
+      "header_content_hash_le_hex": "c66f85c4ae23d1ba",
+      "ltr_format": "LTR3",
+      "member": "arith-restart-20261006T1635/cache-controls/cache-downloads/e0b49e6856f42f25.ltar",
+      "sha256": "ff41b7ac45c487b1a3d9eb3f5384dd92f2071f034092542b206d192afbb1235c",
+      "trace": "./.lake/build/lib/lean/Mathlib/Algebra/Star/Prod.trace"
+    },
+    "Mathlib.Algebra.Star.Center": {
+      "archive": "/workspace/scratch/cbb599bc73b9/arith-recovery-20261008T0033/cache-quarantine/official-lean428-remaining-cache-5546-20261006.zip",
+      "base_is_mathlib": true,
+      "base_prefix": ".",
+      "bytes": 11377,
+      "cache_name": "5302744679146260.ltar",
+      "header_content_hash_le_hex": "a213fe48b8ec11ea",
+      "ltr_format": "LTR3",
+      "member": "arith-restart-20261006T1635/cache-controls/cache-downloads/5302744679146260.ltar",
+      "sha256": "95b2cbb10a7acb87a64f83e57befb57385490113d610adf5983f21f8602a6a83",
+      "trace": "./.lake/build/lib/lean/Mathlib/Algebra/Star/Center.trace"
+    }
+  },
+  "tool_sha256": "08546cc20f71916656df14ee0dee03e908530f7370ebfaaf276f3d8e8c548d9f",
+  "exit_code": 0,
+  "no_compiler_invoked": true,
+  "no_source_edits": true
+}

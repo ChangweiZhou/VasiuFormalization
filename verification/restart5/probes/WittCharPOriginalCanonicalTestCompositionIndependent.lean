@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPOriginalCanonicalTestComposition
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalCanonicalTestMaps_comp_apply
+#print axioms VasiuICM.wittCharPOriginalCanonicalTestMaps_comp_apply
+#check @VasiuICM.wittCharPOriginalCanonicalTestMaps_comp_hodge
+#print axioms VasiuICM.wittCharPOriginalCanonicalTestMaps_comp_hodge

@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T05:52:44.621403+00:00",
+  "status": "checked-local; actual square-zero tangent naturality; post-publication cutoff",
+  "parent_milestone": 1737,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.TensorQuotientAddEquivExt",
+    "RequestProject.Reuse.WittCharPUnitizationTangentNaturality"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/TensorQuotientAddEquivExt.lean",
+      "original_sha256": "6ea08805d7b790963ce817e721bd40150d5464c6b439516f672498d9e3534533"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationTangentNaturality.lean",
+      "original_sha256": "c3f242736cb7429807db9421211e0acfdc9d20a8eafd712791329b8227fa1226"
+    },
+    {
+      "path": "verification/restart5/M1738_ACTUAL_SQUAREZERO_TANGENT_NATURALITY_REVIEW.json",
+      "original_sha256": "f7b1af83f04e2d6b5c57cd640be8ea9dc0fd94b21337994b3e0c74f387239bdd"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1738.md",
+      "original_sha256": "3f062d40c924416a60a8bb7eb9cd408345eee37e04e40659ac378a03574fab12"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.TensorQuotientAddEquivExt.json",
+      "original_sha256": "664a55da72cb6d7d137db5cddf89406376cb6dd5a340cab1fc4d0c5a90cd12ae"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.TensorQuotientAddEquivExt.log",
+      "original_sha256": "c468c6b351ca8e1c9726654cff9e2b3be0125b7cbaf16e1549b7315844cad27a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationTangentNaturality.json",
+      "original_sha256": "36ad7608e0c34a160502fc245bfc3ff406503650109e1fbba525ff54788e331a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationTangentNaturality.log",
+      "original_sha256": "4e8d0d84c424fd737169b1b05037371faf0ef7069b5c4e4c6aeba009292d260c"
+    },
+    {
+      "path": "verification/restart5/checks/m1738-TensorQuotientAddEquivExt-Independent-20261105T055116Z.json",
+      "original_sha256": "d170cf7d8bdabed3a3ee57664d7b6959426de7b9f59cd5f99ccf645429e73387"
+    },
+    {
+      "path": "verification/restart5/checks/m1738-TensorQuotientAddEquivExt-Independent-20261105T055116Z.log",
+      "original_sha256": "25d4c38327b3c0e34cfd89fef65324ca6cb7263d39975b9d1a4c22e7cfa0c438"
+    },
+    {
+      "path": "verification/restart5/checks/m1738-TensorQuotientAddEquivExt-OriginalTypeConsumer-20261105T055118Z.json",
+      "original_sha256": "7fad8bfb9a3ec11d436914c93bf07c934328690c8f7102a9a411db28b395de61"
+    },
+    {
+      "path": "verification/restart5/checks/m1738-TensorQuotientAddEquivExt-OriginalTypeConsumer-20261105T055118Z.log",
+      "original_sha256": "2a73e04784ada381ccd7b5121cada3cb41acd21c1f2998244a2cd91a438c7c27"
+    },
+    {
+      "path": "verification/restart5/checks/m1738-WittCharPUnitizationTangentNaturality-Independent-20261105T055119Z.json",
+      "original_sha256": "58a4573d82360437dc5611f55d012c55bb70b3092aafefd63ee12ea5736a6bb0"
+    },
+    {
+      "path": "verification/restart5/checks/m1738-WittCharPUnitizationTangentNaturality-Independent-20261105T055119Z.log",
+      "original_sha256": "0b04c7b2c74adaabfa59e98f04cc11af144790d234223a58367a9ad7876496bd"
+    },
+    {
+      "path": "verification/restart5/checks/m1738-WittCharPUnitizationTangentNaturality-OriginalTypeConsumer-20261105T055122Z.json",
+      "original_sha256": "24ab5f4560f3a8e520849761de07f6d80c497f98f11605f64890ccd6343250df"
+    },
+    {
+      "path": "verification/restart5/checks/m1738-WittCharPUnitizationTangentNaturality-OriginalTypeConsumer-20261105T055122Z.log",
+      "original_sha256": "65d8d8e51c0a9e7de64dcb65831f36f6bd9bb2f7d8c6f90f6c7216be36d30e32"
+    },
+    {
+      "path": "verification/restart5/probes/TensorQuotientAddEquivExtIndependent.lean",
+      "original_sha256": "5f64fb84a014d4588769216b0263a6d574174370e344657401d16adcf435d431"
+    },
+    {
+      "path": "verification/restart5/probes/TensorQuotientAddEquivExtOriginalTypeConsumer.lean",
+      "original_sha256": "9a9ff66d7b8bf9e21030656236cbc91cea2f800feb3c19028a4a5789ef923bfd"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationTangentNaturalityIndependent.lean",
+      "original_sha256": "b16528dfc29f1b30dc18e864f1f87956d78ffd6c4550ea2b38dfc1200fe5bde1"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationTangentNaturalityOriginalTypeConsumer.lean",
+      "original_sha256": "9b1645d51175ab46d353510a52099ac00e07d3a98d6232ebe747590847a5cc6c"
+    }
+  ]
+}

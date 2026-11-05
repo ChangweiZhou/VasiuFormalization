@@ -1,0 +1,35 @@
+import took 1.31s
+VasiuICM.wittCharPFullKernelFrobenius_mem.{u_1} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1)
+  [inst_1 : CommRing.{u_1} A] [CharP.{u_1} A p] (z : ↥(RingHom.ker.{u_1, u_1, u_1} WittVector.constantCoeff.{u_1})),
+  Membership.mem.{u_1, u_1} (RingHom.ker.{u_1, u_1, u_1} WittVector.constantCoeff.{u_1}) (WittVector.frobenius.{u_1} ↑z)
+'VasiuICM.wittCharPFullKernelFrobenius_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 360ms
+VasiuICM.wittCharPFullKernelFrobenius.{u_1} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [CharP.{u_1} A p] →
+          ↥(RingHom.ker.{u_1, u_1, u_1} WittVector.constantCoeff.{u_1}) →
+            ↥(RingHom.ker.{u_1, u_1, u_1} WittVector.constantCoeff.{u_1})
+'VasiuICM.wittCharPFullKernelFrobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 354ms
+VasiuICM.wittCharPFullKernelFrobenius_coe.{u_1} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1)
+  [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (z : ↥(RingHom.ker.{u_1, u_1, u_1} WittVector.constantCoeff.{u_1})),
+  Eq.{u_1 + 1} (↑(VasiuICM.wittCharPFullKernelFrobenius.{u_1} p A z)) (WittVector.frobenius.{u_1} ↑z)
+'VasiuICM.wittCharPFullKernelFrobenius_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 350ms
+VasiuICM.wittCharPFullKernelFrobenius_divided.{u_1} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1)
+  [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (z : ↥(RingHom.ker.{u_1, u_1, u_1} WittVector.constantCoeff.{u_1})),
+  Eq.{u_1 + 1} ((VasiuICM.wittKernelDividedFrobenius.{u_1} p A) (VasiuICM.wittCharPFullKernelFrobenius.{u_1} p A z))
+    (WittVector.frobenius.{u_1} ((VasiuICM.wittKernelDividedFrobenius.{u_1} p A) z))
+'VasiuICM.wittCharPFullKernelFrobenius_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 355ms
+cumulative profiling times:
+	elaboration 1.42s
+	import 1.31s
+	initialization 29.2ms
+	interpretation 147ms
+	linting 1.3ms
+	parsing 0.403ms

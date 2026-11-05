@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPFullCoefficientFiniteProjective
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullCoefficient_finite
+#print axioms VasiuICM.wittCharPFullCoefficient_finite
+#check @VasiuICM.wittCharPFullCoefficient_projective
+#print axioms VasiuICM.wittCharPFullCoefficient_projective

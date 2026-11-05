@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPUnitizationTangentScalarDescent",
+  "start_utc": "2026-11-05T05:54:24.749468+00:00",
+  "source_sha256": "1bda162bf7d7b114522fdb33516ac8dbc19e7d34e6e7c3df89557a6e916a31e9",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationTangentScalarDescent.olean",
+    "RequestProject/Reuse/WittCharPUnitizationTangentScalarDescent.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RingHomTensorScalarDescent": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomTensorScalarDescent.olean",
+        "bytes": 292408,
+        "sha256": "7eaf0327ee71721f0c3d9f6d9cf74a4bd63b002599a2615bffb430865a3b1b45"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPUnitizationTangentNaturality": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationTangentNaturality.olean",
+        "bytes": 725016,
+        "sha256": "3174a5135d4a831428efa2bb6bd058badd48aea267c5aa825ab0d4983421ad45"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T05:54:47.637413+00:00",
+  "log_sha256": "53c2144ed04f1245137b06af0250879b8c2e3e984e19a8468dac7ddf1bc7304c",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationTangentScalarDescent.olean",
+      "bytes": 807584,
+      "sha256": "ffd9058a0364c492fe4159f1d80d1c5a0dd257a2927b82dcae5ef43209f8e7e3"
+    }
+  ]
+}

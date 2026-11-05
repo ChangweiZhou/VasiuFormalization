@@ -1,0 +1,63 @@
+import took 1.73s
+.olean serialization took 8.57s
+typeclass inference of Module took 113ms
+typeclass inference of AddZero took 354ms
+typeclass inference of AddZero took 357ms
+typeclass inference of Module took 133ms
+tactic execution of Lean.Parser.Tactic.refine took 108ms
+tactic execution of Lean.Parser.Tactic.refine took 126ms
+tactic execution of Lean.Parser.Tactic.refine took 136ms
+tactic execution of Lean.Parser.Tactic.refine took 132ms
+tactic execution of Lean.Parser.Tactic.refine took 131ms
+tactic execution of Lean.Parser.Tactic.refine took 136ms
+tactic execution of Lean.Parser.Tactic.refine took 131ms
+tactic execution of Lean.Parser.Tactic.refine took 130ms
+tactic execution of Lean.Parser.Tactic.refine took 136ms
+tactic execution of Lean.Parser.Tactic.refine took 134ms
+tactic execution of Lean.Parser.Tactic.refine took 136ms
+tactic execution of Lean.Parser.Tactic.refine took 140ms
+tactic execution of Lean.Parser.Tactic.refine took 132ms
+tactic execution of Lean.Parser.Tactic.refine took 135ms
+tactic execution of Lean.Parser.Tactic.exact took 273ms
+type checking took 333ms
+elaboration took 2.09s
+typeclass inference of Module took 158ms
+typeclass inference of CoeFun took 536ms
+typeclass inference of CoeFun took 322ms
+typeclass inference of CoeFun took 321ms
+typeclass inference of Module took 129ms
+tactic execution of Lean.Parser.Tactic.refine took 111ms
+tactic execution of Lean.Parser.Tactic.refine took 140ms
+tactic execution of Lean.Parser.Tactic.refine took 148ms
+tactic execution of Lean.Parser.Tactic.refine took 132ms
+tactic execution of Lean.Parser.Tactic.refine took 131ms
+tactic execution of Lean.Parser.Tactic.refine took 139ms
+tactic execution of Lean.Parser.Tactic.refine took 130ms
+tactic execution of Lean.Parser.Tactic.refine took 133ms
+tactic execution of Lean.Parser.Tactic.refine took 139ms
+tactic execution of Lean.Parser.Tactic.refine took 134ms
+tactic execution of Lean.Parser.Tactic.refine took 140ms
+tactic execution of Lean.Parser.Tactic.refine took 135ms
+tactic execution of Lean.Parser.Tactic.refine took 136ms
+tactic execution of Lean.Parser.Tactic.refine took 136ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 104ms
+type checking took 719ms
+elaboration took 2.6s
+cumulative profiling times:
+	.olean serialization 8.57s
+	attribute application 0.458ms
+	compilation (LCNF base) 2.76ms
+	elaboration 4.86s
+	fix level params 3.83ms
+	import 1.73s
+	initialization 29.2ms
+	instantiate metavars 3.12ms
+	interpretation 516ms
+	let-to-have transformation 1.03ms
+	linting 24.9ms
+	parsing 46.7ms
+	process pre-definitions 48.5ms
+	share common exprs 11.1ms
+	tactic execution 4.36s
+	type checking 1.08s
+	typeclass inference 15.3s

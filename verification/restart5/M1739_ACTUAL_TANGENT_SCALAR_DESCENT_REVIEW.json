@@ -1,0 +1,334 @@
+{
+  "review": "M1739 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T05:58:49.467300+00:00",
+  "verdict": "PASS for actual squarezero tangent scalar descent and naturality over A",
+  "method": "Read-only 7 full consumer/native type/universe/axiom and 6 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "RingHomTensorScalarDescent": {
+      "declarations": {
+        "ringHomCompModuleTower": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext"
+          ]
+        },
+        "ringHomTensorScalarDescent": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "ringHomTensorScalarDescent_tmul": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "ringHomTensorScalarDescent_natural": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/RingHomTensorScalarDescent.lean": {
+          "sha256": "03087d1b6fc29300b56bfe1dee62f442d5f7075a10a9a3885cf626a146646d9f",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/RingHomTensorScalarDescentIndependent.lean": {
+          "sha256": "fc59fb7945d6ff3a94fc9055c9692d83d457c59aa24ba7b137185a3c3c118fe3",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/RingHomTensorScalarDescentOriginalTypeConsumer.lean": {
+          "sha256": "c7dd1d998be61e7443619850e3572d84203b2a12646f5fa5ac651e2277e92d59",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RingHomTensorScalarDescent.json",
+          "sha256": "fb205819014c8c0169c852c1a66499cd19941b67f24e4f72f72329f096a6240c",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RingHomTensorScalarDescent.log",
+              "sha256": "099bbbd42fcef871abfff745f080dd98ee1d352a685f0930264f15c35173ea1c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/RingHomTensorScalarDescent.lean",
+              "sha256": "03087d1b6fc29300b56bfe1dee62f442d5f7075a10a9a3885cf626a146646d9f",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorScalarDescent.olean",
+              "sha256": "7eaf0327ee71721f0c3d9f6d9cf74a4bd63b002599a2615bffb430865a3b1b45",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Tower.ilean",
+              "sha256": "019e1ce946c758c1497d3ef29bbf1baeef8c6df6376f13109387bb258cb31db4",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Tower.ilean.hash",
+              "sha256": "b64b69939d380770b871f09d555026c5acdcf60104917df3d274dfa437ddd58f",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Tower.ir",
+              "sha256": "a47e0cfb11c35b0dbb8238a7dd855e7bb137fd6ba3daa779b9bcf693b11b948f",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Tower.ir.hash",
+              "sha256": "ffe57a0cfdd1048f8b89cee960d072272919b2fed37203219b9bbfadcdd39ed0",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Tower.olean",
+              "sha256": "4fef8ab4124939b7b3ea7dc667ed8e483203e8349fcbd0b7337b80bba4f15ac1",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Tower.olean.hash",
+              "sha256": "643565dafa9ff22af4ba9f7702f0c42732abaafdbff2b8ca6a5844051c3a86ec",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Tower.olean.private",
+              "sha256": "62f1b8e3d53970609884b07b31573b52dc7e80f1e33489f2c71bab87ae5639b4",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Tower.olean.private.hash",
+              "sha256": "90a1b0ae4541a9fe0d93b809d298dbd9b382ef752af4677188d91b6082681012",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Tower.olean.server",
+              "sha256": "b40f95deb56f2f0f63db48d2d636e77200ca7e6828d7f7cd936934cb35e6b3b9",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Tower.olean.server.hash",
+              "sha256": "ca4ba9e3fca3746cba05ea9cd671762cd47656f7c85d3ee22edb8315325d87fa",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Tower.trace",
+              "sha256": "8c3c9fab902da3f0b4acfdd5828b69da506a1abe1bc126561da86c1d3234abe7",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1739-RingHomTensorScalarDescent-Independent-20261105T055716Z.json",
+          "sha256": "b7fff522c14e7cff6984e4577a9384715818360676dba925283c7fe8d3cf4b05",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1739-RingHomTensorScalarDescent-Independent-20261105T055716Z.log",
+              "sha256": "f6309fa068f4f66e72fd695eea7eab08d978775d86e1ca51891cbedc4b58bb7f",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/RingHomTensorScalarDescentIndependent.lean",
+              "sha256": "fc59fb7945d6ff3a94fc9055c9692d83d457c59aa24ba7b137185a3c3c118fe3",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1739-RingHomTensorScalarDescent-OriginalTypeConsumer-20261105T055717Z.json",
+          "sha256": "36c9b1b34e38c77db11d1cd699ef903ce5761f401cad58d39af7c59f8556e566",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1739-RingHomTensorScalarDescent-OriginalTypeConsumer-20261105T055717Z.log",
+              "sha256": "a006c3290ab0ab9b3a11e937e94a9ec830c13a9f66ee62ed2611cff1dae86aea",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/RingHomTensorScalarDescentOriginalTypeConsumer.lean",
+              "sha256": "c7dd1d998be61e7443619850e3572d84203b2a12646f5fa5ac651e2277e92d59",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "context_audit": {
+        "variable_blocks_identical": true,
+        "include_omit_lists_identical": true,
+        "local_instances_identical_modulo_name": true,
+        "full_native_letI_blocks": "Compared within every full original-type consumer signature."
+      }
+    },
+    "WittCharPUnitizationTangentScalarDescent": {
+      "declarations": {
+        "wittCharPUnitizationSquareZeroATangentEquiv": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPUnitizationSquareZeroATangentEquiv_pureHead": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPUnitizationSquareZeroATangentEquiv_natural": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPUnitizationTangentScalarDescent.lean": {
+          "sha256": "1bda162bf7d7b114522fdb33516ac8dbc19e7d34e6e7c3df89557a6e916a31e9",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPUnitizationTangentScalarDescentIndependent.lean": {
+          "sha256": "138a7a276ec0a76ff0db57e3a2e802fcbb9c2fe0e8a0358ff1fd0b8b5d858813",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPUnitizationTangentScalarDescentOriginalTypeConsumer.lean": {
+          "sha256": "b6c329f869336bd11205006e999f727bc8ef09cb1ff40327f6bf3634a62f5638",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPUnitizationTangentScalarDescent.json",
+          "sha256": "61727ba645fded0efd7aef655300f415cd3062eebd7aae03a30330a748db876e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPUnitizationTangentScalarDescent.log",
+              "sha256": "53c2144ed04f1245137b06af0250879b8c2e3e984e19a8468dac7ddf1bc7304c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationTangentScalarDescent.lean",
+              "sha256": "1bda162bf7d7b114522fdb33516ac8dbc19e7d34e6e7c3df89557a6e916a31e9",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationTangentScalarDescent.olean",
+              "sha256": "ffd9058a0364c492fe4159f1d80d1c5a0dd257a2927b82dcae5ef43209f8e7e3",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorScalarDescent.olean",
+              "sha256": "7eaf0327ee71721f0c3d9f6d9cf74a4bd63b002599a2615bffb430865a3b1b45",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationTangentNaturality.olean",
+              "sha256": "3174a5135d4a831428efa2bb6bd058badd48aea267c5aa825ab0d4983421ad45",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1739-WittCharPUnitizationTangentScalarDescent-Independent-20261105T055719Z.json",
+          "sha256": "fc4a42865b919cf385c63ca325fc3a8160cc39c4cbefcb8729072eeadfdcb857",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1739-WittCharPUnitizationTangentScalarDescent-Independent-20261105T055719Z.log",
+              "sha256": "d90614a506d0dfb0084da19f3f68e99b3c8f439fcbee7dfab7de9567fb2aa5d7",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationTangentScalarDescentIndependent.lean",
+              "sha256": "138a7a276ec0a76ff0db57e3a2e802fcbb9c2fe0e8a0358ff1fd0b8b5d858813",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1739-WittCharPUnitizationTangentScalarDescent-OriginalTypeConsumer-20261105T055724Z.json",
+          "sha256": "1045339417d343813c7b98549d324d1088a4eaf83549e890d26eb79488bb1c3e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1739-WittCharPUnitizationTangentScalarDescent-OriginalTypeConsumer-20261105T055724Z.log",
+              "sha256": "5f988b15173af1e353ab2b7d62188954ca4a6de5bc8e5c4b980f69d4fd3d39ac",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationTangentScalarDescentOriginalTypeConsumer.lean",
+              "sha256": "b6c329f869336bd11205006e999f727bc8ef09cb1ff40327f6bf3634a62f5638",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "context_audit": {
+        "variable_blocks_identical": true,
+        "include_omit_lists_identical": true,
+        "local_instances_identical_modulo_name": true,
+        "full_native_letI_blocks": "Compared within every full original-type consumer signature."
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "generic_native_actions": "c.toAlgebra and Module.compHom X c supply R actions. Explicit ringHomCompModuleTower uses mul_smul(c r) a x. Same for Y in naturality.",
+    "orientation": "cancelBaseChange.symm is A-linear X tensor_R V -> X tensor_A (A tensor_R V), with x tensor v mapping to x tensor (1 tensor v). Naturality proved by tensor induction for any A-linear phi.",
+    "actual_equivalence": "Composes actual bounded squarezero tangent AddEquiv with scalar descent converted to AddEquiv. Target is X tensor_A V, V=A tensor_WA(P/Q). No module structure is introduced on G.",
+    "actual_naturality": "Composition of accepted WA-tangent naturality and generic descent naturality. Current statement uses explicit A-linear map {toFun:=phi,map_add:=phi.map_add,map_smul:=phi.map_smul}; no nonexistent toLinearMap projection remains. Its restricted action matches the existing coefficient map.",
+    "assumptions": "Actual equivalence and purehead formula require source h2; naturality retains both h2/h2Y. Original finite/projective P,hIP,hproj,D,F,hact,hD, perfect char-p residue and individual nilpotence bounds remain. Arbitrary nonunital A-algebra phi.",
+    "limits": [
+      "No delta-linearity or pre-existing A-module structure on G.",
+      "No bound independence or representability."
+    ],
+    "universes": "Generic tower3, descent4, tmul4,naturality5; actual equiv4,purehead4,naturality5."
+  }
+}

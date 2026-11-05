@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T06:29:36.515706+00:00",
+  "status": "checked-local; actual linear tangent value; post-publication cutoff",
+  "parent_milestone": 1747,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPModuleTangentLinear"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPModuleTangentLinear.lean",
+      "original_sha256": "55c0606e8174bfb0059f5aa1212142ea78de89367fb3ce08b3c30ab811c0d198"
+    },
+    {
+      "path": "verification/restart5/M1748_ACTUAL_LINEAR_TANGENT_VALUE_REVIEW.json",
+      "original_sha256": "fce6a2fc1837bdb433fae27cac74aab6ea3d951466db54546a1f1171d636bf09"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1748.md",
+      "original_sha256": "9d77a66a2017fa3fefe7fee52ef3b4e02c31107fbe67bbd64836feff7cd6557d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPModuleTangentLinear.json",
+      "original_sha256": "3d6bae6de69ed34a201967752cae443b08629fe63dec67beb55e04e81db719f9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPModuleTangentLinear.log",
+      "original_sha256": "00abc7e7eb7b1416ecb2c8ce26938c4a797b7acf262cf3ee703d9c0ca8c43331"
+    },
+    {
+      "path": "verification/restart5/checks/m1748-WittCharPModuleTangentLinear-Independent-20261105T062717Z.json",
+      "original_sha256": "faba559648d183f6e27fe2821df3388d38cf51c2e4d2c0bc0240f5d6b83a7368"
+    },
+    {
+      "path": "verification/restart5/checks/m1748-WittCharPModuleTangentLinear-Independent-20261105T062717Z.log",
+      "original_sha256": "a8f0ff1151fb0c96577d5a3b446ce37b2e1b55574cc5a724624348abdf26a50e"
+    },
+    {
+      "path": "verification/restart5/checks/m1748-WittCharPModuleTangentLinear-OriginalTypeConsumer-20261105T062725Z.json",
+      "original_sha256": "aef4b00ee0afdd8c7d178461284094ff672d19c0332ea7e23170aefb571cd823"
+    },
+    {
+      "path": "verification/restart5/checks/m1748-WittCharPModuleTangentLinear-OriginalTypeConsumer-20261105T062725Z.log",
+      "original_sha256": "5df67bbb1c20f0963d25154cafdcb60b3be3d0160775a5a21091647e9e2aa563"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPModuleTangentLinearIndependent.lean",
+      "original_sha256": "9e713458319ba833a2de4b0875092a505019ba5000884570b6fdaa656c91c5d5"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPModuleTangentLinearOriginalTypeConsumer.lean",
+      "original_sha256": "15b09c0e49150dd710a90c7c6d836ccb2036c1a190a6aa6a44038a19ae2f47e4"
+    }
+  ]
+}

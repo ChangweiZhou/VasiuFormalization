@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPOriginalFullVerschiebungIteration
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalFullWittVerschiebungIterate
+#print axioms VasiuICM.wittCharPOriginalFullWittVerschiebungIterate
+#check @VasiuICM.wittCharPOriginalFullWittVerschiebungIterate_zero
+#print axioms VasiuICM.wittCharPOriginalFullWittVerschiebungIterate_zero
+#check @VasiuICM.wittCharPOriginalFullWittVerschiebungIterate_succ
+#print axioms VasiuICM.wittCharPOriginalFullWittVerschiebungIterate_succ

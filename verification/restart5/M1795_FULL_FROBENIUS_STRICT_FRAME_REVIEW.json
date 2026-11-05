@@ -1,0 +1,153 @@
+{
+  "review": "M1795 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T10:10:29.788569+00:00",
+  "verdict": "PASS for actual characteristic-p full Witt Frobenius strict-frame coefficient compatibilities",
+  "method": "Read-only 4 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPFullFrobeniusStrictFrame": {
+      "declarations": {
+        "wittCharPFullKernelFrobenius_mem": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFullKernelFrobenius": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFullKernelFrobenius_coe": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFullKernelFrobenius_divided": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 1,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPFullFrobeniusStrictFrame.lean": {
+          "sha256": "e8ccfadbc6c1c1a809223686efd014c703b61824e9d9a7ccdf2cecf18c164805",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFullFrobeniusStrictFrameIndependent.lean": {
+          "sha256": "bf43435ec390980fab9a48f30c5682c6b5494d2f84d7b175e8d31942f31a739c",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFullFrobeniusStrictFrameOriginalTypeConsumer.lean": {
+          "sha256": "a8929b5c49573f414b16c401d3907dd074ae1072844f3de988e39ddb75e6e0dc",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFullFrobeniusStrictFrame.json",
+          "sha256": "32c5a9c74951c0a9bb0b36f8eadbc6647cace951bb4cf91f3485ab76724dd04d",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFullFrobeniusStrictFrame.log",
+              "sha256": "f32a5ae7169de0bd43e4a9f79aab3e9ea79aa5db7cd43394044881c836eb8b1e",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFullFrobeniusStrictFrame.lean",
+              "sha256": "e8ccfadbc6c1c1a809223686efd014c703b61824e9d9a7ccdf2cecf18c164805",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFullFrobeniusStrictFrame.olean",
+              "sha256": "30cb0a917e1d9451fbd6b960223e57aa823822b0a65101521ea372f4c3436760",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittFullKernelFrame.olean",
+              "sha256": "66489e7e273913713c985d48163f32a5035a47130096a72cedcf28ec57ea0920",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-full-frobenius-strict-frame-independent-20261105T100949Z.json",
+          "sha256": "2138ef13b6f713259efc76a859ca0f35f1146db34d796a5b4ca6d78f14242148",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-full-frobenius-strict-frame-independent-20261105T100949Z.log",
+              "sha256": "8c63d30a9d7a98c26c566ee15b8560db5d41f19d9e37c2d38a38fac1bcdbceed",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFullFrobeniusStrictFrameIndependent.lean",
+              "sha256": "bf43435ec390980fab9a48f30c5682c6b5494d2f84d7b175e8d31942f31a739c",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-full-frobenius-strict-frame-original-type-consumer-20261105T100952Z.json",
+          "sha256": "e2c4d67ed063364fe3640a567acbd74614ed02521b0e4e252f69afba380eb08d",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/witt-charp-full-frobenius-strict-frame-original-type-consumer-20261105T100952Z.log",
+              "sha256": "c2d819c2bfc90cd6eac28a2927b96479a25eccf2eb78bae40ad092c5c536b135",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFullFrobeniusStrictFrameOriginalTypeConsumer.lean",
+              "sha256": "a8929b5c49573f414b16c401d3907dd074ae1072844f3de988e39ddb75e6e0dc",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "context_audit": {
+    "variables_identical": true,
+    "universe_identical": true,
+    "CharP_retained_in_every_declaration": true,
+    "literal_kernel_subtype_and_coe_preserved": true
+  },
+  "mathematical_audit": {
+    "kernel_preservation": "For prime p and characteristic-p CommRing A, full Witt Frobenius preserves I=ker(constantCoeff), using head(Fz)=head(z)^p and head(z)=0. No perfectness assumption on A.",
+    "map": "Defines actual subtype function I\u2192I with underlying full Frobenius and literal coe readback. Exported declaration is a function, not an additional bundled linear or semilinear structure.",
+    "divided_compatibility": "Proves dividedFrobenius(F_I(z))=F(dividedFrobenius(z)). Applies injectivity of Witt Verschiebung, inverse-V readback and V/F commutation identities. No cancellation or inversion of p.",
+    "scope_limits": [
+      "Strict-frame coefficient compatibilities only, not a newly bundled frame or base-change equivalence theorem",
+      "No Frobenius flatness, surjectivity or invertibility",
+      "No optional V-nilpotence inferred from CharP or residue bounds",
+      "No hats removal, mixed-characteristic or geometric conclusion"
+    ],
+    "verification": "Four exact original types/contexts with one universe each, standard axioms and three current named/probe/consumer source/log/binary/artifact/dependency chains verified read-only. No duplicate compiler invocation or source edits."
+  }
+}

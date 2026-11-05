@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeOperators
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginal_exists_frobeniusBaseChangeOperators
+#print axioms VasiuICM.wittCharPOriginal_exists_frobeniusBaseChangeOperators

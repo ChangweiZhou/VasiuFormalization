@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPFullCoefficientWindowFunctor
+set_option pp.universes true
+#check @VasiuICM.wittCharPFullCoefficientWindowMap
+#print axioms VasiuICM.wittCharPFullCoefficientWindowMap
+#check @VasiuICM.wittCharPFullCoefficientWindowFunctor
+#print axioms VasiuICM.wittCharPFullCoefficientWindowFunctor
+#check @VasiuICM.wittCharPFullCoefficientWindowFunctor_map_linear
+#print axioms VasiuICM.wittCharPFullCoefficientWindowFunctor_map_linear

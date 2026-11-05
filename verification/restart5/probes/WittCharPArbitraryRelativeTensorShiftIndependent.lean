@@ -1,0 +1,10 @@
+import RequestProject.Reuse.WittCharPArbitraryRelativeTensorShift
+set_option pp.universes true
+#check @VasiuICM.wittCharPArbitraryRelativeTensorShift
+#print axioms VasiuICM.wittCharPArbitraryRelativeTensorShift
+#check @VasiuICM.wittCharPArbitraryRelativeTensorShift_tmul
+#print axioms VasiuICM.wittCharPArbitraryRelativeTensorShift_tmul
+#check @VasiuICM.wittCharPArbitraryRelativeTensorShift_locally_nilpotent
+#print axioms VasiuICM.wittCharPArbitraryRelativeTensorShift_locally_nilpotent
+#check @VasiuICM.wittCharPArbitraryRelativeTensorShift_correction_bijective
+#print axioms VasiuICM.wittCharPArbitraryRelativeTensorShift_correction_bijective

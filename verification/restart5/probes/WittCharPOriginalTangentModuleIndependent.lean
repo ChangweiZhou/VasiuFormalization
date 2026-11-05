@@ -1,0 +1,20 @@
+import RequestProject.Reuse.WittCharPOriginalTangentModule
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalTangentModule
+#print axioms VasiuICM.wittCharPOriginalTangentModule
+#check @VasiuICM.wittCharPOriginalTangentModule_smul
+#print axioms VasiuICM.wittCharPOriginalTangentModule_smul
+#check @VasiuICM.wittCharPOriginalTangentTower
+#print axioms VasiuICM.wittCharPOriginalTangentTower
+#check @VasiuICM.wittCharPOriginalTangentQuotientEquiv
+#print axioms VasiuICM.wittCharPOriginalTangentQuotientEquiv
+#check @VasiuICM.wittCharPOriginalTangentQuotient_projective
+#print axioms VasiuICM.wittCharPOriginalTangentQuotient_projective
+#check @VasiuICM.wittCharPOriginalTangentBaseChangeEquiv
+#print axioms VasiuICM.wittCharPOriginalTangentBaseChangeEquiv
+#check @VasiuICM.wittCharPOriginalTangentBaseChangeEquiv_tmul
+#print axioms VasiuICM.wittCharPOriginalTangentBaseChangeEquiv_tmul
+#check @VasiuICM.wittCharPOriginalTangent_finite
+#print axioms VasiuICM.wittCharPOriginalTangent_finite
+#check @VasiuICM.wittCharPOriginalTangent_projective
+#print axioms VasiuICM.wittCharPOriginalTangent_projective

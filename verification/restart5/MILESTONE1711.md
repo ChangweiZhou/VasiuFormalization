@@ -1,0 +1,3 @@
+# M1711 — Actual square-zero kernel gluing
+
+The actual canonical reduction kernel equals the finite-support relative tensor image. The square-zero relative fixed-point criterion is derived from actual differential injectivity and canonical kernel comparison. Actual canonical operator squares and composition give fixed-point gluing without Hodge surjectivity. Quotienting a nilpotent kernel power produces a square-zero first kernel, a lower-exponent remaining kernel, and actual compatible characteristic-p residue test data. Nineteen declarations, eighteen gates and independent review pass. General nilpotent induction is separate. Private beyond M1686.

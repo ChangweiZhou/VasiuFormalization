@@ -1,0 +1,116 @@
+import took 1.58s
+typeclass inference of CoeFun took 118ms
+typeclass inference of Module took 144ms
+tactic execution of Lean.Parser.Tactic.refine took 177ms
+tactic execution of Lean.Parser.Tactic.refine took 194ms
+tactic execution of Lean.Parser.Tactic.refine took 204ms
+tactic execution of Lean.Parser.Tactic.refine took 206ms
+tactic execution of Lean.Parser.Tactic.refine took 225ms
+tactic execution of Lean.Parser.Tactic.refine took 215ms
+tactic execution of Lean.Parser.Tactic.refine took 212ms
+typeclass inference of Module took 113ms
+tactic execution of Lean.Parser.Tactic.refine took 116ms
+tactic execution of Lean.Parser.Tactic.refine took 133ms
+tactic execution of Lean.Parser.Tactic.refine took 132ms
+tactic execution of Lean.Parser.Tactic.refine took 136ms
+tactic execution of Lean.Parser.Tactic.refine took 159ms
+tactic execution of Lean.Parser.Tactic.refine took 137ms
+tactic execution of Lean.Parser.Tactic.refine took 127ms
+tactic execution of Lean.Parser.Tactic.refine took 146ms
+tactic execution of Lean.Parser.Tactic.refine took 235ms
+typeclass inference of Module took 153ms
+tactic execution of Lean.Parser.Tactic.refine took 274ms
+tactic execution of Lean.Parser.Tactic.exact took 1.19s
+type checking took 1.05s
+elaboration took 1.04s
+VasiuICM.wittCharPUnitizationKernelTensor_normal_inclusion.{u_1, u_2, u_3, u_4, u_5, u_6,
+  u_7} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (Y : Type u_4) [inst_10 : NonUnitalCommRing.{u_4} Y] [inst_11 : Module.{u_1, u_4} A Y]
+  [inst_12 : IsScalarTower.{u_1, u_4, u_4} A Y Y] [inst_13 : SMulCommClass.{u_1, u_4, u_4} A Y Y] (e : Nat)
+  (he :
+    Eq.{max (u_1 + 1) (u_4 + 1)}
+      (HPow.hPow.{max u_1 u_4, 0, max u_1 u_4}
+        (RingHom.ker.{max u_1 u_4, u_1, max u_1 u_4} (VasiuNilpotentSplitTest.augmentation.{u_1, u_4} A Y)) e)
+      Bot.bot.{max u_1 u_4})
+  (φ : NonUnitalAlgHom.{u_1, u_1, u_3, u_4} (MonoidHom.id.{u_1} A) X Y) (P : Type u_5) [inst_14 : AddCommGroup.{u_5} P]
+  [inst_15 : Module.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [Module.Finite.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [Module.Projective.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_5}
+      (HSMul.hSMul.{u_1, u_5, u_5}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_5})
+      Q)
+  (D : LinearMap.{u_1, u_1, u_5, u_5} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P)
+  (F : LinearMap.{u_1, u_1, u_5, u_5} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P P),
+  (∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))) (v : P)
+      (q : ↥Q),
+      Eq.{u_5 + 1} (↑q) (HSMul.hSMul.{u_1, u_5, u_5} (↑a) v) →
+        Eq.{u_5 + 1} (D q)
+          (HSMul.hSMul.{u_1, u_5, u_5} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F v))) →
+    Eq.{u_5 + 1}
+        (Submodule.span.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+          (Set.rang.olean serialization took 407ms
+e.{u_5, u_5 + 1} ⇑D))
+        Top.top.{u_5} →
+      ∀ (i : Type u_6) (j : Type u_7) [inst_18 : Fintype.{u_6} i] [inst_19 : Fintype.{u_7} j]
+        (e0 :
+          LinearEquiv.{u_1, u_1, max (max u_1 u_7) u_1 u_6, u_5}
+            (RingHom.id.{u_1} ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+            (Prod.{max u_1 u_6, max u_1 u_7} (i → ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+              (j → ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)))
+            P),
+        Module.Projective.{u_1, u_5}
+            (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+              (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+            (HasQuotient.Quotient.{u_5, u_5} P Q) →
+          ∀
+            (z :
+              TensorProduct.{u_1, max u_1 u_3, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                (↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p
+                    (Unitization.{u_1, u_3} A ↥(VasiuNilpotentSplitTest.kernelAlgebra.{u_1, u_3, u_4} A X Y φ))
+                    (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+                      (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A ⋯))))
+                P),
+            Eq.{max (max (u_1 + 1) (u_5 + 1)) (u_3 + 1)}
+              ((VasiuICM.wittCharPUnitizationKernelTargetInclusion.{u_1, u_2, u_3, u_4, u_5} p A k ρ hρ n hn X d hd Y e
+                  he φ P)
+                ((VasiuICM.wittCharPUnitizationKernelTensorEquiv.{u_1, u_2, u_3, u_4, u_5} p A k ρ hρ n hn X d hd Y φ P)
+                  z))
+              ((VasiuICM.wittCharPUnitizationKernelAmbientChange.{u_1, u_2, u_3, u_4, u_5, u_6, u_7} p A k ρ hρ n hn X d
+                  hd Y φ P i j e0)
+                ((VasiuICM.wittCharPUnitizationKernelSourceInclusion.{u_1, u_2, u_3, u_4, u_5} p A k ρ hρ n hn X d hd Y
+                    φ P)
+                  z))
+'VasiuICM.wittCharPUnitizationKernelTensor_normal_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 845ms
+cumulative profiling times:
+	.olean serialization 407ms
+	attribute application 1.88ms
+	elaboration 2.06s
+	fix level params 2.88ms
+	import 1.58s
+	initialization 28.6ms
+	instantiate metavars 27.1ms
+	interpretation 337ms
+	let-to-have transformation 1.12ms
+	linting 13.6ms
+	parsing 28ms
+	process pre-definitions 4.32ms
+	share common exprs 8.17ms
+	tactic execution 4.35s
+	type checking 1.06s
+	typeclass inference 8.82s

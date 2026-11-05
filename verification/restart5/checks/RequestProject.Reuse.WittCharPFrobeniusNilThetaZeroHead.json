@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.WittCharPFrobeniusNilThetaZeroHead",
+  "start_utc": "2026-11-05T11:36:54.669849+00:00",
+  "source_sha256": "ac1711120d9ed74f781cc3b126d5cb2f7c6536ed3df6e0253c9bef6fbcc5dc17",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaZeroHead.olean",
+    "RequestProject/Reuse/WittCharPFrobeniusNilThetaZeroHead.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPFrobeniusNilThetaLinearEquiv": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaLinearEquiv.olean",
+        "bytes": 211368,
+        "sha256": "8dd39e6205810f324e1c4cb2a12e1539eac8cb79771b412550f235dee46ede90"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T11:37:01.191822+00:00",
+  "log_sha256": "6d5d7a40471830ba7e00701442ea7e7bd271fe0357212b51226d857bc6d97e22",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaZeroHead.olean",
+      "bytes": 185136,
+      "sha256": "a0fe34fcdd8e53e6f8fde922abfa1961470e228f780923e3e570434faca12341"
+    }
+  ]
+}

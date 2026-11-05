@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPUnitizationChosenKernelSequence
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationChosenKernelMap_injective
+#print axioms VasiuICM.wittCharPUnitizationChosenKernelMap_injective
+#check @VasiuICM.wittCharPUnitizationChosenKernelMap_range_kernel
+#print axioms VasiuICM.wittCharPUnitizationChosenKernelMap_range_kernel
+#check @VasiuICM.wittCharPUnitizationChosenKernelMap_surjective
+#print axioms VasiuICM.wittCharPUnitizationChosenKernelMap_surjective

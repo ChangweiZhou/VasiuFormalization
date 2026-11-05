@@ -1,0 +1,127 @@
+import took 1.2s
+VasiuICM.normalCoefficientTensorEquiv.{u_1, u_2, u_3, u_4,
+  u_5} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (C : Type u_2) →
+      [inst_1 : AddCommGroup.{u_2} C] →
+        [inst_2 : Module.{u_1, u_2} R C] →
+          (l : Type u_3) →
+            (t : Type u_4) →
+              [Fintype.{u_3} l] →
+                [Fintype.{u_4} t] →
+                  (P : Type u_5) →
+                    [inst_5 : AddCommGroup.{u_5} P] →
+                      [inst_6 : Module.{u_1, u_5} R P] →
+                        LinearEquiv.{u_1, u_1, max (max u_1 u_4) u_3 u_1, u_5} (RingHom.id.{u_1} R)
+                            (Prod.{max u_3 u_1, max u_1 u_4} (l → R) (t → R)) P →
+                          LinearEquiv.{u_1, u_1, max u_5 u_2, max (max u_2 u_4) u_2 u_3} (RingHom.id.{u_1} R)
+                            (TensorProduct.{u_1, u_2, u_5} R C P) (Prod.{max u_2 u_3, max u_2 u_4} (l → C) (t → C))
+'VasiuICM.normalCoefficientTensorEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 120ms
+VasiuICM.normalCoefficientTensorEquiv_tmul.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (C : Type u_2) [inst_1 : AddCommGroup.{u_2} C]
+  [inst_2 : Module.{u_1, u_2} R C] (l : Type u_3) (t : Type u_4) [inst_3 : Fintype.{u_3} l] [inst_4 : Fintype.{u_4} t]
+  (P : Type u_5) [inst_5 : AddCommGroup.{u_5} P] [inst_6 : Module.{u_1, u_5} R P]
+  (e :
+    LinearEquiv.{u_1, u_1, max (max u_1 u_4) u_3 u_1, u_5} (RingHom.id.{u_1} R)
+      (Prod.{max u_3 u_1, max u_1 u_4} (l → R) (t → R)) P)
+  (c : C) (x : P),
+  Eq.{max (max (u_2 + 1) (u_3 + 1)) (u_4 + 1)}
+    ((VasiuICM.normalCoefficientTensorEquiv.{u_1, u_2, u_3, u_4, u_5} R C l t P e)
+      (TensorProduct.tmul.{u_1, u_2, u_5} R c x))
+    (Prod.mk.{max u_2 u_3, max u_2 u_4}
+      (fun a => HSMul.hSMul.{u_1, u_2, u_2} (((LinearEquiv.symm.{u_1, u_1, max (max u_3 u_1) u_4, u_5} e) x).1 a) c)
+      fun b => HSMul.hSMul.{u_1, u_2, u_2} (((LinearEquiv.symm.{u_1, u_1, max (max u_3 u_1) u_4, u_5} e) x).2 b) c)
+'VasiuICM.normalCoefficientTensorEquiv_tmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 118ms
+VasiuICM.idealCoefficientTensorInclusion.{u_1, u_2,
+  u_3} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (P : Type u_3) →
+      [inst_1 : AddCommGroup.{u_3} P] →
+        [inst_2 : Module.{u_1, u_3} R P] →
+          (S : Type u_2) →
+            [inst_3 : CommRing.{u_2} S] →
+              (f : RingHom.{u_1, u_2} R S) →
+                (K : Ideal.{u_2} S) →
+                  LinearMap.{u_1, u_1, max u_3 u_2, max u_3 u_2} (RingHom.id.{u_1} R)
+                    (TensorProduct.{u_1, u_2, u_3} R (↥K) P) (TensorProduct.{u_1, u_2, u_3} R S P)
+'VasiuICM.idealCoefficientTensorInclusion' depends on axioms: [propext, Quot.sound]
+VasiuICM.idealCoefficientTensorInclusion_tmul.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (P : Type u_3) [inst_1 : AddCommGroup.{u_3} P]
+  [inst_2 : Module.{u_1, u_3} R P] (S : Type u_2) [inst_3 : CommRing.{u_2} S] (f : RingHom.{u_1, u_2} R S)
+  (K : Ideal.{u_2} S) (k : ↥K) (x : P),
+  Eq.{max (u_3 + 1) (u_2 + 1)}
+    ((VasiuICM.idealCoefficientTensorInclusion.{u_1, u_2, u_3} R P S f K) (TensorProduct.tmul.{u_1, u_2, u_3} R k x))
+    (TensorProduct.tmul.{u_1, u_2, u_3} R (↑k) x)
+'VasiuICM.idealCoefficientTensorInclusion_tmul' depends on axioms: [propext, Quot.sound]
+VasiuICM.idealCoefficientCoordinatesInclusion.{u_1, u_2, u_3,
+  u_4} : (R : Type u_1) →
+  [inst : CommRing.{u_1} R] →
+    (l : Type u_3) →
+      (t : Type u_4) →
+        (S : Type u_2) →
+          [inst_1 : CommRing.{u_2} S] →
+            (f : RingHom.{u_1, u_2} R S) →
+              (K : Ideal.{u_2} S) →
+                LinearMap.{u_1, u_1, max (max u_2 u_4) u_3 u_2, max (max u_2 u_4) u_3 u_2} (RingHom.id.{u_1} R)
+                  (Prod.{max u_3 u_2, max u_2 u_4} (l → ↥K) (t → ↥K)) (Prod.{max u_3 u_2, max u_2 u_4} (l → S) (t → S))
+'VasiuICM.idealCoefficientCoordinatesInclusion' depends on axioms: [propext, Quot.sound]
+VasiuICM.idealCoefficientTensor_coordinates.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (l : Type u_3) (t : Type u_4) [inst_1 : Fintype.{u_3} l]
+  [inst_2 : Fintype.{u_4} t] (P : Type u_5) [inst_3 : AddCommGroup.{u_5} P] [inst_4 : Module.{u_1, u_5} R P]
+  (e :
+    LinearEquiv.{u_1, u_1, max (max u_1 u_4) u_3 u_1, u_5} (RingHom.id.{u_1} R)
+      (Prod.{max u_3 u_1, max u_1 u_4} (l → R) (t → R)) P)
+  (S : Type u_2) [inst_5 : CommRing.{u_2} S] (f : RingHom.{u_1, u_2} R S) (K : Ideal.{u_2} S)
+  (z : TensorProduct.{u_1, u_2, u_5} R (↥K) P),
+  Eq.{max (max (u_3 + 1) (u_2 + 1)) (u_4 + 1)}
+    ((VasiuICM.normalOriginalSourceBaseChange.{u_1, u_2, u_3, u_4, u_5} R S f l t P e)
+      ((VasiuICM.idealCoefficientTensorInclusion.{u_1, u_2, u_5} R P S f K) z))
+    ((VasiuICM.idealCoefficientCoordinatesInclusion.{u_1, u_2, u_3, u_4} R l t S f K)
+      ((VasiuICM.normalCoefficientTensorEquiv.{u_1, u_2, u_3, u_4, u_5} R (↥K) l t P e) z))
+'VasiuICM.idealCoefficientTensor_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 169ms
+VasiuICM.idealCoefficientTensorInclusion_injective.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (l : Type u_3) (t : Type u_4) [Fintype.{u_3} l] [Fintype.{u_4} t]
+  (P : Type u_5) [inst_3 : AddCommGroup.{u_5} P] [inst_4 : Module.{u_1, u_5} R P]
+  (e :
+    LinearEquiv.{u_1, u_1, max (max u_1 u_4) u_3 u_1, u_5} (RingHom.id.{u_1} R)
+      (Prod.{max u_3 u_1, max u_1 u_4} (l → R) (t → R)) P)
+  (S : Type u_2) [inst_5 : CommRing.{u_2} S] (f : RingHom.{u_1, u_2} R S) (K : Ideal.{u_2} S),
+  Function.Injective.{max (u_5 + 1) (u_2 + 1), max (u_5 + 1) (u_2 + 1)}
+    ⇑(VasiuICM.idealCoefficientTensorInclusion.{u_1, u_2, u_5} R P S f K)
+'VasiuICM.idealCoefficientTensorInclusion_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 182ms
+VasiuICM.idealCoefficientTensor_hodge_mem.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (l : Type u_3) (t : Type u_4) [inst_1 : Fintype.{u_3} l]
+  [inst_2 : Fintype.{u_4} t] (P : Type u_5) [inst_3 : AddCommGroup.{u_5} P] [inst_4 : Module.{u_1, u_5} R P]
+  (e :
+    LinearEquiv.{u_1, u_1, max (max u_1 u_4) u_3 u_1, u_5} (RingHom.id.{u_1} R)
+      (Prod.{max u_3 u_1, max u_1 u_4} (l → R) (t → R)) P)
+  (S : Type u_2) [inst_5 : CommRing.{u_2} S] (f : RingHom.{u_1, u_2} R S) (K : Ideal.{u_2} S) (I : Ideal.{u_1} R)
+  (J : Ideal.{u_2} S) (Q : Submodule.{u_1, u_5} R P),
+  Eq.{max (max (u_3 + 1) (u_1 + 1)) (u_4 + 1)} (Submodule.comap.{u_1, u_1, max (max u_3 u_1) u_4, u_5} (↑e) Q)
+      (LinearMap.range.{u_1, u_1, max (max u_3 u_1) u_4, max (max u_3 u_1) u_4}
+        (VasiuICM.idealNormalInclusion.{u_1, u_3, u_4} R I l t)) →
+    LE.le.{u_1} I (Ideal.comap.{u_1, u_2, max u_1 u_2} f J) →
+      ∀ (z : TensorProduct.{u_1, u_2, u_5} R (↥K) P),
+        Iff
+          (Membership.mem.{max u_5 u_2, max u_5 u_2}
+            (LinearMap.range.{u_2, u_2, max u_5 u_2, max u_5 u_2}
+                (VasiuICM.ringHomTensorMap.{u_1, u_2, u_5, u_5} R S f (↥Q) P (Submodule.subtype.{u_1, u_5} Q)) ⊔
+              HSMul.hSMul.{u_2, max u_5 u_2, max u_5 u_2} J Top.top.{max u_5 u_2})
+            ((VasiuICM.idealCoefficientTensorInclusion.{u_1, u_2, u_5} R P S f K) z))
+          (∀ (b : t),
+            Membership.mem.{u_2, u_2} J
+              ↑(((VasiuICM.normalCoefficientTensorEquiv.{u_1, u_2, u_3, u_4, u_5} R (↥K) l t P e) z).2 b))
+'VasiuICM.idealCoefficientTensor_hodge_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 190ms
+cumulative profiling times:
+	elaboration 853ms
+	import 1.2s
+	initialization 28.8ms
+	interpretation 153ms
+	linting 2.05ms
+	parsing 0.682ms
+	typeclass inference 0.889ms

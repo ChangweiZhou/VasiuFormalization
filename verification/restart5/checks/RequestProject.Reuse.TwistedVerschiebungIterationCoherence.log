@@ -1,0 +1,47 @@
+import took 1.3s
+VasiuICM.ringHomTensorFlatten_identity_outer.{u_1,
+  u_2} : ∀ (W : Type u_1) [inst : CommRing.{u_1} W] (σ : RingHom.{u_1, u_1} W W) (P : Type u_2)
+  [inst_1 : AddCommGroup.{u_2} P] [inst_2 : Module.{u_1, u_2} W P]
+  (z : VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} W W σ P),
+  Eq.{max (u_2 + 1) (u_1 + 1)}
+    ((VasiuICM.ringHomTensorFlatten.{u_1, u_1, u_1, u_2} W W W σ (RingHom.id.{u_1} W) P)
+      ((VasiuICM.ringHomTensorIdentityUnit.{u_1, max u_2 u_1} W (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} W W σ P))
+        z))
+    z
+'VasiuICM.ringHomTensorFlatten_identity_outer' depends on axioms: [propext, Quot.sound]
+VasiuICM.twistedVerschiebungIterate_one.{u_1,
+  u_2} : ∀ (W : Type u_1) [inst : CommRing.{u_1} W] (σ : RingHom.{u_1, u_1} W W) (P : Type u_2)
+  [inst_1 : AddCommGroup.{u_2} P] [inst_2 : Module.{u_1, u_2} W P]
+  (V :
+    LinearMap.{u_1, u_1, u_2, max u_2 u_1} (RingHom.id.{u_1} W) P
+      (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} W W σ P)),
+  Eq.{max (u_2 + 1) (u_1 + 1)} (VasiuICM.twistedVerschiebungIterate.{u_1, u_2} W σ P V 1) V
+'VasiuICM.twistedVerschiebungIterate_one' depends on axioms: [propext, Quot.sound]
+VasiuICM.twistedVerschiebungIterate_two.{u_1,
+  u_2} : ∀ (W : Type u_1) [inst : CommRing.{u_1} W] (σ : RingHom.{u_1, u_1} W W) (P : Type u_2)
+  [inst_1 : AddCommGroup.{u_2} P] [inst_2 : Module.{u_1, u_2} W P]
+  (V :
+    LinearMap.{u_1, u_1, u_2, max u_2 u_1} (RingHom.id.{u_1} W) P
+      (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} W W σ P)),
+  Eq.{max (u_2 + 1) (u_1 + 1)} (VasiuICM.twistedVerschiebungIterate.{u_1, u_2} W σ P V 2)
+    (VasiuICM.twistedVerschiebungSecond.{u_1, u_2} W σ P V)
+'VasiuICM.twistedVerschiebungIterate_two' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 52.6ms
+	attribute application 0.0258ms
+	congr simp thm 0.544ms
+	elaboration 214ms
+	fix level params 0.551ms
+	import 1.3s
+	initialization 29.5ms
+	instantiate metavars 1.86ms
+	interpretation 177ms
+	let-to-have transformation 0.0376ms
+	linting 3.52ms
+	parsing 3.44ms
+	process pre-definitions 0.991ms
+	share common exprs 1.01ms
+	simp 3.29ms
+	tactic execution 258ms
+	type checking 68.3ms
+	typeclass inference 119ms

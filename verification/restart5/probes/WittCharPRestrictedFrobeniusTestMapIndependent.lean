@@ -1,0 +1,10 @@
+import RequestProject.Reuse.WittCharPRestrictedFrobeniusTestMap
+set_option pp.universes true
+#check @VasiuICM.wittCharPFrobenius_residue_square
+#print axioms VasiuICM.wittCharPFrobenius_residue_square
+#check @VasiuICM.wittCharPRestrictedMap_frobenius_eq
+#print axioms VasiuICM.wittCharPRestrictedMap_frobenius_eq
+#check @VasiuICM.wittCharPRestrictedFrobeniusIdealMap_coe
+#print axioms VasiuICM.wittCharPRestrictedFrobeniusIdealMap_coe
+#check @VasiuICM.wittCharPRestrictedFrobenius_divided
+#print axioms VasiuICM.wittCharPRestrictedFrobenius_divided

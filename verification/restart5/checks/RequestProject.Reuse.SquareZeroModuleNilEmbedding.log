@@ -1,0 +1,49 @@
+import took 1.21s
+VasiuICM.squareZeroModuleNilObject.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (M : Type u_2) →
+      [inst_1 : AddCommGroup.{u_2} M] → [Module.{u_1, u_2} A M] → VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A
+'VasiuICM.squareZeroModuleNilObject' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.squareZeroModuleNilFunctor.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    CategoryTheory.Functor.{u_2, u_2, max (u_2 + 1) u_1, max u_1 (u_2 + 1)} (ModuleCat.{u_2, u_1} A)
+      (VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A)
+'VasiuICM.squareZeroModuleNilFunctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.squareZeroModuleNilFunctor_obj.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (M : ModuleCat.{u_2, u_1} A),
+  Eq.{max (u_1 + 1) (u_2 + 2)}
+    (Functor.obj.{u_2, u_2, max u_1 (u_2 + 1), max u_1 (u_2 + 1)} (VasiuICM.squareZeroModuleNilFunctor.{u_1, u_2} A) M)
+    (VasiuICM.squareZeroModuleNilObject.{u_1, u_2} A ↑M)
+'VasiuICM.squareZeroModuleNilFunctor_obj' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.squareZeroModuleNilFunctor_map_apply.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (M N : ModuleCat.{u_2, u_1} A)
+  (f : Quiver.Hom.{u_2, max u_1 (u_2 + 1)} M N) (x : ↑M),
+  Eq.{u_2 + 1}
+    ((ConcreteCategory.hom.{u_2, u_2, max u_1 (u_2 + 1), u_2}
+        (CategoryTheory.Functor.map.{u_2, u_2, max u_1 (u_2 + 1), max u_1 (u_2 + 1)}
+          (VasiuICM.squareZeroModuleNilFunctor.{u_1, u_2} A) f))
+      x)
+    ((ModuleCat.Hom.hom.{u_2, u_1} f) x)
+'VasiuICM.squareZeroModuleNilFunctor_map_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 55.4ms
+	attribute application 0.0295ms
+	compilation (IR) 1.49ms
+	compilation (LCNF base) 3.26ms
+	compilation (LCNF mono) 0.875ms
+	elaboration 205ms
+	fix level params 0.173ms
+	import 1.21s
+	initialization 38.6ms
+	instantiate metavars 0.0286ms
+	interpretation 153ms
+	let-to-have transformation 0.0428ms
+	linting 4.39ms
+	parsing 1.57ms
+	process pre-definitions 6.38ms
+	share common exprs 0.303ms
+	tactic execution 51.9ms
+	type checking 34.4ms
+	typeclass inference 45ms

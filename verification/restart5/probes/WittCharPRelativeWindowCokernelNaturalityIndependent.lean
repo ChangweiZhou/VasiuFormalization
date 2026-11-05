@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPRelativeWindowCokernelNaturality
+set_option pp.universes true
+#check @VasiuICM.wittCharPRelativeWindowCokernelMap_natural
+#print axioms VasiuICM.wittCharPRelativeWindowCokernelMap_natural

@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCharPRelativeNestedHodge",
+  "start_utc": "2026-11-05T03:25:41.491730+00:00",
+  "source_sha256": "073349f33d623c7c8a1d58a9331000c0d18e55759cabddae5784faa2eb05afbd",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRelativeNestedHodge.olean",
+    "RequestProject/Reuse/WittCharPRelativeNestedHodge.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPRestrictedDividedFrobenius": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedDividedFrobenius.olean",
+        "bytes": 661080,
+        "sha256": "428371c0761416daec627bb4cb03fabae86f929904cb52735b95d93144448980"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPRelativeNestedInclusion": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRelativeNestedInclusion.olean",
+        "bytes": 358672,
+        "sha256": "41f475868790e081154880f2972a977db76919174c9fc7340a20b154f119986b"
+      }
+    ],
+    "RequestProject.Reuse.RingHomTensorRelativeHodge": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomTensorRelativeHodge.olean",
+        "bytes": 192472,
+        "sha256": "d9daf9364d65ce6df587826ed5501011e928e4bf835b44ca9f043023b272f990"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T03:25:51.007609+00:00",
+  "log_sha256": "e7c8df7bc182faa835a27c6c0414803040a9da7b45f892e8af33a50bdc134b9a",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRelativeNestedHodge.olean",
+      "bytes": 769408,
+      "sha256": "2664d543591ebfb9b450d7bb247a08e6a89e24f0b5c5f5d67f017c4f24da02b4"
+    }
+  ]
+}

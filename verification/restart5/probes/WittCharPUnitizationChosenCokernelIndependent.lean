@@ -1,0 +1,14 @@
+import RequestProject.Reuse.WittCharPUnitizationChosenCokernel
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationChosenCokernel
+#print axioms VasiuICM.wittCharPUnitizationChosenCokernel
+#check @VasiuICM.wittCharPUnitizationChosenCokernelMk
+#print axioms VasiuICM.wittCharPUnitizationChosenCokernelMk
+#check @VasiuICM.wittCharPUnitizationChosenCokernelMap
+#print axioms VasiuICM.wittCharPUnitizationChosenCokernelMap
+#check @VasiuICM.wittCharPUnitizationChosenCokernelMap_mk
+#print axioms VasiuICM.wittCharPUnitizationChosenCokernelMap_mk
+#check @VasiuICM.wittCharPUnitizationChosenCokernelMap_id
+#print axioms VasiuICM.wittCharPUnitizationChosenCokernelMap_id
+#check @VasiuICM.wittCharPUnitizationChosenCokernelMap_comp
+#print axioms VasiuICM.wittCharPUnitizationChosenCokernelMap_comp

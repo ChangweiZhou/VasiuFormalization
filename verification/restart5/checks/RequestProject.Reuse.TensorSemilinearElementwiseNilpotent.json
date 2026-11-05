@@ -1,0 +1,100 @@
+{
+  "module": "RequestProject.Reuse.TensorSemilinearElementwiseNilpotent",
+  "start_utc": "2026-11-05T01:45:57.755568+00:00",
+  "source_sha256": "154eea39e4266e8f25d6e6706a6714019e3d54954a5a7c490e5e24ae03bb91ea",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TensorSemilinearElementwiseNilpotent.olean",
+    "RequestProject/Reuse/TensorSemilinearElementwiseNilpotent.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.LinearAlgebra.TensorProduct.Map": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ilean",
+        "bytes": 74048,
+        "sha256": "54e793451d295778321e4cbc7564ea44a81211d0e286e87a5145f8288a9f04b8"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ilean.hash",
+        "bytes": 16,
+        "sha256": "f70ce7c4f8a35d0d9632764bc46c81fcfb078b0f05f01b280c06594e8ee3b65d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ir",
+        "bytes": 48736,
+        "sha256": "e6d157bb4722f625e373cd2257902fdf205776b7c1085d07d590002b55aa6268"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.ir.hash",
+        "bytes": 16,
+        "sha256": "56575fd682f72abc1cbbf9bd4989b46605edadd6b3ee7d6335cdf48c7911f34e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean",
+        "bytes": 1237080,
+        "sha256": "1499d576fcfcef5140fcb4e7e02237d1055e33c88129396ae633307531abbb6c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.hash",
+        "bytes": 16,
+        "sha256": "4fb978c7252d5dbf791865c539ffb88f7fffb6b36b4084119a4d0c9f844e1291"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.private",
+        "bytes": 841368,
+        "sha256": "e44b4043c2846e912a731e6ccc099e50c46bd2784e9e7a199eb52de4250d13ad"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.private.hash",
+        "bytes": 16,
+        "sha256": "62890dbfa5b1a795fbc2277c179fd2f1fc742ee3e3544276719ac74bb49574c1"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.server",
+        "bytes": 38792,
+        "sha256": "552cd72b276877398a4c2655be3a34c00dc77e0666e01938e1669ebafbb14903"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.olean.server.hash",
+        "bytes": 16,
+        "sha256": "2abdfc510cebf3e70c0e5e78b474c70469e9c3730966719b87de60c2d9e38e41"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/TensorProduct/Map.trace",
+        "bytes": 247,
+        "sha256": "89b3cddc05839ca374478b2b1a9ec438c3f65b1e000904fc55c3806caf7f4903"
+      }
+    ],
+    "RequestProject.Reuse.ElementwiseNilpotentCorrection": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/ElementwiseNilpotentCorrection.olean",
+        "bytes": 121392,
+        "sha256": "6c1fd8221b12946fe0d4738a8f9e0677b584ab238c3f5f4c96f230fff857312d"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T01:45:59.314305+00:00",
+  "log_sha256": "b3486bb4c810b57d3c9a55f45d4276a891962dc333ab617b916e9592ee89735b",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/TensorSemilinearElementwiseNilpotent.olean",
+      "bytes": 190320,
+      "sha256": "8707c0a5916bfee675a648287e60bcc5959317d06c634d6f947ac8c5063c3fe1"
+    }
+  ]
+}

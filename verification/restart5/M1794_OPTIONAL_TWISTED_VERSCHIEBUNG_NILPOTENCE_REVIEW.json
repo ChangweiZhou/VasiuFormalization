@@ -1,0 +1,293 @@
+{
+  "review": "M1794 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T10:09:41.504187+00:00",
+  "verdict": "PASS for optional outer-ideal dependent Verschiebung nilpotence predicate and elementary criteria",
+  "method": "Read-only 5 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "TwistedVerschiebungOptionalNilpotence": {
+      "declarations": {
+        "twistedVerschiebungRangeInIdeal": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "twistedVerschiebungOptionalNilpotent": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "twistedVerschiebungRangeInIdeal_succ": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "twistedVerschiebungOptionalNilpotent_iff_positive": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "twistedVerschiebungRangeInIdeal_iff_quotient_zero": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/TwistedVerschiebungOptionalNilpotence.lean": {
+          "sha256": "d83d2e66691cbaad74011e548cbf261c9ef6a6d99d32ed844e09c037c99f2227",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/TwistedVerschiebungOptionalNilpotenceIndependent.lean": {
+          "sha256": "899370eaaf09d7767f5e4f0896e43fc77c1ca1ac588b5c9c536da7df0e975ea1",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/TwistedVerschiebungOptionalNilpotenceOriginalTypeConsumer.lean": {
+          "sha256": "9901fe789536dc9cb4535da8f7912b08797797d80d47a60aa0f0528e3e7d3dd8",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TwistedVerschiebungOptionalNilpotence.json",
+          "sha256": "7f8e5bf3d17fc2af2da6d2ac6148686b9cf880104e1abfc37c48fc31adcc7b50",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TwistedVerschiebungOptionalNilpotence.log",
+              "sha256": "1e117efdf34780673b730fe64cd3daa413f7764f3aeecee12dea19ca84d31e2b",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TwistedVerschiebungOptionalNilpotence.lean",
+              "sha256": "d83d2e66691cbaad74011e548cbf261c9ef6a6d99d32ed844e09c037c99f2227",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungOptionalNilpotence.olean",
+              "sha256": "669612388b352f44d03a3e013e7ddc44d2935f0f2f4dc6067a9a32216bc0b654",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungIteration.olean",
+              "sha256": "d9a8877ecefb98216e1607a2fb9bfc57ec91e3596d1b113fecc828edfd03a245",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ilean",
+              "sha256": "ef22226e78254129933cc7d89f668b800c1930c74ff23020b3d5644545d5af2e",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ilean.hash",
+              "sha256": "d4e138f95ffb4b6783222690ce9ef4f9cfd43f2d69b37076ae6d82066b82476c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ir",
+              "sha256": "ff573a3fa1d05c532001a58a1c6c38436776e4418cd9e4f1b0451018c1dba0d9",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ir.hash",
+              "sha256": "e4dcfb058adedbec8936e23a3cc88e7be42ddf944bdb858abbfd75cc2ac16b07",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean",
+              "sha256": "77ec51ed55777fea4bf3a888dc59f38b73f1bb4fb90283303f25e0aaba3ad3eb",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.hash",
+              "sha256": "8743c43a766ed47efd54b28bfb32b004ee273d69372108f7fa3e692858972123",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.private",
+              "sha256": "5bd874c0e00875d6012b9c8126dd06f3e728ec12e332f59e939e30c9b43a453d",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.private.hash",
+              "sha256": "1844a664e556a8d576d9a36c1c217511493f2f3b0d2f77136218a1f24b4be410",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.server",
+              "sha256": "a3261d34eaebd63f732e3a013384e099f8824ad3ce38c8076a6cf9b2aaedc8a9",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.server.hash",
+              "sha256": "a42ee051bd490688cc3ad6f9b56555a8fd39cc4d7fef52eee9b7e0827512693a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.trace",
+              "sha256": "8c0fd97716f1b4f7eda8ac8ca2aab7b9bce2ccee55449653c91cb3c4fe1d6cc2",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.ilean",
+              "sha256": "53b91dc219444212f75c17787587f94f11135a20ace36898e5e5bcbfad24ed40",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.ilean.hash",
+              "sha256": "b739c3adafdd737c31907a74ddc2c0b7efeb228579d48d9ccef9e6cf8136fb21",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.ir",
+              "sha256": "4302232d76de3c0215fd5040b3645d9d5c87ca823a7d171ddb21421dc9db4af0",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.ir.hash",
+              "sha256": "4abeca10b2d27fcd682eb3336d2af472422d8c9c76569821daf133c1a43e5a9a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.olean",
+              "sha256": "2f5304000ca9b902c772937be81441cb34a9ab802654699bf18b2c1d4e3b7ee4",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.olean.hash",
+              "sha256": "0aede98ce1fe056da10dd928234b73da428f98732001169c67fce183ef24da9d",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.olean.private",
+              "sha256": "d8ec9bbffd9bdc55dbb4a7ed823bcc193bd90170f13a2c1a1ed3053360829837",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.olean.private.hash",
+              "sha256": "d716a23cb97b55dd41075f22c070158294106bbfc8fdb44fd8d09144a2a0c53c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.olean.server",
+              "sha256": "0bc8a8f5e5557f4496a4e24d95200be9cbfed75ec592eb1dc90b2076003648d9",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.olean.server.hash",
+              "sha256": "cc8c5cd01ead298b96338c303e73274b950e25412862ecc5ff40148eae0ee57c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Quotient/Defs.trace",
+              "sha256": "c6d9cb2f3868157d4a5d08e835ceaa10e6542c3b85b53d7e9811f2654547416c",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-optional-independent-20261105T100910Z.json",
+          "sha256": "277b4dd394582c3ed185ef716e90b04d2ef8b3e73ce5530d4f94e6c8d44325e4",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-optional-independent-20261105T100910Z.log",
+              "sha256": "89d203d7b73d8d7b21f49ee87076549fcfe3ba773cd3df70e4cda93a62edc1a2",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TwistedVerschiebungOptionalNilpotenceIndependent.lean",
+              "sha256": "899370eaaf09d7767f5e4f0896e43fc77c1ca1ac588b5c9c536da7df0e975ea1",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-optional-consumer-20261105T100912Z.json",
+          "sha256": "431a6c7e17822ae3faf21fb10bc80ccc2b186b4c32995bf72dcfd7c4f64b8934",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-optional-consumer-20261105T100912Z.log",
+              "sha256": "2d8ca77cccfc58646a6ffee43c2950023eec676f79bbc969e61f385ae739af94",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TwistedVerschiebungOptionalNilpotenceOriginalTypeConsumer.lean",
+              "sha256": "9901fe789536dc9cb4535da8f7912b08797797d80d47a60aa0f0528e3e7d3dd8",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "context_audit": {
+    "variables_identical": true,
+    "universes_identical": true,
+    "complete_native_tensor_and_quotient_types_preserved": true
+  },
+  "mathematical_audit": {
+    "predicate": "For arbitrary W/sigma/P and ideal J, RangeInIdeal(J,n,V) is literal range of dependent Iterate(V,n) contained in J\u2022top in its native OUTER W-action. OptionalNilpotent is existence of such n; it is a definition, not a theorem asserting it for any V.",
+    "successor": "If condition holds at n, it holds at n+1 since Step_power(n)(V) is outer-W-linear and maps J\u2022top into J\u2022top. No sigma(J) containment premise needed or smuggled in; this is not coefficient-semilinear transport.",
+    "positive": "Existential n including zero is equivalent to existence of positive n, using successor closure. No claim n=0 condition automatically holds.",
+    "quotient": "At fixed n the range condition is equivalent to actual quotient mkQ composed with Iterate(V,n) being zero as a W-linear map. Current proof explicitly supplies submodule argument to Quotient.mk_eq_zero. No identification with different residue-tensor presentations is claimed.",
+    "scope_limits": [
+      "Optional generic condition only, no automatic nilpotence for actual canonical V",
+      "No implication from base residue nilpotence or nilpotence of J",
+      "No strict-frame, flatness, inverse, hats removal or geometric conclusion"
+    ],
+    "verification": "Five exact full native types/contexts, two universes each, standard axioms and three current named/worker source/log/binary/artifact/dependency chains verified. Failed missing-submodule-argument source retained; no duplicate compiler or proof-source edits."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPUnitizationChosenKernelSequence",
+  "start_utc": "2026-11-05T06:32:32.370586+00:00",
+  "source_sha256": "a692bec38de86b3329781f24dbbc514ac41aa6430e24d4eac86e6bc627cc7d21",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationChosenKernelSequence.olean",
+    "RequestProject/Reuse/WittCharPUnitizationChosenKernelSequence.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPUnitizationChosenKernelFactorization": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationChosenKernelFactorization.olean",
+        "bytes": 595584,
+        "sha256": "9e22bc22f8f7be4478aa70e02af6c052de5bfecc4be6ba8fd6341df6bd82f62f"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPUnitizationKernelCokernelSequence": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationKernelCokernelSequence.olean",
+        "bytes": 1008520,
+        "sha256": "387fbbe731bd81924fe8088ee3947915a8f660a2e6b97deb36a886e5c2167b37"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T06:34:34.487270+00:00",
+  "log_sha256": "1d5f6dc2d60dcc46b98942c18eade10bc04dfcaca1d9ab8f06b97939d390a39a",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationChosenKernelSequence.olean",
+      "bytes": 540936,
+      "sha256": "d2c01b02dcc74939a562012b71d5c2b0877d238e72a55b4ebe3edc134170caf7"
+    }
+  ]
+}

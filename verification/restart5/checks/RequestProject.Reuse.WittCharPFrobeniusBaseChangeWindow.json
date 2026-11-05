@@ -1,0 +1,64 @@
+{
+  "module": "RequestProject.Reuse.WittCharPFrobeniusBaseChangeWindow",
+  "start_utc": "2026-11-05T10:26:36.142516+00:00",
+  "source_sha256": "ef5b5c8733d90e263f63e7341c5fafcc11387dab49162d82afc5b20ca79a9793",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusBaseChangeWindow.olean",
+    "RequestProject/Reuse/WittCharPFrobeniusBaseChangeWindow.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RingHomTensorFiniteProjective": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomTensorFiniteProjective.olean",
+        "bytes": 54560,
+        "sha256": "79531083d9a7f0cb687f1d3d52fb7cf18324ae658a1f183ee5dd1f6bd408057b"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPFullCoefficientWindow": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFullCoefficientWindow.olean",
+        "bytes": 596944,
+        "sha256": "4029680a436e55058df8bce2ba089caf603b627421925b33cfee068c909d2345"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeCanonical": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeCanonical.olean",
+        "bytes": 507352,
+        "sha256": "4b6a7b21ad503907f4127c0afe551ac000147cd28d39aaccfe38f31ac8e1356c"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeQuotient": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFrobeniusBaseChangeQuotient.olean",
+        "bytes": 657392,
+        "sha256": "41797085531528af63bed8ca4363317b3c980f3f336c412ec5ca03743e797c8a"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T10:27:32.002671+00:00",
+  "log_sha256": "ce2efda76de4f076334e2bdf75729e1a7e0f620f6881e08b068290f2b6b8a86f",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusBaseChangeWindow.olean",
+      "bytes": 761544,
+      "sha256": "c3ed8f8437f3afc40e8cc08ec1aba5ea9e446ed231ed9938589bdd3e77ed18fe"
+    }
+  ]
+}

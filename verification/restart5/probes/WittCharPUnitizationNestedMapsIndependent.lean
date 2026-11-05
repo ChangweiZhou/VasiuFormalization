@@ -1,0 +1,10 @@
+import RequestProject.Reuse.WittCharPUnitizationNestedMaps
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationNestedHodgeMap
+#print axioms VasiuICM.wittCharPUnitizationNestedHodgeMap
+#check @VasiuICM.wittCharPUnitizationNestedHodgeMap_coe
+#print axioms VasiuICM.wittCharPUnitizationNestedHodgeMap_coe
+#check @VasiuICM.wittCharPUnitizationNestedDifferential_square
+#print axioms VasiuICM.wittCharPUnitizationNestedDifferential_square
+#check @VasiuICM.wittCharPUnitizationNestedTensor_injective
+#print axioms VasiuICM.wittCharPUnitizationNestedTensor_injective

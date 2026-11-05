@@ -1,0 +1,12 @@
+import RequestProject.Reuse.WittCharPFrobeniusNilThetaLinearEquiv
+set_option pp.universes true
+#check @VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv
+#check @VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_toLinearMap
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_toLinearMap
+#check @VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_toAddEquiv
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_toAddEquiv
+#check @VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_coe
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_coe
+#check @VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_symm_coe
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_symm_coe

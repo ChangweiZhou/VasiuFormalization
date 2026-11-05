@@ -1,0 +1,107 @@
+{
+  "module": "RequestProject.Reuse.WittCharPUnitizationActualScalarAction",
+  "start_utc": "2026-11-05T06:15:42.718418+00:00",
+  "source_sha256": "590bad110270e76f1fa15e1698f512c994892b5fe47ff44bf76c7b08ea4be1f3",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationActualScalarAction.olean",
+    "RequestProject/Reuse/WittCharPUnitizationActualScalarAction.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPUnitizationTangentScalarDescent": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationTangentScalarDescent.olean",
+        "bytes": 807584,
+        "sha256": "ffd9058a0364c492fe4159f1d80d1c5a0dd257a2927b82dcae5ef43209f8e7e3"
+      }
+    ],
+    "RequestProject.Reuse.NilpotentSplitTestSquareZeroScalarTensor": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestSquareZeroScalarTensor.olean",
+        "bytes": 125464,
+        "sha256": "e9a15238ff1cbb5285481d3674254c1ed2eb5d55d00d2d15349a8eda4675458f"
+      }
+    ],
+    "Mathlib.Algebra.Module.TransferInstance": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.ilean",
+        "bytes": 9203,
+        "sha256": "0f6caf4f3ec466e3a6be5e0df04501770538e284963cbd6ea0eab91a28f926c2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.ilean.hash",
+        "bytes": 16,
+        "sha256": "4c840b6456a45b9f1c68bbe2a9586e944eab4293ad92aceb676e9a76069ca8fc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.ir",
+        "bytes": 7312,
+        "sha256": "75b50b99d2570b780a3475b10f3390ecb172ae7a41183f0f13cd44b5e19e2478"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.ir.hash",
+        "bytes": 16,
+        "sha256": "dd37e4a404ca45ad9a16578d15b38a9b731e1d02f14fd1eb20793109de087c7a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.olean",
+        "bytes": 143400,
+        "sha256": "f124903413a520dffc118e57ade6e91312d9f4179c888d04ff10149e4325ef90"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.olean.hash",
+        "bytes": 16,
+        "sha256": "0ee7a85de108c12e425e43f9a66aa94f269290b5abe8f3ee131edad7d073157c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.olean.private",
+        "bytes": 106544,
+        "sha256": "002cfb2b085bd0695a2b054186b959a4645745e8b02a5cdc7ac55b0090125247"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.olean.private.hash",
+        "bytes": 16,
+        "sha256": "a55e09c0ad9a59e7c8ccbd1173d54e4e421f9a576b2ef433fc2cfaa447baab12"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.olean.server",
+        "bytes": 5072,
+        "sha256": "9d0ae3ad983531ad3b983534694adb23ed335c090629cd33a1a9be93cdfcf70b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.olean.server.hash",
+        "bytes": 16,
+        "sha256": "e57f2af9ee9bc6ed3edf67b081311c98843d59d0a22e0151693947f0e65f6b59"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Module/TransferInstance.trace",
+        "bytes": 247,
+        "sha256": "2ced14910f024f83ff13e03551f60dc38afe3a915cc25faa6495c14ab7a86fee"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T06:15:57.665453+00:00",
+  "log_sha256": "b196d5ffb6a7298f454e7a48051cac7ae816bb189148e3632324beb8f963ee4c",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationActualScalarAction.olean",
+      "bytes": 591072,
+      "sha256": "1c421b163e05277efc3a428ee98de2d09ec560ee7d61f7557c09c75005b709be"
+    }
+  ]
+}

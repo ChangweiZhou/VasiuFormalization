@@ -1,0 +1,45 @@
+import took 1.12s
+VasiuICM.residueQuotientMap.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (k : Type u_2) →
+      [inst_1 : CommRing.{u_2} k] →
+        (ρ : RingHom.{u_1, u_2} A k) →
+          (I : Ideal.{u_1} A) →
+            LE.le.{u_1} I (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) →
+              RingHom.{u_1, u_2} (HasQuotient.Quotient.{u_1, u_1} A I) k
+'VasiuICM.residueQuotientMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.residueQuotientMap_mk.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (k : Type u_2) [inst_1 : CommRing.{u_2} k]
+  (ρ : RingHom.{u_1, u_2} A k) (I : Ideal.{u_1} A) (hI : LE.le.{u_1} I (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ)) (a : A),
+  Eq.{u_2 + 1} ((VasiuICM.residueQuotientMap.{u_1, u_2} A k ρ I hI) ((Ideal.Quotient.mk.{u_1} I) a)) (ρ a)
+'VasiuICM.residueQuotientMap_mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.residueQuotientMap_surjective.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (k : Type u_2) [inst_1 : CommRing.{u_2} k]
+  (ρ : RingHom.{u_1, u_2} A k) (I : Ideal.{u_1} A) (hI : LE.le.{u_1} I (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ)),
+  Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ →
+    Function.Surjective.{u_1 + 1, u_2 + 1} ⇑(VasiuICM.residueQuotientMap.{u_1, u_2} A k ρ I hI)
+'VasiuICM.residueQuotientMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.residueQuotientMap_kernel.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (k : Type u_2) [inst_1 : CommRing.{u_2} k]
+  (ρ : RingHom.{u_1, u_2} A k) (I : Ideal.{u_1} A) (hI : LE.le.{u_1} I (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ)),
+  Eq.{u_1 + 1} (RingHom.ker.{u_1, u_2, max u_1 u_2} (VasiuICM.residueQuotientMap.{u_1, u_2} A k ρ I hI))
+    (Ideal.map.{u_1, u_1, u_1} (Ideal.Quotient.mk.{u_1} I) (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ))
+'VasiuICM.residueQuotientMap_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.residueQuotientMap_kernel_pow.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (k : Type u_2) [inst_1 : CommRing.{u_2} k]
+  (ρ : RingHom.{u_1, u_2} A k) (I : Ideal.{u_1} A) (hI : LE.le.{u_1} I (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ))
+  (N : Nat),
+  Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) N) Bot.bot.{u_1} →
+    Eq.{u_1 + 1}
+      (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} (VasiuICM.residueQuotientMap.{u_1, u_2} A k ρ I hI))
+        N)
+      Bot.bot.{u_1}
+'VasiuICM.residueQuotientMap_kernel_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 200ms
+	import 1.12s
+	initialization 37.2ms
+	interpretation 133ms
+	linting 1.5ms
+	parsing 0.559ms

@@ -1,0 +1,132 @@
+{
+  "review": "M1788 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T09:58:09.858821+00:00",
+  "verdict": "PASS for generic native tensor flattening and twisted Verschiebung step naturality",
+  "method": "Read-only 2 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "TwistedVerschiebungStepNaturality": {
+      "declarations": {
+        "ringHomTensorFlatten_map_natural": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "twistedVerschiebungStep_natural": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/TwistedVerschiebungStepNaturality.lean": {
+          "sha256": "aa96e45d7a61ce71f07be5ed8e7d28345ce64bc9488e2106fff9211a134d3c6f",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/TwistedVerschiebungStepNaturalityIndependent.lean": {
+          "sha256": "1a2dc104953980b5005b2c256209dd6b443eead014d1682e184f009cc7ebc243",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/TwistedVerschiebungStepNaturalityOriginalTypeConsumer.lean": {
+          "sha256": "40f595f4e5ba14808bc61825f4c8d2ba5af31f04289070212ff1a52bc3ae482e",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TwistedVerschiebungStepNaturality.json",
+          "sha256": "a30570f1ae1d6d21f208a7a6e25377508428c86b74ac82b75579a90da92e012b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TwistedVerschiebungStepNaturality.log",
+              "sha256": "3c1b93303ded4c11c581f277d02b9d41980ba467ba8a8c5b0b19093320e0d2dd",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TwistedVerschiebungStepNaturality.lean",
+              "sha256": "aa96e45d7a61ce71f07be5ed8e7d28345ce64bc9488e2106fff9211a134d3c6f",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungStepNaturality.olean",
+              "sha256": "14203d53d8a8a7dee0bbab4deaf1ea78ccaaba403555c48c5c38a6b24799fb3c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungStep.olean",
+              "sha256": "6e98f6c86a5d3f96dd261543d3ff21f3925e1ef3f722115f4ac5e76fbbdf4c14",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorSemilinearTargetExt.olean",
+              "sha256": "7c2a975898da76b9f5690b40f255820db237fccddb15b5855a14dbad4ddc1a73",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-verschiebung-step-naturality-independent-20261105T095601Z.json",
+          "sha256": "7b9693cf76f53c334e817bf33f952daa51221fb4c5809bc4a77b00990df8834a",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-verschiebung-step-naturality-independent-20261105T095601Z.log",
+              "sha256": "e1aeaf644769ddf1672a531beb57fb59e515b474538896e274e52bab845c4c9a",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TwistedVerschiebungStepNaturalityIndependent.lean",
+              "sha256": "1a2dc104953980b5005b2c256209dd6b443eead014d1682e184f009cc7ebc243",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-verschiebung-step-naturality-original-type-consumer-20261105T095602Z.json",
+          "sha256": "d11885c12a2091b3ba0dca107a3ff82792ae3a8c16fdffe2d8202ab53547541c",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/twisted-verschiebung-step-naturality-original-type-consumer-20261105T095602Z.log",
+              "sha256": "3fc8bd05f01bb0a007e1aa911fd306db13d58e436579afc2184cfbcefb215c5b",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TwistedVerschiebungStepNaturalityOriginalTypeConsumer.lean",
+              "sha256": "40f595f4e5ba14808bc61825f4c8d2ba5af31f04289070212ff1a52bc3ae482e",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "context_audit": {
+    "variables_identical": true,
+    "universes_identical": true,
+    "all_inner_outer_nested_composite_native_actions_in_exact_consumers": true
+  },
+  "mathematical_audit": {
+    "flatten_square": "For arbitrary W, sigma/tau, P/P2 and W-linear a, derives map_(tau.comp sigma)(a) after flatten equals flatten after tensor_tau(map_sigma(a)). Native outer tensor-one extensionality and inner tensor induction; puretensor normalization explicitly uses actual ringHomTensorTmul.",
+    "step_square": "Given V/V2 and explicit original map_sigma(a).comp V=V2.comp a, derives map_(tau.comp sigma)(a).comp Step_tau(V)=Step_tau(V2).comp map_tau(a). Uses derived flatten square and supplied V-square only; does not assume conclusion.",
+    "scope": "Generic three-universe donors; no D/F, projectivity, actual full-Witt specialization, general iteration or nilpotence conclusion. Ordered tau.comp sigma preserved without commuting endomorphisms.",
+    "verification": "Both complete native types/contexts, three-universe heads, axioms propext/Quot.sound only, and three current source/log/binary/artifact/dependency chains verified. FailedRawTmul and BeforeSimpCleanup retained. No compiler or proof-source edits."
+  }
+}

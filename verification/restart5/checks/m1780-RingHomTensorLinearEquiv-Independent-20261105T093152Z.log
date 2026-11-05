@@ -1,0 +1,35 @@
+import took 1.21s
+VasiuICM.ringHomTensorLinearEquiv.{u_1, u_2, u_3,
+  u_4} : (R : Type u_1) →
+  (S : Type u_2) →
+    [inst : CommRing.{u_1} R] →
+      [inst_1 : CommRing.{u_2} S] →
+        (f : RingHom.{u_1, u_2} R S) →
+          (M : Type u_3) →
+            (N : Type u_4) →
+              [inst_2 : AddCommGroup.{u_3} M] →
+                [inst_3 : AddCommGroup.{u_4} N] →
+                  [inst_4 : Module.{u_1, u_3} R M] →
+                    [inst_5 : Module.{u_1, u_4} R N] →
+                      LinearEquiv.{u_1, u_1, u_3, u_4} (RingHom.id.{u_1} R) M N →
+                        LinearEquiv.{u_2, u_2, max u_3 u_2, max u_4 u_2} (RingHom.id.{u_2} S)
+                          (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_3} R S f M)
+                          (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_4} R S f N)
+'VasiuICM.ringHomTensorLinearEquiv' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorLinearEquiv_tmul.{u_1, u_2, u_3,
+  u_4} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  (f : RingHom.{u_1, u_2} R S) (M : Type u_3) (N : Type u_4) [inst_2 : AddCommGroup.{u_3} M]
+  [inst_3 : AddCommGroup.{u_4} N] [inst_4 : Module.{u_1, u_3} R M] [inst_5 : Module.{u_1, u_4} R N]
+  (e : LinearEquiv.{u_1, u_1, u_3, u_4} (RingHom.id.{u_1} R) M N) (s : S) (x : M),
+  Eq.{max (u_4 + 1) (u_2 + 1)}
+    ((VasiuICM.ringHomTensorLinearEquiv.{u_1, u_2, u_3, u_4} R S f M N e)
+      (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_3} R S f M s x))
+    (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_4} R S f N s (e x))
+'VasiuICM.ringHomTensorLinearEquiv_tmul' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 96.7ms
+	import 1.21s
+	initialization 28.7ms
+	interpretation 129ms
+	linting 0.73ms
+	parsing 0.223ms

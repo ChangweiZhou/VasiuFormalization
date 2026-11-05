@@ -1,0 +1,42 @@
+import took 1.52s
+typeclass inference of AddCommMonoid took 377ms
+type checking took 202ms
+typeclass inference of CoeFun took 366ms
+typeclass inference of AddZeroClass took 276ms
+typeclass inference of AddCommMonoid took 288ms
+typeclass inference of HSMul took 338ms
+type checking took 226ms
+elaboration took 151ms
+typeclass inference of AddCommGroup took 107ms
+typeclass inference of AddCommMonoid took 414ms
+type checking took 231ms
+elaboration took 113ms
+typeclass inference of CoeFun took 406ms
+typeclass inference of CoeFun took 333ms
+typeclass inference of CoeFun took 633ms
+type checking took 375ms
+elaboration took 228ms
+typeclass inference of AddCommMonoid took 343ms
+type checking took 160ms
+elaboration took 115ms
+typeclass inference of AddCommMonoid took 331ms
+type checking took 161ms
+elaboration took 115ms
+cumulative profiling times:
+	attribute application 0.463ms
+	compilation (IR) 2.72ms
+	compilation (LCNF base) 7.66ms
+	compilation (LCNF mono) 0.661ms
+	elaboration 892ms
+	fix level params 4.94ms
+	import 1.52s
+	initialization 32.7ms
+	instantiate metavars 0.125ms
+	interpretation 245ms
+	let-to-have transformation 3.34ms
+	linting 14.7ms
+	parsing 7.49ms
+	process pre-definitions 63ms
+	share common exprs 12.1ms
+	type checking 1.37s
+	typeclass inference 8.45s

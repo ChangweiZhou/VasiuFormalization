@@ -1,0 +1,20 @@
+import RequestProject.Reuse.RelativeAdditiveOperatorTransport
+set_option pp.universes true
+#check @VasiuICM.relativeKernelEquiv
+#print axioms VasiuICM.relativeKernelEquiv
+#check @VasiuICM.relativeKernelEquiv_apply
+#print axioms VasiuICM.relativeKernelEquiv_apply
+#check @VasiuICM.relativeKernelEquiv_symm_apply
+#print axioms VasiuICM.relativeKernelEquiv_symm_apply
+#check @VasiuICM.relativeKernelEquiv_reduction_zero
+#print axioms VasiuICM.relativeKernelEquiv_reduction_zero
+#check @VasiuICM.relativeAdditiveOperator
+#print axioms VasiuICM.relativeAdditiveOperator
+#check @VasiuICM.relativeHodgeAdditiveOperator
+#print axioms VasiuICM.relativeHodgeAdditiveOperator
+#check @VasiuICM.relativeAdditiveOperator_readback
+#print axioms VasiuICM.relativeAdditiveOperator_readback
+#check @VasiuICM.relativeHodgeAdditiveOperator_readback
+#print axioms VasiuICM.relativeHodgeAdditiveOperator_readback
+#check @VasiuICM.relativeHodgeAdditiveOperator_sub_readback
+#print axioms VasiuICM.relativeHodgeAdditiveOperator_sub_readback

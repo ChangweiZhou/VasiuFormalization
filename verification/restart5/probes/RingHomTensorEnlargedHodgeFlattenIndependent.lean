@@ -1,0 +1,6 @@
+import RequestProject.Reuse.RingHomTensorEnlargedHodgeFlatten
+set_option pp.universes true
+#check @VasiuICM.ringHomTensorFlatten_normalCoordinates
+#print axioms VasiuICM.ringHomTensorFlatten_normalCoordinates
+#check @VasiuICM.ringHomTensorFlatten_enlargedHodge_mem_iff
+#print axioms VasiuICM.ringHomTensorFlatten_enlargedHodge_mem_iff

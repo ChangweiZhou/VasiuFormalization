@@ -1,0 +1,3 @@
+# M1725 — Kernel tensor and Hodge-reflection donors
+
+The actual genuine-kernel coefficient equivalence tensors with any base module, retaining literal Witt-map pure-tensor readback. Separately, native coordinate Hodge membership is reflected by coefficient reflection; the zero-kernel corollary derives coefficient reflection from an injective underlying constant-map square. Four full declarations/six gates. Normal coordinates and Hodge certificate remain premises of the generic reflection donor. This is not yet the original-data Unitization Hodge or differential comparison, nor cokernel identification. Private beyond M1686.

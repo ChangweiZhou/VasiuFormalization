@@ -1,0 +1,6 @@
+import RequestProject.Reuse.NormalTensorHodgeReflection
+set_option pp.universes true
+#check @VasiuICM.normalTensorTargetChange_hodge_mem_iff
+#print axioms VasiuICM.normalTensorTargetChange_hodge_mem_iff
+#check @VasiuICM.normalTensorTargetChange_zero_kernel_hodge_mem_iff
+#print axioms VasiuICM.normalTensorTargetChange_zero_kernel_hodge_mem_iff

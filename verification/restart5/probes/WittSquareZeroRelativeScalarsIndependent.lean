@@ -1,0 +1,11 @@
+import RequestProject.Reuse.WittSquareZeroRelativeScalars
+
+set_option pp.universes true
+#check VasiuICM.wittSquareZeroRelative_frobenius_zero
+#print axioms VasiuICM.wittSquareZeroRelative_frobenius_zero
+#check VasiuICM.wittSquareZeroRelative_p_mul_zero
+#print axioms VasiuICM.wittSquareZeroRelative_p_mul_zero
+#check VasiuICM.wittSquareZeroRelative_p_mul_tail_zero
+#print axioms VasiuICM.wittSquareZeroRelative_p_mul_tail_zero
+#check VasiuICM.wittSquareZeroRelative_p_smul_tailScalar_zero
+#print axioms VasiuICM.wittSquareZeroRelative_p_smul_tailScalar_zero

@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPCompatibleRelativeNormalizedProperties
+set_option pp.universes true
+#check @VasiuICM.wittCharPCompatibleRelativeCokernelMapNormalized_ker
+#print axioms VasiuICM.wittCharPCompatibleRelativeCokernelMapNormalized_ker
+#check @VasiuICM.wittCharPCompatibleRelativeCokernelMapNormalized_surjective_iff
+#print axioms VasiuICM.wittCharPCompatibleRelativeCokernelMapNormalized_surjective_iff

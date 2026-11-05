@@ -1,0 +1,19 @@
+import took 1.13s
+VasiuICM.tensorIdealRange.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  [inst_2 : Algebra.{u_1, u_2} R S] (P : Type u_3) [inst_3 : AddCommGroup.{u_3} P] [inst_4 : Module.{u_1, u_3} R P]
+  (I : Ideal.{u_2} S),
+  Eq.{max (u_3 + 1) (u_2 + 1)}
+    (LinearMap.range.{u_1, u_1, max u_3 u_2, max u_3 u_2}
+      (LinearMap.rTensor.{u_1, u_3, u_2, u_2} P
+        (Submodule.subtype.{u_1, u_2} (Submodule.restrictScalars.{u_1, u_2, u_2} R I))))
+    (Submodule.restrictScalars.{u_1, u_2, max u_3 u_2} R
+      (HSMul.hSMul.{u_2, max u_3 u_2, max u_3 u_2} I Top.top.{max u_3 u_2}))
+'VasiuICM.tensorIdealRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 46.6ms
+	import 1.13s
+	initialization 36.3ms
+	interpretation 124ms
+	linting 0.559ms
+	parsing 0.122ms

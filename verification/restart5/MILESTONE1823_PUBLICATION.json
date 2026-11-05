@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T11:29:14.869527+00:00",
+  "status": "checked-local; actual Frobenius twist nilpotence and coefficient equivalence; post-publication cutoff",
+  "parent_milestone": 1822,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.FrobeniusNilTestNilpotence",
+    "RequestProject.Reuse.FrobeniusNilTestCoefficientAddEquiv"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/FrobeniusNilTestCoefficientAddEquiv.lean",
+      "original_sha256": "c90c86922f7763963dc0bdb10ea7d18b5076d80e480aeb8a71984feec0396abc"
+    },
+    {
+      "path": "RequestProject/Reuse/FrobeniusNilTestNilpotence.lean",
+      "original_sha256": "01e7ac1db07ecc0c73c383e770bf8390eee610e6cca958e48d3d8f1f77f5cfa4"
+    },
+    {
+      "path": "verification/restart5/M1823_ACTUAL_FROBENIUS_TWIST_NILPOTENCE_COEFFICIENT_EQUIVALENCE_REVIEW.json",
+      "original_sha256": "159bdc2a2f810216359013d0190af55c7d5e826a6ccd1f0ecf083a295f5add85"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1823.md",
+      "original_sha256": "ba50420297f2c6d0e6e7ae719ba48d1dc32acfeff3bf71f36ff3a969d4f26c5a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusNilTestCoefficientAddEquiv.json",
+      "original_sha256": "f2da90f49dcdb78e2368c55d76c8b907c3c3dbfc3e5ff9027212e1550633913f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusNilTestCoefficientAddEquiv.log",
+      "original_sha256": "a73ebbe98c5e45d51f0987dc82444b694deba9e2df7008b6456bf58b3d82b36b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusNilTestNilpotence.json",
+      "original_sha256": "6b993ab1590b653afd088841a5f4cc9ca74ab280d7786f17ccf3ee87e70f5f73"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusNilTestNilpotence.log",
+      "original_sha256": "312bef3301b3f64b8df2241b42c51d333b4cbca9f10c1ff984235948cae6632b"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-nil-coefficient-add-consumer-20261105T112748Z.json",
+      "original_sha256": "a2d9fd1950d311ffe4e47c05b96a53fcb5a18914a67aabae44af63af7a71d294"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-nil-coefficient-add-consumer-20261105T112748Z.log",
+      "original_sha256": "57e516de05d37f9010bdde998897bd27cc6f9d21a1ad67b210cdf9c5a6975d87"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-nil-coefficient-add-independent-20261105T112745Z.json",
+      "original_sha256": "f4399270f3811f35db745f2d877171ee16891b8d8341fd5c12da99ba05def399"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-nil-coefficient-add-independent-20261105T112745Z.log",
+      "original_sha256": "73fed252582eb1869e01d65ca01c052566e177d4d166ca3fb0742c70864a2395"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-nil-nilpotence-consumer-20261105T112721Z.json",
+      "original_sha256": "1e647eb40eeaa380407d8b25563483f66eaed4516e85db28ada8486e19b40bd0"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-nil-nilpotence-consumer-20261105T112721Z.log",
+      "original_sha256": "a18c20d09724ee9800226d3a30df252f04d3913a0a93cdeb865381e85db1ed86"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-nil-nilpotence-independent-20261105T112719Z.json",
+      "original_sha256": "5be80dba490fa70c52f2455914a84b70ee917e8994c9787f8b3904feeeb6e283"
+    },
+    {
+      "path": "verification/restart5/checks/frobenius-nil-nilpotence-independent-20261105T112719Z.log",
+      "original_sha256": "6ab032a9069449ad2985d51fdef2d66c06dc43d567ecf467926816f456906f6f"
+    },
+    {
+      "path": "verification/restart5/probes/FrobeniusNilTestCoefficientAddEquivIndependent.lean",
+      "original_sha256": "ff86f6b5400b900c4f1a46b55ffabe0c6fdef20699c8edf421b6b2af8d503ea6"
+    },
+    {
+      "path": "verification/restart5/probes/FrobeniusNilTestCoefficientAddEquivOriginalTypeConsumer.lean",
+      "original_sha256": "37946bf7e58f66abbbf7db78f49ea0e2fd0e56cf14063f9dd0cecdbceef6bc1f"
+    },
+    {
+      "path": "verification/restart5/probes/FrobeniusNilTestNilpotenceIndependent.lean",
+      "original_sha256": "5a08780713d27d4d272faf29edd62a3545103a291c127dff81ff9e01f0c500f3"
+    },
+    {
+      "path": "verification/restart5/probes/FrobeniusNilTestNilpotenceOriginalTypeConsumer.lean",
+      "original_sha256": "8c3162980ac8fe69c508773ab41fb246ebaaaed0a3bf3bbdf520900c6094a060"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T09:53:05.196092+00:00",
+  "status": "checked-local; genuine twisted Verschiebung step; post-publication cutoff",
+  "parent_milestone": 1785,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.TwistedVerschiebungStep"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/TwistedVerschiebungStep.lean",
+      "original_sha256": "1dc0abb711452851f25b5bd30d8811b94836ee95c9e375a9fc51f70e900c863e"
+    },
+    {
+      "path": "verification/restart5/M1786_GENUINE_TWISTED_VERSCHIEBUNG_STEP_REVIEW.json",
+      "original_sha256": "2adf6fc98f76e0b891fec5e97a9a4a99c23a75ba69ba77f43289c0ac5ab3e8ef"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1786.md",
+      "original_sha256": "8fa3e0b2ef0dec736fc8dc763046faccb921f9225873f32e0c9042f1faf1da37"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.TwistedVerschiebungStep.json",
+      "original_sha256": "ad4751e3e2b43103ea787b5309816987c3908aa01667d70a56c53f1cdad3e97b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.TwistedVerschiebungStep.log",
+      "original_sha256": "5a3da29ed0b7bc25e05ae97a7841eb149979470da3d73a2795df831efbf2fcdd"
+    },
+    {
+      "path": "verification/restart5/checks/twisted-verschiebung-step-consumer-20261105T095140Z.json",
+      "original_sha256": "0c14c63d8d381fa5c84f5ecee1702e71b1c7ed79ae87bf86f21f3be7f5a79602"
+    },
+    {
+      "path": "verification/restart5/checks/twisted-verschiebung-step-consumer-20261105T095140Z.log",
+      "original_sha256": "0a9e971268aeaf4b65429886569ecbbb65496c56e4c754f089655a088cfb6cfe"
+    },
+    {
+      "path": "verification/restart5/checks/twisted-verschiebung-step-independent-20261105T095138Z.json",
+      "original_sha256": "08b03e252365d660005dcea44b4de766ec2e7de0f7d3d1df997441362705539b"
+    },
+    {
+      "path": "verification/restart5/checks/twisted-verschiebung-step-independent-20261105T095138Z.log",
+      "original_sha256": "01e5a1250ebcfe987f5e4ec12b2b7e791e0d5afe39cb493f568532eac53a9ed5"
+    },
+    {
+      "path": "verification/restart5/probes/TwistedVerschiebungStepIndependent.lean",
+      "original_sha256": "8919f7ac381e23df4e35282e729d8afbac338d874d067e46b3928e0bd4453bb4"
+    },
+    {
+      "path": "verification/restart5/probes/TwistedVerschiebungStepOriginalTypeConsumer.lean",
+      "original_sha256": "d419b1b5be8271452a7519f43c31369d490286f5bb6b9b2f9c389958b2bb1c32"
+    }
+  ]
+}
