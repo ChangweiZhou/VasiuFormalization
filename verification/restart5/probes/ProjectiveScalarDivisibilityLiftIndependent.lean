@@ -1,0 +1,4 @@
+import RequestProject.Reuse.ProjectiveScalarDivisibilityLift
+set_option pp.universes true
+#check @VasiuICM.projectiveScalarDivisibilityLift_exists
+#print axioms VasiuICM.projectiveScalarDivisibilityLift_exists

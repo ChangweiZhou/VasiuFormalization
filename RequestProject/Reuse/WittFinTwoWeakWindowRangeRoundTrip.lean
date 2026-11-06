@@ -2,7 +2,7 @@ import RequestProject.Reuse.WittFinTwoPrincipalWindowRoundTrip
 import RequestProject.Reuse.WeakOriginalNormalOperators
 import RequestProject.Reuse.PrincipalIdealNormalOperatorAdapter
 
-/-! full-S original weak-window reconstruction without supplied coordinates. -/
+/-! UNCOMPILED full-S original weak-window reconstruction without supplied coordinates. -/
 noncomputable section
 namespace VasiuICM
 universe uK uP

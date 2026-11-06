@@ -1,0 +1,64 @@
+{
+  "module": "RequestProject.Reuse.WittCharPFrobeniusChosenQuotientEquality",
+  "start_utc": "2026-11-05T13:41:18.751191+00:00",
+  "source_sha256": "d00d8e8ade575014a731c96f948a78114fd5e4fa40614abcc279c57e402a47ef",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusChosenQuotientEquality.olean",
+    "RequestProject/Reuse/WittCharPFrobeniusChosenQuotientEquality.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPFrobeniusNilThetaChosenCokernelEquiv": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaChosenCokernelEquiv.olean",
+        "bytes": 1955728,
+        "sha256": "389b045ed183823b2a6774a26016d04ffd10c30848a36e3d21e6320be285e210"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPFrobeniusQuotientEquality": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.olean",
+        "bytes": 1032072,
+        "sha256": "c7f1bc530527f016bb61e8924079509fa704ec80248c43018eec031a184baa29"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPUnitizationCokernelBoundNaturality": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationCokernelBoundNaturality.olean",
+        "bytes": 640936,
+        "sha256": "8de1e72870dfd1f95e361abe3cc790a35990acec0630f2faa7a3d3e788b14e74"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPUnitizationChosenWindowCokernelMap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationChosenWindowCokernelMap.olean",
+        "bytes": 508384,
+        "sha256": "d38ea072ab28e1e41ddce4802850740318d4a26a25462700fb77ab1d5029ab7c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T13:44:14.847712+00:00",
+  "log_sha256": "b3bedbf66d9d7ef3223e2d14446ce79bf293d51d199420c84a42f2e8be919c8b",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusChosenQuotientEquality.olean",
+      "bytes": 1256472,
+      "sha256": "98fa9391afcc616a39a10e3fdc0ae91abf8cf852cf9f0840a07fbeb5a85b30a2"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "review": "M1836 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T12:41:03.475509+00:00",
+  "verdict": "PASS for actual bounded Frobenius-twist additive cokernel equivalence",
+  "method": "Read-only 2 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPFrobeniusNilThetaCokernelEquiv": {
+      "declarations": {
+        "wittCharPFrobeniusNilThetaCokernelEquiv": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFrobeniusNilThetaCokernelEquiv_mk": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelEquiv.lean": {
+          "sha256": "e722e66c8c3dd782290d614e3fd445ccacac046941a3672a95bfe875fdc5ed69",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelEquivIndependent.lean": {
+          "sha256": "601bcf1aa8ebd11487c821be9b242b7290f107f7302205744c08cd7d6a3089d2",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelEquivOriginalTypeConsumer.lean": {
+          "sha256": "569dbe8da2611135ca1ea648a0475b25acde1ca691b94f44c47b1ca344a15601",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaCokernelEquiv.json",
+          "sha256": "8cd9502b527ede1b51b704ba823d7639b55827cc126ffd50a0a15204ac45473a",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaCokernelEquiv.log",
+              "sha256": "969cc0f16ebe53e650035564d690649ec3384fd5db16d79d1d1992a1679c61d9",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelEquiv.lean",
+              "sha256": "e722e66c8c3dd782290d614e3fd445ccacac046941a3672a95bfe875fdc5ed69",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaCokernelEquiv.olean",
+              "sha256": "2adde6bdab72e7abcbe129401f5cb5a6f339b2a2c811435a0953618185e613ba",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaDifferential.olean",
+              "sha256": "f52f22b716507d9c2c3dd0b815993e6b2031d1bf5929a3d7accaa9786d8b6733",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationRelativeCokernel.olean",
+              "sha256": "fea72a5c7d8cd29c318d72e84c0d7d0a8233de3d6ca4a7f8dcd7b1b901a689eb",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AdditiveDifferentialCokernelEquiv.olean",
+              "sha256": "72e5e8dcf639552796461bb5e9be0d638819cd01bdc59620e51347aeed8895f0",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/theta-cokernel-equiv-independent-20261105T123939Z.json",
+          "sha256": "75357f82dd3a9c952ce8fb1bafbdae766d8ab4a4621412529a8ab475513526cc",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/theta-cokernel-equiv-independent-20261105T123939Z.log",
+              "sha256": "3b22e2dd55e48d97b5261b4d23ead939d4823c1a4b8ac50e6f315a2e4428a9aa",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelEquivIndependent.lean",
+              "sha256": "601bcf1aa8ebd11487c821be9b242b7290f107f7302205744c08cd7d6a3089d2",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/theta-cokernel-equiv-consumer-20261105T123943Z.json",
+          "sha256": "c676e476c6c2bd01a032588be4dc86ef8a1bc50830c4f0e455ab730e6f6541a3",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/theta-cokernel-equiv-consumer-20261105T123943Z.log",
+              "sha256": "f5feaecc0c29147223e931769393a29191d27f3e976b5958a5dd33856d53a46a",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelEquivOriginalTypeConsumer.lean",
+              "sha256": "569dbe8da2611135ca1ea648a0475b25acde1ca691b94f44c47b1ca344a15601",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true,
+      "source_includes": [
+        "include hact hD in",
+        "include hact hD in"
+      ],
+      "consumer_includes": [
+        "include hact hD in",
+        "include hact hD in",
+        "include hact hD in"
+      ],
+      "diagnostics": {
+        "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaCokernelEquiv.json": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/theta-cokernel-equiv-independent-20261105T123939Z.json": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/theta-cokernel-equiv-consumer-20261105T123943Z.json": []
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "objects": "Source is the existing bounded wittCharPUnitizationRelativeCokernel on actual Xtw with bound d+1 and original P,Q,D,F. Target is the existing bounded object on actual X with bound d and literal P_sigma = WA tensor_sigma P and Q_sigma = image(WA tensor_sigma Q) + I ambient. No replacement cokernel carrier.",
+    "target_data": "Actual canonical restricted-Frobenius operators, ideal action and D-generation come from their checked specs. Ambient finite/projectivity and native quotient projectivity are derived in let instances. No extra target projectivity or operator hypotheses.",
+    "construction": "Uses additiveDifferentialCokernelEquiv on literal named source/target differentials, actual ambient tensor AddEquiv E and actual Hodge AddEquiv E_Q. Required square is the proved M1835 theorem, not a user premise. This yields additive quotient equivalence by exact differential range correspondence.",
+    "mk": "For every actual source ambient tensor z, the map sends the existing source quotient generator to the existing target quotient generator of E(z). The checked proof is rfl after introducing the literal let binders; it is not a mere existence assertion.",
+    "native_actions": "Explicit original quotient action/hproj, sigma tensor AddCommGroup and outer target Module instances on P and Q, ordinary relative coefficient section actions for Xtw and X, finite/projective sigma tensor instances and target quotient action retained. Source and target scalar actions are not identified; only an AddEquiv is asserted.",
+    "consumers": "Both full exported types match exactly modulo whitespace. Complete additional AddEquiv reconstruction uses the actual map, actual symm, both inverse laws and map_add on the literal source/target objects. Variable blocks match, original hact/hD includes retained. Four universes each, standard axioms only, no sorry/admit/custom axioms. All three current source/log/binary/artifact/direct-dependency hash chains verified.",
+    "hypotheses": "Original CharP/perfect residue and nilpotent residue bound, genuine nonunital X/module/tower/scalar-commutation, augmentation d bound, P finite/projective, IP containment, original D/F with ideal action and D-span, and native original quotient projectivity. No squarezero, sigma-flatness/surjectivity or supplied theta/differential square."
+  },
+  "exclusions": [
+    "No chosen-bound adapter or bound-independence statement.",
+    "No naturality in X or original windows in this packet.",
+    "No module-linear cokernel equivalence across distinct actions.",
+    "No automatic nilpotence, geometric formal-group realization or Vasiu purity endpoint.",
+    "Private beyond authorized publication cutoff M1834."
+  ],
+  "historical_failures_preserved": [
+    "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelEquivFailedCanonicalLetIntro.lean",
+    "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelEquivFailedUnusedLetBinders.lean"
+  ]
+}

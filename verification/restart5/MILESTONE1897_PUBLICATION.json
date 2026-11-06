@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T17:27:40.386680+00:00",
+  "status": "checked-local; iterated theta frobenius transport; post-publication cutoff",
+  "parent_milestone": 1896,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.CategoricalIteratedThetaTransport"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/CategoricalIteratedThetaTransport.lean",
+      "original_sha256": "381fd902871a6dfe24f5834ab331f1839e9df23b59ffd5ab89b1a38c45d61746"
+    },
+    {
+      "path": "verification/restart5/M1897_GENUINE_ITERATED_THETA_FROBENIUS_TRANSPORT_REVIEW.json",
+      "original_sha256": "801e6cb4e017364ca4d1f11c4fc0f802e53015613bf5cb74ca2287f324bd1e20"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1897.md",
+      "original_sha256": "e9441d0ffd8aeb54b2bdc9f4a5de86047aa6e93d81a23cd2bd33f0cd6ddc0137"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.CategoricalIteratedThetaTransport.json",
+      "original_sha256": "ea9cf9e755b12a27597e1b7424b06abd141f58bc18d83d1e31468216bdc5a447"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.CategoricalIteratedThetaTransport.log",
+      "original_sha256": "29429fdb2edda8aa53de505b1a656dff68b41b115f3c932b9dbbce240132a711"
+    },
+    {
+      "path": "verification/restart5/checks/m1897_theta_transport_consumer-20261105T172533Z.json",
+      "original_sha256": "4d9268b66fa9d94889c0632e3803d7c72ed7b07722922f5cdfc978b52cdb2c41"
+    },
+    {
+      "path": "verification/restart5/checks/m1897_theta_transport_consumer-20261105T172533Z.log",
+      "original_sha256": "6eb60559133851b793bdf5bf64d7f836e30ea329cfbee91ff61ab3dc6e0882a2"
+    },
+    {
+      "path": "verification/restart5/checks/m1897_theta_transport_independent-20261105T172532Z.json",
+      "original_sha256": "2c6c2c7daec80d01593ed2851023eb9e69ea70587bb5e0815bfe420526a12979"
+    },
+    {
+      "path": "verification/restart5/checks/m1897_theta_transport_independent-20261105T172532Z.log",
+      "original_sha256": "95b075417cf1ce00c618f98020f0f7f8fd2495dd145d7b756215a74d1db9bf1d"
+    },
+    {
+      "path": "verification/restart5/probes/CategoricalIteratedThetaTransportIndependent.lean",
+      "original_sha256": "5b28f062088bd3c08fecfd932e5926572f531a2b190a6ae5af4b60674c3f05f1"
+    },
+    {
+      "path": "verification/restart5/probes/CategoricalIteratedThetaTransportOriginalTypeConsumer.lean",
+      "original_sha256": "c420f39d4a442bd887a6f811dfc8779be752812c90ec3872f16fcfa8ba01bb22"
+    }
+  ]
+}

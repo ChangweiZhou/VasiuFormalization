@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T16:10:20.497814+00:00",
+  "status": "checked-local; actual window cokernel nsmul covariance; post-publication cutoff",
+  "parent_milestone": 1884,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.WittCharPUnitizationRelativeWindowCokernelNsmul",
+    "RequestProject.Reuse.WittCharPUnitizationChosenWindowCokernelNsmul"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationChosenWindowCokernelNsmul.lean",
+      "original_sha256": "11ed9237186ba2cafcc19ea4aab61e2597984215533daabeb33b8e4f3bb6e350"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPUnitizationRelativeWindowCokernelNsmul.lean",
+      "original_sha256": "e11eb40e80e459a6f5329b4d7bbcc6af5aac8ce928fb127d6939fa6da66ac8cd"
+    },
+    {
+      "path": "verification/restart5/M1885_ACTUAL_WINDOW_COKERNEL_NSMUL_COVARIANCE_REVIEW.json",
+      "original_sha256": "d00b3f30a5b4e6b069b7d077ff25cb3bd938eac3816a929e923e3bf836d5b554"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1885.md",
+      "original_sha256": "c95fb73c27533d990ff6b86b37010268ef805f4c729a1cd9e49282ece484f413"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationChosenWindowCokernelNsmul.json",
+      "original_sha256": "c2006ad58f43f41f0a4e7d841840941f02ee66d5162d1342d642aad51b7ccfe7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationChosenWindowCokernelNsmul.log",
+      "original_sha256": "f497228912ffb790417c08fab3a6f3eb770a3351ee54d70a65ad8910d5955d70"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationRelativeWindowCokernelNsmul.json",
+      "original_sha256": "331d82d79c1290229965d2b945df3daabd3c2b3e974022ff2e368aaccd07fd29"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPUnitizationRelativeWindowCokernelNsmul.log",
+      "original_sha256": "cad92924396c00d063cdf7355b4d9cdfad12a186aba2d51edefea3aacc8762f9"
+    },
+    {
+      "path": "verification/restart5/checks/m1885-chosen-consumer-20261105T160812Z.json",
+      "original_sha256": "0ef4aa23376a376f1729da228312941d4aef2b305727e6a9fd374dc1ece0dd5d"
+    },
+    {
+      "path": "verification/restart5/checks/m1885-chosen-consumer-20261105T160812Z.log",
+      "original_sha256": "44b7f5b3f5793cd3ba93c51296ce08d651a21f7022644ce3936f381b8d806ef9"
+    },
+    {
+      "path": "verification/restart5/checks/m1885-chosen-independent-20261105T160809Z.json",
+      "original_sha256": "21f07d0ee29a184abe6dea2c236daeb6c0f5e3c738761018c7cbb64744cb34a8"
+    },
+    {
+      "path": "verification/restart5/checks/m1885-chosen-independent-20261105T160809Z.log",
+      "original_sha256": "ef7304c070f728574106be58e52871d31dd8772e445a95da8ee10274cb3dde86"
+    },
+    {
+      "path": "verification/restart5/checks/m1885-relative-consumer-20261105T160701Z.json",
+      "original_sha256": "bc61e76a0a07d23906a80ddddaabdc14da0647e59aedcc6abce4ae03ddc4c09d"
+    },
+    {
+      "path": "verification/restart5/checks/m1885-relative-consumer-20261105T160701Z.log",
+      "original_sha256": "5a8bce0d79a891235f61d8f02c1bd84b57e9e9566adb5fb043dea96b504b4ec5"
+    },
+    {
+      "path": "verification/restart5/checks/m1885-relative-independent-20261105T160657Z.json",
+      "original_sha256": "d53112a7d0f2c1e1168eabf5f342b518268b9efa8e0fbc95f969f6aea4843fb6"
+    },
+    {
+      "path": "verification/restart5/checks/m1885-relative-independent-20261105T160657Z.log",
+      "original_sha256": "1eb7d9dd6584d8f79bf9508ce45f715318748b4a2a8e7139b6259dfa6f4970f9"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationChosenWindowCokernelNsmulIndependent.lean",
+      "original_sha256": "231829a8f126fb8479a4514db698757b967c48c2881146c80afc2fa72389b28c"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationChosenWindowCokernelNsmulOriginalTypeConsumer.lean",
+      "original_sha256": "c4c6b2a893a645224ba7509f9f850b1fd349d3d116c0f8984111e7c086f76e5e"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationRelativeWindowCokernelNsmulIndependent.lean",
+      "original_sha256": "011c27919ab99528c89d06e5b3270b6157fdca08c0d36c5a7f5e21600f8bb0f5"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPUnitizationRelativeWindowCokernelNsmulOriginalTypeConsumer.lean",
+      "original_sha256": "6bee68f0de9d027d8541196de9f612e4128bad090a97efedcd49aa7b63545ed7"
+    }
+  ]
+}

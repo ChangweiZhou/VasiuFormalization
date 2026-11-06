@@ -1,0 +1,34 @@
+import took 1.56s
+typeclass inference of AddZero took 156ms
+type checking took 106ms
+elaboration took 410ms
+typeclass inference of AddZero took 231ms
+type checking took 118ms
+elaboration took 473ms
+tactic execution of Lean.Parser.Tactic.refine took 146ms
+tactic execution of Lean.Parser.Tactic.refine took 128ms
+type checking took 578ms
+elaboration took 810ms
+tactic execution of Lean.Parser.Tactic.refine took 146ms
+tactic execution of Lean.Parser.Tactic.refine took 129ms
+type checking took 663ms
+elaboration took 1.08s
+cumulative profiling times:
+	attribute application 0.946ms
+	compilation (IR) 1.95ms
+	compilation (LCNF base) 5.51ms
+	compilation (LCNF mono) 0.682ms
+	elaboration 2.89s
+	fix level params 4ms
+	import 1.56s
+	initialization 31.8ms
+	instantiate metavars 1.38ms
+	interpretation 365ms
+	let-to-have transformation 0.267ms
+	linting 15.8ms
+	parsing 31.7ms
+	process pre-definitions 30.1ms
+	share common exprs 10.8ms
+	tactic execution 829ms
+	type checking 1.47s
+	typeclass inference 8.8s

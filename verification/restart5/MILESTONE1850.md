@@ -1,0 +1,3 @@
+# M1850 — Actual chosen Frobenius quotient equality
+
+The actual chosen theta equivalence after the genuine chosen test Frobenius map equals the existing chosen window-covariant map of canonical restricted Verschiebung. Four-bound naturality and the actual identity-bound law reduce to the proved bounded comparison without identifying independently chosen nilpotence exponents. Both pointwise and additive-hom equality refer to the literal existing maps and independently canonical target data. Two declarations/three gates. Bundled natural-transformation equality remains separate; no V-nilpotence, p-divisibility or geometric conclusion. Private beyond fixed publication cutoff M1834.

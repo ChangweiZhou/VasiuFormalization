@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-06T14:37:32.184711+00:00",
+  "status": "checked-local; actual prescribed first order value; post-publication cutoff",
+  "parent_milestone": 1905,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.WittCharPRestrictedWindowFirstOrderValue"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPRestrictedWindowFirstOrderValue.lean",
+      "original_sha256": "d192f6dade5063556cb107c8d4cd40dfce48050c142c99de68c0b303b2774034"
+    },
+    {
+      "path": "verification/restart5/M1906_ACTUAL_PRESCRIBED_FIRST_ORDER_VALUE_REVIEW.json",
+      "original_sha256": "4fdf210b77182fcb8c6478db77b6c960df51b78faafbaeab23a96febec0a9e75"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1906.md",
+      "original_sha256": "6f1d37672a952b9baa0894af99b8a80aa88f15477f1e39ae1fa0eb62aec634c9"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedWindowFirstOrderValue.json",
+      "original_sha256": "be6cfb8c25909689113d0511ce004f7886d11e36953ff07acedc6ce993cd5d76"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedWindowFirstOrderValue.log",
+      "original_sha256": "833cde42267cab60372fd4568e0ff252f3ea4db4208eb21243caf787fb0e94c9"
+    },
+    {
+      "path": "verification/restart5/checks/m1906-first-order-value-restart-consumer-20261106T143525Z.json",
+      "original_sha256": "9b0f2b62da712f551eb5ae1b62fbe8a3437f121d4879ccc919722e60800bf3b0"
+    },
+    {
+      "path": "verification/restart5/checks/m1906-first-order-value-restart-consumer-20261106T143525Z.log",
+      "original_sha256": "162832c6d0f8dbdbdfc58508b32c0d16d60a6bbfa5c217d36297bcbf09bd48fb"
+    },
+    {
+      "path": "verification/restart5/checks/m1906-first-order-value-restart-independent-20261106T143509Z.json",
+      "original_sha256": "4952d520b767eff99984444b14e01bdad3e26eb095b0e25a90386d296537c644"
+    },
+    {
+      "path": "verification/restart5/checks/m1906-first-order-value-restart-independent-20261106T143509Z.log",
+      "original_sha256": "4d3498660ef4e7d1501615aadf3982dcb0fdc0bf41848ba688dd040c7040d720"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedWindowFirstOrderValueIndependent.lean",
+      "original_sha256": "044e336f5e9bb42135265f5481ea65277a5ce8ce67acaef90b1e0b6b742efca6"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedWindowFirstOrderValueOriginalTypeConsumer.lean",
+      "original_sha256": "5f306e287a098584c9e965c9d0c117e1a4f83e3ed3b97a19cd10478c1591e078"
+    }
+  ]
+}

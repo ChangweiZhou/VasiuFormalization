@@ -1,0 +1,30 @@
+import took 1.38s
+VasiuICM.wittCharPRestricted_pTorsion_mul_zeroHead.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (a b : ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)),
+  Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} (↑p) a) 0 →
+    Membership.mem.{u_1, u_1}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)) b →
+      Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} a b) 0
+'VasiuICM.wittCharPRestricted_pTorsion_mul_zeroHead' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 490ms
+cumulative profiling times:
+	.olean serialization 51.9ms
+	attribute application 0.0102ms
+	elaboration 504ms
+	fix level params 0.171ms
+	import 1.38s
+	initialization 39.8ms
+	instantiate metavars 0.0644ms
+	interpretation 158ms
+	let-to-have transformation 0.0252ms
+	linting 3.52ms
+	parsing 1.66ms
+	process pre-definitions 0.324ms
+	share common exprs 0.38ms
+	tactic execution 12.2ms
+	type checking 12ms
+	typeclass inference 72.7ms

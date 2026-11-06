@@ -1,3 +1,16 @@
+# Checked cutoff M1909
+
+This update extends the checked milestone record from M1834 through M1909.
+The M1909 constructions give genuine product nil algebras and their maps
+under the original characteristic-p, nilpotent, perfect-residue,
+weak-window hypotheses. The G-product comparison, functor additivity,
+coordinate bijection and representation theorem remain open.
+
+The [M1909 milestone](verification/restart5/MILESTONE1909.md) records the
+scope of the product construction. The [publication
+record](verification/publication-20261106-M1909/M1909_PUBLICATION_SCOPE.md)
+describes the source and verification evidence.
+
 # Checked cutoff M1834: scope and remaining gaps
 
 This update continues the existing checked publication through M1686. It does not assert completion of Vasiu's theorem, universal purity, scheme representability, or p-divisibility.

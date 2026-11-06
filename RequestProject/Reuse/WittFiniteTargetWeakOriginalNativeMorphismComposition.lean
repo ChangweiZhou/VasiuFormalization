@@ -3,7 +3,7 @@ import RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismLift
 import RequestProject.Reuse.NativeTensorMorphismFunctorial
 import RequestProject.Reuse.NormalMorphismComposition
 
--- composition coherence for the unique lifts furnished by M1539.
+-- UNCOMPILED: composition coherence for the unique lifts furnished by M1539.
 noncomputable section
 namespace VasiuICM
 universe uK uP1 uP2 uP3

@@ -1,7 +1,7 @@
 import RequestProject.Reuse.PrincipalNormalBreuilCokernel
 import RequestProject.Reuse.PrincipalNormalQuotientBasis
 
-/-! canonical residue action and basis on the actual produced cokernel. -/
+/-! UNCOMPILED: canonical residue action and basis on the actual produced cokernel. -/
 noncomputable section
 namespace VasiuICM
 universe uA uL uT uI uK

@@ -1,7 +1,7 @@
 import RequestProject.Reuse.LocalBreuilCokernelResidueBasis
 import RequestProject.Reuse.WittFinTwoRelationNotSquare
 
-/-! actual full-S Breuil-map cokernel specialization. The supplied
+/-! UNCOMPILED actual full-S Breuil-map cokernel specialization. The supplied
 finite basis is on Q, never on the cokernel. Native tensor and ht.module retained. -/
 noncomputable section
 namespace VasiuICM

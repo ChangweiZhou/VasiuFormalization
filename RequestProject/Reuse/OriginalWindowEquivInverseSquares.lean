@@ -1,6 +1,6 @@
 import RequestProject.Reuse.NormalCoordinateOriginalTensorOperatorComparison
 
--- inverse squares for an already constructed window comparison.
+-- UNCOMPILED: inverse squares for an already constructed window comparison.
 noncomputable section
 namespace VasiuICM
 universe uR uX uY

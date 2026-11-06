@@ -1,7 +1,7 @@
 import RequestProject.Reuse.WittBreuilFixedFamilyRangeMorphism
 import RequestProject.Reuse.BreuilRangeWindowFullness
 
-/-! fixed-family fullness and faithfulness for actual range windows. -/
+/-! UNCOMPILED fixed-family fullness and faithfulness for actual range windows. -/
 noncomputable section
 namespace VasiuICM
 universe uK uJ uQ uI

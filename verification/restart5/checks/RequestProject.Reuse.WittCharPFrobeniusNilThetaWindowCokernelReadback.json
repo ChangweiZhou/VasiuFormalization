@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPFrobeniusNilThetaWindowCokernelReadback",
+  "start_utc": "2026-11-05T16:44:39.986927+00:00",
+  "source_sha256": "dc4a25f2af8bc75607a7e03b8043cf52c981eaad30497a0e202ee109a2064afb",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaWindowCokernelReadback.olean",
+    "RequestProject/Reuse/WittCharPFrobeniusNilThetaWindowCokernelReadback.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPFrobeniusNilThetaWindowCokernelEquiv": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaWindowCokernelEquiv.olean",
+        "bytes": 220248,
+        "sha256": "4060622948bbc28ca561af780235e8ea8073e2fffe3bfc1baa39237effb50f39"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPUnitizationWindowCokernelMk": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationWindowCokernelMk.olean",
+        "bytes": 224808,
+        "sha256": "aa5ade2d8fcf1dd2a662ea8e5a76a381a7e7f62cbba045d02db8c634b781ff01"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T16:44:45.531957+00:00",
+  "log_sha256": "586e8506bcbb6fae1f80be2670371311fbcfec0cb1853ad17f59468f10e06076",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaWindowCokernelReadback.olean",
+      "bytes": 184792,
+      "sha256": "bcb4de76c74d7523badb899811f3a0d256be568c9d48261982b6476f61c44884"
+    }
+  ]
+}

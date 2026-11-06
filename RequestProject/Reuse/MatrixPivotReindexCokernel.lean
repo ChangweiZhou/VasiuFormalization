@@ -3,7 +3,7 @@ import Mathlib.Logic.Equiv.Option
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.LinearAlgebra.Quotient.Basic
 
-/-! arbitrary pivot reindexing and actual cross-carrier cokernel transport. -/
+/-! UNCOMPILED arbitrary pivot reindexing and actual cross-carrier cokernel transport. -/
 noncomputable section
 namespace VasiuICM
 universe uA

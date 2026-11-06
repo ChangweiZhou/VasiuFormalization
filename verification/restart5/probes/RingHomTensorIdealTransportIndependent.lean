@@ -1,0 +1,4 @@
+import RequestProject.Reuse.RingHomTensorIdealTransport
+set_option pp.universes true
+#check @VasiuICM.ringHomTensorTmul_mem_ideal_of_mem
+#print axioms VasiuICM.ringHomTensorTmul_mem_ideal_of_mem

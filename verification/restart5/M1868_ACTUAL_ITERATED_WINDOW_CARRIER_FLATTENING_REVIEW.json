@@ -1,0 +1,185 @@
+{
+  "review": "M1868 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T14:58:53.203415+00:00",
+  "verdict": "PASS for actual ambient iterated restricted Frobenius window carrier flattening",
+  "method": "Read-only 3 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPRestrictedFrobeniusWindowIterationCarrier": {
+      "declarations": {
+        "wittCharPRestrictedFrobeniusWindowIterationCarrierEquiv": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestrictedFrobeniusWindowIterationCarrierEquiv_zero": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestrictedFrobeniusWindowIterationCarrierEquiv_succ_tmul": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationCarrier.lean": {
+          "sha256": "f9b0b3dc17e4d8143e3f17e71e418e742147b71ce782dc1bf373ee2f95cfd386",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationCarrierIndependent.lean": {
+          "sha256": "da170c2f46a0ee7f7ed50b3e8da86bf78d589f8f7c5f71e9ccaac71d07f5562c",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationCarrierOriginalTypeConsumer.lean": {
+          "sha256": "b746aaee7b914bcc991f69a84fb24d41a9d9c9ad5e4be8f97d68677eb3111026",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowIterationCarrier.json",
+          "sha256": "5805c57766aefe568b4526300df72ff088cf2de53e3b6c4a3362e85c9bc8acde",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowIterationCarrier.log",
+              "sha256": "9b1ce4fce14cd419735872469d695c5bc025564497d682acd4097e21985a00ec",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationCarrier.lean",
+              "sha256": "f9b0b3dc17e4d8143e3f17e71e418e742147b71ce782dc1bf373ee2f95cfd386",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowIterationCarrier.olean",
+              "sha256": "9f456a3e6d063e4821832afa60f2977e0ff7cd8836333a7180b55375d428f029",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowIteration.olean",
+              "sha256": "31a4df4b187028a2a3df4786abeedca6c581a11a01a2e7cff30c6bd015fe7530",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorLinearEquiv.olean",
+              "sha256": "fa9965d0be681ce4b53753b7ecc20688d321a280da451299e7623807f40782ae",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorFlatten.olean",
+              "sha256": "c30f997ebbab9a6aa9fc02ccd1ce6b5e5ec8bca5b1ca8f9ae352d13c840dcf4c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorCoefficientCongr.olean",
+              "sha256": "60586f1f6dc16aff7e53cf7c24e626fe10fe904c1c0881f3c5b2d7ceb9a8a4a9",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/MixedTwistScalarExtensionPowers.olean",
+              "sha256": "1656deae7591c384f73aa561e1478e5cefb62461c68c86c4ca3f4fbb294d16be",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-window-iteration-carrier-independent-20261105T145635Z.json",
+          "sha256": "ea359f15b9d3941cf2f5f35ef439b3cf135315c4ab1cc69d7cb790e1bc488719",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-window-iteration-carrier-independent-20261105T145635Z.log",
+              "sha256": "403df0c8af6d6a0c04e4b2aec40db639d667b8bc3bfc3ccbd4d7dbb455cd345e",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationCarrierIndependent.lean",
+              "sha256": "da170c2f46a0ee7f7ed50b3e8da86bf78d589f8f7c5f71e9ccaac71d07f5562c",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-window-iteration-carrier-consumer-20261105T145640Z.json",
+          "sha256": "c7d6110066948d32455c3121c333b5fab29fd689fb304c34369d432d8fc2666c",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-window-iteration-carrier-consumer-20261105T145640Z.log",
+              "sha256": "06550d487e3ce92bf50bf0a6e83f8a07e37002632a62abb240d5c5d1386192da",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationCarrierOriginalTypeConsumer.lean",
+              "sha256": "b746aaee7b914bcc991f69a84fb24d41a9d9c9ad5e4be8f97d68677eb3111026",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true,
+      "diagnostics": {
+        "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowIterationCarrier.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/restricted-window-iteration-carrier-independent-20261105T145635Z.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/restricted-window-iteration-carrier-consumer-20261105T145640Z.log": []
+      },
+      "native_structure_consumer": {
+        "full_LinearEquiv_reconstruction": true,
+        "fields": [
+          "toFun",
+          "invFun",
+          "left_inv",
+          "right_inv",
+          "map_add'",
+          "map_smul'"
+        ],
+        "native_source": "Carrier of actual iterated WeakFrameWindow object with its bundled module",
+        "native_target": "ringHomTensorCarrier at twistedCoefficientPower sigma j with explicit ringHomTensorAddCommGroup and ringHomTensorTargetModule"
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "context": "Prime p, CharP A, perfect char-p residue field k, surjective rho with kernel^n=bottom, actual restricted-frame WeakFrameWindow X. Bundled carrier universe max uA uP; residue universe independent. Iteration j independent of residue bound n.",
+    "construction": "E_0 is inverse native TensorProduct.lid for identity twist. E_(j+1) tensors E_j along sigma, flattens sigma outside power(j), then applies coefficient congruence from sigma.comp power(j) to power(j+1). The commuting-power proof is derived with f=sigma and rfl, not assumed.",
+    "zero_readback": "E_0 x = 1 tensor x by rfl.",
+    "successor_readback": "E_(j+1)(a tensor E_j.symm(b tensor x)) = (sigma(b)*a) tensor x. Proof unfolds the actual three-equivalence composite and uses tensor-congr tmul, apply_symm_apply, flatten tmul and coefficient-congr tmul.",
+    "no_extra_hypotheses": "No supplied carrier equivalence or commutation premise. No extra perfectness of A, sigma surjectivity, flatness, or coordinate data.",
+    "exclusions": [
+      "Hodge compatibility",
+      "F or D operator compatibility",
+      "identification of categorical V iteration with earlier native dependent V iteration",
+      "automatic optional nilpotence",
+      "geometric or equivalence-of-window-categories conclusion"
+    ],
+    "failures": "Packet reports none; final named, Independent, full consumer logs have no warning/error diagnostics.",
+    "publication": "Private beyond authorized M1834 cutoff."
+  }
+}

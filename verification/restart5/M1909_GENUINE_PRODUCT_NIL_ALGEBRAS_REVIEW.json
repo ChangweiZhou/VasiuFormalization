@@ -1,0 +1,702 @@
+{
+  "milestone": "M1909",
+  "verdict": "accepted_narrow_mathematical_claims",
+  "review_utc": "2026-11-06T15:27:10.092918+00:00",
+  "method": "Independent read-only Lean source/native-type/consumer and current-byte receipt/log/compiler/archive/artifact/direct-dependency review. No Lean compilation, source edits, uploads, or global harness.",
+  "scope": "Genuine componentwise product nil-algebras and split algebra maps only.",
+  "exports": {
+    "NilpotentSplitTestProduct": [
+      "productFst",
+      "productSnd",
+      "product_joint_zero",
+      "augmentation_power_image_le",
+      "product_augmentation_pow_eq_bot"
+    ],
+    "AugmentationNilAlgebraProduct": [
+      "product",
+      "productFst",
+      "productSnd",
+      "productInl",
+      "productInr",
+      "product_mul",
+      "product_smul",
+      "product_fst_apply",
+      "product_snd_apply",
+      "product_inl_apply",
+      "product_inr_apply",
+      "product_fst_inl",
+      "product_snd_inr",
+      "product_fst_inr",
+      "product_snd_inl",
+      "product_split",
+      "product_joint_zero",
+      "categoricalFst",
+      "categoricalSnd",
+      "categoricalInl",
+      "categoricalInr"
+    ]
+  },
+  "semantic_findings": [
+    "The product carrier is literally X \u00d7 Y with existing componentwise nonunital multiplication and A scalar action. No replacement zero multiplication.",
+    "Augmentation ideal power d+e vanishes by actual Unitization fst/snd algebra maps, ideal-power image containment, and jointly detecting zero. Neither projection is assumed injective.",
+    "Bundled product nilpotence is obtained internally from X.nilpotent and Y.nilpotent; no new product-nilpotence input is required.",
+    "Base uA and carrier uX/uY are independent; product carrier universe is max uX uY. Categorical maps are deliberately fixed-uX. No extra include/let hypotheses are present.",
+    "Consumers check all exported maps/identities, nilpotent field, literal carrier, ringStructure/moduleStructure/scalarTower/commutingScalars field readbacks, and full native mk equality. Native original X/Y structures are retained.",
+    "All 26 exported declarations have standard-axiom-only print receipts."
+  ],
+  "checks": [
+    {
+      "module": "NilpotentSplitTestProduct",
+      "gate": "focused",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-product-focus-20261106T152244Z.json",
+      "receipt_sha256": "652c47b712bf5839a444035b3ec6c92ea764421916b96e8495df95276af46437",
+      "source": "/tmp/vasiu-arithmetic-base/NilpotentSplitTestProduct.lean",
+      "source_sha256": "d83dc3ccc4832866d4ebe0cf66b32040ee3bcef8a38c69322af735b3d0077f8f",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-product-focus-20261106T152244Z.log",
+      "log_sha256": "8fe5676729230f15d14cc887faa0e34c8c9b6e33852ca96c6932919bead6f597",
+      "compiler": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "exit_code": 0,
+      "artifacts": [],
+      "direct_dependencies": {},
+      "axioms": {}
+    },
+    {
+      "module": "NilpotentSplitTestProduct",
+      "gate": "named",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestProduct.json",
+      "receipt_sha256": "a1c2432fa712adf22cc7b8c39f961dfe83134aa586daddc97e41b4bbcf641c48",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NilpotentSplitTestProduct.lean",
+      "source_sha256": "d83dc3ccc4832866d4ebe0cf66b32040ee3bcef8a38c69322af735b3d0077f8f",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestProduct.log",
+      "log_sha256": "6079b06979aeff511133ebde5699591735b28a30b3072be9bf573fdff98dd0de",
+      "compiler": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "exit_code": 0,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestProduct.olean",
+          "bytes": 264128,
+          "sha256": "1d39c5c2c6331b00a40f76a7476ec6e0cbab389f7b138e7a990f4b86e06b95c6"
+        }
+      ],
+      "direct_dependencies": {
+        "RequestProject.Reuse.NilpotentSplitTestMap": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestMap.olean",
+            "bytes": 261424,
+            "sha256": "45dbdfd26bb42779a16fb01cbe4f0e9bac1f872f9b53587be78b9f6e85d39e82"
+          }
+        ]
+      },
+      "axioms": {}
+    },
+    {
+      "module": "NilpotentSplitTestProduct",
+      "gate": "Independent",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-NilpotentSplitTestProduct-Independent-20261106T152308Z.json",
+      "receipt_sha256": "729431c159e4d7024efe853b9d43d3981dfa179d89e560b08e1d856327e196c8",
+      "source": "/tmp/vasiu-arithmetic-base/NilpotentSplitTestProductIndependent.lean",
+      "source_sha256": "ade9e7dcd32b1fd1d8eef6aeecf6e13f4e200d411b11d408ba5f4e260ac77445",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-NilpotentSplitTestProduct-Independent-20261106T152308Z.log",
+      "log_sha256": "706845d3fea2be683b608cb1ac448bd10e176aba8c2e532cdb6ff3171f45d97a",
+      "compiler": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "exit_code": 0,
+      "artifacts": [],
+      "direct_dependencies": {},
+      "axioms": {
+        "VasiuNilpotentSplitTest.productFst": [
+          "propext",
+          "Quot.sound"
+        ],
+        "VasiuNilpotentSplitTest.productSnd": [
+          "propext",
+          "Quot.sound"
+        ],
+        "VasiuNilpotentSplitTest.product_joint_zero": [
+          "propext",
+          "Quot.sound"
+        ],
+        "VasiuNilpotentSplitTest.augmentation_power_image_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuNilpotentSplitTest.product_augmentation_pow_eq_bot": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "NilpotentSplitTestProduct",
+      "gate": "OriginalTypeConsumer",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-NilpotentSplitTestProduct-OriginalTypeConsumer-20261106T152310Z.json",
+      "receipt_sha256": "a8dc2d02e0a287be765216b2e598e2039bfc2b0689c9ff187dea2fb783e789bd",
+      "source": "/tmp/vasiu-arithmetic-base/NilpotentSplitTestProductOriginalTypeConsumer.lean",
+      "source_sha256": "8009dcf3d21b7d76885e2eecda721c7d9cf0f7ff0b94d70126d3bd2e61fabd8e",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-NilpotentSplitTestProduct-OriginalTypeConsumer-20261106T152310Z.log",
+      "log_sha256": "50c2ae905f37b1263b3f9df86fdb105d650a29b30285bcc0616e284f37ccb4ce",
+      "compiler": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "exit_code": 0,
+      "artifacts": [],
+      "direct_dependencies": {},
+      "axioms": {}
+    },
+    {
+      "module": "AugmentationNilAlgebraProduct",
+      "gate": "focused",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-bundled-focus-20261106T152357Z.json",
+      "receipt_sha256": "b0b569fceca6e1ebf4dd3f4071fa764b3635fd64612ab90046d759890af18739",
+      "source": "/tmp/vasiu-arithmetic-base/AugmentationNilAlgebraProduct.lean",
+      "source_sha256": "cece65e92a875f54390749ebe68d4b0295b4827aa25b4287d95887cff6a3d47f",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-bundled-focus-20261106T152357Z.log",
+      "log_sha256": "706b8d601770c58e5616cce612a44c1fe37f944c5581a5a690dcc76aff6c30ab",
+      "compiler": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "exit_code": 0,
+      "artifacts": [],
+      "direct_dependencies": {},
+      "axioms": {}
+    },
+    {
+      "module": "AugmentationNilAlgebraProduct",
+      "gate": "named",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.AugmentationNilAlgebraProduct.json",
+      "receipt_sha256": "2a0d86e2a6c4a800c57b781b4fcf866217c170f05e6aa83cf7688efef7dd9a80",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/AugmentationNilAlgebraProduct.lean",
+      "source_sha256": "cece65e92a875f54390749ebe68d4b0295b4827aa25b4287d95887cff6a3d47f",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.AugmentationNilAlgebraProduct.log",
+      "log_sha256": "cf54ea5ba042992841ecf83b47be5285a7141e5f8e9c5b738495b11983bcaad1",
+      "compiler": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "exit_code": 0,
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/AugmentationNilAlgebraProduct.olean",
+          "bytes": 215128,
+          "sha256": "5d81dfe8d6a86909de75dc25fe1f342cc9d7693698aa818456087059f02b3554"
+        }
+      ],
+      "direct_dependencies": {
+        "RequestProject.Reuse.AugmentationNilAlgebraCategory": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/AugmentationNilAlgebraCategory.olean",
+            "bytes": 325192,
+            "sha256": "e7a34c76ef90ba7e964d02cc30e65e32832ebae0389d80077b373e4c17c0b2a5"
+          }
+        ],
+        "RequestProject.Reuse.NilpotentSplitTestProduct": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestProduct.olean",
+            "bytes": 264128,
+            "sha256": "1d39c5c2c6331b00a40f76a7476ec6e0cbab389f7b138e7a990f4b86e06b95c6"
+          }
+        ]
+      },
+      "axioms": {}
+    },
+    {
+      "module": "AugmentationNilAlgebraProduct",
+      "gate": "Independent",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-AugmentationNilAlgebraProduct-Independent-20261106T152603Z.json",
+      "receipt_sha256": "c25ff3b5f19ddcbbea991b2651896686f540a70fcff576b662b2b08099fa766f",
+      "source": "/tmp/vasiu-arithmetic-base/AugmentationNilAlgebraProductIndependent.lean",
+      "source_sha256": "fe40f20465e845d9e775d7a75db652ac546d500581875da6b92a3f04ad6c9bb2",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-AugmentationNilAlgebraProduct-Independent-20261106T152603Z.log",
+      "log_sha256": "b3b43ad5521f658017882339a1d1c4a150afc5cb330a9f521543a8dbccc5dfb0",
+      "compiler": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "exit_code": 0,
+      "artifacts": [],
+      "direct_dependencies": {},
+      "axioms": {
+        "VasiuICM.AugmentationNilAlgebra.product": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.productFst": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.productSnd": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.productInl": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.productInr": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.product_mul": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.product_smul": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.product_fst_inl": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.product_snd_inr": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.product_fst_inr": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.product_snd_inl": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.product_split": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.product_joint_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.categoricalFst": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.categoricalSnd": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.categoricalInl": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.categoricalInr": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.product_fst_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.product_snd_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.product_inl_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.product_inr_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "AugmentationNilAlgebraProduct",
+      "gate": "OriginalTypeConsumer",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-AugmentationNilAlgebraProduct-OriginalTypeConsumer-20261106T152616Z.json",
+      "receipt_sha256": "1f4d42a4cc856e5acb231df79cf058962b2b160f5184449cb5e12e514857dfb3",
+      "source": "/tmp/vasiu-arithmetic-base/AugmentationNilAlgebraProductOriginalTypeConsumer.lean",
+      "source_sha256": "e44a2298063226be624c6686181ec2debece59724a6fe12054c9608cea07d534",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-AugmentationNilAlgebraProduct-OriginalTypeConsumer-20261106T152616Z.log",
+      "log_sha256": "e922fc2b11e70a739aaa05ccb77896f9e420d1fe6e6ea9eef5ec41262300375e",
+      "compiler": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "exit_code": 0,
+      "artifacts": [],
+      "direct_dependencies": {},
+      "axioms": {}
+    }
+  ],
+  "dependency_chain": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestAlgebra.json",
+      "receipt_sha256": "d75f749c4682feb5e562b9cced33ad85c6fbce8b164f891edaded2509f4e5ca3",
+      "source_sha256": "3e46db78a109276e31eb357b0cbc162d2841ef4a1a79d3c7d3583151e8f5f0eb",
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestAlgebra.olean",
+          "bytes": 187072,
+          "sha256": "3a7f0e423b063750366e9dcede5840c1bc214aa46ebd230016b160c373890b7e"
+        }
+      ],
+      "direct_dependencies": {
+        "Mathlib.Algebra.Algebra.Unitization": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.ilean",
+            "bytes": 93752,
+            "sha256": "eae6c8c59389027a5dfe180db7d3dd45877b86437335a4aef6645317fe8bc7e8"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.ilean.hash",
+            "bytes": 16,
+            "sha256": "f2f766208a244c2c5d67bd33a9234eb87f1bb238b64ac1dfc84060054e4b4131"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.ir",
+            "bytes": 77728,
+            "sha256": "8f259aefd98fc289a23672033ad0515ff998b1412ec234882abb06a83c66e937"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.ir.hash",
+            "bytes": 16,
+            "sha256": "aa93b9e70862d8a4d18095bc4b4ff3c58ac031388cf84fd72d7cd9a9bae62a9d"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.olean",
+            "bytes": 1181848,
+            "sha256": "57314d237f04d122f12f0d7c26114ecef6582c20272322a0aed064994e09e10a"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.olean.hash",
+            "bytes": 16,
+            "sha256": "b081c5055a064323bf472cfabcc14f78078ea69598cd97d79aa2af82f81b995f"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.olean.private",
+            "bytes": 724744,
+            "sha256": "0f814894ef67dfa373c3e1c04b32958d1d30c410b5f41efd33d298e0a24a181f"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.olean.private.hash",
+            "bytes": 16,
+            "sha256": "9f984667b02c04daa21508a752c7679438fbd1d679a61f529d67f054844a9bd0"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.olean.server",
+            "bytes": 41672,
+            "sha256": "cf586196c9fe6c6c8d87ce9c5691dde3d4e25ab79c488ee5f25f3bdf1ab22f44"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.olean.server.hash",
+            "bytes": 16,
+            "sha256": "dc703a003cdcce2716d2d57a6df0a6067548d8fc56668ca22441dc3675139dcc"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.trace",
+            "bytes": 247,
+            "sha256": "f1f9b345ba5b1bb1de5a545c0a2e3973c40484e8024dd87e49c32476791f727a"
+          }
+        ],
+        "Mathlib.Algebra.CharP.Algebra": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.ilean",
+            "bytes": 20451,
+            "sha256": "0b0ae0eac07308570ceb36d311524cd89d31c048570fd6cd186f0a3d2583630c"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.ilean.hash",
+            "bytes": 16,
+            "sha256": "2d52e11c24eb9d7ebea0557a032151d6624c6efb3a5d3ee694b31938fe17179f"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.ir",
+            "bytes": 1584,
+            "sha256": "60d08e9ea13fbe1da84185b88e453a52d853b96a66e25bca20658a51e334cef0"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.ir.hash",
+            "bytes": 16,
+            "sha256": "48b5433e45cf33ec74323241306912b6ce3e74f091f3cff5a28383a229fa3ea8"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.olean",
+            "bytes": 94144,
+            "sha256": "a2d64f3627aef27e8eadc0586f7d793216438a714e141b58d44ea20241904cc7"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.olean.hash",
+            "bytes": 16,
+            "sha256": "b74f5d399222377f7b37c482c7b1f9c1b8067012feedb69905d7bc890c774b05"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.olean.private",
+            "bytes": 98592,
+            "sha256": "23ebcf2e91383b3f4ab340c48b290ecaa20535c923604493b94ca3b6f102ab21"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.olean.private.hash",
+            "bytes": 16,
+            "sha256": "efc82d5936caac353a4201e8414b19bfc6b4657fc05dbaa078e2b7ae685474fb"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.olean.server",
+            "bytes": 13344,
+            "sha256": "fb0ceaeaf414d85d216689e9a13bff31a7ee37186f5c2186099b52e6d8cb3104"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.olean.server.hash",
+            "bytes": 16,
+            "sha256": "95fc08676a75482dd048821ff3539be132c59b48f87ff6fd706a77102279512e"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.trace",
+            "bytes": 247,
+            "sha256": "96fa6d5f889e828636b01d7bc160873305260771e574a31f869906eba65450dc"
+          }
+        ],
+        "Mathlib.RingTheory.Ideal.Maps": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ilean",
+            "bytes": 154006,
+            "sha256": "f9ea0d1c6e15b94519866178d2b4d72b0a6b92c908b2812f87e5ad0c8184107b"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ilean.hash",
+            "bytes": 16,
+            "sha256": "a39eaa801e225614233fee1042d0f3a0d68b9d3b18092be4ac4d52fc4dbf1b9c"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ir",
+            "bytes": 18040,
+            "sha256": "aff82fa8e0e03d4ede2362115b07cd93689ea900b324ce52a6b9b22dc59ac6a2"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ir.hash",
+            "bytes": 16,
+            "sha256": "db1a0e5b84803fb42527ccbe16898e304c4823f767b00a3424fc27df1eadc58e"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean",
+            "bytes": 906872,
+            "sha256": "65cb4d3e3b9ca3f13db4ead7621912b58d013b1285ee6f366554d273c249cfa1"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.hash",
+            "bytes": 16,
+            "sha256": "3a9433172e1bf1f72cd115c820c7000ca4d0c868adb22723e638a564b07cc0c8"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.private",
+            "bytes": 1695240,
+            "sha256": "258e97836eea88c76a9812020713a4f5be7d672478f1cc7b9a5128b1558a2e05"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.private.hash",
+            "bytes": 16,
+            "sha256": "8e216be63c31ecfae52e5afbf9e515080a00d4498607274ff7eaa640a1ecd582"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.server",
+            "bytes": 54272,
+            "sha256": "fa052469c2e2b298eeb6d16ef68152ac7b68e3d0a96e39eee3d9551037d483b2"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.server.hash",
+            "bytes": 16,
+            "sha256": "65a41f4f9a9e2d091fc4eadc25347fb45a77828793f2a6624d76f5d2fdc96773"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.trace",
+            "bytes": 247,
+            "sha256": "a7d2ade34954bafee07b35fdb23c307881ec0aa5f116155650db3121ad361904"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestMap.json",
+      "receipt_sha256": "1f064b6b47b91a5920c1a8fe620abc2beceb7d87612f9bb6b661bcf4b13a4e34",
+      "source_sha256": "33bd69732352105f90e8f056b1d549a19781763c76ca115debe3235da0fd3824",
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestMap.olean",
+          "bytes": 261424,
+          "sha256": "45dbdfd26bb42779a16fb01cbe4f0e9bac1f872f9b53587be78b9f6e85d39e82"
+        }
+      ],
+      "direct_dependencies": {
+        "RequestProject.Reuse.NilpotentSplitTestAlgebra": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestAlgebra.olean",
+            "bytes": 187072,
+            "sha256": "3a7f0e423b063750366e9dcede5840c1bc214aa46ebd230016b160c373890b7e"
+          }
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.AugmentationNilAlgebraCategory.json",
+      "receipt_sha256": "ab3bf9ebc6b05a9adc219cef216efb5023805ce11ccebc39c521a268e8c29fcd",
+      "source_sha256": "6b46f439154810630854d20b5c6c99a64a008d376f01e3f2536559778b006d19",
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/AugmentationNilAlgebraCategory.olean",
+          "bytes": 325192,
+          "sha256": "e7a34c76ef90ba7e964d02cc30e65e32832ebae0389d80077b373e4c17c0b2a5"
+        }
+      ],
+      "direct_dependencies": {
+        "RequestProject.Reuse.NilpotentSplitTestMap": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestMap.olean",
+            "bytes": 261424,
+            "sha256": "45dbdfd26bb42779a16fb01cbe4f0e9bac1f872f9b53587be78b9f6e85d39e82"
+          }
+        ],
+        "Mathlib.CategoryTheory.ConcreteCategory.Basic": [
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.ilean",
+            "bytes": 16462,
+            "sha256": "b2f5ef3493a86532e47e2483a7870bc7996e5a5304ce74bfc9e04d3f8b6134d3"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.ilean.hash",
+            "bytes": 16,
+            "sha256": "16605aa9a71f3c9a3c9aaa63b181498c8f01267380cfce91526904cabbc572d0"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.ir",
+            "bytes": 18592,
+            "sha256": "0c09f86f2656021fc451a91a079753c778cab7000d064ae683e12924d6005505"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.ir.hash",
+            "bytes": 16,
+            "sha256": "507c43ad9fd921f47d6b443c82a0350a089beb9a429f659c95c9113cbf671aa8"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.olean",
+            "bytes": 253768,
+            "sha256": "ec7bf113e4f494a99fc7bd1e4862c0ca5e0f7e3c5faafbe57179c63a0026f323"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.olean.hash",
+            "bytes": 16,
+            "sha256": "0a4874f3571199dbdd7608880cb6270356325637a55d36b55667ef92f99c4a1a"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.olean.private",
+            "bytes": 84448,
+            "sha256": "f31a0af86bd681f9112296e2dfd6421efcc70a36ab0d5a592ba4de70676c698e"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.olean.private.hash",
+            "bytes": 16,
+            "sha256": "3c1ab72f072a79e0369a8ed2044b447b423ca7999ba2e45740ccf0562cfaa5a9"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.olean.server",
+            "bytes": 12176,
+            "sha256": "86b2a5e0b0475630eb2d079f7a6b11900c6cedbb0ce26d78657b6f3bf30eacb6"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.olean.server.hash",
+            "bytes": 16,
+            "sha256": "970a7520d861d1859de9fc2cd108d71221b8c053b4f627b7bba1d32ad9454e72"
+          },
+          {
+            "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.trace",
+            "bytes": 247,
+            "sha256": "2b006ab5a6b414c7b301f89115e2a179dcb9946c21df81339f01bf4b3485b5c4"
+          }
+        ]
+      }
+    }
+  ],
+  "compiler_archive": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-runtime-restored-20261106/lean-4.28.0-linux.tar.zst",
+    "sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd"
+  },
+  "failure_history": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-AugmentationNilAlgebraProduct-Independent-20261106T152441Z.json",
+      "receipt_sha256": "e7c657bf437934e560e89b2bb056fbd0c5ebc19b3fff74c9679beb39cdbc2b27",
+      "log_sha256": "a90e48e1bdddc22366b917d12b36a0ac1118963351e87a3d65829029b9dbd762",
+      "exit_code": 1,
+      "preserved_sources": [
+        "/tmp/vasiu-arithmetic-base/m1909-history/AugmentationNilAlgebraProductIndependentFailed1.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-AugmentationNilAlgebraProduct-Independent-20261106T152519Z.json",
+      "receipt_sha256": "9e0d33bc78be5e9abf3ef2d105313264c73331a6d319037b4d92ad41d8355431",
+      "log_sha256": "4f35d4805cc20f50b87d252ba0da21abc6f864a87d540551d52b41130ee1f8ae",
+      "exit_code": 1,
+      "preserved_sources": [
+        "/tmp/vasiu-arithmetic-base/m1909-history/AugmentationNilAlgebraProductIndependentFailed2.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-bundled-focus-20261106T152336Z.json",
+      "receipt_sha256": "557dece0ff5893d69bebc1de1307577dab662a7c9c6d40b00ce793d31b85f8d6",
+      "log_sha256": "ff8d6693f31669ff2f981099ba60e2decf10309008259688669b6c19c9a21e95",
+      "exit_code": 1,
+      "preserved_sources": [
+        "/tmp/vasiu-arithmetic-base/m1909-history/AugmentationNilAlgebraProductFailed1.lean"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1909-product-focus-20261106T152231Z.json",
+      "receipt_sha256": "b8263dbbfdc27dc8c900c4fd4a60d8cd93c5b28db7442aeb111ae7c9c39499e0",
+      "log_sha256": "4f5a24c2e0cb4a28eafa8819f6f10d7774f3f7e74e207d28a6242cfa463a5830",
+      "exit_code": 1,
+      "preserved_sources": [
+        "/tmp/vasiu-arithmetic-base/m1909-history/NilpotentSplitTestProductFailed1.lean"
+      ]
+    }
+  ],
+  "additional_preserved_sources": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1909-history/AugmentationNilAlgebraProductFailed1.lean",
+      "sha256": "25ca20bf891bbfb02ddbb4a2d5d9f83f4e24cd608ffd652b1fdad5c0400b3282"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1909-history/AugmentationNilAlgebraProductIndependentFailed1.lean",
+      "sha256": "7896a4b625fcc40d5639496225164cb92617ede31f911b974d23bf04c1bd5c90"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1909-history/AugmentationNilAlgebraProductIndependentFailed2.lean",
+      "sha256": "3d8a8256746a3aa8d60f380d75c4b176e7b9d8d3900334500ede31f5f1998548"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1909-history/AugmentationNilAlgebraProductOriginalTypeConsumerUnrun1.lean",
+      "sha256": "dccc0817651ff9b39cf65cebb6a2775817113d34bdc71211d1cc921e7d82bbee"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1909-history/AugmentationNilAlgebraProductOriginalTypeConsumerUnrun2.lean",
+      "sha256": "b573fd4fa6b46cfe0a2d9e75ba3f0e34d1819c785abaa99d59f7947822061bf2"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1909-history/NilpotentSplitTestProductFailed1.lean",
+      "sha256": "a8401ad6d355a1d65f0c0373984d2e8800d5f40207eabfd9cb336c7fed062d71"
+    }
+  ],
+  "consumer_dependency_binding": "Focused consumer receipts omit dependency fields; current named artifact and direct-dependency hashes were independently checked and bound here. Consumer timestamps follow successful named builds; sources import the corresponding named module.",
+  "nonclaims": [
+    "No G product comparison.",
+    "No functor additivity.",
+    "No coordinate bijection.",
+    "No representation theorem."
+  ]
+}

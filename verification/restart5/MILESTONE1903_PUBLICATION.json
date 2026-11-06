@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T17:46:08.950558+00:00",
+  "status": "checked-local; actual first order coordinate inclusions; post-publication cutoff",
+  "parent_milestone": 1902,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.FirstOrderCoordinateInclusions"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/FirstOrderCoordinateInclusions.lean",
+      "original_sha256": "fbd20266ae1fd0a0328f76e3b507db4cf2289924f87d3aba472d9702cd68d2f7"
+    },
+    {
+      "path": "verification/restart5/M1903_ACTUAL_FIRST_ORDER_COORDINATE_INCLUSIONS_REVIEW.json",
+      "original_sha256": "bea040ad903a7991b437f90f4ab59fe7e329172a179fe996e991cb8e1b2e2b27"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1903.md",
+      "original_sha256": "5fea91cc484fe81ffb432fdf1b510a9d879eb267a58c6b11b3d8778f83afd02d"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FirstOrderCoordinateInclusions.json",
+      "original_sha256": "a0c7ce7938c75bc0161ad26fecf601e80bbf8247c1d314d5b1156ac7729c938b"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FirstOrderCoordinateInclusions.log",
+      "original_sha256": "62d0409563eaa6f515dcd8f4e9c608997e0da9d9d708646b8082c09972348df6"
+    },
+    {
+      "path": "verification/restart5/checks/m1903-coordinate-inclusions-consumer-v2-20261105T174326Z.json",
+      "original_sha256": "022c74dd5d91053d0d1455386e936c7cfd44fe7239d86fe7726faad8be2cc52b"
+    },
+    {
+      "path": "verification/restart5/checks/m1903-coordinate-inclusions-consumer-v2-20261105T174326Z.log",
+      "original_sha256": "0bc3e4c520a2d9c0515078d11f78b029b750ae8db14e296eea931555e0742079"
+    },
+    {
+      "path": "verification/restart5/checks/m1903-coordinate-inclusions-independent-v1-20261105T174256Z.json",
+      "original_sha256": "ea2f8551e09e9813fb05a21a62b60fbfb30f947a93652989bb4735a42e3f9d20"
+    },
+    {
+      "path": "verification/restart5/checks/m1903-coordinate-inclusions-independent-v1-20261105T174256Z.log",
+      "original_sha256": "69148a07446e59bdccc1aa959164dcab1d17c91a5785c1aa5bee4bb66a6df432"
+    },
+    {
+      "path": "verification/restart5/probes/FirstOrderCoordinateInclusionsIndependent.lean",
+      "original_sha256": "aea670af394fe4a32ca128976d50b103a3d390149adb542dac23834fe26fc294"
+    },
+    {
+      "path": "verification/restart5/probes/FirstOrderCoordinateInclusionsOriginalTypeConsumer.lean",
+      "original_sha256": "919935d88c14da9132a0f279935570b51935d6fd62ea0521d0cc7f996fa86eec"
+    }
+  ]
+}

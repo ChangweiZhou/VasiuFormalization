@@ -2,7 +2,7 @@ import RequestProject.Reuse.WittFinTwoBreuilCokernelResidueBasis
 import RequestProject.Reuse.BreuilRangeWindowOperators
 import RequestProject.Reuse.OriginalWeakHodgeNormalCoordinates
 
-/-! actual range-window operators with produced normal Hodge coordinates.
+/-! UNCOMPILED actual range-window operators with produced normal Hodge coordinates.
 The quotient-action alignment is proved, not assumed. No group realization. -/
 noncomputable section
 namespace VasiuICM

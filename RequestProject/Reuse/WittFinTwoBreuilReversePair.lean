@@ -1,7 +1,7 @@
 import RequestProject.Reuse.BreuilCokernelReversePair
 import RequestProject.Reuse.WittFinTwoDividedFrobenius
 
-/-! actual full power-series domain specialization. No assertion
+/-! UNCOMPILED actual full power-series domain specialization. No assertion
 that a finite quotient is a domain; no cokernel freeness or group association. -/
 noncomputable section
 namespace VasiuICM

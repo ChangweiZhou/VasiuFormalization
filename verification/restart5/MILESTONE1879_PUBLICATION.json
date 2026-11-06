@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T15:43:58.902367+00:00",
+  "status": "checked-local; actual conditional iterated ideal range; post-publication cutoff",
+  "parent_milestone": 1878,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowOptionalRange"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowOptionalRange.lean",
+      "original_sha256": "eb970425c510c0cd3e78a9e1a90ac14a26a7f443d4a05eb679f2f7b401ed4805"
+    },
+    {
+      "path": "verification/restart5/M1879_ACTUAL_OPTIONAL_NILPOTENCE_ITERATED_IDEAL_RANGE_REVIEW.json",
+      "original_sha256": "6fb296cb938d00bbb0fc9d36c481ee66c1bd3b3ca54e632de31ade017bdf704a"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1879.md",
+      "original_sha256": "228b6e68007184cadb2132f3fdea260a224976fd985e78c344aa53dae93fd81a"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowOptionalRange.json",
+      "original_sha256": "e452d7676fc23511893748326f8110a265067845a8bee0764243333914a02039"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowOptionalRange.log",
+      "original_sha256": "af7453fd4e298b44a63d101e7433691cbfa5533bd787f7f9e57dd66c2228568f"
+    },
+    {
+      "path": "verification/restart5/checks/m1879-consumer-20261105T154147Z.json",
+      "original_sha256": "aa41713656b5558478347d1faa5c8de2b95757a9a8e5a7ba133052a782dcd843"
+    },
+    {
+      "path": "verification/restart5/checks/m1879-consumer-20261105T154147Z.log",
+      "original_sha256": "172c2ac906cb5ed2af4e35aaa081601d304b1c0ac5756044e0ce70fed03fb151"
+    },
+    {
+      "path": "verification/restart5/checks/m1879-independent-20261105T154144Z.json",
+      "original_sha256": "81f10c57869e66926092e2a818b45cc82bd4d866705ba4989d54503cd8676bb1"
+    },
+    {
+      "path": "verification/restart5/checks/m1879-independent-20261105T154144Z.log",
+      "original_sha256": "7b44eb52b0a81035a3ef6416c4f8b0e63471a78e64a48c8275541d8e7a4cae7e"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedFrobeniusWindowOptionalRangeIndependent.lean",
+      "original_sha256": "b9048f8dfb88f258975337e3fcd7a69987b3a788dcfec0efa4fef8a6cae32330"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedFrobeniusWindowOptionalRangeOriginalTypeConsumer.lean",
+      "original_sha256": "28efbc05c91380c052829c4fc8eed2a92df7134ec43d886393fdd3b38f18bab9"
+    }
+  ]
+}

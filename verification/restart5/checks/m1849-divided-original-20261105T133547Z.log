@@ -1,0 +1,32 @@
+import took 1.67s
+/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientDividedAgreementOriginalTypeConsumer.lean:37:6: warning: unused variable `opσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientDividedAgreementOriginalTypeConsumer.lean:38:6: warning: unused variable `specσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientDividedAgreementOriginalTypeConsumer.lean:39:6: warning: unused variable `hpσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of CoeFun took 865ms
+typeclass inference of CoeFun took 316ms
+typeclass inference of CoeFun took 918ms
+typeclass inference of CoeFun took 307ms
+let-to-have transformation took 935ms
+type checking took 442ms
+elaboration took 797ms
+cumulative profiling times:
+	attribute application 0.98ms
+	elaboration 913ms
+	fix level params 3.06ms
+	import 1.67s
+	initialization 30.3ms
+	instantiate metavars 0.0543ms
+	interpretation 224ms
+	let-to-have transformation 935ms
+	linting 8.95ms
+	parsing 8.23ms
+	process pre-definitions 8.09ms
+	share common exprs 7.64ms
+	type checking 447ms
+	typeclass inference 5.22s

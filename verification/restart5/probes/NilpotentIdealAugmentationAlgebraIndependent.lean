@@ -1,0 +1,28 @@
+import RequestProject.Reuse.NilpotentIdealAugmentationAlgebra
+/-! Explicit universe/context and axiom inspection. -/
+set_option pp.universes true
+set_option pp.explicit true
+#print VasiuICM.NilpotentIdealAugmentation.idealScalarTower
+#print VasiuICM.NilpotentIdealAugmentation.idealCommutingScalars
+#print VasiuICM.NilpotentIdealAugmentation.inclusion
+#print VasiuICM.NilpotentIdealAugmentation.lift
+#print VasiuICM.NilpotentIdealAugmentation.map_augmentation_le
+#print VasiuICM.NilpotentIdealAugmentation.lift_injOn_augmentation
+#print VasiuICM.NilpotentIdealAugmentation.augmentation_pow_eq_bot
+#print VasiuICM.NilpotentIdealAugmentation.augmentation_pow_succ_eq_bot
+#print VasiuICM.NilpotentIdealAugmentation.ofPowEqBot
+#print VasiuICM.NilpotentIdealAugmentation.ofPositivePowEqBot
+#print axioms VasiuICM.NilpotentIdealAugmentation.idealScalarTower
+#print axioms VasiuICM.NilpotentIdealAugmentation.idealCommutingScalars
+#print axioms VasiuICM.NilpotentIdealAugmentation.inclusion
+#print axioms VasiuICM.NilpotentIdealAugmentation.lift
+#print axioms VasiuICM.NilpotentIdealAugmentation.map_augmentation_le
+#print axioms VasiuICM.NilpotentIdealAugmentation.lift_injOn_augmentation
+#print axioms VasiuICM.NilpotentIdealAugmentation.augmentation_pow_eq_bot
+#print axioms VasiuICM.NilpotentIdealAugmentation.augmentation_pow_succ_eq_bot
+#print axioms VasiuICM.NilpotentIdealAugmentation.ofPowEqBot
+#print axioms VasiuICM.NilpotentIdealAugmentation.ofPositivePowEqBot
+#print VasiuICM.NilpotentIdealAugmentation.lift_apply
+#print VasiuICM.NilpotentIdealAugmentation.lift_coe
+#print axioms VasiuICM.NilpotentIdealAugmentation.lift_apply
+#print axioms VasiuICM.NilpotentIdealAugmentation.lift_coe

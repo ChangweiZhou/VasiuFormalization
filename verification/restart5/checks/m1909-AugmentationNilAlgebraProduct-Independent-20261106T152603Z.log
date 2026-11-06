@@ -1,0 +1,47 @@
+import took 1.55s
+'VasiuICM.AugmentationNilAlgebra.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AugmentationNilAlgebra.productFst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AugmentationNilAlgebra.productSnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AugmentationNilAlgebra.productInl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AugmentationNilAlgebra.productInr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AugmentationNilAlgebra.product_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AugmentationNilAlgebra.product_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AugmentationNilAlgebra.product_fst_inl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AugmentationNilAlgebra.product_snd_inr' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 117ms
+'VasiuICM.AugmentationNilAlgebra.product_fst_inr' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 112ms
+'VasiuICM.AugmentationNilAlgebra.product_snd_inl' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 104ms
+'VasiuICM.AugmentationNilAlgebra.product_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 105ms
+'VasiuICM.AugmentationNilAlgebra.product_joint_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AugmentationNilAlgebra.categoricalFst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AugmentationNilAlgebra.categoricalSnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AugmentationNilAlgebra.categoricalInl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AugmentationNilAlgebra.categoricalInr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AugmentationNilAlgebra.product_fst_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 106ms
+'VasiuICM.AugmentationNilAlgebra.product_snd_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 122ms
+'VasiuICM.AugmentationNilAlgebra.product_inl_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 118ms
+'VasiuICM.AugmentationNilAlgebra.product_inr_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.899ms
+	compilation (IR) 3.32ms
+	compilation (LCNF base) 12.1ms
+	compilation (LCNF mono) 3.06ms
+	elaboration 2.99s
+	fix level params 5.62ms
+	import 1.55s
+	initialization 34.8ms
+	instantiate metavars 0.537ms
+	interpretation 412ms
+	let-to-have transformation 0.0548ms
+	linting 23.8ms
+	parsing 12.5ms
+	process pre-definitions 45.6ms
+	share common exprs 15.4ms
+	type checking 917ms
+	typeclass inference 5.89s

@@ -1,7 +1,7 @@
 import RequestProject.Reuse.PrincipalNormalRepresentationInverse
 import Mathlib.LinearAlgebra.Quotient.Basic
 
-/-! explicit forward principal-normal operator construction.
+/-! UNCOMPILED: explicit forward principal-normal operator construction.
 No group-to-window association or reverse classification is asserted. -/
 noncomputable section
 namespace VasiuICM

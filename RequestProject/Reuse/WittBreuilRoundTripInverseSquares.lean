@@ -1,7 +1,7 @@
 import RequestProject.Reuse.WittBreuilRoundTripPairSquares
 import RequestProject.Reuse.BreuilPairInverseComparison
 
-/-! actual same-tuple two-way Breuil comparison. No category equivalence. -/
+/-! UNCOMPILED actual same-tuple two-way Breuil comparison. No category equivalence. -/
 noncomputable section
 namespace VasiuICM
 universe uK uQ uI

@@ -1,0 +1,34 @@
+{
+  "utc": "2026-11-06T15:30:04.896804+00:00",
+  "latest_accepted": "M1909",
+  "source_version": 1091,
+  "index_version": 792,
+  "source_library_file_id": "libfile_f96283c311d481919700dae167374e2b",
+  "index_library_file_id": "libfile_be9c961cecb881919fda4cb4225057e5",
+  "remote_readback": {
+    "CACHE_INDEX.json": {
+      "bytes": 18498854,
+      "sha256": "1f3301361623630eba19ccdf8be6f548907823229e0dec370b654c1b675ac6c1"
+    },
+    "M1909-compiled-cache.zip": {
+      "bytes": 159545,
+      "sha256": "1297838f53f4008912ad9bcf8435b5c738503c74b682741e44f8d6b40fb8f478"
+    },
+    "current-source-recovery-20261106-M1909.zip": {
+      "bytes": 131104154,
+      "sha256": "a2947696d2ae60755bd7c852e5ebee32137fad82104c6628bb34aec2d0918e94"
+    }
+  },
+  "archive_crc_verified": true,
+  "all_internal_hashes_verified": true,
+  "all_original_source1090_members_preserved": true,
+  "all_21_frozen_packet_files_exact": true,
+  "new_cache_artifacts_exact": true,
+  "prior_cache_chunks_unchanged": true,
+  "official_restoration_chunks_unchanged": true,
+  "source_member_count": 61968,
+  "accepted_module_count": 4373,
+  "project_module_count": 4361,
+  "public_cutoff": "M1834 unchanged",
+  "private_only": true
+}

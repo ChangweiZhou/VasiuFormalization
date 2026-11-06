@@ -1,0 +1,333 @@
+{
+  "review": "M1892 independent read-only audit",
+  "reviewed_at_utc": "2026-11-05T17:05:48.464052+00:00",
+  "verdict": "PASS: actual nilpotent ideal adapter only",
+  "packet": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1892_NILPOTENT_IDEAL_ADAPTER_CHECKED_PACKET.json",
+    "sha256": "60642ede517c75b6f6d786b236016c7ce9ee40fcd5ec5ae2561abf71bafc6ea5"
+  },
+  "checks": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NilpotentIdealAugmentationAlgebra.lean",
+      "sha256": "fed23a77518c339f3a5b0ab9088f66134e9d6f12a23510a5b573207c49c48c88",
+      "match": true
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/NilpotentIdealAugmentationAlgebra.lean",
+      "sha256": "fed23a77518c339f3a5b0ab9088f66134e9d6f12a23510a5b573207c49c48c88",
+      "match": true
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/NilpotentIdealAugmentationAlgebraIndependent.lean",
+      "sha256": "88f480fff151fa12c1aac7edf2d00edec58dae9900200f2bff22af4e5d4d3dcc",
+      "match": true
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/NilpotentIdealAugmentationAlgebraOriginalTypeConsumer.lean",
+      "sha256": "947826cba2fe0d5414e6a66f54c1bec997e7bab92ddb6920d03495176bea7bab",
+      "match": true
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1892-history/NilpotentIdealAugmentationAlgebra.lean",
+      "sha256": "e00d79348f6c424b402604132da51ba0decc85a7cc9b1cf8405783eea94508f1",
+      "match": true
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1892-history/NilpotentIdealAugmentationAlgebraIndependent.lean",
+      "sha256": "aeda56e599e58c4c2dc3038d8c3adc3e957dd3e4743043d8d4a805bdc82d3dfa",
+      "match": true
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1892-history/NilpotentIdealAugmentationAlgebraOriginalTypeConsumer.lean",
+      "sha256": "8e1a6bced70d01768362a0a386679fd2e0c7c8fb71f616465801f264c5555491",
+      "match": true
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentIdealAugmentationAlgebra.json",
+      "exit_code": 0,
+      "binary_match": true,
+      "diagnostics": [],
+      "hash_chains": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentIdealAugmentationAlgebra.json",
+          "sha256": "277b0c318c3b92b195789d91ad24ec67130e48a7fe8dc020d916fc268571f2ab",
+          "match": true
+        },
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentIdealAugmentationAlgebra.log",
+          "sha256": "788684e9bee59074cd2c61686931e287745d7801f858271579a45abaff33e8d3",
+          "match": true
+        },
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NilpotentIdealAugmentationAlgebra.lean",
+          "sha256": "fed23a77518c339f3a5b0ab9088f66134e9d6f12a23510a5b573207c49c48c88",
+          "match": true
+        },
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentIdealAugmentationAlgebra.olean",
+          "sha256": "bc7886a03c5bffeb23c29d9a1078e9341bc39baca185d14fc1c9932dd52964ee",
+          "match": true
+        },
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AugmentationNilAlgebraCategory.olean",
+          "sha256": "e7a34c76ef90ba7e964d02cc30e65e32832ebae0389d80077b373e4c17c0b2a5",
+          "match": true
+        },
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IdealwiseInjectiveNilpotence.olean",
+          "sha256": "fe50488506522ee90acc8a9727b05f702b8b48bbaf71c2b9110b8269f3174140",
+          "match": true
+        }
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1892-nilpotent-ideal-consumer-v1-20261105T170130Z.json",
+      "exit_code": 0,
+      "binary_match": true,
+      "diagnostics": [],
+      "hash_chains": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1892-nilpotent-ideal-consumer-v1-20261105T170130Z.json",
+          "sha256": "17a302ef397da89deb31f3f9b8e0f590de33a8ae2e9a0c6e24e996d4a2647af3",
+          "match": true
+        },
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1892-nilpotent-ideal-consumer-v1-20261105T170130Z.log",
+          "sha256": "e90ff5063e564317802e778a9d938e771e24ef3d0fffe634bf723b5b9cc2ee28",
+          "match": true
+        },
+        {
+          "path": "/tmp/vasiu-arithmetic-base/NilpotentIdealAugmentationAlgebraOriginalTypeConsumer.lean",
+          "sha256": "947826cba2fe0d5414e6a66f54c1bec997e7bab92ddb6920d03495176bea7bab",
+          "match": true
+        }
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1892-nilpotent-ideal-independent-v1-20261105T170123Z.json",
+      "exit_code": 0,
+      "binary_match": true,
+      "diagnostics": [],
+      "hash_chains": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1892-nilpotent-ideal-independent-v1-20261105T170123Z.json",
+          "sha256": "ef835a140d0e4ff5cda1b96cf7bd74fa2ef47822fc04805cd2f3559e5408c21b",
+          "match": true
+        },
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1892-nilpotent-ideal-independent-v1-20261105T170123Z.log",
+          "sha256": "fc45e1e9921691af62aeba91ee1a3d479c727b243dce5b05beafb78f68d86ce7",
+          "match": true
+        },
+        {
+          "path": "/tmp/vasiu-arithmetic-base/NilpotentIdealAugmentationAlgebraIndependent.lean",
+          "sha256": "88f480fff151fa12c1aac7edf2d00edec58dae9900200f2bff22af4e5d4d3dcc",
+          "match": true
+        }
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1892-nilpotent-ideal-source-v1-20261105T170042Z.json",
+      "exit_code": 0,
+      "binary_match": true,
+      "diagnostics": [],
+      "hash_chains": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1892-nilpotent-ideal-source-v1-20261105T170042Z.json",
+          "sha256": "ab2eea333b9aa212699ee896c0acc3565536e1a4e4cac50db4700d3dccd04516",
+          "match": true
+        },
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1892-nilpotent-ideal-source-v1-20261105T170042Z.log",
+          "sha256": "73c08228d3339e1e17792b65093faea822c97c0fb7e40ff49652762d51eeef46",
+          "match": true
+        },
+        {
+          "path": "/tmp/vasiu-arithmetic-base/NilpotentIdealAugmentationAlgebra.lean",
+          "sha256": "fed23a77518c339f3a5b0ab9088f66134e9d6f12a23510a5b573207c49c48c88",
+          "match": true
+        }
+      ]
+    }
+  ],
+  "declarations": {
+    "idealScalarTower": {
+      "universes": [
+        "uA",
+        "uB"
+      ],
+      "axioms": [],
+      "explicit_native_head_verified": true
+    },
+    "idealCommutingScalars": {
+      "universes": [
+        "uA",
+        "uB"
+      ],
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "explicit_native_head_verified": true
+    },
+    "inclusion": {
+      "universes": [
+        "uA",
+        "uB"
+      ],
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "explicit_native_head_verified": true
+    },
+    "lift": {
+      "universes": [
+        "uA",
+        "uB"
+      ],
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "explicit_native_head_verified": true
+    },
+    "lift_apply": {
+      "universes": [
+        "uA",
+        "uB"
+      ],
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "explicit_native_head_verified": true
+    },
+    "lift_coe": {
+      "universes": [
+        "uA",
+        "uB"
+      ],
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "explicit_native_head_verified": true
+    },
+    "map_augmentation_le": {
+      "universes": [
+        "uA",
+        "uB"
+      ],
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "explicit_native_head_verified": true
+    },
+    "lift_injOn_augmentation": {
+      "universes": [
+        "uA",
+        "uB"
+      ],
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "explicit_native_head_verified": true
+    },
+    "augmentation_pow_eq_bot": {
+      "universes": [
+        "uA",
+        "uB"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "explicit_native_head_verified": true
+    },
+    "augmentation_pow_succ_eq_bot": {
+      "universes": [
+        "uA",
+        "uB"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "explicit_native_head_verified": true
+    },
+    "ofPowEqBot": {
+      "universes": [
+        "uA",
+        "uB"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "explicit_native_head_verified": true
+    },
+    "ofPositivePowEqBot": {
+      "universes": [
+        "uA",
+        "uB"
+      ],
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "explicit_native_head_verified": true
+    }
+  },
+  "binary": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "native_consumer_review": {
+    "example_count": 31,
+    "source_context_identical": true,
+    "local_compatibility_proofs_reactivated": true,
+    "both_existing_constructor_bodies_rfl": true,
+    "all_six_fields_of_both_constructors_rfl": true,
+    "actual_multiplication_and_scalar_readbacks_rfl": true,
+    "exact_auxiliary_map_nilpotence_and_injOn_types": true
+  },
+  "mathematical_review": [
+    "Independent universes uA/uB; only CommRing A, CommRing B, Algebra A B, and actual Ideal B. The nonunital ring is the native ideal subtype ring and Module A J is the restricted native Submodule action.",
+    "Two local proof instances establish scalar tower and commuting scalars by subtype extensionality from ambient algebra laws. They do not replace multiplication or scalar action.",
+    "Inclusion is the native subtype NonUnitalAlgHom with definitional zero/add/mul/smul laws. Unitization.lift is the actual universal algebra hom, with formula algebraMap(a)+x and pure-ideal readback.",
+    "Augmentation-kernel coordinates reduce elements to pure ideal components. Their image lies in J and equality of images implies equality by subtype extensionality. Injectivity is ONLY Set.InjOn on the augmentation ideal, not on the full unitization.",
+    "Accepted idealwise nilpotence transport is applied with the derived map containment and kernel-only injection. Positive d preserves d; arbitrary d uses d+1, including degenerate d=0 without assuming the base ring trivial.",
+    "Both objects are exactly existing AugmentationNilAlgebra.of A J with explicit derived bounds and unchanged native carrier/operations. Full constructor bodies and every stored field are independently checked for both variants."
+  ],
+  "excluded_claims": [
+    "Global injectivity or bijectivity of Unitization lift",
+    "Flatness, finite generation, projectivity, Noetherianity",
+    "Formal group representation or coordinate bijection",
+    "Geometric realization, integral canonical model, healthiness or purity completion"
+  ],
+  "history": {
+    "failed_candidates": [],
+    "uncompiled_drafts_preserved_and_hashed": [
+      {
+        "path": "/tmp/vasiu-arithmetic-base/m1892-history/NilpotentIdealAugmentationAlgebra.lean",
+        "sha256": "e00d79348f6c424b402604132da51ba0decc85a7cc9b1cf8405783eea94508f1"
+      },
+      {
+        "path": "/tmp/vasiu-arithmetic-base/m1892-history/NilpotentIdealAugmentationAlgebraIndependent.lean",
+        "sha256": "aeda56e599e58c4c2dc3038d8c3adc3e957dd3e4743043d8d4a805bdc82d3dfa"
+      },
+      {
+        "path": "/tmp/vasiu-arithmetic-base/m1892-history/NilpotentIdealAugmentationAlgebraOriginalTypeConsumer.lean",
+        "sha256": "8e1a6bced70d01768362a0a386679fd2e0c7c8fb71f616465801f264c5555491"
+      }
+    ]
+  },
+  "method": "Read-only source/proof/native context and 31-example consumer review; explicit universe/axiom logs; all four current compiler/source/log/artifact/direct-dependency hash chains recomputed. No compilation or source edits."
+}

@@ -1,0 +1,168 @@
+{
+  "review": "M1850 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T13:45:21.471986+00:00",
+  "verdict": "PASS for Actual chosen theta equivalence after chosen test Frobenius map equals chosen canonical Verschiebung window map, pointwise and as additive homs.",
+  "method": "Read-only 2 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPFrobeniusChosenQuotientEquality": {
+      "declarations": {
+        "wittCharPFrobeniusChosenQuotientMaps_equal_apply": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFrobeniusChosenQuotientMaps_equal": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusChosenQuotientEquality.lean": {
+          "sha256": "d00d8e8ade575014a731c96f948a78114fd5e4fa40614abcc279c57e402a47ef",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusChosenQuotientEqualityIndependent.lean": {
+          "sha256": "c9efc14e2fe2dca0b69efaaf65030aa3295c7373c4b6c9c0fa5e875b4859a939",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusChosenQuotientEqualityOriginalTypeConsumer.lean": {
+          "sha256": "fbd46a0dcd09db572269c2bc8e374d2bedd2105371b54e40cfaf11271faaf7f8",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusChosenQuotientEquality.json",
+          "sha256": "e00a0bd5f1afb65f941f82cf6cb8b50ad455a33d3f0644f357fda9ff6d1c358f",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusChosenQuotientEquality.log",
+              "sha256": "b3bedbf66d9d7ef3223e2d14446ce79bf293d51d199420c84a42f2e8be919c8b",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusChosenQuotientEquality.lean",
+              "sha256": "d00d8e8ade575014a731c96f948a78114fd5e4fa40614abcc279c57e402a47ef",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusChosenQuotientEquality.olean",
+              "sha256": "98fa9391afcc616a39a10e3fdc0ae91abf8cf852cf9f0840a07fbeb5a85b30a2",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaChosenCokernelEquiv.olean",
+              "sha256": "389b045ed183823b2a6774a26016d04ffd10c30848a36e3d21e6320be285e210",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.olean",
+              "sha256": "c7f1bc530527f016bb61e8924079509fa704ec80248c43018eec031a184baa29",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationCokernelBoundNaturality.olean",
+              "sha256": "8de1e72870dfd1f95e361abe3cc790a35990acec0630f2faa7a3d3e788b14e74",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationChosenWindowCokernelMap.olean",
+              "sha256": "d38ea072ab28e1e41ddce4802850740318d4a26a25462700fb77ab1d5029ab7c",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-chosen-quotient-equality-independent-20261105T134414Z.json",
+          "sha256": "4a04145cab6dc66047aec4c7a2cce7cb9c3e37d1ac4e314971e36c771ad4be9c",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-chosen-quotient-equality-independent-20261105T134414Z.log",
+              "sha256": "d38ba69d90333d59d1e5f9ed47495c2af0d5abc34bf5f4be11371e1454d961e3",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusChosenQuotientEqualityIndependent.lean",
+              "sha256": "c9efc14e2fe2dca0b69efaaf65030aa3295c7373c4b6c9c0fa5e875b4859a939",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-chosen-quotient-equality-consumer-20261105T134419Z.json",
+          "sha256": "dbe522d6613bb913c0b10ce80a2651a0157b8d28878d3e92a9f5d42eeeb7678a",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-chosen-quotient-equality-consumer-20261105T134419Z.log",
+              "sha256": "1de2e1727a4254d09b1159643ab98897c48f2d672188010afa80e36827e9f893",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusChosenQuotientEqualityOriginalTypeConsumer.lean",
+              "sha256": "fbd46a0dcd09db572269c2bc8e374d2bedd2105371b54e40cfaf11271faaf7f8",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "scope": "Actual pointwise and AddMonoidHom equality: chosen theta cokernel equivalence after chosen G(FrHom_X) equals actual chosen window-covariant cokernel map induced by canonical restricted V.",
+    "bound_transport": "Uses four-bound naturality with source bound choose(hNX) on both sides, twisted target own bound choose(augmentation_nilpotent hNX) on one side and choose(hNX)+1 on the other. The source BoundEquiv is reduced by its checked refl theorem, not by identifying choices. Applying bounded theta E then M1849 at choose(hNX) yields pointwise equality. AddMonoidHom.ext yields the hom equality.",
+    "actual_maps": "The left side explicitly contains existing wittCharPFrobeniusNilThetaChosenCokernelEquiv and wittCharPUnitizationChosenCokernelMap of the genuine Frobenius hom. Right side explicitly contains existing chosen window map of canonical restricted Verschiebung with its derived Hodge/F/D compatibility. No replacement maps or supplied square.",
+    "assumptions": "Original prime/CharP A/perfect residue/surjective residue and bound n; genuine nonunital commutative A-algebra X with existential augmentation nilpotence hNX; original finite/projective P, Hodge containment hIP, D/F ideal action hact, D-span hD, and quotient projectivity hproj. No additional exponent equality, chosen-bound agreement, square-zero, or V-nilpotence.",
+    "native_context": "Both exported signatures retain original quotient action, native sigma tensor additive/outer target-module instances P/Q, tensor finite/projectivity and enlarged quotient action plus canonical op/spec/projectivity lets. Closed chosen objects/maps carry coefficient actions; proof explicitly reinstalls native coefficient compHom at choose(hNX) and choose(hNX)+1. Four independent universes A/k/X/P.",
+    "consumer_coverage": "Both exact full native statements, variable context and explicit includes match source. Inline RHS normalization only in audit parser; no type/action substitutions.",
+    "exclusions": [
+      "This packet is chosen componentwise/additive-hom equality, not yet equality of bundled natural transformations.",
+      "No geometry, purity, or automatic nilpotence result."
+    ],
+    "publication": "Private beyond authorized M1834 cutoff."
+  },
+  "context_and_include_match": true,
+  "diagnostics": [
+    {
+      "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusChosenQuotientEquality.log",
+      "diagnostics": []
+    },
+    {
+      "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-chosen-quotient-equality-independent-20261105T134414Z.log",
+      "diagnostics": []
+    },
+    {
+      "path": "vasiu-isolated5-20261031/verification/restart5/focused/frobenius-chosen-quotient-equality-consumer-20261105T134419Z.log",
+      "diagnostics": []
+    }
+  ],
+  "packet": {
+    "path": "recovery-20261031-runtime5/purity-source-plan/M1850_ACTUAL_CHOSEN_FROBENIUS_QUOTIENT_EQUALITY_CHECKED_PACKET.json",
+    "sha256": "4cda9970620a6f4d9979e6f35cef173824893d2b824ed6c7f00ea513ca57d601"
+  },
+  "reviewer_compiled_or_edited_proofs": false
+}

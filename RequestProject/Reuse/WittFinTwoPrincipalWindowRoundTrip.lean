@@ -2,7 +2,7 @@ import RequestProject.Reuse.PrincipalWindowRoundTripIdentification
 import RequestProject.Reuse.WittPrincipalNormalFrobenius
 import Mathlib.LinearAlgebra.Basis.Prod
 
-/-! actual full-S principal-coordinate window-side round trip.
+/-! UNCOMPILED actual full-S principal-coordinate window-side round trip.
 No finite quotient, supplied regularity, or supplied domain hypothesis. -/
 noncomputable section
 namespace VasiuICM

@@ -1,7 +1,7 @@
 import RequestProject.Reuse.WittFiniteTargetNormalLiftChosenComparison
 import RequestProject.Reuse.OriginalWindowEquivInverseSquares
 
--- fixed-tuple actual inverse comparison; no new lift is chosen.
+-- UNCOMPILED: fixed-tuple actual inverse comparison; no new lift is chosen.
 noncomputable section
 namespace VasiuICM
 universe uK uL uT uP

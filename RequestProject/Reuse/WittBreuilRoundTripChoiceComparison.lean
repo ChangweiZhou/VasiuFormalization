@@ -1,7 +1,7 @@
 import RequestProject.Reuse.WittBreuilRoundTripInverseSquares
 import RequestProject.Reuse.BreuilPairChoiceComparison
 
-/-! comparison of any two valid actual round-trip output witnesses.
+/-! UNCOMPILED comparison of any two valid actual round-trip output witnesses.
 Output product/square data are retained as provenance, not a common reverse-map assumption. -/
 noncomputable section
 namespace VasiuICM

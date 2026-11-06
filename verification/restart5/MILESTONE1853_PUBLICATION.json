@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T14:00:29.772730+00:00",
+  "status": "checked-local; actual restricted/full Verschiebung comparison; post-publication cutoff",
+  "parent_milestone": 1852,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.WittCharPRestrictedFullVerschiebungComparison"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPRestrictedFullVerschiebungComparison.lean",
+      "original_sha256": "74244c3a93800a9392120f5cf0173e75d7f41d23a3cff8f11919a423c730a734"
+    },
+    {
+      "path": "verification/restart5/M1853_ACTUAL_RESTRICTED_FULL_VERSCHIEBUNG_COMPARISON_REVIEW.json",
+      "original_sha256": "cf80447e41ccb9aa7b5847ad7c14eafb94a4ed8e8122cd641ee5d527029958d2"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1853.md",
+      "original_sha256": "9cc45c443f1dc55ce559e0261870f4f05d2958ed06bf38d3e66ceeb4d9e62717"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedFullVerschiebungComparison.json",
+      "original_sha256": "a787fe69b03fc7bd4d2c297248ad171a0a415aca027dfbab03ed56b6278d3eb3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedFullVerschiebungComparison.log",
+      "original_sha256": "93ee396a5e0ac2f09ac66c82cd4c7d3ecc457ecf4a81bd6dced27752272117a8"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-full-v-comparison-consumer-20261105T135836Z.json",
+      "original_sha256": "46c7d00fc644e4c722f3f645bb8c704ac7e7d2394d372144770feb130139d905"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-full-v-comparison-consumer-20261105T135836Z.log",
+      "original_sha256": "ddbf50c1dbf85800580b63b025b512d7b4598c0650553a120c305dc60044b18a"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-full-v-comparison-independent-20261105T135833Z.json",
+      "original_sha256": "315c20f814b584aa49897a5b501c02d7b9a91ab998f069b2c486a60a4716ca11"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-full-v-comparison-independent-20261105T135833Z.log",
+      "original_sha256": "0a5913fdd5d18960d5929e88cc24b2eecc06d74e01d0f62e8b663a0e294d617f"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedFullVerschiebungComparisonIndependent.lean",
+      "original_sha256": "9379628ef1984070e374a6051d7fca9c576d9da7680c39bd316badab8c13e462"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedFullVerschiebungComparisonOriginalTypeConsumer.lean",
+      "original_sha256": "eb12d7f8a622db7dbbbb4d10491511042c2f6e6f1d2ea38c94363309d9eeefa9"
+    }
+  ]
+}

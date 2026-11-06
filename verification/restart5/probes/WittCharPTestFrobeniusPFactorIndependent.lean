@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPTestFrobeniusPFactor
+set_option pp.universes true
+#check @VasiuICM.wittCharPTestFrobenius_optional_exists_p_factor
+#print axioms VasiuICM.wittCharPTestFrobenius_optional_exists_p_factor

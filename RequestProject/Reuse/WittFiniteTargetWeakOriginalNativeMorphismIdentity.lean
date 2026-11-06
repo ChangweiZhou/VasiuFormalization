@@ -1,7 +1,7 @@
 import RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismLift
 import RequestProject.Reuse.NativeTensorMorphismFunctorial
 
--- M1539 supplies unique lifting; no chosen lift is defined here.
+-- UNCOMPILED: M1539 supplies unique lifting; no chosen lift is defined here.
 run_cmd Lean.modifyEnv fun env => Lean.LibrarySuggestions.nameDenyListExt.addEntry env "wittFiniteTargetWeakOriginal_nativeMorphism_identity_iff"
 
 noncomputable section

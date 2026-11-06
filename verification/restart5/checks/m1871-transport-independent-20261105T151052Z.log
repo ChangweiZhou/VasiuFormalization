@@ -1,0 +1,18 @@
+import took 1.26s
+VasiuICM.ringHomTensorTmul_mem_ideal_of_mem.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  (f : RingHom.{u_1, u_2} R S) (P : Type u_3) [inst_2 : AddCommGroup.{u_3} P] [inst_3 : Module.{u_1, u_3} R P]
+  (I : Ideal.{u_1} R) (J : Ideal.{u_2} S),
+  LE.le.{u_1} I (Ideal.comap.{u_1, u_2, max u_1 u_2} f J) →
+    ∀ (a : S) (u : P),
+      Membership.mem.{u_3, u_3} (HSMul.hSMul.{u_1, u_3, u_3} I Top.top.{u_3}) u →
+        Membership.mem.{max u_3 u_2, max u_3 u_2} (HSMul.hSMul.{u_2, max u_3 u_2, max u_3 u_2} J Top.top.{max u_3 u_2})
+          (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_3} R S f P a u)
+'VasiuICM.ringHomTensorTmul_mem_ideal_of_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 50.7ms
+	import 1.26s
+	initialization 29.9ms
+	interpretation 130ms
+	linting 0.47ms
+	parsing 0.127ms

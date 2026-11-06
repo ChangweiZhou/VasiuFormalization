@@ -1,0 +1,30 @@
+import took 2.1s
+typeclass inference of Module took 193ms
+typeclass inference of AddCommGroup took 102ms
+typeclass inference of AddZero took 547ms
+type checking took 281ms
+elaboration took 582ms
+typeclass inference of Module took 120ms
+elaboration took 142ms
+elaboration took 139ms
+typeclass inference of Module took 190ms
+typeclass inference of AddZero took 417ms
+typeclass inference of AddZero took 466ms
+typeclass inference of AddZero took 507ms
+type checking took 539ms
+elaboration took 900ms
+cumulative profiling times:
+	attribute application 0.463ms
+	elaboration 1.93s
+	fix level params 3.17ms
+	import 2.1s
+	initialization 45.1ms
+	instantiate metavars 0.0914ms
+	interpretation 382ms
+	let-to-have transformation 1.97ms
+	linting 19.5ms
+	parsing 15.7ms
+	process pre-definitions 9.4ms
+	share common exprs 14.3ms
+	type checking 822ms
+	typeclass inference 11.6s

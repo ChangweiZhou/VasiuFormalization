@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPFrobeniusNilThetaDifferentialGenerators",
+  "start_utc": "2026-11-05T12:27:23.248964+00:00",
+  "source_sha256": "97f164756dc8cee005ea5e383c2c56696cafd73dd57265cbba8d4dc2334ee8c3",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaDifferentialGenerators.olean",
+    "RequestProject/Reuse/WittCharPFrobeniusNilThetaDifferentialGenerators.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPFrobeniusNilThetaDifferentialMaps": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaDifferentialMaps.olean",
+        "bytes": 805800,
+        "sha256": "6d833a8ba8f957be59852aaa12fee611aa490f271249204e0af3b7f730275484"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPFrobeniusNilThetaCoefficientOperators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaCoefficientOperators.olean",
+        "bytes": 139712,
+        "sha256": "89ab935152b45b94f43c688d100fb0c7b32ffd8453f483ed852fde6fcd34e863"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T12:27:58.845274+00:00",
+  "log_sha256": "95047673f032693e644da8096a759ae198e4d0f3a99b5c3473ab256dd5ed4f46",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaDifferentialGenerators.olean",
+      "bytes": 1648560,
+      "sha256": "b3307a215c2366de1ddfeec3c7653b922396383dfbfd3dbf3d44484bc9751493"
+    }
+  ]
+}

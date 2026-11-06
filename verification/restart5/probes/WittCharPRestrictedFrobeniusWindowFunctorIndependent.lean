@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowFunctor
+set_option pp.universes true
+#check @VasiuICM.wittCharPRestrictedFrobeniusWindowFunctor
+#print axioms VasiuICM.wittCharPRestrictedFrobeniusWindowFunctor
+#check @VasiuICM.wittCharPRestrictedFrobeniusWindowFunctor_obj
+#print axioms VasiuICM.wittCharPRestrictedFrobeniusWindowFunctor_obj
+#check @VasiuICM.wittCharPRestrictedFrobeniusWindowFunctor_map
+#print axioms VasiuICM.wittCharPRestrictedFrobeniusWindowFunctor_map

@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T14:08:59.494559+00:00",
+  "status": "checked-local; mixed-base Verschiebung iteration comparison; post-publication cutoff",
+  "parent_milestone": 1854,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.MixedTwistVerschiebungStepComparison",
+    "RequestProject.Reuse.MixedTwistVerschiebungIterationComparison"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/MixedTwistVerschiebungIterationComparison.lean",
+      "original_sha256": "2f5fddc1bbe00b8e112aaa2b77f70faf46ac217769802802d0b9b984ccf86643"
+    },
+    {
+      "path": "RequestProject/Reuse/MixedTwistVerschiebungStepComparison.lean",
+      "original_sha256": "e812fa98e9b3bc3eedcf1614cb548c972f46c23d2c767a24d57d895f37ac55d7"
+    },
+    {
+      "path": "verification/restart5/M1855_MIXED_BASE_VERSCHIEBUNG_ITERATION_COMPARISON_REVIEW.json",
+      "original_sha256": "956c69d6b5e4d5fbc819936fe970d25f359778586c89bc6c9faedb10eed2a8f7"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1855.md",
+      "original_sha256": "99fc0198b6cca20755fb7c8c06381fc0a5bf8c6cb56ee1a306af72a81a96fda2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MixedTwistVerschiebungIterationComparison.json",
+      "original_sha256": "ab76d2d130eccb94094a073a6ec9bb966c0e0c091fb16440fdebb188b1d36674"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MixedTwistVerschiebungIterationComparison.log",
+      "original_sha256": "58d32a55944bc8bf1c871d0b2c02cf9e42d2fa212356548c25ce1d4dd20c5fc0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MixedTwistVerschiebungStepComparison.json",
+      "original_sha256": "b2c8ecb779414192c30d17f963228bc4a49336a4a1b5502e1f596c409790bfcf"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MixedTwistVerschiebungStepComparison.log",
+      "original_sha256": "77b529b36f45194a3d71b154c995c9cf113c41868080c45f5a3b23df9df83f52"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-v-iteration-consumer-20261105T140650Z.json",
+      "original_sha256": "af5271ddb3c9d0317ee58b674d783c3c2006c95d2ba5786c54da9a7e5ddde225"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-v-iteration-consumer-20261105T140650Z.log",
+      "original_sha256": "dbb0e4dbb58f768bf6a682e65cda190c8fc9b35014a016d3ae321d013503c4bb"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-v-iteration-independent-20261105T140649Z.json",
+      "original_sha256": "474810793e2f12e6539172ce3acf4ecd735c808189de7bbbffdf5bdcd650a59a"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-v-iteration-independent-20261105T140649Z.log",
+      "original_sha256": "d5eb78d5b0d8e23d5dcd0b4ddeb9f41ffd483774911075fe39d94ca58b469bae"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-v-step-consumer-20261105T140603Z.json",
+      "original_sha256": "9572fd27f046b982d7964cd6f7d5cd98bae46f41d09231d914c5ce1c7130c89e"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-v-step-consumer-20261105T140603Z.log",
+      "original_sha256": "c3e8f364446c63bcb89738bca1f17d7c639ea80a7798eaa02a45fe3433fb8c00"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-v-step-independent-20261105T140601Z.json",
+      "original_sha256": "a008032c6b5f47d38585df417a3ca98c47f2ef1376b98fbffc25482af6b10cca"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-v-step-independent-20261105T140601Z.log",
+      "original_sha256": "c9eb409f322906644dcfc454471e2600e498157ab2538f7f31b634b411f6d509"
+    },
+    {
+      "path": "verification/restart5/probes/MixedTwistVerschiebungIterationComparisonIndependent.lean",
+      "original_sha256": "75b171eb73c2cef0dc4850281e5e7ab6feb510eebfa7486b5f69a032b0f5e45d"
+    },
+    {
+      "path": "verification/restart5/probes/MixedTwistVerschiebungIterationComparisonOriginalTypeConsumer.lean",
+      "original_sha256": "aa0a8eb95e97af78a017b5cc85064dca353a615975d8325370507e27ade546e8"
+    },
+    {
+      "path": "verification/restart5/probes/MixedTwistVerschiebungStepComparisonIndependent.lean",
+      "original_sha256": "034b8011a6d029575fb547a15952f9d4db6bdf03d8c82553f0cfe227668c1cd2"
+    },
+    {
+      "path": "verification/restart5/probes/MixedTwistVerschiebungStepComparisonOriginalTypeConsumer.lean",
+      "original_sha256": "fdf6386f762296e87a5d4c69ed211526afc250a5129713a27fcdd8970ddb4362"
+    }
+  ]
+}

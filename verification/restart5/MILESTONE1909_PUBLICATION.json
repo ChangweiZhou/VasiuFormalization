@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-06T15:27:33.920361+00:00",
+  "status": "checked-local; genuine product nil algebras; post-publication cutoff",
+  "parent_milestone": 1908,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.NilpotentSplitTestProduct",
+    "RequestProject.Reuse.AugmentationNilAlgebraProduct"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/AugmentationNilAlgebraProduct.lean",
+      "original_sha256": "cece65e92a875f54390749ebe68d4b0295b4827aa25b4287d95887cff6a3d47f"
+    },
+    {
+      "path": "RequestProject/Reuse/NilpotentSplitTestProduct.lean",
+      "original_sha256": "d83dc3ccc4832866d4ebe0cf66b32040ee3bcef8a38c69322af735b3d0077f8f"
+    },
+    {
+      "path": "verification/restart5/M1909_GENUINE_PRODUCT_NIL_ALGEBRAS_REVIEW.json",
+      "original_sha256": "33072e79a9a62f757d0dfca1aa4e5a30091cd2a011e362e02fd669755475df2a"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1909.md",
+      "original_sha256": "3c5918d1b508f55d90b537e0aacd008b3055c5577361170ec8497585e9ce64e3"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AugmentationNilAlgebraProduct.json",
+      "original_sha256": "2a0d86e2a6c4a800c57b781b4fcf866217c170f05e6aa83cf7688efef7dd9a80"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.AugmentationNilAlgebraProduct.log",
+      "original_sha256": "cf54ea5ba042992841ecf83b47be5285a7141e5f8e9c5b738495b11983bcaad1"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NilpotentSplitTestProduct.json",
+      "original_sha256": "a1c2432fa712adf22cc7b8c39f961dfe83134aa586daddc97e41b4bbcf641c48"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.NilpotentSplitTestProduct.log",
+      "original_sha256": "6079b06979aeff511133ebde5699591735b28a30b3072be9bf573fdff98dd0de"
+    },
+    {
+      "path": "verification/restart5/checks/m1909-AugmentationNilAlgebraProduct-Independent-20261106T152603Z.json",
+      "original_sha256": "c25ff3b5f19ddcbbea991b2651896686f540a70fcff576b662b2b08099fa766f"
+    },
+    {
+      "path": "verification/restart5/checks/m1909-AugmentationNilAlgebraProduct-Independent-20261106T152603Z.log",
+      "original_sha256": "b3b43ad5521f658017882339a1d1c4a150afc5cb330a9f521543a8dbccc5dfb0"
+    },
+    {
+      "path": "verification/restart5/checks/m1909-AugmentationNilAlgebraProduct-OriginalTypeConsumer-20261106T152616Z.json",
+      "original_sha256": "1f4d42a4cc856e5acb231df79cf058962b2b160f5184449cb5e12e514857dfb3"
+    },
+    {
+      "path": "verification/restart5/checks/m1909-AugmentationNilAlgebraProduct-OriginalTypeConsumer-20261106T152616Z.log",
+      "original_sha256": "e922fc2b11e70a739aaa05ccb77896f9e420d1fe6e6ea9eef5ec41262300375e"
+    },
+    {
+      "path": "verification/restart5/checks/m1909-NilpotentSplitTestProduct-Independent-20261106T152308Z.json",
+      "original_sha256": "729431c159e4d7024efe853b9d43d3981dfa179d89e560b08e1d856327e196c8"
+    },
+    {
+      "path": "verification/restart5/checks/m1909-NilpotentSplitTestProduct-Independent-20261106T152308Z.log",
+      "original_sha256": "706845d3fea2be683b608cb1ac448bd10e176aba8c2e532cdb6ff3171f45d97a"
+    },
+    {
+      "path": "verification/restart5/checks/m1909-NilpotentSplitTestProduct-OriginalTypeConsumer-20261106T152310Z.json",
+      "original_sha256": "a8dc2d02e0a287be765216b2e598e2039bfc2b0689c9ff187dea2fb783e789bd"
+    },
+    {
+      "path": "verification/restart5/checks/m1909-NilpotentSplitTestProduct-OriginalTypeConsumer-20261106T152310Z.log",
+      "original_sha256": "50c2ae905f37b1263b3f9df86fdb105d650a29b30285bcc0616e284f37ccb4ce"
+    },
+    {
+      "path": "verification/restart5/probes/AugmentationNilAlgebraProductIndependent.lean",
+      "original_sha256": "fe40f20465e845d9e775d7a75db652ac546d500581875da6b92a3f04ad6c9bb2"
+    },
+    {
+      "path": "verification/restart5/probes/AugmentationNilAlgebraProductOriginalTypeConsumer.lean",
+      "original_sha256": "e44a2298063226be624c6686181ec2debece59724a6fe12054c9608cea07d534"
+    },
+    {
+      "path": "verification/restart5/probes/NilpotentSplitTestProductIndependent.lean",
+      "original_sha256": "ade9e7dcd32b1fd1d8eef6aeecf6e13f4e200d411b11d408ba5f4e260ac77445"
+    },
+    {
+      "path": "verification/restart5/probes/NilpotentSplitTestProductOriginalTypeConsumer.lean",
+      "original_sha256": "8009dcf3d21b7d76885e2eecda721c7d9cf0f7ff0b94d70126d3bd2e61fabd8e"
+    }
+  ]
+}

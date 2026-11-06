@@ -1,0 +1,4 @@
+import RequestProject.Reuse.MixedTwistVerschiebungIterationComparison
+set_option pp.universes true
+#check @VasiuICM.mixedTwistScalarExtensionPower_iterate
+#print axioms VasiuICM.mixedTwistScalarExtensionPower_iterate

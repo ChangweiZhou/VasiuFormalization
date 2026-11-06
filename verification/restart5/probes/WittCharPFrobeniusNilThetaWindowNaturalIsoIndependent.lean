@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPFrobeniusNilThetaWindowNaturalIso
+set_option pp.universes true
+#check @VasiuICM.wittCharPFrobeniusNilThetaWindowNaturalIso
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaWindowNaturalIso
+#check @VasiuICM.wittCharPFrobeniusNilThetaWindowNaturalIso_hom_app
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaWindowNaturalIso_hom_app
+#check @VasiuICM.wittCharPFrobeniusNilThetaWindowNaturalIso_inv_app
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaWindowNaturalIso_inv_app

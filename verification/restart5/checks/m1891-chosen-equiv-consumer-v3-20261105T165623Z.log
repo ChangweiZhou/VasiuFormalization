@@ -1,0 +1,23 @@
+import took 1.66s
+tactic execution of Lean.Parser.Tactic.exact took 449ms
+type checking took 200ms
+elaboration took 1.6s
+cumulative profiling times:
+	attribute application 0.784ms
+	compilation (IR) 3.31ms
+	compilation (LCNF base) 9.57ms
+	compilation (LCNF mono) 1.41ms
+	elaboration 1.77s
+	fix level params 1.15ms
+	import 1.66s
+	initialization 30.6ms
+	instantiate metavars 0.476ms
+	interpretation 201ms
+	let-to-have transformation 0.571ms
+	linting 4.11ms
+	parsing 3.64ms
+	process pre-definitions 82.2ms
+	share common exprs 2.27ms
+	tactic execution 499ms
+	type checking 518ms
+	typeclass inference 866ms

@@ -1,0 +1,3 @@
+# M1857 — Native tensor coefficient reduction
+
+The literal coefficient reduction sends s tensor x to c(s) tensor x between the native ring-hom tensor modules and is c-semilinear for their outer actions. Coefficient surjectivity gives surjectivity and identifies its kernel exactly with ker(c) times the whole source module, by tensor right-exactness. Five declarations/three gates with exact body and semilinear constructor consumers. No finite, projective or flat module premise is added. The membership statement retains its explicit surjectivity premise and unused-binder warning. Mixed-twist reflection and nilpotence transfer remain separate. Private beyond fixed publication cutoff M1834.

@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.TwistedVerschiebungOppositeRecurrence",
+  "start_utc": "2026-11-05T15:04:16.079524+00:00",
+  "source_sha256": "c9aa40e06e95463ea42765561b580cc1c1a51e67872c9129bea308dfed29e6ed",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungOppositeRecurrence.olean",
+    "RequestProject/Reuse/TwistedVerschiebungOppositeRecurrence.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.TwistedVerschiebungOuterInterchange": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungOuterInterchange.olean",
+        "bytes": 285808,
+        "sha256": "809a28dcd5ef097f2cb9b8c28a3f5446021b161f56465e07fa2b4f8870594663"
+      }
+    ],
+    "RequestProject.Reuse.TwistedVerschiebungIterationCoherence": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungIterationCoherence.olean",
+        "bytes": 122816,
+        "sha256": "2d8ccd66f3626a67e0130828a08fa3bb5ab0ac1f0941a26f9e8b09b21452e3db"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T15:04:18.870205+00:00",
+  "log_sha256": "c5a975e9e6cddb6943fa9fb89b3c5b632c54f75f7a3042b02fd3827f235dddcd",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungOppositeRecurrence.olean",
+      "bytes": 217128,
+      "sha256": "c07cca98e091579ea783d32463f02c3a2bd0a7d84c9c77337d688438a2c88aa0"
+    }
+  ]
+}

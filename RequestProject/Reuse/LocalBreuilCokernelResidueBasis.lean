@@ -1,7 +1,7 @@
 import RequestProject.Reuse.BreuilCokernelReversePair
 import RequestProject.Reuse.LocalMatrixFactorizationCokernelBasis
 
-/-! arbitrary finite-basis native Breuil-map cokernel adapter. -/
+/-! UNCOMPILED arbitrary finite-basis native Breuil-map cokernel adapter. -/
 noncomputable section
 namespace VasiuICM
 universe uA uQ uI

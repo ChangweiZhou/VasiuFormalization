@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T13:58:48.861834+00:00",
+  "status": "checked-local; mixed-twist scalar-extension comparison; post-publication cutoff",
+  "parent_milestone": 1851,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.MixedTwistScalarExtension",
+    "RequestProject.Reuse.WittCharPRestrictedFullTwistComparison"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/MixedTwistScalarExtension.lean",
+      "original_sha256": "5c52c1b3280efa7944cc7fd806afdd8db43f39d401ff3d74e073a1c9e8a2cbaf"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPRestrictedFullTwistComparison.lean",
+      "original_sha256": "d0b389e6659dcd5728c037af7206c87fd4b6cbfa1355d8466775b173243a7ef5"
+    },
+    {
+      "path": "verification/restart5/M1852_MIXED_TWIST_SCALAR_EXTENSION_COMPARISON_REVIEW.json",
+      "original_sha256": "9c8fff6f0d85a7652e60d50b80924d8df4f2610d8faba276287773c57e725b2b"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1852.md",
+      "original_sha256": "631e5aedb3647301f1096a9c16b5e569cb82ae7df41207ecd2af2c86f43f0346"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MixedTwistScalarExtension.json",
+      "original_sha256": "6a76866f7ab6e82de5c1793fb38047e78b5943dbed25e753ef0c435c5eaf97d8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MixedTwistScalarExtension.log",
+      "original_sha256": "0ed6f1754aa6934c4c8b70e457ddd2a8607c908eeaca419bea0822aab638f2ab"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedFullTwistComparison.json",
+      "original_sha256": "3f5107fcdc58583863ea15ba0055deb291b06e394ba7a89909b1bb1b77a01343"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedFullTwistComparison.log",
+      "original_sha256": "73918330e0d606d55ee74d908b5e2c676525cff563a5dad50b26e48f1ce9da39"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-consumer-20261105T135551Z.json",
+      "original_sha256": "b3ad62300488a3c63c8817dc1ed1c7d81922275be8bc2371e9cc4d3f4303dcb2"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-consumer-20261105T135551Z.log",
+      "original_sha256": "e6d96bea19606879283805ed2af2beecb34de6e72802455538c9ea2e6e8b1d4a"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-independent-20261105T135549Z.json",
+      "original_sha256": "e594907ccd09ce05b45aceab5b5dd97a0feb348fc78cd2d7b140849145b2882d"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-independent-20261105T135549Z.log",
+      "original_sha256": "a6dc271c89367c25526e955fd90aaf3100cd5a0390d944329ac2c57565deb1e6"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-full-twist-consumer-20261105T135639Z.json",
+      "original_sha256": "fce9343591f98033aad99ad6baabcd1701a18492faf942ce9a4337af921de85c"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-full-twist-consumer-20261105T135639Z.log",
+      "original_sha256": "26df794e7244fc52079cafc9ad5f58fa2939d6dac4b19bf1197c44a0357f0611"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-full-twist-independent-20261105T135637Z.json",
+      "original_sha256": "742ae7c9622ebfc41e429ee1647ee1e8b1b017cb68a836675094136ee67bc46c"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-full-twist-independent-20261105T135637Z.log",
+      "original_sha256": "6e5108099d4a817d270075dafc442bff0a559d88aa7cf2e62afd09dbc3bdd15c"
+    },
+    {
+      "path": "verification/restart5/probes/MixedTwistScalarExtensionIndependent.lean",
+      "original_sha256": "a97d1d54d8ea6465bb4368f8ad22e0f09a3a07d671055a5babd87cebf7992e2e"
+    },
+    {
+      "path": "verification/restart5/probes/MixedTwistScalarExtensionOriginalTypeConsumer.lean",
+      "original_sha256": "b45e5adff9345fa48d8e6031126b0ed77defe8751e08006116bf21755ad1e9b6"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedFullTwistComparisonIndependent.lean",
+      "original_sha256": "66ea4af3c9edfebed2f05e62b67d76385c05fa5de66f9a3970fb91a4482afb0a"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedFullTwistComparisonOriginalTypeConsumer.lean",
+      "original_sha256": "8fc17742f057aedf947a1336896cefdc2c9449f246964dda0771554402136cb7"
+    }
+  ]
+}

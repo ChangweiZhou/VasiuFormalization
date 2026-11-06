@@ -1,7 +1,7 @@
 import RequestProject.Reuse.WittFinTwoWeakWindowRangeRoundTrip
 import RequestProject.Reuse.OriginalWindowEquivInverseSquares
 
-/-! same-tuple actual full-S weak-window inverse comparison.
+/-! UNCOMPILED same-tuple actual full-S weak-window inverse comparison.
 Retains original coordinates/operators and forward readbacks; derives inverse squares.
 No naturality, arbitrary-output retention, or category-equivalence claim. -/
 noncomputable section

@@ -1,7 +1,7 @@
 import RequestProject.Reuse.WittBreuilRangeWindowMorphism
 import RequestProject.Reuse.BreuilRangeRestrictionFunctorial
 
-/-! coherent family of reverse range windows. Operators are chosen once per object. -/
+/-! UNCOMPILED coherent family of reverse range windows. Operators are chosen once per object. -/
 noncomputable section
 namespace VasiuICM
 universe uK uJ uQ uI

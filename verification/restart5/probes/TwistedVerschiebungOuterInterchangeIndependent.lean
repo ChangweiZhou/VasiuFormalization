@@ -1,0 +1,4 @@
+import RequestProject.Reuse.TwistedVerschiebungOuterInterchange
+set_option pp.universes true
+#check @VasiuICM.twistedCoefficientOuterFlatten_step
+#print axioms VasiuICM.twistedCoefficientOuterFlatten_step

@@ -1,6 +1,6 @@
 import RequestProject.Reuse.WittBreuilRoundTripLinearization
 
-/-! carrier-correct forward/reverse operator squares. No category equivalence. -/
+/-! UNCOMPILED carrier-correct forward/reverse operator squares. No category equivalence. -/
 noncomputable section
 namespace VasiuICM
 universe uK uQ uI

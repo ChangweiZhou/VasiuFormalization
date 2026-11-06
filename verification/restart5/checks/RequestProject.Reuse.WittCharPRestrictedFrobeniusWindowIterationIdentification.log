@@ -1,0 +1,107 @@
+import took 1.65s
+tactic execution of Lean.Parser.Tactic.change took 376ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 129ms
+type checking took 146ms
+elaboration took 194ms
+tactic execution of Lean.Parser.Tactic.exact took 510ms
+tactic execution of Lean.Parser.Tactic.change took 255ms
+tactic execution of Lean.Parser.Tactic.refine took 138ms
+tactic execution of Lean.Parser.Tactic.change took 174ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 258ms
+tactic execution of Lean.Parser.Tactic.exact took 138ms
+tactic execution of Lean.Parser.Tactic.induction took 136ms
+tactic execution of Lean.Parser.Tactic.exact took 117ms
+type checking took 180ms
+elaboration took 172ms
+VasiuICM.wittCharPRestrictedFrobeniusWindowIterationCarrierEquiv_succ_apply.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (X :
+    VasiuICM.WeakFrameWindow.{u_1, max u_1 u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (j : Nat) (a : ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+  (u :
+    VasiuICM.WeakFrameWindow.carrier.{u_1, max u_1 u_3}
+      (CategoryTheory.Functor.obj.{max u_1 u_3, max u_1 u_3, max (u_1 + 1) (u_3 + 1), max (u_1 + 1) (u_3 + 1)}
+        (VasiuICM.wittCharPRestrictedFrobeniusWindowFunctorIterate.{u_1, u_2, u_3} p A k ρ hρ n hn j) X)),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    ((VasiuICM.wittCharPRestrictedFrobeniusWindowIterationCarrierEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn X
+        (HAdd.hAdd.{0, 0, 0} j 1))
+      (VasiuICM.ringHomTensorTmul.{u_1, u_1, max u_1 u_3}
+        (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+        (VasiuICM.WeakFrameWindow.carrier.{u_1, max u_1 u_3}
+          (CategoryTheory.Functor.obj.{max u_1 u_3, max u_1 u_3, max (u_1 + 1) (u_3 + 1), max (u_1 + 1) (u_3 + 1)}
+            (VasiuICM.wittCharPRestrictedFrobeniusWindowFunctorIterate.{u_1, u_2, u_3} p A k ρ hρ n hn j) X))
+        a u))
+    ((VasiuICM.twistedCoefficientOuterFlatten.{u_1, max u_1 u_3}
+        (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+        (VasiuICM.WeakFrameWindow.carrier.{u_1, max u_1 u_3} X) j)
+      (VasiuICM.ringHomTensorTmul.{u_1, u_1, max u_1 u_3}
+        (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+        (VasiuICM.ringHomTensorCarrier.{u_1, u_1, max u_1 u_3}
+          (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+          (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+          (VasiuICM.twistedCoefficientPower.{u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+            (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) j)
+          (VasiuICM.WeakFrameWindow.carrier.{u_1, max u_1 u_3} X))
+        a ((VasiuICM.wittCharPRestrictedFrobeniusWindowIterationCarrierEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn X j) u)))
+'VasiuICM.wittCharPRestrictedFrobeniusWindowIterationCarrierEquiv_succ_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 921ms
+VasiuICM.w.olean serialization took 520ms
+ittCharPRestrictedFrobeniusWindowNatTransIterate_carrier.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (X :
+    VasiuICM.WeakFrameWindow.{u_1, max u_1 u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (j : Nat) (x : VasiuICM.WeakFrameWindow.carrier.{u_1, max u_1 u_3} X),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    ((VasiuICM.wittCharPRestrictedFrobeniusWindowIterationCarrierEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn X j)
+      ((VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, max u_1 u_3}
+          (CategoryTheory.NatTrans.app.{max u_1 u_3, max u_1 u_3, max (u_1 + 1) (u_3 + 1), max (u_1 + 1) (u_3 + 1)}
+            (VasiuICM.wittCharPRestrictedFrobeniusWindowNatTransIterate.{u_1, u_2, u_3} p A k ρ hρ n hn j) X))
+        x))
+    ((VasiuICM.wittCharPOriginalRestrictedVerschiebungIterate.{u_1, u_2, max u_1 u_3} p A k ρ hρ n hn
+        (VasiuICM.WeakFrameWindow.carrier.{u_1, max u_1 u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, max u_1 u_3} X) ⋯
+        (VasiuICM.WeakFrameWindow.divided.{u_1, max u_1 u_3} X)
+        (VasiuICM.WeakFrameWindow.frobenius.{u_1, max u_1 u_3} X) ⋯ ⋯ ⋯ j)
+      x)
+'VasiuICM.wittCharPRestrictedFrobeniusWindowNatTransIterate_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 943ms
+cumulative profiling times:
+	.olean serialization 520ms
+	attribute application 0.0289ms
+	blocked (unaccounted) 35.6ms
+	congr simp thm 30.1ms
+	elaboration 2.25s
+	fix level params 2.17ms
+	import 1.65s
+	initialization 36.9ms
+	instantiate metavars 47ms
+	interpretation 324ms
+	let-to-have transformation 0.0924ms
+	linting 12.7ms
+	parsing 20.9ms
+	process pre-definitions 2.87ms
+	share common exprs 9.66ms
+	simp 78.8ms
+	tactic execution 2.92s
+	type checking 326ms
+	typeclass inference 4.24s

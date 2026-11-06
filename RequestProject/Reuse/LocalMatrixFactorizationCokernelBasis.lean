@@ -7,7 +7,7 @@ import Mathlib.Algebra.Module.Torsion.Basic
 import Mathlib.LinearAlgebra.StdBasis
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 
-/-! induction.
+/-! UNCOMPILED induction; MatrixPivotReindexCokernel is a pending dependency.
 No free-cokernel premise, depth theorem or group realization. -/
 noncomputable section
 namespace VasiuICM

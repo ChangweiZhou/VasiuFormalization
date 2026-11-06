@@ -1,0 +1,57 @@
+import took 1.39s
+VasiuICM.mixedTwistReductionEquiv.{u_1, u_2, u_3,
+  u_4} : (R : Type u_1) →
+  (S : Type u_2) →
+    (A : Type u_3) →
+      [inst : CommRing.{u_1} R] →
+        [inst_1 : CommRing.{u_2} S] →
+          [inst_2 : CommRing.{u_3} A] →
+            (f : RingHom.{u_1, u_2} R S) →
+              (σ : RingHom.{u_1, u_1} R R) →
+                (τ : RingHom.{u_2, u_2} S S) →
+                  Eq.{max (u_1 + 1) (u_2 + 1)} (RingHom.comp.{u_1, u_1, u_2} f σ) (RingHom.comp.{u_1, u_2, u_2} τ f) →
+                    (c : RingHom.{u_2, u_3} S A) →
+                      (P : Type u_4) →
+                        [inst_3 : AddCommGroup.{u_4} P] →
+                          [inst_4 : Module.{u_1, u_4} R P] →
+                            LinearEquiv.{u_3, u_3, max u_4 u_3, max (max u_4 u_2) u_3} (RingHom.id.{u_3} A)
+                              (VasiuICM.ringHomTensorCarrier.{u_1, u_3, u_4} R A
+                                (RingHom.comp.{u_1, u_1, u_3} (RingHom.comp.{u_1, u_2, u_3} c f) σ) P)
+                              (VasiuICM.ringHomTensorCarrier.{u_2, u_3, max u_4 u_2} S A
+                                (RingHom.comp.{u_2, u_2, u_3} c τ)
+                                (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_4} R S f P))
+'VasiuICM.mixedTwistReductionEquiv' depends on axioms: [propext, Quot.sound]
+VasiuICM.mixedTwistReductionEquiv_tmul.{u_1, u_2, u_3,
+  u_4} : ∀ (R : Type u_1) (S : Type u_2) (A : Type u_3) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  [inst_2 : CommRing.{u_3} A] (f : RingHom.{u_1, u_2} R S) (σ : RingHom.{u_1, u_1} R R) (τ : RingHom.{u_2, u_2} S S)
+  (hcomm : Eq.{max (u_1 + 1) (u_2 + 1)} (RingHom.comp.{u_1, u_1, u_2} f σ) (RingHom.comp.{u_1, u_2, u_2} τ f))
+  (c : RingHom.{u_2, u_3} S A) (P : Type u_4) [inst_3 : AddCommGroup.{u_4} P] [inst_4 : Module.{u_1, u_4} R P] (a : A)
+  (x : P),
+  Eq.{max (max (u_3 + 1) (u_4 + 1)) (u_2 + 1)}
+    ((VasiuICM.mixedTwistReductionEquiv.{u_1, u_2, u_3, u_4} R S A f σ τ hcomm c P)
+      (VasiuICM.ringHomTensorTmul.{u_1, u_3, u_4} R A
+        (RingHom.comp.{u_1, u_1, u_3} (RingHom.comp.{u_1, u_2, u_3} c f) σ) P a x))
+    (VasiuICM.ringHomTensorTmul.{u_2, u_3, max u_4 u_2} S A (RingHom.comp.{u_2, u_2, u_3} c τ)
+      (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_4} R S f P) a
+      (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_4} R S f P 1 x))
+'VasiuICM.mixedTwistReductionEquiv_tmul' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 77.1ms
+	attribute application 0.0253ms
+	compilation (IR) 0.92ms
+	compilation (LCNF base) 2.79ms
+	compilation (LCNF mono) 0.623ms
+	elaboration 160ms
+	fix level params 0.279ms
+	import 1.39s
+	initialization 37ms
+	instantiate metavars 0.959ms
+	interpretation 199ms
+	let-to-have transformation 0.0905ms
+	linting 3.3ms
+	parsing 7.5ms
+	process pre-definitions 5.17ms
+	share common exprs 0.673ms
+	tactic execution 52ms
+	type checking 26.2ms
+	typeclass inference 109ms

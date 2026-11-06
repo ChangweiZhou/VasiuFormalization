@@ -1,0 +1,137 @@
+{
+  "review": "M1883 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T15:55:35.539172+00:00",
+  "verdict": "PASS for conditional actual single-iterate window Hom p-factor",
+  "method": "Read-only 1 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPRestrictedFrobeniusWindowPFactor": {
+      "declarations": {
+        "wittCharPRestrictedFrobeniusWindow_optional_exists_p_factor": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowPFactor.lean": {
+          "sha256": "3708ac8a8515126daec847c62fefc81dec0283fc59d973c0796e8c38f08f47e8",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowPFactorIndependent.lean": {
+          "sha256": "5b28acf4218eaaac5fd0da9278d55786e8fd0839d57febc87f87c3e0b7f3accc",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowPFactorOriginalTypeConsumer.lean": {
+          "sha256": "b609f993d84970729af24d7839bf0ba0e5c6c4aa21b6ff4e9a72ef5900211343",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowPFactor.json",
+          "sha256": "2941e018dd5d2a7e5bf7b904e6eac042b079c16f222599c3420ecb28df61762b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowPFactor.log",
+              "sha256": "98980db847be709db0114f2700eaf046dcedfa28fbff24b12157edd016731947",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowPFactor.lean",
+              "sha256": "3708ac8a8515126daec847c62fefc81dec0283fc59d973c0796e8c38f08f47e8",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowPFactor.olean",
+              "sha256": "7492f9f6dc047831919b5c4caade248b14880fbce22e10e32838806bba1cdaa7",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowNestedPFactor.olean",
+              "sha256": "91d4192649d10c355a591d4db928032842323a209d755cba87a04ed0b82428fe",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/CategoricalDependentIterationTripleBlock.olean",
+              "sha256": "e80abec78b9390bfbf665385e309718fbc40cf8a1ccec09f5418a776ad89cf33",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1883-independent-20261105T155434Z.json",
+          "sha256": "21dbae0885ec6baaacd031793765367edc12083ad668c7bc63591365e8f3d858",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1883-independent-20261105T155434Z.log",
+              "sha256": "86ee1fc1a94c5b04a7e41c7390372864ba8d686c722893e6fa9482ebcdd7061c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowPFactorIndependent.lean",
+              "sha256": "5b28acf4218eaaac5fd0da9278d55786e8fd0839d57febc87f87c3e0b7f3accc",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1883-consumer-20261105T155437Z.json",
+          "sha256": "c26b5f88bf41545acc47fbcb69d102e24007cd7ee456377431b6c70ceceb1567",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1883-consumer-20261105T155437Z.log",
+              "sha256": "54931cf8a2b6eba1f4a29e24eff740a92f8073395d9f951f071cd69ca9ef9d79",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowPFactorOriginalTypeConsumer.lean",
+              "sha256": "b609f993d84970729af24d7839bf0ba0e5c6c4aa21b6ff4e9a72ef5900211343",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true,
+      "diagnostics": {
+        "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowPFactor.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1883-independent-20261105T155434Z.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1883-consumer-20261105T155437Z.log": []
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "hypotheses": "Actual restricted weak-frame window X over original char-p/perfect-residue setup, plus explicit original restricted optional nilpotence only. Native quotient and sigma tensor lets retained.",
+    "conclusion": "Exists N>0 and genuine Hom Gamma:X\u2192F^N X with (p\u2022id_target).comp Gamma.linear=eta_N(X).linear, where F and eta are actual existing categorical restricted Frobenius functor/NatTrans.",
+    "construction": "Obtain j,m,a,gamma and nested scalar factor from M1881. Let E be actual M1882 triple-block Iso F^((m+m)+j)X\u2192F^j(F^m(F^m X)); choose N=(m+m)+j and Gamma=gamma\u226bE.inv. Positivity follows j>0 and j\u2264(m+m)+j.",
+    "equation_proof": "Evaluate nested factor at x, move p through R-linear E.inv, then use M1882 inverse triple-block identity instantiated with the actual functor and NatTrans. Thus equality concerns literal eta_N, not a replacement map.",
+    "Hom_coverage": "Gamma is composition of actual nested Hom and Iso inverse, hence Hodge/F/D fields inherited categorically. Exact existential consumer plus full Hom-field reconstruction/rfl body at exact single-iterate endpoints; no canonical selected Gamma asserted.",
+    "universes": "Three universes; common carrier max uA uP, independent residue uK. N is not identified with residue bound n.",
+    "exclusions": [
+      "automatic optional nilpotence",
+      "p regularity or cancellation",
+      "unique/canonical factor",
+      "geometric p-divisibility or realization",
+      "healthiness or extension of existing integral canonical model"
+    ],
+    "diagnostics": "Three final logs clean; no compiler/source edits."
+  },
+  "publication": "Private beyond M1834 cutoff."
+}

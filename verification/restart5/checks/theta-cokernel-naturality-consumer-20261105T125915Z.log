@@ -1,0 +1,23 @@
+import took 1.61s
+typeclass inference of CoeFun took 866ms
+typeclass inference of CoeFun took 781ms
+typeclass inference of CoeFun took 913ms
+typeclass inference of CoeFun took 777ms
+let-to-have transformation took 2.11s
+type checking took 971ms
+elaboration took 910ms
+cumulative profiling times:
+	attribute application 1.64ms
+	elaboration 1.16s
+	fix level params 3.24ms
+	import 1.61s
+	initialization 30.7ms
+	instantiate metavars 0.0699ms
+	interpretation 250ms
+	let-to-have transformation 2.11s
+	linting 10.7ms
+	parsing 7.47ms
+	process pre-definitions 9.03ms
+	share common exprs 9.36ms
+	type checking 981ms
+	typeclass inference 7.95s

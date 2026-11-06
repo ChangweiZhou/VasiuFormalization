@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCharPTruncatedPolynomialLifts",
+  "start_utc": "2026-11-05T17:28:47.403733+00:00",
+  "source_sha256": "519979f5c7532aef1b006976fb848b64d7081b136428764fe0c098a65f6e3c09",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPTruncatedPolynomialLifts.olean",
+    "RequestProject/Reuse/WittCharPTruncatedPolynomialLifts.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.TruncatedPolynomialNilAlgebra": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilAlgebra.olean",
+        "bytes": 329872,
+        "sha256": "ee1cacc0ee1448467ae7ec31b5da588e1db866f320e50ca2795fad478d8005be"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPRestrictedWindowNilFunctor": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedWindowNilFunctor.olean",
+        "bytes": 706320,
+        "sha256": "13e95f2595e2ad5cc317cd1ad01073b769f50d4c25cb8c1cceb407c7aa245973"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPUnitizationChosenKernelSequence": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationChosenKernelSequence.olean",
+        "bytes": 540936,
+        "sha256": "d2c01b02dcc74939a562012b71d5c2b0877d238e72a55b4ebe3edc134170caf7"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T17:29:09.813305+00:00",
+  "log_sha256": "720e04357911ccbd41c26d0de47337450cc2134a2a7795b8610702280c2421f0",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPTruncatedPolynomialLifts.olean",
+      "bytes": 179560,
+      "sha256": "aa602b02eaa5b0d7f44f3c2ceca54ffd4a3be7ca25f7791615a12ba01e6608f9"
+    }
+  ]
+}

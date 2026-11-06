@@ -1,0 +1,60 @@
+import took 2.08s
+typeclass inference of AddCommMonoid took 407ms
+typeclass inference of AddCommGroup took 121ms
+typeclass inference of AddCommGroup took 103ms
+typeclass inference of AddCommMonoid took 564ms
+typeclass inference of AddZero took 378ms
+typeclass inference of AddZero took 366ms
+typeclass inference of AddCommMonoid took 367ms
+typeclass inference of CoeFun took 658ms
+typeclass inference of Add took 439ms
+typeclass inference of AddCommMonoid took 425ms
+typeclass inference of Add took 371ms
+let-to-have transformation took 824ms
+type checking took 401ms
+elaboration took 656ms
+typeclass inference of AddCommMonoid took 363ms
+typeclass inference of AddCommMonoid took 407ms
+typeclass inference of AddCommMonoid took 333ms
+typeclass inference of Module took 347ms
+typeclass inference of AddZero took 400ms
+typeclass inference of AddZero took 385ms
+typeclass inference of CoeFun took 708ms
+typeclass inference of Add took 369ms
+typeclass inference of Add took 293ms
+let-to-have transformation took 806ms
+type checking took 398ms
+elaboration took 364ms
+typeclass inference of AddCommMonoid took 470ms
+typeclass inference of AddCommMonoid took 383ms
+typeclass inference of AddCommMonoid took 295ms
+typeclass inference of Module took 299ms
+typeclass inference of AddZero took 383ms
+typeclass inference of AddZero took 342ms
+typeclass inference of AddCommMonoid took 323ms
+typeclass inference of AddCommMonoid took 305ms
+typeclass inference of Module took 269ms
+typeclass inference of CoeFun took 591ms
+typeclass inference of Add took 418ms
+typeclass inference of Add took 375ms
+typeclass inference of AddCommGroup took 126ms
+typeclass inference of AddCommGroup took 120ms
+typeclass inference of AddCommMonoid took 356ms
+let-to-have transformation took 1.07s
+type checking took 768ms
+elaboration took 1.04s
+cumulative profiling times:
+	attribute application 0.947ms
+	elaboration 2.22s
+	fix level params 9.77ms
+	import 2.08s
+	initialization 41.2ms
+	instantiate metavars 0.128ms
+	interpretation 300ms
+	let-to-have transformation 2.7s
+	linting 21.7ms
+	parsing 8.85ms
+	process pre-definitions 9ms
+	share common exprs 22.6ms
+	type checking 1.57s
+	typeclass inference 18s

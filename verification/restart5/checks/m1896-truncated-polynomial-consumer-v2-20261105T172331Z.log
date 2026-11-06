@@ -1,0 +1,34 @@
+import took 1.26s
+typeclass inference of Semiring took 113ms
+typeclass inference of Semiring took 110ms
+typeclass inference of NonAssocSemiring took 115ms
+typeclass inference of SMul took 129ms
+typeclass inference of Semiring took 118ms
+typeclass inference of Semiring took 111ms
+typeclass inference of NonAssocSemiring took 112ms
+typeclass inference of SMul took 118ms
+typeclass inference of Semiring took 116ms
+typeclass inference of Semiring took 114ms
+typeclass inference of Monoid took 111ms
+typeclass inference of MonoidWithZero took 115ms
+typeclass inference of Semiring took 115ms
+typeclass inference of Semiring took 131ms
+typeclass inference of DistribMulAction took 258ms
+typeclass inference of Semiring took 133ms
+cumulative profiling times:
+	attribute application 1.33ms
+	compilation (IR) 3.92ms
+	compilation (LCNF base) 12.4ms
+	compilation (LCNF mono) 2.46ms
+	elaboration 370ms
+	fix level params 1.73ms
+	import 1.26s
+	initialization 31.9ms
+	instantiate metavars 0.309ms
+	interpretation 219ms
+	linting 12ms
+	parsing 7.88ms
+	process pre-definitions 24.2ms
+	share common exprs 4.27ms
+	type checking 376ms
+	typeclass inference 4.1s

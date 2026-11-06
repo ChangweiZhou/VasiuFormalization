@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T13:13:38.957890+00:00",
+  "status": "checked-local; genuine Frobenius test functor and natural transformation; post-publication cutoff",
+  "parent_milestone": 1842,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.FrobeniusNilTestFunctor",
+    "RequestProject.Reuse.FrobeniusNilTestFrobeniusNatTrans"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/FrobeniusNilTestFrobeniusNatTrans.lean",
+      "original_sha256": "42b91bdc45be203a23d1781f66b435fb6dc2e48a0594a59d0cdeec60471e566e"
+    },
+    {
+      "path": "RequestProject/Reuse/FrobeniusNilTestFunctor.lean",
+      "original_sha256": "fc2bedf066b259adb20cb578b66c469ebd0d3edd961e7057331209f13691876e"
+    },
+    {
+      "path": "verification/restart5/M1843_GENUINE_FROBENIUS_TEST_FUNCTOR_NATURAL_TRANSFORMATION_REVIEW.json",
+      "original_sha256": "8a0205937c05bb5d2d3158b44c8000a0e62c1bcff9722f9c321c241d58a668dc"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1843.md",
+      "original_sha256": "e5b67f29c353b5b66154235fab997f63884cf3b96ddef235c9e4adfba0c20318"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusNilTestFrobeniusNatTrans.json",
+      "original_sha256": "8351ce92be2c40fab4684dd514acd436bd43fb0161c6f8a6d66c48a26537fe66"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusNilTestFrobeniusNatTrans.log",
+      "original_sha256": "1e86685bf04c81e1d6e7340f823dea1a04d89624e787eb4a22b33ec7ec38e436"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusNilTestFunctor.json",
+      "original_sha256": "3d60d5a5e0a5b30740eaeebd4208280d90a72d515c27401f662d1296b4d84114"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.FrobeniusNilTestFunctor.log",
+      "original_sha256": "bba9b7c00fcabb7a41361cff4185116709ba3f1486af96d3e9a2dc1b53264c70"
+    },
+    {
+      "path": "verification/restart5/checks/m1843-functor-independent-20261105T131105Z.json",
+      "original_sha256": "e0666bff5fc16a0ec68412e02527f7ad16a653a3b3bcfdcc012441408b1170ab"
+    },
+    {
+      "path": "verification/restart5/checks/m1843-functor-independent-20261105T131105Z.log",
+      "original_sha256": "f147964e609aa800c8d2fd4eefaaadafffd4e898ff335121220964cc2b10f166"
+    },
+    {
+      "path": "verification/restart5/checks/m1843-functor-original-20261105T131107Z.json",
+      "original_sha256": "4255272d3fccbb8d706ccbf4bad18b5b18ddae027826a0b557bc120888d3be4d"
+    },
+    {
+      "path": "verification/restart5/checks/m1843-functor-original-20261105T131107Z.log",
+      "original_sha256": "ccff1639e18ba753aecd0bfcad64085861123060bae245dfa3a5324eebdcb9c5"
+    },
+    {
+      "path": "verification/restart5/checks/m1843-nattrans-independent-20261105T131137Z.json",
+      "original_sha256": "79dfa64d1dcb181d6a1da138b11a01ea9db9649d50b294949e6dffcf3ead9626"
+    },
+    {
+      "path": "verification/restart5/checks/m1843-nattrans-independent-20261105T131137Z.log",
+      "original_sha256": "f454e37cdeed04fa4218a0ef7bd3c18c221ef284391eb1d9b607120379be383c"
+    },
+    {
+      "path": "verification/restart5/checks/m1843-nattrans-original-20261105T131139Z.json",
+      "original_sha256": "e90cfe4e86b3fbb264aae16e64b5758c89b26788bf02fbbd6199abd9b7a60b94"
+    },
+    {
+      "path": "verification/restart5/checks/m1843-nattrans-original-20261105T131139Z.log",
+      "original_sha256": "71276c0f5f33bc3abf76fd3fc71d5a03e4bfc664075242c5cf1492adb3743323"
+    },
+    {
+      "path": "verification/restart5/probes/FrobeniusNilTestFrobeniusNatTransIndependent.lean",
+      "original_sha256": "d3d73d5fea4872d18a896a63e7da7a7f2951b94c94ce92b194e120eba1a31c11"
+    },
+    {
+      "path": "verification/restart5/probes/FrobeniusNilTestFrobeniusNatTransOriginalTypeConsumer.lean",
+      "original_sha256": "e9e4634933ceb74b92261010c56d9f5bfb085aaef2ee1c2495fb9d1c493c19a6"
+    },
+    {
+      "path": "verification/restart5/probes/FrobeniusNilTestFunctorIndependent.lean",
+      "original_sha256": "9107f5ecc5bb485c97dea0555ebec6054a3c826c8f028d244db03e898e41a677"
+    },
+    {
+      "path": "verification/restart5/probes/FrobeniusNilTestFunctorOriginalTypeConsumer.lean",
+      "original_sha256": "ca617d29c84cede15e32447e60c063dfb38613baaca807e81057d065dd8418cc"
+    }
+  ]
+}

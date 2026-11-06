@@ -1,6 +1,6 @@
 import RequestProject.Reuse.BreuilRangeRestrictionFunctorial
 
-/-! coherence of original lifts under a fixed comparison family. -/
+/-! UNCOMPILED coherence of original lifts under a fixed comparison family. -/
 noncomputable section
 namespace VasiuICM
 universe uA uJ uV uP

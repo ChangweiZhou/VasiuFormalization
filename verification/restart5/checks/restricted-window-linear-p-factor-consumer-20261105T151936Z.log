@@ -1,0 +1,20 @@
+import took 1.72s
+typeclass inference of HSMul took 122ms
+typeclass inference of CoeT took 187ms
+typeclass inference of CoeT took 155ms
+elaboration took 166ms
+cumulative profiling times:
+	attribute application 0.0169ms
+	elaboration 187ms
+	fix level params 0.283ms
+	import 1.72s
+	initialization 33.9ms
+	instantiate metavars 0.0653ms
+	interpretation 207ms
+	let-to-have transformation 0.465ms
+	linting 2.97ms
+	parsing 2.49ms
+	process pre-definitions 0.847ms
+	share common exprs 0.791ms
+	type checking 51.1ms
+	typeclass inference 1.42s

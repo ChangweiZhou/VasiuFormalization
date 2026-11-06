@@ -1,6 +1,6 @@
 import RequestProject.Reuse.PrincipalWindowRoundTrip
 
-/-! identification of any valid reverse tuple with the explicit principal round trip. -/
+/-! UNCOMPILED identification of any valid reverse tuple with the explicit principal round trip. -/
 noncomputable section
 namespace VasiuICM
 universe uA uL uT uI

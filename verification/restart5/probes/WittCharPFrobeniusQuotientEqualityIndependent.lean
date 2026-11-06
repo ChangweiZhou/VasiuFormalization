@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPFrobeniusQuotientEquality
+set_option pp.universes true
+#check @VasiuICM.wittCharPFrobeniusQuotientMaps_equal
+#print axioms VasiuICM.wittCharPFrobeniusQuotientMaps_equal
+#check @VasiuICM.wittCharPFrobeniusQuotientMaps_equal_apply
+#print axioms VasiuICM.wittCharPFrobeniusQuotientMaps_equal_apply

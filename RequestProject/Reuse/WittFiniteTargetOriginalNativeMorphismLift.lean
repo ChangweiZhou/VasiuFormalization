@@ -5,7 +5,7 @@ import RequestProject.Reuse.NormalCoordinateMorphismSquares
 import RequestProject.Reuse.NormalCoordinateMorphismPairInjectivity
 import RequestProject.Reuse.NormalOriginalSourceTensorReverseReduction
 
--- original-upper transport; normal-lift dependency checked in M1536.
+-- Uncompiled original-upper transport; normal-lift dependency checked in M1536.
 run_cmd Lean.modifyEnv fun env => Lean.LibrarySuggestions.nameDenyListExt.addEntry env "wittFiniteTargetOriginal_existsUnique_nativeMorphism_lift"
 
 noncomputable section

@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T17:51:54.800863+00:00",
+  "status": "checked-local; actual truncated polynomial evaluation; post-publication cutoff",
+  "parent_milestone": 1904,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.TruncatedPolynomialNilEvaluation"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/TruncatedPolynomialNilEvaluation.lean",
+      "original_sha256": "1c6e08b25376cb5a43ac5a004bf9f0b5521dc9d55641918c3bb3301fcb0ad390"
+    },
+    {
+      "path": "verification/restart5/M1905_ACTUAL_TRUNCATED_POLYNOMIAL_EVALUATION_REVIEW.json",
+      "original_sha256": "9475f1a18fc3d12f1155763eca1f7060fe1f990572b4d2a1aa8f889407f539cb"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1905.md",
+      "original_sha256": "6a30580c2c71fadd568af014043710de4879a9eb96585d253d201c9346439647"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.TruncatedPolynomialNilEvaluation.json",
+      "original_sha256": "7ef068bb876193f9beb19b0299564dd1f4b6fd8d44d63ceedc0e261b5659063f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.TruncatedPolynomialNilEvaluation.log",
+      "original_sha256": "305fd965c81d421580bfb1b40bfd1859f8738f7953f29777d7394e333e75b16d"
+    },
+    {
+      "path": "verification/restart5/checks/m1905-evaluation-consumer-v1-20261105T174926Z.json",
+      "original_sha256": "45ae89f8f32bdd0c032ad31260c105b43d37a2e116171e27cdd7f2b5e4e1f9e3"
+    },
+    {
+      "path": "verification/restart5/checks/m1905-evaluation-consumer-v1-20261105T174926Z.log",
+      "original_sha256": "0ee8843b5670bcd8c229081ced33222f8384790d5c48739203c53080547be1a2"
+    },
+    {
+      "path": "verification/restart5/checks/m1905-evaluation-independent-v1-20261105T174906Z.json",
+      "original_sha256": "275dd0aff00cc1912c21e064d53422957b0b646ef3390c0c60c7badce77c738c"
+    },
+    {
+      "path": "verification/restart5/checks/m1905-evaluation-independent-v1-20261105T174906Z.log",
+      "original_sha256": "72263583d6fb3c441e52a61504e63af11eb38f94668033906ab3bf700c0c5b15"
+    },
+    {
+      "path": "verification/restart5/probes/TruncatedPolynomialNilEvaluationIndependent.lean",
+      "original_sha256": "89959c61e2997c3b6f629e37e5405431262eafd26a8f7bfe7a6182d63ebf158e"
+    },
+    {
+      "path": "verification/restart5/probes/TruncatedPolynomialNilEvaluationOriginalTypeConsumer.lean",
+      "original_sha256": "66348cb9053e977d053d9729c7487b1abe8a582553414d97a6fb8335c07dd1b1"
+    }
+  ]
+}

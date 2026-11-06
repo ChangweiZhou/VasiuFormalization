@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T16:13:23.419990+00:00",
+  "status": "checked-local; actual window to nil functor; post-publication cutoff",
+  "parent_milestone": 1885,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.WittCharPRestrictedWindowNilFunctor"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPRestrictedWindowNilFunctor.lean",
+      "original_sha256": "98263a7e7ae3a34751a727b85fbd2c470d28c7c02b3ecaa3c54937d7d5e2ab9a"
+    },
+    {
+      "path": "verification/restart5/M1886_ACTUAL_WINDOW_TO_NIL_FUNCTOR_REVIEW.json",
+      "original_sha256": "6751e21c2d1940520f9596a3c23d284efdfedc9c1ffb397f4a3e902223076516"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1886.md",
+      "original_sha256": "63c2e040291569b32f21ae0692d5b20ad78b335256c01a3756923a021b56f63f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedWindowNilFunctor.json",
+      "original_sha256": "2c70d7a7e4e98e1210de877b86ebbdfbca4008fe4d6c5a14532ed12cd1d0dbd4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedWindowNilFunctor.log",
+      "original_sha256": "cf3e4fd3b4ff71f8841dcebe6c970e4ebe91f3a9696bdfe4a9e28c27176b4059"
+    },
+    {
+      "path": "verification/restart5/checks/window-nil-functor-consumer-20261105T161041Z.json",
+      "original_sha256": "6ea21f5be2c871761b72f5501f10c4b34bbd4bbb09877a0d2003714a8e7f840b"
+    },
+    {
+      "path": "verification/restart5/checks/window-nil-functor-consumer-20261105T161041Z.log",
+      "original_sha256": "3a8d8c8acb0128d948037b2de0ecc198e0874863dc167c9eda77b6dc086f0c65"
+    },
+    {
+      "path": "verification/restart5/checks/window-nil-functor-independent-20261105T161036Z.json",
+      "original_sha256": "e6203c7ebed09d6475a2f1c69adc50b47b488412a9dd16b4002a878baabd8c7f"
+    },
+    {
+      "path": "verification/restart5/checks/window-nil-functor-independent-20261105T161036Z.log",
+      "original_sha256": "2935cbe30a5d66b49289c4de89086fa32966e1c556c8df7416ac29c59e00c88b"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedWindowNilFunctorIndependent.lean",
+      "original_sha256": "ac82de6c97bbce0451c6fca512aff2272a7aa49cb85c55788260424108c234e6"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedWindowNilFunctorOriginalTypeConsumer.lean",
+      "original_sha256": "a44f9710b308ea2827e694e51e18b3bbb8ceecffc8fa577081fba60767c63042"
+    }
+  ]
+}

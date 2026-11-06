@@ -1,0 +1,36 @@
+import took 1.25s
+VasiuICM.mixedTwistScalarExtension.{u_1, u_2,
+  u_3} : (R : Type u_1) →
+  (S : Type u_2) →
+    [inst : CommRing.{u_1} R] →
+      [inst_1 : CommRing.{u_2} S] →
+        (f : RingHom.{u_1, u_2} R S) →
+          (σ : RingHom.{u_1, u_1} R R) →
+            (τ : RingHom.{u_2, u_2} S S) →
+              Eq.{max (u_1 + 1) (u_2 + 1)} (RingHom.comp.{u_1, u_1, u_2} f σ) (RingHom.comp.{u_1, u_2, u_2} τ f) →
+                (P : Type u_3) →
+                  [inst_2 : AddCommGroup.{u_3} P] →
+                    [inst_3 : Module.{u_1, u_3} R P] →
+                      LinearMap.{u_1, u_1, max u_3 u_1, max u_3 u_2} (RingHom.id.{u_1} R)
+                        (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_3} R R σ P)
+                        (VasiuICM.ringHomTensorCarrier.{u_2, u_2, max u_3 u_2} S S τ
+                          (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_3} R S f P))
+'VasiuICM.mixedTwistScalarExtension' depends on axioms: [propext, Quot.sound]
+VasiuICM.mixedTwistScalarExtension_tmul.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  (f : RingHom.{u_1, u_2} R S) (σ : RingHom.{u_1, u_1} R R) (τ : RingHom.{u_2, u_2} S S)
+  (hcomm : Eq.{max (u_1 + 1) (u_2 + 1)} (RingHom.comp.{u_1, u_1, u_2} f σ) (RingHom.comp.{u_1, u_2, u_2} τ f))
+  (P : Type u_3) [inst_2 : AddCommGroup.{u_3} P] [inst_3 : Module.{u_1, u_3} R P] (a : R) (x : P),
+  Eq.{max (u_3 + 1) (u_2 + 1)}
+    ((VasiuICM.mixedTwistScalarExtension.{u_1, u_2, u_3} R S f σ τ hcomm P)
+      (VasiuICM.ringHomTensorTmul.{u_1, u_1, u_3} R R σ P a x))
+    (VasiuICM.ringHomTensorTmul.{u_2, u_2, max u_3 u_2} S S τ (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_3} R S f P)
+      (f a) (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_3} R S f P 1 x))
+'VasiuICM.mixedTwistScalarExtension_tmul' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	elaboration 98.5ms
+	import 1.25s
+	initialization 36.2ms
+	interpretation 128ms
+	linting 0.86ms
+	parsing 0.211ms

@@ -1,0 +1,3 @@
+# M1849 — Actual bounded Frobenius quotient equality
+
+The bounded test Frobenius map followed by the actual theta comparison equals the actual window-covariant quotient map of canonical restricted Verschiebung. Agreement on D-generators is derived using an internally constructed target Hodge element, independent target operator readbacks, and the actual quotient Hodge relation. Original D-span and additive tensor extensionality then give equality of the literal additive maps and its pointwise readback. Three declarations/six gates. No generator equality, V-nilpotence or extra projectivity is assumed. Chosen-bound and natural-transformation equality remain separate; no p-divisibility or geometric conclusion. Private beyond fixed publication cutoff M1834.

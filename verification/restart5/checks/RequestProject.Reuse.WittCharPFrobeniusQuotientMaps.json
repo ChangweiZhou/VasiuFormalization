@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCharPFrobeniusQuotientMaps",
+  "start_utc": "2026-11-05T13:23:25.788501+00:00",
+  "source_sha256": "73e94197c30a6f52f85141cec9559617f2ee84650024475b7e6247f251c95fe7",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusQuotientMaps.olean",
+    "RequestProject/Reuse/WittCharPFrobeniusQuotientMaps.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPFrobeniusNilThetaCokernelEquiv": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaCokernelEquiv.olean",
+        "bytes": 1115832,
+        "sha256": "2adde6bdab72e7abcbe129401f5cb5a6f339b2a2c811435a0953618185e613ba"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalRestrictedVerschiebungMorphism": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedVerschiebungMorphism.olean",
+        "bytes": 517464,
+        "sha256": "492671647bf449130e26be7bca258e1c7724f4108a6311dd879b91e197458281"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPUnitizationRelativeWindowCokernelMap": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationRelativeWindowCokernelMap.olean",
+        "bytes": 505784,
+        "sha256": "d47a4991e1745e7248107a5d2fb5a33bbac4508347c849cc1d09f2c7283aad99"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T13:23:58.482425+00:00",
+  "log_sha256": "a609e14a7ec94d9b73773c6a865d1ab0bb2192e0e5d2ec6205241b955ee0d00f",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusQuotientMaps.olean",
+      "bytes": 1539976,
+      "sha256": "f87962768ac00163c850ae3869e7805aec0e6b7af890b865a19e85384a7d2606"
+    }
+  ]
+}

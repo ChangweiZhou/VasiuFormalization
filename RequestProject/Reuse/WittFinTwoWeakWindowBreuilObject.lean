@@ -1,7 +1,7 @@
 import RequestProject.Reuse.WittFinTwoWeakWindowRangeRoundTripInverse
 import RequestProject.Reuse.WittFinTwoBreuilCokernelResidueBasis
 
-/-! actual produced Breuil-object certificates on the same reconstruction tuple.
+/-! UNCOMPILED actual produced Breuil-object certificates on the same reconstruction tuple.
 Native cokernel and the exact produced ht.module are retained, with scalar readback. -/
 noncomputable section
 namespace VasiuICM

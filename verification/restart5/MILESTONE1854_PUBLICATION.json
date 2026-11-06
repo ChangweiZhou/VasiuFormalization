@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T14:04:32.583209+00:00",
+  "status": "checked-local; mixed-twist power comparison; post-publication cutoff",
+  "parent_milestone": 1853,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.MixedTwistScalarExtensionPowers"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/MixedTwistScalarExtensionPowers.lean",
+      "original_sha256": "8067a1dbe4033df43d69f90f8d76e1561f76161f71df9c60199445da3f87498b"
+    },
+    {
+      "path": "verification/restart5/M1854_MIXED_TWIST_POWER_COMPARISON_REVIEW.json",
+      "original_sha256": "ee95b1c9cbc22e6824be785bda2cbba076dc887c89ef6ffb3bd89ca8ce6ab8c9"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1854.md",
+      "original_sha256": "9e8d244f2794b969df7eb907e207b9c96e975ffd3a31e203476edd3f8f375c4f"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MixedTwistScalarExtensionPowers.json",
+      "original_sha256": "b01f6af9f1c54700e36d96300ffe06c637295be1b9e93c6fbf20b058952afce5"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MixedTwistScalarExtensionPowers.log",
+      "original_sha256": "d6c6ceae614af963f3dba82cdfbcc05a656aa21905c6fd9076588dc246835310"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-powers-consumer-20261105T140126Z.json",
+      "original_sha256": "d5671c2b1d1a5698a2c1216e57989286a863fde8d9e130f0ddf757f01e7f47f6"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-powers-consumer-20261105T140126Z.log",
+      "original_sha256": "8f1a6d058d516a27ff4b68d6ca3d82a1047879e37cf032dd810a6426671dcb9d"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-powers-independent-20261105T140124Z.json",
+      "original_sha256": "ccb7a2c50ccfc467fd50a383c55283f9cc2439371feadd5dcbc0c044b3f1984b"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-powers-independent-20261105T140124Z.log",
+      "original_sha256": "5344d545ff6e9b44693f42c933baccce57bba88185135d5fbc3702f6f9ed3f47"
+    },
+    {
+      "path": "verification/restart5/probes/MixedTwistScalarExtensionPowersIndependent.lean",
+      "original_sha256": "487b59614350717d534b6347bd5c02598ee08350c070a38cc747647f7a9fdfdb"
+    },
+    {
+      "path": "verification/restart5/probes/MixedTwistScalarExtensionPowersOriginalTypeConsumer.lean",
+      "original_sha256": "edcef1c5247e7ea75e2d96bc417be0a841f1d2e77fb1004051b0a3cf6b8992bf"
+    }
+  ]
+}

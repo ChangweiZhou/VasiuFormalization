@@ -1,0 +1,99 @@
+{
+  "module": "RequestProject.Reuse.WittCharPFrobeniusNilThetaDifferential",
+  "start_utc": "2026-11-05T12:34:00.763107+00:00",
+  "source_sha256": "51e1745b29b697462653cdef2cacc6347030668a83ec0b01eab986e0bf173e2d",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaDifferential.olean",
+    "RequestProject/Reuse/WittCharPFrobeniusNilThetaDifferential.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPOriginalRelativeHodgeAddHomExt": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRelativeHodgeAddHomExt.olean",
+        "bytes": 701168,
+        "sha256": "ceae9a03745e02546a8532d1f6fbbf1f87679bdeec74b2c6a7bf61780f34ff77"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPFrobeniusNilThetaDifferentialGenerators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaDifferentialGenerators.olean",
+        "bytes": 1648560,
+        "sha256": "b3307a215c2366de1ddfeec3c7653b922396383dfbfd3dbf3d44484bc9751493"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPFrobeniusNilThetaDifferentialMaps": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaDifferentialMaps.olean",
+        "bytes": 805800,
+        "sha256": "6d833a8ba8f957be59852aaa12fee611aa490f271249204e0af3b7f730275484"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPFrobeniusNilThetaHodgeEquiv": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaHodgeEquiv.olean",
+        "bytes": 790048,
+        "sha256": "b7b1c0f25bf9915610d267e14ff8245ca61aad93d1c068fca814d03e87cec535"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPFrobeniusNilThetaCoefficientOperators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaCoefficientOperators.olean",
+        "bytes": 139712,
+        "sha256": "89ab935152b45b94f43c688d100fb0c7b32ffd8453f483ed852fde6fcd34e863"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPUnitizationRelativeDifferentialGenerators": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationRelativeDifferentialGenerators.olean",
+        "bytes": 941808,
+        "sha256": "f3068df48fd414f72f831046057abc7d72438321c5c34469ea61631fbddf71bd"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalRestrictedFrobeniusCanonical": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedFrobeniusCanonical.olean",
+        "bytes": 444408,
+        "sha256": "2281f907d0c0e4a516c015204aaedb51bf01125e4f7001a0c50775f04d36ba18"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalRestrictedFrobeniusQuotient": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedFrobeniusQuotient.olean",
+        "bytes": 430680,
+        "sha256": "b458ceedf71e280ea9f2ffb19deb4b7cda3022241d2349b971468d077fcb7090"
+      }
+    ],
+    "RequestProject.Reuse.RingHomTensorFiniteProjective": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomTensorFiniteProjective.olean",
+        "bytes": 54560,
+        "sha256": "79531083d9a7f0cb687f1d3d52fb7cf18324ae658a1f183ee5dd1f6bd408057b"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T12:34:19.098123+00:00",
+  "log_sha256": "34a38cb38cd5f0edb3427af61bd475189219450202161657b432da1b838e76e2",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaDifferential.olean",
+      "bytes": 530480,
+      "sha256": "f52f22b716507d9c2c3dd0b815993e6b2031d1bf5929a3d7accaa9786d8b6733"
+    }
+  ]
+}

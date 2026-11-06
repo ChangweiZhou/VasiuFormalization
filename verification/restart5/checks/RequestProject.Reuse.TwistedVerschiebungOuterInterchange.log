@@ -1,0 +1,56 @@
+import took 1.41s
+RequestProject/Reuse/TwistedVerschiebungOuterInterchange.lean:83:25: warning: This simp argument is unused:
+  ringHomTensorTmul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵i̵n̵g̵H̵o̵m̵T̵e̵n̵s̵o̵r̵T̵m̵u̵l̵,̵ ̵T̵e̵n̵s̵o̵r̵P̵r̵o̵d̵u̵c̵t̵.̵t̵m̵u̵l̵_̵z̵e̵r̵o̵,̵[̲T̲e̲n̲s̲o̲r̲P̲r̲o̲d̲u̲c̲t̲.̲t̲m̲u̲l̲_̲z̲e̲r̲o̲,̲ map_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+RequestProject/Reuse/TwistedVerschiebungOuterInterchange.lean:84:36: warning: This simp argument is unused:
+  ringHomTensorTmul
+
+Hint: Omit it from the simp argument list.
+  simp only [̵r̵i̵n̵g̵H̵o̵m̵T̵e̵n̵s̵o̵r̵T̵m̵u̵l̵,̵ ̵T̵e̵n̵s̵o̵r̵P̵r̵o̵d̵u̵c̵t̵.̵t̵m̵u̵l̵_̵a̵d̵d̵,̵[̲T̲e̲n̲s̲o̲r̲P̲r̲o̲d̲u̲c̲t̲.̲t̲m̲u̲l̲_̲a̲d̲d̲,̲ map_add, hy, hy']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+tactic execution of Lean.Parser.Tactic.change took 164ms
+VasiuICM.twistedCoefficientOuterFlatten_step.{u_1,
+  u_2} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (σ : RingHom.{u_1, u_1} R R) (P : Type u_2)
+  [inst_1 : AddCommGroup.{u_2} P] [inst_2 : Module.{u_1, u_2} R P] (n : Nat)
+  (V :
+    LinearMap.{u_1, u_1, u_2, max u_2 u_1} (RingHom.id.{u_1} R) P
+      (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} R R σ P))
+  (z :
+    VasiuICM.ringHomTensorCarrier.{u_1, u_1, max u_2 u_1} R R σ
+      (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} R R (VasiuICM.twistedCoefficientPower.{u_1} R σ n) P)),
+  Eq.{max (u_2 + 1) (u_1 + 1)}
+    ((VasiuICM.twistedVerschiebungStep.{u_1, u_2} R σ P
+        (VasiuICM.twistedCoefficientPower.{u_1} R σ (HAdd.hAdd.{0, 0, 0} n 1)) V)
+      ((VasiuICM.twistedCoefficientOuterFlatten.{u_1, u_2} R σ P n) z))
+    ((VasiuICM.twistedCoefficientOuterFlatten.{u_1, u_2} R σ P (HAdd.hAdd.{0, 0, 0} n 1))
+      ((VasiuICM.ringHomTensorMap.{u_1, u_1, max u_2 u_1, max u_2 u_1} R R σ
+          (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} R R (VasiuICM.twistedCoefficientPower.{u_1} R σ n) P)
+          (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} R R
+            (VasiuICM.twistedCoefficientPower.{u_1} R σ (HAdd.hAdd.{0, 0, 0} n 1)) P)
+          (VasiuICM.twistedVerschiebungStep.{u_1, u_2} R σ P (VasiuICM.twistedCoefficientPower.{u_1} R σ n) V))
+        z))
+'VasiuICM.twistedCoefficientOuterFlatten_step' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 50.3ms
+	attribute application 0.0131ms
+	congr simp thm 4.96ms
+	elaboration 140ms
+	fix level params 1.41ms
+	import 1.41s
+	initialization 36.5ms
+	instantiate metavars 38ms
+	interpretation 201ms
+	let-to-have transformation 0.028ms
+	linting 6.18ms
+	parsing 13.8ms
+	process pre-definitions 1.95ms
+	share common exprs 3.28ms
+	simp 126ms
+	tactic execution 469ms
+	type checking 95.2ms
+	typeclass inference 998ms

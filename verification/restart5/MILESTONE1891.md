@@ -1,0 +1,3 @@
+# M1891 — Actual Chosen Theta Window Naturality
+
+The literal existing chosen theta equivalence is checked at shared native endpoints, with its complete additive-equivalence body retained. Actual bound-change equivalences commute with window-induced maps through identity-test naturality. Combining this with bounded theta covariance proves the chosen theta square for genuine original window Homs and their actual Frobenius base changes. The chosen twist bound and the original chosen bound plus one remain distinct; no choice reduction, tensor-identity assumption or replacement map is used. No window-variable NatIso packaging, all-iterate Frobenius identification or geometric realization is asserted. Private beyond publication M1834.

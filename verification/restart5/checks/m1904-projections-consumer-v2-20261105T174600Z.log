@@ -1,0 +1,26 @@
+import took 1.44s
+typeclass inference of Semiring took 114ms
+typeclass inference of Semiring took 118ms
+typeclass inference of Semiring took 118ms
+typeclass inference of Semiring took 122ms
+typeclass inference of Semiring took 113ms
+typeclass inference of Semiring took 118ms
+typeclass inference of Semiring took 129ms
+cumulative profiling times:
+	attribute application 0.986ms
+	compilation (IR) 2.41ms
+	compilation (LCNF base) 4.18ms
+	compilation (LCNF mono) 0.923ms
+	elaboration 196ms
+	fix level params 1.15ms
+	import 1.44s
+	initialization 32.3ms
+	instantiate metavars 0.269ms
+	interpretation 194ms
+	linting 7.87ms
+	parsing 4.29ms
+	process pre-definitions 16.8ms
+	share common exprs 3.87ms
+	tactic execution 19.1ms
+	type checking 237ms
+	typeclass inference 3.01s

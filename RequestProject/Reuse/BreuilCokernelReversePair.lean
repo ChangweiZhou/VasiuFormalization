@@ -3,7 +3,7 @@ import Mathlib.Algebra.Module.Projective
 import Mathlib.LinearAlgebra.Determinant
 import Mathlib.LinearAlgebra.Quotient.Basic
 
-/-! domain-only reverse operator-pair leaf. No freeness assertion
+/-! UNCOMPILED domain-only reverse operator-pair leaf. No freeness assertion
 about the cokernel and no group/window classification. -/
 noncomputable section
 namespace VasiuICM

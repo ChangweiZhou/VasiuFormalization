@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPUnitizationChosenWindowCokernelCoherence
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationChosenWindowCokernelMap_id
+#print axioms VasiuICM.wittCharPUnitizationChosenWindowCokernelMap_id
+#check @VasiuICM.wittCharPUnitizationChosenWindowCokernelMap_comp
+#print axioms VasiuICM.wittCharPUnitizationChosenWindowCokernelMap_comp

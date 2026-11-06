@@ -1,6 +1,6 @@
 import RequestProject.Reuse.GroupAugmentationSquareZeroPoint
 
--- actual kernel point and literal quotient coordinate readback.
+-- UNCOMPILED: actual kernel point and literal quotient coordinate readback.
 noncomputable section
 open CategoryTheory AlgebraicGeometry NeronModelInfra
 namespace GoodReductionJacobian.RelativeGroupLaw

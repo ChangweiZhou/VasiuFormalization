@@ -1,0 +1,28 @@
+import took 1.66s
+/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNatTransEqualityOriginalTypeConsumer.lean:30:6: warning: unused variable `opσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNatTransEqualityOriginalTypeConsumer.lean:31:6: warning: unused variable `specσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNatTransEqualityOriginalTypeConsumer.lean:32:6: warning: unused variable `hpσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+let-to-have transformation took 128ms
+type checking took 115ms
+elaboration took 238ms
+cumulative profiling times:
+	attribute application 0.0144ms
+	elaboration 270ms
+	fix level params 1.81ms
+	import 1.66s
+	initialization 32ms
+	instantiate metavars 0.0219ms
+	interpretation 216ms
+	let-to-have transformation 128ms
+	linting 5.39ms
+	parsing 4.37ms
+	process pre-definitions 1.84ms
+	share common exprs 3.62ms
+	type checking 115ms
+	typeclass inference 1.56s

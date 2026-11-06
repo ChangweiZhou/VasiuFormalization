@@ -1,0 +1,308 @@
+{
+  "review": "M1849 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T13:40:43.889978+00:00",
+  "verdict": "PASS for Actual bounded theta-test Frobenius quotient map equals the canonical restricted Verschiebung-induced window quotient map.",
+  "method": "Read-only 3 full consumer/native type/universe/axiom and 6 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPFrobeniusQuotientDividedAgreement": {
+      "declarations": {
+        "wittCharPFrobeniusQuotientMaps_agree_divided": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientDividedAgreement.lean": {
+          "sha256": "ee558442b6eb795f6249b7471deb9cf8eab3d509d26642f38af3c4d916cee3da",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientDividedAgreementIndependent.lean": {
+          "sha256": "5a5a23a16bf11884f1ff2aca7bda98f2822441b15f84c3f90f3cb57c12a4e143",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientDividedAgreementOriginalTypeConsumer.lean": {
+          "sha256": "87b4ea0b3c4308eb1e66881258e717767c814c25fbed9edda779bd97ecccdf10",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusQuotientDividedAgreement.json",
+          "sha256": "b0387d158e0bed1ddd671ae58d81ae9e65ca9bc6b36403ec1536c2abd9133a3e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusQuotientDividedAgreement.log",
+              "sha256": "9c6cfc800c758d14925b22f3efc7161e0e05ea68125727b377680f8242c2494c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientDividedAgreement.lean",
+              "sha256": "ee558442b6eb795f6249b7471deb9cf8eab3d509d26642f38af3c4d916cee3da",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusQuotientDividedAgreement.olean",
+              "sha256": "74d6bde8b1a0dcb6fa74d0cfb621de46e6f4a5bf99f4530cd26f84e019ebbd01",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusQuotientGenerators.olean",
+              "sha256": "bd6b34f4be1d512f71f25f91cf26694de6124e8998bb43f6869d9ad3d1c1f3e1",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationCokernelHodgeGeneratorRelation.olean",
+              "sha256": "6caf895cca16f10333d8bc25286747047c35e347c1ea17b8f58964e62d282a7b",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1849-divided-independent-20261105T133544Z.json",
+          "sha256": "fcf157243bc1766320a1808142bae2844fa5a06ea4d268a6254ae6e4348e85b0",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1849-divided-independent-20261105T133544Z.log",
+              "sha256": "8e74d75ef0fed4a1f37a24dc67edec4b1a5ccfcf2c47d20803bb1f687b7f3f09",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientDividedAgreementIndependent.lean",
+              "sha256": "5a5a23a16bf11884f1ff2aca7bda98f2822441b15f84c3f90f3cb57c12a4e143",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1849-divided-original-20261105T133547Z.json",
+          "sha256": "7974ef122361887e503a33ab7726d413654325870d87e1484ec569ff5ade8e6b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1849-divided-original-20261105T133547Z.log",
+              "sha256": "eefeac68131611739db6ec0e72dda20630a1664be06c1092f1b1762b9a8b0cbf",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientDividedAgreementOriginalTypeConsumer.lean",
+              "sha256": "87b4ea0b3c4308eb1e66881258e717767c814c25fbed9edda779bd97ecccdf10",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_and_includes_match": true
+    },
+    "WittCharPFrobeniusQuotientEquality": {
+      "declarations": {
+        "wittCharPFrobeniusQuotientMaps_equal": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPFrobeniusQuotientMaps_equal_apply": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEquality.lean": {
+          "sha256": "6f62a03ec8393a7ac51e9a62bde9ab4d20659032f0a5955e73b3c58cbd7ff017",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityIndependent.lean": {
+          "sha256": "cfc7cb8bb84bfc87bebba4ef68855eca536e0006f216c68a40bd9c6f1b7cffd4",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityOriginalTypeConsumer.lean": {
+          "sha256": "f7acdfe1d1429e4c4067d634a615d61282578f3a1325b87a1e7fc77acb9f7abb",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusQuotientEquality.json",
+          "sha256": "8a1b9226569f0cde34cec4e85d8e1b3399aa8adeacbda1a7ccd4f854c60f98ff",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusQuotientEquality.log",
+              "sha256": "edb2f0e201b3353cc5e9c9db2598cf75564c7e7ea74f11aef85ca57140bb3a02",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEquality.lean",
+              "sha256": "6f62a03ec8393a7ac51e9a62bde9ab4d20659032f0a5955e73b3c58cbd7ff017",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.olean",
+              "sha256": "c7f1bc530527f016bb61e8924079509fa704ec80248c43018eec031a184baa29",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusQuotientDividedAgreement.olean",
+              "sha256": "74d6bde8b1a0dcb6fa74d0cfb621de46e6f4a5bf99f4530cd26f84e019ebbd01",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TensorAddHomSpanExt.olean",
+              "sha256": "4d826ea56cea9afa6f5ac263bf12ad4618f1d1106a63dd5913d52637263f1e65",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1849-equality-independent-20261105T133939Z.json",
+          "sha256": "807971854864be13159a12d9b9b40156a5910f62d9785dde3d6e58c189aeecd8",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1849-equality-independent-20261105T133939Z.log",
+              "sha256": "4048fd50bac98f46d1d8c28168ddfb0004a3872a859a38a96aa9e40f92b6bc11",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityIndependent.lean",
+              "sha256": "cfc7cb8bb84bfc87bebba4ef68855eca536e0006f216c68a40bd9c6f1b7cffd4",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1849-equality-original-20261105T133944Z.json",
+          "sha256": "fe1e49c10d5460f0175a8c42653cf86228a9515adcbfb38f5e018f30eba404b7",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1849-equality-original-20261105T133944Z.log",
+              "sha256": "df97c01f2c56dc095b9126a6ec7b3a5e5e496f6eacb6ebdc8b5d8c4cdfd7522a",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityOriginalTypeConsumer.lean",
+              "sha256": "f7acdfe1d1429e4c4067d634a615d61282578f3a1325b87a1e7fc77acb9f7abb",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_and_includes_match": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "scope": "Actual equality of unchanged bounded M1847 AddMonoidHom maps: theta cokernel equivalence after G(Fr_X) equals quotient map induced by canonical restricted V. Includes derived divided-generator agreement and pointwise equality.",
+    "divided_agreement": "Constructs q_sigma as actual normalTensorEnlargedHodgeGenerator(q). Independent canonical sigma-operator spec yields D_sigma(q_sigma)=eta(Dq); actual V spec at scalar1 yields V(Dq)=eta(q). M1848 applied to the canonical sigma-window gives [Fhat(z) tensor D_sigma(q_sigma)]=[z tensor q_sigma]. Typed congrArg/trans with these readbacks and M1847 formulas derives agreement on [z tensor Dq]. No target generator/readback is assumed.",
+    "global_equality": "Composes actual TestMap/WindowMap with existing quotient mk; invokes tensorAddHom_ext_of_span with Set.range D and EXACT original hD. Range witness q reduces generator agreement to the preceding theorem. AddMonoidHom.ext and QuotientAddGroup.induction_on prove equality on all classes. Pointwise result is DFunLike.congr_fun. No quotient module action or linearity of additive maps is used.",
+    "native_context": "All signatures retain original quotient action/hproj, native sigma tensor additive and OUTER target-module instances for P/Q, actual coefficient compHom at X,d and Xtw,d+1, derived tensor finite/projective and enlarged quotient actions, independently constructed canonical op_sigma/spec_sigma/hp_sigma. Four independent universes A/k/X/P.",
+    "assumptions": "Original prime/CharP A/perfect residue/surjective residue nilpotent-bound setup; genuine nonunital A-algebra X with augmentation bound d; original finite/projective P, Hodge containment, D/F, ideal action hact and original D-span hD, original quotient projectivity. No supplied generator agreement, map equality, square-zero, V-nilpotence, sigma-flatness or Perfect A.",
+    "consumer_coverage": "All three full native statements match exactly modulo whitespace. Variable contexts and includes match. Only inline consumer RHS audit-parser normalization; no action/type replacement.",
+    "exclusions": [
+      "No chosen-bound or categorical Frobenius identification in this packet.",
+      "No automatic nilpotence, geometry or purity endpoint."
+    ],
+    "publication": "Private beyond M1834 cutoff."
+  },
+  "diagnostics": [
+    {
+      "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusQuotientDividedAgreement.log",
+      "diagnostics": [
+        "RequestProject/Reuse/WittCharPFrobeniusQuotientDividedAgreement.lean:37:6: warning: unused variable `op\u03c3`",
+        "RequestProject/Reuse/WittCharPFrobeniusQuotientDividedAgreement.lean:38:6: warning: unused variable `spec\u03c3`",
+        "RequestProject/Reuse/WittCharPFrobeniusQuotientDividedAgreement.lean:39:6: warning: unused variable `hp\u03c3`"
+      ]
+    },
+    {
+      "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1849-divided-independent-20261105T133544Z.log",
+      "diagnostics": []
+    },
+    {
+      "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1849-divided-original-20261105T133547Z.log",
+      "diagnostics": [
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientDividedAgreementOriginalTypeConsumer.lean:37:6: warning: unused variable `op\u03c3`",
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientDividedAgreementOriginalTypeConsumer.lean:38:6: warning: unused variable `spec\u03c3`",
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientDividedAgreementOriginalTypeConsumer.lean:39:6: warning: unused variable `hp\u03c3`"
+      ]
+    },
+    {
+      "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusQuotientEquality.log",
+      "diagnostics": [
+        "RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.lean:37:6: warning: unused variable `op\u03c3`",
+        "RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.lean:38:6: warning: unused variable `spec\u03c3`",
+        "RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.lean:39:6: warning: unused variable `hp\u03c3`",
+        "RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.lean:79:6: warning: unused variable `op\u03c3`",
+        "RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.lean:80:6: warning: unused variable `spec\u03c3`",
+        "RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.lean:81:6: warning: unused variable `hp\u03c3`"
+      ]
+    },
+    {
+      "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1849-equality-independent-20261105T133939Z.log",
+      "diagnostics": []
+    },
+    {
+      "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1849-equality-original-20261105T133944Z.log",
+      "diagnostics": [
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityOriginalTypeConsumer.lean:37:6: warning: unused variable `op\u03c3`",
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityOriginalTypeConsumer.lean:38:6: warning: unused variable `spec\u03c3`",
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityOriginalTypeConsumer.lean:39:6: warning: unused variable `hp\u03c3`",
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityOriginalTypeConsumer.lean:55:6: warning: unused variable `op\u03c3`",
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityOriginalTypeConsumer.lean:56:6: warning: unused variable `spec\u03c3`",
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityOriginalTypeConsumer.lean:57:6: warning: unused variable `hp\u03c3`"
+      ]
+    }
+  ],
+  "warning_summary": "Unused op\u03c3/spec\u03c3/hp\u03c3 regular-let warnings retained in native theorem and companion types; not warning-free.",
+  "log_encoding_note": "Named divided-agreement log has profiler output interleaved inside UTF-8 sigma bytes near byte4113. Raw byte hash was verified unchanged; diagnostic display decoded with replacement only. Independent probe log is valid UTF-8 and supplies complete universe/axiom evidence.",
+  "historical_failure": {
+    "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientDividedAgreementFailedRewriteCap.lean",
+    "sha256": "f82ba9a87378f0cc942e057c14a520cb4beddc29c0f8a077f6b3ce9e0250ed7b",
+    "repair": "Expanded rw fixed-cap failure preserved; final typed congrArg/trans proof-only replacement."
+  },
+  "named_equality_timing": {
+    "elapsed_seconds": 179.883081,
+    "timeout_seconds": 180,
+    "exit_code": 0,
+    "maxHeartbeats": 200000,
+    "receipt": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusQuotientEquality.json",
+    "note": "Terminal success extremely near fixed timeout; no reviewer recompilation."
+  },
+  "packet": {
+    "path": "recovery-20261031-runtime5/purity-source-plan/M1849_FROBENIUS_QUOTIENT_EQUALITY_CHECKED_PACKET.json",
+    "sha256": "d120cfcade058bd0a8d4de4c22266fa1d685e313f8e24de9fad963ce97f2c740"
+  },
+  "reviewer_compiled_or_edited_proofs": false
+}

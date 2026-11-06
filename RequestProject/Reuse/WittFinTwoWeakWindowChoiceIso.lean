@@ -3,7 +3,7 @@ import RequestProject.Reuse.PrincipalNormalRepresentationInverse
 import RequestProject.Reuse.WittPrincipalNormalFrobenius
 import Mathlib.LinearAlgebra.Basis.Prod
 
-/-! any-two-valid full-S reconstruction comparison.
+/-! UNCOMPILED any-two-valid full-S reconstruction comparison.
 Uses precisely the carrier/D/pure-tensor certificates already produced for each output.
 No second choice, comparison isomorphism, injectivity, or coordinate equality premise. -/
 noncomputable section

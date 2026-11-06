@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T15:42:25.602082+00:00",
+  "status": "checked-local; actual iterated frobenius ideal image control; post-publication cutoff",
+  "parent_milestone": 1877,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.RingHomTensorMapIdealImage",
+    "RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowIteratedIdealImage"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RingHomTensorMapIdealImage.lean",
+      "original_sha256": "e0fbae9f555667fac7795a26afed32bcb099f75fb825645236986c8562ed7d45"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowIteratedIdealImage.lean",
+      "original_sha256": "81caa02ef8824e382b5235ce9ef1f0cae8f705ed09c4c9a0f961d0408e76f4b3"
+    },
+    {
+      "path": "verification/restart5/M1878_ACTUAL_ITERATED_FROBENIUS_IDEAL_IMAGE_CONTROL_REVIEW.json",
+      "original_sha256": "dfb2b439c4cbfa121a414941dc49175348161cef09ad66c9b84518c8332b1d5b"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1878.md",
+      "original_sha256": "ed5f6f2989d92b4b622be066acb35aaa0fcd0b69deffd0e8ce7fde6aa79b58bb"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomTensorMapIdealImage.json",
+      "original_sha256": "ff30384e9f7d94b5ab3f4bc21b2e6d094da5482789bac96b167be7f00add00e0"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomTensorMapIdealImage.log",
+      "original_sha256": "e35f43f64bcbcf4fb62d5dc6868710e53a07dfd41207b6d3603582c201532ed6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowIteratedIdealImage.json",
+      "original_sha256": "d0d6b8f198080b8e333ef5824e8bb3c96c388f9a566885803bbfe69d1c2f9503"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowIteratedIdealImage.log",
+      "original_sha256": "3e893ceb9e334678eb6140f6439c1a3d36137722127675160a458a5b6777855f"
+    },
+    {
+      "path": "verification/restart5/checks/tensor-map-ideal-image-consumer-20261105T153911Z.json",
+      "original_sha256": "b5885086b96c89df315a2983cccd35cdf3cd5a66caa8253c72ff98884b6a9b28"
+    },
+    {
+      "path": "verification/restart5/checks/tensor-map-ideal-image-consumer-20261105T153911Z.log",
+      "original_sha256": "64d52084a01f65260674a8c3ad79d1df0dc33709324345cd85a395960cc9a2c4"
+    },
+    {
+      "path": "verification/restart5/checks/tensor-map-ideal-image-independent-20261105T153909Z.json",
+      "original_sha256": "a45b4b45a88c4b63cc2e960d9e70261bad443bd72dc9b3535f4500d4bf118f8e"
+    },
+    {
+      "path": "verification/restart5/checks/tensor-map-ideal-image-independent-20261105T153909Z.log",
+      "original_sha256": "8e27992bcf163c2745cd1be56c46646ff8a583c37f5bb3b783924c480bb88ce5"
+    },
+    {
+      "path": "verification/restart5/checks/window-iterated-ideal-image-consumer-20261105T153953Z.json",
+      "original_sha256": "5ea2bec7c1b1e24394090a8eb5a6e83986d78ef66355767f8553f73b9e8693d6"
+    },
+    {
+      "path": "verification/restart5/checks/window-iterated-ideal-image-consumer-20261105T153953Z.log",
+      "original_sha256": "73de9318ae772af3899f3e3a1d9dcd97bd2a60bad38b17c9f6ffeb7bb9cb0d73"
+    },
+    {
+      "path": "verification/restart5/checks/window-iterated-ideal-image-independent-20261105T153949Z.json",
+      "original_sha256": "bbb56e9faa08f6602e5f219caf281aed9054a845eeb81d4137a9d3319956325c"
+    },
+    {
+      "path": "verification/restart5/checks/window-iterated-ideal-image-independent-20261105T153949Z.log",
+      "original_sha256": "80fd767797cead5f73447e9727a3ff389cc8d823a80ea6e86947c8cc924b1413"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomTensorMapIdealImageIndependent.lean",
+      "original_sha256": "184575cba209c18c8d83c26f980473ac8012975267ad07a6bbad5fdc5971673b"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomTensorMapIdealImageOriginalTypeConsumer.lean",
+      "original_sha256": "487845822bd043ed7b335a772331fbc5bbb7c0ba5ebfb3cafd8d8bf53b11218c"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedFrobeniusWindowIteratedIdealImageIndependent.lean",
+      "original_sha256": "c0c295c2c910717b7e71e70818fa6f6a412c7e51e608c219e08ee6579b7f8df9"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedFrobeniusWindowIteratedIdealImageOriginalTypeConsumer.lean",
+      "original_sha256": "248eb76975f6a99f282b6af38e955716354e4feeb8630a5e1dc8576fd1abe764"
+    }
+  ]
+}

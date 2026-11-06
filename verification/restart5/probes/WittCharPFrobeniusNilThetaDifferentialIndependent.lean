@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPFrobeniusNilThetaDifferential
+set_option pp.universes true
+#check @VasiuICM.wittCharPFrobeniusNilThetaDifferential_square
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaDifferential_square

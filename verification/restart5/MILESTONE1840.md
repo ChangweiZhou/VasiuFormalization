@@ -1,0 +1,3 @@
+# M1840 — Actual bounded theta cokernel naturality
+
+The independently constructed bounded theta cokernel equivalences commute with the actual genuine test-morphism maps. The source uses twistHom at d+1/e+1, while the target uses the actual canonical restricted Frobenius window at d/e. Naturality is proved on quotient representatives using the actual tensor square and literal quotient-generator readbacks, without a supplied Hodge or differential square. Original weak-window assumptions and explicit bounds remain. One declaration/three gates. Chosen-bound and categorical packaging remain separate. Private beyond fixed publication cutoff M1834.

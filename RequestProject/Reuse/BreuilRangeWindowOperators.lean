@@ -3,7 +3,7 @@ import RequestProject.Reuse.BreuilCokernelReversePair
 import RequestProject.Reuse.PrincipalDividedFrobenius
 import RequestProject.Reuse.ScalarExtensionSemilinear
 
-/-! actual range-window operators from a Breuil map.
+/-! UNCOMPILED actual range-window operators from a Breuil map.
 This constructs operators, not a group realization or a normal decomposition. -/
 noncomputable section
 namespace VasiuICM

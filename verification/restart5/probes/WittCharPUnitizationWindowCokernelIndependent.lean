@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPUnitizationWindowCokernel
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationWindowCokernel
+#print axioms VasiuICM.wittCharPUnitizationWindowCokernel
+#check @VasiuICM.wittCharPUnitizationWindowCokernelAddCommGroup
+#print axioms VasiuICM.wittCharPUnitizationWindowCokernelAddCommGroup

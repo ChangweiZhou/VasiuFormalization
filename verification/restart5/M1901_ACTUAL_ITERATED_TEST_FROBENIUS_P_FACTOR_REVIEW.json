@@ -1,0 +1,161 @@
+{
+  "review": "M1901 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T17:36:39.111095+00:00",
+  "verdict": "PASS for conditional actual iterated test Frobenius p-factor",
+  "method": "Read-only 1 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPTestFrobeniusPFactor": {
+      "declarations": {
+        "wittCharPTestFrobenius_optional_exists_p_factor": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPTestFrobeniusPFactor.lean": {
+          "sha256": "8c52b7e0befe8dae3d32bf88390cb4a3f65d5d19d0c5ba5a346d672d088ea6b7",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPTestFrobeniusPFactorIndependent.lean": {
+          "sha256": "d53c3cb4d5def973992332ccb4c44b2da208440d29ab0c3e62b688569b33d025",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPTestFrobeniusPFactorOriginalTypeConsumer.lean": {
+          "sha256": "a214ddc58b4dd61d754f58730aff5801d7f6913e4a4fd90076d8fd4c9c69d14d",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPTestFrobeniusPFactor.json",
+          "sha256": "4a3597c0883277241d0b2707a0c18a13a7ae54d9e4b7d0713ff9becb253fc649",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPTestFrobeniusPFactor.log",
+              "sha256": "ff7b941ed953df3e6d0119405eb238df41a577fb674ef1116389bf780640f4c9",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPTestFrobeniusPFactor.lean",
+              "sha256": "8c52b7e0befe8dae3d32bf88390cb4a3f65d5d19d0c5ba5a346d672d088ea6b7",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPTestFrobeniusPFactor.olean",
+              "sha256": "3392034415a0d6d27124e5348dfe32998c40d91a8618b376407d8a91cc0fc282",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedWindowNilFunctorPFactor.olean",
+              "sha256": "9ef45bb3abf8ed4be09fd5e6f91f903f2dc52f5c74b3717ac12d6770388693d7",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaIterationFrobenius.olean",
+              "sha256": "6865323fcffd64c05b5d983266b70729032d1336be522f6516cc1b5576443d8a",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/test-frobenius-p-factor-independent-20261105T173429Z.json",
+          "sha256": "53607c978c26ba3b144bfa3c71b9b71f6ab2d0d3c53cb086aa4ae1d887c62188",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/test-frobenius-p-factor-independent-20261105T173429Z.log",
+              "sha256": "b43e5faf1ae5222a47b44775b494dd2b62ce37da6188d17837a62ab924b3939e",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPTestFrobeniusPFactorIndependent.lean",
+              "sha256": "d53c3cb4d5def973992332ccb4c44b2da208440d29ab0c3e62b688569b33d025",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/test-frobenius-p-factor-consumer-v2-20261105T173448Z.json",
+          "sha256": "c5ebdf913b88622ef14afd1abd048b418bfa746d7d2faf8cbdf55a819cfed66b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/test-frobenius-p-factor-consumer-v2-20261105T173448Z.log",
+              "sha256": "fc1cb91e356590eebb653e038fcf2fd6594e3853d9150d0cde67cebc7aa66cb9",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPTestFrobeniusPFactorOriginalTypeConsumer.lean",
+              "sha256": "a214ddc58b4dd61d754f58730aff5801d7f6913e4a4fd90076d8fd4c9c69d14d",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "packet": {
+    "path": "recovery-20261031-runtime5/purity-source-plan/M1901_ACTUAL_ITERATED_TEST_FROBENIUS_P_FACTOR_CHECKED_PACKET.json",
+    "sha256": "83826ec73616240682dbaaf9c77e3516902f97b6c66d3ff47eaefaa5bc907755"
+  },
+  "entire_variable_context_and_three_native_lets_identical": true,
+  "focused_source": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/test-frobenius-p-factor-v2-check-20261105T173401Z.json",
+    "sha256": "ff12ee14a0079585f6d39549952e13ab052b3ce7bd0f6a3134be0c3643be9541",
+    "log_sha256": "0ada1bd3e729a0f6832d4a687b2cbdcb73fdcc7668372594ac8cb6360bf77266",
+    "source_sha256": "8c52b7e0befe8dae3d32bf88390cb4a3f65d5d19d0c5ba5a346d672d088ea6b7",
+    "exit_code": 0
+  },
+  "preserved_failures": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCharPTestFrobeniusPFactorFailedV1.lean",
+      "sha256": "74c72dd61a532135a2474d4112519d6a60c3a3238b054f8397c481f274980323"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/test-frobenius-p-factor-check-20261105T173321Z.json",
+      "sha256": "f75bb99ce31dc64e083c6fb774daddfc09348fdcaa1776bcf14f0878bd90d963"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/test-frobenius-p-factor-check-20261105T173321Z.log",
+      "sha256": "2f24a1f2aa040bffb10ccf8084f8d79cc7b983b92589f7710f34f1e633aa0205"
+    }
+  ],
+  "mathematical_review": [
+    "Explicit original restricted optional Verschiebung nilpotence remains an implication premise under the exact native quotient and sigma tensor actions. Original base/residue conditions and bundled weak-window X remain; independent test universe and common max window carrier scope are unchanged.",
+    "M1888 supplies positive j, the genuine Gamma Hom into actual F^j X, the original linear p-factor equation, and actual H.map component factorization. The theorem retains that same j/Gamma/linear equation in its conclusion; no new witness is assumed.",
+    "Beta is literally the composite NatTrans H.map Gamma followed by the inverse of actual K_j from M1900. Its endpoints are H(X) and genuine T^j followed by H(X), and its naturality is inherited from actual compositions.",
+    "M1900 transports H.map eta_j to K_j after the actual iterated test-Frobenius map. Evaluating hom_inv_id at that image cancels K_j using its actual inverse. Applying inverse AddMonoidHom to the p-multiple and map_nsmul yields the stated component equality.",
+    "This uses natural-number additive multiplication p only. It neither cancels p nor equips G with an A-module structure, and does not assert pointwise p-surjectivity.",
+    "Exact full consumer retains every native let and quantified conclusion, reconstructs all Gamma Hom fields, reconstructs beta app/naturality, and checks its literal component composite. Final source has no supplied comparison equation or automatic nilpotence claim."
+  ],
+  "consumer_coverage": {
+    "full_exact_native_type": true,
+    "Gamma_all_Hom_fields": true,
+    "beta_literal_body_and_NatTrans_fields": true,
+    "beta_component_readback": true
+  },
+  "excluded_claims": [
+    "Automatic optional nilpotence",
+    "Pointwise p-surjectivity",
+    "Geometric p-divisibility",
+    "Representation, healthiness, purity or integral canonical model completion"
+  ],
+  "final_diagnostics": []
+}

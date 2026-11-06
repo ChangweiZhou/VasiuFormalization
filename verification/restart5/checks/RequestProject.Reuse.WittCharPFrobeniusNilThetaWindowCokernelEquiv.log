@@ -1,0 +1,73 @@
+import took 1.59s
+tactic execution of Lean.Parser.Tactic.exact took 344ms
+type checking took 178ms
+VasiuICM.wittCharPFrobeniusNilThetaWindowCokernelEquiv.{u_1, u_2, u_3,
+  u_4} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [inst_2 : CharP.{u_1} A p] →
+          (k : Type u_2) →
+            [inst_3 : Field.{u_2} k] →
+              [inst_4 : CharP.{u_2} k p] →
+                [inst_5 : PerfectRing.{u_2} k p] →
+                  (ρ : RingHom.{u_1, u_2} A k) →
+                    (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) →
+                      (n : Nat) →
+                        (hn :
+                            Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n)
+                              Bot.bot.{u_1}) →
+                          (T : Type u_3) →
+                            [inst_6 : NonUnitalCommRing.{u_3} T] →
+                              [inst_7 : Module.{u_1, u_3} A T] →
+                                [inst_8 : IsScalarTower.{u_1, u_3, u_3} A T T] →
+                                  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A T T] →
+                                    (d : Nat) →
+                                      (hd :
+                                          Eq.{max (u_1 + 1) (u_3 + 1)}
+                                            (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+                                              (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+                                                (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A T))
+                                              d)
+                                            Bot.bot.{max u_1 u_3}) →
+                                        (X :
+                                            VasiuICM.WeakFrameWindow.{u_1, max u_1 u_4}
+                                              (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                                              (RingHom.ker.{u_1, u_1, u_1}
+                                                (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+                                              (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+                                              (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n
+                                                hn)) →
+                                          AddEquiv.{max (max u_4 u_3) u_1, max (max u_4 u_3) u_1}
+                                            (VasiuICM.wittCharPUnitizationWindowCokernel.{u_1, u_2, u_3, u_4} p A k ρ hρ
+                                              n hn (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p T)
+                                              (HAdd.hAdd.{0, 0, 0} d 1) ⋯ X)
+                                            (VasiuICM.wittCharPUnitizationWindowCokernel.{u_1, u_2, u_3, u_4} p A k ρ hρ
+                                              n hn T d hd
+                                              (CategoryTheory.Functor.obj.{max u_1 u_4, max u_1 u_4,
+                                                  max (u_1 + 1) (u_4 + 1), max (u_1 + 1) (u_4 + 1)}
+                                                (VasiuICM.wittCharPRestrictedFrobeniusWindowFunctor.{u_1, u_2, u_4} p A
+                                                  k ρ hρ n hn)
+                                                X))
+'VasiuICM.wittCharPFrobeniusNilThetaWindowCokernelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.09s
+cumulative profiling times:
+	.olean serialization 5.24ms
+	attribute application 0.0218ms
+	compilation (IR) 2.37ms
+	compilation (LCNF base) 4.2ms
+	compilation (LCNF mono) 1.52ms
+	elaboration 1.16s
+	fix level params 0.176ms
+	import 1.59s
+	initialization 37.2ms
+	instantiate metavars 0.117ms
+	interpretation 186ms
+	let-to-have transformation 0.105ms
+	linting 2.22ms
+	parsing 1.48ms
+	process pre-definitions 49.3ms
+	share common exprs 0.493ms
+	tactic execution 355ms
+	type checking 361ms
+	typeclass inference 353ms

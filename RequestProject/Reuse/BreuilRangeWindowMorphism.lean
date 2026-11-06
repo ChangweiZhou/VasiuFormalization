@@ -1,6 +1,6 @@
 import RequestProject.Reuse.RingHomScalarExtensionData
 
-/-! reverse range-window morphism from the original Breuil square.
+/-! UNCOMPILED reverse range-window morphism from the original Breuil square.
 The companion square is derived by injectivity, not supplied. -/
 noncomputable section
 namespace VasiuICM

@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPRestrictedWindowNilFunctor
+set_option pp.universes true
+#check @VasiuICM.wittCharPRestrictedWindowNilFunctor
+#print axioms VasiuICM.wittCharPRestrictedWindowNilFunctor
+#check @VasiuICM.wittCharPRestrictedWindowNilFunctor_obj
+#print axioms VasiuICM.wittCharPRestrictedWindowNilFunctor_obj
+#check @VasiuICM.wittCharPRestrictedWindowNilFunctor_map
+#print axioms VasiuICM.wittCharPRestrictedWindowNilFunctor_map

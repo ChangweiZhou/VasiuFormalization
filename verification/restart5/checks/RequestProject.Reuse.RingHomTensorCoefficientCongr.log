@@ -1,0 +1,44 @@
+import took 1.95s
+VasiuICM.ringHomTensorCoefficientCongr.{u_1, u_2,
+  u_3} : (R : Type u_1) →
+  (S : Type u_2) →
+    [inst : CommRing.{u_1} R] →
+      [inst_1 : CommRing.{u_2} S] →
+        (f g : RingHom.{u_1, u_2} R S) →
+          Eq.{max (u_1 + 1) (u_2 + 1)} f g →
+            (P : Type u_3) →
+              [inst_2 : AddCommGroup.{u_3} P] →
+                [inst_3 : Module.{u_1, u_3} R P] →
+                  LinearEquiv.{u_2, u_2, max u_3 u_2, max u_3 u_2} (RingHom.id.{u_2} S)
+                    (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_3} R S f P)
+                    (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_3} R S g P)
+'VasiuICM.ringHomTensorCoefficientCongr' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorCoefficientCongr_tmul.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  (f g : RingHom.{u_1, u_2} R S) (h : Eq.{max (u_1 + 1) (u_2 + 1)} f g) (P : Type u_3) [inst_2 : AddCommGroup.{u_3} P]
+  [inst_3 : Module.{u_1, u_3} R P] (s : S) (x : P),
+  Eq.{max (u_3 + 1) (u_2 + 1)}
+    ((VasiuICM.ringHomTensorCoefficientCongr.{u_1, u_2, u_3} R S f g h P)
+      (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_3} R S f P s x))
+    (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_3} R S g P s x)
+'VasiuICM.ringHomTensorCoefficientCongr_tmul' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 71.4ms
+	attribute application 0.0181ms
+	compilation (IR) 1.79ms
+	compilation (LCNF base) 2.2ms
+	compilation (LCNF mono) 0.486ms
+	elaboration 97.6ms
+	fix level params 0.134ms
+	import 1.95s
+	initialization 92.9ms
+	instantiate metavars 0.0825ms
+	interpretation 186ms
+	let-to-have transformation 0.0291ms
+	linting 2.28ms
+	parsing 1.5ms
+	process pre-definitions 2.34ms
+	share common exprs 0.511ms
+	tactic execution 5.87ms
+	type checking 7.58ms
+	typeclass inference 39.5ms

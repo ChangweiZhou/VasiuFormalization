@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCharPFrobeniusNatTransEquality",
+  "start_utc": "2026-11-05T13:51:15.801698+00:00",
+  "source_sha256": "41766f81e2249a9541242f1b7124568fdb7f2c61c57a5f61ca6544748a44d292",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNatTransEquality.olean",
+    "RequestProject/Reuse/WittCharPFrobeniusNatTransEquality.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPFrobeniusWindowNatTrans": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusWindowNatTrans.olean",
+        "bytes": 1637288,
+        "sha256": "c8cbc0cdde04c7a6a49479357d04f8c2475d6d2d5f68a3f59f9f62089f0954e0"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPFrobeniusTestNatTrans": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusTestNatTrans.olean",
+        "bytes": 1065488,
+        "sha256": "47def7df82e04f782ed09a6da0d42dcdb96552ee7a417ebbb6f964e35edbb32a"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPFrobeniusChosenQuotientEquality": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusChosenQuotientEquality.olean",
+        "bytes": 1256472,
+        "sha256": "98fa9391afcc616a39a10e3fdc0ae91abf8cf852cf9f0840a07fbeb5a85b30a2"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T13:51:34.547183+00:00",
+  "log_sha256": "5702048ed556de655f85f83e9aef96052ca95e4e4d9a961dc2d22294a3e03b01",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNatTransEquality.olean",
+      "bytes": 373208,
+      "sha256": "a9751328d2621cac6ece88dca7cbee638dfe1a1d53617f254da51033f2c1f268"
+    }
+  ]
+}

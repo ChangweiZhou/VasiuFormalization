@@ -1,0 +1,4 @@
+import RequestProject.Reuse.ProjectiveIdealImageTorsionKilling
+set_option pp.universes true
+#check @VasiuICM.projectiveIdealImage_kills_scalar_torsion
+#print axioms VasiuICM.projectiveIdealImage_kills_scalar_torsion

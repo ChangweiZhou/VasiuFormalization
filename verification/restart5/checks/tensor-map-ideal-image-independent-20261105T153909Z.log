@@ -1,0 +1,21 @@
+import took 1.34s
+VasiuICM.ringHomTensorMap_range_le_ideal.{u_1, u_2, u_3,
+  u_4} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  (σ : RingHom.{u_1, u_2} R S) (P : Type u_3) (M : Type u_4) [inst_2 : AddCommGroup.{u_3} P]
+  [inst_3 : Module.{u_1, u_3} R P] [inst_4 : AddCommGroup.{u_4} M] [inst_5 : Module.{u_1, u_4} R M] (I : Ideal.{u_1} R)
+  (J : Ideal.{u_2} S),
+  LE.le.{u_1} I (Ideal.comap.{u_1, u_2, max u_1 u_2} σ J) →
+    ∀ (f : LinearMap.{u_1, u_1, u_3, u_4} (RingHom.id.{u_1} R) P M),
+      LE.le.{u_4} (LinearMap.range.{u_1, u_1, u_3, u_4} f) (HSMul.hSMul.{u_1, u_4, u_4} I Top.top.{u_4}) →
+        LE.le.{max u_4 u_2}
+          (LinearMap.range.{u_2, u_2, max u_3 u_2, max u_4 u_2}
+            (VasiuICM.ringHomTensorMap.{u_1, u_2, u_3, u_4} R S σ P M f))
+          (HSMul.hSMul.{u_2, max u_4 u_2, max u_4 u_2} J Top.top.{max u_4 u_2})
+'VasiuICM.ringHomTensorMap_range_le_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 55.8ms
+	import 1.34s
+	initialization 31.9ms
+	interpretation 138ms
+	linting 0.486ms
+	parsing 0.111ms

@@ -1,0 +1,65 @@
+import took 1.63s
+typeclass inference of Add took 379ms
+typeclass inference of Add took 550ms
+let-to-have transformation took 808ms
+type checking took 453ms
+elaboration took 727ms
+typeclass inference of CoeFun took 436ms
+typeclass inference of CoeFun took 804ms
+typeclass inference of CoeFun took 494ms
+let-to-have transformation took 1.33s
+type checking took 720ms
+elaboration took 1.27s
+typeclass inference of Add took 478ms
+typeclass inference of AddCommGroup took 101ms
+typeclass inference of Add took 879ms
+tactic execution of Lean.Parser.Tactic.refine took 151ms
+tactic execution of Lean.Parser.Tactic.refine took 144ms
+typeclass inference of AddCommGroup took 108ms
+typeclass inference of AddCommGroup took 405ms
+typeclass inference of AddCommGroup took 100ms
+typeclass inference of AddCommGroup took 578ms
+let-to-have transformation took 879ms
+let-to-have transformation took 1.37s
+type checking took 1.23s
+process pre-definitions took 236ms
+elaboration took 874ms
+/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaChosenCokernelEquivOriginalTypeConsumer.lean:116:6: warning: unused variable `opσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaChosenCokernelEquivOriginalTypeConsumer.lean:117:6: warning: unused variable `specσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaChosenCokernelEquivOriginalTypeConsumer.lean:118:6: warning: unused variable `hpσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of AddCommGroup took 102ms
+typeclass inference of Add took 496ms
+typeclass inference of AddCommGroup took 108ms
+typeclass inference of Add took 479ms
+typeclass inference of Add took 628ms
+tactic execution of Lean.Parser.Tactic.refine took 153ms
+tactic execution of Lean.Parser.Tactic.refine took 131ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 1.81s
+let-to-have transformation took 2.05s
+type checking took 1.31s
+elaboration took 1.22s
+cumulative profiling times:
+	attribute application 0.955ms
+	compilation (IR) 2.8ms
+	compilation (LCNF base) 18.2ms
+	compilation (LCNF mono) 4.03ms
+	elaboration 4.24s
+	fix level params 12.5ms
+	import 1.63s
+	initialization 29.5ms
+	instantiate metavars 18.6ms
+	interpretation 440ms
+	let-to-have transformation 6.43s
+	linting 37.8ms
+	parsing 41ms
+	process pre-definitions 302ms
+	share common exprs 30ms
+	tactic execution 2.8s
+	type checking 4.64s
+	typeclass inference 19.1s

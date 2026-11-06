@@ -1,0 +1,21 @@
+import took 1.57s
+typeclass inference of AddZeroClass took 300ms
+typeclass inference of AddCommMonoid took 287ms
+typeclass inference of HSMul took 546ms
+type checking took 284ms
+elaboration took 378ms
+cumulative profiling times:
+	attribute application 0.426ms
+	elaboration 563ms
+	fix level params 1.59ms
+	import 1.57s
+	initialization 31.7ms
+	instantiate metavars 0.046ms
+	interpretation 223ms
+	let-to-have transformation 0.75ms
+	linting 8.53ms
+	parsing 5.35ms
+	process pre-definitions 4.5ms
+	share common exprs 6.31ms
+	type checking 286ms
+	typeclass inference 4.27s

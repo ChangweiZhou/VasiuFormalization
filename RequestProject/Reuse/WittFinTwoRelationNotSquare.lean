@@ -1,7 +1,7 @@
 import RequestProject.Reuse.WittFinTwoDividedFrobenius
 import RequestProject.Reuse.PowerSeriesVariableIdealOrder
 
-/-! the actual full Witt power-series relation has nonzero
+/-! UNCOMPILED TA draft: the actual full Witt power-series relation has nonzero
 linear term in the maximal cotangent space. No finite quotient is a domain here. -/
 noncomputable section
 namespace VasiuICM

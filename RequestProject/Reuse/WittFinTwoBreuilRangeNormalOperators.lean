@@ -1,7 +1,7 @@
 import RequestProject.Reuse.WittFinTwoBreuilRangeNormalCoordinates
 import RequestProject.Reuse.WeakOriginalNormalOperators
 
-/-! same-tuple reverse operator reconstruction. No group realization. -/
+/-! UNCOMPILED same-tuple reverse operator reconstruction. No group realization. -/
 noncomputable section
 namespace VasiuICM
 universe uK uQ uI

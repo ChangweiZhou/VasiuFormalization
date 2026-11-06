@@ -1,0 +1,20 @@
+import took 1.56s
+'VasiuNilpotentSplitTest.productFst' depends on axioms: [propext, Quot.sound]
+'VasiuNilpotentSplitTest.productSnd' depends on axioms: [propext, Quot.sound]
+'VasiuNilpotentSplitTest.product_joint_zero' depends on axioms: [propext, Quot.sound]
+'VasiuNilpotentSplitTest.augmentation_power_image_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuNilpotentSplitTest.product_augmentation_pow_eq_bot' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.0563ms
+	elaboration 262ms
+	fix level params 0.535ms
+	import 1.56s
+	initialization 33.5ms
+	instantiate metavars 0.0744ms
+	interpretation 194ms
+	linting 3.65ms
+	parsing 2.1ms
+	process pre-definitions 4.29ms
+	share common exprs 1.62ms
+	type checking 62.5ms
+	typeclass inference 642ms

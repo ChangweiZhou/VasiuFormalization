@@ -1,0 +1,73 @@
+import took 2.34s
+VasiuICM.wittCharPRestrictedFrobeniusWindowNatTrans.{u_1, u_2,
+  u_3} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [inst_2 : CharP.{u_1} A p] →
+          (k : Type u_2) →
+            [inst_3 : Field.{u_2} k] →
+              [inst_4 : CharP.{u_2} k p] →
+                [inst_5 : PerfectRing.{u_2} k p] →
+                  (ρ : RingHom.{u_1, u_2} A k) →
+                    (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) →
+                      (n : Nat) →
+                        (hn :
+                            Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n)
+                              Bot.bot.{u_1}) →
+                          Quiver.Hom.{max (u_1 + 1) (u_3 + 1), max (u_1 + 1) (u_3 + 1)}
+                            (CategoryTheory.Functor.id.{max u_1 u_3, max (u_1 + 1) (u_3 + 1)}
+                              (VasiuICM.WeakFrameWindow.{u_1, max u_1 u_3}
+                                (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                                (RingHom.ker.{u_1, u_1, u_1}
+                                  (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+                                (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+                                (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn)))
+                            (VasiuICM.wittCharPRestrictedFrobeniusWindowFunctor.{u_1, u_2, u_3} p A k ρ hρ n hn)
+'VasiuICM.wittCharPRestrictedFrobeniusWindowNatTrans' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.1s
+VasiuICM.wittCharPRestrictedFrobeniusWindowNatTrans_app.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (X :
+    VasiuICM.WeakFrameWindow.{u_1, max u_1 u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn)),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    (CategoryTheory.NatTrans.app.{max u_1 u_3, max u_1 u_3, max (u_1 + 1) (u_3 + 1), max (u_1 + 1) (u_3 + 1)}
+      (VasiuICM.wittCharPRestrictedFrobeniusWindowNatTrans.{u_1, u_2, u_3} p A k ρ hρ n hn) X)
+    (VasiuICM.wittCharPRestrictedFrobeniusWindowMorphism.{u_1, u_2, u_3} p A k ρ hρ n hn X)
+'VasiuICM.wittCharPRestrictedFrobeniusWindowNatTrans_app' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 968ms
+VasiuICM.wittCharPRestrictedFrobeniusWindowNatTrans_app_linear.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (X :
+    VasiuICM.WeakFrameWindow.{u_1, max u_1 u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn)),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    (VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, max u_1 u_3}
+      (CategoryTheory.NatTrans.app.{max u_1 u_3, max u_1 u_3, max (u_1 + 1) (u_3 + 1), max (u_1 + 1) (u_3 + 1)}
+        (VasiuICM.wittCharPRestrictedFrobeniusWindowNatTrans.{u_1, u_2, u_3} p A k ρ hρ n hn) X))
+    (VasiuICM.wittCharPOriginalRestrictedVerschiebung.{u_1, u_2, max u_1 u_3} p A k ρ hρ n hn
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, max u_1 u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, max u_1 u_3} X) ⋯
+      (VasiuICM.WeakFrameWindow.divided.{u_1, max u_1 u_3} X) (VasiuICM.WeakFrameWindow.frobenius.{u_1, max u_1 u_3} X)
+      ⋯ ⋯ ⋯)
+'VasiuICM.wittCharPRestrictedFrobeniusWindowNatTrans_app_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1s
+cumulative profiling times:
+	elaboration 3.07s
+	import 2.34s
+	initialization 45.9ms
+	interpretation 225ms
+	linting 1.7ms
+	parsing 0.646ms

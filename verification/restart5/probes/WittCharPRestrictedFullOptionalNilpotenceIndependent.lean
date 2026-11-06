@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPRestrictedFullOptionalNilpotence
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalFullWittOptionalNilpotent_iff_restricted
+#print axioms VasiuICM.wittCharPOriginalFullWittOptionalNilpotent_iff_restricted

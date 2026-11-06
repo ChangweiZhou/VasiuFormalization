@@ -1,0 +1,125 @@
+import took 870ms
+VasiuICM.dependentThetaIterateIso.{u_1, u_2, u_3, u_4, u_5,
+  u_6} : (C : Type u_1) →
+  [inst : CategoryTheory.Category.{u_2, u_1} C] →
+    (D : Type u_3) →
+      [inst_1 : CategoryTheory.Category.{u_4, u_3} D] →
+        (E : Type u_5) →
+          [inst_2 : CategoryTheory.Category.{u_6, u_5} E] →
+            (F : CategoryTheory.Functor.{u_2, u_2, u_1, u_1} C C) →
+              (T : CategoryTheory.Functor.{u_4, u_4, u_3, u_3} D D) →
+                (H :
+                    CategoryTheory.Functor.{u_2, max u_3 u_6, u_1, max (max (max u_5 u_3) u_6) u_4} C
+                      (CategoryTheory.Functor.{u_4, u_6, u_3, u_5} D E)) →
+                  CategoryTheory.Iso.{max (max u_1 u_3) u_6,
+                        max (max (max (max (max (max u_3 u_5) u_4) u_6) u_1) u_3 u_6) u_2}
+                      (CategoryTheory.Functor.comp.{u_2, max u_3 u_6, max u_3 u_6, u_1, max (max (max u_3 u_5) u_4) u_6,
+                          max (max (max u_3 u_5) u_4) u_6}
+                        H
+                        (CategoryTheory.Functor.obj.{max u_3 u_4, max (max (max u_3 u_5) u_4) u_6, max u_3 u_4,
+                            max (max (max u_3 u_5) u_4) u_6}
+                          (CategoryTheory.Functor.whiskeringLeft.{u_3, u_4, u_3, u_4, u_5, u_6} D D E) T))
+                      (CategoryTheory.Functor.comp.{u_2, u_2, max u_3 u_6, u_1, u_1, max (max (max u_3 u_5) u_4) u_6} F
+                        H) →
+                    (n : Nat) →
+                      (X : C) →
+                        CategoryTheory.Iso.{max u_3 u_6, max (max (max u_5 u_3) u_6) u_4}
+                          (CategoryTheory.Functor.comp.{u_4, u_4, u_6, u_3, u_3, u_5}
+                            (VasiuICM.dependentEndofunctorIterate.{u_3, u_4} D T n)
+                            (CategoryTheory.Functor.obj.{u_2, max u_3 u_6, u_1, max (max (max u_3 u_5) u_4) u_6} H X))
+                          (CategoryTheory.Functor.obj.{u_2, max u_3 u_6, u_1, max (max (max u_3 u_5) u_4) u_6} H
+                            (CategoryTheory.Functor.obj.{u_2, u_2, u_1, u_1}
+                              (VasiuICM.dependentEndofunctorIterate.{u_1, u_2} C F n) X))
+'VasiuICM.dependentThetaIterateIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.dependentThetaIterateIso_zero.{u_1, u_2, u_3, u_4, u_5,
+  u_6} : ∀ (C : Type u_1) [inst : CategoryTheory.Category.{u_2, u_1} C] (D : Type u_3)
+  [inst_1 : CategoryTheory.Category.{u_4, u_3} D] (E : Type u_5) [inst_2 : CategoryTheory.Category.{u_6, u_5} E]
+  (F : CategoryTheory.Functor.{u_2, u_2, u_1, u_1} C C) (T : CategoryTheory.Functor.{u_4, u_4, u_3, u_3} D D)
+  (H :
+    CategoryTheory.Functor.{u_2, max u_3 u_6, u_1, max (max (max u_5 u_3) u_6) u_4} C
+      (CategoryTheory.Functor.{u_4, u_6, u_3, u_5} D E))
+  (θ :
+    CategoryTheory.Iso.{max (max u_1 u_3) u_6, max (max (max (max (max (max u_3 u_5) u_4) u_6) u_1) u_3 u_6) u_2}
+      (CategoryTheory.Functor.comp.{u_2, max u_3 u_6, max u_3 u_6, u_1, max (max (max u_3 u_5) u_4) u_6,
+          max (max (max u_3 u_5) u_4) u_6}
+        H
+        (CategoryTheory.Functor.obj.{max u_3 u_4, max (max (max u_3 u_5) u_4) u_6, max u_3 u_4,
+            max (max (max u_3 u_5) u_4) u_6}
+          (CategoryTheory.Functor.whiskeringLeft.{u_3, u_4, u_3, u_4, u_5, u_6} D D E) T))
+      (CategoryTheory.Functor.comp.{u_2, u_2, max u_3 u_6, u_1, u_1, max (max (max u_3 u_5) u_4) u_6} F H))
+  (X : C),
+  Eq.{max (u_3 + 1) (u_6 + 1)} (VasiuICM.dependentThetaIterateIso.{u_1, u_2, u_3, u_4, u_5, u_6} C D E F T H θ 0 X)
+    (CategoryTheory.Functor.leftUnitor.{u_4, u_6, u_3, u_5}
+      (CategoryTheory.Functor.obj.{u_2, max u_3 u_6, u_1, max (max (max u_3 u_5) u_4) u_6} H X))
+'VasiuICM.dependentThetaIterateIso_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.dependentThetaIterateIso_succ.{u_1, u_2, u_3, u_4, u_5,
+  u_6} : ∀ (C : Type u_1) [inst : CategoryTheory.Category.{u_2, u_1} C] (D : Type u_3)
+  [inst_1 : CategoryTheory.Category.{u_4, u_3} D] (E : Type u_5) [inst_2 : CategoryTheory.Category.{u_6, u_5} E]
+  (F : CategoryTheory.Functor.{u_2, u_2, u_1, u_1} C C) (T : CategoryTheory.Functor.{u_4, u_4, u_3, u_3} D D)
+  (H :
+    CategoryTheory.Functor.{u_2, max u_3 u_6, u_1, max (max (max u_5 u_3) u_6) u_4} C
+      (CategoryTheory.Functor.{u_4, u_6, u_3, u_5} D E))
+  (θ :
+    CategoryTheory.Iso.{max (max u_1 u_3) u_6, max (max (max (max (max (max u_3 u_5) u_4) u_6) u_1) u_3 u_6) u_2}
+      (CategoryTheory.Functor.comp.{u_2, max u_3 u_6, max u_3 u_6, u_1, max (max (max u_3 u_5) u_4) u_6,
+          max (max (max u_3 u_5) u_4) u_6}
+        H
+        (CategoryTheory.Functor.obj.{max u_3 u_4, max (max (max u_3 u_5) u_4) u_6, max u_3 u_4,
+            max (max (max u_3 u_5) u_4) u_6}
+          (CategoryTheory.Functor.whiskeringLeft.{u_3, u_4, u_3, u_4, u_5, u_6} D D E) T))
+      (CategoryTheory.Functor.comp.{u_2, u_2, max u_3 u_6, u_1, u_1, max (max (max u_3 u_5) u_4) u_6} F H))
+  (n : Nat) (X : C),
+  Eq.{max (u_3 + 1) (u_6 + 1)}
+    (VasiuICM.dependentThetaIterateIso.{u_1, u_2, u_3, u_4, u_5, u_6} C D E F T H θ (HAdd.hAdd.{0, 0, 0} n 1) X)
+    (CategoryTheory.Iso.trans.{max u_3 u_6, max (max (max u_3 u_5) u_4) u_6}
+      (CategoryTheory.Functor.isoWhiskerRight.{u_3, u_4, u_3, u_4, u_5, u_6}
+        (VasiuICM.dependentEndofunctorIterateLeftSuccIso.{u_3, u_4} D T n)
+        (CategoryTheory.Functor.obj.{u_2, max u_3 u_6, u_1, max (max (max u_3 u_5) u_4) u_6} H X))
+      (CategoryTheory.Iso.trans.{max u_3 u_6, max (max (max u_3 u_5) u_4) u_6}
+        (CategoryTheory.Functor.associator.{u_4, u_4, u_4, u_6, u_3, u_3, u_3, u_5} T
+          (VasiuICM.dependentEndofunctorIterate.{u_3, u_4} D T n)
+          (CategoryTheory.Functor.obj.{u_2, max u_3 u_6, u_1, max (max (max u_3 u_5) u_4) u_6} H X))
+        (CategoryTheory.Iso.trans.{max u_3 u_6, max (max (max u_3 u_5) u_4) u_6}
+          (CategoryTheory.Functor.isoWhiskerLeft.{u_3, u_4, u_3, u_4, u_5, u_6} T
+            (VasiuICM.dependentThetaIterateIso.{u_1, u_2, u_3, u_4, u_5, u_6} C D E F T H θ n X))
+          (CategoryTheory.Iso.app.{u_2, max u_3 u_6, u_1, max (max (max u_3 u_5) u_4) u_6} θ
+            (CategoryTheory.Functor.obj.{u_2, u_2, u_1, u_1} (VasiuICM.dependentEndofunctorIterate.{u_1, u_2} C F n)
+              X)))))
+'VasiuICM.dependentThetaIterateIso_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.dependentThetaIterateIso_natural.{u_1, u_2, u_3, u_4, u_5,
+  u_6} : ∀ (C : Type u_1) [inst : CategoryTheory.Category.{u_2, u_1} C] (D : Type u_3)
+  [inst_1 : CategoryTheory.Category.{u_4, u_3} D] (E : Type u_5) [inst_2 : CategoryTheory.Category.{u_6, u_5} E]
+  (F : CategoryTheory.Functor.{u_2, u_2, u_1, u_1} C C) (T : CategoryTheory.Functor.{u_4, u_4, u_3, u_3} D D)
+  (H :
+    CategoryTheory.Functor.{u_2, max u_3 u_6, u_1, max (max (max u_5 u_3) u_6) u_4} C
+      (CategoryTheory.Functor.{u_4, u_6, u_3, u_5} D E))
+  (θ :
+    CategoryTheory.Iso.{max (max u_1 u_3) u_6, max (max (max (max (max (max u_3 u_5) u_4) u_6) u_1) u_3 u_6) u_2}
+      (CategoryTheory.Functor.comp.{u_2, max u_3 u_6, max u_3 u_6, u_1, max (max (max u_3 u_5) u_4) u_6,
+          max (max (max u_3 u_5) u_4) u_6}
+        H
+        (CategoryTheory.Functor.obj.{max u_3 u_4, max (max (max u_3 u_5) u_4) u_6, max u_3 u_4,
+            max (max (max u_3 u_5) u_4) u_6}
+          (CategoryTheory.Functor.whiskeringLeft.{u_3, u_4, u_3, u_4, u_5, u_6} D D E) T))
+      (CategoryTheory.Functor.comp.{u_2, u_2, max u_3 u_6, u_1, u_1, max (max (max u_3 u_5) u_4) u_6} F H))
+  (n : Nat) (X Y : C) (f : Quiver.Hom.{u_2, u_1} X Y),
+  Eq.{max (u_3 + 1) (u_6 + 1)}
+    (CategoryTheory.CategoryStruct.comp.{max u_3 u_6, max (max (max u_3 u_4) u_6) u_5}
+      (CategoryTheory.Functor.whiskerLeft.{u_3, u_4, u_3, u_4, u_5, u_6}
+        (VasiuICM.dependentEndofunctorIterate.{u_3, u_4} D T n)
+        (CategoryTheory.Functor.map.{u_2, max u_3 u_6, u_1, max (max (max u_3 u_5) u_4) u_6} H f))
+      (CategoryTheory.Iso.hom.{max u_3 u_6, max (max (max u_3 u_5) u_4) u_6}
+        (VasiuICM.dependentThetaIterateIso.{u_1, u_2, u_3, u_4, u_5, u_6} C D E F T H θ n Y)))
+    (CategoryTheory.CategoryStruct.comp.{max u_3 u_6, max (max (max u_3 u_5) u_4) u_6}
+      (CategoryTheory.Iso.hom.{max u_3 u_6, max (max (max u_3 u_5) u_4) u_6}
+        (VasiuICM.dependentThetaIterateIso.{u_1, u_2, u_3, u_4, u_5, u_6} C D E F T H θ n X))
+      (CategoryTheory.Functor.map.{u_2, max u_3 u_6, u_1, max (max (max u_3 u_5) u_4) u_6} H
+        (CategoryTheory.Functor.map.{u_2, u_2, u_1, u_1} (VasiuICM.dependentEndofunctorIterate.{u_1, u_2} C F n) f)))
+'VasiuICM.dependentThetaIterateIso_natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 27.8ms
+	import 870ms
+	initialization 32.1ms
+	interpretation 92.6ms
+	linting 0.888ms
+	parsing 0.293ms

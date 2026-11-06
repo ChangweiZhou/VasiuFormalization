@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPUnitizationCokernelHodgeGeneratorRelation
+set_option pp.universes true
+#check @VasiuICM.wittCharPUnitizationRelativeCokernelMk_hodge_tmul_relation
+#print axioms VasiuICM.wittCharPUnitizationRelativeCokernelMk_hodge_tmul_relation

@@ -1,0 +1,68 @@
+import took 1.58s
+.olean serialization took 3.27s
+typeclass inference of AddZero took 149ms
+typeclass inference of AddZero took 199ms
+typeclass inference of CoeFun took 106ms
+tactic execution of Lean.Parser.Tactic.refine took 140ms
+tactic execution of Lean.Parser.Tactic.refine took 127ms
+typeclass inference of AddZero took 183ms
+typeclass inference of AddZero took 242ms
+tactic execution of Lean.Parser.Tactic.refine took 123ms
+typeclass inference of CoeFun took 109ms
+typeclass inference of CoeT took 156ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 351ms
+typeclass inference of CoeFun took 127ms
+tactic execution of Lean.Parser.Tactic.refine took 278ms
+tactic execution of Lean.Parser.Tactic.change took 311ms
+typeclass inference of CoeFun took 130ms
+typeclass inference of CoeFun took 118ms
+tactic execution of Lean.Parser.Tactic.change took 409ms
+tactic execution of Lean.Parser.Tactic.exact took 659ms
+instantiate metavars took 180ms
+let-to-have transformation took 224ms
+type checking took 1.59s
+elaboration took 872ms
+RequestProject/Reuse/WittCharPFrobeniusNilThetaDifferentialGenerators.lean:83:182: warning: unused variable `h0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of AddZero took 180ms
+typeclass inference of AddZero took 252ms
+typeclass inference of CoeFun took 121ms
+typeclass inference of CoeFun took 116ms
+tactic execution of Lean.Parser.Tactic.refine took 144ms
+tactic execution of Lean.Parser.Tactic.refine took 132ms
+typeclass inference of MulAction took 113ms
+typeclass inference of AddZero took 185ms
+typeclass inference of AddZero took 269ms
+tactic execution of Lean.Parser.Tactic.refine took 133ms
+typeclass inference of CoeFun took 123ms
+typeclass inference of CoeT took 166ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 316ms
+typeclass inference of CoeFun took 141ms
+tactic execution of Lean.Parser.Tactic.refine took 285ms
+tactic execution of Lean.Parser.Tactic.change took 303ms
+typeclass inference of CoeFun took 133ms
+typeclass inference of CoeFun took 121ms
+tactic execution of Lean.Parser.Tactic.change took 403ms
+tactic execution of Lean.Parser.Tactic.exact took 641ms
+instantiate metavars took 183ms
+let-to-have transformation took 240ms
+type checking took 1.6s
+elaboration took 964ms
+cumulative profiling times:
+	.olean serialization 3.27s
+	attribute application 0.848ms
+	elaboration 1.95s
+	fix level params 19.8ms
+	import 1.58s
+	initialization 29.1ms
+	instantiate metavars 363ms
+	interpretation 392ms
+	let-to-have transformation 465ms
+	linting 39.3ms
+	parsing 37.8ms
+	process pre-definitions 27.4ms
+	share common exprs 70.4ms
+	tactic execution 5.85s
+	type checking 3.19s
+	typeclass inference 18.1s

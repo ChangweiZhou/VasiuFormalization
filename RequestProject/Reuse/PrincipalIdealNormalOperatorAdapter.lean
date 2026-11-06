@@ -4,7 +4,7 @@ import RequestProject.Reuse.IdealNormalSubmoduleOperators
 import RequestProject.Reuse.PrincipalIdealDivision
 import Mathlib.Algebra.Module.Submodule.Equiv
 
-/-! faithful adapter: identical ambient carrier and original operators.
+/-! UNCOMPILED faithful adapter: identical ambient carrier and original operators.
 No regularity, finite-index, domain or group-association assumption. -/
 noncomputable section
 namespace VasiuICM

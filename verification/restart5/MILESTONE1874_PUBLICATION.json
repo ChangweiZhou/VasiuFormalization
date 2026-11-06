@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T15:21:29.306974+00:00",
+  "status": "checked-local; actual iterated window linear p factor; post-publication cutoff",
+  "parent_milestone": 1873,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowLinearPFactor"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowLinearPFactor.lean",
+      "original_sha256": "3ee1e5ca2357099e91252962180da7be9ae919fccbb15d46c23c7907eea820f3"
+    },
+    {
+      "path": "verification/restart5/M1874_ACTUAL_ITERATED_WINDOW_LINEAR_P_FACTOR_REVIEW.json",
+      "original_sha256": "cb4c0a05fc86fbaffcae5ccf1943e4342ac47228af8bb21f7c94c5ccfd6e7a15"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1874.md",
+      "original_sha256": "d923e0ce20866d4fcd384789011d32e06bb8cb7bfe9b6c848662c29f0adddf7c"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowLinearPFactor.json",
+      "original_sha256": "ed5d5a1933933a82c01223d9f941c96ea9e8b10a0a32a14d6f2e755def1271b2"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowLinearPFactor.log",
+      "original_sha256": "e61868b83bb31348d95f02b28d7b092a85af27f13a55379f0ec6d1b1a8f13576"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-window-linear-p-factor-consumer-20261105T151936Z.json",
+      "original_sha256": "634fb6f39f24e436a6a5e962309c952f9d1bb4da9e3fd20d018d994a04333e91"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-window-linear-p-factor-consumer-20261105T151936Z.log",
+      "original_sha256": "64b691286c7c17bf9e36e28b79ffcaa585e105fc96bb84bdc140966208ba8459"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-window-linear-p-factor-independent-20261105T151933Z.json",
+      "original_sha256": "4539ce732528fc1c5858bd026ae6c06fcb44f0cb67f3ae9633627405f1348454"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-window-linear-p-factor-independent-20261105T151933Z.log",
+      "original_sha256": "1ec6756fa237424ac749ac2b1760f693a51a65add71b20f800b32aedeba662d4"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedFrobeniusWindowLinearPFactorIndependent.lean",
+      "original_sha256": "c569065891932fb045d605cfbb908ef385e4fa4293f828cfc8be75ad1b4fa4dc"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedFrobeniusWindowLinearPFactorOriginalTypeConsumer.lean",
+      "original_sha256": "a44583d49ae4ce1e0425064bc088428c2da7f77293dc00a331e425a72ee47dfa"
+    }
+  ]
+}

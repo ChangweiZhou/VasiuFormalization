@@ -1,0 +1,373 @@
+{
+  "review": "M1858 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T14:17:02.018503+00:00",
+  "verdict": "PASS for Generic native reduced equivalence and mixed-twist ideal-membership reflection under explicit coefficient surjectivities.",
+  "method": "Read-only 6 full consumer/native type/universe/axiom and 9 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "RingHomTensorCoefficientCongr": {
+      "declarations": {
+        "ringHomTensorCoefficientCongr": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "ringHomTensorCoefficientCongr_tmul": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/RingHomTensorCoefficientCongr.lean": {
+          "sha256": "f3e34a59c85f5166f24162a9fad3db8e892dce711233b96d896f9a5521678654",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/RingHomTensorCoefficientCongrIndependent.lean": {
+          "sha256": "b7a9c8f3a8808f92062d81c2e852e6c62dbec26d0eddf18cc3425ace62a2c9f2",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/RingHomTensorCoefficientCongrOriginalTypeConsumer.lean": {
+          "sha256": "eea937345aa010aa86028c9990c046e11aa4266cf3d1b477e611c53121c7a3a4",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RingHomTensorCoefficientCongr.json",
+          "sha256": "6382d42b7a6b2a04df9a665ea768477af2fe4bd48fd0d92add39bb7005cec669",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RingHomTensorCoefficientCongr.log",
+              "sha256": "f115f6ec16728a25fe3ffa4efaf3d53cbfed2ee8b620b770bc0ef1bbbe4d5be8",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/RingHomTensorCoefficientCongr.lean",
+              "sha256": "f3e34a59c85f5166f24162a9fad3db8e892dce711233b96d896f9a5521678654",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorCoefficientCongr.olean",
+              "sha256": "60586f1f6dc16aff7e53cf7c24e626fe10fe904c1c0881f3c5b2d7ceb9a8a4a9",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomScalarExtensionData.olean",
+              "sha256": "89edb79ba9a776b067a51dffa853587014a5c63c304b8e8c16acedbdc6bf8595",
+              "hash_match": true,
+              "size_match": true
+            }
+          ],
+          "warnings_errors": []
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/tensor-coefficient-congr-independent-20261105T141414Z.json",
+          "sha256": "8ade80ab0f444b0e53e7afaa5b08b106078035f1f9463d283f3713b91b5c2e98",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/tensor-coefficient-congr-independent-20261105T141414Z.log",
+              "sha256": "9686c3339a2bde0ee24373e55b8c25f50b26c31ee9af563a2d98bc200a94ef66",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/RingHomTensorCoefficientCongrIndependent.lean",
+              "sha256": "b7a9c8f3a8808f92062d81c2e852e6c62dbec26d0eddf18cc3425ace62a2c9f2",
+              "match": true
+            }
+          ],
+          "warnings_errors": []
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/tensor-coefficient-congr-consumer-20261105T141416Z.json",
+          "sha256": "fdeb179a226d2d549370d9660cd71dfea511de8e4564c99e4339cbc0d599b7da",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/tensor-coefficient-congr-consumer-20261105T141416Z.log",
+              "sha256": "7060228027294425836ef1425238b87503d9b9656436ffa36f8d685dffd05fd9",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/RingHomTensorCoefficientCongrOriginalTypeConsumer.lean",
+              "sha256": "eea937345aa010aa86028c9990c046e11aa4266cf3d1b477e611c53121c7a3a4",
+              "match": true
+            }
+          ],
+          "warnings_errors": []
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true
+    },
+    "MixedTwistReductionEquiv": {
+      "declarations": {
+        "mixedTwistReductionEquiv": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "mixedTwistReductionEquiv_tmul": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/MixedTwistReductionEquiv.lean": {
+          "sha256": "d3f77aa027deec4ab2a1f1ac0f00f490aaf6292ce4288648aaa0bd50c779b6bd",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/MixedTwistReductionEquivIndependent.lean": {
+          "sha256": "13d754601d3d41d3caf702e5e65af68dbef9604b55094d57188f6c070d787265",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/MixedTwistReductionEquivOriginalTypeConsumer.lean": {
+          "sha256": "197c9460df3fed7d03531357a31d31419b153e6885e6d444e233e0f29471ac20",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.MixedTwistReductionEquiv.json",
+          "sha256": "2b8b3d2a6f1652694a7a919e306e2ba146db2d2fc7dff32ccfa59065f73ed4a6",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.MixedTwistReductionEquiv.log",
+              "sha256": "aded8ff028054b9d324340d914703637781ff3f37b20ab20e0f37ef1fef732aa",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/MixedTwistReductionEquiv.lean",
+              "sha256": "d3f77aa027deec4ab2a1f1ac0f00f490aaf6292ce4288648aaa0bd50c779b6bd",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/MixedTwistReductionEquiv.olean",
+              "sha256": "67b6f1977c2b137cb850e41673cea499f57fa9a314487f560cccac37516cd1e3",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorCoefficientCongr.olean",
+              "sha256": "60586f1f6dc16aff7e53cf7c24e626fe10fe904c1c0881f3c5b2d7ceb9a8a4a9",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorFlatten.olean",
+              "sha256": "c30f997ebbab9a6aa9fc02ccd1ce6b5e5ec8bca5b1ca8f9ae352d13c840dcf4c",
+              "hash_match": true,
+              "size_match": true
+            }
+          ],
+          "warnings_errors": []
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/mixed-twist-reduction-equiv-independent-20261105T141432Z.json",
+          "sha256": "5848293aef0b6ef34cf192937a992d73711cc476281ecffc47681c19ec58b609",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/mixed-twist-reduction-equiv-independent-20261105T141432Z.log",
+              "sha256": "0b9599f55bba793aad49f01a7c9ee9b154cb854351147e320a4d1a37930375a1",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/MixedTwistReductionEquivIndependent.lean",
+              "sha256": "13d754601d3d41d3caf702e5e65af68dbef9604b55094d57188f6c070d787265",
+              "match": true
+            }
+          ],
+          "warnings_errors": []
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/mixed-twist-reduction-equiv-consumer-20261105T141434Z.json",
+          "sha256": "34570f7b598ef3b4b2366e6336ab4426663bd7ba91fe35fa2f763d3f5a2ec25d",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/mixed-twist-reduction-equiv-consumer-20261105T141434Z.log",
+              "sha256": "99ee463b6e7bbd26af8ca10b392407e297d3801d186c7891a42c8974c2086c13",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/MixedTwistReductionEquivOriginalTypeConsumer.lean",
+              "sha256": "197c9460df3fed7d03531357a31d31419b153e6885e6d444e233e0f29471ac20",
+              "match": true
+            }
+          ],
+          "warnings_errors": []
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true
+    },
+    "MixedTwistReductionReflection": {
+      "declarations": {
+        "mixedTwistReductionEquiv_square": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "mixedTwistScalarExtension_ideal_mem_iff": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/MixedTwistReductionReflection.lean": {
+          "sha256": "7e6bd2faa60b44255fffcdce6c73ba88307afb9e18e92d76b68545b49324ab10",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/MixedTwistReductionReflectionIndependent.lean": {
+          "sha256": "eaf32c1de959c0a6ec45c7f8dca42034da1a65efcb1256b2183c1b76025a5c8f",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/MixedTwistReductionReflectionOriginalTypeConsumer.lean": {
+          "sha256": "0581c669b2ee449ee505bb018988c2f958525b155af344cb753e3f8afc4bd3fb",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.MixedTwistReductionReflection.json",
+          "sha256": "02b49685d8ca726b6087426d1bf1ef35a8437069448c0ca3764b192f00616ee7",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.MixedTwistReductionReflection.log",
+              "sha256": "a46e3b1b5e5d89ab19c0e4625db1cf08c7a2e03d3fe7e067977831ee76a8bc29",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/MixedTwistReductionReflection.lean",
+              "sha256": "7e6bd2faa60b44255fffcdce6c73ba88307afb9e18e92d76b68545b49324ab10",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/MixedTwistReductionReflection.olean",
+              "sha256": "7b8da6cc90a3a3c01e1e7ce3eca8a21a6d42dba8b96feeaf116f5c1889e296ce",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/MixedTwistReductionEquiv.olean",
+              "sha256": "67b6f1977c2b137cb850e41673cea499f57fa9a314487f560cccac37516cd1e3",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/MixedTwistScalarExtension.olean",
+              "sha256": "a8652c2334c566d2c3555cf86edca2b6d475b51a2af25c958460deaf2d4228ff",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorCoefficientReduction.olean",
+              "sha256": "311025cdc7e472b26269b30e7b1d7fd073e78d79bf37d16d9f5526c8fbe087ab",
+              "hash_match": true,
+              "size_match": true
+            }
+          ],
+          "warnings_errors": []
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/mixed-twist-reduction-reflection-independent-20261105T141523Z.json",
+          "sha256": "f7523a4ed45738abdba685db64aafe405ada92cb136792fa97b511dfd4396baf",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/mixed-twist-reduction-reflection-independent-20261105T141523Z.log",
+              "sha256": "ae6b4dcf1360f39245fc59b5af06113c99d7d5fe74c96d87329293f564deafd8",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/MixedTwistReductionReflectionIndependent.lean",
+              "sha256": "eaf32c1de959c0a6ec45c7f8dca42034da1a65efcb1256b2183c1b76025a5c8f",
+              "match": true
+            }
+          ],
+          "warnings_errors": []
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/mixed-twist-reduction-reflection-consumer-20261105T141525Z.json",
+          "sha256": "66150fa25a45fbab05b16536d7d7384bbb49aba09cce589cb4c33d2f63e4524d",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/mixed-twist-reduction-reflection-consumer-20261105T141525Z.log",
+              "sha256": "57ab73d32755214120dba579b3371085cfe4e283a73d583ba50a9d9a65f29176",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/MixedTwistReductionReflectionOriginalTypeConsumer.lean",
+              "sha256": "0581c669b2ee449ee505bb018988c2f958525b155af344cb753e3f8afc4bd3fb",
+              "match": true
+            }
+          ],
+          "warnings_errors": []
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "coefficient_congruence": "For supplied f=g, equality elimination gives native outer S-linear tensor equivalence, implemented by refl after subst. Native pure tensor coefficients are unchanged. Three independent universes; no quotient or injectivity condition.",
+    "reduced_equivalence": "For hcomm:f.comp sigma=tau.comp f and arbitrary c:S\u2192A, derives (c.comp f).comp sigma=(c.comp tau).comp f by evaluating hcomm and applying c. Composes coefficient congruence with actual ringHomTensorFlatten.symm. Result is A-linear A\u2297_((cf)sigma)P \u2243 A\u2297_(c tau)(S\u2297_f P); a\u2297x maps to a\u2297(1\u2297x). No c/cf surjectivity is needed for this equivalence.",
+    "reduction_square": "Derived on all native source twist tensors by tensor induction and four literal tmul readbacks. ReducedEquiv(reduce_cf z)=reduce_c(mixedL z). Source/target maps retain native outer modules; the mixed map target R-action is restriction of outer S action along f.",
+    "reflection": "Only final iff assumes Function.Surjective c and Function.Surjective(c.comp f), still explicit as unnamed arrows. M1857 identifies each kernel with its actual ideal-times-top submodule. The square and injectivity of the reduced equivalence yield mixedL(z) in ker(c)\u2022top iff z in ker(cf)\u2022top. No global injectivity of f, no injectivity of mixedL and no flatness are used.",
+    "consumer_coverage": "All six native full types match. Both LinearEquiv consumers reconstruct toFun/invFun/left_inv/right_inv/map_add/map_smul under complete actual outer action lets. Universe counts 3/3 for congruence and 4 for each remaining declaration."
+  },
+  "preserved_failure": {
+    "source": "/tmp/vasiu-arithmetic-base/MixedTwistReductionReflectionFailedNativeTmul.lean",
+    "receipts": [
+      "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/mixed-twist-reduction-reflection-check-20261105T141437Z.json"
+    ],
+    "reason": "Tensor-induction branch required explicit native ringHomTensorTmul spelling; surjectivity binder names then removed to avoid unused-binder warnings, hypotheses retained."
+  },
+  "scope_exclusions": [
+    "Generic donor only; no actual Witt specialization yet.",
+    "No V maps, iterates or nilpotence conclusions.",
+    "No full-Witt kernel/finite-support identification.",
+    "No geometry/representability/purity endpoint."
+  ],
+  "publication": "Private, M1834 cutoff unchanged."
+}

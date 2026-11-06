@@ -5,7 +5,7 @@ import Mathlib.RingTheory.Ideal.Quotient.Defs
 import Mathlib.RingTheory.Ideal.Span
 import Mathlib.Data.Matrix.Block
 
-/-! Actual block cokernels, A-linear only. -/
+/-! UNCOMPILED TA candidate. Actual block cokernels, A-linear only. -/
 noncomputable section
 namespace VasiuICM
 universe uA uI

@@ -3,7 +3,7 @@ import RequestProject.Reuse.PrincipalNormalBreuilCokernelBasis
 import RequestProject.Reuse.WittCoordinatePrincipalWindowNormalOperators
 import Mathlib.LinearAlgebra.Basis.Prod
 
-/-! actual principal source frame S/J^n, not enlarged restricted-Witt target.
+/-! UNCOMPILED: actual principal source frame S/J^n, not enlarged restricted-Witt target.
 Uses original normal decomposition and original D/F laws. No recovery automorphism. -/
 noncomputable section
 namespace VasiuICM

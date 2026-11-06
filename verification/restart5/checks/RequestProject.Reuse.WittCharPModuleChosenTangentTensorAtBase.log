@@ -1,0 +1,306 @@
+import took 1.81s
+typeclass inference of Module took 100ms
+typeclass inference of AddCommGroup took 103ms
+typeclass inference of AddCommGroup took 112ms
+typeclass inference of AddCommMonoid took 457ms
+typeclass inference of AddCommGroup took 138ms
+typeclass inference of AddCommGroup took 148ms
+typeclass inference of AddCommMonoid took 565ms
+typeclass inference of AddCommMonoid took 304ms
+typeclass inference of Module took 316ms
+typeclass inference of AddCommGroup took 117ms
+typeclass inference of AddCommGroup took 126ms
+typeclass inference of AddCommMonoid took 529ms
+typeclass inference of AddCommMonoid took 354ms
+typeclass inference of AddCommMonoid took 404ms
+tactic execution of Lean.Parser.Tactic.exact took 243ms
+type checking took 108ms
+type checking took 102ms
+type checking took 1.03s
+process pre-definitions took 160ms
+elaboration took 280ms
+typeclass inference of AddCommGroup took 102ms
+typeclass inference of AddCommGroup took 127ms
+typeclass inference of AddCommMonoid took 601ms
+typeclass inference of AddCommGroup took 116ms
+typeclass inference of AddCommGroup took 158ms
+typeclass inference of AddCommMonoid took 683ms
+typeclass inference of AddCommMonoid took 390ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 251ms
+type checking took 946ms
+elaboration took 288ms
+typeclass inference of CoeFun took 1.1s
+typeclass inference of AddCommGroup took 139ms
+typeclass inference of AddCommGroup took 168ms
+typeclass inference of AddCommMonoid took 555ms
+typeclass inference of CoeFun took 431ms
+typeclass inference of CoeFun took 517ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 425ms
+type checking took 1.01s
+elaboration took 401ms
+typeclass inference of CoeFun took 1.07s
+typeclass inference of AddZeroClass took 413ms
+typeclass inference of AddCommMonoid took 493ms
+typeclass inference of HSMul took 558ms
+typeclass inference of CoeFun took 950ms
+typeclass inference of HSMul took 366ms
+typeclass inference of AddCommGroup took 140ms
+typeclass inference of AddCommGroup took 154ms
+typeclass inference of AddCommMonoid took 702ms
+typeclass inference of AddCommMonoid took 619ms
+tactic execution of Lean.Parser.Tactic.exact took 201ms
+type checking took 1.13s
+elaboration took 484ms
+VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv.{u_1, u_2, u_3,
+  u_4} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [inst_2 : CharP.{u_1} A p] →
+          (k : Type u_2) →
+            [inst_3 : Field.{u_2} k] →
+              [inst_4 : CharP.{u_2} k p] →
+                [inst_5 : PerfectRing.{u_2} k p] →
+                  (ρ : RingHom.{u_1, u_2} A k) →
+                    (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) →
+                      (n : Nat) →
+                        (hn :
+                            Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n)
+                              Bot.bot.{u_1}) →
+                          (P : Type u_4) →
+                            [inst_6 : AddCommGroup.{u_4} P] →
+                              [inst_7 :
+                                  Module.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                                    P] →
+                                [inst_8 :
+                                    Module.Finite.{u_1, u_4}
+                                      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P] →
+                                  [inst_9 :
+                                      Module.Projective.{u_1, u_4}
+                                        (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P] →
+                                    (Q :
+                                        Submodule.{u_1, u_4}
+                                          (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P) →
+                                      (hIP :
+                                          LE.le.{u_4}
+                                            (HSMul.hSMul.{u_1, u_4, u_4}
+                                              (RingHom.ker.{u_1, u_1, u_1}
+                                                (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+                                              Top.top.{u_4})
+                                            Q) →
+                                        (D :
+                                            LinearMap.{u_1, u_1, u_4, u_4}
+                                              (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q)
+                                              P) →
+                                          (F :
+                                              LinearMap.{u_1, u_1, u_4, u_4}
+                                                (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P
+                                                P) →
+                                            (hact :
+                                                ∀
+                                                  (a :
+                                                    ↥(RingHom.ker.{u_1, u_1, u_1}
+                                                        (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ
+                                                          n hn)))
+                                                  (v : P) (q : ↥Q),
+                                                  Eq.{u_4 + 1} (↑q) (HSMul.hSMul.{u_1, u_4, u_4} (↑a) v) →
+                                                    Eq.{u_4 + 1} (D q)
+                                                      (HSMul.hSMul.{u_1, u_4, u_4}
+                                                        ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k
+                                                            ρ hρ n hn)
+                                                          a)
+                                                        (F v))) →
+                                              (hD :
+                                                  Eq.{u_4 + 1}
+                                                    (Submodule.span.{u_1, u_4}
+                                                      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n
+                                                          hn))
+                                                      (Set.range.{u_4, u_4 + 1} ⇑D))
+                                                    Top.top.{u_4}) →
+                                                (I : Type u_3) →
+                                                  [inst_10 : AddCommGroup.{u_3} I] →
+                                                    [inst_11 : Module.{u_1, u_3} A I] →
+                                                      (hproj :
+                                                          Module.Projective.{u_1, u_4}
+                                                            (HasQuotient.Quotient.{u_1, u_1}
+                                                              (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ
+                                                                  hρ n hn))
+                                                              (RingHom.ker.{u_1, u_1, u_1}
+                                                                (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p
+                                                                  A k ρ hρ n hn)))
+                                                            (HasQuotient.Quotient.{u_4, u_4} P Q)) →
+                                                        LinearEquiv.{u_1, u_1, max (max u_4 u_3) u_1,
+                                                            max (max u_4 u_1) u_3}
+                                                          (RingHom.id.{u_1} A)
+                                                          (VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_3, u_4} p
+                                                            A k ρ hρ n hn P Q hIP D F hact hD I hproj)
+                                                          (TensorProduct.{u_1, u_3, max u_4 u_1} A I
+                                                            (VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_4}
+                                                              p A k ρ hρ n hn P Q hIP D F hact hD A hproj))
+'VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.34s
+VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv_body.{u_1, u_2, u_3,
+  u_4} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (P : Type u_4)
+  [inst_6 : AddCommGroup.{u_4} P]
+  [inst_7 : Module.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_8 : Module.Finite.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_9 : Module.Projective.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_4}
+      (HSMul.hSMul.{u_1, u_4, u_4}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_4})
+      Q)
+  (D : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P)
+  (F : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P P)
+  (hact :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P) (q : ↥Q),
+      Eq.{u_4 + 1} (↑q) (HSMul.hSMul.{u_1, u_4, u_4} (↑a) v) →
+        Eq.{u_4 + 1} (D q)
+          (HSMul.hSMul.{u_1, u_4, u_4} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F v)))
+  (hD :
+    Eq.{u_4 + 1}
+      (Submodule.span.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_4, u_4 + 1} ⇑D))
+      Top.top.{u_4})
+  (I : Type u_3) [inst_10 : AddCommGroup.{u_3} I] [inst_11 : Module.{u_1, u_3} A I]
+  (hproj :
+    Module.Projective.{u_1, u_4}
+      (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (HasQuotient.Quotient.{u_4, u_4} P Q)),
+  Eq.{max (max (u_1 + 1) (u_3 + 1)) (u_4 + 1)}
+    (VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn P Q hIP D F hact hD I
+      hproj)
+    (VasiuICM.wittCharPModuleChosenTangentLinearEquiv.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn P Q hIP D F hact hD I
+        hproj ≪≫ₗ
+      LinearEquiv.lTensor.{u_1, u_3, max u_1 u_4, max u_1 u_4} I
+        (LinearEquiv.symm.{u_1, u_1, max u_1 u_4, max u_1 u_4}
+          (VasiuICM.wittCharPModuleChosenTangentAtBaseEquiv.{u_1, u_2, u_4} p A k ρ hρ n hn P Q hIP D F hact hD hproj)))
+'VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.3s
+VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv_apply.{u_1, u_2, u_3,
+  u_4} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (P : Type u_4)
+  [inst_6 : AddCommGroup.{u_4} P]
+  [inst_7 : Module.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_8 : Module.Finite.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_9 : Module.Projective.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_4}
+      (HSMul.hSMul.{u_1, u_4, u_4}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_4})
+      Q)
+  (D : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P)
+  (F : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P P)
+  (hact :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P) (q : ↥Q),
+      Eq.{u_4 + 1} (↑q) (HSMul.hSMul.{u_1, u_4, u_4} (↑a) v) →
+        Eq.{u_4 + 1} (D q)
+          (HSMul.hSMul.{u_1, u_4, u_4} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F v)))
+  (hD :
+    Eq.{u_4 + 1}
+      (Submodule.span.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_4, u_4 + 1} ⇑D))
+      Top.top.{u_4})
+  (I : Type u_3) [inst_10 : AddCommGroup.{u_3} I] [inst_11 : Module.{u_1, u_3} A I]
+  (hproj :
+    Module.Projective.{u_1, u_4}
+      (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (HasQuotient.Quotient.{u_4, u_4} P Q))
+  (z : VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn P Q hIP D F hact hD I hproj),
+  Eq.{max (max (u_1 + 1) (u_3 + 1)) (u_4 + 1)}
+    ((VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn P Q hIP D F hact hD I
+        hproj)
+      z)
+    ((LinearEquiv.lTensor.{u_1, u_3, max u_1 u_4, max u_1 u_4} I
+        (LinearEquiv.symm.{u_1, u_1, max u_1 u_4, max u_1 u_4}
+          (VasiuICM.wittCharPModuleChosenTangentAtBaseEquiv.{u_1, u_2, u_4} p A k ρ hρ n hn P Q hIP D F hact hD hproj)))
+      ((VasiuICM.wittCharPModuleChosenTangentLinearEquiv.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn P Q hIP D F hact hD I
+          hproj)
+        z))
+'VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.33s
+VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv_smul.{u_1, u_2, u_3,
+  u_4} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (P : Type u_4)
+  [inst_6 : AddCommGroup.{u_4} P]
+  [inst_7 : Module.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_8 : Module.Finite.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_9 : Module.Projective.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_4}
+      (HSMul.hSMul.{u_1, u_4, u_4}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_4})
+      Q)
+  (D : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P)
+  (F : LinearMap.{u_1, u_1, u_4, u_4} (.olean serialization took 85.4s
+VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P P)
+  (hact :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P) (q : ↥Q),
+      Eq.{u_4 + 1} (↑q) (HSMul.hSMul.{u_1, u_4, u_4} (↑a) v) →
+        Eq.{u_4 + 1} (D q)
+          (HSMul.hSMul.{u_1, u_4, u_4} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F v)))
+  (hD :
+    Eq.{u_4 + 1}
+      (Submodule.span.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_4, u_4 + 1} ⇑D))
+      Top.top.{u_4})
+  (I : Type u_3) [inst_10 : AddCommGroup.{u_3} I] [inst_11 : Module.{u_1, u_3} A I]
+  (hproj :
+    Module.Projective.{u_1, u_4}
+      (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (HasQuotient.Quotient.{u_4, u_4} P Q))
+  (r : A) (z : VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn P Q hIP D F hact hD I hproj),
+  Eq.{max (max (u_1 + 1) (u_3 + 1)) (u_4 + 1)}
+    ((VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn P Q hIP D F hact hD I
+        hproj)
+      (HSMul.hSMul.{u_1, max (max u_1 u_3) u_4, max (max u_1 u_3) u_4} r z))
+    (HSMul.hSMul.{u_1, max (max u_1 u_3) u_4, max (max u_1 u_3) u_4} r
+      ((VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn P Q hIP D F hact hD
+          I hproj)
+        z))
+'VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.5s
+cumulative profiling times:
+	.olean serialization 85.4s
+	attribute application 0.632ms
+	compilation (IR) 0.596ms
+	compilation (LCNF base) 19.2ms
+	compilation (LCNF mono) 4.28ms
+	elaboration 7.08s
+	fix level params 8.16ms
+	import 1.81s
+	initialization 35.9ms
+	instantiate metavars 9.34ms
+	interpretation 415ms
+	let-to-have transformation 2.34ms
+	linting 33.1ms
+	parsing 12ms
+	process pre-definitions 168ms
+	share common exprs 24.1ms
+	tactic execution 1.32s
+	type checking 4.81s
+	typeclass inference 18.8s

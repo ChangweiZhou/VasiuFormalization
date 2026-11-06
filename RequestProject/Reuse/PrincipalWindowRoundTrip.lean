@@ -1,7 +1,7 @@
 import RequestProject.Reuse.PrincipalNormalRepresentationInverse
 import RequestProject.Reuse.ScalarExtensionSemilinear
 
-/-! window-side round trip on a fixed actual principal decomposition.
+/-! UNCOMPILED window-side round trip on a fixed actual principal decomposition.
 Generic algebraic carrier/operator comparison, not a full-S or categorical assertion. -/
 noncomputable section
 namespace VasiuICM

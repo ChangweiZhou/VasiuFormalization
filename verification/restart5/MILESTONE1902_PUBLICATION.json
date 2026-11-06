@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T17:40:44.488736+00:00",
+  "status": "checked-local; actual chosen tangent finite basis; post-publication cutoff",
+  "parent_milestone": 1901,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.WittCharPModuleChosenTangentFiniteBasis"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPModuleChosenTangentFiniteBasis.lean",
+      "original_sha256": "51748a4d2fa3ab3eddeae9db97c91906bcbb3f7330989944f1b18df909101091"
+    },
+    {
+      "path": "verification/restart5/M1902_ACTUAL_CHOSEN_TANGENT_FINITE_BASIS_REVIEW.json",
+      "original_sha256": "548b9ad4c3b3658747668698417df9f12c736d23dfc6acaf3d5199023e486ffe"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1902.md",
+      "original_sha256": "b05401691e9ed484042231815af25c717aa32c7004e43f4f249d0fa6ae869ee5"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPModuleChosenTangentFiniteBasis.json",
+      "original_sha256": "52089e980b2ad0d630d501f6de13dac344cb5f88a9e37cc880b3fc92ff4264e8"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPModuleChosenTangentFiniteBasis.log",
+      "original_sha256": "005fccb6dbc902c5f8de98b5ee2707d82f1a1e48452dfd979a109751850ac81d"
+    },
+    {
+      "path": "verification/restart5/checks/m1902-tangent-basis-consumer-v2-20261105T173656Z.json",
+      "original_sha256": "0668904401e7c4151a2e9a9d1c081737762bdb63832b0f25321b9ee02a9e3279"
+    },
+    {
+      "path": "verification/restart5/checks/m1902-tangent-basis-consumer-v2-20261105T173656Z.log",
+      "original_sha256": "5f197461fe37aa4692822da699ece623641db9aa425c9724bf742660a41e380e"
+    },
+    {
+      "path": "verification/restart5/checks/m1902-tangent-basis-independent-v1-20261105T173615Z.json",
+      "original_sha256": "105c136778809e04379a7e110ae78c9c89d3375e5bc9c1bde8acdf567cee6d1b"
+    },
+    {
+      "path": "verification/restart5/checks/m1902-tangent-basis-independent-v1-20261105T173615Z.log",
+      "original_sha256": "34ffa58842d1b70f0d1cec6df98f46247cf52d48f3d23e7ce7248aad55b5f0ba"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPModuleChosenTangentFiniteBasisIndependent.lean",
+      "original_sha256": "9bead04134eae4c4accbcf14ce6d9930ea44fb87924ef09bc139dea6ef724a68"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPModuleChosenTangentFiniteBasisOriginalTypeConsumer.lean",
+      "original_sha256": "4790c778d8ff41aac8589436ee07ad500b6d62f56f5d9deb471b9513e07c17f3"
+    }
+  ]
+}

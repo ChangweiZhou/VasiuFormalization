@@ -1,6 +1,6 @@
 import RequestProject.Reuse.GroupAugmentationSquareZeroReadback
 
--- actual near-identity multiplication, no globally preserved chart assumed.
+-- UNCOMPILED: actual near-identity multiplication, no globally preserved chart assumed.
 noncomputable section
 open CategoryTheory AlgebraicGeometry NeronModelInfra
 namespace GoodReductionJacobian.RelativeGroupLaw

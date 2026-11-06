@@ -1,7 +1,7 @@
 import RequestProject.Reuse.RingHomTensorSemilinearExt
 import Mathlib.LinearAlgebra.Quotient.Basic
 
-/-! fullness from an arbitrary native ambient range-window morphism.
+/-! UNCOMPILED fullness from an arbitrary native ambient range-window morphism.
 No tensor form for the ambient map is supplied. -/
 noncomputable section
 namespace VasiuICM

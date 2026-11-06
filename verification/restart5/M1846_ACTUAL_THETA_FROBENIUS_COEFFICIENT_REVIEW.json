@@ -1,0 +1,144 @@
+{
+  "review": "M1846 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T13:24:10.666099+00:00",
+  "verdict": "PASS for Actual theta coefficient equivalence after genuine test Frobenius equals finite-support Witt Frobenius; coefficient scope only.",
+  "method": "Read-only 1 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPFrobeniusNilThetaFrobeniusCoefficient": {
+      "declarations": {
+        "wittCharPFrobeniusNilThetaLinearEquiv_frobeniusHom": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaFrobeniusCoefficient.lean": {
+          "sha256": "f2d19b7a1a3db751b5e69ed98db9630a0662c59c366ad74b44498531f6e5e80a",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaFrobeniusCoefficientIndependent.lean": {
+          "sha256": "63375038326614042aa6848e91e3c7e36778d4bc653dce994ffb48bb2e8611ec",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaFrobeniusCoefficientOriginalTypeConsumer.lean": {
+          "sha256": "066faa08ef728de8fdf0061c57dd80a69e06636cc434d8dd7bebb7b82c24e4af",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaFrobeniusCoefficient.json",
+          "sha256": "1694b074c7beba8a173677b82a4b2e2a87f073c1f2711b45d7cae8825c1a1c5d",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaFrobeniusCoefficient.log",
+              "sha256": "a452d39fc09a24682c7b85de5c9f5ac1f73a0e5a900c7c82053ca4e75e92e687",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaFrobeniusCoefficient.lean",
+              "sha256": "f2d19b7a1a3db751b5e69ed98db9630a0662c59c366ad74b44498531f6e5e80a",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaFrobeniusCoefficient.olean",
+              "sha256": "c5bd514bc0af19b145ca89b3649e820770d3cc3583bfe0f9f71f2cbaf129de03",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaCoefficientNaturality.olean",
+              "sha256": "baba7bc7c7bea39001e98b1915575c39ee81ae6de1f06c8831087250811eff47",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittRestrictedIdealCharPOperators.olean",
+              "sha256": "688fd433fc3902ab2580b08ba127c48559c1e274540e884cb4375af426a2aa69",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/theta-frobenius-coefficient-independent-20261105T132111Z.json",
+          "sha256": "430fb4b85d061418e0b73e9169ca87347b149bd8153b9a980e27be074744b76a",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/theta-frobenius-coefficient-independent-20261105T132111Z.log",
+              "sha256": "f03d3ed1ad01e7046bfcc27dc0572039b33b1e01d2e6c929f9a89af127aa55fe",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaFrobeniusCoefficientIndependent.lean",
+              "sha256": "63375038326614042aa6848e91e3c7e36778d4bc653dce994ffb48bb2e8611ec",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/theta-frobenius-coefficient-consumer-20261105T132113Z.json",
+          "sha256": "a0910db33d5abb54a62e87b9f5ef507790062ff68ae677a51a416e6b828514e6",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/theta-frobenius-coefficient-consumer-20261105T132113Z.log",
+              "sha256": "a395857bd4ceed4a3d330397f24d6bf4d7c5ac654228cb197e6ed89877b1cee4",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaFrobeniusCoefficientOriginalTypeConsumer.lean",
+              "sha256": "066faa08ef728de8fdf0061c57dd80a69e06636cc434d8dd7bebb7b82c24e4af",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "exact_scope": "For every actual finite-support augmentation coefficient z of Unitization A X, the actual theta linear equivalence applied to the restricted coefficient map of the genuine Frobenius nonunital hom equals the finite-support characteristic-p Witt Frobenius of z.",
+    "proof": "Subtype.ext reduces to full Witt vectors. CharP Unitization, derived from CharP A, permits WittVector.frobenius_eq_map_frobenius. Coefficient extensionality reduces the equality to theta(phi(z.coeff i)) = Frobenius(z.coeff i), discharged by the established actual theta_phi ring-hom equality. No desired coefficient equality is assumed.",
+    "assumptions": "Prime p; CommRing A with CharP A p; perfect characteristic-p residue field k; surjective rho with ker(rho)^n=bottom; arbitrary nonunital commutative A-algebra X with tower/commuting scalar actions; augmentation kernel of genuine Unitization A X nilpotent at supplied d. No PerfectRing A, square-zero X, or global theta injection.",
+    "native_actions": "Both full statement and consumer retain source finite-support Xtw coefficient Module.compHom through W(section_Xtw) composed with restricted subtype, and target X coefficient Module.compHom through W(section_X) composed with subtype then restricted Frobenius. The two local Unitization CharP instances use the identical established proof; consumer names are distinct to avoid collisions.",
+    "consumer_coverage": "Literal full native statement identical modulo whitespace; only audit-parser RHS line normalization, no action/type substitution. Entire variable context matches. Three independent universes uA/uK/uX.",
+    "exclusions": [
+      "No tensor equality or Hodge/differential comparison is asserted by this leaf.",
+      "No quotient-map equality or identification of window-induced Frobenius with G(test Frobenius) follows here alone.",
+      "No geometric realization, purity, or automatic nilpotence claim."
+    ],
+    "publication": "Private work beyond fixed authorized cutoff M1834."
+  },
+  "context_match": true,
+  "diagnostics": [
+    {
+      "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaFrobeniusCoefficient.log",
+      "diagnostics": []
+    },
+    {
+      "path": "vasiu-isolated5-20261031/verification/restart5/focused/theta-frobenius-coefficient-independent-20261105T132111Z.log",
+      "diagnostics": []
+    },
+    {
+      "path": "vasiu-isolated5-20261031/verification/restart5/focused/theta-frobenius-coefficient-consumer-20261105T132113Z.log",
+      "diagnostics": []
+    }
+  ],
+  "failures": "Packet records no failed attempts for this leaf.",
+  "source_edits_or_compilation_by_reviewer": false
+}

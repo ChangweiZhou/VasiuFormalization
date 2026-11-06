@@ -1,7 +1,7 @@
 import RequestProject.Reuse.BreuilRangeWindowFullness
 import RequestProject.Reuse.BreuilRangeRestrictionFunctorial
 
-/-! lift of a conjugated original-window morphism through actual comparisons. -/
+/-! UNCOMPILED lift of a conjugated original-window morphism through actual comparisons. -/
 noncomputable section
 namespace VasiuICM
 universe uA uV uW uP uR

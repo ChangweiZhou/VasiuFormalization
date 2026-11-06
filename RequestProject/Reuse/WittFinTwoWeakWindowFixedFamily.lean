@@ -2,7 +2,7 @@ import RequestProject.Reuse.WittFinTwoWeakWindowRangeRoundTripInverse
 import RequestProject.Reuse.BreuilConjugatedWindowMorphismLift
 import RequestProject.Reuse.BreuilFixedComparisonLiftCoherence
 
-/-! actual full-S fixed-family reconstruction, morphism lift and coherence.
+/-! UNCOMPILED actual full-S fixed-family reconstruction, morphism lift and coherence.
 All object choices precede every morphism; no supplied comparison family. -/
 noncomputable section
 namespace VasiuICM

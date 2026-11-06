@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPRestrictedFullTwistIdealReflection
+set_option pp.universes true
+#check @VasiuICM.wittCharPRestrictedFullTwistComparisonPower_ideal_mem_iff
+#print axioms VasiuICM.wittCharPRestrictedFullTwistComparisonPower_ideal_mem_iff

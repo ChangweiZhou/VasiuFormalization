@@ -1,0 +1,52 @@
+import took 1.68s
+.olean serialization took 350ms
+typeclass inference of HSMul took 103ms
+typeclass inference of CoeT took 135ms
+typeclass inference of CoeT took 123ms
+tactic execution of Lean.Parser.Tactic.obtain took 164ms
+tactic execution of Lean.Parser.Tactic.obtain took 147ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 111ms
+elaboration took 135ms
+VasiuICM.wittCharPRestrictedFrobeniusWindowNatTransIterate_exists_linear_p_factor.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (X :
+    VasiuICM.WeakFrameWindow.{u_1, max u_1 u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn)),
+  VasiuICM.wittCharPOriginalRestrictedOptionalNilpotent.{u_1, u_2, max u_1 u_3} p A k ρ hρ n hn
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, max u_1 u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, max u_1 u_3} X) ⋯
+      (VasiuICM.WeakFrameWindow.divided.{u_1, max u_1 u_3} X) (VasiuICM.WeakFrameWindow.frobenius.{u_1, max u_1 u_3} X)
+      ⋯ ⋯ ⋯ →
+    ∃ j,
+      And (LT.lt.{0} 0 j)
+        (∃ gamma,
+          Eq.{max (u_1 + 1) (u_3 + 1)}
+            (HSMul.hSMul.{u_1, max u_1 u_3, max u_1 u_3} (↑p) LinearMap.id.{u_1, max u_1 u_3} ∘ₗ gamma)
+            (VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, max u_1 u_3}
+              (CategoryTheory.NatTrans.app.{max u_1 u_3, max u_1 u_3, max (u_1 + 1) (u_3 + 1), max (u_1 + 1) (u_3 + 1)}
+                (VasiuICM.wittCharPRestrictedFrobeniusWindowNatTransIterate.{u_1, u_2, u_3} p A k ρ hρ n hn j) X)))
+'VasiuICM.wittCharPRestrictedFrobeniusWindowNatTransIterate_exists_linear_p_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 875ms
+cumulative profiling times:
+	.olean serialization 350ms
+	attribute application 0.0138ms
+	elaboration 1.03s
+	fix level params 0.952ms
+	import 1.68s
+	initialization 33.9ms
+	instantiate metavars 13.2ms
+	interpretation 209ms
+	let-to-have transformation 0.0425ms
+	linting 4.06ms
+	parsing 4.2ms
+	process pre-definitions 1.76ms
+	share common exprs 3.88ms
+	tactic execution 623ms
+	type checking 87.9ms
+	typeclass inference 2.21s

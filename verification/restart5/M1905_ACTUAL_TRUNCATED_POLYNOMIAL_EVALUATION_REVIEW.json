@@ -1,0 +1,684 @@
+{
+  "review": "M1905 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T17:51:33.241030+00:00",
+  "verdict": "PASS for bounded actual truncated polynomial evaluation into genuine nil algebras",
+  "packet": {
+    "path": "recovery-20261031-runtime5/purity-source-plan/M1905_TRUNCATED_POLYNOMIAL_EVALUATION_CHECKED_PACKET.json",
+    "sha256": "1ead443f01b3ea1c201b46736e686b018acbac6b9294536fa75fb07e1484f548"
+  },
+  "full_native_examples_reviewed": 38,
+  "files": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialNilEvaluation.lean",
+      "sha256": "1c6e08b25376cb5a43ac5a004bf9f0b5521dc9d55641918c3bb3301fcb0ad390"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/TruncatedPolynomialNilEvaluation.lean",
+      "sha256": "1c6e08b25376cb5a43ac5a004bf9f0b5521dc9d55641918c3bb3301fcb0ad390"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/TruncatedPolynomialNilEvaluationIndependent.lean",
+      "sha256": "89959c61e2997c3b6f629e37e5405431262eafd26a8f7bfe7a6182d63ebf158e"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/TruncatedPolynomialNilEvaluationOriginalTypeConsumer.lean",
+      "sha256": "66348cb9053e977d053d9729c7487b1abe8a582553414d97a6fb8335c07dd1b1"
+    }
+  ],
+  "chains": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1905-evaluation-v3-20261105T174821Z.json",
+      "receipt_sha256": "6d14aa6807f024656e25f79cb3046f9291ac6bab7e86a07694ead8c772f15e71",
+      "source_sha256": "1c6e08b25376cb5a43ac5a004bf9f0b5521dc9d55641918c3bb3301fcb0ad390",
+      "log_sha256": "2913f454dc4b1174f73484d48555040adc68c5cd886cc2120dbf454150bc763d",
+      "exit_code": 0,
+      "artifact_dependency_checks": [],
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval_X": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.variableIdeal_le_comap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.map_variableIdeal_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.map_variableIdeal_pow_eq_bot": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval_power_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_mk": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_mem_augmentation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_fst_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.augmentationEval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_snd_mul": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_mkIdeal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.generator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_generator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_generator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialNilEvaluation.json",
+      "receipt_sha256": "7ef068bb876193f9beb19b0299564dd1f4b6fd8d44d63ceedc0e261b5659063f",
+      "source_sha256": "1c6e08b25376cb5a43ac5a004bf9f0b5521dc9d55641918c3bb3301fcb0ad390",
+      "log_sha256": "305fd965c81d421580bfb1b40bfd1859f8738f7953f29777d7394e333e75b16d",
+      "exit_code": 0,
+      "artifact_dependency_checks": [
+        {
+          "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluation.olean",
+          "sha256": "93f3bbded0cac1c6b800664d5b22f70ddee4af9006212fec693b964eda38f530",
+          "bytes": 520016
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilAlgebra.olean",
+          "sha256": "ee1cacc0ee1448467ae7ec31b5da588e1db866f320e50ca2795fad478d8005be",
+          "bytes": 329872
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ilean",
+          "sha256": "1f09d4d4c226ab86a66b5b774d72484c008280c43aa2398f752f63ee9afb8d73",
+          "bytes": 88440
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ilean.hash",
+          "sha256": "ba13d2e019d93383ef88e4d4e25b30bfc78ae121740fad6a2cc2ec42d104ed2c",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ir",
+          "sha256": "8d54af9a644c6dcae18d3cbb0b1b382607b671916b0953dbb427b9be0927c6c2",
+          "bytes": 10336
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ir.hash",
+          "sha256": "902a88aa894bc9d4bfbac7710141f1a848778b1840f4d5ee9e326c0c51ba0954",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean",
+          "sha256": "baf04bb8d6e2ce7db1d7eab1e9e5b65a88a23ce26e4216d046d7073eb4875504",
+          "bytes": 514272
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.hash",
+          "sha256": "bf54d66596ee1549ce2989a52071e28ba1781f644f77a779fba581b1d95d54ef",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.private",
+          "sha256": "f107883a686b2836fdab8f637f51e8ba835ac4ce1c065063db783454aaf2736e",
+          "bytes": 1134504
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.private.hash",
+          "sha256": "80407605ca7a94ecc1a950f1bbfcc317b92430dd4f7c7fd48214d116ed7dcb58",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.server",
+          "sha256": "d4d3c5e15392cfd8cd141e05b6e67d9fb5647d3aae401a4116a23d3037aa1986",
+          "bytes": 36448
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.server.hash",
+          "sha256": "9968259d3c555b010fc3a33874a19e3e209efb178cb19f63accd784875fcbe7d",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.trace",
+          "sha256": "2778fb5ae57f93d5334a9eea4ff7c7f2a953449465390af9ad678f0b797f4dfe",
+          "bytes": 247
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ilean",
+          "sha256": "243496bbd47b73e0bdc5e791f81a04eab96b1cb7492e3a0f1b8704d3d75e77c6",
+          "bytes": 126393
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ilean.hash",
+          "sha256": "2ca9dc91315aba5b05e067123dde43111c966423d2c81ce4ab50d523939263fe",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ir",
+          "sha256": "b8bd4c00aa2c9daf8ea172084b6239565ec4318a1ca6eb1c049654a88a4aeade",
+          "bytes": 49632
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ir.hash",
+          "sha256": "f03ce02bc67780051c81dcadb1cbaacc11783de6ee449adc42e76e381a7b3b59",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean",
+          "sha256": "ec57902d4edbd8322c9adc3d405c4d674d8ef6d65b45fe1bdca925b46c1cf8b8",
+          "bytes": 1525464
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.hash",
+          "sha256": "99d3cc14dfa8c2e2cb1d1f738821483bc6a5c68c35c262dbe6b88c6e34a3fe47",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.private",
+          "sha256": "ceac64c89f86420e6b44a85aec074e1f5b525f9315e4de3eb6d2e99dabea1cf8",
+          "bytes": 1537864
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.private.hash",
+          "sha256": "768183cdd38655c62479708bda4e19d93e8d1a250fa31205b26861c9f2e0938f",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.server",
+          "sha256": "645d7a7340f909ee000646a21c38832a3bb41d0dafa27d648c3efa749428c177",
+          "bytes": 52160
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.server.hash",
+          "sha256": "c00929894a7583bfcc8a1f0ed3f8c7c75e9ec9bdbee4f5b0b81784ad0fdd9d4a",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.trace",
+          "sha256": "58b1a3885bdbb505dbb2a313a82bb7e739d170b9d7d252a5e28d1ba21ca161a4",
+          "bytes": 247
+        }
+      ],
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval_X": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.variableIdeal_le_comap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.map_variableIdeal_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.map_variableIdeal_pow_eq_bot": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval_power_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_mk": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_mem_augmentation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_fst_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.augmentationEval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_snd_mul": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_mkIdeal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.generator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_generator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_generator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1905-evaluation-independent-v1-20261105T174906Z.json",
+      "receipt_sha256": "275dd0aff00cc1912c21e064d53422957b0b646ef3390c0c60c7badce77c738c",
+      "source_sha256": "89959c61e2997c3b6f629e37e5405431262eafd26a8f7bfe7a6182d63ebf158e",
+      "log_sha256": "72263583d6fb3c441e52a61504e63af11eb38f94668033906ab3bf700c0c5b15",
+      "exit_code": 0,
+      "artifact_dependency_checks": [],
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval_X": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.variableIdeal_le_comap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.map_variableIdeal_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.map_variableIdeal_pow_eq_bot": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval_power_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_mk": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_mem_augmentation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_fst_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.augmentationEval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_snd_mul": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_mkIdeal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.generator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_generator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_generator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1905-evaluation-consumer-v1-20261105T174926Z.json",
+      "receipt_sha256": "45ae89f8f32bdd0c032ad31260c105b43d37a2e116171e27cdd7f2b5e4e1f9e3",
+      "source_sha256": "66348cb9053e977d053d9729c7487b1abe8a582553414d97a6fb8335c07dd1b1",
+      "log_sha256": "0ee8843b5670bcd8c229081ced33222f8384790d5c48739203c53080547be1a2",
+      "exit_code": 0,
+      "artifact_dependency_checks": [],
+      "axioms": {}
+    }
+  ],
+  "history": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1905-history/source-v1-failed/TruncatedPolynomialNilEvaluation.lean",
+      "sha256": "7af3889ced7e340235fa8737e945e5cf3933e03e9f9eb987fb3e58fb6369815d"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1905-history/source-v1-failed/TruncatedPolynomialNilEvaluationIndependent.lean",
+      "sha256": "89959c61e2997c3b6f629e37e5405431262eafd26a8f7bfe7a6182d63ebf158e"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1905-history/source-v1-failed/TruncatedPolynomialNilEvaluationOriginalTypeConsumer.lean",
+      "sha256": "80cac6a48cfe19c5391f6044c999fc218b47345b76cff4fac3b2a128cb678c94"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1905-history/source-v1-failed/m1905-evaluation-v1-20261105T174717Z.json",
+      "sha256": "93aada88980bdd9a7c49c8085dd031a80296c9cd4a40b76b3515058016da1205"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1905-history/source-v1-failed/m1905-evaluation-v1-20261105T174717Z.log",
+      "sha256": "131b7f43b8661ad0617a365b0018ba27671a2b2e5d4adba7c84646b85df861ff"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1905-history/source-v2-failed/TruncatedPolynomialNilEvaluation.lean",
+      "sha256": "a0cc800775c1fc7e8ce278e8371104782dbc39bb07abb85846184e6d7b272f2b"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1905-history/source-v2-failed/TruncatedPolynomialNilEvaluationIndependent.lean",
+      "sha256": "89959c61e2997c3b6f629e37e5405431262eafd26a8f7bfe7a6182d63ebf158e"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1905-history/source-v2-failed/TruncatedPolynomialNilEvaluationOriginalTypeConsumer.lean",
+      "sha256": "80cac6a48cfe19c5391f6044c999fc218b47345b76cff4fac3b2a128cb678c94"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1905-history/source-v2-failed/m1905-evaluation-v2-20261105T174747Z.json",
+      "sha256": "6ff056bb531367e0a69e2766112ca2c1e29e2200709677f79f329726f8e20509"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1905-history/source-v2-failed/m1905-evaluation-v2-20261105T174747Z.log",
+      "sha256": "90de87a4b39c8f68d415c04aa7fdea29df4e7f9c8a0df6f85e8616cfaf31a3cd"
+    }
+  ],
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "declarations": {
+    "polynomialEval": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "polynomialEval_X": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "variableIdeal_le_comap": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "map_variableIdeal_le": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "map_variableIdeal_pow_eq_bot": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "polynomialEval_power_zero": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "ambientEval": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "ambientEval_mk": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "ambientEval_mem_augmentation": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "ambientEval_fst_zero": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "augmentationEval": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "ambientEval_snd_mul": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "evaluation": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "evaluation_apply": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "evaluation_mkIdeal": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "generator": {
+      "universe_count": 2,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "ambientEval_generator": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    },
+    "evaluation_generator": {
+      "universe_count": 3,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "native_type_and_body_reviewed": true
+    }
+  },
+  "mathematical_audit": [
+    "Arbitrary CommRing A, independent variable universe uSigma and nil-algebra carrier universe uX. All exports except the source generator have three universe parameters; generator omits unused X/v/hpow and has two. No characteristic, finite-variable or square-zero hypothesis.",
+    "polynomialEval is literal MvPolynomial.aeval into the actual Unitization A X, retaining its X*X multiplication term. Variables map to pure second coordinates. Span containment and ideal-map containment in the augmentation kernel are derived.",
+    "The explicit hpow:augmentation^(n+1)=bottom is retained by include hpow on the two proof-only dependent theorems. Ideal.map_pow and monotonicity show the defining source power maps to bottom. ambientEval is the actual Ideal.Quotient.lift_a, not a chosen-bound or alternate quotient map.",
+    "Accepted mkIdeal_surjective provides actual variable-ideal representatives for the source image ideal. This establishes ambientEval membership in the augmentation kernel and fst=0. augmentationEval bundles the literal restriction with native subtype zero/add/mul/scalar proofs.",
+    "ambientEval_snd_mul expands the genuine Unitization product and kills only the two cross terms using both fst-zero facts. The surviving term is genuine target multiplication, not asserted zero. evaluation uses this result to bundle the actual NonUnitalAlgHom.",
+    "Literal application, ideal-representative, ambient generator and evaluation generator readbacks are proved. The integer n and hpow stay explicit; no existential nilpotence witness is selected and no relation to X.nilpotent choice is assumed.",
+    "All 38 native examples reviewed: every exported conclusion, literal aeval and quotient-lift bodies, augmentation subtype value/property, complete reconstruction of both NonUnitalAlgHoms, ambient AlgHom zero/one/commutes/add/mul/scalar fields, actual evaluation operations, separate ambient universes and finite-variable specialization.",
+    "Current named/probe/full-consumer and focused source checks match source/log/compiler/artifact/direct-dependency hashes and sizes. Named and scratch bytes coincide. Final logs clean, standard axioms only; two failed source histories preserved. No recompilation or proof edits."
+  ],
+  "excluded_claims": [
+    "Global snd multiplicativity",
+    "A selected nilpotence exponent or independence from the explicit bound",
+    "Evaluation naturality or compatibility across truncation levels",
+    "Coordinate bijection, universal element or representation",
+    "Formal group realization, healthiness, purity or integral canonical model completion"
+  ]
+}

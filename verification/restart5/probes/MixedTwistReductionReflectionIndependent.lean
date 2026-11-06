@@ -1,0 +1,6 @@
+import RequestProject.Reuse.MixedTwistReductionReflection
+set_option pp.universes true
+#check @VasiuICM.mixedTwistReductionEquiv_square
+#print axioms VasiuICM.mixedTwistReductionEquiv_square
+#check @VasiuICM.mixedTwistScalarExtension_ideal_mem_iff
+#print axioms VasiuICM.mixedTwistScalarExtension_ideal_mem_iff

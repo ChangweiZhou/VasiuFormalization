@@ -1,0 +1,27 @@
+import RequestProject.Reuse.WittCharPTruncatedPolynomialLifts
+/-! Universe/context and axiom evidence. -/
+set_option pp.universes true
+#print VasiuICM.WittCharPTruncatedPolynomialLifts.map_surjective
+#print axioms VasiuICM.WittCharPTruncatedPolynomialLifts.map_surjective
+#print VasiuICM.WittCharPTruncatedPolynomialLifts.test
+#print axioms VasiuICM.WittCharPTruncatedPolynomialLifts.test
+#print VasiuICM.WittCharPTruncatedPolynomialLifts.value
+#print axioms VasiuICM.WittCharPTruncatedPolynomialLifts.value
+#print VasiuICM.WittCharPTruncatedPolynomialLifts.transition
+#print axioms VasiuICM.WittCharPTruncatedPolynomialLifts.transition
+#print VasiuICM.WittCharPTruncatedPolynomialLifts.transition_surjective
+#print axioms VasiuICM.WittCharPTruncatedPolynomialLifts.transition_surjective
+#print VasiuICM.WittCharPTruncatedPolynomialLifts.chooseLift
+#print axioms VasiuICM.WittCharPTruncatedPolynomialLifts.chooseLift
+#print VasiuICM.WittCharPTruncatedPolynomialLifts.chooseLift_spec
+#print axioms VasiuICM.WittCharPTruncatedPolynomialLifts.chooseLift_spec
+#print VasiuICM.WittCharPTruncatedPolynomialLifts.sequence
+#print axioms VasiuICM.WittCharPTruncatedPolynomialLifts.sequence
+#print VasiuICM.WittCharPTruncatedPolynomialLifts.sequence_zero
+#print axioms VasiuICM.WittCharPTruncatedPolynomialLifts.sequence_zero
+#print VasiuICM.WittCharPTruncatedPolynomialLifts.sequence_succ
+#print axioms VasiuICM.WittCharPTruncatedPolynomialLifts.sequence_succ
+#print VasiuICM.WittCharPTruncatedPolynomialLifts.sequence_compatible
+#print axioms VasiuICM.WittCharPTruncatedPolynomialLifts.sequence_compatible
+#print VasiuICM.WittCharPTruncatedPolynomialLifts.exists_compatible_sequence
+#print axioms VasiuICM.WittCharPTruncatedPolynomialLifts.exists_compatible_sequence

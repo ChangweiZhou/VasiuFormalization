@@ -1,0 +1,10 @@
+import RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowMap
+set_option pp.universes true
+#check @VasiuICM.wittCharPRestrictedFrobeniusWindowMap
+#print axioms VasiuICM.wittCharPRestrictedFrobeniusWindowMap
+#check @VasiuICM.wittCharPRestrictedFrobeniusWindowMap_linear
+#print axioms VasiuICM.wittCharPRestrictedFrobeniusWindowMap_linear
+#check @VasiuICM.wittCharPRestrictedFrobeniusWindowMap_id
+#print axioms VasiuICM.wittCharPRestrictedFrobeniusWindowMap_id
+#check @VasiuICM.wittCharPRestrictedFrobeniusWindowMap_comp
+#print axioms VasiuICM.wittCharPRestrictedFrobeniusWindowMap_comp

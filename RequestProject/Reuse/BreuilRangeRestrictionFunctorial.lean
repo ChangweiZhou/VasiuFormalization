@@ -1,6 +1,6 @@
 import RequestProject.Reuse.NativeTensorMorphismFunctorial
 
-/-! canonical restrictions of native tensor maps to actual Breuil ranges.
+/-! UNCOMPILED canonical restrictions of native tensor maps to actual Breuil ranges.
 No operator tuple is selected or changed by these constructions. -/
 noncomputable section
 namespace VasiuICM

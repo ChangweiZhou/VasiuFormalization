@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.MixedTwistReductionEquiv",
+  "start_utc": "2026-11-05T14:14:30.612835+00:00",
+  "source_sha256": "d3f77aa027deec4ab2a1f1ac0f00f490aaf6292ce4288648aaa0bd50c779b6bd",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/MixedTwistReductionEquiv.olean",
+    "RequestProject/Reuse/MixedTwistReductionEquiv.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.RingHomTensorCoefficientCongr": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomTensorCoefficientCongr.olean",
+        "bytes": 81696,
+        "sha256": "60586f1f6dc16aff7e53cf7c24e626fe10fe904c1c0881f3c5b2d7ceb9a8a4a9"
+      }
+    ],
+    "RequestProject.Reuse.RingHomTensorFlatten": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomTensorFlatten.olean",
+        "bytes": 140432,
+        "sha256": "c30f997ebbab9a6aa9fc02ccd1ce6b5e5ec8bca5b1ca8f9ae352d13c840dcf4c"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T14:14:32.802060+00:00",
+  "log_sha256": "aded8ff028054b9d324340d914703637781ff3f37b20ab20e0f37ef1fef732aa",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/MixedTwistReductionEquiv.olean",
+      "bytes": 139248,
+      "sha256": "67b6f1977c2b137cb850e41673cea499f57fa9a314487f560cccac37516cd1e3"
+    }
+  ]
+}

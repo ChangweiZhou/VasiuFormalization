@@ -3,7 +3,7 @@ import RequestProject.Vasiu.SplitPrincipalAugmentationBaseChange
 import Mathlib.RingTheory.Kaehler.TensorProduct
 
 /-! Augmentation-specific composite of existing conormal and Kähler base-change
- equivalences. No flatness, finiteness, or principal-kernel premise. -/
+ equivalences. UNCOMPILED. No flatness, finiteness, or principal-kernel premise. -/
 noncomputable section
 open scoped TensorProduct
 open TensorProduct

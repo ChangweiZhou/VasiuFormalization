@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T15:25:08.323585+00:00",
+  "status": "checked-local; actual Witt p torsion zero head annihilation; post-publication cutoff",
+  "parent_milestone": 1874,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.WittCharPPTorsionZeroHead",
+    "RequestProject.Reuse.WittCharPRestrictedPTorsionZeroHead"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPPTorsionZeroHead.lean",
+      "original_sha256": "a83752f9bd85328a0aa2ce1e55f77942239fd0601893f284dde33e9f0cbd5151"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPRestrictedPTorsionZeroHead.lean",
+      "original_sha256": "465757aec06cf7109edfc6c58560e7fb10ada02a74d8efd36ab51f6dbcef2ab2"
+    },
+    {
+      "path": "verification/restart5/M1875_ACTUAL_WITT_P_TORSION_ZERO_HEAD_ANNIHILATION_REVIEW.json",
+      "original_sha256": "2a5d64467c5c5b0eea7d396443c42166a0530ecad9a49dc8e89b2836c729218c"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1875.md",
+      "original_sha256": "80413ce2003f81199c75e60277c2dc3e752c307eb5ec79ab73660e6ef76db36e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPPTorsionZeroHead.json",
+      "original_sha256": "f3ca79aa59d7f6ecff13c442988e7506b3970d8f4465bc3c70927e2b777f59ed"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPPTorsionZeroHead.log",
+      "original_sha256": "a56fe928fe0dabf79ed71159f687f8ae6a0ca80c0fd6a5d3a23c248cfd3bcde6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedPTorsionZeroHead.json",
+      "original_sha256": "cf24cbf8a144e3948def5a504b91ba8c9ba271384f58f5411221864d2c3119ae"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedPTorsionZeroHead.log",
+      "original_sha256": "0471fb20c504b5b8f59e9d99835a5b7fbd9759b00de197eb8a0e600a84372ffb"
+    },
+    {
+      "path": "verification/restart5/checks/m1875-full-consumer-20261105T152203Z.json",
+      "original_sha256": "7eb65da9384783ffe70cd56b89f56120be58aa071388483e018d915372d8fa53"
+    },
+    {
+      "path": "verification/restart5/checks/m1875-full-consumer-20261105T152203Z.log",
+      "original_sha256": "00ed0a7014a141e620cf52dec260e86c97e21ed5c258b6ba9b62c86a0a7d6949"
+    },
+    {
+      "path": "verification/restart5/checks/m1875-full-independent-20261105T152201Z.json",
+      "original_sha256": "ff202b713376a258c93fc699a90908ed9ebb8c79061385c954295c6bc7f56fd8"
+    },
+    {
+      "path": "verification/restart5/checks/m1875-full-independent-20261105T152201Z.log",
+      "original_sha256": "a2c55aa3b88b913642d1ed007c04ea8bb859027bc270b1c9c6df03df68159573"
+    },
+    {
+      "path": "verification/restart5/checks/m1875-restricted-consumer-20261105T152223Z.json",
+      "original_sha256": "6b7a50ba2f778708c7de138911ce867f5ab79d61722312605028d784c6d3c479"
+    },
+    {
+      "path": "verification/restart5/checks/m1875-restricted-consumer-20261105T152223Z.log",
+      "original_sha256": "32eb5e1f7a3bbe2e6c31a21e8b3a45e8742ae8d072da29c59c7188fa53a02b49"
+    },
+    {
+      "path": "verification/restart5/checks/m1875-restricted-independent-20261105T152220Z.json",
+      "original_sha256": "82986f056e67408a518e3a248f65e073eb3cd7c782fd9645362aa323cb5fc684"
+    },
+    {
+      "path": "verification/restart5/checks/m1875-restricted-independent-20261105T152220Z.log",
+      "original_sha256": "cf222073a5821b144e07997a3f5b5eb2747b23392a4ce44c5e57ebb379a2e2ca"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPPTorsionZeroHeadIndependent.lean",
+      "original_sha256": "295ceb7853ecdbc76da9861e95dff52b5ea956ca3ae130e9e05241c3f8241dd8"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPPTorsionZeroHeadOriginalTypeConsumer.lean",
+      "original_sha256": "8a86f744040c9ba3fbe07998bf073baf7e0e5e5537ac1bc7f9337f0b6812b767"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedPTorsionZeroHeadIndependent.lean",
+      "original_sha256": "d59e6f9b3606a11d1414b625118d312bda086be4fe7785acbd8a5e9dba82e46d"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedPTorsionZeroHeadOriginalTypeConsumer.lean",
+      "original_sha256": "609f910a14d244959c048899203b2ac4df8ae81749541749b7d51f062f0e48ae"
+    }
+  ]
+}

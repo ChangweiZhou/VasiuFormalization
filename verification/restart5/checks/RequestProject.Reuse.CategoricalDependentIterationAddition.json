@@ -1,0 +1,100 @@
+{
+  "module": "RequestProject.Reuse.CategoricalDependentIterationAddition",
+  "start_utc": "2026-11-05T15:44:43.068228+00:00",
+  "source_sha256": "521b5ffa25e7f59faf551bb0d54e13d60bb2e3c3c39fbc4c41ef5193c9bd311f",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/CategoricalDependentIterationAddition.olean",
+    "RequestProject/Reuse/CategoricalDependentIterationAddition.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.CategoricalDependentIteration": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/CategoricalDependentIteration.olean",
+        "bytes": 152288,
+        "sha256": "f95ff9dcebfc512b7aa259c88a1e54ac9a29e28f76b51359e049fd80d33b251e"
+      }
+    ],
+    "Mathlib.CategoryTheory.Whiskering": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.ilean",
+        "bytes": 45164,
+        "sha256": "b37e8bdd9a42dcf9727af2dab807fa18a900b657960df9019238c9ee8c2c6a1b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.ilean.hash",
+        "bytes": 16,
+        "sha256": "1d80f69f2e3c179342582b68d28cb82cf4417b2f2bd19e3f45e0b98fa158635b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.ir",
+        "bytes": 55512,
+        "sha256": "d548823ba5cf8cdbe8d9927f94c496dda7ac82075e7124bc689080c8def2dc6f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.ir.hash",
+        "bytes": 16,
+        "sha256": "b009678c4b65783739883b95d4cbed4ebb9d4cd31f2b23bd6bcbb30d39dc8c62"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.olean",
+        "bytes": 1172560,
+        "sha256": "3cadddea5e849cdbbe8da44e617d0c330f872394366039324c5d5bc5d3946620"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.olean.hash",
+        "bytes": 16,
+        "sha256": "573f790766cdfef168aaf488e6c4d3e1fc8a1872e71f64635cf8b8811c125b26"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.olean.private",
+        "bytes": 1025200,
+        "sha256": "1c994f7e0d6b6cdf5fb3dec486ce2f7239727a36d9665d49ae256b1e27ac59ba"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.olean.private.hash",
+        "bytes": 16,
+        "sha256": "641bf59916363a363ad9141d2a2259b9d90f00300ca2ee206fa6696431709d9e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.olean.server",
+        "bytes": 26448,
+        "sha256": "76bd5afacb77547ae42d24d9b69f191df4f330ed61ada1c354ee45f23abcb2fe"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.olean.server.hash",
+        "bytes": 16,
+        "sha256": "a01bb40a9cd8b8c598dc3eb44e88e8cea092a53bb1bc9775bc4abed8335faa98"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.trace",
+        "bytes": 247,
+        "sha256": "b564d6cf5c9a9ae6a9ef49ef2f0ab84060f167ec8a731e7bc924e560dc5cb9bc"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T15:44:44.355810+00:00",
+  "log_sha256": "7191f1ce6ce9e8fbbae415b89a4ecacdc21f7e509f0e49cd0fecea91c15ddaee",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/CategoricalDependentIterationAddition.olean",
+      "bytes": 114216,
+      "sha256": "4bb22d804ecbd4b2c515dc37d6bf56207c69cca8e32b3a6a014cc74543fae8f8"
+    }
+  ]
+}

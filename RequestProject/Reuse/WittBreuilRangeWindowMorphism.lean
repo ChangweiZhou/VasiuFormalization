@@ -2,7 +2,7 @@ import RequestProject.Reuse.WittFinTwoDividedFrobenius
 import RequestProject.Reuse.BreuilRangeWindowOperators
 import RequestProject.Reuse.BreuilRangeWindowMorphism
 
-/-! full-S range-window morphism producer. Operators are fixed before morphisms. -/
+/-! UNCOMPILED full-S range-window morphism producer. Operators are fixed before morphisms. -/
 noncomputable section
 namespace VasiuICM
 universe uK uQ uR uI uJ

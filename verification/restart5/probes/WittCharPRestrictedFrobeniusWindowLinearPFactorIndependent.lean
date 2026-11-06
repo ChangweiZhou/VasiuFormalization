@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowLinearPFactor
+set_option pp.universes true
+#check @VasiuICM.wittCharPRestrictedFrobeniusWindowNatTransIterate_exists_linear_p_factor
+#print axioms VasiuICM.wittCharPRestrictedFrobeniusWindowNatTransIterate_exists_linear_p_factor

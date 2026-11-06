@@ -1,0 +1,23 @@
+import took 1.36s
+/tmp/vasiu-arithmetic-base/RingHomTensorCoefficientReductionOriginalTypeConsumer.lean:43:5: warning: unused variable `hc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+cumulative profiling times:
+	attribute application 0.0568ms
+	compilation (IR) 0.767ms
+	compilation (LCNF base) 1.86ms
+	compilation (LCNF mono) 0.298ms
+	elaboration 95.1ms
+	fix level params 0.435ms
+	import 1.36s
+	initialization 30.3ms
+	instantiate metavars 0.135ms
+	interpretation 183ms
+	let-to-have transformation 2.58ms
+	linting 4.27ms
+	parsing 4.42ms
+	process pre-definitions 2.81ms
+	share common exprs 0.914ms
+	tactic execution 17.2ms
+	type checking 26.5ms
+	typeclass inference 184ms

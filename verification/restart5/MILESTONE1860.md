@@ -1,0 +1,3 @@
+# M1860 — Actual restricted/full V-iterate range equivalence
+
+For each fixed genuine iteration index, the full canonical V iterate has range in the outer full zero-head ideal precisely when the restricted iterate has range in the restricted zero-head ideal. One direction uses the actual unit-tensor comparison and ideal reflection; the other treats arbitrary full source elements by tensor induction and native outer linearity. Original weak-window hypotheses remain. One declaration/three gates. No faithful flatness, existential nilpotence assertion or identification of the iteration index with the residue bound is assumed. Optional predicates and their comparison remain separate. Private beyond fixed publication cutoff M1834.

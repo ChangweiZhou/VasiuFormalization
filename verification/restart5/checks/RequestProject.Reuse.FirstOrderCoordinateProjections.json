@@ -1,0 +1,100 @@
+{
+  "module": "RequestProject.Reuse.FirstOrderCoordinateProjections",
+  "start_utc": "2026-11-05T17:45:18.079704+00:00",
+  "source_sha256": "e9c0c3bd1c869c32e4fa41646d43fbd06a98adffa881576fbb23f2b313e57905",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/FirstOrderCoordinateProjections.olean",
+    "RequestProject/Reuse/FirstOrderCoordinateProjections.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.FirstOrderCoordinateInclusions": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/FirstOrderCoordinateInclusions.olean",
+        "bytes": 263488,
+        "sha256": "96f9623bc3378f8429cfc401c84fafeacf7d8745145021678388bedc730a3394"
+      }
+    ],
+    "Mathlib.Algebra.MvPolynomial.Eval": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ilean",
+        "bytes": 88440,
+        "sha256": "1f09d4d4c226ab86a66b5b774d72484c008280c43aa2398f752f63ee9afb8d73"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ilean.hash",
+        "bytes": 16,
+        "sha256": "ba13d2e019d93383ef88e4d4e25b30bfc78ae121740fad6a2cc2ec42d104ed2c"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ir",
+        "bytes": 10336,
+        "sha256": "8d54af9a644c6dcae18d3cbb0b1b382607b671916b0953dbb427b9be0927c6c2"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ir.hash",
+        "bytes": 16,
+        "sha256": "902a88aa894bc9d4bfbac7710141f1a848778b1840f4d5ee9e326c0c51ba0954"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean",
+        "bytes": 514272,
+        "sha256": "baf04bb8d6e2ce7db1d7eab1e9e5b65a88a23ce26e4216d046d7073eb4875504"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.hash",
+        "bytes": 16,
+        "sha256": "bf54d66596ee1549ce2989a52071e28ba1781f644f77a779fba581b1d95d54ef"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.private",
+        "bytes": 1134504,
+        "sha256": "f107883a686b2836fdab8f637f51e8ba835ac4ce1c065063db783454aaf2736e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.private.hash",
+        "bytes": 16,
+        "sha256": "80407605ca7a94ecc1a950f1bbfcc317b92430dd4f7c7fd48214d116ed7dcb58"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.server",
+        "bytes": 36448,
+        "sha256": "d4d3c5e15392cfd8cd141e05b6e67d9fb5647d3aae401a4116a23d3037aa1986"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.server.hash",
+        "bytes": 16,
+        "sha256": "9968259d3c555b010fc3a33874a19e3e209efb178cb19f63accd784875fcbe7d"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.trace",
+        "bytes": 247,
+        "sha256": "2778fb5ae57f93d5334a9eea4ff7c7f2a953449465390af9ad678f0b797f4dfe"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T17:45:25.495029+00:00",
+  "log_sha256": "9c16af5814d81f231da57cb611d2697da43f85163d746c1fb195fb9fb817a75a",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/FirstOrderCoordinateProjections.olean",
+      "bytes": 386776,
+      "sha256": "66a991a8784cb425c590048302fa035e85c05f11ca941927cc458fdb6279f46f"
+    }
+  ]
+}

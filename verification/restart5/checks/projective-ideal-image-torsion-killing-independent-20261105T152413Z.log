@@ -1,0 +1,19 @@
+import took 1.14s
+VasiuICM.projectiveIdealImage_kills_scalar_torsion.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (P : Type u_2) [inst_1 : AddCommGroup.{u_2} P]
+  [inst_2 : Module.{u_1, u_2} R P] [Module.Projective.{u_1, u_2} R P] (M : Type u_3) [inst_4 : AddCommGroup.{u_3} M]
+  [inst_5 : Module.{u_1, u_3} R M] (r : R) (I : Ideal.{u_1} R),
+  (∀ (a : R),
+      Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} r a) 0 →
+        ∀ (i : R), Membership.mem.{u_1, u_1} I i → Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} a i) 0) →
+    ∀ (f : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) P M),
+      LE.le.{u_3} (LinearMap.range.{u_1, u_1, u_2, u_3} f) (HSMul.hSMul.{u_1, u_3, u_3} I Top.top.{u_3}) →
+        ∀ (x : P), Eq.{u_2 + 1} (HSMul.hSMul.{u_1, u_2, u_2} r x) 0 → Eq.{u_3 + 1} (f x) 0
+'VasiuICM.projectiveIdealImage_kills_scalar_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 79.3ms
+	import 1.14s
+	initialization 30.8ms
+	interpretation 133ms
+	linting 0.503ms
+	parsing 0.113ms

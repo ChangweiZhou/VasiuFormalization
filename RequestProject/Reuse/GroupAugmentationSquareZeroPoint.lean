@@ -1,7 +1,7 @@
 import RequestProject.Reuse.AnthropicRelativeGroupLawSquareZero
 import Mathlib.RingTheory.Smooth.Kaehler
 
--- actual canonical quotient-point diagrams; no new thickening definition.
+-- UNCOMPILED: actual canonical quotient-point diagrams; no new thickening definition.
 noncomputable section
 open CategoryTheory AlgebraicGeometry NeronModelInfra
 namespace GoodReductionJacobian.RelativeGroupLaw

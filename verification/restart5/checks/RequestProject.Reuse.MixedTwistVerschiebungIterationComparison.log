@@ -1,0 +1,44 @@
+import took 1.62s
+VasiuICM.mixedTwistScalarExtensionPower_iterate.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) (S : Type u_2) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  (f : RingHom.{u_1, u_2} R S) (σ : RingHom.{u_1, u_1} R R) (τ : RingHom.{u_2, u_2} S S)
+  (hcomm : Eq.{max (u_1 + 1) (u_2 + 1)} (RingHom.comp.{u_1, u_1, u_2} f σ) (RingHom.comp.{u_1, u_2, u_2} τ f))
+  (P : Type u_3) [inst_2 : AddCommGroup.{u_3} P] [inst_3 : Module.{u_1, u_3} R P]
+  (VR :
+    LinearMap.{u_1, u_1, u_3, max u_3 u_1} (RingHom.id.{u_1} R) P
+      (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_3} R R σ P))
+  (VS :
+    LinearMap.{u_2, u_2, max u_3 u_2, max u_3 u_2} (RingHom.id.{u_2} S)
+      (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_3} R S f P)
+      (VasiuICM.ringHomTensorCarrier.{u_2, u_2, max u_3 u_2} S S τ
+        (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_3} R S f P))),
+  (∀ (x : P),
+      Eq.{max (u_3 + 1) (u_2 + 1)} (VS (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_3} R S f P 1 x))
+        ((VasiuICM.mixedTwistScalarExtension.{u_1, u_2, u_3} R S f σ τ hcomm P) (VR x))) →
+    ∀ (n : Nat) (x : P),
+      Eq.{max (u_3 + 1) (u_2 + 1)}
+        ((VasiuICM.mixedTwistScalarExtensionPower.{u_1, u_2, u_3} R S f σ τ hcomm P n)
+          ((VasiuICM.twistedVerschiebungIterate.{u_1, u_3} R σ P VR n) x))
+        ((VasiuICM.twistedVerschiebungIterate.{u_2, max u_3 u_2} S τ
+            (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_3} R S f P) VS n)
+          (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_3} R S f P 1 x))
+'VasiuICM.mixedTwistScalarExtensionPower_iterate' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 81ms
+	attribute application 0.0126ms
+	congr simp thm 0.974ms
+	elaboration 120ms
+	fix level params 0.454ms
+	import 1.62s
+	initialization 36.4ms
+	instantiate metavars 4.27ms
+	interpretation 184ms
+	let-to-have transformation 0.0333ms
+	linting 3.72ms
+	parsing 4.71ms
+	process pre-definitions 0.789ms
+	share common exprs 1.04ms
+	simp 5.47ms
+	tactic execution 130ms
+	type checking 16.2ms
+	typeclass inference 171ms

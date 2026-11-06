@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T17:36:58.724187+00:00",
+  "status": "checked-local; actual iterated test Frobenius p factor; post-publication cutoff",
+  "parent_milestone": 1900,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.WittCharPTestFrobeniusPFactor"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPTestFrobeniusPFactor.lean",
+      "original_sha256": "8c52b7e0befe8dae3d32bf88390cb4a3f65d5d19d0c5ba5a346d672d088ea6b7"
+    },
+    {
+      "path": "verification/restart5/M1901_ACTUAL_ITERATED_TEST_FROBENIUS_P_FACTOR_REVIEW.json",
+      "original_sha256": "d60fafb2da52e869b6adb2d5cbd95de98316822a37a8ce859fab39fb279afee1"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1901.md",
+      "original_sha256": "3b6507a7f44829591b87f0502f9cdb93ccb2a4c2d9832953a282831d3b6b2d68"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPTestFrobeniusPFactor.json",
+      "original_sha256": "4a3597c0883277241d0b2707a0c18a13a7ae54d9e4b7d0713ff9becb253fc649"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPTestFrobeniusPFactor.log",
+      "original_sha256": "ff7b941ed953df3e6d0119405eb238df41a577fb674ef1116389bf780640f4c9"
+    },
+    {
+      "path": "verification/restart5/checks/test-frobenius-p-factor-consumer-v2-20261105T173448Z.json",
+      "original_sha256": "c5ebdf913b88622ef14afd1abd048b418bfa746d7d2faf8cbdf55a819cfed66b"
+    },
+    {
+      "path": "verification/restart5/checks/test-frobenius-p-factor-consumer-v2-20261105T173448Z.log",
+      "original_sha256": "fc1cb91e356590eebb653e038fcf2fd6594e3853d9150d0cde67cebc7aa66cb9"
+    },
+    {
+      "path": "verification/restart5/checks/test-frobenius-p-factor-independent-20261105T173429Z.json",
+      "original_sha256": "53607c978c26ba3b144bfa3c71b9b71f6ab2d0d3c53cb086aa4ae1d887c62188"
+    },
+    {
+      "path": "verification/restart5/checks/test-frobenius-p-factor-independent-20261105T173429Z.log",
+      "original_sha256": "b43e5faf1ae5222a47b44775b494dd2b62ce37da6188d17837a62ab924b3939e"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPTestFrobeniusPFactorIndependent.lean",
+      "original_sha256": "d53c3cb4d5def973992332ccb4c44b2da208440d29ab0c3e62b688569b33d025"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPTestFrobeniusPFactorOriginalTypeConsumer.lean",
+      "original_sha256": "a214ddc58b4dd61d754f58730aff5801d7f6913e4a4fd90076d8fd4c9c69d14d"
+    }
+  ]
+}

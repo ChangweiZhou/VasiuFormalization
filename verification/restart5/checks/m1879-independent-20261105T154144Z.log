@@ -1,0 +1,36 @@
+import took 1.78s
+VasiuICM.wittCharPRestrictedFrobeniusWindow_optional_exists_ideal_range.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (X :
+    VasiuICM.WeakFrameWindow.{u_1, max u_1 u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn)),
+  VasiuICM.wittCharPOriginalRestrictedOptionalNilpotent.{u_1, u_2, max u_1 u_3} p A k ρ hρ n hn
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, max u_1 u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, max u_1 u_3} X) ⋯
+      (VasiuICM.WeakFrameWindow.divided.{u_1, max u_1 u_3} X) (VasiuICM.WeakFrameWindow.frobenius.{u_1, max u_1 u_3} X)
+      ⋯ ⋯ ⋯ →
+    ∃ m,
+      And (LT.lt.{0} 0 m)
+        (LE.le.{max u_1 u_3}
+          (LinearMap.range.{u_1, u_1, max u_1 u_3, max u_1 u_3}
+            (VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, max u_1 u_3}
+              (CategoryTheory.NatTrans.app.{max u_1 u_3, max u_1 u_3, max (u_1 + 1) (u_3 + 1), max (u_1 + 1) (u_3 + 1)}
+                (VasiuICM.wittCharPRestrictedFrobeniusWindowNatTransIterate.{u_1, u_2, u_3} p A k ρ hρ n hn m) X)))
+          (HSMul.hSMul.{u_1, max u_1 u_3, max u_1 u_3}
+            (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+            Top.top.{max u_1 u_3}))
+'VasiuICM.wittCharPRestrictedFrobeniusWindow_optional_exists_ideal_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 879ms
+cumulative profiling times:
+	elaboration 879ms
+	import 1.78s
+	initialization 34.8ms
+	interpretation 175ms
+	linting 0.51ms
+	parsing 0.119ms

@@ -2,7 +2,7 @@ import RequestProject.Reuse.GroupAugmentationCotangentTorsion
 import RequestProject.Crystalline.AnthropicRelativeGroupLawBridge
 import Mathlib.AlgebraicGeometry.Morphisms.UnderlyingMap
 
--- canonical global affine chart, with no supplied chart or augmentation.
+-- UNCOMPILED: canonical global affine chart, with no supplied chart or augmentation.
 noncomputable section
 open CategoryTheory AlgebraicGeometry NeronModelInfra
 namespace VasiuICM

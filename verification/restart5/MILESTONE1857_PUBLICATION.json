@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T14:13:15.997546+00:00",
+  "status": "checked-local; native tensor coefficient reduction; post-publication cutoff",
+  "parent_milestone": 1856,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.RingHomTensorCoefficientReduction"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/RingHomTensorCoefficientReduction.lean",
+      "original_sha256": "aabba5bd998ec9dc857a1f54f6333265fe2cbaa309274adfbc4484413e654305"
+    },
+    {
+      "path": "verification/restart5/M1857_NATIVE_TENSOR_COEFFICIENT_REDUCTION_REVIEW.json",
+      "original_sha256": "72b4e03dcd9c49c6bb13093fdbd66d5c9b19b71b5b093211fff618aa0ebd0112"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1857.md",
+      "original_sha256": "5ff6c2d50808583859030bfd2a29b122c9351bbc37d489cdf2424bccf66e6260"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomTensorCoefficientReduction.json",
+      "original_sha256": "be9a3e9858ca25bf426d3fe478c492d2edf1d20fa6abbd6d472d5e7cd29becb6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomTensorCoefficientReduction.log",
+      "original_sha256": "f177d41ac13b922b4b7f38877ac8e3c5d39b74c6b93ee183f97319b4d8ebb0ea"
+    },
+    {
+      "path": "verification/restart5/checks/coefficient-reduction-consumer-v2-20261105T141108Z.json",
+      "original_sha256": "2ce2f54f6bc7c685a14bbfa9c967d2f581114554e91cec15fd3735b1e16c3966"
+    },
+    {
+      "path": "verification/restart5/checks/coefficient-reduction-consumer-v2-20261105T141108Z.log",
+      "original_sha256": "7612b6dce415704ed230ae1d05e951f322ef509c835bcfffdbdeb844ef3de107"
+    },
+    {
+      "path": "verification/restart5/checks/coefficient-reduction-independent-20261105T141041Z.json",
+      "original_sha256": "35a5bc8990b7d84420a3ce6131e2275747719998ac776cda3f9aa593d4847cff"
+    },
+    {
+      "path": "verification/restart5/checks/coefficient-reduction-independent-20261105T141041Z.log",
+      "original_sha256": "ab2160a610e07ff2844768b8eb5e0f53ad3a9a8b27f2a1abc6d7083b809e974f"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomTensorCoefficientReductionIndependent.lean",
+      "original_sha256": "d8391afd84ba1087fa92e0a08d95e43f6b60ab59899b2c1275c36cd704197ccb"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomTensorCoefficientReductionOriginalTypeConsumer.lean",
+      "original_sha256": "8600c4d614c7157da1e3cc57236498663203d6e22d588961abca2172c781d627"
+    }
+  ]
+}

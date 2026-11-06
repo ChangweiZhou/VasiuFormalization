@@ -1,0 +1,12 @@
+import RequestProject.Reuse.RingHomTensorCoefficientReduction
+set_option pp.universes true
+#check @VasiuICM.ringHomTensorCoefficientReduction
+#print axioms VasiuICM.ringHomTensorCoefficientReduction
+#check @VasiuICM.ringHomTensorCoefficientReduction_tmul
+#print axioms VasiuICM.ringHomTensorCoefficientReduction_tmul
+#check @VasiuICM.ringHomTensorCoefficientReduction_surjective
+#print axioms VasiuICM.ringHomTensorCoefficientReduction_surjective
+#check @VasiuICM.ringHomTensorCoefficientReduction_kernel
+#print axioms VasiuICM.ringHomTensorCoefficientReduction_kernel
+#check @VasiuICM.ringHomTensorCoefficientReduction_mem_iff
+#print axioms VasiuICM.ringHomTensorCoefficientReduction_mem_iff

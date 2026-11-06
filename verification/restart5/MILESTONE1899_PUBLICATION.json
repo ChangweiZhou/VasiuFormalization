@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T17:32:49.066595+00:00",
+  "status": "checked-local; actual truncated test compatible lifts; post-publication cutoff",
+  "parent_milestone": 1898,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.WittCharPTruncatedPolynomialLifts"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPTruncatedPolynomialLifts.lean",
+      "original_sha256": "519979f5c7532aef1b006976fb848b64d7081b136428764fe0c098a65f6e3c09"
+    },
+    {
+      "path": "verification/restart5/M1899_ACTUAL_TRUNCATED_TEST_COMPATIBLE_LIFTS_REVIEW.json",
+      "original_sha256": "dd6d570c7eae2c06a63d80d0ecd74cd40dd72758fa83797bc61656b771625e23"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1899.md",
+      "original_sha256": "573fe244a509ce57d63922f38584ea7d5aafe77903dbd6c489e1f5efd5eaee55"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPTruncatedPolynomialLifts.json",
+      "original_sha256": "a862e54317745389f6da0c2fccae5fd9fc8e218c5443454d0f587c4706e77701"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPTruncatedPolynomialLifts.log",
+      "original_sha256": "720e04357911ccbd41c26d0de47337450cc2134a2a7795b8610702280c2421f0"
+    },
+    {
+      "path": "verification/restart5/checks/m1899-truncated-lifts-consumer-v1-20261105T172937Z.json",
+      "original_sha256": "111ff3db87b3f308aa57de2bef536bd40c0c3eda36619d3b5ef9e6fdf05faa1e"
+    },
+    {
+      "path": "verification/restart5/checks/m1899-truncated-lifts-consumer-v1-20261105T172937Z.log",
+      "original_sha256": "489896d21394722c44e36a304fa358349473038ccc9500004cf8f1dbc23cc36c"
+    },
+    {
+      "path": "verification/restart5/checks/m1899-truncated-lifts-independent-v1-20261105T172916Z.json",
+      "original_sha256": "00ac2ff182dc82febd6e5808f6cff9f083bb4b655d222fcdad1a2e13aa9f7e16"
+    },
+    {
+      "path": "verification/restart5/checks/m1899-truncated-lifts-independent-v1-20261105T172916Z.log",
+      "original_sha256": "0f759babb39ea9bea3a8b55d217afec2cd32b90750612a13c0190f1e46f27875"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPTruncatedPolynomialLiftsIndependent.lean",
+      "original_sha256": "6db43984eff64bcdb6afe56dca7bf44b5e49a9d9c361e17c17dfdd549d9a0afb"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPTruncatedPolynomialLiftsOriginalTypeConsumer.lean",
+      "original_sha256": "6d3ef367491039be575a30e0d6457b471980eb5eed477528d1a6c201d9612db7"
+    }
+  ]
+}

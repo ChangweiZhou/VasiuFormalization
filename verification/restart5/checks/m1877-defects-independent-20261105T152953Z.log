@@ -1,0 +1,60 @@
+import took 1.34s
+VasiuICM.weakFrameWindowFactor_frobenius.{u_1,
+  u_2} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (I : Ideal.{u_1} R) (σ : RingHom.{u_1, u_1} R R)
+  (δ : LinearMap.{u_1, u_1, u_1, u_1} σ (↥I) R) (r : R) (X Y Z : VasiuICM.WeakFrameWindow.{u_1, u_2} R I σ δ),
+  Eq.{u_1 + 1} (σ r) r →
+    ∀ (f : Quiver.Hom.{u_2, max (u_2 + 1) u_1} X Y) (b : Quiver.Hom.{u_2, max (u_2 + 1) u_1} Y Z)
+      (a :
+        LinearMap.{u_1, u_1, u_2, u_2} (RingHom.id.{u_1} R) (VasiuICM.WeakFrameWindow.carrier.{u_1, u_2} X)
+          (VasiuICM.WeakFrameWindow.carrier.{u_1, u_2} Y)),
+      Eq.{u_2 + 1} (HSMul.hSMul.{u_1, u_2, u_2} r LinearMap.id.{u_1, u_2} ∘ₗ a)
+          (VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} f) →
+        (∀ (y : VasiuICM.WeakFrameWindow.carrier.{u_1, u_2} Y),
+            Eq.{u_2 + 1} (HSMul.hSMul.{u_1, u_2, u_2} r y) 0 →
+              Eq.{u_2 + 1} ((VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} b) y) 0) →
+          ∀ (x : VasiuICM.WeakFrameWindow.carrier.{u_1, u_2} X),
+            Eq.{u_2 + 1}
+              ((VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} b)
+                (a ((VasiuICM.WeakFrameWindow.frobenius.{u_1, u_2} X) x)))
+              ((VasiuICM.WeakFrameWindow.frobenius.{u_1, u_2} Z)
+                ((VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} b) (a x)))
+'VasiuICM.weakFrameWindowFactor_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 116ms
+VasiuICM.weakFrameWindowFactor_divided.{u_1,
+  u_2} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (I : Ideal.{u_1} R) (σ : RingHom.{u_1, u_1} R R)
+  (δ : LinearMap.{u_1, u_1, u_1, u_1} σ (↥I) R) (r : R) (X Y Z T : VasiuICM.WeakFrameWindow.{u_1, u_2} R I σ δ),
+  Eq.{u_1 + 1} (σ r) r →
+    ∀ (f : Quiver.Hom.{u_2, max (u_2 + 1) u_1} X Y) (b : Quiver.Hom.{u_2, max (u_2 + 1) u_1} Y Z)
+      (c : Quiver.Hom.{u_2, max (u_2 + 1) u_1} Z T)
+      (a :
+        LinearMap.{u_1, u_1, u_2, u_2} (RingHom.id.{u_1} R) (VasiuICM.WeakFrameWindow.carrier.{u_1, u_2} X)
+          (VasiuICM.WeakFrameWindow.carrier.{u_1, u_2} Y)),
+      Eq.{u_2 + 1} (HSMul.hSMul.{u_1, u_2, u_2} r LinearMap.id.{u_1, u_2} ∘ₗ a)
+          (VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} f) →
+        ∀
+          (himage :
+            ∀ (y : VasiuICM.WeakFrameWindow.carrier.{u_1, u_2} Y),
+              Membership.mem.{u_2, u_2} (VasiuICM.WeakFrameWindow.hodge.{u_1, u_2} Z)
+                ((VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} b) y)),
+          (∀ (z : VasiuICM.WeakFrameWindow.carrier.{u_1, u_2} Z),
+              Eq.{u_2 + 1} (HSMul.hSMul.{u_1, u_2, u_2} r z) 0 →
+                Eq.{u_2 + 1} ((VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} c) z) 0) →
+            ∀ (q : ↥(VasiuICM.WeakFrameWindow.hodge.{u_1, u_2} X)),
+              Eq.{u_2 + 1}
+                ((VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} c)
+                  ((VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} b)
+                    (a ((VasiuICM.WeakFrameWindow.divided.{u_1, u_2} X) q))))
+                ((VasiuICM.WeakFrameWindow.divided.{u_1, u_2} T)
+                  (Subtype.mk.{u_2 + 1}
+                    ((VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} c)
+                      ((VasiuICM.WeakFrameWindowHom.toLinearMap.{u_1, u_2} b) (a ↑q)))
+                    ⋯))
+'VasiuICM.weakFrameWindowFactor_divided' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 114ms
+cumulative profiling times:
+	elaboration 232ms
+	import 1.34s
+	initialization 31.7ms
+	interpretation 158ms
+	linting 0.819ms
+	parsing 0.275ms

@@ -1,0 +1,111 @@
+interpretation of Batteries.Tactic.Alias.aliasExt took 101ms
+interpretation of Aesop.Frontend.Parser.priority_% took 119ms
+import took 15.6s
+typeclass inference of Semiring took 217ms
+typeclass inference of AddMonoidWithOne took 534ms
+typeclass inference of ExpChar took 125ms
+typeclass inference of Semiring took 253ms
+typeclass inference of AddZeroClass took 359ms
+typeclass inference of SMul took 983ms
+typeclass inference of Module took 226ms
+typeclass inference of CoeT took 184ms
+typeclass inference of Semiring took 102ms
+typeclass inference of AddCommMonoid took 129ms
+typeclass inference of CommRing took 149ms
+typeclass inference of Semiring took 303ms
+typeclass inference of Module took 163ms
+tactic execution of Lean.Parser.Tactic.refine took 530ms
+typeclass inference of Semiring took 116ms
+typeclass inference of Module took 298ms
+tactic execution of Lean.Parser.Tactic.refine took 402ms
+type checking took 2.11s
+elaboration took 1.91s
+typeclass inference of Semiring took 185ms
+typeclass inference of CommSemiring took 127ms
+typeclass inference of HPow took 232ms
+typeclass inference of CommRing took 127ms
+typeclass inference of Semiring took 496ms
+typeclass inference of CoeT took 103ms
+type checking took 274ms
+elaboration took 562ms
+VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_frobenius_relative.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (z :
+    ↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p
+        (Unitization.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X))
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X))))),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    ((VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn X d hd)
+      (VasiuICM.wittRestrictedIdealCharPFrobenius.{max u_3 u_1} p
+        (Unitization.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X))
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X)))
+        z))
+    (VasiuICM.wittRestrictedIdealCharPFrobenius.{max u_3 u_1} p (Unitization.{u_1, u_3} A X)
+      (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X))
+      ((VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn X d hd) z))
+'VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_frobenius_relative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 583ms
+VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_divided_relative.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotent.olean serialization took 147ms
+SplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (z :
+    ↥(VasiuICM.wittRestrictedIdeal.{max u_3 u_1} p
+        (Unitization.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X))
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X)))))
+  (h0 : Eq.{max (u_1 + 1) (u_3 + 1)} (WittVector.coeff.{max u_1 u_3} (↑z) 0) 0),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    ((VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn X d hd)
+      (VasiuICM.wittRestrictedIdealZeroHeadDivided.{max u_3 u_1} p
+        (Unitization.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X))
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuFrobeniusNilTest.Carrier.{u_1, u_3} A p X)))
+        z h0))
+    (VasiuICM.wittRestrictedIdealZeroHeadDivided.{max u_3 u_1} p (Unitization.{u_1, u_3} A X)
+      (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X))
+      ((VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn X d hd) z) ⋯)
+'VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_divided_relative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 511ms
+cumulative profiling times:
+	.olean serialization 147ms
+	attribute application 1.47ms
+	elaboration 3.67s
+	fix level params 1.17ms
+	import 15.6s
+	initialization 1.07s
+	instantiate metavars 0.474ms
+	interpretation 1.63s
+	let-to-have transformation 1.69ms
+	linting 10.9ms
+	parsing 19.6ms
+	process pre-definitions 41.4ms
+	share common exprs 2.58ms
+	tactic execution 1.12s
+	type checking 2.39s
+	typeclass inference 9.87s

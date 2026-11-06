@@ -1,0 +1,6 @@
+import RequestProject.Reuse.TwistedCoefficientOuterFlatten
+set_option pp.universes true
+#check @VasiuICM.twistedCoefficientOuterFlatten
+#print axioms VasiuICM.twistedCoefficientOuterFlatten
+#check @VasiuICM.twistedCoefficientOuterFlatten_tmul
+#print axioms VasiuICM.twistedCoefficientOuterFlatten_tmul

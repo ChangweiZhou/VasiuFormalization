@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPFrobeniusNilThetaDifferentialGenerators
+set_option pp.universes true
+#check @VasiuICM.wittCharPFrobeniusNilThetaDifferential_hodge_tmul
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaDifferential_hodge_tmul
+#check @VasiuICM.wittCharPFrobeniusNilThetaDifferential_zeroHead_tmul
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaDifferential_zeroHead_tmul

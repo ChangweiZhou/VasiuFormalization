@@ -1,7 +1,7 @@
 import RequestProject.Reuse.NativeTensorMorphismFunctorial
 import RequestProject.Reuse.NormalMorphismComposition
 
--- generic presentation split. Actual unique lifting is an explicit premise.
+-- UNCOMPILED generic presentation split. Actual unique lifting is an explicit premise.
 noncomputable section
 namespace VasiuICM
 universe uA uB uP1 uP2 uP3

@@ -2,7 +2,7 @@ import Mathlib.RingTheory.LocalRing.MaximalIdeal.Basic
 import Mathlib.RingTheory.Ideal.Operations
 import Mathlib.Data.Matrix.Mul
 
-/-! row-unit prerequisite, not a block decomposition or freeness theorem. -/
+/-! UNCOMPILED row-unit prerequisite, not a block decomposition or freeness theorem. -/
 namespace VasiuICM
 universe uA uI
 

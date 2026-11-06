@@ -1,0 +1,261 @@
+{
+  "review": "M1877 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T15:38:44.314568+00:00",
+  "verdict": "PASS for conditional generic window scalar-factor upgrade after two postmaps",
+  "method": "Read-only 5 full consumer/native type/universe/axiom and 6 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WeakFrameWindowFactorDefects": {
+      "declarations": {
+        "weakFrameWindowFactor_frobenius": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "weakFrameWindowFactor_divided": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WeakFrameWindowFactorDefects.lean": {
+          "sha256": "6663d429eef771fb4afd6437035a80f316ef20f6f709d033a215ebff74e1bfeb",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WeakFrameWindowFactorDefectsIndependent.lean": {
+          "sha256": "09acaeaae2dc7d0c085fd96a761397e55e483a126ecda4a5ecdba76636c025a6",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WeakFrameWindowFactorDefectsOriginalTypeConsumer.lean": {
+          "sha256": "57283e575070c064cd5998357468d829e08fd81e758bbd9a75e355ef2ecfa831",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WeakFrameWindowFactorDefects.json",
+          "sha256": "1956f52bcf6126c3f27f69b98db230756e6208be560c45e07950027585568e2b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WeakFrameWindowFactorDefects.log",
+              "sha256": "ae539144a579edfc5fe2a294b6be9c0913c55495fae9177e151b1f30d591d086",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WeakFrameWindowFactorDefects.lean",
+              "sha256": "6663d429eef771fb4afd6437035a80f316ef20f6f709d033a215ebff74e1bfeb",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WeakFrameWindowFactorDefects.olean",
+              "sha256": "3125e4f2f5db20ab9cd80e52eba7d4f4c29f3ac8e1566c78d5feb0e2a8094c65",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WeakFrameWindowCategory.olean",
+              "sha256": "c20d5da3048fb158ef11393a95bcd017f695505756285c21abe353e8be8b58d0",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1877-defects-independent-20261105T152953Z.json",
+          "sha256": "0a1dca733851fb375c9c80c0c003805eca945382dcc85d2563d7dc5607dbf7ed",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1877-defects-independent-20261105T152953Z.log",
+              "sha256": "f0edea53d5bcfaac74032ef6ab69ea46e61bdd3f910d55bce3d3748411bd8342",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WeakFrameWindowFactorDefectsIndependent.lean",
+              "sha256": "09acaeaae2dc7d0c085fd96a761397e55e483a126ecda4a5ecdba76636c025a6",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1877-defects-consumer-20261105T152955Z.json",
+          "sha256": "f6ea2766c46f5b4b9c69c9dd5438fe6a4aefe5ede96ce70ee6f390aeee9c9f5d",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1877-defects-consumer-20261105T152955Z.log",
+              "sha256": "56ced5b5716732291c0b6c8ff317e0f45121bd1cdd97f9666b7bed0c284396de",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WeakFrameWindowFactorDefectsOriginalTypeConsumer.lean",
+              "sha256": "57283e575070c064cd5998357468d829e08fd81e758bbd9a75e355ef2ecfa831",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true,
+      "diagnostics": {
+        "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WeakFrameWindowFactorDefects.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1877-defects-independent-20261105T152953Z.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1877-defects-consumer-20261105T152955Z.log": []
+      }
+    },
+    "WeakFrameWindowFactorUpgrade": {
+      "declarations": {
+        "weakFrameWindowFactorUpgrade": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "weakFrameWindowFactorUpgrade_linear": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "weakFrameWindowFactorUpgrade_scalar_factor": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WeakFrameWindowFactorUpgrade.lean": {
+          "sha256": "8a5d4928db56285a402744c3e80e3f5bf0e6b0b8e4bb203444ed10fa1e000272",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WeakFrameWindowFactorUpgradeIndependent.lean": {
+          "sha256": "def256f96c7c6a0f6171e423e5ea4dfe70cb9f273e27df6c25c179b5a4bfd55f",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WeakFrameWindowFactorUpgradeOriginalTypeConsumer.lean": {
+          "sha256": "d61036278c4c09075db7cab8f39890c32888a728c6da7847fa7f72d9807fe16f",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WeakFrameWindowFactorUpgrade.json",
+          "sha256": "0936f94345e375ccbf6a2f64d2fe0c9c3531b8f4ba564f933b148cf3ec03a15e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WeakFrameWindowFactorUpgrade.log",
+              "sha256": "65b5e772545af5f6e137eb92ec6257a2c1d9bcdaa0f2c7582275cca2b6c23080",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WeakFrameWindowFactorUpgrade.lean",
+              "sha256": "8a5d4928db56285a402744c3e80e3f5bf0e6b0b8e4bb203444ed10fa1e000272",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WeakFrameWindowFactorUpgrade.olean",
+              "sha256": "ee06392e0a7a5d90f2525d0c98e886256d4c808c004dfe21c989edef1e63a7a0",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WeakFrameWindowFactorDefects.olean",
+              "sha256": "3125e4f2f5db20ab9cd80e52eba7d4f4c29f3ac8e1566c78d5feb0e2a8094c65",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1877-upgrade-independent-20261105T153027Z.json",
+          "sha256": "62dd45bf0acee1ba3fd243184029af8ddc01ee6ac9bbc585635da9173d9ef60d",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1877-upgrade-independent-20261105T153027Z.log",
+              "sha256": "9d7f6cb3d98a900168e63c3c94862858bf0f4f33e87cf10fa65f49356adede91",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WeakFrameWindowFactorUpgradeIndependent.lean",
+              "sha256": "def256f96c7c6a0f6171e423e5ea4dfe70cb9f273e27df6c25c179b5a4bfd55f",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1877-upgrade-consumer-20261105T153029Z.json",
+          "sha256": "0c2fd4796a1809f0d4bba46b8aa037b52e2f25e0a2180f41f8ba234d478e0c74",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1877-upgrade-consumer-20261105T153029Z.log",
+              "sha256": "7632c97741f4a2c0ec2782520436a1b84bef90f1b6d76161fd2f9eb97ced16ec",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WeakFrameWindowFactorUpgradeOriginalTypeConsumer.lean",
+              "sha256": "d61036278c4c09075db7cab8f39890c32888a728c6da7847fa7f72d9807fe16f",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true,
+      "diagnostics": {
+        "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WeakFrameWindowFactorUpgrade.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1877-upgrade-independent-20261105T153027Z.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1877-upgrade-consumer-20261105T153029Z.log": []
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "context": "Arbitrary commutative R, ideal I, endomorphism sigma and semilinear delta, scalar r, actual WeakFrameWindows in common carrier universe. No extra frame equations used to form category.",
+    "frobenius_defect": "Assume sigma(r)=r, actual f:X\u2192Y and b:Y\u2192Z, linear a with r*a=f, and b kills r-torsion in Y. The defect a(F_X x)-F_Y(a x) is r-torsion by f covariance and sigma(r)=r; b kills it, then b covariance yields F compatibility of b a. No Hodge-image or c premise for this theorem.",
+    "divided_defect": "Assume actual f,b,c, r*a=f, sigma(r)=r, whole image b(Y) contained in Z.hodge and c kills r-torsion in Z. This creates qd=b(aq) in Z.hodge. Using f\u226bb divided compatibility shows b(aDq)-D_Z(qd) is r-torsion; c kills it and c divided compatibility gives final D square. No hb needed in this theorem.",
+    "upgrade": "With both hb and hc, and explicit whole-image Hodge hypothesis, c.comp b.comp a is bundled as an actual Hom X\u2192T. Hodge field uses b whole-image and c preservation; F field uses first defect and c covariance; D field second defect. Underlying linear map is literal by rfl.",
+    "scalar_factor": "The upgraded Hom satisfies (r\u2022id_T).comp underlying=(f\u226bb\u226bc).toLinearMap, proved by linearity and original hfactor without scalar cancellation.",
+    "consumer_coverage": "All five literal signatures; upgrade full Hom reconstruction, rfl literal constructor body, underlying linear map, scalar factor and individual Hodge/F/D fields. Two universes for every declaration.",
+    "scope_limits": [
+      "Postmap Hodge/torsion conditions are explicit, not derived for Witt iterates here",
+      "No claim original a is a Hom",
+      "No actual p-factor window specialization",
+      "No scalar regularity/cancellation",
+      "No automatic nilpotence",
+      "No healthiness/integral-model extension conclusion"
+    ],
+    "diagnostics": "All final six logs clean; source/proofs unchanged and no compiler invoked."
+  },
+  "publication": "Private beyond M1834 cutoff."
+}

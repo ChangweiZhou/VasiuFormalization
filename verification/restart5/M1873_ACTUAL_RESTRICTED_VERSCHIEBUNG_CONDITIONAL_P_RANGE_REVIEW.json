@@ -1,0 +1,252 @@
+{
+  "review": "M1873 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T15:18:09.078778+00:00",
+  "verdict": "PASS for actual restricted Frobenius ideal containment and conditional positive p-range",
+  "method": "Read-only 3 full consumer/native type/universe/axiom and 6 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPRestrictedFrobeniusIdealP": {
+      "declarations": {
+        "wittCharPRestrictedConstantKernel_le_comap_frobenius_p": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusIdealP.lean": {
+          "sha256": "62d30d6f3f44b9390c50852311d95a6473744a93249088acf19e9ac65bf57b28",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusIdealPIndependent.lean": {
+          "sha256": "f239673ee0f8f876e37c5ffa5c86f3c6a457fda215e92ce2469ede91be33ffdd",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusIdealPOriginalTypeConsumer.lean": {
+          "sha256": "deb6ff17076d0d5c6a70c94856d97c2a5c6107350fab96186e56288520de909d",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusIdealP.json",
+          "sha256": "07891db4fdde125d5d4a978239665cdb99e7455be2c6c9ddca85a8a657b9b79b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusIdealP.log",
+              "sha256": "5e9978d1166852ba6bb8a1e243946ea80fcd5d21d9928d3fad9d0fd1170652c0",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusIdealP.lean",
+              "sha256": "62d30d6f3f44b9390c50852311d95a6473744a93249088acf19e9ac65bf57b28",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusIdealP.olean",
+              "sha256": "a8dbcedab838637b3c3f1dfccbed7444079e79832a6344286ba9a4c29369cacf",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedDividedFrobenius.olean",
+              "sha256": "428371c0761416daec627bb4cb03fabae86f929904cb52735b95d93144448980",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1873-ideal-independent-20261105T151619Z.json",
+          "sha256": "d19c0bc1e9e8fe6058af7fc8eb09e6db2ce6ed0df2e054a5678e1414830f00f9",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1873-ideal-independent-20261105T151619Z.log",
+              "sha256": "7dc5f307d906ebb10df3a4e8bb04e016c8d22c057ee72bf586d4d2b506629525",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusIdealPIndependent.lean",
+              "sha256": "f239673ee0f8f876e37c5ffa5c86f3c6a457fda215e92ce2469ede91be33ffdd",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1873-ideal-consumer-20261105T151621Z.json",
+          "sha256": "e0b6c05b30a0c49e5c31c23b2ad8db59597702465ddde000167d0a12b70896b1",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1873-ideal-consumer-20261105T151621Z.log",
+              "sha256": "656af2bd9dd5ef2be21a879b4220fefaab8b9f78b1a6c42eb684be106e98d918",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusIdealPOriginalTypeConsumer.lean",
+              "sha256": "deb6ff17076d0d5c6a70c94856d97c2a5c6107350fab96186e56288520de909d",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_and_include_list_identical": true,
+      "diagnostics": {
+        "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusIdealP.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1873-ideal-independent-20261105T151619Z.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1873-ideal-consumer-20261105T151621Z.log": []
+      }
+    },
+    "WittCharPOriginalRestrictedVerschiebungPRange": {
+      "declarations": {
+        "wittCharPOriginalRestrictedVerschiebungIterate_range_p_succ": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalRestrictedOptionalNilpotent_exists_p_range": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedVerschiebungPRange.lean": {
+          "sha256": "3f774efb6df9bf7d78e74dc710d9584c2d68e38234dc1207c0a3174978cc9585",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedVerschiebungPRangeIndependent.lean": {
+          "sha256": "68b730dd0c28dee17b062f9fe14150ef10467f316f014ee3231c8f7b5d000109",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedVerschiebungPRangeOriginalTypeConsumer.lean": {
+          "sha256": "b79a6be67008cb6bc9ee42b5f3cc76175bb6a00d87d55f2c2396e00b2c885268",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalRestrictedVerschiebungPRange.json",
+          "sha256": "529b62b7d49ed0729b58e1844aa5694063af236e88cd67bc0f464e85482f642a",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalRestrictedVerschiebungPRange.log",
+              "sha256": "f3068c4cda382096e80c17782c440f619c2d0afbb528bff0bde55ea7223ef906",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedVerschiebungPRange.lean",
+              "sha256": "3f774efb6df9bf7d78e74dc710d9584c2d68e38234dc1207c0a3174978cc9585",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedVerschiebungPRange.olean",
+              "sha256": "36a6b48acb665a9ad440991234f3362dcca7c4b0896d949e2f2c0a4150bdee54",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusIdealP.olean",
+              "sha256": "a8dbcedab838637b3c3f1dfccbed7444079e79832a6344286ba9a4c29369cacf",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedOptionalNilpotence.olean",
+              "sha256": "01d07b443d50864d2634d41b954e3b49e7c23168b99d30cb2bcbde33c4fa4f0a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungRangeIdealStep.olean",
+              "sha256": "fc5921b775e4dd2e248e20f33c9a2592523889e9d817c17a419832270b38aabf",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1873-prange-independent-20261105T151646Z.json",
+          "sha256": "e45236a4857e10853721409967db94a2b1271b347b53eb1971c82d2ccee0c5c1",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1873-prange-independent-20261105T151646Z.log",
+              "sha256": "d481945411db667898c6e0dd93139e857c57b78098f58ccf5f73d227c6a76f2c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedVerschiebungPRangeIndependent.lean",
+              "sha256": "68b730dd0c28dee17b062f9fe14150ef10467f316f014ee3231c8f7b5d000109",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1873-prange-consumer-20261105T151650Z.json",
+          "sha256": "55f8d134d97011972f254fc52c490ea2788304b76e2c465c05632901ef9f117b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1873-prange-consumer-20261105T151650Z.log",
+              "sha256": "5b53a72e818f47946cae0a32b31cae853053417b9bc51227c8611f5fdb730647",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedVerschiebungPRangeOriginalTypeConsumer.lean",
+              "sha256": "b79a6be67008cb6bc9ee42b5f3cc76175bb6a00d87d55f2c2396e00b2c885268",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_and_include_list_identical": true,
+      "diagnostics": {
+        "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalRestrictedVerschiebungPRange.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1873-prange-independent-20261105T151646Z.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1873-prange-consumer-20261105T151650Z.log": []
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "ideal_containment": "Actual restricted I=ker constantCoeff satisfies I\u2264comap(sigma,span{p}); proof rewrites sigma(z)=p*dividedFrobenius(z) for z\u2208I then principal ideal multiplication. This is containment in (p), not vanishing or p cancellation.",
+    "successor_range": "Under original finite/projective weak-window setup, quotient projectivity, hact/hD and an explicit supplied range(V_j)\u2264I\u2022top, generic conditional donor M1871 plus derived actual ideal containment gives range(V_(j+1))\u2264(p)\u2022top.",
+    "optional_implication": "Explicit original restricted optional nilpotence premise is converted by accepted constant-kernel criterion to some j with I-range; choose j+1 and Nat.succ_pos to obtain positive-index p-range. Neither nilpotence nor a numerical bound j=n is asserted.",
+    "native_scope": "Actual unchanged restricted canonical V iteration; full exported native quotient action and sigma/power tensor add-group and outer target-module lets match consumers. Coefficient theorem has two universes; range theorems three with independent source-module universe.",
+    "exclusions": [
+      "automatic optional nilpotence",
+      "p regularity or cancellation",
+      "linear p-factorization",
+      "window-morphism p-factorization",
+      "integral-model extension or healthiness conclusion"
+    ],
+    "diagnostics": "All final six logs clean; no failed candidates reported."
+  },
+  "publication": "Private beyond M1834 cutoff."
+}

@@ -1,0 +1,250 @@
+{
+  "review": "M1871 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T15:13:26.555547+00:00",
+  "verdict": "PASS for conditional generic twisted Verschiebung successor ideal-range bound",
+  "method": "Read-only 2 full consumer/native type/universe/axiom and 6 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "RingHomTensorIdealTransport": {
+      "declarations": {
+        "ringHomTensorTmul_mem_ideal_of_mem": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/RingHomTensorIdealTransport.lean": {
+          "sha256": "da9c2d6c349e4ff5fb1cabe82d212110d787d3051f753954c0e15df337d2816e",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/RingHomTensorIdealTransportIndependent.lean": {
+          "sha256": "b135a73204ae6409cb63b704565187d5de4aebfe3251cba2e95567c854408c05",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/RingHomTensorIdealTransportOriginalTypeConsumer.lean": {
+          "sha256": "97a6129121592f80c6536e073205ac9a01e049875a4cf7ba2cbac091566a78ab",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RingHomTensorIdealTransport.json",
+          "sha256": "e4c8727cae316b4ca170cd737848c5f105a5e5ce323bc707187ad6a341c19497",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RingHomTensorIdealTransport.log",
+              "sha256": "06ea39e4047ed16afedd1c7beb36b2883136bb911f5a70e55e69a5b5f9d87299",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/RingHomTensorIdealTransport.lean",
+              "sha256": "da9c2d6c349e4ff5fb1cabe82d212110d787d3051f753954c0e15df337d2816e",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorIdealTransport.olean",
+              "sha256": "93388efc5b2d436350379019eb82d0de057c75ffaf459b85195bcfab297388c8",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomScalarExtensionData.olean",
+              "sha256": "89edb79ba9a776b067a51dffa853587014a5c63c304b8e8c16acedbdc6bf8595",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TensorIdealRange.olean",
+              "sha256": "068cb17ee4d161d62c1d35f0e5899da590c9bdc43a6f128da8a3d596db6aad91",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1871-transport-independent-20261105T151052Z.json",
+          "sha256": "d0fe15ee08afe529844e38153fd2f3a626958a46be871415e6d9c34cb3a65bda",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1871-transport-independent-20261105T151052Z.log",
+              "sha256": "a54845444814d8ea59a42ef15b6023788be83654102f7e8646eab29d295c668c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/RingHomTensorIdealTransportIndependent.lean",
+              "sha256": "b135a73204ae6409cb63b704565187d5de4aebfe3251cba2e95567c854408c05",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1871-transport-consumer-20261105T151054Z.json",
+          "sha256": "ef936f434a5a05e5f1ceddbcb6b62273f9fe7426610c18bbfecd73d384abd7f2",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1871-transport-consumer-20261105T151054Z.log",
+              "sha256": "7a89e545c9c0540dc98d80ee2cf3ccbdbe60f5b0140743c195a61aaf1d33e688",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/RingHomTensorIdealTransportOriginalTypeConsumer.lean",
+              "sha256": "97a6129121592f80c6536e073205ac9a01e049875a4cf7ba2cbac091566a78ab",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_and_hIJ_include_identical": true,
+      "diagnostics": {
+        "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.RingHomTensorIdealTransport.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1871-transport-independent-20261105T151052Z.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1871-transport-consumer-20261105T151054Z.log": []
+      }
+    },
+    "TwistedVerschiebungRangeIdealStep": {
+      "declarations": {
+        "twistedVerschiebungIterate_range_ideal_succ": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/TwistedVerschiebungRangeIdealStep.lean": {
+          "sha256": "9083580515dad266a5912209145c7804c46c14518739451663df42f4b25c266c",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/TwistedVerschiebungRangeIdealStepIndependent.lean": {
+          "sha256": "35e3e07877af70ebff7729f7eebcb24652cd6620c62b93fe409868e0b81d0a05",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/TwistedVerschiebungRangeIdealStepOriginalTypeConsumer.lean": {
+          "sha256": "3f73c6b370dd7d3cbb999ebd2e4a4b1c1d7d61b733d86b44861316ea5410960e",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TwistedVerschiebungRangeIdealStep.json",
+          "sha256": "cde74a117482f526fb7fc21459ac6d6a11bc3a5e1bcd6769e23cb8bf0e479c78",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TwistedVerschiebungRangeIdealStep.log",
+              "sha256": "9e8d699259a4d089002c17ec5da91f0cafe4dc17792602c2612e558d1d3e3173",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TwistedVerschiebungRangeIdealStep.lean",
+              "sha256": "9083580515dad266a5912209145c7804c46c14518739451663df42f4b25c266c",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungRangeIdealStep.olean",
+              "sha256": "fc5921b775e4dd2e248e20f33c9a2592523889e9d817c17a419832270b38aabf",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/RingHomTensorIdealTransport.olean",
+              "sha256": "93388efc5b2d436350379019eb82d0de057c75ffaf459b85195bcfab297388c8",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungOppositeRecurrence.olean",
+              "sha256": "c07cca98e091579ea783d32463f02c3a2bd0a7d84c9c77337d688438a2c88aa0",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1871-step-independent-20261105T151120Z.json",
+          "sha256": "426047974bbe80d90357b3aa10988ea4104e6164678e1a951c7fc5e960d4fe09",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1871-step-independent-20261105T151120Z.log",
+              "sha256": "99bfa623e7ad71845eac930646fa5bbb80b941f33951e38d64b89383c514805d",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TwistedVerschiebungRangeIdealStepIndependent.lean",
+              "sha256": "35e3e07877af70ebff7729f7eebcb24652cd6620c62b93fe409868e0b81d0a05",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1871-step-consumer-20261105T151121Z.json",
+          "sha256": "cd3e35f755ddb55c3a052c9b236e02f3a283288bcfc58abe6cdd89ce2d815e6c",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1871-step-consumer-20261105T151121Z.log",
+              "sha256": "5fb281c48a50880d6a7ebd5c6065d8107a6eeb25f30bc5b03379923f7781724d",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/TwistedVerschiebungRangeIdealStepOriginalTypeConsumer.lean",
+              "sha256": "3f73c6b370dd7d3cbb999ebd2e4a4b1c1d7d61b733d86b44861316ea5410960e",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_and_hIJ_include_identical": true,
+      "diagnostics": {
+        "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TwistedVerschiebungRangeIdealStep.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1871-step-independent-20261105T151120Z.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1871-step-consumer-20261105T151121Z.log": []
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "transport": "Arbitrary commutative R,S, f:R\u2192S, arbitrary additive R-module P and ideals I,J. Explicit hIJ:I\u2264comap(f,J) and hu:u\u2208I\u2022top imply a tensor u\u2208J\u2022top for every a:S. Proof uses ideal-smul induction, native tensor balancing and outer S-action readback, not flatness.",
+    "successor": "Arbitrary commutative R, sigma, P, linear V:P\u2192R tensor_sigma P and index n. Explicit hIJ:I\u2264comap(sigma,J) AND supplied range(iterate_n)\u2264I\u2022top imply range(iterate_(n+1))\u2264J\u2022top.",
+    "proof": "Tensor induction shows tensor_sigma(iterate_n) lands in J\u2022top by the transport donor and supplied range hypothesis. Derived opposite recurrence evaluates this on Vx, then R-linearity of actual outerFlatten preserves J\u2022top by smul induction.",
+    "native_actions": "All source/target and intermediate sigma/power/composite tensor actions explicitly retained in source and full consumers. Three universes for transport, two for successor.",
+    "scope_limits": [
+      "No automatic initial range bound",
+      "No automatic ideal containment hIJ",
+      "No Witt specialization",
+      "No optional nilpotence assertion",
+      "No injectivity, flatness or projectivity",
+      "No integral-model healthiness conclusion"
+    ],
+    "diagnostics": "Final six named/probe/consumer logs warning/error-free; initial missing-include source preserved. Final both exports explicitly include hIJ."
+  },
+  "preserved_failures": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/RingHomTensorIdealTransportFailedMissingInclude.lean",
+      "sha256": "411364e4c690a6d6d00238bc4bafe5ce00e2ea6fc88c77bb651342cb43e4dc5c"
+    }
+  ],
+  "publication": "Private beyond M1834 cutoff."
+}

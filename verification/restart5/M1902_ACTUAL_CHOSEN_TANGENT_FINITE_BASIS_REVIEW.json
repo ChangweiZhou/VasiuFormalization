@@ -1,0 +1,319 @@
+{
+  "review": "M1902 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T17:40:24.559521+00:00",
+  "verdict": "PASS for finite basis existence on the existing actual chosen base tangent Module",
+  "packet": {
+    "path": "recovery-20261031-runtime5/purity-source-plan/M1902_NATIVE_CHOSEN_TANGENT_FINITE_BASIS_CHECKED_PACKET.json",
+    "sha256": "90883d14335a28a5af1f518a7dc85f7ec0b3c1a003e6c612a534a9f5dff08440"
+  },
+  "exact_native_statement_and_entire_variable_context_match_first_consumer": true,
+  "files": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPModuleChosenTangentFiniteBasis.lean",
+      "sha256": "51748a4d2fa3ab3eddeae9db97c91906bcbb3f7330989944f1b18df909101091"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCharPModuleChosenTangentFiniteBasis.lean",
+      "sha256": "51748a4d2fa3ab3eddeae9db97c91906bcbb3f7330989944f1b18df909101091"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCharPModuleChosenTangentFiniteBasisIndependent.lean",
+      "sha256": "9bead04134eae4c4accbcf14ce6d9930ea44fb87924ef09bc139dea6ef724a68"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCharPModuleChosenTangentFiniteBasisOriginalTypeConsumer.lean",
+      "sha256": "4790c778d8ff41aac8589436ee07ad500b6d62f56f5d9deb471b9513e07c17f3"
+    }
+  ],
+  "chains": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPModuleChosenTangentFiniteBasis.json",
+      "receipt_sha256": "52089e980b2ad0d630d501f6de13dac344cb5f88a9e37cc880b3fc92ff4264e8",
+      "source_sha256": "51748a4d2fa3ab3eddeae9db97c91906bcbb3f7330989944f1b18df909101091",
+      "log_sha256": "005fccb6dbc902c5f8de98b5ee2707d82f1a1e48452dfd979a109751850ac81d",
+      "exit_code": 0,
+      "artifact_dependency_checks": [
+        {
+          "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPModuleChosenTangentFiniteBasis.olean",
+          "sha256": "0717ea1f5640f584d28821c09baf83c3badbe051dfe9f348ffd5cfe1db71404e",
+          "bytes": 275248
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPModuleChosenTangentLinear.olean",
+          "sha256": "dc666cb79ee19138ea9645ed8abfee23d6ead1d8bc59539cf029df3633f8fc10",
+          "bytes": 1117048
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedLocalRing.olean",
+          "sha256": "82ed3e65c773ce43a35389988bfb10272419c7350e2db5f601fc77d7bd2a6b50",
+          "bytes": 412224
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.ilean",
+          "sha256": "786017a01b6a7bf9d1d7b0543fbd49f46682e7c70ee880c8c1c7853784010be3",
+          "bytes": 70828
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.ilean.hash",
+          "sha256": "1b53799601a1ba7e44fc075493438522ee5f243a8d13f3b2478576ce0ae76a76",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.ir",
+          "sha256": "e094d82574f0e9b845b9af725ae4c6a0da22be6434133728fdda3d8ce7990fd2",
+          "bytes": 2312
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.ir.hash",
+          "sha256": "d3ecd4d06efd13f55d43c23c99a1d01ba3048ad960f5b872d4648c9f853e0af7",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.olean",
+          "sha256": "57776592c2ed36a6a2626ea50f8a9f2533bddd0bcf74ccc3d16d3cb706764eca",
+          "bytes": 419864
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.olean.hash",
+          "sha256": "47831aa448c0ccb9b5dc4b3a53cb4287b929c2b9d488e970fd6c7b1e03975d35",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.olean.private",
+          "sha256": "19598a0b71f173264151b35cd56881a8ad744779761b15b831476a7ebd37d5d1",
+          "bytes": 1644992
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.olean.private.hash",
+          "sha256": "d7791c3253fb8c1172f21b523798e1db4333a26c621be880d772f8b7c78cd4af",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.olean.server",
+          "sha256": "6377e9b71cdd1e6633e34932724a3ad1db98acd48929586fdc582a4d47b31d13",
+          "bytes": 26928
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.olean.server.hash",
+          "sha256": "63624679d14cffa0e7a548b51b9b88930c3f9aabfc8e7413436b3a42c58b926b",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Flat/Basic.trace",
+          "sha256": "e30b1826088ce78e374ee8ef5cb4b15e62cb87d6313a4ce322b18318fdbdd7d3",
+          "bytes": 247
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.ilean",
+          "sha256": "6a9c049b327165144560c1c5a180e9cb5ad935792c3acddd40e1318f6a941996",
+          "bytes": 69138
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.ilean.hash",
+          "sha256": "ab6483c672fbfda236a856f7c26d99c9ce6eb42951f09fe211664781dac82670",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.ir",
+          "sha256": "22391187c68e869ed149d58d9baea060cba67d5b667e14733fcd5ec440e0c89e",
+          "bytes": 33688
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.ir.hash",
+          "sha256": "722dc8ab8f0f70b8f1f16e2a5fdb7dbf0e8023165e1efc225893beb372dc224e",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.olean",
+          "sha256": "7ccd6fdd12b61a1c3a77f8bd88945a13464fb9ab8f69a418b812bd58a79e6397",
+          "bytes": 250464
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.olean.hash",
+          "sha256": "d1b1310c3e782306d62a51021c8670c8f9f481c0c004d86e102fd69606ab7ad9",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.olean.private",
+          "sha256": "c7de7e9e612f9305b00c56f573e16e123620069a44e57993d0f71fdcc34ff62b",
+          "bytes": 2359688
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.olean.private.hash",
+          "sha256": "f07a07f7afe92677bdf44cb0225cd3f17232b3b5890d62fce67653e727562073",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.olean.server",
+          "sha256": "0992b853cb9ee5ba41a3879141714becf6dd1a257f914913027abfb96f66667b",
+          "bytes": 9976
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.olean.server.hash",
+          "sha256": "271d75434d735ab066618862ec737c5f2843cdacb55f4c80f930308c87925e1d",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/LocalRing/Module.trace",
+          "sha256": "d6a7f9392d3da3e4bf8401471a37ba95697c78385935c1ddc324c84b252a423e",
+          "bytes": 247
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.ilean",
+          "sha256": "a8d0e1e2124c54c61bdf98e7f7bce080b0fb58e8bce28b3e6f110648b969e4d3",
+          "bytes": 40697
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.ilean.hash",
+          "sha256": "edab38220e4ce264fe295ee66775bb952fa2ba761acb7c744dbdcd5f6175b532",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.ir",
+          "sha256": "36379a61d74cbecd91f8767ac1077c0f46a03c2bfc3a2d5a825464e5dd9d7f21",
+          "bytes": 1760
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.ir.hash",
+          "sha256": "5b503081d2116ff42061d5fc49fd17328e1173d5eb8de61bd57cdc0a044306d7",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.olean",
+          "sha256": "0d457701693752acbd6616488a18558e2af9caac211146a9c582846124c0ce2e",
+          "bytes": 218112
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.olean.hash",
+          "sha256": "65e655614d8bc567237289c1adeb87178e4a485c8943da3d82ecc279a594a034",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.olean.private",
+          "sha256": "e3b33e56973764a48b7667f77d6faadd5a0e9efd835fdf1024236819b70af0c5",
+          "bytes": 317952
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.olean.private.hash",
+          "sha256": "58275bab5a9522dd50086f7095a9e8bf65cc0a92be8db8b24fcbe578cccc17fb",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.olean.server",
+          "sha256": "6388efb4e482707047be8d0a96825e5bb6e8418654f51ac8dfdcf7a9467412e8",
+          "bytes": 13696
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.olean.server.hash",
+          "sha256": "5b57ed01ae21e21460e2272ecb05b2a6b474e6893e7a3d421247f561be61411b",
+          "bytes": 16
+        },
+        {
+          "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/LinearAlgebra/Dimension/Free.trace",
+          "sha256": "c6fab5fbddcbdf65175f69334a487239d67c2a93d12862bf614bea0f2cb10e95",
+          "bytes": 247
+        }
+      ],
+      "axioms": {
+        "VasiuICM.wittCharPModuleChosenTangentAtBase_exists_finBasis": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1902-tangent-basis-consumer-v2-20261105T173656Z.json",
+      "receipt_sha256": "0668904401e7c4151a2e9a9d1c081737762bdb63832b0f25321b9ee02a9e3279",
+      "source_sha256": "4790c778d8ff41aac8589436ee07ad500b6d62f56f5d9deb471b9513e07c17f3",
+      "log_sha256": "5f197461fe37aa4692822da699ece623641db9aa425c9724bf742660a41e380e",
+      "exit_code": 0,
+      "artifact_dependency_checks": [],
+      "axioms": {}
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1902-tangent-basis-independent-v1-20261105T173615Z.json",
+      "receipt_sha256": "105c136778809e04379a7e110ae78c9c89d3375e5bc9c1bde8acdf567cee6d1b",
+      "source_sha256": "9bead04134eae4c4accbcf14ce6d9930ea44fb87924ef09bc139dea6ef724a68",
+      "log_sha256": "34ffa58842d1b70f0d1cec6df98f46247cf52d48f3d23e7ce7248aad55b5f0ba",
+      "exit_code": 0,
+      "artifact_dependency_checks": [],
+      "axioms": {
+        "VasiuICM.wittCharPModuleChosenTangentAtBase_exists_finBasis": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1902-tangent-basis-source-v1-20261105T173540Z.json",
+      "receipt_sha256": "a985c1464ea2f7cbd9edea48f0abe39790d3aecd90e390f3923b67a4e91b5791",
+      "source_sha256": "51748a4d2fa3ab3eddeae9db97c91906bcbb3f7330989944f1b18df909101091",
+      "log_sha256": "a7281235e4c174e0a1b80484b62a467410f0a3a5fb56554c176c8329e17d2f91",
+      "exit_code": 0,
+      "artifact_dependency_checks": [],
+      "axioms": {
+        "VasiuICM.wittCharPModuleChosenTangentAtBase_exists_finBasis": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  ],
+  "history": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1902-tangent-basis-consumer-v1-20261105T173626Z.json",
+      "sha256": "ee691a32296f705e1a1bab3afbf7f6f62e51af748bac6bbe6dbe5659a5c22591",
+      "exit_code": 1,
+      "log_sha256": "b4c5bbaa7a8fca08d540fe3079dd4379a14b03972541a1b46688bc2659f88fc5"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1902-history/consumer-v1-failed/WittCharPModuleChosenTangentFiniteBasisOriginalTypeConsumer.lean",
+      "sha256": "f8d1dd42bf94e14487842a88e176809011bba551c9308c8fd17746092ad10337"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1902-history/consumer-v1-failed/m1902-tangent-basis-consumer-v1-20261105T173626Z.json",
+      "sha256": "ee691a32296f705e1a1bab3afbf7f6f62e51af748bac6bbe6dbe5659a5c22591"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1902-history/consumer-v1-failed/m1902-tangent-basis-consumer-v1-20261105T173626Z.log",
+      "sha256": "b4c5bbaa7a8fca08d540fe3079dd4379a14b03972541a1b46688bc2659f88fc5"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1902-history/uncompiled/WittCharPModuleChosenTangentFiniteBasis.lean",
+      "sha256": "64765ffaa7b5b6e7a75dc848d31e9f49a908d4b8108b2dde0d30789554d11ff0"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1902-history/uncompiled/WittCharPModuleChosenTangentFiniteBasisIndependent.lean",
+      "sha256": "bcf5debdbe737942ebde5d494dc66b671914890e72ad3dfeb2c95d7d495079e9"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/m1902-history/uncompiled/WittCharPModuleChosenTangentFiniteBasisOriginalTypeConsumer.lean",
+      "sha256": "a89f71d7e6e75bcfe630c38c31664c01a0f48ada880f9c56056e4ced936011ab"
+    }
+  ],
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "universe_count": 3,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "mathematical_audit": [
+    "Original prime/CharP A/perfect residue field/surjective residue/nilpotent residue kernel and finite/projective restricted-Witt P assumptions retained, with IP subset Q, original D/F, hact and hD. Three independent uA, uk, uP universes.",
+    "The statement retains the exact originalSubmoduleQuotientModule let, hproj over WA/I, constant-coefficient toAlgebra let, and existing wittCharPModuleChosenTangentModule at A. No alternative transported Module is introduced.",
+    "The proof invokes the existing actual chosen tangent finite/projective theorem, derives IsLocalRing A from wittTest_isLocalRing using rho and its nilpotent kernel, then projective implies flat and finite flat over a local ring implies free. It returns finrank and Module.finBasis on this same native action.",
+    "Five native examples verify the full theorem type/context, scalar action as the actual chosen tangent map of scalar multiplication, literal chosen cokernel carrier at the zero-product base module, actual nil-functor value, and finrank-indexed basis recovery.",
+    "The fifth consumer derives Nontrivial A using rho.domain_nontrivial. This is not an added premise; its prior missing-instance failure and all original evidence are preserved.",
+    "All three terminal gates and the initial focused source check have current source/log/compiler/artifact/direct-dependency hash and size agreement; named and temporary source bytes coincide. All final logs are clean. No compilation or source changes performed."
+  ],
+  "excluded_claims": [
+    "A chosen basis-valued export or canonical basis",
+    "Universal element or first-order polynomial comparison",
+    "Coordinate representation or formal group realization",
+    "Geometric finite-flat torsion, healthiness, purity, or integral canonical model completion",
+    "A new locality/nontriviality assumption or changed tangent Module"
+  ]
+}

@@ -1,0 +1,41 @@
+import took 1.63s
+.olean serialization took 423ms
+tactic execution of Lean.Parser.Tactic.refine took 149ms
+tactic execution of Lean.Parser.Tactic.refine took 142ms
+tactic execution of Lean.Parser.Tactic.refine took 131ms
+tactic execution of Lean.Parser.Tactic.refine took 133ms
+typeclass inference of ZeroHomClass took 172ms
+typeclass inference of ZeroHomClass took 196ms
+typeclass inference of ZeroHomClass took 186ms
+typeclass inference of ZeroHomClass took 180ms
+simp took 215ms
+typeclass inference of NonUnitalNonAssocSemiring took 118ms
+typeclass inference of AddHomClass took 220ms
+typeclass inference of NonUnitalNonAssocSemiring took 135ms
+typeclass inference of AddHomClass took 215ms
+typeclass inference of AddHomClass took 130ms
+simp took 225ms
+typeclass inference of CoeFun took 103ms
+tactic execution of Lean.Parser.Tactic.exact took 502ms
+type checking took 1.14s
+elaboration took 954ms
+cumulative profiling times:
+	.olean serialization 423ms
+	attribute application 1.7ms
+	blocked (unaccounted) 58.8ms
+	congr simp thm 19ms
+	elaboration 1.06s
+	fix level params 4.17ms
+	import 1.63s
+	initialization 32.1ms
+	instantiate metavars 28.5ms
+	interpretation 300ms
+	let-to-have transformation 0.767ms
+	linting 9.18ms
+	parsing 13.8ms
+	process pre-definitions 5.25ms
+	share common exprs 13.5ms
+	simp 440ms
+	tactic execution 1.3s
+	type checking 1.15s
+	typeclass inference 10s

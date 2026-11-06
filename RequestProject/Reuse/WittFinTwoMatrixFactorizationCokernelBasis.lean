@@ -1,7 +1,7 @@
 import RequestProject.Reuse.LocalMatrixFactorizationCokernelBasis
 import RequestProject.Reuse.WittFinTwoRelationNotSquare
 
-/-! actual full Witt power-series specialization. No assumption of
+/-! UNCOMPILED actual full Witt power-series specialization. No assumption of
 cokernel freeness or of E outside the maximal-ideal square is supplied. -/
 noncomputable section
 namespace VasiuICM

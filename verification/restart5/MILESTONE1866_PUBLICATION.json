@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T14:51:23.620717+00:00",
+  "status": "checked-local; genuine categorical dependent iteration; post-publication cutoff",
+  "parent_milestone": 1865,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.CategoricalDependentIteration"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/CategoricalDependentIteration.lean",
+      "original_sha256": "6f353f18a426f854ba137fbb2c5008d59e456980129151705dd4b0412a12347e"
+    },
+    {
+      "path": "verification/restart5/M1866_GENUINE_CATEGORICAL_DEPENDENT_ITERATION_REVIEW.json",
+      "original_sha256": "9b2751a0869c638c4ac70028aff40ac6664ca2f333f648d58dbfc401e2cf6971"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1866.md",
+      "original_sha256": "d56abac0b4f53a523b26bdd2e4a048157a12009afd4bb4c990c0b97ccf309069"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.CategoricalDependentIteration.json",
+      "original_sha256": "9a06f3254589dd13dd6f271689f818d7b44059269adc87e839ded3c3134f1231"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.CategoricalDependentIteration.log",
+      "original_sha256": "4033bfc3d01322440c4b86415e565a3626e3377b2e1bc6678a1da0cea1eebfcd"
+    },
+    {
+      "path": "verification/restart5/checks/categorical-dependent-iteration-consumer-v3-20261105T144853Z.json",
+      "original_sha256": "ccbf7e99ea545761c8ef93a96784f19118d36fbaef40e0984989a5091426fbd3"
+    },
+    {
+      "path": "verification/restart5/checks/categorical-dependent-iteration-consumer-v3-20261105T144853Z.log",
+      "original_sha256": "514aa84e0c9165ba5c1f2df0d0de24af023ebf4e76330f074e9e076bd56553ec"
+    },
+    {
+      "path": "verification/restart5/checks/categorical-dependent-iteration-independent-20261105T144742Z.json",
+      "original_sha256": "69fa4904a45516055c7ca2dc9d4e9a045971cd396a56c973bba413173ac95dfd"
+    },
+    {
+      "path": "verification/restart5/checks/categorical-dependent-iteration-independent-20261105T144742Z.log",
+      "original_sha256": "6b474b9fe6cdfa5b79dd0b942c0b1100afc92c38c1d378af6daf7e59ff7f45ef"
+    },
+    {
+      "path": "verification/restart5/probes/CategoricalDependentIterationIndependent.lean",
+      "original_sha256": "6db9dd041a69acaed6c13c9b3a18f5988ecc2049830a0108062386a70d32e180"
+    },
+    {
+      "path": "verification/restart5/probes/CategoricalDependentIterationOriginalTypeConsumer.lean",
+      "original_sha256": "172c4c7196038f8ef295a9488915000cd885ce933fbeec594edbe96b81e4c98c"
+    }
+  ]
+}

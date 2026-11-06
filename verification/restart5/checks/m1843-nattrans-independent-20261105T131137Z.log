@@ -1,0 +1,28 @@
+import took 1.19s
+VasiuFrobeniusNilTest.frobeniusNatTrans.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (p : Nat) →
+      [inst_1 : Fact (Nat.Prime p)] →
+        [inst_2 : CharP.{u_1} A p] →
+          Quiver.Hom.{max u_1 (u_2 + 1), max u_1 (u_2 + 1)}
+            (CategoryTheory.Functor.id.{u_2, max u_1 (u_2 + 1)} (VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A))
+            (VasiuFrobeniusNilTest.twistFunctor.{u_1, u_2} A p)
+'VasiuFrobeniusNilTest.frobeniusNatTrans' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 180ms
+VasiuFrobeniusNilTest.frobeniusNatTrans_app.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A),
+  Eq.{u_2 + 1}
+    (CategoryTheory.NatTrans.app.{u_2, u_2, max u_1 (u_2 + 1), max u_1 (u_2 + 1)}
+      (VasiuFrobeniusNilTest.frobeniusNatTrans.{u_1, u_2} A p) X)
+    (VasiuFrobeniusNilTest.frobeniusHom.{u_1, u_2} A p (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} X))
+'VasiuFrobeniusNilTest.frobeniusNatTrans_app' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 182ms
+cumulative profiling times:
+	elaboration 362ms
+	import 1.19s
+	initialization 33.8ms
+	interpretation 130ms
+	linting 0.798ms
+	parsing 0.248ms

@@ -1,0 +1,48 @@
+import took 1.35s
+VasiuICM.twistedVerschiebungIterate_succ_outer.{u_1,
+  u_2} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (σ : RingHom.{u_1, u_1} R R) (P : Type u_2)
+  [inst_1 : AddCommGroup.{u_2} P] [inst_2 : Module.{u_1, u_2} R P]
+  (V :
+    LinearMap.{u_1, u_1, u_2, max u_2 u_1} (RingHom.id.{u_1} R) P
+      (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} R R σ P))
+  (n : Nat) (x : P),
+  Eq.{max (u_2 + 1) (u_1 + 1)} ((VasiuICM.twistedVerschiebungIterate.{u_1, u_2} R σ P V (HAdd.hAdd.{0, 0, 0} n 1)) x)
+    ((VasiuICM.twistedCoefficientOuterFlatten.{u_1, u_2} R σ P n)
+      ((VasiuICM.ringHomTensorMap.{u_1, u_1, u_2, max u_2 u_1} R R σ P
+          (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} R R (VasiuICM.twistedCoefficientPower.{u_1} R σ n) P)
+          (VasiuICM.twistedVerschiebungIterate.{u_1, u_2} R σ P V n))
+        (V x)))
+'VasiuICM.twistedVerschiebungIterate_succ_outer' depends on axioms: [propext, Quot.sound]
+VasiuICM.twistedVerschiebungIterate_succ_outer_linear.{u_1,
+  u_2} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (σ : RingHom.{u_1, u_1} R R) (P : Type u_2)
+  [inst_1 : AddCommGroup.{u_2} P] [inst_2 : Module.{u_1, u_2} R P]
+  (V :
+    LinearMap.{u_1, u_1, u_2, max u_2 u_1} (RingHom.id.{u_1} R) P
+      (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} R R σ P))
+  (n : Nat),
+  Eq.{max (u_2 + 1) (u_1 + 1)} (VasiuICM.twistedVerschiebungIterate.{u_1, u_2} R σ P V (HAdd.hAdd.{0, 0, 0} n 1))
+    (↑(VasiuICM.twistedCoefficientOuterFlatten.{u_1, u_2} R σ P n) ∘ₗ
+      VasiuICM.ringHomTensorMap.{u_1, u_1, u_2, max u_2 u_1} R R σ P
+          (VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_2} R R (VasiuICM.twistedCoefficientPower.{u_1} R σ n) P)
+          (VasiuICM.twistedVerschiebungIterate.{u_1, u_2} R σ P V n) ∘ₗ
+        V)
+'VasiuICM.twistedVerschiebungIterate_succ_outer_linear' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 51.4ms
+	attribute application 0.0258ms
+	congr simp thm 2.43ms
+	elaboration 194ms
+	fix level params 1.01ms
+	import 1.35s
+	initialization 29.7ms
+	instantiate metavars 12.2ms
+	interpretation 210ms
+	let-to-have transformation 0.0371ms
+	linting 5.51ms
+	parsing 8.56ms
+	process pre-definitions 1.55ms
+	share common exprs 2.03ms
+	simp 49ms
+	tactic execution 280ms
+	type checking 68.5ms
+	typeclass inference 425ms

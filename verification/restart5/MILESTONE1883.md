@@ -1,0 +1,3 @@
+# M1883 — Actual Conditional Iterated Window P Factor
+
+Under the explicit original optional V-nilpotence predicate, a positive categorical Frobenius iterate factors by p through an actual weak-window Hom. The factor is the checked nested Hom postcomposed with the actual triple-block inverse isomorphism; its p multiple equals the unchanged actual iterated component. Hodge, Frobenius and divided-Frobenius compatibility are therefore genuine Hom fields, not assumed squares. No p cancellation, uniqueness, automatic nilpotence, geometric p-divisibility, realization, healthiness or integral-canonical-model conclusion is asserted. Private beyond publication M1834.

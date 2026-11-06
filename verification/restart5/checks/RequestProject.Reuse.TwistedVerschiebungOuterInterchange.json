@@ -1,0 +1,43 @@
+{
+  "module": "RequestProject.Reuse.TwistedVerschiebungOuterInterchange",
+  "start_utc": "2026-11-05T15:01:43.164818+00:00",
+  "source_sha256": "4ed7ad9a8dbc6f4713c2c03b00c2a5e867b84c6b5b1a9371e446fb56f73e4736",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungOuterInterchange.olean",
+    "RequestProject/Reuse/TwistedVerschiebungOuterInterchange.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.TwistedCoefficientOuterFlatten": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/TwistedCoefficientOuterFlatten.olean",
+        "bytes": 101424,
+        "sha256": "91bc5acd6ce2e1f496922c5e5251fafda1d0ede342e570f4630113d3e9a50749"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T15:01:46.857770+00:00",
+  "log_sha256": "990217125a7b9a09443081e0e2e3f92e84bb40afee89c31f87da618f186886cb",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungOuterInterchange.olean",
+      "bytes": 285808,
+      "sha256": "809a28dcd5ef097f2cb9b8c28a3f5446021b161f56465e07fa2b4f8870594663"
+    }
+  ]
+}

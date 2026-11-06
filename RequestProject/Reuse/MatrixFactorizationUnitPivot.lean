@@ -1,6 +1,6 @@
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 
-/-! single actual unit pivot. No induction or cokernel freeness. -/
+/-! UNCOMPILED single actual unit pivot. No induction or cokernel freeness. -/
 namespace VasiuICM
 universe uA
 

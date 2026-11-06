@@ -1,0 +1,54 @@
+import took 1.9s
+.olean serialization took 251ms
+VasiuICM.mixedTwistReductionEquiv_square.{u_1, u_2, u_3,
+  u_4} : ∀ (R : Type u_1) (S : Type u_2) (A : Type u_3) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  [inst_2 : CommRing.{u_3} A] (f : RingHom.{u_1, u_2} R S) (σ : RingHom.{u_1, u_1} R R) (τ : RingHom.{u_2, u_2} S S)
+  (hcomm : Eq.{max (u_1 + 1) (u_2 + 1)} (RingHom.comp.{u_1, u_1, u_2} f σ) (RingHom.comp.{u_1, u_2, u_2} τ f))
+  (c : RingHom.{u_2, u_3} S A) (P : Type u_4) [inst_3 : AddCommGroup.{u_4} P] [inst_4 : Module.{u_1, u_4} R P]
+  (z : VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_4} R R σ P),
+  Eq.{max (max (u_3 + 1) (u_4 + 1)) (u_2 + 1)}
+    ((VasiuICM.mixedTwistReductionEquiv.{u_1, u_2, u_3, u_4} R S A f σ τ hcomm c P)
+      ((VasiuICM.ringHomTensorCoefficientReduction.{u_1, u_1, u_3, u_4} R R A σ (RingHom.comp.{u_1, u_2, u_3} c f) P)
+        z))
+    ((VasiuICM.ringHomTensorCoefficientReduction.{u_2, u_2, u_3, max u_4 u_2} S S A τ c
+        (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_4} R S f P))
+      ((VasiuICM.mixedTwistScalarExtension.{u_1, u_2, u_4} R S f σ τ hcomm P) z))
+'VasiuICM.mixedTwistReductionEquiv_square' depends on axioms: [propext, Quot.sound]
+VasiuICM.mixedTwistScalarExtension_ideal_mem_iff.{u_1, u_2, u_3,
+  u_4} : ∀ (R : Type u_1) (S : Type u_2) (A : Type u_3) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  [inst_2 : CommRing.{u_3} A] (f : RingHom.{u_1, u_2} R S) (σ : RingHom.{u_1, u_1} R R) (τ : RingHom.{u_2, u_2} S S)
+  (hcomm : Eq.{max (u_1 + 1) (u_2 + 1)} (RingHom.comp.{u_1, u_1, u_2} f σ) (RingHom.comp.{u_1, u_2, u_2} τ f))
+  (c : RingHom.{u_2, u_3} S A) (P : Type u_4) [inst_3 : AddCommGroup.{u_4} P] [inst_4 : Module.{u_1, u_4} R P],
+  Function.Surjective.{u_2 + 1, u_3 + 1} ⇑c →
+    Function.Surjective.{u_1 + 1, u_3 + 1} ⇑(RingHom.comp.{u_1, u_2, u_3} c f) →
+      ∀ (z : VasiuICM.ringHomTensorCarrier.{u_1, u_1, u_4} R R σ P),
+        Iff
+          (Membership.mem.{max u_4 u_2, max u_4 u_2}
+            (HSMul.hSMul.{u_2, max u_4 u_2, max u_4 u_2} (RingHom.ker.{u_2, u_3, max u_3 u_2} c) Top.top.{max u_4 u_2})
+            ((VasiuICM.mixedTwistScalarExtension.{u_1, u_2, u_4} R S f σ τ hcomm P) z))
+          (Membership.mem.{max u_4 u_1, max u_4 u_1}
+            (HSMul.hSMul.{u_1, max u_4 u_1, max u_4 u_1}
+              (RingHom.ker.{u_1, u_3, max u_3 u_1} (RingHom.comp.{u_1, u_2, u_3} c f)) Top.top.{max u_4 u_1})
+            z)
+'VasiuICM.mixedTwistScalarExtension_ideal_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 111ms
+cumulative profiling times:
+	.olean serialization 251ms
+	attribute application 0.0228ms
+	blocked (unaccounted) 13ms
+	congr simp thm 4.21ms
+	elaboration 240ms
+	fix level params 1ms
+	import 1.9s
+	initialization 35ms
+	instantiate metavars 7.77ms
+	interpretation 212ms
+	let-to-have transformation 0.0458ms
+	linting 4.59ms
+	parsing 5.9ms
+	process pre-definitions 1.68ms
+	share common exprs 2.42ms
+	simp 32.4ms
+	tactic execution 163ms
+	type checking 47.9ms
+	typeclass inference 487ms

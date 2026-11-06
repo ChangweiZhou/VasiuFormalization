@@ -1,0 +1,50 @@
+{
+  "module": "RequestProject.Reuse.WittCharPFrobeniusQuotientEquality",
+  "start_utc": "2026-11-05T13:36:39.366232+00:00",
+  "source_sha256": "6f62a03ec8393a7ac51e9a62bde9ab4d20659032f0a5955e73b3c58cbd7ff017",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.olean",
+    "RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPFrobeniusQuotientDividedAgreement": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusQuotientDividedAgreement.olean",
+        "bytes": 1022816,
+        "sha256": "74d6bde8b1a0dcb6fa74d0cfb621de46e6f4a5bf99f4530cd26f84e019ebbd01"
+      }
+    ],
+    "RequestProject.Reuse.TensorAddHomSpanExt": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/TensorAddHomSpanExt.olean",
+        "bytes": 118752,
+        "sha256": "4d826ea56cea9afa6f5ac263bf12ad4618f1d1106a63dd5913d52637263f1e65"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T13:39:39.249313+00:00",
+  "log_sha256": "edb2f0e201b3353cc5e9c9db2598cf75564c7e7ea74f11aef85ca57140bb3a02",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.olean",
+      "bytes": 1032072,
+      "sha256": "c7f1bc530527f016bb61e8924079509fa704ec80248c43018eec031a184baa29"
+    }
+  ]
+}

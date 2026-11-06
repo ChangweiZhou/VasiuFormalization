@@ -1,0 +1,143 @@
+{
+  "review": "M1839 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T12:52:12.330617+00:00",
+  "verdict": "PASS for actual theta relative tensor naturality",
+  "method": "Read-only 1 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPFrobeniusNilThetaTensorNaturality": {
+      "declarations": {
+        "wittCharPFrobeniusNilThetaTensorEquiv_natural": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaTensorNaturality.lean": {
+          "sha256": "637cf3291462d2fdefb1621c8c568113e2299b9b2646de845d6cee058a08d73a",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaTensorNaturalityIndependent.lean": {
+          "sha256": "e36520f6497bb2b8cb27a4ebec6553c5fd8ceac5d1701496c65448a77037f978",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaTensorNaturalityOriginalTypeConsumer.lean": {
+          "sha256": "077556a87b28f4b2e0c5912459d1115936ac925bece23e72350e77e821a48755",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaTensorNaturality.json",
+          "sha256": "b0821fa3d3d07d2648694660c004b23db528bae2e9824b57d697c1b413bd0d31",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaTensorNaturality.log",
+              "sha256": "eeffc118acbd4535a8c82b9283da5cb94ff024b59125174683baf822e6dc8a79",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaTensorNaturality.lean",
+              "sha256": "637cf3291462d2fdefb1621c8c568113e2299b9b2646de845d6cee058a08d73a",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaTensorNaturality.olean",
+              "sha256": "c0db98fb4ff720c5937a6aa1c3c1c2d58c251902d8635144c684dc558df1887c",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaCoefficientNaturality.olean",
+              "sha256": "baba7bc7c7bea39001e98b1915575c39ee81ae6de1f06c8831087250811eff47",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaTensorEquiv.olean",
+              "sha256": "18697299c1c2a44ea1d53d17aff7f95a1f8ba8a245f5c6694b7755ed4c116184",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationRelativeCokernelMaps.olean",
+              "sha256": "76fe40dc50759928a0da8b12e3feacf4d41d58a342510e23709816e780439bcb",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1839-theta-tensor-naturality-independent-20261105T125119Z.json",
+          "sha256": "c96f5d3ece8a8f1a5a832ebc76ed0c5b83e17d94f594380b10e0956597b45873",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1839-theta-tensor-naturality-independent-20261105T125119Z.log",
+              "sha256": "b6d9039fd9c41ee42714ab7cd8ed4e38183afaf9ab6dfe0b9774056673213c29",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaTensorNaturalityIndependent.lean",
+              "sha256": "e36520f6497bb2b8cb27a4ebec6553c5fd8ceac5d1701496c65448a77037f978",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1839-theta-tensor-naturality-original-20261105T125122Z.json",
+          "sha256": "d8b9e34acb4409389a17221b1e6432c6cfa84db7b70535d78d40939eac30dca2",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1839-theta-tensor-naturality-original-20261105T125122Z.log",
+              "sha256": "158a79083962f3dde26e374ee945a2aa444d7140026715d57e993e6b501cd03b",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaTensorNaturalityOriginalTypeConsumer.lean",
+              "sha256": "077556a87b28f4b2e0c5912459d1115936ac925bece23e72350e77e821a48755",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true,
+      "diagnostics": {
+        "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaTensorNaturality.json": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1839-theta-tensor-naturality-independent-20261105T125119Z.json": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1839-theta-tensor-naturality-original-20261105T125122Z.json": []
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "actual_square": "E_Y composed with the actual bounded Unitization relative tensor map of twistHom(phi), at Xtw bound d+1 and Ytw bound e+1, equals the actual Unitization relative tensor map of phi on P_sigma at X bound d and Y bound e, composed with E_X. All maps are existing named actual maps, not transported substitutes.",
+    "proof": "TensorProduct.induction_on: zero/add use actual additivity. Pure tensors use both actual relativeTensorMap_tmul readbacks, both actual E_tmul readbacks and the checked M1838 coefficient naturality equality, combined by explicit congrArg/transitivity. No supplied square premise.",
+    "native_actions": "Literal P_sigma ringHomTensorCarrier along restricted Frobenius with its native additive and outer WA-module instances. Four actual relative coefficient Module.compHom actions are through each restricted test subtype composed with the actual section map; source residue bounds n*(d+1), n*(e+1), target n*d, n*e. No ordinary-action equality across sigma cancellation is asserted.",
+    "hypotheses": "Independent A,k,X,Y,P universes, prime p, CharP A, perfect residue field, rho surjective/nilpotent residue bound, genuine nonunital A-algebras X/Y with tower and scalar-commutation, separate augmentation bounds d/hd and e/he, arbitrary NonUnitalAlgHom phi, and P AddCommGroup/native WA Module only. No Q, D/F, finite/projective P or quotient-projectivity assumptions.",
+    "verification": "Complete original-type consumer matches exact native statement and variable blocks; five explicit universes, only standard axioms, no sorry/admit/custom axiom. All three current source/log/binary/artifact/direct-dependency hash chains and named/temp source identity verify, warning-free."
+  },
+  "exclusions": [
+    "No Hodge/differential/cokernel naturality conclusion in this leaf.",
+    "No chosen-bound adapter or categorical natural transformation packaging.",
+    "No global theta injection, geometric realization or Vasiu endpoint.",
+    "Private beyond publication cutoff M1834."
+  ],
+  "checked_packet": {
+    "path": "recovery-20261031-runtime5/purity-source-plan/M1839_THETA_TENSOR_NATURALITY_CHECKED_PACKET.json",
+    "sha256": "3ce77e91563501cab55329d93ba9681325f6cdae54e15f78b33248992a2c9c54"
+  }
+}

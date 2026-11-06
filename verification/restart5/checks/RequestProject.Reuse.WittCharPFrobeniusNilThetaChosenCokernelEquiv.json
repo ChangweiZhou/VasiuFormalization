@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCharPFrobeniusNilThetaChosenCokernelEquiv",
+  "start_utc": "2026-11-05T13:00:49.422635+00:00",
+  "source_sha256": "602b9b8fd106143176e87683baf924edc2e92a9d04cb720d52aaf83cb71156e3",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaChosenCokernelEquiv.olean",
+    "RequestProject/Reuse/WittCharPFrobeniusNilThetaChosenCokernelEquiv.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPFrobeniusNilThetaCokernelEquiv": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaCokernelEquiv.olean",
+        "bytes": 1115832,
+        "sha256": "2adde6bdab72e7abcbe129401f5cb5a6f339b2a2c811435a0953618185e613ba"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPUnitizationCokernelBoundEquiv": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationCokernelBoundEquiv.olean",
+        "bytes": 1181712,
+        "sha256": "c8b988b254cc9086c227f804c420a16f5cbbcfba92a135a9c9785214dd21f050"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPUnitizationChosenCokernel": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationChosenCokernel.olean",
+        "bytes": 1125968,
+        "sha256": "ac543a9791526592994cb21656f795315be06461707b3c40b6ef87ac58fc9b85"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T13:02:28.327586+00:00",
+  "log_sha256": "06ca11d375b91ce4d6d4f3c9fff4b7c33acdce01c3b1bf3bb5c376c098707704",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaChosenCokernelEquiv.olean",
+      "bytes": 1955728,
+      "sha256": "389b045ed183823b2a6774a26016d04ffd10c30848a36e3d21e6320be285e210"
+    }
+  ]
+}

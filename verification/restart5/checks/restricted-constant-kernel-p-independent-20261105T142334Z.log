@@ -1,0 +1,29 @@
+import took 1.62s
+VasiuICM.wittCharPRestricted_p_mem_constantKernel.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}),
+  Membership.mem.{u_1, u_1}
+    (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)) ↑p
+'VasiuICM.wittCharPRestricted_p_mem_constantKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 445ms
+VasiuICM.wittCharPRestricted_constantKernel_sup_p.{u_1,
+  u_2} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}),
+  Eq.{u_1 + 1}
+    (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn) ⊔
+      Ideal.span.{u_1} (singleton.{u_1, u_1} ↑p))
+    (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+'VasiuICM.wittCharPRestricted_constantKernel_sup_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 446ms
+cumulative profiling times:
+	elaboration 892ms
+	import 1.62s
+	initialization 31ms
+	interpretation 190ms
+	linting 0.941ms
+	parsing 0.258ms
+	typeclass inference 1.18ms

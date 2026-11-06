@@ -1,0 +1,4 @@
+import RequestProject.Reuse.CategoricalIteratedThetaTransport
+set_option pp.universes true
+#check @VasiuICM.dependentThetaIterateIso_transport
+#print axioms VasiuICM.dependentThetaIterateIso_transport

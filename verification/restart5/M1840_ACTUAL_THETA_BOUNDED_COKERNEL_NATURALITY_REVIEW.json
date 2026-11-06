@@ -1,0 +1,146 @@
+{
+  "review": "M1840 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T13:00:17.961943+00:00",
+  "verdict": "PASS for actual theta bounded cokernel naturality",
+  "method": "Read-only 1 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPFrobeniusNilThetaCokernelNaturality": {
+      "declarations": {
+        "wittCharPFrobeniusNilThetaCokernelEquiv_natural": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 5,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelNaturality.lean": {
+          "sha256": "5d8643f9912282710e0b0a8810fe484ae589e83a41342057c2e5829c0611fa0f",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelNaturalityIndependent.lean": {
+          "sha256": "8b85a26b6ed9a8ee7ac987d78d0f502c3baae73308eb18d801b93a0422564c9a",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelNaturalityOriginalTypeConsumer.lean": {
+          "sha256": "17112bbf97aa394ca35d626568402e669af1b0d5af49c67617f1b3dea055ff8c",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaCokernelNaturality.json",
+          "sha256": "c4f1389b498298dd7c845ec20860463318fa5567aa6c9039674d39f5d6617326",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaCokernelNaturality.log",
+              "sha256": "a16ce8a11c8a45f8b55e753e8f029830bf40c71b079a862632fa5380ed8b7156",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelNaturality.lean",
+              "sha256": "5d8643f9912282710e0b0a8810fe484ae589e83a41342057c2e5829c0611fa0f",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaCokernelNaturality.olean",
+              "sha256": "d139abed27d0d9498ce7d61b23203758aafb72690af2e081bdb4e375eb3d9e4e",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaCokernelEquiv.olean",
+              "sha256": "2adde6bdab72e7abcbe129401f5cb5a6f339b2a2c811435a0953618185e613ba",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPFrobeniusNilThetaTensorNaturality.olean",
+              "sha256": "c0db98fb4ff720c5937a6aa1c3c1c2d58c251902d8635144c684dc558df1887c",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/theta-cokernel-naturality-independent-20261105T125912Z.json",
+          "sha256": "50ca742bb249287e40de71216d2467ed9f59b3e6d63d2c4800a38c3da39bd231",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/theta-cokernel-naturality-independent-20261105T125912Z.log",
+              "sha256": "76ff833a9e1f3c1936059be0a4185cbce355ac2bad62f5c44d36ca311f3b6424",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelNaturalityIndependent.lean",
+              "sha256": "8b85a26b6ed9a8ee7ac987d78d0f502c3baae73308eb18d801b93a0422564c9a",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/theta-cokernel-naturality-consumer-20261105T125915Z.json",
+          "sha256": "f15224bfa6eba672157e34e4c8c70f194061bb226a6e694081800f808dba5935",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/theta-cokernel-naturality-consumer-20261105T125915Z.log",
+              "sha256": "d3bebeec0714622628fbc750d7613fcc171a43dd85c8d35bd974c185129bbc3b",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelNaturalityOriginalTypeConsumer.lean",
+              "sha256": "17112bbf97aa394ca35d626568402e669af1b0d5af49c67617f1b3dea055ff8c",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true,
+      "includes_identical": true,
+      "diagnostics": {
+        "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPFrobeniusNilThetaCokernelNaturality.json": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/theta-cokernel-naturality-independent-20261105T125912Z.json": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/theta-cokernel-naturality-consumer-20261105T125915Z.json": []
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "statement": "Actual bounded theta cokernel equivalences commute with the actual Unitization cokernel maps: source twistHom(phi) between Xtw/Ytw at d+1/e+1, target phi between X/Y at d/e on the literal canonical restricted-sigma base-change window. No square premise or replacement map.",
+    "proof": "QuotientAddGroup induction. Four separately typed actual mk formulas hs,hy,hx,ht reduce both composites to actual target mk. congrArg of that mk applied to M1839 tensor naturality supplies the middle equality. Explicit trans/congrArg chain proves the quotient equality.",
+    "canonical_target": "P_sigma/Q_sigma, actual canonical restricted-Frobenius operators/specs and native quotient projectivity are derived from original setup. Full hact/hD, original finite/projective P, IP containment and native hproj retained. No additional target operator/projectivity hypotheses.",
+    "native_context": "Final exported statement retains original quotient module, P/Q sigma tensor additive and outer target module instances, derived ambient finite/projectivity and target quotient module, and actual canonical op/spec/projectivity lets. Redundant four external relative coefficient compHom lets are omitted only from the statement; named closed quotient/map objects retain those actual actions, and proof installs all four. Full original consumer matches this exact revised native statement, not the earlier expanded draft.",
+    "verification": "Five universes. Identical variable blocks/includes and full native consumer type; standard axioms only and no sorry/admit/custom axiom. All three current source/log/binary/artifact/direct-dependency chains verified, named/temp identical, warning-free. Fixed-cap failed rewrites preserved; no unsupported unique root-cause claim.",
+    "scope": "Original characteristic-p nilpotent-perfect-residue weak-window data, genuine independent X/Y nilpotent augmentation tests and arbitrary phi. Bound-dependent pointwise cokernel naturality, no new functor packaging."
+  },
+  "exclusions": [
+    "No chosen-bound equivalence or chosen naturality adapter.",
+    "No categorical NatIso assembly in this packet.",
+    "No global theta injection, automatic nilpotence or geometric realization/purity endpoint.",
+    "Private beyond authorized publication cutoff M1834."
+  ],
+  "checked_packet": {
+    "path": "recovery-20261031-runtime5/purity-source-plan/M1840_ACTUAL_THETA_BOUNDED_COKERNEL_NATURALITY_CHECKED_PACKET.json",
+    "sha256": "e6820017ed95289848890446873cc21e0cdae3a5c1d52d91d1d40abb9504ce37"
+  },
+  "historical_failures_preserved": [
+    "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelNaturalityFailedCumulativeWhnf.lean",
+    "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelNaturalityFailedLocalName.lean",
+    "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelNaturalityFailedMkRewriteCap.lean",
+    "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelNaturalityFailedSimpMk.lean",
+    "/tmp/vasiu-arithmetic-base/WittCharPFrobeniusNilThetaCokernelNaturalityFailedMkDefeq.lean"
+  ]
+}

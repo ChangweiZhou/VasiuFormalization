@@ -1,0 +1,149 @@
+{
+  "review": "M1881 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T15:50:20.084003+00:00",
+  "verdict": "PASS for conditional actual nested-window Hom p-factor",
+  "method": "Read-only 1 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPRestrictedFrobeniusWindowNestedPFactor": {
+      "declarations": {
+        "wittCharPRestrictedFrobeniusWindow_optional_exists_nested_p_factor": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowNestedPFactor.lean": {
+          "sha256": "adcf06dbc9f131087ef49fa5917b02d35f5939a2c7aa9b5b32eccca375e303d5",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowNestedPFactorIndependent.lean": {
+          "sha256": "abba9492059fe9ebfe3c319e597403da3e35fcaf3c7c3784597b3c9756cec441",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowNestedPFactorOriginalTypeConsumer.lean": {
+          "sha256": "4c90e3c2b6fdb6ff283ac3c2eebbe235d16025e65f0de51fd0793cf8b78a801b",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowNestedPFactor.json",
+          "sha256": "c4345309a92c24a05a58a3dccc208582feefdcd8bb4427d505885119b8cd8d86",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowNestedPFactor.log",
+              "sha256": "6cde73396aeb182b784cd7cd8aac1d95c98766ca548867a3faec3bb64c74f974",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowNestedPFactor.lean",
+              "sha256": "adcf06dbc9f131087ef49fa5917b02d35f5939a2c7aa9b5b32eccca375e303d5",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowNestedPFactor.olean",
+              "sha256": "91d4192649d10c355a591d4db928032842323a209d755cba87a04ed0b82428fe",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowLinearPFactor.olean",
+              "sha256": "512b89e8a1c538e055e3dec7aaa6f8add97c9d1686784c4f76ec2128210a5899",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowOptionalRange.olean",
+              "sha256": "b0c28152fc96bd50dcade6494ac52482ce53e1b67313a7ff1e7012a58851ceaa",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowIteratedIdealImage.olean",
+              "sha256": "a5e3cac981bdbc12af3156bbc445848878203e6abf68a7b7bc943392e68a4ec2",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WeakFrameWindowFactorUpgrade.olean",
+              "sha256": "ee06392e0a7a5d90f2525d0c98e886256d4c808c004dfe21c989edef1e63a7a0",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1881-independent-20261105T154853Z.json",
+          "sha256": "6544b5c59a8406832c92d835511faf8f249b0e3975ae069e07109cc5a05880d2",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1881-independent-20261105T154853Z.log",
+              "sha256": "65e1605f9a576881d0e98eaa6c45eadcf166a12f5acf331c8cfb32bd95ab2872",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowNestedPFactorIndependent.lean",
+              "sha256": "abba9492059fe9ebfe3c319e597403da3e35fcaf3c7c3784597b3c9756cec441",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1881-consumer-20261105T154856Z.json",
+          "sha256": "2d246da8eee9a1b698ea48cf45505c26979e10aad3ab84decb94903129b56ab9",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1881-consumer-20261105T154856Z.log",
+              "sha256": "543a74fa89f085e8b5cae82e54c711c9ff41ebecc48dc74e76cbeffdcb4ab984",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowNestedPFactorOriginalTypeConsumer.lean",
+              "sha256": "4c90e3c2b6fdb6ff283ac3c2eebbe235d16025e65f0de51fd0793cf8b78a801b",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true,
+      "diagnostics": {
+        "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowNestedPFactor.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1881-independent-20261105T154853Z.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/m1881-consumer-20261105T154856Z.log": []
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "hypotheses": "Only explicit original restricted optional nilpotence beyond the actual base weak window X and original char-p/perfect-residue setup. Native quotient/sigma tensor lets retained; common bundled carrier max uA uP and independent uK.",
+    "witnesses": "M1874 produces positive j and linear a with p*a=eta_j.linear. M1879 independently produces positive m and I-image for actual g=eta_m(X). Neither index is identified with residue n or with the other.",
+    "postmaps": "b=F^j.map(g); gmap=F^m.map(g); c=F^j.map(gmap). M1878 first derives I-image for gmap from g, then derives whole-image Hodge and p-torsion killing for b, and p-torsion killing for c using gmap I-image. sigma(p)=p is derived by map_natCast.",
+    "actual_Hom": "Apply M1877 with derived postmap hypotheses and existing actual f=eta_j. Gamma is a genuine Hom X\u2192F^j(F^m(F^m X)); its underlying map is literally c.linear.comp(b.linear.comp a).",
+    "factor_equation": "(p\u2022id_nested_target).comp gamma.linear=(eta_j\u226bb\u226bc).linear, from checked generic scalar factor. This is not yet an equality with a single eta_(j+2m) component.",
+    "consumer_coverage": "Exact existential witness statement including linear factor, positive indices, actual Hom witness, underlying literal composite and scalar equation. Additional reconstruction and rfl body consume all Hom fields for an arbitrary witness at the exact nested endpoints. Source witness construction itself is independently inspected; consumer does not claim a canonical chosen gamma.",
+    "exclusions": [
+      "automatic optional nilpotence",
+      "single-iterate target identification",
+      "unique or canonical gamma",
+      "p cancellation",
+      "geometric healthiness or integral-model extension"
+    ],
+    "diagnostics": "Final named/Independent/full consumer logs clean; no compiler or proof edits."
+  },
+  "publication": "Private beyond M1834 cutoff."
+}

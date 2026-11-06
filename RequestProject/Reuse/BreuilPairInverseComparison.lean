@@ -1,6 +1,6 @@
 import RequestProject.Reuse.RingHomTensorSemilinearExt
 
-/-! inverse native-tensor pair comparison. The forward squares are
+/-! UNCOMPILED inverse native-tensor pair comparison. The forward squares are
 inputs supplied by the checked actual round trip; inverse squares are proved. -/
 noncomputable section
 namespace VasiuICM

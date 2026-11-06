@@ -1,0 +1,6 @@
+import RequestProject.Reuse.TwistedVerschiebungOppositeRecurrence
+set_option pp.universes true
+#check @VasiuICM.twistedVerschiebungIterate_succ_outer
+#print axioms VasiuICM.twistedVerschiebungIterate_succ_outer
+#check @VasiuICM.twistedVerschiebungIterate_succ_outer_linear
+#print axioms VasiuICM.twistedVerschiebungIterate_succ_outer_linear

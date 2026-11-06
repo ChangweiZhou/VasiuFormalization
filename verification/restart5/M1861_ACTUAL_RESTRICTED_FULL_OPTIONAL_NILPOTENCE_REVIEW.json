@@ -1,0 +1,368 @@
+{
+  "review": "M1861 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T14:36:31.873486+00:00",
+  "verdict": "PASS for Actual restricted/full optional V-nilpotence predicate equivalence, without asserting either predicate.",
+  "method": "Read-only 5 full consumer/native type/universe/axiom and 9 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPRestrictedConstantKernelP": {
+      "declarations": {
+        "wittCharPRestricted_p_mem_constantKernel": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestricted_constantKernel_sup_p": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedConstantKernelP.lean": {
+          "sha256": "0d1a05b8208e29f69a619c4b17e3234bf5bd55d80ca6fa62947a3dca65511523",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedConstantKernelPIndependent.lean": {
+          "sha256": "936f1adb8382ba811b646a57fa93e423ec5dfbe31982b25fffb4842268e1992f",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedConstantKernelPOriginalTypeConsumer.lean": {
+          "sha256": "14a2ed32cdacd065ff00b9d9faef1f1c078cb9883631cbcb6c39ad4ede60ac6e",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedConstantKernelP.json",
+          "sha256": "61efc7c71e4216207eb421d6ac380102e4fdc06d6b277ce503b2d69cec871e2e",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedConstantKernelP.log",
+              "sha256": "65e8243c5a54a7260d9302b02a6d1e5c14e084100af4707e9400efeef0ece78c",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedConstantKernelP.lean",
+              "sha256": "0d1a05b8208e29f69a619c4b17e3234bf5bd55d80ca6fa62947a3dca65511523",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedConstantKernelP.olean",
+              "sha256": "466d022a778ea88767f2a031c285e92c8a057cbeea6224162543d5bd06ec1206",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedQuotient.olean",
+              "sha256": "54e4ae9b2ceeb7af355135c4dee3d1ba3c9372b764434eefb2cff098533463da",
+              "hash_match": true,
+              "size_match": true
+            }
+          ],
+          "warnings_errors": []
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-constant-kernel-p-independent-20261105T142334Z.json",
+          "sha256": "04ce847fa692ae2a0a4223cdd115b777f6e374248c78a6f191f06a1caa63b4cb",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-constant-kernel-p-independent-20261105T142334Z.log",
+              "sha256": "8e78820dcb93479018a45cce734b1809dab9a937718922318b0d56451ac503a2",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedConstantKernelPIndependent.lean",
+              "sha256": "936f1adb8382ba811b646a57fa93e423ec5dfbe31982b25fffb4842268e1992f",
+              "match": true
+            }
+          ],
+          "warnings_errors": []
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-constant-kernel-p-consumer-20261105T142337Z.json",
+          "sha256": "97f88cdd82e1231fbdfcbdc262ed206d76b09e4b0e2b86f5fb299ef7261238d0",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-constant-kernel-p-consumer-20261105T142337Z.log",
+              "sha256": "a64e42869556afdd01b2eb09e970591ab582311a9f7d41655bcecc38bc7c375e",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedConstantKernelPOriginalTypeConsumer.lean",
+              "sha256": "14a2ed32cdacd065ff00b9d9faef1f1c078cb9883631cbcb6c39ad4ede60ac6e",
+              "match": true
+            }
+          ],
+          "warnings_errors": []
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true
+    },
+    "WittCharPOriginalRestrictedOptionalNilpotence": {
+      "declarations": {
+        "wittCharPOriginalRestrictedOptionalNilpotent": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPOriginalRestrictedOptionalNilpotent_iff_constantKernel": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedOptionalNilpotence.lean": {
+          "sha256": "223d70beacfca72cc4ae4590630c3704be39c472890c43960a9d7082e28279bf",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedOptionalNilpotenceIndependent.lean": {
+          "sha256": "54d3fda58d6ee5585f28960f14941d1a0d07a0569f5ed4e354d547553674a38d",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedOptionalNilpotenceOriginalTypeConsumer.lean": {
+          "sha256": "d45f3386c45e8db7defd40520b457a8c5ed2d952b300c740297dc9ec6a2c0752",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalRestrictedOptionalNilpotence.json",
+          "sha256": "e1536cf81e5f1e4e6920b2a6fd0ee17c0e3a2acc5a71d52d225594b904025d9d",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPOriginalRestrictedOptionalNilpotence.log",
+              "sha256": "a3ba8a05b45fa267cce83b9a521aa8ad51e2e47bb66b5cf5c02c7d40ce1862cf",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedOptionalNilpotence.lean",
+              "sha256": "223d70beacfca72cc4ae4590630c3704be39c472890c43960a9d7082e28279bf",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedOptionalNilpotence.olean",
+              "sha256": "01d07b443d50864d2634d41b954e3b49e7c23168b99d30cb2bcbde33c4fa4f0a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedConstantKernelP.olean",
+              "sha256": "466d022a778ea88767f2a031c285e92c8a057cbeea6224162543d5bd06ec1206",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedVerschiebungIteration.olean",
+              "sha256": "d43306be2f332aa5bc236a7ccded1a3e52eaa22fb7ab4a4dc5d167886afce009",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungOptionalNilpotence.olean",
+              "sha256": "669612388b352f44d03a3e013e7ddc44d2935f0f2f4dc6067a9a32216bc0b654",
+              "hash_match": true,
+              "size_match": true
+            }
+          ],
+          "warnings_errors": []
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-optional-nilpotence-independent-20261105T142414Z.json",
+          "sha256": "17992111cc0dccb56fa9d234fe784f6f015afb9cbc3bb204c00c1616d82dcd61",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-optional-nilpotence-independent-20261105T142414Z.log",
+              "sha256": "64a28375cc3a5332ee5d4b7a8b83cc3d1b74020062f5f8952f301c8c502ba87b",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedOptionalNilpotenceIndependent.lean",
+              "sha256": "54d3fda58d6ee5585f28960f14941d1a0d07a0569f5ed4e354d547553674a38d",
+              "match": true
+            }
+          ],
+          "warnings_errors": []
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-optional-nilpotence-consumer-20261105T142418Z.json",
+          "sha256": "39786961b637742bf0c92df4c7983009282de83aee8decc3e5f829bd7a6c24a0",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-optional-nilpotence-consumer-20261105T142418Z.log",
+              "sha256": "5cf301298d0324e963130b8633e83bee17296a25fa87067f32c2f0c62cde7daf",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPOriginalRestrictedOptionalNilpotenceOriginalTypeConsumer.lean",
+              "sha256": "d45f3386c45e8db7defd40520b457a8c5ed2d952b300c740297dc9ec6a2c0752",
+              "match": true
+            }
+          ],
+          "warnings_errors": []
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true
+    },
+    "WittCharPRestrictedFullOptionalNilpotence": {
+      "declarations": {
+        "wittCharPOriginalFullWittOptionalNilpotent_iff_restricted": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFullOptionalNilpotence.lean": {
+          "sha256": "886db1dca127596bd6e6d52dcf5310fb543a60b1aa743c3c147609daedb7be45",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFullOptionalNilpotenceIndependent.lean": {
+          "sha256": "994a39614b33d87a2a2a6e9a194f9f590cc01ffc7968b0f0711922d8376bbd21",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFullOptionalNilpotenceOriginalTypeConsumer.lean": {
+          "sha256": "5d8bae33d9c9f173358ccb535cae1a7b017187c957b1289aa940df71fe6fff33",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFullOptionalNilpotence.json",
+          "sha256": "f4524480242970a157b15046bcb013c85092f658111a35049b483fa85ee0feab",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFullOptionalNilpotence.log",
+              "sha256": "35360bd30813a6febf77b516441dd81525648ca0bb057420dcd4513871f4747b",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFullOptionalNilpotence.lean",
+              "sha256": "886db1dca127596bd6e6d52dcf5310fb543a60b1aa743c3c147609daedb7be45",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFullOptionalNilpotence.olean",
+              "sha256": "d5ae6f955f9e30e59586c871e8c39b9bb31c3c39d300f752ac1bef683c30b3d6",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedOptionalNilpotence.olean",
+              "sha256": "01d07b443d50864d2634d41b954e3b49e7c23168b99d30cb2bcbde33c4fa4f0a",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullOptionalNilpotence.olean",
+              "sha256": "d83e98cf19961e5e7dd2151307b439e390fa9ea3e1d9dbdf91dc6c1e1b9b08db",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFullVerschiebungRange.olean",
+              "sha256": "bce1506181c46b5d49ad8c5c099942cd4f37a79628a82a3cdd457e9454230f3c",
+              "hash_match": true,
+              "size_match": true
+            }
+          ],
+          "warnings_errors": []
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-full-optional-nilpotence-independent-20261105T142512Z.json",
+          "sha256": "21700becd9897a18fd006c5b90cf0d65a858c47dea4f18f804f277b2f8de272c",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-full-optional-nilpotence-independent-20261105T142512Z.log",
+              "sha256": "b7e5691208d0b22b911ea7abaea43b758be785457f4a7df16057eb3a07b50ca1",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFullOptionalNilpotenceIndependent.lean",
+              "sha256": "994a39614b33d87a2a2a6e9a194f9f590cc01ffc7968b0f0711922d8376bbd21",
+              "match": true
+            }
+          ],
+          "warnings_errors": []
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-full-optional-nilpotence-consumer-20261105T142516Z.json",
+          "sha256": "65eff3584e4565af1bdbfc27489d06b518f33f4155dc384ff3da953b644e865b",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-full-optional-nilpotence-consumer-20261105T142516Z.log",
+              "sha256": "b6a60fa366818043ce088fdc8e0066e24fbb74d4740c38fc09a77feaf8447e34",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFullOptionalNilpotenceOriginalTypeConsumer.lean",
+              "sha256": "5d8bae33d9c9f173358ccb535cae1a7b017187c957b1289aa940df71fe6fff33",
+              "match": true
+            }
+          ],
+          "warnings_errors": []
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "kernel_p": "Restricted constantCoeff(p)=0 follows map_natCast and CharP A. This proves p lies in I and I sup Ideal.span{p}=I, not that p=0 in restricted Witt ring. Helper has two universes and no P dependency.",
+    "literal_predicate": "Restricted optional predicate is exactly generic twistedVerschiebungOptionalNilpotent at actual restricted sigma/canonical V and literal I+(p). Additional full native rfl body consumer verifies this definition. Native P/Q quotient action and hproj retained.",
+    "criterion": "Unfold restricted predicate, rewrite I+(p)=I, and rfl identifies actual dependent iterate family. Criterion is existence of arbitrary j with range(V_R^j) contained in I times native j-twist. j is not identified with residue bound n.",
+    "comparison": "Existing unchanged full optional predicate is rewritten with its previously proved full constant-kernel criterion, restricted predicate with its new criterion; exists_congr applies M1860 at the same j. This derives both implications, not either predicate itself.",
+    "assumptions": "Original prime/CharP A/perfect residue/surjective rho/residue nilpotence setup retained. Predicate and comparison retain original finite/projective P, IP containment, D/F ideal action and D-span, native quotient projectivity. No new nilpotence, flatness, normal data or comparison-square premise.",
+    "native_context": "Complete original consumers preserve actual restricted/full tensor and outer actions, dependent powers and compHom restriction. Five declaration counts/universes verified as 2,2,3,3,3."
+  },
+  "scope_exclusions": [
+    "No automatic V-nilpotence assertion or residue-bound iteration exponent.",
+    "No p inversion or p=0 assertion in Witt rings.",
+    "No Prop88 conclusion, representability or geometric purity."
+  ],
+  "publication": "Private, cutoff M1834 unchanged."
+}

@@ -1,0 +1,3 @@
+# M1842 — Actual chosen theta cokernel naturality
+
+The actual chosen theta equivalences commute with the genuine chosen test-morphism maps. Four-bound naturality handles the distinct independently chosen source-twist bounds before bounded theta naturality is applied at the chosen original bounds. No equality of choice witnesses or supplied comparison square is assumed. The canonical Frobenius target and original weak-window hypotheses remain explicit. One declaration/three gates. Bundled functor/natural-isomorphism packaging and actual functor Frobenius identification remain separate. Private beyond fixed publication cutoff M1834.

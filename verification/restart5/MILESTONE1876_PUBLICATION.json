@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T15:27:14.183179+00:00",
+  "status": "checked-local; projective ideal image torsion killing; post-publication cutoff",
+  "parent_milestone": 1875,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.ProjectiveIdealImageTorsionKilling"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/ProjectiveIdealImageTorsionKilling.lean",
+      "original_sha256": "d4500448bbedbe8c04bfa3c7914e2d818a6c3596e2848000ad41553afadacff0"
+    },
+    {
+      "path": "verification/restart5/M1876_PROJECTIVE_IDEAL_IMAGE_TORSION_KILLING_REVIEW.json",
+      "original_sha256": "cdcf67f9b45a39ed8c2189767c4be11b6e616ecb9da315bcd9bdeb76dde51ad2"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1876.md",
+      "original_sha256": "f546761a6dba295e2f7d2f4be9d09961fe09e5060c30075c5b1d7437ee9e4147"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ProjectiveIdealImageTorsionKilling.json",
+      "original_sha256": "2f0399b5d643f0b19076f6715e813f4748a23ac94828ea9748a6bd6f6953ea58"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.ProjectiveIdealImageTorsionKilling.log",
+      "original_sha256": "3edf97c39dce3b1ecf282530cc1a45661094430692d5c752d42de70ec37e30e2"
+    },
+    {
+      "path": "verification/restart5/checks/projective-ideal-image-torsion-killing-consumer-20261105T152415Z.json",
+      "original_sha256": "bb441702fd664dc1570ed6960250bf158c4260289e7322744feb555f6be2371e"
+    },
+    {
+      "path": "verification/restart5/checks/projective-ideal-image-torsion-killing-consumer-20261105T152415Z.log",
+      "original_sha256": "b943edea0049d4d1adf4cd71b400ebfaf50f70ae4cccdef68edbab11b6701e70"
+    },
+    {
+      "path": "verification/restart5/checks/projective-ideal-image-torsion-killing-independent-20261105T152413Z.json",
+      "original_sha256": "15a1abce9af46cf8c272cb48181efd7b469f6843deb4d25432e01931ecb35235"
+    },
+    {
+      "path": "verification/restart5/checks/projective-ideal-image-torsion-killing-independent-20261105T152413Z.log",
+      "original_sha256": "96830f6b134537a76b249eb35d63092de58187885bbeee65bc22476425b7a952"
+    },
+    {
+      "path": "verification/restart5/probes/ProjectiveIdealImageTorsionKillingIndependent.lean",
+      "original_sha256": "61fa495d386297afe73d3d7f825f7de52f805d7a82575840dced1b7cfe2c142e"
+    },
+    {
+      "path": "verification/restart5/probes/ProjectiveIdealImageTorsionKillingOriginalTypeConsumer.lean",
+      "original_sha256": "982c4fdb01586f48c4da7e197a02dc5eb890003bdb33cc8589ddd20aa7dae306"
+    }
+  ]
+}

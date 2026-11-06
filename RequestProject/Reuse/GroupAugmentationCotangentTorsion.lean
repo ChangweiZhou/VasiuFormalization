@@ -1,6 +1,6 @@
 import RequestProject.Reuse.GroupAugmentationSquareZeroNsmul
 
--- actual group torsion implies scalar torsion of augmentation cotangent.
+-- UNCOMPILED: actual group torsion implies scalar torsion of augmentation cotangent.
 noncomputable section
 open CategoryTheory AlgebraicGeometry NeronModelInfra
 namespace GoodReductionJacobian.RelativeGroupLaw

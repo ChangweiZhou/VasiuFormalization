@@ -1,0 +1,242 @@
+{
+  "review": "M1880 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T15:46:00.637314+00:00",
+  "verdict": "PASS for generic categorical dependent iteration addition and block coherence",
+  "method": "Read-only 5 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "CategoricalDependentIterationAddition": {
+      "declarations": {
+        "dependentEndofunctorIterateAddIso": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "dependentEndofunctorIterateAddIso_zero_hom_app": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "dependentEndofunctorIterateAddIso_succ_hom_app": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "dependentNatTransIterate_add_app": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "dependentNatTransIterate_add_app_alt": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 2,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/CategoricalDependentIterationAddition.lean": {
+          "sha256": "521b5ffa25e7f59faf551bb0d54e13d60bb2e3c3c39fbc4c41ef5193c9bd311f",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/CategoricalDependentIterationAdditionIndependent.lean": {
+          "sha256": "451181133a5ecaa8292261ecbd695ff2ceb7504f8d07f82819f3eb97251c8ed0",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/CategoricalDependentIterationAdditionOriginalTypeConsumer.lean": {
+          "sha256": "089c5e1407694670e8d09f09f0ef2df936eea9c78191eefb0697f4244975090f",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.CategoricalDependentIterationAddition.json",
+          "sha256": "ad65f1909331983be2cd0d6e28d25dac084c6a4328f76b00b26d05522dc53855",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.CategoricalDependentIterationAddition.log",
+              "sha256": "7191f1ce6ce9e8fbbae415b89a4ecacdc21f7e509f0e49cd0fecea91c15ddaee",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/CategoricalDependentIterationAddition.lean",
+              "sha256": "521b5ffa25e7f59faf551bb0d54e13d60bb2e3c3c39fbc4c41ef5193c9bd311f",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/CategoricalDependentIterationAddition.olean",
+              "sha256": "4bb22d804ecbd4b2c515dc37d6bf56207c69cca8e32b3a6a014cc74543fae8f8",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/CategoricalDependentIteration.olean",
+              "sha256": "f95ff9dcebfc512b7aa259c88a1e54ac9a29e28f76b51359e049fd80d33b251e",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.ilean",
+              "sha256": "b37e8bdd9a42dcf9727af2dab807fa18a900b657960df9019238c9ee8c2c6a1b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.ilean.hash",
+              "sha256": "1d80f69f2e3c179342582b68d28cb82cf4417b2f2bd19e3f45e0b98fa158635b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.ir",
+              "sha256": "d548823ba5cf8cdbe8d9927f94c496dda7ac82075e7124bc689080c8def2dc6f",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.ir.hash",
+              "sha256": "b009678c4b65783739883b95d4cbed4ebb9d4cd31f2b23bd6bcbb30d39dc8c62",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.olean",
+              "sha256": "3cadddea5e849cdbbe8da44e617d0c330f872394366039324c5d5bc5d3946620",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.olean.hash",
+              "sha256": "573f790766cdfef168aaf488e6c4d3e1fc8a1872e71f64635cf8b8811c125b26",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.olean.private",
+              "sha256": "1c994f7e0d6b6cdf5fb3dec486ce2f7239727a36d9665d49ae256b1e27ac59ba",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.olean.private.hash",
+              "sha256": "641bf59916363a363ad9141d2a2259b9d90f00300ca2ee206fa6696431709d9e",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.olean.server",
+              "sha256": "76bd5afacb77547ae42d24d9b69f191df4f330ed61ada1c354ee45f23abcb2fe",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.olean.server.hash",
+              "sha256": "a01bb40a9cd8b8c598dc3eb44e88e8cea092a53bb1bc9775bc4abed8335faa98",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Whiskering.trace",
+              "sha256": "b564d6cf5c9a9ae6a9ef49ef2f0ab84060f167ec8a731e7bc924e560dc5cb9bc",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/categorical-iteration-addition-independent-20261105T154453Z.json",
+          "sha256": "e2f7eba57e10c5ad057877db935adfd80f7549e6d1e87ce508bf430521303ded",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/categorical-iteration-addition-independent-20261105T154453Z.log",
+              "sha256": "cf8b99cf9a528487fd31e4b5b63ff1c4654d65936e28b9deba701022900c1f58",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/CategoricalDependentIterationAdditionIndependent.lean",
+              "sha256": "451181133a5ecaa8292261ecbd695ff2ceb7504f8d07f82819f3eb97251c8ed0",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/categorical-iteration-addition-consumer-20261105T154455Z.json",
+          "sha256": "67a47eee4582d2ea463da7d8b7b55c2b93125e15b0ca11767b9494931e8df49a",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/categorical-iteration-addition-consumer-20261105T154455Z.log",
+              "sha256": "341f6482d471ec4a15f5fe109f434334a38ac689e027421916a79c398f32cf4e",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/CategoricalDependentIterationAdditionOriginalTypeConsumer.lean",
+              "sha256": "089c5e1407694670e8d09f09f0ef2df936eea9c78191eefb0697f4244975090f",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true,
+      "consumer_signature_note": "Addition Iso consumer curries n as an explicit binder (m n : Nat), definition returns (n : Nat)\u2192; identical dependent type under binder currying. Audit parser normalized only in memory. Recursive equation-style source unchanged.",
+      "diagnostics": {
+        "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.CategoricalDependentIterationAddition.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/categorical-iteration-addition-independent-20261105T154453Z.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/categorical-iteration-addition-consumer-20261105T154455Z.log": []
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "context": "Arbitrary category C with independent object/morphism universes, endofunctor F and arbitrary eta:Id\u2192F. No additional coherence or eta(FX)=F.map(eta X) premise.",
+    "addition_iso": "Existing recursive E_(m+n) naturally isomorphic to E_m\u22d9E_n. Recursion on n: inverse right unitor at zero; right whiskering previous Iso by F followed by associator at successor. Zero hom component identity, successor F.map previous component.",
+    "direct_block_identity": "eta_(m+n)(X) followed by addition hom component equals eta_m(X) followed by eta_n(E_m X). Induction uses eta naturality at addition hom component, functor identity map and category associativity.",
+    "reordered_identity": "Same left side equals eta_n(X) followed by E_n.map(eta_m(X)), directly by naturality of the already constructed eta_n at eta_m(X). This does not replace eta(E X) by E.map eta.",
+    "consumer_coverage": "Five full signatures, full Iso reconstruction with both NatTrans app/naturality fields, both inverse identities, plus both component inverse laws. Two universes each, standard axioms only.",
+    "exclusions": [
+      "actual Witt/window specialization",
+      "additional tensor flattening coherence",
+      "optional nilpotence",
+      "healthiness or integral-model extension"
+    ],
+    "diagnostics": "Three final logs clean; two failed sources preserved."
+  },
+  "preserved_failures": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/CategoricalDependentIterationAdditionFailedCompObjNormalization.lean",
+      "sha256": "b159492dd878a61ffe02d40c39b52eb3cf638b1e8ea68320d557c0d993fdcd62"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/CategoricalDependentIterationAdditionFailedWhiskerImportAndIdMap.lean",
+      "sha256": "9738d1b289f8e1f5b9247f0fc18c864bdf67af55b39e8926552f3b6e04f24bd9"
+    }
+  ],
+  "publication": "Private beyond M1834 cutoff."
+}

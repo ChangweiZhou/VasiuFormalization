@@ -1,0 +1,38 @@
+import RequestProject.Reuse.WittCharPFrobeniusNilThetaWindowFunctorIso
+noncomputable section
+namespace VasiuICM
+open CategoryTheory TensorProduct
+universe uA uK uT uP
+variable (p : ℕ) [Fact p.Prime]
+  (A : Type uA) [CommRing A] [CharP A p]
+  (k : Type uK) [Field k] [CharP k p] [PerfectRing k p]
+  (ρ : A →+* k) (hρ : Function.Surjective ρ)
+  (n : ℕ) (hn : (RingHom.ker ρ)^n = ⊥)
+def consume_iso (X : (WeakFrameWindow.{uA,max uA uP} (wittCharPRestrictedSubring p A k ρ hρ n hn) (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) (wittCharPRestrictedDividedFrobenius p A k ρ hρ n hn))) : ((VasiuFrobeniusNilTest.twistFunctor.{uA,uT} A p) ⋙ (wittCharPRestrictedWindowNilFunctor.{uA,uK,uT,max uA uP} p A k ρ hρ n hn).obj X) ≅ (wittCharPRestrictedWindowNilFunctor.{uA,uK,uT,max uA uP} p A k ρ hρ n hn).obj ((wittCharPRestrictedFrobeniusWindowFunctor.{uA,uK,uP} p A k ρ hρ n hn).obj X) := (wittCharPFrobeniusNilThetaWindowFunctorIso.{uA,uK,uT,uP} p A k ρ hρ n hn X)
+def consume_literalOldThetaBody (X : (WeakFrameWindow.{uA,max uA uP} (wittCharPRestrictedSubring p A k ρ hρ n hn) (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) (wittCharPRestrictedDividedFrobenius p A k ρ hρ n hn))) : ((VasiuFrobeniusNilTest.twistFunctor.{uA,uT} A p) ⋙ (wittCharPRestrictedWindowNilFunctor.{uA,uK,uT,max uA uP} p A k ρ hρ n hn).obj X) ≅ (wittCharPRestrictedWindowNilFunctor.{uA,uK,uT,max uA uP} p A k ρ hρ n hn).obj ((wittCharPRestrictedFrobeniusWindowFunctor.{uA,uK,uP} p A k ρ hρ n hn).obj X) := by
+  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) X (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) X.hodge X.ideal_hodge
+  letI := ringHomTensorAddCommGroup (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) X
+  letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) X
+  letI := ringHomTensorAddCommGroup (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) X.hodge
+  letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) X.hodge
+  letI := ringHomTensor_finite (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) X
+  letI := ringHomTensor_projective (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) X
+  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) (ringHomTensorCarrier (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) X) (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) (LinearMap.range (ringHomTensorMap (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) X.hodge X X.hodge.subtype) ⊔ (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) • (⊤ : Submodule (wittCharPRestrictedSubring p A k ρ hρ n hn) (ringHomTensorCarrier (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) X))) le_sup_right
+  exact wittCharPFrobeniusNilThetaFunctorIso.{uA,uK,uT,max uA uP} p A k ρ hρ n hn X X.hodge X.ideal_hodge X.divided X.frobenius X.ideal_action X.divided_span X.quotient_projective
+example (X : (WeakFrameWindow.{uA,max uA uP} (wittCharPRestrictedSubring p A k ρ hρ n hn) (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) (wittCharPRestrictedDividedFrobenius p A k ρ hρ n hn))) : (wittCharPFrobeniusNilThetaWindowFunctorIso.{uA,uK,uT,uP} p A k ρ hρ n hn X) = consume_literalOldThetaBody.{uA,uK,uT,uP} p A k ρ hρ n hn X := rfl
+example (X : (WeakFrameWindow.{uA,max uA uP} (wittCharPRestrictedSubring p A k ρ hρ n hn) (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) (wittCharPRestrictedDividedFrobenius p A k ρ hρ n hn))) : let e : ((VasiuFrobeniusNilTest.twistFunctor.{uA,uT} A p) ⋙ (wittCharPRestrictedWindowNilFunctor.{uA,uK,uT,max uA uP} p A k ρ hρ n hn).obj X) ≅ (wittCharPRestrictedWindowNilFunctor.{uA,uK,uT,max uA uP} p A k ρ hρ n hn).obj ((wittCharPRestrictedFrobeniusWindowFunctor.{uA,uK,uP} p A k ρ hρ n hn).obj X) := (wittCharPFrobeniusNilThetaWindowFunctorIso.{uA,uK,uT,uP} p A k ρ hρ n hn X); e = ({
+    hom := e.hom
+    inv := e.inv
+    hom_inv_id := e.hom_inv_id
+    inv_hom_id := e.inv_hom_id } : ((VasiuFrobeniusNilTest.twistFunctor.{uA,uT} A p) ⋙ (wittCharPRestrictedWindowNilFunctor.{uA,uK,uT,max uA uP} p A k ρ hρ n hn).obj X) ≅ (wittCharPRestrictedWindowNilFunctor.{uA,uK,uT,max uA uP} p A k ρ hρ n hn).obj ((wittCharPRestrictedFrobeniusWindowFunctor.{uA,uK,uP} p A k ρ hρ n hn).obj X)) := by
+  intro e
+  rfl
+example (X : (WeakFrameWindow.{uA,max uA uP} (wittCharPRestrictedSubring p A k ρ hρ n hn) (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) (wittCharPRestrictedDividedFrobenius p A k ρ hρ n hn))) : (wittCharPFrobeniusNilThetaWindowFunctorIso.{uA,uK,uT,uP} p A k ρ hρ n hn X).hom = ({
+    app := (wittCharPFrobeniusNilThetaWindowFunctorIso.{uA,uK,uT,uP} p A k ρ hρ n hn X).hom.app
+    naturality := (wittCharPFrobeniusNilThetaWindowFunctorIso.{uA,uK,uT,uP} p A k ρ hρ n hn X).hom.naturality } : _ ) := rfl
+example (X : (WeakFrameWindow.{uA,max uA uP} (wittCharPRestrictedSubring p A k ρ hρ n hn) (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) (wittCharPRestrictedDividedFrobenius p A k ρ hρ n hn))) : (wittCharPFrobeniusNilThetaWindowFunctorIso.{uA,uK,uT,uP} p A k ρ hρ n hn X).inv = ({
+    app := (wittCharPFrobeniusNilThetaWindowFunctorIso.{uA,uK,uT,uP} p A k ρ hρ n hn X).inv.app
+    naturality := (wittCharPFrobeniusNilThetaWindowFunctorIso.{uA,uK,uT,uP} p A k ρ hρ n hn X).inv.naturality } : _ ) := rfl
+example (X : (WeakFrameWindow.{uA,max uA uP} (wittCharPRestrictedSubring p A k ρ hρ n hn) (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) (wittCharPRestrictedDividedFrobenius p A k ρ hρ n hn))) (T : AugmentationNilAlgebra.{uA,uT} A) : ((wittCharPFrobeniusNilThetaWindowFunctorIso.{uA,uK,uT,uP} p A k ρ hρ n hn X).hom.app T).hom = (wittCharPFrobeniusNilThetaChosenWindowCokernelEquiv.{uA,uK,uT,uP} p A k ρ hρ n hn T X).toAddMonoidHom := wittCharPFrobeniusNilThetaWindowFunctorIso_hom_app.{uA,uK,uT,uP} p A k ρ hρ n hn X T
+example (X : (WeakFrameWindow.{uA,max uA uP} (wittCharPRestrictedSubring p A k ρ hρ n hn) (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) (wittCharPRestrictedDividedFrobenius p A k ρ hρ n hn))) (T : AugmentationNilAlgebra.{uA,uT} A) : ((wittCharPFrobeniusNilThetaWindowFunctorIso.{uA,uK,uT,uP} p A k ρ hρ n hn X).inv.app T).hom = (wittCharPFrobeniusNilThetaChosenWindowCokernelEquiv.{uA,uK,uT,uP} p A k ρ hρ n hn T X).symm.toAddMonoidHom := wittCharPFrobeniusNilThetaWindowFunctorIso_inv_app.{uA,uK,uT,uP} p A k ρ hρ n hn X T
+end VasiuICM

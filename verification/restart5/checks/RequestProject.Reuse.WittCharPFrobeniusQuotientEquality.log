@@ -1,0 +1,193 @@
+import took 1.62s
+RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.lean:37:6: warning: unused variable `opσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.lean:38:6: warning: unused variable `specσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.lean:39:6: warning: unused variable `hpσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+tactic execution of Lean.Parser.Tactic.refine took 154ms
+tactic execution of Lean.Parser.Tactic.refine took 142ms
+typeclass inference of AddZero took 357ms
+typeclass inference of AddZero took 517ms
+typeclass inference of AddCommGroup took 383ms
+tactic execution of Lean.Parser.Tactic.apply took 235ms
+tactic execution of Lean.Parser.Tactic.obtain took 1.27s
+tactic execution of Lean.Parser.Tactic.exact took 175ms
+typeclass inference of AddGroup took 140ms
+typeclass inference of DFunLike took 559ms
+instantiate metavars took 143ms
+let-to-have transformation took 752ms
+type checking took 940ms
+elaboration took 956ms
+RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.lean:79:6: warning: unused variable `opσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.lean:80:6: warning: unused variable `specσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RequestProject/Reuse/WittCharPFrobeniusQuotientEquality.lean:81:6: warning: unused variable `hpσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of CoeFun took 975ms
+typeclass inference of CoeFun took 854ms
+tactic execution of Lean.Parser.Tactic.refine took 146ms
+tactic execution of Lean.Parser.Tactic.refine took 132ms
+typeclass inference of DFunLike took 831ms
+let-to-have transformation took 939ms
+type checking took 925ms
+elaboration took 852ms
+VasiuICM.wittCharPFrobeniusQuotientMaps_equal.{u_1, u_2, u_3,
+  u_4} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (P : Type u_4) [inst_10 : AddCommGroup.{u_4} P]
+  [inst_11 : Module.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_12 : Module.Finite.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_13 : Module.Projective.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_4}
+      (HSMul.hSMul.{u_1, u_4, u_4}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_4})
+      Q)
+  (D : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P)
+  (F : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P P)
+  (hact :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P) (q : ↥Q),
+      Eq.{u_4 + 1} (↑q) (HSMul.hSMul.{u_1, u_4, u_4} (↑a) v) →
+        Eq.{u_4 + 1} (D q)
+          (HSMul.hSMul.{u_1, u_4, u_4} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F v)))
+  (hD :
+    Eq.{u_4 + 1}
+      (Submodule.span.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_4, u_4 + 1} ⇑D))
+      Top.top.{u_4})
+  (hproj :
+    Module.Projective.{u_1, u_4}
+      (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (HasQuotient.Quotient.{u_4, u_4} P Q)),
+  have opσ :=
+    VasiuICM.wittCharPOriginalRestrictedFrobeniusOperators.{u_1, u_2, u_4} p A k ρ hρ n hn P Q hIP D F hact hD hproj;
+  have specσ := ⋯;
+  have hpσ := ⋯;
+  Eq.{max (max (u_1 + 1) (u_4 + 1)) (u_3 + 1)}
+    (VasiuICM.wittCharPFrobeniusQuotientTestMap.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn X d hd P Q hIP D F hact hD hproj)
+    (VasiuICM.wittCharPFrobeniusQuotientWindowMap.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn X d hd P Q hIP D F hact hD hproj)
+'VasiuICM.wittCharPFrobeniusQuotientMaps_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.57s
+VasiuICM.wittCharPFrobeniusQuotientMaps_equal_apply.{u_1, u_2, u_3,
+  u_4} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (P : Type u_4) [inst_10 : AddCommGroup.{u_4} P]
+  [inst_11 : Module.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_12 : Module.Finite.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_13 : Module.Projective.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_4}
+      (HSMul.hSMul.{u_1, u_4, u_4}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_4})
+      Q)
+  (D : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P)
+  (F : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P P)
+  (hact :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P) (q : ↥Q),
+      Eq.{u_4 + 1} (↑q) (HSMul.hSMul.{u_1, u_4, u_4} (↑a) v) →
+        Eq.{u_4 + 1} (D q)
+          (HSMul.hSMul.{u_1, u_4, u_4} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F v)))
+  (hD :
+    Eq.{u_4 + 1}
+      (Submodule.span.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_4, u_4 + 1} ⇑D))
+      Top.top.{u_4})
+  (hproj :
+    Module.Projective.{u_1, u_4}
+      (HasQuotient.Quotient.{u_1, u_1} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (HasQuotient.Quotient.{u_4, u_4} P Q)),
+  have opσ :=
+    VasiuICM.wittCharPOriginalRestrictedFrobeniusOperators.{u_1, u_2, u_4} p A k ρ hρ n hn PPANIC at _private.Lean.LibrarySuggestions.SymbolFrequency.0.Lean.Environment.unsafeRunMetaM Lean.LibrarySuggestions.SymbolFrequency:75:24: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.(invalid MessageData.lazy, missing context)
+backtrace:
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(+0xa1452be) [0x7fc16b59d2be]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(lean_panic_fn+0x1c) [0x7fc16b59d74c]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(l_Lean_LibrarySuggestions_SineQuaNon_initFn___lam__2_00___x40_Lean_LibrarySuggestions_SineQuaNon_1146880649____hygCtx___hyg_2____boxed+0x9) [0x7fc1689c2799]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(lean_apply_3+0x149) [0x7fc16b5ac429]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(l___private_Init_Data_Array_Basic_0__Array_mapMUnsafe_map___at___00Lean_mkModuleData_spec__0+0x1f6) [0x7fc168b12856]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(l_Lean_mkModuleData+0x87) [0x7fc168b12b77]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(l_Lean_writeModule+0xa0) [0x7fc168b13290]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(lean_apply_1+0x793) [0x7fc16b5a9333]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(l_Lean_profileitIOUnsafe___redArg___lam__0+0xb) [0x7fc164dcc01b]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(lean_apply_1+0xb53) [0x7fc16b5a96f3]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(lean_apply_1+0xb53) [0x7fc16b5a96f3]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(lean_profileit+0x83) [0x7fc16b494863]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(l_Lean_profileitIOUnsafe___redArg+0x82) [0x7fc164dcc1d2]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(l_Lean_Elab_runFrontend+0xd40) [0x7fc16add8860]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(lean_shell_main+0x3c84) [0x7fc168acbe14]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(+0x264e182) [0x7fc163aa6182]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/../lib/lean/libleanshared.so(lean_main+0x21e) [0x7fc163aa660e]
+/lib/x86_64-linux-gnu/libc.so.6(+0x29ca8) [0x7fc16126aca8]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x85) [0x7fc16126ad65]
+/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean(_start+0x2a) [0x563baaef28da]
+.olean serialization took 155s
+ Q hIP D F hact hD hproj;
+  have specσ := ⋯;
+  have hpσ := ⋯;
+  ∀
+    (z :
+      VasiuICM.wittCharPUnitizationRelativeCokernel.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn X d hd P Q hIP D F hact hD
+        hproj),
+    Eq.{max (max (u_1 + 1) (u_4 + 1)) (u_3 + 1)}
+      ((VasiuICM.wittCharPFrobeniusQuotientTestMap.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn X d hd P Q hIP D F hact hD
+          hproj)
+        z)
+      ((VasiuICM.wittCharPFrobeniusQuotientWindowMap.{u_1, u_2, u_3, u_4} p A k ρ hρ n hn X d hd P Q hIP D F hact hD
+          hproj)
+        z)
+'VasiuICM.wittCharPFrobeniusQuotientMaps_equal_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.23s
+cumulative profiling times:
+	.olean serialization 155s
+	attribute application 0.84ms
+	elaboration 4.74s
+	fix level params 11ms
+	import 1.62s
+	initialization 33.7ms
+	instantiate metavars 165ms
+	interpretation 442ms
+	let-to-have transformation 1.69s
+	linting 53.9ms
+	parsing 23.7ms
+	process pre-definitions 16.5ms
+	share common exprs 40.2ms
+	tactic execution 2.86s
+	type checking 1.87s
+	typeclass inference 11.4s

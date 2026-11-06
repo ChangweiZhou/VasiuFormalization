@@ -1,0 +1,3 @@
+# M1888 — Actual Conditional Window Nil Functor P Factor
+
+The actual positive window Hom factor obtained from explicit optional V-nilpotence induces a genuine existing Nil-functor natural transformation. Its additive components multiply by p to the components induced by the literal iterated window Frobenius Hom. The linear comparison is derived internally, and the original Gamma Hom and its factor equation are retained. This does not yet identify the result with iterated test Frobenius, assert pointwise p-surjectivity, construct a representing scheme, or prove geometric p-divisibility/healthiness. Private beyond publication M1834.

@@ -1,0 +1,212 @@
+{
+  "review": "M1867 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T14:52:37.948411+00:00",
+  "verdict": "PASS for Actual categorical restricted Frobenius functor/V-natural-transformation iteration with native nested linear readbacks.",
+  "method": "Read-only 10 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPRestrictedFrobeniusWindowIteration": {
+      "declarations": {
+        "wittCharPRestrictedFrobeniusWindowFunctorIterate": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestrictedFrobeniusWindowFunctorIterate_zero": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestrictedFrobeniusWindowFunctorIterate_succ": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestrictedFrobeniusWindowNatTransIterate": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestrictedFrobeniusWindowNatTransIterate_zero_app": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestrictedFrobeniusWindowNatTransIterate_succ_app": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestrictedFrobeniusWindowNatTransIterate_succ_app_alt": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestrictedFrobeniusWindowNatTransIterate_zero_linear": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestrictedFrobeniusWindowNatTransIterate_succ_linear": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestrictedFrobeniusWindowNatTransIterate_succ_linear_alt": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIteration.lean": {
+          "sha256": "ef931cd823cc4ed85532199ff41707270b3f2355e6d02e4ac53f56008f1a18c1",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationIndependent.lean": {
+          "sha256": "e65505e4943ec74c724b5957ba13eca76a7568f38ad90dbc755fb0c66d5fb6e9",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationOriginalTypeConsumer.lean": {
+          "sha256": "6f3ca66b04bfdd25fa70fd6e735a0db541dc5e7f7e181d32ca20f786aafee7d7",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowIteration.json",
+          "sha256": "c4a0500166584677bf8d9672f648510b424a39f04487f63cac7113d9310a9b2f",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowIteration.log",
+              "sha256": "1486e6601c9eed8efb6bfe666de9d2d851dde3e521975d2c99227f2f515e765e",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIteration.lean",
+              "sha256": "ef931cd823cc4ed85532199ff41707270b3f2355e6d02e4ac53f56008f1a18c1",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowIteration.olean",
+              "sha256": "31a4df4b187028a2a3df4786abeedca6c581a11a01a2e7cff30c6bd015fe7530",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/CategoricalDependentIteration.olean",
+              "sha256": "f95ff9dcebfc512b7aa259c88a1e54ac9a29e28f76b51359e049fd80d33b251e",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowNatTrans.olean",
+              "sha256": "5c3c0a3c8b726dbc43a9dce009fc629fc8b937aa58632c20fb43f7d32d105138",
+              "hash_match": true,
+              "size_match": true
+            }
+          ],
+          "warnings_errors": []
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1867-independent-20261105T145049Z.json",
+          "sha256": "13294be83f2be6b297745524b71f815a05106730cea87f60fa22ca28d245647f",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1867-independent-20261105T145049Z.log",
+              "sha256": "4302d964102a8801ecb72a9ca436a44034846319a5ccb5aaef237d35fa9672d3",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationIndependent.lean",
+              "sha256": "e65505e4943ec74c724b5957ba13eca76a7568f38ad90dbc755fb0c66d5fb6e9",
+              "match": true
+            }
+          ],
+          "warnings_errors": []
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1867-consumer-20261105T145100Z.json",
+          "sha256": "3589a97b53ec8a5747d172d1685e24dd895dc5f9818043ed4f9213014b4a2b32",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/m1867-consumer-20261105T145100Z.log",
+              "sha256": "1d0cdf0b7fbf99ba0c65330600dbea823cbfe7945ab9b9445e0894bdfa8234f3",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationOriginalTypeConsumer.lean",
+              "sha256": "6f3ca66b04bfdd25fa70fd6e735a0db541dc5e7f7e181d32ca20f786aafee7d7",
+              "match": true
+            }
+          ],
+          "warnings_errors": []
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "definitions": "Actual functor iterate and V NatTrans iterate are literal specializations of M1866 to the existing restricted Frobenius window endofunctor and actual V NatTrans. No supplied iterate family or replaced maps.",
+    "recursion": "Functor zero is identity, successor is previous functor followed by actual Frobenius functor. Transformation zero component is identity. Successor is previous component followed by actual V morphism of the current iterated window; alternate successor is original V followed by actual Frobenius map of previous component, proved by M1866 naturality.",
+    "linear_readbacks": "Zero underlying LinearMap is id; successor is current-window V.toLinearMap.comp previous component; alternate successor is actual WindowMap(previous component).toLinearMap.comp original V.toLinearMap. Alternate linear equality is congrArg toLinearMap of checked component equality. These are native nested window carriers, not flattened coefficient-power tensor carriers.",
+    "consumer_coverage": "All ten exact native declaration types plus literal functor/NatTrans bodies, complete constructors and explicit functor laws/naturality field checks. Three universes each, with actual category carrier max uA uP and independent residue universe. Original residue n and iteration j independent.",
+    "assumptions": "Actual characteristic-p nilpotent-perfect-residue setup; existing bundled weak windows supply original module/operator properties. No new normal coordinates, nilpotence or comparison hypotheses."
+  },
+  "scope_exclusions": [
+    "No identification with previous restricted/full dependent tensor V-iterate families.",
+    "No flattening equivalence for carriers or Hodge/operators proved here.",
+    "No categorical equivalence, automatic nilpotence, Prop88 or geometry."
+  ],
+  "publication": "Private; M1834 cutoff unchanged."
+}

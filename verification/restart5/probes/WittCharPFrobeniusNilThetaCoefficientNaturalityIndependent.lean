@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPFrobeniusNilThetaCoefficientNaturality
+set_option pp.universes true
+#check @VasiuICM.wittUnitizationRestrictedCoefficientMap
+#print axioms VasiuICM.wittUnitizationRestrictedCoefficientMap
+#check @VasiuICM.wittUnitizationRestrictedCoefficientMap_coe
+#print axioms VasiuICM.wittUnitizationRestrictedCoefficientMap_coe
+#check @VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_natural
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_natural

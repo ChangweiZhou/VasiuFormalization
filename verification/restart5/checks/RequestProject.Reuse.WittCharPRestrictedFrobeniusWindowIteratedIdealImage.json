@@ -1,0 +1,64 @@
+{
+  "module": "RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowIteratedIdealImage",
+  "start_utc": "2026-11-05T15:39:41.204060+00:00",
+  "source_sha256": "81caa02ef8824e382b5235ce9ef1f0cae8f705ed09c4c9a0f961d0408e76f4b3",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowIteratedIdealImage.olean",
+    "RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowIteratedIdealImage.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowIteration": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowIteration.olean",
+        "bytes": 148744,
+        "sha256": "31a4df4b187028a2a3df4786abeedca6c581a11a01a2e7cff30c6bd015fe7530"
+      }
+    ],
+    "RequestProject.Reuse.RingHomTensorMapIdealImage": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/RingHomTensorMapIdealImage.olean",
+        "bytes": 133976,
+        "sha256": "82d60c047d74cb3dc1c662309d359b896668c9b24b1d502482690a69d9b5f06a"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPRestrictedPTorsionZeroHead": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedPTorsionZeroHead.olean",
+        "bytes": 86464,
+        "sha256": "4af156ce6c9390e2b7082b383168da911a915d1377154d8c8c0eb8bdc9686532"
+      }
+    ],
+    "RequestProject.Reuse.ProjectiveIdealImageTorsionKilling": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/ProjectiveIdealImageTorsionKilling.olean",
+        "bytes": 156136,
+        "sha256": "3e0e160f3e054e392643a4a5029fc0568666491204e1efcca8ef19b610bc5a14"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T15:39:49.349242+00:00",
+  "log_sha256": "3e893ceb9e334678eb6140f6439c1a3d36137722127675160a458a5b6777855f",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowIteratedIdealImage.olean",
+      "bytes": 173248,
+      "sha256": "a5e3cac981bdbc12af3156bbc445848878203e6abf68a7b7bc943392e68a4ec2"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+interpretation of Batteries.Tactic.Alias.aliasExt took 179ms
+interpretation of Mathlib.Tactic.normNum1 took 112ms
+import took 10.5s
+typeclass inference of Module took 444ms
+typeclass inference of HSMul took 330ms
+typeclass inference of HSMul took 283ms
+interpretation of Batteries.Linter.UnreachableTactic.unreachableTacticLinter._lam_0._boxed took 181ms
+elaboration took 150ms
+typeclass inference of HPow took 193ms
+typeclass inference of Semiring took 117ms
+typeclass inference of AddCommMonoid took 105ms
+elaboration took 371ms
+typeclass inference of AddZeroClass took 288ms
+typeclass inference of AddCommMonoid took 347ms
+typeclass inference of HSMul took 623ms
+tactic execution of Lean.Parser.Tactic.refine took 152ms
+typeclass inference of AddZero took 389ms
+typeclass inference of AddZero took 396ms
+typeclass inference of AddGroup took 104ms
+typeclass inference of CoeFun took 308ms
+typeclass inference of CoeFun took 325ms
+typeclass inference of HSMul took 321ms
+tactic execution of Lean.Parser.Tactic.change took 287ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 706ms
+typeclass inference of CoeFun took 429ms
+typeclass inference of CoeFun took 341ms
+typeclass inference of HSMul took 381ms
+tactic execution of Lean.Parser.Tactic.change took 139ms
+typeclass inference of FunLike took 345ms
+typeclass inference of AddMonoid took 311ms
+typeclass inference of AddMonoidHomClass took 342ms
+type checking took 818ms
+elaboration took 779ms
+VasiuICM.wittCharPUnitizationRelativeWindowCokernelMap_nsmul_of_eq.{u_1, u_2, u_3, u_4,
+  u_5} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1}) (X : Type u_3)
+  [inst_6 : NonUnitalCommRing.{u_3} X] [inst_7 : Module.{u_1, u_3} A X] [inst_8 : IsScalarTower.{u_1, u_3, u_3} A X X]
+  [inst_9 : SMulCommClass.{u_1, u_3, u_3} A X X] (d : Nat)
+  (hd :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3} (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A X)) d)
+      Bot.bot.{max u_1 u_3})
+  (P : Type u_4) [inst_10 : AddCommGroup.{u_4} P]
+  [inst_11 : Module.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_12 : Module.Finite.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  [inst_13 : Module.Projective.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P]
+  (Q : Submodule.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P)
+  (hIP :
+    LE.le.{u_4}
+      (HSMul.hSMul.{u_1, u_4, u_4}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_4})
+      Q)
+  (D : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q) P)
+  (F : LinearMap.{u_1, u_1, u_4, u_4} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P P)
+  (hact :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P) (q : ↥Q),
+      Eq.{u_4 + 1} (↑q) (HSMul.hSMul.{u_1, u_4, u_4} (↑a) v) →
+        Eq.{u_4 + 1} (D q)
+          (HSMul.hSMul.{u_1, u_4, u_4} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F v)))
+  (hD :
+    Eq.{u_4 + 1}
+      (Submodule.span.{u_1, u_4} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_4, u_4 + 1} ⇑D))
+      Top.top.{u_4})
+  (P2 : Type u_5) [inst_14 : AddCommGroup.{u_5} P2]
+  [inst_15 : Module.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P2]
+  [inst_16 : Module.Finite.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P2]
+  [inst_17 : Module.Projective.{u_1, u_5} (↥(VasiuICM.wittChar.olean serialization took 2.77s
+PRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P2]
+  (Q2 : Submodule.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P2)
+  (hIP2 :
+    LE.le.{u_5}
+      (HSMul.hSMul.{u_1, u_5, u_5}
+        (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+        Top.top.{u_5})
+      Q2)
+  (D2 : LinearMap.{u_1, u_1, u_5, u_5} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q2) P2)
+  (F2 : LinearMap.{u_1, u_1, u_5, u_5} (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P2 P2)
+  (hact2 :
+    ∀ (a : ↥(RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn)))
+      (v : P2) (q : ↥Q2),
+      Eq.{u_5 + 1} (↑q) (HSMul.hSMul.{u_1, u_5, u_5} (↑a) v) →
+        Eq.{u_5 + 1} (D2 q)
+          (HSMul.hSMul.{u_1, u_5, u_5} ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn) a)
+            (F2 v)))
+  (hD2 :
+    Eq.{u_5 + 1}
+      (Submodule.span.{u_1, u_5} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+        (Set.range.{u_5, u_5 + 1} ⇑D2))
+      Top.top.{u_5})
+  (a b :
+    LinearMap.{u_1, u_1, u_4, u_5} (RingHom.id.{u_1} ↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      P P2)
+  (ha : ∀ (q : ↥Q), Membership.mem.{u_5, u_5} Q2 (a ↑q)) (haF : ∀ (x : P), Eq.{u_5 + 1} (a (F x)) (F2 (a x)))
+  (haD : ∀ (q : ↥Q), Eq.{u_5 + 1} (a (D q)) (D2 (Subtype.mk.{u_5 + 1} (a ⋯) ⋯)))
+  (hb : ∀ (q : ↥Q), Membership.mem.{u_5, u_5} Q2 (b ↑q)) (hbF : ∀ (x : P), Eq.{u_5 + 1} (b ⋯) (F2 ⋯))
+  (hbD : ∀ (q : ↥Q), Eq.{u_5 + 1} ⋯ ⋯) (r : Nat), ⋯ → ⋯
+'VasiuICM.wittCharPUnitizationRelativeWindowCokernelMap_nsmul_of_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 937ms
+cumulative profiling times:
+	.olean serialization 2.77s
+	attribute application 0.58ms
+	elaboration 2.34s
+	fix level params 3.21ms
+	import 10.5s
+	initialization 119ms
+	instantiate metavars 17.2ms
+	interpretation 2.8s
+	let-to-have transformation 0.317ms
+	linting 13.6ms
+	parsing 8.75ms
+	process pre-definitions 4.16ms
+	share common exprs 13.4ms
+	tactic execution 1.6s
+	type checking 820ms
+	typeclass inference 12.4s

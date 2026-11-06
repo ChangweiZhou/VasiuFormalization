@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPRestrictedConstantKernelP
+set_option pp.universes true
+#check @VasiuICM.wittCharPRestricted_p_mem_constantKernel
+#print axioms VasiuICM.wittCharPRestricted_p_mem_constantKernel
+#check @VasiuICM.wittCharPRestricted_constantKernel_sup_p
+#print axioms VasiuICM.wittCharPRestricted_constantKernel_sup_p

@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPFrobeniusWindowNatTrans
+set_option pp.universes true
+#check @VasiuICM.wittCharPFrobeniusWindowNatTrans
+#print axioms VasiuICM.wittCharPFrobeniusWindowNatTrans
+#check @VasiuICM.wittCharPFrobeniusWindowNatTrans_app
+#print axioms VasiuICM.wittCharPFrobeniusWindowNatTrans_app

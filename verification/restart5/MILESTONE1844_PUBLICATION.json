@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T13:21:02.542327+00:00",
+  "status": "checked-local; actual theta nil-functor natural isomorphism; post-publication cutoff",
+  "parent_milestone": 1843,
+  "parent_commit": "b65b8667c055834c02f33202c323e547e98adef0",
+  "modules": [
+    "RequestProject.Reuse.WittCharPFrobeniusNilThetaFunctorIso"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPFrobeniusNilThetaFunctorIso.lean",
+      "original_sha256": "d42cc595d0a51356256caf5b6b613dd99090adab2019b2f89eff2a0d818e4e26"
+    },
+    {
+      "path": "verification/restart5/M1844_ACTUAL_THETA_NIL_FUNCTOR_NATURAL_ISOMORPHISM_REVIEW.json",
+      "original_sha256": "be7c5a96e9fd0b4a2b5ecea8db77745d72ac46b1da87cde62affb56aa66d1ce6"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1844.md",
+      "original_sha256": "eea4bd2694d01a38b948d2a9dbca49a2df2267ba558a03a7058247258be808fe"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFrobeniusNilThetaFunctorIso.json",
+      "original_sha256": "a2aa219d9d5d1a5b57c699ee42cae94eb9395d6f79e341e1fa1a1e7dc7de8173"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPFrobeniusNilThetaFunctorIso.log",
+      "original_sha256": "f783f28b89a57a53c23969937220c9b26305097cc41aeb44fcb6021bcce87322"
+    },
+    {
+      "path": "verification/restart5/checks/theta-functor-iso-consumer-v2-20261105T131756Z.json",
+      "original_sha256": "8b37efd1ad011284beca65ed2b789e6c328320e7d8eeffbd9fdb4817e581a045"
+    },
+    {
+      "path": "verification/restart5/checks/theta-functor-iso-consumer-v2-20261105T131756Z.log",
+      "original_sha256": "dbb65b9563fbdf36c477b55d255eda671de5aa997923f069f401c63ac59a95c4"
+    },
+    {
+      "path": "verification/restart5/checks/theta-functor-iso-independent-20261105T131636Z.json",
+      "original_sha256": "ef9cd8f5521b131b62df4c0eac3f695354a40e03e208e4c9ec8eca7abd4940c0"
+    },
+    {
+      "path": "verification/restart5/checks/theta-functor-iso-independent-20261105T131636Z.log",
+      "original_sha256": "1a682c30b2c56e6f57a7d556cbb9c18caa3daa75d56b5bf05fae685ef4ea0784"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFrobeniusNilThetaFunctorIsoIndependent.lean",
+      "original_sha256": "7b7a1c7f9bd6591fa8f21787b3599102a783a132c4fbe094ea7672891a082ed1"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPFrobeniusNilThetaFunctorIsoOriginalTypeConsumer.lean",
+      "original_sha256": "a7ebd6140b27a67d78abdca625480a2041c047917a86e5ac763b339e9dda5375"
+    }
+  ]
+}

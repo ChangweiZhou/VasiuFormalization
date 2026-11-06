@@ -1,0 +1,23 @@
+import RequestProject.Reuse.TruncatedPolynomialNilEvaluationTargetNaturality
+
+/-! M1907 compiler-free independent import surface. -/
+set_option pp.universes true
+set_option pp.explicit true
+#check @VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap
+#print axioms VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap
+#check @VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_apply
+#print axioms VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_apply
+#check @VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_inr
+#print axioms VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_inr
+#check @VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_snd
+#print axioms VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_snd
+#check @VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval_natural
+#print axioms VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval_natural
+#check @VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_natural_apply
+#print axioms VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_natural_apply
+#check @VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_natural
+#print axioms VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_natural
+#check @VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_natural_apply
+#print axioms VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_natural_apply
+#check @VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_natural
+#print axioms VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_natural

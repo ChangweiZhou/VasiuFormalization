@@ -1,0 +1,172 @@
+{
+  "review": "M1870 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T15:10:33.046712+00:00",
+  "verdict": "PASS for actual categorical and native restricted Verschiebung iterate identification",
+  "method": "Read-only 2 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPRestrictedFrobeniusWindowIterationIdentification": {
+      "declarations": {
+        "wittCharPRestrictedFrobeniusWindowIterationCarrierEquiv_succ_apply": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "wittCharPRestrictedFrobeniusWindowNatTransIterate_carrier": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationIdentification.lean": {
+          "sha256": "e1ea85c8be6e6e713c8c29590fd4930f8033b9a0a7804018ad63c2fe521f5cbb",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationIdentificationIndependent.lean": {
+          "sha256": "ba2ce3dfda57a58ae1ca52043449211ea49a1b7f7adad39cf91a48b890ba9440",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationIdentificationOriginalTypeConsumer.lean": {
+          "sha256": "6f4dcdddf7a5bd90e79bc92869598ea221c21d9f8afa680d69afe4cf900f4054",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowIterationIdentification.json",
+          "sha256": "28c4f8759ff647e1187047a10cb466f7cdebaeae3ae182fffa2b25b5540724e2",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowIterationIdentification.log",
+              "sha256": "18a0dd3728d6d55276b333eb084c96d1226b1609ad9f928944e26d1e64e362b6",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationIdentification.lean",
+              "sha256": "e1ea85c8be6e6e713c8c29590fd4930f8033b9a0a7804018ad63c2fe521f5cbb",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowIterationIdentification.olean",
+              "sha256": "e2adf90a455dd2b8994be14cbfcf65e58e51b0901dabacb1eaacab512e492c2f",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFrobeniusWindowIterationCarrier.olean",
+              "sha256": "9f456a3e6d063e4821832afa60f2977e0ff7cd8836333a7180b55375d428f029",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedVerschiebungIteration.olean",
+              "sha256": "d43306be2f332aa5bc236a7ccded1a3e52eaa22fb7ab4a4dc5d167886afce009",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungOppositeRecurrence.olean",
+              "sha256": "c07cca98e091579ea783d32463f02c3a2bd0a7d84c9c77337d688438a2c88aa0",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-window-iteration-identification-independent-20261105T150904Z.json",
+          "sha256": "7d38548ca1fcb2e0af1a97c26abfe19fb009f51d1a3d47945d0dfcdfdc8872bb",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-window-iteration-identification-independent-20261105T150904Z.log",
+              "sha256": "d97eee0e6c44559c3e09986fba907155c17f5cfb957d853c38f59829a8dbec96",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationIdentificationIndependent.lean",
+              "sha256": "ba2ce3dfda57a58ae1ca52043449211ea49a1b7f7adad39cf91a48b890ba9440",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-window-iteration-identification-consumer-20261105T150908Z.json",
+          "sha256": "f569d4799ed3f13372549e758f5045447eee0fe1621c82ee341ef57ac37c7fca",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-window-iteration-identification-consumer-20261105T150908Z.log",
+              "sha256": "5ac4a3a12438722c55c3ba8f3ea4b31b4ccaf45feade79528fd954c77db83271",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationIdentificationOriginalTypeConsumer.lean",
+              "sha256": "6f4dcdddf7a5bd90e79bc92869598ea221c21d9f8afa680d69afe4cf900f4054",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true,
+      "variable_context_identical": true,
+      "diagnostics": {
+        "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowIterationIdentification.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/restricted-window-iteration-identification-independent-20261105T150904Z.log": [],
+        "vasiu-isolated5-20261031/verification/restart5/focused/restricted-window-iteration-identification-consumer-20261105T150908Z.log": []
+      }
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "context": "Actual WeakFrameWindow over restricted WA with carrier universe max uA uP, independent perfect residue universe uK, original surjective residue map and kernel bound n. Bundled fields supply finite/projective carrier, Hodge containment, quotient projectivity, D/F, ideal action and D-span. Iteration j is independent of residue n.",
+    "successor_readback": "For arbitrary u in the actual j-th nested carrier, E_(j+1)(a tensor u)=outerFlatten_j(a tensor E_j(u)). Proof unfolds existing E successor composite, applies tensor-linear-equiv tmul, then rfl. No assumed compatibility.",
+    "actual_identification": "For every j,x, E_j applied to underlying actual categorical iterated NatTrans component equals unchanged wittCharPOriginalRestrictedVerschiebungIterate evaluated at x and the original bundled window fields.",
+    "proof": "Induction on j. Zero rfl. Successor extracts typed underlying-linear alternate categorical recurrence via congrArg from existing NatTrans successor theorem. Tensor induction compares E_(j+1) after tensor of categorical component with outerFlatten after tensor of unchanged native iterate, using successor readback and induction hypothesis. Generic derived opposite recurrence closes the equality.",
+    "native_instance_audit": "Exported type retains literal originalSubmoduleQuotientModule and native sigma/power tensor add-group/outer target-module lets. Proof also keeps both coefficient composite orders and actual intermediate nested modules. Exact consumers include all exported lets.",
+    "not_assumed": [
+      "comparison square",
+      "replacement iterate definition",
+      "new normal coordinates",
+      "Frobenius invertibility or flatness",
+      "nilpotence"
+    ],
+    "exclusions": [
+      "Hodge flattening",
+      "operator flattening",
+      "automatic optional nilpotence",
+      "healthiness/extension theorem for existing integral model",
+      "geometric purity conclusion"
+    ],
+    "warnings": "All final named/probe/consumer logs clean."
+  },
+  "preserved_failures": [
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationIdentificationFailedRHSTmulRewrite.lean",
+      "sha256": "49ab53491cda2f93f384f089b26b89e4edb3f5025c404c490bdcec83185aff30"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationIdentificationFailedIHRewrite.lean",
+      "sha256": "e995b0bde7b6509d79fe6db9dc85e38dfaaf2e57c78b21b28e45002817dba7c4"
+    },
+    {
+      "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFrobeniusWindowIterationIdentificationFailedBetaRewrite.lean",
+      "sha256": "cf6c4d2b2c055f55e0d63006c581b58d493fed6835d72be90f5b97002c999388"
+    }
+  ],
+  "publication": "Private beyond M1834 cutoff."
+}

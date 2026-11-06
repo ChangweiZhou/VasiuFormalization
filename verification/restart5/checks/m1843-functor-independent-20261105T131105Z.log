@@ -1,0 +1,37 @@
+import took 1.18s
+VasiuFrobeniusNilTest.twistFunctor.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (p : Nat) →
+      [Fact (Nat.Prime p)] →
+        [CharP.{u_1} A p] →
+          CategoryTheory.Functor.{u_2, u_2, max u_1 (u_2 + 1), max u_1 (u_2 + 1)}
+            (VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A) (VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A)
+'VasiuFrobeniusNilTest.twistFunctor' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 167ms
+VasiuFrobeniusNilTest.twistFunctor_obj.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A),
+  Eq.{max (u_1 + 1) (u_2 + 2)}
+    (CategoryTheory.Functor.obj.{u_2, u_2, max u_1 (u_2 + 1), max u_1 (u_2 + 1)}
+      (VasiuFrobeniusNilTest.twistFunctor.{u_1, u_2} A p) X)
+    (VasiuFrobeniusNilTest.nilObject.{u_1, u_2} A p (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} X) ⋯)
+'VasiuFrobeniusNilTest.twistFunctor_obj' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 165ms
+VasiuFrobeniusNilTest.twistFunctor_map.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (p : Nat) [inst_1 : Fact (Nat.Prime p)] [inst_2 : CharP.{u_1} A p]
+  (X Y : VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A) (φ : Quiver.Hom.{u_2, max u_1 (u_2 + 1)} X Y),
+  Eq.{u_2 + 1}
+    (CategoryTheory.Functor.map.{u_2, u_2, max u_1 (u_2 + 1), max u_1 (u_2 + 1)}
+      (VasiuFrobeniusNilTest.twistFunctor.{u_1, u_2} A p) φ)
+    (VasiuFrobeniusNilTest.twistHom.{u_1, u_2, u_2} A p (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} X)
+      (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} Y) φ)
+'VasiuFrobeniusNilTest.twistFunctor_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 173ms
+cumulative profiling times:
+	elaboration 506ms
+	import 1.18s
+	initialization 33.6ms
+	interpretation 132ms
+	linting 1.08ms
+	parsing 0.357ms

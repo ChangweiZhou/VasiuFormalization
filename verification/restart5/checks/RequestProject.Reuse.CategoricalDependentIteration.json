@@ -1,0 +1,93 @@
+{
+  "module": "RequestProject.Reuse.CategoricalDependentIteration",
+  "start_utc": "2026-11-05T14:47:40.074941+00:00",
+  "source_sha256": "6f353f18a426f854ba137fbb2c5008d59e456980129151705dd4b0412a12347e",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/CategoricalDependentIteration.olean",
+    "RequestProject/Reuse/CategoricalDependentIteration.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.CategoryTheory.Functor.Category": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Functor/Category.ilean",
+        "bytes": 18543,
+        "sha256": "eb87c5ba6eccca8a947df5f4a509bef722ad3520562f1d9ec28a74bc0a63db30"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Functor/Category.ilean.hash",
+        "bytes": 16,
+        "sha256": "63047b3107702b188b32283be124f77b299fcd8e408d39a5bf4e77a0eebfc71a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Functor/Category.ir",
+        "bytes": 37784,
+        "sha256": "22819918e69f8f89ad980de75b032b042d7b3f483e160a5dddd2740d7d32b03a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Functor/Category.ir.hash",
+        "bytes": 16,
+        "sha256": "1d81b098c6a12ea6d1c25e199a9bcec7c061848e8fb72e469fc784b90e2f4282"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Functor/Category.olean",
+        "bytes": 401728,
+        "sha256": "59f2de03edf6a7e5a20e3b5c700866974994c2fa768263999827e4fc4f447e93"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Functor/Category.olean.hash",
+        "bytes": 16,
+        "sha256": "de590f2caa0e2ac593fa4efd791825f8890c906850277cdb1d54f40c522a3529"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Functor/Category.olean.private",
+        "bytes": 725432,
+        "sha256": "90f035c8d1298059d9923c3bba556f05bd6c52828dda903a59db669d016b447e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Functor/Category.olean.private.hash",
+        "bytes": 16,
+        "sha256": "68a90a414ef1ed39b81c1d4ff30dca399410624283bbe1b262f49f20d45b199e"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Functor/Category.olean.server",
+        "bytes": 14128,
+        "sha256": "71a0b31ba2423fb42e5e81979ef01191cd3c62c9bf45d35af736ddbb444b3457"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Functor/Category.olean.server.hash",
+        "bytes": 16,
+        "sha256": "d089c3086a97e21a4d5a7ffca820a5b415d7935bac2927269563aa869cf6c24a"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/Functor/Category.trace",
+        "bytes": 247,
+        "sha256": "c1eaa07c3f40a957f58032abf6253de85711a6939e62081164f088a40745ca12"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T14:47:42.161046+00:00",
+  "log_sha256": "4033bfc3d01322440c4b86415e565a3626e3377b2e1bc6678a1da0cea1eebfcd",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/CategoricalDependentIteration.olean",
+      "bytes": 152288,
+      "sha256": "f95ff9dcebfc512b7aa259c88a1e54ac9a29e28f76b51359e049fd80d33b251e"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WeakFrameWindowFactorUpgrade
+set_option pp.universes true
+#check @VasiuICM.weakFrameWindowFactorUpgrade
+#print axioms VasiuICM.weakFrameWindowFactorUpgrade
+#check @VasiuICM.weakFrameWindowFactorUpgrade_linear
+#print axioms VasiuICM.weakFrameWindowFactorUpgrade_linear
+#check @VasiuICM.weakFrameWindowFactorUpgrade_scalar_factor
+#print axioms VasiuICM.weakFrameWindowFactorUpgrade_scalar_factor

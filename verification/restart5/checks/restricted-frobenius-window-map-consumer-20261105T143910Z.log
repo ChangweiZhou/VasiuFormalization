@@ -1,0 +1,24 @@
+import took 1.58s
+typeclass inference of CoeT took 114ms
+typeclass inference of CoeT took 133ms
+elaboration took 167ms
+tactic execution of Lean.Parser.Tactic.exact took 124ms
+cumulative profiling times:
+	attribute application 0.0621ms
+	compilation (IR) 2.42ms
+	compilation (LCNF base) 7.28ms
+	compilation (LCNF mono) 2.15ms
+	elaboration 315ms
+	fix level params 0.821ms
+	import 1.58s
+	initialization 33ms
+	instantiate metavars 0.457ms
+	interpretation 218ms
+	let-to-have transformation 0.729ms
+	linting 7.52ms
+	parsing 6.88ms
+	process pre-definitions 33.6ms
+	share common exprs 2.36ms
+	tactic execution 218ms
+	type checking 280ms
+	typeclass inference 2.57s

@@ -1,0 +1,160 @@
+{
+  "review": "M1848 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T13:31:40.398688+00:00",
+  "verdict": "PASS for Actual bounded Unitization cokernel relation [Fhat z tensor Dq]=[z tensor q], with derived Hodge witness.",
+  "method": "Read-only 1 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPUnitizationCokernelHodgeGeneratorRelation": {
+      "declarations": {
+        "wittCharPUnitizationRelativeCokernelMk_hodge_tmul_relation": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 4,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPUnitizationCokernelHodgeGeneratorRelation.lean": {
+          "sha256": "c0056e1e263387778cfca30fa906a52fc5224f91fbb749593485c8a871306e2e",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPUnitizationCokernelHodgeGeneratorRelationIndependent.lean": {
+          "sha256": "4d0b0a72e8c4930aafc17868640ff6a6d7659758e4427d74656fa33cfa75157d",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPUnitizationCokernelHodgeGeneratorRelationOriginalTypeConsumer.lean": {
+          "sha256": "26bdd3445f95609045229e60e53f76d83630a77dd8be6db4721bb1ac6160ba66",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPUnitizationCokernelHodgeGeneratorRelation.json",
+          "sha256": "17bd960f6fc32b2ad0211093446405b60c6918dfb35eb749825a56a7c2fe3cf2",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPUnitizationCokernelHodgeGeneratorRelation.log",
+              "sha256": "ba2f9e1cc882e51b7782e3ff4e138e9ff7aacd44a44be56af698e957a67a4cc6",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationCokernelHodgeGeneratorRelation.lean",
+              "sha256": "c0056e1e263387778cfca30fa906a52fc5224f91fbb749593485c8a871306e2e",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationCokernelHodgeGeneratorRelation.olean",
+              "sha256": "6caf895cca16f10333d8bc25286747047c35e347c1ea17b8f58964e62d282a7b",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationRelativeDifferentialGenerators.olean",
+              "sha256": "f3068df48fd414f72f831046057abc7d72438321c5c34469ea61631fbddf71bd",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPUnitizationRelativeCokernel.olean",
+              "sha256": "fea72a5c7d8cd29c318d72e84c0d7d0a8233de3d6ca4a7f8dcd7b1b901a689eb",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/unitization-cokernel-hodge-relation-independent-20261105T133051Z.json",
+          "sha256": "439c3b2af4f96123e5b78b23465e980eba5613bc236525d715effc8cdb7b4ccf",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/unitization-cokernel-hodge-relation-independent-20261105T133051Z.log",
+              "sha256": "f2ebf7bdcd6100f752e66b511e4f91c1534b32739879e58bd24d292d59e03ced",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationCokernelHodgeGeneratorRelationIndependent.lean",
+              "sha256": "4d0b0a72e8c4930aafc17868640ff6a6d7659758e4427d74656fa33cfa75157d",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/unitization-cokernel-hodge-relation-consumer-20261105T133054Z.json",
+          "sha256": "d39cfddedd35a0253849973815a68e924bd9cd9ac725c774ba3572f0687a9d32",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/unitization-cokernel-hodge-relation-consumer-20261105T133054Z.log",
+              "sha256": "4eb33ce1227138a8a3d57dffa1778856a61dabe09337df6dfd23c6332a9ca4c9",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationCokernelHodgeGeneratorRelationOriginalTypeConsumer.lean",
+              "sha256": "26bdd3445f95609045229e60e53f76d83630a77dd8be6db4721bb1ac6160ba66",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "context_and_include_match": true,
+  "mathematical_audit": {
+    "statement": "For all actual finite-support augmentation coefficients z and original Hodge vectors q:Q, the existing bounded Unitization cokernel mk sends Fhat(z) tensor D(q) and z tensor (q:P) to the same class.",
+    "witness": "The proof derives that z tensor q belongs to the literal relative Hodge preimage. It maps z back through the actual restricted-kernel equivalence, forms the native base-change pure tensor with q, and exhibits this in range(tensor Q.subtype), then includes that range into the enlarged Hodge sup. The subtype witness h is defined internally.",
+    "quotient_argument": "M1834 actual relative differential_hodge_tmul gives delta(h)=Fhat(z) tensor Dq - z tensor q. QuotientAddGroup.eq_iff_sub_mem reduces equality of classes to this difference in range(delta), witnessed by h and that equality. No supplied Hodge witness, range equality or desired quotient relation.",
+    "assumptions": "Prime p; characteristic-p A; perfect characteristic-p residue field and surjective rho with bound n; genuine nonunital commutative A-algebra X and augmentation bound d; original finite/projective P, Hodge containment hIP, semilinear D/F, ideal action hact, D-span hD and original quotient projectivity hproj. No square-zero, chosen normal coordinates, or sigma surjectivity/flatness.",
+    "native_actions": "Full type/consumer preserve original quotient module let and coefficient Module.compHom through actual restricted section/subtype at n*d. Proof adds the same native base-change algebra, kernel/coefficient actions, tensor target/source actions and tower to construct the witness. Distinct consumer-local CharP name uses the same derived Unitization characteristic proof.",
+    "coverage": "One literal full statement consumer, four independent universes uA/uK/uX/uP, standard axioms only; entire variable context and explicit include hact hD match.",
+    "exclusions": [
+      "This is a bounded quotient Hodge-generator relation, not equality of M1847 TestMap and WindowMap.",
+      "No chosen/categorical Frobenius identification, geometric realization or purity result."
+    ],
+    "publication": "Private beyond fixed M1834 cutoff."
+  },
+  "diagnostics": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPUnitizationCokernelHodgeGeneratorRelation.log",
+      "sha256": "ba2f9e1cc882e51b7782e3ff4e138e9ff7aacd44a44be56af698e957a67a4cc6",
+      "diagnostics": []
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/unitization-cokernel-hodge-relation-v2-check-20261105T133008Z.log",
+      "sha256": "605b5ff66a4b0990ecfe25d134a58f06e1d28b5f3058ac37ad75997d5414da21",
+      "diagnostics": []
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/unitization-cokernel-hodge-relation-independent-20261105T133051Z.log",
+      "sha256": "f2ebf7bdcd6100f752e66b511e4f91c1534b32739879e58bd24d292d59e03ced",
+      "diagnostics": []
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/unitization-cokernel-hodge-relation-consumer-20261105T133054Z.log",
+      "sha256": "4eb33ce1227138a8a3d57dffa1778856a61dabe09337df6dfd23c6332a9ca4c9",
+      "diagnostics": []
+    }
+  ],
+  "historical_failure": {
+    "path": "/tmp/vasiu-arithmetic-base/WittCharPUnitizationCokernelHodgeGeneratorRelationFailedSupInference.lean",
+    "sha256": "1db0ab848b6dfb9e3506cdcd4fb342ef8cfa9c917549128ce2df23873642ec63",
+    "repair": "Explicit native submodule inequality type annotation for le_sup_left; inference-failure candidate preserved and excluded."
+  },
+  "packet": {
+    "path": "recovery-20261031-runtime5/purity-source-plan/M1848_ACTUAL_UNITIZATION_COKERNEL_HODGE_RELATION_CHECKED_PACKET.json",
+    "sha256": "04e6cd0b74261f18342b166889e6b4be7cabf2368aae5a786c0cc98cd3728e23"
+  },
+  "reviewer_compiled_or_edited_proofs": false
+}

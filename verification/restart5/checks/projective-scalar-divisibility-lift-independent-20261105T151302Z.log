@@ -1,0 +1,16 @@
+import took 1.27s
+VasiuICM.projectiveScalarDivisibilityLift_exists.{u_1, u_2,
+  u_3} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (P : Type u_2) [inst_1 : AddCommGroup.{u_2} P]
+  [inst_2 : Module.{u_1, u_2} R P] [Module.Projective.{u_1, u_2} R P] (M : Type u_3) [inst_4 : AddCommGroup.{u_3} M]
+  [inst_5 : Module.{u_1, u_3} R M] (r : R) (g : LinearMap.{u_1, u_1, u_2, u_3} (RingHom.id.{u_1} R) P M),
+  LE.le.{u_3} (LinearMap.range.{u_1, u_1, u_2, u_3} g)
+      (HSMul.hSMul.{u_1, u_3, u_3} (Ideal.span.{u_1} (singleton.{u_1, u_1} r)) Top.top.{u_3}) →
+    ∃ h, Eq.{max (u_3 + 1) (u_2 + 1)} (HSMul.hSMul.{u_1, u_3, u_3} r LinearMap.id.{u_1, u_3} ∘ₗ h) g
+'VasiuICM.projectiveScalarDivisibilityLift_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 93.4ms
+	import 1.27s
+	initialization 33.9ms
+	interpretation 135ms
+	linting 0.545ms
+	parsing 0.125ms

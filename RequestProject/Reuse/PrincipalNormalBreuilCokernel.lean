@@ -1,7 +1,7 @@
 import RequestProject.Reuse.PrincipalNormalBreuilPair
 import RequestProject.Reuse.PrincipalNormalQuotient
 
-/-! actual produced Breuil-pair cokernel and literal class readback. -/
+/-! UNCOMPILED: actual produced Breuil-pair cokernel and literal class readback. -/
 noncomputable section
 namespace VasiuICM
 universe uA uL uT uI

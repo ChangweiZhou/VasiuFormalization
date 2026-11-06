@@ -1,6 +1,6 @@
 import RequestProject.Reuse.BreuilConjugatedWindowMorphismLift
 
-/-! unique Breuil isomorphism over two valid comparisons to one original window. -/
+/-! UNCOMPILED unique Breuil isomorphism over two valid comparisons to one original window. -/
 noncomputable section
 namespace VasiuICM
 universe uA uV uW uP

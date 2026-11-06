@@ -1,7 +1,7 @@
 import RequestProject.Reuse.BreuilPairInverseComparison
 import RequestProject.Reuse.NativeTensorMorphismFunctorial
 
-/-! comparison of two coordinate pairs over one original pair.
+/-! UNCOMPILED comparison of two coordinate pairs over one original pair.
 No equality of coordinate carriers or category equivalence is asserted. -/
 noncomputable section
 namespace VasiuICM

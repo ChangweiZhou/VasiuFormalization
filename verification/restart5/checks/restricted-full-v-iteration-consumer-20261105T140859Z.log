@@ -1,0 +1,19 @@
+import took 1.63s
+typeclass inference of Module took 113ms
+elaboration took 175ms
+cumulative profiling times:
+	attribute application 0.0167ms
+	elaboration 206ms
+	fix level params 0.425ms
+	import 1.63s
+	initialization 36.4ms
+	instantiate metavars 0.0409ms
+	interpretation 206ms
+	let-to-have transformation 0.101ms
+	linting 4.52ms
+	parsing 4.94ms
+	process pre-definitions 1.42ms
+	share common exprs 1.33ms
+	tactic execution 11.6ms
+	type checking 46ms
+	typeclass inference 1.26s

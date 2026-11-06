@@ -1,0 +1,57 @@
+{
+  "created_at_utc": "2026-11-05T15:46:52.171644+00:00",
+  "status": "checked-local; generic categorical iteration addition; post-publication cutoff",
+  "parent_milestone": 1879,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.CategoricalDependentIterationAddition"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/CategoricalDependentIterationAddition.lean",
+      "original_sha256": "521b5ffa25e7f59faf551bb0d54e13d60bb2e3c3c39fbc4c41ef5193c9bd311f"
+    },
+    {
+      "path": "verification/restart5/M1880_GENUINE_CATEGORICAL_ITERATION_ADDITION_REVIEW.json",
+      "original_sha256": "f20df61cfeea7ce72e8cb5eee5e59720a32d0eb26a39b1ec83c9e28e785312a1"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1880.md",
+      "original_sha256": "94bafc01f38d4045bc3147eb81b7ea05e79b7b617d42ab7cee28438e822073a4"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.CategoricalDependentIterationAddition.json",
+      "original_sha256": "ad65f1909331983be2cd0d6e28d25dac084c6a4328f76b00b26d05522dc53855"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.CategoricalDependentIterationAddition.log",
+      "original_sha256": "7191f1ce6ce9e8fbbae415b89a4ecacdc21f7e509f0e49cd0fecea91c15ddaee"
+    },
+    {
+      "path": "verification/restart5/checks/categorical-iteration-addition-consumer-20261105T154455Z.json",
+      "original_sha256": "67a47eee4582d2ea463da7d8b7b55c2b93125e15b0ca11767b9494931e8df49a"
+    },
+    {
+      "path": "verification/restart5/checks/categorical-iteration-addition-consumer-20261105T154455Z.log",
+      "original_sha256": "341f6482d471ec4a15f5fe109f434334a38ac689e027421916a79c398f32cf4e"
+    },
+    {
+      "path": "verification/restart5/checks/categorical-iteration-addition-independent-20261105T154453Z.json",
+      "original_sha256": "e2f7eba57e10c5ad057877db935adfd80f7549e6d1e87ce508bf430521303ded"
+    },
+    {
+      "path": "verification/restart5/checks/categorical-iteration-addition-independent-20261105T154453Z.log",
+      "original_sha256": "cf8b99cf9a528487fd31e4b5b63ff1c4654d65936e28b9deba701022900c1f58"
+    },
+    {
+      "path": "verification/restart5/probes/CategoricalDependentIterationAdditionIndependent.lean",
+      "original_sha256": "451181133a5ecaa8292261ecbd695ff2ceb7504f8d07f82819f3eb97251c8ed0"
+    },
+    {
+      "path": "verification/restart5/probes/CategoricalDependentIterationAdditionOriginalTypeConsumer.lean",
+      "original_sha256": "089c5e1407694670e8d09f09f0ef2df936eea9c78191eefb0697f4244975090f"
+    }
+  ]
+}

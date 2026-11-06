@@ -1,0 +1,25 @@
+import took 1.63s
+let-to-have transformation took 122ms
+elaboration took 315ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 147ms
+type checking took 251ms
+elaboration took 1.24s
+tactic execution of Lean.Parser.Tactic.eqRefl took 130ms
+type checking took 164ms
+elaboration took 1.1s
+cumulative profiling times:
+	attribute application 0.745ms
+	elaboration 2.73s
+	fix level params 0.996ms
+	import 1.63s
+	initialization 29.2ms
+	instantiate metavars 0.548ms
+	interpretation 215ms
+	let-to-have transformation 123ms
+	linting 6.08ms
+	parsing 7.31ms
+	process pre-definitions 3ms
+	share common exprs 2.97ms
+	tactic execution 346ms
+	type checking 463ms
+	typeclass inference 1.38s

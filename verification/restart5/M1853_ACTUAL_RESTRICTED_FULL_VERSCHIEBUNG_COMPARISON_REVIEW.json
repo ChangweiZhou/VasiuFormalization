@@ -1,0 +1,154 @@
+{
+  "review": "M1853 independent read-only review",
+  "reviewed_at_utc": "2026-11-05T13:59:34.771011+00:00",
+  "verdict": "PASS for Actual full canonical V on one-tensor source equals mixed-twist comparison of actual restricted canonical V.",
+  "method": "Read-only 1 full consumer/native type/universe/axiom and 3 source-bound gate hash-chain audit. No compiler or source edits.",
+  "modules": {
+    "WittCharPRestrictedFullVerschiebungComparison": {
+      "declarations": {
+        "wittCharPOriginalFullWittVerschiebung_one_tmul": {
+          "full_consumer_statement_identical_modulo_whitespace_namespace_and_tensorSemilinearOperator_unfolding": true,
+          "universe_count": 3,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "files": {
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFullVerschiebungComparison.lean": {
+          "sha256": "74244c3a93800a9392120f5cf0173e75d7f41d23a3cff8f11919a423c730a734",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFullVerschiebungComparisonIndependent.lean": {
+          "sha256": "9379628ef1984070e374a6051d7fca9c576d9da7680c39bd316badab8c13e462",
+          "sorry_admit_custom_axiom_tokens": []
+        },
+        "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFullVerschiebungComparisonOriginalTypeConsumer.lean": {
+          "sha256": "eb12d7f8a622db7dbbbb4d10491511042c2f6e6f1d2ea38c94363309d9eeefa9",
+          "sorry_admit_custom_axiom_tokens": []
+        }
+      },
+      "receipts": [
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFullVerschiebungComparison.json",
+          "sha256": "a787fe69b03fc7bd4d2c297248ad171a0a415aca027dfbab03ed56b6278d3eb3",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFullVerschiebungComparison.log",
+              "sha256": "93ee396a5e0ac2f09ac66c82cd4c7d3ecc457ecf4a81bd6dced27752272117a8",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFullVerschiebungComparison.lean",
+              "sha256": "74244c3a93800a9392120f5cf0173e75d7f41d23a3cff8f11919a423c730a734",
+              "match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFullVerschiebungComparison.olean",
+              "sha256": "37f716e661de9f42c73b0f9e33546637037a4d1b1ae90853a125897573f56eb2",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedFullTwistComparison.olean",
+              "sha256": "6278672b7f2a93067231109053b08c941d3814746df6fbfaca5c8674a96d68a4",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalFullVerschiebungCanonical.olean",
+              "sha256": "d789827b3049691deaedcf61ba84b908405200a2f5279119bf417520f8106531",
+              "hash_match": true,
+              "size_match": true
+            },
+            {
+              "path": "vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedVerschiebungCanonical.olean",
+              "sha256": "ad63b91c792e2ada56c5b7ecfa6e5bcf13c0668d6150583713868eb4b93141aa",
+              "hash_match": true,
+              "size_match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-full-v-comparison-independent-20261105T135833Z.json",
+          "sha256": "315c20f814b584aa49897a5b501c02d7b9a91ab998f069b2c486a60a4716ca11",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-full-v-comparison-independent-20261105T135833Z.log",
+              "sha256": "0a5913fdd5d18960d5929e88cc24b2eecc06d74e01d0f62e8b663a0e294d617f",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFullVerschiebungComparisonIndependent.lean",
+              "sha256": "9379628ef1984070e374a6051d7fca9c576d9da7680c39bd316badab8c13e462",
+              "match": true
+            }
+          ]
+        },
+        {
+          "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-full-v-comparison-consumer-20261105T135836Z.json",
+          "sha256": "46c7d00fc644e4c722f3f645bb8c704ac7e7d2394d372144770feb130139d905",
+          "exit_code": 0,
+          "binary_hash_match": true,
+          "checks": [
+            {
+              "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-full-v-comparison-consumer-20261105T135836Z.log",
+              "sha256": "ddbf50c1dbf85800580b63b025b512d7b4598c0650553a120c305dc60044b18a",
+              "match": true
+            },
+            {
+              "path": "/tmp/vasiu-arithmetic-base/WittCharPRestrictedFullVerschiebungComparisonOriginalTypeConsumer.lean",
+              "sha256": "eb12d7f8a622db7dbbbb4d10491511042c2f6e6f1d2ea38c94363309d9eeefa9",
+              "match": true
+            }
+          ]
+        }
+      ],
+      "named_source_identical": true
+    }
+  },
+  "lean_binary": {
+    "path": "recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "mathematical_audit": {
+    "scope": "For every original x:P, actual canonical full-Witt V applied to literal 1 tensor x equals actual mixed-twist comparison L applied to actual canonical restricted V(x).",
+    "proof": "Builds two R-linear maps from original P to full Frobenius twist, R=restricted WA. The left map is full V after one-tensor; its scalar law is proved by native tensor balance followed by full V linearity for the OUTER W(A)-action. The right map is the composition L with restricted V. LinearMap.ext_on_range uses the exact original hD, not a new full-Hodge spanning assumption.",
+    "generators": "For q:Q constructs actual full enlarged-Hodge generator qf. Full canonical operator spec gives Dfull(qf)=1 tensor Dq; full V/D readback at scalar1 and restricted V/D readback at scalar1 both produce the same nested one-tensor after L_tmul. Typed congrArg/trans proves agreement on Dq. Evaluating the resulting linear-map equality at x proves the exported theorem.",
+    "native_context": "Explicit native full-extension P/Q additive and OUTER target module instances; full Frobenius twist additive/outer module; restricted sigma-twist additive/outer module; final R-action Module.compHom via actual coefficient inclusion. Original quotient action/hproj remains explicit. No wrong same-ring source-action replacement.",
+    "assumptions": "Original prime p, CharP A, perfect characteristic-p residue field, surjective rho with bound n; finite/projective P, hIP, semilinear D/F, hact, hD and native quotient projectivity hproj. No supplied comparison, normal coordinates, full-Hodge generation, p-inversion or V-nilpotence.",
+    "consumer": "One literal full native theorem consumer with identical variable context and include hact hD; three independent universes A/k/P; standard axioms only.",
+    "exclusions": [
+      "No separately exported arbitrary full scalar/global tensor square or iterated comparison.",
+      "No optional full/restricted nilpotence transfer, injectivity/equivalence of L, or Proposition 88 conclusion.",
+      "No geometry/purity endpoint."
+    ],
+    "publication": "Private beyond M1834 cutoff."
+  },
+  "context_and_include_match": true,
+  "diagnostics": [
+    {
+      "path": "vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.WittCharPRestrictedFullVerschiebungComparison.log",
+      "diagnostics": []
+    },
+    {
+      "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-full-v-comparison-independent-20261105T135833Z.log",
+      "diagnostics": []
+    },
+    {
+      "path": "vasiu-isolated5-20261031/verification/restart5/focused/restricted-full-v-comparison-consumer-20261105T135836Z.log",
+      "diagnostics": []
+    }
+  ],
+  "packet": {
+    "path": "recovery-20261031-runtime5/purity-source-plan/M1853_RESTRICTED_FULL_V_COMPARISON_CHECKED_PACKET.json",
+    "sha256": "c960861ca786e2fe320394d805418990de6c0a038ee3bff0757bcb768a72367a"
+  },
+  "reviewer_compiled_or_edited_proofs": false
+}

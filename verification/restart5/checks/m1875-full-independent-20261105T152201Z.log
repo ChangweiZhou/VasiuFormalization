@@ -1,0 +1,14 @@
+import took 1.39s
+VasiuICM.wittCharP_pTorsion_mul_zeroHead.{u_1} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1)
+  [inst_1 : CommRing.{u_1} A] [CharP.{u_1} A p] (a b : WittVector.{u_1} p A),
+  Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} (↑p) a) 0 →
+    Eq.{u_1 + 1} (WittVector.constantCoeff.{u_1} b) 0 → Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} a b) 0
+'VasiuICM.wittCharP_pTorsion_mul_zeroHead' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 362ms
+cumulative profiling times:
+	elaboration 363ms
+	import 1.39s
+	initialization 30.6ms
+	interpretation 141ms
+	linting 0.518ms
+	parsing 0.133ms

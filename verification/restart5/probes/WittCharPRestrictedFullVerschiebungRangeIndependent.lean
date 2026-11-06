@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPRestrictedFullVerschiebungRange
+set_option pp.universes true
+#check @VasiuICM.wittCharPRestrictedFullVerschiebungIterate_range_iff
+#print axioms VasiuICM.wittCharPRestrictedFullVerschiebungIterate_range_iff

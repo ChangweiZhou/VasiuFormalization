@@ -1,0 +1,76 @@
+import took 889ms
+VasiuICM.dependentEndofunctorIterateTripleBlockIso.{u_1,
+  u_2} : (C : Type u_1) →
+  [inst : CategoryTheory.Category.{u_2, u_1} C] →
+    (F : CategoryTheory.Functor.{u_2, u_2, u_1, u_1} C C) →
+      (m n : Nat) →
+        (X : C) →
+          CategoryTheory.Iso.{u_2, u_1}
+            (CategoryTheory.Functor.obj.{u_2, u_2, u_1, u_1}
+              (VasiuICM.dependentEndofunctorIterate.{u_1, u_2} C F (HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} m m) n)) X)
+            (CategoryTheory.Functor.obj.{u_2, u_2, u_1, u_1} (VasiuICM.dependentEndofunctorIterate.{u_1, u_2} C F n)
+              (CategoryTheory.Functor.obj.{u_2, u_2, u_1, u_1} (VasiuICM.dependentEndofunctorIterate.{u_1, u_2} C F m)
+                (CategoryTheory.Functor.obj.{u_2, u_2, u_1, u_1} (VasiuICM.dependentEndofunctorIterate.{u_1, u_2} C F m)
+                  X)))
+'VasiuICM.dependentEndofunctorIterateTripleBlockIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.dependentEndofunctorIterateTripleBlockIso_hom.{u_1,
+  u_2} : ∀ (C : Type u_1) [inst : CategoryTheory.Category.{u_2, u_1} C]
+  (F : CategoryTheory.Functor.{u_2, u_2, u_1, u_1} C C) (m n : Nat) (X : C),
+  Eq.{u_2 + 1}
+    (CategoryTheory.Iso.hom.{u_2, u_1} (VasiuICM.dependentEndofunctorIterateTripleBlockIso.{u_1, u_2} C F m n X))
+    (CategoryTheory.CategoryStruct.comp.{u_2, u_1}
+      (CategoryTheory.NatTrans.app.{u_2, u_2, u_1, u_1}
+        (CategoryTheory.Iso.hom.{max u_1 u_2, max u_1 u_2}
+          (VasiuICM.dependentEndofunctorIterateAddIso.{u_1, u_2} C F (HAdd.hAdd.{0, 0, 0} m m) n))
+        X)
+      (CategoryTheory.Functor.map.{u_2, u_2, u_1, u_1} (VasiuICM.dependentEndofunctorIterate.{u_1, u_2} C F n)
+        (CategoryTheory.NatTrans.app.{u_2, u_2, u_1, u_1}
+          (CategoryTheory.Iso.hom.{max u_1 u_2, max u_1 u_2}
+            (VasiuICM.dependentEndofunctorIterateAddIso.{u_1, u_2} C F m m))
+          X)))
+'VasiuICM.dependentEndofunctorIterateTripleBlockIso_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.dependentNatTransIterate_tripleBlock_app.{u_1,
+  u_2} : ∀ (C : Type u_1) [inst : CategoryTheory.Category.{u_2, u_1} C]
+  (F : CategoryTheory.Functor.{u_2, u_2, u_1, u_1} C C)
+  (η : Quiver.Hom.{max u_1 u_2, max u_1 u_2} (CategoryTheory.Functor.id.{u_2, u_1} C) F) (m n : Nat) (X : C),
+  Eq.{u_2 + 1}
+    (CategoryTheory.CategoryStruct.comp.{u_2, u_1}
+      (CategoryTheory.NatTrans.app.{u_2, u_2, u_1, u_1}
+        (VasiuICM.dependentNatTransIterate.{u_1, u_2} C F η (HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} m m) n)) X)
+      (CategoryTheory.Iso.hom.{u_2, u_1} (VasiuICM.dependentEndofunctorIterateTripleBlockIso.{u_1, u_2} C F m n X)))
+    (CategoryTheory.CategoryStruct.comp.{u_2, u_1}
+      (CategoryTheory.NatTrans.app.{u_2, u_2, u_1, u_1} (VasiuICM.dependentNatTransIterate.{u_1, u_2} C F η n) X)
+      (CategoryTheory.CategoryStruct.comp.{u_2, u_1}
+        (CategoryTheory.Functor.map.{u_2, u_2, u_1, u_1} (VasiuICM.dependentEndofunctorIterate.{u_1, u_2} C F n)
+          (CategoryTheory.NatTrans.app.{u_2, u_2, u_1, u_1} (VasiuICM.dependentNatTransIterate.{u_1, u_2} C F η m) X))
+        (CategoryTheory.Functor.map.{u_2, u_2, u_1, u_1} (VasiuICM.dependentEndofunctorIterate.{u_1, u_2} C F n)
+          (CategoryTheory.Functor.map.{u_2, u_2, u_1, u_1} (VasiuICM.dependentEndofunctorIterate.{u_1, u_2} C F m)
+            (CategoryTheory.NatTrans.app.{u_2, u_2, u_1, u_1} (VasiuICM.dependentNatTransIterate.{u_1, u_2} C F η m)
+              X)))))
+'VasiuICM.dependentNatTransIterate_tripleBlock_app' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.dependentNatTransIterate_tripleBlock_app_inv.{u_1,
+  u_2} : ∀ (C : Type u_1) [inst : CategoryTheory.Category.{u_2, u_1} C]
+  (F : CategoryTheory.Functor.{u_2, u_2, u_1, u_1} C C)
+  (η : Quiver.Hom.{max u_1 u_2, max u_1 u_2} (CategoryTheory.Functor.id.{u_2, u_1} C) F) (m n : Nat) (X : C),
+  Eq.{u_2 + 1}
+    (CategoryTheory.NatTrans.app.{u_2, u_2, u_1, u_1}
+      (VasiuICM.dependentNatTransIterate.{u_1, u_2} C F η (HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} m m) n)) X)
+    (CategoryTheory.CategoryStruct.comp.{u_2, u_1}
+      (CategoryTheory.CategoryStruct.comp.{u_2, u_1}
+        (CategoryTheory.NatTrans.app.{u_2, u_2, u_1, u_1} (VasiuICM.dependentNatTransIterate.{u_1, u_2} C F η n) X)
+        (CategoryTheory.CategoryStruct.comp.{u_2, u_1}
+          (CategoryTheory.Functor.map.{u_2, u_2, u_1, u_1} (VasiuICM.dependentEndofunctorIterate.{u_1, u_2} C F n)
+            (CategoryTheory.NatTrans.app.{u_2, u_2, u_1, u_1} (VasiuICM.dependentNatTransIterate.{u_1, u_2} C F η m) X))
+          (CategoryTheory.Functor.map.{u_2, u_2, u_1, u_1} (VasiuICM.dependentEndofunctorIterate.{u_1, u_2} C F n)
+            (CategoryTheory.Functor.map.{u_2, u_2, u_1, u_1} (VasiuICM.dependentEndofunctorIterate.{u_1, u_2} C F m)
+              (CategoryTheory.NatTrans.app.{u_2, u_2, u_1, u_1} (VasiuICM.dependentNatTransIterate.{u_1, u_2} C F η m)
+                X)))))
+      (CategoryTheory.Iso.inv.{u_2, u_1} (VasiuICM.dependentEndofunctorIterateTripleBlockIso.{u_1, u_2} C F m n X)))
+'VasiuICM.dependentNatTransIterate_tripleBlock_app_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	elaboration 21.4ms
+	import 889ms
+	initialization 32.4ms
+	interpretation 88ms
+	linting 0.879ms
+	parsing 0.296ms

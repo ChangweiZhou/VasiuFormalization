@@ -1,7 +1,7 @@
 import Mathlib.LinearAlgebra.Matrix.ToLin
 import Mathlib.LinearAlgebra.Quotient.Basic
 
-/-! independent row/column change on the actual column-vector cokernel. -/
+/-! UNCOMPILED independent row/column change on the actual column-vector cokernel. -/
 noncomputable section
 namespace VasiuICM
 universe uA uI

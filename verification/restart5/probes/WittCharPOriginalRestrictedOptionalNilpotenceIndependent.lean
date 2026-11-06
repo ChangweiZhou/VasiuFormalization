@@ -1,0 +1,6 @@
+import RequestProject.Reuse.WittCharPOriginalRestrictedOptionalNilpotence
+set_option pp.universes true
+#check @VasiuICM.wittCharPOriginalRestrictedOptionalNilpotent
+#print axioms VasiuICM.wittCharPOriginalRestrictedOptionalNilpotent
+#check @VasiuICM.wittCharPOriginalRestrictedOptionalNilpotent_iff_constantKernel
+#print axioms VasiuICM.wittCharPOriginalRestrictedOptionalNilpotent_iff_constantKernel

@@ -1,7 +1,7 @@
 import RequestProject.Reuse.WittFinTwoWeakWindowRangeRoundTripInverse
 import RequestProject.Reuse.BreuilConjugatedWindowMorphismLift
 
-/-! actual full-S two-window morphism lift, with reconstructions fixed before morphisms.
+/-! UNCOMPILED actual full-S two-window morphism lift, with reconstructions fixed before morphisms.
 No supplied coordinates, comparison squares, tensor form, or injectivity premise. -/
 noncomputable section
 namespace VasiuICM

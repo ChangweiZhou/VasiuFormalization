@@ -1,0 +1,4 @@
+import RequestProject.Reuse.WittCharPRestrictedWindowNilFunctorPFactor
+set_option pp.universes true
+#check @VasiuICM.wittCharPRestrictedWindowNilFunctor_optional_exists_p_factor
+#print axioms VasiuICM.wittCharPRestrictedWindowNilFunctor_optional_exists_p_factor

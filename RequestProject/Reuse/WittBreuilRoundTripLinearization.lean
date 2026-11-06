@@ -5,7 +5,7 @@ import RequestProject.Reuse.WittPrincipalNormalFrobenius
 import RequestProject.Reuse.RingHomTensorSemilinearExt
 import Mathlib.LinearAlgebra.Basis.Prod
 
-/-! actual recovered-operator linearization square, not raw carrier equality. -/
+/-! UNCOMPILED actual recovered-operator linearization square, not raw carrier equality. -/
 noncomputable section
 namespace VasiuICM
 universe uK uQ uI

@@ -1,0 +1,10 @@
+import RequestProject.Reuse.CategoricalDependentIterationLeftSuccessor
+set_option pp.universes true
+#check @VasiuICM.dependentEndofunctorIterateLeftSuccIso
+#print axioms VasiuICM.dependentEndofunctorIterateLeftSuccIso
+#check @VasiuICM.dependentNatTransIterate_one_app
+#print axioms VasiuICM.dependentNatTransIterate_one_app
+#check @VasiuICM.dependentNatTransIterate_index_transport
+#print axioms VasiuICM.dependentNatTransIterate_index_transport
+#check @VasiuICM.dependentNatTransIterate_leftSucc_app
+#print axioms VasiuICM.dependentNatTransIterate_leftSucc_app

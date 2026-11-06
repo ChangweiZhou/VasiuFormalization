@@ -1,0 +1,42 @@
+import took 1.77s
+/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityOriginalTypeConsumer.lean:37:6: warning: unused variable `opσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityOriginalTypeConsumer.lean:38:6: warning: unused variable `specσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityOriginalTypeConsumer.lean:39:6: warning: unused variable `hpσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+let-to-have transformation took 789ms
+type checking took 381ms
+elaboration took 603ms
+/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityOriginalTypeConsumer.lean:55:6: warning: unused variable `opσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityOriginalTypeConsumer.lean:56:6: warning: unused variable `specσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/vasiu-arithmetic-base/WittCharPFrobeniusQuotientEqualityOriginalTypeConsumer.lean:57:6: warning: unused variable `hpσ`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of CoeFun took 827ms
+typeclass inference of CoeFun took 739ms
+let-to-have transformation took 934ms
+type checking took 461ms
+elaboration took 769ms
+cumulative profiling times:
+	attribute application 0.913ms
+	elaboration 1.5s
+	fix level params 5.86ms
+	import 1.77s
+	initialization 39.9ms
+	instantiate metavars 0.226ms
+	interpretation 270ms
+	let-to-have transformation 1.72s
+	linting 17.7ms
+	parsing 13.2ms
+	process pre-definitions 13.7ms
+	share common exprs 11.7ms
+	type checking 847ms
+	typeclass inference 6.07s

@@ -1,0 +1,816 @@
+{
+  "milestone": "M1907",
+  "verdict": "accepted_narrow_mathematical_claims",
+  "review_utc": "2026-11-06T14:46:35.484178+00:00",
+  "manifest": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1907-repair-history/FINAL_GATE_MANIFEST.json",
+  "manifest_sha256": "66d75e1b1e171f4b1e941fcc56465f214cd036d42b98ec9ace80c26004dab2a4",
+  "scope": "Actual bounded truncated-polynomial evaluation adjacent-degree coherence and target naturality. No coordinate bijection, universality, or representation claim. M1906 is separate.",
+  "method": "Independent source and current-byte receipt/log/binary/artifact/direct-dependency review. No compilation, Lean source edits, global semantic harness, or uploads.",
+  "checks": [
+    {
+      "module": "TruncatedPolynomialNilEvaluationDegreeCoherence",
+      "kind": "named",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialNilEvaluationDegreeCoherence.lean",
+      "source_sha256": "7e250e9c732cf82d6fbbc221a58af4bad5bca62fce5baf9ca53bc11fe1f7f66f",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialNilEvaluationDegreeCoherence.json",
+      "receipt_sha256": "b0e9dd76b422fdc6108335643bcef530e6755cf4610178aceb8fd2d3f3d198cc",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialNilEvaluationDegreeCoherence.log",
+      "log_sha256": "898aca3a4e8446f9ab0a31ac07c82510c839835e46bc841f05e505207a87541f",
+      "exit_code": 0,
+      "axiom_reports": 7,
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.nextBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_bound_irrel": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_step_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_step_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_step_nextBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluationDegreeCoherence.olean",
+          "bytes": 195936,
+          "sha256": "cebb8b66bc415486e07a62e46743b4c1ea256ddac0bbe6c2cd78672de3df8bd5"
+        }
+      ],
+      "direct_dependencies": {
+        "RequestProject.Reuse.TruncatedPolynomialNilEvaluation": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluation.olean",
+            "bytes": 520016,
+            "sha256": "93f3bbded0cac1c6b800664d5b22f70ddee4af9006212fec693b964eda38f530"
+          }
+        ]
+      }
+    },
+    {
+      "module": "TruncatedPolynomialNilEvaluationDegreeCoherence",
+      "kind": "focused",
+      "source": "/tmp/vasiu-arithmetic-base/TruncatedPolynomialNilEvaluationDegreeCoherence.lean",
+      "source_sha256": "7e250e9c732cf82d6fbbc221a58af4bad5bca62fce5baf9ca53bc11fe1f7f66f",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1907_degree_focused_repair1-20261106T144025Z.json",
+      "receipt_sha256": "07151ab246e1214854ecfc54c6cca5191f139eea8fe27b20dd8ab6364e987da6",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1907_degree_focused_repair1-20261106T144025Z.log",
+      "log_sha256": "fb5a89d1f1087ffd50808afa61d1f714cc2bad69a7bfedf55e1f8aab6869e3ae",
+      "exit_code": 0,
+      "axiom_reports": 7,
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.nextBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_bound_irrel": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_step_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_step_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_step_nextBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "artifacts": [],
+      "direct_dependencies": {}
+    },
+    {
+      "module": "TruncatedPolynomialNilEvaluationDegreeCoherence",
+      "kind": "Independent",
+      "source": "/tmp/vasiu-arithmetic-base/TruncatedPolynomialNilEvaluationDegreeCoherenceIndependent.lean",
+      "source_sha256": "6e7ff4dd9e712478bd4c3678c19817f0e530ae078c6c0dd89d76e0eccaa8a619",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1907_degree_independent_repair1-20261106T144223Z.json",
+      "receipt_sha256": "a8e6291e93a40f6966223c20bd3c7da50ff9bc30ca989edfe3093318b149bbcf",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1907_degree_independent_repair1-20261106T144223Z.log",
+      "log_sha256": "b1c516e99304d571e8b6b690d1b1a4da35cc8e96b0a70e9deb2a725236682ffe",
+      "exit_code": 0,
+      "axiom_reports": 7,
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.nextBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_bound_irrel": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_step_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_step_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_step_nextBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "artifacts": [],
+      "direct_dependencies": {}
+    },
+    {
+      "module": "TruncatedPolynomialNilEvaluationDegreeCoherence",
+      "kind": "OriginalTypeConsumer",
+      "source": "/tmp/vasiu-arithmetic-base/TruncatedPolynomialNilEvaluationDegreeCoherenceOriginalTypeConsumer.lean",
+      "source_sha256": "45b620ad19235b216a0462ace81d2978898c407f82a55dc07dae88e2135afb03",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1907_degree_consumer_repair1-20261106T144302Z.json",
+      "receipt_sha256": "3e03cdb3e6cd7cde86d31b45c9a2df1eef9116035a8bab0fcf176730c3c9d974",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1907_degree_consumer_repair1-20261106T144302Z.log",
+      "log_sha256": "e4c0bbd4ade8f2efac566b5dd73426cc8567b2433731cd57117b5e7bf374d20a",
+      "exit_code": 0,
+      "axiom_reports": 7,
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.nextBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_bound_irrel": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_step_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_step_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_step_nextBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "artifacts": [],
+      "direct_dependencies": {}
+    },
+    {
+      "module": "TruncatedPolynomialNilEvaluationTargetNaturality",
+      "kind": "named",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialNilEvaluationTargetNaturality.lean",
+      "source_sha256": "8713512d833b0e4d47360877390a2c14c20f848af6c01e17b3fd8dd84138683f",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialNilEvaluationTargetNaturality.json",
+      "receipt_sha256": "480e57a3a8d34584fdc9c14bf81705b8e560435de24b231dceb2813b61a1ccde",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialNilEvaluationTargetNaturality.log",
+      "log_sha256": "ee0e45bc3348eb50f28f8231da5282df04f18f1461e62f6679b8ca6ee7d22165",
+      "exit_code": 0,
+      "axiom_reports": 9,
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_inr": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_snd": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_natural_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_natural_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "artifacts": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluationTargetNaturality.olean",
+          "bytes": 263576,
+          "sha256": "ccb4fa106a20e19c9b5a6606619cc78c51d3cc58cb2571f289e41bb273a7ce07"
+        }
+      ],
+      "direct_dependencies": {
+        "RequestProject.Reuse.TruncatedPolynomialNilEvaluation": [
+          {
+            "path": ".lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluation.olean",
+            "bytes": 520016,
+            "sha256": "93f3bbded0cac1c6b800664d5b22f70ddee4af9006212fec693b964eda38f530"
+          }
+        ]
+      }
+    },
+    {
+      "module": "TruncatedPolynomialNilEvaluationTargetNaturality",
+      "kind": "focused",
+      "source": "/tmp/vasiu-arithmetic-base/TruncatedPolynomialNilEvaluationTargetNaturality.lean",
+      "source_sha256": "8713512d833b0e4d47360877390a2c14c20f848af6c01e17b3fd8dd84138683f",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1907_target_focused-20261106T144326Z.json",
+      "receipt_sha256": "0e2cdfc831b1dd4458976d2f797c02a9f67cc1556d43107293ad23095e19edb3",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1907_target_focused-20261106T144326Z.log",
+      "log_sha256": "840d16e8f3fdff06ebf7a49531920cf480651425e47d5201091bfe7f8e9eef18",
+      "exit_code": 0,
+      "axiom_reports": 9,
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_inr": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_snd": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_natural_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_natural_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "artifacts": [],
+      "direct_dependencies": {}
+    },
+    {
+      "module": "TruncatedPolynomialNilEvaluationTargetNaturality",
+      "kind": "Independent",
+      "source": "/tmp/vasiu-arithmetic-base/TruncatedPolynomialNilEvaluationTargetNaturalityIndependent.lean",
+      "source_sha256": "4526e270851007aa6614f8d0cdc7b3686e85edec9501eece0aba19dffc968fb8",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1907_target_independent-20261106T144405Z.json",
+      "receipt_sha256": "625999ec5a264beb04bfe194457116ffc67d9d503250b3a253fe63d0aefa3c6a",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1907_target_independent-20261106T144405Z.log",
+      "log_sha256": "6b6f3171cfc69052f278ec255a99dc1da38283393ac5a2d6c2800e74d07c0efd",
+      "exit_code": 0,
+      "axiom_reports": 9,
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_inr": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_snd": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_natural_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_natural_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "artifacts": [],
+      "direct_dependencies": {}
+    },
+    {
+      "module": "TruncatedPolynomialNilEvaluationTargetNaturality",
+      "kind": "OriginalTypeConsumer",
+      "source": "/tmp/vasiu-arithmetic-base/TruncatedPolynomialNilEvaluationTargetNaturalityOriginalTypeConsumer.lean",
+      "source_sha256": "d0de19155e03799b96404e38708937cbe33335ed2f78e69eb2c64b171cc8c25e",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1907_target_consumer-20261106T144409Z.json",
+      "receipt_sha256": "f1ffb87946429b2ea381015c51259f29517f0dc80f49be796050d48c787b6ec7",
+      "log": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1907_target_consumer-20261106T144409Z.log",
+      "log_sha256": "2e52712e177ddd0b86948c06e92722bdb3ec5d45e68c07ea7eafda22108d3fce",
+      "exit_code": 0,
+      "axiom_reports": 9,
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_inr": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.unitizationMap_snd": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_natural_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.ambientEval_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_natural_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "artifacts": [],
+      "direct_dependencies": {}
+    }
+  ],
+  "dependency_checks": [
+    {
+      "module": "TruncatedPolynomialNilEvaluation",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialNilEvaluation.json",
+      "receipt_sha256": "7ef068bb876193f9beb19b0299564dd1f4b6fd8d44d63ceedc0e261b5659063f",
+      "source_sha256": "1c6e08b25376cb5a43ac5a004bf9f0b5521dc9d55641918c3bb3301fcb0ad390",
+      "verified_artifacts_and_direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluation.olean",
+          "bytes": 520016,
+          "sha256": "93f3bbded0cac1c6b800664d5b22f70ddee4af9006212fec693b964eda38f530"
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilAlgebra.olean",
+          "bytes": 329872,
+          "sha256": "ee1cacc0ee1448467ae7ec31b5da588e1db866f320e50ca2795fad478d8005be"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ilean",
+          "bytes": 88440,
+          "sha256": "1f09d4d4c226ab86a66b5b774d72484c008280c43aa2398f752f63ee9afb8d73"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ilean.hash",
+          "bytes": 16,
+          "sha256": "ba13d2e019d93383ef88e4d4e25b30bfc78ae121740fad6a2cc2ec42d104ed2c"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ir",
+          "bytes": 10336,
+          "sha256": "8d54af9a644c6dcae18d3cbb0b1b382607b671916b0953dbb427b9be0927c6c2"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ir.hash",
+          "bytes": 16,
+          "sha256": "902a88aa894bc9d4bfbac7710141f1a848778b1840f4d5ee9e326c0c51ba0954"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean",
+          "bytes": 514272,
+          "sha256": "baf04bb8d6e2ce7db1d7eab1e9e5b65a88a23ce26e4216d046d7073eb4875504"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.hash",
+          "bytes": 16,
+          "sha256": "bf54d66596ee1549ce2989a52071e28ba1781f644f77a779fba581b1d95d54ef"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.private",
+          "bytes": 1134504,
+          "sha256": "f107883a686b2836fdab8f637f51e8ba835ac4ce1c065063db783454aaf2736e"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.private.hash",
+          "bytes": 16,
+          "sha256": "80407605ca7a94ecc1a950f1bbfcc317b92430dd4f7c7fd48214d116ed7dcb58"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.server",
+          "bytes": 36448,
+          "sha256": "d4d3c5e15392cfd8cd141e05b6e67d9fb5647d3aae401a4116a23d3037aa1986"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.server.hash",
+          "bytes": 16,
+          "sha256": "9968259d3c555b010fc3a33874a19e3e209efb178cb19f63accd784875fcbe7d"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.trace",
+          "bytes": 247,
+          "sha256": "2778fb5ae57f93d5334a9eea4ff7c7f2a953449465390af9ad678f0b797f4dfe"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ilean",
+          "bytes": 126393,
+          "sha256": "243496bbd47b73e0bdc5e791f81a04eab96b1cb7492e3a0f1b8704d3d75e77c6"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ilean.hash",
+          "bytes": 16,
+          "sha256": "2ca9dc91315aba5b05e067123dde43111c966423d2c81ce4ab50d523939263fe"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ir",
+          "bytes": 49632,
+          "sha256": "b8bd4c00aa2c9daf8ea172084b6239565ec4318a1ca6eb1c049654a88a4aeade"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ir.hash",
+          "bytes": 16,
+          "sha256": "f03ce02bc67780051c81dcadb1cbaacc11783de6ee449adc42e76e381a7b3b59"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean",
+          "bytes": 1525464,
+          "sha256": "ec57902d4edbd8322c9adc3d405c4d674d8ef6d65b45fe1bdca925b46c1cf8b8"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.hash",
+          "bytes": 16,
+          "sha256": "99d3cc14dfa8c2e2cb1d1f738821483bc6a5c68c35c262dbe6b88c6e34a3fe47"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.private",
+          "bytes": 1537864,
+          "sha256": "ceac64c89f86420e6b44a85aec074e1f5b525f9315e4de3eb6d2e99dabea1cf8"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.private.hash",
+          "bytes": 16,
+          "sha256": "768183cdd38655c62479708bda4e19d93e8d1a250fa31205b26861c9f2e0938f"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.server",
+          "bytes": 52160,
+          "sha256": "645d7a7340f909ee000646a21c38832a3bb41d0dafa27d648c3efa749428c177"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.server.hash",
+          "bytes": 16,
+          "sha256": "c00929894a7583bfcc8a1f0ed3f8c7c75e9ec9bdbee4f5b0b81784ad0fdd9d4a"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.trace",
+          "bytes": 247,
+          "sha256": "58b1a3885bdbb505dbb2a313a82bb7e739d170b9d7d252a5e28d1ba21ca161a4"
+        }
+      ]
+    },
+    {
+      "module": "TruncatedPolynomialNilAlgebra",
+      "receipt": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialNilAlgebra.json",
+      "receipt_sha256": "61597a5186c7928dc3e7d5e5a5fd57fa5786cf0018252c8df323e690c9e54a05",
+      "source_sha256": "4246f6599be75f3e0916d2bfbc3fa828be7f7d576d4d052d69683675cdfceb2c",
+      "verified_artifacts_and_direct_dependencies": [
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilAlgebra.olean",
+          "bytes": 329872,
+          "sha256": "ee1cacc0ee1448467ae7ec31b5da588e1db866f320e50ca2795fad478d8005be"
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/NilpotentIdealAugmentationAlgebra.olean",
+          "bytes": 375264,
+          "sha256": "bc7886a03c5bffeb23c29d9a1078e9341bc39baca185d14fc1c9932dd52964ee"
+        },
+        {
+          "path": ".lake/build/lib/lean/RequestProject/Reuse/IdealPowerQuotientImageNilpotent.olean",
+          "bytes": 67128,
+          "sha256": "8a7317ecf00ca501b25447b1edf45ab962da808c466a44859bf0c07cdca2b16e"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.ilean",
+          "bytes": 32641,
+          "sha256": "3c26f5222917d8ee55605a2edf4da02c6222c28e9c4403581d0d79edbf1e8893"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.ilean.hash",
+          "bytes": 16,
+          "sha256": "2e3b42805798405958ebc44cedb62a89ba3bd3149cc96b43cb2091f1d9e0a280"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.ir",
+          "bytes": 4824,
+          "sha256": "aac978c873be3b593a381cacb72ecfac60e6b34f9d18440d1b8eaf48fd8dc0fc"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.ir.hash",
+          "bytes": 16,
+          "sha256": "2ab2266b3df8481020e7111c40b7312f6549f7296e56bcd6b815fe0646ef8a84"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.olean",
+          "bytes": 142944,
+          "sha256": "f07535598933092cf4ad8546e2af6aa00f242ba31218b49ffabf027a7f50443b"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.olean.hash",
+          "bytes": 16,
+          "sha256": "768fe8ca330d8a248a5723dee5b101e52f4550647c5fd7d670c64fa1c8aeafc3"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.olean.private",
+          "bytes": 322800,
+          "sha256": "e1e36ebfdbd2904cf76ae690a2bea88ec68c79d70d7af855df9077895c608f78"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.olean.private.hash",
+          "bytes": 16,
+          "sha256": "f5bb69f3f925197ef90b1274b847ee8a09954e29cafb8bc3259ffe19b205adcd"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.olean.server",
+          "bytes": 11424,
+          "sha256": "fd792c8f208c75f7ef1f218c0e26b7066c4456b4bb249a6ee55306b01f1a51cb"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.olean.server.hash",
+          "bytes": 16,
+          "sha256": "2b0fadbb9061c476bc80ac006adcb2f9a589ab0515b2468ecc473c5b5091c027"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.trace",
+          "bytes": 247,
+          "sha256": "482ecfe1853621b8e801469ab3a7b167529823ebc984f9840cd2bc1e71614ca9"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.ilean",
+          "bytes": 19024,
+          "sha256": "11a4abf6224fae338e08e2dd4e99af37d7935457350c8a80941aafc59e485f4c"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.ilean.hash",
+          "bytes": 16,
+          "sha256": "bac8aada5dd8115fb1ee8b93480418f2f25f23f5502e2b8027ad741af8986bad"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.ir",
+          "bytes": 1032,
+          "sha256": "03043bb3cfa1c8ea6212191b3ac3047c7d61bf3bfc25e4926800ea485bef7a91"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.ir.hash",
+          "bytes": 16,
+          "sha256": "d39799217e4ed861fb905fe30a4dcf7f113fbab6cbadaeb54d625229f86d29c4"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.olean",
+          "bytes": 123360,
+          "sha256": "3d203bb36961fcb9e1b3ea8d61bbf0ad1fd6ccc491dc00d854c08ffcc4b47abe"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.olean.hash",
+          "bytes": 16,
+          "sha256": "9389ba17f7eceaa5c2f096774b10dfdc87c59644032c0e7b43b8bcd1b50eeb24"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.olean.private",
+          "bytes": 191480,
+          "sha256": "583a719b4ed9ca5256d08ff1d3b400f4d807120b8263f8ad3335ee7b1d2193e5"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.olean.private.hash",
+          "bytes": 16,
+          "sha256": "d21945038b676d6c8ed44933b7cd323e71b59f1f29b8ef26bb47bb313e17190d"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.olean.server",
+          "bytes": 9408,
+          "sha256": "9dc78c3d4558bbed52c98f0ddbf9cc672a4ca5460fce20da84c88f90cb9087d3"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.olean.server.hash",
+          "bytes": 16,
+          "sha256": "d9cbd7e39f1757510f6b54f1d99a9d8c1e761051d212cc2db5f1b95a47e107b2"
+        },
+        {
+          "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.trace",
+          "bytes": 247,
+          "sha256": "99bc52a6270cd1af8c6a2c07afdcf5183de3370c2d8cdf1bbf18d61954528ba1"
+        }
+      ]
+    }
+  ],
+  "binary": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "source_findings": [
+    "Degree nextBound explicitly includes hpow; no accidental dropped premise. Its other exports retain independent degree bounds or use this derived bound.",
+    "Literal ambientStep is Ideal.Quotient.factor\u2090; step is the actual restriction to image ideals. Coherence uses quotient and ideal representatives, not assumed extensionality.",
+    "Target map is Unitization.lift of inrNonUnitalAlgHom.comp \u03c6. Naturality follows from native MvPolynomial aeval composition and literal snd readback. Both target bounds are explicit and independent.",
+    "uA, u\u03c3, uX, uY are independently declared; consumers retain quotient Type(max uA u\u03c3) and Unitization Type(max uA uX/uY).",
+    "Both Independent and OriginalTypeConsumer files enumerate every 7/9 export with standard-axiom readback. OriginalTypeConsumers exercise complete endpoint equalities, literal bodies, evaluation/step native zero/add/mul/smul fields and Unitization zero/one/base/add/mul/scalar fields.",
+    "No local let or substitute structure changes the operation contexts in the six reviewed files."
+  ],
+  "failed_attempts_preserved": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1907-repair-history/attempt1/RequestProject.Reuse.TruncatedPolynomialNilEvaluationDegreeCoherence.json",
+      "sha256": "02210b5a2427db1f12e04529c064742420abc891d1a8bbecc06bb6c10e69a3b8"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1907-repair-history/attempt1/RequestProject.Reuse.TruncatedPolynomialNilEvaluationDegreeCoherence.log",
+      "sha256": "22ec8f6039300270d37e5a9ebfd30e6fe19e6b6774de76fc99431d9871c3270a"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1907-repair-history/attempt1/TruncatedPolynomialNilEvaluationDegreeCoherence.lean",
+      "sha256": "cac14ab0f210db52504784af0c7dea8092eee22ed8acd6d05a8252e1ff3abcd2"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1907-repair-history/attempt1/TruncatedPolynomialNilEvaluationDegreeCoherenceIndependent.lean",
+      "sha256": "6e7ff4dd9e712478bd4c3678c19817f0e530ae078c6c0dd89d76e0eccaa8a619"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1907-repair-history/attempt1/TruncatedPolynomialNilEvaluationDegreeCoherenceOriginalTypeConsumer.lean",
+      "sha256": "46c4a1d67c2d76b925dbc4a77e290d899e206346a61b05b8288405fab4bf6d8b"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1907-repair-history/attempt1/m1907_degree_focused-20261106T143803Z.json",
+      "sha256": "7a9a800ff714e15d720e044b90d475d2b550c888dd5ca5ee9a09c4aec194ecc8"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1907-repair-history/attempt1/m1907_degree_focused-20261106T143803Z.log",
+      "sha256": "e5a1ff2ca6b738488e26a3fa25ff29de6e3d7e54311ca690a25b9e77cb6818bd"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1907-repair-history/attempt1/m1907_degree_independent-20261106T144014Z.json",
+      "sha256": "87f03673ba8530540896f0ac9a4992ad5470831586736e5ffdf2778dae498de9"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1907-repair-history/attempt1/m1907_degree_independent-20261106T144014Z.log",
+      "sha256": "6c5b9742f7377f1de558f7ccd339e359eb2f3f680c9c3f566bacdf74c2178b8a"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1907-repair-history/attempt2/TruncatedPolynomialNilEvaluationDegreeCoherenceOriginalTypeConsumer.lean",
+      "sha256": "5c3695ec3fe21795e6d334fea61d584d08f52e57d1c8ca089bcbd7bd2787fba0"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1907-repair-history/attempt2/m1907_degree_consumer-20261106T144227Z.json",
+      "sha256": "d89bdaff83f51718c47347d33502722e5ee12698bcfa667b164387a2d6c2e18e"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1907-repair-history/attempt2/m1907_degree_consumer-20261106T144227Z.log",
+      "sha256": "ccfd910b3016db6186c0cec64fb4c86e32f7361d0816e9f161b67b01b4b5c989"
+    }
+  ],
+  "limitations": [
+    "Focused import receipts do not themselves record dependency hashes; imported named oleans and their named receipt dependencies were independently verified against current bytes.",
+    "No new compiler invocation performed by reviewer. Acceptance uses the eight terminal actual receipts, not shell-wrapper exit status."
+  ]
+}

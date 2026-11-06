@@ -1,0 +1,8 @@
+import RequestProject.Reuse.WittCharPFrobeniusNilThetaIteration
+set_option pp.universes true
+#check @VasiuICM.wittCharPFrobeniusNilThetaIterateIso
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaIterateIso
+#check @VasiuICM.wittCharPFrobeniusNilThetaIterateIso_zero
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaIterateIso_zero
+#check @VasiuICM.wittCharPFrobeniusNilThetaIterateIso_succ
+#print axioms VasiuICM.wittCharPFrobeniusNilThetaIterateIso_succ

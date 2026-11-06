@@ -1,0 +1,10 @@
+import RequestProject.Reuse.CategoricalDependentIterationTripleBlock
+set_option pp.universes true
+#check @VasiuICM.dependentEndofunctorIterateTripleBlockIso
+#print axioms VasiuICM.dependentEndofunctorIterateTripleBlockIso
+#check @VasiuICM.dependentEndofunctorIterateTripleBlockIso_hom
+#print axioms VasiuICM.dependentEndofunctorIterateTripleBlockIso_hom
+#check @VasiuICM.dependentNatTransIterate_tripleBlock_app
+#print axioms VasiuICM.dependentNatTransIterate_tripleBlock_app
+#check @VasiuICM.dependentNatTransIterate_tripleBlock_app_inv
+#print axioms VasiuICM.dependentNatTransIterate_tripleBlock_app_inv

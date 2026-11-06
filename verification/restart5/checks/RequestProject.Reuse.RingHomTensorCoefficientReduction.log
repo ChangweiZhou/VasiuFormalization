@@ -1,0 +1,82 @@
+import took 1.53s
+RequestProject/Reuse/RingHomTensorCoefficientReduction.lean:80:5: warning: unused variable `hc`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+VasiuICM.ringHomTensorCoefficientReduction.{u_1, u_2, u_3,
+  u_4} : (R : Type u_1) →
+  (S : Type u_2) →
+    (A : Type u_3) →
+      [inst : CommRing.{u_1} R] →
+        [inst_1 : CommRing.{u_2} S] →
+          [inst_2 : CommRing.{u_3} A] →
+            (f : RingHom.{u_1, u_2} R S) →
+              (c : RingHom.{u_2, u_3} S A) →
+                (P : Type u_4) →
+                  [inst_3 : AddCommGroup.{u_4} P] →
+                    [inst_4 : Module.{u_1, u_4} R P] →
+                      LinearMap.{u_2, u_3, max u_4 u_2, max u_4 u_3} c
+                        (VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_4} R S f P)
+                        (VasiuICM.ringHomTensorCarrier.{u_1, u_3, u_4} R A (RingHom.comp.{u_1, u_2, u_3} c f) P)
+'VasiuICM.ringHomTensorCoefficientReduction' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorCoefficientReduction_tmul.{u_1, u_2, u_3,
+  u_4} : ∀ (R : Type u_1) (S : Type u_2) (A : Type u_3) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  [inst_2 : CommRing.{u_3} A] (f : RingHom.{u_1, u_2} R S) (c : RingHom.{u_2, u_3} S A) (P : Type u_4)
+  [inst_3 : AddCommGroup.{u_4} P] [inst_4 : Module.{u_1, u_4} R P] (s : S) (x : P),
+  Eq.{max (u_3 + 1) (u_4 + 1)}
+    ((VasiuICM.ringHomTensorCoefficientReduction.{u_1, u_2, u_3, u_4} R S A f c P)
+      (VasiuICM.ringHomTensorTmul.{u_1, u_2, u_4} R S f P s x))
+    (VasiuICM.ringHomTensorTmul.{u_1, u_3, u_4} R A (RingHom.comp.{u_1, u_2, u_3} c f) P (c s) x)
+'VasiuICM.ringHomTensorCoefficientReduction_tmul' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorCoefficientReduction_surjective.{u_1, u_2, u_3,
+  u_4} : ∀ (R : Type u_1) (S : Type u_2) (A : Type u_3) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  [inst_2 : CommRing.{u_3} A] (f : RingHom.{u_1, u_2} R S) (c : RingHom.{u_2, u_3} S A) (P : Type u_4)
+  [inst_3 : AddCommGroup.{u_4} P] [inst_4 : Module.{u_1, u_4} R P],
+  Function.Surjective.{u_2 + 1, u_3 + 1} ⇑c →
+    Function.Surjective.{max (u_4 + 1) (u_2 + 1), max (u_3 + 1) (u_4 + 1)}
+      ⇑(VasiuICM.ringHomTensorCoefficientReduction.{u_1, u_2, u_3, u_4} R S A f c P)
+'VasiuICM.ringHomTensorCoefficientReduction_surjective' depends on axioms: [propext, Quot.sound]
+VasiuICM.ringHomTensorCoefficientReduction_kernel.{u_1, u_2, u_3,
+  u_4} : ∀ (R : Type u_1) (S : Type u_2) (A : Type u_3) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  [inst_2 : CommRing.{u_3} A] (f : RingHom.{u_1, u_2} R S) (c : RingHom.{u_2, u_3} S A) (P : Type u_4)
+  [inst_3 : AddCommGroup.{u_4} P] [inst_4 : Module.{u_1, u_4} R P],
+  Function.Surjective.{u_2 + 1, u_3 + 1} ⇑c →
+    Eq.{max (u_4 + 1) (u_2 + 1)}
+      (LinearMap.ker.{u_2, u_3, max u_4 u_2, max u_3 u_4}
+        (VasiuICM.ringHomTensorCoefficientReduction.{u_1, u_2, u_3, u_4} R S A f c P))
+      (HSMul.hSMul.{u_2, max u_4 u_2, max u_4 u_2} (RingHom.ker.{u_2, u_3, max u_3 u_2} c) Top.top.{max u_4 u_2})
+'VasiuICM.ringHomTensorCoefficientReduction_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+VasiuICM.ringHomTensorCoefficientReduction_mem_iff.{u_1, u_2, u_3,
+  u_4} : ∀ (R : Type u_1) (S : Type u_2) (A : Type u_3) [inst : CommRing.{u_1} R] [inst_1 : CommRing.{u_2} S]
+  [inst_2 : CommRing.{u_3} A] (f : RingHom.{u_1, u_2} R S) (c : RingHom.{u_2, u_3} S A) (P : Type u_4)
+  [inst_3 : AddCommGroup.{u_4} P] [inst_4 : Module.{u_1, u_4} R P],
+  Function.Surjective.{u_2 + 1, u_3 + 1} ⇑c →
+    ∀ (z : VasiuICM.ringHomTensorCarrier.{u_1, u_2, u_4} R S f P),
+      Iff
+        (Membership.mem.{max u_4 u_2, max u_4 u_2}
+          (HSMul.hSMul.{u_2, max u_4 u_2, max u_4 u_2} (RingHom.ker.{u_2, u_3, max u_3 u_2} c) Top.top.{max u_4 u_2}) z)
+        (Eq.{max (u_3 + 1) (u_4 + 1)} ((VasiuICM.ringHomTensorCoefficientReduction.{u_1, u_2, u_3, u_4} R S A f c P) z)
+          0)
+'VasiuICM.ringHomTensorCoefficientReduction_mem_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 101ms
+cumulative profiling times:
+	.olean serialization 58.3ms
+	attribute application 0.0813ms
+	compilation (IR) 1.87ms
+	compilation (LCNF base) 3.6ms
+	compilation (LCNF mono) 1.33ms
+	congr simp thm 0.324ms
+	elaboration 396ms
+	fix level params 0.653ms
+	import 1.53s
+	initialization 35.4ms
+	instantiate metavars 1.2ms
+	interpretation 215ms
+	let-to-have transformation 0.419ms
+	linting 5.98ms
+	parsing 5.86ms
+	process pre-definitions 4.46ms
+	share common exprs 1.57ms
+	simp 9.09ms
+	tactic execution 130ms
+	type checking 52.2ms
+	typeclass inference 254ms

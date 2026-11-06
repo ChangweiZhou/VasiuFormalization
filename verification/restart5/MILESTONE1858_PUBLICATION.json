@@ -1,0 +1,131 @@
+{
+  "created_at_utc": "2026-11-05T14:20:00.688007+00:00",
+  "status": "checked-local; mixed-twist reduction reflection; post-publication cutoff",
+  "parent_milestone": 1857,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.RingHomTensorCoefficientCongr",
+    "RequestProject.Reuse.MixedTwistReductionEquiv",
+    "RequestProject.Reuse.MixedTwistReductionReflection"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/MixedTwistReductionEquiv.lean",
+      "original_sha256": "d3f77aa027deec4ab2a1f1ac0f00f490aaf6292ce4288648aaa0bd50c779b6bd"
+    },
+    {
+      "path": "RequestProject/Reuse/MixedTwistReductionReflection.lean",
+      "original_sha256": "7e6bd2faa60b44255fffcdce6c73ba88307afb9e18e92d76b68545b49324ab10"
+    },
+    {
+      "path": "RequestProject/Reuse/RingHomTensorCoefficientCongr.lean",
+      "original_sha256": "f3e34a59c85f5166f24162a9fad3db8e892dce711233b96d896f9a5521678654"
+    },
+    {
+      "path": "verification/restart5/M1858_MIXED_TWIST_REDUCTION_REFLECTION_REVIEW.json",
+      "original_sha256": "c750dfa6e583ff11a5caa774e0776ce8f9b518b7016ce10e1d3e9b6e6316edfc"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1858.md",
+      "original_sha256": "0961111f444b509344e0c8bb1ab7b8aa144a6f6abe664c8b5ec0a83b4d808d71"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MixedTwistReductionEquiv.json",
+      "original_sha256": "2b8b3d2a6f1652694a7a919e306e2ba146db2d2fc7dff32ccfa59065f73ed4a6"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MixedTwistReductionEquiv.log",
+      "original_sha256": "aded8ff028054b9d324340d914703637781ff3f37b20ab20e0f37ef1fef732aa"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MixedTwistReductionReflection.json",
+      "original_sha256": "02b49685d8ca726b6087426d1bf1ef35a8437069448c0ca3764b192f00616ee7"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.MixedTwistReductionReflection.log",
+      "original_sha256": "a46e3b1b5e5d89ab19c0e4625db1cf08c7a2e03d3fe7e067977831ee76a8bc29"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomTensorCoefficientCongr.json",
+      "original_sha256": "6382d42b7a6b2a04df9a665ea768477af2fe4bd48fd0d92add39bb7005cec669"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.RingHomTensorCoefficientCongr.log",
+      "original_sha256": "f115f6ec16728a25fe3ffa4efaf3d53cbfed2ee8b620b770bc0ef1bbbe4d5be8"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-reduction-equiv-consumer-20261105T141434Z.json",
+      "original_sha256": "34570f7b598ef3b4b2366e6336ab4426663bd7ba91fe35fa2f763d3f5a2ec25d"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-reduction-equiv-consumer-20261105T141434Z.log",
+      "original_sha256": "99ee463b6e7bbd26af8ca10b392407e297d3801d186c7891a42c8974c2086c13"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-reduction-equiv-independent-20261105T141432Z.json",
+      "original_sha256": "5848293aef0b6ef34cf192937a992d73711cc476281ecffc47681c19ec58b609"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-reduction-equiv-independent-20261105T141432Z.log",
+      "original_sha256": "0b9599f55bba793aad49f01a7c9ee9b154cb854351147e320a4d1a37930375a1"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-reduction-reflection-consumer-20261105T141525Z.json",
+      "original_sha256": "66150fa25a45fbab05b16536d7d7384bbb49aba09cce589cb4c33d2f63e4524d"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-reduction-reflection-consumer-20261105T141525Z.log",
+      "original_sha256": "57ab73d32755214120dba579b3371085cfe4e283a73d583ba50a9d9a65f29176"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-reduction-reflection-independent-20261105T141523Z.json",
+      "original_sha256": "f7523a4ed45738abdba685db64aafe405ada92cb136792fa97b511dfd4396baf"
+    },
+    {
+      "path": "verification/restart5/checks/mixed-twist-reduction-reflection-independent-20261105T141523Z.log",
+      "original_sha256": "ae6b4dcf1360f39245fc59b5af06113c99d7d5fe74c96d87329293f564deafd8"
+    },
+    {
+      "path": "verification/restart5/checks/tensor-coefficient-congr-consumer-20261105T141416Z.json",
+      "original_sha256": "fdeb179a226d2d549370d9660cd71dfea511de8e4564c99e4339cbc0d599b7da"
+    },
+    {
+      "path": "verification/restart5/checks/tensor-coefficient-congr-consumer-20261105T141416Z.log",
+      "original_sha256": "7060228027294425836ef1425238b87503d9b9656436ffa36f8d685dffd05fd9"
+    },
+    {
+      "path": "verification/restart5/checks/tensor-coefficient-congr-independent-20261105T141414Z.json",
+      "original_sha256": "8ade80ab0f444b0e53e7afaa5b08b106078035f1f9463d283f3713b91b5c2e98"
+    },
+    {
+      "path": "verification/restart5/checks/tensor-coefficient-congr-independent-20261105T141414Z.log",
+      "original_sha256": "9686c3339a2bde0ee24373e55b8c25f50b26c31ee9af563a2d98bc200a94ef66"
+    },
+    {
+      "path": "verification/restart5/probes/MixedTwistReductionEquivIndependent.lean",
+      "original_sha256": "13d754601d3d41d3caf702e5e65af68dbef9604b55094d57188f6c070d787265"
+    },
+    {
+      "path": "verification/restart5/probes/MixedTwistReductionEquivOriginalTypeConsumer.lean",
+      "original_sha256": "197c9460df3fed7d03531357a31d31419b153e6885e6d444e233e0f29471ac20"
+    },
+    {
+      "path": "verification/restart5/probes/MixedTwistReductionReflectionIndependent.lean",
+      "original_sha256": "eaf32c1de959c0a6ec45c7f8dca42034da1a65efcb1256b2183c1b76025a5c8f"
+    },
+    {
+      "path": "verification/restart5/probes/MixedTwistReductionReflectionOriginalTypeConsumer.lean",
+      "original_sha256": "0581c669b2ee449ee505bb018988c2f958525b155af344cb753e3f8afc4bd3fb"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomTensorCoefficientCongrIndependent.lean",
+      "original_sha256": "b7a9c8f3a8808f92062d81c2e852e6c62dbec26d0eddf18cc3425ace62a2c9f2"
+    },
+    {
+      "path": "verification/restart5/probes/RingHomTensorCoefficientCongrOriginalTypeConsumer.lean",
+      "original_sha256": "eea937345aa010aa86028c9990c046e11aa4266cf3d1b477e611c53121c7a3a4"
+    }
+  ]
+}

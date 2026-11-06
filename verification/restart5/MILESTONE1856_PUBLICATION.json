@@ -1,0 +1,94 @@
+{
+  "created_at_utc": "2026-11-05T14:11:18.576282+00:00",
+  "status": "checked-local; actual restricted/full Verschiebung iteration; post-publication cutoff",
+  "parent_milestone": 1855,
+  "parent_commit": "52efb7fce5ee120b3164375d650fdafe792c3a83",
+  "modules": [
+    "RequestProject.Reuse.WittCharPOriginalRestrictedVerschiebungIteration",
+    "RequestProject.Reuse.WittCharPRestrictedFullVerschiebungIterationComparison"
+  ],
+  "official_dependencies": [],
+  "probe_only": [],
+  "files": [
+    {
+      "path": "RequestProject/Reuse/WittCharPOriginalRestrictedVerschiebungIteration.lean",
+      "original_sha256": "c19c6b3ed3c64da263fcf5862ec94ce1c5ed3f731995b7041a74e4c4c96a2fb7"
+    },
+    {
+      "path": "RequestProject/Reuse/WittCharPRestrictedFullVerschiebungIterationComparison.lean",
+      "original_sha256": "85af4bba002fcbfab701ffe2b1810225b8bd8e42d4c0c2898b229b9a34b62508"
+    },
+    {
+      "path": "verification/restart5/M1856_ACTUAL_RESTRICTED_FULL_VERSCHIEBUNG_ITERATION_REVIEW.json",
+      "original_sha256": "402a54e34dc24b0e6e9c98549838a03ca5311202264b66d23be1ebb1da6f22f6"
+    },
+    {
+      "path": "verification/restart5/MILESTONE1856.md",
+      "original_sha256": "59172efbe7d5033f435cb2e3d05d076e7865b8dbceb47a437d00a64f0174352e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalRestrictedVerschiebungIteration.json",
+      "original_sha256": "76e9610af83ccb361e8a0281ed8c8e8579df04e12fa6a26c6cfc96f2b8a72d1e"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPOriginalRestrictedVerschiebungIteration.log",
+      "original_sha256": "a069e67f45089ee7ef14bc90d0d1a136137670ca0e6e863e8656ad44379b85bc"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedFullVerschiebungIterationComparison.json",
+      "original_sha256": "7b0991c4955c9cac4e090e581af542ee6527c079ae3aa55216e5f5345ac228af"
+    },
+    {
+      "path": "verification/restart5/checks/RequestProject.Reuse.WittCharPRestrictedFullVerschiebungIterationComparison.log",
+      "original_sha256": "e3e175d4936159d250656939b107fe71d827c145b34e0fe3884b052c7efdfa15"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-full-v-iteration-consumer-20261105T140859Z.json",
+      "original_sha256": "10c456bcb47697328986d45aabed47c7b3034f76dbd517444a9d32de29f7cec6"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-full-v-iteration-consumer-20261105T140859Z.log",
+      "original_sha256": "4cd593251efc78411cf0ad400b5d93effc8e9b36077478ef3e6a3cc363aed3ea"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-full-v-iteration-independent-20261105T140856Z.json",
+      "original_sha256": "d7116f53ba73a931540486c0d221ce1b2230df0b4328c455738ea7e2483efa98"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-full-v-iteration-independent-20261105T140856Z.log",
+      "original_sha256": "73e97077b236ec38482e92da31ee820d4d6b4268546aa99b7d1e74c118383904"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-v-iteration-consumer-20261105T140823Z.json",
+      "original_sha256": "22a145f36892134032d95b3e4e9edd5ccce34185bcd8e059421c128ffb0d676f"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-v-iteration-consumer-20261105T140823Z.log",
+      "original_sha256": "d78e7a1d9b54006c337d723ca36b716d7f5c6ce9b1db2f71a08560c2a425a364"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-v-iteration-independent-20261105T140818Z.json",
+      "original_sha256": "26729f7a4a97f557b1b0c9e040083e54a55ab0b2e185888b0ff2b66cf64d4db7"
+    },
+    {
+      "path": "verification/restart5/checks/restricted-v-iteration-independent-20261105T140818Z.log",
+      "original_sha256": "3c851aac0873c0f697735d879b3d9ad0632b671a1903a40eef76bb222c95f7e7"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalRestrictedVerschiebungIterationIndependent.lean",
+      "original_sha256": "701e6f68786a9483b473b41dfaa92b09ee93c7ec6b8e7bdc9bbba91ce6718eea"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPOriginalRestrictedVerschiebungIterationOriginalTypeConsumer.lean",
+      "original_sha256": "cb5c0d5692d8f9fffca925ce6b1d4187524d1c5d912cb07aeb20fdeb6f14c900"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedFullVerschiebungIterationComparisonIndependent.lean",
+      "original_sha256": "c0518e726d3cc95131b8e8d8950c190b6e8fea6bde7c163ef8cb1aa79867a5aa"
+    },
+    {
+      "path": "verification/restart5/probes/WittCharPRestrictedFullVerschiebungIterationComparisonOriginalTypeConsumer.lean",
+      "original_sha256": "143eb1d5f6ed4652b91701e1617440a1516bbff8235cc1c8214ddbda4763eace"
+    }
+  ]
+}

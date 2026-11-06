@@ -1,7 +1,7 @@
 import RequestProject.Reuse.MatrixBlockCokernelSplitting
 import Mathlib.Algebra.Module.Torsion.Basic
 
-/-! native residue actions on actual block cokernels. -/
+/-! UNCOMPILED native residue actions on actual block cokernels. -/
 noncomputable section
 namespace VasiuICM
 universe uA uI

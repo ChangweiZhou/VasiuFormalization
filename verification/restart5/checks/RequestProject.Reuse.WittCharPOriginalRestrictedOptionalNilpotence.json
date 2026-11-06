@@ -1,0 +1,57 @@
+{
+  "module": "RequestProject.Reuse.WittCharPOriginalRestrictedOptionalNilpotence",
+  "start_utc": "2026-11-05T14:24:07.726103+00:00",
+  "source_sha256": "223d70beacfca72cc4ae4590630c3704be39c472890c43960a9d7082e28279bf",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedOptionalNilpotence.olean",
+    "RequestProject/Reuse/WittCharPOriginalRestrictedOptionalNilpotence.lean"
+  ],
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPRestrictedConstantKernelP": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedConstantKernelP.olean",
+        "bytes": 77344,
+        "sha256": "466d022a778ea88767f2a031c285e92c8a057cbeea6224162543d5bd06ec1206"
+      }
+    ],
+    "RequestProject.Reuse.WittCharPOriginalRestrictedVerschiebungIteration": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedVerschiebungIteration.olean",
+        "bytes": 207648,
+        "sha256": "d43306be2f332aa5bc236a7ccded1a3e52eaa22fb7ab4a4dc5d167886afce009"
+      }
+    ],
+    "RequestProject.Reuse.TwistedVerschiebungOptionalNilpotence": [
+      {
+        "path": ".lake/build/lib/lean/RequestProject/Reuse/TwistedVerschiebungOptionalNilpotence.olean",
+        "bytes": 157360,
+        "sha256": "669612388b352f44d03a3e013e7ddc44d2935f0f2f4dc6067a9a32216bc0b654"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-05T14:24:14.807640+00:00",
+  "log_sha256": "a3ba8a05b45fa267cce83b9a521aa8ad51e2e47bb66b5cf5c02c7d40ce1862cf",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/WittCharPOriginalRestrictedOptionalNilpotence.olean",
+      "bytes": 204392,
+      "sha256": "01d07b443d50864d2634d41b954e3b49e7c23168b99d30cb2bcbde33c4fa4f0a"
+    }
+  ]
+}

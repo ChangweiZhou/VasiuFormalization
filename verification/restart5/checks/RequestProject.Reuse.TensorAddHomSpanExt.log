@@ -1,0 +1,45 @@
+import took 1.21s
+.olean serialization took 119ms
+VasiuICM.tensorAddHom_ext_of_span.{u_1, u_2, u_3,
+  u_4} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (J : Type u_2) [inst_1 : AddCommGroup.{u_2} J]
+  [inst_2 : Module.{u_1, u_2} R J] (P : Type u_3) [inst_3 : AddCommGroup.{u_3} P] [inst_4 : Module.{u_1, u_3} R P]
+  (Z : Type u_4) [inst_5 : AddCommGroup.{u_4} Z] (S : Set.{u_3} P),
+  Eq.{u_3 + 1} (Submodule.span.{u_1, u_3} R S) Top.top.{u_3} →
+    ∀ (f g : AddMonoidHom.{max u_3 u_2, u_4} (TensorProduct.{u_1, u_2, u_3} R J P) Z),
+      (∀ (z : J) (s : P),
+          Membership.mem.{u_3, u_3} S s →
+            Eq.{u_4 + 1} (f (TensorProduct.tmul.{u_1, u_2, u_3} R z s))
+              (g (TensorProduct.tmul.{u_1, u_2, u_3} R z s))) →
+        Eq.{max (max (u_2 + 1) (u_3 + 1)) (u_4 + 1)} f g
+'VasiuICM.tensorAddHom_ext_of_span' depends on axioms: [propext, Quot.sound]
+VasiuICM.tensorAddHom_ext_of_span_apply.{u_1, u_2, u_3,
+  u_4} : ∀ (R : Type u_1) [inst : CommRing.{u_1} R] (J : Type u_2) [inst_1 : AddCommGroup.{u_2} J]
+  [inst_2 : Module.{u_1, u_2} R J] (P : Type u_3) [inst_3 : AddCommGroup.{u_3} P] [inst_4 : Module.{u_1, u_3} R P]
+  (Z : Type u_4) [inst_5 : AddCommGroup.{u_4} Z] (S : Set.{u_3} P),
+  Eq.{u_3 + 1} (Submodule.span.{u_1, u_3} R S) Top.top.{u_3} →
+    ∀ (f g : AddMonoidHom.{max u_3 u_2, u_4} (TensorProduct.{u_1, u_2, u_3} R J P) Z),
+      (∀ (z : J) (s : P),
+          Membership.mem.{u_3, u_3} S s →
+            Eq.{u_4 + 1} (f (TensorProduct.tmul.{u_1, u_2, u_3} R z s))
+              (g (TensorProduct.tmul.{u_1, u_2, u_3} R z s))) →
+        ∀ (t : TensorProduct.{u_1, u_2, u_3} R J P), Eq.{u_4 + 1} (f t) (g t)
+'VasiuICM.tensorAddHom_ext_of_span_apply' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 119ms
+	attribute application 0.0203ms
+	congr simp thm 1.1ms
+	elaboration 56.3ms
+	fix level params 0.458ms
+	import 1.21s
+	initialization 31.3ms
+	instantiate metavars 0.904ms
+	interpretation 151ms
+	let-to-have transformation 0.0339ms
+	linting 3.94ms
+	parsing 1.82ms
+	process pre-definitions 0.775ms
+	share common exprs 0.993ms
+	simp 15.4ms
+	tactic execution 23.7ms
+	type checking 15.3ms
+	typeclass inference 164ms
