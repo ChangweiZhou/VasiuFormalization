@@ -1,0 +1,28 @@
+import RequestProject.Reuse.AugmentationNilAlgebraSquareZeroBridge
+
+/- Focused independent export consumer. Not a repository-wide audit. -/
+set_option pp.universes true
+set_option pp.explicit false
+set_option pp.maxSteps 100000
+set_option pp.proofs true
+set_option pp.fullNames true
+#check @VasiuICM.AugmentationNilAlgebra.toSquareZero
+#print axioms VasiuICM.AugmentationNilAlgebra.toSquareZero
+#check @VasiuICM.AugmentationNilAlgebra.fromSquareZero
+#print axioms VasiuICM.AugmentationNilAlgebra.fromSquareZero
+#check @VasiuICM.AugmentationNilAlgebra.toSquareZero_apply
+#print axioms VasiuICM.AugmentationNilAlgebra.toSquareZero_apply
+#check @VasiuICM.AugmentationNilAlgebra.fromSquareZero_apply
+#print axioms VasiuICM.AugmentationNilAlgebra.fromSquareZero_apply
+#check @VasiuICM.AugmentationNilAlgebra.fromSquareZero_comp_toSquareZero
+#print axioms VasiuICM.AugmentationNilAlgebra.fromSquareZero_comp_toSquareZero
+#check @VasiuICM.AugmentationNilAlgebra.toSquareZero_comp_fromSquareZero
+#print axioms VasiuICM.AugmentationNilAlgebra.toSquareZero_comp_fromSquareZero
+#check @VasiuICM.AugmentationNilAlgebra.squareZeroIso
+#print axioms VasiuICM.AugmentationNilAlgebra.squareZeroIso
+#check @VasiuICM.AugmentationNilAlgebra.squareZeroFunctorAddEquiv
+#print axioms VasiuICM.AugmentationNilAlgebra.squareZeroFunctorAddEquiv
+#check @VasiuICM.AugmentationNilAlgebra.squareZeroFunctorAddEquiv_toAddMonoidHom
+#print axioms VasiuICM.AugmentationNilAlgebra.squareZeroFunctorAddEquiv_toAddMonoidHom
+#check @VasiuICM.AugmentationNilAlgebra.squareZeroFunctorAddEquiv_symm_toAddMonoidHom
+#print axioms VasiuICM.AugmentationNilAlgebra.squareZeroFunctorAddEquiv_symm_toAddMonoidHom

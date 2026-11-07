@@ -1,0 +1,1074 @@
+{
+  "verdict": "accepted_actual_first_order_tangent_derivative_only",
+  "review_utc": "2026-11-07T05:00:15.301557+00:00",
+  "milestone_label": "M1914",
+  "milestone_allocated_by_this_reviewer": false,
+  "module": "RequestProject.Reuse.WittCharPRestrictedWindowFirstOrderDerivative",
+  "method": "Independent narrow source, native statement/body/field/readback, standard-axiom and current-byte receipt/log/compiler/archive/artifact/dependency review. This reviewer invoked no compiler, edited no Lean source, performed no transfer/upload/publication or rebuild, and ran no broad build/global audit. The requested pending review was preserved; this focused review and its hash-check evidence were written.",
+  "source": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedWindowFirstOrderDerivative.lean",
+    "bytes": 16790,
+    "sha256": "0b7c7798dd275b2447fb7bfadf0570ee794f796b2cce65c47c1efb7917ce65ff"
+  },
+  "draft_source": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean",
+    "bytes": 16790,
+    "sha256": "0b7c7798dd275b2447fb7bfadf0570ee794f796b2cce65c47c1efb7917ce65ff"
+  },
+  "independent_source": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivativeIndependent.lean",
+    "bytes": 1441,
+    "sha256": "1c81fafe2e98ea3db0c649ef589339d01443c1e917411f22414def96883649da"
+  },
+  "native_consumer_source": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivativeOriginalTypeConsumer.lean",
+    "bytes": 38561,
+    "sha256": "4753ff397c690926c5ecfe40ce30cc803f9cdecd0bdd085b6b56c2c9ef53583a"
+  },
+  "named_artifact": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedWindowFirstOrderDerivative.olean",
+    "bytes": 862984,
+    "sha256": "fa74522f71ef7d7dbce22c5b9958772915aadd4627637ea63e1c1929261e13ef"
+  },
+  "terminal_manifest": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/TERMINAL_GATE_SUMMARY.json",
+    "bytes": 12634,
+    "sha256": "ae64de57d4f77dc4770844ce9419a183795402682a58991155e2adb799272cb2"
+  },
+  "preserved_pending_review": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/history/M1914_PENDING_PREAUDIT_f4e1212103f6.json",
+    "bytes": 37251,
+    "sha256": "f4e1212103f6b714948cd78f112359bc901cade3c9ad9d6fb74fe5dede435a46"
+  },
+  "native_signature": {
+    "original_data": "p : Nat, Fact p.Prime; A : Type uA with CommRing and CharP A p; k : Type uk with Field, CharP k p and PerfectRing k p; rho : A ring-hom k with its surjectivity proof; n : Nat and the original (ker rho)^n=bottom proof; X : WeakFrameWindow.{uA,uP} for the original restricted Witt frame.",
+    "module_test": "I : Type uA, with only AddCommGroup I and the given Module A I. No finiteness, freeness or basis hypothesis on I.",
+    "finite_family": "r : Nat, i : Fin r to I and arbitrary b : Fin r to the existing chosen tangent at A. Fin 0 is explicitly consumed.",
+    "actual_value": "s_b is exactly the M1906 sum of G(coordinateInclusion_j)(b_j) in G(J1), not an arbitrary unspecified representative.",
+    "actual_evaluation": "e_i is the M1905 evaluation from the actual finite variable ideal modulo its square into squareZeroModuleNilObject A I, at ofModule I (i_j), using augmentation_square_zero A I.",
+    "endpoints": [
+      "G(e_i)(s_b) = sum_j G(squareZeroMap(toSpanSingleton(i_j)))(b_j).",
+      "G(e_i)(s_b) = sum_j existingChosenTangentMap(toSpanSingleton(i_j))(b_j).",
+      "Existing alpha_I(G(e_i)(s_b)) = sum_j i_j tensor b_j."
+    ],
+    "chosen_actions": "The original quotient Module, constant-coefficient Algebra, chosen tangent Module on I, and chosen tangent Module on A are installed in precisely the donor order. Alpha is exactly wittCharPModuleChosenTangentTensorAtBaseEquiv.",
+    "universes": "Functor, tangent and tensor statements retain the common I : Type uA bound and genuine Fin r in Type 0. Residue uk and window carrier uP remain independent. Algebra-only helper statements allow independent coordinate, target and module universes.",
+    "no_new_premises": true,
+    "let_bindings": "source, target, rankOne and alpha are literal defined values, not forall binders or supplied assumptions. The source-action-only consumer correctly omits an unused I parameter; the separate instance/alpha consumers still test both native actions."
+  },
+  "semantic_findings": [
+    "The M1903 and M1905 first-order generators reduce to the same actual quotient-ideal class; the evaluation readback is an accepted theorem, not a hypothesis.",
+    "The scalar readback expands coordinateInclusion_ofModule, uses the actual NonUnitalAlgHom scalar law, then evaluates the actual generator. Extensionality derives equality with the literal rank-one nonunital algebra map.",
+    "The actual-G equation expands the M1906 finite sum and uses additivity only of the individual map G(e_i), together with functor composition. It makes no morphism-additivity assertion for G.",
+    "The native tangent equation is definitionally the same actual chosen-cokernel equation. The window functor and tangent rank-one map bodies are independently read back to the exact original X fields and the chosen cokernel map.",
+    "The seventh public export separates the finite-sum tensor calculation under the existing alpha_I. It proves the sum law using directed map_sum alpha.toLinearMap followed termwise by the accepted M1908 rankOne identity. It introduces no additional hypothesis.",
+    "The final tensor derivative composes the actual evaluation equality with that proved finite-sum identity. Native source/target lets and explicit toFun reduce elaboration cost without replacing the maps, actions, data or conclusions.",
+    "The original-type consumer checks all seven exports and Fin 0, then 19 native boundary declarations: raw Ideal.map/Ideal.span quotient carrier; native ring and Module instances; literal inclusion and quotient-lift evaluation bodies; zero/add/scalar/multiplication laws of both actual homomorphisms; native square-zero target and bound; raw generator scalar readback; literal rank-one scalar body; original window functor and chosen cokernel; literal M1906 sum; chosen Module bodies/instances/source and target scalar actions; exact alpha body; and derivative with literal sum and expanded alpha.",
+    "The clean Independent log and final native-consumer log give complete universe-explicit, full-name, proof-inclusive compact type output with no ellipses. The seven public exports and 19 named boundary declarations have only the standard axioms propext, Classical.choice and Quot.sound where used.",
+    "All four final gates are terminal exit 0 on current bytes under unchanged fixed caps. All 11 attempted gates were serial. Seven failed attempts remain intact with snapshots, receipts and logs.",
+    "Historical donor source comments and early preparation metadata retain source-only language as provenance. They are not used as current certification. The current terminal manifest and this review identify the exact accepted bytes."
+  ],
+  "exports": [
+    {
+      "name": "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderGenerator",
+      "complete_compact_type": "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderGenerator.{u_1, u_2,\n  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (N : VasiuICM.AugmentationNilAlgebra.{u_1, u_3} A)\n  (v : σ → VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} N)\n  (hN :\n    Eq.{(max u_1 u_3) + 1}\n      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}\n        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}\n          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} N)))\n        (HAdd.hAdd.{0, 0, 0} 1 1))\n      Bot.bot.{max u_1 u_3})\n  (j : σ),\n  Eq.{u_3 + 1}\n    ((VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ N v 1 hN)\n      (VasiuICM.TruncatedPolynomialNilAlgebra.generator.{u_1, u_2} A σ j))\n    (v j)",
+      "type_text_sha256": "032a8ca1591981f6b6e0a6199312499a8e6fea4dfb4bc4d1f8abb871a1b29fc5",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_coordinateInclusion_apply",
+      "complete_compact_type": "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_coordinateInclusion_apply.{u_1, u_2,\n  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (N : VasiuICM.AugmentationNilAlgebra.{u_1, u_3} A)\n  (v : σ → VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} N)\n  (hN :\n    Eq.{(max u_1 u_3) + 1}\n      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}\n        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}\n          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} N)))\n        (HAdd.hAdd.{0, 0, 0} 1 1))\n      Bot.bot.{max u_1 u_3})\n  (j : σ) (a : A),\n  Eq.{u_3 + 1}\n    ((VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ N v 1 hN)\n      ((VasiuICM.TruncatedPolynomialNilAlgebra.coordinateInclusion.{u_1, u_2} A σ j)\n        (VasiuSquareZeroModule.ofModule.{u_1} A a)))\n    (HSMul.hSMul.{u_1, u_3, u_3} a (v j))",
+      "type_text_sha256": "31398943301f10e02c26df49b3d99944308ce414b4e5739a665e50418c9905c2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_coordinateInclusion_eq_rankOne",
+      "complete_compact_type": "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_coordinateInclusion_eq_rankOne.{u_1, u_2,\n  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (I : Type u_3) [inst_1 : AddCommGroup.{u_3} I]\n  [inst_2 : Module.{u_1, u_3} A I] (i : σ → I)\n  (hI :\n    Eq.{(max u_1 u_3) + 1}\n      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}\n        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}\n          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuSquareZeroModule.Carrier.{u_3} I)))\n        (HAdd.hAdd.{0, 0, 0} 1 1))\n      Bot.bot.{max u_1 u_3})\n  (j : σ),\n  Eq.{max (u_1 + 1) (u_3 + 1)}\n    (NonUnitalAlgHom.comp.{u_1, u_1, u_1, max u_1 u_2, u_3, u_1}\n      (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ\n        (VasiuICM.squareZeroModuleNilObject.{u_1, u_3} A I) (fun l => VasiuSquareZeroModule.ofModule.{u_3} I (i l)) 1\n        hI)\n      (VasiuICM.TruncatedPolynomialNilAlgebra.coordinateInclusion.{u_1, u_2} A σ j))\n    (VasiuSquareZeroModule.map.{u_1, u_1, u_3} A A I (LinearMap.toSpanSingleton.{u_1, u_3} A I (i j)))",
+      "type_text_sha256": "39a01bcaed91cf249781e9df64489d33f2ebf88d7cd7c5839791f38666aa2b30",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_functor",
+      "complete_compact_type": "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_functor.{u_1, u_2,\n  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]\n  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]\n  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)\n  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})\n  (X :\n    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))\n      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))\n      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)\n      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))\n  (I : Type u_1) [inst_6 : AddCommGroup.{u_1} I] [inst_7 : Module.{u_1, u_1} A I] (r : Nat) (i : Fin r → I)\n  (b :\n    Fin r →\n      ↑(CategoryTheory.Functor.obj.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)}\n          (CategoryTheory.Functor.obj.{u_3, max (u_1 + 1) u_3, max u_1 (u_3 + 1), max (u_1 + 1) (u_3 + 1)}\n            (VasiuICM.wittCharPRestrictedWindowNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn) X)\n          (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A A))),\n  Eq.{max (u_1 + 1) (u_3 + 1)}\n    ((AddCommGrpCat.Hom.hom.{max u_1 u_3}\n        (CategoryTheory.Functor.map.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)}\n          (CategoryTheory.Functor.obj.{u_3, max (u_1 + 1) u_3, max u_1 (u_3 + 1), max (u_1 + 1) (u_3 + 1)}\n            (VasiuICM.wittCharPRestrictedWindowNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn) X)\n          (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, 0, u_1} A (Fin r)\n            (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A I) (fun j => VasiuSquareZeroModule.ofModule.{u_1} I (i j))\n            1 (VasiuSquareZeroModule.augmentation_square_zero.{u_1, u_1} A I))))\n      (VasiuICM.wittCharPRestrictedWindowFirstOrderValue.{u_1, u_2, u_3} p A k ρ hρ n hn X r b))\n    (∑ j,\n      (AddCommGrpCat.Hom.hom.{max u_1 u_3}\n          (CategoryTheory.Functor.map.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)}\n            (CategoryTheory.Functor.obj.{u_3, max (u_1 + 1) u_3, max u_1 (u_3 + 1), max (u_1 + 1) (u_3 + 1)}\n              (VasiuICM.wittCharPRestrictedWindowNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn) X)\n            (VasiuSquareZeroModule.map.{u_1, u_1, u_1} A A I (LinearMap.toSpanSingleton.{u_1, u_1} A I (i j)))))\n        (b j))",
+      "type_text_sha256": "a1c549708bbbc20bb9c43cae88256dc8a2cef3a9ac952faf24816c43ee2981c2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tangent",
+      "complete_compact_type": "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tangent.{u_1, u_2,\n  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]\n  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]\n  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)\n  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})\n  (X :\n    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))\n      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))\n      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)\n      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))\n  (I : Type u_1) [inst_6 : AddCommGroup.{u_1} I] [inst_7 : Module.{u_1, u_1} A I],\n  let source :=\n    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) A\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X);\n  let target :=\n    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) I\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X);\n  have rankOne := fun v =>\n    VasiuICM.wittCharPModuleChosenTangentMap.{u_1, u_2, u_1, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) A I (LinearMap.toSpanSingleton.{u_1, u_1} A I v)\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X);\n  ∀ (r : Nat) (i : Fin r → I) (b : Fin r → source),\n    Eq.{max (u_1 + 1) (u_3 + 1)}\n      (have this :=\n        (AddCommGrpCat.Hom.hom.{max u_1 u_3}\n            (CategoryTheory.Functor.map.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)}\n              (CategoryTheory.Functor.obj.{u_3, max (u_1 + 1) u_3, max u_1 (u_3 + 1), max (u_1 + 1) (u_3 + 1)}\n                (VasiuICM.wittCharPRestrictedWindowNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn) X)\n              (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, 0, u_1} A (Fin r)\n                (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A I)\n                (fun j => VasiuSquareZeroModule.ofModule.{u_1} I (i j)) 1\n                (VasiuSquareZeroModule.augmentation_square_zero.{u_1, u_1} A I))))\n          (VasiuICM.wittCharPRestrictedWindowFirstOrderValue.{u_1, u_2, u_3} p A k ρ hρ n hn X r b);\n      this)\n      (∑ j, (rankOne (i j)) (b j))",
+      "type_text_sha256": "62ba84af5aabf67e0824551c5b298c8b7d83ce8f0c47a30ef0209fe6fb0694d2",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedWindowChosenTangentTensor_rankOne_sum",
+      "complete_compact_type": "VasiuICM.wittCharPRestrictedWindowChosenTangentTensor_rankOne_sum.{u_1, u_2,\n  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]\n  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]\n  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)\n  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})\n  (X :\n    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))\n      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))\n      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)\n      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))\n  (I : Type u_1) [inst_6 : AddCommGroup.{u_1} I] [inst_7 : Module.{u_1, u_1} A I],\n  let source :=\n    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) A\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X);\n  let target :=\n    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) I\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X);\n  have α :=\n    VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) I\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X);\n  have rankOne := fun v =>\n    VasiuICM.wittCharPModuleChosenTangentMap.{u_1, u_2, u_1, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) A I (LinearMap.toSpanSingleton.{u_1, u_1} A I v)\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X);\n  ∀ (r : Nat) (i : Fin r → I) (b : Fin r → source),\n    Eq.{max (u_1 + 1) (u_3 + 1)}\n      (AddHom.toFun.{max u_1 u_3, max u_1 u_3} (LinearMap.toAddHom.{u_1, u_1, max u_1 u_3, max u_1 u_3} ↑α)\n        (∑ j, (rankOne (i j)) (b j)))\n      (∑ j, TensorProduct.tmul.{u_1, u_1, max u_1 u_3} A (i j) (b j))",
+      "type_text_sha256": "1ce2fc9ade00c9e9e037ffba5ba9235a4acbe880154a8a13f023eeb14e06d92a",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tensor",
+      "complete_compact_type": "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tensor.{u_1, u_2,\n  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]\n  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]\n  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)\n  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})\n  (X :\n    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))\n      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))\n      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)\n      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))\n  (I : Type u_1) [inst_6 : AddCommGroup.{u_1} I] [inst_7 : Module.{u_1, u_1} A I],\n  let source :=\n    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) A\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X);\n  let target :=\n    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) I\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X);\n  have α :=\n    VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) I\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X);\n  ∀ (r : Nat) (i : Fin r → I) (b : Fin r → source),\n    Eq.{max (u_1 + 1) (u_3 + 1)}\n      (AddHom.toFun.{max u_1 u_3, max u_1 u_3} (LinearMap.toAddHom.{u_1, u_1, max u_1 u_3, max u_1 u_3} ↑α)\n        ((AddCommGrpCat.Hom.hom.{max u_1 u_3}\n            (CategoryTheory.Functor.map.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)}\n              (CategoryTheory.Functor.obj.{u_3, max (u_1 + 1) u_3, max u_1 (u_3 + 1), max (u_1 + 1) (u_3 + 1)}\n                (VasiuICM.wittCharPRestrictedWindowNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn) X)\n              (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, 0, u_1} A (Fin r)\n                (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A I)\n                (fun j => VasiuSquareZeroModule.ofModule.{u_1} I (i j)) 1\n                (VasiuSquareZeroModule.augmentation_square_zero.{u_1, u_1} A I))))\n          (VasiuICM.wittCharPRestrictedWindowFirstOrderValue.{u_1, u_2, u_3} p A k ρ hρ n hn X r b)))\n      (∑ j, TensorProduct.tmul.{u_1, u_1, max u_1 u_3} A (i j) (b j))",
+      "type_text_sha256": "83941b1a7e3b16ce50cd7baae0e559513e57e1c7f4b2ac7f5c5961c82ba35b8c",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "native_boundary_declarations": [
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.finite_carrier",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.finite_carrier.{u_1} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (r : Nat),\n  Eq.{u_1 + 2}\n    (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1}\n      (VasiuICM.TruncatedPolynomialNilAlgebra.finiteObject.{u_1} A r 1))\n    ↥(Ideal.map.{u_1, u_1, u_1}\n        (Ideal.Quotient.mk.{u_1}\n          (HPow.hPow.{u_1, 0, u_1} (Ideal.span.{u_1} (Set.range.{u_1, 1} MvPolynomial.X.{u_1, 0})) 2))\n        (Ideal.span.{u_1} (Set.range.{u_1, 1} MvPolynomial.X.{u_1, 0})))",
+      "type_text_sha256": "3e038fa770c80de3497be8133620a358277cd488377cfa5d9b392714ffb1941c",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.finite_instances",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.finite_instances.{u_1} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A]\n  (r : Nat),\n  let J := Ideal.span.{u_1} (Set.range.{u_1, 1} MvPolynomial.X.{u_1, 0});\n  let K := Ideal.map.{u_1, u_1, u_1} (Ideal.Quotient.mk.{u_1} (HPow.hPow.{u_1, 0, u_1} J 2)) J;\n  And (Eq.{u_1 + 1} inferInstance.{u_1 + 1} inferInstance.{u_1 + 1})\n    (Eq.{u_1 + 1} inferInstance.{u_1 + 1} inferInstance.{u_1 + 1})",
+      "type_text_sha256": "b4250cad86ca7415aff16efaadc150fb6ec9f922efe3af63eaf437536ee8b624",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.inclusion_body",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.inclusion_body.{u_1} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (r : Nat)\n  (j : Fin r),\n  let J := Ideal.span.{u_1} (Set.range.{u_1, 1} MvPolynomial.X.{u_1, 0});\n  let K := Ideal.map.{u_1, u_1, u_1} (Ideal.Quotient.mk.{u_1} (HPow.hPow.{u_1, 0, u_1} J 2)) J;\n  Eq.{u_1 + 1} (fun a => (VasiuICM.TruncatedPolynomialNilAlgebra.coordinateInclusion.{u_1, 0} A (Fin r) j) a) fun a =>\n    HSMul.hSMul.{u_1, u_1, u_1} ((VasiuSquareZeroModule.linearEquiv.{u_1, u_1} A A) a)\n      (Subtype.mk.{u_1 + 1} ((Ideal.Quotient.mk.{u_1} (HPow.hPow.{u_1, 0, u_1} J 2)) (MvPolynomial.X.{u_1, 0} j))\n        (Ideal.mem_map_of_mem.{u_1, u_1, u_1} (Ideal.Quotient.mk.{u_1} (HPow.hPow.{u_1, 0, u_1} J 2))\n          (Ideal.subset_span.{u_1} (Set.mem_range_self.{u_1, 1} j))))",
+      "type_text_sha256": "51c984255ca269f8ed965b2d184b8bff90f896597ca8ef9041f4bbce2d9f85be",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.inclusion_fields",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.inclusion_fields.{u_1} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A]\n  (r : Nat) (j : Fin r),\n  let J := Ideal.span.{u_1} (Set.range.{u_1, 1} MvPolynomial.X.{u_1, 0});\n  let K := Ideal.map.{u_1, u_1, u_1} (Ideal.Quotient.mk.{u_1} (HPow.hPow.{u_1, 0, u_1} J 2)) J;\n  have c := VasiuICM.TruncatedPolynomialNilAlgebra.coordinateInclusion.{u_1, 0} A (Fin r) j;\n  And (Eq.{u_1 + 1} (c 0) 0)\n    (And\n      (∀ (a b : VasiuSquareZeroModule.Carrier.{u_1} A),\n        Eq.{u_1 + 1} (c (HAdd.hAdd.{u_1, u_1, u_1} a b)) (HAdd.hAdd.{u_1, u_1, u_1} (c a) (c b)))\n      (And\n        (∀ (s : A) (a : VasiuSquareZeroModule.Carrier.{u_1} A),\n          Eq.{u_1 + 1} (c (HSMul.hSMul.{u_1, u_1, u_1} s a)) (HSMul.hSMul.{u_1, u_1, u_1} s (c a)))\n        (∀ (a b : VasiuSquareZeroModule.Carrier.{u_1} A),\n          Eq.{u_1 + 1} (c (HMul.hMul.{u_1, u_1, u_1} a b)) (HMul.hMul.{u_1, u_1, u_1} (c a) (c b)))))",
+      "type_text_sha256": "67e004fd890d6703576056345d39e2e8e6d09470287dde5a91de1aee8f4176a7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.square_zero_target",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.square_zero_target.{u_1} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A]\n  (I : Type u_1) [inst_1 : AddCommGroup.{u_1} I] [inst_2 : Module.{u_1, u_1} A I],\n  And\n    (Eq.{u_1 + 2}\n      (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A I))\n      (VasiuSquareZeroModule.Carrier.{u_1} I))\n    (And (∀ (a b : VasiuSquareZeroModule.Carrier.{u_1} I), Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} a b) 0)\n      (Eq.{u_1 + 1}\n        (HPow.hPow.{u_1, 0, u_1}\n          (RingHom.ker.{u_1, u_1, u_1}\n            (VasiuNilpotentSplitTest.augmentation.{u_1, u_1} A (VasiuSquareZeroModule.Carrier.{u_1} I)))\n          2)\n        Bot.bot.{u_1}))",
+      "type_text_sha256": "86045ceb4513d18a622787dc6dcaebb427cc54b7cba92f3e10d4defd8567a1d3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.evaluation_body",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.evaluation_body.{u_1} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A]\n  (I : Type u_1) [inst_1 : AddCommGroup.{u_1} I] [inst_2 : Module.{u_1, u_1} A I] (r : Nat) (i : Fin r → I),\n  let J := Ideal.span.{u_1} (Set.range.{u_1, 1} MvPolynomial.X.{u_1, 0});\n  let K := Ideal.map.{u_1, u_1, u_1} (Ideal.Quotient.mk.{u_1} (HPow.hPow.{u_1, 0, u_1} J 2)) J;\n  Eq.{u_1 + 1}\n    (fun z =>\n      (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, 0, u_1} A (Fin r)\n          (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A I) (fun j => VasiuSquareZeroModule.ofModule.{u_1} I (i j)) 1\n          (VasiuSquareZeroModule.augmentation_square_zero.{u_1, u_1} A I))\n        z)\n    fun z =>\n    Unitization.snd.{u_1, u_1}\n      ((Ideal.Quotient.liftₐ.{u_1, u_1, u_1} (HPow.hPow.{u_1, 0, u_1} J 2)\n          (MvPolynomial.aeval.{u_1, u_1, 0} fun j => ↑(VasiuSquareZeroModule.ofModule.{u_1} I (i j)))\n          (VasiuICM.TruncatedPolynomialNilEvaluation.polynomialEval_power_zero.{u_1, 0, u_1} A (Fin r)\n            (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A I) (fun j => VasiuSquareZeroModule.ofModule.{u_1} I (i j))\n            1 (VasiuSquareZeroModule.augmentation_square_zero.{u_1, u_1} A I)))\n        ↑z)",
+      "type_text_sha256": "b62e2c6cf35359d98570b8dbeb37cf6d02efaff3d759dfd93b65361a8a19b4d8",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.evaluation_fields",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.evaluation_fields.{u_1} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A]\n  (I : Type u_1) [inst_1 : AddCommGroup.{u_1} I] [inst_2 : Module.{u_1, u_1} A I] (r : Nat) (i : Fin r → I),\n  let J := Ideal.span.{u_1} (Set.range.{u_1, 1} MvPolynomial.X.{u_1, 0});\n  let K := Ideal.map.{u_1, u_1, u_1} (Ideal.Quotient.mk.{u_1} (HPow.hPow.{u_1, 0, u_1} J 2)) J;\n  have e :=\n    VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, 0, u_1} A (Fin r)\n      (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A I) (fun j => VasiuSquareZeroModule.ofModule.{u_1} I (i j)) 1\n      (VasiuSquareZeroModule.augmentation_square_zero.{u_1, u_1} A I);\n  And (Eq.{u_1 + 1} (e 0) 0)\n    (And (∀ (a b : ↥K), Eq.{u_1 + 1} (e (HAdd.hAdd.{u_1, u_1, u_1} a b)) (HAdd.hAdd.{u_1, u_1, u_1} (e a) (e b)))\n      (And\n        (∀ (s : A) (a : ↥K), Eq.{u_1 + 1} (e (HSMul.hSMul.{u_1, u_1, u_1} s a)) (HSMul.hSMul.{u_1, u_1, u_1} s (e a)))\n        (∀ (a b : ↥K), Eq.{u_1 + 1} (e (HMul.hMul.{u_1, u_1, u_1} a b)) (HMul.hMul.{u_1, u_1, u_1} (e a) (e b)))))",
+      "type_text_sha256": "fa20d9ab7d4e4dc4e384f27a223501a62c8cdce21fff7e3afd5f882ad2d749be",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.evaluation_scalar_generator",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.evaluation_scalar_generator.{u_1} : ∀ (A : Type u_1)\n  [inst : CommRing.{u_1} A] (I : Type u_1) [inst_1 : AddCommGroup.{u_1} I] [inst_2 : Module.{u_1, u_1} A I] (r : Nat)\n  (i : Fin r → I) (j : Fin r) (a : A),\n  let J := Ideal.span.{u_1} (Set.range.{u_1, 1} MvPolynomial.X.{u_1, 0});\n  let K := Ideal.map.{u_1, u_1, u_1} (Ideal.Quotient.mk.{u_1} (HPow.hPow.{u_1, 0, u_1} J 2)) J;\n  Eq.{u_1 + 1}\n    ((VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, 0, u_1} A (Fin r)\n        (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A I) (fun l => VasiuSquareZeroModule.ofModule.{u_1} I (i l)) 1\n        (VasiuSquareZeroModule.augmentation_square_zero.{u_1, u_1} A I))\n      (HSMul.hSMul.{u_1, u_1, u_1} a\n        (Subtype.mk.{u_1 + 1} ((Ideal.Quotient.mk.{u_1} (HPow.hPow.{u_1, 0, u_1} J 2)) (MvPolynomial.X.{u_1, 0} j))\n          (Ideal.mem_map_of_mem.{u_1, u_1, u_1} (Ideal.Quotient.mk.{u_1} (HPow.hPow.{u_1, 0, u_1} J 2))\n            (Ideal.subset_span.{u_1} (Set.mem_range_self.{u_1, 1} j))))))\n    (VasiuSquareZeroModule.ofModule.{u_1} I (HSMul.hSMul.{u_1, u_1, u_1} a (i j)))",
+      "type_text_sha256": "f1df3f3e6d9025140348f13bfa2492a098e3053d32377dda96435df373e4e022",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.rank_one_body",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.rank_one_body.{u_1} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A]\n  (I : Type u_1) [inst_1 : AddCommGroup.{u_1} I] [inst_2 : Module.{u_1, u_1} A I] (i : I),\n  Eq.{u_1 + 1}\n    (fun a => (VasiuSquareZeroModule.map.{u_1, u_1, u_1} A A I (LinearMap.toSpanSingleton.{u_1, u_1} A I i)) a) fun a =>\n    VasiuSquareZeroModule.ofModule.{u_1} I\n      (HSMul.hSMul.{u_1, u_1, u_1} ((VasiuSquareZeroModule.linearEquiv.{u_1, u_1} A A) a) i)",
+      "type_text_sha256": "17c52e91587413865ddef1d9879fef85b37ca815e0c8a5675d86518e5e5347ba",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.window_functor_body",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.window_functor_body.{u_1, u_2,\n  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]\n  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]\n  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)\n  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})\n  (X :\n    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))\n      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))\n      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)\n      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn)),\n  Eq.{max (u_1 + 2) (u_3 + 2)}\n    (CategoryTheory.Functor.obj.{u_3, max (u_1 + 1) u_3, max u_1 (u_3 + 1), max (u_1 + 1) (u_3 + 1)}\n      (VasiuICM.wittCharPRestrictedWindowNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn) X)\n    (VasiuICM.wittCharPAugmentationNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X))",
+      "type_text_sha256": "80f260f995b55169d6e9d4e893c73c00fabbe65bbe765d6a275840508772f53f",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.tangent_carrier_body",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.tangent_carrier_body.{u_1, u_2,\n  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]\n  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]\n  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)\n  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})\n  (X :\n    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))\n      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))\n      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)\n      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))\n  (I : Type u_1) [inst_6 : AddCommGroup.{u_1} I] [inst_7 : Module.{u_1, u_1} A I],\n  Eq.{max (u_1 + 2) (u_3 + 2)}\n    (↑(CategoryTheory.Functor.obj.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)}\n        (CategoryTheory.Functor.obj.{u_3, max (u_1 + 1) u_3, max u_1 (u_3 + 1), max (u_1 + 1) (u_3 + 1)}\n          (VasiuICM.wittCharPRestrictedWindowNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn) X)\n        (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A I)))\n    (VasiuICM.wittCharPUnitizationChosenCokernel.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuSquareZeroModule.Carrier.{u_1} I)\n      (VasiuICM.AugmentationNilAlgebra.nilpotent.{u_1, u_1} (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A I))\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X))",
+      "type_text_sha256": "aca32fd31cb206f916c216bfe3900e387361f9268aba9d7203b88c3bea9f3e2a",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.tangent_rank_one_body",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.tangent_rank_one_body.{u_1, u_2,\n  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]\n  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]\n  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)\n  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})\n  (X :\n    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))\n      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))\n      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)\n      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))\n  (I : Type u_1) [inst_6 : AddCommGroup.{u_1} I] [inst_7 : Module.{u_1, u_1} A I] (i : I),\n  Eq.{max (u_1 + 1) (u_3 + 1)}\n    (VasiuICM.wittCharPModuleChosenTangentMap.{u_1, u_2, u_1, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) A I (LinearMap.toSpanSingleton.{u_1, u_1} A I i)\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X))\n    (VasiuICM.wittCharPUnitizationChosenCokernelMap.{u_1, u_2, u_1, u_1, u_3} p A k ρ hρ n hn\n      (VasiuSquareZeroModule.Carrier.{u_1} A)\n      (VasiuICM.AugmentationNilAlgebra.nilpotent.{u_1, u_1} (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A A))\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) (VasiuSquareZeroModule.Carrier.{u_1} I)\n      (VasiuICM.AugmentationNilAlgebra.nilpotent.{u_1, u_1} (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A I))\n      (VasiuSquareZeroModule.map.{u_1, u_1, u_1} A A I (LinearMap.toSpanSingleton.{u_1, u_1} A I i))\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X))",
+      "type_text_sha256": "1e2aa4ad3b2be82a92e34be8970a51f0637dc212667aa15ed56c73142b0e395b",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.prescribed_sum_body",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.prescribed_sum_body.{u_1, u_2,\n  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]\n  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]\n  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)\n  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})\n  (X :\n    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))\n      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))\n      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)\n      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))\n  (r : Nat)\n  (b :\n    Fin r →\n      VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) A\n        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X)),\n  Eq.{max (u_1 + 1) (u_3 + 1)} (VasiuICM.wittCharPRestrictedWindowFirstOrderValue.{u_1, u_2, u_3} p A k ρ hρ n hn X r b)\n    (∑ j,\n      (AddCommGrpCat.Hom.hom.{max u_1 u_3}\n          (CategoryTheory.Functor.map.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)}\n            (VasiuICM.wittCharPAugmentationNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n              (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n              (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n              (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n              (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X)\n              (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X))\n            (VasiuICM.TruncatedPolynomialNilAlgebra.coordinateInclusion.{u_1, 0} A (Fin r) j)))\n        (b j))",
+      "type_text_sha256": "9433bc32b0cf96f1a03dd634e6d2b44e33c190407bb162c640b8f4324de8c66b",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.chosen_module_bodies",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.chosen_module_bodies.{u_1, u_2,\n  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]\n  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]\n  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)\n  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})\n  (X :\n    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))\n      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))\n      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)\n      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))\n  (I : Type u_1) [inst_6 : AddCommGroup.{u_1} I] [inst_7 : Module.{u_1, u_1} A I],\n  And\n    (Eq.{max (u_1 + 1) (u_3 + 1)}\n      (VasiuICM.wittCharPModuleChosenTangentModule.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) I\n        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X))\n      (AddEquiv.module.{max u_1 u_3, max u_1 u_3, u_1} A\n        (AddEquiv.trans.{max u_1 u_3, max u_1 u_3, max u_1 u_3}\n          (VasiuICM.wittCharPModuleChosenTangentEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n            (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) I\n            (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X))\n          (VasiuICM.wittCharPModuleTangentEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n            (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) I\n            (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X)))))\n    (Eq.{max (u_1 + 1) (u_3 + 1)}\n      (VasiuICM.wittCharPModuleChosenTangentModule.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) A\n        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X))\n      (AddEquiv.module.{max u_1 u_3, max u_1 u_3, u_1} A\n        (AddEquiv.trans.{max u_1 u_3, max u_1 u_3, max u_1 u_3}\n          (VasiuICM.wittCharPModuleChosenTangentEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n            (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) A\n            (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X))\n          (VasiuICM.wittCharPModuleTangentEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n            (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) A\n            (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X)))))",
+      "type_text_sha256": "dc20def4ca4245c5dbf77c55c9df89a212f3f77bda58df21040a935953506ae7",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.chosen_module_instances",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.chosen_module_instances.{u_1, u_2,\n  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]\n  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]\n  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)\n  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})\n  (X :\n    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))\n      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))\n      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)\n      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))\n  (I : Type u_1) [inst_6 : AddCommGroup.{u_1} I] [inst_7 : Module.{u_1, u_1} A I],\n  And\n    (Eq.{max (u_1 + 1) (u_3 + 1)} inferInstance.{max (u_1 + 1) (u_3 + 1)}\n      (VasiuICM.wittCharPModuleChosenTangentModule.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) I\n        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X)))\n    (Eq.{max (u_1 + 1) (u_3 + 1)} inferInstance.{max (u_1 + 1) (u_3 + 1)}\n      (VasiuICM.wittCharPModuleChosenTangentModule.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) A\n        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X)))",
+      "type_text_sha256": "c925a96fcaac46171fa76b64b5e77db833cb92cbef6627ccb554115299068aa3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.chosen_target_scalar_action",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.chosen_target_scalar_action.{u_1, u_2,\n  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]\n  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]\n  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)\n  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})\n  (X :\n    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))\n      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))\n      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)\n      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))\n  (I : Type u_1) [inst_6 : AddCommGroup.{u_1} I] [inst_7 : Module.{u_1, u_1} A I] (a : A)\n  (z :\n    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) I\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X)),\n  Eq.{max (u_1 + 1) (u_3 + 1)} (HSMul.hSMul.{u_1, max u_1 u_3, max u_1 u_3} a z)\n    ((VasiuICM.wittCharPModuleChosenTangentMap.{u_1, u_2, u_1, u_1, u_3} p A k ρ hρ n hn\n        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) I I (HSMul.hSMul.{u_1, u_1, u_1} a LinearMap.id.{u_1, u_1})\n        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X))\n      z)",
+      "type_text_sha256": "40276d4822469d7f4dff39f66400997840c1f1f8459347fb8be5903ac2caa7cb",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.chosen_source_scalar_action",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.chosen_source_scalar_action.{u_1, u_2,\n  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]\n  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]\n  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)\n  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})\n  (X :\n    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))\n      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))\n      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)\n      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))\n  (a : A)\n  (z :\n    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) A\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X)),\n  Eq.{max (u_1 + 1) (u_3 + 1)} (HSMul.hSMul.{u_1, max u_1 u_3, max u_1 u_3} a z)\n    ((VasiuICM.wittCharPModuleChosenTangentMap.{u_1, u_2, u_1, u_1, u_3} p A k ρ hρ n hn\n        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) A A (HSMul.hSMul.{u_1, u_1, u_1} a LinearMap.id.{u_1, u_1})\n        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X))\n      z)",
+      "type_text_sha256": "969eb4a9ade161b9da9fbc3d0cb1a0b3276b750c8ce448bb2be5e766e9871aea",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.chosen_alpha_body",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.chosen_alpha_body.{u_1, u_2,\n  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]\n  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]\n  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)\n  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})\n  (X :\n    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))\n      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))\n      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)\n      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))\n  (I : Type u_1) [inst_6 : AddCommGroup.{u_1} I] [inst_7 : Module.{u_1, u_1} A I],\n  Eq.{max (u_1 + 1) (u_3 + 1)}\n    (VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) I\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X))\n    (VasiuICM.wittCharPModuleChosenTangentLinearEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) I\n        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X) ≪≫ₗ\n      LinearEquiv.lTensor.{u_1, u_1, max u_1 u_3, max u_1 u_3} I\n        (LinearEquiv.symm.{u_1, u_1, max u_1 u_3, max u_1 u_3}\n          (VasiuICM.wittCharPModuleChosenTangentAtBaseEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn\n            (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X))))",
+      "type_text_sha256": "f8192d6d3e77bd4c0dea3e6a063e7c233b2fad5e5db8457eb0df916660ca5788",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "VasiuICM.FirstOrderDerivativeNativeBoundary.derivative_literal_sum",
+      "complete_compact_type": "VasiuICM.FirstOrderDerivativeNativeBoundary.derivative_literal_sum.{u_1, u_2,\n  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]\n  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]\n  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)\n  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})\n  (X :\n    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))\n      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))\n      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)\n      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))\n  (I : Type u_1) [inst_6 : AddCommGroup.{u_1} I] [inst_7 : Module.{u_1, u_1} A I],\n  let source :=\n    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) A\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X);\n  let target :=\n    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) I\n      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X);\n  have α :=\n    VasiuICM.wittCharPModuleChosenTangentLinearEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) I\n        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X) ≪≫ₗ\n      LinearEquiv.lTensor.{u_1, u_1, max u_1 u_3, max u_1 u_3} I\n        (LinearEquiv.symm.{u_1, u_1, max u_1 u_3, max u_1 u_3}\n          (VasiuICM.wittCharPModuleChosenTangentAtBaseEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn\n            (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X)\n            (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X)));\n  let G :=\n    VasiuICM.wittCharPAugmentationNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn\n      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} X)\n      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} X) (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} X);\n  ∀ (r : Nat) (i : Fin r → I) (b : Fin r → source),\n    Eq.{max (u_1 + 1) (u_3 + 1)}\n      (AddHom.toFun.{max u_1 u_3, max u_1 u_3} (LinearMap.toAddHom.{u_1, u_1, max u_1 u_3, max u_1 u_3} ↑α)\n        ((AddCommGrpCat.Hom.hom.{max u_1 u_3}\n            (CategoryTheory.Functor.map.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)} G\n              (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, 0, u_1} A (Fin r)\n                (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A I)\n                (fun j => VasiuSquareZeroModule.ofModule.{u_1} I (i j)) 1\n                (VasiuSquareZeroModule.augmentation_square_zero.{u_1, u_1} A I))))\n          (∑ j,\n            (AddCommGrpCat.Hom.hom.{max u_1 u_3}\n                (CategoryTheory.Functor.map.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)} G\n                  (VasiuICM.TruncatedPolynomialNilAlgebra.coordinateInclusion.{u_1, 0} A (Fin r) j)))\n              (b j))))\n      (∑ j, TensorProduct.tmul.{u_1, u_1, max u_1 u_3} A (i j) (b j))",
+      "type_text_sha256": "89d43e62d483e495afd1c28ab9d602b4c9160128b595b7418411090b7e985d64",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "native_consumer_count": 27,
+  "public_export_count": 7,
+  "checks": [
+    {
+      "stage": "FirstOrderDerivative-focus-v7",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v7-20261107T044943.669233Z.json",
+        "bytes": 3798,
+        "sha256": "e3badcc187ffb50f792bd69a1b63549ce3218274c340ff1b12f13c767a00737d"
+      },
+      "source": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean",
+        "bytes": 16790,
+        "sha256": "0b7c7798dd275b2447fb7bfadf0570ee794f796b2cce65c47c1efb7917ce65ff"
+      },
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v7-20261107T044943.669233Z.source.lean",
+        "bytes": 16790,
+        "sha256": "0b7c7798dd275b2447fb7bfadf0570ee794f796b2cce65c47c1efb7917ce65ff"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v7-20261107T044943.669233Z.log",
+        "bytes": 20194,
+        "sha256": "03013423408812712817e436c8c9ee536fdf4f120b3d1519ec582fe843772b97"
+      },
+      "exit_code": 0,
+      "start_utc": "2026-11-07T04:49:43.675954+00:00",
+      "finish_utc": "2026-11-07T04:50:26.227197+00:00",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean"
+      ],
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "artifacts": [],
+      "direct_dependencies": {
+        "RequestProject.Reuse.WittCharPRestrictedWindowFirstOrderValue": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedWindowFirstOrderValue.olean",
+            "bytes": 422216,
+            "sha256": "2eedecb95fae98736a33a28ecf63da0c44728e490ee5b7038fb1d43bcdb55174"
+          }
+        ],
+        "RequestProject.Reuse.TruncatedPolynomialNilEvaluation": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluation.olean",
+            "bytes": 520016,
+            "sha256": "93f3bbded0cac1c6b800664d5b22f70ddee4af9006212fec693b964eda38f530"
+          }
+        ],
+        "RequestProject.Reuse.WittCharPModuleChosenTangentTensorRankOne": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPModuleChosenTangentTensorRankOne.olean",
+            "bytes": 1057864,
+            "sha256": "819740d9e88f40bca45a985f31be47beb4639b6775da5d6d8b84664294828bdd"
+          }
+        ]
+      },
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderGenerator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_coordinateInclusion_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_coordinateInclusion_eq_rankOne": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_functor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tangent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowChosenTangentTensor_rankOne_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tensor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "no_ellipses": true,
+      "warnings": []
+    },
+    {
+      "stage": "FirstOrderDerivative-named-v1",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-named-v1-20261107T045058.620184Z.json",
+        "bytes": 4225,
+        "sha256": "6ff40f647aa09f2f57694ea377af990a3f48f38c426f9920e2ef9fdd4956735b"
+      },
+      "source": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPRestrictedWindowFirstOrderDerivative.lean",
+        "bytes": 16790,
+        "sha256": "0b7c7798dd275b2447fb7bfadf0570ee794f796b2cce65c47c1efb7917ce65ff"
+      },
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-named-v1-20261107T045058.620184Z.source.lean",
+        "bytes": 16790,
+        "sha256": "0b7c7798dd275b2447fb7bfadf0570ee794f796b2cce65c47c1efb7917ce65ff"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-named-v1-20261107T045058.620184Z.log",
+        "bytes": 20403,
+        "sha256": "e2173b501eef06c08e590b2e7f5b49479b6e891a33ab718ff19dc31ea67f7b56"
+      },
+      "exit_code": 0,
+      "start_utc": "2026-11-07T04:50:58.623974+00:00",
+      "finish_utc": "2026-11-07T04:53:03.172005+00:00",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedWindowFirstOrderDerivative.olean",
+        "RequestProject/Reuse/WittCharPRestrictedWindowFirstOrderDerivative.lean"
+      ],
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "artifacts": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedWindowFirstOrderDerivative.olean",
+          "bytes": 862984,
+          "sha256": "fa74522f71ef7d7dbce22c5b9958772915aadd4627637ea63e1c1929261e13ef"
+        }
+      ],
+      "direct_dependencies": {
+        "RequestProject.Reuse.WittCharPRestrictedWindowFirstOrderValue": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedWindowFirstOrderValue.olean",
+            "bytes": 422216,
+            "sha256": "2eedecb95fae98736a33a28ecf63da0c44728e490ee5b7038fb1d43bcdb55174"
+          }
+        ],
+        "RequestProject.Reuse.TruncatedPolynomialNilEvaluation": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluation.olean",
+            "bytes": 520016,
+            "sha256": "93f3bbded0cac1c6b800664d5b22f70ddee4af9006212fec693b964eda38f530"
+          }
+        ],
+        "RequestProject.Reuse.WittCharPModuleChosenTangentTensorRankOne": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPModuleChosenTangentTensorRankOne.olean",
+            "bytes": 1057864,
+            "sha256": "819740d9e88f40bca45a985f31be47beb4639b6775da5d6d8b84664294828bdd"
+          }
+        ]
+      },
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderGenerator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_coordinateInclusion_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_coordinateInclusion_eq_rankOne": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_functor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tangent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowChosenTangentTensor_rankOne_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tensor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "no_ellipses": true,
+      "warnings": []
+    },
+    {
+      "stage": "FirstOrderDerivative-Independent-v1",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-Independent-v1-20261107T045336.416685Z.json",
+        "bytes": 3123,
+        "sha256": "62a81b617730d250169368381ebb3a241bda3385764680828359ded5602955a1"
+      },
+      "source": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivativeIndependent.lean",
+        "bytes": 1441,
+        "sha256": "1c81fafe2e98ea3db0c649ef589339d01443c1e917411f22414def96883649da"
+      },
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-Independent-v1-20261107T045336.416685Z.source.lean",
+        "bytes": 1441,
+        "sha256": "1c81fafe2e98ea3db0c649ef589339d01443c1e917411f22414def96883649da"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-Independent-v1-20261107T045336.416685Z.log",
+        "bytes": 17431,
+        "sha256": "0b7e8bcdb8e683226df6709f8be141dc901b2dafdb21b136c67de32c42f9e956"
+      },
+      "exit_code": 0,
+      "start_utc": "2026-11-07T04:53:36.418404+00:00",
+      "finish_utc": "2026-11-07T04:53:45.398407+00:00",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivativeIndependent.lean"
+      ],
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "artifacts": [],
+      "direct_dependencies": {
+        "RequestProject.Reuse.WittCharPRestrictedWindowFirstOrderDerivative": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedWindowFirstOrderDerivative.olean",
+            "bytes": 862984,
+            "sha256": "fa74522f71ef7d7dbce22c5b9958772915aadd4627637ea63e1c1929261e13ef"
+          }
+        ]
+      },
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderGenerator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_coordinateInclusion_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_coordinateInclusion_eq_rankOne": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_functor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tangent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowChosenTangentTensor_rankOne_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tensor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "no_ellipses": true,
+      "warnings": []
+    },
+    {
+      "stage": "FirstOrderDerivative-OriginalTypeConsumer-v2",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-OriginalTypeConsumer-v2-20261107T045653.080247Z.json",
+        "bytes": 3168,
+        "sha256": "7becbe2087971395479f6402ccb952c4bf927afae82d1c24300c11b0c102d5a6"
+      },
+      "source": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivativeOriginalTypeConsumer.lean",
+        "bytes": 38561,
+        "sha256": "4753ff397c690926c5ecfe40ce30cc803f9cdecd0bdd085b6b56c2c9ef53583a"
+      },
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-OriginalTypeConsumer-v2-20261107T045653.080247Z.source.lean",
+        "bytes": 38561,
+        "sha256": "4753ff397c690926c5ecfe40ce30cc803f9cdecd0bdd085b6b56c2c9ef53583a"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-OriginalTypeConsumer-v2-20261107T045653.080247Z.log",
+        "bytes": 59026,
+        "sha256": "2649035bbb372dca50f0868e27836bdb7e57ffcecafd04177b19438eb06e59e5"
+      },
+      "exit_code": 0,
+      "start_utc": "2026-11-07T04:56:53.082720+00:00",
+      "finish_utc": "2026-11-07T04:58:11.331711+00:00",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivativeOriginalTypeConsumer.lean"
+      ],
+      "compiler_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "artifacts": [],
+      "direct_dependencies": {
+        "RequestProject.Reuse.WittCharPRestrictedWindowFirstOrderDerivative": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedWindowFirstOrderDerivative.olean",
+            "bytes": 862984,
+            "sha256": "fa74522f71ef7d7dbce22c5b9958772915aadd4627637ea63e1c1929261e13ef"
+          }
+        ]
+      },
+      "axioms": {
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.finite_carrier": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.finite_instances": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.inclusion_body": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.inclusion_fields": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.square_zero_target": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.evaluation_body": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.evaluation_fields": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.evaluation_scalar_generator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.rank_one_body": [
+          "propext",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.window_functor_body": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.tangent_carrier_body": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.tangent_rank_one_body": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.prescribed_sum_body": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.chosen_module_bodies": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.chosen_module_instances": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.chosen_target_scalar_action": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.chosen_source_scalar_action": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.chosen_alpha_body": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.FirstOrderDerivativeNativeBoundary.derivative_literal_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderGenerator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_coordinateInclusion_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_coordinateInclusion_eq_rankOne": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_functor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tangent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tensor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPRestrictedWindowChosenTangentTensor_rankOne_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "no_ellipses": true,
+      "warnings": []
+    }
+  ],
+  "fixed_caps": {
+    "timeout_seconds": 180,
+    "kill_after_seconds": 5,
+    "memory_mb": 6500,
+    "jobs": 1,
+    "maxHeartbeats": 200000,
+    "synthInstance.maxHeartbeats": 20000,
+    "Elab.async": false
+  },
+  "all_attempts_serial": true,
+  "attempt_count": 11,
+  "failed_history": [
+    {
+      "stage": "FirstOrderDerivative-OriginalTypeConsumer-v1",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-OriginalTypeConsumer-v1-20261107T045426.074236Z.json",
+        "bytes": 3168,
+        "sha256": "b6857451a201229539118b23373bd567d8638c12b10e7364f8f43928c989318b"
+      },
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-OriginalTypeConsumer-v1-20261107T045426.074236Z.source.lean",
+        "bytes": 38888,
+        "sha256": "a01a20b3b880d4517a77dd358538fc93e593f264bc7ca7be3c97bd544cef8d98"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-OriginalTypeConsumer-v1-20261107T045426.074236Z.log",
+        "bytes": 61241,
+        "sha256": "8a0c78f71a4739ce77a1cf8654c5bb61b08dad46e631925718bce2c6941fd3f4"
+      },
+      "exit_code": 1,
+      "diagnostics": [
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivativeOriginalTypeConsumer.lean:500:137: error(lean.unknownIdentifier): Unknown identifier `I`",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivativeOriginalTypeConsumer.lean:495:68: error: unsolved goals"
+      ]
+    },
+    {
+      "stage": "FirstOrderDerivative-focus-v1",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v1-20261107T044246.757530Z.json",
+        "bytes": 3798,
+        "sha256": "b1c181c4ce9c6cfed31ab2e0fcdfe8ae60fdc68592d803585ed83626c15259c4"
+      },
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v1-20261107T044246.757530Z.source.lean",
+        "bytes": 14183,
+        "sha256": "2d0fb0dff3bb1c379360334f3757841725e4099e4e13494687bb5105c82553c4"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v1-20261107T044246.757530Z.log",
+        "bytes": 14557,
+        "sha256": "74022df61067bd8db9fcee70019bd3137ce8621a207ab1390e964e3f2a82bc90"
+      },
+      "exit_code": 1,
+      "diagnostics": [
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:169:79: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:241:6: error(lean.unknownIdentifier): Unknown identifier `wittCharPRestrictedWindowFirstOrderValue_evaluation_tangent`",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:228:26: error: unsolved goals",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:264:8: error(lean.unknownIdentifier): Unknown identifier `VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tangent`",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:265:14: error(lean.unknownIdentifier): Unknown constant `VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tangent`"
+      ]
+    },
+    {
+      "stage": "FirstOrderDerivative-focus-v2",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v2-20261107T044405.452805Z.json",
+        "bytes": 3798,
+        "sha256": "82f796f4fe7d79af6da683b3420414104b9b01cb3132530af7586dc90948565e"
+      },
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v2-20261107T044405.452805Z.source.lean",
+        "bytes": 14358,
+        "sha256": "54f2f2f5e64dab42cbcc99383d60e7c854b4cc2d50c2ef6d8e9639949dc99499"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v2-20261107T044405.452805Z.log",
+        "bytes": 14445,
+        "sha256": "fad6f31e88f9b953b0549bed75e50e9be74f79f36362bee40466261296b28151"
+      },
+      "exit_code": 1,
+      "diagnostics": [
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:172:79: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:244:6: error(lean.unknownIdentifier): Unknown identifier `wittCharPRestrictedWindowFirstOrderValue_evaluation_tangent`",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:231:26: error: unsolved goals",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:267:8: error(lean.unknownIdentifier): Unknown identifier `VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tangent`",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:268:14: error(lean.unknownIdentifier): Unknown constant `VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tangent`"
+      ]
+    },
+    {
+      "stage": "FirstOrderDerivative-focus-v3",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v3-20261107T044512.404410Z.json",
+        "bytes": 3798,
+        "sha256": "9b17e2298c428f821501f037bae28d3cb0b4cc7572d3194470471fa2848715be"
+      },
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v3-20261107T044512.404410Z.source.lean",
+        "bytes": 14162,
+        "sha256": "4af919646f2016fef5b905498b50133979a9e3f5809e0b93dde9993dd9b0f0b1"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v3-20261107T044512.404410Z.log",
+        "bytes": 15073,
+        "sha256": "ca3e7c87a1dff9646ecc3f3c4bd4c64c65898541fe01f0b3bb07e35ddf75fbf3"
+      },
+      "exit_code": 1,
+      "diagnostics": [
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:181:6: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:150:8: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:240:6: error(lean.unknownIdentifier): Unknown identifier `wittCharPRestrictedWindowFirstOrderValue_evaluation_tangent`",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:227:26: error: unsolved goals",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:263:8: error(lean.unknownIdentifier): Unknown identifier `VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tangent`",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:264:14: error(lean.unknownIdentifier): Unknown constant `VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tangent`"
+      ]
+    },
+    {
+      "stage": "FirstOrderDerivative-focus-v4",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v4-20261107T044602.172425Z.json",
+        "bytes": 3798,
+        "sha256": "bf5b5de6eb8f747094d1a51297632cd6aef9ce30e1a70afbba1b89cf050394dc"
+      },
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v4-20261107T044602.172425Z.source.lean",
+        "bytes": 13856,
+        "sha256": "0a74bf4550ef191386be1e423a27d589740a24279be3656a78943cfe3acc62cf"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v4-20261107T044602.172425Z.log",
+        "bytes": 12336,
+        "sha256": "835e8c1e315b9b946f1da24d80e40966326264eb5e390b7b42dc67de74aacc92"
+      },
+      "exit_code": 1,
+      "diagnostics": [
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:221:26: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:259:8: error(lean.unknownIdentifier): Unknown identifier `VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tensor`",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:260:14: error(lean.unknownIdentifier): Unknown constant `VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tensor`"
+      ]
+    },
+    {
+      "stage": "FirstOrderDerivative-focus-v5",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v5-20261107T044723.297802Z.json",
+        "bytes": 3798,
+        "sha256": "12b948eacc0bfd8050937ed1548aaba83be10fd410c5ed84d0935b5f6ffce16e"
+      },
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v5-20261107T044723.297802Z.source.lean",
+        "bytes": 14246,
+        "sha256": "15f11558758655359f30b36b139117c375455c389fc492921facd78218705f90"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v5-20261107T044723.297802Z.log",
+        "bytes": 16507,
+        "sha256": "b78bd8b7ab95d6c7d6d5f58bb9c5b9564cfe5a72c591c30a66bfc8898dff0a67"
+      },
+      "exit_code": 1,
+      "diagnostics": [
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:239:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:218:34: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (200000) has been reached",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:187:8: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:265:8: error(lean.unknownIdentifier): Unknown identifier `VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tensor`",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:266:14: error(lean.unknownIdentifier): Unknown constant `VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tensor`"
+      ]
+    },
+    {
+      "stage": "FirstOrderDerivative-focus-v6",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v6-20261107T044832.703040Z.json",
+        "bytes": 3798,
+        "sha256": "03f2b1da1f4b2c9c90bfcbe52b1012c34f19565ec5a73c8afbefa3605a1f8673"
+      },
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v6-20261107T044832.703040Z.source.lean",
+        "bytes": 14301,
+        "sha256": "dde66f0e308a2bbf93ed2cfc790a6a1cd609120e0e28597a4c64631dfad6960f"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/verification/FirstOrderDerivative-focus-v6-20261107T044832.703040Z.log",
+        "bytes": 13779,
+        "sha256": "70d5de6dc8334fb8d30683348f3388712624dc0d7865801940e9ddb239115e02"
+      },
+      "exit_code": 1,
+      "diagnostics": [
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:240:8: error: (deterministic) timeout at `whnf`, maximum number of heartbeats (200000) has been reached",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:218:34: error: (deterministic) timeout at `«tactic execution»`, maximum number of heartbeats (200000) has been reached",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:187:8: error: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:266:8: error(lean.unknownIdentifier): Unknown identifier `VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tensor`",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/WittCharPRestrictedWindowFirstOrderDerivative.lean:267:14: error(lean.unknownIdentifier): Unknown constant `VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_tensor`"
+      ]
+    }
+  ],
+  "failure_resolution": "Focus v1-v2 exhausted native tangent signature elaboration; v3 exhausted broad rewrite matching; v4 reached the tensor declaration; v5 had a map_sum coercion-pattern failure and cumulative caps; v6 still exhausted the tensor rewrite. Typed literal lets, direct definitional tangent readback and the separate native finite-sum theorem resolved them without raised caps. Consumer v1 failed only because an unused I instance let was erased from its source-scalar statement but referenced in its proof; removing that irrelevant let in that consumer fixed it while both chosen actions remain covered elsewhere.",
+  "compiler": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+    "bytes": 9024,
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "official_archive": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/downloads/lean-4.28.0-linux.tar.zst",
+    "bytes": 520948633,
+    "sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd"
+  },
+  "dependency_review": {
+    "restoration_summary": {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/evidence/M1914_FOCUSED_RESTORATION_SUMMARY.json",
+      "bytes": 2384,
+      "sha256": "8cc0fd0912bbbf38c85dd90120122cb147d13b524cc0092754154b6789f4a898"
+    },
+    "reviewer_recheck_evidence": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-tangent-derivative-source-20261107/history/M1914_REVIEW_DEPENDENCY_RECHECK.json",
+      "bytes": 7084697,
+      "sha256": "af7dd6452b7cc065f2833c791baca7608acca98d6d598d02e6e2d7ac82607f69"
+    },
+    "project_modules": 299,
+    "direct_dependency_references": 1941,
+    "official_closure_modules": 2383,
+    "official_cache_outputs_verified": 30979,
+    "recheck_summary": {
+      "restoration_summary_sha256": "8cc0fd0912bbbf38c85dd90120122cb147d13b524cc0092754154b6789f4a898",
+      "project_modules_verified": 299,
+      "unique_project_source_receipt_log_artifact_dependency_files_verified": 2164,
+      "total_unique_files_verified": 33144,
+      "direct_dependency_references": 1941,
+      "official_cache_outputs_verified": 30979,
+      "missing": [],
+      "mismatches": [],
+      "reviewer_path_correction": "An initial read-only check resolved official-cache paths against W/mathlib, which is not their recorded root. Rechecked against the actual official-cache root identified by the restoration script; no artifact discrepancy."
+    },
+    "current_recheck_missing": [],
+    "current_recheck_mismatches": [],
+    "candidate_imports_match_restored_roots": true,
+    "scope_note": "The restoration summary initially named an earlier candidate source hash. The final source keeps the same three direct imports; all 299 donor modules and recorded dependencies were independently rehashed again for this review. The new named candidate artifact is additionally verified through each companion gate."
+  },
+  "warnings": [],
+  "named_log_note": "Profiling interleaves the serialization timing with one named type line; the complete clean Independent type output is separately preserved.",
+  "excluded_claims": [
+    "Every element of G(J1) is a prescribed value s_b.",
+    "A universal representative or compatible higher-order lift is constructed.",
+    "The finite family is a basis, or a coordinate map is injective, surjective or bijective.",
+    "Formal-group representation or coordinate bijection follows.",
+    "G is additive on sets of algebra morphisms.",
+    "An A-module structure is installed on arbitrary G(N).",
+    "The accepted M1908 rank-one theorem is generalized to an independent test universe.",
+    "Higher-order translation or factorization is proved by this leaf.",
+    "This review constitutes publication, upload or milestone allocation."
+  ]
+}

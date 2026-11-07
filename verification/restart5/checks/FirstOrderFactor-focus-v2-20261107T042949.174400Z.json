@@ -1,0 +1,38 @@
+{
+  "stage": "FirstOrderFactor-focus-v2",
+  "module": null,
+  "start_utc": "2026-11-07T04:29:49.176109+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactor.lean",
+  "source_sha256": "14dbfe33e28ed9741dea3561fcc01604da83a33801215ac19b1bd5035b7c7ad5",
+  "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-focus-v2-20261107T042949.174400Z.source.lean",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactor.lean"
+  ],
+  "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+  "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+  "direct_dependencies": {
+    "RequestProject.Reuse.TruncatedPolynomialNilEvaluationDegreeCoherence": [
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluationDegreeCoherence.olean",
+        "bytes": 195936,
+        "sha256": "cebb8b66bc415486e07a62e46743b4c1ea256ddac0bbe6c2cd78672de3df8bd5"
+      }
+    ]
+  },
+  "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-focus-v2-20261107T042949.174400Z.log",
+  "exit_code": 0,
+  "finish_utc": "2026-11-07T04:30:07.364354+00:00",
+  "log_sha256": "b7f5e7853f235de92d2ab2a42161090bc1701f8ff77e25be693c4f345484aa21"
+}

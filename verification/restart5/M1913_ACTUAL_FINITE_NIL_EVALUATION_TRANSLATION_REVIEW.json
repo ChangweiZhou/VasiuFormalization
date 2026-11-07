@@ -1,0 +1,767 @@
+{
+  "verdict": "accepted_actual_finite_G_bounded_evaluation_translation_only",
+  "review_utc": "2026-11-07T04:42:54.094636+00:00",
+  "module": "RequestProject.Reuse.WittCharPAugmentationNilFunctorFiniteEvaluation",
+  "milestone_label": "M1913",
+  "milestone_allocated_by_this_review": null,
+  "method": "Independent narrow source, native-type/instance/full-constructor/quotient/readback, axiom, and terminal current-byte receipt/log/compiler/archive/artifact/dependency audit. This reviewer did not invoke Lean, edit Lean sources, rebuild dependencies, freeze, upload, publish, retry transfers, or run any broad build or global audit. Only this requested leaf-specific review record was written.",
+  "source": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPAugmentationNilFunctorFiniteEvaluation.lean",
+    "bytes": 7864,
+    "sha256": "d7c34b05cf12b8a6e166b3fc82eff4e6635fb83406a6c833164582aaf9466727"
+  },
+  "draft_source": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluation.lean",
+    "bytes": 7864,
+    "sha256": "d7c34b05cf12b8a6e166b3fc82eff4e6635fb83406a6c833164582aaf9466727"
+  },
+  "named_artifact": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorFiniteEvaluation.olean",
+    "bytes": 279792,
+    "sha256": "09d66f2e949477914dab25403d57a5abb694c54cd3da166b1dbc22ed97812f89"
+  },
+  "independent_consumer": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationIndependent.lean",
+    "bytes": 7855,
+    "sha256": "0fd8ff92615735e8a663fbfc76f11b4c608f3c24d7d9320632bb425e624b5ecb"
+  },
+  "original_type_consumer_source": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean",
+    "bytes": 27842,
+    "sha256": "5ec04e9c67eee2b65742eb3d19a6414874df5ff843dd7e8eb966580c4dcb9b30"
+  },
+  "scope": "For the actual original weak-window functor G, actual evaluation from finiteObject A r d at x+ιi equals actual evaluation at x plus G(ι) composed with actual evaluation at i, as equality of native additive homomorphisms and at every u in G(finiteObject A r d). Variables are literally Fin r at arbitrary base universe uA, with explicit common augmentation exponent d+1 and annihilation of the image of ι. This is only bounded finite evaluation translation.",
+  "native_signature": {
+    "universes": "A, the native N and I, finiteObject A r d, and all product tests use uA; k uses independent uk and P uses independent uP. Fin r is literally the small finite variable type. finiteObject has carrier universe max uA 0 = uA by its original definition. G is the actual wittCharPAugmentationNilFunctor.{uA,uk,uA,uP}, with values in AddCommGrpCat.{max uA uP}.",
+    "original_context_exact": "universe uA uk uP\nvariable (p : ℕ) [Fact p.Prime]\n  (A : Type uA) [CommRing A] [CharP A p]\n  (k : Type uk) [Field k] [CharP k p] [PerfectRing k p]\n  (ρ : A →+* k) (hρ : Function.Surjective ρ)\n  (n : ℕ) (hn : (RingHom.ker ρ)^n = ⊥)\nvariable (P : Type uP) [AddCommGroup P] [Module (wittCharPRestrictedSubring p A k ρ hρ n hn) P]\n  [Module.Finite (wittCharPRestrictedSubring p A k ρ hρ n hn) P] [Module.Projective (wittCharPRestrictedSubring p A k ρ hρ n hn) P]\n  (Q : Submodule (wittCharPRestrictedSubring p A k ρ hρ n hn) P) (hIP : (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) • (⊤ : Submodule (wittCharPRestrictedSubring p A k ρ hρ n hn) P) ≤ Q)\n  (D : Q →ₛₗ[(wittCharPRestrictedFrobenius p A k ρ hρ n hn)] P) (F : P →ₛₗ[(wittCharPRestrictedFrobenius p A k ρ hρ n hn)] P)\n  (hact : ∀ (a : (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (v : P) (q : Q), (q:P) = (a:(wittCharPRestrictedSubring p A k ρ hρ n hn)) • v → D q = (wittCharPRestrictedDividedFrobenius p A k ρ hρ n hn) a • F v)\n  (hD : Submodule.span (wittCharPRestrictedSubring p A k ρ hρ n hn) (Set.range D) = ⊤)\n",
+    "original_quotient_module": "Both endpoints retain the explicit originalSubmoduleQuotientModule S P (ker original constant coefficient) Q hIP before the supplied projectivity of P/Q over S/ker original constant coefficient.",
+    "actual_G_let": "G is let-bound to the actual original functor with all p,A,k,ρ,hρ,n,hn,P,Q,hIP,D,F,hact,hD,hproj data. No arbitrary functor, product-preservation premise, or evaluation identity is supplied.",
+    "annihilation": "ι : I →ₙₐ[A] N and h : ∀ a b, a * ι b = 0, with native nonunital ring multiplication and A-action. Neither injectivity of ι nor square-zero multiplication on I or N is assumed.",
+    "bounds": "hN and hI are the original Unitization augmentation-kernel power equalities at the same explicit d+1. productBound derives the actual product bound internally. The evaluation degree d is distinct from the base-residue nilpotence exponent n.",
+    "arbitrary_u": "The apply endpoint quantifies over every u : G.obj (finiteObject A r d), without a chosen universal element, compatible system, first-order condition, or coordinate hypothesis.",
+    "includes": "Both exported endpoints and both independent rederivations explicitly include hact hD. The original-type consumer also explicitly includes h in exactOriginalTranslationType, exactOriginalTranslationApply, and exactChosenCokernelTranslation, whose result types do not syntactically mention h.",
+    "finite_universe_correction": "This proof directly uses evaluation A (Fin r) and literal finiteObject A r d. It does not specialize the accepted M1911 theorem requiring σ : Type uA, identify Type 0 with Type uA, lift coordinates, or change a carrier.",
+    "complete_types_and_bodies": [
+      {
+        "file": {
+          "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluation.lean",
+          "bytes": 7864,
+          "sha256": "d7c34b05cf12b8a6e166b3fc82eff4e6635fb83406a6c833164582aaf9466727"
+        },
+        "complete_checked_source": "import RequestProject.Reuse.WittCharPAugmentationNilFunctorAnnihilatedEvaluation\n\n/-!\nFinite-variable extension, separate from the checked common-uA leaf.\nThe variable type is literally Fin r; the source is finiteObject A r d, whose\ncarrier universe is uA at arbitrary base universe uA. There is no coordinate\nlift and no change to the multiplication, scalars, bounds, or weak-window data.\nThis copies the short functorial proof through the actual product evaluation,\nusing the checked actual G-addition theorem, not an unjustified specialization\nof a theorem requiring a variable type in Type uA.\n\nThis leaf claims no derivative, compatible universal\nvalue, coordinate bijection, representation theorem, or global tuple additivity.\n-/\nnoncomputable section\nopen TensorProduct CategoryTheory\nnamespace VasiuICM\nuniverse uA uk uP\nvariable (p : ℕ) [Fact p.Prime]\n  (A : Type uA) [CommRing A] [CharP A p]\n  (k : Type uk) [Field k] [CharP k p] [PerfectRing k p]\n  (ρ : A →+* k) (hρ : Function.Surjective ρ)\n  (n : ℕ) (hn : (RingHom.ker ρ)^n = ⊥)\nvariable (P : Type uP) [AddCommGroup P] [Module (wittCharPRestrictedSubring p A k ρ hρ n hn) P]\n  [Module.Finite (wittCharPRestrictedSubring p A k ρ hρ n hn) P] [Module.Projective (wittCharPRestrictedSubring p A k ρ hρ n hn) P]\n  (Q : Submodule (wittCharPRestrictedSubring p A k ρ hρ n hn) P) (hIP : (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) • (⊤ : Submodule (wittCharPRestrictedSubring p A k ρ hρ n hn) P) ≤ Q)\n  (D : Q →ₛₗ[(wittCharPRestrictedFrobenius p A k ρ hρ n hn)] P) (F : P →ₛₗ[(wittCharPRestrictedFrobenius p A k ρ hρ n hn)] P)\n  (hact : ∀ (a : (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (v : P) (q : Q), (q:P) = (a:(wittCharPRestrictedSubring p A k ρ hρ n hn)) • v → D q = (wittCharPRestrictedDividedFrobenius p A k ρ hρ n hn) a • F v)\n  (hD : Submodule.span (wittCharPRestrictedSubring p A k ρ hρ n hn) (Set.range D) = ⊤)\n\nopen AugmentationNilAlgebra TruncatedPolynomialNilAlgebra TruncatedPolynomialNilEvaluation\n\ninclude hact hD in\n/-- Translation for the actual bounded evaluation maps, as equality of actual\nadditive homomorphisms. The common product bound is proved from hN and hI. -/\ntheorem wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition\n    (r : ℕ) (N I : AugmentationNilAlgebra.{uA,uA} A)\n    (x : (Fin r) → N) (i : (Fin r) → I) (d : ℕ)\n    (hN : (RingHom.ker (VasiuNilpotentSplitTest.augmentation A N)) ^ (d + 1) = ⊥)\n    (hI : (RingHom.ker (VasiuNilpotentSplitTest.augmentation A I)) ^ (d + 1) = ⊥)\n    (ι : I →ₙₐ[A] N) (h : ∀ a b, a * ι b = 0) :\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP;\n  (hproj : Module.Projective ((wittCharPRestrictedSubring p A k ρ hρ n hn) ⧸ (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (P ⧸ Q)) →\n  let G : AugmentationNilAlgebra.{uA,uA} A ⥤ AddCommGrpCat.{max uA uP} := wittCharPAugmentationNilFunctor p A k ρ hρ n hn P Q hIP D F hact hD hproj;\n  (G.map (evaluation A (Fin r) N (fun j => x j + ι (i j)) d hN : finiteObject A r d ⟶ N)).hom =\n    (G.map (evaluation A (Fin r) N x d hN : finiteObject A r d ⟶ N)).hom +\n      (G.map (ι : I ⟶ N)).hom.comp\n        (G.map (evaluation A (Fin r) I i d hI : finiteObject A r d ⟶ I)).hom := by\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP\n  intro hproj G\n  let hP := productBound A N I d hN hI\n  let e : finiteObject A r d ⟶ product N I :=\n    evaluation A (Fin r) (product N I) (fun j => (x j, i j)) d hP\n  let a : product N I ⟶ N := annihilatedIdealAddition A N I ι h\n  have ha : evaluation A (Fin r) N (fun j => x j + ι (i j)) d hN = a.comp e :=\n    evaluation_annihilated_addition_commonBound A (Fin r) N I x i d hN hI ι h\n  have hf : (productFst N I).comp e = evaluation A (Fin r) N x d hN :=\n    evaluation_product_fst A (Fin r) N I x i d hP hN\n  have hs : (productSnd N I).comp e = evaluation A (Fin r) I i d hI :=\n    evaluation_product_snd A (Fin r) N I x i d hP hI\n  have compApply {U V T : AugmentationNilAlgebra.{uA,uA} A}\n      (f : U ⟶ V) (g : V ⟶ T) (u : G.obj U) :\n      (G.map (g.comp f)).hom u = (G.map g).hom ((G.map f).hom u) := by\n    change (G.map (f ≫ g)).hom u = _\n    rw [G.map_comp]\n    rfl\n  apply AddMonoidHom.ext\n  intro u\n  change (G.map (evaluation A (Fin r) N (fun j => x j + ι (i j)) d hN : finiteObject A r d ⟶ N)).hom u =\n    (G.map (evaluation A (Fin r) N x d hN : finiteObject A r d ⟶ N)).hom u +\n      (G.map (ι : I ⟶ N)).hom ((G.map (evaluation A (Fin r) I i d hI : finiteObject A r d ⟶ I)).hom u)\n  calc\n    (G.map (evaluation A (Fin r) N (fun j => x j + ι (i j)) d hN : finiteObject A r d ⟶ N)).hom u =\n        (G.map a).hom ((G.map e).hom u) := by\n      rw [ha]\n      exact compApply e a u\n    _ = (G.map (productFst N I)).hom ((G.map e).hom u) +\n        (G.map (ι : I ⟶ N)).hom ((G.map (productSnd N I)).hom ((G.map e).hom u)) :=\n      wittCharPAugmentationNilFunctor_map_annihilatedIdealAddition_apply\n        p A k ρ hρ n hn P Q hIP D F hact hD N I ι h hproj ((G.map e).hom u)\n    _ = (G.map (evaluation A (Fin r) N x d hN : finiteObject A r d ⟶ N)).hom u +\n        (G.map (ι : I ⟶ N)).hom ((G.map (evaluation A (Fin r) I i d hI : finiteObject A r d ⟶ I)).hom u) := by\n      rw [← compApply e (productFst N I) u,\n        ← compApply e (productSnd N I) u, hf, hs]\n\ninclude hact hD in\n/-- The same identity at any u in the actual G-value of the truncated test.\nThe element u is arbitrary; no compatibility or universality is assumed. -/\ntheorem wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition_apply\n    (r : ℕ) (N I : AugmentationNilAlgebra.{uA,uA} A)\n    (x : (Fin r) → N) (i : (Fin r) → I) (d : ℕ)\n    (hN : (RingHom.ker (VasiuNilpotentSplitTest.augmentation A N)) ^ (d + 1) = ⊥)\n    (hI : (RingHom.ker (VasiuNilpotentSplitTest.augmentation A I)) ^ (d + 1) = ⊥)\n    (ι : I →ₙₐ[A] N) (h : ∀ a b, a * ι b = 0) :\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP;\n  (hproj : Module.Projective ((wittCharPRestrictedSubring p A k ρ hρ n hn) ⧸ (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (P ⧸ Q)) →\n  let G : AugmentationNilAlgebra.{uA,uA} A ⥤ AddCommGrpCat.{max uA uP} := wittCharPAugmentationNilFunctor p A k ρ hρ n hn P Q hIP D F hact hD hproj;\n  (u : G.obj (finiteObject A r d)) →\n  (G.map (evaluation A (Fin r) N (fun j => x j + ι (i j)) d hN : finiteObject A r d ⟶ N)).hom u =\n    (G.map (evaluation A (Fin r) N x d hN : finiteObject A r d ⟶ N)).hom u +\n      (G.map (ι : I ⟶ N)).hom ((G.map (evaluation A (Fin r) I i d hI : finiteObject A r d ⟶ I)).hom u) := by\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP\n  intro hproj G\n  intro u\n  exact DFunLike.congr_fun (wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition\n    p A k ρ hρ n hn P Q hIP D F hact hD r N I x i d hN hI ι h hproj) u\n\n\nend VasiuICM\nset_option pp.universes true\nset_option pp.explicit true\n#check @VasiuICM.wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition\n#print axioms VasiuICM.wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition\n#check @VasiuICM.wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition_apply\n#print axioms VasiuICM.wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition_apply\n"
+      },
+      {
+        "file": {
+          "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationIndependent.lean",
+          "bytes": 7855,
+          "sha256": "0fd8ff92615735e8a663fbfc76f11b4c608f3c24d7d9320632bb425e624b5ecb"
+        },
+        "complete_checked_source": "import RequestProject.Reuse.WittCharPAugmentationNilFunctorFiniteEvaluation\n\n/-!\nFinite-variable extension, separate from the checked common-uA leaf.\nThe variable type is literally Fin r; the source is finiteObject A r d, whose\ncarrier universe is uA at arbitrary base universe uA. There is no coordinate\nlift and no change to the multiplication, scalars, bounds, or weak-window data.\nThis copies the short functorial proof through the actual product evaluation,\nusing the checked actual G-addition theorem, not an unjustified specialization\nof a theorem requiring a variable type in Type uA.\n\nThis leaf claims no derivative, compatible universal\nvalue, coordinate bijection, representation theorem, or global tuple additivity.\n-/\nnoncomputable section\nopen TensorProduct CategoryTheory\nopen VasiuICM\nnamespace WittCharPAugmentationNilFunctorFiniteEvaluationIndependent\nuniverse uA uk uP\nvariable (p : ℕ) [Fact p.Prime]\n  (A : Type uA) [CommRing A] [CharP A p]\n  (k : Type uk) [Field k] [CharP k p] [PerfectRing k p]\n  (ρ : A →+* k) (hρ : Function.Surjective ρ)\n  (n : ℕ) (hn : (RingHom.ker ρ)^n = ⊥)\nvariable (P : Type uP) [AddCommGroup P] [Module (wittCharPRestrictedSubring p A k ρ hρ n hn) P]\n  [Module.Finite (wittCharPRestrictedSubring p A k ρ hρ n hn) P] [Module.Projective (wittCharPRestrictedSubring p A k ρ hρ n hn) P]\n  (Q : Submodule (wittCharPRestrictedSubring p A k ρ hρ n hn) P) (hIP : (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) • (⊤ : Submodule (wittCharPRestrictedSubring p A k ρ hρ n hn) P) ≤ Q)\n  (D : Q →ₛₗ[(wittCharPRestrictedFrobenius p A k ρ hρ n hn)] P) (F : P →ₛₗ[(wittCharPRestrictedFrobenius p A k ρ hρ n hn)] P)\n  (hact : ∀ (a : (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (v : P) (q : Q), (q:P) = (a:(wittCharPRestrictedSubring p A k ρ hρ n hn)) • v → D q = (wittCharPRestrictedDividedFrobenius p A k ρ hρ n hn) a • F v)\n  (hD : Submodule.span (wittCharPRestrictedSubring p A k ρ hρ n hn) (Set.range D) = ⊤)\n\nopen AugmentationNilAlgebra TruncatedPolynomialNilAlgebra TruncatedPolynomialNilEvaluation\n\ninclude hact hD in\n/-- Translation for the actual bounded evaluation maps, as equality of actual\nadditive homomorphisms. The common product bound is proved from hN and hI. -/\ntheorem independentFiniteTranslation\n    (r : ℕ) (N I : AugmentationNilAlgebra.{uA,uA} A)\n    (x : (Fin r) → N) (i : (Fin r) → I) (d : ℕ)\n    (hN : (RingHom.ker (VasiuNilpotentSplitTest.augmentation A N)) ^ (d + 1) = ⊥)\n    (hI : (RingHom.ker (VasiuNilpotentSplitTest.augmentation A I)) ^ (d + 1) = ⊥)\n    (ι : I →ₙₐ[A] N) (h : ∀ a b, a * ι b = 0) :\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP;\n  (hproj : Module.Projective ((wittCharPRestrictedSubring p A k ρ hρ n hn) ⧸ (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (P ⧸ Q)) →\n  let G : AugmentationNilAlgebra.{uA,uA} A ⥤ AddCommGrpCat.{max uA uP} := wittCharPAugmentationNilFunctor p A k ρ hρ n hn P Q hIP D F hact hD hproj;\n  (G.map (evaluation A (Fin r) N (fun j => x j + ι (i j)) d hN : finiteObject A r d ⟶ N)).hom =\n    (G.map (evaluation A (Fin r) N x d hN : finiteObject A r d ⟶ N)).hom +\n      (G.map (ι : I ⟶ N)).hom.comp\n        (G.map (evaluation A (Fin r) I i d hI : finiteObject A r d ⟶ I)).hom := by\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP\n  intro hproj G\n  let hP := productBound A N I d hN hI\n  let e : finiteObject A r d ⟶ product N I :=\n    evaluation A (Fin r) (product N I) (fun j => (x j, i j)) d hP\n  let a : product N I ⟶ N := annihilatedIdealAddition A N I ι h\n  have ha : evaluation A (Fin r) N (fun j => x j + ι (i j)) d hN = a.comp e :=\n    evaluation_annihilated_addition_commonBound A (Fin r) N I x i d hN hI ι h\n  have hf : (productFst N I).comp e = evaluation A (Fin r) N x d hN :=\n    evaluation_product_fst A (Fin r) N I x i d hP hN\n  have hs : (productSnd N I).comp e = evaluation A (Fin r) I i d hI :=\n    evaluation_product_snd A (Fin r) N I x i d hP hI\n  have compApply {U V T : AugmentationNilAlgebra.{uA,uA} A}\n      (f : U ⟶ V) (g : V ⟶ T) (u : G.obj U) :\n      (G.map (g.comp f)).hom u = (G.map g).hom ((G.map f).hom u) := by\n    change (G.map (f ≫ g)).hom u = _\n    rw [G.map_comp]\n    rfl\n  apply AddMonoidHom.ext\n  intro u\n  change (G.map (evaluation A (Fin r) N (fun j => x j + ι (i j)) d hN : finiteObject A r d ⟶ N)).hom u =\n    (G.map (evaluation A (Fin r) N x d hN : finiteObject A r d ⟶ N)).hom u +\n      (G.map (ι : I ⟶ N)).hom ((G.map (evaluation A (Fin r) I i d hI : finiteObject A r d ⟶ I)).hom u)\n  calc\n    (G.map (evaluation A (Fin r) N (fun j => x j + ι (i j)) d hN : finiteObject A r d ⟶ N)).hom u =\n        (G.map a).hom ((G.map e).hom u) := by\n      rw [ha]\n      exact compApply e a u\n    _ = (G.map (productFst N I)).hom ((G.map e).hom u) +\n        (G.map (ι : I ⟶ N)).hom ((G.map (productSnd N I)).hom ((G.map e).hom u)) :=\n      wittCharPAugmentationNilFunctor_map_annihilatedIdealAddition_apply\n        p A k ρ hρ n hn P Q hIP D F hact hD N I ι h hproj ((G.map e).hom u)\n    _ = (G.map (evaluation A (Fin r) N x d hN : finiteObject A r d ⟶ N)).hom u +\n        (G.map (ι : I ⟶ N)).hom ((G.map (evaluation A (Fin r) I i d hI : finiteObject A r d ⟶ I)).hom u) := by\n      rw [← compApply e (productFst N I) u,\n        ← compApply e (productSnd N I) u, hf, hs]\n\ninclude hact hD in\n/-- The same identity at any u in the actual G-value of the truncated test.\nThe element u is arbitrary; no compatibility or universality is assumed. -/\ntheorem independentFiniteTranslationApply\n    (r : ℕ) (N I : AugmentationNilAlgebra.{uA,uA} A)\n    (x : (Fin r) → N) (i : (Fin r) → I) (d : ℕ)\n    (hN : (RingHom.ker (VasiuNilpotentSplitTest.augmentation A N)) ^ (d + 1) = ⊥)\n    (hI : (RingHom.ker (VasiuNilpotentSplitTest.augmentation A I)) ^ (d + 1) = ⊥)\n    (ι : I →ₙₐ[A] N) (h : ∀ a b, a * ι b = 0) :\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP;\n  (hproj : Module.Projective ((wittCharPRestrictedSubring p A k ρ hρ n hn) ⧸ (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (P ⧸ Q)) →\n  let G : AugmentationNilAlgebra.{uA,uA} A ⥤ AddCommGrpCat.{max uA uP} := wittCharPAugmentationNilFunctor p A k ρ hρ n hn P Q hIP D F hact hD hproj;\n  (u : G.obj (finiteObject A r d)) →\n  (G.map (evaluation A (Fin r) N (fun j => x j + ι (i j)) d hN : finiteObject A r d ⟶ N)).hom u =\n    (G.map (evaluation A (Fin r) N x d hN : finiteObject A r d ⟶ N)).hom u +\n      (G.map (ι : I ⟶ N)).hom ((G.map (evaluation A (Fin r) I i d hI : finiteObject A r d ⟶ I)).hom u) := by\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP\n  intro hproj G\n  intro u\n  exact DFunLike.congr_fun (independentFiniteTranslation\n    p A k ρ hρ n hn P Q hIP D F hact hD r N I x i d hN hI ι h hproj) u\n\n\nend WittCharPAugmentationNilFunctorFiniteEvaluationIndependent\nset_option pp.universes true\nset_option pp.explicit true\n#check @WittCharPAugmentationNilFunctorFiniteEvaluationIndependent.independentFiniteTranslation\n#print axioms WittCharPAugmentationNilFunctorFiniteEvaluationIndependent.independentFiniteTranslation\n#check @WittCharPAugmentationNilFunctorFiniteEvaluationIndependent.independentFiniteTranslationApply\n#print axioms WittCharPAugmentationNilFunctorFiniteEvaluationIndependent.independentFiniteTranslationApply\n"
+      },
+      {
+        "file": {
+          "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean",
+          "bytes": 27842,
+          "sha256": "5ec04e9c67eee2b65742eb3d19a6414874df5ff843dd7e8eb966580c4dcb9b30"
+        },
+        "complete_checked_source": "import RequestProject.Reuse.WittCharPAugmentationNilFunctorFiniteEvaluation\n\n/-! Finite-variable exact original-type consumer. Native test carriers are all in\nuA, matching the actual G-product theorem. Every weak-window hypothesis and\nquotient-module let is explicit. No product-preservation, zero-map, compatible\nuniversal value, derivative, coordinate bijection or representation is supplied. -/\nnoncomputable section\nopen TensorProduct CategoryTheory VasiuICM\nnamespace WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer\nuniverse uA uk uP\nvariable (p : ℕ) [Fact p.Prime]\n  (A : Type uA) [CommRing A] [CharP A p]\n  (k : Type uk) [Field k] [CharP k p] [PerfectRing k p]\n  (ρ : A →+* k) (hρ : Function.Surjective ρ)\n  (n : ℕ) (hn : (RingHom.ker ρ)^n = ⊥)\nvariable (P : Type uP) [AddCommGroup P] [Module (wittCharPRestrictedSubring p A k ρ hρ n hn) P]\n  [Module.Finite (wittCharPRestrictedSubring p A k ρ hρ n hn) P] [Module.Projective (wittCharPRestrictedSubring p A k ρ hρ n hn) P]\n  (Q : Submodule (wittCharPRestrictedSubring p A k ρ hρ n hn) P) (hIP : (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) • (⊤ : Submodule (wittCharPRestrictedSubring p A k ρ hρ n hn) P) ≤ Q)\n  (D : Q →ₛₗ[(wittCharPRestrictedFrobenius p A k ρ hρ n hn)] P) (F : P →ₛₗ[(wittCharPRestrictedFrobenius p A k ρ hρ n hn)] P)\n  (hact : ∀ (a : (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (v : P) (q : Q), (q:P) = (a:(wittCharPRestrictedSubring p A k ρ hρ n hn)) • v → D q = (wittCharPRestrictedDividedFrobenius p A k ρ hρ n hn) a • F v)\n  (hD : Submodule.span (wittCharPRestrictedSubring p A k ρ hρ n hn) (Set.range D) = ⊤)\n\nopen AugmentationNilAlgebra TruncatedPolynomialNilAlgebra TruncatedPolynomialNilEvaluation\n\nvariable (r : ℕ)\n  (N : Type uA) [NonUnitalCommRing N] [Module A N]\n  [IsScalarTower A N N] [SMulCommClass A N N]\n  (I : Type uA) [NonUnitalCommRing I] [Module A I]\n  [IsScalarTower A I I] [SMulCommClass A I I]\n  (ι : I →ₙₐ[A] N) (h : ∀ a b, a * ι b = 0)\n  (x : (Fin r) → N) (i : (Fin r) → I) (d : ℕ)\n  (hN : (RingHom.ker (VasiuNilpotentSplitTest.augmentation A N)) ^ (d + 1) = ⊥)\n  (hI : (RingHom.ker (VasiuNilpotentSplitTest.augmentation A I)) ^ (d + 1) = ⊥)\n\nabbrev nativeN : AugmentationNilAlgebra.{uA,uA} A :=\n  AugmentationNilAlgebra.of A N ⟨d + 1, hN⟩\nabbrev nativeI : AugmentationNilAlgebra.{uA,uA} A :=\n  AugmentationNilAlgebra.of A I ⟨d + 1, hI⟩\nabbrev nativeProduct : AugmentationNilAlgebra.{uA,uA} A :=\n  product (nativeN A N d hN) (nativeI A I d hI)\n\n/-- All native carriers and structures are retained. -/\ntheorem nativeProductCarrier : (nativeProduct A N I d hN hI).carrier = (N × I) := rfl\ntheorem nativeProductRing : (nativeProduct A N I d hN hI).ringStructure =\n    (inferInstance : NonUnitalCommRing (N × I)) := rfl\ntheorem nativeProductModule : (nativeProduct A N I d hN hI).moduleStructure =\n    (inferInstance : Module A (N × I)) := rfl\ntheorem nativeProductTower : (nativeProduct A N I d hN hI).scalarTower =\n    (inferInstance : IsScalarTower A (N × I) (N × I)) := rfl\ntheorem nativeProductCommuting : (nativeProduct A N I d hN hI).commutingScalars =\n    (inferInstance : SMulCommClass A (N × I) (N × I)) := rfl\n\ntheorem nativeProductBound :\n    (RingHom.ker (VasiuNilpotentSplitTest.augmentation A\n      (nativeProduct A N I d hN hI))) ^ (d + 1) = ⊥ :=\n  productBound A (nativeN A N d hN) (nativeI A I d hI) d hN hI\n\ndef nativeAdditionFullConstructor : N × I →ₙₐ[A] N where\n  toFun z := z.1 + ι z.2\n  map_zero' := (annihilatedIdealAddition A N I ι h).map_zero\n  map_add' z z' := (annihilatedIdealAddition A N I ι h).map_add z z'\n  map_smul' a z := (annihilatedIdealAddition A N I ι h).map_smul a z\n  map_mul' z z' := (annihilatedIdealAddition A N I ι h).map_mul z z'\n\ntheorem nativeAdditionFullConstructor_eq :\n    nativeAdditionFullConstructor A N I ι h = annihilatedIdealAddition A N I ι h := by\n  apply NonUnitalAlgHom.ext\n  intro z\n  rfl\n\ndef nativeEvaluationFullConstructor : finiteObject A r d →ₙₐ[A] N where\n  toFun z := (ambientEval A (Fin r) (nativeN A N d hN) (fun j => x j + ι (i j)) d hN\n    (z : quotient A (Fin r) d)).snd\n  map_zero' := (evaluation A (Fin r) (nativeN A N d hN) (fun j => x j + ι (i j)) d hN).map_zero\n  map_add' z z' := (evaluation A (Fin r) (nativeN A N d hN) (fun j => x j + ι (i j)) d hN).map_add z z'\n  map_smul' a z := (evaluation A (Fin r) (nativeN A N d hN) (fun j => x j + ι (i j)) d hN).map_smul a z\n  map_mul' z z' := (evaluation A (Fin r) (nativeN A N d hN) (fun j => x j + ι (i j)) d hN).map_mul z z'\n\ntheorem nativeEvaluationFullConstructor_eq :\n    nativeEvaluationFullConstructor A r N I ι x i d hN =\n      evaluation A (Fin r) (nativeN A N d hN) (fun j => x j + ι (i j)) d hN := by\n  apply NonUnitalAlgHom.ext\n  intro z\n  rfl\n\ntheorem nativeEvaluationGenerator (j : (Fin r)) :\n    nativeEvaluationFullConstructor A r N I ι x i d hN (generator A (Fin r) d j) = x j + ι (i j) :=\n  evaluation_generator A (Fin r) (nativeN A N d hN) (fun j => x j + ι (i j)) d hN j\n\ntheorem nativeProductMultiplication (z z' : nativeProduct A N I d hN hI) :\n    z * z' = (z.1 * z'.1, z.2 * z'.2) := rfl\ntheorem nativeProductScalar (a : A) (z : nativeProduct A N I d hN hI) :\n    a • z = (a • z.1, a • z.2) := rfl\n\n\n/-- The finite test is literally the native truncated polynomial ideal. -/\ntheorem finiteSourceObject : finiteObject A r d = object A (Fin r) d := rfl\ntheorem finiteSourceCarrier : (finiteObject A r d).carrier = imageIdeal A (Fin r) d := rfl\ntheorem finiteSourceRing : (finiteObject A r d).ringStructure =\n    (inferInstance : NonUnitalCommRing (imageIdeal A (Fin r) d)) := rfl\ntheorem finiteSourceModule : (finiteObject A r d).moduleStructure =\n    (inferInstance : Module A (imageIdeal A (Fin r) d)) := rfl\ntheorem finiteSourceTower : (finiteObject A r d).scalarTower =\n    NilpotentIdealAugmentation.idealScalarTower A (quotient A (Fin r) d)\n      (imageIdeal A (Fin r) d) := rfl\ntheorem finiteSourceCommuting : (finiteObject A r d).commutingScalars =\n    NilpotentIdealAugmentation.idealCommutingScalars A (quotient A (Fin r) d)\n      (imageIdeal A (Fin r) d) := rfl\n\ntheorem nativeSourceMk (q : variableIdeal A (Fin r)) :\n    (mkIdeal A (Fin r) d q : quotient A (Fin r) d) =\n      Ideal.Quotient.mk ((variableIdeal A (Fin r)) ^ (d + 1)) (q : polynomial A (Fin r)) := rfl\n\ntheorem nativeEvaluationMk (q : variableIdeal A (Fin r)) :\n    nativeEvaluationFullConstructor A r N I ι x i d hN (mkIdeal A (Fin r) d q) =\n      (polynomialEval A (Fin r) (nativeN A N d hN) (fun j => x j + ι (i j))\n        (q : polynomial A (Fin r))).snd := rfl\n\n\ninclude hact hD in\ntheorem exactOriginalAdditionType :\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP;\n  (hproj : Module.Projective ((wittCharPRestrictedSubring p A k ρ hρ n hn) ⧸ (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (P ⧸ Q)) →\n  let BN : AugmentationNilAlgebra.{uA,uA} A := nativeN A N d hN;\n  let BI : AugmentationNilAlgebra.{uA,uA} A := nativeI A I d hI;\n  let J : AugmentationNilAlgebra.{uA,uA} A := finiteObject A r d;\n  letI : IsScalarTower A BN BN := BN.scalarTower;\n  letI : SMulCommClass A BN BN := BN.commutingScalars;\n  letI : IsScalarTower A BI BI := BI.scalarTower;\n  letI : SMulCommClass A BI BI := BI.commutingScalars;\n  letI : IsScalarTower A J J := J.scalarTower;\n  letI : SMulCommClass A J J := J.commutingScalars;\n  let G : AugmentationNilAlgebra.{uA,uA} A ⥤ AddCommGrpCat.{max uA uP} := wittCharPAugmentationNilFunctor p A k ρ hρ n hn P Q hIP D F hact hD hproj;\n  (G.map (X := product BN BI) (Y := BN) (annihilatedIdealAddition A N I ι h : product BN BI ⟶ BN)).hom =\n    (G.map (X := product BN BI) (Y := BN) (NonUnitalAlgHom.fst A N I : product BN BI ⟶ BN)).hom +\n      (G.map (X := BI) (Y := BN) (ι : BI ⟶ BN)).hom.comp\n        (G.map (X := product BN BI) (Y := BI) (NonUnitalAlgHom.snd A N I : product BN BI ⟶ BI)).hom := by\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP\n  intro hproj BN BI J G\n  letI : IsScalarTower A BN BN := BN.scalarTower\n  letI : SMulCommClass A BN BN := BN.commutingScalars\n  letI : IsScalarTower A BI BI := BI.scalarTower\n  letI : SMulCommClass A BI BI := BI.commutingScalars\n  letI : IsScalarTower A J J := J.scalarTower\n  letI : SMulCommClass A J J := J.commutingScalars\n  exact wittCharPAugmentationNilFunctor_map_annihilatedIdealAddition\n    p A k ρ hρ n hn P Q hIP D F hact hD BN BI ι h hproj\n\ninclude hact hD h in\ntheorem exactOriginalTranslationType :\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP;\n  (hproj : Module.Projective ((wittCharPRestrictedSubring p A k ρ hρ n hn) ⧸ (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (P ⧸ Q)) →\n  let BN : AugmentationNilAlgebra.{uA,uA} A := nativeN A N d hN;\n  let BI : AugmentationNilAlgebra.{uA,uA} A := nativeI A I d hI;\n  let J : AugmentationNilAlgebra.{uA,uA} A := finiteObject A r d;\n  letI : IsScalarTower A BN BN := BN.scalarTower;\n  letI : SMulCommClass A BN BN := BN.commutingScalars;\n  letI : IsScalarTower A BI BI := BI.scalarTower;\n  letI : SMulCommClass A BI BI := BI.commutingScalars;\n  letI : IsScalarTower A J J := J.scalarTower;\n  letI : SMulCommClass A J J := J.commutingScalars;\n  let G : AugmentationNilAlgebra.{uA,uA} A ⥤ AddCommGrpCat.{max uA uP} := wittCharPAugmentationNilFunctor p A k ρ hρ n hn P Q hIP D F hact hD hproj;\n  (G.map (X := J) (Y := BN) (evaluation A (Fin r) BN (fun j => x j + ι (i j)) d hN : J ⟶ BN)).hom =\n    (G.map (X := J) (Y := BN) (evaluation A (Fin r) BN x d hN : J ⟶ BN)).hom +\n      (G.map (X := BI) (Y := BN) (ι : BI ⟶ BN)).hom.comp\n        (G.map (X := J) (Y := BI) (evaluation A (Fin r) BI i d hI : J ⟶ BI)).hom := by\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP\n  intro hproj BN BI J G\n  letI : IsScalarTower A BN BN := BN.scalarTower\n  letI : SMulCommClass A BN BN := BN.commutingScalars\n  letI : IsScalarTower A BI BI := BI.scalarTower\n  letI : SMulCommClass A BI BI := BI.commutingScalars\n  letI : IsScalarTower A J J := J.scalarTower\n  letI : SMulCommClass A J J := J.commutingScalars\n  exact wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition\n    p A k ρ hρ n hn P Q hIP D F hact hD r BN BI x i d hN hI ι h hproj\n\ninclude hact hD h in\ntheorem exactOriginalTranslationApply :\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP;\n  (hproj : Module.Projective ((wittCharPRestrictedSubring p A k ρ hρ n hn) ⧸ (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (P ⧸ Q)) →\n  let BN : AugmentationNilAlgebra.{uA,uA} A := nativeN A N d hN;\n  let BI : AugmentationNilAlgebra.{uA,uA} A := nativeI A I d hI;\n  let J : AugmentationNilAlgebra.{uA,uA} A := finiteObject A r d;\n  letI : IsScalarTower A BN BN := BN.scalarTower;\n  letI : SMulCommClass A BN BN := BN.commutingScalars;\n  letI : IsScalarTower A BI BI := BI.scalarTower;\n  letI : SMulCommClass A BI BI := BI.commutingScalars;\n  letI : IsScalarTower A J J := J.scalarTower;\n  letI : SMulCommClass A J J := J.commutingScalars;\n  let G : AugmentationNilAlgebra.{uA,uA} A ⥤ AddCommGrpCat.{max uA uP} := wittCharPAugmentationNilFunctor p A k ρ hρ n hn P Q hIP D F hact hD hproj;\n  (u : G.obj J) →\n  (G.map (X := J) (Y := BN) (evaluation A (Fin r) BN (fun j => x j + ι (i j)) d hN : J ⟶ BN)).hom u =\n    (G.map (X := J) (Y := BN) (evaluation A (Fin r) BN x d hN : J ⟶ BN)).hom u +\n      (G.map (X := BI) (Y := BN) (ι : BI ⟶ BN)).hom ((G.map (X := J) (Y := BI) (evaluation A (Fin r) BI i d hI : J ⟶ BI)).hom u) := by\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP\n  intro hproj BN BI J G\n  letI : IsScalarTower A BN BN := BN.scalarTower\n  letI : SMulCommClass A BN BN := BN.commutingScalars\n  letI : IsScalarTower A BI BI := BI.scalarTower\n  letI : SMulCommClass A BI BI := BI.commutingScalars\n  letI : IsScalarTower A J J := J.scalarTower\n  letI : SMulCommClass A J J := J.commutingScalars\n  intro u\n  exact wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition_apply\n    p A k ρ hρ n hn P Q hIP D F hact hD r BN BI x i d hN hI ι h hproj u\n\ninclude hact hD in\n/-- Reconstruct every additive-hom field of the actual bounded G-evaluation. -/\ndef actualEvaluationFullConstructor :\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP;\n  (hproj : Module.Projective ((wittCharPRestrictedSubring p A k ρ hρ n hn) ⧸ (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (P ⧸ Q)) →\n  let BN : AugmentationNilAlgebra.{uA,uA} A := nativeN A N d hN;\n  let BI : AugmentationNilAlgebra.{uA,uA} A := nativeI A I d hI;\n  let J : AugmentationNilAlgebra.{uA,uA} A := finiteObject A r d;\n  letI : IsScalarTower A BN BN := BN.scalarTower;\n  letI : SMulCommClass A BN BN := BN.commutingScalars;\n  letI : IsScalarTower A BI BI := BI.scalarTower;\n  letI : SMulCommClass A BI BI := BI.commutingScalars;\n  letI : IsScalarTower A J J := J.scalarTower;\n  letI : SMulCommClass A J J := J.commutingScalars;\n  let G : AugmentationNilAlgebra.{uA,uA} A ⥤ AddCommGrpCat.{max uA uP} := wittCharPAugmentationNilFunctor p A k ρ hρ n hn P Q hIP D F hact hD hproj;\n  G.obj J →+ G.obj BN := by\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP\n  intro hproj BN BI J G\n  letI : IsScalarTower A BN BN := BN.scalarTower\n  letI : SMulCommClass A BN BN := BN.commutingScalars\n  letI : IsScalarTower A BI BI := BI.scalarTower\n  letI : SMulCommClass A BI BI := BI.commutingScalars\n  letI : IsScalarTower A J J := J.scalarTower\n  letI : SMulCommClass A J J := J.commutingScalars\n  let actual : G.obj J →+ G.obj BN := (G.map (X := J) (Y := BN) (evaluation A (Fin r) BN (fun j => x j + ι (i j)) d hN : J ⟶ BN)).hom\n  exact {\n    toFun := fun u => actual u\n    map_zero' := actual.map_zero\n    map_add' := fun u v => actual.map_add u v }\n\ninclude hact hD in\n/-- The reconstructed function is literally the original chosen-cokernel map. -/\ntheorem actualEvaluationChosenMapReadback :\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP;\n  (hproj : Module.Projective ((wittCharPRestrictedSubring p A k ρ hρ n hn) ⧸ (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (P ⧸ Q)) →\n  let BN : AugmentationNilAlgebra.{uA,uA} A := nativeN A N d hN;\n  let BI : AugmentationNilAlgebra.{uA,uA} A := nativeI A I d hI;\n  let J : AugmentationNilAlgebra.{uA,uA} A := finiteObject A r d;\n  letI : IsScalarTower A BN BN := BN.scalarTower;\n  letI : SMulCommClass A BN BN := BN.commutingScalars;\n  letI : IsScalarTower A BI BI := BI.scalarTower;\n  letI : SMulCommClass A BI BI := BI.commutingScalars;\n  letI : IsScalarTower A J J := J.scalarTower;\n  letI : SMulCommClass A J J := J.commutingScalars;\n  let G : AugmentationNilAlgebra.{uA,uA} A ⥤ AddCommGrpCat.{max uA uP} := wittCharPAugmentationNilFunctor p A k ρ hρ n hn P Q hIP D F hact hD hproj;\n  actualEvaluationFullConstructor p A k ρ hρ n hn P Q hIP D F hact hD r N I ι x i d hN hI hproj =\n    wittCharPUnitizationChosenCokernelMap p A k ρ hρ n hn J J.nilpotent\n      P Q hIP D F hact hD BN BN.nilpotent\n        (evaluation A (Fin r) BN (fun j => x j + ι (i j)) d hN) hproj := by\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP\n  intro hproj BN BI J G\n  letI : IsScalarTower A BN BN := BN.scalarTower\n  letI : SMulCommClass A BN BN := BN.commutingScalars\n  letI : IsScalarTower A BI BI := BI.scalarTower\n  letI : SMulCommClass A BI BI := BI.commutingScalars\n  letI : IsScalarTower A J J := J.scalarTower\n  letI : SMulCommClass A J J := J.commutingScalars\n  rfl\n\ninclude hact hD in\n/-- The actual G-object is the original chosen relative cokernel. -/\ntheorem actualSourceObjectReadback :\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP;\n  (hproj : Module.Projective ((wittCharPRestrictedSubring p A k ρ hρ n hn) ⧸ (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (P ⧸ Q)) →\n  let BN : AugmentationNilAlgebra.{uA,uA} A := nativeN A N d hN;\n  let BI : AugmentationNilAlgebra.{uA,uA} A := nativeI A I d hI;\n  let J : AugmentationNilAlgebra.{uA,uA} A := finiteObject A r d;\n  letI : IsScalarTower A BN BN := BN.scalarTower;\n  letI : SMulCommClass A BN BN := BN.commutingScalars;\n  letI : IsScalarTower A BI BI := BI.scalarTower;\n  letI : SMulCommClass A BI BI := BI.commutingScalars;\n  letI : IsScalarTower A J J := J.scalarTower;\n  letI : SMulCommClass A J J := J.commutingScalars;\n  let G : AugmentationNilAlgebra.{uA,uA} A ⥤ AddCommGrpCat.{max uA uP} := wittCharPAugmentationNilFunctor p A k ρ hρ n hn P Q hIP D F hact hD hproj;\n  G.obj J = AddCommGrpCat.of\n    (wittCharPUnitizationChosenCokernel p A k ρ hρ n hn J J.nilpotent\n      P Q hIP D F hact hD hproj) := by\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP\n  intro hproj BN BI J G\n  letI : IsScalarTower A BN BN := BN.scalarTower\n  letI : SMulCommClass A BN BN := BN.commutingScalars\n  letI : IsScalarTower A BI BI := BI.scalarTower\n  letI : SMulCommClass A BI BI := BI.commutingScalars\n  letI : IsScalarTower A J J := J.scalarTower\n  letI : SMulCommClass A J J := J.commutingScalars\n  rfl\n\ninclude hact hD h in\n/-- Fully native chosen-cokernel formulation with every map named explicitly. -/\ntheorem exactChosenCokernelTranslation :\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP;\n  (hproj : Module.Projective ((wittCharPRestrictedSubring p A k ρ hρ n hn) ⧸ (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (P ⧸ Q)) →\n  let BN : AugmentationNilAlgebra.{uA,uA} A := nativeN A N d hN;\n  let BI : AugmentationNilAlgebra.{uA,uA} A := nativeI A I d hI;\n  let J : AugmentationNilAlgebra.{uA,uA} A := finiteObject A r d;\n  letI : IsScalarTower A BN BN := BN.scalarTower;\n  letI : SMulCommClass A BN BN := BN.commutingScalars;\n  letI : IsScalarTower A BI BI := BI.scalarTower;\n  letI : SMulCommClass A BI BI := BI.commutingScalars;\n  letI : IsScalarTower A J J := J.scalarTower;\n  letI : SMulCommClass A J J := J.commutingScalars;\n  let G : AugmentationNilAlgebra.{uA,uA} A ⥤ AddCommGrpCat.{max uA uP} := wittCharPAugmentationNilFunctor p A k ρ hρ n hn P Q hIP D F hact hD hproj;\n  let translated := wittCharPUnitizationChosenCokernelMap p A k ρ hρ n hn J J.nilpotent\n    P Q hIP D F hact hD BN BN.nilpotent\n      (evaluation A (Fin r) BN (fun j => x j + ι (i j)) d hN) hproj;\n  let atX := wittCharPUnitizationChosenCokernelMap p A k ρ hρ n hn J J.nilpotent\n    P Q hIP D F hact hD BN BN.nilpotent (evaluation A (Fin r) BN x d hN) hproj;\n  let atI := wittCharPUnitizationChosenCokernelMap p A k ρ hρ n hn J J.nilpotent\n    P Q hIP D F hact hD BI BI.nilpotent (evaluation A (Fin r) BI i d hI) hproj;\n  let incl := wittCharPUnitizationChosenCokernelMap p A k ρ hρ n hn BI BI.nilpotent\n    P Q hIP D F hact hD BN BN.nilpotent ι hproj;\n  translated = atX + incl.comp atI := by\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP\n  intro hproj BN BI J G\n  letI : IsScalarTower A BN BN := BN.scalarTower\n  letI : SMulCommClass A BN BN := BN.commutingScalars\n  letI : IsScalarTower A BI BI := BI.scalarTower\n  letI : SMulCommClass A BI BI := BI.commutingScalars\n  letI : IsScalarTower A J J := J.scalarTower\n  letI : SMulCommClass A J J := J.commutingScalars\n  intro translated atX atI incl\n  exact wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition\n    p A k ρ hρ n hn P Q hIP D F hact hD r BN BI x i d hN hI ι h hproj\n\ninclude hact hD in\n/-- Original chosen-cokernel evaluation on every actual tensor generator. -/\ntheorem actualChosenEvaluationMk :\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP;\n  (hproj : Module.Projective ((wittCharPRestrictedSubring p A k ρ hρ n hn) ⧸ (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn))) (P ⧸ Q)) →\n  let BN : AugmentationNilAlgebra.{uA,uA} A := nativeN A N d hN;\n  let J : AugmentationNilAlgebra.{uA,uA} A := finiteObject A r d;\n  letI : IsScalarTower A BN BN := BN.scalarTower;\n  letI : SMulCommClass A BN BN := BN.commutingScalars;\n  letI : IsScalarTower A J J := J.scalarTower;\n  letI : SMulCommClass A J J := J.commutingScalars;\n  letI : CharP (Unitization A BN) p := VasiuNilpotentSplitTest.characteristic A BN p;\n  letI : CharP (Unitization A J) p := VasiuNilpotentSplitTest.characteristic A J p;\n  letI := Module.compHom (wittRestrictedIdeal p (Unitization A J) (RingHom.ker (VasiuNilpotentSplitTest.augmentation A J))) (((wittCharPRestrictedSubring p (Unitization A J) k (VasiuNilpotentSplitTest.residue A J ρ) (VasiuNilpotentSplitTest.residue_surjective A J ρ hρ) (n*(Classical.choose J.nilpotent)) (VasiuNilpotentSplitTest.residue_kernel_pow_eq_bot A J ρ n (Classical.choose J.nilpotent) hn (Classical.choose_spec J.nilpotent))).subtype).comp (wittCharPRestrictedMap p A k (Unitization A J) k ρ hρ (VasiuNilpotentSplitTest.residue A J ρ) (VasiuNilpotentSplitTest.residue_surjective A J ρ hρ) n (n*(Classical.choose J.nilpotent)) hn (VasiuNilpotentSplitTest.residue_kernel_pow_eq_bot A J ρ n (Classical.choose J.nilpotent) hn (Classical.choose_spec J.nilpotent)) (VasiuNilpotentSplitTest.sectionMap A J) (RingHom.id k) (unitization_section_residue A k J ρ)));\n  letI := Module.compHom (wittRestrictedIdeal p (Unitization A BN) (RingHom.ker (VasiuNilpotentSplitTest.augmentation A BN))) (((wittCharPRestrictedSubring p (Unitization A BN) k (VasiuNilpotentSplitTest.residue A BN ρ) (VasiuNilpotentSplitTest.residue_surjective A BN ρ hρ) (n*(Classical.choose BN.nilpotent)) (VasiuNilpotentSplitTest.residue_kernel_pow_eq_bot A BN ρ n (Classical.choose BN.nilpotent) hn (Classical.choose_spec BN.nilpotent))).subtype).comp (wittCharPRestrictedMap p A k (Unitization A BN) k ρ hρ (VasiuNilpotentSplitTest.residue A BN ρ) (VasiuNilpotentSplitTest.residue_surjective A BN ρ hρ) n (n*(Classical.choose BN.nilpotent)) hn (VasiuNilpotentSplitTest.residue_kernel_pow_eq_bot A BN ρ n (Classical.choose BN.nilpotent) hn (Classical.choose_spec BN.nilpotent)) (VasiuNilpotentSplitTest.sectionMap A BN) (RingHom.id k) (unitization_section_residue A k BN ρ)));\n  let CX := (wittCharPUnitizationChosenCokernel p A k ρ hρ n hn J J.nilpotent P Q hIP D F hact hD hproj);\n  let CY := (wittCharPUnitizationChosenCokernel p A k ρ hρ n hn BN BN.nilpotent P Q hIP D F hact hD hproj);\n  let actual : CX → CY := (wittCharPUnitizationChosenCokernelMap p A k ρ hρ n hn J J.nilpotent P Q hIP D F hact hD BN BN.nilpotent (evaluation A (Fin r) BN (fun j => x j + ι (i j)) d hN) hproj);\n  let mkX : ((wittRestrictedIdeal p (Unitization A J) (RingHom.ker (VasiuNilpotentSplitTest.augmentation A J))) ⊗[(wittCharPRestrictedSubring p A k ρ hρ n hn)] P) → CX := (wittCharPUnitizationChosenCokernelMk p A k ρ hρ n hn J J.nilpotent P Q hIP D F hact hD hproj);\n  let mkY : ((wittRestrictedIdeal p (Unitization A BN) (RingHom.ker (VasiuNilpotentSplitTest.augmentation A BN))) ⊗[(wittCharPRestrictedSubring p A k ρ hρ n hn)] P) → CY := (wittCharPUnitizationChosenCokernelMk p A k ρ hρ n hn BN BN.nilpotent P Q hIP D F hact hD hproj);\n  ∀ t, actual (mkX t) = mkY ((wittCharPUnitizationRelativeTensorMap p A k ρ hρ n hn J (Classical.choose J.nilpotent) (Classical.choose_spec J.nilpotent) P BN (Classical.choose BN.nilpotent) (Classical.choose_spec BN.nilpotent) (evaluation A (Fin r) BN (fun j => x j + ι (i j)) d hN)) t) := by\n  letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP\n  intro hproj BN J\n  letI : IsScalarTower A BN BN := BN.scalarTower\n  letI : SMulCommClass A BN BN := BN.commutingScalars\n  letI : IsScalarTower A J J := J.scalarTower\n  letI : SMulCommClass A J J := J.commutingScalars\n  letI : CharP (Unitization A BN) p := VasiuNilpotentSplitTest.characteristic A BN p\n  letI : CharP (Unitization A J) p := VasiuNilpotentSplitTest.characteristic A J p\n  exact wittCharPUnitizationChosenCokernelMap_mk p A k ρ hρ n hn J J.nilpotent\n    P Q hIP D F hact hD BN BN.nilpotent\n      (evaluation A (Fin r) BN (fun j => x j + ι (i j)) d hN) hproj\n\nset_option pp.universes true\nset_option pp.explicit true\n#check @nativeProductCarrier\n#print axioms nativeProductCarrier\n#check @nativeProductRing\n#print axioms nativeProductRing\n#check @nativeProductModule\n#print axioms nativeProductModule\n#check @nativeProductTower\n#print axioms nativeProductTower\n#check @nativeProductCommuting\n#print axioms nativeProductCommuting\n#check @nativeProductBound\n#print axioms nativeProductBound\n#check @nativeAdditionFullConstructor\n#print axioms nativeAdditionFullConstructor\n#check @nativeAdditionFullConstructor_eq\n#print axioms nativeAdditionFullConstructor_eq\n#check @nativeEvaluationFullConstructor\n#print axioms nativeEvaluationFullConstructor\n#check @nativeEvaluationFullConstructor_eq\n#print axioms nativeEvaluationFullConstructor_eq\n#check @nativeEvaluationGenerator\n#print axioms nativeEvaluationGenerator\n#check @nativeProductMultiplication\n#print axioms nativeProductMultiplication\n#check @nativeProductScalar\n#print axioms nativeProductScalar\n#check @exactOriginalAdditionType\n#print axioms exactOriginalAdditionType\n#check @exactOriginalTranslationType\n#print axioms exactOriginalTranslationType\n#check @exactOriginalTranslationApply\n#print axioms exactOriginalTranslationApply\n#check @actualEvaluationFullConstructor\n#print axioms actualEvaluationFullConstructor\n#check @actualEvaluationChosenMapReadback\n#print axioms actualEvaluationChosenMapReadback\n#check @actualSourceObjectReadback\n#print axioms actualSourceObjectReadback\n#check @exactChosenCokernelTranslation\n#print axioms exactChosenCokernelTranslation\n#check @finiteSourceObject\n#print axioms finiteSourceObject\n#check @finiteSourceCarrier\n#print axioms finiteSourceCarrier\n#check @finiteSourceRing\n#print axioms finiteSourceRing\n#check @finiteSourceModule\n#print axioms finiteSourceModule\n#check @finiteSourceTower\n#print axioms finiteSourceTower\n#check @finiteSourceCommuting\n#print axioms finiteSourceCommuting\n#check @nativeSourceMk\n#print axioms nativeSourceMk\n#check @nativeEvaluationMk\n#print axioms nativeEvaluationMk\n#check @actualChosenEvaluationMk\n#print axioms actualChosenEvaluationMk\nend WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer\n"
+      }
+    ],
+    "printed_signature_boundary": "pp.universes and pp.explicit are enabled in every checked file. The logs contain nested ⋯ elisions, so they are not claimed to be wholly unelided full inferred signatures. Exact full source contexts, explicit native types, let/instance bindings, includes and complete checked declaration bodies above provide the endpoint coverage."
+  },
+  "proof_findings": [
+    "The finite proof sets e to actual evaluation at (x,i) into the native product, and a to annihilatedIdealAddition. The common product exponent is derived from hN and hI, not assumed separately.",
+    "The equality evaluation(x+ιi)=a.comp e and both projection evaluation identities are actual checked native algebra identities. Functor composition applies them to arbitrary u.",
+    "The accepted M1911 actual G-addition theorem at G(e)u gives the translated formula. That prerequisite derives its product decomposition from the actual M1910 product AddEquiv and uses the actual additive-hom map_add field, not additivity on arbitrary morphism sets.",
+    "AddMonoidHom.ext proves the full equality of actual maps. The pointwise endpoint is DFunLike.congr_fun and has no extra restriction on u.",
+    "The independent consumer rederives both finite endpoints from the accepted G-addition and algebra evaluation prerequisites without calling either new finite endpoint. It follows the same mathematical argument; independence is endpoint nondependence, not a different proof strategy.",
+    "The native consumer begins with raw native N and I : Type uA, NonUnitalCommRing, Module A, IsScalarTower and SMulCommClass instances, and explicit d+1 bounds. Bundling uses AugmentationNilAlgebra.of with those exact data.",
+    "The native product readbacks retain the literal N×I carrier, multiplication, scalar action, and ring/module/tower/commuting structures.",
+    "finiteSourceObject, finiteSourceCarrier, finiteSourceRing, finiteSourceModule, finiteSourceTower and finiteSourceCommuting identify the finite source with the native truncated polynomial image ideal and its original structures by rfl.",
+    "nativeSourceMk reads back the literal ideal quotient representative. nativeEvaluationMk computes actual evaluation on every variable-ideal representative via polynomialEval, while nativeEvaluationGenerator reads back x j + ι(i j).",
+    "nativeAdditionFullConstructor and nativeEvaluationFullConstructor supply every NonUnitalAlgHom field: toFun, map_zero, map_add, map_smul and map_mul. The latter toFun is actual ambientEval snd on the native image ideal, not a placeholder or replacement.",
+    "actualEvaluationFullConstructor supplies all AddMonoidHom fields: toFun, map_zero and map_add. actualEvaluationChosenMapReadback and actualSourceObjectReadback are rfl to the original chosen cokernel map/object.",
+    "exactChosenCokernelTranslation names the literal translated, atX, atI and inclusion chosen-cokernel maps with their actual nilpotence witnesses and proves translated = atX + incl.comp atI.",
+    "actualChosenEvaluationMk checks the complete original chosen-cokernel tensor-generator map identity for actual finite evaluation. It retains the original Module.compHom actions, characteristic instances, chosen source and target bounds, restricted ideals, tensor domain, quotient generators and induced relative tensor map.",
+    "All four gates are terminal exit 0 at the same fixed caps and ran serially. Current source, snapshots, logs, compiler, official archive, artifacts and direct dependencies match their recorded bytes. The native gate took 130.118456 seconds, under the unchanged 180-second cap.",
+    "All 33 distinct printed declarations have axiom closure contained in propext, Classical.choice and Quot.sound. No sorry, admit, custom axiom, unsafe, native_decide or sorryAx is present in accepted sources/logs."
+  ],
+  "original_type_consumer": {
+    "printed_declarations": [
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductCarrier",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductRing",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductModule",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductTower",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductCommuting",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductBound",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeAdditionFullConstructor",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeAdditionFullConstructor_eq",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeEvaluationFullConstructor",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeEvaluationFullConstructor_eq",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeEvaluationGenerator",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductMultiplication",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductScalar",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.exactOriginalAdditionType",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.exactOriginalTranslationType",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.exactOriginalTranslationApply",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.actualEvaluationFullConstructor",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.actualEvaluationChosenMapReadback",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.actualSourceObjectReadback",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.exactChosenCokernelTranslation",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.finiteSourceObject",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.finiteSourceCarrier",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.finiteSourceRing",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.finiteSourceModule",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.finiteSourceTower",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.finiteSourceCommuting",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeSourceMk",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeEvaluationMk",
+      "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.actualChosenEvaluationMk"
+    ],
+    "all_raw_multiplication_and_actions_retained": true,
+    "complete_nonunital_hom_fields": [
+      "toFun",
+      "map_zero'",
+      "map_add'",
+      "map_smul'",
+      "map_mul'"
+    ],
+    "complete_additive_hom_fields": [
+      "toFun",
+      "map_zero'",
+      "map_add'"
+    ],
+    "original_chosen_nilpotence_witnesses_retained": true,
+    "actual_tensor_generator_map_checked": true,
+    "consumer_is_not_an_extra_hypothesis": "The consumer is a focused check of the actual endpoint and constructor types. It contributes no assumed translation, quotient equivalence, universal value, or representability premise."
+  },
+  "exports": [
+    "wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition",
+    "wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition_apply"
+  ],
+  "checks": [
+    {
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-focus-v1-20261107T043624.126836Z.json",
+        "bytes": 3083,
+        "sha256": "17ce62595df591ce15af3becb2911af79759bec0b7b5022ea8e7adcdd827a79b"
+      },
+      "stage": "FiniteGTranslation-focus-v1",
+      "module": null,
+      "start_utc": "2026-11-07T04:36:24.128318+00:00",
+      "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluation.lean",
+      "source_sha256": "d7c34b05cf12b8a6e166b3fc82eff4e6635fb83406a6c833164582aaf9466727",
+      "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-focus-v1-20261107T043624.126836Z.source.lean",
+      "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluation.lean"
+      ],
+      "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+      "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+      "direct_dependencies": {
+        "RequestProject.Reuse.WittCharPAugmentationNilFunctorAnnihilatedEvaluation": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorAnnihilatedEvaluation.olean",
+            "bytes": 387408,
+            "sha256": "9b9eafcbfc4d85abce9585651e321a8dbfdd186a992c7510a8ba51637255be3a"
+          }
+        ]
+      },
+      "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-focus-v1-20261107T043624.126836Z.log",
+      "exit_code": 0,
+      "finish_utc": "2026-11-07T04:36:40.424482+00:00",
+      "log_sha256": "72204dcf8a6c55c1179f29e9860092531a1089e377aafcb823a2657e72632e23",
+      "source_snapshot_binding": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-focus-v1-20261107T043624.126836Z.source.lean",
+        "bytes": 7864,
+        "sha256": "d7c34b05cf12b8a6e166b3fc82eff4e6635fb83406a6c833164582aaf9466727"
+      },
+      "current_source_matches_receipt": true,
+      "current_log_matches_receipt": true,
+      "current_dependencies_match_receipt": true,
+      "elapsed_seconds": 16.296164,
+      "axioms": {
+        "VasiuICM.wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": [
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluation.lean:103:2: warning: Try this: intro hproj G u"
+      ],
+      "errors": [],
+      "pretty_printer_elisions": 159,
+      "profiler_interleavings": []
+    },
+    {
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-named-v1-20261107T043701.684230Z.json",
+        "bytes": 3522,
+        "sha256": "1690496c470fee1f883121816d28a37d4dff08a3953530195e149ca61aa65aa2"
+      },
+      "stage": "FiniteGTranslation-named-v1",
+      "module": "RequestProject.Reuse.WittCharPAugmentationNilFunctorFiniteEvaluation",
+      "start_utc": "2026-11-07T04:37:01.685736+00:00",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPAugmentationNilFunctorFiniteEvaluation.lean",
+      "source_sha256": "d7c34b05cf12b8a6e166b3fc82eff4e6635fb83406a6c833164582aaf9466727",
+      "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-named-v1-20261107T043701.684230Z.source.lean",
+      "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorFiniteEvaluation.olean",
+        "RequestProject/Reuse/WittCharPAugmentationNilFunctorFiniteEvaluation.lean"
+      ],
+      "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+      "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+      "direct_dependencies": {
+        "RequestProject.Reuse.WittCharPAugmentationNilFunctorAnnihilatedEvaluation": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorAnnihilatedEvaluation.olean",
+            "bytes": 387408,
+            "sha256": "9b9eafcbfc4d85abce9585651e321a8dbfdd186a992c7510a8ba51637255be3a"
+          }
+        ]
+      },
+      "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-named-v1-20261107T043701.684230Z.log",
+      "exit_code": 0,
+      "finish_utc": "2026-11-07T04:37:18.973645+00:00",
+      "log_sha256": "48be0feccd3ec77662c88851cd63cfdee2cde9adb85a518ee4692ba399bc9b4c",
+      "artifacts": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorFiniteEvaluation.olean",
+          "bytes": 279792,
+          "sha256": "09d66f2e949477914dab25403d57a5abb694c54cd3da166b1dbc22ed97812f89"
+        }
+      ],
+      "source_snapshot_binding": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-named-v1-20261107T043701.684230Z.source.lean",
+        "bytes": 7864,
+        "sha256": "d7c34b05cf12b8a6e166b3fc82eff4e6635fb83406a6c833164582aaf9466727"
+      },
+      "current_source_matches_receipt": true,
+      "current_log_matches_receipt": true,
+      "current_dependencies_match_receipt": true,
+      "elapsed_seconds": 17.287909,
+      "axioms": {
+        "VasiuICM.wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPAugmentationNilFunctor_map_finiteEvaluation_annihilated_addition_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": [
+        "RequestProject/Reuse/WittCharPAugmentationNilFunctorFiniteEvaluation.lean:103:2: warning: Try this: intro hproj G u"
+      ],
+      "errors": [],
+      "pretty_printer_elisions": 159,
+      "profiler_interleavings": []
+    },
+    {
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-Independent-v1-20261107T043727.806093Z.json",
+        "bytes": 3113,
+        "sha256": "79cad1d4c633bb26f25c4c252d9b6e91f0c3d6d9e14206179629285d9c1374d9"
+      },
+      "stage": "FiniteGTranslation-Independent-v1",
+      "module": null,
+      "start_utc": "2026-11-07T04:37:27.807265+00:00",
+      "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationIndependent.lean",
+      "source_sha256": "0fd8ff92615735e8a663fbfc76f11b4c608f3c24d7d9320632bb425e624b5ecb",
+      "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-Independent-v1-20261107T043727.806093Z.source.lean",
+      "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationIndependent.lean"
+      ],
+      "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+      "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+      "direct_dependencies": {
+        "RequestProject.Reuse.WittCharPAugmentationNilFunctorFiniteEvaluation": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorFiniteEvaluation.olean",
+            "bytes": 279792,
+            "sha256": "09d66f2e949477914dab25403d57a5abb694c54cd3da166b1dbc22ed97812f89"
+          }
+        ]
+      },
+      "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-Independent-v1-20261107T043727.806093Z.log",
+      "exit_code": 0,
+      "finish_utc": "2026-11-07T04:37:44.624226+00:00",
+      "log_sha256": "ae494e7ed29f569f032d7516e59bd4678fc2ae41b1b6e8c6ea3ef93f726ab75f",
+      "source_snapshot_binding": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-Independent-v1-20261107T043727.806093Z.source.lean",
+        "bytes": 7855,
+        "sha256": "0fd8ff92615735e8a663fbfc76f11b4c608f3c24d7d9320632bb425e624b5ecb"
+      },
+      "current_source_matches_receipt": true,
+      "current_log_matches_receipt": true,
+      "current_dependencies_match_receipt": true,
+      "elapsed_seconds": 16.816961,
+      "axioms": {
+        "WittCharPAugmentationNilFunctorFiniteEvaluationIndependent.independentFiniteTranslation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationIndependent.independentFiniteTranslationApply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": [
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationIndependent.lean:104:2: warning: Try this: intro hproj G u"
+      ],
+      "errors": [],
+      "pretty_printer_elisions": 159,
+      "profiler_interleavings": []
+    },
+    {
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-OriginalTypeConsumer-v1-20261107T043755.502935Z.json",
+        "bytes": 3158,
+        "sha256": "d7be524f3efbe89c92796422fe65a8c595a80fd7e1aa1394753b992f8ebd8324"
+      },
+      "stage": "FiniteGTranslation-OriginalTypeConsumer-v1",
+      "module": null,
+      "start_utc": "2026-11-07T04:37:55.504679+00:00",
+      "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean",
+      "source_sha256": "5ec04e9c67eee2b65742eb3d19a6414874df5ff843dd7e8eb966580c4dcb9b30",
+      "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-OriginalTypeConsumer-v1-20261107T043755.502935Z.source.lean",
+      "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean"
+      ],
+      "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+      "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+      "direct_dependencies": {
+        "RequestProject.Reuse.WittCharPAugmentationNilFunctorFiniteEvaluation": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorFiniteEvaluation.olean",
+            "bytes": 279792,
+            "sha256": "09d66f2e949477914dab25403d57a5abb694c54cd3da166b1dbc22ed97812f89"
+          }
+        ]
+      },
+      "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-OriginalTypeConsumer-v1-20261107T043755.502935Z.log",
+      "exit_code": 0,
+      "finish_utc": "2026-11-07T04:40:05.623135+00:00",
+      "log_sha256": "85b0682f882cef6da23f04f6a0c37d0d2b9296484883c2cd3d8ee3c7bb19de81",
+      "source_snapshot_binding": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-OriginalTypeConsumer-v1-20261107T043755.502935Z.source.lean",
+        "bytes": 27842,
+        "sha256": "5ec04e9c67eee2b65742eb3d19a6414874df5ff843dd7e8eb966580c4dcb9b30"
+      },
+      "current_source_matches_receipt": true,
+      "current_log_matches_receipt": true,
+      "current_dependencies_match_receipt": true,
+      "elapsed_seconds": 130.118456,
+      "axioms": {
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductCarrier": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductRing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductModule": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductTower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductCommuting": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeAdditionFullConstructor": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeAdditionFullConstructor_eq": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeEvaluationFullConstructor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeEvaluationFullConstructor_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeEvaluationGenerator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductMultiplication": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeProductScalar": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.exactOriginalAdditionType": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.exactOriginalTranslationType": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.exactOriginalTranslationApply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.actualEvaluationFullConstructor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.actualEvaluationChosenMapReadback": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.actualSourceObjectReadback": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.exactChosenCokernelTranslation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.finiteSourceObject": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.finiteSourceCarrier": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.finiteSourceRing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.finiteSourceModule": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.finiteSourceTower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.finiteSourceCommuting": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeSourceMk": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeEvaluationMk": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.actualChosenEvaluationMk": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": [
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean:79:0: warning: automatically included section variable(s) unused in theorem `WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeEvaluationFullConstructor_eq`:\n  [IsScalarTower A I I]\n  [SMulCommClass A I I]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [IsScalarTower A I I] [SMulCommClass A I I] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean:86:0: warning: automatically included section variable(s) unused in theorem `WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeEvaluationGenerator`:\n  [IsScalarTower A I I]\n  [SMulCommClass A I I]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [IsScalarTower A I I] [SMulCommClass A I I] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean:114:0: warning: automatically included section variable(s) unused in theorem `WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeEvaluationMk`:\n  [IsScalarTower A I I]\n  [SMulCommClass A I I]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [IsScalarTower A I I] [SMulCommClass A I I] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean:252:6: warning: unused variable `G`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean:309:6: warning: unused variable `G`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean:334:0: warning: automatically included section variable(s) unused in theorem `WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.actualChosenEvaluationMk`:\n  [IsScalarTower A I I]\n  [SMulCommClass A I I]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [IsScalarTower A I I] [SMulCommClass A I I] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+      ],
+      "errors": [],
+      "pretty_printer_elisions": 1581,
+      "profiler_interleavings": [
+        {
+          "raw_declaration_name": "WittCharPAuinterpretation of PiNotation.delabPi._boxed took 113ms\ngmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.actualEvaluationFullConstructor",
+          "normalized_declaration_name": "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.actualEvaluationFullConstructor",
+          "removed_profiler_fragment": "interpretation of PiNotation.delabPi._boxed took 113ms\n",
+          "raw_log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-OriginalTypeConsumer-v1-20261107T043755.502935Z.log"
+        }
+      ]
+    }
+  ],
+  "fixed_limits": {
+    "wall_timeout_seconds": 180,
+    "kill_after_seconds": 5,
+    "threads": 1,
+    "memory_MB": 6500,
+    "maxHeartbeats": 200000,
+    "synthInstance_maxHeartbeats": 20000,
+    "Elab_async": false,
+    "increased_in_any_attempt": false
+  },
+  "compiler": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+    "bytes": 9024,
+    "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+  },
+  "official_compiler_archive": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/downloads/lean-4.28.0-linux.tar.zst",
+    "bytes": 520948633,
+    "sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd"
+  },
+  "checker": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/run_fixed_check.py",
+    "bytes": 3546,
+    "sha256": "28576f97e8260bf8cdef81895504518b26176bf6ac2c46ec03b5bf826a83e72c"
+  },
+  "accepted_prerequisite_reviews": [
+    {
+      "review": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1911_ACTUAL_NIL_EVALUATION_TRANSLATION_REVIEW.json",
+        "bytes": 100235,
+        "sha256": "9172fc04ab3d6f3a64623059ab873c37ba3a547dc277052aeb6d26904b7f82b3"
+      },
+      "verdict": "accepted_actual_G_annihilated_addition_and_bounded_evaluation_translation_only",
+      "current_path_hash_pairs_verified": 42,
+      "source": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPAugmentationNilFunctorAnnihilatedEvaluation.lean",
+        "bytes": 13815,
+        "sha256": "6acb1c284d63cd48003fd1c4d30be3302eb7c0cb1c2073d3e122c7deea9d7519"
+      }
+    },
+    {
+      "review": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1910_ACTUAL_NIL_FUNCTOR_PRODUCT_REVIEW.json",
+        "bytes": 34828,
+        "sha256": "652062a174441659d2f7a7eb36cabf61615d75b6ddbfaa9697f7588a018f261b"
+      },
+      "verdict": "accepted_actual_augmentation_nil_functor_product_only",
+      "current_path_hash_pairs_verified": 22,
+      "source": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.lean",
+        "bytes": 11890,
+        "sha256": "b230793c7bcbfccc20965b84ac75f5a287ffa1942d6e44bc9d24a45d9f1b5904"
+      }
+    },
+    {
+      "review": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/checked-prerequisites/AnnihilatedIdealAddition-20261107/ANNIHILATED_ADDITION_PREREQUISITE_REVIEW_20261107.json",
+        "bytes": 26897,
+        "sha256": "67aaf2196b7aeca56646b3b32f8c67ff38fd38444b3bb11ea04368ae5ca0d380"
+      },
+      "verdict": "accepted_generic_prerequisite_only",
+      "current_path_hash_pairs_verified": 35,
+      "source": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/AnnihilatedIdealAddition.lean",
+        "bytes": 3548,
+        "sha256": "cb325a9fc0e8a3789844d1b89035dc79319e934224f1e60574c3608cb9e0367e"
+      }
+    },
+    {
+      "review": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/checked-prerequisites/TruncatedPolynomialAnnihilatedEvaluation-20261107/ANNIHILATED_EVALUATION_PREREQUISITE_REVIEW_20261107.json",
+        "bytes": 45134,
+        "sha256": "6c197eda62b410945a00654373f1b8b2c8d26815bcaa1e426fbb3e6648c33f94"
+      },
+      "verdict": "accepted_bounded_algebra_evaluation_prerequisite_only",
+      "current_path_hash_pairs_verified": 65,
+      "source": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialAnnihilatedEvaluation.lean",
+        "bytes": 5355,
+        "sha256": "fd607e20c05427c223df777fa2517ecf28fb5cd742982b0608e3e8fc7b99c2f6"
+      }
+    }
+  ],
+  "warnings": [
+    {
+      "stage": "FiniteGTranslation-focus-v1",
+      "text": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluation.lean:103:2: warning: Try this: intro hproj G u"
+    },
+    {
+      "stage": "FiniteGTranslation-named-v1",
+      "text": "RequestProject/Reuse/WittCharPAugmentationNilFunctorFiniteEvaluation.lean:103:2: warning: Try this: intro hproj G u"
+    },
+    {
+      "stage": "FiniteGTranslation-Independent-v1",
+      "text": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationIndependent.lean:104:2: warning: Try this: intro hproj G u"
+    },
+    {
+      "stage": "FiniteGTranslation-OriginalTypeConsumer-v1",
+      "text": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean:79:0: warning: automatically included section variable(s) unused in theorem `WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeEvaluationFullConstructor_eq`:\n  [IsScalarTower A I I]\n  [SMulCommClass A I I]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [IsScalarTower A I I] [SMulCommClass A I I] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+    },
+    {
+      "stage": "FiniteGTranslation-OriginalTypeConsumer-v1",
+      "text": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean:86:0: warning: automatically included section variable(s) unused in theorem `WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeEvaluationGenerator`:\n  [IsScalarTower A I I]\n  [SMulCommClass A I I]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [IsScalarTower A I I] [SMulCommClass A I I] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+    },
+    {
+      "stage": "FiniteGTranslation-OriginalTypeConsumer-v1",
+      "text": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean:114:0: warning: automatically included section variable(s) unused in theorem `WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.nativeEvaluationMk`:\n  [IsScalarTower A I I]\n  [SMulCommClass A I I]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [IsScalarTower A I I] [SMulCommClass A I I] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+    },
+    {
+      "stage": "FiniteGTranslation-OriginalTypeConsumer-v1",
+      "text": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean:252:6: warning: unused variable `G`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+    },
+    {
+      "stage": "FiniteGTranslation-OriginalTypeConsumer-v1",
+      "text": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean:309:6: warning: unused variable `G`\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`"
+    },
+    {
+      "stage": "FiniteGTranslation-OriginalTypeConsumer-v1",
+      "text": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean:334:0: warning: automatically included section variable(s) unused in theorem `WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.actualChosenEvaluationMk`:\n  [IsScalarTower A I I]\n  [SMulCommClass A I I]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [IsScalarTower A I I] [SMulCommClass A I I] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`"
+    }
+  ],
+  "warning_summary": "Nine warnings across the four gates: three combine-intro suggestions, four unused I scalar-instance linter warnings in the native consumer, and two unused G-let warnings. No warnings were suppressed; no errors remain.",
+  "axiom_summary": {
+    "distinct_declarations": 33,
+    "total_printed_reports_across_four_gates": 35,
+    "allowed_closure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unexpected_axioms": []
+  },
+  "log_presentation_normalizations": [
+    {
+      "raw_declaration_name": "WittCharPAuinterpretation of PiNotation.delabPi._boxed took 113ms\ngmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.actualEvaluationFullConstructor",
+      "normalized_declaration_name": "WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.actualEvaluationFullConstructor",
+      "removed_profiler_fragment": "interpretation of PiNotation.delabPi._boxed took 113ms\n",
+      "raw_log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/verification/FiniteGTranslation-OriginalTypeConsumer-v1-20261107T043755.502935Z.log"
+    }
+  ],
+  "log_presentation_note": "One original-type axiom declaration name is interrupted by an exact profiler timing fragment. The raw log is preserved byte-for-byte. Only that identified presentation fragment is removed in the parsed name; the reconstructed name is checked against the source #print axioms command. No log was edited.",
+  "failure_history": [],
+  "failure_history_status": "No compiler attempt for this finite leaf failed. All four first attempts passed. Earlier M1911 failed attempts remain in its accepted prerequisite record and are not relabeled as finite-leaf failures.",
+  "preserved_history": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/history/OriginalTypeConsumer.before-tensor-binder-uncompiled.lean",
+      "bytes": 27842,
+      "sha256": "b8302658cc0f8cce964e822b8de1401e1776ba2caa23794bd587f56d08d86fe4"
+    }
+  ],
+  "uncompiled_revision_note": "Before native-consumer compilation, independent source review detected a new ∀ x tensor binder shadowing the original tuple x in actualChosenEvaluationMk. The worker changed the tensor binder and its two uses to t while retaining outer x in evaluation. The previous source is explicitly preserved as uncompiled history, not a failed compiler attempt or accepted artifact.",
+  "original_source_only_manifest": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/nil-evaluation-translation-drafts-20261107/finite-variable-source-only/SOURCE_ONLY_FILES.json",
+    "bytes": 1080,
+    "sha256": "137603e06e833e9913083d532574de729860d70ff4e0b7b98cbc41933f054689"
+  },
+  "original_source_only_files": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/nil-evaluation-translation-drafts-20261107/finite-variable-source-only/WittCharPAugmentationNilFunctorFiniteEvaluation.lean",
+      "sha256": "77a10266dfe14e4613d0dbaf801dcf3db77cad2ffe75d4d7c23a1fdf10dec052",
+      "bytes": 7901
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/nil-evaluation-translation-drafts-20261107/finite-variable-source-only/WittCharPAugmentationNilFunctorFiniteEvaluationIndependent.lean",
+      "sha256": "ec402444ce73fee0034364642c7df230339aaa7c32349bc48f5c5faad8e9248c",
+      "bytes": 7892
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/nil-evaluation-translation-drafts-20261107/finite-variable-source-only/WittCharPAugmentationNilFunctorFiniteEvaluationOriginalTypeConsumer.lean",
+      "sha256": "9b27efeb6306b2f5727b86b28a94345767217306c2fe1689146d68313584687c",
+      "bytes": 21214
+    }
+  ],
+  "original_source_only_status": "All original source-only files match their original manifest and remain unchanged/uncompiled historical inputs. Acceptance covers only the separately checked current files above.",
+  "nonclaims": [
+    "No first-order derivative or degree-one reduction.",
+    "No compatible chosen universal values or inverse-limit element.",
+    "No coordinate-fiber bijection or representation theorem.",
+    "No global additivity of a tuple-coordinate map.",
+    "No square-zero or injectivity assumption beyond the exact annihilation condition.",
+    "No mixed-universe product result or specialization of the generic σ : Type uA endpoint to Fin r.",
+    "No broad build, global audit, freeze, upload, publication, or allocation of a new milestone by this review."
+  ],
+  "remaining_boundary": "This bounded actual-G finite translation leaf is complete. Derivative identification, compatible universal values, coordinate-fiber bijection and representation still require separate subsequent proofs and checks.",
+  "producer_terminal_summary": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/finite-variable-translation-drafts-20261107/TERMINAL_GATE_SUMMARY.json",
+    "bytes": 7282,
+    "sha256": "df8097901f29e40001d5e379f3ab3d0d50d1cff71b1b9b4a14f842a21ea259d4"
+  }
+}

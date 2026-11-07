@@ -1,0 +1,243 @@
+import took 1.6s
+elaboration took 131ms
+typeclass inference of Semiring took 137ms
+typeclass inference of Semiring took 133ms
+typeclass inference of Semiring took 135ms
+elaboration took 105ms
+typeclass inference of Semiring took 149ms
+elaboration took 179ms
+typeclass inference of Semiring took 134ms
+elaboration took 173ms
+typeclass inference of Semiring took 149ms
+typeclass inference of Semiring took 147ms
+elaboration took 119ms
+type checking took 158ms
+typeclass inference of Semiring took 139ms
+typeclass inference of Semiring took 141ms
+typeclass inference of Semiring took 136ms
+typeclass inference of Semiring took 145ms
+typeclass inference of Semiring took 134ms
+typeclass inference of DistribMulAction took 279ms
+typeclass inference of DistribMulAction took 281ms
+type checking took 116ms
+elaboration took 534ms
+typeclass inference of Semiring took 110ms
+typeclass inference of Semiring took 118ms
+typeclass inference of Semiring took 117ms
+typeclass inference of Semiring took 131ms
+typeclass inference of Semiring took 123ms
+typeclass inference of Semiring took 128ms
+typeclass inference of Semiring took 139ms
+typeclass inference of Semiring took 146ms
+typeclass inference of Semiring took 137ms
+typeclass inference of Semiring took 143ms
+elaboration took 156ms
+typeclass inference of Semiring took 139ms
+typeclass inference of Semiring took 149ms
+typeclass inference of Semiring took 150ms
+typeclass inference of Semiring took 157ms
+type checking took 137ms
+typeclass inference of Semiring took 102ms
+VasiuICM.TruncatedPolynomialNilEvaluation.augmentation_square_zero_of_mul_zero.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A),
+  (∀ (x y : VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} X), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} x y) 0) →
+    Eq.{(max u_1 u_2) + 1}
+      (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+        (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} X)))
+        2)
+      Bot.bot.{max u_1 u_2}
+'VasiuICM.TruncatedPolynomialNilEvaluation.augmentation_square_zero_of_mul_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+VasiuICM.TruncatedPolynomialNilEvaluation.firstOrderTargetBound.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A),
+  Eq.{(max u_1 u_2) + 1}
+      (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+        (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} X)))
+        2)
+      Bot.bot.{max u_1 u_2} →
+    ∀ (j : Nat),
+      Eq.{max (u_1 + 1) (u_2 + 1)}
+        (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}
+          (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}
+            (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} X)))
+          (HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} j 1) 1))
+        Bot.bot.{max u_1 u_2}
+'VasiuICM.TruncatedPolynomialNilEvaluation.firstOrderTargetBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1,
+  u_2} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (σ : Type u_2) →
+      (j : Nat) →
+        NonUnitalAlgHom.{u_1, u_1, max u_1 u_2, max u_1 u_2} (MonoidHom.id.{u_1} A)
+          (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, max u_1 u_2}
+            (VasiuICM.TruncatedPolynomialNilAlgebra.object.{u_1, u_2} A σ (HAdd.hAdd.{0, 0, 0} j 1)))
+          (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, max u_1 u_2}
+            (VasiuICM.TruncatedPolynomialNilAlgebra.object.{u_1, u_2} A σ 1))
+'VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 186ms
+VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_zero.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2),
+  Eq.{max (u_1 + 1) (u_2 + 1)} (VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ 0)
+    (NonUnitalAlgHom.id.{u_1, max u_1 u_2} A
+      (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, max u_1 u_2}
+        (VasiuICM.TruncatedPolynomialNilAlgebra.object.{u_1, u_2} A σ 1)))
+'VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 192ms
+VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_succ.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (j : Nat),
+  Eq.{max (u_1 + 1) (u_2 + 1)}
+    (VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ (HAdd.hAdd.{0, 0, 0} j 1))
+    (NonUnitalAlgHom.comp.{u_1, u_1, max u_1 u_2, max u_1 u_2, max u_1 u_2, u_1}
+      (VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j)
+      (VasiuICM.TruncatedPolynomialNilAlgebra.step.{u_1, u_2} A σ (HAdd.hAdd.{0, 0, 0} j 1)))
+'VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 198ms
+VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_mkIdeal.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (j : Nat)
+  (p : ↥(VasiuICM.TruncatedPolynomialNilAlgebra.variableIdeal.{u_1, u_2} A σ)),
+  Eq.{max (u_1 + 1) (u_2 + 1)}
+    ((VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j)
+      (VasiuICM.TruncatedPolynomialNilAlgebra.mkIdeal.{u_1, u_2} A σ (HAdd.hAdd.{0, 0, 0} j 1) p))
+    (VasiuICM.TruncatedPolynomialNilAlgebra.mkIdeal.{u_1, u_2} A σ 1 p)
+'VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_mkIdeal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 204ms
+VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_generator.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (j : Nat) (i : σ),
+  Eq.{max (u_1 + 1) (u_2 + 1)}
+    ((VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j)
+      (VasiuICM.TruncatedPolynomialNilEvaluation.generator.{u_1, u_2} A σ (HAdd.hAdd.{0, 0, 0} j 1) i))
+    (VasiuICM.TruncatedPolynomialNilEvaluation.generator.{u_1, u_2} A σ 1 i)
+'VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_generator' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 193ms
+VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_surjective.{u_1,
+  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (j : Nat),
+  Function.Surjective.{max (u_1 + 1) (u_2 + 1), max (u_1 + 1) (u_2 + 1)}
+    ⇑(VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j)
+'VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 186ms
+VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_3} A)
+  (v : σ → VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)
+  (h2 :
+    Eq.{(max u_1 u_3) + 1}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)))
+        2)
+      Bot.bot.{max u_1 u_3})
+  (j : Nat),
+  Eq.{max (max (u_1 + 1) (u_3 + 1)) (u_2 + 1)}
+    (NonUnitalAlgHom.comp.{u_1, u_1, max u_1 u_2, max u_1 u_2, u_3, u_1}
+      (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v 1 h2)
+      (VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j))
+    (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v (HAdd.hAdd.{0, 0, 0} j 1)
+      (VasiuICM.TruncatedPolynomialNilEvaluation.firstOrderTargetBound.{u_1, u_3} A X h2 j))
+'VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 211ms
+VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_apply.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_3} A)
+  (v : σ → VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)
+  (h2 :
+    Eq.{(max u_1 u_3) + 1}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)))
+        2)
+      Bot.bot.{max u_1 u_3})
+  (j : Nat)
+  (x :
+    VasiuICM.AugmentationNilAlgebra.carrier.{u_1, max u_1 u_2}
+      (VasiuICM.TruncatedPolynomialNilAlgebra.object.{u_1, u_2} A σ (HAdd.hAdd.{0, 0, 0} j 1))),
+  Eq.{u_3 + 1}
+    ((VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v (HAdd.hAdd.{0, 0, 0} j 1)
+        (VasiuICM.TruncatedPolynomialNilEvaluation.firstOrderTargetBound.{u_1, u_3} A X h2 j))
+      x)
+    ((VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v 1 h2)
+      ((VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j) x))
+'VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 209ms
+VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder_bound.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_3} A)
+  (v : σ → VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)
+  (h2 :
+    Eq.{(max u_1 u_3) + 1}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)))
+        2)
+      Bot.bot.{max u_1 u_3})
+  (j : Nat)
+  (hpow :
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}
+        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}
+          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)))
+        (HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} j 1) 1))
+      Bot.bot.{max u_1 u_3}),
+  Eq.{max (max (u_1 + 1) (u_3 + 1)) (u_2 + 1)}
+    (NonUnitalAlgHom.comp.{u_1, u_1, max u_1 u_2, max u_1 u_2, u_3, u_1}
+      (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v 1 h2)
+      (VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j))
+    (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v (HAdd.hAdd.{0, 0, 0} j 1) hpow)
+'VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 199ms
+VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_mul_zero.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_3} A)
+  (v : σ → VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)
+  (hmul :
+    ∀ (x y : VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X), Eq.{u_3 + 1} (HMul.hMul.{u_3, u_3, u_3} x y) 0)
+  (j : Nat),
+  Eq.{max (max (u_1 + 1) (u_3 + 1)) (u_2 + 1)}
+    (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v (HAdd.hAdd.{0, 0, 0} j 1)
+      (VasiuICM.TruncatedPolynomialNilEvaluation.firstOrderTargetBound.{u_1, u_3} A X
+        (VasiuICM.TruncatedPolynomialNilEvaluation.augmentation_square_zero_of_mul_zero.{u_1, u_3} A X hmul) j))
+    (NonUnitalAlgHom.comp.{u_1, u_1, max u_1 u_2, max u_1 u_2, u_3, u_1}
+      (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v 1
+        (VasiuICM.TruncatedPolynomialNilEvaluation.augmentation_square_zero_of_mul_zero.{u_1, u_3} A X hmul))
+      (VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j))
+'VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_mul_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 196ms
+'VasiuICM.TruncatedPolynomialFirstOrderEvaluationFactorConsumer.native_square_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VasiuICM.TruncatedPolynomialFirstOrderEvaluationFactorConsumer.native_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 1.71ms
+	compilation (IR) 0.337ms
+	compilation (LCNF base) 1.89ms
+	compilation (LCNF mono) 0.476ms
+	elaboration 4.73s
+	fix level params 4.45ms
+	import 1.6s
+	initialization 35.1ms
+	instantiate metavars 3.32ms
+	interpretation 399ms
+	let-to-have transformation 0.104ms
+	linting 24.1ms
+	parsing 22.1ms
+	process pre-definitions 58.8ms
+	share common exprs 13.4ms
+	tactic execution 31.5ms
+	type checking 1.69s
+	typeclass inference 23.6s

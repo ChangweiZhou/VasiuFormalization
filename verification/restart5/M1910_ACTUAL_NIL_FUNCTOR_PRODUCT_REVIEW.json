@@ -1,0 +1,532 @@
+{
+  "verdict": "accepted_actual_augmentation_nil_functor_product_only",
+  "review_utc": "2026-11-07T04:15:46.617699+00:00",
+  "module": "RequestProject.Reuse.WittCharPAugmentationNilFunctorProduct",
+  "milestone_label": "M1910",
+  "milestone_allocated_by_this_review": null,
+  "method": "Independent narrow source, native-type, constructor/field/readback, standard-axiom, current-byte receipt/log/compiler/archive/artifact/dependency review. No compiler invocation, Lean source edit, upload, freeze, donor rebuild, transfer retry, broad build, or global audit was performed by this reviewer. Only this requested focused review record was written.",
+  "source": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.lean",
+    "bytes": 11890,
+    "sha256": "b230793c7bcbfccc20965b84ac75f5a287ffa1942d6e44bc9d24a45d9f1b5904"
+  },
+  "draft_source": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/WittCharPAugmentationNilFunctorProduct.lean",
+    "bytes": 11890,
+    "sha256": "b230793c7bcbfccc20965b84ac75f5a287ffa1942d6e44bc9d24a45d9f1b5904"
+  },
+  "named_artifact": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.olean",
+    "bytes": 512136,
+    "sha256": "f1b07e2f409c004f5d1fdc58bf182fab582d865021adc80ab2e6ec6f30372926"
+  },
+  "reconstruction_status": "New reconstruction, not asserted byte-identical to the absent historical M1910 draft. The preserved 2026-11-06 receipt/log records only an import failure before elaboration.",
+  "native_signature": {
+    "independent_universes": [
+      "uA for A and both test-algebra carriers",
+      "uk for perfect residue field k",
+      "uP for P"
+    ],
+    "test_objects": "X Y : AugmentationNilAlgebra.{uA,uA} A. No mixed-universe test product or arbitrary uX claim is made.",
+    "original_base_data": [
+      "p : Nat with Fact p.Prime",
+      "A : Type uA with CommRing A and CharP A p",
+      "k : Type uk with Field k, CharP k p, PerfectRing k p",
+      "rho : A →+* k and surjectivity hρ",
+      "n : Nat and hn : (RingHom.ker rho)^n = bottom"
+    ],
+    "original_window_data": [
+      "P : Type uP with its original AddCommGroup and Module S structures, Module.Finite S P and Module.Projective S P",
+      "S is exactly wittCharPRestrictedSubring p A k rho hρ n hn",
+      "Q : Submodule S P and hIP : ker(original constant coefficient) • top ≤ Q",
+      "D : Q →ₛₗ[original restricted Frobenius] P and F : P →ₛₗ[original restricted Frobenius] P",
+      "hact is the original divided-Frobenius action identity",
+      "hD : span S (Set.range D) = top"
+    ],
+    "letI": "The original originalSubmoduleQuotientModule S P (ker original constant coefficient) Q hIP is retained before hproj.",
+    "hproj": "Module.Projective (S / ker original constant coefficient) (P / Q), using that exact original quotient-module instance.",
+    "G": "The literal wittCharPAugmentationNilFunctor.{uA,uk,uA,uP} with the above original inputs, valued in AddCommGrpCat.{max uA uP}. G is a let-bound actual functor, never a new arbitrary functor premise.",
+    "result": "G.obj (AugmentationNilAlgebra.product X Y) ≃+ G.obj X × G.obj Y",
+    "forward": "z ↦ ((G.map (productFst X Y)).hom z, (G.map (productSnd X Y)).hom z)",
+    "inverse": "q ↦ (G.map (productInl X Y)).hom q.1 + (G.map (productInr X Y)).hom q.2",
+    "additional_G_zero_exactness_product_or_bijectivity_premises": false,
+    "full_type_evidence": "The hashed source, OriginalTypeConsumer and terminal logs fix the full native Pi types and lets, explicit uA/uk/uP instantiations, actual map_zero and product_relations signatures, and native constructor bodies."
+  },
+  "semantic_findings": [
+    "The actual zero test object is the native bottom ideal of A with supplied positive nilpotence exponent exactly 1. Its Subsingleton instance follows from Ideal.mem_bot and subtype extensionality; its native operations are not replaced.",
+    "map_zero factors X→bottomIdeal A→Y using actual zero algebra maps, applies the existing actual-G subsingleton theorem, then uses functor composition and the additive map zero law. Bare functoriality is not used to infer zero-map preservation.",
+    "The four native G projection/inclusion identities follow from actual product composition identities. The two cross identities use the newly derived actual-G map_zero theorem.",
+    "For the row Y→X×Y→X, injection of productInr, surjection of productFst and the exact native range/fiber equality are proved directly. The existing wittCharPAugmentationNilFunctor_map_shortExact discharges range(G inr)=ker(G fst) from the original weak-window inputs.",
+    "The generic splitExactAddProductEquiv donor is specialized only after all four splitting identities and exactness are proved. None is introduced as an additional hypothesis.",
+    "The forward map is literally the pair of actual G projections and the inverse is literally the sum of actual G inclusions. Injectivity, surjectivity and decomposition are conclusions; no decomposition premise or replacement quotient is introduced.",
+    "Independent consumes native forward/inverse readbacks, both inverse laws, additivity, and injectivity/surjectivity of the literal coordinate map.",
+    "OriginalTypeConsumer fixes the original native type with explicit universe instantiation. It verifies rfl equality of the entire native Equiv, AddEquiv and AddMonoidHom constructors, covering toFun, invFun, left_inv, right_inv, map_add, and additive-hom zero/add fields; it separately consumes inverse and additive fields.",
+    "OriginalCokernelReadbackConsumer verifies by rfl all three original chosen-cokernel objects and all four original induced ChosenCokernelMap homomorphisms, with their original X/Y/product nilpotence witnesses.",
+    "All seven source exports and all five consumer declarations have only propext, Classical.choice and Quot.sound in the recorded dependency output. No sorry, admit, custom axiom, unsafe or native_decide appears in the reviewed candidate/consumer sources.",
+    "All four gates are terminal exit 0 at unchanged fixed limits and ran serially. Source snapshots, current sources, logs, compiler, official archive, named artifact, direct dependencies and consumer binding to that exact named artifact agree with their recorded hashes."
+  ],
+  "exports": [
+    "AugmentationNilAlgebra.bottomIdeal",
+    "AugmentationNilAlgebra.bottomIdeal_subsingleton",
+    "wittCharPAugmentationNilFunctor_map_zero",
+    "wittCharPAugmentationNilFunctor_product_relations",
+    "wittCharPAugmentationNilFunctor_productEquiv",
+    "wittCharPAugmentationNilFunctor_productEquiv_apply",
+    "wittCharPAugmentationNilFunctor_productEquiv_symm_apply"
+  ],
+  "checks": [
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/verification/M1910-actual-G-product-focus-v1-20261107T041025.528815Z.json",
+      "receipt_sha256": "b087e61df88ef6c424efa1a60e8b63365c254630ff093f31dc5dae64bd95a99f",
+      "stage": "M1910-actual-G-product-focus-v1",
+      "module": null,
+      "start_utc": "2026-11-07T04:10:25.532379+00:00",
+      "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/WittCharPAugmentationNilFunctorProduct.lean",
+      "source_sha256": "b230793c7bcbfccc20965b84ac75f5a287ffa1942d6e44bc9d24a45d9f1b5904",
+      "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/verification/M1910-actual-G-product-focus-v1-20261107T041025.528815Z.source.lean",
+      "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/WittCharPAugmentationNilFunctorProduct.lean"
+      ],
+      "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+      "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+      "direct_dependencies": {
+        "RequestProject.Reuse.AugmentationNilAlgebraProduct": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AugmentationNilAlgebraProduct.olean",
+            "bytes": 215128,
+            "sha256": "5d81dfe8d6a86909de75dc25fe1f342cc9d7693698aa818456087059f02b3554"
+          }
+        ],
+        "RequestProject.Reuse.NilpotentIdealAugmentationAlgebra": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentIdealAugmentationAlgebra.olean",
+            "bytes": 375264,
+            "sha256": "bc7886a03c5bffeb23c29d9a1078e9341bc39baca185d14fc1c9932dd52964ee"
+          }
+        ],
+        "RequestProject.Reuse.WittCharPAugmentationNilFunctorZero": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorZero.olean",
+            "bytes": 133624,
+            "sha256": "fb77ac64bed3aa07dc62cf7f51ec67aa4e34d2f46f2b9c956357b7546368dcca"
+          }
+        ],
+        "RequestProject.Reuse.WittCharPAugmentationNilFunctorExact": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorExact.olean",
+            "bytes": 177816,
+            "sha256": "a36daca9d57cdc3556b09e09b749278de0cbabf232a8864479fb2016dbf99632"
+          }
+        ],
+        "RequestProject.Reuse.SplitExactAddProduct": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SplitExactAddProduct.olean",
+            "bytes": 249416,
+            "sha256": "b6a750a225f0564104ff20de25fac70f7288341490791c271a7ff96d0ed77ab5"
+          }
+        ]
+      },
+      "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/verification/M1910-actual-G-product-focus-v1-20261107T041025.528815Z.log",
+      "exit_code": 0,
+      "finish_utc": "2026-11-07T04:10:41.784530+00:00",
+      "log_sha256": "6ee79e410d39edb596ab9f318fbcd77d8f95e7a4520707f410cf01e707a92cd2",
+      "axioms": {
+        "VasiuICM.AugmentationNilAlgebra.bottomIdeal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.bottomIdeal_subsingleton": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPAugmentationNilFunctor_map_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPAugmentationNilFunctor_product_relations": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPAugmentationNilFunctor_productEquiv": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPAugmentationNilFunctor_productEquiv_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPAugmentationNilFunctor_productEquiv_symm_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": [
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/WittCharPAugmentationNilFunctorProduct.lean:97:2: warning: Try this: intro hproj G p₁ r j i",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/WittCharPAugmentationNilFunctorProduct.lean:172:2: warning: Try this: intro hproj G z",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/WittCharPAugmentationNilFunctorProduct.lean:186:2: warning: Try this: intro hproj G z"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/verification/M1910-actual-G-product-named-v1-20261107T041120.336537Z.json",
+      "receipt_sha256": "7dd174f355f16e5b004115129159f0886157d2e820108ecd04eda4bfc450c0fa",
+      "stage": "M1910-actual-G-product-named-v1",
+      "module": "RequestProject.Reuse.WittCharPAugmentationNilFunctorProduct",
+      "start_utc": "2026-11-07T04:11:20.342768+00:00",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.lean",
+      "source_sha256": "b230793c7bcbfccc20965b84ac75f5a287ffa1942d6e44bc9d24a45d9f1b5904",
+      "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/verification/M1910-actual-G-product-named-v1-20261107T041120.336537Z.source.lean",
+      "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.olean",
+        "RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.lean"
+      ],
+      "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+      "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+      "direct_dependencies": {
+        "RequestProject.Reuse.AugmentationNilAlgebraProduct": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AugmentationNilAlgebraProduct.olean",
+            "bytes": 215128,
+            "sha256": "5d81dfe8d6a86909de75dc25fe1f342cc9d7693698aa818456087059f02b3554"
+          }
+        ],
+        "RequestProject.Reuse.NilpotentIdealAugmentationAlgebra": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentIdealAugmentationAlgebra.olean",
+            "bytes": 375264,
+            "sha256": "bc7886a03c5bffeb23c29d9a1078e9341bc39baca185d14fc1c9932dd52964ee"
+          }
+        ],
+        "RequestProject.Reuse.WittCharPAugmentationNilFunctorZero": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorZero.olean",
+            "bytes": 133624,
+            "sha256": "fb77ac64bed3aa07dc62cf7f51ec67aa4e34d2f46f2b9c956357b7546368dcca"
+          }
+        ],
+        "RequestProject.Reuse.WittCharPAugmentationNilFunctorExact": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorExact.olean",
+            "bytes": 177816,
+            "sha256": "a36daca9d57cdc3556b09e09b749278de0cbabf232a8864479fb2016dbf99632"
+          }
+        ],
+        "RequestProject.Reuse.SplitExactAddProduct": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SplitExactAddProduct.olean",
+            "bytes": 249416,
+            "sha256": "b6a750a225f0564104ff20de25fac70f7288341490791c271a7ff96d0ed77ab5"
+          }
+        ]
+      },
+      "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/verification/M1910-actual-G-product-named-v1-20261107T041120.336537Z.log",
+      "exit_code": 0,
+      "finish_utc": "2026-11-07T04:11:37.695791+00:00",
+      "log_sha256": "5f95aefe577404029ad6d422888d58852eac18256346d72d7820b85b664e1c53",
+      "artifacts": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.olean",
+          "bytes": 512136,
+          "sha256": "f1b07e2f409c004f5d1fdc58bf182fab582d865021adc80ab2e6ec6f30372926"
+        }
+      ],
+      "axioms": {
+        "VasiuICM.AugmentationNilAlgebra.bottomIdeal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.AugmentationNilAlgebra.bottomIdeal_subsingleton": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPAugmentationNilFunctor_map_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPAugmentationNilFunctor_product_relations": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPAugmentationNilFunctor_productEquiv": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPAugmentationNilFunctor_productEquiv_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.wittCharPAugmentationNilFunctor_productEquiv_symm_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": [
+        "RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.lean:97:2: warning: Try this: intro hproj G p₁ r j i",
+        "RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.lean:172:2: warning: Try this: intro hproj G z",
+        "RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.lean:186:2: warning: Try this: intro hproj G z"
+      ]
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/verification/M1910-actual-G-product-Independent-v1-20261107T041233.566523Z.json",
+      "receipt_sha256": "b317dc927baf2b4de652f7f385ef2dfd4512ad742c650ffc073d126a54a5b0e5",
+      "stage": "M1910-actual-G-product-Independent-v1",
+      "module": null,
+      "start_utc": "2026-11-07T04:12:33.568564+00:00",
+      "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/WittCharPAugmentationNilFunctorProductIndependent.lean",
+      "source_sha256": "d593548d9d4242da0c87ef0a15506c16c8d5c4f3a126eac152165e631b594230",
+      "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/verification/M1910-actual-G-product-Independent-v1-20261107T041233.566523Z.source.lean",
+      "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/WittCharPAugmentationNilFunctorProductIndependent.lean"
+      ],
+      "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+      "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+      "direct_dependencies": {
+        "RequestProject.Reuse.WittCharPAugmentationNilFunctorProduct": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.olean",
+            "bytes": 512136,
+            "sha256": "f1b07e2f409c004f5d1fdc58bf182fab582d865021adc80ab2e6ec6f30372926"
+          }
+        ]
+      },
+      "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/verification/M1910-actual-G-product-Independent-v1-20261107T041233.566523Z.log",
+      "exit_code": 0,
+      "finish_utc": "2026-11-07T04:12:39.135435+00:00",
+      "log_sha256": "a79b3e1f78c1f43d05bfd0713a5eae12770f9418a392046b3959367e2a810944",
+      "axioms": {
+        "M1910ProductConsumer.independent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "receipt": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/verification/M1910-actual-G-product-OriginalTypeConsumer-v3-20261107T041309.606258Z.json",
+      "receipt_sha256": "8f205ee3e583c05fddc07572919aa850d2024625835612de4c04929e2ea4095d",
+      "stage": "M1910-actual-G-product-OriginalTypeConsumer-v3",
+      "module": null,
+      "start_utc": "2026-11-07T04:13:09.607729+00:00",
+      "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/WittCharPAugmentationNilFunctorProductOriginalTypeConsumer.lean",
+      "source_sha256": "efe3a50fe7b262370e9512b0d39d081d5dff9fe29211dd168a75ce3684ceef82",
+      "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/verification/M1910-actual-G-product-OriginalTypeConsumer-v3-20261107T041309.606258Z.source.lean",
+      "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/WittCharPAugmentationNilFunctorProductOriginalTypeConsumer.lean"
+      ],
+      "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+      "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+      "direct_dependencies": {
+        "RequestProject.Reuse.WittCharPAugmentationNilFunctorProduct": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.olean",
+            "bytes": 512136,
+            "sha256": "f1b07e2f409c004f5d1fdc58bf182fab582d865021adc80ab2e6ec6f30372926"
+          }
+        ]
+      },
+      "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/verification/M1910-actual-G-product-OriginalTypeConsumer-v3-20261107T041309.606258Z.log",
+      "exit_code": 0,
+      "finish_utc": "2026-11-07T04:13:29.099695+00:00",
+      "log_sha256": "d2c5bb21faf1b4d0ce3edd3b377fad60bb75057a2bb23bc6b8151317150df870",
+      "axioms": {
+        "M1910ProductConsumer.originalTypeConsumer": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "M1910ProductConsumer.originalConstructorConsumer": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "M1910ProductConsumer.originalFieldConsumer": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "M1910ProductConsumer.originalCokernelReadbackConsumer": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": []
+    }
+  ],
+  "fixed_limits": {
+    "wall_seconds": 180,
+    "kill_after_seconds": 5,
+    "jobs": 1,
+    "memory_MB": 6500,
+    "maxHeartbeats": 200000,
+    "synthInstance.maxHeartbeats": 20000,
+    "Elab.async": false,
+    "profile": true
+  },
+  "warnings": "Three harmless merge-intro suggestions at source lines 97, 172 and 186 occur in both focused and named logs. Both consumer logs have no warnings. No warning was suppressed or erased.",
+  "provenance": {
+    "check_runner": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/run_fixed_check.py",
+      "bytes": 3546,
+      "sha256": "28576f97e8260bf8cdef81895504518b26176bf6ac2c46ec03b5bf826a83e72c"
+    },
+    "official_archive": {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/downloads/lean-4.28.0-linux.tar.zst",
+      "bytes": 520948633,
+      "sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd"
+    },
+    "original_dependency_closure_manifest": {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/evidence/LOCAL_MISSING_FIVE_REBUILD_20261107/FULL_297_CLOSURE_VERIFICATION.json",
+      "bytes": 716054,
+      "sha256": "5879b2290a4dbd405ea97df6076634829fb1337fe2d92f329fdd990842b256f5"
+    },
+    "original_cache_index": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/compiled-checkpoints/CACHE_INDEX_before_prerequisites_20261107.json",
+      "bytes": 18498854,
+      "sha256": "1f3301361623630eba19ccdf8be6f548907823229e0dec370b654c1b675ac6c1"
+    },
+    "current_original_source_hashes_verified": 297,
+    "current_original_artifacts_verified": 297,
+    "current_original_direct_dependency_entries_verified": 1755,
+    "unique_current_dependency_files_verified": 1142,
+    "closure_note": "These are the narrow imported Exact/Zero dependency closure, not a project-wide build or global semantic gate. This reviewer rehashed current sources against the immutable index and current artifacts/dependencies against the recorded closure manifest. Historical source/receipt/log recovery was already recorded by the restoration worker.",
+    "five_missing_dependencies": "All five prior missing dependency artifacts are now locally rebuilt byte-identical to their historical expected artifacts. No blocked transfer was retried by this reviewer.",
+    "restoration_summary": {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/evidence/LOCAL_MISSING_FIVE_REBUILD_20261107/SUMMARY.json",
+      "bytes": 2437,
+      "sha256": "0d557b18642d4b61c6cbd9612039e9ba967d3934859c37ed854fdd717e224080"
+    },
+    "generic_prerequisite_review": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1910_SPLIT_EXACT_PRODUCT_PREREQUISITE_REVIEW.json",
+      "bytes": 34126,
+      "sha256": "ee44e018ab00ed3021801917944f3b1ca950232885b73024d1e9560a6de678d6"
+    },
+    "generic_source_sha256": "27fcc85c0d4568484c0b7b33c25e90accbdda58b31f1749b519c3b00788e873a",
+    "generic_artifact": {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SplitExactAddProduct.olean",
+      "bytes": 249416,
+      "sha256": "b6a750a225f0564104ff20de25fac70f7288341490791c271a7ff96d0ed77ab5"
+    },
+    "generic_scope_note": "The generic review remains prerequisite-only. The current review newly checks its actual-G specialization with all premises discharged."
+  },
+  "preserved_history": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/history/WittCharPAugmentationNilFunctorProduct.reconstructed-v1-uncompiled.lean",
+      "bytes": 11890,
+      "sha256": "b230793c7bcbfccc20965b84ac75f5a287ffa1942d6e44bc9d24a45d9f1b5904"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/history/WittCharPAugmentationNilFunctorProductIndependent.v1-uncompiled.lean",
+      "bytes": 3444,
+      "sha256": "d593548d9d4242da0c87ef0a15506c16c8d5c4f3a126eac152165e631b594230"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/history/WittCharPAugmentationNilFunctorProductOriginalTypeConsumer.v1-uncompiled.lean",
+      "bytes": 6771,
+      "sha256": "f3a785cc1735593376b94ee96e41697c5acde4de71f0c550e94008843cee62fa"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/history/WittCharPAugmentationNilFunctorProductOriginalTypeConsumer.v2-before-helper-checks-uncompiled.lean",
+      "bytes": 8975,
+      "sha256": "4ac6dcb5cc014f98b4faf5719a08423fe3a3f31c531d550de6c72b77dc19d785"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/history/WittCharPAugmentationNilFunctorProductOriginalTypeConsumer.v2-uncompiled.lean",
+      "bytes": 8975,
+      "sha256": "4ac6dcb5cc014f98b4faf5719a08423fe3a3f31c531d550de6c72b77dc19d785"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/m1910-drafts/history/WittCharPAugmentationNilFunctorProductOriginalTypeConsumer.v3-uncompiled.lean",
+      "bytes": 9101,
+      "sha256": "efe3a50fe7b262370e9512b0d39d081d5dff9fe29211dd168a75ce3684ceef82"
+    }
+  ],
+  "historical_failure": {
+    "receipt": {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1910-product-focused-r1-20261106T152836Z.json",
+      "bytes": 815,
+      "sha256": "61b0911c7ca7673d46dbab35c4f4ed2c2cc75b01e3e400cce5e19d68380b091e"
+    },
+    "log": {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/m1910-product-focused-r1-20261106T152836Z.log",
+      "bytes": 345,
+      "sha256": "7156872fef6b7db8987bda10ded879909406e11ff55fa205f2a549091ebe1bf0"
+    },
+    "exit_code": 1,
+    "original_source": "/tmp/M1910ProductProbe.lean",
+    "original_source_sha256": "ea7c31f2dda5262e6e0b501a89e0e0109e0db4370dab9ea4e3fa4d0a752c1c9a",
+    "source_absent_from_recovered_evidence": true,
+    "error": "Missing WittCharPAugmentationNilFunctorExact.olean at import; not evidence of any old M1910 proof acceptance."
+  },
+  "candidate_compiler_failures": [],
+  "failure_status": "Each of the four current gates passed its first compiled attempt. OriginalTypeConsumer v1 and v2 are preserved uncompiled drafting revisions, not failed compiler gates. The historical failed import remains unchanged.",
+  "nonclaims": [
+    "No coordinate-fiber identity, Witt-coordinate bijection, formal-group representability, geometric representation theorem, classification result, or later milestone is accepted.",
+    "No mixed-universe extension for test algebras is claimed; this theorem explicitly uses both test carriers in uA.",
+    "No additional G-product naturality theorem or general functor additivity theorem is claimed.",
+    "This review does not itself freeze a milestone, upload files, publish, update remote branches, or certify a whole-project build."
+  ]
+}

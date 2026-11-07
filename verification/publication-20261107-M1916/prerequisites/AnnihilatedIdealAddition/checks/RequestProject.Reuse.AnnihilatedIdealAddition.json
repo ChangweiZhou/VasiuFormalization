@@ -1,0 +1,93 @@
+{
+  "module": "RequestProject.Reuse.AnnihilatedIdealAddition",
+  "start_utc": "2026-11-07T03:56:58.435125+00:00",
+  "source_sha256": "cb325a9fc0e8a3789844d1b89035dc79319e934224f1e60574c3608cb9e0367e",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AnnihilatedIdealAddition.olean",
+    "RequestProject/Reuse/AnnihilatedIdealAddition.lean"
+  ],
+  "direct_dependencies": {
+    "Mathlib.Algebra.Algebra.NonUnitalHom": [
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.ilean",
+        "bytes": 38948,
+        "sha256": "74eeaa7e5f4957d30754dd540e5e62be5fef6bbbdcd6d317ed265760820a383f"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.ilean.hash",
+        "bytes": 16,
+        "sha256": "be897c5f58ccd4e3f91a030b6d7f2af5f99097fc8d3c6c8a34813c34db731ef3"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.ir",
+        "bytes": 72032,
+        "sha256": "1cac038a6e2916e573c40e26c1c790128d607f6df4f6907ebaaad10d32f62028"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.ir.hash",
+        "bytes": 16,
+        "sha256": "1e4438ce72ecee360739cb3976e62b03ce661dc47917dacf94b50aad21a74d71"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.olean",
+        "bytes": 1031264,
+        "sha256": "8fbf2eaf7145a94df35d03d02a14ee45ac4efcb0a59fc103c75d153fc4893263"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.olean.hash",
+        "bytes": 16,
+        "sha256": "ee8f3f9f5606f18e19c6a4dc0f67c441c48487f2ace2eac93d99b2c06a67944b"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.olean.private",
+        "bytes": 620584,
+        "sha256": "e47b421785b26315e1edbf5353dde54af513818f3ce2ccd8fd2da64f9d0f90dc"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.olean.private.hash",
+        "bytes": 16,
+        "sha256": "ff41d68567ade212910d10a58e0d2deb63c4c3537e2788ffb6b7a458e12ae7d5"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.olean.server",
+        "bytes": 26456,
+        "sha256": "86f844dc360c8d67c502a37bae11b961133fbfb690cc523bf435edcb8aae7647"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.olean.server.hash",
+        "bytes": 16,
+        "sha256": "94b0e98df3930406d4ee11eb6244b4528a428674b1b36eed470457a0960b7fc7"
+      },
+      {
+        "path": ".lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.trace",
+        "bytes": 247,
+        "sha256": "34e3bf7a1277290f2da0d346941d00e4871d671f06e9ddcd78d9d3e712abf018"
+      }
+    ]
+  },
+  "runtime": "isolated5",
+  "old_runtime4_outcome": "unknown",
+  "exit_code": 0,
+  "finish_utc": "2026-11-07T03:57:00.775368+00:00",
+  "log_sha256": "2c77ecb86405337e535ebb1d968cdaa7bea09e787f112dc7a9b59433b37aa8bb",
+  "artifacts": [
+    {
+      "path": ".lake/build/lib/lean/RequestProject/Reuse/AnnihilatedIdealAddition.olean",
+      "bytes": 223200,
+      "sha256": "e1791eed6b75c181db3a2e757e5932384d7283dd7f111a1ca69068dcbc9d8468"
+    }
+  ]
+}

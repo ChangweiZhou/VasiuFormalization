@@ -1,0 +1,70 @@
+{
+  "stage": "SquareZeroAlgebra-focus-v1",
+  "module": null,
+  "start_utc": "2026-11-07T04:59:26.974796+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/square-zero-test-tangent-bridge-source-20261107/AugmentationNilAlgebraSquareZeroBridge.lean",
+  "source_sha256": "7772655724833d017df585f36b235d058e2a2365b0f91e4c515df7515f0dac2f",
+  "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/square-zero-test-tangent-bridge-source-20261107/verification/SquareZeroAlgebra-focus-v1-20261107T045926.971626Z.source.lean",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/square-zero-test-tangent-bridge-source-20261107/AugmentationNilAlgebraSquareZeroBridge.lean"
+  ],
+  "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+  "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+  "direct_dependencies": {
+    "RequestProject.Reuse.SquareZeroModuleNilEmbedding": [
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/SquareZeroModuleNilEmbedding.olean",
+        "bytes": 127032,
+        "sha256": "9cd284238d31b8ac57924d08e55eec555456cf4274d0b79af5b6aa5e835c1974"
+      }
+    ],
+    "Mathlib.Algebra.Category.Grp.Basic": [
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.olean",
+        "bytes": 783256,
+        "sha256": "3c9d6d769dc3d40874faa6f9689f80dcc4b1f328bcf16312496072e818558d9d"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.olean.hash",
+        "bytes": 16,
+        "sha256": "177f2fe835198fd8d4f13eaf88b11103d4b078e9f5ef0b35b4910aac3a96e256"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.olean.private",
+        "bytes": 584304,
+        "sha256": "10f7492b35f63c42fa9cf5c8bc96378c031cd66f584b1ee8cc21e5400340ed53"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.olean.private.hash",
+        "bytes": 16,
+        "sha256": "1cf6603fc08c572c2ad92267d540b2fa5c28618d694bd2d7d26e553b7551c49a"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.olean.server",
+        "bytes": 55264,
+        "sha256": "027e0a94451ffe866d03d2c35a8dfbb3a9437dd73dd77a4b543ecd3d47bb5f6c"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Category/Grp/Basic.olean.server.hash",
+        "bytes": 16,
+        "sha256": "d4cfcd19fd0df905b74481df12c9e234f729a8c02b315bab7d0da73ffc8a3f94"
+      }
+    ]
+  },
+  "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/square-zero-test-tangent-bridge-source-20261107/verification/SquareZeroAlgebra-focus-v1-20261107T045926.971626Z.log",
+  "exit_code": 0,
+  "finish_utc": "2026-11-07T04:59:29.883030+00:00",
+  "log_sha256": "7d6dd2968739bf2b4ba1dc53d8ced0d2754c2ae81acebf66c3a5a32acf44c4fa"
+}

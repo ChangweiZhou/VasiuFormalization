@@ -1,0 +1,22 @@
+import took 1.49s
+typeclass inference of Semiring took 158ms
+typeclass inference of Semiring took 140ms
+typeclass inference of Semiring took 127ms
+tactic execution of Lean.Parser.Tactic.rewriteSeq took 102ms
+typeclass inference of Semiring took 171ms
+cumulative profiling times:
+	attribute application 0.186ms
+	elaboration 525ms
+	fix level params 2.12ms
+	import 1.49s
+	initialization 32.9ms
+	instantiate metavars 0.539ms
+	interpretation 219ms
+	let-to-have transformation 6.61ms
+	linting 11.1ms
+	parsing 6.53ms
+	process pre-definitions 3.85ms
+	share common exprs 5.85ms
+	tactic execution 373ms
+	type checking 562ms
+	typeclass inference 4.45s

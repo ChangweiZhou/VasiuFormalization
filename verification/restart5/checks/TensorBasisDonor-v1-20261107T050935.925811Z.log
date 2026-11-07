@@ -1,0 +1,118 @@
+import took 1.39s
+elaboration took 228ms
+tactic execution of Lean.Parser.Tactic.exact took 236ms
+tactic execution of Lean.Parser.Tactic.exact took 702ms
+tactic execution of Lean.Parser.Tactic.exact took 190ms
+@TensorProduct.equivFinsuppOfBasisRight.{u_1, u_2, u_3,
+    u_4} : {R : Type u_1} →
+  {M : Type u_2} →
+    {N : Type u_3} →
+      {κ : Type u_4} →
+        [inst : CommSemiring.{u_1} R] →
+          [inst_1 : AddCommMonoid.{u_2} M] →
+            [inst_2 : Module.{u_1, u_2} R M] →
+              [inst_3 : AddCommMonoid.{u_3} N] →
+                [inst_4 : Module.{u_1, u_3} R N] →
+                  [DecidableEq.{u_4 + 1} κ] →
+                    Module.Basis.{u_4, u_1, u_3} κ R N →
+                      LinearEquiv.{u_1, u_1, max u_3 u_2, max u_2 u_4} (RingHom.id.{u_1} R)
+                        (TensorProduct.{u_1, u_2, u_3} R M N) (Finsupp.{u_4, u_2} κ M)
+def TensorProduct.equivFinsuppOfBasisRight.{u_1, u_3, u_4, u_6} : {R : Type u_1} →
+  {M : Type u_3} →
+    {N : Type u_4} →
+      {κ : Type u_6} →
+        [inst : CommSemiring.{u_1} R] →
+          [inst_1 : AddCommMonoid.{u_3} M] →
+            [inst_2 : Module.{u_1, u_3} R M] →
+              [inst_3 : AddCommMonoid.{u_4} N] →
+                [inst_4 : Module.{u_1, u_4} R N] →
+                  [DecidableEq.{u_6 + 1} κ] →
+                    Module.Basis.{u_6, u_1, u_4} κ R N →
+                      LinearEquiv.{u_1, u_1, max u_4 u_3, max u_3 u_6} (RingHom.id.{u_1} R)
+                        (TensorProduct.{u_1, u_3, u_4} R M N) (Finsupp.{u_6, u_3} κ M) :=
+fun {R} {M} {N} {κ} [CommSemiring.{u_1} R] [AddCommMonoid.{u_3} M] [Module.{u_1, u_3} R M] [AddCommMonoid.{u_4} N]
+    [Module.{u_1, u_4} R N] [DecidableEq.{u_6 + 1} κ] 𝒞 =>
+  LinearEquiv.trans.{u_1, u_1, u_1, max u_3 u_4, max u_3 u_1 u_6, max u_3 u_6}
+    (LinearEquiv.lTensor.{u_1, u_3, u_4, max u_1 u_6} M (Module.Basis.repr.{u_6, u_1, u_4} 𝒞))
+    (TensorProduct.finsuppScalarRight.{u_1, u_1, u_3, u_6} R R M κ)
+'TensorProduct.equivFinsuppOfBasisRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 134ms
+@TensorProduct.equivFinsuppOfBasisRight_symm_apply.{u_1, u_2, u_3,
+    u_4} : ∀ {R : Type u_1} {M : Type u_2} {N : Type u_3} {κ : Type u_4} [inst : CommSemiring.{u_1} R]
+  [inst_1 : AddCommMonoid.{u_2} M] [inst_2 : Module.{u_1, u_2} R M] [inst_3 : AddCommMonoid.{u_3} N]
+  [inst_4 : Module.{u_1, u_3} R N] [inst_5 : DecidableEq.{u_4 + 1} κ] (𝒞 : Module.Basis.{u_4, u_1, u_3} κ R N)
+  (b : Finsupp.{u_4, u_2} κ M),
+  Eq.{max (u_2 + 1) (u_3 + 1)}
+    ((LinearEquiv.symm.{u_1, u_1, max u_3 u_2, max u_4 u_2}
+        (TensorProduct.equivFinsuppOfBasisRight.{u_1, u_2, u_3, u_4} 𝒞))
+      b)
+    (Finsupp.sum.{u_4, u_2, max u_3 u_2} b fun i m => TensorProduct.tmul.{u_1, u_2, u_3} R m (𝒞 i))
+@TensorProduct.equivFinsuppOfBasisRight_apply.{u_1, u_2, u_3,
+    u_4} : ∀ {R : Type u_1} {M : Type u_2} {N : Type u_3} {κ : Type u_4} [inst : CommSemiring.{u_1} R]
+  [inst_1 : AddCommMonoid.{u_2} M] [inst_2 : Module.{u_1, u_2} R M] [inst_3 : AddCommMonoid.{u_3} N]
+  [inst_4 : Module.{u_1, u_3} R N] [inst_5 : DecidableEq.{u_4 + 1} κ] (𝒞 : Module.Basis.{u_4, u_1, u_3} κ R N)
+  (x : TensorProduct.{u_1, u_2, u_3} R M N) (i : κ),
+  Eq.{u_2 + 1} (((TensorProduct.equivFinsuppOfBasisRight.{u_1, u_2, u_3, u_4} 𝒞) x) i)
+    ((TensorProduct.rid.{u_1, u_2} R M)
+      ((LinearMap.lTensor.{u_1, u_2, u_3, u_1} M (Module.Basis.coord.{u_4, u_1, u_3} 𝒞 i)) x))
+@TensorProduct.equivFinsuppOfBasisRight_apply_tmul_apply.{u_1, u_2, u_3,
+    u_4} : ∀ {R : Type u_1} {M : Type u_2} {N : Type u_3} {κ : Type u_4} [inst : CommSemiring.{u_1} R]
+  [inst_1 : AddCommMonoid.{u_2} M] [inst_2 : Module.{u_1, u_2} R M] [inst_3 : AddCommMonoid.{u_3} N]
+  [inst_4 : Module.{u_1, u_3} R N] [inst_5 : DecidableEq.{u_4 + 1} κ] (𝒞 : Module.Basis.{u_4, u_1, u_3} κ R N) (m : M)
+  (n : N) (i : κ),
+  Eq.{u_2 + 1}
+    (((TensorProduct.equivFinsuppOfBasisRight.{u_1, u_2, u_3, u_4} 𝒞) (TensorProduct.tmul.{u_1, u_2, u_3} R m n)) i)
+    (HSMul.hSMul.{u_1, u_2, u_2} (((Module.Basis.repr.{u_4, u_1, u_3} 𝒞) n) i) m)
+Finsupp.linearEquivFunOnFinite.{u_1, u_2,
+  u_3} : (R : Type u_1) →
+  (M : Type u_2) →
+    (α : Type u_3) →
+      [Finite.{u_3 + 1} α] →
+        [inst : AddCommMonoid.{u_2} M] →
+          [inst_1 : Semiring.{u_1} R] →
+            [inst_2 : Module.{u_1, u_2} R M] →
+              LinearEquiv.{u_1, u_1, max u_2 u_3, max u_2 u_3} (RingHom.id.{u_1} R) (Finsupp.{u_3, u_2} α M) (α → M)
+def Finsupp.linearEquivFunOnFinite.{u_9, u_11, u_12} : (R : Type u_9) →
+  (M : Type u_11) →
+    (α : Type u_12) →
+      [Finite.{u_12 + 1} α] →
+        [inst : AddCommMonoid.{u_11} M] →
+          [inst_1 : Semiring.{u_9} R] →
+            [inst_2 : Module.{u_9, u_11} R M] →
+              LinearEquiv.{u_9, u_9, max u_11 u_12, max u_11 u_12} (RingHom.id.{u_9} R) (Finsupp.{u_12, u_11} α M)
+                (α → M) :=
+fun R M α [Finite.{u_12 + 1} α] [AddCommMonoid.{u_11} M] [Semiring.{u_9} R] [Module.{u_9, u_11} R M] =>
+  let __src := Finsupp.equivFunOnFinite.{u_12, u_11};
+  LinearEquiv.mk.{u_9, u_9, max u_11 u_12, max u_11 u_12}
+    (LinearMap.mk.{u_9, u_9, max u_11 u_12, max u_11 u_12}
+      (AddHom.mk.{max u_11 u_12, max u_11 u_12} DFunLike.coe.{max (u_11 + 1) (u_12 + 1), u_12 + 1, u_11 + 1}
+        (Finsupp.linearEquivFunOnFinite._proof_1.{u_12, u_11} M α))
+      (Finsupp.linearEquivFunOnFinite._proof_2.{u_12, u_11, u_9} R M α))
+    (Equiv.invFun.{max (u_11 + 1) (u_12 + 1), max (u_12 + 1) (u_11 + 1)} __src)
+    (Finsupp.linearEquivFunOnFinite._proof_3.{u_11, u_12} M α)
+    (Finsupp.linearEquivFunOnFinite._proof_4.{u_11, u_12} M α)
+'Finsupp.linearEquivFunOnFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Finsupp.sum_fintype.{u_1, u_2,
+    u_3} : ∀ {α : Type u_1} {M : Type u_2} {N : Type u_3} [inst : Zero.{u_2} M] [inst_1 : AddCommMonoid.{u_3} N]
+  [inst_2 : Fintype.{u_1} α] (f : Finsupp.{u_1, u_2} α M) (g : α → M → N),
+  (∀ (i : α), Eq.{u_3 + 1} (g i 0) 0) → Eq.{u_3 + 1} (Finsupp.sum.{u_1, u_2, u_3} f g) (∑ i, g i (f i))
+cumulative profiling times:
+	attribute application 0.0872ms
+	compilation (IR) 3ms
+	compilation (LCNF base) 7.04ms
+	compilation (LCNF mono) 1.44ms
+	congr simp thm 1.36ms
+	elaboration 516ms
+	fix level params 0.977ms
+	import 1.39s
+	initialization 30.6ms
+	instantiate metavars 0.453ms
+	interpretation 200ms
+	linting 6.61ms
+	parsing 4.96ms
+	process pre-definitions 9.37ms
+	share common exprs 2.48ms
+	simp 8.77ms
+	tactic execution 1.27s
+	type checking 84ms
+	typeclass inference 466ms

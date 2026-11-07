@@ -1,0 +1,13 @@
+{
+  "explicit_parent_acceptance": true,
+  "milestone": 1915,
+  "modules": {
+    "RequestProject.Reuse.AugmentationNilAlgebraSquareZeroBridge": "7772655724833d017df585f36b235d058e2a2365b0f91e4c515df7515f0dac2f",
+    "RequestProject.Reuse.WittCharPRestrictedWindowSquareZeroTangentBridge": "102936c2a7811331ecff67d66e916826bdf3a343ab7713aec9da768f95f21eca"
+  },
+  "review_path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1915_ACTUAL_SQUARE_ZERO_TEST_TANGENT_BRIDGE_REVIEW.json",
+  "review_sha256": "2330c6c2c64f5fdcc5a6ccffd41277c6165c91fb5eea5776b3854251896237de",
+  "private_only": true,
+  "github_writes_authorized": false,
+  "parent_message_verbatim": "Explicit M1915 acceptance/freeze authorization. Final report R/purity-source-plan/M1915_ACTUAL_SQUARE_ZERO_TEST_TANGENT_BRIDGE_REVIEW.json SHA256 2330c6c2c64f5fdcc5a6ccffd41277c6165c91fb5eea5776b3854251896237de. All nine final gates/current chains accepted, 16 exports and 23 native obligations; scope native square-zero test/tangent AddEquiv, existing-alpha tensor AddEquiv and evaluation seam. No combined derivative/bijection/representation. Freeze milestone1915, preserve pending report/failure/warning history, update numbered status and save private source1100/cache801 with full round-trip checks. Published M1909 unchanged. M1916 compiling unaccepted."
+}

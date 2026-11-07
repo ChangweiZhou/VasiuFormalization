@@ -1,0 +1,127 @@
+{
+  "status": "Checked M1910\u2013M1916 only. No unfinished proof sources.",
+  "records": [
+    {
+      "source": "RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.lean",
+      "accepted_sha256": "b230793c7bcbfccc20965b84ac75f5a287ffa1942d6e44bc9d24a45d9f1b5904",
+      "terminal_named_checks": [
+        {
+          "receipt": "verification/restart5/checks/M1910-actual-G-product-named-v1-20261107T041120.336537Z.json",
+          "exit_code": 0,
+          "source_sha256": "b230793c7bcbfccc20965b84ac75f5a287ffa1942d6e44bc9d24a45d9f1b5904",
+          "log_sha256": "5f95aefe577404029ad6d422888d58852eac18256346d72d7820b85b664e1c53"
+        }
+      ],
+      "status": "Completed accepted source; original drafting comment is historical, not current proof status."
+    },
+    {
+      "source": "RequestProject/Reuse/TruncatedPolynomialFirstOrderEvaluationFactor.lean",
+      "accepted_sha256": "14dbfe33e28ed9741dea3561fcc01604da83a33801215ac19b1bd5035b7c7ad5",
+      "terminal_named_checks": [
+        {
+          "receipt": "verification/restart5/checks/FirstOrderFactor-named-v1-20261107T043021.908499Z.json",
+          "exit_code": 0,
+          "source_sha256": "14dbfe33e28ed9741dea3561fcc01604da83a33801215ac19b1bd5035b7c7ad5",
+          "log_sha256": "16bd3aaed9a8b8b5cf4897b6082584cf321712006f95e715ffc078df3f076d37"
+        }
+      ],
+      "status": "Completed accepted source; original drafting comment is historical, not current proof status."
+    },
+    {
+      "source": "RequestProject/Reuse/WittCharPRestrictedWindowFirstOrderDerivative.lean",
+      "accepted_sha256": "0b7c7798dd275b2447fb7bfadf0570ee794f796b2cce65c47c1efb7917ce65ff",
+      "terminal_named_checks": [
+        {
+          "receipt": "verification/restart5/checks/FirstOrderDerivative-named-v1-20261107T045058.620184Z.json",
+          "exit_code": 0,
+          "source_sha256": "0b7c7798dd275b2447fb7bfadf0570ee794f796b2cce65c47c1efb7917ce65ff",
+          "log_sha256": "e2173b501eef06c08e590b2e7f5b49479b6e891a33ab718ff19dc31ea67f7b56"
+        }
+      ],
+      "status": "Completed accepted source; original drafting comment is historical, not current proof status."
+    },
+    {
+      "source": "RequestProject/Reuse/AugmentationNilAlgebraSquareZeroBridge.lean",
+      "accepted_sha256": "7772655724833d017df585f36b235d058e2a2365b0f91e4c515df7515f0dac2f",
+      "terminal_named_checks": [
+        {
+          "receipt": "verification/restart5/checks/SquareZeroAlgebra-named-v1-20261107T045943.473205Z.json",
+          "exit_code": 0,
+          "source_sha256": "7772655724833d017df585f36b235d058e2a2365b0f91e4c515df7515f0dac2f",
+          "log_sha256": "295996caeda791d6e7439405921e001243ab33d3c2a5023ace61b17e41b5dbf9"
+        }
+      ],
+      "status": "Completed accepted source; original drafting comment is historical, not current proof status."
+    },
+    {
+      "source": "RequestProject/Reuse/WittCharPRestrictedWindowSquareZeroTangentBridge.lean",
+      "accepted_sha256": "102936c2a7811331ecff67d66e916826bdf3a343ab7713aec9da768f95f21eca",
+      "terminal_named_checks": [
+        {
+          "receipt": "verification/restart5/checks/SquareZeroTangent-named-v1-20261107T050127.412822Z.json",
+          "exit_code": 0,
+          "source_sha256": "102936c2a7811331ecff67d66e916826bdf3a343ab7713aec9da768f95f21eca",
+          "log_sha256": "e56808ecbae48ab444de6a4d21d28bba3fe5967416fdb3181f5f86c4850fde7a"
+        }
+      ],
+      "status": "Completed accepted source; original drafting comment is historical, not current proof status."
+    },
+    {
+      "source": "RequestProject/Reuse/WittCharPRestrictedWindowFirstOrderCoordinateBijective.lean",
+      "accepted_sha256": "ffd3720fb70b621d5ad53d21c43751e540b06f8e6ba294058e39677ecf1ecd50",
+      "terminal_named_checks": [
+        {
+          "receipt": "verification/restart5/checks/FirstOrderCoordinate-named-v1-20261107T052105.679688Z.json",
+          "exit_code": 0,
+          "source_sha256": "ffd3720fb70b621d5ad53d21c43751e540b06f8e6ba294058e39677ecf1ecd50",
+          "log_sha256": "f5a82028ff1f544ba8aec019228eac92537fa68f7981cfedb7976698ee830fc0"
+        }
+      ],
+      "status": "Completed accepted source; original drafting comment is historical, not current proof status."
+    }
+  ],
+  "independent_reviews": [
+    {
+      "milestone": 1910,
+      "review": "M1910_ACTUAL_NIL_FUNCTOR_PRODUCT_REVIEW.json",
+      "verdict": "accepted_actual_augmentation_nil_functor_product_only",
+      "sha256": "652062a174441659d2f7a7eb36cabf61615d75b6ddbfaa9697f7588a018f261b"
+    },
+    {
+      "milestone": 1911,
+      "review": "M1911_ACTUAL_NIL_EVALUATION_TRANSLATION_REVIEW.json",
+      "verdict": "accepted_actual_G_annihilated_addition_and_bounded_evaluation_translation_only",
+      "sha256": "9172fc04ab3d6f3a64623059ab873c37ba3a547dc277052aeb6d26904b7f82b3"
+    },
+    {
+      "milestone": 1912,
+      "review": "M1912_ACTUAL_FIRST_ORDER_EVALUATION_FACTOR_REVIEW.json",
+      "verdict": "accepted_actual_first_order_evaluation_factor_only",
+      "sha256": "800d00024bd2f5c85ff47637675b21d2fb5316c10a525b2faeaf4f6694cbc46d"
+    },
+    {
+      "milestone": 1913,
+      "review": "M1913_ACTUAL_FINITE_NIL_EVALUATION_TRANSLATION_REVIEW.json",
+      "verdict": "accepted_actual_finite_G_bounded_evaluation_translation_only",
+      "sha256": "ba526b77a0c050e16a98e5f034d9c1e56c1b5557cae508024620ddb3d9be8bf3"
+    },
+    {
+      "milestone": 1914,
+      "review": "M1914_ACTUAL_FIRST_ORDER_TANGENT_DERIVATIVE_REVIEW.json",
+      "verdict": "accepted_actual_first_order_tangent_derivative_only",
+      "sha256": "9c8b7e2e30ca924590ee2204513769c36c7d79c33bc02fcc2632133b18fa59c7"
+    },
+    {
+      "milestone": 1915,
+      "review": "M1915_ACTUAL_SQUARE_ZERO_TEST_TANGENT_BRIDGE_REVIEW.json",
+      "verdict": "accepted_actual_square_zero_test_tangent_bridge_only",
+      "sha256": "2330c6c2c64f5fdcc5a6ccffd41277c6165c91fb5eea5776b3854251896237de"
+    },
+    {
+      "milestone": 1916,
+      "review": "M1916_ACTUAL_FIRST_ORDER_COORDINATE_BIJECTION_REVIEW.json",
+      "verdict": "accepted_actual_first_order_coordinate_bijection_for_supplied_basis_only",
+      "sha256": "dd2a7a93b80091aa39380a83e58d11d088aa3b46cb73021d851b256984c43dc8"
+    }
+  ]
+}

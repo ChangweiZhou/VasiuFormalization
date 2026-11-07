@@ -1,0 +1,45 @@
+{
+  "stage": "ActualGTranslation-focus-v2",
+  "module": null,
+  "start_utc": "2026-11-07T04:17:27.186439+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/nil-evaluation-translation-drafts-20261107/WittCharPAugmentationNilFunctorAnnihilatedEvaluation.lean",
+  "source_sha256": "6acb1c284d63cd48003fd1c4d30be3302eb7c0cb1c2073d3e122c7deea9d7519",
+  "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/nil-evaluation-translation-drafts-20261107/verification/ActualGTranslation-focus-v2-20261107T041727.183870Z.source.lean",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/nil-evaluation-translation-drafts-20261107/WittCharPAugmentationNilFunctorAnnihilatedEvaluation.lean"
+  ],
+  "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+  "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPAugmentationNilFunctorProduct": [
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.olean",
+        "bytes": 512136,
+        "sha256": "f1b07e2f409c004f5d1fdc58bf182fab582d865021adc80ab2e6ec6f30372926"
+      }
+    ],
+    "RequestProject.Reuse.TruncatedPolynomialAnnihilatedEvaluation": [
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialAnnihilatedEvaluation.olean",
+        "bytes": 258344,
+        "sha256": "f1d1855a0241faac9407519fc481dd28f35eb8a2170bebdd26301435231a8118"
+      }
+    ]
+  },
+  "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/nil-evaluation-translation-drafts-20261107/verification/ActualGTranslation-focus-v2-20261107T041727.183870Z.log",
+  "exit_code": 0,
+  "finish_utc": "2026-11-07T04:17:46.253029+00:00",
+  "log_sha256": "d55de20d5d5108709f5ae37534323c50c7f9db828e14b2f0597281772dd001cd"
+}

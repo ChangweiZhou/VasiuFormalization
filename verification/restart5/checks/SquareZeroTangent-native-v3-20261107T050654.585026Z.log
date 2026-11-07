@@ -1,0 +1,473 @@
+import took 2.03s
+typeclass inference of AddCommGroup took 131ms
+typeclass inference of Add took 440ms
+type checking took 157ms
+elaboration took 104ms
+typeclass inference of AddZeroClass took 407ms
+typeclass inference of AddCommGroup took 126ms
+typeclass inference of AddZeroClass took 384ms
+type checking took 298ms
+elaboration took 540ms
+typeclass inference of AddCommGroup took 123ms
+typeclass inference of Add took 423ms
+typeclass inference of AddZeroClass took 315ms
+typeclass inference of AddZeroClass took 384ms
+type checking took 310ms
+elaboration took 554ms
+typeclass inference of AddZeroClass took 397ms
+typeclass inference of AddCommGroup took 111ms
+typeclass inference of AddZeroClass took 353ms
+type checking took 268ms
+elaboration took 637ms
+typeclass inference of AddCommMonoid took 394ms
+typeclass inference of Add took 280ms
+type checking took 157ms
+elaboration took 202ms
+typeclass inference of CoeFun took 395ms
+typeclass inference of CoeFun took 626ms
+type checking took 324ms
+elaboration took 468ms
+elaboration took 113ms
+typeclass inference of AddZeroClass took 397ms
+typeclass inference of AddCommGroup took 119ms
+typeclass inference of AddZeroClass took 384ms
+type checking took 282ms
+elaboration took 797ms
+typeclass inference of AddCommGroup took 125ms
+typeclass inference of Add took 456ms
+typeclass inference of AddZeroClass took 354ms
+typeclass inference of AddZeroClass took 360ms
+tactic execution of Lean.Parser.Tactic.exact took 1.9s
+type checking took 584ms
+elaboration took 954ms
+typeclass inference of AddCommGroup took 124ms
+typeclass inference of Add took 476ms
+typeclass inference of Add took 380ms
+typeclass inference of AddCommMonoid took 390ms
+typeclass inference of Add took 359ms
+typeclass inference of Add took 354ms
+typeclass inference of AddCommMonoid took 340ms
+tactic execution of Lean.Parser.Tactic.exact took 473ms
+type checking took 1.07s
+elaboration took 477ms
+typeclass inference of AddCommGroup took 132ms
+typeclass inference of AddCommMonoid took 501ms
+typeclass inference of AddCommMonoid took 426ms
+type checking took 550ms
+elaboration took 398ms
+typeclass inference of CoeFun took 477ms
+typeclass inference of AddZeroClass took 405ms
+typeclass inference of AddCommMonoid took 422ms
+typeclass inference of HSMul took 424ms
+tactic execution of Lean.Parser.Tactic.exact took 707ms
+type checking took 274ms
+elaboration took 308ms
+typeclass inference of CoeFun took 410ms
+typeclass inference of AddZeroClass took 429ms
+typeclass inference of AddCommMonoid took 432ms
+typeclass inference of HSMul took 434ms
+tactic execution of Lean.Parser.Tactic.exact took 101ms
+type checking took 336ms
+elaboration took 263ms
+typeclass inference of AddCommGroup took 101ms
+typeclass inference of AddCommMonoid took 506ms
+typeclass inference of AddCommGroup took 137ms
+typeclass inference of AddCommMonoid took 467ms
+typeclass inference of AddCommMonoid took 332ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 145ms
+type checking took 612ms
+elaboration took 591ms
+typeclass inference of AddCommMonoid took 436ms
+typeclass inference of AddCommGroup took 119ms
+typeclass inference of AddCommMonoid took 383ms
+typeclass inference of AddCommMonoid took 303ms
+typeclass inference of Module took 295ms
+typeclass inference of Add took 366ms
+typeclass inference of Add took 298ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 1.13s
+type checking took 756ms
+elaboration took 480ms
+VasiuICM.SquareZeroTangentNativeBoundary.native_functor_object_carrier.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (W :
+    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A),
+  Eq.{max (u_1 + 2) (u_3 + 2)}
+    (↑(CategoryTheory.Functor.obj.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)}
+        (CategoryTheory.Functor.obj.{u_3, max (u_1 + 1) u_3, max u_1 (u_3 + 1), max (u_1 + 1) (u_3 + 1)}
+          (VasiuICM.wittCharPRestrictedWindowNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn) W)
+        X))
+    (VasiuICM.wittCharPUnitizationChosenCokernel.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+      (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X) (VasiuICM.AugmentationNilAlgebra.nilpotent.{u_1, u_1} X)
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W))
+'VasiuICM.SquareZeroTangentNativeBoundary.native_functor_object_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.21s
+VasiuICM.SquareZeroTangentNativeBoundary.native_chosen_cokernel_body.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (W :
+    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A),
+  Eq.{max (u_1 + 2) (u_3 + 2)}
+    (VasiuICM.wittCharPUnitizationChosenCokernel.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+      (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X) (VasiuICM.AugmentationNilAlgebra.nilpotent.{u_1, u_1} X)
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W))
+    (VasiuICM.wittCharPUnitizationRelativeCokernel.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+      (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)
+      (Classical.choose.{1} (VasiuICM.AugmentationNilAlgebra.nilpotent.{u_1, u_1} X))
+      (Classical.choose_spec.{1} (VasiuICM.AugmentationNilAlgebra.nilpotent.{u_1, u_1} X))
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W))
+'VasiuICM.SquareZeroTangentNativeBoundary.native_chosen_cokernel_body' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.12s
+VasiuICM.SquareZeroTangentNativeBoundary.tangent_functor_object_carrier.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (W :
+    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A),
+  Eq.{max (u_1 + 2) (u_3 + 2)}
+    (↑(CategoryTheory.Functor.obj.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)}
+        (CategoryTheory.Functor.obj.{u_3, max (u_1 + 1) u_3, max u_1 (u_3 + 1), max (u_1 + 1) (u_3 + 1)}
+          (VasiuICM.wittCharPRestrictedWindowNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn) W)
+        (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X))))
+    (VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)
+      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W))
+'VasiuICM.SquareZeroTangentNativeBoundary.tangent_functor_object_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.24s
+VasiuICM.SquareZeroTangentNativeBoundary.forward_chosen_cokernel_map.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (W :
+    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+  (hmul :
+    ∀ (x y : VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X), Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} x y) 0),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    (AddEquiv.toAddMonoidHom.{max u_1 u_3, max u_1 u_3}
+      (VasiuICM.wittCharPRestrictedWindowSquareZeroTangentEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn W X hmul))
+    (VasiuICM.wittCharPUnitizationChosenCokernelMap.{u_1, u_2, u_1, u_1, u_3} p A k ρ hρ n hn
+      (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X) (VasiuICM.AugmentationNilAlgebra.nilpotent.{u_1, u_1} X)
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W)
+      (VasiuSquareZeroModule.Carrier.{u_1} (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X))
+      (VasiuICM.AugmentationNilAlgebra.nilpotent.{u_1, u_1}
+        (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)))
+      (VasiuICM.AugmentationNilAlgebra.toSquareZero.{u_1} A X hmul)
+      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W))
+'VasiuICM.SquareZeroTangentNativeBoundary.forward_chosen_cokernel_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.21s
+VasiuICM.SquareZeroTangentNativeBoundary.reverse_chosen_cokernel_map.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (W :
+    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+  (hmul :
+    ∀ (x y : VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X), Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} x y) 0),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    (AddEquiv.toAddMonoidHom.{max u_1 u_3, max u_1 u_3}
+      (AddEquiv.symm.{max u_1 u_3, max u_1 u_3}
+        (VasiuICM.wittCharPRestrictedWindowSquareZeroTangentEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn W X hmul)))
+    (VasiuICM.wittCharPUnitizationChosenCokernelMap.{u_1, u_2, u_1, u_1, u_3} p A k ρ hρ n hn
+      (VasiuSquareZeroModule.Carrier.{u_1} (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X))
+      (VasiuICM.AugmentationNilAlgebra.nilpotent.{u_1, u_1}
+        (VasiuICM.squareZeroModuleNilObject.{u_1, u_1} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)))
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)
+      (VasiuICM.AugmentationNilAlgebra.nilpotent.{u_1, u_1} X)
+      (VasiuICM.AugmentationNilAlgebra.fromSquareZero.{u_1} A X hmul)
+      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W))
+'VasiuICM.SquareZeroTangentNativeBoundary.reverse_chosen_cokernel_map' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.22s
+VasiuICM.SquareZeroTangentNativeBoundary.chosen_module_bodies.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (W :
+    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A),
+  And
+    (Eq.{max (u_1 + 1) (u_3 + 1)}
+      (VasiuICM.wittCharPModuleChosenTangentModule.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)
+        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W))
+      (AddEquiv.module.{max u_1 u_3, max u_1 u_3, u_1} A
+        (AddEquiv.trans.{max u_1 u_3, max u_1 u_3, max u_1 u_3}
+          (VasiuICM.wittCharPModuleChosenTangentEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+            (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)
+            (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W))
+          (VasiuICM.wittCharPModuleTangentEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+            (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)
+            (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W)))))
+    (Eq.{max (u_1 + 1) (u_3 + 1)}
+      (VasiuICM.wittCharPModuleChosenTangentModule.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) A
+        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W))
+      (AddEquiv.module.{max u_1 u_3, max u_1 u_3, u_1} A
+        (AddEquiv.trans.{max u_1 u_3, max u_1 u_3, max u_1 u_3}
+          (VasiuICM.wittCharPModuleChosenTangentEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+            (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) A
+            (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W))
+          (VasiuICM.wittCharPModuleTangentEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+            (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) A
+            (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W)))))
+'VasiuICM.SquareZeroTangentNativeBoundary.chosen_module_bodies' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.17s
+VasiuICM.SquareZeroTangentNativeBoundary.chosen_module_instances.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (W :
+    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A),
+  And
+    (Eq.{max (u_1 + 1) (u_3 + 1)} inferInstance.{max (u_1 + 1) (u_3 + 1)}
+      (VasiuICM.wittCharPModuleChosenTangentModule.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)
+        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W)))
+    (Eq.{max (u_1 + 1) (u_3 + 1)} inferInstance.{max (u_1 + 1) (u_3 + 1)}
+      (VasiuICM.wittCharPModuleChosenTangentModule.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) A
+        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W)))
+'VasiuICM.SquareZeroTangentNativeBoundary.chosen_module_instances' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.22s
+VasiuICM.SquareZeroTangentNativeBoundary.chosen_target_scalar_action.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (W :
+    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A) (a : A)
+  (z :
+    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)
+      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W)),
+  Eq.{max (u_1 + 1) (u_3 + 1)} (HSMul.hSMul.{u_1, max u_1 u_3, max u_1 u_3} a z)
+    ((VasiuICM.wittCharPModuleChosenTangentMap.{u_1, u_2, u_1, u_1, u_3} p A k ρ hρ n hn
+        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)
+        (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X) (HSMul.hSMul.{u_1, u_1, u_1} a LinearMap.id.{u_1, u_1})
+        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W))
+      z)
+'VasiuICM.SquareZeroTangentNativeBoundary.chosen_target_scalar_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.27s
+VasiuICM.SquareZeroTangentNativeBoundary.chosen_source_scalar_action.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (W :
+    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (a : A)
+  (z :
+    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) A
+      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W)),
+  Eq.{max (u_1 + 1) (u_3 + 1)} (HSMul.hSMul.{u_1, max u_1 u_3, max u_1 u_3} a z)
+    ((VasiuICM.wittCharPModuleChosenTangentMap.{u_1, u_2, u_1, u_1, u_3} p A k ρ hρ n hn
+        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) A A (HSMul.hSMul.{u_1, u_1, u_1} a LinearMap.id.{u_1, u_1})
+        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W))
+      z)
+'VasiuICM.SquareZeroTangentNativeBoundary.chosen_source_scalar_action' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.3s
+VasiuICM.SquareZeroTangentNativeBoundary.chosen_alpha_body.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (W :
+    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    (VasiuICM.wittCharPModuleChosenTangentTensorAtBaseEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)
+      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W))
+    (VasiuICM.wittCharPModuleChosenTangentLinearEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+        (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+        (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)
+        (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W) ≪≫ₗ
+      LinearEquiv.lTensor.{u_1, u_1, max u_1 u_3, max u_1 u_3} (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)
+        (LinearEquiv.symm.{u_1, u_1, max u_1 u_3, max u_1 u_3}
+          (VasiuICM.wittCharPModuleChosenTangentAtBaseEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn
+            (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W))))
+'VasiuICM.SquareZeroTangentNativeBoundary.chosen_alpha_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.24s
+VasiuICM.SquareZeroTangentNativeBoundary.tensor_comparison_body.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (W :
+    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+  (hmul :
+    ∀ (x y : VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X), Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} x y) 0),
+  Eq.{max (u_1 + 1) (u_3 + 1)}
+    (VasiuICM.wittCharPRestrictedWindowSquareZeroTensorAddEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn W X hmul)
+    (AddEquiv.trans.{max u_1 u_3, max u_1 u_3, max u_1 u_3}
+      (VasiuICM.wittCharPRestrictedWindowSquareZeroTangentEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn W X hmul)
+      (LinearEquiv.toAddEquiv.{u_1, u_1, max u_1 u_3, max u_1 u_3}
+        (VasiuICM.wittCharPModuleChosenTangentLinearEquiv.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+            (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+            (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)
+            (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W) ≪≫ₗ
+          LinearEquiv.lTensor.{u_1, u_1, max u_1 u_3, max u_1 u_3}
+            (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)
+            (LinearEquiv.symm.{u_1, u_1, max u_1 u_3, max u_1 u_3}
+              (VasiuICM.wittCharPModuleChosenTangentAtBaseEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn
+                (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+                (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+                (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+                (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W)
+                (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W))))))
+'VasiuICM.SquareZeroTangentNativeBoundary.tensor_comparison_body' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.3s
+cumulative profiling times:
+	attribute application 2.29ms
+	compilation (IR) 2.68ms
+	compilation (LCNF base) 4.86ms
+	compilation (LCNF mono) 0.391ms
+	elaboration 20.8s
+	fix level params 13ms
+	import 2.03s
+	initialization 38.6ms
+	instantiate metavars 4.26ms
+	interpretation 551ms
+	let-to-have transformation 2.86ms
+	linting 43.9ms
+	parsing 23ms
+	process pre-definitions 41.1ms
+	share common exprs 34.3ms
+	tactic execution 5.3s
+	type checking 6.17s
+	typeclass inference 26.4s

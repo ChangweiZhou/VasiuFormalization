@@ -1,0 +1,23 @@
+import took 2.02s
+tactic execution of Lean.Parser.Tactic.refine took 305ms
+tactic execution of Lean.Parser.Tactic.exact took 116ms
+type checking took 120ms
+elaboration took 186ms
+'M1910ProductConsumer.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.33s
+cumulative profiling times:
+	attribute application 0.0168ms
+	elaboration 1.55s
+	fix level params 0.45ms
+	import 2.02s
+	initialization 47ms
+	instantiate metavars 0.266ms
+	interpretation 220ms
+	let-to-have transformation 16.8ms
+	linting 48.4ms
+	parsing 4.24ms
+	process pre-definitions 0.97ms
+	share common exprs 1.63ms
+	tactic execution 516ms
+	type checking 120ms
+	typeclass inference 958ms

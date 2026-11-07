@@ -1,0 +1,23 @@
+import took 1.69s
+.olean serialization took 147ms
+typeclass inference of Semiring took 122ms
+typeclass inference of Semiring took 130ms
+typeclass inference of Semiring took 124ms
+typeclass inference of Semiring took 127ms
+cumulative profiling times:
+	.olean serialization 147ms
+	attribute application 0.124ms
+	elaboration 503ms
+	fix level params 1.95ms
+	import 1.69s
+	initialization 40.3ms
+	instantiate metavars 0.524ms
+	interpretation 243ms
+	let-to-have transformation 7.03ms
+	linting 9.99ms
+	parsing 7.48ms
+	process pre-definitions 3.96ms
+	share common exprs 5.71ms
+	tactic execution 335ms
+	type checking 539ms
+	typeclass inference 4.12s

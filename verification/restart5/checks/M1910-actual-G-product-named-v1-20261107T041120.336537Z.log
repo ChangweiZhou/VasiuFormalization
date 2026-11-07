@@ -1,0 +1,135 @@
+import took 2.75s
+RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.lean:97:2: warning: Try this: intro hproj G p₁ r j i
+tactic execution of Lean.Parser.Tactic.refine took 335ms
+tactic execution of Lean.Parser.Tactic.exact took 149ms
+RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.lean:172:2: warning: Try this: intro hproj G z
+elaboration took 134ms
+RequestProject/Reuse/WittCharPAugmentationNilFunctorProduct.lean:186:2: warning: Try this: intro hproj G z
+elaboration took 126ms
+VasiuICM.wittCharPAugmentationNilFunctor_productEquiv.{u_1, u_2,
+  u_3} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [inst_2 : CharP.{u_1} A p] →
+          (k : Type u_2) →
+            [inst_3 : Field.{u_2} k] →
+              [inst_4 : CharP.{u_2} k p] →
+                [inst_5 : PerfectRing.{u_2} k p] →
+                  (ρ : RingHom.{u_1, u_2} A k) →
+                    (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) →
+                      (n : Nat) →
+                        (hn :
+                            Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n)
+                              Bot.bot.{u_1}) →
+                          (P : Type u_3) →
+                            [inst_6 : AddCommGroup.{u_3} P] →
+                              [inst_7 :
+                                  Module.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                                    P] →
+                                [inst_8 :
+                                    Module.Finite.{u_1, u_3}
+                                      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P] →
+                                  [inst_9 :
+                                      Module.Projective.{u_1, u_3}
+                                        (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P] →
+                                    (Q :
+                                        Submodule.{u_1, u_3}
+                                          (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn)) P) →
+                                      (hIP :
+                                          LE.le.{u_3}
+                                            (HSMul.hSMul.{u_1, u_3, u_3}
+                                              (RingHom.ker.{u_1, u_1, u_1}
+                                                (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+                                              Top.top.{u_3})
+                                            Q) →
+                                        (D :
+                                            LinearMap.{u_1, u_1, u_3, u_3}
+                                              (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) (↥Q)
+                                              P) →
+                                          (F :
+                                              LinearMap.{u_1, u_1, u_3, u_3}
+                                                (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn) P
+                                                P) →
+                                            (hact :
+                                                ∀
+                                                  (a :
+                                                    ↥(RingHom.ker.{u_1, u_1, u_1}
+                                                        (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ
+                                                          n hn)))
+                                                  (v : P) (q : ↥Q),
+                                                  Eq.{u_3 + 1} (↑q) (HSMul.hSMul.{u_1, u_3, u_3} (↑a) v) →
+                                                    Eq.{u_3 + 1} (D q)
+                                                      (HSMul.hSMul.{u_1, u_3, u_3}
+                                .olean serialization took 573ms
+                        ((VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k
+                                                            ρ hρ n hn)
+                                                          a)
+                                                        (F v))) →
+                                              (hD :
+                                                  Eq.{u_3 + 1}
+                                                    (Submodule.span.{u_1, u_3}
+                                                      (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n
+                                                          hn))
+                                                      (Set.range.{u_3, u_3 + 1} ⇑D))
+                                                    Top.top.{u_3}) →
+                                                (X Y : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A) →
+                                                  (hproj :
+                                                      Module.Projective.{u_1, u_3}
+                                                        (HasQuotient.Quotient.{u_1, u_1}
+                                                          (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n
+                                                              hn))
+                                                          (RingHom.ker.{u_1, u_1, u_1}
+                                                            (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k
+                                                              ρ hρ n hn)))
+                                                        (HasQuotient.Quotient.{u_3, u_3} P Q)) →
+                                                    have G :=
+                                                      VasiuICM.wittCharPAugmentationNilFunctor.{u_1, u_2, u_1, u_3} p A
+                                                        k ρ hρ n hn P Q hIP D F hact hD hproj;
+                                                    AddEquiv.{max u_1 u_3, max u_1 u_3}
+                                                      (↑(Functor.obj.{u_1, max u_1 u_3, u_1 + 1,
+                                                            max (u_1 + 1) (u_3 + 1)}
+                                                          G
+                                                          (VasiuICM.AugmentationNilAlgebra.product.{u_1, u_1, u_1} X
+                                                            Y)))
+                                                      (Prod.{max u_1 u_3, max u_1 u_3}
+                                                        ↑(Functor.obj.{u_1, max u_1 u_3, u_1 + 1,
+                                                              max (u_1 + 1) (u_3 + 1)}
+                                                            G X)
+                                                        ↑(Functor.obj.{u_1, max u_1 u_3, u_1 + 1,
+                                                              max (u_1 + 1) (u_3 + 1)}
+                                                            G Y))
+'VasiuICM.AugmentationNilAlgebra.bottomIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.AugmentationNilAlgebra.bottomIdeal_subsingleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VasiuICM.wittCharPAugmentationNilFunctor_map_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.09s
+'VasiuICM.wittCharPAugmentationNilFunctor_product_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.48s
+'VasiuICM.wittCharPAugmentationNilFunctor_productEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.61s
+'VasiuICM.wittCharPAugmentationNilFunctor_productEquiv_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.42s
+'VasiuICM.wittCharPAugmentationNilFunctor_productEquiv_symm_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.51s
+cumulative profiling times:
+	.olean serialization 573ms
+	attribute application 13.5ms
+	compilation (IR) 2.5ms
+	compilation (LCNF base) 7.22ms
+	compilation (LCNF mono) 2.24ms
+	elaboration 7.85s
+	fix level params 3.19ms
+	import 2.75s
+	initialization 38.8ms
+	instantiate metavars 7.33ms
+	interpretation 436ms
+	let-to-have transformation 120ms
+	linting 33.2ms
+	parsing 14.4ms
+	process pre-definitions 63ms
+	share common exprs 9.25ms
+	tactic execution 1.22s
+	type checking 560ms
+	typeclass inference 3.55s

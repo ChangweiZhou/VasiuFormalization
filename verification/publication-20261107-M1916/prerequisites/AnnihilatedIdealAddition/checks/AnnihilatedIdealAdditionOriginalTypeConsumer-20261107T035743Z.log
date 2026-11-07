@@ -1,0 +1,176 @@
+import took 1.21s
+originalHom.{u_1, u_2,
+  u_3} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (N : Type u_2) →
+      [inst_1 : NonUnitalCommRing.{u_2} N] →
+        [inst_2 : Module.{u_1, u_2} A N] →
+          [IsScalarTower.{u_1, u_2, u_2} A N N] →
+            [SMulCommClass.{u_1, u_2, u_2} A N N] →
+              (I : Type u_3) →
+                [inst_5 : NonUnitalCommRing.{u_3} I] →
+                  [inst_6 : Module.{u_1, u_3} A I] →
+                    [IsScalarTower.{u_1, u_3, u_3} A I I] →
+                      [SMulCommClass.{u_1, u_3, u_3} A I I] →
+                        (ι : NonUnitalAlgHom.{u_1, u_1, u_3, u_2} (MonoidHom.id.{u_1} A) I N) →
+                          (∀ (n : N) (i : I), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} n (ι i)) 0) →
+                            NonUnitalAlgHom.{u_1, u_1, max u_3 u_2, u_2} (MonoidHom.id.{u_1} A) (Prod.{u_2, u_3} N I) N
+'AnnihilatedIdealAdditionOriginalTypeConsumer.originalHom' depends on axioms: [propext, Quot.sound]
+fullConstructor.{u_1, u_2,
+  u_3} : (A : Type u_1) →
+  [inst : CommRing.{u_1} A] →
+    (N : Type u_2) →
+      [inst_1 : NonUnitalCommRing.{u_2} N] →
+        [inst_2 : Module.{u_1, u_2} A N] →
+          [IsScalarTower.{u_1, u_2, u_2} A N N] →
+            [SMulCommClass.{u_1, u_2, u_2} A N N] →
+              (I : Type u_3) →
+                [inst_5 : NonUnitalCommRing.{u_3} I] →
+                  [inst_6 : Module.{u_1, u_3} A I] →
+                    [IsScalarTower.{u_1, u_3, u_3} A I I] →
+                      [SMulCommClass.{u_1, u_3, u_3} A I I] →
+                        (ι : NonUnitalAlgHom.{u_1, u_1, u_3, u_2} (MonoidHom.id.{u_1} A) I N) →
+                          (∀ (n : N) (i : I), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} n (ι i)) 0) →
+                            NonUnitalAlgHom.{u_1, u_1, max u_3 u_2, u_2} (MonoidHom.id.{u_1} A) (Prod.{u_2, u_3} N I) N
+'AnnihilatedIdealAdditionOriginalTypeConsumer.fullConstructor' depends on axioms: [propext, Quot.sound]
+fullConstructor_eq.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (I : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} I]
+  [inst_6 : Module.{u_1, u_3} A I] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A I I]
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A I I] (ι : NonUnitalAlgHom.{u_1, u_1, u_3, u_2} (MonoidHom.id.{u_1} A) I N)
+  (h : ∀ (n : N) (i : I), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} n (ι i)) 0),
+  Eq.{max (u_3 + 1) (u_2 + 1)} (fullConstructor.{u_1, u_2, u_3} A N I ι h)
+    (annihilatedIdealAddition.{u_1, u_2, u_3} A N I ι h)
+'AnnihilatedIdealAdditionOriginalTypeConsumer.fullConstructor_eq' depends on axioms: [propext, Quot.sound]
+originalBody.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (I : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} I]
+  [inst_6 : Module.{u_1, u_3} A I] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A I I]
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A I I] (ι : NonUnitalAlgHom.{u_1, u_1, u_3, u_2} (MonoidHom.id.{u_1} A) I N)
+  (h : ∀ (n : N) (i : I), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} n (ι i)) 0) (x : Prod.{u_2, u_3} N I),
+  Eq.{u_2 + 1} ((originalHom.{u_1, u_2, u_3} A N I ι h) x) (HAdd.hAdd.{u_2, u_2, u_2} x.1 (ι x.2))
+'AnnihilatedIdealAdditionOriginalTypeConsumer.originalBody' depends on axioms: [propext, Quot.sound]
+originalZero.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (I : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} I]
+  [inst_6 : Module.{u_1, u_3} A I] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A I I]
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A I I] (ι : NonUnitalAlgHom.{u_1, u_1, u_3, u_2} (MonoidHom.id.{u_1} A) I N)
+  (h : ∀ (n : N) (i : I), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} n (ι i)) 0),
+  Eq.{u_2 + 1} ((originalHom.{u_1, u_2, u_3} A N I ι h) 0) 0
+'AnnihilatedIdealAdditionOriginalTypeConsumer.originalZero' depends on axioms: [propext, Quot.sound]
+originalAddition.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (I : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} I]
+  [inst_6 : Module.{u_1, u_3} A I] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A I I]
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A I I] (ι : NonUnitalAlgHom.{u_1, u_1, u_3, u_2} (MonoidHom.id.{u_1} A) I N)
+  (h : ∀ (n : N) (i : I), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} n (ι i)) 0) (x y : Prod.{u_2, u_3} N I),
+  Eq.{u_2 + 1} ((originalHom.{u_1, u_2, u_3} A N I ι h) (HAdd.hAdd.{max u_3 u_2, max u_3 u_2, max u_3 u_2} x y))
+    (HAdd.hAdd.{u_2, u_2, u_2} ((originalHom.{u_1, u_2, u_3} A N I ι h) x) ((originalHom.{u_1, u_2, u_3} A N I ι h) y))
+'AnnihilatedIdealAdditionOriginalTypeConsumer.originalAddition' depends on axioms: [propext, Quot.sound]
+originalScalar.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (I : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} I]
+  [inst_6 : Module.{u_1, u_3} A I] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A I I]
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A I I] (ι : NonUnitalAlgHom.{u_1, u_1, u_3, u_2} (MonoidHom.id.{u_1} A) I N)
+  (h : ∀ (n : N) (i : I), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} n (ι i)) 0) (a : A) (x : Prod.{u_2, u_3} N I),
+  Eq.{u_2 + 1} ((originalHom.{u_1, u_2, u_3} A N I ι h) (HSMul.hSMul.{u_1, max u_3 u_2, max u_3 u_2} a x))
+    (HSMul.hSMul.{u_1, u_2, u_2} a ((originalHom.{u_1, u_2, u_3} A N I ι h) x))
+'AnnihilatedIdealAdditionOriginalTypeConsumer.originalScalar' depends on axioms: [propext, Quot.sound]
+originalMultiplication.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (I : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} I]
+  [inst_6 : Module.{u_1, u_3} A I] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A I I]
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A I I] (ι : NonUnitalAlgHom.{u_1, u_1, u_3, u_2} (MonoidHom.id.{u_1} A) I N)
+  (h : ∀ (n : N) (i : I), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} n (ι i)) 0) (x y : Prod.{u_2, u_3} N I),
+  Eq.{u_2 + 1} ((originalHom.{u_1, u_2, u_3} A N I ι h) (HMul.hMul.{max u_3 u_2, max u_3 u_2, max u_3 u_2} x y))
+    (HMul.hMul.{u_2, u_2, u_2} ((originalHom.{u_1, u_2, u_3} A N I ι h) x) ((originalHom.{u_1, u_2, u_3} A N I ι h) y))
+'AnnihilatedIdealAdditionOriginalTypeConsumer.originalMultiplication' depends on axioms: [propext, Quot.sound]
+originalPair.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (I : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} I]
+  [inst_6 : Module.{u_1, u_3} A I] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A I I]
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A I I] (ι : NonUnitalAlgHom.{u_1, u_1, u_3, u_2} (MonoidHom.id.{u_1} A) I N)
+  (h : ∀ (n : N) (i : I), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} n (ι i)) 0) (n : N) (i : I),
+  Eq.{u_2 + 1} ((originalHom.{u_1, u_2, u_3} A N I ι h) (Prod.mk.{u_2, u_3} n i)) (HAdd.hAdd.{u_2, u_2, u_2} n (ι i))
+'AnnihilatedIdealAdditionOriginalTypeConsumer.originalPair' depends on axioms: [propext, Quot.sound]
+originalLeftHom.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (I : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} I]
+  [inst_6 : Module.{u_1, u_3} A I] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A I I]
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A I I] (ι : NonUnitalAlgHom.{u_1, u_1, u_3, u_2} (MonoidHom.id.{u_1} A) I N)
+  (h : ∀ (n : N) (i : I), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} n (ι i)) 0),
+  Eq.{u_2 + 1}
+    (NonUnitalAlgHom.comp.{u_1, u_1, u_2, max u_3 u_2, u_2, u_1} (originalHom.{u_1, u_2, u_3} A N I ι h)
+      (NonUnitalAlgHom.inl.{u_1, u_2, u_3} A N I))
+    (NonUnitalAlgHom.id.{u_1, u_2} A N)
+'AnnihilatedIdealAdditionOriginalTypeConsumer.originalLeftHom' depends on axioms: [propext, Quot.sound]
+originalRightHom.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (I : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} I]
+  [inst_6 : Module.{u_1, u_3} A I] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A I I]
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A I I] (ι : NonUnitalAlgHom.{u_1, u_1, u_3, u_2} (MonoidHom.id.{u_1} A) I N)
+  (h : ∀ (n : N) (i : I), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} n (ι i)) 0),
+  Eq.{max (u_3 + 1) (u_2 + 1)}
+    (NonUnitalAlgHom.comp.{u_1, u_1, u_3, max u_3 u_2, u_2, u_1} (originalHom.{u_1, u_2, u_3} A N I ι h)
+      (NonUnitalAlgHom.inr.{u_1, u_2, u_3} A N I))
+    ι
+'AnnihilatedIdealAdditionOriginalTypeConsumer.originalRightHom' depends on axioms: [propext, Quot.sound]
+originalLeftPair.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (I : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} I]
+  [inst_6 : Module.{u_1, u_3} A I] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A I I]
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A I I] (ι : NonUnitalAlgHom.{u_1, u_1, u_3, u_2} (MonoidHom.id.{u_1} A) I N)
+  (h : ∀ (n : N) (i : I), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} n (ι i)) 0) (n : N),
+  Eq.{u_2 + 1} ((originalHom.{u_1, u_2, u_3} A N I ι h) ((NonUnitalAlgHom.inl.{u_1, u_2, u_3} A N I) n)) n
+'AnnihilatedIdealAdditionOriginalTypeConsumer.originalLeftPair' depends on axioms: [propext, Quot.sound]
+originalRightPair.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (I : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} I]
+  [inst_6 : Module.{u_1, u_3} A I] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A I I]
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A I I] (ι : NonUnitalAlgHom.{u_1, u_1, u_3, u_2} (MonoidHom.id.{u_1} A) I N)
+  (h : ∀ (n : N) (i : I), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} n (ι i)) 0) (i : I),
+  Eq.{u_2 + 1} ((originalHom.{u_1, u_2, u_3} A N I ι h) ((NonUnitalAlgHom.inr.{u_1, u_2, u_3} A N I) i)) (ι i)
+'AnnihilatedIdealAdditionOriginalTypeConsumer.originalRightPair' depends on axioms: [propext, Quot.sound]
+originalPurePair.{u_1, u_2,
+  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (N : Type u_2) [inst_1 : NonUnitalCommRing.{u_2} N]
+  [inst_2 : Module.{u_1, u_2} A N] [inst_3 : IsScalarTower.{u_1, u_2, u_2} A N N]
+  [inst_4 : SMulCommClass.{u_1, u_2, u_2} A N N] (I : Type u_3) [inst_5 : NonUnitalCommRing.{u_3} I]
+  [inst_6 : Module.{u_1, u_3} A I] [inst_7 : IsScalarTower.{u_1, u_3, u_3} A I I]
+  [inst_8 : SMulCommClass.{u_1, u_3, u_3} A I I] (ι : NonUnitalAlgHom.{u_1, u_1, u_3, u_2} (MonoidHom.id.{u_1} A) I N)
+  (h : ∀ (n : N) (i : I), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} n (ι i)) 0) (n : N) (i : I),
+  Eq.{u_2 + 1}
+    ((originalHom.{u_1, u_2, u_3} A N I ι h)
+      (HAdd.hAdd.{max u_3 u_2, max u_3 u_2, max u_3 u_2} ((NonUnitalAlgHom.inl.{u_1, u_2, u_3} A N I) n)
+        ((NonUnitalAlgHom.inr.{u_1, u_2, u_3} A N I) i)))
+    (HAdd.hAdd.{u_2, u_2, u_2} n (ι i))
+'AnnihilatedIdealAdditionOriginalTypeConsumer.originalPurePair' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	attribute application 1.18ms
+	compilation (IR) 1.46ms
+	compilation (LCNF base) 4.23ms
+	compilation (LCNF mono) 1.36ms
+	elaboration 481ms
+	fix level params 2.16ms
+	import 1.21s
+	initialization 37ms
+	instantiate metavars 0.356ms
+	interpretation 282ms
+	let-to-have transformation 2.92ms
+	linting 12.6ms
+	parsing 5.97ms
+	process pre-definitions 16.4ms
+	share common exprs 4.16ms
+	tactic execution 3.98ms
+	type checking 81.5ms
+	typeclass inference 1.67s

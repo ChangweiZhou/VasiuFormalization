@@ -1,0 +1,845 @@
+{
+  "verdict": "accepted_bounded_algebra_evaluation_prerequisite_only",
+  "review_utc": "2026-11-07T04:06:03.072557+00:00",
+  "method": "Independent read-only Lean source, native-type, constructor/body consumer, and current-byte receipt/log/compiler/archive/artifact/direct-dependency audit. No compiler invocation, Lean source edit, upload, blocked transfer retry, global semantic harness, or milestone allocation. Only this requested local review file was written.",
+  "scope": "Actual bounded truncated-polynomial evaluation at x + ιi equals the genuine annihilatedIdealAddition hom composed with actual evaluation at (x,i), with native product projection/component readbacks and a product bound derived at the same explicit exponent n+1. This is an algebra-map prerequisite, not a Vasiu G-coordinate fiber identity.",
+  "module": "RequestProject.Reuse.TruncatedPolynomialAnnihilatedEvaluation",
+  "milestone_allocated_by_this_review": null,
+  "actual_G_product_M1910_accepted": false,
+  "source": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialAnnihilatedEvaluation.lean",
+    "bytes": 5355,
+    "sha256": "fd607e20c05427c223df777fa2517ecf28fb5cd742982b0608e3e8fc7b99c2f6"
+  },
+  "exports": [
+    "VasiuICM.TruncatedPolynomialNilEvaluation.productBound",
+    "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_product_fst",
+    "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_product_snd",
+    "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_product_fst_apply",
+    "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_product_snd_apply",
+    "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_annihilated_addition",
+    "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_annihilated_addition_apply",
+    "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_annihilated_addition_components",
+    "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_annihilated_addition_commonBound"
+  ],
+  "native_context": {
+    "universes": "Independent uA, uσ, uN, uI. A : Type uA; σ : Type uσ; N and I have carrier universes uN and uI; product has universe max uN uI; polynomial object has universe max uA uσ.",
+    "base": "A is a CommRing.",
+    "algebras": "N : AugmentationNilAlgebra.{uA,uN} A and I : AugmentationNilAlgebra.{uA,uI} A retain their native NonUnitalCommRing, Module, IsScalarTower, and SMulCommClass fields.",
+    "variables": [
+      "x : σ → N",
+      "i : σ → I",
+      "n : ℕ",
+      "ι : I →ₙₐ[A] N",
+      "h : ∀ a b, a * ι b = 0"
+    ],
+    "original_bounds": [
+      "hN : (RingHom.ker (VasiuNilpotentSplitTest.augmentation A N)) ^ (n + 1) = ⊥",
+      "hI : (RingHom.ker (VasiuNilpotentSplitTest.augmentation A I)) ^ (n + 1) = ⊥"
+    ],
+    "general_product_bound": "General projection and main-identity statements take explicit hP for the native product at n+1; productBound and the commonBound theorem derive it from hN and hI without an extra assumption.",
+    "source": "TruncatedPolynomialNilAlgebra.object A σ n, with its existing ideal carrier and native operations.",
+    "no_replacements": "No changed multiplication, scalar action, source ideal, target carrier, or collapsed universe is used. NonUnitalAlgHom has the native identity base monoid hom.",
+    "no_extra_hypotheses": "No supplied evaluation identity, injectivity of ι, square-zero hypothesis on I, global zero multiplication, or G-specific assumption."
+  },
+  "proof_findings": [
+    "productBound maps the n+1 augmentation-ideal power through each native Unitization projection using augmentation_power_image_le. The explicit hN and hI force both images to zero, and product_joint_zero forces the original element to zero. Neither projection is treated as injective.",
+    "The bundled product itself is the accepted genuine componentwise product. Its existential nilpotence field does not choose or replace the explicit n+1 truncation bound used by evaluation; the new bound is separately proved from the original bounds.",
+    "evaluation_product_fst and evaluation_product_snd specialize accepted evaluation_natural to the actual native nonunital algebra projections. Their pointwise readbacks follow by DFunLike.congr_fun.",
+    "evaluation_annihilated_addition is the symmetry of accepted evaluation_natural specialized to the checked annihilatedIdealAddition A N I ι h. Its target tuple definitionally reads x j + ι (i j), so the claimed equality is derived rather than assumed.",
+    "evaluation_annihilated_addition_apply reads the genuine hom equality pointwise. The components theorem unfolds only the actual addition body and rewrites using the proved native projection evaluations.",
+    "The components theorem explicitly includes hP and h because its conclusion alone does not mention these proof parameters. The commonBound theorem instead internally supplies productBound A N I n hN hI.",
+    "The underlying evaluation uses actual MvPolynomial aeval into Unitization, ideal-power descent, restriction to the actual image ideal, and snd on elements whose base coordinates vanish. Target naturality uses actual Unitization lifting, not a supplied evaluation law.",
+    "All nine exports and the nine printed consumer declarations have axiom closures exactly within propext, Classical.choice, and Quot.sound. There is no custom axiom, sorry, admit, unsafe, or native_decide in the inspected new module and consumers."
+  ],
+  "original_type_consumer": {
+    "native_bundling": "Starts from arbitrary native N and I carriers with independent universes and the full original ring/module/tower/commuting-action instances. AugmentationNilAlgebra.of receives the explicit n+1 witnesses.",
+    "instance_readbacks": [
+      "nativeProductCarrier",
+      "nativeProductRing",
+      "nativeProductModule",
+      "nativeProductTower",
+      "nativeProductCommuting"
+    ],
+    "full_type": "originalHomEquality fixes BN, BI, BP and hP as explicit native let-bindings, then consumes the commonBound equality.",
+    "body": "originalCombinedBody is rfl and reads the two actual ambientEval product coordinates: snd.1 + ι snd.2.",
+    "complete_constructor_fields": {
+      "toFun": "Literal ambient-evaluation coordinate body.",
+      "map_zero'": "Checked native composite map_zero.",
+      "map_add'": "Checked native composite map_add.",
+      "map_smul'": "Checked native composite map_smul with the original A action.",
+      "map_mul'": "Checked native composite map_mul with the original multiplications."
+    },
+    "constructor_binding": "fullConstructor_eq proves equality to originalCombinedHom by native NonUnitalAlgHom extensionality and rfl on the fixed body. Thus the constructor fields are consumed at the original source/target types, not an abstract supplied hom.",
+    "further_readbacks": [
+      "originalFstHom uses literal NonUnitalAlgHom.fst",
+      "originalSndHom uses literal NonUnitalAlgHom.snd",
+      "originalComponents uses the internally derived native product bound",
+      "originalGenerator proves the expected x j + ι (i j) value",
+      "Explicit product multiplication/scalar-action rfl examples and composite multiplication/scalar-law examples typecheck."
+    ],
+    "axiom_check_count": 9
+  },
+  "checks": [
+    {
+      "gate": "focused",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/TruncatedPolynomialAnnihilatedEvaluationFocused-20261107T040214Z.json",
+        "bytes": 1033,
+        "sha256": "a552c2ce669f736348db474a857851d51f0818abaa24d3ef768bc6d4eda8ff00"
+      },
+      "source": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialAnnihilatedEvaluation.lean",
+        "bytes": 5355,
+        "sha256": "fd607e20c05427c223df777fa2517ecf28fb5cd742982b0608e3e8fc7b99c2f6"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/TruncatedPolynomialAnnihilatedEvaluationFocused-20261107T040214Z.log",
+        "bytes": 641,
+        "sha256": "c8743f6bd329b660d0e9687c02d9a2c7b6b5f5fbc91aaa81ba8421c2782fde3d"
+      },
+      "compiler": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "bytes": 9024,
+        "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+      },
+      "exit_code": 0,
+      "start_utc": "2026-11-07T04:02:14.035646+00:00",
+      "finish_utc": "2026-11-07T04:02:21.789250+00:00",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialAnnihilatedEvaluation.lean"
+      ],
+      "artifacts": [],
+      "direct_dependencies_recorded_at_run": {},
+      "axioms": {},
+      "current_direct_dependency_binding": {
+        "RequestProject.Reuse.TruncatedPolynomialNilEvaluationTargetNaturality": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluationTargetNaturality.olean",
+            "bytes": 263576,
+            "sha256": "ccb4fa106a20e19c9b5a6606619cc78c51d3cc58cb2571f289e41bb273a7ce07"
+          }
+        ],
+        "RequestProject.Reuse.AugmentationNilAlgebraProduct": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AugmentationNilAlgebraProduct.olean",
+            "bytes": 215128,
+            "sha256": "5d81dfe8d6a86909de75dc25fe1f342cc9d7693698aa818456087059f02b3554"
+          }
+        ],
+        "RequestProject.Reuse.AnnihilatedIdealAddition": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AnnihilatedIdealAddition.olean",
+            "bytes": 223200,
+            "sha256": "e1791eed6b75c181db3a2e757e5932384d7283dd7f111a1ca69068dcbc9d8468"
+          }
+        ]
+      },
+      "dependency_binding_basis": "Same source/import bytes and current dependency artifacts as the immediately following named build; focused receipt contains no execution-time dependency hashes."
+    },
+    {
+      "gate": "named",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialAnnihilatedEvaluation.json",
+        "bytes": 2361,
+        "sha256": "64facd9b142780619943999a1b32969f75b2e8a096f469fc6f1ddc3f62debc3c"
+      },
+      "source": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialAnnihilatedEvaluation.lean",
+        "bytes": 5355,
+        "sha256": "fd607e20c05427c223df777fa2517ecf28fb5cd742982b0608e3e8fc7b99c2f6"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialAnnihilatedEvaluation.log",
+        "bytes": 640,
+        "sha256": "334025d2a966b3a8a51dd31a9f9c81c2fe7d9e1e8136261bf101f660d2b4a4f1"
+      },
+      "compiler": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "bytes": 9024,
+        "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+      },
+      "exit_code": 0,
+      "start_utc": "2026-11-07T04:02:26.397763+00:00",
+      "finish_utc": "2026-11-07T04:02:34.111110+00:00",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialAnnihilatedEvaluation.olean",
+        "RequestProject/Reuse/TruncatedPolynomialAnnihilatedEvaluation.lean"
+      ],
+      "artifacts": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialAnnihilatedEvaluation.olean",
+          "bytes": 258344,
+          "sha256": "f1d1855a0241faac9407519fc481dd28f35eb8a2170bebdd26301435231a8118"
+        }
+      ],
+      "direct_dependencies_recorded_at_run": {
+        "RequestProject.Reuse.TruncatedPolynomialNilEvaluationTargetNaturality": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluationTargetNaturality.olean",
+            "bytes": 263576,
+            "sha256": "ccb4fa106a20e19c9b5a6606619cc78c51d3cc58cb2571f289e41bb273a7ce07"
+          }
+        ],
+        "RequestProject.Reuse.AugmentationNilAlgebraProduct": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AugmentationNilAlgebraProduct.olean",
+            "bytes": 215128,
+            "sha256": "5d81dfe8d6a86909de75dc25fe1f342cc9d7693698aa818456087059f02b3554"
+          }
+        ],
+        "RequestProject.Reuse.AnnihilatedIdealAddition": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AnnihilatedIdealAddition.olean",
+            "bytes": 223200,
+            "sha256": "e1791eed6b75c181db3a2e757e5932384d7283dd7f111a1ca69068dcbc9d8468"
+          }
+        ]
+      },
+      "axioms": {},
+      "current_direct_dependency_binding": {
+        "RequestProject.Reuse.TruncatedPolynomialNilEvaluationTargetNaturality": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluationTargetNaturality.olean",
+            "bytes": 263576,
+            "sha256": "ccb4fa106a20e19c9b5a6606619cc78c51d3cc58cb2571f289e41bb273a7ce07"
+          }
+        ],
+        "RequestProject.Reuse.AugmentationNilAlgebraProduct": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AugmentationNilAlgebraProduct.olean",
+            "bytes": 215128,
+            "sha256": "5d81dfe8d6a86909de75dc25fe1f342cc9d7693698aa818456087059f02b3554"
+          }
+        ],
+        "RequestProject.Reuse.AnnihilatedIdealAddition": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AnnihilatedIdealAddition.olean",
+            "bytes": 223200,
+            "sha256": "e1791eed6b75c181db3a2e757e5932384d7283dd7f111a1ca69068dcbc9d8468"
+          }
+        ]
+      },
+      "dependency_binding_basis": "Hashes captured in the named build receipt and independently rechecked against current bytes."
+    },
+    {
+      "gate": "Independent",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/TruncatedPolynomialAnnihilatedEvaluationIndependent-20261107T040237Z.json",
+        "bytes": 967,
+        "sha256": "4b17c85c63fabf50bfee038bceac0db877357d385e255264c238072c1fd48685"
+      },
+      "source": {
+        "path": "/tmp/vasiu-annihilated-evaluation/TruncatedPolynomialAnnihilatedEvaluationIndependent.lean",
+        "bytes": 1950,
+        "sha256": "15d18a1511cd62f8ce192a646511dda38f651bd6167d2c847be350401e3527a1"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/TruncatedPolynomialAnnihilatedEvaluationIndependent-20261107T040237Z.log",
+        "bytes": 1737925,
+        "sha256": "6738e916a6e159ecfbd97cc3331042cbfc54186fc4897eee34e83e79a3e26306"
+      },
+      "compiler": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "bytes": 9024,
+        "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+      },
+      "exit_code": 0,
+      "start_utc": "2026-11-07T04:02:37.853628+00:00",
+      "finish_utc": "2026-11-07T04:02:43.858393+00:00",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-annihilated-evaluation/TruncatedPolynomialAnnihilatedEvaluationIndependent.lean"
+      ],
+      "artifacts": [],
+      "direct_dependencies_recorded_at_run": {},
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.productBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_product_fst": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_product_snd": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_product_fst_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_product_snd_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_annihilated_addition": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_annihilated_addition_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_annihilated_addition_components": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_annihilated_addition_commonBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "current_direct_dependency_binding": {
+        "RequestProject.Reuse.TruncatedPolynomialAnnihilatedEvaluation": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialAnnihilatedEvaluation.olean",
+            "bytes": 258344,
+            "sha256": "f1d1855a0241faac9407519fc481dd28f35eb8a2170bebdd26301435231a8118"
+          }
+        ]
+      },
+      "dependency_binding_basis": "Explicit import, successful chronological consumer after named build, and current hash-verified named artifact. Probe-only receipt contains no execution-time dependency hashes."
+    },
+    {
+      "gate": "OriginalTypeConsumer",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/TruncatedPolynomialAnnihilatedEvaluationOriginalTypeConsumer-20261107T040258Z.json",
+        "bytes": 985,
+        "sha256": "f5d39e53da86b7dc8ed36645d92642b0ca235b6afa6c36d05793b1940496b53e"
+      },
+      "source": {
+        "path": "/tmp/vasiu-annihilated-evaluation/TruncatedPolynomialAnnihilatedEvaluationOriginalTypeConsumer.lean",
+        "bytes": 7329,
+        "sha256": "37098d992e3de374a17452cf01d622d4732195a3b8162ca24802676c6cff043f"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/TruncatedPolynomialAnnihilatedEvaluationOriginalTypeConsumer-20261107T040258Z.log",
+        "bytes": 897396,
+        "sha256": "d89b995192c7d38e83a48f33d073699f865124339620f812a84abe50959e964f"
+      },
+      "compiler": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "bytes": 9024,
+        "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+      },
+      "exit_code": 0,
+      "start_utc": "2026-11-07T04:02:58.497402+00:00",
+      "finish_utc": "2026-11-07T04:03:17.074007+00:00",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-annihilated-evaluation/TruncatedPolynomialAnnihilatedEvaluationOriginalTypeConsumer.lean"
+      ],
+      "artifacts": [],
+      "direct_dependencies_recorded_at_run": {},
+      "axioms": {
+        "TruncatedPolynomialAnnihilatedEvaluationOriginalTypeConsumer.originalHomEquality": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "TruncatedPolynomialAnnihilatedEvaluationOriginalTypeConsumer.originalCombinedHom": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "TruncatedPolynomialAnnihilatedEvaluationOriginalTypeConsumer.originalCombinedBody": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "TruncatedPolynomialAnnihilatedEvaluationOriginalTypeConsumer.fullConstructor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "TruncatedPolynomialAnnihilatedEvaluationOriginalTypeConsumer.fullConstructor_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "TruncatedPolynomialAnnihilatedEvaluationOriginalTypeConsumer.originalFstHom": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "TruncatedPolynomialAnnihilatedEvaluationOriginalTypeConsumer.originalSndHom": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "TruncatedPolynomialAnnihilatedEvaluationOriginalTypeConsumer.originalComponents": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "TruncatedPolynomialAnnihilatedEvaluationOriginalTypeConsumer.originalGenerator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "current_direct_dependency_binding": {
+        "RequestProject.Reuse.TruncatedPolynomialAnnihilatedEvaluation": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialAnnihilatedEvaluation.olean",
+            "bytes": 258344,
+            "sha256": "f1d1855a0241faac9407519fc481dd28f35eb8a2170bebdd26301435231a8118"
+          }
+        ]
+      },
+      "dependency_binding_basis": "Explicit import, successful chronological consumer after named build, and current hash-verified named artifact. Probe-only receipt contains no execution-time dependency hashes."
+    }
+  ],
+  "compiler_archive": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/downloads/lean-4.28.0-linux.tar.zst",
+    "bytes": 520948633,
+    "sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd"
+  },
+  "native_definition_sources": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/Mathlib/Algebra/Algebra/NonUnitalHom.lean",
+      "bytes": 17680,
+      "sha256": "71a514e6d2d0d8a4a6a6e58e726916a13fb5c49eacd4e402350a8709aab916d2"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/AugmentationNilAlgebraCategory.lean",
+      "bytes": 2283,
+      "sha256": "6b46f439154810630854d20b5c6c99a64a008d376f01e3f2536559778b006d19"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialNilEvaluation.lean",
+      "bytes": 9209,
+      "sha256": "1c6e08b25376cb5a43ac5a004bf9f0b5521dc9d55641918c3bb3301fcb0ad390"
+    }
+  ],
+  "accepted_prerequisite_reviews": [
+    {
+      "review": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1907_ACTUAL_TRUNCATED_EVALUATION_COHERENCE_REVIEW.json",
+        "bytes": 37533,
+        "sha256": "456aeb34e5ef73161087c733d0a7739fcf57d256a36c7020538e35c81a6c8dcc"
+      },
+      "verdict": "accepted_narrow_mathematical_claims",
+      "scope": "Actual bounded truncated-polynomial evaluation adjacent-degree coherence and target naturality. No coordinate bijection, universality, or representation claim. M1906 is separate."
+    },
+    {
+      "review": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1909_GENUINE_PRODUCT_NIL_ALGEBRAS_REVIEW.json",
+        "bytes": 34055,
+        "sha256": "33072e79a9a62f757d0dfca1aa4e5a30091cd2a011e362e02fd669755475df2a"
+      },
+      "verdict": "accepted_narrow_mathematical_claims",
+      "scope": "Genuine componentwise product nil-algebras and split algebra maps only."
+    },
+    {
+      "review": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/ANNIHILATED_ADDITION_PREREQUISITE_REVIEW_20261107.json",
+        "bytes": 26897,
+        "sha256": "67aaf2196b7aeca56646b3b32f8c67ff38fd38444b3bb11ea04368ae5ca0d380"
+      },
+      "verdict": "accepted_generic_prerequisite_only",
+      "scope": "Generic genuine nonunital A-algebra addition on the ordinary product N × I under explicit ι and annihilation. This is not an actual Vasiu G result."
+    },
+    {
+      "terminal_summary": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1907_TERMINAL_CHECK_SUMMARY.json",
+        "bytes": 4616,
+        "sha256": "da0f657628f7fe31eb98088b6891a475fd03d4723424389b43c562ce78cab766"
+      },
+      "current_relevant_source_hashes_match": true
+    },
+    {
+      "terminal_summary": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/purity-source-plan/M1909_TERMINAL_CHECK_SUMMARY.json",
+        "bytes": 4536,
+        "sha256": "488cac54923b21da87cacebd8a6f6b3ca94dadd3781f140e36a834f54fce08ec"
+      },
+      "current_relevant_source_hashes_match": true
+    }
+  ],
+  "current_prerequisite_receipts": [
+    {
+      "module": "RequestProject.Reuse.TruncatedPolynomialNilEvaluationTargetNaturality",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialNilEvaluationTargetNaturality.json",
+        "bytes": 1791,
+        "sha256": "480e57a3a8d34584fdc9c14bf81705b8e560435de24b231dceb2813b61a1ccde"
+      },
+      "source": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialNilEvaluationTargetNaturality.lean",
+        "bytes": 4575,
+        "sha256": "8713512d833b0e4d47360877390a2c14c20f848af6c01e17b3fd8dd84138683f"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialNilEvaluationTargetNaturality.log",
+        "bytes": 498676,
+        "sha256": "ee0e45bc3348eb50f28f8231da5282df04f18f1461e62f6679b8ca6ee7d22165"
+      },
+      "exit_code": 0,
+      "artifacts": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluationTargetNaturality.olean",
+          "bytes": 263576,
+          "sha256": "ccb4fa106a20e19c9b5a6606619cc78c51d3cc58cb2571f289e41bb273a7ce07"
+        }
+      ],
+      "direct_dependencies": {
+        "RequestProject.Reuse.TruncatedPolynomialNilEvaluation": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluation.olean",
+            "bytes": 520016,
+            "sha256": "93f3bbded0cac1c6b800664d5b22f70ddee4af9006212fec693b964eda38f530"
+          }
+        ]
+      }
+    },
+    {
+      "module": "RequestProject.Reuse.AugmentationNilAlgebraProduct",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.AugmentationNilAlgebraProduct.json",
+        "bytes": 1993,
+        "sha256": "2a0d86e2a6c4a800c57b781b4fcf866217c170f05e6aa83cf7688efef7dd9a80"
+      },
+      "source": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/AugmentationNilAlgebraProduct.lean",
+        "bytes": 2649,
+        "sha256": "cece65e92a875f54390749ebe68d4b0295b4827aa25b4287d95887cff6a3d47f"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.AugmentationNilAlgebraProduct.log",
+        "bytes": 524,
+        "sha256": "cf54ea5ba042992841ecf83b47be5285a7141e5f8e9c5b738495b11983bcaad1"
+      },
+      "exit_code": 0,
+      "artifacts": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AugmentationNilAlgebraProduct.olean",
+          "bytes": 215128,
+          "sha256": "5d81dfe8d6a86909de75dc25fe1f342cc9d7693698aa818456087059f02b3554"
+        }
+      ],
+      "direct_dependencies": {
+        "RequestProject.Reuse.AugmentationNilAlgebraCategory": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AugmentationNilAlgebraCategory.olean",
+            "bytes": 325192,
+            "sha256": "e7a34c76ef90ba7e964d02cc30e65e32832ebae0389d80077b373e4c17c0b2a5"
+          }
+        ],
+        "RequestProject.Reuse.NilpotentSplitTestProduct": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestProduct.olean",
+            "bytes": 264128,
+            "sha256": "1d39c5c2c6331b00a40f76a7476ec6e0cbab389f7b138e7a990f4b86e06b95c6"
+          }
+        ]
+      }
+    },
+    {
+      "module": "RequestProject.Reuse.AnnihilatedIdealAddition",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.AnnihilatedIdealAddition.json",
+        "bytes": 4038,
+        "sha256": "f5ebac1caa4607a77d085ce6e69656974fb00c95ed3aa1d24d9801b659585e1b"
+      },
+      "source": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/AnnihilatedIdealAddition.lean",
+        "bytes": 3548,
+        "sha256": "cb325a9fc0e8a3789844d1b89035dc79319e934224f1e60574c3608cb9e0367e"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.AnnihilatedIdealAddition.log",
+        "bytes": 564,
+        "sha256": "2c77ecb86405337e535ebb1d968cdaa7bea09e787f112dc7a9b59433b37aa8bb"
+      },
+      "exit_code": 0,
+      "artifacts": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AnnihilatedIdealAddition.olean",
+          "bytes": 223200,
+          "sha256": "e1791eed6b75c181db3a2e757e5932384d7283dd7f111a1ca69068dcbc9d8468"
+        }
+      ],
+      "direct_dependencies": {
+        "Mathlib.Algebra.Algebra.NonUnitalHom": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.ilean",
+            "bytes": 38948,
+            "sha256": "74eeaa7e5f4957d30754dd540e5e62be5fef6bbbdcd6d317ed265760820a383f"
+          },
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.ilean.hash",
+            "bytes": 16,
+            "sha256": "be897c5f58ccd4e3f91a030b6d7f2af5f99097fc8d3c6c8a34813c34db731ef3"
+          },
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.ir",
+            "bytes": 72032,
+            "sha256": "1cac038a6e2916e573c40e26c1c790128d607f6df4f6907ebaaad10d32f62028"
+          },
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.ir.hash",
+            "bytes": 16,
+            "sha256": "1e4438ce72ecee360739cb3976e62b03ce661dc47917dacf94b50aad21a74d71"
+          },
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.olean",
+            "bytes": 1031264,
+            "sha256": "8fbf2eaf7145a94df35d03d02a14ee45ac4efcb0a59fc103c75d153fc4893263"
+          },
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.olean.hash",
+            "bytes": 16,
+            "sha256": "ee8f3f9f5606f18e19c6a4dc0f67c441c48487f2ace2eac93d99b2c06a67944b"
+          },
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.olean.private",
+            "bytes": 620584,
+            "sha256": "e47b421785b26315e1edbf5353dde54af513818f3ce2ccd8fd2da64f9d0f90dc"
+          },
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.olean.private.hash",
+            "bytes": 16,
+            "sha256": "ff41d68567ade212910d10a58e0d2deb63c4c3537e2788ffb6b7a458e12ae7d5"
+          },
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.olean.server",
+            "bytes": 26456,
+            "sha256": "86f844dc360c8d67c502a37bae11b961133fbfb690cc523bf435edcb8aae7647"
+          },
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.olean.server.hash",
+            "bytes": 16,
+            "sha256": "94b0e98df3930406d4ee11eb6244b4528a428674b1b36eed470457a0960b7fc7"
+          },
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/NonUnitalHom.trace",
+            "bytes": 247,
+            "sha256": "34e3bf7a1277290f2da0d346941d00e4871d671f06e9ddcd78d9d3e712abf018"
+          }
+        ]
+      }
+    },
+    {
+      "module": "RequestProject.Reuse.NilpotentSplitTestProduct",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestProduct.json",
+        "bytes": 1677,
+        "sha256": "a1c2432fa712adf22cc7b8c39f961dfe83134aa586daddc97e41b4bbcf641c48"
+      },
+      "source": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NilpotentSplitTestProduct.lean",
+        "bytes": 2727,
+        "sha256": "d83dc3ccc4832866d4ebe0cf66b32040ee3bcef8a38c69322af735b3d0077f8f"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestProduct.log",
+        "bytes": 585,
+        "sha256": "6079b06979aeff511133ebde5699591735b28a30b3072be9bf573fdff98dd0de"
+      },
+      "exit_code": 0,
+      "artifacts": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestProduct.olean",
+          "bytes": 264128,
+          "sha256": "1d39c5c2c6331b00a40f76a7476ec6e0cbab389f7b138e7a990f4b86e06b95c6"
+        }
+      ],
+      "direct_dependencies": {
+        "RequestProject.Reuse.NilpotentSplitTestMap": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestMap.olean",
+            "bytes": 261424,
+            "sha256": "45dbdfd26bb42779a16fb01cbe4f0e9bac1f872f9b53587be78b9f6e85d39e82"
+          }
+        ]
+      }
+    }
+  ],
+  "consumer_dependency_binding_limit": "The focused and consumer probe-only receipts do not record dependency hashes at execution time. This review binds the focused source to the current immediately subsequent named-build dependencies and the explicit consumer imports to the chronological named artifact, all independently hash-verified. It does not invent missing historical dependency hashes or claim that this reviewer recompiled anything.",
+  "preserved_companion_sources": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/checked-annihilated-evaluation-20261107/TruncatedPolynomialAnnihilatedEvaluation.lean",
+      "bytes": 5355,
+      "sha256": "fd607e20c05427c223df777fa2517ecf28fb5cd742982b0608e3e8fc7b99c2f6"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/checked-annihilated-evaluation-20261107/TruncatedPolynomialAnnihilatedEvaluationProbe.lean",
+      "bytes": 5355,
+      "sha256": "fd607e20c05427c223df777fa2517ecf28fb5cd742982b0608e3e8fc7b99c2f6"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/checked-annihilated-evaluation-20261107/TruncatedPolynomialAnnihilatedEvaluationIndependent.lean",
+      "bytes": 1950,
+      "sha256": "15d18a1511cd62f8ce192a646511dda38f651bd6167d2c847be350401e3527a1"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/checked-annihilated-evaluation-20261107/TruncatedPolynomialAnnihilatedEvaluationOriginalTypeConsumer.lean",
+      "bytes": 7329,
+      "sha256": "37098d992e3de374a17452cf01d622d4732195a3b8162ca24802676c6cff043f"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/checked-annihilated-evaluation-20261107/TruncatedPolynomialAnnihilatedEvaluationFailedMissingIncludes.lean",
+      "bytes": 5339,
+      "sha256": "77e67848af4e6831ce313cb7feebe1870d265ff401085de37dd909fee0459295"
+    }
+  ],
+  "producer_validation": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/checked-annihilated-evaluation-20261107/VALIDATION.json",
+    "bytes": 10100,
+    "sha256": "072481dea63a3b89a5316724387906afa09e69b0562839f5e12d82102afd8730"
+  },
+  "producer_scope": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/checked-annihilated-evaluation-20261107/SCOPE.md",
+    "bytes": 1714,
+    "sha256": "3e76f1e8b0421a3269288c52c55db4c7f653cf829b170207b7fb98f12418b815"
+  },
+  "supplementary_probe": {
+    "gate": "supplementary_successful_probe",
+    "receipt": {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/TruncatedPolynomialAnnihilatedEvaluationProbe-20261107T040056Z.json",
+      "bytes": 955,
+      "sha256": "861e676078c8aaa64744c8055b6b1336cd72ca0ef3fb08f0b111199cce32475c"
+    },
+    "source": {
+      "path": "/tmp/vasiu-annihilated-evaluation/TruncatedPolynomialAnnihilatedEvaluationProbe.lean",
+      "bytes": 5355,
+      "sha256": "fd607e20c05427c223df777fa2517ecf28fb5cd742982b0608e3e8fc7b99c2f6"
+    },
+    "log": {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/TruncatedPolynomialAnnihilatedEvaluationProbe-20261107T040056Z.log",
+      "bytes": 580,
+      "sha256": "6fa429f3acf1a8b50b1d74fd7d6b2c52591caa15525f9ec7a964a4a480f23f16"
+    },
+    "compiler": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "bytes": 9024,
+      "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+    },
+    "exit_code": 0,
+    "start_utc": "2026-11-07T04:00:56.370963+00:00",
+    "finish_utc": "2026-11-07T04:01:03.978015+00:00",
+    "command": [
+      "timeout",
+      "--kill-after=5s",
+      "180",
+      "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+      "--profile",
+      "-DElab.async=false",
+      "-j1",
+      "-M6500",
+      "-DmaxHeartbeats=200000",
+      "-DsynthInstance.maxHeartbeats=20000",
+      "/tmp/vasiu-annihilated-evaluation/TruncatedPolynomialAnnihilatedEvaluationProbe.lean"
+    ],
+    "artifacts": [],
+    "direct_dependencies_recorded_at_run": {},
+    "axioms": {}
+  },
+  "failure_history": [
+    {
+      "gate": "failed_initial_probe",
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/TruncatedPolynomialAnnihilatedEvaluationProbe-20261107T040033Z.json",
+        "bytes": 955,
+        "sha256": "46d6c941e26acf0915c5e804ef75e43515d3a7e68c7e8a9e4d58053b78137946"
+      },
+      "source": {
+        "path": "/tmp/vasiu-annihilated-evaluation/TruncatedPolynomialAnnihilatedEvaluationFailedMissingIncludes.lean",
+        "bytes": 5339,
+        "sha256": "77e67848af4e6831ce313cb7feebe1870d265ff401085de37dd909fee0459295"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/focused/TruncatedPolynomialAnnihilatedEvaluationProbe-20261107T040033Z.log",
+        "bytes": 1500,
+        "sha256": "8eb97690dd21c73285023335bded78603fdd9a6164c602c820cf13c4d604aab4"
+      },
+      "compiler": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "bytes": 9024,
+        "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+      },
+      "exit_code": 1,
+      "start_utc": "2026-11-07T04:00:33.734071+00:00",
+      "finish_utc": "2026-11-07T04:00:41.498195+00:00",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/official-toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/tmp/vasiu-annihilated-evaluation/TruncatedPolynomialAnnihilatedEvaluationProbe.lean"
+      ],
+      "artifacts": [],
+      "direct_dependencies_recorded_at_run": {},
+      "axioms": {},
+      "reason": "The component theorem used hP and h in its proof but these proof arguments were absent from its conclusion; Lean reported unknown identifiers and the resulting unsolved goal. The sole source repair added include hP h in immediately before this theorem.",
+      "source_path_note": "The original probe path was reused for the corrected source. This preserved failed-source copy, not the current probe path, matches the failed receipt hash."
+    }
+  ],
+  "failure_history_status": "One ordinary initial proof elaboration failure is retained with matching failed-source, receipt and log hashes. The single explicit section-inclusion repair was followed by a passing probe and all four terminal fixed-cap gates. No cap increase or weakening of the intended bounds/annihilation contract occurred.",
+  "probe_location_note": "Producer used /tmp because /private/tmp was absent and outside the writable roots; no denied filesystem operation was attempted.",
+  "nonclaims": [
+    "No actual Vasiu G-coordinate fiber identity.",
+    "No actual Vasiu G-product comparison or specialization of split exactness.",
+    "No representation theorem, universal property, or coordinate bijection.",
+    "No accepted M1910 and no new milestone allocation.",
+    "No publication, upload, freeze, broad build, or global report."
+  ],
+  "remaining_blocker": "This prerequisite is complete. The actual Vasiu G-product comparison and subsequent actual G-coordinate fiber identity still require their own native G-object maps, exactness/split comparison, and compatibility proofs; none follows merely from this algebra-map identity."
+}

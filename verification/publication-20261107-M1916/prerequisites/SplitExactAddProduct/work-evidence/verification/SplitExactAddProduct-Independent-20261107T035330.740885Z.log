@@ -1,0 +1,19 @@
+import took 1.07s
+'VasiuSplitExactAddProduct.splitExactAddProductEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.112ms
+	compilation (IR) 0.483ms
+	compilation (LCNF base) 0.89ms
+	compilation (LCNF mono) 0.241ms
+	elaboration 109ms
+	fix level params 0.967ms
+	import 1.07s
+	initialization 31.9ms
+	instantiate metavars 0.128ms
+	interpretation 162ms
+	linting 5.86ms
+	parsing 3.39ms
+	process pre-definitions 5.04ms
+	share common exprs 2.24ms
+	type checking 19.2ms
+	typeclass inference 110ms

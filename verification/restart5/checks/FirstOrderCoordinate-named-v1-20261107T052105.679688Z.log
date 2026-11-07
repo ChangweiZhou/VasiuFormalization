@@ -1,0 +1,299 @@
+import took 2.04s
+interpretation of PiNotation.delabPi._boxed took 127ms
+typeclass inference of CoeFun took 481ms
+tactic execution of Lean.Parser.Tactic.refine took 201ms
+tactic execution of Lean.Parser.Tactic.exact took 213ms
+tactic execution of Lean.Parser.Tactic.change took 577ms
+type checking took 482ms
+elaboration took 707ms
+typeclass inference of AddCommGroup took 100ms
+typeclass inference of AddCommMonoid took 439ms
+typeclass inference of Add took 306ms
+typeclass inference of AddCommMonoid took 347ms
+typeclass inference of AddCommMonoid took 369ms
+typeclass inference of AddCommGroup took 113ms
+typeclass inference of AddCommMonoid took 424ms
+typeclass inference of AddCommMonoid took 368ms
+typeclass inference of Module took 306ms
+tactic execution of Lean.Parser.Tactic.refine took 181ms
+typeclass inference of Add took 375ms
+typeclass inference of Add took 280ms
+tactic execution of Lean.Parser.Tactic.exact took 2.42s
+let-to-have transformation took 497ms
+type checking took 1.42s
+elaboration took 900ms
+RequestProject/Reuse/WittCharPRestrictedWindowFirstOrderCoordinateBijective.lean:189:13: warning: unused variable `b`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+typeclass inference of AddCommMonoid took 426ms
+typeclass inference of AddCommMonoid took 390ms
+typeclass inference of AddCommMonoid took 302ms
+typeclass inference of Module took 349ms
+typeclass inference of AddCommMonoid took 401ms
+typeclass inference of Add took 395ms
+typeclass inference of Add took 383ms
+type checking took 110ms
+let-to-have transformation took 397ms
+let-to-have transformation took 1.18s
+type checking took 598ms
+process pre-definitions took 157ms
+elaboration took 294ms
+typeclass inference of AddCommGroup took 125ms
+typeclass inference of AddCommMonoid took 442ms
+typeclass inference of CoeFun took 362ms
+typeclass inference of AddCommMonoid took 462ms
+typeclass inference of AddCommMonoid took 295ms
+typeclass inference of Module took 357ms
+typeclass inference of AddCommMonoid took 403ms
+typeclass inference of Add took 430ms
+typeclass inference of CoeFun took 469ms
+typeclass inference of AddCommGroup took 371ms
+tactic execution of Lean.Parser.Tactic.refine took 130ms
+typeclass inference of CoeFun took 426ms
+typeclass inference of CoeFun took 393ms
+tactic execution of Lean.Parser.Tactic.refine took 262ms
+typeclass inference of CoeFun took 426ms
+tactic execution of Lean.Parser.Tactic.refine took 199ms
+tactic execution of Lean.Parser.Tactic.refine took 709ms
+typeclass inference of AddCommGroup took 332ms
+typeclass inference of AddCommGroup took 348ms
+typeclass inference of Module took 346ms
+tactic execution of Lean.Parser.Tactic.refine took 215ms
+interpretation of Lean.Elab.Tactic._aux_Mathlib_Tactic_Widget_Calc___elabRules_Lean_calcTactic_1._boxed took 225ms
+let-to-have transformation took 545ms
+type checking took 804ms
+elaboration took 734ms
+typeclass inference of AddCommMonoid took 432ms
+typeclass inference of CoeFun took 350ms
+typeclass inference of CoeFun took 429ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 1.68s
+let-to-have transformation took 444ms
+type checking took 660ms
+elaboration took 438ms
+typeclass inference of AddCommGroup took 113ms
+typeclass inference of AddCommGroup took 114ms
+typeclass inference of AddCommMonoid took 528ms
+typeclass inference of CoeFun took 353ms
+typeclass inference of CoeFun took 474ms
+tactic execution of Lean.Parser.Tactic.refine took 182ms
+let-to-have transformation took 542ms
+type checking took 596ms
+elaboration took 514ms
+VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_squareZero_tensor.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (W :
+    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+  (hmul :
+    ∀ (x y : VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X), Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} x y) 0),
+  let source :=
+    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) A
+      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W);
+  let G :=
+    CategoryTheory.Functor.obj.{u_3, max (u_1 + 1) u_3, max u_1 (u_3 + 1), max (u_1 + 1) (u_3 + 1)}
+      (VasiuICM.wittCharPRestrictedWindowNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn) W;
+  have β := VasiuICM.wittCharPRestrictedWindowSquareZeroTensorAddEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn W X hmul;
+  ∀ (r : Nat) (i : Fin r → VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X) (b : Fin r → source),
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (Equiv.toFun.{max (u_1 + 1) (u_3 + 1), max (u_1 + 1) (u_3 + 1)} (AddEquiv.toEquiv.{max u_1 u_3, max u_1 u_3} β)
+        ((AddCommGrpCat.Hom.hom.{max u_1 u_3}
+            (CategoryTheory.Functor.map.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)} G
+              (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, 0, u_1} A (Fin r) X i 1
+                (VasiuICM.TruncatedPolynomialNilEvaluation.augmentation_square_zero_of_mul_zero.{u_1, u_1} A X hmul))))
+          (VasiuICM.wittCharPRestrictedWindowFirstOrderValue.{u_1, u_2, u_3} p A k ρ hρ n hn W r b)))
+      (∑ j, TensorProduct.tmul.{u_1, u_1, max u_1 u_3} A (i j) (b j))
+'VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_squareZero_tensor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.53s
+VasiuICM.wittCharPRestrictedWindowFirstOrderCoordinateAddEquiv.{u_1, u_2,
+  u_3} : (p : Nat) →
+  [inst : Fact (Nat.Prime p)] →
+    (A : Type u_1) →
+      [inst_1 : CommRing.{u_1} A] →
+        [inst_2 : CharP.{u_1} A p] →
+          (k : Type u_2) →
+            [inst_3 : Field.{u_2} k] →
+              [inst_4 : CharP.{u_2} k p] →
+                [inst_5 : PerfectRing.{u_2} k p] →
+                  (ρ : RingHom.{u_1, u_2} A k) →
+                    (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) →
+                      (n : Nat) →
+                        (hn :
+                            Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n)
+                              Bot.bot.{u_1}) →
+                          (W :
+                              VasiuICM.WeakFrameWindow.{u_1, u_3}
+                                (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+                                (RingHom.ker.{u_1, u_1, u_1}
+                                  (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+                                (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+                                (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn)) →
+                            (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A) →
+                              (∀ (x y : VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X),
+                                  Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} x y) 0) →
+                                let source :=
+                                  VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+                                    (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W)
+                                    (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+                                    (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W)
+                                    (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+                                    (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W)
+                                    (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+                                    (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) A
+                                    (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W);
+                                (r : Nat) →
+                                  Module.Basis.{0, u_1, max u_1 u_3} (Fin r) A source →
+                                    AddEquiv.{u_1, max u_1 u_3}
+                                      (Fin r → VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X)
+                                      ↑(CategoryTheory.Functor.obj.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)}
+                                          (CategoryTheory.Functor.obj.{u_3, max (u_1 + 1) u_3, max u_1 (u_3 + 1),
+                                              max (u_1 + 1) (u_3 + 1)}
+                                            (VasiuICM.wittCharPRestrictedWindowNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ
+                                              hρ n hn)
+                                            W)
+                                          X)
+'VasiuICM.wittCharPRestrictedWindowFirstOrderCoordinateAddEquiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.34s
+VasiuICM.wittCharPRestrictedWindowFirstOrderCoordinateAddEquiv_apply.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (W :
+    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+  (hmul :
+    ∀ (x y : VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X), Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} x y) 0),
+  let source :=
+    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) A
+      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W);
+  ∀ (r : Nat) (b : Module.Basis.{0, u_1, max u_1 u_3} (Fin r) A source)
+    (i : Fin r → VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X),
+    Eq.{max (u_1 + 1) (u_3 + 1)}
+      (Equiv.toFun.{u_1 + 1, max (u_1 + 1) (u_3 + 1)}
+        (AddEquiv.toEquiv.{u_1, max u_1 u_3}
+          (VasiuICM.wittCharPRestrictedWindowFirstOrderCoordinateAddEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn W X hmul r b))
+        i)
+      ((AddCommGrpCat.Hom.hom.{max u_1 u_3}
+          (CategoryTheory.Functor.map.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)}
+            (CategoryTheory.Functor.obj.{u_3, max (u_1 + 1) u_3, max u_1 (u_3 + 1), max (u_1 + 1) (u_3 + 1)}
+              (VasiuICM.wittCharPRestrictedWindowNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn) W)
+            (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, 0, u_1} A (Fin r) X i 1
+              (VasiuICM.TruncatedPolynomialNilEvaluation.augmentation_square_zero_of_mul_zero.{u_1, u_1} A X hmul))))
+        (VasiuICM.wittCharPRestrictedWindowFirstOrderValue.{u_1, u_2, u_3} p A k ρ hρ n hn W r ⇑b))
+'VasiuICM.wittCharPRestrictedWindowFirstOrderCoordinateAddEquiv_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.39s
+VasiuICM.wittCharPRestrictedWindowFirstOrderCoordinateAddEquiv_symm_apply.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (W :
+    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+  (hmul :
+    ∀ (x y : VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X), Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} x y) 0),
+  let source :=
+    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) A
+      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W);
+  ∀ (r : Nat) (b : Module.Basis.{0, u_1, max u_1 u_3} (Fin r) A source)
+    (z :
+      ↑(CategoryTheory.Functor.obj.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)}
+          (CategoryTheory.Functor.obj.{u_3, max (u_1 + 1) u_3, max u_1 (u_3 + 1), max (u_1 + 1) (u_3 + 1)}
+            (VasiuICM.wittCharPRestrictedWindowNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn) W)
+          X)),
+    Eq.{u_1 + 1}
+      ((AddEquiv.symm.{u_1, max u_1 u_3}
+          (VasiuICM.wittCharPRestrictedWindowFirstOrderCoordinateAddEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn W X hmul r b))
+        z)
+      fun j =>
+      ((TensorProduct.equivFinsuppOfBasisRight.{u_1, u_1, max u_1 u_3, 0} b)
+          ((VasiuICM.wittCharPRestrictedWindowSquareZeroTensorAddEquiv.{u_1, u_2, u_3} p A k ρ hρ n hn W X hmul) z))
+        j
+'VasiuICM.wittCharPRestrictedWindowFirstOrderCoordinateAddEquiv_symm_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.36s
+VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_squareZero_bijective.{u_1, u_2,
+  u_3} : ∀ (p : Nat) [inst : Fact (Nat.Prime p)] (A : Type u_1) [inst_1 : CommRing.{u_1} A] [inst_2 : CharP.{u_1} A p]
+  (k : Type u_2) [inst_3 : Field.{u_2} k] [inst_4 : CharP.{u_2} k p] [inst_5 : PerfectRing.{u_2} k p]
+  (ρ : RingHom.{u_1, u_2} A k) (hρ : Function.Surjective.{u_1 + 1, u_2 + 1} ⇑ρ) (n : Nat)
+  (hn : Eq.{u_1 + 1} (HPow.hPow.{u_1, 0, u_1} (RingHom.ker.{u_1, u_2, max u_1 u_2} ρ) n) Bot.bot.{u_1})
+  (W :
+    VasiuICM.WeakFrameWindow.{u_1, u_3} (↥(VasiuICM.wittCharPRestrictedSubring.{u_1, u_2} p A k ρ hρ n hn))
+      (RingHom.ker.{u_1, u_1, u_1} (VasiuICM.wittCharPRestrictedConstantCoeff.{u_1, u_2} p A k ρ hρ n hn))
+      (VasiuICM.wittCharPRestrictedFrobenius.{u_1, u_2} p A k ρ hρ n hn)
+      (VasiuICM.wittCharPRestrictedDividedFrobenius.{u_1, u_2} p A k ρ hρ n hn))
+  (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_1} A)
+  (hmul :
+    ∀ (x y : VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_1} X), Eq.{u_1 + 1} (HMul.hMul.{u_1, u_1, u_1} x y) 0),
+  let s.olean serialization took 29.5s
+ource :=
+    VasiuICM.wittCharPModuleChosenTangent.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn
+      (VasiuICM.WeakFrameWindow.carrier.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.hodge.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.ideal_hodge.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.divided.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.frobenius.{u_1, u_3} W) (VasiuICM.WeakFrameWindow.ideal_action.{u_1, u_3} W)
+      (VasiuICM.WeakFrameWindow.divided_span.{u_1, u_3} W) A
+      (VasiuICM.WeakFrameWindow.quotient_projective.{u_1, u_3} W);
+  ∀ (r : Nat) (b : Module.Basis.{0, u_1, max u_1 u_3} (Fin r) A source),
+    Function.Bijective.{u_1 + 1, max (u_1 + 1) (u_3 + 1)} fun i =>
+      (AddCommGrpCat.Hom.hom.{max u_1 u_3}
+          (CategoryTheory.Functor.map.{u_1, max u_1 u_3, u_1 + 1, max (u_1 + 1) (u_3 + 1)}
+            (CategoryTheory.Functor.obj.{u_3, max (u_1 + 1) u_3, max u_1 (u_3 + 1), max (u_1 + 1) (u_3 + 1)}
+              (VasiuICM.wittCharPRestrictedWindowNilFunctor.{u_1, u_2, u_1, u_3} p A k ρ hρ n hn) W)
+            (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, 0, u_1} A (Fin r) X i 1
+              (VasiuICM.TruncatedPolynomialNilEvaluation.augmentation_square_zero_of_mul_zero.{u_1, u_1} A X hmul))))
+        (VasiuICM.wittCharPRestrictedWindowFirstOrderValue.{u_1, u_2, u_3} p A k ρ hρ n hn W r ⇑b)
+'VasiuICM.wittCharPRestrictedWindowFirstOrderValue_evaluation_squareZero_bijective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 1.44s
+cumulative profiling times:
+	.olean serialization 29.5s
+	attribute application 2.47ms
+	compilation (LCNF base) 15.3ms
+	congr simp thm 0.306ms
+	elaboration 10.8s
+	fix level params 16.1ms
+	import 2.04s
+	initialization 34.6ms
+	instantiate metavars 94.9ms
+	interpretation 865ms
+	let-to-have transformation 3.61s
+	linting 58.2ms
+	parsing 20.5ms
+	process pre-definitions 181ms
+	share common exprs 46.1ms
+	simp 1.69ms
+	tactic execution 8.27s
+	type checking 5.13s
+	typeclass inference 20s

@@ -1,0 +1,52 @@
+{
+  "stage": "SquareZeroTangent-evaluation-v1",
+  "module": null,
+  "start_utc": "2026-11-07T05:08:07.917510+00:00",
+  "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/square-zero-test-tangent-bridge-source-20261107/WittCharPRestrictedWindowSquareZeroEvaluationOriginalTypeConsumer.lean",
+  "source_sha256": "c5f3f41fd6aa66742bbedc06bea388eaff01856e8c3c983a626a96ac1fbada5e",
+  "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/square-zero-test-tangent-bridge-source-20261107/verification/SquareZeroTangent-evaluation-v1-20261107T050807.914333Z.source.lean",
+  "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/square-zero-test-tangent-bridge-source-20261107/WittCharPRestrictedWindowSquareZeroEvaluationOriginalTypeConsumer.lean"
+  ],
+  "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+  "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+  "direct_dependencies": {
+    "RequestProject.Reuse.WittCharPRestrictedWindowSquareZeroTangentBridge": [
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/WittCharPRestrictedWindowSquareZeroTangentBridge.olean",
+        "bytes": 781824,
+        "sha256": "7ece878a31e6ac2875573a6f2533c78fd78590bb616c070089a431d75be8c40b"
+      }
+    ],
+    "RequestProject.Reuse.TruncatedPolynomialFirstOrderEvaluationFactor": [
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialFirstOrderEvaluationFactor.olean",
+        "bytes": 366680,
+        "sha256": "a491452697e6bce6b56f78acbb52410dd43e903d86fa05f495d7712e5ff4a8b0"
+      }
+    ],
+    "RequestProject.Reuse.TruncatedPolynomialNilEvaluationTargetNaturality": [
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluationTargetNaturality.olean",
+        "bytes": 263576,
+        "sha256": "ccb4fa106a20e19c9b5a6606619cc78c51d3cc58cb2571f289e41bb273a7ce07"
+      }
+    ]
+  },
+  "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/square-zero-test-tangent-bridge-source-20261107/verification/SquareZeroTangent-evaluation-v1-20261107T050807.914333Z.log",
+  "exit_code": 0,
+  "finish_utc": "2026-11-07T05:08:14.539220+00:00",
+  "log_sha256": "eb5efe4d43c6a7ae9ad2ac40d2f4f3f252c59296a25721e6394057e3e57d25d0"
+}

@@ -1,0 +1,61 @@
+{
+  "sources": 11,
+  "files": 165,
+  "successful_receipts": 34,
+  "closure": 372,
+  "missing": [],
+  "extra_dependencies": [
+    "RequestProject/Reuse/TruncatedPolynomialAnnihilatedEvaluation.lean",
+    "RequestProject/Reuse/AnnihilatedIdealAddition.lean",
+    "RequestProject/Reuse/SplitExactAddProduct.lean"
+  ],
+  "independent_reviews": [
+    {
+      "milestone": 1910,
+      "review": "M1910_ACTUAL_NIL_FUNCTOR_PRODUCT_REVIEW.json",
+      "verdict": "accepted_actual_augmentation_nil_functor_product_only",
+      "sha256": "652062a174441659d2f7a7eb36cabf61615d75b6ddbfaa9697f7588a018f261b"
+    },
+    {
+      "milestone": 1911,
+      "review": "M1911_ACTUAL_NIL_EVALUATION_TRANSLATION_REVIEW.json",
+      "verdict": "accepted_actual_G_annihilated_addition_and_bounded_evaluation_translation_only",
+      "sha256": "9172fc04ab3d6f3a64623059ab873c37ba3a547dc277052aeb6d26904b7f82b3"
+    },
+    {
+      "milestone": 1912,
+      "review": "M1912_ACTUAL_FIRST_ORDER_EVALUATION_FACTOR_REVIEW.json",
+      "verdict": "accepted_actual_first_order_evaluation_factor_only",
+      "sha256": "800d00024bd2f5c85ff47637675b21d2fb5316c10a525b2faeaf4f6694cbc46d"
+    },
+    {
+      "milestone": 1913,
+      "review": "M1913_ACTUAL_FINITE_NIL_EVALUATION_TRANSLATION_REVIEW.json",
+      "verdict": "accepted_actual_finite_G_bounded_evaluation_translation_only",
+      "sha256": "ba526b77a0c050e16a98e5f034d9c1e56c1b5557cae508024620ddb3d9be8bf3"
+    },
+    {
+      "milestone": 1914,
+      "review": "M1914_ACTUAL_FIRST_ORDER_TANGENT_DERIVATIVE_REVIEW.json",
+      "verdict": "accepted_actual_first_order_tangent_derivative_only",
+      "sha256": "9c8b7e2e30ca924590ee2204513769c36c7d79c33bc02fcc2632133b18fa59c7"
+    },
+    {
+      "milestone": 1915,
+      "review": "M1915_ACTUAL_SQUARE_ZERO_TEST_TANGENT_BRIDGE_REVIEW.json",
+      "verdict": "accepted_actual_square_zero_test_tangent_bridge_only",
+      "sha256": "2330c6c2c64f5fdcc5a6ccffd41277c6165c91fb5eea5776b3854251896237de"
+    },
+    {
+      "milestone": 1916,
+      "review": "M1916_ACTUAL_FIRST_ORDER_COORDINATE_BIJECTION_REVIEW.json",
+      "verdict": "accepted_actual_first_order_coordinate_bijection_for_supplied_basis_only",
+      "sha256": "dd2a7a93b80091aa39380a83e58d11d088aa3b46cb73021d851b256984c43dc8"
+    }
+  ],
+  "excluded_count": 466,
+  "prerequisite_checks": 12,
+  "cache802_source_revision_matches": 11,
+  "dependency_closure_satisfied": true,
+  "whole_repository_build": false
+}

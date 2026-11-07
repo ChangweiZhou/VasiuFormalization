@@ -1,0 +1,1998 @@
+{
+  "verdict": "accepted_actual_first_order_evaluation_factor_only",
+  "review_utc": "2026-11-07T04:35:53.698010+00:00",
+  "milestone_label": "M1912",
+  "milestone_allocated_by_this_review": null,
+  "module": "RequestProject.Reuse.TruncatedPolynomialFirstOrderEvaluationFactor",
+  "method": "Independent narrow source, full native-type, constructor/field/readback, standard-axiom and current-byte receipt/log/compiler/archive/artifact/dependency review. No compiler invocation, Lean source edit, source upload, transfer retry, publication, dependency rebuild, broad build or global audit was performed by this reviewer. Only this requested focused review record was written.",
+  "source": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialFirstOrderEvaluationFactor.lean",
+    "bytes": 8572,
+    "sha256": "14dbfe33e28ed9741dea3561fcc01604da83a33801215ac19b1bd5035b7c7ad5"
+  },
+  "draft_source": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactor.lean",
+    "bytes": 8572,
+    "sha256": "14dbfe33e28ed9741dea3561fcc01604da83a33801215ac19b1bd5035b7c7ad5"
+  },
+  "named_artifact": {
+    "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialFirstOrderEvaluationFactor.olean",
+    "bytes": 366680,
+    "sha256": "a491452697e6bce6b56f78acbb52410dd43e903d86fa05f495d7712e5ff4a8b0"
+  },
+  "terminal_manifest": {
+    "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/M1912_FIRST_ORDER_FACTOR_TERMINAL_CHECK_SUMMARY.json",
+    "bytes": 7733,
+    "sha256": "92f7000e79c07ecdd50526eae6056b479f66321e764bbbb3c75be1944394f9ea"
+  },
+  "native_signature": {
+    "base": "A : Type uA with CommRing A, with no characteristic or field hypothesis.",
+    "variables": "σ : Type uσ is arbitrary; no Finite, Fintype or DecidableEq instance is assumed.",
+    "target": "X : AugmentationNilAlgebra.{uA,uX} A, retaining X.carrier, X.ringStructure, X.moduleStructure, X.scalarTower and X.commutingScalars.",
+    "assignment": "v : σ → X.carrier.",
+    "independent_universes": [
+      "uA",
+      "uσ",
+      "uX"
+    ],
+    "source_carrier_universe": "max uA uσ",
+    "primary_hypothesis": "hmul : ∀ x y : X.carrier, x * y = 0, referring to the existing X multiplication.",
+    "primary_endpoint": "evaluation A σ X v (j+1) (firstOrderTargetBound A X (augmentation_square_zero_of_mul_zero A X hmul) j) = (evaluation A σ X v 1 (augmentation_square_zero_of_mul_zero A X hmul)).comp (toFirstOrder A σ j)",
+    "stage_index": "Stage j is J_(j+1), where J_n is the image of the native variable ideal in MvPolynomial σ A / m^(n+1). π_0=id on J_1; π_(j+1)=π_j.comp(step(j+1)).",
+    "additional_factor_identity_or_bound_hypothesis": false,
+    "no_accidental_section_h2_in_primary_endpoint": true,
+    "lets_and_includes": "No new let-bound G or window data occur. No include directive introduces a hidden hypothesis. The exact elaborated compact types record every exported binder; the section h2 is absent from the primary multiplication endpoint.",
+    "finite_boundary": "The checked raw Fin r consumer instantiates uσ=0 and Y : AugmentationNilAlgebra.{uA,uA} A. It does not establish a Fin r specialization or universe bridge for a G wrapper whose σ lies in Type uA."
+  },
+  "semantic_findings": [
+    "augmentation_square_zero_of_mul_zero proves K^2=bottom using Ideal.mul_le and Unitization.ext. In snd_mul it retains the actual X*X term until hmul kills it; it does not replace the target multiplication.",
+    "firstOrderTargetBound derives the exact exponent ((j+1)+1) from K^2=bottom by ideal-power antitonicity and 2≤j+2. The category nilpotence witness is not selected and no higher bound is assumed in the primary endpoint.",
+    "toFirstOrder is the literal recursive composition of native step homomorphisms, not an independently selected quotient map. Its zero case is identity on J1, not J0.",
+    "Representative and generator readbacks use the actual variable-ideal subtype and Ideal.Quotient.mk. Surjectivity is proved by lifting a J1 representative back to J_(j+1).",
+    "The accepted factorization proof performs induction on a pointwise statement using the accepted evaluation_step_apply at degree k+1, then applies DFunLike.ext once. The proof-only repair changes neither the native signature nor the mathematical assumptions.",
+    "evaluation_comp_toFirstOrder_bound retains an arbitrary supplied bound proof only as a weaker compatibility readback, after the stronger theorem has already derived the bound. evaluation_bound_irrel reconciles those proofs.",
+    "The original-type consumer checks all 12 exports at explicit raw Ideal.map / Ideal.span / quotient subtype endpoints, not merely aliases.",
+    "The original-type consumer checks the exact native object constructor ofPositivePowEqBot and its carrier by rfl, together with the native quotient multiplication. No replacement source or target algebra is used.",
+    "The original-type consumer checks the whole native NonUnitalAlgHom constructor, covering toFun, map_zero, map_add, map_mul and map_smul, and separately consumes these operation laws. Fully typed NonUnitalAlgHom methods avoid generic class inference timeouts without weakening the checks.",
+    "Literal ambientEval.snd bodies, representative and generator readbacks, stage 0/1/2 identities, raw Fin r specialization, and independent source/target universe readbacks all pass.",
+    "All 12 exports have complete compact, proof-inclusive, universe-explicit, full-name type output in Independent-v3 with no ellipses. The final original-type consumer independently prints the same surface and its two named native declarations.",
+    "All final axioms are exactly propext, Classical.choice and Quot.sound. No sorry, admit, custom axiom, unsafe or native_decide occurs in accepted reviewed sources.",
+    "All four selected gates are terminal exit 0 on current bytes. Every candidate attempt was serial and used unchanged fixed compiler caps. The final companion imports bind the exact accepted named artifact.",
+    "The imported project dependency closure has 10 modules. Current source hashes, terminal successful receipts, logs, compiler/archive identifiers and all 109 unique recorded artifact/dependency files match. All six inspected donor sources remain unchanged."
+  ],
+  "exports": [
+    {
+      "export": "VasiuICM.TruncatedPolynomialNilEvaluation.augmentation_square_zero_of_mul_zero",
+      "complete_compact_type": "VasiuICM.TruncatedPolynomialNilEvaluation.augmentation_square_zero_of_mul_zero.{u_1,\n  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A),\n  (∀ (x y : VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} X), Eq.{u_2 + 1} (HMul.hMul.{u_2, u_2, u_2} x y) 0) →\n    Eq.{(max u_1 u_2) + 1}\n      (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}\n        (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}\n          (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} X)))\n        2)\n      Bot.bot.{max u_1 u_2}",
+      "type_text_sha256": "4e2347f8bc96ac9b5c3a1bcda63d9d8bfd94056d405b5502d2b5da6cd4296217",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "export": "VasiuICM.TruncatedPolynomialNilEvaluation.firstOrderTargetBound",
+      "complete_compact_type": "VasiuICM.TruncatedPolynomialNilEvaluation.firstOrderTargetBound.{u_1,\n  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_2} A),\n  Eq.{(max u_1 u_2) + 1}\n      (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}\n        (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}\n          (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} X)))\n        2)\n      Bot.bot.{max u_1 u_2} →\n    ∀ (j : Nat),\n      Eq.{max (u_1 + 1) (u_2 + 1)}\n        (HPow.hPow.{max u_1 u_2, 0, max u_1 u_2}\n          (RingHom.ker.{max u_1 u_2, u_1, max u_1 u_2}\n            (VasiuNilpotentSplitTest.augmentation.{u_1, u_2} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_2} X)))\n          (HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} j 1) 1))\n        Bot.bot.{max u_1 u_2}",
+      "type_text_sha256": "2fb7e30ded6e17d3118aaba01c20483cd668442402a8eb06c70c44849438d432",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "export": "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder",
+      "complete_compact_type": "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1,\n  u_2} : (A : Type u_1) →\n  [inst : CommRing.{u_1} A] →\n    (σ : Type u_2) →\n      (j : Nat) →\n        NonUnitalAlgHom.{u_1, u_1, max u_1 u_2, max u_1 u_2} (MonoidHom.id.{u_1} A)\n          (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, max u_1 u_2}\n            (VasiuICM.TruncatedPolynomialNilAlgebra.object.{u_1, u_2} A σ (HAdd.hAdd.{0, 0, 0} j 1)))\n          (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, max u_1 u_2}\n            (VasiuICM.TruncatedPolynomialNilAlgebra.object.{u_1, u_2} A σ 1))",
+      "type_text_sha256": "39d589f4360249b0b7c3cb82bde48260a6c1b0b24dc29a10ec9d8bed33999d62",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "export": "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_zero",
+      "complete_compact_type": "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_zero.{u_1,\n  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2),\n  Eq.{max (u_1 + 1) (u_2 + 1)} (VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ 0)\n    (NonUnitalAlgHom.id.{u_1, max u_1 u_2} A\n      (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, max u_1 u_2}\n        (VasiuICM.TruncatedPolynomialNilAlgebra.object.{u_1, u_2} A σ 1)))",
+      "type_text_sha256": "bb6a1110e31d74a0ca777a5e43d5d5eff0cb40485cd76b4e4c3fc2fc0c9d0ccf",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "export": "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_succ",
+      "complete_compact_type": "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_succ.{u_1,\n  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (j : Nat),\n  Eq.{max (u_1 + 1) (u_2 + 1)}\n    (VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ (HAdd.hAdd.{0, 0, 0} j 1))\n    (NonUnitalAlgHom.comp.{u_1, u_1, max u_1 u_2, max u_1 u_2, max u_1 u_2, u_1}\n      (VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j)\n      (VasiuICM.TruncatedPolynomialNilAlgebra.step.{u_1, u_2} A σ (HAdd.hAdd.{0, 0, 0} j 1)))",
+      "type_text_sha256": "9aa016ab359630ac275fc6dd47337d9f128cd09bf9f58b157d52e5afb8b4fa08",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "export": "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_mkIdeal",
+      "complete_compact_type": "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_mkIdeal.{u_1,\n  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (j : Nat)\n  (p : ↥(VasiuICM.TruncatedPolynomialNilAlgebra.variableIdeal.{u_1, u_2} A σ)),\n  Eq.{max (u_1 + 1) (u_2 + 1)}\n    ((VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j)\n      (VasiuICM.TruncatedPolynomialNilAlgebra.mkIdeal.{u_1, u_2} A σ (HAdd.hAdd.{0, 0, 0} j 1) p))\n    (VasiuICM.TruncatedPolynomialNilAlgebra.mkIdeal.{u_1, u_2} A σ 1 p)",
+      "type_text_sha256": "179ad81736ba2e7458974363b11b474fd51abd4146b35a3b1881766d381e101d",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "export": "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_generator",
+      "complete_compact_type": "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_generator.{u_1,\n  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (j : Nat) (i : σ),\n  Eq.{max (u_1 + 1) (u_2 + 1)}\n    ((VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j)\n      (VasiuICM.TruncatedPolynomialNilEvaluation.generator.{u_1, u_2} A σ (HAdd.hAdd.{0, 0, 0} j 1) i))\n    (VasiuICM.TruncatedPolynomialNilEvaluation.generator.{u_1, u_2} A σ 1 i)",
+      "type_text_sha256": "7c03cffb9cb8262f557953f8b06a9edeb670a1eb6ac6f66fbc901fb541623662",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "export": "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_surjective",
+      "complete_compact_type": "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_surjective.{u_1,\n  u_2} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (j : Nat),\n  Function.Surjective.{max (u_1 + 1) (u_2 + 1), max (u_1 + 1) (u_2 + 1)}\n    ⇑(VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j)",
+      "type_text_sha256": "4d2b49018eb552af4e4293d225ee657058e4363ce9e71ffc53d9d7836cc4aa41",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "export": "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder",
+      "complete_compact_type": "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder.{u_1, u_2,\n  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_3} A)\n  (v : σ → VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)\n  (h2 :\n    Eq.{(max u_1 u_3) + 1}\n      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}\n        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}\n          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)))\n        2)\n      Bot.bot.{max u_1 u_3})\n  (j : Nat),\n  Eq.{max (max (u_1 + 1) (u_3 + 1)) (u_2 + 1)}\n    (NonUnitalAlgHom.comp.{u_1, u_1, max u_1 u_2, max u_1 u_2, u_3, u_1}\n      (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v 1 h2)\n      (VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j))\n    (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v (HAdd.hAdd.{0, 0, 0} j 1)\n      (VasiuICM.TruncatedPolynomialNilEvaluation.firstOrderTargetBound.{u_1, u_3} A X h2 j))",
+      "type_text_sha256": "95ad4676f3a8855a88acb5cd06b84fa1237bd1f20651b1509f7d95e30611822d",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "export": "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_apply",
+      "complete_compact_type": "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_apply.{u_1, u_2,\n  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_3} A)\n  (v : σ → VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)\n  (h2 :\n    Eq.{(max u_1 u_3) + 1}\n      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}\n        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}\n          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)))\n        2)\n      Bot.bot.{max u_1 u_3})\n  (j : Nat)\n  (x :\n    VasiuICM.AugmentationNilAlgebra.carrier.{u_1, max u_1 u_2}\n      (VasiuICM.TruncatedPolynomialNilAlgebra.object.{u_1, u_2} A σ (HAdd.hAdd.{0, 0, 0} j 1))),\n  Eq.{u_3 + 1}\n    ((VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v (HAdd.hAdd.{0, 0, 0} j 1)\n        (VasiuICM.TruncatedPolynomialNilEvaluation.firstOrderTargetBound.{u_1, u_3} A X h2 j))\n      x)\n    ((VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v 1 h2)\n      ((VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j) x))",
+      "type_text_sha256": "9d29ab42f3ad0f895b73810076eae17cc81acefface8756c5dd496d1260ff7b3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "export": "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder_bound",
+      "complete_compact_type": "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder_bound.{u_1, u_2,\n  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_3} A)\n  (v : σ → VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)\n  (h2 :\n    Eq.{(max u_1 u_3) + 1}\n      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}\n        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}\n          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)))\n        2)\n      Bot.bot.{max u_1 u_3})\n  (j : Nat)\n  (hpow :\n    Eq.{max (u_1 + 1) (u_3 + 1)}\n      (HPow.hPow.{max u_1 u_3, 0, max u_1 u_3}\n        (RingHom.ker.{max u_1 u_3, u_1, max u_1 u_3}\n          (VasiuNilpotentSplitTest.augmentation.{u_1, u_3} A (VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)))\n        (HAdd.hAdd.{0, 0, 0} (HAdd.hAdd.{0, 0, 0} j 1) 1))\n      Bot.bot.{max u_1 u_3}),\n  Eq.{max (max (u_1 + 1) (u_3 + 1)) (u_2 + 1)}\n    (NonUnitalAlgHom.comp.{u_1, u_1, max u_1 u_2, max u_1 u_2, u_3, u_1}\n      (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v 1 h2)\n      (VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j))\n    (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v (HAdd.hAdd.{0, 0, 0} j 1) hpow)",
+      "type_text_sha256": "0d05c04c91468b1d9e2e2d37c26bceb9fc754ed1fc7a79842c31d5427de52b4c",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "export": "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_mul_zero",
+      "complete_compact_type": "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_mul_zero.{u_1, u_2,\n  u_3} : ∀ (A : Type u_1) [inst : CommRing.{u_1} A] (σ : Type u_2) (X : VasiuICM.AugmentationNilAlgebra.{u_1, u_3} A)\n  (v : σ → VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X)\n  (hmul :\n    ∀ (x y : VasiuICM.AugmentationNilAlgebra.carrier.{u_1, u_3} X), Eq.{u_3 + 1} (HMul.hMul.{u_3, u_3, u_3} x y) 0)\n  (j : Nat),\n  Eq.{max (max (u_1 + 1) (u_3 + 1)) (u_2 + 1)}\n    (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v (HAdd.hAdd.{0, 0, 0} j 1)\n      (VasiuICM.TruncatedPolynomialNilEvaluation.firstOrderTargetBound.{u_1, u_3} A X\n        (VasiuICM.TruncatedPolynomialNilEvaluation.augmentation_square_zero_of_mul_zero.{u_1, u_3} A X hmul) j))\n    (NonUnitalAlgHom.comp.{u_1, u_1, max u_1 u_2, max u_1 u_2, u_3, u_1}\n      (VasiuICM.TruncatedPolynomialNilEvaluation.evaluation.{u_1, u_2, u_3} A σ X v 1\n        (VasiuICM.TruncatedPolynomialNilEvaluation.augmentation_square_zero_of_mul_zero.{u_1, u_3} A X hmul))\n      (VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder.{u_1, u_2} A σ j))",
+      "type_text_sha256": "8fcde90a1bc09eaef87d441b2af5823f580cfa042febad4f82d73550bc3e1efa",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "kind": "focus",
+      "receipt_sha256": "0c18f789a3bfe105b7975646748e8702399899bb8a8a7ac75ac22467e7ce2fc7",
+      "stage": "FirstOrderFactor-focus-v2",
+      "module": null,
+      "start_utc": "2026-11-07T04:29:49.176109+00:00",
+      "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactor.lean",
+      "source_sha256": "14dbfe33e28ed9741dea3561fcc01604da83a33801215ac19b1bd5035b7c7ad5",
+      "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-focus-v2-20261107T042949.174400Z.source.lean",
+      "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactor.lean"
+      ],
+      "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+      "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+      "direct_dependencies": {
+        "RequestProject.Reuse.TruncatedPolynomialNilEvaluationDegreeCoherence": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluationDegreeCoherence.olean",
+            "bytes": 195936,
+            "sha256": "cebb8b66bc415486e07a62e46743b4c1ea256ddac0bbe6c2cd78672de3df8bd5"
+          }
+        ]
+      },
+      "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-focus-v2-20261107T042949.174400Z.log",
+      "exit_code": 0,
+      "finish_utc": "2026-11-07T04:30:07.364354+00:00",
+      "log_sha256": "b7f5e7853f235de92d2ab2a42161090bc1701f8ff77e25be693c4f345484aa21",
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.augmentation_square_zero_of_mul_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.firstOrderTargetBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_succ": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_mkIdeal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_generator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_surjective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_mul_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": [],
+      "all_current_bindings_verified": true
+    },
+    {
+      "kind": "named",
+      "receipt_sha256": "c8d1afbe41b586e9f4a00a1e4e046c0ea3f0d2f26c9ea80a0156baea2bae0447",
+      "stage": "FirstOrderFactor-named-v1",
+      "module": "RequestProject.Reuse.TruncatedPolynomialFirstOrderEvaluationFactor",
+      "start_utc": "2026-11-07T04:30:21.909927+00:00",
+      "source": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialFirstOrderEvaluationFactor.lean",
+      "source_sha256": "14dbfe33e28ed9741dea3561fcc01604da83a33801215ac19b1bd5035b7c7ad5",
+      "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-named-v1-20261107T043021.908499Z.source.lean",
+      "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "-o",
+        "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialFirstOrderEvaluationFactor.olean",
+        "RequestProject/Reuse/TruncatedPolynomialFirstOrderEvaluationFactor.lean"
+      ],
+      "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+      "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+      "direct_dependencies": {
+        "RequestProject.Reuse.TruncatedPolynomialNilEvaluationDegreeCoherence": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluationDegreeCoherence.olean",
+            "bytes": 195936,
+            "sha256": "cebb8b66bc415486e07a62e46743b4c1ea256ddac0bbe6c2cd78672de3df8bd5"
+          }
+        ]
+      },
+      "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-named-v1-20261107T043021.908499Z.log",
+      "exit_code": 0,
+      "finish_utc": "2026-11-07T04:30:36.346099+00:00",
+      "log_sha256": "16bd3aaed9a8b8b5cf4897b6082584cf321712006f95e715ffc078df3f076d37",
+      "artifacts": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialFirstOrderEvaluationFactor.olean",
+          "bytes": 366680,
+          "sha256": "a491452697e6bce6b56f78acbb52410dd43e903d86fa05f495d7712e5ff4a8b0"
+        }
+      ],
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.augmentation_square_zero_of_mul_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.firstOrderTargetBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_succ": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_mkIdeal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_generator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_surjective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_mul_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": [],
+      "all_current_bindings_verified": true
+    },
+    {
+      "kind": "Independent",
+      "receipt_sha256": "a080c52ccbbfbf13d905ac508a2d751da542b98a2f665869f427d17d83cb67ca",
+      "stage": "FirstOrderFactor-Independent-v3",
+      "module": null,
+      "start_utc": "2026-11-07T04:33:12.093691+00:00",
+      "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactorIndependent.lean",
+      "source_sha256": "adc46e910821f51b5694ebf0cf448f3fb0205bc93d7249e7094c5b7f9fa678f5",
+      "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-Independent-v3-20261107T043312.092353Z.source.lean",
+      "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactorIndependent.lean"
+      ],
+      "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+      "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+      "direct_dependencies": {
+        "RequestProject.Reuse.TruncatedPolynomialFirstOrderEvaluationFactor": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialFirstOrderEvaluationFactor.olean",
+            "bytes": 366680,
+            "sha256": "a491452697e6bce6b56f78acbb52410dd43e903d86fa05f495d7712e5ff4a8b0"
+          }
+        ]
+      },
+      "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-Independent-v3-20261107T043312.092353Z.log",
+      "exit_code": 0,
+      "finish_utc": "2026-11-07T04:33:16.221921+00:00",
+      "log_sha256": "a4887f9cdc9ad717c9462e98862ae04e080fb39bd1b24b8b1d807a6f5927228c",
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.augmentation_square_zero_of_mul_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.firstOrderTargetBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_succ": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_mkIdeal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_generator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_surjective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_mul_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": [],
+      "all_current_bindings_verified": true
+    },
+    {
+      "kind": "OriginalTypeConsumer",
+      "receipt_sha256": "41854ac1f8e49499c9649987e16e59d0ce95db9e1e292ad4394092b6c98241d8",
+      "stage": "FirstOrderFactor-OriginalTypeConsumer-v2",
+      "module": null,
+      "start_utc": "2026-11-07T04:33:32.559615+00:00",
+      "source": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactorOriginalTypeConsumer.lean",
+      "source_sha256": "7f1e2be01ef908087ab7f8050d1054c1ec864f494ed9677b8785ed4cef47f5ba",
+      "source_snapshot": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-OriginalTypeConsumer-v2-20261107T043332.558324Z.source.lean",
+      "lean_binary_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+      "official_lean_archive_sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd",
+      "command": [
+        "timeout",
+        "--kill-after=5s",
+        "180",
+        "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+        "--profile",
+        "-DElab.async=false",
+        "-j1",
+        "-M6500",
+        "-DmaxHeartbeats=200000",
+        "-DsynthInstance.maxHeartbeats=20000",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactorOriginalTypeConsumer.lean"
+      ],
+      "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031",
+      "LEAN_PATH": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/lib/lean",
+      "direct_dependencies": {
+        "RequestProject.Reuse.TruncatedPolynomialFirstOrderEvaluationFactor": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialFirstOrderEvaluationFactor.olean",
+            "bytes": 366680,
+            "sha256": "a491452697e6bce6b56f78acbb52410dd43e903d86fa05f495d7712e5ff4a8b0"
+          }
+        ]
+      },
+      "log": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-OriginalTypeConsumer-v2-20261107T043332.558324Z.log",
+      "exit_code": 0,
+      "finish_utc": "2026-11-07T04:34:04.859709+00:00",
+      "log_sha256": "858c769a50d40fcc5809355224b8baf568899fad64dd98acfe0b81fd62b9c592",
+      "axioms": {
+        "VasiuICM.TruncatedPolynomialNilEvaluation.augmentation_square_zero_of_mul_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.firstOrderTargetBound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_succ": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_mkIdeal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_generator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.toFirstOrder_surjective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_firstOrderFactor_mul_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialFirstOrderEvaluationFactorConsumer.native_square_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "VasiuICM.TruncatedPolynomialFirstOrderEvaluationFactorConsumer.native_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "warnings": [],
+      "all_current_bindings_verified": true
+    }
+  ],
+  "fixed_limits": {
+    "timeout_seconds": 180,
+    "kill_after_seconds": 5,
+    "async_elaboration": false,
+    "jobs": 1,
+    "memory_MiB": 6500,
+    "maxHeartbeats": 200000,
+    "synthInstance_maxHeartbeats": 20000,
+    "printing": "Companions use pp.universes=true, pp.fullNames=true, pp.explicit=false, pp.proofs=true and finite pp.maxSteps=100000. Printing controls do not change compiler resource caps."
+  },
+  "warnings": [],
+  "printing_caveat": "Focus and named logs retain their original pp.explicit=true expanded output with printer ellipses. They are valid pass/axiom evidence but are not used as complete signature text. Independent-v3 and OriginalTypeConsumer-v2 provide the complete proof-inclusive types with zero ellipses.",
+  "provenance": {
+    "compiler": {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/toolchain/lean-4.28.0-linux/bin/lean",
+      "bytes": 9024,
+      "sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf"
+    },
+    "official_archive": {
+      "path": "/workspace/scratch/cbb599bc73b9/vasiu-runtime-20261107/downloads/lean-4.28.0-linux.tar.zst",
+      "bytes": 520948633,
+      "sha256": "ceb3a3f844f7aebf63245e2b51c28d5b0ed38942c19f93cf3febd520302160bd"
+    },
+    "runner": {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/run_fixed_check.py",
+      "bytes": 3546,
+      "sha256": "28576f97e8260bf8cdef81895504518b26176bf6ac2c46ec03b5bf826a83e72c"
+    },
+    "donor_sources": [
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialNilAlgebra.lean",
+        "bytes": 7407,
+        "sha256": "4246f6599be75f3e0916d2bfbc3fa828be7f7d576d4d052d69683675cdfceb2c"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialNilEvaluation.lean",
+        "bytes": 9209,
+        "sha256": "1c6e08b25376cb5a43ac5a004bf9f0b5521dc9d55641918c3bb3301fcb0ad390"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialNilEvaluationDegreeCoherence.lean",
+        "bytes": 3700,
+        "sha256": "7e250e9c732cf82d6fbbc221a58af4bad5bca62fce5baf9ca53bc11fe1f7f66f"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/WittCharPTruncatedPolynomialLifts.lean",
+        "bytes": 6330,
+        "sha256": "519979f5c7532aef1b006976fb848b64d7081b136428764fe0c098a65f6e3c09"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/SquareZeroModuleAlgebra.lean",
+        "bytes": 4019,
+        "sha256": "1344cce2cc017030c32f2d269c7e538eac8d7bae0a5025f458ccde6c38d80011"
+      },
+      {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NilpotentSplitTestSquareZeroScalar.lean",
+        "bytes": 1567,
+        "sha256": "0d813be54daaa412bb17860ed60cb99ad20f8d8cf2b9b7fdaf2a6a68c046af28"
+      }
+    ],
+    "project_dependency_module_count": 10,
+    "unique_artifact_dependency_file_count": 109,
+    "dependency_closure": [
+      {
+        "module": "RequestProject.Reuse.TruncatedPolynomialNilEvaluationDegreeCoherence",
+        "source": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialNilEvaluationDegreeCoherence.lean",
+          "bytes": 3700,
+          "sha256": "7e250e9c732cf82d6fbbc221a58af4bad5bca62fce5baf9ca53bc11fe1f7f66f"
+        },
+        "receipt": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialNilEvaluationDegreeCoherence.json",
+          "bytes": 1787,
+          "sha256": "b0e9dd76b422fdc6108335643bcef530e6755cf4610178aceb8fd2d3f3d198cc"
+        },
+        "log": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialNilEvaluationDegreeCoherence.log",
+          "bytes": 578689,
+          "sha256": "898aca3a4e8446f9ab0a31ac07c82510c839835e46bc841f05e505207a87541f"
+        },
+        "exit_code": 0,
+        "artifacts": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluationDegreeCoherence.olean",
+            "bytes": 195936,
+            "sha256": "cebb8b66bc415486e07a62e46743b4c1ea256ddac0bbe6c2cd78672de3df8bd5"
+          }
+        ],
+        "direct_dependencies": {
+          "RequestProject.Reuse.TruncatedPolynomialNilEvaluation": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluation.olean",
+              "bytes": 520016,
+              "sha256": "93f3bbded0cac1c6b800664d5b22f70ddee4af9006212fec693b964eda38f530"
+            }
+          ]
+        },
+        "compiler_archive_hashes_match_current_official": true
+      },
+      {
+        "module": "RequestProject.Reuse.TruncatedPolynomialNilEvaluation",
+        "source": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialNilEvaluation.lean",
+          "bytes": 9209,
+          "sha256": "1c6e08b25376cb5a43ac5a004bf9f0b5521dc9d55641918c3bb3301fcb0ad390"
+        },
+        "receipt": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialNilEvaluation.json",
+          "bytes": 7061,
+          "sha256": "7ef068bb876193f9beb19b0299564dd1f4b6fd8d44d63ceedc0e261b5659063f"
+        },
+        "log": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialNilEvaluation.log",
+          "bytes": 1056657,
+          "sha256": "305fd965c81d421580bfb1b40bfd1859f8738f7953f29777d7394e333e75b16d"
+        },
+        "exit_code": 0,
+        "artifacts": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilEvaluation.olean",
+            "bytes": 520016,
+            "sha256": "93f3bbded0cac1c6b800664d5b22f70ddee4af9006212fec693b964eda38f530"
+          }
+        ],
+        "direct_dependencies": {
+          "RequestProject.Reuse.TruncatedPolynomialNilAlgebra": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilAlgebra.olean",
+              "bytes": 329872,
+              "sha256": "ee1cacc0ee1448467ae7ec31b5da588e1db866f320e50ca2795fad478d8005be"
+            }
+          ],
+          "Mathlib.Algebra.MvPolynomial.Eval": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ilean",
+              "bytes": 88440,
+              "sha256": "1f09d4d4c226ab86a66b5b774d72484c008280c43aa2398f752f63ee9afb8d73"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ilean.hash",
+              "bytes": 16,
+              "sha256": "ba13d2e019d93383ef88e4d4e25b30bfc78ae121740fad6a2cc2ec42d104ed2c"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ir",
+              "bytes": 10336,
+              "sha256": "8d54af9a644c6dcae18d3cbb0b1b382607b671916b0953dbb427b9be0927c6c2"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.ir.hash",
+              "bytes": 16,
+              "sha256": "902a88aa894bc9d4bfbac7710141f1a848778b1840f4d5ee9e326c0c51ba0954"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean",
+              "bytes": 514272,
+              "sha256": "baf04bb8d6e2ce7db1d7eab1e9e5b65a88a23ce26e4216d046d7073eb4875504"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.hash",
+              "bytes": 16,
+              "sha256": "bf54d66596ee1549ce2989a52071e28ba1781f644f77a779fba581b1d95d54ef"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.private",
+              "bytes": 1134504,
+              "sha256": "f107883a686b2836fdab8f637f51e8ba835ac4ce1c065063db783454aaf2736e"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.private.hash",
+              "bytes": 16,
+              "sha256": "80407605ca7a94ecc1a950f1bbfcc317b92430dd4f7c7fd48214d116ed7dcb58"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.server",
+              "bytes": 36448,
+              "sha256": "d4d3c5e15392cfd8cd141e05b6e67d9fb5647d3aae401a4116a23d3037aa1986"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.olean.server.hash",
+              "bytes": 16,
+              "sha256": "9968259d3c555b010fc3a33874a19e3e209efb178cb19f63accd784875fcbe7d"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/Eval.trace",
+              "bytes": 247,
+              "sha256": "2778fb5ae57f93d5334a9eea4ff7c7f2a953449465390af9ad678f0b797f4dfe"
+            }
+          ],
+          "Mathlib.RingTheory.Ideal.Quotient.Operations": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ilean",
+              "bytes": 126393,
+              "sha256": "243496bbd47b73e0bdc5e791f81a04eab96b1cb7492e3a0f1b8704d3d75e77c6"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ilean.hash",
+              "bytes": 16,
+              "sha256": "2ca9dc91315aba5b05e067123dde43111c966423d2c81ce4ab50d523939263fe"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ir",
+              "bytes": 49632,
+              "sha256": "b8bd4c00aa2c9daf8ea172084b6239565ec4318a1ca6eb1c049654a88a4aeade"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ir.hash",
+              "bytes": 16,
+              "sha256": "f03ce02bc67780051c81dcadb1cbaacc11783de6ee449adc42e76e381a7b3b59"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean",
+              "bytes": 1525464,
+              "sha256": "ec57902d4edbd8322c9adc3d405c4d674d8ef6d65b45fe1bdca925b46c1cf8b8"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.hash",
+              "bytes": 16,
+              "sha256": "99d3cc14dfa8c2e2cb1d1f738821483bc6a5c68c35c262dbe6b88c6e34a3fe47"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.private",
+              "bytes": 1537864,
+              "sha256": "ceac64c89f86420e6b44a85aec074e1f5b525f9315e4de3eb6d2e99dabea1cf8"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.private.hash",
+              "bytes": 16,
+              "sha256": "768183cdd38655c62479708bda4e19d93e8d1a250fa31205b26861c9f2e0938f"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.server",
+              "bytes": 52160,
+              "sha256": "645d7a7340f909ee000646a21c38832a3bb41d0dafa27d648c3efa749428c177"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.server.hash",
+              "bytes": 16,
+              "sha256": "c00929894a7583bfcc8a1f0ed3f8c7c75e9ec9bdbee4f5b0b81784ad0fdd9d4a"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.trace",
+              "bytes": 247,
+              "sha256": "58b1a3885bdbb505dbb2a313a82bb7e739d170b9d7d252a5e28d1ba21ca161a4"
+            }
+          ]
+        },
+        "compiler_archive_hashes_match_current_official": true
+      },
+      {
+        "module": "RequestProject.Reuse.TruncatedPolynomialNilAlgebra",
+        "source": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialNilAlgebra.lean",
+          "bytes": 7407,
+          "sha256": "4246f6599be75f3e0916d2bfbc3fa828be7f7d576d4d052d69683675cdfceb2c"
+        },
+        "receipt": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialNilAlgebra.json",
+          "bytes": 7309,
+          "sha256": "61597a5186c7928dc3e7d5e5a5fd57fa5786cf0018252c8df323e690c9e54a05"
+        },
+        "log": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.TruncatedPolynomialNilAlgebra.log",
+          "bytes": 608985,
+          "sha256": "4016b67cb916330ff8804e9ac50f451439ffcfb853f33d7d90f22df6b6c71e99"
+        },
+        "exit_code": 0,
+        "artifacts": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/TruncatedPolynomialNilAlgebra.olean",
+            "bytes": 329872,
+            "sha256": "ee1cacc0ee1448467ae7ec31b5da588e1db866f320e50ca2795fad478d8005be"
+          }
+        ],
+        "direct_dependencies": {
+          "RequestProject.Reuse.NilpotentIdealAugmentationAlgebra": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentIdealAugmentationAlgebra.olean",
+              "bytes": 375264,
+              "sha256": "bc7886a03c5bffeb23c29d9a1078e9341bc39baca185d14fc1c9932dd52964ee"
+            }
+          ],
+          "RequestProject.Reuse.IdealPowerQuotientImageNilpotent": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IdealPowerQuotientImageNilpotent.olean",
+              "bytes": 67128,
+              "sha256": "8a7317ecf00ca501b25447b1edf45ab962da808c466a44859bf0c07cdca2b16e"
+            }
+          ],
+          "Mathlib.RingTheory.MvPolynomial.Basic": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.ilean",
+              "bytes": 32641,
+              "sha256": "3c26f5222917d8ee55605a2edf4da02c6222c28e9c4403581d0d79edbf1e8893"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.ilean.hash",
+              "bytes": 16,
+              "sha256": "2e3b42805798405958ebc44cedb62a89ba3bd3149cc96b43cb2091f1d9e0a280"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.ir",
+              "bytes": 4824,
+              "sha256": "aac978c873be3b593a381cacb72ecfac60e6b34f9d18440d1b8eaf48fd8dc0fc"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.ir.hash",
+              "bytes": 16,
+              "sha256": "2ab2266b3df8481020e7111c40b7312f6549f7296e56bcd6b815fe0646ef8a84"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.olean",
+              "bytes": 142944,
+              "sha256": "f07535598933092cf4ad8546e2af6aa00f242ba31218b49ffabf027a7f50443b"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.olean.hash",
+              "bytes": 16,
+              "sha256": "768fe8ca330d8a248a5723dee5b101e52f4550647c5fd7d670c64fa1c8aeafc3"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.olean.private",
+              "bytes": 322800,
+              "sha256": "e1e36ebfdbd2904cf76ae690a2bea88ec68c79d70d7af855df9077895c608f78"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.olean.private.hash",
+              "bytes": 16,
+              "sha256": "f5bb69f3f925197ef90b1274b847ee8a09954e29cafb8bc3259ffe19b205adcd"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.olean.server",
+              "bytes": 11424,
+              "sha256": "fd792c8f208c75f7ef1f218c0e26b7066c4456b4bb249a6ee55306b01f1a51cb"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.olean.server.hash",
+              "bytes": 16,
+              "sha256": "2b0fadbb9061c476bc80ac006adcb2f9a589ab0515b2468ecc473c5b5091c027"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/MvPolynomial/Basic.trace",
+              "bytes": 247,
+              "sha256": "482ecfe1853621b8e801469ab3a7b167529823ebc984f9840cd2bc1e71614ca9"
+            }
+          ],
+          "Mathlib.Algebra.MvPolynomial.CommRing": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.ilean",
+              "bytes": 19024,
+              "sha256": "11a4abf6224fae338e08e2dd4e99af37d7935457350c8a80941aafc59e485f4c"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.ilean.hash",
+              "bytes": 16,
+              "sha256": "bac8aada5dd8115fb1ee8b93480418f2f25f23f5502e2b8027ad741af8986bad"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.ir",
+              "bytes": 1032,
+              "sha256": "03043bb3cfa1c8ea6212191b3ac3047c7d61bf3bfc25e4926800ea485bef7a91"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.ir.hash",
+              "bytes": 16,
+              "sha256": "d39799217e4ed861fb905fe30a4dcf7f113fbab6cbadaeb54d625229f86d29c4"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.olean",
+              "bytes": 123360,
+              "sha256": "3d203bb36961fcb9e1b3ea8d61bbf0ad1fd6ccc491dc00d854c08ffcc4b47abe"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.olean.hash",
+              "bytes": 16,
+              "sha256": "9389ba17f7eceaa5c2f096774b10dfdc87c59644032c0e7b43b8bcd1b50eeb24"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.olean.private",
+              "bytes": 191480,
+              "sha256": "583a719b4ed9ca5256d08ff1d3b400f4d807120b8263f8ad3335ee7b1d2193e5"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.olean.private.hash",
+              "bytes": 16,
+              "sha256": "d21945038b676d6c8ed44933b7cd323e71b59f1f29b8ef26bb47bb313e17190d"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.olean.server",
+              "bytes": 9408,
+              "sha256": "9dc78c3d4558bbed52c98f0ddbf9cc672a4ca5460fce20da84c88f90cb9087d3"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.olean.server.hash",
+              "bytes": 16,
+              "sha256": "d9cbd7e39f1757510f6b54f1d99a9d8c1e761051d212cc2db5f1b95a47e107b2"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/MvPolynomial/CommRing.trace",
+              "bytes": 247,
+              "sha256": "99bc52a6270cd1af8c6a2c07afdcf5183de3370c2d8cdf1bbf18d61954528ba1"
+            }
+          ]
+        },
+        "compiler_archive_hashes_match_current_official": true
+      },
+      {
+        "module": "RequestProject.Reuse.IdealPowerQuotientImageNilpotent",
+        "source": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealPowerQuotientImageNilpotent.lean",
+          "bytes": 600,
+          "sha256": "f840b629be199a9a4262d098a980691fa9bb7a6782a1ab03df30c68ff16a69be"
+        },
+        "receipt": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealPowerQuotientImageNilpotent.json",
+          "bytes": 1718,
+          "sha256": "20f2c2d1531e8dfae540f57dbe852722da4b42ec4a224bdb85f929c3a723e5a6"
+        },
+        "log": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealPowerQuotientImageNilpotent.log",
+          "bytes": 444,
+          "sha256": "39d1a8f64d9cea254f09649cded1a34dc0c0d2bd24d43ae1e326c09205ea7981"
+        },
+        "exit_code": 0,
+        "artifacts": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IdealPowerQuotientImageNilpotent.olean",
+            "bytes": 67128,
+            "sha256": "8a7317ecf00ca501b25447b1edf45ab962da808c466a44859bf0c07cdca2b16e"
+          }
+        ],
+        "direct_dependencies": {
+          "RequestProject.Reuse.IdealPowerQuotientStepKernel": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IdealPowerQuotientStepKernel.olean",
+              "bytes": 231704,
+              "sha256": "0683b7aaeee7dd0f84fb2f17dedfccf55d9457bd53d2ee703ae497edeefd3472"
+            }
+          ]
+        },
+        "compiler_archive_hashes_match_current_official": true
+      },
+      {
+        "module": "RequestProject.Reuse.IdealPowerQuotientStepKernel",
+        "source": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealPowerQuotientStepKernel.lean",
+          "bytes": 2776,
+          "sha256": "adb3125d0cd446b9adcd5276775976ed834279cc212a2a864580c7f0630619e9"
+        },
+        "receipt": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealPowerQuotientStepKernel.json",
+          "bytes": 6780,
+          "sha256": "0499a881cc11de75dbb11cfc1451a2addd17fd02d94506e5cea979fda8205bc1"
+        },
+        "log": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealPowerQuotientStepKernel.log",
+          "bytes": 564,
+          "sha256": "7de87d2f1eea30d9ae7c8c292912456bf6400a9238d1834dfac6696c0f0c3a54"
+        },
+        "exit_code": 0,
+        "artifacts": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IdealPowerQuotientStepKernel.olean",
+            "bytes": 231704,
+            "sha256": "0683b7aaeee7dd0f84fb2f17dedfccf55d9457bd53d2ee703ae497edeefd3472"
+          }
+        ],
+        "direct_dependencies": {
+          "Mathlib.RingTheory.Ideal.Quotient.Operations": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ilean",
+              "bytes": 126393,
+              "sha256": "243496bbd47b73e0bdc5e791f81a04eab96b1cb7492e3a0f1b8704d3d75e77c6"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ilean.hash",
+              "bytes": 16,
+              "sha256": "2ca9dc91315aba5b05e067123dde43111c966423d2c81ce4ab50d523939263fe"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ir",
+              "bytes": 49632,
+              "sha256": "b8bd4c00aa2c9daf8ea172084b6239565ec4318a1ca6eb1c049654a88a4aeade"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.ir.hash",
+              "bytes": 16,
+              "sha256": "f03ce02bc67780051c81dcadb1cbaacc11783de6ee449adc42e76e381a7b3b59"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean",
+              "bytes": 1525464,
+              "sha256": "ec57902d4edbd8322c9adc3d405c4d674d8ef6d65b45fe1bdca925b46c1cf8b8"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.hash",
+              "bytes": 16,
+              "sha256": "99d3cc14dfa8c2e2cb1d1f738821483bc6a5c68c35c262dbe6b88c6e34a3fe47"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.private",
+              "bytes": 1537864,
+              "sha256": "ceac64c89f86420e6b44a85aec074e1f5b525f9315e4de3eb6d2e99dabea1cf8"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.private.hash",
+              "bytes": 16,
+              "sha256": "768183cdd38655c62479708bda4e19d93e8d1a250fa31205b26861c9f2e0938f"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.server",
+              "bytes": 52160,
+              "sha256": "645d7a7340f909ee000646a21c38832a3bb41d0dafa27d648c3efa749428c177"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.olean.server.hash",
+              "bytes": 16,
+              "sha256": "c00929894a7583bfcc8a1f0ed3f8c7c75e9ec9bdbee4f5b0b81784ad0fdd9d4a"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Quotient/Operations.trace",
+              "bytes": 247,
+              "sha256": "58b1a3885bdbb505dbb2a313a82bb7e739d170b9d7d252a5e28d1ba21ca161a4"
+            }
+          ],
+          "Mathlib.RingTheory.Ideal.Operations": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ilean",
+              "bytes": 171876,
+              "sha256": "ef22226e78254129933cc7d89f668b800c1930c74ff23020b3d5644545d5af2e"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ilean.hash",
+              "bytes": 16,
+              "sha256": "d4e138f95ffb4b6783222690ce9ef4f9cfd43f2d69b37076ae6d82066b82476c"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ir",
+              "bytes": 17584,
+              "sha256": "ff573a3fa1d05c532001a58a1c6c38436776e4418cd9e4f1b0451018c1dba0d9"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.ir.hash",
+              "bytes": 16,
+              "sha256": "e4dcfb058adedbec8936e23a3cc88e7be42ddf944bdb858abbfd75cc2ac16b07"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean",
+              "bytes": 715152,
+              "sha256": "77ec51ed55777fea4bf3a888dc59f38b73f1bb4fb90283303f25e0aaba3ad3eb"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.hash",
+              "bytes": 16,
+              "sha256": "8743c43a766ed47efd54b28bfb32b004ee273d69372108f7fa3e692858972123"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.private",
+              "bytes": 2350160,
+              "sha256": "5bd874c0e00875d6012b9c8126dd06f3e728ec12e332f59e939e30c9b43a453d"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.private.hash",
+              "bytes": 16,
+              "sha256": "1844a664e556a8d576d9a36c1c217511493f2f3b0d2f77136218a1f24b4be410"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.server",
+              "bytes": 53512,
+              "sha256": "a3261d34eaebd63f732e3a013384e099f8824ad3ce38c8076a6cf9b2aaedc8a9"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.olean.server.hash",
+              "bytes": 16,
+              "sha256": "a42ee051bd490688cc3ad6f9b56555a8fd39cc4d7fef52eee9b7e0827512693a"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Operations.trace",
+              "bytes": 247,
+              "sha256": "8c0fd97716f1b4f7eda8ac8ca2aab7b9bce2ccee55449653c91cb3c4fe1d6cc2"
+            }
+          ]
+        },
+        "compiler_archive_hashes_match_current_official": true
+      },
+      {
+        "module": "RequestProject.Reuse.NilpotentIdealAugmentationAlgebra",
+        "source": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NilpotentIdealAugmentationAlgebra.lean",
+          "bytes": 5897,
+          "sha256": "fed23a77518c339f3a5b0ab9088f66134e9d6f12a23510a5b573207c49c48c88"
+        },
+        "receipt": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentIdealAugmentationAlgebra.json",
+          "bytes": 2014,
+          "sha256": "277b0c318c3b92b195789d91ad24ec67130e48a7fe8dc020d916fc268571f2ab"
+        },
+        "log": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentIdealAugmentationAlgebra.log",
+          "bytes": 188068,
+          "sha256": "788684e9bee59074cd2c61686931e287745d7801f858271579a45abaff33e8d3"
+        },
+        "exit_code": 0,
+        "artifacts": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentIdealAugmentationAlgebra.olean",
+            "bytes": 375264,
+            "sha256": "bc7886a03c5bffeb23c29d9a1078e9341bc39baca185d14fc1c9932dd52964ee"
+          }
+        ],
+        "direct_dependencies": {
+          "RequestProject.Reuse.AugmentationNilAlgebraCategory": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AugmentationNilAlgebraCategory.olean",
+              "bytes": 325192,
+              "sha256": "e7a34c76ef90ba7e964d02cc30e65e32832ebae0389d80077b373e4c17c0b2a5"
+            }
+          ],
+          "RequestProject.Reuse.IdealwiseInjectiveNilpotence": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IdealwiseInjectiveNilpotence.olean",
+              "bytes": 96400,
+              "sha256": "fe50488506522ee90acc8a9727b05f702b8b48bbaf71c2b9110b8269f3174140"
+            }
+          ]
+        },
+        "compiler_archive_hashes_match_current_official": true
+      },
+      {
+        "module": "RequestProject.Reuse.IdealwiseInjectiveNilpotence",
+        "source": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/IdealwiseInjectiveNilpotence.lean",
+          "bytes": 1038,
+          "sha256": "8940b4257d5b53a218db3de0fb57de011b3399dc649ae53afba7d2cdc4880278"
+        },
+        "receipt": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealwiseInjectiveNilpotence.json",
+          "bytes": 3970,
+          "sha256": "ac54aeb186ddcaaf442118702468e879aeb2158622ce8342ff2c3bebc9a6abda"
+        },
+        "log": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.IdealwiseInjectiveNilpotence.log",
+          "bytes": 441,
+          "sha256": "cb2fa586266f0cf0a7504f3a579427b5cdf5dd924a9b566eb0aefeeed33ca532"
+        },
+        "exit_code": 0,
+        "artifacts": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/IdealwiseInjectiveNilpotence.olean",
+            "bytes": 96400,
+            "sha256": "fe50488506522ee90acc8a9727b05f702b8b48bbaf71c2b9110b8269f3174140"
+          }
+        ],
+        "direct_dependencies": {
+          "Mathlib.RingTheory.Ideal.Maps": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ilean",
+              "bytes": 154006,
+              "sha256": "f9ea0d1c6e15b94519866178d2b4d72b0a6b92c908b2812f87e5ad0c8184107b"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ilean.hash",
+              "bytes": 16,
+              "sha256": "a39eaa801e225614233fee1042d0f3a0d68b9d3b18092be4ac4d52fc4dbf1b9c"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ir",
+              "bytes": 18040,
+              "sha256": "aff82fa8e0e03d4ede2362115b07cd93689ea900b324ce52a6b9b22dc59ac6a2"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ir.hash",
+              "bytes": 16,
+              "sha256": "db1a0e5b84803fb42527ccbe16898e304c4823f767b00a3424fc27df1eadc58e"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean",
+              "bytes": 906872,
+              "sha256": "65cb4d3e3b9ca3f13db4ead7621912b58d013b1285ee6f366554d273c249cfa1"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.hash",
+              "bytes": 16,
+              "sha256": "3a9433172e1bf1f72cd115c820c7000ca4d0c868adb22723e638a564b07cc0c8"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.private",
+              "bytes": 1695240,
+              "sha256": "258e97836eea88c76a9812020713a4f5be7d672478f1cc7b9a5128b1558a2e05"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.private.hash",
+              "bytes": 16,
+              "sha256": "8e216be63c31ecfae52e5afbf9e515080a00d4498607274ff7eaa640a1ecd582"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.server",
+              "bytes": 54272,
+              "sha256": "fa052469c2e2b298eeb6d16ef68152ac7b68e3d0a96e39eee3d9551037d483b2"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.server.hash",
+              "bytes": 16,
+              "sha256": "65a41f4f9a9e2d091fc4eadc25347fb45a77828793f2a6624d76f5d2fdc96773"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.trace",
+              "bytes": 247,
+              "sha256": "a7d2ade34954bafee07b35fdb23c307881ec0aa5f116155650db3121ad361904"
+            }
+          ]
+        },
+        "compiler_archive_hashes_match_current_official": true
+      },
+      {
+        "module": "RequestProject.Reuse.AugmentationNilAlgebraCategory",
+        "source": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/AugmentationNilAlgebraCategory.lean",
+          "bytes": 2283,
+          "sha256": "6b46f439154810630854d20b5c6c99a64a008d376f01e3f2536559778b006d19"
+        },
+        "receipt": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.AugmentationNilAlgebraCategory.json",
+          "bytes": 4442,
+          "sha256": "ab3bf9ebc6b05a9adc219cef216efb5023805ce11ccebc39c521a268e8c29fcd"
+        },
+        "log": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.AugmentationNilAlgebraCategory.log",
+          "bytes": 562,
+          "sha256": "226e96dbe00c7c1d69f882b578e0f15b6fbeee88edfa915d667256ed3dbf7597"
+        },
+        "exit_code": 0,
+        "artifacts": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/AugmentationNilAlgebraCategory.olean",
+            "bytes": 325192,
+            "sha256": "e7a34c76ef90ba7e964d02cc30e65e32832ebae0389d80077b373e4c17c0b2a5"
+          }
+        ],
+        "direct_dependencies": {
+          "RequestProject.Reuse.NilpotentSplitTestMap": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestMap.olean",
+              "bytes": 261424,
+              "sha256": "45dbdfd26bb42779a16fb01cbe4f0e9bac1f872f9b53587be78b9f6e85d39e82"
+            }
+          ],
+          "Mathlib.CategoryTheory.ConcreteCategory.Basic": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.ilean",
+              "bytes": 16462,
+              "sha256": "b2f5ef3493a86532e47e2483a7870bc7996e5a5304ce74bfc9e04d3f8b6134d3"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.ilean.hash",
+              "bytes": 16,
+              "sha256": "16605aa9a71f3c9a3c9aaa63b181498c8f01267380cfce91526904cabbc572d0"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.ir",
+              "bytes": 18592,
+              "sha256": "0c09f86f2656021fc451a91a079753c778cab7000d064ae683e12924d6005505"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.ir.hash",
+              "bytes": 16,
+              "sha256": "507c43ad9fd921f47d6b443c82a0350a089beb9a429f659c95c9113cbf671aa8"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.olean",
+              "bytes": 253768,
+              "sha256": "ec7bf113e4f494a99fc7bd1e4862c0ca5e0f7e3c5faafbe57179c63a0026f323"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.olean.hash",
+              "bytes": 16,
+              "sha256": "0a4874f3571199dbdd7608880cb6270356325637a55d36b55667ef92f99c4a1a"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.olean.private",
+              "bytes": 84448,
+              "sha256": "f31a0af86bd681f9112296e2dfd6421efcc70a36ab0d5a592ba4de70676c698e"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.olean.private.hash",
+              "bytes": 16,
+              "sha256": "3c1ab72f072a79e0369a8ed2044b447b423ca7999ba2e45740ccf0562cfaa5a9"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.olean.server",
+              "bytes": 12176,
+              "sha256": "86b2a5e0b0475630eb2d079f7a6b11900c6cedbb0ce26d78657b6f3bf30eacb6"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.olean.server.hash",
+              "bytes": 16,
+              "sha256": "970a7520d861d1859de9fc2cd108d71221b8c053b4f627b7bba1d32ad9454e72"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/CategoryTheory/ConcreteCategory/Basic.trace",
+              "bytes": 247,
+              "sha256": "2b006ab5a6b414c7b301f89115e2a179dcb9946c21df81339f01bf4b3485b5c4"
+            }
+          ]
+        },
+        "compiler_archive_hashes_match_current_official": true
+      },
+      {
+        "module": "RequestProject.Reuse.NilpotentSplitTestMap",
+        "source": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NilpotentSplitTestMap.lean",
+          "bytes": 2625,
+          "sha256": "33bd69732352105f90e8f056b1d549a19781763c76ca115debe3235da0fd3824"
+        },
+        "receipt": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestMap.json",
+          "bytes": 1669,
+          "sha256": "1f064b6b47b91a5920c1a8fe620abc2beceb7d87612f9bb6b661bcf4b13a4e34"
+        },
+        "log": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestMap.log",
+          "bytes": 592,
+          "sha256": "1ca60e84a2da3a0272ac06979657e0f9d5c2b1e046e524084e54cbae6375a97e"
+        },
+        "exit_code": 0,
+        "artifacts": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestMap.olean",
+            "bytes": 261424,
+            "sha256": "45dbdfd26bb42779a16fb01cbe4f0e9bac1f872f9b53587be78b9f6e85d39e82"
+          }
+        ],
+        "direct_dependencies": {
+          "RequestProject.Reuse.NilpotentSplitTestAlgebra": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestAlgebra.olean",
+              "bytes": 187072,
+              "sha256": "3a7f0e423b063750366e9dcede5840c1bc214aa46ebd230016b160c373890b7e"
+            }
+          ]
+        },
+        "compiler_archive_hashes_match_current_official": true
+      },
+      {
+        "module": "RequestProject.Reuse.NilpotentSplitTestAlgebra",
+        "source": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/NilpotentSplitTestAlgebra.lean",
+          "bytes": 3259,
+          "sha256": "3e46db78a109276e31eb357b0cbc162d2841ef4a1a79d3c7d3583151e8f5f0eb"
+        },
+        "receipt": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestAlgebra.json",
+          "bytes": 9137,
+          "sha256": "d75f749c4682feb5e562b9cced33ad85c6fbce8b164f891edaded2509f4e5ca3"
+        },
+        "log": {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/RequestProject.Reuse.NilpotentSplitTestAlgebra.log",
+          "bytes": 1502,
+          "sha256": "2cf38a7a5bafc684bc0285f056f4b347d91405677a27d37adbcd66fedafdc415"
+        },
+        "exit_code": 0,
+        "artifacts": [
+          {
+            "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/build/lib/lean/RequestProject/Reuse/NilpotentSplitTestAlgebra.olean",
+            "bytes": 187072,
+            "sha256": "3a7f0e423b063750366e9dcede5840c1bc214aa46ebd230016b160c373890b7e"
+          }
+        ],
+        "direct_dependencies": {
+          "Mathlib.Algebra.Algebra.Unitization": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.ilean",
+              "bytes": 93752,
+              "sha256": "eae6c8c59389027a5dfe180db7d3dd45877b86437335a4aef6645317fe8bc7e8"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.ilean.hash",
+              "bytes": 16,
+              "sha256": "f2f766208a244c2c5d67bd33a9234eb87f1bb238b64ac1dfc84060054e4b4131"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.ir",
+              "bytes": 77728,
+              "sha256": "8f259aefd98fc289a23672033ad0515ff998b1412ec234882abb06a83c66e937"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.ir.hash",
+              "bytes": 16,
+              "sha256": "aa93b9e70862d8a4d18095bc4b4ff3c58ac031388cf84fd72d7cd9a9bae62a9d"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.olean",
+              "bytes": 1181848,
+              "sha256": "57314d237f04d122f12f0d7c26114ecef6582c20272322a0aed064994e09e10a"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.olean.hash",
+              "bytes": 16,
+              "sha256": "b081c5055a064323bf472cfabcc14f78078ea69598cd97d79aa2af82f81b995f"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.olean.private",
+              "bytes": 724744,
+              "sha256": "0f814894ef67dfa373c3e1c04b32958d1d30c410b5f41efd33d298e0a24a181f"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.olean.private.hash",
+              "bytes": 16,
+              "sha256": "9f984667b02c04daa21508a752c7679438fbd1d679a61f529d67f054844a9bd0"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.olean.server",
+              "bytes": 41672,
+              "sha256": "cf586196c9fe6c6c8d87ce9c5691dde3d4e25ab79c488ee5f25f3bdf1ab22f44"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.olean.server.hash",
+              "bytes": 16,
+              "sha256": "dc703a003cdcce2716d2d57a6df0a6067548d8fc56668ca22441dc3675139dcc"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Algebra/Unitization.trace",
+              "bytes": 247,
+              "sha256": "f1f9b345ba5b1bb1de5a545c0a2e3973c40484e8024dd87e49c32476791f727a"
+            }
+          ],
+          "Mathlib.Algebra.CharP.Algebra": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.ilean",
+              "bytes": 20451,
+              "sha256": "0b0ae0eac07308570ceb36d311524cd89d31c048570fd6cd186f0a3d2583630c"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.ilean.hash",
+              "bytes": 16,
+              "sha256": "2d52e11c24eb9d7ebea0557a032151d6624c6efb3a5d3ee694b31938fe17179f"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.ir",
+              "bytes": 1584,
+              "sha256": "60d08e9ea13fbe1da84185b88e453a52d853b96a66e25bca20658a51e334cef0"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.ir.hash",
+              "bytes": 16,
+              "sha256": "48b5433e45cf33ec74323241306912b6ce3e74f091f3cff5a28383a229fa3ea8"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.olean",
+              "bytes": 94144,
+              "sha256": "a2d64f3627aef27e8eadc0586f7d793216438a714e141b58d44ea20241904cc7"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.olean.hash",
+              "bytes": 16,
+              "sha256": "b74f5d399222377f7b37c482c7b1f9c1b8067012feedb69905d7bc890c774b05"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.olean.private",
+              "bytes": 98592,
+              "sha256": "23ebcf2e91383b3f4ab340c48b290ecaa20535c923604493b94ca3b6f102ab21"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.olean.private.hash",
+              "bytes": 16,
+              "sha256": "efc82d5936caac353a4201e8414b19bfc6b4657fc05dbaa078e2b7ae685474fb"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.olean.server",
+              "bytes": 13344,
+              "sha256": "fb0ceaeaf414d85d216689e9a13bff31a7ee37186f5c2186099b52e6d8cb3104"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.olean.server.hash",
+              "bytes": 16,
+              "sha256": "95fc08676a75482dd048821ff3539be132c59b48f87ff6fd706a77102279512e"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/CharP/Algebra.trace",
+              "bytes": 247,
+              "sha256": "96fa6d5f889e828636b01d7bc160873305260771e574a31f869906eba65450dc"
+            }
+          ],
+          "Mathlib.RingTheory.Ideal.Maps": [
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ilean",
+              "bytes": 154006,
+              "sha256": "f9ea0d1c6e15b94519866178d2b4d72b0a6b92c908b2812f87e5ad0c8184107b"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ilean.hash",
+              "bytes": 16,
+              "sha256": "a39eaa801e225614233fee1042d0f3a0d68b9d3b18092be4ac4d52fc4dbf1b9c"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ir",
+              "bytes": 18040,
+              "sha256": "aff82fa8e0e03d4ede2362115b07cd93689ea900b324ce52a6b9b22dc59ac6a2"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.ir.hash",
+              "bytes": 16,
+              "sha256": "db1a0e5b84803fb42527ccbe16898e304c4823f767b00a3424fc27df1eadc58e"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean",
+              "bytes": 906872,
+              "sha256": "65cb4d3e3b9ca3f13db4ead7621912b58d013b1285ee6f366554d273c249cfa1"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.hash",
+              "bytes": 16,
+              "sha256": "3a9433172e1bf1f72cd115c820c7000ca4d0c868adb22723e638a564b07cc0c8"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.private",
+              "bytes": 1695240,
+              "sha256": "258e97836eea88c76a9812020713a4f5be7d672478f1cc7b9a5128b1558a2e05"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.private.hash",
+              "bytes": 16,
+              "sha256": "8e216be63c31ecfae52e5afbf9e515080a00d4498607274ff7eaa640a1ecd582"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.server",
+              "bytes": 54272,
+              "sha256": "fa052469c2e2b298eeb6d16ef68152ac7b68e3d0a96e39eee3d9551037d483b2"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.olean.server.hash",
+              "bytes": 16,
+              "sha256": "65a41f4f9a9e2d091fc4eadc25347fb45a77828793f2a6624d76f5d2fdc96773"
+            },
+            {
+              "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/RingTheory/Ideal/Maps.trace",
+              "bytes": 247,
+              "sha256": "a7d2ade34954bafee07b35fdb23c307881ec0aa5f116155650db3121ad361904"
+            }
+          ]
+        },
+        "compiler_archive_hashes_match_current_official": true
+      }
+    ],
+    "closure_note": "Only the dependency closure of this new algebra leaf was inspected. No whole-project semantic gate or build was recreated."
+  },
+  "source_scans": [
+    {
+      "file": {
+        "path": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/RequestProject/Reuse/TruncatedPolynomialFirstOrderEvaluationFactor.lean",
+        "bytes": 8572,
+        "sha256": "14dbfe33e28ed9741dea3561fcc01604da83a33801215ac19b1bd5035b7c7ad5"
+      },
+      "forbidden_tokens": [],
+      "imports": [
+        "RequestProject.Reuse.TruncatedPolynomialNilEvaluationDegreeCoherence"
+      ]
+    },
+    {
+      "file": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactorIndependent.lean",
+        "bytes": 2270,
+        "sha256": "adc46e910821f51b5694ebf0cf448f3fb0205bc93d7249e7094c5b7f9fa678f5"
+      },
+      "forbidden_tokens": [],
+      "imports": [
+        "RequestProject.Reuse.TruncatedPolynomialFirstOrderEvaluationFactor"
+      ]
+    },
+    {
+      "file": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactorOriginalTypeConsumer.lean",
+        "bytes": 16411,
+        "sha256": "7f1e2be01ef908087ab7f8050d1054c1ec864f494ed9677b8785ed4cef47f5ba"
+      },
+      "forbidden_tokens": [],
+      "imports": [
+        "RequestProject.Reuse.TruncatedPolynomialFirstOrderEvaluationFactor"
+      ]
+    }
+  ],
+  "preserved_history": [
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/history/FIXED_CHECK_PLAN.pre-terminal-status.md",
+      "bytes": 4353,
+      "sha256": "e395ddd695b15b058b2d6b78bcb34124d9ad5741a83c649108f07fad70e4fec9"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/history/README.initial-source-only.md",
+      "bytes": 9465,
+      "sha256": "c454f92450cf5d2663d0e3f2d7cf487a9adc299b71180ae3d305fe5a2277fbde"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/history/README.pre-terminal-status.md",
+      "bytes": 10199,
+      "sha256": "caaec37158786ec7586b1426d04eab20b2d694538b90af804d07c1b8ff108b33"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/history/TruncatedPolynomialFirstOrderEvaluationFactor.focus-v1-kernel-timeout.lean",
+      "bytes": 8462,
+      "sha256": "f3572f30141b808c96efdd7914f5334f7dc1947c625c3a7e73eaee67acf97c58"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/history/TruncatedPolynomialFirstOrderEvaluationFactor.initial-source-only.lean",
+      "bytes": 8369,
+      "sha256": "920f7c461228a2f8f30e43632370b6b34f37b9f56bcbe493fbea0c9e75bd9924"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/history/TruncatedPolynomialFirstOrderEvaluationFactor.pre-handoff-source-only.lean",
+      "bytes": 8369,
+      "sha256": "920f7c461228a2f8f30e43632370b6b34f37b9f56bcbe493fbea0c9e75bd9924"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/history/TruncatedPolynomialFirstOrderEvaluationFactorIndependent.compact-proof-elisions.lean",
+      "bytes": 2244,
+      "sha256": "fe890445f4c6c978a97cdb205f36c2fba01434ff94be4ed09b41d0c91941bb3d"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/history/TruncatedPolynomialFirstOrderEvaluationFactorIndependent.gate-v1-preserved.lean",
+      "bytes": 2213,
+      "sha256": "3fff2bffd3510b54c68f82c2722feb56e254c23456a4ec8303d3c964783ada27"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/history/TruncatedPolynomialFirstOrderEvaluationFactorIndependent.pre-handoff-source-only.lean",
+      "bytes": 2208,
+      "sha256": "86bf4c5465d581db3172e4dd6ccff8b1cbea3b556cfff71bd4594cae49223a8f"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/history/TruncatedPolynomialFirstOrderEvaluationFactorOriginalTypeConsumer.compact-proof-elisions.lean",
+      "bytes": 16385,
+      "sha256": "52b199e0504219a675c20913035bb5971e12f0d7c78aaf8042e740beffb6fda1"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/history/TruncatedPolynomialFirstOrderEvaluationFactorOriginalTypeConsumer.gate-v1-preserved.lean",
+      "bytes": 15477,
+      "sha256": "b4df8c551d9a1086a1faca2f1c9e89d0c69932667d755bc8810e4e2e950ad8c1"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/history/TruncatedPolynomialFirstOrderEvaluationFactorOriginalTypeConsumer.initial-source-only.lean",
+      "bytes": 2398,
+      "sha256": "01eaf7c8bbd75956e293cdb5c616c27ac7d481d2470dcd8c0fe39c138da92742"
+    },
+    {
+      "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/history/TruncatedPolynomialFirstOrderEvaluationFactorOriginalTypeConsumer.pre-handoff-source-only.lean",
+      "bytes": 15419,
+      "sha256": "f1a89fa215250145e1d5c4c18286f555267c292900fdcf0b7dbc7735cc01e94f"
+    }
+  ],
+  "all_attempts": [
+    {
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-focus-v1-20261107T042616.190302Z.json",
+        "bytes": 3071,
+        "sha256": "8369e91b1c858fd00d0c119bf07d88ebe3f7e4ce23f89a30bca73270369804d8"
+      },
+      "stage": "FirstOrderFactor-focus-v1",
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-focus-v1-20261107T042616.190302Z.source.lean",
+        "bytes": 8462,
+        "sha256": "f3572f30141b808c96efdd7914f5334f7dc1947c625c3a7e73eaee67acf97c58"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-focus-v1-20261107T042616.190302Z.log",
+        "bytes": 1190125,
+        "sha256": "a00be794abf85434c9e4b05df5ef7c5517397cfe21e94f1f2952234706ce7920"
+      },
+      "start_utc": "2026-11-07T04:26:16.191313+00:00",
+      "finish_utc": "2026-11-07T04:29:00.862920+00:00",
+      "exit_code": 1,
+      "errors": [
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactor.lean:95:8: error: (kernel) deterministic timeout",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactor.lean:115:8: error: (kernel) unknown constant 'VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder'",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactor.lean:122:8: error: (kernel) unknown constant 'VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder'",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactor.lean:131:8: error: (kernel) unknown constant 'VasiuICM.TruncatedPolynomialNilEvaluation.evaluation_comp_toFirstOrder'"
+      ],
+      "warnings": [],
+      "printed_ellipsis_count": 598,
+      "fixed_caps_verified": true
+    },
+    {
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-focus-v2-20261107T042949.174400Z.json",
+        "bytes": 3071,
+        "sha256": "0c18f789a3bfe105b7975646748e8702399899bb8a8a7ac75ac22467e7ce2fc7"
+      },
+      "stage": "FirstOrderFactor-focus-v2",
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-focus-v2-20261107T042949.174400Z.source.lean",
+        "bytes": 8572,
+        "sha256": "14dbfe33e28ed9741dea3561fcc01604da83a33801215ac19b1bd5035b7c7ad5"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-focus-v2-20261107T042949.174400Z.log",
+        "bytes": 1188890,
+        "sha256": "b7f5e7853f235de92d2ab2a42161090bc1701f8ff77e25be693c4f345484aa21"
+      },
+      "start_utc": "2026-11-07T04:29:49.176109+00:00",
+      "finish_utc": "2026-11-07T04:30:07.364354+00:00",
+      "exit_code": 0,
+      "errors": [],
+      "warnings": [],
+      "printed_ellipsis_count": 598,
+      "fixed_caps_verified": true
+    },
+    {
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-named-v1-20261107T043021.908499Z.json",
+        "bytes": 3500,
+        "sha256": "c8d1afbe41b586e9f4a00a1e4e046c0ea3f0d2f26c9ea80a0156baea2bae0447"
+      },
+      "stage": "FirstOrderFactor-named-v1",
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-named-v1-20261107T043021.908499Z.source.lean",
+        "bytes": 8572,
+        "sha256": "14dbfe33e28ed9741dea3561fcc01604da83a33801215ac19b1bd5035b7c7ad5"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-named-v1-20261107T043021.908499Z.log",
+        "bytes": 1188900,
+        "sha256": "16bd3aaed9a8b8b5cf4897b6082584cf321712006f95e715ffc078df3f076d37"
+      },
+      "start_utc": "2026-11-07T04:30:21.909927+00:00",
+      "finish_utc": "2026-11-07T04:30:36.346099+00:00",
+      "exit_code": 0,
+      "errors": [],
+      "warnings": [],
+      "printed_ellipsis_count": 598,
+      "fixed_caps_verified": true
+    },
+    {
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-Independent-v1-20261107T043051.544521Z.json",
+        "bytes": 3107,
+        "sha256": "6b601f1e5f46b9cd732f21e97c9b2015b08f8389b32b51056c574ac9cc629ec0"
+      },
+      "stage": "FirstOrderFactor-Independent-v1",
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-Independent-v1-20261107T043051.544521Z.source.lean",
+        "bytes": 2213,
+        "sha256": "3fff2bffd3510b54c68f82c2722feb56e254c23456a4ec8303d3c964783ada27"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-Independent-v1-20261107T043051.544521Z.log",
+        "bytes": 1187728,
+        "sha256": "0d1da6ab7791f5a6a8078728de30593ea26cb5f97595beb82009764256ad9e8a"
+      },
+      "start_utc": "2026-11-07T04:30:51.546115+00:00",
+      "finish_utc": "2026-11-07T04:30:56.816689+00:00",
+      "exit_code": 0,
+      "errors": [],
+      "warnings": [],
+      "printed_ellipsis_count": 598,
+      "fixed_caps_verified": true
+    },
+    {
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-OriginalTypeConsumer-v1-20261107T043111.696267Z.json",
+        "bytes": 3152,
+        "sha256": "4515764d61e13d3f8163edaa5f4b8c6595b28aec062e77ca812aae4c1824cbaf"
+      },
+      "stage": "FirstOrderFactor-OriginalTypeConsumer-v1",
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-OriginalTypeConsumer-v1-20261107T043111.696267Z.source.lean",
+        "bytes": 15477,
+        "sha256": "b4df8c551d9a1086a1faca2f1c9e89d0c69932667d755bc8810e4e2e950ad8c1"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-OriginalTypeConsumer-v1-20261107T043111.696267Z.log",
+        "bytes": 1194155,
+        "sha256": "44789ebdd5ae942df835adc8f3f15dea5c1006b05757cd068c92cc77f5abb1c1"
+      },
+      "start_utc": "2026-11-07T04:31:11.697899+00:00",
+      "finish_utc": "2026-11-07T04:31:45.372682+00:00",
+      "exit_code": 1,
+      "errors": [
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactorOriginalTypeConsumer.lean:129:37: error: failed to synthesize",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactorOriginalTypeConsumer.lean:129:30: error: unsolved goals",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactorOriginalTypeConsumer.lean:127:36: error: failed to synthesize",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactorOriginalTypeConsumer.lean:127:29: error: unsolved goals",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactorOriginalTypeConsumer.lean:142:2: error: failed to synthesize",
+        "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/TruncatedPolynomialFirstOrderEvaluationFactorOriginalTypeConsumer.lean:149:61: error: failed to synthesize"
+      ],
+      "warnings": [],
+      "printed_ellipsis_count": 598,
+      "fixed_caps_verified": true
+    },
+    {
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-Independent-v2-20261107T043244.880698Z.json",
+        "bytes": 3107,
+        "sha256": "a7b4d164816fbe2bb89254679713314089dbd8c4244cc4562a29eb147ebe088b"
+      },
+      "stage": "FirstOrderFactor-Independent-v2",
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-Independent-v2-20261107T043244.880698Z.source.lean",
+        "bytes": 2244,
+        "sha256": "fe890445f4c6c978a97cdb205f36c2fba01434ff94be4ed09b41d0c91941bb3d"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-Independent-v2-20261107T043244.880698Z.log",
+        "bytes": 10405,
+        "sha256": "4d64133fef144253ec9fa8e77ddd4daed1eb63d2de0a529449667d31d440ee4a"
+      },
+      "start_utc": "2026-11-07T04:32:44.881770+00:00",
+      "finish_utc": "2026-11-07T04:32:48.622109+00:00",
+      "exit_code": 0,
+      "errors": [],
+      "warnings": [],
+      "printed_ellipsis_count": 4,
+      "fixed_caps_verified": true
+    },
+    {
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-Independent-v3-20261107T043312.092353Z.json",
+        "bytes": 3107,
+        "sha256": "a080c52ccbbfbf13d905ac508a2d751da542b98a2f665869f427d17d83cb67ca"
+      },
+      "stage": "FirstOrderFactor-Independent-v3",
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-Independent-v3-20261107T043312.092353Z.source.lean",
+        "bytes": 2270,
+        "sha256": "adc46e910821f51b5694ebf0cf448f3fb0205bc93d7249e7094c5b7f9fa678f5"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-Independent-v3-20261107T043312.092353Z.log",
+        "bytes": 10889,
+        "sha256": "a4887f9cdc9ad717c9462e98862ae04e080fb39bd1b24b8b1d807a6f5927228c"
+      },
+      "start_utc": "2026-11-07T04:33:12.093691+00:00",
+      "finish_utc": "2026-11-07T04:33:16.221921+00:00",
+      "exit_code": 0,
+      "errors": [],
+      "warnings": [],
+      "printed_ellipsis_count": 0,
+      "fixed_caps_verified": true
+    },
+    {
+      "receipt": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-OriginalTypeConsumer-v2-20261107T043332.558324Z.json",
+        "bytes": 3152,
+        "sha256": "41854ac1f8e49499c9649987e16e59d0ce95db9e1e292ad4394092b6c98241d8"
+      },
+      "stage": "FirstOrderFactor-OriginalTypeConsumer-v2",
+      "source_snapshot": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-OriginalTypeConsumer-v2-20261107T043332.558324Z.source.lean",
+        "bytes": 16411,
+        "sha256": "7f1e2be01ef908087ab7f8050d1054c1ec864f494ed9677b8785ed4cef47f5ba"
+      },
+      "log": {
+        "path": "/workspace/scratch/cbb599bc73b9/recovery-20261031-runtime5/first-order-evaluation-factor-source-20261107/verification/FirstOrderFactor-OriginalTypeConsumer-v2-20261107T043332.558324Z.log",
+        "bytes": 13013,
+        "sha256": "858c769a50d40fcc5809355224b8baf568899fad64dd98acfe0b81fd62b9c592"
+      },
+      "start_utc": "2026-11-07T04:33:32.559615+00:00",
+      "finish_utc": "2026-11-07T04:34:04.859709+00:00",
+      "exit_code": 0,
+      "errors": [],
+      "warnings": [],
+      "printed_ellipsis_count": 0,
+      "fixed_caps_verified": true
+    }
+  ],
+  "failure_status": {
+    "failed_attempts": 2,
+    "focus_v1": "Exit 1: deterministic kernel timeout in evaluation_comp_toFirstOrder, followed by three dependent unknown-constant errors. The failed log contains unsuccessful self-axiom readouts for downstream declarations; none is accepted. Exact failed source/log/receipt are retained.",
+    "original_consumer_v1": "Exit 1: generic AddHomClass and MulActionSemiHomClass inference reached the fixed synthInstance 20000-heartbeat cap in hom constructor and operation checks; two unsolved-goal errors also occurred. Exact failure output and source are retained.",
+    "repairs": "Pointwise induction followed by one extensionality step passed the leaf. Explicit typed NonUnitalAlgHom methods passed the original consumer. No resource cap was raised, source/target multiplication changed, factorization assumption added or mathematical scope weakened.",
+    "successful_superseded_prints": "Independent-v1 passed but its expanded types were printer-truncated; Independent-v2 passed with complete binders but hid four proof arguments. Both are preserved; Independent-v3 is the final complete print surface.",
+    "denied_or_uncertain_actions": "No denied transfer/publication operation was retried by this reviewer. No pending or uncertain compiler outcome remains in the eight recorded attempts."
+  },
+  "nonclaims": [
+    "No G-map first-order factorization, derivative identity or chosen initial-value identification.",
+    "No G-coordinate bijection, coordinate-fiber bijection, universal element, representation theorem or global coordinate-map additivity.",
+    "No arbitrary-index G-category wrapper or finite-universe bridge beyond the checked raw algebra specialization.",
+    "No publication, upload or remote-branch status is established by this review."
+  ]
+}
