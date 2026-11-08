@@ -60,3 +60,8 @@ Fermat's Last Theorem project, with pinned provenance and notices under
 RequestProject/Reuse/Anthropic. It was also edited in part by
 [Aristotle](https://aristotle.harmonic.fun); relevant changes retain their
 existing attribution.
+
+The attribution above concerns the selected reused sources, not a grant of
+one blanket license for this entire repository. Preserve each donor's license,
+notices and pinned provenance; verify the applicable terms before additional
+reuse. This status clarification does not assign or change any license.

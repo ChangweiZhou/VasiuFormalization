@@ -1,3 +1,24 @@
+# Scope of this historical axiom inventory
+
+The dated reports below describe particular declarations and earlier verification
+rounds. They are not a current whole-repository certificate or proof of the
+remaining geometric hypotheses. A theorem parameter is an assumption even when
+it does not appear in `#print axioms`.
+
+Under the current [development policy](AGENTS.md), the global semantic gate and
+report subsystem is retired. References below to a gate run or enforcement at
+build time describe historical workflows; focused guard modules remain allowed
+and must actually be checked before their results are reported as current.
+The permitted foundational axiom set is `propext`, `Classical.choice`, and
+`Quot.sound`; a declaration can use a subset. Printing an axiom list alone is
+not a failing assertion against unexpected axioms. This documentation change
+does not run or reinstate a global gate and does not certify a new Lean check.
+
+See [CURRENT_FRONTIER.md](CURRENT_FRONTIER.md) for the published mathematical
+scope. Historical reports and rollback notices are preserved below.
+
+---
+
 # `#print axioms` for the K-CERT round (2026-09-20)
 
 Lean `v4.28.0` / Mathlib `v4.28.0`.  Each of the following reports exactly

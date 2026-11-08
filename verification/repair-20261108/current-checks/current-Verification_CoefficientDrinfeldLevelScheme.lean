@@ -1,0 +1,14 @@
+import RequestProject.Vasiu.WeierstrassCubicCoefficientDrinfeldLevelScheme
+
+/-! Exact new finite-level base-change signatures and axiom dependencies. -/
+
+#check @VasiuICM.WeierstrassCubic.coefficientDrinfeldLevelAlgEquiv
+#check @VasiuICM.WeierstrassCubic.coefficientDrinfeldLevelAlgEquiv_classify
+#check @VasiuICM.WeierstrassCubic.coefficientDrinfeldLevelBaseChangeIso
+#check @VasiuICM.WeierstrassCubic.coefficientDrinfeldLevelBaseChangeIso_over
+#check @VasiuICM.WeierstrassCubic.coefficientDrinfeldLevelBaseChangeIso_fst
+
+#print axioms VasiuICM.WeierstrassCubic.coefficientDrinfeldLevelAlgEquiv
+#print axioms VasiuICM.WeierstrassCubic.coefficientDrinfeldLevelBaseChangeIso
+#print axioms VasiuICM.WeierstrassCubic.coefficientDrinfeldLevelBaseChangeIso_over
+#print axioms VasiuICM.WeierstrassCubic.coefficientDrinfeldLevelBaseChangeIso_fst

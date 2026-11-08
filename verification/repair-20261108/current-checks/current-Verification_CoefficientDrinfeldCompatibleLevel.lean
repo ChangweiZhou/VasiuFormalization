@@ -1,0 +1,4 @@
+import RequestProject.Vasiu.WeierstrassCubicCoefficientDrinfeldCompatibleTransitions
+
+#print axioms VasiuICM.WeierstrassCubic.coefficientDrinfeldCompatibleLevelBaseChangeIso
+#print axioms VasiuICM.WeierstrassCubic.drinfeldCompatibleLevelTransition_coefficient

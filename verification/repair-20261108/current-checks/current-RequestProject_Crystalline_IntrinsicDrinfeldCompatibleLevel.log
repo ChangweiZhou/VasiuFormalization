@@ -1,0 +1,33 @@
+import took 1.66s
+.olean serialization took 172ms
+/workspace/scratch/cbb599bc73b9/vasiu-repair-runtime-current/checkout/RequestProject/Crystalline/IntrinsicDrinfeldCompatibleLevel.lean:111:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.CommGroupSchemeOver.drinfeldBasisSection_over`:
+  [SmoothOfRelativeDimension 1 G.hom]
+  [Etale (G.torsion m).hom]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SmoothOfRelativeDimension 1 G.hom] [Etale (G.torsion m).hom] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+cumulative profiling times:
+	.olean serialization 172ms
+	attribute application 2.72ms
+	blocked (unaccounted) 7.65ms
+	compilation (IR) 7.24ms
+	compilation (LCNF base) 20.1ms
+	compilation (LCNF mono) 4.04ms
+	congr simp thm 1.8ms
+	dsimp 2.94ms
+	elaboration 339ms
+	fix level params 2.79ms
+	import 1.66s
+	initialization 31.7ms
+	instantiate metavars 4.8ms
+	interpretation 415ms
+	let-to-have transformation 0.883ms
+	linting 17.9ms
+	parsing 19.1ms
+	process pre-definitions 38.9ms
+	share common exprs 7.81ms
+	simp 6ms
+	tactic execution 293ms
+	type checking 87.8ms
+	typeclass inference 294ms

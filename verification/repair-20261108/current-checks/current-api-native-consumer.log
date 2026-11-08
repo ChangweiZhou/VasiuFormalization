@@ -1,0 +1,85 @@
+import took 1.65s
+@VasiuICM.CommGroupSchemeOver.drinfeldUniversalPoint.{u_1} : {A : Type u_1} →
+  [inst : CommRing.{u_1} A] →
+    (G : VasiuICM.CommGroupSchemeOver.{u_1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} A))) →
+      [inst_1 :
+          AlgebraicGeometry.IsSeparated.{u_1}
+            (VasiuICM.GroupSchemeOver.hom.{u_1} (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} G))] →
+        (n : Nat) →
+          (j₀ : A) →
+            (P :
+                VasiuICM.LevelModuli.LevelModuliPackageAbs.{u_1} A
+                  (VasiuICM.CommGroupSchemeOver.drinfeldLevelModuliDatum.{u_1} G n j₀)) →
+              VasiuICM.CommGroupSchemeOver.DrinfeldPoints.{u_1} G n
+                (VasiuICM.LevelModuli.LevelModuliPackageAbs.B₀.{u_1} P)
+'VasiuICM.CommGroupSchemeOver.drinfeldUniversalPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.36s
+@VasiuICM.CommGroupSchemeOver.classifyDrinfeldPoint.{u_1} : {A : Type u_1} →
+  [inst : CommRing.{u_1} A] →
+    (G : VasiuICM.CommGroupSchemeOver.{u_1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} A))) →
+      [inst_1 :
+          AlgebraicGeometry.IsSeparated.{u_1}
+            (VasiuICM.GroupSchemeOver.hom.{u_1} (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} G))] →
+        (n : Nat) →
+          (j₀ : A) →
+            (P :
+                VasiuICM.LevelModuli.LevelModuliPackageAbs.{u_1} A
+                  (VasiuICM.CommGroupSchemeOver.drinfeldLevelModuliDatum.{u_1} G n j₀)) →
+              {T : Type u_1} →
+                [inst_2 : CommRing.{u_1} T] →
+                  [inst_3 : Algebra.{u_1, u_1} A T] →
+                    VasiuICM.CommGroupSchemeOver.DrinfeldPoints.{u_1} G n T →
+                      AlgHom.{u_1, u_1, u_1} A (VasiuICM.LevelModuli.LevelModuliPackageAbs.B₀.{u_1} P) T
+'VasiuICM.CommGroupSchemeOver.classifyDrinfeldPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.33s
+@VasiuICM.CommGroupSchemeOver.map_classifyDrinfeldPoint.{u_1} : ∀ {A : Type u_1} [inst : CommRing.{u_1} A]
+  (G : VasiuICM.CommGroupSchemeOver.{u_1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} A)))
+  [inst_1 :
+    AlgebraicGeometry.IsSeparated.{u_1}
+      (VasiuICM.GroupSchemeOver.hom.{u_1} (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} G))]
+  (n : Nat) (j₀ : A)
+  (P :
+    VasiuICM.LevelModuli.LevelModuliPackageAbs.{u_1} A
+      (VasiuICM.CommGroupSchemeOver.drinfeldLevelModuliDatum.{u_1} G n j₀))
+  {T : Type u_1} [inst_2 : CommRing.{u_1} T] [inst_3 : Algebra.{u_1, u_1} A T]
+  (x : VasiuICM.CommGroupSchemeOver.DrinfeldPoints.{u_1} G n T),
+  Eq.{u_1 + 1}
+    (VasiuICM.CommGroupSchemeOver.drinfeldPointMap.{u_1} G n
+      (VasiuICM.CommGroupSchemeOver.classifyDrinfeldPoint.{u_1} G n j₀ P x)
+      (VasiuICM.CommGroupSchemeOver.drinfeldUniversalPoint.{u_1} G n j₀ P))
+    x
+'VasiuICM.CommGroupSchemeOver.map_classifyDrinfeldPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.58s
+@VasiuICM.CommGroupSchemeOver.classifyDrinfeldPoint_unique.{u_1} : ∀ {A : Type u_1} [inst : CommRing.{u_1} A]
+  (G : VasiuICM.CommGroupSchemeOver.{u_1} (AlgebraicGeometry.Spec.{u_1} (CommRingCat.of.{u_1} A)))
+  [inst_1 :
+    AlgebraicGeometry.IsSeparated.{u_1}
+      (VasiuICM.GroupSchemeOver.hom.{u_1} (VasiuICM.CommGroupSchemeOver.toGroupSchemeOver.{u_1} G))]
+  (n : Nat) (j₀ : A)
+  (P :
+    VasiuICM.LevelModuli.LevelModuliPackageAbs.{u_1} A
+      (VasiuICM.CommGroupSchemeOver.drinfeldLevelModuliDatum.{u_1} G n j₀))
+  {T : Type u_1} [inst_2 : CommRing.{u_1} T] [inst_3 : Algebra.{u_1, u_1} A T]
+  (x : VasiuICM.CommGroupSchemeOver.DrinfeldPoints.{u_1} G n T)
+  (φ : AlgHom.{u_1, u_1, u_1} A (VasiuICM.LevelModuli.LevelModuliPackageAbs.B₀.{u_1} P) T),
+  Eq.{u_1 + 1}
+      (VasiuICM.CommGroupSchemeOver.drinfeldPointMap.{u_1} G n φ
+        (VasiuICM.CommGroupSchemeOver.drinfeldUniversalPoint.{u_1} G n j₀ P))
+      x →
+    Eq.{u_1 + 1} φ (VasiuICM.CommGroupSchemeOver.classifyDrinfeldPoint.{u_1} G n j₀ P x)
+'VasiuICM.CommGroupSchemeOver.classifyDrinfeldPoint_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 1.41s
+cumulative profiling times:
+	attribute application 0.0306ms
+	elaboration 5.71s
+	fix level params 0.17ms
+	import 1.65s
+	initialization 32.8ms
+	instantiate metavars 0.0325ms
+	interpretation 251ms
+	linting 3.91ms
+	parsing 1.84ms
+	process pre-definitions 0.818ms
+	share common exprs 0.473ms
+	type checking 3.08ms
+	typeclass inference 14.9ms

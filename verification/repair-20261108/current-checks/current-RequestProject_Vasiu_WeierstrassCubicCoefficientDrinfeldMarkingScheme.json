@@ -1,0 +1,26 @@
+{
+  "label": "current-RequestProject_Vasiu_WeierstrassCubicCoefficientDrinfeldMarkingScheme",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-repair-runtime-current/runtime/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-repair-runtime-current/checkout/.lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicCoefficientDrinfeldMarkingScheme.olean",
+    "/workspace/scratch/cbb599bc73b9/vasiu-repair-runtime-current/checkout/RequestProject/Vasiu/WeierstrassCubicCoefficientDrinfeldMarkingScheme.lean"
+  ],
+  "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-repair-runtime-current/checkout",
+  "exit_code": 0,
+  "elapsed_seconds": 2.6531202380000423,
+  "source_sha256": "5d7ecfbb2b83ecb5a2ef1940e9493aab00d4518b8a9dda16c89016a6ddf79bdc",
+  "log_sha256": "d433168f0dad0b7cb16af69db589054cd136a0a98855989890908af831980cb0",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "utc": "2026-11-08T21:33:01.108818+00:00",
+  "artifact_sha256": "7f5ebb7a6fb8e051b6e2d64fa50e38c011a92618febfbe5b012bfd38132c4a50"
+}

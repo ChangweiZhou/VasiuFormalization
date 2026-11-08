@@ -1,0 +1,16 @@
+import took 3s
+'VasiuICM.WeierstrassCubic.coefficientDrinfeldCompatibleLevelBaseChangeIso' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 2.79s
+'VasiuICM.WeierstrassCubic.drinfeldCompatibleLevelTransition_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 2.72s
+cumulative profiling times:
+	elaboration 5.52s
+	import 3s
+	initialization 41.8ms
+	interpretation 321ms
+	linting 0.482ms
+	parsing 0.243ms

@@ -1,0 +1,28 @@
+import took 2.29s
+'VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldLimit_existsUnique_lift_threeDivisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 3.44s
+'VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldLimit_hom_ext_threeDivisible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 3.49s
+cumulative profiling times:
+	attribute application 0.0776ms
+	compilation (IR) 1.66ms
+	compilation (LCNF base) 2.88ms
+	compilation (LCNF mono) 0.468ms
+	elaboration 6.98s
+	fix level params 0.227ms
+	import 2.29s
+	initialization 38.3ms
+	instantiate metavars 1.26ms
+	interpretation 236ms
+	let-to-have transformation 0.0753ms
+	linting 5.68ms
+	parsing 4.21ms
+	process pre-definitions 5.09ms
+	share common exprs 1.32ms
+	tactic execution 94.2ms
+	type checking 26.7ms
+	typeclass inference 119ms

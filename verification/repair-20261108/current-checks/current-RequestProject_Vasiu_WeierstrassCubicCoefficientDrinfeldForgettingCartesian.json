@@ -1,0 +1,26 @@
+{
+  "label": "current-RequestProject_Vasiu_WeierstrassCubicCoefficientDrinfeldForgettingCartesian",
+  "command": [
+    "timeout",
+    "--kill-after=5s",
+    "180",
+    "/workspace/scratch/cbb599bc73b9/vasiu-repair-runtime-current/runtime/lean-4.28.0-linux/bin/lean",
+    "--profile",
+    "-DElab.async=false",
+    "-j1",
+    "-M6500",
+    "-DmaxHeartbeats=200000",
+    "-DsynthInstance.maxHeartbeats=20000",
+    "-o",
+    "/workspace/scratch/cbb599bc73b9/vasiu-repair-runtime-current/checkout/.lake/build/lib/lean/RequestProject/Vasiu/WeierstrassCubicCoefficientDrinfeldForgettingCartesian.olean",
+    "/workspace/scratch/cbb599bc73b9/vasiu-repair-runtime-current/checkout/RequestProject/Vasiu/WeierstrassCubicCoefficientDrinfeldForgettingCartesian.lean"
+  ],
+  "cwd": "/workspace/scratch/cbb599bc73b9/vasiu-repair-runtime-current/checkout",
+  "exit_code": 0,
+  "elapsed_seconds": 2.5232678359999454,
+  "source_sha256": "da04e1380549bf36c47b4d9b946e5f2911c2eb729239121f97ce871dcf4bd14b",
+  "log_sha256": "6176a5de070782e730a08a4c041ca74a4a1c198ccd2ef1ae0c9722d916a661a6",
+  "lean_sha256": "3e0d0d3d801675359f2d4cf9815bfdb417b20b92fdd9d48b3b14c95bbae28bbf",
+  "utc": "2026-11-08T21:32:58.454863+00:00",
+  "artifact_sha256": "2856f86cb68b92444c1a67756ac76861352feb072895d71b315119de93fd4e6b"
+}

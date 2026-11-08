@@ -1,4 +1,56 @@
-# Checked cutoff M1909
+# Checked cutoff M1916 at the verified publication base
+
+The verified publication base for this repair is commit
+`de0c8c21a517ec0009b4afafbc1892d8cc622f83` on
+`claude/vigilant-feynman-rglq6l`. Its publication record includes accepted
+M1910–M1916 and three checked prerequisites, preserving the prior user-published
+M1909 commit. This statement records that verified base, not a fresh assertion
+about a later remote branch head.
+
+The added results establish actual G-product comparison, annihilated-evaluation
+translation, raw first-order evaluation factorization, finite evaluation
+translation, the first-order G derivative, a square-zero tangent bridge, and a
+first-order coordinate bijection. The final bijection retains a supplied native
+tangent basis and an actual square-zero test in the common base universe.
+Original characteristic-p, perfect-residue, weak-window and projectivity
+hypotheses remain explicit.
+
+See the [M1916 scope and gaps](verification/publication-20261107-M1916/SCOPE_AND_GAPS.md)
+and [milestone](verification/restart5/MILESTONE1916.md). The general nilpotent
+coordinate bijection, formal representation, integral canonical model, and
+healthiness/purity endpoint remain open. Interrupted M1917/M1918 checks and
+unfinished or rejected candidates are not accepted by this publication.
+
+## Checked repair publication, 2026-11-08
+
+This repair publication adds two checked source modules after that milestone cutoff. Focused recorded
+checks cover a new forwarding API for the supplied Drinfeld representing
+package, its unchanged tensor-classifier/package consumers, and a cofinality
+proof for the same unrestricted universal Drinfeld limit at three-divisible
+levels. The API does not prove a representing package exists. The cofinality
+proof does not identify prescribed level-three fibres, construct the full
+nonintegral adelic action or all-compact-open quotient system, prove healthy EP,
+or identify an independent Shimura generic fibre. Neither these focused checks
+nor the M1916 publication certify a full default build or a CI pass.
+
+The exact source and log hashes, successful receipts, and focused downstream
+check inventory are recorded in [the repair evidence](verification/repair-20261108/SCOPE_AND_CHECKS.md).
+
+## Reading the historical record
+
+Sections below preserve older scope statements as historical snapshots. In
+particular, their open-obligation lists do not override later accepted results.
+Use the M1916 scope record above for the verified publication base.
+Historical `UNCOMPILED` or candidate comments alone neither accept nor reject
+source bytes: use matching successful frozen checks and the
+[status erratum](verification/publication-20261107-M1916/STATUS_ERRATUM.json).
+No completed Vasiu theorem is claimed here.
+
+---
+
+## Preserved historical record through M1909
+
+# Historical cutoff M1909
 
 This update extends the checked milestone record from M1834 through M1909.
 The M1909 constructions give genuine product nil algebras and their maps
@@ -10,6 +62,10 @@ The [M1909 milestone](verification/restart5/MILESTONE1909.md) records the
 scope of the product construction. The [publication
 record](verification/publication-20261106-M1909/M1909_PUBLICATION_SCOPE.md)
 describes the source and verification evidence.
+
+---
+
+## Preserved historical record through M1834
 
 # Checked cutoff M1834: scope and remaining gaps
 
