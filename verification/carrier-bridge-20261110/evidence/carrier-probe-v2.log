@@ -1,0 +1,559 @@
+import took 3.04s
+VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedUniversalConeLeg : (R : Type) →
+  [inst : CommRing.{0} R] →
+    (i : @VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R inst) →
+      @Quiver.Hom.{0, 1} AlgebraicGeometry.Scheme.{0}
+        (@CategoryTheory.CategoryStruct.toQuiver.{0, 1} AlgebraicGeometry.Scheme.{0}
+          (@CategoryTheory.Category.toCategoryStruct.{0, 1} AlgebraicGeometry.Scheme.{0}
+            AlgebraicGeometry.Scheme.instCategory.{0}))
+        (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R inst)
+        (@VasiuICM.LevelModuli.PrincipalLevelTower.obj.{0}
+          (@VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R inst)
+          (@OreLocalization.instCommRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+            (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+              (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+              (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))
+            (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                  (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                    (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                    (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+              (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))
+            (@OreLocalization.oreSetComm.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                  (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                  (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst)))
+              (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                  (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                    (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                      (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                      (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+                (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))))
+          (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldTower R inst)
+          (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+            (fun i =>
+              @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+            i))
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedUniversalConeLeg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.12s
+VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedUniversalConeLeg_compat : ∀ (R : Type)
+  [inst : CommRing.{0} R]
+  {i j : @VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R inst}
+  (h :
+    @LE.le.{0} (@VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R inst)
+      (@Preorder.toLE.{0} (@VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R inst)
+        (@VasiuICM.StandardModularUniversalProjectiveCurve.instPreorderThreeDivisibleUnitDrinfeldLevel R inst))
+      i j),
+  @Eq.{1}
+    (@Quiver.Hom.{0, 1} AlgebraicGeometry.Scheme.{0}
+      (@CategoryTheory.CategoryStruct.toQuiver.{0, 1} AlgebraicGeometry.Scheme.{0}
+        (@CategoryTheory.Category.toCategoryStruct.{0, 1} AlgebraicGeometry.Scheme.{0}
+          AlgebraicGeometry.Scheme.instCategory.{0}))
+      (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R inst)
+      (@VasiuICM.LevelModuli.PrincipalLevelTower.obj.{0}
+        (@VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R inst)
+        (@OreLocalization.instCommRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+          (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+            (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+            (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))
+          (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+            (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                  (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                  (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+            (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))
+          (@OreLocalization.oreSetComm.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+            (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst)))
+            (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                  (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                    (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                    (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+              (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))))
+        (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldTower R inst)
+        ((fun a =>
+            @Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+              (fun i =>
+                @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                  (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+              a)
+          i)))
+    (@CategoryTheory.CategoryStruct.comp.{0, 1} AlgebraicGeometry.Scheme.{0}
+      (@CategoryTheory.Category.toCategoryStruct.{0, 1} AlgebraicGeometry.Scheme.{0}
+        AlgebraicGeometry.Scheme.instCategory.{0})
+      (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R inst)
+      (@VasiuICM.LevelModuli.PrincipalLevelTower.obj.{0}
+        (@VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R inst)
+        (@OreLocalization.instCommRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+          (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+            (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+            (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))
+          (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+            (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                  (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                  (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+            (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))
+          (@OreLocalization.oreSetComm.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+            (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst)))
+            (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                  (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                    (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                    (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+              (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))))
+        (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldTower R inst)
+        (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+          (fun i =>
+            @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+              (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+          j))
+      (@VasiuICM.LevelModuli.PrincipalLevelTower.obj.{0}
+        (@VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R inst)
+        (@OreLocalization.instCommRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+          (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+            (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+            (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))
+          (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+            (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                  (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                  (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+            (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))
+          (@OreLocalization.oreSetComm.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+            (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst)))
+            (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                  (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                    (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                    (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+              (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))))
+        (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldTower R inst)
+        ((fun a =>
+            @Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+              (fun i =>
+                @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                  (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+              a)
+          i))
+      (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedUniversalConeLeg R inst j)
+      (@VasiuICM.LevelModuli.PrincipalLevelTower.transition.{0}
+        (@VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R inst)
+        (@OreLocalization.instCommRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+          (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+            (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+            (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))
+          (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+            (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                  (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                  (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+            (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))
+          (@OreLocalization.oreSetComm.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+            (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst)))
+            (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                  (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                    (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                    (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+              (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))))
+        (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldTower R inst)
+        ((fun a =>
+            @Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+              (fun i =>
+                @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                  (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+              a)
+          i)
+        (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+          (fun i =>
+            @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+              (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+          j)
+        h))
+    (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedUniversalConeLeg R inst i)
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedUniversalConeLeg_compat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.18s
+VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedToUniversalDrinfeldLimit : (R : Type) →
+  [inst : CommRing.{0} R] →
+    @Quiver.Hom.{0, 1} AlgebraicGeometry.Scheme.{0}
+      (@CategoryTheory.CategoryStruct.toQuiver.{0, 1} AlgebraicGeometry.Scheme.{0}
+        (@CategoryTheory.Category.toCategoryStruct.{0, 1} AlgebraicGeometry.Scheme.{0}
+          AlgebraicGeometry.Scheme.instCategory.{0}))
+      (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R inst)
+      (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldLimit R inst)
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedToUniversalDrinfeldLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.76s
+VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedToUniversalDrinfeldLimit_projection : ∀ (R : Type)
+  [inst : CommRing.{0} R]
+  (i : @VasiuICM.StandardModularUniversalProjectiveCurve.ThreeDivisibleUnitDrinfeldLevel R inst),
+  @Eq.{1}
+    (@Quiver.Hom.{0, 1} AlgebraicGeometry.Scheme.{0}
+      (@CategoryTheory.CategoryStruct.toQuiver.{0, 1} AlgebraicGeometry.Scheme.{0}
+        (@CategoryTheory.Category.toCategoryStruct.{0, 1} AlgebraicGeometry.Scheme.{0}
+          AlgebraicGeometry.Scheme.instCategory.{0}))
+      (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R inst)
+      (@VasiuICM.LevelModuli.PrincipalLevelTower.obj.{0}
+        (@VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R inst)
+        (@OreLocalization.instCommRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+          (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+            (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+            (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))
+          (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+            (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                  (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                  (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+            (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))
+          (@OreLocalization.oreSetComm.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+            (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst)))
+            (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                  (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                    (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                    (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+              (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))))
+        (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldTower R inst)
+        (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+          (fun i =>
+            @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+              (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+          i)))
+    (@CategoryTheory.CategoryStruct.comp.{0, 1} AlgebraicGeometry.Scheme.{0}
+      (@CategoryTheory.Category.toCategoryStruct.{0, 1} AlgebraicGeometry.Scheme.{0}
+        AlgebraicGeometry.Scheme.instCategory.{0})
+      (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R inst)
+      (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldLimit R inst)
+      (@VasiuICM.LevelModuli.PrincipalLevelTower.obj.{0}
+        (@VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R inst)
+        (@OreLocalization.instCommRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+          (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+            (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+            (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))
+          (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+            (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                  (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                  (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+            (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))
+          (@OreLocalization.oreSetComm.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+            (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst)))
+            (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                  (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                    (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                    (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+              (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))))
+        (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldTower R inst)
+        (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+          (fun i =>
+            @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+              (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+          i))
+      (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedToUniversalDrinfeldLimit R inst)
+      (@VasiuICM.LevelModuli.PrincipalLevelTower.proj.{0}
+        (@VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R inst)
+        (@OreLocalization.instCommRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+          (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+            (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+            (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))
+          (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+            (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                  (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                  (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+            (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))
+          (@OreLocalization.oreSetComm.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+            (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst)))
+            (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                  (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                    (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                    (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+              (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))))
+        (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldTower R inst)
+        (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+          (fun i =>
+            @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+              (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+          i)))
+    (@CategoryTheory.CategoryStruct.comp.{0, 1} AlgebraicGeometry.Scheme.{0}
+      (@CategoryTheory.Category.toCategoryStruct.{0, 1} AlgebraicGeometry.Scheme.{0}
+        AlgebraicGeometry.Scheme.instCategory.{0})
+      (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R inst)
+      (AlgebraicGeometry.Spec.{0}
+        (@CommRingCat.of.{0}
+          (@VasiuICM.StandardModularUniversalProjectiveCurve.OriginalPrescribedDrinfeldAlgebra.carrier R inst
+            (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+              (fun i =>
+                @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                  (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+              i)
+            (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra R inst
+              (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+                (fun i =>
+                  @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                    (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+                i)
+              (@Subtype.property.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+                (fun i =>
+                  @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                    (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+                i)))
+          (@VasiuICM.StandardModularUniversalProjectiveCurve.OriginalPrescribedDrinfeldAlgebra.ring R inst
+            (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+              (fun i =>
+                @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                  (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+              i)
+            (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra R inst
+              (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+                (fun i =>
+                  @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                    (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+                i)
+              (@Subtype.property.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+                (fun i =>
+                  @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                    (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+                i)))))
+      (AlgebraicGeometry.Spec.{0}
+        (@CommRingCat.of.{0}
+          (@VasiuICM.LevelModuli.LevelModuliPackageAbs.B₀.{0}
+            (@VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R inst)
+            (@OreLocalization.instCommRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))
+              (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                  (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                    (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                      (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                      (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+                (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))
+              (@OreLocalization.oreSetComm.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                  (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                    (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                    (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst)))
+                (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                  (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                    (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                      (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                        (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                        (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+                  (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))))
+            (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldLevelModuliDatum R inst
+              (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst
+                (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+                  (fun i =>
+                    @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                      (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+                  i)))
+            (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldPackage R inst
+              (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+                (fun i =>
+                  @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                    (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+                i)))
+          (@VasiuICM.LevelModuli.LevelModuliPackageAbs.instCommRing.{0}
+            (@VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R inst)
+            (@OreLocalization.instCommRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+              (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))
+              (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                  (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                    (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                      (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                      (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+                (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))
+              (@OreLocalization.oreSetComm.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                  (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                    (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                    (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst)))
+                (@Submonoid.powers.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                  (@CommMonoid.toMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                    (@CommRing.toCommMonoid.{0} (@VasiuICM.StandardModularIntegralLevelThree.AffineRing R inst)
+                      (@Ideal.Quotient.commRing.{0} (@VasiuICM.StandardModularIntegralLevelThree.PolynomialRing R inst)
+                        (@MvPolynomial.instCommRingMvPolynomial.{0, 0} R
+                          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))) inst)
+                        (@VasiuICM.StandardModularIntegralLevelThree.levelIdeal R inst))))
+                  (@VasiuICM.StandardModularIntegralLevelThree.denominatorBase R inst))))
+            (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldLevelModuliDatum R inst
+              (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst
+                (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+                  (fun i =>
+                    @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                      (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+                  i)))
+            (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldPackage R inst
+              (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+                (fun i =>
+                  @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                    (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+                i)))))
+      (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitProjection R inst i)
+      (@VasiuICM.StandardModularUniversalProjectiveCurve.OriginalPrescribedDrinfeldAlgebra.cutMap R inst
+        (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+          (fun i =>
+            @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+              (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+          i)
+        (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldAlgebra R inst
+          (@Subtype.val.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+            (fun i =>
+              @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+            i)
+          (@Subtype.property.{1} (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel R inst)
+            (fun i =>
+              @Dvd.dvd.{0} Nat Nat.instDvd (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                (@VasiuICM.StandardModularUniversalProjectiveCurve.UnitDrinfeldLevel.val R inst i))
+            i))))
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedToUniversalDrinfeldLimit_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.5s
+VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedToUniversalDrinfeldLimit_hom_ext : ∀ (R : Type)
+  [inst : CommRing.{0} R] {Z : AlgebraicGeometry.Scheme.{0}}
+  {f g :
+    @Quiver.Hom.{0, 1} AlgebraicGeometry.Scheme.{0}
+      (@CategoryTheory.CategoryStruct.toQuiver.{0, 1} AlgebraicGeometry.Scheme.{0}
+        (@CategoryTheory.Category.toCategoryStruct.{0, 1} AlgebraicGeometry.Scheme.{0}
+          AlgebraicGeometry.Scheme.instCategory.{0}))
+      Z (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R inst)},
+  @Eq.{1}
+      (@Quiver.Hom.{0, 1} AlgebraicGeometry.Scheme.{0}
+        (@CategoryTheory.CategoryStruct.toQuiver.{0, 1} AlgebraicGeometry.Scheme.{0}
+          (@CategoryTheory.Category.toCategoryStruct.{0, 1} AlgebraicGeometry.Scheme.{0}
+            AlgebraicGeometry.Scheme.instCategory.{0}))
+        Z (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldLimit R inst))
+      (@CategoryTheory.CategoryStruct.comp.{0, 1} AlgebraicGeometry.Scheme.{0}
+        (@CategoryTheory.Category.toCategoryStruct.{0, 1} AlgebraicGeometry.Scheme.{0}
+          AlgebraicGeometry.Scheme.instCategory.{0})
+        Z (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R inst)
+        (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldLimit R inst) f
+        (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedToUniversalDrinfeldLimit R inst))
+      (@CategoryTheory.CategoryStruct.comp.{0, 1} AlgebraicGeometry.Scheme.{0}
+        (@CategoryTheory.Category.toCategoryStruct.{0, 1} AlgebraicGeometry.Scheme.{0}
+          AlgebraicGeometry.Scheme.instCategory.{0})
+        Z (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R inst)
+        (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldLimit R inst) g
+        (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedToUniversalDrinfeldLimit R inst)) →
+    @Eq.{1}
+      (@Quiver.Hom.{0, 1} AlgebraicGeometry.Scheme.{0}
+        (@CategoryTheory.CategoryStruct.toQuiver.{0, 1} AlgebraicGeometry.Scheme.{0}
+          (@CategoryTheory.Category.toCategoryStruct.{0, 1} AlgebraicGeometry.Scheme.{0}
+            AlgebraicGeometry.Scheme.instCategory.{0}))
+        Z (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R inst))
+      f g
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedToUniversalDrinfeldLimit_hom_ext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 4.91s
+VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedToUniversalDrinfeldLimit_mono : ∀ (R : Type)
+  [inst : CommRing.{0} R],
+  @CategoryTheory.Mono.{0, 1} AlgebraicGeometry.Scheme.{0} AlgebraicGeometry.Scheme.instCategory.{0}
+    (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedDrinfeldLimitScheme R inst)
+    (@VasiuICM.StandardModularUniversalProjectiveCurve.universalDrinfeldLimit R inst)
+    (@VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedToUniversalDrinfeldLimit R inst)
+'VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedToUniversalDrinfeldLimit_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+elaboration took 5.12s
+cumulative profiling times:
+	.olean serialization 3.91ms
+	elaboration 27.6s
+	import 3.04s
+	initialization 51ms
+	interpretation 335ms
+	linting 17.1ms
+	parsing 4.02ms

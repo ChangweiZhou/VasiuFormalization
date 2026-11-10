@@ -1,0 +1,35 @@
+{
+  "source_sha256": "a27b599ebd046a4698002ed307814a1ecc3b1a1a43d8532a95ae0741dbb988f9",
+  "dependencies": [
+    {
+      "module": "RequestProject.Vasiu.OriginalThreeDivisibleLimitCofinality",
+      "artifacts": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-published-repair-20261109/checkout/.lake/build/lib/lean/RequestProject/Vasiu/OriginalThreeDivisibleLimitCofinality.olean",
+          "bytes": 122472,
+          "sha256": "e07d37bacec4f63aea372085b1ddb6338d2e2fd5343f03c5aea15c1527565836"
+        }
+      ]
+    },
+    {
+      "module": "RequestProject.Vasiu.OriginalPrescribedDrinfeldAffineLimit",
+      "artifacts": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-published-repair-20261109/checkout/.lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldAffineLimit.olean",
+          "bytes": 103792,
+          "sha256": "85bc2089726cb7db9b8ff0587a6f46362e9a8081bba1fcb380ab7a67f15ff659"
+        }
+      ]
+    },
+    {
+      "module": "RequestProject.Vasiu.OriginalPrescribedDrinfeldPointsExt",
+      "artifacts": [
+        {
+          "path": "/workspace/scratch/cbb599bc73b9/vasiu-published-repair-20261109/checkout/.lake/build/lib/lean/RequestProject/Vasiu/OriginalPrescribedDrinfeldPointsExt.olean",
+          "bytes": 180112,
+          "sha256": "9c120d0d39c78d1ead250da31a62549590e162cfa8ec45a8397ceae87ef271c6"
+        }
+      ]
+    }
+  ]
+}
