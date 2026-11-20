@@ -1,5 +1,4 @@
 import Mathlib
-import RequestProject.Vasiu.ConnectedDomainStalks
 
 /-!
 # A connected, locally integral noetherian affine scheme is integral
@@ -27,8 +26,7 @@ absent from Mathlib:
   then there is a *single* minimal prime contained in every prime;
 * `VasiuICM.minimalPrime_eq_comap_bot_of_localization_isDomain` — if `A_r` is a
   domain, every minimal prime below `r` equals the kernel of `A → A_r`, so at
-  most one minimal prime lies below `r` (proved in
-  `RequestProject.Vasiu.ConnectedDomainStalks`);
+  most one minimal prime lies below `r`;
 * `VasiuICM.isDomain_of_connected_of_forall_localization_isDomain` — a
   nontrivial noetherian ring with connected spectrum all of whose localizations
   at primes are domains is itself a domain;
@@ -88,6 +86,36 @@ theorem exists_minimalPrime_le_all_of_connected
   have hmem : (⟨r, hr⟩ : PrimeSpectrum A) ∈ zeroLocus (p0 : Set A) := by
     rw [huniv]; exact Set.mem_univ _
   exact hmem
+
+/-- **A local domain sees only one minimal prime.**
+
+Informal source: the local-integrality input of the irreducibility step in the
+proof of `prop:tame-going-up` (§8.1 of
+`Vasiu_integral_models_streamlined.tex`); for a smooth scheme over a field the
+local rings are regular, hence domains.
+
+If the localization `A_r` at a prime `r` is a domain, then every minimal prime
+`q ≤ r` of `A` equals the kernel of `A → A_r`.  In particular two minimal primes
+below `r` coincide. -/
+theorem minimalPrime_eq_comap_bot_of_localization_isDomain
+    {A : Type*} [CommRing A] (r : Ideal A) [r.IsPrime]
+    [IsDomain (Localization.AtPrime r)]
+    (q : Ideal A) (hq : q ∈ minimalPrimes A) (hqr : q ≤ r) :
+    q = Ideal.comap (algebraMap A (Localization.AtPrime r)) ⊥ := by
+  set P := Ideal.comap (algebraMap A (Localization.AtPrime r))
+    (⊥ : Ideal (Localization.AtPrime r)) with hPdef
+  have hP : P.IsPrime := Ideal.comap_isPrime _ _
+  have hPle : P ≤ q := by
+    intro x hx
+    have hx0 : algebraMap A (Localization.AtPrime r) x = 0 := by
+      simpa [hPdef, Ideal.mem_comap] using hx
+    obtain ⟨s, hs⟩ :=
+      (IsLocalization.map_eq_zero_iff r.primeCompl (Localization.AtPrime r) x).mp hx0
+    have hsq : (s : A) ∉ q := fun h => s.2 (hqr h)
+    rcases hq.1.1.mem_or_mem (show (s : A) * x ∈ q by rw [hs]; exact q.zero_mem) with h | h
+    · exact absurd h hsq
+    · exact h
+  exact (hq.2 ⟨hP, bot_le⟩ hPle).antisymm hPle
 
 /-- **A connected, locally integral noetherian ring is a domain.**
 
