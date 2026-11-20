@@ -1613,6 +1613,8 @@ noncomputable def splitReductiveDatum :
       have h := hRoots lowerWeightOne (by simp [roots]) a ha
       simpa [rootEmbedding, lowerWeightOne_ne_upperWeightOne] using h
 
+/-- The integral `PGL₂` is weakly (root-generation) reductive (`IsReductive`):
+it carries a weighted root-generation datum.  This is not SGA 3 reductivity. -/
 theorem isReductive : AffineGroupHopf.IsReductive PGL2 :=
   ⟨splitReductiveDatum p hp⟩
 

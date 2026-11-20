@@ -199,9 +199,11 @@ structure Lemma316Data (Γ : DerivedCentreGeometry.{u, v} B)
   derivedClosure : ambient.ClosedSubgroup
   /-- `T_R`, the Zariski closure of the connected centre. -/
   centreClosure : ambient.ClosedSubgroup
-  /-- Source hypothesis: the closure of the derived group is reductive. -/
+  /-- Source hypothesis: the closure of the derived group is reductive (formalized
+  as the weak root-generation predicate `IsReductive`). -/
   derivedReductive : AffineGroupHopf.IsReductive derivedClosure.toAffineGroup
-  /-- Source hypothesis: the closure of the connected centre is reductive. -/
+  /-- Source hypothesis: the closure of the connected centre is reductive
+  (formalized as the weak root-generation predicate `IsReductive`). -/
   centreReductive : AffineGroupHopf.IsReductive centreClosure.toAffineGroup
   /-- `C_R`, an actual closed subgroup of the actual product
   `T_R × G_R^{0,der}`. -/
@@ -266,7 +268,7 @@ structure StandardTheorems (Γ : DerivedCentreGeometry.{u, v} B)
         D.centralKernel.IsFiniteOverBase ∧ D.centralKernel.IsFlatOverBase
   /-- Source step: `(T_R × G_R^{0,der})/C_R` is reductive, because it is an
   extension of `T_R/C_R` by `G_R^{0,der}`.  Both hypotheses and conclusion are
-  the *actual* reductivity predicate. -/
+  the weak (root-generation) predicate `IsReductive`, not SGA 3 reductivity. -/
   quotientReductive :
     AffineGroupHopf.IsReductive D.centreClosure.toAffineGroup →
     AffineGroupHopf.IsReductive D.derivedClosure.toAffineGroup →
@@ -352,8 +354,10 @@ end Lemma316Data
 carriers.**
 
 If the closures `T_R` and `G_R^{0,der}` of the connected centre and of the
-derived group are reductive, then the closure `G_R^0` of the whole generic
-reductive group is reductive.
+derived group are weakly (root-generation) reductive, then the closure `G_R^0`
+of the whole generic reductive group is weakly (root-generation) reductive.
+Here "reductive" is the predicate `AffineGroupHopf.IsReductive`, which is only
+a weighted root-generation datum, not SGA 3 reductivity.
 
 The proof is the source proof: finiteness and flatness of `C_R` come from the
 verified character-cokernel theorem together with the diagonalizable-kernel
@@ -480,7 +484,7 @@ theorem algebraMap_productGroup_surjective :
   obtain ⟨r, rfl⟩ := algebraMap_factor_surjective a
   exact ⟨r, (projection : factor.Coord →ₐ[base.R] productGroup.Coord).commutes r⟩
 
-/-- **The model's groups are reductive, actually.**  `factor` is a form of the
+/-- **The model's groups are weakly (root-generation) reductive.**  `factor` is a form of the
 trivial group over `R`: its structure map is surjective, so it carries the
 rank-zero split reductive datum with an empty root set. -/
 theorem factor_isReductive : AffineGroupHopf.IsReductive factor :=
@@ -569,7 +573,8 @@ noncomputable def theorems : geometry.StandardTheorems diagonalizableKernelTheor
 
 /-- **The endpoint, evaluated on the represented model.**  Every carrier in
 sight is an actual Hopf object, and — since the `IsReductive` inversion — the
-conclusion is the actual reductivity predicate, not an interpreted word. -/
+conclusion is the actual predicate `IsReductive`, which is only weak
+(root-generation) reductivity, not SGA 3 reductivity. -/
 theorem endpoint : AffineGroupHopf.IsReductive data.totalClosure.toAffineGroup :=
   vasiu_lemma_3_1_6 geometry diagonalizableKernelTheorem data theorems
 

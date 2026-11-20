@@ -352,7 +352,8 @@ noncomputable def splitTorusBaseChangeEquiv : (r : ℕ) →
         (tensorBialgEquivCongr (laurentBaseChangeBialgEquiv k S)
           (splitTorusBaseChangeEquiv r))
 
-/-- **The base change of a split torus is split reductive.**  This is the split
+/-- **The base change of a split torus is weakly (root-generation) reductive**
+(`IsReductive`, not SGA 3 reductivity; see `IsSplitReductiveSGA3`).  This is the split
 torus case of the open ascent statement
 `VasiuICM.OpenSplitReductive.isReductive_baseChange`; the split reductive datum
 used is the one of the split torus over `S`, transported along the constructed
@@ -361,14 +362,16 @@ theorem splitTorus_baseChange_isReductive (r : ℕ) :
     AffineGroupHopf.IsReductive ((splitTorus k r).baseChange S) :=
   (splitTorus_isReductive S r).transport (splitTorusBaseChangeEquiv k S r).symm
 
-/-- The base change of `𝔾ₘ` is split reductive. -/
+/-- The base change of `𝔾ₘ` is weakly (root-generation) reductive
+(`IsReductive`). -/
 theorem multiplicativeGroup_baseChange_isReductive :
     AffineGroupHopf.IsReductive
       ((AffineGroupHopf.multiplicativeGroup k).baseChange S) :=
   (multiplicativeGroup_isReductive S).transport
     (multiplicativeGroupBaseChangeEquiv k S).symm
 
-/-- The base change of the trivial group is split reductive. -/
+/-- The base change of the trivial group is weakly (root-generation)
+reductive (`IsReductive`). -/
 theorem trivial_baseChange_isReductive :
     AffineGroupHopf.IsReductive ((AffineGroupHopf.trivial k).baseChange S) :=
   splitTorus_baseChange_isReductive k S 0

@@ -62,6 +62,8 @@ the actual represented group, Hodge morphism, faithful linear action, and
 rational polarization. -/
 structure HodgeTypeDatum where
   group : AffineGroupHopf ℚ
+  /-- Only weak (root-generation) reductivity, `AffineGroupHopf.IsReductive`;
+  this is not SGA 3 reductivity (see `IsSplitReductiveSGA3`). -/
   reductive : AffineGroupHopf.IsReductive group
   h : AffineGroupHopf.Hom DeligneTorus.affineGroup (group.baseChange ℝ)
   dimension : ℕ
