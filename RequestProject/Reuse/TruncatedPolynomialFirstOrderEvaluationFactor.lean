@@ -1,8 +1,10 @@
 import RequestProject.Reuse.TruncatedPolynomialNilEvaluationDegreeCoherence
 
 /-!
-Candidate prepared source-only, now submitted to separate focused verification.
-Milestone acceptance and terminal check results are recorded outside this source.
+Status: accepted M1910–M1916 source; see
+verification/publication-20261107-M1916/STATUS_ERRATUM.json. The original
+drafting-status header was replaced comment-only after publication; the
+recorded accepted_sha256 refers to the pre-edit bytes at commit de0c8c21.
 
 Actual evaluation into an actually square-zero nonunital target factors
 through the literal composite of the native quotient-ideal steps to J_1.

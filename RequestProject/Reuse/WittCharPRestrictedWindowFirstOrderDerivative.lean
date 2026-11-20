@@ -3,9 +3,10 @@ import RequestProject.Reuse.TruncatedPolynomialNilEvaluation
 import RequestProject.Reuse.WittCharPModuleChosenTangentTensorRankOne
 
 /-!
-SOURCE-ONLY DRAFT. No compiler run, acceptance, milestone allocation, upload,
-or publication is asserted. The comments in some accepted donor sources still
-say draft; the donor acceptance receipts, not those comments, fix their status.
+Status: accepted M1910–M1916 source; see
+verification/publication-20261107-M1916/STATUS_ERRATUM.json. The original
+drafting-status header was replaced comment-only after publication; the
+recorded accepted_sha256 refers to the pre-edit bytes at commit de0c8c21.
 
 The actual first-order evaluation of the actual prescribed finite sum is the
 sum of the actual rank-one tangent maps. Under the already chosen tangent

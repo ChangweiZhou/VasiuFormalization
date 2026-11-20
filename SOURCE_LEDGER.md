@@ -1,3 +1,5 @@
+> **Ledger status (2026-11-20):** this root ledger is authoritative for new entries; [`docs/SOURCE_LEDGER.md`](docs/SOURCE_LEDGER.md) is an older ledger (last updated 2026-09-05) kept for its historical entries.
+
 # Source ledger — full-object / finite-level separation round (2026-09-19, third)
 
 Direct source `Va3_src/Va3_2003.tex` audited again for §3.2.3 and the proof of

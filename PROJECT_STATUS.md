@@ -1,5 +1,18 @@
 # Project Status
 
+**Controlling update, 2026-11-20 (supersedes the M1-endpoint statements below).**
+The public M1 / Target-M specification is now
+`RequestProject/Vasiu/TargetMSourceFaithful.lean` (`TargetMSourceFaithfulInput`
+built on `FullPrimeToPICM`); the legacy `TargetMSpine` / `M1Production` path
+discussed below is superseded and is not the M1 endpoint. Honest status:
+the only inhabitant of `FullPrimeToPICM` in the repository is the trivial
+`Spec ℤ_[5]` point (`trivialFullPrimeToPICM`, group `PUnit`); the modular tower
+in `RequestProject/Vasiu/AwayOriginalFull*.lean` is not yet wired into
+`TargetMSourceFaithfulInput`; `HealthyRegularTestClass` is a structure with a free
+`IsHealthyRegular` predicate, instantiated only by `smoothTestClass`. M1 and
+Target M remain open. For milestone status see `TASK_STATE.md` and
+`CURRENT_FRONTIER.md` (cutoff M1916 plus later checked repairs).
+
 **Controlling update, 2026-09-24.** Response to
 `docs/HOSTILE_AUDIT_AND_SOURCE_CHECK_2026-09-22.md`; details in `TASK_STATE.md`.
 Tier A of the audit's plan (claims match code) is merged and completed: the external
