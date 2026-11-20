@@ -2,6 +2,7 @@ import RequestProject.Concrete.AffineGroupBaseChange
 import Mathlib.LinearAlgebra.TensorProduct.Quotient
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 import Mathlib.RingTheory.Nilpotent.Basic
+import Mathlib.RingTheory.Smooth.Basic
 
 /-!
 # Two-ideal algebra patching

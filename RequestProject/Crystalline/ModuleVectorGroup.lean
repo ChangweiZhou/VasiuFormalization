@@ -1,3 +1,5 @@
+import Mathlib.LinearAlgebra.SymmetricAlgebra.Basic
+import Mathlib.CategoryTheory.Monoidal.Cartesian.CommGrp_
 import RequestProject.Crystalline.VectorGroupPredicate
 
 /-!

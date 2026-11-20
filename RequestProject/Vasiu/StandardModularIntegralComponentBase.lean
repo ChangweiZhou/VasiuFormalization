@@ -3,6 +3,8 @@ import Mathlib.Tactic
 import RequestProject.Concrete.LocalizedIntegers
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
+import Mathlib.AlgebraicGeometry.Morphisms.Finite
+import Mathlib.FieldTheory.Galois.IsGaloisGroup
 import RequestProject.Vasiu.StandardModularFineLevelThreeComponentField
 
 /-!

@@ -1,3 +1,4 @@
+import Mathlib.RingTheory.DiscreteValuationRing.Basic
 import RequestProject.Verified.SmoothOverFieldReduced
 
 /-!
