@@ -1,3 +1,6 @@
+import Mathlib.AlgebraicGeometry.Morphisms.Flat
+import Mathlib.AlgebraicGeometry.Morphisms.UnderlyingMap
+import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 import RequestProject.Crystalline.FibreProductGroupObject
 import RequestProject.Crystalline.GroupSchemeOver
 
