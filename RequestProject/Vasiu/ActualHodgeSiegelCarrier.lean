@@ -1,5 +1,6 @@
 import RequestProject.Vasiu.ActualShimuraDatum
 import RequestProject.Concrete.GeneralLinearHopf
+import Mathlib.RingTheory.TensorProduct.Pi
 
 /-!
 # Actual Hodge/Siegel carrier (R1B seam)

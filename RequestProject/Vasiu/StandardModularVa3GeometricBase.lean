@@ -1,4 +1,5 @@
 import RequestProject.Vasiu.StandardModularVa3ComparisonBase
+import RequestProject.Vasiu.StandardModularArithmeticGenericCarrier
 
 /-!
 # Va3's geometric comparison base `K₀` as an actual `Va3GeometricComparisonBase`
@@ -61,20 +62,8 @@ namespace VasiuICM.StandardModularVa3ComparisonBase
 
 open ModularCurveLiteralSemantics StandardModularVa3ReflexGaloisBase
 
-/-- **The fraction-field extension of an injective map of a domain into a
-field.**  Stated for an arbitrary domain so that the tautological localization
-structure of `FractionRing O` is the one used; the conclusion is a bare ring
-homomorphism and therefore transports to any carrier. -/
-def fractionRingLift {O : Type} [CommRing O] [IsDomain O] {K : Type} [Field K]
-    (g : O →+* K) (hg : Function.Injective g) : FractionRing O →+* K :=
-  IsFractionRing.lift hg
-
-/-- A homomorphism of fields is injective, so the fraction-field extension is
-an embedding of `Frac(O)` into `K`. -/
-theorem fractionRingLift_injective {O : Type} [CommRing O] [IsDomain O]
-    {K : Type} [Field K] (g : O →+* K) (hg : Function.Injective g) :
-    Function.Injective (fractionRingLift g hg) :=
-  (fractionRingLift g hg).injective
+-- `fractionRingLift` and `fractionRingLift_injective` live in
+-- `RequestProject.Vasiu.StandardModularArithmeticGenericCarrier`.
 
 variable (p : ℕ) [hpf : Fact p.Prime]
 
