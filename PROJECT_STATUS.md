@@ -9,7 +9,14 @@ the only inhabitant of `FullPrimeToPICM` in the repository is the trivial
 `Spec ℤ_[5]` point (`trivialFullPrimeToPICM`, group `PUnit`); the modular tower
 in `RequestProject/Vasiu/AwayOriginalFull*.lean` is not yet wired into
 `TargetMSourceFaithfulInput`; `HealthyRegularTestClass` is a structure with a free
-`IsHealthyRegular` predicate, instantiated only by `smoothTestClass`. M1 and
+`IsHealthyRegular` predicate. Its production carriers use only
+`smoothTestClass`; the source-faithful class `healthyRegularTestClass`
+(`RequestProject/Conditional/HealthyRegularScheme.lean`, Va3 3.2.1) exists
+but is conditional on Faltings' theorem and is not yet used by any carrier.
+`AffineGroupHopf.IsReductive` is the weak root-generation predicate; the
+stronger `IsSplitReductiveSGA3` is in
+`RequestProject/Concrete/ReductiveGroupSchemeSGA3.lean`. `PDivisibleGroup`
+carries no p-divisibility; use `PDivisibleGroup.IsBarsottiTate`. M1 and
 Target M remain open. For milestone status see `TASK_STATE.md` and
 `CURRENT_FRONTIER.md` (cutoff M1916 plus later checked repairs).
 
