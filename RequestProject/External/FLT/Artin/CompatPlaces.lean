@@ -191,6 +191,17 @@ noncomputable instance (priority := high) instCommRingPort : CommRing v.Completi
   Field.toCommRing
 noncomputable instance (priority := high) instCommMonoidPort : CommMonoid v.Completion :=
   CommRing.toCommMonoid
+noncomputable instance (priority := high) instRingPort : Ring v.Completion :=
+  CommRing.toRing
+noncomputable instance (priority := high) instCommSemiringPort : CommSemiring v.Completion :=
+  CommRing.toCommSemiring
+noncomputable instance (priority := high) instSemiringPort : Semiring v.Completion :=
+  CommSemiring.toSemiring
+noncomputable instance (priority := high) instAddCommGroupPort : AddCommGroup v.Completion :=
+  Ring.toAddCommGroup
+noncomputable instance (priority := high) instIsUniformAddGroupWithAbsPort :
+    IsUniformAddGroup (WithAbs v.1) :=
+  inferInstance
 
 variable {v} in
 /-- The underlying element of `v.1.Completion` (v4.33 projection; the identity on v4.28). -/
@@ -356,6 +367,26 @@ theorem ramificationIdx'_ne_zero [IsDedekindDomain S] (hp0 : map (algebraMap R S
     (hP : P.IsPrime) (le : map (algebraMap R S) p ≤ P) : ramificationIdx' p P ≠ 0 :=
   Ideal.IsDedekindDomain.ramificationIdx_ne_zero hp0 hP le
 
+
+namespace IsDedekindDomain
+
+theorem ramificationIdx'_eq_normalizedFactors_count [IsDedekindDomain S] [DecidableEq (Ideal S)]
+    (hp0 : map (algebraMap R S) p ≠ ⊥) (hP : P.IsPrime) (hP0 : P ≠ ⊥) :
+    ramificationIdx' p P = (UniqueFactorizationMonoid.normalizedFactors
+      (map (algebraMap R S) p)).count P :=
+  Ideal.IsDedekindDomain.ramificationIdx_eq_normalizedFactors_count hp0 hP hP0
+
+theorem ramificationIdx'_eq_multiplicity [IsDedekindDomain S]
+    (hp : map (algebraMap R S) p ≠ ⊥) (hP : P.IsPrime) :
+    ramificationIdx' p P = multiplicity P (Ideal.map (algebraMap R S) p) :=
+  Ideal.IsDedekindDomain.ramificationIdx_eq_multiplicity hp hP
+
+theorem ramificationIdx'_ne_zero [IsDedekindDomain S] (hp0 : map (algebraMap R S) p ≠ ⊥)
+    (hP : P.IsPrime) (le : map (algebraMap R S) p ≤ P) : ramificationIdx' p P ≠ 0 :=
+  Ideal.IsDedekindDomain.ramificationIdx_ne_zero hp0 hP le
+
+end IsDedekindDomain
+
 end Ideal
 
 /-! ### `HeightOneSpectrum.under` (v4.33, `Mathlib/RingTheory/DedekindDomain/Ideal/Lemmas.lean`) -/
@@ -381,3 +412,42 @@ theorem algebraMap_right_apply {R T : Type*} [CommSemiring R] [CommRing T] [Alge
     algebraMap R (WithVal v) x = toVal v (algebraMap R T x) := rfl
 
 end WithVal
+
+open scoped Classical in
+/-- The donor states `Associates.count` facts for ideals, relying on a `DecidableEq` instance on
+`Associates (Ideal R)` that Mathlib v4.28 does not find; supply the classical one.  It has high
+priority so that it is also the one found under the `classical` tactic, and it unfolds to the very
+term that `open scoped Classical` produces in Mathlib (e.g. in `intValuationDef`). -/
+noncomputable instance (priority := 2000) Associates.instDecidableEqIdealPort {R : Type*}
+    [CommSemiring R] : DecidableEq (Associates (Ideal R)) :=
+  inferInstance
+
+/-- Companion of `Associates.instDecidableEqIdealPort` for the irreducibility test in
+`Associates.count`. -/
+noncomputable instance (priority := 2000) Associates.instDecidableIrreducibleIdealPort {R : Type*}
+    [CommSemiring R] (p : Associates (Ideal R)) : Decidable (Irreducible p) :=
+  Classical.propDecidable _
+
+namespace WithVal
+
+theorem algebraMap_left_apply {R T : Type*} [CommRing R] [Ring T] [Algebra R T]
+    {Γ₀ : Type*} [LinearOrderedCommGroupWithZero Γ₀] {v : Valuation R Γ₀} (x : WithVal v) :
+    algebraMap (WithVal v) T x = algebraMap R T x.ofVal := rfl
+
+end WithVal
+
+namespace IsDedekindDomain.HeightOneSpectrum
+
+variable {R : Type*} [CommRing R] [IsDedekindDomain R] (K : Type*) [Field K] [Algebra R K]
+  [IsFractionRing R K] (v : HeightOneSpectrum R)
+
+/-- v4.33 `adicCompletion.valued_coe`. -/
+theorem adicCompletion.valued_coe (k : K) :
+    Valued.v (↑k : v.adicCompletion K) = v.valuation K k :=
+  valuedAdicCompletion_eq_valuation' v k
+
+/-- v4.33 `HeightOneSpectrum.denseRange_algebraMap`. -/
+theorem denseRange_algebraMap : DenseRange (algebraMap K (v.adicCompletion K)) :=
+  UniformSpace.Completion.denseRange_coe (α := WithVal (v.valuation K))
+
+end IsDedekindDomain.HeightOneSpectrum

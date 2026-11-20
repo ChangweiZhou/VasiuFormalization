@@ -33,33 +33,44 @@ Closure of the target theorem in the donor import graph: 327 modules (61 definit
 133 `P2M/Sol` proof modules, 132 theorem wrappers, `P2M.Util`), 94,098 lines; plus 2 modules for the
 admissible-modulus theorem.
 
-Ported and compiling on Lean/Mathlib 4.28 (committed in this directory):
-* `Compat`, `CompatPlaces` (compatibility layer, new);
-* `Definitions/Def_NarrowRayClassGroup`, `Def_LanglandsTunnell_ArtinFrobenius`,
-  `Def_M4aHerbrand_IdeleClassVocab`, `Def_LanglandsTunnell_ArtinCoreCTM`,
-  `Def_PrimeNormIndex_AdmissibleExpAt`, `Def_NormIndex_AdmissibleExpOfDegree`;
-* `P2M/Sol/S_…_exists_dvd_and_isAdmissibleModulusOfDegree_of_ramified_dvd` and its
-  `Theorems/Thm_…` wrapper;
-* this file.
+Ported and compiling on Lean/Mathlib 4.28 (this directory): **69 of 329 donor modules**
+(43 definition modules, 15 `P2M/Sol` proof modules, 11 theorem wrappers), plus the compatibility
+files `Compat`, `CompatPlaces` and this file.  The complete per-module list (ported / pending,
+with line counts, number of dependents and the first errors seen) is
+`third_party/fermats-last-theorem/artin-pending/INVENTORY.md`.  Highlights:
+* the Artin-symbol vocabulary: `Def_NarrowRayClassGroup`, `Def_LanglandsTunnell_ArtinFrobenius`
+  (`primeAbove`, `artinFrob`), `Def_LanglandsTunnell_ArtinCoreCTM` (`placeOrd`, `IsAdjuster`,
+  `unitIdeles`), `Def_NormIndex_AdmissibleExpOfDegree` (`IsAdmissibleModulusOfDegree`);
+* the adelic base-change layer: `Def_DedekindDomain_Completion_BaseChange`,
+  `Def_DedekindDomain_IntegralClosure`, `Def_DedekindDomain_AdicValuation_InlineSpecific`,
+  `Def_M4aHerbrand_FiniteConorm`, `Def_M4aHerbrand_FiniteTensorEquiv`,
+  `Def_NumberField_InfiniteAdeleRing_BaseChangeData`, `Def_NumberField_AdelicHaar`,
+  `Def_NumberField_AdelicBox`, `Def_NumberField_PlaceTransport`, restricted-product and
+  module-topology bridges;
+* proved theorems: `exists_dvd_and_isAdmissibleModulusOfDegree_of_ramified_dvd`, Kummer-theory
+  lemmas (`isGalois_and_commute_and_pow_eq_one_of_isSplittingField_prod_X_pow_sub_C`, …),
+  index computations for `powMonoidHom`, `herbrandQuotient_eq_one_of_cohTrivial_finiteIndex`,
+  `decompositionSubgroup_exists_integralNormalBasis`, the archimedean local index
+  computations, DVR principal-unit lemmas.
 
-Remaining: every other module of the closure.  Their unmodified (import-rewritten) copies, with
-the per-module status recorded in `third_party/fermats-last-theorem/artin-pending/INVENTORY.md`,
-are kept outside the `RequestProject` library so that they do not enter the default build target.
+Remaining: 260 modules (18 definition, 119 proof, 123 wrapper), kept as import-rewritten donor
+copies in `third_party/fermats-last-theorem/artin-pending/` (outside the Lean library).
 The main blockers, by API family (all are Mathlib v4.29–v4.33 refactors absent from v4.28):
-1. `Rep` was re-founded on `Representation.IntertwiningMap` (`Rep.ofHom`, `Rep.hom_ext`, …):
-   blocks `Def_GroupCohomology_RepPi`, `Def_GroupCohomology_TateCohomology` and the Tate/Herbrand
-   cohomology layer (68 modules mention `Rep`);
-2. the new localisation-based `Ideal.ramificationIdx`/`Ideal.inertiaDeg` (`q.inertiaDeg R`,
+1. archimedean extension theory (`AbsoluteValue.LiesOver` for infinite places, the algebra
+   `v.Completion → w.Completion`, `Completion.finrank_eq_one_of_isUnramified`, `placesOver`):
+   blocks `Def_M4aHerbrand_ArchSemilocal` and hence `GenuineBeta`, `GenuineTensorEquiv`,
+   `GenuineDescent` — the last definition modules needed to *state* the target theorem;
+2. `Rep` re-founded on `Representation.IntertwiningMap` (`Rep.ofHom`, `Rep.hom_ext`, …):
+   blocks `Def_GroupCohomology_RepPi`, `Def_GroupCohomology_TateCohomology` and the
+   Tate/Herbrand cohomology layer;
+3. the new localisation-based `Ideal.ramificationIdx`/`Ideal.inertiaDeg` (`q.inertiaDeg R`,
    `inertiaDeg'_eq_inertiaDeg`) — only the primed (classical) names are emulated here;
-3. `Valuation.restrict`/`MonoidWithZeroHom.ValueGroup₀` and the structure-wrapped completions,
-   partially emulated (enough for `Def_NumberField_PlaceTransport`,
-   `Def_NumberField_InfinitePlaceTransport`, `Def_DedekindDomain_AdicValuation_InlineSpecific`);
-4. `RestrictedProduct` units API, `InfinitePlace.Completion` instance paths, `#guard_msgs` gates.
+4. `Valuation.restrict`/`MonoidWithZeroHom.ValueGroup₀`, the `RestrictedProduct` units API and
+   `HeightOneSpectrum.exists_valuation_sub_lt_of_integer` — worked around locally where met.
 
-The statement layer of the target theorem (the 34 definition modules closing
-`Def_M4aHerbrand_GenuineDescent`, `Def_LanglandsTunnell_ArtinCoreCTM` and
-`Def_NormIndex_AdmissibleExpOfDegree`) needs no `Rep` and is the next milestone; the
-reciprocity theorem itself is **not** yet available on 4.28 and is not asserted anywhere.
+The idelic Artin reciprocity theorem itself is **not** yet available on 4.28 and is not
+asserted anywhere.  The CM consumer `RequestProject/Vasiu/ModularCurveCMArtinAdmissibleModulus`
+specialises `exists_isAdmissibleModulusOfDegree` to the CM field `ℚ(i)`.
 -/
 
 open NumberField IsDedekindDomain LanglandsTunnell.P2.Artin
