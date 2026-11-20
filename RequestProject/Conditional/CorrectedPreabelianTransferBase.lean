@@ -1,4 +1,5 @@
 import RequestProject.Conditional.CorrectedHodgeCoverSourceData
+import RequestProject.Concrete.ReflexPrimeArithmeticBase
 import RequestProject.Conditional.VasiuProEtaleCover
 import RequestProject.Conditional.FiniteLevelIntegralModels
 import RequestProject.Conditional.IntegralCanonicalModelGeometry
@@ -137,11 +138,8 @@ Objective C2.  Replaces `SourceReflexFieldIdentification : Prop` and
 number fields, actual prime ideals of their actual rings of integers, and
 actual localizations. -/
 
-/-- A reflex field is an actual number field.  (`ReflexNumberField` already
-carries `FiniteDimensional ℚ E.field`, and every intermediate field of
-`AlgebraicClosure ℚ` has characteristic zero.) -/
-noncomputable instance ReflexNumberField.instNumberField (E : ReflexNumberField) :
-    NumberField E.field := ⟨⟩
+/- `ReflexNumberField.instNumberField` is defined in
+`RequestProject/Concrete/ReflexPrimeArithmeticBase.lean`. -/
 
 /-- **The actual ring homomorphism `𝓞 E → 𝓞 F` attached to an actual inclusion
 `E ≤ F` of reflex fields.**  This is the carrier of the source phrase
@@ -207,23 +205,9 @@ theorem ReflexNumberField.exists_ne_zero_dvd_ringOfIntegersHom
   simpa [ReflexNumberField.ringOfIntegersAlgebra] using
     (Algebra.dvd_algebraMap_intNorm_self (𝓞 E.field) (𝓞 F.field) x)
 
-/-- **A prime of a reflex field** (Vasiu's `v`, GST's `v₂`): an actual prime
-ideal of the actual ring of integers.
-
-This replaces nothing in the old carrier — the old carrier had no primes at all,
-although the source speaks of `v`, `v₂` and `O_(v)`, `O_(v₂)` throughout. -/
-structure ReflexPrimeDatum (E : ReflexNumberField) where
-  /-- The actual prime ideal of `𝓞 E`. -/
-  prime : Ideal (𝓞 E.field)
-  /-- It is actually prime. -/
-  isPrime : prime.IsPrime
-
-attribute [instance] ReflexPrimeDatum.isPrime
-
-/-- **`O_(v)`**: the actual localization of the actual ring of integers of the
-actual reflex field at the actual prime `v`. -/
-noncomputable abbrev ReflexPrimeDatum.localRing {E : ReflexNumberField}
-    (w : ReflexPrimeDatum E) : Type := Localization.AtPrime w.prime
+/- `ReflexPrimeDatum`, its `isPrime` instance and `ReflexPrimeDatum.localRing`
+(Vasiu's `v` and `O_(v)`) are defined in
+`RequestProject/Concrete/ReflexPrimeArithmeticBase.lean`. -/
 
 /-- **`v₂` divides `v`**, as an actual relation between actual ideals: `v` is
 the contraction of `v₂` along the actual map of rings of integers induced by
