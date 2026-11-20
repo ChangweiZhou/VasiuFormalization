@@ -5,10 +5,12 @@ The public M1 / Target-M specification is now
 `RequestProject/Vasiu/TargetMSourceFaithful.lean` (`TargetMSourceFaithfulInput`
 built on `FullPrimeToPICM`); the legacy `TargetMSpine` / `M1Production` path
 discussed below is superseded and is not the M1 endpoint. Honest status:
-the only inhabitant of `FullPrimeToPICM` in the repository is the trivial
-`Spec ℤ_[5]` point (`trivialFullPrimeToPICM`, group `PUnit`); the modular tower
-in `RequestProject/Vasiu/AwayOriginalFull*.lean` is not yet wired into
-`TargetMSourceFaithfulInput`; `HealthyRegularTestClass` is a structure with a free
+the modular GL2 prime-to-p tower is now an actual `FullPrimeToPICM`
+(`RequestProject/Vasiu/ModularFullPrimeToPICM.lean`, `modularFullPrimeToPICM`)
+feeding `TargetMSourceFaithfulInput` via `modular_targetMSpine_sourceFaithful`;
+its only remaining inputs are the open hypotheses `ModularLevelwiseExtension`
+(good reduction at full prime-to-p level) and the generic identification with
+the actual Shimura variety and its Hecke equivariance; `HealthyRegularTestClass` is a structure with a free
 `IsHealthyRegular` predicate. Its production carriers use only
 `smoothTestClass`; the source-faithful class `healthyRegularTestClass`
 (`RequestProject/Conditional/HealthyRegularScheme.lean`, Va3 3.2.1) exists
