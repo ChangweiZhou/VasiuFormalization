@@ -261,3 +261,19 @@ Donor commit `6e837e75355538c7f80bab5b956861e86c4eacc2`.  Ported under
 - Vasiu bridge: `RequestProject/Crystalline/AbelianSchemeWeilExtension.lean`
   (`AbelianSchemeCore` over `Spec O`, topological fibre connectedness derived from
   `HasGeometricallyConnectedFibres`).  Axioms: `propext`, `Classical.choice`, `Quot.sound`.
+
+## Complex lattice uniformization statements (2026-11-20)
+
+Donor commit `6e837e75355538c7f80bab5b956861e86c4eacc2`.  Under
+`RequestProject/External/FLT/LatticeUniformization/Theorems`:
+
+- `PeriodPair.jLattice_surjective` and `PeriodPair.lattice_eq_of_g2_eq_of_g3_eq`: donor statements
+  only; the donor proof modules (1054 + 234 lines) are **not** copied because the repository
+  already proves both facts (`VasiuICM.LatticeJSurjectivity.jTau_surjective`,
+  `VasiuICM.PeriodLatticeRigidity.lattice_eq_of_invariants_eq`).
+- `PeriodPair.exists_variableChange_smul_weierstrassCurve_eq`: every elliptic curve over `ℂ` is a
+  variable change of a lattice curve (donor 17-line proof, verbatim).
+- Vasiu bridge: `RequestProject/Vasiu/ComplexEllipticPeriodModelSurjectivity.lean`
+  (`exists_hodgeDomain_variableChange_smul_model_eq`: every complex elliptic curve is a variable
+  change of a represented period model `model J`, the curve carrying the marked period bases).
+  Axioms: `propext`, `Classical.choice`, `Quot.sound`.
