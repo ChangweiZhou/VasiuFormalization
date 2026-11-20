@@ -1,0 +1,209 @@
+import RequestProject.External.FLT.Artin.CompatPlaces
+
+/-
+Ported from Anthropic's `fermats-last-theorem` repository at commit
+`6e837e75355538c7f80bab5b956861e86c4eacc2` (Lean 4.33.1 / Mathlib v4.33),
+file `Definitions/Def_NumberField_PlaceTransport.lean` (source SHA-256 `223cf7148e8941b4556af648513b2329908978e700149e350b046a07c58aebd4`).
+Apache-2.0; see `LICENSE`, `NOTICE` and `ATTRIBUTION.md` in this directory.
+Changes: module import paths were rewritten under `RequestProject.External.FLT.Artin`, and
+the named Mathlib imports were replaced by `Compat` (which imports all of Mathlib v4.28);
+any further Mathlib v4.33 -> v4.28 adaptations are marked `-- PORT:` below.
+-/
+set_option autoImplicit false
+
+open IsDedekindDomain NumberField
+
+namespace NumberField.PlaceTransport
+
+section general
+variable {R S : Type*} [Field R] [Field S] {Γ₀ : Type*} [LinearOrderedCommGroupWithZero Γ₀]
+
+theorem uniformContinuous_congr_of_forall_eq (v : Valuation R Γ₀) (v' : Valuation S Γ₀) (hv : Function.Surjective v)
+    (f : R ≃+* S) (h : ∀ x, v' (f x) = v x) : UniformContinuous (WithVal.congr v v' f) := by
+  apply uniformContinuous_addMonoidHom_of_continuous
+  apply continuous_of_continuousAt_zero (WithVal.congr v v' f).toAddMonoidHom
+  rw [ContinuousAt, map_zero]
+  intro s hs
+  rw [Filter.mem_map]
+  -- PORT: v4.28 `Valued.mem_nhds_zero` is stated with `v x < γ` directly (no `restrict` /
+  -- `ValueGroup₀`), so the surjectivity hypothesis `hv` is not needed.
+  obtain ⟨γ, hγ⟩ := Valued.mem_nhds_zero.1 hs
+  refine Valued.mem_nhds_zero.2 ⟨γ, fun x hx => hγ ?_⟩
+  show Valued.v (WithVal.congr v v' f x) < γ
+  rw [WithVal.congr_apply, WithVal.valued_toVal, h, WithVal.apply_ofVal]
+  exact hx
+
+end general
+
+variable (E K : Type*) [Field E] [Field K] [Algebra E K]
+
+noncomputable scoped instance instMulActionHeightOneSpectrum : MulAction (K ≃ₐ[E] K) (HeightOneSpectrum (𝓞 K)) where
+  smul σ w := HeightOneSpectrum.comap (MulSemiringAction.toRingEquiv (K ≃ₐ[E] K) (𝓞 K) σ⁻¹ : 𝓞 K →+* 𝓞 K)
+    (MulSemiringAction.toRingEquiv (K ≃ₐ[E] K) (𝓞 K) σ⁻¹).surjective w
+  one_smul w := HeightOneSpectrum.ext (Ideal.ext fun x => by
+    show (MulSemiringAction.toRingEquiv (K ≃ₐ[E] K) (𝓞 K) 1⁻¹) x ∈ w.asIdeal ↔ x ∈ w.asIdeal
+    rw [MulSemiringAction.toRingEquiv_apply, inv_one, one_smul])
+  mul_smul σ τ w := HeightOneSpectrum.ext (Ideal.ext fun x => by
+    show (MulSemiringAction.toRingEquiv (K ≃ₐ[E] K) (𝓞 K) (σ * τ)⁻¹) x ∈ w.asIdeal ↔
+      (MulSemiringAction.toRingEquiv (K ≃ₐ[E] K) (𝓞 K) τ⁻¹) ((MulSemiringAction.toRingEquiv (K ≃ₐ[E] K) (𝓞 K) σ⁻¹) x) ∈ w.asIdeal
+    rw [MulSemiringAction.toRingEquiv_apply, MulSemiringAction.toRingEquiv_apply, MulSemiringAction.toRingEquiv_apply,
+      mul_inv_rev, mul_smul])
+
+variable {E K}
+
+theorem smul_asIdeal (σ : K ≃ₐ[E] K) (w : HeightOneSpectrum (𝓞 K)) :
+    (σ • w).asIdeal = w.asIdeal.comap (MulSemiringAction.toRingEquiv (K ≃ₐ[E] K) (𝓞 K) σ⁻¹ : 𝓞 K →+* 𝓞 K) := rfl
+
+theorem mem_smul_asIdeal_iff (σ : K ≃ₐ[E] K) (w : HeightOneSpectrum (𝓞 K)) (x : 𝓞 K) :
+    x ∈ (σ • w).asIdeal ↔ σ⁻¹ • x ∈ w.asIdeal := Iff.rfl
+
+theorem smul_mem_smul_asIdeal_iff (σ : K ≃ₐ[E] K) (w : HeightOneSpectrum (𝓞 K)) (x : 𝓞 K) :
+    σ • x ∈ (σ • w).asIdeal ↔ x ∈ w.asIdeal := by
+  rw [mem_smul_asIdeal_iff, inv_smul_smul]
+
+theorem smul_asIdeal_eq_map (σ : K ≃ₐ[E] K) (w : HeightOneSpectrum (𝓞 K)) :
+    (σ • w).asIdeal = Ideal.map ((MulSemiringAction.toRingEquiv (K ≃ₐ[E] K) (𝓞 K) σ : 𝓞 K ≃+* 𝓞 K) : 𝓞 K →+* 𝓞 K) w.asIdeal := by
+  rw [Ideal.map_comap_of_equiv]
+  ext x
+  rw [mem_smul_asIdeal_iff, Ideal.mem_comap, MulSemiringAction.toRingEquiv_symm_apply]
+
+theorem smul_mem_smul_asIdeal_pow_iff (σ : K ≃ₐ[E] K) (w : HeightOneSpectrum (𝓞 K)) (x : 𝓞 K) (n : ℕ) :
+    σ • x ∈ (σ • w).asIdeal ^ n ↔ x ∈ w.asIdeal ^ n := by
+  rw [smul_asIdeal_eq_map, ← Ideal.map_pow, Ideal.map_comap_of_equiv, Ideal.mem_comap, MulSemiringAction.toRingEquiv_symm_apply,
+    inv_smul_smul]
+
+theorem inv_smul_eq_of_smul_eq {σ : K ≃ₐ[E] K} {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') : σ⁻¹ • w' = w := by
+  rw [← h, inv_smul_smul]
+
+variable [NumberField K]
+
+theorem intValuation_smul_apply (σ : K ≃ₐ[E] K) (w : HeightOneSpectrum (𝓞 K)) (r : 𝓞 K) :
+    (σ • w).intValuation (σ • r) = w.intValuation r := by
+  rcases eq_or_ne r 0 with rfl | hr
+  · rw [smul_zero, Valuation.map_zero, Valuation.map_zero]
+  · have hσr : σ • r ≠ 0 := fun h0 => hr (by rw [← inv_smul_smul σ r, h0, smul_zero])
+    apply le_antisymm
+    · obtain ⟨n, hn⟩ : ∃ n : ℕ, w.intValuation r = WithZero.exp (-(n : ℤ)) := ⟨_, w.intValuation_if_neg hr⟩
+      rw [hn, HeightOneSpectrum.intValuation_le_pow_iff_mem, smul_mem_smul_asIdeal_pow_iff,
+        ← HeightOneSpectrum.intValuation_le_pow_iff_mem, hn]
+    · obtain ⟨n, hn⟩ : ∃ n : ℕ, (σ • w).intValuation (σ • r) = WithZero.exp (-(n : ℤ)) := ⟨_, (σ • w).intValuation_if_neg hσr⟩
+      rw [hn, HeightOneSpectrum.intValuation_le_pow_iff_mem, ← smul_mem_smul_asIdeal_pow_iff σ,
+        ← HeightOneSpectrum.intValuation_le_pow_iff_mem, hn]
+
+theorem valuation_smul_apply (σ : K ≃ₐ[E] K) (w : HeightOneSpectrum (𝓞 K)) (x : K) :
+    (σ • w).valuation K (σ x) = w.valuation K x := by
+  obtain ⟨a, b, -, rfl⟩ := IsFractionRing.div_surjective (A := 𝓞 K) x
+  have h1 : ∀ c : 𝓞 K, σ (algebraMap (𝓞 K) K c) = algebraMap (𝓞 K) K (σ • c) := fun c => rfl
+  rw [map_div₀, map_div₀, map_div₀, h1, h1, HeightOneSpectrum.valuation_of_algebraMap, HeightOneSpectrum.valuation_of_algebraMap,
+    HeightOneSpectrum.valuation_of_algebraMap, HeightOneSpectrum.valuation_of_algebraMap, intValuation_smul_apply,
+    intValuation_smul_apply]
+
+theorem valuation_apply_of_smul_eq {σ : K ≃ₐ[E] K} {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') (x : K) :
+    w'.valuation K (σ x) = w.valuation K x := by
+  subst h
+  exact valuation_smul_apply σ w x
+
+theorem uniformContinuous_congr_of_smul_eq {σ : K ≃ₐ[E] K} {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') :
+    UniformContinuous (WithVal.congr (w.valuation K) (w'.valuation K) ((σ : K ≃ₐ[E] K) : K ≃+* K)) :=
+  uniformContinuous_congr_of_forall_eq (w.valuation K) (w'.valuation K) (w.valuation_surjective K) _ (valuation_apply_of_smul_eq h)
+
+noncomputable def transport (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') :
+    w.adicCompletion K ≃+* w'.adicCompletion K :=
+  ((HeightOneSpectrum.adicCompletion.equiv K w).trans
+    (UniformSpace.Completion.mapRingEquiv (WithVal.congr (w.valuation K) (w'.valuation K) ((σ : K ≃ₐ[E] K) : K ≃+* K))
+      (uniformContinuous_congr_of_smul_eq h).continuous
+      ((uniformContinuous_congr_of_smul_eq (inv_smul_eq_of_smul_eq h)).continuous.congr fun _ => rfl))).trans
+    (HeightOneSpectrum.adicCompletion.equiv K w').symm
+
+theorem transport_apply (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') (x : w.adicCompletion K) :
+    (transport σ h x).toCompletion
+      = UniformSpace.Completion.map (WithVal.congr (w.valuation K) (w'.valuation K) ((σ : K ≃ₐ[E] K) : K ≃+* K)) x.toCompletion :=
+  rfl
+
+theorem transport_coe (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') (x : WithVal (w.valuation K)) :
+    transport σ h (x : w.adicCompletion K)
+      = ((WithVal.congr (w.valuation K) (w'.valuation K) ((σ : K ≃ₐ[E] K) : K ≃+* K) x : WithVal (w'.valuation K)) : w'.adicCompletion K) := by
+  apply HeightOneSpectrum.adicCompletion.ext
+  -- PORT: on v4.28 the coercion into `adicCompletion` is not wrapped in `ofCompletion`.
+  rw [transport_apply]
+  exact UniformSpace.Completion.map_coe (uniformContinuous_congr_of_smul_eq h) x
+
+theorem continuous_transport (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') : Continuous (transport σ h) := by
+  have : (transport σ h : w.adicCompletion K → w'.adicCompletion K)
+      = HeightOneSpectrum.adicCompletion.ofCompletion ∘
+        UniformSpace.Completion.map (WithVal.congr (w.valuation K) (w'.valuation K) ((σ : K ≃ₐ[E] K) : K ≃+* K)) ∘
+        HeightOneSpectrum.adicCompletion.toCompletion :=
+    funext fun x => HeightOneSpectrum.adicCompletion.ext (h := transport_apply σ h x)
+  rw [this]
+  exact (HeightOneSpectrum.adicCompletion.continuous_ofCompletion K w').comp
+    (UniformSpace.Completion.continuous_map.comp (HeightOneSpectrum.adicCompletion.continuous_toCompletion K w))
+
+theorem isClopen_setOf_valued_le (w : HeightOneSpectrum (𝓞 K)) {c : WithZero (Multiplicative ℤ)} (hc : c ≠ 0) :
+    IsClopen {y : w.adicCompletion K | Valued.v y ≤ c} := by
+  -- PORT: v4.28 `Valued.isClopen_closedBall` takes the radius in `ℤᵐ⁰` directly.
+  exact Valued.isClopen_closedBall (w.adicCompletion K) hc
+
+theorem valued_transport (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') (x : w.adicCompletion K) :
+    Valued.v (transport σ h x) = Valued.v x := by
+
+  have key : ∀ c : WithZero (Multiplicative ℤ), c ≠ 0 → ∀ y : w.adicCompletion K, (Valued.v (transport σ h y) ≤ c ↔ Valued.v y ≤ c) := by
+    intro c hc y
+    have hclosed : IsClosed {y : w.adicCompletion K | Valued.v (transport σ h y) ≤ c ↔ Valued.v y ≤ c} := by
+      have h1 : IsClopen {y : w.adicCompletion K | Valued.v (transport σ h y) ≤ c} :=
+        (isClopen_setOf_valued_le w' hc).preimage (continuous_transport σ h)
+      have h2 : IsClopen {y : w.adicCompletion K | Valued.v y ≤ c} := isClopen_setOf_valued_le w hc
+      have : {y : w.adicCompletion K | Valued.v (transport σ h y) ≤ c ↔ Valued.v y ≤ c}
+          = ({y | Valued.v (transport σ h y) ≤ c} ∩ {y | Valued.v y ≤ c}) ∪ ({y | Valued.v (transport σ h y) ≤ c}ᶜ ∩ {y | Valued.v y ≤ c}ᶜ) := by
+        ext y
+        simp only [Set.mem_setOf_eq, Set.mem_union, Set.mem_inter_iff, Set.mem_compl_iff]
+        tauto
+      rw [this]
+      exact ((h1.inter h2).union (h1.compl.inter h2.compl)).isClosed
+    obtain ⟨y, rfl⟩ := HeightOneSpectrum.adicCompletion.ofCompletion_surjective K w y
+    refine UniformSpace.Completion.induction_on
+      (p := fun y => Valued.v (transport σ h (.ofCompletion y)) ≤ c ↔
+        Valued.v (HeightOneSpectrum.adicCompletion.ofCompletion y : w.adicCompletion K) ≤ c) y
+      (hclosed.preimage (HeightOneSpectrum.adicCompletion.continuous_ofCompletion K w)) fun a => ?_
+    show Valued.v (transport σ h (a : w.adicCompletion K)) ≤ c ↔ Valued.v (a : w.adicCompletion K) ≤ c
+    rw [transport_coe, Valued.valuedCompletion_apply, Valued.valuedCompletion_apply, ← WithVal.apply_ofVal, ← WithVal.apply_ofVal,
+      WithVal.congr_apply, WithVal.ofVal_toVal, AlgEquiv.coe_ringEquiv, valuation_apply_of_smul_eq h]
+    exact Iff.rfl -- PORT: closing `rfl` needs default transparency on v4.28
+  rcases eq_or_ne x 0 with rfl | hx
+  · rw [map_zero, Valuation.map_zero, Valuation.map_zero]
+  · have h0 : Valued.v x ≠ 0 := (Valuation.ne_zero_iff _).2 hx
+    have h0' : Valued.v (transport σ h x) ≠ 0 := (Valuation.ne_zero_iff _).2 ((map_ne_zero (transport σ h)).2 hx)
+    exact le_antisymm ((key _ h0 x).2 le_rfl) ((key _ h0' x).1 le_rfl)
+
+theorem transport_mem_adicCompletionIntegers_iff (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w')
+    (x : w.adicCompletion K) : transport σ h x ∈ w'.adicCompletionIntegers K ↔ x ∈ w.adicCompletionIntegers K := by
+  rw [HeightOneSpectrum.mem_adicCompletionIntegers, HeightOneSpectrum.mem_adicCompletionIntegers, valued_transport]
+
+set_option synthInstance.maxHeartbeats 200000 in
+set_option maxHeartbeats 800000 in
+
+noncomputable def transportIntegers (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') :
+    w.adicCompletionIntegers K ≃+* w'.adicCompletionIntegers K where
+  toFun x := ⟨transport σ h x, (transport_mem_adicCompletionIntegers_iff σ h _).2 x.2⟩
+  invFun y := ⟨(transport σ h).symm y, (transport_mem_adicCompletionIntegers_iff σ h _).1 (by rw [RingEquiv.apply_symm_apply]; exact y.2)⟩
+  left_inv x := Subtype.ext ((transport σ h).symm_apply_apply x)
+  right_inv y := Subtype.ext ((transport σ h).apply_symm_apply y)
+  map_mul' x y := Subtype.ext (map_mul (transport σ h) (x : w.adicCompletion K) (y : w.adicCompletion K))
+  map_add' x y := Subtype.ext (map_add (transport σ h) (x : w.adicCompletion K) (y : w.adicCompletion K))
+
+set_option synthInstance.maxHeartbeats 200000 in
+theorem coe_transportIntegers (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') (x : w.adicCompletionIntegers K) :
+    ((transportIntegers σ h x : w'.adicCompletionIntegers K) : w'.adicCompletion K) = transport σ h (x : w.adicCompletion K) := rfl
+
+set_option synthInstance.maxHeartbeats 200000 in
+
+noncomputable abbrev transportUnits (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') :
+    (w.adicCompletion K)ˣ ≃* (w'.adicCompletion K)ˣ :=
+  Units.mapEquiv (transport σ h).toMulEquiv
+
+set_option synthInstance.maxHeartbeats 200000 in
+
+noncomputable abbrev transportIntegerUnits (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') :
+    (w.adicCompletionIntegers K)ˣ ≃* (w'.adicCompletionIntegers K)ˣ :=
+  Units.mapEquiv (transportIntegers σ h).toMulEquiv
+
+end NumberField.PlaceTransport
