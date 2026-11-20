@@ -43,6 +43,12 @@ is *not* used anywhere.
   the actual transition morphisms.
 * `VasiuICM.AbelianSchemeCore.pDivisibleGroup_of_isogeny_toTorsionTowerData` —
   the underlying tower is the actual tower of `PDivisibleTower`.
+* `VasiuICM.AbelianSchemeCore.surjective_mulByN_of_flat` — a flat `[n]` on an
+  abelian scheme is surjective (properness + openness + connected fibres).
+* `VasiuICM.AbelianSchemeCore.pDivisibleGroup_of_isogeny_isBarsottiTate` —
+  `A[p^∞]` satisfies the `p`-divisibility condition
+  `VasiuICM.PDivisibleGroup.IsBarsottiTate`, with no input beyond
+  `IsogenyTheorem A p`.
 -/
 
 universe u
@@ -92,6 +98,100 @@ no stage is arbitrary supplied data. -/
 lemma pDivisibleGroup_of_isogeny_toTorsionTowerData (h : A.IsogenyTheorem p) :
     (A.pDivisibleGroup_of_isogeny p h).toTorsionTowerData
       = A.pDivisibleTorsionTower p := rfl
+
+/-! ### `A[p^∞]` is Barsotti–Tate -/
+
+variable {A p}
+
+/-- **A flat multiplication map on an abelian scheme is surjective.**
+
+`[n] : A ⟶ A` is proper (`isProper_mulByN`), so its image is closed; if it is
+flat it is also open (flat + locally of finite presentation, Mathlib's
+`UniversallyOpen.of_flat`).  The image contains the identity section.  For a
+point `x` of `A` over `s ∈ S`, the geometric fibre `A ×_S Spec \bar κ(s)` is
+connected (`AbelianSchemeCore.connected_fibres`), and the preimage of the
+image of `[n]` in it is a nonempty clopen subset, hence everything; since the
+fibre maps onto the points of `A` over `s`, `x` lies in the image. -/
+theorem surjective_mulByN_of_flat (A : AbelianSchemeCore S) (n : ℕ)
+    (hflat : Flat (A.toCommGroupSchemeOver.mulByN n)) :
+    Surjective (A.toCommGroupSchemeOver.mulByN n) := by
+  haveI := hflat
+  set f := A.toCommGroupSchemeOver.mulByN n with hf
+  have hopen : IsOpen (Set.range f) := f.isOpenMap.isOpen_range
+  have hclosed : IsClosed (Set.range f) := f.isClosedMap.isClosed_range
+  constructor
+  intro x
+  let s := A.hom x
+  let K := AlgebraicClosure (S.residueField s)
+  let t : Spec (CommRingCat.of K) ⟶ S :=
+    Spec.map (CommRingCat.ofHom (algebraMap (S.residueField s) K)) ≫ S.fromSpecResidueField s
+  haveI := A.connected_fibres K t
+  let y : Spec (CommRingCat.of K) := IsLocalRing.closedPoint K
+  have hy : t y = s := by
+    simp only [t, Scheme.Hom.comp_apply]
+    exact Scheme.fromSpecResidueField_apply _ _
+  obtain ⟨z, hz, -⟩ := Scheme.Pullback.exists_preimage_pullback (f := A.hom) (g := t) x y hy.symm
+  have hone : A.hom (A.one s) = s := by
+    rw [← Scheme.Hom.comp_apply, A.one_hom]; rfl
+  obtain ⟨z0, hz0, -⟩ := Scheme.Pullback.exists_preimage_pullback (f := A.hom) (g := t)
+    (A.one s) y (by rw [hone, hy])
+  let V : Set (Limits.pullback A.hom t : Scheme.{u}) := ⇑(pullback.fst A.hom t) ⁻¹' Set.range ⇑f
+  have hV : IsClopen V :=
+    ⟨hclosed.preimage (pullback.fst A.hom t).continuous,
+      hopen.preimage (pullback.fst A.hom t).continuous⟩
+  have hV0 : z0 ∈ V := by
+    refine ⟨A.one s, ?_⟩
+    show f (A.one s) = _
+    rw [hz0, hf, ← Scheme.Hom.comp_apply, CommGroupSchemeOver.one_comp_mulByN]
+  have hzV : z ∈ V := by
+    rw [hV.eq_univ ⟨z0, hV0⟩]; trivial
+  simpa only [V, Set.mem_preimage, hz] using hzV
+
+/-- The isogeny theorem for `[n]` makes `[n]` surjective (no further input). -/
+theorem IsogenyTheorem.surjective {n : ℕ} (h : A.IsogenyTheorem n) :
+    Surjective (A.toCommGroupSchemeOver.mulByN n) :=
+  surjective_mulByN_of_flat A n h.1
+
+variable (A p)
+
+/-- **The square exhibiting `[p] : A[p^{n+1}] ⟶ A[p^n]` as the base change of
+`[p] : A ⟶ A`** along the closed immersion `A[p^n] ⟶ A`. -/
+theorem pDivisibleGroup_of_isogeny_pMul_isPullback (h : A.IsogenyTheorem p) (n : ℕ) :
+    IsPullback (A.torsionIncl (p ^ (n + 1))) ((A.pDivisibleGroup_of_isogeny p h).pMul n)
+      (A.toCommGroupSchemeOver.mulByN p) (A.torsionIncl (p ^ n)) := by
+  set G := A.pDivisibleGroup_of_isogeny p h
+  have hincl : A.torsionIncl (p ^ n) = G.transition n ≫ A.torsionIncl (p ^ (n + 1)) :=
+    (A.toCommGroupSchemeOver.torsionMap_comp_incl (Nat.pow_dvd_pow p n.le_succ)).symm
+  have hsq : A.torsionIncl (p ^ (n + 1)) ≫ A.toCommGroupSchemeOver.mulByN p =
+      G.pMul n ≫ A.torsionIncl (p ^ n) := by
+    rw [hincl, G.pMul_comp_transition_assoc]
+    exact (A.toCommGroupSchemeOver.torsion_mulByN_comp_torsionIncl _ p).symm
+  have hbot : IsPullback (A.torsionIncl (p ^ n)) (A.torsion (p ^ n)).hom
+      (A.toCommGroupSchemeOver.mulByN (p ^ n)) A.one :=
+    IsPullback.of_hasPullback _ _
+  refine IsPullback.of_bot ?_ hsq hbot
+  have h1 : G.pMul n ≫ (A.torsion (p ^ n)).hom = (A.torsion (p ^ (n + 1))).hom :=
+    G.pMul_comp_hom n
+  have h2 : A.toCommGroupSchemeOver.mulByN p ≫ A.toCommGroupSchemeOver.mulByN (p ^ n) =
+      A.toCommGroupSchemeOver.mulByN (p ^ (n + 1)) := by
+    rw [← CommGroupSchemeOver.mulByN_mul, ← pow_succ']
+  rw [h1, h2]
+  exact IsPullback.of_hasPullback _ _
+
+/-- **`A[p^∞]` is a Barsotti–Tate group.**
+
+`[p] : A[p^{n+1}] ⟶ A[p^n]` is the base change of `[p] : A ⟶ A`
+(`pDivisibleGroup_of_isogeny_pMul_isPullback`), which is flat by the isogeny
+theorem and surjective by `surjective_mulByN_of_flat`; both properties are
+stable under base change.  No hypothesis beyond `IsogenyTheorem A p` is used. -/
+theorem pDivisibleGroup_of_isogeny_isBarsottiTate (h : A.IsogenyTheorem p) :
+    (A.pDivisibleGroup_of_isogeny p h).IsBarsottiTate where
+  flat_pMul n :=
+    MorphismProperty.of_isPullback (P := @Flat)
+      (A.pDivisibleGroup_of_isogeny_pMul_isPullback p h n) h.1
+  surjective_pMul n :=
+    MorphismProperty.of_isPullback (P := @Surjective)
+      (A.pDivisibleGroup_of_isogeny_pMul_isPullback p h n) h.surjective
 
 end AbelianSchemeCore
 
