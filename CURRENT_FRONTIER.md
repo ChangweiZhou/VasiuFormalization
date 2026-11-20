@@ -47,10 +47,10 @@ identification, healthy extension property, or integral canonical model is
 concluded; M1916 remains the numbered milestone cutoff. See
 [the carrier-bridge record](verification/carrier-bridge-20261110/STATUS_AND_SCOPE.md).
 
-Post-publication note: the drafting-status headers of five accepted
-M1910–M1916 sources listed in the status erratum were later replaced by a
-comment-only pointer to that erratum, so their current bytes no longer match
-the recorded `accepted_sha256`; the recorded bytes are those at `de0c8c21`.
+Post-publication note: five accepted M1910–M1916 sources still carry their
+drafting-status ("UNCOMPILED"/"candidate") headers. Those headers are left
+unchanged so the files keep matching their recorded `accepted_sha256`; the
+status erratum is the authoritative record of their checked status.
 
 ## Reading the historical record
 

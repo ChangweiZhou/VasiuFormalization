@@ -2,10 +2,7 @@ import RequestProject.Reuse.SquareZeroModuleNilEmbedding
 import Mathlib.Algebra.Category.Grp.Basic
 
 /-!
-Status: accepted M1910–M1916 source; see
-verification/publication-20261107-M1916/STATUS_ERRATUM.json. The original
-drafting-status header was replaced comment-only after publication; the
-recorded accepted_sha256 refers to the pre-edit bytes at commit de0c8c21.
+SOURCE-ONLY DRAFT. Not compiled, accepted, uploaded, or published.
 
 An actual nil algebra whose native product is zero is isomorphic to the
 existing square-zero wrapper on its native A-module. Both maps are identity

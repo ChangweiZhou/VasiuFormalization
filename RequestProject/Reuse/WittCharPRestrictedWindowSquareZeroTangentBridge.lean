@@ -4,10 +4,7 @@ import RequestProject.Reuse.WittCharPModuleChosenTangentTensorAtBase
 import RequestProject.Reuse.WittCharPAugmentationNilFunctorReadback
 
 /-!
-Status: accepted M1910–M1916 source; see
-verification/publication-20261107-M1916/STATUS_ERRATUM.json. The original
-drafting-status header was replaced comment-only after publication; the
-recorded accepted_sha256 refers to the pre-edit bytes at commit de0c8c21.
+SOURCE-ONLY DRAFT. Not compiled, accepted, uploaded, or published.
 
 The actual window functor maps give G(X) ≃+ t_G(X), where t_G is the
 EXISTING chosen tangent functor on the native underlying A-module of X.

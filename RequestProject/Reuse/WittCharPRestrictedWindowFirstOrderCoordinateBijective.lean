@@ -5,10 +5,8 @@ import RequestProject.Reuse.TruncatedPolynomialNilEvaluationTargetNaturality
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 
 /-!
-Status: accepted M1910–M1916 source; see
-verification/publication-20261107-M1916/STATUS_ERRATUM.json. The original
-drafting-status header was replaced comment-only after publication; the
-recorded accepted_sha256 refers to the pre-edit bytes at commit de0c8c21.
+UNCOMPILED SOURCE-ONLY CANDIDATE. No compiler run, acceptance, milestone
+allocation, upload, or publication is asserted by this file.
 
 For the actual square-zero native test X and a finite basis of the EXISTING
 chosen tangent at A, the literal first-order evaluation function is bijective.
