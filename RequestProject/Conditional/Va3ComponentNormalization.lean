@@ -125,9 +125,12 @@ Tag 033M, Lemma 28.7.6).  Flatness rules out vertical components.  It follows
 that a clopen partition of the generic fibre extends to a disjoint clopen
 partition of the test scheme.
 
-Pinned Mathlib has neither regular/normal scheme predicates nor the source
-definition of healthy regularity (which quantifies over abelian schemes).
-The following narrow theorem boundary therefore records exactly the actual
+Pinned Mathlib has no regular/normal scheme predicates.  The source definition
+of healthy regularity is given in
+`RequestProject/Conditional/HealthyRegularScheme.lean` (`IsHealthyRegular`,
+with the test class `healthyRegularTestClass`); the general interface used here
+remains the free-predicate structure `HealthyRegularTestClass`, which carries
+no regularity or normality data.  The following narrow theorem boundary therefore records exactly the actual
 open-subscheme decomposition supplied by that argument.  It does not return
 an extension morphism, an extension property, or an integral canonical
 model. -/
