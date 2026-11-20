@@ -242,3 +242,22 @@ implemented natively in
 `RequestProject/Vasiu/StandardModularVa3FullHeckeStabilizer.lean`, where the
 determinant part is realized by the repository's own deck involution of the
 fine level-three coordinate ring.  No donor code, axiom or import is involved.
+
+## Weil extension over a DVR (2026-11-20)
+
+Donor commit `6e837e75355538c7f80bab5b956861e86c4eacc2`.  Ported under
+`RequestProject/External/FLT/WeilExtension` (P2M layout, as `OpenImmersion`):
+
+- `AbelianSchemePropertyBundle.exists_extension_of_subset_opens` (donor closure 66 modules) and
+  `AbelianSchemePropertyBundle.existsUnique_extension_hom_of_genericFibre` (91 modules).
+- Reused, not copied: `Reuse/AnthropicRelativeGroupLaw{,Kernel,Fibre}`,
+  `Reuse/AnthropicSmoothLocalNormal`, `External/FLT/SmoothRegular/{Base,PolynomialAscent,
+  EtaleLocalization,LocalizationCompat}`, `External/FLT/OpenImmersion` (open irreducible
+  components), `IsRegularLocalRing.isDomain'`, and `Verified/FppfMorphismDescent`.
+- v4.33 -> v4.28 differences: `WeilExtension/Compat.lean`, `Compat2.lean` (associated primes,
+  heights, `RingHom.Smooth.respectsIso`, ...); the donor's fppf-subcanonicity argument is replaced by
+  `VasiuICM.FpqcDescent.exists_descent_of_fppf`; `ringKrullDim_stalk_eq_coheight` and
+  `Scheme.irreducibleComponentOpen` are inlined; donor `gate_*` sanity examples are omitted.
+- Vasiu bridge: `RequestProject/Crystalline/AbelianSchemeWeilExtension.lean`
+  (`AbelianSchemeCore` over `Spec O`, topological fibre connectedness derived from
+  `HasGeometricallyConnectedFibres`).  Axioms: `propext`, `Classical.choice`, `Quot.sound`.
