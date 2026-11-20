@@ -1,5 +1,6 @@
 import RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra
 import Mathlib.RingTheory.Smooth.StandardSmooth
+import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
 
 /-!
 # Smoothness of the integral fine level-three modular algebra
