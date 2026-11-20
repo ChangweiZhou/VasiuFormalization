@@ -5,12 +5,21 @@ finite-EP model producers. No extension property or normalization claim. -/
 noncomputable section
 open CategoryTheory AlgebraicGeometry Limits
 namespace VasiuICM.StandardModularFixedModelBoundary
+/-- The arithmetic generic base, viewed as a generic scheme over itself.  This
+is the value of the fixed interpretation at reflex primes other than the fixed
+modular one. -/
 def pointVariety (E : ReflexNumberField) (w : ReflexPrimeDatum E) :
     GenericShimuraVariety E w where
   testClass := ICMGeometry.HealthyRegularTestClass.smoothTestClass w.localRing
   carrier := ICMGeometry.genericBase w.localRing
   structureMorphism := 𝟙 _
 
+/-- **All reflex primes compared by the modular boundary coincide.**
+
+Every reflex field of the modular Shimura boundary is the one computed field
+`E(G^ad, X^ad)`, so an inclusion of reflex fields is the identity and the
+lying-over relation of a finite map of modular Shimura quadruples degenerates
+to equality of the two prime records. -/
 theorem primeDatum_eq_of_liesOver {E : ReflexNumberField}
     {v w : ReflexPrimeDatum E} (h : E.field ≤ E.field) (hlo : v.LiesOver h w) :
     v = w := by
@@ -65,6 +74,8 @@ theorem specMap_fractionRingHom_self {E : ReflexNumberField}
   rw [fractionRingHom_self hlo]
   simp [ICMGeometry.genericBase]
 
+/-- Transport of a generic base-change map along an equality of arithmetic base
+maps. -/
 def transportBaseChangeMap {E F : ReflexNumberField} {v : ReflexPrimeDatum E}
     {w : ReflexPrimeDatum F} {X : GenericShimuraVariety E v}
     {Y : GenericShimuraVariety F w}
@@ -85,6 +96,8 @@ theorem transportBaseChangeMap_hom_isIso {E F : ReflexNumberField}
 
 end VasiuICM.StandardModularFixedModelBoundary
 namespace VasiuICM.StandardModularCoverNormalizationTrivial
+/-- The first projection of a pullback along an isomorphism is an
+isomorphism. -/
 theorem isIso_pullback_fst {X Y Z : Scheme.{0}} (f : X ⟶ Y) (g : Z ⟶ Y) [IsIso g] :
     IsIso (pullback.fst f g) := by
   refine ⟨pullback.lift (𝟙 X) (f ≫ inv g) (by simp), ?_, ?_⟩
