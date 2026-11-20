@@ -1,6 +1,7 @@
 import RequestProject.Vasiu.ModularCurveAdjointReductivity
 import RequestProject.Vasiu.ModularCurveHodgeCocharacter
 import RequestProject.Vasiu.GL2AdjointFppfSurjective
+import RequestProject.Vasiu.ModularCurveAdjointReflexField
 
 /-!
 # The actual modular-curve adjoint datum
@@ -42,8 +43,8 @@ theorem adjointGroup_isCentralQuotient
   GL2Adjoint.adjointCentralQuotient
     GL2Adjoint.standardAdjointQuotientFppfTheorem
 
-/-- The reductivity clause required by the public good-Hodge-cover source
-data, derived from the actual `GL₂` root datum and central quotient via the
+/-- The (weak, root-generation) reductivity clause `IsReductive` required by
+the public good-Hodge-cover source data, derived from the actual `GL₂` root datum and central quotient via the
 exact SGA 3 central-quotient theorem. -/
 theorem adjointGroup_isReductive
     (R : GL2Adjoint.SGA3AdjointQuotientReductivity) :
@@ -51,17 +52,8 @@ theorem adjointGroup_isReductive
   GL2Adjoint.pgl2_isReductive
     GL2Adjoint.standardAdjointQuotientFppfTheorem R
 
-/-- The reflex field constructed from the absolute-Galois stabilizer of the
-actual Hodge-cocharacter conjugacy class.  The identification of the
-cocharacter extracted from `h` with the standard complexified matrix, and its
-conjugacy to the rational representative used here, are proved in
-`DeligneComplexSplitting`. -/
-noncomputable abbrev adjointReflexField : ReflexNumberField :=
-  ModularCurveCocharacter.reflexField
-
-theorem adjointReflexField_eq_rat :
-    adjointReflexField = ReflexNumberField.rat :=
-  ModularCurveCocharacter.reflexField_eq_rat
+-- `adjointReflexField` and `adjointReflexField_eq_rat` live in
+-- `RequestProject.Vasiu.ModularCurveAdjointReflexField`.
 
 end ModularCurveShimura
 end VasiuICM

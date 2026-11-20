@@ -126,7 +126,7 @@ proof bodies. They are candidate evidence, not completion certificates.
 
 | Candidate | Source-checked scope | Remaining Vasiu obligation |
 | --- | --- | --- |
-| Finite-abelian idelic Artin reciprocity | The previously inspected theorem constructs the map, norm/principal-ideles kernel, surjectivity, and arithmetic Frobenius formula. | Minimize and port the 328-module donor closure to 4.28, specialize to the exact CM levels, and prove compatibility between levels. The project already proves the generic geometric-convention inversion adapter. |
+| Finite-abelian idelic Artin reciprocity | The previously inspected theorem constructs the map, norm/principal-ideles kernel, surjectivity, and arithmetic Frobenius formula. | Port in progress (2026-11-20): 69 of the 329 closure modules compile on 4.28 under `RequestProject/External/FLT/Artin` (status in `IdelicArtinReciprocity.lean`, inventory in `third_party/fermats-last-theorem/artin-pending/INVENTORY.md`); the admissible-modulus hypothesis is discharged (`exists_isAdmissibleModulusOfDegree`, specialised to `ℚ(i)` in `ModularCurveCMArtinAdmissibleModulus`). The reciprocity theorem itself is not yet ported; then specialize to the exact CM levels and prove compatibility between levels. The project already proves the generic geometric-convention inversion adapter. |
 | `GeometricallyConnected.of_comp_of_surjective` | The 17-line donor proof uses the surjective map between geometric pullbacks to transfer connectedness from the source. | Supply an actual surjective cover with geometrically connected composite. The donor imports `Mathlib.AlgebraicGeometry.Geometrically.Connected`, absent from the pinned 4.28 tree; its necessary API needs a selective backport. |
 | `GeometricallyConnected.descendsAlong_surjective` | This is descent after a surjective change of base, proved using residue-field points and pullback pasting. It is distinct from the preceding theorem about a surjective map of total spaces. | Construct a surjective base change and prove connectedness after that change. Neither theorem alone proves the Vasiu cyclotomic factors connected. The explicit punctured-line presentation remains a candidate geometric input. |
 | `RigidWeierstrassData.exists_levelModuliPackageAbs_surjective_of_represents_of_section` | The proof constructs a quotient representing coordinate data modulo variable changes from `hrep`, a normal-form predicate, naturality, and unique normal-form sections. Its representing algebra is a quotient of the supplied raw representing algebra. | This overlaps the already-proved Vasiu coordinate normalization and `moduliFunctorNatIso`. `RigidWeierstrassData` contains a curve over each algebra; it does not identify its quotient with proper smooth elliptic families over arbitrary schemes or with the geometric `[3]` kernel. An independent intrinsic comparison remains necessary. |
@@ -242,3 +242,61 @@ implemented natively in
 `RequestProject/Vasiu/StandardModularVa3FullHeckeStabilizer.lean`, where the
 determinant part is realized by the repository's own deck involution of the
 fine level-three coordinate ring.  No donor code, axiom or import is involved.
+
+## Weil extension over a DVR (2026-11-20)
+
+Donor commit `6e837e75355538c7f80bab5b956861e86c4eacc2`.  Ported under
+`RequestProject/External/FLT/WeilExtension` (P2M layout, as `OpenImmersion`):
+
+- `AbelianSchemePropertyBundle.exists_extension_of_subset_opens` (donor closure 66 modules) and
+  `AbelianSchemePropertyBundle.existsUnique_extension_hom_of_genericFibre` (91 modules).
+- Reused, not copied: `Reuse/AnthropicRelativeGroupLaw{,Kernel,Fibre}`,
+  `Reuse/AnthropicSmoothLocalNormal`, `External/FLT/SmoothRegular/{Base,PolynomialAscent,
+  EtaleLocalization,LocalizationCompat}`, `External/FLT/OpenImmersion` (open irreducible
+  components), `IsRegularLocalRing.isDomain'`, and `Verified/FppfMorphismDescent`.
+- v4.33 -> v4.28 differences: `WeilExtension/Compat.lean`, `Compat2.lean` (associated primes,
+  heights, `RingHom.Smooth.respectsIso`, ...); the donor's fppf-subcanonicity argument is replaced by
+  `VasiuICM.FpqcDescent.exists_descent_of_fppf`; `ringKrullDim_stalk_eq_coheight` and
+  `Scheme.irreducibleComponentOpen` are inlined; donor `gate_*` sanity examples are omitted.
+- Vasiu bridge: `RequestProject/Crystalline/AbelianSchemeWeilExtension.lean`
+  (`AbelianSchemeCore` over `Spec O`, topological fibre connectedness derived from
+  `HasGeometricallyConnectedFibres`).  Axioms: `propext`, `Classical.choice`, `Quot.sound`.
+
+## Complex lattice uniformization statements (2026-11-20)
+
+Donor commit `6e837e75355538c7f80bab5b956861e86c4eacc2`.  Under
+`RequestProject/External/FLT/LatticeUniformization/Theorems`:
+
+- `PeriodPair.jLattice_surjective` and `PeriodPair.lattice_eq_of_g2_eq_of_g3_eq`: donor statements
+  only; the donor proof modules (1054 + 234 lines) are **not** copied because the repository
+  already proves both facts (`VasiuICM.LatticeJSurjectivity.jTau_surjective`,
+  `VasiuICM.PeriodLatticeRigidity.lattice_eq_of_invariants_eq`).
+- `PeriodPair.exists_variableChange_smul_weierstrassCurve_eq`: every elliptic curve over `ℂ` is a
+  variable change of a lattice curve (donor 17-line proof, verbatim).
+- Vasiu bridge: `RequestProject/Vasiu/ComplexEllipticPeriodModelSurjectivity.lean`
+  (`exists_hodgeDomain_variableChange_smul_model_eq`: every complex elliptic curve is a variable
+  change of a represented period model `model J`, the curve carrying the marked period bases).
+  Axioms: `propext`, `Classical.choice`, `Quot.sound`.
+
+## Weil pairing over an algebraically closed field (2026-11-20)
+
+Donor commit `6e837e75355538c7f80bab5b956861e86c4eacc2`.  Ported under
+`RequestProject/External/FLT/WeilPairing` (Definitions/P2M/Theorems layout; union closure of the
+three endpoints plus the Dedekind-domain theorem, 89 donor files):
+
+- `WeierstrassCurve.Affine.weilPairing0_linComb_linComb_eq_zpow_det` (`e(gS,gT) = e(S,T)^det g`),
+  `weilPairing0_galois` (Galois equivariance), `eq_zero_of_forall_weilPairing0_eq_one`
+  (nondegeneracy), for `n` invertible in the algebraically closed field `K`.
+- `WeierstrassCurve.Affine.CoordinateRing.isDedekindDomain` is also ported, so
+  `WeilPairing/Unconditional.lean` restates the three endpoints without the
+  `[IsDedekindDomain (W⁄K).CoordinateRing]` hypothesis and adds `SL₂` invariance.
+- Reused, not copied: the donor EDS engine and `card_torsion_of_isAlgClosed` from
+  `External/FLT/DivisionPolynomialTorsion` (via `WeilPairing/EDSCompat.lean` and a statement
+  adapter); `Def_Compat_Mathlib430` is not needed.
+- v4.33 -> v4.28 differences: `WeilPairing/Compat.lean` (`W⁄K` notation and
+  `Affine.baseChange`, `DecidableEq` for affine points, `HeightOneSpectrum.comap`,
+  `valuation_eq_one_iff_notMem`, `exists_primeCompl_mul_eq_of_integer`), implicit
+  `Point.some` arguments, `IsEquiv`/`mul_le_left`/`ClassGroup.mk`/CRT API renames, and a local
+  replacement of `ValuationSubring.eq_of_le_of_ne_top`; a few declarations need larger heartbeat
+  limits.  `LevelRelabelling.exists_mem_Gamma_relabel_eq_of_weilPairing0_eq` (184-file closure)
+  is not ported.  Axioms: `propext`, `Classical.choice`, `Quot.sound`.

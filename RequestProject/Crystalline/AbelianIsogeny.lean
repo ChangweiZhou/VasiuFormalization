@@ -1,5 +1,6 @@
 import RequestProject.Crystalline.TorsionHom
 import RequestProject.Crystalline.PDivisibleTower
+import Mathlib.AlgebraicGeometry.ZariskisMainTheorem
 
 /-!
 # Multiplication by `n` on an abelian scheme, and finite local freeness of `A[n]`

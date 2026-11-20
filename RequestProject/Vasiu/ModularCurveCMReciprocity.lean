@@ -1,6 +1,7 @@
 import RequestProject.Vasiu.ModularCurveCMSpecialPair
 import RequestProject.Vasiu.ModularCurveSpecialPoints
 import Mathlib.Topology.Algebra.Group.TopologicalAbelianization
+import Mathlib.Topology.Instances.Matrix
 
 /-!
 # The standard modular CM reciprocity carrier

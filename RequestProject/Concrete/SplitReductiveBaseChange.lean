@@ -141,13 +141,14 @@ noncomputable def baseChange (D : AffineGroupHopf.SplitReductiveDatum G)
 
 end AffineGroupHopf.SplitReductiveDatum
 
-/-- **Ascent of split reductivity along a base change, relative to the two
-clauses that do not ascend formally.**
+/-- **Ascent of weak (root-generation) reductivity along a base change,
+relative to the two clauses that do not ascend formally.**  (`IsReductive` is
+only the weighted root-generation predicate, not SGA 3 reductivity.)
 
 Given a split reductive datum `D` for `G` over `k`, the torus, the roots and
 the root subgroups base change (`SplitReductiveDatum.baseChange`); if in
 addition the weight equality and the generation clause hold for the
-base-changed data, then `G_S` is split reductive.  This is the precise content
+base-changed data, then `G_S` is weakly (root-generation) reductive.  This is the precise content
 of the open item `VasiuICM.OpenSplitReductive.isReductive_baseChange`, with the
 missing input isolated in the two hypotheses. -/
 theorem isReductive_baseChange_of_weight_of_generated

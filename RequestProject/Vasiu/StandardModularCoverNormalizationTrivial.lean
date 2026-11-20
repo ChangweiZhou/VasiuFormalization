@@ -68,19 +68,6 @@ variable {p : ℕ} {hp : p.Prime}
 
 /-! ## 1. Two general lemmas -/
 
-/-- The first projection of a pullback along an isomorphism is an
-isomorphism. -/
-theorem isIso_pullback_fst {X Y Z : Scheme.{0}} (f : X ⟶ Y) (g : Z ⟶ Y) [IsIso g] :
-    IsIso (pullback.fst f g) := by
-  refine ⟨pullback.lift (𝟙 X) (f ≫ inv g) (by simp), ?_, ?_⟩
-  · apply pullback.hom_ext
-    · simp
-    · have hc : pullback.fst f g ≫ f = pullback.snd f g ≫ g := pullback.condition
-      simp only [Category.assoc, limit.lift_π, PullbackCone.mk_pt, PullbackCone.mk_π_app,
-        Category.id_comp]
-      rw [← Category.assoc, hc, Category.assoc, IsIso.hom_inv_id, Category.comp_id]
-  · simp
-
 /-- Transport of the isomorphy of a normalization morphism along an equality of
 generic-to-model morphisms. -/
 theorem isIso_fromNormalization_congr {X Y : Scheme.{0}} {f f' : X ⟶ Y}

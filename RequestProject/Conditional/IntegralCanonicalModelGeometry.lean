@@ -235,9 +235,13 @@ of this file.
 [Va3, 3.2.1 2)] defines a normal scheme `Y` flat over `Spec ℤ` to be *healthy* if for every
 extensible pair `(Y,U)` (i.e. `U ⊆ Y` open, containing `Y_ℚ`, with complement of codimension
 `≥ 2`) every abelian scheme over `U` extends to an abelian scheme over `Y`; a *healthy regular
-scheme* is a regular healthy scheme.  Pinned Mathlib has no abelian schemes, so this predicate
-cannot yet be defined; it is isolated here, and only here, as a predicate on the **actual**
-test scheme `Y` and its **actual** structure morphism `Y ⟶ Spec O`.
+scheme* is a regular healthy scheme.  This structure is the **general interface**: a test
+class is a free predicate on the **actual** test scheme `Y` and its **actual** structure
+morphism `Y ⟶ Spec O`, subject to the Faltings constraint below.  The source notion itself is
+defined in `RequestProject/Conditional/HealthyRegularScheme.lean`
+(`VasiuICM.ICMGeometry.IsHealthyRegular`, using the repository's actual abelian schemes
+`VasiuICM.AbelianSchemeCore`), and packaged as the instance `healthyRegularTestClass` there,
+under the explicit scoped hypotheses `FaltingsHealthyTheorem` and `SmoothRegularityTheorem`.
 
 The single constraint `healthy_of_smooth` records Faltings' theorem as quoted in
 [Va3, 3.2.2 1)], with the proof of [Va3, 3.2.17] as corrected in [Pur, Prop. 4.1] (see the

@@ -6,7 +6,22 @@ import RequestProject.Concrete.GroupAlgebraPrimitives
 import RequestProject.Concrete.AffineGroupMorphismProperties
 
 /-!
-# Reductive represented affine groups: the split form
+# Weakly (root-generation) reductive represented affine groups
+
+**Warning on terminology.**  The predicate `AffineGroupHopf.IsReductive`
+defined here is *not* SGA 3 reductivity.  It asserts only a **weighted root
+generation datum** (`SplitReductiveDatum`): flatness, a closed split torus, a
+finite symmetric set of nonzero characters, closed `𝔾ₐ` root embeddings with
+the prescribed torus weights, and generation.  It omits smoothness, connected
+(geometric) fibres, maximality of the torus, any root-datum / coroot condition,
+and anything excluding a unipotent radical: e.g. `𝔾ₘ ⋉ 𝔾ₐ²` with weights `±1`
+and commuting root groups satisfies it although it is solvable.  Results stated
+with `IsReductive` should be read as "weakly (root-generation) reductive".
+The genuinely stronger, SGA 3-oriented predicate is
+`AffineGroupHopf.IsSplitReductiveSGA3` in
+`RequestProject/Concrete/ReductiveGroupSchemeSGA3.lean` (smoothness,
+reductive geometric fibres, reduced root datum with coroots).  SGA 3,
+Exp. XXII–XXVI is the *target* notion, not what is formalized here.
 
 This module supplies the definition that the shared external boundary
 `VasiuICM.RepresentedGroupBoundary` used to carry as a caller-selected field
@@ -14,8 +29,8 @@ This module supplies the definition that the shared external boundary
 
 ## Route
 
-The route taken is the **split** form of SGA 3, Exp. XXII–XXVI: a *split*
-reductive group over `k` is a represented affine group `G` together with a
+The route taken is modelled on (but much weaker than) the **split** form of
+SGA 3, Exp. XXII–XXVI: the datum is a represented affine group `G` together with a
 split maximal torus `T ≅ 𝔾ₘ^r`, a finite set of nonzero roots inside the
 character group `X*(T) = ℤ^r`, and for each root a root subgroup
 `u_α : 𝔾ₐ → G` on which `T` acts through `α`, the whole family generating `G`.
@@ -46,9 +61,9 @@ taken: neither this development nor the pinned Mathlib has unipotent radicals.
 ## Witnesses
 
 * `VasiuICM.splitTorus_isSplitReductive` — every split torus, in particular the
-  trivial group and `𝔾ₘ`, is split reductive (positive).
-* `VasiuICM.not_isReductive_additiveGroup` — `𝔾ₐ` is **not** reductive
-  (negative).  The proof is the two-case argument: a torus admits no nonzero
+  trivial group and `𝔾ₘ`, admits a weighted root-generation datum (positive).
+* `VasiuICM.not_isReductive_additiveGroup` — `𝔾ₐ` is **not** weakly
+  reductive (negative).  The proof is the two-case argument: a torus admits no nonzero
   primitive function, so a closed immersion of a positive-rank split torus into
   `𝔾ₐ` is impossible, while in rank `0` there are no roots and the trivial
   subgroup already contains the whole datum.
@@ -216,8 +231,20 @@ theorem multiplyThreeMaps_comp_bialgHom {G : AffineGroupHopf.{u, v} k}
 
 /-! ## Split reductive data -/
 
-/-- **A split reductive datum for a represented affine group `G` over `k`**, in
-the sense of SGA 3, Exp. XXII–XXVI.
+/-- **A weighted root-generation datum for a represented affine group `G` over
+`k`** (historically called a "split reductive datum").
+
+It is modelled on SGA 3, Exp. XXII, but is much weaker than a split reductive
+group: it asserts exactly flatness, a closed split torus `𝔾ₘ^rank → G`, a
+finite set of nonzero characters symmetric under `α ↦ -α`, closed root
+embeddings `𝔾ₐ → G` on which the torus acts through the given character, and
+generation by the torus and root subgroups.  It does **not** assert
+smoothness, connected or reductive geometric fibres, maximality of the torus,
+that the listed characters are all the roots, existence of coroots / a root
+datum, or the open big cell; and it does not exclude a unipotent radical
+(`𝔾ₘ ⋉ 𝔾ₐ²` with weights `±1` and commuting root groups admits such a datum).
+The strong version is `SplitReductiveSGA3Datum`
+(`RequestProject/Concrete/ReductiveGroupSchemeSGA3.lean`).
 
 Every field is an actual condition on actual objects: a split torus of some
 rank with an actual closed immersion into `G`, an actual finite set of nonzero
@@ -226,9 +253,10 @@ subgroups, the actual equality of the conjugation and weight coordinate maps,
 and the actual generation statement that no closed subgroup scheme of `G` other
 than `G` itself contains the torus and every root subgroup. -/
 structure SplitReductiveDatum {k : Type u} [CommRing k] (G : AffineGroupHopf.{u, v} k) where
-  /-- A reductive group scheme is flat over its base.  This clause restores
-  the flatness part of the standard SGA 3 notion, which the root-generation
-  presentation alone does not imply over an arbitrary base ring. -/
+  /-- Flatness over the base.  This clause restores only the flatness part of
+  the standard SGA 3 notion (smoothness is *not* required here), which the
+  root-generation presentation alone does not imply over an arbitrary base
+  ring. -/
   flat : Module.Flat k G.Coord
   /-- The rank of the split maximal torus. -/
   rank : ℕ
@@ -307,7 +335,7 @@ theorem rootWeightMap_comp {G : AffineGroupHopf.{u, v} k}
 /-- **Split reductivity transports along an isomorphism of represented
 groups.**  This is the stability statement for
 `RequestProject/Concrete/AffineGroupTransport.lean`: the transported group has
-the transported split reductive datum. -/
+the transported weighted root-generation datum. -/
 noncomputable def SplitReductiveDatum.transport {G : AffineGroupHopf.{u, v} k}
     {G' : AffineGroupHopf.{u, w} k} (D : SplitReductiveDatum G)
     (e : G.Coord ≃ₐc[k] G'.Coord) : SplitReductiveDatum G' where
@@ -357,23 +385,32 @@ noncomputable def SplitReductiveDatum.transport {G : AffineGroupHopf.{u, v} k}
     have : a = 0 := e.symm.injective (by simpa using hmem)
     simpa using this
 
-/-- **`G` is split reductive**: it admits a split reductive datum. -/
+/-- **`G` admits a weighted root-generation datum** (`SplitReductiveDatum`).
+Despite the name this is *not* SGA 3 split reductivity: smoothness, reductive
+geometric fibres and the root-datum condition are absent; see
+`IsSplitReductiveSGA3` for the strong notion. -/
 def IsSplitReductive (G : AffineGroupHopf.{u, v} k) : Prop :=
   Nonempty (SplitReductiveDatum G)
 
-/-- **`G` is reductive.**  Only the *split* case is defined in this round: this
-predicate is by definition split reductivity, SGA 3 Exp. XXII–XXVI.  A group
-that is reductive but only fppf-locally split is *not* covered; that
-generalization is the open item
-`RequestProject/Open/FppfLocallySplitReductive.lean`. -/
+/-- **`G` is weakly (root-generation) reductive.**  By definition this is
+`IsSplitReductive G`, i.e. the existence of a weighted root-generation datum
+(`SplitReductiveDatum`).  It is **not** SGA 3 reductivity (the target notion,
+Exp. XIX 2.7 / XXII): it does not include smoothness, connected or reductive
+geometric fibres, maximality of the torus, coroots / a root datum, and it does
+not exclude unipotent radicals (`𝔾ₘ ⋉ 𝔾ₐ²` with weights `±1` satisfies it).
+Downstream results using this predicate establish or assume only this weak
+property.  The strong predicate is `IsSplitReductiveSGA3`
+(`RequestProject/Concrete/ReductiveGroupSchemeSGA3.lean`), which implies this
+one (`IsSplitReductiveSGA3.isReductive`).  Non-split (fppf-locally split)
+forms are the open item `RequestProject/Open/FppfLocallySplitReductive.lean`. -/
 def IsReductive (G : AffineGroupHopf.{u, v} k) : Prop :=
   IsSplitReductive G
 
 theorem IsReductive.of_splitReductiveDatum {G : AffineGroupHopf.{u, v} k}
     (D : SplitReductiveDatum G) : IsReductive G := ⟨D⟩
 
-/-- Reductive represented affine groups are flat over the base, as in the
-standard definition of a reductive group scheme. -/
+/-- Weakly reductive represented affine groups are flat over the base (the
+datum carries flatness as a field). -/
 theorem IsReductive.isFlat {G : AffineGroupHopf.{u, v} k}
     (h : IsReductive G) : G.IsFlat :=
   h.elim fun D => D.flat
@@ -381,7 +418,8 @@ theorem IsReductive.isFlat {G : AffineGroupHopf.{u, v} k}
 theorem isReductive_iff_isSplitReductive (G : AffineGroupHopf.{u, v} k) :
     IsReductive G ↔ IsSplitReductive G := Iff.rfl
 
-/-- **Reductivity is stable under transport along an isomorphism.** -/
+/-- **Weak (root-generation) reductivity is stable under transport along an
+isomorphism.** -/
 theorem IsReductive.transport {G : AffineGroupHopf.{u, v} k}
     {G' : AffineGroupHopf.{u, w} k} (h : IsReductive G)
     (e : G.Coord ≃ₐc[k] G'.Coord) : IsReductive G' :=
@@ -391,7 +429,7 @@ end AffineGroupHopf
 
 /-! ## Positive witness: split tori -/
 
-/-- **Every split torus is split reductive**, with the identity as its maximal
+/-- **Every split torus admits a weighted root-generation datum**, with the identity as its maximal
 torus and an empty root set. -/
 noncomputable def splitTorusDatum (k : Type u) [CommRing k] (r : ℕ) :
     AffineGroupHopf.SplitReductiveDatum (splitTorus k r) where
@@ -426,7 +464,8 @@ theorem trivial_isReductive (k : Type u) [CommRing k] :
     AffineGroupHopf.IsReductive (AffineGroupHopf.trivial k) :=
   splitTorus_isReductive k 0
 
-/-- `𝔾ₘ` is a split torus of rank one, hence split reductive. -/
+/-- `𝔾ₘ` is a split torus of rank one, hence admits a weighted
+root-generation datum (weakly reductive). -/
 noncomputable def multiplicativeGroupDatum (k : Type u) [CommRing k] :
     AffineGroupHopf.SplitReductiveDatum (AffineGroupHopf.multiplicativeGroup k) where
   flat := by
@@ -511,8 +550,9 @@ theorem no_torus_closed_immersion_into_additiveGroup
   simp only [e1, e2] at h1
   exact one_ne_zero h1.symm
 
-/-- **`𝔾ₐ` is not reductive.**  This is the mandatory negative witness for the
-predicate. -/
+/-- **`𝔾ₐ` is not weakly (root-generation) reductive.**  This is the mandatory
+negative witness for the predicate (and a fortiori `𝔾ₐ` is not
+`IsSplitReductiveSGA3`). -/
 theorem not_isReductive_additiveGroup (k : Type u) [CommRing k] [Nontrivial k] :
     ¬ AffineGroupHopf.IsReductive (AdditiveGroupCoordinate.affineGroup k) := by
   rintro ⟨D⟩
@@ -550,8 +590,8 @@ theorem not_isReductive_additiveGroup (k : Type u) [CommRing k] [Nontrivial k] :
 
 /-! ## Forms of the trivial group, and transport along an actual isomorphism -/
 
-/-- **A represented group whose structure map `k → O(G)` is surjective is split
-reductive.**  Such a `G` is a form of the trivial group `Spec k`: the counit is
+/-- **A represented group whose structure map `k → O(G)` is surjective admits
+a weighted root-generation datum.**  Such a `G` is a form of the trivial group `Spec k`: the counit is
 a surjective bialgebra map onto the coordinate algebra of the rank-zero split
 torus, there are no roots, and a closed subgroup on whose ideal the counit
 vanishes is the whole group. -/
@@ -589,13 +629,13 @@ noncomputable def splitReductiveDatumOfAlgebraMapSurjective {G : AffineGroupHopf
     simp [hr]
 
 /-- **A represented group whose structure map `k → O(G)` is surjective is
-reductive.** -/
+weakly (root-generation) reductive.** -/
 theorem isReductive_of_algebraMap_surjective {G : AffineGroupHopf.{u, v} k}
     (h : Function.Surjective (algebraMap k G.Coord)) : AffineGroupHopf.IsReductive G :=
   ⟨splitReductiveDatumOfAlgebraMapSurjective h⟩
 
-/-- **Reductivity is invariant under an actual isomorphism of represented
-groups.**  This is the step that the derived-centre blueprint used to assume as
+/-- **Weak (root-generation) reductivity is invariant under an actual
+isomorphism of represented groups.**  This is the step that the derived-centre blueprint used to assume as
 an external standard theorem; with `IsReductive` an actual predicate it is a
 consequence of `AffineGroupHopf.IsReductive.transport`. -/
 theorem AffineGroupHopf.IsReductive.of_isIsomorphism {G H : AffineGroupHopf.{u, v} k}

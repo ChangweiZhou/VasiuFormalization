@@ -1,5 +1,6 @@
 import RequestProject.Vasiu.WeierstrassCubicOriginPoleFiltrationFinite
 import RequestProject.Vasiu.WeierstrassCubicAffinePolynomialPair
+import RequestProject.Vasiu.WeierstrassCubicAffineSmooth
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-! # The pole bound of an original affine polynomial pair
@@ -16,11 +17,6 @@ open Polynomial WeierstrassCubicYChart
 open scoped BigOperators
 universe u
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
-
-theorem affineQuotientMap_C_C (a : A) :
-    affineQuotientMap W (C (C a)) = algebraMap A (AffineCoordinateRing W) a := by
-  have h := (Ideal.Quotient.mkₐ A (affineIdeal W)).commutes a
-  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using h
 
 theorem affineQuotientMap_C_eq_sum (p : A[X]) :
     affineQuotientMap W (C p) =

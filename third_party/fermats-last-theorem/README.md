@@ -20,6 +20,11 @@ The checked-in closures currently provide:
   rings;
 - affine Weil restriction along a finite free extension, represented by an
   algebra with a natural points equivalence.
+- a partial port (commit `6e837e75`) of the closure of global idelic Artin
+  reciprocity in `RequestProject/External/FLT/Artin`: the Artin-symbol and
+  adelic base-change definitions and the existence of admissible moduli; the
+  not-yet-compiling donor modules are kept in `artin-pending/` with an
+  inventory.
 
 These are copied source proofs adapted to the Vasiu Lean 4.28 toolchain.  The
 Vasiu project has no build-time or run-time dependency on an FLT checkout in
