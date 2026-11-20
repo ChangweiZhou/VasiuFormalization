@@ -236,6 +236,25 @@ All line numbers refer to `GST_src/ST.tex`; §8.2 is page 151 of the manuscript
      generic étaleness (`GenericallyEtaleAwayUniformizer`, the algebraic form of
      étale after inverting the uniformizer).
 
+* **Proved special cases (purity discharged).**  The interface
+  `AffinePurityInput` is now *proved* (no sorry/axioms) in two cases, file
+  `RequestProject/Conditional/ZariskiNagataPurityDischarge.lean`:
+  (a) `affinePurityInput_of_basis` — `A` Noetherian domain, `B` finite **free**
+  over `A`, generically étale away from `π` (discriminant purity,
+  `Foundations/FreeDiscriminantPurity.lean`; field case Stacks 0BIL in
+  `Foundations/EtaleTraceForm.lean`, adapted from AxiomMath/Stacks, Apache-2.0,
+  commit f56a316dd);
+  (b) `affinePurityInput_of_normal_dim_two` — Zariski–Nagata in dimension two
+  (Stacks 0BMA, `d = 2`): `A` Noetherian local integrally closed domain with
+  `𝔪 = (x, y)`, `ht 𝔪 = 2`; `B` finite, integrally closed domain, `A ↪ B`
+  (`Foundations/PurityDimensionTwo.lean`: `free_of_normal_over_regular_dim_two`,
+  `etale_of_isEtaleAt_punctured_dim_two`).  Consumer corollaries:
+  `gst_finiteLevel_of_free`, `gst_preabelian_finiteLevel_of_free`,
+  `gst_finiteLevel_of_normal_dim_two`.  Still open: the general-dimension
+  theorem (Stacks 0BMB, induction via 0BLM / local Lefschetz), the finite
+  *flat* (non-free, non-local) case via localization, normality of regular
+  local rings, and non-domain normal `B`.
+
 ## 3. Terminology note: Vasiu's "pro-étale" (protocol Section 12)
 
 * **Vasiu's definition** (`GST` §8.2.3–§8.2.4, and `[Va3, Def. 3.2.3]`).  `𝒩₁` is
@@ -337,7 +356,7 @@ dependency boundary.
 | GST Proposition 8.2.2 | Upper Witt reductions are dense | `GSTCanonicalLiftReductionsDense.of_GST82` | logical assembly Verified |
 | GST Corollary 8.2.3 | Pro-étale normalization, smooth finite quotients, extension property, integral model | `GSTProEtaleSystemData`, `gst_corollary_8_2_3` | logical assembly Verified relative to named inputs |
 | GST §8.2.4 | Complete residual `D_n^H`, `n≥4`, characteristic `≥5` | `GST824IntermediateDatum`, `gst_section_8_2_4_residual_DnH` | logical assembly Verified relative to intermediate/transfer input |
-| SGA 2 `[Gr2, Exp. X, Thm. 3.4(i)]` | Zariski–Nagata purity | `ZariskiNagataPurityConsequence` | Conditional-standard |
+| SGA 2 `[Gr2, Exp. X, Thm. 3.4(i)]` | Zariski–Nagata purity | `ZariskiNagataPurityConsequence` | Conditional-standard (proved for free `B` and for `dim A = 2` local: `Conditional/ZariskiNagataPurityDischarge.lean`) |
 
 Historical correction: the corrected 2003 paper leaves final noncompact cases to later work; GST §8.2 explicitly supplies and applies criterion (b). Bibliography labels are not stable, so the ledger identifies works by title/arXiv/section. The toroidal source is not needed for the GST criterion-(b) residual completion.
 
