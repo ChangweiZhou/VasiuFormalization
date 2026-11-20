@@ -1,11 +1,15 @@
 import RequestProject.Crystalline.AbelianSchemeCore
 import RequestProject.Crystalline.AnthropicRelativeGroupLawBridge
 import RequestProject.External.FLT.WeilExtension.Theorems.Thm_GoodReductionJacobian_AbelianSchemePropertyBundle_exists_extension_of_subset_opens
+import RequestProject.External.FLT.WeilExtension.Theorems.Thm_GoodReductionJacobian_AbelianSchemePropertyBundle_existsUnique_extension_hom_of_genericFibre
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 
 /-!
 # Weil extension for the project's abelian schemes over a discrete valuation ring
+
+Also: unique extension of generic-fibre homomorphisms (donor
+`AbelianSchemePropertyBundle.existsUnique_extension_hom_of_genericFibre`).
 
 The donor theorem `AbelianSchemePropertyBundle.exists_extension_of_subset_opens`
 (ported in `RequestProject/External/FLT/WeilExtension`) is applied to the project's
@@ -76,7 +80,33 @@ theorem exists_extension_of_subset_opens [IsDomain O] [IsDiscreteValuationRing O
   AbelianSchemePropertyBundle.exists_extension_of_subset_opens O
     A.anthropicAbelianSchemePropertyBundle t V hVη hVs v
 
+/-- **Unique extension of generic-fibre homomorphisms into an abelian scheme over a DVR.**
+For a smooth `O`-scheme `T` with a relative group law `LT`, every homomorphism of generic
+fibres `T_K ⟶ A_K` (compatible with the generic-fibre group laws) is the generic fibre of a
+unique `O`-morphism `T ⟶ A`, and that morphism is a homomorphism. -/
+theorem existsUnique_extension_hom_of_genericFibre [IsDomain O] [IsDiscreteValuationRing O]
+    (K : Type u) [Field K] [Algebra O K] [IsFractionRing O K]
+    (A : AbelianSchemeCore (Spec (CommRingCat.of O))) {T : Scheme.{u}}
+    {t : T ⟶ Spec (CommRingCat.of O)} [Smooth t] (LT : RelativeGroupLaw O t)
+    (φK : SchemeHomOver (RelativeGroupLaw.genericFibreStr K t)
+      (RelativeGroupLaw.genericFibreStr K A.hom))
+    (hφK : ∀ {S : Scheme.{u}} (s : S ⟶ Spec (CommRingCat.of K))
+        (x y : SchemeHomOver s (RelativeGroupLaw.genericFibreStr K t)),
+        NeronModelInfra.schemeHomOverComp ((LT.genericFibre K).mul s x y) φK =
+          ((A.toCommGroupSchemeOver.toAnthropicRelativeGroupLaw).genericFibre K).mul s
+            (NeronModelInfra.schemeHomOverComp x φK) (NeronModelInfra.schemeHomOverComp y φK)) :
+    ∃! φ : SchemeHomOver t A.hom,
+      genericFibreRestrict O K A.hom t φ = φK ∧
+      ∀ {S : Scheme.{u}} (s : S ⟶ Spec (CommRingCat.of O)) (x y : SchemeHomOver s t),
+        NeronModelInfra.schemeHomOverComp (LT.mul s x y) φ =
+          A.toCommGroupSchemeOver.toAnthropicRelativeGroupLaw.mul s
+            (NeronModelInfra.schemeHomOverComp x φ) (NeronModelInfra.schemeHomOverComp y φ) :=
+  AbelianSchemePropertyBundle.existsUnique_extension_hom_of_genericFibre O K
+    A.anthropicAbelianSchemePropertyBundle A.toCommGroupSchemeOver.toAnthropicRelativeGroupLaw
+    LT φK hφK
+
 end VasiuICM.AbelianSchemeCore
 
 #print axioms VasiuICM.AbelianSchemeCore.isConnected_preimage_singleton
 #print axioms VasiuICM.AbelianSchemeCore.exists_extension_of_subset_opens
+#print axioms VasiuICM.AbelianSchemeCore.existsUnique_extension_hom_of_genericFibre

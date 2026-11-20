@@ -9,6 +9,7 @@ compatibility adjustments target Lean/Mathlib 4.28.0.
 -/
 import Mathlib
 import RequestProject.External.FLT.WeilExtension.Compat
+import RequestProject.External.FLT.WeilExtension.Compat2
 import RequestProject.External.FLT.WeilExtension.Definitions.Def_Patching_SystemTypes
 
 set_option autoImplicit false
