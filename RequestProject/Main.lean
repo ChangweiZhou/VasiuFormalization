@@ -78,8 +78,9 @@ This file assembles the abstract layer of the formalization of
 programme** (audit N01, N14 of `VASIU_HOSTILE_AUDIT_2026-09-20_ROUND2.md`): its import
 closure contains no module under `RequestProject/Vasiu/`, and its main statements are
 over arbitrary categories `Sch`, `Gen` with arbitrary predicates, not over schemes.  The
-scheme-level programme runs through `RequestProject/Vasiu/TargetMSpine.lean` and
-`RequestProject/Vasiu/M1Production.lean`.  It contains:
+scheme-level public specification is `RequestProject/Vasiu/TargetMSourceFaithful.lean`;
+the legacy `RequestProject/Vasiu/TargetMSpine.lean` and
+`RequestProject/Vasiu/M1Production.lean` paths are superseded.  It contains:
 
 * the Shimura *type hierarchy* of §2.1 (Definition *Types*: Hodge / abelian
   (narrow) / preabelian), with the genuine implications between the types;

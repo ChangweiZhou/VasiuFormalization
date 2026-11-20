@@ -1,4 +1,21 @@
-# Checked cutoff M1909
+# Current status (after commit 0742ccea)
+
+The numbered milestone cutoff is M1916 (accepted M1910–M1916, see
+[SCOPE_AND_GAPS](verification/publication-20261107-M1916/SCOPE_AND_GAPS.md)).
+Two later checked repair publications add, without a new milestone number:
+`8d83f1b7` — the Drinfeld representing-package point API
+(`Crystalline/DrinfeldLevelPackagePoints.lean`) and three-divisible
+cofinality of the unrestricted universal Drinfeld limit
+(`Vasiu/OriginalThreeDivisibleLimitCofinality.lean`), see
+[repair-20261108](verification/repair-20261108/SCOPE_AND_CHECKS.md);
+`0742ccea` — a monomorphism from the prescribed inverse limit into the
+unrestricted universal Drinfeld limit
+(`Vasiu/OriginalPrescribedToUniversalDrinfeldLimit.lean`), see
+[carrier-bridge-20261110](verification/carrier-bridge-20261110/STATUS_AND_SCOPE.md).
+General nilpotent coordinates, formal representation, the integral canonical
+model and healthiness/purity remain open. CURRENT_FRONTIER.md has details.
+
+# Historical cutoff M1909
 
 This update extends the checked milestone record from M1834 through M1909.
 The M1909 constructions give genuine product nil algebras and their maps
@@ -13,7 +30,7 @@ describes the source and verification evidence.
 
 # Checked cutoff M1834: scope and remaining gaps
 
-This update continues the existing checked publication through M1686. It does not assert completion of Vasiu's theorem, universal purity, scheme representability, or p-divisibility.
+This update extends the checked publication from M1686 through M1834. It does not assert completion of Vasiu's theorem, universal purity, scheme representability, or p-divisibility.
 
 ## Input and verification scope
 

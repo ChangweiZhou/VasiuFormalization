@@ -1,0 +1,27 @@
+RequestProject/External/FLT — ported material from Anthropic's
+"Fermat's Last Theorem in Lean 4" repository
+Copyright 2026 Anthropic, PBC
+https://github.com/anthropics/fermats-last-theorem
+
+The Lean files in this directory tree are adapted from that repository, which is
+licensed under the Apache License, Version 2.0 (see the file LICENSE in this
+directory, a copy of third_party/fermats-last-theorem/LICENSE). They have been
+modified for Lean/Mathlib 4.28 (localized or narrowed imports, compatibility
+backports, module splits, removal of donor P2M/attribute machinery); each adapted
+file records its own source, commit and modifications in its header.
+
+Upstream commits used, as recorded per file and in the subdirectory records:
+- aa2d8b34692b16c70f699536de0d8e75b9a3e9ef (SmoothRegular/, and the selected
+  theorem closures described in third_party/fermats-last-theorem/README.md);
+- 6e837e75355538c7f80bab5b956861e86c4eacc2 (DivisionPolynomialTorsion/,
+  LevelThreeNormalForm/);
+- other commits named in individual file headers.
+
+The upstream repository's complete NOTICE (which also covers material it derives
+from the Imperial College London FLT project, flt-regular and Mathlib, all under
+Apache-2.0) is retained at third_party/fermats-last-theorem/NOTICE and at
+DivisionPolynomialTorsion/NOTICE. File-by-file provenance is in
+DivisionPolynomialTorsion/ATTRIBUTION.md, LevelThreeNormalForm/ATTRIBUTION.md,
+third_party/fermats-last-theorem/README.md and the per-file headers.
+Some files (for example SmoothRegular/Base.lean) backport Mathlib material
+(Apache-2.0, copyright the respective Mathlib authors), as stated in their headers.

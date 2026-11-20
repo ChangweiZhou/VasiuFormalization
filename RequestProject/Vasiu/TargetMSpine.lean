@@ -4,9 +4,14 @@ import RequestProject.Vasiu.ActualHodgeSiegelCarrier
 import RequestProject.Audit.Attributes
 
 /-!
-# Target-M dependency spine
+# Target-M dependency spine (legacy, superseded)
 
-This is the authoritative R0 endpoint.  It deliberately imports the corrected
+**Superseded.** The public Target-M specification is now
+`RequestProject/Vasiu/TargetMSourceFaithful.lean`; this file is kept as the
+historical R0 spine and is not the M1 endpoint (its `TargetMConclusion`
+places the extension property at a finite level, see below).
+
+This was the authoritative R0 endpoint.  It deliberately imports the corrected
 Hodge-cover and preabelian carriers only; older semantic interfaces are not in
 the dependency cone.  The Va3 transfer theorem is derived from
 `Va3Lemma623SourceData`, whose fields are the source-shaped component,
@@ -229,8 +234,9 @@ only ([Va3, 3.2.3 1), 6)]; a finite quotient gets it only over extensible pairs,
 non-compact modular curve (`StandardModularLevelThreeNoExtensionProperty`), so this
 conclusion is false for the real modular target (audit item 1 of
 `docs/HOSTILE_AUDIT_AND_SOURCE_CHECK_2026-09-22.md`).  The corrected statement is
-`TargetMConclusionSourceFaithful` (`RequestProject.Vasiu.TargetMSourceFaithful`),
-which this one implies.
+`TargetMConclusionSourceFaithful` (`RequestProject.Vasiu.TargetMSourceFaithful`);
+no theorem in the repository derives it from this legacy conclusion (the two are
+stated over different input structures).
 
 The full-object statement — full generic object, equivariant generic
 identification, prime-to-`p` action, compact-open quotient system and a good

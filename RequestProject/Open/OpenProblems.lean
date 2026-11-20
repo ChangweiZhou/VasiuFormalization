@@ -11,8 +11,9 @@ hypotheses and conclusion are explicit and auditable.
 **These are `Open` items, not `Verified` ones.**  None of them is proved here;
 they are *statements*, deliberately left as `def ... : Prop` so the repository
 does not silently pretend they hold.  Nothing in this file is used by the main
-dependency chain (which rests only on the `Verified.*` results, chiefly
-`Verified.kummer_specialization_forces_exponent_zero`).
+dependency chain.  That chain is not unconditional: besides `Verified.*` results
+(chiefly `Verified.kummer_specialization_forces_exponent_zero`) it uses
+`Conditional.*` assembly lemmas whose geometric inputs are explicit hypotheses.
 
 Sources: `Va2_2003.tex` (§§6.8, 4.3.10, 5.4.2–5.4.8) and the streamlined
 manuscript.

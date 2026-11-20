@@ -1,3 +1,5 @@
+> **Ledger status (2026-11-20):** this file was last updated 2026-09-05; the root [`SOURCE_LEDGER.md`](../SOURCE_LEDGER.md) has later entries (through 2026-09-19) and is authoritative for new entries. The two ledgers are kept separate, not merged.
+
 > **2026-09-05 CONTRACT CHECKPOINT.** The `4e159af` audit invalidates the old
 > special-pair/reciprocity specification. Subgroup fixedness is not Hodge
 > factorization; a supplied surjective homomorphism is not a proved Artin map.

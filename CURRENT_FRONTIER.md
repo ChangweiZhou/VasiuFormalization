@@ -36,6 +36,22 @@ nor the M1916 publication certify a full default build or a CI pass.
 The exact source and log hashes, successful receipts, and focused downstream
 check inventory are recorded in [the repair evidence](verification/repair-20261108/SCOPE_AND_CHECKS.md).
 
+## Checked carrier-bridge publication, 2026-11-10
+
+Commit `0742ccea` adds `RequestProject/Vasiu/OriginalPrescribedToUniversalDrinfeldLimit.lean`:
+for a commutative ring R, the literal prescribed inverse limit maps into the
+same unrestricted universal Drinfeld inverse limit, compatibly with the
+three-divisible projections, and the map is proved Mono (not assumed). No
+isomorphism, image/fibre characterization, compact-open or adelic
+identification, healthy extension property, or integral canonical model is
+concluded; M1916 remains the numbered milestone cutoff. See
+[the carrier-bridge record](verification/carrier-bridge-20261110/STATUS_AND_SCOPE.md).
+
+Post-publication note: five accepted M1910–M1916 sources still carry their
+drafting-status ("UNCOMPILED"/"candidate") headers. Those headers are left
+unchanged so the files keep matching their recorded `accepted_sha256`; the
+status erratum is the authoritative record of their checked status.
+
 ## Reading the historical record
 
 Sections below preserve older scope statements as historical snapshots. In
@@ -69,7 +85,7 @@ describes the source and verification evidence.
 
 # Checked cutoff M1834: scope and remaining gaps
 
-This update continues the existing checked publication through M1686. It does not assert completion of Vasiu's theorem, universal purity, scheme representability, or p-divisibility.
+This update extends the checked publication from M1686 through M1834. It does not assert completion of Vasiu's theorem, universal purity, scheme representability, or p-divisibility.
 
 ## Input and verification scope
 
