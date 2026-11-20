@@ -261,3 +261,42 @@ Donor commit `6e837e75355538c7f80bab5b956861e86c4eacc2`.  Ported under
 - Vasiu bridge: `RequestProject/Crystalline/AbelianSchemeWeilExtension.lean`
   (`AbelianSchemeCore` over `Spec O`, topological fibre connectedness derived from
   `HasGeometricallyConnectedFibres`).  Axioms: `propext`, `Classical.choice`, `Quot.sound`.
+
+## Complex lattice uniformization statements (2026-11-20)
+
+Donor commit `6e837e75355538c7f80bab5b956861e86c4eacc2`.  Under
+`RequestProject/External/FLT/LatticeUniformization/Theorems`:
+
+- `PeriodPair.jLattice_surjective` and `PeriodPair.lattice_eq_of_g2_eq_of_g3_eq`: donor statements
+  only; the donor proof modules (1054 + 234 lines) are **not** copied because the repository
+  already proves both facts (`VasiuICM.LatticeJSurjectivity.jTau_surjective`,
+  `VasiuICM.PeriodLatticeRigidity.lattice_eq_of_invariants_eq`).
+- `PeriodPair.exists_variableChange_smul_weierstrassCurve_eq`: every elliptic curve over `ℂ` is a
+  variable change of a lattice curve (donor 17-line proof, verbatim).
+- Vasiu bridge: `RequestProject/Vasiu/ComplexEllipticPeriodModelSurjectivity.lean`
+  (`exists_hodgeDomain_variableChange_smul_model_eq`: every complex elliptic curve is a variable
+  change of a represented period model `model J`, the curve carrying the marked period bases).
+  Axioms: `propext`, `Classical.choice`, `Quot.sound`.
+
+## Weil pairing over an algebraically closed field (2026-11-20)
+
+Donor commit `6e837e75355538c7f80bab5b956861e86c4eacc2`.  Ported under
+`RequestProject/External/FLT/WeilPairing` (Definitions/P2M/Theorems layout; union closure of the
+three endpoints plus the Dedekind-domain theorem, 89 donor files):
+
+- `WeierstrassCurve.Affine.weilPairing0_linComb_linComb_eq_zpow_det` (`e(gS,gT) = e(S,T)^det g`),
+  `weilPairing0_galois` (Galois equivariance), `eq_zero_of_forall_weilPairing0_eq_one`
+  (nondegeneracy), for `n` invertible in the algebraically closed field `K`.
+- `WeierstrassCurve.Affine.CoordinateRing.isDedekindDomain` is also ported, so
+  `WeilPairing/Unconditional.lean` restates the three endpoints without the
+  `[IsDedekindDomain (W⁄K).CoordinateRing]` hypothesis and adds `SL₂` invariance.
+- Reused, not copied: the donor EDS engine and `card_torsion_of_isAlgClosed` from
+  `External/FLT/DivisionPolynomialTorsion` (via `WeilPairing/EDSCompat.lean` and a statement
+  adapter); `Def_Compat_Mathlib430` is not needed.
+- v4.33 -> v4.28 differences: `WeilPairing/Compat.lean` (`W⁄K` notation and
+  `Affine.baseChange`, `DecidableEq` for affine points, `HeightOneSpectrum.comap`,
+  `valuation_eq_one_iff_notMem`, `exists_primeCompl_mul_eq_of_integer`), implicit
+  `Point.some` arguments, `IsEquiv`/`mul_le_left`/`ClassGroup.mk`/CRT API renames, and a local
+  replacement of `ValuationSubring.eq_of_le_of_ne_top`; a few declarations need larger heartbeat
+  limits.  `LevelRelabelling.exists_mem_Gamma_relabel_eq_of_weilPairing0_eq` (184-file closure)
+  is not ported.  Axioms: `propext`, `Classical.choice`, `Quot.sound`.
