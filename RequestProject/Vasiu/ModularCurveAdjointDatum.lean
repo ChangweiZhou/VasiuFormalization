@@ -42,8 +42,8 @@ theorem adjointGroup_isCentralQuotient
   GL2Adjoint.adjointCentralQuotient
     GL2Adjoint.standardAdjointQuotientFppfTheorem
 
-/-- The reductivity clause required by the public good-Hodge-cover source
-data, derived from the actual `GL₂` root datum and central quotient via the
+/-- The (weak, root-generation) reductivity clause `IsReductive` required by
+the public good-Hodge-cover source data, derived from the actual `GL₂` root datum and central quotient via the
 exact SGA 3 central-quotient theorem. -/
 theorem adjointGroup_isReductive
     (R : GL2Adjoint.SGA3AdjointQuotientReductivity) :

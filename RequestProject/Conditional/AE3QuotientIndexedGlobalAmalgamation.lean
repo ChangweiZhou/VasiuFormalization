@@ -164,8 +164,10 @@ theorem descendedFibresConnected_of_componentFibres
               QuotientIndexedTwoChartDiagram.Side.right))
     exact connectedSpace_primeSpectrum_of_algEquiv hconn e
 
-/- In the current represented affine-group formalization, `IsReductive` is the
-split SGA3 datum (`IsSplitReductive`).  Thus the Va3 strictly-henselian
+/- In the current represented affine-group formalization, `IsReductive` is
+*by definition* `IsSplitReductive`, the weak weighted root-generation datum
+(not SGA 3 split reductivity: no smoothness, reductive geometric fibres or root
+datum; see `IsSplitReductiveSGA3`).  Thus the Va3 strictly-henselian
 component splitness step is an actual theorem from local reductivity, not an
 independent Prop-valued boundary. -/
 theorem componentGroupsSplit_of_actualLocalReductive
@@ -759,8 +761,9 @@ noncomputable def ofSga3Identification
 predicate is the actual represented one.
 
 Three of the five previous inputs are now discharged: component splitness is
-the actual local reductivity (`IsReductive` is split reductivity in this
-formalization), the componentwise closed-embedding identification is the proved
+the actual local reductivity (`IsReductive` is by definition the weak
+root-generation predicate `IsSplitReductive` in this formalization, not SGA 3
+reductivity), the componentwise closed-embedding identification is the proved
 global ambient effectivity, and the endpoint adapter is the identity.  What
 remains is exactly the two named Va3 §4.3.6 source inputs: connected component
 fibres and the SGA3 amalgam identification. -/

@@ -1065,6 +1065,9 @@ noncomputable def splitReductiveDatum :
       have h := hRoots lowerWeight (by simp [roots]) a ha
       simpa [rootEmbedding, lowerWeight_ne_upperWeight] using h
 
+/-- `GL₂ × 𝔾ₘ` is weakly (root-generation) reductive (`IsReductive`).  The
+strong statement over `ℤ_(p)` is `GL2TimesGmSGA3.isSplitReductiveSGA3`
+(`RequestProject/Vasiu/GL2TimesGmSplitReductiveSGA3.lean`). -/
 theorem isReductive : AffineGroupHopf.IsReductive P :=
   ⟨splitReductiveDatum⟩
 

@@ -1202,6 +1202,8 @@ noncomputable def splitReductiveDatum :
       have h := hRoots lowerWeight (by simp [roots]) a ha
       simpa [rootEmbedding, lowerWeight_ne_upperWeight] using h
 
+/-- `GL₂` is weakly (root-generation) reductive (`IsReductive`): it carries a
+weighted root-generation datum.  This is not SGA 3 reductivity. -/
 theorem isReductive :
     AffineGroupHopf.IsReductive
       (GeneralLinearCoordinate.affineGroup (Fin 2) R) :=

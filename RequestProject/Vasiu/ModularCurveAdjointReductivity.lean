@@ -17,7 +17,8 @@ namespace GL2Adjoint
 
 /-- SGA 3, Expose XXII, Corollaire 4.3.2, specialized to the actual
 represented central quotient `GL₂ -> PGL₂`: the central quotient of the
-reductive source is reductive. -/
+reductive source is reductive.  Both sides are stated with the weak
+(root-generation) predicate `IsReductive`, not SGA 3 reductivity. -/
 structure SGA3AdjointQuotientReductivity : Prop where
   of_centralQuotient :
     AffineGroupHopf.IsReductive gl2 ->
@@ -32,13 +33,14 @@ noncomputable def standardAdjointQuotientReductivity :
   of_centralQuotient := fun _ _ =>
     GL2AdjointSplitReductive.isReductive
 
-/-- The explicit split-root proof of reductivity for the represented rational
-adjoint group. -/
+/-- The explicit split-root proof of weak (root-generation) reductivity
+(`IsReductive`) for the represented rational adjoint group. -/
 theorem pgl2_isReductive_explicit :
     AffineGroupHopf.IsReductive pgl2 :=
   GL2AdjointSplitReductive.isReductive
 
-/-- The actual represented `PGL₂` is reductive.  This consumes the narrow
+/-- The actual represented `PGL₂` is weakly (root-generation) reductive
+(`IsReductive`, not SGA 3 reductivity).  This consumes the narrow
 SGA 3 source theorem only after the concrete `GL₂` reductivity proof and the
 constructed central quotient have been supplied. -/
 theorem pgl2_isReductive
