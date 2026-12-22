@@ -104,6 +104,7 @@ theorem a1Base_eq : a1Base R = Ideal.Quotient.mk (levelIdeal R) (a1Poly2 R) := b
 
 theorem a3Base_eq : a3Base R = Ideal.Quotient.mk (levelIdeal R) (a3Poly2 R) := by
   simp [a3Base, a3Poly2, bBase, cBase, bPolynomial, cPolynomial, map_ofNat]
+  all_goals ring
 
 theorem smoothFactorBase_eq :
     smoothFactorBase R = Ideal.Quotient.mk (levelIdeal R) (sfPoly2 R) := by

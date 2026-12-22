@@ -313,7 +313,7 @@ theorem tri_fibre (φ : Tri al w XR YR hY →+* F) {lam a1 a3 : B} (h3 : IsUnit 
       (φ (XN hY) / φ (algebraMap B _ lam) ^ 2) (φ (YN hY) / φ (algebraMap B _ lam) ^ 3) := by
     rw [ex, ey]; exact hP
   refine ⟨hPn, ?_⟩
-  rw [← e]
+  refine Eq.trans ?_ e
   congr 1
   exact some_eq_some' _ _ _ _ (by rw [ex]; rfl) (by rw [ey]; rfl)
 
