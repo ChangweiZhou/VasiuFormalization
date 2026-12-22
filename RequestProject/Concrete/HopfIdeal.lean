@@ -380,7 +380,7 @@ noncomputable def kerOfSurjective {B : Type w} [CommRing B] [HopfAlgebra k B]
           TensorProduct.map e.symm.toLinearMap e.symm.toLinearMap
               (TensorProduct.map e.toLinearMap e.toLinearMap z) = z := by
         induction z using TensorProduct.induction_on with
-        | zero => simp
+        | zero => rw [map_zero, map_zero]
         | tmul a b => simp
         | add a b ha hb =>
           simp only [map_add]
@@ -978,7 +978,9 @@ noncomputable def botQuotientBialgEquiv :
     ⟨by
       intro a b hab
       have h : (⊥ : HopfIdeal k A).mkAlgHom (a - b) = 0 := by
-        simpa [map_sub, sub_eq_zero] using! congrArg (fun x => x - (⊥ : HopfIdeal k A).mkAlgHom b) hab
+        first
+          | (rw [map_sub, sub_eq_zero]; exact hab)
+          | simpa [map_sub, sub_eq_zero] using! congrArg (fun x => x - (⊥ : HopfIdeal k A).mkAlgHom b) hab
       have := Ideal.Quotient.eq_zero_iff_mem.mp h
       rw [bot_toIdeal, Ideal.mem_bot, sub_eq_zero] at this
       exact this,

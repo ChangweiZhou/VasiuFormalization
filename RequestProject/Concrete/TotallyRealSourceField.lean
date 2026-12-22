@@ -91,7 +91,6 @@ theorem ringOfIntegers_ramificationIdx_eq_one_of_discr_not_dvd
     (P : Ideal (NumberField.RingOfIntegers F)) [P.IsPrime]
     (hP : P.LiesOver (Ideal.span ({(p : ℤ)} : Set ℤ))) :
     Ideal.ramificationIdx
-        (algebraMap ℤ (NumberField.RingOfIntegers F))
         (Ideal.span ({(p : ℤ)} : Set ℤ)) P = 1 := by
   letI : Algebra.IsUnramifiedAt ℤ P :=
     ringOfIntegers_isUnramifiedAt_of_discr_not_dvd h P hP

@@ -92,7 +92,7 @@ theorem limitModel_nonempty [∀ i : T.Index, Nonempty (T.obj i)] :
 theorem limitModel_nonempty_of_surjective
     (htrans : ∀ {i j : T.Index} (h : i ≤ j), Function.Surjective (T.transition h))
     (i : T.Index) [Nonempty (T.obj i)] : Nonempty T.limitModel := by
-  obtain ⟨x⟩ := inferInstanceAs (Nonempty (T.obj i))
+  obtain ⟨x⟩ : Nonempty (T.obj i) := inferInstance
   obtain ⟨y, _⟩ := T.proj_surjective htrans i x
   exact ⟨y⟩
 
