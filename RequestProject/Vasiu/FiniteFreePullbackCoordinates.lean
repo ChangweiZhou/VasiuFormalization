@@ -42,8 +42,8 @@ theorem pullback_freeCoordinate {X Y : Scheme.{u}} (f : X ⟶ Y)
     SheafOfModules.ιFree (R := X.ringCatSheaf) j ≫
       ((freePullbackIso f ι).inv ≫ ((Scheme.Modules.pullback f).map (freeCoordinate Y i) ≫ (pullbackUnitIso f).hom))
   simp only [freePullbackIso] 
-  simp only [Category.assoc, Iso.inv_hom_id_assoc,
-    Iso.symm_inv, SheafOfModules.ιFree_mapFreeIso_hom_assoc, Iso.symm_hom, ιFree_freeCoordinate]
+  simp only [Category.assoc, Iso.inv_hom_id_assoc, ιFree_freeCoordinate]
+  simp only [Iso.symm_inv, SheafOfModules.ιFree_mapFreeIso_hom_assoc, Iso.symm_hom]
   rw [← Functor.map_comp_assoc, ιFree_freeCoordinate]
   by_cases hij : j = i
   · rw [if_pos hij, if_pos hij, (Scheme.Modules.pullback f).map_id, Category.id_comp, Iso.inv_hom_id]

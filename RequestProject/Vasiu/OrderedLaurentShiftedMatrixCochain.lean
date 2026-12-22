@@ -54,18 +54,12 @@ theorem orderedLaurentShiftedMatrixTerm_differential (m : ℕ) :
 def orderedLaurentShiftedMatrixCochainMap :
     orderedLaurentShiftedCochainComplex R N d n ⟶
       orderedLaurentShiftedCochainComplex R N e n :=
+  -- Mathlib v4.31: `CochainComplex.ofHom` takes the two complexes themselves.
   CochainComplex.ofHom
-    (fun q => ModuleCat.of R (OrderedLaurentShiftedTerm R N d n (q+1)))
-    (fun q => ModuleCat.ofHom (orderedLaurentShiftedDifferential R N d n (q+1)))
-    (by intro q; apply ModuleCat.hom_ext; apply LinearMap.ext; intro s
-        exact orderedLaurentShiftedDifferential_sq R N d n (q+1) s)
-    (fun q => ModuleCat.of R (OrderedLaurentShiftedTerm R N e n (q+1)))
-    (fun q => ModuleCat.ofHom (orderedLaurentShiftedDifferential R N e n (q+1)))
-    (by intro q; apply ModuleCat.hom_ext; apply LinearMap.ext; intro s
-        exact orderedLaurentShiftedDifferential_sq R N e n (q+1) s)
     (fun q => ModuleCat.ofHom (orderedLaurentShiftedMatrixTerm R N d e f hf n (q+1)))
     (by
       intro q
+      simp only [orderedLaurentShiftedCochainComplex, CochainComplex.of_d]
       apply ModuleCat.hom_ext
       exact orderedLaurentShiftedMatrixTerm_differential R N d e f hf n (q+1))
 

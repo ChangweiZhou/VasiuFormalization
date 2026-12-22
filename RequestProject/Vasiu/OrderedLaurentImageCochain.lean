@@ -54,33 +54,18 @@ def orderedLaurentImageCochainInclusion :
     orderedLaurentImageCochainComplex R N d e f hf n ⟶
       orderedLaurentShiftedCochainComplex R N e n :=
   CochainComplex.ofHom
-    (fun q => ModuleCat.of R (OrderedLaurentImageTerm R N d e f hf n (q+1)))
-    (fun q => ModuleCat.ofHom (orderedLaurentImageDifferential R N d e f hf n (q+1)))
-    (by intro q; apply ModuleCat.hom_ext; apply LinearMap.ext; intro s
-        exact orderedLaurentImageDifferential_sq R N d e f hf n (q+1) s)
-    (fun q => ModuleCat.of R (OrderedLaurentShiftedTerm R N e n (q+1)))
-    (fun q => ModuleCat.ofHom (orderedLaurentShiftedDifferential R N e n (q+1)))
-    (by intro q; apply ModuleCat.hom_ext; apply LinearMap.ext; intro s
-        exact orderedLaurentShiftedDifferential_sq R N e n (q+1) s)
     (fun q => ModuleCat.ofHom (OrderedLaurentImageTerm R N d e f hf n (q+1)).subtype)
-    (by intro q; apply ModuleCat.hom_ext; rfl)
+    (by intro q; simp only [orderedLaurentImageCochainComplex, orderedLaurentShiftedCochainComplex, CochainComplex.of_d]; apply ModuleCat.hom_ext; rfl)
 
 def orderedLaurentImageCochainProjection :
     orderedLaurentShiftedCochainComplex R N d n ⟶
       orderedLaurentImageCochainComplex R N d e f hf n :=
   CochainComplex.ofHom
-    (fun q => ModuleCat.of R (OrderedLaurentShiftedTerm R N d n (q+1)))
-    (fun q => ModuleCat.ofHom (orderedLaurentShiftedDifferential R N d n (q+1)))
-    (by intro q; apply ModuleCat.hom_ext; apply LinearMap.ext; intro s
-        exact orderedLaurentShiftedDifferential_sq R N d n (q+1) s)
-    (fun q => ModuleCat.of R (OrderedLaurentImageTerm R N d e f hf n (q+1)))
-    (fun q => ModuleCat.ofHom (orderedLaurentImageDifferential R N d e f hf n (q+1)))
-    (by intro q; apply ModuleCat.hom_ext; apply LinearMap.ext; intro s
-        exact orderedLaurentImageDifferential_sq R N d e f hf n (q+1) s)
     (fun q => ModuleCat.ofHom
       (orderedLaurentShiftedMatrixTerm R N d e f hf n (q+1)).rangeRestrict)
     (by
       intro q
+      simp only [orderedLaurentShiftedCochainComplex, orderedLaurentImageCochainComplex, CochainComplex.of_d]
       apply ModuleCat.hom_ext
       apply LinearMap.ext
       intro s

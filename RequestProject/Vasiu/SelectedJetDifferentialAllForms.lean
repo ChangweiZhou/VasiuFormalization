@@ -59,6 +59,7 @@ theorem polynomialCoefficient_differentialTrace_selectedJet_allForms
       jetReduction K N (α c) * jetDerivative K N (α d)
     rw [smul_smul]
     convert h using 1
+    all_goals try rfl
   intro ω
   exact additive_kaehler_eq_of_smul_D D f hgen ω
 

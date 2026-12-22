@@ -52,7 +52,8 @@ def orderedLaurentCanonicalTopIndex (N : ℕ) : OrderedLaurentIndex N N :=
 
 theorem orderedLaurentTopGeneratorToQuotient_injective :
     Function.Injective (orderedLaurentTopGeneratorToQuotient R m n) := by
-  apply (injective_iff_map_eq_zero (orderedLaurentTopGeneratorToQuotient R m n)).mpr
+  apply (injective_iff_map_eq_zero
+    (orderedLaurentTopGeneratorToQuotient R m n).toAddMonoidHom).mpr
   intro a ha
   have hr : orderedLaurentTopGenerator R m n a ∈
       LinearMap.range (orderedLaurentWeightDifferential R (m+1) m n) :=

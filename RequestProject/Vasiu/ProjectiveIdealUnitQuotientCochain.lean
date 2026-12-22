@@ -17,17 +17,8 @@ def projectiveIdealUnitQuotientCochainProjection :
     orderedLaurentShiftedCochainComplex R N (fun _ : Unit => 0) 0 ⟶
       projectiveIdealQuotientCechComplex N R I :=
   CochainComplex.ofHom
-    (fun q => ModuleCat.of R (OrderedLaurentShiftedTerm R N (fun _ : Unit => 0) 0 (q+1)))
-    (fun q => ModuleCat.ofHom (orderedLaurentShiftedDifferential R N (fun _ : Unit => 0) 0 (q+1)))
-    (by intro q; apply ModuleCat.hom_ext; apply LinearMap.ext; intro s
-        exact orderedLaurentShiftedDifferential_sq R N (fun _ : Unit => 0) 0 (q+1) s)
-    (fun q => ModuleCat.of R (ProjectiveIdealQuotientCechTerm N R I q))
-    (fun q => ModuleCat.ofHom (projectiveIdealQuotientCechDifferentialLinear N R I q))
-    (by intro q; apply ModuleCat.hom_ext; apply LinearMap.ext; intro s
-        exact (projectiveIdealQuotientCechDifferentialLinear_sq N R I q s).trans
-          (LinearMap.map_zero (projectiveIdealOrderedQuotientMap N R I (q+2))))
     (fun q => ModuleCat.ofHom (projectiveIdealUnitQuotientTerm N R I q))
-    (by intro q; apply ModuleCat.hom_ext; apply LinearMap.ext; intro s
+    (by intro q; simp only [orderedLaurentShiftedCochainComplex, projectiveIdealQuotientCechComplex, CochainComplex.of_d]; apply ModuleCat.hom_ext; apply LinearMap.ext; intro s
         exact (projectiveIdealUnitQuotientTerm_differential N R I q s).symm)
 
 end VasiuICM

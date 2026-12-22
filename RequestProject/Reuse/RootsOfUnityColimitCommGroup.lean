@@ -110,12 +110,12 @@ def rootsUnityPrimePowerDiagramGrpObj (p : ℕ) [NeZero p] :
     apply NatTrans.ext
     funext r
     simp only [NatTrans.comp_app, rootsUnity_diagram_lift_app, NatTrans.id_app]
-    convert GrpObj.left_inv (rootsUnityCommGroupSheaf R (p ^ r)).X using 1
+    convert GrpObj.left_inv (rootsUnityCommGroupSheaf R (p ^ r)).X using 1 <;> rfl
   right_inv := by
     apply NatTrans.ext
     funext r
     simp only [NatTrans.comp_app, rootsUnity_diagram_lift_app, NatTrans.id_app]
-    convert GrpObj.right_inv (rootsUnityCommGroupSheaf R (p ^ r)).X using 1
+    convert GrpObj.right_inv (rootsUnityCommGroupSheaf R (p ^ r)).X using 1 <;> rfl
 
 /-- Commutativity is inherited componentwise from the fixed original stage groups. -/
 theorem rootsUnityPrimePowerDiagram_comm (p : ℕ) [NeZero p] :

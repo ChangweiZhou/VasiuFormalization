@@ -67,18 +67,11 @@ def orderedLaurentShiftedKernelCochainSurjection :
     orderedLaurentShiftedCochainComplex R N d n ⟶
       orderedLaurentShiftedKernelCochainComplex R N e a g hg n :=
   CochainComplex.ofHom
-    (fun q => ModuleCat.of R (OrderedLaurentShiftedTerm R N d n (q+1)))
-    (fun q => ModuleCat.ofHom (orderedLaurentShiftedDifferential R N d n (q+1)))
-    (by intro q; apply ModuleCat.hom_ext; apply LinearMap.ext; intro s
-        exact orderedLaurentShiftedDifferential_sq R N d n (q+1) s)
-    (fun q => ModuleCat.of R (OrderedLaurentShiftedKernelTerm R N e a g hg n (q+1)))
-    (fun q => ModuleCat.ofHom (orderedLaurentShiftedKernelDifferential R N e a g hg n (q+1)))
-    (by intro q; apply ModuleCat.hom_ext; apply LinearMap.ext; intro s
-        exact orderedLaurentShiftedKernelDifferential_sq R N e a g hg n (q+1) s)
     (fun q => ModuleCat.ofHom
       (orderedLaurentShiftedKernelSurjectionTerm R N d e a f g hf hg hex n (q+1)))
     (by
       intro q
+      simp only [orderedLaurentShiftedCochainComplex, orderedLaurentShiftedKernelCochainComplex, CochainComplex.of_d]
       apply ModuleCat.hom_ext
       apply LinearMap.ext
       intro x

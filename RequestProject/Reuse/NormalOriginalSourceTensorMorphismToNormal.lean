@@ -1,6 +1,9 @@
 import RequestProject.Reuse.NormalOriginalSourceTensorInverseOperatorReadbacks
 import RequestProject.Reuse.NormalCoordinateMorphismSquares
 
+-- Mathlib v4.31: elaborating these tensor coordinates needs a deeper recursion limit.
+set_option maxRecDepth 4000
+
 noncomputable section
 namespace VasiuICM
 universe uA uB uL uT uL2 uT2 uP uP2

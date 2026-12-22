@@ -30,13 +30,12 @@ theorem atPrimeNativeTensorCubeComparison_toGlobal :
     · change _ = (((pairOpen (CommRingCat.of ((Γ(D,⊤) ⊗[Localization.AtPrime q] Γ(D,⊤)) ⊗[Localization.AtPrime q] Γ(D,⊤))) (algebraMap _ _ x) (algebraMap _ _ y)).ι ≫ (tensorCubeSpecIso (Localization.AtPrime q) Γ(D,⊤)).inv) ≫ pullback.fst (pullback.fst sb sb ≫ sb) sb) ≫ pullback.snd sb sb
       simp only [Category.assoc]
       rw [tensorCubeSpecIso_inv_fst_assoc (Localization.AtPrime q) Γ(D,⊤)]
-      have hSimpa := 
+      have hSimpa := atPrimeNativeTensorCubeComparison_second R q x y g
       simp only [sb, atPrimeNativeCubeToGlobal, operationTripleMap, pullback.map,
         Category.assoc, pullback.lift_fst, pullback.lift_snd,
         pullback.lift_fst_assoc, pullback.lift_snd_assoc,
         pullbackSpecIso_inv_snd (Localization.AtPrime q) Γ(D,⊤) Γ(D,⊤)] at hSimpa ⊢
       exact hSimpa
-        (atPrimeNativeTensorCubeComparison_second R q x y g)
   · change _ = ((pairOpen (CommRingCat.of ((Γ(D,⊤) ⊗[Localization.AtPrime q] Γ(D,⊤)) ⊗[Localization.AtPrime q] Γ(D,⊤))) (algebraMap _ _ x) (algebraMap _ _ y)).ι ≫ (tensorCubeSpecIso (Localization.AtPrime q) Γ(D,⊤)).inv) ≫ pullback.snd (pullback.fst sb sb ≫ sb) sb
     simp only [Category.assoc]
     rw [tensorCubeSpecIso_inv_snd (Localization.AtPrime q) Γ(D,⊤)]

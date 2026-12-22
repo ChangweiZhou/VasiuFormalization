@@ -53,6 +53,7 @@ theorem affineAutInvariantQuotientGraphs_isIso
     apply Sigma.hom_ext
     intro g
     simp [M,s,Category.assoc]
+    erw [Sigma.ι_desc]
   have hh : Sigma.desc (affineAutInvariantQuotientGraph p ρ) =
       inv M ≫ Sigma.desc s ≫ inv F := by
     have ht := congrArg (fun f => inv M ≫ f ≫ inv F) he
