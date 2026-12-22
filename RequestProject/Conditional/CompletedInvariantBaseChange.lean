@@ -3,7 +3,7 @@ import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Cases
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.LinearCombination
-import Mathlib.Algebra.AddTorsor.Defs
+import Mathlib.Algebra.Torsor.Defs
 import Mathlib.RingTheory.Invariant.Defs
 import RequestProject.Conditional.CompletedBaseChange
 

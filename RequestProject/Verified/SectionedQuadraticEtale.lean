@@ -4,7 +4,7 @@ import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Cases
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.LinearCombination'
+import Mathlib.Tactic.LinearCombinationPrime
 import RequestProject.Verified.SectionedQuadraticNormalization
 import RequestProject.Verified.KummerEtale
 
