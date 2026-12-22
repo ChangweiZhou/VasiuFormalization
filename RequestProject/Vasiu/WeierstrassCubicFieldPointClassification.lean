@@ -142,7 +142,7 @@ theorem affinePointToSection_surjective [W.IsElliptic] :
   · exact ⟨0, Subtype.ext h.symm⟩
   · have hn := W.toAffine.equation_iff_nonsingular.mp
       (affineCoordinateAlgHom_equation W f)
-    refine ⟨.some hn, Subtype.ext ?_⟩
+    refine ⟨.some _ _ hn, Subtype.ext ?_⟩
     change affineAlgSection W (affineEquationAlgHom W hn.1) = s.1
     rw [show affineEquationAlgHom W hn.1 = f from affineEquationAlgHom_coordinates W f]
     exact hf

@@ -118,9 +118,9 @@ theorem Q0_nonsingular : p.curve.toAffine.Nonsingular p.c p.yQ0 := by
   linear_combination (-p.c ^ 3 * (3 : F)⁻¹) * p.hw + (-p.c ^ 2 * (-p.c + (3 : F)⁻¹ * p.w - (3 : F)⁻¹)) * (mul_inv_cancel₀ p.h3)
 
 /-- The first level-three point `T = (0, 0)`. -/
-def T : p.curve.toAffine.Point := .some p.T_nonsingular
+def T : p.curve.toAffine.Point := .some _ _ p.T_nonsingular
 /-- The second level-three point `Q₀ = (c, (1 - ω)c/3)`. -/
-def Q0 : p.curve.toAffine.Point := .some p.Q0_nonsingular
+def Q0 : p.curve.toAffine.Point := .some _ _ p.Q0_nonsingular
 
 theorem some_eq_some {x₁ y₁ x₂ y₂ : F} (h₁ : p.curve.toAffine.Nonsingular x₁ y₁)
     (h₂ : p.curve.toAffine.Nonsingular x₂ y₂) (hx : x₁ = x₂) (hy : y₁ = y₂) :
@@ -372,7 +372,7 @@ theorem Q0_scaled : p.curve.toAffine.Nonsingular (zXq0.eval p.w p.c / p.lam ^ 2)
     mul_div_cancel_left₀ _ (pow_ne_zero _ hl)]
   exact p.Q0_nonsingular
 
-theorem T_eq_scaled : p.T = Point.some _ _ p.T_scaled := p.some_eq_some _ _ (by simp) (by simp)
+theorem T_eq_scaled : p.T = Point.some _ _ p.T_scaled := p.some_eq_some _ _ (by try simp) (by try simp)
 
 theorem Q0_eq_scaled : p.Q0 = Point.some _ _ p.Q0_scaled := by
   have hl := p.lam_ne_zero
@@ -411,7 +411,7 @@ theorem nonsingular : p.curve.toAffine.Nonsingular (r.X / p.lam ^ 2) (r.Y / p.la
   linear_combination h
 
 /-- **The level-nine point** with coordinates `(X/λ², Y/λ³)`. -/
-def point : p.curve.toAffine.Point := .some r.nonsingular
+def point : p.curve.toAffine.Point := .some _ _ r.nonsingular
 
 /-- Replacing `u` by `ωu`. -/
 def mulU : p.PRoots :=
@@ -537,7 +537,7 @@ theorem nonsingular : p.curve.toAffine.Nonsingular (r.X / p.lam ^ 2) (r.Y / p.la
   linear_combination h
 
 /-- **The level-nine point** with coordinates `(X/λ², Y/λ³)`. -/
-def point : p.curve.toAffine.Point := .some r.nonsingular
+def point : p.curve.toAffine.Point := .some _ _ r.nonsingular
 
 /-- Replacing `u` by `ωu`. -/
 def mulU : p.QRoots :=

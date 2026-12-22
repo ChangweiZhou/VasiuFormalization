@@ -40,7 +40,7 @@ variable {K A B : Type u} [CommRing K] [CommRing A] [CommRing B]
     (hb : e.comp b = RingHom.id K) (hx : e x = X) (hy : e y = Y) :
     Spec.map (CommRingCat.ofHom e) ≫
       (Spec.map (CommRingCat.ofHom (negationAffineLift W b x y h)) ≫ affineChartInclusion W) =
-        (affinePointToSection W (.some H)).val := by
+        (affinePointToSection W (.some _ _ H)).val := by
   rw [← Category.assoc,← Spec.map_comp,← CommRingCat.ofHom_comp]
   rw [coordinateLift_comp_readback W b (RingHom.id K) e x y X Y h
     (by simpa using! H.1) hb hx hy]

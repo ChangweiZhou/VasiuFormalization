@@ -66,7 +66,7 @@ def affinePointToSection : W.toAffine.Point → SchemeHomOver
     (affinePointToSection W 0).1 = yOriginSection W := rfl
 
 @[simp] theorem affinePointToSection_some {x y : A} (h : W.toAffine.Nonsingular x y) :
-    (affinePointToSection W (.some h)).1 = affineAlgSection W (affineEquationAlgHom W h.1) := rfl
+    (affinePointToSection W (.some _ _ h)).1 = affineAlgSection W (affineEquationAlgHom W h.1) := rfl
 
 /-- This comparison preserves distinct points on the original scheme carrier. -/
 theorem affinePointToSection_injective [Nontrivial A] :

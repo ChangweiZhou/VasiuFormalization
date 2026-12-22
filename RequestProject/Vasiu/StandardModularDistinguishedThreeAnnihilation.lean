@@ -107,12 +107,12 @@ def secondDistinguishedSection : SchemeHomOver
 /-- Compatibility with the existing point-to-section map whenever a point is given. -/
 theorem affinePointToSection_firstDistinguished
     (h : (universalCurve R).toAffine.Nonsingular 0 0) :
-    affinePointToSection (universalCurve R) (.some h) = firstDistinguishedSection R := rfl
+    affinePointToSection (universalCurve R) (.some _ _ h) = firstDistinguishedSection R := rfl
 
 theorem affinePointToSection_secondDistinguished
     (h : (universalCurve R).toAffine.Nonsingular
       (universalCoordinateMarking R).xQ (universalCoordinateMarking R).yQ) :
-    affinePointToSection (universalCurve R) (.some h) = secondDistinguishedSection R := rfl
+    affinePointToSection (universalCurve R) (.some _ _ h) = secondDistinguishedSection R := rfl
 
 /-- `[3]P = O` globally on the original group scheme, including nonreduced bases. -/
 @[reassoc] theorem firstDistinguishedSection_three :

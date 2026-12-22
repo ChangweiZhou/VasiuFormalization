@@ -58,7 +58,7 @@ theorem traceRegularOpenCoordinateMap_at_point
     (a : A →+* K) {x y : K} (h : W.toAffine.Nonsingular x y)
     (hpoint : Spec.map (CommRingCat.ofHom a) ≫ j ≫
       (affinePointTranslationIso W P).hom =
-        (affinePointToSection W (.some h)).val) :
+        (affinePointToSection W (.some _ _ h)).val) :
     a (traceRegularOpenCoordinateMap W j P hregular (affineX W)) = x ∧
     a (traceRegularOpenCoordinateMap W j P hregular (affineY W)) = y := by
   have he : a.comp (traceRegularOpenCoordinateMap W j P hregular) =

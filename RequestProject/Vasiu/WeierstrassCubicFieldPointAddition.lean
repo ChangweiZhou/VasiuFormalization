@@ -25,7 +25,7 @@ private theorem affineEquationSection_add_secant {x₁ x₂ y₁ y₂ : F}
     (hx : x₁ ≠ x₂) :
     affineAlgSectionPair W (affineEquationAlgHom W h₁.1) (affineEquationAlgHom W h₂.1) ≫
       projectiveAddition W =
-      (affinePointToSection W (.some h₁ + .some h₂)).1 := by
+      (affinePointToSection W (.some _ _ h₁ + .some _ _ h₂)).1 := by
   rw [WeierstrassCurve.Affine.Point.add_of_X_ne hx, affinePointToSection_some]
   apply affineAlgSection_add_secant
   · simpa only [affineEquationAlgHom_X] using! (sub_ne_zero.mpr hx).isUnit
@@ -44,7 +44,7 @@ private theorem affineEquationSection_double {x y : F}
     (h : W.toAffine.Nonsingular x y) (hy : y ≠ W.toAffine.negY x y) :
     affineAlgSectionPair W (affineEquationAlgHom W h.1) (affineEquationAlgHom W h.1) ≫
       projectiveAddition W =
-      (affinePointToSection W (.some h + .some h)).1 := by
+      (affinePointToSection W (.some _ _ h + .some _ _ h)).1 := by
   have hd : 2 * y + W.a₁ * x + W.a₃ ≠ 0 := by
     intro hd
     apply hy
@@ -98,8 +98,8 @@ theorem affinePointToSection_add (P Q : W.toAffine.Point) :
     cases Q with
     | zero =>
       change (projectiveCommGroupScheme W).toAnthropicRelativeGroupLaw.mul (𝟙 _)
-        (affinePointToSection W (.some h₁)) (affinePointToSection W (0 : W.toAffine.Point)) =
-          affinePointToSection W (.some h₁ + 0)
+        (affinePointToSection W (.some _ _ h₁)) (affinePointToSection W (0 : W.toAffine.Point)) =
+          affinePointToSection W (.some _ _ h₁ + 0)
       rw [add_zero, affinePointToSection_zero_eq W, RelativeGroupLaw.mul_one]
     | @some x₂ y₂ h₂ =>
       apply Subtype.ext
