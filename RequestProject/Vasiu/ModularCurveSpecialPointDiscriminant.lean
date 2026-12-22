@@ -1,3 +1,4 @@
+import Mathlib.Algebra.Polynomial.SpecificDegree
 import RequestProject.Vasiu.ModularCurveSpecialPoints
 import RequestProject.Vasiu.StandardModularHodgePeriod
 
