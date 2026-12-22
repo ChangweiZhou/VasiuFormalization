@@ -61,7 +61,7 @@ theorem dense_meets_irreducibleComponent {Y : Type*} [TopologicalSpace Y]
     rw [hoth, Set.sUnion_eq_biUnion]
     exact hfin.diff.isClosed_biUnion fun W hW ↦ isClosed_of_mem_irreducibleComponents W hW.1
   have hOsub : othersᶜ ⊆ C := by
-    have hcl := closure_sUnion_irreducibleComponents_diff_singleton hfin C hC
+    have hcl := closure_sUnion_irreducibleComponents_sdiff_singleton hfin C hC
     calc othersᶜ ⊆ closure othersᶜ := subset_closure
       _ = C := hcl
   have hCnotsub : ¬ C ⊆ others := by

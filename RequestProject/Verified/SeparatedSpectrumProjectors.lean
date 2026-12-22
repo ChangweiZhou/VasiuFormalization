@@ -464,7 +464,7 @@ noncomputable def separatedSpectrum_decomposition
     rw [← Finset.sum_apply]
     have h := separatedSpectrum_sum_projectors H weights pairwiseUnit annihilates
     convert congrArg (· m) h using 1
-    simp
+    all_goals first | rfl | exact (show (1 : Module.End R M) m = m from rfl).symm | simp
 
 /-- **The Cartan operator acts by its weight on each integral spectral
 submodule in Proposition `prop:lie-recovery`, §3.2.** -/

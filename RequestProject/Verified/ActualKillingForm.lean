@@ -1,3 +1,4 @@
+import Mathlib.Algebra.Lie.OfAssociative
 import Mathlib.Algebra.Lie.TraceForm
 
 /-!
@@ -44,8 +45,8 @@ theorem actualKillingForm_ad_invariant (x y z : L) :
   exact neg_add_cancel _
 
 /-- **Adjoint representation underlying the actual Killing form in §3.2.** -/
-noncomputable def lieSubalgebraAdjointRepresentation :
-    L →ₗ⁅k⁆ Module.End k L := LieAlgebra.ad k L
+noncomputable def lieSubalgebraAdjointRepresentation :=
+  LieAlgebra.ad k L
 
 /-- **Application formula for the adjoint representation in §3.2.** -/
 @[simp] theorem lieSubalgebraAdjointRepresentation_apply (x y : L) :
