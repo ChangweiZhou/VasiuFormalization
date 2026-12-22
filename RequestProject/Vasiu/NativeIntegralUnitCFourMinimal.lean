@@ -13,7 +13,7 @@ theorem nativeIntegral_unit_cFour_isMinimal (W : WeierstrassCurve R)
   let v := valuation K p
   letI : WeierstrassCurve.IsIntegral R (W.baseChange K) := ⟨⟨W, rfl⟩⟩
   have hvc : v (W.baseChange K).c₄ = 1 := by
-    rw [WeierstrassCurve.map_c₄]
+    rw [WeierstrassCurve.baseChange, WeierstrassCurve.map_c₄]
     change valuation K p (algebraMap R K W.c₄) = 1
     rw [valuation_of_algebraMap, intValuation_eq_one_iff]
     intro hm
@@ -23,7 +23,7 @@ theorem nativeIntegral_unit_cFour_isMinimal (W : WeierstrassCurve R)
       v (C • W.baseChange K).Δ ≤ v (W.baseChange K).Δ := by
     obtain ⟨V, hV⟩ := hC.integral
     have hle : v (C • W.baseChange K).c₄ ≤ 1 := by
-      rw [hV, WeierstrassCurve.map_c₄]
+      rw [hV, WeierstrassCurve.baseChange, WeierstrassCurve.map_c₄]
       exact valuation_le_one p V.c₄
     have hp : ((v (C.u : K))⁻¹) ^ 4 ≤ 1 := by
       simpa only [WeierstrassCurve.variableChange_c₄, map_mul, map_pow,

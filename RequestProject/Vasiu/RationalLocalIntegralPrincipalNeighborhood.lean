@@ -9,6 +9,9 @@ open Filter IsDedekindDomain
 open scoped Topology
 namespace VasiuICM
 
+-- Mathlib v4.31: adic completion ring instance search is slower
+set_option synthInstance.maxHeartbeats 400000 in
+set_option maxHeartbeats 1000000 in
 theorem rationalLocalIntegral_exists_power_mul_subset
     (v : HeightOneSpectrum ℤ) (U : Set (v.adicCompletionIntegers ℚ))
     (hU : U ∈ 𝓝 (0 : v.adicCompletionIntegers ℚ)) :

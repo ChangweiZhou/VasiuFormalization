@@ -30,7 +30,7 @@ theorem invariant_torsorMap_surjective_of_ground_comaximal
     Function.Surjective (torsorMap (invariantSubalgebra O A Γ) A Γ) := by
   have hs := VasiuICM.ringMaps_pi_surjective_of_comaximal_kernels
     (groundActionComponent O A Γ) (groundActionComponent_surjective O A Γ) hcop
-  let q := Algebra.TensorProduct.mapOfCompatibleSMul (invariantSubalgebra O A Γ) O A A
+  let q := Algebra.TensorProduct.mapOfCompatibleSMul (invariantSubalgebra O A Γ) O O A A
   have hq (z : A ⊗[O] A) :
       torsorMap (invariantSubalgebra O A Γ) A Γ (q z) = torsorMap O A Γ z := by
     induction z with

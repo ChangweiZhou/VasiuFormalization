@@ -68,10 +68,10 @@ def localLinearHomAbPresheaf : X.Opensᵒᵖ ⥤ AddCommGrpCat.{u} where
       map_add' := by intro f g; apply Subtype.ext; rfl }
   map_id U := by
     ext f
-    exact congrFun ((localLinearHomPresheaf M N).map_id U) f
+    exact ConcreteCategory.congr_hom ((localLinearHomPresheaf M N).map_id U) f
   map_comp i j := by
     ext f
-    exact congrFun ((localLinearHomPresheaf M N).map_comp i j) f
+    exact ConcreteCategory.congr_hom ((localLinearHomPresheaf M N).map_comp i j) f
 
 @[simp]
 theorem localLinearHomAbPresheaf_forget :

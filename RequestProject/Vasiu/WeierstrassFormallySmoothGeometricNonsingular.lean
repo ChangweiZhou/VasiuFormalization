@@ -32,9 +32,11 @@ theorem weierstrass_formallySmooth_no_geometric_singular_point
   let WB := (W.map (algebraMap R B)).toAffine
   let WQ := (W.map (algebraMap R Q)).toAffine
   have hmapB : (W.map (algebraMap R K)).map (algebraMap K B) = W.map (algebraMap R B) := by
-    rw [WeierstrassCurve.map_map,← IsScalarTower.algebraMap_eq R K B]
+    show W.map ((algebraMap K B).comp (algebraMap R K)) = _
+    rw [← IsScalarTower.algebraMap_eq R K B]
   have hmapQ : (W.map (algebraMap R K)).map (algebraMap K Q) = W.map (algebraMap R Q) := by
-    rw [WeierstrassCurve.map_map,← IsScalarTower.algebraMap_eq R K Q]
+    show W.map ((algebraMap K Q).comp (algebraMap R K)) = _
+    rw [← IsScalarTower.algebraMap_eq R K Q]
   have hFQ : WQ.polynomial.evalEval rQ sQ = 0 := by
     dsimp only [WQ,rQ,sQ]
     rw [← hmapQ,WeierstrassCurve.Affine.map_polynomial,Polynomial.map_mapRingHom_evalEval,hF,map_zero]

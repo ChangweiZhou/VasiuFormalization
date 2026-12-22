@@ -62,7 +62,7 @@ theorem specModule_basicRestriction_isLocalizedModule
   constructor
   · rintro ⟨_, n, rfl⟩
     rw [map_pow]
-    exact (tilde.isUnit_algebraMap_end_basicOpen M r).pow n
+    exact (M.isUnit_algebraMap_end_of_le_basicOpen r le_rfl).pow n
   · intro x
     change Γ(M, PrimeSpectrum.basicOpen r) at x
     obtain ⟨n, y, hy⟩ := hnum x
