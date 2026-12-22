@@ -68,7 +68,7 @@ lemma pointSlope_valid (h2 : (2 : k) ≠ 0) {x y : k}
 
 def pointSlope (h2 : (2 : k) ≠ 0) : (node r).toAffine.Point → Option (Slope r)
   | .zero => none
-  | .some (x := x) (y := y) h => some ⟨y / x, pointSlope_valid r h2 h⟩
+  | .some x y h => some ⟨y / x, pointSlope_valid r h2 h⟩
 
 def slopeToPoint (h2 : (2 : k) ≠ 0) : Option (Slope r) → (node r).toAffine.Point
   | none => 0

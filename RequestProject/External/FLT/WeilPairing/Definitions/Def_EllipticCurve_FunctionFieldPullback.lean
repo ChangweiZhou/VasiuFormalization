@@ -149,11 +149,11 @@ variable {S : Type*} [CommRing S] {V : Affine S}
 
 def xc : V.Point → S
   | 0 => 0
-  | some (x := x) _ => x
+  | some x _ _ => x
 
 def yc : V.Point → S
   | 0 => 0
-  | some (y := y) _ => y
+  | some _ y _ => y
 
 @[simp] lemma xc_some {x y : S} (h : V.Nonsingular x y) : (some (x := x) (y := y) h).xc = x := rfl
 @[simp] lemma yc_some {x y : S} (h : V.Nonsingular x y) : (some (x := x) (y := y) h).yc = y := rfl
@@ -229,7 +229,7 @@ theorem generic_nonsingular [W.IsElliptic] :
   exact (equation_iff_nonsingular (W := W⁄(W⁄K).FunctionField)).mp (generic_equation W K)
 
 noncomputable def genericPoint [W.IsElliptic] : (W⁄(W⁄K).FunctionField).Point :=
-  .some (generic_nonsingular W K)
+  .some _ _ (generic_nonsingular W K)
 
 end Generic
 
@@ -431,7 +431,7 @@ theorem exists_eq_baseChange_of_isIntegral_xc [DecidableEq K] [IsAlgClosed K] [W
     IsAlgClosed.degree_eq_one_of_irreducible K (minpoly.irreducible hy)
   obtain ⟨b, hb⟩ : Q.yc ∈ (algebraMap K (W⁄K).FunctionField).range := minpoly.mem_range_of_degree_eq_one K _ hdy
   have hab : (W⁄K).Equation a b := by
-    rw [← baseChange_equation (W := W) a b (Algebra.ofId K (W⁄K).FunctionField).injective]
+    rw [← baseChange_equation (W := W) (Algebra.ofId K (W⁄K).FunctionField).injective a b]
     change (W⁄(W⁄K).FunctionField).Equation (algebraMap K _ a) (algebraMap K _ b)
     rw [ha, hb]
     exact (Point.nonsingular_xc_yc hQ).left
