@@ -1,3 +1,4 @@
+import RequestProject.Reuse.PrimeHeightCompat
 import RequestProject.Foundations.EtaleTraceForm
 import Mathlib.RingTheory.Discriminant
 import Mathlib.RingTheory.Smooth.Fiber

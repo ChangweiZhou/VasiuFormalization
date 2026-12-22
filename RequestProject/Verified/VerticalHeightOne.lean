@@ -1,3 +1,4 @@
+import RequestProject.Reuse.PrimeHeightCompat
 import Mathlib.Order.BourbakiWitt
 import Mathlib.RingTheory.Ideal.Height
 import RequestProject.Verified.AffineEtaleLocus
@@ -112,8 +113,9 @@ theorem heightOnePrimeContainingElement_isMinimalOver
       rw [ ← hpH, Ideal.height_eq_primeHeight ];
       apply Ideal.primeHeight_mono hq.right;
     cases hq_eq_p.eq_or_lt <;> simp_all +decide [ Ideal.height_eq_primeHeight ];
-    · exact le_antisymm hq.2 ( by contrapose! hq_lt_p; exact lt_of_le_of_ne hq.2 ( by aesop ) );
-    · grind
+    all_goals first
+      | exact le_antisymm hq.2 ( by contrapose! hq_lt_p; exact lt_of_le_of_ne hq.2 ( by aesop ) )
+      | grind
   aesop
 
 /-- **Height-one primes containing the uniformizer are minimal over `(π)`**

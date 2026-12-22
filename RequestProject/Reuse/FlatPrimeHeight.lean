@@ -1,3 +1,4 @@
+import RequestProject.Reuse.PrimeHeightCompat
 import Mathlib.RingTheory.Ideal.Height
 import Mathlib.RingTheory.RingHom.Flat
 import Mathlib.AlgebraicGeometry.StructureSheaf

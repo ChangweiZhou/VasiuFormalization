@@ -1,3 +1,4 @@
+import RequestProject.Reuse.PrimeHeightCompat
 /-
 Adapted from Anthropic's `fermats-last-theorem`, commit
 `6e837e75355538c7f80bab5b956861e86c4eacc2`, file `P2M/Sol/S_GoodReductionJacobian_RelativeGroupLaw_exists_opens_diagonal_difference_extension.lean`, under Apache-2.0

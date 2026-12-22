@@ -1,3 +1,4 @@
+import RequestProject.Reuse.PrimeHeightCompat
 import Mathlib.RingTheory.Localization.Algebra
 import Mathlib.RingTheory.Localization.LocalizationLocalization
 import Mathlib.Algebra.Polynomial.FieldDivision
