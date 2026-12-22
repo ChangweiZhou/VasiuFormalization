@@ -200,7 +200,7 @@ theorem truncatedExp_nilpotent_convolution {p : ℕ}
       omega
     · -- injectivity
       intro a₁ _ a₂ _ h_eq
-      simp only at h_eq
+      try simp only at h_eq
       obtain ⟨h_sum, h_i⟩ := Sigma.mk.inj_iff.mp h_eq
       simp_all [Fin.ext_iff, Prod.ext_iff]
     · -- surjectivity

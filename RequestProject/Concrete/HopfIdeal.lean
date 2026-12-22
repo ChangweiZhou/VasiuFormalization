@@ -285,7 +285,7 @@ variable {k : Type u} {A : Type v} [CommRing k] [CommRing A] [HopfAlgebra k A]
 
 instance : SetLike (HopfIdeal k A) A where
   coe I := I.toIdeal
-  coe_injective' := by
+  coe_injective := by
     rintro ⟨I, _, _, _⟩ ⟨J, _, _, _⟩ h
     have : I = J := SetLike.coe_injective h
     subst this

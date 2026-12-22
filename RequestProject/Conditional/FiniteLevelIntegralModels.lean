@@ -102,7 +102,7 @@ variable {Γ : Type v} [Group Γ] [TopologicalSpace Γ]
 
 instance : SetLike (CompactOpenSubgroup Γ) Γ where
   coe H := H.toSubgroup
-  coe_injective' := by
+  coe_injective := by
     intro H K hHK
     cases H; cases K
     congr 1

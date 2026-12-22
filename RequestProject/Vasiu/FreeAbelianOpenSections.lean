@@ -34,7 +34,7 @@ def freeAbelianOpenHomEquiv (U : C) (F : Sheaf J AddCommGrpCat.{v}) :
     (((AddCommGrpCat.adj.whiskerRight Cᵒᵖ).homEquiv _ _).trans yonedaEquiv)
 
 lemma freeAbelianOpenHomEquiv_apply (U : C) (F : Sheaf J AddCommGrpCat.{v})
-    (φ : freeAbelianOpen J U ⟶ F) : freeAbelianOpenHomEquiv U F φ = φ.val.app (op U) (gen U) := by
+    (φ : freeAbelianOpen J U ⟶ F) : freeAbelianOpenHomEquiv U F φ = φ.hom.app (op U) (gen U) := by
   simp [freeAbelianOpenHomEquiv, gen, yonedaEquiv]
   rfl
 
@@ -47,7 +47,7 @@ def freeAbelianOpenHomAddEquiv (U : C) (F : Sheaf J AddCommGrpCat.{v}) :
     rfl
 
 lemma freeAbelianOpenHomAddEquiv_apply (U : C) (F : Sheaf J AddCommGrpCat.{v})
-    (φ : freeAbelianOpen J U ⟶ F) : freeAbelianOpenHomAddEquiv U F φ = φ.val.app (op U) (gen U) :=
+    (φ : freeAbelianOpen J U ⟶ F) : freeAbelianOpenHomAddEquiv U F φ = φ.hom.app (op U) (gen U) :=
   freeAbelianOpenHomEquiv_apply U F φ
 
 

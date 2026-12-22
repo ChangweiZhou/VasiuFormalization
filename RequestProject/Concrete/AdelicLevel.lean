@@ -75,7 +75,7 @@ noncomputable instance rationalAwayFromPAdeleRingDFunLike
       (RationalAwayFromPPlaces p)
       (fun v => v.1.adicCompletion ℚ) where
   coe a := a.1
-  coe_injective' _ _ h := rationalAwayFromPAdeleRing_ext (congrFun h)
+  coe_injective _ _ h := rationalAwayFromPAdeleRing_ext (congrFun h)
 
 noncomputable instance rationalAwayFromPAdeleRingIsTopologicalRing
     (p : ℕ) (hp : p.Prime) :

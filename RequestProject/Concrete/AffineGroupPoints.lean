@@ -216,7 +216,7 @@ theorem toAlgHom_injective : Function.Injective (toAlgHom (G := G) (A := A)) := 
 
 instance : FunLike (G.Points A) G.Coord A where
   coe f := toAlgHom f
-  coe_injective' _ _ h := toAlgHom_injective (DFunLike.coe_injective h)
+  coe_injective _ _ h := toAlgHom_injective (DFunLike.coe_injective h)
 
 @[simp] theorem toAlgHom_apply (f : G.Points A) (x : G.Coord) : toAlgHom f x = f x := rfl
 

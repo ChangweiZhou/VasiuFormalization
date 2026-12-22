@@ -156,7 +156,7 @@ theorem sections_g_surjective_of_cechRefinable (U : Opens X) (hF : CechRefinable
   change S.g.val.app _ (S.X₂.val.map (homOfLE (hWU k)).op s) = _
   rw [hs k, hz_def]
   simp only [map_sub, hy]
-  rw [← ConcreteCategory.comp_apply, ← NatTrans.comp_app, ← Sheaf.comp_val, S.zero]
+  rw [← ConcreteCategory.comp_apply, ← NatTrans.comp_app, ← InducedCategory.comp_hom, S.zero]
   simp
   rfl
 

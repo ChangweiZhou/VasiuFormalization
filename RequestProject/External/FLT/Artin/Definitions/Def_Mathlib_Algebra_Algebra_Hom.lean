@@ -35,7 +35,7 @@ variable {R S : Type*} [CommSemiring R] [CommSemiring S] (φ : R →+* S)
 
 instance instFunLike : FunLike (A →ₛₐ[φ] B) A B where
   coe f := f.toFun
-  coe_injective' f g h := by -- PORT: field is `coe_injective'` on v4.28
+  coe_injective f g h := by -- PORT: field is `coe_injective'` on v4.28
     cases f
     cases g
     congr

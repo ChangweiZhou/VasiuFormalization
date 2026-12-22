@@ -57,9 +57,9 @@ theorem nonarchimedeanAddGroup_of_valued (R : Type*) (Γ : Type*) [Ring R]
   intro U hU
   obtain ⟨γ, -, hγ⟩ := (Valued.hasBasis_nhds_zero R Γ).mem_iff.1 hU
   have hmem :
-      ((Valuation.ltAddSubgroup (Valued.v (R := R)) γ : AddSubgroup R) : Set R) ∈ nhds (0 : R) :=
+      ((Valuation.ltAddSubgroup (Valued.v (R := R)).restrict γ : AddSubgroup R) : Set R) ∈ nhds (0 : R) :=
     (Valued.hasBasis_nhds_zero R Γ).mem_of_mem (i := γ) trivial
-  exact ⟨⟨Valuation.ltAddSubgroup (Valued.v) γ, AddSubgroup.isOpen_of_mem_nhds _ hmem⟩, hγ⟩
+  exact ⟨⟨Valuation.ltAddSubgroup (Valued.v (R := R)).restrict γ, AddSubgroup.isOpen_of_mem_nhds _ hmem⟩, hγ⟩
 
 /-- **A Hausdorff ring with a valuation topology is totally disconnected**: it
 is a nonarchimedean additive group, hence totally separated. -/

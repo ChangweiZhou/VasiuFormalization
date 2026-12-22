@@ -49,7 +49,7 @@ def homEquivSections (U : C) (F : Sheaf J AddCommGrpCat.{v}) :
     (((AddCommGrpCat.adj.whiskerRight Cᵒᵖ).homEquiv _ _).trans yonedaEquiv)
 
 lemma homEquivSections_apply (U : C) (F : Sheaf J AddCommGrpCat.{v})
-    (φ : freeYoneda J U ⟶ F) : homEquivSections U F φ = φ.val.app (op U) (gen U) := by
+    (φ : freeYoneda J U ⟶ F) : homEquivSections U F φ = φ.hom.app (op U) (gen U) := by
   simp [homEquivSections, gen, yonedaEquiv]
   rfl
 
@@ -62,13 +62,13 @@ def homAddEquivSections (U : C) (F : Sheaf J AddCommGrpCat.{v}) :
     rfl
 
 lemma homAddEquivSections_apply (U : C) (F : Sheaf J AddCommGrpCat.{v})
-    (φ : freeYoneda J U ⟶ F) : homAddEquivSections U F φ = φ.val.app (op U) (gen U) :=
+    (φ : freeYoneda J U ⟶ F) : homAddEquivSections U F φ = φ.hom.app (op U) (gen U) :=
   homEquivSections_apply U F φ
 
 /-- The map `ℤ[V] ⟶ ℤ[U]` induced by `f : V ⟶ U` sends `1_V` to the restriction of `1_U`. -/
 lemma freeYoneda_map_gen {U V : C} (f : V ⟶ U) :
     ((yoneda ⋙ (Functor.whiskeringRight _ _ _).obj AddCommGrpCat.free ⋙
-      presheafToSheaf J _).map f).val.app (op V) (gen V) =
+      presheafToSheaf J _).map f).hom.app (op V) (gen V) =
       (freeYoneda J U).val.map f.op (gen U) := by
   have h1 := ConcreteCategory.congr_hom (NatTrans.congr_app (toSheafify_naturality J
     (Functor.whiskerRight (yoneda.map f) AddCommGrpCat.free)) (op V)) (FreeAbelianGroup.of (𝟙 V))
@@ -90,7 +90,7 @@ def H0AddEquiv (F : Sheaf J AddCommGrpCat.{v}) (U : C) :
   Ext.addEquiv₀.trans (homAddEquivSections U F)
 
 lemma H0AddEquiv_mk₀ (F : Sheaf J AddCommGrpCat.{v}) (U : C) (φ : freeYoneda J U ⟶ F) :
-    H0AddEquiv F U (Ext.mk₀ φ) = φ.val.app (op U) (gen U) := by
+    H0AddEquiv F U (Ext.mk₀ φ) = φ.hom.app (op U) (gen U) := by
   change homAddEquivSections U F (Ext.homEquiv₀ (Ext.mk₀ φ)) = _
   rw [show Ext.homEquiv₀ (Ext.mk₀ φ) = φ from Ext.homEquiv₀.right_inv φ]
   exact homAddEquivSections_apply U F φ
@@ -98,10 +98,10 @@ lemma H0AddEquiv_mk₀ (F : Sheaf J AddCommGrpCat.{v}) (U : C) (φ : freeYoneda 
 /-- Naturality of `H⁰ ≃ sections` in the sheaf. -/
 lemma H0AddEquiv_comp_mk₀ {F F' : Sheaf J AddCommGrpCat.{v}} (U : C) (x : F.H' 0 U)
     (ψ : F ⟶ F') :
-    H0AddEquiv F' U (x.comp (Ext.mk₀ ψ) (add_zero 0)) = ψ.val.app (op U) (H0AddEquiv F U x) := by
+    H0AddEquiv F' U (x.comp (Ext.mk₀ ψ) (add_zero 0)) = ψ.hom.app (op U) (H0AddEquiv F U x) := by
   obtain ⟨φ, rfl⟩ := Ext.homEquiv₀.symm.surjective x
   change H0AddEquiv F' U ((Ext.mk₀ φ).comp (Ext.mk₀ ψ) (add_zero 0)) =
-    ψ.val.app (op U) (H0AddEquiv F U (Ext.mk₀ φ))
+    ψ.hom.app (op U) (H0AddEquiv F U (Ext.mk₀ φ))
   rw [Ext.mk₀_comp_mk₀, H0AddEquiv_mk₀, H0AddEquiv_mk₀]
   rfl
 
@@ -112,10 +112,10 @@ lemma H0AddEquiv_naturality (F : Sheaf J AddCommGrpCat.{v}) {U V : C} (f : V ⟶
   obtain ⟨φ, rfl⟩ := Ext.homEquiv₀.symm.surjective x
   change H0AddEquiv F V ((Ext.mk₀ _).comp (Ext.mk₀ φ) (zero_add 0)) =
     F.val.map f.op (H0AddEquiv F U (Ext.mk₀ φ))
-  rw [Ext.mk₀_comp_mk₀, H0AddEquiv_mk₀, H0AddEquiv_mk₀, Sheaf.comp_val, NatTrans.comp_app,
+  rw [Ext.mk₀_comp_mk₀, H0AddEquiv_mk₀, H0AddEquiv_mk₀, InducedCategory.comp_hom, NatTrans.comp_app,
     ConcreteCategory.comp_apply]
   erw [freeYoneda_map_gen f]
-  exact ConcreteCategory.congr_hom (φ.val.naturality f.op) (gen U)
+  exact ConcreteCategory.congr_hom (φ.hom.naturality f.op) (gen U)
 
 end ArithCoh.SheafCoh
 
