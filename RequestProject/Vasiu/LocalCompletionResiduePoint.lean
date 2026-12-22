@@ -42,8 +42,8 @@ theorem localCompletionPointRing_maximalIdeal_comap :
     (IsLocalRing.maximalIdeal (LocalCompletionPointRing B)).comap
       (algebraMap B (LocalCompletionPointRing B)) = IsLocalRing.maximalIdeal B := by
   rw [IsScalarTower.algebraMap_eq B (LocalMaximalCompletion B) (LocalCompletionPointRing B),
-    ← Ideal.comap_comap, Localization.AtPrime.comap_maximalIdeal,
-    localCompletionResiduePoint_comap]
+    ← Ideal.comap_comap, ← Ideal.under_def (A := LocalMaximalCompletion B),
+    Localization.AtPrime.comap_maximalIdeal, localCompletionResiduePoint_comap]
 
 instance localCompletionPointRing_isLocalHom :
     IsLocalHom (algebraMap B (LocalCompletionPointRing B)) := by

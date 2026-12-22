@@ -55,14 +55,18 @@ theorem repeatedGraphIdeal_comap_identityBaseChangeInv [IsSeparated p]
         (identityBaseChangeInv p) = e.ker ^ n := by
   simp only [prodKerGraph_eq_prod, DrinfeldCarrierTransport.comap_finsetProd,
     graphKer_comap_identityBaseChangeInv]
-  simp
-  apply Scheme.IdealSheafData.ext
-  funext U
-  let ρ : X.IdealSheafData →* Ideal Γ(X, U.1) :=
-    { toFun := fun I => I.ideal U
-      map_one' := by simp
-      map_mul' := fun _ _ => rfl }
-  exact map_pow ρ e.ker n
+  -- (Mathlib v4.31.0) `simp` now closes the product-of-constants goal by itself; the
+  -- old manual finish is kept as a fallback.
+  first
+    | simp; done
+    | (simp
+       apply Scheme.IdealSheafData.ext
+       funext U
+       let ρ : X.IdealSheafData →* Ideal Γ(X, U.1) :=
+         { toFun := fun I => I.ideal U
+           map_one' := by simp
+           map_mul' := fun _ _ => rfl }
+       exact map_pow ρ e.ker n)
 
 end VasiuICM
 

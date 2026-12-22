@@ -36,6 +36,10 @@ theorem finite_presentation_scalar_map_descends
           f ((algebraMap S (S ⊗[R] C) (d : S)) * (1 ⊗ₜ[R] c)) := by
         congr 1
         try simp [Algebra.TensorProduct.algebraMap_apply]
+        all_goals
+          dsimp only [C]
+          rw [Algebra.TensorProduct.algebraMap_apply, Algebra.algebraMap_self, RingHom.id_apply,
+            Algebra.TensorProduct.tmul_mul_tmul, mul_one, one_mul]
       _ = ((d : S) ⊗ₜ[R] (1 : B)) * f (1 ⊗ₜ[R] c) := by
         rw [map_mul, f.commutes]
         rfl
