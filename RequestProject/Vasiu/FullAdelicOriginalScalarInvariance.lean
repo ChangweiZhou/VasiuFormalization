@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.FullAdelicOriginalPeriodPoint
 import RequestProject.Vasiu.ModularRationalScalarHodgeAction
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Rational central scalars preserve the SAME canonical original full-adelic
 period point. This follows from actual rational descent and trivial scalar
 Hodge conjugation, not from declaring a scalar action trivial. -/

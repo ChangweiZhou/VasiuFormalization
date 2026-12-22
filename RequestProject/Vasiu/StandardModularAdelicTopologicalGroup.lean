@@ -2,6 +2,12 @@ import RequestProject.Vasiu.StandardModularVa3FullHeckeStabilizer
 import RequestProject.Concrete.AffineGroupPointsTopologicalGroup
 import RequestProject.Foundations.FiniteAdeleTotallyDisconnected
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-!
 # [Va3, §2.1] for the two ambient finite-adelic groups of the modular index
 

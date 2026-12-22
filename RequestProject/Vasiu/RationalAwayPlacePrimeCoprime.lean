@@ -2,7 +2,8 @@ import RequestProject.Vasiu.StandardModularAwayFromPIntegralSet
 import Mathlib.Data.Nat.Prime.Basic
 
 /-! Actual excluded height-one prime gives the expected prime-to-p scalar. -/
-set_option maxHeartbeats 200000
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
 -- Mathlib v4.31: instance search here is slower.
 set_option synthInstance.maxHeartbeats 400000
 noncomputable section

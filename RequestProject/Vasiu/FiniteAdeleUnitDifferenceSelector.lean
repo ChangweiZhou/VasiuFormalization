@@ -1,6 +1,12 @@
 import RequestProject.Concrete.AdelicLevel
 import RequestProject.Vasiu.ValuationUnitDifferenceSelector
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual finite-adele idempotent patching for U−V=1. The selected denominator
 is an adelic unit and its constructed inverse is integral at EVERY finite place.
 Neither original denominator is asserted to be globally invertible. -/

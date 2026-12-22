@@ -1,6 +1,12 @@
 import Mathlib.GroupTheory.ArchimedeanDensely
 import RequestProject.Vasiu.StandardModularGL2PrimeToPPrincipalLevel
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-!
 # A congruence neighbourhood basis of `0` in the away-from-`p` adeles
 

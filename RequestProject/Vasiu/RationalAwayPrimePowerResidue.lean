@@ -3,7 +3,8 @@ import Mathlib.NumberTheory.Padics.RingHoms
 
 /-! Literal residue maps at an actual away-from-p rational prime and a prime
 power, on the original integral product. -/
-set_option maxHeartbeats 200000
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
 -- Mathlib v4.31: instance search on adic completions of Q is slower.
 set_option synthInstance.maxHeartbeats 400000
 noncomputable section

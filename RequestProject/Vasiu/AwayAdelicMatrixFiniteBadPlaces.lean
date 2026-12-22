@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.StandardModularGL2AwayFromPLevel
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! An ACTUAL ambient away-adelic matrix and its inverse are integral
 simultaneously outside finitely many original places. This does not assert
 integral invertibility at the exceptional places or a global factorization. -/

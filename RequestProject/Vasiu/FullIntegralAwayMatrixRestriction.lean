@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.AwayPeriodPositiveSourceNormalization
 import RequestProject.Vasiu.StandardModularPeriodFactorizationIndependence
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Restriction of GENUINELY full-integral finite-adelic matrices to the
 original away-integral subgroup, including exact integer transition readback.
 No assertion about away-only rational intersections is made. -/

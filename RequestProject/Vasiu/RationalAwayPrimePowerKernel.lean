@@ -3,7 +3,8 @@ import RequestProject.Vasiu.PadicResidueCompositeKernel
 
 /-! Exact prime-power divisibility in the original away integral product.
 No adelic group identification or matrix surjectivity is asserted. -/
-set_option maxHeartbeats 200000
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
 -- Mathlib v4.31: instance search on adic completions of Q is slower.
 set_option synthInstance.maxHeartbeats 400000
 noncomputable section

@@ -6,7 +6,8 @@ import RequestProject.Vasiu.StandardModularAdjointLevels
 GL2 lift. Scalar normalization preserves its original quotient point; no
 principal-congruence condition or double-quotient conclusion is asserted. -/
 noncomputable section
-set_option maxHeartbeats 200000
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
 -- Mathlib v4.31: instance search on adic completions of Q is slower.
 set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.GL2Adjoint

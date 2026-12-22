@@ -2,6 +2,12 @@ import RequestProject.Vasiu.FullAdelicOriginalPeriodPoint
 import RequestProject.Vasiu.FullIntegralAwayPrincipalRestriction
 import RequestProject.Vasiu.AwayPeriodOriginalResidueInvariance
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Finite-level descent on the ORIGINAL principal-level complex Shimura
 quotient. The output is the actual original prescribed stage, with no new
 finite moduli object and no assumed right-level invariance. -/

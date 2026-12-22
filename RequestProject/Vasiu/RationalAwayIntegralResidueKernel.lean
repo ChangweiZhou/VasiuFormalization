@@ -4,7 +4,8 @@ import Mathlib.RingTheory.Coprime.Lemmas
 
 /-! Exact kernel of the original away-integral CRT residue: N times the
 same integral product, with no additional completion or topology premise. -/
-set_option maxHeartbeats 200000
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
 -- Mathlib v4.31: instance search here is slower.
 set_option synthInstance.maxHeartbeats 400000
 noncomputable section

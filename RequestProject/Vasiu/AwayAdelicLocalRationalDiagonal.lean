@@ -2,6 +2,12 @@ import RequestProject.Vasiu.AwayAdelicFiniteDiagonalData
 import RequestProject.Vasiu.AwayFieldFiniteSupportRational
 import RequestProject.Vasiu.TwoDiagonalUnitNormalization
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 noncomputable section
 namespace VasiuICM
 variable (p : ℕ) (hp : p.Prime)

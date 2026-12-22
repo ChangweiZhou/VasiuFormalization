@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.AwayAdelicFiniteDiagonalData
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Split an actual finite-support nonzero local field family into two
 integral nonzero families, both literally one away from the SAME finite
 support. No arbitrary denominator or excluded-prime change occurs. -/

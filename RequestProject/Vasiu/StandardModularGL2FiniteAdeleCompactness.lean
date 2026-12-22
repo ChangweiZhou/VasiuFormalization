@@ -3,6 +3,9 @@ import Mathlib.Topology.Instances.Matrix
 import RequestProject.Vasiu.StandardModularGL2FiniteAdeleLevel
 import RequestProject.Vasiu.StandardModularFiniteAdeleLevel
 
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-!
 # Compactness of the integral `GL_2(A_f)` level
 

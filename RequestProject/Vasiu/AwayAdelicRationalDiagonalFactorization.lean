@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.AwayAdelicLocalRationalDiagonal
 import RequestProject.Vasiu.AwayIntegralMatrixLocalAssembly
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual prime-to-p rational scalar/degree normalization in the original
 ambient away-adelic matrix group. No action or decomposition independence
 is asserted by this factorization theorem. -/

@@ -3,6 +3,12 @@ import RequestProject.Vasiu.AwayPeriodOriginalIntegralEquivariance
 import RequestProject.Vasiu.AwayIntegralMatrixLevelEquiv
 import RequestProject.Vasiu.AwayIndependentRationalFullAction
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Arbitrary FULL integral right translation of the SAME canonical original
 period point. Native action parameters are inverse represented restrictions;
 this convention is not suppressed or replaced by a transported action. -/

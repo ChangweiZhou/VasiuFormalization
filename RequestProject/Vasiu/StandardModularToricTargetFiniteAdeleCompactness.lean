@@ -2,6 +2,9 @@ import RequestProject.Concrete.RepresentedDirectProductTopology
 import RequestProject.Vasiu.StandardModularGL2FiniteAdeleCompactness
 import RequestProject.Vasiu.StandardModularToricTargetFiniteAdeleLevel
 
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-!
 # Compactness of the integral toric-target finite-adelic level
 

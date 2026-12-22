@@ -2,6 +2,9 @@ import RequestProject.Concrete.AffineGroupPoints
 import Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing
 import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 -- Mathlib v4.31: instance search on adic completions and adeles is slower.
 set_option synthInstance.maxHeartbeats 400000
 

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.ModularCurveCMGaussianWeakApproximation
 import RequestProject.Verified.AdicLocalProductComparison
 import RequestProject.Verified.AdicLocalDecompositionIso
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-!
 # The local decomposition of the actual CM field at a rational prime
 

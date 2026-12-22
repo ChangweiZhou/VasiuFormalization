@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.AwayFinitePrimeProduct
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! At a supported original place, the finite prime product has exactly
 its prescribed prime-power factor times a local unit. -/
 noncomputable section

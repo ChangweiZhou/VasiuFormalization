@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.AwayAdelicLocalIntegralMatrix
 import RequestProject.Vasiu.TwoByTwoValuationDiagonalization
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual local evaluation of the original ambient adelic GL2 matrix
 admits integral left/right diagonalization at EVERY original away place.
 The diagonal entries are nonzero and their ratio lies in the local integer

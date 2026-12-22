@@ -4,6 +4,12 @@ import RequestProject.Vasiu.AwayPeriodOriginalPositiveStage
 import RequestProject.Vasiu.PositiveDiagonalRightTranslationConvention
 import RequestProject.Vasiu.AwayIndependentRationalPositiveGenerator
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Positive-degree equivariance of the SAME canonical original period point
 at every full finite-adelic representative. The finite normalizing matrix may
 vary with the stage; genuine full-integral factorization independence identifies

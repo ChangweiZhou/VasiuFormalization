@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.StandardModularMarkedPeriodSurjectivity
 import RequestProject.Vasiu.StandardModularAdelicPeriodComparison
+
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
 namespace VasiuICM.StandardModularPeriodUniformization
 open ModularCurveShimura StandardModularFullLevelReduction
 open StandardModularFineLevelThreeScheme StandardModularHodgePeriod

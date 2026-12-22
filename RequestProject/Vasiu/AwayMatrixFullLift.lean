@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.FullPositiveNormalizationLift
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Literal full finite-adelic GL2 embedding with identity at the omitted
 place. This is a GROUP map, not a zero-extension unital ring map. -/
 noncomputable section

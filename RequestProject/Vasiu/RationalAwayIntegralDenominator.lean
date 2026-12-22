@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.RationalAwayPrimePowerResidue
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! All original away-place integrality determines the denominator once
 its excluded-prime factor has been ruled out. -/
 noncomputable section

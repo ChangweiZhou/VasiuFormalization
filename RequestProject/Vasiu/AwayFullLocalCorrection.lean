@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.AwayMatrixFullLift
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Full versus literal-away matrices differ by an ACTUAL integral
 restriction-kernel factor whenever the omitted component is integral.
 In particular this applies to positive degree coprime to p. -/

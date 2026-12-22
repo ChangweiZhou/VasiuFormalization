@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.RationalAwayIntegralDenominator
 import Mathlib.Algebra.Order.Field.Rat
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Positive rational units with no excluded-prime numerator or denominator
 factor are rigid under integrality at every original away place. -/
 noncomputable section

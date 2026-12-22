@@ -3,6 +3,12 @@ import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Basic
 import Mathlib.Order.Filter.Finite
 import Mathlib.Tactic.Ring
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 noncomputable section
 open IsDedekindDomain Filter
 namespace VasiuICM.FiniteAdeleSelectedEntryUnit

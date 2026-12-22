@@ -12,6 +12,9 @@ normality, domainhood, finiteness, faithfulness, and selected transition maps ar
 derived after selecting factors.
 -/
 
+-- Lean 4.31: name the factor universe, which is no longer inferred for structure fields.
+universe uF
+
 namespace VasiuICM.Conditional
 
 /-- **Raw completed semilocal stage system.**
@@ -33,7 +36,7 @@ structure RawCompletedStageSystem
   stageAlgebra : ∀ i, letI := stageCommRing i; Algebra R (SemilocalStage i)
   /-- Henselian product decompositions of the raw stages. -/
   stageDecomposition : ∀ i, letI := stageCommRing i; letI := stageAlgebra i;
-    HenselianFiniteAlgebraDecomposition R (SemilocalStage i)
+    HenselianFiniteAlgebraDecomposition.{_, _, uF} R (SemilocalStage i)
   /-- Functoriality of each factor decomposition under algebra automorphisms. -/
   stageFunctoriality : ∀ i, letI := stageCommRing i; letI := stageAlgebra i;
     HenselianFactorFunctoriality (stageDecomposition i)

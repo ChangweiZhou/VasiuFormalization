@@ -4,7 +4,8 @@ import Mathlib.Data.ZMod.QuotientRing
 /-! Actual prime-to-p arbitrary-integer residue ring map on the original
 away integral product, constructed from native prime-power maps and CRT.
 Coprimality with p is retained; no all-original-index identification is made. -/
-set_option maxHeartbeats 200000
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
 -- Mathlib v4.31: instance search here is slower.
 set_option synthInstance.maxHeartbeats 400000
 noncomputable section

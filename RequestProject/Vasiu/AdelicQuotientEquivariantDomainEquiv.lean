@@ -1,5 +1,11 @@
 import RequestProject.Conditional.CorrectedPreabelianTransferBase
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Transport the actual adelic quotient along a proved rational-equivariant
 domain equivalence, leaving every finite-adelic coordinate and level unchanged. -/
 noncomputable section

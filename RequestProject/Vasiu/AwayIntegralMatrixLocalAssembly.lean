@@ -2,6 +2,12 @@ import RequestProject.Vasiu.MatrixUnitPiAssembly
 import RequestProject.Vasiu.AwayAdelicLocalIntegralMatrix
 import RequestProject.Vasiu.StandardModularGL2AwayFromPCompactness
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Assemble actual local integral GL2 factors into the EXISTING integral
 adelic matrix subgroup, retaining both inverses and exact local readbacks. The canonical pointwise
 unit assembler is imported, not redeclared, so this module interoperates

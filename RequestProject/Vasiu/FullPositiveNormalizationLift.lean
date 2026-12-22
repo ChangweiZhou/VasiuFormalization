@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.FullIntegralAwayMatrixRestriction
 import RequestProject.Vasiu.RationalAwayIntegralDenominator
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Lift the SAME away-positive normalization to the full integral subgroup.
 The excluded prime is handled using d coprime p; no away-only integral
 intersection assertion and no independent choice of target factor is used. -/

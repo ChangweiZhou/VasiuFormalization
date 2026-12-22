@@ -3,6 +3,9 @@ import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 import Mathlib.NumberTheory.Padics.ProperSpace
 import Mathlib.Topology.Algebra.RestrictedProduct.TopologicalSpace
 
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-!
 # The finite adele ring of `ℚ` is locally compact
 

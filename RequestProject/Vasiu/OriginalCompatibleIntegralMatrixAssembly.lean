@@ -3,7 +3,8 @@ import RequestProject.Vasiu.MatrixUnitPiAssembly
 
 /-! Actual GL2 over the SAME integral product, reconstructed from a coherent
 finite-kernel family. Arbitrary-level CRT readback remains a separate theorem. -/
-set_option maxHeartbeats 200000
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
 -- Mathlib v4.31: instance search on adic completions of Q is slower.
 set_option synthInstance.maxHeartbeats 400000
 noncomputable section

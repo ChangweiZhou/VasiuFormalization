@@ -4,7 +4,8 @@ import RequestProject.Vasiu.ToricProductPointCoordinates
 cover quotient. The inverse inserts the identity torus coordinate; its inverse
 law uses the proved rational-times-level factorization, with that exact sign. -/
 noncomputable section
-set_option maxHeartbeats 200000
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
 -- Mathlib v4.31: instance search on adic completions of Q is slower.
 set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.ToricProductPointCoordinates

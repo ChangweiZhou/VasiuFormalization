@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.AwayFinitePrimeProductLocalFactor
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! A nonzero integral local family which is literally one almost
 everywhere is a single positive prime-to-p integer times local units.
 The integer is produced from the original finite exceptional places. -/

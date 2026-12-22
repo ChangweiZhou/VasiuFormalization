@@ -7,7 +7,8 @@ Its inverse scalar normalizes an actual adelic matrix; original adjoint
 integrality then gives integrality of the matrix and its inverse at ALL places.
 This is not yet the principal-congruence correction. -/
 noncomputable section
-set_option maxHeartbeats 200000
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
 -- Mathlib v4.31: instance search on adic completions of Q is slower.
 set_option synthInstance.maxHeartbeats 400000
 open scoped WithZero

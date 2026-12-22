@@ -2,6 +2,12 @@ import RequestProject.Vasiu.FullAdelicOriginalIntegralEquivariance
 import RequestProject.Vasiu.FullAdelicOriginalPositiveEquivariance
 import RequestProject.Vasiu.AwayFullLocalCorrection
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! True away embeddings, whose excluded-prime component is ONE. The full
 rational diagonal is corrected by a proved full-integral restriction-kernel
 factor; this distinction is retained in the actual period-point theorem. -/

@@ -3,7 +3,8 @@ import RequestProject.Vasiu.RationalAwayIntegralResidueKernel
 
 /-! Actual unit-surjectivity of the away-integral residue map, obtained by
 patching a natural representative at the primes dividing N. -/
-set_option maxHeartbeats 200000
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
 -- Mathlib v4.31: instance search here is slower.
 set_option synthInstance.maxHeartbeats 400000
 noncomputable section

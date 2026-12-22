@@ -1,5 +1,8 @@
 import RequestProject.Vasiu.StandardModularDeckCharacter
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-!
 # The prime-to-`p` adelic lift of the residual deck involution
 
@@ -42,8 +45,8 @@ namespace VasiuICM
 namespace StandardModularDeckLift
 open GeneralLinearCoordinate StandardModularDeckCharacter
 noncomputable section
-set_option maxHeartbeats 200000
-
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
 /-- The integral matrix `[[1,1],[0,-1]]`. -/
 def deckIntMatrix : Matrix (Fin 2) (Fin 2) ℤ := !![1, 1; 0, -1]
 

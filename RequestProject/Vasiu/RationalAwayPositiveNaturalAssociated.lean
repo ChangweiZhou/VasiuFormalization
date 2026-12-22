@@ -2,6 +2,12 @@ import RequestProject.Vasiu.RationalAwayPositiveUnitRigidity
 import RequestProject.Vasiu.StandardModularAwayFromPIntegralSet
 import Mathlib.Data.Rat.Lemmas
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Positive prime-to-p naturals associated by units of the
 actual away integral product are equal. Local integrality is produced from
 the literal product evaluation, not supplied as a new premise. -/

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.FullIntegralAwayMatrixRestriction
 import RequestProject.Vasiu.AwayPeriodOriginalIntegralDescent
 import RequestProject.Vasiu.StandardModularAdelicPeriodComparison
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual original limit period points for arbitrary FULL finite-adelic
 representatives. Independence uses the genuine GL2(Z) full-integral overlap
 and original finite-stage uniqueness. It does NOT apply that intersection

@@ -4,6 +4,12 @@ import RequestProject.Vasiu.AwayFullScalarCorrection
 import RequestProject.Vasiu.AwayOriginalRationalNormalFormMatrix
 import RequestProject.Vasiu.AwayIndependentRationalFullAction
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual full-point equivariance under the independently constructed native
 full prime-to-p action. The rational scalar in the inverse normal form is
 retained and removed only by genuine scalar descent plus excluded-prime

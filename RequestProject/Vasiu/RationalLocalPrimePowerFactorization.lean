@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.RationalAwayPrimePowerKernel
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual local completion integers factor as a unit times a power of
 THE prime corresponding to the original place. -/
 noncomputable section

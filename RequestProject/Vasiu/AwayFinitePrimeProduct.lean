@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.RationalLocalPrimePowerFactorization
 import RequestProject.Vasiu.RationalAwayPlacePrimeCoprime
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Finite prime-power products over the ORIGINAL away places are
 positive, prime to p, and local units at every place outside their support. -/
 noncomputable section

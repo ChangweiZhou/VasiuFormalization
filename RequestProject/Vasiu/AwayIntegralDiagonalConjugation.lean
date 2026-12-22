@@ -2,6 +2,12 @@ import RequestProject.Vasiu.IntegralDiagonalConjugation
 import RequestProject.Vasiu.AwayIntegralDiagonalResidueDivisibility
 import RequestProject.Vasiu.AwayOriginalRepresentedPositiveDegreeReadback
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual denominator cancellation inside the ORIGINAL away-integral
 matrix subgroup. A diagonal high residue is used for matrix and inverse;
 there is no false claim that a positive rational diagonal normalizes all K. -/

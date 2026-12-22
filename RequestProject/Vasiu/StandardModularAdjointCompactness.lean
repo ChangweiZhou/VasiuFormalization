@@ -4,6 +4,9 @@ import RequestProject.Vasiu.StandardModularGL2FiniteAdeleCompactness
 import RequestProject.Vasiu.StandardModularGL2AwayFromPCompactness
 import RequestProject.Vasiu.StandardModularToricTargetFiniteAdeleLevel
 
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-!
 # Compact-open standard modular adjoint levels
 
