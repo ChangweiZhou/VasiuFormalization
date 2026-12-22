@@ -42,16 +42,16 @@ namespace PolynomialChartPatchingObstruction
 open Polynomial
 
 /-- The first chart ideal `(X) ⊆ ℤ[X]`. -/
-def I₀ : Ideal ℤ[X] := Ideal.span {(X : ℤ[X])}
+noncomputable def I₀ : Ideal ℤ[X] := Ideal.span {(X : ℤ[X])}
 
 /-- The second chart ideal `(2) ⊆ ℤ[X]`. -/
-def I₁ : Ideal ℤ[X] := Ideal.span {(2 : ℤ[X])}
+noncomputable def I₁ : Ideal ℤ[X] := Ideal.span {(2 : ℤ[X])}
 
 /-- The third chart ideal `(X + 2) ⊆ ℤ[X]`. -/
-def I₂ : Ideal ℤ[X] := Ideal.span {(X + 2 : ℤ[X])}
+noncomputable def I₂ : Ideal ℤ[X] := Ideal.span {(X + 2 : ℤ[X])}
 
 /-- The three chart ideals of the counterexample. -/
-def chartIdeal : Fin 3 → Ideal ℤ[X] := ![I₀, I₁, I₂]
+noncomputable def chartIdeal : Fin 3 → Ideal ℤ[X] := ![I₀, I₁, I₂]
 
 /-- Every element of `(X) ⊓ (2)` is a multiple of `2X`, so its value at
 `X = -2` is divisible by `4`. -/

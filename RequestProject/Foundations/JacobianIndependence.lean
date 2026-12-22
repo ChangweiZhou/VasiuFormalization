@@ -52,6 +52,8 @@ theorem Derivation.mem_of_mem_sq {R : Type u} {A : Type v} [CommRing R] [CommRin
 
 variable {k : Type u} [CommRing k] {ι : Type*} {σ : Type*} [Fintype σ] [DecidableEq σ]
 
+-- Mathlib v4.31.0: the quotient-ring scalar instances need more search fuel here.
+set_option synthInstance.maxHeartbeats 200000 in
 /-- **The Jacobian independence criterion.**  Let `f : σ → k[xᵢ]` be relations contained in a
 prime `P`, let `mp : σ → ι` select one variable per relation, and assume the jacobian
 determinant `det (∂ f j / ∂ x_{mp l})` does not lie in `P` (which is the meaning of

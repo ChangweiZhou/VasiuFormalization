@@ -44,7 +44,7 @@ theorem height_le_one_of_isAssociatedPrime_quotient_span
     {B : Type*} [CommRing B] [IsDomain B] [IsNoetherianRing B] [IsIntegrallyClosed B]
     {x : B} (hx : x ≠ 0) (P : Ideal B)
     (hP : IsAssociatedPrime P (B ⧸ Ideal.span {x})) : P.height ≤ 1 := by
-  obtain ⟨hPp, zbar, hPz⟩ := hP
+  obtain ⟨hPp, zbar, hPz⟩ := isAssociatedPrime_iff.mp hP
   obtain ⟨z, rfl⟩ := Ideal.Quotient.mk_surjective zbar
   have hmem : ∀ b, b ∈ P ↔ b * z ∈ Ideal.span {x} := by
     intro b
