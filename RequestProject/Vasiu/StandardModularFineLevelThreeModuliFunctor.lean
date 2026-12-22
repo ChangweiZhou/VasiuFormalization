@@ -52,7 +52,7 @@ families. -/
 theorem MarkedIso.mapData (φ : A →+* A') {M M' : MarkedLevelThree A}
     (h : MarkedIso M M') : MarkedIso (M.mapData φ) (M'.mapData φ) := by
   obtain ⟨V, hW, h1x, h1y, h2x, h2y⟩ := h
-  refine ⟨VariableChange.map φ V, ?_, ?_, ?_, ?_, ?_⟩
+  refine ⟨VariableChange.map V φ, ?_, ?_, ?_, ?_, ?_⟩
   · rw [MarkedLevelThree.mapData_W, MarkedLevelThree.mapData_W,
       map_variableChange, hW]
   · rw [MarkedLevelThree.mapData_x₁, MarkedLevelThree.mapData_x₁, vcX_map, h1x]

@@ -348,7 +348,7 @@ theorem inverseDet_continuous
     Continuous (fun z : InversePairs (n := n) (O := O) =>
       Matrix.det (((inversePairMatrixUnit ι z)⁻¹ :
         MatrixGroup (n := n) (A := A)) : Matrix n n A)) := by
-  convert (secondMatrix_continuous ι hι).matrix_det using 1
+  convert (secondMatrix_continuous ι hι).matrix_det using 1 <;> first | rfl | infer_instance | (funext z; rfl)
 
 /-- Evaluation of a localized `GL_n` coordinate is polynomial in the first
 matrix and the inverse determinant. -/

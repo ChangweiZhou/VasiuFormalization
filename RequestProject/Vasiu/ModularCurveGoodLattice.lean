@@ -152,7 +152,8 @@ noncomputable def latticeCoordinates (p : ℕ) (hp : p.Prime) :
 
 theorem latticeBasis_coe (p : ℕ) (hp : p.Prime) (i : Fin 2) :
     (latticeBasis p hp i).1 = integralBasisVector i :=
-  Module.Basis.span_apply (integralBasisVector_linearIndependent p hp) i
+  -- Mathlib v4.31: `Basis.span_apply` now states the equality in the subtype.
+  congrArg Subtype.val (Module.Basis.span_apply (integralBasisVector_linearIndependent p hp) i)
 
 /-- The standard alternating form restricted to the integral lattice, written
 in its integral coordinates. -/

@@ -19,7 +19,7 @@ theorem wittFiniteTargetStepKernelMap_surjective :
   obtain ⟨a,ha⟩ := hs
   let u : Iup := ⟨wittFiniteTargetVerschiebung p k (n+1)
     (Nat.succ_le_succ (Nat.zero_le n)) hp a, by
-      change (WittVector.verschiebung (p:=p) (a : WittVector p _)).coeff 0 = 0
+      change (WittVector.verschiebung (p:=p) a.1).coeff 0 = 0
       exact WittVector.verschiebung_coeff_zero (p:=p) _⟩
   refine ⟨u, ?_⟩
   apply Subtype.ext

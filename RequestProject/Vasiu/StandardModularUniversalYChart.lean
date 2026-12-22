@@ -14,6 +14,10 @@ namespace VasiuICM.WeierstrassCubicYChart
 open MvPolynomial WeierstrassCubic
 open scoped Polynomial.Bivariate
 
+-- Mathlib v4.31: the direct quotient `Semiring` instance does not unify with the one
+-- through `CommRing` in the ring maps below, so use only the `CommRing` path here.
+attribute [-instance] Ideal.Quotient.semiring
+
 universe u
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 
@@ -71,18 +75,18 @@ def dehomYCubic : CoordinateRing W →+* YAffineRing W :=
 
 def yChartToAffine : YChartRing W →+* YAffineRing W :=
   (Localization.awayLift (dehomYCubic W) (y W)
-    (by rw [dehomYCubic_y]; exact isUnit_one)).comp
+    (show IsUnit (dehomYCubic W (y W)) by rw [dehomYCubic_y]; exact isUnit_one)).comp
     (algebraMap (YChartRing W) (Localization.Away (y W)))
 
 @[simp] theorem yChartToAffine_mk (n : ℕ) (a : CoordinateRing W)
     (ha : a ∈ degree W (n • 1)) :
     yChartToAffine W (HomogeneousLocalization.Away.mk (degree W) (y_mem_degree W) n a ha) =
       dehomYCubic W a := by
-  change Localization.awayLift (dehomYCubic W) (y W) (by rw [dehomYCubic_y]; exact isUnit_one)
+  change Localization.awayLift (dehomYCubic W) (y W) (show IsUnit (dehomYCubic W (y W)) by rw [dehomYCubic_y]; exact isUnit_one)
     (Localization.mk a ⟨y W ^ n, n, rfl⟩) = _
   have h := Localization.awayLift_mk (dehomYCubic W) (y W) a
     (1 : YAffineRing W)
-    (by rw [dehomYCubic_y]; exact mul_one (1 : YAffineRing W)) n
+    (show dehomYCubic W (y W) * (1 : YAffineRing W) = 1 by rw [dehomYCubic_y]; exact mul_one (1 : YAffineRing W)) n
   refine h.trans ?_
   have hn : (1 : YAffineRing W) ^ n = 1 := @one_pow (YAffineRing W) _ n
   rw [hn]
@@ -104,7 +108,7 @@ def yRatio (i : Fin 3) : YChartRing W :=
 
 /-- The coefficient map in dehomogenization is the original coefficient map. -/
 @[simp] theorem yChartToAffine_base (a : A) :
-    yChartToAffine W (yChartBaseMap W a) = algebraMap A (YAffineRing W) a := by
+    yChartToAffine W (yChartBaseMap W a) = @algebraMap A (YAffineRing W) _ (inferInstanceAs (Semiring (YAffineRing W))) (Ideal.Quotient.algebra A) a := by
   change yChartToAffine W
     (HomogeneousLocalization.Away.mk (degree W) (y_mem_degree W) 0
       (quotientMap W (C a))

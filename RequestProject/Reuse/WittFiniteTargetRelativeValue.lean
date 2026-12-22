@@ -1,5 +1,8 @@
 import RequestProject.Reuse.WittFiniteTargetStepKernelShift
 
+-- Mathlib v4.31: unfolding these Witt quotient maps is slower.
+set_option maxHeartbeats 1000000
+
 noncomputable section
 namespace VasiuICM
 variable (p : ℕ) [Fact p.Prime] (k : Type*) [Field k] [CharP k p] [PerfectRing k p]
@@ -21,7 +24,7 @@ def wittFiniteTargetRelativeDividedValue (z : K) : K := by
   rw [← wittFiniteTargetResidue_kernel p k (n+1) (Nat.succ_le_succ (Nat.zero_le n))] at ht
   have hb := wittSectionRestricted_mem_of_restricted p _ k
     (wittFiniteTargetResidue p k (n+1) (Nat.succ_le_succ (Nat.zero_le n)))
-    (wittFiniteTargetSection p k (n+1)) (t : WittVector p (Q ⧸ m^(n+1))) ht
+    (wittFiniteTargetSection p k (n+1)) (t : WittVector p (Q ⧸ m^(n+1))) (by exact ht)
   refine ⟨⟨t,hb⟩, ?_⟩
   apply Subtype.ext
   exact t.property

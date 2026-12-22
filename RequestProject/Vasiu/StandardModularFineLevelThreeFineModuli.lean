@@ -82,12 +82,12 @@ theorem isOrderThree_map {W : WeierstrassCurve A} {x y : A} (h : IsOrderThree W 
   simpa only [map_add, map_mul, map_pow, map_ofNat] using! h'
 
 theorem vcX_map (V : VariableChange A) (x : A) :
-    vcX (VariableChange.map φ V) (φ x) = φ (vcX V x) := by
+    vcX (VariableChange.map V φ) (φ x) = φ (vcX V x) := by
   simp only [vcX, VariableChange.map, Units.coe_map_inv, MonoidHom.coe_coe, map_mul,
     map_pow, map_sub]
 
 theorem vcY_map (V : VariableChange A) (x y : A) :
-    vcY (VariableChange.map φ V) (φ x) (φ y) = φ (vcY V x y) := by
+    vcY (VariableChange.map V φ) (φ x) (φ y) = φ (vcY V x y) := by
   simp only [vcY, VariableChange.map, Units.coe_map_inv, MonoidHom.coe_coe, map_mul,
     map_pow, map_sub]
 
@@ -120,9 +120,9 @@ def mapData (M : MarkedLevelThree A) : MarkedLevelThree A' where
 
 /-- **Naturality of the constructed normalization under arbitrary base change.** -/
 theorem mapData_normalize (M : MarkedLevelThree A) :
-    VariableChange.map φ M.normalize = (M.mapData φ).normalize ∧
+    VariableChange.map M.normalize φ = (M.mapData φ).normalize ∧
       φ M.paramC = (M.mapData φ).paramC ∧ φ M.paramB = (M.mapData φ).paramB := by
-  refine (M.mapData φ).normalize_unique (V := VariableChange.map φ M.normalize)
+  refine (M.mapData φ).normalize_unique (V := VariableChange.map M.normalize φ)
     (B := φ M.paramB) (C := φ M.paramC) ?_ ?_ ?_ ?_ ?_
   · rw [mapData_x₁, vcX_map, M.normalize_first.1, map_zero]
   · rw [mapData_x₁, mapData_y₁, vcY_map, M.normalize_first.2, map_zero]

@@ -84,7 +84,7 @@ def selectedStageEtale (T : CompletedSelectedStageTowerData R V) (i : ℕ) : Pro
 theorem selectedStageEtale_zero (T : CompletedSelectedStageTowerData R V) :
     T.selectedStageEtale 0 := by
       obtain ⟨I, f, hI⟩ := T;
-      convert Algebra.Etale.of_equiv ( ‹f 0 ≃ₐ[R] R›.symm ) using 1
+      convert Algebra.Etale.of_equiv ( ‹f 0 ≃ₐ[R] R›.symm ) using 1 <;> first | exact Iff.rfl | rfl
 
 end CompletedSelectedStageTowerData
 
@@ -266,7 +266,7 @@ theorem sectioned_finite_twoGroup_completedCover_isEtale
     T.selectedStageEtale T.length := by
       rcases T with ⟨ l, C, hC₁, hC₂, hC₃, hC₄, hC₅, hC₆, hC₇, hC₈, hC₉, hC₁₀, hC₁₁ ⟩;
       rcases l with ( _ | l );
-      · convert Algebra.Etale.of_equiv ( hC₁₁.symm ) using 1;
+      · convert Algebra.Etale.of_equiv ( hC₁₁.symm ) using 1 <;> first | exact Iff.rfl | rfl;
       · have := S.propagate hAway l.succ ( by linarith ) ; simp_all +decide [ CompletedSelectedStageTowerData.selectedStageEtale ] ;
         contrapose! this;
         intro hEtaleAway
