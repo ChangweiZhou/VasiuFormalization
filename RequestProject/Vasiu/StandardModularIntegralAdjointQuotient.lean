@@ -1,3 +1,4 @@
+import RequestProject.Vasiu.StandardModularIntegralLevelThreeCyclotomic
 import RequestProject.Vasiu.StandardModularIntegralAdjointFiniteAlgebra
 import RequestProject.Vasiu.StandardModularAdjointGenericObject
 
