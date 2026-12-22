@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedSwapPullbackReverseComparison
 import RequestProject.Vasiu.OriginalMarkedClassifierProjectionBaseChange
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Classifier and arbitrary higher-section readbacks of a reverse swap
 comparison, derived at symbolic families before actual-stage specialization. -/
 noncomputable section

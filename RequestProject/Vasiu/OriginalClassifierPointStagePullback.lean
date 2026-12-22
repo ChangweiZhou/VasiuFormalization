@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedStageClassifierReadbacks
 import RequestProject.Vasiu.DirectIteratedAbelianBaseChangeOrigin
 import RequestProject.Vasiu.DirectIteratedAbelianBaseChangeSection
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A classifier point identifies its actual marked family with the pullback
 of the original stage. The original ground scalars are unchanged. -/
 noncomputable section

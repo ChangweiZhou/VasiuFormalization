@@ -4,6 +4,12 @@ import RequestProject.Vasiu.OriginalPrescribedStageSwapSquareSecond
 import RequestProject.Vasiu.OriginalMarkedClassifierProjectionBaseChange
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldPointsExt
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Two actual reclassifications after exchanging the markings recover the
 original point. This is not a supplied inverse or a rational-coordinate formula. -/
 noncomputable section

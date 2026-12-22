@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldFiniteEtaleTorsor
 import RequestProject.Verified.FpqcMorphismDescentGeneral
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The original lower prescribed level is the categorical quotient of the
 original upper prescribed level by its PRODUCED reduction-kernel action.
 Descent and uniqueness hold against arbitrary scheme targets, including

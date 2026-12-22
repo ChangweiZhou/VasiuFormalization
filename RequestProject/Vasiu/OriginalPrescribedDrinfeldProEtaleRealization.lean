@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldLimitFlatSurjective
 import RequestProject.Conditional.FiniteTransitionProEtaleCover
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The SAME original prescribed divisibility tower has its actual Spec-colimit
 as a pro-étale cover. Stages, transitions, apex and projections are retained.
 This concerns precisely three-divisible invertible integer levels, NOT an

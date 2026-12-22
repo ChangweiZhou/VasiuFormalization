@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalBoundaryPairedWeightedReadback
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual unit-weight readback makes the ORIGINAL numerical boundary
 functional surjective. This is not injectivity/detection of the boundary. -/
 noncomputable section

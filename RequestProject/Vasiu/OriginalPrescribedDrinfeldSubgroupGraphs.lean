@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldSubgroupQuotientProjection
 import RequestProject.Vasiu.EtaleFibreGraphOpenImmersion
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual subgroup action graphs over the literal invariant quotient. -/
 noncomputable section
 open AlgebraicGeometry CategoryTheory CategoryTheory.Limits

@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.DrinfeldMatrixUnsignedSwap
 import RequestProject.Vasiu.OriginalClassifierPointSwapReadbacks
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual classifier-point swap reads the exchanged matrix-labelled
 higher columns through the SAME chosen classifier. No action relation is
 assumed and no signed swap is substituted. -/

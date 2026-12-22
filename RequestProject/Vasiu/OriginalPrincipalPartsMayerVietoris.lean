@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrincipalPartsAffineLift
 import RequestProject.Vasiu.ModuleMayerVietorisClass
 import RequestProject.Vasiu.IdentityPrincipalPartsDerivedObstruction
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Original identity-divisor SES witnesses with produced affine lifts
 and literal native Mayer--Vietoris class. -/
 noncomputable section

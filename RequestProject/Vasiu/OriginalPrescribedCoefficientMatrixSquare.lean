@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalCoefficientFamilyMatrixHigher
 import RequestProject.Vasiu.OriginalMarkedCrossGroundBaseChange
 import RequestProject.Vasiu.OriginalPrescribedCoefficientTransitionNaturality
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual ground-change square for the original finite matrix maps.
 The coefficient classifier is allowed to change on both sides. -/
 noncomputable section

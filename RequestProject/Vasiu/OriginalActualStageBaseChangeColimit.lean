@@ -4,6 +4,12 @@ import Mathlib.Algebra.Category.Ring.Constructions
 import Mathlib.CategoryTheory.Filtered.Final
 import Mathlib.CategoryTheory.Comma.Over.Pullback
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual base-changed stage diagram. Native pushouts retain the original
 stage morphisms; filtered colimits and map/equality descent are produced by
 existing categorical theorems, with no conditional colimit premise. -/

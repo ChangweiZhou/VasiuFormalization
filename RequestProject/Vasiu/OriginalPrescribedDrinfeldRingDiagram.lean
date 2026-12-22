@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalThreeDivisibleDrinfeldLevels
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionLaws
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The literal prescribed coordinate rings on the original three-divisible
 invertible-level preorder. Arrows are the actual section-scaling transition
 algebra maps. This is not a compact-open-level identification. -/

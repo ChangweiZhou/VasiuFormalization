@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalDrinfeldPrescribedThreeRefinement
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Selected ACTUAL prescribed-level-three refinements of the ORIGINAL chosen Drinfeld packages. The stored laws come
 from the constructed closed cut. The coefficient-ring algebra is the literal
 composite through the original higher-basis algebra, and finiteness follows

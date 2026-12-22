@@ -3,6 +3,12 @@ import RequestProject.Vasiu.RefinedIdentityCartierEquation
 import RequestProject.Vasiu.OriginalBaseChangeIdentitySquare
 import RequestProject.Vasiu.ClosedImmersionIdealOffImage
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Every point of the actual base change has original/target affine Cartier
 charts with the literal pulled-back parameter. Arbitrary S and T: no global
 affineness, flat base-change, ideal comparison, or covering premise. -/

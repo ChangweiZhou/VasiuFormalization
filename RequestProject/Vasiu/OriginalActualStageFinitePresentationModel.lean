@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedLimitRingRepresentatives
 import RequestProject.Vasiu.PolynomialQuotientBaseChangeEquiv
 import Mathlib.RingTheory.FinitePresentation
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Finite presentations descend to an ACTUAL original Drinfeld stage, with
 an actual tensor scalar-extension isomorphism. No dimension, Noetherianity,
 injectivity of stage transitions, or healthy predicate is assumed. -/

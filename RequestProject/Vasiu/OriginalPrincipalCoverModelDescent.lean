@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.PrincipalCoverModelCoefficientDescent
 import RequestProject.Vasiu.OriginalPrincipalOverlapUnitIdeal
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The chosen original common-principal overlap cover produces actual
 finite-stage denominators and a unit-ideal certificate through its model iso. -/
 noncomputable section

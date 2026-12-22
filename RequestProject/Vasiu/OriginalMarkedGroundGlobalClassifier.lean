@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalMarkedOverlapCover
 import RequestProject.Vasiu.SpectralOverBaseAlgebraMaps
 import RequestProject.Vasiu.StandardModularLevelThreeLocalClassifyingGluing
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual original marked abelian curve produces its own global classifier.
 The universe-zero scope is that of the existing classifier-gluing consumer.
 No local equations, overlaps, equivalences, or classifier map are premises. -/

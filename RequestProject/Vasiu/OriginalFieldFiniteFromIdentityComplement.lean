@@ -3,6 +3,12 @@ import RequestProject.Vasiu.AbelianIdentityCartierChart
 import RequestProject.Vasiu.OriginalIdentityComplementFractions
 import RequestProject.Vasiu.ProperCurveFiniteMap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! 
 Finite original field map from exact inverse image of the identity complement.
 No nonconstancy, perfect-field, target-integrality, or source-affineness premise.

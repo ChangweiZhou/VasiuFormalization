@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalTestCorrectedOverlapEquality
 import RequestProject.Vasiu.ActualOverlapHomAmitsurCorrection
 import RequestProject.Vasiu.FaithfullyFlatAdjustedAlgHomReduction
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A genuine local algebra lift over a faithfully flat test cover descends
 after the PRODUCED Hom-Amitsur correction. No correction/cocycle is supplied. -/
 noncomputable section

@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalFiniteStageProperSmoothSchemeModel
 import RequestProject.Vasiu.CoefficientModelGeometricallyConnected
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The original arbitrary-base relative-one abelian scheme has an actual
 proper smooth geometrically connected finite noetherian coefficient model.
 No noetherian hypothesis is imposed on the ORIGINAL coefficient ring. -/

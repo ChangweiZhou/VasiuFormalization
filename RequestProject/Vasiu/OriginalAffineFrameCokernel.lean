@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.AffineFramedCokernelSections
 import RequestProject.Reuse.AnthropicModuleFramePullback
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! # Actual sheaf cokernels on an original affine frame chart
 
 We use the canonical Spec isomorphism of the original affine open and the

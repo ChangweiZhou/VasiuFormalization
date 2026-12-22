@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalInvertiblePositiveDegrees
 import RequestProject.Vasiu.OriginalCyclicOutgoingLimitMultiplication
 import RequestProject.Vasiu.OriginalCyclicOutgoingLimitIso
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Degree one is the identity on the SAME limit; higher degrees are exactly
 the proved cyclic operations. The product equation is geometrically produced. -/
 noncomputable section

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalAffineDifferentialEquiv
 import RequestProject.Vasiu.ModuleLocalHomFrame
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Source-only: the SAME original global differential supplies the actual
 algebraic affine coordinate; original structural actions are derived. -/
 noncomputable section

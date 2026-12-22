@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedUniversalComparison
 import RequestProject.Vasiu.MarkedCartesianComparisonUnique
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Uniqueness of the actual marked carrier isomorphism over a fixed classifier.
 No choice of local charts or coordinate changes appears in the statement. -/
 noncomputable section

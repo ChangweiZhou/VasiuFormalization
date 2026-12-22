@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalScalarPaddedMatrixPrefixInput
 import RequestProject.Vasiu.OriginalScalarPaddedMatrixPrefixNativeBasis
 import RequestProject.Vasiu.OriginalCyclicOutgoingSwapPoint
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual original matrix-prefix group isomorphism supplies an aligned
 source witness. Existential packaging prevents its concrete projections from
 being unfolded by downstream two-quotient comparison. -/

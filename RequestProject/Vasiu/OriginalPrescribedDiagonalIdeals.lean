@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedLimitRingRepresentatives
 import Mathlib.RingTheory.Kaehler.Basic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Finite-stage diagonal relations in the SAME literal limit tensor square.
 Their directed union is the actual multiplication kernel, using genuine
 colimit representatives. No flat-diagonal premise is introduced. -/

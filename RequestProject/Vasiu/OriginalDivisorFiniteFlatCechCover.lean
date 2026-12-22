@@ -4,6 +4,12 @@ import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiCompact
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Finite affine, actually framed charts for the
 original positive divisor over an arbitrary affine base. Affine intersections
 and flat coefficient rings are produced. This does NOT assert that the rings

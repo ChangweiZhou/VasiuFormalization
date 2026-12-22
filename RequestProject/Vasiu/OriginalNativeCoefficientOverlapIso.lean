@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalNativeCoefficientRestrictionSections
 import RequestProject.Vasiu.SectionBaseChangeCongrIso
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual overlap comparison of two native models of the SAME original
 family. The overlap base equality comes from the genuine base pullback;
 origin and every original section are retained by the constructed iso. -/

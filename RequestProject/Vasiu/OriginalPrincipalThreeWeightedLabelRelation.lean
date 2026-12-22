@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrincipalThreeWeightedDiagonalResidues
 import RequestProject.Vasiu.DrinfeldWeightedMatrixSectionRelation
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Exact adapter from original represented matrices to the native weighted
 label convention used by the cyclic quotient. -/
 noncomputable section

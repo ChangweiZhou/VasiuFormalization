@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalToThreePowerLimit
 import RequestProject.Vasiu.UniversalPrescribedLimitIntegralCoefficient
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Integral coefficients PRODUCED from the original full-limit point. The
 actual restriction map supplies all 3-power bases to the checked good-reduction
 argument; no good-reduction premise or cofinality assertion occurs. -/

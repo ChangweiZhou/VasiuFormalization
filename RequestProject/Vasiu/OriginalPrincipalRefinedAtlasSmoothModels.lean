@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalFiniteAffineFamilySmoothModelData
 import RequestProject.Vasiu.OriginalPrincipalRefinedAtlasModels
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual original atlas, all pair overlaps, and chosen common principal
 pieces have constructed models simultaneously smooth over one finite
 noetherian coefficient enlargement. Restriction gluing and properness remain

@@ -4,6 +4,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeGroupProjection
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeTransitionMarkings
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldSectionRebaseConstructor
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Native stage transport respects literal linear combinations. All concrete
 projection and subtype conversions use named equations. -/
 noncomputable section

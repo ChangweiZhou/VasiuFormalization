@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.RelativeProductBaseChangeIso
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual carrier comparison induces the actual relative-product
 comparison; both projections land in the ORIGINAL carrier. -/
 noncomputable section

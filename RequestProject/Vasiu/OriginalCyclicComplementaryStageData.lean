@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalCyclicOutgoingSwapNativeInput
 import RequestProject.Vasiu.NativeCyclicComplementaryComparisonMarked
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual complementary two-step family at the original finite source
 stage. Its ground algebra is the original R-algebra, not a replacement old
 CoordinateRing action. -/

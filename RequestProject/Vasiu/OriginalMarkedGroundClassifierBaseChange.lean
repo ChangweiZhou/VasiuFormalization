@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedGroundClassifier
 import RequestProject.Vasiu.OriginalGroundClassifierBaseChangeComparison
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Canonical fixed-ground classifier under arbitrary coefficient change.
 The original full basis, three-unit, and smoothness are actually pulled back;
 none is supplied anew for the changed family. -/

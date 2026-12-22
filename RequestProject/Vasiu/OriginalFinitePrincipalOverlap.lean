@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalFinitePresentationAffineAtlas
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Finite common principal-open certificates for actual original affine
 intersections. Both localization structures use literal restriction maps.
 No descended ring maps, open immersions, or family are assumed. -/

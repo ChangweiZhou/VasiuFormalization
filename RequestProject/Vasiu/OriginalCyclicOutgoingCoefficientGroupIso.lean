@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalCyclicOutgoingKernelData
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeNestedKernelTransition
 import RequestProject.Vasiu.NativeCubicCyclicQuotientCoefficientCurveEq
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The SAME original outgoing families at two original source stages are
 compared by the produced coefficient quotient iso and actual nested-kernel
 marking equalities. No quotient/marked-family comparison is assumed. -/

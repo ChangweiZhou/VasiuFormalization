@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.UniversalMarkedPullbackEqualityIso
 import RequestProject.Vasiu.OriginalMarkedClassifierProjectedBasis
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Chosen classifier projections are natural under an ACTUAL marked
 isomorphism on the SAME base. The coefficient equality and comparison of
 chosen classifier isomorphisms are derived from their unique universal

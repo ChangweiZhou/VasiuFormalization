@@ -2,6 +2,12 @@ import RequestProject.Vasiu.RelativeIdentityGoodParameterLocus
 import RequestProject.Vasiu.OriginalLocalRelativeRigidity
 import Mathlib.AlgebraicGeometry.PullbackCarrier
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Openness of the actual identity-range good locus. The essential extra
 input is a literal zero-axis equality, not equality only on geometric points.
 Local scheme rigidity then proves every nearby parameter is good. -/

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrincipalRestrictionAwayBijective
 import RequestProject.Vasiu.CanonicalAwayBijectiveConjugation
 import RequestProject.Vasiu.FiniteCanonicalAwayCoverDescent
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Exact original common-principal certificates transported to the SAME
 ambient model map, with denominators defined from its given comparison. -/
 noncomputable section

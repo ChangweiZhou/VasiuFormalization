@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.LiftedEtaleCoverReductionMap
 import RequestProject.Vasiu.OriginalSmoothSourceLocalLift
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The original smooth source supplies a genuine local lift over a PRODUCED
 étale faithfully flat cover of the thickened test ring. Its actual test pullback
 is used only as the reduced étale cover. No map B→C is assumed. -/

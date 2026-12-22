@@ -3,6 +3,12 @@ import Mathlib.Algebra.Category.CommAlgCat.Basic
 import Mathlib.CategoryTheory.Yoneda
 import Mathlib.CategoryTheory.Types.Basic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The literal original marked-family quotient functor is represented by the
 actual integral coordinate algebra. Its source stays in Type 1; only the native
 representable Hom sets are lifted. No equation-presentation moduli are substituted. -/

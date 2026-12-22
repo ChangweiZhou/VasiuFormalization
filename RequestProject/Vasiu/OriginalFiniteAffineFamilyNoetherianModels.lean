@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalAffineAtlasCommonNoetherianModels
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A common coefficient model for any actual finite affine-open family.
 This includes finite principal overlap refinements with their literal structural algebras. -/
 noncomputable section

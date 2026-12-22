@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrincipalPartsCechWitness
 import RequestProject.Vasiu.OriginalPositiveDivisorFieldCechH1
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Every actual field unit cocycle is the difference
 of order-one divisor local sections. Their principal parts genuinely glue
 to an original global principal part. This is the geometric input to boundary

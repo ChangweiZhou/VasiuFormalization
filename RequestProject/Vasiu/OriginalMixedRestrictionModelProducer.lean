@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalMixedRelativeDimensionModelProducer
 import RequestProject.Vasiu.OriginalAffineRestrictionFunctorDescent
 import RequestProject.Vasiu.RelativeDimensionCoefficientStageMonotonicity
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! SAME mixed original polynomial models, smooth/relative-one data, and all
 actual restriction maps with literal identity/composition equations over ONE
 finite noetherian coefficient stage. No scheme gluing is asserted. -/

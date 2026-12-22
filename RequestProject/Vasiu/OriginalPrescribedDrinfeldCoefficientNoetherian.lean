@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldAlgebraChoice
 import RequestProject.Vasiu.StandardModularUniversalIsogenyInput
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Noetherianity of the actual original finite-level coefficient algebras.
 Only the original ground is assumed Noetherian; the chosen finite refinement
 and its literal coefficient scalar map are unchanged. No limit-ring claim. -/

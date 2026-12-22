@@ -3,6 +3,12 @@ import RequestProject.Vasiu.TensorOverlapMinusCorrection
 import RequestProject.Vasiu.ActualOverlapDifferenceCotangent
 import RequestProject.Vasiu.ReducedIdealCorrectionOverlapReadback
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual Hom correction equation produces literal equality on the
 original tensor overlap. The minus sign is checked against both ring readbacks. -/
 noncomputable section

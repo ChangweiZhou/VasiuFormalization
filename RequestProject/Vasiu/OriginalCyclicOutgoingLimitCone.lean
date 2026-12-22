@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalCyclicRaisedStageMaps
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldAffineLimit
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual outgoing cone on the SAME original affine-limit apex. Its
 legs use degree-raised stages and genuine proved outgoing transition squares. -/
 noncomputable section

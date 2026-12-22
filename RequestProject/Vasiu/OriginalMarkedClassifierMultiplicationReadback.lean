@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedClassifierPointedIso
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldBasisClassifier
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Higher markings retain their actual lower-three normalization through the
 SAME produced classifier isomorphism. No alternate group law is introduced. -/
 noncomputable section

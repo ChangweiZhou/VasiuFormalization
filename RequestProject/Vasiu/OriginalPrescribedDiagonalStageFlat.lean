@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionFaithfullyFlat
 import RequestProject.Vasiu.MappedUnramifiedDiagonalFlat
 import RequestProject.Vasiu.DiagonalIdealTensorMap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! ACTUAL flatness of each finite-stage diagonal quotient above the fixed
 base index. The scalar map is the original transition, the tensor map uses
 literal colimit inclusions, and its image ideal is proved equal to I_j. -/

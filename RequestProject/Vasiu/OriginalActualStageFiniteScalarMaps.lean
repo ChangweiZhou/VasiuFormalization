@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalActualStageScalarMap
 import RequestProject.Vasiu.OriginalActualStageScalarMapTransport
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Finitely many varying-source and varying-target maps
 at one common literal original stage, retaining each full comparison square. -/
 set_option autoImplicit false

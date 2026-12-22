@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalStageAtlasStructure
 import RequestProject.Vasiu.OriginalChartToStageNaturality
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual glued stage structure map is PRODUCED from the literal
 structural maps of all charts, with exact chart readbacks. -/
 noncomputable section

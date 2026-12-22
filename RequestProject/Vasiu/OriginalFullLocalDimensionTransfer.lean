@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalFullLocalNoetherian
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Dimension and maximal-ideal generator transfer for the actual contracted
 coefficient localization and actual full localization. The final implication
 retains the coefficient numerical regularity criterion as an explicit premise;

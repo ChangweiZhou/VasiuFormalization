@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalFinitePresentationAffineAtlas
 import RequestProject.Vasiu.FinitePresentationFamilyNoetherianModel
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! ONE common finitely generated integer coefficient ring for the actual
 original affine atlas and every pair overlap. Only algebra models are asserted;
 restriction maps, cocycles, and a descended scheme remain separate obligations. -/

@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalChartToStageNaturality
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual Cartesian affine-chart comparisons, and Cartesianity of EVERY
 original inclusion. Both come from the constructed comparison and literal
 restriction naturality, not from a local-isomorphism-only argument. -/

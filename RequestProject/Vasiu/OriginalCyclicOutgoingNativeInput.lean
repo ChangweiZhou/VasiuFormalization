@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalCyclicOutgoingSwapPoint
 import RequestProject.Vasiu.OriginalClassifierPointNativeSections
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual source data for same-direction cyclic iteration: the original
 finite stage pulled along Out is the NEW classifier-native source with the
 original ordered first-quotient images. No swap or old coefficient linearity. -/

@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalGenericBaseRatEquiv
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The literal arithmetic AtPrime inclusion and the generic Ore inclusion
 are the same morphism. No arithmetic algebra structure is replaced. -/
 noncomputable section

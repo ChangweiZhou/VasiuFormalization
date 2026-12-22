@@ -2,6 +2,12 @@ import RequestProject.Vasiu.DrinfeldMatrixSectionMapReadback
 import RequestProject.Vasiu.OriginalMarkedClassifierProjectedCombinations
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldPointsExt
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Symbolic classifier-point matrix readback. Only the literal already
 proved coefficient and two section equations are consumed; the chosen
 classifier's matrix compatibility is itself proved, not assumed. -/

@@ -3,6 +3,12 @@ import RequestProject.Vasiu.AbelianSchemeBaseChange
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.ResidueField
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The positive-divisor rank theorem on the literal base-changed abelian
 curve at an actual field point. This does not identify a fibre of a
 pushforward with these sections and does not assert relative base change. -/

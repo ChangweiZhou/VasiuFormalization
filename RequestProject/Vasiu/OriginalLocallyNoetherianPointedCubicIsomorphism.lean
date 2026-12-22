@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.LocalizedPointedCubicModelPayload
 import Mathlib.AlgebraicGeometry.Noetherian
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual cubic models near points of a locally noetherian base. The family is
 explicitly the iterated base change through a spectral affine chart; no
 identification with the pullback along the composite is implicit. -/

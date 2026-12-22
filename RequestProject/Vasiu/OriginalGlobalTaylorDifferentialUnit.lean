@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalGlobalStalkDifferentialFrame
 import RequestProject.Vasiu.PrincipalAugmentationTaylorDifferential
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The Taylor differential factor of the SAME supplied global frame is a unit.
 No stalk frame or unit factor is assumed. The actual augmentation and parameter
 remain supplied data, to be instantiated by the checked original producers. -/

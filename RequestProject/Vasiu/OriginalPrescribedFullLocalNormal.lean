@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedFullLocalDomain
 import RequestProject.Vasiu.OriginalPrescribedLocalPolynomialRepresentatives
 import RequestProject.Vasiu.NormalStageClearedFraction
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Normality of the actual original full-limit local rings, obtained by
 finite monic-equation descent. No Noetherian hypothesis on the full limit. -/
 noncomputable section

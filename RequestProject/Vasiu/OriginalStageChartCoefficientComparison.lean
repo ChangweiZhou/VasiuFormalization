@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalStageIntersectionAmbientPushout
 import RequestProject.Vasiu.OriginalStageSpecStructure
 
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-! Actual coefficient maps from ONE stage chart to its original sections,
 and the canonical right-tensor comparison retaining both coefficient legs. -/
 noncomputable section

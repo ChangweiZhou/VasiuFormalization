@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.ActualCechH0Kernel
 import RequestProject.Vasiu.OriginalDivisorFiniteFlatCechCover
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual family has a produced finite
 framed affine cover on which its H0 is the kernel of the original base-linear
 restriction difference. Neither finite generation of the Cech terms nor

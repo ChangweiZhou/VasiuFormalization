@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalFiniteStageAbelianSchemeModel
 import RequestProject.Vasiu.OriginalCoefficientAbelianPointedComparison
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A simple original-only noetherian abelian-model endpoint. The model is
 extracted from the SAME checked coefficient-stage certificate; its canonical
 base-change comparison is over the original base and preserves the original

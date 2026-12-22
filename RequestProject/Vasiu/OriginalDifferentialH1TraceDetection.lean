@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalOverlapResidueDetection
 import RequestProject.Vasiu.ParameterMapNumericalDifferentialTrace
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Detection of native original differential H1 by the actual numerical trace.
 This does not assert injectivity of the module-Ext forgetful comparison. -/
 noncomputable section

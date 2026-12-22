@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldAffineLimit
 import Mathlib.Algebra.Category.Ring.FilteredColimits
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual representatives in the literal original coordinate-ring colimit,
 including representatives above any prescribed original index. -/
 noncomputable section

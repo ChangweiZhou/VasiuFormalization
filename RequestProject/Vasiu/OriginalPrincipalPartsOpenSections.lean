@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalPrincipalPartsMatchedPullbackIso
 import RequestProject.Vasiu.ActualCechPushforwardTop
 import RequestProject.Vasiu.IdentityPrincipalPartsPushforwardBasis
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 noncomputable section
 universe u v
 open CategoryTheory AlgebraicGeometry Opposite

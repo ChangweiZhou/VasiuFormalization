@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalActualStageProperSmoothCommGroup
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /- Actual original-stage group construction. The final actual-stage witness retains original group
 compatibility, not just an underlying-scheme base-change isomorphism. -/
 set_option autoImplicit false

@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalCoefficientCarrierComparison
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Properness of the ORIGINAL scalar extension of each actual coefficient
 model. This does not assert properness of the coefficient model itself. -/
 noncomputable section

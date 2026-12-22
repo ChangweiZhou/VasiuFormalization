@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.FiniteFamilyActualRelativeDimensionStage
 import RequestProject.Vasiu.OriginalPrincipalSectionsRelativeDimension
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Refine every member of an actual finite original affine family into
 finitely many standard-smooth relative-dimension-one principal pieces. Any
 chosen actual fp models of all these pieces become relative-dimension-one

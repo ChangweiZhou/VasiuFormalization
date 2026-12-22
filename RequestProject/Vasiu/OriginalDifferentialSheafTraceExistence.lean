@@ -4,6 +4,12 @@ import RequestProject.Vasiu.PushforwardHomSectionMap
 import RequestProject.Vasiu.PushforwardDifferentialHomGluing
 import RequestProject.Vasiu.ProjectiveLineTwoChartCover
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual global differential trace for the SAME finite map to the actual
 projective line. Whole-chart traces are produced, canonically lifted to the
 original module sheaves, shown equal on the actual overlap, and glued.

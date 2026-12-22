@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalStageIntersectionTensorMap
 import RequestProject.Vasiu.OriginalStageIntersectionAmbientPushout
 import RequestProject.Vasiu.CoherentTensorLeftCoefficientPushout
 
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-! The ambient extension of the SAME actual stage tensor map is bijective.
 The original affine intersection supplies the pushout; no ambient isomorphism
 or arbitrary tensor comparison is supplied as a hypothesis. -/

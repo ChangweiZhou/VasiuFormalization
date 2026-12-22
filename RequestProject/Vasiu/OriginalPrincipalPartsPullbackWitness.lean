@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrincipalPartsMatchedPullbackIso
 import RequestProject.Vasiu.OriginalPrincipalPartsCechWitness
 import RequestProject.Vasiu.PullbackUnitSectionReadback
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Transport THIS actual source witness, with literal
 local lifts and ring pullbacks of overlap functions. No new unrelated witness
 is chosen; no global principal-part nonvanishing is asserted. -/

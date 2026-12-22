@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalMarkedFamilyIsoclass
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Equality of whole original marked families gives an actual native group
 isomorphism, preserving its literal carrier, structure and ordered markings. -/
 noncomputable section

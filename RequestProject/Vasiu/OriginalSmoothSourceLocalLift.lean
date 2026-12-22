@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.IdealQuotientBaseChangePushout
 import Mathlib.RingTheory.Smooth.Basic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A map from the actual test pullback of the ORIGINAL smooth algebra gives a
 local lift. The test pullback is not assumed smooth over the original ground,
 and no algebra structure B→C is introduced. Cover existence is handled separately. -/

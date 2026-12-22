@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalPrincipalThreeUnsignedSwapConjugation
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The constructed original principal-three conjugation is involutive,
 hence an actual automorphism of the original subgroup. -/
 noncomputable section

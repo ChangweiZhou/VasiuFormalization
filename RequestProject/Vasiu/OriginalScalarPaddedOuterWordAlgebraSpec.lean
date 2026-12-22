@@ -7,6 +7,12 @@ import RequestProject.Vasiu.OriginalClassifierPointMiddleMatrixCoefficientClassi
 import RequestProject.Vasiu.NativeCyclicMiddleMatrixSourceIsoClassifier
 import RequestProject.Vasiu.OriginalCyclicOutgoingSwapPoint
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Exact finite-stage word represented by the original prefix-middle algebra. -/
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra

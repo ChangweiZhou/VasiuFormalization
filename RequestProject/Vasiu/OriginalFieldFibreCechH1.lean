@@ -3,6 +3,12 @@ import RequestProject.Vasiu.CechH1IsoTransport
 import RequestProject.Vasiu.OriginalPositiveDivisorFieldCechH1
 import RequestProject.Vasiu.OriginalIdentityDivisorPullbackIso
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-!  Exact original field-fibre Cech H1:
 the sheaf is the actual pullback of the ORIGINAL positive identity divisor,
 and the cover is the inverse image of the ORIGINAL requested source cover.

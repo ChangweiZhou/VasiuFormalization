@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalCyclicOutgoingTransitionSquare
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionLaws
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Equal-level source refinement with the SAME target. This follows from
 the produced outgoing square, not from casts between chosen stage algebras. -/
 noncomputable section

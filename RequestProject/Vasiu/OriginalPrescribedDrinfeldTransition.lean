@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionCompatibility
 import RequestProject.Vasiu.SpecOverNativeAlgebraMap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual divisibility transitions of the prescribed full-level algebras.
 They are the UNIQUE lifts of the genuine unrefined transition through the
 closed cut, with native coefficient scalars and literal section readbacks.

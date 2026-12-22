@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalActualStageCompatibleCommGroup
 import RequestProject.Vasiu.GeometricallyConnectedSurjectiveDescent
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Genuine abelian model at the SAME original stage. Geometric connectedness
 is the original algebraically-closed-field fibre predicate, not connectedness
 of the total space. All original operation readbacks are retained. -/

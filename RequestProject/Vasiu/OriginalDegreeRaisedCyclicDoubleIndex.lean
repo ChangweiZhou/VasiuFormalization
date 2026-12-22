@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalThreeDivisibleDegreeRaise
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Literal quotient-by-three arithmetic for the original degree-raised
 index; no replacement cofinal system is used. -/
 noncomputable section

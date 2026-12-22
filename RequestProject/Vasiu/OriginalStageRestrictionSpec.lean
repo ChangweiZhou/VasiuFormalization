@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalAffineStageRing
 import RequestProject.Vasiu.OriginalRestrictionFunctorEqualOpenEquiv
 import Mathlib.AlgebraicGeometry.Pullbacks
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Spec of the SAME descended restriction functor and its equal-open
 isomorphisms. This is the literal categorical diagram used by native gluing. -/
 noncomputable section

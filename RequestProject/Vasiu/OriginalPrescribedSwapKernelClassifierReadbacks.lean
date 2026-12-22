@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalClassifierPointMatrixMap
 import RequestProject.Vasiu.OriginalPrescribedKernelSwapClassifierReadbacks
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The reverse side of the original swap/kernel square, split into opaque
 coefficient and ordered-column equations on the SAME chosen classifier. -/
 noncomputable section

@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalMarkedCarrierComparison
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual original marked elliptic families over a fixed coefficient ring.
 The bundle and its isomorphism-class quotient live in Type 1: no premature
 smallness, equation presentation, or classifier-based replacement is used. -/

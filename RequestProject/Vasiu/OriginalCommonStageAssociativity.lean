@@ -3,6 +3,12 @@ import RequestProject.Vasiu.CoefficientTripleTransitionComparison
 import RequestProject.Vasiu.CartesianOperationPullback
 import RequestProject.Vasiu.CoefficientStageLawReflection
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 noncomputable section
 universe u
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Opposite

@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeCoefficientMultiples
 import RequestProject.Vasiu.CyclicOriginalStageIndexArithmetic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual d*3 source pair and cyclic kernel generators agree under the
 original coefficient transition d*(3*N) to d*(3*M). No marking equality is
 supplied; both arise from the original full-level transition readbacks. -/

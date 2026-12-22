@@ -4,6 +4,12 @@ import RequestProject.Vasiu.OriginalActualStageFiniteDiagram
 import RequestProject.Vasiu.AbelianArbitraryDimensionFiniteAtlas
 import Mathlib.CategoryTheory.InducedCategory
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /- Actual-stage input producer, not a scheme-descent theorem.
 All chart algebras and restrictions are those of the original abelian scheme.
 No stage coherence or tensor isomorphism is assumed in the final producer. -/

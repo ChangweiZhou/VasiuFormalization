@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.LocalizedOriginalModuleBaseChange
 import RequestProject.Vasiu.CanonicalBaseChangeSourceOpenImmersions
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Global canonical base change for the ORIGINAL
 positive identity divisor over a noetherian affine spectrum. The target is
 arbitrary and every local input comes from the checked geometric producers. -/

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalClassifierPointMatrixCoefficient
 import RequestProject.Vasiu.OriginalClassifierPointMatrixReadbacks
 import Mathlib.Algebra.Algebra.Rat
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Morphism-form matrix readbacks over the unchanged rational ground.
 The affine algebra map is recovered from the actual Spec morphism; rational
 scalar compatibility follows from uniqueness, not an additional premise. -/

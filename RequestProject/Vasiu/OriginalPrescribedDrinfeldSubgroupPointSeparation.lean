@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldSubgroupQuotientProjection
 import RequestProject.Vasiu.TorsorSubgroupInvariantPointSeparation
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A full residual change element preserving an actual quotient point belongs
 to the literal subgroup. The proof uses canonical invariant tensors, not a
 geometric-point-only replacement of the quotient scheme. -/

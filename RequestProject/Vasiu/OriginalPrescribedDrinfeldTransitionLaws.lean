@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldTransition
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Identity and composition of the SAME prescribed transition, from its
 proved unique lifting property into the original cut. -/
 noncomputable section

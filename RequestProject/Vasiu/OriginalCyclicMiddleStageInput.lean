@@ -3,6 +3,12 @@ import RequestProject.Vasiu.NativeCyclicMiddleMatrixNormalizedInput
 import RequestProject.Vasiu.EqualModulusMatrixSectionReadback
 import RequestProject.Vasiu.GeneralLinearResidueMapComposition
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual outgoing-then-matrix maps produce the exact normalized middle
 classifier and both original projected columns. Equal-index transport is
 literal coefficient reduction, not dependent substitution of source data. -/

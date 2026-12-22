@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalTripleRefinedAtlasModels
 import RequestProject.Vasiu.OriginalRestrictionStageProperties
 import RequestProject.Vasiu.OriginalMixedRelativeDimensionModelProducer
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The ACTUAL mixed-family chart/pair/triple labels of the principal-refined atlas, with the additional Sum.inl injection feed
 native Scheme.GlueData. Only the two independently produced stage properties
 are inputs; all label equalities and gluing transitions are constructed. -/

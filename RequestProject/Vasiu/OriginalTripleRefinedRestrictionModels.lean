@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMixedRestrictionModelProducer
 import RequestProject.Vasiu.OriginalTripleRefinedAtlasModels
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Genuine original finite atlas, pairs, principal overlap pieces, triples,
 and standard-relative-one pieces share ONE coefficient-model restriction
 functor. Cover/localization descent and actual scheme gluing remain separate. -/

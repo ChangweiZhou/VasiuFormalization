@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalCommonCoefficientOperationReadbacks
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The canonical original-to-stage pair map, not an independently chosen
 comparison, identifies both multiplication sources. -/
 noncomputable section

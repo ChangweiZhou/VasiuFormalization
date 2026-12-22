@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalCyclicMiddleStageInput
 import RequestProject.Vasiu.NativeCyclicMiddleMatrixHigherSections
 import RequestProject.Vasiu.OriginalClassifierPointHigherHigherComparison
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual Out–matrix pullback of the next outgoing quotient is compared
 to the exact middle-matrix second family, with ordered higher readbacks. -/
 noncomputable section

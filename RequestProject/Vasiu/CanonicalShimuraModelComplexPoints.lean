@@ -159,7 +159,8 @@ theorem ComplexUniformization.equiv_galoisAction
     {X : RationalScheme} (U : ComplexUniformization K X)
     (σ : ComplexGalois) (z : ModularCurveShimura.ComplexShimuraPoints K) :
     U.equiv ((U.galoisAction).smul σ z) = σ • U.equiv z := by
-  simp [ComplexUniformization.galoisAction]
+  change U.equiv (U.equiv.symm (σ • U.equiv z)) = _
+  rw [U.equiv.apply_symm_apply]
 
 /-- Complex uniformization is invariant under isomorphism over `Spec ℚ`. -/
 noncomputable def ComplexUniformization.of_iso

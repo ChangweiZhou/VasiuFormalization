@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDiagonalIdeals
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual fixed-scalar quotient system of finite-stage diagonal relations.
 Its maps to the original limit ring are jointly surjective and have the native
 filtered-colimit eventual-zero property. Stage flatness is not assumed or claimed. -/

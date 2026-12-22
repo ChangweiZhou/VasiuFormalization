@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalTripleRefinedRestrictionModels
 import RequestProject.Vasiu.OriginalRestrictionCommonGlueStage
 import RequestProject.Vasiu.OriginalMixedTripleRefinedStageGlueData
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Genuine original-family coefficient data supporting native gluing.
 The SAME mixed models retain smoothness and distinguished relative-one
 pieces while all restriction maps and intersection squares acquire their

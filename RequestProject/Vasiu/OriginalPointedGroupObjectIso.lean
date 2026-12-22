@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPointedMorphismMultiplicationCompatibility
 import RequestProject.Crystalline.MultiplicationByN
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Native group-object packaging of the proved original pointed-morphism
 compatibility. The target retains its independently specified group law. -/
 noncomputable section

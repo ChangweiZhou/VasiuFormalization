@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalThreeDivisibleDrinfeldLevels
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Multiplication of the ORIGINAL three-divisible invertible-level index.
 This retains the full divisibility diagram; no sequence replaces it. -/
 noncomputable section

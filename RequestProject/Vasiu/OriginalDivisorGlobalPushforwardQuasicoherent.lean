@@ -2,6 +2,12 @@ import RequestProject.Vasiu.AffinePushforwardPresentation
 import RequestProject.Vasiu.OpenPushforwardRestriction
 import RequestProject.Vasiu.OriginalIdentityDivisorPullbackIso
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Native over-site descent of actual chart
 presentations, then original identity-divisor pushforward quasicoherence.
 Presentations are not finite; no relative finiteness or arbitrary H0 basechange. -/

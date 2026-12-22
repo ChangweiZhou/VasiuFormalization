@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionFiniteEtale
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionSurjective
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Faithful flatness for the actual original prescribed divisibility transition. All
 module statements use exactly its `toRingHom.toAlgebra` scalar structure.
 No surjectivity of the ring map itself is asserted or assumed. -/

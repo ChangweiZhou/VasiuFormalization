@@ -44,8 +44,13 @@ theorem factorization_index_eq_selected
     (hg : letI := PC.factor_commRing k; letI := PC.factor_algebra k;
       h = g.comp (PC.factorProjection k)) :
     k = selectedFactorIndex (P := PC) secC := by
-  have := existsUnique_algFactor_of_map_to_local (P := PC) secC |>.choose_spec.2 k;
-  convert this ⟨ t.comp g, by aesop ⟩
+  -- Lean 4.31: `convert` no longer closes the `choose` identification; apply it directly.
+  letI := PC.factor_commRing k
+  letI := PC.factor_algebra k
+  refine (existsUnique_algFactor_of_map_to_local (P := PC) secC).choose_spec.2 k
+    ⟨t.comp g, ?_⟩
+  rw [← hcomp, hg]
+  rfl
 
 /-- **Selected-factor map from compatible sections (`Vasiu_integral_models_streamlined.tex`,
 completed selected tower).**  An algebra map `C → D` compatible with maps to a
@@ -120,13 +125,16 @@ theorem selectedFactorMap_section_compatible
   constructor;
   · exact fun h => this.choose_spec.1;
   · intro h
-    have := selectedCompletedFactorSection_comp (P := PD) secD
-    have := selectedCompletedFactorSection_comp (P := PC) secC
+    have hDsec := selectedCompletedFactorSection_comp (P := PD) secD
+    have hCsec := selectedCompletedFactorSection_comp (P := PC) secC
     simp_all +decide [ funext_iff, AlgHom.ext_iff ];
     intro x
     obtain ⟨y, hy⟩ : ∃ y : C, PC.factorProjection (selectedFactorIndex secC) y = x := by
       exact PC.factorProjection_surjective _ x;
-    grind +suggestions
+    -- Lean 4.31: `grind +suggestions` no longer finds this; close it by hand.
+    subst hy
+    rw [h y, ← hDsec (f y), ← hCsec y]
+    exact DFunLike.congr_fun hsec y
 
 /-- **Identity compatibility (`Vasiu_integral_models_streamlined.tex`).**  The selected-factor
 map induced by an identity map and the same section is the identity.

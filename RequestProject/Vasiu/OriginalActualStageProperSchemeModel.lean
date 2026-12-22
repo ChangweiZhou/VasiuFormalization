@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalActualStageSchemeModel
 import RequestProject.Reuse.ActualStageAtlasSeparated
 import RequestProject.Reuse.FaithfulAffineBaseProperness
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Strengthening of the original actual-stage construction: SAME chosen
 stage, SAME glued scheme, SAME base map and comparison; adds properness only.
 No smoothness, group law, abelian-scheme descent, or purity assertion. -/

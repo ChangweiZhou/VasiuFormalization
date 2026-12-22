@@ -2,6 +2,12 @@ import RequestProject.Vasiu.NativeCyclicMiddleMatrixCoefficientClassifier
 import RequestProject.Vasiu.OriginalClassifierPointHigherMarkedComparison
 import RequestProject.Vasiu.OriginalCyclicMiddleStageInput
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! An actual original-source classifier point, with both original section
 readbacks, may prefix the outgoing/middle-matrix word. Its native source model
 is supplied by the classifier, not identified with an unrelated cubic. -/

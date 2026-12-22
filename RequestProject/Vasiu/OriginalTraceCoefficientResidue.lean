@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalOverlapTraceResidue
 import RequestProject.Vasiu.OverlapTraceFunctionCoefficient
 import RequestProject.Vasiu.LaurentVectorResidue
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The literal coefficient(-1) of the actual overlap trace equals the
 checked Laurent-vector residue pairing. No numerical pairing is supplied. -/
 noncomputable section

@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalTestLocalLiftFaithfullyFlatDescent
 import RequestProject.Vasiu.OriginalSmoothSourceEtaleLocalCover
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Original test maps lift globally: the étale faithfully flat local cover,
 local smooth-source lift, actual difference/cocycle, Hom correction, and final
 faithfully flat descent are all produced. No local cover, map, or cocycle is

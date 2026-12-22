@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalDivisorGlobalLeadingKernel
 import RequestProject.Vasiu.ModulePushforwardChartRestriction
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Native base-linear leading coefficients. The source retains its native
 pushforward Γ(S,V)-module action. Only chart sections are restricted along
 the ACTUAL structure map, and the actual identity augmentation returns to R. -/

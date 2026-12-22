@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.StandardModularUniversalDrinfeldTower
 import RequestProject.Vasiu.StandardModularUniversalCoordinateMarking
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The three-divisible part of the ORIGINAL invertible-level index. It is
 nonempty, directed, and order-cofinal by multiplication by three. These are
 integer divisibility levels, not an identification with compact-open adelic

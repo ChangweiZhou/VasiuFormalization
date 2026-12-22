@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalPrescribedStageSwapHigherComparison
 import RequestProject.Vasiu.OriginalCyclicOutgoingGroundTransition
 import RequestProject.Vasiu.OriginalMarkedClassifierVaryingSourceSquare
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual exchanged-marking classifier commutes with the original
 finite-stage transitions. All marked comparisons come from the unchanged
 universal family; no classifier compatibility is assumed. -/

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedStageMatrixPoint
 import RequestProject.Vasiu.OriginalPrescribedStageMatrixSwapSections
 import RequestProject.Vasiu.OriginalMarkedClassifierMatrixSwap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Exact new-classifier and ordered section readbacks at unsigned J,
 compared to the already defined actual stage swap. -/
 noncomputable section

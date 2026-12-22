@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalFullLocalFlatRestriction
 import RequestProject.Vasiu.PinnedLocalCompletionFaithfullyFlat
 import RequestProject.Vasiu.FaithfullyFlatNoetherianDescent
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Exact remaining completion gate for the literal original full localization.
 Both completion hypotheses are explicit. This reduction does not assert that
 they have already been proved, and does not change any original target. -/

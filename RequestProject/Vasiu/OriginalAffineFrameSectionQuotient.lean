@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalAffineFrameSectionExact
 import RequestProject.Vasiu.ModuleFramePrincipalParts
 import Mathlib.LinearAlgebra.Isomorphisms
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! # The literal affine section quotient of the original sheaf cokernel
 
 The equivalence is linear over the original affine coordinate ring and

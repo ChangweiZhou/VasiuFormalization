@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldSubgroupInvariantFiniteEtale
 import RequestProject.Vasiu.FiniteEtaleInvariantQuotientProjection
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual map from an original prescribed stage to its literal subgroup
 invariant quotient. Its scalar triangle, finite étaleness and surjectivity are
 proved from the original transition, without a supplied quotient package. -/

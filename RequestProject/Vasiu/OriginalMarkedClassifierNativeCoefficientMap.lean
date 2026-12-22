@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedClassifierNativeSections
 import RequestProject.Vasiu.NativeCubicBaseChangeCoefficientProjection
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Pin the domain of the literal coefficient projection before composing
 native sections, avoiding expansion of a chosen classifier in type inference. -/
 noncomputable section

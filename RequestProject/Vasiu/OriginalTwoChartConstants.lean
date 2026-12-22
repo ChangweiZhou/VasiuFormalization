@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalFieldGlobalConstants
 import RequestProject.Vasiu.ProjectiveLineTwoChartCover
 import RequestProject.Vasiu.ModuleLocalHomGluing
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Compatible functions on the two WHOLE inverse-image charts of the same
 map are restrictions of one original K-constant. The cover and global
 constant theorem are produced from the actual geometry. -/

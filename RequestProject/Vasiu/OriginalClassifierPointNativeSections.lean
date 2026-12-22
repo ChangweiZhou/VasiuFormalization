@@ -4,6 +4,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeSectionProjection
 import RequestProject.Vasiu.NativeCubicCyclicCoefficientBasis
 import RequestProject.Vasiu.NativeCubicCurveIdentityBasisTransport
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The arbitrary old-stage section transported along a classifier point is
 exactly the normalized actual marking, by the two Cartesian projections. -/
 noncomputable section

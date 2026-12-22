@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalMarkedUniversalLocalData
 import RequestProject.Vasiu.MarkedCartesianLocalCompatibility
 import RequestProject.Vasiu.CartesianCarrierGluingSections
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The original marked abelian curve is the actual pullback of the original
 universal native family. The classifier, carrier iso, and all three section
 readbacks are produced from the original data alone. Universe-zero scope. -/

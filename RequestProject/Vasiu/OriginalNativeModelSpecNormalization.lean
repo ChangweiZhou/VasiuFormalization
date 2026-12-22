@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPointedNativeWeierstrassModel
 import RequestProject.Vasiu.AbelianSchemeBaseChange
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Exact normalization of an affine-base pointed native model to the
 literal spectrum of its section ring. The same curve and original carrier
 comparison are retained; no new presentation or group law is chosen. -/

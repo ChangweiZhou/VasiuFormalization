@@ -4,6 +4,12 @@ import RequestProject.Vasiu.PointedCarrierIsoActualBaseChange
 import RequestProject.Vasiu.SeparatedOfOverBaseCarrierIso
 import RequestProject.Vasiu.WeierstrassCubicCommGroupScheme
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Genuine group isomorphisms to the independently constructed native
 Weierstrass group law, over the actual affine base. Target separatedness is
 transferred from the original family through the produced carrier iso. -/

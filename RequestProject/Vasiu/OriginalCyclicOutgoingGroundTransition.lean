@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldCyclicOutgoingMap
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldTransition
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The original finite-stage transition as an algebra map over the original
 ground, with EXACTLY the composed ground scalars used by outgoing classifiers. -/
 noncomputable section

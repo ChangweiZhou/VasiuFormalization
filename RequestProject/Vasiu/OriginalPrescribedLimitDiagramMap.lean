@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldAffineLimit
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Functorial endomorphisms and automorphisms of the SAME literal affine
 limit apex. Compatibility is explicit only in this helper; concrete residual
 actions must discharge it using their actual transition equivariance. -/

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalScalarPaddedMatrixPrefixMiddleBridge
 import RequestProject.Vasiu.OriginalClassifierPointMatrixCoefficient
 import RequestProject.Vasiu.OriginalClassifierPointMatrixReadbacks
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual final right-matrix readbacks for the scalar-padded
 original word. The target family is genuinely re-marked by Q_i modulo 3,
 and both projected labels are the Q_i columns at the actual target level.

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalAffineGenericDifferential
 import RequestProject.Vasiu.FieldDifferentialTrace
 import RequestProject.Vasiu.DominantFunctionFieldNaturality
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The generic trace projection formula for the LITERAL section scalar
 pulled back by g. The generic scalar square is derived from germ naturality,
 not supplied as a comparison premise. -/

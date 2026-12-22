@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalAffineDifferentialEquiv
 import Mathlib.AlgebraicGeometry.Stalk
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual structural K/affine-section/stalk scalar compatibility at ANY
 original point. This is not a chosen replacement stalk action. -/
 noncomputable section

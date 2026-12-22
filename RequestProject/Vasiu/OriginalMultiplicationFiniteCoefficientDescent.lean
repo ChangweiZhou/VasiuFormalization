@@ -2,6 +2,12 @@ import RequestProject.Vasiu.FiniteCoefficientMorphismDescent
 import RequestProject.Vasiu.OriginalProductBaseChangeComparison
 import RequestProject.Crystalline.AbelianSchemeCore
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The SAME original multiplication descends to an actual multiplication
 on a finite coefficient base change. No group equations are asserted here. -/
 noncomputable section

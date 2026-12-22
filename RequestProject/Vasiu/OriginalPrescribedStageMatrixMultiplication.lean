@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedStageMatrixCompositionReadbacks
 import RequestProject.Vasiu.OriginalPrescribedPointEqualityReceiver
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Multiplication for the ACTUAL arbitrary matrix classifier maps on the
 SAME original stage. The coefficient and marking equalities are produced by
 actual classifier pullback and matrix-marked carrier comparisons. -/

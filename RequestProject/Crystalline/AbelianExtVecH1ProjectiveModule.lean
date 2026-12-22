@@ -361,9 +361,10 @@ theorem IsMorphismOverLF.baseChangeByProjectiveModule
           (ModuleVectorGroup.specAlg R R')).overHom =
       (X.kerIso.baseChangeIso
         (ModuleVectorGroup.specAlg R R')).overHom := by
-    simpa only [extensionKerMapBaseChange,
-      ← GroupSchemeHomOver.overHom_comp] using
-      congrArg GroupSchemeHomOver.overHom hk1
+    have hSimpa := congrArg GroupSchemeHomOver.overHom hk1
+    simp only [extensionKerMapBaseChange,
+      ← GroupSchemeHomOver.overHom_comp] at hSimpa ⊢
+    exact hSimpa
   have hfbcmon : IsMonHom
       (D.extensionHomBaseChange (R' := R') f) := by
     dsimp [extensionHomBaseChange]

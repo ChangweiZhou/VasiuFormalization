@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrincipalPartsOpenSections
 import Mathlib.Algebra.Module.Projective
 import Mathlib.Algebra.Module.FinitePresentation
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! UNCOMPILED CANDIDATE. Actual original divisor open sections, with exact
 open coefficient-ring transport. -/
 noncomputable section

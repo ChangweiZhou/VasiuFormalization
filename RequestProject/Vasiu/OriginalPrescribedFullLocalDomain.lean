@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalLevelThreeCoefficientSmooth
 import RequestProject.Reuse.AnthropicSmoothLocalNormal
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldFiniteEtale
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual full-limit localizations are domains. Finite stage local rings are
 normal domains, but this module claims only the domain part for the full ring.
 No local Noetherian or healthy-test assertion is made. -/

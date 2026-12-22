@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalMixedGluingModelProducer
 import RequestProject.Vasiu.OriginalMixedPrincipalCoverStageExtension
 import RequestProject.Vasiu.OriginalAffinePairDiagonalCertificateExtension
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Original-only producer retaining the actual descended principal cover,
 then obtaining gluing properties without replacing chosen models or maps. -/
 noncomputable section

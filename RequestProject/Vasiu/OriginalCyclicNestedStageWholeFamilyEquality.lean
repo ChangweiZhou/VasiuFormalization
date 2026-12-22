@@ -4,6 +4,12 @@ import RequestProject.Vasiu.OriginalClassifierNativeHigherFamily
 import RequestProject.Vasiu.ClassifierNativeHigherFamilyEquality
 import RequestProject.Vasiu.OriginalMarkedFamilyEqualityGroupIso
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Explicit equality of the WHOLE actual nested second family with the exact
 classifier-native boundary. No dependent native section-transport equality is
 checked at the large finite-stage specialization. -/

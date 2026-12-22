@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedFamilySwap
 import RequestProject.Vasiu.OriginalMarkedFamilyBaseChange
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Exchanging the ordered markings preserves an actual base-change marked
 comparison, on the identical family isomorphism. Pure symbolic family lemma. -/
 noncomputable section

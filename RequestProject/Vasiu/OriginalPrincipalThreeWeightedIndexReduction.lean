@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrincipalThreeWeightedDiagonalResidues
 import RequestProject.Vasiu.AwayPrincipalThreeCompatibleKernelHom
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual inverse-residue action at an original index has the required
 triangular degree reduction and trivial mod-three reduction. -/
 noncomputable section

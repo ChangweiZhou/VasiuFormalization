@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrincipalRestrictionImageUnit
 import RequestProject.Vasiu.CanonicalPrincipalLocalizationEventually
 import RequestProject.Vasiu.CanonicalAwayBijectiveConjugation
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A genuine original principal-piece comparison produces an exact
 localization stage, preserving its literal principal-open image. -/
 noncomputable section

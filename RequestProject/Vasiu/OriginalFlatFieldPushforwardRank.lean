@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalDivisorFlatPushforwardTop
 import RequestProject.Vasiu.OriginalFibrePositiveDivisorRank
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual pushforward tensor rank at flat field-valued base maps.
 This joins the actual flat comparison with the original field divisor dimension.
 Flatness is essential here: arbitrary residue maps are not covered. -/

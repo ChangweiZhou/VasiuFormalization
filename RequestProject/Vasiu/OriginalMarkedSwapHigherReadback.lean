@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalMarkedComparisonSwapBaseChange
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Higher-section equations are unchanged by exchanging only the full-three
 markings. All dependent family projections are reduced at symbolic families. -/
 noncomputable section

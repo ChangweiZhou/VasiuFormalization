@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalComplementaryStageNativeComparison
 import RequestProject.Vasiu.OriginalStageNativeIntrinsicSectionComparison
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual return from the complementary final quotient to the unchanged
 original finite-stage family, with its literal higher-section readbacks. -/
 noncomputable section

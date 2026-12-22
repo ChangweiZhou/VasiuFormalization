@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalAffineFrameCokernel
 import RequestProject.Vasiu.ModuleOpenImmersionExact
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! # Exactness and liftability on the original affine open itself
 
 The actual affine chart comparison descends through the canonical chart

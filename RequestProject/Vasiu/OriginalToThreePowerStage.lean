@@ -3,6 +3,12 @@ import RequestProject.Vasiu.UniversalPrescribedBasisClassifier
 import RequestProject.Vasiu.UniversalPrescribedThreePowerPointsExt
 import RequestProject.Vasiu.UniversalPrescribedThreePowerTransition
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual basis-classifier maps from original 3-power stages. Not cofinality. -/
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra GoodReductionJacobian

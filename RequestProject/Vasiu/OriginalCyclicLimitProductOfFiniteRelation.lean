@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalThreeDegreeRaiseComposition
 import RequestProject.Vasiu.OriginalCyclicLimitProductProjection
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Conditional receiver only: actual finite quotient-composition geometry
 must produce the stated relation before multiplicativity is asserted. -/
 noncomputable section

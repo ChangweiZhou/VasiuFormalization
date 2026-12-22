@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalDifferentialH1Functional
 import RequestProject.Vasiu.ProjectiveLineTwoChartCover
 import RequestProject.Vasiu.ModuleExtToAbelianH
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Numerical trace on ORIGINAL differential cohomology, using the actual
 finite-map cover and an actual global sheaf trace. Chart vanishings, affineness,
 and the cover are derived. This is additive; no K-action on native H'1 or

@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedClassifierProjectionBaseChange
 import RequestProject.Vasiu.OriginalMarkedClassifierPrescribedTransition
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Intermediate varying-source square receiver. Actual marked-family and
 section comparisons are explicit here; coefficient/classifier compatibility
 is DERIVED, not an additional input. Original-stage applications must produce

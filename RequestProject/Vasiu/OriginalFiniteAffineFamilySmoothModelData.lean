@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalFiniteAffineFamilyNoetherianModels
 import RequestProject.Vasiu.OriginalFiniteAffineModelsCommonSmoothStage
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Chosen actual polynomial models retain their literal original-chart
 comparison maps, and all become smooth at one constructed coefficient stage. -/
 noncomputable section

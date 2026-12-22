@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalPointedGroupObjectIso
 import RequestProject.Vasiu.SeparatedOfOverBaseCarrierIso
 import RequestProject.Vasiu.WeierstrassCubicCommGroupScheme
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The produced universal-family comparison respects the independently
 constructed native group law. Neither group compatibility nor a local model
 is assumed. The two original marked sections and every multiplication map

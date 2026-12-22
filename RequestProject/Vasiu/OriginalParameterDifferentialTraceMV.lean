@@ -2,6 +2,12 @@ import RequestProject.Vasiu.ParameterMapNumericalDifferentialTrace
 import RequestProject.Vasiu.OriginalDifferentialPrincipalPartsMV
 import RequestProject.Vasiu.OriginalFiniteSeparatingParameter
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Evaluation on the ORIGINAL differential obstruction, using the SAME
 supplied global differential and SAME principal-parts MV witness. The final
 A-only producer chooses its finite separating map once, before all orders and

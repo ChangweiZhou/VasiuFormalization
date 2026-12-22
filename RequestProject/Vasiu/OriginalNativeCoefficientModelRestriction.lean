@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.NativeModelCoefficientRestrictionIso
 import RequestProject.Vasiu.AbelianSchemeIteratedBaseChangeIso
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The coefficient-changed native model is identified with the DIRECT
 original basechange, not just with an iterated replacement carrier. -/
 noncomputable section

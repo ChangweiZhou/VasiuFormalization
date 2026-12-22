@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalCoefficientProperCommGroupCertificate
 import RequestProject.Vasiu.GeometricallyConnectedBaseChange
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! An actual abelian core on the SAME assembled coefficient group scheme.
 The existing proper/smooth model certificate retains the original carrier
 comparison and all three operation readbacks; no operations are reselected. -/

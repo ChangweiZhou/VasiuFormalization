@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalFieldCechBoundaryGeneration
 import RequestProject.Vasiu.OriginalPrincipalPartsAffineLift
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual degree-zero and degree-one original
 principal-parts rows. Injectivity and exactness are sectionwise; surjectivity
 is the proved original affine lifting theorem. No cover/H1 conclusion assumed. -/

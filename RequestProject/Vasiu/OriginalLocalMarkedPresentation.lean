@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalLocalNativeMarkedModel
 import RequestProject.Vasiu.StandardModularLevelThreeMarkedProjectiveChange
 import RequestProject.Vasiu.SectionGeometricFibreNonempty
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Bundle the actual local native marking into the existing marked-presentation
 consumer, preserving the original sections and the literal coefficient ring. -/
 noncomputable section

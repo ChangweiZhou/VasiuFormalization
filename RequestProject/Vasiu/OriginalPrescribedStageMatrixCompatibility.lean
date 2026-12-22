@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalPrescribedStageMatrixHigherComparison
 import RequestProject.Vasiu.OriginalCyclicOutgoingGroundTransition
 import RequestProject.Vasiu.OriginalMarkedClassifierVaryingSourceSquare
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual arbitrary matrix classifier points commute with the original
 finite transitions whenever their actual residue matrices are compatible.
 The new classifier coefficient square is derived from the marked comparison. -/

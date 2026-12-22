@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalActualStageFiniteScalarMaps
 import RequestProject.Vasiu.OriginalActualStageTensorInjective
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A finite diagram of actual scalar-extended algebras
 descends with identity and composition laws produced by faithful reflection.
 No coherence of the chosen stage maps is supplied as a premise. -/

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalThreeDivisibleLimitCofinality
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldAffineLimit
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldPointsExt
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-!
 UNCOMPILED_WORKING: actual map from the original prescribed limit to the
 unrestricted universal Drinfeld limit. The finite-level maps are the original

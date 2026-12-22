@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalActualTailMorphismDescent
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /- Actual original-tail descent. Finite families of genuine scheme maps descend at one
 common actual tail object, retaining the original fixed-target readbacks. -/
 set_option autoImplicit false

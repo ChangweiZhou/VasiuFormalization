@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDiagonalStageFlat
 import RequestProject.Foundations.DirectedSystemFlatness
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The native multiplication map of the SAME original limit tensor square
 is flat. Its fixed-scalar diagonal quotient system has actual flat stages,
 actual representatives, and actual eventual-zero witnesses. No WeaklyEtale

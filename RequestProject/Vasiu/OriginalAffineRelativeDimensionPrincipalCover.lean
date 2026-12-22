@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalAffineAtlasSmooth
 import Mathlib.RingTheory.RingHom.Locally
 import Mathlib.RingTheory.Smooth.NoetherianDescent
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The original relative-dimension-one hypothesis produces a finite principal
 cover by genuinely standard-smooth relative-dimension-one affine algebras.
 Plain smoothness alone is not used to infer the dimension. -/

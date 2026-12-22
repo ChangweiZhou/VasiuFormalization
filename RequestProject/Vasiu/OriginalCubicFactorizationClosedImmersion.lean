@@ -6,6 +6,12 @@ import RequestProject.Vasiu.SameCubicChartTwoNakayama
 import RequestProject.Vasiu.CubicChartSectionSurjectiveClosedImmersion
 import RequestProject.Vasiu.FilteredCubicClosedImmersionOfCharts
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Closed immersion of the SAME original-family filtered cubic factor.
 All local chart maps, their finiteness, and chart-two surjectivity are produced
 from the shared normalized filtration and the actual supported map. -/

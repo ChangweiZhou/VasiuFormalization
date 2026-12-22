@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldOverLimitCone
 import RequestProject.Conditional.AffineTowerLimitFaithfullyFlat
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Every literal projection of the original prescribed affine limit is flat
 and surjective, by the native affine-tower theorem on the SAME checked cone. -/
 noncomputable section

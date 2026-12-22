@@ -5,6 +5,12 @@ import Mathlib.RingTheory.Unramified.LocalRing
 import Mathlib.RingTheory.Flat.Localization
 import Mathlib.RingTheory.RingHom.Flat
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Flatness of the actual full localization and essential finite-type,
 unramified local stage algebras over its contracted coefficient localization. -/
 noncomputable section

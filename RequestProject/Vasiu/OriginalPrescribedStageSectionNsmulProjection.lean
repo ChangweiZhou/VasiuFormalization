@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedStageMarkedFamily
 import RequestProject.Vasiu.NativeBaseChangeSectionNsmulProjection
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Arbitrary original stage-family sections commute with scalar
 multiplication under the ACTUAL universal Cartesian projection. -/
 noncomputable section

@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.AwayIntegralUnsignedSwapConjugation
 import RequestProject.Vasiu.AwayPrincipalThreeCompatibleKernelHom
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual unsigned-swap conjugation preserves the ORIGINAL represented K3.
 The conjugating swap itself is not asserted to belong to K3. -/
 noncomputable section

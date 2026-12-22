@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalDifferentialMayerVietorisExact
 import Mathlib.Algebra.Group.Subgroup.Basic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Additive descent to the ORIGINAL native H'1 through actual Mayer--Vietoris
 surjectivity and its literal first-minus-second kernel. No K-module structure
 on H'1 and no Ext comparison injectivity is asserted. -/

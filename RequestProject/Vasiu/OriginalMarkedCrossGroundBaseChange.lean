@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalMarkedClassifierCrossGround
 import RequestProject.Vasiu.OriginalMarkedClassifierIsoProjection
 import RequestProject.Vasiu.OriginalMarkedClassifierProjectionBaseChange
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Cross-ground classifier equations derived from an actual marked carrier
 comparison. This is a receiver for the produced coefficient-family iso, not
 an assumption of classifier naturality. -/

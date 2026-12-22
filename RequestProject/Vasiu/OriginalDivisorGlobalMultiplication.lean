@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalDivisorBilinearOverlap
 import RequestProject.Vasiu.IdentityIdealModuleFrames
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual graded products of original divisor sections on EVERY open.
 The Cartier chart cover, local products, overlap equalities and target sheaf
 gluing are all produced. No rational-function realization is assumed. -/

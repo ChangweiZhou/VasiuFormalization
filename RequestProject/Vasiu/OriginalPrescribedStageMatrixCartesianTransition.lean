@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedStageMatrixCartesianProjections
 import RequestProject.Vasiu.OriginalPrescribedStageSectionNsmulProjection
 import RequestProject.Vasiu.OriginalPrescribedStageTransitionRawMatrices
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual original universal Cartesian projection equation for each
 lowered matrix column. No pointed homomorphism between large stage families
 is constructed or kernel-converted. -/

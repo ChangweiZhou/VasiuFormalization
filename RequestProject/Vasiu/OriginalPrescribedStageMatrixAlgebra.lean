@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedStageMatrixPoint
 import RequestProject.Vasiu.SpecOverNativeAlgebraMap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The arbitrary matrix stage map preserves the original ground algebra,
 not the old coefficient algebra. This is the literal scalar map used by
 subsequent classifier pullback comparisons. -/

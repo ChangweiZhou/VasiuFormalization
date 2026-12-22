@@ -2,6 +2,12 @@ import RequestProject.Vasiu.CartesianUnitInverseWords
 import RequestProject.Vasiu.OriginalCoefficientUnitInverseWordReadbacks
 import RequestProject.Vasiu.FiniteCoefficientFiniteEqualityDescent
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The four genuine unit/inverse laws hold at ONE later coefficient stage
 for the canonically pulled-back SAME original operations. Associativity and
 commutativity are not asserted by this endpoint. -/

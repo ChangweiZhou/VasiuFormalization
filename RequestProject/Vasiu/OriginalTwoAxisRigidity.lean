@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalAllFibreConstantRigidity
 import RequestProject.Vasiu.ConnectedFibreClopenSectionCoverage
 import RequestProject.Vasiu.SectionOneAxisCartesian
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual two-axis rigidity for an original abelian curve. Both axes are
 literal scheme morphisms. The good locus is clopen via the original family;
 connected parameter fibres cover it, and local scheme rigidity glues the

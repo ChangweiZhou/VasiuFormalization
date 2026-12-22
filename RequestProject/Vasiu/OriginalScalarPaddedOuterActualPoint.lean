@@ -4,6 +4,12 @@ import RequestProject.Vasiu.OriginalScalarPaddedOuterMatrixNormalization
 import RequestProject.Vasiu.CyclicMiddleMatrixEqualInputOuterReadbacks
 import RequestProject.Vasiu.NativeScalarPaddedOuterPrescribedPoint
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Identification of the actual original finite word with
 the native scalar-padded outer prescribed point, on the actual original upper
 curve. All bases and target divisibility are produced; only the genuine

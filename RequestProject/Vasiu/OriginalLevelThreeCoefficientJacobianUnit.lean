@@ -2,6 +2,12 @@ import RequestProject.Vasiu.StandardModularIntegralUniversalCurve
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual B-Jacobian of the original coefficient presentation is a unit
 when 3 is a unit in the ground ring. This concerns the moduli coefficient
 scheme, not the elliptic family over it. -/

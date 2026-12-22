@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalIdentityDivisorQuasicoherent
 import RequestProject.Vasiu.DonorAffineQuasicoherentLocalization
 import RequestProject.Vasiu.AbelianSheafExt
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual affine H1 vanishing for the ORIGINAL identity-divisor sheaf.
 Quasicoherence is derived from its produced local frames and localization
 from genuine affine denominators. No QC, H1, or global-frame premise. -/

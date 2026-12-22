@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalCyclicComplementaryStageData
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The proved complementary comparison specialized to the SAME original
 finite-stage native curve and actual upper marking. -/
 noncomputable section

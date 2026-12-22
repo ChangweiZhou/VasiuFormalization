@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalOperationCommutativityWord
 import RequestProject.Vasiu.OriginalCoefficientUnitInverseWordReadbacks
 import RequestProject.Vasiu.CartesianUnitInverseWords
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The SIX genuine group equations of the SAME original operation payload,
 indexed by their actual fixed source schemes. No stage equations assumed. -/
 noncomputable section

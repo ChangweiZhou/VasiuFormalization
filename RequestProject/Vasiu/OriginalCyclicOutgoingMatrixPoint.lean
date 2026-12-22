@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalClassifierPointMatrixCoefficient
 import RequestProject.Vasiu.OriginalClassifierPointMatrixReadbacks
 import RequestProject.Vasiu.OriginalPrescribedStageMatrixAlgebra
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual Out followed by an arbitrary original matrix stage map:
 new classifier coefficient and both ordered higher columns are produced. -/
 noncomputable section

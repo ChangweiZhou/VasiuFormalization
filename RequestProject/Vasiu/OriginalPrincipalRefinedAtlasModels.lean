@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalFiniteAffineFamilyNoetherianModels
 import RequestProject.Vasiu.OriginalFinitePrincipalOverlap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A finite actual principal refinement of the original affine atlas,
 with ONE common coefficient ring for all charts, pair overlaps, and pieces.
 No descent of restrictions, localization isomorphisms, or cocycles is asserted. -/

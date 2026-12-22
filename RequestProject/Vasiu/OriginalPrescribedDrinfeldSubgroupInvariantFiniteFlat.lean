@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldKernelAlgebraTorsor
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionFaithfullyFlat
 import RequestProject.Vasiu.TorsorSubgroupInvariantFiniteFlat
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Literal subgroup-invariant algebras of the original prescribed transitions.
 The canonical torsor and faithfully flat scalar structure are produced, not inputs.
 No normality of the subgroup or invertibility of its order is assumed. -/

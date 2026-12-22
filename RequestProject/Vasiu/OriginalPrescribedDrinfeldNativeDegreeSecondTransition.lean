@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeCyclicMarkingTransition
 import RequestProject.Vasiu.NativeSectionNestedMultiple
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual degree-weighted SECOND outgoing level-three source label is
 [degree]([N]B), not an assumed compatibility of quotient markings. -/
 noncomputable section

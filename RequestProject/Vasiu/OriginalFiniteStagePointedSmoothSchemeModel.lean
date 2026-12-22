@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalFiniteStageSmoothQcfpSchemeModel
 import RequestProject.Vasiu.OriginalIdentityFiniteCoefficientDescent
 import RequestProject.Vasiu.PointedIteratedPullbackComparison
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! An original-only noetherian smooth relative-one qcfp model carrying the
 actual descended identity section, with literal pointed base-change readback.
 Neither properness nor group operations at the stage are asserted. -/

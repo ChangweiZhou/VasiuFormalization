@@ -34,7 +34,7 @@ theorem pushforwardBaseChangeHom_top_bijective_of_tensor_comparison
   have hcomp (x : Γ(T,⊤) ⊗[Γ(S,⊤)] Γ((Scheme.Modules.pushforward p).obj M,⊤)) :
       β (G x) = E x := by
     induction x using TensorProduct.induction_on with
-    | zero => simp
+    | zero => rw [map_zero G]; exact ((ConcreteCategory.hom β).map_zero).trans (map_zero E).symm
     | tmul d s =>
       rw [hG,hE]
       exact pushforwardBaseChangeHom_top p q f g h M d s

@@ -2,6 +2,12 @@ import RequestProject.Reuse.SaturatedExtensibleObligations
 import RequestProject.Vasiu.OriginalProjectionIntegral
 import RequestProject.Vasiu.OriginalLevelThreeCoefficientSmooth
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Saturation of any original extensible open at a literal original stage.
 No QC or Noetherianity of the full scheme is assumed. These are exactly the
 flatness/generic-fibre/stalk-dimension fields of IsExtensiblePair, stated

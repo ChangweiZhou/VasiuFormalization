@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalActualStageTensorComparison
 import RequestProject.Vasiu.OriginalActualStageProjectionFpqc
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Literal tensor-to-full maps are injective, from the proved original fpqc
 projection. The tensor map is identified with faithfully flat base change via
 the canonical cancellation equivalence; no transition injectivity is assumed. -/

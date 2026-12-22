@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedLimitIntegral
 import Mathlib.RingTheory.Etale.Basic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual coefficient algebra structure and algebra maps on the literal ring
 colimit. These are the original structural map, not a replacement colimit. -/
 noncomputable section

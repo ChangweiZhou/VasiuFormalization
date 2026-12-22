@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalPrescribedLimitIntegral
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /- Integrality of the literal original level projection,
 obtained by separated postcomposition cancellation from its actual base map. -/
 set_option autoImplicit false

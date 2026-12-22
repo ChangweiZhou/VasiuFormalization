@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalCyclicKernelReindexCoefficientClassifier
 import RequestProject.Vasiu.NativeCyclicHigherReindexClassifier
 import RequestProject.Vasiu.OriginalMarkedClassifierProjectedCombinations
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Original finite kernel reindexing fixes the outgoing coefficient and acts
 on its actual higher labels by the companion matrix D B=A D. -/
 noncomputable section

@@ -4,6 +4,12 @@ import Mathlib.Algebra.Polynomial.Degree.SmallDegree
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! An explicit standard-etale polynomial pair over R[C].
 This module constructs the pair only. Its equivalence with the original
 CoordinateRing is a separate obligation; no replacement-ring claim is made. -/

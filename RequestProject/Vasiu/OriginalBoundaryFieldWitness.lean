@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrincipalPartsPullbackWitness
 import RequestProject.Vasiu.LocalizedPrincipalPartsGenerator
 import RequestProject.Vasiu.OriginalFieldBoundaryEndpoints
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Isolated actual geometric field witness. Matched
 E/J and the nonvanishing proof are produced internally; the target witness
 retains the literal pullbacks of THIS source overlap cocycle. -/

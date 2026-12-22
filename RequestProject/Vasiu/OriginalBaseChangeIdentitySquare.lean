@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.AbelianSchemeBaseChange
 import RequestProject.Vasiu.RefinedTensorChartSectionSquare
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The constructed section is literally the identity of the original
 base-changed abelian scheme, not a separately chosen tensor-model section. -/
 noncomputable section

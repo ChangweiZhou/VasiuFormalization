@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedIsoclassClassifier
 import RequestProject.Vasiu.OriginalMarkedGroundClassifierBaseChange
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual pullback of the original family and its full ordered basis. The
 action is geometric; its classifier formula only proves invariance afterward. -/
 noncomputable section

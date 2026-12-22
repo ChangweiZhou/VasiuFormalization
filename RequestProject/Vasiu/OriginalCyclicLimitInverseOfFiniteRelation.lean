@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalCyclicSwapLimitCompositeProjection
 import RequestProject.Vasiu.InvolutiveConjugateInverse
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! SAME-limit inverse receiver. The exact finite four-map relation is an
 explicit prerequisite here until produced by complementary quotient geometry.
 Only the original finite ground is Noetherian, never the affine-limit ring. -/

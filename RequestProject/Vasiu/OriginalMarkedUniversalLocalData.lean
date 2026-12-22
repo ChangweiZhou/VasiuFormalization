@@ -3,6 +3,12 @@ import RequestProject.Vasiu.MarkedClassifierCanonicalFamilyIso
 import RequestProject.Vasiu.StandardModularLevelThreeMarkedCoefficientSections
 import RequestProject.Vasiu.WeierstrassCubicCoefficientOrigins
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Original marked abelian curves produce a spectral cover, the actual global
 classifier, and marked Cartesian maps to the original universal family.
 Overlap compatibility and global carrier gluing are separate consumers. -/

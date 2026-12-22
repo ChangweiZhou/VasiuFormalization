@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalCyclicSwapFiniteRelation
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual cyclic outgoing map is an isomorphism of the SAME original
 limit. Its inverse is the actual S-conjugate outgoing map, proved from the
 complementary finite quotient square. No full adelic action is asserted. -/

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedStageMatrixFamily
 import RequestProject.Vasiu.OriginalPrescribedStageFamilyMarkedComparison
 import RequestProject.Vasiu.GeneralLinearResidueMapComposition
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The SAME unchanged original-family transition is the carrier comparison
 for arbitrary compatible matrix re-markings. The mod-three equality is
 produced from literal higher residue compatibility. -/

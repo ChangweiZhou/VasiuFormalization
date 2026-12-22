@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedKernelSwapClassifierReadbacks
 import RequestProject.Vasiu.OriginalPrescribedSwapKernelClassifierReadbacks
 import RequestProject.Vasiu.OriginalPrescribedPointEqualityReceiver
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual original stage swap intertwines two actual kernel maps whose
 residual matrices are related by unsigned swap conjugation. The classifier
 and all markings are computed, not assumed. -/

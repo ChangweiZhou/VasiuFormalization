@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalCubicFactorizationClosedImmersion
 import RequestProject.Vasiu.OriginalComplementChartMapInjective
 import RequestProject.Vasiu.FilteredCubicIsIsoOfChartZero
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The SAME actual original cubic factor is an isomorphism once its
 polynomial pole normal forms are independent. All charts and geometric
 properties are produced from original normalized Cartier/filtration data. -/

@@ -95,7 +95,7 @@ theorem finiteAdelicCMTorus_mul_comm (x y : finiteAdelicCMTorus) :
         ModularCurveCMSpecialPair.rationalInclusion b)).mp ⟨b, rfl⟩
 
 noncomputable instance : CommGroup finiteAdelicCMTorus :=
-  { inferInstanceAs (Group finiteAdelicCMTorus) with
+  { (inferInstanceAs (Group finiteAdelicCMTorus) : Group finiteAdelicCMTorus) with
     mul_comm := finiteAdelicCMTorus_mul_comm }
 
 /-- Rational points of the constructed standard CM torus. -/

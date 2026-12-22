@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalSaturatedCanonicalPairCompatibility
 import RequestProject.Vasiu.ActualLocalizedAbelianModel
 import RequestProject.Vasiu.ActualFinitePairWitnessStage
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Produce actual local models, pair witnesses and one common original stage
 from the original abelian scheme and the genuinely chosen saturated cover.
 This does not identify a glued model with the original scheme. -/

@@ -3,6 +3,12 @@ import RequestProject.Vasiu.DVRPolynomialLocalNumericalRegularity
 import RequestProject.Reuse.FlatLocalNumericalRegularityTransfer
 import RequestProject.Vasiu.OriginalFullLocalDimensionTransfer
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Numerical regularity of actual coefficient and full local rings over a
 DVR. The polynomial chart and all prime cases supply the coefficient criterion;
 there is no regularity or geometric-health premise. -/

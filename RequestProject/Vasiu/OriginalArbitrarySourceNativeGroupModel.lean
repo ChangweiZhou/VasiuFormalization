@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalNativeWeierstrassGroupModel
 import RequestProject.Vasiu.OriginalArbitrarySourceNativeWeierstrassModel
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Original-only local models for the actual native Weierstrass group law.
 All scheme comparisons, origins, and multiplication compatibility are produced. -/
 noncomputable section

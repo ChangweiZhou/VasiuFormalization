@@ -4,6 +4,12 @@ import RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.AlgebraicGeometry.Pullbacks
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The target is the independently fixed rational presentation,
 not a definition of the generic source in terms of the integral model. -/
 noncomputable section

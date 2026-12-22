@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.BilinearRegularFrameCancellation
 import RequestProject.Vasiu.RegularEquationPositiveFrame
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Chart independence of normalized original divisor products. The two
 bilinear maps may have been constructed using different frames or different
 Cartier parameters. Only their actual effective-unit values are compared. -/

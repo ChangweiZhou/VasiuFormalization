@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.NativeCyclicMiddleMatrixWeightedPrescribedPoint
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldCyclicOutgoingMap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Finite middle-matrix points on the SAME original prescribed source
 algebra. Its native curve, original marking, full basis and unit are produced;
 no auxiliary model or original-source replacement is supplied. -/

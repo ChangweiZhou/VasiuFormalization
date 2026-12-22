@@ -2,6 +2,12 @@ import RequestProject.Vasiu.FiniteCechTensorDegreeTwo
 import RequestProject.Vasiu.OriginalFieldFibreCechH1
 import RequestProject.Vasiu.OriginalDivisorFiniteFlatCechCover
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Exactness at degree one of the literal original
 positive-divisor Cech complex after tensoring to a field fibre. Coefficients
 are the literal Γ(Spec K,top), with the actual g.appLE algebra. No flatness

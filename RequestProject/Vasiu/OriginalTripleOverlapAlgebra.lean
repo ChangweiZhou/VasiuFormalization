@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalTripleOverlapCyclic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Structural-R upgrades of the ACTUAL triple tensor and cyclic comparisons.
 Every scalar action is A.hom.sectionsAlgebra on the original carrier opens. -/
 noncomputable section

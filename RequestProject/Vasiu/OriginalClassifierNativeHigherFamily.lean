@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedClassifierNativeSections
 import RequestProject.Vasiu.NativeCyclicHigherMarkedFamilyData
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Higher quotient at the EXACT classifier-native curve of an arbitrary
 marked family, retaining the supplied actual higher sections. This boundary
 contains no change-of-equation transport. -/

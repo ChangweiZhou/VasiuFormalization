@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalDivisorPoleOrderMap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual order-filtration maps between ANY two pole
 orders. The existing special map only had source order one. No quotient rank,
 compatible basis or multiplication is assumed. -/

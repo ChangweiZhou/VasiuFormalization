@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalCyclicKernelReindexNativeInput
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldCyclicOutgoingMap
 import RequestProject.Vasiu.NativeCyclicHigherCoefficientMarkedComparison
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Coefficient comparison for the SAME original finite kernel action and
 SAME original outgoing family. The source reindex is proved from the actual
 kernel ring map; no model or ordered section alignment is an input. -/

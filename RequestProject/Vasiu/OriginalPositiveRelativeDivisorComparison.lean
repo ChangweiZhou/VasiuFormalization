@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPositiveCanonicalBaseChange
 import RequestProject.Vasiu.OriginalDivisorSupportPushforwardTop
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual original-family positive divisor base change,
 with the canonical morphism, effective unit and pure-section readback retained. -/
 noncomputable section

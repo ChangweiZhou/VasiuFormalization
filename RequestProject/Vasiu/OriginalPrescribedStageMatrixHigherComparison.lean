@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedStageMatrixMarkedComparison
 import RequestProject.Vasiu.OriginalPrescribedStageMatrixCartesianTransition
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Higher matrix transition through the SAME existing Cartesian family
 comparison. The needed projection equation is produced from actual original
 section naturality, not supplied as a new assumption. -/

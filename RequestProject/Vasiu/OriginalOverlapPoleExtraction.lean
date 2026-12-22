@@ -2,6 +2,12 @@ import RequestProject.Vasiu.ProjectiveOverlapPulledCoordinate
 import RequestProject.Vasiu.LaurentPoleCoefficient
 import RequestProject.Vasiu.PushforwardHomSectionNaturality
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Pole extraction on ORIGINAL sections for an actual pushforward module Hom.
 The coordinate inverse and restriction square are proved, not premises. The
 pole relation is an intermediate input discharged by the actual numerator. -/

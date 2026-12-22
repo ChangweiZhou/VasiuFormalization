@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalPrescribedStageMatrixAlgebra
 import RequestProject.Vasiu.OriginalStageScalarPaddedInput
 import RequestProject.Vasiu.OriginalMarkedClassifierProjectedBasis
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Exact classifier and both section readbacks for the ACTUAL original
 transition followed by an arbitrary compatible source matrix. -/
 noncomputable section

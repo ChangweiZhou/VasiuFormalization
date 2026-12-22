@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedClassifierMultiplicationReadback
 import RequestProject.Vasiu.IntrinsicDrinfeldBasisBaseChangeLift
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Project higher markings through the SAME classifier isomorphism to the
 original universal family at the produced coefficient point. -/
 noncomputable section

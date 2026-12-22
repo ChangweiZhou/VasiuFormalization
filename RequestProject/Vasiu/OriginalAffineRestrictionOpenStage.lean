@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalAffineStageScalarRestriction
 import RequestProject.Vasiu.OriginalAffineInclusionEventuallyOpen
 import Mathlib.RingTheory.FiniteStability
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Original finite principal-cover data makes the SAME chosen restriction
 map an open immersion after actual coefficient enlargement. -/
 noncomputable section

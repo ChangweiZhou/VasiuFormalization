@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalActualTailOperations
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /- Actual original-tail construction. Actual refined carrier inherits properness and
 smoothness from the produced original-stage model by literal base change. -/
 set_option autoImplicit false

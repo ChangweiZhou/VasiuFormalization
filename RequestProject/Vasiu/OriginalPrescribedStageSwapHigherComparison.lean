@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedStageSwapMarkedComparison
 import RequestProject.Vasiu.OriginalMarkedSwapHigherReadback
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Opaque higher-section equations through the actual exchanged marked
 comparison. These retain the precise original ground transition scalar. -/
 noncomputable section

@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.FiniteFamilyActualSmoothStage
 import RequestProject.Vasiu.OriginalAffineAtlasSmooth
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! All members of a finite family of chosen original affine-chart models
 become smooth over ONE genuine finite noetherian coefficient stage. This does
 not yet construct or glue a descended scheme or prove descended properness. -/

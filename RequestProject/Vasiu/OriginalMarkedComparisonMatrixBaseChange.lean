@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalMarkedFamilyMatrix
 import RequestProject.Vasiu.OriginalMarkedLiftSectionCombinations
 import RequestProject.Vasiu.OriginalPointedMorphismSectionCombinations
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Matrix re-marking of an actual base-change marked comparison. The carrier
 isomorphism is unchanged; both ordered columns are transported using its
 proved pointed group morphism and the literal base-change section lift. -/

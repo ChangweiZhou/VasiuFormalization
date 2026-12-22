@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalAffinePairRelativeProduct
 import RequestProject.Vasiu.OriginalAffineDifferentialCoordinate
 import RequestProject.Vasiu.TensorLiftSurjectiveOfClosedProductMap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Original separatedness proves surjectivity of the actual diagonal
 R-tensor map. The structural R and both original restrictions remain literal. -/
 noncomputable section

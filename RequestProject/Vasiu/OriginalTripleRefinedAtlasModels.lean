@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrincipalRefinedAtlasModels
 import RequestProject.Vasiu.OriginalTripleOverlapAlgebra
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Explicit finite triple labels added to the ACTUAL principal-refined atlas.
 The old family did not contain these labels. One common coefficient model is
 produced afresh for this enlarged family; no descended scheme is asserted. -/

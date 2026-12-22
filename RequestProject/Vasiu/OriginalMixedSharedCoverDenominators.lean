@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalAffineSharedCoverDenominators
 import RequestProject.Vasiu.OriginalMixedRelativeDimensionModelProducer
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Only the outer charts carry the original denominator families; the
 SAME mixed model includes their distinguished principal pieces separately. -/
 noncomputable section

@@ -37,7 +37,7 @@ theorem projectiveIdealPowerGlobalSectionsKernelEquiv_original (n : ℕ) (b : Γ
     rw [← projectiveIdealPowerImageIso_original_readback,
       (projectiveIdealPowerImageIso N R I a n).inv_hom_id_assoc]
   have ha := congrArg (fun f => f.appTop) he
-  dsimp only at ha
+  try dsimp only at ha
   rw [Scheme.Hom.comp_appTop] at ha
   exact ConcreteCategory.congr_hom ha b
 

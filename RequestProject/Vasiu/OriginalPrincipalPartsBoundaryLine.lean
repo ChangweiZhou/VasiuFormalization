@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrincipalPartsCechWitness
 import Mathlib.LinearAlgebra.Quotient.Basic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual original witness boundary class in the first Cech cokernel and
 literal descending d1 maps. Q is NOT H1; neither Q nor its second quotient
 is asserted finite, flat, or identified with a derived group here. -/

@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.FullAdelicOriginalAwayNormalFormEquivariance
 import RequestProject.Vasiu.OriginalShimuraTowerPeriodMap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual original Shimura-tower period map intertwines the independently
 constructed native full away action with literal right translation. The inverse
 parameter and identity-at-p full lift are explicit. No action by transport. -/

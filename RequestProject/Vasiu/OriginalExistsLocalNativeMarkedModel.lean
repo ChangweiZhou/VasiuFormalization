@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalLocalNativeMarkedModel
 import RequestProject.Vasiu.OriginalArbitrarySourceNativeWeierstrassModel
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Original-only local marked native models. Neither a presentation nor a
 native marking is input: both are produced from the original abelian curve,
 its actual intrinsic three-basis, and invertibility of three. -/

@@ -4,6 +4,12 @@ import RequestProject.Vasiu.OriginalStageNativeIntrinsicSectionComparison
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeGroupProjection
 import RequestProject.Vasiu.OriginalMarkedClassifierNativeSectionHom
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual original source matrix reindexing aligns with the classifier
 native model through its constructed group isomorphism, not model equality. -/
 noncomputable section

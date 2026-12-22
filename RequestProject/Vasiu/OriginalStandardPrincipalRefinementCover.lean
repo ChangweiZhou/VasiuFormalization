@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalRelativeDimensionRefinedModelProducer
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Literal open-cover equalities for the actual standard principal refinement. -/
 noncomputable section
 universe u v

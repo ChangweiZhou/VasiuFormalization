@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedStageMatrixKernelReadbacks
 import RequestProject.Vasiu.OriginalPrescribedPointEqualityReceiver
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The arbitrary GL classifier point agrees with the ALREADY CONSTRUCTED
 principal-three stage action on its literal finite kernel. -/
 noncomputable section

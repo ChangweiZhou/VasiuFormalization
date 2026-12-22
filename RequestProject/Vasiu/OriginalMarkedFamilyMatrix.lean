@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedFamilyIsoclass
 import RequestProject.Vasiu.IntrinsicDrinfeldBasisMatrix
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Arbitrary full-three matrix re-marking of the SAME original abelian
 family. The carrier, group law, relative dimension and ground map are unchanged;
 only the ordered full-three marking changes. -/

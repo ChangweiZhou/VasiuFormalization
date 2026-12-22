@@ -2,6 +2,12 @@ import RequestProject.Vasiu.PrincipalPartsMVOffIdentityDifference
 import RequestProject.Vasiu.ActualCechH1Exact
 import RequestProject.Vasiu.OriginalDivisorFiniteFlatCechCover
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual local lifts and their unique original-unit differences. There is no
 finite-generation assertion about the chart modules or derived H1. The
 construction works for every affine family contained in W; a finite covering

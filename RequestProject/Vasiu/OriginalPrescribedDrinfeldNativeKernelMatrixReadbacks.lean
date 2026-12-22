@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeKernelReindexReadbacks
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeSectionCombinations
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The literal native matrix columns after the actual original kernel action.
 This is the original finite source needed for restricted diagonal conjugation. -/
 noncomputable section

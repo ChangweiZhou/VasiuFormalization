@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedStageMarkedFamily
 import RequestProject.Vasiu.OriginalLocalMarkedPresentation
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual unchanged-stage lifted-section projections, with explicit opaque
 rebased value equations to avoid reduction of dependent proof fields. -/
 noncomputable section

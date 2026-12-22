@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalActualTailOperationsCommonStage
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Canonical packaging of fixed-model operation maps into actual operations
 over the coefficient stage. These are not claimed to satisfy group laws. -/
 /- Actual original-tail construction: original actual-tail operations, no group laws assumed. -/

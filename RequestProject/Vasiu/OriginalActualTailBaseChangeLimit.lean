@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalActualTailBaseChangeDiagram
 import Mathlib.CategoryTheory.Filtered.Connected
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual base change of any fixed scheme is the LIMIT of its finite
 coefficient base changes. Native connected-limit/pullback preservation is
 applied to proved Cartesian squares, not assumed as a model property. -/

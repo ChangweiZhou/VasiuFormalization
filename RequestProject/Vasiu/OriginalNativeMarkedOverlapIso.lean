@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalNativeCoefficientOverlapIso
 import RequestProject.Vasiu.StandardModularLevelThreeMarkedCoefficientSections
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual overlap iso of two models of one original family preserves the
 ordered original marking. No overlap iso or change of variables is assumed. -/
 noncomputable section

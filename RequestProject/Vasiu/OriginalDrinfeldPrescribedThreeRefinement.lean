@@ -2,6 +2,12 @@ import RequestProject.Vasiu.StandardModularUniversalDrinfeldTower
 import RequestProject.Vasiu.IntrinsicBasisPrescribedLowerRefinement
 import RequestProject.Vasiu.IntegralUniversalIntrinsicDrinfeldBasis
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Refine the ORIGINAL chosen invertible-level representing algebra so its
 lowered sections are the ORIGINAL universal level-three sections. No second
 choice of the higher-level algebra is made. The cut has a finite algebra and

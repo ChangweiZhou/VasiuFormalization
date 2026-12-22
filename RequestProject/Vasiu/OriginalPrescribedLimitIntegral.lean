@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldFiniteEtale
 import Mathlib.RingTheory.IntegralClosure.Algebra.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.Integral
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Reconstructed original-ring integrality proof, not a byte-identical recovery.
 The structural map is the original affine-limit base map. Its ring map is
 integral because every actual colimit element is represented at an original

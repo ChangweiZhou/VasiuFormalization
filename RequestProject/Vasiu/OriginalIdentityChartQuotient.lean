@@ -2,6 +2,12 @@ import RequestProject.Vasiu.IdentityChartAugmentation
 import RequestProject.Vasiu.AbelianSchemeBaseChange
 import Mathlib.RingTheory.Ideal.Quotient.Operations
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 noncomputable section
 universe u
 open CategoryTheory AlgebraicGeometry

@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldPointsExt
 import RequestProject.Vasiu.OriginalThreeDivisibleDrinfeldLevels
 import RequestProject.Vasiu.IntegralUniversalIntrinsicDrinfeldBasis
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The original prescribed level-three stage IS its
 original coefficient base. The inverse is produced by the checked intrinsic
 basis classifier; both inverse laws use the genuine prescribed-point laws. -/

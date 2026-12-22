@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMixedPrincipalCertificateStage
 import RequestProject.Vasiu.FiniteFamilyPrincipalCertificatesCommonStage
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual distinguished principal pieces acquire exact localization
 certificates at ONE stage, retaining every originally shared denominator. -/
 noncomputable section

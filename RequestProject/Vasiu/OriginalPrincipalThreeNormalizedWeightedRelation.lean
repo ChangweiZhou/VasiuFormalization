@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrincipalThreeNormalizedIndexResidues
 import RequestProject.Vasiu.OriginalPrincipalThreeWeightedLabelRelation
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The exact weighted equation after normalization of the original finite
 index. Both matrices are the actual inverse-action residues. -/
 noncomputable section

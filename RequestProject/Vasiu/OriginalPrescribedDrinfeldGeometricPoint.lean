@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldBasisClassifier
 import RequestProject.Vasiu.UniversalGeometricPrescribedArbitraryBasis
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual geometric points of the prescribed refinement of the ORIGINAL
 chosen Drinfeld package. The full basis and its prescribed lower-three
 alignment are produced, not supplied. No replacement representing algebra

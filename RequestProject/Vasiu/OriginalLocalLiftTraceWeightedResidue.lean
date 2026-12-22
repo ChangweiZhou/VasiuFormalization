@@ -4,6 +4,12 @@ import RequestProject.Vasiu.PolynomialJetCoefficientReadback
 import RequestProject.Vasiu.WeightedJetTaylorDifferential
 import RequestProject.Vasiu.ProjectiveParameterOrigin
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Local numerical residue identity for the SAME original divisor lift and
 supplied global differential. This does not yet identify a global PP class. -/
 noncomputable section

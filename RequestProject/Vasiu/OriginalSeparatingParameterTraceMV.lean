@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalFiniteSeparatingParameter
 import RequestProject.Vasiu.OriginalDifferentialSheafTraceOutput
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! One ORIGINAL parameter map for all orders, now with its actual global
 original differential trace and every whole-chart canonical generic formula.
 The original finite/separating/MV producer is invoked exactly once. -/

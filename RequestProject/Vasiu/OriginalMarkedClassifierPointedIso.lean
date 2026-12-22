@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalMarkedIsoclassClassifier
 import RequestProject.Vasiu.UniversalMarkedPullbackClassifier
 import RequestProject.Vasiu.OriginalPointedDrinfeldBasisTransport
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The original literal classifier supplies a SAME pointed marked isomorphism
 and transports every higher intrinsic basis through it. The coefficient map is
 the produced R0-algebra map, not the previous coefficient action on T. -/

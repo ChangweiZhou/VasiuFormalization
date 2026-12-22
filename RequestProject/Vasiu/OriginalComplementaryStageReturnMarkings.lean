@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalComplementaryStageReturnIso
 import RequestProject.Vasiu.NativeSectionNestedMultiple
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual complementary return carries the full-three markings to
 the original stage markings, by the proved d² higher readbacks and the
 literal original j/3 lowering law. -/

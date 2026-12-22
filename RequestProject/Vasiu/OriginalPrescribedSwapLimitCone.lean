@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedStageSwapCompatibility
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldAffineLimit
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The exchanged original markings define a genuine cone on the SAME
 original affine-limit apex and the SAME original index diagram. -/
 noncomputable section

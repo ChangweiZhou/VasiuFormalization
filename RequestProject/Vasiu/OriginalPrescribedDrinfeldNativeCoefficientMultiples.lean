@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeCoefficientSections
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeSectionMultiples
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Literal coefficient transport of the actual multiplied original markings.
 The index relation is isolated here; original-stage arithmetic supplies it. -/
 noncomputable section

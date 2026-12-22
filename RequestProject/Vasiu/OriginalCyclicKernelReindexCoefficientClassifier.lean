@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalCyclicKernelGroundMap
 import RequestProject.Vasiu.OriginalMarkedClassifierProjectionBaseChange
 import RequestProject.Vasiu.OriginalMarkedClassifierIsoProjection
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual kernel coefficient comparison gives chosen classifier and
 projected-label naturality over the original composed ground algebra. -/
 noncomputable section

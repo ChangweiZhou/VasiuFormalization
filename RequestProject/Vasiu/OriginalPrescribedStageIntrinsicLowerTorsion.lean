@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalPrescribedStageMarkedFamily
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Literal torsion of lowered original intrinsic generators, derived by
 power arithmetic from the actual full higher basis. No finite-etale lowering
 or extra lower-basis hypothesis is used. -/

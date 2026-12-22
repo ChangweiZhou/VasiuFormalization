@@ -3,6 +3,12 @@ import RequestProject.Vasiu.SelectedJetFactorBaseAlgebra
 import RequestProject.Vasiu.ChartPolynomialStalkScalar
 import RequestProject.Vasiu.OriginalIdentityStalkJetAlgebraEquiv
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The SAME selected identity factor is rank one over the CANONICAL base jet.
 All polynomial coefficients, the original structural K action, and the actual
 germ maps are retained; no finite localization over K[X] is asserted. -/

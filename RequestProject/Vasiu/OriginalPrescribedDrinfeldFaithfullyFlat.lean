@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldFiniteEtale
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldSurjective
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Native algebraic properties of the SAME produced prescribed coefficient
 algebra. The scalar map is its existing `algebraMap`, not a chosen replacement.
 This uses the produced finite étale and surjective scheme structure map. -/

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalCyclicOutgoingHigherComparison
 import RequestProject.Vasiu.OriginalMarkedClassifierVaryingSourceSquare
 import RequestProject.Vasiu.CyclicOriginalStageIndexArithmetic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual original finite-stage outgoing square. Source coefficient,
 quotient, full-three, higher marking, and classifier compatibilities are all
 produced; none is an extra hypothesis. The maps change the coefficient point. -/

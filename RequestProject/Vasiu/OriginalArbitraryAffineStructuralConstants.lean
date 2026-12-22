@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalArbitraryRingStructuralConstants
 import RequestProject.Vasiu.AbelianSchemeNoetherianAffineSectionMaps
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Literal structural constants on every affine open of an arbitrary base.
 There is no reducedness, noetherianity or flat coefficient extension premise. -/
 noncomputable section

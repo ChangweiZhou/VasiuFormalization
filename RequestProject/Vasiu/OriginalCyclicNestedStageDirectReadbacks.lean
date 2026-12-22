@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalCyclicNestedStageData
 import RequestProject.Vasiu.NativeCyclicNestedDegreeComparisonClassifier
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual direct family is the original degree-e*d outgoing family on
 the SAME stage. Chosen classifiers and projected ordered labels agree by the
 produced nested/direct marked comparison. -/

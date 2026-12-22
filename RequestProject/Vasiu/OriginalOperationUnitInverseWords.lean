@@ -1,5 +1,11 @@
 import RequestProject.Crystalline.AbelianSchemeCore
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Four actual group-word readbacks, before any group law is imposed on
 coefficient-stage operations. All product comparisons use the canonical
 pullback map with BOTH original-to-stage legs. -/

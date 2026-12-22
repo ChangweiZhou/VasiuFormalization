@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalCoefficientAbelianModelCertificate
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The SAME actual coefficient abelian core has a canonical original-carrier
 comparison pointed at the original identity. The certificate's merely
 existential unpointed iso is not reused without justification. -/

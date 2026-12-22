@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldAlgebraChoice
 import RequestProject.Vasiu.ThreePowerSectionTransitionArithmetic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The ORIGINAL represented forgetting map preserves the prescribed lower-three cut.
 All readbacks concern the same universal family and its original chosen packages. -/
 noncomputable section

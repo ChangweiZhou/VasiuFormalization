@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldAlgebraChoice
 import RequestProject.Vasiu.ThreePowerSectionTransitionArithmetic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual closed refinement classifies a supplied genuine higher basis
 with its exact prescribed lower marking. This returns both generator readbacks,
 needed to compare adjacent lifts with the original point. -/

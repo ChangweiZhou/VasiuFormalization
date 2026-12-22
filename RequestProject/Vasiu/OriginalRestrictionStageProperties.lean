@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalIntersectionTensorFamily
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Names for the two exact finite-stage properties needed by native gluing.
 Neither property includes or assumes a glued scheme. -/
 noncomputable section

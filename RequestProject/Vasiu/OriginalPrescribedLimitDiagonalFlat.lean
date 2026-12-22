@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedDiagonalMultiplicationFlat
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.AlgebraicGeometry.Pullbacks
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The diagonal of the ACTUAL projection from the original affine limit is
 flat, via native Spec/tensor pullback comparison and the produced filtered
 multiplication-flatness proof. No WeaklyEtale premise is supplied. -/

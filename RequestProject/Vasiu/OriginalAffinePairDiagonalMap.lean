@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalFinitePresentationAffineAtlas
 import RequestProject.Vasiu.OriginalAffineStageScalarRestriction
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The canonical diagonal-chart algebra map uses the literal structural
 base and the SAME two actual restrictions, before and after descent. -/
 noncomputable section

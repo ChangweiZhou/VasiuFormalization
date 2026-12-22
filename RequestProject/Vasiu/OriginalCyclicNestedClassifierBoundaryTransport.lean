@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalCyclicNestedClassifierBoundaryFamily
 import RequestProject.Vasiu.OriginalCyclicNestedStageWholeHigherSections
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Transport from the SAME constructed nested quotient to the exact
 classifier-native receiver is by a proved whole-family equality, with
 literal group/carrier/marking readbacks. -/

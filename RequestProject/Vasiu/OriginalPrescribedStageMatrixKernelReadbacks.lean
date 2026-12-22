@@ -4,6 +4,12 @@ import RequestProject.Vasiu.OriginalStageIntrinsicMatrixClassifierProjection
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldKernelActionMap
 import RequestProject.Vasiu.OriginalThreeDivisibleDrinfeldLevels
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! For actual mod-three kernel matrices, the NEW arbitrary-matrix point
 recovers the literal old coefficient and matrix labels. No extension equality
 is assumed. -/

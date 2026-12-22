@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.FullAdelicOriginalFinitePeriodPoint
 import RequestProject.Vasiu.OriginalShimuraTowerPeriodMap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Literal finite projections of the original tower period map agree with
 the independently descended original principal-level maps. -/
 noncomputable section

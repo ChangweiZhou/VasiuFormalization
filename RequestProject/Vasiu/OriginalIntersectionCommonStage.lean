@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalIntersectionTensorAmbientBijective
 import RequestProject.Vasiu.OriginalIntersectionFlattenedPushout
 import RequestProject.Vasiu.FiniteFamilyMapEventuallyBijective
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! ONE finite coefficient enlargement makes ALL actual intersection squares
 of the SAME original restriction functor pushouts. The original comparisons,
 identity and composition equations are retained through F.extend. -/

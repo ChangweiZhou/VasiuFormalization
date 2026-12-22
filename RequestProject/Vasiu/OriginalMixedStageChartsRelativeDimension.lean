@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMixedPrincipalCommonCoverStage
 import RequestProject.Vasiu.PrincipalMapCertificatesRelativeDimension
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The SAME principal pieces and their proved stage cover give relative
  dimension one for each literal original-label stage chart. -/
 noncomputable section

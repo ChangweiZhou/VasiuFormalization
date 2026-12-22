@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalPrincipalPartsMayerVietoris
 import RequestProject.Vasiu.AbelianCurveDifferentialDerivedObstruction
 import RequestProject.Vasiu.OriginalDifferentialMayerVietorisExact
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! SAME supplied global differential and SAME original principal-parts witness.
 Only the coefficient morphism changes: no frame or overlap representative is reselected. -/
 noncomputable section

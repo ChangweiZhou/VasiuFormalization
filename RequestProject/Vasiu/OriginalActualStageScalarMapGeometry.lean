@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalActualStageTensorComparison
 import RequestProject.Vasiu.OriginalActualStageProjectionFpqc
 import Mathlib.AlgebraicGeometry.Morphisms.FlatDescent
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Exact coefficient/scalar-map pushout squares and fpqc reflection of
 original overlap open immersions. No Cartesian square is an input. -/
 set_option autoImplicit false

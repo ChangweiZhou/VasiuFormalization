@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedLocalPolynomialRepresentatives
 import Mathlib.RingTheory.Flat.EquationalCriterion
 import Mathlib.Algebra.Module.RingHom
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Flatness over the actual original full localization from flatness after
 restricting the SAME module to every actual contracted-prime local stage.
 This proof uses only the existing finite-tuple representatives and the pinned

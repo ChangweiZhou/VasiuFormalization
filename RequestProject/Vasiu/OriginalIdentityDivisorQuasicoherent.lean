@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.LocalFramesQuasicoherent
 import RequestProject.Vasiu.IdentityDivisorModules
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The ORIGINAL identity-divisor module is genuinely quasicoherent and
 finitely presented from its constructed local frames, over every original
 base. No quasicoherence, global frame, or base-change conclusion is assumed. -/

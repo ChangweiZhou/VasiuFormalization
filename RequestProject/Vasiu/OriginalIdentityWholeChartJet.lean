@@ -2,6 +2,12 @@ import RequestProject.Vasiu.WholeChartSelectedStalkJet
 import RequestProject.Vasiu.AbelianCurveIntegral
 import RequestProject.Vasiu.FieldSectionPointPrime
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The retained parameter map on the original abelian curve. Its pulled-back
 coordinate belongs to the actual identity ideal; it is NOT asserted to generate
 that ideal on the whole chart, where complementary branches remain present. -/

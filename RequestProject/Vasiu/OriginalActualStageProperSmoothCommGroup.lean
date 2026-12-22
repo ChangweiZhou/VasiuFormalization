@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalActualTailCommGroup
 import RequestProject.Vasiu.OriginalActualStageProperSmoothSchemeModel
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /- Actual original-stage group construction. Proper smooth commutative group scheme at an original
 stage above i. Geometric connectedness is deliberately NOT asserted. -/
 set_option autoImplicit false

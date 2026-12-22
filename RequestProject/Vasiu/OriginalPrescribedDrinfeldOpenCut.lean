@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldAlgebraChoice
 import RequestProject.Vasiu.NativeTorsionSectionEqualityOpen
 import RequestProject.Vasiu.ThreePowerSectionTransitionArithmetic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The SAME prescribed refinement of the ORIGINAL arbitrary invertible-level
 package is an open cut. Its lower level-three basis is produced from the
 original universal full basis, not supplied as an additional premise. -/

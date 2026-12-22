@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPositiveDegreeLimitAction
 import RequestProject.Vasiu.WeightedDiagonalTwoMatrixRelation
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A single positive-degree map, including degree one, is an actual two-stage
 word with an arbitrary positive padding degree. No outer integral factor is
 commuted through a diagonal and no integral scalar unit is killed. -/

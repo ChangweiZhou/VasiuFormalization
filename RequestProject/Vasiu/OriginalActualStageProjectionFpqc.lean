@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldFiniteEtaleTower
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldAffineLimit
 import RequestProject.Conditional.AffineTowerLimitFaithfullyFlat
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Faithfully flat and quasi-compact projections from the SAME original
 full ring-colimit scheme to each SAME original stage. Produced from the
 existing genuine finite-etale tower, not assumed for descent. -/

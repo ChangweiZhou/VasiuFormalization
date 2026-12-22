@@ -4,6 +4,12 @@ import RequestProject.Vasiu.IdentityStalkRegularParameter
 import RequestProject.Vasiu.AbelianIdentityFiniteParameter
 import RequestProject.Vasiu.FiniteMapPrincipalPartsMayerVietoris
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! One actual finite separating parameter map, constructed from the ORIGINAL
 identity Cartier chart before all orders. No supplied map, uniformizer,
 separability, cover, lift or cohomology-vanishing premise. -/

@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalOperationUnitInverseWords
 import RequestProject.Vasiu.OriginalOperationAssociativityWord
 import RequestProject.Vasiu.OriginalOperationCommutativityWord
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Six laws for the SAME genuine actual-tail operations. Only the generic
 original group-word lemmas are reused from the old modules; no FG operation
 record or FG stage is used. Each equality is reflected along the proved

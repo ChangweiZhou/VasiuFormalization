@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalMarkedClassifierProjectionBaseChange
 import RequestProject.Vasiu.OriginalMarkedClassifierIsoProjection
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldCyclicOutgoingMap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Direct specialization of the SAME original cyclic stage map at an actual
 original classifier point. All three readbacks are produced on its exact
 classifier-native higher quotient; no middle-word surrogate is introduced. -/

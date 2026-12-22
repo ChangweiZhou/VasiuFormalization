@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalThreeDivisibleDegreeRaise
 import RequestProject.Vasiu.OriginalCyclicOutgoingTransitionSquare
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual outgoing morphisms from degree-raised ORIGINAL stages, with their
 proved divisibility compatibility and original-ground square. -/
 noncomputable section

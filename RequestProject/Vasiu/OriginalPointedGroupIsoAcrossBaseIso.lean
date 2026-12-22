@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPointedGroupObjectIso
 import RequestProject.Vasiu.PointedCarrierIsoActualBaseChange
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Honest native group-object comparison over the original base, when the
 native target is presented over an isomorphic affine coefficient base. -/
 noncomputable section

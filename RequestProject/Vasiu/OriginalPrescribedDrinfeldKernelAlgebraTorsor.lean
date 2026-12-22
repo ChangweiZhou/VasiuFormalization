@@ -2,6 +2,12 @@ import RequestProject.Vasiu.AffineTorsorGraphAlgebra
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldKernelRingAction
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldKernelGraphsIso
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The canonical ring torsor bijection for the SAME original transition,
 with the literal transition-induced algebra structure. No freeness premise. -/
 noncomputable section

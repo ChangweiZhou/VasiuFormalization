@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalStageAtlasGlueData
 import RequestProject.Vasiu.OriginalTripleRefinedAtlasModels
 import RequestProject.Vasiu.OriginalRestrictionStageProperties
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The ACTUAL chart/pair/triple labels of the principal-refined atlas feed
 native Scheme.GlueData. Only the two independently produced stage properties
 are inputs; all label equalities and gluing transitions are constructed. -/

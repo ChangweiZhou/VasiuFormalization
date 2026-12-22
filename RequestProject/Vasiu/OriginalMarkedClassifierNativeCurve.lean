@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedClassifierPointedIso
 import RequestProject.Vasiu.NativeCubicBaseChangeOfCurveEq
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The literal native cubic of the ACTUAL classifier of an original marked
 family. The pointed isomorphism is constructed, not a normalization premise.
 In particular this applies to the swapped marked family of a cyclic quotient. -/

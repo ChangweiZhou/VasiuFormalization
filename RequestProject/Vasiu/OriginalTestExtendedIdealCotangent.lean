@@ -2,6 +2,12 @@ import RequestProject.Vasiu.ExtendedIdealOriginalQuotientModule
 import RequestProject.Vasiu.SquareZeroTestCotangentCoefficient
 import RequestProject.Vasiu.FaithfullyFlatAdjustedAlgHomReduction
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Differences of actual lifts into a C-algebra are linearized over the
 ORIGINAL coefficient ring C/I, rather than replacing it by the overlap quotient. -/
 noncomputable section

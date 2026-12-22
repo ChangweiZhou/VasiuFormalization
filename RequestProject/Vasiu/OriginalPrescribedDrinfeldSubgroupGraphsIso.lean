@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldSubgroupGraphs
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldGeometricSubgroupOrbit
 import RequestProject.Vasiu.EtaleSectionsGeometricUniqueCover
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual kernel-graph coproduct IS the original transition fibre product.
 The two projections are literal identity/action maps. The comparison is an
 isomorphism of schemes, not merely a bijection of geometric points. -/

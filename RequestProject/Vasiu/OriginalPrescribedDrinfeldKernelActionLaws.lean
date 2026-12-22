@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldKernelActionMap
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldPointsExt
 import RequestProject.Vasiu.DrinfeldMatrixSectionComposition
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Identity and multiplication laws for the PRODUCED reduction-kernel maps.
 The original marking row acts on the right: a_C followed by a_D is a_(C*D). -/
 noncomputable section

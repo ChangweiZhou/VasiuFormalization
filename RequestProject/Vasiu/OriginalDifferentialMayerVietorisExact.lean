@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalDifferentialAffineH1
 import RequestProject.Vasiu.MayerVietorisSectionExact
 import Mathlib.Topology.Sheaves.MayerVietoris
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The original differential sheaf on an actual two-affine cover: every native
 H'1 class is a literal overlap class, whose kernel is first-minus-second restrictions.
 The union is transported to the original top open by the supplied cover equality. -/

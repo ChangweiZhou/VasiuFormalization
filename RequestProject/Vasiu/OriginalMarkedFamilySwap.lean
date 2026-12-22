@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedFamilyIsoclass
 import RequestProject.Vasiu.IntrinsicThreeBasisSwap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual swap of the two ordered markings on the unchanged original
 abelian family. Its quotient action is geometric, not classifier transport. -/
 noncomputable section

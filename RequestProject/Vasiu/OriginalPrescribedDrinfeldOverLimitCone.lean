@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldFiniteEtaleTower
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldAffineLimit
 import RequestProject.Conditional.VasiuProEtaleCover
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The SAME Spec of the original ring colimit as an actual limit over the
 coefficient base. No chosen replacement apex or projections are introduced. -/
 noncomputable section

@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeDegreeSecondTransiti
 import RequestProject.Vasiu.OriginalCyclicOutgoingGroundTransition
 import RequestProject.Vasiu.OriginalMarkedFamilyBaseChange
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Produced marked-family comparison at two actual source stages. Every
 marking equality is obtained from the original transition and SAME quotient
 image readbacks; no marked comparison is supplied. -/

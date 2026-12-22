@@ -2,6 +2,12 @@ import RequestProject.Vasiu.ProperReducedConnectedGlobalSections
 import RequestProject.Vasiu.AbelianSchemeFieldConnected
 import RequestProject.Reuse.AnthropicKaehlerModule
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! All original global functions are constants under the LITERAL original
 structural K-action. Properness, reducedness and connectedness are derived
 from the original abelian scheme, not supplied as H0/rank hypotheses. -/

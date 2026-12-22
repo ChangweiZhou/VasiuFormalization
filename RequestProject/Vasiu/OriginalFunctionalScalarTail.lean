@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalTwoChartConstants
 import RequestProject.Vasiu.OriginalOverlapTraceResidue
 import RequestProject.Vasiu.ModuleGlobalFrameIso
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Final scalar normalization for actual compatible inverse-adjoint
 functions. Compatibility and the evaluation formula are intermediate inputs;
 the final dual-lattice assembly derives both for the SAME functions. -/

@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrincipalOverlapTransition
 import Mathlib.RingTheory.Localization.Away.AdjoinRoot
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Finite-presentation inputs for descending the literal localization
 transition maps. Finite-presentation, not module finiteness, is asserted. -/
 noncomputable section

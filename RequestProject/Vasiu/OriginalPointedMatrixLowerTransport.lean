@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPointedMorphismSectionCombinations
 import RequestProject.Vasiu.DrinfeldMatrixLowerReduction
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Lowered matrix columns through the same pointed carrier map. The target
 sections can be the literal lifted lower-stage sections; no model or marking
 comparison is assumed beyond the two displayed generator readbacks. -/

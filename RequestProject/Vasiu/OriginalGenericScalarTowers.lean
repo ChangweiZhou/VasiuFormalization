@@ -2,6 +2,12 @@ import RequestProject.Vasiu.ActualChartFunctionFieldBasis
 import RequestProject.Vasiu.OriginalChartScalarTower
 import RequestProject.Vasiu.ProjectiveFunctionFieldScalarCompatibility
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Original structural K-actions form the actual chart/generic scalar
 towers. No scalar compatibility is supplied as an extra premise. -/
 noncomputable section

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPositiveDegreeRationalUnits
 import RequestProject.Vasiu.InjectiveGroupCompletionLift
 import Mathlib.Algebra.Group.Subgroup.Ker
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Faithful arithmetic realization of the degree group in its actual
 rational image subgroup. No equality with all rational units is asserted. -/
 noncomputable section

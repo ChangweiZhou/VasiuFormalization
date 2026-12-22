@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalAffineRestrictionOpenStage
 import RequestProject.Vasiu.OriginalPrincipalInclusionModelStage
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The SAME original principal-piece restriction acquires a stage with
 actual localization and exact principal-open image, not just openness. -/
 noncomputable section

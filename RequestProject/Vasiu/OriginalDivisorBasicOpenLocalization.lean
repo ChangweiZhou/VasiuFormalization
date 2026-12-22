@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.FiniteFramedBasicOpenLocalization
 import RequestProject.Vasiu.OriginalDivisorFiniteFlatCechCover
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual original identity-divisor global sections localize at every base
 function, over arbitrary affine base. The finite framed cover is produced;
 no localization or pushforward quasicoherence premise is inserted. -/

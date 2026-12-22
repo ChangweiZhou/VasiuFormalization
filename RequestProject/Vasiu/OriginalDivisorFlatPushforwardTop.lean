@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalDivisorFiniteFlatCechCover
 import RequestProject.Vasiu.OriginalIdentityDivisorPullbackIso
 import RequestProject.Vasiu.ActualCechPushforwardTop
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual original-divisor pushforward-top
 sections commute with FLAT affine base change. The finite cover and divisor
 comparison are produced. The equivalence has a literal global pure-tensor

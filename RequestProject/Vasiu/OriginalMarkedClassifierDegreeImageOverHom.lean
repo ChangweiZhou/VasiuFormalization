@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalMarkedClassifierImageOverHom
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The arbitrary weighted image has the literal normalized Over-hom value. -/
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra

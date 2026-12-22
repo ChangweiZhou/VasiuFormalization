@@ -5,6 +5,12 @@ import RequestProject.Vasiu.SuppliedChartBoundaryPairedWeightedReadback
 import RequestProject.Vasiu.IdentityInfinityChartOffIdentity
 import RequestProject.Vasiu.MayerVietorisSectionExact
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Native H'1 vanishing for the ORIGINAL positive identity divisor over an
 arbitrary field. The actual finite map, chart, frame, numerical surjectivity,
 off-identity overlap, affine H1, and every cochain coboundary are produced.

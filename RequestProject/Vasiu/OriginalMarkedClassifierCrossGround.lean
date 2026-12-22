@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalUniversalCoefficientCartesian
 import RequestProject.Vasiu.OriginalMarkedClassifierCartesianProjection
 import RequestProject.Vasiu.MarkedCartesianBaseMorphismUnique
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Ground naturality of the SAME chosen marked-family classifier and its
 actual carrier projection, derived by marked Cartesian uniqueness. -/
 noncomputable section

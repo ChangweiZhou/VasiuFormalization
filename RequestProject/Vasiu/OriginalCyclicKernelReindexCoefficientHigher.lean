@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalCyclicKernelReindexCoefficientComparison
 import RequestProject.Vasiu.NativeCyclicHigherCoefficientHigherComparison
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Exact higher labels under the produced coefficient comparison, on the
 same original finite source algebra and original outgoing family. -/
 noncomputable section

@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalActualTailOperationPackaging
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual identity-source section commutes with coefficient projection.
 This is a scheme-map equality proved on both literal pullback projections. -/
 /- Actual original-tail construction: original actual-tail operations, no group laws assumed. -/

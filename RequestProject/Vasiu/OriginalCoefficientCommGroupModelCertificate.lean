@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalCoefficientOperationDataExtension
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A certificate for the ACTUAL assembled coefficient group scheme:
 noetherian base, smooth relative one, separated qcfp, actual original carrier
 comparison, and full readbacks of all THREE original operations. -/

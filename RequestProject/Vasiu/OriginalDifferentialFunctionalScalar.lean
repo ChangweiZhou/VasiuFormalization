@@ -5,6 +5,12 @@ import RequestProject.Vasiu.OriginalTraceCoefficientResidue
 import RequestProject.Vasiu.AbelianCurveIntegral
 import Mathlib.LinearAlgebra.FreeModule.Finite.Basic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Every original differential-overlap functional vanishing on the two
 actual chart restrictions is a scalar multiple of the SAME raw trace residue.
 Whole-chart bases are chosen once from produced finite freeness. All dual

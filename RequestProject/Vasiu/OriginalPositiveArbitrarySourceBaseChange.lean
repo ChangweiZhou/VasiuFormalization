@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPositiveAffineBaseChange
 import RequestProject.Vasiu.CanonicalBaseChangeSourceOpenImmersions
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Universal positive-divisor canonical base change for the ORIGINAL family
 over an arbitrary scheme. The actual affine-source result is descended over
 its spectral affine cover; neither source noetherianity nor target flatness

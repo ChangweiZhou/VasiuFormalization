@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldGeometricPoint
 import RequestProject.Vasiu.SurjectiveOfAlgebraicClosedAffineSpecializations
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Surjectivity of the actual original-package prescribed lower-three cut
 at every invertible level divisible by three. Derived from produced geometric
 bases and original-package classification, not a nonempty-fibre assumption. -/

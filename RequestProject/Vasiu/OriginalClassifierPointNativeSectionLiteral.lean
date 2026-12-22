@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalClassifierPointNativeSections
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Opaque whole-section readback for the actual classifier-point transport.
 This prevents concrete stage applications from reducing the dependent
 curve-equality transport through the full quotient construction. -/

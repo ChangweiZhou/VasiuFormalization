@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalActualTailSixLaws
 import RequestProject.Vasiu.OriginalActualTailCarrierGeometry
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /- Actual original-stage group construction. The six proved laws package the SAME operations and
 SAME actual-tail carrier. No connectedness or abelian-scheme claim. -/
 set_option autoImplicit false

@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeCyclicInput
 import RequestProject.Vasiu.NativeCyclicHigherPrescribedPoint
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A genuine outgoing finite-level morphism from the SAME original prescribed
 stage. Its coefficient point is the classifier of the constructed cyclic
 quotient, not the original coefficient point or the natural forgetful map. -/

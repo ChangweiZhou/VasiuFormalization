@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalStageGluedBaseChangeIso
 import RequestProject.Vasiu.OriginalMixedStageChartsRelativeDimension
 import RequestProject.Vasiu.OriginalStageAtlasRelativeDimension
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A genuine noetherian finite coefficient-stage scheme model with actual
 smooth relative dimension ONE, original base-change comparison, and exact
 structural compatibility. Properness and group structure remain open. -/

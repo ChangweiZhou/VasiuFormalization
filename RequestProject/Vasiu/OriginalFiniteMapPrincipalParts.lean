@@ -2,6 +2,12 @@ import RequestProject.Vasiu.IdentityStalkRegularParameter
 import RequestProject.Vasiu.AbelianIdentityFiniteParameter
 import RequestProject.Vasiu.FiniteMapPrincipalPartsMayerVietoris
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Original-data existence: one actual finite surjective map is chosen
 before all orders and principal parts. All native MV witnesses are produced.
 This asserts no separability, numerical trace or residue comparison. -/

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalClassifierPointStagePullback
 import RequestProject.Vasiu.OriginalMarkedComparisonSwapBaseChange
 import RequestProject.Vasiu.OriginalMarkedClassifierProjectionBaseChange
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Exchanging an actual classifier point changes its coefficient and higher
 labels to the classifier of the exchanged family. No equivariance is assumed. -/
 noncomputable section

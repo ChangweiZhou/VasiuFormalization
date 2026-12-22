@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalNativeCoefficientModelRestriction
 import RequestProject.Vasiu.NativeModelCoefficientRestrictionSections
 import RequestProject.Vasiu.SectionBaseChangeLiftIteration
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Direct ORIGINAL section readbacks for the coefficient-restricted native
 model. The identity is literal original baseChange.one; the arbitrary-section
 lemma also applies to both ordered original marking sections. -/

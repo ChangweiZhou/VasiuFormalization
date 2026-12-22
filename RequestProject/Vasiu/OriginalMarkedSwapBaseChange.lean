@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalMarkedFamilySwap
 import RequestProject.Vasiu.OriginalMarkedIsoclassBaseChange
 import RequestProject.Vasiu.UniversalNativeMarkedFamily
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Literal marking-swap commutes with the existing geometric pullback.
 The universal inverse object is that same pullback of the native family. -/
 noncomputable section

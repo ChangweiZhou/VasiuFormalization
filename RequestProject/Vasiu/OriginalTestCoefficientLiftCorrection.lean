@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalTestCoefficientDerivation
 import RequestProject.Vasiu.SquareZeroTestMapLiftCorrection
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual MINUS correction of the local lift by the Hom-Amitsur coefficient
 map. Its reduction is the unchanged original φ transported to the local cover.
 The sign matches d0 = right minus left; no overlap equality is yet assumed. -/

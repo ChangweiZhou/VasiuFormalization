@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.FramedCechFlatBaseChange
 import RequestProject.Vasiu.OriginalDivisorLocalTrivialization
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-!  Restrict actual flat-Cech data to a produced free
 pushforward chart, keeping the actual base-changed family explicit. -/
 noncomputable section

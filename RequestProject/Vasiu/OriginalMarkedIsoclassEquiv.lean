@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedIsoclassClassifier
 import RequestProject.Vasiu.UniversalMarkedPullbackClassifier
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Fine affine classification of actual original marked-family isomorphism
 classes. The inverse is the actual universal pullback, not a raw presentation. -/
 noncomputable section

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalRelativeDimensionRefinedModelProducer
 import RequestProject.Vasiu.OriginalFiniteAffineModelsCommonSmoothStage
 import RequestProject.Vasiu.SmoothCoefficientStageMonotonicity
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! ONE chosen model family contains every original affine open AND every
 chosen standard-relative-dimension-one principal refinement. Ordinary
 smoothness holds for all models; standard smooth relative dimension ONE is

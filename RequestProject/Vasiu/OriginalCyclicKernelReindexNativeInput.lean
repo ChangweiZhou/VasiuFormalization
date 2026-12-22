@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeCyclicInput
 import RequestProject.Vasiu.DrinfeldMatrixSectionResidueReadback
 import RequestProject.Vasiu.NativeCyclicHigherUpperTriangularComparison
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Align the original kernel action at j with the degree-normalized matrix
 ring Z/(d*3N), using an actual residue map and no cast of the chosen algebra. -/
 noncomputable section

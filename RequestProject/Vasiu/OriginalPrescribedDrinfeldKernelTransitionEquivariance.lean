@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldPointsExt
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldTransition
 import RequestProject.Vasiu.OriginalThreeDivisibleDrinfeldLevels
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual transition equivariance for compatible residual matrices fixing the
 original level-three marking. The only compatibility input is equality of
 finite matrices under reduction; scheme-map compatibility is proved. -/

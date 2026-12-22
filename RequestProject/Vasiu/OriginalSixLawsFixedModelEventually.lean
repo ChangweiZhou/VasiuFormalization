@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalSixLawMapsOverBase
 import RequestProject.Vasiu.FiniteCoefficientFiniteEqualityDescent
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! ONE later coefficient stage makes all SIX equations of the SAME original
 operations equal after projection to the fixed model. Native Cartesian word
 compatibility upgrades these to laws of the canonical pulled operations. -/

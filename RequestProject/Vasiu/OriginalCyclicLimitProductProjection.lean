@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalCyclicOutgoingLimitMap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Literal projections of two actual cyclic operations on the SAME limit.
 No multiplicativity or quotient-composition premise is used here. -/
 noncomputable section

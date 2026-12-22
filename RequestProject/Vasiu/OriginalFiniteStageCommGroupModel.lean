@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalFiniteStageSeparatedSmoothQcfpSchemeModel
 import RequestProject.Vasiu.OriginalCoefficientCommGroupModelCertificate
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Original-only construction of a finite noetherian coefficient model
 as a genuine COMMUTATIVE GROUP SCHEME, smooth of relative dimension one,
 separated and qcfp. The certificate retains the literal original carrier

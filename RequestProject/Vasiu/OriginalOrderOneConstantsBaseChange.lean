@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalOrderOneTensorUnitReadback
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Normalization by the ACTUAL constant 1 survives arbitrary base change
 whenever the already produced native H0 comparison is supplied. In particular,
 nested affine-open shrinkings do not require choosing new rank-one generators.

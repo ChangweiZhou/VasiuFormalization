@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.AffineIntersectionTensorSections
 import RequestProject.Vasiu.OriginalFinitePresentationAffineAtlas
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual original triple-overlap tensor presentations. The repeated Ui in
 the target is intentional: it keeps both original restriction arrows literal.
 Cyclic reassociation is a separate equality of opens, not an assumed cocycle. -/

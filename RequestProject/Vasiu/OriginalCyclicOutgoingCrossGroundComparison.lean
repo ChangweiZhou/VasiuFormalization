@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalNativeSectionCrossGround
 import RequestProject.Vasiu.NativeCyclicHigherCoefficientHigherComparison
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldCyclicOutgoingMap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Genuine coefficient comparison of the original outgoing quotients,
 using the actual native cyclic receiver, not an arbitrary transported quotient. -/
 noncomputable section

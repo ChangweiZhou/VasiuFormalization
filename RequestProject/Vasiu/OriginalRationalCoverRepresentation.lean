@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedIsoclassEquiv
 import RequestProject.Vasiu.SpecOverNativeAlgebraMap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Representation of actual varying marked-family isomorphism classes by the
 literal rational fine-level-three affine scheme. This supplies an algebraic
 moduli interpretation only: no canonical Shimura comparison, Hecke action,

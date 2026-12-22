@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalCyclicOutgoingNativeInput
 import RequestProject.Vasiu.OriginalClassifierPointNativeSectionLiteral
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Bare literal coefficient transport at an actual outgoing point. No
 nested-family alias appears in this declaration. -/
 noncomputable section

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalComplementNativeCubicChart
 import RequestProject.Vasiu.OriginalIdentityComplementAffine
 import RequestProject.Vasiu.OriginalGlobalProjComplementReadback
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Closed immersion of the actual identity-complement chart of the same cubic map. -/
 noncomputable section
 universe u

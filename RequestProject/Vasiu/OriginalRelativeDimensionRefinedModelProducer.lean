@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalPrincipalSectionsRelativeDimension
 import RequestProject.Vasiu.FiniteFamilyActualRelativeDimensionStage
 import RequestProject.Vasiu.OriginalPrincipalRefinedAtlasModels
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Constructed models of an actual finite principal refinement, all standard
 smooth of relative dimension ONE over a single finite noetherian coefficient
 stage. Entire original charts are not asserted to be standard smooth. No

@@ -80,6 +80,7 @@ theorem singletonHenselianDecomposition_factorProjection (e : C ≃ₐ[R] R)
     singletonHenselianDecomposition, AlgHom.comp_apply, Pi.evalAlgHom_apply,
     AlgEquiv.toAlgHom_eq_coe, AlgHom.coe_coe, AlgEquiv.trans_apply,
     singletonPiAlgEquiv_symm_apply]
+  all_goals try rfl
 
 /-- **Singleton factor idempotent (Prompt 2, §1).**  Every factor idempotent is
 `1`. -/

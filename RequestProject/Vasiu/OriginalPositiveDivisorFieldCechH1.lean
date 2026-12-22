@@ -2,6 +2,12 @@ import RequestProject.Vasiu.CechH1TwoOpenPatching
 import RequestProject.Vasiu.OriginalPositiveDivisorFieldH1
 import RequestProject.Vasiu.OriginalFiniteSeparatingParameter
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-!  Every Cech 1-cocycle of the ORIGINAL
 positive identity-divisor sheaf is a coboundary on its requested cover.
 The two affine opens, affine localization/refinability, and overlap splitting

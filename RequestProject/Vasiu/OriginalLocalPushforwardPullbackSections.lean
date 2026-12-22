@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalDivisorLocalTrivialization
 import RequestProject.Vasiu.TrivializedSheafTensorSections
 import RequestProject.Vasiu.OriginalPrincipalPartsOpenSections
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Produced local source-of-base-change comparison
 for the ORIGINAL positive-divisor pushforward. Not yet a pushforward BC iso. -/
 noncomputable section

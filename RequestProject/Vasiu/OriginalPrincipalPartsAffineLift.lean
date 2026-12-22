@@ -2,6 +2,12 @@ import RequestProject.Vasiu.ModuleAffineSectionsLift
 import RequestProject.Vasiu.UnitModuleAffineH1
 import RequestProject.Vasiu.IdentityDivisorExactSequence
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Original identity-divisor affine lifting. The actual unit kernel H1
 vanishing is produced from affine localization, not supplied. -/
 noncomputable section

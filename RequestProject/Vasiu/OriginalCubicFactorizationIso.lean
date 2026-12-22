@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalCubicFactorizationIsoOfNormalForms
 import RequestProject.Vasiu.OriginalComplementPolynomialIndependence
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual original-family filtered cubic factor is an isomorphism.
 Polynomial independence is proved from the original normalized pole data,
 not assumed, and the literal quotient charts retain the SAME global map. -/

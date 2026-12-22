@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPointedNativeWeierstrassModel
 import RequestProject.Vasiu.OriginalArbitrarySourcePointedEllipticModel
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Original-only local pointed native Weierstrass models over arbitrary
 schemes. The isomorphism is to the existing projectiveScheme and yOriginSection;
 no identification of its group multiplication is asserted in this module. -/

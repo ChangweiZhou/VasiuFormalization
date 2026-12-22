@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldKernelMapOverTransition
 import RequestProject.Vasiu.SpecOverNativeAlgebraMap
 import Mathlib.Algebra.Algebra.Equiv
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The original scheme kernel action induces actual automorphisms of the
 SAME coordinate algebra with its existing scalar structure. Spec reverses
 composition: the right scheme action therefore gives a direct left ring action. -/

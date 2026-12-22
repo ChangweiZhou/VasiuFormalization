@@ -3,6 +3,12 @@ import RequestProject.Vasiu.CoefficientStageRightFlattenOpenImmersion
 import RequestProject.Vasiu.CoefficientStageExtensionBijective
 import RequestProject.Vasiu.FiniteCoefficientStageUpperBound
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! All SAME chosen original restriction maps are open immersions at ONE
 finite coefficient stage. Both nested stages and later enlargements are
 identified by the constructed Cartesian/flattening squares, never by a fresh

@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMarkedUniversalComparison
 import RequestProject.Vasiu.MarkedCartesianBaseMorphismUnique
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Intrinsic unique global classifier for the original marked abelian curve.
 Uniqueness is among arbitrary actual pointed/marked family comparisons,
 not only classifiers associated with a fixed choice of local equations. -/

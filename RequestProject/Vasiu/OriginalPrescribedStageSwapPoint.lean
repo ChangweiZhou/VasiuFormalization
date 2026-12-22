@@ -4,6 +4,12 @@ import RequestProject.Vasiu.OriginalMarkedClassifierPrescribedPoint
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldCyclicOutgoingMap
 import RequestProject.Crystalline.IntrinsicDrinfeldBasisSwap
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual S=P/Q exchange on one original prescribed stage. The family
 is unchanged; all higher and lower-three markings are produced, and the new
 coefficient point is the actual classifier of the swapped marked family. -/

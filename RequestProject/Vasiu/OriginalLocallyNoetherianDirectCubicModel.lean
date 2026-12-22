@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalLocallyNoetherianCubicIsomorphism
 import RequestProject.Vasiu.AbelianSchemeIteratedBaseChangeIso
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual direct base change along the produced open immersion carries
 the same cubic model. Transport uses the canonical carrier isomorphism, which
 also preserves the original identity section; no carrier equality is used. -/

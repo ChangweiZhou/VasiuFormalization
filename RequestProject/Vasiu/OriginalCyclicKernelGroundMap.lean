@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldCyclicOutgoingMap
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldKernelRingAction
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual original finite kernel action, viewed over EXACTLY the
 composed ground scalars of the outgoing marked-family classifier. -/
 noncomputable section

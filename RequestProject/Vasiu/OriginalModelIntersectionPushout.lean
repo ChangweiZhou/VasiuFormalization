@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalAffineModelRestrictionFunctoriality
 import RequestProject.Vasiu.AffineIntersectionTensorSections
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual polynomial-model restriction square is a pushout because
 its SAME four comparison maps identify it with original affine restrictions.
 No independent ambient tensor isomorphism is chosen. -/

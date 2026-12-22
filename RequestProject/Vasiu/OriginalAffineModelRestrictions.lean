@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalFiniteAffineFamilySmoothModelData
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual restrictions of the original family, conjugated by the SAME
 chosen polynomial-model comparisons. No new model or arbitrary maps chosen. -/
 noncomputable section

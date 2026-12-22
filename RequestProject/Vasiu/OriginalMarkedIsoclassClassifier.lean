@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalGroundClassifierMarkedIso
 import RequestProject.Vasiu.SpecOverNativeAlgebraMap
 import Mathlib.Logic.Small.Basic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A classifier on the actual Type 1 marked-isomorphism quotient. Smallness
 is a theorem from its injective map into native scalar-preserving AlgHom. -/
 noncomputable section

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalFiniteStageSeparatedSmoothQcfpSchemeModel
 import RequestProject.Vasiu.NoetherianModelEventuallyProper
 import RequestProject.Vasiu.PointedIteratedPullbackComparison
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! An original-only proper smooth relative-one finite noetherian stage,
 with the literal original carrier comparison. Geometric connectedness and
 an AbelianSchemeCore structure on the stage are not asserted. -/

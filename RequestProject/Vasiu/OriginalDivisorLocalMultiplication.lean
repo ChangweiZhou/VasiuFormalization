@@ -3,6 +3,12 @@ import RequestProject.Vasiu.ModuleFramePrincipalParts
 import Mathlib.LinearAlgebra.BilinearMap
 import Mathlib.Algebra.Algebra.Bilinear
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! First concrete multiplication producer: on a shared regular Cartier
 chart, multiply the coordinates of the actual ideal-dual frames. This does
 not yet assert that the products glue across different charts. -/

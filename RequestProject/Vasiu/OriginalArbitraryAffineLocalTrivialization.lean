@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalNoetherianPointedAbelianSchemeModel
 import RequestProject.Vasiu.OriginalNoetherianBaseChangeLocalTrivialization
 import RequestProject.Vasiu.PointedIsoIdentityDivisorPushforward
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Original positive identity-divisor pushforward is locally free of the
 expected rank over an ARBITRARY affine base ring. The noetherian model,
 pointed comparison, divisor transport and free trivialization are all produced.

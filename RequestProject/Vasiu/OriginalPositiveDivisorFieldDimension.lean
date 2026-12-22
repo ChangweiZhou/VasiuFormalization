@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.SuppliedChartObstructionRangeOne
 import RequestProject.Vasiu.IdentityDivisorFieldDimensionBounds
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual positive identity-divisor dimensions over the original field base.
 The obstruction is the original base-linear derived map, not a substituted
 rank-one map. Its image dimension is derived from the checked weighted

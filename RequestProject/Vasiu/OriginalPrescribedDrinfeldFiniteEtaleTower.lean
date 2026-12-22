@@ -4,6 +4,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionFiniteEtale
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldTransitionSurjective
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldSurjective
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual original prescribed divisibility system as a concrete finite
 étale tower. Its index remains precisely three-divisible invertible integer
 levels, with no compact-open or full prime-to-p identification asserted. -/

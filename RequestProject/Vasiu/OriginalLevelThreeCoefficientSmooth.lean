@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalLevelThreeCoefficientJacobianUnit
 import Mathlib.RingTheory.Smooth.StandardSmoothCotangent
 import Mathlib.RingTheory.RingHom.Smooth
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual smoothness of the original level-three coefficient algebra over
 its ground ring, from its literal equation and inverted denominator. -/
 noncomputable section

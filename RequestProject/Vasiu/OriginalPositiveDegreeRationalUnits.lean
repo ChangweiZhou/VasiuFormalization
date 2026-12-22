@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalInvertiblePositiveDegrees
 import Mathlib.Algebra.Order.Field.Rat
 import Mathlib.Algebra.GroupWithZero.Units.Basic
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual positive degree monoid embeds in rational units by its
 literal natural value. No rational image-surjectivity is asserted. -/
 noncomputable section

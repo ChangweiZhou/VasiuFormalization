@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalDivisorFiltrationFrameReadback
 import RequestProject.Vasiu.DualPrecomposeRegularInjective
 import RequestProject.Vasiu.IdentityChartAugmentation
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Leading-pole coefficient kernel on an actual identity chart.
 This is an exact statement about original CHART sections, not yet about
 lifting a global section over the whole family carrier. -/

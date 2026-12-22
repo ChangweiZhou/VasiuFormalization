@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedCoefficientLocalProperties
 import RequestProject.Vasiu.OriginalPrescribedLocalRepresentatives
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The maximal ideal of the actual original full localization is generated
 by its contracted coefficient maximal ideal. Only finite-stage unramifiedness
 and actual local representatives are used, not Noetherianity of the limit. -/

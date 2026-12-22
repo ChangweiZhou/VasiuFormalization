@@ -2,6 +2,12 @@ import RequestProject.Vasiu.PushforwardHomSectionKLinear
 import RequestProject.Vasiu.TargetOverlapResidueChartVanishing
 import RequestProject.Vasiu.OriginalSectionsEqLinearEquiv
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Numerical trace on original source overlap sections. T is an actual global
 module Hom (constructed separately), not a supplied numerical pairing.
 Both original chart restrictions are killed by proved target residue vanishing. -/

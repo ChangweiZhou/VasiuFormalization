@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.PointedCubicModelAffineBaseChange
 import RequestProject.Vasiu.OriginalGlobalPointedCubicFromScalarBaseChange
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! ORIGINAL-ONLY local pointed elliptic cubic models over arbitrary schemes.
 All coefficient descent, geometric connectedness, cubic scalar base change,
 and infinity compatibility are produced by the imported checked chain.

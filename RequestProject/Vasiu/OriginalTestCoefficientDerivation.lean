@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalTestCotangentDerivation
 import RequestProject.Vasiu.ReducedOverlapIdealQuotientLinear
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The actual Hom-Amitsur coefficient correction becomes a derivation into IS
 by the produced ideal identification. No B→C lift or altered scalar is used. -/
 noncomputable section

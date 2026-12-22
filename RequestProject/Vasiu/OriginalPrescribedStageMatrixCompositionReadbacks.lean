@@ -4,6 +4,12 @@ import RequestProject.Vasiu.OriginalClassifierPointMatrixReadbacks
 import RequestProject.Vasiu.OriginalMarkedClassifierMatrixProduct
 import RequestProject.Vasiu.OriginalPrescribedStageMatrixSectionComposition
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual arbitrary-matrix composition on original classifier points, split
 into exact coefficient and ordered higher-marking readbacks. -/
 noncomputable section

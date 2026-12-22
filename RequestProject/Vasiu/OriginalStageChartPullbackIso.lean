@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalStageChartCoefficientComparison
 import RequestProject.Vasiu.OriginalAffineDifferentialCoordinate
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! An ACTUAL stage affine chart pulls back to the original open subscheme.
 Both projection readbacks retain the chosen coefficient map and original
 structural morphism; no affine comparison is a hypothesis. -/

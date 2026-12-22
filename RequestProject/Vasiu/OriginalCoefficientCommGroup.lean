@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalCommonStageUnitInverseLaws
 import RequestProject.Vasiu.OriginalCommonStageCommutativity
 import RequestProject.Vasiu.OriginalCommonStageAssociativity
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A genuine commutative group scheme on the ACTUAL coefficient-stage
 carrier, with the SAME canonical operations. All six laws are obtained from
 one common-stage equality producer, not assumed group-model data. Properness

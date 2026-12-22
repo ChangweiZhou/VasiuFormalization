@@ -3,6 +3,12 @@ import RequestProject.Vasiu.OriginalNativeIntrinsicThreeMarking
 import RequestProject.Vasiu.IntrinsicDrinfeldBasisTestNaturality
 import RequestProject.Vasiu.IntrinsicDrinfeldBasisBaseChangeLift
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Exact marked native presentations from the original intrinsic basis on
 an affine local model. The original sections are restricted and lifted by
 literal graphs along the same direct coefficient map. -/

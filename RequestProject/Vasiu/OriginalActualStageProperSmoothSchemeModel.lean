@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalActualStageProperSchemeModel
 import RequestProject.Reuse.FaithfulAffineBaseSmoothness
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Proper and smooth model at the very same genuine original stage supplied
 by the proper-model theorem. No new stage or replacement pullback is chosen. -/
 set_option autoImplicit false

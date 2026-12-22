@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalNativeModelSpecNormalization
 import RequestProject.Vasiu.AbelianSchemeIteratedBaseChangeIso
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Retain the literal composite original coefficient map when normalizing
 an affine local native presentation. This is the pointed direct-base-change
 carrier needed by intrinsic marking transport. -/

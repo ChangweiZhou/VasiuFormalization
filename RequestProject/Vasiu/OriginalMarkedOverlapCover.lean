@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalMarkedSpectralCover
 import RequestProject.Vasiu.SpectralOverlapCoefficientMaps
 import RequestProject.Vasiu.OriginalNativeMarkedOverlapEquivalence
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The original intrinsic marked abelian curve produces spectral local models
 and actual overlap restrictions with admissible equivalence. No cover, local
 model, overlap iso, or admissible coordinate change is supplied. -/

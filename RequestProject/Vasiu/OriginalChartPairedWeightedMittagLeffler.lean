@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.SuppliedChartPairedWeightedMittagLeffler
 import RequestProject.Vasiu.AbelianIdentityCartierChart
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A-only production of one actual Cartier chart and its literal parameter,
 then one finite separating map before all supplied differential frames and
 all positive orders. No global frame is selected or assumed to exist here. -/

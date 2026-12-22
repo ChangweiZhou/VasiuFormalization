@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalLocalLiftTraceWeightedResidue
 import RequestProject.Vasiu.PrincipalPartsMVTraceLeftTerm
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Exact numerical trace of the ORIGINAL differential boundary for the SAME
 MV witness and supplied ω. The original first-minus-second infinity term is
 proved to vanish. No global principal-parts quotient comparison is asserted. -/

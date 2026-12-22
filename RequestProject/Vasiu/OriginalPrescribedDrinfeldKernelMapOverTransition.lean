@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldKernelActionMap
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldTransition
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldPointsExt
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! The constructed reduction-kernel maps lie over the ORIGINAL divisibility
 transition, by actual marking uniqueness on the prescribed cut. -/
 noncomputable section

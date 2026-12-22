@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.OriginalActualStageTensorComparison
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Transport scalar-linear maps along literal arrows of the actual stage tail.
 No injectivity, chosen re-presentation, or assumed coherence is used. -/
 set_option autoImplicit false

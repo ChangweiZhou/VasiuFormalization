@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldGeometricKernelOrbit
 import RequestProject.Vasiu.OriginalCompatibleKernelLimitMaps
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual finite-stage unique orbits of two geometric points of the literal
 limit having equal level-three projection. No independent bases are supplied. -/
 noncomputable section

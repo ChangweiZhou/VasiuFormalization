@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalMarkedClassifierNativeCoefficientMap
 import RequestProject.Vasiu.OriginalPrescribedDrinfeldNativeProjection
 import RequestProject.Vasiu.WeierstrassCubicCoefficientCommutativeTriangle
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A literal classifier point determines the native coefficient-changed curve,
 without claiming that its scalar map preserves the old coefficient algebra. -/
 noncomputable section

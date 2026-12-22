@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalCyclicNestedStageWholeFamilyEquality
 import RequestProject.Vasiu.ClassifierNativeHigherFamilySections
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual higher-marking comparison across the whole-family equality.
 Only heterogeneous equality is specialized; no curve-transport recursor is normalized. -/
 noncomputable section

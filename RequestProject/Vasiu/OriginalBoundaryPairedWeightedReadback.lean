@@ -6,6 +6,12 @@ import RequestProject.Vasiu.OriginalGlobalTaylorDifferentialUnit
 import RequestProject.Vasiu.PowerSeriesUnitReflect
 import RequestProject.Vasiu.FiniteMapPrincipalPartsMayerVietoris
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! ORIGINAL global differential boundary read back on the SUPPLIED Cartier
 chart. The actual base-open coefficient equivalence is explicit. The supplied
 parameter, global frame, paired ξ/E, and positive orders are retained; all

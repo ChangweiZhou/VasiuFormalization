@@ -4,6 +4,12 @@ import RequestProject.Vasiu.MatchedEffectiveSectionIso
 import RequestProject.Vasiu.IdentityDivisorMono
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Actual positive identity-divisor pullback
 comparison, for arbitrary base change. The matched Cartier cover is produced
 rather than assumed. The comparison preserves the original effective section.

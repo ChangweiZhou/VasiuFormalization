@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalLevelThreeCoefficientJacobianUnit
 import Mathlib.Tactic.FinCases
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Explicit maps out of the SAME original quotient/localization coefficient ring.
 These maps are used to construct the inverse of its standard-etale chart. -/
 noncomputable section

@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalMixedGluingModelProducer
 import RequestProject.Vasiu.OriginalStageGluedBaseChangeIso
 
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! A genuine finite noetherian coefficient-stage scheme model of the
 ORIGINAL family carrier and structural morphism. The scheme is the native
 gluing of the produced mixed atlas models, not a supplied approximation.
