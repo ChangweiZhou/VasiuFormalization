@@ -221,7 +221,7 @@ theorem isIntegrallyClosed_of_isInvariant [Finite Q] [Algebra.IsInvariant A B Q]
     exact hfix q
   obtain ⟨a, ha⟩ := Algebra.IsInvariant.isInvariant (A := A) (B := B) (G := Q) b hbfix
   refine ⟨a, ?_⟩
-  apply FaithfulSMul.algebraMap_injective (FractionRing A) (FractionRing B)
+  apply (algebraMap (FractionRing A) (FractionRing B)).injective
   rw [← hf, ← IsScalarTower.algebraMap_apply A (FractionRing A) (FractionRing B) a,
     IsScalarTower.algebraMap_apply A B (FractionRing B) a, ha, hb]
 

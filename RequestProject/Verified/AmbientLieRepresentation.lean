@@ -9,6 +9,9 @@ retaining `AmbientLinearRepresentation` as its underlying linear interface.
 -/
 
 universe uK uH uM
+-- Mathlib v4.31: the commutator Lie ring on an associative ring is no longer a global instance.
+attribute [local instance 100] LieRing.ofAssociativeRing
+
 namespace VasiuICM
 
 variable (k : Type uK) (H : Type uH) (M : Type uM)

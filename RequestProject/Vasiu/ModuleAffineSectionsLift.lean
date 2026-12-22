@@ -14,7 +14,7 @@ theorem abelianSections_surjective_of_H1
     [HasSheafify J AddCommGrpCat.{v}] [HasExt.{w} (Sheaf J AddCommGrpCat.{v})]
     {S : ShortComplex (Sheaf J AddCommGrpCat.{v})} (hS : S.ShortExact)
     (U : C) [hH : Subsingleton (S.X₁.H' 1 U)] :
-    Function.Surjective (S.g.val.app (op U)) := by
+    Function.Surjective (S.g.hom.app (op U)) := by
   intro z
   let x := (ArithCoh.SheafCoh.H0AddEquiv S.X₃ U).symm z
   have hx : x.comp hS.extClass (zero_add 1) = 0 := @Subsingleton.elim (S.X₁.H' 1 U) hH _ _

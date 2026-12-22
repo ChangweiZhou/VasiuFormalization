@@ -13,14 +13,14 @@ def tensorTargetDirectSumLeft : (⨁ i, M i) ⊗[A] V ≃ₗ[A] ⨁ i, M i ⊗[A
 
 theorem tensorTargetDirectSumLeft_summand (i : ι) (m : M i) (v : V) :
   tensorTargetDirectSumLeft A ι M V (DirectSum.lof A ι M i m ⊗ₜ[A] v) = DirectSum.lof A ι (fun i => M i ⊗[A] V) i (m ⊗ₜ[A] v) := by
-  exact TensorProduct.directSumLeft_tmul_lof A A i m v
+  exact TensorProduct.directSumLeft_tmul_lof (R := A) (S := A) i m v
 
 def tensorTargetDirectSumRight : V ⊗[A] (⨁ i, M i) ≃ₗ[A] ⨁ i, V ⊗[A] M i := by
-  exact TensorProduct.directSumRight A V M
+  exact TensorProduct.directSumRight A A V M
 
 theorem tensorTargetDirectSumRight_summand (i : ι) (m : M i) (v : V) :
   tensorTargetDirectSumRight A ι M V (v ⊗ₜ[A] DirectSum.lof A ι M i m) = DirectSum.lof A ι (fun i => V ⊗[A] M i) i (v ⊗ₜ[A] m) := by
-  exact TensorProduct.directSumRight_tmul_lof A v i m
+  exact TensorProduct.directSumRight_tmul_lof (R := A) (S := A) v i m
 
 def tensorTargetUnit : A ⊗[A] V ≃ₗ[A] V := by
   exact TensorProduct.lid A V

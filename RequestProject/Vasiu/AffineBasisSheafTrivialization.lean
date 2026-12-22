@@ -23,8 +23,8 @@ def restrictIsoFree {X Y : Scheme.{u}} (j : X ⟶ Y) [IsOpenImmersion j]
     M.restrict j ≅ SheafOfModules.free (R := X.ringCatSheaf) ι :=
   have : CategoryTheory.Limits.PreservesColimitsOfSize.{u,u} (Scheme.Modules.restrictFunctor j) := inferInstance
   (Scheme.Modules.restrictFunctor j).mapIso e ≪≫
-    SheafOfModules.mapFree (Scheme.Modules.restrictFunctor j)
-      (Scheme.Modules.restrictUnitIso j) ι
+    (SheafOfModules.mapFreeIso (Scheme.Modules.restrictFunctor j)
+      (Scheme.Modules.restrictUnitIso j).symm (I := ι)).symm
 
 end VasiuICM
 #print axioms VasiuICM.specQuasicoherentBasisIsoFree

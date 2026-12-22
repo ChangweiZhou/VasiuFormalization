@@ -137,7 +137,7 @@ def ofOverHom (f : G.overObj ⟶ H.overObj) [IsMonHom f] : GroupSchemeHomOver G 
   map_one := congrArg Over.Hom.left (IsMonHom.one_hom f)
   map_mul := by
     have h := congrArg Over.Hom.left (IsMonHom.mul_hom f)
-    rw [Over.comp_left, Over.comp_left, Over.tensorHom_left] at h
+    erw [Over.comp_left, Over.comp_left, Over.tensorHom_left] at h
     exact h
 
 @[simp] lemma ofOverHom_toHom (f : G.overObj ⟶ H.overObj) [IsMonHom f] :
@@ -208,7 +208,7 @@ lemma prod_mul_comp_fst : (G.prod H).mul ≫ pullback.fst G.hom H.hom
     = pullback.map _ _ _ _ (pullback.fst G.hom H.hom) (pullback.fst G.hom H.hom) (𝟙 S)
         (by simp [pullback.condition]) (by simp [pullback.condition]) ≫ G.mul := by
   have h := congrArg Over.Hom.left (IsMonHom.mul_hom (fst G.overObj H.overObj))
-  rw [Over.comp_left, Over.comp_left, Over.tensorHom_left] at h
+  simp only [Over.comp_left, Over.tensorHom_left] at h
   exact h
 
 @[reassoc]
@@ -216,7 +216,7 @@ lemma prod_mul_comp_snd : (G.prod H).mul ≫ pullback.snd G.hom H.hom
     = pullback.map _ _ _ _ (pullback.snd G.hom H.hom) (pullback.snd G.hom H.hom) (𝟙 S)
         (by simp [pullback.condition]) (by simp [pullback.condition]) ≫ H.mul := by
   have h := congrArg Over.Hom.left (IsMonHom.mul_hom (snd G.overObj H.overObj))
-  rw [Over.comp_left, Over.comp_left, Over.tensorHom_left] at h
+  simp only [Over.comp_left, Over.tensorHom_left] at h
   exact h
 
 @[reassoc]
