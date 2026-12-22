@@ -37,6 +37,7 @@ theorem coherentSquare_isPushout_of_faithful_coefficient
   have hb' : Function.Bijective (q.toLinearMap.lTensor S) := by
     change Function.Bijective (Algebra.TensorProduct.map (AlgHom.id S S) q) at hb
     convert hb using 1
+    all_goals first | rfl | (funext x; induction x using TensorProduct.induction_on <;> simp_all)
   have hq : Function.Bijective q :=
     (Module.FaithfullyFlat.lTensor_bijective_iff_bijective D S q.toLinearMap).mp hb'
   exact coherentSquareTensorMap_isPushout_of_bijective f g l r h hq
