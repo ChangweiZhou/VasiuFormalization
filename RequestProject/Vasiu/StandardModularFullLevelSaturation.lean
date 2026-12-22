@@ -150,7 +150,7 @@ theorem integralMatrix_mulVec_div_prime_mem_at_ne
       rw [map_div₀]
       apply (v.adicCompletionIntegers ℚ).mul_mem _ _
       · simpa only [HeightOneSpectrum.algebraMap_adicCompletion,
-          Function.comp_apply, Algebra.algebraMap_self_apply] using
+          Function.comp_apply, Algebra.algebraMap_self_apply] using!
           (HeightOneSpectrum.coe_mem_adicCompletionIntegers
             (K := ℚ) v (n 0))
       · simpa only [map_inv₀] using!
@@ -163,7 +163,7 @@ theorem integralMatrix_mulVec_div_prime_mem_at_ne
       rw [map_div₀]
       apply (v.adicCompletionIntegers ℚ).mul_mem _ _
       · simpa only [HeightOneSpectrum.algebraMap_adicCompletion,
-          Function.comp_apply, Algebra.algebraMap_self_apply] using
+          Function.comp_apply, Algebra.algebraMap_self_apply] using!
           (HeightOneSpectrum.coe_mem_adicCompletionIntegers
             (K := ℚ) v (n 1))
       · simpa only [map_inv₀] using!
@@ -457,10 +457,12 @@ private theorem rationalAdelicLattice_dividedBasisVector_mem
   rw [show x = Matrix.mulVec (rationalAdelicLatticeBasisChange g :
     Matrix (Fin 2) (Fin 2) ℚ) y by rfl] at hmatrix
   rw [hmatrix]
-  simpa only [y, rationalVectorToFiniteAdeles, LinearMap.coe_mk,
+  have hSimpa := hInt i
+  simp only [y, rationalVectorToFiniteAdeles, LinearMap.coe_mk,
     AddHom.coe_mk, LinearMap.pi_apply, LinearMap.comp_apply,
     LinearMap.restrictScalars_apply, Matrix.mulVecLin_apply,
-    LinearMap.lsmul_apply] using hInt i
+    LinearMap.lsmul_apply] at hSimpa ⊢
+  exact hSimpa
 
 private theorem rationalAdelicLatticeLeftFactorAt_nonunit_det_false
     (g : FiniteAdeleMatrixGL2)
@@ -590,8 +592,10 @@ private theorem rationalAdelicLatticeGenericMapInv
     ext r s
     have hentry := congrArg (fun z : Matrix.GeneralLinearGroup (Fin 2) S =>
       (z : Matrix (Fin 2) (Fin 2) S) r s) hgroup
-    simpa only [Matrix.GeneralLinearGroup.map_apply,
-      Matrix.GeneralLinearGroup.coe_inv, Matrix.map_apply] using hentry
+    have hSimpa := hentry
+    simp only [Matrix.GeneralLinearGroup.map_apply,
+      Matrix.GeneralLinearGroup.coe_inv, Matrix.map_apply] at hSimpa ⊢
+    exact hSimpa
   rw [hmap, hbase]
   have hlocal : (A⁻¹).map fA * A.map fA = 1 := by
     rw [← Matrix.map_mul]
