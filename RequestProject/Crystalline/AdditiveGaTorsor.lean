@@ -201,7 +201,7 @@ theorem eq_transl_of_equivariant {Y : Over X} (θ : G.overObj ⊗ Y ⟶ G.overOb
   have hζ₁ : ζ ≫ actTriv G Y = 𝟙 _ := by
     refine hom_ext _ _ ?_ ?_ <;> simp [hζ, MonObj.comp_mul]
   have hkey := congrArg (fun t => ζ ≫ t) hequiv
-  simp only at hkey
+  try simp only at hkey
   rw [← Category.assoc ζ (actTriv G Y) θ, hζ₁, Category.id_comp] at hkey
   rw [← hkey]
   refine hom_ext _ _ ?_ ?_ <;> simp [hζ, transl, MonObj.comp_mul, hover]

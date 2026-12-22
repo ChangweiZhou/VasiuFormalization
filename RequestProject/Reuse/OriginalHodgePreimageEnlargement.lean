@@ -29,7 +29,7 @@ theorem originalHodgePreimage_enlargement :
     exact Submodule.map_comap_eq_of_surjective e.surjective _
   have hh := congrArg (fun N : Submodule A ((l → A) × (t → A)) => N.map e.toLinearMap) hc
   change (_ ⊔ idealModuleProduct A ((l → A) × (t → A)) I).map e.toLinearMap = _ at hh
-  dsimp only at hh
+  try dsimp only at hh
   rw [Submodule.map_sup,hH,hI,idealModuleProduct_equiv_map] at hh
   exact hh
 end VasiuICM

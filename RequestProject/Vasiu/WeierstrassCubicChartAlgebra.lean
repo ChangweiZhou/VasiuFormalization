@@ -33,6 +33,11 @@ def affineIdeal : Ideal (AffinePolynomialRing (A := A)) :=
 
 abbrev AffineCoordinateRing := AffinePolynomialRing (A := A) ⧸ affineIdeal W
 
+-- Mathlib v4.31: pin the commutative ring structures of the two quotients, so that ring
+-- homomorphisms built from `Ideal.Quotient.semiring` and from `CommRing` agree syntactically.
+instance : CommRing (AffineCoordinateRing W) := Ideal.Quotient.commRing _
+instance : CommRing (CoordinateRing W) := Ideal.Quotient.commRing _
+
 def affineQuotientMap : AffinePolynomialRing (A := A) →+* AffineCoordinateRing W :=
   Ideal.Quotient.mk (affineIdeal W)
 

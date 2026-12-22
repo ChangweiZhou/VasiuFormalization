@@ -27,7 +27,7 @@ theorem projectiveIdealLaurent_structural_constants
     rw [I.subschemeι.app_eq_appLE,Scheme.Hom.appLE_comp_appLE]
   have hmaps := congrArg (fun f => f ≫ I.subschemeι.app U)
     (polynomialProjectiveOverlap_constant_structure N J R hJ)
-  dsimp only at hmaps
+  try dsimp only at hmaps
   simp only [Category.assoc] at hmaps
   rw [hcomp] at hmaps
   exact RingHom.congr_fun (congrArg CommRingCat.Hom.hom hmaps) r
