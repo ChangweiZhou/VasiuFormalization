@@ -2,6 +2,10 @@ import RequestProject.Reuse.TwoArrowReadback
 import RequestProject.Vasiu.ActualFiniteSchemeTripleCycleReadback
 import RequestProject.Vasiu.ActualFiniteSchemeTripleToPair13Readback
 
+-- The timing harness at the end of this file requires synchronous elaboration; `lake build`
+-- elaborates asynchronously by default, so make the file synchronous explicitly.
+set_option Elab.async false
+
 run_elab do
   let out ← IO.getStdout
   out.putStrLn "SYNC_NORMAL_START"
