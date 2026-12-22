@@ -139,7 +139,11 @@ theorem adjointToSL_entry (i j : Fin 3) :
       Matrix (Fin 3) (Fin 3) C2) i j from rfl, h2]
   fin_cases i <;> fin_cases j <;>
     simp [slEntry00, slEntry01, slEntry10, slEntry11,
-      GeneralLinearCoordinate.universalMatrixUnit_apply, map_ofNat]
+      GeneralLinearCoordinate.universalMatrixUnit_apply, map_ofNat] <;>
+    -- Mathlib v4.31: `simp` no longer pushes `slQuotient` through by itself.
+    (repeat (first | erw [map_add slQuotient] | erw [map_mul slQuotient] |
+      erw [map_neg slQuotient] | erw [map_ofNat slQuotient])) <;>
+    rfl
 
 /-- **The defining relation `ad - bc = 1` of `SL₂`.** -/
 theorem sl_det_relation : slEntry00 * slEntry11 - slEntry01 * slEntry10 = 1 := by

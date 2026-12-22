@@ -22,6 +22,8 @@ open scoped TensorProduct
 attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
 
 abbrev F := R ⧸ firstIdeal
+-- Mathlib v4.31: `algebraMap ℂ F` is written with its ring-hom type, so the quotient's
+-- semiring instance is found before the `Algebra` search runs.
 def q : CoordinateRing →ₐ[ℚ] F :=
   (Ideal.Quotient.mkₐ ℚ firstIdeal).comp Algebra.TensorProduct.includeRight
 def lam : ℂ := root/(1-root)
@@ -40,13 +42,13 @@ theorem lam_ne_zero : lam ≠ 0 := by
   have hr := lam_relation
   rw [h] at hr
   norm_num at hr
-theorem q_zeta : q zeta=algebraMap ℂ F root := by
+theorem q_zeta : q zeta=(algebraMap ℂ F : ℂ →+* F) root := by
   have h : Ideal.Quotient.mk firstIdeal firstFactor=0 :=
     Ideal.Quotient.eq_zero_iff_mem.mpr (Ideal.subset_span (Set.mem_singleton _))
   change Ideal.Quotient.mk firstIdeal (universalRoot-algebraMap ℂ R root)=0 at h
   rw [map_sub] at h
   exact sub_eq_zero.mp h
-theorem q_b : q b=algebraMap ℂ F lam*q c := by
+theorem q_b : q b=(algebraMap ℂ F : ℂ →+* F) lam*q c := by
   have h : zeta*(b+c)=b := by
     unfold zeta
     calc b*bcInv*(b+c) = b*((b+c)*bcInv) := by ring
@@ -56,17 +58,17 @@ theorem q_b : q b=algebraMap ℂ F lam*q c := by
   have he : (1-root)*lam=root := by
     unfold lam
     exact mul_div_cancel₀ root one_sub_root_ne_zero
-  have heq := congrArg (algebraMap ℂ F) he
+  have heq := congrArg (algebraMap ℂ F : ℂ →+* F) he
   simp only [map_mul,map_sub,map_one] at heq
-  have hu : IsUnit (1-algebraMap ℂ F root) := by
+  have hu : IsUnit (1-(algebraMap ℂ F : ℂ →+* F) root) := by
     simpa only [map_sub,map_one] using!
-      (isUnit_iff_ne_zero.mpr one_sub_root_ne_zero).map (algebraMap ℂ F)
+      (isUnit_iff_ne_zero.mpr one_sub_root_ne_zero).map (algebraMap ℂ F : ℂ →+* F)
   apply hu.mul_left_cancel
   calc
-    _ = algebraMap ℂ F root*q c := by linear_combination -hq
-    _ = (1-algebraMap ℂ F root)*(algebraMap ℂ F lam*q c) :=
+    _ = (algebraMap ℂ F : ℂ →+* F) root*q c := by linear_combination -hq
+    _ = (1-(algebraMap ℂ F : ℂ →+* F) root)*(algebraMap ℂ F lam*q c) :=
       (congrArg (fun t : F => t*q c) heq).symm.trans
-        (mul_assoc (1-algebraMap ℂ F root) (algebraMap ℂ F lam) (q c))
+        (mul_assoc (1-(algebraMap ℂ F : ℂ →+* F) root) (algebraMap ℂ F lam) (q c))
 
 open Polynomial
 def a3Poly : ℂ[X] := X * (-C lam-3*(1+C lam)*X)
@@ -191,7 +193,7 @@ theorem from_to : fromCurveAlg.comp toCurve=AlgHom.id ℂ F := by
   apply Algebra.TensorProduct.ext
   · apply AlgHom.ext
     intro z
-    change fromCurveAlg (toCurve (algebraMap ℂ F z))=algebraMap ℂ F z
+    change fromCurveAlg (toCurve ((algebraMap ℂ F : ℂ →+* F) z))=(algebraMap ℂ F : ℂ →+* F) z
     rw [toCurve.commutes,fromCurveAlg.commutes]
   · apply AlgHom.ext
     intro x

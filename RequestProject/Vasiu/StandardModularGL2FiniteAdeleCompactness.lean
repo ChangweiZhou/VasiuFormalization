@@ -219,6 +219,7 @@ theorem inverseDet_continuous :
         GeneralLinearTwoFiniteAdeleMatrixGroup) :
           Matrix (Fin 2) (Fin 2) RationalFiniteAdeleRing)) := by
   convert secondMatrix_continuous.matrix_det using 1
+  all_goals try rfl
 
 /-- Evaluation of a localized `GL_2` coordinate is polynomial in the first
 matrix and inverse determinant. -/

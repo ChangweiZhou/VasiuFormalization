@@ -24,6 +24,8 @@ private theorem nativeLift_private_canonicalSubring_ring_coherence
     @CommRing.toRing s (@Subring.toCommRing R inst s) =
       @Subring.toRing R (@CommRing.toRing R inst) s := rfl
 
+-- Mathlib v4.31: the instance-coherence step needs more recursion depth.
+set_option maxRecDepth 8000 in
 theorem wittFiniteTargetOriginal_existsUnique_nativeMorphism_lift :
   ∀ (p : ℕ) [Fact p.Prime] (k : Type uK) [Field k] [CharP k p] [PerfectRing k p]
   (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p)
@@ -99,7 +101,8 @@ theorem wittFiniteTargetOriginal_existsUnique_nativeMorphism_lift :
         intro V V'
         exact wittFiniteTargetNormal_existsUnique_morphism_pair p k n hn hp l t l' t' V V')
       U U'
-    simp only [nativeLift_private_canonicalSubring_commSemiring_coherence, nativeLift_private_canonicalSubring_ring_coherence, inferInstance] at horiginal ⊢
+    -- Mathlib v4.31: the instance coherence rewriting may already be unnecessary.
+    try simp only [nativeLift_private_canonicalSubring_commSemiring_coherence, nativeLift_private_canonicalSubring_ring_coherence, inferInstance] at horiginal ⊢
     exact horiginal
 
 end VasiuICM
