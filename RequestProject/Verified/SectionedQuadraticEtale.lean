@@ -156,9 +156,9 @@ theorem caseA_algebraMap_surjective
     convert IsIntegrallyClosed.isIntegral_iff.mp h_int
   have hy : y = (algebraMap R E) r' := by
     have hy : (algebraMap E (FractionRing E)) y = (algebraMap E (FractionRing E)) (algebraMap R E r') := by
-      convert hw.symm using 1;
-      convert IsScalarTower.algebraMap_apply R ( FractionRing R ) ( FractionRing E ) r' using 1;
-      exact hr'.symm ▸ rfl;
+      rw [← IsScalarTower.algebraMap_apply R E (FractionRing E),
+        IsScalarTower.algebraMap_apply R (FractionRing R) (FractionRing E), hr']
+      first | exact hw.symm | exact hw
     exact IsFractionRing.injective E ( FractionRing E ) hy
   use r';
   exact hy.symm
@@ -249,7 +249,7 @@ theorem adjoinRoot_liftHom_injective
     -- Write $p$ as $q(X^2 - u) + r$ where $\deg(r) < 2$.
     obtain ⟨q, r, hr⟩ : ∃ q r : Polynomial R, p = q * (Polynomial.X ^ 2 - Polynomial.C (u : R)) + r ∧ r.degree < 2 := by
       refine' ⟨ p /ₘ ( Polynomial.X ^ 2 - Polynomial.C ( u : R ) ), p %ₘ ( Polynomial.X ^ 2 - Polynomial.C ( u : R ) ), _, _ ⟩;
-      · rw [ mul_comm, add_comm, Polynomial.modByMonic_add_div p ( Polynomial.Monic.def.2 <| by erw [ Polynomial.leadingCoeff_X_pow_sub_C ] ; norm_num ) ];
+      · rw [ mul_comm, add_comm, Polynomial.modByMonic_add_div p _ ];
       · convert Polynomial.degree_modByMonic_lt p _;
         · rw [ Polynomial.degree_sub_C ] <;> norm_num;
         · rw [ Polynomial.Monic, Polynomial.leadingCoeff_X_pow_sub_C ] ; norm_num;
@@ -263,7 +263,7 @@ theorem adjoinRoot_liftHom_injective
     -- By definition of polynomial division, we can write $p$ as $q(X^2 - u) + r$ where $\deg(r) < 2$.
     obtain ⟨q, r, hr⟩ : ∃ q r : R[X], p = q * (Polynomial.X ^ 2 - Polynomial.C (u : R)) + r ∧ r.degree < 2 := by
       use p /ₘ (Polynomial.X ^ 2 - Polynomial.C (u : R)), p %ₘ (Polynomial.X ^ 2 - Polynomial.C (u : R));
-      exact ⟨ by rw [ mul_comm, add_comm, Polynomial.modByMonic_add_div p ( Polynomial.Monic.def.mpr <| by erw [ Polynomial.leadingCoeff_X_pow_sub_C ] ; norm_num ) ], Polynomial.degree_modByMonic_lt p ( Polynomial.Monic.def.mpr <| by erw [ Polynomial.leadingCoeff_X_pow_sub_C ] ; norm_num ) |> fun h => h.trans_le <| by erw [ Polynomial.degree_X_pow_sub_C ] <;> norm_num ⟩;
+      exact ⟨ by rw [ mul_comm, add_comm, Polynomial.modByMonic_add_div p _ ], Polynomial.degree_modByMonic_lt p ( Polynomial.Monic.def.mpr <| by erw [ Polynomial.leadingCoeff_X_pow_sub_C ] ; norm_num ) |> fun h => h.trans_le <| by erw [ Polynomial.degree_X_pow_sub_C ] <;> norm_num ⟩;
     -- Since $\deg(r) < 2$, we can write $r$ as $r = a + bX$ for some $a, b \in R$.
     obtain ⟨a, b, hr⟩ : ∃ a b : R, r = Polynomial.C a + Polynomial.C b * Polynomial.X := by
       erw [ Polynomial.degree_lt_iff_coeff_zero ] at hr;
@@ -445,7 +445,12 @@ theorem coords_mem_range
         obtain ⟨ ra, hra ⟩ := h_a
         use (ra ^ 2 - rb) * u.inv
         simp [hra, hrb];
-      grind +suggestions
+      -- (Mathlib v4.31.0) `grind +suggestions` no longer finds this: `b` is integral over the
+      -- integrally closed `R` as a root of `X ^ 2 - rb`.
+      obtain ⟨rb, hrb⟩ := h_b_sq
+      have hint : IsIntegral R b := ⟨Polynomial.X ^ 2 - Polynomial.C rb,
+        Polynomial.monic_X_pow_sub_C rb (by norm_num), by simp [hrb]⟩
+      exact IsIntegrallyClosed.isIntegral_iff.mp hint
     exact ⟨h_a, h_b⟩
 
 /-- **`R[e] = E`: the integral-closure step** (protocol §5).

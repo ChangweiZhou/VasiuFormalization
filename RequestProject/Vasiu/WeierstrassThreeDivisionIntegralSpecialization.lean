@@ -30,7 +30,7 @@ theorem exists_integral_point (W : WeierstrassCurve R) [W.IsShortNF]
       _ = 0 := by simpa only [hxR] using! hx
   have hyI : W.toAffine.Equation xR yR := by
     apply (Affine.map_equation (W := W.toAffine) (f := algebraMap R K)
-      xR yR (IsFractionRing.injective R K)).mp
+      (IsFractionRing.injective R K) xR yR).mp
     simpa only [hxR, hyR] using! hy
   exact ⟨xR, yR, hxR, hyR, hxI, hyI⟩
 

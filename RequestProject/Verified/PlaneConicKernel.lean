@@ -187,7 +187,7 @@ theorem exists_eq_conic_mul (lam : L) (hlam : 3 * lam ^ 2 + 3 * lam + 1 = 0)
   obtain ⟨F, rfl⟩ := sigmaHom_surjective f
   set r : Polynomial (Polynomial ℚ) := F %ₘ qtilde with hrdef
   set s : Polynomial (Polynomial ℚ) := F /ₘ qtilde with hsdef
-  have hdiv : r + qtilde * s = F := Polynomial.modByMonic_add_div F qtilde_monic
+  have hdiv : r + qtilde * s = F := Polynomial.modByMonic_add_div F qtilde
   have hq0 : evalHom lam (sigmaHom qtilde) = 0 := by
     have h3 : (3 : Polynomial L) * evalHom lam (sigmaHom qtilde) = 0 := by
       have hc := evalHom_conic lam hlam

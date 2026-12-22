@@ -136,6 +136,7 @@ theorem etaleAtPrime_primeTransform (σ : B ≃ₐ[A] B) (q : Ideal B) [q.IsPrim
   obtain ⟨q₁, hq₁⟩ : ∃ (q₁ : Ideal B) (hq₁ : q₁.IsPrime), q₁ = primeTransform σ q ∧ Algebra.IsEtaleAt A q₁ := by
     have h_equiv : Algebra.FormallyEtale A (Localization.AtPrime q) := by
       convert h;
+      all_goals first | rfl | exact Iff.rfl | simp [EtaleAtPrime] | exact ⟨fun h => h, fun h => h⟩
     have h_equiv : Algebra.FormallyEtale A (Localization.AtPrime q₁) := by
       have h_equiv : Nonempty (Localization.AtPrime q₁ ≃ₐ[A] Localization.AtPrime q) := by
         exact ⟨ hq₁_eq ▸ locAlgEquiv σ q ⟩
