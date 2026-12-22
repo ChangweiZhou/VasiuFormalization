@@ -13,7 +13,11 @@ local notation "π" => Ideal.Quotient.mk (Ideal.span {E})
 variable (n : ℕ) (hn : 1≤n)
 local notation "Bn" => wittFiniteTargetRestrictedSubring p k n hn
 local notation "Rn" => Q ⧸ m^n
-local notation "q" => (Ideal.Quotient.mk (m^n) : Q →+* Rn)
+-- Mathlib v4.31: state the map through `Ideal.Quotient.commRing`, the structure that
+-- `WittVector.map` expects.
+local notation "q" => (Ideal.Quotient.mk (m^n) : @RingHom Q Rn _
+  (@Semiring.toNonAssocSemiring _ (@CommSemiring.toSemiring _
+    (@CommRing.toCommSemiring _ (Ideal.Quotient.commRing (m^n))))))
 
 def wittFiniteTargetKappaMap : S →+* Bn :=
   (wittFullToFiniteRestrictedMap p k n hn).comp (wittFinTwoRestrictedKappa p k)
