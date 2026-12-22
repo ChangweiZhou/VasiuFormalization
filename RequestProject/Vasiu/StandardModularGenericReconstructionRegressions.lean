@@ -1,4 +1,3 @@
-import RequestProject.Vasiu.StandardModularHeckePrimeToPModel
 import RequestProject.Vasiu.StandardModularExactGenericPackage
 
 /-!

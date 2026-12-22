@@ -1,5 +1,3 @@
-import RequestProject.Vasiu.StandardModularFixedModelBoundary
-import RequestProject.Vasiu.StandardModularLevelThreeGenericScheme
 import RequestProject.Vasiu.M1Production
 
 /-!

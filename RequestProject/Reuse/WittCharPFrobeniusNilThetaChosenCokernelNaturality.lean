@@ -28,6 +28,8 @@ variable (Y : Type uY) [NonUnitalCommRing Y] [Module A Y]
 local instance thetaChosenNaturalCharY : CharP (Unitization A Y) p := VasiuNilpotentSplitTest.characteristic A Y p
 local instance thetaChosenNaturalCharTwY : CharP (Unitization A (VasiuFrobeniusNilTest.Carrier A p Y)) p := VasiuNilpotentSplitTest.characteristic A (VasiuFrobeniusNilTest.Carrier A p Y) p
 
+-- Raised for the full build: the statement's elaboration exceeds the default 200000 heartbeats.
+set_option maxHeartbeats 1000000 in
 include hact hD in
 theorem wittCharPFrobeniusNilThetaChosenCokernelEquiv_natural :
   letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP
