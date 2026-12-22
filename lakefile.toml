@@ -9,3 +9,6 @@ rev = "v4.31.0"
 [[lean_lib]]
 name = "RequestProject"
 globs = ["RequestProject.+"]
+# Migration aids for Lean v4.29+ (the same options Mathlib uses while porting):
+# rewrite/defeq checks keep the pre-v4.29 transparency behaviour.
+leanOptions = { "backward.isDefEq.respectTransparency" = false, "backward.defeqAttrib.useBackward" = true }
