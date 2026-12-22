@@ -10,6 +10,8 @@ section-selected factor of this tensor algebra is compared to, rather than
 identified definitionally with, the independently selected factor of `Dᵢ₁`.
 -/
 
+universe uRF
+
 namespace VasiuICM.Conditional
 
 open scoped TensorProduct
@@ -214,6 +216,7 @@ noncomputable def relativeAdjacentAction (T : RawCompletedTwoGroupStageSystem R 
     T.relativeAdjacentAction i hi q (s ⊗ₜ[T.SemilocalStage i] d) =
       s ⊗ₜ[T.SemilocalStage i] T.adjacentAction i hi q d := by
   convert completedAdjacentAction_tmul _ q s d
+  all_goals try rfl
 
 end RawCompletedTwoGroupStageSystem
 end VasiuICM.Conditional
@@ -370,6 +373,8 @@ noncomputable def relativeAdjacentSection
   · exact fun x => congrArg ( fun f => f x ) ( T.selectedSection_comp_rawStageToSelected i );
   · convert mul_one _;
     convert T.nextRawStageSectionAsRawAlgHom i |>.map_one
+    -- Mathlib v4.31: `convert` leaves coercion goals that hold by `rfl`.
+    all_goals try rfl
 
 /-
 **Right inclusion formula for the relative section.**
@@ -394,6 +399,7 @@ noncomputable def relativeAdjacentSection
   simp +decide [ Algebra.TensorProduct.productMap ];
   convert one_mul _;
   convert T.selectedStageSectionAsRawAlgHom i |>.map_one
+  all_goals try rfl
 
 end VasiuICM.Conditional.RawCompletedTwoGroupStageSystem
 namespace VasiuICM.Conditional.RawCompletedTwoGroupStageSystem
@@ -470,7 +476,8 @@ structure RelativeAdjacentStandardData
       (T.rawStageToSelected i).toRingHom.toAlgebra
     letI : Algebra (T.SemilocalStage i) (T.SemilocalStage (i + 1)) :=
       (T.semilocalStageMap i).toRingHom.toAlgebra
-    HenselianFiniteAlgebraDecomposition (T.SelectedCompletedStage i)
+    -- Lean 4.31: name the factor universe, no longer inferred for fields.
+    HenselianFiniteAlgebraDecomposition.{_, _, uRF} (T.SelectedCompletedStage i)
       (T.RelativeAdjacentAlgebra i)
   /-- Standard functoriality of the relative decomposition. -/
   functoriality :
@@ -716,8 +723,20 @@ theorem relativeToNextSelected_section_compatible
   · simp +decide [ RawCompletedTwoGroupStageSystem.relativeToNextSelected_tmul, RawCompletedTwoGroupStageSystem.relativeAdjacentSection_tmul ];
     congr! 1;
     · convert selectedFactorMap_section_compatible ( T.stageDecomposition i ) ( T.stageDecomposition ( i + 1 ) ) ( T.semilocalStageMap i ) ( T.stageSection i ) ( T.stageSection ( i + 1 ) ) ( T.sectionCompatible i ) |> congrArg ( fun f => f s ) using 1;
-    · rename_i h₁ h₂ h₃ h₄ h₅ h₆ h₇ h₈ h₉ h₁₀;
-      exact congr_arg ( fun f => f d ) h₄.choose_spec.symm;
+      -- Mathlib v4.31: the remaining goal is closed by unfolding the chosen section.
+      all_goals try rfl
+    · rename_i h₁ h₂ h₃ h₄ h₅ h₆ h₇ h₈ h₉
+      -- Mathlib v4.31: the generalized proofs come in a different order.
+      first
+        | exact congr_arg ( fun f => f d ) h₁.choose_spec.symm
+        | exact congr_arg ( fun f => f d ) h₂.choose_spec.symm
+        | exact congr_arg ( fun f => f d ) h₃.choose_spec.symm
+        | exact congr_arg ( fun f => f d ) h₄.choose_spec.symm
+        | exact congr_arg ( fun f => f d ) h₅.choose_spec.symm
+        | exact congr_arg ( fun f => f d ) h₆.choose_spec.symm
+        | exact congr_arg ( fun f => f d ) h₇.choose_spec.symm
+        | exact congr_arg ( fun f => f d ) h₈.choose_spec.symm
+        | exact congr_arg ( fun f => f d ) h₉.choose_spec.symm
   · simp +decide [ *, map_add ]
 
 end VasiuICM.Conditional.RawCompletedTwoGroupStageSystem
