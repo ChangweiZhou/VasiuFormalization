@@ -142,7 +142,12 @@ theorem isIso_kaehlerPullbackMap_of_isPullback_of_smoothOfRelativeDimension_one
       refine IsScalarTower.of_algebraMap_eq fun a => ?_
       exact (AnthropicKaehlerPullback.OmegaPull.fac_apply gY gX φ hφ.w U a).symm
     haveI : Algebra.IsPushout A B Γ(Y, U) Γ(X, φ ⁻¹ᵁ U) := by
-      convert hPO using 1 <;> try simp only [algAU, algBV, algUV, Scheme.Hom.appLE_eq_app]
+      first
+        | exact hPO
+        | (convert hPO using 1 <;> try simp only [algAU, algBV, algUV, Scheme.Hom.appLE_eq_app]
+           all_goals first
+             | (rw [Scheme.Hom.appLE_eq_app]; exact this)
+             | (convert this using 4 <;> simp [algUV, Scheme.Hom.appLE_eq_app]))
 
     let ηV : Module.Basis (Fin 1) Γ(X, φ ⁻¹ᵁ U) (Ω[Γ(X, φ ⁻¹ᵁ U)⁄B]) :=
       (Algebra.TensorProduct.basis Γ(X, φ ⁻¹ᵁ U) η).map
