@@ -444,7 +444,7 @@ theorem jointProjector_sum_eq_one (D : PLieRecoverableTorusData p R K M)
       have := ElementaryPLieRecoverableData.elementary_projector_generic_action
         (D.generatorElementaryData j) (D.localIndex j χ) b
       convert this using 2
-      simp only [localIndex, generatorElementaryData, Subtype.ext_iff]
+      all_goals first | rfl | simp only [localIndex, generatorElementaryData, Subtype.ext_iff]
     -- Now show how the product acts
     -- baseChange K is a ring homomorphism, so baseChange K (f * g) = baseChange K f * baseChange K g
     -- The noncommProd of baseChange versions acts as composition

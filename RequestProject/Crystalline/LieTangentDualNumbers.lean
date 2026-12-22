@@ -449,8 +449,8 @@ lemma tScale_zero : tScale R 0 = toUnit (dPt R) ≫ zeroSec R := by
   congr 1
   rw [lScale_zero, dmap11]
   ext x
-  · simp [dInl, dFst]
-  · simp [dInl, dFst]
+  -- Mathlib v4.31: `ext` on dual numbers also produces the `ε` components.
+  all_goals simp [dInl, dFst, TrivSqZeroExt.algebraMap_eq_inl]
 
 end Lie
 end Va3

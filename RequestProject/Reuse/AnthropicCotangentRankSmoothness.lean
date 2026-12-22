@@ -369,6 +369,7 @@ theorem isSmoothAt_of_relations (g : B →ₐ[R] A) (hg : Function.Surjective g)
           RingHom.ker (algebraMap (Localization.AtPrime 𝔓) (Localization.AtPrime 𝔓C))))
       (exists_sum_smul_one_tmul 𝔓C.ResidueField _ _ hkerspan) ?_
     convert hli' using 2 with i
+    all_goals try rfl
     rw [cotangentComplexBaseChange_tmul, one_smul, kerToTensor_apply]
   haveI hS'sm : Algebra.IsSmoothAt R 𝔓C :=
     (Algebra.FormallySmooth.iff_injective_cotangentComplexBaseChange_residueField (R := R)
@@ -405,6 +406,7 @@ theorem isSmoothAt_of_relations (g : B →ₐ[R] A) (hg : Function.Surjective g)
       refine LinearIndependent.of_comp (cotangentComplexBaseChange R (Localization.AtPrime 𝔓C)
         (Localization.AtPrime 𝔓) 𝔓C.ResidueField) ?_
       convert hli' using 2 with i
+      all_goals try rfl
       simp only [Function.comp_apply]
       rw [cotangentComplexBaseChange_tmul, one_smul, kerToTensor_apply]
   have hrankS' : Module.finrank (Localization.AtPrime 𝔓C) Ω[Localization.AtPrime 𝔓C⁄R] =
@@ -595,6 +597,7 @@ theorem Algebra.isSmoothAt_of_le_of_finrank_tensorProduct_kaehlerDifferential_eq
       ⊗ₜ[Localization.AtPrime 𝔓] D R (Localization.AtPrime 𝔓)
         (algebraMap (MvPolynomial (Fin n) R) (Localization.AtPrime 𝔓) (z i))) := by
     convert hli using 2 with i
+    all_goals try rfl
     simp only [Function.comp_apply, hv, hu, hzdef]
     rw [cotangentComplexBaseChange_tmul, one_smul, kerToTensor_apply]
   refine isSmoothAt_of_relations g hg p q hqp z hz hli' ?_
