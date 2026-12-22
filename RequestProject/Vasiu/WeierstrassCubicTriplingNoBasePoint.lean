@@ -24,7 +24,7 @@ theorem hy_hz_ne_zero (a1 a3 x y z : K)
   by_cases hz0 : z = 0
   · have hx0 : x = 0 := by
       have hx3 : x ^ 3 = 0 := by simpa [hz0] using! hF.symm
-      exact pow_eq_zero hx3
+      exact eq_zero_of_pow_eq_zero hx3
     have hy0 : y ≠ 0 := by simpa [hx0, hz0] using! hpoint
     left
     simpa [hx0, hz0, hy_at_z_zero] using!

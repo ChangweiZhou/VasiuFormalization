@@ -18,16 +18,16 @@ def kernelMap : Unitization A (kernelAlgebra A N N' φ) →+* Unitization A N :=
 theorem map_injective (hφ : Function.Injective φ) : Function.Injective (map A N N' φ) := by
   intro x y h
   apply Unitization.ext
-  · simpa only [map_fst] using! congrArg Unitization.fst h
+  · simpa only [map_fst] using! congrArg (fun x : Unitization _ _ => x.fst) h
   · apply hφ
-    simpa only [map_snd] using! congrArg Unitization.snd h
+    simpa only [map_snd] using! congrArg (fun x : Unitization _ _ => x.snd) h
 /-- The unitization map's kernel has zero base coordinate and actual nonunital-kernel coordinate. -/
 theorem map_kernel_iff (x : Unitization A N) :
     x ∈ RingHom.ker (map A N N' φ) ↔ x.fst = 0 ∧ φ x.snd = 0 := by
   constructor
   · intro h
-    exact ⟨by simpa only [map_fst, Unitization.fst_zero] using! congrArg Unitization.fst h,
-      by simpa only [map_snd, Unitization.snd_zero] using! congrArg Unitization.snd h⟩
+    exact ⟨by simpa only [map_fst, Unitization.fst_zero] using! congrArg (fun x : Unitization _ _ => x.fst) h,
+      by simpa only [map_snd, Unitization.snd_zero] using! congrArg (fun x : Unitization _ _ => x.snd) h⟩
   · rintro ⟨hf, hs⟩
     apply Unitization.ext
     · simpa only [map_fst, Unitization.fst_zero] using! hf

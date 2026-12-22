@@ -136,7 +136,7 @@ def generator (i : σ) : object A σ n :=
 
 @[simp] theorem evaluation_generator (i : σ) :
     evaluation A σ X v n hpow (generator A σ n i) = v i := by
-  exact congrArg Unitization.snd (ambientEval_generator A σ X v n hpow i)
+  exact congrArg (fun x : Unitization _ _ => x.snd) (ambientEval_generator A σ X v n hpow i)
 
 end VasiuICM.TruncatedPolynomialNilEvaluation
 

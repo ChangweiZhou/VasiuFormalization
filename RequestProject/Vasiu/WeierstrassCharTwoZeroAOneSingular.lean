@@ -16,7 +16,7 @@ theorem weierstrass_exists_singular_of_discriminant_zero_charTwo_aOne_zero
   have ha3pow : W.a₃ ^ 4 = 0 := by
     simpa only [W.Δ_of_char_two,ha1,zero_pow (by decide : (4 : ℕ) ≠ 0),
       zero_pow (by decide : (3 : ℕ) ≠ 0),zero_mul,zero_add,add_zero] using hΔ
-  have ha3 : W.a₃ = 0 := (pow_eq_zero ha3pow)
+  have ha3 : W.a₃ = 0 := (eq_zero_of_pow_eq_zero ha3pow)
   obtain ⟨x,hx⟩ := IsAlgClosed.exists_pow_nat_eq W.a₄ (by decide : 0 < (2 : ℕ))
   obtain ⟨y,hy⟩ := IsAlgClosed.exists_pow_nat_eq
     (x^3 + W.a₂*x^2 + W.a₄*x + W.a₆) (by decide : 0 < (2 : ℕ))

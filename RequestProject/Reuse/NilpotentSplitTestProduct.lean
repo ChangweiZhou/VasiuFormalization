@@ -17,15 +17,15 @@ abbrev productSnd : Unitization A (X × Y) →+* Unitization A Y :=
 theorem product_joint_zero (z : Unitization A (X × Y))
     (hx : productFst A X Y z = 0) (hy : productSnd A X Y z = 0) : z = 0 := by
   apply Unitization.ext
-  · have h := congrArg Unitization.fst hx
+  · have h := congrArg (fun x : Unitization _ _ => x.fst) hx
     simpa only [productFst, map_fst, Unitization.fst_zero] using! h
   · apply Prod.ext
-    · have h := congrArg Unitization.snd hx
-      simpa only [productFst, map_snd, NonUnitalAlgHom.fst_apply,
-        Unitization.snd_zero, Prod.fst_zero] using h
-    · have h := congrArg Unitization.snd hy
-      simpa only [productSnd, map_snd, NonUnitalAlgHom.snd_apply,
-        Unitization.snd_zero, Prod.snd_zero] using h
+    · have h := congrArg (fun x : Unitization _ _ => x.snd) hx
+      simpa only [productFst, map_snd, NonUnitalAlgHom.fst_toFun, NonUnitalAlgHom.coe_mk, NonUnitalAlgHom.toDistribMulActionHom_eq_coe,
+        Unitization.snd_zero, Prod.fst_zero] using! h
+    · have h := congrArg (fun x : Unitization _ _ => x.snd) hy
+      simpa only [productSnd, map_snd, NonUnitalAlgHom.snd_toFun, NonUnitalAlgHom.coe_mk, NonUnitalAlgHom.toDistribMulActionHom_eq_coe,
+        Unitization.snd_zero, Prod.snd_zero] using! h
 
 /-- The augmentation identity controls powers under every genuine algebra map. -/
 theorem augmentation_power_image_le (φ : X →ₙₐ[A] Y) (n : ℕ) :

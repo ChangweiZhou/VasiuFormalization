@@ -62,7 +62,7 @@ theorem ambientEval_natural :
 theorem evaluation_natural_apply (x : object A σ n) :
     φ (evaluation A σ X v n hX x) =
       evaluation A σ Y (fun i => φ (v i)) n hY x := by
-  have h := congrArg Unitization.snd
+  have h := congrArg (fun x : Unitization _ _ => x.snd)
     (ambientEval_natural_apply A σ X Y φ v n hX hY (x : quotient A σ n))
   rw [unitizationMap_snd] at h
   exact h

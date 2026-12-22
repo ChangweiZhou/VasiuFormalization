@@ -48,7 +48,7 @@ theorem short_eq_cusp (h2 : (2 : F) ≠ 0) (h3 : (3 : F) ≠ 0)
   rw [ha] at hd
   simp only [zero_pow, ne_eq, OfNat.ofNat_ne_zero, not_false_eq_true,
     mul_zero, zero_add] at hd
-  have hb : W.a₆ = 0 := pow_eq_zero ((mul_eq_zero.mp hd).resolve_left h27)
+  have hb : W.a₆ = 0 := eq_zero_of_pow_eq_zero ((mul_eq_zero.mp hd).resolve_left h27)
   ext <;> simp [cusp, W.a₁_of_isShortNF, W.a₂_of_isShortNF,
     W.a₃_of_isShortNF, ha, hb]
 
