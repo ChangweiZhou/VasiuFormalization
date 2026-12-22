@@ -24,7 +24,8 @@ private instance {R : Type*} [CommRing R] [IsDedekindDomain R] (K : Type*) [Fiel
   exists_countable_dense :=
     -- PORT: v4.28 has no `HeightOneSpectrum.denseRange_algebraMap`; use the completion's
     -- dense coercion directly.
-    haveI : Countable (WithVal (v.valuation K)) := ‹Countable K›
+    haveI : Countable (WithVal (v.valuation K)) :=
+      Countable.of_equiv K (WithVal.equiv (v.valuation K)).symm.toEquiv
     ⟨_, Set.countable_range
       (UniformSpace.Completion.coe' : WithVal (v.valuation K) → (v.valuation K).Completion),
       UniformSpace.Completion.denseRange_coe (α := WithVal (v.valuation K))⟩
@@ -211,9 +212,9 @@ lemma exists_adicValued_sub_lt_of_adicValued_le_one {x : (WithVal (v.valuation K
   rw [← Valuation.pos_iff Valued.v, WithVal.algebraMap_right_apply, WithVal.valued_toVal] at hdz
   simp only [WithVal.algebraMap_right_apply, WithVal.equiv_symm_apply',
     ← WithVal.toVal_mul, ← WithVal.toVal_sub, WithVal.valued_toVal, ← map_mul, ← map_sub] at hγu ⊢
-  rw [div_lt_iff₀' hdz, valuation_of_algebraMap]
-  simp only [valuation_of_algebraMap] at hγu
-  -- PORT: on v4.28 the `simp` above does not normalise the goal to `intValuation`.
+  rw [div_lt_iff₀' hdz]
+  -- Mathlib v4.31: normalise both sides to `intValuation`.
+  simp only [valuation_of_algebraMap] at hγu ⊢
   refine lt_of_le_of_lt (le_of_eq_of_le ?_ hval) hγu
   show v.valuation K (algebraMap A K a * algebraMap A K d - algebraMap A K n) = _
   rw [← map_mul, ← map_sub, valuation_of_algebraMap]

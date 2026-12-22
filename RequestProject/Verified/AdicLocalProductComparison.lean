@@ -4,6 +4,9 @@ import Mathlib.Data.Int.WithZero
 import Mathlib.RingTheory.TensorProduct.Basic
 import RequestProject.External.FLT.AdicCompletionEmbedding
 
+-- Mathlib v4.31: instance search on products of adic completions is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-!
 # The local product comparison map and its surjectivity
 
@@ -116,7 +119,7 @@ theorem localDecompositionMap_tmul (v : HeightOneSpectrum A) (primes : ι → He
     (hcomap : ∀ i, Ideal.comap (algebraMap A B) (primes i).asIdeal = v.asIdeal)
     (hAB : Function.Injective (algebraMap A B)) (x : L) (c : v.adicCompletion ℚ) :
     localDecompositionMap (L := L) v primes hcomap hAB (x ⊗ₜ[ℚ] c) =
-      @algebraMap L (LocalProduct primes L) _ Pi.semiring _ x * productEmbedding (L := L) v primes hcomap hAB c :=
+      algebraMap L (LocalProduct primes L) x * productEmbedding (L := L) v primes hcomap hAB c :=
   rfl
 
 /-- **Surjectivity of the local decomposition.**  If the diagonal image of `L` is
@@ -134,7 +137,7 @@ theorem localDecompositionMap_surjective [FiniteDimensional ℚ L]
     (v : HeightOneSpectrum A) (primes : ι → HeightOneSpectrum B)
     (hcomap : ∀ i, Ideal.comap (algebraMap A B) (primes i).asIdeal = v.asIdeal)
     (hAB : Function.Injective (algebraMap A B))
-    (hdense : DenseRange (@algebraMap L (LocalProduct primes L) _ Pi.semiring _)) :
+    (hdense : DenseRange (algebraMap L (LocalProduct primes L))) :
     Function.Surjective (localDecompositionMap (L := L) v primes hcomap hAB) := by
   classical
   letI := adicCompletionRankOne v ℚ
@@ -155,12 +158,12 @@ theorem localDecompositionMap_surjective [FiniteDimensional ℚ L]
     exact continuous_mul.comp ((hcont.comp continuous_fst).prodMk continuous_snd)
   -- the diagonal image of a `ℚ`-basis of `L` spans the image over `ℚ_v`
   set b := Module.finBasis ℚ L with hbdef
-  set G : Set T := Set.range (fun j => @algebraMap L T _ Pi.semiring _ (b j)) with hGdef
+  set G : Set T := Set.range (fun j => algebraMap L T (b j)) with hGdef
   haveI : FiniteDimensional kk (Submodule.span kk G) :=
     FiniteDimensional.span_of_finite kk (Set.finite_range _)
-  have hrange : Set.range (@algebraMap L T _ Pi.semiring _) ⊆ (Submodule.span kk G : Set T) := by
+  have hrange : Set.range (algebraMap L T) ⊆ (Submodule.span kk G : Set T) := by
     rintro _ ⟨x, rfl⟩
-    have hx : @algebraMap L T _ Pi.semiring _ x = ∑ j, (algebraMap ℚ kk (b.repr x j)) • (@algebraMap L T _ Pi.semiring _ (b j)) := by
+    have hx : algebraMap L T x = ∑ j, (algebraMap ℚ kk (b.repr x j)) • (algebraMap L T (b j)) := by
       conv_lhs => rw [← b.sum_repr x]
       rw [map_sum]
       refine Finset.sum_congr rfl fun j _ => ?_
@@ -193,7 +196,7 @@ theorem localDecompositionMap_surjective [FiniteDimensional ℚ L]
   | smul c x _ ihx =>
       obtain ⟨a, rfl⟩ := ihx
       refine ⟨(1 : L) ⊗ₜ[ℚ] c * a, ?_⟩
-      rw [map_mul, localDecompositionMap_tmul, map_one (@algebraMap L T _ Pi.semiring _), one_mul, hsmul]
+      rw [map_mul, localDecompositionMap_tmul, map_one (algebraMap L T), one_mul, hsmul]
       rfl
 
 end VasiuICM.AdicLocalProductComparison

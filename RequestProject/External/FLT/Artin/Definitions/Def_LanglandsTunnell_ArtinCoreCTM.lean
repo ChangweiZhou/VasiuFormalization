@@ -2,6 +2,9 @@ import RequestProject.External.FLT.Artin.CompatPlaces
 import RequestProject.External.FLT.Artin.Definitions.Def_LanglandsTunnell_ArtinFrobenius
 import RequestProject.External.FLT.Artin.Definitions.Def_M4aHerbrand_IdeleClassVocab
 
+-- Mathlib v4.31: instance search on adic completions and adeles is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-
 Ported from Anthropic's `fermats-last-theorem` repository at commit
 `6e837e75355538c7f80bab5b956861e86c4eacc2` (Lean 4.33.1 / Mathlib v4.33),

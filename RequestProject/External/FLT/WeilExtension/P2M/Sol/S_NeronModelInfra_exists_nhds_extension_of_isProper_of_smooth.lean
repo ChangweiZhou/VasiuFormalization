@@ -214,7 +214,7 @@ theorem solution
     have h := f₀.toPartialMap_toRationalMap_restrict
     rw [Scheme.PartialMap.restrict_hom] at h
     exact h
-  haveI : IsDominant (U₀.toScheme.homOfLE hle) := AlgebraicGeometry.Scheme.PartialMap.Opens.isDominant_homOfLE hDdense hle
+  haveI : IsDominant (U₀.toScheme.homOfLE hle) := AlgebraicGeometry.Opens.isDominant_homOfLE hDdense hle
   have hg₀ : g₀.hom ≫ f = g₀.domain.ι ≫ U₀.ι ≫ t := by
     apply ext_of_isDominant (U₀.toScheme.homOfLE hle)
     rw [reassoc_of% hres, hf₀, Scheme.homOfLE_ι_assoc]
