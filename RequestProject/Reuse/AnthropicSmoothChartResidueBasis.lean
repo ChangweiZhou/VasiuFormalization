@@ -166,6 +166,8 @@ theorem fibreBasis
       Module.finrank 𝔮.ResidueField (𝔮.ResidueField ⊗[A ⧸ J] Ω[(A ⧸ J)⁄k]) = r := by
   classical
   haveI : 𝔮.LiesOver 𝔭 := ⟨by rw [Ideal.under_def, ← h𝔮]; rfl⟩
+  -- Mathlib v4.31: the localization algebra between primes is no longer an instance.
+  letI := Localization.AtPrime.algebraOfLiesOver 𝔭 𝔮
   obtain ⟨r, n, yb, zb, hzb, ⟨b₀, hb₀⟩, hJ⟩ := exists_b0 (R := R) J 𝔭
 
   let e1 : 𝔮.ResidueField ⊗[𝔭.ResidueField] (𝔭.ResidueField ⊗[A] Ω[A⁄R]) ≃ₗ[𝔮.ResidueField] 𝔮.ResidueField ⊗[A] Ω[A⁄R] := TensorProduct.AlgebraTensorModule.cancelBaseChange A 𝔭.ResidueField 𝔮.ResidueField 𝔮.ResidueField Ω[A⁄R]

@@ -23,16 +23,16 @@ theorem shortCoefficientScaling_isIntegral (W : WeierstrassCurve R)
   obtain ⟨b, hb⟩ := h₆
   apply WeierstrassCurve.isIntegral_of_exists_lift R
   · refine ⟨0, ?_⟩
-    simp [shortCoefficientScaling, WeierstrassCurve.variableChange_def, h₁]
+    simp [shortCoefficientScaling, WeierstrassCurve.variableChange_def, WeierstrassCurve.baseChange, h₁]
   · refine ⟨0, ?_⟩
-    simp [shortCoefficientScaling, WeierstrassCurve.variableChange_def, h₁, h₂]
+    simp [shortCoefficientScaling, WeierstrassCurve.variableChange_def, WeierstrassCurve.baseChange, h₁, h₂]
   · refine ⟨0, ?_⟩
-    simp [shortCoefficientScaling, WeierstrassCurve.variableChange_def, h₁, h₃]
+    simp [shortCoefficientScaling, WeierstrassCurve.variableChange_def, WeierstrassCurve.baseChange, h₁, h₃]
   · refine ⟨a, ?_⟩
-    simp [shortCoefficientScaling, WeierstrassCurve.variableChange_def, ha,
+    simp [shortCoefficientScaling, WeierstrassCurve.variableChange_def, WeierstrassCurve.baseChange, ha,
       inv_pow, ← mul_assoc, hπ]
   · refine ⟨b, ?_⟩
-    simp [shortCoefficientScaling, WeierstrassCurve.variableChange_def, hb,
+    simp [shortCoefficientScaling, WeierstrassCurve.variableChange_def, WeierstrassCurve.baseChange, hb,
       inv_pow, ← mul_assoc, hπ]
 
 variable (R) [IsDomain R] [IsDiscreteValuationRing R] [IsFractionRing R K]

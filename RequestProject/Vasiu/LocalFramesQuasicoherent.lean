@@ -38,7 +38,7 @@ private instance presentation_of_iso_finite {M N : SheafOfModules.{u} R}
     (f : M ⟶ N) [IsIso f] (P : SheafOfModules.Presentation M) [P.IsFinite] :
     (P.of_isIso f).IsFinite where
   isFiniteType_generators := ⟨inferInstanceAs (Finite P.generators.I)⟩
-  finite_relations := inferInstanceAs (Finite P.relations.I)
+  isFiniteType_relations := ⟨inferInstanceAs (Finite P.relations.I)⟩
 
 private def presentationFree (I : Type u) :
     SheafOfModules.Presentation (SheafOfModules.free (R := R) I) :=
@@ -48,7 +48,7 @@ private def presentationFree (I : Type u) :
 
 private instance (I : Type u) [Finite I] : (presentationFree (R := R) I).IsFinite where
   isFiniteType_generators := ⟨inferInstanceAs (Finite I)⟩
-  finite_relations := inferInstanceAs (Finite PEmpty.{u+1})
+  isFiniteType_relations := ⟨inferInstanceAs (Finite PEmpty.{u+1})⟩
 
 private def presentationUnit : SheafOfModules.Presentation (SheafOfModules.unit R) :=
   (presentationFree (R := R) PUnit.{u+1}).of_isIso

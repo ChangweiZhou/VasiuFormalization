@@ -34,6 +34,9 @@ structure EndLieTraceKillingData where
   killingEquiv : g ≃ₗ[k] Module.Dual k g
   killing_compatibility : killingEquiv.toLinearMap = actualKillingForm k g
 
+-- Mathlib v4.31: the commutator Lie ring on an associative ring is no longer a global instance.
+attribute [local instance 100] LieRing.ofAssociativeRing
+
 namespace EndLieTraceKillingData
 
 variable {k M} (D : EndLieTraceKillingData k M)

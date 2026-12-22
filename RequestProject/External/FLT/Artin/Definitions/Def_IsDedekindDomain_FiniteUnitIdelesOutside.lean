@@ -16,6 +16,10 @@ namespace IsDedekindDomain.FiniteAdeleRing
 
 variable (R : Type*) [CommRing R] [IsDedekindDomain R] (K : Type*) [Field K] [Algebra R K] [IsFractionRing R K]
 
+-- Mathlib v4.31: finite adele ring instance search is slower
+set_option synthInstance.maxHeartbeats 400000 in
+-- Mathlib v4.31: finite adele ring unfolding is slower
+set_option maxHeartbeats 1000000 in
 def unitIdelesOutside (S : Set (HeightOneSpectrum R)) : Subgroup (FiniteAdeleRing R K)ˣ where
   carrier := {δ | ∀ v : HeightOneSpectrum R, v ∉ S →
     (δ : FiniteAdeleRing R K) v ∈ v.adicCompletionIntegers K ∧

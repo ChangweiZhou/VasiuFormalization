@@ -6,7 +6,7 @@ namespace VasiuICM
 variable (R : Type*) [CommRing R] [IsDomain R] [IsDiscreteValuationRing R]
   {K : Type*} [Field K] [Algebra R K] [IsFractionRing R K]
   (W : WeierstrassCurve K) [WeierstrassCurve.IsMinimal R W]
-  [WeierstrassCurve.IsGoodReduction R W]
+  [WeierstrassCurve.HasGoodReduction R W]
 
 theorem nativeGoodReduction_integralModel_isElliptic :
     (WeierstrassCurve.integralModel R W).IsElliptic := by

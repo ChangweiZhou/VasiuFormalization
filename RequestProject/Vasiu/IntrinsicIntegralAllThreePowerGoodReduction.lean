@@ -18,7 +18,7 @@ theorem intrinsicIntegralAllThreePower_isGoodReduction
     (hfull : ∀ n : ℕ, ∃ P Q : SchemeHomOver (𝟙 (Spec (CommRingCat.of K)))
       (projectiveCommGroupScheme (W.baseChange K)).hom,
       (projectiveCommGroupScheme (W.baseChange K)).IsDrinfeldBasisOver (3^n) (𝟙 _) P Q) :
-    IsGoodReduction R (W.baseChange K) := by
+    HasGoodReduction R (W.baseChange K) := by
   obtain ⟨P,Q,hPQ⟩ := hfull 1
   obtain ⟨C,hu,hshort,hd,hmin,hell,P',Q',hb',hp',hq'⟩ :=
     exists_integralShort_minimal_higher_basis W h2 h3 (3^1) P Q hPQ

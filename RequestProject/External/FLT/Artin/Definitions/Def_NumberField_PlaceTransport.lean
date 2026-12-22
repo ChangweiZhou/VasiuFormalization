@@ -152,8 +152,22 @@ theorem continuous_transport (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (�
 
 theorem isClopen_setOf_valued_le (w : HeightOneSpectrum (𝓞 K)) {c : WithZero (Multiplicative ℤ)} (hc : c ≠ 0) :
     IsClopen {y : w.adicCompletion K | Valued.v y ≤ c} := by
-  -- PORT: v4.28 `Valued.isClopen_closedBall` takes the radius in `ℤᵐ⁰` directly.
-  exact Valued.isClopen_closedBall (w.adicCompletion K) hc
+  -- Mathlib v4.31: `Valued.isClopen_closedBall` takes its radius in the value group of
+  -- `restrict`; we realise `c` as the valuation of an element of `K`.
+  obtain ⟨k, hk⟩ := w.valuation_surjective K c
+  have hk' : Valued.v ((k : K) : w.adicCompletion K) = c := by
+    rw [HeightOneSpectrum.valuedAdicCompletion_eq_valuation', hk]
+  have hr : (Valued.v : Valuation (w.adicCompletion K) (WithZero (Multiplicative ℤ))).restrict
+      ((k : K) : w.adicCompletion K) ≠ 0 :=
+    ((Valuation.restrict_pos_iff _ _).2 (by rw [hk']; exact zero_lt_iff.2 hc)).ne'
+  have hset : {y : w.adicCompletion K | Valued.v y ≤ c} =
+      {y | (Valued.v : Valuation (w.adicCompletion K) (WithZero (Multiplicative ℤ))).restrict y ≤
+        (Valued.v : Valuation (w.adicCompletion K) (WithZero (Multiplicative ℤ))).restrict ((k : K) : w.adicCompletion K)} := by
+    ext y
+    simp only [Set.mem_setOf_eq, Valuation.restrict_le_iff_le_embedding,
+      Valuation.embedding_restrict, hk']
+  rw [hset]
+  exact Valued.isClopen_closedBall (w.adicCompletion K) hr
 
 theorem valued_transport (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') (x : w.adicCompletion K) :
     Valued.v (transport σ h x) = Valued.v x := by
@@ -176,8 +190,9 @@ theorem valued_transport (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)
       (p := fun y => Valued.v (transport σ h (.ofCompletion y)) ≤ c ↔
         Valued.v (HeightOneSpectrum.adicCompletion.ofCompletion y : w.adicCompletion K) ≤ c) y
       (hclosed.preimage (HeightOneSpectrum.adicCompletion.continuous_ofCompletion K w)) fun a => ?_
-    show Valued.v (transport σ h (a : w.adicCompletion K)) ≤ c ↔ Valued.v (a : w.adicCompletion K) ≤ c
-    rw [transport_coe, Valued.valuedCompletion_apply, Valued.valuedCompletion_apply, ← WithVal.apply_ofVal, ← WithVal.apply_ofVal,
+    -- Mathlib v4.31: the goal is stated through `ofCompletion`.
+    erw [transport_coe]
+    rw [ Valued.valuedCompletion_apply, Valued.valuedCompletion_apply, ← WithVal.apply_ofVal, ← WithVal.apply_ofVal,
       WithVal.congr_apply, WithVal.ofVal_toVal, AlgEquiv.coe_ringEquiv, valuation_apply_of_smul_eq h]
     exact Iff.rfl -- PORT: closing `rfl` needs default transparency on v4.28
   rcases eq_or_ne x 0 with rfl | hx
@@ -190,7 +205,7 @@ theorem transport_mem_adicCompletionIntegers_iff (σ : K ≃ₐ[E] K) {w w' : He
     (x : w.adicCompletion K) : transport σ h x ∈ w'.adicCompletionIntegers K ↔ x ∈ w.adicCompletionIntegers K := by
   rw [HeightOneSpectrum.mem_adicCompletionIntegers, HeightOneSpectrum.mem_adicCompletionIntegers, valued_transport]
 
-set_option synthInstance.maxHeartbeats 200000 in
+set_option synthInstance.maxHeartbeats 400000 in
 set_option maxHeartbeats 800000 in
 
 noncomputable def transportIntegers (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') :
@@ -202,17 +217,17 @@ noncomputable def transportIntegers (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectr
   map_mul' x y := Subtype.ext (map_mul (transport σ h) (x : w.adicCompletion K) (y : w.adicCompletion K))
   map_add' x y := Subtype.ext (map_add (transport σ h) (x : w.adicCompletion K) (y : w.adicCompletion K))
 
-set_option synthInstance.maxHeartbeats 200000 in
+set_option synthInstance.maxHeartbeats 400000 in
 theorem coe_transportIntegers (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') (x : w.adicCompletionIntegers K) :
     ((transportIntegers σ h x : w'.adicCompletionIntegers K) : w'.adicCompletion K) = transport σ h (x : w.adicCompletion K) := rfl
 
-set_option synthInstance.maxHeartbeats 200000 in
+set_option synthInstance.maxHeartbeats 400000 in
 
 noncomputable abbrev transportUnits (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') :
     (w.adicCompletion K)ˣ ≃* (w'.adicCompletion K)ˣ :=
   Units.mapEquiv (transport σ h).toMulEquiv
 
-set_option synthInstance.maxHeartbeats 200000 in
+set_option synthInstance.maxHeartbeats 400000 in
 
 noncomputable abbrev transportIntegerUnits (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') :
     (w.adicCompletionIntegers K)ˣ ≃* (w'.adicCompletionIntegers K)ˣ :=

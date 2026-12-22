@@ -93,13 +93,13 @@ lemma unitSlope_slopeUnit (t : Slope r) :
 local instance : DecidableEq k := Classical.decEq k
 
 def optionSlopeUnitEquiv : Option (Slope r) ≃ kˣ where
-  toFun := fun t => match t with | none => 1 | some _ _ t => slopeUnit r s hS t
+  toFun := fun t => match t with | none => 1 | some t => slopeUnit r s hS t
   invFun := fun u => if hu : u = 1 then none else some (unitSlope r s h2 hs hS u hu)
   left_inv := by
     intro t
     cases t with
     | none => simp
-    | some _ _ t =>
+    | some t =>
       simp only [dif_neg (slopeUnit_ne_one r s h2 hs hS t)]
       exact congrArg some (unitSlope_slopeUnit r s h2 hs hS t)
   right_inv := by

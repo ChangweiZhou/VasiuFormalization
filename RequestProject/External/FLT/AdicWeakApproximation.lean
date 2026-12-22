@@ -1,5 +1,8 @@
 import Mathlib.RingTheory.DedekindDomain.AdicValuation
 
+-- Mathlib v4.31: instance search on adic completions and adeles is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-!
 # Weak approximation in finite products of adic completions
 

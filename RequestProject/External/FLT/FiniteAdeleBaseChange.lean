@@ -2,6 +2,9 @@ import RequestProject.External.FLT.AdicCompletionEmbedding
 import Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing
 import Mathlib.RingTheory.DedekindDomain.Ideal.Lemmas
 
+-- Mathlib v4.31: instance search on adic completions and adeles is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-!
 # Functoriality of the finite adèle ring along an integral extension
 

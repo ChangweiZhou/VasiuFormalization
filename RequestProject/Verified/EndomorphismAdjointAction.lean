@@ -77,3 +77,6 @@ noncomputable def dualEndomorphismAdjointAction :
     dualEndomorphismAdjointAction k M X phi T =
       -phi (X.comp T - T.comp X) := by
   rfl
+-- Mathlib v4.31: the commutator Lie ring on an associative ring is no longer a global instance.
+attribute [local instance 100] LieRing.ofAssociativeRing
+

@@ -20,7 +20,7 @@ theorem intrinsicOriginalAllThreePower_exists_minimal_goodReduction
       (projectiveCommGroupScheme W).IsDrinfeldBasisOver (3^n) (𝟙 _) P Q) :
     ∃ C : VariableChange K, ∃ hmin : IsMinimal R (C • W),
       letI := hmin
-      IsGoodReduction R (C • W) := by
+      HasGoodReduction R (C • W) := by
   obtain ⟨C,hmin⟩ := WeierstrassCurve.exists_isMinimal R W
   letI := hmin
   refine ⟨C,hmin,?_⟩

@@ -13,7 +13,7 @@ open WeierstrassCubic
 variable (R : Type u) [CommRing R] [IsDomain R] [IsDiscreteValuationRing R]
   {K : Type u} [Field K] [Algebra R K] [IsFractionRing R K]
   (W : WeierstrassCurve K) [WeierstrassCurve.IsMinimal R W]
-  [WeierstrassCurve.IsGoodReduction R W]
+  [WeierstrassCurve.HasGoodReduction R W]
 
 def nativeGoodReductionGenericFibreIso :
     ((nativeGoodReductionAbelianModel R W).baseChange

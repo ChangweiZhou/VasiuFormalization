@@ -521,7 +521,7 @@ theorem id_baseChange (G : AffineGroupHopf.{u, v} R) :
     (AffineGroupHopf.Hom.id G).baseChange S = AffineGroupHopf.Hom.id (G.baseChange S) := by
   refine AffineGroupHopf.Hom.ext fun x => ?_
   induction x using TensorProduct.induction_on with
-  | zero => simp
+  | zero => rw [map_zero, map_zero]
   | tmul s a =>
     rw [baseChange_tmul]
     rfl
@@ -534,7 +534,7 @@ theorem comp_baseChange (ψ : AffineGroupHopf.Hom H K) (φ : AffineGroupHopf.Hom
       = AffineGroupHopf.Hom.comp (ψ.baseChange S) (φ.baseChange S) := by
   refine AffineGroupHopf.Hom.ext fun x => ?_
   induction x using TensorProduct.induction_on with
-  | zero => simp
+  | zero => rw [map_zero, map_zero]
   | tmul s a =>
     show (AffineGroupHopf.Hom.comp ψ φ).baseChange S (s ⊗ₜ[R] a) = _
     rw [baseChange_tmul]

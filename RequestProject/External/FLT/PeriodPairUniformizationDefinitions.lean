@@ -71,7 +71,7 @@ open Classical in
 
 def toPoint (h : L.DiscriminantNeZero) (z : ℂ) : L.weierstrassCurve.toAffine.Point :=
   if hz : z ∈ L.lattice then 0
-  else .some ((WeierstrassCurve.Affine.equation_iff_nonsingular_of_Δ_ne_zero
+  else .some _ _ ((WeierstrassCurve.Affine.equation_iff_nonsingular_of_Δ_ne_zero
     h.weierstrassCurve_Δ_ne_zero).mp (L.equation_weierstrassP hz))
 
 @[simp]
@@ -83,7 +83,7 @@ theorem toPoint_zero (h : L.DiscriminantNeZero) : L.toPoint h 0 = 0 :=
   L.toPoint_of_mem h (zero_mem _)
 
 theorem toPoint_of_notMem (h : L.DiscriminantNeZero) {z : ℂ} (hz : z ∉ L.lattice) :
-    L.toPoint h z = .some ((WeierstrassCurve.Affine.equation_iff_nonsingular_of_Δ_ne_zero
+    L.toPoint h z = .some _ _ ((WeierstrassCurve.Affine.equation_iff_nonsingular_of_Δ_ne_zero
       h.weierstrassCurve_Δ_ne_zero).mp (L.equation_weierstrassP hz)) := by
   simp [toPoint, hz]
 

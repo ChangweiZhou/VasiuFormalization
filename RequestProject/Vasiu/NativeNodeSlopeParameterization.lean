@@ -72,7 +72,7 @@ def pointSlope (h2 : (2 : k) ≠ 0) : (node r).toAffine.Point → Option (Slope 
 
 def slopeToPoint (h2 : (2 : k) ≠ 0) : Option (Slope r) → (node r).toAffine.Point
   | none => 0
-  | some _ _ t => slopePoint r h2 t
+  | some t => slopePoint r h2 t
 
 lemma pointSlope_slopePoint (h2 : (2 : k) ≠ 0) (t : Slope r) :
     pointSlope r h2 (slopePoint r h2 t) = some t := by
@@ -108,7 +108,7 @@ def nodeSlopeEquiv (h2 : (2 : k) ≠ 0) : (node r).toAffine.Point ≃ Option (Sl
     intro t
     cases t with
     | none => rfl
-    | some _ _ t => exact pointSlope_slopePoint r h2 t
+    | some t => exact pointSlope_slopePoint r h2 t
 
 end VasiuICM.NativeNodeSlopeParameterization
 #print axioms VasiuICM.NativeNodeSlopeParameterization.node_nonsingular_iff

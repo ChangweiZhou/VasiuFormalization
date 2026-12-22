@@ -32,7 +32,7 @@ def ellipticCubicAbelianScheme (W : WeierstrassCurve R) [W.IsElliptic] :
 variable (R) [IsDomain R] [IsDiscreteValuationRing R]
   {K : Type u} [Field K] [Algebra R K] [IsFractionRing R K]
   (W : WeierstrassCurve K) [WeierstrassCurve.IsMinimal R W]
-  [WeierstrassCurve.IsGoodReduction R W]
+  [WeierstrassCurve.HasGoodReduction R W]
 
 def nativeGoodReductionAbelianModel : AbelianSchemeCore (Spec (CommRingCat.of R)) :=
   letI := nativeGoodReduction_integralModel_isElliptic R W

@@ -27,7 +27,7 @@ lemma factorProjection_map_eq
     letI := P.factor_algebra (F.factorPermutation σ l)
     P.factorProjection (F.factorPermutation σ l) (σ x) =
       F.factorEquiv σ l (P.factorProjection l x) := by
-  convert congr_arg ( fun f => f x ) ( F.factorEquiv_comp_projection σ l ) using 1
+  convert congr_arg ( fun f => f x ) ( F.factorEquiv_comp_projection σ l ) using 1 <;> rfl
 
 /-- Functoriality sends each primitive factor idempotent to the idempotent of
 the permuted factor. -/
@@ -121,7 +121,7 @@ theorem factorIndexAction_isPretransitive
   by_contra h_not_transitive;
   obtain ⟨i, j, hij⟩ : ∃ i j : P.Index, ¬∃ q : Q, F.factorPermutation (ρ q) i = j := by
     simp_all +decide [ MulAction.isPretransitive_iff ];
-    convert h_not_transitive using 1;
+    convert h_not_transitive using 1 <;> rfl;
   -- Let $e = \sum_{k \in O} P.factorIdempotent k$ where $O$ is the orbit of $i$ under the action of $Q$.
   set O := Finset.univ.image (fun q : Q => F.factorPermutation (ρ q) i)
   set e := ∑ k ∈ O, P.factorIdempotent k;

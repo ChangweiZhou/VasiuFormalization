@@ -2,6 +2,9 @@ import RequestProject.Concrete.AffineGroupPoints
 import Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing
 import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 
+-- Mathlib v4.31: instance search on adic completions and adeles is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-!
 # Local and finite-adelic level carriers
 

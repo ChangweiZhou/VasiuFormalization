@@ -37,6 +37,8 @@ theorem Algebra.exists_notMem_map_ker_eq_bot_of_surjective_of_isSmoothAt_of_finr
   set P := Localization.AtPrime v with hP
   set S := Localization.AtPrime v' with hS
   haveI : v'.LiesOver v := ⟨by rw [Ideal.under_def, ← hv']; rfl⟩
+  -- Mathlib v4.31: the localization algebra between primes is no longer an instance.
+  letI := Localization.AtPrime.algebraOfLiesOver v v'
   haveI : Algebra.FormallySmooth k S := hsm
   have halgPS : ∀ x : B, algebraMap P S (algebraMap B P x) = algebraMap B' S (ψ x) := fun x => by
     exact Localization.localRingHom_to_map v v' (algebraMap B B') Ideal.LiesOver.over x

@@ -59,13 +59,13 @@ theorem moduleExtToAbelianH_exists_mayerVietoris_class
   let M := _root_.Opens.mayerVietorisSquare U V
   let zUV : T.X₃.val.obj (op (U ⊔ V)) :=
     T.X₃.val.map (eqToHom hcover).op z
-  have ha' : T.g.val.app (op M.X₂) a = T.X₃.val.map M.f₂₄.op zUV := by
+  have ha' : T.g.hom.app (op M.X₂) a = T.X₃.val.map M.f₂₄.op zUV := by
     change Scheme.Modules.Hom.app S.g U a =
       (T.X₃.val.map (eqToHom hcover).op ≫
         T.X₃.val.map (homOfLE le_sup_left).op) z
     rw [← Functor.map_comp]
     exact ha
-  have hb' : T.g.val.app (op M.X₃) b = T.X₃.val.map M.f₃₄.op zUV := by
+  have hb' : T.g.hom.app (op M.X₃) b = T.X₃.val.map M.f₃₄.op zUV := by
     change Scheme.Modules.Hom.app S.g V b =
       (T.X₃.val.map (eqToHom hcover).op ≫
         T.X₃.val.map (homOfLE le_sup_right).op) z

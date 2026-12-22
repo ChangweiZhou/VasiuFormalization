@@ -23,7 +23,7 @@ variable {R K : Type u} [CommRing R] [IsDomain R] [IsDiscreteValuationRing R]
     (hfull : ∀ n : ℕ, ∃ P Q : SchemeHomOver (𝟙 (Spec (CommRingCat.of K)))
       (projectiveCommGroupScheme (W.baseChange K)).hom,
       (projectiveCommGroupScheme (W.baseChange K)).IsDrinfeldBasisOver (3^n) (𝟙 _) P Q) :
-    IsGoodReduction R (W.baseChange K) := by
+    HasGoodReduction R (W.baseChange K) := by
   constructor
   rw [WeierstrassCurve.map_Δ]
   by_cases hu : IsUnit W.Δ

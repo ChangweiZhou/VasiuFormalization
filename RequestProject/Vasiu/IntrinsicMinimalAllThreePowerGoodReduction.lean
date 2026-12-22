@@ -18,7 +18,7 @@ theorem intrinsicMinimalAllThreePower_isGoodReduction
     (hfull : ∀ n : ℕ, ∃ P Q : SchemeHomOver (𝟙 (Spec (CommRingCat.of K)))
       (projectiveCommGroupScheme W).hom,
       (projectiveCommGroupScheme W).IsDrinfeldBasisOver (3^n) (𝟙 _) P Q) :
-    IsGoodReduction R W := by
+    HasGoodReduction R W := by
   let Wi := integralModel R W
   have he : Wi.baseChange K = W := baseChange_integralModel_eq R W
   letI : (Wi.baseChange K).IsElliptic := he.symm ▸ inferInstance

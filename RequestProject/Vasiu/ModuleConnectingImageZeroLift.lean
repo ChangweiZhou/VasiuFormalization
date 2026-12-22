@@ -16,7 +16,7 @@ theorem abelianSection_lift_of_boundary_eq_zero
     {T : ShortComplex (Sheaf J AddCommGrpCat.{v})} (hT : T.ShortExact)
     (U : C) (x : T.X₃.H' 0 U)
     (hx : x.comp hT.extClass (zero_add 1) = 0) :
-    ∃ w : T.X₂.val.obj (op U), T.g.val.app (op U) w =
+    ∃ w : T.X₂.val.obj (op U), T.g.hom.app (op U) w =
       ArithCoh.SheafCoh.H0AddEquiv T.X₃ U x := by
   obtain ⟨y, hy⟩ := Ext.covariant_sequence_exact₃ _ hT x (zero_add 1) hx
   refine ⟨ArithCoh.SheafCoh.H0AddEquiv T.X₂ U y, ?_⟩
