@@ -38,9 +38,9 @@ theorem polynomialChartOverlapRatio_isUnit (i j : ι) :
 
 theorem homogeneousPolynomialChartElement_overlap
     (n : ℕ) (F : MvPolynomial ι R) (hF : F.IsHomogeneous n) (i j : ι) :
-    polynomialChartOverlapLeft i j (homogeneousPolynomialChartElement n F hF i) =
+    polynomialChartOverlapLeft (R := R) i j (homogeneousPolynomialChartElement n F hF i) =
       polynomialChartOverlapLeft (R := R) i j (polynomialChartRatio (R := R) i j)^n *
-        polynomialChartOverlapRight i j (homogeneousPolynomialChartElement n F hF j) := by
+        polynomialChartOverlapRight (R := R) i j (homogeneousPolynomialChartElement n F hF j) := by
   apply HomogeneousLocalization.val_injective _
   simp only [polynomialChartOverlapLeft,polynomialChartOverlapRight,
     polynomialChartRatio,homogeneousPolynomialChartElement,Away.isLocalizationElem,

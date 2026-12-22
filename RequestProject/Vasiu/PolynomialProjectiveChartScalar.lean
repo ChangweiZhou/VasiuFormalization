@@ -46,7 +46,7 @@ theorem projectiveIdealChartSectionMap_constant_structure
     (I : (Proj (MvPolynomial.homogeneousSubmodule σ R)).IdealSheafData) (i : σ) (r : R) :
     projectiveIdealChartSectionMap (MvPolynomial.homogeneousSubmodule σ R) I
       (MvPolynomial.X i) (MvPolynomial.isHomogeneous_X R i) one_pos
-      (generalHomogeneousCoordinateAwayConstants i r) =
+      (generalHomogeneousCoordinateAwayConstants (R := R) i r) =
     ((Scheme.ΓSpecIso (.of R)).inv ≫
       (I.subschemeι ≫ polynomialProjectiveSpaceToSpec σ R).appLE ⊤
         (I.subschemeι ⁻¹ᵁ Proj.basicOpen (MvPolynomial.homogeneousSubmodule σ R)
@@ -57,7 +57,7 @@ theorem projectiveIdealChartSectionMap_constant_structure
     rw [I.subschemeι.app_eq_appLE,Scheme.Hom.appLE_comp_appLE]
   have hmaps := congrArg (fun f => f ≫ I.subschemeι.app U)
     (polynomialProjectiveChart_constant_structure σ R i)
-  dsimp only at hmaps
+  try dsimp only at hmaps
   simp only [Category.assoc] at hmaps
   rw [hcomp] at hmaps
   exact ConcreteCategory.congr_hom hmaps r

@@ -11,8 +11,8 @@ attribute [local instance] MvPolynomial.gradedAlgebra
 theorem generalHomogeneousCoordinateAway_homogeneous_eval
     {σ : Type u} {R : Type u} [CommRing R] (F : MvPolynomial σ R)
     (n : ℕ) (hF : F.IsHomogeneous n) (j : σ) :
-    MvPolynomial.eval₂Hom (generalHomogeneousCoordinateAwayConstants j)
-      (generalHomogeneousCoordinateAwayRatio j) F = (Away.mk (MvPolynomial.homogeneousSubmodule σ R)
+    MvPolynomial.eval₂Hom (generalHomogeneousCoordinateAwayConstants (R := R) j)
+      (generalHomogeneousCoordinateAwayRatio (R := R) j) F = (Away.mk (MvPolynomial.homogeneousSubmodule σ R)
         (MvPolynomial.isHomogeneous_X R j) n F
         (by simpa only [smul_eq_mul,mul_one] using! hF)) := by
   let P := MvPolynomial σ R
@@ -25,10 +25,10 @@ theorem generalHomogeneousCoordinateAway_homogeneous_eval
       map_zero' := HomogeneousLocalization.val_zero
       map_add' := HomogeneousLocalization.val_add }
   let c := algebraMap P L (MvPolynomial.X j)
-  let a : σ → L := fun i => f (generalHomogeneousCoordinateAwayRatio j i)
+  let a : σ → L := fun i => f (generalHomogeneousCoordinateAwayRatio (R := R) j i)
   let ρ : R →+* L := (algebraMap P L).comp MvPolynomial.C
   have hc : IsUnit c := IsLocalization.Away.algebraMap_isUnit (MvPolynomial.X j : P)
-  have hscalar : f.comp (generalHomogeneousCoordinateAwayConstants j) = ρ := by
+  have hscalar : f.comp (generalHomogeneousCoordinateAwayConstants (R := R) j) = ρ := by
     ext r
     change Localization.mk (MvPolynomial.C r)
       (1 : Submonoid.powers (MvPolynomial.X j : P)) = algebraMap P L (MvPolynomial.C r)
@@ -59,8 +59,8 @@ theorem generalHomogeneousCoordinateAway_homogeneous_eval
     simpa only [map_pow] using!
       IsLocalization.mk'_spec' L F
         (⟨MvPolynomial.X j ^ n,⟨n,rfl⟩⟩ : Submonoid.powers (MvPolynomial.X j : P))
-  have hfinal : f (MvPolynomial.eval₂Hom (generalHomogeneousCoordinateAwayConstants j)
-      (generalHomogeneousCoordinateAwayRatio j) F) = f ((Away.mk (MvPolynomial.homogeneousSubmodule σ R)
+  have hfinal : f (MvPolynomial.eval₂Hom (generalHomogeneousCoordinateAwayConstants (R := R) j)
+      (generalHomogeneousCoordinateAwayRatio (R := R) j) F) = f ((Away.mk (MvPolynomial.homogeneousSubmodule σ R)
         (MvPolynomial.isHomogeneous_X R j) n F
         (by simpa only [smul_eq_mul,mul_one] using! hF))) := by
     apply (hc.pow n).mul_left_cancel

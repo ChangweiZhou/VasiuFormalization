@@ -35,10 +35,11 @@ theorem nativeMinimal_integral_variableChange_of_discriminant_eq
     IsMinimal R ((C • W).baseChange K) := by
   let C' := C.map (algebraMap R K)
   have heq : C' • W.baseChange K = (C • W).baseChange K :=
-    map_variableChange W (algebraMap R K) C
+    map_variableChange W C (algebraMap R K)
   letI : IsIntegral R (C' • W.baseChange K) := ⟨⟨C • W, heq⟩⟩
   have hd : (C' • W.baseChange K).Δ = (W.baseChange K).Δ := by
-    rw [heq, map_Δ, map_Δ, hΔ]
+    rw [heq]
+    simp only [WeierstrassCurve.baseChange, map_Δ, hΔ]
   have h := nativeMinimal_variableChange_of_discriminant_eq R (W.baseChange K) C' hd
   rwa [heq] at h
 

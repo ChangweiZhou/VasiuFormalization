@@ -58,6 +58,7 @@ theorem principalAugmentationJetCoefficientsEquiv_symm_apply
   | zero =>
       change (0 : C ⧸ (RingHom.ker σ.toRingHom) ^ 0) = _
       simp
+      all_goals exact (map_zero _).symm
   | succ n ih =>
       rw [principalAugmentationJetCoefficientsEquiv_symm_succ, ih,
         principalAugmentationJetSplitEquiv_symm_apply_mk]
