@@ -22,7 +22,7 @@ by the actual closure of `H₀'` and by the constructed global group.
 
 namespace VasiuICM
 
-universe u uAm
+universe u uAm uAm2 uLD uCE uCT uA0
 
 namespace FiniteAffineAmalgamDiagram
 
@@ -78,7 +78,8 @@ Hopf ideals and bialgebra equivalences, not chosen predicates saying that a
 map is closed. -/
 structure ComponentwiseClosedEmbeddingData (D : FiniteAffineAmalgamDiagram)
     (L : D.LocalAffineGroupDescentData) where
-  ambient : AffineGroupHopf D.R
+  -- Lean 4.31: name the ambient group's universe, no longer inferred for fields.
+  ambient : AffineGroupHopf.{_, uAm} D.R
   componentIdeal : (i : D.Index) → HopfIdeal D.R ambient.Coord
   componentCoordEquiv : (i : D.Index) →
     (ambient.Coord ⧸ (componentIdeal i).toIdeal) ≃ₐc[D.R]
@@ -94,7 +95,8 @@ structure ComponentwiseClosedEmbeddingTheorem
     (C : D.ComponentwiseClosedEmbeddingData L) where
   theoremName : String :=
     "A morphism from the AE.3 amalgamation is a closed embedding when it is closed over every component R/I_i"
-  apply_theorem : D.AmalgamatedClosedEmbeddingData L E
+  -- Lean 4.31: the target ambient universe is named (independent of the components).
+  apply_theorem : FiniteAffineAmalgamDiagram.AmalgamatedClosedEmbeddingData.{uAm2} D L E
 
 end FiniteAffineAmalgamDiagram
 
@@ -147,7 +149,8 @@ structure GlobalAmalgamationData where
   localData_of_overlap :
     (LeftOverlapGroup O pi R0 D.R M0 D.Index I H C P.commonAmbient =
       RightOverlapGroup O pi R0 D.R M0 D.Index I H C P.commonAmbient) →
-      D.LocalAffineGroupDescentData
+      -- Lean 4.31: field universes are named, no longer inferred.
+      FiniteAffineAmalgamDiagram.LocalAffineGroupDescentData.{uLD} D
   localGroups_eq_components :
     ∀ (h) (i : D.Index),
       ((localData_of_overlap h).LocalAffineGroup i).Coord ≃+*
@@ -158,9 +161,10 @@ structure GlobalAmalgamationData where
     ∀ (h), D.QuotientCoverDescentTheorems (localData_of_overlap h)
       (effectivity_of_overlap h)
   componentwiseEmbedding_of_overlap :
-    ∀ (h), D.ComponentwiseClosedEmbeddingData (localData_of_overlap h)
+    ∀ (h), FiniteAffineAmalgamDiagram.ComponentwiseClosedEmbeddingData.{uCE} D
+      (localData_of_overlap h)
   closedEmbeddingTheorem_of_overlap :
-    ∀ (h), D.ComponentwiseClosedEmbeddingTheorem
+    ∀ (h), FiniteAffineAmalgamDiagram.ComponentwiseClosedEmbeddingTheorem.{uCT} D
       (localData_of_overlap h) (effectivity_of_overlap h)
       (componentwiseEmbedding_of_overlap h)
 
@@ -205,7 +209,8 @@ reductivity descent theorem is external. -/
 structure StrictHenselianDescentBoundary
     (X : AffineGroupHopf D.R)
     (IsReductiveR : AffineGroupHopf D.R → Prop) where
-  ambient0Integral : AffineGroupHopf R0
+  -- Lean 4.31: the integral ambient group's universe is named.
+  ambient0Integral : AffineGroupHopf.{_, uA0} R0
   closure0 : ambient0Integral.ClosedSubgroup
   genericAmbientEquiv :
     (ambient0Integral.baseChange (R0PiLocalization O pi R0)).Coord ≃ₐc[
@@ -216,7 +221,7 @@ structure StrictHenselianDescentBoundary
         H.H0Prime.ideal
   globalComparison :
     (closure0.toAffineGroup.baseChange D.R).Coord ≃ₐc[D.R] X.Coord
-  IsReductive0 : AffineGroupHopf R0 → Prop
+  IsReductive0 : AffineGroupHopf.{_, uA0} R0 → Prop
   reductive_of_faithfullyFlat_strictHenselian :
     Module.FaithfullyFlat R0 D.R →
       HenselianLocalRing D.R →

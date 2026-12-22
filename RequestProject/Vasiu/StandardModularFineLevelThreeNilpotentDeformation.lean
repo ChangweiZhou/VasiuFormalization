@@ -94,24 +94,25 @@ theorem mul_eps_snd (r : CoordinateRing) : (dualInl r * ε).snd = r := by
 @[simp] theorem epsB_snd : epsB.snd = epsUValue := by
   rw [epsB, TrivSqZeroExt.snd_add, dualInl_snd, mul_eps_snd, zero_add]
 
+-- Mathlib v4.31: elaborating the dual-number statements here is slow.
+set_option maxHeartbeats 10000000 in
 /-- **The level-three relation holds for the deformed parameters.** -/
 theorem epsB_cube : epsB ^ 3 = (epsB + epsC) ^ 3 := by
   have hn : (ε : DualCoord) * ε = 0 := DualNumber.eps_mul_eps
+  -- Mathlib v4.31: rewriting through the bundled hom `dualInl` times out; use the
+  -- `TrivSqZeroExt.inl` lemmas instead.
   have hxy : dualInl b ^ 3 = (dualInl b + dualInl c) ^ 3 := by
-    have h := congrArg dualInl coordinate_relation
-    -- Mathlib v4.31: `simpa` times out here; rewrite directly.
-    rw [map_pow, map_pow, map_add] at h
-    exact h
+    show TrivSqZeroExt.inl b ^ 3 = (TrivSqZeroExt.inl b + TrivSqZeroExt.inl c) ^ 3
+    rw [← TrivSqZeroExt.inl_add, TrivSqZeroExt.inl_pow, TrivSqZeroExt.inl_pow,
+      coordinate_relation]
   have huv : dualInl b ^ 2 * dualInl epsUValue
       = (dualInl b + dualInl c) ^ 2 * (dualInl epsUValue + dualInl epsVValue) := by
     have h : b ^ 2 * epsUValue = (b + c) ^ 2 * (epsUValue + epsVValue) := by
       simp only [epsUValue, epsVValue]
       ring
-    have h' := congrArg dualInl h
-    rw [RingHom.map_mul dualInl (b ^ 2) epsUValue,
-      RingHom.map_mul dualInl ((b + c) ^ 2) (epsUValue + epsVValue),
-      RingHom.map_pow dualInl b 2, RingHom.map_pow dualInl (b + c) 2,
-      RingHom.map_add dualInl b c, RingHom.map_add dualInl epsUValue epsVValue] at h'
+    have h' := congrArg (TrivSqZeroExt.inl (M := CoordinateRing)) h
+    rw [TrivSqZeroExt.inl_mul, TrivSqZeroExt.inl_mul, ← TrivSqZeroExt.inl_pow,
+      ← TrivSqZeroExt.inl_pow, TrivSqZeroExt.inl_add, TrivSqZeroExt.inl_add] at h'
     exact h'
   exact cube_rel_of_sq_zero _ _ _ _ _ hn hxy huv
 

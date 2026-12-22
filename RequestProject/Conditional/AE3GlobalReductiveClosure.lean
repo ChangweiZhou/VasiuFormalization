@@ -19,7 +19,7 @@ reduced-base amalgamation conclusion without the auxiliary conjunct.
 
 namespace VasiuICM
 
-universe uO uLG
+universe uO uLG uAmb
 
 /-- The three corrected cases in Vasiu's corrected AE.3. -/
 inductive AE3CorrectedCase : Type
@@ -111,7 +111,7 @@ structure AE3CorrectedGlobalClosureData (D : FiniteAffineAmalgamDiagram) where
         (effectivity_of_overlap h)
   embeddingClosure_of_overlap :
     (h : overlapEvidence.objects.Identified) →
-      D.AmalgamatedEmbeddingClosureData (localData_of_overlap h)
+      FiniteAffineAmalgamDiagram.AmalgamatedEmbeddingClosureData.{_, uAmb} D (localData_of_overlap h)
         (effectivity_of_overlap h)
 
 /-- The concrete corrected reductive-closure proposition for a package: the

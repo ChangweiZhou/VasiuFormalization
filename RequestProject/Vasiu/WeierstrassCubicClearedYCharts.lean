@@ -24,6 +24,11 @@ open scoped TensorProduct Polynomial.Bivariate
 universe u
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
+
 private abbrev clearedYRing (P : Fin 3 → SecantPairRing W) := Localization.Away (P 1)
 
 private def clearedYBaseMap (P : Fin 3 → SecantPairRing W) : A →+* clearedYRing W P :=
@@ -53,7 +58,7 @@ private theorem clearedY_relation (P : Fin 3 → SecantPairRing W)
   have hm : (W.map (clearedYBaseMap W P)).toProjective.Equation
       (fun i => algebraMap (SecantPairRing W) (clearedYRing W P) (P i)) := by
     simpa only [WeierstrassCurve.toProjective, WeierstrassCurve.map_map,
-      clearedYBaseMap] using hmap
+      clearedYBaseMap, Function.comp_def] using! hmap
   have hs := clearedY_equation_scale (W.map (clearedYBaseMap W P))
     (fun i => algebraMap (SecantPairRing W) (clearedYRing W P) (P i))
     (IsLocalization.Away.invSelf (S := clearedYRing W P) (P 1)) hm

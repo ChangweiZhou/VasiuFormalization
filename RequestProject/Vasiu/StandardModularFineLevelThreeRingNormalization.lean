@@ -2,6 +2,12 @@ import RequestProject.Vasiu.StandardModularFineLevelThreeUniversalProperty
 import RequestProject.Vasiu.LevelThreeNormalForm
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
+
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
 /-!
 # Ring-valued normalization of a marked Deuring chart
 
