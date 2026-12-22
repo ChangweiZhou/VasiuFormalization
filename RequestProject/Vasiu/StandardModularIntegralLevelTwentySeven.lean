@@ -342,13 +342,15 @@ theorem fibre_data (ψ9 : L9 →+* F) :
     simp only [lamU, alN, RingHom.comp_apply, map_mul, map_ofNat]; ring
   · rw [fieldParams_a3, RingHom.comp_apply]; exact hA3
   · show ψ9 (lamU R ^ _ * _) = _
-    rw [map_mul, map_pow, map_xP9]
+    rw [map_mul, map_pow, map_xP9 (R := R) ψ9]
   · show ψ9 (lamU R ^ _ * _) = _
-    rw [map_mul, map_pow, map_yP9]
+    rw [map_mul, map_pow, map_yP9 (R := R) ψ9]
   · show ψ9 (lamU R ^ _ * _) = _
-    rw [map_mul, map_pow, map_xQ9]
+    rw [map_mul, map_pow, map_xQ9 (R := R) ψ9]
   · show ψ9 (lamU R ^ _ * _) = _
-    rw [map_mul, map_pow, map_yQ9]
+    rw [map_mul, map_pow]
+    congr 1
+    exact map_yQ9 (R := R) ψ9
 
 /-- `P₉` is not `2`-torsion at any field point of `Y(9)`. -/
 theorem D_P9 (ψ9 : L9 →+* F) :
@@ -366,6 +368,8 @@ theorem D_Q9 (ψ9 : L9 →+* F) :
   D_ne_zero_of_indep _ (rootsQ R ψ9).nonsingular fun n hn =>
     ((fibre_levelNine R ψ9).2.2 0 n (by rw [zero_smul, zero_add]; exact hn)).2
 
+-- Mathlib v4.31: elaborating this application is slower.
+set_option maxHeartbeats 4000000 in
 /-- **Fibrewise modular interpretation at level 27.**  At every field-valued point `ψ` of
 `Y(27)`, lying over the point `ψ₉` of `Y(9)`, there are points `P₂₇`, `Q₂₇` of the fibre curve
 with `3P₂₇ = P₉`, `3Q₂₇ = Q₉`, independent of order `27`. -/
