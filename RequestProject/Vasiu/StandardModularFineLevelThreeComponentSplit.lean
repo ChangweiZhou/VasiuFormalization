@@ -1,3 +1,4 @@
+import Mathlib.Algebra.Algebra.Hom.Rat
 import RequestProject.Vasiu.StandardModularFineLevelThreeGroupScheme
 import Mathlib.RingTheory.TensorProduct.Maps
 import Mathlib.RingTheory.Ideal.Quotient.Operations

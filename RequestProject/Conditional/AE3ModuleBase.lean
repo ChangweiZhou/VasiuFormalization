@@ -1,3 +1,4 @@
+import Mathlib.RingTheory.TensorProduct.Free
 import RequestProject.Conditional.AE3PiLocalizationBase
 
 /-!
