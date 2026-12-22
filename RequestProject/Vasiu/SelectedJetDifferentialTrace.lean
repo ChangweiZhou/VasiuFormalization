@@ -111,6 +111,7 @@ theorem polynomialCoefficient_differentialTrace_selectedJetFactor
   have hmap : algebraMap R M = (jetReduction K N).toRingHom := rfl
   rw [hmap] at h
   convert h using 1
+  all_goals rfl
 
 end VasiuICM.MatrixDifferentialTrace
 #print axioms VasiuICM.MatrixDifferentialTrace.tracePair_selectedFactor

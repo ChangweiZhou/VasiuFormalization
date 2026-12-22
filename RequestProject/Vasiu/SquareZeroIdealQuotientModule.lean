@@ -18,8 +18,8 @@ def squareZeroIdealTorsion : Module.IsTorsionBySet C I I := by
 def squareZeroIdealQuotientModule : Module (C ⧸ I) I :=
   (squareZeroIdealTorsion I hI).module
 
-local instance squareZeroIdealLocalQuotientModule : Module (C ⧸ I) I :=
-  squareZeroIdealQuotientModule I hI
+-- (Lean v4.31) the unused `local instance squareZeroIdealLocalQuotientModule` is removed: an
+-- instance whose hypothesis `hI` cannot be found by instance search is now rejected.
 
 @[simp] theorem squareZeroIdeal_mk_smul (c : C) (y : I) :
     letI := squareZeroIdealQuotientModule I hI
