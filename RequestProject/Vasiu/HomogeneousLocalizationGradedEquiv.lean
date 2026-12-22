@@ -1,3 +1,4 @@
+import RequestProject.Reuse.HomogeneousLocalizationMapCompat
 import Mathlib.RingTheory.GradedAlgebra.HomogeneousLocalization
 
 /-! A graded ring equivalence induces the actual homogeneous localization
@@ -15,10 +16,10 @@ variable (he : ∀ n a, a ∈ 𝒜 n → e a ∈ ℬ n)
 variable (hi : ∀ n b, b ∈ ℬ n → e.symm b ∈ 𝒜 n)
 
 private def gradedLocalizationForward : HomogeneousLocalization 𝒜 P →+* HomogeneousLocalization ℬ Q :=
-  HomogeneousLocalization.map 𝒜 ℬ e.toRingHom (fun a ha => (hPQ a).mp ha) he
+  HomogeneousLocalization.mapV428 𝒜 ℬ e.toRingHom (fun a ha => (hPQ a).mp ha) he
 
 private def gradedLocalizationBackward : HomogeneousLocalization ℬ Q →+* HomogeneousLocalization 𝒜 P :=
-  HomogeneousLocalization.map ℬ 𝒜 e.symm.toRingHom
+  HomogeneousLocalization.mapV428 ℬ 𝒜 e.symm.toRingHom
     (fun b hb => (hPQ (e.symm b)).mpr (by simpa only [e.apply_symm_apply] using! hb)) hi
 
 def homogeneousLocalizationGradedEquiv :
@@ -32,7 +33,7 @@ def homogeneousLocalizationGradedEquiv :
         (gradedLocalizationForward 𝒜 ℬ e P Q hPQ he (HomogeneousLocalization.mk z)) =
           HomogeneousLocalization.mk z
       unfold gradedLocalizationForward gradedLocalizationBackward
-      rw [HomogeneousLocalization.map_mk,HomogeneousLocalization.map_mk]
+      rw [HomogeneousLocalization.mapV428, HomogeneousLocalization.map_mk,HomogeneousLocalization.map_mk]
       apply congrArg HomogeneousLocalization.mk
       apply HomogeneousLocalization.NumDenSameDeg.ext
       · rfl
@@ -45,7 +46,7 @@ def homogeneousLocalizationGradedEquiv :
         (gradedLocalizationBackward 𝒜 ℬ e P Q hPQ hi (HomogeneousLocalization.mk z)) =
           HomogeneousLocalization.mk z
       unfold gradedLocalizationForward gradedLocalizationBackward
-      rw [HomogeneousLocalization.map_mk,HomogeneousLocalization.map_mk]
+      rw [HomogeneousLocalization.mapV428, HomogeneousLocalization.map_mk,HomogeneousLocalization.map_mk]
       apply congrArg HomogeneousLocalization.mk
       apply HomogeneousLocalization.NumDenSameDeg.ext
       · rfl

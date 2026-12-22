@@ -1,3 +1,4 @@
+import RequestProject.Reuse.HomogeneousLocalizationMapCompat
 import RequestProject.Vasiu.WeierstrassCubicNegationAlgebra
 
 /-! # Negation on the fixed homogeneous charts of the actual cubic
@@ -27,7 +28,7 @@ private theorem neg_powers_le (f : CoordinateRing W)
 /-- Negation on an actual homogeneous chart with fixed denominator. -/
 def negAway (f : CoordinateRing W) (hfix : negCoordinateEquiv W f = f) :
     Away (degree W) f →+* Away (degree W) f :=
-  HomogeneousLocalization.map (degree W) (degree W)
+  HomogeneousLocalization.mapV428 (degree W) (degree W)
     (negCoordinateEquiv W).toRingHom (neg_powers_le W f hfix)
     (negCoordinate_mem_degree W)
 
@@ -38,7 +39,7 @@ theorem negAway_mk (f : CoordinateRing W) (hfix : negCoordinateEquiv W f = f)
       HomogeneousLocalization.mk (𝒜 := degree W) (x := Submonoid.powers f)
         ⟨n, ⟨negCoordinateEquiv W a, negCoordinate_mem_degree W n a a.property⟩,
           ⟨f ^ i, hi⟩, ⟨i, rfl⟩⟩ := by
-  rw [negAway, HomogeneousLocalization.map_mk]
+  rw [negAway, HomogeneousLocalization.mapV428, HomogeneousLocalization.map_mk]
   apply congrArg HomogeneousLocalization.mk
   refine NumDenSameDeg.ext (Submonoid.powers f) ?_ ?_ ?_
   · rfl
@@ -79,7 +80,7 @@ theorem negAway_fromZeroRingHom (f : CoordinateRing W)
     (HomogeneousLocalization.mk ⟨0, a, 1, one_mem _⟩) =
       HomogeneousLocalization.mk (𝒜 := degree W) (x := Submonoid.powers f)
         ⟨0, a, 1, one_mem _⟩
-  rw [negAway, HomogeneousLocalization.map_mk]
+  rw [negAway, HomogeneousLocalization.mapV428, HomogeneousLocalization.map_mk]
   apply congrArg HomogeneousLocalization.mk
   refine NumDenSameDeg.ext (Submonoid.powers f) ?_ ?_ ?_
   · rfl

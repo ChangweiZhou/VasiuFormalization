@@ -16,7 +16,7 @@ theorem filteredWeierstrassCubic_middle_chart_isUnit
       ρ a4*z^2 - ρ a6*z^3 = 0 := by
     simpa only [filteredWeierstrassCubic,map_sub,map_mul,map_pow,MvPolynomial.eval₂Hom_X',
       MvPolynomial.eval₂Hom_C,Matrix.cons_val_zero,Matrix.cons_val_one,
-      Matrix.cons_val_two,one_pow,mul_one] using hz
+      Matrix.cons_val_two,one_pow,mul_one] using! hz
   apply isUnit_iff_exists_inv.mpr
   refine ⟨y^2 - ρ a1*y - ρ a2 - ρ a3*z*y - ρ a4*z - ρ a6*z^2, ?_⟩
   calc

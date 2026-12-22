@@ -76,7 +76,7 @@ theorem orderedLaurentDifferential_sq
       orderedLaurentAlternatingExtension_differential,alternatingCechDifferential_sq]
   have hv := congrArg (fun c : LaurentAlternatingCochain R N (m+2) =>
     alternatingTupleEval c (orderedLaurentTuple N (m+2) S)) hh
-  dsimp only at hv
+  try dsimp only at hv
   rw [orderedLaurentAlternatingExtension_readback] at hv
   simpa [alternatingTupleEval,partialLaurentCoefficient] using! hv
 

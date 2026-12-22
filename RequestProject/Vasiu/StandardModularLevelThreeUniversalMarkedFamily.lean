@@ -36,7 +36,7 @@ def originalMarkedPullback (f : CoordinateRing R →ₐ[R] T) : MarkedPresentati
   have h := markedPresentationClassifyingEquiv_map R f
     (markedPresentationClass (universalMarkedPresentation R))
   simpa only [presentationClassMap_mk, universalMarkedPresentation_classifier,
-    AlgHom.comp_id] using h
+    AlgHom.comp_id] using! h
 
 /-- The inverse representing map is the class of the actual original family. -/
 theorem markedPresentationEquiv_eq_originalPullback (f : CoordinateRing R →ₐ[R] T) :

@@ -45,7 +45,7 @@ theorem isSmoothAt_of_forall_linearIndepOn_pow
       exists_isTranscendenceBasis_and_isSeparable_of_linearIndepOn_pow_of_essFiniteType p hprime H
     have : Algebra.IsSeparable
         ↥(IntermediateField.adjoin k (Set.range ((↑) : s → Localization.AtPrime 𝔮))) (Localization.AtPrime 𝔮) := by
-      convert hsep <;> simp
+      convert hsep <;> try simp
     exact Algebra.FormallySmooth.of_algebraicIndependent_of_isSeparable hs.1
 
 end NeronDenseGenericSmoothness

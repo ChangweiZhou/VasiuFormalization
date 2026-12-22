@@ -45,7 +45,7 @@ theorem partialLaurentHomogeneousAwayMap_mk_spec (n : ℕ) (p : MvPolynomial (Fi
   rw [Localization.mk_eq_mk']
   simpa only [map_mul,AlgEquiv.commutes,show algebraMap (MvPolynomial (Fin N) R)
     (PartialLaurentRing N J R) = (partialLaurentPolynomialMap N J R).toRingHom from rfl,
-    map_pow] using h
+    map_pow] using! h
 
 theorem partialLaurentHomogeneousAwayMap_weightZero (f : PartialLaurentHomogeneousAway N J R) :
     partialLaurentHomogeneousAwayMap N J R f ∈ partialLaurentWeightComponent N J R 0 := by

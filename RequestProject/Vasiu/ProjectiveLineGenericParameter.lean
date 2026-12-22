@@ -14,14 +14,14 @@ variable (K F : Type u) [CommRing K] [CommRing F] [Algebra K F]
 def genericParameterChartHom (t : F) :
     Away (P1Grading K) (Xc 0) →+* F :=
   (Polynomial.eval₂RingHom (algebraMap K F) t).comp
-    (chartEquiv 0 1 (by decide)).toRingHom
+    (chartEquiv (R := K) 0 1 (by decide)).toRingHom
 
 @[simp] theorem genericParameterChartHom_coordinate (t : F) :
-    genericParameterChartHom K F t (chartVar 0 1) = t := by
+    genericParameterChartHom K F t (chartVar (R := K) 0 1) = t := by
   simp [genericParameterChartHom]
 
 @[simp] theorem genericParameterChartHom_constant (t : F) (r : K) :
-    genericParameterChartHom K F t (cst (Xc 0) r) = algebraMap K F r := by
+    genericParameterChartHom K F t (cst (Xc (R := K) 0) r) = algebraMap K F r := by
   simp [genericParameterChartHom]
 
 def genericParameterMap (t : F) : Spec (.of F) ⟶ P1Proj K :=

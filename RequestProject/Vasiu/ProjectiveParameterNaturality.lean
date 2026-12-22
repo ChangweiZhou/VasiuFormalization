@@ -18,12 +18,12 @@ theorem genericParameterMap_naturality
   apply congrArg Spec.map
   ext a
   change j (Polynomial.eval₂ (algebraMap K R) t
-    (chartEquiv 0 1 (by decide) a)) =
-      Polynomial.eval₂ (algebraMap K F) (j t) (chartEquiv 0 1 (by decide) a)
+    (chartEquiv (R := K) 0 1 (by decide) a)) =
+      Polynomial.eval₂ (algebraMap K F) (j t) (chartEquiv (R := K) 0 1 (by decide) a)
   have hc : j.toRingHom.comp (algebraMap K R) = algebraMap K F :=
     RingHom.ext (fun r => j.commutes r)
   have hh := Polynomial.hom_eval₂ (f := algebraMap K R) (g := j.toRingHom)
-      (p := chartEquiv 0 1 (by decide) a) t
+      (p := chartEquiv (R := K) 0 1 (by decide) a) t
   rw [hc] at hh
   exact hh
 

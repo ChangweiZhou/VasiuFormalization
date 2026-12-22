@@ -24,7 +24,7 @@ theorem originalAffineCokernel_section_eq_zero_of_frame_image
   have hz := ConcreteCategory.congr_hom
     (congrArg (fun f => Scheme.Modules.Hom.app f U.1) (cokernel.condition φ)) a
   simpa only [Scheme.Modules.Hom.comp_app, CategoryTheory.comp_apply,
-    Scheme.Modules.Hom.zero_app] using hz
+    Scheme.Modules.Hom.zero_app] using! hz
 
 end VasiuICM
 

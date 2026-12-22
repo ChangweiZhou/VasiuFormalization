@@ -1,3 +1,4 @@
+import RequestProject.Reuse.HomogeneousLocalizationMapCompat
 import RequestProject.Vasiu.WeierstrassCubicCoefficientMap
 
 /-!
@@ -30,7 +31,7 @@ private theorem coefficient_powers_le (s : CoordinateRing W)
 def coefficientAway (s : CoordinateRing W) (t : CoordinateRing (W.map f))
     (hs : coordinateCoefficientMap W f s = t) :
     Away (degree W) s →+* Away (degree (W.map f)) t :=
-  HomogeneousLocalization.map (degree W) (degree (W.map f))
+  HomogeneousLocalization.mapV428 (degree W) (degree (W.map f))
     (coordinateCoefficientMap W f) (coefficient_powers_le W f s t hs)
     (fun _ _ hx => coordinateCoefficientMap_mem_degree W f hx)
 
@@ -46,7 +47,7 @@ theorem coefficientAway_mk (s : CoordinateRing W) (t : CoordinateRing (W.map f))
             ⟨t ^ i, by
               simpa only [map_pow, hs] using! coordinateCoefficientMap_mem_degree W f hi⟩,
             ⟨i, rfl⟩⟩ := by
-  rw [coefficientAway, HomogeneousLocalization.map_mk]
+  rw [coefficientAway, HomogeneousLocalization.mapV428, HomogeneousLocalization.map_mk]
   apply congrArg HomogeneousLocalization.mk
   refine NumDenSameDeg.ext (Submonoid.powers t) ?_ ?_ ?_
   · rfl
@@ -65,7 +66,7 @@ theorem coefficientAway_fromZeroRingHom (s : CoordinateRing W)
     (HomogeneousLocalization.mk ⟨0, degreeZeroEquiv W a, 1, one_mem _⟩) =
       HomogeneousLocalization.mk (𝒜 := degree (W.map f)) (x := Submonoid.powers t)
         ⟨0, degreeZeroEquiv (W.map f) (f a), 1, one_mem _⟩
-  rw [coefficientAway, HomogeneousLocalization.map_mk]
+  rw [coefficientAway, HomogeneousLocalization.mapV428, HomogeneousLocalization.map_mk]
   apply congrArg HomogeneousLocalization.mk
   refine NumDenSameDeg.ext (Submonoid.powers t) ?_ ?_ ?_
   · rfl

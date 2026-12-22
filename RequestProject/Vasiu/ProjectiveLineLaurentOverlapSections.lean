@@ -34,12 +34,12 @@ lemma secAway_symm_apply (f : MvPolynomial (Fin 2) R) {m : ℕ} (hf : f ∈ P1Gr
 variable (R) in
 /-- `Γ(U₀, 𝒪) ≃+* R[x]`. -/
 def secEquiv₀ : Γ(P1Proj R, U₀ R) ≃+* Polynomial R :=
-  (secAway (Xc 0) (Xc_mem 0) one_pos).trans (chartEquiv 0 1 zero_ne_one_fin2)
+  (secAway (Xc 0) (Xc_mem 0) one_pos).trans (chartEquiv (R := R) 0 1 zero_ne_one_fin2)
 
 variable (R) in
 /-- `Γ(U₁, 𝒪) ≃+* R[y]`. -/
 def secEquiv₁ : Γ(P1Proj R, U₁ R) ≃+* Polynomial R :=
-  (secAway (Xc 1) (Xc_mem 1) one_pos).trans (chartEquiv 1 0 one_ne_zero_fin2)
+  (secAway (Xc 1) (Xc_mem 1) one_pos).trans (chartEquiv (R := R) 1 0 one_ne_zero_fin2)
 
 variable (R) in
 /-- Restriction along the equality `U₀ ⊓ U₁ = D₊(X₀X₁)`, as a ring isomorphism. -/

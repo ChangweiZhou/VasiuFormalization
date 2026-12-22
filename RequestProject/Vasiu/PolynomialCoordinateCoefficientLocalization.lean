@@ -1,3 +1,4 @@
+import RequestProject.Reuse.HomogeneousLocalizationMapCompat
 import RequestProject.Vasiu.PolynomialCoordinateOverlapRatios
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
@@ -14,7 +15,7 @@ variable {R : Type u} {S : Type v} [CommRing R] [CommRing S]
 def polynomialCoordinateCoefficientMap (i : σ) :
     Away (MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.X i) →+*
       Away (MvPolynomial.homogeneousSubmodule σ S) (MvPolynomial.X i) :=
-  HomogeneousLocalization.map
+  HomogeneousLocalization.mapV428
     (MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.homogeneousSubmodule σ S)
     (MvPolynomial.map ρ) (by
       rintro a ⟨n,rfl⟩
@@ -26,7 +27,7 @@ def polynomialCoordinateOverlapCoefficientMap (i j : σ) :
       ((MvPolynomial.X i : MvPolynomial σ R)*MvPolynomial.X j) →+*
     Away (MvPolynomial.homogeneousSubmodule σ S)
       ((MvPolynomial.X i : MvPolynomial σ S)*MvPolynomial.X j) :=
-  HomogeneousLocalization.map
+  HomogeneousLocalization.mapV428
     (MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.homogeneousSubmodule σ S)
     (MvPolynomial.map ρ) (by
       rintro a ⟨n,rfl⟩
@@ -39,7 +40,7 @@ theorem polynomialCoordinateCoefficientMap_mk (i : σ) (n : ℕ)
       (Away.mk _ (MvPolynomial.isHomogeneous_X R i) n a ha) =
     Away.mk _ (MvPolynomial.isHomogeneous_X S i) n (MvPolynomial.map ρ a) (ha.map ρ) := by
   unfold polynomialCoordinateCoefficientMap Away.mk
-  rw [HomogeneousLocalization.map_mk]
+  rw [HomogeneousLocalization.mapV428, HomogeneousLocalization.map_mk]
   apply congrArg HomogeneousLocalization.mk
   apply HomogeneousLocalization.NumDenSameDeg.ext
   · rfl
@@ -55,7 +56,7 @@ theorem polynomialCoordinateOverlapCoefficientMap_mk (i j : σ) (n : ℕ)
     Away.mk _ (SetLike.mul_mem_graded (MvPolynomial.isHomogeneous_X S i)
       (MvPolynomial.isHomogeneous_X S j)) n (MvPolynomial.map ρ a) (ha.map ρ) := by
   unfold polynomialCoordinateOverlapCoefficientMap Away.mk
-  rw [HomogeneousLocalization.map_mk]
+  rw [HomogeneousLocalization.mapV428, HomogeneousLocalization.map_mk]
   apply congrArg HomogeneousLocalization.mk
   apply HomogeneousLocalization.NumDenSameDeg.ext
   · rfl

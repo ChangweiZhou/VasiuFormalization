@@ -34,14 +34,14 @@ lemma zero_ne_one_fin2 : (0 : Fin 2) ≠ 1 := by decide
 lemma one_ne_zero_fin2 : (1 : Fin 2) ≠ 0 := by decide
 
 lemma chartEquiv_isLocalizationElem :
-    chartEquiv 0 1 zero_ne_one_fin2 (Away.isLocalizationElem (Xc_mem (R := R) 0) (Xc_mem 1)) =
+    chartEquiv (R := R) 0 1 zero_ne_one_fin2 (Away.isLocalizationElem (Xc_mem (R := R) 0) (Xc_mem 1)) =
       Polynomial.X := by
   rw [chartEquiv_apply, awayToChart_mk 0 (Xc 1 ^ 1) 1 ⟨1, rfl⟩ _ rfl, pow_one,
     dehom_Xj zero_ne_one_fin2]
 
 lemma overlap_H :
     (Submonoid.powers (Away.isLocalizationElem (Xc_mem (R := R) 0) (Xc_mem 1))).map
-      (chartEquiv 0 1 zero_ne_one_fin2).toMonoidHom = Submonoid.powers Polynomial.X := by
+      (chartEquiv (R := R) 0 1 zero_ne_one_fin2).toMonoidHom = Submonoid.powers Polynomial.X := by
   rw [Submonoid.map_powers]
   congr 1
   exact chartEquiv_isLocalizationElem
@@ -54,23 +54,25 @@ def overlapEquiv : Away (P1Grading R) (Xprod (R := R)) ≃+* LaurentPolynomial R
   haveI := Away.isLocalization_mul (Xc_mem (R := R) 0) (Xc_mem 1) rfl one_ne_zero
   IsLocalization.ringEquivOfRingEquiv (M := Submonoid.powers
       (Away.isLocalizationElem (Xc_mem (R := R) 0) (Xc_mem 1)))
-    (T := Submonoid.powers Polynomial.X) _ _ (chartEquiv 0 1 zero_ne_one_fin2) overlap_H
+    (T := Submonoid.powers Polynomial.X) _ _ (chartEquiv (R := R) 0 1 zero_ne_one_fin2) overlap_H
 
+-- Mathlib v4.31.0: this unfolding needs more heartbeats than the default.
+set_option maxHeartbeats 1000000 in
 /-- **Restriction from `U₀`**: `f(x) ↦ f(x)`. -/
 theorem overlapEquiv_resLeft (z : Away (P1Grading R) (Xc 0)) :
-    overlapEquiv (resLeft z) =
-      Polynomial.toLaurent (chartEquiv 0 1 zero_ne_one_fin2 z) := by
+    overlapEquiv (R := R) (resLeft (R := R) z) =
+      Polynomial.toLaurent (chartEquiv (R := R) 0 1 zero_ne_one_fin2 z) := by
   letI := (resLeft (R := R)).toAlgebra
   haveI := Away.isLocalization_mul (Xc_mem (R := R) 0) (Xc_mem 1) rfl one_ne_zero
   exact IsLocalization.ringEquivOfRingEquiv_eq overlap_H z
 
-lemma resRight_cst (r : R) : resRight (cst (Xc 1) r) = resLeft (cst (Xc 0) r) := by
+lemma resRight_cst (r : R) : resRight (R := R) (cst (Xc (R := R) 1) r) = resLeft (R := R) (cst (Xc (R := R) 0) r) := by
   show awayMap _ _ _ (fromZeroRingHom _ _ (constZero r)) =
     awayMap _ _ _ (fromZeroRingHom _ _ (constZero r))
   rw [awayMap_fromZeroRingHom, awayMap_fromZeroRingHom]
 
 lemma resRight_chartVar_mul :
-    resRight (chartVar (R := R) 1 0) * resLeft (chartVar 0 1) = 1 := by
+    resRight (R := R) (chartVar (R := R) 1 0) * resLeft (R := R) (chartVar 0 1) = 1 := by
   apply HomogeneousLocalization.val_injective
   simp only [chartVar, awayMap_mk, val_mul, Away.val_mk, val_one, Localization.mk_mul]
   rw [← Localization.mk_one, Localization.mk_eq_mk_iff, Localization.r_iff_exists]
@@ -78,11 +80,11 @@ lemma resRight_chartVar_mul :
 
 /-- **Restriction from `U₁`**: `g(y) ↦ g(x⁻¹)` — the transition `y = x⁻¹`. -/
 theorem overlapEquiv_resRight (z : Away (P1Grading R) (Xc 1)) :
-    overlapEquiv (resRight z) =
-      LaurentPolynomial.invert (Polynomial.toLaurent (chartEquiv 1 0 one_ne_zero_fin2 z)) := by
+    overlapEquiv (R := R) (resRight (R := R) z) =
+      LaurentPolynomial.invert (Polynomial.toLaurent (chartEquiv (R := R) 1 0 one_ne_zero_fin2 z)) := by
   obtain ⟨p, rfl⟩ := chartToAway_surjective one_ne_zero_fin2 z
   rw [← chartEquiv_symm_apply one_ne_zero_fin2, RingEquiv.apply_symm_apply]
-  have key : (overlapEquiv (R := R)).toRingHom.comp (resRight.comp (chartToAway 1 0)) =
+  have key : (overlapEquiv (R := R)).toRingHom.comp (resRight.comp (chartToAway (R := R) 1 0)) =
       (LaurentPolynomial.invert (R := R)).toRingEquiv.toRingHom.comp Polynomial.toLaurent := by
     apply Polynomial.ringHom_ext
     · intro r
@@ -94,11 +96,11 @@ theorem overlapEquiv_resRight (z : Away (P1Grading R) (Xc 1)) :
         Polynomial.eval₂_X, RingEquiv.toRingHom_eq_coe, RingEquiv.coe_toRingHom,
         Polynomial.toLaurent_X, AlgEquiv.toRingEquiv_eq_coe, AlgEquiv.coe_ringEquiv,
         LaurentPolynomial.invert_T]
-      have h := congrArg overlapEquiv (resRight_chartVar_mul (R := R))
+      have h := congrArg (overlapEquiv (R := R)) (resRight_chartVar_mul (R := R))
       rw [map_mul, map_one, overlapEquiv_resLeft, chartEquiv_chartVar,
         Polynomial.toLaurent_X] at h
-      calc overlapEquiv (resRight (chartVar 1 0))
-          = overlapEquiv (resRight (chartVar 1 0)) * (LaurentPolynomial.T 1 *
+      calc overlapEquiv (R := R) (resRight (R := R) (chartVar 1 0))
+          = overlapEquiv (R := R) (resRight (R := R) (chartVar 1 0)) * (LaurentPolynomial.T 1 *
               LaurentPolynomial.T (-1)) := by
             rw [← LaurentPolynomial.T_add]; simp
         _ = LaurentPolynomial.T (-1) := by rw [← mul_assoc, h, one_mul]

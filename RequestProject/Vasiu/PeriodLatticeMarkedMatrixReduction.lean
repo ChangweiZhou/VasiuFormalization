@@ -64,7 +64,7 @@ open PeriodLatticeHomothetyIntegralMatrix
     · exact (hcol j).1
     · exact (hcol j).2
   simpa only [Int.cast_sub, Int.cast_add, Int.cast_mul, sub_eq_zero,
-    Matrix.mul_apply, Fin.sum_univ_two, Matrix.map_apply] using hzero
+    Matrix.mul_apply, Fin.sum_univ_two, Matrix.map_apply] using! hzero
 
 #print axioms third_mem_lattice_coefficients
 #print axioms marked_matrix_reduction

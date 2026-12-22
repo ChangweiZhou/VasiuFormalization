@@ -130,7 +130,7 @@ theorem isIso_kaehlerPullbackMap_of_isPullback_of_smoothOfRelativeDimension_one
 
     obtain ⟨hV, hPO⟩ :=
       isAffineOpen_preimage_and_isPushout_of_isPullback gY gX φ hφ U hU
-    simp only [Scheme.Hom.appLE_eq_app] at hPO
+    try simp only [Scheme.Hom.appLE_eq_app] at hPO
     letI algBV : Algebra B Γ(X, φ ⁻¹ᵁ U) := gX.sectionsAlgebra (φ ⁻¹ᵁ U)
     letI algUV : Algebra Γ(Y, U) Γ(X, φ ⁻¹ᵁ U) :=
       (φ.app U).hom.toAlgebra
@@ -142,7 +142,7 @@ theorem isIso_kaehlerPullbackMap_of_isPullback_of_smoothOfRelativeDimension_one
       refine IsScalarTower.of_algebraMap_eq fun a => ?_
       exact (AnthropicKaehlerPullback.OmegaPull.fac_apply gY gX φ hφ.w U a).symm
     haveI : Algebra.IsPushout A B Γ(Y, U) Γ(X, φ ⁻¹ᵁ U) := by
-      convert hPO using 1 <;> simp only [algAU, algBV, algUV, Scheme.Hom.appLE_eq_app]
+      convert hPO using 1 <;> try simp only [algAU, algBV, algUV, Scheme.Hom.appLE_eq_app]
 
     let ηV : Module.Basis (Fin 1) Γ(X, φ ⁻¹ᵁ U) (Ω[Γ(X, φ ⁻¹ᵁ U)⁄B]) :=
       (Algebra.TensorProduct.basis Γ(X, φ ⁻¹ᵁ U) η).map

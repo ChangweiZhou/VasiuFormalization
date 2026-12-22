@@ -63,7 +63,7 @@ theorem solution
   have h1 : pullback.fst t (specGenericFibreInclusion R K) ≫ φ.1 =
       pullback.fst t (specGenericFibreInclusion R K) ≫ ψ.1 := by
     have := congrArg (fun χ : SchemeHomOver _ _ => χ.1 ≫ pullback.fst f (specGenericFibreInclusion R K)) h
-    simp only [] at this
+    try simp only [] at this
     rwa [genericFibreRestrict_coe_comp_fst, genericFibreRestrict_coe_comp_fst] at this
   haveI : IsDominant (specGenericFibreInclusion R K) := by
     rw [isDominant_iff, specGenericFibreInclusion]

@@ -54,7 +54,7 @@ theorem fibreRoot_equation (a1 a3 p : A) :
   have h := AdjoinRoot.aeval_eq (f := fibreXPolynomial a1 a3 p) (fibreXPolynomial a1 a3 p)
   rw [AdjoinRoot.mk_self] at h
   simpa only [fibreXPolynomial, npoly, psi3, map_sub, map_add, map_mul, map_pow,
-    map_ofNat, aeval_C, aeval_X, sub_eq_zero] using h
+    map_ofNat, aeval_C, aeval_X, sub_eq_zero] using! h
 
 private theorem map_discriminant {B : Type*} [CommRing B] (f : A →+* B) (a1 a3 : A)
     (hΔ : IsUnit (a3 ^ 3 * (a1 ^ 3 - 27 * a3))) :

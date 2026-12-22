@@ -1,3 +1,4 @@
+import RequestProject.Reuse.HomogeneousLocalizationMapCompat
 import RequestProject.Vasiu.WeierstrassCubicScalingAlgebra
 import RequestProject.Vasiu.WeierstrassCubicScalingLocalizationCore
 
@@ -31,7 +32,7 @@ private theorem scaling_powers_le (s : CoordinateRing W) (t : CoordinateRing V)
 /-- A degree-preserving map on the actual homogeneous localizations. -/
 def scalingAwayMap (s : CoordinateRing W) (t : CoordinateRing V) (hst : f s = t) :
     Away (degree W) s →+* Away (degree V) t :=
-  HomogeneousLocalization.map (degree W) (degree V) f
+  HomogeneousLocalization.mapV428 (degree W) (degree V) f
     (scaling_powers_le W V f s t hst) hf
 
 theorem scalingAwayMap_mk (s : CoordinateRing W) (t : CoordinateRing V)
@@ -43,7 +44,7 @@ theorem scalingAwayMap_mk (s : CoordinateRing W) (t : CoordinateRing V)
           ⟨n, ⟨f a, hf _ _ a.property⟩,
             ⟨t ^ i, by simpa only [map_pow, hst] using! hf _ _ hi⟩,
             ⟨i, rfl⟩⟩ := by
-  rw [scalingAwayMap, HomogeneousLocalization.map_mk]
+  rw [scalingAwayMap, HomogeneousLocalization.mapV428, HomogeneousLocalization.map_mk]
   apply congrArg HomogeneousLocalization.mk
   refine NumDenSameDeg.ext (Submonoid.powers t) ?_ ?_ ?_
   · rfl
@@ -62,7 +63,7 @@ theorem scalingAwayMap_fromZeroRingHom
     (HomogeneousLocalization.mk ⟨0, degreeZeroEquiv W a, 1, one_mem _⟩) =
       HomogeneousLocalization.mk (𝒜 := degree V) (x := Submonoid.powers t)
         ⟨0, degreeZeroEquiv V a, 1, one_mem _⟩
-  rw [scalingAwayMap, HomogeneousLocalization.map_mk]
+  rw [scalingAwayMap, HomogeneousLocalization.mapV428, HomogeneousLocalization.map_mk]
   apply congrArg HomogeneousLocalization.mk
   refine NumDenSameDeg.ext (Submonoid.powers t) ?_ ?_ ?_
   · rfl
@@ -96,7 +97,7 @@ def scalingAwayEquiv (s : CoordinateRing W) (t : CoordinateRing V) (hst : e s = 
       exact e.symm_apply_apply s)
   left_inv x := by
     obtain ⟨p, rfl⟩ := HomogeneousLocalization.mk_surjective x
-    simp only [scalingAwayMap, HomogeneousLocalization.map_mk]
+    simp only [scalingAwayMap, HomogeneousLocalization.mapV428, HomogeneousLocalization.map_mk]
     apply congrArg HomogeneousLocalization.mk
     refine NumDenSameDeg.ext (Submonoid.powers s) ?_ ?_ ?_
     · rfl
@@ -104,7 +105,7 @@ def scalingAwayEquiv (s : CoordinateRing W) (t : CoordinateRing V) (hst : e s = 
     · exact e.symm_apply_apply p.den
   right_inv x := by
     obtain ⟨p, rfl⟩ := HomogeneousLocalization.mk_surjective x
-    simp only [scalingAwayMap, HomogeneousLocalization.map_mk]
+    simp only [scalingAwayMap, HomogeneousLocalization.mapV428, HomogeneousLocalization.map_mk]
     apply congrArg HomogeneousLocalization.mk
     refine NumDenSameDeg.ext (Submonoid.powers t) ?_ ?_ ?_
     · rfl

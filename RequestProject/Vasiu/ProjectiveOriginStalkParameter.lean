@@ -29,13 +29,13 @@ theorem origin_stalk_maximalIdeal (K : Type u) [Field K] :
   let x := origin K
   let hx : x ∈ U := origin_mem_zeroChart K
   let a := (Proj.basicOpenIsoAway (P1Grading K) (Xc 0) (Xc_mem 0) one_pos).commRingCatIsoToRingEquiv
-  let e : Γ(P1Proj K,U) ≃+* Polynomial K := a.symm.trans (chartEquiv 0 1 (by decide))
+  let e : Γ(P1Proj K,U) ≃+* Polynomial K := a.symm.trans (chartEquiv (R := K) 0 1 (by decide))
   let ψ : Γ(P1Proj K,U) →+* K := (Polynomial.evalRingHom 0).comp e.toRingHom
   have hcomp : (CommRingCat.ofHom a.toRingHom) ≫ CommRingCat.ofHom ψ =
       CommRingCat.ofHom (genericParameterChartHom K K 0) := by
     apply CommRingCat.hom_ext
     ext z
-    change Polynomial.eval 0 (chartEquiv 0 1 (by decide) (a.symm (a z))) = _
+    change Polynomial.eval 0 (chartEquiv (R := K) 0 1 (by decide) (a.symm (a z))) = _
     rw [a.symm_apply_apply]
     rfl
   have hm : Spec.map (CommRingCat.ofHom ψ) ≫ hU.fromSpec = genericParameterMap K K 0 := by
@@ -66,7 +66,7 @@ theorem origin_stalk_maximalIdeal (K : Type u) [Field K] :
       Proj.awayToSection (P1Grading K) (Xc 0) (chartVar 0 1) := by
     apply e.injective
     rw [e.apply_symm_apply]
-    change Polynomial.X = chartEquiv 0 1 (by decide) (a.symm (a (chartVar 0 1)))
+    change Polynomial.X = chartEquiv (R := K) 0 1 (by decide) (a.symm (a (chartVar 0 1)))
     rw [a.symm_apply_apply,chartEquiv_chartVar]
   letI := (P1Proj K).presheaf.algebra_section_stalk ⟨x,hx⟩
   letI := hU.isLocalization_stalk ⟨x,hx⟩

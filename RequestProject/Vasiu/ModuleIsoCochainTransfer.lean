@@ -20,7 +20,7 @@ private theorem moduleIso_inv_hom_app {X : Scheme.{u}} {M N : X.Modules}
     Scheme.Modules.Hom.app E.inv U (Scheme.Modules.Hom.app E.hom U s) = s := by
   have h := congrArg (fun f : M ⟶ M => Scheme.Modules.Hom.app f U s) E.hom_inv_id
   simpa only [Scheme.Modules.Hom.comp_app, ModuleCat.comp_apply,
-    Scheme.Modules.Hom.id_app, ModuleCat.id_apply] using h
+    Scheme.Modules.Hom.id_app, ModuleCat.id_apply] using! h
 
 theorem moduleIso_add_lift_difference {X : Scheme.{u}} {M N P : X.Modules}
     (E : M ≅ N) (J : M ⟶ P) (U V : X.Opens)
