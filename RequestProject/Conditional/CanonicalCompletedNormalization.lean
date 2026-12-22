@@ -46,6 +46,7 @@ theorem completedGenericAction_tmul (ρ : Q →* (C ≃ₐ[R] C))
     (q : Q) (r : FractionRing R) (c : C) :
     completedGenericAction ρ q (r ⊗ₜ[R] c) = r ⊗ₜ[R] ρ q c := by
   convert completedAdjacentAction_tmul ρ q r c using 1
+  all_goals rfl
 
 /-- The generic action, regarded as an `R`-algebra action. -/
 noncomputable def completedGenericActionRestrict (ρ : Q →* (C ≃ₐ[R] C)) :
@@ -102,6 +103,7 @@ theorem canonicalNormalizationAction_coe
     ((canonicalNormalizationAction ρ q x : CanonicalCompletedNormalization R C) :
       CompletedGenericAlgebra R C) = completedGenericAction ρ q x := by
   convert AlgEquiv.coe_mapIntegralClosure _ _ using 1
+  all_goals rfl
 
 /-- **Long-run §6 (narrow excellence input):** only standard finiteness,
 normality, and faithfulness facts for the canonical integral closure and its

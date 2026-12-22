@@ -7,6 +7,7 @@ dependencies are imported from their existing Vasiu copies; environment-tweaking
 `attribute [-instance]/[-simp]` lines for declarations absent here are dropped;
 compatibility adjustments target Lean/Mathlib 4.28.0 (see `WeilPairing/Compat.lean`).
 -/
+import RequestProject.Reuse.AffinePointNotationCompat
 import Mathlib.FieldTheory.Galois.Basic
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 import Mathlib.FieldTheory.IntermediateField.Algebraic

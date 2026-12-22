@@ -6,6 +6,7 @@ Upstream lines: 296-935
 Modified 2026-10-08: Split into bounded modules; replace compatibility import with Mathlib 4.28 aliases.
 Copyright/attribution notices: LICENSE, NOTICE, ATTRIBUTION.md in this directory.
 -/
+import RequestProject.Reuse.AffinePointNotationCompat
 import RequestProject.External.FLT.DivisionPolynomialTorsion.TorsionFormula
 
 namespace VasiuFLT.DivisionPolynomialTorsion

@@ -6,6 +6,7 @@ Upstream lines: 1000-1180
 Modified 2026-10-08: Split into bounded modules; replace compatibility import with Mathlib 4.28 aliases.
 Copyright/attribution notices: LICENSE, NOTICE, ATTRIBUTION.md in this directory.
 -/
+import RequestProject.Reuse.AffinePointNotationCompat
 import RequestProject.External.FLT.DivisionPolynomialTorsion.EDSCore
 
 section PortEllSequenceUniversal
@@ -94,7 +95,6 @@ lemma equation_point : pointedCurve.toAffine.Equation (polyToField (C X)) (polyT
     eval_C_X_eval₂_map_C_X, polyToField_polynomial]
 
 open Polynomial Affine in
-
 def Affine.point : curve⟮Univ.Field⟯ :=
   .some (x := polyToField (C X)) (y := polyToField Y)
     ((pointedCurve.toAffine.equation_iff_nonsingular_of_Δ_ne_zero

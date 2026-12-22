@@ -6,6 +6,7 @@ Modified 2026-10-09: selected imports, ordinary namespaces and current
 zero-dimensional localization APIs; all mathematical hypotheses retained.
 See Anthropic/{LICENSE,NOTICE,NOS_DEFECT_STRATIFICATION_SOURCES.json}.
 -/
+import RequestProject.Reuse.AffinePointNotationCompat
 import Mathlib.FieldTheory.KummerPolynomial
 import Mathlib.FieldTheory.IntermediateField.Algebraic
 import Mathlib.RingTheory.Etale.Field
