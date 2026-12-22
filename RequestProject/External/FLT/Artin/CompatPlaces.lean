@@ -338,7 +338,7 @@ namespace Ideal
 variable {R S : Type*} [CommRing R] [CommRing S] [Algebra R S] (p : Ideal R) (P : Ideal S)
 
 /-- v4.33 `Ideal.ramificationIdx'` = v4.28 `Ideal.ramificationIdx (algebraMap R S)`. -/
-noncomputable abbrev ramificationIdx' : ℕ := Ideal.ramificationIdx (algebraMap R S) p P
+noncomputable abbrev ramificationIdx' : ℕ := Ideal.ramificationIdx p P
 
 /-- v4.33 `Ideal.inertiaDeg'` = v4.28 `Ideal.inertiaDeg`. -/
 noncomputable abbrev inertiaDeg' : ℕ := Ideal.inertiaDeg p P

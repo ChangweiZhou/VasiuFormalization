@@ -131,7 +131,7 @@ theorem valuation_sum_eq_one {n : ℕ} (b : Fin n → B)
     refine Valuation.map_sum_lt _ one_ne_zero fun i _ => ?_
     rw [map_mul, ← map_sub]
     have h1 : Valued.v (ce (c i - al i)) =
-        Valued.v (c i - al i) ^ Ideal.ramificationIdx (algebraMap A B) v.asIdeal w.asIdeal :=
+        Valued.v (c i - al i) ^ Ideal.ramificationIdx v.asIdeal w.asIdeal :=
       VasiuICM.CMValuationBaseChange.completionEmbedding_valuation v w hvw hAB F L _
     have h2 : Valued.v (c i - al i) < 1 := by
       rw [← neg_sub, Valuation.map_neg]
@@ -162,10 +162,10 @@ theorem exists_valuation_eq_exp {n : ℕ} (b : Fin n → B)
     (c : Fin n → v.adicCompletion F) (i1 : Fin n) (hc : c i1 ≠ 0) :
     ∃ m : ℤ, Valued.v (∑ i, VasiuICM.CMValuationBaseChange.completionEmbedding v w hvw hAB F L (c i)
         * algebraMap B (w.adicCompletion L) (b i)) =
-      WithZero.exp ((Ideal.ramificationIdx (algebraMap A B) v.asIdeal w.asIdeal : ℤ) * m) := by
+      WithZero.exp ((Ideal.ramificationIdx v.asIdeal w.asIdeal : ℤ) * m) := by
   classical
   set ce := VasiuICM.CMValuationBaseChange.completionEmbedding v w hvw hAB F L with hce
-  set e := Ideal.ramificationIdx (algebraMap A B) v.asIdeal w.asIdeal with hedef
+  set e := Ideal.ramificationIdx v.asIdeal w.asIdeal with hedef
   set S : Finset (Fin n) := Finset.univ.filter (fun i => c i ≠ 0) with hSdef
   have hS : S.Nonempty := ⟨i1, by simp [hSdef, hc]⟩
   obtain ⟨i0, hi0S, hi0max⟩ :=
@@ -267,7 +267,7 @@ linearly independent over `F_v` inside `L_w`, independence being expressed
 through the completion embedding.  This is the classical `e · f ≤ [L_w : F_v]`
 argument. -/
 theorem coefficients_eq_zero_of_sum_eq_zero {n e : ℕ}
-    (he : e = Ideal.ramificationIdx (algebraMap A B) v.asIdeal w.asIdeal)
+    (he : e = Ideal.ramificationIdx v.asIdeal w.asIdeal)
     (b : Fin n → B)
     (hb : ∀ a : Fin n → A, (∑ i, algebraMap A B (a i) * b i) ∈ w.asIdeal → ∀ i, a i ∈ v.asIdeal)
     (pi : B) (hpi : w.intValuation pi = WithZero.exp (-1 : ℤ))

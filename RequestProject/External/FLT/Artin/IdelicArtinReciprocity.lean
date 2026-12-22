@@ -85,7 +85,7 @@ attribute [local instance] Ideal.Quotient.field in
 the ramification index is at least `2`. -/
 theorem two_le_ramificationIdx (v : HeightOneSpectrum (𝓞 E))
     (h : (primeAbove E F v).inertia (F ≃ₐ[E] F) ≠ ⊥) :
-    2 ≤ Ideal.ramificationIdx (algebraMap (𝓞 E) (𝓞 F)) v.asIdeal (primeAbove E F v) := by
+    2 ≤ Ideal.ramificationIdx v.asIdeal (primeAbove E F v) := by
   have hcard := Ideal.card_inertia_eq_ramificationIdxIn (G := F ≃ₐ[E] F) v.asIdeal v.ne_bot
     (primeAbove E F v)
   rw [Ideal.ramificationIdxIn_eq_ramificationIdx v.asIdeal (primeAbove E F v) (F ≃ₐ[E] F)]
@@ -99,7 +99,7 @@ theorem primeAbove_dvd_differentIdeal (v : HeightOneSpectrum (𝓞 E))
     (h : (primeAbove E F v).inertia (F ≃ₐ[E] F) ≠ ⊥) :
     primeAbove E F v ∣ differentIdeal (𝓞 E) (𝓞 F) := by
   have he := two_le_ramificationIdx E F v h
-  have hP : primeAbove E F v ^ Ideal.ramificationIdx (algebraMap (𝓞 E) (𝓞 F)) v.asIdeal
+  have hP : primeAbove E F v ^ Ideal.ramificationIdx v.asIdeal
       (primeAbove E F v) ∣ v.asIdeal.map (algebraMap (𝓞 E) (𝓞 F)) :=
     Ideal.dvd_iff_le.mpr Ideal.le_pow_ramificationIdx
   have := pow_sub_one_dvd_differentIdeal_aux (𝓞 E) E F (primeAbove E F v) (by omega) v.ne_bot hP

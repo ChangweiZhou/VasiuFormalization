@@ -93,15 +93,15 @@ def awayToChart (i : Fin 2) : Away (P1Grading R) (Xc i) →+* Polynomial R :=
 lemma awayToChart_mk (i : Fin 2) (a : MvPolynomial (Fin 2) R) (n : ℕ)
     (hn : Xc i ^ n ∈ Submonoid.powers (Xc (R := R) i)) (z : Away (P1Grading R) (Xc i))
     (hz : z.val = Localization.mk a ⟨Xc i ^ n, hn⟩) :
-    awayToChart i z = dehom i a := by
+    awayToChart (R := R) i z = dehom i a := by
   simp only [awayToChart, RingHom.coe_comp, Function.comp_apply]
   rw [HomogeneousLocalization.algebraMap_apply, hz, Localization.mk_eq_mk',
     IsLocalization.Away.lift, IsLocalization.lift_mk'_spec]
   simp [dehom_Xi]
 
 lemma awayToChart_chartToAway {i j : Fin 2} (hij : i ≠ j) (p : Polynomial R) :
-    awayToChart i (chartToAway i j p) = p := by
-  have : (awayToChart i).comp (chartToAway (R := R) i j) = RingHom.id _ := by
+    awayToChart (R := R) i (chartToAway (R := R) i j p) = p := by
+  have : (awayToChart (R := R) i).comp (chartToAway (R := R) i j) = RingHom.id _ := by
     apply Polynomial.ringHom_ext
     · intro r
       simp only [RingHom.coe_comp, Function.comp_apply, chartToAway,
@@ -123,7 +123,7 @@ lemma univ_fin_two {i j : Fin 2} (hij : i ≠ j) : (Finset.univ : Finset (Fin 2)
 lemma chartToAway_surjective {i j : Fin 2} (hij : i ≠ j) :
     Function.Surjective (chartToAway (R := R) i j) := by
   let S : Subalgebra (P1Grading R 0) (Away (P1Grading R) (Xc i)) :=
-    { carrier := Set.range (chartToAway i j)
+    { carrier := Set.range (chartToAway (R := R) i j)
       mul_mem' := by rintro _ _ ⟨a, rfl⟩ ⟨b, rfl⟩; exact ⟨a * b, map_mul _ _ _⟩
       add_mem' := by rintro _ _ ⟨a, rfl⟩ ⟨b, rfl⟩; exact ⟨a + b, map_add _ _ _⟩
       algebraMap_mem' := by
@@ -168,23 +168,23 @@ def chartEquiv (i j : Fin 2) (hij : i ≠ j) : Away (P1Grading R) (Xc i) ≃+* P
     chartToAway_surjective hij⟩).symm
 
 lemma chartEquiv_symm_apply {i j : Fin 2} (hij : i ≠ j) (p : Polynomial R) :
-    (chartEquiv i j hij).symm p = chartToAway i j p := rfl
+    (chartEquiv (R := R) i j hij).symm p = chartToAway (R := R) i j p := rfl
 
 lemma chartEquiv_apply {i j : Fin 2} (hij : i ≠ j) (z : Away (P1Grading R) (Xc i)) :
-    chartEquiv i j hij z = awayToChart i z := by
+    chartEquiv (R := R) i j hij z = awayToChart (R := R) i z := by
   obtain ⟨p, rfl⟩ := chartToAway_surjective hij z
   rw [← chartEquiv_symm_apply hij, RingEquiv.apply_symm_apply, chartEquiv_symm_apply,
     awayToChart_chartToAway hij]
 
 @[simp] lemma chartEquiv_chartVar {i j : Fin 2} (hij : i ≠ j) :
-    chartEquiv i j hij (chartVar (R := R) i j) = Polynomial.X := by
+    chartEquiv (R := R) i j hij (chartVar (R := R) i j) = Polynomial.X := by
   have : (chartEquiv (R := R) i j hij).symm Polynomial.X = chartVar (R := R) i j := by
     simp [chartEquiv_symm_apply, chartToAway]
   rw [← this, RingEquiv.apply_symm_apply]
 
 @[simp] lemma chartEquiv_cst {i j : Fin 2} (hij : i ≠ j) (r : R) :
-    chartEquiv i j hij (cst (Xc i) r) = Polynomial.C r := by
-  have : (chartEquiv (R := R) i j hij).symm (Polynomial.C r) = cst (Xc i) r := by
+    chartEquiv (R := R) i j hij (cst (Xc (R := R) i) r) = Polynomial.C r := by
+  have : (chartEquiv (R := R) i j hij).symm (Polynomial.C r) = cst (Xc (R := R) i) r := by
     simp [chartEquiv_symm_apply, chartToAway]
   rw [← this, RingEquiv.apply_symm_apply]
 

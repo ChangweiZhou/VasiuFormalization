@@ -70,7 +70,7 @@ theorem sum_ramificationIdx_mul_inertiaDeg [Module.Finite A B]
     (hall : ∀ w : HeightOneSpectrum B,
       Ideal.comap (algebraMap A B) w.asIdeal = v.asIdeal → ∃ i, primes i = w)
     (hAB : Function.Injective (algebraMap A B)) :
-    ∑ i : ι, Ideal.ramificationIdx (algebraMap A B) v.asIdeal (primes i).asIdeal *
+    ∑ i : ι, Ideal.ramificationIdx v.asIdeal (primes i).asIdeal *
         Ideal.inertiaDeg v.asIdeal (primes i).asIdeal = Module.finrank ℚ L := by
   classical
   haveI : v.asIdeal.IsMaximal := v.isPrime.isMaximal v.ne_bot
@@ -146,7 +146,7 @@ theorem localDecompositionMap_bijective [FiniteDimensional ℚ L] [Module.Finite
     exact Submodule.smul_mem _ _ (Submodule.subset_span ⟨j, rfl⟩)
   -- the `e · f` independent elements at each prime above `v`
   set ee : ι → ℕ := fun i =>
-    Ideal.ramificationIdx (algebraMap A B) v.asIdeal (primes i).asIdeal with hee
+    Ideal.ramificationIdx v.asIdeal (primes i).asIdeal with hee
   set ff : ι → ℕ := fun i => Ideal.inertiaDeg v.asIdeal (primes i).asIdeal with hff
   choose bb hbb using fun i =>
     exists_residue_lift v (primes i) (hcomap i) (ff i) rfl

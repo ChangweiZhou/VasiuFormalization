@@ -28,7 +28,7 @@ def rationalPrime (w : HeightOneSpectrum GaussianInt) : HeightOneSpectrum ℤ wh
   ne_bot := Ideal.under_ne_bot ℤ w.ne_bot
 
 def ramificationIndex (w : HeightOneSpectrum GaussianInt) : ℕ :=
-  Ideal.ramificationIdx (algebraMap ℤ GaussianInt) (rationalPrime w).asIdeal w.asIdeal
+  Ideal.ramificationIdx (rationalPrime w).asIdeal w.asIdeal
 
 theorem ramificationIndex_ne_zero (w : HeightOneSpectrum GaussianInt) :
     ramificationIndex w ≠ 0 :=

@@ -1,5 +1,6 @@
 import Mathlib.RingTheory.DedekindDomain.AdicValuation
 import Mathlib.NumberTheory.RamificationInertia.Basic
+import Mathlib.NumberTheory.RamificationInertia.Valuation
 
 /-!
 # Valuation restriction and completion embeddings
@@ -32,7 +33,7 @@ include hvw hAB
 
 theorem count_factors_map (I : Ideal A) :
     (Associates.mk w.asIdeal).count (Associates.mk (Ideal.map (algebraMap A B) I)).factors =
-    Ideal.ramificationIdx (algebraMap A B) v.asIdeal w.asIdeal *
+    Ideal.ramificationIdx v.asIdeal w.asIdeal *
       (Associates.mk v.asIdeal).count (Associates.mk I).factors := by
   classical
   induction I using UniqueFactorizationMonoid.induction_on_prime with
@@ -76,13 +77,13 @@ theorem count_factors_map (I : Ideal A) :
 
 omit [IsDedekindDomain A] in
 theorem ramification_ne_zero :
-    Ideal.ramificationIdx (algebraMap A B) v.asIdeal w.asIdeal ≠ 0 :=
+    Ideal.ramificationIdx v.asIdeal w.asIdeal ≠ 0 :=
   Ideal.IsDedekindDomain.ramificationIdx_ne_zero
     ((Ideal.map_eq_bot_iff_of_injective hAB).not.mpr v.3) w.2
     (by rw [← hvw]; exact Ideal.map_comap_le)
 
 theorem intValuation_restrict (x : A) :
-    v.intValuation x ^ Ideal.ramificationIdx (algebraMap A B) v.asIdeal w.asIdeal =
+    v.intValuation x ^ Ideal.ramificationIdx v.asIdeal w.asIdeal =
       w.intValuation (algebraMap A B x) := by
   classical
   have he := ramification_ne_zero v w hvw hAB
@@ -101,7 +102,7 @@ variable (F L : Type*) [Field F] [Field L] [Algebra A F] [IsFractionRing A F]
   [IsScalarTower A F L] [IsScalarTower A B L]
 
 theorem valuation_restrict (x : F) :
-    v.valuation F x ^ Ideal.ramificationIdx (algebraMap A B) v.asIdeal w.asIdeal =
+    v.valuation F x ^ Ideal.ramificationIdx v.asIdeal w.asIdeal =
       w.valuation L (algebraMap F L x) := by
   obtain ⟨a, b, hb, rfl⟩ := IsFractionRing.div_surjective (A := A) x
   rw [map_div₀, map_div₀, div_pow]
@@ -111,28 +112,12 @@ theorem valuation_restrict (x : F) :
 
 theorem continuous_valued_embedding :
     Continuous (algebraMap (WithVal (v.valuation F)) (WithVal (w.valuation L))) := by
-  refine continuous_of_continuousAt_zero _ ?_
-  rw [ContinuousAt, map_zero, (Valued.hasBasis_nhds_zero _ _).tendsto_iff
-    (Valued.hasBasis_nhds_zero _ _)]
-  intro gamma _
-  let e := Ideal.ramificationIdx (algebraMap A B) v.asIdeal w.asIdeal
-  have he : (0 : ℤ) < e := by
-    exact_mod_cast Nat.pos_of_ne_zero (ramification_ne_zero v w hvw hAB)
-  refine ⟨Units.mk0 (WithZero.exp (WithZero.log (gamma : ℤᵐ⁰) / e))
-    WithZero.exp_ne_zero, trivial, ?_⟩
-  intro x hx
-  change v.valuation F x < WithZero.exp (WithZero.log (gamma : ℤᵐ⁰) / e) at hx
-  change w.valuation L (algebraMap F L x) < (gamma : ℤᵐ⁰)
-  rw [← valuation_restrict v w hvw hAB F L]
-  by_cases hx0 : x = 0
-  · simp [hx0, ramification_ne_zero v w hvw hAB]
-  have hvx : v.valuation F x ≠ 0 := (v.valuation F).ne_zero_iff.mpr hx0
-  rw [← WithZero.log_lt_log hvx WithZero.exp_ne_zero, WithZero.log_exp] at hx
-  rw [← WithZero.log_lt_log (pow_ne_zero _ hvx) gamma.ne_zero,
-    WithZero.log_pow, nsmul_eq_mul]
-  change (e : ℤ) * WithZero.log (v.valuation F x) < _
-  rw [mul_comm]
-  exact Int.mul_lt_of_lt_ediv he hx
+  -- Mathlib v4.31.0 proves this as `uniformContinuous_algebraMap_liesOver`; the hypotheses
+  -- `hvw` and `hAB` give its `LiesOver` and torsion-freeness assumptions.
+  haveI : w.asIdeal.LiesOver v.asIdeal := ⟨hvw.symm⟩
+  haveI : Module.IsTorsionFree A B := Module.isTorsionFree_iff_algebraMap_injective.mpr hAB
+  exact (HeightOneSpectrum.uniformContinuous_algebraMap_liesOver (A := A) (B := B) (K := F)
+    (L := L) (v := v) (w := w)).continuous
 
 def completionEmbedding : v.adicCompletion F →+* w.adicCompletion L :=
   UniformSpace.Completion.mapRingHom
@@ -152,15 +137,17 @@ theorem completionEmbedding_continuous :
 open WithZeroTopology in
 theorem completionEmbedding_valuation (x : v.adicCompletion F) :
     Valued.v (completionEmbedding v w hvw hAB F L x) =
-      Valued.v x ^ Ideal.ramificationIdx (algebraMap A B) v.asIdeal w.asIdeal := by
+      Valued.v x ^ Ideal.ramificationIdx v.asIdeal w.asIdeal := by
   refine UniformSpace.Completion.induction_on x
-    (isClosed_eq (Valued.continuous_valuation.comp
+    (isClosed_eq ((Valued.continuous_valuation_of_surjective
+        (HeightOneSpectrum.valuedAdicCompletion_surjective (K := L) w)).comp
       (completionEmbedding_continuous v w hvw hAB F L))
-      (Valued.continuous_valuation.pow _)) ?_
+      ((Valued.continuous_valuation_of_surjective
+        (HeightOneSpectrum.valuedAdicCompletion_surjective (K := F) v)).pow _)) ?_
   intro a
   rw [completionEmbedding_coe, Valued.valuedCompletion_apply,
     Valued.valuedCompletion_apply]
-  exact (valuation_restrict v w hvw hAB F L a).symm
+  exact (valuation_restrict v w hvw hAB F L a.ofVal).symm
 
 theorem completionEmbedding_integral_iff (x : v.adicCompletion F) :
     completionEmbedding v w hvw hAB F L x ∈ w.adicCompletionIntegers L ↔
