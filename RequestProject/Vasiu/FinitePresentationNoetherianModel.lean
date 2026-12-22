@@ -27,7 +27,8 @@ theorem exists_finitePresentation_noetherian_polynomial_model :
   have hmap : I0.map (MvPolynomial.map (algebraMap R0 R)) = I := by
     exact (polynomial_relation_span_map R0 p p0 hp0).trans hp
   have hfp : Algebra.FinitePresentation R0 (MvPolynomial (Fin n) R0 ⧸ I0) :=
-    Algebra.FinitePresentation.of_finiteType.mp inferInstance
+    (Algebra.FinitePresentation.of_finiteType (R := R0) (A := MvPolynomial (Fin n) R0 ⧸ I0)).mp
+      inferInstance
   have e' : (MvPolynomial (Fin n) R ⧸ I0.map (MvPolynomial.map (algebraMap R0 R))) ≃ₐ[R] B := by
     rw [hmap]
     exact e

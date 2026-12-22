@@ -73,7 +73,7 @@ def presentationOverOfRestrict (P : SheafOfModules.Presentation.{u} (M.restrict 
   let α : M.over U ≅ e.inverse.obj (M.restrict U.ι) :=
     e.unitIso.app (M.over U) ≪≫ e.inverse.mapIso ((overFunctorEquiv U).app M)
   exact SheafOfModules.Presentation.of_isIso.{u, u, u} α.inv
-    (P.map e.inverse (U.sheafOfModulesEquivOverInverseUnit X.ringCatSheaf))
+    (P.map e.inverse (U.sheafOfModulesEquivOverInverseUnit X.ringCatSheaf).symm)
 
 instance (P : SheafOfModules.Presentation.{u} (M.restrict U.ι)) [P.IsFinite] :
     (presentationOverOfRestrict M U P).IsFinite := by
