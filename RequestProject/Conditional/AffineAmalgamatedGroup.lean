@@ -18,7 +18,7 @@ amalgamation/effectivity machinery above it requires no domain hypothesis.
 
 namespace VasiuICM
 
-universe uR uI uA uO uG
+universe uR uI uA uO uG uGD
 
 /-- A finite diagram of commutative `R`-algebras with actual restriction maps,
 pairwise overlap symmetries, and a triple-overlap cocycle.  This is the
@@ -250,7 +250,8 @@ family at the chart `i`.  They are therefore not free-floating maps. -/
 structure AffineGroupDescentEffectivity (D : FiniteAffineAmalgamDiagram)
     (L : LocalAffineGroupDescentData.{uG} D) where
   /-- The descended object: one actual finite-type affine group over `D.R`. -/
-  DescendedAffineGroup : AffineGroupHopf.{_, uG} D.R
+  -- Lean 4.31: named universe, independent of the local groups' (`Hom` is heterogeneous).
+  DescendedAffineGroup : AffineGroupHopf.{_, uGD} D.R
   /-- Its coordinate algebra **is** the compatible-family equalizer of the
   diagram, as a `D.R`-algebra. -/
   coordinateEquiv : D.Equalizer ≃ₐ[D.R] DescendedAffineGroup.Coord

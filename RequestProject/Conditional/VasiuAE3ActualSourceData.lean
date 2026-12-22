@@ -16,7 +16,7 @@ it applies.
 
 namespace VasiuICM
 
-universe u
+universe u uS0 uS1 uS2 uS3 uS4 uS5 uS6 uS7 uNI uGA uNR1 uNR2 uB1 uB2 uB3 uB4 uB5 uB6 uB7 uCP uCQ uE1 uE2 uE3 uE4 uE5 uE6 uE7 uE8 uE9 uE10 uE11 uE12 uE13 uE14 uE15 uE16 uE17 uE18 uE19 uE20
 
 /-- **Corrected AE.3 source package (base and represented objects).**  This is
 the noetherian local integral base, its reduced strict-henselian extension, the
@@ -874,12 +874,13 @@ source-indexed SGA 3 thickening theorem. -/
 structure AE3CaseSemisimpleAUTssEvidence
     {D : VasiuAE3ActualSourceData} {i j : D.Index}
     (O : AE3ActualPairwiseOverlap D i j) where
-  autssSource : AE3AUTssSpecialFibreData
-  centralIsogenySource : autssSource.OddPrimeStandardSl2Source
+  -- Lean 4.31: field universes are named, no longer inferred.
+  autssSource : AE3AUTssSpecialFibreData.{uS1, uS2, uS3, uS4, uS5, uS6, uS7}
+  centralIsogenySource : AE3AUTssSpecialFibreData.OddPrimeStandardSl2Source.{uS0} autssSource
   centralIsogenyTheorem :
     autssSource.OddPrimeStandardSl2CentralIsogenyTheorem centralIsogenySource
   torusTransferTheorem : autssSource.MaximalTorusTransferTheorem
-  genericAction : autssSource.AUTssTorusGenericAction
+  genericAction : AE3AUTssSpecialFibreData.AUTssTorusGenericAction.{uGA} autssSource
   torusRecoveryAdapter : autssSource.TorusRecoveryConeAdapter genericAction
   chosenTorus₁ : autssSource.MaximalTorus₁
   chosenTorus₁_maximal : autssSource.isMaximal₁ chosenTorus₁
@@ -887,10 +888,11 @@ structure AE3CaseSemisimpleAUTssEvidence
   subgroup₁ : ReducedClosedSubgroup
   subgroup₂ : ReducedClosedSubgroup
   normalizedRootAdapter : ∀ T₂,
-    autssSource.NormalizedRootBigCellAdapter chosenTorus₁ T₂
+    AE3AUTssSpecialFibreData.NormalizedRootBigCellAdapter.{uNR1, uNR2} autssSource
+      chosenTorus₁ T₂
   bigCellTheorem : ∀ T₂,
-    autssSource.GeometricSpecialFibreBigCellTheorem chosenTorus₁ T₂
-      (normalizedRootAdapter T₂)
+    AE3AUTssSpecialFibreData.GeometricSpecialFibreBigCellTheorem.{uB1, uB2, uB3, uB4, uB5, uB6,
+      uB7} autssSource chosenTorus₁ T₂ (normalizedRootAdapter T₂)
   fibrewiseTheorem : ∀ T₂,
     autssSource.ReducedClosedSubgroupFibrewiseInput chosenTorus₁ T₂
       (normalizedRootAdapter T₂) (bigCellTheorem T₂)
@@ -907,7 +909,7 @@ structure AE3CaseSemisimpleAUTssEvidence
   projectorCorrectionData :
     AE3ProjectorCorrectionData (R := D.R) (M := D.M)
   nilpotentInductionData :
-    FiniteNilpotentTorusLieInductionActualData projectorCorrectionData
+    FiniteNilpotentTorusLieInductionActualData.{_, _, uNI} projectorCorrectionData
   torusLieIdentify :
     O.leftTorusLie = O.rightTorusLie ↔
       projectorCorrectionData.TorusLie₁ = projectorCorrectionData.TorusLie₂
@@ -928,9 +930,10 @@ propositions. -/
 inductive AE3ActualTypedCaseEvidence
     {D : VasiuAE3ActualSourceData} {i j : D.Index}
     (O : AE3ActualPairwiseOverlap D i j) where
-  | pLieRecoverable (E : AE3CasePLieRecoverableEvidence O)
-  | equalCharacteristicZero (E : AE3CaseEqualCharacteristicZeroEvidence O)
-  | semisimpleAUTss (E : AE3CaseSemisimpleAUTssEvidence O)
+  -- Lean 4.31: constructor universes are named, no longer inferred.
+  | pLieRecoverable (E : AE3CasePLieRecoverableEvidence.{uCP} O)
+  | equalCharacteristicZero (E : AE3CaseEqualCharacteristicZeroEvidence.{uCQ} O)
+  | semisimpleAUTss (E : AE3CaseSemisimpleAUTssEvidence.{uE1, uE2, uE3, uE4, uE5, uE6, uE7, uE8, uE9, uE10, uE11, uE12, uE13, uE14, uE15, uE16, uE17, uE18, uE19, uE20} O)
 
 /-- **Actual full overlap equality from the corrected AE.3 cases.**  In the
 semisimple branch it explicitly consumes reduced equality, nilpotent torus-Lie
