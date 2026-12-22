@@ -13,7 +13,7 @@ theorem wittFrobenius_module_flat :
   letI := wittFrobeniusModule d p k
   letI : Module.Free (S) (S) :=
     (wittFrobenius_finiteFree d p k).1
-  infer_instance
+  exact Module.Flat.of_free
 
 theorem wittFrobenius_ringHom_flat :
     (wittPowerSeriesFrobenius d p k).Flat := by

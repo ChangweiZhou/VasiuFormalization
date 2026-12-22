@@ -14,7 +14,7 @@ abbrev OptionHomogeneousChartAway (ι R : Type u) [CommRing R] :=
   Away (MvPolynomial.homogeneousSubmodule (Option ι) R) (MvPolynomial.X (none : Option ι))
 
 def optionChartPolynomialToAway : MvPolynomial ι R →+* OptionHomogeneousChartAway ι R :=
-  MvPolynomial.eval₂Hom (generalHomogeneousCoordinateAwayConstants (none : Option ι))
+  MvPolynomial.eval₂Hom (generalHomogeneousCoordinateAwayConstants (R := R) (none : Option ι))
     (fun i => generalHomogeneousCoordinateAwayRatio none (some i))
 
 def optionChartAwayToPolynomial : OptionHomogeneousChartAway ι R →+* MvPolynomial ι R :=
@@ -24,7 +24,7 @@ def optionChartAwayToPolynomial : OptionHomogeneousChartAway ι R →+* MvPolyno
 theorem optionChartAwayToPolynomial_mk
     (n : ℕ) (p : MvPolynomial (Option ι) R)
     (hp : p ∈ MvPolynomial.homogeneousSubmodule (Option ι) R (n • (1 : ℕ))) :
-    optionChartAwayToPolynomial (Away.mk _ (MvPolynomial.isHomogeneous_X R none) n p hp) =
+    optionChartAwayToPolynomial (ι := ι) (R := R) (Away.mk _ (MvPolynomial.isHomogeneous_X R none) n p hp) =
       MvPolynomial.eval₂Hom MvPolynomial.C (fun i : Option ι => i.elim 1 MvPolynomial.X) p := by
   simpa only [optionChartAwayToPolynomial,Option.elim_none,one_pow,one_mul] using!
     generalHomogeneousCoordinateAwayEvaluation_mk_spec
@@ -32,9 +32,9 @@ theorem optionChartAwayToPolynomial_mk
       (fun i : Option ι => i.elim 1 MvPolynomial.X) none isUnit_one n p hp
 
 @[simp] theorem optionChartAwayToPolynomial_constant (r : R) :
-    optionChartAwayToPolynomial
-      (generalHomogeneousCoordinateAwayConstants (none : Option ι) r) = MvPolynomial.C r := by
-  have hC : generalHomogeneousCoordinateAwayConstants (none : Option ι) r =
+    optionChartAwayToPolynomial (ι := ι) (R := R)
+      (generalHomogeneousCoordinateAwayConstants (R := R) (none : Option ι) r) = MvPolynomial.C r := by
+  have hC : generalHomogeneousCoordinateAwayConstants (R := R) (none : Option ι) r =
       Away.mk (MvPolynomial.homogeneousSubmodule (Option ι) R)
         (MvPolynomial.isHomogeneous_X R none) 0 (MvPolynomial.C r)
         (by simpa using! MvPolynomial.isHomogeneous_C (σ := Option ι) r) := by
@@ -47,23 +47,23 @@ theorem optionChartAwayToPolynomial_mk
   exact MvPolynomial.eval₂Hom_C _ _ _
 
 @[simp] theorem optionChartAwayToPolynomial_ratio (i : Option ι) :
-    optionChartAwayToPolynomial (generalHomogeneousCoordinateAwayRatio (R := R) none i) =
+    optionChartAwayToPolynomial (ι := ι) (R := R) (generalHomogeneousCoordinateAwayRatio (R := R) none i) =
       i.elim 1 MvPolynomial.X := by
   rw [generalHomogeneousCoordinateAwayRatio,optionChartAwayToPolynomial_mk]
   exact MvPolynomial.eval₂Hom_X' _ _ _
 
 @[simp] theorem optionChartPolynomialToAway_C (r : R) :
-    optionChartPolynomialToAway (MvPolynomial.C r : MvPolynomial ι R) =
-      generalHomogeneousCoordinateAwayConstants (none : Option ι) r :=
+    optionChartPolynomialToAway (ι := ι) (R := R) (MvPolynomial.C r : MvPolynomial ι R) =
+      generalHomogeneousCoordinateAwayConstants (R := R) (none : Option ι) r :=
   MvPolynomial.eval₂Hom_C _ _ _
 
 @[simp] theorem optionChartPolynomialToAway_X (i : ι) :
-    optionChartPolynomialToAway (MvPolynomial.X i : MvPolynomial ι R) =
+    optionChartPolynomialToAway (ι := ι) (R := R) (MvPolynomial.X i : MvPolynomial ι R) =
       generalHomogeneousCoordinateAwayRatio none (some i) :=
   MvPolynomial.eval₂Hom_X' _ _ _
 
 theorem optionChartAwayToPolynomial_leftInverse :
-    Function.LeftInverse (optionChartAwayToPolynomial (ι := ι) (R := R)) optionChartPolynomialToAway := by
+    Function.LeftInverse (optionChartAwayToPolynomial (ι := ι) (R := R)) (optionChartPolynomialToAway (ι := ι) (R := R)) := by
   have h : optionChartAwayToPolynomial.comp optionChartPolynomialToAway =
       RingHom.id (MvPolynomial ι R) := by
     ext <;> simp
@@ -71,17 +71,17 @@ theorem optionChartAwayToPolynomial_leftInverse :
   exact DFunLike.congr_fun h p
 
 theorem optionChartAwayToPolynomial_rightInverse :
-    Function.RightInverse (optionChartAwayToPolynomial (ι := ι) (R := R)) optionChartPolynomialToAway := by
+    Function.RightInverse (optionChartAwayToPolynomial (ι := ι) (R := R)) (optionChartPolynomialToAway (ι := ι) (R := R)) := by
   intro z
   obtain ⟨n,p,hp,rfl⟩ := Away.mk_surjective
     (MvPolynomial.homogeneousSubmodule (Option ι) R) (MvPolynomial.isHomogeneous_X R none) z
   rw [optionChartAwayToPolynomial_mk,MvPolynomial.map_eval₂Hom]
   have hc : optionChartPolynomialToAway.comp (MvPolynomial.C : R →+* MvPolynomial ι R) =
-      generalHomogeneousCoordinateAwayConstants (none : Option ι) := by
+      generalHomogeneousCoordinateAwayConstants (R := R) (none : Option ι) := by
     apply RingHom.ext
     intro r
     exact optionChartPolynomialToAway_C r
-  have ha : (fun i : Option ι => optionChartPolynomialToAway (R := R)
+  have ha : (fun i : Option ι => optionChartPolynomialToAway (ι := ι) (R := R)
       (i.elim 1 MvPolynomial.X)) = generalHomogeneousCoordinateAwayRatio none := by
     funext i
     cases i with
@@ -92,14 +92,14 @@ theorem optionChartAwayToPolynomial_rightInverse :
     (by simpa only [smul_eq_mul,mul_one] using! hp) none
 
 def optionHomogeneousChartPolynomialEquiv : OptionHomogeneousChartAway ι R ≃+* MvPolynomial ι R :=
-  { optionChartAwayToPolynomial with
-    invFun := optionChartPolynomialToAway
+  { optionChartAwayToPolynomial (ι := ι) (R := R) with
+    invFun := optionChartPolynomialToAway (ι := ι) (R := R)
     left_inv := optionChartAwayToPolynomial_rightInverse
     right_inv := optionChartAwayToPolynomial_leftInverse }
 
 theorem optionHomogeneousChartPolynomialEquiv_constants :
     (optionHomogeneousChartPolynomialEquiv (ι := ι) (R := R)).toRingHom.comp
-      (generalHomogeneousCoordinateAwayConstants none) = MvPolynomial.C := by
+      (generalHomogeneousCoordinateAwayConstants (R := R) none) = MvPolynomial.C := by
   apply RingHom.ext
   intro r
   exact optionChartAwayToPolynomial_constant r

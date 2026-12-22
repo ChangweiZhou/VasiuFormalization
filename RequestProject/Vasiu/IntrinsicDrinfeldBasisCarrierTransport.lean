@@ -34,7 +34,7 @@ theorem isDrinfeldBasisOver_carrierMap_iff
   · intro hb
     have hc := congrArg
       (fun I => I.comap (carrierMap G.hom H.hom e he t)) hb
-    dsimp only at hc
+    try dsimp only at hc
     rwa [basisDivisorOver_comap_carrierMap G H e he F hF t,
       G.torsionIdealOver_comap_carrierMap H e he hpoint n hn t] at hc
   · intro hb

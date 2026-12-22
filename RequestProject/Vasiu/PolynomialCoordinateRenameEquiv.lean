@@ -45,8 +45,8 @@ theorem polynomialCoordinateRenameEquiv_ratio (e : σ ≃ τ) (j k : σ) :
     simp only [map_pow,MvPolynomial.rename_X]
 
 theorem polynomialCoordinateRenameEquiv_constants (e : σ ≃ τ) (j : σ) (r : R) :
-    polynomialCoordinateRenameEquiv R e j (polynomialCoordinateAwayConstants j r) =
-      polynomialCoordinateAwayConstants (e j) r := by
+    polynomialCoordinateRenameEquiv R e j (polynomialCoordinateAwayConstants (R := R) j r) =
+      polynomialCoordinateAwayConstants (R := R) (e j) r := by
   unfold polynomialCoordinateRenameEquiv polynomialCoordinateAwayConstants fromZeroRingHom
   dsimp only [RingHom.comp_apply,RingHom.coe_mk,MonoidHom.coe_mk,OneHom.coe_mk]
   rw [homogeneousLocalizationGradedEquiv_mk]

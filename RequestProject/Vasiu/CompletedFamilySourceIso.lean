@@ -52,7 +52,7 @@ theorem completedFamilySourceIso_powerRestriction_sections
         ((coefficientCompletedFamilyPowerRestriction a q n).appTop.hom s) := by
   have h := congrArg (fun f => f.appTop)
     (completedFamilySourceIso_powerRestriction p q e he a n)
-  dsimp only at h
+  try dsimp only at h
   rw [Scheme.Hom.comp_appTop,Scheme.Hom.comp_appTop] at h
   exact ConcreteCategory.congr_hom h s
 end VasiuICM

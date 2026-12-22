@@ -31,7 +31,7 @@ theorem coefficientPowerFamily_original_scalar {X : Scheme.{u}}
   rw [hpTop]
   have hp := congrArg (fun f => f.appTop)
     (pullback.condition (f := p) (g := idealPowerCoefficientStructure a n))
-  dsimp only at hp
+  try dsimp only at hp
   rw [Scheme.Hom.comp_appTop,Scheme.Hom.comp_appTop] at hp
   have hs := (ConcreteCategory.congr_hom (Scheme.ΓSpecIso_inv_naturality
     (CommRingCat.ofHom (Ideal.Quotient.mk (a^(n+1))))) c).symm

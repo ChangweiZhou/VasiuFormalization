@@ -70,7 +70,7 @@ theorem secEquiv₀₁_res₀ (s : Γ(P1Proj R, U₀ R)) :
     secEquiv₀₁ R (resO inf_le_left s) = Polynomial.toLaurent (secEquiv₀ R s) := by
   obtain ⟨a, rfl⟩ := (secAway (Xc 0) (Xc_mem (R := R) 0) one_pos).symm.surjective s
   simp only [secEquiv₀₁, secEquiv₀, RingEquiv.trans_apply, RingEquiv.apply_symm_apply]
-  change overlapEquiv ((secAway _ _ _) (resO _ (resO _ ((secAway _ _ _).symm a)))) = _
+  change overlapEquiv (R := R) ((secAway (R := R) _ _ _) (resO _ (resO _ ((secAway (R := R) _ _ _).symm a)))) = _
   rw [resO_resO, secAway_symm_apply,
     awayToSection_res (Xc_mem 1) rfl a, ← secAway_symm_apply _ Xprod_mem (by norm_num),
     RingEquiv.apply_symm_apply, overlapEquiv_resLeft]
@@ -81,7 +81,7 @@ theorem secEquiv₀₁_res₁ (t : Γ(P1Proj R, U₁ R)) :
       LaurentPolynomial.invert (Polynomial.toLaurent (secEquiv₁ R t)) := by
   obtain ⟨a, rfl⟩ := (secAway (Xc 1) (Xc_mem (R := R) 1) one_pos).symm.surjective t
   simp only [secEquiv₀₁, secEquiv₁, RingEquiv.trans_apply, RingEquiv.apply_symm_apply]
-  change overlapEquiv ((secAway _ _ _) (resO _ (resO _ ((secAway _ _ _).symm a)))) = _
+  change overlapEquiv (R := R) ((secAway (R := R) _ _ _) (resO _ (resO _ ((secAway (R := R) _ _ _).symm a)))) = _
   rw [resO_resO, secAway_symm_apply,
     awayToSection_res (Xc_mem 0) (mul_comm _ _) a, ← secAway_symm_apply _ Xprod_mem (by norm_num),
     RingEquiv.apply_symm_apply, overlapEquiv_resRight]

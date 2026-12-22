@@ -69,7 +69,7 @@ theorem localCompletionPointFamilyPowerZeroRestriction_section
     (coefficientCompletedFamilyPowerRestriction (IsLocalRing.maximalIdeal B) p 0).appTop.hom s := by
   have h := congrArg (fun f => f.appTop)
     (localCompletionPointFamilyPowerZeroRestriction_completion B p)
-  dsimp only at h
+  try dsimp only at h
   rw [Scheme.Hom.comp_appTop] at h
   exact ConcreteCategory.congr_hom h s
 

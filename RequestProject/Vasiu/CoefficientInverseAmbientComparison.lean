@@ -49,7 +49,7 @@ theorem finite_type_one_inverse_equation_descends
   have hc := congrArg (fun k => k.comp
     (Algebra.TensorProduct.includeRight :
       (MvPolynomial (Fin n) R ⧸ I) →ₐ[R] A ⊗[R] (MvPolynomial (Fin n) R ⧸ I))) heq
-  dsimp only at hc
+  try dsimp only at hc
   rw [AlgHom.comp_assoc] at hc
   exact finite_type_map_equality_coefficients_descend n I A hA
     (((h.comp f).restrictScalars R).comp Algebra.TensorProduct.includeRight)

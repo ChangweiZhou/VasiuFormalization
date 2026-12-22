@@ -53,7 +53,7 @@ theorem IsDrinfeldBasisOver.test_natural
   apply (G.isDrinfeldBasisOver_iff n t' _ _).mpr
   have hh := congrArg (fun I => I.comap (mapOnProdOver G.hom ψ hψ))
     ((G.isDrinfeldBasisOver_iff n t P Q).mp hb)
-  dsimp only at hh
+  try dsimp only at hh
   rwa [G.basisDivisorOver_test_comap t t' ψ hψ,
     G.torsionIdealOver_test_comap t t' ψ hψ] at hh
 

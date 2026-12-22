@@ -51,7 +51,7 @@ theorem chartPolynomialScalar_C
     chartPolynomialScalar K g i j hij (Polynomial.C k) =
       structuralSectionMap K sX (g ⁻¹ᵁ Proj.basicOpen (P1Grading K) (Xc i)) k := by
   let U := Proj.basicOpen (P1Grading K) (Xc i)
-  have he : (chartEquiv (R := K) i j hij).symm (Polynomial.C k) = cst (Xc i) k := by
+  have he : (chartEquiv (R := K) i j hij).symm (Polynomial.C k) = cst (R := K) (Xc i) k := by
     apply (chartEquiv (R := K) i j hij).injective
     rw [RingEquiv.apply_symm_apply, chartEquiv_cst]
   have hcomp : (p1Struct K).appLE ⊤ U (by simp) ≫ g.app U =

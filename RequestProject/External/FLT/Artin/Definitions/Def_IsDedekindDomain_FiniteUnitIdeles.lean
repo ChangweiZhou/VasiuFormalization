@@ -22,8 +22,8 @@ def unitIdeles : Subgroup (FiniteAdeleRing R K)ˣ where
               fun v => by rw [inv_one, Units.val_one]; exact one_mem _⟩
   mul_mem' := by
     rintro x y ⟨hx1, hx2⟩ ⟨hy1, hy2⟩
-    exact ⟨fun v => by rw [Units.val_mul]; exact mul_mem (hx1 v) (hy1 v),
-           fun v => by rw [mul_inv, Units.val_mul]; exact mul_mem (hx2 v) (hy2 v)⟩
+    exact ⟨fun v => by rw [Units.val_mul]; exact (v.adicCompletionIntegers K).mul_mem (hx1 v) (hy1 v),
+           fun v => by rw [mul_inv, Units.val_mul]; exact (v.adicCompletionIntegers K).mul_mem (hx2 v) (hy2 v)⟩
   inv_mem' := by
     rintro x ⟨hx1, hx2⟩
     exact ⟨hx2, fun v => by rw [inv_inv]; exact hx1 v⟩

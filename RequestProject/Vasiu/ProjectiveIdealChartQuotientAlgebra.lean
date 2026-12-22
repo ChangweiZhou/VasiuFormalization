@@ -32,7 +32,7 @@ theorem exists_projectiveIdealChart_quotient_sections_algEquiv
     { E with
       commutes' := by
         intro r
-        change E (Ideal.Quotient.mk _ (generalHomogeneousCoordinateAwayConstants i r)) = _
+        change E (Ideal.Quotient.mk _ (generalHomogeneousCoordinateAwayConstants (R := R) i r)) = _
         rw [hE]
         exact projectiveIdealChartSectionMap_constant_structure σ R I i r }
   exact ⟨Ealg,hE⟩

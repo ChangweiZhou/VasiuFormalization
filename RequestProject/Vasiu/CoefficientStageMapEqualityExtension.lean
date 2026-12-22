@@ -44,7 +44,7 @@ theorem coefficientStageScalarMapExtension_eq_of_smaller_stage
     intro a b
     rfl
   have hp := congrArg (fun k => (coefficientStageMap (B := B) hDE).comp k) heq
-  dsimp only at hp
+  try dsimp only at hp
   simpa only [← AlgHom.comp_assoc,hc] using! hp
 
 /-- Finite-type source generators suffice to descend equality of two actual
@@ -63,7 +63,7 @@ theorem finite_type_scalar_map_generator_equality_descends
         ((g.restrictScalars R).comp Algebra.TensorProduct.includeRight) := by
   have hc := congrArg (fun k => k.comp (Algebra.TensorProduct.includeRight :
     (MvPolynomial (Fin n) R ⧸ I) →ₐ[R] A ⊗[R] (MvPolynomial (Fin n) R ⧸ I))) heq
-  dsimp only at hc
+  try dsimp only at hc
   simp only [AlgHom.comp_assoc] at hc
   exact finite_type_map_equality_coefficients_descend n I A hA
     ((f.restrictScalars R).comp Algebra.TensorProduct.includeRight)

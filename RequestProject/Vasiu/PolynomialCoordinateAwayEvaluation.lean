@@ -91,7 +91,7 @@ theorem polynomialCoordinateAwayEvaluation_ratio_of_one
 theorem polynomialCoordinateAwayEvaluation_constant
     {R : Type u} {C : Type v} [CommRing R] [CommRing C]
     (ρ : R →+* C) (a : σ → C) (j : σ) (ha : IsUnit (a j)) (r : R) :
-    polynomialCoordinateAwayEvaluation ρ a j ha (polynomialCoordinateAwayConstants j r) = ρ r := by
+    polynomialCoordinateAwayEvaluation ρ a j ha (polynomialCoordinateAwayConstants (R := R) j r) = ρ r := by
   have hC : polynomialCoordinateAwayConstants (R := R) j r =
       Away.mk (MvPolynomial.homogeneousSubmodule σ R)
         (MvPolynomial.isHomogeneous_X R j) 0 (MvPolynomial.C r)
