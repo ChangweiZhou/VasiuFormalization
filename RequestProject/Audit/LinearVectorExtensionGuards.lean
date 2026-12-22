@@ -158,7 +158,7 @@ private partial def linVecGuardClosure (env : Environment) :
       | some ci =>
         let deps :=
           ci.type.getUsedConstants ++
-            (match ci.value? with
+            (match (ci.value? (allowOpaque := true)) with
               | some v => v.getUsedConstants
               | none => #[])
         let keep := deps.filter fun m =>
@@ -176,7 +176,7 @@ run_cmd do
     let some ci := env.find? n
       | throwError "Linear ExtVec guard: the declaration {n} has disappeared"
     let printed := toString ci.type ++
-      (match ci.value? with | some v => toString v | none => "")
+      (match (ci.value? (allowOpaque := true)) with | some v => toString v | none => "")
     if (printed.splitOn "LinearVectorGroupHom").length ≤ 1 then
       throwError "Linear ExtVec guard: {n} no longer mentions the linear morphisms of \
         vector groups — the group-only category is creeping back in"

@@ -3,6 +3,12 @@ import RequestProject.Reuse.WittLinearQuotientLocalIdeal
 import RequestProject.Reuse.WittLinearQuotientPrimeRegular
 import Mathlib.RingTheory.PowerSeries.Ideal
 
+-- Mathlib v4.31: instance search for these iterated tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these iterated tensor products is slower.
+set_option maxHeartbeats 1000000
+
 noncomputable section
 namespace VasiuICM
 variable (p : ℕ) [Fact p.Prime] (k : Type*) [Field k] [CharP k p] [PerfectRing k p]

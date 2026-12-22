@@ -75,7 +75,7 @@ run_cmd liftTermElabM do
   let some rootVal :=
       (env.find?
         `VasiuICM.H0PrimeRootBigCell.Certificate.rootMapIntoH0Prime).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused H0Prime/equalizer regression: root factor map became opaque"
   let rootUsed := constsOf rootVal
   unless rootUsed.contains ``Ideal.Quotient.liftₐ &&
@@ -87,7 +87,7 @@ run_cmd liftTermElabM do
   let some torusVal :=
       (env.find?
         `VasiuICM.H0PrimeRootBigCell.Certificate.torusMapIntoH0Prime).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused H0Prime/equalizer regression: torus factor map became opaque"
   let torusUsed := constsOf torusVal
   unless torusUsed.contains ``Ideal.Quotient.liftₐ &&
@@ -98,7 +98,7 @@ run_cmd liftTermElabM do
 
   let some bigCellVal :=
       (env.find? `VasiuICM.H0PrimeRootBigCell.factoredBigCellMap).bind
-        ConstantInfo.value?
+        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused H0Prime/equalizer regression: big-cell factor map became opaque"
   unless (constsOf bigCellVal).contains ``Ideal.Quotient.liftₐ do
     throwError "focused H0Prime/equalizer regression: the big-cell map must factor through \
@@ -120,7 +120,7 @@ run_cmd liftTermElabM do
   let some awayVal :=
       (env.find?
         `VasiuICM.H0PrimeRootBigCell.RootBigCellPrincipalCover.smooth_away).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused H0Prime/equalizer regression: chart smoothness became opaque"
   let awayUsed := constsOf awayVal
   unless awayUsed.contains ``Localization.awayMapₐ &&
@@ -140,7 +140,7 @@ run_cmd liftTermElabM do
   let some coverSmoothVal :=
       (env.find?
         `VasiuICM.H0PrimeRootBigCell.PrincipalSmoothCover.smooth).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused H0Prime/equalizer regression: smooth-locus proof became opaque"
   let coverUsed := constsOf coverSmoothVal
   unless coverUsed.contains ``Algebra.smoothLocus_eq_univ_iff &&
@@ -162,7 +162,7 @@ run_cmd liftTermElabM do
       `VasiuICM.AE3RepresentedPiClosure.H0PrimeSmooth do
     throwError "focused H0Prime/equalizer regression: root cover no longer proves the actual \
       H0Prime smoothness proposition"
-  let some smoothVal := smoothInfo.value?
+  let some smoothVal := (smoothInfo.value? (allowOpaque := true))
     | throwError "focused H0Prime/equalizer regression: H0Prime smoothness became opaque"
   unless (constsOf smoothVal).contains
       `VasiuICM.H0PrimeRootBigCell.PrincipalSmoothCover.smooth do
@@ -176,7 +176,7 @@ run_cmd liftTermElabM do
       `VasiuICM.AE3RepresentedPiClosure.H0PrimeFlat do
     throwError "focused H0Prime/equalizer regression: certificate no longer returns the \
       exact represented H0PrimeFlat proposition"
-  let some flatVal := flatInfo.value?
+  let some flatVal := (flatInfo.value? (allowOpaque := true))
     | throwError "focused H0Prime/equalizer regression: H0Prime flatness became opaque"
   unless (constsOf flatVal).contains
       `VasiuICM.AE3RepresentedPiClosure.H0PrimeFlat_of_groupSmooth do
@@ -190,7 +190,7 @@ run_cmd liftTermElabM do
   let some globalVal :=
       (env.find?
         `VasiuICM.H0PrimeRootBigCell.representedGlobalHasHopfClosure).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused H0Prime/equalizer regression: global Hopf closure became opaque"
   let globalUsed := constsOf globalVal
   unless globalUsed.contains
@@ -205,7 +205,7 @@ run_cmd liftTermElabM do
   let some componentVal :=
       (env.find?
         `VasiuICM.H0PrimeRootBigCell.representedComponentHasHopfClosure).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused H0Prime/equalizer regression: component Hopf closure became opaque"
   let componentUsed := constsOf componentVal
   unless componentUsed.contains
@@ -223,7 +223,7 @@ run_cmd liftTermElabM do
   let env <- getEnv
   let some localVal :=
       (env.find? `VasiuICM.AE3RepresentedAmalgamPilot.localDescentData).bind
-        ConstantInfo.value?
+        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused H0Prime/equalizer regression: local descent data became opaque"
   unless (constsOf localVal).contains ``AlgEquiv.refl do
     throwError "focused H0Prime/equalizer regression: represented local coordinate \
@@ -232,7 +232,7 @@ run_cmd liftTermElabM do
   let some evalVal :=
       (env.find?
         `VasiuICM.AE3RepresentedAmalgamPilot.equalizerEvaluationBialgHom).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused H0Prime/equalizer regression: equalizer evaluation became opaque"
   let evalUsed := constsOf evalVal
   unless evalUsed.contains
@@ -247,7 +247,7 @@ run_cmd liftTermElabM do
   let some effectivityVal :=
       (env.find?
         `VasiuICM.AE3RepresentedAmalgamPilot.toAffineGroupDescentEffectivity).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused H0Prime/equalizer regression: represented effectivity became opaque"
   let effectivityUsed := constsOf effectivityVal
   unless effectivityUsed.contains
@@ -276,7 +276,7 @@ run_cmd liftTermElabM do
       `VasiuICM.FiniteAffineAmalgamDiagram.AffineGroupDescentEffectivity adapterType then
     throwError "focused H0Prime/equalizer regression: ofRepresentedEqualizer regained a \
       caller-supplied effectivity argument"
-  let some adapterVal := adapterInfo.value?
+  let some adapterVal := (adapterInfo.value? (allowOpaque := true))
     | throwError "focused H0Prime/equalizer regression: global equalizer adapter became opaque"
   let adapterUsed := constsOf adapterVal
   unless adapterUsed.contains

@@ -70,7 +70,7 @@ run_cmd liftTermElabM do
   let some localScalar :=
       (env.find?
         `VasiuICM.AE3RepresentedComponentPiClosure.quotientLocalScalarMap).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/tensor/integral regression: local scalar map opaque"
   let localUsed := constsOf localScalar
   unless localUsed.contains
@@ -82,7 +82,7 @@ run_cmd liftTermElabM do
   let some overlapScalar :=
       (env.find?
         `VasiuICM.AE3RepresentedComponentPiClosure.quotientOverlapScalarMap).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/tensor/integral regression: overlap scalar map opaque"
   let overlapUsed := constsOf overlapScalar
   unless overlapUsed.contains `VasiuICM.OverlapAE3Groups.OverlapRing &&
@@ -100,12 +100,12 @@ run_cmd liftTermElabM do
         `VasiuICM.AE3RepresentedComponentPiClosure.quotientRestrictLeftData),
        (`VasiuICM.AE3RepresentedComponentPiClosure.quotientRestrictRight,
         `VasiuICM.AE3RepresentedComponentPiClosure.quotientRestrictRightData)] do
-    let some val := (env.find? n).bind ConstantInfo.value?
+    let some val := (env.find? n).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
       | throwError "focused quotient/tensor/integral regression: `{n}` became opaque"
     unless (constsOf val).contains dataName do
       throwError "focused quotient/tensor/integral regression: `{n}` is not the ring \
         homomorphism of the canonical cross-base restriction `{dataName}`"
-    let some dataVal := (env.find? dataName).bind ConstantInfo.value?
+    let some dataVal := (env.find? dataName).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
       | throwError "focused quotient/tensor/integral regression: `{dataName}` became opaque"
     -- On the source-ordered reduced-overlap path the right restriction reaches
     -- the canonical scalar extension through the equality-indexed constructor
@@ -114,7 +114,7 @@ run_cmd liftTermElabM do
     let reachesCanonical :=
       (constsOf dataVal).contains canonical ||
         (constsOf dataVal).toList.any fun c =>
-          match (env.find? c).bind ConstantInfo.value? with
+          match (env.find? c).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true)) with
           | some cval => (constsOf cval).contains canonical
           | none => false
     unless reachesCanonical do
@@ -124,7 +124,7 @@ run_cmd liftTermElabM do
   let some scalarExtensionVal :=
       (env.find?
         `VasiuICM.AffineGroupHopf.ClosedSubgroup.quotientScalarExtensionHom).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/tensor/integral regression: quotient scalar extension \
         became opaque"
   unless (constsOf scalarExtensionVal).contains
@@ -141,7 +141,7 @@ run_cmd liftTermElabM do
     if (constsOf info.type).contains `VasiuICM.AE3RepresentedAmalgamPilot then
       throwError "focused quotient/tensor/integral regression: `{n}` claims an old \
         common-base represented pilot"
-    if let some val := info.value? then
+    if let some val := (info.value? (allowOpaque := true)) then
       if (constsOf val).contains `VasiuICM.AE3RepresentedAmalgamPilot then
         throwError "focused quotient/tensor/integral regression: `{n}` constructs an old \
           common-base represented pilot"
@@ -164,7 +164,7 @@ run_cmd liftTermElabM do
     throwError "focused quotient/tensor/integral regression: source-shaped two-chart \
       constructor must expose normalized roots, a represented SGA 3 big cell, and \
       named full-overlap identifications"
-  let some val := info.value?
+  let some val := (info.value? (allowOpaque := true))
     | throwError "focused quotient/tensor/integral regression: source-shaped two-chart \
       constructor became opaque"
   let used := constsOf val
@@ -183,7 +183,7 @@ run_cmd liftTermElabM do
   let some selectedVal :=
       (env.find?
         `VasiuICM.QuotientBaseGeometry.ComponentIdealFamily.selected_inf_eq_bot).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/tensor/integral regression: selected intersection opaque"
   unless (constsOf selectedVal).contains
       `VasiuICM.TwoIdealQuotientEqualizer.inf_eq_iInf_of_exhaustive do
@@ -193,7 +193,7 @@ run_cmd liftTermElabM do
   let some baseVal :=
       (env.find?
         `VasiuICM.QuotientBaseGeometry.ComponentIdealFamily.baseEquivTwoComponentEqualizer).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/tensor/integral regression: base equalizer opaque"
   let baseUsed := constsOf baseVal
   unless baseUsed.contains
@@ -210,7 +210,7 @@ run_cmd liftTermElabM do
   let some quotientTargetInfo :=
       env.find? `VasiuICM.QuotientIndexedTensorDescent.tensorEvaluation
     | throwError "focused quotient/tensor/integral regression: quotient tensor map missing"
-  let some targetVal := quotientTargetInfo.value?
+  let some targetVal := (quotientTargetInfo.value? (allowOpaque := true))
     | throwError "focused quotient/tensor/integral regression: quotient tensor map opaque"
   let targetUsed := constsOf targetVal
   unless targetUsed.contains ``Algebra.TensorProduct.lift &&
@@ -222,7 +222,7 @@ run_cmd liftTermElabM do
   let some effectVal :=
       (env.find?
         `VasiuICM.TensorTargetDescent.effectivity_of_inRange_of_jointlyInjective).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/tensor/integral regression: tensor criterion opaque"
   let effectUsed := constsOf effectVal
   unless effectUsed.contains `VasiuICM.TensorTargetDescent.ComultiplicationInRange &&
@@ -232,7 +232,7 @@ run_cmd liftTermElabM do
       longer derived from range plus joint injectivity"
 
   let some liftVal :=
-      (env.find? `VasiuICM.TensorTargetDescent.liftAlgHom).bind ConstantInfo.value?
+      (env.find? `VasiuICM.TensorTargetDescent.liftAlgHom).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/tensor/integral regression: tensor lift opaque"
   unless (constsOf liftVal).contains `VasiuICM.TensorTargetDescent.liftFun do
     throwError "focused quotient/tensor/integral regression: algebra laws of the tensor \
@@ -249,7 +249,7 @@ run_cmd liftTermElabM do
   let some sourceVal :=
       (env.find?
         `VasiuICM.PiLocalizedAE3Group.FiniteFreeSourceData.toFreeSourceData).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/tensor/integral regression: finite-free adapter opaque"
   unless (constsOf sourceVal).contains ``Module.Free.chooseBasis do
     throwError "focused quotient/tensor/integral regression: finite-free adapter no longer \
@@ -270,7 +270,7 @@ run_cmd liftTermElabM do
           `VasiuICM.PiGenericFibreSubgroupData.contractedIdeal),
        (`VasiuICM.AE3RepresentedIntegralH0Closure.closedSubgroup,
           `VasiuICM.PiContractedClosureData.toClosedSubgroup)] do
-    let some val := (env.find? pair.1).bind ConstantInfo.value?
+    let some val := (env.find? pair.1).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
       | throwError "focused quotient/tensor/integral regression: `{pair.1}` opaque"
     unless (constsOf val).contains pair.2 do
       throwError "focused quotient/tensor/integral regression: `{pair.1}` lost construction \
@@ -279,7 +279,7 @@ run_cmd liftTermElabM do
   let some factorVal :=
       (env.find?
         `VasiuICM.PiGenericFibreSubgroupData.quotientAlgHomOfLocalized).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/tensor/integral regression: contraction factor opaque"
   unless (constsOf factorVal).contains
       `VasiuICM.PiGenericFibreSubgroupData.quotientRingHomOfLocalized do
@@ -293,7 +293,7 @@ run_cmd liftTermElabM do
   let some contractedVal :=
       (env.find?
         `VasiuICM.H0PrimeRootBigCell.contractedRootBuiltBigCellMap).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/tensor/integral regression: contracted root map opaque"
   unless (constsOf contractedVal).contains
       `VasiuICM.PiGenericFibreSubgroupData.quotientAlgHomOfLocalized do
@@ -303,7 +303,7 @@ run_cmd liftTermElabM do
   let some closureVal :=
       (env.find?
         `VasiuICM.H0PrimeRootBigCell.hasHopfClosureOfRootBigCellCover).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/tensor/integral regression: root-cover closure opaque"
   unless (constsOf closureVal).contains
       `VasiuICM.H0PrimeRootBigCell.flatClosureDataOfRootBigCellCover do
@@ -313,7 +313,7 @@ run_cmd liftTermElabM do
   let some globalVal :=
       (env.find?
         `VasiuICM.H0PrimeRootBigCell.representedGlobalHasHopfClosure).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/tensor/integral regression: global root closure opaque"
   let globalUsed := constsOf globalVal
   unless globalUsed.contains
@@ -336,7 +336,7 @@ run_cmd liftTermElabM do
        `ambient, `closure, `genericEquality] strictInfo.type then
     throwError "focused quotient/tensor/integral regression: strict adapter regained a \
       supplied ambient, closure, generic equivalence, or generic equality"
-  let some strictVal := strictInfo.value?
+  let some strictVal := (strictInfo.value? (allowOpaque := true))
     | throwError "focused quotient/tensor/integral regression: strict adapter opaque"
   let strictUsed := constsOf strictVal
   unless strictUsed.contains

@@ -71,7 +71,7 @@ run_cmd do
   -- (1) textual dual-datum check
   let some ci := env.find? ``Va3.Dieudonne.HostileUVE.hostileExists
     | throwError "hostile test: the hostile existence statement has disappeared"
-  let body := match ci.value? with | some v => toString v | none => ""
+  let body := match (ci.value? (allowOpaque := true)) with | some v => toString v | none => ""
   let full := toString ci.type ++ body
   let mut fired := false
   for s in ["DualAbelianSchemeCandidateDatum", "HasCandidateVectorKernel"] do
@@ -100,7 +100,7 @@ run_cmd do
         | none => visit fuel rest seen
         | some ci =>
           let deps := ci.type.getUsedConstants ++
-            (match ci.value? with | some v => v.getUsedConstants | none => #[])
+            (match (ci.value? (allowOpaque := true)) with | some v => v.getUsedConstants | none => #[])
           let keep := deps.filter fun m =>
             (`Va3).isPrefixOf m || (`VasiuICM).isPrefixOf m
           visit fuel (keep.toList ++ rest) seen

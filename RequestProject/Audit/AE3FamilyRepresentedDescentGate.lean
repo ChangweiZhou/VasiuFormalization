@@ -54,7 +54,7 @@ private partial def constsOfWithAuxProofs (env : Environment) :
         else
           let acc := acc.insert n
           if isAuxProofName n then
-            match (env.find? n).bind ConstantInfo.value? with
+            match (env.find? n).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true)) with
             | some v => (acc, v :: extra)
             | none => (acc, extra)
           else (acc, extra)
@@ -175,7 +175,7 @@ reduction, and not assume flatness of the equalizer outright. -/
 run_cmd liftTermElabM do
   let env ← getEnv
   let some val := (env.find? (diag ++ `familyDescendedAffineGroupOfChartFlat)).bind
-      ConstantInfo.value?
+      (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused represented n-chart descent regression: construction opaque"
   let used := constsOf val
   unless used.contains (diag ++ `coordinateEqualizer_flat_of_chartFlat) do
@@ -187,7 +187,7 @@ applied to the represented chart base changes. -/
 run_cmd liftTermElabM do
   let env ← getEnv
   let some val := (env.find? (diag ++ `coordinateEqualizer_flat_of_chartFlat)).bind
-      ConstantInfo.value?
+      (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused represented n-chart descent regression: reduction opaque"
   let used := constsOf val
   unless used.contains
@@ -215,7 +215,7 @@ run_cmd liftTermElabM do
     throwError "focused represented n-chart descent regression: source-shaped family \
       constructor must expose normalized roots, represented SGA 3 big cells, and \
       named full-overlap identifications"
-  let some val := info.value?
+  let some val := (info.value? (allowOpaque := true))
     | throwError "focused represented n-chart descent regression: source-shaped \
       family constructor became opaque"
   let used := constsOf val
@@ -231,7 +231,7 @@ ambient datum and then reuse the chart-flatness construction. -/
 run_cmd liftTermElabM do
   let env ← getEnv
   let some val := (env.find? (diag ++ `familyDescendedAffineGroupOfAmbient)).bind
-      ConstantInfo.value?
+      (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused represented n-chart descent regression: ambient \
       construction opaque"
   let used := constsOfWithAuxProofs env [val] {}
@@ -249,7 +249,7 @@ ambient coordinate map. -/
 run_cmd liftTermElabM do
   let env ← getEnv
   let some val := (env.find? (fam ++ `AmbientMilnorData.finiteType)).bind
-      ConstantInfo.value?
+      (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused represented n-chart descent regression: finite type opaque"
   let used := constsOf val
   unless used.contains `Algebra.FiniteType.of_surjective &&
@@ -262,7 +262,7 @@ the kernel of the surjective ambient coordinate map, with surjectivity coming
 from the ambient Milnor datum. -/
 run_cmd liftTermElabM do
   let env ← getEnv
-  let some valAmb := (env.find? (fam ++ `ambientHopfIdeal)).bind ConstantInfo.value?
+  let some valAmb := (env.find? (fam ++ `ambientHopfIdeal)).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused represented n-chart descent regression: closed embedding opaque"
   let usedAmb := constsOfWithAuxProofs env [valAmb] {}
   unless usedAmb.contains `VasiuICM.HopfIdeal.kerOfSurjectiveAlgHom do
@@ -273,7 +273,7 @@ run_cmd liftTermElabM do
       usedAmb.contains (fam ++ `hopfAntipode_ambientMap) do
     throwError "focused represented n-chart descent regression: the Hopf ideal \
       conditions are no longer the proved intertwining theorems"
-  let some valMil := (env.find? (fam ++ `milnorAmbientHopfIdeal)).bind ConstantInfo.value?
+  let some valMil := (env.find? (fam ++ `milnorAmbientHopfIdeal)).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused represented n-chart descent regression: Milnor route opaque"
   let usedMil := constsOfWithAuxProofs env [valMil] {}
   unless usedMil.contains (fam ++ `ambientHopfIdeal) &&

@@ -116,7 +116,7 @@ run_cmd do
         | none => visit seen rest
         | some ci =>
           let used := ci.type.getUsedConstants ++
-            (match ci.value? with | some v => v.getUsedConstants | none => #[])
+            (match (ci.value? (allowOpaque := true)) with | some v => v.getUsedConstants | none => #[])
           visit seen (used.toList ++ rest)
   let _ ← visit {}
     [``Va3.Dieudonne.Messing.VectorExtensionByGroup.Splitting.inputs,
@@ -133,7 +133,7 @@ run_cmd do
   let some ci := env.find? n
     | throwError "6L guard: the declaration {n} has disappeared"
   let used := ci.type.getUsedConstants ++
-    (match ci.value? with | some v => v.getUsedConstants | none => #[])
+    (match (ci.value? (allowOpaque := true)) with | some v => v.getUsedConstants | none => #[])
   unless used.contains m do
     throwError "6L guard: {n} no longer uses {m}"
 

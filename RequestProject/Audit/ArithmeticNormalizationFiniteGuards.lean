@@ -35,7 +35,7 @@ run_cmd liftTermElabM do
   | none => throwError "arithmetic finiteness regression: the core ring theorem \
       `moduleFinite_ringNormalizationIn_of_isIntegrallyClosed` is missing"
   | some info =>
-    let some val := info.value?
+    let some val := (info.value? (allowOpaque := true))
       | throwError "arithmetic finiteness regression: the core ring theorem has no proof"
     unless val.getUsedConstants.contains `IsIntegralClosure.finite do
       throwError "arithmetic finiteness regression: the core ring theorem no longer uses \
@@ -65,7 +65,7 @@ run_cmd liftTermElabM do
     unless info.type.getUsedConstants.contains `AlgebraicGeometry.IsFinite do
       throwError "arithmetic finiteness regression: the local-to-global theorem no longer \
         concludes Mathlib's actual `AlgebraicGeometry.IsFinite`"
-    let some val := info.value?
+    let some val := (info.value? (allowOpaque := true))
       | throwError "arithmetic finiteness regression: the local-to-global theorem has no proof"
     unless val.getUsedConstants.contains `AlgebraicGeometry.HasAffineProperty.of_iSup_eq_top do
       throwError "arithmetic finiteness regression: the local-to-global theorem no longer uses \

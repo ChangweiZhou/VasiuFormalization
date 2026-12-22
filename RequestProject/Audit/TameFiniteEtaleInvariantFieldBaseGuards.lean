@@ -95,7 +95,7 @@ run_cmd liftTermElabM do
   let valueUses (declName : Name) (needed : Name) : TermElabM Unit := do
     let some info := env.find? declName
       | throwError "field-base tame-invariants regression: `{declName}` is missing"
-    let some val := info.value?
+    let some val := (info.value? (allowOpaque := true))
       | throwError "field-base tame-invariants regression: `{declName}` has no value"
     unless val.getUsedConstants.contains needed do
       throwError "field-base tame-invariants regression: `{declName}` no longer goes \

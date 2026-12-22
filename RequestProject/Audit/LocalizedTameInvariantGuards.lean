@@ -63,7 +63,7 @@ run_cmd liftTermElabM do
   let valueUses (declName : Name) (needed : Name) : TermElabM Unit := do
     let some info := env.find? declName
       | throwError "localized-invariance regression: `{declName}` is missing"
-    let some val := info.value?
+    let some val := (info.value? (allowOpaque := true))
       | throwError "localized-invariance regression: `{declName}` has no value"
     unless val.getUsedConstants.contains needed do
       throwError "localized-invariance regression: `{declName}` no longer goes through \
@@ -80,7 +80,7 @@ run_cmd liftTermElabM do
   do
     let some info := env.find? `VasiuICM.Verified.isInvariant_localizedAdjacentAction
       | throwError "localized-invariance regression: the theorem is missing"
-    let some val := info.value?
+    let some val := (info.value? (allowOpaque := true))
       | throwError "localized-invariance regression: the theorem has no value"
     if val.getUsedConstants.contains `VasiuICM.Verified.isInvariant_localization then
       throwError "localized-invariance regression: the general theorem now depends on \

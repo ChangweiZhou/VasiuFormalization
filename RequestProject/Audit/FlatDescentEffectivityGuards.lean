@@ -41,7 +41,7 @@ private partial def descentGuardClosure (env : Environment) :
       | some ci =>
         let deps :=
           ci.type.getUsedConstants ++
-            (match ci.value? with
+            (match (ci.value? (allowOpaque := true)) with
               | some v => v.getUsedConstants
               | none => #[])
         let keep := deps.filter fun m =>
@@ -125,7 +125,7 @@ run_cmd do
   do
     let some ci := env.find? ``VasiuICM.FlatDescent.DescentDatum.desc
       | throwError "flat-descent guard: `desc` has disappeared"
-    let some v := ci.value?
+    let some v := (ci.value? (allowOpaque := true))
       | throwError "flat-descent guard: `desc` has no value"
     unless v.getUsedConstants.contains ``LinearMap.ker do
       throwError "flat-descent guard: the descended module is no longer the actual \
@@ -143,7 +143,7 @@ run_cmd do
   let valueUses (n needed : Name) : CommandElabM Unit := do
     let some ci := env.find? n
       | throwError "flat-descent guard: the declaration {n} has disappeared"
-    let some v := ci.value?
+    let some v := (ci.value? (allowOpaque := true))
       | throwError "flat-descent guard: {n} has no value"
     unless v.getUsedConstants.contains needed do
       throwError "flat-descent guard: {n} no longer goes through `{needed}`"

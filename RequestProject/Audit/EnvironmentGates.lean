@@ -358,7 +358,7 @@ def certificateLinkage (kind : String) (gate : String) (cert target : Name) :
   if !isProposition then
     out := out.push ⟨gate, cert, .error,
       s!"registered {kind} for `{target}` is not a proposition; a certificate must be a proved statement"⟩
-  match ci.value? with
+  match (ci.value? (allowOpaque := true)) with
   | none =>
     out := out.push ⟨gate, cert, .error,
       s!"registered {kind} for `{target}` has no elaborated value"⟩
@@ -495,7 +495,7 @@ def gateG4 : MetaM (Array Finding) := do
   let mut out : Array Finding := #[]
   for ep in publicEndpoints env do
     let some ci := env.find? ep | continue
-    let some val := ci.value? | continue
+    let some val := (ci.value? (allowOpaque := true)) | continue
     let loadBearing := payloads env "load_bearing" ep
     let unused ← lambdaTelescope val fun xs body => do
       let mut unused : Array (Name × BinderInfo) := #[]
@@ -538,7 +538,7 @@ def gateG5Modules (ms : List Name) : CoreM (Array Finding) := do
   let suppressed := fun (n : Name) => hasKind env "discarded_ok" n
   for ep in publicEndpoints env do
     let some ci := env.find? ep | continue
-    let some val := ci.value? | continue
+    let some val := (ci.value? (allowOpaque := true)) | continue
     for msg in discardedComputations val do
       let sev := if suppressed ep then Severity.info else Severity.error
       out := out.push ⟨"G5", ep, sev, s!"discarded computation: {msg}" ++ suppressionSuffix env ep⟩
@@ -546,7 +546,7 @@ def gateG5Modules (ms : List Name) : CoreM (Array Finding) := do
     for n in declsInModule env m do
       if hasKind env "public_endpoint" n then continue
       let some ci := env.find? n | continue
-      let some val := ci.value? | continue
+      let some val := (ci.value? (allowOpaque := true)) | continue
       for msg in discardedComputations val do
         let sev := if suppressed n then Severity.info else Severity.warning
         out := out.push ⟨"G5", n, sev, s!"discarded computation: {msg}" ++ suppressionSuffix env n⟩
@@ -747,7 +747,7 @@ def gateG5AuthoredModules (ms : List Name) : MetaM (Array Finding) := do
   for m in ms do
     for n in declsInModule env m do
       let some ci := env.find? n | continue
-      let some val := ci.value? | continue
+      let some val := (ci.value? (allowOpaque := true)) | continue
       let hits ← authoredDiscardedEvidence #[] val
       let mut seen : Array String := #[]
       let reasons := payloads env "discarded_ok" n
@@ -781,7 +781,7 @@ def gateG6G7 : CoreM (Array Finding) := do
   let mut out : Array Finding := #[]
   for ep in publicEndpoints env do
     let some ci := env.find? ep | continue
-    let some val := ci.value? | continue
+    let some val := (ci.value? (allowOpaque := true)) | continue
     if isRflProof val then
       if hasKind env "rfl_whitelist" ep then
         for r in payloads env "rfl_whitelist" ep do
@@ -1007,7 +1007,7 @@ def gateG11 : MetaM (Array Finding) := do
   let mut out : Array Finding := #[]
   for ep in publicEndpoints env do
     let some ci := env.find? ep | continue
-    let some val := ci.value? | continue
+    let some val := (ci.value? (allowOpaque := true)) | continue
     for msg in (← decorativeCaseSplits val) do
       let sev := if hasKind env "discarded_ok" ep then Severity.info else Severity.error
       out := out.push ⟨"G11", ep, sev, s!"decorative case split: {msg}"⟩

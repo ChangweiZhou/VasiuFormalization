@@ -59,7 +59,7 @@ run_cmd liftTermElabM do
   let env ← getEnv
   let some val :=
       (env.find? `VasiuICM.Ideal.sup_inf_le_iff_preValuationRing_localization).bind
-        ConstantInfo.value?
+        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused arithmeticity regression: characterization opaque"
   let used := constsOf val
   unless used.contains `VasiuICM.Ideal.preValuationRing_localization_of_sup_inf_le do
@@ -73,13 +73,13 @@ run_cmd liftTermElabM do
 run_cmd liftTermElabM do
   let env ← getEnv
   let some val :=
-      (env.find? `VasiuICM.Ideal.preValuationRing_of_sup_inf_le).bind ConstantInfo.value?
+      (env.find? `VasiuICM.Ideal.preValuationRing_of_sup_inf_le).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused arithmeticity regression: local step opaque"
   unless (constsOf val).contains `VasiuICM.Ideal.le_total_of_sup_inf_le do
     throwError "focused arithmeticity regression: the local step no longer derives \
       totality of the ideal lattice"
   let some val₂ :=
-      (env.find? `VasiuICM.Ideal.le_total_of_sup_inf_le).bind ConstantInfo.value?
+      (env.find? `VasiuICM.Ideal.le_total_of_sup_inf_le).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused arithmeticity regression: totality step opaque"
   unless (constsOf val₂).contains `VasiuICM.Ideal.span_le_total_of_sup_inf_le do
     throwError "focused arithmeticity regression: totality is no longer reduced to \
@@ -91,7 +91,7 @@ argument. -/
 run_cmd liftTermElabM do
   let env ← getEnv
   let some val :=
-      (env.find? (obstruction ++ `zxNotPreValuationRingLocalization)).bind ConstantInfo.value?
+      (env.find? (obstruction ++ `zxNotPreValuationRingLocalization)).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused arithmeticity regression: witness opaque"
   let used := constsOf val
   unless used.contains `VasiuICM.Ideal.sup_inf_le_iff_preValuationRing_localization do
@@ -101,7 +101,7 @@ run_cmd liftTermElabM do
     throwError "focused arithmeticity regression: the ℤ[X] witness no longer uses the \
       refutation of the lattice law"
   let some val₂ :=
-      (env.find? (obstruction ++ `zxTwoNotMemInfSup)).bind ConstantInfo.value?
+      (env.find? (obstruction ++ `zxTwoNotMemInfSup)).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused arithmeticity regression: evaluation argument opaque"
   unless (constsOf val₂).contains (obstruction ++ `zxInfDvd) do
     throwError "focused arithmeticity regression: the ℤ[X] refutation no longer uses \

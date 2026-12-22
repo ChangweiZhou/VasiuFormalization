@@ -39,7 +39,7 @@ private partial def sixRGuardClosure (env : Environment) :
       | some ci =>
         let deps :=
           ci.type.getUsedConstants ++
-            (match ci.value? with
+            (match (ci.value? (allowOpaque := true)) with
               | some v => v.getUsedConstants
               | none => #[])
         let keep := deps.filter fun m =>
@@ -91,7 +91,7 @@ run_cmd do
     let some ci := env.find? n
       | throwError "6R guard: the declaration {n} has disappeared"
     return ci.type.getUsedConstants ++
-      (match ci.value? with
+      (match (ci.value? (allowOpaque := true)) with
         | some v => v.getUsedConstants
         | none => #[])
   let used ← usedConstants ``VasiuICM.AbelianSchemeCore.isIso_appTop
@@ -132,7 +132,7 @@ run_cmd do
     let some ci := env.find? n | continue
     let deps :=
       ci.type.getUsedConstants ++
-        (match ci.value? with
+        (match (ci.value? (allowOpaque := true)) with
           | some v => v.getUsedConstants
           | none => #[])
     if deps.contains ``AlgebraicGeometry.IsIntegral then

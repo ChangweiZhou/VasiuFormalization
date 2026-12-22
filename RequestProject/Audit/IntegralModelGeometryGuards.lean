@@ -42,7 +42,7 @@ run_cmd liftTermElabM do
   | none => throwError "normalization regression: \
       `VasiuICM.AffineNormalization.ringNormalizationIn` is missing"
   | some info =>
-    let some val := info.value?
+    let some val := (info.value? (allowOpaque := true))
       | throwError "normalization regression: `ringNormalizationIn` has no value, so it \
           is no longer an actual construction"
     unless val.getUsedConstants.contains `integralClosure do
@@ -56,7 +56,7 @@ run_cmd liftTermElabM do
     match env.find? declName with
     | none => throwError "normalization regression: `{declName}` is missing"
     | some info =>
-      let some val := info.value?
+      let some val := (info.value? (allowOpaque := true))
         | throwError "normalization regression: `{declName}` has no value"
       unless val.getUsedConstants.contains needed do
         throwError "normalization regression: `{declName}` no longer uses `{needed}`, so \
@@ -94,7 +94,7 @@ run_cmd liftTermElabM do
     match env.find? declName with
     | none => throwError "normalization regression: `{declName}` is missing"
     | some info =>
-      let some val := info.value?
+      let some val := (info.value? (allowOpaque := true))
         | throwError "normalization regression: `{declName}` has no value, so it is a \
             postulate rather than a construction"
       unless val.getUsedConstants.contains needed do
@@ -103,7 +103,7 @@ run_cmd liftTermElabM do
   match env.find? `VasiuICM.SchemeNormalization.IsNormalizationOfIn with
   | none => throwError "normalization regression: `IsNormalizationOfIn` is missing"
   | some info =>
-    let some val := info.value?
+    let some val := (info.value? (allowOpaque := true))
       | throwError "normalization regression: `IsNormalizationOfIn` has no value; it must \
           be an actual definition, not an external field"
     let used := val.getUsedConstants

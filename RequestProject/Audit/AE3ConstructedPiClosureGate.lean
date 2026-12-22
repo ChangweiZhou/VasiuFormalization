@@ -26,7 +26,7 @@ run_cmd liftTermElabM do
   | some info =>
     unless info.type.getUsedConstants.contains ``BialgEquiv do
       throwError "focused represented-GL regression: comparison is not a `BialgEquiv`"
-    let some val := info.value? | throwError
+    let some val := (info.value? (allowOpaque := true)) | throwError
       "focused represented-GL regression: comparison became opaque"
     let used := constsOf val
     unless used.contains `BialgEquiv.ofAlgEquiv &&
@@ -62,7 +62,7 @@ run_cmd liftTermElabM do
       throwError "focused π-closure regression: `{needed}` is missing"
   let some genericVal :=
       (env.find? `VasiuICM.AE3ConstructedPiClosureData.genericIdeal).bind
-        ConstantInfo.value?
+        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused π-closure regression: `genericIdeal` became opaque"
   let genericUsed := constsOf genericVal
   unless genericUsed.contains `VasiuICM.HopfIdeal.map &&
@@ -71,7 +71,7 @@ run_cmd liftTermElabM do
       from the constructed `HPrime`"
   let some closureVal :=
       (env.find? `VasiuICM.AE3ConstructedPiClosureData.schematicClosureIdeal).bind
-        ConstantInfo.value?
+        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused π-closure regression: contraction became opaque"
   unless (constsOf closureVal).contains
       `VasiuICM.AE3ConstructedPiClosureData.closureInput do

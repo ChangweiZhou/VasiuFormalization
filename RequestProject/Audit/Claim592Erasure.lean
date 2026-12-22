@@ -67,7 +67,7 @@ run_cmd liftTermElabM do
   for n in names do
     match env.find? n with
     | some ci =>
-      let cs := match ci.value? with
+      let cs := match (ci.value? (allowOpaque := true)) with
         | some v => (Moonenv.constsOf v).toList
         | none => []
       let shown := cs.filter fun c => (`VasiuICM).isPrefixOf c

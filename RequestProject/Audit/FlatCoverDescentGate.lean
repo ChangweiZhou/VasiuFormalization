@@ -67,7 +67,7 @@ run_cmd liftTermElabM do
 theorem, and not one of the geometric or torsion-freeness criteria. -/
 run_cmd liftTermElabM do
   let env ← getEnv
-  let some val := (env.find? (flatness ++ `flat_of_flatCover)).bind ConstantInfo.value?
+  let some val := (env.find? (flatness ++ `flat_of_flatCover)).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused flat-cover regression: criterion opaque"
   let used := constsOf val
   unless used.contains `VasiuICM.Module.Flat.of_flat_cover do
@@ -83,7 +83,7 @@ run_cmd liftTermElabM do
 cover, i.e. the joint cover condition, and not a member-wise assumption. -/
 run_cmd liftTermElabM do
   let env ← getEnv
-  let some val := (env.find? `VasiuICM.Module.Flat.of_flat_cover).bind ConstantInfo.value?
+  let some val := (env.find? `VasiuICM.Module.Flat.of_flat_cover).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused flat-cover regression: descent theorem opaque"
   let used := constsOf val
   unless used.contains `VasiuICM.Module.FaithfullyFlat.pi_of_maximal_cover do

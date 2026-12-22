@@ -75,7 +75,7 @@ run_cmd liftTermElabM do
   let some localInfo :=
       env.find? `VasiuICM.PiContractedQuotientFlatness.MaximalLocalizationFree
     | throwError "focused quotient/overlap regression: maximal-local criterion missing"
-  let some localVal := localInfo.value?
+  let some localVal := (localInfo.value? (allowOpaque := true))
     | throwError "focused quotient/overlap regression: maximal-local criterion became opaque"
   let localUsed := constsOf localVal
   unless localUsed.contains ``Module.Free &&
@@ -95,7 +95,7 @@ run_cmd liftTermElabM do
         `VasiuICM.PiGenericFibreSubgroupData.closureQuotient do
     throwError "focused quotient/overlap regression: smoothness must be imposed on the \
       actual contracted quotient"
-  let some smoothVal := smoothInfo.value?
+  let some smoothVal := (smoothInfo.value? (allowOpaque := true))
     | throwError "focused quotient/overlap regression: smooth-flat derivation became opaque"
   unless (constsOf smoothVal).contains ``Algebra.Smooth.flat do
     throwError "focused quotient/overlap regression: smoothness no longer derives flatness \
@@ -107,7 +107,7 @@ run_cmd liftTermElabM do
   let some localFlatVal :=
       (env.find?
         `VasiuICM.PiContractedQuotientFlatness.flat_of_maximalLocalizationFree).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/overlap regression: local-to-global proof became opaque"
   let used := constsOf localFlatVal
   unless used.contains ``Module.flat_of_localized_maximal &&
@@ -119,7 +119,7 @@ run_cmd liftTermElabM do
   let some witnessVal :=
       (env.find?
         `VasiuICM.PiContractedQuotientFlatness.maximalLocalizationFree_of_free).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/overlap regression: free non-vacuity witness became opaque"
   unless (constsOf witnessVal).contains ``Module.free_of_isLocalizedModule do
     throwError "focused quotient/overlap regression: global freeness must witness the \
@@ -183,7 +183,7 @@ run_cmd liftTermElabM do
   let some reducedVal :=
       (env.find?
         `VasiuICM.AE3RepresentedComponentPiClosure.reducedGroups_equal).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/overlap regression: reduced equality became opaque"
   unless (constsOf reducedVal).contains
       `VasiuICM.AffineGroupHopf.ClosedSubgroup.transport_injective do
@@ -197,7 +197,7 @@ run_cmd liftTermElabM do
   let some fullVal :=
       (env.find?
         `VasiuICM.AE3RepresentedComponentPiClosure.fullGroups_equal).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/overlap regression: full-overlap equality became opaque"
   let fullUsed := constsOf fullVal
   unless fullUsed.contains
@@ -214,7 +214,7 @@ run_cmd liftTermElabM do
   let some reducedOfFullVal :=
       (env.find?
         `VasiuICM.AE3RepresentedComponentPiClosure.reducedGroups_equal_of_full).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/overlap regression: full-to-reduced theorem became opaque"
   let reducedUsed := constsOf reducedOfFullVal
   unless reducedUsed.contains
@@ -231,7 +231,7 @@ run_cmd liftTermElabM do
   let some globalVal :=
       (env.find?
         `VasiuICM.AE3RepresentedComponentPiClosure.toINDTwoComponentData).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/overlap regression: represented global input became opaque"
   let globalUsed := constsOf globalVal
   let some globalInfo :=
@@ -254,7 +254,7 @@ run_cmd liftTermElabM do
   let some overlapVal :=
       (env.find?
         `VasiuICM.AE3RepresentedComponentPiClosure.representedIND_overlapEquality).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/overlap regression: represented global equality became opaque"
   unless (constsOf overlapVal).contains
       `VasiuICM.AE3RepresentedComponentPiClosure.fullGroups_equal do
@@ -275,7 +275,7 @@ run_cmd liftTermElabM do
   let some overlapReducedVal :=
       (env.find?
         `VasiuICM.AE3RepresentedComponentPiClosure.representedIND_overlapEquality_ofReduced).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/overlap regression: reduced global equality became opaque"
   let overlapReducedUsed := constsOf overlapReducedVal
   unless overlapReducedUsed.contains `VasiuICM.OverlapAE3Groups.fullOverlapEquality &&
@@ -294,7 +294,7 @@ run_cmd liftTermElabM do
       globalIdsTypeUsed.contains `VasiuICM.CorrectedAE3Global.INDTwoComponentData do
     throwError "focused quotient/overlap regression: source-shaped global input must expose \
       normalized roots, a represented SGA 3 big cell, and named full-overlap identifications"
-  let some globalIdsVal := globalIdsInfo.value?
+  let some globalIdsVal := (globalIdsInfo.value? (allowOpaque := true))
     | throwError "focused quotient/overlap regression: source-shaped global input became opaque"
   let globalIdsUsed := constsOf globalIdsVal
   unless globalIdsUsed.contains
@@ -306,7 +306,7 @@ run_cmd liftTermElabM do
   let some overlapIdsVal :=
       (env.find?
         `VasiuICM.AE3RepresentedComponentPiClosure.representedIND_overlapEquality_ofIdentifications).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/overlap regression: source-shaped global equality became opaque"
   let overlapIdsUsed := constsOf overlapIdsVal
   unless overlapIdsUsed.contains
@@ -329,7 +329,7 @@ run_cmd liftTermElabM do
     throwError "focused quotient/overlap regression: source-shaped reduced global input \
       must expose reduced normalized roots, represented SGA 3 data, named reduced \
       identifications, and the thickening theorem"
-  let some globalReducedIdsVal := globalReducedIdsInfo.value?
+  let some globalReducedIdsVal := (globalReducedIdsInfo.value? (allowOpaque := true))
     | throwError "focused quotient/overlap regression: source-shaped reduced global input became opaque"
   let globalReducedIdsUsed := constsOf globalReducedIdsVal
   unless globalReducedIdsUsed.contains
@@ -341,7 +341,7 @@ run_cmd liftTermElabM do
   let some overlapReducedIdsVal :=
       (env.find?
         `VasiuICM.AE3RepresentedComponentPiClosure.representedIND_overlapEquality_ofReducedIdentifications).bind
-          ConstantInfo.value?
+          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused quotient/overlap regression: source-shaped reduced global equality became opaque"
   let overlapReducedIdsUsed := constsOf overlapReducedIdsVal
   unless overlapReducedIdsUsed.contains
@@ -369,7 +369,7 @@ run_cmd liftTermElabM do
     throwError "focused quotient/overlap regression: source-shaped root-cover descent must \
       expose normalized roots, a represented SGA 3 big cell, named full-overlap \
       identifications, and return the descended affine group"
-  let some val := info.value?
+  let some val := (info.value? (allowOpaque := true))
     | throwError "focused quotient/overlap regression: source-shaped root-cover descent \
       became opaque"
   let used := constsOf val

@@ -2,6 +2,12 @@ import RequestProject.Vasiu.CoefficientStageLeftFlattenTensorLiftSurjectiveNamed
 import RequestProject.Vasiu.TensorLiftOfCoefficientSurjective
 import RequestProject.Vasiu.TensorLiftSurjectiveBaseChange
 
+-- Mathlib v4.31: instance search for these iterated tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these iterated tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Surjectivity of the SAME pair of diagonal legs persists under ordinary
 coefficient enlargement. The nested stage used in the proof has literally
 the target subalgebra's carrier; no further stage is chosen. -/

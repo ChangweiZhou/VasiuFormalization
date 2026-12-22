@@ -114,7 +114,7 @@ map into the global sections of `Y`. -/
 def ptsLinearBase {Y : Over (Spec R')} (q : ↥(ptsSubgroup R M (restrictBase R Y))) :
     M →ₗ[R] Γ(Y.left, ⊤) where
   toFun := q.1
-  map_add' a b := by simp
+  map_add' a b := q.1.map_add a b
   map_smul' r m := by
     have h := q.2 r m
     rw [gammaOver_restrictBase_apply] at h

@@ -54,7 +54,7 @@ run_cmd liftTermElabM do
         structure; the represented closure module must remain field-free"
     let some info := env.find? n | continue
     let mut used := constsOf info.type
-    if let some val := info.value? then
+    if let some val := (info.value? (allowOpaque := true)) then
       used := used.union (constsOf val)
     if used.contains `VasiuICM.AE3ConstructedPiClosureData ||
         used.contains `VasiuICM.VasiuAE3ActualSourceData then
@@ -71,7 +71,7 @@ run_cmd liftTermElabM do
   let env <- getEnv
   let some ambientVal :=
       (env.find? `VasiuICM.AE3RepresentedPiClosure.integralAmbient).bind
-        ConstantInfo.value?
+        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused represented-pi-closure regression: integral ambient became opaque"
   unless (constsOf ambientVal).contains
       `VasiuICM.GeneralLinearCoordinate.affineGroup do
@@ -80,7 +80,7 @@ run_cmd liftTermElabM do
 
   let some comparisonVal :=
       (env.find? `VasiuICM.AE3RepresentedPiClosure.ambientGenericEquiv).bind
-        ConstantInfo.value?
+        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused represented-pi-closure regression: ambient comparison became opaque"
   let comparisonUsed := constsOf comparisonVal
   let baseChangeName :=
@@ -95,7 +95,7 @@ run_cmd liftTermElabM do
   let env <- getEnv
   let some genericVal :=
       (env.find? `VasiuICM.AE3RepresentedPiClosure.genericIdeal).bind
-        ConstantInfo.value?
+        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused represented-pi-closure regression: generic ideal became opaque"
   let genericUsed := constsOf genericVal
   unless genericUsed.contains `VasiuICM.HopfIdeal.map &&
@@ -107,7 +107,7 @@ run_cmd liftTermElabM do
 
   let some closureVal :=
       (env.find? `VasiuICM.AE3RepresentedPiClosure.closureInput).bind
-        ConstantInfo.value?
+        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused represented-pi-closure regression: closure input became opaque"
   let closureUsed := constsOf closureVal
   unless closureUsed.contains
@@ -122,7 +122,7 @@ run_cmd liftTermElabM do
   let some flatBoundaryInfo :=
       env.find? `VasiuICM.AE3RepresentedPiClosure.H0PrimeFlat
     | throwError "focused represented-pi-closure regression: H0Prime flatness missing"
-  let some flatBoundaryVal := flatBoundaryInfo.value?
+  let some flatBoundaryVal := (flatBoundaryInfo.value? (allowOpaque := true))
     | throwError "focused represented-pi-closure regression: H0Prime flatness became opaque"
   let flatBoundaryUsed := constsOf flatBoundaryVal
   unless flatBoundaryUsed.contains ``Module.Flat &&
@@ -135,7 +135,7 @@ run_cmd liftTermElabM do
 
   let some smoothVal :=
       (env.find? `VasiuICM.AE3RepresentedPiClosure.H0PrimeFlat_of_smooth).bind
-        ConstantInfo.value?
+        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused represented-pi-closure regression: smooth-flat theorem became opaque"
   unless (constsOf smoothVal).contains ``Algebra.Smooth.flat do
     throwError "focused represented-pi-closure regression: smoothness must imply H0Prime \
@@ -154,7 +154,7 @@ run_cmd liftTermElabM do
       finalTypeUsed.contains `VasiuICM.PiFlatClosureGroupData do
     throwError "focused represented-pi-closure regression: the final constructor must \
       retain explicit flatness of the integral contracted quotient"
-  let some finalVal := finalInfo.value?
+  let some finalVal := (finalInfo.value? (allowOpaque := true))
     | throwError "focused represented-pi-closure regression: final constructor became opaque"
   let finalUsed := constsOf finalVal
   unless finalUsed.contains

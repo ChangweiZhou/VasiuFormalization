@@ -133,7 +133,7 @@ private partial def lfVecGuardClosure (env : Environment) :
       | some ci =>
         let deps :=
           ci.type.getUsedConstants ++
-            (match ci.value? with
+            (match (ci.value? (allowOpaque := true)) with
               | some v => v.getUsedConstants
               | none => #[])
         let keep := deps.filter fun m =>

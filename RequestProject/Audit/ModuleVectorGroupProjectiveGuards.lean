@@ -118,7 +118,7 @@ private partial def sixGRGuardClosure (env : Environment) :
       | some ci =>
         let deps :=
           ci.type.getUsedConstants ++
-            (match ci.value? with
+            (match (ci.value? (allowOpaque := true)) with
               | some v => v.getUsedConstants
               | none => #[])
         let keep := deps.filter fun m =>
@@ -161,7 +161,7 @@ run_cmd do
       | throwError "6G-R guard: the declaration {n} has disappeared"
     let used :=
       ci.type.getUsedConstants ++
-        (match ci.value? with
+        (match (ci.value? (allowOpaque := true)) with
           | some v => v.getUsedConstants
           | none => #[])
     unless used.contains m do

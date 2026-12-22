@@ -83,7 +83,7 @@ run_cmd liftTermElabM do
   let usesConstant (declName : Name) (needed : Name) : TermElabM Unit := do
     let some info := env.find? declName
       | throwError "abelian → p-divisible regression: `{declName}` is missing"
-    let some val := info.value?
+    let some val := (info.value? (allowOpaque := true))
       | throwError "abelian → p-divisible regression: `{declName}` has no value, so it \
           is no longer an actual construction"
     unless val.getUsedConstants.contains needed do
@@ -112,7 +112,7 @@ run_cmd liftTermElabM do
             | some info =>
               let fromType := info.type.getUsedConstants.toList
               let fromValue :=
-                match info.value? with
+                match (info.value? (allowOpaque := true)) with
                 | some v => v.getUsedConstants.toList
                 | none => []
               (fromType ++ fromValue).filter fun c => (`VasiuICM : Name).isPrefixOf c

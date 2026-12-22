@@ -51,7 +51,7 @@ private partial def constsOfWithAuxProofs (env : Environment) :
         else
           let acc := acc.insert n
           if isAuxProofName n then
-            match (env.find? n).bind ConstantInfo.value? with
+            match (env.find? n).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true)) with
             | some v => (acc, v :: extra)
             | none => (acc, extra)
           else (acc, extra)
@@ -113,7 +113,7 @@ run_cmd liftTermElabM do
 isomorphism, and not assumed. -/
 run_cmd liftTermElabM do
   let env ← getEnv
-  let some val := (env.find? (bc ++ `chartHopfAlgebra)).bind ConstantInfo.value?
+  let some val := (env.find? (bc ++ `chartHopfAlgebra)).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused base-change Hopf descent regression: construction opaque"
   let used := constsOfWithAuxProofs env [val] {}
   unless used.contains (tr ++ `transportHopfAlgebra) do
@@ -127,7 +127,7 @@ run_cmd liftTermElabM do
 route together with the ambient comultiplication, and not be assumed. -/
 run_cmd liftTermElabM do
   let env ← getEnv
-  let some val := (env.find? (bc ++ `baseChangeComulEffectivity)).bind ConstantInfo.value?
+  let some val := (env.find? (bc ++ `baseChangeComulEffectivity)).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused base-change Hopf descent regression: effectivity opaque"
   let used := constsOfWithAuxProofs env [val] {}
   unless used.contains `VasiuICM.FamilyChartEqualizer.comulEffectivity_of_inRange_of_milnor do
@@ -141,7 +141,7 @@ run_cmd liftTermElabM do
 closed-embedding theorem, fed by the three ambient compatibilities. -/
 run_cmd liftTermElabM do
   let env ← getEnv
-  let some val := (env.find? (bc ++ `baseChangeAmbientHopfIdeal)).bind ConstantInfo.value?
+  let some val := (env.find? (bc ++ `baseChangeAmbientHopfIdeal)).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused base-change Hopf descent regression: Hopf ideal opaque"
   let used := constsOfWithAuxProofs env [val] {}
   unless used.contains (fam ++ `milnorAmbientHopfIdeal) do
@@ -160,7 +160,7 @@ Dedekind statement, and not a separate ad hoc computation. -/
 run_cmd liftTermElabM do
   let env ← getEnv
   let some val := (env.find? `VasiuICM.BaseChangeHopfChartPatching.gmAmbientHopfIdeal_eq_bot).bind
-      ConstantInfo.value?
+      (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
     | throwError "focused base-change Hopf descent regression: concrete instance opaque"
   let used := constsOfWithAuxProofs env [val] {}
   unless used.contains (bc ++ `dedekindBaseChangeAmbientHopfIdeal_eq_bot) do

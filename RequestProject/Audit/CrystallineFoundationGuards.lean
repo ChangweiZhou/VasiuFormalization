@@ -72,7 +72,7 @@ run_cmd liftTermElabM do
   let usesConstant (declName : Name) (needed : Name) : TermElabM Unit := do
     let some info := env.find? declName
       | throwError "crystalline foundation regression: `{declName}` is missing"
-    let some val := info.value?
+    let some val := (info.value? (allowOpaque := true))
       | throwError "crystalline foundation regression: `{declName}` has no value, so it \
           is no longer an actual construction"
     unless val.getUsedConstants.contains needed do

@@ -106,7 +106,7 @@ private partial def intrinsicUVEClosure (env : Environment) :
       | some ci =>
         let deps :=
           ci.type.getUsedConstants ++
-            (match ci.value? with
+            (match (ci.value? (allowOpaque := true)) with
               | some v => v.getUsedConstants
               | none => #[])
         let keep := deps.filter fun m =>
@@ -141,7 +141,7 @@ run_cmd do
   for n in intrinsicUVESourceFacing do
     let some ci := env.find? n
       | throwError "intrinsic UVE guard: the source-facing declaration {n} has disappeared"
-    let body := match ci.value? with | some v => toString v | none => ""
+    let body := match (ci.value? (allowOpaque := true)) with | some v => toString v | none => ""
     let full := toString ci.type ++ body
     for s in forbiddenText do
       if (full.splitOn s).length > 1 then
@@ -192,7 +192,7 @@ run_cmd do
         name with the intrinsic Messing boundary has disappeared"
   let some ci := env.find? ``Va3.Dieudonne.Messing.AbelianSchemeUniversalVectorExtensionExists
     | throwError "intrinsic UVE guard: the existence boundary has disappeared"
-  let body := match ci.value? with | some v => toString v | none => ""
+  let body := match (ci.value? (allowOpaque := true)) with | some v => toString v | none => ""
   if ((toString ci.type ++ body).splitOn "IsVectorGroup").length > 1 then
     throwError "intrinsic UVE guard: the existence boundary constrains the kernel by hand; \
       the kernel condition must come from `MessingVectorExtension` itself"

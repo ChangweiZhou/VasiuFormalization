@@ -5,6 +5,12 @@ import RequestProject.Reuse.WittCharPFrobeniusNilThetaWindowCokernelEquiv
 import RequestProject.Reuse.WittCharPFrobeniusNilThetaWindowTensorNaturality
 import RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowFunctor
 import RequestProject.Reuse.WittCharPUnitizationRelativeWindowCokernelMap
+
+-- Mathlib v4.31: instance search for these iterated tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these iterated tensor products is slower.
+set_option maxHeartbeats 1000000
 noncomputable section
 namespace VasiuICM
 open CategoryTheory TensorProduct

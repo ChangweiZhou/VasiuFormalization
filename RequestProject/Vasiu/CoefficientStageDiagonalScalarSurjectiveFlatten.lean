@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.CoefficientStageLeftFlattenTensorLiftSurjectiveNamed
 import RequestProject.Vasiu.TensorLiftOfCoefficientSurjective
 
+-- Mathlib v4.31: instance search for these iterated tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: elaborating these iterated tensor products is slower.
+set_option maxHeartbeats 1000000
+
 /-! Direct scalar-diagonal surjectivity to the SAME flattened diagonal.
 This avoids an intermediate actual-family nested ring alias. -/
 noncomputable section
