@@ -97,7 +97,7 @@ theorem projectiveIdealPowerGlobalSectionsKernelEquiv_transition {m n : ℕ} (h 
     (Scheme.IdealSheafData.inclusion (projectiveIdealPowerKernel_antitone N R I a h))
     (projectiveIdealPowerImageIso_transition_readback N R I a h)
   have ha := congrArg (fun f => f.appTop) hh
-  dsimp only at ha
+  try dsimp only at ha
   rw [Scheme.Hom.comp_appTop,Scheme.Hom.comp_appTop] at ha
   exact ConcreteCategory.congr_hom ha z
 

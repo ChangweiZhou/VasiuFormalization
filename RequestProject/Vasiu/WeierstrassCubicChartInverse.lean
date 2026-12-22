@@ -139,8 +139,9 @@ theorem chartToAffine_affineToChart (a : AffineCoordinateRing W) :
     apply Polynomial.ringHom_ext'
     · apply Polynomial.ringHom_ext
       · intro r
-        simpa [affinePolynomialToChart, chartToAffine_base, Polynomial.algebraMap_apply]
-          using ((Ideal.Quotient.mkₐ A (affineIdeal W)).commutes r).symm
+        have hSimpa := ((Ideal.Quotient.mkₐ A (affineIdeal W)).commutes r).symm
+        simp [affinePolynomialToChart, chartToAffine_base, Polynomial.algebraMap_apply] at hSimpa ⊢
+        exact hSimpa
       · simp [affinePolynomialToChart, affineX]
     · simp [affinePolynomialToChart, affineY]
   obtain ⟨p, rfl⟩ := Ideal.Quotient.mk_surjective a

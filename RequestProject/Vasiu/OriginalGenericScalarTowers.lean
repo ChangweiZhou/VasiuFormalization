@@ -32,7 +32,7 @@ theorem chartPolynomialFunctionField_comp_C (K : Type u) [Field K]
   have hc : (chartPolynomialRingEquiv K i j hij).toRingHom.comp Polynomial.C =
       structuralSectionMap K (p1Struct K) (Proj.basicOpen (P1Grading K) (Xc i)) := by
     ext k
-    have he : (chartEquiv (R := K) i j hij).symm (Polynomial.C k) = cst (Xc i) k := by
+    have he : (chartEquiv (R := K) i j hij).symm (Polynomial.C k) = cst (R := K) (Xc i) k := by
       apply (chartEquiv (R := K) i j hij).injective
       rw [RingEquiv.apply_symm_apply, chartEquiv_cst]
     change Proj.awayToSection _ _ ((chartEquiv (R := K) i j hij).symm (Polynomial.C k)) = _

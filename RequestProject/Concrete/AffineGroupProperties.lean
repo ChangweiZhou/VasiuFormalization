@@ -263,7 +263,7 @@ theorem IsFppfSurjective.baseChange {φ : AffineGroupHopf.Hom G H}
       = (tensorBaseChangeMap R S H.Coord G.Coord).toRingHom := by
     refine RingHom.ext fun x => ?_
     induction x using TensorProduct.induction_on with
-    | zero => simp
+    | zero => rw [map_zero, map_zero]
     | tmul s b =>
       show (φ.baseChange S) (s ⊗ₜ[R] b) = _
       rw [AffineGroupHopf.Hom.baseChange_tmul]

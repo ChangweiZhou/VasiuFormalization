@@ -30,7 +30,6 @@ theorem frameCoordinates_effective_unit_on_subopen
   have he : Hom.app μ V.left (1 : Γ(X,V.left)) =
       frameSectionsEquiv η hη V (X.presheaf.map i.op a) := hn
   rw [he,LinearEquiv.symm_apply_apply]
-  rfl
 
 /-- Multiplicative effective coefficients force the actual unit law on each
 subopen. This uses no regularity and makes no tensor/sheaf Hom identification. -/

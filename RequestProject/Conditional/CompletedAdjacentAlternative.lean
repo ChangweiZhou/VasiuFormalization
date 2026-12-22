@@ -70,7 +70,8 @@ theorem selectedCompletedFactorSection_comp (sec : C →ₐ[R] V) :
     letI := P.factor_algebra (selectedFactorIndex (P := P) sec)
     sec = (selectedCompletedFactorSection (P := P) sec).comp
       (P.factorProjection (selectedFactorIndex (P := P) sec)) := by
-  grind +locals
+  -- Mathlib v4.31: `grind` no longer closes this; it is the defining property of the choice.
+  exact (existsUnique_algFactor_of_map_to_local (P := P) sec).choose_spec.1.choose_spec
 
 /-- **Selected-factor faithfulness (§8).**  The actual selected section makes the
 factor structural map faithful whenever the base map to the local target is

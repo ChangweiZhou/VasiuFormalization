@@ -37,7 +37,7 @@ def presentationOverOfRestrict {X : Scheme.{u}} (M : X.Modules) (U : X.Opens)
     e.inverse.mapIso ((Scheme.Modules.overFunctorEquiv U).app M).symm ≪≫
       e.unitIso.symm.app (M.over U)
   exact SheafOfModules.Presentation.of_isIso.{u,u,u} J.hom
-    (pres.map e.inverse ηinv)
+    (pres.map e.inverse ηinv.symm)
 
 /-- Concrete affine-open presentations imply native quasicoherence. -/
 theorem isQuasicoherent_of_affine_restrict_presentations {X : Scheme.{u}}

@@ -1,5 +1,8 @@
 import RequestProject.Vasiu.OriginalAffineModelRestrictions
 
+-- Mathlib v4.31: elaboration here is slower.
+set_option maxHeartbeats 1000000
+
 /-! Identity and composition for the ACTUAL original restrictions after the
 chosen polynomial-model comparisons. No cocycle is assumed. -/
 noncomputable section

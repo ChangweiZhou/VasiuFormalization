@@ -61,7 +61,7 @@ theorem projectiveIdealQuotientCechComplex_d (q : ℕ) :
     ((projectiveIdealQuotientCechComplex N R I).d q (q+1)).hom =
       projectiveIdealQuotientCechDifferentialLinear N R I q := by
   unfold projectiveIdealQuotientCechComplex
-  rw [CochainComplex.of_d]
+  simp only [CochainComplex.of_d]
   rfl
 
 end VasiuICM
