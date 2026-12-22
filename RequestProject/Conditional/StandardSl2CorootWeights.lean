@@ -22,7 +22,7 @@ sum in corrected AE.3.**  This extends `BasedSl2StringSumData` by the explicit
 orientation `d - 1 - 2r` and its actual integral `H` action; it stores no
 aggregate submodule or character recovery. -/
 structure StandardSl2CorootWeightData where
-  strings : BasedSl2StringSumData R M
+  strings : BasedSl2StringSumData.{uR, uM, uL} R M
   corootWeight : (σ : strings.Label) → Fin (strings.dimension σ) → ℤ
   corootWeight_formula : ∀ σ r,
     corootWeight σ r = (strings.dimension σ : ℤ) - 1 - 2 * (r.val : ℤ)

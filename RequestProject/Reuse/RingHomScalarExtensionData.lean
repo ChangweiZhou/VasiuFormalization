@@ -13,8 +13,7 @@ def ringHomTensorCarrier : Type _ :=
   S ⊗[R] M
 
 def ringHomTensorAddCommGroup : AddCommGroup (ringHomTensorCarrier R S f M) :=
-  letI := f.toAlgebra
-  inferInstanceAs (AddCommGroup (S ⊗[R] M))
+  @TensorProduct.addCommGroup R _ S M _ _ f.toAlgebra.toModule _
 
 def ringHomTensorTargetModule :
     letI := ringHomTensorAddCommGroup R S f M

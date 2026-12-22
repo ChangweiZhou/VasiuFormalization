@@ -9,7 +9,8 @@ the local Hodge locus maps injectively to the ambient Siegel tangent quotient,
 and its image is exactly the image of the tensor-stabilizer Lie algebra.
 -/
 
-universe uK uH uT
+universe uK uH uT uAuxEq
+-- uAuxEq: universe that Lean 4.28 added to the structure below automatically (Lean 4.31 needs it named).
 
 namespace VasiuICM
 
@@ -46,7 +47,7 @@ structure HodgeLocusTensorEquationData where
   kodairaSpencer : SourceTangent →ₗ[k] AmbientLie ⧸ SiegelParabolicLie
   kodairaSpencer_injective : Function.Injective kodairaSpencer
   tensorEquations :
-    LinearizedTensorEquationData TensorLie SiegelParabolicLie
+    LinearizedTensorEquationData.{uK, uH, uAuxEq} TensorLie SiegelParabolicLie
   tangent_cut_out_by_tensor_equations :
     let _ := tensorEquations.targetAddCommGroup
     let _ := tensorEquations.targetModule

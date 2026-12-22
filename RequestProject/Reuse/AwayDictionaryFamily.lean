@@ -13,12 +13,12 @@ def awayDictionaryCarrier {L : Type u} (c : CommSemiring L) (x : L) : Type u :=
 def awayDictionaryMul {L : Type u} (c : CommSemiring L) (x : L) :
     Mul (awayDictionaryCarrier c x) := by
   letI := c
-  exact inferInstanceAs (Mul (Localization.Away x))
+  exact (inferInstance : Mul (Localization.Away x))
 
 def awayDictionaryAdd {L : Type u} (c : CommSemiring L) (x : L) :
     Add (awayDictionaryCarrier c x) := by
   letI := c
-  exact inferInstanceAs (Add (Localization.Away x))
+  exact (inferInstance : Add (Localization.Away x))
 
 def awayDictionaryImage {L : Type u} (c : CommSemiring L) (x a : L) :
     awayDictionaryCarrier c x := by

@@ -16,8 +16,8 @@ namespace WeierstrassCurve.Affine
 
 variable {R : Type*} [CommRing R]
 
-/-- Newer-Mathlib notation `W⁄S` for `WeierstrassCurve.Affine.baseChange W S`. -/
-scoped notation:max W:max "⁄" S:max => baseChange W S
+-- Mathlib v4.31.0 ships `WeierstrassCurve.Affine.baseChange` and its scoped notation `W⁄S`
+-- itself, so the local copies are removed.
 
 end WeierstrassCurve.Affine
 

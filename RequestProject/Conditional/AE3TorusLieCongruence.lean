@@ -12,7 +12,8 @@ used by the nilpotent-induction wrapper.
 
 namespace VasiuICM
 
-universe uR uM uH
+universe uR uM uH uAuxLift
+-- uAuxLift: universe that Lean 4.28 added to the structure below automatically (Lean 4.31 needs it named).
 variable {R : Type uR} [CommRing R]
 variable {M : Type uM} [AddCommGroup M] [Module R M]
 
@@ -129,7 +130,7 @@ theorem projectorKernel_commutator_mem_nextLayer_of_invariance
   constructor
   · have hA := I.displacement_mem_Lie x hx
     have hPi := I.projected_commutator_mem_Lie x hx
-    convert D.Lie.sub_mem hA hPi using 1 <;> noncomm_ring
+    convert D.Lie.sub_mem hA hPi using 1 <;> first | noncomm_ring | abel | rfl
   · exact I.kernel_commutator_mem_kernel x hx
 
 /-- Exact smooth square-zero lifting theorem, indexed by the actual smooth
@@ -176,7 +177,7 @@ structure ActualMaximalTorusTransitionData
       (x + (conjugator.A * x - x * conjugator.A))) ∈
         endomorphismIdealLayer N (j + 1)
   invariance : ActualProjectorInvarianceData D N j conjugator.A
-  smoothLift : SmoothGroupLieLiftData D N j conjugator.A
+  smoothLift : SmoothGroupLieLiftData.{uR, uM, uAuxLift} D N j conjugator.A
   actual_torus_transition :
     (∀ x ∈ D.TorusLie₁,
       (conjugator.A - D.projector conjugator.A) * x -
@@ -207,7 +208,7 @@ structure FiniteNilpotentTorusLieInductionActualData
   positive_exponent : 1 ≤ exponent
   nilpotent : N ^ exponent = ⊥
   agreement_one : TorusLieCongruentMod N 1 D.TorusLie₁ D.TorusLie₂
-  step : ∀ j, 1 ≤ j → j < exponent → ActualMaximalTorusTransitionData D N j
+  step : ∀ j, 1 ≤ j → j < exponent → ActualMaximalTorusTransitionData.{uR, uM, uAuxLift} D N j
 
 /-- `IsNilpotent N` supplies an explicit nilpotence exponent for the ideal. -/
 theorem exists_pow_eq_bot_of_isNilpotent (N : Ideal R) (hN : IsNilpotent N) :

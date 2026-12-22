@@ -13,7 +13,8 @@ identifies its conjugation with improvement to the next congruence layer.
 
 namespace VasiuICM
 
-universe uR uM uH
+universe uR uM uH uAuxStep
+-- uAuxStep: universe that Lean 4.28 added to the structure below automatically (Lean 4.31 needs it named).
 variable {R : Type uR} [CommRing R]
 variable {M : Type uM} [AddCommGroup M] [Module R M]
 
@@ -95,7 +96,7 @@ structure FiniteNilpotentTorusLieInductionData
   Agreement : ℕ → Prop
   actualEquality : Prop
   agreement_one : Agreement 1
-  stepData : ∀ j, 1 ≤ j → j < exponent → TorusLieInductionStepData D
+  stepData : ∀ j, 1 ≤ j → j < exponent → TorusLieInductionStepData.{uR, uM, uAuxStep} D
   step_current : ∀ j hj hje, (stepData j hj hje).currentAgreement = Agreement j
   step_next : ∀ j hj hje, (stepData j hj hje).nextAgreement = Agreement (j + 1)
   nilpotence_closes : Agreement exponent →
