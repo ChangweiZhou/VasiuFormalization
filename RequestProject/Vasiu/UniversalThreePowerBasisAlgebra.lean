@@ -5,7 +5,8 @@ import RequestProject.Vasiu.StandardModularUniversalCoordinateMarking
 elliptic curve. This asserts no surjectivity, nonempty fibre, prescribed-lower-
 marking alignment, or identification with an existing modular tower. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM.StandardModularUniversalProjectiveCurve
 open AlgebraicGeometry CategoryTheory NeronModelInfra StandardModularIntegralLevelThree

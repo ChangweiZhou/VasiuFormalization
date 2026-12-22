@@ -6,7 +6,8 @@ import RequestProject.Vasiu.OriginalThreeDivisibleDrinfeldLevels
 /-! Separation using actual ORIGINAL arithmetic indices 3*q^k. This is only
 injectivity of scalar residue data; no inverse-limit surjectivity is claimed. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM
 open ModularCurveLiteralSemantics StandardModularUniversalProjectiveCurve

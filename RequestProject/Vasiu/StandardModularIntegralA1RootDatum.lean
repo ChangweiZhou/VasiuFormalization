@@ -285,8 +285,8 @@ theorem diagonalTorus_comp_standardCorootCocharacter :
       fin_cases i <;> fin_cases j
       · exact (standardCorootCocharacter_torusCharacter R
           GL2SplitReductive.firstWeight).trans (by rfl)
-      · simp
-      · simp
+      · simp <;> first | exact map_zero _ | exact map_one _ | skip
+      · simp <;> first | exact map_zero _ | exact map_one _ | skip
       · exact (standardCorootCocharacter_torusCharacter R
           GL2SplitReductive.secondWeight).trans (by rfl)
     _ = _ := (StandardModularIntegralA1.coroot_entry R i j).symm

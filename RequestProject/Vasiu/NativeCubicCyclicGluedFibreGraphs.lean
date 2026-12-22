@@ -6,7 +6,8 @@ import RequestProject.Vasiu.AffineAutInvariantQuotientGraphIso
 /-! Literal inverse-labelled graphs of the actual global quotient and their
 original native local graph comparisons. No global fibre relation is assumed. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra
 namespace VasiuICM.WeierstrassCubic

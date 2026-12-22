@@ -3,7 +3,8 @@ import RequestProject.Vasiu.NativeBasisIdealUniversalSections
 /-! An actual full basis on any scheme test gives a map to the SAME native
 basis ideal, with exact original P/Q and base readbacks. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra GoodReductionJacobian
 namespace VasiuICM.CommGroupSchemeOver

@@ -20,8 +20,8 @@ open scoped TensorProduct
 open GL2AdjointBase
 
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
-
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 variable (p : ℕ) (hp : p.Prime)
 
 local notation "O" => IntLocalizedAt p hp

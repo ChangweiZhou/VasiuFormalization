@@ -6,7 +6,8 @@ import RequestProject.Vasiu.IntrinsicDrinfeldLowerBasis
 reduces to the identity when their literal lowered bases agree. This is a
 consequence of native column faithfulness, not a kernel-action premise. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian

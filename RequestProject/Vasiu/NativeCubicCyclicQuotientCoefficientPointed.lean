@@ -6,7 +6,8 @@ import RequestProject.Crystalline.MultiplicationByN
 section. The target is the native base-changed group over Spec S, not the
 original group incorrectly regarded as a group over the new base. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra
 namespace VasiuICM.WeierstrassCubic

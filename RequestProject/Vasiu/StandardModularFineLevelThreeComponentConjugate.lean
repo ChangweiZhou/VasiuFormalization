@@ -7,7 +7,8 @@ This does not yet assert geometric connectedness of a production component.
 -/
 
 noncomputable section
-set_option synthInstance.maxHeartbeats 200000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.StandardModularLevelThreeComponentConjugate
 open StandardModularFineLevelThreeScheme StandardModularLevelThreeComponentSplit
 open scoped TensorProduct

@@ -9,6 +9,9 @@ import Mathlib.Tactic.NormNum
 import Lean.Elab.Tactic.Omega
 import RequestProject.Concrete.LocalizedIntegers
 
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-!
 # Totally real number fields unramified at a prime
 

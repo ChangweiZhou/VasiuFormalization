@@ -5,7 +5,8 @@ import Mathlib.AlgebraicGeometry.Limits
 map into the constructed good locus. All disjointness/coverage hypotheses of
 the preceding geometric lemma are discharged by the same actual iso. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits

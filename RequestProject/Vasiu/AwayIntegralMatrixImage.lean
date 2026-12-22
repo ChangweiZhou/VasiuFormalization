@@ -3,7 +3,8 @@ import RequestProject.Vasiu.AwayPrincipalThreeResidueHom
 /-! Map an actual integral-product GL2 matrix into the ORIGINAL represented
 integral subgroup; the chosen integral lift is exactly the original matrix. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM
 open GeneralLinearTwoAwayFromPCompactness GeneralLinearCoordinate

@@ -9,7 +9,8 @@ integral normalization at every prime, including two. No division by two is
 used, and no preservation of a lattice is assumed. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 open scoped WithZero
 namespace VasiuICM.GL2Adjoint
 variable {F : Type} [Field F]

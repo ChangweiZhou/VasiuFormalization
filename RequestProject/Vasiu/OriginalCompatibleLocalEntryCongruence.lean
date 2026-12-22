@@ -5,7 +5,8 @@ import RequestProject.Vasiu.PadicResidueIntegerCongruence
 /-! Native reconstructed local entries have the prescribed congruence at every
 prime power dividing ANY original level, not merely the chosen test levels. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM
 open ModularCurveLiteralSemantics StandardModularUniversalProjectiveCurve

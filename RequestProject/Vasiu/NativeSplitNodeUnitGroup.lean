@@ -5,7 +5,8 @@ import RequestProject.Vasiu.NativeNodeSlopeAddition
 previous set equivalence is not used to define an alternative group law.
 -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM.NativeNodeSlopeParameterization
 open WeierstrassCurve WeierstrassCurve.Affine WeierstrassSingularShortNormalForms

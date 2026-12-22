@@ -8,7 +8,8 @@ Actual local finite étale cyclic quotients of the two native affine opens.
 These are the spectra of the actual invariant global-section rings, retaining
 the original coefficient base. Global gluing/elliptic descent is not asserted. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra
 namespace VasiuICM.WeierstrassCubic

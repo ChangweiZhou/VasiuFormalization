@@ -5,7 +5,8 @@ import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 locally standard smooth of the given relative dimension over the SAME base
 ring. This is the native appLE property, not an independently chosen algebra. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open CategoryTheory AlgebraicGeometry

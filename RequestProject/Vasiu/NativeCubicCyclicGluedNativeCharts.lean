@@ -4,7 +4,8 @@ import RequestProject.Vasiu.NativeCubicCyclicGluedProjectionPullbacks
 objects as domains. The explicit eqToHom is only the proven Fin2 scalar-index
 identification; no replacement quotient or source chart is chosen. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra
 namespace VasiuICM.WeierstrassCubic

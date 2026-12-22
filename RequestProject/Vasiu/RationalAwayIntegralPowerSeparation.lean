@@ -4,7 +4,8 @@ import RequestProject.Vasiu.RationalAwayPlacePrimeCoprime
 /-! Actual away integral-product elements are detected by the integer levels
 3*q^k at every original away place. No profinite/adelic equivalence is assumed. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open IsDedekindDomain
 namespace VasiuICM

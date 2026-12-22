@@ -25,8 +25,8 @@ open IsDedekindDomain
 namespace VasiuICM
 namespace MultiplicativeFiniteAdeleCompactness
 
-set_option synthInstance.maxHeartbeats 20000
-
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable local instance localContinuousAdd
     (v : HeightOneSpectrum ℤ) :
     ContinuousAdd (v.adicCompletionIntegers ℚ) :=

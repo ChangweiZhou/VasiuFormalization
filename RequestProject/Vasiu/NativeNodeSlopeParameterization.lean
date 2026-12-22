@@ -7,7 +7,8 @@ import Mathlib.Tactic.FieldSimp
 by slope t=y/x away from the two excluded tangent slopes. No group law claim.
 -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM.NativeNodeSlopeParameterization
 open WeierstrassCurve WeierstrassCurve.Affine

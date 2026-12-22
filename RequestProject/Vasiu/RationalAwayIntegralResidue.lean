@@ -5,7 +5,8 @@ import Mathlib.Data.ZMod.QuotientRing
 away integral product, constructed from native prime-power maps and CRT.
 Coprimality with p is retained; no all-original-index identification is made. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM
 

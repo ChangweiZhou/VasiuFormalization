@@ -6,7 +6,8 @@ import RequestProject.Crystalline.GroupSchemeOver
 The required tensor-square epimorphism is produced on the literal scheme
 product, not an additional hypothesis. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory
 open scoped CategoryTheory.MonObj

@@ -6,7 +6,8 @@ The lower three-kernel basis is derived from the original graph basis, and
 finite étale geometry converts the explicit group calculation back to that
 same graph-divisor definition. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian

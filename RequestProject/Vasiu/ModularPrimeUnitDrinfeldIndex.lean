@@ -6,7 +6,8 @@ import RequestProject.Vasiu.StandardModularGL2PrincipalLevel
 actual modular reflex-prime local ring and its original coefficient algebra.
 No reverse index identification or full-source conclusion is assumed. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM
 open ModularCurveLiteralSemantics StandardModularIntegralComponentBase

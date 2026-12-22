@@ -9,7 +9,8 @@ dimension reflects through an étale map onto a standard-smooth target chart.
 The target standard-smooth premise remains explicit; target smoothness is
 not asserted by this algebraic chart lemma. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM
 variable (R B A : Type) [CommRing R] [CommRing B] [CommRing A]

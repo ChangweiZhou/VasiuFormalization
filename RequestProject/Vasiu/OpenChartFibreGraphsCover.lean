@@ -4,7 +4,8 @@ import RequestProject.Vasiu.EtaleGraphStableOpenSaturation
 /-! Global graph coverage and disjointness from the actual local graph
 isomorphisms and the literal open chart fibre-product comparisons. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits
 namespace VasiuICM

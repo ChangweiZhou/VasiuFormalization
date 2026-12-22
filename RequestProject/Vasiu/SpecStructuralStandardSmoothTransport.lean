@@ -4,7 +4,8 @@ import Mathlib.RingTheory.RingHom.StandardSmooth
 /-! Exact ΓSpec transport of standard-smooth and standard-relative-dimension
 properties for the original structural scalar map of Spec.map φ. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory
 namespace VasiuICM

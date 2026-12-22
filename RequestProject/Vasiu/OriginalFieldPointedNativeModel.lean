@@ -7,7 +7,8 @@ pointed native Weierstrass model. Its produced open neighborhood contains the
 unique field-spectrum point, so is an isomorphism. The coefficient and carrier
 changes are the actual inverse-base-change constructions, not supplied models. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry

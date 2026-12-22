@@ -152,10 +152,13 @@ theorem selectedOneFactor_isInvariant (sec : C →ₐ[R] V)
   intro b hb; have := hInv; exact (by
   convert this.isInvariant ( ( oneFactorEquiv ( P := P ) sec hIndex ).symm b ) _;
   · constructor <;> intro h <;> simp_all +decide [ Algebra.smul_def ];
-  · intro g; specialize hb g; simp_all +decide [ Algebra.smul_def ] ;
-    convert rfl using 1;
-    simp +decide [ Algebra.smul_def, AlgEquiv.symm_apply_eq ];
-    convert rfl using 1);
+  · -- Lean 4.31: the action on the factor unfolds to this conjugate directly.
+    intro g
+    letI := P.factor_commRing (selectedFactorIndex (P := P) sec)
+    letI := P.factor_algebra (selectedFactorIndex (P := P) sec)
+    apply (oneFactorEquiv (P := P) sec hIndex).injective
+    rw [AlgEquiv.apply_symm_apply]
+    exact hb g);
 
 /-- A two-element finite type consists of any chosen pair of distinct elements. -/
 lemma eq_or_eq_of_card_two {ι : Type*} [Fintype ι] [DecidableEq ι]
@@ -257,7 +260,8 @@ theorem nonidentity_actsBySwap_under_selectedProductEquiv
       rw [ ← hcard, pow_card_eq_one ];
     simpa [ sq ] using! congr_arg ρ hq_sq;
   have hq_sq : ∀ (x : C), P.factorProjection (F.factorPermutation (ρ q) (selectedFactorIndex sec)) (ρ q x) = (F.factorEquiv (ρ q) (selectedFactorIndex sec)) (P.factorProjection (selectedFactorIndex sec) x) := by
-    grind +suggestions;
+    -- Lean 4.31: `grind +suggestions` no longer finds the projection compatibility field.
+    intro y; exact DFunLike.congr_fun (F.factorEquiv_comp_projection (ρ q) (selectedFactorIndex sec)) y
   simp +decide [ Prod.ext_iff, hq_sq ];
   convert congr_arg ( fun f => ( F.factorEquiv ( ρ q ) ( selectedFactorIndex sec ) ).symm f ) ( hq_sq ( ρ q x ) ) using 1;
   · simp +decide [ hq_sq ];
@@ -308,12 +312,20 @@ theorem orderTwoAction_trivial_or_quadratic
         simp +decide [ IsFractionRing.fieldEquivOfAlgEquiv ];
         try simp +decide [ IsFractionRing.ringEquivOfRingEquiv ];
         simp +decide [ IsLocalization.map ];
-      have := @isInvariant_fractionRing R E Q;
-      convert this.isInvariant y ( fun g => ?_ ) using 1;
-      exact MulSemiringAction.compHom _ ρ;
-      exact SMul.comp.smulCommClass ⇑ρ;
-      · exact hInv;
-      · convert hy_fixed g using 1;
+      -- Lean 4.31: supply the action instances up front instead of as `convert` goals.
+      letI : MulSemiringAction Q E := MulSemiringAction.compHom _ ρ
+      haveI : SMulCommClass Q R E := SMul.comp.smulCommClass ⇑ρ
+      haveI : Algebra.IsInvariant R E Q := hInv
+      have := isInvariant_fractionRing R E Q
+      have hmem := this.isInvariant y (fun g => by
+        have hg : MulSemiringAction.toAlgAut Q R E g = ρ g := by ext x; rfl
+        convert hy_fixed g using 1
+        show IsFractionRing.fieldEquivOfAlgEquivHom (A := R) (B := E) (FractionRing R)
+            (FractionRing E) (MulSemiringAction.toAlgAut Q R E g) y = _
+        rw [hg])
+      first
+        | exact hmem
+        | (obtain ⟨a, ha⟩ := hmem; exact ⟨a, ha⟩)
     · convert hTwo using 1
 
 /-- **Partial sectioned quadratic-normalization data (§13).**  This contains

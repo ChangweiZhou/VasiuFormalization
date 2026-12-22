@@ -6,7 +6,8 @@ import RequestProject.Vasiu.IntrinsicDrinfeldBasisBaseChangeLift
 image. The right side is the native baseChangeLiftSection of the literal old
 quotient image, so this retains arbitrary markings, not just the cyclic generators. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian
 namespace VasiuICM.WeierstrassCubic

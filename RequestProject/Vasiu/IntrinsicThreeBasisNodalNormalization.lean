@@ -6,7 +6,8 @@ point and produces an integral u=1 Deuring normalization in the non-good
 residue branch. The coefficient target has the stated valuation relation;
 no unproved quotient or repeated tower property is asserted. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory CategoryTheory.Limits NeronModelInfra GoodReductionJacobian

@@ -10,7 +10,8 @@ distinct. This algebraic lemma is intended for a weighted residue scaling,
 not as a standalone torsion-to-good-reduction criterion.
 -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.WeierstrassSplitThreeDivisionCubicRoots
 open WeierstrassCurve Polynomial
 variable {F : Type*} [Field F]

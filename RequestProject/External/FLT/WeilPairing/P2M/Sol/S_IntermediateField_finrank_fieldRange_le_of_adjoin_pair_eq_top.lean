@@ -13,8 +13,8 @@ import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 import Mathlib.FieldTheory.IntermediateField.Algebraic
 import RequestProject.External.FLT.P2MUtil
 import RequestProject.External.FLT.WeilPairing.Compat
-set_option synthInstance.maxHeartbeats 200000
-
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace P2MW.S_IntermediateField_finrank_fieldRange_le_of_adjoin_pair_eq_top
 
 open Polynomial IntermediateField

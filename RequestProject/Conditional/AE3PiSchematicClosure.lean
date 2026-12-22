@@ -1,6 +1,9 @@
 import RequestProject.Concrete.PiLocalizedFibre
 import RequestProject.Conditional.AE3PiLocalizationBase
 
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-!
 # The `π`-localized schematic-closure layer of Vasiu §4.3.6(3)
 

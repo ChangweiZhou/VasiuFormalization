@@ -3,7 +3,8 @@ import RequestProject.Vasiu.RationalAwayPrimePowerResidue
 /-! Opaque native local evaluation isolates dependent completion equivalences
 from the prime-power residue readback. The original residue constructor is retained. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM
 local instance (q : Nat.Primes) : Fact q.val.Prime := ⟨q.property⟩

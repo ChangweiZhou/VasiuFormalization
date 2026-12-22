@@ -3,7 +3,8 @@ import RequestProject.Vasiu.NativeCubicCyclicAffineChart
 /-! Universe-0 actual affine overlaps of the original cyclic-complement charts.
 Their restricted cyclic actions preserve these literal open subsets. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra GoodReductionJacobian
 open scoped CategoryTheory.MonObj

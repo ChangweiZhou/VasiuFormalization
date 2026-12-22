@@ -5,7 +5,8 @@ import RequestProject.Vasiu.WeierstrassCubicIntrinsicThreeBasisDisjoint
 /-! The literal difference of two target source representatives is the source
 full-basis section indexed by their exact upper-index difference. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian

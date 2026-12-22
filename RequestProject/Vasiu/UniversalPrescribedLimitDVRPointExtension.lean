@@ -7,7 +7,8 @@ invertible. The base map, good marked family, finite-stage lifts, and compatible
 limit lift are ALL produced. This is not a higher-dimensional healthy-scheme
 extension theorem and makes no identification with a separate abstract tower. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory
 namespace VasiuICM.StandardModularUniversalProjectiveCurve

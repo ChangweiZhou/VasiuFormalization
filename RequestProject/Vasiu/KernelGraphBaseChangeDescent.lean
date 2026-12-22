@@ -7,7 +7,8 @@ import Mathlib.AlgebraicGeometry.Morphisms.Etale
 étale surjective graph quotient. No flatness restriction on the new base,
 new invariant algebra, or independently supplied quotient comparison is used. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory CategoryTheory.Limits
 namespace VasiuICM

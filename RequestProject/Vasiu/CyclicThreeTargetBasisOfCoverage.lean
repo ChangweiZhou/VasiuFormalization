@@ -7,7 +7,8 @@ scheme and gives the original graph-divisor Drinfeld basis. Surjectivity is
 an explicit input here, discharged by the separate actual preimage cover in
 the original cyclic-map application. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian

@@ -291,8 +291,10 @@ theorem smooth_normal_unipotent_closedSubgroup_eq_trivial
       H.ideal.mkAlgHom a =
         algebraMap K B (Coalgebra.counit (R := K) a) := by
     have h := congrArg (fun z : (StandardGL2 K).Points B => z a) hqOne
-    simpa [q, u, AffineGroupHopf.Hom.pointsMap_apply,
-      AffineGroupHopf.Points.one_apply] using h
+    have hSimpa := h
+    simp [q, u, AffineGroupHopf.Hom.pointsMap_apply,
+      AffineGroupHopf.Points.one_apply] at hSimpa ⊢
+    exact hSimpa
   have hIdeal : H.ideal.toIdeal =
       HopfIdeal.augmentationIdeal K (StandardGL2 K).Coord := by
     apply le_antisymm

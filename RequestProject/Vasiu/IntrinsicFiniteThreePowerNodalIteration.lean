@@ -5,7 +5,8 @@ produced lower intrinsic bases. Each root of the original discriminant value
 is the value of an actual integral model; no abstract step or coherent tower
 is supplied as a hypothesis. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory NeronModelInfra GoodReductionJacobian WeierstrassCurve

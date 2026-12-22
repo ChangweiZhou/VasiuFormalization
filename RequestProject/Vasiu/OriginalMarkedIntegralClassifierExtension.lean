@@ -11,7 +11,8 @@ than assuming a coefficient map or a compatible classifying square.
 The full integral three-basis and actual marked generic comparison remain
 explicit inputs; neither is inferred merely from extended torsion sections. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory CategoryTheory.Limits NeronModelInfra
 namespace VasiuICM.AbelianSchemeCore

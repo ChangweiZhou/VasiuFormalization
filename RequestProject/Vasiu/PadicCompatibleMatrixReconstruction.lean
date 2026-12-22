@@ -4,7 +4,8 @@ import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 /-! Reconstruct both matrices and inverses from compatible finite GL2 matrices;
 native residue separation proves the inverse identities. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM
 

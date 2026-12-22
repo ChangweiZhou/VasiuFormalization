@@ -7,7 +7,8 @@ Its good DVR model and full integral three-marking are obtained from the actual
 all-level bases, then the fixed-ground classifier supplies the coefficient map.
 No model, marking extension, or classifying map is an extra input. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra GoodReductionJacobian
 namespace VasiuICM.StandardModularUniversalProjectiveCurve

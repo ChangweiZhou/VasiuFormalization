@@ -8,7 +8,8 @@ import RequestProject.Vasiu.NativeGroupHomDescentFiniteEtale
 native group laws. The proof cancels the actual finite étale quotient cover;
 no smoothness, rigidity, or newly transported group structure is used. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra
 open MonoidalCategory CartesianMonoidalCategory

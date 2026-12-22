@@ -14,7 +14,8 @@ the integral finite-etale Galois base required by Va3 source data.
 -/
 
 noncomputable section
-set_option synthInstance.maxHeartbeats 200000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 open Polynomial
 namespace VasiuICM.StandardModularComponentField
 def polynomial : ℚ[X] := X^2 + X + 1

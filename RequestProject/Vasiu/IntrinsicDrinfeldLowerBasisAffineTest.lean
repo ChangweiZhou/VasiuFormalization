@@ -4,7 +4,8 @@ import RequestProject.Vasiu.IntrinsicDrinfeldBasisBaseChangeLift
 /-! Lower full bases on an actual affine test of the SAME group, via its
 native base change. No identity-test substitution is silently assumed. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian

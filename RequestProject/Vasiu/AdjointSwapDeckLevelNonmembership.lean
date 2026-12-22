@@ -4,7 +4,8 @@ import RequestProject.Vasiu.AdjointSwapDeckResidueObstruction
 This is not a statement about rational double-quotient equivalence. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.AdjointSwapDeckResidueObstruction
 open ModularCurveShimura GeneralLinearCoordinate AffineGroupHopf
 open StandardModularPeriodUniformization StandardModularDeckLift

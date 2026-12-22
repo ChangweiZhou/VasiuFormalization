@@ -6,7 +6,8 @@ Only the selected combination must be a unit; neither chart value is assumed
 to be a global unit. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.GL2Adjoint
 open AffineGroupHopf IdempotentQuotientChartGluing
 variable {R : Type} [CommRing R] [Algebra ℚ R]

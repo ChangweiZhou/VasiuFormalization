@@ -6,7 +6,8 @@ import RequestProject.Crystalline.IntrinsicDrinfeldBasisSplit
 that test into the clopen basis locus. The same literal kernel splitting is
 used, with direct/iterated pullbacks compared by their genuine iso. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian
 namespace VasiuICM.CommGroupSchemeOver

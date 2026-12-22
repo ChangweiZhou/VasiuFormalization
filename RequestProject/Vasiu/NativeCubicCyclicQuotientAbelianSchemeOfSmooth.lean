@@ -11,7 +11,8 @@ geometry is produced: properness needs no Noetherian assumption because
 smoothness gives local finite type, and universal closedness and separatedness
 were proved independently. This is not a smoothness-descent theorem. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra
 namespace VasiuICM.WeierstrassCubic

@@ -4,7 +4,8 @@ import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 /-! An actual integral split polynomial and its actual integral points select a
 point with singular residue. No reduction group law is assumed. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.SplitThreeDivisionSingularPointSelection
 open WeierstrassCurve Polynomial
 variable {R : Type*} [CommRing R] [IsLocalRing R]

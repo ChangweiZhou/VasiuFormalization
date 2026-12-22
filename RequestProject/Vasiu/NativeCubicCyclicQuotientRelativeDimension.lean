@@ -7,7 +7,8 @@ only on its actual target smoothness. This leaf does not prove smoothness.
 Its source relative dimension and finite étale covering are already produced.
 The scope is explicitly Type 0, matching the actual quotient construction. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra
 namespace VasiuICM.WeierstrassCubic

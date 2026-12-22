@@ -7,7 +7,8 @@ from uniqueness, and the actual native limit universal property glues them.
 Only the already constructed coefficient extension and its exact generic
 readback are inputs; no infinite-level extension property is assumed. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory CategoryTheory.Limits Opposite
 namespace VasiuICM.StandardModularUniversalProjectiveCurve

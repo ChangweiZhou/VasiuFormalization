@@ -6,7 +6,8 @@ import RequestProject.Vasiu.AffineAutInvariantQuotientGraphIso
 /-! Universe-0 actual overlap quotient property, deduced from the original
 native family, full basis, unit level and proved graph isomorphism. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra
 namespace VasiuICM.WeierstrassCubic

@@ -9,7 +9,8 @@ algebra map is the native q.appTop. A source point supplies nontriviality.
 Only target STANDARD smoothness is explicit: this lemma does not assert that
 the original quotient has yet been proved smooth. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory
 namespace VasiuICM

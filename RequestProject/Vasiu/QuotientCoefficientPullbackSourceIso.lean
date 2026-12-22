@@ -5,7 +5,8 @@ import Mathlib.CategoryTheory.Limits.Shapes.Pullback.Pasting
 source. This is obtained from the proved source cartesian square and native
 pullback pasting, with exact projections and action equivariance. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory CategoryTheory.Limits
 namespace VasiuICM

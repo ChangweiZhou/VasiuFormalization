@@ -24,8 +24,8 @@ namespace VasiuICM
 namespace StandardModularAdjointCompactness
 
 set_option linter.unusedSectionVars false
-set_option synthInstance.maxHeartbeats 20000
-
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable local instance gl3Hopf :
     HopfAlgebra ℚ (GeneralLinearCoordinate.Coordinate (Fin 3) ℚ) :=
   GeneralLinearCoordinate.hopfAlgebra (Fin 3) ℚ

@@ -1,5 +1,8 @@
 import Mathlib
 
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-!
 # The Jacobian independence criterion
 

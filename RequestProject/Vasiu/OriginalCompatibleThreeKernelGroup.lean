@@ -4,7 +4,8 @@ import RequestProject.Vasiu.OriginalThreeKernelReduction
 Its elements are actual coherent matrix families. This is not identified with
 a compact-open adelic subgroup and carries no asserted full adelic action. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM.StandardModularUniversalProjectiveCurve
 variable (R : Type) [CommRing R]

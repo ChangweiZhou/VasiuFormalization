@@ -7,7 +7,8 @@ coefficient-changed elliptic cubic. Full graph basis is produced by actual
 test pullback and coefficient-cartesian transport, with no field, flatness,
 Noetherian, or supplied new-basis premise. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra
 namespace VasiuICM.WeierstrassCubic

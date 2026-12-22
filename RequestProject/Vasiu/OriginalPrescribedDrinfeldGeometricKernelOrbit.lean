@@ -5,7 +5,8 @@ import RequestProject.Vasiu.OriginalPrescribedDrinfeldKernelMapOverTransition
 form a unique orbit under the actual reduction-kernel maps. The matrix is
 produced from both full bases and their equal lower markings. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra GoodReductionJacobian
 namespace VasiuICM.StandardModularUniversalProjectiveCurve

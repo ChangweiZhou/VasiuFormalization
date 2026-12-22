@@ -5,7 +5,8 @@ import RequestProject.Vasiu.IntrinsicThreeBasisSwap
 labels. Its column-combination sections therefore retain the full intrinsic
 basis predicate; no change-of-basis hypothesis is supplied. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian

@@ -7,7 +7,8 @@ of the existing actual modular boundary. The branch uses the original smooth
 asserted. This certificate is not special-point reciprocity or canonical descent. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.StandardModularActualGenericBoundary
 open ModularCurveLiteralSemantics ModularCurveShimura
 open StandardModularExactGenericPackage StandardModularExactGenericObjects

@@ -10,7 +10,8 @@ collision exclusion, and no semistability/good-reduction assertion is made.
 The x proof uses the native leading coefficient 3 and rational root theorem.
 -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.WeierstrassThreeDivisionIntegralCoordinates
 open WeierstrassCurve Polynomial
 variable {R K : Type*} [CommRing R] [IsDomain R] [IsDiscreteValuationRing R]

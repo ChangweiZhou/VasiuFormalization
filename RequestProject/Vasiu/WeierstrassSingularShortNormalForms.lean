@@ -10,8 +10,8 @@ reduction, split-node, or good-reduction theorem is asserted here. The native
 `toShortNF` already supplies the preceding coordinate change for arbitrary curves.
 -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
-
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.WeierstrassSingularShortNormalForms
 open WeierstrassCurve
 variable {F : Type*} [Field F]

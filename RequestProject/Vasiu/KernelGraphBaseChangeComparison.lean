@@ -7,7 +7,8 @@ comparison with the literal pullback quotient. Both quotient universal
 properties are derived here from the finite étale maps and graph isomorphisms;
 no target comparison or base-change exactness assertion is an input. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory CategoryTheory.Limits
 namespace VasiuICM

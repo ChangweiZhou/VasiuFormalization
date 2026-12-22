@@ -5,7 +5,8 @@ point. Its scaling unit is literally 1. No integrality of the tangent slope
 or reduction condition is assumed in this field-level calculation.
 -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM.NativeThreeTorsionTangentNormalization
 open WeierstrassCurve WeierstrassCurve.Affine

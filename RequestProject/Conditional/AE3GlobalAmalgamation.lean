@@ -22,7 +22,7 @@ by the actual closure of `H₀'` and by the constructed global group.
 
 namespace VasiuICM
 
-universe u
+universe u uAm
 
 namespace FiniteAffineAmalgamDiagram
 
@@ -32,7 +32,8 @@ actual closed subgroup of an actual ambient affine group over `D.R`. -/
 structure AmalgamatedClosedEmbeddingData (D : FiniteAffineAmalgamDiagram)
     (L : D.LocalAffineGroupDescentData)
     (E : D.AffineGroupDescentEffectivity L) where
-  ambient : AffineGroupHopf D.R
+  -- Lean 4.31: name the ambient coordinate universe, no longer inferred for fields.
+  ambient : AffineGroupHopf.{_, uAm} D.R
   descendedIdeal : HopfIdeal D.R ambient.Coord
   descendedCoordEquiv :
     (ambient.Coord ⧸ descendedIdeal.toIdeal) ≃ₐc[D.R]

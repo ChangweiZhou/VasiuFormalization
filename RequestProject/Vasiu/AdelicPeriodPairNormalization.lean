@@ -5,7 +5,8 @@ import RequestProject.Vasiu.StandardModularFullLevelSaturation
 rational/integral factorization used in adelicPeriodClassifyingMap. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.StandardModularPeriodUniformization
 open ModularCurveShimura StandardModularFullLevelReduction
 open StandardModularHodgePeriod

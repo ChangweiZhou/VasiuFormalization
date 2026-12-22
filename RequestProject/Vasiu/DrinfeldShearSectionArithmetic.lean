@@ -3,7 +3,8 @@ import RequestProject.Crystalline.IntrinsicDrinfeldBasisSwap
 /-! The actual section arithmetic of the elementary shear (P,Q)↦(P+kQ,Q).
 No general linear-group action or replacement of the original sections. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian

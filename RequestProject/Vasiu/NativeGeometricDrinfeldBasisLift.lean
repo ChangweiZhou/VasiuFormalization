@@ -6,7 +6,8 @@ field lifts through [3] to a full 3N-basis when 3 divides N and both integers
 are invertible. Actual finite/surjective multiplication supplies the lifts;
 no chosen higher basis or rank premise is assumed. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian

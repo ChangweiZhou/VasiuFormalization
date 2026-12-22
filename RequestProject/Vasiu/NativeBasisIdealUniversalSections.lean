@@ -4,7 +4,8 @@ import RequestProject.Vasiu.NativeBasisTorsionPairMap
 /-! Literal universal sections and finite étale structure of the native
 basis cut for an arbitrary smooth relative curve group over an affine base. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra GoodReductionJacobian
 namespace VasiuICM.CommGroupSchemeOver

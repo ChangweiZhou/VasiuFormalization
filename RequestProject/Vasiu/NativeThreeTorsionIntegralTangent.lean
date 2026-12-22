@@ -5,7 +5,8 @@ import Mathlib.Algebra.Polynomial.Degree.IsMonicOfDegree
 /-! Actual tangent integrality, derived from the monic quadratic forced by
 native order three. No tangent-integrality premise or reduction conclusion. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM.NativeThreeTorsionTangentNormalization
 open WeierstrassCurve Polynomial

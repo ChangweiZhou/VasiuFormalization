@@ -17,8 +17,8 @@ namespace GL2AdjointSplitReductive
 open scoped TensorProduct Matrix
 
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
-
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 local notation "O" => ℚ
 local notation "GL2" => GeneralLinearCoordinate.affineGroup (Fin 2) O
 local notation "PGL2" => GL2Adjoint.pgl2
@@ -401,7 +401,7 @@ theorem oneAxisDiagonal_entry (i j : Fin 2) :
   split_ifs with hij hi
   · exact firstAxis_firstCharacter
   · exact firstAxis_secondCharacter
-  · simp
+  · simp <;> first | exact map_zero _ | exact map_one _ | skip
 
 abbrev TorusCoord := (splitTorus O 1).Coord
 
@@ -439,8 +439,8 @@ theorem oneAxisMatrixUnit_entry (i j : Fin 2) :
     oneAxisMatrix i j
   fin_cases i <;> fin_cases j
   · exact firstAxis_firstCharacter
-  · simp [GL2SplitReductive.diagonalMatrix, oneAxisMatrix]
-  · simp [GL2SplitReductive.diagonalMatrix, oneAxisMatrix]
+  · simp [GL2SplitReductive.diagonalMatrix, oneAxisMatrix] <;> first | exact map_zero _ | exact map_one _ | skip
+  · simp [GL2SplitReductive.diagonalMatrix, oneAxisMatrix] <;> first | exact map_zero _ | exact map_one _ | skip
   · exact firstAxis_secondCharacter
 
 theorem map_universalMatrix_oneAxis :
@@ -947,7 +947,7 @@ theorem inverseOneAxisDiagonal_entry (i j : Fin 2) :
     exact firstAxis_neg_firstCharacter
   · rw [GL2SplitReductive.torusCharacter_antipode]
     exact firstAxis_neg_secondCharacter
-  · simp
+  · simp <;> first | exact map_zero _ | exact map_one _ | skip
 
 theorem multiplyThreeMaps_entry_oneAxis
     (f : GeneralLinearCoordinate.Coordinate (Fin 2) O →ₐ[O] TC)
@@ -1034,6 +1034,7 @@ theorem upperRootWeightMap_entry_oneAxis (i j : Fin 2) :
         (GeneralLinearCoordinate.entry (Fin 2) O i j)) = _
   rw [GL2SplitReductive.upperPullback_entry]
   fin_cases i <;> fin_cases j <;> simp
+  all_goals first | exact map_zero _ | exact map_one _ | skip
 
 theorem lowerRootWeightMap_entry_oneAxis (i j : Fin 2) :
     AffineGroupHopf.rootWeightMap lowerWeightOne
@@ -1049,6 +1050,7 @@ theorem lowerRootWeightMap_entry_oneAxis (i j : Fin 2) :
         (GeneralLinearCoordinate.entry (Fin 2) O i j)) = _
   rw [GL2SplitReductive.lowerPullback_entry]
   fin_cases i <;> fin_cases j <;> simp
+  all_goals first | exact map_zero _ | exact map_one _ | skip
 
 theorem oneAxis_upperRoot_weight :
     AffineGroupHopf.torusConjugationMap (oneAxisDiagonal)

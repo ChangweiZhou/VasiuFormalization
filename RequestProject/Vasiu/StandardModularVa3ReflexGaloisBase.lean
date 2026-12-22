@@ -43,7 +43,8 @@ finite-level modular scheme.
 -/
 
 noncomputable section
-set_option synthInstance.maxHeartbeats 200000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 set_option maxHeartbeats 800000
 
 open CategoryTheory AlgebraicGeometry

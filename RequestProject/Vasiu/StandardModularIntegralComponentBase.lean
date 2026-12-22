@@ -22,7 +22,8 @@ Va3 production components are not asserted here.
 -/
 
 noncomputable section
-set_option synthInstance.maxHeartbeats 200000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 open Polynomial
 namespace VasiuICM.StandardModularIntegralComponentBase
 variable (R : Type*) [CommRing R]

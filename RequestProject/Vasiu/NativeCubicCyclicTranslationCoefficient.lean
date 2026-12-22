@@ -6,7 +6,8 @@ import RequestProject.Vasiu.IntrinsicBasisCyclicTranslation
 Torsion identities are only the typing witnesses of the native index hom;
 all label readbacks are proved from the original marked sections. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian
 open scoped CategoryTheory.MonObj

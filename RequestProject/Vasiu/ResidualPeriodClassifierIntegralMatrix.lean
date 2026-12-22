@@ -6,7 +6,8 @@ with reduction(A) * g = h. Entrywise integer lifts of residual markings are
 used only as coefficient vectors, never as purported integral GL2 lifts. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.StandardModularPeriodUniformization
 open ModularCurveShimura StandardModularPeriodWeierstrass StandardModularEllipticLattice
 open StandardModularHodgePeriod PeriodLatticeVariableChangeWitness

@@ -3,7 +3,8 @@ import RequestProject.Vasiu.TwoOpenChartGluingIntersection
 /-! The source chart is the actual preimage of its glued target chart when
 the two local preimages of the common overlap have been proved. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory CategoryTheory.Limits
 namespace VasiuICM

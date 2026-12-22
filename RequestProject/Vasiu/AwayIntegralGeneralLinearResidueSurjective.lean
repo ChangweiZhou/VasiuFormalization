@@ -6,7 +6,8 @@ import RequestProject.External.FLT.IntegerMatrixLifting
 lift determinant as an actual product unit, then lift the SL2 part over integers.
 No GL2(Z) surjectivity or coherent-evaluation surjectivity is assumed. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM
 open IntegralMatrixReduction

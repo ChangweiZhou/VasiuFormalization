@@ -4,7 +4,8 @@ import RequestProject.Vasiu.IntrinsicAllThreePowerGoodReduction
 3-power levels. The exponent-zero valuation root is the original value itself;
 no level-one basis or coherent infinite tower is added to the hypotheses. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory NeronModelInfra GoodReductionJacobian WeierstrassCurve

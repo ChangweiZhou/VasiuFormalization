@@ -2,7 +2,8 @@ import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 
 /-! Assemble actual matrix units and their inverses pointwise. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM
 

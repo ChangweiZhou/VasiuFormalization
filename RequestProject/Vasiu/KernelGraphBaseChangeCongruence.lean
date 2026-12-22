@@ -4,7 +4,8 @@ import RequestProject.Vasiu.KernelRelationTranslationOpenCover
 proved graph quotient. The local cover is pulled from the ORIGINAL graph
 isomorphism; no base-changed graph decomposition or fibre-point claim is assumed. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory CategoryTheory.Limits
 namespace VasiuICM

@@ -8,7 +8,8 @@ The independently proved universe-general cover/action/graph results are unchang
 Named actual cyclic-complement chart and its original-base action.
 All geometric instances are produced from the native elliptic cubic. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian
 open scoped CategoryTheory.MonObj

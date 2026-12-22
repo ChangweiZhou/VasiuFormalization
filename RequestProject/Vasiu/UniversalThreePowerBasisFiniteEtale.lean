@@ -3,7 +3,8 @@ import RequestProject.Vasiu.UniversalThreePowerBasisIdealIso
 /-! Finite étaleness of the SAME selected coefficient algebra, transported
 through the proved section-preserving native basis-cut isomorphism. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory
 namespace VasiuICM.StandardModularUniversalProjectiveCurve

@@ -8,6 +8,9 @@ import RequestProject.Concrete.AdelicLevel
 import RequestProject.Concrete.GenericFibreLocalization
 import RequestProject.Concrete.SplitTorusBaseChange
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-!
 # The corrected source data of the good Hodge cover (Vasiu §6.5.1, Theorem 6.5.1.1)
 
@@ -853,7 +856,7 @@ def space : SymplecticSpaceContext.{0} 5 prime_five where
 
 /-- The actual good-lattice context of the model, indexed by the actual group
 `G(ℚ)` of rational points of the actual represented group. -/
-def goodContext : GoodLatticeSourceContext.{0} 5 prime_five (G.Points ℚ) where
+noncomputable def goodContext : GoodLatticeSourceContext.{0} 5 prime_five (G.Points ℚ) where
   embedding :=
     { space := space
       f := 1

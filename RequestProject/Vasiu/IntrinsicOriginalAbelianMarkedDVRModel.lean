@@ -6,7 +6,8 @@ The good model and its native three-torsion geometry are produced from the
 all-finite-level bases, and its FULL integral three-marking is produced by
 proper extension of the native basis cut. Exact P/Q comparison is retained. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra GoodReductionJacobian
 namespace VasiuICM.AbelianSchemeCore

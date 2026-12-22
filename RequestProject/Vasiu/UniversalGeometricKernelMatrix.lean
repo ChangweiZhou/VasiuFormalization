@@ -6,7 +6,8 @@ import RequestProject.Vasiu.UniversalGeometricCompatibleUpperBasis
 of the same universal family whose lowered markings agree. The native field
 result is transported through the literal base change, not a supplied model. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory CategoryTheory.Limits NeronModelInfra GoodReductionJacobian
 namespace VasiuICM.StandardModularUniversalProjectiveCurve

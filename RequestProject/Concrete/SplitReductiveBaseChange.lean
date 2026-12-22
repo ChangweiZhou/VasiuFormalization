@@ -982,7 +982,13 @@ theorem AffineGroupHopf.SplitReductiveDatum.baseChange_generated_of_closedSubgro
         rfl
       rw [hcalc] at hz
       apply torusInj
-      exact (splitTorusBaseChangeEquiv k S D.rank).injective (by simpa using! hz)
+      have htb0 : ((splitTorus k D.rank).toBaseChange S) 0 = 0 := by
+        first
+          | exact map_zero _
+          | (show Algebra.TensorProduct.includeRight (0 : (splitTorus k D.rank).Coord) = 0; exact map_zero _)
+          | (simp only [AffineGroupHopf.toBaseChange, Algebra.TensorProduct.includeRight_apply]; exact TensorProduct.tmul_zero _ _)
+          | rfl
+      exact (splitTorusBaseChangeEquiv k S D.rank).injective (hz.trans (by rw [htb0]; exact (map_zero _).symm))
     · intro α hα a ha
       have hmem : G.toBaseChange S a ∈ H.ideal.toIdeal := by
         have hbase : G.toBaseChange S a ∈ (K.baseChange S).ideal.toIdeal :=
@@ -1002,7 +1008,7 @@ theorem AffineGroupHopf.SplitReductiveDatum.baseChange_generated_of_closedSubgro
         rfl
       rw [hcalc] at hz
       apply rootInj
-      exact (additiveGroupBaseChangeEquiv k S).injective (by simpa using! hz)
+      exact (additiveGroupBaseChangeEquiv k S).injective (by rw [map_zero]; exact hz)
   rw [← descent.baseChange_contract H]
   rw [AffineGroupHopf.ClosedSubgroup.baseChange_ideal, HopfIdeal.baseChange_toIdeal, hK]
   simp [HopfIdeal.baseChangeIdeal]

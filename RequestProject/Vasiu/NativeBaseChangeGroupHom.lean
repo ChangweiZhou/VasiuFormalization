@@ -3,7 +3,8 @@ import RequestProject.Crystalline.MultiplicationByN
 /-! The native pullback functor maps actual group homomorphisms to the native
 base-changed group structures, with the literal first-projection readback. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory
 open scoped CategoryTheory.MonObj

@@ -4,7 +4,8 @@ import Mathlib.CategoryTheory.Iso
 The application supplies the actual saturated-restriction descent theorems;
 this lemma does not assert existence of any geometric quotient. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u v w
 open CategoryTheory

@@ -17,6 +17,9 @@ import Mathlib.RingTheory.Localization.FractionRing
 import Mathlib.Tactic.FieldSimp
 import RequestProject.External.FLT.WeilPairing.Compat
 
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 open Polynomial
 open scoped Polynomial.Bivariate
 

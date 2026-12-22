@@ -3,7 +3,8 @@ import RequestProject.Vasiu.UniversalThreePowerBasisTransition
 /-! The actual universal higher marking lowered to level three, on the
 same coefficient test and the same elliptic family. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra GoodReductionJacobian
 namespace VasiuICM.StandardModularUniversalProjectiveCurve

@@ -27,8 +27,8 @@ namespace MultiplicativeAwayFromPCompactness
 
 variable {ell : ℕ} {hell : ell.Prime}
 
-set_option synthInstance.maxHeartbeats 20000
-
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable local instance localContinuousAdd
     (v : RationalAwayFromPPlaces ell) :
     ContinuousAdd (v.1.adicCompletionIntegers ℚ) :=

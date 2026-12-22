@@ -6,7 +6,8 @@ The test class is retained only as the original carrier's tag. No reciprocity,
 canonical descent, or arbitrary model-boundary identification is asserted. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 open CategoryTheory AlgebraicGeometry
 namespace VasiuICM.StandardModularLevelThreeGenericScheme
 open CanonicalShimuraModel ModularCurveShimura ModularCurveLiteralSemantics

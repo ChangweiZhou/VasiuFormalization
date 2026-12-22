@@ -3,7 +3,8 @@ import RequestProject.Vasiu.NativeCubicCyclicLocalQuotientPreimageCases
 /-! The actual local chart quotient maps and their exact preimages of the
 gluing overlap arrows. The latter are the already proved saturated overlaps. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra
 namespace VasiuICM.WeierstrassCubic

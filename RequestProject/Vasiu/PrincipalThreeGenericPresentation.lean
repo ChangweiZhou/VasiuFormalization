@@ -7,7 +7,8 @@ Deligne-Hom quotient and a proved arithmetic projection square. This adds no
 healthy-regular EP, source construction, reciprocity, or all-level semantics. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.StandardModularGenericMapPackageCore
 open CategoryTheory AlgebraicGeometry
 open GL2Adjoint ModularCurveShimura ModularCurveLiteralSemantics

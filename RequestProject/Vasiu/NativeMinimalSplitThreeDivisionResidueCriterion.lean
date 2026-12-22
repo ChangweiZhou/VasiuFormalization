@@ -6,7 +6,8 @@ Delta and c4 cannot both vanish in the residue field. This gives the disjunction
 Delta unit or c4 unit, not good reduction: the nodal case remains possible.
 -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM
 open WeierstrassCurve Polynomial
 open WeierstrassSingularShortNormalForms

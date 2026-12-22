@@ -4,7 +4,8 @@ import RequestProject.Crystalline.DrinfeldSectionArithmetic
 /-! Literal column combinations of the original scheme sections. The matrix
 acts on BOTH coefficient indices by the explicitly checked pair action. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian

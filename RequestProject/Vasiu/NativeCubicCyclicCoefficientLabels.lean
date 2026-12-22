@@ -3,7 +3,8 @@ import RequestProject.Vasiu.NativeCubicCyclicCoefficientBasis
 /-! Literal original modular labels under the canonical coefficient lift.
 The equality is of actual scheme morphisms, including all nonreduced tests. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian
 namespace VasiuICM.WeierstrassCubic

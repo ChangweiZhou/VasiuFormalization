@@ -10,8 +10,8 @@ universe u
 
 variable {R : Type u} [CommRing R] [IsDomain R]
 
-set_option synthInstance.maxHeartbeats 200000
-
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 local notation "GL2" => GeneralLinearCoordinate.affineGroup (Fin 2) R
 local notation "GM" => AffineGroupHopf.multiplicativeGroup R
 local notation "T2" => splitTorus R 2
@@ -229,7 +229,7 @@ theorem torusToGL2_entry (i j : Fin 2) :
     rfl
   · rw [snd_torus_apply]
     rfl
-  · simp
+  · simp <;> first | exact map_zero _ | exact map_one _ | skip
 
 @[simp]
 theorem inverseTorusToGL2_entry (i j : Fin 2) :
@@ -252,7 +252,7 @@ theorem inverseTorusToGL2_entry (i j : Fin 2) :
   · rw [GL2SplitReductive.torusCharacter_antipode]
     rw [AffineGroupHopf.snd_apply]
     exact torusCharacter_neg_liftWeight GL2SplitReductive.secondWeight |>.symm
-  · simp
+  · simp <;> first | exact map_zero _ | exact map_one _ | skip
 
 theorem gl2_comul_entry (i j : Fin 2) :
     (GL2).comulAlgHom (GeneralLinearCoordinate.entry (Fin 2) R i j) =
@@ -361,6 +361,7 @@ theorem upperRootWeightMap_entry (i j : Fin 2) :
         (GeneralLinearCoordinate.entry (Fin 2) R i j)) = _
   rw [GL2SplitReductive.upperPullback_entry]
   fin_cases i <;> fin_cases j <;> simp
+  all_goals first | exact map_zero _ | exact map_one _ | skip
 
 theorem lowerRootWeightMap_entry (i j : Fin 2) :
     AffineGroupHopf.rootWeightMap lowerWeight
@@ -376,6 +377,7 @@ theorem lowerRootWeightMap_entry (i j : Fin 2) :
         (GeneralLinearCoordinate.entry (Fin 2) R i j)) = _
   rw [GL2SplitReductive.lowerPullback_entry]
   fin_cases i <;> fin_cases j <;> simp
+  all_goals first | exact map_zero _ | exact map_one _ | skip
 
 theorem upperRoot_weight_onGL2 :
     AffineGroupHopf.torusConjugationMap (torusToGL2 (R := R))
@@ -749,7 +751,7 @@ theorem lowerRoot_weight :
 
 theorem sum_smul_counit
     {A : Type u} [CommRing A] [Algebra R A] [Coalgebra R A]
-    {a : A} (repr : Coalgebra.Repr R a) :
+    {ι : Type*} {a : A} (repr : Coalgebra.Repr R a ι) :
     ∑ i ∈ repr.index, repr.left i *
         algebraMap R A (Coalgebra.counit (R := R) (repr.right i)) = a := by
   have h := Coalgebra.sum_tmul_counit_eq repr

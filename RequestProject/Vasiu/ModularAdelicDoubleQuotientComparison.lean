@@ -6,7 +6,8 @@ The represented Hodge action and adelic coefficient map are constructed, not
 supplied. This is a complex-point certificate, not a reciprocity theorem. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM
 open ModularCurveShimura StandardModularHodgePeriod
 

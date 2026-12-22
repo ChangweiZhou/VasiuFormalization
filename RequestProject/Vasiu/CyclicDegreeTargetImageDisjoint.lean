@@ -5,7 +5,8 @@ import RequestProject.Vasiu.CyclicDegreeTargetDifferenceIndex
  disjointness of the target image sections. The proof uses the actual scheme
  pullback of each pair of sections, not only rational points. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian

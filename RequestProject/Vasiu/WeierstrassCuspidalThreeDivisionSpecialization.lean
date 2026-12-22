@@ -7,7 +7,8 @@ its singular origin. This is valuation input, not exclusion of additive
 reduction: a point reducing to a singular point is not a contradiction.
 -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.WeierstrassCuspidalThreeDivisionSpecialization
 open WeierstrassCurve Polynomial
 open VasiuICM.WeierstrassSingularShortNormalForms

@@ -19,7 +19,7 @@ reduced-base amalgamation conclusion without the auxiliary conjunct.
 
 namespace VasiuICM
 
-universe uO
+universe uO uLG
 
 /-- The three corrected cases in Vasiu's corrected AE.3. -/
 inductive AE3CorrectedCase : Type
@@ -99,11 +99,12 @@ compatibility, making `overlapEvidence` load-bearing. -/
 structure AE3CorrectedGlobalClosureData (D : FiniteAffineAmalgamDiagram) where
   case : AE3CorrectedCase
   overlapEvidence : AE3CorrectedOverlapEvidence case
+  -- Lean 4.31: name the group universes, which are no longer inferred for fields.
   localData_of_overlap : overlapEvidence.objects.Identified →
-    D.LocalAffineGroupDescentData
+    FiniteAffineAmalgamDiagram.LocalAffineGroupDescentData.{uLG} D
   effectivity_of_overlap :
     (h : overlapEvidence.objects.Identified) →
-      D.AffineGroupDescentEffectivity (localData_of_overlap h)
+      FiniteAffineAmalgamDiagram.AffineGroupDescentEffectivity D (localData_of_overlap h)
   descent_of_overlap :
     (h : overlapEvidence.objects.Identified) →
       D.QuotientCoverDescentTheorems (localData_of_overlap h)

@@ -7,8 +7,8 @@ namespace StandardModularUnramifiedHyperspecial
 
 open StandardModularClosureGeometricReductivity
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
-
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 /-- The exact standard cover has a smooth affine integral model, honest
 connected reductive geometric fibres, and the specified rational generic
 fibre.  Base change of this model to `Z_p` is therefore a reductive model of

@@ -6,7 +6,8 @@ import Mathlib.Tactic.FinCases
 /-! Two independent original index homomorphisms determine an invertible
 residual change matrix from its ACTUAL column readbacks. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM.ResidualMatrixIndex
 open DrinfeldMatrixIndex

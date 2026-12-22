@@ -5,7 +5,8 @@ Only a field with 2 and 3 invertible is used. This classifies equations, not
 minimal integral models or torsion specialization. The node need not split.
 -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM.WeierstrassSingularShortNormalForms
 open WeierstrassCurve

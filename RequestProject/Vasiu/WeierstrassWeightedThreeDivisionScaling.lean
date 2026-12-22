@@ -8,7 +8,8 @@ equations. The normalized residue cubic equations are derived from the actual
 y coordinates, not assumed from splitting alone.
 -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.WeierstrassWeightedThreeDivisionScaling
 open Polynomial WeierstrassCurve
 variable {R : Type*} [CommRing R] [IsDomain R]

@@ -6,7 +6,8 @@ The selector is an actual finite adele with a proved restricted-product inverse;
 its complementary quotient charts are glued as rational-algebra maps. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.GL2Adjoint
 open AffineGroupHopf FiniteAdeleUnitDifferenceSelector
 

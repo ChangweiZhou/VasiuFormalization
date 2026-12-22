@@ -6,7 +6,8 @@ quotients. The adjoint action is the proved descended action; no identification
 with another Hodge datum or with the geometric sigma quotient is asserted. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM
 open AffineGroupHopf GL2Adjoint ModularCurveShimura
 variable (p : ℕ) (hp : p.Prime) (hp5 : 5 ≤ p)

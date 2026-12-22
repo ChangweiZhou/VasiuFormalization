@@ -8,7 +8,8 @@ Actual graph coverage of a quotient fibre product makes stable opens
 saturated. The graph cover is explicit and will be supplied by the proved
 canonical tensor isomorphism, not inferred from geometric points alone. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits
 namespace VasiuICM

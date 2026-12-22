@@ -2,7 +2,8 @@ import RequestProject.Crystalline.AnthropicRelativeGroupLawBridge
 
 /-! Native translation on the same group scheme; no quotient or transported law. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory

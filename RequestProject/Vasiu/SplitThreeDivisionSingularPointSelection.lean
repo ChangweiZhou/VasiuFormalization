@@ -4,7 +4,8 @@ import RequestProject.Vasiu.WeierstrassSplitThreeDivisionCubicRoots
 /-! Literal splitting selects an actual listed point above the rational node.
 No smooth-specialization homomorphism or formal-kernel assertion is used. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.SplitThreeDivisionSingularPointSelection
 open WeierstrassCurve Polynomial WeierstrassSingularShortNormalForms
 open WeierstrassSplitThreeDivisionCubicRoots

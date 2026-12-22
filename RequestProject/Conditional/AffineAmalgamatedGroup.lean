@@ -248,7 +248,7 @@ contravariantly bialgebra maps `O(G) → O(G_i)`, and `localPullback_coord` pins
 their underlying algebra map down to the actual evaluation of a compatible
 family at the chart `i`.  They are therefore not free-floating maps. -/
 structure AffineGroupDescentEffectivity (D : FiniteAffineAmalgamDiagram)
-    (L : LocalAffineGroupDescentData D) where
+    (L : LocalAffineGroupDescentData.{uG} D) where
   /-- The descended object: one actual finite-type affine group over `D.R`. -/
   DescendedAffineGroup : AffineGroupHopf.{_, uG} D.R
   /-- Its coordinate algebra **is** the compatible-family equalizer of the

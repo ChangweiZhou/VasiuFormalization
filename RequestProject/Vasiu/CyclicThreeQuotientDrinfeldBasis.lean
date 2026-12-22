@@ -6,7 +6,8 @@ kernel scheme transports the original full 3N basis to the original target
 N basis. Target coverage is proved from the actual torsion preimage; it is
 not an extra hypothesis of this theorem. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian

@@ -44,8 +44,8 @@ namespace ThreeTorsionSplitAlgebra
 open MvPolynomial
 
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
-
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 /-- A Weierstrass equation `Y² + a₁XY + a₃Y = X³` over `R` together with a
 complete list of the eight affine three-torsion sections, in totally split
 position. -/

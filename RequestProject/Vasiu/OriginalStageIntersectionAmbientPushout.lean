@@ -4,6 +4,12 @@ import RequestProject.Vasiu.OriginalModelIntersectionPushout
 import RequestProject.Vasiu.CoefficientStageRightCancel
 import RequestProject.Vasiu.RightCoefficientTensorAlgHom
 
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-! The actual coefficient extension of the SAME stage restriction square
 is a pushout. Four canonical right-cancellation maps identify it with the
 already proved original-model square, retaining every actual map. -/

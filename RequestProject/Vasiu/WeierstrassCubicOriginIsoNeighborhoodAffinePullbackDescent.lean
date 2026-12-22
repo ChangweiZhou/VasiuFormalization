@@ -1,9 +1,6 @@
 import RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodModuleDescent
 import RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodAffineSections
 
--- Mathlib v4.31: kernel checking of these affine refinement identities is slower.
-set_option maxHeartbeats 2000000
-
 /-! # Descent of compatible isomorphisms on the actual affine pullbacks -/
 
 noncomputable section

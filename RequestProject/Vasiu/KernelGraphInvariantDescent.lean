@@ -6,7 +6,8 @@ import Mathlib.AlgebraicGeometry.Morphisms.Etale
 /-! Universal invariant descent from a proved actual finite étale graph
 quotient. No affine-source or invariant-ring presentation is required. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory CategoryTheory.Limits
 namespace VasiuICM

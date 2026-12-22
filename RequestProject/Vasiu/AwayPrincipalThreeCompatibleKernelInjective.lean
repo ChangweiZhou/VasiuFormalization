@@ -4,7 +4,8 @@ import RequestProject.Vasiu.OriginalArithmeticMatrixResidueSeparation
 /-! Injectivity of the actual represented principal-three map into coherent
 finite kernels. This is not surjectivity or faithfulness of the scheme action. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM
 open ModularCurveLiteralSemantics StandardModularUniversalProjectiveCurve

@@ -6,7 +6,8 @@ their field-valued sections. All underlying points are proved closed; the
 native closed-point equivalence then provides both existence and uniqueness.
 This is used for the actual finite torsion schemes, not as a rank assumption. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory

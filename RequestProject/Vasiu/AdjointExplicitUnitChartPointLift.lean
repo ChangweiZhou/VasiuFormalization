@@ -5,7 +5,8 @@ No inference from fppf surjectivity on points, Hilbert 90, or Picard triviality
 is used. This does not assert finite-adelic point surjectivity. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.GL2Adjoint
 open AffineGroupHopf
 

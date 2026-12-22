@@ -5,7 +5,8 @@ import Mathlib.AlgebraicGeometry.PullbackCarrier
 locus. The argument uses native scheme-pullback point existence, not a false
 identification of arbitrary pullback points with pairs. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u v
 open AlgebraicGeometry CategoryTheory Limits

@@ -5,7 +5,8 @@ import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 maximal ideal. Neither coordinate is assumed to vanish in the residue field.
 This does not produce the singular-reducing torsion point. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.NativeThreeTorsionTangentNormalization
 open WeierstrassCurve
 

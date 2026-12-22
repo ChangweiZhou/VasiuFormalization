@@ -5,7 +5,8 @@ import RequestProject.Vasiu.IntrinsicDrinfeldLowerBasisAffineTest
 universal markings on the SAME universal elliptic curve. These are unrefined
 basis algebras; no prescribed level-three alignment or surjectivity is asserted. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra
 namespace VasiuICM.StandardModularUniversalProjectiveCurve

@@ -4,7 +4,8 @@ import RequestProject.Vasiu.AdjointHodgeOnePlusEvaluation
 1+i. This records an evaluation, not an unproved full-Hom orbit identification. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM
 open AffineGroupHopf GeneralLinearCoordinate ModularCurveShimura
 

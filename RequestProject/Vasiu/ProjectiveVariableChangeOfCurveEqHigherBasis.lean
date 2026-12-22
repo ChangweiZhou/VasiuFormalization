@@ -5,7 +5,8 @@ import RequestProject.Vasiu.WeierstrassCubicVariableChangeDrinfeldPoints
 with an identified changed equation. Lower first-generator alignment is read
 back through that same iso; normalized higher-level data are produced. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 namespace VasiuICM.WeierstrassCubic

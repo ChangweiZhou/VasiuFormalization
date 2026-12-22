@@ -2,6 +2,9 @@ import Mathlib.RingTheory.TensorProduct.MonoidAlgebra
 import RequestProject.Concrete.AffineGroupBaseChange
 import RequestProject.Concrete.ReductiveGroupScheme
 
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-!
 # Base change of split tori and of split reductive data
 

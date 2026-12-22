@@ -6,7 +6,8 @@ import RequestProject.Vasiu.WeierstrassCubicCommGroupScheme
 whenever the section has its literal coefficient readback. Equivariance is
 proved from the already constructed addition, not supplied as a group-iso premise. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra
 namespace VasiuICM.WeierstrassCubic

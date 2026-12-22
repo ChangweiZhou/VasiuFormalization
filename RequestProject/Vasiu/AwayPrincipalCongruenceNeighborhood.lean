@@ -4,7 +4,8 @@ import RequestProject.Vasiu.AwayIntegralPrincipalCongruenceReadback
 /-! The ACTUAL represented prime-to-p GL2 principal congruence subgroups are
 cofinal among identity neighborhoods. No change to its evaluation topology. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open Filter
 open scoped Topology

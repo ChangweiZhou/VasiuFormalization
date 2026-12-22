@@ -7,7 +7,8 @@ import RequestProject.Vasiu.SigmaGraphIsoDisjoint
 its original inverse-labelled translation graphs. Every local graph, chart,
 cover and finite étale property is produced from the native full basis. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra
 namespace VasiuICM.WeierstrassCubic

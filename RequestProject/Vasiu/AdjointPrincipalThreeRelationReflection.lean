@@ -8,7 +8,8 @@ the exact principal-three level, for the produced descended Hodge action.
 This does not identify a separate adjoint Shimura datum or a deck quotient. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM
 open AffineGroupHopf GL2Adjoint ModularCurveShimura StandardModularHodgePeriod
 open StandardModularMultiplicativePoints

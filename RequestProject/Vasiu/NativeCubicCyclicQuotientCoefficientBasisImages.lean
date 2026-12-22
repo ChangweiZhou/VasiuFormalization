@@ -7,7 +7,8 @@ on the SAME coefficient-changed cyclic quotient. The old basis is the input
 being transported; no basis, geometric property, or comparison of the new
 quotient is supplied. No flatness or Noetherian coefficient hypothesis is used. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian
 namespace VasiuICM.WeierstrassCubic

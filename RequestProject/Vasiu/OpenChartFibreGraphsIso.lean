@@ -4,7 +4,8 @@ import RequestProject.Vasiu.FiniteEtaleSectionClopen
 /-! Genuine global graph isomorphism from proved local graph coverage and
 disjointness. The final native application supplies its own original charts. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits
 namespace VasiuICM

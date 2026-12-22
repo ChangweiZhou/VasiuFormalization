@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalStageIntersectionTensorMap
 import RequestProject.Vasiu.CoefficientStageSquareFlattenPushout
 import RequestProject.Vasiu.CoherentTensorCoefficientPushoutOfBijective
 
+-- Mathlib v4.31: elaborating these stage tensor products is slower.
+set_option maxHeartbeats 1000000
+
+-- Mathlib v4.31: instance search on these stage tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-! The actual SAME restriction functor has a pushout intersection square
 at the flattened eventual stage. The hypothesis concerns scalar extension
 of its literal canonical intersection map, not an independently chosen map. -/

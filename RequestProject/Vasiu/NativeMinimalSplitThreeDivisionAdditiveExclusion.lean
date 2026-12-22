@@ -9,7 +9,8 @@ The split polynomial remains an explicit input; it is not inferred from an
 abstract marking here. Multiplicative reduction is NOT excluded.
 -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM
 open Polynomial WeierstrassCurve
 open WeierstrassSplitThreeDivisionCoefficientDivisibility

@@ -5,7 +5,8 @@ import RequestProject.Vasiu.ThreePowerLiftGroupArithmetic
 /-! Exact translation between finite exponent pairs in the represented section
 group and the original intrinsic graph-basis labels. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian

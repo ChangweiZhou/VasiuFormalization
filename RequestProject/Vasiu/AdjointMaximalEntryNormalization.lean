@@ -6,7 +6,8 @@ import Mathlib.Data.Finset.Max
 This is local: no scalar is yet assembled into a finite-adelic unit. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 open scoped WithZero
 namespace VasiuICM.GL2Adjoint
 variable {F : Type} [Field F]

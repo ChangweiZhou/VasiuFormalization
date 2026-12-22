@@ -4,7 +4,8 @@ import RequestProject.Vasiu.SpecStructuralStandardSmoothTransport
 /-! Standard-smooth affine spectrum target chart reflection, retaining the
 original appLE ring map rather than an unrelated section-algebra certificate. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory
 namespace VasiuICM

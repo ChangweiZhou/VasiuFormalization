@@ -5,7 +5,8 @@ import RequestProject.Vasiu.AwayIntegralGeneralLinearResidueSurjective
 kernel at j when i|j and both levels are prime to p. The preimage is constructed
 by direct integral GL2 lifting, not by presumed coherent-evaluation surjectivity. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM
 variable (p : ℕ) (hp : p.Prime) (i j : ℕ) (hi : i ≠ 0) (hj : j ≠ 0)

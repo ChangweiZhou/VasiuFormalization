@@ -8,7 +8,8 @@ integrality then gives integrality of the matrix and its inverse at ALL places.
 This is not yet the principal-congruence correction. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 open scoped WithZero
 open IsDedekindDomain
 namespace VasiuICM.GL2Adjoint

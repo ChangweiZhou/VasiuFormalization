@@ -4,7 +4,8 @@ import RequestProject.Vasiu.NativeCubicCyclicQuotientOverlapEmbeddings
 Equality is reflected by the proved descent universal property, not merely
 by surjectivity on topological points. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory NeronModelInfra
 namespace VasiuICM.WeierstrassCubic

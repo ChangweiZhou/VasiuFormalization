@@ -5,7 +5,8 @@ import Mathlib.AlgebraicGeometry.PullbackCarrier
 kernel. Its coproduct decomposition then detects an intersection with one
 literal kernel component. No field-valued-point replacement is used. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian

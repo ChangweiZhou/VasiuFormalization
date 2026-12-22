@@ -1,6 +1,9 @@
 import RequestProject.Concrete.GenericFibreLocalization
 import Mathlib.RingTheory.Flat.TorsionFree
 
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-!
 # Integral fraction-field schematic closure — Vasiu §4.3.7(3)
 

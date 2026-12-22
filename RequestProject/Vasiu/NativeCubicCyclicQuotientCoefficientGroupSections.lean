@@ -5,7 +5,8 @@ import RequestProject.Vasiu.NativeGroupObjectIsoBasisTransport
 /-! The actual native group isomorphism carries each coefficient-changed
 quotient-image marking to the literal base change of its original image. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian
 namespace VasiuICM.WeierstrassCubic

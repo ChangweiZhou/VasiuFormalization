@@ -5,7 +5,8 @@ import RequestProject.Vasiu.RationalAwayIntegralResidueKernel
 /-! Exact arbitrary-original-level residue of the reconstructed integral GL2
 matrix. The proof uses native local primary divisibility and the actual CRT kernel. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM
 open ModularCurveLiteralSemantics StandardModularUniversalProjectiveCurve

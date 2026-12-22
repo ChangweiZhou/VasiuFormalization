@@ -8,8 +8,8 @@ its two descended-component endpoints require separately checked source data.
 -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
-
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.StandardModularActualProduction.ActualModularProductionInput
 open CategoryTheory AlgebraicGeometry Limits
 variable {p : ℕ} {hp : p.Prime} [Fact p.Prime]

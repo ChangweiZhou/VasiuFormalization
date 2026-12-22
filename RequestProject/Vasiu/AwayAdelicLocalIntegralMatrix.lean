@@ -1,6 +1,9 @@
 import RequestProject.Vasiu.AwayAdelicMatrixFiniteBadPlaces
 import RequestProject.Vasiu.MatrixUnitSubringLift
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-! Outside the actual finite bad-place set, the actual evaluated GL2
 matrix lifts to GL2 of the completion-integer ring, with exact map-back.
 No local diagonal factorization at the remaining places is assumed. -/

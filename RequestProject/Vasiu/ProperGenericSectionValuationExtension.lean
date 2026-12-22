@@ -5,7 +5,8 @@ import Mathlib.RingTheory.DiscreteValuationRing.Basic
 extends uniquely over that SAME base. In particular the result applies to
 finite torsion schemes of a produced good DVR model. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory

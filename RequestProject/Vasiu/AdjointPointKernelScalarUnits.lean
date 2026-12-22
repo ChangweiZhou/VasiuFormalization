@@ -7,7 +7,8 @@ of scalar units, over every commutative rational algebra. This is a statement
 about the native point map, not a substituted abstract central quotient. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.GL2Adjoint
 open AffineGroupHopf GeneralLinearCoordinate
 variable (R : Type) [CommRing R] [Algebra ℚ R]

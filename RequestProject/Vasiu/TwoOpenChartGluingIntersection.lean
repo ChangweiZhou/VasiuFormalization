@@ -3,7 +3,8 @@ import RequestProject.Vasiu.TwoOpenChartGluingOver
 /-! The intersection of the two native wide-pushout charts is exactly the
 image of the actual common open. No intersection property is supplied. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory CategoryTheory.Limits
 namespace VasiuICM

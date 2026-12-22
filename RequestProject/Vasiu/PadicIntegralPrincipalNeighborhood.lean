@@ -5,7 +5,8 @@ import Mathlib.NumberTheory.Padics.PadicIntegers
 The bound is uniform over every integral multiplier, as needed by principal
 adelic congruence cofinality. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open Filter
 open scoped Topology

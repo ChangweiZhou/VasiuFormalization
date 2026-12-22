@@ -6,7 +6,8 @@ compatibility premise is supplied: it is recovered by cancellation of the
 native Y-chart open immersion and faithfulness of Spec.
 -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry HomogeneousLocalization

@@ -5,7 +5,8 @@ import RequestProject.Vasiu.UniversalPrescribedThreePowerDiagram
 This is derived from the two produced étale coefficient maps and their
 literal over-base equality, not from finite-surjective point lifting alone. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory
 namespace VasiuICM.StandardModularUniversalProjectiveCurve

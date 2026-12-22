@@ -3,7 +3,8 @@ import Mathlib.Tactic.FinCases
 
 /-! Literal diagonal unit used to split off the determinant before SL2 lifting. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM.IntegralMatrixReduction
 variable {R S : Type*} [CommRing R] [CommRing S]

@@ -6,7 +6,8 @@ No residue cubic-root premise is supplied; it is derived from the integral
 points and prime-cube divisibility of their y-coordinate squares.
 -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.WeierstrassWeightedThreeDivisionScaling
 open Polynomial WeierstrassCurve
 open VasiuICM.WeierstrassSplitThreeDivisionCubicRoots

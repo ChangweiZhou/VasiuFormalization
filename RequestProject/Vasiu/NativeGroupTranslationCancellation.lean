@@ -4,7 +4,8 @@ import RequestProject.Vasiu.NativeGroupSectionTranslation
 This is stronger than cancellation of geometric points and is suitable for
 proving actual translation graphs disjoint. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u v
 open CategoryTheory MonoidalCategory CartesianMonoidalCategory

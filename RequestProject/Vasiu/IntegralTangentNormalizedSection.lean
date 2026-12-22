@@ -7,7 +7,8 @@ import RequestProject.Vasiu.WeierstrassCubicAffinePointSections
 scheme section under the actual projective variable-change isomorphism.
 This is a scheme-section equality, not merely a coordinate identification. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 namespace VasiuICM.WeierstrassCubic

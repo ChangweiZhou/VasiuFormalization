@@ -5,7 +5,8 @@ import Mathlib.Tactic.Ring
 Only the first coordinate is reduced modulo the cyclic kernel. These are not
 the same-group lower-basis indices, which scale both coordinates. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.DrinfeldIndex
 variable (N : ℕ) [NeZero N]
 

@@ -5,7 +5,8 @@ namespace StandardModularIntegralGL2BigCell
 
 open scoped TensorProduct
 
-set_option synthInstance.maxHeartbeats 200000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 set_option maxHeartbeats 1000000
 
 universe u

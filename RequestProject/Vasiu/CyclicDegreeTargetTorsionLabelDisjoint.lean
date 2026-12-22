@@ -5,7 +5,8 @@ import RequestProject.Vasiu.CyclicThreeTargetTorsionLabelOpen
 is open, using the genuine cyclic kernel scheme and the source full basis.
 Surjectivity remains the separate actual preimage-cover argument. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits NeronModelInfra GoodReductionJacobian

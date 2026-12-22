@@ -3,7 +3,8 @@ import Mathlib.AlgebraicGeometry.Restrict
 /-! Small dependent-index transport for the exact preimage of an open.
 This keeps scalar-index equality casts opaque in native quotient applications. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 open AlgebraicGeometry CategoryTheory
 namespace VasiuICM

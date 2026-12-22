@@ -10,7 +10,8 @@ import Mathlib.Tactic.LinearCombination
 calculations only; they do not rule out a rational double-quotient relation. -/
 noncomputable section
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.AdjointSwapDeckResidueObstruction
 open StandardModularPeriodUniformization StandardModularDeckLift
 

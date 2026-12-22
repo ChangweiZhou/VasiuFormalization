@@ -5,7 +5,8 @@ import RequestProject.Vasiu.WeierstrassCubicCommGroupScheme
 /-! The complement of each actual section of the native cubic is affine,
 by native translation of the original origin-complement chart. -/
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 universe u
 open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory

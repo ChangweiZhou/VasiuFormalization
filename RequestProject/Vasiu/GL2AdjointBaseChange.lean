@@ -108,9 +108,11 @@ theorem coordinatePullback_counit :
   have h := congrArg
     (fun M : Matrix.GeneralLinearGroup (Fin 3) R => M i j)
     (map_universalAdjointMatrix_counit R)
-  simpa only [AlgHom.comp_apply, coordinatePullback_entry,
+  have hSimpa := h
+  simp only [AlgHom.comp_apply, coordinatePullback_entry,
     Matrix.GeneralLinearGroup.map_apply,
-    GeneralLinearCoordinate.counitAlgHom_entry, Matrix.one_apply] using h
+    GeneralLinearCoordinate.counitAlgHom_entry, Matrix.one_apply] at hSimpa ⊢
+  exact hSimpa
 
 theorem map_universalMatrixUnit_comul :
     Matrix.GeneralLinearGroup.map
@@ -200,8 +202,10 @@ theorem coordinatePullback_comul :
       simp
     _ = GeneralLinearCoordinate.comulAlgHom (Fin 2) R
           (universalAdjointMatrix R i j) := by
-      simpa only [Matrix.GeneralLinearGroup.map_apply,
-        Matrix.GeneralLinearGroup.coe_mul, Matrix.mul_apply] using h.symm
+      have hSimpa := h.symm
+      simp only [Matrix.GeneralLinearGroup.map_apply,
+        Matrix.GeneralLinearGroup.coe_mul, Matrix.mul_apply] at hSimpa ⊢
+      exact hSimpa
 
 /-- The adjoint representation as a bialgebra morphism over any commutative
 base ring. -/

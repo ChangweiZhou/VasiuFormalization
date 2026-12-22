@@ -42,8 +42,8 @@ open ThreeTorsionSplitAlgebra CategoryTheory AlgebraicGeometry
 noncomputable section
 
 set_option maxHeartbeats 200000
-set_option synthInstance.maxHeartbeats 20000
-
+-- Mathlib v4.31: instance search here is slower.
+set_option synthInstance.maxHeartbeats 400000
 /-! ## `3` is invertible on the fine level-three base -/
 
 theorem three_isUnit_affine : IsUnit (3 : AffineRing) := by
