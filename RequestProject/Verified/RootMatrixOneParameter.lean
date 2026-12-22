@@ -299,7 +299,7 @@ theorem rootMatrixExp_coordinate {p : ℕ} (hp : 2 ≤ p)
     rw [hvanish]
     ring
   -- Now combine: sum = f 0 + f 1 + sum_{≥2} = 0 + t * X + 0 = t * X
-  rw [Finset.sum_eq_add_sum_diff_singleton (Finset.mem_univ ⟨1, by omega⟩)]
+  rw [Finset.sum_eq_add_sum_sdiff_singleton (Finset.mem_univ ⟨1, by omega⟩)]
   -- Show the sum over the rest is 0
   have h_rest : ∑ x ∈ Finset.univ \ {⟨1, by omega⟩}, f x = 0 := by
     rw [Finset.sum_eq_zero]

@@ -1,3 +1,4 @@
+import RequestProject.Reuse.AdjoinRootLiftHomCompat
 import Mathlib
 
 /-!

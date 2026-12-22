@@ -1,3 +1,4 @@
+import RequestProject.Reuse.AdjoinRootLiftHomCompat
 import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed
 import Mathlib.Tactic.Common
 import Mathlib.Tactic.NormNum
