@@ -15,29 +15,10 @@ namespace Function
 
 variable {α M : Type*} [One M]
 
-/-- The function `f` has finite multiplicative support.
-(Backport of `Mathlib/Algebra/FiniteSupport/Defs.lean`.) -/
-@[to_additive /-- The function `f` has finite support. -/]
-def HasFiniteMulSupport (f : α → M) : Prop := f.mulSupport.Finite
-
-@[to_additive]
-lemma hasFiniteMulSupport_one : HasFiniteMulSupport fun _ : α ↦ (1 : M) := by
-  simp [HasFiniteMulSupport]
-
 end Function
 
 namespace IsDedekindDomain
 
 variable {R : Type*} [CommRing R] [IsDedekindDomain R] {ι : Type*}
-
-/-- Backport of `IsDedekindDomain.HeightOneSpectrum.inf_pow_eq_prod`
-(`Mathlib/RingTheory/DedekindDomain/Ideal/Lemmas.lean`, v4.33), derived from the v4.28
-lemma `IsDedekindDomain.inf_prime_pow_eq_prod`. -/
-theorem HeightOneSpectrum.inf_pow_eq_prod (s : Finset ι) (e : ι → ℕ)
-    (f : ι → HeightOneSpectrum R) (coprime : ∀ᵉ (i ∈ s) (j ∈ s), i ≠ j → f i ≠ f j) :
-    (s.inf fun i => (f i).asIdeal ^ e i) = ∏ i ∈ s, (f i).asIdeal ^ e i :=
-  IsDedekindDomain.inf_prime_pow_eq_prod s (fun i => (f i).asIdeal) e
-    (fun i _ => (f i).prime)
-    (fun i hi j hj hij h => coprime i hi j hj hij (HeightOneSpectrum.ext h))
 
 end IsDedekindDomain

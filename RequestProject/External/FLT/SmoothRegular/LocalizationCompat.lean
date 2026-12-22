@@ -21,21 +21,6 @@ section
 variable {R A B C : Type*} [CommSemiring R] [CommSemiring A] [CommSemiring B] [Algebra R A]
   [Algebra R B] [Algebra A B] [IsScalarTower R A B]
 
-/-- If `P` lies over `p`, then `Localization.AtPrime P` is an algebra over
-`Localization.AtPrime p`.  This is not an instance for performance reasons and to avoid diamonds
-in the situation where the top ring is already an algebra over `Localization.AtPrime p`. -/
-noncomputable def algebraOfLiesOver
-    (p : Ideal A) [p.IsPrime] (P : Ideal B) [P.IsPrime] [P.LiesOver p] :
-    Algebra (Localization.AtPrime p) (Localization.AtPrime P) :=
-  (Localization.localRingHom p P (algebraMap A B) Ideal.LiesOver.over).toAlgebra
-
-/-- A predicate expressing that `Localization.AtPrime P` is an algebra over
-`Localization.AtPrime p` in the natural way when `P` lies over `p`. -/
-class IsLiesOverAlgebra (p : Ideal A) [p.IsPrime] (P : Ideal B) [P.IsPrime] [P.LiesOver p]
-    [Algebra (Localization.AtPrime p) (Localization.AtPrime P)] : Prop where
-  algebraMap_eq : algebraMap (Localization.AtPrime p) (Localization.AtPrime P) =
-    Localization.localRingHom p P (algebraMap A B) Ideal.LiesOver.over
-
 instance (p : Ideal A) [p.IsPrime] (P : Ideal B) [P.IsPrime] [P.LiesOver p] :
     letI := algebraOfLiesOver p P; IsLiesOverAlgebra p P :=
   letI := algebraOfLiesOver p P; ⟨rfl⟩
@@ -51,19 +36,6 @@ instance (p : Ideal A) [p.IsPrime] (P : Ideal B) [P.IsPrime] [P.LiesOver p]
 end
 
 end Localization.AtPrime
-
-/-- The image of the prime complement of the contracted prime under a ring isomorphism is the
-prime complement (the upstream `RingEquiv.map_primeCompl_comap_eq`). -/
-theorem RingEquiv.map_primeCompl_comap_eq {A B : Type*} [CommSemiring A] [CommSemiring B]
-    (e : A ≃+* B) (p : Ideal B) [p.IsPrime] [(p.comap e).IsPrime] :
-    Submonoid.map (e : A →+* B) (p.comap e).primeCompl = p.primeCompl := by
-  ext x
-  simp only [Submonoid.mem_map, Ideal.primeCompl, Submonoid.mem_mk]
-  constructor
-  · rintro ⟨y, hy, rfl⟩
-    exact hy
-  · intro hx
-    exact ⟨e.symm x, by simpa using! hx, by simp⟩
 
 /-!
 ## Localization of a quotient

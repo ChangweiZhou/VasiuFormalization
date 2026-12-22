@@ -21,25 +21,6 @@ namespace AlgebraicGeometry
 
 noncomputable section
 
-lemma Scheme.Hom.finite_appTop {X Y : Scheme.{u}} (f : X ⟶ Y)
-    [IsAffine Y] [IsFinite f] : f.appTop.hom.Finite :=
-  f.finite_app ⊤ (isAffineOpen_top Y)
-
-lemma Scheme.Hom.flat_appTop {X Y : Scheme.{u}} (f : X ⟶ Y)
-    [IsAffine X] [IsAffine Y] [Flat f] : f.appTop.hom.Flat :=
-  HasRingHomProperty.appTop (P := @Flat) f inferInstance
-
-lemma Flat.SpecMap_iff {R S : CommRingCat.{u}} (f : R ⟶ S) :
-    Flat (Spec.map f) ↔ f.hom.Flat :=
-  HasRingHomProperty.Spec_iff (P := @Flat)
-
-
-lemma Scheme.exists_Spec_apply_eq (Y : Scheme.{u}) (y : Y) :
-    ∃ (R : CommRingCat.{u}) (f : Spec R ⟶ Y), IsOpenImmersion f ∧ ∃ x, f x = y := by
-  obtain ⟨R, f, hf, ⟨x, hx⟩, -⟩ :=
-    Scheme.exists_affine_mem_range_and_range_subset (U := ⊤) (Set.mem_univ y)
-  exact ⟨R, f, hf, x, hx⟩
-
 lemma anthropic_isPullback_iterated
     {X Y Z U S : Scheme.{u}} (f : X ⟶ S) (g : Y ⟶ S) (i : Z ⟶ S)
     (h : U ⟶ pullback i g) :
@@ -174,7 +155,6 @@ lemma Scheme.Hom.finrank_pullback_fst {Z : Scheme.{u}} (f : X ⟶ Z) (g : Y ⟶ 
     finrank (pullback.fst g f) y = finrank f (g y) :=
   finrank_of_isPullback (pullback.snd g f) _ _ _ (.flip <| .of_hasPullback _ _) y
 
-
 /-- The rank of an isomorphism is `1`. -/
 lemma Scheme.Hom.finrank_eq_one_of_isIso (f : X ⟶ Y) [IsIso f] : finrank f = 1 := by
   ext y
@@ -186,7 +166,6 @@ lemma Scheme.Hom.finrank_eq_one_of_isIso (f : X ⟶ Y) [IsIso f] : finrank f = 1
   · simp
   · exact RingHom.Finite.id R
   · exact RingHom.Flat.id ↑R
-
 
 end
 

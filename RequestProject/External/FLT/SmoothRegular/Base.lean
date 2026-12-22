@@ -34,30 +34,7 @@ open IsLocalRing
 
 universe u
 
-/-- Compatibility alias for the newer-Mathlib name used by the ported FLT closure: the powers of
-an element are disjoint from a prime ideal exactly when the element avoids it. -/
-theorem Ideal.disjoint_powers_iff_notMem_of_isPrime {A : Type*} [CommSemiring A] (y : A)
-    {I : Ideal A} [I.IsPrime] :
-    Disjoint (Submonoid.powers y : Set A) (I : Set A) ↔ y ∉ I :=
-  Ideal.disjoint_powers_iff_notMem y (Ideal.IsPrime.isRadical ‹I.IsPrime›)
-
--- `IsRegularLocalRing` and `isRegularLocalRing_iff` were a backport of Mathlib's definitions;
--- since Mathlib v4.31.0 they come from `Mathlib.RingTheory.RegularLocalRing.Defs` (identical statements).
-
 variable (R : Type*) [CommRing R]
-
-/-- A finitely generated submodule is spanned by a finset of cardinality its `spanFinrank`.
-(The pinned Mathlib only has the `Set`-valued version.) -/
-theorem Submodule.FG.exists_span_finset_card_eq_spanFinrank {A : Type*} [CommRing A]
-    {M : Type*} [AddCommGroup M] [Module A M] {J : Submodule A M} (hJ : Submodule.FG J) :
-    ∃ s : Finset M, s.card = J.spanFinrank ∧ Submodule.span A (s : Set M) = J := by
-  classical
-  obtain ⟨s, hs, hspan⟩ := Submodule.FG.exists_span_set_encard_eq_spanFinrank hJ
-  have hfin : s.Finite := Set.finite_of_encard_eq_coe hs
-  refine ⟨hfin.toFinset, ?_, by simpa using! hspan⟩
-  have h := hs
-  rw [Set.Finite.encard_eq_coe_toFinset_card hfin] at h
-  exact_mod_cast h
 
 /-- The minimal number of generators does not increase under a ring map — the universe-polymorphic
 form of the pinned Mathlib's `Ideal.spanFinrank_map_le_of_fg`. -/
@@ -73,68 +50,7 @@ theorem Ideal.spanFinrank_map_le_of_fg' {A : Type*} [CommRing A] {B : Type*} [Co
     ((s : Set A).toFinite.image _)) ?_
   exact le_trans (Set.ncard_image_le (s : Set A).toFinite) (le_of_eq (Set.ncard_coe_finset s))
 
-/-- Krull's height theorem for the maximal ideal of a Noetherian local ring. -/
-lemma ringKrullDim_le_spanFinrank_maximalIdeal [IsLocalRing R] [IsNoetherianRing R] :
-    ringKrullDim R ≤ ((maximalIdeal R).spanFinrank : WithBot ℕ∞) := by
-  have h := Ideal.height_le_spanFinrank (maximalIdeal R)
-    (IsLocalRing.maximalIdeal.isMaximal R).ne_top
-  rw [← IsLocalRing.maximalIdeal_height_eq_ringKrullDim]
-  exact_mod_cast h
-
-/-- **Nakayama's dictionary**: the minimal number of generators of the maximal ideal of a
-Noetherian local ring is the dimension of its cotangent space. -/
-theorem IsLocalRing.spanFinrank_maximalIdeal_eq_finrank_cotangentSpace
-    [IsLocalRing R] [IsNoetherianRing R] :
-    (maximalIdeal R).spanFinrank =
-      Module.finrank (ResidueField R) (CotangentSpace R) := by
-  classical
-  refine le_antisymm ?_ ?_
-  · obtain ⟨t, hcard, hspan⟩ := VasiuICM.Foundations.exists_span_eq_maximalIdeal (R := R)
-    refine le_trans ?_ hcard
-    rw [← hspan]
-    refine le_trans (Submodule.spanFinrank_span_le_ncard_of_finite (t : Set R).toFinite) ?_
-    exact le_of_eq (Set.ncard_coe_finset t)
-  · obtain ⟨s, hs, hspan⟩ :=
-      Submodule.FG.exists_span_set_encard_eq_spanFinrank ((maximalIdeal R).fg_of_isNoetherianRing)
-    have hfin : s.Finite := Set.finite_of_encard_eq_coe hs
-    have hcard : hfin.toFinset.card = (maximalIdeal R).spanFinrank := by
-      have h := hs
-      rw [Set.Finite.encard_eq_coe_toFinset_card hfin] at h
-      exact_mod_cast h
-    have h2 := VasiuICM.Foundations.embDim_le_card_of_span_eq_top (R := R) (t := hfin.toFinset)
-      (by simpa using! hspan)
-    rw [hcard] at h2
-    exact h2
-
 namespace IsRegularLocalRing
-
-lemma of_spanFinrank_maximalIdeal_le [IsLocalRing R] [IsNoetherianRing R]
-    (le : ((maximalIdeal R).spanFinrank : WithBot ℕ∞) ≤ ringKrullDim R) :
-    IsRegularLocalRing R :=
-  (isRegularLocalRing_iff _).mpr (le_antisymm le (ringKrullDim_le_spanFinrank_maximalIdeal R))
-
-lemma iff_finrank_cotangentSpace [IsLocalRing R] [IsNoetherianRing R] :
-    IsRegularLocalRing R ↔
-      (Module.finrank (ResidueField R) (CotangentSpace R) : WithBot ℕ∞) = ringKrullDim R := by
-  rw [isRegularLocalRing_iff, IsLocalRing.spanFinrank_maximalIdeal_eq_finrank_cotangentSpace]
-
-lemma of_ringEquiv {R : Type*} [CommRing R] [IsRegularLocalRing R] {R' : Type*} [CommRing R']
-    (e : R ≃+* R') : IsRegularLocalRing R' := by
-  haveI : IsLocalRing R' := e.isLocalRing
-  haveI : IsNoetherianRing R' := isNoetherianRing_of_ringEquiv R e
-  have hmax : (maximalIdeal R).map (e : R →+* R') = maximalIdeal R' :=
-    IsLocalRing.eq_maximalIdeal (Ideal.map_isMaximal_of_equiv e)
-  have hmax' : (maximalIdeal R').map (e.symm : R' →+* R) = maximalIdeal R := by
-    rw [← hmax, Ideal.map_map]
-    simp
-  have hspan : (maximalIdeal R').spanFinrank = (maximalIdeal R).spanFinrank := by
-    refine le_antisymm ?_ ?_
-    · rw [← hmax]
-      exact Ideal.spanFinrank_map_le_of_fg' _ _ ((maximalIdeal R).fg_of_isNoetherianRing)
-    · rw [← hmax']
-      exact Ideal.spanFinrank_map_le_of_fg' _ _ ((maximalIdeal R').fg_of_isNoetherianRing)
-  rw [isRegularLocalRing_iff, hspan, ← ringKrullDim_eq_of_ringEquiv e]
-  exact ‹IsRegularLocalRing R›.spanFinrank_maximalIdeal
 
 /-- A local principal ideal domain — in particular a field or a discrete valuation ring — is a
 regular local ring. -/
@@ -150,38 +66,9 @@ instance [IsLocalRing R] [IsDomain R] [IsPrincipalIdealRing R] : IsRegularLocalR
 
 end IsRegularLocalRing
 
-/-- **A regular ring** (backport of Mathlib's `IsRegularRing`): a Noetherian ring all of whose
-localizations at primes are regular local rings. -/
-class IsRegularRing (R : Type*) [CommRing R] : Prop extends IsNoetherianRing R where
-  isRegularLocalRing_localization (p : Ideal R) [p.IsPrime] :
-    IsRegularLocalRing (Localization.AtPrime p)
-
 attribute [instance low] IsRegularRing.isRegularLocalRing_localization
 
 variable {R} in
-lemma isRegularRing_iff [IsNoetherianRing R] : IsRegularRing R ↔
-    ∀ (p : Ideal R) [p.IsPrime], IsRegularLocalRing (Localization.AtPrime p) :=
-  ⟨fun ⟨h⟩ ↦ h, fun h ↦ ⟨h⟩⟩
-
-lemma IsRegularRing.of_ringEquiv {R : Type*} [CommRing R] {R' : Type*} [CommRing R']
-    (e : R ≃+* R') [IsRegularRing R] :
-    IsRegularRing R' := by
-  haveI : IsNoetherianRing R' := isNoetherianRing_of_ringEquiv R e
-  rw [isRegularRing_iff]
-  intro p hp
-  haveI : (p.comap (e : R →+* R')).IsPrime := Ideal.comap_isPrime _ _
-  have hcompl : Submonoid.map (e : R →+* R') (p.comap (e : R →+* R')).primeCompl =
-      p.primeCompl := by
-    ext x
-    simp only [Submonoid.mem_map, Ideal.primeCompl, Submonoid.mem_mk]
-    constructor
-    · rintro ⟨y, hy, rfl⟩
-      exact hy
-    · intro hx
-      exact ⟨e.symm x, by simpa using! hx, by simp⟩
-  exact IsRegularLocalRing.of_ringEquiv (R := Localization.AtPrime (p.comap (e : R →+* R')))
-    (IsLocalization.ringEquivOfRingEquiv (Localization.AtPrime (p.comap (e : R →+* R')))
-      (Localization.AtPrime p) e hcompl)
 
 /-- A Dedekind domain is a regular ring. -/
 instance (priority := low) [IsDedekindDomain R] : IsRegularRing R := by
