@@ -48,13 +48,19 @@ instance fibreRing_free (a1 a3 p : A) : Module.Free A (AffineMarkedFibreRing a1 
 instance fibreRing_finite (a1 a3 p : A) : Module.Finite A (AffineMarkedFibreRing a1 a3 p) :=
   (fibreXPolynomial_monic a1 a3 p).finite_adjoinRoot
 
+-- Mathlib v4.31.0: the polynomial identity needs more heartbeats.
+set_option maxHeartbeats 1000000 in
 theorem fibreRoot_equation (a1 a3 p : A) :
     npoly (algebraMap A _ a1) (algebraMap A _ a3) (fibreRoot a1 a3 p) =
       algebraMap A _ p * psi3 (algebraMap A _ a1) (algebraMap A _ a3) (fibreRoot a1 a3 p) ^ 2 := by
-  have h := AdjoinRoot.aeval_eq (f := fibreXPolynomial a1 a3 p) (fibreXPolynomial a1 a3 p)
-  rw [AdjoinRoot.mk_self] at h
-  simpa only [fibreXPolynomial, npoly, psi3, map_sub, map_add, map_mul, map_pow,
-    map_ofNat, aeval_C, aeval_X, sub_eq_zero] using! h
+  -- (Mathlib v4.31.0) evaluate the defining polynomial at the root through `eval₂`.
+  simp only [npoly, psi3, fibreRoot, AdjoinRoot.algebraMap_eq]
+  have h := AdjoinRoot.eval₂_root (fibreXPolynomial a1 a3 p)
+  generalize AdjoinRoot.root (fibreXPolynomial a1 a3 p) = r at h ⊢
+  generalize AdjoinRoot.of (fibreXPolynomial a1 a3 p) = ι at h ⊢
+  simp only [fibreXPolynomial, npoly, psi3, eval₂_sub, eval₂_add, eval₂_mul, eval₂_pow, eval₂_C,
+    eval₂_X, eval₂_ofNat] at h
+  linear_combination h
 
 private theorem map_discriminant {B : Type*} [CommRing B] (f : A →+* B) (a1 a3 : A)
     (hΔ : IsUnit (a3 ^ 3 * (a1 ^ 3 - 27 * a3))) :
