@@ -18,7 +18,7 @@ theorem partialLaurentPolynomialMap_integral_homogeneous
   | negSucc n =>
       have hp0 : p = 0 := hp
       subst p
-      simpa only [map_zero] using
+      simpa only [map_zero] using!
         (zero_mem (partialLaurentWeightComponent N J R (Int.negSucc n)))
 
 end VasiuICM

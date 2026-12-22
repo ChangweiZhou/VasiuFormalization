@@ -38,7 +38,7 @@ theorem wittFinTwoRelation_not_mem_maximalIdeal_sq :
     have horder : (1 : ℕ∞) ≤ (ρ f).order :=
       MvPowerSeries.one_le_order_iff_constCoeff_eq_zero.mpr hzero
     have hmem := powerSeries_mem_variableIdeal_pow_of_order (Fin 2) k 1 (ρ f) horder
-    simpa only [pow_one] using hmem
+    simpa only [pow_one] using! hmem
   intro hE
   have hred : ρ ((p : S) - MvPowerSeries.X (0 : Fin 2)) ∈ J^2 := by
     apply (pow_le_pow_left' hmap 2)
@@ -59,7 +59,7 @@ theorem wittFinTwoRelation_not_mem_maximalIdeal_sq :
     simp only [map_neg, MvPowerSeries.coeff_X, if_pos rfl]
     exact neg_ne_zero.mpr one_ne_zero
   have hupper : (-(MvPowerSeries.X (0 : Fin 2) : K)).order ≤ (1 : ℕ∞) := by
-    simpa only [Finsupp.degree_single] using (MvPowerSeries.order_le hcoeff)
+    simpa only [Finsupp.degree_single] using! (MvPowerSeries.order_le hcoeff)
   exact (by decide : ¬ ((2 : ℕ∞) ≤ 1)) (hlower.trans hupper)
 
 end VasiuICM

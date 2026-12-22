@@ -10,7 +10,7 @@ variable (d p : ℕ) (hp : 0 < p) (k : Type*) [CommRing k] [ExpChar k p] [Perfec
 
 local instance powerSeries_expChar : ExpChar (MvPowerSeries (Fin d) k) p :=
   expChar_of_injective_ringHom (f := (MvPowerSeries.C : k →+* MvPowerSeries (Fin d) k))
-    (by intro a b h; simpa using congrArg MvPowerSeries.constantCoeff h) p
+    (by intro a b h; simpa using! congrArg MvPowerSeries.constantCoeff h) p
 
 /-- The existing restriction-of-scalars module for the literal Frobenius ring map. -/
 def powerSeriesFrobeniusModule :
@@ -36,7 +36,7 @@ theorem powerSeriesFrobenius_linearIndependent :
   change (∑ s, (v s) ^ p * monomial (residueExponent d p s) (1 : k)) =
     ∑ s, (w s) ^ p * monomial (residueExponent d p s) (1 : k) at h
   have hvw : powerSeriesFrobeniusRecombine d p k v = powerSeriesFrobeniusRecombine d p k w := by
-    simpa only [powerSeriesFrobeniusRecombine, mul_comm] using h
+    simpa only [powerSeriesFrobeniusRecombine, mul_comm] using! h
   exact congrFun (powerSeriesFrobeniusRecombine_injective d p hp k hvw) r
 
 include hp in
@@ -51,7 +51,7 @@ theorem powerSeriesFrobenius_spanning :
   have he : f = ∑ r, @SMul.smul _ _ (powerSeriesFrobeniusModule d p k).toSMul
       (v r) (monomial (residueExponent d p r) (1 : k)) := by
     change f = ∑ r, (v r) ^ p * monomial (residueExponent d p r) (1 : k)
-    simpa only [powerSeriesFrobeniusRecombine, mul_comm] using hv.symm
+    simpa only [powerSeriesFrobeniusRecombine, mul_comm] using! hv.symm
   rw [he]
   apply Submodule.sum_mem
   intro r _

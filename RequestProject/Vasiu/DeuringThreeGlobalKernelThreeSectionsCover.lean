@@ -24,10 +24,10 @@ theorem originKernelSplit_point_cases (q : Spec (CommRingCat.of (OriginKernelQuo
   obtain ⟨r | r, hr⟩ := (coprodMk (Spec (CommRingCat.of K)) (Spec (CommRingCat.of K))).surjective t
   · left
     refine ⟨r, ?_⟩
-    simpa only [coprodMk_inl] using (congrArg (originKernelSplitSchemeIso a b).hom hr).trans ht
+    simpa only [coprodMk_inl] using! (congrArg (originKernelSplitSchemeIso a b).hom hr).trans ht
   · right
     refine ⟨r, ?_⟩
-    simpa only [coprodMk_inr] using (congrArg (originKernelSplitSchemeIso a b).hom hr).trans ht
+    simpa only [coprodMk_inr] using! (congrArg (originKernelSplitSchemeIso a b).hom hr).trans ht
 
 variable (g : projectiveScheme (sourceCurve a b) ⟶ projectiveScheme (targetCurve a b))
   (hover : g ≫ structureMorphism (targetCurve a b) = structureMorphism (sourceCurve a b))

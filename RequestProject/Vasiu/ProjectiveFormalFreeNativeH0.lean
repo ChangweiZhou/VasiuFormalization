@@ -31,7 +31,7 @@ def orderedLaurentNativeH0KernelEquiv (N : ℕ) (n : ℤ) :
     exact congrArg ModuleCat.Hom.hom (orderedLaurentWeightCochainComplex_d R N n 0)
   have e' : K.homology 0 ≃ₗ[R] LinearMap.ker S.g.hom :=
     (e ≪≫ (S.asIsoHomologyπ hfzero).symm ≪≫ S.moduleCatCyclesIso).toLinearEquiv
-  simpa only [hg] using e'
+  simpa only [hg] using! e'
 
 theorem orderedLaurentNativeH0_free {N : ℕ} (hN : 0 < N) (n : ℤ) :
     Module.Free R ((orderedLaurentWeightCochainComplex R N n).homology 0) := by

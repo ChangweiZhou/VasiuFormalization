@@ -56,7 +56,7 @@ theorem filteredCubicToNativeProjective_zeroSection (U : Scheme.{u})
   have h := congrArg (fun f => Spec.map (CommRingCat.ofHom f))
     (filteredCubicNativeOrigin_away_readback a1 a2 a3 a4 a6)
   simp only [CommRingCat.ofHom_comp,Spec.map_comp] at h
-  simpa only [CommRingCat.ofHom_comp,Spec.map_comp,Category.assoc] using congrArg
+  simpa only [CommRingCat.ofHom_comp,Spec.map_comp,Category.assoc] using! congrArg
     (fun f => U.toSpecΓ ≫ f ≫ Proj.awayι
       (degree (filteredAffineWeierstrassCurve a1 a2 a3 a4 a6))
       (y _) (y_mem_degree _) (by decide)) h

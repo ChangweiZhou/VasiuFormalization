@@ -55,12 +55,12 @@ def scalingPolynomialEquiv (u : Aˣ) :
     have h := congrArg
       (fun f : PolynomialRing (A := A) →ₐ[A] PolynomialRing (A := A) => f p)
       (scalingPolynomial_mul u⁻¹ u)
-    simpa using h
+    simpa using! h
   right_inv p := by
     have h := congrArg
       (fun f : PolynomialRing (A := A) →ₐ[A] PolynomialRing (A := A) => f p)
       (scalingPolynomial_mul u u⁻¹)
-    simpa using h
+    simpa using! h
 
 variable (W : WeierstrassCurve A) (u : Aˣ)
 
@@ -140,7 +140,7 @@ theorem scalingVariables_homogeneous (i : Fin 3) :
 
 theorem scalingPolynomial_homogeneous {p : PolynomialRing (A := A)} {n : ℕ}
     (hp : p.IsHomogeneous n) : (scalingPolynomial u p).IsHomogeneous n := by
-  simpa only [scalingPolynomial, one_mul] using
+  simpa only [scalingPolynomial, one_mul] using!
     hp.aeval (scalingVariables u) (scalingVariables_homogeneous u)
 
 theorem scalingCoordinateEquiv_mem_degree {n : ℕ} {a : CoordinateRing W}

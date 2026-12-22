@@ -51,7 +51,7 @@ theorem cosetFunctionToInvariants_bijective :
       have hh : g⁻¹ * k ∈ H := (QuotientGroup.leftRel_apply).mp h
       have he := congrFun (f.property (⟨g⁻¹ * k, hh⟩ : H)) g
       change f.val (g * (g⁻¹ * k)) = f.val g at he
-      simpa only [mul_inv_cancel_left] using he.symm)
+      simpa only [mul_inv_cancel_left] using! he.symm)
     refine ⟨F, ?_⟩
     apply Subtype.ext
     funext g

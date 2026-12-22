@@ -855,10 +855,10 @@ private theorem tensorSquareCoverSeparated_of_flat
     apply Prod.ext
     · have hzleft : z ∈ I.ideal D.left • (⊤ : Submodule R M) := hz.1
       rw [← LinearMap.ker_tensorProductMk] at hzleft
-      simpa using hzleft
+      simpa using! hzleft
     · have hzright : z ∈ I.ideal D.right • (⊤ : Submodule R M) := hz.2
       rw [← LinearMap.ker_tensorProductMk] at hzright
-      simpa using hzright
+      simpa using! hzright
   · exact bot_le
 
 /-- Projectivity of the actual global coordinate module is a standard
@@ -1324,7 +1324,7 @@ noncomputable def liftLeftCoordinateWithRightZero
       D.restrictLeft O π hπ R₀ R M₀ G Chart I h b =
         D.restrictRight O π hπ R₀ R M₀ G Chart I h (0 : D.rightGroup.Coord)
     rw [map_zero]
-    simpa [restrictLeftAlgHom] using hzero⟩
+    simpa [restrictLeftAlgHom] using! hzero⟩
 
 @[simp]
 theorem evaluateLeft_liftLeftCoordinateWithRightZero
@@ -1355,7 +1355,7 @@ noncomputable def liftRightCoordinateWithLeftZero
       D.restrictLeft O π hπ R₀ R M₀ G Chart I h (0 : D.leftGroup.Coord) =
         D.restrictRight O π hπ R₀ R M₀ G Chart I h b
     rw [map_zero]
-    simpa [restrictRightAlgHom] using hzero.symm⟩
+    simpa [restrictRightAlgHom] using! hzero.symm⟩
 
 @[simp]
 theorem evaluateLeft_liftRightCoordinateWithLeftZero
@@ -1464,7 +1464,7 @@ theorem evaluateLeft_kernelPower_of_liftLeftCoordinateWithRightZero
   apply Subtype.ext
   apply Prod.ext
   · have hxleft : x.1.1 = 0 := by
-      simpa [evaluateLeftAlgHom] using hx
+      simpa [evaluateLeftAlgHom] using! hx
     simp [liftLeftCoordinateWithRightZero, pow_one, hxleft]
   · simp [liftLeftCoordinateWithRightZero, pow_one]
 
@@ -1483,7 +1483,7 @@ theorem evaluateRight_kernelPower_of_liftRightCoordinateWithLeftZero
   apply Prod.ext
   · simp [liftRightCoordinateWithLeftZero, pow_one]
   · have hxright : x.1.2 = 0 := by
-      simpa [evaluateRightAlgHom] using hx
+      simpa [evaluateRightAlgHom] using! hx
     simp [liftRightCoordinateWithLeftZero, pow_one, hxright]
 
 /- Evaluation-kernel power annihilation on the left chart follows from the
@@ -1502,9 +1502,9 @@ theorem evaluateLeft_kernelPower_of_componentIdeal_pow_torsion_of_lift
         (scalarExtensionLinear (componentQuotient I.ideal D.left)
           (D.evaluateLeftData O π hπ R₀ R M₀ G Chart I h) rfl) := by
     change D.evaluateLeftData O π hπ R₀ R M₀ G Chart I h x = 0
-    simpa [evaluateLeftAlgHom] using hx
+    simpa [evaluateLeftAlgHom] using! hx
   have hxI : x ∈ I.ideal D.left • (⊤ : Submodule R D.coordinateEqualizer) := by
-    simpa [D.ker_evaluateLeftData O π hπ R₀ R M₀ G Chart I h] using hxmem
+    simpa [D.ker_evaluateLeftData O π hπ R₀ R M₀ G Chart I h] using! hxmem
   exact pow_torsion_of_mem_ideal_smul_top (I.ideal D.left) a hI x hxI
 
 theorem evaluateLeft_kernelPower_of_componentIdeal_pow_torsion
@@ -1533,9 +1533,9 @@ theorem evaluateRight_kernelPower_of_componentIdeal_pow_torsion_of_lift
         (scalarExtensionLinear (componentQuotient I.ideal D.right)
           (D.evaluateRightData O π hπ R₀ R M₀ G Chart I h) rfl) := by
     change D.evaluateRightData O π hπ R₀ R M₀ G Chart I h x = 0
-    simpa [evaluateRightAlgHom] using hx
+    simpa [evaluateRightAlgHom] using! hx
   have hxI : x ∈ I.ideal D.right • (⊤ : Submodule R D.coordinateEqualizer) := by
-    simpa [D.ker_evaluateRightData O π hπ R₀ R M₀ G Chart I h] using hxmem
+    simpa [D.ker_evaluateRightData O π hπ R₀ R M₀ G Chart I h] using! hxmem
   exact pow_torsion_of_mem_ideal_smul_top (I.ideal D.right) a hI x hxI
 
 theorem evaluateRight_kernelPower_of_componentIdeal_pow_torsion
@@ -1735,7 +1735,7 @@ theorem rightRestriction_kernel_nilpotent_of_leftIdeal_pow_eq_bot
     exact hy
   have hymem :
       y ∈ I.ideal D.left • (⊤ : Submodule R D.rightGroup.Coord) := by
-    simpa [D.ker_restrictRightAlgHom O π hπ R₀ R M₀ G Chart I h] using hyker
+    simpa [D.ker_restrictRightAlgHom O π hπ R₀ R M₀ G Chart I h] using! hyker
   exact isNilpotent_of_mem_ideal_smul_top_of_ideal_pow_eq_bot
     (I.ideal D.left) hpow hymem
 
@@ -1753,7 +1753,7 @@ theorem leftRestriction_kernel_nilpotent_of_rightIdeal_pow_eq_bot
     exact hy
   have hymem :
       y ∈ I.ideal D.right • (⊤ : Submodule R D.leftGroup.Coord) := by
-    simpa [D.ker_restrictLeftAlgHom O π hπ R₀ R M₀ G Chart I h] using hyker
+    simpa [D.ker_restrictLeftAlgHom O π hπ R₀ R M₀ G Chart I h] using! hyker
   exact isNilpotent_of_mem_ideal_smul_top_of_ideal_pow_eq_bot
     (I.ideal D.right) hpow hymem
 
@@ -1819,7 +1819,7 @@ theorem leftOppositeCoordinatePowTorsion_of_rightCoordinate_mem_rightIdeal_lift
         algebraMap R D.rightGroup.Coord r = 0 := by
   intro r hr
   refine ⟨1, ?_⟩
-  simpa using
+  simpa using!
     ideal_smul_mul_scalar_eq_zero_of_inf_eq_bot
       (I.selected_inf_eq_bot D.left D.right D.exhaustive)
       hmem hr
@@ -1852,7 +1852,7 @@ theorem rightOppositeCoordinatePowTorsion_of_leftCoordinate_mem_leftIdeal_lift
   have hJI : I.ideal D.right ⊓ I.ideal D.left = ⊥ := by
     rw [inf_comm]
     exact I.selected_inf_eq_bot D.left D.right D.exhaustive
-  simpa using
+  simpa using!
     ideal_smul_mul_scalar_eq_zero_of_inf_eq_bot
       hJI hmem hr
 
@@ -2307,7 +2307,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_localizedSurjective
               (D.liftLeftCoordinate O π hπ R₀ R M₀ G Chart I h
                 (cover₁.coverElement i)) =
             cover₁.coverElement i := by
-        simpa [evaluateLeftAlgHom] using
+        simpa [evaluateLeftAlgHom] using!
           D.evaluateLeft_liftLeftCoordinate O π hπ R₀ R M₀ G Chart I h
             (cover₁.coverElement i)
       have hcover :
@@ -2336,7 +2336,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_localizedSurjective
               (D.evaluateLeftAlgHom O π hπ R₀ R M₀ G Chart I h).toRingHom
               (D.liftLeftCoordinate O π hπ R₀ R M₀ G Chart I h
                 (cover₁.coverElement i))) := by
-        simpa [Localization.awayMapₐ] using
+        simpa [Localization.awayMapₐ] using!
           D.localizedEvaluateLeft_surjective O π hπ R₀ R M₀ G Chart I h
             (cover₁.coverElement i)
       have hg :
@@ -2346,7 +2346,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_localizedSurjective
                 (D.liftLeftCoordinate O π hπ R₀ R M₀ G Chart I h
                   (cover₁.coverElement i)))) := by
         rw [heval]
-        simpa [Localization.awayMapₐ] using
+        simpa [Localization.awayMapₐ] using!
           (cover₁.localizedBigCell_bijective i).2
       have hsurj :=
         awayMap_three_comp_surjective_of_localizedAlgEquiv_of_eq
@@ -2366,14 +2366,14 @@ theorem rootCoordinateMapOfCompatibleChartCovers_localizedSurjective
           (D.liftLeftCoordinate O π hπ R₀ R M₀ G Chart I h
             (cover₁.coverElement i)))
       rw [rootCoordinateMapOfCompatibleChartCovers_eq_left]
-      simpa [RingHom.comp_assoc] using hsurj
+      simpa [RingHom.comp_assoc] using! hsurj
   | inr i =>
       have heval :
           (D.evaluateRightAlgHom O π hπ R₀ R M₀ G Chart I h)
               (D.liftRightCoordinate O π hπ R₀ R M₀ G Chart I h
                 (cover₂.coverElement i)) =
             cover₂.coverElement i := by
-        simpa [evaluateRightAlgHom] using
+        simpa [evaluateRightAlgHom] using!
           D.evaluateRight_liftRightCoordinate O π hπ R₀ R M₀ G Chart I h
             (cover₂.coverElement i)
       have hcover :
@@ -2402,7 +2402,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_localizedSurjective
               (D.evaluateRightAlgHom O π hπ R₀ R M₀ G Chart I h).toRingHom
               (D.liftRightCoordinate O π hπ R₀ R M₀ G Chart I h
                 (cover₂.coverElement i))) := by
-        simpa [Localization.awayMapₐ] using
+        simpa [Localization.awayMapₐ] using!
           D.localizedEvaluateRight_surjective O π hπ R₀ R M₀ G Chart I h
             (cover₂.coverElement i)
       have hg :
@@ -2412,7 +2412,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_localizedSurjective
                 (D.liftRightCoordinate O π hπ R₀ R M₀ G Chart I h
                   (cover₂.coverElement i)))) := by
         rw [heval]
-        simpa [Localization.awayMapₐ] using
+        simpa [Localization.awayMapₐ] using!
           (cover₂.localizedBigCell_bijective i).2
       have hsurj :=
         awayMap_three_comp_surjective_of_localizedAlgEquiv_of_eq
@@ -2432,7 +2432,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_localizedSurjective
           (D.liftRightCoordinate O π hπ R₀ R M₀ G Chart I h
             (cover₂.coverElement i)))
       rw [rootCoordinateMapOfCompatibleChartCovers_eq_right]
-      simpa [RingHom.comp_assoc] using hsurj
+      simpa [RingHom.comp_assoc] using! hsurj
 
 /- The same localized-surjectivity argument works for any chosen lift family
 whose left/right evaluations are the corresponding chart cover elements. -/
@@ -2522,7 +2522,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_localizedSurjective_of_lifts
             (Localization.awayMap
               (D.evaluateLeftAlgHom O π hπ R₀ R M₀ G Chart I h).toRingHom
               (leftLift i)) := by
-        simpa [Localization.awayMapₐ] using
+        simpa [Localization.awayMapₐ] using!
           awayMap_surjective_of_surjective
             (D.evaluateLeftAlgHom O π hπ R₀ R M₀ G Chart I h).toRingHom
             (D.evaluateLeftData_surjective O π hπ R₀ R M₀ G Chart I h)
@@ -2533,7 +2533,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_localizedSurjective_of_lifts
               ((D.evaluateLeftAlgHom O π hπ R₀ R M₀ G Chart I h)
                 (leftLift i))) := by
         rw [heval]
-        simpa [Localization.awayMapₐ] using
+        simpa [Localization.awayMapₐ] using!
           (cover₁.localizedBigCell_bijective i).2
       have hsurj :=
         awayMap_three_comp_surjective_of_localizedAlgEquiv_of_eq
@@ -2551,7 +2551,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_localizedSurjective_of_lifts
             hbase₁ hbase₂ compatible).toRingHom
           (leftLift i))
       rw [rootCoordinateMapOfCompatibleChartCovers_eq_left]
-      simpa [RingHom.comp_assoc] using hsurj
+      simpa [RingHom.comp_assoc] using! hsurj
   | inr i =>
       have heval := hrightLift i
       have hcover :
@@ -2570,7 +2570,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_localizedSurjective_of_lifts
             (Localization.awayMap
               (D.evaluateRightAlgHom O π hπ R₀ R M₀ G Chart I h).toRingHom
               (rightLift i)) := by
-        simpa [Localization.awayMapₐ] using
+        simpa [Localization.awayMapₐ] using!
           awayMap_surjective_of_surjective
             (D.evaluateRightAlgHom O π hπ R₀ R M₀ G Chart I h).toRingHom
             (D.evaluateRightData_surjective O π hπ R₀ R M₀ G Chart I h)
@@ -2581,7 +2581,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_localizedSurjective_of_lifts
               ((D.evaluateRightAlgHom O π hπ R₀ R M₀ G Chart I h)
                 (rightLift i))) := by
         rw [heval]
-        simpa [Localization.awayMapₐ] using
+        simpa [Localization.awayMapₐ] using!
           (cover₂.localizedBigCell_bijective i).2
       have hsurj :=
         awayMap_three_comp_surjective_of_localizedAlgEquiv_of_eq
@@ -2599,7 +2599,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_localizedSurjective_of_lifts
             hbase₁ hbase₂ compatible).toRingHom
           (rightLift i))
       rw [rootCoordinateMapOfCompatibleChartCovers_eq_right]
-      simpa [RingHom.comp_assoc] using hsurj
+      simpa [RingHom.comp_assoc] using! hsurj
 
 /- Kernel-power for the reduced global root-coordinate map reduces to the
 corresponding localized-evaluation kernel-power statements on the two reduced
@@ -2682,7 +2682,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_kernelPower_of_evaluation
       have ha :
           (D.evaluateLeftAlgHom O π hπ R₀ R M₀ G Chart I h) a =
             cover₁.coverElement i := by
-        simpa [a, evaluateLeftAlgHom] using
+        simpa [a, evaluateLeftAlgHom] using!
           D.evaluateLeft_liftLeftCoordinate O π hπ R₀ R M₀ G Chart I h
             (cover₁.coverElement i)
       have hleftZero : compare₁ (cover₁.coordinateMap y) = 0 := by
@@ -2695,7 +2695,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_kernelPower_of_evaluation
           (cover₁ := cover₁) (cover₂ := cover₂) (compare₁ := compare₁)
           (compare₂ := compare₂) (hbase₁ := hbase₁) (hbase₂ := hbase₂)
           (compatible := compatible)]
-        simpa using hx
+        simpa using! hx
       have hcompareInj :
           Function.Injective
             (Localization.awayMap compare₁
@@ -2706,12 +2706,12 @@ theorem rootCoordinateMapOfCompatibleChartCovers_kernelPower_of_evaluation
           (cover₁.coordinateMap y) hleftZero) with ⟨n, hn⟩
       have hchartZero :
           cover₁.coordinateMap (cover₁.coverElement i ^ n * y) = 0 := by
-        simpa [map_mul, map_pow] using hn
+        simpa [map_mul, map_pow] using! hn
       rcases (Localization.awayMap_injective_iff.mp
           (cover₁.localizedBigCell_bijective i).1
           (cover₁.coverElement i ^ n * y) hchartZero) with ⟨m, hm⟩
       have hy : cover₁.coverElement i ^ (m + n) * y = 0 := by
-        simpa [pow_add, mul_assoc] using hm
+        simpa [pow_add, mul_assoc] using! hm
       have hz :
           (D.evaluateLeftAlgHom O π hπ R₀ R M₀ G Chart I h)
               (a ^ (m + n) * x) = 0 := by
@@ -2729,7 +2729,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_kernelPower_of_evaluation
       have ha :
           (D.evaluateRightAlgHom O π hπ R₀ R M₀ G Chart I h) a =
             cover₂.coverElement i := by
-        simpa [a, evaluateRightAlgHom] using
+        simpa [a, evaluateRightAlgHom] using!
           D.evaluateRight_liftRightCoordinate O π hπ R₀ R M₀ G Chart I h
             (cover₂.coverElement i)
       have hrightZero : compare₂ (cover₂.coordinateMap y) = 0 := by
@@ -2742,7 +2742,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_kernelPower_of_evaluation
           (cover₁ := cover₁) (cover₂ := cover₂) (compare₁ := compare₁)
           (compare₂ := compare₂) (hbase₁ := hbase₁) (hbase₂ := hbase₂)
           (compatible := compatible)]
-        simpa using hx
+        simpa using! hx
       have hcompareInj :
           Function.Injective
             (Localization.awayMap compare₂
@@ -2753,12 +2753,12 @@ theorem rootCoordinateMapOfCompatibleChartCovers_kernelPower_of_evaluation
           (cover₂.coordinateMap y) hrightZero) with ⟨n, hn⟩
       have hchartZero :
           cover₂.coordinateMap (cover₂.coverElement i ^ n * y) = 0 := by
-        simpa [map_mul, map_pow] using hn
+        simpa [map_mul, map_pow] using! hn
       rcases (Localization.awayMap_injective_iff.mp
           (cover₂.localizedBigCell_bijective i).1
           (cover₂.coverElement i ^ n * y) hchartZero) with ⟨m, hm⟩
       have hy : cover₂.coverElement i ^ (m + n) * y = 0 := by
-        simpa [pow_add, mul_assoc] using hm
+        simpa [pow_add, mul_assoc] using! hm
       have hz :
           (D.evaluateRightAlgHom O π hπ R₀ R M₀ G Chart I h)
               (a ^ (m + n) * x) = 0 := by
@@ -2863,7 +2863,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_kernelPower_of_evaluation_lifts
           (cover₁ := cover₁) (cover₂ := cover₂) (compare₁ := compare₁)
           (compare₂ := compare₂) (hbase₁ := hbase₁) (hbase₂ := hbase₂)
           (compatible := compatible)]
-        simpa using hx
+        simpa using! hx
       have hcompareInj :
           Function.Injective
             (Localization.awayMap compare₁
@@ -2874,12 +2874,12 @@ theorem rootCoordinateMapOfCompatibleChartCovers_kernelPower_of_evaluation_lifts
           (cover₁.coordinateMap y) hleftZero) with ⟨n, hn⟩
       have hchartZero :
           cover₁.coordinateMap (cover₁.coverElement i ^ n * y) = 0 := by
-        simpa [map_mul, map_pow] using hn
+        simpa [map_mul, map_pow] using! hn
       rcases (Localization.awayMap_injective_iff.mp
           (cover₁.localizedBigCell_bijective i).1
           (cover₁.coverElement i ^ n * y) hchartZero) with ⟨m, hm⟩
       have hy : cover₁.coverElement i ^ (m + n) * y = 0 := by
-        simpa [pow_add, mul_assoc] using hm
+        simpa [pow_add, mul_assoc] using! hm
       have hz :
           (D.evaluateLeftAlgHom O π hπ R₀ R M₀ G Chart I h)
               (a ^ (m + n) * x) = 0 := by
@@ -2906,7 +2906,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_kernelPower_of_evaluation_lifts
           (cover₁ := cover₁) (cover₂ := cover₂) (compare₁ := compare₁)
           (compare₂ := compare₂) (hbase₁ := hbase₁) (hbase₂ := hbase₂)
           (compatible := compatible)]
-        simpa using hx
+        simpa using! hx
       have hcompareInj :
           Function.Injective
             (Localization.awayMap compare₂
@@ -2917,12 +2917,12 @@ theorem rootCoordinateMapOfCompatibleChartCovers_kernelPower_of_evaluation_lifts
           (cover₂.coordinateMap y) hrightZero) with ⟨n, hn⟩
       have hchartZero :
           cover₂.coordinateMap (cover₂.coverElement i ^ n * y) = 0 := by
-        simpa [map_mul, map_pow] using hn
+        simpa [map_mul, map_pow] using! hn
       rcases (Localization.awayMap_injective_iff.mp
           (cover₂.localizedBigCell_bijective i).1
           (cover₂.coverElement i ^ n * y) hchartZero) with ⟨m, hm⟩
       have hy : cover₂.coverElement i ^ (m + n) * y = 0 := by
-        simpa [pow_add, mul_assoc] using hm
+        simpa [pow_add, mul_assoc] using! hm
       have hz :
           (D.evaluateRightAlgHom O π hπ R₀ R M₀ G Chart I h)
               (a ^ (m + n) * x) = 0 := by
@@ -3016,8 +3016,8 @@ noncomputable def rootBigCellPrincipalCoverOfLiftedChartCoversOfLifts
   cover_span_eq_top := D.liftedChartCoverElement_span_eq_top_of_lifts
     O π hπ R₀ R M₀ G Chart I h
     cover₁.coverElement cover₂.coverElement leftLift rightLift
-    (fun i ↦ by simpa [evaluateLeftAlgHom] using hleftLift i)
-    (fun i ↦ by simpa [evaluateRightAlgHom] using hrightLift i)
+    (fun i ↦ by simpa [evaluateLeftAlgHom] using! hleftLift i)
+    (fun i ↦ by simpa [evaluateRightAlgHom] using! hrightLift i)
     cover₁.cover_span_eq_top cover₂.cover_span_eq_top
   localizedBigCell_bijective := localized
 
@@ -3206,8 +3206,8 @@ noncomputable def rootBigCellPrincipalCoverOfLocalizedSurjectiveOfKernelPowerLif
       (D.coordinateMap_surjective_of_lifted_localizations_of_lifts
         O π hπ R₀ R M₀ G Chart I h
         cover₁.coverElement cover₂.coverElement leftLift rightLift
-        (fun i ↦ by simpa [evaluateLeftAlgHom] using hleftLift i)
-        (fun i ↦ by simpa [evaluateRightAlgHom] using hrightLift i)
+        (fun i ↦ by simpa [evaluateLeftAlgHom] using! hleftLift i)
+        (fun i ↦ by simpa [evaluateRightAlgHom] using! hrightLift i)
         cover₁.cover_span_eq_top cover₂.cover_span_eq_top
         coordinateMap localizedSurjective)
       (Sum.elim leftLift rightLift i)
@@ -3570,12 +3570,12 @@ noncomputable def rootBigCellPrincipalCoverOfCompatibleChartRootMapsOfZeroOpposi
     O π hπ R₀ R M₀ G Chart I h root root₁ root₂
     bigCell bigCell₁ bigCell₂ cover₁ cover₂ leftLift rightLift
     (fun i ↦ by
-      simpa [leftLift, evaluateLeftAlgHom] using
+      simpa [leftLift, evaluateLeftAlgHom] using!
         D.evaluateLeft_liftLeftCoordinateWithRightZero
           O π hπ R₀ R M₀ G Chart I h
           (cover₁.coverElement i) (hleftZero i))
     (fun i ↦ by
-      simpa [rightLift, evaluateRightAlgHom] using
+      simpa [rightLift, evaluateRightAlgHom] using!
         D.evaluateRight_liftRightCoordinateWithLeftZero
           O π hπ R₀ R M₀ G Chart I h
           (cover₂.coverElement i) (hrightZero i))
@@ -3584,12 +3584,12 @@ noncomputable def rootBigCellPrincipalCoverOfCompatibleChartRootMapsOfZeroOpposi
       O π hπ R₀ R M₀ G Chart I h root root₁ root₂
       bigCell bigCell₁ bigCell₂ cover₁ cover₂ leftLift rightLift
       (fun i ↦ by
-        simpa [leftLift, evaluateLeftAlgHom] using
+        simpa [leftLift, evaluateLeftAlgHom] using!
           D.evaluateLeft_liftLeftCoordinateWithRightZero
             O π hπ R₀ R M₀ G Chart I h
             (cover₁.coverElement i) (hleftZero i))
       (fun i ↦ by
-        simpa [rightLift, evaluateRightAlgHom] using
+        simpa [rightLift, evaluateRightAlgHom] using!
           D.evaluateRight_liftRightCoordinateWithLeftZero
             O π hπ R₀ R M₀ G Chart I h
             (cover₂.coverElement i) (hrightZero i))
@@ -3600,12 +3600,12 @@ noncomputable def rootBigCellPrincipalCoverOfCompatibleChartRootMapsOfZeroOpposi
       O π hπ R₀ R M₀ G Chart I h root root₁ root₂
       bigCell bigCell₁ bigCell₂ cover₁ cover₂ leftLift rightLift
       (fun i ↦ by
-        simpa [leftLift, evaluateLeftAlgHom] using
+        simpa [leftLift, evaluateLeftAlgHom] using!
           D.evaluateLeft_liftLeftCoordinateWithRightZero
             O π hπ R₀ R M₀ G Chart I h
             (cover₁.coverElement i) (hleftZero i))
       (fun i ↦ by
-        simpa [rightLift, evaluateRightAlgHom] using
+        simpa [rightLift, evaluateRightAlgHom] using!
           D.evaluateRight_liftRightCoordinateWithLeftZero
             O π hπ R₀ R M₀ G Chart I h
             (cover₂.coverElement i) (hrightZero i))

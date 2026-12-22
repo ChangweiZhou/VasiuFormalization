@@ -28,7 +28,7 @@ def polynomialCoordinateRenameEquiv (e : σ ≃ τ) (j : σ) :
         refine ⟨n,(MvPolynomial.renameEquiv R e).injective ?_⟩
         change MvPolynomial.rename e ((MvPolynomial.X j)^n) = MvPolynomial.rename e a
         change MvPolynomial.X (e j)^n = MvPolynomial.rename e a at hn
-        simpa only [map_pow,MvPolynomial.rename_X] using hn)
+        simpa only [map_pow,MvPolynomial.rename_X] using! hn)
     (fun _ _ h => MvPolynomial.IsHomogeneous.rename_isHomogeneous h)
     (fun _ _ h => MvPolynomial.IsHomogeneous.rename_isHomogeneous h)
 

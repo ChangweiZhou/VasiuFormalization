@@ -28,14 +28,14 @@ theorem pairEqualityIdeal_comap_iff {Z : Scheme.{u}} (v : Z ⟶ T) :
   constructor
   · intro he
     constructor
-    · simpa only [Category.assoc,pullback.lift_fst] using
+    · simpa only [Category.assoc,pullback.lift_fst] using!
         congrArg (fun k => k ≫ pullback.fst f f) he
-    · simpa only [Category.assoc,pullback.lift_snd] using
+    · simpa only [Category.assoc,pullback.lift_snd] using!
         congrArg (fun k => k ≫ pullback.snd f f) he
   · rintro ⟨hp,hq⟩
     apply pullback.hom_ext
-    · simpa only [Category.assoc,pullback.lift_fst] using hp
-    · simpa only [Category.assoc,pullback.lift_snd] using hq
+    · simpa only [Category.assoc,pullback.lift_fst] using! hp
+    · simpa only [Category.assoc,pullback.lift_snd] using! hq
 
 theorem pairEqualityIdeal_isOpenImmersion :
     IsOpenImmersion (pairEqualityIdeal f P P' Q Q' hP hQ hPQ).subschemeι :=

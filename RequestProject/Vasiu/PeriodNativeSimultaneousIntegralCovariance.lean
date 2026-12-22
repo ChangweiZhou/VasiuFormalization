@@ -47,7 +47,7 @@ local instance periodNativeSimultaneousElliptic (J : HodgeDomain) : (model J).Is
   refine ⟨e,he,ho,?_⟩
   intro N hN B x
   have h := hpoint N hN B x
-  simpa only [ha,integralReduction_neg_one,neg_one_mul] using h
+  simpa only [ha,integralReduction_neg_one,neg_one_mul] using! h
 
  theorem exists_simultaneousIntegralPeriodNativeIso (z : IntegralMatrixGL2) (J : HodgeDomain) :
     let K := rationalConjugateHodgePoint (integralMatrixPoint z) J
@@ -68,20 +68,20 @@ local instance periodNativeSimultaneousElliptic (J : HodgeDomain) : (model J).Is
     refine ⟨e,he,ho,?_⟩
     intro N hN B x
     have h := hpoint N hN ((Matrix.GeneralLinearGroup.map (Int.castRingHom (ZMod N)) z)*B) x
-    simpa only [← mul_assoc,← map_mul,hz,map_one,one_mul] using h
+    simpa only [← mul_assoc,← map_mul,hz,map_one,one_mul] using! h
   · have hz : integralAdjugate z*z= -1 := by
       apply Units.ext
       change z.val.adjugate*z.val= -1
       rw [Matrix.adjugate_mul,hn,neg_one_smul]
     obtain ⟨n,hne,hno,hnpoint⟩ := exists_periodNativeNegationIso J
     refine ⟨e ≪≫ n,?_,?_,?_⟩
-    · simpa only [Iso.trans_hom,Category.assoc,hne] using he
-    · simpa only [Iso.trans_hom,← Category.assoc,ho] using hno
+    · simpa only [Iso.trans_hom,Category.assoc,hne] using! he
+    · simpa only [Iso.trans_hom,← Category.assoc,ho] using! hno
     · intro N hN B x
       have h := hpoint N hN ((Matrix.GeneralLinearGroup.map (Int.castRingHom (ZMod N)) z)*B) x
       simp only [← mul_assoc,← map_mul,hz,integralReduction_neg_one,neg_one_mul] at h
       rw [Iso.trans_hom,← Category.assoc,h]
-      simpa only [neg_neg] using hnpoint N hN (-B) x
+      simpa only [neg_neg] using! hnpoint N hN (-B) x
 
 end VasiuICM.StandardModularPeriodUniformization
 #print axioms VasiuICM.StandardModularPeriodUniformization.exists_simultaneousIntegralPeriodNativeIso

@@ -317,7 +317,7 @@ theorem NeronModelInfra.smoothnessDefect_affineDilatation_add_one_le_of_isSmooth
       have h2 : (D R C') ((algebraMap R _ π) ^ ν) = 0 := by
         rw [← map_pow]; exact Derivation.map_algebraMap _ _
       rw [h2, TensorProduct.tmul_zero, smul_zero, add_zero] at h1
-      simpa only using h1
+      simpa only using! h1
     · exact ⟨1, one_ne_zero, by rw [smul_zero]; exact Submodule.zero_mem _⟩
     · rintro x y - - ⟨s, hs, hsx⟩ ⟨t, ht, hty⟩
       refine ⟨s * t, mul_ne_zero hs ht, ?_⟩
@@ -384,7 +384,7 @@ theorem NeronModelInfra.smoothnessDefect_affineDilatation_add_one_le_of_isSmooth
       · simp only [Module.Basis.equivFun_apply, Module.Basis.repr_self, he0, hDmap]
         try simp [Finsupp.single_apply, Prod.smul_mk, Pi.smul_apply, smul_ite]
   have hKC' : ∀ x, κ' (Φ x) = Dm (κ x) := fun x => congrArg (fun L => L x) hKC |> fun h => by
-    simpa only [LinearMap.comp_apply, LinearEquiv.coe_coe] using h
+    simpa only [LinearMap.comp_apply, LinearEquiv.coe_coe] using! h
 
   let I2 : Ideal R' := Ideal.span {π' ^ 2}
   have hΦgen : ∀ f : RingHom.ker (algebraMap C Ag),
@@ -409,7 +409,7 @@ theorem NeronModelInfra.smoothnessDefect_affineDilatation_add_one_le_of_isSmooth
         change ((1 : R') ⊗ₜ[C'] D R C' (fp f)) ∈ Submodule.comap ((π' ^ 2) • LinearMap.id) (N.map Φ)
         rw [Submodule.mem_comap, LinearMap.smul_apply, LinearMap.id_apply, ← hΦgen]
         exact Submodule.mem_map_of_mem (Submodule.subset_span ⟨f, rfl⟩)
-      simpa only [Submodule.mem_comap, LinearMap.smul_apply, LinearMap.id_apply] using hle hx
+      simpa only [Submodule.mem_comap, LinearMap.smul_apply, LinearMap.id_apply] using! hle hx
   have hNcDm : (N.map κ.toLinearMap).map Dm = I2 • N''.map κ'.toLinearMap := by
     rw [← Submodule.map_comp, ← hKC, Submodule.map_comp, hNΦ, Submodule.map_smul'']
 

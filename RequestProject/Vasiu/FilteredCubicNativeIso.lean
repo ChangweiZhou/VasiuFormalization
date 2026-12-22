@@ -54,7 +54,7 @@ theorem filteredCubicToNativeProjective_isIso :
   · exact filteredCubicToNativeProjective_zero_isPullback a1 a2 a3 a4 a6
   · exact filteredCubicToNativeProjective_two_isPullback a1 a2 a3 a4 a6
   · rw [Proj.opensRange_awayι,Proj.opensRange_awayι]
-    simpa only [sup_comm] using y_z_basicOpen_cover W
+    simpa only [sup_comm] using! y_z_basicOpen_cover W
 
 def filteredCubicNativeProjectiveIso : HomogeneousCubicScheme F hF ≅ projectiveScheme W := by
   letI := filteredCubicToNativeProjective_isIso a1 a2 a3 a4 a6

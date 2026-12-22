@@ -58,7 +58,7 @@ theorem trace_pow_growth_of_two_lt
   | zero =>
       constructor
       · norm_num [Matrix.trace_fin_two]
-      · simpa using htrace
+      · simpa using! htrace
   | succ n ih =>
       constructor
       · linarith
@@ -75,7 +75,7 @@ theorem no_positive_pow_eq_one_of_two_lt_trace
   have hcoe := congrArg (fun u : RatGL2 =>
     (u : Matrix (Fin 2) (Fin 2) ℚ)) hpow
   have htracepow : (g.val ^ (n + 1)).trace = 2 := by
-    simpa [Matrix.trace_fin_two] using congrArg Matrix.trace hcoe
+    simpa [Matrix.trace_fin_two] using! congrArg Matrix.trace hcoe
   linarith
 
 theorem trace_bounds_of_finite_order
@@ -88,7 +88,7 @@ theorem trace_bounds_of_finite_order
       rw [show (-g).val.trace = -g.val.trace by simp [Matrix.trace_neg]]
       linarith
     have hnegdet : (-g).val.det = 1 := by
-      simpa [Matrix.det_fin_two] using hdet
+      simpa [Matrix.det_fin_two] using! hdet
     have hnegpow : (-g) ^ (2 * m) = 1 := by
       calc
         (-g) ^ (2 * m) = ((-g) ^ 2) ^ m := by rw [pow_mul]
@@ -111,9 +111,9 @@ theorem one_add_pow_of_sq_zero
   | zero => simp
   | succ n ih =>
       rw [pow_succ, ih]
-      have hBB : B * B = 0 := by simpa [pow_two] using hB
+      have hBB : B * B = 0 := by simpa [pow_two] using! hB
       have hzero : (n • B) * B = 0 := by
-        simpa [AddMonoidHom.mulRight_apply, hBB] using
+        simpa [AddMonoidHom.mulRight_apply, hBB] using!
           (map_nsmul (AddMonoidHom.mulRight B) n B)
       calc
         (1 + n • B) * (1 + B) =
@@ -138,7 +138,7 @@ theorem eq_one_of_trace_two_det_one_finite_order
     dsimp only [B]
     abel
   have hmatrixPow : g.val ^ m = 1 := by
-    simpa using congrArg (fun u : RatGL2 =>
+    simpa using! congrArg (fun u : RatGL2 =>
       (u : Matrix (Fin 2) (Fin 2) ℚ)) hpow
   have hmultiple : 1 + m • B = 1 := by
     rw [← one_add_pow_of_sq_zero B hB m, ← hgval]
@@ -147,7 +147,7 @@ theorem eq_one_of_trace_two_det_one_finite_order
   ext i j
   have hsmul : m • B = 0 := by
     apply add_left_cancel (a := (1 : Matrix (Fin 2) (Fin 2) ℚ))
-    simpa using hmultiple
+    simpa using! hmultiple
   have hBij : B i j = 0 := by
     have hentry := congrArg
       (fun A : Matrix (Fin 2) (Fin 2) ℚ => A i j) hsmul
@@ -180,7 +180,7 @@ theorem det_sub_one_sub_trace_sub_two_isAwayFromPIntegralMultiple_sq
   rcases hg 1 1 with ⟨d, hd, h11⟩
   norm_num at h00 h01 h10 h11
   refine ⟨a * d - b * c, ?_, ?_⟩
-  · simpa [sub_eq_add_neg] using
+  · simpa [sub_eq_add_neg] using!
       RationalAwayFromPIntegralSet.add_mem
         (RationalAwayFromPIntegralSet.mul_mem ha hd)
         (RationalAwayFromPIntegralSet.neg_mem'
@@ -202,13 +202,13 @@ theorem trace_conj_units {R : Type*} [CommRing R]
     (a q : Matrix.GeneralLinearGroup (Fin 2) R) :
     ((a⁻¹ * q * a : Matrix.GeneralLinearGroup (Fin 2) R) :
         Matrix (Fin 2) (Fin 2) R).trace = q.val.trace := by
-  simpa [mul_assoc] using Matrix.trace_units_conj a⁻¹ q.val
+  simpa [mul_assoc] using! Matrix.trace_units_conj a⁻¹ q.val
 
 theorem det_conj_units {R : Type*} [CommRing R]
     (a q : Matrix.GeneralLinearGroup (Fin 2) R) :
     ((a⁻¹ * q * a : Matrix.GeneralLinearGroup (Fin 2) R) :
         Matrix (Fin 2) (Fin 2) R).det = q.val.det := by
-  simpa [mul_assoc] using Matrix.det_units_conj a⁻¹ q.val
+  simpa [mul_assoc] using! Matrix.det_units_conj a⁻¹ q.val
 
 theorem finiteAdele_conjugate_trace
     (q : ModularCurveShimura.RationalGL2)
@@ -258,7 +258,7 @@ theorem awayFromP_natCast_mem_integral
     (N : RationalAwayFromPAdeleRing p hp) ∈
       rationalAwayFromPIntegralSet p hp := by
   induction N with
-  | zero => simpa using RationalAwayFromPIntegralSet.zero_mem (q := p) (hq := hp)
+  | zero => simpa using! RationalAwayFromPIntegralSet.zero_mem (q := p) (hq := hp)
   | succ N ih =>
       rw [Nat.cast_succ]
       exact RationalAwayFromPIntegralSet.add_mem ih
@@ -352,7 +352,7 @@ theorem det_eq_one_or_neg_one_of_finite_order
     (g : RatGL2) (m : ℕ) (hm : 0 < m) (hpow : g ^ m = 1) :
     g.val.det = 1 ∨ g.val.det = -1 := by
   have hdetpow : g.val.det ^ m = 1 := by
-    simpa using congrArg
+    simpa using! congrArg
       (fun u : RatGL2 => ((Matrix.GeneralLinearGroup.det u : ℚˣ) : ℚ)) hpow
   have hfin : IsOfFinOrder g.val.det :=
     isOfFinOrder_iff_pow_eq_one.mpr ⟨m, hm, hdetpow⟩
@@ -390,7 +390,7 @@ theorem rational_conjugate_primeToP_principal_three_torsion_free
     q = 1 := by
   let qmat : RatGL2 := affineGroupPointsMulEquiv (Fin 2) ℚ q
   have hqmatpow : qmat ^ m = 1 := by
-    simpa [qmat] using congrArg (affineGroupPointsMulEquiv (Fin 2) ℚ) hpow
+    simpa [qmat] using! congrArg (affineGroupPointsMulEquiv (Fin 2) ℚ) hpow
   have htraceInt : qmat.val.trace.isInt := by
     apply rational_trace_isInt_of_conjugate_mem_integral q a
     exact hlevel.1
@@ -442,9 +442,9 @@ theorem rational_conjugate_primeToP_principal_three_torsion_free
       have hquadZ : awayFromPIntegralMultiple p hp 9
           (algebraMap ℚ (RationalAwayFromPAdeleRing p hp) ((3 : ℤ) : ℚ)) := by
         norm_num at hquad ⊢
-        simpa using hquad
+        simpa using! hquad
       have hnineCoprime : Nat.Coprime 9 p := by
-        simpa using
+        simpa using!
           (Nat.Coprime.pow_left 2 (three_coprime_of_prime_five_le p hp hp5))
       have hnineDivThree : (9 : ℤ) ∣ 3 :=
         int_dvd_of_awayFromPIntegralMultiple_algebraMap p hp 9 (by decide)
@@ -457,7 +457,7 @@ theorem rational_conjugate_primeToP_principal_three_torsion_free
   have hqmat : qmat = 1 :=
     eq_one_of_trace_two_det_one_finite_order qmat hdet htrace m hm hqmatpow
   apply (affineGroupPointsMulEquiv (Fin 2) ℚ).injective
-  simpa [qmat] using hqmat
+  simpa [qmat] using! hqmat
 
 end PrimeToPLevelNeatness
 

@@ -13,12 +13,12 @@ theorem wittSectionRestricted_restricted_of_residue_zero (ρ : A →+* k)
   obtain ⟨a,ha⟩ := hw
   have he := wittSectionRestricted_witness p A k ρ s hs w a ha
   have ha0 : a = 0 := he.symm.trans hzero
-  simpa only [ha0,map_zero,sub_zero] using ha
+  simpa only [ha0,map_zero,sub_zero] using! ha
 
 theorem wittSectionRestricted_mem_of_restricted (ρ : A →+* k)
     (s : WittVector p k →+* WittVector p A)
     (w : WittVector p A) (hw : wittIdealRestricted p A (RingHom.ker ρ) w) :
     w ∈ wittSectionRestrictedSubring p A k ρ s := by
   refine ⟨0, ?_⟩
-  simpa only [map_zero,sub_zero] using hw
+  simpa only [map_zero,sub_zero] using! hw
 end VasiuICM

@@ -65,7 +65,7 @@ def residueExtensionStage_nativeClosedFibreIso
   let z := Spec.map (residueExtensionStage_nativeResidueIso f hf).hom
   have hz : z ≫ a = r := residueExtensionStage_nativeResidueIso_spec f hf
   let E : pullback q r ≅ pullback q a := asIso
-    (pullback.map q r q a (𝟙 _) z (𝟙 _) (by simp) (by simpa using hz.symm))
+    (pullback.map q r q a (𝟙 _) z (𝟙 _) (by simp) (by simpa using! hz.symm))
   exact E.symm ≪≫ iteratedPullbackComparison p g r
     (Spec.map (CommRingCat.ofHom (algebraMap B L)))
       (residueExtensionStage_toField_spec_structure f hf)

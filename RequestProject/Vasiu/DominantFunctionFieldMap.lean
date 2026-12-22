@@ -13,7 +13,7 @@ variable {X Y : Scheme.{u}} [IsIntegral X] [IsIntegral Y]
 lemma dominant_genericPoint :
     g (genericPoint X) = genericPoint Y := by
   apply ((genericPoint_spec Y).eq _).symm
-  simpa only [Set.image_univ, g.denseRange.closure_range] using
+  simpa only [Set.image_univ, g.denseRange.closure_range] using!
     (genericPoint_spec X).image g.continuous
 
 def dominantFunctionFieldMap : Y.functionField ⟶ X.functionField :=

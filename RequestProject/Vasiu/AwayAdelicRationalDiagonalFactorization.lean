@@ -42,11 +42,11 @@ theorem awayAdelicMatrix_rational_diagonal_factorization :
     simp
   fin_cases i <;> fin_cases j
   · change _ = algebraMap ℚ (v.1.adicCompletion ℚ) ((a:ℚ)/(b:ℚ))
-    simpa only [map_div₀,map_natCast,Matrix.diagonal_apply_eq,Matrix.cons_val_zero] using hv
+    simpa only [map_div₀,map_natCast,Matrix.diagonal_apply_eq,Matrix.cons_val_zero] using! hv
   · exact hv
   · exact hv
   · change _ = (d : v.1.adicCompletion ℚ)*algebraMap ℚ (v.1.adicCompletion ℚ) ((a:ℚ)/(b:ℚ))
-    simpa only [map_div₀,map_natCast,Matrix.diagonal_apply_eq,Matrix.cons_val_one,Matrix.cons_val_zero] using hv
+    simpa only [map_div₀,map_natCast,Matrix.diagonal_apply_eq,Matrix.cons_val_one,Matrix.cons_val_zero] using! hv
 
 end VasiuICM
 #print axioms VasiuICM.awayAdelicMatrix_rational_diagonal_factorization

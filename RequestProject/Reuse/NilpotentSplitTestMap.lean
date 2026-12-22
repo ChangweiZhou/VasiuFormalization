@@ -70,6 +70,6 @@ theorem map_surjective (hφ : Function.Surjective φ) : Function.Surjective (map
   refine ⟨⟨y.fst, x⟩, ?_⟩
   apply Unitization.ext
   · exact map_fst A N N' φ _
-  · simpa only [map_snd] using hx
+  · simpa only [map_snd] using! hx
 
 end VasiuNilpotentSplitTest

@@ -33,7 +33,7 @@ theorem trace_eq_three_of_adjointMatrixIsUnipotent
     (Matrix.isNilpotent_trace_of_isNilpotent hN).eq_zero
   have htrace' :
       Matrix.trace (g : Matrix (Fin 3) (Fin 3) A) - 3 = 0 := by
-    simpa [N, Matrix.trace, Fin.sum_univ_succ] using htrace
+    simpa [N, Matrix.trace, Fin.sum_univ_succ] using! htrace
   exact sub_eq_zero.mp htrace'
 
 /-- Trace of the represented adjoint action in terms of the defining
@@ -62,7 +62,7 @@ theorem trace_representation
           (Matrix.GeneralLinearGroup.det g : A) = 1
       rw [Ring.inverse_unit]
       exact Units.inv_mul (Matrix.GeneralLinearGroup.det g)
-    simpa [Matrix.det_fin_two] using hdetInv
+    simpa [Matrix.det_fin_two] using! hdetInv
   rw [Matrix.trace_fin_three, Matrix.trace_fin_two]
   rw [Matrix.det_fin_two]
   change GL2Adjoint.representation A g 0 0 +
@@ -130,7 +130,7 @@ theorem upperParam_commutator_trace_sub_two_mul_det
   have hdetInvEntries :
       Ring.inverse (Matrix.det (g : Matrix (Fin 2) (Fin 2) A)) *
           (g 0 0 * g 1 1 - g 0 1 * g 1 0) = 1 := by
-    simpa [Matrix.det_fin_two] using hdetInv
+    simpa [Matrix.det_fin_two] using! hdetInv
   have huinv :
       (((upperParam A t)⁻¹ : Matrix.GeneralLinearGroup (Fin 2) A) :
           Matrix (Fin 2) (Fin 2) A) =
@@ -188,7 +188,7 @@ theorem lowerParam_commutator_trace_sub_two_mul_det
   have hdetInvEntries :
       Ring.inverse (Matrix.det (g : Matrix (Fin 2) (Fin 2) A)) *
           (g 0 0 * g 1 1 - g 0 1 * g 1 0) = 1 := by
-    simpa [Matrix.det_fin_two] using hdetInv
+    simpa [Matrix.det_fin_two] using! hdetInv
   have hlinv :
       (((lowerParam A t)⁻¹ : Matrix.GeneralLinearGroup (Fin 2) A) :
           Matrix (Fin 2) (Fin 2) A) =
@@ -362,7 +362,7 @@ theorem lowerLeftSquare_mul_invDet_eq_zero
     let d := Matrix.det (g : Matrix (Fin 2) (Fin 2) A)
     have hd : IsUnit d := by
       dsimp [d]
-      simpa only [Matrix.GeneralLinearGroup.val_det_apply] using
+      simpa only [Matrix.GeneralLinearGroup.val_det_apply] using!
         (Matrix.GeneralLinearGroup.det g).isUnit
     apply (hd.map Polynomial.C).mul_left_cancel
     rw [Ring.mul_inverse_cancel _ (hd.map Polynomial.C)]
@@ -381,7 +381,7 @@ theorem lowerLeftSquare_mul_invDet_eq_zero
   have h4 : IsUnit (4 : A) := by
     convert h2.pow 2 using 1 <;> norm_num
   apply h4.mul_left_cancel
-  simpa using hcoeff
+  simpa using! hcoeff
 
 /-- Polynomial lower-root conjugation forces the projective upper-right square
 coordinate to vanish. -/
@@ -443,7 +443,7 @@ theorem upperRightSquare_mul_invDet_eq_zero
     let d := Matrix.det (g : Matrix (Fin 2) (Fin 2) A)
     have hd : IsUnit d := by
       dsimp [d]
-      simpa only [Matrix.GeneralLinearGroup.val_det_apply] using
+      simpa only [Matrix.GeneralLinearGroup.val_det_apply] using!
         (Matrix.GeneralLinearGroup.det g).isUnit
     apply (hd.map Polynomial.C).mul_left_cancel
     rw [Ring.mul_inverse_cancel _ (hd.map Polynomial.C)]
@@ -462,7 +462,7 @@ theorem upperRightSquare_mul_invDet_eq_zero
   have h4 : IsUnit (4 : A) := by
     convert h2.pow 2 using 1 <;> norm_num
   apply h4.mul_left_cancel
-  simpa using hcoeff
+  simpa using! hcoeff
 
 /-- Two root parameters distinguish the zero trace defect over any field in
 which `2` and `3` are units. -/
@@ -481,7 +481,7 @@ theorem rootRatio_eq_zero
     convert h2.pow 4 using 1 <;> norm_num
   have hx1 : x * (x + 1) = 0 := by
     apply h16.mul_left_cancel
-    simpa using h16x
+    simpa using! h16x
   rcases mul_eq_zero.mp hx4 with hx | hx4
   · exact hx
   rcases mul_eq_zero.mp hx1 with hx | hx1
@@ -562,11 +562,11 @@ theorem representation_eq_one_of_root_commutators_unipotent
       (hdetCommLower 2)
   rw [upperParam_commutator_trace] at hcu1 hcu2
   rw [lowerParam_commutator_trace] at hcl1 hcl2
-  have hcu1' : (2 + zc) ^ 2 = 4 := by simpa [zc, d] using hcu1
+  have hcu1' : (2 + zc) ^ 2 = 4 := by simpa [zc, d] using! hcu1
   have hcu2' : (2 + 4 * zc) ^ 2 = 4 := by
     dsimp [zc, d]
     convert hcu2 using 1 <;> ring
-  have hcl1' : (2 + zb) ^ 2 = 4 := by simpa [zb, d] using hcl1
+  have hcl1' : (2 + zb) ^ 2 = 4 := by simpa [zb, d] using! hcl1
   have hcl2' : (2 + 4 * zb) ^ 2 = 4 := by
     dsimp [zb, d]
     convert hcl2 using 1 <;> ring
@@ -574,15 +574,15 @@ theorem representation_eq_one_of_root_commutators_unipotent
   have hzb : zb = 0 := rootRatio_eq_zero h2 h3 hcl1' hcl2'
   have hdUnit : IsUnit d := by
     dsimp [d]
-    simpa only [Matrix.GeneralLinearGroup.val_det_apply] using
+    simpa only [Matrix.GeneralLinearGroup.val_det_apply] using!
       (Matrix.GeneralLinearGroup.det g).isUnit
   have hinvUnit : IsUnit (Ring.inverse d) := hdUnit.ringInverse
   have hcSq : (g 1 0) ^ 2 = 0 := by
     apply hinvUnit.mul_right_cancel
-    simpa [zc] using hzc
+    simpa [zc] using! hzc
   have hbSq : (g 0 1) ^ 2 = 0 := by
     apply hinvUnit.mul_right_cancel
-    simpa [zb] using hzb
+    simpa [zb] using! hzb
   have hc : g 1 0 = 0 := eq_zero_of_pow_eq_zero hcSq
   have hb : g 0 1 = 0 := eq_zero_of_pow_eq_zero hbSq
   have htraceAd := trace_eq_three_of_adjointMatrixIsUnipotent hg
@@ -606,12 +606,12 @@ theorem representation_eq_one_of_root_commutators_unipotent
     linear_combination htraceG - 4 * hdetInvEntries
   have hadSq : (g 0 0 - g 1 1) ^ 2 = 0 := by
     apply hinvUnit.mul_right_cancel
-    simpa using hadSqInv
+    simpa using! hadSqInv
   have had : g 0 0 = g 1 1 :=
     sub_eq_zero.mp (eq_zero_of_pow_eq_zero hadSq)
   have hdiagInv : g 1 1 ^ 2 * Ring.inverse d = 1 := by
     rw [had] at hdetInvEntries
-    simpa only [pow_two] using hdetInvEntries
+    simpa only [pow_two] using! hdetInvEntries
   rw [Ring.inverse_eq_inv] at hdiagInv
   have hginv :
       ((g⁻¹ : Matrix.GeneralLinearGroup (Fin 2) K) :
@@ -659,7 +659,7 @@ theorem algHom_ext_of_forall_comp_eq
     have heq := congrArg (fun z : A →ₐ[K] K ↦ z a) (h x)
     rw [← Ideal.Quotient.eq_zero_iff_mem]
     apply ell.injective
-    simpa [x, q] using sub_eq_zero.mpr heq
+    simpa [x, q] using! sub_eq_zero.mpr heq
   have hJac : (⊥ : Ideal B).jacobson = ⊥ := by
     rw [← Ideal.radical_eq_jacobson]
     change nilradical B = ⊥
@@ -847,7 +847,7 @@ theorem three_isUnit
     IsUnit (3 : IntLocalizedAt p hp) := by
   have h := IsLocalization.map_units (IntLocalizedAt p hp)
     (⟨(3 : ℤ), three_mem_intPrimeCompl p hp five_le_p⟩ : intPrimeCompl p hp)
-  simpa using h
+  simpa using! h
 
 /-- A smooth normal adjoint-unipotent closed subgroup of the exact PGL2
 fibre is the trivial closed subgroup. -/
@@ -953,10 +953,10 @@ theorem smooth_normal_adjointUnipotent_closedSubgroup_eq_trivial
       exact hrep
     have hrho : AffineGroupHopf.Hom.pointsMap (A := K) rho h = 1 := by
       apply (integralGL3FibrePointsEquiv p hp K).injective
-      simpa using hrhoMatrix
+      simpa using! hrhoMatrix
     apply ((GL2AdjointIntegralModel.integralAdjointClosedSubgroup p hp
       ).inclusion_isClosedImmersion.baseChange K).pointsMap_injective K
-    simpa [rho] using hrho
+    simpa [rho] using! hrho
 
   let B := H.toAffineGroup.Coord
   letI : Algebra.Smooth K B := hsmooth

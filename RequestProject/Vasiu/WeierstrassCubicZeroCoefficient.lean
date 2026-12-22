@@ -73,7 +73,7 @@ theorem zeroSection_coefficientMap :
     apply congrArg Spec.map
     apply CommRingCat.hom_ext
     exact yChartAugmentation_coefficient W f
-  simpa only [Category.assoc] using congrArg
+  simpa only [Category.assoc] using! congrArg
     (fun g => g ≫ Proj.awayι (degree W) (y W) (y_mem_degree W) (by decide)) h
 
 end VasiuICM.WeierstrassCubic

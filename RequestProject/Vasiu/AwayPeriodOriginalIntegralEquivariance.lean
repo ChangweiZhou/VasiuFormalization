@@ -71,10 +71,10 @@ variable (k u : generalLinearTwoAwayFromPMatrixIntegralSubgroup (q:=p) (hq:=hp))
     exact periodLevelMatrixSection_second_mul J i.val hi A B
   have hP := classifierProjectedSection_markedIso ℚ (M.matrix C) L (Iso.refl _) he
     (M.family.toCommGroupSchemeOver.matrixFirstSection (𝟙 _) U V B.val) U'
-    (by simpa only [Iso.refl_hom,Category.comp_id] using congrArg Subtype.val hU)
+    (by simpa only [Iso.refl_hom,Category.comp_id] using! congrArg Subtype.val hU)
   have hQ := classifierProjectedSection_markedIso ℚ (M.matrix C) L (Iso.refl _) he
     (M.family.toCommGroupSchemeOver.matrixSecondSection (𝟙 _) U V B.val) V'
-    (by simpa only [Iso.refl_hom,Category.comp_id] using congrArg Subtype.val hV)
+    (by simpa only [Iso.refl_hom,Category.comp_id] using! congrArg Subtype.val hV)
   letI : Algebra (CoordinateRing ℚ) ℂ := (classifierAlgHom ℚ L).toRingHom.toAlgebra
   apply D.points_ext
   · exact hx.1.trans (congrArg (fun a => Spec.map (CommRingCat.ofHom a.toRingHom)) hc)

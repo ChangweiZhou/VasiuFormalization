@@ -51,7 +51,7 @@ theorem atPrimeNativeLeftGlobalRestriction_isLocalization :
     rfl
   have hloc : IsLocalization (Algebra.algebraMapSubmonoid Γ(D,⊤) (Submonoid.powers x)) Γ(D,g ⁻¹ᵁ pairLeftAffine A x y) :=
     isLocalizedModule_iff_isLocalization.mp (heq.symm ▸ hl)
-  simpa only [Algebra.algebraMapSubmonoid_powers] using hloc
+  simpa only [Algebra.algebraMapSubmonoid_powers] using! hloc
 
 theorem atPrimeNativeRightGlobalRestriction_isLocalization :
     let A := CommRingCat.of (Localization.AtPrime q)
@@ -94,7 +94,7 @@ theorem atPrimeNativeRightGlobalRestriction_isLocalization :
     rfl
   have hloc : IsLocalization (Algebra.algebraMapSubmonoid Γ(D,⊤) (Submonoid.powers y)) Γ(D,g ⁻¹ᵁ pairRightAffine A x y) :=
     isLocalizedModule_iff_isLocalization.mp (heq.symm ▸ hl)
-  simpa only [Algebra.algebraMapSubmonoid_powers] using hloc
+  simpa only [Algebra.algebraMapSubmonoid_powers] using! hloc
 
 end VasiuICM
 #print axioms VasiuICM.atPrimeNativeLeftGlobalRestriction_isLocalization

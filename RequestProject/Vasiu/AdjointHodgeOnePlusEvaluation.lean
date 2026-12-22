@@ -81,7 +81,7 @@ theorem adjoint_hodgeOnePlusPoint_injective :
       (u : ℝ) • (hodgeOnePlusMatrix K : HodgeMatrix) := by
     have hh := congrArg (fun g : RealGL2 => (g : HodgeMatrix)) hm
     change _ = Matrix.diagonal (fun _ => (u : ℝ)) * _ at hh
-    simpa only [← Matrix.smul_eq_diagonal_mul] using hh
+    simpa only [← Matrix.smul_eq_diagonal_mul] using! hh
   have ht := congrArg Matrix.trace hm'
   rw [Matrix.trace_smul, hodgeOnePlusMatrix_trace, hodgeOnePlusMatrix_trace] at ht
   have hu1 : (u : ℝ) = 1 := by change 2 = (u : ℝ) * 2 at ht; linarith

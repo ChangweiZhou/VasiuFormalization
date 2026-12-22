@@ -12,7 +12,7 @@ variable (N : ℕ) (J : Finset (Fin N)) (R : Type u) [CommRing R]
 def finitePolynomialChartElement (n : ℕ) (F : MvPolynomial (Fin N) R)
     (hF : F.IsHomogeneous n) (i : Fin N) :
     Away (MvPolynomial.homogeneousSubmodule (Fin N) R) (MvPolynomial.X i) :=
-  Away.mk _ (MvPolynomial.isHomogeneous_X R i) n F (by simpa using hF)
+  Away.mk _ (MvPolynomial.isHomogeneous_X R i) n F (by simpa using! hF)
 
 abbrev finitePolynomialProjectiveIdealChart
     (I : (Proj (MvPolynomial.homogeneousSubmodule (Fin N) R)).IdealSheafData) (i : Fin N) :=
@@ -22,8 +22,8 @@ abbrev finitePolynomialProjectiveIdealChart
 theorem partialLaurentDenominator_pivot (i : Fin N) (hi : i ∈ J) :
     partialLaurentDenominator N J R = (MvPolynomial.X i : MvPolynomial (Fin N) R) *
       partialLaurentDenominator N (J \ {i}) R := by
-  have hsub : ({i} : Finset (Fin N)) ⊆ J := by simpa using hi
-  simpa only [partialLaurentDenominator_eq_prod,Finset.prod_singleton] using
+  have hsub : ({i} : Finset (Fin N)) ⊆ J := by simpa using! hi
+  simpa only [partialLaurentDenominator_eq_prod,Finset.prod_singleton] using!
     partialLaurentDenominator_factor R hsub
 
 def projectivePivotToLaurent (i : Fin N) (hi : i ∈ J) :

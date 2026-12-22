@@ -22,14 +22,14 @@ def nativeCyclicSourceOneMap :
 theorem nativeCyclicSourceZeroMap_over :
     nativeCyclicSourceZeroMap W n hu P Q hn hb ≫ (nativeCyclicChartOpen W n hu P Q 0).ι =
     (nativeCyclicSourceOpenCover W n hu P Q hn hb).f (0 : Fin 2) := by
-  simpa only [Category.comp_id] using
+  simpa only [Category.comp_id] using!
     (eqToHom_naturality (fun c : ZMod n => (nativeCyclicChartOpen W n hu P Q c).ι)
       (show ((0 : ℕ) : ZMod n) = 0 from Nat.cast_zero)).symm
 
 theorem nativeCyclicSourceOneMap_over :
     nativeCyclicSourceOneMap W n hu P Q hn hb ≫ (nativeCyclicChartOpen W n hu P Q 1).ι =
     (nativeCyclicSourceOpenCover W n hu P Q hn hb).f (1 : Fin 2) := by
-  simpa only [Category.comp_id] using
+  simpa only [Category.comp_id] using!
     (eqToHom_naturality (fun c : ZMod n => (nativeCyclicChartOpen W n hu P Q c).ι)
       (show ((1 : ℕ) : ZMod n) = 1 from Nat.cast_one)).symm
 

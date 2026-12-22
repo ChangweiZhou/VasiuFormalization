@@ -19,7 +19,7 @@ theorem intLocalizedAt_prime_not_mem_maximal_sq :
   obtain ⟨a, ha⟩ := hm
   have h1 : (1 : IntLocalizedAt p hp) = p * a := by
     apply mul_left_cancel₀ (Nat.cast_ne_zero.mpr hp.ne_zero : (p : IntLocalizedAt p hp) ≠ 0)
-    simpa only [mul_one, pow_two, mul_assoc] using ha
+    simpa only [mul_one, pow_two, mul_assoc] using! ha
   exact (intLocalizedAt_prime_irreducible p hp).not_isUnit
     (isUnit_iff_dvd_one.mpr ⟨a, h1⟩)
 

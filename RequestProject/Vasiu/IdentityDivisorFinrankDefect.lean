@@ -46,7 +46,7 @@ theorem identityDivisor_finrank_defect_of_basis (n : ℕ) (V : S.affineOpens)
     (A.identityDivisorBaseConstants_injective n V.1)
     (A.identityDivisorBaseSectionComplex_exact n V.1)
     (A.identityPrincipalPartsBaseProjection_range n V.1)
-  simpa only [Module.finrank_eq_card_basis b, Fintype.card_fin] using h
+  simpa only [Module.finrank_eq_card_basis b, Fintype.card_fin] using! h
 
 end VasiuICM.AbelianSchemeCore
 

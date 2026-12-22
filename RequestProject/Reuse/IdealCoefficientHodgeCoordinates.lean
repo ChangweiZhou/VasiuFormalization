@@ -147,7 +147,7 @@ theorem idealCoefficientTensor_hodge_mem :
     · intro hz
       obtain ⟨w, hw, hwe⟩ := Submodule.mem_map.mp hz
       have hwz := E.injective hwe
-      simpa only [hwz] using hw
+      simpa only [hwz] using! hw
   rw [hh, idealNormalInclusion_mem_iff]
   change (∀ b : t, (normalOriginalSourceBaseChange R S f l t P e
     (idealCoefficientTensorInclusion R P S f K z)).2 b ∈ J) ↔ _

@@ -47,7 +47,7 @@ theorem exists_actualLocalized_twoPatch_original_group_iso
             G'.one ≫ e.hom = H'.one ∧
             G'.inv ≫ e.hom = e.hom ≫ H'.inv ∧
             G'.mul ≫ e.hom = pullback.map G'.hom G'.hom H'.hom H'.hom
-              e.hom e.hom (𝟙 _) (by simpa using ho.symm) (by simpa using ho.symm) ≫ H'.mul := by
+              e.hom e.hom (𝟙 _) (by simpa using! ho.symm) (by simpa using! ho.symm) ≫ H'.mul := by
   have hD : Nonempty (ActualLocalizedAbelianCommonStage
       (R := R) (i := i) (s₀ := s₀) (s₁ := s₁)
       (A₀ := A.baseChange u₀) (A₁ := A.baseChange u₁) M₀ M₁) :=

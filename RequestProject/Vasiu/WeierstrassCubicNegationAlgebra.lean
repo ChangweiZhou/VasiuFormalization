@@ -68,7 +68,7 @@ def affineNegationRingHom : AffineCoordinateRing W →+* AffineCoordinateRing W 
     (-affineY W - algebraMap A (AffineCoordinateRing W) W.a₁ * affineX W -
       algebraMap A (AffineCoordinateRing W) W.a₃) (by
     apply (WeierstrassCurve.Affine.equation_neg _ _).mpr
-    simpa using affineCoordinateRing_equation_map W (RingHom.id _))
+    simpa using! affineCoordinateRing_equation_map W (RingHom.id _))
 
 @[simp] theorem affineNegationRingHom_X : affineNegationRingHom W (affineX W) = affineX W :=
   negationAffineLift_X ..

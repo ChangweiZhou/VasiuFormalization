@@ -50,7 +50,7 @@ theorem comp_assoc (f : X ⟶ Y) (g : Y ⟶ Z) (h : Z ⟶ T) (M : T.Modules) :
         (pullbackComp f g).hom.app ((pullback h).obj M) ≫
         (pullbackComp (f ≫ g) h).hom.app M =
       (pullbackCongr (Category.assoc f g h).symm).hom.app M := by
-    simpa [NatTrans.comp_app, pullbackCongr] using
+    simpa [NatTrans.comp_app, pullbackCongr] using!
       NatTrans.congr_app (pseudofunctor_associativity f g h) M
   apply (cancel_epi ((pullbackComp f (g ≫ h)).inv.app M ≫
     (pullback f).map ((pullbackComp g h).inv.app M))).1

@@ -56,7 +56,7 @@ def compatibleActualStageGroup [IsProper p0] [Smooth p0] :
     rw [IsPullback.isoPullback_hom_fst]
   originalMap_over := originalToActualTailStage_over A p0 e he j
   one_readback := by
-    simpa only [actualTailCommGroup,originalToActualTailStage,Category.assoc] using O.one_full_readback
+    simpa only [actualTailCommGroup,originalToActualTailStage,Category.assoc] using! O.one_full_readback
   inv_readback := by
     have h := congrArg (fun f => e.inv ≫ f) O.inv_full_readback
     simpa only [actualTailCommGroup,originalToActualTailStage,Category.assoc,

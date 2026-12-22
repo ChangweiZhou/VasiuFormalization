@@ -16,7 +16,7 @@ theorem rootsUnityColimitPower_isMonHom (p : ℕ) [NeZero p] :
   letI : IsCommMonObj L.toMon.X := L.comm
   let a : L.toMon ⟶ L.toMon := (𝟙 L.toMon) ^ p
   have ha : IsMonHom a.hom := a.isMonHom_hom
-  simpa only [a, Mon.Hom.hom_pow, Mon.id_hom'] using ha
+  simpa only [a, Mon.Hom.hom_pow, Mon.id_hom'] using! ha
 
 /-- The actual native power, bundled without changing the underlying endomorphism. -/
 def rootsUnityColimitPower (p : ℕ) [NeZero p] :
@@ -48,12 +48,12 @@ theorem rootsUnityColimitPower_stage_square (p : ℕ) [NeZero p] (r : ℕ) :
     rootsUnityPrimePowerSheafDown_comp_transition R p r
   change d ≫ rootsUnityPrimePowerColimitι R p r = i ≫ (𝟙 _) ^ p
   have hipow : ((𝟙 (rootsUnityCommGroupSheaf R (p ^ (r + 1))).X) ^ p) ≫ i = i ^ p := by
-    simpa only [Category.id_comp] using
+    simpa only [Category.id_comp] using!
       (MonObj.pow_comp
         (M := (rootsUnityCommGroupSheaf R (p ^ (r + 1))).X)
         (N := (rootsUnityPrimePowerColimitCommGroup R p).X) (𝟙 _) p i)
   have hicomp : i ≫ ((𝟙 (rootsUnityPrimePowerColimitCommGroup R p).X) ^ p) = i ^ p := by
-    simpa only [Category.comp_id] using
+    simpa only [Category.comp_id] using!
       (MonObj.comp_pow (𝟙 (rootsUnityPrimePowerColimitCommGroup R p).X) p i)
   rw [← ht, ← Category.assoc, hd, hipow, hicomp]
 
@@ -70,8 +70,8 @@ theorem rootsUnityColimitPower_underlying_epi (p : ℕ) [NeZero p] :
   have h := congrArg (fun f => rootsUnityPrimePowerColimitι R p (r + 1) ≫ f) hab
   have h' : (d ≫ rootsUnityPrimePowerColimitι R p r) ≫ a =
       (d ≫ rootsUnityPrimePowerColimitι R p r) ≫ b := by
-    simpa only [← Category.assoc, ← rootsUnityColimitPower_stage_square] using h
-  simpa only [Category.assoc] using h'
+    simpa only [← Category.assoc, ← rootsUnityColimitPower_stage_square] using! h
+  simpa only [Category.assoc] using! h'
 
 /-- Multiplication is epi in the exact internal commutative group category as well. -/
 theorem rootsUnityColimitPower_epi (p : ℕ) [NeZero p] : Epi (rootsUnityColimitPower R p) := by

@@ -16,7 +16,7 @@ theorem nativeCyclicHigherSource_lowerUnit {R : Type} [CommRing R]
     (d N M : ℕ) (hNM : N ∣ M)
     (hunit : IsUnit ((d*(3*M) : ℕ) : R)) : IsUnit ((d*(3*N) : ℕ) : R) := by
   apply nativeCyclicUpperDegreeUnit (d*(3*N)) (M/N)
-  simpa only [cyclicHigherLevel_factor d N M hNM] using hunit
+  simpa only [cyclicHigherLevel_factor d N M hNM] using! hunit
 
 theorem nativeCyclicHigherSource_lowerBasis
     {R : Type} [CommRing R] (W : WeierstrassCurve R) [W.IsElliptic]
@@ -30,9 +30,9 @@ theorem nativeCyclicHigherSource_lowerBasis
   have hk : 0 < M/N := Nat.div_pos (Nat.le_of_dvd (NeZero.pos M) hNM) (NeZero.pos N)
   letI : NeZero (M/N) := ⟨Nat.ne_of_gt hk⟩
   have hunit' : IsUnit (((d*(3*N))*(M/N) : ℕ) : R) := by
-    simpa only [cyclicHigherLevel_factor d N M hNM] using hunit
+    simpa only [cyclicHigherLevel_factor d N M hNM] using! hunit
   have hb' : (projectiveCommGroupScheme W).IsDrinfeldBasisOver ((d*(3*N))*(M/N)) (𝟙 _) A B := by
-    simpa only [cyclicHigherLevel_factor d N M hNM] using hupper
+    simpa only [cyclicHigherLevel_factor d N M hNM] using! hupper
   have hbound : 2 ≤ d*(3*N) := by
     have hle : d ≤ d*(3*N) := calc
       d = d*1 := by simp

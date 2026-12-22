@@ -58,7 +58,7 @@ theorem awaySubgroupOriginal_stage_invariance
   apply (cancel_epi π).mp
   dsimp only [π]
   rw [← Category.assoc, ← ha, Category.assoc, hg]
-  simpa only [map_inv] using hf (u⁻¹)
+  simpa only [map_inv] using! hf (u⁻¹)
 
 theorem awaySubgroupOriginal_stage_quotient_descent
     (g : Spec (CommRingCat.of

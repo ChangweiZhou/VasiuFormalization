@@ -19,9 +19,9 @@ theorem ringHomTensorTmul_mem_ideal_of_mem (a : S) (u : P) (hu : u ∈ I • (�
     have h : (f r) • ringHomTensorTmul R S f P a y ∈
         J • (⊤ : Submodule S (ringHomTensorCarrier R S f P)) :=
       Submodule.smul_mem_smul (hIJ hr) Submodule.mem_top
-    simpa only [ringHomTensorTarget_smul] using h
+    simpa only [ringHomTensorTarget_smul] using! h
   · intro x y hx hy
-    simpa only [ringHomTensorTmul, TensorProduct.tmul_add] using
+    simpa only [ringHomTensorTmul, TensorProduct.tmul_add] using!
       Submodule.add_mem (J • (⊤ : Submodule S (ringHomTensorCarrier R S f P))) hx hy
 end VasiuICM
 set_option pp.universes true

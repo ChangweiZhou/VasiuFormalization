@@ -65,7 +65,7 @@ lemma isPullback_mapOnProdOver {𝒞 S : Scheme.{u}} (f : 𝒞 ⟶ S)
   subst hφ
   refine IsPullback.of_right (h₁₂ := pullback.fst f g') (v₁₃ := f) (h₂₂ := g') ?_
     (mapOnProdOver_snd f φ rfl) (IsPullback.of_hasPullback f g')
-  simpa using IsPullback.of_hasPullback f (φ ≫ g')
+  simpa using! IsPullback.of_hasPullback f (φ ≫ g')
 
 def PullsBackOver {𝒞 S : Scheme.{u}} {f : 𝒞 ⟶ S} {r : ℕ}
     {T' : Scheme.{u}} {g' : T' ⟶ S} (D : RelEffCartierDiv f r g')
@@ -305,7 +305,7 @@ theorem isInvertible_top : (⊤ : X.IdealSheafData).IsInvertible := by
   intro x
   obtain ⟨_, ⟨U, hU, rfl⟩, hxU, -⟩ :=
     X.isBasis_affineOpens.exists_subset_of_mem_open (Set.mem_univ x) isOpen_univ
-  refine ⟨⟨U, hU⟩, 1, by simpa using hxU, 1, one_mem _, ?_⟩
+  refine ⟨⟨U, hU⟩, 1, by simpa using! hxU, 1, one_mem _, ?_⟩
   rw [ideal_top, Pi.top_apply, Ideal.span_singleton_one]
 
 theorem IsInvertible.mul {I J : X.IdealSheafData} (hI : I.IsInvertible) (hJ : J.IsInvertible) :

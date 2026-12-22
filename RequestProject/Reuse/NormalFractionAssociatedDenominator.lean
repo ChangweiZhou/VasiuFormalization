@@ -27,7 +27,7 @@ theorem exists_associated_denominator_prime
     exact Ideal.Quotient.eq_zero_iff_mem
   have hc : c ∉ J := by
     intro hc
-    have hone : (1 : A) ∈ q := (hqc 1).mpr (by simpa using hc)
+    have hone : (1 : A) ∈ q := (hqc 1).mpr (by simpa using! hc)
     exact hq.1.ne_top ((Ideal.eq_top_iff_one q).mpr hone)
   refine ⟨q, hq.1, c, hc, hqc, ?_⟩
   intro r hr

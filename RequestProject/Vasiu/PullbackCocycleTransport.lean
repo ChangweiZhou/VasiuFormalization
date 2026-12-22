@@ -12,11 +12,11 @@ theorem pullback_cocycle_transport
     (h : pullback.fst iU iV ≫ f = pullback.snd iU iV ≫ g) :
     pullback.fst iU' iV' ≫ a ≫ f = pullback.snd iU' iV' ≫ b ≫ g := by
   let m := pullback.map iU' iV' iU iV a b (𝟙 X)
-    (by simpa only [Category.comp_id] using ha.symm)
-    (by simpa only [Category.comp_id] using hb.symm)
+    (by simpa only [Category.comp_id] using! ha.symm)
+    (by simpa only [Category.comp_id] using! hb.symm)
   have hh := congrArg (fun k => m ≫ k) h
   simpa only [m, pullback.map, pullback.lift_fst_assoc,
-    pullback.lift_snd_assoc] using hh
+    pullback.lift_snd_assoc] using! hh
 
 theorem pullback_cocycle_self (iU : U ⟶ X) [Mono iU] (f : U ⟶ Y) :
     pullback.fst iU iU ≫ f = pullback.snd iU iU ≫ f := by

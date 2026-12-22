@@ -39,7 +39,7 @@ theorem wittRestricted_neg_tail (J : Ideal A) (x : WittVector p A)
       simp only [v, if_neg hnot, mul_one]
       exact Nat.pow_le_pow_right (Fact.out : p.Prime).pos (Nat.le_of_lt (Nat.lt_of_not_ge hnot))
     · have he : (∑ j ∈ d.support, d j * p^j.2) = p^n := by
-        simpa only [Finsupp.weight_apply, Finsupp.sum, nsmul_eq_mul, Nat.cast_id] using hweight
+        simpa only [Finsupp.weight_apply, Finsupp.sum, nsmul_eq_mul, Nat.cast_id] using! hweight
       rw [he]
       calc p^K*N ≤ p^K*p^N := Nat.mul_le_mul_left _ (N.lt_pow_self (Fact.out : p.Prime).one_lt).le
            _ = p^(K+N) := (pow_add _ _ _).symm

@@ -25,7 +25,7 @@ theorem partialLaurent_empty_weight_exponents_finite (N : ℕ) (n : ℤ) :
         intro j hj
         by_cases hji : j = i
         · simp [hji]
-        · simpa [hji] using hn j
+        · simpa [hji] using! hn j
   exact ⟨hn i,by rwa [he] at hsum⟩
 
 theorem partialLaurent_empty_weight_finite (R : Type u) [CommRing R] (N : ℕ) (n : ℤ) :
@@ -45,10 +45,10 @@ theorem partialLaurent_one_weight_finite (R : Type u) [CommRing R]
     apply Subtype.ext
     apply Subtype.ext
     funext i
-    have he : e.val.val 0 = n := by simpa [partialLaurentWeight] using e.property
-    have hf : f.val.val 0 = n := by simpa [partialLaurentWeight] using f.property
+    have he : e.val.val 0 = n := by simpa [partialLaurentWeight] using! e.property
+    have hf : f.val.val 0 = n := by simpa [partialLaurentWeight] using! f.property
     have hi : i = (0 : Fin 1) := Subsingleton.elim _ _
-    simpa only [hi] using he.trans hf.symm
+    simpa only [hi] using! he.trans hf.symm
   letI : Fintype {e : partialLaurentExponent 1 J | partialLaurentWeight 1 J e = n} :=
     Fintype.ofFinite _
   exact Module.Finite.of_surjective

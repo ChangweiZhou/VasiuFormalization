@@ -22,9 +22,9 @@ theorem nativeCyclicChartOpen_iSup :
   apply top_unique
   rw [← hcover]
   apply sup_le
-  · simpa [nativeCyclicChartOpen] using
+  · simpa [nativeCyclicChartOpen] using!
       (le_iSup (fun b : Fin 2 => nativeCyclicChartOpen W n hu P Q (b.val : ZMod n)) 0)
-  · simpa [nativeCyclicChartOpen] using
+  · simpa [nativeCyclicChartOpen] using!
       (le_iSup (fun b : Fin 2 => nativeCyclicChartOpen W n hu P Q (b.val : ZMod n)) 1)
 
 def nativeCyclicSourceOpenCover : (projectiveScheme W).OpenCover :=

@@ -56,10 +56,10 @@ theorem residualPeriodClassifyingMap_swap (J : HodgeDomain) (g : ResidualLevelTh
   have hx1 : x1' = x0 := by cases hqEq; rfl
   have hy1 : y1' = y0 := by cases hqEq; rfl
   apply classifyingMap_swap _ _ hV h0x h0y h1x h1y hV'
-  · simpa [hx0] using h0x'
-  · simpa [hx0, hy0] using h0y'
-  · simpa [hx1] using h1x'
-  · simpa [hx1, hy1] using h1y'
+  · simpa [hx0] using! h0x'
+  · simpa [hx0, hy0] using! h0y'
+  · simpa [hx1] using! h1x'
+  · simpa [hx1, hy1] using! h1y'
 
 end VasiuICM.StandardModularPeriodUniformization
 

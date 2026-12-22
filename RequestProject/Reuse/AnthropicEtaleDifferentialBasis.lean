@@ -162,7 +162,7 @@ noncomputable def polyGenerators : Algebra.Generators S (MvPolynomial ι S) ι w
 theorem polyGenerators_ker : (polyGenerators S ι).ker = ⊥ := by
   rw [Algebra.Generators.ker_eq_ker_aeval_val]
   refine (RingHom.ker_eq_bot_iff_eq_zero _).mpr fun p hp => ?_
-  simpa [polyGenerators, MvPolynomial.aeval_X_left_apply] using hp
+  simpa [polyGenerators, MvPolynomial.aeval_X_left_apply] using! hp
 
 noncomputable def polyPresentation : Algebra.Presentation S (MvPolynomial ι S) ι PEmpty.{1} where
   toGenerators := polyGenerators S ι
@@ -196,7 +196,7 @@ theorem isStandardSmoothOfRelativeDimension_mvPolynomial [Finite ι] :
 
 theorem isStandardSmoothOfRelativeDimension_mvPolynomial_fin (d : ℕ) :
     Algebra.IsStandardSmoothOfRelativeDimension d S (MvPolynomial (Fin d) S) := by
-  simpa using isStandardSmoothOfRelativeDimension_mvPolynomial S (Fin d)
+  simpa using! isStandardSmoothOfRelativeDimension_mvPolynomial S (Fin d)
 
 end AnthropicPolynomialSmoothEngine
 

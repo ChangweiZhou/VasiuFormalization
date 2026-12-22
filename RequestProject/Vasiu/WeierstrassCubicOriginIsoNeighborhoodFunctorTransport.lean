@@ -25,7 +25,7 @@ theorem evaluated_transport
     apply P.eq_inv_comp.mpr
     rw [← Category.assoc, h, Category.assoc, Q.hom_inv_id, Category.comp_id]
   have hn : F.map (T.map f) ≫ e.app Y = e.app X ≫ J.map (H.map f) := by
-    simpa only [CategoryTheory.Functor.comp_map] using e.naturality f
+    simpa only [CategoryTheory.Functor.comp_map] using! e.naturality f
   calc
     F.map f' ≫ (F.map Q.inv ≫ e.app Y) =
         F.map (f' ≫ Q.inv) ≫ e.app Y := by

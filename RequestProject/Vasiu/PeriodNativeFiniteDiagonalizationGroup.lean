@@ -59,7 +59,7 @@ local instance periodFiniteGroupElliptic (J : HodgeDomain) : (model J).IsEllipti
   obtain ⟨E,e,hE,he,ho,hpoint⟩ := exists_periodNativeFiniteDiagonalization J N hN A
   refine ⟨E,periodNativePointedGroupIso J _ e he ho,hE,?_⟩
   intro x
-  simpa only [periodNativePointedGroupIso_hom_left] using hpoint x
+  simpa only [periodNativePointedGroupIso_hom_left] using! hpoint x
 
 end VasiuICM.StandardModularPeriodUniformization
 #print axioms VasiuICM.StandardModularPeriodUniformization.periodNativePointedGroupIso

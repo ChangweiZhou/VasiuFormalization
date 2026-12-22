@@ -18,7 +18,7 @@ def homogeneousCoordinateAwayConstants {R : Type u} [CommRing R] (j : Fin 3) :
 def homogeneousCoordinateAwayRatio {R : Type u} [CommRing R] (j i : Fin 3) :
     Away (MvPolynomial.homogeneousSubmodule (Fin 3) R) (MvPolynomial.X j) :=
   Away.mk _ (MvPolynomial.isHomogeneous_X R j) 1 (MvPolynomial.X i)
-    (by simpa only [smul_eq_mul,mul_one] using MvPolynomial.isHomogeneous_X R i)
+    (by simpa only [smul_eq_mul,mul_one] using! MvPolynomial.isHomogeneous_X R i)
 
 theorem homogeneousCoordinateAwayRatio_self {R : Type u} [CommRing R] (j : Fin 3) :
     homogeneousCoordinateAwayRatio (R := R) j j = 1 := by
@@ -56,7 +56,7 @@ theorem homogeneousCubicChartElement_eq_eval
       (homogeneousCoordinateAwayRatio (R := R) j i).val =
       algebraMap P L (MvPolynomial.X i)
     rw [homogeneousCoordinateAwayRatio,Away.val_mk,Localization.mk_eq_mk']
-    simpa only [pow_one] using
+    simpa only [pow_one] using!
       IsLocalization.mk'_spec' L (MvPolynomial.X i : P)
         (⟨MvPolynomial.X j,⟨1,by simp⟩⟩ : Submonoid.powers (MvPolynomial.X j : P))
   have heval : MvPolynomial.eval₂Hom ρ (fun i => algebraMap P L (MvPolynomial.X i)) =
@@ -69,7 +69,7 @@ theorem homogeneousCubicChartElement_eq_eval
     change (algebraMap P L (MvPolynomial.X j))^3 *
       (homogeneousCubicChartElement F hF j).val = algebraMap P L F
     rw [homogeneousCubicChartElement,Away.val_mk,Localization.mk_eq_mk']
-    simpa only [map_pow] using
+    simpa only [map_pow] using!
       IsLocalization.mk'_spec' L F
         (⟨MvPolynomial.X j ^ 3,⟨3,rfl⟩⟩ : Submonoid.powers (MvPolynomial.X j : P))
   have hfinal : f (MvPolynomial.eval₂Hom (homogeneousCoordinateAwayConstants j)

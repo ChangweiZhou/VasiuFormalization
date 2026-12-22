@@ -23,12 +23,12 @@ theorem comp_one (s : R) (t : S) (φ : Away 𝒜 s →+* Away ℬ t)
     (hs : s ∈ 𝒜 1) (ht : t ∈ ℬ 1)
     (g x : S) (hg : g ∈ ℬ 0) (hx : x = t * g) (hxm : x ∈ ℬ 1)
     (a : R) (b : S) (ha : a ∈ 𝒜 1) (hb : b ∈ ℬ 1)
-    (hφ : φ (Away.mk 𝒜 hs 1 a (by simpa using ha)) =
-      Away.mk ℬ ht 1 b (by simpa using hb)) :
-    ((awayMap ℬ hg hx).comp φ) (Away.mk 𝒜 hs 1 a (by simpa using ha)) =
+    (hφ : φ (Away.mk 𝒜 hs 1 a (by simpa using! ha)) =
+      Away.mk ℬ ht 1 b (by simpa using! hb)) :
+    ((awayMap ℬ hg hx).comp φ) (Away.mk 𝒜 hs 1 a (by simpa using! ha)) =
       Away.mk ℬ hxm 1 (b * g)
-        (by simpa using (SetLike.mul_mem_graded hb hg)) := by
-  change awayMap ℬ hg hx (φ (Away.mk 𝒜 hs 1 a (by simpa using ha))) = _
+        (by simpa using! (SetLike.mul_mem_graded hb hg)) := by
+  change awayMap ℬ hg hx (φ (Away.mk 𝒜 hs 1 a (by simpa using! ha))) = _
   rw [hφ]
   exact ScalingYChartRescaleCore.awayMap_one ℬ t ht g x hg hx hxm b hb
 

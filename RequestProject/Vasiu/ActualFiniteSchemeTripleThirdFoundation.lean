@@ -32,7 +32,7 @@ theorem schemeTripleThird_square (a b c : P) :
     (SameOriginalPatch.restrictionMap A.toCommGroupSchemeOver (ActualTripleSource.uTriple R i P s uPair a b c) (uP c) (ActualTripleSource.fullThird R i P s a b c) (ActualTripleSource.uTriple_third R i P s uP uPair hleft hright a b c) ≫ (M c).originalMap) ≫ (M c).model.hom = (A.baseChange (ActualTripleSource.uTriple R i P s uPair a b c)).hom ≫ ((ActualTripleSource.fullThird R i P s a b c) ≫ actualLocalizedFullToRefined R i (s c) (M c).atlas.model.modelStage (M c).atlas.model.refinement (M c).refinement) := by
       rw [Category.assoc, (M c).originalMap_over, ← Category.assoc, hres, Category.assoc]
     _ = _ := congrArg (fun f => (A.baseChange (ActualTripleSource.uTriple R i P s uPair a b c)).hom ≫ f)
-      (by simpa only [Category.assoc] using (W.schemeTripleThird_full_patch_square D a b c).symm)
+      (by simpa only [Category.assoc] using! (W.schemeTripleThird_full_patch_square D a b c).symm)
 
 def schemeTripleThirdOriginalMap (a b c : P) :=
   LiteralSchemeLift.doubleLift (SameOriginalPatch.restrictionMap A.toCommGroupSchemeOver (ActualTripleSource.uTriple R i P s uPair a b c) (uP c) (ActualTripleSource.fullThird R i P s a b c) (ActualTripleSource.uTriple_third R i P s uP uPair hleft hright a b c) ≫ (M c).originalMap)

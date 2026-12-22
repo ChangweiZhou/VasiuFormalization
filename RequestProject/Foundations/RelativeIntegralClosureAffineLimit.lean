@@ -29,7 +29,7 @@ theorem isIntegrallyClosedIn_of_ringEquiv
     apply eB.injective
     have h : eB (f (eA.symm a)) = f' (eA (eA.symm a)) :=
       DFunLike.congr_fun hcomm (eA.symm a)
-    simpa only [RingEquiv.apply_symm_apply] using h.symm
+    simpa only [RingEquiv.apply_symm_apply] using! h.symm
   apply isIntegrallyClosedIn_iff.mpr
   constructor
   · intro a b hab
@@ -111,7 +111,7 @@ theorem limit_appTop_injective (i : ι) :
   obtain ⟨j, f, hf⟩ := exists_appTop_map_eq_zero_of_isAffine_of_isLimit
     D c hc (Opposite.op i) x hx
   apply hinj f
-  simpa using hf
+  simpa using! hf
 
 include hc hinj in
 /-- The actual coordinate ring of an affine inverse limit is the explicit
@@ -126,7 +126,7 @@ noncomputable def limitSectionEquiv :
       exact fun i => limit_appTop_injective D c hc hinj i
     · intro x
       obtain ⟨i, y, hy⟩ := exists_appTop_π_eq_of_isAffine_of_isLimit D c hc x
-      exact ⟨Ring.DirectLimit.of _ _ i.unop y, by simpa using hy⟩)
+      exact ⟨Ring.DirectLimit.of _ _ i.unop y, by simpa using! hy⟩)
 
 @[simp]
 theorem limitSectionEquiv_apply
@@ -192,7 +192,7 @@ theorem isIntegrallyClosedIn_appTop_of_isLimit
       p.appTop (limitSectionMap D cD (Ring.DirectLimit.of _ _ i x))
     rw [Ring.DirectLimit.map_apply_of, limitSectionMap_of, limitSectionMap_of]
     simpa only [a, Scheme.Hom.comp_appTop, CommRingCat.hom_comp,
-      RingHom.comp_apply] using congrArg
+      RingHom.comp_apply] using! congrArg
         (fun f : cE.pt ⟶ D.obj (Opposite.op i) => f.appTop.hom x)
         (hp (Opposite.op i))
   exact isIntegrallyClosedIn_of_ringEquiv φ p.appTop.hom eD eE hcomm hφ

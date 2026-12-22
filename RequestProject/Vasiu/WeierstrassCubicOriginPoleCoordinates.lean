@@ -55,7 +55,7 @@ def puncturedOriginD : PuncturedOriginRing W :=
 
 theorem puncturedOriginV_mul_D :
     puncturedOriginV W * puncturedOriginD W = puncturedOriginU W ^ 3 := by
-  simpa only [map_mul, map_pow] using
+  simpa only [map_mul, map_pow] using!
     congrArg (puncturedOriginMap W) (originParameterV_mul_D W)
 
 theorem puncturedOriginD_isUnit : IsUnit (puncturedOriginD W) :=

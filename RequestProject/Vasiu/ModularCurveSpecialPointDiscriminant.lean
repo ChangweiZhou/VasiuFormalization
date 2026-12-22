@@ -178,7 +178,7 @@ theorem specialWitnessPolynomial_irreducible
       (b := -Matrix.trace Q) (c := Matrix.det Q) one_ne_zero
   have hmonic : (specialWitnessPolynomial q).Monic := by
     change (specialWitnessPolynomial q).leadingCoeff = 1
-    simpa [specialWitnessPolynomial, Q] using
+    simpa [specialWitnessPolynomial, Q] using!
       (Polynomial.leadingCoeff_quadratic (a := (1 : ℚ))
         (b := -Matrix.trace Q) (c := Matrix.det Q) one_ne_zero)
   rw [hmonic.irreducible_iff_roots_eq_zero_of_degree_le_three]

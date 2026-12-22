@@ -52,11 +52,11 @@ variable (L : PeriodPair)
 
 lemma weierstrassP_eq_pReg_add (z : ℂ) : ℘[L] z = pReg L z + 1 / z ^ 2 := by
   have h := L.weierstrassPExcept_add ⟨0, Submodule.zero_mem _⟩ z
-  simpa using h.symm
+  simpa using! h.symm
 
 lemma derivWeierstrassP_eq_pRegDeriv_sub (z : ℂ) : ℘'[L] z = pRegDeriv L z - 2 / z ^ 3 := by
   have h := L.derivWeierstrassPExcept_sub ⟨0, Submodule.zero_mem _⟩ z
-  simpa using h.symm
+  simpa using! h.symm
 
 @[simp] lemma pReg_zero : pReg L 0 = 0 := L.weierstrassPExcept_zero 0
 
@@ -122,7 +122,7 @@ theorem pReg_eventuallyEq (L K : PeriodPair) (h₂ : L.g₂ = K.g₂) (h₃ : L.
   rw [hm] at hfac
   have hfac' : ∀ᶠ z in 𝓝 (0 : ℂ), pReg L z - pReg K z = z ^ (m + 1) * g z := by
     filter_upwards [hfac] with z hz
-    simpa using hz
+    simpa using! hz
   have hd : ∀ᶠ z in 𝓝 (0 : ℂ),
       pRegDeriv L z - pRegDeriv K z = (m + 1 : ℂ) * z ^ m * g z + z ^ (m + 1) * deriv g z := by
     have h1 : deriv (fun z => pReg L z - pReg K z) =ᶠ[𝓝 (0 : ℂ)]
@@ -134,9 +134,9 @@ theorem pReg_eventuallyEq (L K : PeriodPair) (h₂ : L.g₂ = K.g₂) (h₃ : L.
     have hright : deriv (fun z : ℂ => (z - 0) ^ (m + 1) • g z) z
         = (m + 1 : ℂ) * z ^ m * g z + z ^ (m + 1) * deriv g z := by
       have hpow : HasDerivAt (fun z : ℂ => z ^ (m + 1)) ((m + 1 : ℂ) * z ^ m) z := by
-        simpa using hasDerivAt_pow (m + 1) z
+        simpa using! hasDerivAt_pow (m + 1) z
       have := (hpow.mul hzg.differentiableAt.hasDerivAt).deriv
-      simpa [mul_comm] using this
+      simpa [mul_comm] using! this
     rw [← hleft, hz, hright]
   -- the rescaled comparison function
   set G : ℂ → ℂ := fun z => (m + 1 : ℂ) * g z + z * deriv g z with hGdef
@@ -243,7 +243,7 @@ theorem weierstrassP_eqOn_of_invariants_eq (L K : PeriodPair) (h₂ : L.g₂ = K
     (isConnected_offBoth L K).isPreconnected hpV hloc
   intro z hz
   have := hglobal hz
-  simpa [sub_eq_zero] using this
+  simpa [sub_eq_zero] using! this
 
 private lemma lattice_subset_of_invariants_eq (L K : PeriodPair) (h₂ : L.g₂ = K.g₂)
     (h₃ : L.g₃ = K.g₃) : (L.lattice : Set ℂ) ⊆ (K.lattice : Set ℂ) := by
@@ -259,7 +259,7 @@ private lemma lattice_subset_of_invariants_eq (L K : PeriodPair) (h₂ : L.g₂ 
       with z hz1 hz2 hz3
     have hzl : z ≠ l := hz3
     have hzL : z ∉ (L.lattice : Set ℂ) := fun h => hz1 ⟨h, hzl⟩
-    exact heq (by simpa using ⟨hzL, hz2⟩)
+    exact heq (by simpa using! ⟨hzL, hz2⟩)
   have horder : meromorphicOrderAt ℘[L] l = meromorphicOrderAt ℘[K] l :=
     meromorphicOrderAt_congr hnear
   have hanalytic : AnalyticAt ℂ ℘[K] l := K.analyticOnNhd_weierstrassP l hlK

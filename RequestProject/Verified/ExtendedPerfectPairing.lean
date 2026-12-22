@@ -146,7 +146,7 @@ theorem B_comp_Bstar_eq_projector_dualMap :
     let xs : P.directSummand.summand := ⟨x, hx⟩
     let f : Module.Dual R P.directSummand.summand := P.pairingEquiv xs
     refine ⟨P.directSummand.extendFunctional f, ?_⟩
-    simpa [xs, f] using P.Bstar_apply_extended f
+    simpa [xs, f] using! P.Bstar_apply_extended f
 
 /-- **Perfect restriction of `B` to `𝔤_R` in Proposition
 `prop:lie-recovery`.**  It is exactly the supplied perfect pairing equivalence. -/

@@ -27,7 +27,7 @@ theorem isClosedImmersion_of_cartesian_open_cover
         refine ⟨?_,inferInstance⟩
         intro y
         have hy : y ∈ (⨆ i, (k i).opensRange) := by rw [hcover]; trivial
-        simpa only [TopologicalSpace.Opens.mem_iSup] using hy }
+        simpa only [TopologicalSpace.Opens.mem_iSup] using! hy }
   apply IsZariskiLocalAtTarget.of_openCover (P := @IsClosedImmersion) C
   intro i
   change IsClosedImmersion (pullback.snd g (k i))
@@ -57,7 +57,7 @@ theorem isClosedImmersion_of_two_cartesian_open_charts
     cases b
     · exact H0
     · exact H2
-  · simpa only [iSup_bool_eq, k, Bool.false_eq_true, if_false, if_true] using (show k2.opensRange ⊔ k0.opensRange = ⊤ by simpa only [sup_comm] using hcover)
+  · simpa only [iSup_bool_eq, k, Bool.false_eq_true, if_false, if_true] using! (show k2.opensRange ⊔ k0.opensRange = ⊤ by simpa only [sup_comm] using! hcover)
 
 attribute [local instance] MvPolynomial.gradedAlgebra
 

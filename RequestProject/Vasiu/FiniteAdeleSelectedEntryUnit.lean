@@ -23,7 +23,7 @@ def selected : RationalFiniteAdeleRing :=
 theorem inverse_row_identity (v : Places) :
     G.val 0 0 v * G.inv 0 0 v + G.val 0 1 v * G.inv 1 0 v = 1 := by
   have h : G.val 0 0 * G.inv 0 0 + G.val 0 1 * G.inv 1 0 = 1 := by
-    simpa [Matrix.mul_apply, Fin.sum_univ_two] using
+    simpa [Matrix.mul_apply, Fin.sum_univ_two] using!
       congrArg (fun M : AdelicMatrix => M 0 0) G.val_inv
   exact congrArg (fun a : RationalFiniteAdeleRing => a v) h
 

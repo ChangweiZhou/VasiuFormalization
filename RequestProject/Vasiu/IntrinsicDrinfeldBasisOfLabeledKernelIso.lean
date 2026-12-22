@@ -28,7 +28,7 @@ theorem isDrinfeldBasisOver_of_labeledKernelIso {n : ℕ}
   apply G.isDrinfeldBasisOver_of_labeledSplit (𝟙 S) P Q E
   · have hp : pullback.snd (G.torsion n).hom (𝟙 S) =
         pullback.fst (G.torsion n).hom (𝟙 S) ≫ (G.torsion n).hom := by
-      simpa using (pullback.condition (f := (G.torsion n).hom) (g := 𝟙 S)).symm
+      simpa using! (pullback.condition (f := (G.torsion n).hom) (g := 𝟙 S)).symm
     simpa only [E, Iso.trans_hom, Iso.symm_hom, asIso_inv, hp,
       Category.assoc, IsIso.inv_hom_id_assoc] using he
   · intro i

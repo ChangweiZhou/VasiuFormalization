@@ -26,7 +26,7 @@ theorem identityDivisor_unit_global_restrict (n : ℕ) (W : A.carrier.Opens) :
       (homOfLE (show W ≤ ⊤ from le_top)).op) (1 : Γ(A.carrier,⊤))
   change Hom.app (A.unitToIdentityDivisor n) W
       (A.carrier.presheaf.map (homOfLE le_top).op (1 : Γ(A.carrier,⊤))) = _ at hh
-  simpa only [map_one] using hh.symm
+  simpa only [map_one] using! hh.symm
 
 /-- Two genuine projective chart maps from the same three sections. Their
 coordinate normalizations and full coordinate-open readbacks are retained.
@@ -77,7 +77,7 @@ theorem exists_identityDivisor_orderThree_two_chart_localProj
       if_neg (by decide : (2 : Fin 3) ≠ 1)] using hyD
   have h0 : M.presheaf.map (homOfLE (show C ≤ ⊤ from le_top)).op (s 0) =
       Hom.app (A.unitToIdentityDivisor 3) C (1 : Γ(A.carrier,C)) := by
-    simpa only [s,identityDivisorOrderThreeSections,if_pos rfl] using
+    simpa only [s,identityDivisorOrderThreeSections,if_pos rfl] using!
       A.identityDivisor_unit_global_restrict 3 C
   refine ⟨D,C,hDU,hDpre,hcover,hD,huC,h0,
     framedThreeSectionsLocalProj A.hom M s D.1 _ hD 2 rfl,

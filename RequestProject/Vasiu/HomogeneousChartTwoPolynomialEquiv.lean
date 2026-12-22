@@ -28,7 +28,7 @@ theorem chartTwoAwayToPolynomial_mk
     chartTwoAwayToPolynomial (Away.mk _ (MvPolynomial.isHomogeneous_X R 2) n p hp) =
       MvPolynomial.eval₂Hom (Polynomial.C.comp Polynomial.C)
         ![Polynomial.C Polynomial.X,Polynomial.X,1] p := by
-  simpa only [chartTwoAwayToPolynomial,Matrix.cons_val_two, Matrix.cons_val_zero, Matrix.vecHead, Matrix.vecTail, Function.comp_apply, Fin.succ_zero_eq_one, Matrix.cons_val_one,one_pow,one_mul] using
+  simpa only [chartTwoAwayToPolynomial,Matrix.cons_val_two, Matrix.cons_val_zero, Matrix.vecHead, Matrix.vecTail, Function.comp_apply, Fin.succ_zero_eq_one, Matrix.cons_val_one,one_pow,one_mul] using!
     homogeneousCoordinateAwayEvaluation_mk_spec
       (Polynomial.C.comp Polynomial.C : R →+* R[X][X])
       (![Polynomial.C Polynomial.X,Polynomial.X,1] : Fin 3 → R[X][X]) 2
@@ -40,7 +40,7 @@ theorem chartTwoAwayToPolynomial_mk
   have hC : homogeneousCoordinateAwayConstants (R := R) 2 r =
       Away.mk (MvPolynomial.homogeneousSubmodule (Fin 3) R)
         (MvPolynomial.isHomogeneous_X R 2) 0 (MvPolynomial.C r)
-        (by simpa using MvPolynomial.isHomogeneous_C (σ := Fin 3) r) := by
+        (by simpa using! MvPolynomial.isHomogeneous_C (σ := Fin 3) r) := by
     apply HomogeneousLocalization.val_injective _
     change Localization.mk (MvPolynomial.C r) (1 : Submonoid.powers (MvPolynomial.X (2 : Fin 3))) =
       Localization.mk (MvPolynomial.C r) ⟨MvPolynomial.X (2 : Fin 3)^0,_⟩
@@ -94,7 +94,7 @@ theorem chartTwoAwayToPolynomial_rightInverse :
     fin_cases i <;> simp [homogeneousCoordinateAwayRatio_self]
   rw [hc,ha]
   exact homogeneousCoordinateAway_homogeneous_eval p n
-    (by simpa only [smul_eq_mul,mul_one] using hp) 2
+    (by simpa only [smul_eq_mul,mul_one] using! hp) 2
 
 def homogeneousChartTwoPolynomialEquiv : HomogeneousChartTwoAway R ≃+* R[X][X] :=
   { chartTwoAwayToPolynomial with

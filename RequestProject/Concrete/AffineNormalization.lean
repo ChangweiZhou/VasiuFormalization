@@ -163,7 +163,7 @@ noncomputable def congrRingEquiv {R : Type u} {S : Type v} {A' : Type u} {L' : T
     apply e₂.injective
     have hx := congrArg (fun f => f (e₁.symm x)) h
     simp only [RingHom.comp_apply] at hx ⊢
-    simpa using hx.symm
+    simpa using! hx.symm
   exact RingEquiv.ofRingHom
     ((e₂ : S →+* L').restrict _ _ (fun x hx => hx.map_of_comp_eq (e₁ : R →+* A') (e₂ : S →+* L') h))
     ((e₂.symm : L' →+* S).restrict _ _

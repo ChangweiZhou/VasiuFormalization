@@ -36,11 +36,11 @@ theorem rootsUnityColimitTailPower_native (p : ℕ) [NeZero p] (r : ℕ) :
   change ((𝟙 (rootsUnityCommGroupSheaf R (p ^ (r + k))).X) ^ (p ^ r)) ≫ i =
     i ≫ ((𝟙 (rootsUnityPrimePowerColimitCommGroup R p).X) ^ (p ^ r))
   have hp : ((𝟙 (rootsUnityCommGroupSheaf R (p ^ (r + k))).X) ^ (p ^ r)) ≫ i = i ^ (p ^ r) := by
-    simpa only [Category.id_comp] using
+    simpa only [Category.id_comp] using!
       (MonObj.pow_comp (M := (rootsUnityCommGroupSheaf R (p ^ (r + k))).X)
         (N := (rootsUnityPrimePowerColimitCommGroup R p).X) (𝟙 _) (p ^ r) i)
   have hc : i ≫ ((𝟙 (rootsUnityPrimePowerColimitCommGroup R p).X) ^ (p ^ r)) = i ^ (p ^ r) := by
-    simpa only [Category.comp_id] using
+    simpa only [Category.comp_id] using!
       (MonObj.comp_pow (𝟙 (rootsUnityPrimePowerColimitCommGroup R p).X) (p ^ r) i)
   exact hp.trans hc.symm
 

@@ -41,11 +41,11 @@ theorem idealEnlargement_morphism_divided
         rw [hh,hact ⟨a,ha⟩ v,hact' ⟨a,ha⟩ (g v),map_smul,hF]
     | add x hx y hy hxD hyD =>
         change g (D (⟨x,hI hx⟩ + ⟨y,hI hy⟩)) = D' (gI (⟨x,hI hx⟩ + ⟨y,hI hy⟩))
-        simpa only [map_add] using congrArg₂ (fun a b : P' => a+b) hxD hyD
+        simpa only [map_add] using! congrArg₂ (fun a b : P' => a+b) hxD hyD
   intro q
   have hq : (q:P) ∈ QH ⊔ idealModuleProduct A P I := hsup.symm ▸ q.property
   obtain ⟨x,hx,y,hy,hxy⟩ := Submodule.mem_sup.mp hq
   have hxy' : q = (Submodule.inclusion hinc ⟨x,hx⟩) + ⟨y,hI hy⟩ := Subtype.ext hxy.symm
   rw [hxy']
-  simpa only [map_add] using congrArg₂ (fun a b : P' => a+b) (hQH ⟨x,hx⟩) (hIP y hy)
+  simpa only [map_add] using! congrArg₂ (fun a b : P' => a+b) (hQH ⟨x,hx⟩) (hIP y hy)
 end VasiuICM

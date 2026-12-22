@@ -26,5 +26,5 @@ omit r t h in
     (H : IsPullback f g i j) (a : X ⟶ Z) (b : Y ⟶ Z)
     (h : f ≫ a = g ≫ b) : pullback.fst i j ≫ a = pullback.snd i j ≫ b := by
   apply (cancel_epi H.isoPullback.hom).mp
-  simpa only [← Category.assoc, H.isoPullback_hom_fst, H.isoPullback_hom_snd] using h
+  simpa only [← Category.assoc, H.isoPullback_hom_fst, H.isoPullback_hom_snd] using! h
 end VasiuICM

@@ -74,7 +74,7 @@ def wittCharPFullRelativeHodgeEquiv :
   · intro hy
     refine ⟨(wittCharPFullRelativeTensorEquiv p A k B l ρA hA ρB hB N M hN hM f t hft (RingHom.ker g) P).symm y, ?_, (wittCharPFullRelativeTensorEquiv p A k B l ρA hA ρB hB N M hN hM f t hft (RingHom.ker g) P).apply_symm_apply y⟩
     apply (wittCharPFullRelative_hodge_iff p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP ((wittCharPFullRelativeTensorEquiv p A k B l ρA hA ρB hB N M hN hM f t hft (RingHom.ker g) P).symm y)).1
-    simpa only [LinearEquiv.apply_symm_apply] using hy
+    simpa only [LinearEquiv.apply_symm_apply] using! hy
 
 theorem wittCharPFullRelativeHodgeEquiv_coe :
   letI := (wittCharPFullCoefficientInclusion p A k ρA hA N hN).toAlgebra;

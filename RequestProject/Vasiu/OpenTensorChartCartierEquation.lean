@@ -32,7 +32,7 @@ theorem openTensorChart_cartierEquation
     ext z
     have hz := congrArg (fun I : Ideal Γ(Spec Q, ⊤) => (k.appIso ⊤).hom z ∈ I) hcomp
     rw [spec_ker_top_comparison] at hz
-    simpa only [Ideal.mem_comap, Iso.hom_inv_id_apply] using (Iff.of_eq hz.symm)
+    simpa only [Ideal.mem_comap, Iso.hom_inv_id_apply] using! (Iff.of_eq hz.symm)
   rw [hideal, hker, ← hs]
   have hm : (Ideal.span {s}).map E.toRingHom = Ideal.span {E s} := by
     rw [Ideal.map_span, Set.image_singleton]

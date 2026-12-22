@@ -77,7 +77,7 @@ theorem identityDivisorBaseProduct_constants (m n : ℕ) (V : S.Opens) (a b : Γ
       A.identityDivisorBaseConstants (m+n) V (a*b) := by
   have hc (k : ℕ) (c : Γ(S,V)) : A.identityDivisorBaseConstants k V c =
       c • A.identityDivisorBaseConstants k V 1 := by
-    simpa only [smul_eq_mul,mul_one] using
+    simpa only [smul_eq_mul,mul_one] using!
       (A.identityDivisorBaseConstants k V).map_smul c (1 : Γ(S,V))
   rw [hc m a,hc n b,hc (m+n) (a*b)]
   simp only [_root_.map_smul,LinearMap.smul_apply,A.identityDivisorBaseProduct_one,smul_smul,mul_comm]

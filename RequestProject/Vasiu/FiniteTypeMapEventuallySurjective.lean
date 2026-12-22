@@ -67,7 +67,7 @@ private theorem tensor_left_map_rTensor
   change coefficientStageMap hDE (z i) =
     Algebra.TensorProduct.map (AlgHom.id E E) f (coefficientStageMap hDE (y i)) at hnat
   rw [hnat] at hh
-  simpa only [w,coefficientStageMap,Algebra.TensorProduct.map_tmul,map_one,AlgHom.id_apply] using hh
+  simpa only [w,coefficientStageMap,Algebra.TensorProduct.map_tmul,map_one,AlgHom.id_apply] using! hh
 
  theorem finite_type_map_eventually_surjective
     [Algebra.FiniteType R C] (f : B →ₐ[R] C) (A : Subalgebra R S) (hA : A.FG)

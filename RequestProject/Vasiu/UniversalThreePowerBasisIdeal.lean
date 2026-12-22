@@ -11,7 +11,7 @@ open StandardModularIntegralLevelThree
 variable (R : Type) [CommRing R]
 
  theorem threePowerLevel_isUnit (r : ℕ) : IsUnit ((3^(r+1):ℕ):CoordinateRing R) := by
-  simpa only [Nat.cast_pow,Nat.cast_ofNat] using (coordinateThree_isUnit R).pow (r+1)
+  simpa only [Nat.cast_pow,Nat.cast_ofNat] using! (coordinateThree_isUnit R).pow (r+1)
 
 local instance (r : ℕ) : IsFinite
     (((universalAbelianScheme R).toCommGroupSchemeOver).torsion (3^(r+1))).hom :=
@@ -46,7 +46,7 @@ theorem threePowerBasisIdeal_basis (r : ℕ) :
       (threePowerBasisIdealFirst R r) (threePowerBasisIdealSecond R r) := by
   apply (((universalAbelianScheme R).toCommGroupSchemeOver).torsionPairBasisIdeal_comap_iff
     (3^(r+1)) (threePowerBasisIdeal R r).subschemeι).mp
-  simpa only [Category.id_comp] using
+  simpa only [Category.id_comp] using!
     AnthropicBasisRepresentationAux.comap_comp_subschemeι_eq_bot
       (threePowerBasisIdeal R r) (𝟙 _)
 

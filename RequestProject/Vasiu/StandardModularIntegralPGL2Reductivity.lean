@@ -95,7 +95,7 @@ theorem generated_by_torus_and_roots_of_fppf
   have hmem : Q a ∈ HPull.ideal.toIdeal := Ideal.mem_map_of_mem _ ha
   rw [hPullIdeal] at hmem
   have hzero : Q a = 0 := by
-    simpa only [Ideal.mem_bot] using hmem
+    simpa only [Ideal.mem_bot] using! hmem
   exact (integralAdjointQuotient_injective_of_fppf p hp five_le_p)
     (hzero.trans (map_zero Q).symm)
 

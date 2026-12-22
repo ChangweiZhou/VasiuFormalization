@@ -141,7 +141,7 @@ theorem NeronModelInfra.exists_hom_isIso_smoothnessDefect_add_one_le_of_smooth_p
         rw [Spec.map_comp, hzφ, hza, haφ]
       let φ : Γ(X, U) →ₐ[R] R' := AlgHom.mk φr.hom fun r => by
         have := congrArg (fun ψ => ψ.hom r) hcompat
-        first | exact this | simpa only [CommRingCat.hom_comp, CommRingCat.hom_ofHom, RingHom.coe_comp, Function.comp_apply] using this
+        first | exact this | simpa only [CommRingCat.hom_comp, CommRingCat.hom_ofHom, RingHom.coe_comp, Function.comp_apply] using! this
       let φ' : A' →ₐ[R] R' := AlgHom.mk φ'r.hom fun r => by
         have h1 := congrArg (fun ψ => ψ.hom (algebraMap R Γ(X, U) r)) hcompat'
         have h2 := congrArg (fun ψ => ψ.hom r) hcompat
@@ -151,7 +151,7 @@ theorem NeronModelInfra.exists_hom_isIso_smoothnessDefect_add_one_le_of_smooth_p
         exact h1.trans h2
       have hφ' : ∀ b : Γ(X, U), φ' (algebraMap Γ(X, U) A' b) = φ b := fun b => by
         have := congrArg (fun ψ => ψ.hom b) hcompat'
-        first | exact this | simpa only [CommRingCat.hom_comp, CommRingCat.hom_ofHom, RingHom.coe_comp, Function.comp_apply] using this
+        first | exact this | simpa only [CommRingCat.hom_comp, CommRingCat.hom_ofHom, RingHom.coe_comp, Function.comp_apply] using! this
 
       have hsU : hU.fromSpec (a (IsLocalRing.closedPoint R')) = s := by
         rw [← Scheme.Hom.comp_apply, ha]

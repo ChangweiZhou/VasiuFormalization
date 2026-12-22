@@ -222,7 +222,7 @@ theorem exists_affineOpen_factorization [IsLocalRing R]
   obtain ⟨U, hUaff, hUone⟩ := exists_affineOpen_identitySection (R := R) (G := G)
   have hUv := preimage_eq_top_of_identitySection v U hUone
   let w : (dPt R).left ⟶ U := IsOpenImmersion.lift U.ι v.hom.left <| by
-    simpa [Set.range_subset_iff] using fun x hx ↦ hUv.ge hx
+    simpa [Set.range_subset_iff] using! fun x hx ↦ hUv.ge hx
   exact ⟨U, hUaff, w, IsOpenImmersion.lift_fac U.ι v.hom.left _⟩
 
 /-- A morphism satisfying the two conditions, as an element of `Lie(G)`. -/
@@ -342,7 +342,7 @@ theorem lieTangentMap_injective_of_mono (f : G.overObj ⟶ H.overObj)
   intro v w hvw
   apply LieTangent.ext
   apply (cancel_mono f).mp
-  simpa only [lieTangentMap_hom] using
+  simpa only [lieTangentMap_hom] using!
     congrArg LieTangent.hom hvw
 
 /-- The trivial morphism between two group schemes over the same base is a

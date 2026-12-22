@@ -220,7 +220,7 @@ theorem va3CompactLevelGenericClosedEmbedding_deckAut_eq_id
     exact (cancel_mono _).mp hpsi
   have hconj := congrArg (fun z => (Q.componentInducedTargetGenericIso I A K H).inv ≫
     z ≫ (Q.componentInducedTargetGenericIso I A K H).hom) hid
-  simpa using hconj
+  simpa using! hconj
 
 /-- **The precise mismatch: a compact quotient that removes nothing cannot
 satisfy Va3 3.2.14 in the presence of a deck class.**

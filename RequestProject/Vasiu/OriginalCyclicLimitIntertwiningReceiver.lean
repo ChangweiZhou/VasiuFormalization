@@ -27,7 +27,7 @@ theorem originalCyclicLimit_intertwining
     (originalCyclicOutgoingLimitMap R d hd hu ≫ β) ≫ originalPrescribedDrinfeldLimitProjection R i.unop
   simp only [Category.assoc,originalCyclicOutgoingLimitMap_projection,originalCyclicOutgoingLimitLeg,hβ]
   rw [← Category.assoc, hα, Category.assoc, hfinite]
-  simpa only [Category.assoc, originalCyclicOutgoingLimitLeg] using
+  simpa only [Category.assoc, originalCyclicOutgoingLimitLeg] using!
     congrArg (fun f => f ≫ b i.unop)
       (originalCyclicOutgoingLimitMap_projection R d hd hu i.unop).symm
 

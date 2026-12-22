@@ -23,7 +23,7 @@ local notation "j2" => originalThreeLevelDegreeRaise (ReflexPrimeDatum.localRing
 include h in
 theorem originalThreeDoubleDegreeRaise_level_eq : (j).val.val = (j2).val.val := by
   change e*(d*i.val.val) = e'*(d'*i.val.val)
-  simpa only [← Nat.mul_assoc] using congrArg (fun k => k*i.val.val) h
+  simpa only [← Nat.mul_assoc] using! congrArg (fun k => k*i.val.val) h
 
 local notation "hl" => originalThreeDoubleDegreeRaise_level_eq p hp e d e' d' he hd he' hd' hue hud hue' hud' i h
 

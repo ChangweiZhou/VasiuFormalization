@@ -60,7 +60,7 @@ theorem span_two_three_eq_top : Ideal.span ({2, 3} : Set ℤ) = ⊤ := by
   have h3 : (3 : ℤ) ∈ Ideal.span ({2, 3} : Set ℤ) :=
     Ideal.subset_span (by simp)
   have := Submodule.sub_mem _ h3 h2
-  simpa using this
+  simpa using! this
 
 /-- `ℤ[1/2]` is not faithfully flat over `ℤ`. -/
 theorem not_faithfullyFlat_two :

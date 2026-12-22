@@ -63,14 +63,14 @@ theorem traceOriginGenericEvaluation_coordinates :
     have h := congrArg
       (E.comp (algebraMap (OriginParameterRing W) (OriginNeighborhoodRing W s)))
       (originParameterV_mul_D W)
-    simpa only [RingHom.comp_apply, map_mul, map_pow] using h
+    simpa only [RingHom.comp_apply, map_mul, map_pow] using! h
   have hD : D ≠ 0 :=
     ((originParameterD_isUnit W).map
       (E.comp (algebraMap (OriginParameterRing W) (OriginNeighborhoodRing W s)))).ne_zero
   have hv : v ≠ 0 := by intro h; rw [h,mul_zero] at hyv; exact zero_ne_one hyv
   have hu : u ≠ 0 := by
     intro h
-    have h0 : v*D = 0 := by simpa only [h,zero_pow (by decide : (3:ℕ) ≠ 0)] using hvD
+    have h0 : v*D = 0 := by simpa only [h,zero_pow (by decide : (3:ℕ) ≠ 0)] using! hvD
     exact (mul_ne_zero hv hD) h0
   change nativeGenericAffineEvaluation W (affineX W)*u^2=D ∧
     nativeGenericAffineEvaluation W (affineY W)*u^3=D

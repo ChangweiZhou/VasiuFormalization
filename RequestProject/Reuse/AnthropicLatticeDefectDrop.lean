@@ -38,7 +38,7 @@ theorem length_SQ_add (A B C : Submodule R M) (hAB : A ≤ B) (hBC : B ≤ C) :
     Module.length R (SQ A C) = Module.length R (SQ A B) + Module.length R (SQ B C) := by
 
   let f : SQ A B →ₗ[R] SQ A C :=
-    (A.comap B.subtype).mapQ (A.comap C.subtype) (Submodule.inclusion hBC) (fun x hx => by simpa using hx)
+    (A.comap B.subtype).mapQ (A.comap C.subtype) (Submodule.inclusion hBC) (fun x hx => by simpa using! hx)
   let g : SQ A C →ₗ[R] SQ B C :=
     (A.comap C.subtype).mapQ (B.comap C.subtype) LinearMap.id (fun x hx => by exact hAB hx)
   have hf : Function.Injective f := by

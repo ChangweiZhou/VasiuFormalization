@@ -60,9 +60,9 @@ theorem epi_coprod_desc_of_two_sections_frame_cover
   intro N φ ψ h
   apply moduleHom_eq_of_two_sections_frame_cover μ ν U hcover hframe φ ψ
   · have hh := congrArg (fun k => coprod.inl ≫ k) h
-    simpa only [← Category.assoc,coprod.inl_desc] using hh
+    simpa only [← Category.assoc,coprod.inl_desc] using! hh
   · have hh := congrArg (fun k => coprod.inr ≫ k) h
-    simpa only [← Category.assoc,coprod.inr_desc] using hh
+    simpa only [← Category.assoc,coprod.inr_desc] using! hh
 
 end VasiuICM
 #print axioms VasiuICM.epi_coprod_desc_of_two_sections_frame_cover

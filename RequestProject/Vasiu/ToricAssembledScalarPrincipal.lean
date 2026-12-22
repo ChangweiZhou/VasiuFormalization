@@ -24,7 +24,7 @@ theorem toricAssembled_unit_sub_one_multiple_three
   have haw := hg.2.2.1
   change awayFromPIntegralMultiple p hp 3
     (rationalFiniteAdeleAwayRestriction p hp (g (LaurentPolynomial.T 1)) - 1) at haw
-  simpa only [map_sub, map_one, unitOfPoint_val] using haw
+  simpa only [map_sub, map_one, unitOfPoint_val] using! haw
 
 /-- Actual scalar points of the toric production level lie in the actual
 full GL₂ principal-three subgroup. -/

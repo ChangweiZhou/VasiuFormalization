@@ -37,13 +37,13 @@ theorem inversePair_principal_coordinates (N : ℕ) (z : InversePairs (ell := p)
     have hh := h i j
     change awayFromPIntegralMultiple p hp N
       (integralRingHom (hell := hp) (z.val.1 i j) - (if i=j then 1 else 0)) at hh
-    simpa only [map_sub,apply_ite,map_one,map_zero] using hh
+    simpa only [map_sub,apply_ite,map_one,map_zero] using! hh
   · intro i j
     apply integralRingHom_principal_lift (hp := hp)
     have hh := hinv i j
     change awayFromPIntegralMultiple p hp N
       (integralRingHom (hell := hp) (z.val.2 i j) - (if i=j then 1 else 0)) at hh
-    simpa only [map_sub,apply_ite,map_one,map_zero] using hh
+    simpa only [map_sub,apply_ite,map_one,map_zero] using! hh
 
 end VasiuICM.GeneralLinearTwoAwayFromPCompactness
 #print axioms VasiuICM.GeneralLinearTwoAwayFromPCompactness.integralRingHom_principal_lift

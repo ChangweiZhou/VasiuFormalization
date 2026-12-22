@@ -93,7 +93,7 @@ noncomputable def toHodgeLieTangentComparison
         C.sourceRangeData.sourceTangentEquivLieQuotient_apply _
       _ = lieToAmbientQuotient C.TensorLie C.SiegelParabolicLie
           (C.SliceLie.subtype (C.targetSliceIdentification v)) := by
-        simpa only [LinearMap.comp_apply] using
+        simpa only [LinearMap.comp_apply] using!
           LinearMap.congr_fun C.ambientCompatibility v
       _ = _ := by
         symm

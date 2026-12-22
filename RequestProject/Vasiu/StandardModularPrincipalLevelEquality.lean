@@ -49,7 +49,7 @@ private theorem completion_natCast_ne_zero (v : HeightOneSpectrum ℤ) (N : ℕ)
   intro h
   have he := congrArg (Rat.HeightOneSpectrum.adicCompletion.padicEquiv v) h
   have hh : (N : Padic (Rat.HeightOneSpectrum.primesEquiv v)) = 0 := by
-    simpa only [map_natCast, map_zero] using he
+    simpa only [map_natCast, map_zero] using! he
   exact hN (Nat.cast_eq_zero.mp hh)
 
 theorem finiteAdeleIntegralMultiple_iff_away (p N : ℕ) (hp : p.Prime)
@@ -63,7 +63,7 @@ theorem finiteAdeleIntegralMultiple_iff_away (p N : ℕ) (hp : p.Prime)
     · rw [RationalAwayFromPIntegralSet.mem_iff]
       intro v
       exact ((RationalFiniteAdeleIntegralSet.mem_iff _).mp ha) v.1
-    · simpa only [map_mul,map_natCast] using congrArg (rationalFiniteAdeleAwayRestriction p hp) h
+    · simpa only [map_mul,map_natCast] using! congrArg (rationalFiniteAdeleAwayRestriction p hp) h
   · rintro ⟨a,ha,h⟩
     have hlocal (v : HeightOneSpectrum ℤ) :
         x v / (N : v.adicCompletion ℚ) ∈ v.adicCompletionIntegers ℚ := by

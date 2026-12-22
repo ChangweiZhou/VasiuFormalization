@@ -74,7 +74,7 @@ lemma embDim_le_of_span_eq_top [IsNoetherianRing R] {s : Finset (maximalIdeal R)
     rw [← Set.image_eq_range]
     exact CotangentSpace.span_image_eq_top_iff.2 hspan
   have := finrank_le_of_span_eq_top htop
-  simpa [embDim] using this.trans_eq (by simp)
+  simpa [embDim] using! this.trans_eq (by simp)
 
 /-- The ring-level form of `embDim_le_of_span_eq_top`. -/
 lemma embDim_le_card_of_span_eq_top [IsNoetherianRing R] {t : Finset R}
@@ -283,7 +283,7 @@ lemma exists_mem_maximalIdeal_notMem_sq_notMem_minimalPrimes [IsNoetherianRing R
         exact hle
       refine hd ?_
       have hfield : IsField R := IsLocalRing.isField_iff_maximalIdeal_eq.2 hbot
-      simpa [embDim] using IsLocalRing.finrank_cotangentSpace_eq_zero_iff.2 hfield
+      simpa [embDim] using! IsLocalRing.finrank_cotangentSpace_eq_zero_iff.2 hfield
     · have hmem := hfin.mem_toFinset.1 hmin
       haveI : i.IsPrime := Ideal.minimalPrimes_isPrime hmem
       have hip : i = maximalIdeal R :=
@@ -382,7 +382,7 @@ theorem isDomain_of_ringKrullDim_eq_embDim :
     match d, hemb with
     | 0, hemb =>
       have hfield : IsField R :=
-        IsLocalRing.finrank_cotangentSpace_eq_zero_iff.1 (by simpa [embDim] using hemb)
+        IsLocalRing.finrank_cotangentSpace_eq_zero_iff.1 (by simpa [embDim] using! hemb)
       exact hfield.isDomain
     | (n + 1), hemb =>
       have hdim : ringKrullDim R ≠ 0 := by

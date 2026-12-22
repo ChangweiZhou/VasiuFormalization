@@ -34,6 +34,6 @@ theorem idealNormalSubmoduleFiniteDecomposition (v : (l → A) × (t → I)) :
     idealNormalCoordinateEquiv A I l t v = idealNormalCoordinateEquiv A I l t (v.1,0) +
       ∑ j : t, idealNormalSubmoduleScalarElement A I l t (v.2 j) (0,Pi.single j 1) := by
   have h := congrArg (idealNormalCoordinateEquiv A I l t) (idealNormalFiniteDecomposition A I l t v)
-  simpa only [map_add,map_sum,idealNormalCoordinateEquiv_scalar] using h
+  simpa only [map_add,map_sum,idealNormalCoordinateEquiv_scalar] using! h
 
 end VasiuICM

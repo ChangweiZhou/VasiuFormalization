@@ -12,7 +12,7 @@ theorem oddPrime_witt_ghostZero_coeff_dvd (p : ℕ) [Fact p.Prime] (hp : 3 ≤ p
   | h n ih =>
     by_cases hn : n = 0
     · subst n
-      simpa using h0
+      simpa using! h0
     have hs : (p : ℤ)^(2*n+1) ∣
         ∑ i ∈ Finset.range n, (p : ℤ)^i * x.coeff i ^ (p^(n-i)) := by
       apply Finset.dvd_sum

@@ -283,7 +283,7 @@ theorem hodgeSequence_of_dualComparison
     · intro hx
       refine (hex x).mp ?_
       have hx' : e (pr x) = 0 := hx
-      simpa using (LinearEquiv.map_eq_zero_iff e).mp hx'
+      simpa using! (LinearEquiv.map_eq_zero_iff e).mp hx'
     · intro hx
       have := (hex x).mpr hx
       simp [this]

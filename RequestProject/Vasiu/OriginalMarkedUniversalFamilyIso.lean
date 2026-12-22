@@ -43,7 +43,7 @@ theorem exists_originalMarked_universalFamilyIso
     · intro i
       exact sectionBaseChangeLift_fst A.hom s hsp (C.f i)
     · intro i
-      simpa only [Category.assoc] using hmark i
+      simpa only [Category.assoc] using! hmark i
   refine ⟨F,e,hF,gluedCartesianCarrierIso_hom_snd A.hom _ F C.openCover f hf H,?_,?_,?_⟩
   · exact hs A.one A.one_hom _ (yOriginSection_over (universalCurve R)) h0
   · exact hs P.1 P.2 _ (affineAlgSection_over (universalCurve R) _) h1

@@ -40,7 +40,7 @@ noncomputable def integralAdeleVectorSubmodule :
     intro z x hx i
     simp only [Pi.smul_apply]
     rw [zsmul_eq_mul]
-    simpa only [map_intCast] using RationalFiniteAdeleIntegralSet.mul_mem
+    simpa only [map_intCast] using! RationalFiniteAdeleIntegralSet.mul_mem
       (intCast_mem_integralSet z) (hx i)
 
 noncomputable def rationalIntegerVectorSubmodule :
@@ -160,10 +160,10 @@ theorem mem_scaledRationalIntegerVectorSubmodule_iff
   constructor
   · rintro ⟨z, hz, hzx⟩
     exact ⟨z, hz, by
-      simpa [unitScalarLinearMap] using hzx⟩
+      simpa [unitScalarLinearMap] using! hzx⟩
   · rintro ⟨z, hz, hzx⟩
     exact ⟨z, hz, by
-      simpa [unitScalarLinearMap] using hzx⟩
+      simpa [unitScalarLinearMap] using! hzx⟩
 
 noncomputable def rationalCoordinateToFiniteAdeles :
     ℚ →ₗ[ℤ] RationalFiniteAdeleRing :=
@@ -443,7 +443,7 @@ theorem rationalAdelicLattice_isLattice
           (g : Matrix (Fin 2) (Fin 2) RationalFiniteAdeleRing)⁻¹ i j ∈
         rationalFiniteAdeleIntegralSet := by
     intro i j
-    simpa only [Matrix.GeneralLinearGroup.coe_inv] using hmg i j
+    simpa only [Matrix.GeneralLinearGroup.coe_inv] using! hmg i j
   have hupper := rationalAdelicLattice_le_scaledInteger g n hn hgn
   have hlower := scaledInteger_le_rationalAdelicLattice g m hm hmg'
   constructor

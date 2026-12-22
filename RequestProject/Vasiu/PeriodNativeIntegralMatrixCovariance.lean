@@ -39,7 +39,7 @@ local instance periodNativeIntegralMatrixElliptic (J : HodgeDomain) : (model J).
   rw [periodLevelMatrixPoint_mul]
   have h := periodLevelMatrixPoint_integral J N hN (integralAdjugate z)
     (periodLevelBasisChange N B x).1.val (periodLevelBasisChange N B x).2.val
-  simpa [integralAdjugate,Matrix.adjugate_fin_two,sub_eq_add_neg,mul_comm,add_comm] using h
+  simpa [integralAdjugate,Matrix.adjugate_fin_two,sub_eq_add_neg,mul_comm,add_comm] using! h
 
  theorem exists_integralPeriodNativeIso_matrix (z : IntegralMatrixGL2) (J : HodgeDomain) :
     let K := rationalConjugateHodgePoint (integralMatrixPoint z) J

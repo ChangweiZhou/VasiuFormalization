@@ -61,7 +61,7 @@ theorem not_awayFromPIntegralMultiple_neg_two
     ⟨(-2 : RationalFiniteAdeleIntegralProduct), integralMap_neg_two⟩
   apply (finiteAdeleIntegralMultiple_iff_away p 3 hp
     (three_coprime_of_prime_five_le p hp hp5).symm (by norm_num) _ hi).mpr
-  simpa only [map_neg, map_ofNat] using h
+  simpa only [map_neg, map_ofNat] using! h
 
 #print axioms representation_swap_entry
 #print axioms representation_deck_entry

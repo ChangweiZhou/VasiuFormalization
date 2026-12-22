@@ -14,7 +14,7 @@ include hn hl
   change IsPullback (pullback.snd (U.f a) (U.f b))
     (pullback.fst (U.f a) (U.f b) ≫ pa) (U.f b ≫ p) ka
   exact (hl b).of_iso (hn b).isoPullback (Iso.refl _) (Iso.refl _) (Iso.refl _)
-    (by simpa only [Iso.refl_hom, Category.comp_id] using (hn b).isoPullback_hom_snd.symm)
+    (by simpa only [Iso.refl_hom, Category.comp_id] using! (hn b).isoPullback_hom_snd.symm)
     (by simp only [Iso.refl_hom, Category.comp_id, ← Category.assoc,
       (hn b).isoPullback_hom_fst])
     (by simp) (by simp)

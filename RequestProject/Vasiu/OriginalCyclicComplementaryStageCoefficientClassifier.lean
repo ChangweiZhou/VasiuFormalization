@@ -62,7 +62,7 @@ theorem originalComplementaryStageCoefficient_projectedFirst :
     (originalComplementaryStageCoefficient_higherFirst R D E d N hd hj hk)
   have hsec : (originalComplementaryStageHigherSecond R D d N hd hj).val ≫ Iso.hom (e) =
       ((F0).family.localMarkedLiftSection b (originalCyclicOutgoingFirst R E d N hd hkU)).val := by
-    simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using h
+    simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using! h
   exact (classifierProjectedSection_markedIso R (FS) ((F0).baseChange α) e he _ _ hsec).trans
     (classifierProjectedSection_baseChange R (F0) φ _)
 
@@ -73,7 +73,7 @@ theorem originalComplementaryStageCoefficient_projectedSecond :
     (originalComplementaryStageCoefficient_higherSecond R D E d N hd hj hk)
   have hsec : (originalComplementaryStageHigherFirst R D d N hd hj).val ≫ Iso.hom (e) =
       ((F0).family.localMarkedLiftSection b (originalCyclicOutgoingSecond R E d N hd hkU)).val := by
-    simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using h
+    simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using! h
   exact (classifierProjectedSection_markedIso R (FS) ((F0).baseChange α) e he _ _ hsec).trans
     (classifierProjectedSection_baseChange R (F0) φ _)
 

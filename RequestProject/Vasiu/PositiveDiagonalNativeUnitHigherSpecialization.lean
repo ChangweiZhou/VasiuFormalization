@@ -35,7 +35,7 @@ theorem periodUnitHigherKernelFirst_readback (J : HodgeDomain) (d N : ℕ)
   rw [nativeCyclicHigherKernelFirst,periodUnitHigherFirst,periodDiagonalUnit_first]
   simp only [periodLevelPoint,Int.cast_natCast,Int.cast_zero,zero_mul,add_zero]
   rw [affinePointToSection_nsmul,affinePointToSection_nsmul,← mul_nsmul,Nat.mul_comm N 3]
-  simpa only [affinePointToSection_nsmul] using
+  simpa only [affinePointToSection_nsmul] using!
     periodNativeSection_lower J d (3*N) hd (Nat.mul_pos (by decide) hN) (u.val.val:ℂ)
 
 namespace PositiveDiagonalNativePeriodMorphism

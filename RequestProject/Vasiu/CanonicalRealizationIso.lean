@@ -29,17 +29,17 @@ theorem canonicalBaseChange_isIso_iff_realization_iso
     (M : X.Modules) :
     IsIso (pushforwardBaseChangeHom p r (e.hom ≫ f) ((𝟙 W) ≫ g)
       (baseChangePastingSquare p q f g r e.hom (𝟙 W) h
-        (by simpa only [Category.comp_id] using he)) M) ↔
+        (by simpa only [Category.comp_id] using! he)) M) ↔
       IsIso (pushforwardBaseChangeHom p q f g h M) := by
-  let h2 : e.hom ≫ q = r ≫ 𝟙 W := by simpa only [Category.comp_id] using he
+  let h2 : e.hom ≫ q = r ≫ 𝟙 W := by simpa only [Category.comp_id] using! he
   let H : IsPullback r e.hom (𝟙 W) q :=
-    IsPullback.of_vert_isIso ⟨by simpa only [Category.comp_id] using he.symm⟩
+    IsPullback.of_vert_isIso ⟨by simpa only [Category.comp_id] using! he.symm⟩
   haveI : IsIso (pushforwardBaseChangeHom q r e.hom (𝟙 W) h2
       ((Scheme.Modules.pullback f).obj M)) :=
     pushforwardBaseChangeHom_isIso_of_open q r e.hom (𝟙 W) H _
   rw [pushforwardBaseChangeHom_pasting p q f g r e.hom (𝟙 W) h h2 M]
   simp only [isIso_comp_left_iff, isIso_comp_right_iff]
-  simpa only [Functor.id_map] using
+  simpa only [Functor.id_map] using!
     (NatIso.isIso_map_iff (Scheme.Modules.pullbackId W)
       (pushforwardBaseChangeHom p q f g h M))
 
@@ -53,7 +53,7 @@ theorem canonicalBaseChange_isIso_iff_realization_iso_of_projections
     (h' : a ≫ p = r ≫ g) (M : X.Modules) :
     IsIso (pushforwardBaseChangeHom p r a g h' M) ↔
       IsIso (pushforwardBaseChangeHom p q f g h M) := by
-  let h2 : e.hom ≫ q = r ≫ 𝟙 W := by simpa only [Category.comp_id] using he
+  let h2 : e.hom ≫ q = r ≫ 𝟙 W := by simpa only [Category.comp_id] using! he
   exact (pushforwardBaseChangeHom_isIso_congr p r ha (Category.id_comp g)
     (baseChangePastingSquare p q f g r e.hom (𝟙 W) h h2) h' M).symm.trans
       (canonicalBaseChange_isIso_iff_realization_iso p q f g h r e he M)

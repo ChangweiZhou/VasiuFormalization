@@ -55,7 +55,7 @@ theorem tensorProduct_ext {g h : L ⊗[K] M →ₗ[K] P}
   obtain ⟨⟨x, s⟩, hl : (s : A) • l = algebraMap B L x⟩ :=
     IsLocalizedModule.surj (M:=B) (M':=L) S (Algebra.linearMap B L) l
   rw [← IsUnit.smul_left_cancel <| map_units K s]
-  simpa [← map_smul, TensorProduct.smul_tmul', IsScalarTower.algebraMap_smul K, hl] using H x m
+  simpa [← map_smul, TensorProduct.smul_tmul', IsScalarTower.algebraMap_smul K, hl] using! H x m
 
 @[simps!]
 noncomputable def leftModuleTensorEquiv {R : Type*} (M' : Type*)

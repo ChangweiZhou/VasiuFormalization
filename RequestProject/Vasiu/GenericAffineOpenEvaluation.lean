@@ -31,7 +31,7 @@ theorem genericAffineOpenEvaluation_injective :
     (genericAffineOpenEvaluation j)).mp hd
   apply (RingHom.injective_iff_ker_eq_bot _).mpr
   apply le_antisymm _ bot_le
-  simpa only [nilradical_eq_zero, Ideal.zero_eq_bot] using hk
+  simpa only [nilradical_eq_zero, Ideal.zero_eq_bot] using! hk
 
 end VasiuICM.RationalExtension
 #print axioms VasiuICM.RationalExtension.genericAffineOpenEvaluation_spec

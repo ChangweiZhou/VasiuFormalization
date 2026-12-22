@@ -127,11 +127,11 @@ theorem IsUniversalVectorExtension.transport {X : VectorExtension Vec A}
   obtain ⟨f, ⟨hfmon, hf⟩, huf⟩ := hX (Y.transport e.symm)
   refine ⟨f, ⟨hfmon, ?_⟩, ?_⟩
   · have := congrArg (fun m => m ≫ e.overHom) hf
-    simpa [VectorExtension.transport, Category.assoc, hcancel'] using this
+    simpa [VectorExtension.transport, Category.assoc, hcancel'] using! this
   · intro f' ⟨hf'mon, hf'⟩
     refine huf f' ⟨hf'mon, ?_⟩
     have := congrArg (fun m => m ≫ e.symm.overHom) hf'
-    simpa [VectorExtension.transport, Category.assoc, hcancel] using this
+    simpa [VectorExtension.transport, Category.assoc, hcancel] using! this
 
 end Transport
 

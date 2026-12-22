@@ -14,8 +14,8 @@ theorem finite_coefficient_stages_common_upper_bound
   classical
   have hs (F : Finset ι) : (F.sup B).FG := by
     induction F using Finset.induction_on with
-    | empty => simpa using (Subalgebra.fg_bot : (⊥ : Subalgebra R S).FG)
-    | @insert i F hi ih => simpa only [Finset.sup_insert] using (hB i).sup ih
+    | empty => simpa using! (Subalgebra.fg_bot : (⊥ : Subalgebra R S).FG)
+    | @insert i F hi ih => simpa only [Finset.sup_insert] using! (hB i).sup ih
   refine ⟨A ⊔ Finset.univ.sup B,le_sup_left,hA.sup (hs _),?_⟩
   intro i
   exact (Finset.le_sup (f := B) (Finset.mem_univ i)).trans le_sup_right

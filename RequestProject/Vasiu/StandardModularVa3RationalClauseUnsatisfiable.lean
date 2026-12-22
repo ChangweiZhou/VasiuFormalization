@@ -102,7 +102,7 @@ theorem not_geometricallyConnected_modularGeneric (hp3 : p ≠ 3)
         v).structureMorphism := by
     have := MorphismProperty.RespectsIso.precomp
       (P := geometrically (fun Z : Scheme.{0} => ConnectedSpace Z)) (inv C.inclusion) _ hgeo
-    simpa using this
+    simpa using! this
   have h2 := MorphismProperty.RespectsIso.postcomp
     (P := geometrically (fun Z : Scheme.{0} => ConnectedSpace Z)) σ.hom _ h1
   rw [hsq] at h2
@@ -111,7 +111,7 @@ theorem not_geometricallyConnected_modularGeneric (hp3 : p ≠ 3)
         StandardModularFineLevelThreeScheme.CoordinateRing))) := by
     have := MorphismProperty.RespectsIso.precomp
       (P := geometrically (fun Z : Scheme.{0} => ConnectedSpace Z)) (inv ψ.hom) _ h2
-    simpa using this
+    simpa using! this
   exact StandardModularLevelThreeGenericComponent.not_geometricallyConnected_levelThreeBase
     (p := p) hp3 h3
 

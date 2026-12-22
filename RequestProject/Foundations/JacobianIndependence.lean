@@ -77,7 +77,7 @@ theorem jacobian_no_relation
   set N : Matrix σ σ (MvPolynomial ι k) := Matrix.of fun l j => (pderiv (mp l)) (f j) with hN
   set M : Matrix σ σ (MvPolynomial ι k ⧸ P) := N.map π with hM
   have hMdet : M.det = π N.det := by
-    simpa [hM] using (RingHom.map_det π N).symm
+    simpa [hM] using! (RingHom.map_det π N).symm
   have hMdet0 : M.det ≠ 0 := by
     rw [hMdet, hπ, Ne, Ideal.Quotient.eq_zero_iff_mem]
     exact hdet
@@ -121,10 +121,10 @@ theorem jacobian_no_relation
     have hj : M.det * v j = 0 := congrFun hmul j
     rcases mul_eq_zero.1 hj with h | h
     · exact absurd h hMdet0
-    · simpa using h
+    · simpa using! h
   have : π s = 0 := by
     have := congrFun hvzero i₀
-    simpa [hv, hc] using this
+    simpa [hv, hc] using! this
   exact hs ((Ideal.Quotient.eq_zero_iff_mem).1 this)
 
 end VasiuICM.Foundations

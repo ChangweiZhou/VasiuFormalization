@@ -89,7 +89,7 @@ theorem adjoin_range_entryAntipodeFamily_eq_top :
       ∃ z : MatrixPolynomial n k × ℕ,
         x * d ^ z.2 = algebraMap (MatrixPolynomial n k) C z.1 :=
     ⟨IsLocalization.Away.sec (universalDeterminant n k) x, by
-      simpa [hd, map_pow] using IsLocalization.Away.sec_spec (universalDeterminant n k) x⟩
+      simpa [hd, map_pow] using! IsLocalization.Away.sec_spec (universalDeterminant n k) x⟩
   have hq : algebraMap (MatrixPolynomial n k) C q ∈ T := by
     have h := algHom_algebraMap_eq_aeval (AlgHom.id k C) q
     simp only [AlgHom.id_apply] at h

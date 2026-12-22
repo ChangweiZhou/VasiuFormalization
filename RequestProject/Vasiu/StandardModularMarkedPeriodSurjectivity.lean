@@ -40,10 +40,10 @@ theorem exists_period_fibre_marking (phi : CoordinateRing →ₐ[ℚ] ℂ) :
     (congrArg (fun W : WeierstrassCurve ℂ => V⁻¹ • W) hV).symm.trans
       (inv_smul_smul V (model J))
   have hP0 : W.toAffine.Nonsingular (0 : ℂ) (0 : ℂ) := by
-    simpa only [firstLevelPoint, map_zero] using
+    simpa only [firstLevelPoint, map_zero] using!
       firstLevelPoint_map_nonsingular (phi : CoordinateRing →+* ℂ)
   have hP03 : addOrderOf (Affine.Point.some hP0) = 3 := by
-    simpa only [firstLevelPointInFiber, firstLevelPoint, map_zero] using
+    simpa only [firstLevelPointInFiber, firstLevelPoint, map_zero] using!
       firstLevelPointInFiber_addOrderOf_eq_three (phi : CoordinateRing →+* ℂ)
   have hQ0 : W.toAffine.Nonsingular (phi c) (phi (b+c)) :=
     secondLevelPoint_map_nonsingular (phi : CoordinateRing →+* ℂ)

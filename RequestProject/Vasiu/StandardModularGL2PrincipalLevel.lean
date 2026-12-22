@@ -60,7 +60,7 @@ theorem mul_right {N : ℕ} {x y : RationalFiniteAdeleRing}
     (hx : finiteAdeleIntegralMultiple N x)
     (hy : y ∈ rationalFiniteAdeleIntegralSet) :
     finiteAdeleIntegralMultiple N (x * y) := by
-  simpa [mul_comm] using mul_left hy hx
+  simpa [mul_comm] using! mul_left hy hx
 
 theorem sum_fin_two {N : ℕ} {f : Fin 2 → RationalFiniteAdeleRing}
     (hf : ∀ i, finiteAdeleIntegralMultiple N (f i)) :
@@ -86,7 +86,7 @@ theorem generalLinearTwoMatrixPrincipalCongruent_one (N : ℕ) :
   change finiteAdeleIntegralMultiple N
     ((if i = j then (1 : RationalFiniteAdeleRing) else 0) -
       if i = j then 1 else 0)
-  simpa using FiniteAdeleIntegralMultiple.zero N
+  simpa using! FiniteAdeleIntegralMultiple.zero N
 
 theorem generalLinearTwoMatrixPrincipalCongruent_mul
     {N : ℕ} {g h : GeneralLinearTwoFiniteAdeleMatrixGroup}

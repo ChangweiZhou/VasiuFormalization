@@ -208,7 +208,7 @@ def morphismBaseChangeMap {E : ReflexNumberField} {v : ReflexPrimeDatum E}
     (A B : GenericShimuraVariety E v) (φ : B.carrier ⟶ A.carrier)
     (hφ : φ ≫ A.structureMorphism = B.structureMorphism) (hint : IsIntegralHom φ) :
     GenericShimuraBaseChangeMap A B (𝟙 (ICMGeometry.genericBase v.localRing)) where
-  hom := pullback.lift φ B.structureMorphism (by simpa using hφ)
+  hom := pullback.lift φ B.structureMorphism (by simpa using! hφ)
   commutes := by simp
   integral := by
     haveI := hint
@@ -216,12 +216,12 @@ def morphismBaseChangeMap {E : ReflexNumberField} {v : ReflexPrimeDatum E}
         (𝟙 (ICMGeometry.genericBase v.localRing))) := isIso_pullback_fst _ _
     have hfactor : pullback.lift (f := A.structureMorphism)
         (g := 𝟙 (ICMGeometry.genericBase v.localRing)) φ B.structureMorphism
-          (by simpa using hφ) =
+          (by simpa using! hφ) =
         φ ≫ inv (pullback.fst A.structureMorphism
           (𝟙 (ICMGeometry.genericBase v.localRing))) := by
       rw [← Category.comp_id (pullback.lift (f := A.structureMorphism)
         (g := 𝟙 (ICMGeometry.genericBase v.localRing)) φ B.structureMorphism
-          (by simpa using hφ))]
+          (by simpa using! hφ))]
       rw [← IsIso.hom_inv_id (pullback.fst A.structureMorphism
         (𝟙 (ICMGeometry.genericBase v.localRing))), ← Category.assoc]
       congr 1
@@ -244,7 +244,7 @@ theorem morphismBaseChangeMap_hom_eq {E : ReflexNumberField} {v : ReflexPrimeDat
   show pullback.lift φ B.structureMorphism _ = _
   rw [← Category.comp_id (pullback.lift (f := A.structureMorphism)
     (g := 𝟙 (ICMGeometry.genericBase v.localRing)) φ B.structureMorphism
-      (by simpa using hφ))]
+      (by simpa using! hφ))]
   rw [← IsIso.hom_inv_id (pullback.fst A.structureMorphism
     (𝟙 (ICMGeometry.genericBase v.localRing))), ← Category.assoc]
   congr 1

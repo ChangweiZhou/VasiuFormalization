@@ -53,7 +53,7 @@ theorem polynomial_zeroPrime_generator_height_eq
       (maximalIdeal (Localization.AtPrime q)).height := by
   have hm : maximalIdeal (Localization.AtPrime q) = ⊥ := by
     rw [← Localization.AtPrime.map_eq_maximalIdeal]
-    simpa only [Ideal.map_bot] using congrArg
+    simpa only [Ideal.map_bot] using! congrArg
       (Ideal.map (algebraMap O[X] (Localization.AtPrime q))) hq
   rw [hm, Submodule.spanFinrank_bot, Ideal.height_bot]
   rfl

@@ -143,7 +143,7 @@ theorem no_sqrt_unit_mul_uniformizer {π u : R} (hπ : Irreducible π) (hu : IsU
     ¬ ∃ b : R, b ^ 2 = u * π := by
   have h : ¬ ∃ b : R, b ^ 2 = u * π ^ 1 :=
     no_dvr_root_of_pos_exponent hπ hu (by norm_num) (by norm_num) (by norm_num)
-  simpa using h
+  simpa using! h
 
 end Core
 

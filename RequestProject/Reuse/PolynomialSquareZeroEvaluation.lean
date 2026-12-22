@@ -26,8 +26,8 @@ theorem polynomial_squareZero_evaluation (A : Type*) [CommRing A] (ι : Type*)
       obtain ⟨i, rfl⟩ := hr
       exact hc ((polynomialDerivativeAtZero_coefficient ℤ ι i f).symm.trans (h1 i))
   have hm := polynomial_supported_eval_mem_ideal_pow A ι J (fun _ => 1) x
-    (fun i => by simpa using hx i) f 2 (fun d hd => by
-      simpa only [← Finsupp.degree_eq_weight_one] using hs d hd)
+    (fun i => by simpa using! hx i) f 2 (fun d hd => by
+      simpa only [← Finsupp.degree_eq_weight_one] using! hs d hd)
   rw [hJ,Ideal.mem_bot] at hm
   exact hm
 end VasiuICM

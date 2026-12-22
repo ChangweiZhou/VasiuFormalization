@@ -82,7 +82,7 @@ instance isFractionRing_rat : IsFractionRing ((basePrime p hp).localRing) ℚ :=
     rw [RingEquiv.apply_symm_apply]
     simp
   rw [hx, hy]
-  simpa using hxy.symm
+  simpa using! hxy.symm
 
 /-- **The integral fine level-three model at the exact modular arithmetic
 base.** -/

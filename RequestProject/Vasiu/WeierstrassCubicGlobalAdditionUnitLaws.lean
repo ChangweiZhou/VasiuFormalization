@@ -42,12 +42,12 @@ theorem firstProjectiveAdditionSum_origin_left {T : Scheme.{u}}
     let k := C.pullbackHom l false
     have hk : k ≫ inputInfinityToFirstProjective W = v ≫ l := C.pullbackHom_map l false
     have hi : k ≫ inputInfinityPairOpenInclusion W = v ≫ l ≫ firstProjectiveAdditionInclusion W := by
-      simpa only [Category.assoc, inputInfinityToFirstProjective_inclusion] using
+      simpa only [Category.assoc, inputInfinityToFirstProjective_inclusion] using!
         congrArg (fun f => f ≫ firstProjectiveAdditionInclusion W) hk
     have ho : k ≫ inputInfinityPairOpenInclusion W ≫
         pullback.fst (structureMorphism W) (structureMorphism W) = (v ≫ b) ≫ yOriginSection W := by
       rw [← Category.assoc, hi]
-      simpa only [Category.assoc] using congrArg (fun f => v ≫ f) hw
+      simpa only [Category.assoc] using! congrArg (fun f => v ≫ f) hw
     have hs := inputInfinityPairSum_scheme_origin_left W k (v ≫ b) ho
     change v ≫ (l ≫ firstProjectiveAdditionSum W) = _
     calc
@@ -60,7 +60,7 @@ theorem firstProjectiveAdditionSum_origin_left {T : Scheme.{u}}
     let k := C.pullbackHom l true
     have hk : k ≫ affinePairToFirstProjective W = v ≫ l := C.pullbackHom_map l true
     have hi : k ≫ affinePairOpenInclusion W = v ≫ l ≫ firstProjectiveAdditionInclusion W := by
-      simpa only [Category.assoc, affinePairToFirstProjective_inclusion] using
+      simpa only [Category.assoc, affinePairToFirstProjective_inclusion] using!
         congrArg (fun f => f ≫ firstProjectiveAdditionInclusion W) hk
     have ho : (v ≫ b) ≫ yOriginSection W =
         (k ≫ Spec.map (CommRingCat.ofHom (tangentPairLeft W))) ≫ affineChartInclusion W := by
@@ -69,7 +69,7 @@ theorem firstProjectiveAdditionSum_origin_left {T : Scheme.{u}}
             pullback.fst (structureMorphism W) (structureMorphism W)) := by rw [hw, Category.assoc]
         _ = k ≫ affinePairOpenInclusion W ≫
             pullback.fst (structureMorphism W) (structureMorphism W) := by
-          simpa only [Category.assoc] using
+          simpa only [Category.assoc] using!
             (congrArg (fun f => f ≫ pullback.fst (structureMorphism W) (structureMorphism W)) hi).symm
         _ = _ := by rw [affinePairOpenInclusion_fst, Category.assoc]
     exact origin_affine_hom_ext W (v ≫ b) _ ho _ _
@@ -89,12 +89,12 @@ theorem atLeastOneAffineAdditionSum_origin_left {T : Scheme.{u}}
     let k := C.pullbackHom l false
     have hk : k ≫ firstProjectiveToAtLeastOneAffine W = v ≫ l := C.pullbackHom_map l false
     have hi : k ≫ firstProjectiveAdditionInclusion W = v ≫ l ≫ atLeastOneAffineAdditionInclusion W := by
-      simpa only [Category.assoc, firstProjectiveToAtLeastOneAffine_inclusion] using
+      simpa only [Category.assoc, firstProjectiveToAtLeastOneAffine_inclusion] using!
         congrArg (fun f => f ≫ atLeastOneAffineAdditionInclusion W) hk
     have ho : k ≫ firstProjectiveAdditionInclusion W ≫
         pullback.fst (structureMorphism W) (structureMorphism W) = (v ≫ b) ≫ yOriginSection W := by
       rw [← Category.assoc, hi]
-      simpa only [Category.assoc] using congrArg (fun f => v ≫ f) hw
+      simpa only [Category.assoc] using! congrArg (fun f => v ≫ f) hw
     have hs := firstProjectiveAdditionSum_origin_left W k (v ≫ b) ho
     change v ≫ (l ≫ atLeastOneAffineAdditionSum W) = _
     calc
@@ -107,12 +107,12 @@ theorem atLeastOneAffineAdditionSum_origin_left {T : Scheme.{u}}
     let k := C.pullbackHom l true
     have hk : k ≫ secondProjectiveToAtLeastOneAffine W = v ≫ l := C.pullbackHom_map l true
     have hi : k ≫ secondProjectiveAdditionInclusion W = v ≫ l ≫ atLeastOneAffineAdditionInclusion W := by
-      simpa only [Category.assoc, secondProjectiveToAtLeastOneAffine_inclusion] using
+      simpa only [Category.assoc, secondProjectiveToAtLeastOneAffine_inclusion] using!
         congrArg (fun f => f ≫ atLeastOneAffineAdditionInclusion W) hk
     have ho : (k ≫ secondProjectiveAdditionInclusion W) ≫
         pullback.fst (structureMorphism W) (structureMorphism W) = (v ≫ b) ≫ yOriginSection W := by
       rw [hi]
-      simpa only [Category.assoc] using congrArg (fun f => v ≫ f) hw
+      simpa only [Category.assoc] using! congrArg (fun f => v ≫ f) hw
     have ha : ∀ p, pullback.fst (structureMorphism W) (structureMorphism W)
         ((k ≫ secondProjectiveAdditionInclusion W) p) ∈ (affineChartInclusion W).opensRange := by
       intro p
@@ -139,7 +139,7 @@ theorem projectiveAddition_origin_left {T : Scheme.{u}}
     have ho : k ≫ atLeastOneAffineAdditionInclusion W ≫
         pullback.fst (structureMorphism W) (structureMorphism W) = (v ≫ b) ≫ yOriginSection W := by
       rw [← Category.assoc, hk]
-      simpa only [Category.assoc] using congrArg (fun f => v ≫ f) hw
+      simpa only [Category.assoc] using! congrArg (fun f => v ≫ f) hw
     have hs := atLeastOneAffineAdditionSum_origin_left W k (v ≫ b) ho
     change v ≫ (l ≫ projectiveAddition W) = _
     calc
@@ -153,7 +153,7 @@ theorem projectiveAddition_origin_left {T : Scheme.{u}}
     have ho : k ≫ bothInfinityOpenInclusion W ≫
         pullback.fst (structureMorphism W) (structureMorphism W) = (v ≫ b) ≫ yOriginSection W := by
       rw [← Category.assoc, hk]
-      simpa only [Category.assoc] using congrArg (fun f => v ≫ f) hw
+      simpa only [Category.assoc] using! congrArg (fun f => v ≫ f) hw
     have hs := bothInfinitySum_origin_left W k (v ≫ b) ho
     change v ≫ (l ≫ projectiveAddition W) = _
     calc

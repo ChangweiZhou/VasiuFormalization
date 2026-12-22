@@ -66,10 +66,10 @@ theorem prescribedLimitPoint_exists_integralCoefficient
     rcases he₁ with ⟨hbase,hzero,hfirst,hsecond⟩
     rcases he₂ with ⟨hbase',hzero',hfirst',hsecond'⟩
     refine ⟨?_,?_,?_,?_⟩
-    · simpa only [Iso.trans_hom,Category.assoc,hbase'] using hbase
-    · simpa only [Iso.trans_hom,← Category.assoc,hzero] using hzero'
-    · simpa only [Iso.trans_hom,← Category.assoc,hfirst] using hfirst'
-    · simpa only [Iso.trans_hom,← Category.assoc,hsecond] using hsecond'
+    · simpa only [Iso.trans_hom,Category.assoc,hbase'] using! hbase
+    · simpa only [Iso.trans_hom,← Category.assoc,hzero] using! hzero'
+    · simpa only [Iso.trans_hom,← Category.assoc,hfirst] using! hfirst'
+    · simpa only [Iso.trans_hom,← Category.assoc,hsecond] using! hsecond'
   obtain ⟨psi,hcomp,hpsi,hgeneric,hcomparison⟩ :=
     exists_originalMarked_integralClassifier_extension R0 M U V hUV h3 phi (e₁ ≪≫ e₂) he
   refine ⟨psi,?_,hpsi⟩

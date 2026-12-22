@@ -27,7 +27,7 @@ theorem primeDatum_eq_of_liesOver {E : ReflexNumberField}
   rw [ReflexPrimeDatum.LiesOver, hid, Ideal.comap_id] at hlo
   cases v
   cases w
-  simpa using hlo
+  simpa using! hlo
 
 /-- The fraction-field map attached to a prime lying over itself is the
 identity. -/
@@ -58,7 +58,7 @@ theorem fractionRingHom_self {E : ReflexNumberField} {v : ReflexPrimeDatum E}
     rw [he x]
     have h1 := ReflexPrimeDatum.fractionRingHom_algebraMap hlo x
     rw [hloc] at h1
-    simpa using h1
+    simpa using! h1
   refine RingHom.ext fun z => ?_
   have hz : z = v.localFractionEquiv.symm (v.localFractionEquiv z) :=
     (v.localFractionEquiv.symm_apply_apply z).symm

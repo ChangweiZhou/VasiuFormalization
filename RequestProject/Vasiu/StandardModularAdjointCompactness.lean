@@ -49,7 +49,7 @@ theorem integralRingHom_continuous : Continuous (integralRingHom p) :=
 theorem integralRingHom_range :
     Set.range (integralRingHom p) = rationalPadicIntegralSet p := by
   ext x
-  simpa [integralRingHom] using
+  simpa [integralRingHom] using!
     (GeneralLinearTwoPAdicCompactness.mem_integralSet_iff_range p x).symm
 
 theorem integralRingHom_range_isOpen :
@@ -92,7 +92,7 @@ theorem cover_subgroup_eq_generic :
       exact hg.2 i j
 
 theorem level_isCompactOpen : (level p).IsCompactOpen := by
-  simpa [level] using
+  simpa [level] using!
     GL2AdjointIntegralLevel.adjointIntegralSubgroup_isCompactOpen
       (integralRingHom p) (integralRingHom_injective p)
       (integralRingHom_continuous p) (integralRingHom_range_isOpen p)
@@ -165,7 +165,7 @@ theorem cover_subgroup_eq_generic :
   rfl
 
 theorem level_isCompactOpen : level.IsCompactOpen := by
-  simpa [level] using
+  simpa [level] using!
     GL2AdjointIntegralLevel.adjointIntegralSubgroup_isCompactOpen
       integralRingHom integralRingHom_injective integralRingHom_continuous
       integralRingHom_range_isOpen
@@ -245,7 +245,7 @@ theorem cover_subgroup_eq_generic :
   rfl
 
 theorem level_isCompactOpen : (level p hp).IsCompactOpen := by
-  simpa [level] using
+  simpa [level] using!
     GL2AdjointIntegralLevel.adjointIntegralSubgroup_isCompactOpen
       (integralRingHom p hp) (integralRingHom_injective p hp)
       (integralRingHom_continuous p hp) (integralRingHom_range_isOpen p hp)

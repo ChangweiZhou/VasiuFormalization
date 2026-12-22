@@ -32,10 +32,10 @@ include b in
     rw [Algebra.smul_def] at hh
     exact hh.trans (coinducedTraceRealization_trace P B E F b)
   have hh : algebraMap B F h ≠ 0 := by
-    simpa only [map_zero] using (IsFractionRing.injective B F).ne hn
+    simpa only [map_zero] using! (IsFractionRing.injective B F).ne hn
   have hi : R (CoHom.of ell) = 1 / algebraMap B F h := by
     apply (eq_div_iff hh).mpr
-    simpa only [mul_comm] using hx
+    simpa only [mul_comm] using! hx
   have hs := coinducedTraceElement_spec P B E F b (CoHom.of ell) (a*c)
   change Algebra.trace E F (R (CoHom.of ell) * algebraMap B F (a*c)) =
     algebraMap P E (ell (a*c)) at hs

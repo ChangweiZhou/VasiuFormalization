@@ -24,7 +24,7 @@ theorem awayAdelicLocalMatrix_integralLift (v : RationalAwayFromPPlaces p)
   have hv : ∀ a b, (awayAdelicLocalMatrix p hp g v).val a b ∈ S := hval
   have hi : ∀ a b, ((awayAdelicLocalMatrix p hp g v)⁻¹).val a b ∈ S := by
     intro a b
-    simpa only [awayAdelicLocalMatrix, ← map_inv] using hinv a b
+    simpa only [awayAdelicLocalMatrix, ← map_inv] using! hinv a b
   exact ⟨matrixUnitSubringLift S (awayAdelicLocalMatrix p hp g v) hv hi,
     matrixUnitSubringLift_map S (awayAdelicLocalMatrix p hp g v) hv hi⟩
 

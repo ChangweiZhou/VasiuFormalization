@@ -13,7 +13,7 @@ def affineAutInvariantQuotientGraph (g : G) :
     X ⟶ pullback (affineAutInvariantQuotientProjection p ρ)
       (affineAutInvariantQuotientProjection p ρ) :=
   pullback.lift (𝟙 X) (ρ g⁻¹).hom.left
-    (by simpa only [Category.id_comp] using
+    (by simpa only [Category.id_comp] using!
       (affineAutInvariantQuotientProjection_invariant p ρ g⁻¹).symm)
 
 @[reassoc] theorem affineAutInvariantQuotientGraph_fst (g : G) :

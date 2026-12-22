@@ -72,7 +72,7 @@ lemma universalNormEDS_ne_zero {n : ℤ} (hn : n ≠ 0) : universalNormEDS n ≠
   intro h
   refine hn ?_
   apply_fun aeval (Param.rec (2 : ℤ) 3 2) at h
-  simpa [universalNormEDS, map_normEDS, normEDS_two_three_two] using h
+  simpa [universalNormEDS, map_normEDS, normEDS_two_three_two] using! h
 
 lemma universalNormEDS_mem_nonZeroDivisors {n : ℤ} (hn : n ≠ 0) :
     universalNormEDS n ∈ (MvPolynomial Param ℤ)⁰ :=
@@ -298,7 +298,7 @@ lemma redInvar_normEDS (m : ℤ) :
     redInvarNum b c d m = redInvarDenom b c d m * (d + b ^ 4) := by
   have := congr(aeval (Param.rec b c d) $(redInvar_normEDS_of_mem_nonZeroDivisors
     (b := X (R := ℤ) B) (c := X Param.C) (d := X D) ?_ ?_ m))
-  · simpa only [map_redInvarNum, map_mul, map_add, map_pow, map_redInvarDenom, aeval_X] using this
+  · simpa only [map_redInvarNum, map_mul, map_add, map_pow, map_redInvarDenom, aeval_X] using! this
   all_goals exact mem_nonZeroDivisors_of_ne_zero (X_ne_zero _)
 end
 

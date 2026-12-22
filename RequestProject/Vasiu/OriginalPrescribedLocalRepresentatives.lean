@@ -31,7 +31,7 @@ theorem originalPrescribedLimitRing_eventually_zero
   refine ⟨j,leOfHom f,?_⟩
   change (originalPrescribedDrinfeldRingDiagram R).map f a =
     (originalPrescribedDrinfeldRingDiagram R).map f 0 at hf
-  simpa only [map_zero] using hf
+  simpa only [map_zero] using! hf
 
 variable (P : Ideal (originalPrescribedDrinfeldLimitRing R)) [P.IsPrime]
 

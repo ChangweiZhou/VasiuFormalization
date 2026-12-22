@@ -38,7 +38,7 @@ def originalPrescribedCoefficientStageGroundAlgHom : D.carrier →ₐ[R] E.carri
     have hc := congrArg (fun f : CoordinateRing R →+* E.carrier =>
       f (algebraMap R (CoordinateRing R) r))
         (originalPrescribedCoefficientStageRingHom_coefficient R S D E hn)
-    simpa only [RingHom.comp_apply, coordMap_algebraMap] using hc
+    simpa only [RingHom.comp_apply, coordMap_algebraMap] using! hc
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalPrescribedCoefficientStageRingHom_coefficient

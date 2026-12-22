@@ -32,7 +32,7 @@ theorem section_saturated_affine_local_equation
     Scheme.basicOpen_appLE p U.1 ⊤ le_top b
   have hpoint : ∀ y, p.base (σ.base y) = y := fun y => by
     have h := congrArg (fun k : S ⟶ S => k.base y) hσ
-    simpa using h
+    simpa using! h
   have hpreimage : σ ⁻¹ᵁ X.basicOpen f = S.basicOpen b := by
     apply le_antisymm
     · intro y hy

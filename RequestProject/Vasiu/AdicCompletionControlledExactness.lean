@@ -88,7 +88,7 @@ theorem adicCompletion_map_exact_of_uniform_strict :
   · apply AdicCompletion.induction_on I V y (fun b ↦ ?_)
     intro hz
     have hb (n : ℕ) : g (b n) ∈ (I ^ n • ⊤ : Submodule R P) := by
-      simpa using congrArg (fun x ↦ x.val n) hz
+      simpa using! congrArg (fun x ↦ x.val n) hz
     let a := controlledCompletionExactAux hfg hg hstrict b hb
     refine ⟨AdicCompletion.mk I M (AdicCauchySequence.mk I M (fun n ↦ (a n : M)) ?_), ?_⟩
     · refine fun n ↦ SModEq.symm ?_

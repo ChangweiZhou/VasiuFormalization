@@ -141,7 +141,7 @@ theorem isRegularLocalRing_localization_atPrime_of_smooth_dvr
     have hspan : maximalIdeal O = Ideal.span {ϖ} :=
       (IsDiscreteValuationRing.irreducible_iff_uniformizer ϖ).1 hϖ
     rw [hspan, Ideal.map_span]
-    simpa using Ideal.span_le.2 (by simpa using hmem)
+    simpa using! Ideal.span_le.2 (by simpa using! hmem)
   · exact isRegularLocalRing_localization_atPrime_of_smooth_notMem hinput O A hϖ p hmem
 
 /-- **A smooth algebra over a discrete valuation ring is a regular ring**: the

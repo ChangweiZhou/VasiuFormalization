@@ -20,7 +20,7 @@ theorem inputGlobalLeftInverseLaw :
         inputStructure R i O A I ≫ inputGlobalUnit R i O A I := by
   apply (inputGlue R i O A I).openCover.hom_ext
   intro a
-  simpa only [Category.assoc] using
+  simpa only [Category.assoc] using!
     (inputPatchAbelian R i O A I a).originalToStage_leftInverse_word
       (p := inputStructure R i O A I)
       (b := (chosenOriginalSaturatedPrincipalCover R i O).controlledStagePatchMap (inputStage R i O A I) a)

@@ -243,7 +243,7 @@ theorem dense_kernelPair_fstV [Smooth t]
   have hne : η ≠ IsLocalRing.closedPoint R := by
     intro h
     have := congrArg PrimeSpectrum.asIdeal h
-    exact IsDiscreteValuationRing.not_a_field R (by simpa [IsLocalRing.closedPoint] using this.symm)
+    exact IsDiscreteValuationRing.not_a_field R (by simpa [IsLocalRing.closedPoint] using! this.symm)
   have hk'V : k' ∈ ((pullback.fst (pZ t V W) (pZ t V W) ≫ pZ t V W) ⁻¹ᵁ V) := by
     rw [Scheme.Hom.mem_preimage]
     apply hVη

@@ -15,7 +15,7 @@ def relativeTripleBaseChangeIso :
     asIso (pullback.map (pullback.snd (pullback.fst p p ≫ p) f) (pullback.snd p f)
       (pullback.fst (pullback.snd p f) (pullback.snd p f) ≫ pullback.snd p f)
       (pullback.snd p f) (relativeProductBaseChangeIso p f).hom (𝟙 _) (𝟙 _)
-      (by simpa only [Category.comp_id,Category.assoc] using
+      (by simpa only [Category.comp_id,Category.assoc] using!
         (relativeProductBaseChangeIso_hom_fst_snd p f).symm)
       (by simp))
 

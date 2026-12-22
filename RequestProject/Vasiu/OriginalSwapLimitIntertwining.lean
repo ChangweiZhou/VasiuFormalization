@@ -27,7 +27,7 @@ theorem originalSwapLimit_intertwining
   simp only [Category.assoc, originalPrescribedSwapLimitMap_projection,
     originalPrescribedSwapLimitLeg, hα, hβ]
   rw [← Category.assoc, hα, Category.assoc, hfinite]
-  simpa only [Category.assoc, originalPrescribedSwapLimitLeg] using
+  simpa only [Category.assoc, originalPrescribedSwapLimitLeg] using!
     congrArg (fun f => f ≫ b i.unop) (originalPrescribedSwapLimitMap_projection R i.unop).symm
 
 end VasiuICM.StandardModularUniversalProjectiveCurve

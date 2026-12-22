@@ -42,7 +42,7 @@ theorem torsionPairBasisIdeal_comap_eq_bot_iff_disjoint_cover :
       e.hom.isOpenEmbedding.injective
   have heval (i : Fin (n * n)) (y : T) :
       I.subschemeι (e.hom (b i y)) = graphOver G.hom (a i) (ha i) y := by
-    simpa only [Scheme.Hom.comp_apply] using
+    simpa only [Scheme.Hom.comp_apply] using!
       congrArg (fun q : T ⟶ pullback G.hom t => q y) (hfac i)
   constructor
   · intro h

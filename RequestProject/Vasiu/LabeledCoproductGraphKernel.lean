@@ -23,7 +23,7 @@ theorem labeledCoproductGraphKernel {C S T : Scheme.{u}}
     rintro _ ⟨x, rfl⟩ _ ⟨y, rfl⟩ hxy
     have hxy' : j ((Sigma.ι (fun _ : Fin n => T) i) x) =
         j ((Sigma.ι (fun _ : Fin n => T) k) y) := by
-      simpa only [← Scheme.Hom.comp_apply, hj] using hxy
+      simpa only [← Scheme.Hom.comp_apply, hj] using! hxy
     have he := j.isClosedEmbedding.injective hxy'
     exact hik (congrArg Sigma.fst
       ((sigmaι_eq_iff (fun _ : Fin n => T) i k x y).mp he))

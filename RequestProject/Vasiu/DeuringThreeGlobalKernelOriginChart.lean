@@ -37,8 +37,8 @@ theorem originKernelQuotient_isPullback :
   apply (IsPullback.of_hasPullback (originNeighborhoodMap a b)
     (yOriginSection (targetCurve a b))).of_iso' (originKernelPullbackIso a b)
     (Iso.refl _) (Iso.refl _) (Iso.refl _)
-  · simpa using originKernelPullbackIso_fst a b
-  · simpa using originKernelPullbackIso_over a b
+  · simpa using! originKernelPullbackIso_fst a b
+  · simpa using! originKernelPullbackIso_over a b
   · simp
   · simp
 

@@ -179,7 +179,7 @@ theorem free_of_regular_pair {x y : R} (hm : maximalIdeal R = Ideal.span {x, y})
   let ι := Module.Free.ChooseBasisIndex k (k ⊗[R] M)
   have hsurj := TensorProduct.mk_surjective R M k Ideal.Quotient.mk_surjective
   choose e he using fun i : ι => hsurj (bk i)
-  have he' : ∀ i, (1 : k) ⊗ₜ[R] e i = bk i := fun i => by simpa using he i
+  have he' : ∀ i, (1 : k) ⊗ₜ[R] e i = bk i := fun i => by simpa using! he i
   have hspan : Submodule.span R (Set.range e) = ⊤ :=
     IsLocalRing.span_eq_top_of_tmul_eq_basis e bk he'
   -- property modulo `𝔪`

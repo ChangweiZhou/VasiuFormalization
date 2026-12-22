@@ -40,6 +40,6 @@ theorem augmentationSquareZeroPoint_nsmul_readback :
       φ hsurj hker t ht k hk m (x : H)
     have hx : (kwAug LG H ι hιg hιe) (x : H) = 0 := x.property
     rw [kw_rglcktfm_kerAlg_one, hquot hsurj hker ht] at h
-    simpa only [kw_rglcktf_trivLift_apply, hx, map_zero, sub_zero] using h
+    simpa only [kw_rglcktf_trivLift_apply, hx, map_zero, sub_zero] using! h
 
 end GoodReductionJacobian.RelativeGroupLaw

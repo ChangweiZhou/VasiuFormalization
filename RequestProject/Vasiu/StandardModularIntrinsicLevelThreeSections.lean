@@ -25,7 +25,7 @@ private theorem universalProjectiveSection_opposite (i j : Fin 4 × Bool)
       projectiveAddition universalCurve = yOriginSection universalCurve := by
   simp only [IsChordSum] at hs
   apply affineAlgSection_add_opposite universalCurve
-  · simpa only [universalSectionAlg_X] using hs.1.symm
+  · simpa only [universalSectionAlg_X] using! hs.1.symm
   · simp only [universalSectionAlg_X, universalSectionAlg_Y]
     change secY j = -secY i - a1 * secX i - a3
     linear_combination hs.2
@@ -40,9 +40,9 @@ private theorem universalProjectiveSection_double (i k : Fin 4 × Bool)
   · simpa only [universalSectionAlg_X, universalSectionAlg_Y,
       slopeDen_eq (i := i) (j := i) rfl] using slopeDen_isUnit i i
   · simp only [universalSectionAlg_X, universalSectionAlg_Y]
-    simpa only [universalCurve, mul_zero, zero_mul, add_zero, two_mul, add_assoc] using hs.1
+    simpa only [universalCurve, mul_zero, zero_mul, add_zero, two_mul, add_assoc] using! hs.1
   · simp only [universalSectionAlg_X, universalSectionAlg_Y]
-    simpa only [universalCurve, mul_zero, zero_mul, add_zero, neg_mul] using hs.2
+    simpa only [universalCurve, mul_zero, zero_mul, add_zero, neg_mul] using! hs.2
 
 set_option maxHeartbeats 800000 in
 private theorem universalProjectiveSection_secant (i j k : Fin 4 × Bool)
@@ -68,13 +68,13 @@ theorem universalProjectiveSection_affine_add (i j : Fin 4 × Bool) :
   cases hk : addAffIdx i j with
   | inl u =>
     cases u
-    exact universalProjectiveSection_opposite i j (by simpa only [hk] using hs)
+    exact universalProjectiveSection_opposite i j (by simpa only [hk] using! hs)
   | inr k =>
     by_cases hij : i.1 = j.1
     · have he := addAffIdx_affine_same_first i j k hij hk
       subst j
-      exact universalProjectiveSection_double i k (by simpa only [hk] using hs)
-    · exact universalProjectiveSection_secant i j k hij (by simpa only [hk] using hs)
+      exact universalProjectiveSection_double i k (by simpa only [hk] using! hs)
+    · exact universalProjectiveSection_secant i j k hij (by simpa only [hk] using! hs)
 
 /-- The index addition is respected as an equality of actual scheme maps. -/
 theorem universalProjectiveSection_add (i j : SecIdx) :

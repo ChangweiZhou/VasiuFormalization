@@ -53,7 +53,7 @@ theorem partialLaurentHomogeneousAwayMap_weightZero (f : PartialLaurentHomogeneo
     (partialLaurentDenominator_homogeneous N J R) f
   apply partialLaurent_weightZero_of_cleared N J R _ n
   rw [partialLaurentHomogeneousAwayMap_mk_spec]
-  simpa only [smul_eq_mul,Nat.cast_mul] using
+  simpa only [smul_eq_mul,Nat.cast_mul] using!
     partialLaurentPolynomialMap_homogeneous N J R (n • J.card) p hp
 
 end VasiuICM

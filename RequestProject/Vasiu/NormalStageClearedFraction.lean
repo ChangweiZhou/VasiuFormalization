@@ -20,7 +20,7 @@ namespace VasiuICM
     rw [h, map_zero]
   have hbK : algebraMap A (FractionRing A) b ≠ 0 :=
     by
-    simpa only [map_zero] using (IsFractionRing.injective A (FractionRing A)).ne hbA
+    simpa only [map_zero] using! (IsFractionRing.injective A (FractionRing A)).ne hbA
   have hz : IsIntegral A
       (algebraMap A (FractionRing A) a / algebraMap A (FractionRing A) b) := by
     refine ⟨q, hq, ?_⟩
@@ -49,7 +49,7 @@ namespace VasiuICM
   refine ⟨f c, ?_⟩
   have hbK : algebraMap S (FractionRing S) (f b) ≠ 0 :=
     by
-    simpa only [map_zero] using (IsFractionRing.injective S (FractionRing S)).ne hb
+    simpa only [map_zero] using! (IsFractionRing.injective S (FractionRing S)).ne hb
   rw [hc, map_mul, mul_div_cancel_left₀ _ hbK]
 
 end VasiuICM

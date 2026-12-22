@@ -14,7 +14,7 @@ theorem isPullback_openChart_of_exact_preimage
     (hγ : γ ≫ j = C.ι ≫ g) (hpre : g ⁻¹ᵁ j.opensRange = C) :
     IsPullback γ C.ι j g := by
   apply IsOpenImmersion.isPullback γ C.ι j g hγ.symm
-  simpa only [Scheme.Opens.opensRange_ι] using hpre
+  simpa only [Scheme.Opens.opensRange_ι] using! hpre
 
 namespace AbelianSchemeCore
 variable {S : Scheme.{u}} (A : AbelianSchemeCore S)

@@ -118,9 +118,9 @@ theorem ringDiagram_from_actualModels
       x ⟶ y := InducedCategory.homMk (homOfLE h).op
   let D : RingDiagram A U (actualStageRing R j.right) B' := {
     stageRestriction := fun a => F0 (arrow a.1.1 a.1.2 a.2)
-    identity := fun x => by simpa only [arrow] using hid0 x
+    identity := fun x => by simpa only [arrow] using! hid0 x
     composition := fun x y z hyx hzy => by
-      simpa only [arrow] using (hcomp0 (arrow x y hyx) (arrow y z hzy)).symm
+      simpa only [arrow] using! (hcomp0 (arrow x y hyx) (arrow y z hzy)).symm
     stageOriginalCoefficientMap := fun z => CommRingCat.ofHom (coeff z)
     stageOriginalCoefficientMap_naturality := by
       intro a

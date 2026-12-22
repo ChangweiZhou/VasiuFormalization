@@ -76,7 +76,7 @@ theorem map_genericIdeal_eq :
     (Ideal.map
       (ambientGenericEquiv O π R₀ M₀ G).symm.toAlgEquiv.toAlgHom
       G.H0Prime.ideal.toIdeal) = G.H0Prime.ideal.toIdeal
-  simpa using Ideal.map_of_equiv
+  simpa using! Ideal.map_of_equiv
     (I := G.H0Prime.ideal.toIdeal)
     (ambientGenericEquiv O π R₀ M₀ G).symm.toAlgEquiv.toRingEquiv
 

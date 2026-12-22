@@ -12,7 +12,7 @@ theorem powerSeries_frobeniusRoot_expand (f : MvPowerSeries (Fin d) k) :
   rw [← map_frobenius_expand p (Nat.ne_of_gt hp), map_expand]
   congr 1
   ext n
-  simpa only [coeff_map] using frobenius_apply_frobeniusEquiv_symm k p (coeff n f)
+  simpa only [coeff_map] using! frobenius_apply_frobeniusEquiv_symm k p (coeff n f)
 
 def powerSeriesFrobeniusRecombine (v : (Fin d → Fin p) → MvPowerSeries (Fin d) k) :
     MvPowerSeries (Fin d) k := ∑ r, monomial (residueExponent d p r) 1 * (v r) ^ p
@@ -37,7 +37,7 @@ theorem powerSeriesFrobeniusRecombine_injective :
   ext n
   apply (injective_frobenius k p)
   have hn := congrArg (fun z => coeff n (z r)) h
-  simpa only [coeff_map] using hn
+  simpa only [coeff_map] using! hn
 
 include hp in
 theorem powerSeriesFrobenius_existsUnique (f : MvPowerSeries (Fin d) k) :

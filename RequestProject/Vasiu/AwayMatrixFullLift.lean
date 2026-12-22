@@ -22,7 +22,7 @@ private def awayFullIntegralFill (p : ℕ) (hp : p.Prime)
     exact False.elim (hv (intCast_mem (v.adicCompletionIntegers ℚ) b))
   · refine ⟨⟨v,he⟩,?_,rfl⟩
     change x ⟨v,he⟩ ∉ v.adicCompletionIntegers ℚ
-    simpa only [dif_neg he] using hv
+    simpa only [dif_neg he] using! hv
 
 private theorem awayFullIntegralFill_at_away (p : ℕ) (hp : p.Prime)
     (x : RationalAwayFromPAdeleRing p hp) (b : ℤ) (v : RationalAwayFromPPlaces p) :

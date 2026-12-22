@@ -11,13 +11,13 @@ variable {X Y S T : Scheme.{u}} (p : X ⟶ S) (q : Y ⟶ S) (f : T ⟶ S)
 def relativeFiberProductBaseChangeLeft :
     pullback (pullback.fst p q ≫ p) f ⟶ pullback p f :=
   pullback.lift (pullback.fst _ _ ≫ pullback.fst p q) (pullback.snd _ _)
-    (by simpa only [Category.assoc] using pullback.condition (f := pullback.fst p q ≫ p) (g := f))
+    (by simpa only [Category.assoc] using! pullback.condition (f := pullback.fst p q ≫ p) (g := f))
 
 def relativeFiberProductBaseChangeRight :
     pullback (pullback.fst p q ≫ p) f ⟶ pullback q f :=
   pullback.lift (pullback.fst _ _ ≫ pullback.snd p q) (pullback.snd _ _) (by
     rw [Category.assoc,← pullback.condition (f := p) (g := q),← Category.assoc]
-    simpa only [Category.assoc] using
+    simpa only [Category.assoc] using!
       (pullback.condition (f := pullback.fst p q ≫ p) (g := f)))
 
 def relativeFiberProductBaseChangeHom :

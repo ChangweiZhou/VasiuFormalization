@@ -22,7 +22,7 @@ theorem positiveDiagonalNativeTrace_affineEquation :
       (periodNativeScaledTraceX J d (fun k : Fin d => (k.val : ℂ)/(d : ℂ)))
       (periodNativeScaledTraceY J d (fun k : Fin d => (k.val : ℂ)/(d : ℂ))) := by
   rw [WeierstrassCurve.Affine.equation_iff]
-  simpa only [model, WeierstrassCurve.map, map_zero, zero_mul, add_zero] using
+  simpa only [model, WeierstrassCurve.map, map_zero, zero_mul, add_zero] using!
     positiveDiagonalNativeTrace_equation J d hd
 
 def positiveDiagonalNativeTraceGenericMap :

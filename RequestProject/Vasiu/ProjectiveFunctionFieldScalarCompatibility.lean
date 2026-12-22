@@ -22,7 +22,7 @@ theorem structuralSectionMap_generic (K : Type u) [Field K]
   rw [IsAffineOpen.fromSpec_top,Scheme.isoSpec_Spec_inv] at hs
   rw [hs,← Category.assoc]
   change hU.fromSpecStalk
-    (((genericPoint_spec X).mem_open_set_iff U.isOpen).mpr (by simpa using ‹Nonempty U›)) ≫ sX = _
+    (((genericPoint_spec X).mem_open_set_iff U.isOpen).mpr (by simpa using! ‹Nonempty U›)) ≫ sX = _
   rw [hU.fromSpecStalk_eq_fromSpecStalk]
 
 theorem zeroChartPolynomialFunctionField_comp_C (K : Type u) [Field K] :

@@ -21,7 +21,7 @@ theorem rootsUnityAlgebra_root_pow (R : Type uR) [CommRing R] (n : ℕ) :
     AdjoinRoot.root ((X : R[X]) ^ n - 1) ^ n = 1 := by
   have h := AdjoinRoot.aeval_algHom_eq_zero ((X : R[X]) ^ n - 1)
     (AlgHom.id R (rootsUnityAlgebra R n))
-  simpa [sub_eq_zero] using h
+  simpa [sub_eq_zero] using! h
 
 /-- Maps from the coordinate algebra are exactly roots of unity in the target algebra. -/
 def rootsUnityAlgebraHomEquiv (R : Type uR) [CommRing R]
@@ -29,9 +29,9 @@ def rootsUnityAlgebraHomEquiv (R : Type uR) [CommRing R]
     (rootsUnityAlgebra R n →ₐ[R] B) ≃ {x : B // x ^ n = 1} where
   toFun q := ⟨q (AdjoinRoot.root ((X : R[X]) ^ n - 1)), by
     have h := AdjoinRoot.aeval_algHom_eq_zero ((X : R[X]) ^ n - 1) q
-    simpa [sub_eq_zero] using h⟩
+    simpa [sub_eq_zero] using! h⟩
   invFun x := AdjoinRoot.liftAlgHom ((X : R[X]) ^ n - 1) (Algebra.ofId R B) x.val
-    (by simpa using (sub_eq_zero.mpr x.property))
+    (by simpa using! (sub_eq_zero.mpr x.property))
   left_inv q := AdjoinRoot.liftAlgHom_eq_algHom _ q
   right_inv x := by
     apply Subtype.ext
@@ -55,27 +55,27 @@ theorem rootsUnityStructure_finite_flat_lfp (R : Type uR) [CommRing R]
       IsFinite (rootsUnityStructure R n) ∧ Flat (rootsUnityStructure R n) ∧
       LocallyOfFinitePresentation (rootsUnityStructure R n) := by
   have hmonic : ((X : R[X]) ^ n - 1).Monic := by
-    simpa using (Polynomial.monic_X_pow_sub_C (1 : R) hn)
+    simpa using! (Polynomial.monic_X_pow_sub_C (1 : R) hn)
   letI : Module.Free R (rootsUnityAlgebra R n) := hmonic.free_adjoinRoot
   letI : Module.Finite R (rootsUnityAlgebra R n) := hmonic.finite_adjoinRoot
   have hfinite : IsFinite (rootsUnityStructure R n) := by
     change IsFinite (Spec.map (CommRingCat.ofHom (algebraMap R (rootsUnityAlgebra R n))))
     rw [IsFinite.SpecMap_iff]
     change (algebraMap R (rootsUnityAlgebra R n)).Finite
-    simpa only [RingHom.finite_algebraMap] using
+    simpa only [RingHom.finite_algebraMap] using!
       (inferInstance : Module.Finite R (rootsUnityAlgebra R n))
   have hflat : Flat (rootsUnityStructure R n) := by
     change Flat (Spec.map (CommRingCat.ofHom (algebraMap R (rootsUnityAlgebra R n))))
     rw [HasRingHomProperty.Spec_iff (P := @Flat)]
     change (algebraMap R (rootsUnityAlgebra R n)).Flat
-    simpa only [RingHom.flat_algebraMap_iff] using
+    simpa only [RingHom.flat_algebraMap_iff] using!
       (inferInstance : Module.Flat R (rootsUnityAlgebra R n))
   have hlfp : LocallyOfFinitePresentation (rootsUnityStructure R n) := by
     change LocallyOfFinitePresentation
       (Spec.map (CommRingCat.ofHom (algebraMap R (rootsUnityAlgebra R n))))
     rw [HasRingHomProperty.Spec_iff (P := @LocallyOfFinitePresentation)]
     change (algebraMap R (rootsUnityAlgebra R n)).FinitePresentation
-    simpa only [RingHom.finitePresentation_algebraMap] using
+    simpa only [RingHom.finitePresentation_algebraMap] using!
       (inferInstance : Algebra.FinitePresentation R (rootsUnityAlgebra R n))
   exact ⟨inferInstance, inferInstance, hfinite, hflat, hlfp⟩
 end VasiuICM

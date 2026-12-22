@@ -22,7 +22,7 @@ theorem wittFinTwoDividedFrobenius_span_range :
   intro a _
   have h1 : (1 : S) ∈ Submodule.span S (Set.range (wittFinTwoDividedFrobenius p k)) :=
     Submodule.subset_span ⟨principalIdealGenerator S E, wittFinTwoDividedFrobenius_generator p k⟩
-  simpa only [smul_eq_mul, mul_one] using
+  simpa only [smul_eq_mul, mul_one] using!
     (Submodule.span S (Set.range (wittFinTwoDividedFrobenius p k))).smul_mem a h1
 
 end VasiuICM

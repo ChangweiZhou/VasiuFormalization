@@ -245,7 +245,7 @@ theorem card_nTorsion_prime_pow [W.IsElliptic] {p : ℕ} (hp : p.Prime)
     (hn : (p : K) ≠ 0) (k : ℕ) :
     Nat.card (nTorsion W (K := K) (p ^ k)) = p ^ (2 * k) := by
   induction k with
-  | zero => simpa using card_nTorsion_one W (K := K)
+  | zero => simpa using! card_nTorsion_one W (K := K)
   | succ k ih =>
     have hpk : ((p ^ k : ℕ) : K) ≠ 0 := by push_cast; exact pow_ne_zero _ hn
     have hpfin : Finite (nTorsion W (K := K) p) := by
@@ -386,7 +386,7 @@ theorem card_nTorsion [IsAlgClosed K] [W.IsElliptic] (n : ℕ) (hn : (n : K) ≠
     simp at hn
   | one =>
     intro _
-    simpa using card_nTorsion_one W (K := K)
+    simpa using! card_nTorsion_one W (K := K)
   | coprime a b ha hb hab iha ihb =>
     intro hn
     have haK : (a : K) ≠ 0 := by

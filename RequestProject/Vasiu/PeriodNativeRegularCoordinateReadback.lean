@@ -43,7 +43,7 @@ local instance periodNativeRegularCoordinateModelElliptic (J : HodgeDomain) :
     (periodPair J).toPoint_of_notMem (periodPair_discriminantNeZero J) hz
   refine ⟨hz,?_⟩
   exact traceRegularOpenCoordinateMap_at_point (model J) j
-    (uniformizationAddHom J t) hr a hns (by simpa only [he] using hp)
+    (uniformizationAddHom J t) hr a hns (by simpa only [he] using! hp)
 
 end VasiuICM.StandardModularPeriodUniformization
 #print axioms VasiuICM.StandardModularPeriodUniformization.periodNativeRegularCoordinateReadback

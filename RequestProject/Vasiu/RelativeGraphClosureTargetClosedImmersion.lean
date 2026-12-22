@@ -26,7 +26,7 @@ theorem relativeGraphClosure_target_restriction_isClosedImmersion :
   have hclosed := closedImmersion_projection_of_graph_relation p (V.ι ≫ q)
     c hc γV hrel
   change IsClosedImmersion ((γ ≫ pullback.snd p q) ∣_ V)
-  simpa only [γV,productMapTargetRestriction,pullback.lift_snd] using hclosed
+  simpa only [γV,productMapTargetRestriction,pullback.lift_snd] using! hclosed
 
 end VasiuICM
 #print axioms VasiuICM.relativeGraphClosure_target_restriction_isClosedImmersion

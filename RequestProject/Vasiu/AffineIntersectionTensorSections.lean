@@ -20,12 +20,12 @@ theorem affineIntersection_restriction_isPushout {X : Scheme.{u}}
       (X.presheaf.map (homOfLE (show U.1 ⊓ V.1 ≤ U.1 from inf_le_left)).op)
       (X.presheaf.map (homOfLE (show U.1 ⊓ V.1 ≤ V.1 from inf_le_right)).op) := by
   let H : IsPullback (𝟙 X) (𝟙 X) (𝟙 X) (𝟙 X) := .of_id_fst
-  have hU : U.1 ≤ (𝟙 X) ⁻¹ᵁ W.1 := by simpa using hUW
-  have hV : V.1 ≤ (𝟙 X) ⁻¹ᵁ W.1 := by simpa using hVW
+  have hU : U.1 ≤ (𝟙 X) ⁻¹ᵁ W.1 := by simpa using! hUW
+  have hV : V.1 ≤ (𝟙 X) ⁻¹ᵁ W.1 := by simpa using! hVW
   have hUV : U.1 ⊓ V.1 = (𝟙 X) ⁻¹ᵁ U.1 ⊓ (𝟙 X) ⁻¹ᵁ V.1 := by simp
   have hi := isIso_pushoutSection_of_isAffineOpen H hV hU hUV W.2 V.2 U.2
   have hp := (isIso_pushoutSection_iff H hV hU hUV).mp hi
-  simpa [Scheme.Hom.appLE] using hp
+  simpa [Scheme.Hom.appLE] using! hp
 
 /-- An actual intersection section ring, not a supplied tensor comparison.
 The two readbacks make subsequent cyclic triple diagrams literal. -/

@@ -30,7 +30,7 @@ theorem exists_finite_projectiveParameter_of_smoothCurve
       ProjectiveLine.genericParameterMap K X.functionField t (IsLocalRing.closedPoint X.functionField) := by
     have h := congrArg (fun f : Spec X.functionField ⟶ ProjectiveLine.P1Proj K =>
       f (IsLocalRing.closedPoint X.functionField)) hg
-    simpa only [Scheme.Hom.comp_apply, Scheme.fromSpecStalk_closedPoint] using h
+    simpa only [Scheme.Hom.comp_apply, Scheme.fromSpecStalk_closedPoint] using! h
   rw [he]
   exact ProjectiveLine.not_isClosed_genericParameterMap_point K X.functionField t ht _
 

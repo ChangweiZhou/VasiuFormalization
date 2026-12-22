@@ -177,7 +177,7 @@ theorem solution
         (pullback.snd _ _) n hn₂
       have key := NeronModelInfra.genericFibreRestrict_injective_of_flat_of_isSeparated R K f (n ≫ t)
         (Subtype.ext (e₁.trans e₂.symm))
-      simpa only [chartRestrict_coe] using congrArg Subtype.val key
+      simpa only [chartRestrict_coe] using! congrArg Subtype.val key
     have hover : Scheme.Cover.glueMorphisms T.affineCover (fun i => (φ i).1) hcompat ≫ f = t := by
       apply Scheme.Cover.hom_ext T.affineCover
       intro i

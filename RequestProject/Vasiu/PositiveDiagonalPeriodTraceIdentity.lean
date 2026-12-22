@@ -55,7 +55,7 @@ theorem positiveDiagonalPeriodDiscrepancy_analyticAt (z : ℂ) :
   · have h0 : AnalyticAt ℂ (positiveDiagonalPeriodDiscrepancy J d hd) 0 :=
       positiveDiagonalPeriodTrace_discrepancy_analyticAt_zero J d hd
     have hp := positiveDiagonalPeriodDiscrepancy_periodic_of_target J d hd z hz
-    simpa only [zero_add, hp.sub_eq] using h0.comp_sub z
+    simpa only [zero_add, hp.sub_eq] using! h0.comp_sub z
   · exact positiveDiagonalPeriodDiscrepancy_analyticAt_off_kernel J d hd z hz
 
 theorem positiveDiagonalPeriodDiscrepancy_eq_zero (z : ℂ) :

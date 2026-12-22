@@ -43,7 +43,7 @@ theorem actualModularStageCompletion_exists_parameter_generators
   have hmap := congrArg (Ideal.map (algebraMap L C)) hmax
   have hj : (maximalIdeal L).map (algebraMap L C) =
       Ideal.span {(p : C), algebraMap L C yl} := by
-    simpa only [Ideal.map_span, Set.image_pair, map_natCast] using hmap
+    simpa only [Ideal.map_span, Set.image_pair, map_natCast] using! hmap
   have hcmax : maximalIdeal C = Ideal.span {(p : C), algebraMap L C yl} :=
     (actualModularStageCompletion_maximalIdeal_readback p hp h5 i Q).trans hj
   refine ⟨hmax, hcmax, ?_⟩

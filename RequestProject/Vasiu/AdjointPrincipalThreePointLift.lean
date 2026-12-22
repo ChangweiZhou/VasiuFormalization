@@ -33,7 +33,7 @@ theorem principalAdjointPoint_lift_away_congruence
     (rationalFiniteAdeleAwayRestriction p hp
       ((affineGroupPointsMulEquiv (Fin 3) ℚ (Hom.pointsMap adjointImageInclusion y)) i j) -
         if i = j then 1 else 0) at h
-  split_ifs at h ⊢ <;> simpa only [map_one, map_zero] using h
+  split_ifs at h ⊢ <;> simpa only [map_one, map_zero] using! h
 
 /-- Every point of the literal production adjoint principal-three subgroup
 has a lift in the literal production cover subgroup, with exact quotient

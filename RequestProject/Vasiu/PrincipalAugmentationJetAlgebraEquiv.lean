@@ -31,7 +31,7 @@ theorem exists_principalAugmentationJetAlgebraEquiv
     intro p hp
     obtain rfl := Set.mem_singleton_iff.mp hp
     change Polynomial.aeval t ((Polynomial.X : Polynomial K) ^ N) ∈ J ^ N
-    simpa only [map_pow,Polynomial.aeval_X] using Ideal.pow_mem_pow htJ N
+    simpa only [map_pow,Polynomial.aeval_X] using! Ideal.pow_mem_pow htJ N
   let F : (Polynomial K ⧸ Ideal.span {(Polynomial.X : Polynomial K) ^ N}) →ₐ[K]
       (C ⧸ J ^ N) := Ideal.quotientMapₐ (J ^ N) (Polynomial.aeval t) hmap
   let e := principalAugmentationJetCoefficientsEquiv σ ht hI N
@@ -54,7 +54,7 @@ theorem exists_principalAugmentationJetAlgebraEquiv
       Module.finrank K (C ⧸ J ^ N) := by
     rw [finrank_quotient_span_eq_natDegree,Polynomial.natDegree_X_pow]
     have he := e.finrank_eq
-    simpa using he.symm
+    simpa using! he.symm
   have hinj : Function.Injective F :=
     (LinearMap.injective_iff_surjective_of_finrank_eq_finrank hdim
       (f := F.toLinearMap)).mpr hsurj

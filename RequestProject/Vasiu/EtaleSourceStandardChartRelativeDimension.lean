@@ -31,7 +31,7 @@ theorem etaleSource_standardChart_relativeDimension
     rw [Category.assoc, IsAffineOpen.SpecMap_appLE_fromSpec p hU hV e,
       ← Category.assoc, ← pullback.condition, Category.assoc]
   have hsrc : SmoothOfRelativeDimension d (pullback.fst q j ≫ (q ≫ p)) := by
-    simpa only [Nat.zero_add] using
+    simpa only [Nat.zero_add] using!
       (inferInstance : SmoothOfRelativeDimension (0 + d) (pullback.fst q j ≫ (q ≫ p)))
   letI : SmoothOfRelativeDimension d (qs ≫ ps) :=
     MorphismProperty.of_postcomp (@SmoothOfRelativeDimension d) (W' := @IsOpenImmersion)

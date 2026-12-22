@@ -154,7 +154,7 @@ lemma fst_coordOf {v : dPt R ⟶ (vecGroup R n).overObj} (hv : IsTangentVector v
     TrivSqZeroExt.fst (coordOf v i) = 0 := by
   have h : Spec.map (dFst R) ≫ v.left = 𝟙 (Spec R) ≫ VectorGroup.zero n (Spec R) := by
     have := congrArg CommaMorphism.left hv
-    simpa [one_left] using this
+    simpa [one_left] using! this
   have h2 := congrArg
     (fun f : Spec R ⟶ 𝔸(n; Spec R) => (Scheme.ΓSpecIso R).hom (f.appTop (coord (Spec R) i))) h
   simp only [Category.id_comp, appTop_comp_apply, gammaSpec_hom_appTop] at h2
@@ -262,7 +262,7 @@ theorem eq_tvOver {v : dPt R ⟶ (vecGroup R n).overObj} (hv : IsTangentVector v
     refine Eq.trans (gammaSpec_inv_hom (dnum R) _).symm (congrArg _ ?_)
     show coordOf v i = TrivSqZeroExt.inr (TrivSqZeroExt.snd (coordOf v i))
     ext
-    · simpa using fst_coordOf hv i
+    · simpa using! fst_coordOf hv i
     · simp
 
 /-! ## 4. The coordinates are additive and `R`-linear -/

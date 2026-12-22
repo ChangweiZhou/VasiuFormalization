@@ -91,7 +91,7 @@ theorem simple_cubic_roots_eq_of_discriminant_eq_zero
     linear_combination hq
   have hlin : 2 * s + r = 0 := by
     rcases mul_eq_zero.mp (show (2 * s + r) * (2 * s + r) = 0 by
-      simpa [pow_two] using hsq) with h | h
+      simpa [pow_two] using! hsq) with h | h
     · exact h
     · exact h
   have hsval : s = -r / 2 := by
@@ -124,11 +124,11 @@ theorem analyticOrder_sub_finite {L : PeriodPair} {z₀ r : ℂ}
       self_mem_nhdsWithin] with z hz hzne
     apply hzeroOn
     intro hzL
-    exact hz ⟨hzL, by simpa using hzne⟩
+    exact hz ⟨hzL, by simpa using! hzne⟩
   have horder : meromorphicOrderAt (fun z ↦ ℘[L] z - r) 0 = -2 := by
     by_cases hr : r = 0
     · subst r
-      simpa using L.order_weierstrassP 0 (zero_mem L.lattice)
+      simpa using! L.order_weierstrassP 0 (zero_mem L.lattice)
     · have hc : meromorphicOrderAt (fun _ : ℂ ↦ -r) 0 = 0 := by
         rw [meromorphicOrderAt_const]
         simp [hr]
@@ -147,7 +147,7 @@ theorem analyticOrder_sub_finite {L : PeriodPair} {z₀ r : ℂ}
       rw [hfun]
       exact hadd
   rw [horder] at htop₀
-  simpa using htop₀
+  simpa using! htop₀
 
 /-- A value of the represented `℘`-function away from its lattice cannot be a
 repeated root of its cubic equation.  This is the local analytic
@@ -161,15 +161,15 @@ theorem weierstrassP_value_not_repeated_root {L : PeriodPair} {z₀ r : ℂ}
   have hf : AnalyticAt ℂ f z₀ := L.analyticOnNhd_weierstrassP z₀ hz₀
   have hF : AnalyticAt ℂ (fun z ↦ f z - r) z₀ := hf.sub analyticAt_const
   have hm_top : analyticOrderAt (fun z ↦ f z - r) z₀ ≠ ⊤ := by
-    simpa [f] using (analyticOrder_sub_finite (L := L) hz₀)
+    simpa [f] using! (analyticOrder_sub_finite (L := L) hz₀)
   have hderiv_order : analyticOrderAt (deriv f) z₀ + 1 =
       analyticOrderAt (fun z ↦ f z - r) z₀ := by
     rw [← hvalue]
-    simpa [sub_eq_add_neg] using hf.analyticOrderAt_deriv_add_one
+    simpa [sub_eq_add_neg] using! hf.analyticOrderAt_deriv_add_one
   have hderiv_top : analyticOrderAt (deriv f) z₀ ≠ ⊤ := by
     intro hd
     rw [hd] at hderiv_order
-    exact hm_top (by simpa using hderiv_order.symm)
+    exact hm_top (by simpa using! hderiv_order.symm)
   have hg₂ : L.g₂ = 12 * r ^ 2 := by
     linear_combination -hderivroot
   have hg₃ : L.g₃ = -8 * r ^ 3 := by
@@ -188,11 +188,11 @@ theorem weierstrassP_value_not_repeated_root {L : PeriodPair} {z₀ r : ℂ}
         change (deriv ℘[L] z) ^ 2 = PeriodPair.derivWeierstrassP L z ^ 2
         rw [L.deriv_weierstrassP]
       _ = 4 * f z ^ 3 - L.g₂ * f z - L.g₃ := by
-        simpa [f] using L.derivWeierstrassP_sq z hz
+        simpa [f] using! L.derivWeierstrassP_sq z hz
       _ = 4 * (f z - r) ^ 2 * (f z + 2 * r) := congrFun hfactor z
   have hleft : analyticOrderAt (fun z ↦ (deriv f z) ^ 2) z₀ =
       2 • analyticOrderAt (deriv f) z₀ := by
-    simpa [Pi.pow_apply] using analyticOrderAt_pow hf.deriv 2
+    simpa [Pi.pow_apply] using! analyticOrderAt_pow hf.deriv 2
   have hr_cases : r = 0 ∨ r ≠ 0 := eq_or_ne r 0
   rcases hr_cases with rfl | hr
   · have hright0 : analyticOrderAt (fun z ↦ 4 * f z ^ 3) z₀ =
@@ -221,15 +221,15 @@ theorem weierstrassP_value_not_repeated_root {L : PeriodPair} {z₀ r : ℂ}
     have heq_order := analyticOrderAt_congr heq
     rw [hleft, hright] at heq_order
     have hderiv_order0 : analyticOrderAt (deriv f) z₀ + 1 = analyticOrderAt f z₀ := by
-      simpa only [sub_zero] using hderiv_order
+      simpa only [sub_zero] using! hderiv_order
     have hm_top0 : analyticOrderAt f z₀ ≠ ⊤ := by
-      simpa only [sub_zero] using hm_top
+      simpa only [sub_zero] using! hm_top
     obtain ⟨m, hm⟩ := ENat.ne_top_iff_exists.mp hm_top0
     obtain ⟨d, hd⟩ := ENat.ne_top_iff_exists.mp hderiv_top
     rw [← hm, ← hd] at hderiv_order0 heq_order
     have hderiv_nat : d + 1 = m := by exact_mod_cast hderiv_order0
     have heq_order' : ((2 • d : ℕ) : ℕ∞) = ((3 • m : ℕ) : ℕ∞) := by
-      simpa only [Nat.cast_smul_eq_nsmul] using heq_order
+      simpa only [Nat.cast_smul_eq_nsmul] using! heq_order
     have heq_nat : (2 • d : ℕ) = (3 • m : ℕ) := by
       exact_mod_cast heq_order'
     change 2 * d = 3 * m at heq_nat
@@ -238,7 +238,7 @@ theorem weierstrassP_value_not_repeated_root {L : PeriodPair} {z₀ r : ℂ}
       hf.add analyticAt_const
     have hplus_zero : analyticOrderAt (fun z ↦ f z + 2 * r) z₀ = 0 := by
       apply hplus.analyticOrderAt_eq_zero.mpr
-      have hvalue_f : f z₀ = r := by simpa [f] using hvalue
+      have hvalue_f : f z₀ = r := by simpa [f] using! hvalue
       rw [hvalue_f]
       intro h
       apply hr
@@ -252,17 +252,17 @@ theorem weierstrassP_value_not_repeated_root {L : PeriodPair} {z₀ r : ℂ}
         hconst.analyticOrderAt_eq_zero.mpr (by norm_num)
       have hinner : analyticOrderAt (fun z ↦ (f z - r) ^ 2) z₀ =
           2 • analyticOrderAt (fun z ↦ f z - r) z₀ := by
-        simpa only [Pi.pow_apply] using analyticOrderAt_pow hF 2
+        simpa only [Pi.pow_apply] using! analyticOrderAt_pow hF 2
       have hinnerMul : analyticOrderAt (fun z ↦ 4 * (f z - r) ^ 2) z₀ =
           analyticOrderAt (fun _ : ℂ ↦ (4 : ℂ)) z₀ +
             analyticOrderAt (fun z ↦ (f z - r) ^ 2) z₀ := by
-        simpa only [Pi.mul_apply, Pi.pow_apply] using
+        simpa only [Pi.mul_apply, Pi.pow_apply] using!
           analyticOrderAt_mul hconst (hF.pow 2)
       have houter : analyticOrderAt
           (fun z ↦ 4 * (f z - r) ^ 2 * (f z + 2 * r)) z₀ =
           analyticOrderAt (fun z ↦ 4 * (f z - r) ^ 2) z₀ +
             analyticOrderAt (fun z ↦ f z + 2 * r) z₀ := by
-        simpa only [Pi.mul_apply, Pi.pow_apply] using
+        simpa only [Pi.mul_apply, Pi.pow_apply] using!
           analyticOrderAt_mul (hconst.mul (hF.pow 2)) hplus
       calc
         analyticOrderAt (fun z ↦ 4 * (f z - r) ^ 2 * (f z + 2 * r)) z₀ =
@@ -280,7 +280,7 @@ theorem weierstrassP_value_not_repeated_root {L : PeriodPair} {z₀ r : ℂ}
     rw [← hm, ← hd] at hderiv_order heq_order
     have hderiv_nat : d + 1 = m := by exact_mod_cast hderiv_order
     have heq_order' : ((2 • d : ℕ) : ℕ∞) = ((2 • m : ℕ) : ℕ∞) := by
-      simpa only [Nat.cast_smul_eq_nsmul] using heq_order
+      simpa only [Nat.cast_smul_eq_nsmul] using! heq_order
     have heq_nat : (2 • d : ℕ) = (2 • m : ℕ) := by
       exact_mod_cast heq_order'
     change 2 * d = 2 * m at heq_nat
@@ -319,21 +319,21 @@ theorem weierstrassP_halfPeriod_cubic_root_of {L : PeriodPair} {h : ℂ}
     exact (mul_eq_zero.mp htwo).resolve_left (by norm_num)
   have hsq := L.derivWeierstrassP_sq h hnot
   rw [hderiv] at hsq
-  simpa using hsq.symm
+  simpa using! hsq.symm
 
 theorem weierstrassP_first_halfPeriod_cubic_root (L : PeriodPair) :
     4 * (PeriodPair.weierstrassP L (L.ω₁ / 2)) ^ 3 -
       L.g₂ * PeriodPair.weierstrassP L (L.ω₁ / 2) - L.g₃ = 0 := by
   apply weierstrassP_halfPeriod_cubic_root_of
-  · simpa [show (L.ω₁ / 2) + (L.ω₁ / 2) = L.ω₁ by ring] using L.ω₁_mem_lattice
-  · simpa [inv_mul_eq_div] using L.ω₁_div_two_notMem_lattice
+  · simpa [show (L.ω₁ / 2) + (L.ω₁ / 2) = L.ω₁ by ring] using! L.ω₁_mem_lattice
+  · simpa [inv_mul_eq_div] using! L.ω₁_div_two_notMem_lattice
 
 theorem weierstrassP_second_halfPeriod_cubic_root (L : PeriodPair) :
     4 * (PeriodPair.weierstrassP L (L.ω₂ / 2)) ^ 3 -
       L.g₂ * PeriodPair.weierstrassP L (L.ω₂ / 2) - L.g₃ = 0 := by
   apply weierstrassP_halfPeriod_cubic_root_of
-  · simpa [show (L.ω₂ / 2) + (L.ω₂ / 2) = L.ω₂ by ring] using L.ω₂_mem_lattice
-  · simpa [inv_mul_eq_div] using L.ω₂_div_two_notMem_lattice
+  · simpa [show (L.ω₂ / 2) + (L.ω₂ / 2) = L.ω₂ by ring] using! L.ω₂_mem_lattice
+  · simpa [inv_mul_eq_div] using! L.ω₂_div_two_notMem_lattice
 
 theorem weierstrassP_third_halfPeriod_cubic_root (L : PeriodPair) :
     4 * (PeriodPair.weierstrassP L ((L.ω₁ + L.ω₂) / 2)) ^ 3 -
@@ -357,7 +357,7 @@ theorem weierstrassP_halfPeriod_cubic_root_simple (L : PeriodPair) :
   intro hderivroot
   let h : ℂ := L.ω₁ / 2
   have hh : h + h ∈ L.lattice := by
-    simpa [h] using L.ω₁_mem_lattice
+    simpa [h] using! L.ω₁_mem_lattice
   have hderiv : PeriodPair.derivWeierstrassP L h = 0 := by
     have hperiod := L.derivWeierstrassP_add_coe (-h) ⟨h + h, hh⟩
     have hodd := L.derivWeierstrassP_neg h
@@ -383,15 +383,15 @@ theorem weierstrassP_halfPeriod_cubic_root_simple (L : PeriodPair) :
         _ = 0 := hsum
     exact (mul_eq_zero.mp htwo).resolve_left (by norm_num)
   have hnot : h ∉ L.lattice := by
-    simpa [h] using L.ω₁_div_two_notMem_lattice
+    simpa [h] using! L.ω₁_div_two_notMem_lattice
   have hroot : 4 * (PeriodPair.weierstrassP L h) ^ 3 -
       L.g₂ * PeriodPair.weierstrassP L h - L.g₃ = 0 := by
     have hsq := L.derivWeierstrassP_sq h hnot
     rw [hderiv] at hsq
-    simpa using hsq.symm
+    simpa using! hsq.symm
   apply weierstrassP_value_not_repeated_root (L := L) (z₀ := h)
     (r := PeriodPair.weierstrassP L h) hnot rfl hroot
-  simpa [h] using hderivroot
+  simpa [h] using! hderivroot
 
 /-! The preceding statement used the first period only to name one concrete
 half-period. The actual local analytic argument works at every point whose
@@ -429,14 +429,14 @@ theorem weierstrassP_halfPeriod_cubic_root_simple_of {L : PeriodPair} {h : ℂ}
       L.g₂ * PeriodPair.weierstrassP L h - L.g₃ = 0 := by
     have hsq := L.derivWeierstrassP_sq h hnot
     rw [hderiv] at hsq
-    simpa using hsq.symm
+    simpa using! hsq.symm
   exact weierstrassP_value_not_repeated_root hnot rfl hroot hderivroot
 
 theorem weierstrassP_second_halfPeriod_cubic_root_simple (L : PeriodPair) :
     12 * (PeriodPair.weierstrassP L (L.ω₂ / 2)) ^ 2 - L.g₂ ≠ 0 := by
   apply weierstrassP_halfPeriod_cubic_root_simple_of
-  · simpa [show (L.ω₂ / 2) + (L.ω₂ / 2) = L.ω₂ by ring] using L.ω₂_mem_lattice
-  · simpa [inv_mul_eq_div] using L.ω₂_div_two_notMem_lattice
+  · simpa [show (L.ω₂ / 2) + (L.ω₂ / 2) = L.ω₂ by ring] using! L.ω₂_mem_lattice
+  · simpa [inv_mul_eq_div] using! L.ω₂_div_two_notMem_lattice
 
 theorem weierstrassP_third_halfPeriod_cubic_root_simple (L : PeriodPair) :
     12 * (PeriodPair.weierstrassP L ((L.ω₁ + L.ω₂) / 2)) ^ 2 - L.g₂ ≠ 0 := by

@@ -69,7 +69,7 @@ theorem identityDivisor_orderThree_dualFrame_coordinates
   have h0 : (A.identityDivisorModule 3).presheaf.map (homOfLE le_top).op
       (A.identityDivisorOrderThreeSections x y 0) =
       Hom.app (A.unitToIdentityDivisor 3) U.1 (1 : Γ(A.carrier,U.1)) := by
-    simpa only [identityDivisorOrderThreeSections,if_pos rfl] using
+    simpa only [identityDivisorOrderThreeSections,if_pos rfl] using!
       A.identityDivisor_unit_global_restrict 3 U.1
   have h1 : (A.identityDivisorModule 3).presheaf.map (homOfLE le_top).op
       (A.identityDivisorOrderThreeSections x y 1) =

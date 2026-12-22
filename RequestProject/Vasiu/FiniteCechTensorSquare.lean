@@ -77,7 +77,7 @@ theorem exists_finite_framed_tensor_square
     apply tensorChart_sections_restriction_compatible p g f q M
       inf_le_left inf_le_left le_rfl le_rfl (E ij.1) (E' ij)
     · intro d s
-      simpa only [Oi, homOfLE_refl, op_id, ((Scheme.Modules.pullback f).obj M).presheaf.map_id, ConcreteCategory.id_apply] using hE ij.1 d s
+      simpa only [Oi, homOfLE_refl, op_id, ((Scheme.Modules.pullback f).obj M).presheaf.map_id, ConcreteCategory.id_apply] using! hE ij.1 d s
     · intro d s
       change E' ij (d ⊗ₜ[R] s) =
         (q.appLE ⊤ (f ⁻¹ᵁ (Ui ij.1 ⊓ Ui ij.2)) (by simp)).hom d •
@@ -93,7 +93,7 @@ theorem exists_finite_framed_tensor_square
     apply tensorChart_sections_restriction_compatible p g f q M
       inf_le_right inf_le_right le_rfl le_rfl (E ij.2) (E' ij)
     · intro d s
-      simpa only [Oi, homOfLE_refl, op_id, ((Scheme.Modules.pullback f).obj M).presheaf.map_id, ConcreteCategory.id_apply] using hE ij.2 d s
+      simpa only [Oi, homOfLE_refl, op_id, ((Scheme.Modules.pullback f).obj M).presheaf.map_id, ConcreteCategory.id_apply] using! hE ij.2 d s
     · intro d s
       change E' ij (d ⊗ₜ[R] s) =
         (q.appLE ⊤ (f ⁻¹ᵁ (Ui ij.1 ⊓ Ui ij.2)) (by simp)).hom d •

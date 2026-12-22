@@ -15,6 +15,6 @@ theorem actualModularPolynomial_exists_prime_generators
   obtain ⟨f, hf⟩ := dvrPolynomial_exists_two_generators_prescribed
     (basePrime p hp).localRing (p : (basePrime p hp).localRing)
     (modularBasePrime_maximalIdeal p hp) q hmq
-  exact ⟨f, by simpa only [map_natCast] using hf⟩
+  exact ⟨f, by simpa only [map_natCast] using! hf⟩
 end VasiuICM.StandardModularIntegralComponentBase
 #print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularPolynomial_exists_prime_generators

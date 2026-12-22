@@ -110,7 +110,7 @@ theorem finiteLevelQuotient_proj_not_isIso_of_action_ne_one
   have h2 : (rho gamma).toHom ≫ D.proj = (𝟙 M) ≫ D.proj := by
     rw [hinv, Category.id_comp]
   have h3 := (cancel_mono D.proj).1 h2
-  simpa using h3
+  simpa using! h3
 
 end FiniteLevelQuotientNontriviality
 

@@ -142,7 +142,7 @@ theorem le_idealSpan_sup_of_cotSpan_sup_cotImage_eq_top [IsNoetherianRing A] {ι
     rw [Ideal.toCotangent_eq_zero] at hdiff
     have hsq : ((⟨m, hm⟩ - y - mk : ↥(maximalIdeal A)) : A) ∈ maximalIdeal A • maximalIdeal A := by
       rw [Submodule.coe_sub, Submodule.coe_sub] at hdiff ⊢
-      simpa [sq, Ideal.smul_eq_mul] using hdiff
+      simpa [sq, Ideal.smul_eq_mul] using! hdiff
     have : m = ((y : A) + (mk : A)) + ((⟨m, hm⟩ - y - mk : ↥(maximalIdeal A)) : A) := by
       simp only [Submodule.coe_sub]; ring
     rw [this]
@@ -160,7 +160,7 @@ variable {R : Type*} [CommRing R]
 theorem spanFinrank_span_finset_le {M : Type*} [AddCommGroup M] [Module R M] (s : Finset M) :
     (Submodule.span R (s : Set M)).spanFinrank ≤ s.card := by
   have h : (Submodule.span R (s : Set M)).spanRank ≤ s.card := by
-    simpa using Submodule.spanRank_span_le_card (R := R) (s : Set M)
+    simpa using! Submodule.spanRank_span_le_card (R := R) (s : Set M)
   have h__af := Cardinal.toNat_le_toNat h (Cardinal.natCast_lt_aleph0 (n := s.card))
   simp at h__af
   exact h__af

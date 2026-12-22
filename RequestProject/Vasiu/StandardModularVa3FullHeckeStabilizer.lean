@@ -143,8 +143,8 @@ theorem fullTargetAction_ne_one (chi : FullAmbientGroup →* Multiplicative (ZMo
   have hz : ∀ z : ZMod 2, z = 0 ∨ z = 1 := by decide
   have hchi : chi g = Multiplicative.ofAdd (1 : ZMod 2) := by
     rcases hz (Multiplicative.toAdd (chi g)) with h | h
-    · exact absurd (Multiplicative.toAdd.injective (by simpa using h)) hg
-    · exact Multiplicative.toAdd.injective (by simpa using h)
+    · exact absurd (Multiplicative.toAdd.injective (by simpa using! h)) hg
+    · exact Multiplicative.toAdd.injective (by simpa using! h)
   rw [fullTargetAction_eq_deck, hchi]
   exact deckTargetAction_generator_ne_one p hp hp5
 
@@ -313,7 +313,7 @@ def va3TargetComponentStabilizerDataHFull
         rw [hrange C']
         rw [map_one]
         rw [M.targetComponent_inclusion]
-        simpa using
+        simpa using!
           hrange (StandardModularLevelThreeGenericComponent.wholeSchemeComponent
             M.transferData.targetGenericShimuraVariety.carrier (Classical.arbitrary _))
       component_cover := by

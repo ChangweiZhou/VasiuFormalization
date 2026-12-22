@@ -41,7 +41,7 @@ variable {S : Scheme.{u}} (A : AbelianSchemeCore S)
 theorem identityIdealPower_le_one (n : ℕ) : A.one.ker ^ (n+1) ≤ A.one.ker ^ (1 : ℕ) := by
   intro U
   change (A.one.ker.ideal U) ^ (n+1) ≤ (A.one.ker.ideal U) ^ (1 : ℕ)
-  simpa only [pow_one] using (Ideal.pow_le_self (I := A.one.ker.ideal U) (Nat.succ_ne_zero n))
+  simpa only [pow_one] using! (Ideal.pow_le_self (I := A.one.ker.ideal U) (Nat.succ_ne_zero n))
 
 /-- Original I^(n+1)→I^1, retaining the exact original sheaf objects whose
 actual duals define L_(n+1) and L_1. Dual precomposition is the next step. -/

@@ -34,7 +34,7 @@ theorem exists_affine_local_factorization_through_identity
   calc
     pullback.fst A.hom U.1.ι ≫ f = a ≫ V.1.ι := ha.symm
     _ = B.hom ≫ B.one ≫ (a ≫ V.1.ι) := by
-      simpa only [Category.assoc] using congrArg (fun b => b ≫ V.1.ι) hfac
+      simpa only [Category.assoc] using! congrArg (fun b => b ≫ V.1.ι) hfac
     _ = B.hom ≫ B.one ≫ pullback.fst A.hom U.1.ι ≫ f := by rw [ha]
     _ = pullback.snd A.hom U.1.ι ≫ U.1.ι ≫ A.one ≫ f := by
       rw [← Category.assoc B.one (pullback.fst A.hom U.1.ι) f,

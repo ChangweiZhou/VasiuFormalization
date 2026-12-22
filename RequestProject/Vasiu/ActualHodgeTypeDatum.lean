@@ -104,9 +104,9 @@ theorem standard_isPolarizedWeightMinusOne :
     standardSymplecticOn_isPerfectAlternating ℚ, ?_, ?_, ?_⟩
   · rw [standardSymplectic_realScalarExtension]
     exact standardSymplecticOn_isPerfectAlternating ℝ
-  · simpa [standardSymplectic_realScalarExtension] using
+  · simpa [standardSymplectic_realScalarExtension] using!
       standardSymplectic_hodge_invariant
-  · simpa [standardSymplectic_realScalarExtension] using
+  · simpa [standardSymplectic_realScalarExtension] using!
       standardSymplectic_hodge_positive
 
 noncomputable def hodgeTypeDatum : ActualShimura.HodgeTypeDatum where

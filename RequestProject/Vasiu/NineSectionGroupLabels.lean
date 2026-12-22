@@ -47,8 +47,8 @@ theorem nineSectionGroupLabels {M : Type*} [CommGroup M]
     (hminus : s (.inr (3,false)) = P*Q⁻¹)
     (hneg : ∀ k, s (.inr (k,true)) = (s (.inr (k,false)))⁻¹)
     (i : Fin 9) : s (nineSectionIndex i) = P^(i.val/3) * Q^(i.val%3) := by
-  have hp2 : P^2=P⁻¹ := (eq_inv_iff_mul_eq_one).2 (by simpa [pow_succ] using hP)
-  have hq2 : Q^2=Q⁻¹ := (eq_inv_iff_mul_eq_one).2 (by simpa [pow_succ] using hQ)
+  have hp2 : P^2=P⁻¹ := (eq_inv_iff_mul_eq_one).2 (by simpa [pow_succ] using! hP)
+  have hq2 : Q^2=Q⁻¹ := (eq_inv_iff_mul_eq_one).2 (by simpa [pow_succ] using! hQ)
   fin_cases i <;>
     simp [nineSectionIndex, h0, hp, hq, hplus, hminus, hneg,
       hp2, hq2, mul_comm]

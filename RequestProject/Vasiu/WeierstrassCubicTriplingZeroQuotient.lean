@@ -24,7 +24,7 @@ private theorem dehomCubic_algebraMap (a : A) :
   rw [← quotientMap_C a1 a3 a, dehomCubic_quotientMap]
   simp only [dehomogenize, MvPolynomial.eval₂Hom_C, RingHom.comp_apply]
   have h := (Ideal.Quotient.mkₐ A (affineIdeal (curve a1 a3))).commutes a
-  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using h
+  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using! h
 
 private theorem affine_cubic_coordinates :
     affineY (curve a1 a3) ^ 2 +
@@ -47,7 +47,7 @@ theorem affineTriplingPsi_Omega_isCoprime
     (hΔ : IsUnit (a3 ^ 3 * (a1 ^ 3 - 27 * a3))) :
     IsCoprime (affineTriplingPsi a1 a3) (affineTriplingOmega a1 a3) := by
   apply tripling_psi3_y_isCoprime_of_relation
-  · simpa only [map_mul, map_pow, map_sub, map_ofNat] using
+  · simpa only [map_mul, map_pow, map_sub, map_ofNat] using!
       hΔ.map (algebraMap A (AffineCoordinateRing (curve a1 a3)))
   · exact affine_cubic_relation _ _ _ _ (affine_cubic_coordinates a1 a3)
 

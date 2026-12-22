@@ -21,7 +21,7 @@ theorem sectionOneLift_isPullback :
     have hc := congrArg (fun k => k ≫ p) s.condition
     calc
       _ = s.fst ≫ pullback.snd p p ≫ p := by rw [pullback.condition]
-      _ = s.snd := by simpa only [Category.assoc,he,Category.comp_id] using hc
+      _ = s.snd := by simpa only [Category.assoc,he,Category.comp_id] using! hc
   refine ⟨⟨hsnd⟩,⟨PullbackCone.IsLimit.mk _
     (fun s => s.fst ≫ pullback.fst p p) ?_ ?_ ?_⟩⟩
   · intro s
@@ -29,17 +29,17 @@ theorem sectionOneLift_isPullback :
     · simp only [Category.assoc,hfst,Category.comp_id]
     · simp only [Category.assoc,hsnd]
       calc
-        _ = s.snd ≫ e := by simpa only [Category.assoc] using congrArg (fun k => k ≫ e) (hcone s)
+        _ = s.snd ≫ e := by simpa only [Category.assoc] using! congrArg (fun k => k ≫ e) (hcone s)
         _ = s.fst ≫ pullback.snd p p := s.condition.symm
   · intro s
-    simpa only [Category.assoc] using hcone s
+    simpa only [Category.assoc] using! hcone s
   · intro s m h₁ h₂
     have hh := congrArg (fun k => k ≫ pullback.fst p p) h₁
-    simpa only [Category.assoc,hfst,Category.comp_id] using hh
+    simpa only [Category.assoc,hfst,Category.comp_id] using! hh
 
 theorem sectionOneLift_range :
     Set.range (sectionOneLift p e he) = (pullback.snd p p) ⁻¹' Set.range e := by
-  simpa only [Set.preimage_univ,Set.image_univ] using
+  simpa only [Set.preimage_univ,Set.image_univ] using!
     (Scheme.image_preimage_eq_of_isPullback (sectionOneLift_isPullback p e he).flip Set.univ)
 
 end VasiuICM

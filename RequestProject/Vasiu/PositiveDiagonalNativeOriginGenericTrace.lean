@@ -49,7 +49,7 @@ include hd in
     (d : (projectiveScheme (model J)).functionField) ≠ 0 := by
   intro h
   have hc : nativeFunctionFieldConstant (model J) (d:ℂ) =
-      nativeFunctionFieldConstant (model J) 0 := by simpa only [map_natCast,map_zero] using h
+      nativeFunctionFieldConstant (model J) 0 := by simpa only [map_natCast,map_zero] using! h
   exact (Nat.cast_ne_zero.mpr (Nat.ne_of_gt hd) : (d:ℂ) ≠ 0)
     ((nativeFunctionFieldConstant (model J)).injective hc)
 

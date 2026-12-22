@@ -75,7 +75,7 @@ theorem isStandardEtale_residueSection_exists
     standardEtalePair_residueSection_exists Pres.P (φ.comp Pres.equivRing.symm.toAlgHom)
   refine ⟨ret.comp Pres.equivRing.toAlgHom, fun s => ?_⟩
   have := hret (Pres.equivRing s)
-  simpa using this
+  simpa using! this
 
 end IsStandardEtaleSections
 

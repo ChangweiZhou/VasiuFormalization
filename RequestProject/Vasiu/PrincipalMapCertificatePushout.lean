@@ -39,7 +39,7 @@ namespace VasiuICM
   have hl : IsLocalization (Algebra.algebraMapSubmonoid B' (Submonoid.powers b)) C' :=
     (Algebra.isLocalization_iff_isPushout (Submonoid.powers b) C).mpr hp
   have haway : IsLocalization.Away (h b) C' := by
-    simpa only [Algebra.algebraMapSubmonoid,Submonoid.map_powers] using hl
+    simpa only [Algebra.algebraMapSubmonoid,Submonoid.map_powers] using! hl
   exact principalMapCertificate_of_localization g (h b) haway
 
 end VasiuICM

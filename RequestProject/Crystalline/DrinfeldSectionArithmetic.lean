@@ -25,7 +25,7 @@ variable {T : Scheme.{u}} (t : T ⟶ Spec (CommRingCat.of R))
 theorem over_section_pow_left (P : Over.mk t ⟶ G.overObj) (n : ℕ) :
     (P ^ n).left = P.left ≫ G.mulByN n := by
   have h := MonObj.comp_pow (𝟙 G.overObj) n P
-  simpa only [Category.comp_id, Over.comp_left] using
+  simpa only [Category.comp_id, Over.comp_left] using!
     (congrArg (fun q : Over.mk t ⟶ G.overObj => q.left) h).symm
 
 theorem section_pow_left (P : SchemeHomOver t G.hom) (n : ℕ) :
@@ -37,10 +37,10 @@ theorem section_pow_eq_one_iff (P : SchemeHomOver t G.hom) (n : ℕ) :
   constructor
   · intro h
     have h' := congrArg (fun q : Over.mk t ⟶ G.overObj => q.left) h
-    simpa only [G.section_pow_left, G.one_over_left] using h'
+    simpa only [G.section_pow_left, G.one_over_left] using! h'
   · intro h
     apply Over.OverMorphism.ext
-    simpa only [G.section_pow_left, G.one_over_left] using h
+    simpa only [G.section_pow_left, G.one_over_left] using! h
 
 /-- No new point-group structure is needed to interpret the donor combinations. -/
 theorem toAnthropicRelativeGroupLaw_linComb (P Q : SchemeHomOver t G.hom) (a b : ℕ) :

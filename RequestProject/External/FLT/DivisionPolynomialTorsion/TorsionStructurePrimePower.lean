@@ -138,7 +138,7 @@ theorem nonempty_zmodPowSqAddEquiv_of_card_pow {p : ℕ} (hp : p.Prime) (k : ℕ
   ·
 
     exfalso
-    have h1 : Nat.card M = 1 := by simpa using hcard
+    have h1 : Nat.card M = 1 := by simpa using! hcard
     have hle : Nat.card (Submodule.torsionBy ℤ M (p : ℤ)) ≤ Nat.card M :=
       Nat.card_le_card_of_injective _ Subtype.val_injective
     rw [hcardp, h1] at hle
@@ -191,8 +191,8 @@ theorem nonempty_zmodPowSqAddEquiv_of_card_pow {p : ℕ} (hp : p.Prime) (k : ℕ
         have hpair : a • ((1 : ZMod p), (0 : ZMod p)) + b • ((0 : ZMod p), (1 : ZMod p))
             = E.symm ((QuotientAddGroup.mk' R) t) := by
           apply Prod.ext
-          · simpa [Int.smul_one_eq_cast] using ha
-          · simpa [Int.smul_one_eq_cast] using hb
+          · simpa [Int.smul_one_eq_cast] using! ha
+          · simpa [Int.smul_one_eq_cast] using! hb
         rw [hpair, AddEquiv.apply_symm_apply]
       have h0 : (QuotientAddGroup.mk' R) (t - (a • x + b • y)) = 0 := by
         rw [map_sub, hxy, sub_self]

@@ -17,16 +17,16 @@ variable {R S B C : Type u} [CommRing R] [CommRing S] [CommRing B] [CommRing C]
     (hu : IsUnit ((1 : S) ⊗ₜ[R] c)) :
     ∃ D : Subalgebra R S, A ≤ D ∧ D.FG ∧ IsUnit ((1 : D) ⊗ₜ[R] c) := by
   have hc : Ideal.span (Set.range (fun _ : Unit => (1 : S) ⊗ₜ[R] c)) = ⊤ := by
-    simpa only [Set.range_const,Ideal.span_singleton_eq_top] using hu
+    simpa only [Set.range_const,Ideal.span_singleton_eq_top] using! hu
   obtain ⟨D,hAD,hD,hcov⟩ := fixed_tensor_unitIdeal_eventually (fun _ : Unit => c) A hA hc
   refine ⟨D,hAD,hD,?_⟩
-  simpa only [Set.range_const,Ideal.span_singleton_eq_top] using hcov
+  simpa only [Set.range_const,Ideal.span_singleton_eq_top] using! hcov
 
  theorem fixed_tensor_unit_mono
     (c : C) {A D : Subalgebra R S} (hAD : A ≤ D)
     (hu : IsUnit ((1 : A) ⊗ₜ[R] c)) : IsUnit ((1 : D) ⊗ₜ[R] c) := by
   have hh := hu.map (Algebra.TensorProduct.map (Subalgebra.inclusion hAD) (AlgHom.id R C))
-  simpa only [Algebra.TensorProduct.map_tmul,map_one,AlgHom.id_apply] using hh
+  simpa only [Algebra.TensorProduct.map_tmul,map_one,AlgHom.id_apply] using! hh
 
 attribute [local instance] Algebra.TensorProduct.rightAlgebra
 variable [Algebra.FinitePresentation R B] [Algebra.FinitePresentation R C]

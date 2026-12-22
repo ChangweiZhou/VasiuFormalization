@@ -123,7 +123,7 @@ theorem upperWeight_ne_zero : upperWeight ≠ 0 := by
   have htail : GL2SplitReductive.upperWeight = 0 := by
     funext i
     have hi := congrFun h i.succ
-    simpa [upperWeight, liftWeight] using hi
+    simpa [upperWeight, liftWeight] using! hi
   exact GL2SplitReductive.upperWeight_ne_zero htail
 
 theorem lowerWeight_ne_zero : lowerWeight ≠ 0 := by
@@ -131,7 +131,7 @@ theorem lowerWeight_ne_zero : lowerWeight ≠ 0 := by
   have htail : GL2SplitReductive.lowerWeight = 0 := by
     funext i
     have hi := congrFun h i.succ
-    simpa [lowerWeight, liftWeight] using hi
+    simpa [lowerWeight, liftWeight] using! hi
   exact GL2SplitReductive.lowerWeight_ne_zero htail
 
 theorem lowerWeight_eq_neg_upperWeight : lowerWeight = -upperWeight := by
@@ -147,7 +147,7 @@ theorem lowerWeight_ne_upperWeight : lowerWeight ≠ upperWeight := by
       GL2SplitReductive.upperWeight := by
     funext i
     have hi := congrFun h i.succ
-    simpa [upperWeight, lowerWeight, liftWeight] using hi
+    simpa [upperWeight, lowerWeight, liftWeight] using! hi
   exact GL2SplitReductive.lowerWeight_ne_upperWeight htail
 
 @[simp]
@@ -848,7 +848,7 @@ theorem multiplyFactorInclusions :
           have hb : ∑ i ∈ rb.index,
               algebraMap R (GM).Coord
                   (Coalgebra.counit (R := R) (rb.left i)) * rb.right i = b := by
-            simpa only [Algebra.smul_def] using Coalgebra.sum_counit_smul rb
+            simpa only [Algebra.smul_def] using! Coalgebra.sum_counit_smul rb
           simp_rw [← TensorProduct.sum_tmul]
           rw [ha]
           simp_rw [← TensorProduct.tmul_sum]
@@ -949,7 +949,7 @@ theorem generated_by_torus_and_roots
     have hmem : leftInclusion (R := R) a ∈ HL.ideal.toIdeal :=
       Ideal.mem_map_of_mem _ ha
     rw [hLeftIdeal] at hmem
-    simpa only [Ideal.mem_bot] using hmem
+    simpa only [Ideal.mem_bot] using! hmem
   have hRight : ∀ a ∈ H.ideal.toIdeal, rightInclusion (R := R) a = 0 := by
     intro a ha
     calc
@@ -963,7 +963,7 @@ theorem generated_by_torus_and_roots
     (leftInclusion (R := R)).toSchemeHom
     (rightInclusion (R := R)).toSchemeHom hLeft hRight a ha
   rw [multiplyFactorInclusions (R := R)] at hmul
-  simpa only [AlgHom.id_apply, Ideal.mem_bot] using hmul
+  simpa only [AlgHom.id_apply, Ideal.mem_bot] using! hmul
 
 theorem upperRoot_surjective : Function.Surjective (upperRoot (R := R)) := by
   intro q
@@ -1005,11 +1005,11 @@ theorem rootEmbedding_surjective
     (alpha : Fin 3 → ℤ) (halpha : alpha ∈ roots) :
     Function.Surjective (rootEmbedding (R := R) alpha halpha) := by
   by_cases h : alpha = upperWeight
-  · simpa [rootEmbedding, h] using upperRoot_surjective (R := R)
+  · simpa [rootEmbedding, h] using! upperRoot_surjective (R := R)
   · have halower : alpha = lowerWeight := by
       simpa only [roots, Finset.mem_insert, Finset.mem_singleton, h,
         false_or] using halpha
-    simpa [rootEmbedding, h, halower] using lowerRoot_surjective (R := R)
+    simpa [rootEmbedding, h, halower] using! lowerRoot_surjective (R := R)
 
 theorem rootEmbedding_weight
     (alpha : Fin 3 → ℤ) (halpha : alpha ∈ roots) :
@@ -1019,12 +1019,12 @@ theorem rootEmbedding_weight
         (rootEmbedding (R := R) alpha halpha) := by
   by_cases h : alpha = upperWeight
   · subst alpha
-    simpa [rootEmbedding] using upperRoot_weight (R := R)
+    simpa [rootEmbedding] using! upperRoot_weight (R := R)
   · have halower : alpha = lowerWeight := by
       simpa only [roots, Finset.mem_insert, Finset.mem_singleton, h,
         false_or] using halpha
     subst alpha
-    simpa [rootEmbedding, lowerWeight_ne_upperWeight] using
+    simpa [rootEmbedding, lowerWeight_ne_upperWeight] using!
       lowerRoot_weight (R := R)
 
 noncomputable def splitReductiveDatum :
@@ -1060,10 +1060,10 @@ noncomputable def splitReductiveDatum :
     apply generated_by_torus_and_roots H hTorus
     · intro a ha
       have h := hRoots upperWeight (by simp [roots]) a ha
-      simpa [rootEmbedding] using h
+      simpa [rootEmbedding] using! h
     · intro a ha
       have h := hRoots lowerWeight (by simp [roots]) a ha
-      simpa [rootEmbedding, lowerWeight_ne_upperWeight] using h
+      simpa [rootEmbedding, lowerWeight_ne_upperWeight] using! h
 
 /-- `GL₂ × 𝔾ₘ` is weakly (root-generation) reductive (`IsReductive`).  The
 strong statement over `ℤ_(p)` is `GL2TimesGmSGA3.isSplitReductiveSGA3`

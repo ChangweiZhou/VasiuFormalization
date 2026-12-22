@@ -64,7 +64,7 @@ theorem additive_kaehler_eq_of_smul_D
     | smul a x _ hx =>
         intro c
         rw [smul_smul, hx (c*a), map_smul, smul_smul]
-  simpa only [one_smul] using hall 1
+  simpa only [one_smul] using! hall 1
 
 end VasiuICM
 #print axioms VasiuICM.derivationAlongAlgHom

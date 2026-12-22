@@ -11,7 +11,7 @@ variable {S T U : Scheme.{u}} {A : CommGroupSchemeOver S}
   {q : A.carrier ⟶ G.carrier} (r : Readback A G (b' ≫ c) q)
 
  def targetLiftMap : A.carrier ⟶ (G.baseChange c).carrier :=
-  pullback.lift q (A.hom ≫ b') (by simpa only [Category.assoc] using r.over)
+  pullback.lift q (A.hom ≫ b') (by simpa only [Category.assoc] using! r.over)
 
 @[reassoc (attr := simp)] theorem targetLiftMap_fst :
     targetLiftMap b' c r ≫ pullback.fst G.hom c = q := by
@@ -28,7 +28,7 @@ variable {S T U : Scheme.{u}} {A : CommGroupSchemeOver S}
   apply pullback.hom_ext
   · simp only [Category.assoc, CommGroupSchemeOver.baseChange_one_comp_fst,
       targetLiftMap_fst]
-    simpa only [Category.assoc] using r.one
+    simpa only [Category.assoc] using! r.one
   · change b' ≫ (G.baseChange c).one ≫ (G.baseChange c).hom =
       A.one ≫ targetLiftMap b' c r ≫ (G.baseChange c).hom
     rw [(G.baseChange c).one_hom, Category.comp_id, targetLiftMap_over,

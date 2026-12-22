@@ -50,7 +50,7 @@ theorem commutativity_word_ambient :
       (Spec.map (CommRingCat.ofHom (algebraMap D R))) A.hom e he).hom ≫ f) hh
   change _ ≫ (originalPairToCoefficientStage A p0 e he j ≫ _) =
     _ ≫ (originalPairToCoefficientStage A p0 e he j ≫ _) at hh'
-  simpa only [← Category.assoc,originalPairToCoefficientStage_comparison] using hh'
+  simpa only [← Category.assoc,originalPairToCoefficientStage_comparison] using! hh'
 
 end OriginalCoefficientOperationData
 end VasiuICM.AbelianSchemeCore

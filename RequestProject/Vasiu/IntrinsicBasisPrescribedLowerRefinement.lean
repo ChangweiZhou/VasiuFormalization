@@ -47,14 +47,14 @@ theorem exists_finiteAlgebra_prescribedLowerBasis
       (G.toAnthropicRelativeGroupLaw.nsmul_natural t (k ≫ t) k rfl m P)
     change k ≫ LP = (G.toAnthropicRelativeGroupLaw.nsmul (k ≫ t) m
       (schemeHomOverComp k rfl P)).val at he
-    simpa only [Category.assoc] using he.symm.trans hPD
+    simpa only [Category.assoc] using! he.symm.trans hPD
   · have he := congrArg Subtype.val
       (G.toAnthropicRelativeGroupLaw.nsmul_natural t (k ≫ t) k rfl m Q)
     change k ≫ LQ = (G.toAnthropicRelativeGroupLaw.nsmul (k ≫ t) m
       (schemeHomOverComp k rfl Q)).val at he
-    simpa only [Category.assoc] using he.symm.trans hQD
+    simpa only [Category.assoc] using! he.symm.trans hQD
   · intro Z u
-    simpa only [Category.assoc] using hrep Z u
+    simpa only [Category.assoc] using! hrep Z u
 
 end VasiuICM.CommGroupSchemeOver
 #print axioms VasiuICM.CommGroupSchemeOver.exists_finiteAlgebra_prescribedLowerBasis

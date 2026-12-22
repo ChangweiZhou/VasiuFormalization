@@ -71,7 +71,7 @@ theorem onCurve_map {W : WeierstrassCurve A} {x y : A} (h : OnCurve W x y) :
     WeierstrassCurve.map_a₃, WeierstrassCurve.map_a₄, WeierstrassCurve.map_a₆]
   simp only [OnCurve] at h
   have h' := congrArg φ h
-  simpa only [map_add, map_mul, map_pow] using h'
+  simpa only [map_add, map_mul, map_pow] using! h'
 
 theorem isOrderThree_map {W : WeierstrassCurve A} {x y : A} (h : IsOrderThree W x y) :
     IsOrderThree (W.map φ) (φ x) (φ y) := by
@@ -79,7 +79,7 @@ theorem isOrderThree_map {W : WeierstrassCurve A} {x y : A} (h : IsOrderThree W 
     WeierstrassCurve.map_a₂]
   simp only [IsOrderThree] at h
   have h' := congrArg φ h
-  simpa only [map_add, map_mul, map_pow, map_ofNat] using h'
+  simpa only [map_add, map_mul, map_pow, map_ofNat] using! h'
 
 theorem vcX_map (V : VariableChange A) (x : A) :
     vcX (VariableChange.map φ V) (φ x) = φ (vcX V x) := by
@@ -100,7 +100,7 @@ def mapData (M : MarkedLevelThree A) : MarkedLevelThree A' where
   y₁ := φ M.y₁
   x₂ := φ M.x₂
   y₂ := φ M.y₂
-  three_isUnit := by simpa only [map_ofNat] using M.three_isUnit.map φ
+  three_isUnit := by simpa only [map_ofNat] using! M.three_isUnit.map φ
   delta_isUnit := by
     rw [WeierstrassCurve.map_Δ]
     exact M.delta_isUnit.map φ

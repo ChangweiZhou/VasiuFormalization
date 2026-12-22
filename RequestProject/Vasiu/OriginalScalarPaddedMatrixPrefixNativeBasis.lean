@@ -78,7 +78,7 @@ theorem originalScalarPaddedMatrixPrefixNative_native_basis :
   have hr := nativeScalarPadded_reduced_basis NV L b hL
     (originalScalarPaddedMatrixPrefixNative_upper_unit R H b L hj)
     (classifierNativeSection R MJ UJ) (classifierNativeSection R MJ VJ) hfull
-  simpa only [classifierNativeSection_nsmul] using hr
+  simpa only [classifierNativeSection_nsmul] using! hr
 
 include hL hj in
 theorem originalScalarPaddedMatrixPrefixNative_basis :

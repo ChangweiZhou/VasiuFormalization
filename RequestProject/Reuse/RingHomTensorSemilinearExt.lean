@@ -25,7 +25,7 @@ theorem ringHomTensorSemilinear_ext_tmul_one :
   | tmul b v =>
     change d1 (ringHomTensorTmul A B f P b v) = d2 (ringHomTensorTmul A B f P b v)
     have hb : b • ringHomTensorTmul A B f P 1 v = ringHomTensorTmul A B f P b v := by
-      simpa only [mul_one] using ringHomTensorTarget_smul A B f P b 1 v
+      simpa only [mul_one] using! ringHomTensorTarget_smul A B f P b 1 v
     rw [← hb, LinearMap.map_smulₛₗ, LinearMap.map_smulₛₗ, h]
   | add x y hx hy => simp only [map_add, hx, hy]
 

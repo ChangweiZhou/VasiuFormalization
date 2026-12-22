@@ -57,7 +57,7 @@ theorem partialLaurentExponent_tuple_iff {m : ℕ} (v : Fin m → Fin N)
   constructor
   · intro he i hi
     by_contra hni
-    have hn : i ∉ tupleCoordinateSet v := by simpa using hni
+    have hn : i ∉ tupleCoordinateSet v := by simpa using! hni
     exact (not_lt_of_ge (he i hn)) hi
   · intro he i hi
     by_contra hn

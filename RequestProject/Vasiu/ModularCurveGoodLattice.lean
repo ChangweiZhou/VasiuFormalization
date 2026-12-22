@@ -52,7 +52,7 @@ noncomputable def symplecticEmbedding :
   toFun g := ⟨pointsLinearEquiv g, by
     let m := GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) ℚ g
     refine ⟨Matrix.GeneralLinearGroup.det m, ?_⟩
-    simpa [pointsLinearEquiv, m] using matrix_isSimilitudeWithFactor m⟩
+    simpa [pointsLinearEquiv, m] using! matrix_isSimilitudeWithFactor m⟩
   map_one' := by
     apply Subtype.ext
     exact map_one pointsLinearEquiv
@@ -107,9 +107,9 @@ theorem integralBasisVector_linearIndependent (p : ℕ) (hp : p.Prime) :
   simp only [Fin.sum_univ_two, Pi.add_apply, Pi.smul_apply] at h0 h1
   fin_cases i
   · apply intLocalizedAt_algebraMap_injective p hp
-    simpa [integralBasisVector] using h0
+    simpa [integralBasisVector] using! h0
   · apply intLocalizedAt_algebraMap_injective p hp
-    simpa [integralBasisVector] using h1
+    simpa [integralBasisVector] using! h1
 
 /-- The standard lattice `Z_(p)^2` inside the rational plane. -/
 noncomputable def lattice (p : ℕ) (hp : p.Prime) :

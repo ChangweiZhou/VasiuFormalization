@@ -45,7 +45,7 @@ theorem wittRestrictedDividedFrobenius_span_range (hp : 3 ≤ p) :
   intro a ha
   have h1 : (1 : B) ∈ Submodule.span B (Set.range (wittRestrictedDividedFrobenius p k hp)) :=
     Submodule.subset_span ⟨wittRestrictedVOne p k hp, wittRestrictedDividedFrobenius_VOne p k hp⟩
-  simpa only [smul_eq_mul, mul_one] using
+  simpa only [smul_eq_mul, mul_one] using!
     (Submodule.span B (Set.range (wittRestrictedDividedFrobenius p k hp))).smul_mem a h1
 
 end VasiuICM

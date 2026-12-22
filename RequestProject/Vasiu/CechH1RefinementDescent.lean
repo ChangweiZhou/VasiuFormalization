@@ -21,7 +21,7 @@ lemma cech_cocycle_on
     sres F (le_inf hi hj) (c i j) + sres F (le_inf hj hk) (c j k) =
       sres F (le_inf hi hk) (c i k) := by
   have h := congrArg (sres F (le_inf (le_inf hi hj) hk)) (hc i j k)
-  simpa only [map_add,sres_sres] using h
+  simpa only [map_add,sres_sres] using! h
 
 lemma inter_iSup_cover (V : κ → Opens X) (Z : Opens X) (hZ : Z ≤ iSup V) :
     Z ≤ ⨆ a, Z ⊓ V a := by
@@ -42,7 +42,7 @@ theorem cechH1Trivial_of_refinement (V : κ → Opens X) (r : κ → ι)
         sres F (triple_le₂₃ V a b d) (cr b d) =
       sres F (triple_le₁₃ V a b d) (cr a d) := by
     intro a b d
-    simpa only [cr,sres_sres] using
+    simpa only [cr,sres_sres] using!
       cech_cocycle_on F W c hc (r a) (r b) (r d) (V a ⊓ V b ⊓ V d)
         ((inf_le_left.trans inf_le_left).trans (href a))
         ((inf_le_left.trans inf_le_right).trans (href b)) (inf_le_right.trans (href d))
@@ -78,7 +78,7 @@ theorem cechH1Trivial_of_refinement (V : κ → Opens X) (r : κ → ι)
       sres F hi (bW i) = sres F ha (b a) +
         sres F (le_inf (ha.trans (href a)) hi) (c (r a) i) := by
     have h := congrArg (sres F (le_inf hi ha)) (hbW i a)
-    simpa only [t,map_add,sres_sres] using h
+    simpa only [t,map_add,sres_sres] using! h
   refine ⟨bW,?_⟩
   intro i j
   let Zij := W i ⊓ W j

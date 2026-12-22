@@ -63,7 +63,7 @@ theorem RingEquiv.map_primeCompl_comap_eq {A B : Type*} [CommSemiring A] [CommSe
   · rintro ⟨y, hy, rfl⟩
     exact hy
   · intro hx
-    exact ⟨e.symm x, by simpa using hx, by simp⟩
+    exact ⟨e.symm x, by simpa using! hx, by simp⟩
 
 /-!
 ## Localization of a quotient
@@ -85,13 +85,13 @@ lemma of_surjective_of_ker_le {R' S' : Type*} [CommRing R'] [CommRing S'] [Algeb
     (H' : RingHom.ker g ≤ (RingHom.ker f).map (algebraMap R S)) : IsLocalization (M.map f) S' where
   map_units := by
     rintro ⟨_, y, hy, rfl⟩
-    simpa only [← RingHom.comp_apply, H] using (IsLocalization.map_units S ⟨y, hy⟩).map g
+    simpa only [← RingHom.comp_apply, H] using! (IsLocalization.map_units S ⟨y, hy⟩).map g
   surj := by
     intro z
     obtain ⟨z, rfl⟩ := hg z
     obtain ⟨⟨r, s⟩, e⟩ := IsLocalization.surj M z
     refine ⟨⟨f r, _, s.1, s.2, rfl⟩, ?_⟩
-    simpa only [map_mul, ← RingHom.comp_apply, H] using DFunLike.congr_arg g e
+    simpa only [map_mul, ← RingHom.comp_apply, H] using! DFunLike.congr_arg g e
   exists_of_eq := by
     intro x y e
     obtain ⟨x, rfl⟩ := hf x
@@ -99,7 +99,7 @@ lemma of_surjective_of_ker_le {R' S' : Type*} [CommRing R'] [CommRing S'] [Algeb
     rw [← sub_eq_zero, ← map_sub, ← map_sub, ← RingHom.comp_apply, ← H, RingHom.comp_apply,
       ← IsLocalization.mk'_one (M := M)] at e
     obtain ⟨r, hr, hr'⟩ := (IsLocalization.mk'_mem_map_algebraMap_iff M _ _ _ _).mp (H' e)
-    exact ⟨⟨_, r, hr, rfl⟩, by simpa [sub_eq_zero, mul_sub] using hr'⟩
+    exact ⟨⟨_, r, hr, rfl⟩, by simpa [sub_eq_zero, mul_sub] using! hr'⟩
 
 instance (I : Ideal R) :
     IsLocalization (Algebra.algebraMapSubmonoid (R ⧸ I) M) (S ⧸ I.map (algebraMap R S)) :=

@@ -81,7 +81,7 @@ theorem negVariables_homogeneous (i : Fin 3) : (negVariables W i).IsHomogeneous 
 
 theorem negPolynomial_homogeneous {p : PolynomialRing (A := A)} {n : ℕ}
     (hp : p.IsHomogeneous n) : (negPolynomial W p).IsHomogeneous n := by
-  simpa only [negPolynomial, one_mul] using hp.aeval (negVariables W) (negVariables_homogeneous W)
+  simpa only [negPolynomial, one_mul] using! hp.aeval (negVariables W) (negVariables_homogeneous W)
 
 theorem negCoordinate_mem_degree (n : ℕ) (a : CoordinateRing W) (ha : a ∈ degree W n) :
     negCoordinateEquiv W a ∈ degree W n := by

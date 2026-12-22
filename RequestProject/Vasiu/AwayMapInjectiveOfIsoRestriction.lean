@@ -19,8 +19,8 @@ lemma ringHom_injective_of_spec_isIso
     by
       have hR := (ConcreteCategory.bijective_of_isIso (Scheme.ΓSpecIso (.of R)).inv).1
       have hB := (ConcreteCategory.bijective_of_isIso (Scheme.ΓSpecIso (.of B)).hom).1
-      simpa only [CommRingCat.hom_comp,RingHom.coe_comp] using hB.comp (hs.comp hR)
-  simpa only [hn] using hsurj
+      simpa only [CommRingCat.hom_comp,RingHom.coe_comp] using! hB.comp (hs.comp hR)
+  simpa only [hn] using! hsurj
 
 /-- The actual restricted Spec morphism, not a supplied localization-map
 hypothesis, forces injectivity of the literal Localization.awayMap. -/

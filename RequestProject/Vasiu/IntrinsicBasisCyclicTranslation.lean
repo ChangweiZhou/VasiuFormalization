@@ -40,7 +40,7 @@ def cyclicBasisTranslation (c : ZMod n) : G.carrier ≅ G.carrier :=
     change (a,b) + (c,0) = (a+c,b)
     exact Prod.ext rfl (add_zero b)
   rw [hm] at ht
-  simpa only [overHomToSchemeHomOver_coe, F, G.drinfeldIndexHom_left] using ht
+  simpa only [overHomToSchemeHomOver_coe, F, G.drinfeldIndexHom_left] using! ht
 
 #print axioms cyclicBasisTranslation_on_label
 end VasiuICM.CommGroupSchemeOver

@@ -16,7 +16,7 @@ theorem wittTeichmuller_setPower_formula
   induction n with
   | zero =>
     intro x hx
-    have hx1 : x = 1 := by simpa only [pow_zero,Set.mem_one] using hx
+    have hx1 : x = 1 := by simpa only [pow_zero,Set.mem_one] using! hx
     subst x
     constructor
     · simp only [map_one]
@@ -29,7 +29,7 @@ theorem wittTeichmuller_setPower_formula
     constructor
     · rw [map_mul,hfa,hf b hb,map_mul,map_mul]
     · have hm := Ideal.mul_mem_mul hga (hg b hb)
-      simpa only [map_mul,pow_succ] using hm
+      simpa only [map_mul,pow_succ] using! hm
 
 /-- Nilpotence in the target kills the indicated power of the source generator ideal. -/
 theorem wittTeichmuller_spanPower_le_kernel

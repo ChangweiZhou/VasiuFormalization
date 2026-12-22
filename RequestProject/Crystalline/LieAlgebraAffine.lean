@@ -124,7 +124,7 @@ def comp (f : Hom A B) (g : Hom B C) : Hom A C where
   aug_comp a := by simp [g.aug_comp, f.aug_comp]
 
 lemma le_comap_augIdeal (f : Hom A B) : A.augIdeal ≤ B.augIdeal.comap f.toAlgHom :=
-  fun _ hx => by simpa [mem_augIdeal, f.aug_comp] using hx
+  fun _ hx => by simpa [mem_augIdeal, f.aug_comp] using! hx
 
 end Hom
 
@@ -422,10 +422,10 @@ def omegaLift (A : AugmentedAlgebra.{u, v} R) (M : Type w) [AddCommGroup M] [Mod
   rw [Submodule.restrictScalars_mem] at hx
   refine Submodule.smul_induction_on hx ?_ ?_
   · rintro a ha ⟨b, hb⟩ -
-    simpa using hd a ha b hb
+    simpa using! hd a ha b hb
   · intro x y hx hy
     simp only [LinearMap.mem_ker] at hx hy ⊢
-    simpa using congrArg₂ (· + ·) hx hy
+    simpa using! congrArg₂ (· + ·) hx hy
 
 @[simp]
 lemma omegaLift_toCotangent (A : AugmentedAlgebra.{u, v} R) (M : Type w) [AddCommGroup M]
@@ -1120,7 +1120,7 @@ lemma augIdeal_mvPolynomialAug :
   apply le_antisymm
   · intro f hf
     have hf0 : MvPolynomial.constantCoeff f = 0 := by
-      simpa using (AugmentedAlgebra.mem_augIdeal.mp hf)
+      simpa using! (AugmentedAlgebra.mem_augIdeal.mp hf)
     rw [← MvPolynomial.support_sum_monomial_coeff f]
     refine Ideal.sum_mem _ ?_
     intro m hm
@@ -1166,9 +1166,9 @@ lemma linearPart_mul_eq_zero (a : MvPolynomial σ R)
     (ha : a ∈ (mvPolynomialAug σ R).augIdeal) (b : MvPolynomial σ R)
     (hb : b ∈ (mvPolynomialAug σ R).augIdeal) : linearPart σ R (a * b) = 0 := by
   have ha' : MvPolynomial.constantCoeff a = 0 := by
-    simpa using (AugmentedAlgebra.mem_augIdeal.mp ha)
+    simpa using! (AugmentedAlgebra.mem_augIdeal.mp ha)
   have hb' : MvPolynomial.constantCoeff b = 0 := by
-    simpa using (AugmentedAlgebra.mem_augIdeal.mp hb)
+    simpa using! (AugmentedAlgebra.mem_augIdeal.mp hb)
   funext i
   rw [linearPart_apply, Derivation.leibniz]
   simp [smul_eq_mul, ha', hb']

@@ -124,7 +124,7 @@ theorem count_span_singleton_eq_zero_of_sub_one_mem {𝔣 : Ideal (𝓞 K)} {α 
     have hα1v : α - 1 ∈ v.asIdeal := Ideal.le_of_dvd hv hα1
     have h1 : (1 : 𝓞 K) ∈ v.asIdeal := by
       have := v.asIdeal.sub_mem hαv hα1v
-      simpa using this
+      simpa using! this
     exact v.isPrime.ne_top ((Ideal.eq_top_iff_one _).mpr h1)
   rw [FractionalIdeal.count_coe K v hJ0]
   have hc : (Associates.mk v.asIdeal).count (Associates.mk (Ideal.span {α} : Ideal (𝓞 K))).factors
@@ -501,13 +501,13 @@ theorem movingLemma {𝔣 : Ideal (𝓞 K)} (h𝔣 : 𝔣 ≠ ⊥) : MovingLemma
       (s := T ∪ W) (fun v => v.asIdeal) e
       (fun v _ => v.prime)
       (fun i _ j _ hij h => hij (by
-        cases i; cases j; simpa using h))
+        cases i; cases j; simpa using! h))
       (fun v : ↥(T ∪ W) => if v.1 ∈ T then (1 : 𝓞 K) else 0)
 
     have hβT : ∀ v ∈ T, β - 1 ∈ v.asIdeal ^ e v := by
       intro v hvT
       have := hβ v (Finset.mem_union_left _ hvT)
-      simpa [hvT] using this
+      simpa [hvT] using! this
     have hinf : (T.inf fun v => v.asIdeal ^ e v) = ∏ v ∈ T, v.asIdeal ^ e v :=
       IsDedekindDomain.HeightOneSpectrum.inf_pow_eq_prod T e id (fun i _ j _ hij => hij)
     have hprod : ∏ v ∈ T, v.asIdeal ^ e v = 𝔣 := by
@@ -548,7 +548,7 @@ theorem movingLemma {𝔣 : Ideal (𝓞 K)} (h𝔣 : 𝔣 ≠ ⊥) : MovingLemma
       rw [zero_sub] at h1
       have h2 : (-1 : 𝓞 K) ∈ v₀.asIdeal := Ideal.pow_le_self hev₀ h1
       rw [hv₀] at h2
-      exact hm.ne_top ((Ideal.eq_top_iff_one _).mpr (by simpa using neg_mem_iff.mp h2))
+      exact hm.ne_top ((Ideal.eq_top_iff_one _).mpr (by simpa using! neg_mem_iff.mp h2))
 
     have hβ0' : (algebraMap (𝓞 K) K) β ≠ 0 :=
       (map_ne_zero_iff _ (IsFractionRing.injective (𝓞 K) K)).mpr hβ0
@@ -749,7 +749,7 @@ theorem mk_mk_eq_of_residue_eq {𝔣 : Ideal (𝓞 K)} (h𝔣 : 𝔣 ≠ ⊥) (h
   have hc0 : c ≠ 0 := by
     rintro rfl
     rw [mul_zero, zero_sub] at hac
-    exact htop ((Ideal.eq_top_iff_one _).mpr (by simpa using neg_mem_iff.mp hac))
+    exact htop ((Ideal.eq_top_iff_one _).mpr (by simpa using! neg_mem_iff.mp hac))
 
   have hac0 : a * c ≠ 0 := mul_ne_zero ha hc0
   have hcopc : ∀ v : HeightOneSpectrum (𝓞 K), v.asIdeal ∣ 𝔣 →

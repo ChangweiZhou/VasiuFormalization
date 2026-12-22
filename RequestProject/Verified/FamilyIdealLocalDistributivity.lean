@@ -100,7 +100,7 @@ theorem prod_sup_prod (I₁ I₂ : Ideal R) (J₁ J₂ : Ideal S) :
     _root_.Ideal.prod (I₁ ⊔ I₂) (J₁ ⊔ J₂)
       = _root_.Ideal.prod I₁ J₁ ⊔ _root_.Ideal.prod I₂ J₂ := by
   have := (_root_.Ideal.idealProdEquiv (R := R) (S := S)).symm.map_sup (I₁, J₁) (I₂, J₂)
-  simpa using this
+  simpa using! this
 
 /-- **The ideal lattice of a product of two rings with distributive ideal
 lattices is distributive.**  Since a nontrivial product is never a domain,

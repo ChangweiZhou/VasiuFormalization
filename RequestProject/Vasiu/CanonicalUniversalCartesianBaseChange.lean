@@ -42,7 +42,7 @@ theorem canonicalBaseChange_isIso_of_over_base_iso
     IsIso (pushforwardBaseChangeHom q (pullback.snd q b)
       (pullback.fst q b) b pullback.condition N) := by
   let H : IsPullback q e.hom (𝟙 S) p :=
-    IsPullback.of_vert_isIso ⟨by simpa only [Category.comp_id] using he.symm⟩
+    IsPullback.of_vert_isIso ⟨by simpa only [Category.comp_id] using! he.symm⟩
   apply (pushforwardBaseChangeHom_isIso_iff_of_moduleIso q
     (pullback.snd q b) (pullback.fst q b) b pullback.condition J).mp
   exact canonicalBaseChange_isIso_after_cartesian_baseChange p q e.hom (𝟙 S) H M hM b

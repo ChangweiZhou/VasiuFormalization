@@ -96,7 +96,7 @@ theorem IsVectorGroupLocally.isAffineHom {G : CommGroupSchemeOver S}
     (hG : IsVectorGroupLocally G) : IsAffineHom G.hom := by
   obtain ⟨𝒰, h⟩ := hG
   refine IsZariskiLocalAtTarget.of_openCover (P := @IsAffineHom) 𝒰 fun i => ?_
-  simpa [Scheme.Cover.pullbackHom] using (h i).isAffineHom
+  simpa [Scheme.Cover.pullbackHom] using! (h i).isAffineHom
 
 end VasiuICM
 
@@ -140,7 +140,7 @@ theorem eq_comp_of_isIso_appTop {X Z Y : Scheme.{u}} [IsAffine Y]
     h = f ≫ e ≫ h := by
   have h1 : f.appTop ≫ e.appTop = 𝟙 _ := by
     have := congrArg (fun u : Z ⟶ Z => u.appTop) he
-    simpa using this
+    simpa using! this
   have h2 : e.appTop ≫ f.appTop = 𝟙 _ := by
     rw [← IsIso.inv_eq_of_hom_inv_id h1, IsIso.inv_hom_id]
   have happ : (f ≫ e ≫ h).appTop = h.appTop := by simp [h2]
@@ -176,7 +176,7 @@ theorem properConstancyIntoVectorGroups_of_isIso_appTop [IsAffine S]
   apply Over.OverMorphism.ext
   have hsec : A.one ≫ A.hom = 𝟙 S := A.one_hom
   have := Scheme.eq_comp_of_isIso_appTop (Y := V.toGroup.carrier) A.hom A.one hsec hA h.left
-  simpa using this
+  simpa using! this
 
 /-- **`Hom(A, V) = 0` over an affine base** (round 6I, affine slice).
 

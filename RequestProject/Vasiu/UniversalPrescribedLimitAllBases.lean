@@ -25,7 +25,7 @@ theorem prescribedLimitFamily_exists_allThreePower_basis (n : ℕ) :
     letI : Etale (G.torsion 3).hom :=
       universalAbelianScheme_torsion_etale R 3 (coordinateThree_isUnit R)
     letI : Etale (G.torsion 1).hom :=
-      universalAbelianScheme_torsion_etale R 1 (by simpa using (isUnit_one : IsUnit (1:CoordinateRing R)))
+      universalAbelianScheme_torsion_etale R 1 (by simpa using! (isUnit_one : IsUnit (1:CoordinateRing R)))
     let P₁ := G.toAnthropicRelativeGroupLaw.nsmul (𝟙 _) (3/1) (universalIntrinsicFirst R)
     let Q₁ := G.toAnthropicRelativeGroupLaw.nsmul (𝟙 _) (3/1) (universalIntrinsicSecond R)
     have hb₁ : G.IsDrinfeldBasisOver 1 (𝟙 _) P₁ Q₁ :=

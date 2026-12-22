@@ -68,7 +68,7 @@ theorem smul_mem_stage (T : TwoGroupTower B G) {i : ℕ} (hi : i < T.n)
       rw [Subgroup.mem_subgroupOf]; exact h.2
     have := hnorm.conj_mem _ hh' g⁻¹
     rw [Subgroup.mem_subgroupOf] at this
-    simpa [mul_assoc] using this
+    simpa [mul_assoc] using! this
   have hfix : ((g:G)⁻¹ * (h:G) * (g:G)) • x = x := hx ⟨_, hconj⟩
   show (h:G) • ((g:G) • x) = (g:G) • x
   calc (h:G) • ((g:G) • x)

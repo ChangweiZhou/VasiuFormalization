@@ -87,7 +87,7 @@ instance deckSMulComm : SMulCommClass DeckGroup R (CoordinateRing R) where
       exact (sigmaAlg R).commutes r
     rcases deckGroup_cases g with hg | hg <;> subst hg
     · simp
-    · simpa using key x
+    · simpa using! key x
 
 /-- Membership in the invariants of the deck action is exactly deck
 invariance. -/
@@ -96,11 +96,11 @@ theorem mem_invariantSubalgebra_iff_sigma (x : CoordinateRing R) :
   rw [mem_invariantSubalgebra]
   constructor
   · intro h
-    simpa using h deckGen
+    simpa using! h deckGen
   · intro h g
     rcases deckGroup_cases g with hg | hg <;> subst hg
     · simp
-    · simpa using h
+    · simpa using! h
 
 /-- **The invariants of the deck action are the already constructed adjoint
 ring** of `StandardModularIntegralAdjointQuotient`. -/

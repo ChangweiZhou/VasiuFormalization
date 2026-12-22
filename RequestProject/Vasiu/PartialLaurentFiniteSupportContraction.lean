@@ -43,7 +43,7 @@ theorem partialLaurentInsertionCoefficient_supported {m : ℕ}
   by_cases he : ∃ k, 0 ≤ e k
   · have hs := (partialLaurent_tuple_coefficients_supported R s e).insert
       (Classical.choose he) (Classical.choose_spec he)
-    simpa [partialLaurentInsertionCoefficient,he,tupleCechInsert] using hs v hv
+    simpa [partialLaurentInsertionCoefficient,he,tupleCechInsert] using! hs v hv
   · simp [partialLaurentInsertionCoefficient,he]
 
 theorem exists_partialLaurent_finiteSupport_insertion {m : ℕ}

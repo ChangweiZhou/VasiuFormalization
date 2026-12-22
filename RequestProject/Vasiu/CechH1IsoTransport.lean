@@ -20,7 +20,7 @@ theorem cechH1Trivial_of_iso (e : F ≅ G) {ι : Type u}
       sres G (triple_le₁₃ W i j k) (d i k) := by
     intro i j k
     have h := congrArg (e.hom.val.app (op (W i ⊓ W j ⊓ W k))) (hc i j k)
-    simpa only [map_add,sres_naturality,d] using h
+    simpa only [map_add,sres_naturality,d] using! h
   obtain ⟨b,hb⟩ := hG d hd
   let a : ∀ i, F.val.obj (op (W i)) := fun i => e.inv.val.app (op (W i)) (b i)
   have hinv (U : Opens X) (x : F.val.obj (op U)) :

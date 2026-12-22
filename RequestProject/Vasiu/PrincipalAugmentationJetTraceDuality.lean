@@ -43,7 +43,7 @@ theorem jetReverseCoordinates_single (B : Type*) [CommRing B]
   · have h' : j.rev ≠ i := by
       intro he
       apply h
-      simpa only [Fin.rev_rev] using congrArg Fin.rev he
+      simpa only [Fin.rev_rev] using! congrArg Fin.rev he
     simp [h, h']
 
 variable {B C : Type*} [CommRing B] [CommRing C] [Algebra B C]

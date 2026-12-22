@@ -123,7 +123,7 @@ theorem ker_projLeft (I : Ideal R)
           have : r • a ∈ I • (⊤ : Submodule R MA) :=
             Submodule.smul_mem_smul hr Submodule.mem_top
           rw [hIA] at this
-          simpa using this
+          simpa using! this
         refine ⟨r • (⟨(a, b), hab⟩ : ↥(glued f g)), ?_, ?_⟩
         · exact Submodule.smul_mem_smul hr Submodule.mem_top
         · show (r • ((a, b) : MA × MB)) = ((0 : MA), r • b)
@@ -147,7 +147,7 @@ theorem ker_projLeft (I : Ideal R)
       have hmem : r • projLeft f g y ∈ I • (⊤ : Submodule R MA) :=
         Submodule.smul_mem_smul hr Submodule.mem_top
       rw [hIA] at hmem
-      simpa using hmem
+      simpa using! hmem
     · intro u v hu hv
       rw [LinearMap.mem_ker, map_add, hu, hv, add_zero]
 
@@ -176,7 +176,7 @@ theorem ker_projRight (J : Ideal R)
           have : r • b ∈ J • (⊤ : Submodule R MB) :=
             Submodule.smul_mem_smul hr Submodule.mem_top
           rw [hJB] at this
-          simpa using this
+          simpa using! this
         refine ⟨r • (⟨(a, b), hab⟩ : ↥(glued f g)), ?_, ?_⟩
         · exact Submodule.smul_mem_smul hr Submodule.mem_top
         · show (r • ((a, b) : MA × MB)) = (r • a, (0 : MB))
@@ -200,7 +200,7 @@ theorem ker_projRight (J : Ideal R)
       have hmem : r • projRight f g y ∈ J • (⊤ : Submodule R MB) :=
         Submodule.smul_mem_smul hr Submodule.mem_top
       rw [hJB] at hmem
-      simpa using hmem
+      simpa using! hmem
     · intro u v hu hv
       rw [LinearMap.mem_ker, map_add, hu, hv, add_zero]
 

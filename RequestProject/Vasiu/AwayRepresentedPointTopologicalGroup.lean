@@ -21,12 +21,12 @@ local instance evaluationPointTopology : TopologicalSpace (G.Points A) := evalua
       (LinearMap.mul' k A)
         (TensorProduct.map (coordLinearMap z.1) (coordLinearMap z.2) t)) := by
   induction t using TensorProduct.induction_on with
-  | zero => simpa only [map_zero] using (continuous_const : Continuous (fun _ : G.Points A × G.Points A => (0 : A)))
+  | zero => simpa only [map_zero] using! (continuous_const : Continuous (fun _ : G.Points A × G.Points A => (0 : A)))
   | tmul x y =>
-    simpa only [TensorProduct.map_tmul, LinearMap.mul'_apply, coordLinearMap_apply] using
+    simpa only [TensorProduct.map_tmul, LinearMap.mul'_apply, coordLinearMap_apply] using!
       ((evaluation_continuous G A x).comp continuous_fst).mul
         ((evaluation_continuous G A y).comp continuous_snd)
-  | add t s ht hs => simpa only [map_add] using ht.add hs
+  | add t s ht hs => simpa only [map_add] using! ht.add hs
 
  theorem evaluationTopology_continuous_mul :
     Continuous (fun z : G.Points A × G.Points A => z.1 * z.2) := by
@@ -43,7 +43,7 @@ local instance evaluationPointTopology : TopologicalSpace (G.Points A) := evalua
   apply continuous_pi
   intro x
   change Continuous (fun g : G.Points A => (g⁻¹) x)
-  simpa only [inv_apply] using evaluation_continuous G A (HopfAlgebra.antipode k x)
+  simpa only [inv_apply] using! evaluation_continuous G A (HopfAlgebra.antipode k x)
 
  theorem evaluationTopology_isTopologicalGroup : IsTopologicalGroup (G.Points A) where
   continuous_mul := evaluationTopology_continuous_mul G A

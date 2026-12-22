@@ -62,7 +62,7 @@ theorem fullAdelicOriginalLimitPoint_restrictionKernel
     apply awayIntegralLevelMatrixHom_injective p hp
     rw [awayIntegralMatrixToLevel_matrix,map_one]
   have h := fullAdelicOriginalLimitPoint_integral p hp h3p J g u
-  simpa only [hparam,awayIndependentRationalIntegralLimitMap_one,Category.comp_id] using h.symm
+  simpa only [hparam,awayIndependentRationalIntegralLimitMap_one,Category.comp_id] using! h.symm
 
 /-- Same theorem for the already-constructed full represented native action. -/
 theorem fullAdelicOriginalLimitPoint_integral_fullAction (hp5 : 5 ≤ p)

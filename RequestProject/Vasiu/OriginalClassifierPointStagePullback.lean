@@ -80,7 +80,7 @@ theorem classifierPointStagePullbackIso_section
         (originalStageIntrinsicSection R D P).val ≫
           pullback.fst (universalAbelianScheme R).hom (originalStageCoefficientMap R D)
     rw [originalStageIntrinsicSection_projection]
-    simpa only [classifierProjectedSection_val] using hU
+    simpa only [classifierProjectedSection_val] using! hU
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.classifierPointStagePullbackIso_marked

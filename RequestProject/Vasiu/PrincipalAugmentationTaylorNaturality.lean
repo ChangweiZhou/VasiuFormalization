@@ -47,7 +47,7 @@ theorem principalAugmentationDividedRemainder_naturality
     _ = φ x := congrArg φ (principalAugmentationDividedRemainder_spec σ ht hI x)
     _ = algebraMap B D (σ x) +
         φ t * principalAugmentationDividedRemainder τ hφt hJ (φ x) := by
-      simpa only [hφ x] using
+      simpa only [hφ x] using!
         (principalAugmentationDividedRemainder_spec τ hφt hJ (φ x)).symm
 
 /-- Every coefficient from actual repeated division is preserved. -/

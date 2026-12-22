@@ -111,7 +111,7 @@ def levelHom (P : LevelModuliPackageAbs A D) (P' : LevelModuliPackageAbs A D')
 theorem levelHom_id (P : LevelModuliPackageAbs A D) :
     levelHom P P (ModuliForget.id D) = AlgHom.id A P.B₀ := by
   refine (P.classify_unique _ (AlgHom.id A P.B₀) ?_).symm.trans rfl
-  simpa using D.map_id P.B₀ P.univ
+  simpa using! D.map_id P.B₀ P.univ
 
 /-- **The transition maps compose**: forgetting in two stages is forgetting
 once.  This is the functoriality of the finite-level tower. -/
@@ -133,14 +133,14 @@ def packageEquiv (P Q : LevelModuliPackageAbs A D) : P.B₀ ≃ₐ[A] Q.B₀ whe
     have h : (Q.classify P.univ).comp (P.classify Q.univ) = AlgHom.id A P.B₀ := by
       refine P.algHom_ext _ _ ?_
       rw [D.map_comp, P.map_classify, Q.map_classify]
-      simpa using (D.map_id P.B₀ P.univ).symm
+      simpa using! (D.map_id P.B₀ P.univ).symm
     exact congrArg (fun φ => (φ : P.B₀ →ₐ[A] P.B₀) x) h
   right_inv := by
     intro x
     have h : (P.classify Q.univ).comp (Q.classify P.univ) = AlgHom.id A Q.B₀ := by
       refine Q.algHom_ext _ _ ?_
       rw [D.map_comp, Q.map_classify, P.map_classify]
-      simpa using (D.map_id Q.B₀ Q.univ).symm
+      simpa using! (D.map_id Q.B₀ Q.univ).symm
     exact congrArg (fun φ => (φ : Q.B₀ →ₐ[A] Q.B₀) x) h
   map_mul' := map_mul _
   map_add' := map_add _
@@ -349,7 +349,7 @@ def trivialPackage (A : Type u) [CommRing A] : LevelModuliPackageAbs A (trivialD
   univ := PUnit.unit
   represents := fun T _ _ _ =>
     ⟨Algebra.ofId A T, rfl, fun φ _ => AlgHom.ext fun a => by
-      simpa [Algebra.ofId] using φ.commutes a⟩
+      simpa [Algebra.ofId] using! φ.commutes a⟩
 
 /-- **The tower machinery is inhabited**: the constant tower on the one-point
 moduli datum, indexed by an infinite directed poset.  Its inverse limit is

@@ -71,7 +71,7 @@ noncomputable def determinantAlgHom : LaurentPolynomial ℚ →ₐ[ℚ] C :=
         (Matrix.det (GeneralLinearCoordinate.universalMatrixUnit (Fin 2) ℚ :
           Matrix (Fin 2) (Fin 2) C)) := by
     symm
-    simpa [RingHom.mapMatrix_apply] using
+    simpa [RingHom.mapMatrix_apply] using!
       RingHom.map_det
         (Algebra.TensorProduct.includeLeft : C →ₐ[ℚ] C ⊗[ℚ] C).toRingHom
         (GeneralLinearCoordinate.universalMatrixUnit (Fin 2) ℚ :
@@ -84,7 +84,7 @@ noncomputable def determinantAlgHom : LaurentPolynomial ℚ →ₐ[ℚ] C :=
         (Matrix.det (GeneralLinearCoordinate.universalMatrixUnit (Fin 2) ℚ :
           Matrix (Fin 2) (Fin 2) C)) := by
     symm
-    simpa [RingHom.mapMatrix_apply] using
+    simpa [RingHom.mapMatrix_apply] using!
       RingHom.map_det
         (Algebra.TensorProduct.includeRight : C →ₐ[ℚ] C ⊗[ℚ] C).toRingHom
         (GeneralLinearCoordinate.universalMatrixUnit (Fin 2) ℚ :

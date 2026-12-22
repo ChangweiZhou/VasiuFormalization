@@ -39,7 +39,7 @@ theorem nativeCyclicGluedQuotientProjection_isPullback (b : Fin 2) :
       (nativeCyclicGluedQuotientProjection W n hu P Q hn hb) := by
   apply IsOpenImmersion.isPullback _ _ _ _
     (nativeCyclicLocalQuotientProjection_glued W n hu P Q hn hb b)
-  simpa only [Scheme.Opens.opensRange_ι] using
+  simpa only [Scheme.Opens.opensRange_ι] using!
     nativeCyclicGluedQuotientProjection_preimage W n hu P Q hn hb b
 
 theorem nativeCyclicLocalQuotientProjection_finiteEtale_surjective (b : Fin 2) :

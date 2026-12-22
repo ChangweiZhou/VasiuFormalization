@@ -60,7 +60,7 @@ theorem isOpen_summandRange (i : ι) : IsOpen (summandRange X i) :=
 theorem exists_mem_summandRange (z : (∐ X : Scheme.{0})) :
     ∃ i, z ∈ summandRange X i := by
   obtain ⟨p, rfl⟩ := (AlgebraicGeometry.sigmaMk X).surjective z
-  exact ⟨p.1, p.2, by simpa using (AlgebraicGeometry.sigmaMk_mk X p.1 p.2).symm⟩
+  exact ⟨p.1, p.2, by simpa using! (AlgebraicGeometry.sigmaMk_mk X p.1 p.2).symm⟩
 
 /-- Distinct summands of a coproduct of schemes are disjoint. -/
 theorem summandRange_disjoint {i j : ι} (h : i ≠ j) :
@@ -106,7 +106,7 @@ theorem exists_index_of_isPreconnected (u : G ⟶ ∐ X) {P : Set G}
     intro x _
     obtain ⟨j, hj⟩ := exists_mem_summandRange X (u.base x)
     by_cases hji : j = i
-    · exact Or.inl (by simpa [hV, summandPreimage, hji] using hj)
+    · exact Or.inl (by simpa [hV, summandPreimage, hji] using! hj)
     · refine Or.inr ?_
       simp only [hW, Set.mem_iUnion, Set.mem_setOf_eq]
       exact ⟨j, hji, hj⟩
@@ -139,7 +139,7 @@ theorem componentPreimage_isPreconnected (hY : ∀ y : Y, IsDomain (Y.presheaf.s
   haveI := hqo
   have himg : q.base '' componentPreimage q y =
       Set.range q.base ∩ irreducibleComponent y := by
-    simpa [componentPreimage, Set.inter_comm] using
+    simpa [componentPreimage, Set.inter_comm] using!
       (Set.image_preimage_eq_inter_range (f := q.base) (t := irreducibleComponent y))
   have hopen : IsOpen (Set.range q.base ∩ irreducibleComponent y) :=
     (q.isOpenEmbedding.isOpen_range).inter (isOpen_irreducibleComponent hY y)
@@ -215,7 +215,7 @@ def groupOpen (i : ι) : Y.Opens := by
   refine ⟨irreducibleComponent y, ?_, isOpen_irreducibleComponent D.domainStalks y,
     mem_irreducibleComponent⟩
   intro z hz
-  simpa [Set.mem_setOf_eq, D.groupIndex_eq_of_mem_irreducibleComponent hz] using hy
+  simpa [Set.mem_setOf_eq, D.groupIndex_eq_of_mem_irreducibleComponent hz] using! hy
 
 @[simp] theorem mem_groupOpen {i : ι} {y : Y} :
     y ∈ D.groupOpen i ↔ D.groupIndex y = i := Iff.rfl

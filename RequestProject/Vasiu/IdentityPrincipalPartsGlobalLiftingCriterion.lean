@@ -68,7 +68,7 @@ theorem identityPrincipalParts_global_lifting_criterion
     rw [map_zero]
     exact (A.identityPrincipalParts_section_eq_zero_of_disjoint_image W
       (fun p hp => hp.2) n _).symm
-  simpa only [map_zero, sub_zero] using
+  simpa only [map_zero, sub_zero] using!
     A.identityPrincipalParts_lift_iff_cech_coboundary n (A.hom ⁻¹ᵁ V) U.1 W
       hUV inf_le_left hcover z x 0 hx hy
 

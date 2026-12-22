@@ -36,7 +36,7 @@ theorem universalAbelianScheme_exists_arbitrary_geometricBasis
       (universalCurve R)).torsion n).hom :=
     universalAbelianScheme_torsion_etale R n hn
   have hnK : (n : K) ≠ 0 := by
-    have hunit : IsUnit (n : K) := by simpa only [map_natCast] using hn.map f
+    have hunit : IsUnit (n : K) := by simpa only [map_natCast] using! hn.map f
     exact hunit.ne_zero
   exact WeierstrassCubic.exists_geometricDrinfeldBasis (universalCurve R) f n hnK
 

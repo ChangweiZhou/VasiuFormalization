@@ -25,12 +25,12 @@ noncomputable def rationalPadicIntegralSet (p : ℕ) [Fact p.Prime] :
 
 theorem rationalPadicIntegralSet_isCompact (p : ℕ) [Fact p.Prime] :
     IsCompact (rationalPadicIntegralSet p) := by
-  simpa [rationalPadicIntegralSet, Metric.closedBall, dist_eq_norm] using
+  simpa [rationalPadicIntegralSet, Metric.closedBall, dist_eq_norm] using!
     (isCompact_closedBall (0 : ℚ_[p]) 1)
 
 theorem rationalPadicIntegralSet_isOpen (p : ℕ) [Fact p.Prime] :
     IsOpen (rationalPadicIntegralSet p) := by
-  simpa [rationalPadicIntegralSet, Metric.closedBall, dist_eq_norm] using
+  simpa [rationalPadicIntegralSet, Metric.closedBall, dist_eq_norm] using!
     (IsUltrametricDist.isOpen_closedBall (x := (0 : ℚ_[p])) one_ne_zero)
 
 section
@@ -217,7 +217,7 @@ theorem matrixIntegral_inv {g : MatrixGroup p}
     (hg : matrixIntegral p g) : matrixIntegral p g⁻¹ := by
   constructor
   · exact hg.2
-  · simpa [matrixIntegral] using hg.1
+  · simpa [matrixIntegral] using! hg.1
 
 noncomputable def matrixIntegralSubgroup : Subgroup (MatrixGroup p) where
   carrier := {g | matrixIntegral p g}
@@ -603,7 +603,7 @@ theorem polynomialEval_continuous
     exact continuous_pi fun ij => (firstMatrix_continuous p).matrix_elem ij.1 ij.2
   have h := (MvPolynomial.continuous_eval
     (q.map (algebraMap ℚ ℚ_[p]))).comp hcoords
-  simpa [GeneralLinearCoordinate.polynomialEval] using h
+  simpa [GeneralLinearCoordinate.polynomialEval] using! h
 
 theorem inverseDet_continuous :
     Continuous (fun z : InversePairs p =>
@@ -720,7 +720,7 @@ theorem integralLevel_isCompact :
   letI : TopologicalSpace
       (ModularCurveShimura.rationalGroup.Points ℚ_[p]) := pointTopology p
   rw [← inversePairPoint_range]
-  simpa only [Set.image_univ] using
+  simpa only [Set.image_univ] using!
     (isCompact_univ.image (inversePairPoint_continuous p))
 
 theorem fixedCoverPAdicLevel_isCompactOpen :

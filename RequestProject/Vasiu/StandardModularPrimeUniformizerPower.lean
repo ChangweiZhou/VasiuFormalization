@@ -11,7 +11,7 @@ theorem modularBasePrime_prime_not_mem_maximal_sq :
   intro hm
   rw [modularBasePrime_maximalIdeal, Ideal.span_singleton_pow, Ideal.mem_span_singleton] at hm
   have hd : (p : IntLocalizedAt p hp) ^ 2 ∣ p := by
-    simpa only [map_pow, map_natCast] using map_dvd (modularBasePrimeRingEquiv p hp) hm
+    simpa only [map_pow, map_natCast] using! map_dvd (modularBasePrimeRingEquiv p hp) hm
   apply intLocalizedAt_prime_not_mem_maximal_sq p hp
   rw [intLocalizedAt_maximalIdeal, Ideal.span_singleton_pow, Ideal.mem_span_singleton]
   exact hd

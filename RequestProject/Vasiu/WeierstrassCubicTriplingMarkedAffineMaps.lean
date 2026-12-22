@@ -25,7 +25,7 @@ def markedTargetEval : AffineCoordinateRing (curve a1 a3) →+* A :=
       rcases Set.mem_singleton_iff.mp hb with rfl
       change (curve a1 a3).toAffine.Equation p q
       rw [WeierstrassCurve.Affine.equation_iff]
-      simpa [curve] using hP
+      simpa [curve] using! hP
     exact fun _ hb => hle hb)
 
 @[simp] theorem markedTargetEval_base (a : A) :
@@ -212,7 +212,7 @@ theorem fibreLocalizedEvaluation_inversePsi :
         (algebraMap A (AffineMarkedFibreRing a1 a3 p) a3) (fibreRoot a1 a3 p) *
       fibreLocalizedEvaluation a1 a3 p q hΔ hP hD (inversePsi a1 a3) = 1 := by
   have h := congrArg (fibreLocalizedEvaluation a1 a3 p q hΔ hP hD) (psi_mul_inversePsi a1 a3)
-  simpa only [map_mul, map_one, fibreLocalizedEvaluation_source, fibreAffineEvaluation_psi] using h
+  simpa only [map_mul, map_one, fibreLocalizedEvaluation_source, fibreAffineEvaluation_psi] using! h
 
 /-- Extensionality at the actual affine Weierstrass generators. -/
 theorem affineCoordinateRing_hom_ext {B : Type u} [CommRing B]

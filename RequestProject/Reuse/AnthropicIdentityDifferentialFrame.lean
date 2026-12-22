@@ -60,7 +60,7 @@ theorem exists_identityDifferentialFrame :
     intro x hx
     change LG.identitySection.base x ∈ U
     have hxx : x = x₀ := Subsingleton.elim _ _
-    simpa only [hxx] using hxU
+    simpa only [hxx] using! hxU
   let i := homOfLE (show (⊤ : (Spec (CommRingCat.of K)).Opens) ≤
       LG.identitySection ⁻¹ᵁ U by rw [htop])
   refine ⟨LG.identityDifferentials.presheaf.map i.op

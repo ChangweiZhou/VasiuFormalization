@@ -28,7 +28,7 @@ theorem coefficientStageScalarMapExtension_surjective
     | add x y hx hy => exact g.range.add_mem hx hy
     | tmul d c =>
       have hh := g.range.smul_mem (hone c) d
-      simpa only [TensorProduct.smul_tmul',smul_eq_mul,mul_one] using hh
+      simpa only [TensorProduct.smul_tmul',smul_eq_mul,mul_one] using! hh
   exact hy
 
 end VasiuICM

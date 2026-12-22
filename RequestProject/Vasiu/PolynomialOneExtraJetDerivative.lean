@@ -17,7 +17,7 @@ theorem derivative_mem_xPowerIdeal (N : ℕ) {p : Polynomial K}
   apply Ideal.mem_span_singleton.mpr
   have h := Polynomial.pow_sub_one_dvd_derivative_of_pow_dvd
     (Ideal.mem_span_singleton.mp hp)
-  simpa only [Nat.add_one_sub_one] using h
+  simpa only [Nat.add_one_sub_one] using! h
 
 theorem derivative_mem_parameterIdealPower (N : ℕ) {p : Polynomial K}
     (hp : p ∈ (Ideal.span {(Polynomial.X : Polynomial K)}) ^ (N + 1)) :

@@ -71,7 +71,7 @@ theorem kummerAlgebra_isEtale_of_exponent_zero
   let fromP : P.Ring →ₐ[R] AdjoinRoot P.f := P.lift (AdjoinRoot.root P.f) hHasMapRoot
   let toP : AdjoinRoot P.f →ₐ[R] P.Ring :=
     AdjoinRoot.liftAlgHom P.f (Algebra.ofId R P.Ring) P.X (by
-      simpa [aeval_def, Algebra.ofId] using P.hasMap_X.1)
+      simpa [aeval_def, Algebra.ofId] using! P.hasMap_X.1)
   have e : P.Ring ≃ₐ[R] AdjoinRoot P.f := by
     refine AlgEquiv.ofAlgHom fromP toP ?_ ?_
     · apply AdjoinRoot.algHom_ext

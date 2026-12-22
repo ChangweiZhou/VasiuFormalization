@@ -82,7 +82,7 @@ theorem mem_range_lieToAmbientQuotient_iff (x : H) :
   constructor <;> intro h
   · obtain ⟨a, ha, haz⟩ := h
     rw [Submodule.mem_sup]
-    exact ⟨a, ha, x - a, by simpa [sub_eq_neg_add] using q.neg_mem haz⟩
+    exact ⟨a, ha, x - a, by simpa [sub_eq_neg_add] using! q.neg_mem haz⟩
   · rw [Submodule.mem_sup] at h
     obtain ⟨y, hy, z, hz, hx⟩ := h
     refine ⟨y, hy, ?_⟩

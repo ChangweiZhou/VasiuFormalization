@@ -36,7 +36,7 @@ theorem normalCoordinateDividedRealization_span (D0 : Q0 →ₛₗ[σ] C)
   have hh : e.symm v ∈ Submodule.span A (Set.range D0) := by rw [hD]; trivial
   have he := hle hh
   change e (e.symm v) ∈ Submodule.span A (Set.range D) at he
-  simpa only [e.apply_symm_apply] using he
+  simpa only [e.apply_symm_apply] using! he
 
 theorem normalCoordinateDividedRealization_action (D0 : Q0 →ₛₗ[σ] C)
     (F0 : C →ₛₗ[σ] C) (F : P →ₛₗ[σ] P) (δ : I →ₛₗ[σ] A)

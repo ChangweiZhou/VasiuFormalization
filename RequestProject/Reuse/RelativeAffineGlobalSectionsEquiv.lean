@@ -13,7 +13,7 @@ def affinePointRingEquiv (Y : Scheme.{u}) (A : CommRingCat.{u}) :
   toFun g := ((ΓSpec.adjunction.homEquiv Y (op A)).symm g).unop
   invFun q := (ΓSpec.adjunction.homEquiv Y (op A)) q.op
   left_inv g := by
-    simpa only [Quiver.Hom.op_unop] using
+    simpa only [Quiver.Hom.op_unop] using!
       (ΓSpec.adjunction.homEquiv Y (op A)).apply_symm_apply g
   right_inv q := by simp
 
@@ -21,7 +21,7 @@ theorem affinePointRingEquiv_apply (Y : Scheme.{u}) (A : CommRingCat.{u}) (g : Y
     affinePointRingEquiv Y A g = (Scheme.ΓSpecIso A).inv ≫ g.appTop := by
   have h := ΓSpecIso_inv_ΓSpec_adjunction_homEquiv
     (((ΓSpec.adjunction.homEquiv Y (op A)).symm g).unop)
-  simpa only [Quiver.Hom.op_unop, Equiv.apply_symm_apply] using h.symm
+  simpa only [Quiver.Hom.op_unop, Equiv.apply_symm_apply] using! h.symm
 
 /-- Pullback of global sections is the literal source naturality map. -/
 theorem affinePointRingEquiv_precomp {Y Z : Scheme.{u}} (A : CommRingCat.{u})

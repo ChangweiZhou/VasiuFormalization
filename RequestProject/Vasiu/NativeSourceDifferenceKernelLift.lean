@@ -46,7 +46,7 @@ local notation "S" => Spec (CommRingCat.of R)
   have hh := congrArg (fun f => f ≫ H.hom)
     (pullback.condition (f := A.val ≫ φ.left) (g := B.val ≫ φ.left))
   have hφ : φ.left ≫ H.hom = G.hom := φ.w
-  simpa only [Category.assoc, hφ, A.property, B.property, Category.comp_id] using hh
+  simpa only [Category.assoc, hφ, A.property, B.property, Category.comp_id] using! hh
 
  def sourceImageOverlapLeft (φ : G.overObj ⟶ H.overObj)
     (A B : SchemeHomOver (𝟙 S) G.hom) :
@@ -74,7 +74,7 @@ local notation "S" => Spec (CommRingCat.of R)
   apply Over.OverMorphism.ext
   change (pullback.fst (A.val ≫ φ.left) (B.val ≫ φ.left) ≫ A.val) ≫ φ.left =
     (pullback.snd (A.val ≫ φ.left) (B.val ≫ φ.left) ≫ B.val) ≫ φ.left
-  simpa only [Category.assoc] using
+  simpa only [Category.assoc] using!
     (pullback.condition (f := A.val ≫ φ.left) (g := B.val ≫ φ.left))
 
  def sourceImageOverlapDifferenceKernelLift (φ : G.overObj ⟶ H.overObj) [IsMonHom φ]

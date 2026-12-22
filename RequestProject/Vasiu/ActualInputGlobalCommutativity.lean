@@ -24,5 +24,5 @@ theorem inputGlobalCommutativity :
     (inputGlobalMultiplication R i O A I) (inputCanonicalPairMap_mul R i O A I a)
   change inputCanonicalPairMap R i O A I a ≫ _ = inputCanonicalPairMap R i O A I a ≫ _ at h
   have h' := congrArg (fun f => (inputProductPatchIso R i O A I a).hom ≫ f) h
-  simpa only [← Category.assoc, inputCanonicalPairMap_comparison] using h'
+  simpa only [← Category.assoc, inputCanonicalPairMap_comparison] using! h'
 end VasiuICM.TypedActualInputGlue

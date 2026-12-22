@@ -20,7 +20,7 @@ theorem projectiveSectionCompatible_symm {X : Scheme.{u}} {U V : X.Opens}
   have hh := congrArg (fun z => X.presheaf.map (homOfLE hle).op z) h
   change X.presheaf.map (homOfLE inf_le_left).op t =
     X.presheaf.map (homOfLE inf_le_right).op s
-  simpa only [projectiveSectionCompatible,← CommRingCat.comp_apply,← Functor.map_comp] using hh.symm
+  simpa only [projectiveSectionCompatible,← CommRingCat.comp_apply,← Functor.map_comp] using! hh.symm
 
 theorem projectiveSectionCompatible_of_restrict_eq {X : Scheme.{u}}
     {U V W : X.Opens} (hU : W ≤ U) (hV : W ≤ V) (hW : U ⊓ V ≤ W)
@@ -28,7 +28,7 @@ theorem projectiveSectionCompatible_of_restrict_eq {X : Scheme.{u}}
     (h : X.presheaf.map (homOfLE hU).op s = X.presheaf.map (homOfLE hV).op t) :
     projectiveSectionCompatible U V s t := by
   have hh := congrArg (fun z => X.presheaf.map (homOfLE hW).op z) h
-  simpa only [projectiveSectionCompatible,← CommRingCat.comp_apply,← Functor.map_comp] using hh
+  simpa only [projectiveSectionCompatible,← CommRingCat.comp_apply,← Functor.map_comp] using! hh
 
 theorem projectiveSignedTwo_eq_zero {A : Type*} [AddCommGroup A] (a : Fin 2 → A)
     (h : (∑ j : Fin 2, (-1 : ℤ)^j.val • a j) = 0) : a 0 = a 1 := by

@@ -251,7 +251,7 @@ private theorem algAssoc_apply_eq
     intro a b c
     rfl
   have := LinearMap.congr_fun key w
-  simpa only [AlgEquiv.toLinearMap_apply, LinearEquiv.coe_coe] using this
+  simpa only [AlgEquiv.toLinearMap_apply, LinearEquiv.coe_coe] using! this
 
 /-- Tensoring the descended comultiplication into the first factor agrees
 with the linear `rTensor`. -/
@@ -830,7 +830,7 @@ private theorem algAssoc_apply_eq
     intro a b c
     rfl
   have := LinearMap.congr_fun key w
-  simpa only [AlgEquiv.toLinearMap_apply, LinearEquiv.coe_coe] using this
+  simpa only [AlgEquiv.toLinearMap_apply, LinearEquiv.coe_coe] using! this
 
 /-- Tensoring the reduced descended comultiplication into the first factor
 agrees with the linear `rTensor`. -/
@@ -1251,12 +1251,12 @@ noncomputable def quotientIndexedAffineGroupDescentEffectivityOfFlat
       O π hπ R₀ R M₀ G Chart I h D a s
   chartCounit_compat := by
     intro a s
-    simpa using
+    simpa using!
       chartBaseMap_descendedAffineGroupOfFlat_counit
         O π hπ R₀ R M₀ G Chart I h D a s
   chartAntipode_compat := by
     intro a s
-    simpa using
+    simpa using!
       chartEvaluation_descendedAffineGroupOfFlat_antipode
         O π hπ R₀ R M₀ G Chart I h D a s
 

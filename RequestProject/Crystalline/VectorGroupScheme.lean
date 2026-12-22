@@ -81,11 +81,11 @@ lemma isMonHom_homMk {f : G.carrier ⟶ H.carrier} (hf : f ≫ H.hom = G.hom)
     IsMonHom (homMkOver G H hf) where
   one_hom := by
     apply Over.OverMorphism.ext
-    simpa using h1
+    simpa using! h1
   mul_hom := by
     apply Over.OverMorphism.ext
     rw [Over.comp_left, Over.comp_left, Over.tensorHom_left]
-    simpa using h2
+    simpa using! h2
 
 end MonHom
 

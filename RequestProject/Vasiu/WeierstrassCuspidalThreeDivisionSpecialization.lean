@@ -24,7 +24,7 @@ lemma cusp_threeDivision_point_origin {k : Type*} [Field k] (h3 : (3 : k) ≠ 0)
     (hy : (cusp (F := k)).toAffine.Equation x y) : x = 0 ∧ y = 0 := by
   have hx0 := cusp_threeDivision_root_zero h3 hx
   refine ⟨hx0, ?_⟩
-  have hy0 : y ^ 2 = 0 := by simpa [cusp_equation, hx0] using hy
+  have hy0 : y ^ 2 = 0 := by simpa [cusp_equation, hx0] using! hy
   exact eq_zero_of_pow_eq_zero hy0
 
 /-- Actual specialization of integral coordinates under a ring homomorphism.

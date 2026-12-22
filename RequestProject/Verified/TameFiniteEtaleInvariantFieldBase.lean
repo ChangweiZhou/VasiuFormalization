@@ -91,9 +91,9 @@ theorem isSeparable_quotient_of_subalgebra_of_etale
     intro x hx
     obtain ⟨c, rfl⟩ := Ideal.Quotient.mk_surjective x
     have hmem : (C.val c) ∈ Q := by
-      simpa [hf, Ideal.quotientMapₐ, Ideal.quotientMap, Ideal.Quotient.eq_zero_iff_mem] using hx
+      simpa [hf, Ideal.quotientMapₐ, Ideal.quotientMap, Ideal.Quotient.eq_zero_iff_mem] using! hx
     have hc : c ∈ m := by rw [← hQc]; exact hmem
-    simpa [Ideal.Quotient.eq_zero_iff_mem] using hc
+    simpa [Ideal.Quotient.eq_zero_iff_mem] using! hc
   constructor
   intro x
   have hsep : IsSeparable K (f x) := Algebra.IsSeparable.isSeparable K (f x)

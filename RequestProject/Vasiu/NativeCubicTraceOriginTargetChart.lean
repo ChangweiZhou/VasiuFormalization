@@ -33,8 +33,8 @@ theorem traceOrigin_targetYEquation :
   have he : f ∘ ![u,1,v] = (f v) • ![X,Y,1] := by
     funext i
     fin_cases i
-    · simpa [smul_eq_mul, mul_comm] using hX.symm
-    · simpa [smul_eq_mul, mul_comm] using hY.symm
+    · simpa [smul_eq_mul, mul_comm] using! hX.symm
+    · simpa [smul_eq_mul, mul_comm] using! hY.symm
     · simp [smul_eq_mul]
   rw [he]
   exact (WeierstrassCurve.Projective.equation_smul ![X,Y,1] hv).mpr hp
@@ -66,7 +66,7 @@ theorem traceOriginTargetY_genericComparison :
     simp only [negationAffineLift_base, RingHom.comp_apply, traceOriginTargetYRingHom_base]
   · simpa only [negationAffineLift_X, RingHom.comp_apply, traceOriginTargetYRingHom_U,
       traceOriginTargetYRingHom_V] using hX
-  · simpa only [negationAffineLift_Y, RingHom.comp_apply, traceOriginTargetYRingHom_V] using hY
+  · simpa only [negationAffineLift_Y, RingHom.comp_apply, traceOriginTargetYRingHom_V] using! hY
 
 /-- Once the actual origin augmentation kills U,V and preserves the original
 scalars, its target point is exactly the original origin. -/

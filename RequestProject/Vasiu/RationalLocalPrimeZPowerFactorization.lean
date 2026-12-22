@@ -17,7 +17,7 @@ theorem rationalLocal_field_unit_mul_prime_zpow (v : HeightOneSpectrum ℤ)
     obtain ⟨n,u,hu⟩ := rationalLocal_unit_mul_prime_pow v ⟨x,hmem⟩ ht
     refine ⟨(n : ℤ),u,?_⟩
     have hh := congrArg (fun a : A => (a : v.adicCompletion ℚ)) hu
-    simpa using hh
+    simpa using! hh
   · have ht : (⟨x⁻¹,hinv⟩ : A) ≠ 0 := by
       intro h
       exact inv_ne_zero hx (congrArg Subtype.val h)
@@ -29,7 +29,7 @@ theorem rationalLocal_field_unit_mul_prime_zpow (v : HeightOneSpectrum ℤ)
       apply eq_inv_of_mul_eq_one_left
       exact_mod_cast u.inv_val
     have h := congrArg Inv.inv hh
-    simpa [huinv, mul_comm, mul_inv_rev] using h
+    simpa [huinv, mul_comm, mul_inv_rev] using! h
 
 end VasiuICM
 #print axioms VasiuICM.rationalLocal_field_unit_mul_prime_zpow

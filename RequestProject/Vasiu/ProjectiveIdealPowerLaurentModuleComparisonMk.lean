@@ -48,7 +48,7 @@ theorem exists_projectiveIdealPowerLaurentModuleEquiv_mk (n : ℕ)
     letI := (projectiveIdealPowerOriginalStructure N R I a n).sectionsAlgebra
       (projectiveIdealPowerClosedMap N R I a n ⁻¹ᵁ U.1)
     have hr := (projectiveIdealPowerImageChartSectionsAlgEquiv N R I a n U.1).commutes r
-    simpa only [projectiveIdealPowerOriginalStructure_readback] using hr
+    simpa only [projectiveIdealPowerOriginalStructure_readback] using! hr
   let E := (coefficientAdicQuotientCongr (a^(n+1)) eI.symm.toLinearEquiv).trans
     (eA.trans (eImage.symm.toLinearEquiv.trans eK.toLinearEquiv))
   refine ⟨E,?_⟩

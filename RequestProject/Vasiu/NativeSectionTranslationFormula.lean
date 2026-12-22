@@ -24,7 +24,7 @@ theorem sectionTranslationIso_hom_formula :
   change (𝟙 G.carrier) ≫ (G.sectionTranslationIso P).hom =
     pullback.lift (𝟙 G.carrier) (G.hom ≫ P.val)
       (by simp only [Category.id_comp,Category.assoc,P.property,Category.comp_id]) ≫ G.mul at hh
-  simpa only [Category.id_comp] using hh
+  simpa only [Category.id_comp] using! hh
 
 #print axioms sectionTranslationIso_hom_formula
 end VasiuICM.CommGroupSchemeOver

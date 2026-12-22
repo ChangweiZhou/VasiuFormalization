@@ -17,7 +17,7 @@ theorem originalReductionKernelMap_one :
   let G := (universalAbelianScheme R).toCommGroupSchemeOver
   apply E.points_ext
   · rw [originalReductionKernelMap_over,E.baseMap_eq_spec]
-  · simpa only [Category.id_comp] using E.baseMap_eq_spec
+  · simpa only [Category.id_comp] using! E.baseMap_eq_spec
   · rw [originalReductionKernelMap_first,Category.id_comp]
     exact congrArg Subtype.val (G.matrixFirstSection_one E.baseMap E.first E.second j.two_le)
   · rw [originalReductionKernelMap_second,Category.id_comp]

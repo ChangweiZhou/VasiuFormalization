@@ -39,7 +39,7 @@ theorem sectionTranslation_coefficient
         pullback.lift_fst,pullback.lift_fst_assoc,Category.id_comp,Category.comp_id]
     · simp only [L',L,Category.assoc,projectiveSquareCoefficientMap_snd,pullback.lift_snd,pullback.lift_snd_assoc]
       rw [hP]
-      simpa only [Category.assoc] using
+      simpa only [Category.assoc] using!
         congrArg (fun k => k ≫ P.val) (projectiveCoefficientMap_over W f).symm
   calc
     (L' ≫ projectiveAddition (W.map f)) ≫ projectiveCoefficientMap W f =

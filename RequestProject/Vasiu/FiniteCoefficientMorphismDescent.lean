@@ -20,7 +20,7 @@ variable {D R : Type u} [CommRing D] [CommRing R] [Algebra D R]
   obtain ⟨i,g,hg,hgp⟩ := Scheme.exists_π_app_comp_eq_of_locallyOfFinitePresentation
     (finiteCoefficientBaseChangeDiagram (R := R) p) (finiteCoefficientBaseChangeToFixedBase p) q
     (finiteCoefficientBaseChangeCone p) (finiteCoefficientBaseChangeConeIsLimit p) a
-    (by simpa only [ha] using finiteCoefficientBaseChangeCone_toFixedBase (R := R) p)
+    (by simpa only [ha] using! finiteCoefficientBaseChangeCone_toFixedBase (R := R) p)
   exact ⟨i.unop.1,i.unop.2,g,hg,hgp⟩
 
 end VasiuICM

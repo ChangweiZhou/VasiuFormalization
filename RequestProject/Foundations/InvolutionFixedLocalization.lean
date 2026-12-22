@@ -89,9 +89,9 @@ theorem isLocalization_fixed (M : Submonoid R)
     (fixedMap sigma tau hcompat).toRingHom.toAlgebra
   let v : R := ↑(h2.unit⁻¹)
   have hv : v * 2 = 1 := by
-    simpa only [v, h2.unit_spec] using h2.unit.inv_mul
+    simpa only [v, h2.unit_spec] using! h2.unit.inv_mul
   have hvA : algebraMap R A v * 2 = 1 := by
-    simpa only [map_mul, map_ofNat, map_one] using congrArg (algebraMap R A) hv
+    simpa only [map_mul, map_ofNat, map_one] using! congrArg (algebraMap R A) hv
   refine { map_units := ?_, surj := ?_, exists_of_eq := ?_ }
   · intro s
     apply isUnit_of_isUnit_val tau
@@ -118,7 +118,7 @@ theorem isLocalization_fixed (M : Submonoid R)
       dsimp only [a']
       rw [map_mul, map_add, ← hcompat a, hafix, ← two_mul, ← mul_assoc]
       have hvB : algebraMap A B (algebraMap R A v) * 2 = 1 := by
-        simpa only [map_mul, map_ofNat, map_one] using congrArg (algebraMap A B) hvA
+        simpa only [map_mul, map_ofNat, map_one] using! congrArg (algebraMap A B) hvA
       rw [hvB, one_mul]
     refine ⟨⟨⟨a', ha'⟩, ⟨algebraMap R (fixed sigma) r, ⟨r, hr, rfl⟩⟩⟩, ?_⟩
     apply Subtype.ext

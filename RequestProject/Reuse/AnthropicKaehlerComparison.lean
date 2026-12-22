@@ -42,7 +42,7 @@ theorem isPullback_comp
     (hψ : IsPullback ψ gY gZ (Spec.map (CommRingCat.ofHom (algebraMap A B))))
     (hφ : IsPullback φ gX gY (Spec.map (CommRingCat.ofHom (algebraMap B C)))) :
     IsPullback (φ ≫ ψ) gX gZ (Spec.map (CommRingCat.ofHom (algebraMap A C))) := by
-  simpa only [specMap_algebraMap_comp] using hφ.paste_horiz hψ
+  simpa only [specMap_algebraMap_comp] using! hφ.paste_horiz hψ
 
 open Scheme.Hom AnthropicKaehlerComposition
 

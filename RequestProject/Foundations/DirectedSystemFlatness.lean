@@ -84,7 +84,7 @@ theorem _root_.Module.Flat.of_directedSystem [∀ i, Module.Flat R (N i)]
     simp only [map_sum, map_smul, hn, hfx]
   obtain ⟨j, hij, hj⟩ := hker i _ hzero
   have hrel : ∑ k, f k • t i j hij (n k) = 0 := by
-    simpa only [map_sum, map_smul] using hj
+    simpa only [map_sum, map_smul] using! hj
   obtain ⟨k, a, y, hy, ha⟩ := Module.Flat.isTrivialRelation_of_sum_smul_eq_zero hrel
   refine ⟨k, a, fun c => g j (y c), fun c => ?_, ha⟩
   have hyc : t i j hij (n c) = ∑ d, a c d • y d := hy c

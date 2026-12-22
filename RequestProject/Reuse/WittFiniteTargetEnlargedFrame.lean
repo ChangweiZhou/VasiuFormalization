@@ -28,7 +28,7 @@ theorem wittFiniteTargetEnlargedDivided_span_range :
     Submodule.subset_span ⟨submoduleSupAddition B B I K (e,0),he.trans he1⟩
   apply top_unique
   intro a ha
-  simpa only [smul_eq_mul,mul_one] using
+  simpa only [smul_eq_mul,mul_one] using!
     (Submodule.span B (Set.range (wittFiniteTargetEnlargedDivided p k n hn hp))).smul_mem a h1
 
 def wittFiniteTargetEnlargedFrameData : FrobeniusFrameData p B (I ⊔ K) σ where

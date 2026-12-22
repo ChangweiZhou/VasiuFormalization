@@ -41,7 +41,7 @@ theorem graphKer_comap_projectiveCoefficientTestIso
     infer_instance
   apply DrinfeldCarrierTransport.ker_comap_of_isPullback (a := 𝟙 X)
   exact IsPullback.of_vert_isIso
-    ⟨by simpa using graphOver_comp_projectiveCoefficientTestIso W f t a ha⟩
+    ⟨by simpa using! graphOver_comp_projectiveCoefficientTestIso W f t a ha⟩
 
 theorem prodKerGraph_comap_projectiveCoefficientTestIso {n : ℕ}
     (a : Fin n → (X ⟶ projectiveScheme (W.map f)))

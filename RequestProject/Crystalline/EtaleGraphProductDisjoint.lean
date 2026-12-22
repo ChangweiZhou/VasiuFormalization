@@ -32,7 +32,7 @@ theorem ideal_eq_top_of_regular_mem_span_mul {R : Type u} [CommRing R]
 theorem graphProduct_eval_comp_eq {X Y Z : Scheme.{u}}
     (a : X ⟶ Y) (b : Y ⟶ Z) (c : X ⟶ Z) (h : a ≫ b = c) (x : X) :
     b (a x) = c x := by
-  simpa only [Scheme.Hom.comp_apply] using congrArg (fun m : X ⟶ Z => m x) h
+  simpa only [Scheme.Hom.comp_apply] using! congrArg (fun m : X ⟶ Z => m x) h
 
 variable {C S T : Scheme.{u}} (f : C ⟶ S) [IsSeparated f]
     {t : T ⟶ S} {r : ℕ}

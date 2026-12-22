@@ -45,7 +45,7 @@ theorem normalOriginalSourceTensorMap_eq_of_reduction_square :
       (normalOriginalSourceBaseChange A B f l' t' P' e').symm g]
   have hr : normalOriginalSourceBaseChange A B f l t P e (ringHomTensorTmul A B f P 1 v) =
       normalOriginalSourceReduction A B f l t P e v := by
-    simpa only [one_smul] using normalOriginalSourceBaseChange_tmul A B f l t P e 1 v
+    simpa only [one_smul] using! normalOriginalSourceBaseChange_tmul A B f l t P e 1 v
   rw [← hr, LinearEquiv.symm_apply_apply]
 
 end VasiuICM

@@ -455,8 +455,8 @@ theorem inverseKillingOperatorAction_eq_zero (X : D.g) :
   let P := D.toOperatorData.projector
   have hB : C.comp B = B.comp A := by
     have h := D.killingOperatorAction_eq_zero X
-    simpa [killingOperatorAction_apply, A, C, B] using
-      sub_eq_zero.mp (show C.comp B - B.comp A = 0 by simpa [A, C, B] using h)
+    simpa [killingOperatorAction_apply, A, C, B] using!
+      sub_eq_zero.mp (show C.comp B - B.comp A = 0 by simpa [A, C, B] using! h)
   have hQP : Q.comp B = P := by
     exact D.toOperatorData.toDerivedOperatorTensorData.Bstar_B_eq_projector
   have hBQ : B.comp Q =

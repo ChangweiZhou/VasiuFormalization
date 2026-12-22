@@ -35,7 +35,7 @@ theorem projectiveIdeal_exists_coordinate_power_mem_all_charts [Fintype ι]
     have hle : N j ≤ M := Finset.single_le_sum (fun _ _ => Nat.zero_le _) (Finset.mem_univ j)
     obtain ⟨a,ha⟩ := Nat.exists_eq_add_of_le hle
     rw [ha,pow_add,mul_assoc]
-    simpa only [mul_left_comm,mul_assoc] using
+    simpa only [mul_left_comm,mul_assoc] using!
       (polynomialProjectiveIdealChart I j).mul_mem_left ((polynomialChartRatio (R := R) j i)^a) hj
   · rw [homogeneousPolynomialChartElement_coordinate_mul n M F hF i i,polynomialChartRatio_self,one_pow,one_mul]
 
@@ -51,7 +51,7 @@ theorem projectiveIdeal_chart_element_has_global_homogeneous_numerator [Fintype 
       homogeneousPolynomialChartElement n F hF i = z := by
   obtain ⟨n,F,hF,hzF⟩ := Away.mk_surjective (MvPolynomial.homogeneousSubmodule ι R)
     (MvPolynomial.isHomogeneous_X R i) z
-  have hhom : F.IsHomogeneous n := by simpa using hF
+  have hhom : F.IsHomogeneous n := by simpa using! hF
   have heq : homogeneousPolynomialChartElement n F hhom i = z := hzF
   have hi : homogeneousPolynomialChartElement n F hhom i ∈ polynomialProjectiveIdealChart I i :=
     heq.symm ▸ hz

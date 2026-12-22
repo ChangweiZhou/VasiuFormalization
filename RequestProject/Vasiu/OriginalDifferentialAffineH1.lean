@@ -32,14 +32,14 @@ private theorem originalDifferential_clearing_of_eq_basicOpen
     refine ⟨n,y,?_⟩
     change X.presheaf.map (homOfLE (X.basicOpen_le r)).op (r ^ n) • x =
       f.kaehler.presheaf.map (homOfLE (X.basicOpen_le r)).op y at hy
-    simpa only [map_pow] using hy.symm
+    simpa only [map_pow] using! hy.symm
   · intro y hy
     have hz : originalModuleBasicRestriction f.kaehler r y =
         originalModuleBasicRestriction f.kaehler r 0 := by
-      simpa only [map_zero] using hy
+      simpa only [map_zero] using! hy
     obtain ⟨⟨_,n,rfl⟩,hn⟩ := IsLocalizedModule.exists_of_eq
       (S := Submonoid.powers r) (f := originalModuleBasicRestriction f.kaehler r) hz
-    exact ⟨n,by simpa using hn⟩
+    exact ⟨n,by simpa using! hn⟩
 
 theorem originalDifferential_localizesOn
     (f : X ⟶ Spec (.of K)) {U : X.Opens} (hU : IsAffineOpen U) :

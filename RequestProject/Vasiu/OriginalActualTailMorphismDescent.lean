@@ -21,7 +21,7 @@ theorem exists_actualTail_stage_morphism
   exact Scheme.exists_π_app_comp_eq_of_locallyOfFinitePresentation
     (actualTailBaseChangeDiagram (O := O) (b := b) p) (actualTailBaseChangeToFixedBase p) q
     (actualTailBaseChangeCone p) (actualTailBaseChangeConeIsLimit p) a
-    (by simpa only [ha] using actualTailBaseChangeCone_toFixedBase (O := O) (b := b) p)
+    (by simpa only [ha] using! actualTailBaseChangeCone_toFixedBase (O := O) (b := b) p)
 
 /-- Canonical lift to the base-changed TARGET as well, retaining both legs.
 The first theorem is the fixed-target format used to descend operations. -/
@@ -37,7 +37,7 @@ theorem exists_actualTail_stage_morphism_over
   obtain ⟨j,g,hg,hq⟩ := exists_actualTail_stage_morphism p q a ha
   let aj := pullback.lift g (pullback.snd _ _) (hq.trans pullback.condition)
   refine ⟨j,aj,?_,?_⟩
-  · simpa only [aj,pullback.lift_fst,Category.assoc] using hg
+  · simpa only [aj,pullback.lift_fst,Category.assoc] using! hg
   · exact pullback.lift_snd ..
 end VasiuICM
 #print axioms VasiuICM.exists_actualTail_stage_morphism

@@ -8,7 +8,7 @@ variable (M N : Type*) [AddCommGroup M] [AddCommGroup N] [Module R M] [Module R 
 
 theorem scalarExtension_smul_tmul (r : R) (b : B) (m : M) :
     algebraMap R B r • (b ⊗ₜ[R] m) = b ⊗ₜ[R] (r • m) := by
-  simpa only [Algebra.smul_def, smul_tmul', smul_eq_mul] using
+  simpa only [Algebra.smul_def, smul_tmul', smul_eq_mul] using!
     (TensorProduct.smul_tmul r b m)
 
 /-- A common annihilator extends to the canonical target-ring tensor action. -/
@@ -26,7 +26,7 @@ theorem scalarExtension_cokernel_annihilator (r : R) (φ : M →ₗ[R] N)
     ∀ z : B ⊗[R] N, algebraMap R B r • z ∈ LinearMap.range (φ.baseChange B) := by
   intro z
   induction z using TensorProduct.induction_on with
-  | zero => simpa only [smul_zero] using (LinearMap.range (φ.baseChange B)).zero_mem
+  | zero => simpa only [smul_zero] using! (LinearMap.range (φ.baseChange B)).zero_mem
   | tmul b n =>
     obtain ⟨m, hm⟩ := h n
     refine ⟨b ⊗ₜ[R] m, ?_⟩

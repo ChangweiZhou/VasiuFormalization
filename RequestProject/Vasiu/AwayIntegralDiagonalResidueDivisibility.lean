@@ -39,8 +39,8 @@ include h
   obtain ⟨b,hb⟩ := awayIntegralDiagonalResidue_offDiagonal p hp N hN hNp g u h 1 0 (by decide)
   obtain ⟨c,hc⟩ := awayIntegralDiagonalResidue_inverse_offDiagonal p hp N hN hNp g u h 1 0 (by decide)
   refine ⟨b,c,?_,?_⟩
-  · simpa only [hlevel,Nat.cast_mul,mul_assoc] using hb
-  · simpa only [hlevel,Nat.cast_mul,mul_assoc] using hc
+  · simpa only [hlevel,Nat.cast_mul,mul_assoc] using! hb
+  · simpa only [hlevel,Nat.cast_mul,mul_assoc] using! hc
 
 end VasiuICM
 #print axioms VasiuICM.awayIntegralDiagonalResidue_offDiagonal

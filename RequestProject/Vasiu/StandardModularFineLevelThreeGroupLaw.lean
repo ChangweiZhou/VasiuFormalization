@@ -970,9 +970,9 @@ theorem IsChordSum_map_inr {i j k : Fin 4 × Bool} (h : IsChordSum i j (Sum.inr 
   obtain ⟨h1, h2⟩ := h
   constructor
   · have := congrArg phi h1
-    simpa using this
+    simpa using! this
   · have := congrArg phi h2
-    simpa using this
+    simpa using! this
 
 /-- **The chord–tangent identities are preserved by an arbitrary base change**
 (the case of two sections summing to the origin). -/
@@ -982,7 +982,7 @@ theorem IsChordSum_map_inl {i j : Fin 4 × Bool} (h : IsChordSum i j (Sum.inl ()
   obtain ⟨h1, h2⟩ := h
   refine ⟨by rw [h1], ?_⟩
   have := congrArg phi h2
-  simpa using this
+  simpa using! this
 
 end BaseChange
 

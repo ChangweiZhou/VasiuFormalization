@@ -272,7 +272,7 @@ theorem torsorInv_torsorMap
     rw [e1, e2]
     have s1 : ((u : CoordinateRing R) * a) ⊗ₜ[S] (1 : CoordinateRing R) =
         a ⊗ₜ[S] (u : CoordinateRing R) := by
-      simpa only [mul_one] using
+      simpa only [mul_one] using!
         (subalgebra_mul_tmul (R := R) S u a (1 : CoordinateRing R))
     have s2 : ((v : CoordinateRing R) * a) ⊗ₜ[S] c R =
         a ⊗ₜ[S] ((v : CoordinateRing R) * c R) := by

@@ -101,7 +101,7 @@ theorem Projective.quotient_span_singleton_of_isIdempotentElem {e : R}
   let i : (R ⧸ Ideal.span {e}) →ₗ[R] R :=
     Submodule.liftQ _ ((1 - e) • (LinearMap.id : R →ₗ[R] R)) (by
       intro r hr
-      simpa [smul_eq_mul] using hker r hr)
+      simpa [smul_eq_mul] using! hker r hr)
   refine Module.Projective.of_split i (Submodule.mkQ _) (LinearMap.ext fun x => ?_)
   obtain ⟨r, rfl⟩ := Submodule.Quotient.mk_surjective _ x
   show Submodule.Quotient.mk ((1 - e) * r) = Submodule.Quotient.mk r

@@ -45,10 +45,10 @@ theorem exists_maximalIdeal_eq_colon_of_eq_radical_colon [IsNoetherianRing B] [I
     have : m * s ∈ maximalIdeal B ^ k := by
       rw [hj, pow_succ']
       exact Ideal.mul_mem_mul hm hs
-    simpa [Submodule.mem_colon_singleton] using hk this
+    simpa [Submodule.mem_colon_singleton] using! hk this
   · refine IsLocalRing.le_maximalIdeal fun htop => hsy ?_
     have h1 : (1 : B) ∈ I.colon {s * y} := by rw [htop]; trivial
-    simpa [Submodule.mem_colon_singleton] using h1
+    simpa [Submodule.mem_colon_singleton] using! h1
 
 theorem colon_bot_quotient_mk_eq (I : Ideal B) (y : B) :
     (⊥ : Submodule B (B ⧸ I)).colon {Ideal.Quotient.mk I y} = I.colon {y} := by
@@ -68,7 +68,7 @@ theorem isDiscreteValuationRing_of_maximalIdeal_eq_colon
     rw [h, Submodule.mem_colon_singleton, smul_eq_mul]
   have h1 : (1 : B) ∉ maximalIdeal B := fun h1 =>
     (maximalIdeal.isMaximal B).ne_top ((Ideal.eq_top_iff_one _).mpr h1)
-  have hy : y ∉ Ideal.span {x} := fun hy => h1 ((h' 1).mpr (by simpa using hy))
+  have hy : y ∉ Ideal.span {x} := fun hy => h1 ((h' 1).mpr (by simpa using! hy))
   have hy0 : y ≠ 0 := by rintro rfl; exact hy (Ideal.zero_mem _)
 
   have key : ∀ m : B, m ∈ maximalIdeal B → ∃ b : B, m * y = x * b := fun m hm => by

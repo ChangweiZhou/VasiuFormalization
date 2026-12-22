@@ -64,8 +64,8 @@ theorem wittCharPOriginalFullWittVerschiebung_natural :
     (fun q => normalTensorEnlargedHodgeMorphism_coe (wittCharPRestrictedSubring p A k ρ hρ n hn) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρ hρ n hn) (RingHom.ker (WittVector.constantCoeff : (WittVector p A) →+* A)) P P2 Q Q2 a ha q)
     (wittCharPOriginalFullWittOperators_intertwine p A k ρ hρ n hn P Q hIP D F hact hD P2 Q2 hIP2 D2 F2 hact2 hD2 a ha haF haD hproj hproj2).2 (wittCharPOriginalFullWittVerschiebung p A k ρ hρ n hn P Q hIP D F hact hD hproj) (wittCharPOriginalFullWittVerschiebung p A k ρ hρ n hn P2 Q2 hIP2 D2 F2 hact2 hD2 hproj2)
   · intro q
-    simpa only [one_smul] using (wittCharPOriginalFullWittVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 1 q
+    simpa only [one_smul] using! (wittCharPOriginalFullWittVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 1 q
   · intro q
-    simpa only [one_smul] using (wittCharPOriginalFullWittVerschiebung_spec p A k ρ hρ n hn P2 Q2 hIP2 D2 F2 hact2 hD2 hproj2).1 1 q
+    simpa only [one_smul] using! (wittCharPOriginalFullWittVerschiebung_spec p A k ρ hρ n hn P2 Q2 hIP2 D2 F2 hact2 hD2 hproj2).1 1 q
 
 end VasiuICM

@@ -36,8 +36,8 @@ private theorem affineEquationSection_three_eq_origin_of_flex {x y : A}
   have hdouble : affineAlgSectionPair W f f ≫ projectiveAddition W =
       affineAlgSection W g := by
     apply affineAlgSection_double_tangent W f g
-    · simpa only [f, affineEquationAlgHom_X, affineEquationAlgHom_Y] using hd
-    · simpa only [f, g, affineEquationAlgHom_X, affineEquationAlgHom_Y] using hflex
+    · simpa only [f, affineEquationAlgHom_X, affineEquationAlgHom_Y] using! hd
+    · simpa only [f, g, affineEquationAlgHom_X, affineEquationAlgHom_Y] using! hflex
     · simp only [f, g, affineEquationAlgHom_X, affineEquationAlgHom_Y,
         WeierstrassCurve.Affine.negY]
       ring
@@ -143,7 +143,7 @@ def firstDistinguishedThreeTorsionSection : SchemeHomOver
     (𝟙 (Spec (CommRingCat.of (CoordinateRing R))))
     (projectiveTorsionScheme (universalCurve R) 3).hom :=
   ⟨pullback.lift (firstDistinguishedSection R).1 (𝟙 _)
-      (by simpa only [Category.id_comp] using firstDistinguishedSection_three R),
+      (by simpa only [Category.id_comp] using! firstDistinguishedSection_three R),
     pullback.lift_snd _ _ _⟩
 
 /-- The second original section lifts to the actual multiplication-by-three kernel. -/
@@ -151,7 +151,7 @@ def secondDistinguishedThreeTorsionSection : SchemeHomOver
     (𝟙 (Spec (CommRingCat.of (CoordinateRing R))))
     (projectiveTorsionScheme (universalCurve R) 3).hom :=
   ⟨pullback.lift (secondDistinguishedSection R).1 (𝟙 _)
-      (by simpa only [Category.id_comp] using secondDistinguishedSection_three R),
+      (by simpa only [Category.id_comp] using! secondDistinguishedSection_three R),
     pullback.lift_snd _ _ _⟩
 
 @[simp, reassoc] theorem firstDistinguishedThreeTorsionSection_inclusion :

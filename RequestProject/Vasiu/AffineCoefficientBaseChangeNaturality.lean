@@ -17,7 +17,7 @@ def affineCoefficientBaseChangeMap :
       pullback q (Spec.map (CommRingCat.ofHom (algebraMap D E))) :=
   pullback.map p (Spec.map (CommRingCat.ofHom (algebraMap D E)))
     q (Spec.map (CommRingCat.ofHom (algebraMap D E))) f (𝟙 _) (𝟙 _)
-    (by simpa only [Category.comp_id] using hf.symm) (by simp)
+    (by simpa only [Category.comp_id] using! hf.symm) (by simp)
 
 theorem affineCoefficientBaseChangeIso_naturality [IsAffine X] [IsAffine Y] :
     letI := p.sectionsAlgebra ⊤

@@ -65,7 +65,7 @@ def projectorKernelTrivialInterface
   nextLayerCongruent := by
     intro x hx
     have h := D.projectorKernel_commutator_mem_nextLayer (source x hx)
-    simpa [hA x hx, hxsource x hx, hnext x hx] using h
+    simpa [hA x hx, hxsource x hx, hnext x hx] using! h
 
 end AE3ProjectorCorrectionData
 end VasiuICM

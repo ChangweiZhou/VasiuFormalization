@@ -30,11 +30,11 @@ theorem algebraTrace_of_selectedFactorEquiv
         e * ((1-e)*d) = (e-e*e)*d := by ring
         _ = 0 := by rw [he, sub_self, zero_mul]
     apply sub_eq_zero.mp
-    simpa only [mul_sub, Algebra.smul_def, mul_comm] using hz
+    simpa only [mul_sub, Algebra.smul_def, mul_comm] using! hz
   have hqe : Ideal.Quotient.mk J e = 1 := by
     apply Ideal.Quotient.eq.mpr
     have h : 1-e ∈ J := Ideal.subset_span (Set.mem_singleton _)
-    simpa only [neg_sub] using J.neg_mem h
+    simpa only [neg_sub] using! J.neg_mem h
   have hσ : σ e = 1 := by
     change E (Ideal.Quotient.mk J e) = 1
     rw [hqe, map_one]

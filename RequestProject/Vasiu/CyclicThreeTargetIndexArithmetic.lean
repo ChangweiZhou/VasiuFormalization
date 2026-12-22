@@ -16,7 +16,7 @@ def cyclicTargetUpperIndex (z : ZMod N × ZMod N) : ZMod (3*N) × ZMod (3*N) :=
     (cyclicTargetUpperIndex N z).2 = (3 : ZMod (3*N)) * (z.2.val : ZMod (3*N)) := by
   simp only [cyclicTargetUpperIndex, lower]
   have hd : 3 * N / N = 3 := by
-    simpa only [Nat.mul_comm] using (Nat.mul_div_cancel_left 3 (NeZero.pos N))
+    simpa only [Nat.mul_comm] using! (Nat.mul_div_cancel_left 3 (NeZero.pos N))
   rw [hd, Nat.cast_mul]
   simp only [Nat.cast_ofNat]
 
@@ -29,7 +29,7 @@ def cyclicTargetUpperIndex (z : ZMod N × ZMod N) : ZMod (3*N) × ZMod (3*N) :=
   have hsecond := congrArg Prod.snd h
   have hf := congrArg (ZMod.castHom hdiv (ZMod N)) hfirst
   have hz : z.1 - w.1 = 0 := by
-    simpa [cyclicTargetUpperIndex, map_sub, map_mul] using hf
+    simpa [cyclicTargetUpperIndex, map_sub, map_mul] using! hf
   have hs : lower (n := 3*N) z.2 = lower (n := 3*N) w.2 := by
     exact sub_eq_zero.mp hsecond
   exact Prod.ext (sub_eq_zero.mp hz) (lower_injective hdiv hs)
@@ -52,7 +52,7 @@ def cyclicTargetUpperIndex (z : ZMod N × ZMod N) : ZMod (3*N) × ZMod (3*N) :=
     have hh := congrArg (fun n : ℕ => (n : ZMod (3*N)))
       (Nat.mod_add_div v.1.val N)
     simp only [Nat.cast_add, Nat.cast_mul, ZMod.natCast_zmod_val] at hh
-    exact sub_eq_iff_eq_add.mpr (by simpa only [add_comm] using hh.symm)
+    exact sub_eq_iff_eq_add.mpr (by simpa only [add_comm] using! hh.symm)
   · change v.2 - lower (n := 3*N) b = 0
     rw [hb, sub_self]
 

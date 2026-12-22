@@ -18,7 +18,7 @@ private theorem ringEquiv_powers (e : MvPolynomial σ R ≃+* MvPolynomial τ R)
   · rintro ⟨n,rfl⟩
     exact ⟨n,(map_pow e f n).symm⟩
   · rintro ⟨n,hn⟩
-    exact ⟨n,e.injective (by simpa only [map_pow] using hn)⟩
+    exact ⟨n,e.injective (by simpa only [map_pow] using! hn)⟩
 
 def polynomialHomogeneousAwayRenameEquiv (e : σ ≃ τ) (f : MvPolynomial σ R) :
     Away (MvPolynomial.homogeneousSubmodule σ R) f ≃+*

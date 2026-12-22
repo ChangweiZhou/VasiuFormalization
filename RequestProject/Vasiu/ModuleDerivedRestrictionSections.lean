@@ -20,7 +20,7 @@ theorem restrictUnitIso_hom_app_top_one :
   erw [map_unitSection (X := Y)] at h
   change Hom.app (restrictUnitIso j).hom (j ⁻¹ᵁ ⊤)
     (unitSection (j ''ᵁ (j ⁻¹ᵁ ⊤))) = unitSection (j ⁻¹ᵁ ⊤) at h
-  simpa only [Scheme.Hom.preimage_top, unitSection_def] using h
+  simpa only [Scheme.Hom.preimage_top, unitSection_def] using! h
 
 /-- The inverse unit comparison also retains the actual unit section. -/
 theorem restrictUnitIso_inv_app_top_one :

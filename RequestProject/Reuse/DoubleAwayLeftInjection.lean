@@ -64,7 +64,7 @@ theorem awayLeft_tensor_injective
   intro u v huv
   apply (TensorProduct.lid (Localization.Away y) P).symm.injective
   apply ht
-  simpa using huv
+  simpa using! huv
 
 end VasiuICM
 #print axioms VasiuICM.awayLeft_injective

@@ -11,7 +11,7 @@ variable (e : pullback (Spec.map (CommRingCat.ofHom (algebraMap A B))) j ≅ D)
 def tensorCubeRestrictionIso : pullback (Spec.map (CommRingCat.ofHom (R := A) (S := ((B ⊗[A] B) ⊗[A] B)) (algebraMap A ((B ⊗[A] B) ⊗[A] B)))) j ≅
     pullback (pullback.fst (pullback.fst (Spec.map (CommRingCat.ofHom (algebraMap A B))) (Spec.map (CommRingCat.ofHom (algebraMap A B))) ≫ (Spec.map (CommRingCat.ofHom (algebraMap A B)))) (Spec.map (CommRingCat.ofHom (algebraMap A B))) ≫ (pullback.fst (Spec.map (CommRingCat.ofHom (algebraMap A B))) (Spec.map (CommRingCat.ofHom (algebraMap A B))) ≫ (Spec.map (CommRingCat.ofHom (algebraMap A B))))) j :=
   asIso (pullback.map _ _ _ _ (tensorCubeSpecIso A B).inv (𝟙 _) (𝟙 _)
-    (by simpa only [Category.comp_id, Category.assoc] using (tensorCubeSpecIso_inv_base A B).symm)
+    (by simpa only [Category.comp_id, Category.assoc] using! (tensorCubeSpecIso_inv_base A B).symm)
     (by simp))
 @[reassoc] theorem tensorCubeRestrictionIso_fst :
     (tensorCubeRestrictionIso A B j).hom ≫ pullback.fst _ _ =

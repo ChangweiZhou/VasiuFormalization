@@ -50,7 +50,7 @@ def lowerTorsionLabel (hmn : m ∣ n) (P Q : SchemeHomOver (𝟙 S) G.hom)
   have hround : E.hom (E.inv z) = z := by
     have hh := congrArg (fun f : (G.torsion m).carrier ⟶ (G.torsion m).carrier => f z)
       E.inv_hom_id
-    simpa using hh
+    simpa using! hh
   have hpoint :
       G.toAnthropicRelativeGroupLaw.basisTupleOver n (𝟙 S) P Q
         (DrinfeldIndex.pairEquiv v) y = G.torsionIncl m z := by
@@ -72,7 +72,7 @@ def lowerTorsionLabel (hmn : m ∣ n) (P Q : SchemeHomOver (𝟙 S) G.hom)
   have hl := congrArg (fun f : S ⟶ G.carrier => f y)
     (G.lowerTorsionLabel_incl hmn P Q hP hQ i)
   rw [hi] at hl
-  simpa only [Scheme.Hom.comp_apply] using hl.trans hpoint
+  simpa only [Scheme.Hom.comp_apply] using! hl.trans hpoint
 
 end VasiuICM.CommGroupSchemeOver
 #print axioms VasiuICM.CommGroupSchemeOver.lowerTorsionLabels_cover

@@ -83,7 +83,7 @@ theorem partialLaurentShiftedMatrixDegree_smul_range_of_full
     · intro a b ha hb
       rw [map_add]
       exact Submodule.add_mem _ ha hb
-  simpa only [π,partialLaurentShiftedWeightProjection_of_mem] using h y hy
+  simpa only [π,partialLaurentShiftedWeightProjection_of_mem] using! h y hy
 
 end VasiuICM
 #print axioms VasiuICM.partialLaurentShiftedWeightProjection

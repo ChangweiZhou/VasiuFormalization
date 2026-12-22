@@ -65,7 +65,7 @@ theorem hasOriginPoleAtMost_augmentation_eq_zero
         rw [pow_succ, mul_assoc]
       _ = puncturedOriginMap W g := hg
   have haug := congrArg (originParameterAugmentation W) hmul
-  simpa only [map_mul, originParameterAugmentation_U, mul_zero] using haug.symm
+  simpa only [map_mul, originParameterAugmentation_U, mul_zero] using! haug.symm
 
 theorem affineX_hasOriginPoleAtMost_two : HasOriginPoleAtMost W (affineX W) 2 :=
   ⟨originParameterD W, (puncturedOriginAffine_X_mul_U_sq W).symm⟩

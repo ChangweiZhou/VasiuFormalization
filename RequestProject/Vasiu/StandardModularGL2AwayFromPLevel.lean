@@ -123,7 +123,7 @@ theorem generalLinearTwoAwayFromPMatrixIntegral_inv
     generalLinearTwoAwayFromPMatrixIntegral g⁻¹ := by
   constructor
   · exact hg.2
-  · simpa [generalLinearTwoAwayFromPMatrixIntegral] using hg.1
+  · simpa [generalLinearTwoAwayFromPMatrixIntegral] using! hg.1
 
 /-- The matrix integral subgroup of `GL_2(A_f)`. -/
 noncomputable def generalLinearTwoAwayFromPMatrixIntegralSubgroup :

@@ -32,7 +32,7 @@ theorem irreducible_exists_finite_nonempty_affine_cover [CompactSpace X] :
       rw [← hcover]
       trivial
     obtain ⟨i,hi,hxi⟩ : ∃ i : X.affineOpens, ∃ _ : i ∈ s, x ∈ i.1 := by
-      simpa only [Opens.mem_iSup] using hx'
+      simpa only [Opens.mem_iSup] using! hx'
     exact Opens.mem_iSup.mpr ⟨⟨i,hi,⟨x,hxi⟩⟩,hxi⟩
   exact ⟨t,inferInstance,U,hne,hcov,
     finiteChart_commonOpen_dominant (fun i => (U i).1) Finset.univ (fun i _ => hne i)⟩

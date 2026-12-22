@@ -38,7 +38,7 @@ theorem originalCyclicOutgoingCoefficient_higherFirst :
     exact originalCyclicOutgoingCoefficientGroupIso_image R hij hthree D E d N M hd hi hj _ _
       (originalStageCyclicCoefficient_higherFirst R hij hthree D E)
   have hv := congrArg Subtype.val h
-  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using hv
+  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using! hv
 
 theorem originalCyclicOutgoingCoefficient_higherSecond :
     ((FE).family.toCommGroupSchemeOver.toAnthropicRelativeGroupLaw.nsmul
@@ -57,7 +57,7 @@ theorem originalCyclicOutgoingCoefficient_higherSecond :
     exact originalCyclicOutgoingCoefficientGroupIso_image R hij hthree D E d N M hd hi hj _ _
       (originalStageCyclicCoefficient_higherSecond R hij hthree D E d)
   have hv := congrArg Subtype.val h
-  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using hv
+  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using! hv
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalCyclicOutgoingCoefficient_higherFirst

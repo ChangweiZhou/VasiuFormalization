@@ -65,7 +65,7 @@ theorem exists_identityDivisor_global_bilinear_product (m n : ℕ) :
         (A.carrier.presheaf.map (homOfLE inf_le_left).op (1 : Γ(A.carrier,W))) =
       (A.identityDivisorModule k).presheaf.map (homOfLE inf_le_left).op
         (Hom.app (A.unitToIdentityDivisor k) W (1 : Γ(A.carrier,W))) at hh
-    simpa only [map_one] using hh.symm
+    simpa only [map_one] using! hh.symm
   rw [hres m,hres n,hres (m+n)]
   exact hF i (W ⊓ (U i).1) inf_le_right
 

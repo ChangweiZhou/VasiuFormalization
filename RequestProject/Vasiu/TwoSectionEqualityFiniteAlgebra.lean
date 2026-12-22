@@ -42,7 +42,7 @@ theorem exists_finiteAlgebra_twoSectionEquality
   have hcut : J.subschemeι ≫ P = J.subschemeι ≫ P' ∧
       J.subschemeι ≫ Q = J.subschemeι ≫ Q' := by
     apply (twoEqualityIdeal_comap_eq_bot_iff f P P' Q Q' hP hQ J.subschemeι).mp
-    simpa only [Category.id_comp] using
+    simpa only [Category.id_comp] using!
       AnthropicBasisRepresentationAux.comap_comp_subschemeι_eq_bot J (𝟙 Y)
   have hPD : Spec.map (CommRingCat.ofHom (algebraMap C D)) ≫ P =
       Spec.map (CommRingCat.ofHom (algebraMap C D)) ≫ P' := by
@@ -60,7 +60,7 @@ theorem exists_finiteAlgebra_twoSectionEquality
     obtain ⟨l,hl,_⟩ := (twoEqualityIdeal_existsUnique_lift_iff f P P' Q Q' hP hQ u).mp hu
     have hfac : (l ≫ Y.isoSpec.hom) ≫ Spec.map (CommRingCat.ofHom (algebraMap C D)) = u := by
       rw [hstr]
-      simpa only [Category.assoc, Iso.hom_inv_id_assoc] using hl
+      simpa only [Category.assoc, Iso.hom_inv_id_assoc] using! hl
     refine ⟨l ≫ Y.isoSpec.hom,hfac,?_⟩
     intro l' hl'
     exact (cancel_mono (Spec.map (CommRingCat.ofHom (algebraMap C D)))).mp
@@ -68,9 +68,9 @@ theorem exists_finiteAlgebra_twoSectionEquality
   · rintro ⟨l,hl,_⟩
     constructor
     · have hh := congrArg (fun k => l ≫ k) hPD
-      simpa only [← Category.assoc,hl] using hh
+      simpa only [← Category.assoc,hl] using! hh
     · have hh := congrArg (fun k => l ≫ k) hQD
-      simpa only [← Category.assoc,hl] using hh
+      simpa only [← Category.assoc,hl] using! hh
 
 end VasiuICM.SectionEqualityCut
 #print axioms VasiuICM.SectionEqualityCut.exists_finiteAlgebra_twoSectionEquality

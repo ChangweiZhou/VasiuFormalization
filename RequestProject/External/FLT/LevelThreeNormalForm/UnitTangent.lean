@@ -66,7 +66,7 @@ theorem isUnit_psi2_three (W : WeierstrassCurve T)
     dsimp only [V]
     rw [WeierstrassCurve.variableChange_Δ]
     dsimp only [C]
-    simpa only [inv_one, Units.val_one, one_pow, one_mul] using
+    simpa only [inv_one, Units.val_one, one_pow, one_mul] using!
       (isUnit_of_mul_isUnit_right hu : IsUnit W.Δ)
   rw [discriminant_identity_of_a6_eq_zero V h6, h8, zero_mul, add_zero] at hΔ
   have h3 : IsUnit V.a₃ :=

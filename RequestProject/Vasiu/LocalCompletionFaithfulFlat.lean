@@ -26,7 +26,7 @@ variable (R : Type u) [CommRing R] [IsLocalRing R]
     trivial
   have hz := hle hone
   change (AdicCompletion.evalOneₐ m) 1 = 0 at hz
-  simpa using hz
+  simpa using! hz
 
  theorem localCompletion_faithfullyFlat [IsNoetherianRing R] :
     Module.FaithfullyFlat R (AdicCompletion (IsLocalRing.maximalIdeal R) R) := by

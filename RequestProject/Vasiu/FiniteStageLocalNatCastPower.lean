@@ -21,6 +21,6 @@ theorem finiteStageLocal_natCast_not_mem_pow
     (FiniteStageCoefficientLocalRing R i Q) (Localization.AtPrime Q)
     (finiteStageCoefficientLocal_map_maximalIdeal R i Q)
     (n : FiniteStageCoefficientLocalRing R i Q) k hn
-  simpa only [map_natCast] using h
+  simpa only [map_natCast] using! h
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_natCast_not_mem_pow

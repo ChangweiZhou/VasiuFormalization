@@ -34,7 +34,7 @@ theorem originalAffine_structural_smooth (f : X ⟶ Spec (.of K))
   letI := f.sectionsAlgebra W
   rw [originalAffine_structural_eq f W hW]
   have h : SmoothOfRelativeDimension (0 + 1) (hW.fromSpec ≫ f) := inferInstance
-  simpa only [Nat.zero_add] using h
+  simpa only [Nat.zero_add] using! h
 
 /-- Coordinate in the SAME supplied global frame ω, on the actual affine
 section ring with the original structural K-action. -/

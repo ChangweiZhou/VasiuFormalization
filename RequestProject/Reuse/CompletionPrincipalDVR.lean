@@ -16,7 +16,7 @@ def completionPrincipalDomain (f : AdicCompletion (maximalIdeal A) A →+* B) : 
   letI := completionPrincipal_hausdorff A (p : A) hm
   letI := RingHom.charZero f
   have hmax : maximalIdeal C = Ideal.span {(p : C)} := by
-    simpa only [map_natCast] using completionPrincipal_maximalIdeal A (p : A) hm
+    simpa only [map_natCast] using! completionPrincipal_maximalIdeal A (p : A) hm
   exact principalLocal_charZero_domain C p hp hmax
 
 include hm in
@@ -33,7 +33,7 @@ theorem completionPrincipal_dvr (f : AdicCompletion (maximalIdeal A) A →+* B) 
   letI := completionPrincipal_noetherian A p hm
   letI := RingHom.charZero f
   have hmax : maximalIdeal C = Ideal.span {(p : C)} := by
-    simpa only [map_natCast] using completionPrincipal_maximalIdeal A (p : A) hm
+    simpa only [map_natCast] using! completionPrincipal_maximalIdeal A (p : A) hm
   have hnot : ¬ IsField C := by
     intro hfield
     have hz : Ideal.span {(p : C)} = ⊥ :=

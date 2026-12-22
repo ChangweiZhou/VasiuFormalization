@@ -20,9 +20,9 @@ theorem scalingAwayMap_rescale_one
     (g x : CoordinateRing V) (hg : g ∈ degree V 0) (hx : x = t * g)
     (hxm : x ∈ degree V 1) (a : CoordinateRing W) (ha : a ∈ degree W 1) :
     ((awayMap (degree V) hg hx).comp (scalingAwayMap W V f hf s t hst))
-        (Away.mk (degree W) hs 1 a (by simpa using ha)) =
+        (Away.mk (degree W) hs 1 a (by simpa using! ha)) =
       Away.mk (degree V) hxm 1 (f a * g)
-        (by simpa using (SetLike.mul_mem_graded (hf _ _ ha) hg)) :=
+        (by simpa using! (SetLike.mul_mem_graded (hf _ _ ha) hg)) :=
   ScalingAwayRescaleCore.comp_one (degree W) (degree V) s t
     (scalingAwayMap W V f hf s t hst) hs ht g x hg hx hxm a (f a) ha (hf _ _ ha)
     (scalingAwayMap_mk_one W V f hf s t hst hs ht a ha)

@@ -220,11 +220,11 @@ theorem exists_translation_quotMap {Z : Over S} (p₁ p₂ : Z ⟶ X.prequotient
   rw [σ.comp_quotMap φ, σ.comp_quotMap φ] at h
   have hfst : (p₁ ≫ fst _ _) ≫ X.proj = (p₂ ≫ fst _ _) ≫ X.proj := by
     have := congrArg (· ≫ fst _ _) h
-    simpa using this
+    simpa using! this
   have hsnd : (p₁ ≫ snd _ _) * (σ.retract (p₁ ≫ fst _ _) ≫ φ.overHom)
       = (p₂ ≫ snd _ _) * (σ.retract (p₂ ≫ fst _ _) ≫ φ.overHom) := by
     have := congrArg (· ≫ snd _ _) h
-    simpa using this
+    simpa using! this
   refine ⟨X.torsorDiff hfst, ?_⟩
   set k := X.torsorDiff hfst with hk
   have he : (p₁ ≫ fst _ _) * (k ≫ X.inclK) = p₂ ≫ fst _ _ :=

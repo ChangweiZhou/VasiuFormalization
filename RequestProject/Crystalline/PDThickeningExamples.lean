@@ -109,7 +109,7 @@ noncomputable def wittTransitionHom {n m : ℕ} (hn : 0 < n) (hm : 0 < m) (h : n
   mapT := transition p k h
   mapU := RingHom.id k
   base_comp := by
-    simpa [algebraMap_wittTruncated] using transition_comp_wittTruncate p k h
+    simpa [algebraMap_wittTruncated] using! transition_comp_wittTruncate p k h
   square := by
     apply RingHom.ext
     intro y

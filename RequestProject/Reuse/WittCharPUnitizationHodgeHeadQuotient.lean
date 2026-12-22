@@ -120,14 +120,14 @@ theorem wittCharPUnitizationRelativeHodge_eq_tensor_ranges :
   · apply sup_le
     · rintro _ ⟨y, rfl⟩
       induction y using TensorProduct.induction_on with
-      | zero => simpa only [map_zero] using (wittCharPUnitizationRelativeHodge p A k ρ hρ n hn X d hd P Q).zero_mem
+      | zero => simpa only [map_zero] using! (wittCharPUnitizationRelativeHodge p A k ρ hρ n hn X d hd P Q).zero_mem
       | tmul z u => exact wittCharPUnitizationRelativeHodge_tmul_head_kernel p A k ρ hρ n hn X d hd P Q z u
-      | add y z hy hz => simpa only [map_add] using (wittCharPUnitizationRelativeHodge p A k ρ hρ n hn X d hd P Q).add_mem hy hz
+      | add y z hy hz => simpa only [map_add] using! (wittCharPUnitizationRelativeHodge p A k ρ hρ n hn X d hd P Q).add_mem hy hz
     · rintro _ ⟨y, rfl⟩
       induction y using TensorProduct.induction_on with
-      | zero => simpa only [map_zero] using (wittCharPUnitizationRelativeHodge p A k ρ hρ n hn X d hd P Q).zero_mem
+      | zero => simpa only [map_zero] using! (wittCharPUnitizationRelativeHodge p A k ρ hρ n hn X d hd P Q).zero_mem
       | tmul z q => exact wittCharPUnitizationRelativeHodge_tmul_right p A k ρ hρ n hn X d hd P Q z q
-      | add y z hy hz => simpa only [map_add] using (wittCharPUnitizationRelativeHodge p A k ρ hρ n hn X d hd P Q).add_mem hy hz
+      | add y z hy hz => simpa only [map_add] using! (wittCharPUnitizationRelativeHodge p A k ρ hρ n hn X d hd P Q).add_mem hy hz
 
 def wittCharPUnitizationHodgeHeadQuotientEquiv :
   letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP;

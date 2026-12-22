@@ -26,7 +26,7 @@ variable (P : Type u) [CommRing P] [IsDomain P]
   let tau : CoHom P B P := CoHom.of (Algebra.trace P B)
   obtain ⟨c,d,hd,hfrac⟩ := IsFractionRing.div_surjective (A:=B) (R ell)
   have hd0 : algebraMap B F d ≠ 0 := by
-    simpa only [map_zero] using
+    simpa only [map_zero] using!
       (IsFractionRing.injective B F).ne (nonZeroDivisors.ne_zero hd)
   have hc : algebraMap B F d * R ell = algebraMap B F c := by
     rw [← hfrac]

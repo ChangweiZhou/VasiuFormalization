@@ -125,7 +125,7 @@ theorem weilPairing_of_admissible {S : SecIdx} (h : AdmissibleAux S) :
     rw [hid, hz]
   rw [weilPairing, dif_pos hu, hnum, mul_assoc]
   have hinv : millerDen S * ((hu.unit⁻¹ : CoordinateRingˣ) : CoordinateRing) = 1 := by
-    simpa using hu.mul_val_inv
+    simpa using! hu.mul_val_inv
   rw [hinv, mul_one]
 
 /-! ## The line values are units -/

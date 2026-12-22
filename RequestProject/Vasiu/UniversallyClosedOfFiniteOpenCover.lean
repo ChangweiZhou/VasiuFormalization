@@ -20,7 +20,7 @@ theorem isClosedMap_of_finite_openCover (C : Scheme.OpenCover.{v} X)
     constructor
     · rintro ⟨x, hx, rfl⟩
       obtain ⟨i, z, hz⟩ := C.exists_eq x
-      exact Set.mem_iUnion.mpr ⟨i, z, by simpa only [Set.mem_preimage, hz] using hx,
+      exact Set.mem_iUnion.mpr ⟨i, z, by simpa only [Set.mem_preimage, hz] using! hx,
         by simpa only [Scheme.Hom.comp_apply, hz]⟩
     · intro hy
       obtain ⟨i, z, hz, rfl⟩ := Set.mem_iUnion.mp hy

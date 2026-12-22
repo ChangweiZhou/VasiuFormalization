@@ -99,7 +99,7 @@ lemma baseChangeIso_inv_fst :
   rw [AlgebraicGeometry.pullbackSpecIso_inv_fst', ← Spec.map_comp]
   congr 1
   ext s
-  simpa using D.algEquiv.commutes s
+  simpa using! D.algEquiv.commutes s
 
 end AlgebraDescentDatum
 

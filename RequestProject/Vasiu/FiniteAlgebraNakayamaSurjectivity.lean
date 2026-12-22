@@ -22,7 +22,7 @@ theorem away_algebraMap_surjective_of_smul_top_le_range
   have hb : r • b ∈ r • (⊤ : Submodule R B) := ⟨b, trivial, rfl⟩
   obtain ⟨a,ha⟩ := hr hb
   refine ⟨a,1,?_⟩
-  simpa only [Algebra.linearMap_apply,pow_one,Algebra.smul_def] using ha
+  simpa only [Algebra.linearMap_apply,pow_one,Algebra.smul_def] using! ha
 
 /-- Finite algebra with surjective reduction along J: on one principal
 neighborhood of V(J), its actual localized ring map is surjective. -/

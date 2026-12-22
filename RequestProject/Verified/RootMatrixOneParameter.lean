@@ -120,7 +120,7 @@ theorem rootMatrixExp_map {S : Type uA} [CommRing S] (f : R →+* S)
     {p : ℕ} (factorialUnits : ∀ i < p, IsUnit ((i.factorial : ℕ) : R))
     (X : Matrix n n R) (t : R) :
     (rootMatrixExp p factorialUnits X t).map f =
-      rootMatrixExp p (fun i hi => by simpa using (factorialUnits i hi).map f)
+      rootMatrixExp p (fun i hi => by simpa using! (factorialUnits i hi).map f)
         (X.map f) (f t) := by
   -- Use extensionality on matrix entries
   ext i j
@@ -132,10 +132,10 @@ theorem rootMatrixExp_map {S : Type uA} [CommRing S] (f : R →+* S)
   --       factorialInverseCoefficient ... * ((f t • ...) ^ k) (Pi.single j 1) i
   -- First prove the factorialInverseCoefficient parts are equal
   have h_coeff : f (factorialInverseCoefficient factorialUnits k) = 
-      factorialInverseCoefficient (fun i hi => by simpa using (factorialUnits i hi).map f) k := by
+      factorialInverseCoefficient (fun i hi => by simpa using! (factorialUnits i hi).map f) k := by
     simp [factorialInverseCoefficient]
     have hu : IsUnit ((k : ℕ).factorial : R) := factorialUnits k k.isLt
-    have huf : IsUnit ((k : ℕ).factorial : S) := by simpa using hu.map f
+    have huf : IsUnit ((k : ℕ).factorial : S) := by simpa using! hu.map f
     -- Need: f ↑(hu.unit⁻¹) = ↑(huf.unit⁻¹)
     have hmap : huf.unit = (Units.map f.toMonoidHom) hu.unit := by
       apply Units.ext
@@ -216,17 +216,17 @@ noncomputable def rootMatrixOneParameter_natural {p : ℕ} (hp : 0 < p)
   refine ⟨?_, ?_, ?_, ?_⟩
   -- map field
   · intro A _ _ t
-    exact rootMatrixExpGL hp (fun i hi => by simpa using (factorialUnits i hi).map (algebraMap R A))
+    exact rootMatrixExpGL hp (fun i hi => by simpa using! (factorialUnits i hi).map (algebraMap R A))
       (X.map (algebraMap R A)) (X_pow_p_map A) t
   -- map_zero field
   · intro A _ _
     apply Units.ext
-    exact rootMatrixExp_zero hp (fun i hi => by simpa using (factorialUnits i hi).map (algebraMap R A))
+    exact rootMatrixExp_zero hp (fun i hi => by simpa using! (factorialUnits i hi).map (algebraMap R A))
       (X.map (algebraMap R A))
   -- map_add field
   · intro A _ _ s t
     apply Units.ext
-    exact (rootMatrixExp_add (fun i hi => by simpa using (factorialUnits i hi).map (algebraMap R A))
+    exact (rootMatrixExp_add (fun i hi => by simpa using! (factorialUnits i hi).map (algebraMap R A))
       (X.map (algebraMap R A)) (X_pow_p_map A) s t).symm
   -- natural field
   · intro A B _ _ _ _ f t
@@ -353,7 +353,7 @@ theorem rootMatrixExp_injective_after_map {S : Type uA} [CommRing S] (f : R →+
     {p : ℕ} (hp : 2 ≤ p)
     (factorialUnits : ∀ i < p, IsUnit ((i.factorial : ℕ) : R))
     (X : Matrix n n R) (D : RootCoordinateData X p) :
-    Function.Injective (rootMatrixExp p (fun i hi => by simpa using (factorialUnits i hi).map f) (X.map f)) :=
+    Function.Injective (rootMatrixExp p (fun i hi => by simpa using! (factorialUnits i hi).map f) (X.map f)) :=
   rootMatrixExp_injective hp _ _ (D.map f)
 
 /-- **Polynomial matrix-coordinate pullback from Proposition
@@ -390,7 +390,7 @@ theorem rootMatrixCoordinatePullback_represents_family {p : ℕ} (hp : 0 < p)
   -- Unfold rootMatrixExp and truncatedExp
   unfold rootMatrixExp truncatedExp
   -- Simplify the RHS: (t • Y)^i = t^i • Y^i and apply equiv properties
-  let fa : ∀ i < p, IsUnit ((i.factorial : ℕ) : A) := fun i hi => by simpa using (factorialUnits i hi).map (algebraMap R A)
+  let fa : ∀ i < p, IsUnit ((i.factorial : ℕ) : A) := fun i hi => by simpa using! (factorialUnits i hi).map (algebraMap R A)
   have key : ∀ i : Fin p, factorialInverseCoefficient fa i • (t • Matrix.toLinAlgEquiv' (X.map (algebraMap R A))) ^ (i : ℕ) =
       t ^ (i : ℕ) • factorialInverseCoefficient fa i • Matrix.toLinAlgEquiv' ((X.map (algebraMap R A)) ^ (i : ℕ)) := by
     intro i

@@ -335,7 +335,7 @@ theorem IsVasiuProEtaleCover.of_isPullback {X' : Scheme.{u}} {f : X ⟶ Y} {f' :
     simp [D.iso_hom_structureMorphism]
   have sq' : IsPullback (p ≫ D.iso.hom) f' D.realization.structureMorphism g := by
     have := sq.paste_horiz sq2
-    simpa using this
+    simpa using! this
   refine ⟨{ tower := D.tower.baseChange g
             realization := D.realization.baseChange g
             iso := sq'.isoPullback

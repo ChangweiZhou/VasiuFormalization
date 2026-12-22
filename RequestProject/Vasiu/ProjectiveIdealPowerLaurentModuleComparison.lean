@@ -38,7 +38,7 @@ theorem exists_projectiveIdealPowerLaurentModuleEquiv (n : ℕ)
   let eK := projectiveIdealLaurentQuotientSectionsAlgEquiv N R K S hS
   let eImage : Γ(K.subscheme,K.subschemeι ⁻¹ᵁ U.1) ≃ₐ[R]
       Γ(pullback p g,pullback.fst p g ⁻¹ᵁ V.1) := by
-    simpa only [projectiveIdealPowerOriginalStructure_readback] using
+    simpa only [projectiveIdealPowerOriginalStructure_readback] using!
       projectiveIdealPowerImageChartSectionsAlgEquiv N R I a n U.1
   exact ⟨(coefficientAdicQuotientCongr (a^(n+1)) eI.symm.toLinearEquiv).trans
     (eA.trans (eImage.symm.toLinearEquiv.trans eK.toLinearEquiv))⟩

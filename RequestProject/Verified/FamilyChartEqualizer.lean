@@ -50,10 +50,10 @@ def Equalizer : Subalgebra R (∀ i, B i) where
   carrier := {x | ∀ i j, rl i j (x i) = rr i j (x j)}
   mul_mem' := by
     intro x y hx hy i j
-    simpa only [Pi.mul_apply, map_mul] using congrArg₂ (· * ·) (hx i j) (hy i j)
+    simpa only [Pi.mul_apply, map_mul] using! congrArg₂ (· * ·) (hx i j) (hy i j)
   add_mem' := by
     intro x y hx hy i j
-    simpa only [Pi.add_apply, map_add] using congrArg₂ (· + ·) (hx i j) (hy i j)
+    simpa only [Pi.add_apply, map_add] using! congrArg₂ (· + ·) (hx i j) (hy i j)
   algebraMap_mem' r := by
     intro i j
     simp only [Pi.algebraMap_apply, AlgHom.commutes]
@@ -240,7 +240,7 @@ theorem ker_evaluate_eq_smul (I : ι → Ideal R) (i : ι)
       exact Subtype.ext (funext fun j => hb j)
     have hab : ambientMap hcompat a = ambientMap hcompat b := by
       have := congrArg (· + ambientMap hcompat b) hzero
-      simpa [map_sub, sub_add_cancel] using this
+      simpa [map_sub, sub_add_cancel] using! this
     rw [hab]
     refine Submodule.smul_induction_on hbmem ?_ ?_
     · intro r hr c _

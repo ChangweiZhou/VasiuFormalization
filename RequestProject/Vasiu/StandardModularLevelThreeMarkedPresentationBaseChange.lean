@@ -89,7 +89,7 @@ theorem markedPresentationEquiv_comp (f : T →ₐ[R] U) (g : CoordinateRing R �
       presentationClassMap f.toRingHom (markedPresentationEquiv R g) := by
   apply (markedPresentationClassifyingEquiv R).injective
   have h := markedPresentationClassifyingEquiv_map R f (markedPresentationEquiv R g)
-  simpa only [markedPresentationEquiv, Equiv.apply_symm_apply] using h.symm
+  simpa only [markedPresentationEquiv, Equiv.apply_symm_apply] using! h.symm
 
 end VasiuICM.StandardModularIntegralLevelThree
 

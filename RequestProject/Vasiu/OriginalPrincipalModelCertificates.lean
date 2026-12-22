@@ -30,7 +30,7 @@ variable {R : Type u} [CommRing R] (A : AbelianSchemeCore (Spec (.of R)))
   constructor
   · have hc := finite_unitIdeal_map D.overlapCoefficient eC.symm.toRingHom
       (D.overlapCoefficient_span_eq_top hUV)
-    simpa only [hi] using hc
+    simpa only [hi] using! hc
   · intro i
     apply canonicalAway_bijective_of_equiv_square ψ
       (A.carrier.presheaf.map (homOfLE (show U.1 ⊓ V.1 ≤ U.1 from inf_le_left)).op).hom

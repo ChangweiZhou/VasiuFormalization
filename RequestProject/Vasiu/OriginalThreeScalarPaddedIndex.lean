@@ -13,7 +13,7 @@ variable (i : ThreeDivisibleUnitDrinfeldLevel R)
 def originalThreeScalarPaddedIndex : ThreeDivisibleUnitDrinfeldLevel R :=
   originalThreeLevelDegreeRaise R (b*b)
     (by have hh := Nat.mul_le_mul hb hb; omega)
-    (by simpa only [Nat.cast_mul] using hub.mul hub)
+    (by simpa only [Nat.cast_mul] using! hub.mul hub)
     (originalThreeLevelDegreeRaise R e he hue (originalThreeLevelDegreeRaise R d hd hud i))
 
 theorem originalThreeScalarPaddedIndex_level :
@@ -45,7 +45,7 @@ theorem originalThreeScalarPaddedIndex_other_level :
   rw [originalThreeScalarPaddedIndex_level]
   change (e*(d*i.val.val))*(b*b)=(e'*(d'*i.val.val))*(b'*b')
   have hh := congrArg (fun n => n*i.val.val) h
-  simpa only [Nat.mul_assoc,Nat.mul_left_comm,Nat.mul_comm] using hh
+  simpa only [Nat.mul_assoc,Nat.mul_left_comm,Nat.mul_comm] using! hh
 
 include h in
 theorem originalThreeScalarPaddedIndex_over_other :

@@ -28,7 +28,7 @@ private def zeroEvaluateAway (f : CoordinateRing (curve a1 a3))
     (v : TriplingZeroAffineDomain a1 a3) (hv : zeroAffineDehom a1 a3 f * v = 1) :
     Away (degree (curve a1 a3)) f →+* TriplingZeroAffineDomain a1 a3 :=
   (Localization.awayLift (zeroAffineDehom a1 a3) f
-    ⟨⟨_, v, hv, by simpa only [mul_comm] using hv⟩, rfl⟩).comp
+    ⟨⟨_, v, hv, by simpa only [mul_comm] using! hv⟩, rfl⟩).comp
       (algebraMap (Away (degree (curve a1 a3)) f) (Localization.Away f))
 
 private theorem zeroEvaluateAway_mk (f : CoordinateRing (curve a1 a3))
@@ -108,7 +108,7 @@ private theorem zeroProductEvaluator_comp_transition :
   calc
     _ = zeroEvaluateAway a1 a3 (z (curve a1 a3)) 1
         (by rw [zeroAffineDehom_z, mul_one]) := by
-      simpa only [zeroProductEvaluator, zeroSourceTransition, one_mul] using h
+      simpa only [zeroProductEvaluator, zeroSourceTransition, one_mul] using! h
     _ = _ := zeroEvaluateAway_z a1 a3
 
 private theorem zeroProductEvaluator_eq :
@@ -136,7 +136,7 @@ private theorem zeroYSourceMap_eq_evaluate :
     (zeroAffineDehom_imageY_inverse a1 a3) (by rw [zeroAffineDehom_z, mul_one])
     (z_mem_degree (curve a1 a3)) (mul_comm _ _)
   rw [zeroYSourceMap, ← zeroProductEvaluator_eq]
-  simpa only [mul_one, zeroImageYTransition] using h
+  simpa only [mul_one, zeroImageYTransition] using! h
 
 /-- The actual target-Y coordinate ring pullback. -/
 def zeroTargetYPullback : YAffineRing (curve a1 a3) →+* TriplingZeroAffineDomain a1 a3 :=
@@ -148,7 +148,7 @@ private theorem triplingAwayMap_yRatio (i : Fin 3) :
       HomogeneousLocalization.Away.mk (degree (curve a1 a3))
         (triplingCoordinate_mem_degree a1 a3 1 _ (y_mem_degree (curve a1 a3)))
         1 (triplingCoordinateHom a1 a3 (coord (curve a1 a3) i))
-        (by simpa using (triplingCoordinate_mem_degree a1 a3 1 _
+        (by simpa using! (triplingCoordinate_mem_degree a1 a3 1 _
           (coord_mem_degree (curve a1 a3) i))) := by
   apply congrArg HomogeneousLocalization.mk
   apply NumDenSameDeg.ext
@@ -166,8 +166,8 @@ private theorem zeroTargetYPullback_ratio (i : Fin 3) :
     (zeroAffineDehom_imageY_inverse a1 a3) 9
     ⟨triplingCoordinateHom a1 a3 (coord (curve a1 a3) i),
       triplingCoordinate_mem_degree a1 a3 1 _ (coord_mem_degree (curve a1 a3) i)⟩
-    1 (by simpa only [pow_one] using zeroImageY_mem a1 a3)
-  simpa only [HomogeneousLocalization.Away.mk, pow_one] using h
+    1 (by simpa only [pow_one] using! zeroImageY_mem a1 a3)
+  simpa only [HomogeneousLocalization.Away.mk, pow_one] using! h
 
 /-- Both target-zero coordinates are computed from the actual chart pullback. -/
 theorem zeroTargetYPullback_u :

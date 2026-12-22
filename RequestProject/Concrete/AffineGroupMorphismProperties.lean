@@ -299,7 +299,7 @@ theorem IsClosedImmersion.pointsMap_injective {φ : AffineGroupHopf.Hom G H}
   refine Points.ext fun x => ?_
   obtain ⟨y, rfl⟩ := hφ x
   have h : Hom.pointsMap (A := A) φ f y = Hom.pointsMap (A := A) φ g y := by rw [hfg]
-  simpa [Hom.pointsMap_apply] using h
+  simpa [Hom.pointsMap_apply] using! h
 
 /-- **An isomorphism of affine groups induces an isomorphism of `A`-point
 groups**, for every commutative `k`-algebra `A`. -/
@@ -311,11 +311,11 @@ noncomputable def IsIsomorphism.pointsMulEquiv {φ : AffineGroupHopf.Hom G H}
   left_inv := by
     intro f
     have := congrArg (fun ψ => Hom.pointsMap (A := A) ψ f) h.comp_inv
-    simpa [Hom.pointsMap_comp, Hom.pointsMap_id] using this
+    simpa [Hom.pointsMap_comp, Hom.pointsMap_id] using! this
   right_inv := by
     intro f
     have := congrArg (fun ψ => Hom.pointsMap (A := A) ψ f) h.inv_comp
-    simpa [Hom.pointsMap_comp, Hom.pointsMap_id] using this
+    simpa [Hom.pointsMap_comp, Hom.pointsMap_id] using! this
   map_mul' := map_mul _
 
 end Hom
@@ -365,8 +365,8 @@ theorem mem_trivialSubgroup_points_iff {A : Type w} [CommRing A] [Algebra k A]
     (g : G.Points A) : g ∈ (trivialSubgroup G).points A ↔ g = 1 := by
   rw [trivialSubgroup, Hom.mem_kernel_points_iff]
   constructor
-  · intro h; simpa [Hom.pointsMap_id] using h
-  · intro h; simpa [Hom.pointsMap_id] using h
+  · intro h; simpa [Hom.pointsMap_id] using! h
+  · intro h; simpa [Hom.pointsMap_id] using! h
 
 /-- **The trivial closed subgroup is central.**  Anti-vacuity witness for
 `IsCentral`: the notion is inhabited by an actual closed subgroup of an actual
@@ -596,7 +596,7 @@ theorem IsCentralIsogeny.of_comp_isomorphism
       exact (AffineGroupHopf.Hom.mem_kernel_points_iff phi h).mp hh
     have hc := hcomp.1.central B (e.symm h) hh' (e.symm g)
     have heq := congrArg e hc
-    simpa using heq
+    simpa using! heq
   · exact Module.Finite.equiv
       (AffineGroupHopf.ClosedSubgroup.transportQuotientEquiv htheta.coordEquiv
         (AffineGroupHopf.Hom.kernel phi)).symm.toLinearEquiv

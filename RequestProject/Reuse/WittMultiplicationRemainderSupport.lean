@@ -13,7 +13,7 @@ theorem wittMultiplication_remainder_support (n : ℕ) (d : (Fin 2 × ℕ) →�
   have hp : 2 ≤ p := (Fact.out : p.Prime).two_le
   have hh := wittMultiplication_remainder_leftWeighted p n (mem_support_iff.mp hd)
   have hs : (∑ j ∈ d.support, d j * (if j.1=0 then p^j.2 else 0)) = p^(n+1) := by
-    simpa only [Finsupp.weight_apply,Finsupp.sum,nsmul_eq_mul,Nat.cast_id] using hh
+    simpa only [Finsupp.weight_apply,Finsupp.sum,nsmul_eq_mul,Nat.cast_id] using! hh
   have hv (j : Fin 2 × ℕ) (hj : j ∈ d.support) :
       (if j.1=0 then p^j.2 else 0) ≤ p^n * (if j.1=0 then 1 else 0) := by
     have hjv : j ∈ (WittVector.polyOfInterest p n).vars := (mem_vars j).mpr ⟨d,hd,hj⟩
@@ -30,5 +30,5 @@ theorem wittMultiplication_remainder_support (n : ℕ) (d : (Fin 2 × ℕ) →�
     (fun j : Fin 2 × ℕ => if j.1=0 then p^j.2 else 0)
     (fun j : Fin 2 × ℕ => if j.1=0 then 1 else 0) (p^n) 2
     (pow_pos (Fact.out : p.Prime).pos _) (fun j hj _ => hv j hj) hw
-  simpa only [Finsupp.weight_apply,Finsupp.sum,nsmul_eq_mul,Nat.cast_id] using h
+  simpa only [Finsupp.weight_apply,Finsupp.sum,nsmul_eq_mul,Nat.cast_id] using! h
 end VasiuICM

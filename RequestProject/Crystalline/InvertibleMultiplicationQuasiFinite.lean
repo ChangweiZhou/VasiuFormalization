@@ -53,7 +53,7 @@ theorem locallyQuasiFinite_mulByN_of_isUnit [LocallyOfFiniteType G.hom]
   have hu : IsUnit ((n : ℕ) : RelativeGroupLaw.baseResidueField s) := by
     have h := hn.map (((Spec (CommRingCat.of R)).Γevaluation s).hom.comp
       (Scheme.ΓSpecIso (CommRingCat.of R)).inv.hom)
-    simpa only [map_natCast] using h
+    simpa only [map_natCast] using! h
   exact RelativeGroupLaw.locallyQuasiFinite_schemeNsmul_of_isUnit (L.fibre s)
     (fun t x y => RelativeGroupLaw.fibre_mul_comm L
       G.toAnthropicRelativeGroupLaw_commutative s t x y) n hu

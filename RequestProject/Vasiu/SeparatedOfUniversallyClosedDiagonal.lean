@@ -13,7 +13,7 @@ theorem isSeparated_of_universallyClosed_diagonal
     [UniversallyClosed (pullback.diagonal f)] : IsSeparated f := by
   let d := pullback.diagonal f
   have hd : LocallyOfFiniteType (d ≫ pullback.fst f f) := by
-    simpa only [d, pullback.diagonal_fst] using
+    simpa only [d, pullback.diagonal_fst] using!
       (inferInstance : LocallyOfFiniteType (𝟙 X))
   letI : LocallyOfFiniteType (d ≫ pullback.fst f f) := hd
   letI : LocallyOfFiniteType d := locallyOfFiniteType_of_comp d (pullback.fst f f)

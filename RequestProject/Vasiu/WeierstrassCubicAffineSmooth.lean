@@ -25,7 +25,7 @@ variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 @[simp] theorem affineQuotientMap_C_C (a : A) :
     affineQuotientMap W (Polynomial.C (Polynomial.C a)) =
       algebraMap A (AffineCoordinateRing W) a := by
-  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using
+  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using!
     (Ideal.Quotient.mkₐ A (affineIdeal W)).commutes a
 
 /-- The two actual partial derivatives in the existing affine quotient. -/

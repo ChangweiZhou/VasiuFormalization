@@ -27,10 +27,10 @@ theorem originalGroundMarkedUniversalComparison_comp
   rcases he with ⟨he,h0,hP,hQ⟩
   rcases hd with ⟨hd,d0,dP,dQ⟩
   refine ⟨?_,?_,?_,?_⟩
-  · simpa only [Iso.trans_hom,Category.assoc,hd] using he
-  · simpa only [Iso.trans_hom,← Category.assoc,h0] using d0
-  · simpa only [Iso.trans_hom,← Category.assoc,hP] using dP
-  · simpa only [Iso.trans_hom,← Category.assoc,hQ] using dQ
+  · simpa only [Iso.trans_hom,Category.assoc,hd] using! he
+  · simpa only [Iso.trans_hom,← Category.assoc,h0] using! d0
+  · simpa only [Iso.trans_hom,← Category.assoc,hP] using! dP
+  · simpa only [Iso.trans_hom,← Category.assoc,hQ] using! dQ
 
 theorem existsUnique_markedCarrierIso_of_universalComparisons
     (R0 : Type) [CommRing R0] [Algebra R0 T]
@@ -50,7 +50,7 @@ theorem existsUnique_markedCarrierIso_of_universalComparisons
     refine ⟨?_,?_,?_,?_⟩
     · have hi : b.inv ≫ B.hom = pullback.snd _ F := by
         rw [← hb, Iso.inv_hom_id_assoc]
-      simpa only [e,Iso.trans_hom,Iso.symm_hom,Category.assoc,hi] using ha
+      simpa only [e,Iso.trans_hom,Iso.symm_hom,Category.assoc,hi] using! ha
     · apply (cancel_mono b.hom).1
       simpa only [e,Iso.trans_hom,Iso.symm_hom,Category.assoc,Iso.inv_hom_id_assoc,Iso.inv_hom_id,Category.comp_id]
         using a0.trans b0.symm

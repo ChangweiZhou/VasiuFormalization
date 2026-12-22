@@ -52,7 +52,7 @@ theorem isUnit_sub_of_isUnit_indepElt (W : WeierstrassCurve T) {ℓ : ℕ} (hℓ
   have h1 : 1 ∈ Finset.Icc 1 ((ℓ - 1) / 2) := Finset.mem_Icc.mpr ⟨le_rfl, by omega⟩
   rw [← Finset.mul_prod_erase _ _ h1] at h
   have h' := isUnit_of_mul_isUnit_left h
-  simpa [WeierstrassCurve.ΨSq_one, WeierstrassCurve.Φ_one] using h'
+  simpa [WeierstrassCurve.ΨSq_one, WeierstrassCurve.Φ_one] using! h'
 
 theorem isUnit_y_of_deuring (W : WeierstrassCurve T) {x y : T} (h2 : W.a₂ = 0) (h4 : W.a₄ = 0)
     (h6 : W.a₆ = 0) (heq : W.toAffine.Equation x y) (hx : IsUnit x) : IsUnit y := by

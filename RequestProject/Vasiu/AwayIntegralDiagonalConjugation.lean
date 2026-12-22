@@ -42,7 +42,7 @@ open GeneralLinearTwoAwayFromPCompactness IntegralMatrixReduction
     intro hz
     have hz' : algebraMap ℚ (v.val.adicCompletion ℚ) (d:ℚ) =
         algebraMap ℚ (v.val.adicCompletion ℚ) 0 := by
-      simpa only [map_natCast,map_zero] using hz
+      simpa only [map_natCast,map_zero] using! hz
     exact (Nat.cast_ne_zero.mpr hd : (d:ℚ) ≠ 0)
       ((algebraMap ℚ (v.val.adicCompletion ℚ)).injective hz')
   exact mul_left_cancel₀ hd' hv'  

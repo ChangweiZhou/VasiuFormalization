@@ -155,11 +155,11 @@ private theorem yz_compare
   have hyc : g.comp (yzFromY W) = fy.comp (yChartToAffine W) := by
     ext a
     have h := DFunLike.congr_fun hya (yChartToAffine W a)
-    simpa only [RingHom.comp_apply, yAffineToChart_yChartToAffine] using h
+    simpa only [RingHom.comp_apply, yAffineToChart_yChartToAffine] using! h
   have hzc : g.comp (yzFromZ W) = fz.comp (chartToAffine W) := by
     ext a
     have h := DFunLike.congr_fun hza (chartToAffine W a)
-    simpa only [RingHom.comp_apply, affineToChart_chartToAffine] using h
+    simpa only [RingHom.comp_apply, affineToChart_chartToAffine] using! h
   simp only [yChartIso, Iso.trans_inv, Iso.symm_inv, Category.assoc]
   change Spec.map (CommRingCat.ofHom fy) ≫
       Spec.map (CommRingCat.ofHom (yChartToAffine W)) ≫
@@ -278,14 +278,14 @@ private theorem clearedOverlapInvY_spec (P : Fin 3 → SecantPairRing W) (d : Se
       clearedOverlapInvY W P d = 1 := by
   have h := congrArg (clearedOverlapFromY W P d)
     (IsLocalization.Away.mul_invSelf (S := Localization.Away (P 1)) (P 1))
-  simpa only [map_mul, map_one, clearedOverlapFromY_pair, clearedOverlapInvY] using h
+  simpa only [map_mul, map_one, clearedOverlapFromY_pair, clearedOverlapInvY] using! h
 
 private theorem clearedOverlapInvD_spec (P : Fin 3 → SecantPairRing W) (d : SecantPairRing W) :
     algebraMap (SecantPairRing W) (clearedOverlapRing W P d) d *
       clearedOverlapInvD W P d = 1 := by
   have h := congrArg (clearedOverlapFromD W P d)
     (IsLocalization.Away.mul_invSelf (S := Localization.Away d) d)
-  simpa only [map_mul, map_one, clearedOverlapFromD_pair, clearedOverlapInvD] using h
+  simpa only [map_mul, map_one, clearedOverlapFromD_pair, clearedOverlapInvD] using! h
 
 private def clearedOverlapEvaluation (P : Fin 3 → SecantPairRing W)
     (hP : (W.map (algebraMap A (SecantPairRing W))).toProjective.Equation P)

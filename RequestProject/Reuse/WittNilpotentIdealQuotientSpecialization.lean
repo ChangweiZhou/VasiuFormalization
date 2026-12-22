@@ -40,7 +40,7 @@ theorem wittNilpotentIdealQuotientMap_kernel_iff (n : ℕ) (hK : K^n = ⊥)
     (z : wittRestrictedIdeal p A K) :
     wittNilpotentIdealQuotientMap p A K K' z = 0 ↔
       (z : WittVector p A) ∈ wittRestrictedIdeal p A K' := by
-  simpa only [wittNilpotentIdealQuotientMap, Ideal.mk_ker] using
+  simpa only [wittNilpotentIdealQuotientMap, Ideal.mk_ker] using!
     wittRestrictedRelativeIdealMap_kernel_restricted_iff p A (A ⧸ K')
       (Ideal.Quotient.mk K') K n hK z
 

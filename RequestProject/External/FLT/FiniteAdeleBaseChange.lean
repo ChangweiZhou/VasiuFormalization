@@ -88,7 +88,7 @@ theorem evalPlace_surjective (v : HeightOneSpectrum R) :
     simp only [Set.mem_setOf_eq] at hu
     by_contra hne
     exact hu (by
-      simp only [Function.update_of_ne (by simpa using hne), Pi.zero_apply]
+      simp only [Function.update_of_ne (by simpa using! hne), Pi.zero_apply]
       exact zero_mem _)
   · show Function.update (0 : (u : HeightOneSpectrum R) → u.adicCompletion F) v c v = c
     simp
@@ -173,7 +173,7 @@ def mapAdeles : FiniteAdeleRing A F →+* FiniteAdeleRing B L where
     refine (finite_preimage_below (B := B) hx).subset ?_
     intro w hw
     simp only [Set.mem_setOf_eq] at hw
-    simpa [Set.mem_preimage, localEmbedding_integral_iff] using hw⟩
+    simpa [Set.mem_preimage, localEmbedding_integral_iff] using! hw⟩
   map_one' := by
     ext w
     exact map_one (localEmbedding F L w)

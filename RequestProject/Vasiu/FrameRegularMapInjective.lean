@@ -20,7 +20,7 @@ theorem frameMap_injective_of_regular (e : C ≃ₗ[C] M)
     change a • e t = e (a • t)
     exact (e.map_smul a t).symm
   intro a b hab
-  have hm : a * t = b * t := e.injective (by simpa only [hf] using hab)
+  have hm : a * t = b * t := e.injective (by simpa only [hf] using! hab)
   apply sub_eq_zero.mp
   exact (mem_nonZeroDivisors_iff_right.mp ht) (a - b)
     (by rw [sub_mul, hm, sub_self])

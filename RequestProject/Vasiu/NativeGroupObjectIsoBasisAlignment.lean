@@ -22,7 +22,7 @@ theorem isDrinfeldBasisOver_of_groupIso_alignment
     apply Subtype.ext
     exact congrArg (fun z : Over.mk (𝟙 (Spec (.of R))) ⟶ H.overObj => z.left) hB
   have ht := (G.isDrinfeldBasisOver_groupObjectIso_iff H E n (𝟙 _) A B).2 hb
-  simpa only [hAA,hBB] using ht
+  simpa only [hAA,hBB] using! ht
 
 end VasiuICM.CommGroupSchemeOver
 #print axioms VasiuICM.CommGroupSchemeOver.isDrinfeldBasisOver_of_groupIso_alignment

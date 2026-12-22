@@ -69,7 +69,7 @@ theorem finrank_quotient_pow_succ (hP : P ≠ ⊥) (c : ℕ) [Module.Finite K (R
       obtain ⟨d, e, he, hde⟩ := Ideal.exists_mul_add_mem_pow_succ hP a x ha ha' hx
       refine ⟨Ideal.Quotient.mk P d, ?_⟩
       rw [LinearMap.restrictScalars_apply, hm_mk, Ideal.Quotient.eq, ← hde]
-      simpa using he
+      simpa using! he
   rw [← (LinearMap.finrank_range_add_finrank_ker π.toLinearMap), LinearMap.range_eq_top.mpr hπ,
     finrank_top, ← hrange, LinearMap.finrank_range_of_inj hm]
 

@@ -39,5 +39,5 @@ theorem wittAddition_derivative_at_zero (n : ℕ) (v : Fin 2 × ℕ) :
     hleft,hright,pderiv_C_mul,map_mul,constantCoeff_C,zero_add] at h
   rw [← mul_add] at h
   have hpz : (p:ℤ)^n ≠ 0 := pow_ne_zero n (by exact_mod_cast (Fact.out : p.Prime).ne_zero)
-  simpa only [map_add] using (mul_left_cancel₀ hpz h)
+  simpa only [map_add] using! (mul_left_cancel₀ hpz h)
 end VasiuICM

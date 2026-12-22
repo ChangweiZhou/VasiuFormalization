@@ -110,6 +110,6 @@ theorem wittCharPRestrictedDividedFrobenius_span_range :
       (Set.range (wittCharPRestrictedDividedFrobenius p A k ρ hρ N hN)) :=
     Submodule.subset_span ⟨wittCharPRestrictedVElement p A k ρ hρ N hN 1,
       wittCharPRestrictedDividedFrobenius_VOne p A k ρ hρ N hN⟩
-  simpa only [smul_eq_mul, mul_one] using
+  simpa only [smul_eq_mul, mul_one] using!
     (Submodule.span B (Set.range (wittCharPRestrictedDividedFrobenius p A k ρ hρ N hN))).smul_mem a h1
 end VasiuICM

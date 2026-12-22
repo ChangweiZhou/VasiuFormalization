@@ -100,7 +100,7 @@ theorem reynolds_comp_val (u : A) (hu : u * (Fintype.card G : A) = 1) :
 theorem reynolds_surjective (u : A) (hu : u * (Fintype.card G : A) = 1) :
     Function.Surjective (reynolds A B G u) := fun x => by
   refine ⟨(x : B), ?_⟩
-  simpa using LinearMap.congr_fun (reynolds_comp_val A B G u hu) x
+  simpa using! LinearMap.congr_fun (reynolds_comp_val A B G u hu) x
 
 /-- **Flatness of the invariants of a tame finite group action.**
 

@@ -25,7 +25,7 @@ local instance originalLocalRatFaithful : FaithfulSMul (basePrime p hp).localRin
 local instance originalLocalCharZero : CharZero (basePrime p hp).localRing := by
   refine ⟨fun m n h => ?_⟩
   have hq : (m : ℚ) = (n : ℚ) := by
-    simpa only [map_natCast] using congrArg (localRingToRat p hp) h
+    simpa only [map_natCast] using! congrArg (localRingToRat p hp) h
   exact Nat.cast_injective hq
 
 /-- The actual specified generic-base map, bundled as an algebra equivalence. -/

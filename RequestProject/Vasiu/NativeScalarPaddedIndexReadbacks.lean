@@ -29,13 +29,13 @@ theorem nativeScalarPaddedSourceIndexHom_torsion_first :
     F (Multiplicative.ofAdd (((L*b:ℕ):ZMod M),0)) =
       schemeHomOverToOverHom ((G).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) (L*b) A) := by
   have hh := nativeFullBasisIndexHom_nat_pair W M hM A B hAB (L*b) 0
-  simpa only [Nat.cast_zero,pow_zero,mul_one,CommGroupSchemeOver.toAnthropicRelativeGroupLaw_nsmul] using hh
+  simpa only [Nat.cast_zero,pow_zero,mul_one,CommGroupSchemeOver.toAnthropicRelativeGroupLaw_nsmul] using! hh
 
 theorem nativeScalarPaddedSourceIndexHom_torsion_second :
     F (Multiplicative.ofAdd (0,((L*b:ℕ):ZMod M))) =
       schemeHomOverToOverHom ((G).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) (L*b) B) := by
   have hh := nativeFullBasisIndexHom_nat_pair W M hM A B hAB 0 (L*b)
-  simpa only [Nat.cast_zero,pow_zero,one_mul,CommGroupSchemeOver.toAnthropicRelativeGroupLaw_nsmul] using hh
+  simpa only [Nat.cast_zero,pow_zero,one_mul,CommGroupSchemeOver.toAnthropicRelativeGroupLaw_nsmul] using! hh
 
 theorem nativeScalarPaddedSourceIndexHom_first :
     F (Multiplicative.ofAdd (((b*(3*(d*N)):ℕ):ZMod M),0)) =
@@ -86,7 +86,7 @@ theorem nativeScalarPaddedSourceIndexHom_span_third
       ((b*3*N:ℕ):ZMod M)*e*(((C.val 1 0).val:ℤ):ZMod M))) =
       schemeHomOverToOverHom ((G).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) b
         (cyclicMiddleMatrixSourceKernel W e d N A B C)) := by
-  simpa only [Nat.cast_mul,Int.cast_natCast] using
+  simpa only [Nat.cast_mul,Int.cast_natCast] using!
     nativeScalarPaddedSourceIndexHom_second W e d N b he A B hAB C
 
 end VasiuICM.WeierstrassCubic

@@ -13,7 +13,7 @@ theorem equalModulusCoefficientSubgroup_reverse {n m : ℕ} (h : n=m)
     (hST : S.map (equalModulusCoefficientMap h.symm) = T) :
     T.map (equalModulusCoefficientMap h) = S := by
   subst m
-  simpa only [equalModulusCoefficientMap_self, AddSubgroup.map_id] using hST.symm
+  simpa only [equalModulusCoefficientMap_self, AddSubgroup.map_id] using! hST.symm
 
 end VasiuICM
 #print axioms VasiuICM.equalModulusCoefficientSubgroup_reverse

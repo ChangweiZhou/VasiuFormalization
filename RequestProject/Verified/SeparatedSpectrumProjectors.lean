@@ -79,7 +79,7 @@ theorem sub_mul_separatedSpectrumInverse
     (pairwiseUnit : ∀ i j, i ≠ j → IsUnit (weights i - weights j))
     {i j : ι} (hij : i ≠ j) :
     (weights i - weights j) * separatedSpectrumInverse weights pairwiseUnit i j = 1 := by
-  simpa [mul_comm] using
+  simpa [mul_comm] using!
     separatedSpectrumInverse_mul_sub weights pairwiseUnit hij
 
 /-- **Self-evaluation of a Lagrange polynomial in Proposition
@@ -360,7 +360,7 @@ theorem separatedSpectrum_H_mul_projector
       (weights i • LinearMap.id) * separatedSpectrumProjector H weights pairwiseUnit i := by
     have : (algebraMap R (Module.End R M)) (weights i) = weights i • LinearMap.id := rfl
     rw [this] at heval
-    simpa [mul_sub] using eq_of_sub_eq_zero heval
+    simpa [mul_sub] using! eq_of_sub_eq_zero heval
   exact heq
 
 /-- **Projector range defining the integral weight space in Proposition

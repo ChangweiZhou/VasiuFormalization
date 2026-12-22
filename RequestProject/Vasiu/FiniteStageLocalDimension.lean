@@ -29,7 +29,7 @@ theorem finiteStageLocal_dimension_eq_parameter (h3 : IsUnit (3 : R)) :
   have hc := flatLocal_maximalIdeal_height (CoefficientParameterLocalRing R q) (Localization.AtPrime q)
     (coefficientParameterLocal_map_maximalIdeal R q h3)
   have h := hs.trans hc
-  simpa only [maximalIdeal_height_eq_ringKrullDim] using
+  simpa only [maximalIdeal_height_eq_ringKrullDim] using!
     congrArg (fun n : ℕ∞ => (n : WithBot ℕ∞)) h
 
 end VasiuICM.StandardModularUniversalProjectiveCurve

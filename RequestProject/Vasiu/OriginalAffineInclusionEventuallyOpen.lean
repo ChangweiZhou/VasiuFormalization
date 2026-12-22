@@ -43,7 +43,7 @@ attribute [local instance] Algebra.TensorProduct.rightAlgebra
         (b i ⊗ₜ[K] (1 : R)) = eC.symm (φ (d i)) := by
       apply eC.injective
       rw [eC.apply_symm_apply,hψ,hb]
-    simpa only [hi] using hh
+    simpa only [hi] using! hh
   apply finite_canonicalAway_cover_eventually ψ b T hT hcover
   intro i
   apply canonicalAway_bijective_of_equiv_square

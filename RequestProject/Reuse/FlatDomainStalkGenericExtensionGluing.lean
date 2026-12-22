@@ -57,7 +57,7 @@ theorem localExtensions_overlap (i j : C.I₀) :
     apply pullback.hom_ext
     · dsimp [ai,bj]
       simp only [Category.assoc, mapOver_fst_assoc, mapOver_fst]
-      simpa only [a,b,Category.assoc] using congrArg
+      simpa only [a,b,Category.assoc] using! congrArg
         (fun k : W ⟶ Y => pullback.fst fW (arithmeticGenericMap O) ≫ k)
         (pullback.condition (f := C.f i) (g := C.f j))
     · simp [ai,bj,Category.assoc]
@@ -78,7 +78,7 @@ theorem existsUnique_extension_of_local_extensions :
     have hwi : C.f i ≫ w = v i := C.ι_glueMorphisms v hc i
     rw [hwi]
     have h := congrArg (fun k => coverLift (arithmeticGenericMap O) fY (C.f i) ≫ k) (hv i)
-    simpa only [← Category.assoc, coverLift_fst, coverLift_mapOver] using h
+    simpa only [← Category.assoc, coverLift_fst, coverLift_mapOver] using! h
   refine ⟨w,hw,?_⟩
   intro w' hw'
   exact flatDomainStalk_hom_eq_of_generic_eq fY hdom w' w (hw'.trans hw.symm)

@@ -212,7 +212,7 @@ theorem polynomialEval_continuous
     exact continuous_pi fun ij => firstMatrix_continuous.matrix_elem ij.1 ij.2
   have h := (MvPolynomial.continuous_eval
     (q.map (algebraMap ℚ (RationalAwayFromPAdeleRing ell hell)))).comp hcoords
-  simpa [GeneralLinearCoordinate.polynomialEval] using h
+  simpa [GeneralLinearCoordinate.polynomialEval] using! h
 
 /-- Exact inverse-matrix readback, isolated from the continuity conversion. -/
 theorem inversePairMatrixUnit_inv_matrix (z : InversePairs (ell := ell)) :
@@ -376,7 +376,7 @@ theorem level_isCompact :
       (GeneralLinearTwoAwayFromPGroup.Points (RationalAwayFromPAdeleRing ell hell)) :=
     (generalLinearTwoAwayFromPPointTopology (q := ell) (hq := hell))
   rw [← inversePairPoint_range (ell := ell) (hell := hell)]
-  simpa only [Set.image_univ] using
+  simpa only [Set.image_univ] using!
     (isCompact_univ.image
       (inversePairPoint_continuous (ell := ell) (hell := hell)))
 

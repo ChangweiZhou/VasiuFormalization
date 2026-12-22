@@ -93,7 +93,7 @@ theorem principalAugmentationTaylorDifferential_frame_product
   let a := e.symm (KaehlerDifferential.D B C t)
   have ha : a • e 1 = KaehlerDifferential.D B C t := by
     rw [← e.map_smul]
-    simpa only [smul_eq_mul, mul_one] using e.apply_symm_apply
+    simpa only [smul_eq_mul, mul_one] using! e.apply_symm_apply
       (KaehlerDifferential.D B C t)
   change a • principalAugmentationTaylorDifferential sigma ht hI (e 1) = 1
   rw [← map_smul, ha, principalAugmentationTaylorDifferential_parameter]

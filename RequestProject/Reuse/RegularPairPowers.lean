@@ -20,7 +20,7 @@ theorem regularPair_pow_first
       obtain ⟨b, _, hb⟩ :=
         (Submodule.mem_smul_pointwise_iff_exists (y • a) (x ^ (m + 1)) (⊤ : Submodule R M)).mp ha
       have hya : y • a = x • ((x ^ m) • b) := by
-        simpa only [pow_succ', mul_smul] using hb.symm
+        simpa only [pow_succ', mul_smul] using! hb.symm
       have ha1 : a ∈ x • (⊤ : Submodule R M) :=
         mem_of_isSMulRegular_quotient_of_smul_mem hy (by
           rw [hya]
@@ -40,7 +40,7 @@ theorem regularPair_pow_first
         (Submodule.mem_smul_pointwise_iff_exists c (x ^ m) (⊤ : Submodule R M)).mp hc1
       apply (Submodule.mem_smul_pointwise_iff_exists a (x ^ (m + 1)) (⊤ : Submodule R M)).2
       refine ⟨d, Submodule.mem_top, ?_⟩
-      simpa only [pow_succ', mul_smul, hd] using hc
+      simpa only [pow_succ', mul_smul, hd] using! hc
 
 /-- Finite saturation under every power of the second regular element. -/
 theorem regularPair_powered_saturation

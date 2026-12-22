@@ -23,7 +23,7 @@ theorem powerSeriesResidue_selector (r s : Fin d → Fin p)
             (p • n + residueExponent d p s - residueExponent d p r) =
               p • n + residueExponent d p s - residueExponent d p r := by
           ext i
-          simpa [exponentQuotient, Finsupp.smul_apply, smul_eq_mul] using Nat.mul_div_cancel' (hall i)
+          simpa [exponentQuotient, Finsupp.smul_apply, smul_eq_mul] using! Nat.mul_div_cancel' (hall i)
         have he : p • exponentQuotient d p
             (p • n + residueExponent d p s - residueExponent d p r) + residueExponent d p r =
               p • n + residueExponent d p s := by

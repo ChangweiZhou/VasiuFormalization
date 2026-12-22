@@ -59,7 +59,7 @@ theorem projectivePivotToLaurent_denominator (i : Fin N) (hi : i ∈ J)
       (IsLocalization.mk'_spec (Localization.Away (partialLaurentDenominator N J R))
         (F*g^n) (⟨(partialLaurentDenominator N J R)^n,⟨n,rfl⟩⟩ :
           Submonoid.powers (partialLaurentDenominator N J R)))
-    simpa only [map_mul,partialLaurentLocalizationEquiv_algebraMap,map_pow] using hs
+    simpa only [map_mul,partialLaurentLocalizationEquiv_algebraMap,map_pow] using! hs
   rw [partialLaurentDenominator_pivot N J R i hi,map_mul,mul_pow,map_mul,map_pow] at hraw
   apply (hgunit.pow n).mul_right_cancel
   calc

@@ -87,8 +87,8 @@ theorem wittCharPOriginalArbitraryRelativeHodge_induction :
     | add z w hz hw => simp only [map_add, hz, hw]
   have hh := wittCharPOriginalIdealHodge_induction p A k B l ρA hA ρB hB N M hN hM f t hft P Q hIP (RingHom.ker (wittCharPRestrictedMap p B l C m ρB hB ρC hC M L hM hL g s hgs)) hproj
     (fun z => H (e z))
-    (by simpa only [map_zero] using hzero)
-    (fun x y hx hy => by simpa only [map_add] using hadd (e x) (e y) hx hy)
+    (by simpa only [map_zero] using! hzero)
+    (fun x y hx hy => by simpa only [map_add] using! hadd (e x) (e y) hx hy)
     (fun kk q => by change H ((wittCharPArbitraryRelativeKernelEquiv p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs) kk ⊗ₜ[(wittCharPRestrictedSubring p A k ρA hA N hN)] (q : P)); exact hq _ q)
     (fun kk x hk => by
       change H ((wittCharPArbitraryRelativeKernelEquiv p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs) kk ⊗ₜ[(wittCharPRestrictedSubring p A k ρA hA N hN)] x)
@@ -96,7 +96,7 @@ theorem wittCharPOriginalArbitraryRelativeHodge_induction :
       exact hk)
     (e.symm y)
     (by rw [← he, LinearEquiv.apply_symm_apply]; exact hy)
-  simpa only [LinearEquiv.apply_symm_apply] using hh
+  simpa only [LinearEquiv.apply_symm_apply] using! hh
 
 theorem wittCharPOriginalArbitraryRelativeTensor_range_kernel :
   letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρA hA N hN) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρA hA N hN)) Q hIP;

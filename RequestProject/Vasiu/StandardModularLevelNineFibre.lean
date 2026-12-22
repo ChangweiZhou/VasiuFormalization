@@ -362,7 +362,7 @@ theorem w_cube : p.w ^ 3 = 1 := by linear_combination (p.w - 1) * p.hw
 
 omit [DecidableEq F] in
 theorem T_scaled : p.curve.toAffine.Nonsingular (0 / p.lam ^ 2) (0 / p.lam ^ 3) := by
-  simpa using p.T_nonsingular
+  simpa using! p.T_nonsingular
 
 omit [DecidableEq F] in
 theorem Q0_scaled : p.curve.toAffine.Nonsingular (zXq0.eval p.w p.c / p.lam ^ 2)

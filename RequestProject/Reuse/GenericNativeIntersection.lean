@@ -14,7 +14,7 @@ variable {𝒞 : Type u} [Category.{v} 𝒞] [HasPullbacks 𝒞]
 /-- The common map from the base-changed overlap to the base-changed whole space. -/
 def nativeIntersectionTotal : pullback (f ≫ ia ≫ p) beta ⟶ pullback p beta :=
   pullback.lift (pullback.fst _ _ ≫ f ≫ ia) (pullback.snd _ _)
-    (by simpa only [Category.assoc] using (pullback.condition (f := f ≫ ia ≫ p) (g := beta)))
+    (by simpa only [Category.assoc] using! (pullback.condition (f := f ≫ ia ≫ p) (g := beta)))
 
 @[reassoc] theorem nativeIntersectionTotal_fst :
     nativeIntersectionTotal p beta ia f ≫ pullback.fst p beta =
@@ -29,7 +29,7 @@ def nativeIntersectionTotal : pullback (f ≫ ia ≫ p) beta ⟶ pullback p beta
 def nativeIntersectionLeft : pullback (f ≫ ia ≫ p) beta ⟶
     pullback (pullback.fst p beta) ia :=
   pullback.lift (nativeIntersectionTotal p beta ia f) (pullback.fst _ _ ≫ f)
-    (by simpa only [Category.assoc] using nativeIntersectionTotal_fst p beta ia f)
+    (by simpa only [Category.assoc] using! nativeIntersectionTotal_fst p beta ia f)
 
 def nativeIntersectionRight : pullback (f ≫ ia ≫ p) beta ⟶
     pullback (pullback.fst p beta) ib :=

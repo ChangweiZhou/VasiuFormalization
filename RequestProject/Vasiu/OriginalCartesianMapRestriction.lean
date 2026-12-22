@@ -25,7 +25,7 @@ theorem originalCartesianMapRestriction_isPullback
   have HK := (IsPullback.of_hasPullback (pullback.snd p a) k).paste_horiz H
   apply HK.of_iso' (iteratedTargetPullbackIso p a k).symm (Iso.refl _) (Iso.refl _) (Iso.refl _)
   · simp only [Iso.symm_hom,Iso.refl_hom,Category.comp_id,originalCartesianMapRestriction]
-  · simpa only [Iso.symm_hom,Iso.refl_hom,Category.comp_id] using
+  · simpa only [Iso.symm_hom,Iso.refl_hom,Category.comp_id] using!
       iteratedTargetPullbackIso_inv_snd p a k
   · simp only [Iso.refl_hom,Category.id_comp,Category.comp_id]
   · simp only [Iso.refl_hom,Category.id_comp,Category.comp_id]

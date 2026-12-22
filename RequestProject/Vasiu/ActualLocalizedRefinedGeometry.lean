@@ -35,7 +35,7 @@ def localizedRefinedModelFullIso {C E K X : Scheme}
 theorem localizedRefinedModelFullIso_inv_fst {C E K X : Scheme}
     (p : X ⟶ C) (b : E ⟶ C) (v : K ⟶ E) (w : K ⟶ C) (h : v ≫ b = w) :
     (localizedRefinedModelFullIso p b v w h).inv ≫ pullback.fst (pullback.snd p b) v =
-      pullback.map p w p b (𝟙 X) v (𝟙 C) (by simp) (by simpa using h.symm) := by
+      pullback.map p w p b (𝟙 X) v (𝟙 C) (by simp) (by simpa using! h.symm) := by
   apply pullback.hom_ext
   · simp only [Category.assoc, pullback.map, pullback.lift_fst, Category.comp_id]
     subst w
@@ -49,7 +49,7 @@ theorem localizedRefinedModel_originalMap {C E K X Y : Scheme}
     (p : X ⟶ C) (b : E ⟶ C) (v : K ⟶ E) (w : K ⟶ C) (h : v ≫ b = w)
     (e : pullback p w ≅ Y) :
     ((localizedRefinedModelFullIso p b v w h) ≪≫ e).inv ≫ pullback.fst (pullback.snd p b) v =
-      e.inv ≫ pullback.map p w p b (𝟙 X) v (𝟙 C) (by simp) (by simpa using h.symm) := by
+      e.inv ≫ pullback.map p w p b (𝟙 X) v (𝟙 C) (by simp) (by simpa using! h.symm) := by
   simp only [Iso.trans_inv, Category.assoc, localizedRefinedModelFullIso_inv_fst]
 
 namespace StandardModularUniversalProjectiveCurve

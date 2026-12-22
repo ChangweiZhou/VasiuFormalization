@@ -20,7 +20,7 @@ theorem threeCoordinates_map_irrelevant_eq_top
     HomogeneousIdeal.mem_irrelevant_of_mem _ (show 0 < (1 : ℕ) by decide)
       (MvPolynomial.isHomogeneous_X R j)
   have h := Ideal.mem_map_of_mem (MvPolynomial.eval₂Hom ρ a) hx
-  simpa only [MvPolynomial.eval₂Hom_X',hj] using h
+  simpa only [MvPolynomial.eval₂Hom_X',hj] using! h
 
 /-- The native Proj construction applied to three actual global functions on
 a scheme chart, with one function equal to one. No gluing or embedding claim. -/
@@ -38,7 +38,7 @@ theorem threeCoordinatesToProj_preimage_basicOpen
     threeCoordinatesToProj X ρ a j hj ⁻¹ᵁ
       Proj.basicOpen (MvPolynomial.homogeneousSubmodule (Fin 3) R) (MvPolynomial.X i) =
         X.basicOpen (a i) := by
-  simpa only [threeCoordinatesToProj,MvPolynomial.eval₂Hom_X'] using
+  simpa only [threeCoordinatesToProj,MvPolynomial.eval₂Hom_X'] using!
     Proj.fromOfGlobalSections_preimage_basicOpen
       (MvPolynomial.homogeneousSubmodule (Fin 3) R) (MvPolynomial.eval₂Hom ρ a)
       (threeCoordinates_map_irrelevant_eq_top ρ a j hj)

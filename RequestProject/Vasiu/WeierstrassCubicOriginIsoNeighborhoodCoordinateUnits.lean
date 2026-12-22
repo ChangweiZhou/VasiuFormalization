@@ -60,7 +60,7 @@ theorem affineChartRingHomOfOriginPreservingIso_coefficient_units
     (algebraMap A (AffineCoordinateRing W)) (affineX W) r b r' b')).symm
   have hbx : b' * b = 1 :=
     (affineLinearCoordinates_injective W (r' + b' * r) (b' * b) 0 0 1 0 (by
-      simpa only [map_zero, map_one, hzY, h1X, zero_add, add_zero] using hxNorm)).2.1
+      simpa only [map_zero, map_one, hzY, h1X, zero_add, add_zero] using! hxNorm)).2.1
   have hY := congrArg (affineChartRingHomOfOriginPreservingIso W W' e hO) hy'
   rw [affineChartRingHomOfOriginPreservingIso_inverse_apply W W' e hO (affineY W)] at hY
   have hY' := hY.trans (ringHom_eval_triangular_over
@@ -75,7 +75,7 @@ theorem affineChartRingHomOfOriginPreservingIso_coefficient_units
   have hcy : c' * c = 1 :=
     (affineLinearCoordinates_injective W (s' + t' * r + c' * s)
       (t' * b + c' * t) (c' * c) 0 0 1 (by
-        simpa only [map_zero, map_one, hzX, h1Y, zero_add, add_zero] using hyNorm)).2.2
+        simpa only [map_zero, map_one, hzX, h1Y, zero_add, add_zero] using! hyNorm)).2.2
   exact ⟨IsUnit.of_mul_eq_one_right b' hbx, IsUnit.of_mul_eq_one_right c' hcy⟩
 
 /-- The actual over-base origin-preserving isomorphism produces triangular

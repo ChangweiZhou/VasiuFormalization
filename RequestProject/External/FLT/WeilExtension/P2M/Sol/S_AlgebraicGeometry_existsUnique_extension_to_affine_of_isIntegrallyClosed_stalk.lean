@@ -192,7 +192,7 @@ theorem exists_isDomain_away {B : Type*} [CommRing B] [IsNoetherianRing B] [_roo
   let S : Finset (Ideal B) := (minimalPrimes.finite_of_isNoetherianRing B).toFinset.erase q₀
   let f : B := ∏ q ∈ S, a q
   have hS : ∀ q ∈ S, q ∈ minimalPrimes B ∧ q ≠ q₀ := fun q hq => by
-    simpa [S, and_comm] using hq
+    simpa [S, and_comm] using! hq
   have hfp : f ∉ p := by
     rw [Ideal.IsPrime.prod_mem_iff]
     push Not
@@ -219,7 +219,7 @@ theorem exists_isDomain_away {B : Type*} [CommRing B] [IsNoetherianRing B] [_roo
     have hnil : f * b ∈ nilradical B := by
       rw [nilradical, ← Ideal.sInf_minimalPrimes]
       exact Ideal.mem_sInf.mpr fun q hq => hmem q hq
-    simpa [nilradical_eq_zero, Ideal.zero_eq_bot, Ideal.mem_bot] using hnil
+    simpa [nilradical_eq_zero, Ideal.zero_eq_bot, Ideal.mem_bot] using! hnil
   refine ⟨f, hfp, fun C _ _ _ => ?_⟩
 
   have hunit : ∀ y : Submonoid.powers f, IsUnit (algebraMap B Bp y) := by
@@ -235,7 +235,7 @@ theorem exists_isDomain_away {B : Type*} [CommRing B] [IsNoetherianRing B] [_roo
     have hfb := hkill b hz
     rw [IsLocalization.mk'_eq_zero_iff]
     exact ⟨⟨f, 1, pow_one f⟩, hfb⟩
-  haveI : Nontrivial C := ⟨⟨0, 1, fun h => zero_ne_one (α := Bp) (by simpa using congrArg φ h)⟩⟩
+  haveI : Nontrivial C := ⟨⟨0, 1, fun h => zero_ne_one (α := Bp) (by simpa using! congrArg φ h)⟩⟩
   haveI : NoZeroDivisors C := Function.Injective.noZeroDivisors φ hinj (map_zero φ) (fun x y => map_mul φ x y)
   exact NoZeroDivisors.to_isDomain C
 

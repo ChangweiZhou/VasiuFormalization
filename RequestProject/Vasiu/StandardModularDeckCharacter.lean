@@ -80,7 +80,7 @@ theorem padicUnitPartVal_mul (u w : ℚ_[q]ˣ) :
   have hu : (u : ℚ_[q]) ≠ 0 := u.ne_zero
   have hw : (w : ℚ_[q]) ≠ 0 := w.ne_zero
   have hp0 : (q : ℚ_[q]) ≠ 0 := by
-    simpa using (Nat.cast_ne_zero (R := ℚ_[q])).2 hq.out.ne_zero
+    simpa using! (Nat.cast_ne_zero (R := ℚ_[q])).2 hq.out.ne_zero
   simp only [padicUnitPartVal, Units.val_mul, Padic.valuation_mul hu hw, neg_add,
     zpow_add₀ hp0]
   ring

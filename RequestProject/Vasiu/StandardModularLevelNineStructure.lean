@@ -119,7 +119,7 @@ theorem levelThree_indep (m n : ℤ) (h : m • p.T + n • p.Q0 = 0) : (3 : ℤ
 
 theorem fin_indep (i j : ℕ) (hi : i < 3) (hj : j < 3) (h : i • p.T + j • p.Q0 = 0) :
     i = 0 ∧ j = 0 := by
-  have h' : (i : ℤ) • p.T + (j : ℤ) • p.Q0 = 0 := by simpa [natCast_zsmul] using h
+  have h' : (i : ℤ) • p.T + (j : ℤ) • p.Q0 = 0 := by simpa [natCast_zsmul] using! h
   obtain ⟨hi', hj'⟩ := p.levelThree_indep _ _ h'
   omega
 
@@ -132,7 +132,7 @@ theorem threeTorsion_eq (R : p.curve.toAffine.Point) (hR : (3 : ℕ) • R = 0) 
     have hz : ((a.1.val : ℤ) - b.1.val) • p.T + ((a.2.val : ℤ) - b.2.val) • p.Q0 = 0 := by
       have : (a.1.val : ℤ) • p.T + (a.2.val : ℤ) • p.Q0 =
           (b.1.val : ℤ) • p.T + (b.2.val : ℤ) • p.Q0 := by
-        simpa [g, natCast_zsmul] using hab
+        simpa [g, natCast_zsmul] using! hab
       rw [sub_zsmul, sub_zsmul]
       rw [← sub_eq_zero] at this
       rw [← this]; abel
@@ -178,7 +178,7 @@ theorem kuP_ne_zero : kuP.eval p.w p.c ≠ 0 := by
   simp only [kuP, KummerNormalForm.ZW.eval_mul _ p.hw, KummerNormalForm.ZW.eval_add, zW_eval,
     zc_eval, zpow_eval, zC_eval]
   push_cast
-  exact mul_ne_zero (by simpa [sub_eq_add_neg] using p.w_sub_one_ne_zero) (pow_ne_zero _ p.hc)
+  exact mul_ne_zero (by simpa [sub_eq_add_neg] using! p.w_sub_one_ne_zero) (pow_ne_zero _ p.hc)
 
 theorem kvP_ne_zero : kvP.eval p.w p.c ≠ 0 := by
   simp only [kvP, KummerNormalForm.ZW.eval_mul _ p.hw, zW_eval, zc_eval, zpow_eval, zC_eval,
@@ -193,14 +193,14 @@ theorem kuQ_ne_zero : kuQ.eval p.w p.c ≠ 0 := by
     zc_eval, zC_eval, zF_eval]
   have h9 : ((9 : ℤ) : F) ≠ 0 := by
     push_cast; rw [show (9 : F) = 3 * 3 by norm_num]; exact mul_ne_zero p.h3 p.h3
-  exact mul_ne_zero (mul_ne_zero (mul_ne_zero h9 (by simpa using p.w_add_two_ne_zero)) p.hc) p.hf
+  exact mul_ne_zero (mul_ne_zero (mul_ne_zero h9 (by simpa using! p.w_add_two_ne_zero)) p.hc) p.hf
 
 theorem kvQ_ne_zero : kvQ.eval p.w p.c ≠ 0 := by
   simp only [kvQ, KummerNormalForm.ZW.eval_mul _ p.hw, KummerNormalForm.ZW.eval_add, zW_eval,
     zc_eval, zC_eval]
   have h9 : ((9 : ℤ) : F) ≠ 0 := by
     push_cast; rw [show (9 : F) = 3 * 3 by norm_num]; exact mul_ne_zero p.h3 p.h3
-  exact mul_ne_zero (mul_ne_zero h9 (by simpa [sub_eq_add_neg] using p.w_sub_one_ne_zero)) p.hc
+  exact mul_ne_zero (mul_ne_zero h9 (by simpa [sub_eq_add_neg] using! p.w_sub_one_ne_zero)) p.hc
 
 namespace PRoots
 
@@ -255,7 +255,7 @@ theorem point_injective {r r' : p.PRoots} (h : r.point = r'.point) : r = r' := b
     simp only [sub_self] at this
     rw [this]; abel
   obtain ⟨rfl, rfl⟩ := p.fin_indep a b ha hb h0
-  exact ext (by simpa using hua.symm) (by simpa using hvb.symm)
+  exact ext (by simpa using! hua.symm) (by simpa using! hvb.symm)
 
 /-- **Over an algebraically closed field every `3P = T` comes from cube roots.** -/
 theorem exists_of_three_nsmul [IsAlgClosed F] (P : p.curve.toAffine.Point)
@@ -325,7 +325,7 @@ theorem point_injective {r r' : p.QRoots} (h : r.point = r'.point) : r = r' := b
     simp only [sub_self] at this
     rw [this]; abel
   obtain ⟨rfl, rfl⟩ := p.fin_indep a b ha hb h0
-  exact ext (by simpa using hua.symm) (by simpa using hvb.symm)
+  exact ext (by simpa using! hua.symm) (by simpa using! hvb.symm)
 
 /-- **Over an algebraically closed field every `3P = Q0` comes from cube roots.** -/
 theorem exists_of_three_nsmul [IsAlgClosed F] (P : p.curve.toAffine.Point)

@@ -84,7 +84,7 @@ theorem wittFiniteTargetNormalLift_chosen_inverse_comparison
     have hforward := wittFiniteTargetEnlargedOriginal_chosenPair_comparison
       p k n hn hp ((l → A) × (t → A)) (LinearMap.range (idealNormalInclusion A I l t)) hIP hproj (wittFiniteTargetEnlargedNormalDivided p k n hn hp l t U) (wittFiniteTargetEnlargedNormalFrobenius p k n hn hp l t U) hact hspan
       P Q F D (normalCoordinateOriginalReduction A B f l t P e) (normalCoordinateOriginalQReduction A B f I J l t P Q e hc hIJ) hRF hRD (normalCoordinateOriginalBaseChange A B f l t P e) (normalCoordinateOriginalTensorHodgeEquiv A B f I J l t P Q e hc hIJ hf)
-      (by intro v; simpa only [one_smul] using normalCoordinateOriginalBaseChange_tmul A B f l t P e 1 v)
+      (by intro v; simpa only [one_smul] using! normalCoordinateOriginalBaseChange_tmul A B f l t P e 1 v)
       (by intro q; exact normalCoordinateOriginalTensorHodgeEquiv_tmul_one A B f I J l t P Q e hc hIJ hf q)
     apply originalWindowEquiv_inverse_squares B
       (ringHomTensorCarrier A B f ((l → A) × (t → A))) P

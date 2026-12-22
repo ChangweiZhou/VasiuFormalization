@@ -21,7 +21,7 @@ theorem scheme_isClosedMap_of_finite_jointlySurjective
     · rintro ⟨x,hx,rfl⟩
       obtain ⟨i,z,hz⟩ := hcover x
       refine Set.mem_iUnion.mpr ⟨i,z,?_,?_⟩
-      · simpa only [Set.mem_preimage,hz] using hx
+      · simpa only [Set.mem_preimage,hz] using! hx
       · change p (g i z) = p x
         rw [hz]
     · intro hy

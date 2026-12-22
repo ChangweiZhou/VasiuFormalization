@@ -44,10 +44,10 @@ theorem multiplicativeAwayFromPIntegral_mul
   constructor
   · rw [AffineGroupHopf.Points.mul_apply]
     erw [LaurentPolynomial.comul_T]
-    simpa using RationalAwayFromPIntegralSet.mul_mem hg.1 hh.1
+    simpa using! RationalAwayFromPIntegralSet.mul_mem hg.1 hh.1
   · rw [AffineGroupHopf.Points.mul_apply]
     erw [LaurentPolynomial.comul_T]
-    simpa using RationalAwayFromPIntegralSet.mul_mem hg.2 hh.2
+    simpa using! RationalAwayFromPIntegralSet.mul_mem hg.2 hh.2
 
 theorem multiplicativeAwayFromPIntegral_inv
     {g : MultiplicativeAwayFromPGroup.Points (RationalAwayFromPAdeleRing p hp)}
@@ -56,10 +56,10 @@ theorem multiplicativeAwayFromPIntegral_inv
   constructor
   · rw [AffineGroupHopf.Points.inv_apply]
     erw [LaurentPolynomial.antipode_T]
-    simpa using hg.2
+    simpa using! hg.2
   · rw [AffineGroupHopf.Points.inv_apply]
     erw [LaurentPolynomial.antipode_T]
-    simpa using hg.1
+    simpa using! hg.1
 
 /-- The integral finite-adelic unit subgroup of `G_m(A_f)`. -/
 noncomputable def multiplicativeAwayFromPIntegralSubgroup :

@@ -122,7 +122,7 @@ private theorem algAssoc_apply_eq (w : (𝔈 ⊗[R] 𝔈) ⊗[R] 𝔈) :
     apply TensorProduct.ext_threefold
     intro a b c
     rfl
-  simpa only [AlgEquiv.toLinearMap_apply, LinearEquiv.coe_coe] using
+  simpa only [AlgEquiv.toLinearMap_apply, LinearEquiv.coe_coe] using!
     LinearMap.congr_fun key w
 
 include hbot in

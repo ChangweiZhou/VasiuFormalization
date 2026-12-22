@@ -59,7 +59,7 @@ def zeta3 : Cyc := AdjoinRoot.root phiThree
 
 theorem zeta3_cyclotomic : zeta3 ^ 2 + zeta3 + 1 = 0 := by
   have h := AdjoinRoot.eval₂_root phiThree
-  simpa [phiThree, zeta3] using h
+  simpa [phiThree, zeta3] using! h
 
 theorem phiThree_irreducible : Irreducible phiThree := by
   rw [phiThree_eq_cyclotomic]
@@ -255,11 +255,11 @@ theorem splitAlgHom_bijective : Function.Bijective (splitAlgHom z hz) := by
     have hx : (splitInv z ∘ₗ (splitAlgHom z hz).toLinearMap) x
         = (splitInv z ∘ₗ (splitAlgHom z hz).toLinearMap) y := congrArg (splitInv z) hxy
     rw [splitInv_comp_splitAlgHom z hz] at hx
-    simpa using hx
+    simpa using! hx
   · intro p
     refine ⟨splitInv z p, ?_⟩
     have h := congrArg (fun f => f p) (splitAlgHom_comp_splitInv z hz)
-    simpa using h
+    simpa using! h
 
 include hz in
 /-- **Splitting after base change to `ℚ(ζ₃)`.**  If a commutative `ℚ`-algebra `R`
@@ -353,7 +353,7 @@ theorem splitAlgHom_galoisAction (x : R ⊗[ℚ] Cyc) :
         Prod.pow_mk, Prod.ext_iff]
       exact ⟨trivial, by linear_combination h4⟩
   have := congrArg (fun f : (R ⊗[ℚ] Cyc) →ₗ[R] (R × R) => f x) key
-  simpa using this
+  simpa using! this
 
 end
 

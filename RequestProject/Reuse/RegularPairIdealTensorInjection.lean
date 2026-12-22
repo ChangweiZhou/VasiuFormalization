@@ -33,7 +33,7 @@ theorem regularPair_ideal_rTensor_injective
   obtain ⟨a,b,rfl⟩ := repr z
   have hab : x • a + y • b = 0 := by
     have hh := congrArg (TensorProduct.lid A M) hz
-    simpa [xi, yi] using hh
+    simpa [xi, yi] using! hh
   obtain ⟨c,⟨ha,hb⟩,_⟩ := regularPair_syzygy_unique x y hx hy a b hab
   have hxy : y • xi = x • yi := Subtype.ext (mul_comm y x)
   simp only [ha,hb,tmul_neg,tmul_smul]

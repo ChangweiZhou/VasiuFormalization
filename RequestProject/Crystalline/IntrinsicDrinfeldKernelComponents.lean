@@ -135,7 +135,7 @@ theorem IsDrinfeldBasisOver.exists_annihilated_index [IsSeparated G.hom]
       (DrinfeldIndex.pairEquiv z))
       (G.toAnthropicRelativeGroupLaw.basisTupleOver_over n t P Q (DrinfeldIndex.pairEquiv z))
   have hv : a v y = (G.torsionIdealOver m t).subschemeι x := by
-    simpa only [a, v, Equiv.apply_symm_apply] using hi
+    simpa only [a, v, Equiv.apply_symm_apply] using! hi
   have hy : ((G.torsionIdealOver m t).subschemeι ≫ pullback.snd G.hom t) x = y := by
     rw [Scheme.Hom.comp_apply, ← hv]
     exact congrArg (fun q : T ⟶ T => q y) (graphOver_snd G.hom _ _)

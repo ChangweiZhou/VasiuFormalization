@@ -23,7 +23,7 @@ lemma infinity_polynomial_differential_residue_zero (p : Polynomial K) :
   have hc : ((LaurentPolynomial.T (-2) : LaurentPolynomial K) *
       LaurentPolynomial.invert (Polynomial.toLaurent p)) (-1) =
       LaurentPolynomial.invert (Polynomial.toLaurent p) (1 : ℤ) := by
-    simpa only [LaurentPolynomial.T, neg_neg, Int.reduceAdd, one_mul] using
+    simpa only [LaurentPolynomial.T, neg_neg, Int.reduceAdd, one_mul] using!
       (AddMonoidAlgebra.single_mul_apply
         (LaurentPolynomial.invert (Polynomial.toLaurent p)) (1 : K) (-2 : ℤ) (-1 : ℤ))
   rw [neg_mul, AddMonoidAlgebra.neg_apply, hc, LaurentPolynomial.invert_apply]

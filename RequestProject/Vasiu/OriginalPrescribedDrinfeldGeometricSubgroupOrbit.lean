@@ -24,7 +24,7 @@ theorem originalPrescribedDrinfeld_geometric_unique_subgroup_orbit
     (algebraMap D.carrier (originalKernelSubgroupInvariantAlgebra R hij hthree D E H)))) he
   have he' : u ≫ originalPrescribedDrinfeldTransitionMap R hij hthree D E =
       v ≫ originalPrescribedDrinfeldTransitionMap R hij hthree D E := by
-    simpa only [Category.assoc, originalKernelSubgroupQuotientProj_over] using hbase
+    simpa only [Category.assoc, originalKernelSubgroupQuotientProj_over] using! hbase
   obtain ⟨C, hC, huniq⟩ := originalPrescribedDrinfeld_geometric_unique_kernel_orbit
     R K hij hthree D E u v hu hv he'
   have hmem : C ∈ H := originalKernelSubgroup_mem_of_point_agreement

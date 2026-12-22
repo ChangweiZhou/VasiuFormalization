@@ -81,7 +81,7 @@ theorem algebraMap_sqrtRing_injective :
   intro x hx
   have h : (X ^ 2 - C detInv : C2[X]) ∣ C x := by
     rw [← AdjoinRoot.mk_eq_zero]
-    simpa [AdjoinRoot.algebraMap_eq] using hx
+    simpa [AdjoinRoot.algebraMap_eq] using! hx
   have hdeg : (C x : C2[X]).degree < (X ^ 2 - C detInv : C2[X]).degree := by
     have h2 : (X ^ 2 - C detInv : C2[X]).degree = 2 := by compute_degree!
     rw [h2]
@@ -91,7 +91,7 @@ theorem algebraMap_sqrtRing_injective :
   have h2 : (C x : C2[X]) %ₘ (X ^ 2 - C detInv : C2[X]) = C x :=
     (modByMonic_eq_self_iff hm).mpr hdeg
   have h3 : (C x : C2[X]) = 0 := by rw [← h2, h1]
-  simpa using congrArg (fun p : C2[X] => p.coeff 0) h3
+  simpa using! congrArg (fun p : C2[X] => p.coeff 0) h3
 
 /-- The adjoined square root of `det⁻¹`. -/
 def sqrtElt : SqrtRing := AdjoinRoot.root (X ^ 2 - C detInv)
@@ -99,7 +99,7 @@ def sqrtElt : SqrtRing := AdjoinRoot.root (X ^ 2 - C detInv)
 theorem sqrtElt_sq : sqrtElt ^ 2 = algebraMap C2 SqrtRing detInv := by
   have h := AdjoinRoot.isRoot_root (X ^ 2 - C detInv)
   have h' : sqrtElt ^ 2 - algebraMap C2 SqrtRing detInv = 0 := by
-    simpa [sqrtElt, AdjoinRoot.algebraMap_eq] using h
+    simpa [sqrtElt, AdjoinRoot.algebraMap_eq] using! h
   linear_combination h'
 
 /-! ### The scaled tautological point -/
@@ -193,7 +193,7 @@ theorem coordinatePullback_eq_zero_of_adjointToSL_eq_zero {z : C3}
   have : algebraMap C2 SqrtRing (GL2Adjoint.coordinatePullback z) = 0 := by
     rw [show algebraMap C2 SqrtRing (GL2Adjoint.coordinatePullback z) =
       toSqrtRing (GL2Adjoint.coordinatePullback z) from rfl, hz, hz2]
-  exact algebraMap_sqrtRing_injective (by simpa using this)
+  exact algebraMap_sqrtRing_injective (by simpa using! this)
 
 /-- **The constructed `SL₂ → PGL₂` is schematically dominant**: its coordinate
 map `O(PGL₂) → O(SL₂)` is injective.

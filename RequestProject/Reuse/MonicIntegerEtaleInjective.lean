@@ -30,7 +30,7 @@ theorem monicIntegerEtaleRootMap_injective :
   apply hg
   change monicIntegerEtaleRootMap R F hF a ha hu (e.symm (e x)) =
     monicIntegerEtaleRootMap R F hF a ha hu (e.symm (e y))
-  simpa only [AlgEquiv.symm_apply_apply] using h
+  simpa only [AlgEquiv.symm_apply_apply] using! h
 
 variable [IsLocalRing R]
 local instance integerEtaleInjectionPrime :

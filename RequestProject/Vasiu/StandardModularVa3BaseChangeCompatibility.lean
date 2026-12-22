@@ -297,7 +297,7 @@ def trivialGaloisBase_effectiveDescent [IsDomain D.targetPrime.localRing]
       have hid : (trivialGaloisBase D.targetPrime.localRing).base.baseMap =
           𝟙 (ICMGeometry.baseScheme D.targetPrime.localRing) := rfl
       rw [hid] at hc ⊢
-      simpa using hc }
+      simpa using! hc }
 
 namespace StandardModularActualProduction
 

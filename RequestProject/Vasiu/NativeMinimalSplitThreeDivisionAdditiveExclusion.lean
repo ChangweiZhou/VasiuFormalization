@@ -60,7 +60,7 @@ theorem nativeMinimal_split_threeDivision_not_cuspidal
   have h46 := coefficients_divisible W h2 h3 (π ^ 2) xs hs hx2
   apply nativeMinimal_short_not_weighted_divisible R W hΔ
     W.a₁_of_isShortNF W.a₂_of_isShortNF W.a₃_of_isShortNF π hπ.ne_zero hπm
-  simpa only [← pow_mul] using h46
+  simpa only [← pow_mul] using! h46
 
 end VasiuICM
 #print axioms VasiuICM.nativeMinimal_split_threeDivision_not_cuspidal

@@ -67,7 +67,7 @@ theorem identityDivisor_corrected_principalPart_leading_one
     change A.identityDivisorFrameCoefficient (n+1) U.1 ξN
       (Hom.app (A.identityDivisorOrderMap (Nat.le_add_left 1 n)) U.1 η1) = _
     rw [A.identityDivisor_order_eval_frame (Nat.le_add_left 1 n) U t ξ1 ξN
-      (by simpa using hξ1) hξN]
+      (by simpa using! hξ1) hξN]
     simp only [Nat.add_sub_cancel_right]
   have hp' : Hom.app (A.identityPrincipalPartsProjection (n+1)) U.1 s =
       Hom.app (A.identityPrincipalPartsProjection (n+1)) U.1 (ηN-c•v) := by

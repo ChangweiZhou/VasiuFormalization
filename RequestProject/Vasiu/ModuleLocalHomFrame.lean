@@ -23,7 +23,7 @@ def frameSectionsEquiv (ξ : Γ(M, U)) (hξ : IsFrameOn ξ U) (V : Over U) :
   LinearEquiv.ofBijective
     (LinearMap.toSpanSingleton Γ(X, V.left) Γ(M, V.left)
       (M.presheaf.map (homOfLE V.hom.le).op ξ))
-    (by simpa using hξ.bijective V.hom.le V.hom.le)
+    (by simpa using! hξ.bijective V.hom.le V.hom.le)
 
 @[simp]
 theorem frameSectionsEquiv_apply (ξ : Γ(M, U)) (hξ : IsFrameOn ξ U)

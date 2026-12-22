@@ -87,7 +87,7 @@ def bothInfinityFirstVInv : BothInfinityFirstVRing W :=
 
 theorem bothInfinityFirstVInv_spec :
     bothInfinityFirstVMap W (bothInfinityFirstAffineInput W 1)*bothInfinityFirstVInv W = 1 := by
-  simpa only [RingHom.map_mul,RingHom.map_one,bothInfinityFirstVFromAffine_V] using
+  simpa only [RingHom.map_mul,RingHom.map_one,bothInfinityFirstVFromAffine_V] using!
     congrArg (bothInfinityFirstVFromAffine W) (inputInfinityAffineInv_spec W)
 
 def bothInfinityFirstVAffinePair : SecantPairRing W →+* BothInfinityFirstVRing W :=

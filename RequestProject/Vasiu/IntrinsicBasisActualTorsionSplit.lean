@@ -21,7 +21,7 @@ theorem IsDrinfeldBasisOver.exists_actualTorsionSplit
   obtain ⟨e,he,hlabel⟩ := hb.exists_splitTorsion G
   refine ⟨e ≪≫ asIso (pullback.fst (G.torsion n).hom (𝟙 _)), ?_⟩
   intro i
-  simpa only [Iso.trans_hom, asIso_hom, Category.assoc] using hlabel i
+  simpa only [Iso.trans_hom, asIso_hom, Category.assoc] using! hlabel i
 
 end VasiuICM.CommGroupSchemeOver
 #print axioms VasiuICM.CommGroupSchemeOver.IsDrinfeldBasisOver.exists_actualTorsionSplit

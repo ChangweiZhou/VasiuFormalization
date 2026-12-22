@@ -23,7 +23,7 @@ include h
 lemma exists_subschemeIsoOpen_of_comap_iff_range :
     ∃ e : J.subscheme ≅ U.toScheme, e.hom ≫ U.ι = J.subschemeι := by
   have hJ : J.comap J.subschemeι = ⊥ := by
-    simpa using AnthropicBasisRepresentationAux.comap_comp_subschemeι_eq_bot J (𝟙 _)
+    simpa using! AnthropicBasisRepresentationAux.comap_comp_subschemeι_eq_bot J (𝟙 _)
   let p : J.subscheme ⟶ U.toScheme := IsOpenImmersion.lift U.ι J.subschemeι (by
     rw [Scheme.Opens.range_ι]
     exact (h J.subschemeι).mp hJ)

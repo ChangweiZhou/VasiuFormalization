@@ -24,13 +24,13 @@ def projectiveInversePair : projectiveScheme W ⟶
 
 @[simp] theorem projectiveInversePair_fst_apply (p : projectiveScheme W) :
     pullback.fst (structureMorphism W) (structureMorphism W) (projectiveInversePair W p) = p := by
-  simpa only [Scheme.Hom.comp_apply] using
+  simpa only [Scheme.Hom.comp_apply] using!
     congrArg (fun f : projectiveScheme W ⟶ projectiveScheme W => f p) (projectiveInversePair_fst W)
 
 @[simp] theorem projectiveInversePair_snd_apply (p : projectiveScheme W) :
     pullback.snd (structureMorphism W) (structureMorphism W) (projectiveInversePair W p) =
       projectiveNegation W p := by
-  simpa only [Scheme.Hom.comp_apply] using
+  simpa only [Scheme.Hom.comp_apply] using!
     congrArg (fun f : projectiveScheme W ⟶ projectiveScheme W => f p) (projectiveInversePair_snd W)
 
 theorem projectiveNegation_mem_affine_iff (p : projectiveScheme W) :
@@ -42,14 +42,14 @@ theorem projectiveNegation_mem_affine_iff (p : projectiveScheme W) :
     obtain ⟨r, rfl⟩ := Scheme.Hom.mem_opensRange.mp hq
     apply Scheme.Hom.mem_opensRange.mpr
     refine ⟨affineNegation W r, ?_⟩
-    simpa only [Scheme.Hom.comp_apply] using
+    simpa only [Scheme.Hom.comp_apply] using!
       (congrArg (fun f : Spec (CommRingCat.of (AffineCoordinateRing W)) ⟶ projectiveScheme W =>
         f r) (projectiveNegation_affine W)).symm
   constructor
   · intro hp
     have h := hmap _ hp
     have he : projectiveNegation W (projectiveNegation W p) = p := by
-      simpa only [Scheme.Hom.comp_apply] using
+      simpa only [Scheme.Hom.comp_apply] using!
         congrArg (fun f : projectiveScheme W ⟶ projectiveScheme W => f p)
           (projectiveNegation_involutive W)
     rwa [he] at h

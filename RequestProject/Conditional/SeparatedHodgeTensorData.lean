@@ -71,7 +71,7 @@ the full locus family has no extra infinitesimal symmetries. -/
 theorem locusLieRecovery (D : SeparatedHodgeTensorData A) :
     D.locusFamily.infinitesimalStabilizerLie A = D.targetLie := by
   apply le_antisymm
-  · simpa [locusFamily] using D.locusNoExtraInfinitesimalSymmetries
+  · simpa [locusFamily] using! D.locusNoExtraInfinitesimalSymmetries
   · exact D.targetLie_le_locusStabilizerLie
 
 /-- **Underlying-module full-locus recovery — Lemma `lem:tangent`.**  This is

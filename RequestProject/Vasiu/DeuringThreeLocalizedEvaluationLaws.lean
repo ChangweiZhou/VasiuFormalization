@@ -54,17 +54,17 @@ theorem mapped_origin_source_equation (fy : LocalizedOrigin a b →+* F) :
       originG (fy (originLocalizedBase a b a)) (fy (originLocalizedBase a b b))
         (fy (originLocalizedU a b)) (fy (originLocalizedV a b)) =
       fy (originLocalizedU a b) ^ 3 := by
-  simpa only [map_originG, map_mul, map_one, map_pow] using
+  simpa only [map_originG, map_mul, map_one, map_pow] using!
     congrArg fy (originLocalized_source_equation a b)
 
 theorem mapped_affine_inverse (fz : LocalizedSource a b →+* F) :
     fz (localizedX a b) * fz (localizedInvX a b) = 1 := by
-  simpa only [map_mul, map_one] using congrArg fz (localizedX_mul_inv a b)
+  simpa only [map_mul, map_one] using! congrArg fz (localizedX_mul_inv a b)
 
 theorem mapped_origin_inverse (fy : LocalizedOrigin a b →+* F) :
     originH (fy (originLocalizedBase a b a)) (fy (originLocalizedBase a b b))
       (fy (originLocalizedU a b)) (fy (originLocalizedV a b)) * fy (originInvH a b) = 1 := by
-  simpa only [map_mul, map_one, map_originH] using
+  simpa only [map_mul, map_one, map_originH] using!
     congrArg fy (originLocalized_inverse a b)
 
 end VasiuICM.DeuringThreeCandidate

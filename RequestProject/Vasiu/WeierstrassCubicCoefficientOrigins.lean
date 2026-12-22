@@ -71,7 +71,7 @@ theorem yOriginRingHom_coefficient :
 @[reassoc] theorem zeroSection_projectiveCoefficientMap :
     zeroSection (W.map f) ≫ projectiveCoefficientMap W f =
       Spec.map (CommRingCat.ofHom f) ≫ zeroSection W := by
-  simpa only [← yOriginSection_eq_zeroSection] using
+  simpa only [← yOriginSection_eq_zeroSection] using!
     yOriginSection_projectiveCoefficientMap W f
 
 end VasiuICM.WeierstrassCubic

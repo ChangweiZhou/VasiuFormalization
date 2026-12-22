@@ -45,7 +45,7 @@ theorem originalCyclicProductFiniteRelation_produced :
     (originalNestedProductIndex e d (i.val.val/3) hj)
     (originalThreeLevel_eq_three_mul_div R i) i.property
   have hh := h.trans hs
-  simpa only [originalCyclicRaisedStageMap, originalThreeLevelDegreeRaise_div_three, k, j, p] using hh
+  simpa only [originalCyclicRaisedStageMap, originalThreeLevelDegreeRaise_div_three, k, j, p] using! hh
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalCyclicProductFiniteRelation_produced

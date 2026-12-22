@@ -32,12 +32,12 @@ theorem scheme_exists_characteristic_section (U V : X.Opens)
     · apply TopCat.Presheaf.section_ext X.sheaf
       intro x hx
       have hx' : x ∈ (⊥ : X.Opens) := by
-        simpa only [W,Bool.false_eq_true,if_false,if_true,hdisj] using hx
+        simpa only [W,Bool.false_eq_true,if_false,if_true,hdisj] using! hx
       exact False.elim hx'
     · apply TopCat.Presheaf.section_ext X.sheaf
       intro x hx
       have hx' : x ∈ (⊥ : X.Opens) := by
-        simpa only [W,Bool.false_eq_true,if_false,if_true,inf_comm V U,hdisj] using hx
+        simpa only [W,Bool.false_eq_true,if_false,if_true,inf_comm V U,hdisj] using! hx
       exact False.elim hx'
     · rfl
   obtain ⟨e,he,hunique⟩ := X.sheaf.existsUnique_gluing' W ⊤
@@ -54,10 +54,10 @@ theorem scheme_exists_characteristic_section (U V : X.Opens)
     · change X.presheaf.map (homOfLE (show V ≤ ⊤ from le_top)).op (e * e) = (0 : Γ(X,V))
       rw [map_mul,heV,zero_mul]
   have hU : U ⊓ X.basicOpen e = U := by
-    simpa only [Scheme.basicOpen_res,Scheme.basicOpen_one] using
+    simpa only [Scheme.basicOpen_res,Scheme.basicOpen_one] using!
       congrArg (fun z : Γ(X,U) => X.basicOpen z) heU
   have hV : V ⊓ X.basicOpen e = ⊥ := by
-    simpa only [Scheme.basicOpen_res,Scheme.basicOpen_zero] using
+    simpa only [Scheme.basicOpen_res,Scheme.basicOpen_zero] using!
       congrArg (fun z : Γ(X,V) => X.basicOpen z) heV
   refine ⟨e,heidem,heU,heV,?_⟩
   calc

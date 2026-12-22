@@ -54,7 +54,7 @@ theorem regularPrincipalPowerLayerEquiv_one (I : Ideal C) {t : C}
     (ht : t ∈ nonZeroDivisors C) (hI : I = Ideal.span {t}) (n : ℕ) :
     (regularPrincipalPowerLayerEquiv I ht hI n 1 : C ⧸ I ^ (n + 1)) =
       Ideal.Quotient.mk (I ^ (n + 1)) (t ^ n) := by
-  simpa only [map_one, one_mul] using
+  simpa only [map_one, one_mul] using!
     regularPrincipalPowerLayerEquiv_apply_mk I ht hI n 1
 
 variable {B : Type*} [CommRing B] [Algebra B C] (σ : C →ₐ[B] B) {t : C}

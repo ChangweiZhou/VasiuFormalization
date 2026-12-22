@@ -32,7 +32,7 @@ theorem isPushout_appTop_of_flat
   have h' := (isIso_pushoutSection_iff H
     (US := ⊤) (UT := ⊤) (UX := ⊤) (UY := ⊤)
     (by simp) (by simp) (by simp)).mp h
-  simpa only [Scheme.Hom.app_eq_appLE] using h'
+  simpa only [Scheme.Hom.app_eq_appLE] using! h'
 
 /-- A qcqs scheme is affine if it becomes affine after a faithfully flat
 change between affine bases. No finite-presentation hypothesis is needed. -/
@@ -106,7 +106,7 @@ instance affine_descendsAlong_surjective_inf_flat_inf_quasiCompact :
     have hi := hc.image q.continuous
     change IsCompact (q.base '' (q.base ⁻¹' (U : Set X) ∩
       q.base ⁻¹' (V : Set X))) at hi
-    simpa only [← Set.preimage_inter, Set.image_preimage_eq _ hp] using hi
+    simpa only [← Set.preimage_inter, Set.image_preimage_eq _ hp] using! hi
   letI : CompactSpace X := ⟨by
     rw [← hp.range_eq]
     exact isCompact_range (pullback.snd c f).continuous⟩

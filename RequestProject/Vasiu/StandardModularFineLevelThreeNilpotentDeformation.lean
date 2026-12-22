@@ -99,14 +99,14 @@ theorem epsB_cube : epsB ^ 3 = (epsB + epsC) ^ 3 := by
   have hn : (ε : DualCoord) * ε = 0 := DualNumber.eps_mul_eps
   have hxy : dualInl b ^ 3 = (dualInl b + dualInl c) ^ 3 := by
     have h := congrArg dualInl coordinate_relation
-    simpa only [map_pow, map_add] using h
+    simpa only [map_pow, map_add] using! h
   have huv : dualInl b ^ 2 * dualInl epsUValue
       = (dualInl b + dualInl c) ^ 2 * (dualInl epsUValue + dualInl epsVValue) := by
     have h : b ^ 2 * epsUValue = (b + c) ^ 2 * (epsUValue + epsVValue) := by
       simp only [epsUValue, epsVValue]
       ring
     have h' := congrArg dualInl h
-    simpa only [map_mul, map_pow, map_add] using h'
+    simpa only [map_mul, map_pow, map_add] using! h'
   exact cube_rel_of_sq_zero _ _ _ _ _ hn hxy huv
 
 /-- **The normalizing denominator stays invertible over the non-reduced base.**
@@ -126,7 +126,7 @@ theorem epsDenominator_isUnit : IsUnit (ringParamDenominator epsB epsC) := by
             (ringParamDenominator epsB epsC) := rfl
     rw [h, hmap, epsB_fst, epsC_fst]
   rw [hfst]
-  simpa using point_paramDen_isUnit (AlgHom.id ℚ CoordinateRing)
+  simpa using! point_paramDen_isUnit (AlgHom.id ℚ CoordinateRing)
 
 /-- **The deformed point of the fixed fine level-three scheme**, with values in
 the non-reduced ring `CoordinateRing[ε]`. -/

@@ -19,13 +19,13 @@ theorem algebraMap_mem_nonZeroDivisors_of_basis
     algebraMap R B r ∈ nonZeroDivisors B := by
   apply mem_nonZeroDivisors_iff_right.mpr
   intro z hz
-  have hs : r • z = 0 := by simpa only [Algebra.smul_def,mul_comm] using hz
+  have hs : r • z = 0 := by simpa only [Algebra.smul_def,mul_comm] using! hz
   apply b.repr.injective
   ext i
   have hc : r * b.repr z i = 0 := by
     simpa only [map_smul,map_zero,Finsupp.smul_apply,smul_eq_mul,Finsupp.zero_apply]
       using congrArg (fun x : B => b.repr x i) hs
-  simpa only [map_zero,Finsupp.zero_apply] using
+  simpa only [map_zero,Finsupp.zero_apply] using!
     (mem_nonZeroDivisors_iff.mp hr).1 (b.repr z i) hc
 
 /-- The literal nested polynomial: outer variable u, inner coefficient

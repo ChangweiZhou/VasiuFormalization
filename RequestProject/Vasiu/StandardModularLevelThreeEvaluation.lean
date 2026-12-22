@@ -241,7 +241,7 @@ theorem coords_eq_zero {a b : F}
     exact h
   have hli := (basis F).linearIndependent
   rw [Fintype.linearIndependent_iff] at hli
-  have h2 := hli ![a, b] (by simpa [Fin.sum_univ_two] using h1)
+  have h2 := hli ![a, b] (by simpa [Fin.sum_univ_two] using! h1)
   exact ⟨h2 0, h2 1⟩
 
 /-- An element of `F[X]/(X²+X+1)` with a nonzero `ζ`-coordinate is nonzero. -/

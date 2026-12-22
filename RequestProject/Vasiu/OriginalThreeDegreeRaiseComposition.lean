@@ -13,7 +13,7 @@ theorem originalDegreeProduct_two_le (e d : ℕ) (he : 2 ≤ e) (hd : 2 ≤ d) :
 theorem originalDegreeProduct_isUnit (e d : ℕ)
     (hue : IsUnit (e : CoordinateRing R)) (hud : IsUnit (d : CoordinateRing R)) :
     IsUnit ((e*d : ℕ) : CoordinateRing R) := by
-  simpa only [Nat.cast_mul] using hue.mul hud
+  simpa only [Nat.cast_mul] using! hue.mul hud
 
 theorem originalThreeLevelDegreeRaise_comp_val (e d : ℕ) (he : 2 ≤ e) (hd : 2 ≤ d)
     (hue : IsUnit (e : CoordinateRing R)) (hud : IsUnit (d : CoordinateRing R))

@@ -21,7 +21,7 @@ theorem degreeOne_isIso : IsIso M.hom := by
   have hi : (affinePointTranslationIso (model J) (uniformizationAddHom J (1/(1:ℂ)))).hom ≫
       𝟙 (projectiveScheme (model J)) = 𝟙 _ := by
     rw [hp,affinePointTranslationIso_zero_hom,Category.id_comp]
-  obtain ⟨r,hr,_⟩ := M.generator_invariant_descent (𝟙 _) (by simpa only [Nat.cast_one] using hi)
+  obtain ⟨r,hr,_⟩ := M.generator_invariant_descent (𝟙 _) (by simpa only [Nat.cast_one] using! hi)
   letI := M.flat
   letI := M.surjective
   letI : Epi M.hom := Flat.epi_of_flat_of_surjective M.hom

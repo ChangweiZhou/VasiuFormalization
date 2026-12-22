@@ -244,7 +244,7 @@ theorem exists_coroot (h : IsSplitReductiveSGA3.{u, v} G) :
   refine ⟨D, fun α hα => ⟨D.rootDatum.coroot ⟨α, hα⟩, ?_⟩⟩
   have h2 := D.rootDatum.root_coroot_two ⟨α, hα⟩
   rw [D.rootDatum_pairing, D.rootDatum_root] at h2
-  simpa using h2
+  simpa using! h2
 
 end IsSplitReductiveSGA3
 

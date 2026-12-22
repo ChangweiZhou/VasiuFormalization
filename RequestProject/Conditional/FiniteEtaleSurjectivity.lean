@@ -40,7 +40,7 @@ variable {X Y : Scheme.{u}} (f : X ⟶ Y)
 /-- The image of a finite étale morphism is closed: a finite morphism is
 universally closed. -/
 theorem isClosed_range_of_isFinite [IsFinite f] : IsClosed (Set.range f.base) := by
-  simpa using f.isClosedMap Set.univ isClosed_univ
+  simpa using! f.isClosedMap Set.univ isClosed_univ
 
 /-- The image of an étale morphism is open: étale morphisms are flat and locally
 of finite presentation, hence universally open. -/

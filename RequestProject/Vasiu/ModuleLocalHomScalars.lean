@@ -128,7 +128,7 @@ theorem localLinearHomAbPresheaf_map_smul {U V : X.Opensᵒᵖ} (i : U ⟶ V)
     (localLinearHomAbPresheaf M N).map i (r • f) =
       HSMul.hSMul (α := Γ(X, V.unop)) (β := LocalLinearHom M N V.unop)
         (X.presheaf.map i r) ((localLinearHomAbPresheaf M N).map i f) := by
-  simpa only [LocalLinearHom.restrict, homOfLE_leOfHom] using
+  simpa only [LocalLinearHom.restrict, homOfLE_leOfHom] using!
     (LocalLinearHom.restrict_smul r f i.unop.le)
 
 end AlgebraicGeometry.Scheme.Modules

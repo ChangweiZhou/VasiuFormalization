@@ -49,17 +49,17 @@ theorem atPrimeNativeGroupMorphism_inv (hInv : G₁.inv ≫ f = f ≫ G₂.inv) 
 theorem atPrimeNativeGroupMorphism_mul
     (hMul : G₁.mul ≫ f =
       pullback.map G₁.hom G₁.hom G₂.hom G₂.hom f f (𝟙 _)
-        (by simpa using hf.symm) (by simpa using hf.symm) ≫ G₂.mul) :
+        (by simpa using! hf.symm) (by simpa using! hf.symm) ≫ G₂.mul) :
     let hF := atPrimeNativeGroupMorphism_over R q x y G₁ G₂ f hf
     (E₁).mul ≫ F =
       pullback.map (E₁).hom (E₁).hom (E₂).hom (E₂).hom F F (𝟙 _)
-        (by simpa using hF.symm) (by simpa using hF.symm) ≫ (E₂).mul := by
+        (by simpa using! hF.symm) (by simpa using! hF.symm) ≫ (E₂).mul := by
   dsimp only
   let Pf := pullback.map G₁.hom G₁.hom G₂.hom G₂.hom f f (𝟙 _)
-    (by simpa using hf.symm) (by simpa using hf.symm)
+    (by simpa using! hf.symm) (by simpa using! hf.symm)
   have hF := atPrimeNativeGroupMorphism_over R q x y G₁ G₂ f hf
   let PF := pullback.map (E₁).hom (E₁).hom (E₂).hom (E₂).hom F F (𝟙 _)
-    (by simpa using hF.symm) (by simpa using hF.symm)
+    (by simpa using! hF.symm) (by simpa using! hF.symm)
   apply nativeSourceAffinization_hom_ext
     (D := pullback G₁.hom G₁.hom) (X := pullback (E₁).hom (E₁).hom)
     (Y := Spec Γ(G₂.carrier,⊤)) (f := (E₁).mul ≫ F) (g := PF ≫ (E₂).mul)

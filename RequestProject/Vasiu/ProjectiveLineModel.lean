@@ -40,7 +40,7 @@ lemma Xc_mem (i : Fin 2) : Xc (R := R) i ∈ P1Grading R 1 :=
   (mem_homogeneousSubmodule _ _).2 (isHomogeneous_X R i)
 
 lemma Xc_mem' (i : Fin 2) : Xc (R := R) i ∈ P1Grading R (1 • 1) := by
-  simpa using Xc_mem (R := R) i
+  simpa using! Xc_mem (R := R) i
 
 lemma mem_grading_zero_iff (b : MvPolynomial (Fin 2) R) :
     b ∈ P1Grading R 0 ↔ b = C (coeff 0 b) := by

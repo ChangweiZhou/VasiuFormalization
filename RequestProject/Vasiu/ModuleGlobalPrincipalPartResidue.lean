@@ -45,7 +45,7 @@ theorem frameRationalGerm_canonicalSection
   have hi : Scheme.Modules.Hom.app i U a =
       HSMul.hSMul (α := Γ(X, U)) (β := Γ(M, U)) (a * t ^ n) η := by
     have hh := Scheme.Modules.Hom.app_smul i a (1 : Γ(X, U))
-    simpa only [smul_eq_mul, mul_one, hcan, mul_smul] using hh
+    simpa only [smul_eq_mul, mul_one, hcan, mul_smul] using! hh
   have hc : (Scheme.Modules.frameSelfEquiv η hη).symm
       (Scheme.Modules.Hom.app i U a) = a * t ^ n := by
     apply (Scheme.Modules.frameSelfEquiv η hη).injective
@@ -55,7 +55,7 @@ theorem frameRationalGerm_canonicalSection
     intro hz
     apply hφt
     apply IsFractionRing.injective D (FractionRing D)
-    simpa only [map_zero] using hz
+    simpa only [map_zero] using! hz
   rw [hc, map_mul, map_pow, map_mul, map_pow,
     mul_div_cancel_right₀ _ (pow_ne_zero n hnonzero)]
 

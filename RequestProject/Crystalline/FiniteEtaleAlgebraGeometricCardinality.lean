@@ -48,7 +48,7 @@ theorem finiteEtale_finrank_eq_card_algHom :
   have hp := congrArg (fun f : C →ₐ[K] K =>
     f (e'.symm (fun k => if k = i then 1 else 0))) hij
   have : (1 : K) = 0 := by
-    simpa [points, hne, Ne.symm hne] using hp
+    simpa [points, hne, Ne.symm hne] using! hp
   exact one_ne_zero this
 
 end VasiuICM

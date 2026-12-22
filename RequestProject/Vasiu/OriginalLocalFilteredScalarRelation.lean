@@ -62,7 +62,7 @@ theorem identityDivisor_local_filtered_scalar_relation
   rw [hp 3 3, hp 2 4, hp 2 2, hp 2 3] at hh
   dsimp only [F,identityDivisorFrameCoefficientLinear] at hh
   dsimp only
-  simpa only [Nat.reduceSub,pow_succ,pow_zero,mul_one,one_mul,mul_assoc] using hh
+  simpa only [Nat.reduceSub,pow_succ,pow_zero,mul_one,one_mul,mul_assoc] using! hh
 
 end VasiuICM.AbelianSchemeCore
 #print axioms VasiuICM.AbelianSchemeCore.identityDivisor_local_filtered_scalar_relation

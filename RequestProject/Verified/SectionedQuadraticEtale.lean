@@ -190,7 +190,7 @@ theorem generator_not_in_base
       rw [hw];
       obtain ⟨ p, hp ⟩ := hInt_e;
       refine' ⟨ p, hp.1, _ ⟩;
-      simpa [ Polynomial.eval₂_eq_sum_range ] using congr_arg ( algebraMap E ( FractionRing E ) ) hp.2;
+      simpa [ Polynomial.eval₂_eq_sum_range ] using! congr_arg ( algebraMap E ( FractionRing E ) ) hp.2;
     obtain ⟨ p, hp ⟩ := hw_int;
     refine' ⟨ p, hp.1, _ ⟩;
     have h_eval : algebraMap (FractionRing R) (FractionRing E) (eval₂ (algebraMap R (FractionRing R)) w p) = eval₂ (algebraMap R (FractionRing E)) (algebraMap (FractionRing R) (FractionRing E) w) p := by
@@ -361,7 +361,7 @@ theorem minpoly_frac_eq_quad
           · erw [ show ( algebraMap ( FractionRing R ) ( FractionRing E ) ) 2 = 2 by exact map_ofNat _ _ ] ; norm_num [ ← map_pow, he ];
             exact Or.inl ( by erw [ IsScalarTower.algebraMap_apply R E ( FractionRing E ), IsScalarTower.algebraMap_apply R ( FractionRing R ) ( FractionRing E ) ] );
           · simp +decide;
-        simpa only [ mul_eq_zero, sub_eq_zero ] using h_eq;
+        simpa only [ mul_eq_zero, sub_eq_zero ] using! h_eq;
       have h_contra : ∃ w : FractionRing R, algebraMap (FractionRing R) (FractionRing E) w = algebraMap E (FractionRing E) e := by
         cases' h_eq with h_eq h_eq <;> [ refine' ⟨ ( r - a ) / b, _ ⟩ ; refine' ⟨ ( a - r ) / b, _ ⟩ ] <;> simp_all +decide [ mul_div_cancel₀ ];
       exact generator_not_in_base hInt_e hb h_contra;
@@ -417,7 +417,7 @@ theorem coords_mem_range
   · obtain ⟨ p, hp ⟩ := hInt_x;
     have h_eval : p.eval₂ (algebraMap R (FractionRing R)) a = 0 := by
       have h_eval : p.eval₂ (algebraMap R (FractionRing E)) (algebraMap E (FractionRing E) x) = 0 := by
-        simpa [ Polynomial.eval₂_eq_sum_range ] using congr_arg ( algebraMap E ( FractionRing E ) ) hp.2;
+        simpa [ Polynomial.eval₂_eq_sum_range ] using! congr_arg ( algebraMap E ( FractionRing E ) ) hp.2;
       convert h_eval using 1;
       simp +decide [ Polynomial.eval₂_eq_sum_range, IsScalarTower.algebraMap_eq R ( FractionRing R ) ( FractionRing E ) ];
       simp +decide [ ← map_sum, ← map_mul, ← map_pow, hx, hbne ];
@@ -463,7 +463,7 @@ theorem adjoin_singleton_eq_top_of_normal
     Algebra.adjoin R ({e} : Set E) = ⊤ := by
   have hInt_e : IsIntegral R e :=
     ⟨X ^ 2 - C (u : R), monic_X_pow_sub_C _ (by norm_num), by
-      simpa [sub_eq_zero] using he⟩
+      simpa [sub_eq_zero] using! he⟩
   refine eq_top_iff.mpr fun x _ => ?_
   obtain ⟨a, b, hx⟩ := exists_fractionRing_coords he hgen x
   obtain ⟨⟨ra, hra⟩, ⟨rb, hrb⟩⟩ :=
@@ -549,7 +549,7 @@ theorem sectioned_quadratic_normalization_isEtale
       rw [← AlgHom.range_eq_top, adjoinRoot_liftHom_range haeval, htop]
     have hEtaleK : Algebra.Etale R (AdjoinRoot (X ^ 2 - C (u : R))) :=
       kummerAlgebra_isEtale_of_exponent_zero u.isUnit (by norm_num)
-        (by simpa using hTwo)
+        (by simpa using! hTwo)
     exact Algebra.Etale.of_equiv
       (AlgEquiv.ofBijective _ ⟨hinj, hsurj⟩)
 

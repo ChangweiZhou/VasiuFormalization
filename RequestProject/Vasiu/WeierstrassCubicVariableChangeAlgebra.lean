@@ -55,12 +55,12 @@ def variableChangePolynomialEquiv (v : WeierstrassCurve.VariableChange A) :
     have h := congrArg
       (fun f : PolynomialRing (A := A) →ₐ[A] PolynomialRing (A := A) => f p)
       (variableChangePolynomial_mul v⁻¹ v)
-    simpa using h
+    simpa using! h
   right_inv p := by
     have h := congrArg
       (fun f : PolynomialRing (A := A) →ₐ[A] PolynomialRing (A := A) => f p)
       (variableChangePolynomial_mul v v⁻¹)
-    simpa using h
+    simpa using! h
 
 variable (W : WeierstrassCurve A) (v : WeierstrassCurve.VariableChange A)
 
@@ -147,7 +147,7 @@ theorem variableChangeVariables_homogeneous (i : Fin 3) :
 
 theorem variableChangePolynomial_homogeneous {p : PolynomialRing (A := A)} {n : ℕ}
     (hp : p.IsHomogeneous n) : (variableChangePolynomial v p).IsHomogeneous n := by
-  simpa only [variableChangePolynomial, one_mul] using
+  simpa only [variableChangePolynomial, one_mul] using!
     hp.aeval (variableChangeVariables v) (variableChangeVariables_homogeneous v)
 
 theorem variableChangeCoordinateEquiv_mem_degree {n : ℕ} {a : CoordinateRing W}

@@ -41,7 +41,7 @@ def originalUniversalCoefficientFamilyIso :
       sectionBaseChangeLift (universalAbelianScheme R).hom
         (universalIntrinsicFirst R).val (universalIntrinsicFirst R).property
         (Spec.map (CommRingCat.ofHom (coordMap R S))) := by
-  simpa only [universalIntrinsicFirst_val] using
+  simpa only [universalIntrinsicFirst_val] using!
     (universalMarkedPresentation R).coefficientFamilyIsoOfEq_first (coordMap R S)
       (universalMarkedPresentation S) (universalMarkedPresentation_map R S)
 
@@ -50,7 +50,7 @@ def originalUniversalCoefficientFamilyIso :
       sectionBaseChangeLift (universalAbelianScheme R).hom
         (universalIntrinsicSecond R).val (universalIntrinsicSecond R).property
         (Spec.map (CommRingCat.ofHom (coordMap R S))) := by
-  simpa only [universalIntrinsicSecond_val] using
+  simpa only [universalIntrinsicSecond_val] using!
     (universalMarkedPresentation R).coefficientFamilyIsoOfEq_second (coordMap R S)
       (universalMarkedPresentation S) (universalMarkedPresentation_map R S)
 

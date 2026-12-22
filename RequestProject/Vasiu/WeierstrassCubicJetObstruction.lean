@@ -43,12 +43,12 @@ theorem cubic_jet_root_facts {K : Type u} [Field K] :
       (AdjoinRoot.root (X^3 : K[X]))^2 ≠ 0 := by
   constructor
   · have h := AdjoinRoot.mk_self (f := (X^3 : K[X]))
-    simpa only [map_pow,AdjoinRoot.mk_X] using h
+    simpa only [map_pow,AdjoinRoot.mk_X] using! h
   · have h := AdjoinRoot.mk_ne_zero_of_natDegree_lt
       (f := (X^3 : K[X])) (monic_X.pow 3)
       (g := (X^2 : K[X])) (pow_ne_zero _ X_ne_zero)
       (by simp : (X^2 : K[X]).natDegree < (X^3 : K[X]).natDegree)
-    simpa only [map_pow,AdjoinRoot.mk_X] using h
+    simpa only [map_pow,AdjoinRoot.mk_X] using! h
 
 /-- The square-generated ideal in the cubic jet is square-zero. -/
 theorem cubic_jet_square_ideal_sq {K : Type u} [Field K] :

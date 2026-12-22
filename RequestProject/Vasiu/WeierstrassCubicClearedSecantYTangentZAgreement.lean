@@ -48,7 +48,7 @@ private theorem mixedInverse_image (f : B →+* R) (x : B)
     (hi : ∀ b, i (algebraMap B (Localization.Away x) b) = f b) :
     f x * i (IsLocalization.Away.invSelf (S := Localization.Away x) x) = 1 := by
   have h := congrArg i (IsLocalization.Away.mul_invSelf (S := Localization.Away x) x)
-  simpa only [map_mul, map_one, hi] using h
+  simpa only [map_mul, map_one, hi] using! h
 
 private theorem mixedProduct_inverse (f : B →+* R) (x y : B) (s t : R)
     (hs : f x * s = 1) (ht : f y * t = 1) :

@@ -136,7 +136,7 @@ lemma W_smul (a : Fin 2 → ZMod N) (γ : SL(2, ℤ)) (τ : ℍ) :
   set nu : ℂ := ((γ 0 0 : ℤ) : ℂ) * τ + (γ 0 1 : ℤ) with hnu
   have hde0 : de ≠ 0 := by
     have := UpperHalfPlane.denom_ne_zero γ τ
-    simpa [denom, hde] using this
+    simpa [denom, hde] using! this
   have hcoe : ((γ • τ : ℍ) : ℂ) = nu / de := by
     simp [UpperHalfPlane.specialLinearGroup_apply, hnu, hde]
 
@@ -362,7 +362,7 @@ lemma tendsto_tsum_term (a₁ a₂ : ℕ) (ha₁ : a₁ < N) :
     Tendsto (fun τ => ∑' p : ℕ+ × ℕ+, term N a₁ a₂ p τ) atImInfty (𝓝 0) := by
   have h := tendsto_tsum_of_dominated_convergence (𝓕 := atImInfty) (f := fun τ p => term N a₁ a₂ p τ)
     (g := fun _ => (0 : ℂ)) (bound := bound N) summable_bound (fun p => tendsto_term a₁ a₂ ha₁ p) ?_
-  · simpa using h
+  · simpa using! h
   · have hev : ∀ᶠ τ : ℍ in atImInfty, (1 : ℝ) ≤ τ.im := (atImInfty_mem _).mpr ⟨1, fun _ h => h⟩
     filter_upwards [hev] with τ hτ p
     exact norm_term_le a₁ a₂ ha₁ p hτ
@@ -380,7 +380,7 @@ lemma tendsto_A (a₁ a₂ : ℕ) :
       rwa [zero_pow ha, mul_zero] at this
     have hden : Tendsto (fun τ => (1 - ζ N ^ a₂ * qN N τ ^ a₁) ^ 2) atImInfty (𝓝 1) := by
       have := ((tendsto_const_nhds (x := (1 : ℂ))).sub hq).pow 2
-      simpa using this
+      simpa using! this
     have := hq.div hden one_ne_zero
     simp at this
     exact this
@@ -526,7 +526,7 @@ def sif (a : Fin 2 → ZMod N) : SlashInvariantForm Γ(N) 2 where
     have hred : redN N A = 1 := by
       rw [redN, CongruenceSubgroup.Gamma_mem'.mp hA]; rfl
     rw [hred, Matrix.vecMul_one] at h
-    simpa [Matrix.SpecialLinearGroup.mapGL, ← ModularForm.SL_slash] using h
+    simpa [Matrix.SpecialLinearGroup.mapGL, ← ModularForm.SL_slash] using! h
 
 def mf (a : Fin 2 → ZMod N) : ModularForm Γ(N) 2 where
   toFun := W L N a

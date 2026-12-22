@@ -71,7 +71,7 @@ coefficient maps retained explicitly. -/
     (towerMarkedLiftSchemeIso_over_moduliBase R n)
   dsimp only at h
   rw [← Spec.map_comp] at h
-  simpa only [Category.assoc] using h
+  simpa only [Category.assoc] using! h
 
 @[reassoc] theorem towerMarkedLiftSchemeIso_P (n : ℕ) :
     (towerMarkedLiftSchemeIso R n).hom ≫ (levelNineTower R).markedLiftPSection n =

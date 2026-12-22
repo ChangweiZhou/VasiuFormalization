@@ -46,7 +46,7 @@ theorem classifierProjection_markedIso
   have hp := congrArg (fun f => f.hom ≫
     pullback.fst (universalAbelianScheme R0).hom
       (Spec.map (CommRingCat.ofHom (classifierAlgHom R0 M).toRingHom))) huniq
-  simpa only [Iso.trans_hom,Category.assoc,d,universalMarkedPullbackEqIso_projection] using hp
+  simpa only [Iso.trans_hom,Category.assoc,d,universalMarkedPullbackEqIso_projection] using! hp
 
 theorem classifierProjectedSection_val
     (R0 : Type) [CommRing R0] {T : Type} [CommRing T] [Algebra R0 T]

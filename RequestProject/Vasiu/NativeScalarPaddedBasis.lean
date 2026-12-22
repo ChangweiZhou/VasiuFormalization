@@ -33,9 +33,9 @@ include hb hu hAB in
 theorem nativeScalarPadded_torsion_basis :
     (projectiveCommGroupScheme W).IsDrinfeldBasisOver b (𝟙 _) ((projectiveCommGroupScheme W).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) (L*b) A) ((projectiveCommGroupScheme W).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) (L*b) B) := by
   have hu' : IsUnit ((b*(L*b) : ℕ) : R) := by
-    simpa only [Nat.mul_assoc,Nat.mul_left_comm,Nat.mul_comm] using hu
+    simpa only [Nat.mul_assoc,Nat.mul_left_comm,Nat.mul_comm] using! hu
   have hAB' : (projectiveCommGroupScheme W).IsDrinfeldBasisOver (b*(L*b)) (𝟙 _) A B := by
-    simpa only [Nat.mul_assoc,Nat.mul_left_comm,Nat.mul_comm] using hAB
+    simpa only [Nat.mul_assoc,Nat.mul_left_comm,Nat.mul_comm] using! hAB
   exact nativeCyclicUpperBasis_lower W b (L*b) hb hu' A B hAB'
 
 end VasiuICM.WeierstrassCubic

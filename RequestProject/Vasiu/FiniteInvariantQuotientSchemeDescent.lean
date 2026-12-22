@@ -21,7 +21,7 @@ include hf
     f x = f y := by
   obtain ⟨g,hg⟩ := (quotientProj_fiber_iff_orbit O A G x y).mp hxy
   rw [hg]
-  simpa only [Scheme.Hom.comp_apply] using
+  simpa only [Scheme.Hom.comp_apply] using!
     (congrArg (fun k : affineModel A ⟶ Z => k x) (hf g)).symm
 
 /-- Direct point-action version avoids installing a second global action

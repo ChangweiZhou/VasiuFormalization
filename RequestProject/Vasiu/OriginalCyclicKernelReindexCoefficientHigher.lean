@@ -39,7 +39,7 @@ theorem originalCyclicKernelReindexCoefficient_higherFirst :
       (originalCyclicOutgoingFirst R D d N hd hj)).val := by
   have h := congrArg Subtype.val
     (nativeCyclicHigherCoefficient_higherFirst W α W hc d N hd hu P Q P' Q' hP hQ hb hb')
-  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using h
+  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using! h
 
 theorem originalCyclicKernelReindexCoefficient_higherSecond :
     (nativeCyclicHigherMarkedSecond W d N hd hu P' Q' hb').val ≫
@@ -48,7 +48,7 @@ theorem originalCyclicKernelReindexCoefficient_higherSecond :
       (originalCyclicOutgoingSecond R D d N hd hj)).val := by
   have h := congrArg Subtype.val
     (nativeCyclicHigherCoefficient_higherSecond W α W hc d N hd hu P Q P' Q' hP hQ hb hb')
-  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using h
+  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using! h
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalCyclicKernelReindexCoefficient_higherFirst

@@ -41,7 +41,7 @@ theorem homogeneousSubmodule_exists_finite_shifted_step [IsNoetherianRing A]
     shiftedFreeGeneratingMap_decompose 𝒜 ℳ d (fun x : s => (x : M)) hd
   refine ⟨s,d,hd,?_,?_,?_,hcomp⟩
   · rw [homogeneousFinsetMap,Fintype.range_linearCombination]
-    simpa only [Subtype.range_coe_subtype,Set.setOf_mem_eq] using hs
+    simpa only [Subtype.range_coe_subtype,Set.setOf_mem_eq] using! hs
   · exact linearMap_kernel_isHomogeneous_of_components
       (shiftedFreePiece 𝒜 d) ℳ (homogeneousFinsetMap s) hcomp
   · exact IsNoetherian.noetherian _

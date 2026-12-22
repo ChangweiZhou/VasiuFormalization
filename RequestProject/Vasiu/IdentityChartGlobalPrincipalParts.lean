@@ -189,7 +189,7 @@ theorem identity_global_section_principal_parts_on_chart
     _ E hr hE
     ((A.identityDivisorModule n).presheaf.map
       (homOfLE (show A.hom ⁻¹ᵁ V.1 ≤ ⊤ from le_top)).op w)
-  simpa only [hw] using H
+  simpa only [hw] using! H
 
 end VasiuICM.AbelianSchemeCore
 

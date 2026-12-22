@@ -74,7 +74,7 @@ theorem universalAbelianScheme_primePowerTorsion_finiteLocallyFree
     AbelianSchemeTorsionFiniteFlatTheorem (universalAbelianScheme R) p := by
   intro _ k
   apply universalAbelianScheme_torsion_finiteLocallyFree R (p ^ k)
-  simpa only [Nat.cast_pow] using hp.pow k
+  simpa only [Nat.cast_pow] using! hp.pow k
 
 theorem rationalUniversalAbelianScheme_torsion_finiteEtale
     (n : ℕ) (hn : 0 < n) :

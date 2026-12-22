@@ -28,7 +28,7 @@ theorem isDrinfeldBasisOver_carrierMap_iff
       simp only [Category.id_comp,Category.comp_id]
     have hh := congrArg (fun z : G.overObj ⟶ H.overObj => z.left) hp
     change G.mulByN n ≫ F.left = F.left ≫ H.mulByN n at hh
-    simpa only [hF] using hh
+    simpa only [hF] using! hh
   rw [H.isDrinfeldBasisOver_iff,G.isDrinfeldBasisOver_iff]
   constructor
   · intro hb

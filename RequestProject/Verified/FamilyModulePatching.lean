@@ -51,11 +51,11 @@ variable {ι : Type w} (N : ι → Submodule R M)
 
 /-- The canonical map from the `i`-th chart quotient to the `(i, j)` overlap. -/
 def toOverlapLeft (i j : ι) : (M ⧸ N i) →ₗ[R] (M ⧸ (N i ⊔ N j)) :=
-  Submodule.mapQ _ _ LinearMap.id (by simpa using le_sup_left)
+  Submodule.mapQ _ _ LinearMap.id (by simpa using! le_sup_left)
 
 /-- The canonical map from the `j`-th chart quotient to the `(i, j)` overlap. -/
 def toOverlapRight (i j : ι) : (M ⧸ N j) →ₗ[R] (M ⧸ (N i ⊔ N j)) :=
-  Submodule.mapQ _ _ LinearMap.id (by simpa using le_sup_right)
+  Submodule.mapQ _ _ LinearMap.id (by simpa using! le_sup_right)
 
 @[simp]
 theorem toOverlapLeft_mk (i j : ι) (x : M) :
@@ -73,10 +73,10 @@ def Compatible : Submodule R (∀ i, M ⧸ N i) where
   zero_mem' := by intro i j; simp
   add_mem' := by
     intro a b ha hb i j
-    simpa only [Pi.add_apply, map_add] using congrArg₂ (· + ·) (ha i j) (hb i j)
+    simpa only [Pi.add_apply, map_add] using! congrArg₂ (· + ·) (ha i j) (hb i j)
   smul_mem' := by
     intro c a ha i j
-    simpa only [Pi.smul_apply, map_smul] using congrArg (c • ·) (ha i j)
+    simpa only [Pi.smul_apply, map_smul] using! congrArg (c • ·) (ha i j)
 
 /-- The canonical compatible family attached to an element of `M`. -/
 def fromBase : M →ₗ[R] Compatible N where
@@ -146,11 +146,11 @@ theorem exists_representative_of_compatible
           have hsum : r - y = u + v := huv.symm
           linear_combination (norm := abel) hsum
         rw [hru, ← hy, Submodule.Quotient.eq]
-        simpa using (N i).neg_mem hv
+        simpa using! (N i).neg_mem hv
       · have hui : u ∈ N i :=
           (Submodule.mem_iInf _).mp ((Submodule.mem_iInf _).mp hu i) hi
         rw [← hr i hi, Submodule.Quotient.eq]
-        simpa using (N i).neg_mem hui
+        simpa using! (N i).neg_mem hui
 
 /-- For a finite family of charts satisfying the distributivity law, every
 compatible family of chartwise classes comes from the module. -/

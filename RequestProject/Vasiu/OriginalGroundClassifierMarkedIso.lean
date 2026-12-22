@@ -52,9 +52,9 @@ theorem exists_markedGroupIso_of_originalMarkedGroundClassifier_eq
   have hE : E.hom.hom.hom.left = e.hom :=
     A.pointedGroupObjectIso_hom_left B.toCommGroupSchemeOver e he h0
   refine ⟨E,?_,?_,?_,?_⟩
-  · simpa only [hE] using h0
-  · simpa only [hE] using hP
-  · simpa only [hE] using hQ
+  · simpa only [hE] using! h0
+  · simpa only [hE] using! hP
+  · simpa only [hE] using! hQ
   · intro n
     rw [hE]
     exact A.pointedMorphism_mulByN B.toCommGroupSchemeOver e.hom he h0 n

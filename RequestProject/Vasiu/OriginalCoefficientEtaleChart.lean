@@ -29,11 +29,11 @@ private theorem coefficientEtale_hasMap (h3 : IsUnit (3 : R)) :
     (originalCoefficientStandardEtalePair R h3).HasMap (bCoord R) := by
   let u := algebraMap R (CoordinateRing R) (coefficientInverseThree R h3)
   have hu : (3 : CoordinateRing R) * u = 1 := by
-    simpa only [map_mul,map_ofNat,map_one] using
+    simpa only [map_mul,map_ofNat,map_one] using!
       congrArg (algebraMap R (CoordinateRing R)) (coefficientInverseThree_spec R h3)
   have hz : bCoord R ^ 2 + (cCoord R * bCoord R + u * cCoord R ^ 2) = 0 := by
     have hunit : IsUnit (-3 * cCoord R) := by
-      simpa only [map_ofNat] using
+      simpa only [map_ofNat] using!
         ((h3.map (algebraMap R (CoordinateRing R))).neg).mul
           (coefficient_cCoord_isUnit R)
     apply hunit.mul_left_cancel
@@ -69,10 +69,10 @@ private def coefficientEtaleBack (h3 : IsUnit (3 : R)) :
     change Polynomial.aeval P.X
       (X ^ 2 + (C (X : Polynomial R) * X +
         C (C (coefficientInverseThree R h3) * (X : Polynomial R) ^ 2))) = 0 at h
-    simpa only [map_add,map_mul,map_pow,aeval_X,aeval_C] using h
+    simpa only [map_add,map_mul,map_pow,aeval_X,aeval_C] using! h
   have hu : (3 : P.Ring) *
       coefficientEtaleGround R h3 (coefficientInverseThree R h3) = 1 := by
-    simpa only [map_mul,map_ofNat,map_one] using
+    simpa only [map_mul,map_ofNat,map_one] using!
       congrArg (coefficientEtaleGround R h3) (coefficientInverseThree_spec R h3)
   have hr : P.X ^ 3 - (P.X + c) ^ 3 = 0 := by
     linear_combination -3 * c * hf + c ^ 3 * hu

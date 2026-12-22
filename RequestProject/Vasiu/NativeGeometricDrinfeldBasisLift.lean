@@ -27,7 +27,7 @@ variable {K : Type u} [Field K] [IsAlgClosed K]
   let G := projectiveCommGroupScheme W
   letI : IsProper G.hom := structureMorphism_isProper W
   letI : SmoothOfRelativeDimension 1 G.hom := projectiveScheme_structure_smoothOfRelativeDimension W
-  have hu' : IsUnit ((3*N : ℕ) : K) := by simpa only [Nat.cast_mul, Nat.cast_ofNat] using h3.mul hu
+  have hu' : IsUnit ((3*N : ℕ) : K) := by simpa only [Nat.cast_mul, Nat.cast_ofNat] using! h3.mul hu
   letI : Etale (G.torsion N).hom := projectiveCommGroupScheme_torsion_etale W N hu
   letI : Etale (G.torsion 3).hom := projectiveCommGroupScheme_torsion_etale W 3 h3
   letI : Etale (G.torsion (3*N)).hom := projectiveCommGroupScheme_torsion_etale W (3*N) hu'

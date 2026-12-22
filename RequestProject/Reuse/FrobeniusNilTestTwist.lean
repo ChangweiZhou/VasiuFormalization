@@ -17,11 +17,11 @@ instance carrierModule : Module A (Carrier A p X) := by
 
 instance carrierTower : IsScalarTower A (Carrier A p X) (Carrier A p X) := by
   refine ⟨fun a x y => ?_⟩
-  simpa only [carrierModule, Module.compHom, Carrier, carrierRing] using (ht.smul_assoc ((frobenius A p) a) x y)
+  simpa only [carrierModule, Module.compHom, Carrier, carrierRing] using! (ht.smul_assoc ((frobenius A p) a) x y)
 
 instance carrierSMulComm : SMulCommClass A (Carrier A p X) (Carrier A p X) := by
   refine ⟨fun a x y => ?_⟩
-  simpa only [carrierModule, Module.compHom, Carrier, carrierRing] using (hc.smul_comm ((frobenius A p) a) x y)
+  simpa only [carrierModule, Module.compHom, Carrier, carrierRing] using! (hc.smul_comm ((frobenius A p) a) x y)
 
 def of : X ≃+ Carrier A p X := by
   exact AddEquiv.refl X
@@ -52,7 +52,7 @@ def frobeniusHom : X →ₙₐ[A] Carrier A p X := by
   · intro a x
     change frobeniusValue A p X (a • x) = (frobenius A p) a • frobeniusValue A p X x
     apply Unitization.inr_injective (R := A)
-    simpa only [inr_frobeniusValue, Unitization.inr_smul] using
+    simpa only [inr_frobeniusValue, Unitization.inr_smul] using!
       (LinearMap.frobenius A (Unitization A X) p).map_smulₛₗ a (x : Unitization A X)
   · change frobeniusValue A p X 0 = 0
     apply Unitization.inr_injective (R := A)

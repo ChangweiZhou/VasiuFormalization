@@ -53,7 +53,7 @@ theorem exists_geometric_tripleBasis_of_pointedNativeIso
         SchemeHomOver (𝟙 _) H.hom) = U' := Subtype.ext hu
     have hV' : (⟨V.val ≫ e.hom, by rw [Category.assoc,he',V.property]⟩ :
         SchemeHomOver (𝟙 _) H.hom) = V' := Subtype.ext hv
-    simpa only [hU',hV'] using hUV
+    simpa only [hU',hV'] using! hUV
   · apply Subtype.ext
     apply (cancel_mono e.hom).mp
     rw [CommGroupSchemeOver.native_nsmul_val,Category.assoc,

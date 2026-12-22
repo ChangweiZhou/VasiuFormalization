@@ -49,7 +49,7 @@ theorem geometricTorsionBasis_isDrinfeldBasis
     rw [projectiveTorsionCoefficientMap_incl, ← Category.assoc,
       geometricKernelSectionEquiv_incl]
     rw [← geometricBasisSection_basisTuple (W.map f) e (d.symm i)]
-    simpa only [d, Equiv.apply_symm_apply] using
+    simpa only [d, Equiv.apply_symm_apply] using!
       basisTuple_coefficient W f n
         (geometricBasisSection (W.map f) e (1, 0))
         (geometricBasisSection (W.map f) e (0, 1)) i

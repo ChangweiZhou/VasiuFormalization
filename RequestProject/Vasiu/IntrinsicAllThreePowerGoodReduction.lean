@@ -32,10 +32,10 @@ variable {R K : Type u} [CommRing R] [IsDomain R] [IsDiscreteValuationRing R]
     exact (IsDiscreteValuationRing.maximalIdeal R).isPrime.ne_top
       ((IsDiscreteValuationRing.maximalIdeal R).asIdeal.eq_top_of_isUnit_mem hm hu)
   · have hd : algebraMap R K W.Δ ≠ 0 := by
-      simpa only [WeierstrassCurve.map_Δ] using (W.baseChange K).isUnit_Δ.ne_zero
+      simpa only [WeierstrassCurve.map_Δ] using! (W.baseChange K).isUnit_Δ.ne_zero
     apply nativeValue_eq_one_of_all_threePower_roots
       (valuation K (IsDiscreteValuationRing.maximalIdeal R) (algebraMap R K W.Δ))
-      (by simpa using hd)
+      (by simpa using! hd)
     intro n
     obtain ⟨P,Q,hPQ⟩ := hfull n
     obtain ⟨V,_,_,_,_,hroot⟩ :=

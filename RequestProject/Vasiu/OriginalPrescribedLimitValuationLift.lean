@@ -68,7 +68,7 @@ def originalPrescribedLimitExtensionCone : Cone (originalPrescribedDrinfeldDiagr
         intro i j f
         have hf : f = (homOfLE (leOfHom f.unop)).op := Subsingleton.elim _ _
         rw [hf, originalPrescribedDrinfeldDiagram_map]
-        simpa only [Functor.const,Category.id_comp] using
+        simpa only [Functor.const,Category.id_comp] using!
           (originalPrescribedLimitStageExtension_compat R0 R K b h hbase
             (leOfHom f.unop)).symm }
 
@@ -82,7 +82,7 @@ def originalPrescribedLimitValuationExtension : Spec (CommRingCat.of R) ⟶
     originalPrescribedLimitValuationExtension R0 R K b h hbase ≫
       originalPrescribedDrinfeldLimitProjection R0 r =
       originalPrescribedLimitStageExtension R0 R K b h hbase r := by
-  simpa only [originalPrescribedDrinfeldLimitCone_projection] using
+  simpa only [originalPrescribedDrinfeldLimitCone_projection] using!
     (originalPrescribedDrinfeldLimitCone_isLimit R0).fac
       (originalPrescribedLimitExtensionCone R0 R K b h hbase) (op r)
 

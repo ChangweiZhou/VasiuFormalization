@@ -68,9 +68,9 @@ theorem wronskian_Φ_ΨSq_ne_zero [W.IsElliptic] {n : ℕ} (hn : (n : K) ≠ 0) 
     have hm4 : 4 ≤ n ^ 2 := by nlinarith
 
     have hFlc : (E.Φ n).coeff (n ^ 2) = 1 := by
-      simpa using WeierstrassCurve.coeff_Φ E (n : ℤ)
+      simpa using! WeierstrassCurve.coeff_Φ E (n : ℤ)
     have hGlc : (E.ΨSq n).coeff (n ^ 2 - 1) = (n : K) ^ 2 := by
-      simpa using WeierstrassCurve.coeff_ΨSq E (n : ℤ)
+      simpa using! WeierstrassCurve.coeff_ΨSq E (n : ℤ)
     have hF'c : (derivative (E.Φ n)).coeff (n ^ 2 - 1) =
         ((n ^ 2 - 1 : ℕ) : K) + 1 := by
       rw [coeff_derivative, Nat.sub_add_cancel (by omega : 1 ≤ n ^ 2), hFlc, one_mul]

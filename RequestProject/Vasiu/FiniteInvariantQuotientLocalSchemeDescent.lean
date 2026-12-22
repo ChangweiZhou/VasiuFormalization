@@ -33,7 +33,7 @@ local notation "V" => q ⁻¹ᵁ U
       invariantPrincipalSourceInclusion O A G s ≫ f := by
     calc
       _ = F ≫ W.ι := by
-        simpa only [H, Category.assoc, Iso.hom_inv_id_assoc] using
+        simpa only [H, Category.assoc, Iso.hom_inv_id_assoc] using!
           congrArg (fun k => k ≫ hW.isoSpec.inv ≫ W.ι) hfac
       _ = _ := invariantPrincipalTargetOpenLift_fac O A G s f W hr
   let eX := invariantPrincipalSourceOpenIso O A G s

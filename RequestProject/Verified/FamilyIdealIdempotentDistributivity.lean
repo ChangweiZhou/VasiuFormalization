@@ -114,7 +114,7 @@ theorem mem_class_biInf (P : Ideal R → Prop) (htop : P ⊤) (hP : ∀ i, P (I 
     P (⨅ i ∈ s, I i) := by
   classical
   induction s using Finset.induction_on with
-  | empty => simpa using htop
+  | empty => simpa using! htop
   | insert b s _ ih => rw [Finset.iInf_insert]; exact hinf (hP b) ih
 
 /-- **The distributivity law of `n`-fold patching follows from its binary

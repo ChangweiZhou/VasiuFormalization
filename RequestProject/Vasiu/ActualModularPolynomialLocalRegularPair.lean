@@ -22,12 +22,12 @@ theorem actualModularPolynomialLocal_exists_regular_pair
   have ht := flat_regularPair (Polynomial (basePrime p hp).localRing)
     (Localization.AtPrime q) (p : Polynomial (basePrime p hp).localRing) f hr hs
   have hx : IsSMulRegular (Localization.AtPrime q) (p : Localization.AtPrime q) := by
-    simpa only [map_natCast] using ht.1
+    simpa only [map_natCast] using! ht.1
   have hy := quotSMulTop_regular_of_eq (Localization.AtPrime q) _ (p : Localization.AtPrime q)
     (algebraMap _ (Localization.AtPrime q) f) (map_natCast _ p) ht.2
   refine ⟨f, hf, ?_, hx, hy⟩
   rw [← Localization.AtPrime.map_eq_maximalIdeal]
   have he := congrArg (Ideal.map (algebraMap _ (Localization.AtPrime q))) hf
-  simpa only [Ideal.map_span, Set.image_insert_eq, Set.image_singleton, map_natCast] using he
+  simpa only [Ideal.map_span, Set.image_insert_eq, Set.image_singleton, map_natCast] using! he
 end VasiuICM.StandardModularIntegralComponentBase
 #print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularPolynomialLocal_exists_regular_pair

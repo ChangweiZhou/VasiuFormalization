@@ -66,7 +66,7 @@ namespace VasiuICM
         (Y.presheaf.map (homOfLE hVU).op (a ^ n)) = Y.germToFunctionField U (a ^ n) from
       Y.presheaf.germ_res_apply (homOfLE hVU) (genericPoint Y)
         ((genericPoint_spec Y).mem_open_set_iff V.isOpen |>.mpr
-          (by simpa using (inferInstance : Nonempty V))) (a ^ n), map_pow]
+          (by simpa using! (inferInstance : Nonempty V))) (a ^ n), map_pow]
   have hb : IsUnit (Y.germToFunctionField V b) :=
     isUnit_iff_ne_zero.mpr (by rw [hres]; exact pow_ne_zero n ha)
   apply hb.smul_bijective.injective

@@ -44,7 +44,7 @@ theorem wittCharPRestrictedSubring_mem_iff
       intro i
       change ρ ((w - wittCharPResidueSection p A k ρ hρ N hN (WittVector.map ρ w)).coeff i) = 0
       have hc := congrArg (fun z : WittVector p k => z.coeff i) hz
-      simpa only [WittVector.map_coeff, WittVector.zero_coeff] using hc
+      simpa only [WittVector.map_coeff, WittVector.zero_coeff] using! hc
     · exact ht
 
 variable (B : Type uB) [CommRing B] [CharP B p]

@@ -78,7 +78,7 @@ def prescribedLimitValuationExtension : Spec (CommRingCat.of R) ⟶
     prescribedLimitValuationExtension R0 R K b h hbase ≫
       prescribedThreePowerLimitProjection R0 r =
       prescribedLimitStageExtension R0 R K b h hbase r := by
-  simpa only [prescribedThreePowerLimitCone_projection] using
+  simpa only [prescribedThreePowerLimitCone_projection] using!
     (prescribedThreePowerLimitCone_isLimit R0).fac
       (prescribedLimitExtensionCone R0 R K b h hbase) (op r)
 

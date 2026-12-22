@@ -27,12 +27,12 @@ theorem iteratedTorsionPair_hom_ext {Z : Scheme}
   apply pullback.hom_ext
   · apply pullback.hom_ext
     · apply (cancel_mono (G.torsionIncl n)).mp
-      simpa only [Category.assoc] using hf
+      simpa only [Category.assoc] using! hf
     · change (f ≫ pullback.fst (G.torsionPairKernelMap n) u) ≫
           G.torsionPairKernelMap n =
         (g ≫ pullback.fst (G.torsionPairKernelMap n) u) ≫ G.torsionPairKernelMap n
       simp only [Category.assoc,pullback.condition]
-      simpa only [Category.assoc] using congrArg (fun k => k ≫ u) hs
+      simpa only [Category.assoc] using! congrArg (fun k => k ≫ u) hs
   · exact hs
 
 theorem torsionPair_range_subset_basisLocus

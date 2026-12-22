@@ -21,8 +21,8 @@ theorem middleCyclicCoefficientSpan_nat_lift_independent (e m s a b a' b' : ℕ)
     (ha : (a : ZMod m) = (a' : ZMod m)) (hb : (b : ZMod m) = (b' : ZMod m)) :
     middleCyclicCoefficientSpan e m s a b = middleCyclicCoefficientSpan e m s a' b' := by
   exact middleCyclicCoefficientSpan_lift_independent e m s a b a' b'
-    (by simpa only [Int.cast_natCast] using ha)
-    (by simpa only [Int.cast_natCast] using hb)
+    (by simpa only [Int.cast_natCast] using! ha)
+    (by simpa only [Int.cast_natCast] using! hb)
 
 /-- The literal coefficient subgroup attached to the first column of the
 middle matrix; m=3*d*N and s=3*N are retained, with no scalar cancellation. -/
@@ -36,8 +36,8 @@ theorem middleMatrixKernelCoefficientSpan_eq_of_lifts (e d N : ℕ) [NeZero (3*(
     (ha : (a : ZMod (3*(d*N))) = C 0 0) (hb : (b : ZMod (3*(d*N))) = C 1 0) :
     middleCyclicCoefficientSpan e (3*(d*N)) (3*N) a b = middleMatrixKernelCoefficientSpan e d N C := by
   apply middleCyclicCoefficientSpan_lift_independent
-  · simpa only [Int.cast_natCast,ZMod.natCast_zmod_val] using ha
-  · simpa only [Int.cast_natCast,ZMod.natCast_zmod_val] using hb
+  · simpa only [Int.cast_natCast,ZMod.natCast_zmod_val] using! ha
+  · simpa only [Int.cast_natCast,ZMod.natCast_zmod_val] using! hb
 
 end VasiuICM
 #print axioms VasiuICM.middleCyclicCoefficientSpan_lift_independent

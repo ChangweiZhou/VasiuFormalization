@@ -24,7 +24,7 @@ theorem exists_variableChange_basis_with_readback
   · apply (isDrinfeldBasisOver_projectiveVariableChange_iff W C (𝟙 _) 3 _ _).mpr
     change (projectiveCommGroupScheme W).IsDrinfeldBasisOver 3 (𝟙 _)
       (e (e.symm P)) (e (e.symm Q))
-    simpa only [Equiv.apply_symm_apply] using hb
+    simpa only [Equiv.apply_symm_apply] using! hb
   · exact congrArg Subtype.val (e.apply_symm_apply P)
   · exact congrArg Subtype.val (e.apply_symm_apply Q)
 

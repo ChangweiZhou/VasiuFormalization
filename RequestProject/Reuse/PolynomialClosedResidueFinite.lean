@@ -14,7 +14,7 @@ theorem polynomialClosedResidue_finite
   let F : O[X] →+* (ResidueField O)[X] := Polynomial.mapRingHom (residue O)
   have hF : Function.Surjective F := Polynomial.map_surjective _ residue_surjective
   have hk : RingHom.ker F ≤ q := by
-    simpa only [F, Polynomial.ker_mapRingHom, ker_residue] using hmq
+    simpa only [F, Polynomial.ker_mapRingHom, ker_residue] using! hmq
   let qbar := q.map F
   letI : qbar.IsMaximal := Ideal.IsMaximal.map_of_surjective_of_ker_le hF hk
   letI : Field ((ResidueField O)[X] ⧸ qbar) := Ideal.Quotient.field qbar

@@ -204,7 +204,7 @@ theorem map_lamInv {F : Type} [Field F] [DecidableEq F]
   refine eq_inv_of_mul_eq_one_right ?_
   have h := congrArg ψ (congrArg ι (lam_mul_lamInv R))
   simp only [map_mul, map_add, map_pow, map_ofNat, map_one] at h
-  simpa [FieldParams.lam, fieldParams] using h
+  simpa [FieldParams.lam, fieldParams] using! h
 
 theorem map_xP9 {F : Type} [Field F] [DecidableEq F]
     (ψ : LevelNine R →+* F) : ψ (xP9 R) = (rootsP R ψ).X / (fieldParams R (F := F) (ψ.comp ι)).lam ^ 2 := by

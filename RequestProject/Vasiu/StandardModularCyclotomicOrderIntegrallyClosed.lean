@@ -141,8 +141,8 @@ theorem coeff_eq_zero_of_eq_zero [Nontrivial S] (a b : S)
   rw [map_add, map_smul, map_smul, Module.Basis.repr_self, Module.Basis.repr_self,
     map_zero] at hrepr
   constructor
-  · simpa using DFunLike.congr_fun hrepr 0
-  · simpa using DFunLike.congr_fun hrepr 1
+  · simpa using! DFunLike.congr_fun hrepr 0
+  · simpa using! DFunLike.congr_fun hrepr 1
 
 end TraceNorm
 
@@ -227,7 +227,7 @@ theorem mem_range_extMap_of_isIntegral (h2 : IsUnit (2 : R)) (h3 : IsUnit (3 : R
   obtain ⟨a, b, rfl⟩ : ∃ a b : S, x = algebraMap S (Extension S) a
       + algebraMap S (Extension S) b * AdjoinRoot.root (polynomial S) := by
     refine ⟨(basis S).repr x 0, (basis S).repr x 1, ?_⟩
-    simpa only [Algebra.smul_def, mul_one] using expansion S x
+    simpa only [Algebra.smul_def, mul_one] using! expansion S x
   obtain ⟨ha, hb⟩ := isIntegral_coeffs R S h2 h3 hcl a b hx
   obtain ⟨a₀, ha₀⟩ := hcl _ ha
   obtain ⟨b₀, hb₀⟩ := hcl _ hb
@@ -263,7 +263,7 @@ theorem extMap_injective [Nontrivial R] (hinj : Function.Injective (algebraMap R
   obtain ⟨a, b, rfl⟩ : ∃ a b : R, x = algebraMap R (Extension R) a
       + algebraMap R (Extension R) b * AdjoinRoot.root (polynomial R) := by
     refine ⟨(basis R).repr x 0, (basis R).repr x 1, ?_⟩
-    simpa only [Algebra.smul_def, mul_one] using expansion R x
+    simpa only [Algebra.smul_def, mul_one] using! expansion R x
   rw [map_add, map_mul, extMap_root, AlgHom.commutes, AlgHom.commutes,
     IsScalarTower.algebraMap_apply R S (Extension S) a,
     IsScalarTower.algebraMap_apply R S (Extension S) b] at hx
@@ -290,7 +290,7 @@ theorem integral_two_unit (h : 5 ≤ p) : IsUnit (2 : IntLocalizedAt p hp) := by
     have hd' : p ∣ 2 := by exact_mod_cast hd
     have := Nat.le_of_dvd (by decide : 0 < 2) hd'
     omega
-  simpa using IsLocalization.map_units (IntLocalizedAt p hp)
+  simpa using! IsLocalization.map_units (IntLocalizedAt p hp)
     (⟨2, hm⟩ : intPrimeCompl p hp)
 
 /-- The modular arithmetic base `ℤ_(p)` is integrally closed in its fraction

@@ -21,7 +21,7 @@ theorem doubleWeighted_relation_equalModulus {n m a b : ℕ}
       weightedDiagonalTwo d' := by
   subst a
   subst b
-  simpa only [ZMod.castHom_self, Matrix.GeneralLinearGroup.map_id, MonoidHom.id_apply] using hW
+  simpa only [ZMod.castHom_self, Matrix.GeneralLinearGroup.map_id, MonoidHom.id_apply] using! hW
 
 end VasiuICM
 #print axioms VasiuICM.doubleWeighted_relation_equalModulus

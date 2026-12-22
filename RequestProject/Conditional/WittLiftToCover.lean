@@ -42,7 +42,7 @@ theorem algebraMap_uniformizer_mem_closedPrime
     (z : Open.WittLiftPointData V A) (π : V) :
     algebraMap V A π ∈ z.closedPrime π := by
   change z.mapToDVR (algebraMap V A π) ∈ Ideal.span {π}
-  simpa using Ideal.mem_span_singleton_self π
+  simpa using! Ideal.mem_span_singleton_self π
 
 /-- **Localization map attached canonically to the Witt point.**  Every
 complement denominator maps outside the DVR maximal ideal and hence to a unit. -/
@@ -71,7 +71,7 @@ noncomputable def localMapToDVR
       z.mapToDVR a := by
   letI := z.closedPrime_isPrime π hπ
   change IsLocalization.lift _ (algebraMap A (Localization.AtPrime (z.closedPrime π)) a) = _
-  simpa using IsLocalization.lift_mk' (M := (z.closedPrime π).primeCompl)
+  simpa using! IsLocalization.lift_mk' (M := (z.closedPrime π).primeCompl)
     (S := Localization.AtPrime (z.closedPrime π)) a 1
 
 /-- **The localized Witt map is a `V`-algebra map.** -/
@@ -132,7 +132,7 @@ theorem algebraMap_uniformizer_mem_chosenPrime
     {z : Open.WittLiftPointData V A} (w : CoverWittLiftPointData V A B z)
     (π : V) : algebraMap V B π ∈ w.chosenPrime π := by
   change w.mapToCoverDVR (algebraMap V B π) ∈ Ideal.span {π}
-  simpa using Ideal.mem_span_singleton_self π
+  simpa using! Ideal.mem_span_singleton_self π
 
 /-- **The branch selected by a cover lift is prime.** -/
 theorem chosenPrime_isPrime
@@ -186,7 +186,7 @@ noncomputable def localMapToDVR
       w.mapToCoverDVR b := by
   letI := w.chosenPrime_isPrime π hπ
   change IsLocalization.lift _ (algebraMap B (Localization.AtPrime (w.chosenPrime π)) b) = _
-  simpa using IsLocalization.lift_mk' (M := (w.chosenPrime π).primeCompl)
+  simpa using! IsLocalization.lift_mk' (M := (w.chosenPrime π).primeCompl)
     (S := Localization.AtPrime (w.chosenPrime π)) b 1
 
 /-- **The derived cover-local section restricts to the original Witt point.** -/
@@ -272,7 +272,7 @@ noncomputable def baseLocalMapToDVR
       z.mapToDVR a := by
   letI := w.basePrime_isPrime π hπ
   change IsLocalization.lift _ (algebraMap A (Localization.AtPrime (w.basePrime π)) a) = _
-  simpa using IsLocalization.lift_mk' (M := (w.basePrime π).primeCompl)
+  simpa using! IsLocalization.lift_mk' (M := (w.basePrime π).primeCompl)
     (S := Localization.AtPrime (w.basePrime π)) a 1
 
 /-- **The localized base section restricts to the Witt point** (Prompt 1, §3).

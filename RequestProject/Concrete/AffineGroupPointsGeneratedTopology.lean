@@ -49,26 +49,26 @@ def continuousCoordSubalgebra (τ : TopologicalSpace (G.Points A)) : Subalgebra 
     intro a b ha hb
     have h : (fun f : G.Points A => f (a * b)) = fun f : G.Points A => f a * f b := by
       funext f; exact map_mul (Points.toAlgHom f) a b
-    simpa only [Set.mem_setOf_eq, h] using ha.mul hb
+    simpa only [Set.mem_setOf_eq, h] using! ha.mul hb
   one_mem' := by
     have h : (fun f : G.Points A => f (1 : G.Coord)) = fun _ => (1 : A) := by
       funext f; exact map_one (Points.toAlgHom f)
-    simpa only [Set.mem_setOf_eq, h] using continuous_const
+    simpa only [Set.mem_setOf_eq, h] using! continuous_const
   add_mem' := by
     intro a b ha hb
     have h : (fun f : G.Points A => f (a + b)) = fun f : G.Points A => f a + f b := by
       funext f; exact map_add (Points.toAlgHom f) a b
-    simpa only [Set.mem_setOf_eq, h] using ha.add hb
+    simpa only [Set.mem_setOf_eq, h] using! ha.add hb
   zero_mem' := by
     have h : (fun f : G.Points A => f (0 : G.Coord)) = fun _ => (0 : A) := by
       funext f; exact map_zero (Points.toAlgHom f)
-    simpa only [Set.mem_setOf_eq, h] using continuous_const
+    simpa only [Set.mem_setOf_eq, h] using! continuous_const
   algebraMap_mem' := by
     intro c
     have h : (fun f : G.Points A => f (algebraMap k G.Coord c)) =
         fun _ => algebraMap k A c := by
       funext f; exact (Points.toAlgHom f).commutes c
-    simpa only [Set.mem_setOf_eq, h] using continuous_const
+    simpa only [Set.mem_setOf_eq, h] using! continuous_const
 
 /-- **Generating coordinates determine the point topology, one inequality.**
 

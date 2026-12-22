@@ -18,7 +18,7 @@ def nativeModelCoefficientRestrictionIso :
     pullback p (Spec.map (CommRingCat.ofHom f)) ≅ projectiveScheme (W.map f) :=
   asIso (pullback.map p (Spec.map (CommRingCat.ofHom f))
       (structureMorphism W) (Spec.map (CommRingCat.ofHom f))
-      e.hom (𝟙 _) (𝟙 _) (by simpa using he.symm) (by simp)) ≪≫
+      e.hom (𝟙 _) (𝟙 _) (by simpa using! he.symm) (by simp)) ≪≫
     (projectiveCoefficient_isPullback W f).isoPullback.symm
 
 @[reassoc] theorem nativeModelCoefficientRestrictionIso_hom_coefficientMap :

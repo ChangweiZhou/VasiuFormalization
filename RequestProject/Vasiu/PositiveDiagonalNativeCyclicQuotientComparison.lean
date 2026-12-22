@@ -25,7 +25,7 @@ theorem periodNativeFirstSection_readback (J : HodgeDomain) (d : ℕ) (hd : 0 < 
       affinePointToSection (model J) (uniformizationAddHom J (1/(d:ℂ))) := by
   apply congrArg (affinePointToSection (model J))
   change (periodLevelTorsionMap J d hd (1,0)).val = _
-  simpa only [periodLevelPoint,Int.cast_one,Int.cast_zero,zero_mul,add_zero] using
+  simpa only [periodLevelPoint,Int.cast_one,Int.cast_zero,zero_mul,add_zero] using!
     periodLevelTorsionMap_intCast J d hd (1:ℤ) (0:ℤ)
 
 theorem periodNativeSecondSection_readback (J : HodgeDomain) (d : ℕ) (hd : 0 < d) :
@@ -34,7 +34,7 @@ theorem periodNativeSecondSection_readback (J : HodgeDomain) (d : ℕ) (hd : 0 <
         (StandardModularHodgePeriod.period J/(d:ℂ))) := by
   apply congrArg (affinePointToSection (model J))
   change (periodLevelTorsionMap J d hd (0,1)).val = _
-  simpa only [periodLevelPoint,Int.cast_one,Int.cast_zero,one_mul,zero_add] using
+  simpa only [periodLevelPoint,Int.cast_one,Int.cast_zero,one_mul,zero_add] using!
     periodLevelTorsionMap_intCast J d hd (0:ℤ) (1:ℤ)
 
 theorem periodNativeFirstSecond_isDrinfeldBasis (J : HodgeDomain) (d : ℕ) (hd : 0 < d) :
@@ -93,7 +93,7 @@ theorem nativeCyclicQuotient_comparison [NeZero d] (hd2 : 2 ≤ d)
     exact hf ()
   obtain ⟨E,hE,hEi⟩ := uniqueInvariantDescentComparison_exists_iso (Iso.refl (projectiveScheme W))
     q M.hom a a (fun _ => hq) (fun _ => hM) (fun _ => by simp) dq dM
-  exact ⟨E,by simpa using hE,by simpa using hEi⟩
+  exact ⟨E,by simpa using! hE,by simpa using! hEi⟩
 end PositiveDiagonalNativePeriodMorphism
 end VasiuICM.StandardModularPeriodUniformization
 #print axioms VasiuICM.StandardModularPeriodUniformization.periodNativeFirstSecond_isDrinfeldBasis

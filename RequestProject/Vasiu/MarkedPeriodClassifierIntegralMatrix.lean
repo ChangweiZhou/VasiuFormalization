@@ -26,7 +26,7 @@ def variableChangeIntegralMatrix (J K : HodgeDomain) (C : VariableChange ℂ)
     ((variableChangeIntegralMatrix J K C hC) 0 1 : ℂ) +
       ((variableChangeIntegralMatrix J K C hC) 1 1 : ℂ) * period K =
         (C.u : ℂ) * period J := by
-  simpa only [variableChangeIntegralMatrix, periodPair_ω₁, periodPair_ω₂, mul_one] using
+  simpa only [variableChangeIntegralMatrix, periodPair_ω₁, periodPair_ω₂, mul_one] using!
     integralMatrix_periods (L := periodPair K) (K := periodPair J)
       (Units.ne_zero C.u) (lattice_mem_variableChange C hC)
 
@@ -41,8 +41,8 @@ def variableChangeIntegralMatrix (J K : HodgeDomain) (C : VariableChange ℂ)
     (1 : Matrix (Fin 2) (Fin 2) ℤ) (1 : Matrix (Fin 2) (Fin 2) ℤ) (by
       intro j
       fin_cases j
-      · simpa [Matrix.one_apply, periodPair] using h0
-      · simpa [Matrix.one_apply, periodPair] using h1)
+      · simpa [Matrix.one_apply, periodPair] using! h0
+      · simpa [Matrix.one_apply, periodPair] using! h1)
   apply Units.ext
   change (variableChangeIntegralMatrix J K C hC).val.map (Int.castRingHom (ZMod 3)) = 1
   have hone : (1 : Matrix (Fin 2) (Fin 2) ℤ).map (Int.castRingHom (ZMod 3)) = 1 :=

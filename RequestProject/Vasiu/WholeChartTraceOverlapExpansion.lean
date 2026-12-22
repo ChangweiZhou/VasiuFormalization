@@ -35,7 +35,7 @@ namespace VasiuICM.ProjectiveLine
     change resO (g.preimage_mono h) (f*c) •
       (show Γ(sX.kaehler,g ⁻¹ᵁ targetOverlap K) from
         sX.kaehler.presheaf.map (homOfLE (show g ⁻¹ᵁ targetOverlap K ≤ ⊤ from le_top)).op ω) = _ at hn
-    simpa only [map_mul] using hn
+    simpa only [map_mul] using! hn
   rw [he, ← pushforwardHomSectionMap_restrict]
 
  theorem wholeChart_trace_overlap_expansion

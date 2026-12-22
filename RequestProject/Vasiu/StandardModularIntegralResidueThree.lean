@@ -63,7 +63,7 @@ private theorem local_three_divisible (x : levelThreePlace.adicCompletionInteger
   obtain ⟨y,hy⟩ := hx
   refine ⟨levelThreeCompletionEquiv y, ?_⟩
   have h := congrArg levelThreeCompletionInverse.symm hy
-  simpa only [map_mul, map_natCast, RingEquiv.symm_apply_apply] using h
+  simpa only [map_mul, map_natCast, RingEquiv.symm_apply_apply] using! h
 
 private theorem pi_three_divisible {ι : Type} (R : ι → Type) [∀ i, CommRing (R i)]
     (x : ∀ i, R i) (h : ∀ i, ∃ y : R i, x i = 3*y) :

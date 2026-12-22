@@ -86,7 +86,7 @@ theorem coord_mem_degree (i : Fin 3) : coord W i ∈ degree W 1 :=
 /-- The actual homogeneous coordinate ratio Xi/Z. -/
 def ratio (i : Fin 3) : ZChartRing W :=
   HomogeneousLocalization.Away.mk (degree W) (z_mem_degree W) 1 (coord W i)
-    (by simpa using coord_mem_degree W i)
+    (by simpa using! coord_mem_degree W i)
 
 @[simp] theorem chartToAffine_ratio_zero : chartToAffine W (ratio W 0) = affineX W := by
   simp [ratio, coord, affineX, dehomogenize]
@@ -107,7 +107,7 @@ def ratio (i : Fin 3) : ZChartRing W :=
   rw [chartToAffine_mk, dehomCubic_quotientMap]
   simp only [dehomogenize, MvPolynomial.eval₂Hom_C, RingHom.comp_apply]
   have h := (Ideal.Quotient.mkₐ A (affineIdeal W)).commutes a
-  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using h
+  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using! h
 
 end VasiuICM.WeierstrassCubic
 

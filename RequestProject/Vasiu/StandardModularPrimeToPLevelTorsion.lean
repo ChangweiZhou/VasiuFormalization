@@ -77,11 +77,11 @@ theorem rational_mem_awayFromPIntegralSet_isInt_of_coprime_den
     rw [HeightOneSpectrum.mem_adicCompletionIntegers] at hv
     rw [HeightOneSpectrum.algebraMap_adicCompletion] at hv
     simp only [Function.comp_apply, Algebra.algebraMap_self_apply] at hv
-    simpa only [HeightOneSpectrum.valuedAdicCompletion_eq_valuation'] using hv
+    simpa only [HeightOneSpectrum.valuedAdicCompletion_eq_valuation'] using! hv
   have hr' : Rat.padicValuation r q ≤ 1 := by
     have he := Rat.HeightOneSpectrum.valuation_equiv_padicValuation vr
     have h := he.le_one_iff_le_one.mp hv'
-    simpa [vr, P] using h
+    simpa [vr, P] using! h
   exact ((Rat.padicValuation_le_one_iff).mp hr') hrd
 
 theorem int_dvd_of_awayFromPIntegralMultiple_algebraMap
@@ -113,14 +113,14 @@ theorem int_dvd_of_awayFromPIntegralMultiple_algebraMap
   have hdenZ : (q.den : ℤ) ∣ (N : ℤ) := by
     dsimp only [q]
     rw [show (z : ℚ) / (N : ℚ) = Rat.divInt z (N : ℤ) by
-      simpa using Rat.intCast_div_eq_divInt z (N : ℤ)]
+      simpa using! Rat.intCast_div_eq_divInt z (N : ℤ)]
     exact Rat.den_dvd z N
   have hden : q.den ∣ N := Int.ofNat_dvd.mp hdenZ
   have hdenCop : q.den.Coprime p := Nat.Coprime.of_dvd_left hden hNp
   have hqint : q.isInt :=
     rational_mem_awayFromPIntegralSet_isInt_of_coprime_den p hp q (by
       rw [show algebraMap ℚ (RationalAwayFromPAdeleRing p hp) q = a by
-        simpa [q] using hquot]
+        simpa [q] using! hquot]
       exact ha) hdenCop
   refine ⟨q.num, ?_⟩
   have hqeq : q = (q.num : ℚ) := Rat.eq_num_of_isInt hqint
@@ -215,7 +215,7 @@ theorem rational_primeToP_principal_three_torsion_free
     rational_mem_primeToP_principal_three_exists_integral p hp hp5 q hq
   have hqmatpow :
       (affineGroupPointsMulEquiv (Fin 2) ℚ q) ^ m = 1 := by
-    simpa using congrArg (affineGroupPointsMulEquiv (Fin 2) ℚ) hpow
+    simpa using! congrArg (affineGroupPointsMulEquiv (Fin 2) ℚ) hpow
   have hzpow : z ^ m = 1 := by
     apply PrincipalLevelTorsion.integralMatrixToRationals_injective
     rw [map_pow, hz, hqmatpow, map_one]

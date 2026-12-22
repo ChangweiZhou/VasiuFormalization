@@ -27,10 +27,10 @@ theorem polynomialSegreChartMap_surjective (i : σ) (j : τ) :
     ⟨polynomialCoordinateAwayConstants (i,j) r,polynomialSegreChartMap_constant i j r⟩
   have hLratio (s : σ) : L (polynomialCoordinateAwayRatio i s) ∈ φ.range := by
     refine ⟨polynomialCoordinateAwayRatio (i,j) (s,j),?_⟩
-    simpa only [polynomialCoordinateAwayRatio_self] using polynomialSegreChartMap_ratio (R := R) i j s j
+    simpa only [polynomialCoordinateAwayRatio_self] using! polynomialSegreChartMap_ratio (R := R) i j s j
   have hKratio (t : τ) : K (polynomialCoordinateAwayRatio j t) ∈ φ.range := by
     refine ⟨polynomialCoordinateAwayRatio (i,j) (i,t),?_⟩
-    simpa only [polynomialCoordinateAwayRatio_self] using polynomialSegreChartMap_ratio (R := R) i j i t
+    simpa only [polynomialCoordinateAwayRatio_self] using! polynomialSegreChartMap_ratio (R := R) i j i t
   have hleft (a : A) : L a ∈ φ.range := by
     obtain ⟨p,rfl⟩ := polynomialCoordinateAway_eval_surjective (R := R) i a
     rw [MvPolynomial.map_eval₂Hom]
@@ -57,7 +57,7 @@ theorem polynomialSegreChartMap_surjective (i : σ) (j : τ) :
   | tmul a b =>
       have hm := φ.range.mul_mem (hleft a) (hright b)
       change ((a ⊗ₜ[R] (1 : B)) * ((1 : A) ⊗ₜ[R] b)) ∈ φ.range at hm
-      simpa only [Algebra.TensorProduct.tmul_mul_tmul,mul_one,one_mul] using hm
+      simpa only [Algebra.TensorProduct.tmul_mul_tmul,mul_one,one_mul] using! hm
 
 end VasiuICM
 #print axioms VasiuICM.polynomialSegreChartMap_surjective

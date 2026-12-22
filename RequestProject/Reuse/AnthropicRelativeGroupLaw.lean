@@ -33,7 +33,7 @@ namespace NeronModelInfra
 
 def schemeHomOverToOverHom {B Y X : Scheme.{u}} {g : Y ⟶ B} {f : X ⟶ B}
     (φ : SchemeHomOver g f) : Over.mk g ⟶ Over.mk f :=
-  Over.homMk φ.1 (by simpa using φ.2)
+  Over.homMk φ.1 (by simpa using! φ.2)
 
 @[simp]
 theorem schemeHomOverToOverHom_left {B Y X : Scheme.{u}} {g : Y ⟶ B} {f : X ⟶ B}
@@ -42,7 +42,7 @@ theorem schemeHomOverToOverHom_left {B Y X : Scheme.{u}} {g : Y ⟶ B} {f : X �
 
 def overHomToSchemeHomOver {B Y X : Scheme.{u}} {g : Y ⟶ B} {f : X ⟶ B}
     (h : Over.mk g ⟶ Over.mk f) : SchemeHomOver g f :=
-  ⟨h.left, by simpa using Over.w h⟩
+  ⟨h.left, by simpa using! Over.w h⟩
 
 @[simp]
 theorem overHomToSchemeHomOver_coe {B Y X : Scheme.{u}} {g : Y ⟶ B} {f : X ⟶ B}

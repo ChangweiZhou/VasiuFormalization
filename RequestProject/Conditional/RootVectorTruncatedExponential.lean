@@ -61,8 +61,8 @@ theorem rootOneParameter_inverse (D : RootVectorNilpotenceData R M) (t : R) :
     rootOneParameter R M D t * rootOneParameter R M D (-t) = 1 ∧
       rootOneParameter R M D (-t) * rootOneParameter R M D t = 1 := by
   constructor
-  · simpa using rootOneParameter_add R M D t (-t)
-  · simpa using rootOneParameter_add R M D (-t) t
+  · simpa using! rootOneParameter_add R M D t (-t)
+  · simpa using! rootOneParameter_add R M D (-t) t
 
 end RootVectorNilpotenceData
 end VasiuICM

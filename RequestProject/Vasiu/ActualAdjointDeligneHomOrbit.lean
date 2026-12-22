@@ -78,7 +78,7 @@ theorem hodgeAdjointHom_injective : Function.Injective hodgeAdjointHom := by
   have hh := congrArg (fun f : AffineGroupHopf.Hom DeligneTorus.affineGroup pgl2Real =>
     pointsBaseChangeEquiv pgl2 ℝ ℝ (Hom.pointsMap f
       (DeligneTorus.complexUnitRealPoint onePlusImaginaryUnit))) he
-  simpa only [hodgeAdjointHom_onePlus_evaluation] using hh
+  simpa only [hodgeAdjointHom_onePlus_evaluation] using! hh
 
 def hodgeToActualAdjointHomOrbit : HodgeDomain → actualAdjointHomOrbit :=
   fun J => ⟨hodgeAdjointHom J, hodgeAdjointHom_mem J⟩

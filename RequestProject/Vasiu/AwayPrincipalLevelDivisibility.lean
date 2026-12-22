@@ -20,11 +20,11 @@ theorem awayFromPIntegralMultiple_of_dvd {p : ℕ} {hp : p.Prime} {n m : ℕ}
       induction k with
       | zero => exact (v.val.adicCompletionIntegers ℚ).toSubring.zero_mem
       | succ k ih =>
-          simpa only [Nat.cast_succ] using
+          simpa only [Nat.cast_succ] using!
             (v.val.adicCompletionIntegers ℚ).toSubring.add_mem ih
               (v.val.adicCompletionIntegers ℚ).toSubring.one_mem
     exact (v.val.adicCompletionIntegers ℚ).toSubring.mul_mem (hc c) (ha v)
-  · simpa only [Nat.cast_mul,mul_assoc] using he
+  · simpa only [Nat.cast_mul,mul_assoc] using! he
 
 theorem generalLinearTwoAwayFromPPrincipalLevel_antitone
     (p : ℕ) (hp : p.Prime) {n m : ℕ} (h : n ∣ m) :

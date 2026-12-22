@@ -30,9 +30,9 @@ theorem normalizedPresentation_reducedOrder_lt
     exact Ideal.mem_map_of_mem q hgm
   have hu : IsUnit (1 - b) := by
     apply isUnit_iff_constantCoeff.mpr
-    simpa only [map_sub, map_one, hb, sub_zero] using (isUnit_one : IsUnit (1 : R))
+    simpa only [map_sub, map_one, hb, sub_zero] using! (isUnit_one : IsUnit (1 : R))
   have hrel : q (C r) = q h := by
-    exact sub_eq_zero.mp (by simpa only [map_sub] using hq)
+    exact sub_eq_zero.mp (by simpa only [map_sub] using! hq)
   have hdq := congrArg q hd
   simp only [map_add, map_mul] at hdq
   have hmul : q (C r) * q (1 - b) = q g := by

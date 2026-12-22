@@ -254,13 +254,13 @@ theorem representedGenericEmbedding_eq_context (p : ℕ) (hp : p.Prime) :
             ((StandardModularZariskiClosure.genericEmbedding p hp).pointsMap g))) = g := by
     apply (GeneralLinearCoordinate.affineGroupPointsMulEquiv
       (Fin 2) ℚ).injective
-    simpa using hmatrix
+    simpa using! hmatrix
   simp only [representedGenericEmbedding, MonoidHom.coe_comp, Function.comp_apply,
     StandardModularZariskiClosure.pointsToSimilitudes,
     StandardModularZariskiClosure.pointsLinearEquiv,
     GeneralLinearCoordinate.affineGroupBaseChangePointsMulEquiv,
     MulEquiv.trans_apply]
-  simpa [StandardModularZariskiClosure.pointsLinearEquiv] using
+  simpa [StandardModularZariskiClosure.pointsLinearEquiv] using!
     congrArg
       (fun q : ModularCurveShimura.rationalGroup.Points ℚ =>
         (StandardModularZariskiClosure.pointsLinearEquiv ℚ ℚ q) x i) hpoint
@@ -311,7 +311,7 @@ theorem standard_coroot_surjective :
       by_cases hn : 0 ≤ n
       · let m : ℕ := n.toNat
         have hnm : (m : ℤ) = n := by
-          simpa [m] using Int.toNat_of_nonneg hn
+          simpa [m] using! Int.toNat_of_nonneg hn
         refine ⟨algebraMap K
             (GeneralLinearCoordinate.Coordinate (Fin 2) K) a *
             (GeneralLinearCoordinate.entry (Fin 2) K 0 0 :
@@ -319,16 +319,16 @@ theorem standard_coroot_surjective :
         have hscalar : StandardGL2RankOne.coroot K
             (algebraMap K (GeneralLinearCoordinate.Coordinate (Fin 2) K) a) =
               LaurentPolynomial.C a := by
-          simpa only [LaurentPolynomial.algebraMap_apply, RingHom.id_apply] using
+          simpa only [LaurentPolynomial.algebraMap_apply, RingHom.id_apply] using!
             AlgHomClass.commutes (StandardGL2RankOne.coroot K) a
         rw [map_mul, hscalar, map_pow, StandardGL2RankOne.coroot_entry,
           if_pos rfl, if_pos rfl, LaurentPolynomial.T_pow]
-        have hmn : (m : ℤ) * 1 = n := by simpa using hnm
+        have hmn : (m : ℤ) * 1 = n := by simpa using! hnm
         rw [hmn]
       · let m : ℕ := (-n).toNat
         have hnm : (m : ℤ) = -n := by
           have hneg : 0 ≤ -n := by omega
-          simpa [m] using Int.toNat_of_nonneg hneg
+          simpa [m] using! Int.toNat_of_nonneg hneg
         refine ⟨algebraMap K
             (GeneralLinearCoordinate.Coordinate (Fin 2) K) a *
             (GeneralLinearCoordinate.entry (Fin 2) K 1 1 :
@@ -336,7 +336,7 @@ theorem standard_coroot_surjective :
         have hscalar : StandardGL2RankOne.coroot K
             (algebraMap K (GeneralLinearCoordinate.Coordinate (Fin 2) K) a) =
               LaurentPolynomial.C a := by
-          simpa only [LaurentPolynomial.algebraMap_apply, RingHom.id_apply] using
+          simpa only [LaurentPolynomial.algebraMap_apply, RingHom.id_apply] using!
             AlgHomClass.commutes (StandardGL2RankOne.coroot K) a
         rw [map_mul, hscalar, map_pow, StandardGL2RankOne.coroot_entry,
           if_pos rfl, if_neg (by decide), LaurentPolynomial.T_pow]
@@ -354,7 +354,7 @@ theorem closureFibreUpperRootInSpecialLinear_surjective :
     (closureFibreSpecialLinear_inclusion_comp_upperRoot p hp K)
   calc
     _ = closureFibreUpperRoot p hp K a := by
-      simpa [AffineGroupHopf.Hom.comp, BialgHom.comp, Function.comp_apply] using hcomp
+      simpa [AffineGroupHopf.Hom.comp, BialgHom.comp, Function.comp_apply] using! hcomp
     _ = GL2SplitReductive.upperRoot c := by
       change GL2SplitReductive.upperRoot
         ((closureFibreEquiv p hp K) a) = GL2SplitReductive.upperRoot c
@@ -373,7 +373,7 @@ theorem closureFibreLowerRootInSpecialLinear_surjective :
     (closureFibreSpecialLinear_inclusion_comp_lowerRoot p hp K)
   calc
     _ = closureFibreLowerRoot p hp K a := by
-      simpa [AffineGroupHopf.Hom.comp, BialgHom.comp, Function.comp_apply] using hcomp
+      simpa [AffineGroupHopf.Hom.comp, BialgHom.comp, Function.comp_apply] using! hcomp
     _ = GL2SplitReductive.lowerRoot c := by
       change GL2SplitReductive.lowerRoot
         ((closureFibreEquiv p hp K) a) = GL2SplitReductive.lowerRoot c
@@ -393,7 +393,7 @@ theorem closureFibreCorootInSpecialLinear_surjective :
     (closureFibreSpecialLinear_inclusion_comp_coroot p hp K)
   calc
     _ = closureFibreCoroot p hp K a := by
-      simpa [AffineGroupHopf.Hom.comp, BialgHom.comp, Function.comp_apply] using hcomp
+      simpa [AffineGroupHopf.Hom.comp, BialgHom.comp, Function.comp_apply] using! hcomp
     _ = StandardGL2RankOne.coroot K c := by
       change StandardGL2RankOne.coroot K
         ((closureFibreEquiv p hp K) a) = StandardGL2RankOne.coroot K c
@@ -455,7 +455,7 @@ theorem generated :
       hstd ▸ ha'
     exact (Ideal.mem_bot).mp this
   rw [Ideal.mem_bot]
-  exact e.injective (by simpa using ha0)
+  exact e.injective (by simpa using! ha0)
 
 /-! This is a concrete certificate for the actual represented object.  The
 remaining production step is to prove the independent SGA 3 reductivity
@@ -563,7 +563,7 @@ noncomputable def exactRankOneCriterion :
       closureFibreSpecialLinearMatrix p hp K g 0 1 *
         ((ha'.unit⁻¹ : Aˣ) : A),
       ha'.unit, ?_⟩
-    simpa [additivePoint, multiplicativePoint] using
+    simpa [additivePoint, multiplicativePoint] using!
       (closureFibreSpecialLinear_bigCell_factorization p hp K g ha')
 
 /-- The complete split type-`A1` root datum on every exact modular closure

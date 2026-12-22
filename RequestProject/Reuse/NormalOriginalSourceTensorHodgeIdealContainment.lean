@@ -33,6 +33,6 @@ theorem normalOriginalSourceTensorHodge_ideal_smul_le :
   rw [normalOriginalSourceTensorHodgeEquiv_symm_coe A B f I J l t P Q e hQ hIJ hf z] at hz
   change (normalOriginalSourceBaseChange A B f l t P e).symm
     (a • (normalOriginalSourceBaseChange A B f l t P e v)) ∈ LinearMap.range (ringHomTensorMap A B f Q P Q.subtype) at hz
-  simpa only [map_smul, LinearEquiv.symm_apply_apply] using hz
+  simpa only [map_smul, LinearEquiv.symm_apply_apply] using! hz
 
 end VasiuICM

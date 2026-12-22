@@ -70,13 +70,13 @@ theorem originalCyclicKernel_finiteWeighted_square :
   let sk := originalReductionKernelMap R hik hthree F Ck
   have hout := originalCyclicOutgoingMap_spec R D d N hd hj F hk
   have hbase : sj ≫ t = t := by
-    simpa only [originalReductionKernelRingMap_spec] using
+    simpa only [originalReductionKernelRingMap_spec] using!
       originalCyclicKernelWeighted_classifier_fixed R hij hthree D C d N hd hj B hA hAB hB
   have hfirst : sj ≫ U.val = (G.matrixFirstSection t U V B).val := by
-    simpa only [originalReductionKernelRingMap_spec] using
+    simpa only [originalReductionKernelRingMap_spec] using!
       originalCyclicKernelWeighted_projectedFirst R hij hthree D C d N hd hj B hA hAB hB
   have hsecond : sj ≫ V.val = (G.matrixSecondSection t U V B).val := by
-    simpa only [originalReductionKernelRingMap_spec] using
+    simpa only [originalReductionKernelRingMap_spec] using!
       originalCyclicKernelWeighted_projectedSecond R hij hthree D C d N hd hj B hA hAB hB
   have hbasis : G.IsDrinfeldBasisOver k.val t U V := by
     rw [hk]

@@ -13,7 +13,7 @@ variable {R : Type u} [CommRing R] {X Y : Scheme.{u}}
 def familySourceIsoBaseChange {T : Scheme.{u}} (g : T ⟶ Spec (.of R)) :
     pullback p g ≅ pullback q g :=
   asIso (pullback.map p g q g e.hom (𝟙 _) (𝟙 _)
-    (by simpa using he.symm) (by simp))
+    (by simpa using! he.symm) (by simp))
 
 @[reassoc] theorem familySourceIsoBaseChange_hom_fst
     {T : Scheme.{u}} (g : T ⟶ Spec (.of R)) :

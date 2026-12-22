@@ -29,7 +29,7 @@ theorem nativePuncturedAffineChart_negation_mapsTo :
       rw [affineNegationRingHom_X]
       exact hq
     exact h
-  · simpa only [Scheme.Hom.comp_apply] using
+  · simpa only [Scheme.Hom.comp_apply] using!
       congrArg (fun f : Spec (CommRingCat.of (AffineCoordinateRing W)) ⟶ projectiveScheme W => f q)
         (projectiveNegation_affine W).symm
 

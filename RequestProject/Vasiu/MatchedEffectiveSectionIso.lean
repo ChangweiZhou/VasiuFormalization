@@ -42,7 +42,7 @@ theorem exists_iso_of_matched_effective_frames
       rw [← htW]
       intro a b hab
       apply htinj W
-      simpa only [Scheme.Modules.unitHomOfTopSection_app] using hab
+      simpa only [Scheme.Modules.unitHomOfTopSection_app] using! hab
     have hfg : (f i).app W hi
         (X.presheaf.map (homOfLE hi).op (r i) • M.presheaf.map (homOfLE hi).op (p i)) =
         (f j).app W hj

@@ -41,7 +41,7 @@ theorem diagonalTwo_integral_scalar_unit {K : Type*} [Field K]
       _ = s := by rw [← hc,← hc']
       _ = 1*s := (one_mul s).symm
   refine ⟨⟨c,c',?_,hcc'⟩,hc⟩
-  simpa only [mul_comm] using hcc'
+  simpa only [mul_comm] using! hcc'
 
 end VasiuICM
 #print axioms VasiuICM.diagonalTwo_integral_scalar_unit

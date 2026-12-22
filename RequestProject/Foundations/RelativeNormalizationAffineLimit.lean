@@ -41,7 +41,7 @@ variable {ι : Type} [Preorder ι] [Nonempty ι] [IsDirectedOrder ι]
 /-- The actual generic fibres of the actual finite stages. -/
 noncomputable def genericDiagram : ιᵒᵖ ⥤ Scheme.{0} where
   obj i := ICMGeometry.genericFibre (t.app i)
-  map {i j} f := ICMGeometry.genericFibreMap (D.map f) (by simpa using t.naturality f)
+  map {i j} f := ICMGeometry.genericFibreMap (D.map f) (by simpa using! t.naturality f)
   map_id i := by
     apply ICMGeometry.genericFibre_hom_ext <;> simp
   map_comp f g := by
@@ -51,7 +51,7 @@ noncomputable def genericDiagram : ιᵒᵖ ⥤ Scheme.{0} where
 noncomputable def genericDiagramToModel : genericDiagram D t ⟶ D where
   app i := ICMGeometry.genericFibreProj (t.app i)
   naturality i j f :=
-    ICMGeometry.genericFibreMap_proj (D.map f) (by simpa using t.naturality f)
+    ICMGeometry.genericFibreMap_proj (D.map f) (by simpa using! t.naturality f)
 
 variable (c : Cone D) (q : c.pt ⟶ ICMGeometry.baseScheme O)
   (hq : ∀ i, c.π.app i ≫ t.app i = q)
@@ -135,7 +135,7 @@ theorem genericFibreProj_isNormalization_id_of_affine_isLimit
     letI : Flat (D.map f) := hflat f
     letI : Surjective (D.map f) := hsurj f
     have hpb := GenericFibreNormalization.isPullback_genericFibreMap (D.map f)
-      (show D.map f ≫ t.app j = t.app i by simpa using t.naturality f)
+      (show D.map f ≫ t.app j = t.app i by simpa using! t.naturality f)
     haveI : Flat ((genericDiagram D t).map f) :=
       MorphismProperty.of_isPullback hpb.flip inferInstance
     haveI : Surjective ((genericDiagram D t).map f) :=

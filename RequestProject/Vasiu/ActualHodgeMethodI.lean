@@ -375,7 +375,7 @@ theorem dMessing_baseChange_of_h1ProjectiveRepresentation
     hAV H.universalVectorExtensionExists h'
       (Va3.Dieudonne.Messing.isUniversal_of_extVecRepresentationLocallyFree'
         H' hrep hAV')
-  simpa only [VasiuICM.ModuleVectorGroup.specAlg] using
+  simpa only [VasiuICM.ModuleVectorGroup.specAlg] using!
     H.dMessing_baseChange_of_universalComparison phi h' hE
 
 /-- **Production `D_Messing` base change from the relative-`H¹` universal-class
@@ -450,7 +450,7 @@ theorem dMessing_baseChange_of_h1ProjectiveClass
     H' Θ' hAV' _hclass
   have hE := D₁.universalVectorExtensionBaseChange_of_h1ProjectiveModule_for
     hAV H.universalVectorExtensionExists h' hbc
-  simpa only [VasiuICM.ModuleVectorGroup.specAlg] using
+  simpa only [VasiuICM.ModuleVectorGroup.specAlg] using!
     H.dMessing_baseChange_of_universalComparison phi h' hE
 
 /-- **Production `D_Messing` base change from the projective universal
@@ -781,7 +781,7 @@ theorem dMessing_baseChange_to_field_of_projectiveKernelClass
   let hΓ' :=
     VasiuICM.AbelianSchemeCore.isIso_appTop_over_integrallyClosedDomain
       (H.abelianScheme.baseChange (Spec.map phi))
-  simpa only [VasiuICM.ModuleVectorGroup.specAlg, hΓ'] using
+  simpa only [VasiuICM.ModuleVectorGroup.specAlg, hΓ'] using!
     H.dMessing_baseChange_of_projectiveKernelClass phi pushouts N kerIso H' Θ' _hclass
 
 /-- **Field-valued production `D_Messing` base change from source pushouts and
@@ -841,7 +841,7 @@ theorem dMessing_baseChange_to_field_of_localKernelClass
   let hΓ' :=
     VasiuICM.AbelianSchemeCore.isIso_appTop_over_integrallyClosedDomain
       (H.abelianScheme.baseChange (Spec.map phi))
-  simpa only [VasiuICM.ModuleVectorGroup.specAlg, hΓ'] using
+  simpa only [VasiuICM.ModuleVectorGroup.specAlg, hΓ'] using!
     H.dMessing_baseChange_of_localKernelClass phi pushouts H' Θ' _hclass
 
 /-- The total space of the production Messing extension is flat and locally

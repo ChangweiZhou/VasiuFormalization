@@ -29,11 +29,11 @@ theorem exists_basis_extension_of_leading_one
       change i a.1 + a.2 • s = i c.1 + c.2 • s at h
       have hr : a.2 = c.2 := by
         have hh := congrArg ℓ h
-        simpa [hzero,hs] using hh
+        simpa [hzero,hs] using! hh
       apply Prod.ext
       · apply hi
         have hh : i a.1 + c.2 • s = i c.1 + c.2 • s := by
-          simpa only [hr] using h
+          simpa only [hr] using! h
         exact add_right_cancel hh
       · exact hr
     · intro z

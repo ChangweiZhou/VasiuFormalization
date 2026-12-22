@@ -37,12 +37,12 @@ variable {K : Type u} [CommRing K]
 
 theorem bothInfinitySecondAffine_mappedInvT (f : BothInfinitySecondAffineRing W →+* K) :
     f (bothInfinitySecondAffineInput W 3)*f (bothInfinitySecondAffineInvT W) = 1 := by
-  simpa only [RingHom.map_mul,RingHom.map_one] using
+  simpa only [RingHom.map_mul,RingHom.map_one] using!
     congrArg f (bothInfinitySecondAffineInvT_spec W)
 
 theorem bothInfinitySecondAffine_mappedYInv (f : BothInfinitySecondAffineRing W →+* K) :
     f (bothInfinitySecondAffineCoordinates W 1)*f (bothInfinitySecondAffineYInv W) = 1 := by
-  simpa only [RingHom.map_mul,RingHom.map_one] using
+  simpa only [RingHom.map_mul,RingHom.map_one] using!
     congrArg f (bothInfinitySecondAffineYInv_spec W)
 
 /-- The normalized output is literally the original triple divided by its Y unit. -/
@@ -86,7 +86,7 @@ theorem bothInfinitySecondAffine_mixed_cross (f : BothInfinitySecondAffineRing W
           (W.map (f.comp (bothInfinitySecondAffineBase W))).a₃*
             f (bothInfinitySecondAffineCoordinates W 2),
         f (bothInfinitySecondAffineCoordinates W 2)] k := by
-    simpa only [WeierstrassCurve.map_a₁,WeierstrassCurve.map_a₃] using congrFun hp k
+    simpa only [WeierstrassCurve.map_a₁,WeierstrassCurve.map_a₃] using! congrFun hp k
   rw [hp' i,hp' j,hq i,hq j]
   exact hc
 
@@ -139,7 +139,7 @@ theorem bothInfinitySecondAffine_affine_cross
     rfl
   have hp' (k : Fin 3) : f (bothInfinitySecondAffineCoordinates W k) =
       ![r,-1-V.a₁*r-V.a₃*z,z] k := by
-    simpa only [V,WeierstrassCurve.map_a₁,WeierstrassCurve.map_a₃] using congrFun hp k
+    simpa only [V,WeierstrassCurve.map_a₁,WeierstrassCurve.map_a₃] using! congrFun hp k
   rw [hp' i,hp' j,hq i,hq j]
   exact hc
 

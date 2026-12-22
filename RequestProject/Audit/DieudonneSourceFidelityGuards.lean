@@ -72,8 +72,8 @@ its source: the trivial group scheme is terminal in `Over S`. -/
 theorem trivial_hom_ext {X : Over S}
     (f g : X ⟶ (CommGroupSchemeOver.trivial S).overObj) : f = g := by
   apply Over.OverMorphism.ext
-  have hf : f.left = X.hom := by simpa using Over.w f
-  have hg : g.left = X.hom := by simpa using Over.w g
+  have hf : f.left = X.hom := by simpa using! Over.w f
+  have hg : g.left = X.hom := by simpa using! Over.w g
   rw [hf, hg]
 
 /-- **Hostile anti-vacuity test (a).**  Instantiating the M-CRYS 4 machinery

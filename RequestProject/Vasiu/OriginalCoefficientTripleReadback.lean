@@ -50,7 +50,7 @@ theorem originalTripleToCoefficientStage_comparison :
       finiteCoefficientBaseChangeProjection p3 j ≫
         relativeFiberProductBaseChangeLeft p2 p0 βj ≫ (relativeProductBaseChangeIso p0 βj).hom
     rw [originalPairToCoefficientStage_comparison]
-    simpa only [Category.assoc] using
+    simpa only [Category.assoc] using!
       congrArg (fun z => z ≫ (relativeProductBaseChangeIso p0 βj).hom) hL
   · simp only [operationTripleMap,pullback.map,pullback.lift_snd,
       Category.assoc,originalTripleBaseChangeComparison_hom_snd_assoc,

@@ -374,7 +374,7 @@ noncomputable def terminalAdjacentData
       · have hq : q = last := by
           apply Fin.ext
           simp [last, prev] at hn ⊢
-          simpa [hpred] using hn
+          simpa [hpred] using! hn
         subst q
         simp [last, prev, hpred]
       · have hne : D.basisIndex U.string q ≠ D.basisIndex U.string last := by

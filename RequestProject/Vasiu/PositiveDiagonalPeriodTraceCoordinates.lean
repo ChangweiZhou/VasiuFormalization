@@ -25,7 +25,7 @@ theorem positiveDiagonalPeriodDerivativeTrace_identity
     intro k hk
     have h := ((periodPair J).analyticOnNhd_weierstrassP _
       (positiveDiagonalPeriod_shift_not_mem J d hd z hz k)).differentiableAt.hasDerivAt
-    simpa only [PeriodPair.deriv_weierstrassP, mul_one] using
+    simpa only [PeriodPair.deriv_weierstrassP, mul_one] using!
       h.comp z ((hasDerivAt_id z).add_const ((k.val:ℂ)/(d:ℂ)))
   have hl : HasDerivAt (positiveDiagonalPeriodTrace J d)
       (positiveDiagonalPeriodDerivativeTrace J d z) z := by

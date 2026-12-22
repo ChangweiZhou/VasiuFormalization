@@ -36,9 +36,9 @@ theorem geometricBasis_exists_residual_matrix (hn : 2 ≤ n) :
     hn Q' ht'.2
   let M : Matrix (Fin 2) (Fin 2) (ZMod n) := !![z.1,w.1;z.2,w.2]
   have h0 : F (Multiplicative.ofAdd (M 0 0,M 1 0)) = H (Multiplicative.ofAdd (1,0)) := by
-    simpa [F,H,M,drinfeldIndexHom,hv] using hz
+    simpa [F,H,M,drinfeldIndexHom,hv] using! hz
   have h1 : F (Multiplicative.ofAdd (M 0 1,M 1 1)) = H (Multiplicative.ofAdd (0,1)) := by
-    simpa [F,H,M,drinfeldIndexHom,hv] using hw
+    simpa [F,H,M,drinfeldIndexHom,hv] using! hw
   have hu : IsUnit M := ResidualMatrixIndex.isUnit_matrix_of_indexHom_columns F H
     (G.geometricBasis_indexHom_injective P' Q' hb' ht'.1 ht'.2) M h0 h1
   refine ⟨hu.unit, ?_, ?_⟩
@@ -46,12 +46,12 @@ theorem geometricBasis_exists_residual_matrix (hn : 2 ≤ n) :
     change schemeHomOverToOverHom _ = schemeHomOverToOverHom _
     rw [← G.drinfeldIndexHom_apply (𝟙 _) P Q ht.1 ht.2
       (hu.unit.val 0 0,hu.unit.val 1 0)]
-    simpa [hu.unit_spec,M] using hz
+    simpa [hu.unit_spec,M] using! hz
   · apply (schemeHomOverEquivOverHom (𝟙 _) G.hom).injective
     change schemeHomOverToOverHom _ = schemeHomOverToOverHom _
     rw [← G.drinfeldIndexHom_apply (𝟙 _) P Q ht.1 ht.2
       (hu.unit.val 0 1,hu.unit.val 1 1)]
-    simpa [hu.unit_spec,M] using hw
+    simpa [hu.unit_spec,M] using! hw
 
 end VasiuICM.CommGroupSchemeOver
 #print axioms VasiuICM.CommGroupSchemeOver.geometricBasis_exists_residual_matrix

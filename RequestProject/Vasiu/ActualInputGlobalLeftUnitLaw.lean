@@ -19,7 +19,7 @@ theorem inputGlobalLeftUnit :
         𝟙 (inputCarrier R i O A I) := by
   apply (inputGlue R i O A I).openCover.hom_ext
   intro a
-  simpa only [Category.comp_id, Category.assoc] using
+  simpa only [Category.comp_id, Category.assoc] using!
     (inputPatchAbelian R i O A I a).originalToStage_leftUnit_word
       (p := inputStructure R i O A I)
       (b := (chosenOriginalSaturatedPrincipalCover R i O).controlledStagePatchMap (inputStage R i O A I) a)

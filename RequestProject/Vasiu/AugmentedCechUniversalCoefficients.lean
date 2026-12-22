@@ -67,7 +67,7 @@ theorem coefficientH0Exact_of_flat_cokernel
     | tmul a b => rfl
     | add a b ha hb => simp [ha,hb]
   have har (r : R) : α r = r • c := by
-    simpa only [smul_eq_mul,mul_one,hαone] using α.map_smul r (1 : R)
+    simpa only [smul_eq_mul,mul_one,hαone] using! α.map_smul r (1 : R)
   have ha (z : R ⊗[R] N) :
       α.rTensor N z = coefficientAugmentation (R := R) c N (TensorProduct.lid R N z) := by
     induction z using TensorProduct.induction_on with
@@ -81,7 +81,7 @@ theorem coefficientH0Exact_of_flat_cokernel
   · intro x y hxy
     apply (TensorProduct.lid R N).symm.injective
     apply hαN
-    simpa only [ha,LinearEquiv.apply_symm_apply] using hxy
+    simpa only [ha,LinearEquiv.apply_symm_apply] using! hxy
   · intro z
     constructor
     · intro hz
@@ -93,7 +93,7 @@ theorem coefficientH0Exact_of_flat_cokernel
           ((TensorProduct.lid R N).symm n)) = 0 :=
         (hrow _).mpr ⟨_,rfl⟩
       have hz := congrArg (P.subtype.rTensor N) hw
-      simpa only [hδ,ha,LinearEquiv.apply_symm_apply,map_zero] using hz
+      simpa only [hδ,ha,LinearEquiv.apply_symm_apply,map_zero] using! hz
 
 /-- The original coefficient assertion at R itself suffices for the previous
 criterion; tensor-unit readback supplies the literal scalar augmentation. -/

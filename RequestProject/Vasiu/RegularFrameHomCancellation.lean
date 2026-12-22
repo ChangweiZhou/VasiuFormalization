@@ -21,12 +21,12 @@ theorem linearMap_eq_of_regular_frame_value
     apply eN.symm.injective
     apply (isRegular_iff_mem_nonZeroDivisors.mpr ht).left
     have hh := congrArg eN.symm h
-    simpa only [map_smul,smul_eq_mul] using hh
+    simpa only [map_smul,smul_eq_mul] using! hh
   apply LinearMap.ext
   intro x
   obtain ⟨r,rfl⟩ := eM.surjective x
   have he : eM r = r • eM 1 := by
-    simpa only [smul_eq_mul,mul_one] using eM.map_smul r (1 : R)
+    simpa only [smul_eq_mul,mul_one] using! eM.map_smul r (1 : R)
   rw [he,map_smul,map_smul,hgen]
 
 open Scheme.Modules
@@ -45,7 +45,7 @@ theorem moduleHom_app_eq_of_regular_frame_value
     (by
       change Hom.app φ U (t • ((1 : Γ(X,U)) • η)) =
         Hom.app ψ U (t • ((1 : Γ(X,U)) • η))
-      simpa only [one_smul] using h)
+      simpa only [one_smul] using! h)
   ext x
   exact LinearMap.congr_fun hlin x
 
@@ -64,7 +64,7 @@ theorem moduleHom_app_eq_of_effective_unit_comp
   have hh := congrArg (fun k : (SheafOfModules.unit X.ringCatSheaf : X.Modules) ⟶ N => Hom.app k U (1 : Γ(X,U))) he
   change Hom.app φ U (Hom.app uM U (1 : Γ(X,U))) =
     Hom.app ψ U (Hom.app uM U (1 : Γ(X,U))) at hh
-  simpa only [hu] using hh
+  simpa only [hu] using! hh
 
 end VasiuICM
 #print axioms VasiuICM.moduleHom_app_eq_of_effective_unit_comp

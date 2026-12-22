@@ -50,7 +50,7 @@ theorem pullback_coordinate_of_stalk_alignment
   let φ := CommRingCat.ofHom (genericParameterChartHom K (X.presheaf.stalk x) t)
   have hgx : g x = genericParameterMap K (X.presheaf.stalk x) t
       (IsLocalRing.closedPoint (X.presheaf.stalk x)) := by
-    simpa only [Scheme.Hom.comp_apply, Scheme.fromSpecStalk_closedPoint] using
+    simpa only [Scheme.Hom.comp_apply, Scheme.fromSpecStalk_closedPoint] using!
       congrArg (fun f : Spec (X.presheaf.stalk x) ⟶ P1Proj K =>
         f (IsLocalRing.closedPoint (X.presheaf.stalk x))) halign
   have hx : g x ∈ U := by

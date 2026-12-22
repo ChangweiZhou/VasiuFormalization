@@ -83,7 +83,7 @@ theorem reflexFixedIntegralModel_surjective (p : ℕ) (hp : p.Prime) (hp5 : 5 �
       have hd' : p ∣ 3 := by exact_mod_cast hd
       have hle := Nat.le_of_dvd (by decide : 0 < 3) hd'
       omega
-    simpa using IsLocalization.map_units (IntLocalizedAt p hp)
+    simpa using! IsLocalization.map_units (IntLocalizedAt p hp)
       (⟨3, hm⟩ : intPrimeCompl p hp)
   haveI : Surjective (coverStructure (IntLocalizedAt p hp)) :=
     StandardModularIntegralLevelThreeModel.surjective_structureMorphism _ h3

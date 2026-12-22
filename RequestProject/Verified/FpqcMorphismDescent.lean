@@ -108,11 +108,11 @@ theorem descendsMorphismsAlong_specMap (R S A : Type u) [CommRing R] [CommRing S
       ψ ≫ CommRingCat.ofHom (R := S) (S := S ⊗[R] S)
         (RingHomClass.toRingHom
           (Algebra.TensorProduct.includeRight (R := R) (A := S) (B := S))) :=
-    Spec.map_injective (by simpa only [Spec.map_comp] using h1)
+    Spec.map_injective (by simpa only [Spec.map_comp] using! h1)
   have hcocycle : ∀ a : A, (ψ.hom a) ⊗ₜ[R] (1 : S) = 1 ⊗ₜ[R] (ψ.hom a) := by
     intro a
     have := congrArg (fun (u : CommRingCat.of A ⟶ CommRingCat.of (S ⊗[R] S)) => u.hom a) h2
-    simpa using this
+    simpa using! this
   obtain ⟨β, hβ, hβuniq⟩ :=
     VasiuICM.FaithfullyFlatAmitsur.existsUnique_ringHom_lift (R := R) (S := S) ψ.hom hcocycle
   refine ⟨Spec.map (CommRingCat.ofHom β), ?_, ?_⟩
@@ -121,14 +121,14 @@ theorem descendsMorphismsAlong_specMap (R S A : Type u) [CommRing R] [CommRing S
     rw [← Spec.map_comp]
     congr 1
     apply CommRingCat.hom_ext
-    simpa using hβ
+    simpa using! hβ
   · intro f' hf'
     obtain ⟨χ, rfl⟩ : ∃ χ : CommRingCat.of A ⟶ CommRingCat.of R, Spec.map χ = f' := by
       obtain ⟨φ, hφ⟩ := Scheme.Spec.map_surjective (X := Opposite.op (CommRingCat.of R))
         (Y := Opposite.op (CommRingCat.of A)) f'
       exact ⟨φ.unop, hφ⟩
     have hχ : χ ≫ CommRingCat.ofHom (algebraMap R S) = ψ :=
-      Spec.map_injective (by simpa only [Spec.map_comp] using hf')
+      Spec.map_injective (by simpa only [Spec.map_comp] using! hf')
     congr 1
     apply CommRingCat.hom_ext
     refine hβuniq χ.hom ?_

@@ -49,7 +49,7 @@ theorem intrinsicThreeBasis_integral_factorization
     dsimp only
     rw [← hx i, ← hx j, hij]
   · apply threeDivision_factorization_integral_descent (K := K) W xs
-    simpa only [hx] using hfac
+    simpa only [hx] using! hfac
 
 end VasiuICM.WeierstrassCubic
 #print axioms VasiuICM.WeierstrassCubic.intrinsicThreeBasis_integral_factorization

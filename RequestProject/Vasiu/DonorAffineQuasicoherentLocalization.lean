@@ -42,7 +42,7 @@ theorem localizesOn_of_isQuasicoherent {U : X.Opens} (hU : IsAffineOpen U) :
   · intro y hy
     have hz : resL F (X.basicOpen_le f) y = 0 := by
       have hh := congrArg (resL F hf.le) hy
-      simpa only [resL_resL, map_zero] using hh
+      simpa only [resL_resL, map_zero] using! hh
     exact affine_exists_pow_smul_eq_zero F hV f y hz
 
 end ArithCoh.ProjectiveFiniteness

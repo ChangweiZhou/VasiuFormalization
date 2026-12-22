@@ -49,7 +49,7 @@ theorem complexComponent_eq_pairing (f : CoordinateRing →+* ℂ) :
 theorem complexComponent_pow_three (f : CoordinateRing →+* ℂ) :
     complexComponent f ^ 3 = 1 := by
   have h := congrArg f zeta_pow_three
-  simpa only [map_pow, map_one] using h
+  simpa only [map_pow, map_one] using! h
 
 theorem complexComponent_ne_one (f : CoordinateRing →+* ℂ) :
     complexComponent f ≠ 1 := by
@@ -64,7 +64,7 @@ theorem complexComponent_ne_one (f : CoordinateRing →+* ℂ) :
 theorem complexComponent_cyclotomic (f : CoordinateRing →+* ℂ) :
     complexComponent f ^ 2 + complexComponent f + 1 = 0 := by
   have h := congrArg f zeta_cyclotomic
-  simpa only [map_add, map_pow, map_one, map_zero] using h
+  simpa only [map_add, map_pow, map_one, map_zero] using! h
 
 theorem complexComponent_im_ne_zero (f : CoordinateRing →+* ℂ) :
     (complexComponent f).im ≠ 0 := by

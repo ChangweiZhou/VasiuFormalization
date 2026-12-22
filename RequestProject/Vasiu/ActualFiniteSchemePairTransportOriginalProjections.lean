@@ -65,7 +65,7 @@ theorem schemeTransportedLeftOriginalMap_original (a b : P) :
       (Spec.map (CommRingCat.ofHom (W.pair a b).common.firstProductMap)))
     (actualPairOverLeftOriginalMap_fst (hleft a b) (M a) (M b) (W.pair a b).common)
   have hy := (W.pair a b).common.firstOriginalProductMap_fst (hleft a b)
-  simpa only [Category.assoc, actualPairSchemeLeftHom] using hx.trans hy
+  simpa only [Category.assoc, actualPairSchemeLeftHom] using! hx.trans hy
 
 /-- The transported original source still projects to the original patch map,
 not to a separately chosen comparison map. -/
@@ -101,7 +101,7 @@ theorem schemeTransportedRightOriginalMap_original (a b : P) :
       (Spec.map (CommRingCat.ofHom (W.pair a b).common.secondProductMap)))
     (actualPairOverRightOriginalMap_fst (hright a b) (M a) (M b) (W.pair a b).common)
   have hy := (W.pair a b).common.secondOriginalProductMap_fst (hright a b)
-  simpa only [Category.assoc, actualPairSchemeRightHom] using hx.trans hy
+  simpa only [Category.assoc, actualPairSchemeRightHom] using! hx.trans hy
 
 
 end ActualFinitePairWitnesses

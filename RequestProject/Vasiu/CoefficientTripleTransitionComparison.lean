@@ -49,7 +49,7 @@ theorem coefficientTripleTransition_comparison :
       finiteCoefficientBaseChangeTransition p3 h ≫
         relativeFiberProductBaseChangeLeft p2 p βj ≫ (relativeProductBaseChangeIso p βj).hom
     rw [coefficientPairTransition_comparison]
-    simpa only [Category.assoc] using congrArg
+    simpa only [Category.assoc] using! congrArg
       (fun z => z ≫ (relativeProductBaseChangeIso p βj).hom) hL
   · simp only [operationTripleMap,pullback.map,pullback.lift_snd,Category.assoc,
       relativeTripleBaseChangeIso_hom_snd_assoc,relativeTripleBaseChangeIso_hom_snd]

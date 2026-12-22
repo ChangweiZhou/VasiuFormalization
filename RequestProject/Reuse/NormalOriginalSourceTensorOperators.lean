@@ -125,7 +125,7 @@ theorem normalOriginalSourceTensorFrobenius_tmul (b : B) (v : P) :
   letI := ringHomTensorTargetModule A B f P
   have ht : ringHomTensorTmul A B f P b v =
       b • ringHomTensorTmul A B f P 1 v := by
-    simpa only [mul_one] using (ringHomTensorTarget_smul A B f P b 1 v).symm
+    simpa only [mul_one] using! (ringHomTensorTarget_smul A B f P b 1 v).symm
   rw [ht, LinearMap.map_smulₛₗ]
   rw [normalOriginalSourceTensorFrobenius_tmul_one (A := A) (B := B) (f := f) (I := I) (J := J) (l := l) (t := t) (P := P) (Q := Q) (e := e) (hQ := hQ) (hIJ := hIJ) (hf := hf) (τ := τ) (δB := δB) (θB := θB) (U := U) (σ := σ) (δA := δA) (θA := θA) (iMap := iMap) (hi := hi) (hσ := hσ) (hδ := hδ) (hθ := hθ) (D := D) (F := F) (heD := heD) (heF := heF)]
 

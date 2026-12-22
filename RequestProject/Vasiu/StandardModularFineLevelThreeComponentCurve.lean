@@ -53,7 +53,7 @@ theorem q_b : q b=algebraMap ℂ F lam*q c := by
   have heq := congrArg (algebraMap ℂ F) he
   simp only [map_mul,map_sub,map_one] at heq
   have hu : IsUnit (1-algebraMap ℂ F root) := by
-    simpa only [map_sub,map_one] using
+    simpa only [map_sub,map_one] using!
       (isUnit_iff_ne_zero.mpr one_sub_root_ne_zero).map (algebraMap ℂ F)
   apply hu.mul_left_cancel
   calc

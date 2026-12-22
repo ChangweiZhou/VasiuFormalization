@@ -16,7 +16,7 @@ private theorem cartesianRestriction_of_full
     (ha : a ≫ c = u) (hb : b ≫ d = v) (hn : h ≫ b = a ≫ e) :
     IsPullback h a b e := by
   apply IsPullback.of_bot (v₂₁ := c) (v₂₂ := d) _ hn HP
-  simpa only [ha, hb] using HF
+  simpa only [ha, hb] using! HF
 
 namespace StandardModularUniversalProjectiveCurve
 variable (R : Type) [CommRing R]

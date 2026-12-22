@@ -87,11 +87,11 @@ theorem IsDrinfeldBasisOver.lower_schemeTest [SmoothOfRelativeDimension 1 G.hom]
         (G.drinfeldIndexHom_lower_left t hmn P Q hP hQ z).symm
       _ = _ := G.drinfeldIndexHom_left t P Q hP hQ _
   have hsections (i : Fin (m * m)) : a i = A (σ i) := by
-    simpa only [Equiv.apply_symm_apply] using hcoords (DrinfeldIndex.pairEquiv.symm i)
+    simpa only [Equiv.apply_symm_apply] using! hcoords (DrinfeldIndex.pairEquiv.symm i)
   have hgraphs (i : Fin (m * m)) :
       graphOver G.hom (a i) (ha i) = graphOver G.hom (A (σ i)) (hA (σ i)) := by
     apply pullback.hom_ext
-    · simpa only [graphOver_fst] using hsections i
+    · simpa only [graphOver_fst] using! hsections i
     · simp only [graphOver_snd]
   have hdisj : Pairwise fun i j => Disjoint
       (Set.range (graphOver G.hom (a i) (ha i)))
@@ -124,11 +124,11 @@ theorem IsDrinfeldBasisOver.lower_schemeTest [SmoothOfRelativeDimension 1 G.hom]
     have hv1 : (m : ZMod n) * v.1 = 0 := by
       have hh := congrArg Prod.fst hv
       change m • v.1 = 0 at hh
-      simpa only [nsmul_eq_mul] using hh
+      simpa only [nsmul_eq_mul] using! hh
     have hv2 : (m : ZMod n) * v.2 = 0 := by
       have hh := congrArg Prod.snd hv
       change m • v.2 = 0 at hh
-      simpa only [nsmul_eq_mul] using hh
+      simpa only [nsmul_eq_mul] using! hh
     obtain ⟨z1, hz1, _⟩ := (DrinfeldIndex.mul_eq_zero_iff_exists_lower hmn v.1).mp hv1
     obtain ⟨z2, hz2, _⟩ := (DrinfeldIndex.mul_eq_zero_iff_exists_lower hmn v.2).mp hv2
     have hσz : σ (DrinfeldIndex.pairEquiv (z1, z2)) = DrinfeldIndex.pairEquiv v := by

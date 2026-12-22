@@ -84,7 +84,7 @@ local instance positiveDiagonalNativeTraceSourceIntegral (J : HodgeDomain) :
   have hY : E Y = periodNativeScaledTraceY J d t := by
     simp only [Y,periodRegularTraceY,map_mul,map_sum,hc,hy,
       periodNativeScaledTraceY,periodNativeTraceY,finiteTranslationTraceY]
-  simpa only [map_add,map_mul,map_pow,hX,hY,hc] using congrArg E hA
+  simpa only [map_add,map_mul,map_pow,hX,hY,hc] using! congrArg E hA
 
 end VasiuICM.StandardModularPeriodUniformization
 #print axioms VasiuICM.StandardModularPeriodUniformization.positiveDiagonalNativeTrace_equation

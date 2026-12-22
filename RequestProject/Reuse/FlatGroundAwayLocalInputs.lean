@@ -16,7 +16,7 @@ theorem flatGround_mem_nonZeroDivisors (pi : O) (hpi : pi ≠ 0) :
   have hreg := Module.Flat.isSMulRegular_of_nonZeroDivisors
     (M := A) (mem_nonZeroDivisors_of_ne_zero hpi)
   apply hreg
-  simpa only [Algebra.smul_def, mul_zero, mul_comm, zero_mul] using ha
+  simpa only [Algebra.smul_def, mul_zero, mul_comm, zero_mul] using! ha
 
 theorem flatGround_away_injective (pi : O) (hpi : pi ≠ 0) :
     Function.Injective (algebraMap A (Localization.Away (algebraMap O A pi))) := by

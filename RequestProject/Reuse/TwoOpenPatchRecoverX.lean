@@ -50,14 +50,14 @@ theorem twoOpenPatchFst_isLocalizedModule :
     change Function.Bijective (fun u : Px => (s : A) • u)
     rw [← hn]
     change Function.Bijective (fun u : Px => algebraMap A (Localization.Away x) (x^n) • u)
-    simpa only [map_pow] using (IsLocalization.Away.algebraMap_pow_isUnit (S := Localization.Away x) x n).smul_bijective (β := Px)
+    simpa only [map_pow] using! (IsLocalization.Away.algebraMap_pow_isUnit (S := Localization.Away x) x n).smul_bijective (β := Px)
   · intro u
     obtain ⟨⟨v,s⟩,hs⟩ := IsLocalizedModule.surj
       (Submonoid.powers (algebraMap A (Localization.Away y) x)) iy
       (e (1 ⊗ₜ[Localization.Away x] u))
     obtain ⟨n,hn⟩ := s.property
     have hs' : (x^n) • e (1 ⊗ₜ[Localization.Away x] u) = iy v := by
-      simpa only [Submonoid.smul_def, ← hn, ← map_pow, algebraMap_smul] using hs
+      simpa only [Submonoid.smul_def, ← hn, ← map_pow, algebraMap_smul] using! hs
     have hc : e (1 ⊗ₜ[Localization.Away x] ((x^n) • u)) = iy v := by
       rw [tmul_smul]
       exact (e.toLinearMap.map_smul_of_tower (x^n) _).trans hs'
@@ -73,7 +73,7 @@ theorem twoOpenPatchFst_isLocalizedModule :
     apply Subtype.ext
     apply Prod.ext
     · exact congrArg (fun u : Px => (x^n) • u) hz
-    · simpa only [Submonoid.smul_def, ← hn, ← map_pow, algebraMap_smul] using hs
+    · simpa only [Submonoid.smul_def, ← hn, ← map_pow, algebraMap_smul] using! hs
 
 end VasiuICM
 #print axioms VasiuICM.twoOpenPatchFst

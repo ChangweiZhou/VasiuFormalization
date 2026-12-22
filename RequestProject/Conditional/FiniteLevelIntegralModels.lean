@@ -533,7 +533,7 @@ def quotientOfTrivialAction (ρ : HeckeAction Γ f) (H : Subgroup Γ)
   isQuotient :=
     { invariant := fun γ hγ => by rw [hH γ hγ, Category.comp_id]
       universal := fun T g _ => ⟨g, Category.id_comp g, fun y hy => by
-        simpa using hy⟩ }
+        simpa using! hy⟩ }
 
 @[simp]
 theorem quotientOfTrivialAction_Q (ρ : HeckeAction Γ f) (H : Subgroup Γ)
@@ -545,7 +545,7 @@ structure morphism of the model itself. -/
 theorem quotientOfTrivialAction_structMor (ρ : HeckeAction Γ f) (H : Subgroup Γ)
     (hH : ∀ γ ∈ H, (ρ γ).toHom = 𝟙 M) : (quotientOfTrivialAction ρ H hH).structMor = f := by
   have := (quotientOfTrivialAction ρ H hH).proj_structMor
-  simpa [quotientOfTrivialAction] using this
+  simpa [quotientOfTrivialAction] using! this
 
 /-- **The quotient by the trivial level exists for *every* prime-to-`p` action**: it is the
 model itself.  In particular the finite-level carrier is nonempty even when the action is
@@ -585,7 +585,7 @@ theorem trivialSystem_transition (Γ : Type v) [Group Γ] [TopologicalSpace Γ] 
     (f : M ⟶ S) {H₁ H₂ : CompactOpenSubgroup Γ} (h : H₁.toSubgroup ≤ H₂.toSubgroup) :
     (trivialSystem Γ f).transition h = 𝟙 M := by
   have := (trivialSystem Γ f).proj_transition h
-  simpa [trivialSystem, quotientOfTrivialAction] using this
+  simpa [trivialSystem, quotientOfTrivialAction] using! this
 
 /-- **The trivial system over a smooth model is an actual smooth level tower**
 ([Va3, 3.2.3 2)]) at every base level: the transitions are identities, hence actually finite

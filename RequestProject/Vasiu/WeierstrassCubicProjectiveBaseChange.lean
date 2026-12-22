@@ -81,9 +81,9 @@ private theorem isPullback_on_preimage
     IsPullback (pullback.snd f i) (pullback.fst f i ≫ π') (i ≫ π) base := by
   refine haff.of_iso hchart.flip.isoPullback (Iso.refl _) (Iso.refl _)
     (Iso.refl _) ?_ ?_ ?_ ?_
-  · simpa only [Iso.refl_hom, Category.comp_id] using
+  · simpa only [Iso.refl_hom, Category.comp_id] using!
       hchart.flip.isoPullback_hom_snd.symm
-  · simpa only [Iso.refl_hom, Category.comp_id, Category.assoc] using
+  · simpa only [Iso.refl_hom, Category.comp_id, Category.assoc] using!
       (congrArg (fun k => k ≫ π') hchart.flip.isoPullback_hom_fst).symm
   · simp
   · simp
@@ -97,7 +97,7 @@ private theorem yCoefficient_chart_isPullback :
       (projectiveCoefficientMap W f) := by
   apply IsOpenImmersion.isPullback
   · exact yAwayι_projectiveCoefficientMap W f
-  · simpa only [Proj.opensRange_awayι] using projectiveCoefficientMap_preimage_y W f
+  · simpa only [Proj.opensRange_awayι] using! projectiveCoefficientMap_preimage_y W f
 
 private theorem zCoefficient_chart_isPullback :
     IsPullback (Spec.map (CommRingCat.ofHom (zChartCoefficientMap W f)))
@@ -106,7 +106,7 @@ private theorem zCoefficient_chart_isPullback :
       (projectiveCoefficientMap W f) := by
   apply IsOpenImmersion.isPullback
   · exact zAwayι_projectiveCoefficientMap W f
-  · simpa only [Proj.opensRange_awayι] using projectiveCoefficientMap_preimage_z W f
+  · simpa only [Proj.opensRange_awayι] using! projectiveCoefficientMap_preimage_z W f
 
 /-- Arbitrary coefficient change of the actual projective cubic is the
 categorical pullback over the original coefficient rings. -/

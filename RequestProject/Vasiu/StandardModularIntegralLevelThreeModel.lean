@@ -137,7 +137,7 @@ theorem genericFibreIso_over :
         (Algebra.TensorProduct.includeRight : FractionRing O →ₐ[O] _).toRingHom := by
     ext x
     have := congrArg (fun f => (genericAlgEquiv O).symm (f x)) (genericAlgEquiv_includeRight O)
-    simpa using this.symm
+    simpa using! this.symm
   rw [hcomp]
   exact pullbackSpecIso_hom_snd O (CoordinateRing O) (FractionRing O)
 
@@ -200,7 +200,7 @@ theorem genericFibreIsoOfFractionField_over :
       = CommRingCat.ofHom (algebraMap (FractionRing O) (CoordinateRing (FractionRing O))) := by
     ext x
     have := congrArg (fun f => (fracCoordEquiv O Q).symm (f x)) (fracCoordEquiv_comp O Q b hb)
-    simpa using this.symm
+    simpa using! this.symm
   rw [hcomp]
   exact genericFibreIso_over O
 

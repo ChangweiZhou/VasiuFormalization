@@ -27,7 +27,7 @@ theorem partialLaurentCoefficient_allNegative_zero {m : ℕ} (hm : m < N)
     exact (partialLaurentExponent_tuple_iff v e).mp ha i
       (lt_of_not_ge (fun h => he ⟨i,h⟩))
   have hcard := Fintype.card_le_of_surjective v hv
-  have : N ≤ m := by simpa using hcard
+  have : N ≤ m := by simpa using! hcard
   exact (Nat.not_le_of_lt hm) this
 
 theorem exists_partialLaurent_tuple_cocycle_boundary {m : ℕ} (hm : m + 1 < N)
@@ -57,7 +57,7 @@ theorem exists_partialLaurent_tuple_cocycle_boundary {m : ℕ} (hm : m + 1 < N)
     rw [partialLaurentTupleDifferential_coefficient,hbe]
     have hh := tupleCech_insert_differential (Classical.choose he) c v
     rw [hdc] at hh
-    simpa [tupleCechInsert,c] using hh
+    simpa [tupleCechInsert,c] using! hh
   · have hbe : (fun w => partialLaurentCoefficient R (tupleCoordinateSet w) e (b w)) = 0 := by
       funext w
       rw [hb]

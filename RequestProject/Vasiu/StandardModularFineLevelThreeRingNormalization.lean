@@ -118,7 +118,7 @@ theorem exists_normalized_ring_parameters [Algebra ℚ R] {a1 a3 x y : R}
       -3*(f c)^2-f b-3*f b*f c=(v:R)^3*a3 ∧
       f c=(v:R)^2*x ∧ f b+f c=(v:R)^3*y := by
   have h3 : IsUnit (3:R) := by
-    simpa only [map_ofNat] using (isUnit_iff_ne_zero.mpr (by norm_num : (3:ℚ) ≠ 0)).map
+    simpa only [map_ofNat] using! (isUnit_iff_ne_zero.mpr (by norm_num : (3:ℚ) ≠ 0)).map
       (algebraMap ℚ R)
   obtain ⟨v,hv2,hv3⟩ := exists_normalization_scale h3 ha3 hsm hcurve hpsi
   let beta : R := (v:R)^3*y-(v:R)^2*x
@@ -201,8 +201,8 @@ theorem exists_ring_classification [Algebra ℚ R] {a1 a3 x y : R}
       exact h3.symm
   · simp [vcX,V]
   · simp [vcY,V]
-  · simpa [vcX,V] using hx'.symm
-  · simpa [vcY,V] using hy.symm
+  · simpa [vcX,V] using! hx'.symm
+  · simpa [vcY,V] using! hy.symm
 
 end VasiuICM.StandardModularRingNormalization
 

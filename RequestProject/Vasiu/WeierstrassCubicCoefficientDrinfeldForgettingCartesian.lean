@@ -57,7 +57,7 @@ theorem coefficientDrinfeldForgetting_isPullback :
   apply IsPullback.of_right (h₁₂ := Spec.map (CommRingCat.ofHom (algebraMap B Qm.B₀)))
     (h₂₂ := Spec.map (CommRingCat.ofHom (algebraMap A Pm.B₀)))
     (v₁₃ := Spec.map (CommRingCat.ofHom (algebraMap A B)))
-  · simpa only [CommGroupSchemeOver.drinfeldLevelForgetScheme_over] using
+  · simpa only [CommGroupSchemeOver.drinfeldLevelForgetScheme_over] using!
       (coefficientDrinfeldLevel_isPullback W n j₀ Pn Qn).flip
   · exact drinfeldLevelForgetScheme_coefficient W hm hn hmn j₀ Pm Pn Qm Qn
   · exact (coefficientDrinfeldLevel_isPullback W m j₀ Pm Qm).flip

@@ -11,11 +11,11 @@ namespace VasiuICM
 theorem flatDiagonal_automorphismGraph_flat {X Y : Scheme.{u}}
     (p : X ⟶ Y) [Flat (pullback.diagonal p)]
     (a : X ⟶ X) [IsIso a] (ha : a ≫ p = p) :
-    Flat (pullback.lift (𝟙 X) a (by simpa only [Category.id_comp] using ha.symm)) := by
+    Flat (pullback.lift (𝟙 X) a (by simpa only [Category.id_comp] using! ha.symm)) := by
   let m := pullback.map p p p p (𝟙 X) a (𝟙 Y)
     (by simp only [Category.comp_id,Category.id_comp])
-    (by simpa only [Category.comp_id] using ha.symm)
-  have he : pullback.lift (𝟙 X) a (by simpa only [Category.id_comp] using ha.symm) =
+    (by simpa only [Category.comp_id] using! ha.symm)
+  have he : pullback.lift (𝟙 X) a (by simpa only [Category.id_comp] using! ha.symm) =
       pullback.diagonal p ≫ m := by
     apply pullback.hom_ext <;> simp [m,Category.assoc]
   letI : IsIso m := by dsimp [m]; infer_instance

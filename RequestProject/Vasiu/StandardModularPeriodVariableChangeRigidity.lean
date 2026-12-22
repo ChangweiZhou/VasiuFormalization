@@ -37,7 +37,7 @@ theorem integral_matrix_of_scaled_lattice {J J' : HodgeDomain} (s : ℂ) (hs : s
   -- the four integral expansions
   have h1 : s ∈ (periodPair J).lattice := by
     have h1' := (hmem 1).mp (periodPair J').ω₁_mem_lattice
-    simpa using h1'
+    simpa using! h1'
   have h2 : s * period J' ∈ (periodPair J).lattice :=
     (hmem (period J')).mp (periodPair J').ω₂_mem_lattice
   have h3 : s⁻¹ ∈ (periodPair J').lattice := by
@@ -116,7 +116,7 @@ theorem integral_matrix_of_scaled_lattice {J J' : HodgeDomain} (s : ℂ) (hs : s
     have hp' : period (rationalConjugateHodgePoint (integralMatrixPoint z) J) =
         (((k₄ : ℤ) : ℂ) * period J - ((-k₃ : ℤ) : ℂ)) /
           (((k₁ : ℤ) : ℂ) - ((-k₂ : ℤ) : ℂ) * period J) := by
-      simpa [z, rationalToRealGL2_integralMatrixPoint, integralMatrixToReals] using hp
+      simpa [z, rationalToRealGL2_integralMatrixPoint, integralMatrixToReals] using! hp
     have hden : ((k₁ : ℤ) : ℂ) - ((-k₂ : ℤ) : ℂ) * period J ≠ 0 := by
       intro hcon
       refine hs ?_
@@ -212,7 +212,7 @@ theorem integralMatrix_of_periodVariableChange {J K : HodgeDomain}
   refine ⟨z,hK,?_⟩
   intro m n x y hP hp
   have hCp : C = ⟨Units.mk0 (C.u : ℂ) hs,0,0,0⟩ := by
-    simpa using variableChange_between_periodModels_pure
+    simpa using! variableChange_between_periodModels_pure
       (L := periodPair K) (K := periodPair J) C hC
   obtain ⟨hQ,hq⟩ := affine_toPoint_of_homothety hs hmem
     (periodPair_discriminantNeZero K) (periodPair_discriminantNeZero J) hP hp

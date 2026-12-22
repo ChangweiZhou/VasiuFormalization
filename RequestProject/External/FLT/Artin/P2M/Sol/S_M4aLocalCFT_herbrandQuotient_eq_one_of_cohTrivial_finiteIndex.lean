@@ -103,7 +103,7 @@ theorem tateMap_injective (hDV : ∀ v ∈ V, D v ∈ V) (hNV : ∀ v ∈ V, N v
 
   have hq' : ((kerToQuot D V hDV x : (quotMap D V hDV).ker) :
       (quotMap D V hDV).ker ⧸ ((quotMap N V hNV).range.subgroupOf (quotMap D V hDV).ker)) = 1 := by
-    simpa [tateMap] using hq
+    simpa [tateMap] using! hq
   rw [QuotientGroup.eq_one_iff, Subgroup.mem_subgroupOf, kerToQuot_coe] at hq'
   obtain ⟨q', hq'⟩ := hq'
   obtain ⟨m, rfl⟩ := QuotientGroup.mk_surjective q'

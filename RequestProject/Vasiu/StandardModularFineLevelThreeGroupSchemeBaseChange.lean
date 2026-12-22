@@ -106,7 +106,7 @@ theorem genTotalPhi_injective : Function.Injective (genTotalPhi D) := by
     funext i
     have h := congrFun hz (ofIdx (Sum.inr i))
     rw [genTotalPhi_apply_inr D z _ i (toIdx_ofIdx (Sum.inr i))] at h
-    simpa using h
+    simpa using! h
   exact Prod.ext h0 h1
 
 theorem genTotalPhi_surjective : Function.Surjective (genTotalPhi D) := by
@@ -192,7 +192,7 @@ theorem totalPhi_baseChange_square :
         (genTotalBaseChange universalTorsionData φ)
       = (levelFunctionsMap φ).comp totalPhi := by
   refine RingHom.ext fun z => ?_
-  simpa only [RingHom.coe_comp, Function.comp_apply] using totalPhi_baseChange φ z
+  simpa only [RingHom.coe_comp, Function.comp_apply] using! totalPhi_baseChange φ z
 
 end Universal
 

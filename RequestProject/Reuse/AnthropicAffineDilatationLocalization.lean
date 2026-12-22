@@ -84,7 +84,7 @@ theorem exists_pow_of_mem (I : Ideal A) (a : A) (ha : a ∈ I) (x : Localization
   induction hx using Algebra.adjoin_induction with
   | mem x hx =>
       obtain ⟨g, hg, rfl⟩ := hx
-      refine ⟨1, g, by simpa using hg, ?_⟩
+      refine ⟨1, g, by simpa using! hg, ?_⟩
       rw [frac, den_one]
   | algebraMap r =>
       exact ⟨0, r, by simp, frac_zero_right a r⟩

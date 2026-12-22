@@ -48,7 +48,7 @@ theorem locallyCompactSpace_of_isCompact_isOpen_nhds_one {G : Type*} [Group G]
     (hc : IsCompact K) (ho : IsOpen K) : LocallyCompactSpace G := by
   haveI : WeaklyLocallyCompactSpace G :=
     ⟨fun x => ⟨x • K, hc.smul x, (ho.smul x).mem_nhds (by
-      simpa using Set.smul_mem_smul_set (a := x) hK1)⟩⟩
+      simpa using! Set.smul_mem_smul_set (a := x) hK1)⟩⟩
   infer_instance
 
 /-- **The finite adele ring of `ℚ` is locally compact.**  This is the ported

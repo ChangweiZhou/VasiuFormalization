@@ -103,7 +103,7 @@ theorem identityComplement_polynomial_normalForm_independent
     · have hi : n-1 < p.natDegree := by omega
       have hh := hc (Sum.inl (⟨n-1,hi⟩ : Fin p.natDegree))
       change p.coeff (n-1+1) = 0 at hh
-      simpa only [Nat.sub_add_cancel (show 1 ≤ n by omega)] using hh
+      simpa only [Nat.sub_add_cancel (show 1 ≤ n by omega)] using! hh
     · exact Polynomial.coeff_eq_zero_of_natDegree_lt (by omega)
   · apply Polynomial.ext
     intro n

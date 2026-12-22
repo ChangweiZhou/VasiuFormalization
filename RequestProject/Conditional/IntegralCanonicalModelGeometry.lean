@@ -633,7 +633,7 @@ theorem hasExtensionProperty_id (T : HealthyRegularTestClass O) :
     · rw [genericFibreMap_proj, h₁, ← Category.assoc, hu, ← genericFibre_condition fY]
     · rw [genericFibreMap_struct, hu]
   · rintro ⟨w, hw⟩ -
-    exact Subtype.ext (by simpa using hw)
+    exact Subtype.ext (by simpa using! hw)
 
 /-- **Nonvacuity of `IsIntegralCanonicalModel`**: `Spec O` really is an integral canonical
 model of `Spec K` over `Spec O`, for any test class.  The extension property is genuinely
@@ -690,7 +690,7 @@ theorem exists_section_of_hasExtensionProperty_genericInclusion
     ((idGenericIso O).hom ≫ genericDiagonal) (by
       rw [Category.assoc, genericDiagonal_struct, Category.comp_id]
       rfl)
-  exact ⟨v, by simpa using hv⟩
+  exact ⟨v, by simpa using! hv⟩
 
 /-- The ring-theoretic content of the previous theorem: a section of `Spec K ⟶ Spec O` is a
 retraction `K → O` of `O → K`, and forces every nonzero element of `O` to be invertible. -/
@@ -710,7 +710,7 @@ theorem isField_of_hasExtensionProperty_genericInclusion [IsDomain O]
   refine ⟨⟨0, 1, zero_ne_one⟩, mul_comm, ?_⟩
   intro a ha
   have hane : algebraMap O (FractionRing O) a ≠ 0 := by
-    exact fun hz => ha (IsFractionRing.injective O (FractionRing O) (by simpa using hz))
+    exact fun hz => ha (IsFractionRing.injective O (FractionRing O) (by simpa using! hz))
   refine ⟨r.hom (algebraMap O (FractionRing O) a)⁻¹, ?_⟩
   have : r.hom (algebraMap O (FractionRing O) a) * r.hom (algebraMap O (FractionRing O) a)⁻¹
       = r.hom 1 := by

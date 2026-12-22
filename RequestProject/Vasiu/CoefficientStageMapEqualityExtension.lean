@@ -45,7 +45,7 @@ theorem coefficientStageScalarMapExtension_eq_of_smaller_stage
     rfl
   have hp := congrArg (fun k => (coefficientStageMap (B := B) hDE).comp k) heq
   dsimp only at hp
-  simpa only [← AlgHom.comp_assoc,hc] using hp
+  simpa only [← AlgHom.comp_assoc,hc] using! hp
 
 /-- Finite-type source generators suffice to descend equality of two actual
 scalar-linear maps, including composite diagram maps. -/

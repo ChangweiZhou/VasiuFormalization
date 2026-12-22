@@ -92,7 +92,7 @@ theorem integralPGL2_hasIntrinsicReductiveGeometricFibres (five_le_p : 5 ≤ p) 
   have hu := hunipotent.2 (Fin 3) K h hh rho
   unfold AdjointMatrixIsUnipotent
   rw [← gl3Fibre_matrix p hp K]
-  simpa [rho, psi, AffineGroupHopf.Hom.pointsMap_comp] using hu
+  simpa [rho, psi, AffineGroupHopf.Hom.pointsMap_comp] using! hu
 
 /-- The coroot `2 · e₁^*` of the root `α = 1 ∈ ℤ¹`. -/
 noncomputable def upperCoroot : Module.Dual ℤ (Fin 1 → ℤ) :=

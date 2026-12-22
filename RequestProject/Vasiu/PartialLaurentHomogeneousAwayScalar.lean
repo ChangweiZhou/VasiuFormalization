@@ -18,12 +18,12 @@ theorem partialLaurentHomogeneousAwayMap_constants (r : R) :
     partialLaurentHomogeneousAwayMap N J R (partialLaurentHomogeneousAwayConstants N J R r) =
       algebraMap R (PartialLaurentRing N J R) r := by
   have hp : MvPolynomial.C r ∈ MvPolynomial.homogeneousSubmodule (Fin N) R (0 • J.card) := by
-    simpa using MvPolynomial.isHomogeneous_C (Fin N) r
+    simpa using! MvPolynomial.isHomogeneous_C (Fin N) r
   have h := partialLaurentHomogeneousAwayMap_mk_spec N J R 0 (MvPolynomial.C r) hp
   change partialLaurentHomogeneousAwayMap N J R
     (HomogeneousLocalization.Away.mk _ (partialLaurentDenominator_homogeneous N J R)
       0 (MvPolynomial.C r) hp) = _
-  simpa only [pow_zero,mul_one,partialLaurentPolynomialMap_C] using h
+  simpa only [pow_zero,mul_one,partialLaurentPolynomialMap_C] using! h
 
 def partialLaurentHomogeneousAwayAlgEquiv :
     letI := (partialLaurentHomogeneousAwayConstants N J R).toAlgebra

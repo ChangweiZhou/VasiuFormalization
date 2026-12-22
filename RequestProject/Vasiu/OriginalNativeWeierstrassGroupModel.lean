@@ -30,7 +30,7 @@ theorem exists_nativeWeierstrassGroupIso_of_pointedCarrierIso
   let H := WeierstrassCubic.projectiveCommGroupScheme W
   have hb : e.hom ≫ H.hom = G.hom ≫ T.isoSpec.hom := by
     have h := congrArg (fun f => f ≫ T.isoSpec.hom) hover
-    simpa only [Category.assoc,Iso.inv_hom_id,Category.comp_id] using h
+    simpa only [Category.assoc,Iso.inv_hom_id,Category.comp_id] using! h
   have hp : G.one ≫ e.hom = T.isoSpec.hom ≫ H.one := hpoint
   let d := G.carrierIsoToActualBaseChange H T.isoSpec.hom e
   have hd : d.hom ≫ (H.baseChange T.isoSpec.hom).hom = A.hom :=

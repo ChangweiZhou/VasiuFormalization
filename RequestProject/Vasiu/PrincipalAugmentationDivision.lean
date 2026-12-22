@@ -38,7 +38,7 @@ theorem principalAugmentationDivisionStep_bijective (σ : C →ₐ[B] B) {t : C}
     change algebraMap B C b + t * x = algebraMap B C c + t * y at h
     have hbc : b = c := by
       have hs := congrArg σ h
-      simpa [ht0] using hs
+      simpa [ht0] using! hs
     subst c
     have hmul : t * x = t * y := add_left_cancel h
     have hdiff : t * (x - y) = 0 := by rw [mul_sub, hmul, sub_self]
@@ -82,14 +82,14 @@ theorem principalAugmentationDivisionEquiv_fst (σ : C →ₐ[B] B) {t : C}
     rw [hI]
     exact Ideal.mem_span_singleton_self t
   have h := congrArg σ (principalAugmentationDivisionEquiv_decomposition σ ht hI x)
-  simpa [ht0] using h
+  simpa [ht0] using! h
 
 /-- Subtracting the actual section value leaves the literal parameter multiple. -/
 theorem principalAugmentationDividedRemainder_spec (σ : C →ₐ[B] B) {t : C}
     (ht : t ∈ nonZeroDivisors C)
     (hI : RingHom.ker σ.toRingHom = Ideal.span {t}) (x : C) :
     algebraMap B C (σ x) + t * principalAugmentationDividedRemainder σ ht hI x = x := by
-  simpa only [principalAugmentationDivisionEquiv_fst] using
+  simpa only [principalAugmentationDivisionEquiv_fst] using!
     principalAugmentationDivisionEquiv_decomposition σ ht hI x
 
 end VasiuICM

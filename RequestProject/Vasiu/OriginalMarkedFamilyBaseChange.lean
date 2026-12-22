@@ -26,7 +26,7 @@ def baseChange (A : OriginalMarkedFamily T) (phi : T →+* U) : OriginalMarkedFa
       CommGroupSchemeOver.IsDrinfeldBasisOver.test_natural A.family.toCommGroupSchemeOver
         (𝟙 _) k k (Category.comp_id k) 3 A.first A.second A.basis
     exact CommGroupSchemeOver.IsDrinfeldBasisOver.actualBaseChange A.family.toCommGroupSchemeOver k 3 Pk Qk hb
-  three_isUnit := by simpa only [map_ofNat] using A.three_isUnit.map phi
+  three_isUnit := by simpa only [map_ofNat] using! A.three_isUnit.map phi
 
 variable (R0 : Type) [CommRing R0] [Algebra R0 T] [Algebra R0 U]
 

@@ -291,7 +291,7 @@ theorem isAffineTargetQuotient_quotientProj :
       rw [specAction_toHom, ← Spec.map_comp] at h
       have h' := Spec.map_inj.mp h
       have := congrArg (fun t : R ⟶ CommRingCat.of A => t.hom r) h'
-      simpa using this
+      simpa using! this
     refine ⟨Spec.map (CommRingCat.ofHom
         (liftInvariantRingHom (O := O) (Γ := Γ) psi.hom (fun γ r => hpsi γ r))), ?_, ?_⟩
     · show quotientProj O A Γ ≫ _ = _

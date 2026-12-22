@@ -18,7 +18,7 @@ theorem wittRestricted_frobenius_mod_p (hp : 3 ≤ p) (w : B) :
     refine ⟨wittFinTwoRestrictedKappa p k b, ?_⟩
     rw [wittFinTwoRestrictedKappa_frobenius]
     have he := congrArg (wittFinTwoRestrictedKappa p k) hb
-    simpa only [map_sub,map_pow,map_mul,map_natCast] using he
+    simpa only [map_sub,map_pow,map_mul,map_natCast] using! he
   · rw [wittFinTwoRestricted_frobenius_verschiebung, mul_comm]
     exact Ideal.mem_span_singleton.mpr ⟨x,rfl⟩
   · rw [pow_two,wittRestricted_verschiebung_mul]

@@ -44,7 +44,7 @@ variable {S T : Scheme.{u}} {A : CommGroupSchemeOver S}
     (hfo : f ≫ H.hom = G.hom) :
     pullback.map A.hom A.hom G.hom G.hom qG qG b rG.over.symm rG.over.symm ≫
       pullback.map G.hom G.hom H.hom H.hom f f (𝟙 T)
-        (by simpa using hfo.symm) (by simpa using hfo.symm) =
+        (by simpa using! hfo.symm) (by simpa using! hfo.symm) =
     pullback.map A.hom A.hom H.hom H.hom qH qH b rH.over.symm rH.over.symm := by
   apply pullback.hom_ext <;> simp [pullback.map, Category.assoc, hf]
 
@@ -54,8 +54,8 @@ variable {S T : Scheme.{u}} {A : CommGroupSchemeOver S}
     (f : G.carrier ⟶ H.carrier) (hf : qG ≫ f = qH) :
     G.mul ≫ f =
       pullback.map G.hom G.hom H.hom H.hom f f (𝟙 T)
-        (by simpa using (map_over rG rH f hf).symm)
-        (by simpa using (map_over rG rH f hf).symm) ≫ H.mul := by
+        (by simpa using! (map_over rG rH f hf).symm)
+        (by simpa using! (map_over rG rH f hf).symm) ≫ H.mul := by
   apply (cancel_epi (pullback.map A.hom A.hom G.hom G.hom
     qG qG b rG.over.symm rG.over.symm)).mp
   rw [← Category.assoc, rG.mul, Category.assoc, hf, ← Category.assoc,
@@ -90,7 +90,7 @@ G and H swapped when the reverse canonical pair epimorphism is available. -/
       G.one ≫ e.hom = H.one ∧
       G.inv ≫ e.hom = e.hom ≫ H.inv ∧
       G.mul ≫ e.hom = pullback.map G.hom G.hom H.hom H.hom
-        e.hom e.hom (𝟙 T) (by simpa using ho.symm) (by simpa using ho.symm) ≫ H.mul := by
+        e.hom e.hom (𝟙 T) (by simpa using! ho.symm) (by simpa using! ho.symm) ≫ H.mul := by
   refine ⟨carrierIso f g hf hg, rfl, rfl, map_over rG rH f hf,
     map_one rG rH f hf, map_inv rG rH f hf, ?_⟩
   exact map_mul rG rH f hf

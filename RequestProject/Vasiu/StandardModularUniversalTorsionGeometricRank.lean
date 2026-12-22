@@ -26,7 +26,7 @@ theorem universalAbelianScheme_torsion_geometricSections_card
     Nat.card (SchemeHomOver (Spec.map (CommRingCat.ofHom f))
       ((universalAbelianScheme R).torsion n).hom) = n ^ 2 := by
   have hnK : (n : K) ≠ 0 := by
-    have hunit : IsUnit (n : K) := by simpa only [map_natCast] using hn.map f
+    have hunit : IsUnit (n : K) := by simpa only [map_natCast] using! hn.map f
     exact hunit.ne_zero
   let H := projectiveTorsionCoefficient_isPullback (universalCurve R) f n
   have e := schemeHomOverPullbackEquiv
@@ -35,7 +35,7 @@ theorem universalAbelianScheme_torsion_geometricSections_card
     ((projectiveCommGroupScheme (universalCurve R)).torsion n).hom
     (Spec.map (CommRingCat.ofHom f)) H (𝟙 _)
   have hc := intrinsicFieldTorsionSection_card ((universalCurve R).map f) n hnK
-  simpa only [Category.id_comp] using (Nat.card_congr e).symm.trans hc
+  simpa only [Category.id_comp] using! (Nat.card_congr e).symm.trans hc
 
 /-- The literal fibre's canonical coordinate algebra has rank n². -/
 theorem universalAbelianScheme_torsion_geometricFibre_rank

@@ -32,5 +32,5 @@ theorem wittSquareZeroKernelTail_locally_nilpotent (J : Ideal A) (z : K J)
   apply WittVector.ext
   intro n
   rw [wittSquareZeroKernelTail_iterate_coeff]
-  simpa only [Submodule.coe_zero,WittVector.zero_coeff] using hM (n+M) (Nat.le_add_left _ _)
+  simpa only [Submodule.coe_zero,WittVector.zero_coeff] using! hM (n+M) (Nat.le_add_left _ _)
 end VasiuICM

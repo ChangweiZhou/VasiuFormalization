@@ -76,7 +76,7 @@ theorem polynomial_relativeTensor_quotient
     rw [map_sub,hf,hf,sub_eq_zero]
     change 1 ⊗ₜ[Polynomial K] (algebraMap (Polynomial K) B Polynomial.X) =
       (algebraMap (Polynomial K) B Polynomial.X) ⊗ₜ[Polynomial K] 1
-    simpa only [Algebra.TensorProduct.algebraMap_apply] using
+    simpa only [Algebra.TensorProduct.algebraMap_apply] using!
       (Algebra.TensorProduct.algebraMap_apply'
         (R := Polynomial K) (A := B) (B := B) Polynomial.X).symm
   let forward : Q →+* (B ⊗[Polynomial K] B) :=

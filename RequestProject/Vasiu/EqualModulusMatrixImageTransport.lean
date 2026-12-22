@@ -17,7 +17,7 @@ theorem pairAddHom_range_map_equalModulus {n m : ℕ} (h : n=m)
     ext i j
     simp
   have hB : A=B := hself.symm.trans hAB
-  simpa only [equalModulusCoefficientMap_self,AddSubgroup.map_id] using
+  simpa only [equalModulusCoefficientMap_self,AddSubgroup.map_id] using!
     congrArg (fun M : Matrix (Fin 2) (Fin 2) (ZMod n) => (pairAddHom M).range) hB
 
 theorem weightedMatrixTwo_map_of_weighted_eq {n m : ℕ} (h : n=m)

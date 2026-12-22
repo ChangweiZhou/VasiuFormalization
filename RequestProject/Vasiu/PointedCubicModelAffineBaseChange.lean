@@ -20,7 +20,7 @@ theorem pointedCubicModel_affine_baseChange
     (filteredWeierstrassCubic_homogeneous a1 a2 a3 a4 a6) ≫ threeProjectiveSpaceOverAffine S
   let F : (A.baseChange k).carrier ≅ pullback p k :=
     asIso (pullback.map A.hom k p k φ (𝟙 _) (𝟙 _)
-      (by simpa only [Category.comp_id] using hover.symm) (by simp))
+      (by simpa only [Category.comp_id] using! hover.symm) (by simp))
   let E := filteredCubicAffineBaseChangeIso k a1 a2 a3 a4 a6
   have hFfst : F.hom ≫ pullback.fst p k = pullback.fst A.hom k ≫ φ := by
     simp [F,pullback.map]

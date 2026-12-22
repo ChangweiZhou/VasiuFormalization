@@ -60,7 +60,7 @@ theorem hasOriginPoleNear_augmentation_eq_zero_of_lt
   have hz := congrArg (originParameterAugmentation W) hmul
   simp only [map_mul, map_pow, originParameterAugmentation_U,
     zero_pow hexp, mul_zero] at hz
-  exact hs.mul_left_cancel (by simpa only [mul_zero] using hz.symm)
+  exact hs.mul_left_cancel (by simpa only [mul_zero] using! hz.symm)
 
 theorem coeff_mul_affineX_hasOriginPoleNear_one_iff (a : A) :
     HasOriginPoleNear W

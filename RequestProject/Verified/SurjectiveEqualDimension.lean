@@ -39,7 +39,7 @@ theorem injective_of_surjective_of_ringKrullDim_eq
   have hlt : (⊥ : Ideal R) < RingHom.ker f := bot_lt_iff_ne_bot.mpr hker
   obtain ⟨r, hrker, hr0⟩ := SetLike.exists_of_lt hlt
   have hrnz : r ∈ nonZeroDivisors R := by
-    simpa [mem_nonZeroDivisors_iff] using hr0
+    simpa [mem_nonZeroDivisors_iff] using! hr0
   have hdrop := ringKrullDim_succ_le_of_surjective f hf hrnz hrker
   rw [← hdim] at hdrop
   have hbot : ringKrullDim R ≠ ⊥ :=
@@ -47,7 +47,7 @@ theorem injective_of_surjective_of_ringKrullDim_eq
   obtain ⟨d, hd⟩ := WithBot.ne_bot_iff_exists.mp hbot
   rw [← hd, ← WithBot.coe_one, ← WithBot.coe_add, WithBot.coe_le_coe] at hdrop
   have hdtop : d ≠ ⊤ := by
-    simpa [← hd] using ne_of_lt hfin
+    simpa [← hd] using! ne_of_lt hfin
   exact (ENat.add_one_le_iff hdtop).mp hdrop |>.false
 
 end RingHom

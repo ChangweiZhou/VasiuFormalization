@@ -82,10 +82,10 @@ def algEquivProdQuotient (K A : Type u) [CommRing K] [CommRing A] [Algebra K A]
   · intro x y hxy
     have h1 : x - y ∈ I := by
       have := congrArg Prod.fst hxy
-      simpa [Ideal.Quotient.mk_eq_mk, Ideal.Quotient.eq] using this
+      simpa [Ideal.Quotient.mk_eq_mk, Ideal.Quotient.eq] using! this
     have h2 : x - y ∈ J := by
       have := congrArg Prod.snd hxy
-      simpa [Ideal.Quotient.mk_eq_mk, Ideal.Quotient.eq] using this
+      simpa [Ideal.Quotient.mk_eq_mk, Ideal.Quotient.eq] using! this
     have hmem : x - y ∈ (⊥ : Ideal A) := hbot ▸ Ideal.mem_inf.mpr ⟨h1, h2⟩
     exact sub_eq_zero.mp (Ideal.mem_bot.mp hmem)
   · rintro ⟨u, v⟩
@@ -139,7 +139,7 @@ theorem disjoint_range_comap_fst_snd :
     simp
   have hone : (1 : R × S) ∈ (PrimeSpectrum.comap (RingHom.fst R S) x).asIdeal := by
     have := (PrimeSpectrum.comap (RingHom.fst R S) x).asIdeal.add_mem h2 h1
-    simpa using this
+    simpa using! this
   exact (PrimeSpectrum.comap (RingHom.fst R S) x).isPrime.ne_top
     ((Ideal.eq_top_iff_one _).mpr hone)
 
@@ -176,7 +176,7 @@ factor is.** -/
 theorem isPreconnected_range_comap_fst (hR : PreconnectedSpace (PrimeSpectrum R)) :
     _root_.IsPreconnected (Set.range (PrimeSpectrum.comap (RingHom.fst R S))) := by
   have := hR
-  simpa using
+  simpa using!
     (isPreconnected_univ (α := PrimeSpectrum R)).image (PrimeSpectrum.comap (RingHom.fst R S))
       (PrimeSpectrum.continuous_comap (RingHom.fst R S)).continuousOn
 
@@ -185,7 +185,7 @@ factor is.** -/
 theorem isPreconnected_range_comap_snd (hS : PreconnectedSpace (PrimeSpectrum S)) :
     _root_.IsPreconnected (Set.range (PrimeSpectrum.comap (RingHom.snd R S))) := by
   have := hS
-  simpa using
+  simpa using!
     (isPreconnected_univ (α := PrimeSpectrum S)).image (PrimeSpectrum.comap (RingHom.snd R S))
       (PrimeSpectrum.continuous_comap (RingHom.snd R S)).continuousOn
 
@@ -404,7 +404,7 @@ theorem not_preconnectedSpace_primeSpectrum_of_algEquiv_prod
   have hh : PrimeSpectrum A ≃ₜ PrimeSpectrum (R × S) :=
     PrimeSpectrum.homeomorphOfRingEquiv e.toRingEquiv
   exact ⟨by
-    simpa [Set.image_univ, hh.surjective.range_eq] using
+    simpa [Set.image_univ, hh.surjective.range_eq] using!
       (isPreconnected_univ (α := PrimeSpectrum A)).image hh hh.continuous.continuousOn⟩
 
 /-- **Every connected component of a scheme isomorphic over `Spec K` to the

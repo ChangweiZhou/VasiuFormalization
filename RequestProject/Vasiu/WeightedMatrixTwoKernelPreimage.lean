@@ -25,10 +25,10 @@ theorem weightedMatrixTwo_first_preimage (e d s : ℕ)
       ((s : R)*(d : R),0) := by
   have h0 : A.val 0 0*A.inv 0 0 + A.val 0 1*A.inv 1 0 = 1 := by
     have hh := congrArg (fun M : Matrix (Fin 2) (Fin 2) R => M 0 0) A.val_inv
-    simpa [Matrix.mul_apply,Fin.sum_univ_two] using hh
+    simpa [Matrix.mul_apply,Fin.sum_univ_two] using! hh
   have h1 : A.val 1 0*A.inv 0 0 + A.val 1 1*A.inv 1 0 = 0 := by
     have hh := congrArg (fun M : Matrix (Fin 2) (Fin 2) R => M 1 0) A.val_inv
-    simpa [Matrix.mul_apply,Fin.sum_univ_two] using hh
+    simpa [Matrix.mul_apply,Fin.sum_univ_two] using! hh
   rw [weightedMatrixTwo_pairMap]
   apply Prod.ext
   · change (s : R)*(A.val 0 0*((d : R)*A.inv 0 0)+(d : R)*A.val 0 1*A.inv 1 0) = _

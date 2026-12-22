@@ -121,9 +121,9 @@ theorem coordinateMap_injective (R S : Type) [CommRing R] [CommRing S]
         ((1 : R) ⊗ₜ[R] x) =
         ((Algebra.linearMap R S).rTensor (Coordinate (Fin 2) R))
         ((1 : R) ⊗ₜ[R] y) := by
-      simpa using hxy
+      simpa using! hxy
     have := hlin hx
-    simpa using
+    simpa using!
       congrArg (fun t => (TensorProduct.lid R (Coordinate (Fin 2) R)) t) this
   intro x y hxy
   apply hone

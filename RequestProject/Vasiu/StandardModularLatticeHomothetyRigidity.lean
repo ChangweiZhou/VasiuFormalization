@@ -87,7 +87,7 @@ theorem rationalHodgeRel_of_isHomothetic {J J' : HodgeDomain}
   -- the four integral expansions
   have h1 : s ∈ (periodPair J).lattice := by
     have h1' := (hmem 1).mp (periodPair J').ω₁_mem_lattice
-    simpa using h1'
+    simpa using! h1'
   have h2 : s * period J' ∈ (periodPair J).lattice :=
     (hmem (period J')).mp (periodPair J').ω₂_mem_lattice
   have h3 : s⁻¹ ∈ (periodPair J').lattice := by
@@ -166,7 +166,7 @@ theorem rationalHodgeRel_of_isHomothetic {J J' : HodgeDomain}
     have hp' : period (rationalConjugateHodgePoint (integralMatrixPoint z) J) =
         (((k₄ : ℤ) : ℂ) * period J - ((-k₃ : ℤ) : ℂ)) /
           (((k₁ : ℤ) : ℂ) - ((-k₂ : ℤ) : ℂ) * period J) := by
-      simpa [z, rationalToRealGL2_integralMatrixPoint, integralMatrixToReals] using hp
+      simpa [z, rationalToRealGL2_integralMatrixPoint, integralMatrixToReals] using! hp
     have hden : ((k₁ : ℤ) : ℂ) - ((-k₂ : ℤ) : ℂ) * period J ≠ 0 := by
       intro hcon
       refine hs ?_
@@ -216,7 +216,7 @@ theorem gl2ZHatLevelJLinePoint_injective : Function.Injective gl2ZHatLevelJLineP
   intro x y h
   refine gl2ZHatLevelPeriodLatticeModuliClass_injective (moduliClass_injective ?_)
   have := congrArg complexPointsEquivModuli h
-  simpa [gl2ZHatLevelJLinePoint, jLinePoint] using this
+  simpa [gl2ZHatLevelJLinePoint, jLinePoint] using! this
 
 end StandardModularLatticeHomothetyRigidity
 end VasiuICM

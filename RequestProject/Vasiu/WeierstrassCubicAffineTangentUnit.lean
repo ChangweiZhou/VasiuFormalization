@@ -37,7 +37,7 @@ theorem affineSection_comp_eq_inverse_of_tangent_zero
       simp only [map_sub, map_neg, map_mul, f.commutes,
         Algebra.algebraMap_self, RingHom.id_apply]
       have hd' : 2 * k (f (affineY W)) + k W.a₁ * k (f (affineX W)) + k W.a₃ = 0 := by
-        simpa only [map_add, map_mul, map_ofNat] using hd
+        simpa only [map_add, map_mul, map_ofNat] using! hd
       linear_combination hd'
   simp only [affineAlgSection, Category.assoc, projectiveNegation_affine]
   simp only [affineNegation, ← Category.assoc, ← Spec.map_comp]
@@ -59,7 +59,7 @@ theorem isUnit_tangent_denominator_of_disjoint_inverse
   apply Set.disjoint_iff_forall_ne.mp hdis
     ⟨(Spec.map (CommRingCat.ofHom k)) z, rfl⟩
     ⟨(Spec.map (CommRingCat.ofHom k)) z, rfl⟩
-  simpa only [Scheme.Hom.comp_apply] using hz
+  simpa only [Scheme.Hom.comp_apply] using! hz
 
 end VasiuICM.WeierstrassCubic
 

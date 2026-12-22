@@ -84,7 +84,7 @@ theorem selectedFactor_faithful (sec : C →ₐ[R] V) [FaithfulSMul R V] :
   rw [faithfulSMul_iff_algebraMap_injective]
   intro x y hxy
   apply (faithfulSMul_iff_algebraMap_injective R V).mp inferInstance
-  simpa using congrArg (selectedCompletedFactorSection (P := P) sec) hxy
+  simpa using! congrArg (selectedCompletedFactorSection (P := P) sec) hxy
 
 /-
 **One-factor product equivalence (§10).**  If the henselian decomposition
@@ -201,7 +201,7 @@ noncomputable def completedAlgebra_equiv_selectedFactor_prod
       rw [MulAction.mem_stabilizer_iff]
       exact heq.symm
     rw [hs] at hmem
-    exact hq (by simpa using hmem)
+    exact hq (by simpa using! hmem)
   let pairHom : C →ₐ[R] P.Factor i × P.Factor i :=
     (P.factorProjection i).prod
       ((F.factorEquiv (ρ q) i).symm.toAlgHom.comp (P.factorProjection j))
@@ -254,7 +254,7 @@ theorem nonidentity_actsBySwap_under_selectedProductEquiv
   have hq_sq : ρ q * ρ q = 1 := by
     have hq_sq : q^2 = 1 := by
       rw [ ← hcard, pow_card_eq_one ];
-    simpa [ sq ] using congr_arg ρ hq_sq;
+    simpa [ sq ] using! congr_arg ρ hq_sq;
   have hq_sq : ∀ (x : C), P.factorProjection (F.factorPermutation (ρ q) (selectedFactorIndex sec)) (ρ q x) = (F.factorEquiv (ρ q) (selectedFactorIndex sec)) (P.factorProjection (selectedFactorIndex sec) x) := by
     grind +suggestions;
   simp +decide [ Prod.ext_iff, hq_sq ];

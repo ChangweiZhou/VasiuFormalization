@@ -19,7 +19,7 @@ private def gradedLocalizationForward : HomogeneousLocalization 𝒜 P →+* Hom
 
 private def gradedLocalizationBackward : HomogeneousLocalization ℬ Q →+* HomogeneousLocalization 𝒜 P :=
   HomogeneousLocalization.map ℬ 𝒜 e.symm.toRingHom
-    (fun b hb => (hPQ (e.symm b)).mpr (by simpa only [e.apply_symm_apply] using hb)) hi
+    (fun b hb => (hPQ (e.symm b)).mpr (by simpa only [e.apply_symm_apply] using! hb)) hi
 
 def homogeneousLocalizationGradedEquiv :
     HomogeneousLocalization 𝒜 P ≃+* HomogeneousLocalization ℬ Q :=

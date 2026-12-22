@@ -41,7 +41,7 @@ theorem affineAutInvariantQuotientGraphs_isIso
     change X.isoSpec.inv ≫ (ρ g⁻¹).hom.left ≫ X.isoSpec.hom =
       Spec.map (CommRingCat.ofHom (affineAutSectionsRingMap p ρ g).toRingHom)
     have hh := congrArg (fun f => f ≫ X.isoSpec.hom) (affineAutSectionsRingMap_spec p ρ g)
-    simpa only [Category.assoc,Iso.inv_hom_id,Category.comp_id] using hh.symm
+    simpa only [Category.assoc,Iso.inv_hom_id,Category.comp_id] using! hh.symm
   have hb := bijective_of_surjective_invariant_torsorMap O Γ(X,⊤) G
     (affineAutSections_invariant_torsorMap_surjective p ρ l hlfst hlsnd hd)
   letI : IsIso (Sigma.desc s) := torsorMap_graphs_isIso_of_bijective
@@ -56,7 +56,7 @@ theorem affineAutInvariantQuotientGraphs_isIso
   have hh : Sigma.desc (affineAutInvariantQuotientGraph p ρ) =
       inv M ≫ Sigma.desc s ≫ inv F := by
     have ht := congrArg (fun f => inv M ≫ f ≫ inv F) he
-    simpa only [Category.assoc,IsIso.inv_hom_id_assoc,IsIso.hom_inv_id,Category.comp_id] using ht
+    simpa only [Category.assoc,IsIso.inv_hom_id_assoc,IsIso.hom_inv_id,Category.comp_id] using! ht
   rw [hh]
   infer_instance
 

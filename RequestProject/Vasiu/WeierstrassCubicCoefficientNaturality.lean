@@ -24,7 +24,7 @@ private theorem affineQuotientMap_constant (a : A) :
     affineQuotientMap W (Polynomial.C (Polynomial.C a)) =
       algebraMap A (AffineCoordinateRing W) a := by
   have h := (Ideal.Quotient.mkₐ A (affineIdeal W)).commutes a
-  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using h
+  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using! h
 
 private theorem dehomogenize_coefficient_quotient :
     (affineCoefficientMap W f).comp ((affineQuotientMap W).comp dehomogenize) =
@@ -72,7 +72,7 @@ private theorem yQuotientMap_constant (a : A) :
     yQuotientMap W (Polynomial.C (Polynomial.C a)) =
       algebraMap A (YAffineRing W) a := by
   have h := (Ideal.Quotient.mkₐ A (yIdeal W)).commutes a
-  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using h
+  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using! h
 
 private theorem yDehomogenize_coefficient_quotient :
     (yAffineCoefficientMap W f).comp ((yQuotientMap W).comp yDehomogenize) =

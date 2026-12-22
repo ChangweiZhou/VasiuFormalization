@@ -52,7 +52,7 @@ lemma pair_glue {T A B : X.Opens} (hAT : A ≤ T) (hBT : B ≤ T)
     · exact hab
     · have h := congrArg (N.presheaf.map
         (homOfLE (show B ⊓ A ≤ A ⊓ B from le_inf inf_le_right inf_le_left)).op) hab
-      simpa only [res_comp] using h.symm
+      simpa only [res_comp] using! h.symm
     · rfl
   obtain ⟨z,hz,_⟩ := F.existsUnique_gluing' cover T (fun i => homOfLE (hle i)) hcov t ht
   exact ⟨z,hz false,hz true⟩
@@ -120,13 +120,13 @@ lemma glueSection_naturality {A B : X.Opens} (hAB : A ≤ B) (s : Γ(M,B)) :
       (glueSection_left f g hcover hfg B s)
     rw [f.naturality] at hn
     simp only [res_comp] at hn
-    simpa only [glueSection_left, res_comp] using hn
+    simpa only [glueSection_left, res_comp] using! hn
   · have hn := congrArg (N.presheaf.map
       (homOfLE (show A ⊓ V ≤ B ⊓ V from inf_le_inf_right V hAB)).op)
       (glueSection_right f g hcover hfg B s)
     rw [g.naturality] at hn
     simp only [res_comp] at hn
-    simpa only [glueSection_right, res_comp] using hn
+    simpa only [glueSection_right, res_comp] using! hn
 
 def gluedHom : M ⟶ N where
   val :=

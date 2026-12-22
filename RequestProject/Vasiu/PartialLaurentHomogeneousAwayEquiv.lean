@@ -16,7 +16,7 @@ theorem partialLaurentHomogeneousAwayMap_monomial_preimage
   obtain ⟨n,d,hd,hp⟩ := partialLaurentWeightZero_homogeneousNumerator N J R e he r
   have hp' : MvPolynomial.monomial d r ∈
       MvPolynomial.homogeneousSubmodule (Fin N) R (n • J.card) := by
-    simpa only [smul_eq_mul] using hp
+    simpa only [smul_eq_mul] using! hp
   let u := HomogeneousLocalization.Away.mk _
     (partialLaurentDenominator_homogeneous N J R) n (MvPolynomial.monomial d r) hp'
   refine ⟨u,?_⟩

@@ -77,7 +77,7 @@ theorem idealNormalKernelMorphism_eq_zero
     ext i
     have he := congrArg (fun z : K => (z:A)) (congrFun hx0 (j,i))
     change (c).repr (d (b j)) i = 0 at he
-    simpa only [LinearMap.zero_apply,map_zero,Finsupp.zero_apply] using he
+    simpa only [LinearMap.zero_apply,map_zero,Finsupp.zero_apply] using! he
   refine ⟨hd0,?_⟩
   apply LinearMap.ext
   intro q

@@ -142,8 +142,8 @@ instance instIsIsoPiecesDesc : IsIso (piecesDesc φ hφ) := by
       exact disjoint_compl_right
     intro i j hij
     cases i <;> cases j <;> simp only [ne_eq, not_true_eq_false] at hij ⊢
-    · simpa [Function.onFun] using haux.symm
-    · simpa [Function.onFun] using haux
+    · simpa [Function.onFun] using! haux.symm
+    · simpa [Function.onFun] using! haux
   haveI hsurj : Surjective (piecesDesc φ hφ) := by
     apply Surjective.sigmaDesc_of_union_range_eq_univ
     rw [Set.eq_univ_iff_forall]
@@ -208,7 +208,7 @@ theorem ambientOpens_disjoint :
       ((ambientOpens φ hφ N haH false : Ma.Opens) : Set Ma) := by
   have h := N.opens_pairwise fa haH (pieces φ hφ) (splitting φ hφ)
     (show (true : Bool) ≠ false by decide)
-  simpa [← TopologicalSpace.Opens.coe_disjoint] using h
+  simpa [← TopologicalSpace.Opens.coe_disjoint] using! h
 
 theorem ambientOpens_true_eq_compl :
     ((ambientOpens φ hφ N haH true : Ma.Opens) : Set Ma) =

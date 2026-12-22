@@ -9,9 +9,9 @@ namespace VasiuICM.TwoPatchGroupReflection
     (e : G.carrier ≅ H.carrier) (he : e.hom ≫ H.hom = G.hom) (c : T' ⟶ T) :
     (G.baseChange c).carrier ≅ (H.baseChange c).carrier where
   hom := pullback.map G.hom c H.hom c e.hom (𝟙 T') (𝟙 T)
-    (by simpa using he.symm) (by simp)
+    (by simpa using! he.symm) (by simp)
   inv := pullback.map H.hom c G.hom c e.inv (𝟙 T') (𝟙 T)
-    (by simpa only [Category.comp_id] using
+    (by simpa only [Category.comp_id] using!
       (show e.inv ≫ G.hom = H.hom by rw [← he, ← Category.assoc, e.inv_hom_id, Category.id_comp]).symm)
     (by simp)
   hom_inv_id := by

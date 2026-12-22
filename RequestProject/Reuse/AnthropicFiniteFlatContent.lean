@@ -70,7 +70,7 @@ theorem map_eq_zero_of_forall_contentIdeal [Algebra A B] [Module.Projective A B]
     χ b = 0 := by
   obtain ⟨s, hs⟩ := Module.projective_def'.mp ‹Module.Projective A B›
   have hb' : Finsupp.linearCombination A id (s b) = b := by
-    simpa using LinearMap.congr_fun hs b
+    simpa using! LinearMap.congr_fun hs b
   rw [← hb', Finsupp.linearCombination_apply, Finsupp.sum, map_sum]
   refine Finset.sum_eq_zero fun p _ => ?_
   rw [id, Algebra.smul_def, map_mul]
@@ -175,7 +175,7 @@ theorem contentIdeal_map_localization (r : A) [IsLocalization.Away r Aᵣ] (φ :
       rw [map_add]; exact Ideal.add_mem _ (hy ψ' hψ') (hz ψ' hψ')
     · intro c y _ hy ψ' hψ'
       have := hy (ψ'.comp (AddMonoidHom.mulLeft c)) (hψ'.comp_mulLeft c)
-      simpa [smul_eq_mul] using this
+      simpa [smul_eq_mul] using! this
 
 end Localization
 
@@ -402,7 +402,7 @@ theorem tmul_eq_zero (U : T.affineOpens) (W : T'.Opens) (hW : IsAffineOpen W) (h
   have h3 : ιR b = 0 :=
     apply_eq_zero_of_lift (U.2.preimage g) ιR (pullback.fst g h) (pullback.lift _ _ comm)
       (pullback.lift_fst _ _ _) hb
-  simpa [ιR, Algebra.TensorProduct.includeRight_apply] using h3
+  simpa [ιR, Algebra.TensorProduct.includeRight_apply] using! h3
 
 omit [IsClosedImmersion i] in
 

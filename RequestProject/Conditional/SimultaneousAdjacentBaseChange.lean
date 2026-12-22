@@ -296,7 +296,7 @@ theorem isInvariant_simultaneousBaseChange_orderTwo [Fintype Q]
       MulSemiringAction.compHom _ (simultaneousBaseChangeAction (A := A) (A' := A') ρ)
     Algebra.IsInvariant (TensorProduct A A' B₀) (TensorProduct A A' B₁) Q := by
   apply isInvariant_simultaneousBaseChange_of_card_isUnit ρ hInv
-  simpa [hcard] using hTwo
+  simpa [hcard] using! hTwo
 
 /-! ## Module finiteness on the exact carrier -/
 
@@ -402,7 +402,7 @@ theorem injective_simultaneousBaseChange_of_flat [Module.Flat A A']
       ((IsScalarTower.toAlgHom A B₀ B₁).toLinearMap : B₀ →ₗ[A] B₁) := by
     intro x y hxy
     apply hf
-    simpa [IsScalarTower.coe_toAlgHom'] using hxy
+    simpa [IsScalarTower.coe_toAlgHom'] using! hxy
   have hlt := Module.Flat.lTensor_preserves_injective_linearMap
     (M := A') ((IsScalarTower.toAlgHom A B₀ B₁).toLinearMap : B₀ →ₗ[A] B₁) hf'
   have hcoe : ∀ x : TensorProduct A A' B₀,

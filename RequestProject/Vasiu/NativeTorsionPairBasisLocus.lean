@@ -46,7 +46,7 @@ theorem torsionPairBasisLocusSplit_over :
       (G.torsionPairBasisLocus n).ι)
     (FiniteEtaleSectionLocus.labelLocusIso_component (G.torsionPairKernelMap n)
       (G.torsionPairLabel n) (G.torsionPairLabel_snd n) i)
-  simpa only [Category.assoc] using hc.trans
+  simpa only [Category.assoc] using! hc.trans
     (FiniteEtaleSectionLocus.labelLocusSection_snd (G.torsionPairKernelMap n)
       (G.torsionPairLabel n) (G.torsionPairLabel_snd n) i)
 

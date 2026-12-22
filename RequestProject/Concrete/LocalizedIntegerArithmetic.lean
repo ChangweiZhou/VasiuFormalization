@@ -32,7 +32,7 @@ theorem intLocalizedAt_residue_charP : CharP (ResidueField (IntLocalizedAt p hp)
     exact Ideal.subset_span (by simp)
   have hz : residue (IntLocalizedAt p hp) (p : IntLocalizedAt p hp) = 0 :=
     (Ideal.Quotient.eq_zero_iff_mem).mpr hm
-  simpa only [map_natCast] using hz
+  simpa only [map_natCast] using! hz
 
 end VasiuICM
 #print axioms VasiuICM.intLocalizedAt_charZero

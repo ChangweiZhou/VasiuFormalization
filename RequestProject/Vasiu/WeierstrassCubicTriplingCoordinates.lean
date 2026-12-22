@@ -186,7 +186,7 @@ def HZ (a1 a3 : A) : MvPolynomial (Fin 3) A :=
 
 private theorem monomial_homogeneous (r : A) (i j k : ℕ) (h : i + j + k = 9) :
     (C r * (X (0 : Fin 3) ^ i * X 1 ^ j * X 2 ^ k)).IsHomogeneous 9 := by
-  simpa only [h] using (((isHomogeneous_X_pow (R := A) (0 : Fin 3) i).mul
+  simpa only [h] using! (((isHomogeneous_X_pow (R := A) (0 : Fin 3) i).mul
     (isHomogeneous_X_pow (1 : Fin 3) j)).mul
     (isHomogeneous_X_pow (2 : Fin 3) k)).C_mul r
 

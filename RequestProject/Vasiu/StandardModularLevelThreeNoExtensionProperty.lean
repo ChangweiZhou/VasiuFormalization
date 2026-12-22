@@ -134,7 +134,7 @@ theorem exists_levelThreePoint_inverse (P : F) (hP : P ≠ 0) (h6 : (6 : F) ≠ 
         linear_combination (-3 * (ze ^ 2 - ze - 1)) * hrel
       rw [hcoord] at hkey
       exact ne_zero_of_coord_one_ne_zero (a := -(3 + P)) (b := (-6 : F))
-        (by simpa using h6) hkey.symm
+        (by simpa using! h6) hkey.symm
     · -- the smoothness factor
       intro h
       have hkey : s ^ 3 * ((3 * ((ze ^ 2 - 1) * s⁻¹) - 1) ^ 3
@@ -273,7 +273,7 @@ theorem exists_descent_of_hasExtensionProperty
   have hcancel : Spec.map φ ≫ Spec.map (CommRingCat.ofHom (coordMap O (FractionRing O)))
       = Spec.map (CommRingCat.ofHom (coordMap O (FractionRing O))) ≫ v := by
     refine (Iso.cancel_iso_hom_left (genericFibreIso O) _ _).mp ?_
-    simpa only [Category.assoc, Iso.inv_hom_id_assoc] using hproj
+    simpa only [Category.assoc, Iso.inv_hom_id_assoc] using! hproj
   rw [← Spec.map_comp] at hcancel
   obtain ⟨w, hw⟩ := exists_ringHom_of_specMap_comp
     (CommRingCat.ofHom (coordMap O (FractionRing O)) ≫ φ)
@@ -356,7 +356,7 @@ theorem irreducible_polynomial_fractionRing :
     exact ⟨by norm_num, by norm_num⟩
   · intro x hx
     have hx' : x ^ 2 + x + 1 = 0 := by
-      simpa [polynomial, Polynomial.IsRoot] using hx
+      simpa [polynomial, Polynomial.IsRoot] using! hx
     have := congrArg (genericBaseToRat p hp) hx'
     simp only [map_add, map_pow, map_one, map_zero] at this
     exact StandardModularComponentField.no_rational_root _ this

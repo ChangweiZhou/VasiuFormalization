@@ -51,7 +51,7 @@ theorem subschemeι_app_toModulesι (U : X.Opens) (s : Γ(I.toModules, U)) :
   have h := congrArg (fun f => Scheme.Modules.Hom.app f U s)
     I.toModulesι_toSubschemeModules
   simpa only [Scheme.Modules.Hom.comp_app, Scheme.Modules.Hom.zero_app,
-    CategoryTheory.comp_apply, toSubschemeModules_app] using h
+    CategoryTheory.comp_apply, toSubschemeModules_app] using! h
 
 end AlgebraicGeometry.Scheme.IdealSheafData
 

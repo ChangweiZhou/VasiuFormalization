@@ -20,11 +20,11 @@ noncomputable def periodPair (J : HodgeDomain) : PeriodPair where
     have him := congrArg Complex.im h
     have ht : t = 0 := by
       have hprod : t * (period J).im = 0 := by
-        simpa using him
+        simpa using! him
       exact (mul_eq_zero.mp hprod).resolve_right (period_im_ne_zero J)
     have hre := congrArg Complex.re h
     refine ⟨?_, ht⟩
-    simpa [ht] using hre
+    simpa [ht] using! hre
 
 theorem periodPair_ω₁ (J : HodgeDomain) :
     (periodPair J).ω₁ = 1 := rfl
@@ -38,7 +38,7 @@ noncomputable def periodLattice (J : HodgeDomain) : Submodule ℤ ℂ :=
 theorem periodLattice_mem_iff (J : HodgeDomain) (z : ℂ) :
     z ∈ periodLattice J ↔
       ∃ m n : ℤ, m * (1 : ℂ) + n * period J = z := by
-  simpa [periodLattice, periodPair] using
+  simpa [periodLattice, periodPair] using!
     (PeriodPair.mem_lattice (L := periodPair J) (x := z))
 
 abbrev IntegralRealMatrixGL2 := Matrix.GeneralLinearGroup (Fin 2) ℝ
@@ -73,7 +73,7 @@ private theorem complex_denominator_cancel
         ((d : ℂ) - (c : ℂ) * τ))) *
       ((d : ℂ) - (c : ℂ) * τ) = 1 := by
   have hden' : (d : ℂ) - τ * (c : ℂ) ≠ 0 := by
-    simpa [mul_comm] using hden
+    simpa [mul_comm] using! hden
   field_simp [hden, hden']
   linear_combination h11 - τ * h10
 
@@ -96,7 +96,7 @@ theorem scaled_periodLattice_mem
   have hperiod' : period K =
       (((a : ℝ) : ℂ) * period J - (b : ℂ)) /
         (((d : ℝ) : ℂ) - (c : ℂ) * period J) := by
-    simpa [K, a, b, c, d, hmatrix, integralMatrixToReals] using hperiod
+    simpa [K, a, b, c, d, hmatrix, integralMatrixToReals] using! hperiod
   apply (periodLattice_mem_iff J _).2
   refine ⟨m * d - n * b, n * a - m * c, ?_⟩
   change ((m * d - n * b : ℤ) : ℂ) * (1 : ℂ) +
@@ -108,7 +108,7 @@ theorem scaled_periodLattice_mem
     have hz : period K = 0 := by rw [hperiod', h]; simp
     exact period_im_ne_zero K (by simp [hz])
   have hden' : ((d : ℝ) : ℂ) - period J * (c : ℂ) ≠ 0 := by
-    simpa [mul_comm] using hden
+    simpa [mul_comm] using! hden
   have hfactor (x : ℂ) :
       (d : ℂ) * x - (c : ℂ) * period J * x =
         ((d : ℂ) - (c : ℂ) * period J) * x := by
@@ -162,17 +162,17 @@ theorem scaled_periodLattice_mem_iff
     have hperiod' : period K =
         (((a : ℝ) : ℂ) * period J - (b : ℂ)) /
           (((d : ℝ) : ℂ) - (c : ℂ) * period J) := by
-      simpa [K, a, b, c, d, hmatrix, integralMatrixToReals] using hperiod
+      simpa [K, a, b, c, d, hmatrix, integralMatrixToReals] using! hperiod
     have hden : ((d : ℝ) : ℂ) - (c : ℂ) * period J ≠ 0 := by
       intro h
       have hz : period K = 0 := by rw [hperiod', h]; simp
       exact period_im_ne_zero K (by simp [hz])
     have h11 : e * b + f * d = 1 := by
       have h := congrArg (fun M : Matrix (Fin 2) (Fin 2) ℤ => M 1 1) z.inv_val
-      simpa [Matrix.mul_apply, Fin.sum_univ_two, e, f, a, b, c, d] using h
+      simpa [Matrix.mul_apply, Fin.sum_univ_two, e, f, a, b, c, d] using! h
     have h10 : e * a + f * c = 0 := by
       have h := congrArg (fun M : Matrix (Fin 2) (Fin 2) ℤ => M 1 0) z.inv_val
-      simpa [Matrix.mul_apply, Fin.sum_univ_two, e, f, a, b, c, d] using h
+      simpa [Matrix.mul_apply, Fin.sum_univ_two, e, f, a, b, c, d] using! h
     have h11C : (e : ℂ) * (b : ℂ) + (f : ℂ) * (d : ℂ) = 1 := by
       exact_mod_cast h11
     have h10C : (e : ℂ) * (a : ℂ) + (f : ℂ) * (c : ℂ) = 0 := by
@@ -182,7 +182,7 @@ theorem scaled_periodLattice_mem_iff
             (((z⁻¹ : IntegralMatrixGL2) 1 0 : ℤ) : ℂ) * period K) *
           (((z 1 1 : ℤ) : ℂ) - ((z 1 0 : ℤ) : ℂ) * period J) = 1 := by
       rw [hperiod']
-      simpa [a, b, c, d, e, f] using
+      simpa [a, b, c, d, e, f] using!
         complex_denominator_cancel a b c d e f (period J) hden h11C h10C
     have hwK :
         ((((z⁻¹ : IntegralMatrixGL2) 1 1 : ℤ) : ℂ) -

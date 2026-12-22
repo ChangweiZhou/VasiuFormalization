@@ -75,7 +75,7 @@ theorem localMarkedClassifier_compatible :
   intro k
   have h := markedClassifierMorphism_compare R (P i) (P j) (l i j k) (r i j k) (hP i j k)
   rw [hl i j k, hr i j k] at h
-  simpa only [Category.assoc] using h
+  simpa only [Category.assoc] using! h
 
 /-- The classifier glued from genuine local marked Weierstrass presentations. -/
 def localMarkedClassifier : X ⟶ Spec (CommRingCat.of (CoordinateRing R)) :=

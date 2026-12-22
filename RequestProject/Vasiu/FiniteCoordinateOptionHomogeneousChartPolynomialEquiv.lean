@@ -26,7 +26,7 @@ theorem optionChartAwayToPolynomial_mk
     (hp : p ∈ MvPolynomial.homogeneousSubmodule (Option ι) R (n • (1 : ℕ))) :
     optionChartAwayToPolynomial (Away.mk _ (MvPolynomial.isHomogeneous_X R none) n p hp) =
       MvPolynomial.eval₂Hom MvPolynomial.C (fun i : Option ι => i.elim 1 MvPolynomial.X) p := by
-  simpa only [optionChartAwayToPolynomial,Option.elim_none,one_pow,one_mul] using
+  simpa only [optionChartAwayToPolynomial,Option.elim_none,one_pow,one_mul] using!
     polynomialCoordinateAwayEvaluation_mk_spec
       (MvPolynomial.C : R →+* MvPolynomial ι R)
       (fun i : Option ι => i.elim 1 MvPolynomial.X) none isUnit_one n p hp
@@ -37,7 +37,7 @@ theorem optionChartAwayToPolynomial_mk
   have hC : polynomialCoordinateAwayConstants (none : Option ι) r =
       Away.mk (MvPolynomial.homogeneousSubmodule (Option ι) R)
         (MvPolynomial.isHomogeneous_X R none) 0 (MvPolynomial.C r)
-        (by simpa using MvPolynomial.isHomogeneous_C (σ := Option ι) r) := by
+        (by simpa using! MvPolynomial.isHomogeneous_C (σ := Option ι) r) := by
     apply HomogeneousLocalization.val_injective _
     change Localization.mk (MvPolynomial.C r)
       (1 : Submonoid.powers (MvPolynomial.X (none : Option ι))) =
@@ -89,7 +89,7 @@ theorem optionChartAwayToPolynomial_rightInverse :
     | some i => simp
   rw [hc,ha]
   exact polynomialCoordinateAway_homogeneous_eval p n
-    (by simpa only [smul_eq_mul,mul_one] using hp) none
+    (by simpa only [smul_eq_mul,mul_one] using! hp) none
 
 def optionHomogeneousChartPolynomialEquiv : OptionHomogeneousChartAway ι R ≃+* MvPolynomial ι R :=
   { optionChartAwayToPolynomial with

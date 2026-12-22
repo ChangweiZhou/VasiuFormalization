@@ -78,14 +78,14 @@ theorem base_relation : bBase ^ 3 = (bBase + cBase) ^ 3 := by
     Ideal.subset_span (Set.mem_singleton levelRelation)
   have hzero : (Ideal.Quotient.mk levelIdeal) levelRelation = 0 :=
     Ideal.Quotient.eq_zero_iff_mem.mpr hmem
-  simpa [levelRelation, bBase, cBase] using sub_eq_zero.mp hzero
+  simpa [levelRelation, bBase, cBase] using! sub_eq_zero.mp hzero
 
 /-- The same relation in the localized fine-level coordinate ring. -/
 theorem coordinate_relation : b ^ 3 = (b + c) ^ 3 := by
   have h := congrArg
     (fun x : AffineRing => algebraMap AffineRing CoordinateRing x)
     base_relation
-  simpa only [b, c, map_pow, map_add] using h
+  simpa only [b, c, map_pow, map_add] using! h
 
 /-- The fixed rational affine scheme defined by the explicit level-three
 coordinate ring. -/

@@ -125,7 +125,7 @@ theorem qMap_b : qMap w b = algebraMap K (Comp w) (lam w) * qMap w c := by
   have heq := congrArg (algebraMap K (Comp w)) he
   simp only [map_mul, map_sub, map_one] at heq
   have hu : IsUnit (1 - algebraMap K (Comp w) w) := by
-    simpa only [map_sub, map_one] using
+    simpa only [map_sub, map_one] using!
       (isUnit_iff_ne_zero.mpr (one_sub_ne_zero hw)).map (algebraMap K (Comp w))
   apply hu.mul_left_cancel
   calc

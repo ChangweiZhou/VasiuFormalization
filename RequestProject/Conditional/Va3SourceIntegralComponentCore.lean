@@ -568,10 +568,10 @@ noncomputable def extendedActionAut (gamma : Gamma) :
     { hom := (extendedActionMap T f hsm hep rho gamma).1
       inv := (extendedActionMap T f hsm hep rho gamma⁻¹).1
       hom_inv_id := by
-        simpa [extendedActionMap_one] using
+        simpa [extendedActionMap_one] using!
           (extendedActionMap_mul T f hsm hep rho gamma⁻¹ gamma).symm
       inv_hom_id := by
-        simpa [extendedActionMap_one] using
+        simpa [extendedActionMap_one] using!
           (extendedActionMap_mul T f hsm hep rho gamma gamma⁻¹).symm }
   exact Over.isoMk e (extendedActionMap T f hsm hep rho gamma).2
 
@@ -734,7 +734,7 @@ theorem targetAction_semilinear (C : Va3GenericComponentComparison D E)
           E.base.genericMap) =
       Limits.pullback.snd xK E.base.genericMap ≫ E.base.genericMap := by
     rw [← Category.assoc, he]
-  simpa only [targetAction] using
+  simpa only [targetAction] using!
     (transportAction_semilinear C.targetComponentBaseChangeIso he heK
       (E.genericBaseChangeAction xK) E.genericAction
       (fun τ => E.genericBaseChangeAction_toHom_snd xK τ) σ)
@@ -783,7 +783,7 @@ theorem coverAction_semilinear (C : Va3GenericComponentComparison D E)
       (C.targetComponent.inclusion ≫ E.targetGenericOverExtensionStruct) ≫
         E.base.genericMap := by
     rw [← Category.assoc, he]
-  simpa only [coverAction] using
+  simpa only [coverAction] using!
     (transportAction_semilinear C.comparison.iso he heK C.targetAction
       E.genericAction C.targetAction_semilinear σ)
 
@@ -1015,7 +1015,7 @@ theorem genericAction_semilinear (I : Va3SourceIntegralComponent D E C)
       (C.coverComponent.inclusion ≫ E.coverGenericOverExtensionStruct) ≫
         E.base.genericMap := by
     rw [← Category.assoc, he]
-  simpa only [genericAction] using
+  simpa only [genericAction] using!
     (Va3GenericComponentComparison.transportAction_semilinear
       I.genericIso.symm he heK C.coverAction E.genericAction
       C.coverAction_semilinear sigma)
@@ -1705,10 +1705,10 @@ noncomputable def componentAut
     { hom := I.componentSemilinearMap A sigma
       inv := I.componentSemilinearMap A sigma⁻¹
       hom_inv_id := by
-        simpa [I.componentSemilinearMap_one A] using
+        simpa [I.componentSemilinearMap_one A] using!
           (I.componentSemilinearMap_mul A sigma⁻¹ sigma).symm
       inv_hom_id := by
-        simpa [I.componentSemilinearMap_one A] using
+        simpa [I.componentSemilinearMap_one A] using!
           (I.componentSemilinearMap_mul A sigma sigma⁻¹).symm }
   exact Over.isoMk e (by
     change I.componentSemilinearMap A sigma ≫

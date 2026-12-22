@@ -112,7 +112,7 @@ lemma mem_sectionBasisLocus_iff_ranges (s : S) :
     exact ((not_mem_sectionBasisBad_iff a x).mpr (hs x hxs)) hx
 
 lemma section_apply_base (i : ι) (s : S) : f (a i s) = s := by
-  simpa only [Scheme.Hom.comp_apply] using
+  simpa only [Scheme.Hom.comp_apply] using!
     congrArg (fun g : S ⟶ S => g s) (ha i)
 
 lemma mem_range_section_iff (i : ι) (x : X) :
@@ -129,8 +129,8 @@ lemma mem_sectionBasisLocus_iff (s : S) :
       ∀ x : X, f x = s → ∃! i, a i s = x := by
   rw [mem_sectionBasisLocus_iff_ranges]
   constructor <;> intro h x hx
-  · simpa only [mem_range_section_iff f a ha, hx] using h x hx
-  · simpa only [mem_range_section_iff f a ha, hx] using h x hx
+  · simpa only [mem_range_section_iff f a ha, hx] using! h x hx
+  · simpa only [mem_range_section_iff f a ha, hx] using! h x hx
 
 lemma sectionBasisLocus_injective (s : S) (hs : s ∈ sectionBasisLocus f a ha) :
     Function.Injective (fun i => a i s) := by
@@ -193,7 +193,7 @@ lemma sectionBasisLocusSection_cover
   obtain ⟨i, hi, _⟩ := (mem_sectionBasisLocus_iff f a ha _).mp y.property _ hf
   refine ⟨i, y, ?_⟩
   apply (pullback.fst f (sectionBasisLocus f a ha).ι).isOpenEmbedding.injective
-  simpa only [← Scheme.Hom.comp_apply, sectionBasisLocusSection_fst] using hi
+  simpa only [← Scheme.Hom.comp_apply, sectionBasisLocusSection_fst] using! hi
 
 lemma sectionBasisLocusSection_disjoint :
     Pairwise fun i j => Disjoint (Set.range (sectionBasisLocusSection f a ha i))

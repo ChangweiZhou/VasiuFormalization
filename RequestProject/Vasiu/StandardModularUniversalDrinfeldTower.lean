@@ -81,7 +81,7 @@ instance : IsDirected (UnitDrinfeldLevel R) (· ≤ ·) where
     let k : UnitDrinfeldLevel R :=
       ⟨i.val * j.val, le_trans i.two_le
           (Nat.le_mul_of_pos_right _ (lt_of_lt_of_le (by decide : 0 < 2) j.two_le)),
-        by simpa only [Nat.cast_mul] using i.isUnit.mul j.isUnit⟩
+        by simpa only [Nat.cast_mul] using! i.isUnit.mul j.isUnit⟩
     exact ⟨k, dvd_mul_right _ _, dvd_mul_left _ _⟩
 
 instance [Nonempty (UnitDrinfeldLevel R)] : Nonempty (universalDrinfeldTower R).Index :=

@@ -136,7 +136,7 @@ theorem ker_wittTruncate_le_ker_residue {n : ℕ} (hn : 0 < n) :
     RingHom.ker (wittTruncate p k n) ≤ RingHom.ker (WittBase.residue p k) := by
   intro x hx
   rw [wittTruncate_eq, WittVector.mem_ker_truncate] at hx
-  simpa [RingHom.mem_ker] using hx 0 hn
+  simpa [RingHom.mem_ker] using! hx 0 hn
 
 /-- **The reduction `W_n(k) ↠ k`** (for `n ≥ 1`), obtained from the reduction
 `W(k) ↠ k` of Va3 5.4.1 by the universal property of the surjection

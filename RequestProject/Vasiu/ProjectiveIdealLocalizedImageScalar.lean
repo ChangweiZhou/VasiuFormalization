@@ -19,7 +19,7 @@ theorem homogeneousQuotientLocalizedChartMap_constants
   change homogeneousQuotientLocalizedChartMap J i
     (homogeneousPolynomialChartElement 0 (MvPolynomial.C r)
       (MvPolynomial.isHomogeneous_C σ r) i) = _
-  simpa only [pow_zero,one_mul] using h
+  simpa only [pow_zero,one_mul] using! h
 
 /-- This action is defined directly from the original localization map,
 not by transporting an action through a chosen section equivalence. -/

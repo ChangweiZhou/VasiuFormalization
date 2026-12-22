@@ -229,7 +229,7 @@ theorem coverToAdjointHom_deck_invariant :
   refine RingHom.ext fun x => ?_
   have hx : sigmaRingHom (x : CoordinateRing) = (x : CoordinateRing) :=
     (mem_adjointSubalgebra_iff _).mp x.2
-  simpa [coverRingHom] using hx
+  simpa [coverRingHom] using! hx
 
 /-- The cover-to-adjoint morphism is a morphism over the modular arithmetic
 generic base. -/
@@ -295,7 +295,7 @@ theorem coverToAdjointHom_not_isIso : ¬ IsIso coverToAdjointHom := by
   rw [← hψ, coverToAdjointHom, ← Spec.map_comp] at hid
   have hring : ψ ≫ coverRingHom = 𝟙 (CommRingCat.of CoordinateRing) := by
     apply Spec.map_inj.mp
-    simpa using hid
+    simpa using! hid
   have hc : (coverRingHom.hom (ψ.hom c) : CoordinateRing) = c :=
     congrArg (fun f : CoordinateRing →+* CoordinateRing => f c)
       (congrArg CommRingCat.Hom.hom hring)

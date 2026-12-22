@@ -20,7 +20,7 @@ theorem outerWeightedKernelMatrix_map_of_total {R S : Type*} [CommRing R] [CommR
   rw [outerWeightedKernelMatrix_eq,outerWeightedKernelMatrix_eq]
   ext i j
   have hh := congrArg (fun A : Matrix (Fin 2) (Fin 2) S => (n:S)*A i j) h
-  simpa only [Matrix.map_apply,Matrix.smul_apply,smul_eq_mul,map_mul,map_natCast] using hh
+  simpa only [Matrix.map_apply,Matrix.smul_apply,smul_eq_mul,map_mul,map_natCast] using! hh
 
 end VasiuICM
 #print axioms VasiuICM.outerWeightedKernelMatrix_eq

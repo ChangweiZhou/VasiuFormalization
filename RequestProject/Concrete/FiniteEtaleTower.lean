@@ -158,10 +158,10 @@ diagram, remembering the actual structure morphisms to the base. -/
 def overDiagram : T.Levelᵒᵖ ⥤ Over Y where
   obj i := Over.mk (T.toBase i.unop)
   map f := Over.homMk (T.transition (leOfHom f.unop)) (T.transition_over _)
-  map_id i := by ext; simpa using T.transition_id i.unop
+  map_id i := by ext; simpa using! T.transition_id i.unop
   map_comp f g := by
     ext
-    simpa using (T.transition_comp (leOfHom g.unop) (leOfHom f.unop)).symm
+    simpa using! (T.transition_comp (leOfHom g.unop) (leOfHom f.unop)).symm
 
 /-- The index category of a tower is actually cofiltered, hence connected —
 this is what makes limits of `Y`-schemes over it computable from limits of

@@ -18,6 +18,6 @@ theorem coefficientLocal_natCast_not_mem_pow
     (CoefficientParameterLocalRing R q) (Localization.AtPrime q)
     (coefficientParameterLocal_map_maximalIdeal R q h3)
     (n : CoefficientParameterLocalRing R q) k hn
-  simpa only [map_natCast] using h
+  simpa only [map_natCast] using! h
 end VasiuICM.StandardModularIntegralLevelThree
 #print axioms VasiuICM.StandardModularIntegralLevelThree.coefficientLocal_natCast_not_mem_pow

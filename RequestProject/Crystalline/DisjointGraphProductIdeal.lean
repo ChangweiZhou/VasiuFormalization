@@ -87,6 +87,6 @@ theorem prodKerGraph_eq_ker_of_isIso_sigmaDesc
     (sigmaOpenCover (fun _ : Fin r => T))
   change (⨅ i, (Sigma.ι (fun _ : Fin r => T) i ≫ (Sigma.desc b ≫ j)).ker) =
     (Sigma.desc b ≫ j).ker at h
-  simpa only [Sigma.ι_desc_assoc, hfac, Scheme.Hom.ker_comp_of_isIso] using h
+  simpa only [Sigma.ι_desc_assoc, hfac, Scheme.Hom.ker_comp_of_isIso] using! h
 
 end AlgebraicGeometry

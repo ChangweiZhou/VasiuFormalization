@@ -38,7 +38,7 @@ private theorem intrinsicThreeBasis_first_disjoint_origin
     simp only [RelativeGroupLaw.linCombOver, RelativeGroupLaw.nsmul_zero,
       RelativeGroupLaw.one_mul, CommGroupSchemeOver.toAnthropicRelativeGroupLaw_one]
     rfl
-  simpa only [hfirst, hzero] using hh
+  simpa only [hfirst, hzero] using! hh
 
 /-- An arbitrary intrinsic three-basis on the original globally presented
 elliptic cubic yields actual affine coordinates, with exact section equalities

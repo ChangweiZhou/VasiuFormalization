@@ -49,7 +49,7 @@ theorem cyclicTargetTorsionLabelMap_surjective
     change C.f i ≫ G.torsionPreimageToUpper H φ.left N 3 hN hkill ≫ G.torsionIncl (3*N) = _ at hmap
     rw [G.torsionPreimageToUpper_incl] at hmap
     have hh := congrArg (fun q => q u) hmap
-    simpa only [Scheme.Hom.comp_apply, hi, v, Equiv.apply_symm_apply] using hh
+    simpa only [Scheme.Hom.comp_apply, hi, v, Equiv.apply_symm_apply] using! hh
   have hv := G.torsionPreimage_upperIndex_second_killed H N φ hN A B hb e he x v (r i u) hx
   obtain ⟨z,c,hc⟩ := DrinfeldIndex.exists_cyclicTargetUpperIndex N v hv
   have him := G.cyclicTargetIndex_image_eq H N φ A B hA hB hker v z c hc

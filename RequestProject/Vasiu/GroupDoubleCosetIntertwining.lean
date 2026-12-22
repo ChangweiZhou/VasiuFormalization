@@ -11,7 +11,7 @@ theorem groupDoubleCoset_intertwining {G H : Type*} [Group G] [Group H]
   have hh := congrArg (fun z => F a * T⁻¹ * z * T⁻¹ * F d) h
   simp only [map_mul,map_inv] at hh
   group at hh
-  simpa only [zpow_neg_one] using hh.symm
+  simpa only [zpow_neg_one] using! hh.symm
 
 end VasiuICM
 #print axioms VasiuICM.groupDoubleCoset_intertwining

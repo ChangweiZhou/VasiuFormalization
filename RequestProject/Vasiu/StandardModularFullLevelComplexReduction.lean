@@ -152,7 +152,7 @@ theorem rationalHodgeQuotientToFull_toRational
       have hfinite_eq : (1 : FiniteAdelicGL2) =
           rationalToFiniteAdeles q * (1 : FiniteAdelicGL2) *
             (hk : FiniteAdelicGL2) := by
-        simpa using hfinite
+        simpa using! hfinite
       have hqf : rationalToFiniteAdeles q =
           (hk : FiniteAdelicGL2)⁻¹ := by
         calc

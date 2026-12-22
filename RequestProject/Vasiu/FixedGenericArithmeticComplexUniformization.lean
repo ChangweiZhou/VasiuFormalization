@@ -20,7 +20,7 @@ theorem complexToRationalBase_unique
     apply Quiver.Hom.unop_inj
     apply CommRingCat.hom_ext
     exact Subsingleton.elim _ _
-  simpa only [Scheme.Spec.map_preimage] using congrArg Scheme.Spec.map h
+  simpa only [Scheme.Spec.map_preimage] using! congrArg Scheme.Spec.map h
 
 /-- The arithmetic base point uses the native fraction-field coefficient map. -/
 def fixedGenericComplexBasePoint (p : ℕ) (hp : p.Prime) :

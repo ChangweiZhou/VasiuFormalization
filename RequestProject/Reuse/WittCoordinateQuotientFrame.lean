@@ -35,7 +35,7 @@ theorem wittCoordinateQuotient_relation_prime_le_jacobson (n : ℕ) :
     intro x hx
     rw [Set.mem_singleton_iff] at hx
     subst x
-    simpa only [Ideal.mem_comap,map_natCast] using hm hp
+    simpa only [Ideal.mem_comap,map_natCast] using! hm hp
 
 def wittCoordinateQuotientFrameData (n : ℕ) :
     FrobeniusFrameData p (S ⧸ J^n) (Ideal.span {Ideal.Quotient.mk (J^n) E})

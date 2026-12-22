@@ -38,7 +38,7 @@ include hover in
     pullback g (yOriginSection V) ≅ pullback g (yOriginSection V) :=
   asIso (pullback.map g (yOriginSection V) g (yOriginSection V)
     (affinePointTranslationIso W Q).hom (𝟙 _) (𝟙 _)
-    (by simpa using (affinePointTranslation_comp_of_killed W V g hover Q hQ).symm)
+    (by simpa using! (affinePointTranslation_comp_of_killed W V g hover Q hQ).symm)
     (by simp))
 
  @[reassoc] theorem nativeKernelPointTranslation_fst (Q : W.toAffine.Point)
@@ -92,7 +92,7 @@ theorem nativeKernelSection_isOpen_of_identityChart
     apply pullback.hom_ext
     · rw [Category.assoc,nativeKernelPointTranslation_fst,← Category.assoc,hc]
       have h := affinePointTranslationIso_on_point W Q 0
-      simpa only [affinePointToSection_zero,zero_add] using h.trans hQval
+      simpa only [affinePointToSection_zero,zero_add] using! h.trans hQval
     · rw [Category.assoc,nativeKernelPointTranslation_snd,hcbase,hp]
   rw [← he]
   infer_instance

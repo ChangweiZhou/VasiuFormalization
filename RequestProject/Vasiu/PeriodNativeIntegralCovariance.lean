@@ -25,7 +25,7 @@ local instance periodNativeIntegralCovarianceElliptic (J : HodgeDomain) : (model
   let K := rationalConjugateHodgePoint (integralMatrixPoint z) J
   let s : ℂ := (z 1 1:ℂ)-(z 1 0:ℂ)*period J
   have hperiod' : period K = ((z 0 0:ℂ)*period J-(z 0 1:ℂ))/s := by
-    simpa [K,s,rationalToRealGL2_integralMatrixPoint z,integralMatrixToReals] using
+    simpa [K,s,rationalToRealGL2_integralMatrixPoint z,integralMatrixToReals] using!
       period_rational_conjugation (integralMatrixPoint z) J
   have hs : s ≠ 0 := by
     intro h

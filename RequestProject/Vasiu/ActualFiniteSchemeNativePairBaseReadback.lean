@@ -63,7 +63,7 @@ theorem schemeNativePairBaseIso_readback (a b : P) :
       (W.schemePairRightBase D a b) (W.schemePairLeftBase D b a)
       (W.schemePatchPairRightOriginalMap D a b)
       (r ≫ W.schemePatchPairLeftOriginalMap D b a) hx
-    simpa only [Category.assoc, W.schemeSwapStage_left D a b] using
+    simpa only [Category.assoc, W.schemeSwapStage_left D a b] using!
       congrArg (fun f => f ≫ W.schemePairLeftBase D b a) hb
   exact literalBaseIsoRestriction_readback _ _ _ _ _ _ _ hi hb
 

@@ -26,7 +26,7 @@ theorem identity_descends_to_finite_coefficient_stage
     rw [Category.assoc,Category.assoc,pullback.condition,← Category.assoc e.inv,he,
       ← Category.assoc,A.one_hom,Category.id_comp]
   obtain ⟨E,hE,aE,hread,hp⟩ := exists_finite_coefficient_stage_point p0 a ha
-  let sE := pullback.lift aE (𝟙 (Spec (.of E))) (by simpa using hp)
+  let sE := pullback.lift aE (𝟙 (Spec (.of E))) (by simpa using! hp)
   refine ⟨E,hE,sE,?_,?_⟩
   · exact pullback.lift_snd _ _ _
   · rw [show sE ≫ pullback.fst _ _ = aE from pullback.lift_fst _ _ _]

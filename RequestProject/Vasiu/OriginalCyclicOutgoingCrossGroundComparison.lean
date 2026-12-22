@@ -49,7 +49,7 @@ theorem originalCyclicOutgoingCrossGround_higherFirst :
       (originalCyclicOutgoingFirst R D d N hd hi)).val := by
   have h := nativeCyclicHigherCoefficient_higherFirst W phi V hc d N hd hu A B A' B' hA hB hb hb'
   have hv := congrArg Subtype.val h
-  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using hv
+  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using! hv
 
 theorem originalCyclicOutgoingCrossGround_higherSecond :
     (originalCyclicOutgoingSecond S E d N hd hj).val ≫
@@ -58,7 +58,7 @@ theorem originalCyclicOutgoingCrossGround_higherSecond :
       (originalCyclicOutgoingSecond R D d N hd hi)).val := by
   have h := nativeCyclicHigherCoefficient_higherSecond W phi V hc d N hd hu A B A' B' hA hB hb hb'
   have hv := congrArg Subtype.val h
-  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using hv
+  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using! hv
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalCyclicOutgoingCrossGroundCarrierIso

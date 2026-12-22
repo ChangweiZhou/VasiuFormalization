@@ -68,7 +68,7 @@ theorem range_mu {P : Type*} [AddCommGroup P] [Module R P] (f : P →ₗ[R] R) :
     induction t with
     | zero => simp
     | tmul p m => exact Submodule.smul_mem_smul ⟨p, rfl⟩ Submodule.mem_top
-    | add x y hx hy => simpa using Submodule.add_mem _ hx hy
+    | add x y hx hy => simpa using! Submodule.add_mem _ hx hy
   · rw [Submodule.smul_le]
     rintro r ⟨p, rfl⟩ m -
     exact ⟨p ⊗ₜ m, by simp [mu]⟩
@@ -177,7 +177,7 @@ theorem iInf_smul_top [Module.Flat R M] {ι : Type*} [Fintype ι] (I : ι → Id
     (⨅ i, I i) • (⊤ : Submodule R M) = ⨅ i, (I i • (⊤ : Submodule R M)) := by
   classical
   have h := biInf_smul_top (M := M) I Finset.univ
-  simpa using h
+  simpa using! h
 
 /-- **An exhaustive closed cover stays exhaustive on a flat module.**  If the
 ideals `I i` of a finite family intersect in `⊥`, then so do the chart

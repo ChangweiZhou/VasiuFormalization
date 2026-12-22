@@ -17,7 +17,7 @@ universe u
     apply ConcreteCategory.hom_ext
     intro y
     obtain ⟨x, rfl⟩ := (inferInstance : Surjective q).surj y
-    simpa only [Scheme.Hom.comp_apply] using congrArg (fun k : X ⟶ Z => k x) h
+    simpa only [Scheme.Hom.comp_apply] using! congrArg (fun k : X ⟶ Z => k x) h
   apply Scheme.Hom.ext hb
   intro U
   letI : Mono (q.app (g ⁻¹ᵁ U)) :=
@@ -25,7 +25,7 @@ universe u
   apply (cancel_mono (q.app (g ⁻¹ᵁ U))).mp
   rw [Category.assoc, q.naturality, ← Category.assoc]
   have hc := Scheme.Hom.congr_app h.symm U
-  simpa only [Scheme.Hom.comp_app, Category.assoc] using hc.symm
+  simpa only [Scheme.Hom.comp_app, Category.assoc] using! hc.symm
 
  theorem surjectiveDominantSchemeHom_epi
     {X Y : Scheme.{u}} (q : X ⟶ Y)

@@ -48,7 +48,7 @@ def originalKernelSubgroupGraph (C : H) :
       pullback (originalKernelSubgroupQuotientProj R hij hthree D E H)
         (originalKernelSubgroupQuotientProj R hij hthree D E H) :=
   pullback.lift (𝟙 _) (originalReductionKernelMap R hij hthree E C.val)
-    (by simpa only [Category.id_comp] using
+    (by simpa only [Category.id_comp] using!
       (originalKernelSubgroupQuotientProj_invariant R hij hthree D E H C).symm)
 
 @[reassoc] theorem originalKernelSubgroupGraph_fst (C : H) :

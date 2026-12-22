@@ -40,7 +40,7 @@ theorem nativeCyclicLocalGluingMap_over (b : Fin 2) :
   · simp [nativeCyclicLocalQuotientProjection, nativeCyclicQuotientChartPair,
       nativeCyclicQuotientChartPairStructure, nativeCyclicChartQuotientProjection_over,
       nativeCyclicChartStructure, nativeCyclicSourceOpenCover_f]
-    simpa only [Category.comp_id] using
+    simpa only [Category.comp_id] using!
       (eqToHom_naturality
         (fun c : ZMod n => (nativeCyclicChartOpen W n hu P Q c).ι ≫ structureMorphism W)
         (show ((0 : ℕ) : ZMod n) = 0 from Nat.cast_zero)).symm
@@ -54,7 +54,7 @@ theorem nativeCyclicLocalGluingMap_over (b : Fin 2) :
         nativeCyclicChartQuotientStructure W n hu P Q hn hb 1 =
       (nativeCyclicChartOpen W n hu P Q ((1 : ℕ) : ZMod n)).ι ≫ structureMorphism W
     rw [nativeCyclicChartQuotientProjection_over]
-    simpa only [Category.comp_id, nativeCyclicChartStructure] using
+    simpa only [Category.comp_id, nativeCyclicChartStructure] using!
       (eqToHom_naturality
         (fun c : ZMod n => (nativeCyclicChartOpen W n hu P Q c).ι ≫ structureMorphism W)
         (show ((1 : ℕ) : ZMod n) = 1 from Nat.cast_one)).symm

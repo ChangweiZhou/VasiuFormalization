@@ -15,7 +15,7 @@ theorem isAffineOpen_finsetInf_over_affine {X S : Scheme.{u}}
     {ι : Type*} (U : ι → X.Opens) (hU : ∀ i, IsAffineOpen (U i))
     (s : Finset ι) (hs : s.Nonempty) : IsAffineOpen (s.inf U) := by
   induction hs using Finset.Nonempty.cons_induction with
-  | singleton i => simpa only [Finset.inf_singleton] using hU i
+  | singleton i => simpa only [Finset.inf_singleton] using! hU i
   | cons i s hi hs ih =>
       rw [Finset.inf_cons]
       exact isAffineOpen_inf_over_affine f (hU i) ih

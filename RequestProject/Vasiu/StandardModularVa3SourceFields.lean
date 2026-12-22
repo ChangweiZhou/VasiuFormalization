@@ -58,7 +58,7 @@ theorem healthyRegular_localRingEquivOfEq
       (fY ≫ Spec.map (CommRingCat.ofHom
         (ReflexPrimeDatum.localRingEquivOfEq e).toRingHom)) := by
   subst e
-  simpa [ReflexPrimeDatum.localRingEquivOfEq] using h
+  simpa [ReflexPrimeDatum.localRingEquivOfEq] using! h
 
 variable {p : ℕ} {hp : p.Prime} {Lb : GoodEmbeddingBoundary}
 variable {B : ModelGeometryBoundary boundary}

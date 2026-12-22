@@ -36,7 +36,7 @@ theorem linComb_matrix_mod (P Q : SchemeHomOver t G.hom)
   rw [G.toAnthropicRelativeGroupLaw_linComb]
   have h := DrinfeldMatrixIndex.indexHom_pairMap
     (G.drinfeldIndexHom t P Q hP hQ) A z
-  simpa only [G.drinfeldIndexHom_apply,matrixFirstSection,matrixSecondSection] using h.symm
+  simpa only [G.drinfeldIndexHom_apply,matrixFirstSection,matrixSecondSection] using! h.symm
 
 end VasiuICM.CommGroupSchemeOver
 #print axioms VasiuICM.CommGroupSchemeOver.linComb_matrix_mod

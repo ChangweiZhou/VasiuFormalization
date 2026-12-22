@@ -109,7 +109,7 @@ theorem firstProjective_preimage_second :
   simp only [Scheme.Hom.preimage_image_eq] at hp
   have hfirst : firstProjectiveAdditionInclusion W ⁻¹ᵁ firstProjectiveAdditionOpen W = ⊤ := by
     change (firstProjectiveAdditionOpen W).ι ⁻¹ᵁ firstProjectiveAdditionOpen W = ⊤
-    simpa only [Scheme.Opens.opensRange_ι] using
+    simpa only [Scheme.Opens.opensRange_ι] using!
       Scheme.Hom.preimage_opensRange (firstProjectiveAdditionOpen W).ι
   have hsecond : (secondProjectiveAdditionInclusion W).opensRange = secondProjectiveAdditionOpen W :=
     Scheme.Opens.opensRange_ι _

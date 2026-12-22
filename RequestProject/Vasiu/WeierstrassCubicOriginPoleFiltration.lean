@@ -95,7 +95,7 @@ theorem base_hasOriginPoleAtMost_zero (a : A) :
 theorem coeff_affineX_hasOriginPoleAtMost_two (b : A) :
     HasOriginPoleAtMost W
       (algebraMap A (AffineCoordinateRing W) b * affineX W) 2 := by
-  simpa only [affinePoleMonomial, pow_one, pow_zero, mul_one, mul_zero, add_zero] using
+  simpa only [affinePoleMonomial, pow_one, pow_zero, mul_one, mul_zero, add_zero] using!
     coeff_affinePoleMonomial_hasOriginPoleAtMost W b 1 0
 
 theorem coeff_affineY_hasOriginPoleAtMost_three (c : A) :

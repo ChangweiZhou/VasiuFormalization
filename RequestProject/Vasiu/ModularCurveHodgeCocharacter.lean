@@ -136,8 +136,8 @@ theorem baseChangeQuotient_algHom_ext {B : Type*} [CommRing B] [Algebra ℂ B]
   have hfg : f' = g' := by
     apply GeneralLinearCoordinate.algHom_ext_entry
     intro i j
-    simpa [f', g'] using h i j
-  simpa [f', g'] using AlgHom.congr_fun hfg a
+    simpa [f', g'] using! h i j
+  simpa [f', g'] using! AlgHom.congr_fun hfg a
 
 theorem baseChangePullback_counit :
     (Bialgebra.counitAlgHom ℂ L).comp baseChangePullback =

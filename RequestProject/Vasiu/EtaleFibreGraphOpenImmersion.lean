@@ -10,8 +10,8 @@ namespace VasiuICM
 
 theorem etaleFibreGraph_isOpenImmersion {X Y : Scheme.{u}}
     (f : X ⟶ Y) [Etale f] (a : X ⟶ X) (ha : a ≫ f = f) :
-    IsOpenImmersion (pullback.lift (𝟙 X) a (by simpa using ha.symm)) := by
-  let l : X ⟶ pullback f f := pullback.lift (𝟙 X) a (by simpa using ha.symm)
+    IsOpenImmersion (pullback.lift (𝟙 X) a (by simpa using! ha.symm)) := by
+  let l : X ⟶ pullback f f := pullback.lift (𝟙 X) a (by simpa using! ha.symm)
   have hl : l ≫ pullback.fst f f = 𝟙 X := pullback.lift_fst _ _ _
   letI : Mono l := mono_of_mono_fac hl
   letI : Etale (l ≫ pullback.fst f f) := by rw [hl]; infer_instance

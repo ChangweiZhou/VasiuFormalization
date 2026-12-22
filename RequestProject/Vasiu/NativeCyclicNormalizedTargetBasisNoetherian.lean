@@ -24,7 +24,7 @@ theorem nativeCyclicNormalizedTarget_isDrinfeldBasis_noetherian
       ((projectiveCommGroupScheme W).cyclicImageFirst (nativeCyclicQuotientCommGroup W d hu P Q hd hb) (nativeCyclicQuotientGroupHom W d hu P Q hd hb).hom.hom A) ((projectiveCommGroupScheme W).cyclicDegreeImageSecond (nativeCyclicQuotientCommGroup W d hu P Q hd hb) d (nativeCyclicQuotientGroupHom W d hu P Q hd hb).hom.hom B) := by
   have hN : IsUnit (N : R) := by
     have hmul : IsUnit ((d : R) * (N : R)) := by
-      simpa only [Nat.cast_mul] using hunit
+      simpa only [Nat.cast_mul] using! hunit
     exact isUnit_of_mul_isUnit_right hmul
   letI := nativeCyclicQuotient_torsion_etale W d hu P Q hd hb N hN
   exact nativeCyclicNormalizedTarget_isDrinfeldBasis W d hu P Q hd hb N A B hupper hAP hunit

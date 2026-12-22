@@ -13,7 +13,7 @@ theorem originalCoefficient_geometricPoint (h3 : IsUnit (3 : R))
       f.comp (algebraMap R (CoordinateRing R)) = algebraMap R K := by
   have hk : (3 : K) ≠ 0 := by
     have hu : IsUnit (3 : K) := by
-      simpa only [map_ofNat] using h3.map (algebraMap R K)
+      simpa only [map_ofNat] using! h3.map (algebraMap R K)
     exact hu.ne_zero
   obtain ⟨b,c,hr,hd⟩ := exists_levelThree_coefficient_fieldPoint K hk
   refine ⟨coefficientPointHom R (algebraMap R K) b c hr hd, ?_⟩

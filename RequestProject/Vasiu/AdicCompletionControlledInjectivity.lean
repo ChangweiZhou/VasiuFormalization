@@ -24,7 +24,7 @@ theorem adicCompletion_map_injective_of_uniform_strict
   refine AdicCompletion.mk_zero_of I M a ⟨0,fun n _ =>
     ⟨k+n,Nat.le_add_left n k,n,le_rfl,?_⟩⟩
   apply hstrict n
-  simpa using congrArg (fun z => z.val (k+n)) hx
+  simpa using! congrArg (fun z => z.val (k+n)) hx
 
 end VasiuICM
 #print axioms VasiuICM.adicCompletion_map_injective_of_uniform_strict

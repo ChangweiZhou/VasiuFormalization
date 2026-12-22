@@ -16,12 +16,12 @@ def complexPointLift (f : adjointSubalgebra →ₐ[ℚ] ℂ) (z : ℂ)
   toFun x := f (invariantCoordinate x) + z * f (antiInvariantCoordinate x)
   map_zero' := by
     have h : invariantCoordinate (0 : CoordinateRing) = 0 ∧ antiInvariantCoordinate (0 : CoordinateRing) = 0 := by
-      simpa only [Subalgebra.coe_zero] using invariant_coordinates_of_invariant (0 : adjointSubalgebra)
+      simpa only [Subalgebra.coe_zero] using! invariant_coordinates_of_invariant (0 : adjointSubalgebra)
     change f (invariantCoordinate (0 : CoordinateRing)) + z*f (antiInvariantCoordinate 0) = 0
     rw [h.1,h.2,map_zero,mul_zero,add_zero]
   map_one' := by
     have h : invariantCoordinate (1 : CoordinateRing) = 1 ∧ antiInvariantCoordinate (1 : CoordinateRing) = 0 := by
-      simpa only [Subalgebra.coe_one] using invariant_coordinates_of_invariant (1 : adjointSubalgebra)
+      simpa only [Subalgebra.coe_one] using! invariant_coordinates_of_invariant (1 : adjointSubalgebra)
     change f (invariantCoordinate (1 : CoordinateRing)) + z*f (antiInvariantCoordinate 1) = 1
     rw [h.1,h.2,map_one,map_zero,mul_zero,add_zero]
   map_add' x y := by

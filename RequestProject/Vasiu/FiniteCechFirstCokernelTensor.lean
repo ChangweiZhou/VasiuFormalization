@@ -68,7 +68,7 @@ theorem exists_finite_framed_firstCokernel_tensor
       exact ⟨E0 a,(hc a).symm.trans hxy⟩
     · rintro ⟨a,rfl⟩
       refine ⟨(δ.baseChange D) (E0.symm a),⟨E0.symm a,rfl⟩,?_⟩
-      simpa only [E0.apply_symm_apply] using hc (E0.symm a)
+      simpa only [E0.apply_symm_apply] using! hc (E0.symm a)
   let EQ := Submodule.Quotient.equiv (LinearMap.range (δ.baseChange D))
     (LinearMap.range δ') E1 hrange
   refine ⟨TQ.symm.trans EQ,?_⟩

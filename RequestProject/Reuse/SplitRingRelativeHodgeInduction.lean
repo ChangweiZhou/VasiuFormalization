@@ -46,7 +46,7 @@ theorem splitRingRelativeHodge_induction :
     intro z hz
     obtain ⟨v, rfl⟩ := hz
     induction v using TensorProduct.induction_on with
-    | zero => simpa only [map_zero] using hzero
+    | zero => simpa only [map_zero] using! hzero
     | tmul s q =>
       change H (splitRingRelativeProjection R S i ε h s ⊗ₜ[R] (q : P))
       exact hq _ q
@@ -58,7 +58,7 @@ theorem splitRingRelativeHodge_induction :
     refine Submodule.smul_induction_on' hz ?_ ?_
     · intro a ha v _
       induction v using TensorProduct.induction_on with
-      | zero => simpa only [smul_zero, map_zero] using hzero
+      | zero => simpa only [smul_zero, map_zero] using! hzero
       | tmul s x =>
         change H (splitRingRelativeProjection R S i ε h (a * s) ⊗ₜ[R] x)
         exact hi _ x (splitRingRelativeProjection_mem R S i ε h I hI (a * s)
@@ -73,5 +73,5 @@ theorem splitRingRelativeHodge_induction :
   have hy' : H (π (splitRingReductionTensorKernelInclusion R S i ε h P y)) := by
     rw [← huv, map_add]
     exact hadd _ _ (hleft u hu) (hright v hv)
-  simpa only [π, splitRingRelativeProjectionTensor_leftInverse R S i ε h P y] using hy'
+  simpa only [π, splitRingRelativeProjectionTensor_leftInverse R S i ε h P y] using! hy'
 end VasiuICM

@@ -33,7 +33,7 @@ local notation "S" => Spec (CommRingCat.of K)
     intro i j hij
     apply hinj
     have hh := congrArg (fun f => f ≫ G.torsionIncl n) hij
-    simpa only [l, G.torsionLabelLift_incl] using hh
+    simpa only [l, G.torsionLabelLift_incl] using! hh
   have hs : ∀ p : S ⟶ (G.torsion n).carrier,
       p ≫ (G.torsion n).hom = 𝟙 S → ∃ i, l i = p := by
     intro p hp

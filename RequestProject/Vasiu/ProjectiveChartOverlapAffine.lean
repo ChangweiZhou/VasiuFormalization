@@ -22,10 +22,10 @@ theorem chart_overlap_nonempty (K : Type u) [Field K]
   let Uj := Proj.basicOpen (P1Grading K) (Xc j)
   have hi : genericPoint (P1Proj K) ∈ Ui :=
     ((genericPoint_spec (P1Proj K)).mem_open_set_iff Ui.isOpen).mpr
-      (by simpa using chart_nonempty K i j hij)
+      (by simpa using! chart_nonempty K i j hij)
   have hj : genericPoint (P1Proj K) ∈ Uj :=
     ((genericPoint_spec (P1Proj K)).mem_open_set_iff Uj.isOpen).mpr
-      (by simpa using chart_nonempty K j i hij.symm)
+      (by simpa using! chart_nonempty K j i hij.symm)
   exact ⟨⟨genericPoint (P1Proj K), hi, hj⟩⟩
 
 theorem nonempty_chart_overlap_preimage (K : Type u) [Field K]

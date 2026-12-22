@@ -19,7 +19,7 @@ open StandardModularRationalHodgeStabilizer StandardModularFullLevelReduction
   have hm := rationalToRealGL2_integralMatrixPoint A
   have hp' : period H = ((A 0 0 : ℂ)*period J-(A 0 1 : ℂ)) /
       ((A 1 1 : ℂ)-(A 1 0 : ℂ)*period J) := by
-    simpa [H,hm,integralMatrixToReals] using hp
+    simpa [H,hm,integralMatrixToReals] using! hp
   have hd : (A 1 1 : ℂ)-(A 1 0 : ℂ)*period J ≠ 0 := by
     intro h
     have hz : period H = 0 := by rw [hp',h]; simp
@@ -36,8 +36,8 @@ open StandardModularRationalHodgeStabilizer StandardModularFullLevelReduction
       (integralMatrixPoint (PeriodLatticeHomothetyIntegralMatrix.integralMatrix hs hmem)) J = K := by
   obtain ⟨h0,h1⟩ := PeriodLatticeHomothetyIntegralMatrix.integralMatrix_periods hs hmem
   apply hodge_action_of_period_columns J K _ s
-  · simpa only [periodPair_ω₁,periodPair_ω₂,mul_one] using h0
-  · simpa only [periodPair_ω₁,periodPair_ω₂,mul_one] using h1
+  · simpa only [periodPair_ω₁,periodPair_ω₂,mul_one] using! h0
+  · simpa only [periodPair_ω₁,periodPair_ω₂,mul_one] using! h1
 
 end VasiuICM.PeriodIntegralMatrixHodgeAction
 #print axioms VasiuICM.PeriodIntegralMatrixHodgeAction.hodge_action_of_lattice_homothety

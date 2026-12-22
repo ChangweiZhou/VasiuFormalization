@@ -27,13 +27,13 @@ theorem powerSeriesMap_ker (r : R) (hker : RingHom.ker f = Ideal.span {r}) :
     have hc (n : σ →₀ ℕ) : coeff n a ∈ Ideal.span {r} := by
       rw [← hker]
       have h := congrArg (coeff n) ha
-      simpa only [coeff_map, map_zero] using h
+      simpa only [coeff_map, map_zero] using! h
     have hd (n : σ →₀ ℕ) : r ∣ coeff n a := Ideal.mem_span_singleton.mp (hc n)
     choose b hb using hd
     apply Ideal.mem_span_singleton.mpr
     refine ⟨b, ?_⟩
     ext n
-    simpa only [coeff_C_mul] using hb n
+    simpa only [coeff_C_mul] using! hb n
   · intro ha
     have hr : f r = 0 := by
       apply (show r ∈ RingHom.ker f from ?_)

@@ -14,7 +14,7 @@ theorem completionPrincipal_natCastMap_injective
   letI := completionPrincipal_hausdorff A (p : A) hm
   have hmax : maximalIdeal (AdicCompletion (maximalIdeal A) A) =
       Ideal.span {(p : AdicCompletion (maximalIdeal A) A)} := by
-    simpa only [map_natCast] using completionPrincipal_maximalIdeal A (p : A) hm
+    simpa only [map_natCast] using! completionPrincipal_maximalIdeal A (p : A) hm
   exact principalLocal_charZeroMap_injective _ B p hp hmax f
 end VasiuICM
 #print axioms VasiuICM.completionPrincipal_natCastMap_injective

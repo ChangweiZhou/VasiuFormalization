@@ -137,10 +137,10 @@ theorem markedIso_of_classify_eq {M M' : MarkedLevelThree A}
     (h : classify M = classify M') : MarkedIso M M' := by
   have hB : M.paramB = M'.paramB := by
     have := congrArg (fun f : CoordinateRing →ₐ[ℚ] A => f b) h
-    simpa only [classify_b] using this
+    simpa only [classify_b] using! this
   have hC : M.paramC = M'.paramC := by
     have := congrArg (fun f : CoordinateRing →ₐ[ℚ] A => f c) h
-    simpa only [classify_c] using this
+    simpa only [classify_c] using! this
   refine ⟨M'.normalize⁻¹ * M.normalize, ?_, ?_, ?_, ?_, ?_⟩
   · rw [mul_smul, M.normalize_smul, hB, hC, ← M'.normalize_smul, inv_smul_smul]
   · rw [vcX_mul, M.normalize_first.1, vcX_normalize_inv_first]

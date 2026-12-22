@@ -59,7 +59,7 @@ theorem complexPointRestriction_eq_iff_deck
       have hh := congrArg
         (fun f : adjointSubalgebra →ₐ[ℚ] ℂ => f ⟨c ^ 2,c_sq_mem_adjointSubalgebra⟩) ha
       change h (c ^ 2) = g (c ^ 2) at hh
-      simpa only [map_pow] using hh
+      simpa only [map_pow] using! hh
     rcases (sq_eq_sq_iff_eq_or_eq_neg).mp hs with hc | hc
     · exact Or.inl (complexPoint_ext_of_restriction_of_c h g ha hc)
     · right

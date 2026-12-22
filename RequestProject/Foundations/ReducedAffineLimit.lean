@@ -26,11 +26,11 @@ theorem isReduced_appTop_of_isLimit
   intro x hx
   obtain ⟨i, y, rfl⟩ := exists_appTop_π_eq_of_isAffine_of_isLimit D c hc x
   obtain ⟨n, hn⟩ := hx
-  have hpow : (c.π.app i).appTop (y ^ n) = 0 := by simpa only [map_pow] using hn
+  have hpow : (c.π.app i).appTop (y ^ n) = 0 := by simpa only [map_pow] using! hn
   obtain ⟨j, f, hf⟩ :=
     exists_appTop_map_eq_zero_of_isAffine_of_isLimit D c hc i (y ^ n) hpow
   have hz : (D.map f).appTop y = 0 :=
-    IsReduced.eq_zero _ ⟨n, by simpa only [map_pow] using hf⟩
+    IsReduced.eq_zero _ ⟨n, by simpa only [map_pow] using! hf⟩
   rw [← c.w f, Scheme.Hom.comp_appTop, CommRingCat.comp_apply, hz, map_zero]
 
 end VasiuICM.ReducedAffineLimit

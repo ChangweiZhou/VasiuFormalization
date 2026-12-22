@@ -20,7 +20,7 @@ theorem exists_closedImmersion_union_factor
     rintro _ ⟨z,rfl⟩
     have hz : z ∈ (⨆ i, k ⁻¹ᵁ V i) := by rw [hcover]; trivial
     change k z ∈ (⨆ i, V i)
-    simpa only [TopologicalSpace.Opens.mem_iSup] using hz
+    simpa only [TopologicalSpace.Opens.mem_iSup] using! hz
   let l : Z ⟶ Ω.toScheme := IsOpenImmersion.lift Ω.ι k hrange
   have hl : l ≫ Ω.ι = k := IsOpenImmersion.lift_fac _ _ _
   let v : ∀ i, (V i).toScheme ⟶ Ω.toScheme := fun i => P.homOfLE (le_iSup V i)
@@ -31,10 +31,10 @@ theorem exists_closedImmersion_union_factor
       apply (cancel_mono Ω.ι).mp
       simp only [Category.assoc,hv,hl,morphismRestrict_ι]
     have Hright : IsPullback (𝟙 (V i).toScheme) (v i) (V i).ι Ω.ι :=
-      IsPullback.of_horiz_isIso_mono ⟨by simpa using (hv i).symm⟩
+      IsPullback.of_horiz_isIso_mono ⟨by simpa using! (hv i).symm⟩
     have Houter : IsPullback ((k ∣_ V i) ≫ 𝟙 _) (k ⁻¹ᵁ V i).ι
         (V i).ι (l ≫ Ω.ι) := by
-      simpa only [Category.comp_id,hl] using isPullback_morphismRestrict k (V i)
+      simpa only [Category.comp_id,hl] using! isPullback_morphismRestrict k (V i)
     exact Houter.of_right hc Hright
   have hvcover : (⨆ i, (v i).opensRange) = ⊤ := by
     apply top_unique

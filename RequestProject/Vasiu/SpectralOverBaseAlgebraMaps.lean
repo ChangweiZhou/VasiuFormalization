@@ -17,7 +17,7 @@ theorem spectralOver_ringHom_commutes
     f ((Spec.preimage a).hom r) = (Spec.preimage b).hom r := by
   have he : Spec.preimage a ≫ CommRingCat.ofHom f = Spec.preimage b := by
     apply Spec.map_injective
-    simpa only [Spec.map_comp,Spec.map_preimage] using hf
+    simpa only [Spec.map_comp,Spec.map_preimage] using! hf
   exact congrArg (fun k : CommRingCat.of R ⟶ CommRingCat.of C => k.hom r) he
 
 def spectralOverAlgHom

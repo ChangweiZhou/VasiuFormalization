@@ -236,7 +236,7 @@ theorem ker_includeRight (hS : Function.Surjective (algebraMap R S)) :
       exact Ideal.mem_map_of_mem _ hr
     have h3 := hle h2
     simp only [Ideal.mem_comap] at h3
-    simpa using h3
+    simpa using! h3
   · rw [Ideal.map_le_iff_le_comap]
     intro r hr
     simp only [Ideal.mem_comap, RingHom.mem_ker] at *
@@ -635,7 +635,7 @@ theorem mem_baseChange_points_iff (B : Type w) [CommRing B] [Algebra S B] [Algeb
   · intro h a ha
     have := h ((1 : S) ⊗ₜ[R] a)
       (HopfIdeal.one_tmul_mem_baseChangeIdeal (R := R) S ha)
-    simpa using this
+    simpa using! this
   · intro h x hx
     have hle : HopfIdeal.baseChangeIdeal (R := R) S H.ideal.toIdeal
         ≤ RingHom.ker (Points.toAlgHom f) := by

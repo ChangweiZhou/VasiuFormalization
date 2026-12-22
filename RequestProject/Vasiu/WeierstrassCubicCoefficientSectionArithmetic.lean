@@ -91,7 +91,7 @@ theorem coefficientSectionOver_nsmul (n : ℕ)
       (t ≫ Spec.map (CommRingCat.ofHom f)) n (coefficientSectionOver W f t P) := by
   induction n with
   | zero =>
-    simpa only [RelativeGroupLaw.nsmul_zero] using coefficientSectionOver_one W f t
+    simpa only [RelativeGroupLaw.nsmul_zero] using! coefficientSectionOver_one W f t
   | succ n ih =>
     rw [RelativeGroupLaw.nsmul_succ, RelativeGroupLaw.nsmul_succ,
       coefficientSectionOver_mul, ih]

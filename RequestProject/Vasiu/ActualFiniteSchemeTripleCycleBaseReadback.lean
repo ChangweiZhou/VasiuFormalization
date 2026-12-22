@@ -63,7 +63,7 @@ theorem schemeTripleCycleBaseIso_readback (a b c : P) :
       (ActualTripleSource.stageFirst R i P s D.stage b c a)
       (W.schemeTripleSecondOriginalMap D a b c)
       (r ≫ W.schemeTripleFirstOriginalMap D b c a) hx
-    simpa only [rho, Category.assoc, W.schemeTripleCycle_base_first D a b c] using
+    simpa only [rho, Category.assoc, W.schemeTripleCycle_base_first D a b c] using!
       congrArg (fun f => f ≫ ActualTripleSource.stageFirst R i P s D.stage b c a) hb
   exact literalBaseIsoRestriction_readback _ _ _ _ _ _ _ hi hb
 

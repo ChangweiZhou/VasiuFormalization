@@ -45,7 +45,7 @@ variable {R : Type u} [CommRing R] {M : Type v} [AddCommGroup M] [Module R M]
 
 /-- The canonical `R`-linear map `R ⧸ I → R ⧸ J` attached to `I ≤ J`. -/
 def quotFactor {I J : Ideal R} (h : I ≤ J) : (R ⧸ I) →ₗ[R] (R ⧸ J) :=
-  Submodule.mapQ _ _ LinearMap.id (by simpa using h)
+  Submodule.mapQ _ _ LinearMap.id (by simpa using! h)
 
 @[simp]
 theorem quotFactor_mk {I J : Ideal R} (h : I ≤ J) (r : R) :

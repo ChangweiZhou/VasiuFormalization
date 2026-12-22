@@ -44,7 +44,7 @@ theorem fibreToTrisection_recoveredT : L.fibreToTrisection L.recoveredT = tP L.u
   rw [map_mul, L.fibreToTrisection_recoveredU, AlgHom.commutes] at h
   have ht : u2 L.uP * tP L.uP = algebraMap L.S L.T L.XP := by
     have he := congrArg (algebraMap (Tri1 L.YP) L.T) (ut_eq (XR := L.XP) L.uP)
-    simpa only [map_mul, ← IsScalarTower.algebraMap_apply, u2, tP] using he
+    simpa only [map_mul, ← IsScalarTower.algebraMap_apply, u2, tP] using! he
   have hu : IsUnit (u2 (al := L.al) (w := L.w) (XR := L.XP) L.uP) := by
     rw [← L.fibreToTrisection_recoveredU]
     exact L.recoveredU_isUnit.map L.fibreToTrisection.toRingHom
@@ -56,7 +56,7 @@ def recoveredDet : L.PFibreAlgebra :=
 
 theorem recoveredDet_isUnit : IsUnit L.recoveredDet := by
   apply recoveryDet_isUnit _ _ _ _ _ _ _ L.recoveredT_cube
-  · simpa only [map_ofNat] using L.h3.map (algebraMap L.S L.PFibreAlgebra)
+  · simpa only [map_ofNat] using! L.h3.map (algebraMap L.S L.PFibreAlgebra)
   · exact mapT_unitA (algebraMap L.S L.PFibreAlgebra) L.hA
   · exact map_w (algebraMap L.S L.PFibreAlgebra) L.hw
 

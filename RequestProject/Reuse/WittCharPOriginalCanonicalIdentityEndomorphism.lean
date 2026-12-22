@@ -40,7 +40,7 @@ def wittCharPOriginalCanonicalIdentityEndomorphism :
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM ((RingHom.id B).comp f) ((RingHom.id l).comp t) (wittTestResidueSquare_comp A k B l B l ρA ρB ρB f t hft (RingHom.id B) (RingHom.id l) (by ext; rfl))) Q
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM ((RingHom.id B).comp f) ((RingHom.id l).comp t) (wittTestResidueSquare_comp A k B l B l ρA ρB ρB f t hft (RingHom.id B) (RingHom.id l) (by ext; rfl))) P
   let op := wittCharPOriginalCanonicalTestOperators p A k B l ρA hA ρB hB N M hN hM f t hft P Q hIP D F hact hD hproj
-  simpa only [RingHom.id_comp] using (wittCharPOriginalCanonicalTestAdditiveMap p A k B l B l ρA hA ρB hB ρB hB N M M hN hM hM f t hft (RingHom.id B) (RingHom.id l) (by ext; rfl) P Q hIP D F hact hD hproj)
+  simpa only [RingHom.id_comp] using! (wittCharPOriginalCanonicalTestAdditiveMap p A k B l B l ρA hA ρB hB ρB hB N M M hN hM hM f t hft (RingHom.id B) (RingHom.id l) (by ext; rfl) P Q hIP D F hact hD hproj)
 
 include hact hD in
 theorem wittCharPOriginalCanonicalIdentityEndomorphism_mk :
@@ -68,7 +68,7 @@ theorem wittCharPOriginalCanonicalIdentityEndomorphism_mk :
   intro x
   have hh := wittCharPOriginalCanonicalTestAdditiveMap_mk p A k B l B l ρA hA ρB hB ρB hB N M M hN hM hM f t hft (RingHom.id B) (RingHom.id l) (by ext; rfl) P Q hIP D F hact hD hproj x
   rw [wittCharPOriginalCanonicalTestMaps_id_apply] at hh
-  simpa only [wittCharPOriginalCanonicalIdentityEndomorphism, RingHom.id_comp] using hh
+  simpa only [wittCharPOriginalCanonicalIdentityEndomorphism, RingHom.id_comp] using! hh
 
 include hact hD in
 theorem wittCharPOriginalCanonicalIdentityEndomorphism_eq_id :

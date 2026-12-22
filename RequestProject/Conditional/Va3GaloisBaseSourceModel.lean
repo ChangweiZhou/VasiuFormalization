@@ -1207,7 +1207,7 @@ noncomputable def targetComponentOverExtensionMap
       (C.inclusion ≫ D.targetGenericShimuraVariety.structureMorphism)
       E.base.genericMap)
     (by
-      simpa only [Category.assoc] using
+      simpa only [Category.assoc] using!
         (Limits.pullback.condition :
           Limits.pullback.fst
               (C.inclusion ≫ D.targetGenericShimuraVariety.structureMorphism)

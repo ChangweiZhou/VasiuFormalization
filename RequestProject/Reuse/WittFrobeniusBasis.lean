@@ -33,7 +33,7 @@ theorem wittFrobenius_linearIndependent :
   change (∑ s, σ (v s) * monomial (residueExponent d p s) (1 : WittVector p k)) =
     ∑ s, σ (w s) * monomial (residueExponent d p s) (1 : WittVector p k) at h
   have hvw : wittFrobeniusRecombine d p k v = wittFrobeniusRecombine d p k w := by
-    simpa only [wittFrobeniusRecombine, mul_comm] using h
+    simpa only [wittFrobeniusRecombine, mul_comm] using! h
   exact congrFun (wittFrobeniusRecombine_injective d p k hvw) r
 
 theorem wittFrobenius_spanning :
@@ -47,7 +47,7 @@ theorem wittFrobenius_spanning :
   have he : f = ∑ r, @SMul.smul _ _ (wittFrobeniusModule d p k).toSMul
       (v r) (monomial (residueExponent d p r) (1 : WittVector p k)) := by
     change f = ∑ r, σ (v r) * monomial (residueExponent d p r) (1 : WittVector p k)
-    simpa only [wittFrobeniusRecombine, mul_comm] using hv.symm
+    simpa only [wittFrobeniusRecombine, mul_comm] using! hv.symm
   rw [he]
   apply Submodule.sum_mem
   intro r _

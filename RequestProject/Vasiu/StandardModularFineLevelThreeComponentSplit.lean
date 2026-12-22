@@ -29,11 +29,11 @@ def root : ℂ := coordinateEval zeta
 def universalRoot : R := Algebra.TensorProduct.includeRight zeta
 theorem root_relation : root^2+root+1=0 := by
   have h := congrArg coordinateEval zeta_cyclotomic
-  simpa only [map_pow,map_add,map_one,map_zero] using h
+  simpa only [map_pow,map_add,map_one,map_zero] using! h
 theorem universalRoot_relation : universalRoot^2+universalRoot+1=0 := by
   have h := congrArg (Algebra.TensorProduct.includeRight : CoordinateRing →ₐ[ℚ] R)
     zeta_cyclotomic
-  simpa only [map_pow,map_add,map_one,map_zero] using h
+  simpa only [map_pow,map_add,map_one,map_zero] using! h
 theorem roots_distinct : 2*root+1 ≠ 0 := by
   intro h
   have hr := root_relation

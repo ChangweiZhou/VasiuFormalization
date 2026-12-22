@@ -73,8 +73,8 @@ theorem sourceChartOverlap_hom_ext_of_direct_cover
       (pullback.snd (pullback.fst p a) (pullback.fst p b) ≫ g) := by
     rw [← Category.assoc,sourceOverlapDirectChart_left,
       ← Category.assoc,sourceOverlapDirectChart_right p a b (C.f i) (hbase i)]
-    simpa only [Category.assoc,originalCartesianMapRestriction] using hfg i
-  simpa only [sourceOverlapDirectChart,originalCartesianMapRestriction,Category.assoc] using hh
+    simpa only [Category.assoc,originalCartesianMapRestriction] using! hfg i
+  simpa only [sourceOverlapDirectChart,originalCartesianMapRestriction,Category.assoc] using! hh
 
 end VasiuICM
 #print axioms VasiuICM.sourceOverlapDirectChart_left

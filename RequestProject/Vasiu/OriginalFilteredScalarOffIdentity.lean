@@ -62,7 +62,7 @@ theorem identityDivisor_filtered_scalar_relation_off_identity
   rw [hp 3 3,hp 2 4] at hh
   simp only [hp 2 2,hp 2 3,mul_one] at hh
   dsimp only [F] at hh
-  simpa only [pow_succ,pow_zero,mul_one,one_mul,mul_assoc] using hh
+  simpa only [pow_succ,pow_zero,mul_one,one_mul,mul_assoc] using! hh
 
 end VasiuICM.AbelianSchemeCore
 #print axioms VasiuICM.AbelianSchemeCore.identityDivisor_filtered_scalar_relation_off_identity

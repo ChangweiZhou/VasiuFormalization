@@ -45,7 +45,7 @@ theorem existsUnique_originalMarkedFamilyIso (M : MarkedPresentation T) :
     apply (projectiveCoefficient_isPullback (universalCurve R) phi.toRingHom).of_iso'
       e (Iso.refl _) (Iso.refl _) (Iso.refl _)
     · simp only [Iso.refl_hom, Category.comp_id]
-    · simpa only [Iso.refl_hom, Category.comp_id] using he
+    · simpa only [Iso.refl_hom, Category.comp_id] using! he
     · simp only [Iso.refl_hom, Category.id_comp, Category.comp_id]
     · simp only [Iso.refl_hom, Category.id_comp, Category.comp_id]
   · intro D hD

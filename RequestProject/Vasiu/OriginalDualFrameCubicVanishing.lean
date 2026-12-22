@@ -41,7 +41,7 @@ theorem identityDivisor_dualFrame_cubic_vanishing_of_scalar_relation
     ((A.identityDivisorModule 3).presheaf.map (homOfLE le_top).op y)
   have hr : Y*Y - X*(X*X) = ρ a6*t^6 + ρ a4*t^4*X + ρ a3*t^3*Y +
       ρ a2*t^2*(X*X) + ρ a1*t*(X*Y) := by
-    simpa only [pow_succ,pow_zero,mul_one,one_mul,mul_assoc] using hscalar
+    simpa only [pow_succ,pow_zero,mul_one,one_mul,mul_assoc] using! hscalar
   have hz := filteredWeierstrassCubic_eval_from_filtered_relation ρ a1 a2 a3 a4 a6 t X Y hr
   have hz' := congrArg σ hz
   rw [MvPolynomial.map_eval₂Hom,map_zero] at hz'

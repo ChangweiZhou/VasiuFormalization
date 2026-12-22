@@ -30,7 +30,7 @@ include hUV hIso hcompat in
     exact hcompat t
   have hh := congrArg (fun k =>
     openModuleHomApp M N (U ⊓ V) W k (le_inf hWU hWV) s) hlocal
-  simpa only [openModuleHomApp_restrict] using hh
+  simpa only [openModuleHomApp_restrict] using! hh
 
 def glueModuleHomsOfAffineOverlap (hcover : U ⊔ V = ⊤) : M ⟶ N :=
   glueRestrictedModuleHoms M N φ ψ hcover

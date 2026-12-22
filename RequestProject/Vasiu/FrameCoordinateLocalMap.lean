@@ -54,7 +54,7 @@ def frameCoordinateLocalMap (p : Γ(M,U)) (q : Γ(N,U))
     (frameCoordinateLocalMap p q hp hq).app U le_rfl p = q := by
   have h := frameCoordinateLocalMap_restrict_frame p q hp hq U le_rfl
   have he : (homOfLE (show U ≤ U from le_rfl)).op = 𝟙 (op U) := Subsingleton.elim _ _
-  simpa only [he, CategoryTheory.Functor.map_id, ConcreteCategory.id_apply] using h
+  simpa only [he, CategoryTheory.Functor.map_id, ConcreteCategory.id_apply] using! h
 
  theorem frameCoordinateLocalMap_preserves_section
     (p : Γ(M,U)) (q : Γ(N,U))

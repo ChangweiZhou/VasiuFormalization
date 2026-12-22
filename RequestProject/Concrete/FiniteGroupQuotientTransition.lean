@@ -87,7 +87,7 @@ theorem smul_mem_subgroupInvariants (γ : Γ) (x : A) (hx : x ∈ subgroupInvari
   intro n
   have hmem : γ⁻¹ * (n : Γ) * γ ∈ N := by
     have := hN.conj_mem (n : Γ) n.2 γ⁻¹
-    simpa [mul_assoc] using this
+    simpa [mul_assoc] using! this
   have hfix : ((γ⁻¹ * (n : Γ) * γ)) • x = x := hx ⟨_, hmem⟩
   show (n : Γ) • (γ • x) = γ • x
   calc (n : Γ) • (γ • x) = ((n : Γ) * γ) • x := (mul_smul _ _ _).symm
@@ -127,7 +127,7 @@ theorem deck_smul_coe (γ : Γ) (x : subgroupInvariants O A Γ N) :
 instance deckSMulCommClass : SMulCommClass (Γ ⧸ N) O (subgroupInvariants O A Γ N) where
   smul_comm q r x := by
     induction q using QuotientGroup.induction_on with
-    | H γ => exact Subtype.ext (by simpa using smul_comm γ r (x : A))
+    | H γ => exact Subtype.ext (by simpa using! smul_comm γ r (x : A))
 
 /-! ## 2. The actual "quotient in stages" theorem `(A^N)^{Γ/N} = A^Γ` -/
 

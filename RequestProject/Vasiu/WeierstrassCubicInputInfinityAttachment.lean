@@ -45,8 +45,8 @@ private def attachmentAffinePairMap :
       pullback (structureMorphism W) (structureMorphism W) :=
   pullback.map _ _ _ _ (affineChartInclusion W) (affineChartInclusion W)
     (𝟙 (Spec (CommRingCat.of A)))
-    (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
-    (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
 
 private instance attachmentAffinePairMap_isOpenImmersion :
     IsOpenImmersion (attachmentAffinePairMap W) := by
@@ -59,8 +59,8 @@ private def attachmentMixedPairMap :
       pullback (structureMorphism W) (structureMorphism W) :=
   pullback.map _ _ _ _ (inputYChartInclusion W) (affineChartInclusion W)
     (𝟙 (Spec (CommRingCat.of A)))
-    (by simpa only [Category.comp_id] using (inputYChartInclusion_over W).symm)
-    (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (inputYChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
 
 private instance attachmentMixedPairMap_isOpenImmersion :
     IsOpenImmersion (attachmentMixedPairMap W) := by
@@ -82,8 +82,8 @@ theorem affinePairOpenInclusion_opensRange :
     (Spec.map (CommRingCat.ofHom (algebraMap A (AffineCoordinateRing W))))
     (structureMorphism W) (structureMorphism W)
     (affineChartInclusion W) (affineChartInclusion W) (𝟙 (Spec (CommRingCat.of A)))
-    (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
-    (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
 
 theorem inputInfinityPairOpenInclusion_opensRange :
     (inputInfinityPairOpenInclusion W).opensRange =
@@ -100,8 +100,8 @@ theorem inputInfinityPairOpenInclusion_opensRange :
     (Spec.map (CommRingCat.ofHom (algebraMap A (AffineCoordinateRing W))))
     (structureMorphism W) (structureMorphism W)
     (inputYChartInclusion W) (affineChartInclusion W) (𝟙 (Spec (CommRingCat.of A)))
-    (by simpa only [Category.comp_id] using (inputYChartInclusion_over W).symm)
-    (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (inputYChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
 
 @[reassoc] theorem affinePairOpenInclusion_fst :
     affinePairOpenInclusion W ≫ pullback.fst (structureMorphism W) (structureMorphism W) =

@@ -34,11 +34,11 @@ theorem cubic_relation (a1 a3 x y z : A)
       q (C a3) * q (X 1) * q (X 2) ^ 2 = q (X 0) ^ 3 := by
     have hc : q W.toProjective.polynomial = 0 :=
       Ideal.Quotient.eq_zero_iff_mem.mpr (Ideal.subset_span (Set.mem_singleton _))
-    simpa [W, WeierstrassCurve.Projective.polynomial, sub_eq_zero] using hc
+    simpa [W, WeierstrassCurve.Projective.polynomial, sub_eq_zero] using! hc
   have hl : ι (q (X 1)) ^ 2 * ι (q (X 2)) +
       ι (q (C a1)) * ι (q (X 0)) * ι (q (X 1)) * ι (q (X 2)) +
       ι (q (C a3)) * ι (q (X 1)) * ι (q (X 2)) ^ 2 = ι (q (X 0)) ^ 3 := by
-    simpa only [map_add, map_mul, map_pow] using congrArg ι hq
+    simpa only [map_add, map_mul, map_pow] using! congrArg ι hq
   have hzunit : IsUnit (ι (q (X 2))) :=
     IsLocalization.map_units L (⟨Z, 1, pow_one Z⟩ : Submonoid.powers Z)
   have ht := cubic_relation_of_isUnit_z (ι (q (C a1))) (ι (q (C a3)))
@@ -53,10 +53,10 @@ theorem cubic_relation (a1 a3 x y z : A)
           hz (q (C a1)) (q (C a3)) (q (X 0)) (q (X 1)) (q (X 2)) ^ 2 =
         hx (q (C a1)) (q (C a3)) (q (X 0)) (q (X 1)) (q (X 2)) ^ 3 := by
     apply cubic_z_localization_injective W
-    simpa only [map_add, map_mul, map_pow, map_hx, map_hy, map_hz] using ht
+    simpa only [map_add, map_mul, map_pow, map_hx, map_hy, map_hz] using! ht
   let ev : PolynomialRing (A := A) →+* A := MvPolynomial.eval ![x, y, z]
   have hevF : ev W.toProjective.polynomial = 0 := by
-    simpa [ev, W, WeierstrassCurve.Projective.polynomial, sub_eq_zero] using h
+    simpa [ev, W, WeierstrassCurve.Projective.polynomial, sub_eq_zero] using! h
   have hevI : ∀ p ∈ cubicIdeal W, ev p = 0 := by
     intro p hp
     rw [cubicIdeal, Ideal.mem_span_singleton] at hp
@@ -66,7 +66,7 @@ theorem cubic_relation (a1 a3 x y z : A)
   have hev (p : PolynomialRing (A := A)) : pointEval (q p) = ev p := rfl
   have hp := congrArg pointEval hformal
   simp only [map_add, map_mul, map_pow, map_hx, map_hy, map_hz, hev] at hp
-  simpa [ev] using hp
+  simpa [ev] using! hp
 
 end VasiuICM.WeierstrassCubic.Tripling
 

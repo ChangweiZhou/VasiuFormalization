@@ -91,7 +91,7 @@ theorem originalChartToStage_isPullback (i : ι) :
     IsPullback (F.originalChartToStage i) ((U i).1.ι ≫ A.hom)
       (F.stageSpecStructure i) (Spec.map (CommRingCat.ofHom (algebraMap D R))) :=
   IsPullback.of_iso_pullback
-    ⟨by simpa only [Category.assoc] using F.originalChartToStage_structure i⟩
+    ⟨by simpa only [Category.assoc] using! F.originalChartToStage_structure i⟩
     (F.stageChartPullbackIso i).symm
     (F.stageChartPullbackIso_inv_fst i) (F.stageChartPullbackIso_inv_snd i)
 
@@ -101,7 +101,7 @@ theorem originalChartToStage_inclusion_isPullback
       (F.stageSpecRestriction i j hji) (F.originalChartToStage i) := by
   apply (IsPullback.paste_vert_iff (F.originalChartToStage_isPullback i)
     (F.originalChartToStage_naturality i j hji)).mp
-  simpa only [← Category.assoc,Scheme.homOfLE_ι,stageSpecRestriction_structure] using
+  simpa only [← Category.assoc,Scheme.homOfLE_ι,stageSpecRestriction_structure] using!
     F.originalChartToStage_isPullback j
 
 end

@@ -38,13 +38,13 @@ theorem scaled_eq_of_castHom_eq (hmn : m ∣ n) {x : ZMod n} {y : ZMod m}
   have hs := hc.mul_left' (n / m)
   rw [Nat.div_mul_cancel hmn] at hs
   have hz := (ZMod.natCast_eq_natCast_iff (n / m * x.val) (n / m * y.val) n).mpr hs
-  simpa only [Nat.cast_mul, x.natCast_zmod_val] using hz
+  simpa only [Nat.cast_mul, x.natCast_zmod_val] using! hz
 
 /-- The existing index inclusion, after reduction, is the actual level-scaling
 operation on an upper-level index. -/
 theorem lower_castHom (hmn : m ∣ n) (x : ZMod n) :
     lower (n := n) (ZMod.castHom hmn (ZMod m) x) = (n / m) • x := by
-  simpa only [lower, nsmul_eq_mul] using
+  simpa only [lower, nsmul_eq_mul] using!
     (scaled_eq_of_castHom_eq hmn (x := x) rfl).symm
 
 /-- The two-coordinate form used for the actual torsion-basis generators. -/

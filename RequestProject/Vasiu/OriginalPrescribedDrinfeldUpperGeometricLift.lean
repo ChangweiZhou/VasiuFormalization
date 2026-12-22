@@ -55,12 +55,12 @@ theorem exists_originalPrescribedDrinfeld_upper_geometricLift
       g ≫ (universalIntrinsicFirst R).val := by
     rw [G.native_nsmul_val,hdiv,G.mulByN_mul,← Category.assoc,
       ← G.native_nsmul_val g (j.val/i.val) P,hP]
-    simpa only [G.native_nsmul_val] using hp₀
+    simpa only [G.native_nsmul_val] using! hp₀
   have hq : (G.toAnthropicRelativeGroupLaw.nsmul g (j.val/3) Q).val =
       g ≫ (universalIntrinsicSecond R).val := by
     rw [G.native_nsmul_val,hdiv,G.mulByN_mul,← Category.assoc,
       ← G.native_nsmul_val g (j.val/i.val) Q,hQ]
-    simpa only [G.native_nsmul_val] using hq₀
+    simpa only [G.native_nsmul_val] using! hq₀
   obtain ⟨v,hv,hvP,hvQ⟩ := exists_originalPrescribedDrinfeld_point_of_basis R K E P Q hb' hp hq
   refine ⟨v,hv,?_,?_⟩
   · rw [G.native_nsmul_val,← Category.assoc,hvP,← G.native_nsmul_val g (j.val/i.val) P,hP]

@@ -49,7 +49,7 @@ theorem bothInfinitySumRingHom_compare_swap {R : Type u} [CommRing R]
   have hi : BothInfinityAlgebra.differenceDenominator (W.map (fD.comp (bothInfinityDBase W)))
       (fD (bothInfinityDInput W 0)) (fD (bothInfinityDInput W 1))
       (fD (bothInfinityDInput W 3)) * fD (bothInfinityDAInv W) = 1 := by
-    simpa [BothInfinityAlgebra.differenceDenominator, WeierstrassCurve.map] using
+    simpa [BothInfinityAlgebra.differenceDenominator, WeierstrassCurve.map] using!
       congrArg fD (bothInfinityD_A_inverse W)
   have hj : BothInfinityAlgebra.leadingDenominator (W.map (fD.comp (bothInfinityDBase W)))
       (fD (bothInfinityLineSlope W)) * fD (bothInfinityDInv W) = 1 := by
@@ -71,10 +71,10 @@ theorem bothInfinitySumRingHom_compare_swap {R : Type u} [CommRing R]
     rw [hb, hx, hz]
   let invY := IsLocalization.Away.invSelf (S := BothInfinityRing W) (bothInfinityCoordinates W 1)
   have hfY : fD (bothInfinityCoordinates W 1) * f invY = 1 := by
-    simpa only [map_mul, map_one] using congrArg f
+    simpa only [map_mul, map_one] using! congrArg f
       (IsLocalization.Away.mul_invSelf (S := BothInfinityRing W) (bothInfinityCoordinates W 1))
   have hgY : gD (bothInfinityCoordinates W 1) * g invY = 1 := by
-    simpa only [map_mul, map_one] using congrArg g
+    simpa only [map_mul, map_one] using! congrArg g
       (IsLocalization.Away.mul_invSelf (S := BothInfinityRing W) (bothInfinityCoordinates W 1))
   have hinv : f invY = g invY := by
     calc
@@ -112,7 +112,7 @@ theorem bothInfinity_scheme_compare_swap {T : Scheme.{u}}
   have hmaps : Spec.map f ≫ bothInfinityOpenInclusion W ≫ projectivePairSwap W =
       Spec.map g ≫ bothInfinityOpenInclusion W := by
     rw [hf, hg]
-    simpa only [Category.assoc] using congrArg (fun t => T.affineOpenCover.f k ≫ t) hw
+    simpa only [Category.assoc] using! congrArg (fun t => T.affineOpenCover.f k ≫ t) hw
   have hleft : f.hom.comp (bothInfinityInputLeft W) = g.hom.comp (bothInfinityInputRight W) := by
     have h := congrArg (fun t => t ≫ pullback.snd (structureMorphism W) (structureMorphism W)) hmaps
     simp only [Category.assoc, projectivePairSwap, pullbackSymmetry_hom_comp_snd,
@@ -120,7 +120,7 @@ theorem bothInfinity_scheme_compare_swap {T : Scheme.{u}}
     have he : Spec.map f ≫ Spec.map (CommRingCat.ofHom (bothInfinityInputLeft W)) =
         Spec.map g ≫ Spec.map (CommRingCat.ofHom (bothInfinityInputRight W)) := by
       apply (cancel_mono (inputYChartInclusion W)).mp
-      simpa only [Category.assoc] using h
+      simpa only [Category.assoc] using! h
     simp only [← Spec.map_comp] at he
     exact congrArg CommRingCat.Hom.hom (Spec.map_injective he)
   have hright : f.hom.comp (bothInfinityInputRight W) = g.hom.comp (bothInfinityInputLeft W) := by
@@ -130,7 +130,7 @@ theorem bothInfinity_scheme_compare_swap {T : Scheme.{u}}
     have he : Spec.map f ≫ Spec.map (CommRingCat.ofHom (bothInfinityInputRight W)) =
         Spec.map g ≫ Spec.map (CommRingCat.ofHom (bothInfinityInputLeft W)) := by
       apply (cancel_mono (inputYChartInclusion W)).mp
-      simpa only [Category.assoc] using h
+      simpa only [Category.assoc] using! h
     simp only [← Spec.map_comp] at he
     exact congrArg CommRingCat.Hom.hom (Spec.map_injective he)
   have hsum : Spec.map f ≫ bothInfinitySum W = Spec.map g ≫ bothInfinitySum W := by
@@ -140,6 +140,6 @@ theorem bothInfinity_scheme_compare_swap {T : Scheme.{u}}
       Spec.map (CommRingCat.ofHom (g.hom.comp (bothInfinitySumRingHom W))) ≫ _
     rw [he]
   rw [hf, hg] at hsum
-  simpa only [Category.assoc] using hsum
+  simpa only [Category.assoc] using! hsum
 
 end VasiuICM.WeierstrassCubic

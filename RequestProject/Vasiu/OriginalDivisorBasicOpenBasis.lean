@@ -39,7 +39,7 @@ theorem identityDivisorBasicOpenSectionScalarTower (n : ℕ) (r : Γ(S,⊤)) :
       (homOfLE (S.basicOpen_le r)).op) a
   have he : A.hom.appLE (S.basicOpen r) (A.hom ⁻¹ᵁ S.basicOpen r) le_rfl =
       A.hom.app (S.basicOpen r) := A.hom.appLE_eq_app
-  simpa only [he,CommRingCat.comp_apply] using h
+  simpa only [he,CommRingCat.comp_apply] using! h
 
 /-- Conditional only on native finite-projectivity and the checked native
 rank at this point. The original module localization is PRODUCED by M116. -/

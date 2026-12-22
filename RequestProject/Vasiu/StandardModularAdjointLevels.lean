@@ -26,7 +26,7 @@ theorem standardModularAdjointPAdicLevel_isCompactOpen
     (p : ℕ) (hp : p.Prime) :
     (standardModularAdjointPAdicLevel p hp).IsCompactOpen := by
   letI : Fact p.Prime := ⟨hp⟩
-  simpa [standardModularAdjointPAdicLevel] using
+  simpa [standardModularAdjointPAdicLevel] using!
     StandardModularAdjointCompactness.PAdic.level_isCompactOpen p
 
 /-- The quotient map carries the fixed cover p-adic level into the integral
@@ -37,7 +37,7 @@ theorem standardModularCoverPAdicLevel_mapsTo_adjoint
       (standardModularAdjointPAdicLevel p hp)
       GL2Adjoint.adjointQuotient := by
   letI : Fact p.Prime := ⟨hp⟩
-  simpa [standardModularAdjointPAdicLevel] using
+  simpa [standardModularAdjointPAdicLevel] using!
     StandardModularAdjointCompactness.PAdic.cover_mapsTo_level p
 
 /-- The integral adjoint level in `PGL_2(A_f)`. -/
@@ -48,7 +48,7 @@ noncomputable def standardModularAdjointFiniteAdelicLevel :
 /-- The standard full finite-adelic adjoint level is compact open. -/
 theorem standardModularAdjointFiniteAdelicLevel_isCompactOpen :
     standardModularAdjointFiniteAdelicLevel.IsCompactOpen := by
-  simpa [standardModularAdjointFiniteAdelicLevel] using
+  simpa [standardModularAdjointFiniteAdelicLevel] using!
     StandardModularAdjointCompactness.FiniteAdele.level_isCompactOpen
 
 /-- The quotient map carries the fixed full finite-adelic cover level into
@@ -57,7 +57,7 @@ theorem standardModularCoverFiniteAdelicLevel_mapsTo_adjoint :
     standardModularCoverFiniteAdelicLevel.MapsTo
       standardModularAdjointFiniteAdelicLevel
       GL2Adjoint.adjointQuotient := by
-  simpa [standardModularAdjointFiniteAdelicLevel] using
+  simpa [standardModularAdjointFiniteAdelicLevel] using!
     StandardModularAdjointCompactness.FiniteAdele.cover_mapsTo_level
 
 /-- The integral adjoint level in `PGL_2(A_f^p)`. -/
@@ -70,7 +70,7 @@ noncomputable def standardModularAdjointAwayFromPLevel
 theorem standardModularAdjointAwayFromPLevel_isCompactOpen
     (p : ℕ) (hp : p.Prime) :
     (standardModularAdjointAwayFromPLevel p hp).IsCompactOpen := by
-  simpa [standardModularAdjointAwayFromPLevel] using
+  simpa [standardModularAdjointAwayFromPLevel] using!
     StandardModularAdjointCompactness.AwayFromP.level_isCompactOpen p hp
 
 /-- The quotient map carries the direct integral cover level onto its adjoint

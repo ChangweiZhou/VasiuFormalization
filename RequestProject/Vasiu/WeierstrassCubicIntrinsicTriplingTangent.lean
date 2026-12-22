@@ -25,7 +25,7 @@ theorem triplingD_mul_inverse : j₃ (triplingComparisonD a1 a3) * triplingDInve
     (triplingComparisonD a1 a3 * triplingComparisonPsi a1 a3)
   change j₃ (triplingComparisonD a1 a3 * triplingComparisonPsi a1 a3) *
     triplingComparisonInverse a1 a3 = 1 at h
-  simpa only [map_mul, triplingDInverse, mul_assoc] using h
+  simpa only [map_mul, triplingDInverse, mul_assoc] using! h
 
 theorem triplingPsi_mul_inverse : j₃ (triplingComparisonPsi a1 a3) * triplingPsiInverse a1 a3 = 1 := by
   calc

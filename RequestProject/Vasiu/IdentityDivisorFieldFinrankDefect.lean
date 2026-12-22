@@ -28,7 +28,7 @@ theorem identityPrincipalParts_field_global_basis (n : ℕ) :
     apply top_unique
     intro x hx
     have hxs : x = s := Subsingleton.elim _ _
-    simpa only [hxs] using hs
+    simpa only [hxs] using! hs
   exact (congrArg (fun U : (Spec (CommRingCat.of K)).Opens =>
     Nonempty (Module.Basis (Fin n) Γ(Spec (CommRingCat.of K), U)
       Γ((Scheme.Modules.pushforward A.hom).obj (A.identityPrincipalPartsModule n), U))) hV).mp

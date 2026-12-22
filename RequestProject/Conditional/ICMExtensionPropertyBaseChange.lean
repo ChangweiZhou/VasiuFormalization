@@ -454,7 +454,7 @@ theorem hasExtensionProperty_descent (B : ArithmeticBaseMap O O') (hB : IsCartes
           (genericFibreMap_congr _ _ hq)
       · rw [genericFibreMap_struct, genericFibreMap_struct]
     have hcomp := congrArg (fun z => z ≫ baseChangeProj B f) hAB
-    simpa using hcomp
+    simpa using! hcomp
   obtain ⟨v, hvg, hvuniq⟩ :=
     descend_along_baseChangeProj hflat hsurj fY (v' ≫ baseChangeProj B f) hcocycle
   haveI := epi_baseChangeProj (B := B) hflat hsurj fY
@@ -476,7 +476,7 @@ theorem hasExtensionProperty_descent (B : ArithmeticBaseMap O O') (hB : IsCartes
         rw [genericFibreProj_comp_eq (baseChangeProj B fY) hpc w, ← hwu, genericFibreMap_proj]
       · rw [genericFibreMap_struct, genericFibreMap_struct]
     have hcomp := congrArg (fun z => z ≫ baseChangeProj B f) hAB
-    simpa using hcomp
+    simpa using! hcomp
   refine ⟨⟨v, hv⟩, ?_, ?_⟩
   · haveI : Epi (genericFibreMap (baseChangeProj B fY) hpc) :=
       epi_of_isPullback hflat hsurj (isPullback_genericFibreMap_baseChangeProj B fY)

@@ -27,7 +27,7 @@ theorem admissibleCoordinates_injective (v w : WeierstrassCurve.VariableChange A
         algebraMap A (AffineCoordinateRing W) ((w.u : A) ^ 3) * affineY W) : v = w := by
   have hz : (0 : AffineCoordinateRing W) * affineY W = 0 := zero_mul (affineY W)
   obtain ⟨hr, h2, _⟩ := affineLinearCoordinates_injective W v.r ((v.u : A) ^ 2) 0
-    w.r ((w.u : A) ^ 2) 0 (by simpa only [map_zero, hz, add_zero] using hx)
+    w.r ((w.u : A) ^ 2) 0 (by simpa only [map_zero, hz, add_zero] using! hx)
   obtain ⟨ht, hs, h3⟩ := affineLinearCoordinates_injective W v.t
     ((v.u : A) ^ 2 * v.s) ((v.u : A) ^ 3) w.t
     ((w.u : A) ^ 2 * w.s) ((w.u : A) ^ 3) hy
@@ -37,7 +37,7 @@ theorem admissibleCoordinates_injective (v w : WeierstrassCurve.VariableChange A
     (huniq v.u ⟨rfl, rfl⟩).trans (huniq w.u ⟨h2.symm, h3.symm⟩).symm
   have hs' : v.s = w.s := by
     apply (v.u.isUnit.pow 2).mul_left_cancel
-    simpa only [hu] using hs
+    simpa only [hu] using! hs
   exact WeierstrassCurve.VariableChange.ext hu hr hs' ht
 
 end VasiuICM.WeierstrassCubic

@@ -44,9 +44,9 @@ theorem wittCharP_perfectLift_unique
   have htt : Function.Semiconj t (e : WittVector p k → WittVector p k)
       (F : WittVector p B → WittVector p B) := ht
   have hi : s ((e ^ M) y) = (F ^ M) (s y) := by
-    simpa only [RingAut.coe_pow, RingHom.coe_pow] using hss.iterate_right M y
+    simpa only [RingAut.coe_pow, RingHom.coe_pow] using! hss.iterate_right M y
   have hj : t ((e ^ M) y) = (F ^ M) (t y) := by
-    simpa only [RingAut.coe_pow, RingHom.coe_pow] using htt.iterate_right M y
+    simpa only [RingAut.coe_pow, RingHom.coe_pow] using! htt.iterate_right M y
   exact hi.trans (heq.trans hj.symm)
 
 /-- A commutative residue square forces naturality of the actual constructed sections. -/

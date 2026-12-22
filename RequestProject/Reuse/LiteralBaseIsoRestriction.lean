@@ -9,7 +9,7 @@ variable {X B C D : Scheme} (p : X ⟶ B) (u : C ⟶ B) (v : D ⟶ B)
   (e : C ≅ D) (h : e.hom ≫ v = u)
 
 def literalBaseIsoRestriction : pullback p u ≅ pullback p v :=
-  asIso (pullback.map p u p v (𝟙 X) e.hom (𝟙 B) (by simp) (by simpa using h.symm))
+  asIso (pullback.map p u p v (𝟙 X) e.hom (𝟙 B) (by simp) (by simpa using! h.symm))
 
 @[reassoc] theorem literalBaseIsoRestriction_fst :
     (literalBaseIsoRestriction p u v e h).hom ≫ pullback.fst p v = pullback.fst p u := by

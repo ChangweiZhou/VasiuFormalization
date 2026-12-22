@@ -44,7 +44,7 @@ local instance periodNativeFiniteDiagonalizationElliptic (J : HodgeDomain) : (mo
   intro x
   have hx := hpoint N hN (diagonalUnit (Matrix.GeneralLinearGroup.det A)) x
   dsimp only [z] at hx
-  simpa only [hE] using hx
+  simpa only [hE] using! hx
 
 end VasiuICM.StandardModularPeriodUniformization
 #print axioms VasiuICM.StandardModularPeriodUniformization.exists_periodNativeFiniteDiagonalization

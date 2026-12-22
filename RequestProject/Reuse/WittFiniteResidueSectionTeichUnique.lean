@@ -23,10 +23,10 @@ theorem wittFiniteResidueSection_teich_unique (hp : IsRegular (p : A)) (ρ : A �
   change WittVector.ghostComponent n _ = WittVector.ghostComponent n _
   have hsr : ρ ((s (WittVector.teichmuller p a)).coeff 0) = a := by
     have h := congrArg (fun w : WittVector p k => w.coeff 0) (RingHom.congr_fun hs (WittVector.teichmuller p a))
-    simpa using h
+    simpa using! h
   have htr : ρ ((t (WittVector.teichmuller p a)).coeff 0) = a := by
     have h := congrArg (fun w : WittVector p k => w.coeff 0) (RingHom.congr_fun ht (WittVector.teichmuller p a))
-    simpa using h
+    simpa using! h
   have hn : ((Fintype.card k - 1 : ℕ) : k) ≠ 0 := by
     rw [Nat.cast_sub (Nat.one_le_iff_ne_zero.mpr (Fintype.card_ne_zero)), Nat.cast_one,
       FiniteField.cast_card_eq_zero, zero_sub]

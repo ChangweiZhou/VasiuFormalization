@@ -46,9 +46,9 @@ lemma integralTangentChange_coefficients (W : WeierstrassCurve R) (xR sR yR : R)
     map_variableChange] at hc
   have hinj := IsFractionRing.injective R K
   refine ⟨hinj ?_, hinj ?_, hinj ?_⟩
-  · simpa only [WeierstrassCurve.map, map_zero] using hc.1
-  · simpa only [WeierstrassCurve.map, map_zero] using hc.2.1
-  · simpa only [WeierstrassCurve.map, map_zero] using hc.2.2
+  · simpa only [WeierstrassCurve.map, map_zero] using! hc.1
+  · simpa only [WeierstrassCurve.map, map_zero] using! hc.2.1
+  · simpa only [WeierstrassCurve.map, map_zero] using! hc.2.2
 
 lemma integralTangentChange_minimal (W : WeierstrassCurve R)
     [IsMinimal R (W.baseChange K)] (x s y : R) :

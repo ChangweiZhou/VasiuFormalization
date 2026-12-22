@@ -19,7 +19,7 @@ theorem native_mulRight_tensor_mul (a b : 𝟙_ C ⟶ G) :
 theorem native_mulRight_comp_inverse (a : 𝟙_ C ⟶ G) :
     (GrpObj.mulRight a).hom ≫ ι[G] =
       ι[G] ≫ (GrpObj.mulRight a⁻¹).hom := by
-  simpa only [Category.id_comp,CategoryTheory.Hom.inv_def] using
+  simpa only [Category.id_comp,CategoryTheory.Hom.inv_def] using!
     (native_mulRight_inverse (𝟙 G) a)
 
 end VasiuICM

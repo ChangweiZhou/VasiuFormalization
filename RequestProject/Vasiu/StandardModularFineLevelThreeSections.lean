@@ -41,7 +41,7 @@ def cInv : CoordinateRing := ((c_isUnit.unit)⁻¹ : CoordinateRingˣ)
 
 @[simp] theorem c_mul_cInv : c * cInv = 1 := by
   have h : (c_isUnit.unit : CoordinateRing) = c := rfl
-  simpa only [cInv, h, Units.val_mul, Units.val_one] using congrArg (fun u : CoordinateRingˣ => (u : CoordinateRing))
+  simpa only [cInv, h, Units.val_mul, Units.val_one] using! congrArg (fun u : CoordinateRingˣ => (u : CoordinateRing))
     (mul_inv_cancel (c_isUnit.unit))
 
 /-- The parameter `t = B / C` of the fine level-three ring. -/
@@ -210,7 +210,7 @@ theorem yc_sub_isUnit (k : Fin 4) : IsUnit (yc k false - yc k true) := by
 subscheme is étale over the base. -/
 theorem xc_sub_isUnit {k j : Fin 4} (h : k ≠ j) : IsUnit (xc k - xc j) := by
   have hsymm : ∀ u v : CoordinateRing, IsUnit (u - v) → IsUnit (v - u) := by
-    intro u v hu; simpa only [neg_sub] using hu.neg
+    intro u v hu; simpa only [neg_sub] using! hu.neg
   have h01 : IsUnit (xc 1 - xc 0) := by
     rw [xc_zero, sub_zero]; exact c_isUnit
   have h02 : IsUnit (xc 2 - xc 0) := by

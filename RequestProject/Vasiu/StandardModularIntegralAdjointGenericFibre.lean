@@ -54,7 +54,7 @@ theorem cover_isPullback (M : Submonoid R) [IsLocalization M K] :
     IsPullback (coverMap R K) (coverStructure K) (coverStructure R) (baseMap R K) := by
   letI : Algebra (CoordinateRing R) (CoordinateRing K) := instAlgebraCoordinateRing R K
   haveI : IsLocalization (M.map (algebraMap R (CoordinateRing R))) (CoordinateRing K) := by
-    simpa only [Algebra.algebraMapSubmonoid] using isLocalization_coordinateRing R M K
+    simpa only [Algebra.algebraMapSubmonoid] using! isLocalization_coordinateRing R M K
   apply isPullback_SpecMap_of_isPushout
   apply CommRingCat.isPushout_of_isLocalization _ _ ?_ M
   exact RingHom.ext fun r => (coordMap_algebraMap R K r).symm
@@ -68,7 +68,7 @@ theorem quotient_isPullback (M : Submonoid R) [IsLocalization M K]
   letI : Algebra (adjointSubalgebra R) (adjointSubalgebra K) := algebraAdjointLocalization R K
   haveI : IsLocalization (M.map (algebraMap R (adjointSubalgebra R)))
       (adjointSubalgebra K) := by
-    simpa only [Algebra.algebraMapSubmonoid] using isLocalization_adjointSubalgebra R K M h2
+    simpa only [Algebra.algebraMapSubmonoid] using! isLocalization_adjointSubalgebra R K M h2
   apply isPullback_SpecMap_of_isPushout
   apply CommRingCat.isPushout_of_isLocalization _ _ ?_ M
   exact RingHom.ext fun r => (adjointCoordMap_algebraMap R K r).symm
@@ -156,7 +156,7 @@ theorem modularQuotient_canonical_isPullback (p : ℕ) (hp : p.Prime) (hp5 : 5 �
   haveI : IsLocalization ((nonZeroDivisors (IntLocalizedAt p hp)).map
       (algebraMap (IntLocalizedAt p hp) (adjointSubalgebra (IntLocalizedAt p hp))))
       (adjointSubalgebra ℚ) := by
-    simpa only [Algebra.algebraMapSubmonoid] using
+    simpa only [Algebra.algebraMapSubmonoid] using!
       isLocalization_adjointSubalgebra (IntLocalizedAt p hp) ℚ
         (nonZeroDivisors (IntLocalizedAt p hp)) (isUnit_two_intLocalizedAt p hp hp5)
   apply isPullback_SpecMap_of_isPushout

@@ -14,7 +14,7 @@ theorem generalHomogeneousCoordinateAway_homogeneous_eval
     MvPolynomial.eval₂Hom (generalHomogeneousCoordinateAwayConstants j)
       (generalHomogeneousCoordinateAwayRatio j) F = (Away.mk (MvPolynomial.homogeneousSubmodule σ R)
         (MvPolynomial.isHomogeneous_X R j) n F
-        (by simpa only [smul_eq_mul,mul_one] using hF)) := by
+        (by simpa only [smul_eq_mul,mul_one] using! hF)) := by
   let P := MvPolynomial σ R
   let L := Localization.Away (MvPolynomial.X j : P)
   let H := Away (MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.X j)
@@ -39,7 +39,7 @@ theorem generalHomogeneousCoordinateAway_homogeneous_eval
       (generalHomogeneousCoordinateAwayRatio (R := R) j i).val =
       algebraMap P L (MvPolynomial.X i)
     rw [generalHomogeneousCoordinateAwayRatio,Away.val_mk,Localization.mk_eq_mk']
-    simpa only [pow_one] using
+    simpa only [pow_one] using!
       IsLocalization.mk'_spec' L (MvPolynomial.X i : P)
         (⟨MvPolynomial.X j,⟨1,by simp⟩⟩ : Submonoid.powers (MvPolynomial.X j : P))
   have heval : MvPolynomial.eval₂Hom ρ (fun i => algebraMap P L (MvPolynomial.X i)) =
@@ -50,19 +50,19 @@ theorem generalHomogeneousCoordinateAway_homogeneous_eval
   rw [hafun,heval] at hr
   have hmk : c^n * f ((Away.mk (MvPolynomial.homogeneousSubmodule σ R)
         (MvPolynomial.isHomogeneous_X R j) n F
-        (by simpa only [smul_eq_mul,mul_one] using hF))) = algebraMap P L F := by
+        (by simpa only [smul_eq_mul,mul_one] using! hF))) = algebraMap P L F := by
     change (algebraMap P L (MvPolynomial.X j))^n *
       ((Away.mk (MvPolynomial.homogeneousSubmodule σ R)
         (MvPolynomial.isHomogeneous_X R j) n F
-        (by simpa only [smul_eq_mul,mul_one] using hF))).val = algebraMap P L F
+        (by simpa only [smul_eq_mul,mul_one] using! hF))).val = algebraMap P L F
     rw [Away.val_mk,Localization.mk_eq_mk']
-    simpa only [map_pow] using
+    simpa only [map_pow] using!
       IsLocalization.mk'_spec' L F
         (⟨MvPolynomial.X j ^ n,⟨n,rfl⟩⟩ : Submonoid.powers (MvPolynomial.X j : P))
   have hfinal : f (MvPolynomial.eval₂Hom (generalHomogeneousCoordinateAwayConstants j)
       (generalHomogeneousCoordinateAwayRatio j) F) = f ((Away.mk (MvPolynomial.homogeneousSubmodule σ R)
         (MvPolynomial.isHomogeneous_X R j) n F
-        (by simpa only [smul_eq_mul,mul_one] using hF))) := by
+        (by simpa only [smul_eq_mul,mul_one] using! hF))) := by
     apply (hc.pow n).mul_left_cancel
     rw [MvPolynomial.map_eval₂Hom,hscalar]
     exact hr.symm.trans hmk.symm

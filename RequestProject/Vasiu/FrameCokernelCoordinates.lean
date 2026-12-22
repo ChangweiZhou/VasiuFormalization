@@ -23,7 +23,7 @@ theorem linearMap_eq_toSpanSingleton (φ : C →ₗ[C] M) :
   apply LinearMap.ext
   intro a
   change φ a = a • φ 1
-  simpa only [smul_eq_mul, mul_one] using φ.map_smul a (1 : C)
+  simpa only [smul_eq_mul, mul_one] using! φ.map_smul a (1 : C)
 
 /-- Frame coordinates carry the actual image to the principal ideal of
 the literal coefficient of the image of one. -/

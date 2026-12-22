@@ -32,7 +32,7 @@ def globalKernelCyclicIso :
   have h := Sigma.ι_reindex_hom (Equiv.swap (1 : Fin 3) 2)
     (fun _ : Fin 3 => Spec (CommRingCat.of K)) i
   have hw := congrArg (fun f => f ≫ (globalKernelComponentsIso a b g hover hpoint hgeneric).hom) h
-  simpa only [globalKernelCyclicIso, Iso.trans_hom, Category.assoc] using
+  simpa only [globalKernelCyclicIso, Iso.trans_hom, Category.assoc] using!
     hw.trans (globalKernelComponentsIso_component a b g hover hpoint hgeneric _)
 
 @[reassoc] theorem globalKernelCyclicIso_power (i : Fin 3) :
@@ -43,9 +43,9 @@ def globalKernelCyclicIso :
   rw [globalKernelCyclicIso_component_assoc]
   fin_cases i
   · change globalKernelOriginSection a b g hgeneric ≫ pullback.fst _ _ = _
-    simpa only [pow_zero] using globalKernelOriginSection_fst a b g hgeneric
+    simpa only [pow_zero] using! globalKernelOriginSection_fst a b g hgeneric
   · change globalKernelPositiveSection a b g hover hpoint hgeneric ≫ pullback.fst _ _ = _
-    simpa only [pow_one] using globalKernelPositiveSection_fst a b g hover hpoint hgeneric
+    simpa only [pow_one] using! globalKernelPositiveSection_fst a b g hover hpoint hgeneric
   · change globalKernelNegativeSection a b g hgeneric ≫ pullback.fst _ _ =
       ((positiveKernelRepresentedSection a b)^2).left
     rw [pow_two, positiveKernelRepresentedSection_square]

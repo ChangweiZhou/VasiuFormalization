@@ -32,7 +32,7 @@ theorem originalStageCyclicCoefficient_degreeLowerSecond :
         simp only [Nat.mul_assoc,Nat.mul_comm,Nat.mul_left_comm]
       _ = d*M := congrArg (fun x => d*x)
         (cyclicOriginalStage_quotient_mul i.val j.val d N M hd hij hi hj)
-  simpa only [CommGroupSchemeOver.native_nsmul_nested_product] using
+  simpa only [CommGroupSchemeOver.native_nsmul_nested_product] using!
     (originalStageNativeCoefficient_nativeMultiple R hij hthree D E D.second E.second
       (originalPrescribedDrinfeldTransitionMap_second R hij hthree D E) (d*N) (d*M) h)
 

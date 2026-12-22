@@ -187,10 +187,10 @@ theorem image_eq {p s : ℕ}
     (maps : B.bigCellMap₁ = B.bigCellMap₂) : B.image₁ = B.image₂ := by
   calc
     B.image₁ = B.imageOf B.bigCellMap₁ := by
-      simpa [bigCellMap₁] using B.image₁_spec
+      simpa [bigCellMap₁] using! B.image₁_spec
     _ = B.imageOf B.bigCellMap₂ := congrArg B.imageOf maps
     _ = B.image₂ := by
-      simpa [bigCellMap₂] using B.image₂_spec.symm
+      simpa [bigCellMap₂] using! B.image₂_spec.symm
 
 /-- **Represented overlap recovery from the SGA 3 big cell.**  The conclusion
 is equality of actual closed subgroup schemes of `GL_n`, equivalently equality

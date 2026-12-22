@@ -117,7 +117,7 @@ theorem isNoetherianRing_of_isAdicComplete (hI : I.FG)
       intro n
       rw [SModEq.sub_mem, smul_eq_mul, Ideal.mul_top]
       have hc : correction (n + c) i ∈ I ^ n := by
-        simpa only [Nat.add_sub_cancel] using hcorrection (n + c) i
+        simpa only [Nat.add_sub_cancel] using! hcorrection (n + c) i
       have hp : coefficientsPartial (n + 1 + c) i =
           coefficientsPartial (n + c) i + correction (n + c) i := by
         rw [Nat.add_right_comm n 1 c, hpartial]

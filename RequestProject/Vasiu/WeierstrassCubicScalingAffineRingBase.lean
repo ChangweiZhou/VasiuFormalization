@@ -32,7 +32,7 @@ theorem scaling_dehomCubic_constant (V : WeierstrassCurve A) (a : A) :
   rw [dehomCubic_quotientMap]
   simp only [dehomogenize, MvPolynomial.eval₂Hom_C, RingHom.comp_apply]
   have h := (Ideal.Quotient.mkₐ A (affineIdeal V)).commutes a
-  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using h
+  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using! h
 
 
 end VasiuICM.WeierstrassCubic

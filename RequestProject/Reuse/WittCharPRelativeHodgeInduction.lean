@@ -75,8 +75,8 @@ theorem wittCharPRelativeHodge_induction :
   have hh := splitRingRelativeHodge_induction WA WB FI GR HS P Q IB
     (wittCharPRestrictedZeroHead_sectionReduction p A k B l ρA hA ρB hB N M hN hM f t hft g s hgs)
     (fun z => H (e z))
-    (by simpa only [map_zero] using hzero)
-    (fun x y hx hy => by simpa only [map_add] using hadd (e x) (e y) hx hy)
+    (by simpa only [map_zero] using! hzero)
+    (fun x y hx hy => by simpa only [map_add] using! hadd (e x) (e y) hx hy)
     (fun k q => by change H ((E) k ⊗ₜ[WA] (q : P)); exact hq _ q)
     (fun k x hk => by
       change H ((E) k ⊗ₜ[WA] x)
@@ -84,6 +84,6 @@ theorem wittCharPRelativeHodge_induction :
       exact hk)
     (e.symm y)
     (by rw [← he, LinearEquiv.apply_symm_apply]; exact hy)
-  simpa only [LinearEquiv.apply_symm_apply] using hh
+  simpa only [LinearEquiv.apply_symm_apply] using! hh
 
 end VasiuICM

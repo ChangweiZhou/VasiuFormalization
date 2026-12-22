@@ -62,7 +62,7 @@ theorem identityDivisorOffIdentityCoordinate_smul (a : Γ(S,⊤))
         (homOfLE (show W ≤ ⊤ from le_top)).op) (1 : Γ(A.carrier,⊤))
     change Hom.app (A.unitToIdentityDivisor n) W
       (A.carrier.presheaf.map (homOfLE le_top).op (1 : Γ(A.carrier,⊤))) = _ at hn
-    simpa only [map_one] using hn.symm
+    simpa only [map_one] using! hn.symm
   unfold identityDivisorOffIdentityCoordinate
   rw [hr]
   apply (frameSelfEquiv _ _).injective
@@ -76,7 +76,7 @@ theorem identityDivisorOffIdentityCoordinate_smul (a : Γ(S,⊤))
       (A.identityDivisorBaseConstants n ⊤ a) = (A.hom.appLE ⊤ W (by simp)).hom a := by
   have hc : A.identityDivisorBaseConstants n ⊤ a =
       a • A.identityDivisorBaseConstants n ⊤ 1 := by
-    simpa only [smul_eq_mul,mul_one] using
+    simpa only [smul_eq_mul,mul_one] using!
       (_root_.map_smul (A.identityDivisorBaseConstants n ⊤) a (1 : Γ(S,⊤)))
   rw [hc,A.identityDivisorOffIdentityCoordinate_smul,
     A.identityDivisorOffIdentityCoordinate_constants_one,mul_one]

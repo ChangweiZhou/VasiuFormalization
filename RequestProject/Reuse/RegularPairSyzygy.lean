@@ -12,7 +12,7 @@ theorem regularPair_syzygy_unique
     ∃! c : M, a = -(y • c) ∧ b = x • c := by
   have hyb : y • b = -(x • a) := by
     rw [eq_neg_iff_add_eq_zero]
-    simpa only [add_comm] using h
+    simpa only [add_comm] using! h
   have hb : b ∈ x • (⊤ : Submodule R M) :=
     mem_of_isSMulRegular_quotient_of_smul_mem hy (by
       rw [hyb]
@@ -20,9 +20,9 @@ theorem regularPair_syzygy_unique
         (Submodule.smul_mem_pointwise_smul a x ⊤ (Submodule.mem_top)))
   obtain ⟨c, _, hc⟩ := (Submodule.mem_smul_pointwise_iff_exists b x (⊤ : Submodule R M)).mp hb
   have hz : a + y • c = 0 := hx (by
-    simpa only [smul_add, smul_comm x y c, hc, smul_zero] using h)
+    simpa only [smul_add, smul_comm x y c, hc, smul_zero] using! h)
   have ha : a = -(y • c) := by
-    simpa only [add_sub_cancel_right, zero_sub] using congrArg (fun z : M => z - y • c) hz
+    simpa only [add_sub_cancel_right, zero_sub] using! congrArg (fun z : M => z - y • c) hz
   refine ⟨c, ⟨ha, hc.symm⟩, ?_⟩
   intro d hd
   exact hx (hd.2.symm.trans hc.symm)

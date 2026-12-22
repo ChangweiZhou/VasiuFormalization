@@ -30,7 +30,7 @@ theorem isOpenImmersion_of_preimage_cover
     obtain ⟨w,hw⟩ := hyi
     letI := hlocal i
     have hzw : z = w := (j i ≫ f).isOpenEmbedding.injective (by
-      simpa only [Scheme.Hom.comp_apply,hz,hw] using hxy)
+      simpa only [Scheme.Hom.comp_apply,hz,hw] using! hxy)
     exact hz.symm.trans ((congrArg (j i) hzw).trans hw)
   apply IsOpenImmersion.of_forall_source_exists f hinj
   intro x
@@ -50,7 +50,7 @@ theorem spec_localized_composite_isOpenImmersion
   letI := hlocal
   have h := IsOpenImmersion.of_isLocalization (R := B)
     (S := Localization.Away (φ b)) b
-  simpa only [RingHom.algebraMap_toAlgebra,CommRingCat.ofHom_comp,Spec.map_comp] using h
+  simpa only [RingHom.algebraMap_toAlgebra,CommRingCat.ofHom_comp,Spec.map_comp] using! h
 
 end VasiuICM
 #print axioms VasiuICM.isOpenImmersion_of_preimage_cover

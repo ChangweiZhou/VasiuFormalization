@@ -30,7 +30,7 @@ theorem local_two_generators_not_mem_square (x y : A)
     le_antisymm hle ((Ideal.span_singleton_le_iff_mem _).mpr hy)
   have hgen : (maximalIdeal A).spanFinrank ≤ 1 := by
     rw [heq]
-    simpa using Submodule.spanFinrank_span_le_ncard_of_finite (Set.finite_singleton y)
+    simpa using! Submodule.spanFinrank_span_le_ncard_of_finite (Set.finite_singleton y)
   have hb := (Ideal.height_le_spanFinrank (maximalIdeal A) (maximalIdeal.isMaximal A).ne_top).trans
     (show ((maximalIdeal A).spanFinrank : ℕ∞) ≤ 1 from Nat.cast_le.mpr hgen)
   rw [hh] at hb

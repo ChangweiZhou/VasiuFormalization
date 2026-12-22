@@ -51,7 +51,7 @@ def originParameterD : OriginParameterRing W :=
 
 theorem originParameterV_mul_D :
     originParameterV W * originParameterD W = originParameterU W ^ 3 := by
-  simpa only [map_mul, map_pow] using
+  simpa only [map_mul, map_pow] using!
     congrArg (originParameterMap W) (affineV_mul_originParameterDenominator W)
 
 theorem originParameterD_isUnit : IsUnit (originParameterD W) :=

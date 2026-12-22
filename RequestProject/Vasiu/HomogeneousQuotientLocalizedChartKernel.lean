@@ -34,12 +34,12 @@ theorem homogeneousQuotientLocalizedChartMap_ker
   · intro z hz
     obtain ⟨n,G,hG,rfl⟩ := Away.mk_surjective (MvPolynomial.homogeneousSubmodule σ R)
       (MvPolynomial.isHomogeneous_X R i) z
-    have hhom : G.IsHomogeneous n := by simpa using hG
+    have hhom : G.IsHomogeneous n := by simpa using! hG
     obtain ⟨N,hN⟩ := (homogeneousQuotientLocalizedChartMap_eq_zero_iff I i n G hhom).mp hz
     have hm : ψ ((MvPolynomial.X i)^N * G) ∈ J := by
       rw [← himage]
       exact Ideal.mem_map_of_mem ψ hN
-    simpa only [map_mul,map_pow,hψi,one_pow,one_mul,hψ n G hhom] using hm
+    simpa only [map_mul,map_pow,hψi,one_pow,one_mul,hψ n G hhom] using! hm
   · apply Ideal.span_le.mpr
     rintro _ ⟨a,rfl⟩
     apply (homogeneousQuotientLocalizedChartMap_eq_zero_iff I i (d a) (F a) (hF a)).mpr

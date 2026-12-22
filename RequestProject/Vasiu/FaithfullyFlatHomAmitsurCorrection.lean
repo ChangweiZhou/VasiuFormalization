@@ -19,7 +19,7 @@ theorem exists_hom_correction (δ : P →ₗ[R] S ⊗[R] (S ⊗[R] M))
   have hx : differentialOne R S (P →ₗ[R] M) x = 0 := by
     apply (homDegreeTwoEquiv R S P M).injective
     rw [homDegreeOne_differential,map_zero]
-    simpa only [x,LinearEquiv.apply_symm_apply] using hδ
+    simpa only [x,LinearEquiv.apply_symm_apply] using! hδ
   obtain ⟨y,hy⟩ := exists_correction_of_degreeOne_cocycle R S (P →ₗ[R] M) x hx
   refine ⟨homDegreeZeroEquiv R S P M y,?_⟩
   rw [← homDegreeZero_differential,hy]

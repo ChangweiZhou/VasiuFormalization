@@ -23,7 +23,7 @@ theorem oneChart_schematicClosure_cartesian :
     IsPullback i (i ≫ j).toImage j (i ≫ j).imageι := by
   apply AlgebraicGeometry.isPullback_of_isClosedImmersion i (i ≫ j).imageι (i ≫ j).toImage j
   · exact (i ≫ j).toImage_imageι.symm
-  · simpa only [Scheme.Hom.imageι,Scheme.IdealSheafData.ker_subschemeι] using
+  · simpa only [Scheme.Hom.imageι,Scheme.IdealSheafData.ker_subschemeι] using!
       oneChart_schematicClosure_restrict_kernel i j
 
 theorem oneChart_schematicClosure_open : IsOpenImmersion (i ≫ j).toImage := inferInstance

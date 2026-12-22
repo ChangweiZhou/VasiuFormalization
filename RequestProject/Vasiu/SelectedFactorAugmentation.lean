@@ -29,7 +29,7 @@ theorem selectedFactorAugmentation_mul (ε : S) (hε : IsIdempotentElem ε)
       ε * ((1-ε)*d) = (ε-ε*ε)*d := by ring
       _ = 0 := by rw [hε, sub_self, zero_mul]
   apply sub_eq_zero.mp
-  simpa only [mul_sub, Algebra.smul_def, mul_comm] using hz
+  simpa only [mul_sub, Algebra.smul_def, mul_comm] using! hz
 
 theorem selectedFactorAugmentation_idempotent (ε : S)
     (F : (S ⧸ Ideal.span {1-ε}) ≃ₐ[R] R) :
@@ -37,7 +37,7 @@ theorem selectedFactorAugmentation_idempotent (ε : S)
   have hq : Ideal.Quotient.mk (Ideal.span {1-ε}) ε = 1 := by
     apply Ideal.Quotient.eq.mpr
     have h : 1-ε ∈ Ideal.span {1-ε} := Ideal.subset_span (Set.mem_singleton _)
-    simpa only [neg_sub] using (Ideal.span {1-ε}).neg_mem h
+    simpa only [neg_sub] using! (Ideal.span {1-ε}).neg_mem h
   change F (Ideal.Quotient.mk _ ε) = 1
   rw [hq, map_one]
 

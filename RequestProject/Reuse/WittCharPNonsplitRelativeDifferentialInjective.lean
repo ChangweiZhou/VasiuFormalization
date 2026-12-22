@@ -73,6 +73,6 @@ theorem wittCharPNonsplitRelativeDifferential_injective :
   apply Subtype.ext
   apply (wittCharPArbitraryRelativeTensorShift_correction_bijective p A k B l ρA hA ρB hB N M hN hM f t hft C g h2 P F).injective
   change (x : ((wittRestrictedIdeal p B (RingHom.ker g)) ⊗[(wittCharPRestrictedSubring p A k ρA hA N hN)] P)) - U (x : ((wittRestrictedIdeal p B (RingHom.ker g)) ⊗[(wittCharPRestrictedSubring p A k ρA hA N hN)] P)) = (y : ((wittRestrictedIdeal p B (RingHom.ker g)) ⊗[(wittCharPRestrictedSubring p A k ρA hA N hN)] P)) - U (y : ((wittRestrictedIdeal p B (RingHom.ker g)) ⊗[(wittCharPRestrictedSubring p A k ρA hA N hN)] P))
-  simpa only [neg_sub] using congrArg Neg.neg he
+  simpa only [neg_sub] using! congrArg Neg.neg he
 
 end VasiuICM

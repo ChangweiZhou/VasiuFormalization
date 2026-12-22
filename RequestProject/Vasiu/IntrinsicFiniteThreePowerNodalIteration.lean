@@ -36,7 +36,7 @@ variable {R K : Type u} [CommRing R] [IsDomain R] [IsDiscreteValuationRing R]
     intro W hshort hell hmin hΔ P Q hb
     have hb' : (projectiveCommGroupScheme (W.baseChange K)).IsDrinfeldBasisOver
         (3*3^n) (𝟙 _) P Q := by
-      simpa only [pow_succ, Nat.mul_comm] using hb
+      simpa only [pow_succ, Nat.mul_comm] using! hb
     obtain ⟨V,hs,hm,hnon,hstep,hVE,P',Q',hPQ⟩ :=
       intrinsicHigherBasis_exists_short_nodal_descent W h2 h3 hΔ n P Q hb'
     letI : V.IsShortNF := hs

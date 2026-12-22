@@ -54,7 +54,7 @@ theorem schemeTheoreticallyDominant_of_openCover_factors
     IsSchemeTheoreticallyDominant f := by
   refine ⟨le_bot_iff.mp ?_⟩
   have hcover : (⨅ j, (𝒰.f j).ker) = ⊥ := by
-    simpa using Scheme.Hom.iInf_ker_openCover_map_comp (𝟙 Y) 𝒰
+    simpa using! Scheme.Hom.iInf_ker_openCover_map_comp (𝟙 Y) 𝒰
   rw [← hcover]
   refine le_iInf fun j => ?_
   obtain ⟨V, i, e, hi, he⟩ := h j

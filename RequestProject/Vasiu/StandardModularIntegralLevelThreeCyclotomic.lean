@@ -70,13 +70,13 @@ over `R`. -/
 theorem base_relation : bBase R ^ 3 = (bBase R + cBase R) ^ 3 := by
   have hzero : (Ideal.Quotient.mk (levelIdeal R)) (levelRelation R) = 0 :=
     Ideal.Quotient.eq_zero_iff_mem.mpr (Ideal.subset_span rfl)
-  simpa [levelRelation, bBase, cBase] using sub_eq_zero.mp hzero
+  simpa [levelRelation, bBase, cBase] using! sub_eq_zero.mp hzero
 
 /-- The same relation in the localized level-three coordinate algebra over
 `R`. -/
 theorem coordinate_relation : b R ^ 3 = (b R + c R) ^ 3 := by
   have h := congrArg (algebraMap (AffineRing R) (CoordinateRing R)) (base_relation R)
-  simpa only [b, c, map_pow, map_add] using h
+  simpa only [b, c, map_pow, map_add] using! h
 
 /-- `C` is a unit of the level-three coordinate algebra over `R`: it is one of
 the three factors of the inverted denominator. -/

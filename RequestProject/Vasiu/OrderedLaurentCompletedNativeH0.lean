@@ -26,7 +26,7 @@ def orderedLaurentCompletedNativeH0KernelEquiv :
     rfl
   have e' : K.homology 0 ≃ₗ[AdicCompletion I R] LinearMap.ker S.g.hom :=
     (e ≪≫ (S.asIsoHomologyπ hfzero).symm ≪≫ S.moduleCatCyclesIso).toLinearEquiv
-  simpa only [hg] using e'
+  simpa only [hg] using! e'
 
 def orderedLaurentNativeH0CompletionComparison (hN : 1 < N) :
     AdicCompletion I ((orderedLaurentWeightCochainComplex R N n).homology 0) ≃ₗ[AdicCompletion I R]

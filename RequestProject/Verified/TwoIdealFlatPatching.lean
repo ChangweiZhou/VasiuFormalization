@@ -106,7 +106,7 @@ theorem of_quotient_flat_localizedModule
       have hab : algebraMap R T a = algebraMap R T b := hxy
       obtain ⟨c, hc⟩ := IsLocalization.exists_of_eq (M := S) (S := T) hab
       refine ⟨⟨Ideal.Quotient.mk I c, ⟨c, c.2, rfl⟩⟩, ?_⟩
-      simpa using congrArg (Ideal.Quotient.mk I) hc
+      simpa using! congrArg (Ideal.Quotient.mk I) hc
   haveI : Module.Flat (R ⧸ I) ((R ⧸ I) ⊗[R] M) := hflat
   haveI : Module.Flat T (T ⊗[R ⧸ I] ((R ⧸ I) ⊗[R] M)) := inferInstance
   have h1 : Module.Flat T (T ⊗[R] M) :=
@@ -129,7 +129,7 @@ theorem of_inf_eq_bot_localizedModule
   refine of_quotient_flat_localizedModule I _ (fun i hi => ⟨j, hjP, ?_⟩) M hflat
   have hmem : j * i ∈ I ⊓ J := ⟨I.mul_mem_left _ hi, J.mul_mem_right _ hjJ⟩
   rw [hIJ] at hmem
-  simpa using hmem
+  simpa using! hmem
 
 /-- **Reduction of flatness to the overlap.**  Let `I ⊓ J = ⊥`, so that
 `Spec R = V(I) ∪ V(J)`.  If the two chart base changes of `M` are flat over
@@ -171,7 +171,7 @@ theorem ideal_rTensor_injective_of_quotient_flat
     ext
     have hmem : (a : R) * (x : R) ∈ I ⊓ J := ⟨I.mul_mem_left _ x.2, J.mul_mem_right _ a.2⟩
     rw [hIJ] at hmem
-    simpa [Submodule.coe_smul, smul_eq_mul] using hmem
+    simpa [Submodule.coe_smul, smul_eq_mul] using! hmem
   letI : Module (R ⧸ J) I := tors.module
   haveI : IsScalarTower R (R ⧸ J) I := Module.IsTorsionBySet.isScalarTower tors
   haveI := hJ
@@ -190,7 +190,7 @@ theorem ideal_rTensor_injective_of_quotient_flat
     have hJmem : (x : R) - (y : R) ∈ J := Ideal.Quotient.eq.mp hxy'
     have hb : ((x : R) - (y : R)) ∈ I ⊓ J := ⟨I.sub_mem x.2 y.2, hJmem⟩
     rw [hIJ] at hb
-    exact Subtype.ext (sub_eq_zero.mp (by simpa using hb))
+    exact Subtype.ext (sub_eq_zero.mp (by simpa using! hb))
   set N := (R ⧸ J) ⊗[R] M with hNdef
   let e : I ⊗[R ⧸ J] N ≃ₗ[R ⧸ J] I ⊗[R] M :=
     TensorProduct.AlgebraTensorModule.cancelBaseChange R (R ⧸ J) (R ⧸ J) I M
@@ -317,7 +317,7 @@ theorem rTensor_subtype_injective_of_inf_of_quotient_flat (I a : Ideal R)
     · intro hy
       have hmem : (y : R) ∈ I := by
         have hval := congrArg Subtype.val hy
-        simpa [p, Ideal.Quotient.eq_zero_iff_mem] using hval
+        simpa [p, Ideal.Quotient.eq_zero_iff_mem] using! hval
       exact ⟨⟨(y : R), ⟨y.2, hmem⟩⟩, rfl⟩
     · rintro ⟨w, rfl⟩
       apply Subtype.ext
@@ -426,7 +426,7 @@ theorem of_iInf_eq_bot_of_quotient_flat {ι : Type*} (I : ι → Ideal R)
     have hmem : x * a ∈ ⨅ j, I j :=
       Ideal.iInf_compl_inf_le I i ⟨Ideal.mul_mem_right _ _ hx, (I i).mul_mem_left _ ha⟩
     rw [hbot] at hmem
-    simpa using hmem
+    simpa using! hmem
 
 end Module.Flat
 

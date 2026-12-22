@@ -22,7 +22,7 @@ theorem originalPrincipalThree_normalizedWeighted_relation
         DrinfeldMatrixIndex.degreeDiagonal d := by
   rw [originalPrincipalThree_indexResidue_reduce p hp hp5 j g'⁻¹ m hm hmj,
     originalPrincipalThree_indexResidue_reduce p hp hp5 j g⁻¹ m hm hmj]
-  simpa only [map_inv] using
+  simpa only [map_inv] using!
     originalPrincipalThree_weightedLabel_inverse_relation p hp d g g' m hm
       (Nat.Coprime.of_dvd_left hmj
         (originalArithmeticUnitDrinfeldLevel_coprime p hp hp5 j.val)) h

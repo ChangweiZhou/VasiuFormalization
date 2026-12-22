@@ -48,7 +48,7 @@ theorem formallyEtale_of_isColimit
       apply CommAlgCat.hom_ext
       apply (Algebra.FormallyEtale.comp_bijective R (D.obj j) I hI).1
       change q.comp (a.comp (c.ι.app j).hom) = q.comp (b.comp (c.ι.app j).hom)
-      simpa only [AlgHom.comp_assoc] using
+      simpa only [AlgHom.comp_assoc] using!
         congrArg (fun z : c.pt →ₐ[R] B ⧸ I => z.comp (c.ι.app j).hom) hab
     exact congrArg CommAlgCat.Hom.hom h
   · intro f

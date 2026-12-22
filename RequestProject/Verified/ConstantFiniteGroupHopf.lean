@@ -299,7 +299,7 @@ theorem comulL_mul (f f' : Coord R G) : comulL (R := R) (f * f') = comulL (R := 
       intro hc
       apply hab
       have h2 := congrArg (fun x => x + g) hc
-      simpa using h2
+      simpa using! h2
   have key : (LinearMap.mul R (Coord R G)).compr₂ comulL
       = (LinearMap.mul R (Coord R G ⊗[R] Coord R G)).compl₁₂ comulL comulL := by
     refine bilinear_ext fun a b => ?_
@@ -313,7 +313,7 @@ theorem comulL_mul (f f' : Coord R G) : comulL (R := R) (f * f') = comulL (R := 
     · rw [if_neg hab, map_zero,
         Finset.sum_congr rfl fun g _ => if_neg hab, Finset.sum_const_zero]
   have h := LinearMap.congr_fun (LinearMap.congr_fun key f) f'
-  simpa using h
+  simpa using! h
 
 noncomputable instance instBialgebra : Bialgebra R (Coord R G) :=
   Bialgebra.mk' R (Coord R G) rfl (fun {_ _} => rfl) comulL_one
@@ -337,7 +337,7 @@ theorem antipode_rTensor_delta (a : G) :
       intro hc
       apply ha
       have h2 := congrArg (fun x => x + g) hc
-      have h3 : (0 : G) = a := by simpa using h2
+      have h3 : (0 : G) = a := by simpa using! h2
       exact h3.symm
   rw [Finset.sum_congr rfl fun g _ => hterm g]
   by_cases ha : a = 0
@@ -368,10 +368,10 @@ theorem antipode_lTensor_delta (a : G) :
       intro hc
       apply ha
       have h2 := congrArg (fun x => x - g) hc
-      have h3 : (0 : G) = -a := by simpa using h2
+      have h3 : (0 : G) = -a := by simpa using! h2
       have h4 : a = 0 := by
         have := congrArg (fun x : G => -x) h3
-        simpa using this.symm
+        simpa using! this.symm
       exact h4
   rw [Finset.sum_congr rfl fun g _ => hterm g]
   by_cases ha : a = 0

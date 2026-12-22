@@ -16,7 +16,7 @@ theorem powerSeries_variablePower_ne_top (n : ℕ) (hn : 1 ≤ n) : J^n ≠ ⊤ 
   intro h
   have h1 : (1:S) ∈ J^n := by rw [h]; trivial
   have hh := hJ (Ideal.pow_le_self (by omega : n ≠ 0) h1)
-  have hz : (1:R) = 0 := by simpa only [RingHom.mem_ker, map_one] using hh
+  have hz : (1:R) = 0 := by simpa only [RingHom.mem_ker, map_one] using! hh
   exact one_ne_zero hz
 
 theorem powerSeries_variableQuotient_local [IsLocalRing R] (n : ℕ) (hn : 1 ≤ n) :

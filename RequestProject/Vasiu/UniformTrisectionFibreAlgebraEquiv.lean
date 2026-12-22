@@ -28,7 +28,7 @@ theorem fibreToTrisection_surjective : Function.Surjective L.fibreToTrisection :
     | ih p =>
       induction p using Polynomial.induction_on' with
       | add p q hp hq =>
-        simpa only [map_add] using L.fibreToTrisection.range.add_mem hp hq
+        simpa only [map_add] using! L.fibreToTrisection.range.add_mem hp hq
       | monomial n b =>
         simp only [← Polynomial.C_mul_X_pow_eq_monomial, map_mul, map_pow,
           AdjoinRoot.mk_C, AdjoinRoot.mk_X, ← IsScalarTower.algebraMap_apply]
@@ -40,7 +40,7 @@ theorem fibreToTrisection_surjective : Function.Surjective L.fibreToTrisection :
   | ih p =>
     induction p using Polynomial.induction_on' with
     | add p q hp hq =>
-      simpa only [map_add] using L.fibreToTrisection.range.add_mem hp hq
+      simpa only [map_add] using! L.fibreToTrisection.range.add_mem hp hq
     | monomial n b =>
       simp only [← Polynomial.C_mul_X_pow_eq_monomial, map_mul, map_pow,
         AdjoinRoot.mk_C, AdjoinRoot.mk_X]
@@ -48,16 +48,16 @@ theorem fibreToTrisection_surjective : Function.Surjective L.fibreToTrisection :
 
 theorem fibreAlgebra_finrank [Nontrivial L.S] : Module.finrank L.S L.PFibreAlgebra = 9 := by
   have h := (AdjoinRoot.powerBasis' (fibreXPolynomial_monic L.a1 L.a3 L.markedPx)).finrank
-  simpa only [AdjoinRoot.powerBasis'_dim, fibreXPolynomial_natDegree] using h
+  simpa only [AdjoinRoot.powerBasis'_dim, fibreXPolynomial_natDegree] using! h
 
 theorem trisection_finrank [Nontrivial L.S] : Module.finrank L.S L.T = 9 := by
   have h1 : Module.finrank L.S (Tri1 L.YP) = 3 := by
     have h := (AdjoinRoot.powerBasis' (CubeRootExtension.monic L.YP)).finrank
-    simpa only [AdjoinRoot.powerBasis'_dim, Polynomial.natDegree_X_pow_sub_C] using h
+    simpa only [AdjoinRoot.powerBasis'_dim, Polynomial.natDegree_X_pow_sub_C] using! h
   letI : Nontrivial (Tri1 L.YP) := Module.nontrivial_of_finrank_pos (R := L.S) (by rw [h1]; decide)
   have h2 : Module.finrank (Tri1 L.YP) L.T = 3 := by
     have h := (AdjoinRoot.powerBasis' (CubeRootExtension.monic (radT L.al L.w L.XP L.YP L.uP))).finrank
-    simpa only [AdjoinRoot.powerBasis'_dim, Polynomial.natDegree_X_pow_sub_C] using h
+    simpa only [AdjoinRoot.powerBasis'_dim, Polynomial.natDegree_X_pow_sub_C] using! h
   have h := Module.finrank_mul_finrank L.S (Tri1 L.YP) L.T
   rw [h1, h2] at h
   exact h.symm
@@ -67,7 +67,7 @@ theorem fibreToTrisection_injective : Function.Injective L.fibreToTrisection := 
   rcases subsingleton_or_nontrivial L.S with hS | hS
   · letI := hS
     have h0 : (0 : L.PFibreAlgebra) = 1 := by
-      simpa only [map_zero, map_one] using
+      simpa only [map_zero, map_one] using!
         congrArg (algebraMap L.S L.PFibreAlgebra) (Subsingleton.elim (0 : L.S) 1)
     letI : Subsingleton L.PFibreAlgebra := subsingleton_of_zero_eq_one h0
     intro x y _

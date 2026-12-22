@@ -30,7 +30,7 @@ theorem projective_of_surjective_invariant_torsorMap
   change (∑ k, ((invariantGroupTrace O A Γ (y k * a) :
     invariantSubalgebra O A Γ) : A) * x k) = a
   simp only [invariantGroupTrace_coe]
-  simpa only [mul_comm] using
+  simpa only [mul_comm] using!
     invariant_delta_trace_reconstruction (A := A) (Γ := Γ) n x y hd a
 
 end VasiuICM.FiniteGroupQuotient

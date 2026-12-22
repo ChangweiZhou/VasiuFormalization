@@ -59,7 +59,7 @@ theorem actualTail_operations_of_fixed_maps
     rw [show mlift ≫ pullback.snd p0 β = pullback.snd p2 β from pullback.lift_snd ..]
     apply (cancel_epi ep.hom).mp
     simp only [← Category.assoc,ep.hom_inv_id,Category.id_comp]
-    simpa only [Category.assoc] using (relativeProductBaseChangeIso_hom_fst_snd p0 β).symm
+    simpa only [Category.assoc] using! (relativeProductBaseChangeIso_hom_fst_snd p0 β).symm
   · change ep.hom ≫ (ep.inv ≫ mlift) ≫ pullback.fst p0 β = _
     simp only [← Category.assoc,ep.hom_inv_id,Category.id_comp]
     exact pullback.lift_fst ..

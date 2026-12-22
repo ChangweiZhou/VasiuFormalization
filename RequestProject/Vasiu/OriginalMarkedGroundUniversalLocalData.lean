@@ -36,7 +36,7 @@ theorem exists_originalMarked_groundUniversalLocalData
     rw [hF i]
     apply (Hd i).of_iso' (e i) (Iso.refl _) (Iso.refl _) (Iso.refl _)
     · simp only [Iso.refl_hom,Category.comp_id]
-    · simpa only [Iso.refl_hom,Category.comp_id] using he i
+    · simpa only [Iso.refl_hom,Category.comp_id] using! he i
     · simp only [Iso.refl_hom,Category.id_comp,Category.comp_id]
     · simp only [Iso.refl_hom,Category.id_comp,Category.comp_id]
   · intro i

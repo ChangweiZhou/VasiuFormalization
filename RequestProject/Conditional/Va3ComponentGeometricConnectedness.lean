@@ -98,7 +98,7 @@ theorem SchemeConnectedComponent.irreducibleSpace_carrier {X : Scheme.{0}}
     exact isIrreducible_connectedComponent_of_stalk_isDomain X h _
   have hpre : IsPreirreducible (C.inclusion.base ⁻¹' (Set.range C.inclusion.base)) :=
     hrange.2.preimage C.inclusion.isOpenEmbedding
-  exact { toNonempty := ⟨C.point⟩, isPreirreducible_univ := by simpa using hpre }
+  exact { toNonempty := ⟨C.point⟩, isPreirreducible_univ := by simpa using! hpre }
 
 /-- **Transport of a represented connected component along an isomorphism.**
 

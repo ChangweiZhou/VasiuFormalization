@@ -61,7 +61,7 @@ theorem sound4 (a : S) {w : S} (hw : w ^ 2 + w + 1 = 0) (u : S) {t : S}
 theorem sound5 (a : S) {w : S} (hw : w ^ 2 + w + 1 = 0) (u : S) {t : S}
     (ht : t ^ 3 = u ^ 3 + 3 * a * u * t + (a ^ 3 - 1)) {v : S}
     (hv : v ^ 3 = ev4 a w u t (relV.headD [])) : Sound o5 (ev5 a w u t v) :=
-  extSound (sound4 a hw u ht) (by simpa [relV, ev5, peval] using hv)
+  extSound (sound4 a hw u ht) (by simpa [relV, ev5, peval] using! hv)
 
 /-- An `α`-polynomial as a constant of the tower. -/
 def k5 (p : List Int) : List (List (List (List (List Int)))) := [[[[p, []]]]]

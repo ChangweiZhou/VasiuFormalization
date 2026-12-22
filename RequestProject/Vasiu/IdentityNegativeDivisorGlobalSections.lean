@@ -30,7 +30,7 @@ theorem identity_negative_divisor_globalSection_eq_zero
     rw [← A.globalSections_eq_identity_pullback
       (Scheme.Modules.Hom.app (A.one.ker ^ n).toModulesι ⊤ s), he, map_zero]
   apply (A.one.ker ^ n).toModulesι_app_injective ⊤
-  simpa only [map_zero] using hzero
+  simpa only [map_zero] using! hzero
 
 /-- The original negative-divisor H0 vanishes over every integral base. -/
 theorem identity_negative_divisor_globalSection_eq_zero_of_integral_base

@@ -49,7 +49,7 @@ theorem schemeTriplePair12Iso_readback (a b c : P) :
         ActualTripleSource.stagePair12 R i P s D.stage a b c := by
     rw [Category.assoc, W.schemePatchPairLeftOriginalMap_ground,
       ← Category.assoc, hr]
-    simpa only [Category.assoc, schemePairFullMap] using
+    simpa only [Category.assoc, schemePairFullMap] using!
       congrArg (fun f => (A.baseChange (ActualTripleSource.uTriple R i P s uPair a b c)).hom ≫ f)
         (ActualTripleSource.pair12_full_square R i P s D.stage a b c).symm
   have hgRight : (r ≫ W.schemePatchPairRightOriginalMap D a b) ≫
@@ -60,7 +60,7 @@ theorem schemeTriplePair12Iso_readback (a b c : P) :
         ActualTripleSource.stagePair12 R i P s D.stage a b c := by
     rw [Category.assoc, W.schemePatchPairRightOriginalMap_ground,
       ← Category.assoc, hr]
-    simpa only [Category.assoc, schemePairFullMap] using
+    simpa only [Category.assoc, schemePairFullMap] using!
       congrArg (fun f => (A.baseChange (ActualTripleSource.uTriple R i P s uPair a b c)).hom ≫ f)
         (ActualTripleSource.pair12_full_square R i P s D.stage a b c).symm
   apply LiteralNormalizedOverlap.readback
@@ -76,7 +76,7 @@ theorem schemeTriplePair12Iso_readback (a b c : P) :
     ((A.baseChange (ActualTripleSource.uTriple R i P s uPair a b c)).hom ≫
       ActualTripleSource.fullProjection R i P s D.stage a b c)
     hgLeft hgRight
-  · simpa only [Category.assoc] using
+  · simpa only [Category.assoc] using!
       congrArg (fun f => r ≫ f) (W.schemeCanonicalPairIso_patch_readback D a b)
   · apply literalDoublePullback_fst_eq (M a).model.hom
       (W.schemePatchBaseMap D a) (W.schemePairLeftBase D a b)

@@ -28,9 +28,9 @@ theorem adjoin_coordinates :
   | C a =>
       change algebraMap (degree W 0) (CoordinateRing W) (degreeZeroEquiv W a) ∈ _
       exact Subalgebra.algebraMap_mem _ _
-  | add p q hp hq => simpa only [map_add] using add_mem hp hq
+  | add p q hp hq => simpa only [map_add] using! add_mem hp hq
   | mul_X p i hp =>
-      simpa only [map_mul] using
+      simpa only [map_mul] using!
         mul_mem hp (Algebra.subset_adjoin (Set.mem_range_self i))
 
 theorem iSup_coordinate_basicOpen :
@@ -55,7 +55,7 @@ private theorem x_mem_of_y_z_mem (p : projectiveScheme W)
     map_pow, map_zero, hyq, hzq, zero_pow (by decide : 2 ≠ 0),
     zero_pow (by decide : 3 ≠ 0), mul_zero, add_zero,
     zero_sub, neg_eq_zero] at h
-  simpa only [map_pow, coord] using h
+  simpa only [map_pow, coord] using! h
 
 /-- The actual Y- and Z-open subsets cover the whole constructed cubic. -/
 theorem y_z_basicOpen_cover :

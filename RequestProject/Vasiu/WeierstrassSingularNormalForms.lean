@@ -37,7 +37,7 @@ theorem exists_variableChange_node (W : WeierstrassCurve F)
   obtain ⟨r, hr, he⟩ := short_exists_node (C • W)
     (isUnit_of_invertible (2 : F)).ne_zero
     (isUnit_of_invertible (3 : F)).ne_zero hΔC hcC
-  exact ⟨VariableChange.mk 1 r 0 0 * C, r, hr, by simpa only [mul_smul] using he⟩
+  exact ⟨VariableChange.mk 1 r 0 0 * C, r, hr, by simpa only [mul_smul] using! he⟩
 
 lemma cusp_origin_singular : ¬ (cusp (F := F)).toAffine.Nonsingular 0 0 := by
   simp [Affine.nonsingular_zero, cusp]

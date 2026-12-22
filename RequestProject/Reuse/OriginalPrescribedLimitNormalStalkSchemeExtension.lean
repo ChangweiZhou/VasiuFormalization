@@ -87,8 +87,8 @@ theorem originalPrescribedLimit_existsUnique_scheme_extension_of_normal_stalks :
     have hh := flatGenericExtension_respects_ground fY hdom
       (originalPrescribedDrinfeldLimitBase O ≫
         Spec.map (CommRingCat.ofHom (algebraMap O (CoordinateRing O)))) u
-      (by simpa only [Category.assoc] using hu) w hw
-    simpa only [Category.assoc] using hh
+      (by simpa only [Category.assoc] using! hu) w hw
+    simpa only [Category.assoc] using! hh
   exact ⟨w, ⟨hw,hground⟩, fun w' hw' => hunique w' hw'.1⟩
 
 end VasiuICM

@@ -22,7 +22,7 @@ theorem positiveKernelSection_double :
     (positiveKernelAffineMap a b) (negativeKernelAffineMap a b)
   · simp only [positiveKernelAffineMap_X, positiveKernelAffineMap_Y]
     change IsUnit (2 * (0 : K) + a * 0 + b)
-    simpa only [mul_zero, zero_add] using (source_elliptic_units a b).1
+    simpa only [mul_zero, zero_add] using! (source_elliptic_units a b).1
   · simp only [positiveKernelAffineMap_X, positiveKernelAffineMap_Y, negativeKernelAffineMap_X]
     dsimp only [sourceCurve]
     ring

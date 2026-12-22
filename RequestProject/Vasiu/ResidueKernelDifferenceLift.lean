@@ -32,7 +32,7 @@ variable {K : Type u} [Field K]
   obtain ⟨a,rfl⟩ := hx
   obtain ⟨b,rfl⟩ := hy
   refine ⟨a,-b,?_⟩
-  simpa only [map_neg,sub_neg_eq_add] using hxy
+  simpa only [map_neg,sub_neg_eq_add] using! hxy
 
 end VasiuICM
 #print axioms VasiuICM.exists_difference_of_residue_zero

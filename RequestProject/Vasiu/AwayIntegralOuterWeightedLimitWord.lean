@@ -82,7 +82,7 @@ include hp5 hb hb' hbp hbp' hW in
       ((awayIntegralLevelMatrixHom p hp a'⁻¹).val.val * weightedDiagonalTwo e' *
         (awayIntegralLevelMatrixHom p hp g'⁻¹).val.val * weightedDiagonalTwo d' *
         (awayIntegralLevelMatrixHom p hp c'⁻¹).val.val) := by
-    simpa only [smul_smul, Nat.cast_mul] using
+    simpa only [smul_smul, Nat.cast_mul] using!
       congrArg (fun M : Matrix (Fin 2) (Fin 2) (RationalAwayFromPAdeleRing p hp) =>
         (2:RationalAwayFromPAdeleRing p hp) • M) hW
   exact awayIntegralOuterScalarBalanced_limitWord_eq p hp hp5 e d (2*b) e' d' (2*b')

@@ -356,7 +356,7 @@ lemma dmap21_leftAxis_ker_le_nilradical :
   refine ⟨2, ?_⟩
   have hfst : x.fst = 0 := by
     have := congrArg TrivSqZeroExt.fst hx
-    simpa [dmap21, lComb] using this
+    simpa [dmap21, lComb] using! this
   ext <;> simp [pow_two, hfst]
 
 /-- The first-axis inclusion

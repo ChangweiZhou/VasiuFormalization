@@ -54,7 +54,7 @@ theorem torsionPreimage_upperIndex_second_killed
   have hi := G.basis_indices_eq_of_section_intersection A B hb _ _ s t hk.symm
   have hs := congrArg Prod.snd hi
   change N • v.2 = 0 at hs
-  simpa only [nsmul_eq_mul] using hs
+  simpa only [nsmul_eq_mul] using! hs
 
 end VasiuICM.CommGroupSchemeOver
 #print axioms VasiuICM.CommGroupSchemeOver.torsionPreimage_upperIndex_second_killed

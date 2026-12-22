@@ -304,7 +304,7 @@ private lemma aux_basicOpen_of_aux_restrict (M : (Spec R).Modules) (g : R)
     use n, iso.hom t
     have H := congrArg (fun x : Γ(M', basicOpen (a f)) ↦ (e f hf).hom x) ht
     have HS : (e f hf).hom ((a f) ^ n • (e f hf).inv s) = f ^ n • s := by
-      simpa only [map_pow, Iso.inv_hom_id_apply] using
+      simpa only [map_pow, Iso.inv_hom_id_apply] using!
         he_smul f hf (f ^ n) ((e f hf).inv s)
     have hr := congrArg (fun k : Γ(M', ⊤) ⟶ Γ(M, basicOpen f) ↦ k t) (hres f hf)
     exact hr.symm.trans (H.trans HS)
@@ -314,12 +314,12 @@ private lemma aux_basicOpen_of_aux_restrict (M : (Spec R).Modules) (g : R)
       change (e f hf).hom (M'.presheaf.map (ρ f) (iso.inv t)) =
         M.presheaf.map (homOfLE hf).op (iso.hom (iso.inv t)) at hr
       rw [Iso.inv_hom_id_apply, ht] at hr
-      simpa only [map_zero] using hr
+      simpa only [map_zero] using! hr
     obtain ⟨n, hn⟩ := h.uniqueness (a f) le_top (iso.inv t) hzero
     use n
     have H := congrArg (fun x : Γ(M', ⊤) ↦ iso.hom x) hn
     have HS : iso.hom ((a f) ^ n • iso.inv t) = f ^ n • t := by
-      simpa only [map_pow, Iso.inv_hom_id_apply] using hiso_smul (f ^ n) (iso.inv t)
+      simpa only [map_pow, Iso.inv_hom_id_apply] using! hiso_smul (f ^ n) (iso.inv t)
     exact HS.symm.trans (H.trans (map_zero iso.hom.hom))
 
 end QuasicoherentTilde

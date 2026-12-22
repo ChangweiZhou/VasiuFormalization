@@ -14,7 +14,7 @@ def invariantHalf : CoordinateRing := algebraMap ℚ CoordinateRing ((2 : ℚ)�
 theorem two_mul_invariantHalf : (2 : CoordinateRing) * invariantHalf = 1 := by
   have h := congrArg (algebraMap ℚ CoordinateRing)
     (by norm_num : (2 : ℚ) * (2 : ℚ)⁻¹ = 1)
-  simpa only [map_mul,map_ofNat,map_one,invariantHalf] using h
+  simpa only [map_mul,map_ofNat,map_one,invariantHalf] using! h
 
 theorem sigma_invariantHalf : sigmaRingHom invariantHalf = invariantHalf := sigmaAlg.commutes _
 

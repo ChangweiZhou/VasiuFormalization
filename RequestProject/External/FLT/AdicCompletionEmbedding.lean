@@ -42,7 +42,7 @@ theorem count_factors_map (I : Ideal A) :
     simp [Associates.count, Associates.factors_zero, w.associates_irreducible,
       v.associates_irreducible, Associates.bcount]
   | h₂ I hI =>
-    obtain rfl : I = ⊤ := by simpa using hI
+    obtain rfl : I = ⊤ := by simpa using! hI
     simp only [Ideal.map_top]
     simp only [← Ideal.one_eq_top, Associates.mk_one, Associates.factors_one]
     rw [Associates.count_zero w.associates_irreducible,

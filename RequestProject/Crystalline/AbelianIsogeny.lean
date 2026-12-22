@@ -197,7 +197,7 @@ theorem IsogenyTheorem.mul {m k : ℕ} (hm : A.IsogenyTheorem m)
 input is only ever needed for the prime `p` itself. -/
 theorem IsogenyTheorem.pow {p : ℕ} (h : A.IsogenyTheorem p) :
     ∀ k : ℕ, A.IsogenyTheorem (p ^ k)
-  | 0 => by simpa using isogenyTheorem_one A
+  | 0 => by simpa using! isogenyTheorem_one A
   | (k + 1) => by
     have := (IsogenyTheorem.pow h k).mul h
     rwa [← pow_succ] at this

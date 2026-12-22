@@ -129,7 +129,7 @@ theorem not_geometricallyConnected_of_component (hp3 : p ≠ 3)
     (P := geometrically (fun W : Scheme.{0} => ConnectedSpace W))
     (inv Z.inclusion) (Z.inclusion ≫ Spec.map (CommRingCat.ofHom (algebraMap ℚ CoordinateRing)))
     hgeo
-  simpa using this
+  simpa using! this
 
 /-- **The canonical component selected at the standard Hodge/CM base point is
 not geometrically connected over `ℚ`.**

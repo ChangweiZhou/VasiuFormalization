@@ -110,7 +110,7 @@ lemma glueSection_naturality {A B : X.Opens} (hAB : A ≤ B)
     (glueSection_restrict U hcover f hcompat B s t i)
   rw [(f i).naturality] at hn
   simp only [res_comp] at hn
-  simpa only [glueSection_restrict,res_comp] using hn
+  simpa only [glueSection_restrict,res_comp] using! hn
 
 /-- On any subordinate open, the glued product is the actual local product. -/
 lemma glueSection_of_le (i : ι) (W : X.Opens) (hW : W ≤ U i)

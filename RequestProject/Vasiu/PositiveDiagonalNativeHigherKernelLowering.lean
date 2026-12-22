@@ -31,7 +31,7 @@ theorem periodNativeHigherKernelFirst_lower (J : HodgeDomain) (d N : ℕ)
     affinePointToSection_nsmul,affinePointToSection_nsmul,periodNativeFirstSection_readback]
   rw [← mul_nsmul, Nat.mul_comm N 3]
   change affinePointToSection (model J) ((3*N) • uniformizationAddHom J (1/((d*(3*N):ℕ):ℂ))) = _
-  simpa only [affinePointToSection_nsmul] using
+  simpa only [affinePointToSection_nsmul] using!
     periodNativeSection_lower J d (3*N) hd (Nat.mul_pos (by decide) hN) 1
 
 theorem periodNativeHigherKernelSecond_lower (J : HodgeDomain) (d N : ℕ)
@@ -43,7 +43,7 @@ theorem periodNativeHigherKernelSecond_lower (J : HodgeDomain) (d N : ℕ)
     affinePointToSection_nsmul,affinePointToSection_nsmul,periodNativeSecondSection_readback]
   rw [← mul_nsmul, Nat.mul_comm N 3]
   change affinePointToSection (model J) ((3*N) • uniformizationAddHom J (period J/((d*(3*N):ℕ):ℂ))) = _
-  simpa only [affinePointToSection_nsmul] using
+  simpa only [affinePointToSection_nsmul] using!
     periodNativeSection_lower J d (3*N) hd (Nat.mul_pos (by decide) hN) (period J)
 end VasiuICM.StandardModularPeriodUniformization
 #print axioms VasiuICM.StandardModularPeriodUniformization.periodNativeHigherKernelFirst_lower

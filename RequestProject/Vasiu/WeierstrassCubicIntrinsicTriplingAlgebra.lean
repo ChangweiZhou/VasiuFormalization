@@ -58,7 +58,7 @@ theorem doubleX_sub :
     doubleXNumerator a1 a3 x y * di ^ 2 - x = -psi3 a1 a3 x * di ^ 2 := by
   have g1 : doubleXNumerator a1 a3 x y - x * denominator a1 a3 x y *
     denominator a1 a3 x y + psi3 a1 a3 x = 0 := by
-    simpa only [doubleXNumerator, tangentNumerator, denominator] using G1 he
+    simpa only [doubleXNumerator, tangentNumerator, denominator] using! G1 he
   have hd2 := inverse_pow a1 a3 x y di hd 2
   linear_combination di ^ 2 * g1 + x * hd2
 
@@ -70,7 +70,7 @@ theorem doubleY_formula :
           a1 * (doubleXNumerator a1 a3 x y * di ^ 2) - a3 := by
   have g1 : doubleXNumerator a1 a3 x y - x * denominator a1 a3 x y *
     denominator a1 a3 x y + psi3 a1 a3 x = 0 := by
-    simpa only [doubleXNumerator, tangentNumerator, denominator] using G1 he
+    simpa only [doubleXNumerator, tangentNumerator, denominator] using! G1 he
   have hd2 := inverse_pow a1 a3 x y di hd 2
   have hd3 := inverse_pow a1 a3 x y di hd 3
   unfold doubleYNumerator

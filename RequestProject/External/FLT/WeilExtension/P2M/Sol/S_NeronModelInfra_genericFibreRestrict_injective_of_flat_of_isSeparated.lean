@@ -33,7 +33,7 @@ theorem ext_of_isSchemeTheoreticallyDominant_of_isSeparated {W T X S : Scheme.{u
   let a' : T' ⟶ X' := Over.homMk a ha
   let b' : T' ⟶ X' := Over.homMk b hb
   let p' : Over.mk (p ≫ t) ⟶ T' := Over.homMk p rfl
-  have hp' : p' ≫ a' = p' ≫ b' := Over.OverMorphism.ext (by simpa [a', b', p'] using h)
+  have hp' : p' ≫ a' = p' ≫ b' := Over.OverMorphism.ext (by simpa [a', b', p'] using! h)
   let l : Over.mk (p ≫ t) ⟶ equalizer a' b' := equalizer.lift p' hp'
   have hl : l ≫ equalizer.ι a' b' = p' := equalizer.lift_ι _ _
   haveI : IsSeparated X'.hom := ‹IsSeparated f›
@@ -47,7 +47,7 @@ theorem ext_of_isSchemeTheoreticallyDominant_of_isSeparated {W T X S : Scheme.{u
   have hiso : IsIso (equalizer.ι a' b').left := IsClosedImmersion.isIso_iff_ker_eq_bot.mpr hker
   have hcond : (equalizer.ι a' b').left ≫ a = (equalizer.ι a' b').left ≫ b := by
     have := equalizer.condition a' b'
-    simpa [a', b'] using congrArg CommaMorphism.left this
+    simpa [a', b'] using! congrArg CommaMorphism.left this
   haveI : Epi (equalizer.ι a' b').left := @IsIso.epi_of_iso _ _ _ _ _ hiso
   exact (cancel_epi (equalizer.ι a' b').left).mp hcond
 

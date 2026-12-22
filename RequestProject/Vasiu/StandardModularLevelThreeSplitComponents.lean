@@ -77,7 +77,7 @@ theorem universalRootBase_relation :
     universalRootBase K ^ 2 + universalRootBase K + 1 = 0 := by
   have h := congrArg
     (Algebra.TensorProduct.includeRight : CoordinateRing →ₐ[ℚ] Base K) zeta_cyclotomic
-  simpa only [map_pow, map_add, map_one, map_zero] using h
+  simpa only [map_pow, map_add, map_one, map_zero] using! h
 
 omit [CharZero K] in
 /-- **The two linear factors of the cyclotomic polynomial multiply to zero in the

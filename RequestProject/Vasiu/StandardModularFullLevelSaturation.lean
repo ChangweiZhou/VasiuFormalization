@@ -46,7 +46,7 @@ theorem padic_matrix_nonunit_det_residue_kernel
       apply hy
       funext i
       exact (ZMod.natCast_zmod_val (y i)).symm.trans (h i))
-    exact ⟨i, by simpa [n] using hi⟩
+    exact ⟨i, by simpa [n] using! hi⟩
   · intro i
     rw [Ideal.mem_span_singleton]
     apply PadicInt.zmodRepr_eq_zero_iff_dvd.mp
@@ -66,9 +66,9 @@ theorem padic_matrix_nonunit_det_residue_kernel
         funext j
         exact hn j
       rw [hfun]
-      simpa only [Abar] using hmap
+      simpa only [Abar] using! hmap
     rw [← PadicInt.val_toZMod_eq_zmodRepr]
-    simpa using congrArg ZMod.val hmapring
+    simpa using! congrArg ZMod.val hmapring
 
 lemma matrix_mulVec_div_by_of_mulVec_eq_mul
     {K : Type} [Field K]
@@ -87,7 +87,7 @@ lemma matrix_mulVec_div_by_of_mulVec_eq_mul
       ring
     _ = (p * c) * p⁻¹ := by
       have hi : (∑ j : Fin 2, A i j * n j) = p * c := by
-        simpa only [Matrix.mulVec, dotProduct] using h
+        simpa only [Matrix.mulVec, dotProduct] using! h
       rw [hi]
     _ = c := by
       calc
@@ -117,7 +117,7 @@ theorem rationalPrimeInverse_mem_adicCompletionIntegers_of_ne
   rw [Rat.padicValuation_le_one_iff]
   intro hd
   have hd' : r.1 ∣ P.1 := by
-    simpa [Rat.inv_natCast_den, P.2.ne_zero] using hd
+    simpa [Rat.inv_natCast_den, P.2.ne_zero] using! hd
   have hEq : r.1 = P.1 :=
     (Nat.prime_dvd_prime_iff_eq r.2 P.2).mp hd'
   exact hv (Subtype.ext hEq)
@@ -147,7 +147,7 @@ theorem integralMatrix_mulVec_div_prime_mem_at_ne
           Function.comp_apply, Algebra.algebraMap_self_apply] using
           (HeightOneSpectrum.coe_mem_adicCompletionIntegers
             (K := ℚ) v (n 0))
-      · simpa only [map_inv₀] using
+      · simpa only [map_inv₀] using!
           rationalPrimeInverse_mem_adicCompletionIntegers_of_ne P v hv
   · apply (v.adicCompletionIntegers ℚ).mul_mem _ _
     · exact (VasiuICM.RationalFiniteAdeleIntegralSet.mem_iff (M i 1)).mp
@@ -160,7 +160,7 @@ theorem integralMatrix_mulVec_div_prime_mem_at_ne
           Function.comp_apply, Algebra.algebraMap_self_apply] using
           (HeightOneSpectrum.coe_mem_adicCompletionIntegers
             (K := ℚ) v (n 1))
-      · simpa only [map_inv₀] using
+      · simpa only [map_inv₀] using!
           rationalPrimeInverse_mem_adicCompletionIntegers_of_ne P v hv
 
 section Prime
@@ -208,7 +208,7 @@ private theorem integralMatrix_mulVec_div_prime_mem_at_of_residueKernel
     calc
       _ = algebraMap ℤ_[P.1] ℚ_[P.1]
           (Matrix.mulVec A (fun j => (n j : ℤ_[P.1])) i) := by
-        simpa only [Function.comp_apply, map_natCast] using hmap.symm
+        simpa only [Function.comp_apply, map_natCast] using! hmap.symm
       _ = _ := hcQ
   have hdiv := matrix_mulVec_div_by_of_mulVec_eq_mul
     (A.map (algebraMap ℤ_[P.1] ℚ_[P.1]))
@@ -356,7 +356,7 @@ theorem rationalAdelicLatticeLeftFactor_mulVec_div_prime_mem
     intro heq
     apply hv
     apply (Rat.HeightOneSpectrum.primesEquiv (R := ℤ)).injective
-    simpa [vP] using heq
+    simpa [vP] using! heq
 
 private theorem rationalVectorToFiniteAdeles_mulVec
     (Q : Matrix (Fin 2) (Fin 2) ℚ) (x : RationalVector) :
@@ -418,7 +418,7 @@ private theorem dividedNaturalVector_not_mem
     rw [hmulZ, Int.cast_mul]
     simp
   have hzero : (n i : ZMod P.1) = 0 := by
-    simpa only [Int.cast_natCast] using hzero'
+    simpa only [Int.cast_natCast] using! hzero'
   exact hi hzero
 
 private theorem rationalAdelicLattice_dividedBasisVector_mem
@@ -811,7 +811,7 @@ theorem exists_rationalGL2_mul_standardLevel
     change k ∈ generalLinearTwoFiniteAdeleIntegralLevel
     change generalLinearTwoMatrixIntegral
       (GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) ℚ k)
-    simpa [k] using hkm
+    simpa [k] using! hkm
   refine ⟨q, ⟨k, hk⟩, ?_⟩
   apply (GeneralLinearCoordinate.affineGroupPointsMulEquiv
     (Fin 2) ℚ).injective
@@ -822,6 +822,6 @@ theorem exists_rationalGL2_mul_standardLevel
         (GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) ℚ k) =
       GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) ℚ g
   rw [rationalToFiniteAdeles_matrix]
-  simpa [q, k, gm] using hfactor
+  simpa [q, k, gm] using! hfactor
 
 end VasiuICM.StandardModularFullLevelReduction

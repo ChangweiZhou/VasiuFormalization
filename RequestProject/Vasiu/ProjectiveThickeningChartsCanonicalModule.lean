@@ -41,7 +41,7 @@ theorem exists_originalAffine_coefficientAdicModule_canonical_sections
   subst O
   refine ⟨E,?_⟩
   intro s
-  simpa only [Scheme.Hom.appLE_eq_app] using hE s
+  simpa only [Scheme.Hom.appLE_eq_app] using! hE s
 
 end VasiuICM
 #print axioms VasiuICM.coefficientAdicQuotientCongr

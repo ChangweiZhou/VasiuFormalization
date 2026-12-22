@@ -48,7 +48,7 @@ theorem wittFrobeniusReducedMap_cokernel (h : W) :
     refine ⟨c, ?_⟩
     change wittFrobeniusTensorComparison d p k M (ringHomTensorMap W K ρ M Tw φ c) = _
     rw [hc, map_smul, wittPowerSeriesReduction_E]
-  simpa only [neg_smul, neg_neg] using
+  simpa only [neg_smul, neg_neg] using!
     (LinearMap.range (wittFrobeniusReducedMap d p k M φ)).neg_mem hneg
 end VasiuICM
 #print axioms VasiuICM.wittFrobeniusReducedMap_cokernel

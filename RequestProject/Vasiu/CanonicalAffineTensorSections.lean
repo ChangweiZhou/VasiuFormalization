@@ -44,7 +44,7 @@ theorem exists_canonical_affine_tensor_sections
       ⟨⊤,isAffineOpen_top S⟩ ⟨⊤,isAffineOpen_top T⟩
       (by simp) (by simp) M η hη
   have hOeq' : O = f ⁻¹ᵁ U.1 := by
-    simpa only [Scheme.Hom.preimage_top, inf_top_eq] using hOeq
+    simpa only [Scheme.Hom.preimage_top, inf_top_eq] using! hOeq
   subst O
   refine ⟨E,?_⟩
   intro d s

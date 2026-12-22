@@ -48,7 +48,7 @@ theorem awayLift_ker_principal (ε : R →+* K) (t u : R)
       exact (IsLocalization.Away.algebraMap_isUnit t).pow n
     obtain ⟨d, hd⟩ := hd
     rw [← hd] at hzi
-    simpa only [mul_assoc, Units.mul_inv, mul_one] using I.mul_mem_right (↑d⁻¹) hzi
+    simpa only [mul_assoc, Units.mul_inv, mul_one] using! I.mul_mem_right (↑d⁻¹) hzi
   · apply Ideal.span_le.mpr
     intro a ha
     rcases Set.mem_singleton_iff.mp ha with rfl
@@ -150,7 +150,7 @@ theorem traceOriginKernel_coordinateIdeal :
       f (traceOriginInverse u D B))} : Set (TraceOriginKernelLocalized u D A B q))).mul_mem_right
       (↑v⁻¹) (Ideal.subset_span (Set.mem_insert _ _))
     rw [← hv] at h ⊢
-    simpa only [mul_assoc, Units.mul_inv, mul_one] using h
+    simpa only [mul_assoc, Units.mul_inv, mul_one] using! h
 end TraceCoefficient
 end VasiuICM.WeierstrassCubic
 #print axioms VasiuICM.WeierstrassCubic.awayLift_ker_principal

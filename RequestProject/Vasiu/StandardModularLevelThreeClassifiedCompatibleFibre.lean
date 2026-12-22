@@ -72,11 +72,11 @@ theorem originalMarkedClassifier_unique
   have hq : markedPresentationClass (originalMarkedPullback R phi) = markedPresentationClass M :=
     Quotient.sound he
   have h := congrArg (markedPresentationClassifyingEquiv R) hq
-  simpa only [originalMarkedPullback_classifier, originalMarkedClassifier] using h
+  simpa only [originalMarkedPullback_classifier, originalMarkedClassifier] using! h
 
 include M in
 theorem originalClassifiedLevel_isUnit (i : UnitDrinfeldLevel R) : IsUnit (i.val : T) := by
-  simpa only [map_natCast] using i.isUnit.map (originalMarkedClassifier R M).toRingHom
+  simpa only [map_natCast] using! i.isUnit.map (originalMarkedClassifier R M).toRingHom
 
 local instance : (universalCurve R).IsElliptic := universalCurve_isElliptic R
 

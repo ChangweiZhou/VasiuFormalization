@@ -29,7 +29,7 @@ theorem nilpotentKernelQuotient_kernel_square_zero (h : (RingHom.ker g)^(n+1) = 
   apply le_antisymm _ bot_le
   rw [← h]
   apply Ideal.pow_le_pow_right
-  simpa only [Nat.mul_two] using Nat.add_le_add_left hn n
+  simpa only [Nat.mul_two] using! Nat.add_le_add_left hn n
 
 theorem nilpotentKernelFactor_kernel :
     RingHom.ker (nilpotentKernelFactor B C g n hn) =

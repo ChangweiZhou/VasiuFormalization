@@ -79,7 +79,7 @@ def awayBelowThreeLevelProjection_finiteTransitionPresentation
   have h := (awayBelowThreeFiniteTransitionPresentation p hp hp5).above U
     (awayBelowThreeLevelProjection_flat_surjective p hp hp5 U).2
     (awayBelowThreeLevelProjection_flat_surjective p hp hp5 U).1
-  simpa only [Iso.refl_hom,Category.id_comp] using h
+  simpa only [Iso.refl_hom,Category.id_comp] using! h
 end VasiuICM
 #print axioms VasiuICM.awayBelowThreeLevelProjection_flat_surjective
 #print axioms VasiuICM.awayBelowThreeLevelProjection_finiteTransitionPresentation

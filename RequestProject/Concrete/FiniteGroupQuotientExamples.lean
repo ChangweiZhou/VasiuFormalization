@@ -46,7 +46,7 @@ include htriv
 /-- For an actual trivial action the actual invariant algebra is actually all of `A`. -/
 theorem invariantSubalgebra_eq_top_of_trivial : invariantSubalgebra O A Γ = ⊤ := by
   ext a
-  simpa [mem_invariantSubalgebra] using fun γ => htriv γ a
+  simpa [mem_invariantSubalgebra] using! fun γ => htriv γ a
 
 /-- For an actual trivial action the actual induced action on `Spec A` is actually trivial. -/
 theorem specAction_eq_one_of_trivial (γ : Γ) : specAction O A Γ γ = 1 := by
@@ -287,7 +287,7 @@ theorem not_isFiniteGroupTorsor_negEps :
       simp
     have hfst : fst (γ • (DualNumber.eps : DualNumber ℚ)) = 0 := by
       have h2 := congrArg fst hsq
-      simpa [TrivSqZeroExt.fst_mul] using h2
+      simpa [TrivSqZeroExt.fst_mul] using! h2
     have hfst' : ((γ : DualNumber ℚ ≃ₐ[ℚ] DualNumber ℚ) DualNumber.eps).fst = 0 := hfst
     refine TrivSqZeroExt.ext ?_ ?_
     · simp [TrivSqZeroExt.fst_mul]

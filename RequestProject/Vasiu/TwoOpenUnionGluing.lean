@@ -71,12 +71,12 @@ def cover : (unionOpen i j).toScheme.OpenCover where
       · obtain ⟨u, hu⟩ := hi
         refine ⟨false, u, ?_⟩
         apply Subtype.ext
-        simpa only [Scheme.Hom.comp_apply, Scheme.Opens.ι_apply] using
+        simpa only [Scheme.Hom.comp_apply, Scheme.Opens.ι_apply] using!
           (congrArg (fun f : U ⟶ X => f u) (inl_ι i j)).trans hu
       · obtain ⟨v, hv⟩ := hj
         refine ⟨true, v, ?_⟩
         apply Subtype.ext
-        simpa only [Scheme.Hom.comp_apply, Scheme.Opens.ι_apply] using
+        simpa only [Scheme.Hom.comp_apply, Scheme.Opens.ι_apply] using!
           (congrArg (fun f : V ⟶ X => f v) (inr_ι i j)).trans hv
     · intro b
       cases b <;> dsimp only [chartInclusion] <;> infer_instance
@@ -96,7 +96,7 @@ any further restriction into both members of the pair. -/
 theorem agreement {T : Scheme.{u}} (l : T ⟶ U) (r : T ⟶ V)
     (w : l ≫ i = r ≫ j) : l ≫ a = r ≫ b := by
   have hw := congrArg (fun f : P ⟶ Y => h.lift l r w ≫ f) hab
-  simpa only [← Category.assoc, IsPullback.lift_fst, IsPullback.lift_snd] using hw
+  simpa only [← Category.assoc, IsPullback.lift_fst, IsPullback.lift_snd] using! hw
 
 private theorem chartMap_compatible :
     ∀ c d, pullback.fst ((cover i j).f c) ((cover i j).f d) ≫ chartMap a b c =
@@ -109,14 +109,14 @@ private theorem chartMap_compatible :
   · change pullback.fst (inl i j) (inr i j) ≫ a =
       pullback.snd (inl i j) (inr i j) ≫ b
     apply agreement i j h a b hab
-    simpa only [Category.assoc, inl_ι, inr_ι] using
+    simpa only [Category.assoc, inl_ι, inr_ι] using!
       congrArg (fun f => f ≫ (unionOpen i j).ι)
         (pullback.condition (f := inl i j) (g := inr i j))
   · change pullback.fst (inr i j) (inl i j) ≫ b =
       pullback.snd (inr i j) (inl i j) ≫ a
     symm
     apply agreement i j h a b hab
-    simpa only [Category.assoc, inl_ι, inr_ι] using
+    simpa only [Category.assoc, inl_ι, inr_ι] using!
       congrArg (fun f => f ≫ (unionOpen i j).ι)
         (pullback.condition (f := inr i j) (g := inl i j)).symm
   · change pullback.fst (inr i j) (inr i j) ≫ b =
@@ -156,10 +156,10 @@ theorem glue_over {B : Scheme.{u}} (s : Y ⟶ B) (t : X ⟶ B)
   cases c
   · change inl i j ≫ (glue i j h a b hab ≫ s) =
       inl i j ≫ ((unionOpen i j).ι ≫ t)
-    simpa only [← Category.assoc, inl_glue, inl_ι] using ha
+    simpa only [← Category.assoc, inl_glue, inl_ι] using! ha
   · change inr i j ≫ (glue i j h a b hab ≫ s) =
       inr i j ≫ ((unionOpen i j).ι ≫ t)
-    simpa only [← Category.assoc, inr_glue, inr_ι] using hb
+    simpa only [← Category.assoc, inr_glue, inr_ι] using! hb
 
 end VasiuICM.TwoOpenUnion
 

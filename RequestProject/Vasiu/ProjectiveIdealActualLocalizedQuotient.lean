@@ -45,7 +45,7 @@ theorem projectiveIdeal_exists_actual_localized_quotient_chart_comparisons
   refine ⟨Es.symm.trans Eq,?_⟩
   intro z
   rw [← hEs z]
-  simpa only [RingEquiv.trans_apply,RingEquiv.symm_apply_apply] using hEq z
+  simpa only [RingEquiv.trans_apply,RingEquiv.symm_apply_apply] using! hEq z
 
 end VasiuICM
 #print axioms VasiuICM.projectiveIdeal_exists_actual_localized_quotient_chart_comparisons

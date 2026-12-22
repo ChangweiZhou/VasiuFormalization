@@ -37,7 +37,7 @@ theorem exists_affine_dimensionLEOne_of_smoothCurve
     · intro _; trivial
     · intro _
       have hfx : f x ∈ U := e hx
-      simpa only [Subsingleton.elim y (f x)] using hfx
+      simpa only [Subsingleton.elim y (f x)] using! hfx
   subst U
   letI : Field Γ(Spec (.of K), ⊤) :=
     (isField_of_isIntegral_of_subsingleton (Spec (.of K))).toField

@@ -78,7 +78,7 @@ theorem torusLie_equal_mod_succ
   · exact nilpotent_conjugation_linearization_unit S.A S.x
       S.A_square_zero S.mixed_quadratic_zero
   · have h := D.projectorKernel_commutator_mem_nextLayer S.projectorSource
-    simpa [S.source_A, S.source_x] using h
+    simpa [S.source_A, S.source_x] using! h
   · exact S.smooth.exists_correction
 
 /-- **Exact finite nilpotent-induction package in corrected AE.3.**  `Agreement

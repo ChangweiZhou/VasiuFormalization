@@ -14,7 +14,7 @@ theorem threeDivision_factorization_integral_descent (W : WeierstrassCurve R)
     (h : (W.baseChange K).Ψ₃ = C 3 * ∏ i, (X - C (algebraMap R K (xs i)))) :
     W.Ψ₃ = C 3 * ∏ i, (X - C (xs i)) := by
   apply Polynomial.map_injective (algebraMap R K) (IsFractionRing.injective R K)
-  simpa [WeierstrassCurve.baseChange, WeierstrassCurve.map_Ψ₃, Polynomial.map_prod, map_ofNat] using h
+  simpa [WeierstrassCurve.baseChange, WeierstrassCurve.map_Ψ₃, Polynomial.map_prod, map_ofNat] using! h
 
 end VasiuICM
 #print axioms VasiuICM.threeDivision_factorization_integral_descent

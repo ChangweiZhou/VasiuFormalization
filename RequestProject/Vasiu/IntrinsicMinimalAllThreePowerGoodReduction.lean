@@ -32,7 +32,7 @@ theorem intrinsicMinimalAllThreePower_isGoodReduction
   have hg := intrinsicIntegralAllThreePower_isGoodReduction Wi h2 h3 hall
   constructor
   have hv := hg.goodReduction
-  simpa only [he] using hv
+  simpa only [he] using! hv
 
 end VasiuICM.WeierstrassCubic
 #print axioms VasiuICM.WeierstrassCubic.intrinsicMinimalAllThreePower_isGoodReduction

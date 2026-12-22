@@ -22,7 +22,7 @@ private theorem faithfullyFlat_localization_baseChange
     [IsLocalization.Away (algebraMap T L t) K] [Module.FaithfullyFlat T L] :
     Module.FaithfullyFlat E K := by
   letI : IsLocalization (Algebra.algebraMapSubmonoid L (Submonoid.powers t)) K := by
-    simpa only [Algebra.algebraMapSubmonoid_powers] using
+    simpa only [Algebra.algebraMapSubmonoid_powers] using!
       (inferInstance : IsLocalization (Submonoid.powers (algebraMap T L t)) K)
   letI : Algebra.IsPushout T L E K :=
     Algebra.isPushout_of_isLocalization (Submonoid.powers t) E L K

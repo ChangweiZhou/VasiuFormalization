@@ -56,7 +56,7 @@ theorem exists_refined_tensorChart_openEmbedding
     rw [pullbackSpecIso_inv_fst'_assoc]
   · change (E.hom ≫ m).opensRange = _
     rw [Scheme.Hom.opensRange_comp_of_isIso]
-    simpa only [m, U.2.opensRange_fromSpec, W.2.opensRange_fromSpec] using
+    simpa only [m, U.2.opensRange_fromSpec, W.2.opensRange_fromSpec] using!
       pullbackOpenChart_opensRange f h p g U.2.fromSpec W.2.fromSpec V.2.fromSpec ef eh
 end VasiuICM.IdentityChart
 #print axioms VasiuICM.IdentityChart.exists_refined_tensorChart_openEmbedding

@@ -22,7 +22,7 @@ def identityComplementCoordinateLinear (n : ℕ) :
     { toFun := A.identityDivisorOffIdentityCoordinate n A.identityComplement (fun _ h => h)
       map_add' := A.identityDivisorOffIdentityCoordinate_add n A.identityComplement (fun _ h => h)
       map_smul' := fun a s => by
-        simpa only [Algebra.smul_def,RingHom.algebraMap_toAlgebra] using
+        simpa only [Algebra.smul_def,RingHom.algebraMap_toAlgebra] using!
           A.identityDivisorOffIdentityCoordinate_smul n A.identityComplement (fun _ h => h) a s }
 
 /-- A finite relation of actual pole sections cannot have a nonzero

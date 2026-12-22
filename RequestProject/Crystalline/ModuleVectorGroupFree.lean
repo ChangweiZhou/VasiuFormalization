@@ -140,7 +140,7 @@ abbrev tautPt : ↥(ptsSubgroup R M (vgOver R M)) := toPts (𝟙 (vgOver R M))
 its coordinates are the tautological coordinates of `V(M)`. -/
 def basisInv (b : Module.Basis n R M) : vgOver R M ⟶ affSpOver R n :=
   Over.homMk (homOfVector (vgStruct R M) fun i => tautPt.1 (b i))
-    (by simpa using homOfVector_over (vgStruct R M) fun i => tautPt.1 (b i))
+    (by simpa using! homOfVector_over (vgStruct R M) fun i => tautPt.1 (b i))
 
 /-- The point of `V(M)` attached to the comparison morphism is the coordinate
 point. -/
@@ -173,7 +173,7 @@ theorem basisHom_comp_basisInv (b : Module.Basis n R M) : basisHom b ≫ basisIn
   refine AffineSpace.hom_ext ?_ ?_
   · have h := Over.w (basisHom b ≫ basisInv b)
     rw [Over.comp_left] at h
-    simpa using h
+    simpa using! h
   · intro i
     have hinv : (basisInv b).left.appTop (coord (Spec R) i) = (tautPt (R := R) (M := M)).1 (b i) :=
       homOfVector_appTop_coord _ _ i

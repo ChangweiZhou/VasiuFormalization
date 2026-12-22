@@ -102,7 +102,7 @@ theorem traceForm_pi_nondegenerate_iff
       intro x hx
       by_contra hx0
       let x' : ∀ j, A j := Pi.single i x
-      have hx' : x' ≠ 0 := fun hz ↦ hx0 (by simpa [x'] using congrFun hz i)
+      have hx' : x' ≠ 0 := fun hz ↦ hx0 (by simpa [x'] using! congrFun hz i)
       exact hx' (h.1 x' fun y ↦ (traceForm_pi_apply_single_left K I A i x y).trans (hx (y i)))
     exact ((traceForm_nondegenerate_tfae K (A i)).out 2 0).mp hi
   · intro h

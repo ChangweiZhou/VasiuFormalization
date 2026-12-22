@@ -12,9 +12,9 @@ theorem y_negY_not_both_zero (a b x y : F) (hb : b ≠ 0)
     (hy : y = 0) (hn : -y - a * x - b = 0) : False := by
   have hx : x = 0 := by
     apply eq_zero_of_pow_eq_zero (n := 3)
-    simpa only [hy, zero_pow (by decide : (2 : ℕ) ≠ 0), mul_zero, add_zero] using he.symm
+    simpa only [hy, zero_pow (by decide : (2 : ℕ) ≠ 0), mul_zero, add_zero] using! he.symm
   apply hb
-  simpa only [hy, hx, neg_zero, mul_zero, sub_zero, zero_sub, neg_eq_zero] using hn
+  simpa only [hy, hx, neg_zero, mul_zero, sub_zero, zero_sub, neg_eq_zero] using! hn
 
 noncomputable section
 universe u

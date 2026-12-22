@@ -51,7 +51,7 @@ theorem fixedTargetIntegralToTorus_genericFibre
   intro x
   induction x using LaurentPolynomial.induction_on' with
   | add x y hx hy =>
-      simpa only [map_add] using congrArg₂ (fun a b => a + b) hx hy
+      simpa only [map_add] using! congrArg₂ (fun a b => a + b) hx hy
   | C_mul_T n c =>
       simp only [map_mul]
       congr 1

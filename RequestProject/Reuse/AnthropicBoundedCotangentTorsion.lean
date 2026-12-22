@@ -47,7 +47,7 @@ theorem smul_eq_zero_of_mem_torsion_of_comp_comp_eq_smul [Module.IsTorsionFree S
   have key : s • (r • x - N (H x)) = 0 := by
     have h1 : N (H (N y)) = r • N y := by
       have := congrArg (fun φ => φ y) hH
-      simpa using this
+      simpa using! this
     rw [smul_sub, smul_comm s r x, ← hy, ← h1, hy, LinearMap.map_smul, LinearMap.map_smul]
     exact sub_self _
   have hs0 : (s : S) ≠ 0 := nonZeroDivisors.ne_zero hs

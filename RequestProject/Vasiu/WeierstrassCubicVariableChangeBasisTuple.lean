@@ -97,7 +97,7 @@ theorem variableChangeSection_nsmul (n : ℕ) (P : SchemeHomOver t (Gv).hom) :
       (G).toAnthropicRelativeGroupLaw.nsmul t n (variableChangeSection W v t P) := by
   induction n with
   | zero =>
-    simpa only [RelativeGroupLaw.nsmul_zero] using variableChangeSection_one W v t
+    simpa only [RelativeGroupLaw.nsmul_zero] using! variableChangeSection_one W v t
   | succ n ih =>
     rw [RelativeGroupLaw.nsmul_succ, RelativeGroupLaw.nsmul_succ,
       variableChangeSection_mul, ih]

@@ -35,7 +35,7 @@ theorem HasBasicOpenClearing.of_localized_restrictions
     letI := h b
     have hz : basicOpenSectionRestrictionLinear M b x =
         basicOpenSectionRestrictionLinear M b 0 := by
-      simpa only [map_zero] using hx
+      simpa only [map_zero] using! hx
     obtain ⟨d, hd⟩ := IsLocalizedModule.exists_of_eq
       (S := Submonoid.powers b) (f := basicOpenSectionRestrictionLinear M b) hz
     obtain ⟨n, hn⟩ := d.property

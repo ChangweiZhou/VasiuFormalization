@@ -168,7 +168,7 @@ theorem affineAlgSection_double_tangent [W.IsElliptic]
     linear_combination (s * d + n + W.a₁ * d) * hs - hX
   have hy : p (tangentNeighborhoodSumRingHom W (affineY W)) = h (affineY W) := by
     have hx' : p (tangentNeighborhoodSumX W) = h (affineX W) := by
-      simpa only [tangentNeighborhoodSumRingHom_X] using hx
+      simpa only [tangentNeighborhoodSumRingHom_X] using! hx
     rw [tangentNeighborhoodSumRingHom_Y]
     change p (-(tangentNeighborhoodSlope W *
       (tangentNeighborhoodSumX W - tangentNeighborhoodLeft W (affineX W)) +

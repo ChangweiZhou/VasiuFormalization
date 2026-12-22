@@ -101,7 +101,7 @@ local notation "B0num" => nativeScalarPaddedReducedSection WH b BPnum
 include hl hj in
  theorem originalScalarPaddedOuterActual_upperBasis :
     (GW).IsDrinfeldBasisOver M (𝟙 _) AH BH := by
-  simpa only [hj, hl] using (originalStageNative_isDrinfeldBasis R H)
+  simpa only [hj, hl] using! (originalStageNative_isDrinfeldBasis R H)
 local notation "hAB" => originalScalarPaddedOuterActual_upperBasis R H e d N b hl hj
 local notation "hbPnum" => nativeFullBasis_matrix_basis WH M
   (nativeScalarPadded_upper_bound e d N b he) AH BH hAB Pnum

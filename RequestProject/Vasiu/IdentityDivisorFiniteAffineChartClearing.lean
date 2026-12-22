@@ -102,7 +102,7 @@ theorem exists_identityDivisor_finite_affine_chart_clearing
     exact Scheme.Modules.moduleSpecΓ_restrict_finite V.2.fromSpec
       ((Scheme.Modules.pushforward A.hom).obj (A.identityDivisorModule n))
   · apply Scheme.Modules.HasBasicOpenClearing.restrict
-    simpa only [Scheme.Hom.image_top_eq_opensRange, V.2.opensRange_fromSpec] using hclear
+    simpa only [Scheme.Hom.image_top_eq_opensRange, V.2.opensRange_fromSpec] using! hclear
 
 end VasiuICM.AbelianSchemeCore
 

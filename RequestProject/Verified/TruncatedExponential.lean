@@ -270,7 +270,7 @@ theorem truncatedExp_neg_mul {p : ℕ} (hp : 0 < p)
     (X : Module.End R M) (hX : X ^ p = 0) :
     truncatedExp p hfac X * truncatedExp p hfac (-X) = 1 := by
   have h := truncatedExp_smul_mul_truncatedExp_smul hfac X hX (1 : R) (-1 : R)
-  simpa [truncatedExp_zero hp] using h
+  simpa [truncatedExp_zero hp] using! h
 
 /-- **Explicit left inverse in Proposition `prop:lie-recovery`, §3.2.** -/
 theorem truncatedExp_mul_neg {p : ℕ} (hp : 0 < p)
@@ -280,7 +280,7 @@ theorem truncatedExp_mul_neg {p : ℕ} (hp : 0 < p)
   have hneg : (-X) ^ p = 0 := by
     rw [show -X = (-1 : R) • X by simp, smul_pow_end, hX, smul_zero]
   have h := truncatedExp_smul_mul_truncatedExp_smul hfac (-X) hneg (1 : R) (-1 : R)
-  simpa [truncatedExp_zero hp] using h
+  simpa [truncatedExp_zero hp] using! h
 
 /-- **Integral invertibility conclusion in Proposition `prop:lie-recovery`,
 §3.2.**  The truncated exponential is a unit in the endomorphism ring. -/

@@ -113,8 +113,8 @@ theorem normalAlgebraEval_unique (p : Parameters T)
     (ha : f (normalACoord R) = p.a) (hd : f (normalDCoord R) = p.d) :
     f = normalAlgebraEval R p := by
   apply normalAlgebraHom_ext R
-  · simpa only [normalAlgebraEval_aCoord] using ha
-  · simpa only [normalAlgebraEval_dCoord] using hd
+  · simpa only [normalAlgebraEval_aCoord] using! ha
+  · simpa only [normalAlgebraEval_dCoord] using! hd
 
 /-- Extract the universal normalized coordinates along an algebra map. -/
 def normalAlgebraOfAlgHom (f : NormalCoordinateRing R →ₐ[R] T) : Parameters T :=

@@ -72,7 +72,7 @@ theorem model_isNormalizationInGenericFibre (X : FullPrimeToPICM Γ O T) :
         change X.levels.transition (leOfHom (F.map f)) ≫
           (X.levels (F.obj j).1).structMor =
           (X.levels (F.obj i).1).structMor ≫ 𝟙 _
-        simpa using X.levels.transition_structMor (leOfHom (F.map f)) }
+        simpa using! X.levels.transition_structMor (leOfHom (F.map f)) }
   have hq (i : (X.BelowBaseLevelᵒᵈ)ᵒᵖ) :
       c.π.app i ≫ t.app i = X.modelStructure :=
     (X.levels (F.obj i).1).proj_structMor

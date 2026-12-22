@@ -142,7 +142,7 @@ def standardCMGalois : Subgroup ComplexGalois where
     intro σ hσ
     change σ⁻¹ Complex.I = Complex.I
     apply σ.injective
-    simpa using hσ.symm
+    simpa using! hσ.symm
 
 /-- Forget the proved CM-shape membership and return the corresponding
 represented `GL₂(𝔸_f)` point. -/

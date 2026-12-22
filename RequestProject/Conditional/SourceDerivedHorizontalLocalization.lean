@@ -164,7 +164,7 @@ theorem normal_horizontalLocalization
     intro x hx
     rw [mem_nonZeroDivisors_iff_ne_zero]
     intro hzero
-    exact hx (by simpa [hzero] using P.zero_mem))
+    exact hx (by simpa [hzero] using! P.zero_mem))
 
 /-
 **Horizontal localization, compatibility of integral maps.**  This is the
@@ -220,7 +220,7 @@ theorem horizontalLocalization_algebraMap_injective
   obtain ⟨ c, hc ⟩ := h_eq;
   have h_eq : algebraMap R E (r.2 * s'.1) = algebraMap R E (s'.2 * r.1) := by
     exact mul_left_cancel₀ ( show ( c : E ) ≠ 0 from fun h => c.2 <| by simp +decide [ h ] ) hc;
-  exact ⟨ 1, by simpa [ ← map_mul ] using h_eq ⟩
+  exact ⟨ 1, by simpa [ ← map_mul ] using! h_eq ⟩
 
 /-- **Horizontal localization, induced fraction-field map.**  This is the map
 on fraction fields induced by the actual canonical map of prime localizations. -/
@@ -495,8 +495,8 @@ theorem horizontalGenerator_prime
       grind +suggestions;
     have := h_max_ideal_prime.mem_or_mem ( show a * b ∈ IsLocalRing.maximalIdeal ( Localization.AtPrime ( horizontalPrimeIdeal q ) ) from ?_ ) ; simp_all +decide [ Ideal.mem_span_singleton ] ;
     · cases' this with ha hb;
-      · exact Or.inl ( Ideal.mem_span_singleton.mp ( h_max_ideal.symm ▸ by simpa [ IsLocalRing.mem_maximalIdeal ] using ha ) );
-      · exact Or.inr ( Ideal.mem_span_singleton.mp ( h_max_ideal.symm ▸ by simpa using hb ) );
+      · exact Or.inl ( Ideal.mem_span_singleton.mp ( h_max_ideal.symm ▸ by simpa [ IsLocalRing.mem_maximalIdeal ] using! ha ) );
+      · exact Or.inr ( Ideal.mem_span_singleton.mp ( h_max_ideal.symm ▸ by simpa using! hb ) );
     · exact h_max_ideal ▸ Ideal.mem_span_singleton.mpr hab
 
 /-
@@ -582,13 +582,13 @@ theorem dA_ne_zero
       rw [fracAEquivFracR_algebraMap] at heq
       rw [map_pow] at heq
       rw [← IsScalarTower.algebraMap_apply R A (FractionRing R)] at heq
-      simpa using heq
+      simpa using! heq
     have hqF : algebraMap R (FractionRing R) q ≠ 0 := by
-      simpa using (IsFractionRing.injective R (FractionRing R)).ne hq.ne_zero
+      simpa using! (IsFractionRing.injective R (FractionRing R)).ne hq.ne_zero
     exact (pow_ne_zero m hqF) hzero
   · intro h
     have := congr_arg (fracAEquivFracR p) h
-    exact Q.integralRepresentative_spec.choose_spec.2.1 (by simpa using this)
+    exact Q.integralRepresentative_spec.choose_spec.2.1 (by simpa using! this)
 
 /-- **Horizontal localization, actual adjusted root.**  The odd local square
 class produces a square root whose coefficient comes through the actual target
@@ -630,11 +630,11 @@ theorem exists_adjustedRoot_at_horizontal_localization
   have hd : dA ≠ 0 := dA_ne_zero Q q hq m
   have hmd : md ≠ 0 := by
     dsimp only [md]
-    simpa using (actualFracLocalMap p P).injective.ne hd
+    simpa using! (actualFracLocalMap p P).injective.ne hd
   rw [div_pow, hsquare, mul_div_cancel_right₀ _ (pow_ne_zero 2 hmd)]
   haveI : (Ideal.span {q} : Ideal R).IsPrime :=
     (Ideal.span_singleton_prime hq.ne_zero).2 hq
-  simpa [p, P, A, horizontalPrimeIdeal] using
+  simpa [p, P, A, horizontalPrimeIdeal] using!
     (actualFracLocalMap_algebraMap p P
       (algebraMap R (Localization.AtPrime (Ideal.span {q})) q *
         (u : Localization.AtPrime (Ideal.span {q}))))

@@ -19,7 +19,7 @@ lemma shortExact_sections_kernel
     rw [map_zero]
     change freeAbelianOpenHomEquiv U S.X₃ (k ≫ S.g) = 0
     rw [freeAbelianOpenHomEquiv_postcomp]
-    simpa only [k, Equiv.apply_symm_apply] using hd
+    simpa only [k, Equiv.apply_symm_apply] using! hd
   letI : Mono S.f := hS.mono_f
   obtain ⟨l, hl⟩ := hS.exact.lift' k hk
   refine ⟨freeAbelianOpenHomEquiv U S.X₁ l, ?_⟩

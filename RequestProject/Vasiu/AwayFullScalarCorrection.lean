@@ -47,7 +47,7 @@ theorem exists_awayFullScalarCorrection (p : ℕ) (hp : p.Prime)
     change algebraMap ℚ (v.adicCompletion ℚ) (if i=j then s.val else 0) ∈ _
     split_ifs
     · exact hs
-    · simpa only [map_zero] using (v.adicCompletionIntegers ℚ).zero_mem
+    · simpa only [map_zero] using! (v.adicCompletionIntegers ℚ).zero_mem
   constructor
   · exact hm r (by rw [hr]; exact hab)
   · rw [←map_inv,←map_inv]

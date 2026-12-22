@@ -27,7 +27,7 @@ private theorem rootsUnity_sheaf_power_of_literal_action (N m n : ℕ)
     have hf' := hf ((rootsUnityCommGroupScheme R (m * n)).overObj) (𝟙 _)
     have hp := rootsUnityPowerMap_point_value R m n
       ((rootsUnityCommGroupScheme R (m * n)).overObj) (𝟙 _)
-    simpa only [Category.id_comp] using hf'.trans hp.symm
+    simpa only [Category.id_comp] using! hf'.trans hp.symm
   subst f
   constructor
   · exact rootsUnityCommGroupSheafPower_underlying_epi R m n

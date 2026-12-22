@@ -28,7 +28,7 @@ theorem section_double_eq_inverse_of_cube_eq_one
   have hh : schemeHomOverToOverHom P * schemeHomOverToOverHom P =
       (schemeHomOverToOverHom P)⁻¹ := by
     apply eq_inv_iff_mul_eq_one.mpr
-    simpa only [pow_succ, pow_zero, one_mul] using hP
+    simpa only [pow_succ, pow_zero, one_mul] using! hP
   exact congrArg (fun q : Over.mk (𝟙 S) ⟶ (G).overObj => q.left) hh
 
 /-- Both actual generators of an intrinsic three-basis satisfy the

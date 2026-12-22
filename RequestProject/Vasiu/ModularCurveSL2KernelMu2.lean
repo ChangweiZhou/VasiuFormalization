@@ -175,7 +175,7 @@ theorem kernel_points_scalar
   have hrep : GL2Adjoint.representation A
       (GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) ℚ g) = 1 := by
     rw [GL2Adjoint.pointsMap_adjointBialgHom_matrix] at hmatrix
-    simpa using hmatrix
+    simpa using! hmatrix
   obtain ⟨a, ha⟩ := GL2Adjoint.representation_eq_one_scalar
     (GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) ℚ g) hrep
   refine ⟨a, ?_, ha⟩
@@ -185,7 +185,7 @@ theorem kernel_points_scalar
     rw [det_matrix_point]
     exact determinantElement_eq_one_of_mem_specialLinear A g ⟨h, rfl⟩
   rw [ha] at hdet
-  simpa [Matrix.det_fin_two, Matrix.scalar_apply, pow_two] using hdet
+  simpa [Matrix.det_fin_two, Matrix.scalar_apply, pow_two] using! hdet
 
 /-- **Conversely, a scalar `SL₂`-point lies in the kernel of `SL₂ → PGL₂`.**
 

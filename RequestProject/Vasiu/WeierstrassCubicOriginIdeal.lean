@@ -103,7 +103,7 @@ theorem originParameterAugmentation_ker :
       exact (IsLocalization.Away.algebraMap_isUnit (originParameterDenominator W)).pow n
     obtain ⟨d, hd⟩ := hd
     rw [← hd] at hzi
-    simpa only [mul_assoc, Units.mul_inv, mul_one] using I.mul_mem_right (↑d⁻¹) hzi
+    simpa only [mul_assoc, Units.mul_inv, mul_one] using! I.mul_mem_right (↑d⁻¹) hzi
   · apply Ideal.span_le.mpr
     intro a ha
     rcases Set.mem_singleton_iff.mp ha with rfl

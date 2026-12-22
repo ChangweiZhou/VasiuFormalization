@@ -146,11 +146,11 @@ theorem primitive_eq_zero (f : MonoidAlgebra k G) (hf : IsPrimitiveElt k f) : f 
     have h := coeffPairing_comul_self k G (1 : G) f
     rw [hf'] at h
     simp [hone] at h
-    simpa using h
+    simpa using! h
   · have h := coeffPairing_comul_of_ne k G (x := x) (y := (1 : G)) hx f
     rw [hf'] at h
     simp [hone, hx] at h
-    simpa using h
+    simpa using! h
 
 end MonoidAlgebraPrimitive
 

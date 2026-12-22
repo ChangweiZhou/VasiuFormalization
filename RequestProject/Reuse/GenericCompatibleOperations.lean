@@ -32,28 +32,28 @@ variable {S T : Scheme.{u}} {A : AbelianSchemeCore S}
 
  theorem one_mul [Epi q] : oneSectionLift p O.one O.one_hom ≫ O.mul = 𝟙 Y := by
   apply (cancel_epi q).mp
-  simpa only [Category.comp_id,Category.assoc] using
+  simpa only [Category.comp_id,Category.assoc] using!
     A.originalToStage_leftUnit_word (p := p) (b := b) (q := q) (hq := hq)
       (oneE := O.one) (mulE := O.mul) (h1 := O.one_hom)
       (hone := O.one_readback) (hmul := O.mul_readback)
 
  theorem mul_one [Epi q] : sectionOneLift p O.one O.one_hom ≫ O.mul = 𝟙 Y := by
   apply (cancel_epi q).mp
-  simpa only [Category.comp_id,Category.assoc] using
+  simpa only [Category.comp_id,Category.assoc] using!
     A.originalToStage_rightUnit_word (p := p) (b := b) (q := q) (hq := hq)
       (oneE := O.one) (mulE := O.mul) (h1 := O.one_hom)
       (hone := O.one_readback) (hmul := O.mul_readback)
 
  theorem inv_mul_cancel [Epi q] : invLeftLift p O.inv O.inv_hom ≫ O.mul = p ≫ O.one := by
   apply (cancel_epi q).mp
-  simpa only [Category.assoc] using
+  simpa only [Category.assoc] using!
     A.originalToStage_leftInverse_word (p := p) (b := b) (q := q) (hq := hq)
       (oneE := O.one) (invE := O.inv) (mulE := O.mul) (hi := O.inv_hom)
       (hone := O.one_readback) (hinv := O.inv_readback) (hmul := O.mul_readback)
 
  theorem mul_inv_cancel [Epi q] : invRightLift p O.inv O.inv_hom ≫ O.mul = p ≫ O.one := by
   apply (cancel_epi q).mp
-  simpa only [Category.assoc] using
+  simpa only [Category.assoc] using!
     A.originalToStage_rightInverse_word (p := p) (b := b) (q := q) (hq := hq)
       (oneE := O.one) (invE := O.inv) (mulE := O.mul) (hi := O.inv_hom)
       (hone := O.one_readback) (hinv := O.inv_readback) (hmul := O.mul_readback)

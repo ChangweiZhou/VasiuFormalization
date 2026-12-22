@@ -36,7 +36,7 @@ theorem isLocalizedModule_id_of_forall_isUnit (hT : ∀ s : S, IsUnit (algebraMa
     rw [this]
     exact (hT s).smul_bijective
   surj y := ⟨(y, 1), one_smul _ _⟩
-  exists_of_eq h := ⟨1, by simpa using h⟩
+  exists_of_eq h := ⟨1, by simpa using! h⟩
 
 noncomputable def tensorLocalizedModuleEquiv (hT : ∀ s : S, IsUnit (algebraMap A T s)) :
     T ⊗[A] X ≃ₗ[T] T ⊗[A] LocalizedModule S X :=

@@ -20,7 +20,7 @@ theorem normalized_hom_commutes
   apply (cancel_epi (eS.hom ≫ F.map cS.hom)).1
   calc
     _ = cS'.hom ≫ cS'.inv ≫ f' ≫ cT'.hom := by
-      simpa only [Category.assoc] using
+      simpa only [Category.assoc] using!
         congrArg (fun k => k ≫ cS'.inv ≫ f' ≫ cT'.hom) hs
     _ = f' ≫ cT'.hom := by simp only [Iso.hom_inv_id_assoc]
     _ = (f' ≫ eT.hom) ≫ F.map cT.hom ≫ K.hom := by

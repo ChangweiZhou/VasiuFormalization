@@ -12,10 +12,10 @@ universe u
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A) (u : Aˣ)
 
 theorem yChartScalingMap_mk_one (a : CoordinateRing W) (ha : a ∈ degree W 1) :
-    yChartScalingMap W u (Away.mk (degree W) (y_mem_degree W) 1 a (by simpa using ha)) =
+    yChartScalingMap W u (Away.mk (degree W) (y_mem_degree W) 1 a (by simpa using! ha)) =
       Away.mk (degree (scalingCurve W u)) (y_mem_degree (scalingCurve W u)) 1
         (scalingCoordinateEquiv W u a * scalingYInverseCoefficient W u)
-        (by simpa using (SetLike.mul_mem_graded
+        (by simpa using! (SetLike.mul_mem_graded
           (scalingCoordinateEquiv_mem_degree W u ha) (scalingYInverseCoefficient_mem W u))) :=
   ScalingYChartMapDirectCore.rescale_equiv_one W (scalingCurve W u)
     (scalingCoordinateEquiv W u)

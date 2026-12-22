@@ -74,7 +74,7 @@ theorem short_exists_node (h2 : (2 : F) ≠ 0) (h3 : (3 : F) ≠ 0)
   have hr : r ≠ 0 := by
     intro h
     apply ha
-    simpa [h] using hA
+    simpa [h] using! hA
   refine ⟨r, hr, ?_⟩
   ext <;> simp [node, variableChange_a₁, variableChange_a₂,
     variableChange_a₃, variableChange_a₄, variableChange_a₆,

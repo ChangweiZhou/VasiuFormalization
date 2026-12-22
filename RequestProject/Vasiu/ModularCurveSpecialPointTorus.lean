@@ -248,7 +248,7 @@ theorem span_linearIndependent (Q : Matrix (Fin 2) (Fin 2) ℚ)
         _ = 0 := by rw [hdiff]; ring
   refine ⟨?_, hv⟩
   rw [hv] at e00
-  simpa using e00
+  simpa using! e00
 
 /-! ## The group of points of the centralizer is commutative -/
 
@@ -334,7 +334,7 @@ variable (J : HodgeDomain) (hJ : IsSpecialHodgePoint J)
 theorem aeval_commute_self {A : Type*} [Ring A] [Algebra ℚ A] (Q : A) (g : ℚ[X]) :
     Commute ((Polynomial.aeval Q) g) Q := by
   induction g using Polynomial.induction_on' with
-  | add p q hp hq => simpa using hp.add_left hq
+  | add p q hp hq => simpa using! hp.add_left hq
   | monomial n a =>
       rw [Polynomial.aeval_monomial]
       exact (Algebra.commute_algebraMap_left a Q).mul_left ((Commute.refl Q).pow_left n)

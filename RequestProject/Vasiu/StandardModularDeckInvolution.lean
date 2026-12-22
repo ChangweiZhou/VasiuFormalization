@@ -107,7 +107,7 @@ def sigmaAffine : AffineRing →ₐ[ℚ] AffineRing :=
         rw [map_mul, sigmaPoly_levelRelation]
         exact Ideal.mul_mem_right _ _
           (neg_mem (Ideal.subset_span (Set.mem_singleton _)))
-      simpa [AlgHom.comp_apply, Ideal.Quotient.mkₐ_eq_mk] using
+      simpa [AlgHom.comp_apply, Ideal.Quotient.mkₐ_eq_mk] using!
         Ideal.Quotient.eq_zero_iff_mem.mpr this)
 
 @[simp] theorem sigmaAffine_mk (f : PolynomialRing) :
@@ -263,7 +263,7 @@ theorem sigmaRingHom_ne_id : sigmaRingHom ≠ RingHom.id CoordinateRing := by
   intro h
   have hc : (-c : CoordinateRing) = c := by
     have hcc := congrArg (fun g : CoordinateRing →+* CoordinateRing => g c) h
-    simpa using hcc
+    simpa using! hcc
   have htwo : IsUnit (2 : CoordinateRing) := by
     have h2 : algebraMap ℚ CoordinateRing 2 = (2 : CoordinateRing) :=
       map_ofNat (algebraMap ℚ CoordinateRing) 2
@@ -282,12 +282,12 @@ theorem orderOf_sigmaEquiv : orderOf sigmaEquiv = 2 := by
   have hpow : sigmaEquiv ^ 2 = 1 := by
     ext x
     have hx := sigmaRingHom_sigmaRingHom x
-    simpa [pow_two] using hx
+    simpa [pow_two] using! hx
   have hne : sigmaEquiv ≠ 1 := by
     intro hone
     refine sigmaRingHom_ne_id (RingHom.ext fun x => ?_)
     have hx := congrArg (fun g : CoordinateRing ≃ₐ[ℚ] CoordinateRing => g x) hone
-    simpa using hx
+    simpa using! hx
   exact orderOf_eq_prime hpow hne
 
 end StandardModularDeckInvolution

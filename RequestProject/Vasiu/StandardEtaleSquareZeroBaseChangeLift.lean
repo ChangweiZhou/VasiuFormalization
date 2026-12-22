@@ -15,7 +15,7 @@ private def literalStandardEtalePresentation (Q : StandardEtalePair R) :
   x := Q.X
   hasMap := Q.hasMap_X
   lift_bijective := by
-    simpa only [StandardEtalePair.lift_X_left] using
+    simpa only [StandardEtalePair.lift_X_left] using!
       (Function.bijective_id : Function.Bijective (id : Q.Ring → Q.Ring))
 
 theorem exists_standardEtale_tensor_quotient_lift (P : StandardEtalePair (R ⧸ I)) :

@@ -11,7 +11,7 @@ theorem readbackComparison_mul (rH : Readback A H b k) (rB : Readback A B b d)
       (H.mul ≫ f) =
     pullback.map A.hom A.hom H.hom H.hom k k b rH.over.symm rH.over.symm ≫
       (pullback.map H.hom H.hom B.hom B.hom f f (𝟙 T)
-        (by simpa using hf.symm) (by simpa using hf.symm) ≫ B.mul) := by
+        (by simpa using! hf.symm) (by simpa using! hf.symm) ≫ B.mul) := by
   rw [← Category.assoc, rH.mul, Category.assoc, h,
     ← Category.assoc, pair_readback rH rB f h hf, rB.mul]
 end VasiuICM.TwoPatchGroupReflection

@@ -35,7 +35,7 @@ theorem awayIntegralCyclic_sameDegree_doubleCoset
     have hcancel (M : Matrix (Fin 2) (Fin 2) (RationalAwayFromPAdeleRing p hp)) :
         (H a).val⁻¹.val * ((H a).val.val * M) = M := by
       rw [← mul_assoc, Units.inv_mul, one_mul]
-    simpa only [mul_assoc, Units.inv_mul, Units.mul_inv, one_mul, mul_one, hcancel] using hh
+    simpa only [mul_assoc, Units.inv_mul, Units.mul_inv, one_mul, mul_one, hcancel] using! hh
   exact awayIntegralCyclic_groundIntertwining p hp hp5 d hd hu (a⁻¹*c) (b*e⁻¹) hm
 
 end VasiuICM

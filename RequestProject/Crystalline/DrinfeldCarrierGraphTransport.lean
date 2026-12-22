@@ -19,7 +19,7 @@ variable {X Y S T : Scheme.{u}}
 def carrierMap (p : X ⟶ S) (q : Y ⟶ S) (e : X ≅ Y)
     (he : e.hom ≫ q = p) (t : T ⟶ S) : pullback p t ⟶ pullback q t :=
   pullback.map p t q t e.hom (𝟙 T) (𝟙 S)
-    (by simpa using he.symm) (by simp)
+    (by simpa using! he.symm) (by simp)
 
 instance carrierMap_isIso (p : X ⟶ S) (q : Y ⟶ S) (e : X ≅ Y)
     (he : e.hom ≫ q = p) (t : T ⟶ S) : IsIso (carrierMap p q e he t) := by
@@ -60,7 +60,7 @@ theorem graphKer_comap_carrierMap
   apply ker_comap_of_isPullback
     (a := 𝟙 T)
   exact IsPullback.of_vert_isIso
-    ⟨by simpa using graphOver_comp_carrierMap p q e he t a ha⟩
+    ⟨by simpa using! graphOver_comp_carrierMap p q e he t a ha⟩
 
 theorem comap_finsetProd {ι : Type*} (s : Finset ι)
     (I : ι → Y.IdealSheafData) (f : X ⟶ Y) :

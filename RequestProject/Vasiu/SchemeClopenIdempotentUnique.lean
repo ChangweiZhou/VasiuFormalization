@@ -30,7 +30,7 @@ theorem scheme_basicOpen_injective_on_idempotents (X : Scheme.{u})
     have huf : IsUnit (g f) := (X.mem_basicOpen f x hx).mp hxf
     exact ((IsIdempotentElem.iff_eq_one_of_isUnit hue).mp he').trans
       ((IsIdempotentElem.iff_eq_one_of_isUnit huf).mp hf').symm
-  · have hxf : x ∉ X.basicOpen f := by simpa only [h] using hxe
+  · have hxf : x ∉ X.basicOpen f := by simpa only [h] using! hxe
     have hne : ¬ IsUnit (g e) := by
       intro hu
       exact hxe ((X.mem_basicOpen e x hx).mpr hu)

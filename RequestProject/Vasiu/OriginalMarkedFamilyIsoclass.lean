@@ -47,10 +47,10 @@ theorem isIsomorphic_trans {A B C : OriginalMarkedFamily T}
   obtain ⟨e,he,h0,hP,hQ⟩ := h
   obtain ⟨d,hd,d0,dP,dQ⟩ := k
   refine ⟨e ≪≫ d, ?_, ?_, ?_, ?_⟩
-  · simpa only [Iso.trans_hom,Category.assoc,hd] using he
-  · simpa only [Iso.trans_hom,← Category.assoc,h0] using d0
-  · simpa only [Iso.trans_hom,← Category.assoc,hP] using dP
-  · simpa only [Iso.trans_hom,← Category.assoc,hQ] using dQ
+  · simpa only [Iso.trans_hom,Category.assoc,hd] using! he
+  · simpa only [Iso.trans_hom,← Category.assoc,h0] using! d0
+  · simpa only [Iso.trans_hom,← Category.assoc,hP] using! dP
+  · simpa only [Iso.trans_hom,← Category.assoc,hQ] using! dQ
 
 def markedSetoid (T : Type) [CommRing T] : Setoid (OriginalMarkedFamily T) where
   r := IsIsomorphic

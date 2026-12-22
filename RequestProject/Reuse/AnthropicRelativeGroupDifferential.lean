@@ -67,7 +67,7 @@ theorem isPullback_translationChart :
       (LG.translationChart a ≫ pullback.snd g g)
       (pullback.snd g (Spec.map (CommRingCat.ofHom (algebraMap R B))))
       g (a.1 ≫ g) := by
-    simpa only [translationChart_snd, a.2] using
+    simpa only [translationChart_snd, a.2] using!
       (IsPullback.of_hasPullback g
         (Spec.map (CommRingCat.ofHom (algebraMap R B))))
   exact houter.of_right (LG.translationChart_fst a)
@@ -80,7 +80,7 @@ theorem isPullback_translatedProjection :
       (pullback.snd g (Spec.map (CommRingCat.ofHom (algebraMap R B))))
       g (Spec.map (CommRingCat.ofHom (algebraMap R B))) := by
   have h := (LG.isPullback_translationChart a).paste_horiz LG.isPullback_mul_fst
-  simpa only [translatedProjection, multiplication, a.2] using h
+  simpa only [translatedProjection, multiplication, a.2] using! h
 
 /-- On every affine base chart, translation transports the actual relative
 Kähler module. Both maps are constructed from their cartesian squares and

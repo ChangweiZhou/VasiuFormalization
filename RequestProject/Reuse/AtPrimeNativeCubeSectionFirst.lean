@@ -17,7 +17,7 @@ theorem atPrimeNativeCubeSectionMap_first :
   letI := nativeSpecSectionAlgebra (CommRingCat.of (Localization.AtPrime q)) (g ≫ (pairOpen (CommRingCat.of (Localization.AtPrime q)) x y).ι) (⊤ : D.Opens)
   have hw : (atPrimeNativeTensorCubeComparison R q x y g).hom ≫ (pullback.fst _ _ ≫ pullback.fst g g) ≫ D.toSpecΓ =
       (pairOpen (CommRingCat.of ((Γ(D,⊤) ⊗[Localization.AtPrime q] Γ(D,⊤)) ⊗[Localization.AtPrime q] Γ(D,⊤))) (algebraMap _ _ x) (algebraMap _ _ y)).ι ≫ Spec.map (CommRingCat.ofHom (R := Γ(D,⊤)) (S := ((Γ(D,⊤) ⊗[Localization.AtPrime q] Γ(D,⊤)) ⊗[Localization.AtPrime q] Γ(D,⊤))) ((Algebra.TensorProduct.includeLeftRingHom : Γ(D,⊤) ⊗[Localization.AtPrime q] Γ(D,⊤) →+* ((Γ(D,⊤) ⊗[Localization.AtPrime q] Γ(D,⊤)) ⊗[Localization.AtPrime q] Γ(D,⊤))).comp (Algebra.TensorProduct.includeLeftRingHom : Γ(D,⊤) →+* Γ(D,⊤) ⊗[Localization.AtPrime q] Γ(D,⊤)))) := by
-    simpa only [CommRingCat.ofHom_comp, Spec.map_comp, Category.assoc] using
+    simpa only [CommRingCat.ofHom_comp, Spec.map_comp, Category.assoc] using!
       (atPrimeNativeTensorCubeComparison_first R q x y g)
   have hread := nativeProductSectionReadback (B := CommRingCat.of ((Γ(D,⊤) ⊗[Localization.AtPrime q] Γ(D,⊤)) ⊗[Localization.AtPrime q] Γ(D,⊤)))
     (Z := (pairOpen (CommRingCat.of ((Γ(D,⊤) ⊗[Localization.AtPrime q] Γ(D,⊤)) ⊗[Localization.AtPrime q] Γ(D,⊤))) (algebraMap _ _ x) (algebraMap _ _ y)).toScheme) (P := cubeOver g) (D := D)

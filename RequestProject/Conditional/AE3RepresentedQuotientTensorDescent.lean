@@ -145,7 +145,7 @@ theorem nativeCoordinateComparison_surjective (s : Side) :
           (D.restrictLeft O π hπ R₀ R M₀ G Chart I h b)
       let a : D.coordinateEqualizer := ⟨(b, c), hc.symm⟩
       refine ⟨(1 : Sᶜ Side.left) ⊗ₜ[R] a, ?_⟩
-      simpa [a] using
+      simpa [a] using!
         (nativeCoordinateComparison_tmul O π hπ R₀ R M₀ G Chart I h D
           Side.left (1 : Sᶜ Side.left) a)
   | right =>
@@ -156,7 +156,7 @@ theorem nativeCoordinateComparison_surjective (s : Side) :
           (D.restrictRight O π hπ R₀ R M₀ G Chart I h b)
       let a : D.coordinateEqualizer := ⟨(a₀, b), ha₀⟩
       refine ⟨(1 : Sᶜ Side.right) ⊗ₜ[R] a, ?_⟩
-      simpa [a] using
+      simpa [a] using!
         (nativeCoordinateComparison_tmul O π hπ R₀ R M₀ G Chart I h D
           Side.right (1 : Sᶜ Side.right) a)
 

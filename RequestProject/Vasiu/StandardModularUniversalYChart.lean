@@ -91,7 +91,7 @@ def yChartToAffine : YChartRing W →+* YAffineRing W :=
 /-- The actual homogeneous coordinate ratio Xi/Y. -/
 def yRatio (i : Fin 3) : YChartRing W :=
   HomogeneousLocalization.Away.mk (degree W) (y_mem_degree W) 1 (coord W i)
-    (by simpa using coord_mem_degree W i)
+    (by simpa using! coord_mem_degree W i)
 
 @[simp] theorem yChartToAffine_yRatio_zero : yChartToAffine W (yRatio W 0) = affineU W := by
   simp [yRatio, coord, affineU, yDehomogenize]
@@ -112,7 +112,7 @@ def yRatio (i : Fin 3) : YChartRing W :=
   rw [yChartToAffine_mk, dehomYCubic_quotientMap]
   simp only [yDehomogenize, MvPolynomial.eval₂Hom_C, RingHom.comp_apply]
   have h := (Ideal.Quotient.mkₐ A (yIdeal W)).commutes a
-  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using h
+  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using! h
 
 /-- The shortened equation applies to the actual universal curve, whose a2/a4/a6 are zero. -/
 theorem universal_yPolynomial (R : Type) [CommRing R] :

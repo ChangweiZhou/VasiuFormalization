@@ -20,7 +20,7 @@ instance level_directed : IsDirected (Level R) (· ≤ ·) where
     let k : UnitDrinfeldLevel R :=
       ⟨i.1.val * j.1.val, le_trans i.1.two_le
           (Nat.le_mul_of_pos_right _ (lt_of_lt_of_le (by decide : 0 < 2) j.1.two_le)),
-        by simpa only [Nat.cast_mul] using i.1.isUnit.mul j.1.isUnit⟩
+        by simpa only [Nat.cast_mul] using! i.1.isUnit.mul j.1.isUnit⟩
     exact ⟨⟨k, dvd_trans i.2 (dvd_mul_right _ _)⟩,
       dvd_mul_right _ _, dvd_mul_left _ _⟩
 

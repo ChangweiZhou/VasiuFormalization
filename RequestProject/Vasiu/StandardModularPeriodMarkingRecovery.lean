@@ -48,7 +48,7 @@ private theorem residual_columns_det_ne (x y : ZMod 3 × ZMod 3)
       (a,b) ≠ (-c,-d) → a*d-b*c ≠ 0 := by
     intro a b c d
     fin_cases a <;> fin_cases b <;> fin_cases c <;> fin_cases d <;> decide
-  simpa [Matrix.det_fin_two, mul_comm] using hfinite x.1 x.2 y.1 y.2 hx hy hxy hneg
+  simpa [Matrix.det_fin_two, mul_comm] using! hfinite x.1 x.2 y.1 y.2 hx hy hxy hneg
 
 theorem exists_residualBasisChange_columns (x y : ZMod 3 × ZMod 3)
     (hx : x ≠ 0) (hy : y ≠ 0) (hxy : x ≠ y) (hneg : x ≠ -y) :

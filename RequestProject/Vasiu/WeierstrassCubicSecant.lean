@@ -89,7 +89,7 @@ private theorem equation_secant_of_inverse {R : Type*} [CommRing R]
     linear_combination -(y₁ - y₂) * hu
   have hp₁ : -x₁ ^ 3 + b * x₁ ^ 2 + c * x₁ + k = 0 := by
     rw [← hnormal, heval]
-    simpa only [sub_self, mul_zero, zero_add] using
+    simpa only [sub_self, mul_zero, zero_add] using!
       (WeierstrassCurve.Affine.equation_iff' x₁ y₁).mp h₁
   have hp₂ : -x₂ ^ 3 + b * x₂ ^ 2 + c * x₂ + k = 0 := by
     rw [← hnormal, heval, hline]
@@ -311,8 +311,8 @@ private def affinePairInclusion :
       pullback (structureMorphism W) (structureMorphism W) :=
   pullback.map _ _ _ _ (affineChartInclusion W) (affineChartInclusion W)
     (𝟙 (Spec (CommRingCat.of A)))
-    (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
-    (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
 
 private instance affinePairInclusion_isOpenImmersion :
     IsOpenImmersion (affinePairInclusion W) := by

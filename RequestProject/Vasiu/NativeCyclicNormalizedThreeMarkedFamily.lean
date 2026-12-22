@@ -31,7 +31,7 @@ def nativeCyclicNormalizedThreeMarkedFamily : OriginalMarkedFamily R where
     (nativeCyclicQuotientGroupHom W d hu P Q hd hb).hom.hom B
   basis := nativeCyclicNormalizedTarget_isDrinfeldBasis_noetherian
     W d hu P Q hd hb 3 A B hupper hAP
-    (by simpa only [Nat.cast_mul,Nat.cast_ofNat] using hu.mul h3)
+    (by simpa only [Nat.cast_mul,Nat.cast_ofNat] using! hu.mul h3)
   three_isUnit := h3
 
 @[simp] theorem nativeCyclicNormalizedThreeMarkedFamily_group :

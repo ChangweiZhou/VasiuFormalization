@@ -35,7 +35,7 @@ theorem linearIndependent_of_semilinear
   have h := congrArg j hg
   rw [map_sum, map_zero] at h
   simp_rw [hj] at h
-  have := hv s (fun i => σ (g i)) (by simpa using h) i hi
+  have := hv s (fun i => σ (g i)) (by simpa using! h) i hi
   exact hσ ((show σ (g i) = 0 from this).trans (map_zero σ).symm)
 
 set_option maxHeartbeats 6400000 in
@@ -133,7 +133,7 @@ theorem finalTransport
     have hcomp : (e.symm : (Localization.Away (g₁ * a)) →+* (Localization.Away (algebraMap A (Localization.Away g₁) a))).comp (e : (Localization.Away (algebraMap A (Localization.Away g₁) a)) →+* (Localization.Away (g₁ * a))) = RingHom.id _ := by
       ext t; simp
     rw [hcomp, Ideal.map_id] at h
-    simpa using h
+    simpa using! h
   have hJC' : Ideal.comap (algebraMap (Localization.Away c) (Localization.Away (g₁ * a))) (J.map (algebraMap A (Localization.Away (g₁ * a)))) =
       Ideal.span (insert (algebraMap R (Localization.Away c) π) (Set.range z')) := by
     rw [← hspan_map, ← hIdeal]

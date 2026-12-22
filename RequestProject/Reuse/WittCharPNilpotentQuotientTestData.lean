@@ -44,10 +44,10 @@ theorem wittCharPNilpotentQuotient_charP : CharP (B ⧸ (RingHom.ker g)^n) p := 
   · intro hx
     apply (CharP.cast_eq_zero_iff l p x).mp
     have he := congrArg (wittCharPNilpotentQuotientResidue B l C m ρB ρC g s hgs n hn) hx
-    simpa only [map_natCast, map_zero] using he
+    simpa only [map_natCast, map_zero] using! he
   · intro hx
     have he := congrArg (nilpotentKernelQuotient B C g n) ((CharP.cast_eq_zero_iff B p x).mpr hx)
-    simpa only [map_natCast, map_zero] using he
+    simpa only [map_natCast, map_zero] using! he
 
 theorem wittCharPNilpotentQuotient_residue_square :
     (wittCharPNilpotentQuotientResidue B l C m ρB ρC g s hgs n hn).comp

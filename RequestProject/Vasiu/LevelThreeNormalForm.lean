@@ -474,7 +474,7 @@ theorem normalize_first : vcX M.normalize M.x₁ = 0 ∧ vcY M.normalize M.x₁ 
   · rw [normalize, vcX_mul, firstV, transV_x, sub_self]
     exact M.normalData.scaleV_zero_X
   · rw [normalize, vcY_mul, firstV, transV_x, transV_y, sub_self]
-    simpa using M.normalData.scaleV_zero_Y
+    simpa using! M.normalData.scaleV_zero_Y
 
 /-- **The second marked point becomes `(C, B + C)`.** -/
 theorem normalize_second :

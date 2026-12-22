@@ -31,7 +31,7 @@ theorem x_mem_of_z_mem (p : projectiveScheme W)
     map_pow, map_zero, hzq, zero_pow (by decide : 2 ≠ 0),
     zero_pow (by decide : 3 ≠ 0), mul_zero, zero_mul, add_zero,
     zero_add, zero_sub, neg_eq_zero] at h
-  simpa only [map_pow, coord] using h
+  simpa only [map_pow, coord] using! h
 
 /-- The transformed Y denominator and the unchanged Z denominator cover the
 actual projective cubic over any commutative coefficient ring. -/
@@ -50,10 +50,10 @@ theorem linear_y_z_basicOpen_cover (a b c : CoordinateRing W) (ha : IsUnit a) :
     have hx' := p.asHomogeneousIdeal.toIdeal.mul_mem_left b hx
     have hm := p.asHomogeneousIdeal.toIdeal.sub_mem
       (p.asHomogeneousIdeal.toIdeal.sub_mem h.1 hz') hx'
-    simpa only [add_sub_cancel_right] using hm
+    simpa only [add_sub_cancel_right] using! hm
   have hy : y W ∈ p.asHomogeneousIdeal := by
     rcases ha with ⟨a, rfl⟩
-    simpa only [← mul_assoc, Units.inv_mul, one_mul] using
+    simpa only [← mul_assoc, Units.inv_mul, one_mul] using!
       p.asHomogeneousIdeal.toIdeal.mul_mem_left (↑a⁻¹ : CoordinateRing W) hay
   have hp : p ∈ Proj.basicOpen (degree W) (y W) ⊔
       Proj.basicOpen (degree W) (z W) := by

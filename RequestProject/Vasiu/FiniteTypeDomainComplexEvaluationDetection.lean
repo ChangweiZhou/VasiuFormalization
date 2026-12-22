@@ -23,7 +23,7 @@ theorem finiteTypeDomain_eq_zero_of_all_algHom
     letI : Module.Finite K (A ⧸ m) := finite_of_finite_type_of_isJacobsonRing K (A ⧸ m)
     let f : (A ⧸ m) →ₐ[K] K := IsAlgClosed.lift
     have hz : f (Ideal.Quotient.mk m a) = 0 := ha (f.comp (Ideal.Quotient.mkₐ K m))
-    have hq : Ideal.Quotient.mk m a = 0 := f.injective (by simpa using hz)
+    have hq : Ideal.Quotient.mk m a = 0 := f.injective (by simpa using! hz)
     exact Ideal.Quotient.eq_zero_iff_mem.mp hq
   rw [← Ideal.radical_eq_jacobson, Ideal.radical_bot_of_noZeroDivisors] at hj
   exact hj

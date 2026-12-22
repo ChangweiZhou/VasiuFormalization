@@ -66,8 +66,8 @@ instance {M : SheafOfModules.{u} R} (P : Presentation M) [P.IsFinite]
     (F : SheafOfModules.{u} R ⥤ SheafOfModules.{u} S)
     [PreservesColimitsOfSize.{u, u} F] (η : unit S ≅ F.obj (unit R)) :
     (P.map F η).IsFinite where
-  isFiniteType_generators := ⟨by simpa using (inferInstance : Finite P.generators.I)⟩
-  isFiniteType_relations := ⟨by simpa using (inferInstance : Finite P.relations.I)⟩
+  isFiniteType_generators := ⟨by simpa using! (inferInstance : Finite P.generators.I)⟩
+  isFiniteType_relations := ⟨by simpa using! (inferInstance : Finite P.relations.I)⟩
 end
 
 instance {M : SheafOfModules.{u} R} (P : Presentation M) [P.IsFinite] :

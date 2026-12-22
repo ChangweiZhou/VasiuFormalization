@@ -20,16 +20,16 @@ variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 
 def affineEquationAlgHom {x y : A} (h : W.toAffine.Equation x y) :
     AffineCoordinateRing W →ₐ[A] A where
-  __ := negationAffineLift W (RingHom.id A) x y (by simpa using h)
+  __ := negationAffineLift W (RingHom.id A) x y (by simpa using! h)
   commutes' a := negationAffineLift_base W (RingHom.id A) x y _ a
 
 @[simp] theorem affineEquationAlgHom_X {x y : A} (h : W.toAffine.Equation x y) :
     affineEquationAlgHom W h (affineX W) = x :=
-  negationAffineLift_X W (RingHom.id A) x y (by simpa using h)
+  negationAffineLift_X W (RingHom.id A) x y (by simpa using! h)
 
 @[simp] theorem affineEquationAlgHom_Y {x y : A} (h : W.toAffine.Equation x y) :
     affineEquationAlgHom W h (affineY W) = y :=
-  negationAffineLift_Y W (RingHom.id A) x y (by simpa using h)
+  negationAffineLift_Y W (RingHom.id A) x y (by simpa using! h)
 
 theorem affineCoordinateAlgHom_ext (f g : AffineCoordinateRing W →ₐ[A] A)
     (hx : f (affineX W) = g (affineX W))
@@ -50,7 +50,7 @@ theorem affineCoordinateAlgHom_equation (f : AffineCoordinateRing W →ₐ[A] A)
   have hf : f.toRingHom.comp (algebraMap A (AffineCoordinateRing W)) = RingHom.id A := by
     ext a
     exact f.commutes a
-  simpa only [hf, WeierstrassCurve.map_id] using h
+  simpa only [hf, WeierstrassCurve.map_id] using! h
 
 theorem affineEquationAlgHom_coordinates (f : AffineCoordinateRing W →ₐ[A] A) :
     affineEquationAlgHom W (affineCoordinateAlgHom_equation W f) = f := by
@@ -80,14 +80,14 @@ theorem affinePointToSection_injective [Nontrivial A] :
     | some hQ =>
       haveI := isEmpty_of_origin_eq_affine W (𝟙 _)
         (Spec.map (CommRingCat.ofHom (affineEquationAlgHom W hQ.1).toRingHom))
-        (by simpa only [Category.id_comp] using he)
+        (by simpa only [Category.id_comp] using! he)
       exact isEmptyElim (Classical.choice (inferInstance : Nonempty (Spec (CommRingCat.of A))))
   | @some x y hP =>
     cases Q with
     | zero =>
       haveI := isEmpty_of_origin_eq_affine W (𝟙 _)
         (Spec.map (CommRingCat.ofHom (affineEquationAlgHom W hP.1).toRingHom))
-        (by simpa only [Category.id_comp] using he.symm)
+        (by simpa only [Category.id_comp] using! he.symm)
       exact isEmptyElim (Classical.choice (inferInstance : Nonempty (Spec (CommRingCat.of A))))
     | @some x' y' hQ =>
       change Spec.map (CommRingCat.ofHom (affineEquationAlgHom W hP.1).toRingHom) ≫

@@ -30,7 +30,7 @@ theorem solution (K L : Type*) [Field K] [Field L]
     obtain ⟨u, hu, hαu⟩ := hα
     have hαn : α ^ n = algebraMap K L (u : K) := by
       rw [← sub_eq_zero]
-      simpa using hαu
+      simpa using! hαu
     change σ α = α
     exact hσ α u hu hαn
   ext x

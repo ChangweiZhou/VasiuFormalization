@@ -65,7 +65,7 @@ theorem inf_sup_le_of_sup_inf_le {α : Type u} [Lattice α]
     { (inferInstance : Lattice α) with
       le_sup_inf := by
         intro a b c
-        simpa [sup_comm] using h b c a }
+        simpa [sup_comm] using! h b c a }
   exact le_of_eq (inf_sup_left x y z)
 
 namespace Ideal
@@ -101,7 +101,7 @@ theorem span_le_total_of_sup_inf_le [IsLocalRing R]
         (_root_.Ideal.mul_mem_left _ _ (_root_.Ideal.subset_span rfl))
     obtain ⟨w, hw⟩ := htu.exists_left_inv
     have := _root_.Ideal.mul_mem_left (_root_.Ideal.span {a}) w hmem
-    simpa [← mul_assoc, hw] using this
+    simpa [← mul_assoc, hw] using! this
   · left
     have ha' : (1 - t) * a = u + t * b := by linear_combination -h1
     have hmem : (1 - t) * a ∈ _root_.Ideal.span {b} := by
@@ -110,7 +110,7 @@ theorem span_le_total_of_sup_inf_le [IsLocalRing R]
         (_root_.Ideal.mul_mem_left _ _ (_root_.Ideal.subset_span rfl))
     obtain ⟨w, hw⟩ := htu.exists_left_inv
     have := _root_.Ideal.mul_mem_left (_root_.Ideal.span {b}) w hmem
-    simpa [← mul_assoc, hw] using this
+    simpa [← mul_assoc, hw] using! this
 
 /-- **Over a local ring a distributive ideal lattice is a chain.**  Comparability
 of principal ideals propagates to all ideals. -/
@@ -185,7 +185,7 @@ theorem sup_inf_le_of_surjective {S : Type v} [CommRing S] (f : R →+* S)
     intro A B
     have hker : RingHom.ker f ≤ _root_.Ideal.comap f A ⊔ _root_.Ideal.comap f B :=
       le_sup_of_le_left fun z hz => by
-        simp [_root_.Ideal.mem_comap, (by simpa [RingHom.mem_ker] using hz : f z = 0)]
+        simp [_root_.Ideal.mem_comap, (by simpa [RingHom.mem_ker] using! hz : f z = 0)]
     have hmap : _root_.Ideal.map f (_root_.Ideal.comap f A ⊔ _root_.Ideal.comap f B) = A ⊔ B := by
       rw [_root_.Ideal.map_sup, _root_.Ideal.map_comap_of_surjective f hf,
         _root_.Ideal.map_comap_of_surjective f hf]

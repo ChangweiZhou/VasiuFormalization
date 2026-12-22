@@ -20,10 +20,10 @@ theorem nodal_coefficient_units (a b : R)
     (IsLocalRing.residue_eq_zero_iff b).mpr hb
   have hminus : IsUnit (a ^ 3 - 27 * b) := by
     apply (IsLocalRing.residue_ne_zero_iff_isUnit _).mp
-    simpa only [map_sub, map_pow, map_mul, hb', mul_zero, sub_zero] using pow_ne_zero 3 ha'
+    simpa only [map_sub, map_pow, map_mul, hb', mul_zero, sub_zero] using! pow_ne_zero 3 ha'
   have hplus : IsUnit (a ^ 3 + 216 * b) := by
     apply (IsLocalRing.residue_ne_zero_iff_isUnit _).mp
-    simpa only [map_add, map_pow, map_mul, hb', mul_zero, add_zero] using pow_ne_zero 3 ha'
+    simpa only [map_add, map_pow, map_mul, hb', mul_zero, add_zero] using! pow_ne_zero 3 ha'
   refine ⟨ha, hminus, ?_⟩
   rw [target_cFour]
   exact ha.mul hplus

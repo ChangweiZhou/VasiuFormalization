@@ -15,7 +15,7 @@ theorem closedImmersion_projection_of_graph_relation
     (γ : Z ⟶ pullback p q) [IsClosedImmersion γ]
     (hrel : γ ≫ pullback.fst p q = (γ ≫ pullback.snd p q) ≫ c) :
     IsClosedImmersion (γ ≫ pullback.snd p q) := by
-  let s : V ⟶ pullback p q := pullback.lift c (𝟙 V) (by simpa using hc)
+  let s : V ⟶ pullback p q := pullback.lift c (𝟙 V) (by simpa using! hc)
   have hs : s ≫ pullback.snd p q = 𝟙 V := pullback.lift_snd _ _ _
   haveI : IsClosedImmersion (s ≫ pullback.snd p q) := by
     rw [hs]
@@ -23,7 +23,7 @@ theorem closedImmersion_projection_of_graph_relation
   haveI : IsClosedImmersion s := IsClosedImmersion.of_comp s (pullback.snd p q)
   have hfac : (γ ≫ pullback.snd p q) ≫ s = γ := by
     apply pullback.hom_ext
-    · simpa only [Category.assoc,s,pullback.lift_fst] using hrel.symm
+    · simpa only [Category.assoc,s,pullback.lift_fst] using! hrel.symm
     · simp only [Category.assoc,hs,Category.comp_id]
   haveI : IsClosedImmersion ((γ ≫ pullback.snd p q) ≫ s) := by
     rw [hfac]

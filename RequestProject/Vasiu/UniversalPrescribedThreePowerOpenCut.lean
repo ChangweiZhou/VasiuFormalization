@@ -24,7 +24,7 @@ theorem cutMap_isOpenImmersion : IsOpenImmersion D.cutMap := by
   let P' := schemeHomOverComp t (Category.comp_id t) (universalIntrinsicFirst R)
   let Q' := schemeHomOverComp t (Category.comp_id t) (universalIntrinsicSecond R)
   letI : Etale (G.torsion 3).hom := universalAbelianScheme_torsion_etale R 3
-    (by simpa only [Nat.cast_ofNat] using coordinateThree_isUnit R)
+    (by simpa only [Nat.cast_ofNat] using! coordinateThree_isUnit R)
   have hb : G.IsDrinfeldBasisOver 3 t P Q := threePowerBasis_lowerThree R r
   have hb' : G.IsDrinfeldBasisOver 3 t P' Q' :=
     (universalIntrinsic_isDrinfeldBasis R).test_natural G (𝟙 _) t t (Category.comp_id t)
@@ -40,7 +40,7 @@ theorem cutMap_isOpenImmersion : IsOpenImmersion D.cutMap := by
   · intro Z v
     change (v ≫ P.val = v ≫ t ≫ (universalIntrinsicFirst R).val ∧
       v ≫ Q.val = v ≫ t ≫ (universalIntrinsicSecond R).val) ↔ _
-    simpa only [Category.assoc] using D.lifting_iff Z v
+    simpa only [Category.assoc] using! D.lifting_iff Z v
 
 end PrescribedThreePowerAlgebra
 end VasiuICM.StandardModularUniversalProjectiveCurve

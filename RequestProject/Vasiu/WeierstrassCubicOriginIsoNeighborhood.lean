@@ -56,7 +56,7 @@ theorem originIsoNeighborhoodOpen_contains_origin
     (originParameterInclusion W').opensRange
   apply Scheme.Hom.mem_opensRange.mpr
   refine ⟨originParameterOrigin W' a, ?_⟩
-  simpa only [Scheme.Hom.comp_apply] using
+  simpa only [Scheme.Hom.comp_apply] using!
     (congrArg (fun f : Spec (CommRingCat.of A) ⟶ projectiveScheme W' => f a)
       hsection).symm
 

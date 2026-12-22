@@ -21,7 +21,7 @@ theorem tensor_mem_diagonal_annihilator_iff (z : B ⊗[P] B) :
       (KaehlerDifferential.one_smul_sub_smul_one_mem_ideal P a)
     change z*(1 ⊗ₜ[P] a - a ⊗ₜ[P] 1) = 0 at h
     rw [mul_sub,sub_eq_zero] at h
-    simpa only [mul_comm] using h.symm
+    simpa only [mul_comm] using! h.symm
   · intro h
     rw [← KaehlerDifferential.span_range_eq_ideal]
     change z ∈ (Submodule.span (B ⊗[P] B)
@@ -30,7 +30,7 @@ theorem tensor_mem_diagonal_annihilator_iff (z : B ⊗[P] B) :
     rintro ⟨_,a,rfl⟩
     change z*(1 ⊗ₜ[P] a - a ⊗ₜ[P] 1) = 0
     rw [mul_sub,sub_eq_zero]
-    simpa only [mul_comm] using (h a).symm
+    simpa only [mul_comm] using! (h a).symm
 
 theorem tensor_mem_annihilator_iff_coinduced_linear
     (b : Module.Basis ι P B) (z : B ⊗[P] B) :

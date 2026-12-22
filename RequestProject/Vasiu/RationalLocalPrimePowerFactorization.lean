@@ -19,11 +19,11 @@ theorem rationalLocal_unit_mul_prime_pow (v : HeightOneSpectrum ℤ)
     intro h
     apply ht
     apply e.injective
-    simpa using h
+    simpa using! h
   refine ⟨(e t).valuation,
     Units.map e.symm.toRingEquiv.toRingHom.toMonoidHom (PadicInt.unitCoeff ht'), ?_⟩
   have h := congrArg e.symm (PadicInt.unitCoeff_spec ht')
-  simpa only [map_mul, map_pow, map_natCast, e.symm_apply_apply] using h
+  simpa only [map_mul, map_pow, map_natCast, e.symm_apply_apply] using! h
 
 end VasiuICM
 #print axioms VasiuICM.rationalLocal_unit_mul_prime_pow

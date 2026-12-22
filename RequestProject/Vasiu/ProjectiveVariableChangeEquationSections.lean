@@ -18,8 +18,8 @@ theorem projectiveVariableChangeIsoOfCurveEq_equationSection
       affineAlgSection W (affineEquationAlgHom W hp) := by
   refine projectiveVariableChangeIsoOfCurveEq_section W v W' h
     (affineEquationAlgHom W' hp') (affineEquationAlgHom W hp) ?_ ?_
-  · simpa only [affineEquationAlgHom_X] using hx
-  · simpa only [affineEquationAlgHom_X,affineEquationAlgHom_Y] using hy
+  · simpa only [affineEquationAlgHom_X] using! hx
+  · simpa only [affineEquationAlgHom_X,affineEquationAlgHom_Y] using! hy
 
 end VasiuICM.WeierstrassCubic
 #print axioms VasiuICM.WeierstrassCubic.projectiveVariableChangeIsoOfCurveEq_equationSection

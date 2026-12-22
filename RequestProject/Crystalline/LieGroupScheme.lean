@@ -93,7 +93,7 @@ def coordAug (G : CommGroupSchemeOver (Spec R)) : AugmentedAlgebra.{u, u} R :=
             rw [← Category.assoc (Scheme.Hom.appTop G.hom), ← Scheme.Hom.comp_appTop,
               G.one_hom]
             simp
-          simpa using congrArg (fun m : R ⟶ R => m.hom r) key } }
+          simpa using! congrArg (fun m : R ⟶ R => m.hom r) key } }
 
 /-- **The module of invariant differentials of an affine group scheme over an
 affine base**, computed from the coordinate ring: `ω(G) = I/I²` for `I` the
@@ -124,14 +124,14 @@ def coordAugMap (f : GroupSchemeHomOver G H) :
               ≫ Scheme.Hom.appTop f.toHom
               = (Scheme.ΓSpecIso R).inv ≫ Scheme.Hom.appTop G.hom := by
             rw [← Scheme.Hom.comp_appTop, f.hom_over]
-          simpa using congrArg (fun m : R ⟶ Γ(G.carrier, ⊤) => m.hom r) key }
+          simpa using! congrArg (fun m : R ⟶ Γ(G.carrier, ⊤) => m.hom r) key }
     aug_comp := fun a => by
       have key : Scheme.Hom.appTop f.toHom ≫ Scheme.Hom.appTop G.one
             ≫ (Scheme.ΓSpecIso R).hom
           = Scheme.Hom.appTop H.one ≫ (Scheme.ΓSpecIso R).hom := by
         rw [← Category.assoc (Scheme.Hom.appTop f.toHom), ← Scheme.Hom.comp_appTop,
           f.map_one]
-      simpa using congrArg (fun m : Γ(H.carrier, ⊤) ⟶ R => m.hom a) key }
+      simpa using! congrArg (fun m : Γ(H.carrier, ⊤) ⟶ R => m.hom a) key }
 
 /-- **Functoriality of `ω`** (contravariant in the group scheme). -/
 def omegaOfCoordinateRingMap (f : GroupSchemeHomOver G H) :

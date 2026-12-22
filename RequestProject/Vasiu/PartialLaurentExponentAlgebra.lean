@@ -44,7 +44,7 @@ theorem partialLaurentExponent_clear (e : partialLaurentExponent N J) :
   · have hle : (-(e.val i)).toNat ≤ n := Finset.le_sup (f := fun i : Fin N => (-(e.val i)).toNat) (Finset.mem_univ i)
     simp only [partialLaurentDenominatorExponent,hi,if_true,mul_one]
     omega
-  · simpa [partialLaurentDenominatorExponent,hi] using e.property i hi
+  · simpa [partialLaurentDenominatorExponent,hi] using! e.property i hi
 
 variable (R : Type u) [CommRing R]
 abbrev PartialLaurentRing := AddMonoidAlgebra R (partialLaurentExponent N J)

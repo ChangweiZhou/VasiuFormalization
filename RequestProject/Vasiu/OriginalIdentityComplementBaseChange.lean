@@ -23,7 +23,7 @@ theorem baseChange_identity_isPullback :
       have hh' := congrArg (fun k => k ≫ A.one) hh
       calc
         s.fst ≫ pullback.snd A.hom g ≫ g ≫ A.one = s.snd ≫ A.one := by
-          simpa only [Category.assoc] using hh'
+          simpa only [Category.assoc] using! hh'
         _ = s.fst ≫ pullback.fst A.hom g := s.condition.symm
     · simp only [Category.assoc,A.baseChange_one_comp_snd,Category.comp_id]
   · intro s
@@ -32,7 +32,7 @@ theorem baseChange_identity_isPullback :
       A.toCommGroupSchemeOver.one_hom,Category.comp_id] using hc
   · intro s m h₁ h₂
     have hh := congrArg (fun k => k ≫ pullback.snd A.hom g) h₁
-    simpa only [Category.assoc,A.baseChange_one_comp_snd,Category.comp_id] using hh
+    simpa only [Category.assoc,A.baseChange_one_comp_snd,Category.comp_id] using! hh
 
 /-- Literal inverse image of the original identity complement, with no
 identification of independently chosen model curves. -/
@@ -41,7 +41,7 @@ theorem identityComplement_baseChange :
       (A.baseChange g).identityComplement := by
   have hr : Set.range (A.baseChange g).one.base =
       (pullback.fst A.hom g).base ⁻¹' Set.range A.one.base := by
-    simpa only [Set.preimage_univ,Set.image_univ] using
+    simpa only [Set.preimage_univ,Set.image_univ] using!
       (Scheme.image_preimage_eq_of_isPullback (A.baseChange_identity_isPullback g).flip Set.univ)
   ext x
   change (¬ (pullback.fst A.hom g).base x ∈ Set.range A.one.base) ↔

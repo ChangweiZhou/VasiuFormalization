@@ -27,7 +27,7 @@ theorem smul_cotangent_eq_zero {C : Type u} [CommRing C] (I : Ideal C) {x : C} (
     x • t = 0 := by
   obtain ⟨y, rfl⟩ := I.toCotangent_surjective t
   rw [← map_smul, ← LinearMap.mem_ker, Ideal.mem_toCotangent_ker]
-  simpa [pow_two] using Ideal.mul_mem_mul hx y.2
+  simpa [pow_two] using! Ideal.mul_mem_mul hx y.2
 
 theorem formallySmooth_quotient_span_of_basis
     {R : Type u} [CommRing R] {C : Type u} [CommRing C] [Algebra R C] [Algebra.FormallySmooth R C]

@@ -121,7 +121,7 @@ theorem flat_of_component_flat {R : Type u} [CommRing R]
   classical
   refine Module.Flat.of_finset_iInf_eq_bot_of_chart_flat Finset.univ I.ideal ?_ M
     (fun i _ => hchart i)
-  simpa using I.iInf_ideal_eq_bot
+  simpa using! I.iInf_ideal_eq_bot
 
 /-- **The global base is the equalizer of an `n`-chart component family.**
 Under the distributivity law of `FamilyIdealQuotientEqualizer`, the closed

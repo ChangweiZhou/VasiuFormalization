@@ -29,7 +29,7 @@ theorem spec_ker_top_comparison {R S : CommRingCat.{u}} (f : R ⟶ S) :
     (Spec.map f).ker.ideal ⟨⊤, isAffineOpen_top (Spec R)⟩ =
       (RingHom.ker f.hom).comap (Scheme.ΓSpecIso R).hom.hom := by
   rw [Scheme.ker_of_isAffine]
-  simpa [Scheme.IdealSheafData.ofIdealTop_ideal] using
+  simpa [Scheme.IdealSheafData.ofIdealTop_ideal] using!
     spec_appTop_kernel_comparison f
 
 /-- In the native stalk the image of the geometric kernel is exactly the

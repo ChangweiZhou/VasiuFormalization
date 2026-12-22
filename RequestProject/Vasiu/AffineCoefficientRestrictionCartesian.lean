@@ -37,7 +37,7 @@ theorem affineCoefficientRestriction_isPullback :
     · simp only [Category.assoc,affineCoefficientBaseChangeMap_snd]
   apply (IsPullback.paste_vert_iff
     (affineCoefficientBaseChangeMap_isPullback p q f hf E) htop).mp
-  simpa only [affineCoefficientBaseChangeMap_fst] using
+  simpa only [affineCoefficientBaseChangeMap_fst] using!
     (affineCoefficientBaseChangeMap_isPullback ((f ⁻¹ᵁ U).ι ≫ p) (U.ι ≫ q)
       (f ∣_ U) (coefficientRestriction_over p q f hf U) E).paste_vert
         (isPullback_morphismRestrict f U)

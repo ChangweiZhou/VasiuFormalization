@@ -143,7 +143,7 @@ p2m_export "PeriodPair" "kw_analyticOrderAt_weierstrassP_sub_self_ne_top"
 private theorem _root_.PeriodPair.kw_analyticOrderAt_derivWeierstrassP {c : ℂ} (hc : c ∉ L.lattice) :
     analyticOrderAt ℘'[L] c + 1 = analyticOrderAt (fun z => ℘[L] z - ℘[L] c) c := by
   have hP : AnalyticAt ℂ ℘[L] c := L.analyticOnNhd_weierstrassP c hc
-  simpa [L.deriv_weierstrassP] using hP.analyticOrderAt_deriv_add_one
+  simpa [L.deriv_weierstrassP] using! hP.analyticOrderAt_deriv_add_one
 
 p2m_export "PeriodPair" "kw_analyticOrderAt_derivWeierstrassP"
 
@@ -173,7 +173,7 @@ private theorem _root_.PeriodPair.sub_fract_mem_lattice (z : ℂ) : z - ZSpan.fr
   rw [L.lattice_eq_span_range_basis]
   have h := (ZSpan.fract_eq_fract L.basis (ZSpan.fract L.basis z) z).mp
     (by rw [ZSpan.fract_eq_self.mpr (ZSpan.fract_mem_fundamentalDomain L.basis z)])
-  simpa [neg_add_eq_sub] using h
+  simpa [neg_add_eq_sub] using! h
 
 p2m_export "PeriodPair" "sub_fract_mem_lattice"
 
@@ -211,7 +211,7 @@ private theorem _root_.PeriodPair.toPoint_add_mem (h : L.DiscriminantNeZero) (z 
     L.toPoint h (z + l) = L.toPoint h z := by
   by_cases hz : z ∈ L.lattice
   · rw [L.toPoint_of_mem h hz, L.toPoint_of_mem h (add_mem hz hl)]
-  · have hzl : z + l ∉ L.lattice := fun hmem => hz (by simpa using sub_mem hmem hl)
+  · have hzl : z + l ∉ L.lattice := fun hmem => hz (by simpa using! sub_mem hmem hl)
     rw [L.toPoint_of_notMem h hz, L.toPoint_of_notMem h hzl]
     have hP : ℘[L] (z + l) = ℘[L] z := L.weierstrassP_add_coe z ⟨l, hl⟩
     have hP' : ℘'[L] (z + l) = ℘'[L] z := L.derivWeierstrassP_add_coe z ⟨l, hl⟩
@@ -224,7 +224,7 @@ private theorem _root_.PeriodPair.toPoint_neg (h : L.DiscriminantNeZero) (z : �
     L.toPoint h (-z) = -L.toPoint h z := by
   by_cases hz : z ∈ L.lattice
   · rw [L.toPoint_of_mem h hz, L.toPoint_of_mem h (neg_mem hz)]; rfl
-  · have hnz : -z ∉ L.lattice := fun hmem => hz (by simpa using neg_mem hmem)
+  · have hnz : -z ∉ L.lattice := fun hmem => hz (by simpa using! neg_mem hmem)
     rw [L.toPoint_of_notMem h hz, L.toPoint_of_notMem h hnz,
       WeierstrassCurve.Affine.Point.neg_some]
     simp only [WeierstrassCurve.Affine.Point.some.injEq]
@@ -401,7 +401,7 @@ private theorem _root_.PeriodPair.kw_weierstrassP_surjective (x₀ : ℂ) : ∃ 
     intro l hl z
     by_cases hz : z ∈ L.lattice
     · rw [hGmem z hz, hGmem (z + l) (add_mem hz hl)]
-    · have hzl : z + l ∉ L.lattice := fun h => hz (by simpa using sub_mem h hl)
+    · have hzl : z + l ∉ L.lattice := fun h => hz (by simpa using! sub_mem h hl)
       rw [hGcompl z hz, hGcompl (z + l) hzl, L.weierstrassP_add_coe z ⟨l, hl⟩]
 
   have hne : ∀ z ∉ L.lattice, ℘[L] z - x₀ ≠ 0 := fun z hz => sub_ne_zero.mpr (hno z hz)
@@ -515,7 +515,7 @@ variable (L : PeriodPair) {w : ℂ}
 private theorem _root_.PeriodPair.kw_hasDerivAt_weierstrassP_add {z : ℂ} (hzw : z + w ∉ L.lattice) :
     HasDerivAt (fun u => ℘[L] (u + w)) (℘'[L] (z + w)) z := by
   have h := (L.analyticOnNhd_weierstrassP (z + w) hzw).differentiableAt.hasDerivAt
-  simpa [L.deriv_weierstrassP] using h.comp_add_const z w
+  simpa [L.deriv_weierstrassP] using! h.comp_add_const z w
 
 p2m_export "PeriodPair" "kw_hasDerivAt_weierstrassP_add"
 
@@ -523,7 +523,7 @@ private theorem _root_.PeriodPair.kw_add_notMem_mem_nhds_zero (hw : w ∉ L.latt
     {u : ℂ | u + w ∉ L.lattice} ∈ 𝓝 (0 : ℂ) :=
   IsOpen.mem_nhds
     (L.isClosed_lattice.isOpen_compl.preimage (continuous_id.add continuous_const))
-    (by simpa using hw)
+    (by simpa using! hw)
 
 p2m_export "PeriodPair" "kw_add_notMem_mem_nhds_zero"
 
@@ -534,7 +534,7 @@ private theorem _root_.PeriodPair.kw_analyticAt_weierstrassP_add_zero (hw : w �
     exact (L.kw_hasDerivAt_weierstrassP_add hu).differentiableAt.differentiableWithinAt
   exact (hd.analyticOnNhd
     (L.isClosed_lattice.isOpen_compl.preimage (continuous_id.add continuous_const)))
-    0 (by simpa using hw)
+    0 (by simpa using! hw)
 
 p2m_export "PeriodPair" "kw_analyticAt_weierstrassP_add_zero"
 
@@ -707,8 +707,8 @@ private theorem _root_.PeriodPair.kw_addCoreE_order_ge_four :
     natCast_le_analyticOrderAt_iff_iteratedDeriv_eq_zero (L.kw_analyticAt_addCoreE hw)]
   intro i hi
   interval_cases i
-  · simpa [iteratedDeriv_zero] using L.kw_addCoreE_zero
-  · simpa [iteratedDeriv_one] using L.kw_deriv_addCoreE_zero hw
+  · simpa [iteratedDeriv_zero] using! L.kw_addCoreE_zero
+  · simpa [iteratedDeriv_one] using! L.kw_deriv_addCoreE_zero hw
   · have : iteratedDeriv 2 (L.kwAddCoreE w) = deriv (deriv (L.kwAddCoreE w)) := by
       rw [iteratedDeriv_succ, iteratedDeriv_one]
     rw [this]; exact L.kw_deriv2_addCoreE_zero hw
@@ -968,7 +968,7 @@ p2m_export "PeriodPair" "kw_sq_mul_weierstrassP_add_eq"
 private theorem _root_.PeriodPair.kw_addΦ_removable_at_neg (hw : w ∉ L.lattice) :
     ∃ B, AnalyticAt ℂ B (-w) ∧ L.kwAddΦ w =ᶠ[𝓝[≠] (-w)] B := by
 
-  have hnw : -w ∉ L.lattice := fun h => hw (by simpa using neg_mem h)
+  have hnw : -w ∉ L.lattice := fun h => hw (by simpa using! neg_mem h)
   have hPw : ℘[L] (-w) = ℘[L] w := L.weierstrassP_neg w
   have hP_an : AnalyticAt ℂ (fun z => ℘[L] z - ℘[L] w) (-w) :=
     (L.analyticOnNhd_weierstrassP (-w) hnw).sub analyticAt_const
@@ -1027,13 +1027,13 @@ private theorem _root_.PeriodPair.kw_elliptic_Liouville_zero (hw : w ∉ L.latti
     intro l hl u
     by_cases h1 : u ∈ L.lattice
     · simp only [Φext, if_pos h1, if_pos (add_mem h1 hl)]
-    have h1' : u + l ∉ L.lattice := fun h => h1 (by simpa using sub_mem h hl)
+    have h1' : u + l ∉ L.lattice := fun h => h1 (by simpa using! sub_mem h hl)
     by_cases h2 : u + w ∈ L.lattice
     · have h2' : u + l + w ∈ L.lattice := by
         rw [show u + l + w = u + w + l from by ring]; exact add_mem h2 hl
       simp only [Φext, if_neg h1, if_neg h1', if_pos h2, if_pos h2']
     · have h2' : u + l + w ∉ L.lattice := fun h => h2 (by
-        rw [show u + l + w = u + w + l from by ring] at h; simpa using sub_mem h hl)
+        rw [show u + l + w = u + w + l from by ring] at h; simpa using! sub_mem h hl)
       rw [hΦD u ⟨h1, h2⟩, hΦD (u + l) ⟨h1', h2'⟩, hHper l hl u]
 
   have hDdiff : DifferentiableOn ℂ Φext (L.kwAddΦDomain w) :=
@@ -1062,7 +1062,7 @@ private theorem _root_.PeriodPair.kw_elliptic_Liouville_zero (hw : w ∉ L.latti
     exact ((differentiableOn_compl_singleton_and_continuousAt_iff hs_nhds).mp
       ⟨hs_diff ▸ hDdiff.mono inter_subset_left, hcont⟩).differentiableAt hs_nhds
 
-  have hnw : -w ∉ L.lattice := fun h => hw (by simpa using neg_mem h)
+  have hnw : -w ∉ L.lattice := fun h => hw (by simpa using! neg_mem h)
   have hdiff_nw : DifferentiableAt ℂ Φext (-w) := by
     set s := (L.lattice : Set ℂ)ᶜ ∩ ({u | u + w ∈ L.lattice} \ {-w})ᶜ with hs_def
     have hs_nhds : s ∈ 𝓝 (-w) := by
@@ -1231,7 +1231,7 @@ private theorem _root_.PeriodPair.kw_addΨCoreE_order_ge_three (hw : w ∉ L.lat
   intro i hi
   interval_cases i
   · simp [kwAddΨCoreE]
-  · simp only [iteratedDeriv_one, (hEΨ' 0 (by simpa using hw)).deriv, zero_mul, zero_add,
+  · simp only [iteratedDeriv_one, (hEΨ' 0 (by simpa using! hw)).deriv, zero_mul, zero_add,
       add_zero, _root_.neg_add_cancel]
   · have : iteratedDeriv 2 (L.kwAddΨCoreE w) = deriv (deriv (L.kwAddΨCoreE w)) := by
       rw [iteratedDeriv_succ, iteratedDeriv_one]
@@ -1312,12 +1312,12 @@ private theorem _root_.PeriodPair.kw_addΨ_removable_at_neg (hw : w ∉ L.lattic
   refine ⟨fun z => -B₀ (-z - w), ?_, ?_⟩
   · have hinner : AnalyticAt ℂ (fun z : ℂ => -z - w) (-w) :=
       (analyticAt_neg.mpr analyticAt_id).sub analyticAt_const
-    exact (AnalyticAt.comp (by simpa using hB₀_an) hinner).neg
+    exact (AnalyticAt.comp (by simpa using! hB₀_an) hinner).neg
   ·
     have hmap : Tendsto (fun z : ℂ => -z - w) (𝓝[≠] (-w)) (𝓝[≠] (0 : ℂ)) := by
       refine tendsto_nhdsWithin_of_tendsto_nhds_of_eventually_within _ ?_ ?_
       · have hc : Continuous (fun z : ℂ => -z - w) := by continuity
-        simpa using (hc.tendsto (-w)).mono_left nhdsWithin_le_nhds
+        simpa using! (hc.tendsto (-w)).mono_left nhdsWithin_le_nhds
       · filter_upwards [self_mem_nhdsWithin] with z hz
         simp only [mem_compl_iff, mem_singleton_iff] at hz ⊢
         exact fun h => hz (by linear_combination -h)

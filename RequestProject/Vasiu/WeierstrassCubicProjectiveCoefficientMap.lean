@@ -85,7 +85,7 @@ private theorem coefficientAway_comp_awayMap_of_eq {e : ℕ}
     (coefficientAway W f x q hxq).comp (awayMap (degree W) hdeg hx) =
       (awayMap (degree (W.map f))
         (show v ∈ degree (W.map f) e from by
-          simpa only [hr] using coordinateCoefficientMap_mem_degree W f hdeg)
+          simpa only [hr] using! coordinateCoefficientMap_mem_degree W f hdeg)
         hq).comp (coefficientAway W f s t hs) := by
   subst hx
   subst hq
@@ -99,7 +99,7 @@ private theorem coefficient_spec_transition {e : ℕ}
     (hx : x = s * r) (hq : q = t * v) :
     Spec.map (CommRingCat.ofHom (awayMap (degree (W.map f))
         (show v ∈ degree (W.map f) e from by
-          simpa only [hr] using coordinateCoefficientMap_mem_degree W f hdeg) hq)) ≫
+          simpa only [hr] using! coordinateCoefficientMap_mem_degree W f hdeg) hq)) ≫
         Spec.map (CommRingCat.ofHom (coefficientAway W f s t hs)) =
       Spec.map (CommRingCat.ofHom (coefficientAway W f x q hxq)) ≫
         Spec.map (CommRingCat.ofHom (awayMap (degree W) hdeg hx)) := by
@@ -118,7 +118,7 @@ private theorem coefficientLocalMap_transition {m n : ℕ}
     (hx : x = s * r) (hq : q = t * v) :
     Spec.map (CommRingCat.ofHom (awayMap (degree (W.map f))
         (show v ∈ degree (W.map f) n from by
-          simpa only [hr] using coordinateCoefficientMap_mem_degree W f hrdeg) hq)) ≫
+          simpa only [hr] using! coordinateCoefficientMap_mem_degree W f hrdeg) hq)) ≫
         coefficientLocalMap W f s t hsdeg hm hs =
       coefficientLocalMap W f x q (hx ▸ SetLike.mul_mem_graded hsdeg hrdeg)
         (hm.trans_le (Nat.le_add_right m n)) hxq := by

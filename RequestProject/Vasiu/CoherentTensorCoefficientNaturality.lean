@@ -56,7 +56,7 @@ theorem coherentSquareTensorMap_coefficient_naturality
           (tensorRightCoefficientAlgHom_square R S f g l r h) ((b ⊗ₜ[R] s) ⊗ₜ[A ⊗[R] S] 1)
       simp only [hleft,tensorRightCoefficientAlgHom_tmul,coherentSquareTensorMap_tmul,
         map_one,mul_one]
-    | add x y hx hy => simpa only [map_add] using congrArg₂ (· + ·) hx hy
+    | add x y hx hy => simpa only [map_add] using! congrArg₂ (· + ·) hx hy
   · apply RingHom.ext
     intro z
     induction z using TensorProduct.induction_on with
@@ -70,7 +70,7 @@ theorem coherentSquareTensorMap_coefficient_naturality
           (tensorRightCoefficientAlgHom_square R S f g l r h) (1 ⊗ₜ[A ⊗[R] S] (c ⊗ₜ[R] s))
       simp only [hright,tensorRightCoefficientAlgHom_tmul,coherentSquareTensorMap_tmul,
         map_one,one_mul]
-    | add x y hx hy => simpa only [map_add] using congrArg₂ (· + ·) hx hy
+    | add x y hx hy => simpa only [map_add] using! congrArg₂ (· + ·) hx hy
 
 end VasiuICM
 #print axioms VasiuICM.coherentSquareTensorMap_coefficient_naturality

@@ -12,7 +12,7 @@ variable {R S : Type u} [CommRing R] [CommRing S]
 theorem nativeCubicBaseChange_hom_coefficientMap :
     (nativeCubicBaseChangeOfCurveEq W f (W.map f) rfl).hom ≫ projectiveCoefficientMap W f =
       pullback.fst (structureMorphism W) (Spec.map (CommRingCat.ofHom f)) := by
-  simpa only [Category.comp_id] using
+  simpa only [Category.comp_id] using!
     (nativeModelCoefficientRestrictionIso_hom_coefficientMap
       (structureMorphism W) W (Iso.refl _) (by simp) f)
 

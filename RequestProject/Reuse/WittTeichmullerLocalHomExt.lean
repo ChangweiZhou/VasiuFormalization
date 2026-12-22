@@ -27,6 +27,6 @@ theorem wittTeichmullerLocalHom_ext (hp : (p:A) ∈ IsLocalRing.maximalIdeal A)
     change q (f a-g a) = 0
     rw [map_sub, sub_eq_zero]
     exact RingHom.congr_fun he a
-  simpa only [SModEq.zero, Ideal.smul_eq_mul, Ideal.mul_top] using hm
+  simpa only [SModEq.zero, Ideal.smul_eq_mul, Ideal.mul_top] using! hm
 
 end VasiuICM

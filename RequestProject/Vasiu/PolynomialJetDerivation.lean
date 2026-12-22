@@ -23,7 +23,7 @@ def jetReduction (N : ℕ) :
     (Polynomial K ⧸ xPowerIdeal K (N + 1)) →ₐ[K]
       (Polynomial K ⧸ xPowerIdeal K N) :=
   Ideal.quotientMapₐ (xPowerIdeal K N) (AlgHom.id K (Polynomial K))
-    (by simpa using xPowerIdeal_succ_le K N)
+    (by simpa using! xPowerIdeal_succ_le K N)
 
 @[simp] theorem jetReduction_mk (N : ℕ) (p : Polynomial K) :
     jetReduction K N (Ideal.Quotient.mk (xPowerIdeal K (N + 1)) p) =

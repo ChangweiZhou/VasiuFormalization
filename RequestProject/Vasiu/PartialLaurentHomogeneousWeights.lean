@@ -43,7 +43,7 @@ theorem partialLaurentWeightZero_homogeneousNumerator
   simp only [map_add,map_nsmul,he,zero_add,partialLaurentWeight_denominator,
     partialLaurentWeight_natExponent,nsmul_eq_mul] at hw
   apply Int.ofNat_inj.mp
-  simpa only [Nat.cast_mul] using hw.symm
+  simpa only [Nat.cast_mul] using! hw.symm
 
 end VasiuICM
 #print axioms VasiuICM.partialLaurentPolynomialMap_homogeneous

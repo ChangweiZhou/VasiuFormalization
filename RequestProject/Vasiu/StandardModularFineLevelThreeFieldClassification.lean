@@ -566,7 +566,7 @@ theorem exists_param_of_deuring {a1 a3 x y : K}
     linear_combination v ^ 6 * hcurve
   have hA3' : -3 * (v ^ 2 * x) ^ 2 - (v ^ 3 * y - v ^ 2 * x)
       - 3 * (v ^ 3 * y - v ^ 2 * x) * (v ^ 2 * x) = v ^ 3 * a3 := by
-    simpa only [paramA3] using hA3
+    simpa only [paramA3] using! hA3
   have hquad : 3 * (v ^ 3 * y - v ^ 2 * x) ^ 2
       + 3 * (v ^ 3 * y - v ^ 2 * x) * (v ^ 2 * x) + (v ^ 2 * x) ^ 2 = 0 := by
     have h : (v ^ 2 * x) * (3 * (v ^ 3 * y - v ^ 2 * x) ^ 2

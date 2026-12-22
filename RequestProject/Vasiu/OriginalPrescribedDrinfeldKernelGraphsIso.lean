@@ -41,7 +41,7 @@ theorem originalReductionKernelGraphs_isIso :
     apply hunique C'
     have hh := congrArg (fun z => z ≫ pullback.snd f f) hC'
     dsimp only [f,w] at hh ⊢
-    simpa only [Category.assoc,originalReductionKernelGraph_snd] using hh
+    simpa only [Category.assoc,originalReductionKernelGraph_snd] using! hh
 
 def originalReductionKernelGraphsIso :
     (∐ fun _ : drinfeldReductionKernel hij => Spec (CommRingCat.of E.carrier)) ≅

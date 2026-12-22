@@ -24,7 +24,7 @@ def AwayRationalDrinfeldIndex.toRational {p : ℕ} (i : AwayRationalDrinfeldInde
     ThreeDivisibleUnitDrinfeldLevel ℚ :=
   ⟨⟨i.val, i.two_le, by
       have hn : (i.val : ℚ) ≠ 0 := Nat.cast_ne_zero.mpr (by have h := i.two_le; omega)
-      simpa only [map_natCast] using (isUnit_iff_ne_zero.mpr hn).map (algebraMap ℚ (CoordinateRing ℚ))⟩,
+      simpa only [map_natCast] using! (isUnit_iff_ne_zero.mpr hn).map (algebraMap ℚ (CoordinateRing ℚ))⟩,
     i.three_dvd⟩
 
 def awayRationalNumericalIndexFunctor (p : ℕ) :
@@ -51,7 +51,7 @@ def originalIndexToRational (R : Type) [CommRing R]
     (i : ThreeDivisibleUnitDrinfeldLevel R) : ThreeDivisibleUnitDrinfeldLevel ℚ :=
   ⟨⟨i.val.val, i.val.two_le, by
       have hn : (i.val.val : ℚ) ≠ 0 := Nat.cast_ne_zero.mpr (by have := i.val.two_le; omega)
-      simpa only [map_natCast] using (isUnit_iff_ne_zero.mpr hn).map (algebraMap ℚ (CoordinateRing ℚ))⟩,
+      simpa only [map_natCast] using! (isUnit_iff_ne_zero.mpr hn).map (algebraMap ℚ (CoordinateRing ℚ))⟩,
     i.property⟩
 
 def originalIndexToRationalFunctor (R : Type) [CommRing R] :

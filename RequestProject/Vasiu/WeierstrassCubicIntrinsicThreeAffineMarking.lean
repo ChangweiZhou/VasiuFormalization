@@ -49,8 +49,8 @@ theorem isLevelPStructure_of_affineIntrinsicThreeBasis
   refine ⟨affineCoordinateAlgHom_equation W f, affineCoordinateAlgHom_equation W g,
     prePsi_three_eq_zero_of_double_eq_inverse W f hpUnit hpDouble,
     prePsi_three_eq_zero_of_double_eq_inverse W g hqUnit hqDouble, ?_, ?_⟩
-  · simpa only [affineCoordinateMarking, indepElt_three] using hxUnit
-  · simpa only [affineCoordinateMarking, indepElt_three, neg_sub] using hxUnit.neg
+  · simpa only [affineCoordinateMarking, indepElt_three] using! hxUnit
+  · simpa only [affineCoordinateMarking, indepElt_three, neg_sub] using! hxUnit.neg
 
 end VasiuICM.WeierstrassCubic
 

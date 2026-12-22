@@ -221,7 +221,7 @@ theorem cls_ne_zero_iff {x : Π j, L j} : cls L 𝔘 x ≠ 0 ↔ ∀ᶠ j in �
 variable (L 𝔘) in
 theorem isField_uProd : IsField (UProd L 𝔘) where
   exists_pair_ne := ⟨0, 1, fun h => by
-    have h' : cls L 𝔘 0 = cls L 𝔘 1 := by simpa using h
+    have h' : cls L 𝔘 0 = cls L 𝔘 1 := by simpa using! h
     rw [cls_eq_cls_iff] at h'
     obtain ⟨j, hj⟩ := h'.exists
     exact zero_ne_one hj⟩
@@ -282,7 +282,7 @@ def saturation {R M : Type*} [CommRing R] [IsDomain R] [Field M] (φ : R →+* M
     refine ⟨r * t, mul_ne_zero hr ht, ?_⟩
     have : φ (r * t) * (x * y) = (φ r * x) * (φ t * y) := by rw [map_mul]; ring
     rw [this]; exact mul_mem hx hy
-  one_mem' := ⟨1, one_ne_zero, by simpa only [map_one, one_mul] using hR 1⟩
+  one_mem' := ⟨1, one_ne_zero, by simpa only [map_one, one_mul] using! hR 1⟩
   add_mem' := by
     rintro x y ⟨r, hr, hx⟩ ⟨t, ht, hy⟩
     refine ⟨r * t, mul_ne_zero hr ht, ?_⟩
@@ -294,8 +294,8 @@ def saturation {R M : Type*} [CommRing R] [IsDomain R] [Field M] (φ : R →+* M
     exact ⟨r, hr, by rw [mul_neg]; exact neg_mem hx⟩
   mem_or_inv_mem' x := by
     rcases hV x with h | h
-    · exact Or.inl ⟨1, one_ne_zero, by simpa using h⟩
-    · exact Or.inr ⟨1, one_ne_zero, by simpa using h⟩
+    · exact Or.inl ⟨1, one_ne_zero, by simpa using! h⟩
+    · exact Or.inr ⟨1, one_ne_zero, by simpa using! h⟩
 
 end Ultra
 

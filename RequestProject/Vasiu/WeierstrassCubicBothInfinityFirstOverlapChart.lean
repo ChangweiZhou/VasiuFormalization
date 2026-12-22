@@ -193,7 +193,7 @@ theorem bothInfinityFirstAffineYInv_spec :
     bothInfinityFirstAffineCoordinates W 1*bothInfinityFirstAffineYInv W = 1 := by
   have h := congrArg (bothInfinityFirstAffineMap W)
     (IsLocalization.Away.mul_invSelf (S := BothInfinityRing W) (bothInfinityCoordinates W 1))
-  simpa only [RingHom.map_mul, RingHom.map_one] using h
+  simpa only [RingHom.map_mul, RingHom.map_one] using! h
 
 def bothInfinityFirstAffineOutput : YAffineRing W →+* BothInfinityFirstAffineRing W :=
   (bothInfinityFirstAffineMap W).comp (bothInfinitySumRingHom W)

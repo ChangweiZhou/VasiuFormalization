@@ -25,7 +25,7 @@ theorem affinePointToSection_nsmul (n : ℕ) (P : W.toAffine.Point) :
       affinePointToSection W (n • P) := by
   induction n with
   | zero =>
-    simpa only [RelativeGroupLaw.nsmul_zero, zero_nsmul] using
+    simpa only [RelativeGroupLaw.nsmul_zero, zero_nsmul] using!
       (affinePointToSection_zero_eq W).symm
   | succ n ih =>
     rw [RelativeGroupLaw.nsmul_succ, ih, affinePointToSection_add, succ_nsmul]
@@ -59,7 +59,7 @@ theorem affineTorsionToKernelSection_bijective (n : ℕ) :
     apply affinePointToSection_injective W
     apply Subtype.ext
     have h' := congrArg (fun p => p.1 ≫ (G).torsionIncl n) h
-    simpa only [affineTorsionToKernelSection_incl] using h'
+    simpa only [affineTorsionToKernelSection_incl] using! h'
   · intro q
     let p : SchemeHomOver (𝟙 S) (G).hom :=
       ⟨q.1 ≫ (G).torsionIncl n, by

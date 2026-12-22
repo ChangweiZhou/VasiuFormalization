@@ -156,7 +156,7 @@ theorem surjective_of_approximation [IsLocalRing S] (f : R →+* S) (m : Ideal R
     intro k r
     by_cases h : s - f r ∈ Ideal.map f (m ^ k)
     · obtain ⟨d, hd, hd2⟩ := hstep k (s - f r) h
-      refine ⟨r + d, fun _ => ⟨by simpa using hd, ?_⟩⟩
+      refine ⟨r + d, fun _ => ⟨by simpa using! hd, ?_⟩⟩
       have hrd : s - f (r + d) = (s - f r) - f d := by rw [map_add]; ring
       rw [hrd]; exact hd2
     · exact ⟨r, fun h' => absurd h' h⟩
@@ -181,7 +181,7 @@ theorem surjective_of_approximation [IsLocalRing S] (f : R →+* S) (m : Ideal R
   obtain ⟨L, hL⟩ := hR.prec' u (by
     intro i j hij
     rw [SModEq.sub_mem, htop]
-    simpa using Submodule.neg_mem _ (cauchy i j hij))
+    simpa using! Submodule.neg_mem _ (cauchy i j hij))
   refine ⟨L, ?_⟩
   have hfin : ∀ n, s - f L ∈ Ideal.map f (m ^ n) := by
     intro n
@@ -197,7 +197,7 @@ theorem surjective_of_approximation [IsLocalRing S] (f : R →+* S) (m : Ideal R
     have h2 : Ideal.map f (m ^ n) ≤ (maximalIdeal S) ^ n := by
       rw [Ideal.map_pow]
       exact Ideal.pow_right_mono hmle n
-    simpa [smul_eq_mul, Ideal.mul_top] using h2 (hfin n)
+    simpa [smul_eq_mul, Ideal.mul_top] using! h2 (hfin n)
   exact (sub_eq_zero.mp hzero).symm
 
 /-- **The corrected Cohen/Nakayama input of Proposition `prop:completed-local`, as a

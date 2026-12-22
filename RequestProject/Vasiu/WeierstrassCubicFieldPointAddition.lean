@@ -28,7 +28,7 @@ private theorem affineEquationSection_add_secant {x₁ x₂ y₁ y₂ : F}
       (affinePointToSection W (.some h₁ + .some h₂)).1 := by
   rw [WeierstrassCurve.Affine.Point.add_of_X_ne hx, affinePointToSection_some]
   apply affineAlgSection_add_secant
-  · simpa only [affineEquationAlgHom_X] using (sub_ne_zero.mpr hx).isUnit
+  · simpa only [affineEquationAlgHom_X] using! (sub_ne_zero.mpr hx).isUnit
   · simp only [affineEquationAlgHom_X, affineEquationAlgHom_Y,
       WeierstrassCurve.Affine.slope_of_X_ne hx, WeierstrassCurve.Affine.addX]
     field_simp [sub_ne_zero.mpr hx]
@@ -65,7 +65,7 @@ private theorem affineEquationSection_double {x y : F}
     rw [hs, div_mul_cancel₀ _ hd]
   rw [WeierstrassCurve.Affine.Point.add_self_of_Y_ne hy, affinePointToSection_some]
   apply affineAlgSection_double_tangent
-  · simpa only [affineEquationAlgHom_X, affineEquationAlgHom_Y] using hd.isUnit
+  · simpa only [affineEquationAlgHom_X, affineEquationAlgHom_Y] using! hd.isUnit
   · simp only [affineEquationAlgHom_X, affineEquationAlgHom_Y,
       WeierstrassCurve.Affine.addX]
     change (s ^ 2 + W.a₁ * s - W.a₂ - x - x + 2 * x + W.a₂) * d ^ 2 =

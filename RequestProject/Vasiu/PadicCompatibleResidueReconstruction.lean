@@ -24,7 +24,7 @@ theorem padicCompatibleResidues_exists {q : ℕ} [Fact q.Prime]
   refine ⟨PadicInt.ofIntSeq f (PadicInt.isCauSeq_padicNorm_of_pow_dvd_sub f q hi),?_⟩
   intro k
   rw [PadicInt.toZModPow_ofIntSeq_of_pow_dvd_sub f q hi k]
-  simpa only [f,Int.cast_natCast] using ZMod.natCast_zmod_val (a k)
+  simpa only [f,Int.cast_natCast] using! ZMod.natCast_zmod_val (a k)
 
 end VasiuICM
 #print axioms VasiuICM.padicCompatibleResidues_exists

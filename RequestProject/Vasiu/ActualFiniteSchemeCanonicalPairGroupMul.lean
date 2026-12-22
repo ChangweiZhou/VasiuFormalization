@@ -31,8 +31,8 @@ theorem schemeCanonicalPairIso_literal_mul (a b : P) :
     ((((M a).model.toCommGroupSchemeOver).baseChange (W.schemePatchBaseMap D a)).baseChange (W.schemePairLeftBase D a b)).mul ≫ (W.schemeCanonicalPairIso D a b).hom =
       pullback.map ((((M a).model.toCommGroupSchemeOver).baseChange (W.schemePatchBaseMap D a)).baseChange (W.schemePairLeftBase D a b)).hom ((((M a).model.toCommGroupSchemeOver).baseChange (W.schemePatchBaseMap D a)).baseChange (W.schemePairLeftBase D a b)).hom ((((M b).model.toCommGroupSchemeOver).baseChange (W.schemePatchBaseMap D b)).baseChange (W.schemePairRightBase D a b)).hom ((((M b).model.toCommGroupSchemeOver).baseChange (W.schemePatchBaseMap D b)).baseChange (W.schemePairRightBase D a b)).hom
         (W.schemeCanonicalPairIso D a b).hom (W.schemeCanonicalPairIso D a b).hom (𝟙 _)
-        (by simpa using (W.schemeCanonicalPairIso_literal_over D a b).symm)
-        (by simpa using (W.schemeCanonicalPairIso_literal_over D a b).symm) ≫ ((((M b).model.toCommGroupSchemeOver).baseChange (W.schemePatchBaseMap D b)).baseChange (W.schemePairRightBase D a b)).mul := by
+        (by simpa using! (W.schemeCanonicalPairIso_literal_over D a b).symm)
+        (by simpa using! (W.schemeCanonicalPairIso_literal_over D a b).symm) ≫ ((((M b).model.toCommGroupSchemeOver).baseChange (W.schemePatchBaseMap D b)).baseChange (W.schemePairRightBase D a b)).mul := by
   letI : Epi (W.schemePatchPairLeftOriginalMap D a b) := W.schemePatchPairLeftOriginalMap_epi D a b
   have hb := actualLocalizedCanonicalProjection_fpqc R i (s a*s b) D.stage
   letI : Flat (W.schemePairFullMap D a b) := hb.1

@@ -49,7 +49,7 @@ theorem positiveDiagonalPeriodTrace_periodic_small :
   rw [he]
   apply cyclic_sum_range (f := fun k : ℕ => (periodPair J).weierstrassP (z + (k:ℂ)/(d:ℂ))) d
   have hdC : (d:ℂ) ≠ 0 := Nat.cast_ne_zero.mpr (Nat.ne_of_gt hd)
-  simpa [hdC] using (periodPair J).weierstrassP_add_coe z
+  simpa [hdC] using! (periodPair J).weierstrassP_add_coe z
     ⟨1, (periodPair J).ω₁_mem_lattice⟩
 
 include hd in
@@ -63,7 +63,7 @@ theorem positiveDiagonalPeriodTrace_periodic_tau :
   intro k hk
   have h := (periodPair J).weierstrassP_add_coe (z+(k.val:ℂ)/(d:ℂ))
     ⟨period J, (periodPair J).ω₂_mem_lattice⟩
-  simpa only [add_assoc, add_left_comm, add_comm] using h
+  simpa only [add_assoc, add_left_comm, add_comm] using! h
 
 /-- The trace is periodic under every element of the cyclic kernel preimage. -/
 theorem positiveDiagonalPeriodTrace_periodic_of_target

@@ -111,10 +111,10 @@ theorem smooth_normal_unipotent_closedSubgroup_eq_trivial_via
   have hMqMem : M q ∈ S := ⟨q, hqMem, rfl⟩
   have hMqOne : M q = 1 := by
     have : M q ∈ (⊥ : Subgroup (GL2Point B)) := hS ▸ hMqMem
-    simpa using this
+    simpa using! this
   have hqOne : q = 1 := by
     apply M.injective
-    simpa using hMqOne
+    simpa using! hMqOne
   have hqApply (a : G.Coord) :
       H.ideal.mkAlgHom a =
         algebraMap K B (Coalgebra.counit (R := K) a) := by

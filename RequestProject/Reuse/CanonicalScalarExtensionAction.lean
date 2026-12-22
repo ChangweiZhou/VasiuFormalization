@@ -16,7 +16,7 @@ theorem scalarExtensionTarget_smul (b b' : B) (m : M) :
 
 theorem scalarExtensionTarget_balance (a : A) (b : B) (m : M) :
     (algebraMap A B a * b) ⊗ₜ[A] m = b ⊗ₜ[A] (a • m) := by
-  simpa only [Algebra.smul_def] using (TensorProduct.smul_tmul a b m)
+  simpa only [Algebra.smul_def] using! (TensorProduct.smul_tmul a b m)
 
 theorem scalarExtensionTarget_cyclicAnnihilator [Module.Flat A B] (c : M) :
     letI := scalarExtensionTargetModule A B M

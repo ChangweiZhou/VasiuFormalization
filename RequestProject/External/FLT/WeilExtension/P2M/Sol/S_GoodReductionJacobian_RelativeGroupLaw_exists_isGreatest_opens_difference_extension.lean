@@ -324,12 +324,12 @@ theorem main (G : RelativeGroupLaw R f) [IsSeparated f]
       constructor
       · have e : (pullback.fst t t).base (u.domain.ι.base (a.base s)) = V.ι.base (b.base s) := by
           have e0 := congrArg (fun k => k.base s) hb
-          simpa using e0
+          simpa using! e0
         show (pullback.fst t t).base (u.domain.ι.base (a.base s)) ∈ V
         rw [e]; exact mem_opens_of_base V _
       · have e : (pullback.snd t t).base (u.domain.ι.base (a.base s)) = V.ι.base (c.base s) := by
           have e0 := congrArg (fun k => k.base s) hc
-          simpa using e0
+          simpa using! e0
         show (pullback.snd t t).base (u.domain.ι.base (a.base s)) ∈ V
         rw [e]; exact mem_opens_of_base V _
     let a' := IsOpenImmersion.lift (prodOpen t V).ι (a ≫ u.domain.ι) hrange

@@ -29,7 +29,7 @@ variable {R : Type u} [CommRing R]
       Sigma.ι (fun _ : Fin (n*n) => Spec (CommRingCat.of R)) i ≫
         e'.hom ≫ G.torsionIncl n =
       G.toAnthropicRelativeGroupLaw.basisTupleOver n (𝟙 (Spec (CommRingCat.of R))) P Q i := by
-    simpa only [e', Iso.trans_hom, asIso_hom, Category.assoc] using helabel i
+    simpa only [e', Iso.trans_hom, asIso_hom, Category.assoc] using! helabel i
   let D : Scheme.OpenCover.{0,u} (G.torsionCarrier n) :=
     (sigmaOpenCover (fun _ : Fin (n*n) => Spec (CommRingCat.of R))).pushforwardIso e'.hom
   let C : Scheme.OpenCover.{0,u} X := D.pullback₁ j

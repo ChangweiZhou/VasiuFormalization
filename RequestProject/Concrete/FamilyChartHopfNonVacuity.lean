@@ -69,14 +69,14 @@ theorem algebraMap_tautEqualizer_bijective [Fintype ι] (hbot : (⨅ i, I i) = �
     apply Subtype.ext
     funext i
     have := congrArg (fun x : tautEqualizer I => x.1 i) hrr
-    simpa only [algebraMap_tautEqualizer_apply, fromBase_apply] using this
+    simpa only [algebraMap_tautEqualizer_apply, fromBase_apply] using! this
   · intro x
     obtain ⟨r, hr⟩ := fromBase_surjective_of_distributive I hdist ⟨x.1, x.2⟩
     refine ⟨r, ?_⟩
     apply Subtype.ext
     funext i
     have := congrArg (fun y : Compatible I => y.1 i) hr
-    simpa only [fromBase_apply] using this
+    simpa only [fromBase_apply] using! this
 
 /-- The coordinate equalizer of the tautological diagram is the base ring. -/
 noncomputable def tautEquiv [Fintype ι] (hbot : (⨅ i, I i) = ⊥)

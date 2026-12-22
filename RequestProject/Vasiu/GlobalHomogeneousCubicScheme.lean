@@ -74,7 +74,7 @@ theorem homogeneousCubicChartToScheme_isPullback {R : Type u} [CommRing R]
       (homogeneousCubicSchemeι F hF) := by
   apply isPullback_of_isClosedImmersion
   · exact (homogeneousCubicChartToScheme_fac F hF j).symm
-  · simpa only [homogeneousCubicSchemeι,Scheme.IdealSheafData.ker_subschemeι] using
+  · simpa only [homogeneousCubicSchemeι,Scheme.IdealSheafData.ker_subschemeι] using!
       homogeneousCubicIdealSheaf_comap_chart F hF j
 
 instance homogeneousCubicChartToScheme_isOpenImmersion {R : Type u} [CommRing R]

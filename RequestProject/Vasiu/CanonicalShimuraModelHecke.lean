@@ -38,7 +38,7 @@ noncomputable def rationalComplexPointsMap {X Y : RationalScheme}
     rw [Category.assoc]
     change x.1 ≫ ((𝟭 Scheme).map f.left ≫ Y.hom) = complexToRationalBase
     rw [f.w]
-    simpa using x.2⟩
+    simpa using! x.2⟩
 
 /-- A level-indexed family of rational modular models whose algebraic Hecke
 maps realize the exact right translations on adelic double quotients. -/

@@ -84,7 +84,7 @@ theorem unitsToRealPoints_range :
     apply realPointsEquiv.injective
     apply Units.ext
     rw [unitsToRealPoints_matrix]
-    simpa using hz
+    simpa using! hz
 
 /-- **The real points of the CM torus of a special point form a copy of `ℂˣ`**:
 the torus is a real form of the Deligne torus on points. -/
@@ -124,12 +124,12 @@ theorem hodgeMatrix_eq_realPointsMulEquiv :
     apply realPointsEquiv.injective
     apply Units.ext
     rw [MulEquiv.apply_symm_apply, unitsToRealPoints_matrix]
-    simpa [hI] using h
+    simpa [hI] using! h
   · right
     apply realPointsEquiv.injective
     apply Units.ext
     rw [MulEquiv.apply_symm_apply, unitsToRealPoints_matrix]
-    simpa [hI, map_neg] using h
+    simpa [hI, map_neg] using! h
 
 end ModularCurveSpecialComplexStructure
 

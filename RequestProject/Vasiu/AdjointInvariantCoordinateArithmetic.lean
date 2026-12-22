@@ -12,7 +12,7 @@ local instance nativeArithmeticAffineSelfDistribMulAction : DistribMulAction Aff
 theorem invariant_coordinates_of_invariant (a : adjointSubalgebra) :
     invariantCoordinate (a : CoordinateRing) = a ∧ antiInvariantCoordinate (a : CoordinateRing) = 0 := by
   apply invariant_coordinates_unique
-  simpa only [Subalgebra.coe_zero,zero_mul,add_zero] using invariant_coordinates_reconstruct (a : CoordinateRing)
+  simpa only [Subalgebra.coe_zero,zero_mul,add_zero] using! invariant_coordinates_reconstruct (a : CoordinateRing)
 
 theorem invariant_coordinates_add (x y : CoordinateRing) :
     invariantCoordinate (x+y) = invariantCoordinate x + invariantCoordinate y ∧

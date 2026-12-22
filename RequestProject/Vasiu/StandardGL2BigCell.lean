@@ -67,7 +67,7 @@ theorem upperLeft_not_nilpotent : ¬ IsNilpotent (upperLeft K) := by
   have hc := congrArg (fun x => (AffineGroupHopf.Points.toAlgHom e) x) hn
   change e.toAlgHom (upperLeft K ^ n) = e.toAlgHom 0 at hc
   rw [map_pow, he, map_zero] at hc
-  simpa using hc
+  simpa using! hc
 
 /- The actual represented determinant-one coordinate algebra is the prime
    determinant hypersurface proved in `StandardGL2RankOne`. -/
@@ -399,7 +399,7 @@ theorem localizedEntries_det :
       localizedEntry K 0 1 * localizedEntry K 1 0 = 1 := by
   have h := specialLinearMatrix_det K (localizedUniversalPoint K)
   rw [Matrix.det_fin_two] at h
-  simpa only [localizedUniversalPoint_matrix_entry] using h
+  simpa only [localizedUniversalPoint_matrix_entry] using! h
 
 @[simp] theorem inverse_cellPoint_entry_one_one :
     inverse K ((cellPoint K : S K →ₐ[K] BC K)

@@ -78,7 +78,7 @@ theorem toModulesSectionsEquiv_coe (U : X.affineOpens)
     (I.toModulesSectionsEquiv U s : Γ(X, U.1)) = I.toModulesι.app U.1 s := by
   have h := ConcreteCategory.congr_hom
     (I.toModulesSectionsKernelIso_hom_subtype U.1) s
-  simpa [toModulesSectionsEquiv, toModulesSectionsIso] using h
+  simpa [toModulesSectionsEquiv, toModulesSectionsIso] using! h
 
 end AlgebraicGeometry.Scheme.IdealSheafData
 

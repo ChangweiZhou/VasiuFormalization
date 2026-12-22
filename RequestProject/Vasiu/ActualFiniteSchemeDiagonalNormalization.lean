@@ -46,7 +46,7 @@ theorem schemeCanonicalDiagonalIso_eq (a : P) :
       (W.schemePatchPairRightOriginalMap D a a ≫
         pullback.snd (pullback.snd (M a).model.hom (W.schemePatchBaseMap D a))
           (W.schemePairRightBase D a a)) ≫ f) (W.schemeDiagonalStageLeg_eq D a)
-    simpa only [Category.assoc] using h0.trans h1
+    simpa only [Category.assoc] using! h0.trans h1
   exact LiteralNormalization.diagonal_iso_eq_congrHom
     (pullback.snd (M a).model.hom (W.schemePatchBaseMap D a))
     (W.schemePairLeftBase D a a) (W.schemePairRightBase D a a)

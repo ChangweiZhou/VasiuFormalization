@@ -101,7 +101,7 @@ theorem exists_num_mul_prod_denom [Fintype Q] (b s : B) (hs : s ≠ 0) :
     rw [← Finset.mul_prod_erase Finset.univ (fun q => q • s) (Finset.mem_univ 1), one_smul]
   rw [hN]
   have hs' : algebraMap B (FractionRing B) s ≠ 0 := by
-    simpa [IsFractionRing.to_map_eq_zero_iff] using hs
+    simpa [IsFractionRing.to_map_eq_zero_iff] using! hs
   field_simp
   simp only [map_mul]
   ring
@@ -175,7 +175,7 @@ theorem isInvariant_fractionRing [Finite Q] [Algebra.IsInvariant A B Q] :
     Algebra.IsInvariant.isInvariant (A := A) (B := B) (G := Q) c hcinv
   -- Step 5: assemble the witness.
   have hNne' : algebraMap B (FractionRing B) N ≠ 0 := by
-    simpa [IsFractionRing.to_map_eq_zero_iff] using hNne
+    simpa [IsFractionRing.to_map_eq_zero_iff] using! hNne
   refine ⟨algebraMap A (FractionRing A) a' / algebraMap A (FractionRing A) a, ?_⟩
   rw [map_div₀,
     ← IsScalarTower.algebraMap_apply A (FractionRing A) (FractionRing B) a',

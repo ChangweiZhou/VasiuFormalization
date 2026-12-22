@@ -67,7 +67,7 @@ theorem descendsMorphismsAlong_of_isAffineHom_of_general_target {Y' Y Z : Scheme
     refine subset_antisymm ?_ (Set.subset_preimage_image _ _)
     rintro x ⟨y, hy, hxy⟩
     have : g x = g y := hpt hxy.symm
-    simpa [hV, this] using hy
+    simpa [hV, this] using! hy
   have hopen : ∀ i, IsOpen (q.base '' (V i : Set Y')) := by
     intro i
     rw [← hquot.isOpen_preimage, hsat i]
@@ -91,7 +91,7 @@ theorem descendsMorphismsAlong_of_isAffineHom_of_general_target {Y' Y Z : Scheme
       rintro _ ⟨x, rfl⟩
       have hx : ((q ⁻¹ᵁ U i).ι x : Y') ∈ (V i : Set Y') := by
         rw [← hpre i]; exact x.2
-      simpa [hV] using hx
+      simpa [hV] using! hx
     set gi : (q ⁻¹ᵁ U i : Scheme.{u}) ⟶ 𝒱.X i :=
       IsOpenImmersion.lift (𝒱.f i) ((q ⁻¹ᵁ U i).ι ≫ g) hrange with hgi
     have hgifac : gi ≫ 𝒱.f i = (q ⁻¹ᵁ U i).ι ≫ g := IsOpenImmersion.lift_fac _ _ _

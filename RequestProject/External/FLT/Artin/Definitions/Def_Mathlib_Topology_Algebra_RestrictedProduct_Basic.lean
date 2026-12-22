@@ -285,7 +285,7 @@ variable {ι : Type*} [DecidableEq ι] (A : ι → Type*) {𝓕 : Filter ι}
 
 noncomputable def singleAddMonoidHom (j : ι) : A j →+ Πʳ i, [A i, B i] where
   toFun x := ⟨Pi.single j x, by
-    simpa using (Set.finite_singleton j).subset fun i _ ↦ by by_cases h : i = j <;> simp_all⟩
+    simpa using! (Set.finite_singleton j).subset fun i _ ↦ by by_cases h : i = j <;> simp_all⟩
   map_zero' := by ext; simp
   map_add' _ _ := by ext; simp [Pi.single_add]
 

@@ -34,7 +34,7 @@ theorem schemeSwappedReverseIso_readback (a b : P) :
         W.schemeSwapStageMap D a b := by
     rw [Category.assoc, W.schemePatchPairLeftOriginalMap_ground,
       ← Category.assoc, hr]
-    simpa only [Category.assoc] using
+    simpa only [Category.assoc] using!
       congrArg (fun f => (A.baseChange (uPair a b)).hom ≫ f)
         (W.schemeSwapFull_square D a b).symm
   have hgRight : (r ≫ W.schemePatchPairRightOriginalMap D b a) ≫
@@ -44,7 +44,7 @@ theorem schemeSwappedReverseIso_readback (a b : P) :
         W.schemeSwapStageMap D a b := by
     rw [Category.assoc, W.schemePatchPairRightOriginalMap_ground,
       ← Category.assoc, hr]
-    simpa only [Category.assoc] using
+    simpa only [Category.assoc] using!
       congrArg (fun f => (A.baseChange (uPair a b)).hom ≫ f)
         (W.schemeSwapFull_square D a b).symm
   apply LiteralNormalizedOverlap.readback
@@ -59,7 +59,7 @@ theorem schemeSwappedReverseIso_readback (a b : P) :
     (r ≫ W.schemePatchPairRightOriginalMap D b a)
     ((A.baseChange (uPair a b)).hom ≫ W.schemePairFullMap D a b)
     hgLeft hgRight
-  · simpa only [Category.assoc] using
+  · simpa only [Category.assoc] using!
       congrArg (fun f => r ≫ f) (W.schemeCanonicalPairIso_patch_readback D b a)
   · apply literalDoublePullback_fst_eq (M b).model.hom
       (W.schemePatchBaseMap D b) (W.schemePairLeftBase D b a)

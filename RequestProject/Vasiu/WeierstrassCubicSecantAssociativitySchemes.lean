@@ -21,7 +21,7 @@ private theorem secant_affine_comp_injective {R : CommRingCat.{u}}
   have he : Spec.map f ≫ Spec.map (CommRingCat.ofHom p) =
       Spec.map g ≫ Spec.map (CommRingCat.ofHom q) := by
     apply (cancel_mono (affineChartInclusion W)).mp
-    simpa only [Category.assoc] using h
+    simpa only [Category.assoc] using! h
   simp only [← Spec.map_comp] at he
   exact congrArg CommRingCat.Hom.hom (Spec.map_injective he)
 
@@ -62,19 +62,19 @@ theorem secantSchemeMaps_associativity {T : Scheme.{u}}
   have he : rL.hom.comp (secantSumRingHom W) = rR.hom.comp (secantSumRingHom W) := by
     apply secantRingMaps_associativity W r₁₂.hom r₂₃.hom rL.hom rR.hom
     · exact hm _ _ _ _ (by
-        simpa only [secantOpenInclusion_fst, secantOpenInclusion_snd, Category.assoc] using h₂)
+        simpa only [secantOpenInclusion_fst, secantOpenInclusion_snd, Category.assoc] using! h₂)
     · exact hm _ _ _ _ (by
-        simpa only [secantOpenInclusion_fst, secantSum, Category.assoc] using hL₁)
+        simpa only [secantOpenInclusion_fst, secantSum, Category.assoc] using! hL₁)
     · exact hm _ _ _ _ (by
-        simpa only [secantOpenInclusion_snd, Category.assoc] using hL₂)
+        simpa only [secantOpenInclusion_snd, Category.assoc] using! hL₂)
     · exact hm _ _ _ _ (by
-        simpa only [secantOpenInclusion_fst, secantSum, Category.assoc] using hR₁)
+        simpa only [secantOpenInclusion_fst, secantSum, Category.assoc] using! hR₁)
     · exact hm _ _ _ _ (by
-        simpa only [secantOpenInclusion_fst, secantOpenInclusion_snd, Category.assoc] using hR₂)
+        simpa only [secantOpenInclusion_fst, secantOpenInclusion_snd, Category.assoc] using! hR₂)
   have hs : Spec.map rL ≫ secantSum W = Spec.map rR ≫ secantSum W := by
     simp only [secantSum, ← Category.assoc, ← Spec.map_comp]
     congr 2
     exact CommRingCat.hom_ext he
-  simpa only [rL, rR, Spec.map_preimage, Category.assoc] using hs
+  simpa only [rL, rR, Spec.map_preimage, Category.assoc] using! hs
 
 end VasiuICM.WeierstrassCubic

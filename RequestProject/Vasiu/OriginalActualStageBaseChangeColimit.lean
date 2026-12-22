@@ -40,7 +40,7 @@ def originalStageBaseChangeGround : (Functor.const (Under i)).obj C ⟶
     originalStageBaseChangeDiagram R i C f where
   app j := (originalStageBaseChangeUnderDiagram R i C f).obj j |>.hom
   naturality j k h := by
-    simpa only [Category.id_comp] using (Under.w ((originalStageBaseChangeUnderDiagram R i C f).map h)).symm
+    simpa only [Category.id_comp] using! (Under.w ((originalStageBaseChangeUnderDiagram R i C f).map h)).symm
 
 theorem originalStageBaseChange_map_descends
     (S : CommRingCat) (a : C ⟶ S) (ha : a.hom.FinitePresentation)

@@ -29,7 +29,7 @@ variable (ρ : G →* Aut (Over.mk p))
     X.isoSpec.inv ≫ (X.isoSpec.hom ≫ quotientProj O Γ(X,⊤) G)
   simp only [← Category.assoc]
   rw [← hs]
-  simpa only [Category.assoc,Iso.inv_hom_id_assoc] using hi
+  simpa only [Category.assoc,Iso.inv_hom_id_assoc] using! hi
 
 end VasiuICM
 #print axioms VasiuICM.affineAutInvariantQuotientProjection_invariant

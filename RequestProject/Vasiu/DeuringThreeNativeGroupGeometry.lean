@@ -30,12 +30,12 @@ theorem nativeSourceGroup_smoothRelativeOne :
 theorem nativeSourceGroup_upperTorsion_etale (h3 : IsUnit (3 : K)) (n : ℕ) :
     Etale ((projectiveCommGroupScheme (sourceCurve a b)).torsion (3*3^n)).hom :=
   projectiveCommGroupScheme_torsion_etale (sourceCurve a b) (3*3^n) (by
-    simpa only [Nat.cast_mul, Nat.cast_pow, Nat.cast_ofNat] using h3.mul (h3.pow n))
+    simpa only [Nat.cast_mul, Nat.cast_pow, Nat.cast_ofNat] using! h3.mul (h3.pow n))
 
 theorem nativeTargetGroup_lowerTorsion_etale (h3 : IsUnit (3 : K)) (n : ℕ) :
     Etale ((projectiveCommGroupScheme (targetCurve a b)).torsion (3^n)).hom :=
   projectiveCommGroupScheme_torsion_etale (targetCurve a b) (3^n) (by
-    simpa only [Nat.cast_pow, Nat.cast_ofNat] using h3.pow n)
+    simpa only [Nat.cast_pow, Nat.cast_ofNat] using! h3.pow n)
 
 end VasiuICM.DeuringThreeCandidate
 #print axioms VasiuICM.DeuringThreeCandidate.nativeSourceGroup_separated

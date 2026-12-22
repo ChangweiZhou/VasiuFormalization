@@ -51,7 +51,7 @@ theorem identityComplement_subring_eq_top
     change Hom.app (A.unitToIdentityDivisor n) A.identityComplement s =
       s • Hom.app (A.unitToIdentityDivisor n) A.identityComplement
         (1 : Γ(A.carrier,A.identityComplement))
-    simpa only [smul_eq_mul,mul_one] using
+    simpa only [smul_eq_mul,mul_one] using!
       (Hom.app_smul (A.unitToIdentityDivisor n) s
         (1 : Γ(A.carrier,A.identityComplement)))
   rw [← hcoord]

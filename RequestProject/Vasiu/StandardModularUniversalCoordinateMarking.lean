@@ -18,7 +18,7 @@ theorem coordinateThree_isUnit : IsUnit (3 : CoordinateRing R) := by
   have h := (cCoord_isUnit R).pow 2
   rw [cCoord_sq] at h
   have h3 := (isUnit_of_mul_isUnit_left (isUnit_of_mul_isUnit_left h)).neg
-  simpa only [neg_neg] using h3
+  simpa only [neg_neg] using! h3
 
 def universalCoordinateMarking : LevelPData (CoordinateRing R) :=
   ⟨0, 0, cCoord R, bCoord R + cCoord R⟩

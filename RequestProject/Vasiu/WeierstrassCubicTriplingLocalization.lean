@@ -129,7 +129,7 @@ theorem triplingAway_comp_awayMap {e : ℕ} (f g x : CoordinateRing W)
 theorem triplingAway_fromZeroRingHom (f : CoordinateRing W) (a : degree W 0) :
     triplingAway W φ hφ f (fromZeroRingHom (degree W) (Submonoid.powers f) a) =
       fromZeroRingHom (degree W) (Submonoid.powers (φ f))
-        ⟨φ a, by simpa only [mul_zero] using hφ 0 a a.property⟩ := by
+        ⟨φ a, by simpa only [mul_zero] using! hφ 0 a a.property⟩ := by
   change triplingAway W φ hφ f (HomogeneousLocalization.mk ⟨0, a, 1, one_mem _⟩) = _
   rw [triplingAway_mk]
   apply congrArg HomogeneousLocalization.mk

@@ -15,7 +15,7 @@ def cyclicDegreeUpperIndex (z : ZMod N × ZMod N) : ZMod (d*N) × ZMod (d*N) :=
     (cyclicDegreeUpperIndex d N z).2 = (d : ZMod (d*N)) * (z.2.val : ZMod (d*N)) := by
   simp only [cyclicDegreeUpperIndex, lower]
   have hd : d * N / N = d := by
-    simpa only [Nat.mul_comm] using (Nat.mul_div_cancel_left d (NeZero.pos N))
+    simpa only [Nat.mul_comm] using! (Nat.mul_div_cancel_left d (NeZero.pos N))
   rw [hd, Nat.cast_mul]
 
  theorem cyclicDegreeUpperIndex_eq_of_kernel_difference
@@ -27,7 +27,7 @@ def cyclicDegreeUpperIndex (z : ZMod N × ZMod N) : ZMod (d*N) × ZMod (d*N) :=
   have hsecond := congrArg Prod.snd h
   have hf := congrArg (ZMod.castHom hdiv (ZMod N)) hfirst
   have hz : z.1 - w.1 = 0 := by
-    simpa [cyclicDegreeUpperIndex, map_sub, map_mul] using hf
+    simpa [cyclicDegreeUpperIndex, map_sub, map_mul] using! hf
   have hs : lower (n := d*N) z.2 = lower (n := d*N) w.2 := by
     exact sub_eq_zero.mp hsecond
   exact Prod.ext (sub_eq_zero.mp hz) (lower_injective hdiv hs)
@@ -50,7 +50,7 @@ def cyclicDegreeUpperIndex (z : ZMod N × ZMod N) : ZMod (d*N) × ZMod (d*N) :=
     have hh := congrArg (fun n : ℕ => (n : ZMod (d*N)))
       (Nat.mod_add_div v.1.val N)
     simp only [Nat.cast_add, Nat.cast_mul, ZMod.natCast_zmod_val] at hh
-    exact sub_eq_iff_eq_add.mpr (by simpa only [add_comm] using hh.symm)
+    exact sub_eq_iff_eq_add.mpr (by simpa only [add_comm] using! hh.symm)
   · change v.2 - lower (n := d*N) b = 0
     rw [hb, sub_self]
 

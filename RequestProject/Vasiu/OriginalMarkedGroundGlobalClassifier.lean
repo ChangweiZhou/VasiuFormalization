@@ -44,7 +44,7 @@ theorem exists_originalMarked_groundGlobalClassifier
       Spec.map (CommRingCat.ofHom (r i j k)) ≫ (𝒰.f j ≫ s) = b i j k := by
     have h := congrArg (fun z => (𝒱 i j).f k ≫ z ≫ s)
       (pullback.condition (f := 𝒰.f i) (g := 𝒰.f j)).symm
-    simpa only [hr,Category.assoc,b] using h
+    simpa only [hr,Category.assoc,b] using! h
   let lA := fun i j k => spectralOverAlgHom (𝒰.f i ≫ s) (b i j k) (l i j k) (hleft i j k)
   let rA := fun i j k => spectralOverAlgHom (𝒰.f j ≫ s) (b i j k) (r i j k) (hright i j k)
   have hlA : ∀ i j k, Spec.map (CommRingCat.ofHom (lA i j k).toRingHom) =

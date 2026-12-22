@@ -34,12 +34,12 @@ theorem coefficientStageLeftNamedFlatten_tensorLift_surjective
     (coefficientStageLeftNamedFlattenEquiv E T V).symm _ _ h
   · intro x
     apply (coefficientStageLeftNamedFlattenEquiv E T V).injective
-    simpa only [AlgEquiv.apply_symm_apply] using
+    simpa only [AlgEquiv.apply_symm_apply] using!
       (coefficientStageLeftNamedFlatten_naturality E T l
         ((coefficientStageLeftNamedFlattenEquiv E T B).symm x)).symm
   · intro x
     apply (coefficientStageLeftNamedFlattenEquiv E T V).injective
-    simpa only [AlgEquiv.apply_symm_apply] using
+    simpa only [AlgEquiv.apply_symm_apply] using!
       (coefficientStageLeftNamedFlatten_naturality E T r
         ((coefficientStageLeftNamedFlattenEquiv E T C).symm x)).symm
 

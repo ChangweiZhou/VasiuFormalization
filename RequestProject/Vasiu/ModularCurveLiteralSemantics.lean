@@ -135,7 +135,7 @@ noncomputable def correctedPreabelianTransferData
   targetFiniteAdelicLevel := toricTargetPrimeToPFiniteAdelicLevel p hp
     (ModularPrincipalLevelIndex.three p hp five_le_p)
   targetToBasePAdicLevelCompatibility := by
-    simpa [ModularCurveToricTarget.toAdjoint] using
+    simpa [ModularCurveToricTarget.toAdjoint] using!
       PAdicLevel.mapsTo_comp (fixedTargetPAdicLevel p hp)
         (fixedCoverPAdicLevel p hp)
         (standardModularAdjointPAdicLevel p hp)

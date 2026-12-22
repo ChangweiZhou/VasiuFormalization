@@ -37,12 +37,12 @@ theorem singleδ_unique
     rw [G.map_comp, hfmap]
     exact hc₂
   haveI : Epi S.g := hS.epi_g
-  have hf : f = 𝟙 _ := (cancel_epi S.g).1 (by simpa using hgf)
+  have hf : f = 𝟙 _ := (cancel_epi S.g).1 (by simpa using! hgf)
   have hc : c = 𝟙 _ := by
     rw [← hfmap, hf, G.map_id]
     rfl
   change hS.singleδ ≫ (𝟙 _)⟦(1 : ℤ)⟧' = c ≫ δ at hc₃
-  simpa only [hc, Functor.map_id, Category.comp_id, Category.id_comp] using hc₃.symm
+  simpa only [hc, Functor.map_id, Category.comp_id, Category.id_comp] using! hc₃.symm
 
 end CategoryTheory.ShortComplex.ShortExact
 

@@ -128,7 +128,7 @@ variable {O : ValuationSubring W.FunctionField}
 include hK in
 lemma valuation_algebraMap_K {c : K} (hc : c ≠ 0) :
     O.valuation (algebraMap K W.FunctionField c) = 1 := by
-  have hc0 : algebraMap K W.FunctionField c ≠ 0 := by simpa using hc
+  have hc0 : algebraMap K W.FunctionField c ≠ 0 := by simpa using! hc
   refine le_antisymm ((O.valuation_le_one_iff _).mpr (hK c)) ?_
   rw [Valuation.one_le_val_iff _ hc0, ← map_inv₀]
   exact (O.valuation_le_one_iff _).mpr (hK c⁻¹)

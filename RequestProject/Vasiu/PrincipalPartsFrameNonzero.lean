@@ -23,7 +23,7 @@ theorem identityPrincipalPartsProjection_frame_ne_zero
   have hlocal (v : Γ(A.identityPrincipalPartsModule n,U.1)) : v = 0 := by
     obtain ⟨s,hs⟩ := A.identityPrincipalPartsProjection_affine_surjective n U.2 v
     have hsurj : Function.Surjective (fun a : Γ(A.carrier,U.1) => a • η) := by
-      simpa using (hη.bijective (W := U.1) le_rfl le_rfl).2
+      simpa using! (hη.bijective (W := U.1) le_rfl le_rfl).2
     obtain ⟨a,rfl⟩ := hsurj s
     rw [Scheme.Modules.Hom.app_smul,hzero,smul_zero] at hs
     exact hs.symm

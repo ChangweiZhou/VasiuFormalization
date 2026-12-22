@@ -338,13 +338,13 @@ noncomputable def QuotientCompatibleCoordinates (i j : Chart)
     change
       quotientRestrictLeft O π hπ R₀ R M₀ G Chart I h i j (x.1 * y.1) =
         quotientRestrictRight O π hπ R₀ R M₀ G Chart I h i j E (x.2 * y.2)
-    simpa only [map_mul] using congrArg₂ (· * ·) hx hy
+    simpa only [map_mul] using! congrArg₂ (· * ·) hx hy
   add_mem' := by
     intro x y hx hy
     change
       quotientRestrictLeft O π hπ R₀ R M₀ G Chart I h i j (x.1 + y.1) =
         quotientRestrictRight O π hπ R₀ R M₀ G Chart I h i j E (x.2 + y.2)
-    simpa only [map_add] using congrArg₂ (· + ·) hx hy
+    simpa only [map_add] using! congrArg₂ (· + ·) hx hy
   zero_mem' := by simp
   one_mem' := by simp
   neg_mem' := by
@@ -352,7 +352,7 @@ noncomputable def QuotientCompatibleCoordinates (i j : Chart)
     change
       quotientRestrictLeft O π hπ R₀ R M₀ G Chart I h i j (-x.1) =
         quotientRestrictRight O π hπ R₀ R M₀ G Chart I h i j E (-x.2)
-    simpa only [map_neg] using congrArg Neg.neg hx
+    simpa only [map_neg] using! congrArg Neg.neg hx
 
 /-- Compatible pairs of coordinate functions on the source-ordered reduced
 overlap path.  The right restriction is the one constructed from represented
@@ -377,14 +377,14 @@ noncomputable def QuotientCompatibleCoordinatesOfReduced (i j : Chart)
       quotientRestrictLeft O π hπ R₀ R M₀ G Chart I h i j (x.1 * y.1) =
         quotientRestrictRightOfReduced O π hπ R₀ R M₀ G Chart I h
           i j reduced thickening (x.2 * y.2)
-    simpa only [map_mul] using congrArg₂ (· * ·) hx hy
+    simpa only [map_mul] using! congrArg₂ (· * ·) hx hy
   add_mem' := by
     intro x y hx hy
     change
       quotientRestrictLeft O π hπ R₀ R M₀ G Chart I h i j (x.1 + y.1) =
         quotientRestrictRightOfReduced O π hπ R₀ R M₀ G Chart I h
           i j reduced thickening (x.2 + y.2)
-    simpa only [map_add] using congrArg₂ (· + ·) hx hy
+    simpa only [map_add] using! congrArg₂ (· + ·) hx hy
   zero_mem' := by simp
   one_mem' := by simp
   neg_mem' := by
@@ -393,7 +393,7 @@ noncomputable def QuotientCompatibleCoordinatesOfReduced (i j : Chart)
       quotientRestrictLeft O π hπ R₀ R M₀ G Chart I h i j (-x.1) =
         quotientRestrictRightOfReduced O π hπ R₀ R M₀ G Chart I h
           i j reduced thickening (-x.2)
-    simpa only [map_neg] using congrArg Neg.neg hx
+    simpa only [map_neg] using! congrArg Neg.neg hx
 
 /-- The honest represented two-chart amalgamation datum.  Its only geometric
 input is full overlap evidence for the two *constructed* component pullbacks.

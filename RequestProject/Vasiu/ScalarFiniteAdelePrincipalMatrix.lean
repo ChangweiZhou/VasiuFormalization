@@ -36,7 +36,7 @@ theorem scalarFiniteAdeleMatrix_mem_principal (N : ℕ) (u : RationalFiniteAdele
     ((if i = j then (u : RationalFiniteAdeleRing) else 0) - if i = j then 1 else 0)
   split_ifs
   · exact hc
-  · simpa using FiniteAdeleIntegralMultiple.zero N
+  · simpa using! FiniteAdeleIntegralMultiple.zero N
 
 #print axioms scalarFiniteAdeleMatrix_integral
 #print axioms scalarFiniteAdeleMatrix_mem_principal

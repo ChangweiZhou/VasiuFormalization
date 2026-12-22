@@ -181,7 +181,7 @@ lemma whiskerRight_one_left (e : 𝟙_ (Over S) ⟶ X) :
   have hcond : pullback.fst (𝟙 S) X.hom = pullback.snd (𝟙 S) X.hom ≫ X.hom := by
     have h : pullback.fst (𝟙 S) X.hom ≫ 𝟙 S = pullback.snd (𝟙 S) X.hom ≫ X.hom :=
       pullback.condition
-    simpa using h
+    simpa using! h
   apply pullback.hom_ext
   · rw [Over.whiskerRight_left_fst (R := X) (f := e)]
     show pullback.fst (𝟙 S) X.hom ≫ e.left
@@ -203,7 +203,7 @@ lemma whiskerLeft_one_left (e : 𝟙_ (Over S) ⟶ X) :
   have hcond : pullback.snd X.hom (𝟙 S) = pullback.fst X.hom (𝟙 S) ≫ X.hom := by
     have h : pullback.fst X.hom (𝟙 S) ≫ X.hom = pullback.snd X.hom (𝟙 S) ≫ 𝟙 S :=
       pullback.condition
-    simpa using h.symm
+    simpa using! h.symm
   apply pullback.hom_ext
   · rw [Over.whiskerLeft_left_fst (R := X) (f := e)]
     show pullback.fst X.hom (𝟙 S)

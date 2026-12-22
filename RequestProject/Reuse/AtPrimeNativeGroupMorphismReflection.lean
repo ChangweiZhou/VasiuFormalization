@@ -52,20 +52,20 @@ theorem atPrimeNativeGroupMorphism_inv_iff :
 
 theorem atPrimeNativeGroupMorphism_mul_iff :
     let Pf := pullback.map G₁.hom G₁.hom G₂.hom G₂.hom f f (𝟙 _)
-      (by simpa using hf.symm) (by simpa using hf.symm)
+      (by simpa using! hf.symm) (by simpa using! hf.symm)
     let hF := atPrimeNativeGroupMorphism_over R q x y G₁ G₂ f hf
     let PF := pullback.map (E₁).hom (E₁).hom (E₂).hom (E₂).hom F F (𝟙 _)
-      (by simpa using hF.symm) (by simpa using hF.symm)
+      (by simpa using! hF.symm) (by simpa using! hF.symm)
     G₁.mul ≫ f = Pf ≫ G₂.mul ↔ (E₁).mul ≫ F = PF ≫ (E₂).mul := by
   dsimp only
   constructor
   · exact atPrimeNativeGroupMorphism_mul R q x y G₁ G₂ hx hy hm f hf
   · intro h
     let Pf := pullback.map G₁.hom G₁.hom G₂.hom G₂.hom f f (𝟙 _)
-      (by simpa using hf.symm) (by simpa using hf.symm)
+      (by simpa using! hf.symm) (by simpa using! hf.symm)
     have hF := atPrimeNativeGroupMorphism_over R q x y G₁ G₂ f hf
     let PF := pullback.map (E₁).hom (E₁).hom (E₂).hom (E₂).hom F F (𝟙 _)
-      (by simpa using hF.symm) (by simpa using hF.symm)
+      (by simpa using! hF.symm) (by simpa using! hF.symm)
     have hn : atPrimeNativeProductToGlobal R q x y G₁.hom ≫ PF =
         Pf ≫ atPrimeNativeProductToGlobal R q x y G₂.hom :=
       atPrimeNativeGroupMorphism_pair_naturality R q x y G₁ G₂ f hf

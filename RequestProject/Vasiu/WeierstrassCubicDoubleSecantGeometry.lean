@@ -28,8 +28,8 @@ instance affinePairOpenInclusion_isSchemeTheoreticallyDominant :
   letI : Flat (structureMorphism W) := projectiveScheme_structure_flat W
   let m := pullback.map f f (structureMorphism W) (structureMorphism W)
     (affineChartInclusion W) (affineChartInclusion W) (𝟙 _)
-    (by simpa using (affineChartInclusion_over W).symm)
-    (by simpa using (affineChartInclusion_over W).symm)
+    (by simpa using! (affineChartInclusion_over W).symm)
+    (by simpa using! (affineChartInclusion_over W).symm)
   letI : IsSchemeTheoreticallyDominant m :=
     schemeTheoreticallyDominant_pullback_map f f (structureMorphism W) (structureMorphism W)
       (affineChartInclusion W) (affineChartInclusion W) _ _
@@ -67,7 +67,7 @@ def secantAffineProductInclusion :
     (secantOpenInclusion W) (affineChartInclusion W) (𝟙 _) (by
       simpa only [projectiveSquareStructure, secantBaseMap_eq_algebraMap, Category.comp_id]
         using (secantOpenInclusion_over W).symm)
-    (by simpa using (affineChartInclusion_over W).symm)
+    (by simpa using! (affineChartInclusion_over W).symm)
 
 instance secantAffineProductInclusion_isOpenImmersion :
     IsOpenImmersion (secantAffineProductInclusion W) := by
@@ -88,7 +88,7 @@ instance secantAffineProductInclusion_isSchemeTheoreticallyDominant :
     (secantOpenInclusion W) (affineChartInclusion W)
     (by simpa only [projectiveSquareStructure, secantBaseMap_eq_algebraMap, Category.comp_id]
       using (secantOpenInclusion_over W).symm)
-    (by simpa using (affineChartInclusion_over W).symm)
+    (by simpa using! (affineChartInclusion_over W).symm)
 
 abbrev doubleSecantScheme : Scheme.{u} := Spec (CommRingCat.of (DoubleSecantRing W))
 

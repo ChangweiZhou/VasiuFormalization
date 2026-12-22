@@ -18,7 +18,7 @@ theorem wittCoeff_eq_of_ghost_prefix (hp : IsRegular (p : A))
     x.coeff n = y.coeff n := by
   apply wittGhost_prefix_unique p A hp x.coeff y.coeff n
   intro i hi
-  simpa only [WittVector.ghostComponent_apply, aeval_wittPolynomial] using h i hi
+  simpa only [WittVector.ghostComponent_apply, aeval_wittPolynomial] using! h i hi
 
 theorem wittMul_coeff_eq_of_right_prefix (hp : IsRegular (p : A))
     (w x y : WittVector p A) (n : ℕ) (h : ∀ i ≤ n, x.coeff i = y.coeff i) :

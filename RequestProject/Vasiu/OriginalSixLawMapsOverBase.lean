@@ -35,12 +35,12 @@ theorem groupLawLeft_over (r : OriginalGroupLawIndex) :
     have H := congrArg (fun z =>
       (relativeProductBaseChangeIso p0 ((finiteCoefficientSpecStructure D R).app j)).hom ≫ z)
       (mulSymmetry_word_structure _ O.mul O.mul_hom)
-    simpa only [Category.assoc,relativeProductBaseChangeIso_hom_fst_snd] using H
+    simpa only [Category.assoc,relativeProductBaseChangeIso_hom_fst_snd] using! H
   · dsimp only [groupLawLeft,originalGroupLawStructure]
     have H := congrArg (fun z =>
       (relativeTripleBaseChangeIso p0 ((finiteCoefficientSpecStructure D R).app j)).hom ≫ z)
       (mulFirstTwo_word_structure _ O.mul O.mul_hom)
-    simpa only [Category.assoc,relativeTripleBaseChangeIso_hom_structure] using H
+    simpa only [Category.assoc,relativeTripleBaseChangeIso_hom_structure] using! H
 
 theorem groupLawRight_over (r : OriginalGroupLawIndex) :
     O.groupLawRight r ≫ pullback.snd p0 ((finiteCoefficientSpecStructure D R).app j) =
@@ -53,7 +53,7 @@ theorem groupLawRight_over (r : OriginalGroupLawIndex) :
     have H := congrArg (fun z =>
       (relativeTripleBaseChangeIso p0 ((finiteCoefficientSpecStructure D R).app j)).hom ≫ z)
       (mulLastTwo_word_structure _ O.mul O.mul_hom)
-    simpa only [Category.assoc,relativeTripleBaseChangeIso_hom_structure] using H
+    simpa only [Category.assoc,relativeTripleBaseChangeIso_hom_structure] using! H
 
 end AbelianSchemeCore.OriginalCoefficientOperationData
 end VasiuICM

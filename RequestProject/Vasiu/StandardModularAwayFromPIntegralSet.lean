@@ -65,7 +65,7 @@ theorem rationalAwayFromPIntegralSet_isCompact
     (p : ℕ) (hp : p.Prime) :
     IsCompact (rationalAwayFromPIntegralSet p hp) := by
   change IsCompact (Set.range (rationalAwayFromPIntegralMap p hp))
-  simpa only [Set.image_univ] using
+  simpa only [Set.image_univ] using!
     (isCompact_univ.image
       (rationalAwayFromPIntegralMap_isOpenEmbedding p hp).continuous)
 

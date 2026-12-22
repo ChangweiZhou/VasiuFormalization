@@ -34,7 +34,7 @@ theorem finiteMatrixIntegralAt_mul (v : HeightOneSpectrum ℤ)
 theorem finiteMatrixIntegralAt_inv (v : HeightOneSpectrum ℤ)
     {g : FiniteAdeleMatrixGL2} (hg : finiteMatrixIntegralAt v g) :
     finiteMatrixIntegralAt v g⁻¹ := by
-  exact ⟨hg.2,by simpa only [inv_inv] using hg.1⟩
+  exact ⟨hg.2,by simpa only [inv_inv] using! hg.1⟩
 
 theorem finiteMatrixIntegralAt_of_integral (v : HeightOneSpectrum ℤ)
     (g : generalLinearTwoMatrixIntegralSubgroup) : finiteMatrixIntegralAt v g.val :=
@@ -71,31 +71,31 @@ theorem finiteMatrixIntegralAt_positiveDiagonal (p d : ℕ) (hp : p.Prime)
     rw [hden]
     intro hdiv
     have hpd : p ∣ d := by exact_mod_cast hdiv
-    exact hp.ne_one (Nat.dvd_one.mp (by simpa [hdp.gcd_eq_one] using
+    exact hp.ne_one (Nat.dvd_one.mp (by simpa [hdp.gcd_eq_one] using!
       (Nat.dvd_gcd hpd (dvd_refl p))))
   have hn : algebraMap ℚ (v.adicCompletion ℚ) (d : ℚ) ∈
       v.adicCompletionIntegers ℚ := by
     have he := HeightOneSpectrum.coe_mem_adicCompletionIntegers (K:=ℚ) v (d : ℤ)
-    simpa only [map_natCast, Int.cast_natCast] using he
+    simpa only [map_natCast, Int.cast_natCast] using! he
   constructor
   · intro i j
     fin_cases i <;> fin_cases j
     · change algebraMap ℚ (v.adicCompletion ℚ) 1 ∈ _
-      simpa only [map_one] using (v.adicCompletionIntegers ℚ).one_mem
+      simpa only [map_one] using! (v.adicCompletionIntegers ℚ).one_mem
     · change algebraMap ℚ (v.adicCompletion ℚ) 0 ∈ _
-      simpa only [map_zero] using (v.adicCompletionIntegers ℚ).zero_mem
+      simpa only [map_zero] using! (v.adicCompletionIntegers ℚ).zero_mem
     · change algebraMap ℚ (v.adicCompletion ℚ) 0 ∈ _
-      simpa only [map_zero] using (v.adicCompletionIntegers ℚ).zero_mem
+      simpa only [map_zero] using! (v.adicCompletionIntegers ℚ).zero_mem
     · exact hn
   · intro i j
     rw [← map_inv]
     fin_cases i <;> fin_cases j
     · change algebraMap ℚ (v.adicCompletion ℚ) 1 ∈ _
-      simpa only [map_one] using (v.adicCompletionIntegers ℚ).one_mem
+      simpa only [map_one] using! (v.adicCompletionIntegers ℚ).one_mem
     · change algebraMap ℚ (v.adicCompletion ℚ) 0 ∈ _
-      simpa only [map_zero] using (v.adicCompletionIntegers ℚ).zero_mem
+      simpa only [map_zero] using! (v.adicCompletionIntegers ℚ).zero_mem
     · change algebraMap ℚ (v.adicCompletion ℚ) 0 ∈ _
-      simpa only [map_zero] using (v.adicCompletionIntegers ℚ).zero_mem
+      simpa only [map_zero] using! (v.adicCompletionIntegers ℚ).zero_mem
     · exact hinv
 
 /-- The exact away factor is retained, while full integrality is proved locally. -/
@@ -131,7 +131,7 @@ theorem exists_fullPositiveNormalizationLift (p : ℕ) (hp : p.Prime)
     simp only [map_intCast]
   have hc : R c = l.val := by
     have he : (R Z * R D) * l.val = R k.val * R D := by
-      simpa only [hD,hZ] using h.symm
+      simpa only [hD,hZ] using! h.symm
     dsimp only [c]
     rw [map_mul,map_mul,map_mul,map_inv,map_inv]
     calc

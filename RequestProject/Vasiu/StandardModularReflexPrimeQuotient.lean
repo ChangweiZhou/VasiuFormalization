@@ -40,7 +40,7 @@ theorem localizedReflexFractionRatEquiv_eq (p : ℕ) (hp : p.Prime) :
   change localizedReflexFractionRatEquiv p hp
     ((reflexPrimeFractionRatEquiv (basePrime p hp)).symm
       (reflexPrimeFractionRatEquiv (basePrime p hp) x)) = _ at hx
-  simpa only [RingEquiv.symm_apply_apply] using hx
+  simpa only [RingEquiv.symm_apply_apply] using! hx
 
 /-- The generic field map really extends the existing prime-local ring map. -/
 theorem reflexFractionRat_algebraMap (p : ℕ) (hp : p.Prime)

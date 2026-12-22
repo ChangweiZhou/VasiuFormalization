@@ -40,7 +40,7 @@ theorem mixedTwistScalarExtensionPower_iterate :
       letI := Module.compHom (ringHomTensorCarrier S S (twistedCoefficientPower S τ 0) (ringHomTensorCarrier R S f P)) f
       intro x
       rw [twistedVerschiebungIterate_zero, twistedVerschiebungIterate_zero]
-      simpa only [map_one] using mixedTwistScalarExtensionPower_tmul R S f σ τ hcomm P 0 1 x
+      simpa only [map_one] using! mixedTwistScalarExtensionPower_tmul R S f σ τ hcomm P 0 1 x
   | succ n ih =>
       letI := ringHomTensorAddCommGroup R R (twistedCoefficientPower R σ n) P
       letI := ringHomTensorTargetModule R R (twistedCoefficientPower R σ n) P

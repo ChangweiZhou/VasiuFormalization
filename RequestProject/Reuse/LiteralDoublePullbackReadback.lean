@@ -17,8 +17,8 @@ theorem literalDoublePullback_fst_eq
     q ≫ pullback.fst (pullback.snd p b) c =
       q' ≫ pullback.fst (pullback.snd p b) c' := by
   apply pullback.hom_ext
-  · simpa only [Category.assoc] using hx
-  · simpa only [Category.assoc, pullback.condition] using hb
+  · simpa only [Category.assoc] using! hx
+  · simpa only [Category.assoc, pullback.condition] using! hb
 
 end VasiuICM
 #print axioms VasiuICM.literalDoublePullback_fst_eq

@@ -146,7 +146,7 @@ theorem translationEndomorphism_square :
         pullback.snd g (Spec.map (CommRingCat.ofHom (algebraMap R B))) =
       pullback.snd g (Spec.map (CommRingCat.ofHom (algebraMap R B))) ≫
         Spec.map (CommRingCat.ofHom (algebraMap B B)) := by
-  simpa using LG.translationEndomorphism_snd a
+  simpa using! LG.translationEndomorphism_snd a
 
 /-- The canonical differential cocycle for the actual translations. It is
 proved from the geometric group identity and the accepted composition law;

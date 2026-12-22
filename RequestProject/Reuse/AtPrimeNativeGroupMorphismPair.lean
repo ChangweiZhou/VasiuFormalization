@@ -22,9 +22,9 @@ theorem atPrimeNativeGroupMorphism_pair_naturality :
     let hF := atPrimeNativeGroupMorphism_over R q x y G₁ G₂ f hf
     atPrimeNativeProductToGlobal R q x y G₁.hom ≫
       pullback.map s₁ s₁ s₂ s₂ F F (𝟙 _)
-        (by simpa using hF.symm) (by simpa using hF.symm) =
+        (by simpa using! hF.symm) (by simpa using! hF.symm) =
       pullback.map G₁.hom G₁.hom G₂.hom G₂.hom f f (𝟙 _)
-        (by simpa using hf.symm) (by simpa using hf.symm) ≫
+        (by simpa using! hf.symm) (by simpa using! hf.symm) ≫
         atPrimeNativeProductToGlobal R q x y G₂.hom := by
   dsimp only
   apply pullback.hom_ext

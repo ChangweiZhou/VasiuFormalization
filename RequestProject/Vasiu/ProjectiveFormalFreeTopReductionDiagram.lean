@@ -23,7 +23,7 @@ private theorem nativeHomologyIsoSc'_naturality
     q (q+1) (q+2) (CochainComplex.prev_nat_succ q)
       (CochainComplex.next ℕ (q+1))).hom.naturality f
   have hh := congrArg (ShortComplex.homologyFunctor (ModuleCat R)).map h
-  simpa only [Functor.map_comp] using hh
+  simpa only [Functor.map_comp] using! hh
 
 private def nativeCochainTopIso
     (K : CochainComplex (ModuleCat.{u} R) ℕ) (q : ℕ) (hg : K.d (q+1) (q+2) = 0) :

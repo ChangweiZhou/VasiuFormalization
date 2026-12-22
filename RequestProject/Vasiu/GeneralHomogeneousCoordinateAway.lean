@@ -20,7 +20,7 @@ def generalHomogeneousCoordinateAwayConstants {σ : Type u} {R : Type u} [CommRi
 def generalHomogeneousCoordinateAwayRatio {σ : Type u} {R : Type u} [CommRing R] (j i : σ) :
     Away (MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.X j) :=
   Away.mk _ (MvPolynomial.isHomogeneous_X R j) 1 (MvPolynomial.X i)
-    (by simpa only [smul_eq_mul,mul_one] using MvPolynomial.isHomogeneous_X R i)
+    (by simpa only [smul_eq_mul,mul_one] using! MvPolynomial.isHomogeneous_X R i)
 
 theorem generalHomogeneousCoordinateAwayRatio_self {σ : Type u} {R : Type u} [CommRing R] (j : σ) :
     generalHomogeneousCoordinateAwayRatio (R := R) j j = 1 := by
@@ -39,7 +39,7 @@ def generalHomogeneousCoordinateAwayEvaluation
       (MvPolynomial.X j) →+* C :=
   (IsLocalization.Away.lift (S := Localization.Away (MvPolynomial.X j : MvPolynomial σ R))
     (g := MvPolynomial.eval₂Hom ρ a) (MvPolynomial.X j)
-    (by simpa only [MvPolynomial.eval₂Hom_X'] using ha)).comp
+    (by simpa only [MvPolynomial.eval₂Hom_X'] using! ha)).comp
       (algebraMap _ (Localization.Away (MvPolynomial.X j : MvPolynomial σ R)))
 
 /-- The actual evaluated homogeneous fraction satisfies the denominator
@@ -57,14 +57,14 @@ theorem generalHomogeneousCoordinateAwayEvaluation_mk_spec
     (S := Localization.Away (MvPolynomial.X j : MvPolynomial σ R))
     (g := MvPolynomial.eval₂Hom ρ a) (MvPolynomial.X j)
     (show IsUnit (MvPolynomial.eval₂Hom ρ a (MvPolynomial.X j)) by
-      simpa only [MvPolynomial.eval₂Hom_X'] using ha)
+      simpa only [MvPolynomial.eval₂Hom_X'] using! ha)
   have h := congrArg L (IsLocalization.mk'_spec'
     (Localization.Away (MvPolynomial.X j : MvPolynomial σ R)) p
     (⟨(MvPolynomial.X j)^k,⟨k,rfl⟩⟩ : Submonoid.powers (MvPolynomial.X j)))
   change (a j)^k * L ((Away.mk (MvPolynomial.homogeneousSubmodule σ R)
     (MvPolynomial.isHomogeneous_X R j) k p hp).val) = _
   rw [Away.val_mk,Localization.mk_eq_mk']
-  simpa only [L,map_mul,IsLocalization.Away.lift_eq,map_pow,MvPolynomial.eval₂Hom_X'] using h
+  simpa only [L,map_mul,IsLocalization.Away.lift_eq,map_pow,MvPolynomial.eval₂Hom_X'] using! h
 
 
 end VasiuICM

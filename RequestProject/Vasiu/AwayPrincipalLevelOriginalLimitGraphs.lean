@@ -19,7 +19,7 @@ def awayPrincipalLevelOriginalLimitGraph
         (originalPrescribedDrinfeldLimitProjection ((basePrime p hp).localRing) i) :=
   pullback.lift (𝟙 _) (awayPrincipalThreeOriginalLimitAction p hp hp5
     (awayPrincipalLevelToThree p hp i.val.val i.property g)).hom.left
-      (by simpa only [Category.id_comp] using
+      (by simpa only [Category.id_comp] using!
         (awayPrincipalLevelOriginalLimitAction_projection p hp hp5 i g).symm)
 
 @[reassoc] theorem awayPrincipalLevelOriginalLimitGraph_fst

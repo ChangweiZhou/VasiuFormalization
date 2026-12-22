@@ -58,10 +58,10 @@ def map (C : NormalizedCubicChart W base P) (f : R →+* S) :
   isY := C.isY
   hom := f.comp C.hom
   inverse := f C.inverse
-  inverse_spec := by simpa only [map_mul, map_one] using congrArg f C.inverse_spec
+  inverse_spec := by simpa only [map_mul, map_one] using! congrArg f C.inverse_spec
   base_spec a := congrArg f (C.base_spec a)
   coord_spec i := by
-    simpa only [RingHom.comp_apply, map_mul] using congrArg f (C.coord_spec i)
+    simpa only [RingHom.comp_apply, map_mul] using! congrArg f (C.coord_spec i)
 
 theorem map_toScheme (C : NormalizedCubicChart W base P) (f : R →+* S) :
     (C.map f).toScheme = Spec.map (CommRingCat.ofHom f) ≫ C.toScheme := by
@@ -84,7 +84,7 @@ theorem compare {base' : A →+* R} {Q : Fin 3 → R}
     · exact hdc 1
   · symm
     apply normalizedYZ_compare W Q P ds cs hds hcs
-        (fun i j => by simpa only [mul_comm] using (hc j i)) df cf
+        (fun i j => by simpa only [mul_comm] using! (hc j i)) df cf
     · intro a
       exact (hdb a).trans (hcb a).symm
     · exact hdc 0

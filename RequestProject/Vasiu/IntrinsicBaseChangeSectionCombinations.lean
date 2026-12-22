@@ -20,7 +20,7 @@ theorem baseChangeProjectSection_one :
       G.toAnthropicRelativeGroupLaw.one g := by
   apply Subtype.ext
   change ((𝟙 _) ≫ (G.baseChange g).one) ≫ pullback.fst G.hom g = g ≫ G.one
-  simpa only [Category.id_comp] using G.baseChange_one_comp_fst g
+  simpa only [Category.id_comp] using! G.baseChange_one_comp_fst g
 
 theorem baseChangeProjectSection_mul
     (P Q : SchemeHomOver (𝟙 (Spec (.of B))) (G.baseChange g).hom) :

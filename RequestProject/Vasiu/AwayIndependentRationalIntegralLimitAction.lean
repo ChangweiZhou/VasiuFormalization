@@ -87,7 +87,7 @@ variable (hp5 : 5 ≤ p)
       (originalPrescribedDrinfeldAlgebra ℚ i.toRational.val i.toRational.property).baseMap ≫
       Spec.map (CommRingCat.ofHom (algebraMap ℚ (CoordinateRing ℚ))) ≫ ratToGenericBase p hp = _
   rw [← Category.assoc, awayIndependentRationalIntegralLimitMap_projection]
-  simpa only [Category.assoc] using
+  simpa only [Category.assoc] using!
     congrArg (fun k => awayIndependentRationalLimitProjection p i ≫ k ≫ ratToGenericBase p hp)
       (awayIndependentRationalIntegralStageMap_ground p hp g i)
 

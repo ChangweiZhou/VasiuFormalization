@@ -15,7 +15,7 @@ theorem basis_mem_ideal_smul_top_iff (v : M) :
       apply Submodule.smul_le.mpr
       intro a ha w hw
       change b.repr (a • w) i ∈ I
-      simpa only [map_smul, Finsupp.smul_apply, smul_eq_mul, mul_comm] using I.smul_mem (b.repr w i) ha
+      simpa only [map_smul, Finsupp.smul_apply, smul_eq_mul, mul_comm] using! I.smul_mem (b.repr w i) ha
     exact hle hv
   · intro hv
     rw [← b.sum_repr v]

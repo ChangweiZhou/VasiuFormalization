@@ -223,7 +223,7 @@ noncomputable def pointsDirectProductEquiv :
     rw [← hab] at hmul
     simp only [Points.toAlgHom_ofAlgHom, Algebra.TensorProduct.lift_tmul,
       Points.toAlgHom_apply, directProductPointsHom_fst, directProductPointsHom_snd]
-    simpa using hmul.symm
+    simpa using! hmul.symm
   right_inv := by
     intro p
     refine Prod.ext (Points.ext fun a => ?_) (Points.ext fun b => ?_)

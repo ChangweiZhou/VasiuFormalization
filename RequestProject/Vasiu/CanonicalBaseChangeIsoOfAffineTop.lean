@@ -48,7 +48,7 @@ theorem canonicalBaseChange_isIso_of_affine_top
   have h2 : Function.Bijective α2 := (ConcreteCategory.isIso_iff_bijective _).mp inferInstance
   have h3 : Function.Bijective α3 := (ConcreteCategory.isIso_iff_bijective _).mp inferInstance
   have hc : Function.Bijective (α3 ∘ (α2 ∘ (α1 ∘ α0))) := by
-    simpa only [Hom.comp_app,CategoryTheory.comp_apply,Function.comp_def] using hiter
+    simpa only [Hom.comp_app,CategoryTheory.comp_apply,Function.comp_def] using! hiter
   have hc2 : Function.Bijective (α2 ∘ (α1 ∘ α0)) :=
     (Function.Bijective.of_comp_iff' h3 _).mp hc
   have hc1 : Function.Bijective (α1 ∘ α0) :=

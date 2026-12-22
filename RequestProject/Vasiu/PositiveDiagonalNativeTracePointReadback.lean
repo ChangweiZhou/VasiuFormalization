@@ -38,7 +38,7 @@ include hover hg hgroup in
     (affinePointToSection (model J) (uniformizationAddHom J z)).val ≫ g =
       (affinePointToSection (model (positiveDiagonalPeriodHodge J d hd))
         (uniformizationAddHom (positiveDiagonalPeriodHodge J d hd) ((d:ℂ)*z))).val := by
-  simpa only [positiveDiagonalPeriodCurvePointHom_uniformization] using
+  simpa only [positiveDiagonalPeriodCurvePointHom_uniformization] using!
     positiveDiagonalNativeTrace_point_readback J d hd g hover hg (uniformizationAddHom J z)
 
 end VasiuICM.StandardModularPeriodUniformization

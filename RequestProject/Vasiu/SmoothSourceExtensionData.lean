@@ -66,10 +66,10 @@ theorem denseRange_genericInclusion (O : Type) [CommRing O] [IsDomain O] :
     DenseRange (genericInclusion O).base := by
   have hker : RingHom.ker (algebraMap O (FractionRing O)) = ⊥ :=
     (RingHom.ker_eq_bot_iff_eq_zero _).2 fun x hx =>
-      IsFractionRing.injective O (FractionRing O) (by simpa using hx)
+      IsFractionRing.injective O (FractionRing O) (by simpa using! hx)
   have h := (PrimeSpectrum.denseRange_comap_iff_ker_le_nilRadical
     (f := algebraMap O (FractionRing O))).2 (by rw [hker]; exact bot_le)
-  simpa [genericInclusion] using h
+  simpa [genericInclusion] using! h
 
 /-- **The generic fibre of a smooth scheme over a domain is dense in it.**
 

@@ -121,7 +121,7 @@ theorem coordinateMatrix_period (J : HodgeDomain) :
   change c * a + d * c = 0 at hsq10
   have hy : (period J).im ≠ 0 := period_im_ne_zero J
   have hcy : c * (period J).im = 1 := by
-    simpa [mul_comm] using him
+    simpa [mul_comm] using! him
   have hcp : c ≠ 0 := by
     intro hc
     rw [hc] at him
@@ -131,7 +131,7 @@ theorem coordinateMatrix_period (J : HodgeDomain) :
     change ((period J).re * c + a) * (period J).im =
       0 * (period J).im at h
     have h' : ((period J).re * c + a) * (period J).im = 0 := by
-      simpa using h
+      simpa using! h
     calc
       a * (period J).im =
           ((period J).re * c + a) * (period J).im -
@@ -192,7 +192,7 @@ theorem coordinateMatrix_period (J : HodgeDomain) :
       coordinateMatrix (period J) 0 0 =
           -((period J).re / (period J).im) := by
             simp [coordinateMatrix]
-      _ = a := by simpa only [neg_div] using ha.symm
+      _ = a := by simpa only [neg_div] using! ha.symm
   · calc
       coordinateMatrix (period J) 0 1 =
           -((period J).re ^ 2 + (period J).im ^ 2) /
@@ -200,8 +200,8 @@ theorem coordinateMatrix_period (J : HodgeDomain) :
             simp [coordinateMatrix]
             ring
       _ = b := hb.symm
-  · simpa [coordinateMatrix, c] using hc.symm
-  · simpa [coordinateMatrix, d] using hd.symm
+  · simpa [coordinateMatrix, c] using! hc.symm
+  · simpa [coordinateMatrix, d] using! hd.symm
 
 end StandardModularPeriodCoordinate
 end VasiuICM

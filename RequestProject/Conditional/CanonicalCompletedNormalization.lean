@@ -165,6 +165,6 @@ theorem canonicalNormalization_isInvariant [Fintype Q]
   obtain ⟨r, hr⟩ := IsIntegrallyClosed.isIntegral_iff.mp hy_integral
   use r
   apply Subtype.ext
-  simpa [← hr] using hy
+  simpa [← hr] using! hy
 
 end VasiuICM.Conditional

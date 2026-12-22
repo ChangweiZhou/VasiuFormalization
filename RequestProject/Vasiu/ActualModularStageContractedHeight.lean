@@ -16,10 +16,10 @@ theorem actualModularStage_contracted_special_height_two
   have h3 := modularBasePrime_three_isUnit p hp h5
   have hpC : (p : CoordinateRing ((basePrime p hp).localRing)) ∈ (finiteStageCoefficientPrime ((basePrime p hp).localRing) i Q) := by
     change algebraMap (CoordinateRing ((basePrime p hp).localRing)) _ (p : CoordinateRing ((basePrime p hp).localRing)) ∈ Q
-    simpa only [map_natCast] using hpQ
+    simpa only [map_natCast] using! hpQ
   have hpP : (p : ((basePrime p hp).localRing)[X]) ∈ (coefficientParameterPrime ((basePrime p hp).localRing) (finiteStageCoefficientPrime ((basePrime p hp).localRing) i Q)) := by
     change algebraMap ((basePrime p hp).localRing)[X] (CoordinateRing ((basePrime p hp).localRing)) (p : ((basePrime p hp).localRing)[X]) ∈ (finiteStageCoefficientPrime ((basePrime p hp).localRing) i Q)
-    simpa only [map_natCast] using hpC
+    simpa only [map_natCast] using! hpC
   have hdim : ringKrullDim (CoefficientParameterLocalRing ((basePrime p hp).localRing) (finiteStageCoefficientPrime ((basePrime p hp).localRing) i Q)) = 2 :=
     (finiteStageLocal_dimension_eq_parameter ((basePrime p hp).localRing) i Q h3).symm.trans
       (actualModularFiniteStageLocal_dimension_eq_two p hp h5 i Q hd)

@@ -25,7 +25,7 @@ theorem modularCoordinate_coprime_of_natCast_isUnit (p : ℕ) (hp : p.Prime)
     coordinate_natCast_unit_geometric_ne_zero ((basePrime p hp).localRing) K h3 n hn
   have hp0 : (p : K) = 0 := by
     have hh := congrArg (algebraMap F K) (modularBase_residue_prime_eq_zero p hp)
-    simpa only [map_natCast,map_zero] using hh
+    simpa only [map_natCast,map_zero] using! hh
   apply Nat.Coprime.symm
   apply hp.coprime_iff_not_dvd.mpr
   rintro ⟨d,rfl⟩

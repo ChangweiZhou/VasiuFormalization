@@ -145,7 +145,7 @@ theorem surjective_mulByN_of_flat (A : AbelianSchemeCore S) (n : ℕ)
     rw [hz0, hf, ← Scheme.Hom.comp_apply, CommGroupSchemeOver.one_comp_mulByN]
   have hzV : z ∈ V := by
     rw [hV.eq_univ ⟨z0, hV0⟩]; trivial
-  simpa only [V, Set.mem_preimage, hz] using hzV
+  simpa only [V, Set.mem_preimage, hz] using! hzV
 
 /-- The isogeny theorem for `[n]` makes `[n]` surjective (no further input). -/
 theorem IsogenyTheorem.surjective {n : ℕ} (h : A.IsogenyTheorem n) :

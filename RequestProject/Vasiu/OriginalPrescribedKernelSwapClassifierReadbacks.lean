@@ -26,7 +26,7 @@ private theorem kernelSwap_classifier_input :
 theorem originalKernelSwap_classifier :
     (originalReductionKernelMap R hij hthree D C ≫ originalStageSwapMap R D) ≫ D.baseMap =
       Spec.map (CommRingCat.ofHom (classifierAlgHom R (originalStageMarkedFamily R D).swap).toRingHom) := by
-  simpa only [originalCyclicKernelGroundMap_spec] using
+  simpa only [originalCyclicKernelGroundMap_spec] using!
     classifierPoint_swap_coefficient R D (originalStageMarkedFamily R D)
       (originalCyclicKernelGroundMap R hij hthree D C) (kernelSwap_classifier_input R hij hthree D C)
 
@@ -45,7 +45,7 @@ theorem originalKernelSwap_projectedFirst :
       Spec.map (CommRingCat.ofHom (originalCyclicKernelGroundMap R hij hthree D C).toRingHom) ≫ D.second.val := by
     rw [originalCyclicKernelGroundMap_spec]
     exact hV
-  simpa only [originalCyclicKernelGroundMap_spec] using
+  simpa only [originalCyclicKernelGroundMap_spec] using!
     classifierPoint_swap_matrixFirst R D (originalStageMarkedFamily R D)
       (originalCyclicKernelGroundMap R hij hthree D C) (kernelSwap_classifier_input R hij hthree D C)
       (originalStageIntrinsicFirst R D) (originalStageIntrinsicSecond R D) C.val.val hV'
@@ -65,7 +65,7 @@ theorem originalKernelSwap_projectedSecond :
       Spec.map (CommRingCat.ofHom (originalCyclicKernelGroundMap R hij hthree D C).toRingHom) ≫ D.first.val := by
     rw [originalCyclicKernelGroundMap_spec]
     exact hU
-  simpa only [originalCyclicKernelGroundMap_spec] using
+  simpa only [originalCyclicKernelGroundMap_spec] using!
     classifierPoint_swap_matrixSecond R D (originalStageMarkedFamily R D)
       (originalCyclicKernelGroundMap R hij hthree D C) (kernelSwap_classifier_input R hij hthree D C)
       (originalStageIntrinsicFirst R D) (originalStageIntrinsicSecond R D) C.val.val hU'

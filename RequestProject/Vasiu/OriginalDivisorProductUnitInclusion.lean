@@ -26,7 +26,7 @@ def fixEffectiveLeft (F : LocalBilinearMap M N P ⊤)
             (1 : Γ(X,A.unop))
           change Hom.app μ B.unop (X.presheaf.map i (1 : Γ(X,A.unop))) =
             M.presheaf.map i (Hom.app μ A.unop (1 : Γ(X,A.unop))) at hh
-          simpa only [map_one] using hh.symm
+          simpa only [map_one] using! hh.symm
         have hn := F.naturality i.unop.le (show A.unop ≤ ⊤ from le_top)
           (Hom.app μ A.unop (1 : Γ(X,A.unop))) s
         have hi : (homOfLE i.unop.le).op = i := Subsingleton.elim _ _

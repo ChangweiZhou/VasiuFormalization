@@ -120,28 +120,28 @@ def coefficientFamilyIsoOfEq (Q : MarkedPresentation B) (h : P.map f = Q) :
       pullback.snd (structureMorphism P.curve) (Spec.map (CommRingCat.ofHom f)) =
       structureMorphism Q.curve := by
   subst Q
-  simpa [coefficientFamilyIsoOfEq] using P.coefficientFamilyIso_over f
+  simpa [coefficientFamilyIsoOfEq] using! P.coefficientFamilyIso_over f
 
  theorem coefficientFamilyIsoOfEq_first (Q : MarkedPresentation B) (h : P.map f = Q) :
     Q.firstSection ≫ (P.coefficientFamilyIsoOfEq f Q h).hom =
       sectionBaseChangeLift (structureMorphism P.curve) P.firstSection
         (affineAlgSection_over P.curve _) (Spec.map (CommRingCat.ofHom f)) := by
   subst Q
-  simpa [coefficientFamilyIsoOfEq] using P.coefficientFamilyIso_first f
+  simpa [coefficientFamilyIsoOfEq] using! P.coefficientFamilyIso_first f
 
  theorem coefficientFamilyIsoOfEq_second (Q : MarkedPresentation B) (h : P.map f = Q) :
     Q.secondSection ≫ (P.coefficientFamilyIsoOfEq f Q h).hom =
       sectionBaseChangeLift (structureMorphism P.curve) P.secondSection
         (affineAlgSection_over P.curve _) (Spec.map (CommRingCat.ofHom f)) := by
   subst Q
-  simpa [coefficientFamilyIsoOfEq] using P.coefficientFamilyIso_second f
+  simpa [coefficientFamilyIsoOfEq] using! P.coefficientFamilyIso_second f
 
  theorem coefficientFamilyIsoOfEq_origin (Q : MarkedPresentation B) (h : P.map f = Q) :
     yOriginSection Q.curve ≫ (P.coefficientFamilyIsoOfEq f Q h).hom =
       sectionBaseChangeLift (structureMorphism P.curve) (yOriginSection P.curve)
         (yOriginSection_over P.curve) (Spec.map (CommRingCat.ofHom f)) := by
   subst Q
-  simpa [coefficientFamilyIsoOfEq] using P.coefficientFamilyIso_origin f
+  simpa [coefficientFamilyIsoOfEq] using! P.coefficientFamilyIso_origin f
 
 end VasiuICM.StandardModularIntegralLevelThree.MarkedPresentation
 #print axioms VasiuICM.StandardModularIntegralLevelThree.MarkedPresentation.coefficientFamilyIso

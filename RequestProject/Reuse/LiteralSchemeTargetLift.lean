@@ -13,7 +13,7 @@ variable {X Y S T U : Scheme}
   (b : S ⟶ U) (c : U ⟶ T) (h : q ≫ p = a ≫ (b ≫ c))
 
 def targetLift : X ⟶ pullback p c :=
-  pullback.lift q (a ≫ b) (by simpa only [Category.assoc] using h)
+  pullback.lift q (a ≫ b) (by simpa only [Category.assoc] using! h)
 
 @[reassoc] theorem targetLift_fst : targetLift q a p b c h ≫ pullback.fst p c = q :=
   pullback.lift_fst ..

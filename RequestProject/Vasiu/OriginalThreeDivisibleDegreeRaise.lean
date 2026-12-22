@@ -13,7 +13,7 @@ def originalThreeLevelDegreeRaise (d : ℕ) (hd : 2 ≤ d)
     ThreeDivisibleUnitDrinfeldLevel R :=
   ⟨⟨d*i.val.val,
     le_trans hd (Nat.le_mul_of_pos_right d (lt_of_lt_of_le (by decide : 0 < 2) i.val.two_le)),
-    by simpa only [Nat.cast_mul] using hu.mul i.val.isUnit⟩,
+    by simpa only [Nat.cast_mul] using! hu.mul i.val.isUnit⟩,
     dvd_mul_of_dvd_right i.property d⟩
 
 theorem originalThreeLevelDegreeRaise_val (d : ℕ) (hd : 2 ≤ d)

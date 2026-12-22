@@ -80,7 +80,7 @@ theorem chart_ev (f : MvPolynomial (Fin 2) ℚ) :
             (evalHom (L := ℂ) lam).toRingHom)).comp
               (algebraMap ℚ (MvPolynomial (Fin 2) ℚ)) :=
         Subsingleton.elim _ _
-      simpa using DFunLike.congr_fun h1 q
+      simpa using! DFunLike.congr_fun h1 q
     · intro i
       fin_cases i
       · show chart (ev (MvPolynomial.X 0)) =
@@ -136,7 +136,7 @@ theorem chart_injective : Function.Injective chart := by
                 (algebraMap ℚ (MvPolynomial (Fin 2) ℚ)) =
             ev.comp (algebraMap ℚ (MvPolynomial (Fin 2) ℚ)) :=
           Subsingleton.elim _ _
-        simpa using DFunLike.congr_fun h1 q
+        simpa using! DFunLike.congr_fun h1 q
       · intro i
         fin_cases i
         · show algebraMap AffineRing CoordinateRing

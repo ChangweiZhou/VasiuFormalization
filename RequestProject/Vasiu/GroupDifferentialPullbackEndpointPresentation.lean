@@ -34,7 +34,7 @@ theorem square_endpoint_transport_presented
     (hB : B = endpoint e q b hb M) :
     S ≪≫ (pullback h).mapIso A ≪≫ H = B := by
   subst S A H B
-  simpa only [Iso.trans_assoc] using
+  simpa only [Iso.trans_assoc] using!
     square_endpoint_transport e t h d p q a b he ht ha hb hab M
 
 end VasiuICM.ModulePullbackCoherence

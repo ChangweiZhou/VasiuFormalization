@@ -269,12 +269,12 @@ theorem coverToAdjointHom_deckAction_invariant (k : Multiplicative (ZMod 2)) :
   rcases hz (Multiplicative.toAdd k) with hk | hk
   · have hk1 : k = 1 := by
       apply Multiplicative.toAdd.injective
-      simpa using hk
+      simpa using! hk
     rw [hk1, map_one]
     exact Category.id_comp _
   · have hk1 : k = Multiplicative.ofAdd (1 : ZMod 2) := by
       apply Multiplicative.toAdd.injective
-      simpa using hk
+      simpa using! hk
     rw [hk1, deckCoverAction_generator, deckCoverAut_toHom]
     exact coverToAdjointHom_deck_invariant
 

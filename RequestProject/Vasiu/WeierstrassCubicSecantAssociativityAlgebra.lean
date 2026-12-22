@@ -24,9 +24,9 @@ private theorem secant_slope_relations {R : Type u} [CommRing R]
     linear_combination (m-l)*hT+hC+β*hDE
   constructor
   · have hz : t+l-u-m = 0 :=
-      (hD.mul hE).isRegular.left (by simpa only [mul_zero] using hTU)
+      (hD.mul hE).isRegular.left (by simpa only [mul_zero] using! hTU)
     linear_combination hz
-  · exact sub_eq_zero.mp (hD.isRegular.left (by simpa only [mul_zero] using hT'))
+  · exact sub_eq_zero.mp (hD.isRegular.left (by simpa only [mul_zero] using! hT'))
 
 /-- Associativity of the two secant expressions when all four required
 coordinate differences are units. This is an identity over any commutative ring. -/

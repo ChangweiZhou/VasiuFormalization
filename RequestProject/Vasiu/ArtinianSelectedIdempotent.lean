@@ -23,7 +23,7 @@ theorem artinian_exists_selected_idempotent
   have hker : ∀ x ∈ RingHom.ker f, IsNilpotent x := by
     intro x hx
     have hx' : E (Ideal.Quotient.mk (nilradical Q) x) = E 0 := by
-      simpa only [map_zero] using (show f x = 0 from hx)
+      simpa only [map_zero] using! (show f x = 0 from hx)
     have hz : Ideal.Quotient.mk (nilradical Q) x = 0 := E.injective hx'
     exact mem_nilradical.mp ((Ideal.Quotient.eq_zero_iff_mem).mp hz)
   let ε : ∀ p : MaximalSpectrum Q, Q ⧸ p.asIdeal := fun p => if p = q then 1 else 0
@@ -38,9 +38,9 @@ theorem artinian_exists_selected_idempotent
     existsUnique_isIdempotentElem_eq_of_ker_isNilpotent f hker ε hmem hε
   refine ⟨e,he,?_,?_⟩
   · have h := congrFun heε q
-    simpa only [hf,ε,if_pos rfl] using h
+    simpa only [hf,ε,if_pos rfl] using! h
   · intro p hp
     have h := congrFun heε p
-    simpa only [hf,ε,if_neg hp] using h
+    simpa only [hf,ε,if_neg hp] using! h
 end VasiuICM
 #print axioms VasiuICM.artinian_exists_selected_idempotent

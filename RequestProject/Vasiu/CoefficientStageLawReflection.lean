@@ -29,7 +29,7 @@ theorem coefficient_stage_law_of_fixedModel_equality
         rw [Category.assoc,hf]
       _ = (finiteCoefficientBaseChangeTransition q h ≫ oldL) ≫ pullback.fst _ _ := by rw [hL]
       _ = (finiteCoefficientBaseChangeTransition q h ≫ oldR) ≫ pullback.fst _ _ := by
-        simpa only [Category.assoc] using heq
+        simpa only [Category.assoc] using! heq
       _ = newR ≫ pullback.fst _ _ := by rw [← hR,Category.assoc,hf]
   · exact hbase
 

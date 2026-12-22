@@ -25,7 +25,7 @@ def basisIdealSecond : SchemeHomOver (G.basisIdealBase n) G.hom :=
 theorem basisIdeal_basis : G.IsDrinfeldBasisOver n (G.basisIdealBase n)
     (G.basisIdealFirst n) (G.basisIdealSecond n) := by
   apply (G.torsionPairBasisIdeal_comap_iff n (G.torsionPairBasisIdeal n).subschemeι).mp
-  simpa only [Category.id_comp] using
+  simpa only [Category.id_comp] using!
     AnthropicBasisRepresentationAux.comap_comp_subschemeι_eq_bot
       (G.torsionPairBasisIdeal n) (𝟙 _)
 

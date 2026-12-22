@@ -75,7 +75,7 @@ theorem _root_.AlgebraicGeometry.Scheme.Modules.RGlue.linearIndependent (W : X.O
   have hli := b.linearIndependent
   rw [Fintype.linearIndependent_iff] at hli
   have := hli (fun i => X.presheaf.map (homOfLE j.2.1).op (c i)) (by
-    simpa only [hb] using hc')
+    simpa only [hb] using! hc')
   exact this i
 
 

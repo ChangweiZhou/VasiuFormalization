@@ -114,10 +114,10 @@ theorem no_square_eq_prime_mul_unit_of_unramified_localization
   have hyJ : y ∈ J :=
     (Ideal.isRadical_iff_pow_one_lt 2 (by omega)).1 hrad y hy2J
   have hyJ' : y ∈ Ideal.span {algebraMap A B q} := by
-    simpa [J, Ideal.map_span, Set.image_singleton] using hyJ
+    simpa [J, Ideal.map_span, Set.image_singleton] using! hyJ
   obtain ⟨b, hb⟩ := Ideal.mem_span_singleton.mp hyJ'
   have hq0 : algebraMap A B q ≠ 0 := by
-    simpa using (FaithfulSMul.algebraMap_injective A B).ne hq.ne_zero
+    simpa using! (FaithfulSMul.algebraMap_injective A B).ne hq.ne_zero
   have hc : algebraMap A B q * b ^ 2 = algebraMap A B u := by
     apply mul_left_cancel₀ hq0
     calc

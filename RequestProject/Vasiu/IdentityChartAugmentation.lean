@@ -49,7 +49,7 @@ theorem augmentationRingHom_structureMap (b : Γ(S, V.1)) :
       Scheme.Hom.appLE, Scheme.Hom.congr_app he, Scheme.Hom.id_app]
     simp only [Category.assoc, ← Functor.map_comp]
     exact hmap _
-  simpa [structureMap, augmentationRingHom] using congr(($hcomp).hom b)
+  simpa [structureMap, augmentationRingHom] using! congr(($hcomp).hom b)
 
 /-- The actual augmentation as an algebra map; its compatibility is proved
 from the section equation, rather than supplied as a chart hypothesis. -/

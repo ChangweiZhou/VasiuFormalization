@@ -22,7 +22,7 @@ theorem IsDrinfeldBasisOver.actualBaseChange [IsSeparated G.hom]
     (G.baseChange g).IsDrinfeldBasisOver n (𝟙 _)
       (G.baseChangeLiftSection g P) (G.baseChangeLiftSection g Q) := by
   apply (G.isDrinfeldBasisOver_actualBaseChange_iff g n _ _).mpr
-  simpa only [baseChangeProjectSection_lift] using hb
+  simpa only [baseChangeProjectSection_lift] using! hb
 end VasiuICM.CommGroupSchemeOver
 #print axioms VasiuICM.CommGroupSchemeOver.baseChangeProjectSection_lift
 #print axioms VasiuICM.CommGroupSchemeOver.IsDrinfeldBasisOver.actualBaseChange

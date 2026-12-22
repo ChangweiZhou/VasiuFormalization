@@ -34,14 +34,14 @@ theorem twoOpenPatchSnd_isLocalizedModule :
     change Function.Bijective (fun v : Py => (s : A) • v)
     rw [← hn]
     change Function.Bijective (fun v : Py => algebraMap A (Localization.Away y) (y^n) • v)
-    simpa only [map_pow] using (IsLocalization.Away.algebraMap_pow_isUnit (S := Localization.Away y) y n).smul_bijective (β := Py)
+    simpa only [map_pow] using! (IsLocalization.Away.algebraMap_pow_isUnit (S := Localization.Away y) y n).smul_bijective (β := Py)
   · intro v
     obtain ⟨⟨u,s⟩,hs⟩ := IsLocalizedModule.surj
       (Submonoid.powers (algebraMap A (Localization.Away x) y)) ix
       (e.symm (1 ⊗ₜ[Localization.Away y] v))
     obtain ⟨n,hn⟩ := s.property
     have hs' : (y^n) • e.symm (1 ⊗ₜ[Localization.Away y] v) = ix u := by
-      simpa only [Submonoid.smul_def, ← hn, ← map_pow, algebraMap_smul] using hs
+      simpa only [Submonoid.smul_def, ← hn, ← map_pow, algebraMap_smul] using! hs
     have hc : e (ix u) = 1 ⊗ₜ[Localization.Away y] ((y^n) • v) := by
       rw [← hs', tmul_smul]
       exact (e.toLinearMap.map_smul_of_tower (y^n) _).trans (congrArg (fun z => (y^n) • z) (e.apply_symm_apply _))
@@ -56,7 +56,7 @@ theorem twoOpenPatchSnd_isLocalizedModule :
     refine ⟨⟨y^n,⟨n,rfl⟩⟩,?_⟩
     apply Subtype.ext
     apply Prod.ext
-    · simpa only [Submonoid.smul_def, ← hn, ← map_pow, algebraMap_smul] using hs
+    · simpa only [Submonoid.smul_def, ← hn, ← map_pow, algebraMap_smul] using! hs
     · exact congrArg (fun v : Py => (y^n) • v) hz
 
 end VasiuICM

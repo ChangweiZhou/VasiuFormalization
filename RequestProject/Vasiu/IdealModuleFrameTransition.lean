@@ -25,7 +25,7 @@ theorem regularEquationSection_smul (U : X.affineOpens)
   apply Subtype.ext
   change (I.toModulesSectionsEquiv U (I.regularEquationSection U t' hI') : Γ(X, U.1)) =
     a * (I.toModulesSectionsEquiv U (I.regularEquationSection U t hI) : Γ(X, U.1))
-  simpa only [I.toModulesSectionsEquiv_coe, I.toModulesι_regularEquationSection] using ht'
+  simpa only [I.toModulesSectionsEquiv_coe, I.toModulesι_regularEquationSection] using! ht'
 
 /-- The literal power-equation frame changes by the power of the unit. -/
 theorem regularEquationSection_power_transition (U : X.affineOpens)

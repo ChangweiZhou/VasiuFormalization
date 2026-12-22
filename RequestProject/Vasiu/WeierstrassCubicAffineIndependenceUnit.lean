@@ -76,7 +76,7 @@ theorem isUnit_X_sub_of_disjoint_and_disjoint_inverse
   apply VasiuICM.isUnit_of_field_maps_ne_zero
   intro K _ k hk
   have hx : k (g (affineX W)) = k (f (affineX W)) :=
-    sub_eq_zero.mp (by simpa only [map_sub] using hk)
+    sub_eq_zero.mp (by simpa only [map_sub] using! hk)
   have hp := affineCoordinateAlgHom_equation W f
   have hq := affineCoordinateAlgHom_equation W g
   rw [WeierstrassCurve.Affine.equation_iff] at hp hq
@@ -94,7 +94,7 @@ theorem isUnit_X_sub_of_disjoint_and_disjoint_inverse
     apply Set.disjoint_iff_forall_ne.mp hPQ
       ⟨(Spec.map (CommRingCat.ofHom k)) z, rfl⟩
       ⟨(Spec.map (CommRingCat.ofHom k)) z, rfl⟩
-    simpa only [Scheme.Hom.comp_apply] using
+    simpa only [Scheme.Hom.comp_apply] using!
       congrArg (fun m : Spec (CommRingCat.of K) ⟶ projectiveScheme W => m z) he
   · have hy' : k (f (affineY W)) = k (affineInverseAlgHom W g (affineY W)) := by
       simp only [affineInverseAlgHom_Y, map_sub, map_neg, map_mul, hx]
@@ -106,7 +106,7 @@ theorem isUnit_X_sub_of_disjoint_and_disjoint_inverse
     apply Set.disjoint_iff_forall_ne.mp hPnQ
       ⟨(Spec.map (CommRingCat.ofHom k)) z, rfl⟩
       ⟨(Spec.map (CommRingCat.ofHom k)) z, rfl⟩
-    simpa only [Scheme.Hom.comp_apply] using
+    simpa only [Scheme.Hom.comp_apply] using!
       congrArg (fun m : Spec (CommRingCat.of K) ⟶ projectiveScheme W => m z) he
 
 end VasiuICM.WeierstrassCubic

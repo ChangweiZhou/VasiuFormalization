@@ -41,7 +41,7 @@ namespace VasiuICM.ProjectiveLine
       (a • sX.kaehler.presheaf.map (homOfLE (show W ≤ ⊤ from le_top)).op ω) := by
     calc
       e.symm a = a • e.symm 1 := by
-        simpa only [smul_eq_mul, mul_one] using e.symm.map_smul a (1 : Γ(X,W))
+        simpa only [smul_eq_mul, mul_one] using! e.symm.map_smul a (1 : Γ(X,W))
       _ = _ := by
         rw [show e.symm 1 = _ from originalAffineDifferentialCoordinate_symm_one sX ω hω W hW]
         exact ((affineKaehlerSectionsEquiv sX W hW).symm.map_smul a _).symm

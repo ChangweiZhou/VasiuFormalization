@@ -35,7 +35,7 @@ theorem formallyUnramified_mulByN_of_isUnit_of_affineUnitNeighborhood
   rw [← G.toAnthropicRelativeGroupLaw_schemeNsmul n]
   apply G.toAnthropicRelativeGroupLaw.formallyUnramified_schemeNsmul_of_isUnit_of_affineUnitNeighborhood
     G.toAnthropicRelativeGroupLaw_commutative B ι hιf _ n hn
-  simpa only [RelativeGroupLaw.kwUnitSection, G.toAnthropicRelativeGroupLaw_one] using hιe
+  simpa only [RelativeGroupLaw.kwUnitSection, G.toAnthropicRelativeGroupLaw_one] using! hιe
 
 /-- Equal relative dimensions and infinitesimal rigidity imply étaleness of
 intrinsic multiplication, without a Noetherian or local-ring hypothesis. -/

@@ -65,7 +65,7 @@ def baseChangedResidualHom (g : DeckGroup) :
     pullback (coverStructure R) (baseMap R K) ⟶
       pullback (coverStructure R) (baseMap R K) :=
   pullback.map _ _ _ _ (residualSpecAction R g).toHom (𝟙 _) (𝟙 _)
-    (by simpa only [Category.comp_id] using
+    (by simpa only [Category.comp_id] using!
       (FiniteLevel.AutOver.toHom_over (residualSpecAction R g)).symm)
     (by simp)
 

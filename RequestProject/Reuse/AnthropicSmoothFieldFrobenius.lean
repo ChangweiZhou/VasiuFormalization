@@ -116,7 +116,7 @@ theorem Algebra.FormallySmooth.linearIndepOn_pow_aux29
       rw [Algebra.smul_def, Algebra.smul_def, mul_pow, ← map_pow, hb x hx]
     have hsum0 : ∑ x ∈ s, b x • x = 0 := pow_eq_zero_iff hp.ne_zero |>.mp hsum
     rw [linearIndepOn_finset_iff] at hs
-    have hb0 := hs b (by simpa using hsum0) x₀ hx₀
+    have hb0 := hs b (by simpa using! hsum0) x₀ hx₀
     have : c x₀ = 0 := by rw [← hb x₀ hx₀, hb0, zero_pow hp.ne_zero]
     rw [hc₀] at this
     exact one_ne_zero this

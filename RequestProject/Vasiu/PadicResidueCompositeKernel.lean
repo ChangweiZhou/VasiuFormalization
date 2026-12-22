@@ -17,7 +17,7 @@ theorem padicResidue_comp_zero_dvd {q : ℕ} [Fact q.Prime]
   obtain ⟨y,hy⟩ := hx
   refine ⟨e.symm y,?_⟩
   have h := congrArg e.symm hy
-  simpa only [map_mul,map_pow,map_natCast,RingEquiv.symm_apply_apply] using h
+  simpa only [map_mul,map_pow,map_natCast,RingEquiv.symm_apply_apply] using! h
 
 end VasiuICM
 #print axioms VasiuICM.padicResidue_comp_zero_dvd

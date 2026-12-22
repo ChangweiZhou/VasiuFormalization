@@ -46,7 +46,7 @@ theorem exists_span_finset_card_eq_spanFinrank {M : Type*} [AddCommGroup M] [Mod
   classical
   obtain ⟨s, hs, hspan⟩ := Submodule.FG.exists_span_set_encard_eq_spanFinrank hJ
   have hfin : s.Finite := Set.finite_of_encard_eq_coe hs
-  refine ⟨hfin.toFinset, ?_, by simpa using hspan⟩
+  refine ⟨hfin.toFinset, ?_, by simpa using! hspan⟩
   have h := hs
   rw [Set.Finite.encard_eq_coe_toFinset_card hfin] at h
   exact_mod_cast h

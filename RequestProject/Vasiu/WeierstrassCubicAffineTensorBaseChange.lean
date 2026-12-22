@@ -201,11 +201,11 @@ theorem affineBaseChangeX_sub_isRegular (c : R) :
   · intro x y h
     apply e.injective
     apply hr.left
-    simpa only [e.map_mul] using congrArg e h
+    simpa only [e.map_mul] using! congrArg e h
   · intro x y h
     apply e.injective
     apply hr.right
-    simpa only [e.map_mul] using congrArg e h
+    simpa only [e.map_mul] using! congrArg e h
 
 theorem affineBaseChangeX_sub_localization_injective (c : R) :
     Function.Injective (algebraMap (AffineBaseChangeTensor W R)

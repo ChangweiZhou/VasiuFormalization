@@ -17,7 +17,7 @@ variable {S : Scheme.{u}} (D : I ⥤ Scheme.{u})
 private def residueLimitDiagram (s : S) : I ⥤ Scheme.{u} where
   obj i := pullback (t.app i) (S.fromSpecResidueField s)
   map {i j} f := pullback.map _ _ _ _ (D.map f) (𝟙 _) (𝟙 _)
-    (by simpa using t.naturality f) (by simp)
+    (by simpa using! t.naturality f) (by simp)
   map_id i := by apply pullback.hom_ext <;> simp
   map_comp f g := by apply pullback.hom_ext <;> simp [Functor.map_comp, Category.assoc]
 

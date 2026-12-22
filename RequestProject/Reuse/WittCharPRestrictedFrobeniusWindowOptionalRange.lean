@@ -38,7 +38,7 @@ theorem wittCharPRestrictedFrobeniusWindow_optional_exists_ideal_range :
   rintro _ ⟨x, rfl⟩
   have hx := hback _ (hpm ⟨x,rfl⟩)
   rw [← wittCharPRestrictedFrobeniusWindowNatTransIterate_carrier p A k ρ hρ n hn X m x] at hx
-  simpa only [LinearEquiv.symm_apply_apply] using hx
+  simpa only [LinearEquiv.symm_apply_apply] using! hx
 end VasiuICM
 set_option pp.universes true
 #check @VasiuICM.wittCharPRestrictedFrobeniusWindow_optional_exists_ideal_range

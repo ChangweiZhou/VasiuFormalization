@@ -67,7 +67,7 @@ theorem exists_factor_of_det_eq_one {A : Type} [CommRing A] [Algebra ℚ A]
   -- The composite with the determinant character is the trivial character.
   have hunit : Units.map (f.toRingHom.toMonoidHom) ModularCurveDerived.determinantUnit = 1 := by
     apply Units.ext
-    simpa [ModularCurveDerived.determinantUnit_val] using hf
+    simpa [ModularCurveDerived.determinantUnit_val] using! hf
   have hTn : ∀ n : ℤ, f (ModularCurveDerived.determinantAlgHom (LaurentPolynomial.T n)) = 1 := by
     intro n
     rw [ModularCurveDerived.determinantAlgHom_T]
@@ -98,7 +98,7 @@ theorem exists_factor_of_det_eq_one {A : Type} [CommRing A] [Algebra ℚ A]
   obtain ⟨h, hh⟩ := hmem
   refine ⟨AffineGroupHopf.Points.toAlgHom h, fun x => ?_⟩
   have := DFunLike.congr_fun hh x
-  simpa using this
+  simpa using! this
 
 /-! ### The sign involution -/
 
@@ -131,7 +131,7 @@ theorem negTautPoint_determinantElement :
     exact negTautPoint_entry i j
   have h1 : Matrix.det (Matrix.of fun i j => slQuotient (entry (Fin 2) ℚ i j)) = 1 := by
     rw [Matrix.det_fin_two]
-    simpa [slEntry00, slEntry01, slEntry10, slEntry11] using sl_det_relation
+    simpa [slEntry00, slEntry01, slEntry10, slEntry11] using! sl_det_relation
   rw [hmat, Matrix.det_neg, h1]
   norm_num
 

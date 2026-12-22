@@ -154,7 +154,7 @@ theorem isRegularRing_of_isStandardSmooth (k B : Type u) [Field k] [CommRing B] 
             = algebraMap Pres.Ring B
               (Matrix.of fun l j => (pderiv (Pres.map l)) (Pres.relation j)).det := rfl
         rw [← h1] at hunitB
-        simpa only [AlgEquiv.symm_apply_apply] using hunitB.map Pres.quotientEquiv.symm
+        simpa only [AlgEquiv.symm_apply_apply] using! hunitB.map Pres.quotientEquiv.symm
       exact hq.ne_top (Ideal.eq_top_of_isUnit_mem q hmk hunit)
     -- independence of the relations in the local ring
     have hmem : ∀ m < n, F m ∈ maximalIdeal (Localization.AtPrime p) := by
@@ -187,7 +187,7 @@ theorem isRegularRing_of_isStandardSmooth (k B : Type u) [Field k] [CommRing B] 
         rintro x ⟨m, hm, rfl⟩
         have hmn : m < n := lt_trans (Set.mem_Iio.1 hm) hi
         refine ⟨e.symm ⟨m, hmn⟩, ?_, ?_⟩
-        · simpa using Set.mem_Iio.1 hm
+        · simpa using! Set.mem_Iio.1 hm
         · simp [hFA, hmn]
       have hi₀notmem : i₀ ∉ {j : σ | (e j : ℕ) < i} := by
         simp [hi₀def]

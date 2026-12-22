@@ -53,6 +53,6 @@ theorem normalCoordinateDivided_span (D : Q →ₛₗ[σ] P)
   have he : e v ∈ Submodule.span A (Set.range D) := by rw [hD]; trivial
   have hh := hle he
   change e.symm (e v) ∈ Submodule.span A (Set.range D0) at hh
-  simpa only [e.symm_apply_apply] using hh
+  simpa only [e.symm_apply_apply] using! hh
 
 end VasiuICM

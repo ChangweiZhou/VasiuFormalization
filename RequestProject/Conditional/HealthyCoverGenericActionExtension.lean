@@ -165,11 +165,11 @@ def extendedActionAutOfHealthyQuotient (gamma : Gamma) : FiniteLevel.AutOver f :
     { hom := (extendedActionMapOfHealthyQuotient T f fY hY hep π hπ delta hq rho gamma).1
       inv := (extendedActionMapOfHealthyQuotient T f fY hY hep π hπ delta hq rho gamma⁻¹).1
       hom_inv_id := by
-        simpa [extendedActionMapOfHealthyQuotient_one] using
+        simpa [extendedActionMapOfHealthyQuotient_one] using!
           (extendedActionMapOfHealthyQuotient_mul T f fY hY hep π hπ delta hq rho
             gamma⁻¹ gamma).symm
       inv_hom_id := by
-        simpa [extendedActionMapOfHealthyQuotient_one] using
+        simpa [extendedActionMapOfHealthyQuotient_one] using!
           (extendedActionMapOfHealthyQuotient_mul T f fY hY hep π hπ delta hq rho
             gamma gamma⁻¹).symm }
   exact Over.isoMk e

@@ -48,10 +48,10 @@ theorem canonicalBaseChange_top_bijective_of_realization_iso
     Function.Bijective (Hom.app
       (pushforwardBaseChangeHom p r (e.hom ≫ f) ((𝟙 W) ≫ g)
         (baseChangePastingSquare p q f g r e.hom (𝟙 W) h
-          (by simpa only [Category.comp_id] using he)) M) ⊤) := by
-  let h2 : e.hom ≫ q = r ≫ 𝟙 W := by simpa only [Category.comp_id] using he
+          (by simpa only [Category.comp_id] using! he)) M) ⊤) := by
+  let h2 : e.hom ≫ q = r ≫ 𝟙 W := by simpa only [Category.comp_id] using! he
   let H : IsPullback r e.hom (𝟙 W) q :=
-    IsPullback.of_vert_isIso ⟨by simpa only [Category.comp_id] using he.symm⟩
+    IsPullback.of_vert_isIso ⟨by simpa only [Category.comp_id] using! he.symm⟩
   have hi0 : Function.Bijective (Hom.app
       ((Scheme.Modules.pullbackComp (𝟙 W) g).inv.app ((Scheme.Modules.pushforward p).obj M)) ⊤) :=
     (ConcreteCategory.isIso_iff_bijective _).mp inferInstance
@@ -69,7 +69,7 @@ theorem canonicalBaseChange_top_bijective_of_realization_iso
     (ConcreteCategory.isIso_iff_bijective _).mp inferInstance
   have hp := pushforwardBaseChangeHom_pasting p q f g r e.hom (𝟙 W) h h2 M
   rw [hp]
-  simpa only [Hom.comp_app,CategoryTheory.comp_apply,Function.comp_def] using hi3.comp (hi2.comp (hi1.comp hi0))
+  simpa only [Hom.comp_app,CategoryTheory.comp_apply,Function.comp_def] using! hi3.comp (hi2.comp (hi1.comp hi0))
 
 /-- Exact chosen-direct versus actual-iterated top comparison. Only scheme
 projection equalities are rewritten; the distinct carrier types stay distinct. -/

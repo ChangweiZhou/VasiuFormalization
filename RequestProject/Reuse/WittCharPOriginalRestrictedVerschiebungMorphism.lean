@@ -34,7 +34,7 @@ theorem wittCharPOriginalRestrictedVerschiebung_mem_frobeniusHodge :
   have hspan := hD
   have hv : ∀ q : Q, (wittCharPOriginalRestrictedVerschiebung p A k ρ hρ n hn P Q hIP D F hact hD hproj) (D q) = (ringHomTensorTmul (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) P) 1 (q : P) := by
     intro q
-    simpa only [one_smul] using (wittCharPOriginalRestrictedVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 1 q
+    simpa only [one_smul] using! (wittCharPOriginalRestrictedVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 1 q
   intro x
   have hle : Submodule.span (wittCharPRestrictedSubring p A k ρ hρ n hn) (Set.range D) ≤ ((LinearMap.range (ringHomTensorMap (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) Q P Q.subtype) ⊔ (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) • (⊤ : Submodule (wittCharPRestrictedSubring p A k ρ hρ n hn) (ringHomTensorCarrier (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) P))) : Submodule (wittCharPRestrictedSubring p A k ρ hρ n hn) (ringHomTensorCarrier (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) P)).comap (wittCharPOriginalRestrictedVerschiebung p A k ρ hρ n hn P Q hIP D F hact hD hproj) := by
     apply Submodule.span_le.mpr
@@ -80,7 +80,7 @@ theorem wittCharPOriginalRestrictedFrobeniusBaseChange_divided_verschiebung :
   have hspan := hD
   have hv : ∀ q : Q, (wittCharPOriginalRestrictedVerschiebung p A k ρ hρ n hn P Q hIP D F hact hD hproj) (D q) = (ringHomTensorTmul (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) P) 1 (q : P) := by
     intro q
-    simpa only [one_smul] using (wittCharPOriginalRestrictedVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 1 q
+    simpa only [one_smul] using! (wittCharPOriginalRestrictedVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 1 q
   let η : P →ₛₗ[(wittCharPRestrictedFrobenius p A k ρ hρ n hn)] (ringHomTensorCarrier (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) P) :=
     { toFun := fun x => (ringHomTensorTmul (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) P) 1 x
       map_add' := by
@@ -122,7 +122,7 @@ theorem wittCharPOriginalRestrictedFrobeniusBaseChange_frobenius_square :
   have hspan := hD
   have hv : ∀ q : Q, (wittCharPOriginalRestrictedVerschiebung p A k ρ hρ n hn P Q hIP D F hact hD hproj) (D q) = (ringHomTensorTmul (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) P) 1 (q : P) := by
     intro q
-    simpa only [one_smul] using (wittCharPOriginalRestrictedVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 1 q
+    simpa only [one_smul] using! (wittCharPOriginalRestrictedVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 1 q
   have he : (wittCharPOriginalRestrictedFrobeniusOperators p A k ρ hρ n hn P Q hIP D F hact hD hproj).1.comp (wittCharPOriginalRestrictedVerschiebung p A k ρ hρ n hn P Q hIP D F hact hD hproj) = (wittCharPOriginalRestrictedVerschiebung p A k ρ hρ n hn P Q hIP D F hact hD hproj).comp F := by
     apply LinearMap.ext_on_range hspan
     intro q
@@ -134,7 +134,7 @@ theorem wittCharPOriginalRestrictedFrobeniusBaseChange_frobenius_square :
     simp only [one_smul] at hvf
     rw [hvf, ← ringHomTensor_balance]
     simp only [map_natCast, mul_one]
-    simpa only [mul_one] using (ringHomTensorTarget_smul (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) P (p : (wittCharPRestrictedSubring p A k ρ hρ n hn)) 1 (D q)).symm
+    simpa only [mul_one] using! (ringHomTensorTarget_smul (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) P (p : (wittCharPRestrictedSubring p A k ρ hρ n hn)) 1 (D q)).symm
   intro x
   exact LinearMap.congr_fun he x
 
@@ -156,7 +156,7 @@ theorem wittCharPOriginalRestrictedFrobeniusBaseChange_divided_square :
   have hspan := hD
   have hv : ∀ q : Q, (wittCharPOriginalRestrictedVerschiebung p A k ρ hρ n hn P Q hIP D F hact hD hproj) (D q) = (ringHomTensorTmul (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) P) 1 (q : P) := by
     intro q
-    simpa only [one_smul] using (wittCharPOriginalRestrictedVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 1 q
+    simpa only [one_smul] using! (wittCharPOriginalRestrictedVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 1 q
   intro q
   exact (wittCharPOriginalRestrictedFrobeniusBaseChange_divided_verschiebung p A k ρ hρ n hn P Q hIP D F hact hD hproj (q : P)).trans (hv q).symm
 

@@ -29,7 +29,7 @@ theorem framedThreeSectionCoordinates_normalized
     exact one_smul _ _
   unfold framedThreeSectionCoordinates
   have hc : (frameSelfEquiv η hη).symm η = 1 := by
-    simpa only [LinearEquiv.symm_apply_apply] using
+    simpa only [LinearEquiv.symm_apply_apply] using!
       (congrArg (frameSelfEquiv η hη).symm he).symm
   rw [hj,hc]
   exact map_one _

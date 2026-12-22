@@ -56,19 +56,19 @@ theorem universalGeometric_exists_threePower_triple_lift (r : ℕ)
   have h3K : IsUnit (3 : K) := by
     have hm : algebraMap (CoordinateRing R) K (3 : CoordinateRing R) = (3 : K) :=
       map_natCast (algebraMap (CoordinateRing R) K) 3
-    simpa only [hm] using (coordinateThree_isUnit R).map (algebraMap (CoordinateRing R) K)
+    simpa only [hm] using! (coordinateThree_isUnit R).map (algebraMap (CoordinateRing R) K)
   have hn : 2 ≤ 3^(r+1) := by
     have hpos : 0 < (3:ℕ)^r := pow_pos (by norm_num) _
     rw [pow_succ]
     omega
   have hd : 3 ∣ 3^(r+1) := ⟨3^r,by rw [pow_succ]; ac_rfl⟩
   have hunit : IsUnit ((3^(r+1):ℕ):K) := by
-    simpa only [Nat.cast_pow,Nat.cast_ofNat] using h3K.pow (r+1)
+    simpa only [Nat.cast_pow,Nat.cast_ofNat] using! h3K.pow (r+1)
   obtain ⟨U,V,hUV,hU,hV⟩ := A.exists_geometric_tripleBasis_of_pointedNativeIso
     W e he hp (3^(r+1)) hn hd h3K hunit
     (G.baseChangeLiftSection g P₀) (G.baseChangeLiftSection g Q₀) hbA
   have hUV' : A.toCommGroupSchemeOver.IsDrinfeldBasisOver (3^(r+2)) (𝟙 _) U V := by
-    simpa only [pow_succ,Nat.mul_comm] using hUV
+    simpa only [pow_succ,Nat.mul_comm] using! hUV
   refine ⟨G.baseChangeProjectSection g U,G.baseChangeProjectSection g V,
     (G.isDrinfeldBasisOver_actualBaseChange_iff g (3^(r+2)) U V).mp hUV',?_,?_⟩
   · have hh := congrArg (G.baseChangeProjectSection g) hU

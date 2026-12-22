@@ -104,12 +104,12 @@ theorem idealTensorSum_mono {I J : Ideal A} (h : I ≤ J) :
     induction x using TensorProduct.induction_on with
     | zero => simp
     | tmul a b => exact tmul_mem_idealTensorSum_left (h a.2) b
-    | add p q hp hq => simpa using Submodule.add_mem _ hp hq
+    | add p q hp hq => simpa using! Submodule.add_mem _ hp hq
   · rintro _ ⟨x, rfl⟩
     induction x using TensorProduct.induction_on with
     | zero => simp
     | tmul a b => exact tmul_mem_idealTensorSum_right a (h b.2)
-    | add p q hp hq => simpa using Submodule.add_mem _ hp hq
+    | add p q hp hq => simpa using! Submodule.add_mem _ hp hq
 
 /-- **A map killing `I` kills `I ⊗ A + A ⊗ I` after tensoring with itself.**
 This is the fact that makes the comultiplication descend to the quotient. -/
@@ -387,14 +387,14 @@ noncomputable def kerOfSurjective {B : Type w} [CommRing B] [HopfAlgebra k B]
           rw [ha, hb]
       rw [hrecover x, hrecover y] at hback
       exact hback
-    exact hinjective (by simpa [z] using hz)
+    exact hinjective (by simpa [z] using! hz)
   counit_zero := by
     intro a ha
     have hc := LinearMap.congr_fun
       (CoalgHomClass.counit_comp (R := k) f) a
     simp only [LinearMap.comp_apply, LinearMap.coe_coe] at hc
     rw [show f a = 0 from ha] at hc
-    simpa using hc.symm
+    simpa using! hc.symm
   antipode_mem := by
     intro a ha
     change (f : A →ₐ[k] B) (HopfAlgebra.antipode k a) = 0
@@ -402,7 +402,7 @@ noncomputable def kerOfSurjective {B : Type w} [CommRing B] [HopfAlgebra k B]
     simp only [LinearMap.comp_apply] at hS
     calc
       (f : A →ₐ[k] B) (HopfAlgebra.antipode k a) =
-          HopfAlgebra.antipode k ((f : A →ₐ[k] B) a) := by simpa using hS
+          HopfAlgebra.antipode k ((f : A →ₐ[k] B) a) := by simpa using! hS
       _ = 0 := by
         rw [show (f : A →ₐ[k] B) a = 0 from ha]
         exact map_zero (HopfAlgebra.antipode k)
@@ -481,13 +481,13 @@ noncomputable def augmentation (k : Type u) (A : Type v) [CommRing k] [CommRing 
       induction t using TensorProduct.induction_on with
       | zero => simp
       | tmul x y => exact tmul_mem_idealTensorSum_left (augProj k A x).2 y
-      | add p q hp hq => simpa using Submodule.add_mem _ hp hq
+      | add p q hp hq => simpa using! Submodule.add_mem _ hp hq
     rw [hsplit (Coalgebra.comul (R := k) a), hcounit, Coalgebra.rTensor_counit_comul]
     refine Submodule.add_mem _ (hleft _) ?_
     show TensorProduct.map (Algebra.linearMap k A) (LinearMap.id (R := k) (M := A))
         ((1 : k) ⊗ₜ[k] a) ∈ _
     rw [TensorProduct.map_tmul]
-    simpa using tmul_mem_idealTensorSum_right (1 : A) ha
+    simpa using! tmul_mem_idealTensorSum_right (1 : A) ha
   counit_zero := fun _ ha => ha
   antipode_mem := by
     intro a ha
@@ -605,7 +605,7 @@ noncomputable def map {B : Type w} [CommRing B] [HopfAlgebra k B]
       refine Ideal.map_le_iff_le_comap.mpr ?_
       intro b hb
       have hS : HopfAlgebra.antipode k (f b) = f (HopfAlgebra.antipode k b) := by
-        simpa using (LinearMap.congr_fun (bialgHom_comp_antipode (R := k) f) b).symm
+        simpa using! (LinearMap.congr_fun (bialgHom_comp_antipode (R := k) f) b).symm
       simp only [Ideal.mem_comap, Ideal.mem_comap, AffineGroupPoints.antipodeAlgHom_apply, hS]
       exact Ideal.mem_map_of_mem _ (I.antipode_mem b hb)
     exact fun a ha => h ha
@@ -654,7 +654,7 @@ noncomputable def comulQuot :
       have h : TensorProduct.map I.mkLin I.mkLin (Coalgebra.comul (R := k) a) = 0 :=
         map_map_eq_zero_of_mem_idealTensorSum I.mkAlgHom
           (fun b hb => I.mkAlgHom_eq_zero hb) (I.comul_mem a ha)
-      simpa using h)
+      simpa using! h)
 
 @[simp]
 theorem comulQuot_mk (a : A) :
@@ -895,7 +895,7 @@ noncomputable def quotientKerBialgHom {B : Type w} [CommRing B] [HopfAlgebra k B
     Ideal.Quotient.liftₐ K.toIdeal (f : A →ₐ[k] B) (by
       intro a ha
       change f a = 0
-      simpa [K, kerOfSurjective_toIdeal] using ha)
+      simpa [K, kerOfSurjective_toIdeal] using! ha)
   refine BialgHom.ofAlgHom g ?hcounit ?hcomul
   · ext x
     obtain ⟨a, rfl⟩ := K.mkAlgHom_surjective x
@@ -942,7 +942,7 @@ noncomputable def quotientKerOfSurjectiveBialgEquiv {B : Type w} [CommRing B]
     have hag : g (K.mkAlgHom a) = f a := by rfl
     have hbg : g (K.mkAlgHom b) = f b := by rfl
     rw [hag, hbg] at hxy
-    simpa [map_sub, sub_eq_zero] using hxy
+    simpa [map_sub, sub_eq_zero] using! hxy
   · intro b
     obtain ⟨a, rfl⟩ := hf b
     exact ⟨K.mkAlgHom a, by rfl⟩
@@ -978,7 +978,7 @@ noncomputable def botQuotientBialgEquiv :
     ⟨by
       intro a b hab
       have h : (⊥ : HopfIdeal k A).mkAlgHom (a - b) = 0 := by
-        simpa [map_sub, sub_eq_zero] using congrArg (fun x => x - (⊥ : HopfIdeal k A).mkAlgHom b) hab
+        simpa [map_sub, sub_eq_zero] using! congrArg (fun x => x - (⊥ : HopfIdeal k A).mkAlgHom b) hab
       have := Ideal.Quotient.eq_zero_iff_mem.mp h
       rw [bot_toIdeal, Ideal.mem_bot, sub_eq_zero] at this
       exact this,

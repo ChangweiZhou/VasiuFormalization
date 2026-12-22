@@ -11,7 +11,7 @@ theorem scalarWeightedDiagonalTwo_map
       (b:S) • (weightedDiagonalTwo e * F.map f * weightedDiagonalTwo d) := by
   have hm := weightedDiagonalTwo_double_map f e d F
   ext i j
-  simpa only [Matrix.map_apply,Matrix.smul_apply,smul_eq_mul,map_mul,map_natCast] using
+  simpa only [Matrix.map_apply,Matrix.smul_apply,smul_eq_mul,map_mul,map_natCast] using!
     congrArg (fun M : Matrix (Fin 2) (Fin 2) S => (b:S)*M i j) hm
 
 theorem scalarWeightedDiagonalTwo_relation_map
@@ -21,7 +21,7 @@ theorem scalarWeightedDiagonalTwo_relation_map
       (b':R) • (weightedDiagonalTwo e' * F' * weightedDiagonalTwo d')) :
     (b:S) • (weightedDiagonalTwo e * F.map f * weightedDiagonalTwo d) =
       (b':S) • (weightedDiagonalTwo e' * F'.map f * weightedDiagonalTwo d') := by
-  simpa only [scalarWeightedDiagonalTwo_map] using congrArg (fun M => M.map f) h
+  simpa only [scalarWeightedDiagonalTwo_map] using! congrArg (fun M => M.map f) h
 
 theorem scalarWeightedDiagonalTwo_relation_of_map
     {R S : Type*} [CommRing R] [CommRing S] (f : R →+* S) (hf : Function.Injective f)

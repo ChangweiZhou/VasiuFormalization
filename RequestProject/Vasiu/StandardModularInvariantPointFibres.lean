@@ -71,13 +71,13 @@ theorem restrictToFixed_eq_iff (phi psi : CoordinateRing ℚ →ₐ[ℚ] ℂ) :
         simp only [map_pow, sigmaRingHom_c, neg_sq]⟩
       have heq := DFunLike.congr_fun hfixed c2
       change phi (c ℚ ^ 2) = psi (c ℚ ^ 2) at heq
-      simpa only [map_pow] using heq.symm
+      simpa only [map_pow] using! heq.symm
     obtain heq | hneg := sq_eq_sq_iff_eq_or_eq_neg.mp hsq
     · exact Or.inl (point_ext_fixed_c psi phi hfixed.symm heq)
     · right
       apply point_ext_fixed_c psi (phi.comp (sigmaAlg ℚ))
       · exact hfixed.symm.trans (restrictToFixed_comp_sigma phi).symm
-      · simpa only [AlgHom.comp_apply, sigmaAlg_apply, sigmaRingHom_c, map_neg] using hneg
+      · simpa only [AlgHom.comp_apply, sigmaAlg_apply, sigmaRingHom_c, map_neg] using! hneg
   · rintro (rfl | rfl)
     · rfl
     · exact (restrictToFixed_comp_sigma phi).symm

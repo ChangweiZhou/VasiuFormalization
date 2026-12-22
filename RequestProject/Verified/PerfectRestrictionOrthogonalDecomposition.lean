@@ -79,7 +79,7 @@ theorem orthogonalComplement_eq_ker_restriction :
     LinearMap.comp_apply]
   constructor
   · intro h
-    exact P.restrictedPairing.symm.injective (by simpa using h)
+    exact P.restrictedPairing.symm.injective (by simpa using! h)
   · intro h
     simp [h]
 

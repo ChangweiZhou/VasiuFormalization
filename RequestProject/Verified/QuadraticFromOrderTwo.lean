@@ -70,7 +70,7 @@ theorem exists_sqrtGenerator_of_orderTwo_aut
         field_simp [h]
         ring;
         by_cases h' : ( 2 : L ) = 0 <;> simp_all +decide [ mul_assoc ];
-        exact absurd h' ( by erw [ show ( 2 : L ) = ( algebraMap K L ) 2 by simp +decide [ map_ofNat ] ] ; exact fun h'' => h2 <| by simpa using ( algebraMap K L ).injective <| by simpa using h'' );
+        exact absurd h' ( by erw [ show ( 2 : L ) = ( algebraMap K L ) 2 by simp +decide [ map_ofNat ] ] ; exact fun h'' => h2 <| by simpa using! ( algebraMap K L ).injective <| by simpa using! h'' );
     refine' eq_top_iff.mpr fun y hy => _;
     obtain ⟨ a, b, rfl ⟩ := h_decomp y; exact Subalgebra.add_mem _ ( Subalgebra.algebraMap_mem _ _ ) ( Subalgebra.mul_mem _ ( Subalgebra.algebraMap_mem _ _ ) ( Algebra.subset_adjoin ( by simp +decide ) ) ) ;
 

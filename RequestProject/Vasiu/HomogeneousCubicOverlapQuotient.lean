@@ -56,7 +56,7 @@ theorem homogeneousCubicOverlapQuotientLeft_spec_square
       Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk (homogeneousCubicChartIdeal F hF i))) =
     Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk (homogeneousCubicOverlapIdeal F hF i j))) ≫
       Spec.map (CommRingCat.ofHom (homogeneousCoordinateOverlapLeft (R := R) i j)) := by
-  simpa only [CommRingCat.ofHom_comp,Spec.map_comp] using congrArg
+  simpa only [CommRingCat.ofHom_comp,Spec.map_comp] using! congrArg
     (fun f => Spec.map (CommRingCat.ofHom f))
     (homogeneousCubicOverlapQuotientLeft_comp_mk F hF i j)
 
@@ -66,7 +66,7 @@ theorem homogeneousCubicOverlapQuotientRight_spec_square
       Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk (homogeneousCubicChartIdeal F hF j))) =
     Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk (homogeneousCubicOverlapIdeal F hF i j))) ≫
       Spec.map (CommRingCat.ofHom (homogeneousCoordinateOverlapRight (R := R) i j)) := by
-  simpa only [CommRingCat.ofHom_comp,Spec.map_comp] using congrArg
+  simpa only [CommRingCat.ofHom_comp,Spec.map_comp] using! congrArg
     (fun f => Spec.map (CommRingCat.ofHom f))
     (homogeneousCubicOverlapQuotientRight_comp_mk F hF i j)
 

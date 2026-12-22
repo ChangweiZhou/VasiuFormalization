@@ -158,7 +158,7 @@ theorem isIso_appTop_of_section_of_isField {X Z : Scheme.{u}} (f : X ⟶ Z) (e :
     ext x
     apply hinj
     have := congrArg (fun g => (CommRingCat.Hom.hom g) (e.appTop.hom x)) h1
-    simpa using this
+    simpa using! this
   exact ⟨e.appTop, h1, h2⟩
 
 /-- **`Γ(X, O_X) = K` for an integral scheme universally closed over `Spec K`
@@ -217,7 +217,7 @@ theorem isIso_appTop_of_universallyClosed_of_flat_of_generic
     rw [PrimeSpectrum.denseRange_comap_iff_ker_le_nilRadical]
     intro x hx
     have hx0 : x = 0 :=
-      (IsFractionRing.injective R (FractionRing R)) (by simpa using hx)
+      (IsFractionRing.injective R (FractionRing R)) (by simpa using! hx)
     simpa [hx0]
   haveI : IsSchemeTheoreticallyDominant j :=
     IsSchemeTheoreticallyDominant.of_isDominant j
@@ -231,14 +231,14 @@ theorem isIso_appTop_of_universallyClosed_of_flat_of_generic
     dsimp [q]
     infer_instance
   haveI : IsIso s.appTop := by
-    simpa [s, j] using hgeneric
+    simpa [s, j] using! hgeneric
   let fR : CommRingCat.of R ⟶ Γ(X, ⊤) :=
     (Scheme.ΓSpecIso (CommRingCat.of R)).inv ≫ f.appTop
   let qR : Γ(X, ⊤) ⟶ Γ(pullback f j, ⊤) := q.appTop
   let gR : CommRingCat.of (FractionRing R) ⟶ Γ(pullback f j, ⊤) :=
     (Scheme.ΓSpecIso (CommRingCat.of (FractionRing R))).inv ≫ s.appTop
   have hqR : Function.Injective qR.hom := by
-    simpa [qR, Scheme.Hom.appTop] using q.app_injective ⊤
+    simpa [qR, Scheme.Hom.appTop] using! q.app_injective ⊤
   have hgR : Function.Bijective gR.hom :=
     (ConcreteCategory.isIso_iff_bijective gR).1 inferInstance
   have hfR : fR.hom.IsIntegral := by
@@ -384,7 +384,7 @@ theorem structureSheafConstancy_of_universallyClosed
   intro U _
   rcases (show U = ⊥ ∨ U = ⊤ by
       rcases eq_or_ne U.carrier ∅ with h | h
-      · exact Or.inl (TopologicalSpace.Opens.ext (by simpa using h))
+      · exact Or.inl (TopologicalSpace.Opens.ext (by simpa using! h))
       · right
         obtain ⟨y, hy⟩ := Set.nonempty_iff_ne_empty.mpr h
         refine TopologicalSpace.Opens.ext ?_
@@ -398,7 +398,7 @@ theorem structureSheafConstancy_of_universallyClosed
     refine (ConcreteCategory.isIso_iff_bijective _).2 ⟨fun a b _ => ?_, fun y => ⟨0, ?_⟩⟩
     · exact Subsingleton.elim a b
     · exact Subsingleton.elim _ _
-  · simpa [Scheme.Hom.appLE, Scheme.Hom.appTop] using
+  · simpa [Scheme.Hom.appLE, Scheme.Hom.appTop] using!
       A.isIso_appTop_of_universallyClosed
 
 /-! ### Non-vacuity -/
@@ -506,7 +506,7 @@ theorem structureSheafConstancy_over_field
   intro U _
   rcases (show U = ⊥ ∨ U = ⊤ by
       rcases eq_or_ne U.carrier ∅ with h | h
-      · exact Or.inl (TopologicalSpace.Opens.ext (by simpa using h))
+      · exact Or.inl (TopologicalSpace.Opens.ext (by simpa using! h))
       · right
         obtain ⟨y, hy⟩ := Set.nonempty_iff_ne_empty.mpr h
         refine TopologicalSpace.Opens.ext ?_
@@ -520,7 +520,7 @@ theorem structureSheafConstancy_over_field
       infer_instance
     refine (ConcreteCategory.isIso_iff_bijective _).2
       ⟨fun a b _ => Subsingleton.elim a b, fun y => ⟨0, Subsingleton.elim _ _⟩⟩
-  · simpa [Scheme.Hom.appLE, Scheme.Hom.appTop] using A.isIso_appTop
+  · simpa [Scheme.Hom.appLE, Scheme.Hom.appTop] using! A.isIso_appTop
 
 /-- **Constancy into vector groups for the project's abelian-scheme carrier over
 a field** (round M-CRYS 6R: unconditional).

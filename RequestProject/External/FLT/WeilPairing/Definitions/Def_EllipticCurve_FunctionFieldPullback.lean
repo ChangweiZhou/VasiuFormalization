@@ -753,7 +753,7 @@ theorem exists_point_xc_eq (x : K) : ∃ P : (W⁄K).Point, P ≠ 0 ∧ P.xc = x
     (by rw [hdeg]; exact two_ne_zero)
   have hroot : y ^ 2 + (c * y + d) = 0 := by
     have := hy.eq_zero
-    simpa only [eval_add, eval_pow, eval_X, eval_mul, eval_C] using this
+    simpa only [eval_add, eval_pow, eval_X, eval_mul, eval_C] using! this
   have heq : (W⁄K).Equation x y := by
     rw [equation_iff]
     rw [hc, hd] at hroot
@@ -1182,7 +1182,7 @@ theorem valuation_pointPull_le (Q : (W⁄(W⁄K).FunctionField).Point) (hQ : Q �
     have h0 : g.evalEval P'.xc P'.yc = 0 := by
       rw [← CoordinateRing.evalAt_mk W K (Point.nonsingular_xc_yc hP').left]
       exact (mem_placeOf_iff W K P' hP' _).mp hb
-    simpa only [h0, map_zero] using hc g
+    simpa only [h0, map_zero] using! hc g
   · intro b hb
     obtain ⟨g, rfl⟩ := Ideal.Quotient.mk_surjective b
     change v (pointPull Q hQ hinj (algebraMap _ _ (CoordinateRing.mk (W⁄K) g))) = 1

@@ -229,7 +229,7 @@ instance modularLocalRing_isDVR (p : ℕ) (hp : p.Prime) :
     have hmem : (p : ℤ) ∈ intPrimeIdeal p hp :=
       Ideal.subset_span (by simp)
     rw [h] at hmem
-    have hzero : (p : ℤ) = 0 := by simpa using hmem
+    have hzero : (p : ℤ) = 0 := by simpa using! hmem
     exact hp.ne_zero (by exact_mod_cast hzero)
   exact IsDiscreteValuationRing.RingEquivClass.isDiscreteValuationRing
     (StandardModularIntegralComponentBase.modularBasePrimeRingEquiv p hp).symm

@@ -42,11 +42,11 @@ def awayBelowThreeOriginalLimitCone_isLimit :
   lift c := awayBelowThreeOriginalLimitLift p hp hp5
     (fun U => c.π.app (op U)) (by
       intro U V h
-      simpa only [awayBelowThreeQuotientDiagram_map] using c.w (homOfLE h).op)
+      simpa only [awayBelowThreeQuotientDiagram_map] using! c.w (homOfLE h).op)
   fac c U := awayBelowThreeOriginalLimitLift_projection p hp hp5
     (fun V => c.π.app (op V)) (by
       intro V W h
-      simpa only [awayBelowThreeQuotientDiagram_map] using c.w (homOfLE h).op) U.unop
+      simpa only [awayBelowThreeQuotientDiagram_map] using! c.w (homOfLE h).op) U.unop
   uniq c m hm := by
     apply awayBelowThreeOriginalLimitLift_unique p hp hp5
     intro U

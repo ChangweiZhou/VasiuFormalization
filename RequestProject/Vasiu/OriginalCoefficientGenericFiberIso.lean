@@ -24,7 +24,7 @@ local instance originalLocalRatFraction : IsFractionRing ((basePrime p hp).local
   intro z
   obtain ⟨x, y, hy, hxy⟩ := IsFractionRing.div_surjective (A := ℤ) z
   refine ⟨(x : ((basePrime p hp).localRing)), (y : ((basePrime p hp).localRing)), ?_⟩
-  simpa using hxy.symm
+  simpa using! hxy.symm
 
 /-- Both scalar towers use the same existing coefficient comparison map. -/
 local instance originalLocalRatCoordinateAlgebra : Algebra ((basePrime p hp).localRing) (CoordinateRing ℚ) :=
@@ -93,7 +93,7 @@ theorem originalCoefficientGenericFiberIso_inv_over :
       fixedGenericStructureMorphism p hp := by
   have he : (originalGenericBaseRatEquiv p hp).toRingHom = genericBaseToRat p hp :=
     RingHom.ext (originalGenericBaseRatEquiv_apply p hp)
-  simpa only [he] using localizedCoefficientGenericFiberIso_inv_over ((basePrime p hp).localRing) (CoordinateRing ((basePrime p hp).localRing)) (FractionRing ((basePrime p hp).localRing)) ℚ (CoordinateRing ℚ)
+  simpa only [he] using! localizedCoefficientGenericFiberIso_inv_over ((basePrime p hp).localRing) (CoordinateRing ((basePrime p hp).localRing)) (FractionRing ((basePrime p hp).localRing)) ℚ (CoordinateRing ℚ)
     (nonZeroDivisors ((basePrime p hp).localRing)) (originalGenericBaseRatEquiv p hp)
 
 

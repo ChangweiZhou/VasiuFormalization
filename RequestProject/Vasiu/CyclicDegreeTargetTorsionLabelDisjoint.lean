@@ -60,7 +60,7 @@ local notation "S" => Spec (CommRingCat.of R)
   rw [H.torsionLabelLift_incl, H.torsionLabelLift_incl] at hh
   rw [G.cyclicDegreeTargetSourceSection_image_basisTuple H d N φ A B z,
     G.cyclicDegreeTargetSourceSection_image_basisTuple H d N φ A B w]
-  simpa only [z, w, Equiv.apply_symm_apply] using hh
+  simpa only [z, w, Equiv.apply_symm_apply] using! hh
 
 end VasiuICM.CommGroupSchemeOver
 #print axioms VasiuICM.CommGroupSchemeOver.cyclicDegreeTargetSourceSection_image_basisTuple

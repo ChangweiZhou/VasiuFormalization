@@ -500,7 +500,7 @@ theorem bcGeneric_hom_ext {f : M ⟶ baseScheme O} {T : Scheme.{u}}
       b ≫ genericFibreStruct (baseChangeStruct B f)) : a = b := by
   refine genericFibre_hom_ext ?_ h₂
   refine baseChange_hom_ext B ?_ ?_
-  · simpa [bcToModel, Category.assoc] using h₁
+  · simpa [bcToModel, Category.assoc] using! h₁
   · rw [Category.assoc, Category.assoc, genericFibre_condition (baseChangeStruct B f),
       ← Category.assoc, ← Category.assoc, h₂]
 

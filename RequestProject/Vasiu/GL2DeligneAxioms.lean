@@ -182,7 +182,7 @@ theorem sl2_decompose (X : sl2Q) :
     X = X.1 0 0 • H + X.1 0 1 • E + X.1 1 0 • F := by
   have htrace : X.1 0 0 + X.1 1 1 = 0 := by
     have htrace0 : Matrix.trace X.1 = 0 := X.2
-    simpa [Matrix.trace_fin_two] using htrace0
+    simpa [Matrix.trace_fin_two] using! htrace0
   apply Subtype.ext
   ext i j
   fin_cases i <;> fin_cases j <;>
@@ -215,38 +215,38 @@ theorem isolate_F (X : sl2Q) :
 theorem E_mem_of_nonzero_multiple (I : LieIdeal ℚ sl2Q)
     {c : ℚ} (hc : c ≠ 0) (hmem : c • E ∈ I) : E ∈ I := by
   have h := I.smul_mem (c⁻¹) hmem
-  simpa [smul_smul, hc] using h
+  simpa [smul_smul, hc] using! h
 
 theorem F_mem_of_nonzero_multiple (I : LieIdeal ℚ sl2Q)
     {c : ℚ} (hc : c ≠ 0) (hmem : c • F ∈ I) : F ∈ I := by
   have h := I.smul_mem (c⁻¹) hmem
-  simpa [smul_smul, hc] using h
+  simpa [smul_smul, hc] using! h
 
 theorem all_basis_mem_of_E_mem (I : LieIdeal ℚ sl2Q) (hE : E ∈ I) :
     H ∈ I ∧ F ∈ I := by
   have hFE : ⁅F, E⁆ ∈ I := I.lie_mem hE
   have hH : H ∈ I := by
     rw [lie_F_E] at hFE
-    simpa using I.neg_mem hFE
+    simpa using! I.neg_mem hFE
   have hFH : ⁅F, H⁆ ∈ I := I.lie_mem hH
   have h2F : (2 : ℚ) • F ∈ I := by
-    simpa [lie_F_H] using hFH
+    simpa [lie_F_H] using! hFH
   exact ⟨hH, F_mem_of_nonzero_multiple I (by norm_num) h2F⟩
 
 theorem all_basis_mem_of_F_mem (I : LieIdeal ℚ sl2Q) (hF : F ∈ I) :
     H ∈ I ∧ E ∈ I := by
   have hEF : ⁅E, F⁆ ∈ I := I.lie_mem hF
-  have hH : H ∈ I := by simpa [lie_E_F] using hEF
+  have hH : H ∈ I := by simpa [lie_E_F] using! hEF
   have hEH : ⁅E, H⁆ ∈ I := I.lie_mem hH
   have h2E : (2 : ℚ) • E ∈ I := by
     rw [lie_E_H] at hEH
-    simpa using I.neg_mem hEH
+    simpa using! I.neg_mem hEH
   exact ⟨hH, E_mem_of_nonzero_multiple I (by norm_num) h2E⟩
 
 theorem all_basis_mem_of_H_mem (I : LieIdeal ℚ sl2Q) (hH : H ∈ I) :
     E ∈ I ∧ F ∈ I := by
   have hEH : ⁅E, H⁆ ∈ I := I.lie_mem hH
-  have hm2E : -(2 : ℚ) • E ∈ I := by simpa [lie_E_H] using hEH
+  have hm2E : -(2 : ℚ) • E ∈ I := by simpa [lie_E_H] using! hEH
   have hE : E ∈ I := E_mem_of_nonzero_multiple I (by norm_num) hm2E
   exact ⟨hE, (all_basis_mem_of_E_mem I hE).2⟩
 
@@ -275,10 +275,10 @@ theorem sl2Q_ideal_eq_bot_or_top (I : LieIdeal ℚ sl2Q) :
           simp [h00, h01, h10]
         have haH : X.1 0 0 • H ∈ I := by
           rw [sl2_decompose X] at hXI
-          simpa [h01, h10] using hXI
+          simpa [h01, h10] using! hXI
         have hH : H ∈ I := by
           have hs := I.smul_mem (X.1 0 0)⁻¹ haH
-          simpa [smul_smul, h00] using hs
+          simpa [smul_smul, h00] using! hs
         exact ⟨hH, (all_basis_mem_of_H_mem I hH).1,
           (all_basis_mem_of_H_mem I hH).2⟩
       · have h8F : (8 * X.1 1 0) • F ∈ I := by

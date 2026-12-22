@@ -280,10 +280,10 @@ theorem descend₂ {T : Over S} (g : X.prequotient V ⊗ X.prequotient V ⟶ T)
   intro Z r₁ r₂ h
   have h₁ : (r₁ ≫ fst _ _) ≫ D.q = (r₂ ≫ fst _ _) ≫ D.q := by
     have := congrArg (· ≫ fst _ _) h
-    simpa [Category.assoc, tensorHom_fst] using this
+    simpa [Category.assoc, tensorHom_fst] using! this
   have h₂ : (r₁ ≫ snd _ _) ≫ D.q = (r₂ ≫ snd _ _) ≫ D.q := by
     have := congrArg (· ≫ snd _ _) h
-    simpa [Category.assoc, tensorHom_snd] using this
+    simpa [Category.assoc, tensorHom_snd] using! this
   obtain ⟨k, hk⟩ := D.exists_translation _ _ h₁
   obtain ⟨k', hk'⟩ := D.exists_translation _ _ h₂
   have e₁ : r₁ = lift (r₁ ≫ fst _ _) (r₁ ≫ snd _ _) :=

@@ -61,7 +61,7 @@ theorem genSecPhi_injective : Function.Injective (genSecPhi D) := by
   refine genTotalPhi_injective D ?_
   funext g
   have := congrFun h (toIdx g)
-  simpa only [genSecPhi_apply, ofIdx_toIdx] using this
+  simpa only [genSecPhi_apply, ofIdx_toIdx] using! this
 
 theorem genSecPhi_surjective : Function.Surjective (genSecPhi D) := by
   intro f

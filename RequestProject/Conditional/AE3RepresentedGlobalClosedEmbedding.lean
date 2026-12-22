@@ -126,13 +126,13 @@ theorem coordinateMap_surjective_of_algebraMap_surjective
   obtain ⟨x, rfl⟩ := Algebra.TensorProduct.includeRight_surjective
     (R := R) (S := S) (T := GeneralLinearCoordinate.Coordinate G.Index R) hRS z
   refine ⟨x, ?_⟩
-  simpa using (GeneralLinearCoordinate.coordinateBaseChangeEquiv_tmul
+  simpa using! (GeneralLinearCoordinate.coordinateBaseChangeEquiv_tmul
     G.Index R S 1 x).symm
 
 /-- The left chart coordinate map from the global ambient is surjective. -/
 theorem ambientToLeft_surjective :
     Function.Surjective (ambientToLeft O π hπ R₀ R M₀ G Chart I h D) := by
-  simpa only [ambientToLeft, AlgHom.coe_comp, Function.comp_apply] using
+  simpa only [ambientToLeft, AlgHom.coe_comp, Function.comp_apply] using!
     (AE3RepresentedComponentPiClosure.closedSubgroup
       O π hπ R₀ R M₀ G Chart I D.left (h D.left)).ideal.mkAlgHom_surjective.comp
       (coordinateMap_surjective_of_algebraMap_surjective
@@ -142,7 +142,7 @@ theorem ambientToLeft_surjective :
 /-- The right chart coordinate map from the global ambient is surjective. -/
 theorem ambientToRight_surjective :
     Function.Surjective (ambientToRight O π hπ R₀ R M₀ G Chart I h D) := by
-  simpa only [ambientToRight, AlgHom.coe_comp, Function.comp_apply] using
+  simpa only [ambientToRight, AlgHom.coe_comp, Function.comp_apply] using!
     (AE3RepresentedComponentPiClosure.closedSubgroup
       O π hπ R₀ R M₀ G Chart I D.right (h D.right)).ideal.mkAlgHom_surjective.comp
       (coordinateMap_surjective_of_algebraMap_surjective
@@ -285,10 +285,10 @@ theorem ker_ambientCoordinateMap
     constructor
     · change ambientToLeft O π hπ R₀ R M₀ G Chart I h D a = 0
       have hp := congrArg (fun x : D.coordinateEqualizer => x.1.1) ha
-      simpa using hp
+      simpa using! hp
     · change ambientToRight O π hπ R₀ R M₀ G Chart I h D a = 0
       have hp := congrArg (fun x : D.coordinateEqualizer => x.1.2) ha
-      simpa using hp
+      simpa using! hp
   · intro ha
     rcases ha with ⟨haLeft, haRight⟩
     change ambientToLeft O π hπ R₀ R M₀ G Chart I h D a = 0 at haLeft
@@ -330,10 +330,10 @@ theorem kernel_map_eq_of_ambientCoordinateMap_surjective
     obtain ⟨a, ha⟩ := hsurj x
     have haLeft : ambientToLeft O π hπ R₀ R M₀ G Chart I h D a = 0 := by
       have hp := congrArg (fun y : D.coordinateEqualizer => y.1.1) ha
-      simpa [x] using hp
+      simpa [x] using! hp
     have haRight : ambientToRight O π hπ R₀ R M₀ G Chart I h D a = c := by
       have hp := congrArg (fun y : D.coordinateEqualizer => y.1.2) ha
-      simpa [x] using hp
+      simpa [x] using! hp
     rw [← haRight]
     exact Ideal.mem_map_of_mem _ haLeft
 
@@ -533,14 +533,14 @@ theorem coordinateMap_surjective_of_algebraMap_surjective
   obtain ⟨x, rfl⟩ := Algebra.TensorProduct.includeRight_surjective
     (R := R) (S := S) (T := GeneralLinearCoordinate.Coordinate G.Index R) hRS z
   refine ⟨x, ?_⟩
-  simpa using (GeneralLinearCoordinate.coordinateBaseChangeEquiv_tmul
+  simpa using! (GeneralLinearCoordinate.coordinateBaseChangeEquiv_tmul
     G.Index R S 1 x).symm
 
 /-- The left reduced chart coordinate map from the global ambient is
 surjective. -/
 theorem ambientToLeft_surjective :
     Function.Surjective (ambientToLeft O π hπ R₀ R M₀ G Chart I h D) := by
-  simpa only [ambientToLeft, AlgHom.coe_comp, Function.comp_apply] using
+  simpa only [ambientToLeft, AlgHom.coe_comp, Function.comp_apply] using!
     (AE3RepresentedComponentPiClosure.closedSubgroup
       O π hπ R₀ R M₀ G Chart I D.left (h D.left)).ideal.mkAlgHom_surjective.comp
       (coordinateMap_surjective_of_algebraMap_surjective
@@ -551,7 +551,7 @@ theorem ambientToLeft_surjective :
 surjective. -/
 theorem ambientToRight_surjective :
     Function.Surjective (ambientToRight O π hπ R₀ R M₀ G Chart I h D) := by
-  simpa only [ambientToRight, AlgHom.coe_comp, Function.comp_apply] using
+  simpa only [ambientToRight, AlgHom.coe_comp, Function.comp_apply] using!
     (AE3RepresentedComponentPiClosure.closedSubgroup
       O π hπ R₀ R M₀ G Chart I D.right (h D.right)).ideal.mkAlgHom_surjective.comp
       (coordinateMap_surjective_of_algebraMap_surjective
@@ -1237,7 +1237,7 @@ theorem ambientCoordinateMap_counit
           D.leftGroup.counitAlgHom
             (D.evaluateLeftData O π hπ R₀ R M₀ G Chart I h
               (ambientCoordinateMap O π hπ R₀ R M₀ G Chart I h D hcompat a)) := by
-            simpa using
+            simpa using!
               (chartBaseMap_descendedAffineGroupOfFlat_counit
                 O π hπ R₀ R M₀ G Chart I h D
                 (ambientCoordinateMap O π hπ R₀ R M₀ G Chart I h D hcompat a)
@@ -1249,7 +1249,7 @@ theorem ambientCoordinateMap_counit
             (GeneralLinearCoordinate.counitAlgHom G.Index R a) := by
             have hleft := congrArg (fun f => f a)
               (ambientToLeft_counit O π hπ R₀ R M₀ G Chart I h D)
-            simpa [AlgHom.comp_apply, componentQuotientAlgHom_apply] using hleft
+            simpa [AlgHom.comp_apply, componentQuotientAlgHom_apply] using! hleft
   ·
       calc
         componentQuotient I.ideal D.right
@@ -1259,7 +1259,7 @@ theorem ambientCoordinateMap_counit
           D.rightGroup.counitAlgHom
             (D.evaluateRightData O π hπ R₀ R M₀ G Chart I h
               (ambientCoordinateMap O π hπ R₀ R M₀ G Chart I h D hcompat a)) := by
-            simpa using
+            simpa using!
               (chartBaseMap_descendedAffineGroupOfFlat_counit
                 O π hπ R₀ R M₀ G Chart I h D
                 (ambientCoordinateMap O π hπ R₀ R M₀ G Chart I h D hcompat a)
@@ -1271,7 +1271,7 @@ theorem ambientCoordinateMap_counit
             (GeneralLinearCoordinate.counitAlgHom G.Index R a) := by
             have hright := congrArg (fun f => f a)
               (ambientToRight_counit O π hπ R₀ R M₀ G Chart I h D)
-            simpa [AlgHom.comp_apply, componentQuotientAlgHom_apply] using hright
+            simpa [AlgHom.comp_apply, componentQuotientAlgHom_apply] using! hright
 
 /-- Tensor evaluation of two elements coming from the reduced ambient
 coordinate map is the native tensor of their component ambient images. -/
@@ -1374,7 +1374,7 @@ theorem tensorEvaluation_ambientCoordinateMap_comul_entry
           (GeneralLinearCoordinate.comulAlgHom G.Index (componentBase I.ideal D.left)
             (GeneralLinearCoordinate.entry G.Index (componentBase I.ideal D.left) i j)) at hK
       rw [GeneralLinearCoordinate.comulAlgHom_entry] at hK
-      simpa [K, map_sum, TensorProduct.map_tmul] using hK.symm
+      simpa [K, map_sum, TensorProduct.map_tmul] using! hK.symm
   | right =>
       rw [GeneralLinearCoordinate.comulAlgHom_entry]
       simp only [map_sum, Algebra.TensorProduct.map_tmul]
@@ -1419,7 +1419,7 @@ theorem tensorEvaluation_ambientCoordinateMap_comul_entry
           (GeneralLinearCoordinate.comulAlgHom G.Index (componentBase I.ideal D.right)
             (GeneralLinearCoordinate.entry G.Index (componentBase I.ideal D.right) i j)) at hK
       rw [GeneralLinearCoordinate.comulAlgHom_entry] at hK
-      simpa [K, map_sum, TensorProduct.map_tmul] using hK.symm
+      simpa [K, map_sum, TensorProduct.map_tmul] using! hK.symm
 
 /-- Flatness of the reduced coordinate equalizer and the already proved native
 chart comparison bijectivity make tensor evaluation jointly injective for the
@@ -1502,7 +1502,7 @@ theorem ambientCoordinateMap_comul
         | QuotientIndexedTwoChartDiagram.Side.right =>
             ambientToRight O π hπ R₀ R M₀ G Chart I h D
               (GeneralLinearCoordinate.entry G.Index R i j)) := by
-          simpa [AlgHom.comp_apply] using
+          simpa [AlgHom.comp_apply] using!
             tensorEvaluation_ambientCoordinateMap_comul_entry
               O π hπ R₀ R M₀ G Chart I h D hcompat s i j
     _ =
@@ -1522,7 +1522,7 @@ theorem ambientCoordinateMap_comul
         ((((descendedAffineGroupOfFlat O π hπ R₀ R M₀ G Chart I h D).comulAlgHom).comp
           (ambientCoordinateMap O π hπ R₀ R M₀ G Chart I h D hcompat))
           (GeneralLinearCoordinate.entry G.Index R i j)) := by
-          simpa [AlgHom.comp_apply] using
+          simpa [AlgHom.comp_apply] using!
             (tensorEvaluation_descendedAffineGroupOfFlat_comul
               O π hπ R₀ R M₀ G Chart I h D
               (ambientCoordinateMap O π hπ R₀ R M₀ G Chart I h D hcompat
@@ -1555,10 +1555,10 @@ theorem ker_ambientCoordinateMap
     constructor
     · change ambientToLeft O π hπ R₀ R M₀ G Chart I h D a = 0
       have hp := congrArg (fun x : D.coordinateEqualizer => x.1.1) ha
-      simpa using hp
+      simpa using! hp
     · change ambientToRight O π hπ R₀ R M₀ G Chart I h D a = 0
       have hp := congrArg (fun x : D.coordinateEqualizer => x.1.2) ha
-      simpa using hp
+      simpa using! hp
   · intro ha
     rcases ha with ⟨haLeft, haRight⟩
     change ambientToLeft O π hπ R₀ R M₀ G Chart I h D a = 0 at haLeft
@@ -1647,10 +1647,10 @@ theorem ambientCoordinateMap_surjective_iff_kernel_map_eq
       obtain ⟨a, ha⟩ := hsurj x
       have haLeft : ambientToLeft O π hπ R₀ R M₀ G Chart I h D a = 0 := by
         have hp := congrArg (fun y : D.coordinateEqualizer => y.1.1) ha
-        simpa [x] using hp
+        simpa [x] using! hp
       have haRight : ambientToRight O π hπ R₀ R M₀ G Chart I h D a = c := by
         have hp := congrArg (fun y : D.coordinateEqualizer => y.1.2) ha
-        simpa [x] using hp
+        simpa [x] using! hp
       rw [← haRight]
       exact Ideal.mem_map_of_mem _ haLeft
   · exact ambientCoordinateMap_surjective_of_kernel_map_eq

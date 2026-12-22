@@ -167,12 +167,12 @@ def isoBaseChangeMap {E : ReflexNumberField} {v : ReflexPrimeDatum E}
     (A B : GenericShimuraVariety E v) (φ : B.carrier ≅ A.carrier)
     (hφ : φ.hom ≫ A.structureMorphism = B.structureMorphism) :
     GenericShimuraBaseChangeMap A B (𝟙 (ICMGeometry.genericBase v.localRing)) where
-  hom := pullback.lift φ.hom B.structureMorphism (by simpa using hφ)
+  hom := pullback.lift φ.hom B.structureMorphism (by simpa using! hφ)
   commutes := by simp
   integral := by
     haveI : IsIso (pullback.lift (f := A.structureMorphism)
         (g := 𝟙 (ICMGeometry.genericBase v.localRing)) φ.hom B.structureMorphism
-        (by simpa using hφ)) := by
+        (by simpa using! hφ)) := by
       have hinv : φ.inv ≫ B.structureMorphism = A.structureMorphism := by
         rw [← hφ, ← Category.assoc, Iso.inv_hom_id, Category.id_comp]
       refine ⟨pullback.fst A.structureMorphism (𝟙 _) ≫ φ.inv, ?_, ?_⟩
@@ -182,7 +182,7 @@ def isoBaseChangeMap {E : ReflexNumberField} {v : ReflexPrimeDatum E}
         · simp only [Category.assoc, limit.lift_π, PullbackCone.mk_pt, PullbackCone.mk_π_app,
             Category.id_comp]
           rw [hinv]
-          simpa using pullback.condition (f := A.structureMorphism)
+          simpa using! pullback.condition (f := A.structureMorphism)
             (g := 𝟙 (ICMGeometry.genericBase v.localRing))
     infer_instance
 
@@ -202,7 +202,7 @@ theorem isoBaseChangeMap_hom_isIso {E : ReflexNumberField} {v : ReflexPrimeDatum
     · simp only [Category.assoc, limit.lift_π, PullbackCone.mk_pt, PullbackCone.mk_π_app,
         Category.id_comp]
       rw [hinv]
-      simpa using pullback.condition (f := A.structureMorphism)
+      simpa using! pullback.condition (f := A.structureMorphism)
         (g := 𝟙 (ICMGeometry.genericBase v.localRing))
 
 /-- Deligne functoriality of a family, over a lying-over relation of primes of

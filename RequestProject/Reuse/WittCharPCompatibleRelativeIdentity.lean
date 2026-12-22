@@ -24,7 +24,7 @@ def wittCharPCompatibleRelativeTensorIdentity :
   letI := Module.compHom (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft)
   letI := Module.compHom (RingHom.ker (wittCharPRestrictedMap p B l A k ρB hB ρA hA M N hM hN a r har)) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft)
   letI := Module.compHom (wittRestrictedIdeal p B (RingHom.ker a)) (((wittCharPRestrictedSubring p B l ρB hB M hM).subtype).comp (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft))
-  simpa only [RingHom.id_comp] using (wittCharPCompatibleRelativeTensorMap p A k B l B l ρA hA ρB hB ρB hB N M M hN hM hM (RingHom.id B) (RingHom.id l) (by ext; rfl) a r har a r har (by ext; rfl) f t hft P)
+  simpa only [RingHom.id_comp] using! (wittCharPCompatibleRelativeTensorMap p A k B l B l ρA hA ρB hB ρB hB N M M hN hM hM (RingHom.id B) (RingHom.id l) (by ext; rfl) a r har a r har (by ext; rfl) f t hft P)
 
 theorem wittCharPCompatibleRelativeTensorIdentity_tmul (z : (wittRestrictedIdeal p B (RingHom.ker a))) (x : P) :
   letI := Module.compHom (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft);
@@ -41,7 +41,7 @@ theorem wittCharPCompatibleRelativeTensorIdentity_tmul (z : (wittRestrictedIdeal
     rw [WittVector.map_id]
     rfl
   rw [hz] at hh
-  simpa only [wittCharPCompatibleRelativeTensorIdentity, RingHom.id_comp] using hh
+  simpa only [wittCharPCompatibleRelativeTensorIdentity, RingHom.id_comp] using! hh
 
 theorem wittCharPCompatibleRelativeTensorIdentity_eq_id :
   letI := Module.compHom (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft);
@@ -86,7 +86,7 @@ def wittCharPCompatibleRelativeHodgeIdentity :
   letI := ringHomTensorAddCommGroup (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P
   letI := ringHomTensorSourceModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P
-  simpa only [RingHom.id_comp] using (wittCharPCompatibleRelativeHodgeMap p A k B l B l ρA hA ρB hB ρB hB N M M hN hM hM (RingHom.id B) (RingHom.id l) (by ext; rfl) a r har a r har (by ext; rfl) f t hft P Q hIP D F hact hD hproj)
+  simpa only [RingHom.id_comp] using! (wittCharPCompatibleRelativeHodgeMap p A k B l B l ρA hA ρB hB ρB hB N M M hN hM hM (RingHom.id B) (RingHom.id l) (by ext; rfl) a r har a r har (by ext; rfl) f t hft P Q hIP D F hact hD hproj)
 
 include hact hD in
 theorem wittCharPCompatibleRelativeHodgeIdentity_coe :
@@ -113,7 +113,7 @@ theorem wittCharPCompatibleRelativeHodgeIdentity_coe :
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P
   intro z
   have hh := wittCharPCompatibleRelativeHodgeMap_coe p A k B l B l ρA hA ρB hB ρB hB N M M hN hM hM (RingHom.id B) (RingHom.id l) (by ext; rfl) a r har a r har (by ext; rfl) f t hft P Q hIP D F hact hD hproj z
-  simpa only [wittCharPCompatibleRelativeHodgeIdentity, wittCharPCompatibleRelativeTensorIdentity, RingHom.id_comp] using hh
+  simpa only [wittCharPCompatibleRelativeHodgeIdentity, wittCharPCompatibleRelativeTensorIdentity, RingHom.id_comp] using! hh
 
 include hact hD in
 theorem wittCharPCompatibleRelativeHodgeIdentity_eq_id :

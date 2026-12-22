@@ -24,7 +24,7 @@ theorem normalDecompositionCoordinateEquiv_Q (I : Ideal A) (Q : Submodule A P)
     constructor
     · rintro ⟨w, hw, he⟩
       have hwz : w = z := d.injective he
-      simpa only [hwz] using hw.2
+      simpa only [hwz] using! hw.2
     · intro hz
       exact ⟨z, ⟨by trivial, hz⟩, rfl⟩
   rw [hd, basis_mem_ideal_smul_top_iff A T t c I]

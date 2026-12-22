@@ -26,7 +26,7 @@ theorem nativeCyclicQuotientProjection_finrank
     (nativeCyclicGluedQuotientProjection W n hu P Q hn hb)
     (nativeCyclicGluedQuotientGraph W n hu P Q hn hb)
     (nativeCyclicGluedQuotientGraph_fst W n hu P Q hn hb) y
-  simpa only [Fintype.card_multiplicative,ZMod.card] using hr
+  simpa only [Fintype.card_multiplicative,ZMod.card] using! hr
 
 theorem nativeCyclicQuotientProjection_finrank_eq_const :
     (nativeCyclicGluedQuotientProjection W n hu P Q hn hb).finrank = fun _ => n := by

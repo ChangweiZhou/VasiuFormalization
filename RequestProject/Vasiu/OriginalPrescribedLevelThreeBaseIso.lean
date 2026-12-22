@@ -19,7 +19,7 @@ variable (D : OriginalPrescribedDrinfeldAlgebra R (originalUnitDrinfeldLevelThre
   norm_num only [originalUnitDrinfeldLevelThree] at h
   change (((universalAbelianScheme R).toCommGroupSchemeOver.toAnthropicRelativeGroupLaw).nsmul
     D.baseMap 1 D.first).val = _ at h
-  simpa only [RelativeGroupLaw.nsmul_one_apply] using h
+  simpa only [RelativeGroupLaw.nsmul_one_apply] using! h
 
  theorem originalPrescribedLevelThree_second :
     D.second.val = D.baseMap ≫ (universalIntrinsicSecond R).val := by
@@ -27,7 +27,7 @@ variable (D : OriginalPrescribedDrinfeldAlgebra R (originalUnitDrinfeldLevelThre
   norm_num only [originalUnitDrinfeldLevelThree] at h
   change (((universalAbelianScheme R).toCommGroupSchemeOver.toAnthropicRelativeGroupLaw).nsmul
     D.baseMap 1 D.second).val = _ at h
-  simpa only [RelativeGroupLaw.nsmul_one_apply] using h
+  simpa only [RelativeGroupLaw.nsmul_one_apply] using! h
 
  theorem originalPrescribedLevelThree_exists_inverse :
     ∃ s : Spec (.of (CoordinateRing R)) ⟶ Spec (.of D.carrier),
@@ -59,8 +59,8 @@ variable (D : OriginalPrescribedDrinfeldAlgebra R (originalUnitDrinfeldLevelThre
 
   obtain ⟨s, hs, hsP, hsQ⟩ :=
     exists_originalPrescribedDrinfeld_point_of_basis R (CoordinateRing R) D P Q hb
-      (by simpa only [originalUnitDrinfeldLevelThree] using hP)
-      (by simpa only [originalUnitDrinfeldLevelThree] using hQ)
+      (by simpa only [originalUnitDrinfeldLevelThree] using! hP)
+      (by simpa only [originalUnitDrinfeldLevelThree] using! hQ)
   exact ⟨s, hs.trans hg, hsP, hsQ⟩
 
  def originalPrescribedLevelThreeBaseInverse :

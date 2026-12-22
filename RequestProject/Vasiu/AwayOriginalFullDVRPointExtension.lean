@@ -24,11 +24,11 @@ theorem awayOriginalDVR_two_three_units : IsUnit (2:R) ∧ IsUnit (3:R) := by
   · have h := (modularBase_natCast_isUnit p hp 2 (by omega) (by omega)).map
       (algebraMap ((basePrime p hp).localRing) R).toMonoidHom
     change IsUnit ((algebraMap ((basePrime p hp).localRing) R) (2 : (basePrime p hp).localRing)) at h
-    simpa only [map_ofNat] using h
+    simpa only [map_ofNat] using! h
   · have h := (modularBase_natCast_isUnit p hp 3 (by omega) (by omega)).map
       (algebraMap ((basePrime p hp).localRing) R).toMonoidHom
     change IsUnit ((algebraMap ((basePrime p hp).localRing) R) (3 : (basePrime p hp).localRing)) at h
-    simpa only [map_ofNat] using h
+    simpa only [map_ofNat] using! h
 
 include hp5 in
 /-- The structure morphism displayed here is literally the one defining
@@ -54,8 +54,8 @@ theorem awayOriginalFull_existsUnique_DVR_extension
       Spec.map (CommRingCat.ofHom (algebraMap ((basePrime p hp).localRing)
         (CoordinateRing ((basePrime p hp).localRing)))) =
       Spec.map (CommRingCat.ofHom (algebraMap ((basePrime p hp).localRing) K)) := by
-    simpa only [Category.assoc] using hground
-  simpa only [Category.assoc] using
+    simpa only [Category.assoc] using! hground
+  simpa only [Category.assoc] using!
     originalPrescribedLimitPoint_existsUnique_DVR_extension
       ((basePrime p hp).localRing) R K hunit.1 hunit.2 h hg
 

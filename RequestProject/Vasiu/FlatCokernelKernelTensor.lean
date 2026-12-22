@@ -47,7 +47,7 @@ theorem ker_subtype_rTensor_injective_exact_of_flat_cokernel
   · rintro ⟨y,rfl⟩
     have hy := (hrow (K.subtype.rTensor N y)).mpr ⟨y,rfl⟩
     have hz := congrArg (P.subtype.rTensor N) hy
-    simpa only [hδ,map_zero] using hz
+    simpa only [hδ,map_zero] using! hz
 
 /-- The original kernel is flat when C0 is also flat. -/
 theorem flat_kernel_of_flat_cokernel [Module.Flat R C0] [Module.Flat R C1]

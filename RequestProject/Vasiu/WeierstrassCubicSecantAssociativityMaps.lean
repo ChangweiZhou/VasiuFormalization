@@ -62,7 +62,7 @@ theorem secantMap_left_equation (f : SecantRing W →+* R) :
       f.comp (secantBaseMap W) := by
     ext a
     simp only [RingHom.comp_apply, secantLeft_base]
-  simpa only [hb, RingHom.comp_apply] using
+  simpa only [hb, RingHom.comp_apply] using!
     affineCoordinateRing_equation_map W (f.comp (secantLeft W))
 
 theorem secantMap_right_equation (f : SecantRing W →+* R) :
@@ -72,7 +72,7 @@ theorem secantMap_right_equation (f : SecantRing W →+* R) :
       f.comp (secantBaseMap W) := by
     ext a
     simp only [RingHom.comp_apply, secantRight_base]
-  simpa only [hb, RingHom.comp_apply] using
+  simpa only [hb, RingHom.comp_apply] using!
     affineCoordinateRing_equation_map W (f.comp (secantRight W))
 
 /-- Actual iterated secant maps with the same three inputs have the same output. -/
@@ -86,15 +86,15 @@ theorem secantRingMaps_associativity
     fL.comp (secantSumRingHom W) = fR.comp (secantSumRingHom W) := by
   have hb₂₃ : f₂₃.comp (secantBaseMap W) = f₁₂.comp (secantBaseMap W) := by
     ext a
-    simpa only [RingHom.comp_apply, secantLeft_base, secantRight_base] using
+    simpa only [RingHom.comp_apply, secantLeft_base, secantRight_base] using!
       RingHom.congr_fun h₂.symm (algebraMap A (AffineCoordinateRing W) a)
   have hbL : fL.comp (secantBaseMap W) = f₁₂.comp (secantBaseMap W) := by
     ext a
-    simpa only [RingHom.comp_apply, secantLeft_base, secantSumRingHom_base] using
+    simpa only [RingHom.comp_apply, secantLeft_base, secantSumRingHom_base] using!
       RingHom.congr_fun hL₁ (algebraMap A (AffineCoordinateRing W) a)
   have hbR : fR.comp (secantBaseMap W) = f₁₂.comp (secantBaseMap W) := by
     ext a
-    simpa only [RingHom.comp_apply, secantLeft_base, secantRight_base] using
+    simpa only [RingHom.comp_apply, secantLeft_base, secantRight_base] using!
       RingHom.congr_fun hR₂ (algebraMap A (AffineCoordinateRing W) a)
   let V := W.map (f₁₂.comp (secantBaseMap W))
   let x₁ := f₁₂ (secantLeft W (affineX W))
@@ -128,23 +128,23 @@ theorem secantRingMaps_associativity
   have hRx₁ : fR (secantRight W (affineX W)) = x₁ := RingHom.congr_fun hR₂ (affineX W)
   have hRy₁ : fR (secantRight W (affineY W)) = y₁ := RingHom.congr_fun hR₂ (affineY W)
   have h₃ : V.toAffine.Equation x₃ y₃ := by
-    simpa only [hb₂₃] using secantMap_right_equation W f₂₃
+    simpa only [hb₂₃] using! secantMap_right_equation W f₂₃
   have hm : m*(x₃-x₂) = y₃-y₂ := by
     have h := secantMap_slope W f₂₃
     rw [h₂x, h₂y] at h
     dsimp only [m, x₃, y₃]
     linear_combination -h
   have ht : t*(V.toAffine.addX x₁ x₂ l-x₃) = V.toAffine.addY x₁ x₂ y₁ l-y₃ := by
-    simpa only [hLx, hLy, hLx₃, hLy₃] using secantMap_slope W fL
+    simpa only [hLx, hLy, hLx₃, hLy₃] using! secantMap_slope W fL
   have hv : v*(V.toAffine.addX x₂ x₃ m-x₁) = V.toAffine.addY x₂ x₃ y₂ m-y₁ := by
-    simpa only [hRx, hRy, hRx₁, hRy₁] using secantMap_slope W fR
+    simpa only [hRx, hRy, hRx₁, hRy₁] using! secantMap_slope W fR
   have h₃₂ : IsUnit (x₃-x₂) := by
     have h := (secantMap_difference_isUnit W f₂₃).neg
-    simpa only [h₂x, neg_sub] using h
+    simpa only [h₂x, neg_sub] using! h
   have hDu : IsUnit (V.toAffine.addX x₁ x₂ l-x₃) := by
-    simpa only [hLx, hLx₃] using secantMap_difference_isUnit W fL
+    simpa only [hLx, hLx₃] using! secantMap_difference_isUnit W fL
   have hEu : IsUnit (V.toAffine.addX x₂ x₃ m-x₁) := by
-    simpa only [hRx, hRx₁] using secantMap_difference_isUnit W fR
+    simpa only [hRx, hRx₁] using! secantMap_difference_isUnit W fR
   obtain ⟨hx, hy⟩ := secant_associativity_cyclic_of_unit_differences V
     x₁ x₂ x₃ y₁ y₂ y₃ l m t v (secantMap_left_equation W f₁₂)
     (secantMap_right_equation W f₁₂) h₃ (secantMap_slope W f₁₂) hm ht hv
@@ -157,8 +157,8 @@ theorem secantRingMaps_associativity
       simp only [secantSumRingHom_base]
       exact (RingHom.congr_fun hbL a).trans (RingHom.congr_fun hbR a).symm
     · change fL (secantSumRingHom W (affineX W)) = fR (secantSumRingHom W (affineX W))
-      simpa only [secantMap_sumX, hbL, hbR, hLx, hLx₃, hRx, hRx₁] using hx
+      simpa only [secantMap_sumX, hbL, hbR, hLx, hLx₃, hRx, hRx₁] using! hx
   · change fL (secantSumRingHom W (affineY W)) = fR (secantSumRingHom W (affineY W))
-    simpa only [secantMap_sumY, hbL, hbR, hLx, hLx₃, hLy, hRx, hRx₁, hRy] using hy
+    simpa only [secantMap_sumY, hbL, hbR, hLx, hLx₃, hLy, hRx, hRx₁, hRy] using! hy
 
 end VasiuICM.WeierstrassCubic

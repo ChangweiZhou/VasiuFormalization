@@ -78,7 +78,7 @@ theorem matrixIntegral_inv (ι : O →+* A)
     (hg : matrixIntegral ι g) : matrixIntegral ι g⁻¹ := by
   constructor
   · exact hg.2
-  · simpa [matrixIntegral] using hg.1
+  · simpa [matrixIntegral] using! hg.1
 
 /-- The integral matrix subgroup of `GL_n(A)`. -/
 noncomputable def matrixIntegralSubgroup (ι : O →+* A) :
@@ -341,7 +341,7 @@ theorem polynomialEval_continuous
       (firstMatrix_continuous ι hι).matrix_elem ij.1 ij.2
   have h := (MvPolynomial.continuous_eval
     (q.map (algebraMap ℚ A))).comp hcoords
-  simpa [GeneralLinearCoordinate.polynomialEval] using h
+  simpa [GeneralLinearCoordinate.polynomialEval] using! h
 
 theorem inverseDet_continuous
     (ι : O →+* A) (hι : Continuous ι) :
@@ -473,7 +473,7 @@ theorem pointIntegralSubgroup_isCompact
   letI : TopologicalSpace ((Group (n := n)).Points A) :=
     pointTopology (n := n) (A := A)
   rw [← inversePairPoint_range ι hιinj]
-  simpa only [Set.image_univ] using
+  simpa only [Set.image_univ] using!
     (isCompact_univ.image (inversePairPoint_continuous ι hιcont))
 
 end Compactness

@@ -27,7 +27,7 @@ theorem homogeneousCubicOverlapCoordinate_transition :
       (homogeneousCubicChartCoordinate F hF j k) := by
   have h := congrArg (Ideal.Quotient.mk (homogeneousCubicOverlapIdeal F hF i j))
     (polynomialCoordinateOverlapRatio_transition (R := R) i j k)
-  simpa only [map_mul] using h
+  simpa only [map_mul] using! h
 
 end VasiuICM
 #print axioms VasiuICM.homogeneousCubicOverlapCoordinate_isUnit

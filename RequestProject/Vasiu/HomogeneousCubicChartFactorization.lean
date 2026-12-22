@@ -12,7 +12,7 @@ def homogeneousCubicChartElement {R : Type u} [CommRing R]
     Away (MvPolynomial.homogeneousSubmodule (Fin 3) R) (MvPolynomial.X j) :=
   Away.mk (MvPolynomial.homogeneousSubmodule (Fin 3) R)
     (MvPolynomial.isHomogeneous_X R j) 3 F
-    (by simpa only [smul_eq_mul,mul_one] using hF)
+    (by simpa only [smul_eq_mul,mul_one] using! hF)
 
 def homogeneousCubicChartIdeal {R : Type u} [CommRing R]
     (F : MvPolynomial (Fin 3) R) (hF : F.IsHomogeneous 3) (j : Fin 3) :
@@ -36,7 +36,7 @@ theorem homogeneousCoordinateAwayEvaluation_cubic_eq_zero
   apply (IsUnit.pow 3 ha).mul_left_cancel
   rw [mul_zero]
   exact (homogeneousCoordinateAwayEvaluation_mk_spec ρ a j ha 3 F
-    (by simpa only [smul_eq_mul,mul_one] using hF)).trans hzero
+    (by simpa only [smul_eq_mul,mul_one] using! hF)).trans hzero
 
 theorem homogeneousCubicChartIdeal_le_evaluation_ker
     {R : Type u} {C : Type v} [CommRing R] [CommRing C]

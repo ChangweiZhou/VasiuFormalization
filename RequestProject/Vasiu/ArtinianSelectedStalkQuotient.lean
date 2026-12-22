@@ -21,7 +21,7 @@ theorem artinian_exists_selected_localizationQuotient_factor
           Ideal.Quotient.mk (I.map (algebraMap R S)) (algebraMap R S r) := by
   letI : (q.asIdeal.map (Ideal.Quotient.mk I)).IsMaximal :=
     Ideal.IsMaximal.map_of_surjective_of_ker_le Ideal.Quotient.mk_surjective
-      (by simpa only [Ideal.mk_ker] using hI)
+      (by simpa only [Ideal.mk_ker] using! hI)
   let q' : MaximalSpectrum (R ⧸ I) :=
     ⟨q.asIdeal.map (Ideal.Quotient.mk I), inferInstance⟩
   obtain ⟨e, he, hq, hp, E, hE⟩ := artinian_exists_selected_factor_localization

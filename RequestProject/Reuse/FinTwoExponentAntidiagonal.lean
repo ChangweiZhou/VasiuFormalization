@@ -48,9 +48,9 @@ theorem finTwoExponent_antidiagonal_sum {M : Type*} [AddCommMonoid M]
     · apply Finset.mem_product.mpr
       constructor
       · apply Finset.mem_antidiagonal.mpr
-        simpa only [Finsupp.add_apply,finTwoExponent_zero] using DFunLike.congr_fun hz' 0
+        simpa only [Finsupp.add_apply,finTwoExponent_zero] using! DFunLike.congr_fun hz' 0
       · apply Finset.mem_antidiagonal.mpr
-        simpa only [Finsupp.add_apply,finTwoExponent_one] using DFunLike.congr_fun hz' 1
+        simpa only [Finsupp.add_apply,finTwoExponent_one] using! DFunLike.congr_fun hz' 1
     · simp only [finTwoExponent_reconstruct]
   · intro z hz
     rfl

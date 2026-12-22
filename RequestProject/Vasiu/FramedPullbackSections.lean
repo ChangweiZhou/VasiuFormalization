@@ -92,7 +92,7 @@ private theorem smul_bijective_of_isFrameOn
     {Y : Scheme.{u}} {N : Y.Modules} {W : Y.Opens}
     (η : Γ(N, W)) (hη : Scheme.Modules.IsFrameOn η W) :
     Function.Bijective (fun b : Γ(Y, W) => b • η) := by
-  simpa using hη.bijective (W := W) le_rfl le_rfl
+  simpa using! hη.bijective (W := W) le_rfl le_rfl
 
 /-- The two actual frame bijections prove the canonical tensor map bijective. -/
 theorem tensorMap_bijective (η : Γ(M, U)) (hη : Scheme.Modules.IsFrameOn η U) :

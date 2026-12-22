@@ -116,7 +116,7 @@ theorem coordFun_spec (φ : SLCoord → SLCoord) (hmem : ∀ x, φ x ∈ S)
     coordAlgHom (coordFun φ hmem hadd hsmul x) = φ x := by
   have := congrArg (fun y : ↥S => (y : SLCoord))
     (adjEquiv.apply_symm_apply (⟨φ x, hmem x⟩ : ↥S))
-  simpa using this
+  simpa using! this
 
 /-- The half of the odd part multiplied by an entry: the shape of the four
 nonconstant coordinate functions. -/

@@ -40,7 +40,7 @@ def isColimit_of_underlying
         change (hc.desc ((forget₂ (CommAlgCat R) CommRingCat).mapCocone s)).hom
             ((c.ι.app j).hom (algebraMap R (D.obj j) r)) =
           (s.ι.app j).hom (algebraMap R (D.obj j) r) at h
-        simpa only [AlgHom.commutes] using h }
+        simpa only [AlgHom.commutes] using! h }
   fac s j := by
     apply CommAlgCat.hom_ext
     apply AlgHom.coe_ringHom_injective

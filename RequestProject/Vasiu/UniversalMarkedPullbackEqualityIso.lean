@@ -45,10 +45,10 @@ theorem originalMarkedCarrierComparison_trans
     (hf : OriginalMarkedCarrierComparison B C P' Q' P'' Q'' f) :
     OriginalMarkedCarrierComparison A C P Q P'' Q'' (e ≪≫ f) := by
   refine ⟨?_,?_,?_,?_⟩
-  · simpa only [Iso.trans_hom,Category.assoc,hf.1] using he.1
-  · simpa only [Iso.trans_hom,← Category.assoc,he.2.1] using hf.2.1
-  · simpa only [Iso.trans_hom,← Category.assoc,he.2.2.1] using hf.2.2.1
-  · simpa only [Iso.trans_hom,← Category.assoc,he.2.2.2] using hf.2.2.2
+  · simpa only [Iso.trans_hom,Category.assoc,hf.1] using! he.1
+  · simpa only [Iso.trans_hom,← Category.assoc,he.2.1] using! hf.2.1
+  · simpa only [Iso.trans_hom,← Category.assoc,he.2.2.1] using! hf.2.2.1
+  · simpa only [Iso.trans_hom,← Category.assoc,he.2.2.2] using! hf.2.2.2
 end VasiuICM.AbelianSchemeCore
 #print axioms VasiuICM.StandardModularIntegralLevelThree.universalMarkedPullbackEqIso_projection
 #print axioms VasiuICM.AbelianSchemeCore.originalMarkedCarrierComparison_trans

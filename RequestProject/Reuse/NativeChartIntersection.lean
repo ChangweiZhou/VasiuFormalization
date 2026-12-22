@@ -30,7 +30,7 @@ namespace VasiuICM
       (pairLeftAffine A x y : (pairOpen A x y).toScheme.Opens) ⊓
         (pairRightAffine A x y : (pairOpen A x y).toScheme.Opens) := by
   have h := nativeOpenBasicChart_basicOpen A (pairOpen A x y) y x le_sup_right
-  simpa only [inf_comm] using h
+  simpa only [inf_comm] using! h
 
 
 def pairOverlapAffine (A : CommRingCat.{u}) (x y : A) :

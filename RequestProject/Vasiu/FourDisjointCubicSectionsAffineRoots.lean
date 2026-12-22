@@ -39,18 +39,18 @@ variable {K : Type u} [Field K] (W : WeierstrassCurve K) [W.IsElliptic]
   refine ⟨f, hf, ?_, ?_⟩
   · intro i
     have hd := isUnit_tangent_denominator_of_disjoint_inverse W (f i)
-      (by simpa only [hf i] using hself i)
+      (by simpa only [hf i] using! hself i)
     have hs : affineGroupSection W (f i) = s i := Subtype.ext (hf i)
     have hc := hcube i
     rw [← hs] at hc
     have he := section_double_eq_inverse_of_cube_eq_one W (affineGroupSection W (f i)) hc
     have hr := prePsi_three_eq_zero_of_double_eq_inverse W (f i) hd he
-    simpa only [WeierstrassCurve.preΨ_three] using hr
+    simpa only [WeierstrassCurve.preΨ_three] using! hr
   · intro i j hij
     by_contra hne
     have hu := isUnit_X_sub_of_disjoint_and_disjoint_inverse W (f i) (f j)
-      (by simpa only [hf i, hf j] using hpair hne)
-      (by simpa only [hf i, hf j] using hneg i j)
+      (by simpa only [hf i, hf j] using! hpair hne)
+      (by simpa only [hf i, hf j] using! hneg i j)
     exact hu.ne_zero (sub_eq_zero.mpr hij.symm)
 
 end VasiuICM.WeierstrassCubic

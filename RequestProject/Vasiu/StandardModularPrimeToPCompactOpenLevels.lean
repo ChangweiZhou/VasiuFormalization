@@ -142,7 +142,7 @@ theorem awayFromPIntegralMultiple_of_dvd {p : ℕ} {hp : p.Prime} {N M : ℕ} (h
     have : ((k : ℕ) • (1 : RationalAwayFromPAdeleRing p hp)) ∈
         RationalAwayFromPIntegralSet.addSubgroup p hp :=
       AddSubgroup.nsmul_mem _ (RationalAwayFromPIntegralSet.one_mem) k
-    simpa using this
+    simpa using! this
   exact RationalAwayFromPIntegralSet.mul_mem hk ha
 
 /-- **The principal prime-to-`p` levels are antitone in the level index**:

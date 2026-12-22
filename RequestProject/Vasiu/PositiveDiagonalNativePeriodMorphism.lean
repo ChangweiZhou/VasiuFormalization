@@ -52,7 +52,7 @@ variable (M : PositiveDiagonalNativePeriodMorphism J d hd)
     (affinePointToSection (model J) (uniformizationAddHom J z)).val ≫ M.hom =
       (affinePointToSection (model (positiveDiagonalPeriodHodge J d hd))
         (uniformizationAddHom (positiveDiagonalPeriodHodge J d hd) ((d:ℂ)*z))).val := by
-  simpa only [positiveDiagonalPeriodCurvePointHom_uniformization] using M.point (uniformizationAddHom J z)
+  simpa only [positiveDiagonalPeriodCurvePointHom_uniformization] using! M.point (uniformizationAddHom J z)
 
  theorem point_kernel (P : (model J).toAffine.Point) :
     (affinePointToSection (model J) P).val ≫ M.hom =

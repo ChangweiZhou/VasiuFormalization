@@ -35,7 +35,7 @@ theorem universalAbelianScheme_torsion_finrank
     rw [hf]
     exact S.fromSpecResidueField_apply x _
   have h := CommGroupSchemeOver.IsDrinfeldBasisOver.torsion_finrank_at G hPQ k
-  simpa only [hx] using h
+  simpa only [hx] using! h
 
 theorem universalAbelianScheme_torsion_finrank_eq_const
     (n : ℕ) (hn : IsUnit (n : CoordinateRing R)) :

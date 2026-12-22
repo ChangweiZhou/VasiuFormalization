@@ -23,7 +23,7 @@ theorem exists_variableChange_realizing_marked_projectiveIso (P Q : MarkedPresen
     exists_variableChange_of_originPreserving_projectiveIso WQ P.curve e hO he
   subst WQ
   have hvmap : e.hom = (P.projectiveChangeIso v).hom := by
-    simpa only [eqToHom_refl, Category.id_comp] using heq
+    simpa only [eqToHom_refl, Category.id_comp] using! heq
   change Q.firstSection ≫ e.hom = P.firstSection at hfirst
   change Q.secondSection ≫ e.hom = P.secondSection at hsecond
   rw [hvmap] at hfirst hsecond

@@ -71,7 +71,7 @@ theorem coordinateRing_isNoetherian [IsNoetherianRing R] :
 coordinate algebra. This includes every positive prime over the rational base. -/
 theorem coordinateRing_natCast_isUnit (n : ℕ) (hn : IsUnit (n : R)) :
     IsUnit (n : CoordinateRing R) := by
-  simpa only [map_natCast] using hn.map (algebraMap R (CoordinateRing R))
+  simpa only [map_natCast] using! hn.map (algebraMap R (CoordinateRing R))
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 

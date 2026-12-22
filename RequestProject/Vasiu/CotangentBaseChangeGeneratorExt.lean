@@ -27,12 +27,12 @@ theorem cotangentBaseChange_ext (f g : S ⊗[B] Ω[B⁄R] →ₗ[S] M)
       have he := (f.map_smul q (1 ⊗ₜ[B] KaehlerDifferential.D R B b)).trans
         ((congrArg (fun y : M => q • y) (h b)).trans
           (g.map_smul q (1 ⊗ₜ[B] KaehlerDifferential.D R B b)).symm)
-      simpa only [TensorProduct.smul_tmul',smul_eq_mul,mul_one] using he
+      simpa only [TensorProduct.smul_tmul',smul_eq_mul,mul_one] using! he
     · intro q; simp
     · intro x y hx hy ex ey q
       simp only [tmul_add,map_add,ex,ey]
     · intro b x hx ex q
-      simpa only [TensorProduct.smul_tmul] using ex (b • q)
+      simpa only [TensorProduct.smul_tmul] using! ex (b • q)
   exact hall q
 
 end VasiuICM.EtaleDeformation

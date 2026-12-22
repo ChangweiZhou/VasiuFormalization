@@ -13,13 +13,13 @@ variable {X P S : Scheme.{u}} (p : X ⟶ S) (q : P ⟶ S)
 
 instance relativeChartGraph_isImmersion : IsImmersion (relativeChartGraph p q U a ha) := by
   haveI : IsImmersion (relativeChartGraph p q U a ha ≫ pullback.fst p q) := by
-    simpa [relativeChartGraph] using (inferInstance : IsImmersion U.ι)
+    simpa [relativeChartGraph] using! (inferInstance : IsImmersion U.ι)
   exact IsImmersion.of_comp (relativeChartGraph p q U a ha) (pullback.fst p q)
 
 instance relativeChartGraph_quasiCompact [QuasiCompact U.ι] [QuasiSeparated q] :
     QuasiCompact (relativeChartGraph p q U a ha) := by
   haveI : QuasiCompact (relativeChartGraph p q U a ha ≫ pullback.fst p q) := by
-    simpa [relativeChartGraph] using (inferInstance : QuasiCompact U.ι)
+    simpa [relativeChartGraph] using! (inferInstance : QuasiCompact U.ι)
   exact QuasiCompact.of_comp (relativeChartGraph p q U a ha) (pullback.fst p q)
 
 instance relativeChartToGraphClosure_isOpenImmersion

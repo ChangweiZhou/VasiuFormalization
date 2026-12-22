@@ -97,7 +97,7 @@ theorem secondLevelPoint_normalCoordinates :
           (normalizingChange R).t) = normalSecondCoord R := by
   constructor
   · simp [normalizingChange, normalSecondCoord]
-  · simpa only [normalizingChange, sub_zero, zero_mul] using
+  · simpa only [normalizingChange, sub_zero, zero_mul] using!
       (normalSecondCoord_eq_scaled_y R).symm
 
 /-- The actual universal curve after the admissible change of variables. -/

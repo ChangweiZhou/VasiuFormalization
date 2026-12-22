@@ -34,7 +34,7 @@ theorem positiveDiagonalNativeTrace_genericImage_not_closed :
   let V := model (positiveDiagonalPeriodHodge J d hd)
   let R := uniformizationAddHom (positiveDiagonalPeriodHodge J d hd) ((1:ℂ)/2)
   have hR : R ≠ 0 := by
-    simpa [R] using positiveDiagonalPeriod_kernelPoint_ne_zero (positiveDiagonalPeriodHodge J d hd)
+    simpa [R] using! positiveDiagonalPeriod_kernelPoint_ne_zero (positiveDiagonalPeriodHodge J d hd)
       2 (by decide) ⟨1,by decide⟩ (by decide)
   obtain ⟨Q,hQ⟩ := positiveDiagonalPeriodCurvePointHom_surjective J d hd R
   let q : Spec (CommRingCat.of ℂ) := IsLocalRing.closedPoint ℂ
@@ -49,7 +49,7 @@ theorem positiveDiagonalNativeTrace_genericImage_not_closed :
     exact Scheme.Hom.mem_opensRange.mpr
       (nonzero_affinePointToSection_range V R hR ⟨q,rfl⟩)
   · have hsec : yOriginSection W ≫ g = yOriginSection V := by
-      simpa only [map_zero,affinePointToSection_zero] using
+      simpa only [map_zero,affinePointToSection_zero] using!
         positiveDiagonalNativeTrace_point_readback J d hd g hover hg 0
     have he := congrArg (fun f : Spec (CommRingCat.of ℂ) ⟶ projectiveScheme V => f q) hsec
     change g (yOriginSection W q) = yOriginSection V q at he

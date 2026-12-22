@@ -32,6 +32,6 @@ theorem splitSection_isPullback {D Q T P : C}
     simp only [Category.assoc, he, Category.comp_id]
   · intro s m h₁ h₂
     have h := congrArg (fun z => z ≫ r) h₁
-    simpa only [Category.assoc, ha, Category.comp_id] using h
+    simpa only [Category.assoc, ha, Category.comp_id] using! h
 end VasiuICM
 #print axioms VasiuICM.splitSection_isPullback

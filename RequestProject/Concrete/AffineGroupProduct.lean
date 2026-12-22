@@ -191,7 +191,7 @@ theorem hom_ext {L : AffineGroupHopf.{u, x} k}
         (a ⊗ₜ[k] (1 : H.Coord)) * ((1 : G.Coord) ⊗ₜ[k] b) by simp,
         map_mul, map_mul]
       exact congrArg₂ (fun x y => x * y) ha hb
-  | add x y hx hy => simpa using congrArg₂ (fun a b => a + b) hx hy
+  | add x y hx hy => simpa using! congrArg₂ (fun a b => a + b) hx hy
 
 /-! ## Finite powers
 

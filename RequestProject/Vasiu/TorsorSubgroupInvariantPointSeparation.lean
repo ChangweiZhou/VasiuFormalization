@@ -54,11 +54,11 @@ theorem subgroup_mem_of_invariant_point_agreement
   have hne : (QuotientGroup.mk (1 : Γ) : Γ ⧸ H) ≠ QuotientGroup.mk c := by
     intro he
     apply hn
-    simpa only [inv_one, one_mul] using (QuotientGroup.eq.mp he)
+    simpa only [inv_one, one_mul] using! (QuotientGroup.eq.mp he)
   let f : Γ ⧸ H → A := fun q => if q = QuotientGroup.mk c then 1 else 0
   have hh := h (e.symm f)
   rw [e.apply_symm_apply] at hh
-  have h10 : (1 : K) = 0 := by simpa [f, hne] using hh
+  have h10 : (1 : K) = 0 := by simpa [f, hne] using! hh
   exact one_ne_zero h10
 
 end VasiuICM.FiniteGroupQuotient

@@ -91,7 +91,7 @@ theorem isPullback_translationRefinement :
       (pullback.snd g (Spec.map (CommRingCat.ofHom (algebraMap R C))))
       g (Spec.map (CommRingCat.ofHom (algebraMap B C)) ≫
         Spec.map (CommRingCat.ofHom (algebraMap R B))) := by
-    simpa only [translationRefinement_fst, specMap_algebraMap_comp] using
+    simpa only [translationRefinement_fst, specMap_algebraMap_comp] using!
       IsPullback.of_hasPullback g (Spec.map (CommRingCat.ofHom (algebraMap R C)))
   exact houter.of_right translationRefinement_snd
     (IsPullback.of_hasPullback g (Spec.map (CommRingCat.ofHom (algebraMap R B))))

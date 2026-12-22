@@ -55,7 +55,7 @@ theorem hasOriginPoleAtMost_augmentation_eq_zero_of_lt
   have hsucc : m - 1 + 1 = m := by omega
   apply hasOriginPoleAtMost_augmentation_eq_zero W
     (hasOriginPoleAtMost_mono W hf hpred)
-  simpa only [hsucc] using hg
+  simpa only [hsucc] using! hg
 
 /-- A monomial in the original affine quotient, before any coordinate change. -/
 def affinePoleMonomial (i j : ℕ) : AffineCoordinateRing W :=
@@ -113,7 +113,7 @@ theorem coeff_affinePoleMonomial_hasOriginPoleAtMost_iff
   · intro h
     have ha := hasOriginPoleAtMost_augmentation_eq_zero_of_lt W h hn
       (coeff_affinePoleMonomial_clear W a i j)
-    simpa only [originPoleMonomialNumerator_augmentation] using ha
+    simpa only [originPoleMonomialNumerator_augmentation] using! ha
   · intro ha
     subst a
     have hzero : algebraMap A (AffineCoordinateRing W) 0 *

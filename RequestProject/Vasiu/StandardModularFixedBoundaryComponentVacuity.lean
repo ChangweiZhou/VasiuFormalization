@@ -130,7 +130,7 @@ theorem not_geometricallyConnected_fixedGenericStructureMorphism (hp3 : p ≠ 3)
       (P := geometrically (fun Z : Scheme.{0} => ConnectedSpace Z))
       (inv (ratToGenericBase p hpf.out)) _ hgeo
   refine not_geometricallyConnected_of_component (p := p) hp3 C ?_
-  simpa using hgeo'
+  simpa using! hgeo'
 
 /-- **The audit conclusion for the component clause.**
 

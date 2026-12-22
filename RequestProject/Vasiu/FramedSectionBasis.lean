@@ -22,7 +22,7 @@ theorem isFrameOn_smul_of_isUnit {η : Γ(M, U)}
   simp only [Scheme.Modules.map_smul]
   have hb := IsUnit.isUnit_iff_mulRight_bijective.mp
     (ha.map (X.presheaf.map (homOfLE hWU).op).hom)
-  simpa only [Function.comp_def, mul_smul] using (hη hWU hW).comp hb
+  simpa only [Function.comp_def, mul_smul] using! (hη hWU hW).comp hb
 
 /-- A linear basis of sections is a genuine frame when an existing frame
 has already been constructed on that open. -/
@@ -32,12 +32,12 @@ theorem isFrameOn_linearEquiv_one
     Scheme.Modules.IsFrameOn (e 1) U := by
   obtain ⟨η, hη⟩ := hframe
   have hηbij : Function.Bijective (fun a : Γ(X, U) => a • η) := by
-    simpa using hη.bijective (W := U) le_rfl le_rfl
+    simpa using! hη.bijective (W := U) le_rfl le_rfl
   obtain ⟨a, ha⟩ := hηbij.2 (e 1)
   change a • η = e 1 at ha
   obtain ⟨b, hb⟩ := e.surjective η
   have he (c : Γ(X, U)) : e c = c • e 1 := by
-    simpa only [smul_eq_mul, mul_one] using e.map_smul c (1 : Γ(X, U))
+    simpa only [smul_eq_mul, mul_one] using! e.map_smul c (1 : Γ(X, U))
   have hba : b * a = 1 := hηbij.1 (by
     calc
       (b * a) • η = b • (a • η) := mul_smul _ _ _

@@ -45,7 +45,7 @@ theorem not_isNilpotent_mul_algebraMap_of_flat [Module.Flat O A] {ϖ : O}
     rw [mul_comm]
     exact hn
   have := isSMulRegular_pow_of_flat (O := O) (A := A) hϖ n
-  have h0 : (ϖ ^ n) • a ^ n = (ϖ ^ n) • (0 : A) := by simpa using hmul
+  have h0 : (ϖ ^ n) • a ^ n = (ϖ ^ n) • (0 : A) := by simpa using! hmul
   exact this h0
 
 /-- **The invertibility locus of a nonzerodivisor of the base is dense in a flat
@@ -70,7 +70,7 @@ theorem dense_basicOpen_algebraMap_of_flat [Module.Flat O A] {ϖ : O}
     rw [Set.nonempty_iff_ne_empty]
     intro hempty
     refine hnil ((basicOpen_eq_bot_iff _).1 ?_)
-    exact TopologicalSpace.Opens.ext (by simpa using hempty)
+    exact TopologicalSpace.Opens.ext (by simpa using! hempty)
   obtain ⟨x, hx⟩ := hne
   rw [basicOpen_mul] at hx
   exact ⟨x, hVsub hx.1, hx.2⟩

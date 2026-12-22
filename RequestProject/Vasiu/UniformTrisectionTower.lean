@@ -279,11 +279,11 @@ theorem tri_fibre (φ : Tri al w XR YR hY →+* F) {lam a1 a3 : B} (h3 : IsUnit 
   have hl : φ0 lam ≠ 0 := (hlam.map φ0).ne_zero
   have h3F : (3 : F) ≠ 0 := by have := (h3.map φ0).ne_zero; rwa [map_ofNat] at this
   have hAF : φ0 al ^ 3 - 1 ≠ 0 := by
-    have := (hA.map φ0).ne_zero; simpa only [map_sub, map_pow, map_one] using this
+    have := (hA.map φ0).ne_zero; simpa only [map_sub, map_pow, map_one] using! this
   have hA1F : φ0 lam * φ0 a1 = 3 * φ0 al := by
-    have := congrArg φ0 hA1; simpa only [map_mul, map_ofNat] using this
+    have := congrArg φ0 hA1; simpa only [map_mul, map_ofNat] using! this
   have hA3F : φ0 lam ^ 3 * φ0 a3 = φ0 al ^ 3 - 1 := by
-    have := congrArg φ0 hA3; simpa only [map_mul, map_pow, map_sub, map_one] using this
+    have := congrArg φ0 hA3; simpa only [map_mul, map_pow, map_sub, map_one] using! this
   have hDF : 2 * (φ0 YR / φ0 lam ^ 3) + φ0 a1 * (φ0 XR / φ0 lam ^ 2) + φ0 a3 ≠ 0 := by
     have hD' := (hD.map φ0).ne_zero
     simp only [map_add, map_mul, map_pow, map_sub, map_one, map_ofNat] at hD'
@@ -331,11 +331,11 @@ theorem field_data {B : Type} [CommRing B] {F : Type} [Field F] (φ0 : B →+* F
         φ0 (2 * YR + 3 * al * XR + (al ^ 3 - 1)) := by
   have hl : φ0 lam ≠ 0 := (hlam.map φ0).ne_zero
   have hAF : φ0 al ^ 3 - 1 ≠ 0 := by
-    have := (hA.map φ0).ne_zero; simpa only [map_sub, map_pow, map_one] using this
+    have := (hA.map φ0).ne_zero; simpa only [map_sub, map_pow, map_one] using! this
   have hA1F : φ0 lam * φ0 a1 = 3 * φ0 al := by
-    have := congrArg φ0 hA1; simpa only [map_mul, map_ofNat] using this
+    have := congrArg φ0 hA1; simpa only [map_mul, map_ofNat] using! this
   have hA3F : φ0 lam ^ 3 * φ0 a3 = φ0 al ^ 3 - 1 := by
-    have := congrArg φ0 hA3; simpa only [map_mul, map_pow, map_sub, map_one] using this
+    have := congrArg φ0 hA3; simpa only [map_mul, map_pow, map_sub, map_one] using! this
   have e : (2 * (φ0 YR / φ0 lam ^ 3) + φ0 a1 * (φ0 XR / φ0 lam ^ 2) + φ0 a3) * φ0 lam ^ 3 =
       φ0 (2 * YR + 3 * al * XR + (al ^ 3 - 1)) := by
     simp only [map_add, map_mul, map_pow, map_sub, map_one, map_ofNat]
@@ -363,11 +363,11 @@ theorem tri_units {lam a1 a3 : B} (h3 : IsUnit (3 : B)) (hlam : IsUnit lam)
       field_data (φ.comp (algebraMap B _)) (XR := XR) (YR := YR) h3 hlam hA1 hA3 hA
     have hA1F : φ (algebraMap B _ lam) * φ (algebraMap B _ a1) = 3 * φ (algebraMap B _ al) := by
       have := congrArg (φ.comp (algebraMap B _)) hA1
-      simpa only [map_mul, map_ofNat, RingHom.comp_apply] using this
+      simpa only [map_mul, map_ofNat, RingHom.comp_apply] using! this
     have hA3F : φ (algebraMap B _ lam) ^ 3 * φ (algebraMap B _ a3) =
         φ (algebraMap B _ al) ^ 3 - 1 := by
       have := congrArg (φ.comp (algebraMap B _)) hA3
-      simpa only [map_mul, map_pow, map_sub, map_one, RingHom.comp_apply] using this
+      simpa only [map_mul, map_pow, map_sub, map_one, RingHom.comp_apply] using! this
     have hRF : φ (algebraMap B _ YR) ^ 2 + 3 * φ (algebraMap B _ al) * φ (algebraMap B _ XR) *
         φ (algebraMap B _ YR) + (φ (algebraMap B _ al) ^ 3 - 1) * φ (algebraMap B _ YR) =
         φ (algebraMap B _ XR) ^ 3 := by
@@ -404,17 +404,17 @@ theorem mapT_scaled {S S' : Type} [CommRing S] [CommRing S'] (f : S →+* S') {l
     (hA1 : lam * a1 = 3 * al) (hA3 : lam ^ 3 * a3 = al ^ 3 - 1) :
     f lam * f a1 = 3 * f al ∧ f lam ^ 3 * f a3 = f al ^ 3 - 1 := by
   constructor
-  · have := congrArg f hA1; simpa only [map_mul, map_ofNat] using this
-  · have := congrArg f hA3; simpa only [map_mul, map_pow, map_sub, map_one] using this
+  · have := congrArg f hA1; simpa only [map_mul, map_ofNat] using! this
+  · have := congrArg f hA3; simpa only [map_mul, map_pow, map_sub, map_one] using! this
 
 theorem mapT_unitA {S S' : Type} [CommRing S] [CommRing S'] (f : S →+* S') {al : S}
     (h : IsUnit (al ^ 3 - 1)) : IsUnit (f al ^ 3 - 1) := by
-  have := h.map f; simpa only [map_sub, map_pow, map_one] using this
+  have := h.map f; simpa only [map_sub, map_pow, map_one] using! this
 
 theorem mapT_unitD {S S' : Type} [CommRing S] [CommRing S'] (f : S →+* S') {al X Y : S}
     (h : IsUnit (2 * Y + 3 * al * X + (al ^ 3 - 1))) :
     IsUnit (2 * f Y + 3 * f al * f X + (f al ^ 3 - 1)) := by
-  have := h.map f; simpa only [map_add, map_mul, map_pow, map_sub, map_one, map_ofNat] using this
+  have := h.map f; simpa only [map_add, map_mul, map_pow, map_sub, map_one, map_ofNat] using! this
 
 /-- The `Q`-data over `T`. -/
 theorem q_data :

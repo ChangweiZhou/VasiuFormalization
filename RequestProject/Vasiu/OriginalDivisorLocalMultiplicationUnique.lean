@@ -31,7 +31,7 @@ theorem identityDivisor_local_bilinear_eq_of_unit_value
         (Hom.app (A.one.ker ^ n).unitToDualModules U.1 (1 : Γ(A.carrier,U.1))) =
       ν (Hom.app (A.one.ker ^ m).unitToDualModules U.1 (1 : Γ(A.carrier,U.1)))
         (Hom.app (A.one.ker ^ n).unitToDualModules U.1 (1 : Γ(A.carrier,U.1))) at he
-    simpa only [hum,hun] using he
+    simpa only [hum,hun] using! he
   apply bilinearMap_eq_of_regular_frame_value
     (frameSelfEquiv ηm hm) (frameSelfEquiv ηn hn) (frameSelfEquiv ηmn hmn)
     (t^m) (t^n) ((nonZeroDivisors Γ(A.carrier,U.1)).pow_mem ht m)
@@ -40,7 +40,7 @@ theorem identityDivisor_local_bilinear_eq_of_unit_value
       ((t^n) • ((1 : Γ(A.carrier,U.1)) • ηn)) =
     ν ((t^m) • ((1 : Γ(A.carrier,U.1)) • ηm))
       ((t^n) • ((1 : Γ(A.carrier,U.1)) • ηn))
-  simpa only [one_smul] using hv
+  simpa only [one_smul] using! hv
 
 /-- In particular, any two local product constructions preserving the
 original effective section agree, not just products sharing chosen frames. -/

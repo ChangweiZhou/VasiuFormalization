@@ -24,11 +24,11 @@ theorem wittFiniteTargetKappaMap_coordinate_power_le_kernel :
   have hf : ∀ x ∈ Set.range (MvPowerSeries.X : Fin 2 → S),
       f x = WittVector.teichmuller p (g x) := by
     rintro x ⟨i,rfl⟩
-    simpa only [f, g, RingHom.comp_apply, Subring.coe_subtype] using wittFiniteTargetKappaMap_X p k n hn i
+    simpa only [f, g, RingHom.comp_apply, Subring.coe_subtype] using! wittFiniteTargetKappaMap_X p k n hn i
   have hg : ∀ x ∈ Set.range (MvPowerSeries.X : Fin 2 → S),
       g x ∈ Ideal.map q m := by
     rintro x ⟨i,rfl⟩
-    simpa only [g, RingHom.comp_apply] using Ideal.mem_map_of_mem q (wittFiniteTargetKappa_variable_mem_maximal p k i)
+    simpa only [g, RingHom.comp_apply] using! Ideal.mem_map_of_mem q (wittFiniteTargetKappa_variable_mem_maximal p k i)
   have hd := wittTeichmuller_spanPower_le_kernel p S Rn f g
     (Set.range (MvPowerSeries.X : Fin 2 → S)) (Ideal.map q m) hf hg n
     (idealPowerQuotient_image_pow_zero Q m n)

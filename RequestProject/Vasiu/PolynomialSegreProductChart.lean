@@ -30,8 +30,8 @@ def polynomialSegreProductChart (i : σ) (j : τ) :
     (Away (MvPolynomial.homogeneousSubmodule τ R) (MvPolynomial.X j))).inv ≫
   pullback.map _ _ _ _ (polynomialCoordinateChartInclusion (R := R) i)
     (polynomialCoordinateChartInclusion (R := R) j) (𝟙 _)
-    (by simpa only [Category.comp_id] using (polynomialCoordinateChartInclusion_structure (R := R) i).symm)
-    (by simpa only [Category.comp_id] using (polynomialCoordinateChartInclusion_structure (R := R) j).symm)
+    (by simpa only [Category.comp_id] using! (polynomialCoordinateChartInclusion_structure (R := R) i).symm)
+    (by simpa only [Category.comp_id] using! (polynomialCoordinateChartInclusion_structure (R := R) j).symm)
 
 @[reassoc] theorem polynomialSegreProductChart_fst (i : σ) (j : τ) :
     polynomialSegreProductChart (R := R) i j ≫ pullback.fst _ _ =

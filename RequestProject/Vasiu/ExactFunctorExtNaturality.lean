@@ -73,12 +73,12 @@ lemma exactFunctor_mapExt_extClass {S : ShortComplex C} (hS : S.ShortExact) :
     rw [← Category.assoc,hn,Category.assoc,hc₂]
     simp
   haveI : Epi (F.map S.g) := hT.epi_g
-  have hd' : d = 𝟙 _ := (cancel_epi (F.map S.g)).mp (by simpa using hd)
+  have hd' : d = 𝟙 _ := (cancel_epi (F.map S.g)).mp (by simpa using! hd)
   have hc : c = e.hom.app S.X₃ := by
     have hh := congrArg ((singleFunctor D 0).map) hd'
     simp only [d,Functor.map_preimage,Functor.map_id] at hh
     apply (cancel_epi (e.inv.app S.X₃)).mp
-    simpa using hh
+    simpa using! hh
   apply Ext.ext
   rw [Ext.mapExactFunctor_hom,hS.extClass_hom,ShortComplex.ShortExact.extClass_hom]
   have hh := congrArg (fun k => e.inv.app S.X₃ ≫ k) hc₃
@@ -86,7 +86,7 @@ lemma exactFunctor_mapExt_extClass {S : ShortComplex C} (hS : S.ShortExact) :
   change e.inv.app S.X₃ ≫ (ShiftedHom.map hS.singleδ G) ≫
     (e.hom.app S.X₁)⟦(1 : ℤ)⟧' = hT.singleδ
   simpa only [T,Functor.mapTriangle_obj,ShortComplex.ShortExact.singleTriangle,
-    Triangle.mk_mor₃,Category.assoc,Iso.inv_hom_id_app_assoc,ShiftedHom.map] using hh
+    Triangle.mk_mor₃,Category.assoc,Iso.inv_hom_id_app_assoc,ShiftedHom.map] using! hh
 
 end VasiuICM
 

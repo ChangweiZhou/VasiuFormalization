@@ -25,7 +25,7 @@ def factorialUnitsBaseChange {p : ℕ}
     ∀ i < p, IsUnit ((i.factorial : ℕ) : A) := by
   intro i hi
   have h := (hfac i hi).map (algebraMap R A)
-  simpa using h
+  simpa using! h
 
 /-- **Base change of inverse-factorial coefficients in Proposition
 `prop:lie-recovery`, §3.2.**  The canonical coefficient `(i!)⁻¹` maps to the

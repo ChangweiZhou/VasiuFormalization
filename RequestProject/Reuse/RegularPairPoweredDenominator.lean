@@ -15,13 +15,13 @@ theorem regularPair_powered_denominator_unique
     (x ^ m) (y ^ n) (hx.pow m) ((regularPair_pow_first x y hx hy m).pow n)
     (-b) a hsyz
   refine ⟨c, ⟨?_, ?_⟩, ?_⟩
-  · simpa only [smul_eq_mul] using hc.2
-  · simpa only [smul_eq_mul, neg_inj] using hc.1
+  · simpa only [smul_eq_mul] using! hc.2
+  · simpa only [smul_eq_mul, neg_inj] using! hc.1
   · intro d hd
     apply huniq d
     constructor
-    · simpa only [smul_eq_mul] using congrArg Neg.neg hd.2
-    · simpa only [smul_eq_mul] using hd.1
+    · simpa only [smul_eq_mul] using! congrArg Neg.neg hd.2
+    · simpa only [smul_eq_mul] using! hd.1
 
 end VasiuICM
 #print axioms VasiuICM.regularPair_powered_denominator_unique

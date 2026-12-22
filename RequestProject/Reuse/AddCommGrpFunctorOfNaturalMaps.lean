@@ -17,7 +17,7 @@ theorem addCommGrpNaturalMaps_id (X : C) : m (𝟙 X) = 𝟙 (G X) := by
   apply AddCommGrpCat.ext
   intro y
   obtain ⟨x, rfl⟩ := (e X).surjective y
-  simpa using (hn (𝟙 X) x).symm
+  simpa using! (hn (𝟙 X) x).symm
 include hn in
 /-- Independently specified maps inherit composition; the maps are not defined by conjugation. -/
 theorem addCommGrpNaturalMaps_comp {X Y Z : C} (f : X ⟶ Y) (g : Y ⟶ Z) :

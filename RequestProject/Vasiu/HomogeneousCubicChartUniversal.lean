@@ -41,9 +41,9 @@ theorem homogeneousCubicChart_ringHom_ext
   have h : f.comp E = g.comp E := by
     apply MvPolynomial.ringHom_ext
     · intro r
-      simpa only [RingHom.comp_apply,E,MvPolynomial.eval₂Hom_C] using hc r
+      simpa only [RingHom.comp_apply,E,MvPolynomial.eval₂Hom_C] using! hc r
     · intro i
-      simpa only [RingHom.comp_apply,E,MvPolynomial.eval₂Hom_X'] using hx i
+      simpa only [RingHom.comp_apply,E,MvPolynomial.eval₂Hom_X'] using! hx i
   apply RingHom.ext
   intro z
   obtain ⟨a,rfl⟩ := homogeneousCubicChart_eval_surjective F hF j z
@@ -70,10 +70,10 @@ theorem homogeneousCubicChartEvaluation_coordinate (i : Fin 3) :
   change homogeneousCoordinateAwayEvaluation ρ a j (by rw [hj]; exact isUnit_one)
     (Away.mk (MvPolynomial.homogeneousSubmodule (Fin 3) R)
       (MvPolynomial.isHomogeneous_X R j) 1 (MvPolynomial.X i) _) = a i
-  simpa only [hj,one_pow,one_mul,MvPolynomial.eval₂Hom_X'] using
+  simpa only [hj,one_pow,one_mul,MvPolynomial.eval₂Hom_X'] using!
     homogeneousCoordinateAwayEvaluation_mk_spec ρ a j (by rw [hj]; exact isUnit_one)
       1 (MvPolynomial.X i)
-      (by simpa only [smul_eq_mul,mul_one] using MvPolynomial.isHomogeneous_X R i)
+      (by simpa only [smul_eq_mul,mul_one] using! MvPolynomial.isHomogeneous_X R i)
 end VasiuICM
 #print axioms VasiuICM.homogeneousCubicChart_eval_surjective
 #print axioms VasiuICM.homogeneousCubicChart_ringHom_ext

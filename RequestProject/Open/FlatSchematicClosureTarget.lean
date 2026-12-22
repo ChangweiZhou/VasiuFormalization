@@ -337,7 +337,7 @@ theorem closureQuotient_isTorsionFree :
     apply Ideal.Quotient.eq_zero_iff_mem.mpr
     apply (D.smul_mem_contractedIdeal_iff hr a).mp
     apply Ideal.Quotient.eq_zero_iff_mem.mp
-    simpa using hrq
+    simpa using! hrq
 
 /-- **Over a Dedekind domain, the contracted closure is automatically flat.**
 
@@ -581,11 +581,11 @@ theorem trivialGenericFibreData_contractedIdeal :
     (trivialGenericFibreData R K).contractedIdeal = ⊥ := by
   refine le_antisymm (fun a ha => ?_) bot_le
   have h : ((1 : K) ⊗ₜ[R] a : K ⊗[R] R) = 0 := by
-    simpa using (GenericFibreSubgroupData.mem_contractedIdeal _).1 ha
+    simpa using! (GenericFibreSubgroupData.mem_contractedIdeal _).1 ha
   obtain ⟨r, hr⟩ := (GenericFibreLocalization.one_tmul_eq_zero_iff (R := R) K R).1 h
   have hr0 : (r : R) ≠ 0 := nonZeroDivisors.coe_ne_zero r
   rw [smul_eq_mul] at hr
-  simpa [hr0] using mul_eq_zero.1 hr
+  simpa [hr0] using! mul_eq_zero.1 hr
 
 /-- **The coideal-descent layer is inhabited.**
 

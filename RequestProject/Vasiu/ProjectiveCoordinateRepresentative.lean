@@ -14,7 +14,7 @@ theorem restrictions_eq_on_inter_of_germs_eq
     X.presheaf.map (homOfLE (inf_le_left : V ⊓ W ≤ V)).op a =
       X.presheaf.map (homOfLE (inf_le_right : V ⊓ W ≤ W)).op b := by
   apply germ_injective_of_isIntegral X x (show x ∈ V ⊓ W from ⟨hxV, hxW⟩)
-  simpa only [TopCat.Presheaf.germ_res_apply] using h
+  simpa only [TopCat.Presheaf.germ_res_apply] using! h
 
 open ProjectiveLine in
 theorem representative_eq_pullback_coordinate

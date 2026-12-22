@@ -105,10 +105,10 @@ theorem algEquiv_eq_refl_of_equiv_base (e : C ≃ₐ[R] R) (σ : C ≃ₐ[R] C) 
     have h : e.toAlgHom.comp (σ.toAlgHom.comp e.symm.toAlgHom) = AlgHom.id R R :=
       Subsingleton.elim _ _
     have := AlgHom.congr_fun h r
-    simpa using this
+    simpa using! this
   have h2 := key (e x)
   simp only [AlgEquiv.symm_apply_apply] at h2
-  simpa using e.injective h2
+  simpa using! e.injective h2
 
 /-- **Singleton factor functoriality (Prompt 2, §2).**  With trivial factor
 permutation and identity factor equivalences. -/

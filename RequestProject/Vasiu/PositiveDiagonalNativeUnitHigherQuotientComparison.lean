@@ -74,7 +74,7 @@ theorem unitHigherQuotient_comparison :
     exact hf ()
   obtain ⟨e,he,_⟩ := uniqueInvariantDescentComparison_exists_iso (Iso.refl (projectiveScheme W))
     q.left M.hom a a (fun _ => hq) (fun _ => hM) (fun _ => by simp) dq dM
-  have he' : q.left ≫ e.hom = r.left := by simpa using he
+  have he' : q.left ≫ e.hom = r.left := by simpa using! he
   have hgeo := nativeCyclicHigherMarkedHom_finiteEtale_surjective W d N hd2 hu A B hb
   letI : Etale q.left := hgeo.2.1
   letI : Surjective q.left := hgeo.2.2

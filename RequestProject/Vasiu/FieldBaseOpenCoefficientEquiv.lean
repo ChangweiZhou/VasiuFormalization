@@ -13,7 +13,7 @@ theorem fieldBaseOpen_eq_top_of_mem (K : Type u) [Field K]
     (hs : s ∈ V) : V = ⊤ := by
   apply top_unique
   intro x hx
-  simpa only [Subsingleton.elim x s] using hs
+  simpa only [Subsingleton.elim x s] using! hs
 
 def fieldBaseOpenCoefficientEquiv (K : Type u) [Field K]
     (V : (Spec (CommRingCat.of K)).Opens) (hV : V = ⊤) :

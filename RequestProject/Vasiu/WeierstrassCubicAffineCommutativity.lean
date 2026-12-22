@@ -84,7 +84,7 @@ theorem additionChart_scheme_compare_swap {S : Scheme.{u}} (i j : Fin 4)
   have hmaps : Spec.map g ≫ additionChartInclusion W j =
       Spec.map f ≫ additionChartInclusion W i ≫ affinePairSwap W := by
     rw [hf, hg]
-    simpa only [Category.assoc] using
+    simpa only [Category.assoc] using!
       (congrArg (fun t => S.affineOpenCover.f k ≫ t) hw).symm
   have hring : g.hom.comp (additionChartPairMap W j) =
       (f.hom.comp (additionChartPairMap W i)).comp (affinePairSwapRingHom W) := by
@@ -94,7 +94,7 @@ theorem additionChart_scheme_compare_swap {S : Scheme.{u}} (i j : Fin 4)
   have h := additionChart_compare_swap W i j f.hom g.hom hring
   change Spec.map f ≫ additionChartSum W i = Spec.map g ≫ additionChartSum W j at h
   rw [hf, hg] at h
-  simpa only [Category.assoc] using h
+  simpa only [Category.assoc] using! h
 
 variable [W.IsElliptic]
 
@@ -123,10 +123,10 @@ theorem affinePairSwap_sum : affinePairSwap W ≫ affinePairSum W = affinePairSu
   let r := C.pullbackHom (C.f i ≫ affinePairSwap W) j
   have hw : v ≫ C.f i ≫ affinePairSwap W = r ≫ C.f j := by
     dsimp only [r]
-    simpa only [Category.assoc] using
+    simpa only [Category.assoc] using!
       (C.pullbackHom_map (C.f i ≫ affinePairSwap W) j).symm
   have hcmp := additionChart_scheme_compare_swap W i j v r (by
-    simpa only [additionChartInclusion_eq_cover, Category.assoc] using hw)
+    simpa only [additionChartInclusion_eq_cover, Category.assoc] using! hw)
   change v ≫ (C.f i ≫ (affinePairSwap W ≫ affinePairSum W)) =
     v ≫ (C.f i ≫ affinePairSum W)
   calc

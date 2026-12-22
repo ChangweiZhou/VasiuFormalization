@@ -45,7 +45,7 @@ noncomputable def rationalComplexPointsEquivSections :
   left_inv f := by
     apply Subtype.ext
     apply AffineSpace.hom_ext
-    · simpa only [AffineSpace.homOfVector_over] using f.2.symm
+    · simpa only [AffineSpace.homOfVector_over] using! f.2.symm
     · intro i
       exact AffineSpace.homOfVector_appTop_coord
         complexToRationalBase

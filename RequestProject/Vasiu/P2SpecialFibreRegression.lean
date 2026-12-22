@@ -36,6 +36,6 @@ theorem identity_central_isogeny_has_actual_finite_kernel :
   refine ⟨?_, Function.surjective_id, ?_⟩
   · intro x hx
     simp [Subgroup.mem_center_iff]
-  · simpa using (Set.finite_univ : Set.Finite (Set.univ : Set PUnit))
+  · simpa using! (Set.finite_univ : Set.Finite (Set.univ : Set PUnit))
 
 end Moonenv.P2SpecialFibreRegression

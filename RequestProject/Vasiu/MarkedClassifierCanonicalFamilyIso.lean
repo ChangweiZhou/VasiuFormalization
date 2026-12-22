@@ -21,7 +21,7 @@ theorem exists_markedClassifier_familyIso (M : MarkedPresentation T) :
         (markedClassifierMorphism R M) := by
   let phi := markedClassifyingMap R M.curve M.unit_condition M.marking M.isLevel
   have hEq : MarkedPresentation.IsEquivalent (originalMarkedPullback R phi) M := by
-    simpa only [markedPresentationClassifyingEquiv_mk] using originalMarkedPullback_equivalent R M
+    simpa only [markedPresentationClassifyingEquiv_mk] using! originalMarkedPullback_equivalent R M
   obtain ⟨v,hv⟩ := (MarkedPresentation.isEquivalent_iff_exists_variableChange _ _).mp hEq
   let e := (originalMarkedPullback R phi).projectiveIsoOfChange M v hv
   have he := (originalMarkedPullback R phi).projectiveIsoOfChange_over M v hv
@@ -34,7 +34,7 @@ theorem exists_markedClassifier_familyIso (M : MarkedPresentation T) :
   apply (projectiveCoefficient_isPullback (universalCurve R) phi.toRingHom).of_iso'
     e (Iso.refl _) (Iso.refl _) (Iso.refl _)
   · simp only [Iso.refl_hom,Category.comp_id]
-  · simpa only [Iso.refl_hom,Category.comp_id] using he
+  · simpa only [Iso.refl_hom,Category.comp_id] using! he
   · simp only [Iso.refl_hom,Category.id_comp,Category.comp_id]
   · simp only [Iso.refl_hom,Category.id_comp,Category.comp_id]
 

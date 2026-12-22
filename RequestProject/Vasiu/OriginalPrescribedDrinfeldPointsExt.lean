@@ -21,7 +21,7 @@ theorem cutMap_cancel {Z : Scheme} (f g : Z ⟶ Spec (CommRingCat.of D.carrier))
   have hcond := And.intro hp hq
   simp only [baseMap,Category.assoc] at hcond
   obtain ⟨l,hl,hu⟩ := (D.lifting_iff Z (f ≫ D.cutMap)).mp (by
-    simpa only [Category.assoc] using hcond)
+    simpa only [Category.assoc] using! hcond)
   exact (hu f rfl).trans (hu g he.symm).symm
 
 theorem points_ext {T : Type} [CommRing T] [Algebra (CoordinateRing R) T]
@@ -34,11 +34,11 @@ theorem points_ext {T : Type} [CommRing T] [Algebra (CoordinateRing R) T]
   have hf' : (f ≫ D.cutMap) ≫ Spec.map (CommRingCat.ofHom
       (algebraMap (CoordinateRing R) C.B₀)) =
       Spec.map (CommRingCat.ofHom (algebraMap (CoordinateRing R) T)) := by
-    simpa only [baseMap,Category.assoc] using hf
+    simpa only [baseMap,Category.assoc] using! hf
   have hg' : (g ≫ D.cutMap) ≫ Spec.map (CommRingCat.ofHom
       (algebraMap (CoordinateRing R) C.B₀)) =
       Spec.map (CommRingCat.ofHom (algebraMap (CoordinateRing R) T)) := by
-    simpa only [baseMap,Category.assoc] using hg
+    simpa only [baseMap,Category.assoc] using! hg
   let ff := specOverNativeAlgHom (f ≫ D.cutMap) hf'
   let gg := specOverNativeAlgHom (g ≫ D.cutMap) hg'
   have heq : ff = gg := by

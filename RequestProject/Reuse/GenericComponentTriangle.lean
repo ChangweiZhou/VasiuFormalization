@@ -24,15 +24,15 @@ include hEP hEF heb huP huF hv in
 theorem component_triangle_of_projections :
     u ≫ (E ≪≫ e ≪≫ D.symm).hom = v := by
   have hbek : e.inv ≫ pullback.snd pa va ≫ k = b ≫ k := by
-    simpa only [Category.assoc] using congrArg (fun f => f ≫ k) heb
+    simpa only [Category.assoc] using! congrArg (fun f => f ≫ k) heb
   have hL : u ≫ E.hom = r ≫ e.inv := by
     apply pullback.hom_ext
-    · simpa only [Category.assoc, hEP] using huP
+    · simpa only [Category.assoc, hEP] using! huP
     · apply (cancel_mono k).1
-      simpa only [Category.assoc, hEF, hbek] using huF
+      simpa only [Category.assoc, hEF, hbek] using! huF
   have hB : u ≫ E.hom ≫ e.hom = r := by
     have h := congrArg (fun f => f ≫ e.hom) hL
-    simpa only [Category.assoc, Iso.inv_hom_id, Category.comp_id] using h
+    simpa only [Category.assoc, Iso.inv_hom_id, Category.comp_id] using! h
   apply (cancel_mono D.hom).1
   simpa only [Iso.trans_hom, Iso.symm_hom, Category.assoc,
     Iso.inv_hom_id, Category.comp_id, hB] using hv.symm

@@ -150,7 +150,7 @@ theorem sl_det_relation : slEntry00 * slEntry11 - slEntry01 * slEntry10 = 1 := b
     simp [Matrix.det_fin_two, GeneralLinearCoordinate.universalMatrixUnit_apply]
   have h := slQuotient_determinantElement
   rw [hdet] at h
-  simpa [slEntry00, slEntry01, slEntry10, slEntry11] using h
+  simpa [slEntry00, slEntry01, slEntry10, slEntry11] using! h
 
 /-- The image of the adjoint coordinate algebra inside `O(SL₂)`: the subalgebra
 over which `O(SL₂)` will be shown to be finite. -/
@@ -165,31 +165,31 @@ theorem half_mul (x : SLCoord) : algebraMap ℚ SLCoord (1 / 2) * (2 * x) = x :=
 
 theorem adjointToSL_00 :
     adjointToSL (entry (Fin 3) ℚ 0 0) = slEntry00 * slEntry11 + slEntry01 * slEntry10 := by
-  simpa using adjointToSL_entry 0 0
+  simpa using! adjointToSL_entry 0 0
 theorem adjointToSL_01 :
     adjointToSL (entry (Fin 3) ℚ 0 1) = -(slEntry00 * slEntry10) := by
-  simpa using adjointToSL_entry 0 1
+  simpa using! adjointToSL_entry 0 1
 theorem adjointToSL_02 :
     adjointToSL (entry (Fin 3) ℚ 0 2) = slEntry01 * slEntry11 := by
-  simpa using adjointToSL_entry 0 2
+  simpa using! adjointToSL_entry 0 2
 theorem adjointToSL_10 :
     adjointToSL (entry (Fin 3) ℚ 1 0) = -(2 * (slEntry00 * slEntry01)) := by
-  simpa using adjointToSL_entry 1 0
+  simpa using! adjointToSL_entry 1 0
 theorem adjointToSL_11 :
     adjointToSL (entry (Fin 3) ℚ 1 1) = slEntry00 * slEntry00 := by
-  simpa using adjointToSL_entry 1 1
+  simpa using! adjointToSL_entry 1 1
 theorem adjointToSL_12 :
     adjointToSL (entry (Fin 3) ℚ 1 2) = -(slEntry01 * slEntry01) := by
-  simpa using adjointToSL_entry 1 2
+  simpa using! adjointToSL_entry 1 2
 theorem adjointToSL_20 :
     adjointToSL (entry (Fin 3) ℚ 2 0) = 2 * (slEntry10 * slEntry11) := by
-  simpa using adjointToSL_entry 2 0
+  simpa using! adjointToSL_entry 2 0
 theorem adjointToSL_21 :
     adjointToSL (entry (Fin 3) ℚ 2 1) = -(slEntry10 * slEntry10) := by
-  simpa using adjointToSL_entry 2 1
+  simpa using! adjointToSL_entry 2 1
 theorem adjointToSL_22 :
     adjointToSL (entry (Fin 3) ℚ 2 2) = slEntry11 * slEntry11 := by
-  simpa using adjointToSL_entry 2 2
+  simpa using! adjointToSL_entry 2 2
 
 theorem mem_adjointImage (z : C3) : adjointToSL z ∈ S := ⟨z, rfl⟩
 
@@ -320,7 +320,7 @@ theorem moduleFinite_adjointImage : Module.Finite (↥S) SLCoord := by
       · exact isIntegral_of_sq_mem slEntry11_sq_mem
   rw [adjoin_adjointImage_entries_top] at hfg
   rw [Module.finite_def]
-  simpa using hfg
+  simpa using! hfg
 
 /-! ### The coordinate map of the constructed `SL₂ → PGL₂` -/
 

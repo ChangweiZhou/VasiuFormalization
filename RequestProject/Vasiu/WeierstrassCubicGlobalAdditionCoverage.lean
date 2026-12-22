@@ -23,8 +23,8 @@ private def coverageYYPairMap :
       pullback (structureMorphism W) (structureMorphism W) :=
   pullback.map _ _ _ _ (inputYChartInclusion W) (inputYChartInclusion W)
     (𝟙 (Spec (CommRingCat.of A)))
-    (by simpa only [Category.comp_id] using (inputYChartInclusion_over W).symm)
-    (by simpa only [Category.comp_id] using (inputYChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (inputYChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (inputYChartInclusion_over W).symm)
 
 private instance coverageYYPairMap_isOpenImmersion : IsOpenImmersion (coverageYYPairMap W) := by
   dsimp only [coverageYYPairMap]
@@ -44,8 +44,8 @@ theorem bothInfinityPairOpenInclusion_opensRange :
     (Spec.map (CommRingCat.ofHom (algebraMap A (YAffineRing W))))
     (structureMorphism W) (structureMorphism W)
     (inputYChartInclusion W) (inputYChartInclusion W) (𝟙 (Spec (CommRingCat.of A)))
-    (by simpa only [Category.comp_id] using (inputYChartInclusion_over W).symm)
-    (by simpa only [Category.comp_id] using (inputYChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (inputYChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (inputYChartInclusion_over W).symm)
 
 theorem bothInfinityPair_firstAffine_preimage :
     bothInfinityPairOpenInclusion W ⁻¹ᵁ
@@ -99,7 +99,7 @@ theorem bothInfinityPairOpenInclusion_le_finalDomains :
     apply Scheme.Hom.mem_opensRange.mpr
     refine ⟨r, ?_⟩
     have h := congrArg (fun f => f r) (bothInfinityOpenToPair_inclusion W)
-    simpa only [Scheme.Hom.comp_apply, hr] using h.symm
+    simpa only [Scheme.Hom.comp_apply, hr] using! h.symm
 
 private theorem inputProjectiveChart_mem_of_range (b : Bool) (p : projectiveScheme W)
     (hp : p ∈ Set.range ((inputProjectiveOpenCover W).f b)) : p ∈ inputChartOpen W b := by

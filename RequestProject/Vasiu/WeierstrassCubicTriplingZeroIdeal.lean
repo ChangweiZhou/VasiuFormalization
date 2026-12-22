@@ -69,7 +69,7 @@ theorem affineTriplingPsi_N_isCoprime
     (hΔ : IsUnit (a3 ^ 3 * (a1 ^ 3 - 27 * a3))) :
     IsCoprime (affineTriplingPsi a1 a3) (affineTriplingN a1 a3) := by
   apply tripling_psi3_npoly_isCoprime
-  simpa only [map_mul, map_pow, map_sub, map_ofNat] using
+  simpa only [map_mul, map_pow, map_sub, map_ofNat] using!
     hΔ.map (algebraMap A (AffineCoordinateRing (curve a1 a3)))
 
 /-- The two actual target-zero coordinates cut out psi, including its scheme structure. -/

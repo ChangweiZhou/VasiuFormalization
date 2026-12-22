@@ -135,7 +135,7 @@ theorem peval_of_pisZero (h : Sound o ev) (x : S) :
   | [], _ => rfl
   | a :: p, hp => by
     have hp' : o.isZero a = true ∧ pisZero o p = true := by
-      simpa [pisZero] using hp
+      simpa [pisZero] using! hp
     simp [h.isZero a hp'.1, peval_of_pisZero h x p hp'.2]
 
 /-- **Polynomials over a sound base are sound** for evaluation at any `x`. -/

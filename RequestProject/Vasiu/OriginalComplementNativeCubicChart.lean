@@ -45,7 +45,7 @@ theorem identityDivisor_offIdentity_native_coordinates
   let hη (n : ℕ) := A.identityDivisor_unit_section_frame_off_identity n W hW
   let s := A.identityDivisorOrderThreeSections x y
   have h0 : (A.identityDivisorModule 3).presheaf.map (homOfLE le_top).op (s 0) = η 3 := by
-    simpa only [s,identityDivisorOrderThreeSections,if_pos rfl] using
+    simpa only [s,identityDivisorOrderThreeSections,if_pos rfl] using!
       A.identityDivisor_unit_global_restrict 3 W
   have h1 : (A.identityDivisorModule 3).presheaf.map (homOfLE le_top).op (s 1) =
       Hom.app (A.identityDivisorOrderMap (show 2 ≤ 3 by decide)) W
@@ -121,11 +121,11 @@ theorem identityComplement_native_cubic_chart_closedImmersion
       (A.identityDivisorOffIdentityCoordinate 3 W (fun _ h => h) y) hgen T
     · intro r
       dsimp only [W] at hs
-      simpa only [hs,RingHom.comp_apply] using hscalar r
+      simpa only [hs,RingHom.comp_apply] using! hscalar r
     · dsimp only [W] at hc
-      simpa only [hc,Matrix.cons_val_one] using hxT
+      simpa only [hc,Matrix.cons_val_one] using! hxT
     · dsimp only [W] at hc
-      simpa only [hc,Matrix.cons_val_fin_one] using hyT
+      simpa only [hc,Matrix.cons_val_fin_one] using! hyT
 
 end AbelianSchemeCore
 end VasiuICM

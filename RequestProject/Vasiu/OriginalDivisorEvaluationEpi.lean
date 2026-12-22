@@ -20,7 +20,7 @@ theorem globalSectionHomEquiv_app_one_on_open {X : Scheme.{u}} {M : X.Modules}
       (X.presheaf.map (homOfLE le_top).op (1 : Γ(X,⊤))) =
     M.presheaf.map (homOfLE le_top).op
       (Hom.app (globalSectionHomEquiv y) ⊤ (1 : Γ(X,⊤))) at hh
-  simpa only [map_one,globalSectionHomEquiv_app_one] using hh
+  simpa only [map_one,globalSectionHomEquiv_app_one] using! hh
 
 end AlgebraicGeometry.Scheme.Modules
 namespace VasiuICM.AbelianSchemeCore

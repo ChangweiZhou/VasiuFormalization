@@ -29,7 +29,7 @@ theorem awayIntegralPositiveOuterWord_comparison
     ((b'*X.scale:ℕ):RationalAwayFromPAdeleRing p hp) •
       awayIntegralOuterInverseMatrix p hp Y.E Y.D Y.A Y.G Y.C := by
     rw [X.matrix_eq, Y.matrix_eq]
-    simpa only [smul_smul, Nat.cast_mul, mul_assoc, mul_comm, mul_left_comm] using
+    simpa only [smul_smul, Nat.cast_mul, mul_assoc, mul_comm, mul_left_comm] using!
       congrArg (fun M : Matrix (Fin 2) (Fin 2) (RationalAwayFromPAdeleRing p hp) =>
         ((X.scale:RationalAwayFromPAdeleRing p hp)*(Y.scale:RationalAwayFromPAdeleRing p hp)) • M) hW
   have hwords := awayIntegralOuterWeighted_limitWord_eq p hp hp5

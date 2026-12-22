@@ -37,7 +37,7 @@ include hql hcover hov in
 theorem twoOpenChartProjection_isPullback (b : Fin 2) :
     IsPullback (ql b) (U b).ι (twoOpenChartInclusion e b) q := by
   apply IsOpenImmersion.isPullback _ _ _ _ (hql b)
-  simpa only [Scheme.Opens.opensRange_ι] using
+  simpa only [Scheme.Opens.opensRange_ι] using!
     twoOpenChartProjection_preimage e U q ql hql hcover hov b
 
 #print axioms twoOpenChartProjection_preimage

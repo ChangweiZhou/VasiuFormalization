@@ -19,7 +19,7 @@ theorem wittPowerSeriesFrobenius_inverse_coeff (f : S) :
   congr 1
   apply MvPowerSeries.ext
   intro n
-  simpa only [coeff_map, RingEquiv.coe_toRingHom] using
+  simpa only [coeff_map, RingEquiv.coe_toRingHom] using!
     (WittVector.frobeniusEquiv p k).apply_symm_apply (coeff n f)
 
 def wittFrobeniusRecombine (v : (Fin d → Fin p) → S) : S :=
@@ -44,7 +44,7 @@ theorem wittFrobeniusRecombine_injective : Function.Injective (wittFrobeniusReco
   intro n
   apply (WittVector.frobenius_bijective p k).injective
   have hn := congrArg (fun z => coeff n (z r)) hc
-  simpa only [coeff_map] using hn
+  simpa only [coeff_map] using! hn
 
 theorem wittFrobenius_existsUnique (f : S) :
     ∃! v : (Fin d → Fin p) → S, wittFrobeniusRecombine d p k v = f := by

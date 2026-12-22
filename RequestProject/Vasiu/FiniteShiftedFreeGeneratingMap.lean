@@ -20,7 +20,7 @@ theorem shiftedFreeGeneratingMap_homogeneous (hg : ∀ j, g j ∈ ℳ (d j))
   rw [Fintype.linearCombination_apply]
   apply sum_mem
   intro j hj
-  simpa only [vadd_eq_add,sub_add_cancel] using
+  simpa only [vadd_eq_add,sub_add_cancel] using!
     (SetLike.GradedSMul.smul_mem (hx j) (hg j))
 
 /-- Component commutation for the actual finite homogeneous generating map. -/

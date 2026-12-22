@@ -42,7 +42,7 @@ theorem nativeCyclicQuotient_torsion_etale (N : ℕ) (hN : IsUnit (N : R)) :
     obtain ⟨y,hy⟩ := nativeCyclicQuotientOne_range_chartOne W n hu P Q hn hb hx
     refine ⟨Y.isoSpec.hom y,?_⟩
     have hy' : Y.isoSpec.inv (Y.isoSpec.hom y) = y := by
-      simpa only [Scheme.Hom.comp_apply] using
+      simpa only [Scheme.Hom.comp_apply] using!
         congrArg (fun k : Y ⟶ Y => k y) Y.isoSpec.hom_inv_id
     change i (Y.isoSpec.inv (Y.isoSpec.hom y)) = x
     rw [hy']

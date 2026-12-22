@@ -158,8 +158,8 @@ theorem trivial_endo_ext {S : Scheme.{u}}
     (f g : (CommGroupSchemeOver.trivial S).overObj ⟶ (CommGroupSchemeOver.trivial S).overObj) :
     f = g := by
   apply Over.OverMorphism.ext
-  have hf : f.left = 𝟙 S := by simpa using Over.w f
-  have hg : g.left = 𝟙 S := by simpa using Over.w g
+  have hf : f.left = 𝟙 S := by simpa using! Over.w f
+  have hg : g.left = 𝟙 S := by simpa using! Over.w g
   rw [hf, hg]
 
 /-- The `Λ`-module-scheme structure on the trivial group scheme: every scalar

@@ -182,7 +182,7 @@ noncomputable def corootWeightDecomposition
       intro i hi
       have h_repr_linear : b.repr (∑ m', (f m' : M)) = ∑ m', b.repr (f m') := by simp
       rw [h_repr_linear]
-      have h_filter : D.corootWeight i.1 i.2 = m.val := by simpa using hi
+      have h_filter : D.corootWeight i.1 i.2 = m.val := by simpa using! hi
       -- (∑ m', b.repr (f m')) i = ∑ m', (b.repr (f m') i)
       have h_sum_apply : (∑ m', b.repr (f m')) i = ∑ m', (b.repr (f m')) i := by simp
       rw [h_sum_apply]

@@ -72,7 +72,7 @@ theorem weierstrassP_torsion_modularForm_slash_tendsto_atImInfty
         else 0))) := by
   have h := PeriodPair.weierstrassP_torsion_modularForm_slash_tendsto_atImInfty
     (fun τ => PeriodPair.ofTau τ) (by intro τ; simp) N a
-  simpa only [ofTau_weierstrassP_eq_tauPair] using h
+  simpa only [ofTau_weierstrassP_eq_tauPair] using! h
 
 end
 

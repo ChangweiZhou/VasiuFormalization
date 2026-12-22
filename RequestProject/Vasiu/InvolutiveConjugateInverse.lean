@@ -13,7 +13,7 @@ variable {C : Type u} [Category.{v} C] {X B : C}
     (hS : S ≫ S = 𝟙 X) (hTS : T ≫ S ≫ T ≫ S = 𝟙 X) :
     S ≫ T ≫ S ≫ T = 𝟙 X := by
   have h := congrArg (fun f : X ⟶ X => S ≫ f ≫ S) hTS
-  simpa only [Category.assoc,hS,Category.comp_id,Category.id_comp] using h
+  simpa only [Category.assoc,hS,Category.comp_id,Category.id_comp] using! h
 
 def involutiveConjugateInverseIso (S T : X ⟶ X)
     (hS : S ≫ S = 𝟙 X) (hTS : T ≫ S ≫ T ≫ S = 𝟙 X) : X ≅ X where
@@ -21,7 +21,7 @@ def involutiveConjugateInverseIso (S T : X ⟶ X)
   inv := S ≫ T ≫ S
   hom_inv_id := hTS
   inv_hom_id := by
-    simpa only [Category.assoc] using involutive_conjugate_reverse_relation S T hS hTS
+    simpa only [Category.assoc] using! involutive_conjugate_reverse_relation S T hS hTS
 
  theorem involutiveConjugateInverse_over (p : X ⟶ B) (S T : X ⟶ X)
     (hSp : S ≫ p = p) (hTp : T ≫ p = p) :

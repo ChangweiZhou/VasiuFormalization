@@ -32,13 +32,13 @@ theorem shiftedFreeProjection_of_mem {m : ℤ} (x : J → A)
   ext j
   by_cases h : n = m
   · subst n
-    simpa using DirectSum.decompose_of_mem_same 𝒜 (hx j)
+    simpa using! DirectSum.decompose_of_mem_same 𝒜 (hx j)
   · have h' : m-d j ≠ n-d j := by
       intro he
       apply h
       have hh := congrArg (fun z : ℤ => z + d j) he
-      simpa using hh.symm
-    simpa [h] using DirectSum.decompose_of_mem_ne 𝒜 (hx j) h'
+      simpa using! hh.symm
+    simpa [h] using! DirectSum.decompose_of_mem_ne 𝒜 (hx j) h'
 
 /-- The degree-n projection of an actual direct sum is its n-th component. -/
 theorem shiftedFreeProjection_coe (n : ℤ)

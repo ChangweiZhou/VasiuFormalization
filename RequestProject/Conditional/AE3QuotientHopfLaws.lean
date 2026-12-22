@@ -243,7 +243,7 @@ noncomputable def descendedAntipode :
         algebraMap (Sᶜ Side.left) (Bᶜ Side.left) (qᶜ Side.left r) *
           Sᶜᵃ Side.left (evᶜ Side.left a)
       rw [hev]
-      simpa only [Algebra.smul_def] using
+      simpa only [Algebra.smul_def] using!
         (Sᶜᵃ Side.left).map_smul (qᶜ Side.left r) (evᶜ Side.left a)
     · have hev : evᶜ Side.right (r • a) =
           algebraMap (Sᶜ Side.right) (Bᶜ Side.right) (qᶜ Side.right r) *
@@ -254,7 +254,7 @@ noncomputable def descendedAntipode :
         algebraMap (Sᶜ Side.right) (Bᶜ Side.right) (qᶜ Side.right r) *
           Sᶜᵃ Side.right (evᶜ Side.right a)
       rw [hev]
-      simpa only [Algebra.smul_def] using
+      simpa only [Algebra.smul_def] using!
         (Sᶜᵃ Side.right).map_smul (qᶜ Side.right r) (evᶜ Side.right a)
 
 @[simp]

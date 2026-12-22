@@ -67,13 +67,13 @@ theorem fieldMorphism_factors_inputChart
   · have hrange : Set.range s ⊆ Set.range (inputYChartInclusion W) := by
       rintro _ ⟨q, rfl⟩
       apply Scheme.Hom.mem_opensRange.mp
-      simpa only [Subsingleton.elim q p] using hy
+      simpa only [Subsingleton.elim q p] using! hy
     exact Or.inl ⟨IsOpenImmersion.lift (inputYChartInclusion W) s hrange,
       IsOpenImmersion.lift_fac _ _ _⟩
   · have hrange : Set.range s ⊆ Set.range (affineChartInclusion W) := by
       rintro _ ⟨q, rfl⟩
       apply Scheme.Hom.mem_opensRange.mp
-      simpa only [Subsingleton.elim q p] using hz
+      simpa only [Subsingleton.elim q p] using! hz
     exact Or.inr ⟨IsOpenImmersion.lift (affineChartInclusion W) s hrange,
       IsOpenImmersion.lift_fac _ _ _⟩
 
@@ -84,11 +84,11 @@ theorem yFieldAlgHom_eq_origin (f : YAffineRing W →ₐ[K] K)
     ext a
     exact f.commutes a
   have he : W.toProjective.Equation ![f (affineU W), 1, f (affineV W)] := by
-    simpa only [hb, WeierstrassCurve.map_id] using
+    simpa only [hb, WeierstrassCurve.map_id] using!
       yCoordinateRing_equation_map W f.toRingHom
   rw [WeierstrassCurve.Projective.equation_iff] at he
   have hu3 : f (affineU W) ^ 3 = 0 := by
-    simpa [WeierstrassCurve.Projective.fin3_def_ext, hv] using he
+    simpa [WeierstrassCurve.Projective.fin3_def_ext, hv] using! he
   have hu : f (affineU W) = 0 := eq_zero_of_pow_eq_zero hu3
   apply AdjoinRoot.ringHom_ext
   · apply Polynomial.ringHom_ext

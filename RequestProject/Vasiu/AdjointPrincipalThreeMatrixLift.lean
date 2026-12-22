@@ -55,7 +55,7 @@ theorem integralProductMatrix_principalThree
     change finiteAdeleIntegralMultiple 3 (integralRingHom x) at hm
     dsimp only [x] at hm
     change finiteAdeleIntegralMultiple 3 (integralRingHom (z i j) - if i = j then 1 else 0)
-    split_ifs at hm ⊢ <;> simpa only [map_sub, map_one, map_zero] using hm
+    split_ifs at hm ⊢ <;> simpa only [map_sub, map_one, map_zero] using! hm
 
 /-- An actual integral GL₂ lift with actual adjoint congruence away from p
 admits a principal-three lift of the very same adjoint matrix. -/

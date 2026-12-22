@@ -17,7 +17,7 @@ theorem native_one_mulRight (a : 𝟙_ C ⟶ X) :
     rw [CategoryTheory.Hom.one_def,hu,Category.id_comp]
   have h := native_comp_mulRight (1 : 𝟙_ C ⟶ X) a
   rw [← ho]
-  simpa only [hu,Category.id_comp,one_mul] using h
+  simpa only [hu,Category.id_comp,one_mul] using! h
 
 namespace CommGroupSchemeOver
 variable {S : Scheme} (G : CommGroupSchemeOver S)

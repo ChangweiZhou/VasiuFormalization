@@ -42,7 +42,7 @@ variable {K : Type u} [Field K] {ι : Type v} [Fintype ι] [DecidableEq ι]
     (hf : ∀ n : ℤ, 0 < n → f n = 0) :
     ∃ p : Polynomial K, LaurentPolynomial.invert (Polynomial.toLaurent p) = f := by
   obtain ⟨p,hp⟩ := exists_polynomial_of_nonnegative (LaurentPolynomial.invert f)
-    (fun n hn => by simpa only [LaurentPolynomial.invert_apply] using hf (-n) (by omega))
+    (fun n hn => by simpa only [LaurentPolynomial.invert_apply] using! hf (-n) (by omega))
   refine ⟨p,?_⟩
   rw [hp, LaurentPolynomial.involutive_invert]
 

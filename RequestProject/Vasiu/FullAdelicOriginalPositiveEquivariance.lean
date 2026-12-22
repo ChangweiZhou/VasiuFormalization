@@ -67,7 +67,7 @@ theorem fullAdelicOriginalLimitPoint_cyclic
     (awayIntegralIntegerMatrix p hp z).val *
       Matrix.GeneralLinearGroup.map (algebraMap ℚ (RationalAwayFromPAdeleRing p hp))
         (positiveRationalDiagonalUnit d hd) * k'.val := by
-    simpa only [awayIntegralIntegerMatrix_val,z] using hfac
+    simpa only [awayIntegralIntegerMatrix_val,z] using! hfac
   obtain ⟨l,hl,hlfac⟩ := exists_fullPositiveNormalizationLift p hp d hd hdp z k k' hlift
   let r := q*(integralMatrixToRationals z*positiveRationalDiagonalUnit d hd)
   have hr : rationalMatrixToFiniteAdeles r*l.val =

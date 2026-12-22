@@ -51,7 +51,7 @@ comparison with an independently defined residue or matrix trace. -/
 theorem traceDifferential_smul_D_algebraMap (a : F) (b : E) :
     traceDifferential K E F (a • KaehlerDifferential.D K F (algebraMap E F b)) =
       Algebra.trace E F a • KaehlerDifferential.D K E b := by
-  simpa only [KaehlerDifferential.map_D] using
+  simpa only [KaehlerDifferential.map_D] using!
     traceDifferential_smul_map K E F a (KaehlerDifferential.D K E b)
 
 /-- Original E-linearity, equivalently the scalar projection formula. -/

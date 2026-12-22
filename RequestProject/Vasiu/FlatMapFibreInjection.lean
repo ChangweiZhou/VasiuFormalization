@@ -45,7 +45,7 @@ theorem rTensor_injective_of_shortExact [Module.Flat R P] [Module.Flat R Q]
       Function.Injective (f.lTensor Q))
     rw [← coefficientDifferential_naturality,hy,hx,map_zero]
   have hy0 : y = 0 := h1 (hay.trans (map_zero _).symm)
-  simpa only [hy0,map_zero] using hy.symm
+  simpa only [hy0,map_zero] using! hy.symm
 
 /-- No finite-generation assumptions on P or Q. -/
 theorem rTensor_injective_finite_of_prime_quotients
@@ -152,7 +152,7 @@ theorem rTensor_injective_universal_of_field_injective
     have h : α.rTensor R (x ⊗ₜ[R] (1:R)) = α.rTensor R (y ⊗ₜ[R] (1:R)) := by
       simp only [LinearMap.rTensor_tmul,hxy]
     have hh := congrArg (TensorProduct.rid R P) (hR h)
-    simpa using hh
+    simpa using! hh
   have hinj : Function.Injective (α.lTensor N) :=
     LinearMap.lTensor_injective_of_exact_of_flat
       (LinearMap.range α).mkQ (Submodule.mkQ_surjective _) α hα

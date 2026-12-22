@@ -15,7 +15,7 @@ theorem dimensionLEOne_of_quasiFinite
   letI : P.IsPrime := hp
   obtain ⟨Q, hQ, hPQ⟩ := P.exists_le_maximal hp.ne_top
   letI : Q.IsMaximal := hQ
-  suffices P = Q by simpa [this] using hQ
+  suffices P = Q by simpa [this] using! hQ
   by_contra hne
   have h01 : (⊥ : Ideal S).under R < P.under R := by
     refine lt_of_le_of_ne (Ideal.comap_mono bot_le) ?_

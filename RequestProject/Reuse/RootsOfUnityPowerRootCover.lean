@@ -14,7 +14,7 @@ def rootsUnityPowerAlgHom : rootsUnityAlgebra R n →ₐ[R] rootsUnityAlgebra R 
     (AdjoinRoot.root ((X : R[X]) ^ (m * n) - 1) ^ m) (by
       have h : (AdjoinRoot.root ((X : R[X]) ^ (m * n) - 1) ^ m) ^ n = 1 := by
         rw [← pow_mul, rootsUnityAlgebra_root_pow]
-      simpa using sub_eq_zero.mpr h)
+      simpa using! sub_eq_zero.mpr h)
 
 @[simp] theorem rootsUnityPowerAlgHom_root :
     rootsUnityPowerAlgHom R m n (AdjoinRoot.root ((X : R[X]) ^ n - 1)) =
@@ -38,7 +38,7 @@ theorem rootsUnityPowerRootCoverRoot_pow :
   have h := AdjoinRoot.aeval_algHom_eq_zero
     ((X : (rootsUnityAlgebra R n)[X]) ^ m - C (AdjoinRoot.root ((X : R[X]) ^ n - 1)))
     (AlgHom.id (rootsUnityAlgebra R n) (rootsUnityPowerRootCover R m n))
-  simpa [rootsUnityPowerRootCoverRoot, sub_eq_zero] using h
+  simpa [rootsUnityPowerRootCoverRoot, sub_eq_zero] using! h
 
 /-- The lifted point is an actual (mn)th root of unity. -/
 theorem rootsUnityPowerRootCoverRoot_order :
@@ -51,7 +51,7 @@ def rootsUnityPowerRootCoverLift :
   AdjoinRoot.liftAlgHom ((X : R[X]) ^ (m * n) - 1)
     (Algebra.ofId R (rootsUnityPowerRootCover R m n))
     (rootsUnityPowerRootCoverRoot R m n) (by
-      simpa using sub_eq_zero.mpr (rootsUnityPowerRootCoverRoot_order R m n))
+      simpa using! sub_eq_zero.mpr (rootsUnityPowerRootCoverRoot_order R m n))
 
 @[simp] theorem rootsUnityPowerRootCoverLift_root :
     rootsUnityPowerRootCoverLift R m n (AdjoinRoot.root ((X : R[X]) ^ (m * n) - 1)) =

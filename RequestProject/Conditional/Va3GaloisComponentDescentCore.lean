@@ -305,7 +305,7 @@ theorem toTargetAmbientOverExtension_invariant
       (fun q : I.sourceComponent.carrier ⟶
           ICMGeometry.baseScheme E.extensionRing => q ≫ E.base.baseMap)
       (I.componentAction_semilinear A sigma)
-    simpa only [Category.assoc, FiniteLevel.AutOver.toHom_over] using h
+    simpa only [Category.assoc, FiniteLevel.AutOver.toHom_over] using! h
 
 end Va3SourceIntegralComponent
 
@@ -388,10 +388,10 @@ theorem projection_isPullback
       (Iso.refl _)
   · have h := congrArg (fun z => Q.baseChangeIso.inv ≫ z)
       Q.baseChangeIso_projection
-    simpa [Category.assoc, ICMBaseChange.baseChangeProj] using h.symm
+    simpa [Category.assoc, ICMBaseChange.baseChangeProj] using! h.symm
   · have h := congrArg (fun z => Q.baseChangeIso.inv ≫ z)
       Q.baseChangeIso_commutes
-    simpa [Category.assoc, ICMBaseChange.baseChangeStruct] using h.symm
+    simpa [Category.assoc, ICMBaseChange.baseChangeStruct] using! h.symm
   · simp
   · simp
 
@@ -451,7 +451,7 @@ theorem descendedComponent_genericFibre_dense
     hp.denseRange.comp hdense Q.projection.continuous
   have hprojection : Q.projection ≫ Q.descendedComponent.structureMorphism =
       s ≫ E.base.baseMap := by
-    simpa only [s, Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc] using
+    simpa only [s, Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc] using!
       Q.projection_over
   let k := (ICMBaseChange.genericFibreOverBase E.base A.targetCartesian s).hom ≫
     ICMGeometry.genericFibreMap Q.projection hprojection
@@ -461,10 +461,10 @@ theorem descendedComponent_genericFibre_dense
     simp [k, s]
   have hdenseComp' : DenseRange
       (ICMGeometry.genericFibreProj s ≫ Q.projection).base := by
-    simpa only [Scheme.Hom.comp_base] using hdenseComp
+    simpa only [Scheme.Hom.comp_base] using! hdenseComp
   rw [← hk] at hdenseComp'
   exact DenseRange.of_comp (by
-    simpa only [Scheme.Hom.comp_base] using hdenseComp')
+    simpa only [Scheme.Hom.comp_base] using! hdenseComp')
 
 /-- The actual base change of the descended ambient map is the integral map
 constructed upstairs on the selected Galois component, transported across the
@@ -915,7 +915,7 @@ theorem descendedGenericOverExtensionIso_equivariant
           Q.descendedComponent.structureMorphism) sigma
       have hsndI := congrArg (fun z =>
         z ≫ ICMGeometry.genericInclusion E.extensionRing) hsnd
-      simpa only [Category.assoc] using hsndI
+      simpa only [Category.assoc] using! hsndI
   · have hover := Q.descendedGenericOverExtensionIso_over I A K
     have hoverAll := congrArg (fun z =>
       (E.genericBaseChangeAction
@@ -1042,7 +1042,7 @@ theorem descendedTargetGenericComparisonHom_projection
     rw [← Category.assoc,
       Q.descendedTargetGenericComparisonOverExtension_equivariant I A K]
     simp
-  simpa [descendedTargetGenericComparisonHom, hq, g] using hq.proj_desc g hg
+  simpa [descendedTargetGenericComparisonHom, hq, g] using! hq.proj_desc g hg
 
 theorem descendedTargetGenericComparisonOverExtension_inv_equivariant
     (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
@@ -1120,7 +1120,7 @@ theorem descendedTargetGenericComparisonInv_projection
     rw [← Category.assoc,
       Q.descendedTargetGenericComparisonOverExtension_inv_equivariant I A K]
     simp
-  simpa [descendedTargetGenericComparisonInv, hq, g] using hq.proj_desc g hg
+  simpa [descendedTargetGenericComparisonInv, hq, g] using! hq.proj_desc g hg
 
 theorem descendedTargetGenericComparisonHom_inv
     (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
@@ -1260,7 +1260,7 @@ noncomputable def descendedStabilizerAction
       (E.sourceComponent_healthy A I.sourceComponent))
     (I.descendedComponent_extensionProperty A K Q)
     Q.projection (by
-      simpa only [Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc] using
+      simpa only [Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc] using!
         Q.projection_over)
     (I.componentAction A) Q.projection_isQuotient
     (Q.descendedGenericStabilizerAction I A K H)
@@ -1288,7 +1288,7 @@ theorem descendedStabilizerAction_generic
       (E.sourceComponent_healthy A I.sourceComponent))
     (I.descendedComponent_extensionProperty A K Q)
     Q.projection (by
-      simpa only [Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc] using
+      simpa only [Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc] using!
         Q.projection_over)
     (I.componentAction A) Q.projection_isQuotient
     (Q.descendedGenericStabilizerAction I A K H) gamma
@@ -1421,7 +1421,7 @@ theorem componentInducedTargetGenericIso_over
   apply Limits.Sigma.hom_ext _ _ fun U => ?_
   simp [componentInducedTargetGenericIso, componentInducedTargetModel,
     ICMGeometry.genericFibreStruct]
-  simpa only [Category.assoc] using
+  simpa only [Category.assoc] using!
     Q.descendedTargetGenericComparison_over I A K
 
 /-- **The descended generic-component isomorphism is the generic restriction
@@ -1479,7 +1479,7 @@ theorem descendedTargetGenericComparison_toAmbient
   have hprojection := congrArg (fun z => z ≫
       Q.descendedToAmbient I A K)
     (Q.descendedGenericOverExtensionIso_proj_projection I A K)
-  simpa only [Category.assoc] using hprojection
+  simpa only [Category.assoc] using! hprojection
 
 /-- **The generic fibre of the Mumford-descended component is a connected
 component of the target generic Shimura variety.**
@@ -1550,7 +1550,7 @@ theorem descendedGenericComponent_over
         D.targetGenericShimuraVariety.structureMorphism =
       ICMGeometry.genericFibreStruct
         Q.descendedComponent.structureMorphism := by
-  simpa only [descendedGenericComponent, Category.assoc] using
+  simpa only [descendedGenericComponent, Category.assoc] using!
     Q.descendedTargetGenericComparison_over I A K
 
 /-- **The descended component maps to `M_{O_(v₂)}` compatibly with its
@@ -1569,7 +1569,7 @@ theorem descendedGenericComponent_inclusion_toAmbient
       ICMGeometry.genericFibreProj
           Q.descendedComponent.structureMorphism ≫
         Q.descendedToAmbient I A K := by
-  simpa only [descendedGenericComponent, Category.assoc] using
+  simpa only [descendedGenericComponent, Category.assoc] using!
     Q.descendedTargetGenericComparison_toAmbient I A K
 
 /-! ### The relative normalization comparison for the descended component

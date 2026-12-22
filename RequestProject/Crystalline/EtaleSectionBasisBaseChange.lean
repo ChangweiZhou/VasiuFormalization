@@ -64,14 +64,14 @@ lemma mem_sectionBasisLocus_baseChange_iff (y : T) :
   · intro h x hx
     obtain ⟨z, hzx, hzy⟩ := Scheme.Pullback.exists_preimage_pullback x y hx
     have hz := h z hzy
-    simpa only [mem_range_sectionBaseChange_iff f a ha t, hzx] using hz
+    simpa only [mem_range_sectionBaseChange_iff f a ha t, hzx] using! hz
   · intro h z hz
     have hcond : f ((pullback.fst f t) z) = t y := by
       have hc := congrArg (fun g : pullback f t ⟶ S => g z)
         (pullback.condition (f := f) (g := t))
-      simpa only [Scheme.Hom.comp_apply, hz] using hc
+      simpa only [Scheme.Hom.comp_apply, hz] using! hc
     have hx := h _ hcond
-    simpa only [mem_range_sectionBaseChange_iff f a ha t] using hx
+    simpa only [mem_range_sectionBaseChange_iff f a ha t] using! hx
 
 /-- Equality of the actual opens, not just an informal fibrewise identification. -/
 lemma sectionBasisLocus_baseChange :

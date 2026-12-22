@@ -18,7 +18,7 @@ theorem weightedDiagonalTwo_relation_map
   have hij := congrArg (fun M : Matrix (Fin 2) (Fin 2) R => M i j) h
   have hh := congrArg f hij
   fin_cases i <;> fin_cases j <;>
-    simpa [weightedDiagonalTwo, Matrix.diagonal_mul, Matrix.mul_diagonal] using hh
+    simpa [weightedDiagonalTwo, Matrix.diagonal_mul, Matrix.mul_diagonal] using! hh
 
 theorem weightedDiagonalTwo_relation_of_map
     {R S : Type*} [CommRing R] [CommRing S] (f : R →+* S)
@@ -29,14 +29,14 @@ theorem weightedDiagonalTwo_relation_of_map
   apply hf
   have hij := congrArg (fun M : Matrix (Fin 2) (Fin 2) S => M i j) h
   fin_cases i <;> fin_cases j <;>
-    simpa [weightedDiagonalTwo, Matrix.diagonal_mul, Matrix.mul_diagonal] using hij
+    simpa [weightedDiagonalTwo, Matrix.diagonal_mul, Matrix.mul_diagonal] using! hij
 
 theorem weightedDiagonalTwo_relation_lowerLeft
     {R : Type*} [CommRing R] (d : ℕ) (H H' : Matrix (Fin 2) (Fin 2) R)
     (h : weightedDiagonalTwo d * H' = H * weightedDiagonalTwo d) :
     H 1 0 = (d : R) * H' 1 0 := by
   have hh := congrArg (fun M : Matrix (Fin 2) (Fin 2) R => M 1 0) h
-  simpa [weightedDiagonalTwo, Matrix.diagonal_mul, Matrix.mul_diagonal] using hh.symm
+  simpa [weightedDiagonalTwo, Matrix.diagonal_mul, Matrix.mul_diagonal] using! hh.symm
 
 theorem weightedDiagonalTwo_relation_residue_lowerLeft
     {R : Type*} [CommRing R] (d : ℕ) (f : R →+* ZMod d)

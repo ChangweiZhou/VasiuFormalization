@@ -30,9 +30,9 @@ theorem framedThreeSectionCoordinates_polynomial_restrict
           ((hη.map (homOfLE h)).mono h)) := by
     apply MvPolynomial.ringHom_ext
     · intro r
-      simpa only [RingHom.comp_apply,MvPolynomial.eval₂Hom_C] using RingHom.congr_fun hρ r
+      simpa only [RingHom.comp_apply,MvPolynomial.eval₂Hom_C] using! RingHom.congr_fun hρ r
     · intro i
-      simpa only [RingHom.comp_apply,MvPolynomial.eval₂Hom_X'] using
+      simpa only [RingHom.comp_apply,MvPolynomial.eval₂Hom_X'] using!
         framedThreeSectionCoordinates_restrict M s h η hη i
   exact RingHom.congr_fun he F
 

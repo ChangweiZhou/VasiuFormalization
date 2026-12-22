@@ -52,7 +52,7 @@ theorem alternating_weight_cocycle_is_boundary {m : ℕ} {e : Fin N → ℤ}
   refine ⟨alternatingCechInsert k c,alternatingCechInsert_supported hc k hk,?_⟩
   have h := alternatingCech_insert_differential k c
   rw [hz] at h
-  simpa [alternatingCechInsert] using h
+  simpa [alternatingCechInsert] using! h
 
 theorem alternating_negative_weight_augmentation_zero {e : Fin N → ℤ}
     (hne : ∃ i, e i < 0) (c : LaurentAlternatingCochain R N 0)

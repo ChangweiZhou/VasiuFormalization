@@ -24,7 +24,7 @@ theorem weightedDiagonalTwo_double_relation_map
   ext i j
   have hh := congrArg f (congrArg (fun M : Matrix (Fin 2) (Fin 2) R => M i j) h)
   fin_cases i <;> fin_cases j <;>
-    simpa [weightedDiagonalTwo, Matrix.diagonal_mul, Matrix.mul_diagonal] using hh
+    simpa [weightedDiagonalTwo, Matrix.diagonal_mul, Matrix.mul_diagonal] using! hh
 
 theorem weightedDiagonalTwo_double_relation_of_map
     {R S : Type*} [CommRing R] [CommRing S] (f : R →+* S)
@@ -38,7 +38,7 @@ theorem weightedDiagonalTwo_double_relation_of_map
   apply hf
   have hh := congrArg (fun M : Matrix (Fin 2) (Fin 2) S => M i j) h
   fin_cases i <;> fin_cases j <;>
-    simpa [weightedDiagonalTwo, Matrix.diagonal_mul, Matrix.mul_diagonal] using hh
+    simpa [weightedDiagonalTwo, Matrix.diagonal_mul, Matrix.mul_diagonal] using! hh
 
 end VasiuICM
 #print axioms VasiuICM.weightedDiagonalTwo_double_relation_map

@@ -64,7 +64,7 @@ theorem identityDivisor_offIdentity_native_cubic_vanishing
     a1 a2 a3 a4 a6 hrel
   have hr : Y*Y - X*(X*X) = ρ a6*1^6 + ρ a4*1^4*X + ρ a3*1^3*Y +
       ρ a2*1^2*(X*X) + ρ a1*1*(X*Y) := by
-    simpa only [pow_succ,pow_zero,mul_one,one_mul,mul_assoc] using hscalar
+    simpa only [pow_succ,pow_zero,mul_one,one_mul,mul_assoc] using! hscalar
   have hz := filteredWeierstrassCubic_eval_from_filtered_relation ρ a1 a2 a3 a4 a6
     (1 : Γ(A.carrier,W)) X Y hr
   have hz' := congrArg σ hz
@@ -72,7 +72,7 @@ theorem identityDivisor_offIdentity_native_cubic_vanishing
   have hs : (W.ι ≫ A.hom).appTop.hom = σ.comp ρ :=
     congrArg (fun k => k.hom) (open_chart_structural_appTop A.hom W)
   have h0 : (A.identityDivisorModule 3).presheaf.map (homOfLE le_top).op (s 0) = η 3 := by
-    simpa only [s,identityDivisorOrderThreeSections,if_pos rfl] using
+    simpa only [s,identityDivisorOrderThreeSections,if_pos rfl] using!
       A.identityDivisor_unit_global_restrict 3 W
   have h1 : (A.identityDivisorModule 3).presheaf.map (homOfLE le_top).op (s 1) =
       Hom.app (A.identityDivisorOrderMap (show 2 ≤ 3 by decide)) W

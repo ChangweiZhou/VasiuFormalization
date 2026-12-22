@@ -44,7 +44,7 @@ theorem classifierPointHigherCoefficient_higherFirst :
     (classifierPointNativeCoefficientSection_eq R E M f hc P U hP)
     (classifierPointNativeCoefficientSection_eq R E M f hc Q V hQ) hb
     (classifierNativeHigher_basis R M d N U V hbM))
-  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using h
+  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using! h
 
 theorem classifierPointHigherCoefficient_higherSecond :
     (nativeCyclicHigherMarkedSecond (classifierNativeCurve R M) d N hd huT
@@ -61,7 +61,7 @@ theorem classifierPointHigherCoefficient_higherSecond :
     (classifierPointNativeCoefficientSection_eq R E M f hc P U hP)
     (classifierPointNativeCoefficientSection_eq R E M f hc Q V hQ) hb
     (classifierNativeHigher_basis R M d N U V hbM))
-  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using h
+  simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using! h
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.classifierPointHigherCoefficient_higherFirst

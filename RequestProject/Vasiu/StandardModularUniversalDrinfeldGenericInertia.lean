@@ -51,7 +51,7 @@ theorem universalDrinfeldGenericGroup_power_torsion_fixed
   | zero =>
       let G := universalDrinfeldGenericGroup R K
       have hxone : x = G.toAnthropicRelativeGroupLaw.one _ :=
-        (G.toAnthropicRelativeGroupLaw.isTorsionPoint_one_iff _ x).mp (by simpa using hx)
+        (G.toAnthropicRelativeGroupLaw.isTorsionPoint_one_iff _ x).mp (by simpa using! hx)
       rw [hxone]
       exact congrArg Subtype.val (G.toAnthropicRelativeGroupLaw.one_natural _ _
         (Spec.map (CommRingCat.ofHom (σ : Ω →+* Ω)))

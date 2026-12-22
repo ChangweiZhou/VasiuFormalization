@@ -19,7 +19,7 @@ theorem wittFinTwoRelation_ne_zero : E ≠ 0 := by
   intro h
   have hc := congrArg (MvPowerSeries.constantCoeff : S →+* WittVector p k) h
   have hp : (p : WittVector p k) = 0 := by
-    simpa only [map_sub, map_natCast, MvPowerSeries.constantCoeff_X, sub_zero, map_zero] using hc
+    simpa only [map_sub, map_natCast, MvPowerSeries.constantCoeff_X, sub_zero, map_zero] using! hc
   exact (WittVector.irreducible (k := k) p).ne_zero hp
 
 def wittFinTwoDividedFrobenius : (Ideal.span {E}) →ₛₗ[σ] S :=
@@ -55,11 +55,11 @@ theorem wittFinTwoRelation_prime_le_maximal :
   · apply (maximalIdeal S).span_singleton_le_iff_mem.mpr
     rw [hm]
     change MvPowerSeries.constantCoeff E ∈ maximalIdeal (WittVector p k)
-    simpa only [map_sub, map_natCast, MvPowerSeries.constantCoeff_X, sub_zero] using hp
+    simpa only [map_sub, map_natCast, MvPowerSeries.constantCoeff_X, sub_zero] using! hp
   · apply (maximalIdeal S).span_singleton_le_iff_mem.mpr
     rw [hm]
     change MvPowerSeries.constantCoeff (p : S) ∈ maximalIdeal (WittVector p k)
-    simpa only [map_natCast] using hp
+    simpa only [map_natCast] using! hp
 
 theorem wittFinTwoRelation_prime_le_jacobson :
     Ideal.span {E} ⊔ Ideal.span {(p : S)} ≤ Ring.jacobson S := by

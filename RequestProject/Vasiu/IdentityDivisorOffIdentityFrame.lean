@@ -39,7 +39,7 @@ theorem identityDivisor_unit_section_frame_off_identity
       Scheme.Modules.Hom.app (A.unitToIdentityDivisor n) V (1 : Γ(A.carrier, V))) =
         Scheme.Modules.Hom.app (A.unitToIdentityDivisor n) V := by
     funext a
-    simpa only [smul_eq_mul, mul_one] using
+    simpa only [smul_eq_mul, mul_one] using!
       (Scheme.Modules.Hom.app_smul (A.unitToIdentityDivisor n) a (1 : Γ(A.carrier, V))).symm
   rw [heq]
   refine ⟨A.unitToIdentityDivisor_app_injective n V, ?_⟩

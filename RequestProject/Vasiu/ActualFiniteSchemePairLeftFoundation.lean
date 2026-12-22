@@ -35,7 +35,7 @@ theorem schemePatchPairLeft_square (a b : P) :
       rw [Category.assoc, (M a).originalMap_over, ← Category.assoc,
         hres, Category.assoc]
     _ = _ := congrArg (fun f => (A.baseChange (uPair a b)).hom ≫ f)
-      (by simpa only [Category.assoc] using (W.schemePairLeft_full_patch_square D a b).symm)
+      (by simpa only [Category.assoc] using! (W.schemePairLeft_full_patch_square D a b).symm)
 
 def schemePatchPairLeftOriginalMap (a b : P) :=
   LiteralSchemeLift.doubleLift (SameOriginalPatch.restrictionMap A.toCommGroupSchemeOver (uPair a b) (uP a) (Spec.map (CommRingCat.ofHom (actualLocalizedFullProductLeft R i (s a) (s b)))) (hleft a b) ≫ (M a).originalMap)

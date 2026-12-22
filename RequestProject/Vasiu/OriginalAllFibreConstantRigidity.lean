@@ -34,7 +34,7 @@ theorem factor_through_identity_of_all_fibres_constant
   change pullback.fst A.hom (U y).1.ι ≫ f =
     pullback.fst A.hom (U y).1.ι ≫ (A.hom ≫ A.one ≫ f)
   refine (heq y).trans ?_
-  simpa only [Category.assoc] using
+  simpa only [Category.assoc] using!
     congrArg (fun k : pullback A.hom (U y).1.ι ⟶ Y => k ≫ A.one ≫ f)
       (pullback.condition (f := A.hom) (g := (U y).1.ι)).symm
 

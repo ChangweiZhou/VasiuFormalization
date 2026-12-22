@@ -76,7 +76,7 @@ def wittCharPOriginalCanonicalCompositeAdditiveMap :
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p E n ρE hE O hO) (wittCharPRestrictedMap p A k E n ρA hA ρE hE N O hN hO ((r.comp g).comp f) ((v.comp s).comp t) (wittTestResidueSquare_comp A k B l E n ρA ρB ρE f t hft (r.comp g) (v.comp s) (wittTestResidueSquare_comp B l C m E n ρB ρC ρE g s hgs r v hrv))) P
   let opB := wittCharPOriginalCanonicalTestOperators p A k B l ρA hA ρB hB N M hN hM f t hft P Q hIP D F hact hD hproj
   let opE := wittCharPOriginalCanonicalTestOperators p A k E n ρA hA ρE hE N O hN hO (r.comp (g.comp f)) (v.comp (s.comp t)) (wittTestResidueSquare_comp A k C m E n ρA ρC ρE (g.comp f) (s.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft g s hgs) r v hrv) P Q hIP D F hact hD hproj
-  simpa only [RingHom.comp_assoc] using (wittCharPOriginalCanonicalTestAdditiveMap p A k B l E n ρA hA ρB hB ρE hE N M O hN hM hO f t hft (r.comp g) (v.comp s) (wittTestResidueSquare_comp B l C m E n ρB ρC ρE g s hgs r v hrv) P Q hIP D F hact hD hproj)
+  simpa only [RingHom.comp_assoc] using! (wittCharPOriginalCanonicalTestAdditiveMap p A k B l E n ρA hA ρB hB ρE hE N M O hN hM hO f t hft (r.comp g) (v.comp s) (wittTestResidueSquare_comp B l C m E n ρB ρC ρE g s hgs r v hrv) P Q hIP D F hact hD hproj)
 include hact hD in
 theorem wittCharPOriginalCanonicalCompositeAdditiveMap_mk :
   letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρA hA N hN) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρA hA N hN)) Q hIP
@@ -119,7 +119,7 @@ theorem wittCharPOriginalCanonicalCompositeAdditiveMap_mk :
   let opE := wittCharPOriginalCanonicalTestOperators p A k E n ρA hA ρE hE N O hN hO (r.comp (g.comp f)) (v.comp (s.comp t)) (wittTestResidueSquare_comp A k C m E n ρA ρC ρE (g.comp f) (s.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft g s hgs) r v hrv) P Q hIP D F hact hD hproj
   dsimp only
   intro x
-  simpa only [wittCharPOriginalCanonicalCompositeAdditiveMap, RingHom.comp_assoc] using (wittCharPOriginalCanonicalTestAdditiveMap_mk p A k B l E n ρA hA ρB hB ρE hE N M O hN hM hO f t hft (r.comp g) (v.comp s) (wittTestResidueSquare_comp B l C m E n ρB ρC ρE g s hgs r v hrv) P Q hIP D F hact hD hproj x)
+  simpa only [wittCharPOriginalCanonicalCompositeAdditiveMap, RingHom.comp_assoc] using! (wittCharPOriginalCanonicalTestAdditiveMap_mk p A k B l E n ρA hA ρB hB ρE hE N M O hN hM hO f t hft (r.comp g) (v.comp s) (wittTestResidueSquare_comp B l C m E n ρB ρC ρE g s hgs r v hrv) P Q hIP D F hact hD hproj x)
 
 
 include hact hD in
@@ -165,7 +165,7 @@ def wittCharPOriginalCanonicalSequentialAdditiveMap :
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p E n ρE hE O hO) (wittCharPRestrictedMap p A k E n ρA hA ρE hE N O hN hO ((r.comp g).comp f) ((v.comp s).comp t) (wittTestResidueSquare_comp A k B l E n ρA ρB ρE f t hft (r.comp g) (v.comp s) (wittTestResidueSquare_comp B l C m E n ρB ρC ρE g s hgs r v hrv))) P
   let opB := wittCharPOriginalCanonicalTestOperators p A k B l ρA hA ρB hB N M hN hM f t hft P Q hIP D F hact hD hproj
   let opE := wittCharPOriginalCanonicalTestOperators p A k E n ρA hA ρE hE N O hN hO (r.comp (g.comp f)) (v.comp (s.comp t)) (wittTestResidueSquare_comp A k C m E n ρA ρC ρE (g.comp f) (s.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft g s hgs) r v hrv) P Q hIP D F hact hD hproj
-  simpa only [RingHom.comp_assoc] using
+  simpa only [RingHom.comp_assoc] using!
     ((wittCharPOriginalCanonicalTestAdditiveMap p A k C m E n ρA hA ρC hC ρE hE N L O hN hL hO (g.comp f) (s.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft g s hgs) r v hrv P Q hIP D F hact hD hproj).comp
       (wittCharPOriginalCanonicalTestAdditiveMap p A k B l C m ρA hA ρB hB ρC hC N M L hN hM hL f t hft g s hgs P Q hIP D F hact hD hproj))
 
@@ -218,7 +218,7 @@ theorem wittCharPOriginalCanonicalSequentialAdditiveMap_mk :
   have h1 := wittCharPOriginalCanonicalTestAdditiveMap_mk p A k B l C m ρA hA ρB hB ρC hC N M L hN hM hL f t hft g s hgs P Q hIP D F hact hD hproj x
   have h2 := wittCharPOriginalCanonicalTestAdditiveMap_mk p A k C m E n ρA hA ρC hC ρE hE N L O hN hL hO (g.comp f) (s.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft g s hgs) r v hrv P Q hIP D F hact hD hproj ((wittCharPOriginalCanonicalTestMaps p A k B l C m ρA hA ρB hB ρC hC N M L hN hM hL f t hft g s hgs P Q hIP D F hact hD hproj).1 x)
   have hh := (congrArg (wittCharPOriginalCanonicalTestAdditiveMap p A k C m E n ρA hA ρC hC ρE hE N L O hN hL hO (g.comp f) (s.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft g s hgs) r v hrv P Q hIP D F hact hD hproj) h1).trans h2
-  simpa only [wittCharPOriginalCanonicalSequentialAdditiveMap, AddMonoidHom.comp_apply, RingHom.comp_assoc] using hh
+  simpa only [wittCharPOriginalCanonicalSequentialAdditiveMap, AddMonoidHom.comp_apply, RingHom.comp_assoc] using! hh
 
 include hact hD in
 theorem wittCharPOriginalCanonicalAdditiveMap_comp :

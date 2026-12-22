@@ -120,7 +120,7 @@ noncomputable def baseChangeTowerBialgEquiv :
       refine AlgHom.restrictScalars_injective S ?_
       refine Algebra.TensorProduct.ext (by ext) ?_
       ext x
-      simpa [baseChangeTowerCancel, baseChangeTowerTensorSquareMap] using
+      simpa [baseChangeTowerCancel, baseChangeTowerTensorSquareMap] using!
         (baseChangeTower_tensorSquare S T G (Coalgebra.comul (R := R) x)))
 
 @[simp]

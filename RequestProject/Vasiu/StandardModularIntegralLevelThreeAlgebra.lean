@@ -230,7 +230,7 @@ theorem isLocalization_affineRing :
         = (Ideal.Quotient.mk (levelIdeal K)) (MvPolynomial.map (algebraMap R K) g) := hxy
     rw [Ideal.Quotient.eq] at hxy'
     obtain ⟨h, hh⟩ := Ideal.mem_span_singleton.mp
-      (by simpa [levelIdeal] using hxy' :
+      (by simpa [levelIdeal] using! hxy' :
         MvPolynomial.map (algebraMap R K) f - MvPolynomial.map (algebraMap R K) g
           ∈ Ideal.span {levelRelation K})
     obtain ⟨⟨h', ⟨cm, hcm⟩⟩, e⟩ :=
@@ -254,7 +254,7 @@ theorem isLocalization_affineRing :
     have hc' : MvPolynomial.C m' * MvPolynomial.C m * (f - g)
         = MvPolynomial.C m' * (levelRelation R * h') := by
       have h2 : (MvPolynomial.C m' : PolynomialRing R) *
-          ((f - g) * MvPolynomial.C m - levelRelation R * h') = 0 := by simpa using hc
+          ((f - g) * MvPolynomial.C m - levelRelation R * h') = 0 := by simpa using! hc
       linear_combination h2
     have hmk : (algebraMap R (AffineRing R) (m' * m) : AffineRing R)
         = Ideal.Quotient.mk (levelIdeal R) (MvPolynomial.C m' * MvPolynomial.C m) := by

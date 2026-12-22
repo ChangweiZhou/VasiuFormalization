@@ -15,7 +15,7 @@ def originalTripleBaseChangeComparison :
     asIso (pullback.map (pullback.snd (pullback.fst p p ≫ p) f) (pullback.snd p f)
       (pullback.fst a a ≫ a) a (originalProductBaseChangeComparison p f a e he).hom
       e.hom (𝟙 _)
-      (by simpa only [Category.comp_id,Category.assoc] using
+      (by simpa only [Category.comp_id,Category.assoc] using!
         (originalProductBaseChangeComparison_hom_structure p f a e he).symm)
       (by rw [Category.comp_id,← he,Iso.hom_inv_id_assoc]))
 

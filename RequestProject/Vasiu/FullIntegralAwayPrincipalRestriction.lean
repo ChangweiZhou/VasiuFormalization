@@ -28,8 +28,8 @@ open GeneralLinearTwoAwayFromPCompactness
   change awayFromPIntegralMultiple p hp N
     (rationalFiniteAdeleAwayRestriction p hp (u.val i j) - if i=j then 1 else 0)
   by_cases hij : i=j
-  · simpa only [if_pos hij,map_sub,map_one] using h
-  · simpa only [if_neg hij,map_sub,map_zero] using h
+  · simpa only [if_pos hij,map_sub,map_one] using! h
+  · simpa only [if_neg hij,map_sub,map_zero] using! h
 
  theorem fullIntegralAwayMatrixRestriction_principal_residue
     (p : ℕ) (hp : p.Prime) (N : ℕ) (hN : N ≠ 0) (hNp : Nat.Coprime N p)

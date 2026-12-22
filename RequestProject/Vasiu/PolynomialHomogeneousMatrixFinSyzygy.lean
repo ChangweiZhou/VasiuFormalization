@@ -50,7 +50,7 @@ theorem polynomialHomogeneousMatrix_exists_fin_syzygy
   intro j
   change x (Fintype.equivFin s j) ∈ polynomialIntegralPiece (Fin N) R (n-a j)
   have h := hx (Fintype.equivFin s j)
-  simpa only [b,Equiv.symm_apply_apply,finiteFreeFinCoordinates_apply] using h
+  simpa only [b,Equiv.symm_apply_apply,finiteFreeFinCoordinates_apply] using! h
 
 end VasiuICM
 #print axioms VasiuICM.polynomialHomogeneousMatrix_exists_fin_syzygy

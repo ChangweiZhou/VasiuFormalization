@@ -305,14 +305,14 @@ def trivialFullPrimeToPICM (T : HealthyRegularTestClass ℤ_[5]) :
       intro H₁ H₂
       have h := hg (hle H₁ H₂)
       rw [trivialSystem_transition] at h
-      simpa using h
+      simpa using! h
     refine ⟨g CompactOpenSubgroup.top, ?_, ?_⟩
     · intro H
       show g CompactOpenSubgroup.top ≫ 𝟙 _ = g H
-      simpa using hconst CompactOpenSubgroup.top H
+      simpa using! hconst CompactOpenSubgroup.top H
     · intro v hv
       have h := hv CompactOpenSubgroup.top
-      simpa using h
+      simpa using! h
   levelwiseExtension := by
     intro Y fY _ u hu H
     set D := trivialSystem PUnit (𝟙 (baseScheme ℤ_[5]))
@@ -332,7 +332,7 @@ def trivialFullPrimeToPICM (T : HealthyRegularTestClass ℤ_[5]) :
     · rintro ⟨w, hw⟩ -
       refine Subtype.ext ?_
       rw [hstr] at hw
-      simpa using hw
+      simpa using! hw
 
 
 end FullHeckeICM

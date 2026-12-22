@@ -20,7 +20,7 @@ theorem nativeMinimal_discriminant_valuation_le (C : WeierstrassCurve.VariableCh
     (show WeierstrassCurve.IsIntegral R (C • W) from inferInstance)
   change (WeierstrassCurve.valuation_Δ_aux R (C • W) : WithZero (Multiplicative ℤ)) ≤
     (WeierstrassCurve.valuation_Δ_aux R ((1 : WeierstrassCurve.VariableChange K) • W) : WithZero (Multiplicative ℤ)) at h
-  simpa only [one_smul, WeierstrassCurve.valuation_Δ_aux_eq_of_isIntegral] using h
+  simpa only [one_smul, WeierstrassCurve.valuation_Δ_aux_eq_of_isIntegral] using! h
 
 /-- In particular a nonzero-discriminant minimal equation cannot be divided
 by a nonunit scaling parameter and remain integral. The translations are
@@ -39,7 +39,7 @@ theorem nativeMinimal_not_integral_of_scaling_lt_one
   have hi : 1 < (v (C.u : K))⁻¹ := (one_lt_inv₀ hup).mpr hu
   have hp : 1 < ((v (C.u : K))⁻¹) ^ 12 := one_lt_pow₀ hi (by decide)
   have hstrict : v W.Δ < ((v (C.u : K))⁻¹) ^ 12 * v W.Δ := by
-    simpa only [one_mul] using mul_lt_mul_of_pos_right hp hdp
+    simpa only [one_mul] using! mul_lt_mul_of_pos_right hp hdp
   have hle := nativeMinimal_discriminant_valuation_le R W C
   have htransform : v (C • W).Δ = ((v (C.u : K))⁻¹) ^ 12 * v W.Δ := by
     simp only [WeierstrassCurve.variableChange_Δ, map_mul, map_pow,

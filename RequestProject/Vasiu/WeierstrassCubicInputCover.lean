@@ -73,7 +73,7 @@ theorem coord_zero_mem_of_y_z_mem (I : Ideal (CoordinateRing W)) [I.IsPrime]
       mul_zero, zero_mul, add_zero, zero_add, zero_sub, neg_eq_zero] using h
   apply (inferInstance : I.IsPrime).mem_of_pow_mem 3
   apply Ideal.Quotient.eq_zero_iff_mem.mp
-  simpa only [map_pow] using hx
+  simpa only [map_pow] using! hx
 
 /-- The standard Y and Z charts cover the whole original projective cubic. -/
 theorem y_z_basicOpen_sup_eq_top :

@@ -36,8 +36,8 @@ def polynomialSegreDoubleProductChart (i i' : σ) (j j' : τ) :
     (Away (MvPolynomial.homogeneousSubmodule τ R) (MvPolynomial.X j * MvPolynomial.X j'))).inv ≫
   pullback.map _ _ _ _ (polynomialCoordinateDoubleChartInclusion (R := R) i i')
     (polynomialCoordinateDoubleChartInclusion (R := R) j j') (𝟙 _)
-    (by simpa only [Category.comp_id] using (polynomialCoordinateDoubleChartInclusion_structure (R := R) i i').symm)
-    (by simpa only [Category.comp_id] using (polynomialCoordinateDoubleChartInclusion_structure (R := R) j j').symm)
+    (by simpa only [Category.comp_id] using! (polynomialCoordinateDoubleChartInclusion_structure (R := R) i i').symm)
+    (by simpa only [Category.comp_id] using! (polynomialCoordinateDoubleChartInclusion_structure (R := R) j j').symm)
 
 @[reassoc] theorem polynomialSegreDoubleProductChart_fst (i i' : σ) (j j' : τ) :
     polynomialSegreDoubleProductChart (R := R) i i' j j' ≫ pullback.fst _ _ =

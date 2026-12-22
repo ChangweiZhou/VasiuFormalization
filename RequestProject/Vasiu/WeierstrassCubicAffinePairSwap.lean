@@ -80,8 +80,8 @@ def affinePairSwap : Spec (CommRingCat.of (SecantPairRing W)) ⟶
   change (pullbackSpecIso A (AffineCoordinateRing W) (AffineCoordinateRing W)).inv ≫
     (pullback.map _ _ _ _ (affineChartInclusion W) (affineChartInclusion W)
       (𝟙 (Spec (CommRingCat.of A)))
-      (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
-      (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)) ≫
+      (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
+      (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)) ≫
         pullback.fst _ _ = _
   simp only [pullback.map, pullback.lift_fst, pullbackSpecIso_inv_fst_assoc]
   rfl
@@ -93,8 +93,8 @@ def affinePairSwap : Spec (CommRingCat.of (SecantPairRing W)) ⟶
   change (pullbackSpecIso A (AffineCoordinateRing W) (AffineCoordinateRing W)).inv ≫
     (pullback.map _ _ _ _ (affineChartInclusion W) (affineChartInclusion W)
       (𝟙 (Spec (CommRingCat.of A)))
-      (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
-      (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)) ≫
+      (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
+      (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)) ≫
         pullback.snd _ _ = _
   simp only [pullback.map, pullback.lift_snd, pullbackSpecIso_inv_snd_assoc]
   rfl
@@ -219,7 +219,7 @@ theorem affinePairSwap_tangent_line_relation :
       (affinePairSwapRingHom W), affinePairSwapRingHom_left,
     affinePairSwapRingHom_right] at h
   have hn := congrArg (fun z : SecantPairRing W => -z) h.symm
-  simpa only [← neg_mul, neg_sub] using hn
+  simpa only [← neg_mul, neg_sub] using! hn
 
 /-- Actual tangent triples have zero cross minors against swapped inputs. -/
 theorem clearedTangentCoordinates_cross_swap (i j : Fin 3) :
@@ -234,7 +234,7 @@ theorem clearedTangentCoordinates_cross_swap (i j : Fin 3) :
 
 private theorem neg_cross {R : Type*} [CommRing R] (a b c d : R)
     (h : a * d = b * c) : a * (-d) = b * (-c) := by
-  simpa only [mul_neg] using congrArg (fun z : R => -z) h
+  simpa only [mul_neg] using! congrArg (fun z : R => -z) h
 
 theorem clearedSecantCoordinates_cross_swap (i j : Fin 3) :
     clearedSecantCoordinates W i * affinePairSwapRingHom W (clearedSecantCoordinates W j) =
@@ -249,7 +249,7 @@ theorem clearedTangentSecantCoordinates_cross_swap (i j : Fin 3) :
   rw [affinePairSwapRingHom_clearedSecantCoordinates,
     affinePairSwapRingHom_clearedSecantCoordinates]
   apply neg_cross
-  simpa only [mul_comm] using clearedSecantTangent_cross W j i
+  simpa only [mul_comm] using! clearedSecantTangent_cross W j i
 
 theorem clearedSecantTangentCoordinates_cross_swap (i j : Fin 3) :
     clearedSecantCoordinates W i * affinePairSwapRingHom W (clearedTangentCoordinates W j) =
@@ -258,7 +258,7 @@ theorem clearedSecantTangentCoordinates_cross_swap (i j : Fin 3) :
     (clearedTangentSecantCoordinates_cross_swap W j i)
   simp only [RingHom.map_mul (α := SecantPairRing W) (β := SecantPairRing W)
     (affinePairSwapRingHom W), affinePairSwapRingHom_involutive] at h
-  simpa only [mul_comm] using h
+  simpa only [mul_comm] using! h
 
 /-- A uniform choice of the two actual triples, indexed by tangent/secant. -/
 def affineAdditionTriple : Bool → Fin 3 → SecantPairRing W

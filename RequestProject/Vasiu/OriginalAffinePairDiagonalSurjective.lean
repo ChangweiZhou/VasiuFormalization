@@ -54,11 +54,11 @@ variable {R : Type u} [CommRing R] (A : AbelianSchemeCore (Spec (.of R)))
   · dsimp only [k,q,fU,fV]
     unfold pullback.map
     rw [Category.assoc,pullback.lift_fst,← Category.assoc,A.affinePairSpecRelativeProductMap_fst]
-    simpa only [Category.assoc] using affineIsoSpec_restriction U W (hW.le.trans inf_le_left)
+    simpa only [Category.assoc] using! affineIsoSpec_restriction U W (hW.le.trans inf_le_left)
   · dsimp only [k,q,fU,fV]
     unfold pullback.map
     rw [Category.assoc,pullback.lift_snd,← Category.assoc,A.affinePairSpecRelativeProductMap_snd]
-    simpa only [Category.assoc] using affineIsoSpec_restriction V W (hW.le.trans inf_le_right)
+    simpa only [Category.assoc] using! affineIsoSpec_restriction V W (hW.le.trans inf_le_right)
 
 end AbelianSchemeCore
 end VasiuICM

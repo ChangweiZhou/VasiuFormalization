@@ -30,7 +30,7 @@ theorem projectiveTorsionCoefficientIncl_isPullback (n : ℕ) :
         (projectiveCommGroupScheme (W.map f)).hom)
       ((projectiveCommGroupScheme W).torsionIncl n ≫ (projectiveCommGroupScheme W).hom)
       (Spec.map (CommRingCat.ofHom f)) := by
-    simpa only [CommGroupSchemeOver.torsionIncl_comp_hom] using
+    simpa only [CommGroupSchemeOver.torsionIncl_comp_hom] using!
       projectiveTorsionCoefficient_isPullback W f n
   exact (h.of_bot (projectiveTorsionCoefficientMap_incl W f n)
     (projectiveCoefficient_isPullback W f)).flip

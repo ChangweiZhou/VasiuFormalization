@@ -200,7 +200,7 @@ theorem clearedSecantTangent_cross_map {R : Type*} [CommRing R]
     (f : SecantPairRing W →+* R) (i j : Fin 3) :
     f (clearedSecantCoordinates W i) * f (clearedTangentCoordinates W j) =
       f (clearedSecantCoordinates W j) * f (clearedTangentCoordinates W i) := by
-  simpa only [map_mul] using congrArg f (clearedSecantTangent_cross W i j)
+  simpa only [map_mul] using! congrArg f (clearedSecantTangent_cross W i j)
 
 /-- On every ring over the affine square where both actual Y entries have
 specified inverses, every normalized coordinate agrees. In particular this
@@ -239,7 +239,7 @@ theorem clearedTangentY_secantZ_inverses {R : Type*} [CommRing R]
   rw [clearedSecantCoordinates_two, clearedTangentCoordinates_two, map_pow, map_pow] at h
   have h' : f (clearedTangentCoordinates W 1) * f (secantDifference W) ^ 3 =
       f (tangentDenominator W) ^ 3 * f (clearedSecantCoordinates W 1) := by
-    simpa only [mul_comm] using h
+    simpa only [mul_comm] using! h
   exact clearedCross_mixed_inverses _ _ _ _ s t h' hs ht
 
 end VasiuICM.WeierstrassCubic

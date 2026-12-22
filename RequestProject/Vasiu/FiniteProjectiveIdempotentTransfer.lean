@@ -38,7 +38,7 @@ theorem completedFamily_idempotent_lift_of_sourceIso
       rw [← hsquare,A.apply_symm_apply,ht.2,B.apply_symm_apply]
     have hh := huniq (A.symm t) ⟨ht.1.map A.symm.toRingHom,hpre⟩
     have hh' := congrArg A hh
-    simpa only [A.apply_symm_apply] using hh'
+    simpa only [A.apply_symm_apply] using! hh'
 
 theorem finiteIndexProjectiveCompletedBase_existsUnique_idempotent
     {R : Type u} [CommRing R] [IsNoetherianRing R]

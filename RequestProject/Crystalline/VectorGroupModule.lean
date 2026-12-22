@@ -488,7 +488,7 @@ def id (V : VectorGroupSchemeOver S) : LinearVectorGroupHomOver V V :=
   ofPtSmul (GroupSchemeHomOver.id V.toCommGroupSchemeOver) (by
     intro X a x hax
     show V.action.ptSmul a x hax ≫ 𝟙 _
-        = V.action.ptSmul a (x ≫ 𝟙 V.toCommGroupSchemeOver.carrier) (by simpa using hax)
+        = V.action.ptSmul a (x ≫ 𝟙 V.toCommGroupSchemeOver.carrier) (by simpa using! hax)
     rw [Category.comp_id]
     exact V.action.ptSmul_congr rfl (Category.comp_id x).symm)
 

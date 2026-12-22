@@ -67,6 +67,6 @@ theorem rootsUnityTailKernel_isPullback (p : ℕ) [NeZero p] (r : ℕ) :
     (Sheaf (rootsUnityFlatLfpOverTopology R) (Type (u + 1)))).obj k)).2
   change IsLimit (PullbackCone.mk ((rootsUnityPrimePowerConstantToTail R p r).app k)
     ((toUnit ((Functor.const ℕ).obj (rootsUnityCommGroupSheaf R (p ^ r)).X)).app k) _)
-  simpa only [rootsUnityTailKernel_toUnit_app] using
+  simpa only [rootsUnityTailKernel_toUnit_app] using!
     (rootsUnityTailNativePower_component_isPullback R p r k).isLimit
 end VasiuICM

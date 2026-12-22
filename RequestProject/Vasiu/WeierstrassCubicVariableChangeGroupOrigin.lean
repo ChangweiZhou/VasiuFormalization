@@ -31,10 +31,10 @@ private theorem section_eq_origin_of_double_eq_self
     exact h
   have h1 : schemeHomOverToOverHom P = 1 := by
     apply mul_left_cancel (a := schemeHomOverToOverHom P)
-    simpa only [mul_one] using hh
+    simpa only [mul_one] using! hh
   have ht := congrArg (fun q : Over.mk (𝟙 S) ⟶ (G).overObj => q.left) h1
   change P.1 = (𝟙 S) ≫ yOriginSection W at ht
-  simpa only [Category.id_comp] using ht
+  simpa only [Category.id_comp] using! ht
 
 variable (v : WeierstrassCurve.VariableChange A)
 

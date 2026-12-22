@@ -120,10 +120,10 @@ theorem exists_residue_cube_root (hp3 : p ≠ 3) :
     rw [this]
     decide
   obtain ⟨w, hw⟩ := IsAlgClosed.exists_root (X ^ 2 + X + 1 : (residueClosure p)[X]) hdeg
-  refine ⟨w, by simpa [Polynomial.IsRoot] using hw, ?_⟩
+  refine ⟨w, by simpa [Polynomial.IsRoot] using! hw, ?_⟩
   rintro rfl
   have h3 : (3 : residueClosure p) = 0 := by
-    have := (by simpa [Polynomial.IsRoot] using hw :
+    have := (by simpa [Polynomial.IsRoot] using! hw :
       (1 : residueClosure p) ^ 2 + 1 + 1 = 0)
     linear_combination this
   have hdvd : (p : ℕ) ∣ 3 := by
@@ -159,7 +159,7 @@ theorem exists_primitive_cube_root (hp3 : p ≠ 3) :
       (by rw [h, map_one]))
   · rw [← map_pow, hx3, map_one]
   · have := congrArg (algebraMap (wittBase p) (wittFractionField p)) hxrel
-    simpa using this
+    simpa using! this
 
 /-! ## The level-three component field embeds into `K₀` -/
 
@@ -176,7 +176,7 @@ def componentFieldEmbedding (hp3 : p ≠ 3) :
     (exists_primitive_cube_root (p := p) hp3).choose
     (by
       obtain ⟨-, -, hrel⟩ := (exists_primitive_cube_root (p := p) hp3).choose_spec
-      simpa [StandardModularComponentField.polynomial] using hrel)
+      simpa [StandardModularComponentField.polynomial] using! hrel)
 
 theorem componentFieldEmbedding_injective (hp3 : p ≠ 3) :
     Function.Injective (componentFieldEmbedding (p := p) hp3) :=
@@ -217,6 +217,6 @@ theorem localRingToK0_injective (hp' : p.Prime) :
   apply h1
   apply h2
   apply h3
-  simpa [localRingToK0, algebraMap_intLocalizedAt_rat_eq] using hab
+  simpa [localRingToK0, algebraMap_intLocalizedAt_rat_eq] using! hab
 
 end VasiuICM.StandardModularVa3ComparisonBase

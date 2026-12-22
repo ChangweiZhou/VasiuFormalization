@@ -57,7 +57,7 @@ variable {A B : Type*} (S' : Type*) {S : Type*}
 def LinearMap.changeScalars (f : A →ₗ[S] B) [IsBiscalar S S' f] :
     A →ₗ[S'] B where
   __ := f
-  map_smul' s x := by simpa using IsBiscalar.map_smul₂ S s x
+  map_smul' s x := by simpa using! IsBiscalar.map_smul₂ S s x
 
 theorem LinearMap.changeScalars_apply (f : A →ₗ[S] B) [IsBiscalar S S' f] (a : A) :
     LinearMap.changeScalars S' f a = f a := by
@@ -89,7 +89,7 @@ theorem IsBiscalar.commutes {S : Type*} (S' : Type*) {A B : Type*} [CommSemiring
     [CommSemiring S] [Semiring A] [Semiring B] [Algebra S' A] [Algebra S' B] [Algebra S A]
     [Algebra S B] (f : A →ₐ[S] B) [IsBiscalar S S' f] (s : S') :
     f (algebraMap S' A s) = algebraMap S' B s := by
-  simpa [Algebra.algebraMap_eq_smul_one] using IsBiscalar.map_smul₂ (f := f) S s 1
+  simpa [Algebra.algebraMap_eq_smul_one] using! IsBiscalar.map_smul₂ (f := f) S s 1
 
 variable {A B : Type*} (S' : Type*) {S : Type*}
     [CommSemiring A] [CommSemiring B] [CommSemiring S'] [CommSemiring S] [Algebra S A]

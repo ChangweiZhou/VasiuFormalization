@@ -159,14 +159,14 @@ theorem pushforward_originalDifferentialBasicRestriction_isLocalizedModule
     refine ⟨n, y, ?_⟩
     change X.presheaf.map (homOfLE (X.basicOpen_le c)).op (c ^ n) • x =
       sX.kaehler.presheaf.map (homOfLE (X.basicOpen_le c)).op y at hy
-    simpa only [map_pow] using hy.symm
+    simpa only [map_pow] using! hy.symm
   · intro x hx
     have hz : originalModuleBasicRestriction sX.kaehler c x =
         originalModuleBasicRestriction sX.kaehler c 0 := by
-      simpa only [map_zero] using hx
+      simpa only [map_zero] using! hx
     obtain ⟨⟨_, n, rfl⟩, hn⟩ := IsLocalizedModule.exists_of_eq
       (S := Submonoid.powers c) (f := originalModuleBasicRestriction sX.kaehler c) hz
-    exact ⟨n, by simpa using hn⟩
+    exact ⟨n, by simpa using! hn⟩
 
 end VasiuICM
 #print axioms VasiuICM.pushforward_originalDifferentialBasicRestriction_isLocalizedModule

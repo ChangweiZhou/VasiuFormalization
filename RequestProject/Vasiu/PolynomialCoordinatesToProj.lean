@@ -20,7 +20,7 @@ theorem polynomialCoordinates_irrelevant_eq_top {C : Type (max u v)} [CommRing C
     HomogeneousIdeal.mem_irrelevant_of_mem _ (show 0 < (1:ℕ) by decide)
       (MvPolynomial.isHomogeneous_X R j)
   have h := Ideal.mem_map_of_mem (MvPolynomial.eval₂Hom ρ a) hx
-  simpa only [MvPolynomial.eval₂Hom_X',hj] using h
+  simpa only [MvPolynomial.eval₂Hom_X',hj] using! h
 
 def polynomialCoordinatesToProj (X : Scheme.{max u v})
     (ρ : R →+* Γ(X,⊤)) (a : σ → Γ(X,⊤))
@@ -34,7 +34,7 @@ theorem polynomialCoordinatesToProj_preimage (X : Scheme.{max u v})
     polynomialCoordinatesToProj X ρ a hf ⁻¹ᵁ
       Proj.basicOpen (MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.X i) =
         X.basicOpen (a i) := by
-  simpa only [polynomialCoordinatesToProj,MvPolynomial.eval₂Hom_X'] using
+  simpa only [polynomialCoordinatesToProj,MvPolynomial.eval₂Hom_X'] using!
     Proj.fromOfGlobalSections_preimage_basicOpen
       (MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.eval₂Hom ρ a) hf
       (show 0 < (1:ℕ) by decide) (MvPolynomial.isHomogeneous_X R i)
@@ -47,11 +47,11 @@ theorem polynomialCoordinatesToProj_unit_chart (X : Scheme.{max u v})
           (MvPolynomial.X j) (MvPolynomial.isHomogeneous_X R j)
           (show 0 < (1:ℕ) by decide)).inv ≫
         (Proj.basicOpen (MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.X j)).ι := by
-  simpa only [polynomialCoordinatesToProj,polynomialCoordinateAwayEvaluation,Category.assoc] using
+  simpa only [polynomialCoordinatesToProj,polynomialCoordinateAwayEvaluation,Category.assoc] using!
     proj_fromOfGlobalSections_of_isUnit
       (MvPolynomial.homogeneousSubmodule σ R) X (MvPolynomial.eval₂Hom ρ a) hf
       (MvPolynomial.X j) (show 0 < (1:ℕ) by decide) (MvPolynomial.isHomogeneous_X R j)
-      (by simpa only [MvPolynomial.eval₂Hom_X'] using ha)
+      (by simpa only [MvPolynomial.eval₂Hom_X'] using! ha)
 
 theorem polynomialCoordinatesToProj_rescale (X : Scheme.{max u v})
     (ρ : R →+* Γ(X,⊤)) (a b : σ → Γ(X,⊤)) (ha) (hb)

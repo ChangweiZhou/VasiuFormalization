@@ -32,7 +32,7 @@ def coefficientLiftSection
   apply Subtype.ext
   apply (cancel_mono (P.coefficientFamilyIsoOfEq f Q h).hom).mp
   apply pullback.hom_ext
-  · simpa only [coefficientProjectSection, coefficientCarrierMap, Category.assoc] using
+  · simpa only [coefficientProjectSection, coefficientCarrierMap, Category.assoc] using!
       congrArg Subtype.val hsu
   · rw [Category.assoc, coefficientFamilyIsoOfEq_over, s.property,
       Category.assoc, coefficientFamilyIsoOfEq_over, u.property]
@@ -50,7 +50,7 @@ def coefficientLiftSection
     (projectiveCommGroupScheme Q.curve).IsDrinfeldBasisOver n t
       (P.coefficientLiftSection f Q h t s) (P.coefficientLiftSection f Q h t u) := by
   apply (P.coefficientProjectSection_basis_iff f Q h t n _ _).mpr
-  simpa only [coefficientProject_lift] using hb
+  simpa only [coefficientProject_lift] using! hb
 
 /-- Exact lower-marking equations lift uniquely as well. -/
 theorem coefficientLiftSection_lower (n : ℕ)

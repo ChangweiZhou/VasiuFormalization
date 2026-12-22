@@ -28,7 +28,7 @@ theorem multiplicativeAwayFromPPrincipalCongruent_one
   constructor <;>
     rw [AffineGroupHopf.Points.one_apply] <;>
     erw [LaurentPolynomial.counit_T] <;>
-    simpa using AwayFromPIntegralMultiple.zero p hp N
+    simpa using! AwayFromPIntegralMultiple.zero p hp N
 
 theorem multiplicativeAwayFromPPrincipalCongruent_mul
     {p : ℕ} {hp : p.Prime} {N : ℕ}
@@ -65,10 +65,10 @@ theorem multiplicativeAwayFromPPrincipalCongruent_inv
   constructor
   · rw [AffineGroupHopf.Points.inv_apply]
     erw [LaurentPolynomial.antipode_T]
-    simpa using hg.2
+    simpa using! hg.2
   · rw [AffineGroupHopf.Points.inv_apply]
     erw [LaurentPolynomial.antipode_T]
-    simpa using hg.1
+    simpa using! hg.1
 
 noncomputable def multiplicativeAwayFromPPrincipalSubgroup
     (p : ℕ) (hp : p.Prime) (N : ℕ) :

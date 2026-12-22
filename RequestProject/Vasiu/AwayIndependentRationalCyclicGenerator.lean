@@ -10,7 +10,7 @@ open StandardModularUniversalProjectiveCurve StandardModularIntegralLevelThree
 def awayRationalDegreeUnit (d : ℕ) (hd : 2 ≤ d) : IsUnit (d : CoordinateRing ℚ) := by
   have hn : (d : ℚ) ≠ 0 :=
     Nat.cast_ne_zero.mpr (Nat.ne_of_gt (lt_of_lt_of_le (by decide : 0 < 2) hd))
-  simpa only [map_natCast] using
+  simpa only [map_natCast] using!
     (isUnit_iff_ne_zero.mpr hn).map (algebraMap ℚ (CoordinateRing ℚ))
 
 variable (p : ℕ) (d : ℕ) (hd : 2 ≤ d) (hdp : Nat.Coprime d p)

@@ -78,7 +78,7 @@ theorem orderedLaurentDifferential_sq
     alternatingTupleEval c (orderedLaurentTuple N (m+2) S)) hh
   dsimp only at hv
   rw [orderedLaurentAlternatingExtension_readback] at hv
-  simpa [alternatingTupleEval,partialLaurentCoefficient] using hv
+  simpa [alternatingTupleEval,partialLaurentCoefficient] using! hv
 
 end VasiuICM
 #print axioms VasiuICM.orderedLaurentDifferential_coefficient

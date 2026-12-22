@@ -95,7 +95,7 @@ include hP hj in
   have hc0 := originalScalarPaddedMatrixPrefixMiddle_coefficient R hlj hthreeL D H E Tgt P PJ hP e d N b he hd hl hj hk hi hthreeK C
   have hcQ : Spec.map (CommRingCat.ofHom (classifierAlgHom R (JW)).toRingHom) =
       Spec.map (CommRingCat.ofHom (AlgHom.toRingHom gamma)) ≫ originalStageCoefficientMap R Tgt := by
-    simpa only [Tgt.baseMap_eq_spec] using hc0.symm
+    simpa only [Tgt.baseMap_eq_spec] using! hc0.symm
   exact classifierPoint_matrix_coefficient R Tgt (JW) gamma hcQ hthreeI Qi
 
 include hP hj in
@@ -106,7 +106,7 @@ include hP hj in
   have hV0 := originalScalarPaddedMatrixPrefixMiddle_second R hlj hthreeL D H E Tgt P PJ hP e d N b he hd hl hj hk hi hthreeK C
   have hcQ : Spec.map (CommRingCat.ofHom (classifierAlgHom R (JW)).toRingHom) =
       Spec.map (CommRingCat.ofHom (AlgHom.toRingHom gamma)) ≫ originalStageCoefficientMap R Tgt := by
-    simpa only [Tgt.baseMap_eq_spec] using hc0.symm
+    simpa only [Tgt.baseMap_eq_spec] using! hc0.symm
   exact classifierPoint_matrix_first R Tgt (JW) gamma hcQ hthreeI Qi UH VH hU0.symm hV0.symm
 
 include hP hj in
@@ -117,7 +117,7 @@ include hP hj in
   have hV0 := originalScalarPaddedMatrixPrefixMiddle_second R hlj hthreeL D H E Tgt P PJ hP e d N b he hd hl hj hk hi hthreeK C
   have hcQ : Spec.map (CommRingCat.ofHom (classifierAlgHom R (JW)).toRingHom) =
       Spec.map (CommRingCat.ofHom (AlgHom.toRingHom gamma)) ≫ originalStageCoefficientMap R Tgt := by
-    simpa only [Tgt.baseMap_eq_spec] using hc0.symm
+    simpa only [Tgt.baseMap_eq_spec] using! hc0.symm
   exact classifierPoint_matrix_second R Tgt (JW) gamma hcQ hthreeI Qi UH VH hU0.symm hV0.symm
 
 end VasiuICM.StandardModularUniversalProjectiveCurve

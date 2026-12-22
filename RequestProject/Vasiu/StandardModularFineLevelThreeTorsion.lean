@@ -236,14 +236,14 @@ theorem firstFibrePoint_nonsingular :
     (fibreCurve phi).toAffine.Nonsingular 0 0 := by
   rw [← WeierstrassCurve.Affine.equation_iff_nonsingular]
   have h := firstLevelPoint_onCurve.map phi
-  simpa [fibreCurve, firstLevelPoint] using h
+  simpa [fibreCurve, firstLevelPoint] using! h
 
 /-- The second universal section stays on the fibre curve. -/
 theorem secondFibrePoint_nonsingular :
     (fibreCurve phi).toAffine.Nonsingular (phi c) (phi (b + c)) := by
   rw [← WeierstrassCurve.Affine.equation_iff_nonsingular]
   have h := secondLevelPoint_onCurve.map phi
-  simpa [fibreCurve, secondLevelPoint] using h
+  simpa [fibreCurve, secondLevelPoint] using! h
 
 theorem firstFibre_negY : (fibreCurve phi).toAffine.negY 0 0 = -phi a3 := by
   simp [WeierstrassCurve.Affine.negY]
@@ -256,7 +256,7 @@ theorem secondFibre_negY :
 theorem firstFibre_Y_ne : (0 : K) ≠ (fibreCurve phi).toAffine.negY 0 0 := by
   rw [firstFibre_negY]
   intro h
-  exact fibre_a3_ne_zero phi (by simpa using h.symm)
+  exact fibre_a3_ne_zero phi (by simpa using! h.symm)
 
 theorem secondFibre_Y_sub_negY :
     phi (b + c) - (fibreCurve phi).toAffine.negY (phi c) (phi (b + c))
@@ -327,7 +327,7 @@ theorem secondFibre_addX :
       - phi c - phi c = phi (1 + a1 - c - c) := by
     simp only [fibreCurve_a₁, fibreCurve_a₂, map_sub, map_add, map_one]
     ring
-  simpa [WeierstrassCurve.Affine.addX, hval] using
+  simpa [WeierstrassCurve.Affine.addX, hval] using!
     congrArg phi one_add_a1_sub_c_sub_c
 
 theorem secondFibre_negAddY :

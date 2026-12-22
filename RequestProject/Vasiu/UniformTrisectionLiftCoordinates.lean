@@ -44,7 +44,7 @@ theorem liftPy_scale : algebraMap L.S L.T L.lam ^ 3 * L.liftPy = L.yPT := by
 
 theorem markedP_ring_equation :
     L.markedPy ^ 2 + L.a1 * L.markedPx * L.markedPy + L.a3 * L.markedPy = L.markedPx ^ 3 := by
-  simpa [curve] using (WeierstrassCurve.Affine.equation_iff _ _).mp L.markedP_equation
+  simpa [curve] using! (WeierstrassCurve.Affine.equation_iff _ _).mp L.markedP_equation
 
 theorem markedP_D_isUnit : IsUnit (2 * L.markedPy + L.a1 * L.markedPx + L.a3) := by
   have he : L.lam ^ 3 * (2 * L.markedPy + L.a1 * L.markedPx + L.a3) =
@@ -60,7 +60,7 @@ theorem markedP_D_isUnit : IsUnit (2 * L.markedPy + L.a1 * L.markedPx + L.a3) :=
 private theorem root_u_t :
     u2 L.uP * tP L.uP = algebraMap L.S L.T L.XP := by
   have h := congrArg (algebraMap (Tri1 L.YP) L.T) (ut_eq (XR := L.XP) L.uP)
-  simpa only [map_mul, ← IsScalarTower.algebraMap_apply, u2, tP] using h
+  simpa only [map_mul, ← IsScalarTower.algebraMap_apply, u2, tP] using! h
 
 private theorem normalized_lift_N :
     npoly (3 * algebraMap L.S L.T L.al) (algebraMap L.S L.T L.al ^ 3 - 1) L.xPT =

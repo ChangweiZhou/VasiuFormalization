@@ -34,7 +34,7 @@ theorem originalCyclicOutgoingMap_transition_square :
     rw [Nat.div_mul_cancel hij]
     have h := cyclicOriginalStage_quotient_mul_three a.val b.val d N M
       (lt_of_lt_of_le (by decide : 0 < 2) hd) hab ha hb
-    simpa only [hi,hj] using h.symm
+    simpa only [hi,hj] using! h.symm
   rw [← originalCyclicOutgoingGroundTransition_spec R hab hthreeA D E]
   apply OriginalMarkedFamily.classifierPrescribedPoint_varyingSource_square R MD ME phi
     (originalCyclicOutgoingMarkedCarrierIso R hab hthreeA D E d N M hd ha hb)

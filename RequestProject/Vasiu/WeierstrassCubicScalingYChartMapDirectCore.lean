@@ -22,8 +22,8 @@ variable (he : ∀ n a, a ∈ degree W n → e a ∈ degree V n)
 theorem map_equiv_one (s : CoordinateRing W) (hs : s ∈ degree W 1)
     (a : CoordinateRing W) (ha : a ∈ degree W 1) :
     scalingAwayMap W V e.toRingEquiv.toRingHom he s (e s) rfl
-        (Away.mk (degree W) hs 1 a (by simpa using ha)) =
-      Away.mk (degree V) (he _ _ hs) 1 (e a) (by simpa using he _ _ ha) :=
+        (Away.mk (degree W) hs 1 a (by simpa using! ha)) =
+      Away.mk (degree V) (he _ _ hs) 1 (e a) (by simpa using! he _ _ ha) :=
   scalingAwayMap_mk_one W V e.toRingEquiv.toRingHom he
     s (e s) rfl hs (he _ _ hs) a ha
 
@@ -34,9 +34,9 @@ theorem rescale_equiv_one (s : CoordinateRing W) (hs : s ∈ degree W 1)
     (hxm : x ∈ degree V 1) (a : CoordinateRing W) (ha : a ∈ degree W 1) :
     ((awayMap (degree V) hg hx).comp
       (scalingAwayMap W V e.toRingEquiv.toRingHom he s (e s) rfl))
-        (Away.mk (degree W) hs 1 a (by simpa using ha)) =
+        (Away.mk (degree W) hs 1 a (by simpa using! ha)) =
       Away.mk (degree V) hxm 1 (e a * g)
-        (by simpa using (SetLike.mul_mem_graded (he _ _ ha) hg)) :=
+        (by simpa using! (SetLike.mul_mem_graded (he _ _ ha) hg)) :=
   scalingAwayMap_rescale_one W V e.toRingEquiv.toRingHom he
     s (e s) rfl hs (he _ _ hs) g x hg hx hxm a ha
 

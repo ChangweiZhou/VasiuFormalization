@@ -34,7 +34,7 @@ theorem identityDivisor_globalProj_identityComplement_readback
   have hW := A.identityDivisor_unit_section_frame_off_identity 3 W (fun _ h => h)
   have h0W : M.presheaf.map (homOfLE le_top).op (s 0) =
       Hom.app (A.unitToIdentityDivisor 3) W (1 : Γ(A.carrier,W)) := by
-    simpa only [s,identityDivisorOrderThreeSections,if_pos rfl] using
+    simpa only [s,identityDivisorOrderThreeSections,if_pos rfl] using!
       A.identityDivisor_unit_global_restrict 3 W
   let φW := framedThreeSectionsLocalProj A.hom M s W _ hW 0 h0W
   obtain ⟨D,C,hDU,hpre,hcover,hoff,hD,hC,h0,hφD,hφC⟩ := hφ
@@ -53,7 +53,7 @@ theorem identityDivisor_globalProj_identityComplement_readback
       _ = φC := by
         have hh := framedThreeSectionsLocalProj_overlap A.hom M s W C C
           hCW le_rfl _ _ hW hC 0 0 h0W h0
-        simpa using hh
+        simpa using! hh
   have hDC := framedThreeSectionsLocalProj_overlap A.hom M s D.1 C (D.1 ⊓ C)
     inf_le_left inf_le_right _ _ hD hC 2 0 rfl h0
   obtain ⟨χ,hχ,hunique⟩ := existsUnique_scheme_morphism_of_two_open_cover

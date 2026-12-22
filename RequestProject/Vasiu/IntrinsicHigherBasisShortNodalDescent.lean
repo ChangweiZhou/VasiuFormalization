@@ -40,7 +40,7 @@ theorem intrinsicHigherBasis_exists_short_nodal_descent
   letI : ((targetCurve a b).baseChange K).IsElliptic := hell
   letI : IsMinimal R ((targetCurve a b).baseChange K) := hmt
   have hmap : algebraMap R K (3 : R) = (3 : K) := map_natCast (algebraMap R K) 3
-  have h3K : IsUnit (3 : K) := by simpa only [hmap] using h3.map (algebraMap R K)
+  have h3K : IsUnit (3 : K) := by simpa only [hmap] using! h3.map (algebraMap R K)
   obtain ⟨C,D,hCD⟩ := exists_normalized_threePower_target_basis
     (algebraMap R K a) (algebraMap R K b) h3K n A B hAB hA
   let E := deuringIntegralTargetSectionEquiv (K := K) a b
@@ -48,8 +48,8 @@ theorem intrinsicHigherBasis_exists_short_nodal_descent
   obtain ⟨T,hu,hshort,hdelta,hminimal,hell',P',Q',hb',hP',hQ'⟩ :=
     exists_integralShort_minimal_higher_basis (targetCurve a b) h2 h3 (3^n) (E C) (E D) ht
   refine ⟨T • targetCurve a b, hshort, hminimal, ?_, ?_, hell', P', Q', hb'⟩
-  · simpa only [hdelta] using hnon
-  · simpa only [hdelta] using hv
+  · simpa only [hdelta] using! hnon
+  · simpa only [hdelta] using! hv
 
 end VasiuICM.WeierstrassCubic
 #print axioms VasiuICM.WeierstrassCubic.intrinsicHigherBasis_exists_short_nodal_descent

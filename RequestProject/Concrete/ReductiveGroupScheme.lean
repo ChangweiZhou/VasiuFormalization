@@ -382,8 +382,8 @@ noncomputable def SplitReductiveDatum.transport {G : AffineGroupHopf.{u, v} k}
     rw [show Ideal.map (e.symm.toBialgHom : G'.Coord →+* G.Coord) H'.ideal.toIdeal = ⊥ from hmap]
       at hmem
     simp only [Ideal.mem_bot] at hmem
-    have : a = 0 := e.symm.injective (by simpa using hmem)
-    simpa using this
+    have : a = 0 := e.symm.injective (by simpa using! hmem)
+    simpa using! this
 
 /-- **`G` admits a weighted root-generation datum** (`SplitReductiveDatum`).
 Despite the name this is *not* SGA 3 split reductivity: smoothness, reductive
@@ -454,7 +454,7 @@ noncomputable def splitTorusDatum (k : Type u) [CommRing k] (r : ℕ) :
   generated := by
     intro H hT _
     refine le_antisymm (fun a ha => ?_) bot_le
-    simpa using hT a ha
+    simpa using! hT a ha
 
 theorem splitTorus_isReductive (k : Type u) [CommRing k] (r : ℕ) :
     AffineGroupHopf.IsReductive (splitTorus k r) :=
@@ -484,8 +484,8 @@ noncomputable def multiplicativeGroupDatum (k : Type u) [CommRing k] :
     intro H hT _
     refine le_antisymm (fun a ha => ?_) bot_le
     have h0 := hT a ha
-    have ha0 : a = 0 := (splitTorusOneEquiv k).symm.injective (by simpa using h0)
-    simpa using ha0
+    have ha0 : a = 0 := (splitTorusOneEquiv k).symm.injective (by simpa using! h0)
+    simpa using! ha0
 
 theorem multiplicativeGroup_isReductive (k : Type u) [CommRing k] :
     AffineGroupHopf.IsReductive (AffineGroupHopf.multiplicativeGroup k) :=
@@ -532,7 +532,7 @@ theorem no_torus_closed_immersion_into_additiveGroup
     apply Polynomial.algHom_ext
     show ρ' Polynomial.X = _
     rw [hρ']
-    simpa using hzero
+    simpa using! hzero
   obtain ⟨f, hf⟩ := hsurj (LaurentPolynomial.T 1)
   have hval : Polynomial.aeval (0 : LaurentPolynomial k) f = LaurentPolynomial.T 1 := by
     rw [← hcoe]

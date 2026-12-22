@@ -24,7 +24,7 @@ theorem affine_overlap_coefficient_triangle
       Spec.map (CommRingCat.ofHom (w ≫ pullback.snd a b).appTop.hom) ≫
         (V.isoSpec.inv ≫ b) := by
   rw [affine_coefficientMap_triangle,affine_coefficientMap_triangle]
-  simpa only [Category.assoc] using
+  simpa only [Category.assoc] using!
     congrArg (fun z => T.isoSpec.inv ≫ w ≫ z) (pullback.condition (f := a) (g := b))
 
 end VasiuICM

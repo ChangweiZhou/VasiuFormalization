@@ -32,7 +32,7 @@ def shearIndexEquiv (n k : ℕ) : (ZMod n × ZMod n) ≃ (ZMod n × ZMod n) wher
   have hcast : ((k * z.1.val + z.2.val : ℕ) : ZMod n) = z.2 + k * z.1 := by
     simp [add_comm]
   have hv : (k * z.1.val + z.2.val) % n = (z.2 + k * z.1).val := by
-    simpa only [ZMod.val_natCast] using congrArg ZMod.val hcast
+    simpa only [ZMod.val_natCast] using! congrArg ZMod.val hcast
   apply (schemeHomOverEquivOverHom t G.hom).injective
   change schemeHomOverToOverHom _ = schemeHomOverToOverHom _
   rw [G.toAnthropicRelativeGroupLaw_linComb, G.toAnthropicRelativeGroupLaw_linComb]

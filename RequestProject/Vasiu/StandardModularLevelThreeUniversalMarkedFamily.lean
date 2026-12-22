@@ -70,7 +70,7 @@ theorem existsUnique_originalMarkedPullback (P : MarkedPresentation T) :
   have hq : markedPresentationClass (originalMarkedPullback R f) = markedPresentationClass P :=
     Quotient.sound he
   have h := congrArg (markedPresentationClassifyingEquiv R) hq
-  simpa only [originalMarkedPullback_classifier] using h
+  simpa only [originalMarkedPullback_classifier] using! h
 
 end VasiuICM.StandardModularIntegralLevelThree
 

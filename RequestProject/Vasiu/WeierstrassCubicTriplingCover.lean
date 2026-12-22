@@ -36,10 +36,10 @@ theorem tripling_basicOpen_cover (hΔ : IsUnit (a3 ^ 3 * (a1 ^ 3 - 27 * a3))) :
   let y := ι (coord (curve a1 a3) 1)
   let z := ι (coord (curve a1 a3) 2)
   have hΔ' : IsUnit ((c a3) ^ 3 * ((c a1) ^ 3 - 27 * c a3)) := by
-    simpa only [map_mul, map_pow, map_sub, map_ofNat] using hΔ.map c
+    simpa only [map_mul, map_pow, map_sub, map_ofNat] using! hΔ.map c
   have hF : y ^ 2 * z + c a1 * x * y * z + c a3 * y * z ^ 2 = x ^ 3 := by
     have hc := congrArg ι (coordinate_cubic_relation a1 a3)
-    simpa only [map_add, map_mul, map_pow] using hc
+    simpa only [map_add, map_mul, map_pow] using! hc
   have hpoint : x ≠ 0 ∨ y ≠ 0 ∨ z ≠ 0 := by
     by_contra hn
     push_neg at hn
@@ -57,13 +57,13 @@ theorem tripling_basicOpen_cover (hΔ : IsUnit (a3 ^ 3 * (a1 ^ 3 - 27 * a3))) :
       Ideal.algebraMap_residueField_eq_zero.mpr h.1
     rw [triplingCoordinateHom_coord] at he
     change ι (quotientMap (curve a1 a3) (HY a1 a3)) = 0 at he
-    simpa only [quotientMap_HY, map_hy] using he
+    simpa only [quotientMap_HY, map_hy] using! he
   have hZ : hz (c a1) (c a3) x y z = 0 := by
     have he : ι (triplingCoordinateHom a1 a3 (coord (curve a1 a3) 2)) = 0 :=
       Ideal.algebraMap_residueField_eq_zero.mpr h.2
     rw [triplingCoordinateHom_coord] at he
     change ι (quotientMap (curve a1 a3) (HZ a1 a3)) = 0 at he
-    simpa only [quotientMap_HZ, map_hz] using he
+    simpa only [quotientMap_HZ, map_hz] using! he
   exact (hy_hz_ne_zero (c a1) (c a3) x y z hΔ' hF hpoint).elim
     (fun h => h hY) (fun h => h hZ)
 

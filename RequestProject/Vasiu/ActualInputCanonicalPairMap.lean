@@ -23,8 +23,8 @@ theorem inputCanonicalPairMap_comparison (a : (chosenOriginalSaturatedPrincipalC
     (inputProductPatchIso R i O A I a).hom ≫ inputCanonicalPairMap R i O A I a =
       (inputProductCover R i O A I).f a := by
   apply pullback.hom_ext
-  · simpa only [inputCanonicalPairMap, Category.assoc, pullback.map, pullback.lift_fst, pullback.lift_fst_assoc] using
+  · simpa only [inputCanonicalPairMap, Category.assoc, pullback.map, pullback.lift_fst, pullback.lift_fst_assoc] using!
       inputProductPatchIso_fst_inclusion R i O A I a
-  · simpa only [inputCanonicalPairMap, Category.assoc, pullback.map, pullback.lift_snd, pullback.lift_snd_assoc] using
+  · simpa only [inputCanonicalPairMap, Category.assoc, pullback.map, pullback.lift_snd, pullback.lift_snd_assoc] using!
       inputProductPatchIso_snd_inclusion R i O A I a
 end VasiuICM.TypedActualInputGlue

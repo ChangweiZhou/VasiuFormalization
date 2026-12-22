@@ -95,7 +95,7 @@ private lemma hasDerivAt_traj (L : PeriodPair) {a : ℂ} {s : ℝ}
     (h : a + (s : ℂ) ∉ L.lattice) :
     HasDerivAt (traj L a) (odeField L (traj L a s)) s := by
   have hline : HasDerivAt (fun s : ℝ => a + (s : ℂ)) 1 s := by
-    simpa using (Complex.ofRealCLM.hasDerivAt (x := s)).const_add a
+    simpa using! (Complex.ofRealCLM.hasDerivAt (x := s)).const_add a
   have h1 : HasDerivAt ℘[L] (℘'[L] (a + (s : ℂ))) (a + (s : ℂ)) := by
     have hh := ((L.analyticOnNhd_weierstrassP _ h).differentiableAt).hasDerivAt
     rwa [PeriodPair.deriv_weierstrassP] at hh
@@ -103,10 +103,10 @@ private lemma hasDerivAt_traj (L : PeriodPair) {a : ℂ} {s : ℝ}
     have hh := ((L.analyticOnNhd_derivWeierstrassP _ h).differentiableAt).hasDerivAt
     rwa [deriv_derivWeierstrassP h] at hh
   have c1 : HasDerivAt (fun s : ℝ => ℘[L] (a + (s : ℂ))) (℘'[L] (a + (s : ℂ))) s := by
-    simpa [Function.comp] using (h1.scomp s hline)
+    simpa [Function.comp] using! (h1.scomp s hline)
   have c2 : HasDerivAt (fun s : ℝ => ℘'[L] (a + (s : ℂ)))
       (6 * ℘[L] (a + (s : ℂ)) ^ 2 - L.g₂ / 2) s := by
-    simpa [Function.comp] using (h2.scomp s hline)
+    simpa [Function.comp] using! (h2.scomp s hline)
   exact c1.prodMk c2
 
 private lemma eventually_traj (L : PeriodPair) {a : ℂ} (ha : a ∉ L.lattice) {R : ℝ}
@@ -114,7 +114,7 @@ private lemma eventually_traj (L : PeriodPair) {a : ℂ} (ha : a ∉ L.lattice) 
     ∀ᶠ s : ℝ in 𝓝 (0 : ℝ),
       HasDerivAt (traj L a) (odeField L (traj L a s)) s ∧
         traj L a s ∈ closedBall (0 : ℂ × ℂ) R := by
-  have ha0 : a + ((0 : ℝ) : ℂ) ∉ L.lattice := by simpa using ha
+  have ha0 : a + ((0 : ℝ) : ℂ) ∉ L.lattice := by simpa using! ha
   have hoff : ∀ᶠ s : ℝ in 𝓝 (0 : ℝ), a + (s : ℂ) ∉ L.lattice := by
     have hcont : Continuous fun s : ℝ => a + (s : ℂ) := by fun_prop
     have hopen : IsOpen ((fun s : ℝ => a + (s : ℂ)) ⁻¹' ((L.lattice : Set ℂ)ᶜ)) :=
@@ -175,7 +175,7 @@ private lemma weierstrassP_translate_eventuallyEq (L : PeriodPair) {a t : ℂ}
   · exfalso
     have hc : Tendsto (fun s : ℝ => a + (s : ℂ)) (𝓝 (0 : ℝ)) (𝓝 a) := by
       have hcont : Continuous fun s : ℝ => a + (s : ℂ) := by fun_prop
-      simpa using hcont.tendsto 0
+      simpa using! hcont.tendsto 0
     have htend : Tendsto (fun s : ℝ => a + (s : ℂ)) (𝓝[≠] (0 : ℝ)) (𝓝[≠] a) := by
       refine tendsto_nhdsWithin_of_tendsto_nhds_of_eventually_within _
         (hc.mono_left nhdsWithin_le_nhds) ?_
@@ -207,7 +207,7 @@ private lemma isConnected_translationDomain (L : PeriodPair) (t : ℂ) :
   have hcount : (L.lattice : Set ℂ).Countable :=
     countable_of_Lindelof_of_discrete (X := L.lattice)
   have hcount' : ((fun z : ℂ => z + t) ⁻¹' (L.lattice : Set ℂ)).Countable :=
-    hcount.preimage (fun x y hxy => by simpa using hxy)
+    hcount.preimage (fun x y hxy => by simpa using! hxy)
   have hset : {z : ℂ | z ∉ L.lattice ∧ z + t ∉ L.lattice} =
       ((L.lattice : Set ℂ) ∪ ((fun z : ℂ => z + t) ⁻¹' (L.lattice : Set ℂ)))ᶜ := by
     ext z
@@ -239,13 +239,13 @@ theorem weierstrassP_translation_period (L : PeriodPair) {a t : ℂ}
     hanalytic.eqOn_zero_of_preconnected_of_eventuallyEq_zero
       (isConnected_translationDomain L t).isPreconnected haV hlocal
   -- near the origin, `℘` agrees with an analytic function, contradicting its pole
-  have hmt : -t ∉ L.lattice := fun h => ht (by simpa using neg_mem h)
+  have hmt : -t ∉ L.lattice := fun h => ht (by simpa using! neg_mem h)
   have hnear : ∀ᶠ w in 𝓝[≠] (0 : ℂ), ℘[L] w = ℘[L] (w - t) := by
     have h1' : ∀ᶠ w in 𝓝 (0 : ℂ), w - t ∉ L.lattice := by
       have hopen : IsOpen ((fun w : ℂ => w - t) ⁻¹' ((L.lattice : Set ℂ)ᶜ)) :=
         (isOpen_compl_lattice L).preimage (by fun_prop)
       have hmem : (0 : ℂ) ∈ (fun w : ℂ => w - t) ⁻¹' ((L.lattice : Set ℂ)ᶜ) := by
-        simpa using hmt
+        simpa using! hmt
       filter_upwards [hopen.mem_nhds hmem] with w hw using hw
     have h2' : ∀ᶠ w in 𝓝 (0 : ℂ), w ∉ (L.lattice : Set ℂ) \ {0} := by
       filter_upwards [L.compl_lattice_diff_singleton_mem_nhds 0] with w hw using hw
@@ -253,7 +253,7 @@ theorem weierstrassP_translation_period (L : PeriodPair) {a t : ℂ}
       self_mem_nhdsWithin] with w hw1 hw2 hw3
     have hw0 : w ≠ 0 := hw3
     have hwlat : w ∉ L.lattice := fun h => hw2 ⟨h, hw0⟩
-    have hmem : w - t ∈ V := ⟨hw1, by simpa using hwlat⟩
+    have hmem : w - t ∈ V := ⟨hw1, by simpa using! hwlat⟩
     have := hglobal hmem
     simp only [Pi.zero_apply, sub_add_cancel] at this
     linear_combination this
@@ -287,25 +287,25 @@ theorem weierstrassP_eq_iff (L : PeriodPair) {a b : ℂ}
       · exact Or.inr (by linear_combination h)
     rcases hcases with hd | hd
     · left
-      have hat : a + (b - a) ∉ L.lattice := by simpa using hb
+      have hat : a + (b - a) ∉ L.lattice := by simpa using! hb
       refine weierstrassP_translation_period L ha hat ?_ ?_
-      · simpa using hval
-      · simpa using hd
+      · simpa using! hval
+      · simpa using! hd
     · right
       -- use `-b` instead
-      have hnb : -b ∉ L.lattice := fun h => hb (by simpa using neg_mem h)
-      have hat : a + (-b - a) ∉ L.lattice := by simpa using hnb
+      have hnb : -b ∉ L.lattice := fun h => hb (by simpa using! neg_mem h)
+      have hat : a + (-b - a) ∉ L.lattice := by simpa using! hnb
       have h0 : ℘[L] (a + (-b - a)) = ℘[L] a := by
-        simpa [L.weierstrassP_neg b] using hval
+        simpa [L.weierstrassP_neg b] using! hval
       have h1 : ℘'[L] (a + (-b - a)) = ℘'[L] a := by
         have hneg := L.derivWeierstrassP_neg b
         have : ℘'[L] (-b) = ℘'[L] a := by rw [hneg, hd]; ring
-        simpa using this
+        simpa using! this
       have hmem := weierstrassP_translation_period L ha hat h0 h1
       have hneg : -(b + a) ∈ L.lattice := by
         have he : -b - a = -(b + a) := by ring
         rwa [he] at hmem
-      simpa using neg_mem hneg
+      simpa using! neg_mem hneg
   · rintro (h | h)
     · have hcoe : a + ((⟨b - a, h⟩ : L.lattice) : ℂ) = b := by
         show a + (b - a) = b
@@ -346,7 +346,7 @@ theorem weierstrassP_halfPeriod_values_pairwise_ne (L : PeriodPair) :
       ℘[L] (L.ω₂ / 2) ≠ ℘[L] ((L.ω₁ + L.ω₂) / 2) := by
   have h1 : L.ω₁ / 2 ∉ L.lattice := halfPeriod_notMem_lattice L
   have h2 : L.ω₂ / 2 ∉ L.lattice := by
-    simpa [inv_mul_eq_div] using L.ω₂_div_two_notMem_lattice
+    simpa [inv_mul_eq_div] using! L.ω₂_div_two_notMem_lattice
   have h3 : (L.ω₁ + L.ω₂) / 2 ∉ L.lattice := half_sum_notMem L
   refine ⟨?_, ?_, ?_⟩
   · intro hval
@@ -362,21 +362,21 @@ theorem weierstrassP_halfPeriod_values_pairwise_ne (L : PeriodPair) :
     · refine h2 ?_
       have he : L.ω₁ / 2 - (L.ω₁ + L.ω₂) / 2 = -(L.ω₂ / 2) := by ring
       rw [he] at h
-      simpa using neg_mem h
+      simpa using! neg_mem h
     · refine h2 ?_
       have he : L.ω₁ / 2 + (L.ω₁ + L.ω₂) / 2 = L.ω₂ / 2 + L.ω₁ := by ring
       rw [he] at h
-      simpa using sub_mem h L.ω₁_mem_lattice
+      simpa using! sub_mem h L.ω₁_mem_lattice
   · intro hval
     rcases (weierstrassP_eq_iff L h3 h2).mp hval with h | h
     · refine h1 ?_
       have he : L.ω₂ / 2 - (L.ω₁ + L.ω₂) / 2 = -(L.ω₁ / 2) := by ring
       rw [he] at h
-      simpa using neg_mem h
+      simpa using! neg_mem h
     · refine h1 ?_
       have he : L.ω₂ / 2 + (L.ω₁ + L.ω₂) / 2 = L.ω₁ / 2 + L.ω₂ := by ring
       rw [he] at h
-      simpa using sub_mem h L.ω₂_mem_lattice
+      simpa using! sub_mem h L.ω₂_mem_lattice
 
 /-! ### The zeros of `℘'` -/
 
@@ -385,8 +385,8 @@ theorem derivWeierstrassP_eq_zero_iff (L : PeriodPair) {z : ℂ} (hz : z ∉ L.l
     ℘'[L] z = 0 ↔ z + z ∈ L.lattice := by
   constructor
   · intro hzero
-    have hnz : -z ∉ L.lattice := fun h => hz (by simpa using neg_mem h)
-    have hat : -z + (z + z) ∉ L.lattice := by simpa [show -z + (z + z) = z by ring] using hz
+    have hnz : -z ∉ L.lattice := fun h => hz (by simpa using! neg_mem h)
+    have hat : -z + (z + z) ∉ L.lattice := by simpa [show -z + (z + z) = z by ring] using! hz
     have h0 : ℘[L] (-z + (z + z)) = ℘[L] (-z) := by
       rw [show -z + (z + z) = z by ring, L.weierstrassP_neg]
     have h1 : ℘'[L] (-z + (z + z)) = ℘'[L] (-z) := by

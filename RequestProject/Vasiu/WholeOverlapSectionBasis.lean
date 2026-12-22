@@ -53,7 +53,7 @@ theorem exists_wholeOverlapSectionBasis (K : Type u) [Field K]
         change g ⁻¹ᵁ O = X.basicOpen (chartPolynomialScalar K g i j hij Polynomial.X)
         rw [preimage_chart_coordinate_basicOpen K g i j hij, hO])
   letI : IsLocalization (Algebra.algebraMapSubmonoid B (Submonoid.powers a)) C := by
-    simpa only [Algebra.algebraMapSubmonoid, Submonoid.map_powers] using
+    simpa only [Algebra.algebraMapSubmonoid, Submonoid.map_powers] using!
       (inferInstance : IsLocalization.Away (g.app Ui a) C)
   let bHi : Module.Basis ι Hi B := b.mapCoeffs (chartPolynomialRingEquiv K i j hij)
     (fun _ _ => rfl)

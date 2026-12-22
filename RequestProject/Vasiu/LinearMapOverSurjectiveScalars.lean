@@ -14,7 +14,7 @@ def linearMapOverSurjectiveScalars (h : Function.Surjective (algebraMap P H))
   map_add' := L.map_add
   map_smul' a x := by
     obtain ⟨p, rfl⟩ := h a
-    simpa only [RingHom.id_apply, algebraMap_smul] using L.map_smul p x
+    simpa only [RingHom.id_apply, algebraMap_smul] using! L.map_smul p x
 
 @[simp] theorem linearMapOverSurjectiveScalars_apply
     (h : Function.Surjective (algebraMap P H)) (L : M →ₗ[P] N) (x : M) :

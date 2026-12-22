@@ -65,7 +65,7 @@ theorem exists_ringHom {C : Type u} [CommRing C] (I : Ideal A) (a : A) (v : A â†
   letI : Algebra A C := v.toAlgebra
   have hreg' : IsSMulRegular C a := by
     intro c c' h
-    exact hreg c c' (by simpa [Algebra.smul_def, RingHom.algebraMap_toAlgebra] using h)
+    exact hreg c c' (by simpa [Algebra.smul_def, RingHom.algebraMap_toAlgebra] using! h)
   have hI' : I.map (algebraMap A C) â‰¤ Ideal.span {algebraMap A C a} := by
     rw [Ideal.map_le_iff_le_comap]
     intro g hg

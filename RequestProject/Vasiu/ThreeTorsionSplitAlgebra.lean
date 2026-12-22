@@ -160,7 +160,7 @@ def gg (k : Fin 4) : D.Alg := D.xgen - D.am (D.xs k)
 theorem full_rel : D.gg 0 * D.gg 1 * D.gg 2 * D.gg 3 = 0 := by
   have h := D.prod_rel
   rw [Fin.prod_univ_four] at h
-  simpa only [gg] using h
+  simpa only [gg] using! h
 
 /-- The `k`-th Lagrange numerator. -/
 def Pfun : Fin 4 → D.Alg
@@ -312,7 +312,7 @@ theorem y_factor (k : Fin 4) :
   have hprod : D.am (D.ys k false) * D.am (D.ys k true)
       = -D.am (D.xs k) ^ 3 := by
     have := congrArg D.am (D.ys_mul k)
-    simpa only [am_mul, am_neg, am_pow] using this
+    simpa only [am_mul, am_neg, am_pow] using! this
   simp only [gg]
   linear_combination (-D.ygen) * hsum + hprod + D.curve_rel
 
@@ -552,7 +552,7 @@ theorem Phi_injective : Function.Injective D.Phi := by
     rw [D.idem_mul i z]
     have : D.evalPt i z = 0 := by
       have := congrFun hz i
-      simpa using this
+      simpa using! this
     rw [this, D.am_zero, zero_mul]
   rw [h1, Finset.sum_congr rfl (fun i _ => h2 i), Finset.sum_const_zero]
 
@@ -587,17 +587,17 @@ def mapData (φ : R →+* R') : TorsionData R' where
   a3 := φ D.a3
   xs k := φ (D.xs k)
   ys k s := φ (D.ys k s)
-  three_isUnit := by simpa only [map_ofNat] using D.three_isUnit.map φ
+  three_isUnit := by simpa only [map_ofNat] using! D.three_isUnit.map φ
   xs_sub_isUnit h := by
-    simpa only [map_sub] using (D.xs_sub_isUnit h).map φ
+    simpa only [map_sub] using! (D.xs_sub_isUnit h).map φ
   ys_sub_isUnit k := by
-    simpa only [map_sub] using (D.ys_sub_isUnit k).map φ
+    simpa only [map_sub] using! (D.ys_sub_isUnit k).map φ
   equation k s := by
     have h := congrArg φ (D.equation k s)
-    simpa only [map_add, map_mul, map_pow] using h
+    simpa only [map_add, map_mul, map_pow] using! h
   ys_sum k := by
     have h := congrArg φ (D.ys_sum k)
-    simpa only [map_add, map_mul, map_zero] using h
+    simpa only [map_add, map_mul, map_zero] using! h
 
 @[simp] theorem mapData_xs (φ : R →+* R') (k : Fin 4) :
     (D.mapData φ).xs k = φ (D.xs k) := rfl

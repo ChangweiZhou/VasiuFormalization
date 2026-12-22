@@ -39,7 +39,7 @@ theorem homogeneousQuotientLocalizedChartMap_denominator
     ((polynomialToQuotientChartLocalization I i).comp MvPolynomial.C)
     (fun j => polynomialToQuotientChartLocalization I i (MvPolynomial.X j)) i
     (IsLocalization.Away.algebraMap_isUnit (Ideal.Quotient.mk I (MvPolynomial.X i)))
-    n F (by simpa using hF)).trans (DFunLike.congr_fun heval F)
+    n F (by simpa using! hF)).trans (DFunLike.congr_fun heval F)
 
 /-- Literal zero in the localized polynomial quotient is exactly a power
 of the inverted coordinate times the homogeneous numerator lying in I. -/
@@ -68,10 +68,10 @@ theorem homogeneousQuotientLocalizedChartMap_eq_zero_iff
     obtain ⟨N,hN⟩ := s.property
     refine ⟨N,?_⟩
     apply Ideal.Quotient.eq_zero_iff_mem.mp
-    simpa only [map_mul,map_pow,hN] using hs
+    simpa only [map_mul,map_pow,hN] using! hs
   · rintro ⟨N,hN⟩
     refine ⟨⟨(Ideal.Quotient.mk I (MvPolynomial.X i))^N,⟨N,rfl⟩⟩,?_⟩
-    simpa only [map_mul,map_pow] using Ideal.Quotient.eq_zero_iff_mem.mpr hN
+    simpa only [map_mul,map_pow] using! Ideal.Quotient.eq_zero_iff_mem.mpr hN
 
 end VasiuICM
 #print axioms VasiuICM.homogeneousQuotientLocalizedChartMap_denominator

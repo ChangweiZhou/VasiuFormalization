@@ -65,7 +65,7 @@ theorem flat_localizedModule_of_flat {R₀ A : Type v} [CommRing R₀] [CommRing
     Module.Flat.iff_lTensor_exact.mp ‹Module.Flat R₀ M› hfg
   have hM' : Function.Exact (TensorProduct.AlgebraTensorModule.lTensor A M f)
       (TensorProduct.AlgebraTensorModule.lTensor A M g) := by
-    simpa only [TensorProduct.AlgebraTensorModule.coe_lTensor] using hM
+    simpa only [TensorProduct.AlgebraTensorModule.coe_lTensor] using! hM
   have key := IsLocalizedModule.map_exact p
       (TensorProduct.AlgebraTensorModule.rTensor R₀ N (LocalizedModule.mkLinearMap p M))
       (TensorProduct.AlgebraTensorModule.rTensor R₀ N' (LocalizedModule.mkLinearMap p M))
@@ -73,7 +73,7 @@ theorem flat_localizedModule_of_flat {R₀ A : Type v} [CommRing R₀] [CommRing
       (TensorProduct.AlgebraTensorModule.lTensor A M f)
       (TensorProduct.AlgebraTensorModule.lTensor A M g) hM'
   rw [IsLocalizedModule.map_lTensor, IsLocalizedModule.map_lTensor] at key
-  simpa only [TensorProduct.AlgebraTensorModule.coe_lTensor] using key
+  simpa only [TensorProduct.AlgebraTensorModule.coe_lTensor] using! key
 
 
 theorem hom_predicate_seam {Z Y : Scheme.{u}} (q : Z ⟶ Y) (U : Y.Opens)

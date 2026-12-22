@@ -39,7 +39,7 @@ def globalAdditionOpenCover :
         trivial
       rcases hp with h | h
       · have h' : p ∈ (atLeastOneAffineAdditionInclusion W).opensRange := by
-          simpa only [atLeastOneAffineAdditionInclusion, Scheme.Opens.opensRange_ι] using h
+          simpa only [atLeastOneAffineAdditionInclusion, Scheme.Opens.opensRange_ι] using! h
         obtain ⟨q, hq⟩ := Scheme.Hom.mem_opensRange.mp h'
         exact ⟨false, q, hq⟩
       · obtain ⟨q, hq⟩ := Scheme.Hom.mem_opensRange.mp h
@@ -91,7 +91,7 @@ theorem oneAffine_bothInfinity_agreement {T : Scheme.{u}}
     calc
       _ = k ≫ firstProjectiveAdditionSum W := by
         rw [← Category.assoc, ← hk, Category.assoc, atLeastOneAffineAdditionSum_first]
-      _ = _ := by simpa only [Category.assoc] using hc.symm
+      _ = _ := by simpa only [Category.assoc] using! hc.symm
   · let v := (C.pullback₁ l).f true
     let k := C.pullbackHom l true
     have hk : k ≫ secondProjectiveToAtLeastOneAffine W = v ≫ l := C.pullbackHom_map l true
@@ -110,7 +110,7 @@ theorem oneAffine_bothInfinity_agreement {T : Scheme.{u}}
     calc
       _ = k ≫ secondProjectiveAdditionSum W := by
         rw [← Category.assoc, ← hk, Category.assoc, atLeastOneAffineAdditionSum_second]
-      _ = _ := by simpa only [Category.assoc] using hc.symm
+      _ = _ := by simpa only [Category.assoc] using! hc.symm
 
 private def globalAdditionChartSum : ∀ i, (globalAdditionOpenCover W).X i ⟶ projectiveScheme W
   | false => atLeastOneAffineAdditionSum W

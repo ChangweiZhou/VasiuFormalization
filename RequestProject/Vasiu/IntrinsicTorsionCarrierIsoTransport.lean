@@ -15,7 +15,7 @@ variable {S : Scheme.{u}} (G H : CommGroupSchemeOver S) (n : ℕ)
 
 def torsionCarrierIsoMap : G.torsionCarrier n ⟶ H.torsionCarrier n :=
   pullback.map (G.mulByN n) G.one (H.mulByN n) H.one e.hom (𝟙 S) e.hom hn
-    (by simpa only [Category.id_comp] using hpoint)
+    (by simpa only [Category.id_comp] using! hpoint)
 
 instance torsionCarrierIsoMap_isIso : IsIso (G.torsionCarrierIsoMap H n e hpoint hn) := by
   unfold torsionCarrierIsoMap

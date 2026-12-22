@@ -14,7 +14,7 @@ open WeierstrassCurve StandardModularFineLevelThreeScheme PeriodLatticeRigidity
   have he := lattice_eq_scalePair_of_variableChange C hC
   have hm := mem_scalePair_iff (↑C.u⁻¹ : ℂ) (Units.ne_zero C.u⁻¹) K ((C.u : ℂ)*w)
   rw [←he] at hm
-  simpa only [←mul_assoc,Units.inv_mul,one_mul] using hm.symm
+  simpa only [←mul_assoc,Units.inv_mul,one_mul] using! hm.symm
 
  theorem affine_toPoint_of_variableChange {L K : PeriodPair}
     (C : VariableChange ℂ) (hC : C • L.weierstrassCurve = K.weierstrassCurve)

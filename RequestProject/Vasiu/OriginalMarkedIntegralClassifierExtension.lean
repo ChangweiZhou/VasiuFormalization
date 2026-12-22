@@ -61,7 +61,7 @@ theorem exists_originalMarked_integralClassifier_extension
       (M.baseChange (Spec.map (CommRingCat.ofHom k.toRingHom)))
       (M.localMarkedLiftSection _ P) (M.localMarkedLiftSection _ Q)
       (Spec.map (CommRingCat.ofHom phi.toRingHom)) e := by
-    simpa only [Iso.trans_refl] using
+    simpa only [Iso.trans_refl] using!
       originalGroundMarkedUniversalComparison_comp
         (M.baseChange (Spec.map (CommRingCat.ofHom (algebraMap R K))))
         (universalMarkedPullbackObject R0 phi)

@@ -14,7 +14,7 @@ theorem of_carrier_iso
   letI : ConnectedSpace ((pullback f t : Scheme.{u}) : Type u) := hf K t
   let m : pullback f t ⟶ pullback g t :=
     pullback.map f t g t e.inv (𝟙 _) (𝟙 _)
-      (by simpa using he.symm) (by simp)
+      (by simpa using! he.symm) (by simp)
   letI : IsIso m := by dsimp [m]; infer_instance
   exact m.surjective.connectedSpace m.continuous
 

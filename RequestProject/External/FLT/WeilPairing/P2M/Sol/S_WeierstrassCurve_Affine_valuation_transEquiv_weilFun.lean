@@ -53,9 +53,9 @@ theorem valuation_transEquiv_eq {P S : (W⁄K).Point} (hP : P ≠ 0) (hPS : P + 
         (placeOf W K P hP).valuation (W⁄K).FunctionField (transEquiv W K S f) ≤ 1 := by
     intro f hf
     have hf' : (placeOf W K (P + S) hPS).valuation (W⁄K).FunctionField f ≤ exp (-((0 : ℕ) : ℤ)) := by
-      simpa using hf
+      simpa using! hf
     by_cases hx : P.xc ≠ S.xc
-    · simpa using valuation_transEquiv_le W K hP hS hx hPS f 0 hf'
+    · simpa using! valuation_transEquiv_le W K hP hS hx hPS f 0 hf'
     · rw [not_ne_iff] at hx
       have hPS' : P = S := by
         rcases P with _ | @⟨a, b, hab⟩
@@ -68,7 +68,7 @@ theorem valuation_transEquiv_eq {P S : (W⁄K).Point} (hP : P ≠ 0) (hPS : P + 
         · subst hy; rfl
         · exact absurd (Point.add_of_Y_eq rfl hy) hPS
       subst hPS'
-      simpa using valuation_transEquiv_le_self W K hP hPS f 0 hf'
+      simpa using! valuation_transEquiv_le_self W K hP hPS f 0 hf'
   have key := Valuation.eq_comap_of_valuationSubring_le_comap
     (v := (placeOf W K P hP).valuation (W⁄K).FunctionField)
     (w := (placeOf W K (P + S) hPS).valuation (W⁄K).FunctionField)
@@ -149,7 +149,7 @@ open WeierstrassCurve.Affine.DivTau in
 theorem solution {F : Type*} {K : Type*} [Field F] [Field K] [Algebra F K] [DecidableEq K] [IsAlgClosed K] (W : WeierstrassCurve F) [W.IsElliptic] [IsDedekindDomain (W⁄K).CoordinateRing] {n : ℕ} (hn : (n : K) ≠ 0) (S : (W⁄K).Point) {T : (W⁄K).Point} (hT : (n : ℤ) • T = 0) (P : (W⁄K).Point) (hP : P ≠ 0) : (placeOf W K P hP).valuation (W⁄K).FunctionField (transEquiv W K S (weilFun W K n T)) = (if (n : ℤ) • (P + S) = T then exp (-1 : ℤ) else 1) / (if (n : ℤ) • (P + S) = 0 then exp (-1 : ℤ) else 1) := by
   by_cases hPS : P + S = 0
   ·
-    have hS : S ≠ 0 := by rintro rfl; exact hP (by simpa using hPS)
+    have hS : S ≠ 0 := by rintro rfl; exact hP (by simpa using! hPS)
     have hPe : P = -S := eq_neg_of_add_eq_zero_left hPS
     subst hPe
     rw [hPS, smul_zero, weilFun, map_div₀, map_div₀,

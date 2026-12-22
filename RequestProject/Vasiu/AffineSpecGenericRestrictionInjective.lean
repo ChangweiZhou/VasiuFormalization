@@ -19,7 +19,7 @@ theorem affineSpecMorphism_eq_of_fractionRestriction
   have hc : Spec.preimage s ≫ CommRingCat.ofHom (algebraMap R K) =
       Spec.preimage t ≫ CommRingCat.ofHom (algebraMap R K) := by
     apply Spec.map_injective
-    simpa only [Spec.map_comp,Spec.map_preimage] using h
+    simpa only [Spec.map_comp,Spec.map_preimage] using! h
   have hp : Spec.preimage s = Spec.preimage t := by
     apply CommRingCat.hom_ext
     apply RingHom.ext

@@ -38,7 +38,7 @@ theorem awayIntegralFiniteSupport_degree :
     rw [Units.val_mul, mul_mul_mul_comm, Units.inv_mul, mul_one]
   · have htv : t v=1 := by
       by_contra hn
-      exact hv (by simpa only [S, Set.Finite.mem_toFinset, Set.mem_setOf_eq] using hn)
+      exact hv (by simpa only [S, Set.Finite.mem_toFinset, Set.mem_setOf_eq] using! hn)
     obtain ⟨r,hr⟩ := rationalAwayFinitePrimeProduct_isUnit p S n v hv
     refine ⟨r⁻¹,?_⟩
     change t v = (↑r⁻¹ : v.val.adicCompletionIntegers ℚ) *

@@ -11,7 +11,7 @@ namespace VasiuICM
 /-- The actual pullback projection has exactly the desired open image. -/
 theorem openPullback_image_top {X S : Scheme.{u}} (p : X ⟶ S) (V : S.Opens) :
     (pullback.fst p V.ι) ''ᵁ (⊤ : (pullback p V.ι).Opens) = p ⁻¹ᵁ V := by
-  simpa only [Scheme.Hom.preimage_top, Scheme.Opens.ι_image_top] using
+  simpa only [Scheme.Hom.preimage_top, Scheme.Opens.ι_image_top] using!
     (IsOpenImmersion.image_preimage_eq_preimage_image_of_isPullback
       (IsPullback.of_hasPullback p V.ι).flip (⊤ : V.toScheme.Opens))
 

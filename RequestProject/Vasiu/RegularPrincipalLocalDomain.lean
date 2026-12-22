@@ -32,7 +32,7 @@ theorem exists_maximalIdeal_order_of_ne_zero (a : R) (ha : a ≠ 0) :
     exact (h (by trivial)).elim
   · refine ⟨n, ?_, ?_⟩
     · exact not_not.mp (Nat.find_min hex (by omega))
-    · simpa only [hN] using Nat.find_spec hex
+    · simpa only [hN] using! Nat.find_spec hex
 
 /-- Every nonzero local element is a power of the regular parameter times a unit. -/
 theorem eq_parameter_pow_mul_unit_of_ne_zero {t : R}

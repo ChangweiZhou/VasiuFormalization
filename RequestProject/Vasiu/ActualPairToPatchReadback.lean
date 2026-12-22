@@ -19,7 +19,7 @@ theorem pairProjection_eq_restriction_patch
     (hs : a ≫ l = r ≫ z) :
     Q ≫ pullback.fst (pullback.snd p d) l = r ≫ P := by
   apply pullback.hom_ext
-  · simpa only [Category.assoc, hPf] using hQf
+  · simpa only [Category.assoc, hPf] using! hQf
   · calc
       (Q ≫ pullback.fst _ _) ≫ pullback.snd p d =
           (Q ≫ pullback.snd (pullback.snd p d) l) ≫ l := by

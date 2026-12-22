@@ -18,7 +18,7 @@ variable {K : Type u} [Field K] [IsAlgClosed K] [DecidableEq K]
  def nativeKernelLabelSection (Q : W.toAffine.Point)
     (hQ : (affinePointToSection W Q).val ≫ g = yOriginSection V) :
     Spec (CommRingCat.of K) ⟶ pullback g (yOriginSection V) :=
-  pullback.lift (affinePointToSection W Q).val (𝟙 _) (by simpa using hQ)
+  pullback.lift (affinePointToSection W Q).val (𝟙 _) (by simpa using! hQ)
 
  @[reassoc] theorem nativeKernelLabelSection_fst (Q : W.toAffine.Point)
     (hQ : (affinePointToSection W Q).val ≫ g = yOriginSection V) :
@@ -56,7 +56,7 @@ theorem nativeKernel_openLabels_isIso [IsFinite g]
     apply affinePointToSection_injective W
     apply Subtype.ext
     have h := congrArg (fun r => r ≫ pullback.fst g (yOriginSection V)) hij
-    simpa only [l,nativeKernelLabelSection_fst] using h
+    simpa only [l,nativeKernelLabelSection_fst] using! h
   · intro p hp
     have hps : (p ≫ pullback.fst g (yOriginSection V)) ≫ structureMorphism W = 𝟙 _ := by
       calc

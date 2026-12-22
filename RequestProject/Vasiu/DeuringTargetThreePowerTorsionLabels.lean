@@ -21,9 +21,9 @@ local notation "S" => Spec (CommRingCat.of K)
 theorem deuringTarget_threePower_torsion_etale (h3 : IsUnit (3 : R)) (n : ℕ) :
     Etale ((projectiveCommGroupScheme ((targetCurve a b).baseChange K)).torsion (3 ^ n)).hom := by
   have hmap : algebraMap R K (3 : R) = (3 : K) := map_natCast (algebraMap R K) 3
-  have h3K : IsUnit (3 : K) := by simpa only [hmap] using h3.map (algebraMap R K)
+  have h3K : IsUnit (3 : K) := by simpa only [hmap] using! h3.map (algebraMap R K)
   apply projectiveCommGroupScheme_torsion_etale ((targetCurve a b).baseChange K) (3 ^ n)
-  simpa only [Nat.cast_pow, Nat.cast_ofNat] using h3K.pow n
+  simpa only [Nat.cast_pow, Nat.cast_ofNat] using! h3K.pow n
 
  theorem deuringTarget_threePower_torsionLabel_open (h3 : IsUnit (3 : R)) (n : ℕ)
     (A B : SchemeHomOver (𝟙 S) (projectiveCommGroupScheme ((targetCurve a b).baseChange K)).hom)

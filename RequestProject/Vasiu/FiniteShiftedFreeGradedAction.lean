@@ -15,7 +15,7 @@ instance shiftedFreePiece_gradedSMul : SetLike.GradedSMul 𝒜 (shiftedFreePiece
   smul_mem {i j} {a x} ha hx := by
     intro k
     change a * x k ∈ 𝒜 ((i+j)-d k)
-    simpa only [sub_eq_add_neg,add_assoc] using
+    simpa only [sub_eq_add_neg,add_assoc] using!
       (SetLike.GradedMul.mul_mem ha (hx k))
 
 end VasiuICM

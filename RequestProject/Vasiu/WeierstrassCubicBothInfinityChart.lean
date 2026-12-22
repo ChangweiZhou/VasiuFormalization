@@ -252,8 +252,8 @@ private def bothInfinityPairInclusion :
       pullback (structureMorphism W) (structureMorphism W) :=
   pullback.map _ _ _ _ (inputYChartInclusion W) (inputYChartInclusion W)
     (𝟙 (Spec (CommRingCat.of A)))
-    (by simpa only [Category.comp_id] using (inputYChartInclusion_over W).symm)
-    (by simpa only [Category.comp_id] using (inputYChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (inputYChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (inputYChartInclusion_over W).symm)
 
 private instance bothInfinityPairInclusion_isOpenImmersion :
     IsOpenImmersion (bothInfinityPairInclusion W) := by
@@ -548,9 +548,9 @@ def bothInfinityOriginPair : Spec (CommRingCat.of A) ⟶
 theorem bothInfinityOriginLift_factor :
     bothInfinityOriginLift W ≫ bothInfinityOpenInclusion W = bothInfinityOriginPair W := by
   apply pullback.hom_ext
-  · simpa only [Category.assoc, bothInfinityOriginPair, pullback.lift_fst] using
+  · simpa only [Category.assoc, bothInfinityOriginPair, pullback.lift_fst] using!
       bothInfinityOriginLift_fst W
-  · simpa only [Category.assoc, bothInfinityOriginPair, pullback.lift_snd] using
+  · simpa only [Category.assoc, bothInfinityOriginPair, pullback.lift_snd] using!
       bothInfinityOriginLift_snd W
 
 /-- Scheme-level specialization: the constructed addition sends (O,O) to O. -/

@@ -44,12 +44,12 @@ theorem originalLimit_geometric_exists_coherent_orbit
     calc
       (u ≫ originalPrescribedDrinfeldLimitProjection R i) ≫ a =
           ((u ≫ originalPrescribedDrinfeldLimitProjection R j) ≫ t) ≫ a := by
-        simpa only [t,Category.assoc] using
+        simpa only [t,Category.assoc] using!
           congrArg (fun f => (u ≫ f) ≫ a) hij.symm
       _ = ((u ≫ originalPrescribedDrinfeldLimitProjection R j) ≫
           originalReductionKernelMap R (i := (originalUnitDrinfeldLevelThree R).val)
             j.property (dvd_refl 3) (originalPrescribedDrinfeldAlgebra R j.val j.property) (C j)) ≫ t := by
-        simpa only [Category.assoc] using congrArg
+        simpa only [Category.assoc] using! congrArg
           (fun f => (u ≫ originalPrescribedDrinfeldLimitProjection R j) ≫ f) he.symm
       _ = (v ≫ originalPrescribedDrinfeldLimitProjection R j) ≫ t := by rw [hC j]
       _ = v ≫ originalPrescribedDrinfeldLimitProjection R i := by

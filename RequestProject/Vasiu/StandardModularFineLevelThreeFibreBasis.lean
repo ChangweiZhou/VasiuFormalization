@@ -111,7 +111,7 @@ theorem secondFibreSection_three_zsmul :
 /-- The `ℤ/3`-indexed multiples of a point killed by three. -/
 def zmodMultiples {G : Type*} [AddCommGroup G] (P : G) (h : (3 : ℤ) • P = 0) :
     ZMod 3 →+ G :=
-  ZMod.lift 3 ⟨zmultiplesHom G P, by simpa using h⟩
+  ZMod.lift 3 ⟨zmultiplesHom G P, by simpa using! h⟩
 
 @[simp] theorem zmodMultiples_intCast {G : Type*} [AddCommGroup G] (P : G)
     (h : (3 : ℤ) • P = 0) (k : ℤ) :
@@ -138,7 +138,7 @@ theorem fibreCoefficientMap_mem (p : ZMod 3 × ZMod 3) :
     intro a
     rw [nsmul_eq_mul, ZMod.natCast_self, zero_mul]
   have h3 : (3 : ℕ) • p = 0 :=
-    Prod.ext (by simpa using hz p.1) (by simpa using hz p.2)
+    Prod.ext (by simpa using! hz p.1) (by simpa using! hz p.2)
   rw [mem_fibreThreeTorsion, ← map_nsmul, h3, map_zero]
 
 /-- **Injectivity of the coefficient map**, i.e. the independence of the two

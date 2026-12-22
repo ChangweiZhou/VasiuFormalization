@@ -26,10 +26,10 @@ theorem finiteCoordinateReduction_kernel [Fintype l] [Fintype t] :
       cases i with
       | inl i =>
           have h := congrArg (fun z : (l → B) × (t → B) => z.1 i) hzero
-          simpa [b,finiteCoordinateReduction] using h
+          simpa [b,finiteCoordinateReduction] using! h
       | inr i =>
           have h := congrArg (fun z : (l → B) × (t → B) => z.2 i) hzero
-          simpa [b,finiteCoordinateReduction] using h
+          simpa [b,finiteCoordinateReduction] using! h
     · trivial
   · change RingHom.ker f • (⊤ : Submodule A ((l → A) × (t → A))) ≤ _
     apply Submodule.smul_le.mpr

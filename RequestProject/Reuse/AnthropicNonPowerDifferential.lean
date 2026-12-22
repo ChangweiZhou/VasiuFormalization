@@ -79,7 +79,7 @@ theorem KaehlerDifferential.D_ne_zero_of_forall_pow_ne
     intro b hb
     apply hy
     have hb' : ((b : F) : k) ^ p = y ^ p := by
-      have := congrArg (fun z : F => (z : k)) hb; simpa using this
+      have := congrArg (fun z : F => (z : k)) hb; simpa using! this
     rw [← frobenius_def, ← frobenius_def] at hb'
     rw [← frobenius_inj k p hb']
     exact b.2

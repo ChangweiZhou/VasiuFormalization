@@ -16,14 +16,14 @@ def faithfullyFlatIdealMapOrderEmbedding : Ideal A ↪o Ideal B where
   inj' := by
     intro I J h
     have hc := congrArg (Ideal.comap (algebraMap A B)) h
-    simpa only [Ideal.comap_map_eq_self_of_faithfullyFlat] using hc
+    simpa only [Ideal.comap_map_eq_self_of_faithfullyFlat] using! hc
   map_rel_iff' := by
     intro I J
     constructor
     · intro h
       change I.map (algebraMap A B) ≤ J.map (algebraMap A B) at h
       have hc := Ideal.comap_mono (f := algebraMap A B) h
-      simpa only [Ideal.comap_map_eq_self_of_faithfullyFlat] using hc
+      simpa only [Ideal.comap_map_eq_self_of_faithfullyFlat] using! hc
     · intro h
       exact Ideal.map_mono h
 

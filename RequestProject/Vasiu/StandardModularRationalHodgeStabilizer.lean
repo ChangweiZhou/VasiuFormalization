@@ -43,7 +43,7 @@ theorem rationalPoint_eq_integralMatrixPoint_of_mem
     (rationalToFiniteAdeles_mem_standardLevel_iff_exists_integral q).mp hq
   refine ⟨z, ?_⟩
   apply (GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) ℚ).injective
-  simpa [integralMatrixPoint] using hz.symm
+  simpa [integralMatrixPoint] using! hz.symm
 
 /-- The rational stabilizer of the represented full level is exactly the
 image of the actual integral matrix group. -/

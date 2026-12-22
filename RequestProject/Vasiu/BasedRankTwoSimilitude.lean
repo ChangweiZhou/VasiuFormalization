@@ -75,17 +75,17 @@ theorem basisPairing_isUnit
   obtain ⟨x, hx⟩ := hform.perfect.2 (e.coord 1)
   have hx1 := LinearMap.congr_fun hx (e 1)
   have hone : form x (e 1) = 1 := by
-    simpa [alternatingPairingMap_apply] using hx1
+    simpa [alternatingPairingMap_apply] using! hx1
   have hmul : e.repr x 0 * form (e 0) (e 1) = 1 := by
     have hsum : e.repr x 0 • e 0 + e.repr x 1 • e 1 = x := by
-      simpa only [Fin.sum_univ_two] using e.sum_repr x
+      simpa only [Fin.sum_univ_two] using! e.sum_repr x
     calc
       e.repr x 0 * form (e 0) (e 1) =
           form (e.repr x 0 • e 0 + e.repr x 1 • e 1) (e 1) := by
             simp [hform.isAlt]
       _ = form x (e 1) := by rw [hsum]
       _ = 1 := hone
-  exact isUnit_of_dvd_one ⟨e.repr x 0, by simpa [mul_comm] using hmul.symm⟩
+  exact isUnit_of_dvd_one ⟨e.repr x 0, by simpa [mul_comm] using! hmul.symm⟩
 
 /-- Scalar extension of the actual based form, written in basis coordinates. -/
 noncomputable def coordinateFormBaseChange
@@ -115,7 +115,7 @@ noncomputable def pointsHom
     have hc' : standardSymplecticOn A (pointsLinearEquiv R A g x)
           (pointsLinearEquiv R A g y) =
         (c : A) * standardSymplecticOn A x y := by
-      simpa [StandardModularZariskiClosure.pointsToSimilitudes] using hc x y
+      simpa [StandardModularZariskiClosure.pointsToSimilitudes] using! hc x y
     rw [hc']
     ring⟩
   map_one' := by

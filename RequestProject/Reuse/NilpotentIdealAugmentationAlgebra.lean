@@ -62,7 +62,7 @@ theorem lift_injOn_augmentation :
   have hab : (a : B) = (b : B) := by
     change lift A B J (a : Unitization A J) =
       lift A B J (b : Unitization A J) at hxy
-    simpa only [lift_coe] using hxy
+    simpa only [lift_coe] using! hxy
   exact congrArg (fun z : J => (z : Unitization A J)) (Subtype.ext hab)
 
 /-- Preserve the supplied positive nilpotence exponent exactly. -/

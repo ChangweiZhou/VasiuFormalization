@@ -59,7 +59,7 @@ theorem exists_identityDivisor_orderThree_supported_globalProj
       if_neg (by decide : (2 : Fin 3) ≠ 1)] using hyD
   have h0 : M.presheaf.map (homOfLE (show C ≤ ⊤ from le_top)).op (s 0) =
       Hom.app (A.unitToIdentityDivisor 3) C (1 : Γ(A.carrier,C)) := by
-    simpa only [s,identityDivisorOrderThreeSections,if_pos rfl] using
+    simpa only [s,identityDivisorOrderThreeSections,if_pos rfl] using!
       A.identityDivisor_unit_global_restrict 3 C
   let φD := framedThreeSectionsLocalProj A.hom M s D.1 _ hD 2 rfl
   let φC := framedThreeSectionsLocalProj A.hom M s C _ hC 0 h0

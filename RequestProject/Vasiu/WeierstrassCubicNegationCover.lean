@@ -52,7 +52,7 @@ private theorem x_mem_of_z_mem (p : projectiveScheme W)
   simp only [WeierstrassCurve.Projective.polynomial, map_add, map_sub, map_mul,
     map_pow, map_zero, hzq, zero_pow (by decide : 2 ≠ 0),
     zero_pow (by decide : 3 ≠ 0), mul_zero, add_zero, zero_sub, neg_eq_zero] at h
-  simpa only [map_pow, coord] using h
+  simpa only [map_pow, coord] using! h
 
 /-- The actual invariant denominators give an open cover, in every characteristic. -/
 theorem negation_basicOpen_cover :
@@ -75,7 +75,7 @@ theorem negation_basicOpen_cover :
     exact hm.resolve_left (fun hny => by
       apply hy
       have ht := p.asHomogeneousIdeal.toIdeal.neg_mem hny
-      simpa only [neg_neg] using ht)
+      simpa only [neg_neg] using! ht)
   have hxq : Ideal.Quotient.mk p.asHomogeneousIdeal.toIdeal (coord W 0) = 0 :=
     Ideal.Quotient.eq_zero_iff_mem.mpr hx
   have hzq : Ideal.Quotient.mk p.asHomogeneousIdeal.toIdeal (coord W 2) = 0 :=

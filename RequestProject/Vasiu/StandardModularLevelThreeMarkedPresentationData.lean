@@ -94,9 +94,9 @@ theorem marking_isLevelPStructure : IsLevelPStructure p.curve 3 p.marking where
       p.b_formula p.level_relation).2
     linear_combination h
   isUnit_indepElt_PQ := by
-    simpa only [marking, indepElt_three, sub_zero] using p.d_isUnit
+    simpa only [marking, indepElt_three, sub_zero] using! p.d_isUnit
   isUnit_indepElt_QP := by
-    simpa only [marking, indepElt_three, zero_sub] using p.d_isUnit.neg
+    simpa only [marking, indepElt_three, zero_sub] using! p.d_isUnit.neg
 
 theorem marking_isNormalForm : IsNormalForm 3 p.curve p.marking := by
   rw [isNormalForm_three]

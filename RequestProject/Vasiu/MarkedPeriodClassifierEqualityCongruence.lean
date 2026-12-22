@@ -40,10 +40,10 @@ open StandardModularFineLevelThreeScheme WeierstrassCurve
   refine ⟨C,hC,?_,?_⟩
   · have h := thirdPeriod_variableChange_lattice_congruence J K C hC
       1 0 1 0 x0 y0 x0' y0' hP hP' hp hp' hcx0 hcy0
-    simpa only [Int.cast_one,Int.cast_zero,zero_mul,add_zero,mul_one] using h
+    simpa only [Int.cast_one,Int.cast_zero,zero_mul,add_zero,mul_one] using! h
   · have h := thirdPeriod_variableChange_lattice_congruence J K C hC
       0 1 0 1 x1 y1 x1' y1' hQ hQ' hq hq' hcx1 hcy1
-    simpa only [Int.cast_one,Int.cast_zero,one_mul,zero_add] using h
+    simpa only [Int.cast_one,Int.cast_zero,one_mul,zero_add] using! h
 
 end VasiuICM.StandardModularPeriodUniformization
 #print axioms VasiuICM.StandardModularPeriodUniformization.exists_variableChange_congruence_of_markedPeriodClassifyingMap_eq

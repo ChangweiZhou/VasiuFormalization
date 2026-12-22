@@ -13,7 +13,7 @@ namespace VasiuICM.WeierstrassCubic
 
 theorem nativeCyclicUpperDegreeUnit {R : Type} [CommRing R]
     (d N : ℕ) (hunit : IsUnit ((d*N : ℕ) : R)) : IsUnit (d : R) := by
-  have hm : IsUnit ((d : R)*(N : R)) := by simpa only [Nat.cast_mul] using hunit
+  have hm : IsUnit ((d : R)*(N : R)) := by simpa only [Nat.cast_mul] using! hunit
   exact isUnit_of_mul_isUnit_left hm
 
 theorem nativeCyclicUpperBasis_target_noetherian

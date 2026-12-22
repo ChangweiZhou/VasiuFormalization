@@ -24,7 +24,7 @@ theorem classifierProjection_cartesian :
     (Spec.map (CommRingCat.ofHom (classifierAlgHom R0 M).toRingHom))).of_iso'
     (classifierPullbackIso R0 M) (Iso.refl _) (Iso.refl _) (Iso.refl _)
   · simp only [classifierProjection,Iso.refl_hom,Category.comp_id]
-  · simpa only [Iso.refl_hom,Category.comp_id] using (classifierPullbackIso_spec R0 M).1
+  · simpa only [Iso.refl_hom,Category.comp_id] using! (classifierPullbackIso_spec R0 M).1
   · simp only [Iso.refl_hom,Category.id_comp,Category.comp_id]
     rfl
   · simp only [Iso.refl_hom,Category.id_comp,Category.comp_id]

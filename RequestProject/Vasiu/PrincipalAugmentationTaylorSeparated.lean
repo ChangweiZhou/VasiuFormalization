@@ -55,7 +55,7 @@ theorem principalAugmentationTaylor_injective
   have hzero : principalAugmentationTaylor σ ht hI (x - y) = 0 := by
     rw [map_sub, hxy, sub_self]
   have h := congrArg (PowerSeries.coeff n) hzero
-  simpa only [principalAugmentationTaylor_coeff, map_zero] using h
+  simpa only [principalAugmentationTaylor_coeff, map_zero] using! h
 
 /-- The actual regular parameter has formal expansion X. -/
 theorem principalAugmentationTaylor_parameter :
@@ -72,10 +72,10 @@ theorem principalAugmentationTaylor_parameter :
   | succ n =>
       rw [principalAugmentationTaylorCoefficient_succ]
       have hD : principalAugmentationDividedRemainder σ ht hI t = 1 := by
-        simpa only [mul_one] using principalAugmentationDividedRemainder_parameter_mul σ ht hI (1 : C)
+        simpa only [mul_one] using! principalAugmentationDividedRemainder_parameter_mul σ ht hI (1 : C)
       rw [hD]
       have h := principalAugmentationTaylorCoefficient_constant σ ht hI n (1 : B)
-      simpa only [map_one, Nat.add_eq_right] using h
+      simpa only [map_one, Nat.add_eq_right] using! h
 
 end VasiuICM
 

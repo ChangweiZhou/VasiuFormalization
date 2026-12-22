@@ -24,7 +24,7 @@ private theorem nativeComponent_outer :
 private def nativeComponentToTotal : pullback pa va ⟶ pullback p beta :=
   pullback.lift (pullback.fst pa va ≫ ia) (pullback.snd pa va ≫ ka)
     (by
-      simpa only [Category.assoc] using
+      simpa only [Category.assoc] using!
         (nativeComponent_outer p beta ia pa ca ka va hpatch H).w)
 
 private theorem nativeComponentToTotal_fst :
@@ -65,7 +65,7 @@ def nativeCoverComponentIso :
         pullback.fst (pullback.fst p beta) ia ≫ pullback.snd p beta := by
   have h := congrArg (fun f => f ≫ pullback.snd p beta)
     (nativeComponent_isPullback p beta ia pa ca ka va hpatch H).isoPullback_inv_fst
-  simpa only [Category.assoc, nativeComponentToTotal_snd] using h
+  simpa only [Category.assoc, nativeComponentToTotal_snd] using! h
 
 end VasiuICM
 #print axioms VasiuICM.nativeCoverComponentIso

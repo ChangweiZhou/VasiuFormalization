@@ -21,7 +21,7 @@ theorem localizedX_transcendental : Transcendental K (localizedX a b) := by
     change Transcendental K (algebraMap K[X] A (X : K[X]))
     exact (transcendental_algebraMap_iff (R := K) hf).mpr (Polynomial.transcendental_X K)
   have hreg : IsRegular (affineX (sourceCurve a b)) := by
-    simpa only [map_zero, sub_zero] using affineX_sub_base_isRegular (sourceCurve a b) 0
+    simpa only [map_zero, sub_zero] using! affineX_sub_base_isRegular (sourceCurve a b) 0
   have hi : Function.Injective (algebraMap A (LocalizedSource a b)) :=
     IsLocalization.injective (M := Submonoid.powers (affineX (sourceCurve a b))) _
       (Submonoid.powers_le.mpr hreg.mem_nonZeroDivisors)
@@ -54,7 +54,7 @@ theorem outputX_transcendental : Transcendental K (outputX a b) := by
   let A := AffineCoordinateRing (sourceCurve a b)
   letI : IsDomain A := inferInstanceAs (IsDomain (sourceCurve a b).toAffine.CoordinateRing)
   have hreg : IsRegular (affineX (sourceCurve a b)) := by
-    simpa only [map_zero, sub_zero] using affineX_sub_base_isRegular (sourceCurve a b) 0
+    simpa only [map_zero, sub_zero] using! affineX_sub_base_isRegular (sourceCurve a b) 0
   letI : IsDomain (LocalizedSource a b) :=
     IsLocalization.isDomain_of_le_nonZeroDivisors (M := Submonoid.powers (affineX (sourceCurve a b)))
       (LocalizedSource a b) (Submonoid.powers_le.mpr hreg.mem_nonZeroDivisors)

@@ -24,7 +24,7 @@ theorem degreeDiagonal_eq_weightedDiagonalTwo {n : ℕ} (d : ℕ) :
       (awayIntegralMatrixResidue p hp n hn hnp
           (awayPrincipalThreeIntegralMatrixHom p hp g)).val *
         DrinfeldMatrixIndex.degreeDiagonal d := by
-  simpa only [degreeDiagonal_eq_weightedDiagonalTwo] using
+  simpa only [degreeDiagonal_eq_weightedDiagonalTwo] using!
     originalPrincipalThree_weightedDiagonal_residue p hp d g g' n hn hnp h
 
  theorem originalPrincipalThree_weightedLabel_inverse_relation
@@ -39,7 +39,7 @@ theorem degreeDiagonal_eq_weightedDiagonalTwo {n : ℕ} (d : ℕ) :
       ((awayIntegralMatrixResidue p hp n hn hnp
           (awayPrincipalThreeIntegralMatrixHom p hp g))⁻¹).val *
         DrinfeldMatrixIndex.degreeDiagonal d := by
-  simpa only [degreeDiagonal_eq_weightedDiagonalTwo] using
+  simpa only [degreeDiagonal_eq_weightedDiagonalTwo] using!
     originalPrincipalThree_weightedDiagonal_inverse_residue p hp d g g' n hn hnp h
 
 end VasiuICM

@@ -695,7 +695,7 @@ theorem bounded_additive_matrix_family_eq_truncatedExp_after_map
     (hfac : ∀ i < p, IsUnit ((i.factorial : ℕ) : R))
     {S : Type uS} [CommRing S] (f : R →+* S) (t : R) :
     (F.eval t).map f =
-      rootMatrixExp p (fun i hi => by simpa using (hfac i hi).map f)
+      rootMatrixExp p (fun i hi => by simpa using! (hfac i hi).map f)
         (X.map f) (f t) := by
   rw [bounded_additive_matrix_family_eq_truncatedExp F X hp hadd hone hdiff hfac]
   exact rootMatrixExp_map f hfac X t
@@ -748,12 +748,12 @@ theorem bounded_additive_coeff_eq_truncatedExp_coeff_after_map
     (hfac : ∀ i < p, IsUnit ((i.factorial : ℕ) : R))
     {A : Type uA} [CommRing A] (f : R →+* A) (k : Fin p) :
     (F.coeff k).map f =
-      factorialInverseCoefficient (fun i hi => by simpa using (hfac i hi).map f) k •
+      factorialInverseCoefficient (fun i hi => by simpa using! (hfac i hi).map f) k •
         (X.map f) ^ (k : ℕ) := by
   exact bounded_additive_coeff_eq_truncatedExp_coeff (F.mapFamily f) (X.map f) hp
     (mapFamily_isAdditive F hadd f) (mapFamily_isUnital F hone f)
     (mapFamily_differentialIs F X hdiff f)
-    (fun i hi => by simpa using (hfac i hi).map f) k
+    (fun i hi => by simpa using! (hfac i hi).map f) k
 
 /-- **Full arbitrary-extension-parameter identification in the corrected AE.3
 bounded-family argument.** -/
@@ -765,7 +765,7 @@ theorem bounded_additive_evalOver_eq_truncatedExp
     (A : Type uA) [CommRing A] [Algebra R A] (t : A) :
     F.evalOver A t =
       rootMatrixExp p (fun i hi => by
-        simpa using (hfac i hi).map (algebraMap R A))
+        simpa using! (hfac i hi).map (algebraMap R A))
         (X.map (algebraMap R A)) t := by
   unfold evalOver rootMatrixExp
   simp_rw [bounded_additive_coeff_eq_truncatedExp_coeff_after_map F X hp hadd hone hdiff hfac]

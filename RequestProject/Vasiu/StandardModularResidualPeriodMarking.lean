@@ -189,7 +189,7 @@ theorem integral_thirdPeriodArgument (z : IntegralMatrixGL2) (J : HodgeDomain) (
   have hperiod' : period K =
       ((z 0 0 : ℂ) * period J - (z 0 1 : ℂ)) /
         ((z 1 1 : ℂ) - (z 1 0 : ℂ) * period J) := by
-    simpa [K, hmatrix, integralMatrixToReals] using hperiod
+    simpa [K, hmatrix, integralMatrixToReals] using! hperiod
   have hden : (z 1 1 : ℂ) - (z 1 0 : ℂ) * period J ≠ 0 := by
     intro h
     have hz : period K = 0 := by rw [hperiod', h]; simp

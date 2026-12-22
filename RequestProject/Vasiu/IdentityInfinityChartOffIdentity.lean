@@ -46,7 +46,7 @@ theorem infinityChart_preimage_off_identity
   have hpoint : g p = origin K := by rw [← hs']; exact hs
   apply origin_not_mem_oneChart K
   change g p ∈ Proj.basicOpen (P1Grading K) (Xc 1) at hp
-  simpa only [hpoint] using hp
+  simpa only [hpoint] using! hp
 
 end VasiuICM.AbelianSchemeCore
 #print axioms VasiuICM.ProjectiveLine.origin_not_mem_oneChart

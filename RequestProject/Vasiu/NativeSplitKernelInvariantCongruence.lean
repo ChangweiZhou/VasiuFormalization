@@ -40,7 +40,7 @@ theorem splitKernel_invariant_congruence
   have hmap : v ≫ C.f i = u ≫ k := C.pullbackHom_map k i
   have hd : v ≫ (P i).val = u ≫ (x*y⁻¹).left := by
     have h := congrArg (fun a => a ≫ G.torsionIncl n) hmap
-    simpa only [Category.assoc, hi, hk] using h
+    simpa only [Category.assoc, hi, hk] using! h
   have hbase : v = u ≫ U.hom := by
     have hP : (P i).val ≫ G.hom = 𝟙 (Spec (CommRingCat.of R)) :=
       (P i).property
@@ -62,7 +62,7 @@ theorem splitKernel_invariant_congruence
     (j ≫ x) (j ≫ y) hdloc
   change (u ≫ x.left) ≫ f = (u ≫ y.left) ≫ f at hlocal
   change u ≫ (x.left ≫ f) = u ≫ (y.left ≫ f)
-  simpa only [Category.assoc] using hlocal
+  simpa only [Category.assoc] using! hlocal
 
 end VasiuICM.CommGroupSchemeOver
 #print axioms VasiuICM.CommGroupSchemeOver.splitKernel_invariant_congruence

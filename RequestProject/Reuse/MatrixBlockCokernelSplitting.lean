@@ -60,12 +60,12 @@ theorem matrixBlockOneProjection_ker (B : Matrix ι ι A) :
     ext i
     cases i with
     | inl i => simp
-    | inr i => simpa using congrFun hy i
+    | inr i => simpa using! congrFun hy i
   · rintro ⟨y, hy⟩
     refine ⟨y ∘ Sum.inr, ?_⟩
     ext i
     have h := congrFun hy (Sum.inr i)
-    simpa [Matrix.mulVecLin, Matrix.fromBlocks_mulVec] using h
+    simpa [Matrix.mulVecLin, Matrix.fromBlocks_mulVec] using! h
 
 theorem matrixBlockScalarProjection_ker (E : A) (B : Matrix ι ι A) :
     LinearMap.ker (matrixBlockScalarProjection A ι E B) =
@@ -82,18 +82,18 @@ theorem matrixBlockScalarProjection_ker (E : A) (B : Matrix ι ι A) :
     rw [Matrix.fromBlocks_mulVec]
     ext i
     cases i with
-    | inl i => cases i; simpa [Matrix.smul_mulVec] using ha.symm
-    | inr i => simpa using congrFun hy i
+    | inl i => cases i; simpa [Matrix.smul_mulVec] using! ha.symm
+    | inr i => simpa using! congrFun hy i
   · rintro ⟨y, hy⟩
     constructor
     · apply Ideal.mem_span_singleton.mpr
       refine ⟨y (Sum.inl PUnit.unit), ?_⟩
       have h := congrFun hy (Sum.inl PUnit.unit)
-      simpa [Matrix.mulVecLin, Matrix.fromBlocks_mulVec, Matrix.smul_mulVec] using h.symm
+      simpa [Matrix.mulVecLin, Matrix.fromBlocks_mulVec, Matrix.smul_mulVec] using! h.symm
     · refine ⟨y ∘ Sum.inr, ?_⟩
       ext i
       have h := congrFun hy (Sum.inr i)
-      simpa [Matrix.mulVecLin, Matrix.fromBlocks_mulVec] using h
+      simpa [Matrix.mulVecLin, Matrix.fromBlocks_mulVec] using! h
 
 def matrixBlockOneCokernelEquiv (B : Matrix ι ι A) :
     matrixBlockCokernel A (PUnit ⊕ ι) (Matrix.fromBlocks (1 : Matrix PUnit PUnit A) 0 0 B)

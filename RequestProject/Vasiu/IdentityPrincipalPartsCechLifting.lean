@@ -120,7 +120,7 @@ theorem identityPrincipalParts_lift_iff_cech_coboundary
       · exact hxy
       · have hrev := congrArg (L.presheaf.map
           (homOfLE (show V ⊓ U ≤ U ⊓ V from le_inf inf_le_right inf_le_left)).op) hxy
-        simpa only [Scheme.Modules.RGlue.res_res] using hrev.symm
+        simpa only [Scheme.Modules.RGlue.res_res] using! hrev.symm
       · rfl
     obtain ⟨w, hw, _⟩ := F.existsUnique_gluing' cover T
       (fun i => homOfLE (hle i)) hcov t ht

@@ -73,7 +73,7 @@ instance isIso_trivial_torsionStruct (k : ℕ) :
   have hcond : (CommGroupSchemeOver.trivial S).torsionIncl k
       = (CommGroupSchemeOver.trivial S).torsionStruct k := by
     have h := (CommGroupSchemeOver.trivial S).torsionIncl_comp_mulByN k
-    simpa [CommGroupSchemeOver.trivial_mulByN] using h
+    simpa [CommGroupSchemeOver.trivial_mulByN] using! h
   rw [← hcond]
   exact (inferInstance : IsIso (PDivisibleGroup.trivialTorsionIso S k).inv)
 

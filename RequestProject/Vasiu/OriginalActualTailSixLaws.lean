@@ -22,20 +22,20 @@ variable {A : AbelianSchemeCore (Spec (.of (originalPrescribedDrinfeldLimitRing 
 private theorem originalOne_readback :
     (actualTailSpecCone O0 b).π.app j ≫ O.one =
       A.one ≫ originalToActualTailStage A p0 e j := by
-  simpa only [originalToActualTailStage,Category.assoc] using O.one_full_readback
+  simpa only [originalToActualTailStage,Category.assoc] using! O.one_full_readback
 
 private theorem originalInv_readback :
     originalToActualTailStage A p0 e j ≫ O.inv =
       A.inv ≫ originalToActualTailStage A p0 e j := by
   have h := congrArg (fun f => e.inv ≫ f) O.inv_full_readback
-  simpa only [originalToActualTailStage,Category.assoc,Iso.inv_hom_id_assoc] using h
+  simpa only [originalToActualTailStage,Category.assoc,Iso.inv_hom_id_assoc] using! h
 
 theorem one_mul :
     oneSectionLift (pullback.snd p0 ((actualTailSpecStructure O0 b).app j))
       O.one O.one_hom ≫ O.mul = 𝟙 _ := by
   letI := originalToActualTailStage_epi A p0 e j
   apply (cancel_epi (originalToActualTailStage A p0 e j)).mp
-  simpa only [Category.comp_id,Category.assoc] using
+  simpa only [Category.comp_id,Category.assoc] using!
     A.originalToStage_leftUnit_word
       (p := pullback.snd p0 ((actualTailSpecStructure O0 b).app j))
       (b := (actualTailSpecCone O0 b).π.app j)
@@ -50,7 +50,7 @@ theorem mul_one :
       O.one O.one_hom ≫ O.mul = 𝟙 _ := by
   letI := originalToActualTailStage_epi A p0 e j
   apply (cancel_epi (originalToActualTailStage A p0 e j)).mp
-  simpa only [Category.comp_id,Category.assoc] using
+  simpa only [Category.comp_id,Category.assoc] using!
     A.originalToStage_rightUnit_word
       (p := pullback.snd p0 ((actualTailSpecStructure O0 b).app j))
       (b := (actualTailSpecCone O0 b).π.app j)
@@ -65,7 +65,7 @@ theorem inv_mul_cancel :
       O.inv O.inv_hom ≫ O.mul = pullback.snd _ _ ≫ O.one := by
   letI := originalToActualTailStage_epi A p0 e j
   apply (cancel_epi (originalToActualTailStage A p0 e j)).mp
-  simpa only [Category.assoc] using
+  simpa only [Category.assoc] using!
     A.originalToStage_leftInverse_word
       (p := pullback.snd p0 ((actualTailSpecStructure O0 b).app j))
       (b := (actualTailSpecCone O0 b).π.app j)
@@ -80,7 +80,7 @@ theorem mul_inv_cancel :
       O.inv O.inv_hom ≫ O.mul = pullback.snd _ _ ≫ O.one := by
   letI := originalToActualTailStage_epi A p0 e j
   apply (cancel_epi (originalToActualTailStage A p0 e j)).mp
-  simpa only [Category.assoc] using
+  simpa only [Category.assoc] using!
     A.originalToStage_rightInverse_word
       (p := pullback.snd p0 ((actualTailSpecStructure O0 b).app j))
       (b := (actualTailSpecCone O0 b).π.app j)

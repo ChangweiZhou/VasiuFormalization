@@ -57,7 +57,7 @@ theorem exists_originalActualStage_schemeModel
     simp only [p,c,L.pairLabel_readback,L.chartLabel_readback]
   have ht (x y z : L.cover.I₀) : (L.W (t x y z)).1 =
       (L.W (p x y)).1 ⊓ (L.W (p x z)).1 := by
-    simpa only [t,p,L.pairLabel_readback] using L.tripleLabel_gluing_readback x y z
+    simpa only [t,p,L.pairLabel_readback] using! L.tripleLabel_gluing_readback x y z
   have ho (x y : L.cover.I₀) : IsOpenImmersion
       (F.stageSpecRestriction (c x) (p x y) ((hp x y).le.trans inf_le_left)) :=
     F.stageSpecRestriction_isOpenImmersion _ _ _
@@ -73,7 +73,7 @@ theorem exists_originalActualStage_schemeModel
     F.stageIntersection_isPushout (c x) (p x y) (p x z) (t x y z)
       _ _ _ _ (ht x y z)
   have hcover : (⨆ x : L.cover.I₀, (L.W (c x)).1) = ⊤ := by
-    simpa only [c,L.chartLabel_readback] using L.chartOpen_iSup
+    simpa only [c,L.chartLabel_readback] using! L.chartOpen_iSup
   let G := F.stageAtlasGlueData c p t hp ht ho hP
   let f := F.stageAtlasStructure c p t hp ht ho hP
   obtain ⟨e,hcharts,hground⟩ :=

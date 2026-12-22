@@ -77,7 +77,7 @@ theorem secPhi_injective : Function.Injective secPhi := by
   refine totalPhi_injective ?_
   funext g
   have := congrFun h (toIdx g)
-  simpa only [secPhi_apply, ofIdx_toIdx] using this
+  simpa only [secPhi_apply, ofIdx_toIdx] using! this
 
 theorem secPhi_surjective : Function.Surjective secPhi := by
   intro f

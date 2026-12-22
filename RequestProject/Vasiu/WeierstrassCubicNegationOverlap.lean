@@ -73,7 +73,7 @@ def negationOverlapInvV : NegationOverlapRing W :=
 theorem negationOverlapInvV_spec : negationOverlapV W * negationOverlapInvV W = 1 :=
   IsLocalization.Away.mul_invSelf (S := NegationOverlapRing W) (negationYV W)
 theorem negationOverlapInvN_spec : negationOverlapN W * negationOverlapInvN W = 1 := by
-  simpa only [negationOverlapN, negationOverlapInvN, ← map_mul, map_one] using
+  simpa only [negationOverlapN, negationOverlapInvN, ← map_mul, map_one] using!
     congrArg (negationOverlapMap W) (negationYInv_spec W)
 
 theorem negationOverlapN_formula : negationOverlapN W =

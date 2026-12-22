@@ -13,7 +13,7 @@ theorem nativeMultiplication_translation_of_pow_eq_one (b : ℕ)
     (hP : (schemeHomOverToOverHom P)^b=1) :
     (G.sectionTranslationIso P).hom ≫ G.mulByN b = G.mulByN b := by
   apply G.sectionTranslation_comp_of_killed G (G.mulByNOver b) P
-  simpa only [CommGroupSchemeOver.mulByNOver,MonObj.comp_pow,Category.comp_id] using hP
+  simpa only [CommGroupSchemeOver.mulByNOver,MonObj.comp_pow,Category.comp_id] using! hP
 
 end VasiuICM.CommGroupSchemeOver
 #print axioms VasiuICM.CommGroupSchemeOver.nativeMultiplication_translation_of_pow_eq_one

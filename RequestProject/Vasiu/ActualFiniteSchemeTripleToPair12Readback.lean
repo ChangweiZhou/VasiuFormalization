@@ -71,7 +71,7 @@ theorem schemeTripleFirstToPair12_readback (a b c : P) :
       (W.schemeTripleFirstOriginalMap D a b c) (r ≫ W.schemePatchPairLeftOriginalMap D a b) hx
     have hs : ActualTripleSource.stagePair12 R i P s D.stage a b c ≫
         W.schemePairLeftBase D a b = ActualTripleSource.stageFirst R i P s D.stage a b c := rfl
-    simpa only [Category.assoc, hs] using
+    simpa only [Category.assoc, hs] using!
       congrArg (fun f => f ≫ W.schemePairLeftBase D a b) hb
   exact literalRestriction_readback _ _ _ _ rfl _ _ hi hb
 

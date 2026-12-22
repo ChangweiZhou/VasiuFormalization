@@ -32,7 +32,7 @@ theorem awayFieldFiniteSupport_rational :
     (Units.map (v.val.adicCompletionIntegers ℚ).subtype.toMonoidHom w).ne_zero
   have hbRat : (b : ℚ) ≠ 0 := by exact_mod_cast (Nat.ne_of_gt hb)
   have hb0 : (b : v.val.adicCompletion ℚ) ≠ 0 := by
-    simpa only [map_natCast, map_zero] using
+    simpa only [map_natCast, map_zero] using!
       (algebraMap ℚ (v.val.adicCompletion ℚ)).injective.ne hbRat
   have hwinv : (((w⁻¹ : (v.val.adicCompletionIntegers ℚ)ˣ) : v.val.adicCompletionIntegers ℚ) :
       v.val.adicCompletion ℚ) = (((w : v.val.adicCompletionIntegers ℚ) : v.val.adicCompletion ℚ))⁻¹ := by

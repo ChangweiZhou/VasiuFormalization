@@ -38,9 +38,9 @@ theorem threeFourSection_inverse_label
     G.toAnthropicRelativeGroupLaw.basisTupleOver 3 (𝟙 (Spec (CommRingCat.of K))) P Q
       (threeFourIndex k true) = (G.threeFourSection P Q k).val ≫ G.inv := by
   have hp2 : (schemeHomOverToOverHom P)^2=(schemeHomOverToOverHom P)⁻¹ :=
-    (eq_inv_iff_mul_eq_one).2 (by simpa [pow_succ] using hP)
+    (eq_inv_iff_mul_eq_one).2 (by simpa [pow_succ] using! hP)
   have hq2 : (schemeHomOverToOverHom Q)^2=(schemeHomOverToOverHom Q)⁻¹ :=
-    (eq_inv_iff_mul_eq_one).2 (by simpa [pow_succ] using hQ)
+    (eq_inv_iff_mul_eq_one).2 (by simpa [pow_succ] using! hQ)
   have hh : schemeHomOverToOverHom
       (G.toAnthropicRelativeGroupLaw.linCombOver (𝟙 (Spec (CommRingCat.of K))) P Q
         ((threeFourIndex k true).val/3) ((threeFourIndex k true).val%3)) =

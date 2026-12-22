@@ -59,10 +59,10 @@ theorem nativeCyclicHigherCoefficientCarrierIso_spec :
     (HS).groupObjectIsoCarrier_origin ((H0).baseChange b) ec,?_,?_⟩
   · have he := congrArg Subtype.val
       (nativeCyclicHigherCoefficient_markedFirst W f V h d N hd hu A B A' B' hA hB hb hb')
-    simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using he
+    simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using! he
   · have he := congrArg Subtype.val
       (nativeCyclicHigherCoefficient_markedSecond W f V h d N hd hu A B A' B' hA hB hb hb')
-    simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using he
+    simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using! he
 
 end VasiuICM.WeierstrassCubic
 #print axioms VasiuICM.WeierstrassCubic.nativeCyclicHigherCoefficientCarrierIso_spec

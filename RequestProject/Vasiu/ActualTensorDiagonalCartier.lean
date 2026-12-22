@@ -50,7 +50,7 @@ theorem projection_smooth [SmoothOfRelativeDimension 1 (baseMorphism K B)] :
       ((pullbackSpecIso K B B).inv ≫
         pullback.fst (baseMorphism K B) (baseMorphism K B)) :=
     inferInstance
-  simpa only [Nat.zero_add, pullbackSpecIso_inv_fst] using h
+  simpa only [Nat.zero_add, pullbackSpecIso_inv_fst] using! h
 
 /-- The global-sections comparison is the literal multiplication map μ,
 not an arbitrarily chosen ring-homomorphism comparison. -/

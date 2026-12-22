@@ -24,7 +24,7 @@ theorem surjective_invariant_torsorMap_exists_delta
   intro γ
   have hh := congrArg (fun f : Γ → A => f γ) hz
   rw [hzsum] at hh
-  simpa only [map_sum,Finset.sum_apply,torsorMap_tmul] using hh
+  simpa only [map_sum,Finset.sum_apply,torsorMap_tmul] using! hh
 
 theorem invariant_delta_trace_reconstruction
     (n : ℕ) (x y : Fin n → A)

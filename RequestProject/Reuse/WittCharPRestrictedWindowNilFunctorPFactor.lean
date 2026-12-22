@@ -29,7 +29,7 @@ theorem wittCharPRestrictedWindowNilFunctor_optional_exists_p_factor :
   have hfg : (((wittCharPRestrictedFrobeniusWindowNatTransIterate p A k ρ hρ n hn N).app X) : X ⟶ ((wittCharPRestrictedFrobeniusWindowFunctorIterate p A k ρ hρ n hn N).obj X)).toLinearMap = p • Gamma.toLinearMap := by
     apply LinearMap.ext
     intro x
-    simpa only [LinearMap.comp_apply, LinearMap.smul_apply, LinearMap.id_apply, Nat.cast_smul_eq_nsmul] using
+    simpa only [LinearMap.comp_apply, LinearMap.smul_apply, LinearMap.id_apply, Nat.cast_smul_eq_nsmul] using!
       (DFunLike.congr_fun hfactor x).symm
   exact wittCharPRestrictedWindowNilFunctor_map_app_nsmul_of_eq p A k ρ hρ n hn X ((wittCharPRestrictedFrobeniusWindowFunctorIterate p A k ρ hρ n hn N).obj X)
     Gamma (((wittCharPRestrictedFrobeniusWindowNatTransIterate p A k ρ hρ n hn N).app X) : X ⟶ ((wittCharPRestrictedFrobeniusWindowFunctorIterate p A k ρ hρ n hn N).obj X)) p hfg T

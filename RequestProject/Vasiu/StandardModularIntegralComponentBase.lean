@@ -65,7 +65,7 @@ instance : Module.Finite R (Extension R) := (monic R).finite_adjoinRoot
 
 theorem root_relation :
     AdjoinRoot.root (polynomial R) ^ 2 + AdjoinRoot.root (polynomial R) + 1 = 0 := by
-  simpa [polynomial] using AdjoinRoot.eval₂_root (polynomial R)
+  simpa [polynomial] using! AdjoinRoot.eval₂_root (polynomial R)
 
 def conjugationHom : Extension R →ₐ[R] Extension R :=
   AdjoinRoot.liftAlgHom (polynomial R) (Algebra.ofId R (Extension R))
@@ -114,7 +114,7 @@ def basis [Nontrivial R] : Module.Basis (Fin 2) R (Extension R) :=
 theorem expansion [Nontrivial R] (x : Extension R) :
     x = (basis R).repr x 0 • (1 : Extension R) +
       (basis R).repr x 1 • AdjoinRoot.root (polynomial R) := by
-  simpa only [Fin.sum_univ_two, basis_zero, basis_one] using ((basis R).sum_repr x).symm
+  simpa only [Fin.sum_univ_two, basis_zero, basis_one] using! ((basis R).sum_repr x).symm
 
 theorem conjugation_fixed_iff [Nontrivial R] (x : Extension R) :
     conjugationHom R x = x ↔ ∃ a : R, algebraMap R (Extension R) a = x := by
@@ -166,7 +166,7 @@ theorem integral_three_unit (h : 5 ≤ p) : IsUnit (3 : IntLocalizedAt p hp) := 
     have hd' : p ∣ 3 := by exact_mod_cast hd
     have := Nat.le_of_dvd (by decide : 0 < 3) hd'
     omega
-  simpa using IsLocalization.map_units (IntLocalizedAt p hp)
+  simpa using! IsLocalization.map_units (IntLocalizedAt p hp)
     (⟨3, hm⟩ : intPrimeCompl p hp)
 
 def integralBaseMap :
@@ -196,7 +196,7 @@ theorem conjugation_ne_id [Nontrivial R] : conjugation R ≠ AlgEquiv.refl := by
   intro h
   have hx : conjugationHom R (AdjoinRoot.root (polynomial R)) =
       AdjoinRoot.root (polynomial R) := by
-    simpa only [conjugation, AlgEquiv.ofAlgHom, AlgEquiv.refl] using
+    simpa only [conjugation, AlgEquiv.ofAlgHom, AlgEquiv.refl] using!
       DFunLike.congr_fun h (AdjoinRoot.root (polynomial R))
   have hc := congrArg (fun x => (basis R).repr x 0) hx
   rw [conjugationHom_root] at hc
@@ -204,13 +204,13 @@ theorem conjugation_ne_id [Nontrivial R] : conjugation R ≠ AlgEquiv.refl := by
       Finsupp.single 1 1 := by rw [← basis_one R, Module.Basis.repr_self]
   have hon : (basis R).repr (1 : Extension R) = Finsupp.single 0 1 := by
     rw [← basis_zero R, Module.Basis.repr_self]
-  simpa [map_sub, hre, hon] using hc
+  simpa [map_sub, hre, hon] using! hc
 
 
 theorem integralPolynomial_irreducible : Irreducible (polynomial (IntLocalizedAt p hp)) := by
   apply (monic (IntLocalizedAt p hp)).isPrimitive.irreducible_of_irreducible_map_of_injective
     (intLocalizedAt_algebraMap_injective p hp)
-  simpa [polynomial, StandardModularComponentField.polynomial] using
+  simpa [polynomial, StandardModularComponentField.polynomial] using!
     StandardModularComponentField.polynomial_irreducible
 
 instance integralExtension_isDomain : IsDomain (Extension (IntLocalizedAt p hp)) :=
@@ -219,7 +219,7 @@ instance integralExtension_isDomain : IsDomain (Extension (IntLocalizedAt p hp))
 
 
 theorem rank_two [Nontrivial R] : Module.finrank R (Extension R) = 2 := by
-  simpa using Module.finrank_eq_card_basis (basis R)
+  simpa using! Module.finrank_eq_card_basis (basis R)
 
 def galoisGroup := Subgroup.zpowers (conjugation R)
 

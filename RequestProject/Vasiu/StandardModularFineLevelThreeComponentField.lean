@@ -33,7 +33,7 @@ theorem polynomial_irreducible : Irreducible polynomial := by
   · simp [polynomial_degree]
   · intro x hx
     apply no_rational_root x
-    simpa [Polynomial.IsRoot, polynomial] using hx
+    simpa [Polynomial.IsRoot, polynomial] using! hx
 instance : Fact (Irreducible polynomial) := ⟨polynomial_irreducible⟩
 abbrev K := AdjoinRoot polynomial
 instance : Module.Finite ℚ K := polynomial_monic.finite_adjoinRoot
@@ -46,7 +46,7 @@ theorem componentField_isGalois : IsGalois ℚ K := inferInstance
 open StandardModularFineLevelThreeScheme
 def intoCoordinateRing : K →ₐ[ℚ] CoordinateRing :=
   AdjoinRoot.liftAlgHom polynomial (Algebra.ofId ℚ CoordinateRing) zeta
-    (by simpa [polynomial] using zeta_cyclotomic)
+    (by simpa [polynomial] using! zeta_cyclotomic)
 theorem intoCoordinateRing_injective : Function.Injective intoCoordinateRing :=
   RingHom.injective intoCoordinateRing.toRingHom
 theorem root_maps_to_zeta : intoCoordinateRing (AdjoinRoot.root polynomial) = zeta :=

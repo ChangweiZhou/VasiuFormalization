@@ -30,7 +30,7 @@ theorem kernelRelation_binary_congruence (m : pullback p p ⟶ Z)
   apply C.hom_ext
   intro i
   have h₂i : (C.f i ≫ f₂) ≫ q = (C.f i ≫ g₂) ≫ q := by
-    simpa only [Category.assoc] using congrArg (C.f i ≫ ·) h₂
+    simpa only [Category.assoc] using! congrArg (C.f i ≫ ·) h₂
   let D := kernelRelationTranslationOpenCover q l (C.f i ≫ f₂) (C.f i ≫ g₂) h₂i
   apply D.hom_ext
   intro j
@@ -42,7 +42,7 @@ theorem kernelRelation_binary_congruence (m : pullback p p ⟶ Z)
       change _ = _ at hfirst hsecond
       rw [hfirst]
       exact hsecond
-    simpa only [c,Category.assoc] using congrArg (D.f j ≫ ·) hr
+    simpa only [c,Category.assoc] using! congrArg (D.f j ≫ ·) hr
   have hc₂ : c ≫ g₂ = (c ≫ f₂) ≫ a j := by
     have hfirst := kernelRelationTranslationOpenCover_fst q l hf
       (C.f i ≫ f₂) (C.f i ≫ g₂) h₂i j
@@ -52,7 +52,7 @@ theorem kernelRelation_binary_congruence (m : pullback p p ⟶ Z)
       change _ = _ at hfirst hsecond
       rw [hfirst]
       exact hsecond
-    simpa only [c,Category.assoc] using hr
+    simpa only [c,Category.assoc] using! hr
   have hpair : c ≫ pullback.lift g₁ g₂ hgp =
       (c ≫ pullback.lift f₁ f₂ hfp) ≫ kernelBinaryAction p a ha i j := by
     apply pullback.hom_ext
@@ -64,7 +64,7 @@ theorem kernelRelation_binary_congruence (m : pullback p p ⟶ Z)
       (c ≫ pullback.lift g₁ g₂ hgp) ≫ m := by
     rw [hpair]
     simp only [Category.assoc,hm]
-  simpa only [c,Category.assoc] using hfinal
+  simpa only [c,Category.assoc] using! hfinal
 
 end VasiuICM
 #print axioms VasiuICM.kernelRelation_binary_congruence

@@ -87,10 +87,10 @@ theorem chartIdeal_iInf_eq_bot : (⨅ i, chartIdeal i) = ⊥ := by
   obtain ⟨b, hb⟩ := (mem_chartIdeal_iff 1 t).mp h1
   have hab : a • dir 0 = b • dir 1 := by
     have := ha.symm.trans hb
-    simpa using congrArg TrivSqZeroExt.snd this
+    simpa using! congrArg TrivSqZeroExt.snd this
   have ha0 : a = 0 := by
     have := congrFun hab 0
-    simpa [dir] using this
+    simpa [dir] using! this
   simp only [Submodule.mem_bot]
   rw [ha, ha0]
   simp
@@ -120,13 +120,13 @@ theorem xElt_not_mem_two : xElt ∉ chartIdeal 2 := by
   intro hx
   obtain ⟨a, ha⟩ := (mem_chartIdeal_iff 2 xElt).mp hx
   have hsnd : dir 0 = a • dir 2 := by
-    simpa [xElt] using congrArg TrivSqZeroExt.snd ha
+    simpa [xElt] using! congrArg TrivSqZeroExt.snd ha
   have h0 : (1 : ℚ) = a := by
     have := congrFun hsnd 0
-    simpa [dir] using this
+    simpa [dir] using! this
   have h1 : (0 : ℚ) = a := by
     have := congrFun hsnd 1
-    simpa [dir] using this
+    simpa [dir] using! this
   exact absurd (h0.trans h1.symm) one_ne_zero
 
 /-- The compatible family that fails to descend: it is `0` on the first two
@@ -198,13 +198,13 @@ theorem not_surjective_fromBase : ¬ Function.Surjective (fromBase chartIdeal) :
           obtain ⟨a, ha⟩ := (mem_chartIdeal_iff 0 r).mp h0
           obtain ⟨b, hb⟩ := (mem_chartIdeal_iff 1 r).mp h1
           have hab : a • dir 0 = b • dir 1 := by
-            simpa using congrArg TrivSqZeroExt.snd (ha.symm.trans hb)
+            simpa using! congrArg TrivSqZeroExt.snd (ha.symm.trans hb)
           have ha0 : a = 0 := by
             have := congrFun hab 0
-            simpa [dir] using this
+            simpa [dir] using! this
           exact ⟨0, by rw [ha, ha0]; simp⟩)
     rw [chartIdeal_iInf_eq_bot] at this
-    simpa using this
+    simpa using! this
   have hx : Ideal.Quotient.mk (chartIdeal 2) xElt = 0 := by
     have := hval 2
     rw [hbot, map_zero] at this

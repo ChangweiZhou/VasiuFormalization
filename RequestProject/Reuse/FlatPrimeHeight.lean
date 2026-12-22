@@ -21,7 +21,7 @@ theorem comap_height_le (f : R →+* S) (hf : f.Flat) (p : PrimeSpectrum S) :
     rfl⟩
   obtain ⟨L, hlen, hlast, _⟩ := Ideal.exists_ltSeries_of_hasGoingDown l p.asIdeal
   rw [← hlen]
-  simpa only [hlast] using (Order.length_le_height_last (p := L))
+  simpa only [hlast] using! (Order.length_le_height_last (p := L))
 
 theorem affineStalk_ringKrullDim_le (f : R →+* S) (hf : f.Flat)
     (p : PrimeSpectrum S) :

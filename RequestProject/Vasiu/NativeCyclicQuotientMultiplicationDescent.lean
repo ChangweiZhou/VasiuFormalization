@@ -34,18 +34,18 @@ theorem quotientMultiplication_cocycle :
   let v := pullback.snd k k
   have hup : (u ≫ pullback.fst G.hom G.hom) ≫ G.hom =
       (u ≫ pullback.snd G.hom G.hom) ≫ G.hom := by
-    simpa only [Category.assoc] using congrArg (u ≫ ·) (pullback.condition (f := G.hom) (g := G.hom))
+    simpa only [Category.assoc] using! congrArg (u ≫ ·) (pullback.condition (f := G.hom) (g := G.hom))
   have hvp : (v ≫ pullback.fst G.hom G.hom) ≫ G.hom =
       (v ≫ pullback.snd G.hom G.hom) ≫ G.hom := by
-    simpa only [Category.assoc] using congrArg (v ≫ ·) (pullback.condition (f := G.hom) (g := G.hom))
+    simpa only [Category.assoc] using! congrArg (v ≫ ·) (pullback.condition (f := G.hom) (g := G.hom))
   have hfirst : (u ≫ pullback.fst G.hom G.hom) ≫ q =
       (v ≫ pullback.fst G.hom G.hom) ≫ q := by
     have h := congrArg (fun z => z ≫ pullback.fst r r) (pullback.condition (f := k) (g := k))
-    simpa only [k,quotientMultiplicationCover,Category.assoc,finiteEtaleOverProductMap_fst] using h
+    simpa only [k,quotientMultiplicationCover,Category.assoc,finiteEtaleOverProductMap_fst] using! h
   have hsecond : (u ≫ pullback.snd G.hom G.hom) ≫ q =
       (v ≫ pullback.snd G.hom G.hom) ≫ q := by
     have h := congrArg (fun z => z ≫ pullback.snd r r) (pullback.condition (f := k) (g := k))
-    simpa only [k,quotientMultiplicationCover,Category.assoc,finiteEtaleOverProductMap_snd] using h
+    simpa only [k,quotientMultiplicationCover,Category.assoc,finiteEtaleOverProductMap_snd] using! h
   have h := kernelRelation_binary_congruence G.hom q
     (G.quotientLabelTranslation s) (G.quotientLabelTranslation_over s) l hf hs
     (G.mul ≫ q) (G.quotientLabel_multiplication_invariant s q hq)

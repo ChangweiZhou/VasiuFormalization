@@ -21,7 +21,7 @@ theorem embeddingSameRangeHomeomorph_over (y : Y) :
   have h := hg.toHomeomorph.apply_symm_apply
     ((Homeomorph.setCongr hr) (hf.toHomeomorph y))
   have hv := congrArg Subtype.val h
-  simpa only [Topology.IsEmbedding.toHomeomorph_apply_coe] using hv
+  simpa only [Topology.IsEmbedding.toHomeomorph_apply_coe] using! hv
 
 /- Transport the literal preimage lifting property along the uniquely
 induced homeomorphism over the common ambient space. -/
@@ -39,11 +39,11 @@ theorem clopenEffectivity_of_embeddings_sameRange
   have he : f (e.symm z) = g z := by
     have h := embeddingSameRangeHomeomorph_over f g hf hg hr (e.symm z)
     change g (e (e.symm z)) = f (e.symm z) at h
-    simpa only [e.apply_symm_apply] using h.symm
+    simpa only [e.apply_symm_apply] using! h.symm
   have hm := Set.ext_iff.mp htrace (e.symm z)
   change f (e.symm z) ∈ U ↔ e (e.symm z) ∈ W at hm
   change g z ∈ U ↔ z ∈ W
-  simpa only [he, e.apply_symm_apply] using hm
+  simpa only [he, e.apply_symm_apply] using! hm
 
 end VasiuICM
 #print axioms VasiuICM.embeddingSameRangeHomeomorph_over

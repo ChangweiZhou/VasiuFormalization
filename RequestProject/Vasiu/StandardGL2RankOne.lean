@@ -92,7 +92,7 @@ noncomputable def determinantAlgHom : LaurentPolynomial K →ₐ[K] C K :=
         (Matrix.det (GeneralLinearCoordinate.universalMatrixUnit (Fin 2) K :
           Matrix (Fin 2) (Fin 2) (C K))) := by
     symm
-    simpa [RingHom.mapMatrix_apply] using
+    simpa [RingHom.mapMatrix_apply] using!
       RingHom.map_det
         (Algebra.TensorProduct.includeLeft : (C K) →ₐ[K] (C K) ⊗[K] (C K)).toRingHom
         (GeneralLinearCoordinate.universalMatrixUnit (Fin 2) K :
@@ -105,7 +105,7 @@ noncomputable def determinantAlgHom : LaurentPolynomial K →ₐ[K] C K :=
         (Matrix.det (GeneralLinearCoordinate.universalMatrixUnit (Fin 2) K :
           Matrix (Fin 2) (Fin 2) (C K))) := by
     symm
-    simpa [RingHom.mapMatrix_apply] using
+    simpa [RingHom.mapMatrix_apply] using!
       RingHom.map_det
         (Algebra.TensorProduct.includeRight : (C K) →ₐ[K] (C K) ⊗[K] (C K)).toRingHom
         (GeneralLinearCoordinate.universalMatrixUnit (Fin 2) K :
@@ -326,7 +326,7 @@ theorem determinantQuotient_algHom_T
     change q (determinantUnit K : C K) = 1
     rw [determinantUnit_val]
     apply (Ideal.Quotient.mk_eq_mk_iff_sub_mem _ _).2
-    simpa [sub_eq_add_neg, add_comm] using hdet
+    simpa [sub_eq_add_neg, add_comm] using! hdet
   change q (determinantAlgHom K (LaurentPolynomial.T n)) = _
   rw [determinantAlgHom_T]
   change q (((determinantUnit K ^ n : (C K)ˣ) : C K)) = _
@@ -486,7 +486,7 @@ theorem x0_not_dvd_q : ¬ (MvPolynomial.X 0 : MvPolynomial (Fin 3) K) ∣
     rw [map_add, map_mul, hx1, hx2, map_one] at hzero
     have hzero' := congrArg
       (MvPolynomial.eval₂Hom (algebraMap K K) (fun _ : Fin 2 => (0 : K))) hzero
-    simpa using hzero'
+    simpa using! hzero'
   apply hq
   calc
     killFirst (MvPolynomial.X 1 * MvPolynomial.X 2 + 1) =
@@ -529,7 +529,7 @@ theorem polynomialToSpecial_det_sub_one :
     polynomialToSpecial K (D K - 1) = 0 := by
   change (specialLinear K).ideal.mkAlgHom
       ((IsScalarTower.toAlgHom K (P K) (C K)) (D K - 1)) = 0
-  simpa only [map_sub, map_one] using
+  simpa only [map_sub, map_one] using!
     (specialLinear K).ideal.mkAlgHom_eq_zero
       (determinantElement_sub_one_mem_specialLinearIdeal K)
 
@@ -775,7 +775,7 @@ theorem upperRoot_kills_specialLinearIdeal
     change GL2SplitReductive.upperRoot (R := K) (determinantAlgHom K x) =
       algebraMap K (Polynomial K) (Coalgebra.counit (R := K) x) at hcomp
     rw [hx0, map_zero] at hcomp
-    simpa [determinant] using hcomp
+    simpa [determinant] using! hcomp
   exact hle ha
 
 theorem lowerRoot_kills_specialLinearIdeal
@@ -794,7 +794,7 @@ theorem lowerRoot_kills_specialLinearIdeal
     change GL2SplitReductive.lowerRoot (R := K) (determinantAlgHom K x) =
       algebraMap K (Polynomial K) (Coalgebra.counit (R := K) x) at hcomp
     rw [hx0, map_zero] at hcomp
-    simpa [determinant] using hcomp
+    simpa [determinant] using! hcomp
   exact hle ha
 
 /-- The represented upper root factored through the actual determinant kernel
@@ -945,7 +945,7 @@ theorem coroot_kills_specialLinearIdeal
     change coroot K (determinantAlgHom K x) =
       algebraMap K (LaurentPolynomial K) (Coalgebra.counit (R := K) x) at hcomp
     rw [hx0, map_zero] at hcomp
-    simpa [determinant] using hcomp
+    simpa [determinant] using! hcomp
   exact hle ha
 
 /-- The represented coroot factored through the actual determinant kernel. -/

@@ -213,7 +213,7 @@ theorem mapsTo_comp {p : ℕ} {hp : p.Prime}
           (AffineGroupHopf.Hom.pointsMap (A := RationalPadicField p hp) f x) ∈
         M.subgroup :=
     hg ⟨_, hfx, rfl⟩
-  simpa [AffineGroupHopf.Hom.pointsMap_comp] using hgfx
+  simpa [AffineGroupHopf.Hom.pointsMap_comp] using! hgfx
 
 /-- Compact-openness in the coordinate-evaluation topology on `G(Q_p)`. -/
 def IsCompactOpen {p : ℕ} {hp : p.Prime}
@@ -263,7 +263,7 @@ theorem mapsTo_comp {p : ℕ} {hp : p.Prime}
           (AffineGroupHopf.Hom.pointsMap
             (A := RationalAwayFromPAdeleRing p hp) f x) ∈ M.subgroup :=
     hg ⟨_, hfx, rfl⟩
-  simpa [AffineGroupHopf.Hom.pointsMap_comp] using hgfx
+  simpa [AffineGroupHopf.Hom.pointsMap_comp] using! hgfx
 
 /-- Compact-openness in the coordinate-evaluation topology on `G(A_f^p)`. -/
 def IsCompactOpen {p : ℕ} {hp : p.Prime}
@@ -341,7 +341,7 @@ theorem mapsTo_comp {G H J : AffineGroupHopf.{0, v} ℚ}
           (AffineGroupHopf.Hom.pointsMap (A := RationalFiniteAdeleRing) f x) ∈
         M.subgroup :=
     hg ⟨_, hfx, rfl⟩
-  simpa [AffineGroupHopf.Hom.pointsMap_comp] using hgfx
+  simpa [AffineGroupHopf.Hom.pointsMap_comp] using! hgfx
 
 /-- Compact-openness in the coordinate-evaluation topology on `G(A_f)`. -/
 def IsCompactOpen {G : AffineGroupHopf.{0, v} ℚ}

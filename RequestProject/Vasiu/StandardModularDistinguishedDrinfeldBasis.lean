@@ -49,8 +49,8 @@ theorem distinguishedTupleSection_three (i : Fin (3 * 3)) :
         (𝟙 _) ≫ (projectiveCommGroupScheme (universalCurve R)).one := by
   apply markedCombination_killed (projectiveCommGroupScheme (universalCurve R))
     (firstDistinguishedSection R) (secondDistinguishedSection R)
-  · simpa only [Category.id_comp] using firstDistinguishedSection_three R
-  · simpa only [Category.id_comp] using secondDistinguishedSection_three R
+  · simpa only [Category.id_comp] using! firstDistinguishedSection_three R
+  · simpa only [Category.id_comp] using! secondDistinguishedSection_three R
 
 /-- Evaluation of the original kernel tuple is the already identified original
 geometric-kernel enumeration, with the standard quotient/remainder index. -/
@@ -95,7 +95,7 @@ theorem distinguishedSections_isDrinfeldBasis :
     dsimp only [structureMorphism]
     infer_instance
   haveI : Etale (G.torsion 3).hom := by
-    simpa only [StandardModularUniversalProjectiveCurve.universalAbelianScheme_torsion] using
+    simpa only [StandardModularUniversalProjectiveCurve.universalAbelianScheme_torsion] using!
       StandardModularUniversalProjectiveCurve.universalAbelianScheme_torsion_etale
         R 3 (coordinateThree_isUnit R)
   apply (G.isDrinfeldBasisOver_iff 3 (𝟙 _) _ _).mpr

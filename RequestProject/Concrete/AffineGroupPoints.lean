@@ -149,7 +149,7 @@ theorem antipode_mul (a b : A) :
       _ = (F * m) * G := (mul_assoc _ _ _).symm
       _ = G := by rw [hFm, one_mul]
   have := LinearMap.congr_fun (congrArg ofConv key) (a ⊗ₜ[k] b)
-  simpa using this
+  simpa using! this
 
 /-- **The antipode of a commutative Hopf algebra, as an algebra
 homomorphism.**  This is inversion on the affine group `Spec A`. -/

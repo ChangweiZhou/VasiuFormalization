@@ -44,7 +44,7 @@ theorem adjointComplexSchemePointMap_injective_of_commuting_comparison
   have h : E (adjointPrincipalThreeQuotientProjection p hp hp5 (U.symm x)) =
       E (adjointPrincipalThreeQuotientProjection p hp hp5 (U.symm y)) := by
     rw [hcomm, hcomm]
-    simpa only [U, Equiv.apply_symm_apply] using hxy
+    simpa only [U, Equiv.apply_symm_apply] using! hxy
   have hq := adjointPrincipalThreeQuotientProjection_injective p hp hp5 (E.injective h)
   exact U.symm.injective hq
 

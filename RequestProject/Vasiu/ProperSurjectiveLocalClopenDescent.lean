@@ -43,7 +43,7 @@ theorem properSurjective_local_clopen_image
     intro x hx he
     obtain ⟨y,hy,hyx⟩ := hx.1
     obtain ⟨z,hz,hzx⟩ := hx.2
-    exact hz ((hsat y z (by simpa only [hyx] using he) (hyx.trans hzx.symm)).mp hy)
+    exact hz ((hsat y z (by simpa only [hyx] using! he) (hyx.trans hzx.symm)).mp hy)
   have hcomp : (π '' U)ᶜ = π '' Uᶜ := by
     apply Set.Subset.antisymm
     · exact Set.subset_image_compl π.surjective

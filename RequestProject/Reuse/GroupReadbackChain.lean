@@ -53,7 +53,7 @@ variable {S T U : Scheme.{u}}
   one := (A.baseChange_one_comp_fst g).symm
   inv := (A.baseChange_inv_comp_fst g).symm
   mul := by
-    simpa only [baseChangePairProjection] using (baseChange_mul_fst A g).symm
+    simpa only [baseChangePairProjection] using! (baseChange_mul_fst A g).symm
 
 /-- Restriction of the SAME original A along a composite. The source is
 literally A.baseChange (g ≫ h), not an iterated substitute. -/
@@ -67,7 +67,7 @@ literally A.baseChange (g ≫ h), not an iterated substitute. -/
     (A : CommGroupSchemeOver U) (g : S ⟶ T) (h : T ⟶ U) :
     (id A).baseChangeMap (g ≫ h) h g (by simp) ≫ pullback.fst A.hom h =
       pullback.fst A.hom (g ≫ h) := by
-  simpa using (id A).baseChangeMap_fst (g ≫ h) h g (by simp)
+  simpa using! (id A).baseChangeMap_fst (g ≫ h) h g (by simp)
 
 @[reassoc] theorem restrictionMap_snd {S T U : Scheme.{u}}
     (A : CommGroupSchemeOver U) (g : S ⟶ T) (h : T ⟶ U) :

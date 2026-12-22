@@ -27,7 +27,7 @@ theorem scheme_fibre_preimage_nonempty_iff_image
       rw [p.range_fiberι s]
       exact hs
     obtain ⟨y, hy⟩ := hr
-    exact ⟨y, by simpa only [Set.mem_preimage, hy] using hx⟩
+    exact ⟨y, by simpa only [Set.mem_preimage, hy] using! hx⟩
 
 /-- An open image containing the closed point of a local spectrum is all of it. -/
 theorem local_openMap_image_eq_univ_of_closedPoint_mem

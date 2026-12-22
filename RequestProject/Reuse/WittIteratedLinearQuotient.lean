@@ -17,7 +17,7 @@ theorem witt_powerSeries_p_mem_maximal : (p : A) ∈ maximalIdeal A := by
   have hmem : PowerSeries.C (p : WittVector p k) ∈ maximalIdeal A :=
     Eq.mpr (congrArg (fun I : Ideal A => PowerSeries.C (p : WittVector p k) ∈ I) hm)
       (Ideal.subset_span (Set.mem_insert _ _))
-  simpa only [map_natCast] using hmem
+  simpa only [map_natCast] using! hmem
 
 def wittIteratedLinearQuotientEquiv :
     (PowerSeries A ⧸ Ideal.span {((Polynomial.X - Polynomial.C (p : A) : Polynomial A) : PowerSeries A)}) ≃ₐ[A] A := by

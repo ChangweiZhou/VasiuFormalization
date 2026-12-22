@@ -50,7 +50,7 @@ theorem pair_exists_gluing_of_pow_smul_overlap_eq_zero
     · exact heq
     · have hrev := congrArg (M.presheaf.map
         (homOfLE (show V ⊓ U ≤ U ⊓ V from le_inf inf_le_right inf_le_left)).op) heq
-      simpa only [RGlue.res_res] using hrev.symm
+      simpa only [RGlue.res_res] using! hrev.symm
     · rfl
   obtain ⟨z, hz, _⟩ := F.existsUnique_gluing' cover T
     (fun i => homOfLE (hle i)) hcov t ht

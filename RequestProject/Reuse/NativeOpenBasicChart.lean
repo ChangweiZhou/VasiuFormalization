@@ -11,13 +11,13 @@ variable (A : CommRingCat.{u}) (U : (Spec A).Opens) (x : A)
 theorem nativeOpenBasicChart_affine (hx : PrimeSpectrum.basicOpen x ≤ U) :
     IsAffineOpen (U.ι ⁻¹ᵁ PrimeSpectrum.basicOpen x) := by
   exact (IsAffineOpen.Spec_basicOpen x).preimage_of_isOpenImmersion U.ι
-    (by simpa only [Scheme.Opens.opensRange_ι] using hx)
+    (by simpa only [Scheme.Opens.opensRange_ι] using! hx)
 
 /-- Canonical Away ring identified with the literal native chart sections. -/
 def nativeOpenBasicChartEquiv (hx : PrimeSpectrum.basicOpen x ≤ U) :
     Localization.Away x ≃+* Γ(U,U.ι ⁻¹ᵁ PrimeSpectrum.basicOpen x) := by
   letI : IsIso (U.ι.app (PrimeSpectrum.basicOpen x)) :=
-    U.ι.isIso_app _ (by simpa only [Scheme.Opens.opensRange_ι] using hx)
+    U.ι.isIso_app _ (by simpa only [Scheme.Opens.opensRange_ι] using! hx)
   exact (IsLocalization.algEquiv (Submonoid.powers x) (Localization.Away x)
     Γ(Spec A,PrimeSpectrum.basicOpen x)).toRingEquiv.trans
       (asIso (U.ι.app (PrimeSpectrum.basicOpen x))).commRingCatIsoToRingEquiv

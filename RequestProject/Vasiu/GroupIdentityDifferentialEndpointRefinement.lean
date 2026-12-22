@@ -55,7 +55,7 @@ theorem identityTargetEndpointIso_refinement :
   rw [F.mapIso_trans, F.mapIso_symm]
   simp only [Iso.trans_assoc]
   rw [hc]
-  simpa only [Iso.trans_assoc] using congrArg (fun E => E ≪≫ eC.symm) hr
+  simpa only [Iso.trans_assoc] using! congrArg (fun E => E ≪≫ eC.symm) hr
 
 
 end GoodReductionJacobian.RelativeGroupLaw

@@ -43,7 +43,7 @@ theorem exists_identity_principal_parts_zero_neighborhood
   refine ⟨V, hVW, hyV, ?_⟩
   have hz := (A.one.ker ^ n).principalParts_section_eq_zero_of_ideal_eq_top V' hpow
     ((A.identityPrincipalPartsModule n).presheaf.map (homOfLE hVW).op z)
-  simpa only [map_zero] using hz
+  simpa only [map_zero] using! hz
 
 /-- On any original open disjoint from the identity image, all actual
 principal-parts sections vanish. -/
@@ -56,7 +56,7 @@ theorem identityPrincipalParts_section_eq_zero_of_disjoint_image
   refine ⟨W ⊓ U.1, inf_le_left, ⟨hx, hxU⟩, ?_⟩
   have hz := hzero (W ⊓ U.1) inf_le_right n
     ((A.identityPrincipalPartsModule n).presheaf.map (homOfLE inf_le_left).op z)
-  simpa only [map_zero] using hz
+  simpa only [map_zero] using! hz
 
 end VasiuICM.AbelianSchemeCore
 

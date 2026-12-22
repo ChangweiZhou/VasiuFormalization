@@ -38,7 +38,7 @@ theorem quotientEquivOfEq_selected_residue
     Ideal.Quotient.mk (q.map (Ideal.Quotient.mk I)) (Ideal.quotEquivOfEq h e) = 1 := by
   subst I
   obtain ⟨a,rfl⟩ := Ideal.Quotient.mk_surjective e
-  simpa only [Ideal.quotEquivOfEq_mk] using he
+  simpa only [Ideal.quotEquivOfEq_mk] using! he
 
 end VasiuICM
 #print axioms VasiuICM.selectedJetFactor_with_property

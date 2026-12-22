@@ -145,7 +145,7 @@ theorem overlapTensorComparison_one_tmul (i j : Chart) (z : (Eᶠ) ⊗[R] (Eᶠ)
       change (overlapTensorComparison O π hπ R₀ R M₀ G Chart I h F i j).toRingHom
           ((1 : OverlapRing R Chart I i j) ⊗ₜ[R] x +
             (1 : OverlapRing R Chart I i j) ⊗ₜ[R] y) = _
-      simpa only [map_add] using congrArg₂ (.+.) hx hy
+      simpa only [map_add] using! congrArg₂ (.+.) hx hy
 
 omit [Fintype Chart] in
 @[simp]
@@ -294,7 +294,7 @@ theorem overlapTensorEvaluation_left (i j : Chart) (z : (Eᶠ) ⊗[R] (Eᶠ)) :
         CrossBaseTensorDescent.tensorEvaluation_tmul,
         ScalarExtensionAlgHom.tensorMap_tmul]
       rfl
-  | add x y hx hy => simpa only [map_add] using congrArg₂ (.+.) hx hy
+  | add x y hx hy => simpa only [map_add] using! congrArg₂ (.+.) hx hy
 
 omit [Fintype Chart] in
 /-- The same overlap evaluation is obtained from the `j`-chart, because an
@@ -314,7 +314,7 @@ theorem overlapTensorEvaluation_right (i j : Chart) (z : (Eᶠ) ⊗[R] (Eᶠ)) :
       exact congrArg₂ (fun x y => x ⊗ₜ[OverlapRing R Chart I i j] y)
         (FamilyChartEqualizer.compatible a i j)
         (FamilyChartEqualizer.compatible b i j)
-  | add x y hx hy => simpa only [map_add] using congrArg₂ (.+.) hx hy
+  | add x y hx hy => simpa only [map_add] using! congrArg₂ (.+.) hx hy
 
 omit [Fintype Chart] in
 /-- Naturality of the canonical tensor comparisons along the left
@@ -341,7 +341,7 @@ theorem overlapTensorComparison_left (i j : Chart)
         FamilyChartEqualizer.nativeTensorComparisonAdd_tmul, Algebra.smul_def,
         map_mul, overlapTensorEvaluation_left]
       exact congrArg₂ (· * ·) hscalar.symm rfl
-  | add x y hx hy => simpa only [map_add] using congrArg₂ (.+.) hx hy
+  | add x y hx hy => simpa only [map_add] using! congrArg₂ (.+.) hx hy
 
 omit [Fintype Chart] in
 /-- Naturality along the right restriction. -/
@@ -369,7 +369,7 @@ theorem overlapTensorComparison_right (i j : Chart)
         FamilyChartEqualizer.nativeTensorComparisonAdd_tmul, Algebra.smul_def,
         map_mul, overlapTensorEvaluation_right]
       exact congrArg₂ (· * ·) hscalar.symm rfl
-  | add x y hx hy => simpa only [map_add] using congrArg₂ (.+.) hx hy
+  | add x y hx hy => simpa only [map_add] using! congrArg₂ (.+.) hx hy
 
 omit [Fintype Chart] in
 /-- The two chart comultiplications of an element of the coordinate equalizer

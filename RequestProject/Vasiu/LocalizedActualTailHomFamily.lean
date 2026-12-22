@@ -82,7 +82,7 @@ theorem exists_localized_actualTail_morphism_family
     rw [Iso.hom_inv_id_assoc]
   · intro z
     apply (cancel_mono u).mp
-    simpa only [Category.assoc] using hover z
+    simpa only [Category.assoc] using! hover z
 
 end VasiuICM
 #print axioms VasiuICM.localizedActualTailFullIso

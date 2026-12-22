@@ -28,7 +28,7 @@ theorem originalCyclicSwapFiniteRelation_produced :
     (originalThreeLevel_eq_three_mul_div R i)
     (le_trans (originalThreeLevel_le_degreeRaise R d hd hu i)
       (originalThreeLevel_le_degreeRaise R d hd hu k)) i.property
-  simpa only [originalCyclicRaisedStageMap,originalThreeLevelDegreeRaise_div_three,k,j] using h
+  simpa only [originalCyclicRaisedStageMap,originalThreeLevelDegreeRaise_div_three,k,j] using! h
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalCyclicSwapFiniteRelation_produced

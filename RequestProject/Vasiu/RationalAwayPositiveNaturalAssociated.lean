@@ -25,12 +25,12 @@ private theorem rationalAway_unitAssociated_ratio_integral
   let uf : Kˣ := Units.map O.subtype.toMonoidHom ul
   let vf : Kˣ := Units.map O.subtype.toMonoidHom vl
   have hi : (A:O)*(ul:O)=(B:O)*(vl:O) := by
-    simpa only [ul, vl, Units.coe_map, MonoidHom.coe_coe, map_mul, map_natCast] using congrArg ev h
+    simpa only [ul, vl, Units.coe_map, MonoidHom.coe_coe, map_mul, map_natCast] using! congrArg ev h
   have hf : (A:K)*(uf:K)=(B:K)*(vf:K) := by
-    simpa only [uf, vf, Units.coe_map, MonoidHom.coe_coe, map_mul, map_natCast] using congrArg O.subtype hi
+    simpa only [uf, vf, Units.coe_map, MonoidHom.coe_coe, map_mul, map_natCast] using! congrArg O.subtype hi
   have hbK : (B:K)≠0 := by
     intro hz
-    have hzQ : (B:ℚ)=0 := (algebraMap ℚ K).injective (by simpa only [map_natCast, map_zero] using hz)
+    have hzQ : (B:ℚ)=0 := (algebraMap ℚ K).injective (by simpa only [map_natCast, map_zero] using! hz)
     exact hB.ne' (by exact_mod_cast hzQ)
   have hr : (A:K)/(B:K) = (vf:K)*(uf:K)⁻¹ := by
     apply (div_eq_iff hbK).2
@@ -54,17 +54,17 @@ theorem rationalAway_positive_nat_associated_eq
   let r : ℚ := (A:ℚ)/(B:ℚ)
   have hr : 0<r := div_pos (by exact_mod_cast hA) (by exact_mod_cast hB)
   have hdenInt : (r.den:ℤ)∣(B:ℤ) := by
-    simpa only [r, Rat.divInt_eq_div, Int.cast_natCast] using Rat.den_dvd (A:ℤ) (B:ℤ)
+    simpa only [r, Rat.divInt_eq_div, Int.cast_natCast] using! Rat.den_dvd (A:ℤ) (B:ℤ)
   have hdenNat : r.den∣B := by exact_mod_cast hdenInt
   have hnumInt : r.num∣(A:ℤ) := by
-    simpa only [r, Rat.divInt_eq_div, Int.cast_natCast] using
+    simpa only [r, Rat.divInt_eq_div, Int.cast_natCast] using!
       Rat.num_dvd (A:ℤ) (by exact_mod_cast hB.ne' : (B:ℤ)≠0)
   have hnumNat : r.num.natAbs∣A := by
-    simpa only [Int.natAbs_natCast] using Int.natAbs_dvd_natAbs.mpr hnumInt
+    simpa only [Int.natAbs_natCast] using! Int.natAbs_dvd_natAbs.mpr hnumInt
   have hint := rationalAway_unitAssociated_ratio_integral p A B hB u v h
   have hinv : ∀ w : RationalAwayFromPPlaces p,
       algebraMap ℚ (w.val.adicCompletion ℚ) r⁻¹ ∈ w.val.adicCompletionIntegers ℚ := by
-    simpa only [r, inv_div] using
+    simpa only [r, inv_div] using!
       rationalAway_unitAssociated_ratio_integral p B A hA v u h.symm
   have hr1 := rationalAway_positive_integral_unit_eq_one p hp r hr
     (Nat.Coprime.of_dvd_left hdenNat hBp) (Nat.Coprime.of_dvd_left hnumNat hAp) hint hinv

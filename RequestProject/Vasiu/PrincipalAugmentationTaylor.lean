@@ -80,7 +80,7 @@ def principalAugmentationTaylor
   map_one' := by
     ext n
     rw [PowerSeries.coeff_mk, PowerSeries.coeff_one]
-    simpa only [map_one] using
+    simpa only [map_one] using!
       principalAugmentationTaylorCoefficient_constant σ ht hI n (1 : B)
   map_add' x y := by
     ext n

@@ -21,7 +21,7 @@ namespace VasiuICM
   apply (Ideal.eq_top_iff_one _).mpr
   apply Ideal.mem_span_range_iff_exists_fun.mpr
   refine ⟨fun i => φ (c i), ?_⟩
-  simpa only [map_sum,map_mul,map_one] using congrArg φ hc
+  simpa only [map_sum,map_mul,map_one] using! congrArg φ hc
 
 variable {R S B C : Type u} [CommRing R] [CommRing S] [CommRing B] [CommRing C]
 variable [Algebra R S] [Algebra R B] [Algebra R C]
@@ -38,7 +38,7 @@ variable [Algebra R S] [Algebra R B] [Algebra R C]
   obtain ⟨D,hAD,hD,hcov⟩ := finite_principal_cover_coefficients_descend
     A hA (fun i => (1 : A) ⊗ₜ[R] c i) hh
   refine ⟨D,hAD,hD,?_⟩
-  simpa only [Algebra.TensorProduct.map_tmul,map_one,AlgHom.id_apply] using hcov
+  simpa only [Algebra.TensorProduct.map_tmul,map_one,AlgHom.id_apply] using! hcov
 
  theorem fixed_tensor_unitIdeal_mono
     {ι : Type v} [Fintype ι] (c : ι → C) {A D : Subalgebra R S} (hAD : A ≤ D)
@@ -48,7 +48,7 @@ variable [Algebra R S] [Algebra R B] [Algebra R C]
     (Algebra.TensorProduct.map (Subalgebra.inclusion hAD) (AlgHom.id R C)).toRingHom hc
   change Ideal.span (Set.range (fun i => Algebra.TensorProduct.map
     (Subalgebra.inclusion hAD) (AlgHom.id R C) ((1 : A) ⊗ₜ[R] c i))) = ⊤ at hh
-  simpa only [Algebra.TensorProduct.map_tmul,map_one,AlgHom.id_apply] using hh
+  simpa only [Algebra.TensorProduct.map_tmul,map_one,AlgHom.id_apply] using! hh
 
 attribute [local instance] Algebra.TensorProduct.rightAlgebra
 variable [Algebra.FinitePresentation R B] [Algebra.FinitePresentation R C]

@@ -19,7 +19,7 @@ theorem actualTailSpecStructure_naturality {i j : (Under b)ᵒᵖ}
     (h : i ⟶ j) :
     (actualTailSpecDiagram O b).map h ≫ (actualTailSpecStructure O b).app j =
       (actualTailSpecStructure O b).app i := by
-  simpa only [Functor.const_obj_map,Category.comp_id] using
+  simpa only [Functor.const_obj_map,Category.comp_id] using!
     (actualTailSpecStructure O b).naturality h
 
 def actualTailBaseChangeTransition {i j : (Under b)ᵒᵖ}

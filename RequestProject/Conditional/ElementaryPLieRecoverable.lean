@@ -64,7 +64,7 @@ theorem elementary_integralWeight_pairwiseUnit
     [CharP (IsLocalRing.ResidueField R) p] :
     ∀ i j, i ≠ j → IsUnit (D.integralWeight i - D.integralWeight j) := by
   intro i j hij
-  simpa [integralWeight, torusCharacterDifferential, ← Int.cast_sub] using
+  simpa [integralWeight, torusCharacterDifferential, ← Int.cast_sub] using!
     D.elementary_pairwiseUnit i j hij
 
 /-- **Generic split-spectrum annihilation from the AE.3 character

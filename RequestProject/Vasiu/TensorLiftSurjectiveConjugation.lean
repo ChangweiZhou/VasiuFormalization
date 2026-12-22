@@ -35,7 +35,7 @@ theorem tensorLift_surjective_conjugation
   refine ⟨e.symm p,eT.injective ?_⟩
   have hh := DFunLike.congr_fun he (e.symm p)
   have hh' : eT (f (e.symm p)) = g p := by
-    simpa only [AlgHom.comp_apply,AlgEquiv.coe_algHom,AlgEquiv.apply_symm_apply] using hh
+    simpa only [AlgHom.comp_apply,AlgEquiv.coe_algHom,AlgEquiv.apply_symm_apply] using! hh
   exact hh'.trans hp
 
 end VasiuICM

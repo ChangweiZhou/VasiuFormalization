@@ -22,7 +22,7 @@ theorem actualModularStageLocal_charZero (h5 : 5 ≤ p) :
 theorem actualModularStageLocal_prime_mem_maximal
     (hpQ : (p : (originalPrescribedDrinfeldAlgebra (basePrime p hp).localRing i.val i.property).carrier) ∈ Q) :
     (p : Localization.AtPrime Q) ∈ maximalIdeal (Localization.AtPrime Q) := by
-  simpa only [map_natCast] using
+  simpa only [map_natCast] using!
     (IsLocalization.AtPrime.to_map_mem_maximal_iff (Localization.AtPrime Q) Q
       (p : (originalPrescribedDrinfeldAlgebra (basePrime p hp).localRing i.val i.property).carrier)).mpr hpQ
 
@@ -32,7 +32,7 @@ theorem actualModularStageLocal_residue_charP
   apply (CharP.charP_iff_prime_eq_zero hp).mpr
   have h := (residue_eq_zero_iff (p : Localization.AtPrime Q)).mpr
     (actualModularStageLocal_prime_mem_maximal p hp i Q hpQ)
-  simpa only [map_natCast] using h
+  simpa only [map_natCast] using! h
 end VasiuICM.StandardModularIntegralComponentBase
 #print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStageLocal_charZero
 #print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStageLocal_prime_mem_maximal

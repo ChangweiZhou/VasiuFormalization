@@ -31,7 +31,7 @@ theorem identityBaseChangeInv_fst :
 theorem identityBaseChangeInv_snd :
     identityBaseChangeInv p ≫ pullback.snd p (𝟙 S) = p := by
   have hp : pullback.fst p (𝟙 S) ≫ p = pullback.snd p (𝟙 S) := by
-    simpa using (pullback.condition (f := p) (g := 𝟙 S))
+    simpa using! (pullback.condition (f := p) (g := 𝟙 S))
   rw [← hp, ← Category.assoc, identityBaseChangeInv_fst, Category.id_comp]
 
 theorem section_comp_identityBaseChangeInv
@@ -45,7 +45,7 @@ theorem graphKer_comap_identityBaseChangeInv [IsSeparated p]
     (graphOver p e he).ker.comap (identityBaseChangeInv p) = e.ker := by
   apply DrinfeldCarrierTransport.ker_comap_of_isPullback (a := 𝟙 S)
   exact IsPullback.of_vert_isIso
-    ⟨by simpa using section_comp_identityBaseChangeInv p e he⟩
+    ⟨by simpa using! section_comp_identityBaseChangeInv p e he⟩
 
 /-- This equality retains the original section and the original ideal power;
 it does not replace either by a pointwise support statement. -/

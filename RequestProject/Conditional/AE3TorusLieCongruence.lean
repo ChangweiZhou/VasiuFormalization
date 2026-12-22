@@ -62,12 +62,12 @@ theorem TorusLieCongruentMod.eq_of_nilpotent (N : Ideal R) (e : ℕ)
   · intro x hx
     obtain ⟨y, hy, hxy⟩ := h.1 x hx
     rw [hLayer, Submodule.mem_bot] at hxy
-    simpa [sub_eq_zero.mp hxy] using hy
+    simpa [sub_eq_zero.mp hxy] using! hy
   · intro y hy
     obtain ⟨x, hx, hyx⟩ := h.2 y hy
     rw [hLayer, Submodule.mem_bot] at hyx
     have : y = x := sub_eq_zero.mp hyx
-    simpa [this] using hx
+    simpa [this] using! hx
 
 /-- Actual near-identity conjugator data at layer `j`.  The first-order matrix
 is extracted from the genuine invertible matrix `g`; the conjugacy field is the

@@ -65,7 +65,7 @@ theorem twoOpenPatchModule_exists_injective
   have he : f u k = f v k := (hl u k).1.symm.trans
     ((congrArg (fun q : Fin n → A => algebraMap A (Localization.Away x) (q k)) huv).trans (hl v k).1)
   change (x^N) • j u.val.1 k = (x^N) • j v.val.1 k at he
-  simpa only [Algebra.smul_def, map_pow] using he
+  simpa only [Algebra.smul_def, map_pow] using! he
 
 /-- Noetherianity turns the produced injection into finite generation. -/
 theorem twoOpenPatchModule_finite [IsNoetherianRing A]

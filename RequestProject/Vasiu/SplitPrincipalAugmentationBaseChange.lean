@@ -57,11 +57,11 @@ def baseChangedDividedRemainder (σ : C →ₐ[B] B) {t : C}
   constructor
   · intro q hq
     have h := congrArg (baseChangedDividedRemainder (D := D) σ ht hI) hq
-    simpa only [baseChangedDividedRemainder_parameter_mul, map_zero] using h
+    simpa only [baseChangedDividedRemainder_parameter_mul, map_zero] using! h
   · intro q hq
     have h := congrArg (baseChangedDividedRemainder (D := D) σ ht hI)
-      (show (1 ⊗ₜ[B] t : D ⊗[B] C) * q = 0 by simpa only [mul_comm] using hq)
-    simpa only [baseChangedDividedRemainder_parameter_mul, map_zero] using h
+      (show (1 ⊗ₜ[B] t : D ⊗[B] C) * q = 0 by simpa only [mul_comm] using! hq)
+    simpa only [baseChangedDividedRemainder_parameter_mul, map_zero] using! h
 
  theorem baseChangedDividedRemainder_decomposition (σ : C →ₐ[B] B) {t : C}
     (ht : t ∈ nonZeroDivisors C)
@@ -73,7 +73,7 @@ def baseChangedDividedRemainder (σ : C →ₐ[B] B) {t : C}
   | tmul d c =>
     have hbal : (d * algebraMap B D (σ c)) ⊗ₜ[B] (1 : C) =
         d ⊗ₜ[B] algebraMap B C (σ c) := by
-      simpa only [Algebra.smul_def, mul_one, one_mul, mul_comm] using
+      simpa only [Algebra.smul_def, mul_one, one_mul, mul_comm] using!
         (TensorProduct.smul_tmul (R := B) (σ c) d (1 : C))
     simp only [baseChangedPrincipalAugmentation_tmul,
       Algebra.TensorProduct.algebraMap_apply, Algebra.algebraMap_self,
@@ -103,7 +103,7 @@ def baseChangedDividedRemainder (σ : C →ₐ[B] B) {t : C}
     change baseChangedPrincipalAugmentation σ q = 0 at hq
     apply Ideal.mem_span_singleton.mpr
     refine ⟨baseChangedDividedRemainder σ ht hI q, ?_⟩
-    simpa only [hq, map_zero, zero_add] using
+    simpa only [hq, map_zero, zero_add] using!
       (baseChangedDividedRemainder_decomposition σ ht hI q).symm
   · apply Ideal.span_le.mpr
     intro q hq

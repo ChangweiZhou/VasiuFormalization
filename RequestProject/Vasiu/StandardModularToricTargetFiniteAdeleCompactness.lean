@@ -104,9 +104,9 @@ theorem unitPair_zpow_continuous (n : ℤ) :
     Continuous (fun z : UnitPairs => ((unitPairUnit z) ^ n).val) := by
   cases n with
   | ofNat n =>
-      simpa [unitPairUnit] using unitPairFirst_continuous.pow n
+      simpa [unitPairUnit] using! unitPairFirst_continuous.pow n
   | negSucc n =>
-      simpa [unitPairUnit, zpow_negSucc] using
+      simpa [unitPairUnit, zpow_negSucc] using!
         unitPairSecond_continuous.pow (n + 1)
 
 theorem unitPairPoint_eval_continuous (x : LaurentPolynomial ℚ) :
@@ -144,12 +144,12 @@ theorem unitPairPoint_continuous :
 theorem unitPairPoint_T_one (z : UnitPairs) :
     unitPairPoint z (LaurentPolynomial.T 1) =
       integralRingHom z.1.1 := by
-  simpa [unitPairUnit] using unitPairPoint_T z 1
+  simpa [unitPairUnit] using! unitPairPoint_T z 1
 
 theorem unitPairPoint_T_neg_one (z : UnitPairs) :
     unitPairPoint z (LaurentPolynomial.T (-1)) =
       integralRingHom z.1.2 := by
-  simpa [unitPairUnit] using unitPairPoint_T z (-1)
+  simpa [unitPairUnit] using! unitPairPoint_T z (-1)
 
 theorem unitPairPoint_mem (z : UnitPairs) :
     multiplicativeFiniteAdeleIntegral (unitPairPoint z) :=
@@ -187,7 +187,7 @@ theorem unitPairPoint_surjective
         rw [ha, hb]
       _ = 1 := hginv
       _ = integralRingHom 1 := (map_one integralRingHom).symm
-  have hba : b * a = 1 := by simpa [mul_comm] using hab
+  have hba : b * a = 1 := by simpa [mul_comm] using! hab
   let z : UnitPairs := ⟨(a, b), hab, hba⟩
   refine ⟨z, ?_⟩
   apply AffineGroupHopf.Points.ext
@@ -282,7 +282,7 @@ theorem level_isCompact :
       (MultiplicativeFiniteAdeleGroup.Points RationalFiniteAdeleRing) :=
     multiplicativeFiniteAdelePointTopology
   rw [← unitPairPoint_range]
-  simpa only [Set.image_univ] using
+  simpa only [Set.image_univ] using!
     (isCompact_univ.image unitPairPoint_continuous)
 
 end MultiplicativeFiniteAdeleCompactness

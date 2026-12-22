@@ -35,7 +35,7 @@ theorem endomorphism_pow_eq_zero_of_baseChange
   rw [← baseChange_endomorphism_pow (A := A) X n] at hX
   ext m
   apply hM
-  simpa using LinearMap.congr_fun hX (1 ⊗ₜ[R] m)
+  simpa using! LinearMap.congr_fun hX (1 ⊗ₜ[R] m)
 
 /-- **Faithfully-flat descent in Proposition `prop:lie-recovery`, §3.2.**
 A faithfully flat commutative algebra detects every power-zero equality of

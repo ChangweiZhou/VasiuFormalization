@@ -20,6 +20,6 @@ theorem wittGhost_leftWeightedHomogeneous (n : ℕ) (j : Fin 2) :
     (fun v : Fin 2 × ℕ => if v.1=0 then p^v.2 else 0) (j,i)).pow (p^(n-i))
   have he : p^(n-i)*p^i=p^n := by rw [← pow_add,Nat.sub_add_cancel hin]
   by_cases hj : j=0
-  · simpa only [map_pow,hj,if_pos rfl,if_true,nsmul_eq_mul,Nat.cast_id,he] using hh.C_mul ((p:ℤ)^i)
-  · simpa only [map_pow,hj,if_false,nsmul_eq_mul,Nat.cast_id,mul_zero] using hh.C_mul ((p:ℤ)^i)
+  · simpa only [map_pow,hj,if_pos rfl,if_true,nsmul_eq_mul,Nat.cast_id,he] using! hh.C_mul ((p:ℤ)^i)
+  · simpa only [map_pow,hj,if_false,nsmul_eq_mul,Nat.cast_id,mul_zero] using! hh.C_mul ((p:ℤ)^i)
 end VasiuICM

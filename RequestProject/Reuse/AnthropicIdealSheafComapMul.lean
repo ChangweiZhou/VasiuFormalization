@@ -72,7 +72,7 @@ theorem w2a3_ker_eq_map_ker_of_isPushout {R B C P : CommRingCat.{u}} {f : R ⟶ 
     RingHom.ker inl.hom = (RingHom.ker g.hom).map f.hom := by
   algebraize [f.hom, g.hom, inl.hom, inr.hom, inl.hom.comp f.hom]
   have hw : inl.hom.comp f.hom = inr.hom.comp g.hom := by
-    simpa only [CommRingCat.hom_comp] using congr(($(h.w)).hom)
+    simpa only [CommRingCat.hom_comp] using! congr(($(h.w)).hom)
   have : IsScalarTower R C P := .of_algebraMap_eq' hw
   have : Algebra.IsPushout R B C P := CommRingCat.isPushout_iff_isPushout.mp h
   exact Algebra.IsPushout.w2a3_ker_algebraMap_eq_map_ker R B C P hg
@@ -101,8 +101,8 @@ theorem w2a3_ideal_comap_of_le (I : X.IdealSheafData) (f : Y ⟶ X) (U : X.affin
     (I.comap f).ideal V = (I.ideal U).map (f.appLE U V hVU).hom := by
 
   suffices key : ∀ (U' : X.affineOpens) (V' : Y.affineOpens),
-      U' = ⟨(U : X.Opens).ι ''ᵁ ⊤, by simpa only [Scheme.Opens.ι_image_top] using U.2⟩ →
-      V' = ⟨(V : Y.Opens).ι ''ᵁ ⊤, by simpa only [Scheme.Opens.ι_image_top] using V.2⟩ →
+      U' = ⟨(U : X.Opens).ι ''ᵁ ⊤, by simpa only [Scheme.Opens.ι_image_top] using! U.2⟩ →
+      V' = ⟨(V : Y.Opens).ι ''ᵁ ⊤, by simpa only [Scheme.Opens.ι_image_top] using! V.2⟩ →
       ∀ (e : (V' : Y.Opens) ≤ f ⁻¹ᵁ (U' : X.Opens)),
         (I.comap f).ideal V' = (I.ideal U').map (f.appLE U' V' e).hom from
     key U V (Subtype.ext (U : X.Opens).ι_image_top.symm)

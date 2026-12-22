@@ -307,7 +307,7 @@ noncomputable def data :
         have h := congrArg
           (Bialgebra.counitAlgHom ℚ
             RepresentedHodgeCoverModel.data.coverDerived.toAffineGroup.Coord) hab
-        simpa using h
+        simpa using! h
       rw [hrs]
     · intro a
       obtain ⟨r, rfl⟩ := hsource a
@@ -374,7 +374,7 @@ noncomputable def data :
   coverNormalization := 𝟙 _
   coverNormalization_over := Category.id_comp _
   coverNormalization_isNormalization := by
-    simpa [IntegralModelScheme.affine] using
+    simpa [IntegralModelScheme.affine] using!
       (genericInclusion_isNormalization_id prime.localRing)
   coverModel_proEtale := ProEtale.isVasiuProEtaleCover_id _
   coverGenericIso := ICMGeometry.idGenericIso _
@@ -504,7 +504,7 @@ theorem data_targetNormalization_isNormalization :
     (genericInclusion_isNormalization_id data.targetPrime.localRing) (asIso f).symm
   have h' := SchemeNormalization.IsNormalizationOfIn.precompose_iso
     data_targetGenericToBaseChange.hom h (asIso f)
-  simpa [data_targetGenericToBaseChange, f] using h'
+  simpa [data_targetGenericToBaseChange, f] using! h'
 
 /-- The generic fibre of the reflexive target-prime base change is actually
 isomorphic to the represented target Shimura variety `Spec Frac(O_(v))`. -/
@@ -554,14 +554,14 @@ noncomputable def transferTheorem : Va3Lemma623TransferTheorem data where
     · change e.inv ≫ 𝟙 _ = (data.targetNormalizationData g).nu
       rw [Category.comp_id]
       apply (cancel_epi e.hom).mp
-      simpa [g] using he.symm
+      simpa [g] using! he.symm
     · exact ModelGeometryBoundary.IsIntegralCanonicalModel.of_iso geometryBoundary
         data_baseModelOverTargetPrime_isICM e (by
           change e.hom ≫ (data.targetNormalizationData g).nu ≫
               data.baseModelOverTargetPrime.structureMorphism =
             data.baseModelOverTargetPrime.structureMorphism
           rw [← Category.assoc, show e.hom ≫ (data.targetNormalizationData g).nu = 𝟙 _ by
-            simpa [g] using he, Category.id_comp])
+            simpa [g] using! he, Category.id_comp])
 
 /-- The corrected GST/Va3 endpoint for the represented datum follows with no
 external transfer-theorem argument. -/

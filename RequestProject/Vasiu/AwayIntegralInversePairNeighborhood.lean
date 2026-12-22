@@ -56,12 +56,12 @@ theorem inversePair_exists_principal_neighborhood
   classical
   have hpre : (inversePairPoint (hell := hp)) ⁻¹' U ∈ 𝓝 (identityInversePair p) := by
     apply inversePairPoint_continuous.continuousAt.preimage_mem_nhds
-    simpa only [identityInversePair_point] using hU
+    simpa only [identityInversePair_point] using! hU
   obtain ⟨V,hV,hsub⟩ := (mem_nhds_subtype (inversePairSet (ell := p))
     (identityInversePair p) ((inversePairPoint (hell := hp)) ⁻¹' U)).mp hpre
   have harray : (inversePairArray p) ⁻¹' V ∈ 𝓝 0 := by
     apply (inversePairArray_continuous p).continuousAt.preimage_mem_nhds
-    simpa only [inversePairArray,Pi.zero_apply,zero_add,← Matrix.one_apply,identityInversePair] using hV
+    simpa only [inversePairArray,Pi.zero_apply,zero_add,← Matrix.one_apply,identityInversePair] using! hV
   obtain ⟨N,hN,hcop,hNx⟩ := rationalAwayIntegralArray_exists_principal_mul_subset p hp
     ((inversePairArray p) ⁻¹' V) harray
   refine ⟨N,hN,hcop,?_⟩

@@ -49,7 +49,7 @@ theorem field_unit_cech_cycle_divisor_lift
       L.presheaf.map (homOfLE (triple_le₂₃ U i j k)).op (d j k) =
       L.presheaf.map (homOfLE (triple_le₁₃ U i j k)).op (d i k)
     dsimp only [O] at h
-    simpa only [map_add,moduleHom_app_restrict,d,L] using h
+    simpa only [map_add,moduleHom_app_restrict,d,L] using! h
   obtain ⟨b',hb'⟩ := A.identityDivisorModule_field_cechH1Trivial 0 U hcover d hd
   let b : C0 A.hom L U := fun i => -(b' i)
   have hb i j : Scheme.Modules.Hom.app (A.unitToIdentityDivisor 1) (U i ⊓ U j)

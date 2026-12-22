@@ -93,7 +93,7 @@ theorem normalizingChange_eq_one (W : WeierstrassCurve T)
     normalizingChange W hu D hD = 1 := by
   apply Eq.symm
   apply normalizingChange_unique W hu D hD 1
-  simpa only [one_smul, LevelPData.variableChange_one] using hN
+  simpa only [one_smul, LevelPData.variableChange_one] using! hN
 
 /-- The normalized equation of a genuine coordinate-marked equation. -/
 def normalizedCurve (W : WeierstrassCurve T) (hu : IsUnit ((3 : T) * W.Δ))

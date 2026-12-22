@@ -61,9 +61,9 @@ theorem originalCyclicOutgoingMarkedCarrierIso_spec :
   refine ⟨originalCyclicOutgoingCoefficientGroupIso_over R hij hthree D E d N M hd hi hj,
     originalCyclicOutgoingCoefficientGroupIso_origin R hij hthree D E d N M hd hi hj,?_,?_⟩
   · have h := congrArg Subtype.val (originalCyclicOutgoingCoefficient_markedFirst R hij hthree D E d N M hd hi hj)
-    simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using h
+    simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using! h
   · have h := congrArg Subtype.val (originalCyclicOutgoingCoefficient_markedSecond R hij hthree D E d N M hd hi hj)
-    simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using h
+    simpa only [CommGroupSchemeOver.groupObjectIsoSection_val] using! h
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalCyclicOutgoingMarkedCarrierIso_spec

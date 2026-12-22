@@ -57,7 +57,7 @@ theorem identityDivisor_field_adjacent_quotient_finrank (n : ℕ) :
       (Γ((Scheme.Modules.pushforward A.hom).obj (A.identityDivisorModule (n+1+1)),⊤) ⧸
         LinearMap.range (A.identityDivisorBaseOrderMap
           (Nat.add_le_add_right (Nat.le_succ n) 1))) = 1 := by
-  simpa only [Nat.succ_eq_add_one,Nat.add_sub_cancel_left] using
+  simpa only [Nat.succ_eq_add_one,Nat.add_sub_cancel_left] using!
     A.identityDivisor_field_order_quotient_finrank (Nat.le_succ n)
 
 end VasiuICM.AbelianSchemeCore

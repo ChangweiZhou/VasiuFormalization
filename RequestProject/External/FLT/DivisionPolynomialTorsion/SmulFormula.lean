@@ -70,7 +70,7 @@ lemma polyEval_cusp_ψc : polyEval cusp 1 1 (curve.ψc n) = 2 := by
 lemma polyEval_cusp_ωe : polyEval cusp 1 1 (curve.ωe n) = 1 := by
   have := congr(polyEval cusp 1 1 $(curve.two_mul_ωe n))
   simp_rw [map_sub, map_mul, map_ofNat, polyEval_cusp_ψc] at this
-  simpa [cusp, polyEval, specialize, curve] using this
+  simpa [cusp, polyEval, specialize, curve] using! this
 
 abbrev ψᵤ (n : ℤ) : Univ.Field := polyToField (curve.ψ n)
 
@@ -361,7 +361,7 @@ lemma dblZ_smulPoly : dblZ curvePoly (smulPoly n) = curve.ψ (2 * n) := by
   rw [← ψc_spec _ n]; congr; convert curve.ωe_spec n using 1; ring
 
 lemma nonsingular_smulField : Nonsingular curveField (smulField n) := by
-  simpa only [zsmul_point_eq_smulField, Jacobian.nonsingularLift_iff] using (n • Jacobian.point).nonsingular
+  simpa only [zsmul_point_eq_smulField, Jacobian.nonsingularLift_iff] using! (n • Jacobian.point).nonsingular
 
 lemma dblXYZ_smulField : dblXYZ curveField (smulField n) = smulField (2 * n) := by
   obtain rfl | hn := eq_or_ne n 0

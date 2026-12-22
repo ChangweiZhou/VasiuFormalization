@@ -34,7 +34,7 @@ theorem exists_variableChange_of_originPreserving_projectiveIso
     (affineChartRingHomOfOriginPreservingIso_base W W' e hO he) hx hy
   refine ⟨v, hcurve, ?_⟩
   subst W
-  simpa only [eqToHom_refl, Category.id_comp] using
+  simpa only [eqToHom_refl, Category.id_comp] using!
     originPreservingIso_eq_projectiveVariableChange_of_coordinates W' v e hO he hx hy
 
 end VasiuICM.WeierstrassCubic

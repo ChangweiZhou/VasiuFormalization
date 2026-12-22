@@ -19,7 +19,7 @@ variable {D R : Type u} [CommRing D] [CommRing R] [Algebra D R]
   obtain ⟨i,g,hg,hgp⟩ := Scheme.exists_π_app_comp_eq_of_locallyOfFinitePresentation
     (finiteCoefficientSpecDiagram D R) (finiteCoefficientSpecStructure D R) p
     (finiteCoefficientSpecCone D R) (finiteCoefficientSpecConeIsLimit D R) a
-    (by simpa only [ha] using finiteCoefficientSpecCone_structure D R)
+    (by simpa only [ha] using! finiteCoefficientSpecCone_structure D R)
   exact ⟨i.unop.1,i.unop.2,g,hg,hgp⟩
 
 end VasiuICM

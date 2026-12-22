@@ -28,11 +28,11 @@ def lowerPairIndex (i : Fin (m*m)) : Fin (n*n) :=
   have h1 : (m : ZMod n) * v.1 = 0 := by
     have hh := congrArg Prod.fst hv
     change m • v.1 = 0 at hh
-    simpa only [nsmul_eq_mul] using hh
+    simpa only [nsmul_eq_mul] using! hh
   have h2 : (m : ZMod n) * v.2 = 0 := by
     have hh := congrArg Prod.snd hv
     change m • v.2 = 0 at hh
-    simpa only [nsmul_eq_mul] using hh
+    simpa only [nsmul_eq_mul] using! hh
   obtain ⟨a, ha, _⟩ := (mul_eq_zero_iff_exists_lower hmn v.1).mp h1
   obtain ⟨b, hb, _⟩ := (mul_eq_zero_iff_exists_lower hmn v.2).mp h2
   refine ⟨pairEquiv (a,b), ?_⟩

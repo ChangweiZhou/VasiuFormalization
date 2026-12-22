@@ -42,7 +42,7 @@ theorem exists_actualLocalized_canonical_group_overlap_iso
           G'.one ≫ e.hom = H'.one ∧
           G'.inv ≫ e.hom = e.hom ≫ H'.inv ∧
           G'.mul ≫ e.hom = pullback.map G'.hom G'.hom H'.hom H'.hom
-            e.hom e.hom (𝟙 _) (by simpa using ho.symm) (by simpa using ho.symm) ≫ H'.mul := by
+            e.hom e.hom (𝟙 _) (by simpa using! ho.symm) (by simpa using! ho.symm) ≫ H'.mul := by
   exact exists_actualLocalized_group_overlap_iso R i s m (actualLocalizedIdentityIndex R i m)
     (canonicalLocalizedNormalizedModel R i s m G)
     (canonicalLocalizedNormalizedModel R i s m H) A

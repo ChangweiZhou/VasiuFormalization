@@ -30,7 +30,7 @@ variable (V : (Spec (.of (actualStageRing R D.stage.right))).Opens)
 
 def schemeNativePatchOpenLift (a : P) : W.schemeNativePatch D a ⟶ V :=
   IsOpenImmersion.lift V.ι (W.schemeNativePatchGround D a)
-    (by simpa only [Scheme.Opens.range_ι] using hV a)
+    (by simpa only [Scheme.Opens.range_ι] using! hV a)
 
 theorem schemeNativePatchOpenLift_fac (a : P) :
     W.schemeNativePatchOpenLift D V hV a ≫ V.ι = W.schemeNativePatchGround D a :=

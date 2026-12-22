@@ -24,7 +24,7 @@ theorem wittCoordinateAuxiliary_prime_le_jacobson (n : ℕ) (hn : 1 ≤ n) :
   · apply sup_le
     · exact le_trans le_sup_left h
     · apply Ideal.map_le_iff_le_comap.mpr
-      have hj : J^n ≤ Ring.jacobson S := le_trans (by simpa only [pow_one] using (Ideal.pow_le_pow_right hn : J^n ≤ J^1)) (wittCoordinateIdeal_le_jacobson p k)
+      have hj : J^n ≤ Ring.jacobson S := le_trans (by simpa only [pow_one] using! (Ideal.pow_le_pow_right hn : J^n ≤ J^1)) (wittCoordinateIdeal_le_jacobson p k)
       exact le_trans hj (Ring.le_comap_jacobson (Ideal.Quotient.mk (J^(n+1))))
   · exact le_trans le_sup_right h
 
@@ -37,7 +37,7 @@ theorem wittCoordinateAuxiliaryDivided_span_range (n : ℕ) (hn : 1 ≤ n) :
     exact regularPrincipalDividedFrobenius_generator _ _ _ _
   apply top_unique
   intro a ha
-  simpa only [smul_eq_mul,mul_one] using
+  simpa only [smul_eq_mul,mul_one] using!
     (Submodule.span (S ⧸ J^(n+1)) (Set.range (wittCoordinateAuxiliaryDivided p k n hn))).smul_mem a h1
 
 def wittCoordinateAuxiliaryFrameData (n : ℕ) (hn : 1 ≤ n) :

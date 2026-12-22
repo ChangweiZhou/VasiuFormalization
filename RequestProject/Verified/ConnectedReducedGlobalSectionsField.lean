@@ -113,7 +113,7 @@ theorem isField_of_isIntegral_of_trivialIdempotents (K B : Type*) [Field K] [Com
   obtain ⟨u, v, huv⟩ := Polynomial.irreducible_X.coprime_iff_not_dvd.mpr hgd
   have heval : aeval x u * x + aeval x v * aeval x g = 1 := by
     have := congrArg (aeval x) huv
-    simpa using this
+    simpa using! this
   have hidm : IsIdempotentElem (aeval x u * x) := by
     have hsub : (1 : B) - aeval x u * x = aeval x v * aeval x g := by linear_combination -heval
     have h1 : (aeval x u * x) * (1 - aeval x u * x) = 0 := by
@@ -175,7 +175,7 @@ theorem eq_zero_or_one_of_isIdempotentElem (X : Scheme.{u}) [ConnectedSpace X] [
     simp
   have hcover : (⊤ : X.Opens) ≤ X.basicOpen e ⊔ X.basicOpen (1 - e) := by
     have h := X.basicOpen_add_le (U := ⊤) e (1 - e)
-    simpa using h
+    simpa using! h
   have hclopen : IsClopen (X.basicOpen e : Set X) := by
     refine ⟨?_, (X.basicOpen e).isOpen⟩
     rw [← isOpen_compl_iff]

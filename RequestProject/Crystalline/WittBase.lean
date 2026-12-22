@@ -116,7 +116,7 @@ theorem isUnit_natCast_of_not_dvd (k : Type*) [Field k] [CharP k p] [PerfectRing
     (m : ℕ) (hm : ¬ (p ∣ m)) : IsUnit ((m : 𝕎 k)) := by
   refine WittVector.isUnit_of_coeff_zero_ne_zero _ ?_
   rw [natCast_coeff_zero]
-  simpa [Ne, CharP.cast_eq_zero_iff k p m] using hm
+  simpa [Ne, CharP.cast_eq_zero_iff k p m] using! hm
 
 omit [PerfectRing k p] in
 /-- `p^a ≠ 0` in `W(k)`: the `a`-th Witt coordinate of `p^a` is `1`. -/

@@ -58,8 +58,8 @@ theorem integralMatrix_periods (hs : s ≠ 0)
     ((integralMatrix hs hmem) 0 1 : ℂ) * L.ω₁ +
       ((integralMatrix hs hmem) 1 1 : ℂ) * L.ω₂ = s * K.ω₂ := by
   constructor
-  · simpa only [PeriodPair.latticeBasis_zero] using integralMatrix_column hs hmem 0
-  · simpa only [PeriodPair.latticeBasis_one] using integralMatrix_column hs hmem 1
+  · simpa only [PeriodPair.latticeBasis_zero] using! integralMatrix_column hs hmem 0
+  · simpa only [PeriodPair.latticeBasis_one] using! integralMatrix_column hs hmem 1
 
 #print axioms integralMatrix
 #print axioms integralMatrix_periods

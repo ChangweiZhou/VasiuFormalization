@@ -26,7 +26,7 @@ theorem top_le_range_sup_smul_of_quotient_surjective
   apply Submodule.mem_sup.mpr
   refine ⟨algebraMap R B a,⟨a,rfl⟩,b-algebraMap R B a,?_,?_⟩
   · rwa [Ideal.smul_top_eq_map]
-  · simpa only [add_comm] using (sub_add_cancel b (algebraMap R B a))
+  · simpa only [add_comm] using! (sub_add_cancel b (algebraMap R B a))
 
 theorem exists_sub_one_mem_and_away_surjective_of_quotient_surjective
     {R : Type u} {B : Type v} [CommRing R] [CommRing B] [Algebra R B]

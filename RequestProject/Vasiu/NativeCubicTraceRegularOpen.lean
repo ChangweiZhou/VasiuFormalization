@@ -98,7 +98,7 @@ theorem traceRegularOpen_translatedPoint_ne_zero [DecidableEq K]
       affinePointTranslationIso_on_point, hzero, affinePointToSection_zero]
   letI := isEmpty_of_origin_eq_affine W (𝟙 _)
     (Spec.map (CommRingCat.ofHom a) ≫ traceRegularOpenChartMap W j P hregular)
-    (by simpa only [Category.id_comp] using ht.symm)
+    (by simpa only [Category.id_comp] using! ht.symm)
   exact isEmptyElim (Classical.choice
     (inferInstance : Nonempty (Spec (CommRingCat.of K))))
 

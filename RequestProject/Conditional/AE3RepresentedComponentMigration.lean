@@ -58,7 +58,7 @@ noncomputable def toComponentClosureData
       (Ideal.map
         (ambientGenericEquiv O π R₀ R M₀ G Chart I i).toAlgEquiv.toAlgHom
         (ComponentGenericGroup O π R₀ R M₀ Chart I G.toSourceData i).ideal.toIdeal) = _
-    simpa using Ideal.map_of_equiv
+    simpa using! Ideal.map_of_equiv
       (I := (ComponentGenericGroup O π R₀ R M₀ Chart I
         G.toSourceData i).ideal.toIdeal)
       (ambientGenericEquiv O π R₀ R M₀ G Chart I i).toAlgEquiv.toRingEquiv

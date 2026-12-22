@@ -47,7 +47,7 @@ theorem eq_zero_of_valuation_le_pow {K Γ : Type*} [Field K]
     (val : Valuation K Γ) {c : Γ} (hc : c < 1) {x : K}
     (h : ∀ r : ℕ, val x ≤ c ^ r) : x = 0 := by
   by_contra hx
-  have hvx : val x ≠ 0 := by simpa using hx
+  have hvx : val x ≠ 0 := by simpa using! hx
   obtain ⟨n, hn⟩ := exists_pow_lt₀ hc (Units.mk0 (val x) hvx)
   exact absurd (h n) (not_le.mpr hn)
 
@@ -141,7 +141,7 @@ theorem awayFromPIntegralMultiple_iInter_eq_zero (p : ℕ) (hp : p.Prime)
         ≤ Valued.v (((q ^ r : ℕ) : v.1.adicCompletion ℚ)) * 1 := by gcongr
       _ = Valued.v ((q : v.1.adicCompletion ℚ)) ^ r := by rw [mul_one, hpow]
   have := eq_zero_of_valuation_le_pow (Valued.v (R := v.1.adicCompletion ℚ)) hqlt hbound
-  simpa using this
+  simpa using! this
 
 /-! ## 4. Compactness of the congruence neighbourhoods -/
 
@@ -166,7 +166,7 @@ theorem awayFromPIntegralMultipleSet_subset_of_dvd (p : ℕ) (hp : p.Prime) {N M
     have : ((k : ℕ) • (1 : RationalAwayFromPAdeleRing p hp)) ∈
         RationalAwayFromPIntegralSet.addSubgroup p hp :=
       AddSubgroup.nsmul_mem _ RationalAwayFromPIntegralSet.one_mem k
-    simpa using this
+    simpa using! this
   exact RationalAwayFromPIntegralSet.mul_mem hk ha
 
 /-! ## 5. The neighbourhood basis -/

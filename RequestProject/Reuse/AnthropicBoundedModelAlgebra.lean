@@ -103,7 +103,7 @@ theorem isTorsionFree_model (s : Set A) (c : R) : Module.IsTorsionFree R (model 
     have hr0 : r ≠ 0 := by rintro rfl; exact not_isRegular_zero hr
     intro x y hxy
     have hu := algebraMap_isUnit_of_ne_zero (K := K) (A := A) hr0
-    have : algebraMap R A r * x = algebraMap R A r * y := by simpa [Algebra.smul_def] using hxy
+    have : algebraMap R A r * x = algebraMap R A r * y := by simpa [Algebra.smul_def] using! hxy
     exact hu.mul_left_cancel this
   exact Function.Injective.moduleIsTorsionFree (model s c).val Subtype.val_injective (fun _ _ => rfl)
 

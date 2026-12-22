@@ -55,13 +55,13 @@ theorem isTopologicalGroup_evaluationTopology (G : AffineGroupHopf.{u, v} k) (A 
             (coordLinearMap fg.2) t) := by
       intro t
       induction t using TensorProduct.induction_on with
-      | zero => simpa using continuous_const
+      | zero => simpa using! continuous_const
       | tmul a b =>
           simp only [TensorProduct.map_tmul, LinearMap.mul'_apply, coordLinearMap_apply]
           exact ((evaluation_continuous G A a).comp continuous_fst).mul
             ((evaluation_continuous G A b).comp continuous_snd)
-      | add s t hs ht => simpa using hs.add ht
-    simpa using key (Coalgebra.comul (R := k) x)
+      | add s t hs ht => simpa using! hs.add ht
+    simpa using! key (Coalgebra.comul (R := k) x)
   haveI : ContinuousInv (G.Points A) := by
     constructor
     rw [continuous_induced_rng]

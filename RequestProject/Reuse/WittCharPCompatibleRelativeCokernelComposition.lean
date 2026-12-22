@@ -97,7 +97,7 @@ def wittCharPCompatibleRelativeCokernelComposite :
   letI := ringHomTensorAddCommGroup (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p E n ρE hE O hO) (wittCharPRestrictedMap p A k E n ρA hA ρE hE N O hN hO ((u.comp q).comp f) ((w.comp v).comp t) (wittTestResidueSquare_comp A k B l E n ρA ρB ρE f t hft (u.comp q) (w.comp v) (wittTestResidueSquare_comp B l C m E n ρB ρC ρE q v hqv u w huw))) P
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p E n ρE hE O hO) (wittCharPRestrictedMap p A k E n ρA hA ρE hE N O hN hO ((u.comp q).comp f) ((w.comp v).comp t) (wittTestResidueSquare_comp A k B l E n ρA ρB ρE f t hft (u.comp q) (w.comp v) (wittTestResidueSquare_comp B l C m E n ρB ρC ρE q v hqv u w huw))) P
   letI := ringHomTensorSourceModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p E n ρE hE O hO) (wittCharPRestrictedMap p A k E n ρA hA ρE hE N O hN hO ((u.comp q).comp f) ((w.comp v).comp t) (wittTestResidueSquare_comp A k B l E n ρA ρB ρE f t hft (u.comp q) (w.comp v) (wittTestResidueSquare_comp B l C m E n ρB ρC ρE q v hqv u w huw))) P
-  simpa only [RingHom.comp_assoc] using (wittCharPCompatibleRelativeCokernelMap p A k C m E n ρA hA ρC hC ρE hE N L O hN hL hO u w huw b s hbs c z hcz hcb (q.comp f) (v.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft q v hqv) P Q hIP D F hact hD hproj).comp (wittCharPCompatibleRelativeCokernelMap p A k B l C m ρA hA ρB hB ρC hC N M L hN hM hL q v hqv a r har b s hbs hba f t hft P Q hIP D F hact hD hproj)
+  simpa only [RingHom.comp_assoc] using! (wittCharPCompatibleRelativeCokernelMap p A k C m E n ρA hA ρC hC ρE hE N L O hN hL hO u w huw b s hbs c z hcz hcb (q.comp f) (v.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft q v hqv) P Q hIP D F hact hD hproj).comp (wittCharPCompatibleRelativeCokernelMap p A k B l C m ρA hA ρB hB ρC hC N M L hN hM hL q v hqv a r har b s hbs hba f t hft P Q hIP D F hact hD hproj)
 
 include hact hD in
 theorem wittCharPCompatibleRelativeCokernelComposite_mk :
@@ -161,7 +161,7 @@ theorem wittCharPCompatibleRelativeCokernelComposite_mk :
   have ht := congrArg (fun f => f x) (wittCharPCompatibleRelativeTensorComposite_eq_map p A k B l C m ρA hA ρB hB ρC hC N M L hN hM hL q v hqv a r har b s hbs hba f t hft P E n ρE hE O hO u w huw c z hcz hcb)
   simp only [wittCharPCompatibleRelativeTensorComposite, RingHom.comp_assoc, id_eq, LinearMap.comp_apply] at ht
   rw [wittCharPCompatibleRelativeCokernelMap_mk]
-  simpa only [wittCharPCompatibleRelativeCokernelComposite, RingHom.comp_assoc, id_eq, AddMonoidHom.comp_apply, ht] using hh
+  simpa only [wittCharPCompatibleRelativeCokernelComposite, RingHom.comp_assoc, id_eq, AddMonoidHom.comp_apply, ht] using! hh
 
 include hact hD in
 theorem wittCharPCompatibleRelativeCokernelComposite_eq_map :

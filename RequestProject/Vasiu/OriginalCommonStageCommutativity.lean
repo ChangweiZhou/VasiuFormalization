@@ -45,14 +45,14 @@ theorem commutativity_at_common_stage
     have hc := congrArg
       (fun z => z ≫ (pullbackSymmetry pj pj).hom ≫ O.mul)
       (coefficientPairTransition_comparison p0 h)
-    simpa only [Category.assoc] using hc
+    simpa only [Category.assoc] using! hc
   have hR : (E.hom ≫ m) ≫ finiteCoefficientBaseChangeTransition p0 h =
       finiteCoefficientBaseChangeTransition (pullback.fst p0 p0 ≫ p0) h ≫ O.groupLawRight (.inr false) := by
     rw [Category.assoc,← hmap,← Category.assoc,coefficientPairTransition_comparison,Category.assoc]
     rfl
   have hbase : (E.hom ≫ (pullbackSymmetry pk pk).hom ≫ m) ≫ pk = (E.hom ≫ m) ≫ pk := by
     have hs := congrArg (fun z => E.hom ≫ z) (mulSymmetry_word_structure pk m hm)
-    simpa only [Category.assoc,hm] using hs
+    simpa only [Category.assoc,hm] using! hs
   have hh := coefficient_stage_law_of_fixedModel_equality p0 (pullback.fst p0 p0 ≫ p0) h
     (O.groupLawLeft (.inr false)) (O.groupLawRight (.inr false))
     (E.hom ≫ (pullbackSymmetry pk pk).hom ≫ m) (E.hom ≫ m) hL hR hbase heq

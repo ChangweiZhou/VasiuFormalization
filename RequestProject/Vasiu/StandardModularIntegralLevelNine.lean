@@ -360,10 +360,10 @@ def fieldParams (φ : A →+* F) : FieldParams F :=
     ((c_isUnit R).map φ).ne_zero
     (by
       have := ((e_isUnit R).map φ).ne_zero
-      simpa only [map_add, map_mul, map_pow, map_ofNat] using this)
+      simpa only [map_add, map_mul, map_pow, map_ofNat] using! this)
     (by
       have := ((f_isUnit R).map φ).ne_zero
-      simpa only [map_sub, map_mul, map_ofNat] using this)
+      simpa only [map_sub, map_mul, map_ofNat] using! this)
 
 @[simp] theorem fieldParams_w (φ : A →+* F) : (fieldParams R φ).w = φ (w R) := rfl
 @[simp] theorem fieldParams_c (φ : A →+* F) : (fieldParams R φ).c = φ (cCoord R) := rfl
@@ -394,11 +394,11 @@ def rootsP (ψ : LevelNine R →+* F) : (fieldParams R (ψ.comp ι)).PRoots wher
   hu := by
     have h := congrArg (ψ.comp (inclP R).toRingHom) (uP_cube R)
     simp only [map_pow, ZW.eval_map] at h
-    simpa [fieldParams] using h
+    simpa [fieldParams] using! h
   hv := by
     have h := congrArg (ψ.comp (inclP R).toRingHom) (vP_cube R)
     simp only [map_pow, ZW.eval_map] at h
-    simpa [fieldParams] using h
+    simpa [fieldParams] using! h
 
 /-- The cube roots for `Q` at a field-valued point `ψ` of `Y(9)`. -/
 def rootsQ (ψ : LevelNine R →+* F) : (fieldParams R (ψ.comp ι)).QRoots where
@@ -407,11 +407,11 @@ def rootsQ (ψ : LevelNine R →+* F) : (fieldParams R (ψ.comp ι)).QRoots wher
   hu := by
     have h := congrArg (ψ.comp (inclQ R).toRingHom) (uQ_cube R)
     simp only [map_pow, ZW.eval_map] at h
-    simpa [fieldParams] using h
+    simpa [fieldParams] using! h
   hv := by
     have h := congrArg (ψ.comp (inclQ R).toRingHom) (vQ_cube R)
     simp only [map_pow, ZW.eval_map] at h
-    simpa [fieldParams] using h
+    simpa [fieldParams] using! h
 
 /-- **Every field-valued point of `Y(9)` carries a full level-nine structure lifting the
 level-three one**: `3P = T`, `3Q = Q₀`, and `P`, `Q` independent of order nine. -/

@@ -29,5 +29,5 @@ theorem inputGlobalAssociativity :
     (inputCanonicalPairMap_mul R i O A I a)
   change inputCanonicalTripleMap R i O A I a ≫ _ = inputCanonicalTripleMap R i O A I a ≫ _ at h
   have h' := congrArg (fun f => (inputTriplePatchIso R i O A I a).hom ≫ f) h
-  simpa only [← Category.assoc, inputCanonicalTripleMap_comparison] using h'
+  simpa only [← Category.assoc, inputCanonicalTripleMap_comparison] using! h'
 end VasiuICM.TypedActualInputGlue

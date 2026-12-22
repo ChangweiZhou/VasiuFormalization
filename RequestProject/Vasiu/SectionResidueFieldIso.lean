@@ -12,9 +12,9 @@ theorem residueFieldMap_isIso_of_section
     {S X : Scheme.{u}} (p : X ⟶ S) (e : S ⟶ X)
     (he : e ≫ p = 𝟙 S) (s : S) : IsIso (p.residueFieldMap (e s)) := by
   have hpoint : (e ≫ p) s = s := by
-    simpa using congrArg (fun f : S ⟶ S => f s) he
+    simpa using! congrArg (fun f : S ⟶ S => f s) he
   have hmap : (e ≫ p).residueFieldMap s = (S.residueFieldCongr hpoint).hom := by
-    simpa only [Scheme.residueFieldMap_id, Category.comp_id] using
+    simpa only [Scheme.residueFieldMap_id, Category.comp_id] using!
       (Scheme.Hom.residueFieldMap_congr he s)
   letI : IsIso ((e ≫ p).residueFieldMap s) := by
     rw [hmap]

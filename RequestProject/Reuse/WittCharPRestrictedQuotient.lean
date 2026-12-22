@@ -17,7 +17,7 @@ theorem wittCharPResidueSection_head (x : WittVector p k) :
     ρ ((δ x).coeff 0) = x.coeff 0 := by
   have he := congrArg (fun w : WittVector p k => w.coeff 0)
     (RingHom.congr_fun (wittCharPResidueSection_splitting p A k ρ hρ N hN) x)
-  simpa only [RingHom.comp_apply, RingHom.id_apply, WittVector.map_coeff] using he
+  simpa only [RingHom.comp_apply, RingHom.id_apply, WittVector.map_coeff] using! he
 
 /-- A literal head lift; no coefficient-ring section of A is assumed. -/
 def wittCharPRestrictedHeadLift (a : A) : B :=

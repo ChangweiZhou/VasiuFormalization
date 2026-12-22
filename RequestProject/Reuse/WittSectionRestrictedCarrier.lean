@@ -22,7 +22,7 @@ theorem wittSectionRestricted_witness (ρ : A →+* k)
   have hz : WittVector.map ρ (w-s b) = 0 := by
     apply WittVector.ext
     intro n
-    simpa only [WittVector.map_coeff, WittVector.zero_coeff] using hb.1 n
+    simpa only [WittVector.map_coeff, WittVector.zero_coeff] using! hb.1 n
   rw [map_sub, sub_eq_zero] at hz
   exact hz.trans (RingHom.congr_fun hs b)
 

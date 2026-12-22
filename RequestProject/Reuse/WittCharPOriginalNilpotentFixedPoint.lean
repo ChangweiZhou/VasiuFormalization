@@ -58,7 +58,7 @@ theorem wittCharPOriginalCanonicalNilpotent_fixedPoint_zero :
       have hsucc : d-1+1 = d := by omega
       letI : CharP (B ⧸ (RingHom.ker g)^(d-1)) p := wittCharPNilpotentQuotient_charP p B l C m ρB ρC g s hgs (d-1) hn
       have h2 : (RingHom.ker (nilpotentKernelQuotient B C g (d-1)))^2 = ⊥ :=
-        nilpotentKernelQuotient_kernel_square_zero B C g (d-1) hn (by simpa only [hsucc] using hpow)
+        nilpotentKernelQuotient_kernel_square_zero B C g (d-1) hn (by simpa only [hsucc] using! hpow)
       have ht := ih (d-1) hdlt (B := (B ⧸ (RingHom.ker g)^(d-1)))
         (ρB := (wittCharPNilpotentQuotientResidue B l C m ρB ρC g s hgs (d-1) hn)) (hB := (wittCharPNilpotentQuotientResidue_surjective B l C m ρB hB ρC g s hgs (d-1) hn)) (hM := (wittCharPNilpotentQuotientResidue_kernel_pow B l C m ρB ρC M hM g s hgs (d-1) hn))
         (f := (nilpotentKernelQuotient B C g (d-1)).comp f) (hft := (wittTestResidueSquare_comp A k B l (B ⧸ (RingHom.ker g)^(d-1)) l ρA ρB (wittCharPNilpotentQuotientResidue B l C m ρB ρC g s hgs (d-1) hn) f t hft (nilpotentKernelQuotient B C g (d-1)) (RingHom.id l) (wittCharPNilpotentQuotient_residue_square B l C m ρB ρC g s hgs (d-1) hn)))
@@ -78,7 +78,7 @@ theorem wittCharPOriginalCanonicalNilpotent_fixedPoint_zero :
       letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P
       letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p C m ρC hC L hL) (wittCharPRestrictedMap p A k C m ρA hA ρC hC N L hN hL (g.comp f) (s.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft g s hgs)) Q
       letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p C m ρC hC L hL) (wittCharPRestrictedMap p A k C m ρA hA ρC hC N L hN hL (g.comp f) (s.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft g s hgs)) P
-      simpa only [hcomp, RingHom.comp_id] using
+      simpa only [hcomp, RingHom.comp_id] using!
         (wittCharPOriginalCanonicalSquareZero_fixedPoint_composition p A k B l (B ⧸ (RingHom.ker g)^(d-1)) l ρA hA ρB hB (wittCharPNilpotentQuotientResidue B l C m ρB ρC g s hgs (d-1) hn) (wittCharPNilpotentQuotientResidue_surjective B l C m ρB hB ρC g s hgs (d-1) hn) N M M hN hM (wittCharPNilpotentQuotientResidue_kernel_pow B l C m ρB ρC M hM g s hgs (d-1) hn) f t hft (nilpotentKernelQuotient B C g (d-1)) (RingHom.id l) (wittCharPNilpotentQuotient_residue_square B l C m ρB ρC g s hgs (d-1) hn) P Q hIP D F hact hD C m ρC hC L hL (nilpotentKernelFactor B C g (d-1) hn) s (wittCharPNilpotentFactor_residue_square B l C m ρB ρC g s hgs (d-1) hn) h2 hproj (ht hproj))
 
 end VasiuICM

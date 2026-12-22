@@ -49,7 +49,7 @@ theorem affine_selected_stalkJet
   · exact Eq.mp (congrArg (fun I : Ideal Γ(X,U) =>
         Ideal.Quotient.mk (I.map (Ideal.Quotient.mk J)) e = 1) hq) heq
   · intro p hp
-    exact hep p (by simpa only [hq] using hp)
+    exact hep p (by simpa only [hq] using! hp)
   · intro b
     change Ideal.quotEquivOfEq hJ (E (Ideal.Quotient.mk _ (Ideal.Quotient.mk J b))) = _
     rw [hE]

@@ -23,7 +23,7 @@ theorem wittPowerSeriesReduction_surjective :
 theorem wittPowerSeriesReduction_ker :
     RingHom.ker (wittPowerSeriesReduction d p k) =
       Ideal.span {(p : MvPowerSeries (Fin d) (WittVector p k))} := by
-  simpa only [wittPowerSeriesReduction, map_natCast] using
+  simpa only [wittPowerSeriesReduction, map_natCast] using!
     powerSeriesMap_ker (Fin d) (WittVector p k) k WittVector.constantCoeff
       (p : WittVector p k) WittVector.ker_constantCoeff
 

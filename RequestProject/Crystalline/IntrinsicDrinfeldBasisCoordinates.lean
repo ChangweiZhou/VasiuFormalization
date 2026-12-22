@@ -32,7 +32,7 @@ theorem IsDrinfeldBasisOver.basisTuple_injective
   let ha := G.toAnthropicRelativeGroupLaw.basisTupleOver_over n t P Q
   have hg : graphOver G.hom (a i) (ha i) = graphOver G.hom (a j) (ha j) := by
     apply pullback.hom_ext
-    · simpa only [graphOver_fst] using hij
+    · simpa only [graphOver_fst] using! hij
     · simp only [graphOver_snd]
   let y : T := Classical.choice inferInstance
   exact (Set.disjoint_iff_forall_ne.mp (h.graph_ranges_disjoint G t hne))
@@ -69,7 +69,7 @@ theorem IsDrinfeldBasisOver.exists_basisTuple_of_mulByN_eq
   let c : Spec (CommRingCat.of K) ⟶ (G.torsion n).carrier := pullback.lift q.1 t hq
   have hc : c ≫ (G.torsion n).hom = t := pullback.lift_snd _ _ _
   let b : Spec (CommRingCat.of K) ⟶ I.subscheme :=
-    H.lift c (𝟙 _) (by simpa only [Category.id_comp] using hc)
+    H.lift c (𝟙 _) (by simpa only [Category.id_comp] using! hc)
   have hb : b ≫ I.subschemeι = graphOver G.hom q.1 q.2 := by
     apply pullback.hom_ext
     · rw [Category.assoc, ← G.torsionIdealToTorsion_incl, ← Category.assoc]
@@ -85,11 +85,11 @@ theorem IsDrinfeldBasisOver.exists_basisTuple_of_mulByN_eq
       (G.toAnthropicRelativeGroupLaw.basisTupleOver_over n t P Q i) s =
         graphOver G.hom q.1 q.2 s := by
     have hb' := congrArg (fun m : Spec (CommRingCat.of K) ⟶ pullback G.hom t => m s) hb
-    simpa only [Scheme.Hom.comp_apply, Subsingleton.elim y s] using hi.trans hb'
+    simpa only [Scheme.Hom.comp_apply, Subsingleton.elim y s] using! hi.trans hb'
   have heq := schemeSection_eq_of_apply_eq (pullback.snd G.hom t) _ _
     (graphOver_snd G.hom _ _) (graphOver_snd G.hom q.1 q.2) s hpoint
   refine ⟨i, ?_⟩
-  simpa only [graphOver_fst] using congrArg
+  simpa only [graphOver_fst] using! congrArg
     (fun m : Spec (CommRingCat.of K) ⟶ pullback G.hom t => m ≫ pullback.fst G.hom t) heq
 
 /-- The actual index homomorphism exhausts the n-torsion of the represented
@@ -104,7 +104,7 @@ theorem IsDrinfeldBasisOver.exists_drinfeldIndexHom [NeZero n]
   let q' := overHomToSchemeHomOver q
   have hq' : q'.1 ≫ G.mulByN n = t ≫ G.one := by
     apply (G.section_pow_eq_one_iff t q' n).mp
-    simpa only [q', schemeHomOverToOverHom_overHomToSchemeHomOver] using hq
+    simpa only [q', schemeHomOverToOverHom_overHomToSchemeHomOver] using! hq
   obtain ⟨i, hi⟩ := h.exists_basisTuple_of_mulByN_eq G t q' hq'
   refine ⟨DrinfeldIndex.pairEquiv.symm i, ?_⟩
   apply Over.OverMorphism.ext

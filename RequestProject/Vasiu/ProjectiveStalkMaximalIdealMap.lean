@@ -35,7 +35,7 @@ theorem map_maximalIdeal_of_projective_stalk_alignment
     rw [ht]
     exact Ideal.subset_span (Set.mem_singleton t)
   have htunit : ¬ IsUnit t := by
-    simpa only [IsLocalRing.mem_maximalIdeal,mem_nonunits_iff] using htmem
+    simpa only [IsLocalRing.mem_maximalIdeal,mem_nonunits_iff] using! htmem
   have hpoint := image_eq_origin_of_stalk_alignment K x t htunit g halign
   obtain ⟨hx,hcoord⟩ := pullback_coordinate_of_stalk_alignment K x t g halign
   rw [origin_stalk_maximalIdeal_at K (g x) hpoint hx,

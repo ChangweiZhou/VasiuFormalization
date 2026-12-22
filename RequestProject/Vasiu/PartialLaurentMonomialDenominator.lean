@@ -25,7 +25,7 @@ theorem partialLaurentExponent_represent (e : partialLaurentExponent N J) :
     (fun i => (e.val i + n * (partialLaurentDenominatorExponent N J).val i).toNat),?_⟩
   apply Subtype.ext
   funext i
-  simpa [partialLaurentNatExponent,nsmul_eq_mul] using (Int.toNat_of_nonneg (hn i)).symm
+  simpa [partialLaurentNatExponent,nsmul_eq_mul] using! (Int.toNat_of_nonneg (hn i)).symm
 
 variable (R : Type u) [CommRing R]
 def partialLaurentDenominator : MvPolynomial (Fin N) R :=

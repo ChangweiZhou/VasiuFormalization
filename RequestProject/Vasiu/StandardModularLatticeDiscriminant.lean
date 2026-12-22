@@ -55,7 +55,7 @@ lemma isConnected_compl_lattice (L : PeriodPair) : IsConnected ((L.lattice : Set
     (countable_of_Lindelof_of_discrete (X := L.lattice))
 
 lemma halfPeriod_notMem_lattice (L : PeriodPair) : L.ω₁ / 2 ∉ L.lattice := by
-  simpa [inv_mul_eq_div] using L.ω₁_div_two_notMem_lattice
+  simpa [inv_mul_eq_div] using! L.ω₁_div_two_notMem_lattice
 
 /-- `℘` is not locally constant at any point off the lattice. -/
 theorem weierstrassP_not_locally_const {L : PeriodPair} {z₀ c : ℂ}
@@ -217,7 +217,7 @@ theorem no_double_root (L : PeriodPair) (r a : ℂ) (hr : r ≠ 0) (ha2 : a ^ 2 
   have hderiv_v : ∀ w ∉ L.lattice, HasDerivAt (ricV L r a) 0 w := by
     intro w hw
     have hlin : HasDerivAt (fun z : ℂ => -(a * z)) (-a) w := by
-      simpa using ((hasDerivAt_id w).const_mul a).neg
+      simpa using! ((hasDerivAt_id w).const_mul a).neg
     have hE : HasDerivAt (fun z : ℂ => Complex.exp (-(a * z)))
         (Complex.exp (-(a * w)) * (-a)) w := hlin.cexp
     have h6 := (hderiv_u w hw).mul hE
@@ -234,7 +234,7 @@ theorem no_double_root (L : PeriodPair) (r a : ℂ) (hr : r ≠ 0) (ha2 : a ^ 2 
     intro l
     have hmem : L.ω₁ / 2 + (l : ℂ) ∉ L.lattice := by
       intro hmem
-      exact hz₀ (by simpa using sub_mem hmem l.2)
+      exact hz₀ (by simpa using! sub_mem hmem l.2)
     have hper : ricU L r a (L.ω₁ / 2 + (l : ℂ)) = ricU L r a (L.ω₁ / 2) := by
       simp only [ricU, ric, L.weierstrassP_add_coe, L.derivWeierstrassP_add_coe]
     have h1 := hconst _ hmem _ hz₀
@@ -264,7 +264,7 @@ theorem no_double_root (L : PeriodPair) (r a : ℂ) (hr : r ≠ 0) (ha2 : a ^ 2 
   have hpair := LinearIndependent.pair_iff.mp L.indep (n : ℝ) (-(m : ℝ)) hlin
   have hm0 : m = 0 := by
     have h := hpair.2
-    simpa using h
+    simpa using! h
   have hω₁ : L.ω₁ = 0 := by
     rw [hm0] at hm
     simp only [Int.cast_zero, zero_mul, neg_eq_zero, mul_eq_zero] at hm

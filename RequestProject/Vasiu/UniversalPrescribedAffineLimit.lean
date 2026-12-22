@@ -53,7 +53,7 @@ theorem prescribedThreePowerLimitProjection_compat {i j : ℕ} (h : i ≤ j) :
     prescribedThreePowerLimitProjection R j ≫ prescribedThreePowerTransitionLE R h =
       prescribedThreePowerLimitProjection R i := by
   have hh := (prescribedThreePowerLimitCone R).w (homOfLE h).op
-  simpa only [prescribedThreePowerLimitCone_projection] using hh
+  simpa only [prescribedThreePowerLimitCone_projection] using! hh
 
 def prescribedThreePowerLimitBase : prescribedThreePowerLimitScheme R ⟶
     Spec (CommRingCat.of (CoordinateRing R)) :=

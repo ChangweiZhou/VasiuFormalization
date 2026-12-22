@@ -7,7 +7,7 @@ variable (R : Type*) [CommRing R]
 
 def monicIntegerRootMap (F : ℤ[X]) (a : R)
     (ha : (F.map (Int.castRingHom R)).IsRoot a) : AdjoinRoot F →+* R :=
-  AdjoinRoot.lift (Int.castRingHom R) a (by simpa only [Polynomial.IsRoot, Polynomial.eval_map] using ha)
+  AdjoinRoot.lift (Int.castRingHom R) a (by simpa only [Polynomial.IsRoot, Polynomial.eval_map] using! ha)
 
 theorem monicIntegerRootMap_root (F : ℤ[X]) (a : R)
     (ha : (F.map (Int.castRingHom R)).IsRoot a) :

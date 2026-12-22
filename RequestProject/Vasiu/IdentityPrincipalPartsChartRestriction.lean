@@ -34,7 +34,7 @@ theorem identity_principal_parts_chart_restriction
   · rw [← A.one.ker.map_ideal (U := U') (V := U) hU, hI,
       Ideal.map_span, Set.image_singleton]
     rfl
-  · simpa only [map_pow] using
+  · simpa only [map_pow] using!
       Scheme.Modules.unitMap_frame_coefficient_restrict
         (A.unitToIdentityDivisor n) U.1 U'.1 hU η (t ^ n) hcan
 

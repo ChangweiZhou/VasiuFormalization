@@ -24,7 +24,7 @@ theorem atPrimeRightChartValue_overlap_basicOpen :
   have h := nativeChartValue_basicOpen (Localization.AtPrime q)
     (pairOpen (CommRingCat.of (Localization.AtPrime q)) x y) y x
     (atPrimeRightChartValue R q x y) (atPrimeRightChartValue_algebraMap R q x y)
-  simpa only [mul_comm] using h
+  simpa only [mul_comm] using! h
 
 theorem atPrimeLeftChartValue_overlap_square :
     let A := CommRingCat.of (Localization.AtPrime q)

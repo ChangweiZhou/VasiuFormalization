@@ -85,7 +85,7 @@ lemma mulByN_mul (m n : ℕ) : G.mulByN (m * n) = G.mulByN m ≫ G.mulByN n := b
   have : ((𝟙 G.overObj) ^ m) ≫ ((𝟙 G.overObj) ^ n)
       = (((𝟙 G.overObj) ^ m) ≫ (𝟙 G.overObj)) ^ n := by
     have h := GrpObj.comp_zpow ((𝟙 G.overObj) ^ m) (𝟙 G.overObj) (n : ℤ)
-    simpa using h
+    simpa using! h
   rw [this, Category.comp_id]
 
 /-! ### Compatibility with base change -/

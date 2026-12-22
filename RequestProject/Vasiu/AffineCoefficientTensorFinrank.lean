@@ -42,7 +42,7 @@ theorem affineCoefficientSpec_tensor_finrank
     refine ⟨⟨0,1,?_⟩⟩
     intro h
     have hh := congrArg (Scheme.ΓSpecIso (CommRingCat.of K)).hom h
-    exact zero_ne_one (by simpa using hh : (0 : K) = 1)
+    exact zero_ne_one (by simpa using! hh : (0 : K) = 1)
   let E : D ⊗[K] (K ⊗[R] M) ≃ₗ[D] D ⊗[R] M :=
     TensorProduct.AlgebraTensorModule.cancelBaseChange R K D D M
   exact E.finrank_eq.symm.trans (Module.finrank_baseChange (R := D) (S := K) (M' := K ⊗[R] M))

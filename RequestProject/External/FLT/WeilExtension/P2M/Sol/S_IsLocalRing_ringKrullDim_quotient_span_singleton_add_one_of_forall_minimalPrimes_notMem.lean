@@ -50,7 +50,7 @@ theorem exists_ringKrullDim_eq_natCast (R : Type u) [CommRing R] [IsNoetherianRi
   | bot => exact absurd hd h2
   | coe d =>
     cases d with
-    | top => exact absurd hd (by simpa using h1)
+    | top => exact absurd hd (by simpa using! h1)
     | coe d => exact ⟨d, rfl⟩
 
 end FromABFreeness
@@ -208,7 +208,7 @@ variable {R : Type u} [CommRing R] [IsLocalRing R] [IsNoetherianRing R]
 theorem annihilator_self_eq_bot (R : Type u) [CommRing R] : Module.annihilator R R = ⊥ := by
   rw [eq_bot_iff]
   intro r hr
-  simpa using Module.mem_annihilator.mp hr 1
+  simpa using! Module.mem_annihilator.mp hr 1
 
 theorem ringKrullDim_quotSMulTop_succ_eq_of_forall_notMem_minimalPrimes
     {x : R} (hx : x ∈ maximalIdeal R) (hxmin : ∀ p ∈ minimalPrimes R, x ∉ p) :

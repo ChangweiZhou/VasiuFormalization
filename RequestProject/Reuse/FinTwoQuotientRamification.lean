@@ -31,6 +31,6 @@ theorem finTwoQuotient_ramification
       ((IsLocalRing.maximalIdeal B).comap e.toRingHom) (IsLocalRing.maximalIdeal B)
       e.toRingHom le_rfl (p - 1) h
     apply hn
-    simpa only [Ideal.mem_comap, RingEquiv.coe_toRingHom, map_natCast] using ht
+    simpa only [Ideal.mem_comap, RingEquiv.coe_toRingHom, map_natCast] using! ht
 
 end VasiuICM

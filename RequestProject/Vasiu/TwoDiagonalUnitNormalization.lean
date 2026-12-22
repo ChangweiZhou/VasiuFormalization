@@ -35,7 +35,7 @@ theorem twoDiagonalUnit_normalize {K : Type*} [CommRing K]
   ext a b
   fin_cases a <;> fin_cases b <;>
     simp [twoDiagonalUnit, Matrix.mul_apply,Fin.sum_univ_two, mul_assoc]
-  simpa [mul_assoc] using hh
+  simpa [mul_assoc] using! hh
 
 end VasiuICM
 #print axioms VasiuICM.twoDiagonalUnit_normalize

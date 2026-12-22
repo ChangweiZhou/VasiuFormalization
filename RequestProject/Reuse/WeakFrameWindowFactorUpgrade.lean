@@ -26,7 +26,7 @@ theorem weakFrameWindowFactorUpgrade_scalar_factor (hr : σ r = r) (f : X ⟶ Y)
       (f ≫ b ≫ c).toLinearMap := by
   have hfac (v : X) : r • a v = f.toLinearMap v := by
     have h := congrArg (fun m : X →ₗ[R] Y => m v) hfactor
-    simpa only [LinearMap.comp_apply, LinearMap.smul_apply, LinearMap.id_apply] using h
+    simpa only [LinearMap.comp_apply, LinearMap.smul_apply, LinearMap.id_apply] using! h
   apply LinearMap.ext
   intro x
   change r • c.toLinearMap (b.toLinearMap (a x)) = c.toLinearMap (b.toLinearMap (f.toLinearMap x))

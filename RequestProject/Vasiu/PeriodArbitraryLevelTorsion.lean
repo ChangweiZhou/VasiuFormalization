@@ -87,7 +87,7 @@ include hN in
   unfold periodLevelPoint
   congr 1
   apply (div_eq_iff (Nat.cast_ne_zero.mpr (Nat.ne_of_gt hN))).mpr
-  simpa only [nsmul_eq_mul,mul_one,mul_comm] using he
+  simpa only [nsmul_eq_mul,mul_one,mul_comm] using! he
 
  def periodLevelTorsionMap : (ZMod N × ZMod N) →+
     Submodule.torsionBy ℤ (model J).toAffine.Point (N:ℤ) where
@@ -118,12 +118,12 @@ include hN in
     obtain ⟨ha,hb⟩ := (periodLevelPoint_eq_iff J N hN _ _ _ _).mp hh
     apply Prod.ext
     · have hc := (ZMod.intCast_zmod_eq_zero_iff_dvd _ N).mpr ha
-      exact sub_eq_zero.mp (by simpa using hc)
+      exact sub_eq_zero.mp (by simpa using! hc)
     · have hc := (ZMod.intCast_zmod_eq_zero_iff_dvd _ N).mpr hb
-      exact sub_eq_zero.mp (by simpa using hc)
+      exact sub_eq_zero.mp (by simpa using! hc)
   · intro P
     have hp : N • P.val = 0 := by
-      simpa only [Submodule.mem_torsionBy_iff,natCast_zsmul] using P.property
+      simpa only [Submodule.mem_torsionBy_iff,natCast_zsmul] using! P.property
     obtain ⟨a,b,hab⟩ := periodLevelPoint_spans J N hN P.val hp
     refine ⟨((a:ZMod N),(b:ZMod N)),Subtype.ext ?_⟩
     exact (periodLevelTorsionMap_intCast J N hN a b).trans hab

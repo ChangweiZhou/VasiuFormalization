@@ -80,7 +80,7 @@ theorem hodgePointConjugation_bijective
     have := congrArg
       (fun z : RealGL2 =>
         (hodgeConjugator J hJ)⁻¹ * z * hodgeConjugator J hJ) hxy
-    simpa [hodgePointConjugation] using this
+    simpa [hodgePointConjugation] using! this
   · intro y
     refine ⟨(hodgeConjugator J hJ)⁻¹ * y * hodgeConjugator J hJ, ?_⟩
     change hodgeConjugator J hJ *

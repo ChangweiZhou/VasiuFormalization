@@ -41,7 +41,7 @@ theorem scalingAwayMap_mk (s : CoordinateRing W) (t : CoordinateRing V)
       (HomogeneousLocalization.mk ⟨n, a, ⟨s ^ i, hi⟩, ⟨i, rfl⟩⟩) =
         HomogeneousLocalization.mk (𝒜 := degree V) (x := Submonoid.powers t)
           ⟨n, ⟨f a, hf _ _ a.property⟩,
-            ⟨t ^ i, by simpa only [map_pow, hst] using hf _ _ hi⟩,
+            ⟨t ^ i, by simpa only [map_pow, hst] using! hf _ _ hi⟩,
             ⟨i, rfl⟩⟩ := by
   rw [scalingAwayMap, HomogeneousLocalization.map_mk]
   apply congrArg HomogeneousLocalization.mk
@@ -76,7 +76,7 @@ theorem scalingAwayMap_comp_awayMap {e : ℕ}
     (scalingAwayMap W V f hf (s * r) (t * v) (by rw [map_mul, hs, hr])).comp
         (awayMap (degree W) hdeg (rfl : s * r = s * r)) =
       (awayMap (degree V)
-        (show v ∈ degree V e from by simpa only [hr] using hf _ _ hdeg)
+        (show v ∈ degree V e from by simpa only [hr] using! hf _ _ hdeg)
         (rfl : t * v = t * v)).comp (scalingAwayMap W V f hf s t hs) := by
   exact ScalingLocalizationCore.mapAway_comp_awayMap
     (degree W) (degree V) f hf s r t v hs hr hdeg

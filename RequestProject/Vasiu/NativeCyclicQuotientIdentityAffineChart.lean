@@ -23,7 +23,7 @@ include hn hb in
   letI : Fact (1 < n) := ⟨hn⟩
   obtain ⟨hP,hQ⟩ := hb.generators_pow_eq_one G (𝟙 _) hn
   have hz : G.cyclicCosetSection n P Q 0 0 = G.one := by
-    simpa only [CommGroupSchemeOver.cyclicCosetSection,Category.id_comp] using
+    simpa only [CommGroupSchemeOver.cyclicCosetSection,Category.id_comp] using!
       G.basisTuple_zero_index (𝟙 _) P Q hP hQ
   have hzero : G.one s ∈ G.cyclicCosetRange n P Q 0 := by
     apply Set.mem_iUnion.mpr
@@ -38,7 +38,7 @@ theorem nativeCyclicQuotientOne_range_chartOne :
   rintro _ ⟨s,rfl⟩
   let z : (nativeCyclicChartOpen W n hu P Q ((1 : Fin 2).val : ZMod n)).toScheme :=
     ⟨(projectiveCommGroupScheme W).one s,
-      by simpa using nativeCyclicSourceOne_mem_chartOne W n hu P Q hn hb s⟩
+      by simpa using! nativeCyclicSourceOne_mem_chartOne W n hu P Q hn hb s⟩
   refine ⟨nativeCyclicLocalQuotientProjection W n hu P Q hn hb (1 : Fin 2) z,?_⟩
   have h := congrArg (fun k : (nativeCyclicChartOpen W n hu P Q ((1 : Fin 2).val : ZMod n)).toScheme ⟶
       nativeCyclicGluedQuotient W n hu P Q hn hb => k z)

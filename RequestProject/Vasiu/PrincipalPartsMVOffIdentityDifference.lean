@@ -45,7 +45,7 @@ theorem PrincipalPartsMVWitness.offIdentity_difference
   refine ⟨f1,hf1,?_⟩
   have hunit : Scheme.Modules.Hom.app (A.unitToIdentityDivisor n) O f0 =
       f0 • Scheme.Modules.Hom.app (A.unitToIdentityDivisor n) O (1 : Γ(A.carrier,O)) := by
-    simpa only [smul_eq_mul, mul_one] using
+    simpa only [smul_eq_mul, mul_one] using!
       (Scheme.Modules.Hom.app_smul (A.unitToIdentityDivisor n) f0 (1 : Γ(A.carrier,O)))
   apply A.unitToIdentityDivisor_app_injective n O
   rw [moduleHom_app_restrict, w.difference, map_sub, moduleRestriction_comp,

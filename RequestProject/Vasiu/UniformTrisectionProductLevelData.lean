@@ -49,17 +49,17 @@ def coefficientChange {B : Type} [CommRing B] (f : L.S →+* B) : TowerLevel whe
   XQ := f L.XQ
   YQ := f L.YQ
   hlam := L.hlam.map f
-  hA1 := by simpa only [map_mul, map_ofNat] using congrArg f L.hA1
-  hA3 := by simpa only [map_mul, map_pow, map_sub, map_one] using congrArg f L.hA3
-  h3 := by simpa only [map_ofNat] using L.h3.map f
-  hw := by simpa only [map_add, map_pow, map_one, map_zero] using congrArg f L.hw
-  hA := by simpa only [map_sub, map_pow, map_one] using L.hA.map f
-  eqP := by simpa only [map_add, map_mul, map_pow, map_sub, map_one, map_ofNat] using congrArg f L.eqP
-  eqQ := by simpa only [map_add, map_mul, map_pow, map_sub, map_one, map_ofNat] using congrArg f L.eqQ
+  hA1 := by simpa only [map_mul, map_ofNat] using! congrArg f L.hA1
+  hA3 := by simpa only [map_mul, map_pow, map_sub, map_one] using! congrArg f L.hA3
+  h3 := by simpa only [map_ofNat] using! L.h3.map f
+  hw := by simpa only [map_add, map_pow, map_one, map_zero] using! congrArg f L.hw
+  hA := by simpa only [map_sub, map_pow, map_one] using! L.hA.map f
+  eqP := by simpa only [map_add, map_mul, map_pow, map_sub, map_one, map_ofNat] using! congrArg f L.eqP
+  eqQ := by simpa only [map_add, map_mul, map_pow, map_sub, map_one, map_ofNat] using! congrArg f L.eqQ
   uP := L.uP.map f
   uQ := L.uQ.map f
-  dP := by simpa only [map_add, map_mul, map_pow, map_sub, map_one, map_ofNat] using L.dP.map f
-  dQ := by simpa only [map_add, map_mul, map_pow, map_sub, map_one, map_ofNat] using L.dQ.map f
+  dP := by simpa only [map_add, map_mul, map_pow, map_sub, map_one, map_ofNat] using! L.dP.map f
+  dQ := by simpa only [map_add, map_mul, map_pow, map_sub, map_one, map_ofNat] using! L.dQ.map f
 
 @[simp] theorem coefficientChange_inverseLambda {B : Type} [CommRing B] (f : L.S →+* B) :
     (L.coefficientChange f).inverseLambda = f L.inverseLambda := by

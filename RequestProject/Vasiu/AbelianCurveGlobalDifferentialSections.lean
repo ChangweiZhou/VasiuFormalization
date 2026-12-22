@@ -30,7 +30,7 @@ theorem exists_global_differential_frame :
   have htop : V = ⊤ := by
     apply top_unique
     intro x hx
-    simpa only [Subsingleton.elim x s] using hs
+    simpa only [Subsingleton.elim x s] using! hs
   subst V
   exact ⟨ω, hω⟩
 
@@ -51,7 +51,7 @@ def globalDifferentialSectionsEquiv (ω : Γ(A.hom.kaehler, ⊤))
       Γ((Scheme.Modules.pushforward A.hom).obj A.hom.kaehler, ⊤) :=
   LinearEquiv.ofBijective (A.globalDifferentialScalarMap ω) (by
     have hf : Function.Bijective (fun a : Γ(A.carrier, ⊤) => a • ω) := by
-      simpa using hω.bijective (W := ⊤) le_rfl le_rfl
+      simpa using! hω.bijective (W := ⊤) le_rfl le_rfl
     exact hf.comp (A.app_bijective_of_reduced_locallyNoetherian_base ⊤))
 
 /-- The original differential H0 has dimension one over the original base field. -/

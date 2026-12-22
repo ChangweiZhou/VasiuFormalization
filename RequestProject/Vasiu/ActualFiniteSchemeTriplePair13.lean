@@ -33,7 +33,7 @@ def schemeTriplePair13Iso (a b c : P) :=
     (ActualTripleSource.stageFirst R i P s D.stage a b c)
     (ActualTripleSource.stageThird R i P s D.stage a b c)
     (by
-      simpa only [schemePairLeftBase, ActualTripleSource.stageFirst] using
+      simpa only [schemePairLeftBase, ActualTripleSource.stageFirst] using!
         (ActualTripleSource.stage_first_routes R i P s D.stage a b c).symm) (rfl)
     (W.schemeCanonicalPairIso D a c) (W.schemeCanonicalPairIso_ground D a c)
 

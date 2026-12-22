@@ -49,7 +49,7 @@ def identityEvaluation :
     Spec (CommRingCat.of B) ⟶
       pullback g (Spec.map (CommRingCat.ofHom (algebraMap R B))) :=
   pullback.lift (LG.one (Spec.map (CommRingCat.ofHom (algebraMap R B)))).1
-    (𝟙 _) (by simpa using (LG.one (Spec.map (CommRingCat.ofHom (algebraMap R B)))).2)
+    (𝟙 _) (by simpa using! (LG.one (Spec.map (CommRingCat.ofHom (algebraMap R B)))).2)
 
 @[simp] theorem identityEvaluation_fst :
     LG.identityEvaluation (B := B) ≫

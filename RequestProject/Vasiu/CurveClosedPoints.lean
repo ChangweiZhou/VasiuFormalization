@@ -33,7 +33,7 @@ theorem isClosed_singleton_of_nongeneric_of_affine_dimensionLEOne
     have heq : px = pg := PrimeSpectrum.ext (hbot.trans hpg.symm)
     have he := congrArg hU.fromSpec heq
     apply hx
-    simpa only [px, pg, hU.fromSpec_primeIdealOf] using he
+    simpa only [px, pg, hU.fromSpec_primeIdealOf] using! he
   have hs : (⟨x, hxU⟩ : U) ⤳ ⟨y, hyU⟩ :=
     U.isOpenEmbedding'.isInducing.specializes_iff.mp hxy
   have hle : px.asIdeal ≤ py.asIdeal :=
@@ -42,7 +42,7 @@ theorem isClosed_singleton_of_nongeneric_of_affine_dimensionLEOne
   have heq : px = py := PrimeSpectrum.ext (hpmax.eq_of_le py.isPrime.ne_top hle)
   have he := congrArg hU.fromSpec heq
   have hexy : x = y := by
-    simpa only [px, py, hU.fromSpec_primeIdealOf] using he
+    simpa only [px, py, hU.fromSpec_primeIdealOf] using! he
   exact hexy.symm
 
 end VasiuICM.RationalExtension

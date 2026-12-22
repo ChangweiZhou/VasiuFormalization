@@ -16,7 +16,7 @@ variable (u : C ⟶ D) (cF : LF ⟶ D) (cS : LS ⟶ D)
 
 /-- Canonical map between the genuine localized base changes. -/
 def localizedTailPullbackMap : pullback p bF ⟶ pullback p bS :=
-  pullback.map p bF p bS (𝟙 X) t (𝟙 C) (by simp) (by simpa using ht.symm)
+  pullback.map p bF p bS (𝟙 X) t (𝟙 C) (by simp) (by simpa using! ht.symm)
 
 include ha in
 /-- Naturality against any original-tail projection retaining its two legs. -/
@@ -59,7 +59,7 @@ theorem localizedTailFixedMap_full_readback
       localizedTailFixedMap u cS aS bS HS p g = f := by
   rw [localizedTailFixedMap, ← Category.assoc,
     ← localizedTailComparison_naturality u cF cS aF bF aS bS HF HS t r ht ha p P hPfst hPsnd]
-  simpa only [Category.assoc] using hread
+  simpa only [Category.assoc] using! hread
 
 end VasiuICM
 #print axioms VasiuICM.localizedTailComparison_naturality

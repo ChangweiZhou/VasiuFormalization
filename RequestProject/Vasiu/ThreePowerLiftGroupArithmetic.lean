@@ -32,8 +32,8 @@ theorem upper_labels_injective (N : ℕ) (hN : 0 < N) (A B : M)
   intro z w he
   let rz : Fin N × Fin N := (⟨z.1.val%N,Nat.mod_lt _ hN⟩,⟨z.2.val%N,Nat.mod_lt _ hN⟩)
   let rw' : Fin N × Fin N := (⟨w.1.val%N,Nat.mod_lt _ hN⟩,⟨w.2.val%N,Nat.mod_lt _ hN⟩)
-  have hA' : (A^3)^N=1 := by simpa only [← pow_mul] using hA
-  have hB' : (B^3)^N=1 := by simpa only [← pow_mul] using hB
+  have hA' : (A^3)^N=1 := by simpa only [← pow_mul] using! hA
+  have hB' : (B^3)^N=1 := by simpa only [← pow_mul] using! hB
   have hr : rz=rw' := by
     apply hold
     have hc := congrArg (fun t : M => t^3) he
@@ -46,7 +46,7 @@ theorem upper_labels_injective (N : ℕ) (hN : 0 < N) (A B : M)
   have hr2 : z.2.val%N=w.2.val%N := congrArg (fun t : Fin N × Fin N => t.2.val) hr
   have hqbound (k : Fin (3*N)) : k.val/N < 3 := by
     apply (Nat.div_lt_iff_lt_mul hN).mpr
-    simpa only [Nat.mul_comm] using k.isLt
+    simpa only [Nat.mul_comm] using! k.isLt
   let qz : Fin 3 × Fin 3 := (⟨z.1.val/N,hqbound z.1⟩,⟨z.2.val/N,hqbound z.2⟩)
   let qw : Fin 3 × Fin 3 := (⟨w.1.val/N,hqbound w.1⟩,⟨w.2.val/N,hqbound w.2⟩)
   have hq : qz=qw := by
@@ -72,7 +72,7 @@ theorem upper_labels_span (N : ℕ) (hN : 0 < N) (A B : M)
     (hlower : ∀ T : M, T^3=1 → ∃z:Fin 3×Fin 3, labels 3 (A^N) (B^N) z=T)
     (T : M) (hT : T^(3*N)=1) :
     ∃z:Fin (3*N)×Fin (3*N), labels (3*N) A B z=T := by
-  obtain ⟨i,hi⟩ := hold (T^3) (by simpa only [← pow_mul] using hT)
+  obtain ⟨i,hi⟩ := hold (T^3) (by simpa only [← pow_mul] using! hT)
   let U := A^i.1.val*B^i.2.val
   have hU : U^3=T^3 := by
     change (A^i.1.val*B^i.2.val)^3=T^3

@@ -74,10 +74,10 @@ theorem principalAugmentationJetStepMap_bijective
     have hb : b = 0 := by
       have hh := (Ideal.pow_le_self (Nat.succ_ne_zero n)) hq
       change σ (algebraMap B C b + x * t) = 0 at hh
-      simpa [ht0] using hh
+      simpa [ht0] using! hh
     subst b
     have hxt : x * t ∈ Ideal.span {t} * (RingHom.ker σ.toRingHom) ^ n := by
-      simpa only [map_zero, zero_add, pow_succ', hI] using hq
+      simpa only [map_zero, zero_add, pow_succ', hI] using! hq
     have hx : x ∈ (RingHom.ker σ.toRingHom) ^ n :=
       (AnthropicDivisorSum.mul_mem_span_singleton_mul_iff ht
         ((RingHom.ker σ.toRingHom) ^ n) x).mp hxt

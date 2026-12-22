@@ -41,7 +41,7 @@ theorem identityPullbackTarget_refinement_hom
       (endpoint (refinedTranslationPoint (C := C) a).1 g
         (Spec.map (CommRingCat.ofHom (algebraMap R C)))
         (refinedTranslationPoint (C := C) a).2 LG.identityDifferentials).inv := by
-  simpa only [Iso.trans_hom, Functor.mapIso_hom, Iso.symm_hom, Iso.app_hom] using
+  simpa only [Iso.trans_hom, Functor.mapIso_hom, Iso.symm_hom, Iso.app_hom] using!
     congrArg Iso.hom (LG.identityPullbackTarget_refinement (C := C) a)
 
 end GoodReductionJacobian.RelativeGroupLaw

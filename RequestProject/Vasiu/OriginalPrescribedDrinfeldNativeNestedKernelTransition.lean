@@ -26,7 +26,7 @@ theorem originalStageCyclicCoefficient_nestedKernelFirst :
     (projectiveCommGroupScheme (originalStageNativeCurve R E)).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) 3
       ((projectiveCommGroupScheme (originalStageNativeCurve R E)).toAnthropicRelativeGroupLaw.nsmul
         (𝟙 _) M (originalStageNativeFirst R E)) := by
-  simpa only [CommGroupSchemeOver.native_nsmul_three_nsmul] using
+  simpa only [CommGroupSchemeOver.native_nsmul_three_nsmul] using!
     (originalStageCyclicCoefficient_kernelFirst R hij hthree D E d N M hd hi hj)
 
 theorem originalStageCyclicCoefficient_nestedKernelSecond :
@@ -41,7 +41,7 @@ theorem originalStageCyclicCoefficient_nestedKernelSecond :
     (projectiveCommGroupScheme (originalStageNativeCurve R E)).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) 3
       ((projectiveCommGroupScheme (originalStageNativeCurve R E)).toAnthropicRelativeGroupLaw.nsmul
         (𝟙 _) M (originalStageNativeSecond R E)) := by
-  simpa only [CommGroupSchemeOver.native_nsmul_three_nsmul] using
+  simpa only [CommGroupSchemeOver.native_nsmul_three_nsmul] using!
     (originalStageCyclicCoefficient_kernelSecond R hij hthree D E d N M hd hi hj)
 
 end VasiuICM.StandardModularUniversalProjectiveCurve

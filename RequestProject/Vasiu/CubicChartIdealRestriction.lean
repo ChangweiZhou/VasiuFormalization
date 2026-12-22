@@ -52,7 +52,7 @@ theorem ideal_eq_original_of_local_restrictions {X : Scheme.{u}}
   obtain ⟨V,hVU,hpV,hV⟩ := hloc p hp
   have hh := congrArg (fun K : Ideal Γ(X,V.1) => K.map (X.presheaf.germ V.1 p hpV).hom) hV
   rw [← I.map_ideal hVU] at hh
-  simpa only [Ideal.map_map,← CommRingCat.hom_comp,TopCat.Presheaf.germ_res'] using hh
+  simpa only [Ideal.map_map,← CommRingCat.hom_comp,TopCat.Presheaf.germ_res'] using! hh
 
 end VasiuICM
 #print axioms VasiuICM.cubicChartOriginalSectionMap_restrict

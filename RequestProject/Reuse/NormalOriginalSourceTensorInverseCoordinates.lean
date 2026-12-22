@@ -34,7 +34,7 @@ theorem normalOriginalSourceTensor_inverse_normalCoordinates :
       ⟨(normalOriginalSourceBaseChange A B f l t P e).symm v, hv⟩
     have hh := (normalOriginalSourceTensorHodgeEquiv A B f I J l t P Q e hQ hIJ hf q).property
     rw [normalOriginalSourceTensorHodgeEquiv_coe] at hh
-    simpa only [q, LinearEquiv.apply_symm_apply] using hh
+    simpa only [q, LinearEquiv.apply_symm_apply] using! hh
   · intro hv
     have hh := ((normalOriginalSourceTensorHodgeEquiv A B f I J l t P Q e hQ hIJ hf).symm ⟨v, hv⟩).property
     rw [normalOriginalSourceTensorHodgeEquiv_symm_coe] at hh

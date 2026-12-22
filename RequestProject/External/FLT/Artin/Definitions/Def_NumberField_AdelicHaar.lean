@@ -55,7 +55,7 @@ theorem residue_algebraMap_surjective :
   refine ⟨a, ?_⟩
   show Ideal.Quotient.mk _ _ = Ideal.Quotient.mk _ _
   rw [Ideal.Quotient.eq, mem_maximalIdeal_iff_valued_lt_one]
-  simpa [HeightOneSpectrum.algebraMap_adicCompletion] using ha
+  simpa [HeightOneSpectrum.algebraMap_adicCompletion] using! ha
 
 theorem residue_algebraMap_eq_zero_of_mem {a : R} (ha : a ∈ v.asIdeal) :
     IsLocalRing.residue (v.adicCompletionIntegers K)

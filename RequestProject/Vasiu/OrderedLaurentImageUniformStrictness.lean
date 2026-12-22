@@ -43,7 +43,7 @@ theorem orderedLaurentImageCochainInclusion_uniform_strict
   apply linearMap_rangeSubtype_strict_of_lift I
     (orderedLaurentShiftedMatrixTerm R N d e f hf w (q+1)) k ?_ n x hx
   intro a y hy hr
-  exact hk w (q+1) a y (by simpa only [Nat.add_comm] using hy) hr
+  exact hk w (q+1) a y (by simpa only [Nat.add_comm] using! hy) hr
 
 end VasiuICM
 #print axioms VasiuICM.orderedLaurentImageCochainInclusion_uniform_strict

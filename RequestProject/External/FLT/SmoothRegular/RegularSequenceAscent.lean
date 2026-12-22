@@ -179,7 +179,7 @@ theorem isRegularLocalRing_of_isRegularLocalRing_quotient_ofList_iterated :
     cases rs with
     | nil => exact absurd hlen (by simp)
     | cons x rest =>
-      have hrestlen : rest.length = n := by simpa using hlen
+      have hrestlen : rest.length = n := by simpa using! hlen
 
       obtain ⟨hxreg, hrestreg⟩ := (Sequence.isRegular_cons_iff' A x rest).mp hreg
 

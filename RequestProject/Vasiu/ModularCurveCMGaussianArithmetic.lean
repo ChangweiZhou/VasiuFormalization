@@ -29,7 +29,7 @@ noncomputable section
 
 /-- The chosen Gaussian generator maps to the actual descended CM generator. -/
 def gaussianEmbedding : GaussianInt →+* K :=
-  Zsqrtd.lift ⟨imaginary, by simpa using imaginary_sq⟩
+  Zsqrtd.lift ⟨imaginary, by simpa using! imaginary_sq⟩
 
 theorem gaussianEmbedding_mk (a b : ℤ) :
     gaussianEmbedding ⟨a,b⟩ = (a : K) + (b : K) * imaginary := rfl

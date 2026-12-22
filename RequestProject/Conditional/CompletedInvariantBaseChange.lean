@@ -128,6 +128,6 @@ theorem isInvariant_baseChange_orderTwo [Fintype Q]
       MulSemiringAction.compHom _ (completedAdjacentAction (A := A) (R := R) ρ)
     Algebra.IsInvariant R (CompletedBaseChange A R B) Q := by
   apply isInvariant_baseChange_of_card_isUnit ρ hInv
-  simpa [hcard] using hTwo
+  simpa [hcard] using! hTwo
 
 end VasiuICM.Conditional

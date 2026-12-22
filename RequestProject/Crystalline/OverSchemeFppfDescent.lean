@@ -88,19 +88,19 @@ theorem descend (hc : IsOverCoverFppf c) (g : W ⟶ T)
       set P₂ : Over.mk (p₁ ≫ W.hom) ⟶ W := Over.homMk p₂ h₂ with hP₂
       have hP : P₁ ≫ c = P₂ ≫ c := by
         apply Over.OverMorphism.ext
-        simpa [hP₁, hP₂] using h
+        simpa [hP₁, hP₂] using! h
       have := hg P₁ P₂ hP
-      simpa [hP₁, hP₂] using congrArg CommaMorphism.left this)
+      simpa [hP₁, hP₂] using! congrArg CommaMorphism.left this)
   have hover : f₀ ≫ T.hom = Y.hom := by
     refine VasiuICM.FpqcDescent.eq_of_comp_eq c.left ?_
     rw [← Category.assoc, hf₀, Over.w g, ← hW]
   refine ⟨Over.homMk f₀ hover, ?_, ?_⟩
   · apply Over.OverMorphism.ext
-    simpa using hf₀
+    simpa using! hf₀
   · intro f' hf'
     refine hc.eq_of_comp_eq (hf'.trans ?_)
     apply Over.OverMorphism.ext
-    simpa using hf₀.symm
+    simpa using! hf₀.symm
 
 /-- **Base change of an fppf cover.**
 
@@ -122,7 +122,7 @@ theorem baseChange {W Y Z : Over S} {c : W ⟶ Y} (hc : IsOverCoverFppf c) (h : 
   · exact MorphismProperty.pullback_fst (P := @LocallyOfFinitePresentation) _ _
       hc.locallyOfFinitePresentation
   · apply Over.OverMorphism.ext
-    simpa using hcond.symm
+    simpa using! hcond.symm
 
 /-- fppf covers are stable under composition. -/
 theorem comp {W Y Z : Over S} {c : W ⟶ Y} {d : Y ⟶ Z} (hc : IsOverCoverFppf c)

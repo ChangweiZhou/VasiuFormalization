@@ -42,7 +42,7 @@ def projectiveIdealPowerImageChartSectionsAlgEquiv (n : ℕ)
       (algebraMap R Γ((projectiveIdealPowerKernel N R I a n).subscheme,V) r) = _
   have hs := structuralAppLE_constants pK e.hom V W
     (projectiveIdealPowerImageChart_open N R I a n U).le r
-  simpa only [hb] using hs
+  simpa only [hb] using! hs
 
 end VasiuICM
 #print axioms VasiuICM.projectiveIdealPowerImageChartSectionsAlgEquiv

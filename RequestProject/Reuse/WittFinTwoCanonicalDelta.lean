@@ -12,7 +12,7 @@ theorem wittFinTwo_prime_regular : IsRegular (p : S) := by
   apply IsRegular.of_ne_zero
   intro h
   have hc := congrArg (MvPowerSeries.constantCoeff : S →+* WittVector p k) h
-  exact (WittVector.irreducible (k := k) p).ne_zero (by simpa only [map_natCast, map_zero] using hc)
+  exact (WittVector.irreducible (k := k) p).ne_zero (by simpa only [map_natCast, map_zero] using! hc)
 
 theorem wittFinTwo_frobenius_dvd (a : S) : (p : S) ∣ σ a - a^p :=
   Ideal.mem_span_singleton.mp (wittFinTwoFrobenius_mod_p p k a)

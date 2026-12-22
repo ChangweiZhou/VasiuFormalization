@@ -18,20 +18,20 @@ def kernelMap : Unitization A (kernelAlgebra A N N' φ) →+* Unitization A N :=
 theorem map_injective (hφ : Function.Injective φ) : Function.Injective (map A N N' φ) := by
   intro x y h
   apply Unitization.ext
-  · simpa only [map_fst] using congrArg Unitization.fst h
+  · simpa only [map_fst] using! congrArg Unitization.fst h
   · apply hφ
-    simpa only [map_snd] using congrArg Unitization.snd h
+    simpa only [map_snd] using! congrArg Unitization.snd h
 /-- The unitization map's kernel has zero base coordinate and actual nonunital-kernel coordinate. -/
 theorem map_kernel_iff (x : Unitization A N) :
     x ∈ RingHom.ker (map A N N' φ) ↔ x.fst = 0 ∧ φ x.snd = 0 := by
   constructor
   · intro h
-    exact ⟨by simpa only [map_fst, Unitization.fst_zero] using congrArg Unitization.fst h,
-      by simpa only [map_snd, Unitization.snd_zero] using congrArg Unitization.snd h⟩
+    exact ⟨by simpa only [map_fst, Unitization.fst_zero] using! congrArg Unitization.fst h,
+      by simpa only [map_snd, Unitization.snd_zero] using! congrArg Unitization.snd h⟩
   · rintro ⟨hf, hs⟩
     apply Unitization.ext
-    · simpa only [map_fst, Unitization.fst_zero] using hf
-    · simpa only [map_snd, Unitization.snd_zero] using hs
+    · simpa only [map_fst, Unitization.fst_zero] using! hf
+    · simpa only [map_snd, Unitization.snd_zero] using! hs
 /-- The kernel's unitization inclusion is genuinely injective. -/
 theorem kernelMap_injective : Function.Injective (kernelMap A N N' φ) :=
   map_injective A (kernelAlgebra A N N' φ) N _ Subtype.val_injective
@@ -46,7 +46,7 @@ theorem kernelMap_augmentation_lift (y : Unitization A N)
     exact NonUnitalAlgebra.mem_bot.mpr hs⟩
   refine ⟨(z : Unitization A (kernelAlgebra A N N' φ)), rfl, ?_⟩
   apply Unitization.ext
-  · simpa only [kernelMap, map_fst, Unitization.fst_inr] using hf.symm
+  · simpa only [kernelMap, map_fst, Unitization.fst_inr] using! hf.symm
   · simp only [kernelMap, map_snd, Unitization.snd_inr]
     rfl
 /-- Every augmentation-kernel element lands in the actual map kernel. -/
@@ -55,7 +55,7 @@ theorem kernelMap_augmentation_mem (x : Unitization A (kernelAlgebra A N N' φ))
     kernelMap A N N' φ x ∈ RingHom.ker (map A N N' φ) := by
   apply (map_kernel_iff A N N' φ _).mpr
   constructor
-  · simpa only [kernelMap, map_fst] using hx
+  · simpa only [kernelMap, map_fst] using! hx
   · simp only [kernelMap, map_snd]
     change φ (x.snd : N) = 0
     exact NonUnitalAlgebra.mem_bot.mp x.snd.property

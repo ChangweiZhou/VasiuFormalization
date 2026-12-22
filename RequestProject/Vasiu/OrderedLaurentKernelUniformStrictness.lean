@@ -31,7 +31,7 @@ theorem orderedLaurentKernelCochainInclusion_uniform_strict
   intro w q n x hx
   have hr : x.val ∈ LinearMap.range (orderedLaurentShiftedMatrixTerm R N a d g hg w (q+1)) :=
     (orderedLaurentShiftedMatrixTerm_exact R N a d e g f hg hf hgf w (q+1) x.val).mp x.property
-  obtain ⟨y,hy,heq⟩ := hk w (q+1) n x.val (by simpa only [Nat.add_comm] using hx) hr
+  obtain ⟨y,hy,heq⟩ := hk w (q+1) n x.val (by simpa only [Nat.add_comm] using! hx) hr
   let P := orderedLaurentShiftedKernelSurjectionTerm R N a d e g f hg hf hgf w (q+1)
   have hPy : P y = x := by
     apply Subtype.ext

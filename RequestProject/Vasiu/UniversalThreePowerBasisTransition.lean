@@ -33,9 +33,9 @@ theorem threePowerLower_isDrinfeldBasis (r : ℕ) :
   let G := (universalAbelianScheme R).toCommGroupSchemeOver
   letI : SmoothOfRelativeDimension 1 G.hom := projectiveCurveToBase_smoothOfRelativeDimension R
   letI : Etale (G.torsion (3^(r+1))).hom := universalAbelianScheme_torsion_etale R _ (by
-    simpa only [Nat.cast_pow,Nat.cast_ofNat] using (coordinateThree_isUnit R).pow (r+1))
+    simpa only [Nat.cast_pow,Nat.cast_ofNat] using! (coordinateThree_isUnit R).pow (r+1))
   letI : Etale (G.torsion (3^((r+1)+1))).hom := universalAbelianScheme_torsion_etale R _ (by
-    simpa only [Nat.cast_pow,Nat.cast_ofNat] using (coordinateThree_isUnit R).pow ((r+1)+1))
+    simpa only [Nat.cast_pow,Nat.cast_ofNat] using! (coordinateThree_isUnit R).pow ((r+1)+1))
   have hp : 0 < 3^(r+1) := Nat.pow_pos (by decide : 0 < 3)
   have hn : 2 ≤ 3^((r+1)+1) := by rw [pow_succ]; omega
   have hdvd : (3:ℕ)^(r+1) ∣ (3:ℕ)^((r+1)+1) := by
@@ -47,7 +47,7 @@ theorem threePowerLower_isDrinfeldBasis (r : ℕ) :
   have h := CommGroupSchemeOver.IsDrinfeldBasisOver.lower_affineTest G
     (Spec.map (CommRingCat.ofHom (algebraMap (CoordinateRing R) (threePowerBasisRing R (r+1)))))
     hn hdvd (threePowerBasisAlgebra R (r+1)).basis
-  simpa only [hdiv,threePowerLowerFirst,threePowerLowerSecond,G] using h
+  simpa only [hdiv,threePowerLowerFirst,threePowerLowerSecond,G] using! h
 
 def threePowerBasisTransition (r : ℕ) :
     threePowerBasisRing R r →ₐ[CoordinateRing R] threePowerBasisRing R (r+1) :=

@@ -13,7 +13,7 @@ theorem weightedMatrixTwo_columnFirst :
     ((weightedMatrixTwo e d s A) 0 0,(weightedMatrixTwo e d s A) 1 0) =
       ((s : ZMod (e*m))*A 0 0,(s : ZMod (e*m))*(e : ZMod (e*m))*A 1 0) := by
   have h := weightedMatrixTwo_pairMap e d s A 1 0
-  simpa only [pairMap,mul_one,mul_zero,add_zero] using h
+  simpa only [pairMap,mul_one,mul_zero,add_zero] using! h
 
 include hms in
 theorem weightedMatrixTwo_columnSecond :
@@ -26,7 +26,7 @@ theorem weightedMatrixTwo_columnSecond :
   have hc := weightedMatrixTwo_pairMap e d s A 0 1
   have hcol : ((weightedMatrixTwo e d s A) 0 1,(weightedMatrixTwo e d s A) 1 1) =
       ((s : ZMod (e*m))*d*A 0 1,(s : ZMod (e*m))*e*(d*A 1 1)) := by
-    simpa only [pairMap,mul_zero,mul_one,zero_add,mul_assoc] using hc
+    simpa only [pairMap,mul_zero,mul_one,zero_add,mul_assoc] using! hc
   rw [hcol]
   apply Prod.ext
   · change (s : ZMod (e*m))*d*A 0 1 = (A 0 1).val • (m : ZMod (e*m))

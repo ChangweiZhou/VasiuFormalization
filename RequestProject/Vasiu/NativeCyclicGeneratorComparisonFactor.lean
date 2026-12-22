@@ -24,7 +24,7 @@ theorem nativeCyclic_generator_power_projection_invariant :
       nativeCyclicGluedQuotientProjection W n hu P' Q' hn hb' := by
   have hk : schemeHomOverToOverHom P' ≫
       (nativeCyclicQuotientGroupHom W n hu P' Q' hn hb').hom.hom = 1 := by
-    simpa only [pow_one] using
+    simpa only [pow_one] using!
       nativeCyclicNormalizedUpper_first_killed W n hu P' Q' hn hb' 1 P' (pow_one _)
   have hkP : schemeHomOverToOverHom P ≫
       (nativeCyclicQuotientGroupHom W n hu P' Q' hn hb').hom.hom = 1 := by

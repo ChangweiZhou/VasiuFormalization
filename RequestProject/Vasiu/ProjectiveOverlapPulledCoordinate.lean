@@ -28,7 +28,7 @@ theorem pulledCoordinate_overlap_inverse_power (K : Type u) [Field K]
   have h : (overlapY K * overlapX K)^n = 1 := by
     rw [overlapY_mul_overlapX, one_pow]
   have hm := congrArg φ h
-  simpa only [mul_pow, map_mul, map_pow, map_one] using hm
+  simpa only [mul_pow, map_mul, map_pow, map_one] using! hm
 
 end VasiuICM.ProjectiveLine
 #print axioms VasiuICM.ProjectiveLine.pulledCoordinate_restrict_overlap

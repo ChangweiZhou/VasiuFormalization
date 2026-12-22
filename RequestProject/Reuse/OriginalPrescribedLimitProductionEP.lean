@@ -34,8 +34,8 @@ theorem originalPrescribedLimit_hasExtensionProperty_of_test_inclusion
   obtain ⟨w, hw, huniq⟩ :=
     originalPrescribedLimit_existsUnique_scheme_extension_of_normal_stalks
       O fY h2 h3 (hdom fY hY) (hnoeth fY hY) (hnormal fY hY)
-      (u ≫ genericFibreProj f) (by simpa only [Category.assoc] using hug)
-  have hwground : w ≫ f = fY := by simpa only [Category.assoc] using hw.2
+      (u ≫ genericFibreProj f) (by simpa only [Category.assoc] using! hug)
+  have hwground : w ≫ f = fY := by simpa only [Category.assoc] using! hw.2
   refine ⟨⟨w, hwground⟩, ?_, ?_⟩
   · apply genericFibre_hom_ext
     · rw [genericFibreMap_proj]
@@ -50,6 +50,6 @@ theorem originalPrescribedLimit_hasExtensionProperty_of_test_inclusion
       dsimp only at hh
       rw [genericFibreMap_proj] at hh
       exact hh
-    · simpa only [Category.assoc] using w'.2
+    · simpa only [Category.assoc] using! w'.2
 end VasiuICM
 #print axioms VasiuICM.originalPrescribedLimit_hasExtensionProperty_of_test_inclusion

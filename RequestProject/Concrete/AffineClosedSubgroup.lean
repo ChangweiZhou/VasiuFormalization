@@ -80,7 +80,7 @@ that makes an equality of closed subgroups the same thing as an equality of the
 defining ideals. -/
 @[ext]
 theorem ext {H K : G.ClosedSubgroup} (h : H.ideal = K.ideal) : H = K := by
-  cases H; cases K; simpa using h
+  cases H; cases K; simpa using! h
 
 theorem ideal_injective :
     Function.Injective (ClosedSubgroup.ideal (G := G)) := fun _ _ h => ext h
@@ -163,7 +163,7 @@ theorem inclusion_pointsMap_injective (H : G.ClosedSubgroup) (A : Type w) [CommR
   obtain ⟨a, rfl⟩ := H.ideal.mkAlgHom_surjective x
   have h : Hom.pointsMap (A := A) H.inclusion f a
       = Hom.pointsMap (A := A) H.inclusion g a := by rw [hfg]
-  simpa using h
+  simpa using! h
 
 /-- **The image of `H(A)` inside `G(A)`**, as a genuine subgroup of the group of
 `A`-points of `G`. -/
@@ -239,7 +239,7 @@ theorem mem_kernel_points_iff (φ : AffineGroupHopf.Hom G H) {A : Type w} [CommR
         (φ (x - algebraMap k H.Coord (Coalgebra.counit (R := k) x))) = 0 :=
       h _ (Ideal.mem_map_of_mem _ hy)
     rw [map_sub, map_sub, AlgHomClass.commutes, AlgHom.commutes, sub_eq_zero] at key
-    simpa using key
+    simpa using! key
   · intro h a ha
     have hle : Ideal.map (φ : H.Coord →ₐc[k] G.Coord) (HopfIdeal.augmentationIdeal k H.Coord)
         ≤ RingHom.ker (Points.toAlgHom g) := by
@@ -248,7 +248,7 @@ theorem mem_kernel_points_iff (φ : AffineGroupHopf.Hom G H) {A : Type w} [CommR
       have hx1 := DFunLike.congr_fun h x
       rw [Hom.pointsMap_apply, Points.one_apply, HopfIdeal.mem_augmentationIdeal.mp hx] at hx1
       simp only [Ideal.mem_comap, RingHom.mem_ker]
-      simpa using hx1
+      simpa using! hx1
     exact hle ha
 
 end Hom

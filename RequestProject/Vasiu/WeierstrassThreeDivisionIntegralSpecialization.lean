@@ -27,11 +27,11 @@ theorem exists_integral_point (W : WeierstrassCurve R) [W.IsShortNF]
     calc
       algebraMap R K (W.Ψ₃.eval xR) = aeval (algebraMap R K xR) W.Ψ₃ :=
         (Polynomial.eval₂_at_apply (algebraMap R K) xR).symm
-      _ = 0 := by simpa only [hxR] using hx
+      _ = 0 := by simpa only [hxR] using! hx
   have hyI : W.toAffine.Equation xR yR := by
     apply (Affine.map_equation (W := W.toAffine) (f := algebraMap R K)
       xR yR (IsFractionRing.injective R K)).mp
-    simpa only [hxR, hyR] using hy
+    simpa only [hxR, hyR] using! hy
   exact ⟨xR, yR, hxR, hyR, hxI, hyI⟩
 
 /-- Under actual cuspidal coefficient reduction the original fraction-field

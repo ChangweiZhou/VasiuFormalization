@@ -33,11 +33,11 @@ theorem coefficientJacobian_square :
 theorem coefficientJacobian_isUnit (h3 : IsUnit (3 : R)) :
     IsUnit (coefficientJacobian R) := by
   have h3' : IsUnit (3 : CoordinateRing R) := by
-    simpa only [map_ofNat] using h3.map (algebraMap R (CoordinateRing R))
+    simpa only [map_ofNat] using! h3.map (algebraMap R (CoordinateRing R))
   have hd : IsUnit (coefficientJacobian R ^ 2) := by
     rw [coefficientJacobian_square]
     exact h3'.neg.mul ((coefficient_cCoord_isUnit R).pow 4)
-  exact isUnit_of_mul_isUnit_left (by simpa only [pow_two] using hd)
+  exact isUnit_of_mul_isUnit_left (by simpa only [pow_two] using! hd)
 
 end VasiuICM.StandardModularIntegralLevelThree
 #print axioms VasiuICM.StandardModularIntegralLevelThree.coefficientJacobian_square

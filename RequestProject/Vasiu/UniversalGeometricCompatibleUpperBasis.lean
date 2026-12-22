@@ -67,12 +67,12 @@ theorem universalGeometric_exists_compatible_upper_basis
     change G.baseChangeProjectSection g
       ((G.baseChange g).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) (m/n) U) =
       G.baseChangeProjectSection g (G.baseChangeLiftSection g A) at hh
-    simpa only [G.baseChangeProjectSection_nsmul,G.baseChangeProjectSection_lift] using hh
+    simpa only [G.baseChangeProjectSection_nsmul,G.baseChangeProjectSection_lift] using! hh
   · have hh := congrArg (G.baseChangeProjectSection g) hV
     change G.baseChangeProjectSection g
       ((G.baseChange g).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) (m/n) V) =
       G.baseChangeProjectSection g (G.baseChangeLiftSection g B) at hh
-    simpa only [G.baseChangeProjectSection_nsmul,G.baseChangeProjectSection_lift] using hh
+    simpa only [G.baseChangeProjectSection_nsmul,G.baseChangeProjectSection_lift] using! hh
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.universalGeometric_exists_compatible_upper_basis

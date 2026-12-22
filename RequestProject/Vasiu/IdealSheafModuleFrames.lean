@@ -53,15 +53,15 @@ theorem affineRestriction_mem_nonZeroDivisors {X : Scheme.{u}}
   let ρ := (X.presheaf.map (homOfLE hWU).op).hom
   letI := ρ.toAlgebra
   have hflat : ρ.Flat := by
-    simpa [ρ, Scheme.Hom.appLE, Scheme.Hom.id_app] using
+    simpa [ρ, Scheme.Hom.appLE, Scheme.Hom.id_app] using!
       (Scheme.Hom.flat_appLE (𝟙 X) U.2 W.2
-        (show W.1 ≤ (𝟙 X) ⁻¹ᵁ U.1 by simpa using hWU))
+        (show W.1 ≤ (𝟙 X) ⁻¹ᵁ U.1 by simpa using! hWU))
   letI : Module.Flat Γ(X, U.1) Γ(X, W.1) := hflat
   have hreg := Module.Flat.isSMulRegular_of_nonZeroDivisors
     (M := Γ(X, W.1)) ht
   refine mem_nonZeroDivisors_iff_right.mpr fun a ha => hreg ?_
   change ρ t * a = ρ t * 0
-  simpa [mul_comm] using ha
+  simpa [mul_comm] using! ha
 
 end VasiuICM
 

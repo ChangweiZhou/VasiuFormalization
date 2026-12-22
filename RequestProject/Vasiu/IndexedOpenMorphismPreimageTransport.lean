@@ -16,7 +16,7 @@ theorem indexedOpenMorphism_preimage_transport {I : Type v} {X : Scheme.{u}}
     (hq : q j ⁻¹ᵁ V = (U j).ι ⁻¹ᵁ W) :
     (q i ≫ eqToHom (congrArg Y h)) ⁻¹ᵁ V = (U i).ι ⁻¹ᵁ W := by
   cases h
-  simpa only [eqToHom_refl, Category.comp_id] using hq
+  simpa only [eqToHom_refl, Category.comp_id] using! hq
 
 #print axioms indexedOpenMorphism_preimage_transport
 end VasiuICM

@@ -100,13 +100,13 @@ theorem smoothFactor_formula :
 theorem base_relation : bBase R ^ 3 = (bBase R + cBase R) ^ 3 := by
   have hzero : (Ideal.Quotient.mk (levelIdeal R)) (levelRelation R) = 0 :=
     levelRelation_mk_zero R
-  simpa [levelRelation, bBase, cBase] using sub_eq_zero.mp hzero
+  simpa [levelRelation, bBase, cBase] using! sub_eq_zero.mp hzero
 
 theorem coordinate_relation : b R ^ 3 = (b R + c R) ^ 3 := by
   have h := congrArg
     (fun x : AffineRing R => algebraMap (AffineRing R) (CoordinateRing R) x)
     (base_relation R)
-  simpa only [b, c, map_pow, map_add] using h
+  simpa only [b, c, map_pow, map_add] using! h
 
 /-- In the localized coordinate ring the level relation `B³ = (B+C)³` becomes
 the conic relation `3B² + 3BC + C² = 0`, because `C` is inverted. -/
@@ -158,7 +158,7 @@ def sigmaAffine : AffineRing R →+* AffineRing R :=
         rw [map_mul, sigmaPoly_levelRelation]
         exact Ideal.mul_mem_right _ _
           (neg_mem (Ideal.subset_span (Set.mem_singleton _)))
-      simpa using Ideal.Quotient.eq_zero_iff_mem.mpr h)
+      simpa using! Ideal.Quotient.eq_zero_iff_mem.mpr h)
 
 @[simp] theorem sigmaAffine_mk (f : PolynomialRing R) :
     sigmaAffine R (Ideal.Quotient.mk (levelIdeal R) f) =

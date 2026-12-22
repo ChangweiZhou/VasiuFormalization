@@ -47,12 +47,12 @@ theorem exists_prescribedThreePower_adjacent_geometricLift (r : ℕ)
       g ≫ (universalIntrinsicFirst R).val := by
     rw [G.native_nsmul_val,show (3:ℕ)^(r+1)=3*3^r by rw [pow_succ]; ac_rfl,
       G.mulByN_mul,← Category.assoc,← G.native_nsmul_val g 3 P,hP]
-    simpa only [G.native_nsmul_val] using hp₀
+    simpa only [G.native_nsmul_val] using! hp₀
   have hq : (G.toAnthropicRelativeGroupLaw.nsmul g (3^(r+1)) Q).val =
       g ≫ (universalIntrinsicSecond R).val := by
     rw [G.native_nsmul_val,show (3:ℕ)^(r+1)=3*3^r by rw [pow_succ]; ac_rfl,
       G.mulByN_mul,← Category.assoc,← G.native_nsmul_val g 3 Q,hQ]
-    simpa only [G.native_nsmul_val] using hq₀
+    simpa only [G.native_nsmul_val] using! hq₀
   obtain ⟨v,hv,hvP,hvQ⟩ := exists_prescribedThreePower_point_of_basis R K (r+1) P Q hb' hp hq
   refine ⟨v,hv,?_,?_⟩
   · rw [G.native_nsmul_val,← Category.assoc,hvP,← G.native_nsmul_val g 3 P,hP]

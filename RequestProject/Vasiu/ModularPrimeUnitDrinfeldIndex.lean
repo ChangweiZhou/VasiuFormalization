@@ -21,7 +21,7 @@ theorem modularBase_natCast_isUnit_of_coprime (p : ℕ) (hp : p.Prime)
     exact (hp.coprime_iff_not_dvd.mp hnp.symm) (by exact_mod_cast hd)
   have hu := IsLocalization.map_units (IntLocalizedAt p hp) ⟨(n : ℤ),hm⟩
   have h := hu.map (modularBasePrimeRingEquiv p hp).symm.toMonoidHom
-  simpa using h
+  simpa using! h
 
 theorem integralCoordinate_natCast_isUnit (R : Type) [CommRing R]
     (n : ℕ) (hn : IsUnit (n : R)) : IsUnit (n : CoordinateRing R) := by

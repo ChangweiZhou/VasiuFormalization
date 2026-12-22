@@ -12,7 +12,7 @@ variable {S T : Scheme.{u}} (A B : AbelianSchemeCore S)
 def pointedCarrierIsoBaseChange (g : T ⟶ S) :
     (A.baseChange g).carrier ≅ (B.baseChange g).carrier :=
   asIso (pullback.map A.hom g B.hom g e.hom (𝟙 _) (𝟙 _)
-    (by simpa using he.symm) (by simp))
+    (by simpa using! he.symm) (by simp))
 
 @[reassoc] theorem pointedCarrierIsoBaseChange_hom_fst (g : T ⟶ S) :
     (A.pointedCarrierIsoBaseChange B e he g).hom ≫ pullback.fst B.hom g =

@@ -28,7 +28,7 @@ theorem chartZeroAwayToPolynomial_mk
     chartZeroAwayToPolynomial (Away.mk _ (MvPolynomial.isHomogeneous_X R 0) n p hp) =
       MvPolynomial.eval₂Hom (Polynomial.C.comp Polynomial.C)
         ![1,Polynomial.C Polynomial.X,Polynomial.X] p := by
-  simpa only [chartZeroAwayToPolynomial,Matrix.cons_val_zero,one_pow,one_mul] using
+  simpa only [chartZeroAwayToPolynomial,Matrix.cons_val_zero,one_pow,one_mul] using!
     homogeneousCoordinateAwayEvaluation_mk_spec
       (Polynomial.C.comp Polynomial.C : R →+* R[X][X])
       (![1,Polynomial.C Polynomial.X,Polynomial.X] : Fin 3 → R[X][X]) 0
@@ -40,7 +40,7 @@ theorem chartZeroAwayToPolynomial_mk
   have hC : homogeneousCoordinateAwayConstants (R := R) 0 r =
       Away.mk (MvPolynomial.homogeneousSubmodule (Fin 3) R)
         (MvPolynomial.isHomogeneous_X R 0) 0 (MvPolynomial.C r)
-        (by simpa using MvPolynomial.isHomogeneous_C (σ := Fin 3) r) := by
+        (by simpa using! MvPolynomial.isHomogeneous_C (σ := Fin 3) r) := by
     apply HomogeneousLocalization.val_injective _
     change Localization.mk (MvPolynomial.C r) (1 : Submonoid.powers (MvPolynomial.X (0 : Fin 3))) =
       Localization.mk (MvPolynomial.C r) ⟨MvPolynomial.X (0 : Fin 3)^0,_⟩
@@ -94,7 +94,7 @@ theorem chartZeroAwayToPolynomial_rightInverse :
     fin_cases i <;> simp [homogeneousCoordinateAwayRatio_self]
   rw [hc,ha]
   exact homogeneousCoordinateAway_homogeneous_eval p n
-    (by simpa only [smul_eq_mul,mul_one] using hp) 0
+    (by simpa only [smul_eq_mul,mul_one] using! hp) 0
 
 def homogeneousChartZeroPolynomialEquiv : HomogeneousChartZeroAway R ≃+* R[X][X] :=
   { chartZeroAwayToPolynomial with

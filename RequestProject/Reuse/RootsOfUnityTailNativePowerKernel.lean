@@ -43,10 +43,10 @@ def rootsUnityTailNativePower (p : ℕ) [NeZero p] (r : ℕ) :
     change g ≫ ((𝟙 (rootsUnityCommGroupSheaf R (p ^ (r + b))).X) ^ (p ^ r)) =
       ((𝟙 (rootsUnityCommGroupSheaf R (p ^ (r + a))).X) ^ (p ^ r)) ≫ g
     have hc : g ≫ ((𝟙 (rootsUnityCommGroupSheaf R (p ^ (r + b))).X) ^ (p ^ r)) = g ^ (p ^ r) := by
-      simpa only [Category.comp_id] using
+      simpa only [Category.comp_id] using!
         (MonObj.comp_pow (𝟙 (rootsUnityCommGroupSheaf R (p ^ (r + b))).X) (p ^ r) g)
     have hp : ((𝟙 (rootsUnityCommGroupSheaf R (p ^ (r + a))).X) ^ (p ^ r)) ≫ g = g ^ (p ^ r) := by
-      simpa only [Category.id_comp] using
+      simpa only [Category.id_comp] using!
         (MonObj.pow_comp
           (M := (rootsUnityCommGroupSheaf R (p ^ (r + a))).X)
           (N := (rootsUnityCommGroupSheaf R (p ^ (r + b))).X) (𝟙 _) (p ^ r) g)

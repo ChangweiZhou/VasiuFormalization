@@ -192,7 +192,7 @@ theorem isIso_fromTildeΓ_iff_isLocalizing (M : (Spec R).Modules) :
     refine isLocalizing_of_isIso_app_top ?_ (isLocalizing_tilde _) h
     rw [← isIso_comp_left_iff (tilde.toOpen ((modulesSpecToSheaf.obj M).presheaf.obj (op ⊤)) ⊤),
       Scheme.Modules.toOpen_fromTildeΓ_app]
-    simpa using IsIso.id _
+    simpa using! IsIso.id _
 
 noncomputable def Scheme.Modules.sheafComposePushforwardComp {R S : CommRingCat.{u}} (φ : R ⟶ S) :
     sheafCompose (Opens.grothendieckTopology (Spec S))

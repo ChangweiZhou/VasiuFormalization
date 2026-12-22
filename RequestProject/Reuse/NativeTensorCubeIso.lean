@@ -11,7 +11,7 @@ local notation "s₂" => Spec.map (CommRingCat.ofHom (algebraMap A (B ⊗[A] B))
 local notation "s₃" => Spec.map (CommRingCat.ofHom (algebraMap A ((B ⊗[A] B) ⊗[A] B)))
 def tensorCubePairIso : cubeOver s ≅ pullback s₂ s :=
   asIso (pullback.map _ _ _ _ (pullbackSpecIso A B B).hom (𝟙 _) (𝟙 _)
-    (by simpa only [Category.comp_id] using (pullbackSpecIso_hom_base A B B).symm)
+    (by simpa only [Category.comp_id] using! (pullbackSpecIso_hom_base A B B).symm)
     (by simp))
 @[reassoc] theorem tensorCubePairIso_inv_fst :
     (tensorCubePairIso A B).inv ≫ pullback.fst _ _ =

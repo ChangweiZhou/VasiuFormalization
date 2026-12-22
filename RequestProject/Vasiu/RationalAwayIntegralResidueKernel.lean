@@ -25,7 +25,7 @@ theorem rationalAwayIntegralResidue_eq_zero_iff_dvd (p : ℕ) (hp : p.Prime)
       have h := rationalAwayIntegralPrimePowerResidue_zero_dvd p hp
         (rationalResidueFactorPrime N q)
         (rationalResidueFactorPrime_ne p hp N hNp q) (N.factorization q.val) x hq.symm
-      simpa only [rationalResidueFactorPrime,Nat.cast_pow] using h
+      simpa only [rationalResidueFactorPrime,Nat.cast_pow] using! h
     have hc : Pairwise (Function.onFun IsCoprime
         (fun q : N.primeFactors =>
           ((q.val ^ N.factorization q.val : ℕ) : RationalAwayFromPIntegralProduct p))) := by

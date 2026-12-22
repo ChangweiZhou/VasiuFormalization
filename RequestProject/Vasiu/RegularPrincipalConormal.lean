@@ -23,7 +23,7 @@ def regularPrincipalConormalEquiv (ht : t ∈ nonZeroDivisors C) :
     (C ⧸ Ideal.span {t}) ≃ₗ[C] (Ideal.span {t}).Cotangent := by
   let I : Ideal C := Ideal.span {t}
   have hcolon : I = (I ^ 2).colon {t} := by
-    simpa only [pow_two] using (AnthropicDivisorSum.colon_span_singleton_mul ht I).symm
+    simpa only [pow_two] using! (AnthropicDivisorSum.colon_span_singleton_mul ht I).symm
   let e : (C ⧸ I) ≃ₗ[C] ↥(Submodule.map (I ^ 2).mkQ I) :=
     (Submodule.quotEquivOfEq _ _ hcolon).trans
       (AnthropicDivisorSum.quotColonEquivMapSpan (I ^ 2) t)
@@ -46,7 +46,7 @@ theorem regularPrincipalConormalEquiv_apply_mk
 theorem regularPrincipalConormalEquiv_one (ht : t ∈ nonZeroDivisors C) :
     regularPrincipalConormalEquiv ht 1 =
       (Ideal.span {t}).toCotangent ⟨t, Ideal.mem_span_singleton_self t⟩ := by
-  simpa only [map_one, one_mul] using regularPrincipalConormalEquiv_apply_mk ht 1
+  simpa only [map_one, one_mul] using! regularPrincipalConormalEquiv_apply_mk ht 1
 
 end VasiuICM
 

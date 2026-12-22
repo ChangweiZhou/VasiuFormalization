@@ -79,7 +79,7 @@ theorem identityComplement_finite_distinct_poles_independent
       · exact Finset.sum_coe_sort T f
       apply Finset.sum_subset (Finset.subset_univ T)
       intro i hi hin
-      have hci : c i = 0 := by simpa only [T,Finset.mem_filter,Finset.mem_univ,true_and,not_not] using hin
+      have hci : c i = 0 := by simpa only [T,Finset.mem_filter,Finset.mem_univ,true_and,not_not] using! hin
       dsimp only [f]
       rw [hci,map_zero,zero_mul]
     have hrelT : ρ a + ∑ i : T, ρ (c i) *
@@ -92,7 +92,7 @@ theorem identityComplement_finite_distinct_poles_independent
     exact hjnonzero hjzero
   refine ⟨?_,hc⟩
   have hρa : ρ a = 0 := by
-    simpa only [hc,map_zero,zero_mul,Finset.sum_const_zero,add_zero] using hrel
+    simpa only [hc,map_zero,zero_mul,Finset.sum_const_zero,add_zero] using! hrel
   apply hconst
   apply A.identityComplement_coordinate_injective U hpre t ht hI 1 (ξ 1) (hξ 1)
   rw [A.identityDivisorOffIdentityCoordinate_constants,

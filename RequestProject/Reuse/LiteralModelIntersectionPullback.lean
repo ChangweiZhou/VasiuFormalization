@@ -55,14 +55,14 @@ theorem literalModelIntersection_isPullback :
     apply pullback.hom_ext
     · rw [hlF]
       have hm := congrArg (fun f => f ≫ pullback.fst p c) hm₁
-      simpa only [Category.assoc,literalModelIntersectionLeft,LiteralSchemeLift.restriction_fst] using hm
+      simpa only [Category.assoc,literalModelIntersectionLeft,LiteralSchemeLift.restriction_fst] using! hm
     · rw [hlS]
       apply H.hom_ext
       · rw [htA]
         have hm := congrArg (fun f => f ≫ pullback.snd p c) hm₁
-        simpa only [Category.assoc,literalModelIntersectionLeft,LiteralSchemeLift.restriction_snd] using hm
+        simpa only [Category.assoc,literalModelIntersectionLeft,LiteralSchemeLift.restriction_snd] using! hm
       · rw [htB]
         have hm := congrArg (fun f => f ≫ pullback.snd p d) hm₂
-        simpa only [Category.assoc,literalModelIntersectionRight,LiteralSchemeLift.restriction_snd] using hm
+        simpa only [Category.assoc,literalModelIntersectionRight,LiteralSchemeLift.restriction_snd] using! hm
 end VasiuICM
 #print axioms VasiuICM.literalModelIntersection_isPullback

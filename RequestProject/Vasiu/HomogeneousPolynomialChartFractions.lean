@@ -12,7 +12,7 @@ variable {R : Type u} [CommRing R] {ι : Type u}
 def homogeneousPolynomialChartElement (n : ℕ) (F : MvPolynomial ι R)
     (hF : F.IsHomogeneous n) (i : ι) :
     Away (MvPolynomial.homogeneousSubmodule ι R) (MvPolynomial.X i) :=
-  Away.mk _ (MvPolynomial.isHomogeneous_X R i) n F (by simpa using hF)
+  Away.mk _ (MvPolynomial.isHomogeneous_X R i) n F (by simpa using! hF)
 
 def polynomialChartOverlapLeft (i j : ι) :=
   awayMap (MvPolynomial.homogeneousSubmodule ι R) (MvPolynomial.isHomogeneous_X R j)

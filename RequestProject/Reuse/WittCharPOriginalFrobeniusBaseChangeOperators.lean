@@ -58,7 +58,7 @@ theorem wittCharPOriginal_exists_frobeniusBaseChangeOperators :
     · intro hv
       have hh := (cQ ⟨e v, hv⟩).property
       rw [hcoe] at hh
-      simpa only [e, LinearEquiv.apply_symm_apply] using hh
+      simpa only [e, LinearEquiv.apply_symm_apply] using! hh
     · intro hv
       have hh := (cQ.symm ⟨v,hv⟩).property
       have he : (cQ.symm ⟨v,hv⟩ : (ringHomTensorCarrier (wittCharPRestrictedSubring p A k ρ hρ n hn) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρ hρ n hn) P)) = e v := by
@@ -69,7 +69,7 @@ theorem wittCharPOriginal_exists_frobeniusBaseChangeOperators :
   have heF : ∀ v, e (idealNormalFrobenius (WittVector p A) (WittVector.frobenius (p := p) (R := A)) (p : (WittVector p A)) (Fin r) (Fin s) U v) = (wittCharPOriginalFullWittOperators p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 (e v) := by
     intro v
     apply c.injective
-    simpa only [e, LinearEquiv.apply_symm_apply] using (hFc (e v)).symm
+    simpa only [e, LinearEquiv.apply_symm_apply] using! (hFc (e v)).symm
   have heD : ∀ q : LinearMap.range (idealNormalInclusion (WittVector p A) (RingHom.ker (WittVector.constantCoeff : (WittVector p A) →+* A)) (Fin r) (Fin s)),
       e (idealNormalSubmoduleDivided (WittVector p A) (RingHom.ker (WittVector.constantCoeff : (WittVector p A) →+* A)) (WittVector.frobenius (p := p) (R := A)) (wittKernelDividedFrobenius p A) (Fin r) (Fin s) U q) =
         (wittCharPOriginalFullWittOperators p A k ρ hρ n hn P Q hIP D F hact hD hproj).2 (normalCoordinateSubmoduleEquiv (WittVector p A) (ringHomTensorCarrier (wittCharPRestrictedSubring p A k ρ hρ n hn) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρ hρ n hn) P) (RingHom.ker (WittVector.constantCoeff : (WittVector p A) →+* A)) (Fin r) (Fin s) ((LinearMap.range (ringHomTensorMap (wittCharPRestrictedSubring p A k ρ hρ n hn) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρ hρ n hn) Q P Q.subtype) ⊔ (RingHom.ker (WittVector.constantCoeff : (WittVector p A) →+* A)) • (⊤ : Submodule (WittVector p A) (ringHomTensorCarrier (wittCharPRestrictedSubring p A k ρ hρ n hn) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρ hρ n hn) P))) : Submodule (WittVector p A) (ringHomTensorCarrier (wittCharPRestrictedSubring p A k ρ hρ n hn) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρ hρ n hn) P)) e hc q) := by

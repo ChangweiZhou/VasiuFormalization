@@ -19,15 +19,15 @@ theorem positiveDiagonalFiniteKernelLabel_injective :
   letI : NeZero d := ⟨Nat.ne_of_gt hd⟩
   intro i j hij
   have h : periodLevelPoint J d i.val 0 = periodLevelPoint J d j.val 0 := by
-    simpa only [periodLevelPoint,Int.cast_natCast,Int.cast_zero,zero_mul,add_zero] using hij
+    simpa only [periodLevelPoint,Int.cast_natCast,Int.cast_zero,zero_mul,add_zero] using! hij
   have hdiv := ((periodLevelPoint_eq_iff J d hd _ _ _ _).mp h).1
   have hmod : (i.val : ZMod d) = (j.val : ZMod d) := by
     apply sub_eq_zero.mp
     have hz := (ZMod.intCast_zmod_eq_zero_iff_dvd ((i.val:ℤ)-(j.val:ℤ)) d).mpr hdiv
-    simpa using hz
+    simpa using! hz
   have hv := congrArg ZMod.val hmod
   apply Fin.ext
-  simpa only [ZMod.val_natCast,Nat.mod_eq_of_lt i.isLt,Nat.mod_eq_of_lt j.isLt] using hv
+  simpa only [ZMod.val_natCast,Nat.mod_eq_of_lt i.isLt,Nat.mod_eq_of_lt j.isLt] using! hv
 
 include hd in
 theorem positiveDiagonalFiniteKernelLabel_exhaustive (P : (model J).toAffine.Point) :

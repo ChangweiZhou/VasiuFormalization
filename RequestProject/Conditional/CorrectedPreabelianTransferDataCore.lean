@@ -460,7 +460,7 @@ theorem targetToCover_derived_commutes
     rw [AffineGroupHopf.Hom.comp_assoc]
     have heq : AffineGroupHopf.Hom.comp D.targetDerived.inclusion e =
         D.coverDerivedEmbedding := by
-      simpa [e] using D.coverDerivedIdentification_commutes
+      simpa [e] using! D.coverDerivedIdentification_commutes
     rw [heq, D.targetToCover_coverDerivedEmbedding_commutes]
   have hcancel := congrArg (fun f => AffineGroupHopf.Hom.comp f he.inv) hsquare
   dsimp only [e, he] at hcancel
@@ -618,7 +618,7 @@ theorem localizationAlgebra_flat
   letI := D.localizationAlgebra
   letI : Module.IsTorsionFree D.basePrime.localRing D.targetPrime.localRing :=
     Module.isTorsionFree_iff_algebraMap_injective.mpr (by
-      simpa [localizationAlgebra] using D.localizationHom_injective)
+      simpa [localizationAlgebra] using! D.localizationHom_injective)
   apply (IsDedekindDomain.flat_iff_torsion_eq_bot).2
   rw [← Submodule.isTorsionFree_iff_torsion_eq_bot]
   infer_instance
@@ -642,8 +642,8 @@ theorem localizationHom_faithfullyFlat
     D.localizationAlgebra_flat
   letI : IsLocalHom (algebraMap D.basePrime.localRing
       D.targetPrime.localRing) := by
-    simpa [localizationAlgebra] using D.localizationHom_isLocalHom
-  simpa [RingHom.FaithfullyFlat, localizationAlgebra] using
+    simpa [localizationAlgebra] using! D.localizationHom_isLocalHom
+  simpa [RingHom.FaithfullyFlat, localizationAlgebra] using!
     (Module.FaithfullyFlat.of_flat_of_isLocalHom
       (A := D.basePrime.localRing) (B := D.targetPrime.localRing))
 

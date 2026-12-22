@@ -39,7 +39,7 @@ theorem extClass_naturality {S S' : ShortComplex C} (hS : S.ShortExact) (hS' : S
       exact TStructure.t.zero g (-1) 0
     rw [this, comp_zero]
   subst hc
-  simpa [c'] using hc2
+  simpa [c'] using! hc2
 
 
 end VasiuICM

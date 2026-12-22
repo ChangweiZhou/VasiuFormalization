@@ -23,10 +23,10 @@ lemma node_nonsingular_iff (h2 : (2 : k) ≠ 0) (x y : k) :
     intro hx
     have hy : y = 0 := by
       apply eq_zero_of_pow_eq_zero (n := 2)
-      simpa [node_equation, hx] using he.1
+      simpa [node_equation, hx] using! he.1
     subst x
     subst y
-    simpa [Affine.nonsingular_zero, node] using h
+    simpa [Affine.nonsingular_zero, node] using! h
   · rintro ⟨he, hx⟩
     apply (Affine.nonsingular_iff' x y).mpr
     refine ⟨he, ?_⟩

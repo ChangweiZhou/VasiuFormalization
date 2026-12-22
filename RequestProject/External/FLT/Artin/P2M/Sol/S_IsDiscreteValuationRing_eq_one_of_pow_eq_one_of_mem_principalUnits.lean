@@ -79,7 +79,7 @@ theorem solution {R : Type*} [CommRing R]
     have hsum : (c : R) * w ∈ IsLocalRing.maximalIdeal R := by
       have h2 : (c : R) * w + π ^ (m + 1) * (w ^ 2 * d) ∈ IsLocalRing.maximalIdeal R :=
         (IsLocalRing.mem_maximalIdeal _).mpr hnu
-      simpa using (IsLocalRing.maximalIdeal R).sub_mem h2 hmem
+      simpa using! (IsLocalRing.maximalIdeal R).sub_mem h2 hmem
     exact (IsLocalRing.mem_maximalIdeal _).mp hsum (c.isUnit.mul w.isUnit)
   rw [hfac] at hzero
   rcases mul_eq_zero.mp hzero with h | h

@@ -17,7 +17,7 @@ def originalReductionKernelGraph (C : drinfeldReductionKernel hij) :
       pullback (originalPrescribedDrinfeldTransitionMap R hij hthree D E)
         (originalPrescribedDrinfeldTransitionMap R hij hthree D E) :=
   pullback.lift (𝟙 _) (originalReductionKernelMap R hij hthree E C)
-    (by simpa only [Category.id_comp] using
+    (by simpa only [Category.id_comp] using!
       (originalReductionKernelMap_transition R hij hthree D E C).symm)
 
 @[reassoc] theorem originalReductionKernelGraph_fst (C : drinfeldReductionKernel hij) :

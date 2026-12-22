@@ -89,7 +89,7 @@ theorem approximate_integral_fraction (x : F) (hx : v.valuation F x ≤ 1)
   rw [sub_div' hdF, ← map_mul, ← map_sub, map_div₀,
     v.valuation_of_algebraMap, v.valuation_of_algebraMap,
     div_lt_iff₀ (WithZero.pos_iff_ne_zero.mpr hvd)]
-  exact ha.trans_lt (by simpa [mul_comm] using hgg)
+  exact ha.trans_lt (by simpa [mul_comm] using! hgg)
 
 theorem approximate_completion_integer (x : v.adicCompletion F)
     (hx : Valued.v x ≤ 1) (gamma : ℤᵐ⁰ˣ) :
@@ -112,7 +112,7 @@ theorem approximate_completion_integer (x : v.adicCompletion F)
     rw [← UniformSpace.Completion.coe_sub, Valued.valuedCompletion_apply]
     exact ha
   have hh := Valuation.map_add_lt Valued.v ha' hy
-  simpa only [sub_add_sub_cancel] using hh
+  simpa only [sub_add_sub_cancel] using! hh
 
 theorem exists_nat_exp_lt (gamma : ℤᵐ⁰ˣ) :
     ∃ n : ℕ, exp (-(n : ℤ)) < (gamma : ℤᵐ⁰) := by
@@ -146,7 +146,7 @@ theorem approximate_integer_family {ι : Type*} (s : Finset ι)
     rw [(primes i).valuation_of_algebraMap]
     exact hval.trans_lt (hn i)
   have hh := Valuation.map_add_lt Valued.v hsmall (hf ⟨i,hi⟩)
-  simpa only [map_sub, sub_add_sub_cancel] using hh
+  simpa only [map_sub, sub_add_sub_cancel] using! hh
 
 theorem common_denominator {ι : Type*} [Fintype ι]
     (primes : ι → HeightOneSpectrum A) (x : (i : ι) → (primes i).adicCompletion F) :
@@ -181,7 +181,7 @@ theorem approximate_completion_family {ι : Type*} [Fintype ι]
   rw [map_div₀, ← IsScalarTower.algebraMap_apply A F ((primes i).adicCompletion F),
     ← IsScalarTower.algebraMap_apply A F ((primes i).adicCompletion F),
     div_sub' hbi, map_div₀, div_lt_iff₀ (WithZero.pos_iff_ne_zero.mpr (hbval i))]
-  simpa only [y, delta, Units.val_mk0, mul_comm] using ha i (Finset.mem_univ i)
+  simpa only [y, delta, Units.val_mk0, mul_comm] using! ha i (Finset.mem_univ i)
 
 theorem diagonal_dense {ι : Type*} [Fintype ι]
     (primes : ι → HeightOneSpectrum A) (hinj : Function.Injective primes) :

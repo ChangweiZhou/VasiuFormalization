@@ -17,7 +17,7 @@ def homogeneousCoordinateAwayEvaluation
       (MvPolynomial.X j) →+* C :=
   (IsLocalization.Away.lift (S := Localization.Away (MvPolynomial.X j : MvPolynomial (Fin 3) R))
     (g := MvPolynomial.eval₂Hom ρ a) (MvPolynomial.X j)
-    (by simpa only [MvPolynomial.eval₂Hom_X'] using ha)).comp
+    (by simpa only [MvPolynomial.eval₂Hom_X'] using! ha)).comp
       (algebraMap _ (Localization.Away (MvPolynomial.X j : MvPolynomial (Fin 3) R)))
 
 /-- The actual evaluated homogeneous fraction satisfies the denominator
@@ -35,14 +35,14 @@ theorem homogeneousCoordinateAwayEvaluation_mk_spec
     (S := Localization.Away (MvPolynomial.X j : MvPolynomial (Fin 3) R))
     (g := MvPolynomial.eval₂Hom ρ a) (MvPolynomial.X j)
     (show IsUnit (MvPolynomial.eval₂Hom ρ a (MvPolynomial.X j)) by
-      simpa only [MvPolynomial.eval₂Hom_X'] using ha)
+      simpa only [MvPolynomial.eval₂Hom_X'] using! ha)
   have h := congrArg L (IsLocalization.mk'_spec'
     (Localization.Away (MvPolynomial.X j : MvPolynomial (Fin 3) R)) p
     (⟨(MvPolynomial.X j)^k,⟨k,rfl⟩⟩ : Submonoid.powers (MvPolynomial.X j)))
   change (a j)^k * L ((Away.mk (MvPolynomial.homogeneousSubmodule (Fin 3) R)
     (MvPolynomial.isHomogeneous_X R j) k p hp).val) = _
   rw [Away.val_mk,Localization.mk_eq_mk']
-  simpa only [L,map_mul,IsLocalization.Away.lift_eq,map_pow,MvPolynomial.eval₂Hom_X'] using h
+  simpa only [L,map_mul,IsLocalization.Away.lift_eq,map_pow,MvPolynomial.eval₂Hom_X'] using! h
 
 /-- Common coordinate rescaling disappears on the degree-zero localization.
 Both actual coordinate evaluations are defined because their j-coordinates
@@ -59,7 +59,7 @@ theorem homogeneousCoordinateAwayEvaluation_rescale
     (MvPolynomial.homogeneousSubmodule (Fin 3) R) (MvPolynomial.isHomogeneous_X R j) z
   have haeq := homogeneousCoordinateAwayEvaluation_mk_spec ρ a j ha k p hp
   have hbeq := homogeneousCoordinateAwayEvaluation_mk_spec ρ b j hb k p hp
-  have hpk : p.IsHomogeneous k := by simpa only [smul_eq_mul,mul_one] using hp
+  have hpk : p.IsHomogeneous k := by simpa only [smul_eq_mul,mul_one] using! hp
   have hev : MvPolynomial.eval₂Hom ρ b p = c^k * MvPolynomial.eval₂Hom ρ a p := by
     rw [show b = (fun i => c * a i) from funext hba]
     exact homogeneous_eval_rescale ρ a c p k hpk

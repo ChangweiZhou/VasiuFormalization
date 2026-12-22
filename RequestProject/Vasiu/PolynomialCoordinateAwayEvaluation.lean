@@ -18,7 +18,7 @@ def polynomialCoordinateAwayEvaluation
       (MvPolynomial.X j) →+* C :=
   (IsLocalization.Away.lift (S := Localization.Away (MvPolynomial.X j : MvPolynomial σ R))
     (g := MvPolynomial.eval₂Hom ρ a) (MvPolynomial.X j)
-    (by simpa only [MvPolynomial.eval₂Hom_X'] using ha)).comp
+    (by simpa only [MvPolynomial.eval₂Hom_X'] using! ha)).comp
       (algebraMap _ (Localization.Away (MvPolynomial.X j : MvPolynomial σ R)))
 
 /-- The actual evaluated homogeneous fraction satisfies the denominator
@@ -36,14 +36,14 @@ theorem polynomialCoordinateAwayEvaluation_mk_spec
     (S := Localization.Away (MvPolynomial.X j : MvPolynomial σ R))
     (g := MvPolynomial.eval₂Hom ρ a) (MvPolynomial.X j)
     (show IsUnit (MvPolynomial.eval₂Hom ρ a (MvPolynomial.X j)) by
-      simpa only [MvPolynomial.eval₂Hom_X'] using ha)
+      simpa only [MvPolynomial.eval₂Hom_X'] using! ha)
   have h := congrArg L (IsLocalization.mk'_spec'
     (Localization.Away (MvPolynomial.X j : MvPolynomial σ R)) p
     (⟨(MvPolynomial.X j)^k,⟨k,rfl⟩⟩ : Submonoid.powers (MvPolynomial.X j)))
   change (a j)^k * L ((Away.mk (MvPolynomial.homogeneousSubmodule σ R)
     (MvPolynomial.isHomogeneous_X R j) k p hp).val) = _
   rw [Away.val_mk,Localization.mk_eq_mk']
-  simpa only [L,map_mul,IsLocalization.Away.lift_eq,map_pow,MvPolynomial.eval₂Hom_X'] using h
+  simpa only [L,map_mul,IsLocalization.Away.lift_eq,map_pow,MvPolynomial.eval₂Hom_X'] using! h
 
 /-- Common coordinate rescaling disappears on the degree-zero localization.
 Both actual coordinate evaluations are defined because their j-coordinates
@@ -60,7 +60,7 @@ theorem polynomialCoordinateAwayEvaluation_rescale
     (MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.isHomogeneous_X R j) z
   have haeq := polynomialCoordinateAwayEvaluation_mk_spec ρ a j ha k p hp
   have hbeq := polynomialCoordinateAwayEvaluation_mk_spec ρ b j hb k p hp
-  have hpk : p.IsHomogeneous k := by simpa only [smul_eq_mul,mul_one] using hp
+  have hpk : p.IsHomogeneous k := by simpa only [smul_eq_mul,mul_one] using! hp
   have hev : MvPolynomial.eval₂Hom ρ b p = c^k * MvPolynomial.eval₂Hom ρ a p := by
     rw [show b = (fun i => c * a i) from funext hba]
     exact homogeneous_eval_rescale ρ a c p k hpk
@@ -78,15 +78,15 @@ theorem polynomialCoordinateAwayEvaluation_ratio_spec
     (ρ : R →+* C) (a : σ → C) (j : σ) (ha : IsUnit (a j)) (i : σ) :
     a j * polynomialCoordinateAwayEvaluation ρ a j ha
       (polynomialCoordinateAwayRatio j i) = a i := by
-  simpa only [polynomialCoordinateAwayRatio,pow_one,MvPolynomial.eval₂Hom_X'] using
+  simpa only [polynomialCoordinateAwayRatio,pow_one,MvPolynomial.eval₂Hom_X'] using!
     polynomialCoordinateAwayEvaluation_mk_spec ρ a j ha 1 (MvPolynomial.X i)
-      (by simpa only [smul_eq_mul,mul_one] using MvPolynomial.isHomogeneous_X R i)
+      (by simpa only [smul_eq_mul,mul_one] using! MvPolynomial.isHomogeneous_X R i)
 
 theorem polynomialCoordinateAwayEvaluation_ratio_of_one
     {R : Type u} {C : Type v} [CommRing R] [CommRing C]
     (ρ : R →+* C) (a : σ → C) (j : σ) (ha : IsUnit (a j)) (hj : a j = 1) (i : σ) :
     polynomialCoordinateAwayEvaluation ρ a j ha (polynomialCoordinateAwayRatio j i) = a i := by
-  simpa only [hj,one_mul] using polynomialCoordinateAwayEvaluation_ratio_spec ρ a j ha i
+  simpa only [hj,one_mul] using! polynomialCoordinateAwayEvaluation_ratio_spec ρ a j ha i
 
 theorem polynomialCoordinateAwayEvaluation_constant
     {R : Type u} {C : Type v} [CommRing R] [CommRing C]
@@ -95,15 +95,15 @@ theorem polynomialCoordinateAwayEvaluation_constant
   have hC : polynomialCoordinateAwayConstants (R := R) j r =
       Away.mk (MvPolynomial.homogeneousSubmodule σ R)
         (MvPolynomial.isHomogeneous_X R j) 0 (MvPolynomial.C r)
-        (by simpa using MvPolynomial.isHomogeneous_C (σ := σ) r) := by
+        (by simpa using! MvPolynomial.isHomogeneous_C (σ := σ) r) := by
     apply HomogeneousLocalization.val_injective _
     change Localization.mk (MvPolynomial.C r) (1 : Submonoid.powers (MvPolynomial.X j)) =
       Localization.mk (MvPolynomial.C r) ⟨MvPolynomial.X j^0,_⟩
     congr 1
   rw [hC]
-  simpa only [pow_zero,one_mul,MvPolynomial.eval₂Hom_C] using
+  simpa only [pow_zero,one_mul,MvPolynomial.eval₂Hom_C] using!
     polynomialCoordinateAwayEvaluation_mk_spec ρ a j ha 0 (MvPolynomial.C r)
-      (by simpa using MvPolynomial.isHomogeneous_C (σ := σ) r)
+      (by simpa using! MvPolynomial.isHomogeneous_C (σ := σ) r)
 
 end VasiuICM
 #print axioms VasiuICM.polynomialCoordinateAwayEvaluation_rescale

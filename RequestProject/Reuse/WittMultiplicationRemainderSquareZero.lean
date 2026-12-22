@@ -15,11 +15,11 @@ theorem wittMultiplication_remainder_squareZero (A : Type*) [CommRing A]
       J^(if j.1=0 then 1 else 0) := by
     rcases j with ⟨j,i⟩
     fin_cases j
-    · simpa using hx i
+    · simpa using! hx i
     · simp
   have h := polynomial_supported_eval_mem_ideal_pow A (Fin 2 × ℕ) J
     (fun j => if j.1=0 then 1 else 0) (Function.uncurry ![x.coeff,y.coeff]) hv
     (WittVector.polyOfInterest p n) 2 (wittMultiplication_remainder_support p n)
   rw [hJ,Ideal.mem_bot] at h
-  simpa only [WittVector.peval,aeval_def,algebraMap_int_eq] using h
+  simpa only [WittVector.peval,aeval_def,algebraMap_int_eq] using! h
 end VasiuICM

@@ -54,7 +54,7 @@ theorem IsFppfSurjective.pointsMap_surjective_of_isAlgClosed
       rw [htop]
       exact Submodule.mem_top
     have hOne : (1 : B) ∈ M := by
-      simpa using hOneComap
+      simpa using! hOneComap
     exact hM.ne_top ((Ideal.eq_top_iff_one M).mpr hOne)
   have hcomap : Ideal.comap f.toRingHom M = m :=
     (hm.eq_of_le hcomap_ne_top hm_le_comap).symm
@@ -99,7 +99,7 @@ theorem IsFppfSurjective.pointsMap_surjective_of_isAlgClosed
     exact Ideal.Quotient.eq_zero_iff_mem.mpr hfd
   change ell (q (f a)) = y a
   rw [hq]
-  simpa using ell.commutes (y a)
+  simpa using! ell.commutes (y a)
 
 end AffineGroupHopf.Hom
 end VasiuICM

@@ -91,7 +91,7 @@ theorem originalActualStage_scalarMap_descends
     have hc' :
         (originalStageBaseChangeCocone R i C b).ι.app j ≫ e.hom =
           ej.hom ≫ CommRingCat.ofHom (actualStageTensorToFull R i B j).toRingHom := by
-      simpa only [ej, e, C, b, Category.assoc, Iso.hom_inv_id_assoc] using
+      simpa only [ej, e, C, b, Category.assoc, Iso.hom_inv_id_assoc] using!
         congrArg (fun t => ej.hom ≫ t) hc
     dsimp only at hh
     simp only [Category.assoc] at hh
@@ -102,7 +102,7 @@ theorem originalActualStage_scalarMap_descends
   have hright (x : A) : actualStageTensorToFull R i B j (hj x) =
       f ((1 : originalPrescribedDrinfeldLimitRing R) ⊗ₜ[actualStageRing R i] x) := by
     have hh := DFunLike.congr_fun hqFull ((1:B) ⊗ₜ[actualStageRing R i] x)
-    simpa [hj, qK, g, h, ← Algebra.TensorProduct.one_def] using hh
+    simpa [hj, qK, g, h, ← Algebra.TensorProduct.one_def] using! hh
   refine ⟨j, f0, ?_⟩
   apply Algebra.TensorProduct.ext'
   intro r x

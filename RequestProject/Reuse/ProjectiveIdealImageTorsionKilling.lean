@@ -22,7 +22,7 @@ theorem projectiveIdealImage_kills_scalar_torsion (r : R) (I : Ideal R)
     rw [← s.map_smul, hx, map_zero]
   have hcoord : ∀ y : P, r * s x y = 0 := by
     intro y
-    simpa using congrArg (fun v : P →₀ R => v y) hsx
+    simpa using! congrArg (fun v : P →₀ R => v y) hsx
   rw [← hs x, Finsupp.linearCombination_apply]
   simp only [Finsupp.sum, map_sum, map_smul, id_eq]
   apply Finset.sum_eq_zero

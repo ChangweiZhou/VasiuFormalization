@@ -30,7 +30,7 @@ theorem exists_qc_separated_affine_cover
     intro x hx
     have hx' : x ∈ (⨆ i ∈ s, (i : X.Opens)) := by rw [← hcover]; trivial
     obtain ⟨i,hi,hxi⟩ : ∃ i : X.affineOpens, ∃ _ : i ∈ s, x ∈ i.1 := by
-      simpa only [Opens.mem_iSup] using hx'
+      simpa only [Opens.mem_iSup] using! hx'
     exact Opens.mem_iSup.mpr ⟨⟨i,hi⟩,hxi⟩
   · intro i j
     letI : IsAffine i.1.1.toScheme := i.1.2

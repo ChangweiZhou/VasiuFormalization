@@ -26,7 +26,7 @@ theorem tensorKer_bijective_of_flat_cokernel [Module.Flat R C1]
   constructor
   · intro x y hxy
     have hv : K.subtype.lTensor D x = K.subtype.lTensor D y := by
-      simpa only [LinearMap.tensorKer_coe] using congrArg Subtype.val hxy
+      simpa only [LinearMap.tensorKer_coe] using! congrArg Subtype.val hxy
     have hh := congrArg (TensorProduct.comm R D C0) hv
     rw [kernelTensor_comm_map,kernelTensor_comm_map] at hh
     exact (TensorProduct.comm R D K).injective (hR.1 hh)

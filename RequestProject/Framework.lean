@@ -124,7 +124,7 @@ theorem icm_unique (genFib : Sch ⥤ Gen) (Healthy Smooth : Sch → Prop)
   any_goals apply ep₁ N₁ ( smooth_healthy hs₁ ) ( 𝟙 _ ) |> ExistsUnique.unique; simp +decide [ hf.1, hg.1 ];
   any_goals apply ep₂ N₂ ( smooth_healthy hs₂ ) ( 𝟙 _ ) |> ExistsUnique.unique; simp +decide [ hf.1, hg.1 ];
   any_goals exact genFib.map_id _;
-  exact hf.2 _ ( by simpa [ hf.1 ] using congr_arg ( fun x => x ≫ i₂.inv ) hy )
+  exact hf.2 _ ( by simpa [ hf.1 ] using! congr_arg ( fun x => x ≫ i₂.inv ) hy )
 
 /-- **Proposition (Recognition criterion) — §9.1 of the source.**
 

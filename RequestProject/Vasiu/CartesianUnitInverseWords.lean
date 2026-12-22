@@ -54,7 +54,7 @@ theorem cartesian_unitInverseGraph_naturality (i : UnitInverseWordIndex) :
   cases i <;> apply pullback.hom_ext <;>
     simp [unitInverseGraph,oneSectionLift,sectionOneLift,invLeftLift,invRightLift,
       pullback.map,Category.assoc]
-  all_goals simpa only [Category.assoc] using congrArg (fun z => z ≫ one) H.w.symm
+  all_goals simpa only [Category.assoc] using! congrArg (fun z => z ≫ one) H.w.symm
 
 theorem cartesian_unitInverseWord_naturality (mul : pullback p p ⟶ X)
     (hm : mul ≫ p = pullback.fst p p ≫ p) (i : UnitInverseWordIndex) :
@@ -68,7 +68,7 @@ theorem cartesian_unitInverseWord_naturality (mul : pullback p p ⟶ X)
 theorem cartesian_unitInverseWordTarget_naturality (i : UnitInverseWordIndex) :
     unitInverseWordTarget p' one' i ≫ q = q ≫ unitInverseWordTarget p one i := by
   cases i <;> simp [unitInverseWordTarget,Category.assoc]
-  all_goals simpa only [Category.assoc] using congrArg (fun z => z ≫ one) H.w.symm
+  all_goals simpa only [Category.assoc] using! congrArg (fun z => z ≫ one) H.w.symm
 
 end VasiuICM
 #print axioms VasiuICM.unitInverseWord_over

@@ -125,7 +125,7 @@ lemma tangentPullback_dFst {v : dPt R ⟶ G.overObj} (hv : IsTangentVector v) :
   have hleft : Spec.map (dFst R) ≫ v.left = G.one := by
     have := congrArg CommaMorphism.left hv
     show Spec.map (dFst R) ≫ v.left = _
-    simpa using this
+    simpa using! this
   rw [tangentPullback, Category.assoc, ← Scheme.ΓSpecIso_naturality,
     ← Category.assoc, ← Scheme.Hom.comp_appTop, hleft]
 
@@ -163,7 +163,7 @@ lemma fst_tangentPullback (a : (AffineCoords.coordAug R G).carrier) :
     TrivSqZeroExt.fst (tangentPullback v.hom a) = (AffineCoords.coordAug R G).aug a := by
   have := congrArg (fun m : Γ(G.carrier, ⊤) ⟶ R => m.hom a)
     (tangentPullback_dFst v.isTangentVector)
-  simpa [dFst, AffineCoords.coordAug] using this
+  simpa [dFst, AffineCoords.coordAug] using! this
 
 /-- **The derivation kills `I²`.**  If `a` and `b` both vanish at the identity
 section then `v^*(a b)` has zero `ε`-component, because
@@ -315,16 +315,16 @@ theorem dnum2_hom_ext {A : CommRingCat.{u}} {f g : A ⟶ dnum2 R}
   · have h := congrArg
       (fun z : dnum R => TrivSqZeroExt.fst z)
       (congrArg (fun q : A ⟶ dnum R => q.hom a) hleft)
-    simpa [dmap21, lComb] using h
+    simpa [dmap21, lComb] using! h
   · apply Prod.ext
     · have h := congrArg
         (fun z : dnum R => TrivSqZeroExt.snd z)
         (congrArg (fun q : A ⟶ dnum R => q.hom a) hleft)
-      simpa [dmap21, lComb] using h
+      simpa [dmap21, lComb] using! h
     · have h := congrArg
         (fun z : dnum R => TrivSqZeroExt.snd z)
         (congrArg (fun q : A ⟶ dnum R => q.hom a) hright)
-      simpa [dmap21, lComb] using h
+      simpa [dmap21, lComb] using! h
 
 /-- For an affine scheme target, two maps from the two-direction dual-number
 scheme agree when their restrictions to both axes agree.  No group structure
@@ -346,7 +346,7 @@ theorem dPt2_schemeHom_ext_of_isAffine {X : Scheme.{u}} [IsAffine X]
     conv_rhs at hp =>
       rw [Category.assoc,
         Scheme.ΓSpecIso_naturality (dmap21 R (lComb R 1 0))]
-    simpa only [Category.assoc] using hp
+    simpa only [Category.assoc] using! hp
   · have h := congrArg Scheme.Hom.appTop hright
     have hp := congrArg
       (fun q => q ≫ (Scheme.ΓSpecIso (dnum R)).hom) h
@@ -356,7 +356,7 @@ theorem dPt2_schemeHom_ext_of_isAffine {X : Scheme.{u}} [IsAffine X]
     conv_rhs at hp =>
       rw [Category.assoc,
         Scheme.ΓSpecIso_naturality (dmap21 R (lComb R 0 1))]
-    simpa only [Category.assoc] using hp
+    simpa only [Category.assoc] using! hp
 
 /-- Two maps from the two-direction dual numbers into an arbitrary group
 scheme agree if both land in one common affine open and agree on the two axes.
@@ -388,19 +388,19 @@ theorem dPt2_hom_ext_of_common_affineOpen
     rw [← Scheme.Hom.comp_apply]
     exact hgaxis.ge trivial
   let fl : (dPt2 R).left ⟶ U := IsOpenImmersion.lift U.ι f.left <| by
-    simpa [Set.range_subset_iff] using fun x hx ↦ hfU.ge hx
+    simpa [Set.range_subset_iff] using! fun x hx ↦ hfU.ge hx
   let gl : (dPt2 R).left ⟶ U := IsOpenImmersion.lift U.ι g.left <| by
-    simpa [Set.range_subset_iff] using fun x hx ↦ hgU.ge hx
+    simpa [Set.range_subset_iff] using! fun x hx ↦ hgU.ge hx
   have hfl : fl ≫ U.ι = f.left := IsOpenImmersion.lift_fac U.ι f.left _
   have hgl : gl ≫ U.ι = g.left := IsOpenImmersion.lift_fac U.ι g.left _
   letI : IsAffine U := hUaff
   have hlift : fl = gl := by
     apply dPt2_schemeHom_ext_of_isAffine
     · apply (cancel_mono U.ι).mp
-      simpa only [Category.assoc, hfl, hgl] using
+      simpa only [Category.assoc, hfl, hgl] using!
         congrArg CommaMorphism.left hleft
     · apply (cancel_mono U.ι).mp
-      simpa only [Category.assoc, hfl, hgl] using
+      simpa only [Category.assoc, hfl, hgl] using!
         congrArg CommaMorphism.left hright
   apply Over.OverMorphism.ext
   rw [← hfl, ← hgl, hlift]
@@ -511,7 +511,7 @@ theorem smoothRingHom_exists_lift_of_surjective_of_nilpotent
     { toRingHom := a
       commutes' := fun b => by
         have h := RingHom.congr_fun hcomm b
-        simpa [RingHom.algebraMap_toAlgebra] using h }
+        simpa [RingHom.algebraMap_toAlgebra] using! h }
   let qAlg : D →ₐ[B] C :=
     { toRingHom := q
       commutes' := fun b => rfl }
@@ -598,7 +598,7 @@ theorem exists_smooth_affine_identity_chart_pair [IsLocalRing R]
   have hfone : G.one ≫ f.left = H.one := by
     have h := congrArg CommaMorphism.left (IsMonHom.one_hom f)
     change η[G.overObj].left ≫ f.left = η[H.overObj].left at h
-    simpa only [GroupSchemeOver.grpObj_one] using h
+    simpa only [GroupSchemeOver.grpObj_one] using! h
   have hxV : H.one (IsLocalRing.closedPoint R) ∈ V := by
     have hx := hUV hxU
     change f.left (G.one (IsLocalRing.closedPoint R)) ∈ V at hx
@@ -606,7 +606,7 @@ theorem exists_smooth_affine_identity_chart_pair [IsLocalRing R]
       (fun g : Spec R ⟶ H.carrier => g (IsLocalRing.closedPoint R)) hfone
     have heval' : f.left (G.one (IsLocalRing.closedPoint R)) =
         H.one (IsLocalRing.closedPoint R) := by
-      simpa [Scheme.Hom.comp_apply] using heval
+      simpa [Scheme.Hom.comp_apply] using! heval
     rw [← heval']
     exact hx
   haveI : (RingHom.toMorphismProperty @RingHom.Smooth).RespectsIso :=
@@ -632,7 +632,7 @@ variable (U : G.carrier.Opens) (hUone : G.one ⁻¹ᵁ U = ⊤)
 image. -/
 def identityLift : Spec R ⟶ U :=
   IsOpenImmersion.lift U.ι G.one <| by
-    simpa [Set.range_subset_iff] using fun x hx ↦ hUone.ge hx
+    simpa [Set.range_subset_iff] using! fun x hx ↦ hUone.ge hx
 
 @[simp] theorem identityLift_comp_ι :
     identityLift U hUone ≫ U.ι = G.one :=
@@ -662,7 +662,7 @@ def coordAug : AugmentedAlgebra.{u, u} R :=
               rw [← Category.assoc, identityLift_comp_ι, G.one_hom]
             rw [hsec]
             simp
-          simpa using congrArg (fun m : R ⟶ R => m.hom r) key } }
+          simpa using! congrArg (fun m : R ⟶ R => m.hom r) key } }
 
 /-- Smoothness of the ambient group restricts to smoothness of the affine
 identity chart, hence its coordinate algebra is smooth over `R`. -/
@@ -780,7 +780,7 @@ def tangentLift [IsLocalRing R]
     (dPt R).left ⟶ U :=
   IsOpenImmersion.lift U.ι w.left <| by
     have htop := LieTangent.preimage_eq_top_of_isTangentVector hw U hUone
-    simpa [Set.range_subset_iff] using fun x hx ↦ htop.ge hx
+    simpa [Set.range_subset_iff] using! fun x hx ↦ htop.ge hx
 
 @[simp] theorem tangentLift_comp_ι [IsLocalRing R]
     {w : dPt R ⟶ G.overObj} (hw : IsTangentVector w) :
@@ -827,7 +827,7 @@ theorem tangentPullback_dFst [IsLocalRing R]
     ← Category.assoc, ← Scheme.Hom.comp_appTop]
   have hz := congrArg Scheme.Hom.appTop
     (zeroSec_comp_tangentLift U hUone v.isTangentVector)
-  simpa using congrArg
+  simpa using! congrArg
     (fun q : Γ(U, ⊤) ⟶ Γ(Spec R, ⊤) =>
       q ≫ (Scheme.ΓSpecIso R).hom) hz
 
@@ -845,7 +845,7 @@ def affineDerivation [IsLocalRing R] (v : LieTangent R G) :
         TrivSqZeroExt.inl r := by
       have h := congrArg (fun m : R ⟶ dnum R => m.hom r)
         (tangentPullback_algebraMap U hUone v)
-      simpa [coordAug, coordAlgebra, RingHom.algebraMap_toAlgebra] using h
+      simpa [coordAug, coordAlgebra, RingHom.algebraMap_toAlgebra] using! h
     rw [hr]
     simp [TrivSqZeroExt.snd_mul]
 
@@ -857,7 +857,7 @@ theorem fst_tangentPullback [IsLocalRing R] (v : LieTangent R G)
       (coordAug (R := R) (G := G) U hUone).aug a := by
   have h := congrArg (fun m : Γ(U, ⊤) ⟶ R => m.hom a)
     (tangentPullback_dFst U hUone v)
-  simpa [dFst, coordAug] using h
+  simpa [dFst, coordAug] using! h
 
 /-- The chart derivation kills products in the square of the augmentation
 ideal. -/
@@ -915,7 +915,7 @@ theorem snd_tangentPullback_eq_toLieAlg_universalDerivation [IsLocalRing R]
       (fun m : R ⟶ dnum R =>
         m.hom ((coordAug (R := R) (G := G) U hUone).aug a))
       (tangentPullback_algebraMap U hUone v)
-    simpa [coordAug, coordAlgebra, RingHom.algebraMap_toAlgebra] using h
+    simpa [coordAug, coordAlgebra, RingHom.algebraMap_toAlgebra] using! h
   rw [hscalar]
   simp
 
@@ -1157,7 +1157,7 @@ def tangentPairLift [IsLocalRing R] (v w : LieTangent R G) :
       simp only [Over.comp_left] at haxis
       rw [haxis]
       exact hvU.ge trivial
-    simpa [Set.range_subset_iff] using fun x hx ↦ hpairU.ge hx
+    simpa [Set.range_subset_iff] using! fun x hx ↦ hpairU.ge hx
 
 @[simp] theorem tangentPairLift_comp_ι [IsLocalRing R]
     (v w : LieTangent R G) :
@@ -1218,18 +1218,18 @@ theorem tangentPullback_tangentPair_axis [IsLocalRing R]
   rw [toLieAlg_toCotangent, toLieAlg_toCotangent]
   have hadd : tangentPullback U hUone (v + w) =
       tangentPairPullback2 U hUone v w ≫ dmap21 R (lComb R 1 1) := by
-    simpa only [one_smul] using
+    simpa only [one_smul] using!
       tangentPullback_tangentPair_axis U hUone v w 1 1
-        (by simpa only [one_smul] using
+        (by simpa only [one_smul] using!
           tComb_tangentPairLift_add U hUone v w)
   have hleft : tangentPullback U hUone v =
       tangentPairPullback2 U hUone v w ≫ dmap21 R (lComb R 1 0) := by
-    simpa using tangentPullback_tangentPair_axis U hUone v w 1 0
-      (by simpa using tComb_tangentPairLift_left U hUone v w)
+    simpa using! tangentPullback_tangentPair_axis U hUone v w 1 0
+      (by simpa using! tComb_tangentPairLift_left U hUone v w)
   have hright : tangentPullback U hUone w =
       tangentPairPullback2 U hUone v w ≫ dmap21 R (lComb R 0 1) := by
-    simpa using tangentPullback_tangentPair_axis U hUone v w 0 1
-      (by simpa using tComb_tangentPairLift_right U hUone v w)
+    simpa using! tangentPullback_tangentPair_axis U hUone v w 0 1
+      (by simpa using! tComb_tangentPairLift_right U hUone v w)
   rw [hadd, hleft, hright]
   simp [dmap21, lComb]
 
@@ -1323,7 +1323,7 @@ theorem lieTangentMap_surjective_of_smooth [IsLocalRing R]
     have hfone : G.one ≫ f.left = H.one := by
       have h := congrArg CommaMorphism.left (IsMonHom.one_hom f)
       change η[G.overObj].left ≫ f.left = η[H.overObj].left at h
-      simpa only [GroupSchemeOver.grpObj_one] using h
+      simpa only [GroupSchemeOver.grpObj_one] using! h
     have hident : AffineIdentityChart.identityLift U hUone ≫ fUV =
         AffineIdentityChart.identityLift V hVone := by
       apply (cancel_mono V.ι).mp
@@ -1335,7 +1335,7 @@ theorem lieTangentMap_surjective_of_smooth [IsLocalRing R]
     have happ' : fUV.appTop ≫
         (AffineIdentityChart.identityLift U hUone).appTop =
           (AffineIdentityChart.identityLift V hVone).appTop := by
-      simpa only [Scheme.Hom.comp_appTop] using happ
+      simpa only [Scheme.Hom.comp_appTop] using! happ
     change
       (((AffineIdentityChart.identityLift U hUone).appTop ≫
           (Scheme.ΓSpecIso R).hom).hom.comp fUV.appTop.hom) x =

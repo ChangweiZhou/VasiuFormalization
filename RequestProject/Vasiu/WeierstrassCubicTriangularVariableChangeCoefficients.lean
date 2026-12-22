@@ -18,7 +18,7 @@ private theorem unit_power_coefficient (u : Aˣ) (k n : ℕ) (a z : A)
     (h : (u : A) ^ k * ((u : A) ^ n * a - z) = 0) :
     a = (↑u⁻¹ : A) ^ n * z := by
   have hz : (u : A) ^ n * a = z := sub_eq_zero.mp
-    ((u.isUnit.pow k).mul_left_cancel (by simpa only [mul_zero] using h))
+    ((u.isUnit.pow k).mul_left_cancel (by simpa only [mul_zero] using! h))
   calc
     a = (↑u⁻¹ : A) ^ n * ((u : A) ^ n * a) := by
       rw [← mul_assoc, ← mul_pow, Units.inv_mul, one_pow, one_mul]
@@ -44,7 +44,7 @@ theorem variableChange_eq_of_triangular_remainder
   have h1 : W.a₁ = (↑v.u⁻¹ : A) * (W'.a₁ + 2 * v.s) := by
     have h : (v.u : A) ^ 5 * ((v.u : A) ^ 1 * W.a₁ - (W'.a₁ + 2 * v.s)) = 0 := by
       linear_combination -hq1
-    simpa only [pow_one] using unit_power_coefficient v.u 5 1 W.a₁ _ h
+    simpa only [pow_one] using! unit_power_coefficient v.u 5 1 W.a₁ _ h
   have h2 : W.a₂ = (↑v.u⁻¹ : A) ^ 2 *
       (W'.a₂ - v.s * W'.a₁ + 3 * v.r - v.s ^ 2) := by
     apply unit_power_coefficient v.u 4 2

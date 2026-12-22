@@ -57,7 +57,7 @@ theorem apply_eq_zero_of_mem {x : BaseRing} {i : Fin 3} (hx : x ∈ chartIdeals 
     (hj : j ≠ i) : x j = 0 := by
   obtain ⟨a, ha⟩ := Ideal.mem_span_singleton'.1 hx
   have h := congrFun ha j
-  simpa [chartIdem, Pi.single_apply, hj] using h.symm
+  simpa [chartIdem, Pi.single_apply, hj] using! h.symm
 
 /-- The three charts form an exhaustive closed cover. -/
 theorem chartIdeals_iInf_eq_bot : (⨅ i, chartIdeals i) = ⊥ := by
@@ -66,7 +66,7 @@ theorem chartIdeals_iInf_eq_bot : (⨅ i, chartIdeals i) = ⊥ := by
   funext j
   by_cases h : j = 0
   · exact apply_eq_zero_of_mem (hx' 1) (by simp [h])
-  · exact apply_eq_zero_of_mem (hx' 0) (by simpa using h)
+  · exact apply_eq_zero_of_mem (hx' 0) (by simpa using! h)
 
 /-- **The charts are not pairwise comaximal**: the first two both contain the
 point `2` of `Spec R` in their vanishing loci, so the comaximality criterion for

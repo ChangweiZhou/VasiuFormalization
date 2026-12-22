@@ -100,7 +100,7 @@ lemma invariant_idempotent_eq_zero_or_one
     have := hInv;
     exact this.isInvariant e hfix |> fun ⟨ r, hr ⟩ => ⟨ r, hr.symm ⟩;
   simp_all +decide [ IsIdempotentElem ];
-  have := IsLocalRing.isIdempotentElem_eq_zero_or_one ( show IsIdempotentElem r from by simpa [ ← map_mul, ← map_add ] using congr_arg ( fun x => x = ( algebraMap R C ) r ) he ) ; aesop;
+  have := IsLocalRing.isIdempotentElem_eq_zero_or_one ( show IsIdempotentElem r from by simpa [ ← map_mul, ← map_add ] using! congr_arg ( fun x => x = ( algebraMap R C ) r ) he ) ; aesop;
 
 /-- **Long-run §9: factor transitivity from invariant idempotents.**
 If `C^Q = R`, the algebra map `R → C` is injective, and automorphisms act
@@ -227,7 +227,7 @@ theorem factorIndex_card_mul_stabilizer_card
   letI : Fintype (MulAction.stabilizer Q i) := Fintype.ofFinite _
   letI : Fintype (MulAction.orbit Q i) := Fintype.ofFinite _
   rw [← hcard]
-  simpa [MulAction.orbit_eq_univ] using
+  simpa [MulAction.orbit_eq_univ] using!
     (MulAction.card_orbit_mul_card_stabilizer_eq_card_group Q i)
 
 /-- **Long-run §§10–12, split branch.**  If the transitive order-two action has

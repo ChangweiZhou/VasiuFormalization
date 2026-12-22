@@ -127,7 +127,7 @@ theorem awayIndependentRationalIntegralAction_fullEquivariant
         (awayOriginalFullIndependentGenericIso p hp hp5).hom =
     (awayOriginalFullIndependentGenericIso p hp hp5).hom ≫
       (awayIndependentRationalIntegralLimitAction p hp hp5 g).hom.left := by
-  simpa only [awayOriginalRepresentedLimitAction_integral_hom] using
+  simpa only [awayOriginalRepresentedLimitAction_integral_hom] using!
     awayIndependentRationalIntegralLimitMap_equivariant p hp hp5 g
 
 end VasiuICM

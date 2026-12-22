@@ -66,7 +66,7 @@ private theorem zeroAway_localization_mk (f : CoordinateRing W)
         (Localization.mk a ⟨f ^ i, i, rfl⟩) = zeroCoordinateEvaluation W a := by
   have h := Localization.awayLift_mk (zeroCoordinateEvaluation W) f a (1 : A)
     (by rw [hf, mul_one]) i
-  simpa only [one_pow, mul_one] using h
+  simpa only [one_pow, mul_one] using! h
 
 theorem zeroAway_mk (f : CoordinateRing W) (hf : zeroCoordinateEvaluation W f = 1)
     (n : ℕ) (a : degree W n) (i : ℕ) (hi : f ^ i ∈ degree W n) :

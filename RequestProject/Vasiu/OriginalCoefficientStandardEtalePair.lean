@@ -25,7 +25,7 @@ private theorem coefficientMonicQuadratic_bezout {A : Type*} [CommRing A]
         (-3 * (coefficientMonicQuadratic c u).derivative) +
       coefficientMonicQuadratic c u * 12 = C c ^ 2 := by
   have hu' : (3 : A[X]) * C u = 1 := by
-    simpa only [map_mul, map_ofNat, map_one] using congrArg (C : A →+* A[X]) hu
+    simpa only [map_mul, map_ofNat, map_one] using! congrArg (C : A →+* A[X]) hu
   simp only [coefficientMonicQuadratic, derivative_add, derivative_pow,
     derivative_X, derivative_mul, derivative_C, zero_mul, one_mul, mul_one, add_zero,
     zero_add, pow_one]
@@ -39,7 +39,7 @@ def coefficientInverseThree (h3 : IsUnit (3 : R)) : R := ↑(h3.unit⁻¹)
 theorem coefficientInverseThree_spec (h3 : IsUnit (3 : R)) :
     3 * coefficientInverseThree R h3 = 1 := by
   change (3 : R) * ↑(h3.unit⁻¹) = 1
-  simpa only [h3.unit_spec] using Units.mul_inv h3.unit
+  simpa only [h3.unit_spec] using! Units.mul_inv h3.unit
 
 def coefficientEtaleA3 : (Polynomial R)[X] :=
   -3 * C (X : Polynomial R) ^ 2 - X - 3 * X * C (X : Polynomial R)
@@ -59,7 +59,7 @@ def originalCoefficientStandardEtalePair (h3 : IsUnit (3 : R)) :
     let h := coefficientEtaleDenominatorTail R
     refine ⟨-3 * f.derivative * h ^ 2, 12 * h ^ 2, 2, ?_⟩
     have hu : (3 : Polynomial R) * C (coefficientInverseThree R h3) = 1 := by
-      simpa only [map_mul, map_ofNat, map_one] using
+      simpa only [map_mul, map_ofNat, map_one] using!
         congrArg (C : R →+* Polynomial R) (coefficientInverseThree_spec R h3)
     have hb := coefficientMonicQuadratic_bezout (X : Polynomial R)
       (C (coefficientInverseThree R h3)) hu

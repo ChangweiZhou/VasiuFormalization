@@ -25,11 +25,11 @@ theorem tensorBasis_exists_nonzero_coordinate (b : Module.Basis ι k A)
   classical
   by_contra h
   have hall : ∀ i, (b.baseChange C).repr x i = 0 := by
-    simpa only [not_exists, not_not] using h
+    simpa only [not_exists, not_not] using! h
   apply hx
   apply (b.baseChange C).repr.injective
   ext i
-  simpa using hall i
+  simpa using! hall i
 
 end VasiuICM
 #print axioms VasiuICM.tensorBasis_scalarMap_repr

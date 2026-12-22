@@ -48,10 +48,10 @@ theorem wittCharPOriginalRestrictedVerschiebung_natural :
   have hDmap : ∀ q : Q, a (D q) = D2 (aQ q) := haD
   have hV1 : ∀ q : Q, (wittCharPOriginalRestrictedVerschiebung p A k ρ hρ n hn P Q hIP D F hact hD hproj) (D q) = ringHomTensorTmul (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) P 1 (q : P) := by
     intro q
-    simpa only [one_smul] using (wittCharPOriginalRestrictedVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 1 q
+    simpa only [one_smul] using! (wittCharPOriginalRestrictedVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 1 q
   have hV2 : ∀ q : Q2, (wittCharPOriginalRestrictedVerschiebung p A k ρ hρ n hn P2 Q2 hIP2 D2 F2 hact2 hD2 hproj2) (D2 q) = ringHomTensorTmul (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) P2 1 (q : P2) := by
     intro q
-    simpa only [one_smul] using (wittCharPOriginalRestrictedVerschiebung_spec p A k ρ hρ n hn P2 Q2 hIP2 D2 F2 hact2 hD2 hproj2).1 1 q
+    simpa only [one_smul] using! (wittCharPOriginalRestrictedVerschiebung_spec p A k ρ hρ n hn P2 Q2 hIP2 D2 F2 hact2 hD2 hproj2).1 1 q
   exact DFunLike.congr_fun
     (verschiebungLinearization_natural (wittCharPRestrictedSubring p A k ρ hρ n hn) (wittCharPRestrictedFrobenius p A k ρ hρ n hn) P Q D hD P2 Q2 D2 a aQ hQ hDmap
       (wittCharPOriginalRestrictedVerschiebung p A k ρ hρ n hn P Q hIP D F hact hD hproj) (wittCharPOriginalRestrictedVerschiebung p A k ρ hρ n hn P2 Q2 hIP2 D2 F2 hact2 hD2 hproj2) hV1 hV2) x

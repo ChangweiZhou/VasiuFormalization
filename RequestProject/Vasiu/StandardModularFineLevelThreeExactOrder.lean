@@ -30,7 +30,7 @@ theorem universalCurve_map_isElliptic
   have hΔ : IsUnit universalCurve.Δ := by
     rw [← WeierstrassCurve.isElliptic_iff]
     exact universalCurve_isElliptic
-  simpa using hΔ.map f
+  simpa using! hΔ.map f
 
 /-- The first fixed level section remains nonsingular at every field-valued
 point of the explicit fine-level-three base. -/
@@ -360,8 +360,8 @@ theorem two_nsmul_ne_zero_of_three_nsmul_eq_zero
   intro htwo
   apply hx
   have hthree' : 2 • x + x = 0 := by
-    simpa only [succ_nsmul] using hthree
-  simpa only [htwo, zero_add] using hthree'
+    simpa only [succ_nsmul] using! hthree
+  simpa only [htwo, zero_add] using! hthree'
 
 /-- For a nonzero point killed by three, no positive smaller natural scalar
 kills it.  This is the exact low-degree condition in fibrewise order three. -/
@@ -372,7 +372,7 @@ theorem nsmul_ne_zero_of_pos_of_lt_three
     n • x ≠ 0 := by
   have hn : n = 1 ∨ n = 2 := by omega
   rcases hn with rfl | rfl
-  · simpa using hx
+  · simpa using! hx
   · exact two_nsmul_ne_zero_of_three_nsmul_eq_zero hx hthree
 
 /-- A nonzero additive-group point annihilated by three has additive order
@@ -419,7 +419,7 @@ theorem firstLevelPointInFiber_ne_secondLevelPointInFiber
   change WeierstrassCurve.Affine.Point.some (firstLevelPoint_map_nonsingular f) =
     WeierstrassCurve.Affine.Point.some (secondLevelPoint_map_nonsingular f) at h
   injection h with hx hy
-  exact map_c_ne_zero f (by simpa [firstLevelPoint, secondLevelPoint] using hx.symm)
+  exact map_c_ne_zero f (by simpa [firstLevelPoint, secondLevelPoint] using! hx.symm)
 
 /-- The first fixed level section is not the negative of the second in any
 field-valued fibre.  Negation preserves x-coordinates, so the specialized
@@ -432,7 +432,7 @@ theorem firstLevelPointInFiber_ne_neg_secondLevelPointInFiber
     -WeierstrassCurve.Affine.Point.some (secondLevelPoint_map_nonsingular f) at h
   rw [WeierstrassCurve.Affine.Point.neg_some] at h
   injection h with hx hy
-  exact map_c_ne_zero f (by simpa [firstLevelPoint, secondLevelPoint] using hx.symm)
+  exact map_c_ne_zero f (by simpa [firstLevelPoint, secondLevelPoint] using! hx.symm)
 
 /-- Every nonzero natural linear combination of two points annihilated by
 three again has exact additive order three.  This packages the order step for
@@ -465,19 +465,19 @@ theorem finThree_nsmul_add_nsmul_ne_zero
     a.val • P + b.val • Q ≠ 0 := by
   have hP_two : P + P = -P := by
     apply eq_neg_of_add_eq_zero_right
-    simpa [succ_nsmul, add_assoc] using hP_three
+    simpa [succ_nsmul, add_assoc] using! hP_three
   have hQ_two : Q + Q = -Q := by
     apply eq_neg_of_add_eq_zero_right
-    simpa [succ_nsmul, add_assoc] using hQ_three
+    simpa [succ_nsmul, add_assoc] using! hQ_three
   have hP_add_Q : P + Q ≠ 0 := by
     intro h
     exact hP_negQ (eq_neg_of_add_eq_zero_left h)
   have hP_sub_Q : P + -Q ≠ 0 := by
-    simpa [sub_eq_add_neg] using (sub_ne_zero.mpr hPQ)
+    simpa [sub_eq_add_neg] using! (sub_ne_zero.mpr hPQ)
   have hnegP_add_Q : -P + Q ≠ 0 := by
-    simpa [sub_eq_add_neg, add_comm] using (sub_ne_zero.mpr hPQ.symm)
+    simpa [sub_eq_add_neg, add_comm] using! (sub_ne_zero.mpr hPQ.symm)
   have hnegP_sub_Q : -P + -Q ≠ 0 := by
-    simpa [neg_add_rev, add_comm] using (neg_ne_zero.mpr hP_add_Q)
+    simpa [neg_add_rev, add_comm] using! (neg_ne_zero.mpr hP_add_Q)
   fin_cases a <;> fin_cases b <;>
     simp_all [two_nsmul]
 
@@ -557,7 +557,7 @@ theorem zmodThreePointHom_apply
       a.val • P
   calc
     _ = integerPointHom P (a.val : ℤ) := by
-      simpa [integerPointHom] using hlift
+      simpa [integerPointHom] using! hlift
     _ = a.val • P := integerPointHom_natCast P a.val
 
 /-- The two fixed sections determine the level-three coefficient
@@ -608,7 +608,7 @@ theorem levelThreeCombinationHom_ne_zero
   apply levelThreeCombination_ne_zero f ab.1 ab.2
   by_contra hcoeff
   have hzero : ab.1 = 0 ∧ ab.2 = 0 := by
-    simpa only [not_or, not_ne_iff] using hcoeff
+    simpa only [not_or, not_ne_iff] using! hcoeff
   exact hab (Prod.ext hzero.1 hzero.2)
 
 /-- The two fixed fibre sections are independent over `ZMod 3`. -/
@@ -654,7 +654,7 @@ theorem fiberYPolynomial_ne_zero
   intro hzero
   have hcoeffZero := congrArg (fun p : Polynomial K => p.coeff 2) hzero
   have : (1 : K) = 0 := by
-    simpa only [hcoeff, Polynomial.coeff_zero] using hcoeffZero
+    simpa only [hcoeff, Polynomial.coeff_zero] using! hcoeffZero
   exact one_ne_zero this
 
 /-- The fibre equation has polynomial degree at most two in `y`. -/
@@ -724,17 +724,17 @@ theorem universalCurve_map_psiThree_ne_zero
     (universalCurve.map f).Ψ₃ ≠ 0 := by
   have hunitQ : IsUnit (3 : ℚ) := isUnit_iff_ne_zero.mpr (by norm_num)
   have hunitK : IsUnit (3 : K) := by
-    simpa using hunitQ.map (f.comp (algebraMap ℚ CoordinateRing))
+    simpa using! hunitQ.map (f.comp (algebraMap ℚ CoordinateRing))
   have hthree : (3 : K) ≠ 0 := hunitK.ne_zero
   have hCthree : (Polynomial.C (3 : K) : Polynomial K) ≠ 0 := by
     intro h
     apply hthree
     apply Polynomial.C_injective
-    simpa using h
+    simpa using! h
   have hdegree : (universalCurve.map f).Ψ₃.natDegree = 4 := by
     rw [WeierstrassCurve.Ψ₃]
     compute_degree
-    · simpa using hCthree
+    · simpa using! hCthree
     all_goals norm_num
   intro hzero
   rw [hzero] at hdegree
@@ -771,7 +771,7 @@ theorem y_mem_fiberYPolynomial_roots
       1 * y ^ 2 + (W.a₁ * x + W.a₃) * y =
           y ^ 2 + W.a₁ * x * y + W.a₃ * y := by ring
       _ = x ^ 3 + W.a₂ * x ^ 2 + W.a₄ * x + W.a₆ := heq
-  simpa only [Multiset.mem_toFinset] using
+  simpa only [Multiset.mem_toFinset] using!
     (Polynomial.mem_roots (fiberYPolynomial_ne_zero W x)).2 heval
 
 /-- The actual subgroup of points annihilated by three in a field-valued

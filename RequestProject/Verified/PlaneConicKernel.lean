@@ -162,7 +162,7 @@ theorem rat_indep (lam : L) (hlam : ∀ r : ℚ, algebraMap ℚ L r ≠ lam) (a 
   by_cases ha : a = 0
   · subst ha
     rw [map_zero, mul_zero, zero_add] at h
-    exact ⟨rfl, hinj (by simpa using h)⟩
+    exact ⟨rfl, hinj (by simpa using! h)⟩
   · exfalso
     refine hlam (-b * a⁻¹) ?_
     have hunit : algebraMap ℚ L a * algebraMap ℚ L a⁻¹ = 1 := by
@@ -199,7 +199,7 @@ theorem exists_eq_conic_mul (lam : L) (hlam : 3 * lam ^ 2 + 3 * lam + 1 = 0)
       intro h
       have h0 : (3 : L) = 0 := by
         have := congrArg (fun q : Polynomial L => q.coeff 0) h
-        simpa using this
+        simpa using! this
       have hq : algebraMap ℚ L (3 : ℚ) = 0 := by
         rw [map_ofNat]
         exact h0
@@ -233,7 +233,7 @@ theorem exists_eq_conic_mul (lam : L) (hlam : 3 * lam ^ 2 + 3 * lam + 1 = 0)
   have hcoeff : ∀ k : ℕ, (P * (Polynomial.C lam * Polynomial.X)).coeff k + Q.coeff k = 0 := by
     intro k
     have := congrArg (fun q : Polynomial L => q.coeff k) hexp
-    simpa using this
+    simpa using! this
   have hPzero : r.coeff 1 = 0 := by
     ext k
     have h := hcoeff (k + 1)
@@ -247,7 +247,7 @@ theorem exists_eq_conic_mul (lam : L) (hlam : 3 * lam ^ 2 + 3 * lam + 1 = 0)
     have hQk : Q.coeff (k + 1) = algebraMap ℚ L ((r.coeff 0).coeff (k + 1)) := by
       rw [hQ, Polynomial.coeff_map]
     rw [hPk, hQk] at h
-    simpa using (rat_indep lam hlam' _ _ h).1
+    simpa using! (rat_indep lam hlam' _ _ h).1
   have hQzero : r.coeff 0 = 0 := by
     ext k
     cases k with
@@ -261,7 +261,7 @@ theorem exists_eq_conic_mul (lam : L) (hlam : 3 * lam ^ 2 + 3 * lam + 1 = 0)
         have hQ0 : Q.coeff 0 = algebraMap ℚ L ((r.coeff 0).coeff 0) := by
           rw [hQ, Polynomial.coeff_map]
         rw [hQ0] at h
-        simpa using (algebraMap ℚ L).injective (by simpa using h)
+        simpa using! (algebraMap ℚ L).injective (by simpa using! h)
     | succ k =>
         have h := hcoeff (k + 1)
         have hmul : (P * (Polynomial.C lam * Polynomial.X)).coeff (k + 1) = lam * P.coeff k := by
@@ -274,7 +274,7 @@ theorem exists_eq_conic_mul (lam : L) (hlam : 3 * lam ^ 2 + 3 * lam + 1 = 0)
         have hQk : Q.coeff (k + 1) = algebraMap ℚ L ((r.coeff 0).coeff (k + 1)) := by
           rw [hQ, Polynomial.coeff_map]
         rw [hPk, hQk] at h
-        simpa using (rat_indep lam hlam' _ _ h).2
+        simpa using! (rat_indep lam hlam' _ _ h).2
   have hrzero : r = 0 := by
     rw [hr, hPzero, hQzero]
     simp

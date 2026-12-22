@@ -20,14 +20,14 @@ local notation "V" => wittCharPRestrictedVerschiebung p A k ρ hρ N hN
 def wittCharPRestrictedSection : WittVector p k →+* B :=
   (wittCharPResidueSection p A k ρ hρ N hN).codRestrict B (fun a => by
     refine ⟨a, ?_⟩
-    simpa only [sub_self] using wittIdealRestricted_zero p A (RingHom.ker ρ))
+    simpa only [sub_self] using! wittIdealRestricted_zero p A (RingHom.ker ρ))
 
 /-- Restricted-ideal elements belong to the same ring, using the zero section witness. -/
 def wittCharPRestrictedIdealElement (v : WittVector p A)
     (hv : wittIdealRestricted p A (RingHom.ker ρ) v) : B :=
   ⟨v, by
     refine ⟨0, ?_⟩
-    simpa only [map_zero, sub_zero] using hv⟩
+    simpa only [map_zero, sub_zero] using! hv⟩
 
 theorem wittCharPRestrictedSection_frobenius_mod (a : WittVector p k) :
     F (wittCharPRestrictedSection p A k ρ hρ N hN a) -
@@ -39,7 +39,7 @@ theorem wittCharPRestrictedSection_frobenius_mod (a : WittVector p k) :
   change WittVector.frobenius (δ a) - (δ a) ^ p = (p : WittVector p A) * δ b
   rw [← wittCharPResidueSection_frobenius]
   have he := congrArg δ hb
-  simpa only [map_sub, map_pow, map_mul, map_natCast] using he
+  simpa only [map_sub, map_pow, map_mul, map_natCast] using! he
 
 theorem wittCharPRestricted_verschiebung_mul (x y : B) :
     V x * V y = (p : B) * V (x * y) := by

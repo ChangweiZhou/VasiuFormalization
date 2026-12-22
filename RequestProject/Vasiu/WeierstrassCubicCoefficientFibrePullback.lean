@@ -20,7 +20,7 @@ theorem coefficientFibre_isPullback
       (pullback.snd f' s') (pullback.snd f s) c := by
   apply IsPullback.of_right (h₁₂ := pullback.fst f s) (h₂₂ := s) (v₁₃ := f)
   · have hout := (IsPullback.of_hasPullback f' s').paste_horiz h.flip
-    simpa only [pullback.map, pullback.lift_fst, hs] using hout
+    simpa only [pullback.map, pullback.lift_fst, hs] using! hout
   · simp only [pullback.map, pullback.lift_snd]
   · exact IsPullback.of_hasPullback f s
 

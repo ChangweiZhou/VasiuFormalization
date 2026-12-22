@@ -22,9 +22,9 @@ theorem threePowerBasis_lowerThree (r : ℕ) :
   let t := Spec.map (CommRingCat.ofHom (algebraMap (CoordinateRing R) C.carrier))
   letI : SmoothOfRelativeDimension 1 G.hom := projectiveCurveToBase_smoothOfRelativeDimension R
   letI : Etale (G.torsion 3).hom := universalAbelianScheme_torsion_etale R 3
-    (by simpa only [Nat.cast_ofNat] using coordinateThree_isUnit R)
+    (by simpa only [Nat.cast_ofNat] using! coordinateThree_isUnit R)
   letI : Etale (G.torsion (3^(r+1))).hom := universalAbelianScheme_torsion_etale R _ (by
-    simpa only [Nat.cast_pow,Nat.cast_ofNat] using (coordinateThree_isUnit R).pow (r+1))
+    simpa only [Nat.cast_pow,Nat.cast_ofNat] using! (coordinateThree_isUnit R).pow (r+1))
   have hp : 0 < (3:ℕ)^r := Nat.pow_pos (by decide : 0 < 3)
   have hn : 2 ≤ (3:ℕ)^(r+1) := by rw [pow_succ]; omega
   have hdvd : (3:ℕ) ∣ (3:ℕ)^(r+1) := by
@@ -34,7 +34,7 @@ theorem threePowerBasis_lowerThree (r : ℕ) :
     rw [pow_succ]
     omega
   have h := CommGroupSchemeOver.IsDrinfeldBasisOver.lower_affineTest G t hn hdvd C.basis
-  simpa only [hdiv] using h
+  simpa only [hdiv] using! h
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.threePowerBasis_lowerThree

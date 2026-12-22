@@ -20,6 +20,6 @@ theorem wittFiniteTargetRestrictedSubring_shift_mem_of_coeff_zero (hp : 3≤p)
     apply WittVector.ext
     intro i
     have h := congrArg (fun z : WittVector p (Q ⧸ m^n) => z.coeff (1+i)) he
-    simpa only [WittVector.map_coeff,WittVector.shift_coeff] using h
+    simpa only [WittVector.map_coeff,WittVector.shift_coeff] using! h
   rwa [hs] at hm
 end VasiuICM

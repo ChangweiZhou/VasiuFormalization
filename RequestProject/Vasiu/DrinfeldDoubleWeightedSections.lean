@@ -57,10 +57,10 @@ theorem matrixFirstSection_reduction {m : ℕ} [NeZero m] (h : n ∣ m)
     G.matrixFirstSection t P Q F =
       G.matrixFirstSection t P Q (F.map (ZMod.castHom h (ZMod n))) := by
   have hp : (schemeHomOverToOverHom (G.toAnthropicRelativeGroupLaw.nsmul t 1 P))^n=1 := by
-    simpa only [RelativeGroupLaw.nsmul_one_apply] using hP
+    simpa only [RelativeGroupLaw.nsmul_one_apply] using! hP
   have hq : (schemeHomOverToOverHom (G.toAnthropicRelativeGroupLaw.nsmul t 1 Q))^n=1 := by
-    simpa only [RelativeGroupLaw.nsmul_one_apply] using hQ
-  simpa only [RelativeGroupLaw.nsmul_one_apply] using
+    simpa only [RelativeGroupLaw.nsmul_one_apply] using! hQ
+  simpa only [RelativeGroupLaw.nsmul_one_apply] using!
     G.matrixFirstSection_lower_reduction t h P Q 1 hp hq F
 
 include hP hQ in
@@ -69,10 +69,10 @@ theorem matrixSecondSection_reduction {m : ℕ} [NeZero m] (h : n ∣ m)
     G.matrixSecondSection t P Q F =
       G.matrixSecondSection t P Q (F.map (ZMod.castHom h (ZMod n))) := by
   have hp : (schemeHomOverToOverHom (G.toAnthropicRelativeGroupLaw.nsmul t 1 P))^n=1 := by
-    simpa only [RelativeGroupLaw.nsmul_one_apply] using hP
+    simpa only [RelativeGroupLaw.nsmul_one_apply] using! hP
   have hq : (schemeHomOverToOverHom (G.toAnthropicRelativeGroupLaw.nsmul t 1 Q))^n=1 := by
-    simpa only [RelativeGroupLaw.nsmul_one_apply] using hQ
-  simpa only [RelativeGroupLaw.nsmul_one_apply] using
+    simpa only [RelativeGroupLaw.nsmul_one_apply] using! hQ
+  simpa only [RelativeGroupLaw.nsmul_one_apply] using!
     G.matrixSecondSection_lower_reduction t h P Q 1 hp hq F
 end CommGroupSchemeOver
 end VasiuICM

@@ -81,7 +81,7 @@ theorem coordinate_cubic_relation :
   have h : quotientMap (curve a1 a3) (curve a1 a3).toProjective.polynomial = 0 :=
     Ideal.Quotient.eq_zero_iff_mem.mpr (Ideal.subset_span (Set.mem_singleton _))
   apply sub_eq_zero.mp
-  simpa [WeierstrassCurve.Projective.polynomial, coord, curve] using h
+  simpa [WeierstrassCurve.Projective.polynomial, coord, curve] using! h
 
 /-- The actual substitution kills the cubic in the actual quotient ring. -/
 theorem triplingPolynomial_cubic :

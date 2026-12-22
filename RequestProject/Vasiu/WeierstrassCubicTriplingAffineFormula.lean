@@ -50,7 +50,7 @@ private theorem dehomCubic_algebraMap (a : A) :
   rw [← quotientMap_C a1 a3 a, dehomCubic_quotientMap]
   simp only [dehomogenize, MvPolynomial.eval₂Hom_C, RingHom.comp_apply]
   have h := (Ideal.Quotient.mkₐ A (affineIdeal (curve a1 a3))).commutes a
-  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using h
+  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using! h
 
 private theorem affine_cubic_coordinates :
     affineY (curve a1 a3) ^ 2 +
@@ -122,7 +122,7 @@ private def affineEvaluateAway (f : CoordinateRing (curve a1 a3))
     (v : TriplingAffineDomain a1 a3) (hv : triplingAffineDehom a1 a3 f * v = 1) :
     Away (degree (curve a1 a3)) f →+* TriplingAffineDomain a1 a3 :=
   (Localization.awayLift (triplingAffineDehom a1 a3) f
-    ⟨⟨_, v, hv, by simpa only [mul_comm] using hv⟩, rfl⟩).comp
+    ⟨⟨_, v, hv, by simpa only [mul_comm] using! hv⟩, rfl⟩).comp
       (algebraMap (Away (degree (curve a1 a3)) f) (Localization.Away f))
 
 private theorem affineEvaluateAway_mk (f : CoordinateRing (curve a1 a3))
@@ -249,7 +249,7 @@ private theorem triplingAffineProductMap_comp_z :
     1 (inversePsi a1 a3 ^ 3) (by rw [triplingAffineDehom_z, mul_one])
     (triplingAffineDehom_denominator_inverse a1 a3)
     (triplingCoordinate_mem_degree a1 a3 1 _ (z_mem_degree (curve a1 a3))) rfl
-  simpa only [one_mul, ← affineEvaluateAway_z] using h
+  simpa only [one_mul, ← affineEvaluateAway_z] using! h
 
 private theorem triplingAffineProductMap_comp_image_z :
     (triplingAffineProductMap a1 a3).comp
@@ -261,7 +261,7 @@ private theorem triplingAffineProductMap_comp_image_z :
     (inversePsi a1 a3 ^ 3) 1 (triplingAffineDehom_denominator_inverse a1 a3)
     (by rw [triplingAffineDehom_z, mul_one]) (z_mem_degree (curve a1 a3))
     (mul_comm (z (curve a1 a3)) (triplingCoordinateHom a1 a3 (z (curve a1 a3))))
-  simpa only [mul_one] using h
+  simpa only [mul_one] using! h
 
 /-- The actual source open is the affine Z-chart with ψ inverted. -/
 def triplingAffineSourceι :

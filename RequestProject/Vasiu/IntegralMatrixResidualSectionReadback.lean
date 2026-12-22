@@ -14,7 +14,7 @@ theorem integralCoefficient_val_mod_three {n : ℕ} [NeZero n] (hn : 3 ∣ n) (a
     (a : ZMod n).val % 3 = (a : ZMod 3).val := by
   have h := congrArg (ZMod.castHom hn (ZMod 3)) (ZMod.natCast_zmod_val (a : ZMod n))
   simp only [map_natCast,map_intCast] at h
-  simpa only [ZMod.val_natCast] using congrArg ZMod.val h
+  simpa only [ZMod.val_natCast] using! congrArg ZMod.val h
 
 namespace CommGroupSchemeOver
 variable {R : Type u} [CommRing R]

@@ -82,7 +82,7 @@ theorem abelianToLocallyFreeVectorGroupHomZero_of_constancy
   have hσ' : σ = η[V.toGroup.overObj] := by
     have : η[A.overObj] ≫ toUnit A.overObj ≫ σ = η[V.toGroup.overObj] := by
       rw [← hσ]; exact hunit
-    simpa using this
+    simpa using! this
   rw [hσ, hσ', Hom.one_def]
 
 variable {K : LocallyFreeVectorGroup S}

@@ -25,13 +25,13 @@ instance infinityChartι_isOpenImmersion : IsOpenImmersion (infinityChartι a1 a
 
 @[simp] theorem zeroSourceι_opensRange :
     (zeroSourceι a1 a3).opensRange = zeroSourceOpen a1 a3 := by
-  simpa only [zeroSourceChartIso_inv_ι] using
+  simpa only [zeroSourceChartIso_inv_ι] using!
     (Scheme.Hom.opensRange_comp_of_isIso (zeroSourceChartIso a1 a3).inv
       (zeroSourceOpen a1 a3).ι).trans (Scheme.Opens.opensRange_ι _)
 
 @[simp] theorem infinityChartι_opensRange :
     (infinityChartι a1 a3).opensRange = infinityChartOpen a1 a3 := by
-  simpa only [infinitySourceChartIso_inv_ι] using
+  simpa only [infinitySourceChartIso_inv_ι] using!
     (Scheme.Hom.opensRange_comp_of_isIso (infinitySourceChartIso a1 a3).inv
       (infinityChartOpen a1 a3).ι).trans (Scheme.Opens.opensRange_ι _)
 

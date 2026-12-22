@@ -68,7 +68,7 @@ example : ¬ ∃ b : FractionRing ℤ_[5],
     b ^ 2 = algebraMap ℤ_[5] (FractionRing ℤ_[5]) 5 := by
   rintro ⟨b, hb⟩
   have hb' : b ^ 2 = algebraMap ℤ_[5] (FractionRing ℤ_[5]) 1 *
-      algebraMap ℤ_[5] (FractionRing ℤ_[5]) 5 ^ 1 := by simpa using hb
+      algebraMap ℤ_[5] (FractionRing ℤ_[5]) 5 ^ 1 := by simpa using! hb
   have := generic_kummer_root_forces_exponent_zero irreducible_five isUnit_one
     (by norm_num) (show (1 : ℕ) < 2 by norm_num) b hb'
   omega

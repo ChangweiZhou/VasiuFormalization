@@ -171,7 +171,7 @@ def Va3GenericComponentComparison.ofTrivialGaloisBaseAtK0
         Iso.symm_hom, selfPullbackIso_inv, Category.assoc, trivialGaloisBase_base,
         ArithmeticBaseMap.id_genericMap]
       simp only [selfPullbackIso, Limits.pullback.lift_snd]
-      simpa using (Limits.pullback.condition
+      simpa using! (Limits.pullback.condition
         (f := Ct.inclusion ≫ D.targetGenericShimuraVariety.structureMorphism)
         (g := 𝟙 (ICMGeometry.genericBase D.targetPrime.localRing)))
   comparison := comparison

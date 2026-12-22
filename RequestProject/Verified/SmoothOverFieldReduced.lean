@@ -313,10 +313,10 @@ theorem isReduced_of_smooth (K S : Type u) [Field K] [CommRing S] [Algebra K S]
     rw [Ideal.span_le]
     rintro _ ⟨t, ht, rfl⟩
     rw [SetLike.mem_coe, Submodule.mem_annihilator_span_singleton]
-    simpa using hkill t ht
+    simpa using! hkill t ht
   have := hle hmem
   rw [Submodule.mem_annihilator_span_singleton] at this
-  simpa using this
+  simpa using! this
 
 /-! ## 5. The scheme-theoretic statement -/
 

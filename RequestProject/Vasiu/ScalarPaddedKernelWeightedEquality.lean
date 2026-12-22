@@ -27,7 +27,7 @@ theorem scalarPaddedCoefficientSpan_map_eq_of_weightedMatrix :
     scalarPaddedCoefficientSpan_eq_fullLift_range (e'*(3*(d'*N))*(b'*b')) (3*(d'*N)) e' d' (b'*3*N)
       (dvd_mul_of_dvd_left (dvd_mul_left (3*(d'*N)) e') (b'*b')) (dvd_mul_of_dvd_right (dvd_mul_right d' N) 3) A' C' hred']
   apply pairAddHom_range_map_equalModulus (scalarPaddedMiddle_level_eq (N:=N) h)
-  simpa only [Nat.mul_assoc] using weightedMatrixTwo_map_of_scalarWeighted_eq
+  simpa only [Nat.mul_assoc] using! weightedMatrixTwo_map_of_scalarWeighted_eq
     (ZMod.castHom (dvd_of_eq (Eq.symm (scalarPaddedMiddle_level_eq (N:=N) h))) (ZMod (e'*(3*(d'*N))*(b'*b'))))
     e d b e' d' b' (3*N) A.val A'.val hW
 

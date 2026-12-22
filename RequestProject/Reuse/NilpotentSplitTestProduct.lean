@@ -18,7 +18,7 @@ theorem product_joint_zero (z : Unitization A (X × Y))
     (hx : productFst A X Y z = 0) (hy : productSnd A X Y z = 0) : z = 0 := by
   apply Unitization.ext
   · have h := congrArg Unitization.fst hx
-    simpa only [productFst, map_fst, Unitization.fst_zero] using h
+    simpa only [productFst, map_fst, Unitization.fst_zero] using! h
   · apply Prod.ext
     · have h := congrArg Unitization.snd hx
       simpa only [productFst, map_snd, NonUnitalAlgHom.fst_apply,

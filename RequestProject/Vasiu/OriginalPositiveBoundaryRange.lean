@@ -48,7 +48,7 @@ theorem principalParts_linear_boundary_range (n : ℕ)
       change β a ⊗ₜ[R] (1 : R) = β b ⊗ₜ[R] (1 : R)
       exact congrArg (fun x => x ⊗ₜ[R] (1 : R)) hab
     have he := congrArg (TensorProduct.rid R (Q ⧸ LinearMap.range α)) (hβR ht)
-    simpa using he
+    simpa using! he
   apply le_antisymm
   · rintro q ⟨p,rfl⟩
     obtain ⟨v,hv⟩ := hδ p

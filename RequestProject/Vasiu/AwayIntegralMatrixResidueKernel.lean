@@ -31,8 +31,8 @@ theorem awayIntegralResidue_entry_iff (N : ℕ) (hN : N ≠ 0)
   have h := awayIntegralResidue_zero_iff_principal p hp N hN hNp
     (x - if i=j then 1 else 0)
   by_cases hij : i=j
-  · simpa only [if_pos hij,map_sub,map_one,sub_eq_zero] using h
-  · simpa only [if_neg hij,map_sub,map_zero,sub_eq_zero] using h
+  · simpa only [if_pos hij,map_sub,map_one,sub_eq_zero] using! h
+  · simpa only [if_neg hij,map_sub,map_zero,sub_eq_zero] using! h
 
 theorem awayIntegralMatrixResidue_eq_one_iff (N : ℕ) (hN : N ≠ 0)
     (hNp : Nat.Coprime N p)

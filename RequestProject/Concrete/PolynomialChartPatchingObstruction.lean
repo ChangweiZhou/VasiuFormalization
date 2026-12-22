@@ -62,7 +62,7 @@ theorem zxInfDvd (p : ℤ[X]) (hp : p ∈ I₀ ⊓ I₁) : (4 : ℤ) ∣ p.eval 
   have hk0 : k.coeff 0 = 0 := by
     have h2k : (2 : ℤ) * k.coeff 0 = 0 := by
       have := congrArg (fun q => Polynomial.coeff q 0) hk
-      simpa [hc] using this.symm
+      simpa [hc] using! this.symm
     omega
   obtain ⟨m, hm⟩ := Polynomial.X_dvd_iff.mpr hk0
   refine ⟨-(m.eval (-2)), ?_⟩
@@ -84,7 +84,7 @@ theorem zxTwoNotMemInfSup : (2 : ℤ[X]) ∉ (I₀ ⊓ I₁) ⊔ I₂ := by
   obtain ⟨q, hq⟩ := Ideal.mem_span_singleton.mp hv
   have hval : (2 : ℤ) = u.eval (-2) + v.eval (-2) := by
     have := congrArg (fun p => Polynomial.eval (-2 : ℤ) p) huv
-    simpa using this.symm
+    simpa using! this.symm
   rw [hq] at hval
   simp [hc] at hval
   omega

@@ -67,7 +67,7 @@ theorem constantBoolCarrier_not_connected_of_nonempty
     have hpreimage :=
       (AlgebraicGeometry.coprodMk S S).isConnected_preimage
         (s := Set.univ) |>.mpr hsource
-    simpa only [Set.preimage_univ] using hpreimage
+    simpa only [Set.preimage_univ] using! hpreimage
   rcases (Sum.isConnected_iff.mp hsum) with ⟨t, ht, hleft⟩ | ⟨t, ht, hright⟩
   · let x : S := Classical.choice (inferInstance : Nonempty S)
     have hx : Sum.inr x ∈ Sum.inl '' t := by
@@ -135,7 +135,7 @@ theorem smoothNonProperGroupSchemeWitness_of_nonempty (S : Scheme.{u}) [Nonempty
     smoothNonProperGroupSchemeWitness S := by
   refine ⟨additiveGroupScheme S, additiveGroupScheme_smooth S, ?_⟩
   intro hproper
-  haveI : IsProper (𝔸(VectorGroup.lineIdx; S) ↘ S) := by simpa using hproper
+  haveI : IsProper (𝔸(VectorGroup.lineIdx; S) ↘ S) := by simpa using! hproper
   haveI : IsFinite (𝔸(VectorGroup.lineIdx; S) ↘ S) :=
     (IsFinite.iff_isProper_and_isAffineHom).mpr ⟨inferInstance, inferInstance⟩
   exact (AffineSpace.not_isIntegralHom (S := S) (n := VectorGroup.lineIdx.{u}))

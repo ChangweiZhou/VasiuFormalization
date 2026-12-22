@@ -14,15 +14,15 @@ theorem homogeneousCoordinateAwayEvaluation_constant
   have hC : homogeneousCoordinateAwayConstants (R := R) j r =
       Away.mk (MvPolynomial.homogeneousSubmodule (Fin 3) R)
         (MvPolynomial.isHomogeneous_X R j) 0 (MvPolynomial.C r)
-        (by simpa using MvPolynomial.isHomogeneous_C (σ := Fin 3) r) := by
+        (by simpa using! MvPolynomial.isHomogeneous_C (σ := Fin 3) r) := by
     apply HomogeneousLocalization.val_injective _
     change Localization.mk (MvPolynomial.C r) (1 : Submonoid.powers (MvPolynomial.X j)) =
       Localization.mk (MvPolynomial.C r) ⟨MvPolynomial.X j ^ 0,_⟩
     congr 1
   rw [hC]
-  simpa only [pow_zero,one_mul,MvPolynomial.eval₂Hom_C] using
+  simpa only [pow_zero,one_mul,MvPolynomial.eval₂Hom_C] using!
     homogeneousCoordinateAwayEvaluation_mk_spec ρ a j ha 0 (MvPolynomial.C r)
-      (by simpa using MvPolynomial.isHomogeneous_C (σ := Fin 3) r)
+      (by simpa using! MvPolynomial.isHomogeneous_C (σ := Fin 3) r)
 
 def filteredCubicInfinityCoefficientMap (S : Scheme.{u})
     (a1 a2 a3 a4 a6 : Γ(S,⊤)) :
@@ -39,7 +39,7 @@ theorem filteredCubicInfinityCoefficientMap_constant (S : Scheme.{u})
       (homogeneousCubicChartConstants _ _ 2 r) = r := by
   have hh := ConcreteCategory.congr_hom
     (homogeneousCoordinatesToCubicChart_appTop S (RingHom.id _) ![0,0,1] 2
-      (by simpa using (isUnit_one : IsUnit (1 : Γ(S,⊤))))
+      (by simpa using! (isUnit_one : IsUnit (1 : Γ(S,⊤))))
       (filteredWeierstrassCubic a1 a2 a3 a4 a6)
       (filteredWeierstrassCubic_homogeneous a1 a2 a3 a4 a6)
       (filteredCubic_infinity_eval_zero a1 a2 a3 a4 a6))

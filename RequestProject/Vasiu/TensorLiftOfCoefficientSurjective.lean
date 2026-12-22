@@ -24,13 +24,13 @@ theorem tensorLift_of_leftCoefficient_surjective
     (Algebra.TensorProduct.map (AlgHom.id S S) r) (fun _ _ => Commute.all _ _)
   have hm (z : S ⊗[K] (B ⊗[K] C)) : f z ∈ g.range := by
     induction z using TensorProduct.induction_on with
-    | zero => simpa only [map_zero] using g.range.zero_mem
-    | add x y hx hy => simpa only [map_add] using g.range.add_mem hx hy
+    | zero => simpa only [map_zero] using! g.range.zero_mem
+    | add x y hx hy => simpa only [map_add] using! g.range.add_mem hx hy
     | tmul s p =>
       induction p using TensorProduct.induction_on with
-      | zero => simpa only [TensorProduct.tmul_zero,map_zero] using g.range.zero_mem
+      | zero => simpa only [TensorProduct.tmul_zero,map_zero] using! g.range.zero_mem
       | add x y hx hy =>
-        simpa only [TensorProduct.tmul_add,map_add] using g.range.add_mem hx hy
+        simpa only [TensorProduct.tmul_add,map_add] using! g.range.add_mem hx hy
       | tmul b c =>
         refine ⟨(s ⊗ₜ[K] b) ⊗ₜ[S] ((1:S) ⊗ₜ[K] c),?_⟩
         change g ((s ⊗ₜ[K] b) ⊗ₜ[S] ((1:S) ⊗ₜ[K] c)) = f (s ⊗ₜ[K] (b ⊗ₜ[K] c))

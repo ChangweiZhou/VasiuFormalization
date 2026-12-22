@@ -154,7 +154,7 @@ theorem integralAdjointKernel_baseChange_eq_ker :
   have h := ker_tensorProductMap_of_flat
     (k := O) (A := OC3) (B := OC2) (S := ℚ)
     (adjointBialgHom O : OC3 →ₐ[O] OC2)
-  simpa only [HopfIdeal.baseChangeIdeal] using h.symm
+  simpa only [HopfIdeal.baseChangeIdeal] using! h.symm
 
 /-- Under the canonical base-change equivalence for `GL3`, the integral
 adjoint image has rational fibre equal to the existing rational adjoint
@@ -187,7 +187,7 @@ theorem transportedIntegralAdjointClosedSubgroup_eq :
       (RingHom.ker F.toRingHom) =
       Ideal.comap E3.symm.toAlgEquiv.toAlgHom
         (RingHom.ker F.toRingHom) := by
-    simpa only using
+    simpa only using!
       (Ideal.map_comap_of_equiv E3.toAlgEquiv.toRingEquiv
         (I := RingHom.ker F.toRingHom))
   rw [hmap]

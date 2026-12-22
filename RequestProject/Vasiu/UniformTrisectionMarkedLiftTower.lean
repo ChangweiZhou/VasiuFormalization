@@ -60,7 +60,7 @@ private theorem successorComparison_transition (L : TowerLevel) {X : Scheme}
   simp only [successorComparison, Iso.trans_hom, Category.assoc]
   rw [← Category.assoc (reindexProduct _ _ _ _).hom,
     reindexProduct_fst, Category.assoc, reindexFibre_snd]
-  simpa only [Category.assoc] using
+  simpa only [Category.assoc] using!
     congrArg (fun f => f ≫ e.hom) L.twoMarkingFibreSchemeIso_over
 
 /-- The recursive construction carries its proved comparison, not a supplied one. -/

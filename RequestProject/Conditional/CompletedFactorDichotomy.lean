@@ -54,7 +54,7 @@ noncomputable def selectedFactor_equiv_base_of_twoFactors
     obtain ⟨r, hr⟩ := hInv.isInvariant x hx
     refine ⟨r, ?_⟩
     have := congrArg (fun y : C => (E y).1) hr
-    simpa [x] using this
+    simpa [x] using! this
 
 /-- **Long-run §11:** the selected split factor is étale over the base. -/
 theorem selectedFactor_isEtale_of_twoFactors

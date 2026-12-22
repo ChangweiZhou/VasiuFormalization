@@ -11,7 +11,7 @@ theorem conjugatedIso_hom_readback
     (q₁ : Z ⟶ X₁) (q₂ : Z ⟶ X₂) (h : q₁ ≫ e.hom = q₂) :
     (q₁ ≫ l.hom) ≫ (l.symm ≪≫ e ≪≫ r).hom = q₂ ≫ r.hom := by
   simp only [Iso.trans_hom, Iso.symm_hom, Category.assoc, Iso.hom_inv_id_assoc]
-  simpa only [Category.assoc] using congrArg (fun f => f ≫ r.hom) h
+  simpa only [Category.assoc] using! congrArg (fun f => f ≫ r.hom) h
 
 theorem iso_inv_readback_of_hom
     (e : Y₁ ≅ Y₂) (q₁ : Z ⟶ Y₁) (q₂ : Z ⟶ Y₂)

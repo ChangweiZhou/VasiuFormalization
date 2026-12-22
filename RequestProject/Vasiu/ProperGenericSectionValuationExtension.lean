@@ -24,7 +24,7 @@ theorem properGenericSection_existsUnique_extension
     K := K
     i₁ := x
     i₂ := 𝟙 _
-    commSq := ⟨by simpa only [Category.comp_id] using hx⟩
+    commSq := ⟨by simpa only [Category.comp_id] using! hx⟩
   }
   have hv : ValuativeCriterion p := by
     have hp : IsProper p := inferInstance

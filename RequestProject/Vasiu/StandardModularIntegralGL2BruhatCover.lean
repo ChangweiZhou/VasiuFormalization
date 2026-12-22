@@ -51,7 +51,7 @@ theorem upperLeft_lowerLeft_span_eq_top
         (GeneralLinearCoordinate.entry (Fin 2) R 0 1) hc)
   have hone := I.mul_mem_left
     (((determinantUnit R)⁻¹ : (C R)ˣ) : C R) hdet
-  simpa [← determinantUnit_val] using hone
+  simpa [← determinantUnit_val] using! hone
 
 end StandardModularIntegralGL2BruhatCover
 end VasiuICM

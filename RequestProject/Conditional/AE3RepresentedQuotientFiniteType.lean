@@ -110,7 +110,7 @@ theorem pullback_finiteType_of_surjective
         (p := fun a haSpan => kernelPair f g
           ⟨a, by rw [← hsK]; exact haSpan⟩ ∈ U) ?_ ?_ ?_ ?_ ha
       · intro k hk
-        simpa using hliftK_mem k hk
+        simpa using! hliftK_mem k hk
       · convert U.zero_mem using 1
       · intro a b ha hb hma hmb
         convert U.add_mem hma hmb using 1
@@ -125,7 +125,7 @@ theorem pullback_finiteType_of_surjective
         ext
         · exact congrArg (fun z => z * a) he.symm
         · simp [kernelPair]
-    simpa using hind
+    simpa using! hind
   refine ⟨⟨generators, ?_⟩⟩
   apply top_unique
   intro e _

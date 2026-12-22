@@ -23,7 +23,7 @@ theorem idealPowerQuotientStep_mem_image (n : ℕ) (x : A) :
     obtain ⟨b,hb,he⟩ := (Ideal.mem_map_iff_of_surjective _ Ideal.Quotient.mk_surjective).mp hx
     have hd : x-b ∈ m^(n+1) := Ideal.Quotient.eq_zero_iff_mem.mp (by rw [map_sub,he,sub_self])
     have hd' : x-b ∈ m^n := (Ideal.pow_le_pow_right (Nat.le_succ n)) hd
-    simpa only [sub_add_cancel] using (m^n).add_mem hd' hb
+    simpa only [sub_add_cancel] using! (m^n).add_mem hd' hb
   · exact Ideal.mem_map_of_mem _
 
 theorem idealPowerQuotientStep_kernel (n : ℕ) :

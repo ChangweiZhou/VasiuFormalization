@@ -266,7 +266,7 @@ theorem mk_dPoly_mul_mk_X2 :
     Ideal.Quotient.mk (Ideal.span (Set.range (relPoly R))) (dPoly R) *
       Ideal.Quotient.mk (Ideal.span (Set.range (relPoly R))) (X 2) = 1 := by
   rw [← map_mul, ← map_one (Ideal.Quotient.mk (Ideal.span (Set.range (relPoly R))))]
-  exact Ideal.Quotient.eq.mpr (by simpa using dPolyRel_mem R)
+  exact Ideal.Quotient.eq.mpr (by simpa using! dPolyRel_mem R)
 
 theorem affToQuot_denominator_isUnit : IsUnit (affToQuot R (denominatorBase R)) := by
   rw [affToQuot_d]

@@ -33,7 +33,7 @@ theorem PR.of_injective {C D : Type u} [CommRing C] [Algebra k C] [CommRing D] [
     apply h n a _ hind
     have := congrArg f hsum
     rw [map_sum, map_zero] at this
-    simpa only [map_smul, map_pow] using this
+    simpa only [map_smul, map_pow] using! this
   funext j
   apply hf
   have hj := congrFun this j
@@ -50,7 +50,7 @@ theorem PR.of_dense {B : Type u} [CommRing B] [Algebra k B] (S : Set (PrimeSpect
   have h := hS 𝔰 h𝔰 n a (fun j => algebraMap B 𝔰.asIdeal.ResidueField (y j)) hind (by
     have := congrArg (IsScalarTower.toAlgHom k B 𝔰.asIdeal.ResidueField) hsum
     rw [map_sum, map_zero] at this
-    simpa only [map_smul, map_pow, IsScalarTower.coe_toAlgHom'] using this)
+    simpa only [map_smul, map_pow, IsScalarTower.coe_toAlgHom'] using! this)
   have hj := congrFun h j
   simp only [Pi.zero_apply] at hj
   exact Ideal.algebraMap_residueField_eq_zero.mp hj
@@ -130,7 +130,7 @@ theorem PR.of_field (K : Type u) [Field K] [Algebra k K] (hp : p.Prime) [CharP K
   have hcoef : ∀ i, ∑ j, a j * μ j i ^ p = 0 := Fintype.linearIndependent_iff.mp hwp _ hsum'
   have hμ : ∀ j i, μ j i = 0 := by
     intro j i
-    have := hind (fun j => μ j i) (by simpa only [mul_comm] using hcoef i)
+    have := hind (fun j => μ j i) (by simpa only [mul_comm] using! hcoef i)
     exact congrFun this j
   funext j
   rw [Pi.zero_apply, hy j]

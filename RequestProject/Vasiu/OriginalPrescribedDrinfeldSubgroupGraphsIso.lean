@@ -42,7 +42,7 @@ theorem originalKernelSubgroupGraphs_isIso :
     apply hunique C'
     have hh := congrArg (fun z => z ≫ pullback.snd f f) hC'
     dsimp only [f,w] at hh ⊢
-    simpa only [Category.assoc,originalKernelSubgroupGraph_snd] using hh
+    simpa only [Category.assoc,originalKernelSubgroupGraph_snd] using! hh
 
 def originalKernelSubgroupGraphsIso :
     (∐ fun _ : H => Spec (CommRingCat.of E.carrier)) ≅

@@ -12,7 +12,7 @@ open AbelianSchemeCore
  def compatibleBaseChangeProjection {Z X S T : Scheme} (p : X ⟶ Z)
     (βE : T ⟶ Z) (βF : S ⟶ Z) (b : S ⟶ T) (hb : b ≫ βE = βF) :
     pullback p βF ⟶ pullback p βE :=
-  pullback.map p βF p βE (𝟙 X) b (𝟙 Z) (by simp) (by simpa using hb.symm)
+  pullback.map p βF p βE (𝟙 X) b (𝟙 Z) (by simp) (by simpa using! hb.symm)
 
 @[reassoc (attr := simp)] theorem compatibleBaseChangeProjection_fst
     {Z X S T : Scheme} (p : X ⟶ Z) (βE : T ⟶ Z) (βF : S ⟶ Z)
@@ -89,7 +89,7 @@ include he in
       ← Category.assoc,pullback.lift_snd,Category.id_comp]
   have hone : b ≫ oneE = A.one ≫ originalToStage p0 βE A e b hb := by
     apply pullback.hom_ext
-    · simpa only [originalToStage,Category.assoc,compatibleBaseChangeProjection_fst] using honeFixed
+    · simpa only [originalToStage,Category.assoc,compatibleBaseChangeProjection_fst] using! honeFixed
     · simp only [Category.assoc,h1,Category.comp_id,originalToStage,
         compatibleBaseChangeProjection_snd]
       rw [← Category.assoc e.inv,he,← Category.assoc A.one,A.one_hom,Category.id_comp]
@@ -107,7 +107,7 @@ include he in
   have hinv : originalToStage p0 βE A e b hb ≫ invE =
       A.inv ≫ originalToStage p0 βE A e b hb := by
     have h := congrArg (fun f => e.inv ≫ f) hinvFull
-    simpa only [originalToStage,Category.assoc,Iso.inv_hom_id_assoc] using h
+    simpa only [originalToStage,Category.assoc,Iso.inv_hom_id_assoc] using! h
   have hmulFull :
       compatibleBaseChangeProjection (pullback.fst p0 p0 ≫ p0) βE (Spec.map (CommRingCat.ofHom (algebraMap D K))) b hb ≫
         (relativeProductBaseChangeIso p0 βE).hom ≫ mulE =

@@ -61,7 +61,7 @@ theorem zetaLinearIndependent (h2 : IsUnit (2 : R)) :
   rw [LinearIndependent.pair_iff]
   intro s t hst
   have hst' : (s : CoordinateRing R) + (t : CoordinateRing R) * zeta R = 0 := by
-    simpa only [Algebra.smul_def, Subalgebra.algebraMap_eq, mul_one] using hst
+    simpa only [Algebra.smul_def, Subalgebra.algebraMap_eq, mul_one] using! hst
   let a : Fixed R := 2 * s * invariantU R - t * invariantU R
   let d : Fixed R := -t
   have ha : sigmaRingHom R (a : CoordinateRing R) = a :=
@@ -83,7 +83,7 @@ theorem zetaLinearIndependent (h2 : IsUnit (2 : R)) :
     exact neg_eq_zero.mp hz
   refine ⟨?_, ht⟩
   apply Subtype.ext
-  simpa only [ht, ZeroMemClass.coe_zero, zero_mul, add_zero] using hst'
+  simpa only [ht, ZeroMemClass.coe_zero, zero_mul, add_zero] using! hst'
 
 /-- The same pair spans because it expresses the actual deck basis 1,C. -/
 theorem span_one_zeta_eq_top (h2 : IsUnit (2 : R)) :

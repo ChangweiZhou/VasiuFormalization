@@ -75,7 +75,7 @@ theorem schematicClosure_saturated
     (a : D.AmbientGroup.Coord) :
     (s : D.R) • a ∈ S.schematicClosureIdeal ↔
       a ∈ S.schematicClosureIdeal := by
-  simpa [closureInput, schematicClosureIdeal] using
+  simpa [closureInput, schematicClosureIdeal] using!
     S.closureInput.smul_mem_contractedIdeal_iff s a
 
 /-- The coordinate ring of the closure injects into that of its generic

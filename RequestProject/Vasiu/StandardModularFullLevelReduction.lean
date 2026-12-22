@@ -46,11 +46,11 @@ theorem rational_mem_finiteAdeleIntegralSet_iff_isInt (q : ℚ) :
       rw [HeightOneSpectrum.mem_adicCompletionIntegers] at hv
       rw [HeightOneSpectrum.algebraMap_adicCompletion] at hv
       simp only [Function.comp_apply, Algebra.algebraMap_self_apply] at hv
-      simpa only [HeightOneSpectrum.valuedAdicCompletion_eq_valuation'] using hv
+      simpa only [HeightOneSpectrum.valuedAdicCompletion_eq_valuation'] using! hv
     have hp' : Rat.padicValuation p q ≤ 1 := by
       have he := Rat.HeightOneSpectrum.valuation_equiv_padicValuation v
       have h := he.le_one_iff_le_one.mp hv'
-      simpa [v, P] using h
+      simpa [v, P] using! h
     exact ((Rat.padicValuation_le_one_iff).mp hp') hpd
   · intro hq
     rw [Rat.eq_num_of_isInt hq]
@@ -147,7 +147,7 @@ theorem rationalMatrix_mem_integral_iff_exists_integral
     apply exists_integralMatrixGL2_of_isInt g
     · intro i j
       apply (rational_mem_finiteAdeleIntegralSet_iff_isInt (g i j)).mp
-      simpa [rationalMatrixToFiniteAdeles] using hg.1 i j
+      simpa [rationalMatrixToFiniteAdeles] using! hg.1 i j
     · intro i j
       apply (rational_mem_finiteAdeleIntegralSet_iff_isInt (g⁻¹ i j)).mp
       have h := hg.2 i j
@@ -244,7 +244,7 @@ theorem mul_localClearingFactor_mem
     (x : RationalFiniteAdeleRing) (v : HeightOneSpectrum ℤ) :
     x v * algebraMap ℤ (v.adicCompletion ℚ) (localClearingFactor x v) ∈
       v.adicCompletionIntegers ℚ := by
-  simpa only [localClearingFactor] using
+  simpa only [localClearingFactor] using!
     (Classical.choose_spec
       (HeightOneSpectrum.adicCompletion.mul_nonZeroDivisor_mem_adicCompletionIntegers
         (R := ℤ) (K := ℚ) v (x v))).2
@@ -403,14 +403,14 @@ theorem exists_integer_residue_class_subset
   refine ⟨n, a, fun z hz => ?_⟩
   have hx : e x - (a : ℤ_[p.1]) ∈
       Ideal.span {((p.1 : ℤ_[p.1]) ^ n)} := by
-    simpa only [a, Nat.cast_ofNat, Int.cast_natCast] using
+    simpa only [a, Nat.cast_ofNat, Int.cast_natCast] using!
       PadicInt.appr_spec n (e x)
   have hz' : (p.1 ^ n : ℤ) ∣ z - a := by
-    simpa only [p, a] using hz
+    simpa only [p, a] using! hz
   have hz : (z : ℤ_[p.1]) - (a : ℤ_[p.1]) ∈
       Ideal.span {((p.1 : ℤ_[p.1]) ^ n)} := by
     rw [Ideal.mem_span_singleton]
-    simpa only [Int.cast_sub] using
+    simpa only [Int.cast_sub] using!
       (PadicInt.pow_p_dvd_int_iff n (z - a)).mpr hz'
   have hdiff : (z : ℤ_[p.1]) - e x ∈
       Ideal.span {((p.1 : ℤ_[p.1]) ^ n)} := by
@@ -424,9 +424,9 @@ theorem exists_integer_residue_class_subset
     exact hnorm.trans_lt hn
   have hmem : e.symm (z : ℤ_[p.1]) ∈ U := hball hlocal
   have hez : e (z : v.adicCompletionIntegers ℚ) = (z : ℤ_[p.1]) := by
-    simpa only [e, eA] using (map_intCast eA z)
+    simpa only [e, eA] using! (map_intCast eA z)
   rw [← hez] at hmem
-  simpa using hmem
+  simpa using! hmem
 
 noncomputable def finitePlacePrimeIdeal
     (v : HeightOneSpectrum ℤ) : Ideal ℤ :=
@@ -448,7 +448,7 @@ theorem finitePlacePrimeIdeal_injective :
   have hp : (Rat.HeightOneSpectrum.primesEquiv v : ℕ) =
       (Rat.HeightOneSpectrum.primesEquiv w : ℕ) := by
     have habs := Int.associated_iff_natAbs.mp hassoc
-    simpa using habs
+    simpa using! habs
   exact Rat.HeightOneSpectrum.primesEquiv.injective (Subtype.ext hp)
 
 noncomputable def integerIntegralProduct
@@ -481,7 +481,7 @@ theorem denseRange_integerIntegralProduct :
     have hzv := hz v hv
     rw [finitePlacePrimeIdeal, Ideal.span_singleton_pow,
       Ideal.mem_span_singleton] at hzv
-    simpa only [integerIntegralProduct] using hzv
+    simpa only [integerIntegralProduct] using! hzv
   exact ⟨integerIntegralProduct z, hzU, z, rfl⟩
 
 theorem rationalFiniteAdeleIntegralMap_integerIntegralProduct (z : ℤ) :
@@ -537,7 +537,7 @@ theorem denseRange_rationalFiniteAdele_algebraMap :
   have hpreOpen : IsOpen (f ⁻¹' U) := hU.preimage hf
   have hpreNonempty : (f ⁻¹' U).Nonempty := by
     refine ⟨y, ?_⟩
-    simpa only [Set.mem_preimage, hfy] using hxU
+    simpa only [Set.mem_preimage, hfy] using! hxU
   obtain ⟨a, haRange, haU⟩ :=
     (show Dense (Set.range integerIntegralProduct) from
       denseRange_integerIntegralProduct).exists_mem_open hpreOpen hpreNonempty

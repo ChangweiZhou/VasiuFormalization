@@ -187,10 +187,10 @@ theorem clearedAdditionSum_unique_charts (f : clearedAdditionScheme W ⟶ projec
     f = clearedAdditionSum W := by
   apply clearedAdditionSum_unique W f
   · apply clearedSecantYZUnionSum_unique W (clearedSecantYZToAddition W ≫ f)
-    · simpa only [clearedSecantYToAddition, Category.assoc] using hsy
-    · simpa only [secantToClearedAddition, Category.assoc] using hsz
+    · simpa only [clearedSecantYToAddition, Category.assoc] using! hsy
+    · simpa only [secantToClearedAddition, Category.assoc] using! hsz
   · apply clearedTangentYZUnionSum_unique W (clearedTangentYZToAddition W ≫ f)
-    · simpa only [clearedTangentYToAddition, Category.assoc] using hty
-    · simpa only [tangentToClearedAddition, Category.assoc] using htz
+    · simpa only [clearedTangentYToAddition, Category.assoc] using! hty
+    · simpa only [tangentToClearedAddition, Category.assoc] using! htz
 
 end VasiuICM.WeierstrassCubic

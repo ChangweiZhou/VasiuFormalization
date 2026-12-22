@@ -20,22 +20,22 @@ theorem homogeneousCoordinateAwayEvaluation_zero_surjective
   apply hgen e.range
   · intro r
     let hp : MvPolynomial.C r ∈ MvPolynomial.homogeneousSubmodule (Fin 3) R
-        (0 • (1 : ℕ)) := by simpa using (MvPolynomial.isHomogeneous_C (σ := Fin 3) r)
+        (0 • (1 : ℕ)) := by simpa using! (MvPolynomial.isHomogeneous_C (σ := Fin 3) r)
     refine ⟨Away.mk (MvPolynomial.homogeneousSubmodule (Fin 3) R)
       (MvPolynomial.isHomogeneous_X R 0) 0 (MvPolynomial.C r) hp, ?_⟩
-    simpa only [e,h0,pow_zero,one_mul,MvPolynomial.eval₂Hom_C] using
+    simpa only [e,h0,pow_zero,one_mul,MvPolynomial.eval₂Hom_C] using!
       homogeneousCoordinateAwayEvaluation_mk_spec ρ a 0 ha 0 (MvPolynomial.C r) hp
   · let hp : MvPolynomial.X (1 : Fin 3) ∈ MvPolynomial.homogeneousSubmodule (Fin 3) R
-        (1 • (1 : ℕ)) := by simpa using (MvPolynomial.isHomogeneous_X R (1 : Fin 3))
+        (1 • (1 : ℕ)) := by simpa using! (MvPolynomial.isHomogeneous_X R (1 : Fin 3))
     refine ⟨Away.mk (MvPolynomial.homogeneousSubmodule (Fin 3) R)
       (MvPolynomial.isHomogeneous_X R 0) 1 (MvPolynomial.X 1) hp, ?_⟩
-    simpa only [e,h0,one_pow,one_mul,MvPolynomial.eval₂Hom_X'] using
+    simpa only [e,h0,one_pow,one_mul,MvPolynomial.eval₂Hom_X'] using!
       homogeneousCoordinateAwayEvaluation_mk_spec ρ a 0 ha 1 (MvPolynomial.X 1) hp
   · let hp : MvPolynomial.X (2 : Fin 3) ∈ MvPolynomial.homogeneousSubmodule (Fin 3) R
-        (1 • (1 : ℕ)) := by simpa using (MvPolynomial.isHomogeneous_X R (2 : Fin 3))
+        (1 • (1 : ℕ)) := by simpa using! (MvPolynomial.isHomogeneous_X R (2 : Fin 3))
     refine ⟨Away.mk (MvPolynomial.homogeneousSubmodule (Fin 3) R)
       (MvPolynomial.isHomogeneous_X R 0) 1 (MvPolynomial.X 2) hp, ?_⟩
-    simpa only [e,h0,one_pow,one_mul,MvPolynomial.eval₂Hom_X'] using
+    simpa only [e,h0,one_pow,one_mul,MvPolynomial.eval₂Hom_X'] using!
       homogeneousCoordinateAwayEvaluation_mk_spec ρ a 0 ha 1 (MvPolynomial.X 2) hp
 
 theorem homogeneousCubicChart_zero_lift_surjective
@@ -97,7 +97,7 @@ theorem identityComplement_raw_cubic_vanishing
       ρ a2*1^2*(X*X) + ρ a1*1*(X*Y) := by
     simpa only [X,Y,identityDivisorOffIdentityCoordinate,ρ,pow_succ,pow_zero,
       mul_one,one_mul,mul_assoc] using hs
-  simpa only [one_pow,one_mul] using
+  simpa only [one_pow,one_mul] using!
     filteredWeierstrassCubic_eval_from_filtered_relation ρ a1 a2 a3 a4 a6 1 X Y hr
 
 /-- Surjectivity of the literal quotient ring map, obtained from the original

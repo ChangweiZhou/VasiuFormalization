@@ -25,8 +25,8 @@ theorem middleMatrixKernelCoefficientSpan_eq_of_firstColumn_reduction
       ZMod.castHom (middleMatrixDegree_dvd d N) (ZMod d) (C' 1 0)) :
     middleMatrixKernelCoefficientSpan e d N C = middleMatrixKernelCoefficientSpan e d N C' := by
   apply middleCyclicCoefficientSpan_small_residue e (3*(d*N)) (3*N) d (by ring)
-  · simpa only [Int.cast_natCast,ZMod.castHom_apply,ZMod.cast_eq_val] using h0
-  · simpa only [Int.cast_natCast,ZMod.castHom_apply,ZMod.cast_eq_val] using h1
+  · simpa only [Int.cast_natCast,ZMod.castHom_apply,ZMod.cast_eq_val] using! h0
+  · simpa only [Int.cast_natCast,ZMod.castHom_apply,ZMod.cast_eq_val] using! h1
 
 end VasiuICM
 #print axioms VasiuICM.middleCyclicCoefficientSpan_small_residue

@@ -48,10 +48,10 @@ set_option synthInstance.maxHeartbeats 20000
 
 theorem three_isUnit_affine : IsUnit (3 : AffineRing) := by
   have h : IsUnit ((3 : ℚ)) := isUnit_iff_ne_zero.mpr (by norm_num)
-  simpa only [map_ofNat] using h.map (algebraMap ℚ AffineRing)
+  simpa only [map_ofNat] using! h.map (algebraMap ℚ AffineRing)
 
 theorem three_isUnit : IsUnit (3 : CoordinateRing) := by
-  simpa only [map_ofNat] using
+  simpa only [map_ofNat] using!
     three_isUnit_affine.map (algebraMap AffineRing CoordinateRing)
 
 /-! ## The universal torsion data -/
@@ -191,7 +191,7 @@ theorem totalPhi_injective : Function.Injective totalPhi := by
     funext i
     have := congrFun hz (ofIdx (Sum.inr i))
     rw [totalPhi_apply_inr z _ i (toIdx_ofIdx (Sum.inr i))] at this
-    simpa using this
+    simpa using! this
   exact Prod.ext h0 h1
 
 theorem totalPhi_surjective : Function.Surjective totalPhi := by
@@ -472,11 +472,11 @@ theorem levelPairing_nondegenerate {g : ZMod 3 × ZMod 3} (hg : g ≠ 0) :
   · refine ⟨(0, 1), ?_⟩
     intro hcon
     have : g.1 * 1 - g.2 * 0 = 0 := (zetaPow_eq_one_iff _).mp hcon
-    exact h1 (by simpa using this)
+    exact h1 (by simpa using! this)
   · refine ⟨(1, 0), ?_⟩
     intro hcon
     have : g.1 * 0 - g.2 * 1 = 0 := (zetaPow_eq_one_iff _).mp hcon
-    exact h2 (by simpa using neg_eq_zero.mp (by simpa using this))
+    exact h2 (by simpa using! neg_eq_zero.mp (by simpa using! this))
 
 end
 

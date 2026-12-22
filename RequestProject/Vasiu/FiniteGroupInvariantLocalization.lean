@@ -91,7 +91,7 @@ theorem fixed_localized_exists_mk' (z : S)
   refine ⟨n,a,ha, ?_⟩
   symm
   apply (IsLocalization.mk'_eq_iff_eq_mul).mpr
-  simpa only [map_pow] using hza.symm
+  simpa only [map_pow] using! hza.symm
 
 end VasiuICM.FiniteInvariantLocalization
 #print axioms VasiuICM.FiniteInvariantLocalization.exists_fixed_numerator_multiple

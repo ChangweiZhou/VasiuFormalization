@@ -196,8 +196,8 @@ theorem of_comp_of_surjective_of_towerDescent
     obtain ⟨v, hvU, hcv⟩ := hrO hy
     refine ⟨⟨v, ?_⟩, ?_⟩
     · rw [key]
-      exact ⟨hvU, by simpa [hcv] using hy⟩
-    · exact Subtype.ext (by simpa using hcv)
+      exact ⟨hvU, by simpa [hcv] using! hy⟩
+    · exact Subtype.ext (by simpa using! hcv)
   have hff : (c.appLE V U' e').hom.FaithfullyFlat := by
     haveI : IsAffine U'.toScheme := hU'aff
     haveI : IsAffine V.toScheme := hVaff

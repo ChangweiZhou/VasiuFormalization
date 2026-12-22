@@ -59,7 +59,7 @@ theorem fibreRoot_equation (a1 a3 p : A) :
 private theorem map_discriminant {B : Type*} [CommRing B] (f : A →+* B) (a1 a3 : A)
     (hΔ : IsUnit (a3 ^ 3 * (a1 ^ 3 - 27 * a3))) :
     IsUnit ((f a3) ^ 3 * ((f a1) ^ 3 - 27 * f a3)) := by
-  simpa only [map_mul, map_sub, map_pow, map_ofNat] using hΔ.map f
+  simpa only [map_mul, map_sub, map_pow, map_ofNat] using! hΔ.map f
 
 theorem fibreRoot_psi_isUnit (a1 a3 p : A)
     (hΔ : IsUnit (a3 ^ 3 * (a1 ^ 3 - 27 * a3))) :
@@ -73,8 +73,8 @@ theorem fibreRoot_K_isUnit (a1 a3 p q : A)
     IsUnit (omegaYCoefficient (algebraMap A _ a1) (algebraMap A _ a3) (fibreRoot a1 a3 p)) := by
   apply omegaYCoefficient_isUnit_of_fibre_X _ _ _ (algebraMap A _ p) (algebraMap A _ q)
     (map_discriminant _ _ _ hΔ) _ _ (fibreRoot_equation a1 a3 p)
-  · simpa only [map_add, map_mul, map_pow] using congrArg (algebraMap A (AffineMarkedFibreRing a1 a3 p)) hP
-  · simpa only [map_add, map_mul, map_ofNat] using hD.map (algebraMap A (AffineMarkedFibreRing a1 a3 p))
+  · simpa only [map_add, map_mul, map_pow] using! congrArg (algebraMap A (AffineMarkedFibreRing a1 a3 p)) hP
+  · simpa only [map_add, map_mul, map_ofNat] using! hD.map (algebraMap A (AffineMarkedFibreRing a1 a3 p))
 
 /-- The actual Y coordinate in the monic X-fibre algebra. -/
 def fibreY (a1 a3 p q : A)

@@ -41,7 +41,7 @@ theorem stalk_projectiveParameter_alignment
     constructor
     have h : IsSeparated (ProjectiveLine.p1Struct K ≫
       Limits.terminal.from (Spec (.of K))) := inferInstance
-    simpa only [Limits.terminal.comp_from] using h
+    simpa only [Limits.terminal.comp_from] using! h
   apply ext_of_isDominant (Spec.map j)
   rw [← Category.assoc, Scheme.SpecMap_stalkSpecializes_fromSpecStalk, hg]
   exact (ProjectiveLine.genericParameterMap_naturality K (X.presheaf.stalk x)

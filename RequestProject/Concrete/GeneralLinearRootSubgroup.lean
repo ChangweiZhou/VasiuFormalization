@@ -68,7 +68,7 @@ theorem coordinatePullback_entry {p : ℕ} (hp : 0 < p)
   rw [coordinatePullback, pointOfMatrix_entry]
   have h := rootMatrixCoordinatePullback_represents_family hp factorialUnits X
     X_pow_p (Polynomial R) Polynomial.X (i, j)
-  simpa [universalRootMatrix] using h.symm
+  simpa [universalRootMatrix] using! h.symm
 
 /-- Restriction of the actual `GL_n` pullback to polynomial matrix
 coordinates. -/
@@ -195,7 +195,7 @@ theorem coordinatePullback_comul {p : ℕ} (hp : 0 < p)
           rw [coordinatePullback_entry]
           have h := rootMatrixCoordinatePullback_represents_family hp
             factorialUnits X X_pow_p A (tL + tR) (i, j)
-          simpa [AdditiveGroupCoordinate.comulAlgHom, F, tL, tR] using h.symm
+          simpa [AdditiveGroupCoordinate.comulAlgHom, F, tL, tR] using! h.symm
 
 /-- **The truncated exponential is an actual morphism of represented affine
 groups `𝔾ₐ → GL_n`.** -/

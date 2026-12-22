@@ -37,7 +37,7 @@ theorem residual_adjugate_formula (J : HodgeDomain) (z : IntegralMatrixGL2)
   rw [residualPeriodPoint_mul]
   have h := residualPeriodPoint_integral J (integralAdjugate z)
     (residualBasisChange g x).1.val (residualBasisChange g x).2.val
-  simpa [integralAdjugate, Matrix.adjugate_fin_two, sub_eq_add_neg, mul_comm, add_comm] using h
+  simpa [integralAdjugate, Matrix.adjugate_fin_two, sub_eq_add_neg, mul_comm, add_comm] using! h
 
 theorem residualPeriodClassifyingMap_integral (z : IntegralMatrixGL2)
     (J : HodgeDomain) (g : ResidualLevelThreeBasis) :

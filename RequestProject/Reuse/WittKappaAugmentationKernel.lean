@@ -22,6 +22,6 @@ theorem wittKappa_augmentation_coeff_mem (a : S) (n : ℕ) :
     exact sub_eq_zero.mpr hs.symm
   have hc := congrArg (fun w : W => w.coeff n) hz
   change wittLinearQuotientResidue p k _ = 0
-  simpa only [WittVector.map_coeff, WittVector.zero_coeff] using hc
+  simpa only [WittVector.map_coeff, WittVector.zero_coeff] using! hc
 
 end VasiuICM

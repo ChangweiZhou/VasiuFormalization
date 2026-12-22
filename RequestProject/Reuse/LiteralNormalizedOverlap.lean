@@ -38,13 +38,13 @@ theorem readback {S : Scheme}
   have H₁ : pullback.lift q₁ a g₁ ≫
       (localizedRefinedModelFullIso p₁ b₁ v w₁ h₁).hom = Q₁ := by
     apply literalAssociator_readback p₁ b₁ v w₁ h₁
-    · simpa only [pullback.lift_fst_assoc] using x₁
-    · simpa only [pullback.lift_snd] using k₁
+    · simpa only [pullback.lift_fst_assoc] using! x₁
+    · simpa only [pullback.lift_snd] using! k₁
   have H₂ : pullback.lift q₂ a g₂ ≫
       (localizedRefinedModelFullIso p₂ b₂ v w₂ h₂).hom = Q₂ := by
     apply literalAssociator_readback p₂ b₂ v w₂ h₂
-    · simpa only [pullback.lift_fst_assoc] using x₂
-    · simpa only [pullback.lift_snd] using k₂
+    · simpa only [pullback.lift_fst_assoc] using! x₂
+    · simpa only [pullback.lift_snd] using! k₂
   exact OpaqueReadbackTransport.of_maps_eq _ Q₁ _ Q₂ _ H₁ H₂
     (CategoryTheory.conjugatedIso_hom_readback
       (localizedRefinedModelFullIso p₁ b₁ v w₁ h₁)

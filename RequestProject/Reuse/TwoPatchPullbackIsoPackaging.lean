@@ -33,7 +33,7 @@ include hgr hXsnd hYfst hYsnd he in
 theorem twoPatchLiftForward_full :
     PX ≫ twoPatchLiftForward p q b g hg = e.hom ≫ PY := by
   apply pullback.hom_ext
-  · simpa only [twoPatchLiftForward, Category.assoc, pullback.lift_fst, hYfst] using hgr
+  · simpa only [twoPatchLiftForward, Category.assoc, pullback.lift_fst, hYfst] using! hgr
   · simp only [twoPatchLiftForward, Category.assoc, pullback.lift_snd, hYsnd]
     rw [hXsnd, ← Category.assoc, he]
 
@@ -43,7 +43,7 @@ theorem twoPatchLiftInverse_full :
   have hei : e.inv ≫ pullback.snd p w = pullback.snd q w := by
     rw [← he, Iso.inv_hom_id_assoc]
   apply pullback.hom_ext
-  · simpa only [twoPatchLiftInverse, Category.assoc, pullback.lift_fst, hXfst] using hhr
+  · simpa only [twoPatchLiftInverse, Category.assoc, pullback.lift_fst, hXfst] using! hhr
   · simp only [twoPatchLiftInverse, Category.assoc, pullback.lift_snd, hXsnd]
     rw [hYsnd, ← Category.assoc, hei]
 

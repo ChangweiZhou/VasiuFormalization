@@ -73,6 +73,6 @@ theorem powerSeries_coordinate_division (f : MvPowerSeries σ R)
         then coeff (Finsupp.single i 1 + e) f else 0) = 0
       simp only [hc, ite_self, dite_eq_ite, ite_self]
     rw [hg i] at hp
-    simpa only [X, coeff_add_monomial_mul, one_mul] using hp
+    simpa only [X, coeff_add_monomial_mul, one_mul] using! hp
 end VasiuICM
 #print axioms VasiuICM.powerSeries_coordinate_division

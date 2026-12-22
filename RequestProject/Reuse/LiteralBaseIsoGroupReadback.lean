@@ -9,7 +9,7 @@ variable {S T T' : Scheme} (G : CommGroupSchemeOver S)
 
 def literalBaseIsoGroupReadback : Readback (G.baseChange u) (G.baseChange v) e.hom
     (literalBaseIsoRestriction G.hom u v e h).hom := by
-  have hc : u ≫ 𝟙 S = e.hom ≫ v := by simpa using h.symm
+  have hc : u ≫ 𝟙 S = e.hom ≫ v := by simpa using! h.symm
   have he : (Readback.id G).baseChangeMap u v e.hom hc =
       (literalBaseIsoRestriction G.hom u v e h).hom := by
     apply pullback.hom_ext <;>
@@ -22,6 +22,6 @@ namespace TwoPatchGroupReflection.Readback
     {q : A.carrier ⟶ B.carrier} {v : B.carrier ⟶ C.carrier} {c : S ⟶ T}
     (r : Readback A B (𝟙 S) q) (t : Readback B C c v) :
     Readback A C c (q ≫ v) := by
-  simpa only [Category.id_comp] using r.comp t
+  simpa only [Category.id_comp] using! r.comp t
 end TwoPatchGroupReflection.Readback
 end VasiuICM

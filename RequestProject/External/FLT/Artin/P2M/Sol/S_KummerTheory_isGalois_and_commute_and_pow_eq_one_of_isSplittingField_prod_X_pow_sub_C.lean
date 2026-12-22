@@ -49,7 +49,7 @@ theorem solution
     obtain ⟨u, hu, hαu⟩ := hα
     have hαn : α ^ n = algebraMap K L (u : K) := by
       rw [← sub_eq_zero]
-      simpa using hαu
+      simpa using! hαu
     have hβ : (σ α) ^ n = algebraMap K L (u : K) := by rw [← map_pow, hαn, AlgEquiv.commutes]
     have hmem : σ α ∈ Polynomial.nthRoots n (algebraMap K L (u : K)) :=
       (Polynomial.mem_nthRoots hnpos).2 hβ

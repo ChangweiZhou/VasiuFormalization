@@ -45,7 +45,7 @@ theorem integralProductMatrix_modThree_eq_one_of_away
     (integralFiniteAdeleModThree_eq_zero_iff_multiple x).mpr hm
   dsimp only [x] at hr
   split_ifs at hr ⊢ <;>
-    simpa only [map_sub, map_one, map_zero, sub_eq_zero] using hr
+    simpa only [map_sub, map_one, map_zero, sub_eq_zero] using! hr
 
 /-- The actual adjoint away-congruence forces the residue of an integral
 GL₂ lift to be a scalar sign. No residue condition is supplied separately. -/

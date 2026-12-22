@@ -18,7 +18,7 @@ theorem sum {p : ℕ} {hp : p.Prime} {N : ℕ}
     (hf : ∀ i, awayFromPIntegralMultiple p hp N (f i)) :
     awayFromPIntegralMultiple p hp N (∑ i, f i) := by
   classical
-  simpa using
+  simpa using!
     (Finset.sum_induction (s := Finset.univ) f
       (fun x => awayFromPIntegralMultiple p hp N x)
       (fun _ _ ha hb => add ha hb) (zero p hp N)
@@ -49,7 +49,7 @@ theorem generalLinearThreeAwayFromPMatrixPrincipalCongruent_one
   change awayFromPIntegralMultiple p hp N
     ((if i = j then (1 : RationalAwayFromPAdeleRing p hp) else 0) -
       if i = j then 1 else 0)
-  simpa using AwayFromPIntegralMultiple.zero p hp N
+  simpa using! AwayFromPIntegralMultiple.zero p hp N
 
 theorem mem_awayIntegralSet_of_mem_integralRingHom_range
     {p : ℕ} {hp : p.Prime} {x : RationalAwayFromPAdeleRing p hp}
@@ -388,7 +388,7 @@ theorem adjointRepresentationAwayFromPMatrixPrincipalCongruent
     apply AwayFromPIntegralMultiple.sum_fin_two
     intro k
     apply AwayFromPIntegralMultiple.mul_right
-    · simpa [Matrix.one_apply] using hgCong r k
+    · simpa [Matrix.one_apply] using! hgCong r k
     · exact sl2BasisEntry_mem_rationalAwayFromPIntegralSet j k c
   have hLeft : ∀ r c : Fin 2,
       awayFromPIntegralMultiple p hp N
@@ -411,7 +411,7 @@ theorem adjointRepresentationAwayFromPMatrixPrincipalCongruent
     intro k
     apply AwayFromPIntegralMultiple.mul_left
     · exact sl2BasisEntry_mem_rationalAwayFromPIntegralSet j r k
-    · simpa [Matrix.one_apply] using hgInvCong k c
+    · simpa [Matrix.one_apply] using! hgInvCong k c
   have hDifference : ∀ r c : Fin 2,
       awayFromPIntegralMultiple p hp N
         ((GL2Adjoint.conjugate g Xj).1 r c - Xj.1 r c) := by
@@ -426,11 +426,11 @@ theorem adjointRepresentationAwayFromPMatrixPrincipalCongruent
   rw [GL2Adjoint.representation_apply_eq_coord]
   fin_cases i
   · fin_cases j <;>
-      simpa [GL2Adjoint.sl2CoordLinearEquiv, Xj, Pi.single] using hDifference 0 0
+      simpa [GL2Adjoint.sl2CoordLinearEquiv, Xj, Pi.single] using! hDifference 0 0
   · fin_cases j <;>
-      simpa [GL2Adjoint.sl2CoordLinearEquiv, Xj, Pi.single] using hDifference 0 1
+      simpa [GL2Adjoint.sl2CoordLinearEquiv, Xj, Pi.single] using! hDifference 0 1
   · fin_cases j <;>
-      simpa [GL2Adjoint.sl2CoordLinearEquiv, Xj, Pi.single] using hDifference 1 0
+      simpa [GL2Adjoint.sl2CoordLinearEquiv, Xj, Pi.single] using! hDifference 1 0
 
 noncomputable def standardModularAdjointPrimeToPAwayFromPLevel
     (p : ℕ) (hp : p.Prime) (c : ModularPrincipalLevelIndex p) :
@@ -631,7 +631,7 @@ theorem toricTargetPrimeToPFiniteAdelicLevel_mapsTo_adjoint
     (toricTargetPrimeToPFiniteAdelicLevel p hp c).MapsTo
       (standardModularAdjointPrimeToPFiniteAdelicLevel p hp c)
       ModularCurveToricTarget.toAdjoint := by
-  simpa [ModularCurveToricTarget.toAdjoint] using
+  simpa [ModularCurveToricTarget.toAdjoint] using!
     FiniteAdelicLevel.mapsTo_comp
       (toricTargetPrimeToPFiniteAdelicLevel p hp c)
       (standardModularCoverPrimeToPFiniteAdelicLevel p hp c)
@@ -645,7 +645,7 @@ theorem toricTargetPrimeToPAwayFromPLevel_mapsTo_adjoint
     (toricTargetPrimeToPAwayFromPLevel p hp c).MapsTo
       (standardModularAdjointPrimeToPAwayFromPLevel p hp c)
       ModularCurveToricTarget.toAdjoint := by
-  simpa [ModularCurveToricTarget.toAdjoint] using
+  simpa [ModularCurveToricTarget.toAdjoint] using!
     AwayFromPLevel.mapsTo_comp
       (toricTargetPrimeToPAwayFromPLevel p hp c)
       (standardModularCoverPrimeToPPrincipalLevel p hp c)

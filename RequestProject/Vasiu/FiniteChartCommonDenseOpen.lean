@@ -17,11 +17,11 @@ theorem finiteChart_commonOpen_nonempty (s : Finset ι)
     ((s.inf U : X.Opens) : Set X).Nonempty := by
   classical
   induction s using Finset.induction_on with
-  | empty => simpa using (Set.univ_nonempty : (Set.univ : Set X).Nonempty)
+  | empty => simpa using! (Set.univ_nonempty : (Set.univ : Set X).Nonempty)
   | @insert i s hi ih =>
     have hiU := hU i (Finset.mem_insert_self i s)
     have hsU := ih (fun j hj => hU j (Finset.mem_insert_of_mem hj))
-    simpa only [Finset.inf_insert,Opens.coe_inf] using
+    simpa only [Finset.inf_insert,Opens.coe_inf] using!
       nonempty_preirreducible_inter (U i).isOpen (s.inf U).isOpen hiU hsU
 
 theorem finiteChart_commonOpen_dominant (s : Finset ι)

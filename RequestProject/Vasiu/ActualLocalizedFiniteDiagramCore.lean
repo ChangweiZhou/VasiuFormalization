@@ -122,7 +122,7 @@ theorem actualStage_localized_finiteDiagram_descends
     have h' := congrArg (e Y) h
     change (e Y) (actualStageTensorToFull R i (A Y) k (G0 f x)) =
       (e Y) ((e Y).symm (F f (e X (actualStageTensorToFull R i (A X) k x)))) at h'
-    simpa only [AlgEquiv.apply_symm_apply] using h'
+    simpa only [AlgEquiv.apply_symm_apply] using! h'
   · intro X
     apply AlgHom.ext
     intro x

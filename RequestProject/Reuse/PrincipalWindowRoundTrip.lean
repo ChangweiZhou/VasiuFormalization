@@ -64,7 +64,7 @@ theorem principalWindow_exists_rangeRoundTrip :
     rw [principalNormalRepresentationLinearEquiv_tmul, one_smul]
     change O.divided (coord (c (Ulin z))) = O.frobenius (Ulin z)
     rw [hcoordc]
-    simpa only [map_one, one_smul] using O.ideal_action 1 (Ulin z)
+    simpa only [map_one, one_smul] using! O.ideal_action 1 (Ulin z)
 
 end VasiuICM
 #print axioms VasiuICM.principalWindow_exists_rangeRoundTrip

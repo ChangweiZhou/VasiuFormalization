@@ -38,7 +38,7 @@ local instance arbitraryMatrixMultiplicationElliptic (J : HodgeDomain) : (model 
   have hx : x = x.1.val • (1,0) + x.2.val • (0,1) := by
     apply Prod.ext <;> simp [nsmul_eq_mul]
   have h := congrArg (fun y => (periodLevelMatrixTorsionEquiv J N hN A y).val) hx
-  simpa only [map_add,map_nsmul,Submodule.coe_add,Submodule.coe_smul] using h
+  simpa only [map_add,map_nsmul,Submodule.coe_add,Submodule.coe_smul] using! h
 
  theorem periodLevelMatrixPoint_mul_first (J : HodgeDomain) (N : ℕ) (hN : 0<N)
     (A B : Matrix.GeneralLinearGroup (Fin 2) (ZMod N)) :

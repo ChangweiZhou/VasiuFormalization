@@ -23,7 +23,7 @@ theorem isEmpty_of_origin_eq_affine {T : Scheme.{u}}
     (h : f ≫ yOriginSection W = g ≫ affineChartInclusion W) : IsEmpty T := by
   refine ⟨fun p => ?_⟩
   have he : yOriginSection W (f p) = affineChartInclusion W (g p) := by
-    simpa only [Scheme.Hom.comp_apply] using congrArg (fun k : T ⟶ projectiveScheme W => k p) h
+    simpa only [Scheme.Hom.comp_apply] using! congrArg (fun k : T ⟶ projectiveScheme W => k p) h
   have hp : f p ∈ yOriginSection W ⁻¹ᵁ (affineChartInclusion W).opensRange := by
     change yOriginSection W (f p) ∈ (affineChartInclusion W).opensRange
     rw [he]

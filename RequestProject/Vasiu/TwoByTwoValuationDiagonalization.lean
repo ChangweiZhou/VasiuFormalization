@@ -24,7 +24,7 @@ theorem valuationMatrix_integral_diagonalization {K : Type*} [Field K]
     rw [← hw, ← hz]
     ring
   rw [hentry] at heq
-  simpa only [map_mul, Units.val_mul, M', mul_assoc] using heq
+  simpa only [map_mul, Units.val_mul, M', mul_assoc] using! heq
 
 theorem valuationGL_integral_diagonalization {K : Type*} [Field K]
     (A : ValuationSubring K) (g : Matrix.GeneralLinearGroup (Fin 2) K) :

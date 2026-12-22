@@ -14,7 +14,7 @@ def originalThreePowerIndex (r : ℕ) : ThreeDivisibleUnitDrinfeldLevel R :=
   ⟨⟨3^(r+1),
     le_trans (by decide : 2 ≤ 3)
       (Nat.le_of_dvd (pow_pos (by decide) _) (dvd_pow_self 3 (by omega))),
-    by simpa only [Nat.cast_pow,Nat.cast_ofNat] using (coordinateThree_isUnit R).pow (r+1)⟩,
+    by simpa only [Nat.cast_pow,Nat.cast_ofNat] using! (coordinateThree_isUnit R).pow (r+1)⟩,
     dvd_pow_self 3 (by omega)⟩
 
 theorem originalThreePowerIndex_succ (r : ℕ) :
@@ -48,7 +48,7 @@ theorem exists_originalToThreePowerStage (r : ℕ) :
   let G := (universalAbelianScheme R).toCommGroupSchemeOver
   let t := Spec.map (CommRingCat.ofHom (algebraMap (CoordinateRing R) D.carrier))
   have ht : (𝟙 (Spec (.of D.carrier))) ≫ D.baseMap = t := by
-    simpa only [Category.id_comp] using D.baseMap_eq_spec
+    simpa only [Category.id_comp] using! D.baseMap_eq_spec
   let P := schemeHomOverComp (𝟙 _) ht D.first
   let Q := schemeHomOverComp (𝟙 _) ht D.second
   have hb : G.IsDrinfeldBasisOver (3^(r+1)) t P Q :=
@@ -69,9 +69,9 @@ theorem exists_originalToThreePowerStage (r : ℕ) :
     R D.carrier r P Q hb hP hQ
   refine ⟨l,hl.trans D.baseMap_eq_spec.symm,?_,?_⟩
   · change l ≫ _ = 𝟙 _ ≫ D.first.val at hfirst
-    simpa only [Category.id_comp] using hfirst
+    simpa only [Category.id_comp] using! hfirst
   · change l ≫ _ = 𝟙 _ ≫ D.second.val at hsecond
-    simpa only [Category.id_comp] using hsecond
+    simpa only [Category.id_comp] using! hsecond
 
 def originalToThreePowerStage (r : ℕ) :
     Spec (.of (originalThreePowerStage R r).carrier) ⟶

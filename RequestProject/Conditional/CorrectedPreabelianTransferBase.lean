@@ -196,13 +196,13 @@ theorem ReflexNumberField.exists_ne_zero_dvd_ringOfIntegersHom
     ReflexNumberField.ringOfIntegersHom_finite h
   letI : Module.IsTorsionFree (𝓞 E.field) (𝓞 F.field) :=
     Module.isTorsionFree_iff_algebraMap_injective.mpr (by
-      simpa [ReflexNumberField.ringOfIntegersAlgebra] using
+      simpa [ReflexNumberField.ringOfIntegersAlgebra] using!
         ReflexNumberField.ringOfIntegersHom_injective h)
   letI : Algebra E.field F.field :=
     (IntermediateField.inclusion h).toRingHom.toAlgebra
   refine ⟨Algebra.intNorm (𝓞 E.field) (𝓞 F.field) x,
     (Algebra.intNorm_ne_zero (A := 𝓞 E.field) (B := 𝓞 F.field)).2 hx, ?_⟩
-  simpa [ReflexNumberField.ringOfIntegersAlgebra] using
+  simpa [ReflexNumberField.ringOfIntegersAlgebra] using!
     (Algebra.dvd_algebraMap_intNorm_self (𝓞 E.field) (𝓞 F.field) x)
 
 /- `ReflexPrimeDatum`, its `isPrime` instance and `ReflexPrimeDatum.localRing`
@@ -258,7 +258,7 @@ theorem ReflexPrimeDatum.exists_ne_zero_dvd_localizationHom
   obtain ⟨a, ha, c, hc⟩ :=
     ReflexNumberField.exists_ne_zero_dvd_ringOfIntegersHom h hb
   refine ⟨algebraMap (𝓞 E.field) v.localRing a, ?_, ?_⟩
-  · simpa using (IsLocalization.injective (S := v.localRing)
+  · simpa using! (IsLocalization.injective (S := v.localRing)
       v.prime.primeCompl_le_nonZeroDivisors).ne ha
   · apply dvd_trans
     · exact ⟨algebraMap (𝓞 F.field) w.localRing s.1,
@@ -289,8 +289,8 @@ theorem ReflexPrimeDatum.fractionRing_isLocalization_map_nonZeroDivisors
         nonZeroDivisors w.localRing := by
     rintro _ ⟨a, ha, rfl⟩
     have ha0 : a ≠ 0 := by
-      simpa [mem_nonZeroDivisors_iff_ne_zero] using ha
-    simpa [mem_nonZeroDivisors_iff_ne_zero] using
+      simpa [mem_nonZeroDivisors_iff_ne_zero] using! ha
+    simpa [mem_nonZeroDivisors_iff_ne_zero] using!
       (ReflexPrimeDatum.localizationHom_injective hvw).ne ha0
   have hcofinal : ∀ x ∈ nonZeroDivisors w.localRing,
       ∃ y ∈ (nonZeroDivisors v.localRing).map
@@ -418,7 +418,7 @@ theorem ReflexPrimeDatum.fractionRing_isPushout
     (ReflexPrimeDatum.fractionRingHom hvw) ?_
     (nonZeroDivisors v.localRing)
   ext x
-  simpa [instAlgebraAtPrimeFractionRing] using
+  simpa [instAlgebraAtPrimeFractionRing] using!
     (ReflexPrimeDatum.fractionRingHom_algebraMap hvw x)
 
 /-- A prime always exists: every ring of integers of a number field is
@@ -504,7 +504,7 @@ theorem ReflexPrimeDatum.liesOver_transport_source
     {E F K : ReflexNumberField} (h : E = F)
     (i : F.field ≤ K.field) (v : ReflexPrimeDatum F) (w : ReflexPrimeDatum K)
     (hvw : v.LiesOver i w) :
-    (h.symm ▸ v).LiesOver (by simpa [h] using i) w := by
+    (h.symm ▸ v).LiesOver (by simpa [h] using! i) w := by
   subst F
   exact hvw
 

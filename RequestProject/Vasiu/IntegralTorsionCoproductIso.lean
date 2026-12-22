@@ -58,7 +58,7 @@ def intrinsicTorsionCoproductIso :
       projectiveTorsionInclusion (universalCurve R) 3 = zeroSection (universalCurve R) := by
   simp only [intrinsicTorsionCoproductIso, Iso.trans_hom, Iso.symm_hom,
     ← Category.assoc, componentCoproductIso_origin]
-  simpa only [Category.assoc] using intrinsicComponents_infinity_inclusion R
+  simpa only [Category.assoc] using! intrinsicComponents_infinity_inclusion R
 
 @[reassoc] theorem intrinsicTorsionCoproductIso_affine (i : Fin 4 × Bool) :
     Sigma.ι (fun _ : TorsionComponentIndex => Spec (CommRingCat.of A)) (Sum.inr i) ≫
@@ -67,7 +67,7 @@ def intrinsicTorsionCoproductIso :
     affineAlgSection (universalCurve R) (affineTorsionLabel R i) := by
   simp only [intrinsicTorsionCoproductIso, Iso.trans_hom, Iso.symm_hom,
     ← Category.assoc, componentCoproductIso_affine]
-  simpa only [Category.assoc] using intrinsicComponents_label_inclusion R i
+  simpa only [Category.assoc] using! intrinsicComponents_label_inclusion R i
 
 end VasiuICM.StandardModularIntegralLevelThree.IntegralTorsionComponents
 #print axioms VasiuICM.StandardModularIntegralLevelThree.IntegralTorsionComponents.intrinsicTorsionCoproductIso

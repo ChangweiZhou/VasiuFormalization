@@ -70,7 +70,7 @@ theorem trace_pow_growth_of_three_le
   | zero =>
       constructor
       · simp
-      · simpa using htrace
+      · simpa using! htrace
   | succ n ih =>
       constructor
       · omega
@@ -87,7 +87,7 @@ theorem no_positive_pow_eq_one_of_three_le_trace
   have hcoe := congrArg (fun u : IntGL2 =>
     (u : Matrix (Fin 2) (Fin 2) ℤ)) hpow
   have htracepow : (g.val ^ (n + 1)).trace = 2 := by
-    simpa using congrArg Matrix.trace hcoe
+    simpa using! congrArg Matrix.trace hcoe
   omega
 
 theorem trace_bounds_of_finite_order
@@ -101,7 +101,7 @@ theorem trace_bounds_of_finite_order
       rw [show (-g).val.trace = -g.val.trace by simp [Matrix.trace_neg]]
       omega
     have hnegdet : (-g).val.det = 1 := by
-      simpa [Matrix.det_fin_two] using hdet
+      simpa [Matrix.det_fin_two] using! hdet
     have hnegpow : (-g) ^ (2 * m) = 1 := by
       calc
         (-g) ^ (2 * m) = ((-g) ^ 2) ^ m := by rw [pow_mul]
@@ -152,9 +152,9 @@ theorem det_eq_one_of_principal_three
     (g : IntGL2) (hg : IsPrincipalCongruent 3 g) :
     g.val.det = 1 := by
   rcases Int.units_eq_one_or (Matrix.GeneralLinearGroup.det g) with h | h
-  · simpa using congrArg Units.val h
+  · simpa using! congrArg Units.val h
   · have hdet : g.val.det = -1 := by
-      simpa using congrArg Units.val h
+      simpa using! congrArg Units.val h
     have hdiv := det_sub_one_dvd_of_principal_congruent g hg
     rw [hdet] at hdiv
     norm_num at hdiv
@@ -194,9 +194,9 @@ theorem one_add_pow_of_sq_zero
   | zero => simp
   | succ n ih =>
       rw [pow_succ, ih]
-      have hBB : B * B = 0 := by simpa [pow_two] using hB
+      have hBB : B * B = 0 := by simpa [pow_two] using! hB
       have hzero : (n • B) * B = 0 := by
-        simpa [AddMonoidHom.mulRight_apply, hBB] using
+        simpa [AddMonoidHom.mulRight_apply, hBB] using!
           (map_nsmul (AddMonoidHom.mulRight B) n B)
       calc
         (1 + n • B) * (1 + B) =
@@ -223,7 +223,7 @@ theorem eq_one_of_principal_three_finite_order
     dsimp only [B]
     abel
   have hmatrixPow : g.val ^ m = 1 := by
-    simpa using congrArg (fun u : IntGL2 =>
+    simpa using! congrArg (fun u : IntGL2 =>
       (u : Matrix (Fin 2) (Fin 2) ℤ)) hpow
   have hmultiple : 1 + m • B = 1 := by
     rw [← one_add_pow_of_sq_zero B hB m, ← hgval]
@@ -232,7 +232,7 @@ theorem eq_one_of_principal_three_finite_order
   ext i j
   have hsmul : m • B = 0 := by
     apply add_left_cancel (a := (1 : Matrix (Fin 2) (Fin 2) ℤ))
-    simpa using hmultiple
+    simpa using! hmultiple
   have hBij : B i j = 0 := by
     have hentry := congrArg
       (fun A : Matrix (Fin 2) (Fin 2) ℤ => A i j) hsmul
@@ -330,7 +330,7 @@ theorem rational_principal_three_torsion_free
   obtain ⟨z, hz, hzcong⟩ := rational_mem_principal_three_exists_integral q hq
   have hqmatpow :
       (GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) ℚ q) ^ m = 1 := by
-    simpa using congrArg
+    simpa using! congrArg
       (GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) ℚ) hpow
   have hzpow : z ^ m = 1 := by
     apply integralMatrixToRationals_injective

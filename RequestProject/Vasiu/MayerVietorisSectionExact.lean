@@ -34,7 +34,7 @@ theorem mayerVietorisSectionClass_surjective
   have he := (S.sequence_exact F 0 1 rfl).exact 2
   obtain ⟨c,hc⟩ := (ShortComplex.ab_exact_iff _).mp he z hz
   exact ⟨H0AddEquiv F S.X₁ c, by
-    simpa only [mayerVietorisSectionClass, AddEquiv.symm_apply_apply] using hc⟩
+    simpa only [mayerVietorisSectionClass, AddEquiv.symm_apply_apply] using! hc⟩
 
 theorem mayerVietorisSectionClass_eq_zero_iff (c : F.val.obj (op S.X₁)) :
     mayerVietorisSectionClass S F c = 0 ↔

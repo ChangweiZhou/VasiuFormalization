@@ -92,7 +92,7 @@ theorem of_faithfullyFlat_scalarTower (R B C : Type u) [CommRing R] [CommRing B]
   rw [Module.Flat.iff_lTensor_preserves_injective_linearMap]
   intro N P _ _ _ _ f hf
   have hC : Function.Injective (f.baseChange C) := by
-    simpa [LinearMap.baseChange_eq_ltensor] using
+    simpa [LinearMap.baseChange_eq_ltensor] using!
       Module.Flat.lTensor_preserves_injective_linearMap (M := C) f hf
   have hB : Function.Injective (f.baseChange B) := by
     rw [← Module.FaithfullyFlat.lTensor_injective_iff_injective B C]
@@ -105,7 +105,7 @@ theorem of_faithfullyFlat_scalarTower (R B C : Type u) [CommRing R] [CommRing B]
     rw [key]
     simp only [LinearMap.coe_restrictScalars, LinearMap.coe_comp, LinearEquiv.coe_coe]
     exact (LinearEquiv.injective _).comp (hC.comp (LinearEquiv.injective _))
-  simpa [LinearMap.baseChange_eq_ltensor] using hB
+  simpa [LinearMap.baseChange_eq_ltensor] using! hB
 
 end Module.Flat
 
@@ -147,7 +147,7 @@ theorem of_comp_of_surjective {P Q T : Scheme.{u}} (c : P ⟶ Q) (g : Q ⟶ T)
     haveI : IsLocalHom (algebraMap (Q.presheaf.stalk (c.base y)) (P.presheaf.stalk y)) :=
       inferInstanceAs (IsLocalHom (c.stalkMap y).hom)
     exact Module.FaithfullyFlat.of_flat_of_isLocalHom
-  · simpa using h2
+  · simpa using! h2
 
 end Flat
 end AlgebraicGeometry

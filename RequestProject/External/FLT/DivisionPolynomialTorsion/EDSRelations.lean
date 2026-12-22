@@ -174,7 +174,7 @@ lemma same₀₃ : a.negOnePow = d.negOnePow := by rw [same.1, same.2.1, same.2.
 
 include same in
 protected lemma abs : HaveSameParity₄ |a| |b| |c| |d| := by
-  simpa only [HaveSameParity₄, negOnePow_abs] using same
+  simpa only [HaveSameParity₄, negOnePow_abs] using! same
 
 lemma perm (σ : Perm (Fin 4)) :
     ∀ t : Fin 4 → ℤ, HaveSameParity₄ (t 0) (t 1) (t 2) (t 3) →

@@ -72,7 +72,7 @@ theorem isSmoothAt_comap_algEquiv {R A B : Type*} [CommRing R] [CommRing A] [Com
     simp only [Submonoid.mem_map, Ideal.mem_primeCompl_iff, Ideal.mem_comap]
     constructor
     · rintro ⟨y, hy, rfl⟩; exact hy
-    · intro hx; exact ⟨e.symm x, by simpa using hx, by simp⟩
+    · intro hx; exact ⟨e.symm x, by simpa using! hx, by simp⟩
   let re : Localization.AtPrime (Q.comap e.toRingHom) ≃+* Localization.AtPrime Q :=
     IsLocalization.ringEquivOfRingEquiv (Localization.AtPrime (Q.comap e.toRingHom)) (Localization.AtPrime Q)
       e.toRingEquiv H
@@ -144,7 +144,7 @@ theorem smoothLocus_le_preimage_of_isPullback_of_isAffine
     refine Algebra.IsPushout.symm ?_
     refine CommRingCat.isPushout_iff_isPushout.mp ?_
     show IsPushout (f.appLE ⊤ ⊤ le_top) (g.appLE ⊤ ⊤ le_top) (g'.appLE ⊤ ⊤ le_top) (f'.appLE ⊤ ⊤ le_top)
-    simpa only [eT] using hPO
+    simpa only [eT] using! hPO
   haveI : Algebra.FinitePresentation Γ(Y, ⊤) Γ(X, ⊤) :=
     f.finitePresentation_appLE (isAffineOpen_top Y) (isAffineOpen_top X) le_top
   haveI : Module.Flat Γ(Y, ⊤) Γ(Y', ⊤) := g.flat_appLE (isAffineOpen_top Y) (isAffineOpen_top Y') le_top

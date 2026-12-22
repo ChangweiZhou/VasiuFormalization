@@ -25,7 +25,7 @@ algebra.  No unit is reflected backward from a localization or completion. -/
 theorem isUnit_two_base
     {V : Type uV} {A : Type uA} [CommRing V] [CommRing A] [Algebra V A]
     (hTwoV : IsUnit (2 : V)) : IsUnit (2 : A) := by
-  simpa only [map_ofNat] using hTwoV.map (algebraMap V A)
+  simpa only [map_ofNat] using! hTwoV.map (algebraMap V A)
 
 /-- **Primitive canonical Witt-lift geometry underlying the source's completed
 local argument.**  These are exactly the geometric constructions and narrow
@@ -299,7 +299,7 @@ theorem formallyEtaleLocalRing_of_canonicalWittLiftGeometry
         ((Geom.coverLift.chosenPrime π).comap (algebraMap A B)))
       (Localization.AtPrime (Geom.coverLift.chosenPrime π)) :=
   by
-    simpa [CanonicalWittLiftGeometry.toWittLiftToCoverData] using
+    simpa [CanonicalWittLiftGeometry.toWittLiftToCoverData] using!
       formallyEtaleLocalRing_of_wittLiftToCover
         Geom.toWittLiftToCoverData hGeneric
 

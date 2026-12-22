@@ -15,7 +15,7 @@ theorem quotient_factor_preserves_selected_residue
     have h := (Ideal.Quotient.mk_eq_one_iff_sub_mem _).mp he
     rw [← map_one (Ideal.Quotient.mk I), ← map_sub] at h
     change b - 1 ∈ (q.map (Ideal.Quotient.mk I)).comap (Ideal.Quotient.mk I) at h
-    simpa only [Ideal.comap_map_mk (hIJ.trans hJq)] using h
+    simpa only [Ideal.comap_map_mk (hIJ.trans hJq)] using! h
   rw [Ideal.Quotient.factor_mk]
   apply (Ideal.Quotient.mk_eq_one_iff_sub_mem _).mpr
   rw [← map_one (Ideal.Quotient.mk J), ← map_sub]

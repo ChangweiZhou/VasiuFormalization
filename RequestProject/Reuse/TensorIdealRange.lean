@@ -18,8 +18,8 @@ theorem tensorIdealRange :
       have h : (a : S) • ((1 : S) ⊗ₜ[R] x) ∈ I • (⊤ : Submodule S (S ⊗[R] P)) :=
         Submodule.smul_mem_smul a.property
         (show (1 : S) ⊗ₜ[R] x ∈ (⊤ : Submodule S (S ⊗[R] P)) from Submodule.mem_top)
-      simpa only [TensorProduct.smul_tmul', smul_eq_mul, mul_one] using h
-    | add x y hx hy => simpa only [map_add] using Submodule.add_mem _ hx hy
+      simpa only [TensorProduct.smul_tmul', smul_eq_mul, mul_one] using! h
+    | add x y hx hy => simpa only [map_add] using! Submodule.add_mem _ hx hy
   · intro z hz
     change z ∈ I • (⊤ : Submodule S (S ⊗[R] P)) at hz
     refine Submodule.smul_induction_on hz ?_ ?_
@@ -31,7 +31,7 @@ theorem tensorIdealRange :
         refine ⟨(⟨a * s, I.mul_mem_right s ha⟩ : I.restrictScalars R) ⊗ₜ[R] x, ?_⟩
         simp only [LinearMap.rTensor_tmul, Submodule.subtype_apply,
           TensorProduct.smul_tmul', smul_eq_mul]
-      | add x y hx hy => simpa only [smul_add] using
+      | add x y hx hy => simpa only [smul_add] using!
           Submodule.add_mem _ hx hy
     · intro x y hx hy
       exact Submodule.add_mem _ hx hy

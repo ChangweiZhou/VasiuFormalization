@@ -25,7 +25,7 @@ theorem square_endpoint_transport (e : X ⟶ P) (t : P ⟶ Q)
   have hs := congrArg
     (fun E => ((pullback e).mapIso (endpoint t p q ht M)).symm ≪≫ E)
     (square_endpoints e t h d p q a b he ht ha hb hab M)
-  simpa only [← Iso.trans_assoc, Iso.symm_self_id, Iso.refl_trans] using hs.symm
+  simpa only [← Iso.trans_assoc, Iso.symm_self_id, Iso.refl_trans] using! hs.symm
 
 
 end VasiuICM.ModulePullbackCoherence

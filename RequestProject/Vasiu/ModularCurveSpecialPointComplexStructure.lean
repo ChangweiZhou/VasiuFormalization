@@ -61,7 +61,7 @@ theorem mul_self_eq (R : Matrix (Fin 2) (Fin 2) ℝ) :
   simp only [map_add, map_sub, map_mul, map_pow, Polynomial.aeval_X, Polynomial.aeval_C] at h
   have h1 : R ^ 2 - (Matrix.trace R) • R +
       (Matrix.det R) • (1 : Matrix (Fin 2) (Fin 2) ℝ) = 0 := by
-    simpa [Algebra.algebraMap_eq_smul_one, smul_mul_assoc] using h
+    simpa [Algebra.algebraMap_eq_smul_one, smul_mul_assoc] using! h
   rw [pow_two] at h1
   linear_combination (norm := module) h1
 

@@ -85,7 +85,7 @@ def genericFibreLocalEquiv : Localization.AtPrime q ≃ₐ[O[X]] Localization.At
     have hloc := IsLocalization.isLocalization_isLocalization_atPrime_isLocalization
       (constantDenominators O) (Localization.AtPrime (genericPrime O q hq))
         (genericPrime O q hq)
-    simpa only [genericPrime_comap O q hq] using hloc
+    simpa only [genericPrime_comap O q hq] using! hloc
   exact IsLocalization.algEquiv q.primeCompl _ _
 
 theorem genericFibreLocalEquiv_algebraMap (f : O[X]) :

@@ -24,7 +24,7 @@ theorem pointedMorphism_isMonHom
       ((Over.homMk f hf : A.toCommGroupSchemeOver.overObj ⟶ H.overObj) ⊗ₘ
         (Over.homMk f hf : A.toCommGroupSchemeOver.overObj ⟶ H.overObj)).left ≫ H.mul
     rw [Over.tensorHom_left]
-    simpa only [pullback.map,Category.comp_id] using
+    simpa only [pullback.map,Category.comp_id] using!
       A.pointed_morphism_multiplication_compatibility H f hf hpoint
 
 def pointedGroupObjectIso

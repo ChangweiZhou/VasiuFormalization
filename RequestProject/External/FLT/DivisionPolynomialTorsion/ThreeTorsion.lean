@@ -15,7 +15,7 @@ theorem card_three_torsion_of_isAlgClosed
     [DecidableEq K] (W : WeierstrassCurve F) [W.IsElliptic]
     (h3 : (3 : K) ≠ 0) :
     Nat.card (Submodule.torsionBy ℤ (W.baseChange K).toAffine.Point (3 : ℤ)) = 9 := by
-  simpa using card_torsion_of_isAlgClosed W (n := 3) h3
+  simpa using! card_torsion_of_isAlgClosed W (n := 3) h3
 
 theorem three_nsmul_some_eq_zero_iff_eval_prePsi
     {F : Type*} [Field F] [DecidableEq F] (W : WeierstrassCurve F)

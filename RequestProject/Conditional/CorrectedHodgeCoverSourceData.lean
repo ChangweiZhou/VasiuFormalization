@@ -917,7 +917,7 @@ theorem comparison_isIso : comparison.IsIsomorphism := by
   have key : ∀ z : ℚ, hrid (comparison z) = z := by
     intro z
     rw [comparison_apply]
-    simpa using hrid.commutes z
+    simpa using! hrid.commutes z
   constructor
   · intro x y hxy
     have h := congrArg hrid hxy

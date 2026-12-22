@@ -39,7 +39,7 @@ theorem stageAtlasStructure_locallyOfFinitePresentation
   change LocallyOfFinitePresentation (Spec.map (CommRingCat.ofHom (algebraMap D (B (c i)))))
   apply (HasRingHomProperty.Spec_iff (P := @LocallyOfFinitePresentation)).mpr
   change (algebraMap D (B (c i))).FinitePresentation
-  simpa only [RingHom.finitePresentation_algebraMap] using
+  simpa only [RingHom.finitePresentation_algebraMap] using!
     (inferInstance : Algebra.FinitePresentation D (B (c i)))
 
 theorem stageAtlasGlued_quasiSeparatedSpace : QuasiSeparatedSpace (G).glued := by

@@ -102,7 +102,7 @@ theorem mixedTensorInfinitesimalAction_lie (a b : ℕ)
       (LinearMap.rTensorHom (TensorPower k b (Module.Dual k M)))
         ⁅tensorPowerInfinitesimalAction a X,
           tensorPowerInfinitesimalAction a Y⁆ := by
-    simpa [PX, PY] using
+    simpa [PX, PY] using!
       (rTensorHom_lie (V := TensorPower k b (Module.Dual k M))
         (tensorPowerInfinitesimalAction a X)
         (tensorPowerInfinitesimalAction a Y))
@@ -110,7 +110,7 @@ theorem mixedTensorInfinitesimalAction_lie (a b : ℕ)
       (LinearMap.lTensorHom (TensorPower k a M))
         ⁅dualTensorPowerInfinitesimalAction b X,
           dualTensorPowerInfinitesimalAction b Y⁆ := by
-    simpa [QX, QY] using
+    simpa [QX, QY] using!
       (lTensorHom_lie (U := TensorPower k a M)
         (V := TensorPower k b (Module.Dual k M))
         (dualTensorPowerInfinitesimalAction b X)

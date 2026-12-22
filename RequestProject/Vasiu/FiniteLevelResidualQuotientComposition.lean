@@ -49,7 +49,7 @@ include hπ hq in
       apply hcuniq c'
       apply hπ.hom_ext
       calc
-        π ≫ (q ≫ c') = a := by simpa only [Category.assoc] using hc'
+        π ≫ (q ≫ c') = a := by simpa only [Category.assoc] using! hc'
         _ = π ≫ b := hb.symm
 
 /-- Bundled form retains both literal quotient projections. -/

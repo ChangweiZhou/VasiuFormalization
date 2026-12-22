@@ -40,7 +40,7 @@ def sl2CoordLinearEquiv (R : Type u) [CommRing R] :
   left_inv X := by
     have htrace : X.1 0 0 + X.1 1 1 = 0 := by
       have h : Matrix.trace X.1 = 0 := X.2
-      simpa [Matrix.trace_fin_two] using h
+      simpa [Matrix.trace_fin_two] using! h
     have hdiag : -X.1 0 0 = X.1 1 1 := by
       calc
         -X.1 0 0 = -X.1 0 0 + (X.1 0 0 + X.1 1 1) := by rw [htrace, add_zero]
@@ -213,7 +213,7 @@ theorem conjugate_eq_self_of_representation_eq_one
   have hlinear := congrArg
     (LinearMap.GeneralLinearGroup.generalLinearEquiv R (sl2 R)) hmatrix
   have hlinear' : conjugationLinearEquiv g = 1 := by
-    simpa [representation] using hlinear
+    simpa [representation] using! hlinear
   exact DFunLike.congr_fun hlinear' X
 
 def E2 (R : Type u) [CommRing R] : sl2 R :=
@@ -236,7 +236,7 @@ theorem commute_of_conjugate_eq_self
   have hr := congrArg
     (fun M : Matrix (Fin 2) (Fin 2) R =>
       M * (g : Matrix (Fin 2) (Fin 2) R)) hv
-  simpa [conjugate, Matrix.mul_assoc] using hr
+  simpa [conjugate, Matrix.mul_assoc] using! hr
 
 theorem representation_eq_one_scalar
     {R : Type u} [CommRing R]
@@ -469,14 +469,14 @@ noncomputable def kernelHopfIdealOfField
       TensorProduct.map_injective_of_flat_flat e.toLinearMap e.toLinearMap
         (Ideal.kerLiftAlg_injective (f : A →ₐ[k] B))
         (Ideal.kerLiftAlg_injective (f : A →ₐ[k] B))
-    exact hinjective (by simpa [z] using hz)
+    exact hinjective (by simpa [z] using! hz)
   counit_zero := by
     intro a ha
     have hc := LinearMap.congr_fun
       (CoalgHomClass.counit_comp (R := k) f) a
     simp only [LinearMap.comp_apply, LinearMap.coe_coe] at hc
     rw [show f a = 0 from ha] at hc
-    simpa using hc.symm
+    simpa using! hc.symm
   antipode_mem := by
     intro a ha
     change (f : A →ₐ[k] B) (HopfAlgebra.antipode k a) = 0
@@ -484,7 +484,7 @@ noncomputable def kernelHopfIdealOfField
     simp only [LinearMap.comp_apply] at hS
     calc
       (f : A →ₐ[k] B) (HopfAlgebra.antipode k a) =
-          HopfAlgebra.antipode k ((f : A →ₐ[k] B) a) := by simpa using hS
+          HopfAlgebra.antipode k ((f : A →ₐ[k] B) a) := by simpa using! hS
       _ = 0 := by
         rw [show (f : A →ₐ[k] B) a = 0 from ha]
         exact map_zero (HopfAlgebra.antipode k)
@@ -630,7 +630,7 @@ theorem adjointQuotient_kernel_isCentral :
   have hrep : representation A
       (GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) ℚ h) = 1 := by
     rw [pointsMap_adjointBialgHom_matrix] at hmatrix
-    simpa using hmatrix
+    simpa using! hmatrix
   have hcenter := representation_eq_one_mem_center
     (GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) ℚ h) hrep
   apply (GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) ℚ).injective

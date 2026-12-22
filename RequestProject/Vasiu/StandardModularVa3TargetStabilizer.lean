@@ -293,7 +293,7 @@ def va3TargetComponentStabilizerDataH
         rw [hrange C']
         rw [map_one]
         rw [targetComponent_inclusion]
-        simpa using
+        simpa using!
           hrange (StandardModularLevelThreeGenericComponent.wholeSchemeComponent
             M.transferData.targetGenericShimuraVariety.carrier (Classical.arbitrary _))
       component_cover := by

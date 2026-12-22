@@ -34,7 +34,7 @@ theorem symplecticRepresentation_nontrivial (p : ℕ) (hp : p.Prime) :
   intro h
   apply rationalImaginaryPoint_ne_one
   exact (ModularCurveGoodLattice.embedding p hp).f_injective
-    (by simpa using h)
+    (by simpa using! h)
 
 /-- The upper unipotent subgroup is an actual nonzero root subgroup of the
 standard modular cover for the diagonal split torus. -/

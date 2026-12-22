@@ -75,7 +75,7 @@ include hΔ hw in
 private theorem cocone_inverse :
     psi3 (g a1) (g a3) (coconeX a1 a3 f) * f (inversePsi a1 a3) = 1 := by
   have h := congrArg f (psi_mul_inversePsi a1 a3)
-  simpa only [map_mul, map_one, cocone_psi a1 a3 p q hΔ hP f g hw] using h
+  simpa only [map_mul, map_one, cocone_psi a1 a3 p q hΔ hP f g hw] using! h
 
 include hΔ hw in
 private theorem cocone_X_equation :
@@ -140,7 +140,7 @@ theorem markedFibreDesc_y :
       map_ofNat, markedFibreDesc_base, markedFibreDesc_root] using h
   apply hK.mul_left_cancel
   have he := hd.trans (cocone_Y_equation a1 a3 p q hΔ hP f g hw).symm
-  simpa only [omega_linear, add_left_inj] using he
+  simpa only [omega_linear, add_left_inj] using! he
 
 /-- The universal map commutes with the entire original source localization. -/
 theorem markedFibreDesc_source :
@@ -189,7 +189,7 @@ theorem markedFibre_isPushout :
       change k.hom (algebraMap A (AffineMarkedFibreRing a1 a3 p) a) = s.inr a at h
       change k.hom (algebraMap A (AffineMarkedFibreRing a1 a3 p) a) =
         d (algebraMap A (AffineMarkedFibreRing a1 a3 p) a)
-      simpa only [d, markedFibreDesc_base] using h
+      simpa only [d, markedFibreDesc_base] using! h
     · have h := DFunLike.congr_fun (congrArg CommRingCat.Hom.hom hleft)
         (algebraMap (AffineCoordinateRing (curve a1 a3)) (TriplingAffineDomain a1 a3)
           (affineX (curve a1 a3)))
@@ -198,7 +198,7 @@ theorem markedFibre_isPushout :
           (affineX (curve a1 a3)))) = _ at h
       rw [fibreLocalizedEvaluation_source, fibreAffineEvaluation_x] at h
       change k.hom (fibreRoot a1 a3 p) = d (fibreRoot a1 a3 p)
-      simpa only [d, markedFibreDesc_root, coconeX] using h
+      simpa only [d, markedFibreDesc_root, coconeX] using! h
 
 end VasiuICM.WeierstrassCubic.Tripling
 #print axioms VasiuICM.WeierstrassCubic.Tripling.markedFibreDesc_source

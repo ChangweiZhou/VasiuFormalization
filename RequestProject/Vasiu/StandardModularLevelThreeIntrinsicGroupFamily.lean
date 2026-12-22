@@ -77,7 +77,7 @@ theorem existsUnique_originalIntrinsicMarkedGroupFamilyIso
     rw [hcoord]
     exact congrArg Subtype.val hg
   refine ⟨f, g, hL, hf, hg, ?_⟩
-  simpa only [hfirst, hsecond] using existsUnique_originalMarkedGroupFamilyIso R M
+  simpa only [hfirst, hsecond] using! existsUnique_originalMarkedGroupFamilyIso R M
 
 end VasiuICM.StandardModularIntegralLevelThree
 

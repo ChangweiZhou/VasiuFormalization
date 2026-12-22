@@ -79,7 +79,7 @@ theorem wittFinTwoBreuilIsogeny_exists_cokernelOperators :
     intro h
     have h0 := congrArg (MvPowerSeries.constantCoeff : S →+* WittVector p k) h
     exact (WittVector.irreducible (k := k) p).ne_zero
-      (by simpa only [map_natCast, map_zero] using h0)
+      (by simpa only [map_natCast, map_zero] using! h0)
   have hregular : IsSMulRegular Q0 (p : S) :=
     Module.Flat.isSMulRegular_of_isRegular (IsRegular.of_ne_zero hpS)
   have hinjg : Function.Injective g :=

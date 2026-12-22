@@ -36,7 +36,7 @@ theorem origin_target_equation (a b u v z : R)
     · change z * originH a b u v = 1
       rw [mul_comm, hz]
     · simp [Pi.smul_apply, smul_eq_mul, mul_comm]
-  simpa only [heq] using hscaled
+  simpa only [heq] using! hscaled
 
 #print axioms targetCurve_map
 #print axioms origin_target_equation

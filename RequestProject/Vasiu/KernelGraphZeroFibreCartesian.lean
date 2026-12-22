@@ -15,7 +15,7 @@ abbrev kernelZeroFibre := pullback q (z ≫ q)
 
 def kernelZeroFibreRelation : kernelZeroFibre q z ⟶ pullback q q :=
   pullback.lift (pullback.snd q (z ≫ q) ≫ z) (pullback.fst q (z ≫ q))
-    (by simpa only [Category.assoc] using (pullback.condition (f := q) (g := z ≫ q)).symm)
+    (by simpa only [Category.assoc] using! (pullback.condition (f := q) (g := z ≫ q)).symm)
 
 @[reassoc] theorem kernelZeroFibreRelation_fst :
     kernelZeroFibreRelation q z ≫ pullback.fst q q = pullback.snd q (z ≫ q) ≫ z :=
@@ -31,7 +31,7 @@ def kernelZeroFibreSection (i : I) : S ⟶ kernelZeroFibre q z :=
         _ = l i ≫ pullback.fst q q ≫ q :=
           (congrArg (fun f => l i ≫ f) (pullback.condition (f := q) (g := q))).symm
         _ = q := by rw [← Category.assoc,hf,Category.id_comp]
-    simpa only [Category.assoc,Category.id_comp] using congrArg (fun f => z ≫ f) hi)
+    simpa only [Category.assoc,Category.id_comp] using! congrArg (fun f => z ≫ f) hi)
 
 @[reassoc] theorem kernelZeroFibreSection_fst (i : I) :
     kernelZeroFibreSection q z l hf i ≫ pullback.fst q (z ≫ q) =
@@ -52,11 +52,11 @@ theorem kernelZeroFibreSection_isPullback (i : I) :
   have hfst (t : PullbackCone (kernelZeroFibreRelation q z) (l i)) :
       (t.fst ≫ pullback.snd q (z ≫ q)) ≫ z = t.snd := by
     have h := congrArg (fun f => f ≫ pullback.fst q q) t.condition
-    simpa only [Category.assoc,kernelZeroFibreRelation_fst,hf,Category.comp_id] using h
+    simpa only [Category.assoc,kernelZeroFibreRelation_fst,hf,Category.comp_id] using! h
   have hsnd (t : PullbackCone (kernelZeroFibreRelation q z) (l i)) :
       t.fst ≫ pullback.fst q (z ≫ q) = t.snd ≫ l i ≫ pullback.snd q q := by
     have h := congrArg (fun f => f ≫ pullback.snd q q) t.condition
-    simpa only [Category.assoc,kernelZeroFibreRelation_snd] using h
+    simpa only [Category.assoc,kernelZeroFibreRelation_snd] using! h
   refine ⟨⟨kernelZeroFibreSection_relation q z l hf i⟩,
     ⟨PullbackCone.IsLimit.mk _ (fun t => t.fst ≫ pullback.snd q (z ≫ q)) ?_ ?_ ?_⟩⟩
   · intro t
@@ -70,12 +70,12 @@ theorem kernelZeroFibreSection_isPullback (i : I) :
   · exact hfst
   · intro t m h₁ h₂
     have h := congrArg (fun f => f ≫ pullback.snd q (z ≫ q)) h₁
-    simpa only [Category.assoc,kernelZeroFibreSection_snd,Category.comp_id] using h
+    simpa only [Category.assoc,kernelZeroFibreSection_snd,Category.comp_id] using! h
 
 theorem kernelZeroFibreSection_range (i : I) :
     Set.range (kernelZeroFibreSection q z l hf i) =
       (kernelZeroFibreRelation q z) ⁻¹' Set.range (l i) := by
-  simpa only [Set.preimage_univ,Set.image_univ] using
+  simpa only [Set.preimage_univ,Set.image_univ] using!
     (Scheme.image_preimage_eq_of_isPullback
       (kernelZeroFibreSection_isPullback q z l hf i).flip Set.univ)
 

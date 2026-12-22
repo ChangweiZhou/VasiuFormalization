@@ -47,7 +47,7 @@ theorem cubicChartOriginalSectionMap_away_zero_surjective
   have ht := awayMap_surjective_comp_of_surjective
     (((Scheme.ΓSpecIso (.of (HomogeneousCubicChartRing F hF 2))).inv ≫ γ2.appTop).hom)
     (openRestrictionCoefficientIso U2.1).hom.hom hσ v hs
-  simpa only [cubicChartOriginalSectionMap,CommRingCat.hom_comp,RingHom.comp_assoc] using ht
+  simpa only [cubicChartOriginalSectionMap,CommRingCat.hom_comp,RingHom.comp_assoc] using! ht
 
 end VasiuICM
 #print axioms VasiuICM.cubicChartOriginalSectionMap_away_zero_surjective

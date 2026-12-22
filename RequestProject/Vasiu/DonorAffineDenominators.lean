@@ -129,7 +129,7 @@ theorem affine_exists_pow_smul_lift (f : Γ(X, U)) (s : Γ(F, X.basicOpen f)) :
     (hU.fromSpec_image_basicOpen f).symm (X.basicOpen_le f) (f ^ n) (e₁.inv s)
   change e₁.hom (f ^ n • e₁.inv s) =
     X.presheaf.map (homOfLE (X.basicOpen_le f)).op (f ^ n) • e₁.hom (e₁.inv s) at hs
-  simpa only [Iso.inv_hom_id_apply] using hs
+  simpa only [Iso.inv_hom_id_apply] using! hs
 
 include hU in
 /-- A section that vanishes on the actual distinguished open is killed by a power. -/
@@ -161,7 +161,7 @@ theorem affine_exists_pow_smul_eq_zero (f : Γ(X, U)) (t : Γ(F, U))
     have hr := congrArg (fun k : Γ(M, ⊤) ⟶ Γ(F, X.basicOpen f) ↦ k (e₀.inv t)) hres
     change e₁.hom (M.presheaf.map ρ (e₀.inv t)) =
       F.presheaf.map (homOfLE (X.basicOpen_le f)).op (e₀.hom (e₀.inv t)) at hr
-    simpa only [Iso.inv_hom_id_apply, ht, map_zero] using hr
+    simpa only [Iso.inv_hom_id_apply, ht, map_zero] using! hr
   letI := hloc
   obtain ⟨⟨_, n, rfl⟩, hn⟩ := (IsLocalizedModule.eq_zero_iff (.powers f)
     ((modulesSpecToSheaf.obj M).val.map ρ).hom).mp hz

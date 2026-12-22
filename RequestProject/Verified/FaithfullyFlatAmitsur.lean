@@ -127,7 +127,7 @@ theorem tmul_one_eq_one_tmul_iff (x : S) :
     x ⊗ₜ[R] (1 : S) = 1 ⊗ₜ[R] x ↔ ∃ r : R, algebraMap R S r = x := by
   have h := exact_amitsur R S x
   rw [dDiff_apply, sub_eq_zero] at h
-  simpa using h
+  simpa using! h
 
 /-- The element of `R` provided by the Amitsur equalizer is unique. -/
 theorem existsUnique_of_tmul_eq (x : S) (h : x ⊗ₜ[R] (1 : S) = 1 ⊗ₜ[R] x) :

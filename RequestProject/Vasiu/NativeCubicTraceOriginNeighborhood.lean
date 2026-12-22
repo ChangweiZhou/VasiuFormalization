@@ -41,7 +41,7 @@ theorem traceOriginRegularOpen_contains_origin {ι : Type v} [Finite ι]
       (originParameterInclusion W ≫ (affinePointTranslationIso W (P i)).hom) =
         (affinePointToSection W (P i)).val := by
     rw [← Category.assoc, originParameterOrigin_inclusion, ← yOriginSection_eq_zeroSection]
-    simpa only [affinePointToSection_zero, zero_add] using
+    simpa only [affinePointToSection_zero, zero_add] using!
       affinePointTranslationIso_on_point W (P i) 0
   have ha := congrArg (fun f : Spec (CommRingCat.of K) ⟶ projectiveScheme W => f a) hz
   change ((originParameterOrigin W ≫

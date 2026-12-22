@@ -31,7 +31,7 @@ open PeriodLatticeMarkedMatrixReduction WeierstrassCurve
     (Units.ne_zero C.u) (lattice_mem_variableChange C hC)
     (residualIntegerMatrix g) (residualIntegerMatrix h) (by
       intro j
-      simpa only [periodPair_ω₁, periodPair_ω₂, mul_one] using hmark j)
+      simpa only [periodPair_ω₁, periodPair_ω₂, mul_one] using! hmark j)
   rw [residualIntegerMatrix_map, residualIntegerMatrix_map] at hm
   apply Units.ext
   exact hm

@@ -9,14 +9,14 @@ variable {X P S Z : Scheme.{u}} (p : X ⟶ S) (q : P ⟶ S)
 
 def productTargetOpenMap : pullback p (V.ι ≫ q) ⟶ pullback p q :=
   pullback.lift (pullback.fst _ _) (pullback.snd _ _ ≫ V.ι)
-    (by simpa only [Category.assoc] using pullback.condition (f := p) (g := V.ι ≫ q))
+    (by simpa only [Category.assoc] using! pullback.condition (f := p) (g := V.ι ≫ q))
 
 theorem productTargetOpenMap_isPullback :
     IsPullback (productTargetOpenMap p q V) (pullback.snd p (V.ι ≫ q))
       (pullback.snd p q) V.ι := by
   have H : IsPullback (productTargetOpenMap p q V ≫ pullback.fst p q)
       (pullback.snd p (V.ι ≫ q)) p (V.ι ≫ q) := by
-    simpa only [productTargetOpenMap,pullback.lift_fst] using
+    simpa only [productTargetOpenMap,pullback.lift_fst] using!
       (IsPullback.of_hasPullback p (V.ι ≫ q))
   exact H.of_right (pullback.lift_snd ..) (IsPullback.of_hasPullback p q)
 
@@ -39,7 +39,7 @@ theorem productMapTargetRestriction_isPullback :
   have H : IsPullback
       (productMapTargetRestriction p q γ V ≫ pullback.snd p (V.ι ≫ q))
       ((γ ≫ pullback.snd p q) ⁻¹ᵁ V).ι V.ι (γ ≫ pullback.snd p q) := by
-    simpa only [productMapTargetRestriction,pullback.lift_snd] using
+    simpa only [productMapTargetRestriction,pullback.lift_snd] using!
       isPullback_morphismRestrict (γ ≫ pullback.snd p q) V
   exact H.of_right hc (productTargetOpenMap_isPullback p q V).flip
 

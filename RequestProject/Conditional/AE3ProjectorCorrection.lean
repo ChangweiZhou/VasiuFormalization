@@ -47,7 +47,7 @@ theorem projector_image_kernel_split
   · rw [← D.kernel_eq, LinearMap.mem_ker]
     have happ : D.projector (D.projector A) = D.projector A := by
       have h := LinearMap.congr_fun D.projector_idempotent A
-      simpa using h
+      simpa using! h
     simp [map_sub, happ]
 
 /-- **Exact source-facing kernel-triviality boundary in corrected AE.3.**

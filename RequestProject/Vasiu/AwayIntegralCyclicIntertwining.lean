@@ -25,7 +25,7 @@ theorem awayIntegralCyclic_intertwining :
     (awayIntegralLevelMatrixHom p hp g).val (awayIntegralLevelMatrixHom p hp g').val h
   have hi : weightedDiagonalTwo d * (awayIntegralLevelMatrixHom p hp g'⁻¹).val.val =
       (awayIntegralLevelMatrixHom p hp g⁻¹).val.val * weightedDiagonalTwo d := by
-    simpa only [map_inv] using hinv
+    simpa only [map_inv] using! hinv
   have hsquare : (weightedDiagonalTwo (d*d) : Matrix (Fin 2) (Fin 2) (RationalAwayFromPAdeleRing p hp)) =
       weightedDiagonalTwo d * weightedDiagonalTwo d := by
     ext a b
@@ -50,7 +50,7 @@ theorem awayIntegralCyclic_intertwining :
     infer_instance
   apply (cancel_epi T).1
   apply (cancel_mono T).1
-  simpa only [T, Category.assoc] using hpad
+  simpa only [T, Category.assoc] using! hpad
 
 end VasiuICM
 #print axioms VasiuICM.awayIntegralCyclic_intertwining

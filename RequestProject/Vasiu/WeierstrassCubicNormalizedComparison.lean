@@ -94,7 +94,7 @@ private theorem normalized_dehom_base (a : A) :
   simp only [dehomCubic_quotientMap, dehomogenize, MvPolynomial.eval₂Hom_C,
     RingHom.comp_apply]
   have h := (Ideal.Quotient.mkₐ A (affineIdeal W)).commutes a
-  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using h
+  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using! h
 
 theorem normalizedYZ_compare
     (P Q : Fin 3 → R) (s t : R)

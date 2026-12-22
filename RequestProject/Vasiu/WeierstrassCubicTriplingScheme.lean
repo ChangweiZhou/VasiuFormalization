@@ -31,7 +31,7 @@ theorem triplingChart_mem (i : Fin 2) :
 theorem triplingChartSource_mem (i : Fin 2) :
     triplingCoordinateHom a1 a3 (triplingChartElem a1 a3 i) ∈
       degree (curve a1 a3) 9 := by
-  simpa only [mul_one] using
+  simpa only [mul_one] using!
     triplingCoordinate_mem_degree a1 a3 1 _ (triplingChart_mem a1 a3 i)
 
 /-- The source chart inverts the corresponding degree-nine coordinate image. -/
@@ -80,7 +80,7 @@ theorem triplingAwayMap_ratio (i : Fin 3) :
       HomogeneousLocalization.Away.mk (degree (curve a1 a3))
         (triplingCoordinate_mem_degree a1 a3 1 _ (z_mem_degree (curve a1 a3)))
         1 (triplingCoordinateHom a1 a3 (coord (curve a1 a3) i))
-        (by simpa using (triplingCoordinate_mem_degree a1 a3 1 _
+        (by simpa using! (triplingCoordinate_mem_degree a1 a3 1 _
           (coord_mem_degree (curve a1 a3) i))) := by
   apply congrArg HomogeneousLocalization.mk
   apply NumDenSameDeg.ext

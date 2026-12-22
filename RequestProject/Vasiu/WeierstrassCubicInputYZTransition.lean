@@ -144,11 +144,11 @@ theorem inputYz_compare
   have hyc : g.comp (inputYzFromY W) = fy.comp (yChartToAffine W) := by
     ext a
     have h := DFunLike.congr_fun hya (yChartToAffine W a)
-    simpa only [RingHom.comp_apply, yAffineToChart_yChartToAffine] using h
+    simpa only [RingHom.comp_apply, yAffineToChart_yChartToAffine] using! h
   have hzc : g.comp (inputYzFromZ W) = fz.comp (chartToAffine W) := by
     ext a
     have h := DFunLike.congr_fun hza (chartToAffine W a)
-    simpa only [RingHom.comp_apply, affineToChart_chartToAffine] using h
+    simpa only [RingHom.comp_apply, affineToChart_chartToAffine] using! h
   simp only [yChartIso, Iso.trans_inv, Iso.symm_inv, Category.assoc]
   change Spec.map (CommRingCat.ofHom fy) ≫
       Spec.map (CommRingCat.ofHom (yChartToAffine W)) ≫

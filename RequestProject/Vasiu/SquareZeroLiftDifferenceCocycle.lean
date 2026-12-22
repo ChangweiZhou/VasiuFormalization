@@ -18,7 +18,7 @@ theorem squareZero_lift_action_independent (hI : I ^ 2 = ⊥)
     rw [← hI,pow_two]
     exact Ideal.mul_mem_mul
       (diffToIdealOfQuotientCompEq I f g e x).property y.property
-  exact sub_eq_zero.mp (by simpa only [sub_mul] using hz)
+  exact sub_eq_zero.mp (by simpa only [sub_mul] using! hz)
 
 theorem lift_difference_cocycle (f₀ f₁ f₂ : B →ₐ[R] C)
     (e₀₁ : (Ideal.Quotient.mkₐ R I).comp f₀ = (Ideal.Quotient.mkₐ R I).comp f₁)

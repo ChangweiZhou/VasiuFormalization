@@ -46,7 +46,7 @@ theorem isLocalizationAway_of_isFractionRing_of_irreducible
     field_simp
   exists_of_eq := by
     intro x y h
-    exact ⟨1, by simpa using IsFractionRing.injective R K h⟩
+    exact ⟨1, by simpa using! IsFractionRing.injective R K h⟩
 
 theorem solution
     (R : Type u) [CommRing R] [IsDomain R] [IsDiscreteValuationRing R]

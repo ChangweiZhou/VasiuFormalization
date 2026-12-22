@@ -30,7 +30,7 @@ theorem identity_section_mem_ideal_of_germ_nonunit
     apply top_unique
     intro y hy
     change A.one y ∈ U.1
-    simpa only [Subsingleton.elim y s] using hx
+    simpa only [Subsingleton.elim y s] using! hx
   rw [IdentityChart.sectionIdeal_eq_primeIdealOf A.one U V hpre s (by trivial)]
   rw [U.2.primeIdealOf_eq_map_closedPoint]
   change A.carrier.presheaf.germ U.1 (A.one s) _ b ∈
@@ -64,7 +64,7 @@ theorem identity_wholeChart_selected_stalkJet
   letI : IsIntegral A.carrier := A.carrier_isIntegral_of_field_of_relativeDimensionOne
   letI := A.identity_closedImmersion
   have hxclosed : IsClosed {A.one s} := by
-    simpa only [Set.image_singleton] using A.one.isClosedEmbedding.isClosedMap {s} isClosed_singleton
+    simpa only [Set.image_singleton] using! A.one.isClosedEmbedding.isClosedMap {s} isClosed_singleton
   have ht : ¬ IsUnit t := by
     apply (IsLocalRing.mem_maximalIdeal _).mp
     rw [htmax]
@@ -76,7 +76,7 @@ theorem identity_wholeChart_selected_stalkJet
   obtain ⟨hx', hcoord⟩ := RationalExtension.pullback_coordinate_of_stalk_alignment
     K (A.one s) t g halign
   rw [chartPolynomialScalar_X]
-  simpa only [hcoord] using ht
+  simpa only [hcoord] using! ht
 
 end VasiuICM.AbelianSchemeCore
 #print axioms VasiuICM.AbelianSchemeCore.identity_wholeChart_selected_stalkJet

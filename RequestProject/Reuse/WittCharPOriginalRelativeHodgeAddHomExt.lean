@@ -89,7 +89,7 @@ theorem wittCharPOriginalRelativeHodge_addHom_ext :
       have hm' := Submodule.smul_mem_smul (show κc z ∈ (RingHom.ker (wittCharPRestrictedConstantCoeff p B l ρB hB M hM)) from h0)
         (Submodule.mem_top : ringHomTensorTmul (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P 1 w ∈ (⊤ : Submodule (wittCharPRestrictedSubring p B l ρB hB M hM) (ringHomTensorCarrier (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P)))
       change ringHomTensorTmul (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P ((κc z)*1) w ∈ _ at hm'
-      simpa only [mul_one] using hm'
+      simpa only [mul_one] using! hm'
     exact ⟨⟨z ⊗ₜ[(wittCharPRestrictedSubring p A k ρA hA N hN)] w,hm⟩,rfl,hi0 z w h0 _ rfl⟩
   obtain ⟨q,hq,hqs⟩ := wittCharPOriginalArbitraryRelativeHodge_induction p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP hproj Good hz ha hg hi (h : ((wittRestrictedIdeal p B (RingHom.ker g)) ⊗[(wittCharPRestrictedSubring p A k ρA hA N hN)] P)) h.property
   have heq : q = h := Subtype.ext hq

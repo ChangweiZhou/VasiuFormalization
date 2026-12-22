@@ -652,7 +652,7 @@ theorem IsVectorGroup.of_baseChange_isIso
         (pullback.snd G.hom G.hom ≫ a)
         (by
           simp only [Category.assoc, ha]
-          simpa only [Category.assoc] using
+          simpa only [Category.assoc] using!
             congrArg (fun k => k ≫ inv g) (pullback.condition :
               pullback.fst G.hom G.hom ≫ G.hom =
                 pullback.snd G.hom G.hom ≫ G.hom))
@@ -707,7 +707,7 @@ theorem IsVectorGroup.of_baseChange_isIso
             rw [hcc]
       _ = prodMap (G := G) (H := VectorGroup.affineSpaceGroup n S) hq ≫
             VectorGroup.add n S := by
-            simpa only [Category.assoc] using
+            simpa only [Category.assoc] using!
               congrArg (fun z => z ≫ VectorGroup.add n S) hprod
 
 /-- **Vector groups are stable under products.** -/

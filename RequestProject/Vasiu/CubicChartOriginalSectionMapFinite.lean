@@ -18,7 +18,7 @@ theorem cubicChartOriginalSectionMap_finite
   have hψ : ψ.appTop.hom.Finite := ψ.finite_app ⊤ (isAffineOpen_top _)
   have hW : (openRestrictionCoefficientIso W).hom.hom.Finite :=
     RingHom.Finite.of_surjective _ (ConcreteCategory.bijective_of_isIso _).2
-  simpa only [cubicChartOriginalSectionMap,CommRingCat.hom_comp] using
+  simpa only [cubicChartOriginalSectionMap,CommRingCat.hom_comp] using!
     (hW.comp hψ).comp hΓ
 
 /-- This explicit toAlgebra action is exactly the one used by finite-module

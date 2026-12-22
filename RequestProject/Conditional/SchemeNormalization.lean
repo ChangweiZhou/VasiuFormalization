@@ -586,7 +586,7 @@ theorem normalizationDesc_isIso_of_isNormalization_id
           have hjinv : j ≫ inv j.fromNormalization = j.toNormalization := by
             apply (cancel_mono j.fromNormalization).mp
             simp [Category.assoc]
-          simpa only [s, Category.assoc] using
+          simpa only [s, Category.assoc] using!
             congrArg (fun z => z ≫ b) hjinv
         _ = f.toNormalization := hb_to
         _ = f.toNormalization ≫ 𝟙 f.normalization := by simp
@@ -656,7 +656,7 @@ theorem normalizationMorphism_isIso_of_isIntegrallyClosed
     constructor
     · intro x y hxy
       have := congrArg e hxy
-      simpa using this
+      simpa using! this
     · intro y
       refine ⟨e y, ?_⟩
       apply e.injective

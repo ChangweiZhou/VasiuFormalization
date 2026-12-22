@@ -25,7 +25,7 @@ theorem schemePatchPairLeftOriginalMap_cartesian (a b : P) :
       (pullback.snd (pullback.snd (M a).model.hom (W.schemePatchBaseMap D a)) (W.schemePairLeftBase D a b)) (W.schemePairFullMap D a b) := by
   apply LiteralSchemeLift.doubleLift_cartesian
   have hs : ((W.schemePairFullMap D a b) ≫ (W.schemePairLeftBase D a b)) ≫ (W.schemePatchBaseMap D a) = (Spec.map (CommRingCat.ofHom (actualLocalizedFullProductLeft R i (s a) (s b)))) ≫ actualLocalizedFullToRefined R i (s a) (M a).atlas.model.modelStage (M a).atlas.model.refinement (M a).refinement := by
-    simpa only [Category.assoc] using W.schemePairLeft_full_patch_square D a b
+    simpa only [Category.assoc] using! W.schemePairLeft_full_patch_square D a b
   rw [hs]
   exact (SameOriginalPatch.restriction_isPullback A.toCommGroupSchemeOver
     (uPair a b) (uP a) (Spec.map (CommRingCat.ofHom (actualLocalizedFullProductLeft R i (s a) (s b)))) (hleft a b)).paste_horiz (M a).original_isPullback

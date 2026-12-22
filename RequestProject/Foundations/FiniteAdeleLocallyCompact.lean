@@ -67,7 +67,7 @@ theorem locallyCompactSpace_adicCompletion_rat (v : HeightOneSpectrum ℤ) :
     refine ⟨fun x =>
       ⟨x +ᵥ (v.adicCompletionIntegers ℚ : Set (v.adicCompletion ℚ)), hC.vadd x, ?_⟩⟩
     refine (hO.vadd x).mem_nhds ?_
-    simpa using Set.vadd_mem_vadd_set (a := x) (zero_mem (v.adicCompletionIntegers ℚ))
+    simpa using! Set.vadd_mem_vadd_set (a := x) (zero_mem (v.adicCompletionIntegers ℚ))
   infer_instance
 
 /-- **The finite adele ring of `ℚ` is locally compact.**  This is the ported

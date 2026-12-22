@@ -25,7 +25,7 @@ theorem filteredCubic_chartTwo_coordinate_mem_of_zero_mem
       one_pow,mul_zero,zero_mul,sub_zero,zero_sub,neg_eq_zero] using hh
   apply p.isPrime.mem_of_pow_mem 3
   apply Ideal.Quotient.eq_zero_iff_mem.mp
-  simpa only [map_pow] using hu
+  simpa only [map_pow] using! hu
 
 /-- D(v) is the chart-zero overlap. Any Nakayama neighborhood r≡1 mod(u,v)
 together with D(v) covers the whole literal chart-two spectrum. -/
@@ -50,7 +50,7 @@ theorem filteredCubic_chartTwo_basicOpen_cover
       · exact hu
       · exact Set.mem_singleton_iff.mp hb ▸ hv
     have h1 : (1 : B) ∈ p.asIdeal := by
-      simpa only [sub_sub_cancel] using p.asIdeal.sub_mem hrp (hJ hr)
+      simpa only [sub_sub_cancel] using! p.asIdeal.sub_mem hrp (hJ hr)
     exact p.isPrime.one_notMem h1
   · exact Or.inl hv
 

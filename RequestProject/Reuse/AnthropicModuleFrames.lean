@@ -134,10 +134,10 @@ theorem isFrameOn_of_forall_exists_basis_one
   constructor
   · intro a a' h
     have h' := congrArg (fun x => b.repr x 0) h
-    simpa using h'
+    simpa using! h'
   · intro x
     refine ⟨b.repr x 0, ?_⟩
-    simpa only [Fin.sum_univ_one] using b.sum_repr x
+    simpa only [Fin.sum_univ_one] using! b.sum_repr x
 
 end AlgebraicGeometry.Scheme.Modules
 end

@@ -39,10 +39,10 @@ theorem affineAutSections_invariant_torsorMap_surjective
     have ho : (ρ g⁻¹).hom.left ≫ p = p := Over.w (ρ g⁻¹).hom
     rw [← hb,← Category.assoc,hm,Category.assoc,ho]
   let a (g : G) := pullback.lift (𝟙 _) (m g)
-    (by simpa only [Category.id_comp] using (hmo g).symm)
+    (by simpa only [Category.id_comp] using! (hmo g).symm)
   let J := pullback.map q q p p X.isoSpec.inv X.isoSpec.inv (𝟙 _)
-    (by simpa only [Category.comp_id] using hb.symm)
-    (by simpa only [Category.comp_id] using hb.symm)
+    (by simpa only [Category.comp_id] using! hb.symm)
+    (by simpa only [Category.comp_id] using! hb.symm)
   have hJ (g : G) : a g ≫ J = X.isoSpec.inv ≫ l g⁻¹ := by
     apply pullback.hom_ext
     · simp only [a,J,Category.assoc,pullback.map,pullback.lift_fst,pullback.lift_fst_assoc,

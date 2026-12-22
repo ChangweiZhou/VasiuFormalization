@@ -32,12 +32,12 @@ theorem identityDivisorNumerator_localization_zero
   have hoff : x ∉ Set.range A.one.base := by
     rintro ⟨s',hs'⟩
     apply hne
-    simpa only [Subsingleton.elim s' s] using hs'.symm
+    simpa only [Subsingleton.elim s' s] using! hs'.symm
   apply E.injective
   rw [map_zero, hE]
   apply Ideal.Quotient.eq_zero_iff_mem.mpr
   have hm := A.identityDivisorNumerator_germ_mem_span_off_identity n W b hb a x hxW hoff
-  simpa only [Ideal.map_span, Set.image_singleton, map_pow] using hm
+  simpa only [Ideal.map_span, Set.image_singleton, map_pow] using! hm
 
 theorem identityDivisorNumerator_selected_support
     (s : Spec (.of K)) (W : A.carrier.affineOpens) (hx : A.one s ∈ W.1)
@@ -56,14 +56,14 @@ theorem identityDivisorNumerator_selected_support
     infer_instance
   letI : IsClosedImmersion A.one := IsClosedImmersion.of_comp A.one A.hom
   have hxclosed : IsClosed {A.one s} := by
-    simpa only [Set.image_singleton] using A.one.isClosedEmbedding.isClosedMap {s} isClosed_singleton
+    simpa only [Set.image_singleton] using! A.one.isClosedEmbedding.isClosedMap {s} isClosed_singleton
   letI : q.IsMaximal := W.2.primeIdealOf_isMaximal_of_isClosed ⟨A.one s,hx⟩ hxclosed
   let V : (Spec (.of K)).affineOpens := ⟨⊤,isAffineOpen_top _⟩
   have hpre : A.one ⁻¹ᵁ W.1 = V.1 := by
     apply top_unique
     intro y hy
     change A.one y ∈ W.1
-    simpa only [Subsingleton.elim y s] using hx
+    simpa only [Subsingleton.elim y s] using! hx
   have hbq : b ∈ q := by
     change b ∈ (W.2.primeIdealOf ⟨A.one s,hx⟩).asIdeal
     rw [← IdentityChart.sectionIdeal_eq_primeIdealOf A.one W V hpre s (by trivial)]
@@ -74,7 +74,7 @@ theorem identityDivisorNumerator_selected_support
     exact Ideal.pow_mem_of_mem q hbq n hn)
   letI : (q.map (Ideal.Quotient.mk J)).IsMaximal :=
     Ideal.IsMaximal.map_of_surjective_of_ker_le Ideal.Quotient.mk_surjective
-      (by simpa only [Ideal.mk_ker] using hJq)
+      (by simpa only [Ideal.mk_ker] using! hJq)
   let q' : MaximalSpectrum (Γ(A.carrier,W.1) ⧸ J) :=
     ⟨q.map (Ideal.Quotient.mk J),inferInstance⟩
   apply selectedIdempotent_support _ q' e _ he heq

@@ -45,12 +45,12 @@ theorem modular_adelicEquivalent_iff
   · rintro ⟨q, k, hJ, ha⟩
     refine ⟨q, k, ?_, ?_⟩
     · exact congrArg Subtype.val hJ
-    · simpa only [modular_rationalPointToFiniteAdele] using ha
+    · simpa only [modular_rationalPointToFiniteAdele] using! ha
   · rintro ⟨q, k, hJ, ha⟩
     refine ⟨q, k, ?_, ?_⟩
     · apply Subtype.ext
       exact hJ
-    · simpa only [modular_rationalPointToFiniteAdele] using ha
+    · simpa only [modular_rationalPointToFiniteAdele] using! ha
 
 /-- Identity on representatives identifies the actual generic and modular
 adelic quotients without a chosen comparison of point sets. -/

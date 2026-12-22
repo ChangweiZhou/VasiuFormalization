@@ -67,7 +67,7 @@ theorem prodKerGraph_eq_torsion_of_geometric_enumeration [IsSeparated G.hom]
       exact heq
     have hs : (s i).1 y = (s j).1 z := by
       have hh := congrArg c heq'
-      simpa only [← Scheme.Hom.comp_apply, hc] using hh
+      simpa only [← Scheme.Hom.comp_apply, hc] using! hh
     exact (Set.disjoint_iff_forall_ne.mp (hdisj hij)) ⟨y, rfl⟩ ⟨z, rfl⟩ hs
   have hcovered : ∀ x : I.subscheme, ∃ i y,
       graphOver G.hom (P i).1 (P i).2 y = I.subschemeι x := by

@@ -41,10 +41,10 @@ theorem exists_map_eq_one_mul_eq_zero {A E : Type*} [CommRing A] [CommRing E] [A
       · simp [m]
       · simp [m]
     have := congr($hcomp (Algebra.FormallyUnramified.elem A E))
-    simpa [Algebra.FormallyUnramified.lmul_elem] using this
+    simpa [Algebra.FormallyUnramified.lmul_elem] using! this
   · have := congr(m $(Algebra.FormallyUnramified.one_tmul_sub_tmul_one_mul_elem
       (R := A) (S := E) y))
-    simpa [m, hy] using this
+    simpa [m, hy] using! this
 
 theorem exists_ker_map_eq_span {A E : Type*} [CommRing A] [CommRing E] [Algebra A E]
     (σ : E →ₐ[A] A) (h : E) (hh : σ h = 0)
@@ -60,17 +60,17 @@ theorem exists_ker_map_eq_span {A E : Type*} [CommRing A] [CommRing E] [Algebra 
     simp [hh])
   obtain ⟨e₀, he₁, he₂⟩ := exists_map_eq_one_mul_eq_zero σ'
   obtain ⟨u, rfl⟩ := Ideal.Quotient.mk_surjective e₀
-  have hσu : σ u = 1 := by simpa [σ'] using he₁
+  have hσu : σ u = 1 := by simpa [σ'] using! he₁
   refine ⟨u, fun huP => ?_, fun L _ _ _ => ?_⟩
   ·
     have h1u : 1 - u ∈ P := hP (by simp [RingHom.mem_ker, hσu])
-    exact Ideal.IsPrime.ne_top ‹_› (P.eq_top_of_isUnit_mem (by simpa using P.add_mem h1u huP)
+    exact Ideal.IsPrime.ne_top ‹_› (P.eq_top_of_isUnit_mem (by simpa using! P.add_mem h1u huP)
       isUnit_one)
   · apply le_antisymm
     · rw [Ideal.map_le_iff_le_comap]
       intro y hy
       have hyu : Ideal.Quotient.mk (Ideal.span {h}) y * Ideal.Quotient.mk (Ideal.span {h}) u = 0 :=
-        he₂ _ (by simpa [σ'] using hy)
+        he₂ _ (by simpa [σ'] using! hy)
       rw [← map_mul, Ideal.Quotient.eq_zero_iff_mem] at hyu
       obtain ⟨b, hb⟩ := Ideal.mem_span_singleton'.mp hyu
 
@@ -83,7 +83,7 @@ theorem exists_ker_map_eq_span {A E : Type*} [CommRing A] [CommRing E] [Algebra 
           rw [hb, map_mul, mul_assoc]
         _ = algebraMap E L y := by simp
     · rw [Ideal.span_le, Set.singleton_subset_iff]
-      exact Ideal.mem_map_of_mem _ (by simpa [RingHom.mem_ker] using hh)
+      exact Ideal.mem_map_of_mem _ (by simpa [RingHom.mem_ker] using! hh)
 
 theorem algebraMap_mem_nonZeroDivisors {E : Type*} [CommRing E] (M : Submonoid E)
     (L : Type*) [CommRing L] [Algebra E L] [IsLocalization M L] {h : E} (hh : h ∈ E⁰) :
@@ -107,10 +107,10 @@ theorem algebraMap_X_sub_C_mem_nonZeroDivisors {A E : Type*} [CommRing A] [CommR
     refine mem_nonZeroDivisors_iff_right.mpr fun q hq => ?_
     have : e q * (Polynomial.X - Polynomial.C φ) = 0 := by rw [← he, ← map_mul, hq, map_zero]
     rw [mul_comm, (Polynomial.monic_X_sub_C φ).mul_right_eq_zero_iff] at this
-    simpa using congr(e.symm $this)
+    simpa using! congr(e.symm $this)
   have hsm := Module.Flat.isSMulRegular_of_nonZeroDivisors (M := E) hreg
   refine mem_nonZeroDivisors_iff_right.mpr fun y hy => hsm ?_
-  simpa [Algebra.smul_def, mul_comm] using hy
+  simpa [Algebra.smul_def, mul_comm] using! hy
 
 noncomputable def quotientXSubCAlgEquiv (A : Type*) [CommRing A] (φ : A) :
     (MvPolynomial (Fin 1) A ⧸ Ideal.span {(X 0 - C φ : MvPolynomial (Fin 1) A)}) ≃ₐ[A] A :=
@@ -194,7 +194,7 @@ theorem section_local_equation {X T : Scheme.{u}} (p : X ⟶ T) [IsSeparated p]
     let q := p
     have hqG : ∀ y, q.base (G.base y) = y := fun y => by
       have := congrArg (fun k => k.base y) hσ₀
-      simpa using this
+      simpa using! this
     haveI : Smooth q := SmoothOfRelativeDimension.smooth (n := 1) (f := q)
 
     obtain ⟨W₁, hW₁, U₁, hU₁, hxU₁, e₁, hstd⟩ :=
@@ -202,7 +202,7 @@ theorem section_local_equation {X T : Scheme.{u}} (p : X ⟶ T) [IsSeparated p]
         (n := 1) (f := q) (G.base t₁)
     obtain ⟨g₁, hg₁C, hg₁⟩ := hstd.exists_etale_mvPolynomial
 
-    have ht₁W₁ : t₁ ∈ W₁ := by simpa [hqG] using (e₁ hxU₁ : q.base (G.base t₁) ∈ W₁)
+    have ht₁W₁ : t₁ ∈ W₁ := by simpa [hqG] using! (e₁ hxU₁ : q.base (G.base t₁) ∈ W₁)
     obtain ⟨b, hbW, ht₁b⟩ :=
       hW₁.exists_basicOpen_le ⟨t₁, (show t₁ ∈ G ⁻¹ᵁ U₁ from hxU₁)⟩ ht₁W₁
 
@@ -252,7 +252,7 @@ theorem section_local_equation {X T : Scheme.{u}} (p : X ⟶ T) [IsSeparated p]
         simp only [Category.assoc, ← Functor.map_comp]
         exact hmap _
       intro a
-      simpa [ρ, σ] using congr(($hcomp).hom a)
+      simpa [ρ, σ] using! congr(($hcomp).hom a)
     letI : Algebra Γ(T, T.basicOpen b) Γ(X, U₂) := ρ.toAlgebra
     let σₐ : Γ(X, U₂) →ₐ[Γ(T, T.basicOpen b)] Γ(T, T.basicOpen b) :=
       { σ with commutes' := hσρ }
@@ -361,7 +361,7 @@ theorem section_local_equation {X T : Scheme.{u}} (p : X ⟶ T) [IsSeparated p]
     obtain ⟨_, ⟨U, hU, rfl⟩, hxU, hUc⟩ :=
       X.isBasis_affineOpens.exists_subset_of_mem_open
         (show x ∈ (Set.range G.base)ᶜ from hx) G.isClosedEmbedding.isClosed_range.isOpen_compl
-    refine ⟨⟨U, hU⟩, 1, by simpa [Scheme.basicOpen_one] using hxU, 1, one_mem _, ?_⟩
+    refine ⟨⟨U, hU⟩, 1, by simpa [Scheme.basicOpen_one] using! hxU, 1, one_mem _, ?_⟩
     have hbot : G ⁻¹ᵁ (X.affineBasicOpen (1 : Γ(X, (⟨U, hU⟩ : X.affineOpens))) : X.Opens) = ⊥ :=
       eq_bot_iff.mpr fun y hy => (hUc (X.basicOpen_le (1 : Γ(X, U)) hy)) ⟨y, rfl⟩
     haveI := subsingleton_sections_bot T hbot

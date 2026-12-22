@@ -78,7 +78,7 @@ theorem range_idealTensorSmul :
     induction u with
     | zero => simp
     | tmul a m => exact Submodule.smul_mem_smul a.2 Submodule.mem_top
-    | add u₁ u₂ h₁ h₂ => simpa using Submodule.add_mem _ h₁ h₂
+    | add u₁ u₂ h₁ h₂ => simpa using! Submodule.add_mem _ h₁ h₂
   · refine Submodule.smul_le.2 fun a ha m _ => ⟨(⟨a, ha⟩ : 𝔞) ⊗ₜ[R] m, rfl⟩
 
 end MulMap
@@ -113,7 +113,7 @@ theorem range_idealTensorSmul_subtype (𝔞 : Ideal R) :
     induction u with
     | zero => simp
     | tmul a p =>
-        simpa using Submodule.smul_mem_smul a.2 p.2
+        simpa using! Submodule.smul_mem_smul a.2 p.2
     | add u₁ u₂ h₁ h₂ =>
         simp only [LinearMap.comp_apply, map_add] at h₁ h₂ ⊢
         exact Submodule.add_mem _ h₁ h₂
@@ -168,7 +168,7 @@ theorem flat_quotient_of_inf_smul_le [Module.Flat R N]
     apply hNinj
     rw [idealTensorSmul_lTensor_apply]
     rw [LinearMap.comp_apply, idealTensorSmul_lTensor_apply] at hu'
-    simpa [hx] using hu'
+    simpa [hx] using! hu'
   rw [← hueq, ← LinearMap.comp_apply, ← LinearMap.lTensor_comp]
   have : P.mkQ ∘ₗ P.subtype = 0 := by ext p; simp
   rw [this, LinearMap.lTensor_zero, LinearMap.zero_apply]

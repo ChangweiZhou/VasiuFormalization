@@ -17,7 +17,7 @@ theorem weierstrass_coordinateAlgHom_equation
     · apply RingHom.ext
       intro r
       change f (algebraMap R W.CoordinateRing r) = _
-      simpa only [RingHom.comp_apply,Polynomial.coe_eval₂RingHom,Polynomial.eval₂_C] using f.commutes r
+      simpa only [RingHom.comp_apply,Polynomial.coe_eval₂RingHom,Polynomial.eval₂_C] using! f.commutes r
     · simp only [RingHom.comp_apply,Polynomial.coe_eval₂RingHom,Polynomial.eval₂_X]
       rfl
   have hh := congrArg f (AdjoinRoot.eval₂_root W.polynomial)

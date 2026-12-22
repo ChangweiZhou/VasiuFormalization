@@ -18,7 +18,7 @@ variable {K R : Type u} [Field K] [CommRing R]
 def nativeTraceLocalKernelToGlobal :
     pullback (Spec.map (CommRingCat.ofHom θ) ≫ inputYChartInclusion V) (yOriginSection V) ⟶
       pullback g (yOriginSection V) :=
-  pullback.map _ _ _ _ j (𝟙 _) (𝟙 _) (by simpa using hj.symm) (by simp)
+  pullback.map _ _ _ _ j (𝟙 _) (𝟙 _) (by simpa using! hj.symm) (by simp)
 
 instance nativeTraceLocalKernelToGlobal_isOpenImmersion :
     IsOpenImmersion (nativeTraceLocalKernelToGlobal W V g j θ hj) := by

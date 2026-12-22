@@ -24,8 +24,8 @@ private def clearedCoveragePairInclusion :
       pullback (structureMorphism W) (structureMorphism W) :=
   pullback.map _ _ _ _ (affineChartInclusion W) (affineChartInclusion W)
     (𝟙 (Spec (CommRingCat.of A)))
-    (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
-    (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
 
 private instance clearedCoveragePairInclusion_isOpenImmersion :
     IsOpenImmersion (clearedCoveragePairInclusion W) := by

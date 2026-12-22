@@ -25,7 +25,7 @@ theorem awayIntegralSinglePositiveWord_encoding :
   have he := originalPositiveDegreeLimitMap_twoStageEncoding R f a
   have hh := congrArg (fun z => awayIntegralLevelOriginalLimitMap p hp hp5 L ≫ z ≫
     awayIntegralLevelOriginalLimitMap p hp hp5 U) he
-  simpa only [Category.assoc] using hh.symm
+  simpa only [Category.assoc] using! hh.symm
 
 theorem awayIntegralSinglePositiveWord_firstDegree_two_le (ha : 2≤a.val) :
     2≤(f*a).val := by

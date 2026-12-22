@@ -34,15 +34,15 @@ theorem nativeIntegral_unit_cFour_isMinimal (W : WeierstrassCurve R)
     have hp12 : ((v (C.u : K))⁻¹) ^ 12 ≤ 1 := pow_le_one₀ (show (0 : WithZero (Multiplicative ℤ)) ≤ (v (C.u : K))⁻¹ from bot_le) hu
     rw [WeierstrassCurve.variableChange_Δ, map_mul, map_pow,
       Units.val_inv_eq_inv_val, map_inv₀]
-    simpa only [one_mul] using mul_le_mul_of_nonneg_right hp12 (show (0 : WithZero (Multiplicative ℤ)) ≤ v (W.baseChange K).Δ from bot_le)
+    simpa only [one_mul] using! mul_le_mul_of_nonneg_right hp12 (show (0 : WithZero (Multiplicative ℤ)) ≤ v (W.baseChange K).Δ from bot_le)
   constructor
   refine ⟨?_, ?_⟩
-  · simpa only [one_smul] using (inferInstance : WeierstrassCurve.IsIntegral R (W.baseChange K))
+  · simpa only [one_smul] using! (inferInstance : WeierstrassCurve.IsIntegral R (W.baseChange K))
   · intro C hC _
     letI := hC
     change (WeierstrassCurve.valuation_Δ_aux R (C • W.baseChange K) : WithZero (Multiplicative ℤ)) ≤
       (WeierstrassCurve.valuation_Δ_aux R ((1 : WeierstrassCurve.VariableChange K) • W.baseChange K) : WithZero (Multiplicative ℤ))
-    simpa only [one_smul, WeierstrassCurve.valuation_Δ_aux_eq_of_isIntegral] using hbound C hC
+    simpa only [one_smul, WeierstrassCurve.valuation_Δ_aux_eq_of_isIntegral] using! hbound C hC
 
 #print axioms nativeIntegral_unit_cFour_isMinimal
 end VasiuICM

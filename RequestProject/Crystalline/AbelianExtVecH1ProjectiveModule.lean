@@ -306,7 +306,7 @@ theorem extensionKerMapBaseChange_comp_incl
       (ModuleVectorGroup.specAlg R R')).overHom ≫
       ((GroupSchemeHomOver.ofOverHom f).baseChangeHom
         (ModuleVectorGroup.specAlg R R')).overHom
-  simpa only [← GroupSchemeHomOver.overHom_comp] using
+  simpa only [← GroupSchemeHomOver.overHom_comp] using!
     congrArg GroupSchemeHomOver.overHom h1
 
 theorem kerMap_extensionHomBaseChange
@@ -485,7 +485,7 @@ theorem extClassBaseChange_universalClass_eq
     (hcoh : D.ExtClassCoherentBaseChange (R' := R') H' Θ') :
     D.extClassBaseChange (R' := R') D.representation.universalClass =
       Θ'.universalClass := by
-  simpa [ExtVecNaturalRepresentationLF.universalClass] using hcoh D.K.idHom
+  simpa [ExtVecNaturalRepresentationLF.universalClass] using! hcoh D.K.idHom
 
 /-- **The actual kernel comparison after scalar extension.**
 
@@ -561,7 +561,7 @@ theorem extVecRepresentationLocallyFree_universalExtensionBaseChange_of_extClass
       extClassLF Θ'.universalExtension :=
     hclass.trans Θ'.extClassLF_universalExtension.symm
   intro V
-  simpa only [hclass'] using
+  simpa only [hclass'] using!
     Θ'.extVecRepresentationLocallyFree_universalExtension V
 
 /-- **Coherent base change reduced to its Ext-class equation.**

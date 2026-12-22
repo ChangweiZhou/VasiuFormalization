@@ -22,7 +22,7 @@ theorem quotientLocalization_spec_isPullback
       (Spec.map (CommRingCat.ofHom (Ideal.Quotient.mk I))) := by
   letI := (Ideal.quotientMap J (algebraMap R S) hIJ).toAlgebra
   letI : IsLocalization ((Submonoid.powers r).map (Ideal.Quotient.mk I)) (S ⧸ J) := by
-    simpa only [Submonoid.map_powers] using
+    simpa only [Submonoid.map_powers] using!
       quotientMap_isLocalizationAway_of_eq r S I J hJ hIJ
   have hp := CommRingCat.isPushout_of_isLocalization
     (Ideal.Quotient.mk I) (Ideal.Quotient.mk J)

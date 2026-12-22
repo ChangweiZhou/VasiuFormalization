@@ -30,7 +30,7 @@ theorem powerSeries_uniformOrder_image_obstruction
   have hi' : p * u ≤ u + h.order.toNat := by
     have hi'' : p • (u : ℕ∞) ≤ (u : ℕ∞) + h.order := hi.trans (add_le_add hg le_rfl)
     rw [← heq] at hi''
-    simpa only [nsmul_eq_mul, ← Nat.cast_mul, ← Nat.cast_add, ENat.coe_le_coe] using hi''
+    simpa only [nsmul_eq_mul, ← Nat.cast_mul, ← Nat.cast_add, ENat.coe_le_coe] using! hi''
   have he' : h.order.toNat < p - 1 := by
     rw [← heq] at he
     exact ENat.coe_lt_coe.mp he

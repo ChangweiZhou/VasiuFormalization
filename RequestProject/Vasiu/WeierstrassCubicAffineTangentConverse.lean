@@ -154,7 +154,7 @@ theorem cleared_tangent_X_of_double_eq_inverse [W.IsElliptic]
     have h := RingHom.congr_fun hr (affineX W)
     change p (tangentNeighborhoodSumRingHom W (affineX W)) =
       f (affineNegationRingHom W (affineX W)) at h
-    simpa only [affineNegationRingHom_X] using h
+    simpa only [affineNegationRingHom_X] using! h
   rw [tangentNeighborhoodSumRingHom_X] at hx
   change p (tangentNeighborhoodSlope W ^ 2 +
     tangentNeighborhoodBaseMap W W.a₁ * tangentNeighborhoodSlope W -

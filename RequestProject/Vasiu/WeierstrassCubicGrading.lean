@@ -28,19 +28,19 @@ abbrev PolynomialRing := MvPolynomial (Fin 3) A
 theorem cubic_homogeneous : W.toProjective.polynomial.IsHomogeneous 3 := by
   have hx (i : Fin 3) := MvPolynomial.isHomogeneous_X A i
   have h1 : ((X (1 : Fin 3) : PolynomialRing (A := A)) ^ 2 * X 2).IsHomogeneous 3 := by
-    simpa using (hx 1).pow 2 |>.mul (hx 2)
+    simpa using! (hx 1).pow 2 |>.mul (hx 2)
   have h2 : (C W.a₁ * X 0 * X 1 * X 2 : PolynomialRing (A := A)).IsHomogeneous 3 := by
-    simpa [mul_assoc] using (((hx 0).mul (hx 1)).mul (hx 2)).C_mul W.a₁
+    simpa [mul_assoc] using! (((hx 0).mul (hx 1)).mul (hx 2)).C_mul W.a₁
   have h3 : (C W.a₃ * X 1 * X 2 ^ 2 : PolynomialRing (A := A)).IsHomogeneous 3 := by
-    simpa [mul_assoc] using ((hx 1).mul ((hx 2).pow 2)).C_mul W.a₃
+    simpa [mul_assoc] using! ((hx 1).mul ((hx 2).pow 2)).C_mul W.a₃
   have h4 : (X (0 : Fin 3) ^ 3 : PolynomialRing (A := A)).IsHomogeneous 3 := by
-    simpa using (hx 0).pow 3
+    simpa using! (hx 0).pow 3
   have h5 : (C W.a₂ * X 0 ^ 2 * X 2 : PolynomialRing (A := A)).IsHomogeneous 3 := by
-    simpa [mul_assoc] using (((hx 0).pow 2).mul (hx 2)).C_mul W.a₂
+    simpa [mul_assoc] using! (((hx 0).pow 2).mul (hx 2)).C_mul W.a₂
   have h6 : (C W.a₄ * X 0 * X 2 ^ 2 : PolynomialRing (A := A)).IsHomogeneous 3 := by
-    simpa [mul_assoc] using ((hx 0).mul ((hx 2).pow 2)).C_mul W.a₄
+    simpa [mul_assoc] using! ((hx 0).mul ((hx 2).pow 2)).C_mul W.a₄
   have h7 : (C W.a₆ * X 2 ^ 3 : PolynomialRing (A := A)).IsHomogeneous 3 := by
-    simpa using ((hx 2).pow 3).C_mul W.a₆
+    simpa using! ((hx 2).pow 3).C_mul W.a₆
   exact ((h1.add h2).add h3).sub (((h4.add h5).add h6).add h7)
 
 def cubicIdeal : Ideal (PolynomialRing (A := A)) :=
@@ -100,7 +100,7 @@ private theorem recompose_quotientSum (p : PolynomialRing (A := A)) :
   change _ = quotientMap W
     ((DirectSum.decompose (homogeneousSubmodule (Fin 3) A)).symm
       (DirectSum.decompose (homogeneousSubmodule (Fin 3) A) p)) at h'
-  simpa [quotientSum] using h'
+  simpa [quotientSum] using! h'
 
 private def quotientDecomposition : DirectSum.Decomposition (degree W) :=
   DirectSum.Decomposition.ofAddHom (degree W) (quotientDecompose W)

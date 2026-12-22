@@ -90,7 +90,7 @@ local instance traceRegularReadbackSourceIntegral (J : HodgeDomain) :
   let b := traceOpenBaseMap (model J) j
   have hlocal : (V.map b).toAffine.Equation X Y := by
     rw [WeierstrassCurve.Affine.equation_iff]
-    simpa only [V,model,WeierstrassCurve.map,map_zero,zero_mul,add_zero] using hA
+    simpa only [V,model,WeierstrassCurve.map,map_zero,zero_mul,add_zero] using! hA
   let l := Spec.map (CommRingCat.ofHom (negationAffineLift V b X Y hlocal)) ≫ affineChartInclusion V
   have hcomp : E.comp (negationAffineLift V b X Y hlocal) =
       nativeFunctionFieldCoordinateMap (model J) V
@@ -117,7 +117,7 @@ local instance traceRegularReadbackSourceIntegral (J : HodgeDomain) :
   obtain ⟨a,ha⟩ := exists_openSection_algebraPoint (model J) j (affinePointToSection (model J) Q) hQ
   obtain ⟨z,hz⟩ := uniformizationAddHom_surjective J Q
   have hs : Spec.map (CommRingCat.ofHom a.toRingHom) ≫ j =
-      (affinePointToSection (model J) (uniformizationAddHom J z)).val := by simpa only [hz] using ha
+      (affinePointToSection (model J) (uniformizationAddHom J z)).val := by simpa only [hz] using! ha
   have hcoords := fun k : Fin d => periodNativeRegularCoordinateReadback
     J j (t k) (hr k) a.toRingHom z hs
   have hnonkernel := positiveDiagonalPeriod_target_not_mem_of_all_shifts J d hd z
@@ -137,7 +137,7 @@ local instance traceRegularReadbackSourceIntegral (J : HodgeDomain) :
       (periodPair_discriminantNeZero (positiveDiagonalPeriodHodge J d hd)) hnonkernel
   rw [← ha,Category.assoc,hlocalread]
   have hpoint := coordinateLift_point_readback V b a.toRingHom X Y hlocal hns hb hax hay
-  simpa only [← hz,positiveDiagonalPeriodCurvePointHom_uniformization,he] using hpoint
+  simpa only [← hz,positiveDiagonalPeriodCurvePointHom_uniformization,he] using! hpoint
 
 end VasiuICM.StandardModularPeriodUniformization
 #print axioms VasiuICM.StandardModularPeriodUniformization.exists_positiveDiagonalNativeTrace_regular_readback

@@ -22,6 +22,6 @@ theorem localPrimeToResidueRoot_unique (ρ : A →+* k)
     exact htn hm
   have hzero : t*(x-y)=0 := by
     rw [show t*(x-y)=x^n-y^n from geom_sum₂_mul x y n, hp, sub_self]
-  exact sub_eq_zero.mp (hunit.mul_left_cancel (by simpa using hzero))
+  exact sub_eq_zero.mp (hunit.mul_left_cancel (by simpa using! hzero))
 
 end VasiuICM

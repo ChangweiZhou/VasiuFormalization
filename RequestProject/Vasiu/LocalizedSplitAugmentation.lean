@@ -22,7 +22,7 @@ theorem augmentationPrimeComplement_mapsToUnits
     (y : (RingHom.ker σ.toRingHom).primeCompl) : IsUnit (σ (y : C)) := by
   have hy : (y : C) ∉ RingHom.ker σ.toRingHom := y.property
   apply isUnit_iff_ne_zero.mpr
-  simpa only [RingHom.mem_ker] using hy
+  simpa only [RingHom.mem_ker] using! hy
 
 variable (L : Type*) [CommRing L] [Algebra C L] [Algebra B L]
   [IsScalarTower B C L] [IsLocalization.AtPrime L (RingHom.ker σ.toRingHom)]
@@ -42,7 +42,7 @@ theorem localizedSplitAugmentation_algebraMap (c : C) :
 /-- The original coefficient scalar inclusion is split by the extended augmentation. -/
 theorem localizedSplitAugmentation_scalar (b : B) :
     localizedSplitAugmentation σ L (algebraMap B L b) = b := by
-  simpa using (localizedSplitAugmentation σ L).commutes b
+  simpa using! (localizedSplitAugmentation σ L).commutes b
 
 /-- The actual local maximal ideal is the kernel of the extended augmentation. -/
 theorem localizedSplitAugmentation_ker [IsLocalRing L] :

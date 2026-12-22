@@ -34,7 +34,7 @@ def localHom : X.Modules where
     change TopCat.Presheaf.IsSheaf (localLinearHomAbPresheaf M N)
     apply (TopCat.Presheaf.isSheaf_iff_isSheaf_comp
       (CategoryTheory.forget AddCommGrpCat) (localLinearHomAbPresheaf M N)).2
-    simpa only [localLinearHomAbPresheaf_forget] using
+    simpa only [localLinearHomAbPresheaf_forget] using!
       localLinearHomPresheaf_isSheaf M N
 
 /-- The dual is an actual module sheaf on the original scheme. -/

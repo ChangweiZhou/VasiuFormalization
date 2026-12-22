@@ -112,7 +112,7 @@ theorem affinePointToOriginalSection_nsmul (n : ℕ) (P : (W.map f).toAffine.Poi
       (projectiveCommGroupScheme W).toAnthropicRelativeGroupLaw.nsmul
         (Spec.map (CommRingCat.ofHom f)) n (affinePointToOriginalSection W f P) := by
   induction n with
-  | zero => simpa only [zero_nsmul, RelativeGroupLaw.nsmul_zero] using
+  | zero => simpa only [zero_nsmul, RelativeGroupLaw.nsmul_zero] using!
       affinePointToOriginalSection_zero W f
   | succ n ih =>
     rw [succ_nsmul, affinePointToOriginalSection_add, ih, RelativeGroupLaw.nsmul_succ]

@@ -41,7 +41,7 @@ def ActualRawPairOverlap : Prop :=
             G'.one ≫ e.hom = H'.one ∧
             G'.inv ≫ e.hom = e.hom ≫ H'.inv ∧
             G'.mul ≫ e.hom = pullback.map G'.hom G'.hom H'.hom H'.hom
-              e.hom e.hom (𝟙 _) (by simpa using ho.symm) (by simpa using ho.symm) ≫ H'.mul
+              e.hom e.hom (𝟙 _) (by simpa using! ho.symm) (by simpa using! ho.symm) ≫ H'.mul
 
 /-- Direct reuse of the checked original overlap theorem. -/
 theorem actualRawPairOverlap :

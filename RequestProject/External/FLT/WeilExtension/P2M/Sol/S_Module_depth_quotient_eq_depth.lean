@@ -60,7 +60,7 @@ lemma Module.depth_le_krullDim_support [Nontrivial M] [Module.Finite R M] :
     rwa [Set.nonempty_coe_sort, Set.nonempty_iff_ne_empty,
       ne_eq, support_eq_empty_iff, not_subsingleton_iff_nontrivial]
   cases h : Order.krullDim (Module.support R M) with
-  | bot => simpa using Order.krullDim_nonneg.trans_eq h
+  | bot => simpa using! Order.krullDim_nonneg.trans_eq h
   | coe n =>
   cases n with
   | top => simp
@@ -108,7 +108,7 @@ lemma Module.depth_le_krullDim_support [Nontrivial M] [Module.Finite R M] :
         Module.mem_annihilator] at hz ⊢
       intro m
       apply hl.1
-      simpa [smul_comm x, mul_smul] using hz m)
+      simpa [smul_comm x, mul_smul] using! hz m)
     rw [h] at this
     replace this := (add_le_add (ringKrullDim_le_of_surjective f hf) le_rfl).trans this
     cases h : ringKrullDim (R ⧸ annihilator R (QuotSMulTop x M)) with
@@ -153,7 +153,7 @@ lemma isSMulRegular_iff_of_free {R M : Type*} [CommRing R] [AddCommGroup M] [Mod
   · intro H m n h
     have i : I := Nonempty.some inferInstance
     have := @H (m • b i) (n • b i) (by simp_all [← mul_smul])
-    simpa using congr(b.repr $this i)
+    simpa using! congr(b.repr $this i)
   · intro H m n h
     apply b.repr.injective
     ext i
@@ -257,7 +257,7 @@ lemma isSMulRegular_X : IsSMulRegular R⟦X⟧ (X : R⟦X⟧) := by
   intro f g h
   simp only [smul_eq_mul] at h
   ext n
-  simpa only [coeff_succ_X_mul] using congrArg (coeff (n + 1)) h
+  simpa only [coeff_succ_X_mul] using! congrArg (coeff (n + 1)) h
 
 lemma ker_constantCoeff : RingHom.ker (constantCoeff (R := R)) = Ideal.span {(X : R⟦X⟧)} := by
   ext f
@@ -334,7 +334,7 @@ lemma le_depth_of_isWeaklyRegular {s : List R} (hs : Sequence.IsWeaklyRegular R 
     (s.length : ℕ∞) + 1 ≤ Module.depth R⟦X⟧ R⟦X⟧ := by
   have key := Module.length_le_depth R⟦X⟧ R⟦X⟧ ((X : R⟦X⟧) :: s.map C)
     (isWeaklyRegular_X_cons_map_C hs) ?_
-  · simpa [add_comm] using key
+  · simpa [add_comm] using! key
   · rintro r hr
     rcases List.mem_cons.mp hr with rfl | hr
     · exact X_mem_maximalIdeal
@@ -358,7 +358,7 @@ lemma natCast_succ_le_depth {d : ℕ} (hd : (d : ℕ∞) ≤ Module.depth R R) :
   refine le_trans ?_ (le_depth_of_isWeaklyRegular R hs hs')
   have key : ((d + 1 : ℕ) : ℕ∞) ≤ ((s.length + 1 : ℕ) : ℕ∞) :=
     Nat.cast_le.mpr (Nat.succ_le_succ hlen)
-  simpa [Nat.cast_add] using key
+  simpa [Nat.cast_add] using! key
 
 end Depth
 
@@ -420,7 +420,7 @@ private lemma _root_.Module.depth_le_depth_of_ringEquiv {R S : Type*} [CommRing 
     rw [IsLocalRing.mem_maximalIdeal, mem_nonunits_iff]
     intro hu
     exact mem_nonunits_iff.mp ((IsLocalRing.mem_maximalIdeal a).mp (hs' a ha))
-      (by simpa using hu.map e.symm.toRingHom)
+      (by simpa using! hu.map e.symm.toRingHom)
 
 p2m_alias "P2MW.S_Module_depth_quotient_eq_depth.Module.depth_le_depth_of_ringEquiv" "Module.depth_le_depth_of_ringEquiv"
 
@@ -450,14 +450,14 @@ lemma of_isDiscreteValuationRing (𝓞 : Type*) [CommRing 𝓞] [IsDomain 𝓞]
       rw [show [π] = π :: ([] : List 𝓞) from rfl, Sequence.isWeaklyRegular_cons_iff]
       refine ⟨fun a b h ↦ mul_left_cancel₀ hπ.ne_zero ?_,
         (Sequence.isWeaklyRegular_iff_Fin _ _).mpr (fun i ↦ i.elim0)⟩
-      simpa only [smul_eq_mul] using h
+      simpa only [smul_eq_mul] using! h
     have hmem : ∀ r ∈ [π], r ∈ maximalIdeal 𝓞 := by
       intro r hr
       rw [List.mem_singleton] at hr
       subst hr
       rw [hπ.maximalIdeal_eq]
       exact Ideal.subset_span rfl
-    simpa using Module.length_le_depth 𝓞 𝓞 [π] hreg hmem
+    simpa using! Module.length_le_depth 𝓞 𝓞 [π] hreg hmem
 
 end IsCohenMacaulayOfDim
 p2m_reactivate "P2MW.S_Module_depth_quotient_eq_depth.Ws14Port.PowerSeries"
@@ -510,8 +510,8 @@ lemma Module.exists_isSMulRegular_of_depth_pos (h : 0 < Module.depth R M) :
 lemma Module.depth_pos_of_isSMulRegular {x : R} (hx : x ∈ maximalIdeal R)
     (hreg : IsSMulRegular M x) : 0 < Module.depth R M := by
   have h1 : (1 : ℕ∞) ≤ Module.depth R M := by
-    simpa using Module.length_le_depth R M [x]
-      ((Sequence.isWeaklyRegular_singleton_iff M x).mpr hreg) (by simpa using hx)
+    simpa using! Module.length_le_depth R M [x]
+      ((Sequence.isWeaklyRegular_singleton_iff M x).mpr hreg) (by simpa using! hx)
   exact zero_lt_one.trans_le h1
 
 lemma Module.depth_pos_iff_exists_isSMulRegular :
@@ -606,13 +606,13 @@ theorem IsLocalRing.exists_isSMulRegular_and_isSMulRegular_of_notMem_associatedP
       hxout (Set.biUnion_subset_biUnion_left (fun p hp =>
         Set.mem_insert_of_mem _ (Set.mem_union_left _ hp)) hx)
     rw [biUnion_associatedPrimes_eq_compl_regular R R] at hxnot
-    simpa only [Set.mem_compl_iff, Set.mem_setOf_eq, not_not] using hxnot
+    simpa only [Set.mem_compl_iff, Set.mem_setOf_eq, not_not] using! hxnot
   ·
     have hxnot : x ∉ ⋃ p ∈ associatedPrimes R M, (p : Set R) := fun hx =>
       hxout (Set.biUnion_subset_biUnion_left (fun p hp =>
         Set.mem_insert_of_mem _ (Set.mem_union_right _ hp)) hx)
     rw [biUnion_associatedPrimes_eq_compl_regular R M] at hxnot
-    simpa only [Set.mem_compl_iff, Set.mem_setOf_eq, not_not] using hxnot
+    simpa only [Set.mem_compl_iff, Set.mem_setOf_eq, not_not] using! hxnot
 
 end PrimeAvoidance
 p2m_reactivate "P2MW.S_Module_depth_quotient_eq_depth.Ws14Port.PowerSeries"
@@ -660,7 +660,7 @@ theorem Module.exists_isSMulRegular_and_isSMulRegular_of_depth_pos_of_isDomain
     (IsLocalRing.maximalIdeal_ne_bot_of_ringKrullDim_pos R hdim)
   refine Module.depth_pos_of_isSMulRegular R R hym ?_
   intro a b hab
-  exact mul_left_cancel₀ hy0 (by simpa only [smul_eq_mul] using hab)
+  exact mul_left_cancel₀ hy0 (by simpa only [smul_eq_mul] using! hab)
 
 theorem IsLocalRing.exists_isSMulRegular_and_isSMulRegular_of_isDiscreteValuationRing
     (𝓞 : Type*) [CommRing 𝓞] [IsDomain 𝓞] [IsDiscreteValuationRing 𝓞]
@@ -872,7 +872,7 @@ lemma exists_mem_maximalIdeal_isSMulRegular_isSMulRegular
     · exact hp.isPrime
     · exact hp.isPrime
   obtain ⟨p, hpmem, hple⟩ := (Ideal.subset_union_prime_finite hfin (f := id)
-    (I := maximalIdeal R) ⊥ ⊥ hprime).mp (by simpa using hsub)
+    (I := maximalIdeal R) ⊥ ⊥ hprime).mp (by simpa using! hsub)
 
   have hpprime : p.IsPrime := by
     rcases hpmem with hp | hp
@@ -1318,7 +1318,7 @@ theorem gate_dvr_maximalIdeal_notMem_associatedPrimes
     exact Ideal.subset_span rfl
   have hπreg : IsSMulRegular 𝓞 π := by
     intro a b hab
-    exact mul_left_cancel₀ hπ.ne_zero (by simpa only [smul_eq_mul] using hab)
+    exact mul_left_cancel₀ hπ.ne_zero (by simpa only [smul_eq_mul] using! hab)
   intro hmem
   exact Module.not_isAssociatedPrime_maximalIdeal_of_isSMulRegular hπm hπreg
     (AssociatedPrimes.mem_iff.mp hmem)
@@ -1501,7 +1501,7 @@ private lemma depth_le_ringKrullDim_quotient_aux (n : ℕ) :
     intro M _ _ _ p hp _
     have hprime : p.IsPrime := hp.isPrime
     have hnt : Nontrivial (R ⧸ p) := Ideal.Quotient.nontrivial_iff.mpr hprime.ne_top
-    simpa using ringKrullDim_nonneg_of_nontrivial (R := R ⧸ p)
+    simpa using! ringKrullDim_nonneg_of_nontrivial (R := R ⧸ p)
   | succ n IH =>
     intro M _ _ _ p hp hn
     have hprime : p.IsPrime := hp.isPrime

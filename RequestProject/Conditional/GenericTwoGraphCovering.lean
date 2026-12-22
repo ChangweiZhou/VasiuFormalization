@@ -191,6 +191,6 @@ theorem graphs_cover_of_generic_graphs_cover [IsDomain O] (nu : X ⟶ N)
   have hall := eq_univ_of_isClosed_of_dense_subset hAclosed hdense hsub
   intro z
   have hz : z ∈ A := hall ▸ Set.mem_univ z
-  simpa [hA] using hz
+  simpa [hA] using! hz
 
 end VasiuICM.FiniteGroupQuotient

@@ -149,7 +149,7 @@ theorem isLocalization_away_of_irreducible (π : R) (hπ : Irreducible π) : IsL
       _ = algebraMap R K (a * (v⁻¹ : Rˣ)) := by rw [hz, map_mul]
   exists_of_eq := by
     intro x y h
-    exact ⟨1, by simpa using (IsFractionRing.injective R K) h⟩
+    exact ⟨1, by simpa using! (IsFractionRing.injective R K) h⟩
 
 end Away
 
@@ -331,7 +331,7 @@ theorem NeronModelInfra.exists_forall_smoothnessDefect_le_of_smooth_pullback_snd
       Ideal.map (algebraMap R R') (IsLocalRing.maximalIdeal R) = IsLocalRing.maximalIdeal R' →
       ∀ a : Spec (CommRingCat.of R') ⟶ 𝒰.X i, a ≫ (𝒰.f i ≫ f) = Spec.map (CommRingCat.ofHom (algebraMap R R')) →
         smoothnessDefect (𝒰.f i ≫ f) a ≤ c := fun i =>
-    bound_of_isAffine K (𝒰.f i ≫ f) (by simpa only [specGenericFibreInclusion_eq] using hsm i)
+    bound_of_isAffine K (𝒰.f i ≫ f) (by simpa only [specGenericFibreInclusion_eq] using! hsm i)
   choose c hc using hb
   refine ⟨∑ i, c i, fun R' _ _ _ _ h x => ?_⟩
   obtain ⟨i, y, hy⟩ := 𝒰.exists_eq (x.1 (IsLocalRing.closedPoint R'))

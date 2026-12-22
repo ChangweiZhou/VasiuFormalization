@@ -21,7 +21,7 @@ theorem awayAdelicMatrix_represented_rational_factorization :
     awayAdelicMatrix_rational_diagonal_factorization p hp g
   refine ⟨a,b,d,ha,hb,hd,hap,hbp,hdp,awayIntegralMatrixToLevel p hp L,
     awayIntegralMatrixToLevel p hp U,?_⟩
-  simpa only [awayIntegralMatrixToLevel_matrix] using h
+  simpa only [awayIntegralMatrixToLevel_matrix] using! h
 
 end VasiuICM
 #print axioms VasiuICM.awayAdelicMatrix_represented_rational_factorization

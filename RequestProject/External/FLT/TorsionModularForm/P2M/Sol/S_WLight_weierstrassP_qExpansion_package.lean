@@ -94,7 +94,7 @@ section B2_lipschitz
 
 theorem summable_one_div_add_int_sq (w : ℂ) :
     Summable fun n : ℤ ↦ 1 / (w + n) ^ 2 := by
-  simpa [one_div] using EisensteinSeries.linear_right_summable w 1 (k := 2) le_rfl
+  simpa [one_div] using! EisensteinSeries.linear_right_summable w 1 (k := 2) le_rfl
 
 theorem tsum_one_div_add_int_sq_neg (w : ℂ) :
     ∑' n : ℤ, 1 / (-w + n) ^ 2 = ∑' n : ℤ, 1 / (w + n) ^ 2 := by
@@ -120,12 +120,12 @@ theorem lipschitz_two_of_im_pos {w : ℂ} (hw : 0 < w.im) :
 theorem lipschitz_two_of_im_neg {w : ℂ} (hw : w.im < 0) :
     ∑' n : ℤ, 1 / (w + n) ^ 2 =
       (2 * π * I) ^ 2 * ∑' m : ℕ, (m : ℂ) * cexp (-(2 * π * I * w)) ^ m := by
-  rw [← tsum_one_div_add_int_sq_neg, lipschitz_two_of_im_pos (w := -w) (by simpa using hw)]
+  rw [← tsum_one_div_add_int_sq_neg, lipschitz_two_of_im_pos (w := -w) (by simpa using! hw)]
   simp [mul_neg]
 
 theorem summable_nat_mul_cexp_pow {w : ℂ} (hw : 0 < w.im) :
     Summable fun m : ℕ ↦ (m : ℂ) * cexp (2 * π * I * w) ^ m := by
-  simpa using summable_pow_mul_cexp 1 1 ⟨w, hw⟩
+  simpa using! summable_pow_mul_cexp 1 1 ⟨w, hw⟩
 
 theorem cexp_two_pi_I_mul_ne_one {x : ℂ} (hx : x ∈ Complex.integerComplement) :
     cexp (2 * π * I * x) ≠ 1 := by
@@ -134,20 +134,20 @@ theorem cexp_two_pi_I_mul_ne_one {x : ℂ} (hx : x ∈ Complex.integerComplement
   have h2 : (2 * π * I : ℂ) ≠ 0 := by simp [Real.pi_ne_zero, I_ne_zero]
   have : x = n := by
     have := congrArg (· / (2 * π * I)) hn
-    simpa [mul_div_assoc, div_self h2, mul_comm] using this
+    simpa [mul_div_assoc, div_self h2, mul_comm] using! this
   exact hx ⟨n, this.symm⟩
 
 theorem lipschitz_two_closed_of_im_pos {x : ℂ} (hx : 0 < x.im) :
     ∑' n : ℤ, 1 / (x + n) ^ 2 =
       (2 * π * I) ^ 2 * (cexp (2 * π * I * x) / (1 - cexp (2 * π * I * x)) ^ 2) := by
   rw [lipschitz_two_of_im_pos hx, tsum_coe_mul_geometric_of_norm_lt_one]
-  simpa using UpperHalfPlane.norm_exp_two_pi_I_lt_one ⟨x, hx⟩
+  simpa using! UpperHalfPlane.norm_exp_two_pi_I_lt_one ⟨x, hx⟩
 
 theorem lipschitz_two_closed_of_im_neg {x : ℂ} (hx : x.im < 0) :
     ∑' n : ℤ, 1 / (x + n) ^ 2 =
       (2 * π * I) ^ 2 * (cexp (2 * π * I * x) / (1 - cexp (2 * π * I * x)) ^ 2) := by
   have hr : ‖cexp (-(2 * π * I * x))‖ < 1 := by
-    simpa [mul_neg] using UpperHalfPlane.norm_exp_two_pi_I_lt_one ⟨-x, by simpa using hx⟩
+    simpa [mul_neg] using! UpperHalfPlane.norm_exp_two_pi_I_lt_one ⟨-x, by simpa using! hx⟩
   have hq0 : cexp (2 * π * I * x) ≠ 0 := Complex.exp_ne_zero _
   have hq1 : 1 - cexp (2 * π * I * x) ≠ 0 := by
     intro h0
@@ -274,7 +274,7 @@ theorem lipschitz_two_closed {x : ℂ} (hx : x ∈ Complex.integerComplement) :
 theorem summable_one_div_sub_int_sq (w : ℂ) :
     Summable fun n : ℤ ↦ 1 / (w - n) ^ 2 := by
   refine (Equiv.neg ℤ).summable_iff.mp ?_
-  simpa [Function.comp_def, sub_eq_add_neg] using summable_one_div_add_int_sq w
+  simpa [Function.comp_def, sub_eq_add_neg] using! summable_one_div_add_int_sq w
 
 theorem tsum_int_one_div_sq : ∑' n : ℤ, 1 / ((n : ℂ)) ^ 2 = (π : ℂ) ^ 2 / 3 := by
   have h := two_mul_riemannZeta_eq_tsum_int_inv_pow_of_even (k := 2) le_rfl even_two
@@ -293,14 +293,14 @@ theorem tsum_row_split (z l₀ : ℂ) :
       ∑' d : ℤ, 1 / ((z - l₀) + d) ^ 2 - ∑' d : ℤ, 1 / (l₀ + d) ^ 2 := by
   rw [Summable.tsum_sub _ (summable_one_div_add_int_sq l₀), ← tsum_one_div_sub_int_sq (z - l₀)]
   · exact congrArg₂ _ (tsum_congr fun d ↦ by ring_nf) rfl
-  · simpa [sub_sub] using summable_one_div_sub_int_sq (z - l₀)
+  · simpa [sub_sub] using! summable_one_div_sub_int_sq (z - l₀)
 
 theorem tsum_row_zero (z : ℂ) :
     ∑' d : ℤ, (1 / (z - d) ^ 2 - 1 / ((d : ℂ)) ^ 2) =
       ∑' d : ℤ, 1 / (z + d) ^ 2 - (π : ℂ) ^ 2 / 3 := by
   rw [Summable.tsum_sub (summable_one_div_sub_int_sq z), tsum_one_div_sub_int_sq,
     tsum_int_one_div_sq]
-  simpa [one_div] using EisensteinSeries.linear_right_summable (0 : ℂ) 1 (k := 2) le_rfl
+  simpa [one_div] using! EisensteinSeries.linear_right_summable (0 : ℂ) 1 (k := 2) le_rfl
 
 theorem lipschitz_two_of_im_neg' {w : ℂ} (hw : w.im < 0) :
     ∑' n : ℤ, 1 / (w + n) ^ 2 =
@@ -345,10 +345,10 @@ theorem lipschitz_row_pair {z τ : ℂ} (hτ : 0 < τ.im) (hz₁ : -τ.im < z.im
     simp only [Complex.mul_im, Complex.neg_re, Complex.neg_im, Complex.natCast_re,
       Complex.natCast_im, neg_zero, zero_mul, add_zero]
     linarith
-  have sA := summable_nat_mul_cexp_pow (w := -(z - c * τ)) (by simpa using hA)
+  have sA := summable_nat_mul_cexp_pow (w := -(z - c * τ)) (by simpa using! hA)
   have sB := summable_nat_mul_cexp_pow hB
   have sC := summable_nat_mul_cexp_pow hC
-  have sD := summable_nat_mul_cexp_pow (w := -((-(c : ℂ)) * τ)) (by simpa using hD)
+  have sD := summable_nat_mul_cexp_pow (w := -((-(c : ℂ)) * τ)) (by simpa using! hD)
   rw [lipschitz_two_of_im_neg' hA, lipschitz_two_of_im_pos hB, lipschitz_two_of_im_pos hC,
     lipschitz_two_of_im_neg' hD, ← mul_sub, ← mul_sub, ← mul_add, ← sA.tsum_sub sB,
     ← sC.tsum_sub sD, ← (sA.sub sB).tsum_add (sC.sub sD)]
@@ -382,7 +382,7 @@ theorem lipschitz_rows_qExpansion {z τ : ℂ} (hτ : 0 < τ.im) (hz₁ : -τ.im
   have h4 : Summable fun c : ℕ+ ↦
       (∑' d : ℤ, 1 / ((z - ((-(c : ℤ) : ℤ) : ℂ) * τ) + d) ^ 2) -
         ∑' d : ℤ, 1 / (((-(c : ℤ) : ℤ) : ℂ) * τ + d) ^ 2 :=
-    hS.comp_injective (f := fun c ↦ _) fun a b h ↦ by simpa using h
+    hS.comp_injective (f := fun c ↦ _) fun a b h ↦ by simpa using! h
   rw [tsum_int_eq_zero_add_tsum_pnat hS, add_assoc, ← h3.tsum_add h4]
   simp only [Int.cast_zero, zero_mul, sub_zero, zero_add]
   rw [lipschitz_row_zero hz, mul_add _ _ (∑' c : ℕ+, _), ← tsum_mul_left]
@@ -405,11 +405,11 @@ def periodPairOfTau (τ : ℍ) : PeriodPair where
   indep := LinearIndependent.pair_iff.mpr fun s t hst ↦ by
     have him : s * (τ : ℂ).im = 0 := by
       have := congrArg Complex.im hst
-      simpa [Complex.add_im, Complex.smul_im, smul_eq_mul] using this
+      simpa [Complex.add_im, Complex.smul_im, smul_eq_mul] using! this
     have hs : s = 0 :=
       (mul_eq_zero.mp him).resolve_right (UpperHalfPlane.coe_im τ ▸ τ.im_ne_zero)
     subst hs
-    simpa using hst
+    simpa using! hst
 
 @[scoped simp] lemma periodPairOfTau_ω₁ (τ : ℍ) : (periodPairOfTau τ).ω₁ = (τ : ℂ) := rfl
 @[scoped simp] lemma periodPairOfTau_ω₂ (τ : ℍ) : (periodPairOfTau τ).ω₂ = 1 := rfl
@@ -846,7 +846,7 @@ theorem solution :
     constructor
     · intro τ
       rw [hLeq τ]
-      simpa only [zetaN, qN, wpTail] using weierstrassP_torsionPt_eq_tsum_prod τ ha₁ ha₂ h0
+      simpa only [zetaN, qN, wpTail] using! weierstrassP_torsionPt_eq_tsum_prod τ ha₁ ha₂ h0
     · have hfun : (fun τ : ℍ => PeriodPair.weierstrassP (L τ) (((a₁ : ℂ) * τ + a₂) / N)) =
           wpTorsion N a₁ a₂ := funext fun τ => by rw [wpTorsion, hLeq τ]
       rw [hfun]

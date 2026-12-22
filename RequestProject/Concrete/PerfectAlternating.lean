@@ -129,15 +129,15 @@ theorem standardSymplecticOn_isPerfectAlternating :
   · intro x y hxy
     have h0 : standardSymplecticOn R x ![0, 1] = standardSymplecticOn R y ![0, 1] := by
       have := congrArg (fun g => g ![0, 1]) hxy
-      simpa using this
+      simpa using! this
     have h1 : standardSymplecticOn R x ![1, 0] = standardSymplecticOn R y ![1, 0] := by
       have := congrArg (fun g => g ![1, 0]) hxy
-      simpa using this
+      simpa using! this
     funext i
     fin_cases i
-    · simpa using h0
-    · have : -x 1 = -y 1 := by simpa using h1
-      simpa using neg_injective this
+    · simpa using! h0
+    · have : -x 1 = -y 1 := by simpa using! h1
+      simpa using! neg_injective this
   · intro f
     refine ⟨![f ![0, 1], -f ![1, 0]], LinearMap.ext fun y => ?_⟩
     rw [alternatingPairingMap_apply, standardSymplecticOn_apply, dual_apply_eq_on R f y]
@@ -206,7 +206,7 @@ theorem IsPerfectAlternating.eq_zero_of_forall_eq_zero [CommRing R] [AddCommGrou
     [Module R M] {b : LinearMap.BilinForm R M} (hb : IsPerfectAlternating b) {x : M}
     (hx : ∀ y, b x y = 0) : x = 0 := by
   refine hb.2.1 (LinearMap.ext fun y => ?_)
-  simpa using hx y
+  simpa using! hx y
 
 /-- **Negative example / regression.**  The zero form on a nonzero module is
 alternating but *not* perfect alternating: perfectness forces the module to
@@ -259,12 +259,12 @@ theorem IsPerfectAlternating.directSum [CommRing R] [AddCommGroup M] [Module R M
       apply LinearMap.ext
       intro z
       have hz := LinearMap.congr_fun h (z, 0)
-      simpa using hz
+      simpa using! hz
     · apply hc.2.1
       apply LinearMap.ext
       intro z
       have hz := LinearMap.congr_fun h (0, z)
-      simpa using hz
+      simpa using! hz
   · intro f
     obtain ⟨m, hm⟩ := hb.2.2 (f.comp (LinearMap.inl R M N))
     obtain ⟨n, hn⟩ := hc.2.2 (f.comp (LinearMap.inr R M N))
@@ -289,21 +289,21 @@ theorem IsPerfectAlternating.congr [CommRing R] [AddCommGroup M] [Module R M]
     [AddCommGroup N] [Module R N] (e : N ≃ₗ[R] M) {b : LinearMap.BilinForm R M}
     (hb : IsPerfectAlternating b) :
     IsPerfectAlternating (b.compl₁₂ (e : N →ₗ[R] M) (e : N →ₗ[R] M)) := by
-  refine ⟨fun x => by simpa using hb.1 (e x), ⟨?_, ?_⟩⟩
+  refine ⟨fun x => by simpa using! hb.1 (e x), ⟨?_, ?_⟩⟩
   · intro x y h
     apply e.injective
     apply hb.2.1
     apply LinearMap.ext
     intro w
     have hw := LinearMap.congr_fun h (e.symm w)
-    simpa using hw
+    simpa using! hw
   · intro f
     obtain ⟨m, hm⟩ := hb.2.2 (f.comp (e.symm : M →ₗ[R] N))
     refine ⟨e.symm m, LinearMap.ext fun z => ?_⟩
     have hz := LinearMap.congr_fun hm (e z)
     simp only [alternatingPairingMap_apply, LinearMap.comp_apply,
       LinearEquiv.coe_coe, LinearEquiv.symm_apply_apply] at hz ⊢
-    simpa using hz
+    simpa using! hz
 
 end VasiuICM
 

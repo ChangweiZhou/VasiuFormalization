@@ -16,7 +16,7 @@ instance : Preorder (ThreeDivisibleUnitDrinfeldLevel R) :=
   inferInstanceAs (Preorder {i : UnitDrinfeldLevel R // 3 ∣ i.val})
 
 def originalUnitDrinfeldLevelThree : ThreeDivisibleUnitDrinfeldLevel R :=
-  ⟨⟨3,by decide,by simpa only [Nat.cast_ofNat] using coordinateThree_isUnit R⟩,dvd_refl 3⟩
+  ⟨⟨3,by decide,by simpa only [Nat.cast_ofNat] using! coordinateThree_isUnit R⟩,dvd_refl 3⟩
 
 instance : Nonempty (ThreeDivisibleUnitDrinfeldLevel R) :=
   ⟨originalUnitDrinfeldLevelThree R⟩
@@ -24,7 +24,7 @@ instance : Nonempty (ThreeDivisibleUnitDrinfeldLevel R) :=
 def originalUnitDrinfeldLevelTimesThree (i : UnitDrinfeldLevel R) :
     ThreeDivisibleUnitDrinfeldLevel R :=
   ⟨⟨i.val * 3,le_trans i.two_le (Nat.le_mul_of_pos_right _ (by decide)),
-    by simpa only [Nat.cast_mul,Nat.cast_ofNat] using i.isUnit.mul (coordinateThree_isUnit R)⟩,
+    by simpa only [Nat.cast_mul,Nat.cast_ofNat] using! i.isUnit.mul (coordinateThree_isUnit R)⟩,
     dvd_mul_left 3 i.val⟩
 
 theorem originalUnitDrinfeldLevel_le_timesThree (i : UnitDrinfeldLevel R) :
@@ -36,7 +36,7 @@ instance : IsDirected (ThreeDivisibleUnitDrinfeldLevel R) (· ≤ ·) where
     let k : ThreeDivisibleUnitDrinfeldLevel R :=
       ⟨⟨i.val.val * j.val.val,le_trans i.val.two_le
           (Nat.le_mul_of_pos_right _ (lt_of_lt_of_le (by decide : 0 < 2) j.val.two_le)),
-        by simpa only [Nat.cast_mul] using i.val.isUnit.mul j.val.isUnit⟩,
+        by simpa only [Nat.cast_mul] using! i.val.isUnit.mul j.val.isUnit⟩,
         dvd_mul_of_dvd_left i.property j.val.val⟩
     exact ⟨k,dvd_mul_right _ _,dvd_mul_left _ _⟩
 

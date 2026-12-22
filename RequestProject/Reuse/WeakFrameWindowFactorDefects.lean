@@ -10,7 +10,7 @@ theorem weakFrameWindowFactor_frobenius (hr : σ r = r) (f : X ⟶ Y) (b : Y ⟶
     b.toLinearMap (a (X.frobenius x)) = Z.frobenius (b.toLinearMap (a x)) := by
   have hfac (v : X) : r • a v = f.toLinearMap v := by
     have h := congrArg (fun m : X →ₗ[R] Y => m v) hfactor
-    simpa only [LinearMap.comp_apply, LinearMap.smul_apply, LinearMap.id_apply] using h
+    simpa only [LinearMap.comp_apply, LinearMap.smul_apply, LinearMap.id_apply] using! h
   have hdef : r • (a (X.frobenius x) - Y.frobenius (a x)) = 0 := by
     rw [smul_sub, hfac]
     apply sub_eq_zero.mpr
@@ -19,7 +19,7 @@ theorem weakFrameWindowFactor_frobenius (hr : σ r = r) (f : X ⟶ Y) (b : Y ⟶
       _ = Y.frobenius (r • a x) := congrArg Y.frobenius (hfac x).symm
       _ = r • Y.frobenius (a x) := by rw [Y.frobenius.map_smulₛₗ, hr]
   have heq : b.toLinearMap (a (X.frobenius x)) = b.toLinearMap (Y.frobenius (a x)) :=
-    sub_eq_zero.mp (by simpa only [map_sub] using hb _ hdef)
+    sub_eq_zero.mp (by simpa only [map_sub] using! hb _ hdef)
   exact heq.trans (b.frobenius_comm (a x))
 
 theorem weakFrameWindowFactor_divided (hr : σ r = r) (f : X ⟶ Y) (b : Y ⟶ Z) (c : Z ⟶ T)
@@ -29,7 +29,7 @@ theorem weakFrameWindowFactor_divided (hr : σ r = r) (f : X ⟶ Y) (b : Y ⟶ Z
         c.preserves_hodge ⟨b.toLinearMap (a (q : X)), himage (a (q : X))⟩⟩ := by
   have hfac (v : X) : r • a v = f.toLinearMap v := by
     have h := congrArg (fun m : X →ₗ[R] Y => m v) hfactor
-    simpa only [LinearMap.comp_apply, LinearMap.smul_apply, LinearMap.id_apply] using h
+    simpa only [LinearMap.comp_apply, LinearMap.smul_apply, LinearMap.id_apply] using! h
   have hfacb (v : X) : r • b.toLinearMap (a v) = b.toLinearMap (f.toLinearMap v) := by
     rw [← b.toLinearMap.map_smul, hfac]
   let qd : Z.hodge := ⟨b.toLinearMap (a (q : X)), himage (a (q : X))⟩
@@ -47,7 +47,7 @@ theorem weakFrameWindowFactor_divided (hr : σ r = r) (f : X ⟶ Y) (b : Y ⟶ Z
       _ = Z.divided (r • qd) := congrArg Z.divided hq.symm
       _ = r • Z.divided qd := by rw [Z.divided.map_smulₛₗ, hr]
   have heq : c.toLinearMap (b.toLinearMap (a (X.divided q))) = c.toLinearMap (Z.divided qd) :=
-    sub_eq_zero.mp (by simpa only [map_sub] using hc _ hdef)
+    sub_eq_zero.mp (by simpa only [map_sub] using! hc _ hdef)
   exact heq.trans (c.divided_comm qd)
 end VasiuICM
 set_option pp.universes true

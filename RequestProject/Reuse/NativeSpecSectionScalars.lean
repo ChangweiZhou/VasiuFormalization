@@ -54,7 +54,7 @@ theorem nativeSpecSectionMap_preimage (A : CommRingCat.{u}) {D : Scheme.{u}}
     (p.map_appLE (show p ⁻¹ᵁ V ≤ p ⁻¹ᵁ V from le_rfl)
       (homOfLE (show V ≤ ⊤ from le_top)).op)
     ((Scheme.ΓSpecIso A).inv a)
-  simpa only [Scheme.Hom.appLE_eq_app] using h.symm
+  simpa only [Scheme.Hom.appLE_eq_app] using! h.symm
 end VasiuICM
 #print axioms VasiuICM.nativeSpecSectionMap_restrict
 #print axioms VasiuICM.nativeSpecSectionRestriction

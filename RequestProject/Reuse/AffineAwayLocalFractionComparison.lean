@@ -27,7 +27,7 @@ theorem affineAwayLocalCoefficient_eq_of_injective_comparison
   obtain ⟨n,b,hb⟩ := IsLocalization.Away.surj t x
   have hb' : algebraMap A (Localization.Away t) (t ^ n) * x =
       algebraMap A (Localization.Away t) b := by
-    simpa only [map_pow, mul_comm] using hb
+    simpa only [map_pow, mul_comm] using! hb
   have ha : (t ^ n) • a = algebraMap A (Localization.AtPrime m) b := by
     apply hi
     calc
@@ -45,7 +45,7 @@ theorem affineAwayLocalCoefficient_eq_of_injective_comparison
         exact affineLocalCoefficientMap_algebraMap A (Localization.Away t) m b
       _ = (t ^ n) • k x := by
         rw [← k.map_smul]
-        exact congrArg k (by simpa only [Algebra.smul_def] using hb'.symm)
+        exact congrArg k (by simpa only [Algebra.smul_def] using! hb'.symm)
   have hu : IsUnit (algebraMap A L (t ^ n)) := by
     change IsUnit ((LocalizedModule.numeratorRingHom (S := m.primeCompl)
       (A := Localization.Away t)) (algebraMap A (Localization.Away t) (t ^ n)))

@@ -7,8 +7,8 @@ theorem finTwoExponent_eq_iff (n m : ℕ) (d : Fin 2 →₀ ℕ) :
     finTwoExponent n m = d ↔ n = d 0 ∧ m = d 1 := by
   constructor
   · intro h
-    exact ⟨by simpa only [finTwoExponent_zero] using DFunLike.congr_fun h 0,
-      by simpa only [finTwoExponent_one] using DFunLike.congr_fun h 1⟩
+    exact ⟨by simpa only [finTwoExponent_zero] using! DFunLike.congr_fun h 0,
+      by simpa only [finTwoExponent_one] using! DFunLike.congr_fun h 1⟩
   · rintro ⟨rfl,rfl⟩
     exact finTwoExponent_reconstruct d
 

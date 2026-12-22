@@ -41,7 +41,7 @@ theorem unitHomOfTopSection_app (s : Γ(M, ⊤)) (U : X.Opens) (a : Γ(X, U)) :
     Scheme.Modules.Hom.app (unitHomOfTopSection s) U a =
       a • M.presheaf.map (homOfLE (show U ≤ ⊤ from le_top)).op s := by
   have h := Scheme.Modules.Hom.app_smul (unitHomOfTopSection s) a (1 : Γ(X, U))
-  simpa only [smul_eq_mul, mul_one, unitHomOfTopSection_app_one] using h
+  simpa only [smul_eq_mul, mul_one, unitHomOfTopSection_app_one] using! h
 
 /-- The actual unit map of a genuine frame is an isomorphism of sheaves. -/
 theorem unitHomOfTopSection_isIso (s : Γ(M, ⊤)) (hs : IsFrameOn s ⊤) :

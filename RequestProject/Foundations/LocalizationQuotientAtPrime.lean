@@ -55,7 +55,7 @@ theorem isLocalization_quotient_map (M : Submonoid A)
     obtain ⟨⟨a, s⟩, h⟩ := IsLocalization.surj M x
     refine ⟨⟨Ideal.Quotient.mk I a, ⟨Ideal.Quotient.mk I s, ⟨s, s.2, rfl⟩⟩⟩, ?_⟩
     have hq := congrArg (Ideal.Quotient.mk (I.map (algebraMap A S))) h
-    simpa using hq
+    simpa using! hq
   exists_of_eq := by
     intro x y h
     obtain ⟨a, rfl⟩ := Ideal.Quotient.mk_surjective x
@@ -70,8 +70,8 @@ theorem isLocalization_quotient_map (M : Submonoid A)
     refine ⟨⟨Ideal.Quotient.mk I m, ⟨m, hm, rfl⟩⟩, ?_⟩
     have hmul : Ideal.Quotient.mk I (m * a) = Ideal.Quotient.mk I (m * b) := by
       rw [Ideal.Quotient.eq]
-      simpa [mul_sub] using hmem
-    simpa using hmul
+      simpa [mul_sub] using! hmem
+    simpa using! hmul
 
 /-- **Localization at a prime commutes with quotients**: for `I ≤ p` the quotient
 of the local ring `A_p` by the extension of `I` is the local ring of `A ⧸ I` at

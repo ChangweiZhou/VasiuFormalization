@@ -64,7 +64,7 @@ theorem awayIntegralDoubleRaised_weighted_stageWord_transition :
   letI := originalThreeLevel_div_three_neZero R i
   have hf := awayIntegralDoubleRaised_weighted_finiteWord_transition p hp hp5 e d e' d'
     he hd he' hd' hue hud hue' hud' i h g g' hW
-  simpa only [originalCyclicRaisedStageMap, originalThreeLevelDegreeRaise_div_three] using hf
+  simpa only [originalCyclicRaisedStageMap, originalThreeLevelDegreeRaise_div_three] using! hf
 
 include hW h in
 theorem awayIntegralDoubleWeighted_limitWord_eq :

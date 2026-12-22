@@ -11,7 +11,7 @@ namespace VasiuICM.WeierstrassCubic
 variable {K : Type u} [Field K] (W : WeierstrassCurve K)
 
 theorem nativeAffineX_ne_zero : affineX W ≠ 0 := by
-  simpa only [WeierstrassCurve.Affine.CoordinateRing.XClass, map_zero, sub_zero] using
+  simpa only [WeierstrassCurve.Affine.CoordinateRing.XClass, map_zero, sub_zero] using!
     (WeierstrassCurve.Affine.CoordinateRing.XClass_ne_zero (W' := W.toAffine) (0 : K))
 
 theorem nativeAffineXLocalization_nontrivial :
@@ -23,7 +23,7 @@ theorem nativeAffineXLocalization_nontrivial :
     intro hz
     apply nativeAffineX_ne_zero W
     apply IsFractionRing.injective (AffineCoordinateRing W) (FractionRing (AffineCoordinateRing W))
-    simpa only [map_zero] using hz
+    simpa only [map_zero] using! hz
   let f : Localization.Away (affineX W) →+* FractionRing (AffineCoordinateRing W) :=
     IsLocalization.Away.lift (affineX W)
       (g := algebraMap (AffineCoordinateRing W) (FractionRing (AffineCoordinateRing W)))

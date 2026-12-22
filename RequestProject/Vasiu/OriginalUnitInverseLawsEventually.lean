@@ -52,14 +52,14 @@ theorem unit_inverse_laws_eventually
         Category.comp_id] using h1
     | rightUnit => simpa only [w,z,unitInverseWord,unitInverseGraph,unitInverseWordTarget,
         Category.comp_id] using h2
-    | leftInverse => simpa only [w,z,unitInverseWord,unitInverseGraph,unitInverseWordTarget] using h3
-    | rightInverse => simpa only [w,z,unitInverseWord,unitInverseGraph,unitInverseWordTarget] using h4
+    | leftInverse => simpa only [w,z,unitInverseWord,unitInverseGraph,unitInverseWordTarget] using! h3
+    | rightInverse => simpa only [w,z,unitInverseWord,unitInverseGraph,unitInverseWordTarget] using! h4
   obtain ⟨k,h,heq⟩ := finite_coefficient_stage_morphism_family_eventually_equal
     (fun _ : UnitInverseWordIndex => X0) (fun _ => p0) p0 j
     (fun r => w r ≫ (pullback.fst p0 ((finiteCoefficientSpecStructure D R).app j))) (fun r => z r ≫ (pullback.fst p0 ((finiteCoefficientSpecStructure D R).app j)))
     (fun r => fixedStageEndomorphism_over (w r) (hw r))
     (fun r => fixedStageEndomorphism_over (z r) (hz r))
-    (fun r => by simpa only [Category.assoc] using congrArg (fun f => f ≫ (pullback.fst p0 ((finiteCoefficientSpecStructure D R).app j))) (hamb r))
+    (fun r => by simpa only [Category.assoc] using! congrArg (fun f => f ≫ (pullback.fst p0 ((finiteCoefficientSpecStructure D R).app j))) (hamb r))
   refine ⟨k,h,?_⟩
   dsimp only
   intro r
@@ -79,7 +79,7 @@ theorem unit_inverse_laws_eventually
             finiteCoefficientBaseChangeTransition p0 h) ≫ (pullback.fst p0 ((finiteCoefficientSpecStructure D R).app j)) := by rw [Category.assoc,hF]
       _ = (finiteCoefficientBaseChangeTransition p0 h ≫ w r) ≫ (pullback.fst p0 ((finiteCoefficientSpecStructure D R).app j)) := by rw [hW]
       _ = (finiteCoefficientBaseChangeTransition p0 h ≫ z r) ≫ (pullback.fst p0 ((finiteCoefficientSpecStructure D R).app j)) := by
-        simpa only [Category.assoc] using heq r
+        simpa only [Category.assoc] using! heq r
       _ = _ := by rw [← hZ,Category.assoc,hF]
   · rw [unitInverseWord_over _ _ _ _ _ _ (cartesianOperationMul_snd H O.mul O.mul_hom),
       unitInverseWordTarget_over _ _ (cartesianOperationOne_snd H O.one O.one_hom)]

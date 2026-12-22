@@ -29,7 +29,7 @@ theorem exists_identityDivisor_affine_chart_clearing
   have hV := Scheme.Modules.HasBasicOpenClearing.of_localized_restrictions
     ((Scheme.Modules.pushforward A.hom).obj (A.identityDivisorModule n)) V.1 H
   apply Scheme.Modules.HasBasicOpenClearing.restrict
-  simpa only [Scheme.Hom.image_top_eq_opensRange, V.2.opensRange_fromSpec] using hV
+  simpa only [Scheme.Hom.image_top_eq_opensRange, V.2.opensRange_fromSpec] using! hV
 
 end VasiuICM.AbelianSchemeCore
 

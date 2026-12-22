@@ -429,7 +429,7 @@ theorem rankTwoAlternatingForm_basis_similitude_map
       f (e.repr (g (e 0)) 0 * e.repr (g (e 1)) 1 -
           e.repr (g (e 1)) 0 * e.repr (g (e 0)) 1) *
         f (e.repr x 0 * e.repr y 1 - e.repr x 1 * e.repr y 0) := by
-  simpa only [map_mul] using congrArg f
+  simpa only [map_mul] using! congrArg f
     (rankTwoAlternatingForm_basis_similitude R M e g x y)
 
 /-- The coordinate matrix of an endomorphism of a based rank-two module.
@@ -500,7 +500,7 @@ theorem rankTwoBasisMatrix_det_isUnit
     (e : Module.Basis (Fin 2) R M) (g : M ≃ₗ[R] M) :
     IsUnit (rankTwoBasisMatrix R M e g).det := by
   rw [Matrix.det_fin_two]
-  simpa only [rankTwoBasisMatrix, LinearEquiv.coe_coe] using
+  simpa only [rankTwoBasisMatrix, LinearEquiv.coe_coe] using!
     rankTwoAlternatingForm_basis_multiplier_isUnit R M e g
 
 /-- The coordinate matrix of an arbitrary based rank-two automorphism remains
@@ -515,7 +515,7 @@ noncomputable def rankTwoBasisMatrixMappedGL2Point
     (e : Module.Basis (Fin 2) R M) (g : M ≃ₗ[R] M) :
     Matrix.GeneralLinearGroup (Fin 2) S := by
   have hdet : IsUnit ((rankTwoBasisMatrix R M e g).map f).det := by
-    simpa only [Matrix.det_fin_two, Matrix.map_apply, map_sub, map_mul] using
+    simpa only [Matrix.det_fin_two, Matrix.map_apply, map_sub, map_mul] using!
       (rankTwoBasisMatrix_det_isUnit R M e g).map f
   exact Matrix.GeneralLinearGroup.mk''
     ((rankTwoBasisMatrix R M e g).map f) hdet
@@ -659,7 +659,7 @@ noncomputable def rankTwoLinearAutomorphismsToSimilitudes
     rcases rankTwoAlternatingForm_basis_multiplier_isUnit R M e g with ⟨c, hc⟩
     refine ⟨c, ?_⟩
     intro x y
-    simpa [hc] using rankTwoAlternatingForm_basis_similitude R M e g x y
+    simpa [hc] using! rankTwoAlternatingForm_basis_similitude R M e g x y
   map_one' := by
     apply Subtype.ext
     rfl
@@ -1055,7 +1055,7 @@ theorem rankTwoSection51FreeModuleTensorStabilizerRepresentedHom_injective
   intro x
   apply e.equivFun.injective
   have hx := LinearEquiv.congr_fun hcoord (e.equivFun x)
-  simpa using hx
+  simpa using! hx
 
 /-- Every represented ambient point comes from the arbitrary-lattice
 identity-tensor stabilizer: pull it back to a coordinate automorphism and
@@ -1532,7 +1532,7 @@ theorem rankTwoSection51FreeModuleTensorStabilizerRepresentedHom_apply
   calc
     _ = (e.equivFun.symm.trans (g.1.trans e.equivFun)) x i :=
       congrFun (LinearEquiv.congr_fun hcancel x) i
-    _ = _ := by simpa using hmatrix
+    _ = _ := by simpa using! hmatrix
 
 /-- The represented multiplicative equivalence agrees pointwise with the
 naturally constructed basis-matrix point of the arbitrary lattice. -/
@@ -1906,11 +1906,11 @@ noncomputable def rankTwoSection51BaseChangedFreeModuleTensorStabilizerFunctor
       p hp S T f.hom)
   map_id S := by
     apply GrpCat.hom_ext
-    simpa using
+    simpa using!
       (rankTwoSection51BaseChangedFreeModuleTensorStabilizerMap_id p hp S)
   map_comp f g := by
     apply GrpCat.hom_ext
-    simpa using
+    simpa using!
       (rankTwoSection51BaseChangedFreeModuleTensorStabilizerMap_comp
         p hp _ _ _ f.hom g.hom)
 
@@ -2174,12 +2174,12 @@ noncomputable def
       p hp R A B f.hom M e)
   map_id A := by
     apply GrpCat.hom_ext
-    simpa using
+    simpa using!
       (rankTwoSection51ArbitraryBasedLatticeTensorStabilizerMap_id
         p hp R A M e)
   map_comp f g := by
     apply GrpCat.hom_ext
-    simpa using
+    simpa using!
       (rankTwoSection51ArbitraryBasedLatticeTensorStabilizerMap_comp
         p hp R _ _ _ f.hom g.hom M e)
 

@@ -38,7 +38,7 @@ theorem fibreSection_nonsingular (k : Fin 4) (s : Bool) :
     (fibreCurve phi).toAffine.Nonsingular (phi (xc k)) (phi (yc k s)) := by
   rw [← WeierstrassCurve.Affine.equation_iff_nonsingular]
   have h := (sectionEquation k s).map phi
-  simpa [fibreCurve] using h
+  simpa [fibreCurve] using! h
 
 /-- The universal section `(k, s)` in the fibre over `phi`. -/
 def fibreSection (k : Fin 4) (s : Bool) : (fibreCurve phi).toAffine.Point :=
@@ -226,23 +226,23 @@ theorem doubling (P : (fibreCurve phi).toAffine.Point) (h3 : (3 : ℕ) • P = 0
   have h : P + P + P = 0 := by
     have := h3
     rw [three_nsmul] at this
-    simpa [add_assoc] using this
+    simpa [add_assoc] using! this
   have h2 : (2 : ℤ) • P = P + P := by
     rw [two_zsmul]
   rw [h2]
   have := congrArg (fun z => z + (-P)) h
   simp only [add_neg_cancel_right, zero_add] at this
-  simpa using this
+  simpa using! this
 
 /-- **The nine universal sections are exactly the nine points `mP + nQ`.** -/
 theorem fibreSectionAt_eq_coefficientMap (g : ZMod 3 × ZMod 3) :
     fibreSectionAt phi g = fibreCoefficientMap phi g := by
   have hP3 : (3 : ℕ) • firstFibreSection phi = 0 := by
     have := firstFibreSection_three_zsmul phi
-    simpa using this
+    simpa using! this
   have hQ3 : (3 : ℕ) • secondFibreSection phi = 0 := by
     have := secondFibreSection_three_zsmul phi
-    simpa using this
+    simpa using! this
   have hP2 : (2 : ℤ) • firstFibreSection phi = -firstFibreSection phi :=
     doubling phi _ hP3
   have hQ2 : (2 : ℤ) • secondFibreSection phi = -secondFibreSection phi :=

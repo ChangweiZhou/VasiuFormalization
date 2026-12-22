@@ -68,7 +68,7 @@ theorem identity_principal_parts_pushforward_compatible_basis_on_chart
       S.presheaf.map (homOfLE hWV).op ((Pi.single i (1 : Γ(S, V.1)) : Fin n → Γ(S, V.1)) j) =
         (Pi.single i (1 : Γ(S, W)) : Fin n → Γ(S, W)) j := by
     by_cases hij : i = j <;> simp [Pi.single_apply, hij]
-  simpa only [hai] using
+  simpa only [hai] using!
     (A.identityPrincipalParts_projected_polynomial_restrict U.1 U'.1 V.1 W
       hU'U hWV hUV hU'W n (Pi.single i 1) t η).symm
 

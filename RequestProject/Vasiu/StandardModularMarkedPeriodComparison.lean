@@ -75,7 +75,7 @@ theorem thirdPeriodPoint_spans (J : HodgeDomain) (P : (model J).toAffine.Point)
   unfold thirdPeriodPoint
   congr 1
   apply (div_eq_iff (by norm_num : (3 : ℂ) ≠ 0)).mpr
-  simpa only [mul_one, nsmul_eq_mul, mul_comm] using h
+  simpa only [mul_one, nsmul_eq_mul, mul_comm] using! h
 
 theorem thirdPeriodPoint_sub (J : HodgeDomain) (m n a b : ℤ) :
     thirdPeriodPoint J m n - thirdPeriodPoint J a b =
@@ -176,10 +176,10 @@ theorem periodThreeTorsionMap_bijective (J : HodgeDomain) :
     obtain ⟨hm, hn⟩ := (thirdPeriodPoint_eq_iff J _ _ _ _).mp hh
     apply Prod.ext
     · have hc := (ZMod.intCast_zmod_eq_zero_iff_dvd _ 3).mpr hm
-      have he : x.1 - y.1 = 0 := by simpa using hc
+      have he : x.1 - y.1 = 0 := by simpa using! hc
       exact sub_eq_zero.mp he
     · have hc := (ZMod.intCast_zmod_eq_zero_iff_dvd _ 3).mpr hn
-      have he : x.2 - y.2 = 0 := by simpa using hc
+      have he : x.2 - y.2 = 0 := by simpa using! hc
       exact sub_eq_zero.mp he
   · intro P
     obtain ⟨m, n, h⟩ := thirdPeriodPoint_spans J P.val P.property

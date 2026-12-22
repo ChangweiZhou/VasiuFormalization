@@ -141,7 +141,7 @@ theorem qFibreToT2_y_next :
         algebraMap L.S L.T2 L.markedQy * TripleFormula.psi3 (algebraMap L.S L.T2 L.a1)
           (algebraMap L.S L.T2 L.a3) L.qLiftPx ^ 3 := by
     have h := L.qAfterP.liftPy_numerator
-    simpa only [qAfterP_markedPy, ← IsScalarTower.algebraMap_apply] using h
+    simpa only [qAfterP_markedPy, ← IsScalarTower.algebraMap_apply] using! h
   have hK : IsUnit (omegaYCoefficient (algebraMap L.S L.T2 L.a1)
       (algebraMap L.S L.T2 L.a3) L.qLiftPx) := by
     have h := (fibreRoot_K_isUnit L.a1 L.a3 L.markedQx L.markedQy
@@ -150,7 +150,7 @@ theorem qFibreToT2_y_next :
       map_ofNat, qFibreToT2_base, qFibreToT2_root] using h
   have hy : γ L.qLevel.fibreYCoordinate = L.qLiftPy := by
     apply hK.mul_left_cancel
-    simpa only [omega_linear, add_left_inj] using hγΩ.trans hΩ.symm
+    simpa only [omega_linear, add_left_inj] using! hγΩ.trans hΩ.symm
   exact hy.trans L.qAfterP_liftPy_next
 
 end VasiuICM.UniformTrisection.TowerLevel

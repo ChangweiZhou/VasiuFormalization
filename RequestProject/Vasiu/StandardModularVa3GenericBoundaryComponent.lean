@@ -278,7 +278,7 @@ theorem hK0 (hbase : D.basePrime = basePrime p hp)
   set Φ₁ := pullbackIsoOfIsoSquare χ (Iso.refl _)
     (f₁ := coverComponent.inclusion ≫
       Va3FiniteGaloisBase.coverGenericOverExtensionStruct (D := D) E₀)
-    (f₂ := sndP) (k₁ := k) (k₂ := k) (by simpa using hχsnd.symm) (by simp) with hΦ₁
+    (f₂ := sndP) (k₁ := k) (k₂ := k) (by simpa using! hχsnd.symm) (by simp) with hΦ₁
   have hpaste : IsPullback (pullback.fst sndP k ≫ pullback.fst f gbm) (pullback.snd sndP k)
       f (k ≫ gbm) :=
     (((IsPullback.of_hasPullback sndP k).flip).paste_vert

@@ -13,7 +13,7 @@ theorem wittIdealRestricted_zero (J : Ideal A) :
     simp only [WittVector.zero_coeff]
     exact J.zero_mem
   · intro N
-    exact ⟨0,fun n _ => by simpa only [WittVector.zero_coeff] using (J^N).zero_mem⟩
+    exact ⟨0,fun n _ => by simpa only [WittVector.zero_coeff] using! (J^N).zero_mem⟩
 
 theorem wittIdealRestricted_neg (J : Ideal A) (x : WittVector p A)
     (hx : wittIdealRestricted p A J x) : wittIdealRestricted p A J (-x) := by

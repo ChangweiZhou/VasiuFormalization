@@ -49,7 +49,7 @@ theorem wittCharPOriginalCanonicalTestMaps_id_apply :
   | tmul b v =>
     change maps.1 (ringHomTensorTmul (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P b v) = ringHomTensorTmul (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P b v
     have hb : b • ringHomTensorTmul (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P 1 v = ringHomTensorTmul (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P b v := by
-      simpa only [mul_one] using ringHomTensorTarget_smul (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P b 1 v
+      simpa only [mul_one] using! ringHomTensorTarget_smul (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P b 1 v
     have hg : (wittCharPRestrictedMap p B l B l ρB hB ρB hB M M hM hM (RingHom.id B) (RingHom.id l) (by ext; rfl)) b = b := DFunLike.congr_fun (wittCharPRestrictedMap_id p B l ρB hB M hM) b
     rw [← hb, LinearMap.map_smulₛₗ, hs.2.1, hg]
     rfl

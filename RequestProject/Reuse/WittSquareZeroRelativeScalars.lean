@@ -19,8 +19,8 @@ theorem wittSquareZeroRelative_frobenius_zero
     intro n
     exact Ideal.Quotient.eq_zero_iff_mem.mpr (z.property.1 n)
   have hb : 2 ≤ p ^ 1 := by
-    simpa only [pow_one] using (Fact.out : Nat.Prime p).two_le
-  simpa only [Function.iterate_one] using
+    simpa only [pow_one] using! (Fact.out : Nat.Prime p).two_le
+  simpa only [Function.iterate_one] using!
     wittQuotientKernel_frobenius_iterate_zero_of_bound p A (RingHom.ker f) 2 1 h hb z hz
 
 /-- The same actual relative vectors are annihilated by the Witt scalar p. -/

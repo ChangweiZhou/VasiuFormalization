@@ -15,7 +15,7 @@ def homogeneousCubicChartCoordinate {R : Type u} [CommRing R]
   Ideal.Quotient.mk (homogeneousCubicChartIdeal F hF j)
     (Away.mk (MvPolynomial.homogeneousSubmodule (Fin 3) R)
       (MvPolynomial.isHomogeneous_X R j) 1 (MvPolynomial.X i)
-      (by simpa only [smul_eq_mul,mul_one] using MvPolynomial.isHomogeneous_X R i))
+      (by simpa only [smul_eq_mul,mul_one] using! MvPolynomial.isHomogeneous_X R i))
 
 /-- Exact native global-section scalar transport for the explicit quotient
 chart map, with ΓSpec kept separate from its coefficient ring. -/
@@ -53,8 +53,8 @@ theorem homogeneousCoordinatesToCubicChart_app_coordinate
       (MvPolynomial.isHomogeneous_X R j) 1 (MvPolynomial.X i) _) = a i
   have hs := homogeneousCoordinateAwayEvaluation_mk_spec ρ a j ha 1
     (MvPolynomial.X i)
-    (by simpa only [smul_eq_mul,mul_one] using MvPolynomial.isHomogeneous_X R i)
-  simpa only [hj,one_pow,one_mul,MvPolynomial.eval₂Hom_X'] using hs
+    (by simpa only [smul_eq_mul,mul_one] using! MvPolynomial.isHomogeneous_X R i)
+  simpa only [hj,one_pow,one_mul,MvPolynomial.eval₂Hom_X'] using! hs
 
 /-- ANY factorization of the SAME actual native projective map has the
 same quotient-generator readback, by monicity of the actual chart inclusion.

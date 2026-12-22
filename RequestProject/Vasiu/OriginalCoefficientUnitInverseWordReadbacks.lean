@@ -26,26 +26,26 @@ theorem unit_inverse_words_ambient :
   have hq : q ≫ (pullback.snd p0 ((finiteCoefficientSpecStructure D R).app j)) = A.hom ≫ b := originalToCoefficientStage_over A p0 e he j
   have hone : b ≫ O.one = A.one ≫ q := O.one_full_readback
   have hinv : q ≫ O.inv = A.inv ≫ q := by
-    simpa only [q,originalToCoefficientStage,Category.assoc,Iso.inv_hom_id_assoc] using
+    simpa only [q,originalToCoefficientStage,Category.assoc,Iso.inv_hom_id_assoc] using!
       congrArg (fun f => e.inv ≫ f) O.inv_full_readback
   have hmul : pullback.map A.hom A.hom (pullback.snd p0 ((finiteCoefficientSpecStructure D R).app j)) (pullback.snd p0 ((finiteCoefficientSpecStructure D R).app j)) q q b hq.symm hq.symm ≫ O.mul =
       A.mul ≫ q := mul_canonicalPair_readback A p0 e he j O
   refine ⟨?_,?_,?_,?_⟩
   · apply (cancel_epi e.inv).mp
-    simpa only [q,originalToCoefficientStage,Category.assoc] using
+    simpa only [q,originalToCoefficientStage,Category.assoc] using!
       A.originalToStage_leftUnit_word (p := (pullback.snd p0 ((finiteCoefficientSpecStructure D R).app j))) (b := b) (q := q) (hq := hq)
         (oneE := O.one) (mulE := O.mul) (h1 := O.one_hom) (hone := hone) (hmul := hmul)
   · apply (cancel_epi e.inv).mp
-    simpa only [q,originalToCoefficientStage,Category.assoc] using
+    simpa only [q,originalToCoefficientStage,Category.assoc] using!
       A.originalToStage_rightUnit_word (p := (pullback.snd p0 ((finiteCoefficientSpecStructure D R).app j))) (b := b) (q := q) (hq := hq)
         (oneE := O.one) (mulE := O.mul) (h1 := O.one_hom) (hone := hone) (hmul := hmul)
   · apply (cancel_epi e.inv).mp
-    simpa only [q,originalToCoefficientStage,Category.assoc] using
+    simpa only [q,originalToCoefficientStage,Category.assoc] using!
       A.originalToStage_leftInverse_word (p := (pullback.snd p0 ((finiteCoefficientSpecStructure D R).app j))) (b := b) (q := q) (hq := hq)
         (oneE := O.one) (invE := O.inv) (mulE := O.mul) (hi := O.inv_hom)
         (hone := hone) (hinv := hinv) (hmul := hmul)
   · apply (cancel_epi e.inv).mp
-    simpa only [q,originalToCoefficientStage,Category.assoc] using
+    simpa only [q,originalToCoefficientStage,Category.assoc] using!
       A.originalToStage_rightInverse_word (p := (pullback.snd p0 ((finiteCoefficientSpecStructure D R).app j))) (b := b) (q := q) (hq := hq)
         (oneE := O.one) (invE := O.inv) (mulE := O.mul) (hi := O.inv_hom)
         (hone := hone) (hinv := hinv) (hmul := hmul)

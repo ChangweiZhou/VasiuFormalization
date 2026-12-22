@@ -42,7 +42,7 @@ theorem weightedMatrixThreeGeneratorSpan_eq_range :
         (weightedMatrixTwo e d s A.val) 1 0) =
         ((s:ZMod m)*A.val 0 0,(s:ZMod m)*e*A.val 1 0) := by
       have hh := weightedMatrixTwo_pairMap e d s A.val 1 0
-      simpa only [pairMap,mul_one,mul_zero,add_zero] using hh
+      simpa only [pairMap,mul_one,mul_zero,add_zero] using! hh
     have hc2 : ((weightedMatrixTwo e d s A.val) 0 1,
         (weightedMatrixTwo e d s A.val) 1 1) =
         (A.val 0 1).val • ((s:ZMod m)*d,0) +

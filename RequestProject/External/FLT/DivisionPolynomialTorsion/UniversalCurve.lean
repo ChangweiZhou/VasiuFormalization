@@ -160,7 +160,7 @@ def ringEval : Univ.Ring →+* R :=
     simp_rw [← coe_eval₂RingHom, eval₂RingHom_eval₂RingHom, RingHom.comp_apply, coe_mapRingHom]
 
     rw [← Affine.map_polynomial]
-    simpa only [map_specialize, Affine.Equation, evalEval, coe_evalRingHom] using eqn
+    simpa only [map_specialize, Affine.Equation, evalEval, coe_evalRingHom] using! eqn
 
 lemma ringEval_mk (p : Poly) : ringEval eqn (AdjoinRoot.mk _ p) = polyEval W x y p :=
   AdjoinRoot.lift_mk _ p

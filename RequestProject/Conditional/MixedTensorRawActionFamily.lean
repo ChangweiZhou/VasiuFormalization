@@ -71,7 +71,7 @@ theorem mem_infinitesimalStabilizer_iff
   constructor
   · intro h i
     have hi := congrFun h i
-    simpa using hi
+    simpa using! hi
   · intro h
     funext i
     exact h i

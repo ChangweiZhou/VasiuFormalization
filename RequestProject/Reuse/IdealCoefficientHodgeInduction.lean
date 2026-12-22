@@ -77,14 +77,14 @@ theorem idealCoefficientHodge_induction :
   have hl : ∀ u : Finset l, H (∑ a ∈ u, c.1 a ⊗ₜ[R] e (Pi.single a 1, 0)) := by
     intro u
     induction u using Finset.induction_on with
-    | empty => simpa only [Finset.sum_empty] using hzero
+    | empty => simpa only [Finset.sum_empty] using! hzero
     | @insert a u ha ih =>
       rw [Finset.sum_insert ha]
       exact hadd _ _ (hq (c.1 a) ⟨e (Pi.single a 1, 0), hleft a⟩) ih
   have hr : ∀ u : Finset t, H (∑ b ∈ u, c.2 b ⊗ₜ[R] e (0, Pi.single b 1)) := by
     intro u
     induction u using Finset.induction_on with
-    | empty => simpa only [Finset.sum_empty] using hzero
+    | empty => simpa only [Finset.sum_empty] using! hzero
     | @insert b u hb ih =>
       rw [Finset.sum_insert hb]
       exact hadd _ _ (hj (c.2 b) (e (0, Pi.single b 1)) (hc b)) ih

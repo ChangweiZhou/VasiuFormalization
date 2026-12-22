@@ -36,7 +36,7 @@ theorem universalDrinfeldForget_geometric_surjective {i j : UnitDrinfeldLevel R}
   letI : NeZero j.val := ⟨by have := j.two_le; omega⟩
   have hnK : (j.val : K) ≠ 0 := by
     have hu : IsUnit (j.val : K) := by
-      simpa only [map_natCast] using j.isUnit.map (algebraMap (CoordinateRing R) K)
+      simpa only [map_natCast] using! j.isUnit.map (algebraMap (CoordinateRing R) K)
     exact hu.ne_zero
   intro x
   obtain ⟨U, V, hUV, hU, hV⟩ :=

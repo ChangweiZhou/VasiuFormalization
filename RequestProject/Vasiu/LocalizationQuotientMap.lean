@@ -31,7 +31,7 @@ theorem quotientMap_isLocalization
       ⟨Ideal.Quotient.mk I m,Submonoid.mem_map.mpr ⟨m,m.2,rfl⟩⟩⟩,?_⟩
     change Ideal.Quotient.mk J s * Ideal.Quotient.mk J (algebraMap R S m) =
       Ideal.Quotient.mk J (algebraMap R S r)
-    simpa only [map_mul] using congrArg (Ideal.Quotient.mk J) h
+    simpa only [map_mul] using! congrArg (Ideal.Quotient.mk J) h
   · intro x y h
     obtain ⟨x,rfl⟩ := Ideal.Quotient.mk_surjective x
     obtain ⟨y,rfl⟩ := Ideal.Quotient.mk_surjective y
@@ -46,7 +46,7 @@ theorem quotientMap_isLocalization
     change Ideal.Quotient.mk I m * Ideal.Quotient.mk I x =
       Ideal.Quotient.mk I m * Ideal.Quotient.mk I y
     rw [← map_mul,← map_mul,Ideal.Quotient.mk_eq_mk_iff_sub_mem]
-    simpa only [mul_sub] using hclear
+    simpa only [mul_sub] using! hclear
 
 /-- The exact away-localization specialization needed for cubic overlap
 quotients. Its coefficient action is still quotientMap.toAlgebra. -/
@@ -57,7 +57,7 @@ theorem quotientMap_isLocalizationAway
     letI := (Ideal.quotientMap (I.map (algebraMap R S))
       (algebraMap R S) Ideal.le_comap_map).toAlgebra
     IsLocalization.Away (Ideal.Quotient.mk I r) (S ⧸ I.map (algebraMap R S)) := by
-  simpa only [Submonoid.map_powers] using quotientMap_isLocalization (Submonoid.powers r) S I
+  simpa only [Submonoid.map_powers] using! quotientMap_isLocalization (Submonoid.powers r) S I
 
 end VasiuICM
 #print axioms VasiuICM.quotientMap_isLocalizationAway

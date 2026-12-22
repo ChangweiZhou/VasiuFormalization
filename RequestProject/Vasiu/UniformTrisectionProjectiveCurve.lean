@@ -60,17 +60,17 @@ private theorem unscale_equation (X Y : L.S)
       (L.lam * L.a1) * X * Y * (L.lam * L.inverseLambda) ^ 5 +
       (L.lam ^ 3 * L.a3) * Y * (L.lam * L.inverseLambda) ^ 3 -
       X ^ 3 * (L.lam * L.inverseLambda) ^ 6 := by ring
-    _ = 0 := by rw [L.lambda_mul_inverse, L.hA1, L.hA3]; simpa using sub_eq_zero.mpr heq
+    _ = 0 := by rw [L.lambda_mul_inverse, L.hA1, L.hA3]; simpa using! sub_eq_zero.mpr heq
 
 theorem markedP_equation :
     (Tripling.curve L.a1 L.a3).toAffine.Equation L.markedPx L.markedPy := by
   rw [WeierstrassCurve.Affine.equation_iff]
-  simpa [Tripling.curve, markedPx, markedPy] using L.unscale_equation L.XP L.YP L.eqP
+  simpa [Tripling.curve, markedPx, markedPy] using! L.unscale_equation L.XP L.YP L.eqP
 
 theorem markedQ_equation :
     (Tripling.curve L.a1 L.a3).toAffine.Equation L.markedQx L.markedQy := by
   rw [WeierstrassCurve.Affine.equation_iff]
-  simpa [Tripling.curve, markedQx, markedQy] using L.unscale_equation L.XQ L.YQ L.eqQ
+  simpa [Tripling.curve, markedQx, markedQy] using! L.unscale_equation L.XQ L.YQ L.eqQ
 
 /-- Evaluation on the actual affine quotient, used for the two existing markings. -/
 def markedAffineEvaluation (x y : L.S)

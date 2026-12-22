@@ -59,7 +59,7 @@ theorem universalGeometric_exists_prescribed_threePower_basis (r : ℕ) :
   have h3K : IsUnit (3 : K) := by
     have hm : algebraMap (CoordinateRing R) K (3 : CoordinateRing R) = (3 : K) :=
       map_natCast (algebraMap (CoordinateRing R) K) 3
-    simpa only [hm] using (coordinateThree_isUnit R).map (algebraMap (CoordinateRing R) K)
+    simpa only [hm] using! (coordinateThree_isUnit R).map (algebraMap (CoordinateRing R) K)
   obtain ⟨U,V,hUV,hU,hV⟩ := A.exists_geometric_prescribedBasis_of_pointedNativeIso
     W e he hp h3K (G.baseChangeLiftSection g P₀) (G.baseChangeLiftSection g Q₀) hbA r
   refine ⟨G.baseChangeProjectSection g U,G.baseChangeProjectSection g V,

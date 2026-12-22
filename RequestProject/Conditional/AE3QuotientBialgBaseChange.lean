@@ -54,7 +54,7 @@ noncomputable def castBialgEquiv {K L : G.ClosedSubgroup} (h : K = L) :
       induction Coalgebra.comul (R := R) x using TensorProduct.induction_on with
       | zero => simp
       | tmul a b => rfl
-      | add a b ha hb => simpa only [map_add] using congrArg₂ (.+.) ha hb)
+      | add a b ha hb => simpa only [map_add] using! congrArg₂ (.+.) ha hb)
 
 /- The inverse algebra comparison is a bialgebra homomorphism: on the ambient
 base change it is the tensor product of the identity with the quotient

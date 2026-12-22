@@ -33,7 +33,7 @@ theorem polynomialCoordinatesToProj_commonPullback_rescale
       MvPolynomial.eval₂Hom ρ b' := by
     apply MvPolynomial.ringHom_ext
     · intro r
-      simpa only [RingHom.comp_apply,MvPolynomial.eval₂Hom_C,ρ] using
+      simpa only [RingHom.comp_apply,MvPolynomial.eval₂Hom_C,ρ] using!
         (RingHom.congr_fun hρ r).symm
     · intro i
       simp only [RingHom.comp_apply,MvPolynomial.eval₂Hom_X',b']

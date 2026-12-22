@@ -48,14 +48,14 @@ theorem rootSl2_closedOneParameter
           rw [← map_pow]
           let N := RootVectorNilpotenceData.of_rootSl2DimensionBound R K Ω M L
             classification p hp hfac X D hpD action_eq
-          simpa using congrArg (LinearMap.toMatrixAlgEquiv b) N.rootVector_pow_p))
+          simpa using! congrArg (LinearMap.toMatrixAlgEquiv b) N.rootVector_pow_p))
       (rootMatrixCoordinatePullback hfac (LinearMap.toMatrix b b X)) := by
   let N := RootVectorNilpotenceData.of_rootSl2DimensionBound R K Ω M L
     classification p hp hfac X D hpD action_eq
   have hmatrix : (LinearMap.toMatrix b b X) ^ p = 0 := by
     change ((LinearMap.toMatrixAlgEquiv b) X) ^ p = 0
     rw [← map_pow]
-    simpa using congrArg (LinearMap.toMatrixAlgEquiv b) N.rootVector_pow_p
+    simpa using! congrArg (LinearMap.toMatrixAlgEquiv b) N.rootVector_pow_p
   exact rootMatrixOneParameter_closedImmersion affine openFactor hp2 hfac
     (LinearMap.toMatrix b b X) hmatrix coordinate
 

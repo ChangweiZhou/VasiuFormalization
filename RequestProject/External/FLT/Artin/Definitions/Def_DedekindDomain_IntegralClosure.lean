@@ -42,7 +42,7 @@ lemma mk_count_factors_map
     simp [-under_asIdeal, Associates.count, Associates.factors_zero, w.associates_irreducible,
       associates_irreducible (under A w), Associates.bcount]
   | h₂ I hI =>
-    obtain rfl : I = ⊤ := by simpa using hI
+    obtain rfl : I = ⊤ := by simpa using! hI
     simp only [Ideal.map_top]
     simp only [← Ideal.one_eq_top, Associates.mk_one, Associates.factors_one]
     rw [Associates.count_zero (associates_irreducible _),
@@ -301,9 +301,9 @@ lemma _root_.IsIntegralClosure.isLocalizedModule : IsLocalizedModule (nonZeroDiv
       simp [Module.algebraMap_end_apply, algebraMap_smul]
     surj y := by
       obtain ⟨⟨b, _, s, hs, rfl⟩, hx⟩ := (hlocal.surj) y
-      exact ⟨(b, ⟨s, hs⟩), by simpa [Submonoid.smul_def] using hx⟩
+      exact ⟨(b, ⟨s, hs⟩), by simpa [Submonoid.smul_def] using! hx⟩
     exists_of_eq {x₁ x₂} e := by
       obtain ⟨⟨_, c, hc, rfl⟩, he⟩ := hlocal.exists_of_eq e
       use ⟨c, hc⟩
-      simpa only [Submonoid.smul_def, smul_eq_mul, Algebra.smul_def] using he
+      simpa only [Submonoid.smul_def, smul_eq_mul, Algebra.smul_def] using! he
   }

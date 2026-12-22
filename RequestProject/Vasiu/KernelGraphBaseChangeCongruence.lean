@@ -37,7 +37,7 @@ theorem kernelGraphBaseChange_invariant_congruence
     (huv : u ≫ pullback.snd q t = v ≫ pullback.snd q t) : u ≫ f = v ≫ f := by
   have h : (u ≫ pullback.fst q t) ≫ q = (v ≫ pullback.fst q t) ≫ q := by
     simp only [Category.assoc,pullback.condition]
-    simpa only [Category.assoc] using congrArg (fun k => k ≫ t) huv
+    simpa only [Category.assoc] using! congrArg (fun k => k ≫ t) huv
   let C := kernelRelationTranslationOpenCover q l
     (u ≫ pullback.fst q t) (v ≫ pullback.fst q t) h
   apply C.hom_ext

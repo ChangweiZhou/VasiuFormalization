@@ -42,7 +42,7 @@ theorem identityComplement_exists_bounded_pole_extension
       (A.carrier.presheaf.map (homOfLE (show W ≤ U.1 from inf_le_left)).op t)^n *
       A.carrier.presheaf.map (homOfLE (show W ≤ A.identityComplement from inf_le_right)).op s := by
     have hh := congrArg (A.carrier.presheaf.map (homOfLE hWB).op) ha
-    simpa only [map_mul,map_pow,← ConcreteCategory.comp_apply,← Functor.map_comp] using hh
+    simpa only [map_mul,map_pow,← ConcreteCategory.comp_apply,← Functor.map_comp] using! hh
   have huW : Hom.app μ W (1 : Γ(A.carrier,W)) =
       (A.carrier.presheaf.map (homOfLE (show W ≤ U.1 from inf_le_left)).op t)^n •
         M.presheaf.map (homOfLE (show W ≤ U.1 from inf_le_left)).op η := by
@@ -56,7 +56,7 @@ theorem identityComplement_exists_bounded_pole_extension
         (Hom.app μ U.1 (1 : Γ(A.carrier,U.1))) at hn
     have hn' : M.presheaf.map (homOfLE (show W ≤ U.1 from inf_le_left)).op
         (Hom.app μ U.1 (1 : Γ(A.carrier,U.1))) = Hom.app μ W (1 : Γ(A.carrier,W)) := by
-      simpa only [map_one] using hn.symm
+      simpa only [map_one] using! hn.symm
     rw [hn',M.map_smul,map_pow] at hh
     exact hh
   have hab : M.presheaf.map (homOfLE (show W ≤ U.1 from inf_le_left)).op (a • η) =
@@ -73,7 +73,7 @@ theorem identityComplement_exists_bounded_pole_extension
     let r : Γ(A.carrier,W) := A.carrier.presheaf.map
       (homOfLE (show W ≤ A.identityComplement from inf_le_right)).op s
     have hr : Hom.app μ W r = r • Hom.app μ W (1 : Γ(A.carrier,W)) := by
-      simpa only [smul_eq_mul,mul_one] using Hom.app_smul μ r (1 : Γ(A.carrier,W))
+      simpa only [smul_eq_mul,mul_one] using! Hom.app_smul μ r (1 : Γ(A.carrier,W))
     rw [hr,huW,smul_smul,mul_comm]
   obtain ⟨z,hzU,hzC⟩ := ModuleLocalGlue.pair_glue M
     (show U.1 ≤ ⊤ from le_top) (show A.identityComplement ≤ ⊤ from le_top)

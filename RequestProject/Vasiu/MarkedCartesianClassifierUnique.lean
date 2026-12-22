@@ -40,7 +40,7 @@ theorem markedCartesianClassifier_unique
   have hclass : markedPresentationClass (originalMarkedPullback R phi) =
       markedPresentationClass (originalMarkedPullback R psi) := Quotient.sound hEq
   have h := congrArg (markedPresentationClassifyingEquiv R) hclass
-  simpa only [originalMarkedPullback_classifier] using h
+  simpa only [originalMarkedPullback_classifier] using! h
 
 end VasiuICM.StandardModularIntegralLevelThree
 #print axioms VasiuICM.StandardModularIntegralLevelThree.markedCartesianClassifier_unique

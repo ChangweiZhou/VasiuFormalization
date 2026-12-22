@@ -349,7 +349,7 @@ theorem baseChange_multiplyMaps_tmul (A : Type*) [CommRing A] [Bialgebra k A]
         (Coalgebra.comul (R := S) ((1 : S) ⊗ₜ[k] a))
       = tensorBaseChangeAlgEquiv k S X Y ((1 : S) ⊗ₜ[k]
           ((Algebra.TensorProduct.map f g) (Coalgebra.comul (R := k) a))) := by
-  simpa using baseChange_map_comul k S A X Y (S ⊗[k] X) (S ⊗[k] Y)
+  simpa using! baseChange_map_comul k S A X Y (S ⊗[k] X) (S ⊗[k] Y)
     (AlgHom.id _ _) (AlgHom.id _ _) f g a
 
 /-- The binary multiplication coordinate map itself, not only its values on
@@ -968,7 +968,7 @@ theorem AffineGroupHopf.SplitReductiveDatum.baseChange_generated_of_closedSubgro
       have hmem : G.toBaseChange S a ∈ H.ideal.toIdeal := by
         have hbase : G.toBaseChange S a ∈ (K.baseChange S).ideal.toIdeal :=
           HopfIdeal.one_tmul_mem_baseChangeIdeal (R := k) S ha
-        simpa [K] using congrArg
+        simpa [K] using! congrArg
           (fun L : (G.baseChange S).ClosedSubgroup => G.toBaseChange S a ∈ L.ideal.toIdeal)
           (descent.baseChange_contract H) |>.mp hbase
       have hz := htorus (G.toBaseChange S a) hmem
@@ -982,12 +982,12 @@ theorem AffineGroupHopf.SplitReductiveDatum.baseChange_generated_of_closedSubgro
         rfl
       rw [hcalc] at hz
       apply torusInj
-      exact (splitTorusBaseChangeEquiv k S D.rank).injective (by simpa using hz)
+      exact (splitTorusBaseChangeEquiv k S D.rank).injective (by simpa using! hz)
     · intro α hα a ha
       have hmem : G.toBaseChange S a ∈ H.ideal.toIdeal := by
         have hbase : G.toBaseChange S a ∈ (K.baseChange S).ideal.toIdeal :=
           HopfIdeal.one_tmul_mem_baseChangeIdeal (R := k) S ha
-        simpa [K] using congrArg
+        simpa [K] using! congrArg
           (fun L : (G.baseChange S).ClosedSubgroup => G.toBaseChange S a ∈ L.ideal.toIdeal)
           (descent.baseChange_contract H) |>.mp hbase
       have hz := hroot α hα (G.toBaseChange S a) hmem
@@ -1002,7 +1002,7 @@ theorem AffineGroupHopf.SplitReductiveDatum.baseChange_generated_of_closedSubgro
         rfl
       rw [hcalc] at hz
       apply rootInj
-      exact (additiveGroupBaseChangeEquiv k S).injective (by simpa using hz)
+      exact (additiveGroupBaseChangeEquiv k S).injective (by simpa using! hz)
   rw [← descent.baseChange_contract H]
   rw [AffineGroupHopf.ClosedSubgroup.baseChange_ideal, HopfIdeal.baseChange_toIdeal, hK]
   simp [HopfIdeal.baseChangeIdeal]

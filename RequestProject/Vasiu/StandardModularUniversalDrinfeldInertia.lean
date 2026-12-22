@@ -41,7 +41,7 @@ def powerUnitDrinfeldLevel (ℓ : ℕ) (hℓ : 2 ≤ ℓ)
     apply hℓ.trans
     rw [pow_succ]
     exact Nat.le_mul_of_pos_left ℓ (pow_pos (by omega) v)
-  isUnit := by simpa only [Nat.cast_pow] using hunit.pow (v + 1)
+  isUnit := by simpa only [Nat.cast_pow] using! hunit.pow (v + 1)
 
 /-- The full marking gives the donor NOS fixation premise for every power,
 including exponent zero. This is stronger than inertia fixation. -/
@@ -57,7 +57,7 @@ theorem universalDrinfeldLimitPoint_power_torsion_fixed
   | zero =>
       let G := (universalAbelianScheme R).toCommGroupSchemeOver
       have hxone : x = G.toAnthropicRelativeGroupLaw.one _ :=
-        (G.toAnthropicRelativeGroupLaw.isTorsionPoint_one_iff _ x).mp (by simpa using hx)
+        (G.toAnthropicRelativeGroupLaw.isTorsionPoint_one_iff _ x).mp (by simpa using! hx)
       rw [hxone]
       exact congrArg Subtype.val (G.toAnthropicRelativeGroupLaw.one_natural _ _
         (Spec.map (CommRingCat.ofHom (σ : Ω →+* Ω)))

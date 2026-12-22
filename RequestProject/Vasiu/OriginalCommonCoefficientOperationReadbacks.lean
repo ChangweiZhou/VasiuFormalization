@@ -18,7 +18,7 @@ theorem one_full_readback :
     (finiteCoefficientSpecCone D R).π.app j ≫ O.one =
       A.one ≫ e.inv ≫ finiteCoefficientBaseChangeProjection p0 j := by
   apply pullback.hom_ext
-  · simpa only [Category.assoc,finiteCoefficientBaseChangeProjection_fst] using O.one_readback
+  · simpa only [Category.assoc,finiteCoefficientBaseChangeProjection_fst] using! O.one_readback
   · simp only [Category.assoc,O.one_hom,Category.comp_id,
       finiteCoefficientBaseChangeProjection_snd]
     rw [← Category.assoc e.inv,he,← Category.assoc A.one,A.one_hom,Category.id_comp]
@@ -29,7 +29,7 @@ theorem inv_full_readback :
   have heh : e.hom ≫ A.hom = pullback.snd _ _ := by
     rw [← he,← Category.assoc,e.hom_inv_id,Category.id_comp]
   apply pullback.hom_ext
-  · simpa only [Category.assoc,finiteCoefficientBaseChangeProjection_fst] using O.inv_readback
+  · simpa only [Category.assoc,finiteCoefficientBaseChangeProjection_fst] using! O.inv_readback
   · simp only [Category.assoc,O.inv_hom,finiteCoefficientBaseChangeProjection_snd]
     rw [← Category.assoc e.inv,he,← Category.assoc A.inv,A.inv_hom,
       ← Category.assoc e.hom,heh]
@@ -42,7 +42,7 @@ theorem mul_full_readback :
       (Spec.map (CommRingCat.ofHom (algebraMap D R))) A.hom e he).hom ≫
       A.mul ≫ e.inv ≫ finiteCoefficientBaseChangeProjection p0 j := by
   apply pullback.hom_ext
-  · simpa only [Category.assoc,finiteCoefficientBaseChangeProjection_fst] using O.mul_readback
+  · simpa only [Category.assoc,finiteCoefficientBaseChangeProjection_fst] using! O.mul_readback
   · simp only [Category.assoc,O.mul_hom,relativeProductBaseChangeIso_hom_fst_snd,
       finiteCoefficientBaseChangeProjection_snd]
     rw [← Category.assoc e.inv,he,← Category.assoc A.mul,A.mul_hom]

@@ -12,7 +12,7 @@ namespace VasiuICM.SchemeOverlap
     (e : X ≅ Y) (he : e.hom ≫ g = f) (c : T' ⟶ T) :
     pullback f c ≅ pullback g c :=
   asIso (pullback.map f c g c e.hom (𝟙 T') (𝟙 T)
-    (by simpa using he.symm) (by simp))
+    (by simpa using! he.symm) (by simp))
 
 @[reassoc] theorem pullbackIso_hom_fst {X Y T T' : Scheme.{u}}
     (f : X ⟶ T) (g : Y ⟶ T) (e : X ≅ Y) (he : e.hom ≫ g = f)

@@ -40,7 +40,7 @@ theorem localized_source_equation :
       localizedBase a b b * localizedY a b = localizedX a b ^ 3 := by
   have h := affineCoordinateRing_equation_map (sourceCurve a b) (sourceLocalizationMap a b)
   rw [WeierstrassCurve.Affine.equation_iff] at h
-  simpa [WeierstrassCurve.map, sourceCurve, localizedBase, localizedX, localizedY] using h
+  simpa [WeierstrassCurve.map, sourceCurve, localizedBase, localizedX, localizedY] using! h
 
 theorem localized_target_equation :
     ((targetCurve a b).map (localizedBase a b)).toAffine.Equation (outputX a b) (outputY a b) := by

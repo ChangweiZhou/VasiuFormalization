@@ -93,13 +93,13 @@ theorem inputInfinityPairSum_scheme_origin_left [W.IsElliptic] {T : Scheme.{u}}
     have he : Spec.map f ≫ Spec.map (CommRingCat.ofHom (inputInfinityPairLeft W)) =
         Spec.map g ≫ Spec.map (CommRingCat.ofHom (yOriginRingHom W)) := by
       apply (cancel_mono (inputYChartInclusion W)).mp
-      simpa only [hf, hg, Category.assoc] using h
+      simpa only [hf, hg, Category.assoc] using! h
     simp only [← Spec.map_comp] at he
     exact congrArg CommRingCat.Hom.hom (Spec.map_injective he)
   have hu : f.hom (inputInfinityPairLeft W (affineU W)) = 0 := by
-    simpa only [RingHom.comp_apply, yOriginRingHom_U, map_zero] using RingHom.congr_fun hm (affineU W)
+    simpa only [RingHom.comp_apply, yOriginRingHom_U, map_zero] using! RingHom.congr_fun hm (affineU W)
   have hv : f.hom (inputInfinityPairLeft W (affineV W)) = 0 := by
-    simpa only [RingHom.comp_apply, yOriginRingHom_V, map_zero] using RingHom.congr_fun hm (affineV W)
+    simpa only [RingHom.comp_apply, yOriginRingHom_V, map_zero] using! RingHom.congr_fun hm (affineV W)
   have hs := inputInfinityPairSum_origin_left W f.hom hu hv
   have ht : Spec.map f ≫ inputInfinityPairOpenInclusion W ≫
       pullback.snd (structureMorphism W) (structureMorphism W) =
@@ -109,6 +109,6 @@ theorem inputInfinityPairSum_scheme_origin_left [W.IsElliptic] {T : Scheme.{u}}
   rw [← ht] at hs
   change Spec.map f ≫ inputInfinityPairSum W = Spec.map f ≫ inputInfinityPairOpenInclusion W ≫
     pullback.snd (structureMorphism W) (structureMorphism W) at hs
-  simpa only [hf, Category.assoc] using hs
+  simpa only [hf, Category.assoc] using! hs
 
 end VasiuICM.WeierstrassCubic

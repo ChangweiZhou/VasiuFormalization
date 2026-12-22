@@ -48,7 +48,7 @@ theorem nativeCyclicQuotientCoefficientGroupIso_sectionImage :
   rw [he]
   change ((cyclicCoefficientSection W f A).val ≫ qₛ) ≫
       (nativeCyclicQuotientCoefficientIso W f n hu P Q hn hb).hom = _
-  simpa only [Category.assoc] using
+  simpa only [Category.assoc] using!
     nativeCyclicQuotientCoefficientIso_sectionImage W f n hu P Q hn hb A
 
 #print axioms nativeCyclicQuotientCoefficientGroupIso_sectionImage

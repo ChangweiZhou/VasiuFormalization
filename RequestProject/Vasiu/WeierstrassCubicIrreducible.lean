@@ -20,7 +20,7 @@ variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 /-- Dehomogenization is injective on each homogeneous piece of the actual quotient. -/
 theorem dehomCubic_eq_zero_of_homogeneous {n : ℕ} {a : CoordinateRing W}
     (ha : a ∈ degree W n) (h : dehomCubic W a = 0) : a = 0 := by
-  have ha' : a ∈ degree W (n • 1) := by simpa using ha
+  have ha' : a ∈ degree W (n • 1) := by simpa using! ha
   have hf : HomogeneousLocalization.Away.mk (degree W) (z_mem_degree W) n a ha' = 0 := by
     apply (zChartRingEquiv W).injective
     change chartToAffine W

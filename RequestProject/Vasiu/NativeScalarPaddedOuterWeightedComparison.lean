@@ -68,7 +68,7 @@ theorem nativeScalarPaddedOuterWeighted_span :
     ((K).map (DrinfeldMatrixIndex.pairAddHom P.val)).map
       (equalModulusCoefficientMap (Eq.symm (scalarPaddedMiddle_level_eq h))) =
       (K2).map (DrinfeldMatrixIndex.pairAddHom P'.val) := by
-  simpa only [Nat.mul_assoc] using scalarPaddedCoefficientSpan_outer_map_eq
+  simpa only [Nat.mul_assoc] using! scalarPaddedCoefficientSpan_outer_map_eq
     M (3*(d*N)) M2 (3*(d'*N)) e d b e' d' b' (3*N)
     (scalarPaddedMiddle_level_eq h)
     (dvd_mul_of_dvd_left (dvd_mul_left (3*(d*N)) e) (b*b))

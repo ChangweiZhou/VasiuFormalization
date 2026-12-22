@@ -67,7 +67,7 @@ theorem prescribedLimitFieldCoefficientIso_first :
   apply prescribedLimitFieldCoefficientIso_section R h hground
     (prescribedLimitFamilyFirst R 0) (universalIntrinsicFirst R)
   rw [prescribedLimitFamilyFirst_project]
-  simpa only [pow_zero,RelativeGroupLaw.nsmul_one_apply] using prescribedLimitFirst_lower R 0
+  simpa only [pow_zero,RelativeGroupLaw.nsmul_one_apply] using! prescribedLimitFirst_lower R 0
 
 theorem prescribedLimitFieldCoefficientIso_second :
     (prescribedLimitFieldSecond R h).val ≫ (prescribedLimitFieldCoefficientIso R h hground).hom =
@@ -75,7 +75,7 @@ theorem prescribedLimitFieldCoefficientIso_second :
   apply prescribedLimitFieldCoefficientIso_section R h hground
     (prescribedLimitFamilySecond R 0) (universalIntrinsicSecond R)
   rw [prescribedLimitFamilySecond_project]
-  simpa only [pow_zero,RelativeGroupLaw.nsmul_one_apply] using prescribedLimitSecond_lower R 0
+  simpa only [pow_zero,RelativeGroupLaw.nsmul_one_apply] using! prescribedLimitSecond_lower R 0
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.prescribedLimitField_isDrinfeldBasis

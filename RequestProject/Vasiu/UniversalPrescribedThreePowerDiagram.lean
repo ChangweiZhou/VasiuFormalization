@@ -55,7 +55,7 @@ theorem prescribedThreePowerTransitionLE_over {i j : ℕ} (h : i ≤ j) :
   have hh := (prescribedThreePowerDiagramToBase R).naturality (homOfLE h).op
   change prescribedThreePowerTransitionLE R h ≫ (prescribedThreePowerAlgebra R i).baseMap =
     (prescribedThreePowerAlgebra R j).baseMap ≫ 𝟙 _ at hh
-  simpa only [Category.comp_id] using hh
+  simpa only [Category.comp_id] using! hh
 
 theorem prescribedThreePowerTransitionLE_finite_surjective {i j : ℕ} (h : i ≤ j) :
     IsFinite (prescribedThreePowerTransitionLE R h) ∧

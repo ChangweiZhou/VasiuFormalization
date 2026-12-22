@@ -18,7 +18,7 @@ theorem idealNormalInclusion_range_eq_prod :
   change (∀ j, v.2 j ∈ I) ↔
     (v.1 ∈ (⊤ : Submodule A (l → A)) ∧ v.2 ∈ I • (⊤ : Submodule A (t → A)))
   simp only [Submodule.mem_top, true_and]
-  simpa only [Pi.basisFun_repr] using
+  simpa only [Pi.basisFun_repr] using!
     (basis_mem_ideal_smul_top_iff A (t → A) t (Pi.basisFun A t) I v.2).symm
 
 variable (P : Type uP) [AddCommGroup P] [Module A P]

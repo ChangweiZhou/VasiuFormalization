@@ -82,7 +82,7 @@ theorem exists_minimalPrime_le_all_of_connected
     rw [hcompl]
     exact (hfin.subset Set.diff_subset).isClosed_biUnion fun q _ => isClosed_zeroLocus _
   have hclopen : IsClopen (zeroLocus (p0 : Set A)) :=
-    ⟨isClosed_zeroLocus _, by simpa using hclosed.isOpen_compl⟩
+    ⟨isClosed_zeroLocus _, by simpa using! hclosed.isOpen_compl⟩
   have huniv : zeroLocus (p0 : Set A) = Set.univ := hclopen.eq_univ ⟨r0, hp0le⟩
   refine ⟨p0, hp0, fun r hr => ?_⟩
   have hmem : (⟨r, hr⟩ : PrimeSpectrum A) ∈ zeroLocus (p0 : Set A) := by
@@ -125,7 +125,7 @@ theorem isDomain_of_connected_of_forall_localization_isDomain
     have hnil : x ∈ nilradical A := by
       rw [nilradical_eq_sInf]
       exact Submodule.mem_sInf.mpr fun J hJ => hp0le J hJ hx
-    simpa using hnil
+    simpa using! hnil
   subst hbot
   exact IsDomain.of_bot_isPrime A
 

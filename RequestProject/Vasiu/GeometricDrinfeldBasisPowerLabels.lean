@@ -35,7 +35,7 @@ local notation "S" => Spec (CommRingCat.of K)
   apply finProdFinEquiv.injective
   apply G.geometricBasis_tuple_injective P Q hb
   rw [G.basisTuple_powerLabels, G.basisTuple_powerLabels]
-  simpa only [Equiv.symm_apply_apply] using congrArg (fun f => f.left) he
+  simpa only [Equiv.symm_apply_apply] using! congrArg (fun f => f.left) he
 
  theorem geometricBasis_powerLabels_span {n : ℕ} [NeZero n]
     [IsSeparated G.hom] [SmoothOfRelativeDimension 1 G.hom] [Etale (G.torsion n).hom]
@@ -46,7 +46,7 @@ local notation "S" => Spec (CommRingCat.of K)
       (schemeHomOverToOverHom P) (schemeHomOverToOverHom Q) z = T := by
   let U := overHomToSchemeHomOver T
   have hU : (schemeHomOverToOverHom U)^n = 1 := by
-    simpa only [U, schemeHomOverToOverHom_overHomToSchemeHomOver] using hT
+    simpa only [U, schemeHomOverToOverHom_overHomToSchemeHomOver] using! hT
   obtain ⟨i, hi⟩ := G.geometricBasis_section_span hn P Q hb U hU
   refine ⟨finProdFinEquiv.symm i, ?_⟩
   apply Over.OverMorphism.ext
@@ -69,7 +69,7 @@ local notation "S" => Spec (CommRingCat.of K)
     apply finProdFinEquiv.symm.injective
     apply hi
     apply Over.OverMorphism.ext
-    simpa only [G.basisTuple_powerLabels] using hij
+    simpa only [G.basisTuple_powerLabels] using! hij
   · intro T hT
     obtain ⟨z,hz⟩ := hs (schemeHomOverToOverHom T) hT
     refine ⟨finProdFinEquiv z, ?_⟩

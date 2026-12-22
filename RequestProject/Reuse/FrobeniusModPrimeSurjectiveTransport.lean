@@ -11,5 +11,5 @@ theorem frobeniusModPrime_surjective_transport (σ : A →+* A) (τ : B →+* B)
   obtain ⟨a,rfl⟩ := hf b
   have h := Ideal.mem_map_of_mem f (hmod a)
   rw [Ideal.map_span,Set.image_singleton,map_natCast] at h
-  simpa only [map_sub,map_pow,hcomm] using h
+  simpa only [map_sub,map_pow,hcomm] using! h
 end VasiuICM

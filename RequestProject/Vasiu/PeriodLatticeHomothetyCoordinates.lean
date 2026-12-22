@@ -79,7 +79,7 @@ theorem curve_and_coordinates_of_homothety {L K : PeriodPair} {s : ℂ}
   · intro z
     obtain ⟨hx,hy⟩ := weierstrass_coordinates_of_homothety hs hmem z
     constructor
-    · simpa [variableChangeX] using hx.symm
+    · simpa [variableChangeX] using! hx.symm
     · simp only [variableChangeY, Units.val_inv_eq_inv_val, Units.val_mk0,
         zero_mul, sub_zero, hy]
       ring

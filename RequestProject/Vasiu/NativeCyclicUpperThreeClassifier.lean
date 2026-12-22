@@ -20,7 +20,7 @@ def nativeCyclicUpperThreeMarkedFamily : OriginalMarkedFamily R := by
   let P := (projectiveCommGroupScheme W).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) 3 A
   let Q := (projectiveCommGroupScheme W).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) 3 B
   have h3 : IsUnit (3 : R) := by
-    have hm : IsUnit ((d : R)*(3 : R)) := by simpa only [Nat.cast_mul,Nat.cast_ofNat] using hunit
+    have hm : IsUnit ((d : R)*(3 : R)) := by simpa only [Nat.cast_mul,Nat.cast_ofNat] using! hunit
     exact isUnit_of_mul_isUnit_right hm
   exact nativeCyclicNormalizedThreeMarkedFamily W d
     (nativeCyclicUpperDegreeUnit d 3 hunit) P Q hd

@@ -83,8 +83,8 @@ theorem principalAugmentationTaylorDifferential_of_heterogeneousTaylor
         simp only [smul_add, map_add, hx c, hy c]
     | smul a x _ hx =>
         intro c
-        simpa only [smul_smul] using hx (c*a)
-  exact (by simpa only [one_smul] using hall 1 : f w = g w)
+        simpa only [smul_smul] using! hx (c*a)
+  exact (by simpa only [one_smul] using! hall 1 : f w = g w)
 
 theorem principalAugmentationTaylorDifferential_heterogeneous
     (β : B ≃+* K) (hβ : ∀ b : B, algebraMap B K b = β b)

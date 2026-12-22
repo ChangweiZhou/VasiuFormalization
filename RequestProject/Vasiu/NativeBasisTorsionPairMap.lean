@@ -60,10 +60,10 @@ def basisTorsionPairMap : T ⟶ G.torsionPair n :=
     v = G.basisTorsionPairMap t hn P Q hb := by
   apply pullback.hom_ext
   · apply (cancel_mono (G.torsionIncl n)).mp
-    simpa only [Category.assoc] using hP.trans
+    simpa only [Category.assoc] using! hP.trans
       (G.basisTorsionPairMap_first t hn P Q hb).symm
   · apply (cancel_mono (G.torsionIncl n)).mp
-    simpa only [Category.assoc] using hQ.trans
+    simpa only [Category.assoc] using! hQ.trans
       (G.basisTorsionPairMap_second t hn P Q hb).symm
 
 end VasiuICM.CommGroupSchemeOver

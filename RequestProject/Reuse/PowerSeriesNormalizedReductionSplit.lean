@@ -20,7 +20,7 @@ theorem powerSeries_normalized_reduction_split
     change f (coeff e h) = 0
     have hc := coeff_of_lt_order (f := MvPowerSeries.map f h)
       (lt_of_lt_of_le (ENat.coe_lt_coe.mpr he) horder)
-    simpa only [coeff_map] using hc
+    simpa only [coeff_map] using! hc
   let b : MvPowerSeries σ R := fun e =>
     if he0 : e = 0 then 0 else
       if he : e.degree < n then Classical.choose (hd e he) else 0

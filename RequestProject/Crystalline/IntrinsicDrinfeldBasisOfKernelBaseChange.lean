@@ -53,7 +53,7 @@ theorem isDrinfeldBasisOver_of_kernel_baseChange
     I.subschemeι.isClosedEmbedding.injective.comp e.hom.isOpenEmbedding.injective
   have heval (i : Fin (n * n)) (y : T) :
       I.subschemeι (e.hom (k i y)) = graphOver G.hom (a i) (ha i) y := by
-    simpa only [Scheme.Hom.comp_apply] using
+    simpa only [Scheme.Hom.comp_apply] using!
       congrArg (fun q : T ⟶ pullback G.hom t => q y) (hfac i)
   haveI : Etale (I.subschemeι ≫ pullback.snd G.hom t) :=
     G.torsionIdealStruct_property (@Etale) n t inferInstance

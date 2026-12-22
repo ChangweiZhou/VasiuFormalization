@@ -99,7 +99,7 @@ theorem valuation_sum_eq_one {n : ℕ} (b : Fin n → B)
   set al : Fin n → v.adicCompletion F := fun i => algebraMap A (v.adicCompletion F) (a i) with hal
   have hsmall : ∀ i, Valued.v (al i - c i) < 1 := by
     intro i
-    simpa using ha i
+    simpa using! ha i
   have hval_al : ∀ i, Valued.v (al i) = v.intValuation (a i) := by
     intro i
     exact valuation_algebraMap_base v F (a i)
@@ -297,7 +297,7 @@ theorem coefficients_eq_zero_of_sum_eq_zero {n e : ℕ}
   set S : Finset (Fin e) := Finset.univ.filter (fun j => ∃ i, c (i, j) ≠ 0) with hSdef
   have hS : p1.2 ∈ S := by
     simp only [hSdef, Finset.mem_filter, Finset.mem_univ, true_and]
-    exact ⟨p1.1, by simpa using hp1⟩
+    exact ⟨p1.1, by simpa using! hp1⟩
   have hval : ∀ j ∈ S, ∃ m : ℤ,
       Valued.v (y j * algebraMap B (w.adicCompletion L) pi ^ (j : ℕ)) =
         WithZero.exp ((e : ℤ) * m - (j : ℤ)) := by
@@ -337,7 +337,7 @@ theorem coefficients_eq_zero_of_sum_eq_zero {n e : ℕ}
     rw [hm j hj, hm j0 hj0S]
     have hle : (e : ℤ) * m j hj - (j : ℤ) ≤ (e : ℤ) * m j0 hj0S - (j0 : ℤ) := by
       have := hj0max j hj
-      simpa [hj, hj0S] using this
+      simpa [hj, hj0S] using! this
     have hne2 := hdistinct j hj j0 hj0S hne
     exact WithZero.exp_lt_exp.mpr (lt_of_le_of_ne hle hne2)
   have hzero : ∀ j ∉ S, y j * algebraMap B (w.adicCompletion L) pi ^ (j : ℕ) = 0 := by

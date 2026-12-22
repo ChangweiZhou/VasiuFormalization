@@ -33,7 +33,7 @@ theorem IsDrinfeldBasisOver.section_ranges_disjoint {n : ℕ}
   apply Set.disjoint_iff_forall_ne.mp (h.graph_ranges_disjoint G (𝟙 S) hij)
     ⟨x, rfl⟩ ⟨y, rfl⟩
   apply (pullback.fst G.hom (𝟙 S)).isOpenEmbedding.injective
-  simpa only [← Scheme.Hom.comp_apply, graphOver_fst] using hxy
+  simpa only [← Scheme.Hom.comp_apply, graphOver_fst] using! hxy
 
 end VasiuICM.CommGroupSchemeOver
 
@@ -60,7 +60,7 @@ private theorem nsmul_two_left_of_cube (P : SchemeHomOver (𝟙 S) (G).hom)
       P.1 ≫ projectiveNegation W := by
   have hp : (schemeHomOverToOverHom P) ^ 2 = (schemeHomOverToOverHom P)⁻¹ := by
     apply eq_inv_iff_mul_eq_one.mpr
-    simpa only [pow_succ] using hP
+    simpa only [pow_succ] using! hP
   have h := congrArg (fun q : Over.mk (𝟙 S) ⟶ (G).overObj => q.left)
     ((G).toAnthropicRelativeGroupLaw_nsmul (𝟙 S) 2 P)
   change ((G).toAnthropicRelativeGroupLaw.nsmul (𝟙 S) 2 P).1 =
@@ -83,7 +83,7 @@ theorem intrinsicThreeBasis_first_disjoint_inverse
       RelativeGroupLaw.mul_one]
     exact nsmul_two_left_of_cube W P
       (h.generators_pow_eq_one (G) (𝟙 S) (by decide : 2 ≤ 3)).1
-  simpa only [basisTuple_three_first, hd] using hh
+  simpa only [basisTuple_three_first, hd] using! hh
 
 /-- Both generators are disjoint from their actual inverses. -/
 theorem intrinsicThreeBasis_disjoint_inverses
@@ -106,7 +106,7 @@ theorem intrinsicThreeBasis_cross_disjoint
       Disjoint (Set.range P.1) (Set.range (Q.1 ≫ projectiveNegation W)) := by
   constructor
   · have hh := h.section_ranges_disjoint (G) (show (3 : Fin 9) ≠ 1 by decide)
-    simpa only [basisTuple_three_first, basisTuple_three_second] using hh
+    simpa only [basisTuple_three_first, basisTuple_three_second] using! hh
   · have hh := h.section_ranges_disjoint (G) (show (3 : Fin 9) ≠ 2 by decide)
     have hd : (G).toAnthropicRelativeGroupLaw.basisTupleOver 3 (𝟙 S) P Q (2 : Fin 9) =
         Q.1 ≫ projectiveNegation W := by
@@ -115,7 +115,7 @@ theorem intrinsicThreeBasis_cross_disjoint
         RelativeGroupLaw.one_mul]
       exact nsmul_two_left_of_cube W Q
         (h.generators_pow_eq_one (G) (𝟙 S) (by decide : 2 ≤ 3)).2
-    simpa only [basisTuple_three_first, hd] using hh
+    simpa only [basisTuple_three_first, hd] using! hh
 
 end VasiuICM.WeierstrassCubic
 

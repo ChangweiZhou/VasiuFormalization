@@ -23,7 +23,7 @@ theorem projectiveMulByN_coefficient_isPullback :
       ((G).mulByN n) (projectiveCoefficientMap W f) := by
   have h : IsPullback ((Gf).mulByN n ≫ (Gf).hom) (projectiveCoefficientMap W f)
       (Spec.map (CommRingCat.ofHom f)) ((G).mulByN n ≫ (G).hom) := by
-    simpa only [CommGroupSchemeOver.mulByN_comp_hom] using
+    simpa only [CommGroupSchemeOver.mulByN_comp_hom] using!
       (projectiveCoefficient_isPullback W f).flip
   exact (h.of_right (projectiveMulByN_coefficient W f n)
     (projectiveCoefficient_isPullback W f).flip).flip

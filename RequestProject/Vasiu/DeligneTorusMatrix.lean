@@ -76,11 +76,11 @@ theorem complexUnitsToGL2_injective : Function.Injective complexUnitsToGL2 := by
   · have h00 := congrArg
       (fun g : Matrix.GeneralLinearGroup (Fin 2) ℝ =>
         (g : Matrix (Fin 2) (Fin 2) ℝ) 0 0) h
-    simpa [complexUnitsToGL2, complexMultiplicationMatrix] using h00
+    simpa [complexUnitsToGL2, complexMultiplicationMatrix] using! h00
   · have h10 := congrArg
       (fun g : Matrix.GeneralLinearGroup (Fin 2) ℝ =>
         (g : Matrix (Fin 2) (Fin 2) ℝ) 1 0) h
-    simpa [complexUnitsToGL2, complexMultiplicationMatrix] using h10
+    simpa [complexUnitsToGL2, complexMultiplicationMatrix] using! h10
 
 /-- The image consists exactly of invertible real matrices having the
 complex-multiplication shape. -/
@@ -97,10 +97,10 @@ theorem mem_range_complexUnitsToGL2_iff_matrix_shape
       intro hz0
       have ha : M 0 0 = 0 := by
         have h := congrArg Complex.re hz0
-        simpa [z] using h
+        simpa [z] using! h
       have hb : M 1 0 = 0 := by
         have h := congrArg Complex.im hz0
-        simpa [z] using h
+        simpa [z] using! h
       have hdet : Matrix.det (M : Matrix (Fin 2) (Fin 2) ℝ) ≠ 0 :=
         isUnit_iff_ne_zero.mp (Matrix.GeneralLinearGroup.det M).isUnit
       apply hdet
@@ -130,7 +130,7 @@ theorem mem_range_complexUnitsToRepresentedGL2RealPoints_iff_matrix_shape
       M 0 0 = M 1 1 ∧ M 0 1 = -M 1 0 := by
   constructor
   · rintro ⟨z, rfl⟩
-    simpa [complexUnitsToRepresentedGL2RealPoints] using
+    simpa [complexUnitsToRepresentedGL2RealPoints] using!
       (mem_range_complexUnitsToGL2_iff_matrix_shape
         (complexUnitsToGL2 z)).mp ⟨z, rfl⟩
   · intro h
@@ -140,7 +140,7 @@ theorem mem_range_complexUnitsToRepresentedGL2RealPoints_iff_matrix_shape
     refine ⟨z, ?_⟩
     apply (GeneralLinearCoordinate.affineGroupPointsMulEquiv
       (Fin 2) ℝ).injective
-    simpa [complexUnitsToRepresentedGL2RealPoints] using hz
+    simpa [complexUnitsToRepresentedGL2RealPoints] using! hz
 
 theorem complexUnitsToRepresentedGL2RealPoints_injective :
     Function.Injective complexUnitsToRepresentedGL2RealPoints :=

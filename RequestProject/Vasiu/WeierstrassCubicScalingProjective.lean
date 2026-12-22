@@ -69,7 +69,7 @@ private theorem away_comp_transition {e : ℕ}
     (hx : x = s * r) (hq : q = t * v) :
     (scalingAwayMap W V f hf x q hxq).comp (awayMap (degree W) hdeg hx) =
       (awayMap (degree V)
-        (show v ∈ degree V e from by simpa only [hr] using hf _ _ hdeg) hq).comp
+        (show v ∈ degree V e from by simpa only [hr] using! hf _ _ hdeg) hq).comp
         (scalingAwayMap W V f hf s t hs) := by
   subst hx
   subst hq
@@ -80,7 +80,7 @@ private theorem spec_transition {e : ℕ}
     (hs : f s = t) (hr : f r = v) (hxq : f x = q) (hdeg : r ∈ degree W e)
     (hx : x = s * r) (hq : q = t * v) :
     Spec.map (CommRingCat.ofHom (awayMap (degree V)
-        (show v ∈ degree V e from by simpa only [hr] using hf _ _ hdeg) hq)) ≫
+        (show v ∈ degree V e from by simpa only [hr] using! hf _ _ hdeg) hq)) ≫
         Spec.map (CommRingCat.ofHom (scalingAwayMap W V f hf s t hs)) =
       Spec.map (CommRingCat.ofHom (scalingAwayMap W V f hf x q hxq)) ≫
         Spec.map (CommRingCat.ofHom (awayMap (degree W) hdeg hx)) := by
@@ -95,7 +95,7 @@ private theorem localMap_transition {m n : ℕ}
     (hs : f s = t) (hr : f r = v) (hxq : f x = q)
     (hx : x = s * r) (hq : q = t * v) :
     Spec.map (CommRingCat.ofHom (awayMap (degree V)
-        (show v ∈ degree V n from by simpa only [hr] using hf _ _ hrdeg) hq)) ≫
+        (show v ∈ degree V n from by simpa only [hr] using! hf _ _ hrdeg) hq)) ≫
         localMap W V f hf s t hsdeg hm hs =
       localMap W V f hf x q (hx ▸ SetLike.mul_mem_graded hsdeg hrdeg)
         (hm.trans_le (Nat.le_add_right m n)) hxq := by

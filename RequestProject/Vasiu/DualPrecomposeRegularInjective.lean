@@ -35,7 +35,7 @@ theorem dual_precompose_app_injective_of_regular_frame
   rw [_root_.map_smul,_root_.map_smul] at he
   apply sub_eq_zero.mp
   exact (mem_nonZeroDivisors_iff_right.mp ht) (f.eval ξ - g.eval ξ)
-    (by rw [sub_mul]; simpa only [smul_eq_mul,mul_comm] using sub_eq_zero.mpr he)
+    (by rw [sub_mul]; simpa only [smul_eq_mul,mul_comm] using! sub_eq_zero.mpr he)
 
 /-- Local injectivity of a module-sheaf map on arbitrarily small affine
 neighborhoods implies arbitrary-open injectivity, by sheaf separatedness. -/

@@ -58,9 +58,9 @@ theorem trivial_lie_tangent_subsingleton
   apply Va3.Lie.LieTangent.ext
   apply Over.OverMorphism.ext
   have hv : v.hom.left = (Va3.Lie.dPt (CommRingCat.of R)).hom := by
-    simpa using Over.w v.hom
+    simpa using! Over.w v.hom
   have hw : w.hom.left = (Va3.Lie.dPt (CommRingCat.of R)).hom := by
-    simpa using Over.w w.hom
+    simpa using! Over.w w.hom
   rw [hv, hw]
 
 end PositiveDimensionalAbelianSchemeWitness

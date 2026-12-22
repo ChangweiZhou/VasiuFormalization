@@ -69,7 +69,7 @@ def IsCodimensionZeroComponentIdeal {R : Type u} [CommRing R] (I : Ideal R) : Pr
 /-- A single minimal prime is an intersection of codimension-zero primes. -/
 theorem IsCodimensionZeroComponentIdeal.of_mem_minimalPrimes {R : Type u} [CommRing R]
     {p : Ideal R} (hp : p ∈ minimalPrimes R) : IsCodimensionZeroComponentIdeal p :=
-  ⟨{p}, by simpa using hp, by simp⟩
+  ⟨{p}, by simpa using! hp, by simp⟩
 
 /-- The unit ideal is the empty intersection of codimension-zero primes. -/
 theorem isCodimensionZeroComponentIdeal_top {R : Type u} [CommRing R] :
@@ -208,14 +208,14 @@ theorem ideal_le_ker_or_ideal_le_ker_of_inf_eq_bot
     ⟨I.mul_mem_right y hxI, J.mul_mem_left x hyJ⟩
   have hxy_zero : x * y = 0 := by
     have : x * y ∈ (⊥ : Ideal R) := by
-      simpa [hIJ] using hxy_mem
+      simpa [hIJ] using! hxy_mem
     exact Ideal.mem_bot.mp this
   have hx_ne : f x ≠ 0 := by
-    simpa [RingHom.mem_ker] using hxker
+    simpa [RingHom.mem_ker] using! hxker
   have hy_ne : f y ≠ 0 := by
-    simpa [RingHom.mem_ker] using hyker
+    simpa [RingHom.mem_ker] using! hyker
   have hmap_xy : f x * f y = 0 := by
-    simpa [map_mul] using congrArg f hxy_zero
+    simpa [map_mul] using! congrArg f hxy_zero
   exact (mul_ne_zero hx_ne hy_ne) hmap_xy
 
 /-- Component-family specialization of
@@ -550,8 +550,8 @@ theorem one_notMem_overlapIdeal : (1 : R2) ∉ overlapIdeal exampleFamily 0 1 :=
   have hy : (X 1 : R2) ∈ RingHom.ker evalOrigin := by
     simp [RingHom.mem_ker, evalOrigin]
   have hle : overlapIdeal exampleFamily 0 1 ≤ RingHom.ker evalOrigin :=
-    sup_le (by simpa [xIdeal, Ideal.span_le, Set.singleton_subset_iff] using hx)
-      (by simpa [yIdeal, Ideal.span_le, Set.singleton_subset_iff] using hy)
+    sup_le (by simpa [xIdeal, Ideal.span_le, Set.singleton_subset_iff] using! hx)
+      (by simpa [yIdeal, Ideal.span_le, Set.singleton_subset_iff] using! hy)
   intro h
   have h1 : evalOrigin 1 = 0 := hle h
   simp [evalOrigin] at h1

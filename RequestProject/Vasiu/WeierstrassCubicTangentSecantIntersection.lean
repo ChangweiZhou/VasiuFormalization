@@ -84,7 +84,7 @@ private theorem awayProduct_isPushout {R : Type u} [CommRing R] (x y : R) :
         (S := Localization.Away x) (P := Localization.Away (x * y)) x y
           (algebraMap R (Localization.Away x) r)) =
       s.inl.hom (algebraMap R (Localization.Away x) r)
-    simpa only [IsLocalization.Away.awayToAwayRight_eq] using hl r
+    simpa only [IsLocalization.Away.awayToAwayRight_eq] using! hl r
   · apply CommRingCat.hom_ext
     apply IsLocalization.ringHom_ext (Submonoid.powers y)
     apply RingHom.ext
@@ -110,7 +110,7 @@ private theorem awayProduct_isPushout {R : Type u} [CommRing R] (x y : R) :
     change m.hom (IsLocalization.Away.awayToAwayRight
         (S := Localization.Away x) (P := Localization.Away (x * y)) x y
           (algebraMap R (Localization.Away x) r)) = k r at hm₁'
-    simpa only [IsLocalization.Away.awayToAwayRight_eq] using hm₁'
+    simpa only [IsLocalization.Away.awayToAwayRight_eq] using! hm₁'
 
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 
@@ -139,8 +139,8 @@ private def intersectionAffinePairInclusion :
       pullback (structureMorphism W) (structureMorphism W) :=
   pullback.map _ _ _ _ (affineChartInclusion W) (affineChartInclusion W)
     (𝟙 (Spec (CommRingCat.of A)))
-    (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
-    (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
 
 private instance intersectionAffinePairInclusion_isOpenImmersion :
     IsOpenImmersion (intersectionAffinePairInclusion W) := by

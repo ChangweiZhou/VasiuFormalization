@@ -30,7 +30,7 @@ theorem exists_power_completion_preimage (n : ℕ) (x : AdicCompletion I R)
         (a (n+k)) = 0 :=
       (AdicCompletion.AdicCauchySequence.mk_eq_mk (Nat.le_add_right n k) a).trans han
     have hm := (Submodule.Quotient.mk_eq_zero _).mp hz
-    simpa using hm
+    simpa using! hm
   let b : AdicCompletion.AdicCauchySequence I ↥(I ^ n) :=
     ⟨fun k => ⟨a (n+k), hamem k⟩, by
       intro k l hkl
@@ -41,7 +41,7 @@ theorem exists_power_completion_preimage (n : ℕ) (x : AdicCompletion I R)
         Submodule.map (I ^ n).subtype (I ^ k • (⊤ : Submodule R ↥(I ^ n)))
       rw [map_power_subtype_smul]
       have hd := SModEq.sub_mem.mp (a.property (Nat.add_le_add_left hkl n))
-      simpa using hd⟩
+      simpa using! hd⟩
   refine ⟨AdicCompletion.mk I ↥(I ^ n) b, ?_⟩
   rw [AdicCompletion.map_mk]
   apply AdicCompletion.ext
@@ -65,9 +65,9 @@ theorem power_completion_image_mem (hI : I.FG) (n : ℕ)
       change a * algebraMap R (AdicCompletion I R) (r : R) ∈ _
       have hm := Submodule.smul_mem_smul r.property
         (show a ∈ (⊤ : Submodule R (AdicCompletion I R)) from trivial)
-      simpa only [Algebra.smul_def, mul_comm] using hm
+      simpa only [Algebra.smul_def, mul_comm] using! hm
   | add a b ha hb =>
-      simpa only [map_add] using Submodule.add_mem
+      simpa only [map_add] using! Submodule.add_mem
         (I ^ n • (⊤ : Submodule R (AdicCompletion I R))) ha hb
 
 /-- Exact kernel of the actual nth evaluation, with only FG(I). -/
@@ -86,7 +86,7 @@ theorem ker_eval_eq_power_smul (hI : I.FG) (n : ℕ) :
       (I ^ n • ⊤ : Submodule R R) (AdicCompletion.eval I R n x)
     rw [← ha, ← Submodule.Quotient.mk_smul]
     apply (Submodule.Quotient.mk_eq_zero _).mpr
-    simpa using (I ^ n).mul_mem_right a hr
+    simpa using! (I ^ n).mul_mem_right a hr
 
 #print axioms exists_power_completion_preimage
 #print axioms ker_eval_eq_power_smul

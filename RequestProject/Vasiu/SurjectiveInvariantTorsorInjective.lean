@@ -39,7 +39,7 @@ theorem invariant_delta_tensor_reconstruction
     change (∑ k, ((invariantGroupTrace O A Γ (y k * b) :
       invariantSubalgebra O A Γ) : A) * x k) = b
     simp only [invariantGroupTrace_coe]
-    simpa only [mul_comm] using
+    simpa only [mul_comm] using!
       invariant_delta_trace_reconstruction (A := A) (Γ := Γ) n x y hd b
   | add z w hz hw =>
     simpa only [map_add,Pi.add_apply,add_mul,Finset.sum_add_distrib,add_tmul,hz,hw]

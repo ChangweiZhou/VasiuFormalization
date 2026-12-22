@@ -22,7 +22,7 @@ theorem identityDivisor_unit_leadingCoefficient_zero
         (Hom.app (A.unitToIdentityDivisor n) U.1 a)) = 0 := by
   have ha : Hom.app (A.unitToIdentityDivisor n) U.1 a =
       a • Hom.app (A.unitToIdentityDivisor n) U.1 (1 : Γ(A.carrier,U.1)) := by
-    simpa only [smul_eq_mul,mul_one] using
+    simpa only [smul_eq_mul,mul_one] using!
       (Hom.app_smul (A.unitToIdentityDivisor n) a (1 : Γ(A.carrier,U.1)))
   have he : A.identityDivisorFrameCoefficient n U.1 ξ
       (Hom.app (A.unitToIdentityDivisor n) U.1 a) = a * t^n := by

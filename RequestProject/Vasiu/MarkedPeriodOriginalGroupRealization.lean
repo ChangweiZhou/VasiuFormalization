@@ -51,16 +51,16 @@ local instance periodModelElliptic (J : HodgeDomain) : (model J).IsElliptic :=
   have hE : E.hom.hom.hom.left = e.hom :=
     A.pointedGroupObjectIso_inv_left H e.symm he' h0'
   refine ⟨E,?_,?_,?_,x0,y0,x1,y1,hP,hQ,hp,hq,?_,?_⟩
-  · simpa only [hE] using he
-  · simpa only [hE] using h0
+  · simpa only [hE] using! he
+  · simpa only [hE] using! h0
   · intro n
     rw [hE]
     have h := A.pointedMorphism_mulByN H e.inv he' h0' n
     have hh := congrArg (fun f => e.hom ≫ f ≫ e.hom) h
     simpa only [Category.assoc,Iso.inv_hom_id_assoc,Iso.inv_hom_id,
       Iso.hom_inv_id_assoc,Iso.hom_inv_id,Category.comp_id,Category.id_comp] using hh.symm
-  · simpa only [hE] using hPe
-  · simpa only [hE] using hQe
+  · simpa only [hE] using! hPe
+  · simpa only [hE] using! hQe
 
 end VasiuICM.StandardModularPeriodUniformization
 #print axioms VasiuICM.StandardModularPeriodUniformization.exists_markedPeriod_originalGroupIso

@@ -40,7 +40,7 @@ theorem tracePair_selectedFactor
     rw [← Algebra.trace_eq_matrix_trace b]
     exact algebraTrace_of_selectedFactorEquiv R S ε hε F c
   rw [ht] at h
-  simpa only [← map_mul] using h
+  simpa only [← map_mul] using! h
 
 /-- Ring-valued target form, normalizing scalar multiplication before any jet specialization. -/
 theorem tracePair_selectedFactor_ringTarget
@@ -56,7 +56,7 @@ theorem tracePair_selectedFactor_ringTarget
         algebraMap R M (selectedFactorAugmentation ε F c) *
           D (selectedFactorAugmentation ε F d) := by
   have h := tracePair_selectedFactor D b ε hε F c d
-  simpa only [Algebra.smul_def] using h
+  simpa only [Algebra.smul_def] using! h
 
 open PolynomialJet
 

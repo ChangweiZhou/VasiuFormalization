@@ -49,7 +49,7 @@ theorem schemeTriplePair23Iso_readback (a b c : P) :
         ActualTripleSource.stagePair23 R i P s D.stage a b c := by
     rw [Category.assoc, W.schemePatchPairLeftOriginalMap_ground,
       ← Category.assoc, hr]
-    simpa only [Category.assoc, schemePairFullMap] using
+    simpa only [Category.assoc, schemePairFullMap] using!
       congrArg (fun f => (A.baseChange (ActualTripleSource.uTriple R i P s uPair a b c)).hom ≫ f)
         (ActualTripleSource.pair23_full_square R i P s D.stage a b c).symm
   have hgRight : (r ≫ W.schemePatchPairRightOriginalMap D b c) ≫
@@ -60,7 +60,7 @@ theorem schemeTriplePair23Iso_readback (a b c : P) :
         ActualTripleSource.stagePair23 R i P s D.stage a b c := by
     rw [Category.assoc, W.schemePatchPairRightOriginalMap_ground,
       ← Category.assoc, hr]
-    simpa only [Category.assoc, schemePairFullMap] using
+    simpa only [Category.assoc, schemePairFullMap] using!
       congrArg (fun f => (A.baseChange (ActualTripleSource.uTriple R i P s uPair a b c)).hom ≫ f)
         (ActualTripleSource.pair23_full_square R i P s D.stage a b c).symm
   apply LiteralNormalizedOverlap.readback
@@ -70,8 +70,8 @@ theorem schemeTriplePair23Iso_readback (a b c : P) :
     (ActualTripleSource.stagePair23 R i P s D.stage a b c)
     (ActualTripleSource.stageSecond R i P s D.stage a b c)
     (ActualTripleSource.stageThird R i P s D.stage a b c)
-    (by simpa only [schemePairLeftBase, ActualTripleSource.stageSecond] using
-      (ActualTripleSource.stage_second_routes R i P s D.stage a b c).symm) (by simpa only [schemePairRightBase, ActualTripleSource.stageThird] using
+    (by simpa only [schemePairLeftBase, ActualTripleSource.stageSecond] using!
+      (ActualTripleSource.stage_second_routes R i P s D.stage a b c).symm) (by simpa only [schemePairRightBase, ActualTripleSource.stageThird] using!
       (ActualTripleSource.stage_third_routes R i P s D.stage a b c).symm)
     (W.schemeCanonicalPairIso D b c) (W.schemeCanonicalPairIso_ground D b c)
     (r ≫ W.schemePatchPairLeftOriginalMap D b c)
@@ -79,7 +79,7 @@ theorem schemeTriplePair23Iso_readback (a b c : P) :
     ((A.baseChange (ActualTripleSource.uTriple R i P s uPair a b c)).hom ≫
       ActualTripleSource.fullProjection R i P s D.stage a b c)
     hgLeft hgRight
-  · simpa only [Category.assoc] using
+  · simpa only [Category.assoc] using!
       congrArg (fun f => r ≫ f) (W.schemeCanonicalPairIso_patch_readback D b c)
   · apply literalDoublePullback_fst_eq (M b).model.hom
       (W.schemePatchBaseMap D b) (W.schemePairLeftBase D b c)
@@ -91,7 +91,7 @@ theorem schemeTriplePair23Iso_readback (a b c : P) :
         (ActualTripleSource.fullSecond R i P s a b c)
         (ActualTripleSource.uTriple_pair23 R i P s uP uPair hleft hright a b c)
         (hleft b c)
-        (ActualTripleSource.uTriple_second R i P s uP uPair hright a b c) (by simpa only [ActualTripleSource.fullSecond] using
+        (ActualTripleSource.uTriple_second R i P s uP uPair hright a b c) (by simpa only [ActualTripleSource.fullSecond] using!
           (ActualTripleSource.full_second_routes R i P s a b c).symm)
       simpa only [Category.assoc, r,
         W.schemePatchPairLeftOriginalMap_original,
@@ -110,7 +110,7 @@ theorem schemeTriplePair23Iso_readback (a b c : P) :
         (W.schemePairLeftBase D b c)
         (ActualTripleSource.stageSecond R i P s D.stage a b c)
         hgLeft (W.schemeTripleSecondOriginalMap_ground D a b c)
-        (by simpa only [schemePairLeftBase, ActualTripleSource.stageSecond] using
+        (by simpa only [schemePairLeftBase, ActualTripleSource.stageSecond] using!
       (ActualTripleSource.stage_second_routes R i P s D.stage a b c).symm)
   · apply literalDoublePullback_fst_eq (M c).model.hom
       (W.schemePatchBaseMap D c) (W.schemePairRightBase D b c)
@@ -122,7 +122,7 @@ theorem schemeTriplePair23Iso_readback (a b c : P) :
         (ActualTripleSource.fullThird R i P s a b c)
         (ActualTripleSource.uTriple_pair23 R i P s uP uPair hleft hright a b c)
         (hright b c)
-        (ActualTripleSource.uTriple_third R i P s uP uPair hleft hright a b c) (by simpa only [ActualTripleSource.fullThird] using
+        (ActualTripleSource.uTriple_third R i P s uP uPair hleft hright a b c) (by simpa only [ActualTripleSource.fullThird] using!
           (ActualTripleSource.full_third_routes R i P s a b c).symm)
       simpa only [Category.assoc, r,
         W.schemePatchPairRightOriginalMap_original,
@@ -141,7 +141,7 @@ theorem schemeTriplePair23Iso_readback (a b c : P) :
         (W.schemePairRightBase D b c)
         (ActualTripleSource.stageThird R i P s D.stage a b c)
         hgRight (W.schemeTripleThirdOriginalMap_ground D a b c)
-        (by simpa only [schemePairRightBase, ActualTripleSource.stageThird] using
+        (by simpa only [schemePairRightBase, ActualTripleSource.stageThird] using!
       (ActualTripleSource.stage_third_routes R i P s D.stage a b c).symm)
   · exact (W.schemeTripleSecondOriginalMap_ground D a b c).symm
   · exact (W.schemeTripleThirdOriginalMap_ground D a b c).symm

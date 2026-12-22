@@ -27,7 +27,7 @@ theorem filteredCubicChartTwo_zeroCoordinate_mem_nonZeroDivisors
   apply e.injective
   rw [map_zero]
   apply (mem_nonZeroDivisors_iff_right.mp hv) (e z)
-  simpa only [map_mul,map_zero] using congrArg e hz
+  simpa only [map_mul,map_zero] using! congrArg e hz
 
 end VasiuICM
 #print axioms VasiuICM.filteredCubicChartTwo_zeroCoordinate_mem_nonZeroDivisors

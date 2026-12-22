@@ -33,7 +33,7 @@ theorem wittFiniteTargetDividedFrobenius_span_range (hp : 3≤p) :
   intro a ha
   have h1 : (1:B) ∈ Submodule.span B (Set.range (wittFiniteTargetDividedFrobenius p k n hn hp)) :=
     Submodule.subset_span ⟨wittFiniteTargetVOne p k n hn hp, wittFiniteTargetDividedFrobenius_VOne p k n hn hp⟩
-  simpa only [smul_eq_mul,mul_one] using
+  simpa only [smul_eq_mul,mul_one] using!
     (Submodule.span B (Set.range (wittFiniteTargetDividedFrobenius p k n hn hp))).smul_mem a h1
 
 theorem wittFiniteTargetDividedFrobenius_relation (hp : 3≤p) (z : I) :

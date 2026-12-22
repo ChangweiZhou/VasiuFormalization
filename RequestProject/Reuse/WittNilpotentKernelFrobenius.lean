@@ -14,7 +14,7 @@ theorem wittQuotientKernel_coeff_mem (J : Ideal A) (w : WittVector p A)
     w.coeff i ∈ J := by
   apply Ideal.Quotient.eq_zero_iff_mem.mp
   have h := congrArg (fun z : WittVector p (A ⧸ J) => z.coeff i) hw
-  simpa only [WittVector.map_coeff, WittVector.zero_coeff] using h
+  simpa only [WittVector.map_coeff, WittVector.zero_coeff] using! h
 
 /-- Any exponent dominating the ideal nilpotence degree annihilates the full Witt kernel. -/
 theorem wittQuotientKernel_frobenius_iterate_zero_of_bound

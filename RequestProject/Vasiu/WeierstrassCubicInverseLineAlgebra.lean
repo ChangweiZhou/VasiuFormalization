@@ -28,7 +28,7 @@ theorem LineData.inverse_third_zero (W : WeierstrassCurve R) (u v s t l m r z j 
     (hm : m = 0)
     (hn : s*(-1-W.a₁*u-W.a₃*v) = u)
     (hj : leadingDenominator W l*j = 1) : r = 0 ∧ z = 0 := by
-  have hp : v = l*u := by simpa only [hm, add_zero] using h.first
+  have hp : v = l*u := by simpa only [hm, add_zero] using! h.first
   have hrel : u+s+u*s*(W.a₁+W.a₃*l) = 0 := by
     rw [hp] at hn
     linear_combination -hn

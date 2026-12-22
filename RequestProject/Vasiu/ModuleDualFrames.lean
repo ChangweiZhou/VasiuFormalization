@@ -53,7 +53,7 @@ theorem frameLocalHom_restrict_eval_frame (ξ : Γ(M, U)) (hξ : IsFrameOn ξ U)
       (M.presheaf.map (homOfLE hVU).op ξ)
   have h := frameLocalHom_restrict_app_smul ξ hξ hVU (Over.mk (𝟙 V)) 1
   rw [hr] at h
-  simpa only [LocalLinearHom.eval, one_smul] using h
+  simpa only [LocalLinearHom.eval, one_smul] using! h
 
 /-- Every local dual section is the explicit scalar multiple given by its
 value on the original frame. This is an equality of maps on all subopens. -/

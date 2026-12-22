@@ -37,7 +37,7 @@ def schemePatchPairRightGroupReadback (a b : P) :
       Spec.map (CommRingCat.ofHom (actualLocalizedFullProductRight R i (s a) (s b))) ≫
         actualLocalizedFullToRefined R i (s b) (M b).atlas.model.modelStage
           (M b).atlas.model.refinement (M b).refinement := by
-    simpa only [Category.assoc] using W.schemePairRight_full_patch_square D a b
+    simpa only [Category.assoc] using! W.schemePairRight_full_patch_square D a b
   let r : Readback (A.baseChange (uPair a b)).toCommGroupSchemeOver
       (M b).model.toCommGroupSchemeOver
       ((W.schemePairFullMap D a b ≫ W.schemePairRightBase D a b) ≫

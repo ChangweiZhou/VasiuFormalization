@@ -65,7 +65,7 @@ theorem principal_cover_model_coefficients_descend
     apply (Ideal.eq_top_iff_one _).mpr
     apply Ideal.mem_span_range_iff_exists_fun.mpr
     refine ⟨fun i => e.symm (c i),?_⟩
-    simpa only [map_sum,map_mul,map_one] using congrArg e.symm hc
+    simpa only [map_sum,map_mul,map_one] using! congrArg e.symm hc
   obtain ⟨D,hAD,hD,fD,hread,hspan⟩ :=
     finite_ambient_principal_cover_descend A hA (fun i => e.symm (f i)) hback
   refine ⟨D,hAD,hD,fD,?_,hspan⟩

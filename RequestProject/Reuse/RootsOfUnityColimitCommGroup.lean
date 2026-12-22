@@ -68,7 +68,7 @@ def rootsUnityPrimePowerDiagramGrpObj (p : ℕ) [NeZero p] :
           ((rootsUnityPrimePowerSheafDiagram R p).map f).hom.hom.hom
         haveI : IsMonHom g :=
           ((rootsUnityPrimePowerSheafDiagram R p).map f).hom.hom.isMonHom_hom
-        simpa using (IsMonHom.one_hom g).symm }
+        simpa using! (IsMonHom.one_hom g).symm }
   mul :=
     { app r := μ[(rootsUnityCommGroupSheaf R (p ^ r)).X]
       naturality := by
@@ -78,7 +78,7 @@ def rootsUnityPrimePowerDiagramGrpObj (p : ℕ) [NeZero p] :
           ((rootsUnityPrimePowerSheafDiagram R p).map f).hom.hom.hom
         haveI : IsMonHom g :=
           ((rootsUnityPrimePowerSheafDiagram R p).map f).hom.hom.isMonHom_hom
-        simpa using (IsMonHom.mul_hom g).symm }
+        simpa using! (IsMonHom.mul_hom g).symm }
   one_mul := by
     apply NatTrans.ext
     funext r

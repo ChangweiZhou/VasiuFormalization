@@ -24,7 +24,7 @@ private theorem tensor_inclusion_eq_upward
     ext z
     rfl
   have hh := congrArg (LinearMap.rTensor N (Subalgebra.inclusion hBC).toLinearMap) h
-  simpa only [← LinearMap.comp_apply, ← LinearMap.rTensor_comp, hc] using hh
+  simpa only [← LinearMap.comp_apply, ← LinearMap.rTensor_comp, hc] using! hh
 
 /-- One enlarged finite coefficient algebra realizes ALL supplied finite tensor
 equalities, not separate incompatible choices for each relation. -/

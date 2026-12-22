@@ -25,7 +25,7 @@ variable {T U : Type u} [CommRing T] [CommRing U]
 theorem isUnit_three_mul_discriminant_map (W : WeierstrassCurve T)
     (hu : IsUnit ((3 : T) * W.Δ)) (f : T →+* U) :
     IsUnit ((3 : U) * (W.map f).Δ) := by
-  simpa only [map_mul, map_ofNat, WeierstrassCurve.map_Δ] using hu.map f
+  simpa only [map_mul, map_ofNat, WeierstrassCurve.map_Δ] using! hu.map f
 
 /-- Normalization commutes with arbitrary ring homomorphisms. -/
 theorem normalizingChange_map (W : WeierstrassCurve T)

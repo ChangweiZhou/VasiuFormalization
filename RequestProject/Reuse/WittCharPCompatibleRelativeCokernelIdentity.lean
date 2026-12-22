@@ -48,7 +48,7 @@ def wittCharPCompatibleRelativeCokernelIdentity :
   letI := ringHomTensorAddCommGroup (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P
   letI := ringHomTensorSourceModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P
-  simpa only [RingHom.id_comp] using (wittCharPCompatibleRelativeCokernelMap p A k B l B l ρA hA ρB hB ρB hB N M M hN hM hM (RingHom.id B) (RingHom.id l) (by ext; rfl) a r har a r har (by ext; rfl) f t hft P Q hIP D F hact hD hproj)
+  simpa only [RingHom.id_comp] using! (wittCharPCompatibleRelativeCokernelMap p A k B l B l ρA hA ρB hB ρB hB N M M hN hM hM (RingHom.id B) (RingHom.id l) (by ext; rfl) a r har a r har (by ext; rfl) f t hft P Q hIP D F hact hD hproj)
 
 include hact hD in
 theorem wittCharPCompatibleRelativeCokernelIdentity_mk :
@@ -77,7 +77,7 @@ theorem wittCharPCompatibleRelativeCokernelIdentity_mk :
   have hh := wittCharPCompatibleRelativeCokernelMap_mk p A k B l B l ρA hA ρB hB ρB hB N M M hN hM hM (RingHom.id B) (RingHom.id l) (by ext; rfl) a r har a r har (by ext; rfl) f t hft P Q hIP D F hact hD hproj x
   have ht := congrArg (fun f => f x) (wittCharPCompatibleRelativeTensorIdentity_eq_id p A k B l ρA hA ρB hB N M hN hM f t hft a r har P)
   simp only [wittCharPCompatibleRelativeTensorIdentity, LinearMap.id_apply] at ht
-  simpa only [wittCharPCompatibleRelativeCokernelIdentity, RingHom.id_comp, ht] using hh
+  simpa only [wittCharPCompatibleRelativeCokernelIdentity, RingHom.id_comp, ht] using! hh
 
 include hact hD in
 theorem wittCharPCompatibleRelativeCokernelIdentity_eq_id :

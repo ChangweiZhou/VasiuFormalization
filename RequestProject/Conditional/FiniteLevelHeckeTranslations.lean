@@ -44,11 +44,11 @@ def heckeConjugate (K : CompactOpenSubgroup Γ) (g : Γ) : CompactOpenSubgroup �
       · intro hx
         refine ⟨g⁻¹ * x * g, ?_, ?_⟩
         · change g⁻¹ * x * (g⁻¹)⁻¹ ∈ K at hx
-          simpa only [inv_inv] using hx
+          simpa only [inv_inv] using! hx
         · simp [mul_assoc]
       · rintro ⟨k, hk, rfl⟩
         change g⁻¹ * (g * k * g⁻¹) * (g⁻¹)⁻¹ ∈ K
-        simpa [mul_assoc] using hk
+        simpa [mul_assoc] using! hk
     change IsCompact (((K.toSubgroup.comap (MulAut.conj g⁻¹).toMonoidHom : Subgroup Γ) : Set Γ))
     rw [hset]
     exact K.isCompact.image (IsTopologicalGroup.continuous_conj g)
@@ -115,7 +115,7 @@ theorem heckeTranslate_comp (h : IsFiniteLevelQuotient ρ K π)
     h.heckeTranslate h' g hg ≫ h'.heckeTranslate h'' g' hg' =
       h.heckeTranslate h'' (g' * g) (by
         intro k hk
-        simpa [mul_assoc] using hg' (g * k * g⁻¹) (hg k hk)) := by
+        simpa [mul_assoc] using! hg' (g * k * g⁻¹) (hg k hk)) := by
   apply h.hom_ext
   rw [proj_heckeTranslate_assoc, proj_heckeTranslate,
     proj_heckeTranslate]
@@ -128,7 +128,7 @@ def heckeTranslateIso (h : IsFiniteLevelQuotient ρ K π)
     (hg : ∀ k ∈ K, g * k * g⁻¹ ∈ L)
     (hgi : ∀ k ∈ L, g⁻¹ * k * g ∈ K) : Q ≅ R where
   hom := h.heckeTranslate h' g hg
-  inv := h'.heckeTranslate h g⁻¹ (by simpa using hgi)
+  inv := h'.heckeTranslate h g⁻¹ (by simpa using! hgi)
   hom_inv_id := by
     apply h.hom_ext
     simp only [proj_heckeTranslate_assoc, proj_heckeTranslate]
@@ -153,7 +153,7 @@ def heckeTranslateIso (K : CompactOpenSubgroup Γ) (g : Γ) :
     (by
       intro k hk
       change g * k * g⁻¹ ∈ K.heckeConjugate g
-      simpa [mul_assoc] using hk)
+      simpa [mul_assoc] using! hk)
     (by
       intro k hk
       exact (CompactOpenSubgroup.mem_heckeConjugate K g k).mp hk)
@@ -197,7 +197,7 @@ theorem heckeSourceLevel_conjugate_le (K : CompactOpenSubgroup Γ) (g : Γ) :
   intro k hk
   have hi := (CompactOpenSubgroup.mem_heckeConjugate (heckeSourceLevel K g) g k).mp hk
   have hi' := (CompactOpenSubgroup.mem_heckeConjugate K g⁻¹ (g⁻¹ * k * g)).mp hi.2
-  simpa [mul_assoc] using hi'
+  simpa [mul_assoc] using! hi'
 
 /-- First leg of the Hecke correspondence at `K`: the usual degeneracy map. -/
 def heckeLeft (K : CompactOpenSubgroup Γ) (g : Γ) :

@@ -140,7 +140,7 @@ theorem etaleAway_of_genericallyEtale
     intro q hq
     apply hGen q.asIdeal
     rw [IsScalarTower.algebraMap_apply V A B π]
-    simpa [PrimeSpectrum.mem_basicOpen] using hq
+    simpa [PrimeSpectrum.mem_basicOpen] using! hq
   have hf : Algebra.FormallyEtale A (Localization.Away bπ) :=
     Algebra.basicOpen_subset_etaleLocus_iff.mp hsub
   letI : Algebra.FormallyEtale A (Localization.Away bπ) := hf

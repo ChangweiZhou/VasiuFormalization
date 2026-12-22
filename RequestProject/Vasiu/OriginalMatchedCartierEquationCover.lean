@@ -62,7 +62,7 @@ theorem exists_matched_identity_cartierEquation_at
     refine ⟨U,O,hO,t,?_,ht,hI,ht',?_⟩
     · rw [hOeq]
       exact ⟨hxU,hyW⟩
-    · simpa only [A.originalSectionBaseChange_eq_baseChange_one g] using hJ
+    · simpa only [A.originalSectionBaseChange_eq_baseChange_one g] using! hJ
   · obtain ⟨U,hxU,hdisj,hI⟩ := exists_affine_ker_eq_top_off_image A.one (f.base y) hx
     have hyoff : y ∉ Set.range (A.baseChange g).one.base := by
       rintro ⟨z,hz⟩
@@ -83,9 +83,9 @@ theorem exists_matched_identity_cartierEquation_at
       rw [← (A.baseChange g).one.ker.map_ideal_basicOpen O₀ a, hJ₀, Ideal.map_top]
     refine ⟨U,O,ha,1,hya,?_,?_,?_,?_⟩
     · exact (nonZeroDivisors Γ(A.carrier,U.1)).one_mem
-    · simpa only [Ideal.span_singleton_one] using hI
+    · simpa only [Ideal.span_singleton_one] using! hI
     · simp only [map_one]
       exact (nonZeroDivisors Γ(pullback A.hom g,O.1)).one_mem
-    · simpa only [map_one, Ideal.span_singleton_one] using hJ
+    · simpa only [map_one, Ideal.span_singleton_one] using! hJ
 end VasiuICM.AbelianSchemeCore
 #print axioms VasiuICM.AbelianSchemeCore.exists_matched_identity_cartierEquation_at

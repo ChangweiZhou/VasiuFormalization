@@ -198,7 +198,7 @@ theorem isCompl_range :
 
 noncomputable def basis : Module.Basis ι (Q h) Ω[Q h⁄R] :=
   (spres h).basisKaehlerOfIsCompl (f := fun i : ι => (Sum.inl (Sum.inl i) : V ι m))
-    (fun _ _ hij => by simpa using hij) (isCompl_range h)
+    (fun _ _ hij => by simpa using! hij) (isCompl_range h)
 
 theorem basis_apply (i : ι) : basis h i = D R (Q h) (φ h (X (Sum.inl i))) := by
   rw [basis, Algebra.SubmersivePresentation.basisKaehlerOfIsCompl_apply]

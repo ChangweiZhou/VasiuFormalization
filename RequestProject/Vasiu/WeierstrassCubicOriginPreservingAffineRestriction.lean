@@ -50,7 +50,7 @@ theorem originPreservingIso_mem_affine
     apply (Scheme.homeoOfIso e).injective
     change e.hom (yOriginSection W a) = e.hom x
     have he : e.hom (yOriginSection W a) = yOriginSection W' a := by
-      simpa only [Scheme.Hom.comp_apply] using
+      simpa only [Scheme.Hom.comp_apply] using!
         congrArg (fun f : Spec (CommRingCat.of A) ⟶ projectiveScheme W' => f a) hO
     exact he.trans ha
   exact (mem_affineChart_iff_not_mem_origin_range W x).mp hx ⟨a, hax⟩

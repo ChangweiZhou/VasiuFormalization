@@ -16,7 +16,7 @@ theorem indexHom_standard_columns (F : Multiplicative (ZMod 3 × ZMod 3) →* M)
     F (Multiplicative.ofAdd z) =
       F (Multiplicative.ofAdd ((1:ZMod 3),0)) ^ z.1.val *
       F (Multiplicative.ofAdd ((0:ZMod 3),1)) ^ z.2.val := by
-  simpa [pairMap_one,Matrix.one_apply] using
+  simpa [pairMap_one,Matrix.one_apply] using!
     indexHom_pairMap F (1 : Matrix (Fin 2) (Fin 2) (ZMod 3)) z
 
 theorem indexHom_matrix_of_columns
@@ -41,8 +41,8 @@ theorem isUnit_matrix_of_indexHom_columns
     have h0' := congrFun hvw 0
     have h1' := congrFun hvw 1
     apply Prod.ext
-    · simpa only [pairMap,Matrix.mulVec, dotProduct,Fin.sum_univ_two] using h0'
-    · simpa only [pairMap,Matrix.mulVec, dotProduct,Fin.sum_univ_two] using h1'
+    · simpa only [pairMap,Matrix.mulVec, dotProduct,Fin.sum_univ_two] using! h0'
+    · simpa only [pairMap,Matrix.mulVec, dotProduct,Fin.sum_univ_two] using! h1'
   have hh : H (Multiplicative.ofAdd (v 0,v 1)) = H (Multiplicative.ofAdd (w 0,w 1)) := by
     rw [← indexHom_matrix_of_columns F H A h0 h1 (v 0,v 1),
       ← indexHom_matrix_of_columns F H A h0 h1 (w 0,w 1),hp]

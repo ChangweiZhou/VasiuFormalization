@@ -108,7 +108,7 @@ theorem smooth_normal_unipotent_closedSubgroup_eq_trivial_via
   have hfirstMem : (M q).1 ∈ S := ⟨q, hqMem, rfl⟩
   have hfirst : (M q).1 = 1 := by
     have : (M q).1 ∈ (⊥ : Subgroup (GL2Point B)) := hS ▸ hfirstMem
-    simpa using this
+    simpa using! this
   have hsecond : (M q).2 = 1 := (hunipotent B q hqMem).2
   have hMqOne : M q = 1 := by
     apply Prod.ext
@@ -116,7 +116,7 @@ theorem smooth_normal_unipotent_closedSubgroup_eq_trivial_via
     · exact hsecond
   have hqOne : q = 1 := by
     apply M.injective
-    simpa using hMqOne
+    simpa using! hMqOne
   have hqApply (a : G.Coord) :
       H.ideal.mkAlgHom a =
         algebraMap K B (Coalgebra.counit (R := K) a) := by

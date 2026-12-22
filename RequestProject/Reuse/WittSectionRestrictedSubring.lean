@@ -9,10 +9,10 @@ def wittSectionRestrictedSubring (ρ : A →+* k)
   carrier := wittSectionRestrictedCarrier p A k ρ s
   zero_mem' := by
     refine ⟨0, ?_⟩
-    simpa only [map_zero, sub_zero] using wittIdealRestricted_zero p A (RingHom.ker ρ)
+    simpa only [map_zero, sub_zero] using! wittIdealRestricted_zero p A (RingHom.ker ρ)
   one_mem' := by
     refine ⟨1, ?_⟩
-    simpa only [map_one, sub_self] using wittIdealRestricted_zero p A (RingHom.ker ρ)
+    simpa only [map_one, sub_self] using! wittIdealRestricted_zero p A (RingHom.ker ρ)
   add_mem' := by
     rintro x y ⟨a,ha⟩ ⟨b,hb⟩
     refine ⟨a+b, ?_⟩

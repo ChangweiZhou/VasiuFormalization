@@ -62,8 +62,8 @@ theorem projectiveTriple_hom_ext {T : Scheme.{u}} {f g : T ⟶ ProjectiveTriple 
     (h₃ : f ≫ projectiveTripleThird W = g ≫ projectiveTripleThird W) : f = g := by
   apply pullback.hom_ext
   · apply pullback.hom_ext
-    · simpa only [projectiveTripleFirst, projectiveTriplePair12, Category.assoc] using h₁
-    · simpa only [projectiveTripleSecond, projectiveTriplePair12, Category.assoc] using h₂
+    · simpa only [projectiveTripleFirst, projectiveTriplePair12, Category.assoc] using! h₁
+    · simpa only [projectiveTripleSecond, projectiveTriplePair12, Category.assoc] using! h₂
   · exact h₃
 
 /-- The cyclic rotation `(P,Q,R) ↦ (R,P,Q)` on the actual triple product. -/

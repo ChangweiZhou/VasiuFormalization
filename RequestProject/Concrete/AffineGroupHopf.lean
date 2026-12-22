@@ -72,7 +72,7 @@ theorem convMul_antipode_id :
   apply toConv_injective.eq_iff.mpr
   refine LinearMap.ext fun a => ?_
   have h := HopfAlgebra.mul_antipode_rTensor_comul_apply (R := R) a
-  simpa [LinearMap.convMul_apply, LinearMap.convOne_def, LinearMap.rTensor] using h
+  simpa [LinearMap.convMul_apply, LinearMap.convOne_def, LinearMap.rTensor] using! h
 
 /-- In the convolution monoid `WithConv (A →ₗ[R] A)` the antipode is a right
 inverse of the identity.  This is Mathlib's `mul_antipode_lTensor_comul`
@@ -82,7 +82,7 @@ theorem convMul_id_antipode :
   apply toConv_injective.eq_iff.mpr
   refine LinearMap.ext fun a => ?_
   have h := HopfAlgebra.mul_antipode_lTensor_comul_apply (R := R) a
-  simpa [LinearMap.convMul_apply, LinearMap.convOne_def, LinearMap.lTensor] using h
+  simpa [LinearMap.convMul_apply, LinearMap.convOne_def, LinearMap.lTensor] using! h
 
 /-- **A bialgebra homomorphism of Hopf algebras commutes with the antipodes.**
 
@@ -125,7 +125,7 @@ theorem bialgHom_comp_antipode (f : A →ₐc[R] B) :
     calc F = F * (m * G) := by rw [hmG, mul_one]
       _ = (F * m) * G := (mul_assoc _ _ _).symm
       _ = G := by rw [hFm, one_mul]
-  simpa [hF, hG] using congrArg ofConv this
+  simpa [hF, hG] using! congrArg ofConv this
 
 end AntipodeCompat
 

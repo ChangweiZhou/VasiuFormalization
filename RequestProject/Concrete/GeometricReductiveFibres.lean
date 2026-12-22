@@ -115,7 +115,7 @@ theorem closedSubgroup_eq_trivial_of_algebraMap_surjective
   · intro a ha
     obtain ⟨r, rfl⟩ := hbase a
     have hr : r = 0 := by
-      simpa using HopfIdeal.mem_augmentationIdeal.mp ha
+      simpa using! HopfIdeal.mem_augmentationIdeal.mp ha
     simp [hr]
 
 /-- The trivial represented affine group has reductive geometric fibres in

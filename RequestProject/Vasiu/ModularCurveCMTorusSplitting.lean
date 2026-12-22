@@ -49,13 +49,13 @@ theorem splitMatrix_det : splitMatrix.det = U * V := by
         ((algebraMap ℂ S).map_mul _ _).symm
       _ = _ := by congr 1 <;> norm_num
   have hi' : (algebraMap ℂ S (Complex.I / 2)) ^ 2 =
-      -(algebraMap ℂ S (1 / 4)) := by simpa [pow_two] using hi
+      -(algebraMap ℂ S (1 / 4)) := by simpa [pow_two] using! hi
   have hh' : (algebraMap ℂ S (1 / 2)) ^ 2 =
-      algebraMap ℂ S (1 / 4) := by simpa [pow_two] using hh
+      algebraMap ℂ S (1 / 4) := by simpa [pow_two] using! hh
   ring_nf
   have hi'' : (algebraMap ℂ S (Complex.I * (1 / 2))) ^ 2 =
       -(algebraMap ℂ S (1 / 4)) := by
-    simpa [div_eq_mul_inv, one_mul] using hi'
+    simpa [div_eq_mul_inv, one_mul] using! hi'
   rw [hi'', hh']
   have hquarter : algebraMap ℂ S (1 / 4) * (4 : S) = 1 := by
     rw [show (4 : S) = algebraMap ℂ S (4 : ℂ) by rfl, ← map_mul]
@@ -108,13 +108,13 @@ theorem q_diag : q (GeneralLinearCoordinate.entry (Fin 2) ℂ 0 0) =
     q (GeneralLinearCoordinate.entry (Fin 2) ℂ 1 1) := by
   have h := Ideal.Quotient.eq_zero_iff_mem.mpr (diagonalRelation_mem ℂ)
   change q (diagonalRelation ℂ) = 0 at h
-  simpa [diagonalRelation, sub_eq_zero] using h
+  simpa [diagonalRelation, sub_eq_zero] using! h
 
 theorem q_off : q (GeneralLinearCoordinate.entry (Fin 2) ℂ 0 1) =
     -q (GeneralLinearCoordinate.entry (Fin 2) ℂ 1 0) := by
   have h := Ideal.Quotient.eq_zero_iff_mem.mpr (offDiagonalRelation_mem ℂ)
   change q (offDiagonalRelation ℂ) = 0 at h
-  simpa [offDiagonalRelation, add_eq_zero_iff_eq_neg] using h
+  simpa [offDiagonalRelation, add_eq_zero_iff_eq_neg] using! h
 
 theorem eigen_mul : eigenU * eigenV =
     q (algebraMap (GeneralLinearCoordinate.MatrixPolynomial (Fin 2) ℂ)
@@ -133,7 +133,7 @@ theorem eigen_mul : eigenU * eigenV =
   have hI : algebraMap ℂ A Complex.I * algebraMap ℂ A Complex.I = -1 := by
     rw [← map_mul, Complex.I_mul_I, map_neg, map_one]
   have hI' : (algebraMap ℂ A Complex.I) ^ 2 = -1 := by
-    simpa [pow_two] using hI
+    simpa [pow_two] using! hI
   ring_nf
   rw [hI']
   ring
@@ -192,12 +192,12 @@ noncomputable def fromSplit : S →ₐ[ℂ] A :=
 @[simp] theorem evalU_T : evalU (LaurentPolynomial.T 1) = eigenU := by
   change LaurentPolynomial.eval₂ (algebraMap ℂ A) eigenUUnit
     (LaurentPolynomial.T 1) = _
-  simpa using LaurentPolynomial.eval₂_T (algebraMap ℂ A) eigenUUnit (1 : ℤ)
+  simpa using! LaurentPolynomial.eval₂_T (algebraMap ℂ A) eigenUUnit (1 : ℤ)
 
 @[simp] theorem evalV_T : evalV (LaurentPolynomial.T 1) = eigenV := by
   change LaurentPolynomial.eval₂ (algebraMap ℂ A) eigenVUnit
     (LaurentPolynomial.T 1) = _
-  simpa using LaurentPolynomial.eval₂_T (algebraMap ℂ A) eigenVUnit (1 : ℤ)
+  simpa using! LaurentPolynomial.eval₂_T (algebraMap ℂ A) eigenVUnit (1 : ℤ)
 
 @[simp] theorem fromSplit_U : fromSplit U = eigenU := by
   change fromSplit ((LaurentPolynomial.T 1 : L) ⊗ₜ[ℂ]
@@ -327,8 +327,8 @@ theorem laurent_algHom_ext_T {B : Type*} [CommRing B] [Algebra ℂ B]
   apply IsLocalization.ringHom_ext (Submonoid.powers (Polynomial.X : Polynomial ℂ))
   apply Polynomial.ringHom_ext
   · intro z
-    simpa [LaurentPolynomial.algebraMap_eq_toLaurent] using f.commutes z |>.trans (g.commutes z).symm
-  · simpa [LaurentPolynomial.algebraMap_eq_toLaurent] using hT
+    simpa [LaurentPolynomial.algebraMap_eq_toLaurent] using! f.commutes z |>.trans (g.commutes z).symm
+  · simpa [LaurentPolynomial.algebraMap_eq_toLaurent] using! hT
 
 noncomputable def secondLaurentToSplit : L →ₐ[ℂ] S :=
   (Algebra.TensorProduct.includeRight : (splitTorus ℂ 1).Coord →ₐ[ℂ] S).comp
@@ -384,7 +384,7 @@ theorem toSplit_eigenU : toSplit eigenU = U := by
   have hI : algebraMap ℂ S Complex.I * algebraMap ℂ S Complex.I = -1 := by
     rw [← map_mul, Complex.I_mul_I, map_neg, map_one]
   have hI' : (algebraMap ℂ S Complex.I) ^ 2 = -1 := by
-    simpa [pow_two] using hI
+    simpa [pow_two] using! hI
   have hhalf : algebraMap ℂ S (1 / 2) * (2 : S) = 1 := by
     calc
       _ = algebraMap ℂ S (1 / 2) * algebraMap ℂ S (2 : ℂ) := by rw [map_ofNat]
@@ -412,7 +412,7 @@ theorem toSplit_eigenV : toSplit eigenV = V := by
   have hI : algebraMap ℂ S Complex.I * algebraMap ℂ S Complex.I = -1 := by
     rw [← map_mul, Complex.I_mul_I, map_neg, map_one]
   have hI' : (algebraMap ℂ S Complex.I) ^ 2 = -1 := by
-    simpa [pow_two] using hI
+    simpa [pow_two] using! hI
   have hhalf : algebraMap ℂ S (1 / 2) * (2 : S) = 1 := by
     calc
       _ = algebraMap ℂ S (1 / 2) * algebraMap ℂ S (2 : ℂ) := by rw [map_ofNat]

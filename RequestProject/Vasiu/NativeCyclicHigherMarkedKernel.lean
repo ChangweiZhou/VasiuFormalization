@@ -36,7 +36,7 @@ theorem nativeCyclicHigherMarkedHom_first_killed :
     (nativeCyclicHigherKernelFirst W N A) (nativeCyclicHigherKernelSecond W N B) hd
     (nativeCyclicHigherKernel_basis W d N hd hu A B hb) 1
     (nativeCyclicHigherKernelFirst W N A) (pow_one _)
-  simpa only [pow_one] using h
+  simpa only [pow_one] using! h
 
 end VasiuICM.WeierstrassCubic
 #print axioms VasiuICM.WeierstrassCubic.nativeCyclicHigherKernel_basis

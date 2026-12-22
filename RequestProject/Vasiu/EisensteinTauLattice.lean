@@ -47,7 +47,7 @@ def tauPair (τ : ℍ) : PeriodPair where
     have hre := congrArg Complex.re h
     simp [Complex.real_smul] at him hre
     have ht : t = 0 := him.resolve_right (ne_of_gt τ.im_pos)
-    exact ⟨by simpa [ht] using hre, ht⟩
+    exact ⟨by simpa [ht] using! hre, ht⟩
 
 @[simp] theorem tauPair_ω₁ (τ : ℍ) : (tauPair τ).ω₁ = 1 := rfl
 
@@ -149,7 +149,7 @@ theorem tendsto_sigma_qseries (m : ℕ) :
   · have h : ∀ᶠ τ : ℍ in atImInfty, ‖qParam τ‖ ≤ 1 / 2 :=
       tendsto_norm_qParam.eventually_le_const (by norm_num : (0:ℝ) < 1/2)
     filter_upwards [h] with τ hτ using norm_sigma_qseries_le m τ hτ
-  · simpa using tendsto_norm_qParam.const_mul C
+  · simpa using! tendsto_norm_qParam.const_mul C
 
 /-! ### The value of the lattice Eisenstein series at the cusp -/
 
@@ -165,7 +165,7 @@ theorem tendsto_tauPair_G {k : ℕ} (hk : 3 ≤ k) (hk2 : Even k) :
   simp only [hEq]
   have h := (tendsto_sigma_qseries (k - 1)).const_mul
     (2 * ((-2 * (Real.pi : ℂ) * Complex.I) ^ k / ((k - 1).factorial : ℂ)))
-  simpa using tendsto_const_nhds.add h
+  simpa using! tendsto_const_nhds.add h
 
 /-! ### The invariants `g₂`, `g₃` and the discriminant at the cusp -/
 
@@ -185,14 +185,14 @@ theorem tendsto_tauPair_g₂ :
   have h := (tendsto_tauPair_G (k := 4) (by norm_num) (by decide)).const_mul (60 : ℂ)
   rw [show ((4 : ℕ) : ℂ) = (4 : ℂ) by norm_num, riemannZeta_four,
     show (60 : ℂ) * (2 * ((Real.pi : ℂ) ^ 4 / 90)) = 4 * (Real.pi : ℂ) ^ 4 / 3 by ring] at h
-  simpa [PeriodPair.g₂] using h
+  simpa [PeriodPair.g₂] using! h
 
 theorem tendsto_tauPair_g₃ :
     Tendsto (fun τ : ℍ => (tauPair τ).g₃) atImInfty (𝓝 (8 * (Real.pi : ℂ) ^ 6 / 27)) := by
   have h := (tendsto_tauPair_G (k := 6) (by norm_num) (by decide)).const_mul (140 : ℂ)
   rw [show ((6 : ℕ) : ℂ) = (6 : ℂ) by norm_num, zeta_six,
     show (140 : ℂ) * (2 * ((Real.pi : ℂ) ^ 6 / 945)) = 8 * (Real.pi : ℂ) ^ 6 / 27 by ring] at h
-  simpa [PeriodPair.g₃] using h
+  simpa [PeriodPair.g₃] using! h
 
 /-- The lattice discriminant vanishes at the cusp. -/
 theorem tendsto_tauPair_delta :
@@ -236,7 +236,7 @@ theorem differentiableOn_tauPair_G {k : ℕ} (hk : 3 ≤ k) :
       = fun z : ℂ => riemannZeta k *
         ((fun τ : ℍ => eisensteinSeries (N := 1) 0 (k : ℤ) τ) ∘ ofComplex) z := by
     funext z
-    simpa using hEq (ofComplex z)
+    simpa using! hEq (ofComplex z)
   rw [this]
   exact hE.const_mul _
 

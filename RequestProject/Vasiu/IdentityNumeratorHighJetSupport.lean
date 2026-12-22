@@ -30,7 +30,7 @@ theorem identityDivisorNumerator_highJet_selected_support
     apply top_unique
     intro y hy
     change A.one y ∈ W.1
-    simpa only [Subsingleton.elim y s] using hx
+    simpa only [Subsingleton.elim y s] using! hx
   have hbq : b ∈ (W.2.primeIdealOf ⟨A.one s,hx⟩).asIdeal := by
     rw [← IdentityChart.sectionIdeal_eq_primeIdealOf A.one W V hpre s (by trivial)]
     exact hb

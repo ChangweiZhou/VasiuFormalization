@@ -85,7 +85,7 @@ theorem threeDivisionMonic_image_ideal :
     rw [← hp, ← map_ofNat f 3, ← map_mul, three_mul_threeDivisionMonic]
   rw [Ideal.map_span, Set.image_singleton, affineDivisionIdeal, ← hm]
   exact (Ideal.span_singleton_mul_left_unit
-    (by simpa only [map_ofNat] using h3.map (algebraMap A (AffineCoordinateRing (curve a1 a3)))) _).symm
+    (by simpa only [map_ofNat] using! h3.map (algebraMap A (AffineCoordinateRing (curve a1 a3)))) _).symm
 
 /-- The actual quotient is the monic quartic/quadratic tower, over A. -/
 def affineDivisionTowerEquiv :
@@ -118,7 +118,7 @@ theorem affineDivisionRing_flat : Module.Flat A (AffineDivisionRing a1 a3) := by
 theorem threeDivisionXRing_nontrivial [Nontrivial A] :
     Nontrivial (ThreeDivisionXRing a1 a3 h3) := by
   refine ⟨⟨1, 0, ?_⟩⟩
-  simpa only [map_one] using
+  simpa only [map_one] using!
     (AdjoinRoot.mk_ne_zero_of_natDegree_lt (threeDivisionMonic_monic a1 a3 h3)
       (one_ne_zero : (1 : A[X]) ≠ 0)
       (by rw [natDegree_one, threeDivisionMonic_natDegree]; decide))

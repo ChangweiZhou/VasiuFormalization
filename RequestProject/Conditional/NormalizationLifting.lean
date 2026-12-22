@@ -102,7 +102,7 @@ theorem existsUnique_lift_fromNormalization
   · rw [← Category.assoc, hjinv, ← Category.assoc, j.toNormalization_normalizationDesc, hs']
   · rintro w ⟨hw, hjw⟩
     have := congrArg (· ≫ pullback.snd v ν) (key w hw hjw)
-    simpa using this
+    simpa using! this
 
 /-- Transport of "integrally closed in" along an equality of morphisms. -/
 theorem isIso_fromNormalization_of_eq {X Y : Scheme.{u}} {f f' : X ⟶ Y}
@@ -202,7 +202,7 @@ theorem normalizationLiftsHealthyRegular {T : HealthyRegularTestClass O}
     rw [hw, hv]
   have hstruct : u ≫ genericFibreStruct D.structureMorphism = genericFibreStruct fY := by
     have := congrArg (· ≫ genericFibreStruct D.modelToBase) hu
-    simpa only [Category.assoc, genericFibreMap_struct] using this
+    simpa only [Category.assoc, genericFibreMap_struct] using! this
   refine ⟨⟨w, hwS⟩, ⟨hw, ?_⟩, ?_⟩
   · apply genericFibre_hom_ext
     · rw [genericFibreMap_proj]
@@ -212,7 +212,7 @@ theorem normalizationLiftsHealthyRegular {T : HealthyRegularTestClass O}
     apply Subtype.ext
     refine huniq w' ⟨hw', ?_⟩
     have := congrArg (· ≫ genericFibreProj D.structureMorphism) hw'u
-    simpa only [genericFibreMap_proj] using this
+    simpa only [genericFibreMap_proj] using! this
 
 /-- The lifting clause for the smooth test class over an integrally closed domain. -/
 theorem normalizationLiftsHealthyRegular_smooth [IsDomain O] [IsIntegrallyClosed O]

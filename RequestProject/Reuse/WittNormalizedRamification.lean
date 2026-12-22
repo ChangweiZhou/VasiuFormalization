@@ -17,9 +17,9 @@ theorem wittNormalizedPresentation_reducedOrder_lt
   apply normalizedPresentation_reducedOrder_lt (Fin d) (WittVector p k) k A
     WittVector.constantCoeff (p : WittVector p k) WittVector.ker_constantCoeff
     h hzero q
-  · simpa only [map_natCast] using hq
+  · simpa only [map_natCast] using! hq
   · exact hX
-  · simpa only [map_natCast] using hn
+  · simpa only [map_natCast] using! hn
 
 /-- The quotient is the actual W/(p−h); no presentation isomorphism is supplied. -/
 theorem wittNormalizedQuotient_reducedOrder_lt

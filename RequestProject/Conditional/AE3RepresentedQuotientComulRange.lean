@@ -110,7 +110,7 @@ theorem overlapTensorComparison_one_tmul (z : M²) :
       rw [TensorProduct.tmul_add]
       change (overlapTensorComparison O π hπ R₀ R M₀ G Chart I h D).toRingHom
           ((1 : Sᵒ) ⊗ₜ[R] x + (1 : Sᵒ) ⊗ₜ[R] y) = _
-      simpa only [map_add] using congrArg₂ (.+.) hx hy
+      simpa only [map_add] using! congrArg₂ (.+.) hx hy
 
 @[simp]
 theorem overlapTensorComparison_tmul (r : Sᵒ) (z : M²) :
@@ -252,7 +252,7 @@ theorem overlapTensorEvaluation_left (z : M²) :
       simp only [ScalarExtensionAlgHom.tensorMap_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul]
       exact (ScalarExtensionAlgHom.tensorMap_tmul _ _ _ _).symm
-  | add x y hx hy => simpa only [map_add] using congrArg₂ (.+.) hx hy
+  | add x y hx hy => simpa only [map_add] using! congrArg₂ (.+.) hx hy
 
 /- The same overlap evaluation is obtained from the right chart, because an
 element of the coordinate equalizer is an actually compatible pair. -/
@@ -279,7 +279,7 @@ theorem overlapTensorEvaluation_right (z : M²) :
           (quotientRestrictRight O π hπ R₀ R M₀ G Chart I h
             D.left D.right D.fullOverlap b.1.2)
       exact congrArg₂ (fun x y => x ⊗ₜ[Sᵒ] y) a.2 b.2
-  | add x y hx hy => simpa only [map_add] using congrArg₂ (.+.) hx hy
+  | add x y hx hy => simpa only [map_add] using! congrArg₂ (.+.) hx hy
 
 /- Naturality of the canonical tensor comparisons along the left quotient
 restriction. -/
@@ -303,7 +303,7 @@ theorem overlapTensorComparison_left (x :
       rw [LinearMap.rTensor_tmul, overlapTensorComparison_tmul,
         nativeTensorComparison_tmul', map_mul, overlapTensorEvaluation_left]
       exact congrArg₂ (· * ·) hscalar.symm rfl
-  | add x y hx hy => simpa only [map_add] using congrArg₂ (.+.) hx hy
+  | add x y hx hy => simpa only [map_add] using! congrArg₂ (.+.) hx hy
 
 /- Naturality along the right quotient restriction. -/
 theorem overlapTensorComparison_right (x :
@@ -326,7 +326,7 @@ theorem overlapTensorComparison_right (x :
       rw [LinearMap.rTensor_tmul, overlapTensorComparison_tmul,
         nativeTensorComparison_tmul', map_mul, overlapTensorEvaluation_right]
       exact congrArg₂ (· * ·) hscalar.symm rfl
-  | add x y hx hy => simpa only [map_add] using congrArg₂ (.+.) hx hy
+  | add x y hx hy => simpa only [map_add] using! congrArg₂ (.+.) hx hy
 
 /- The two native chart comultiplications agree after restriction to the
 actual represented overlap.  This is derived from the bialgebra restriction
@@ -386,7 +386,7 @@ theorem comultiplicationInRange_of_flat_nativeComparisons
       have hzx :
           (Ideal.Quotient.mk (I.ideal D.left) 1) ⊗ₜ[R] z = x := by
         have hp := congrArg Prod.fst hz
-        simpa only [TwoIdealQuotientEqualizer.flatComponentPair_apply] using hp
+        simpa only [TwoIdealQuotientEqualizer.flatComponentPair_apply] using! hp
       calc
         TEᶜ Side.left z =
             nativeTensorComparison O π hπ R₀ R M₀ G Chart I h D Side.left
@@ -401,7 +401,7 @@ theorem comultiplicationInRange_of_flat_nativeComparisons
       have hzy :
           (Ideal.Quotient.mk (I.ideal D.right) 1) ⊗ₜ[R] z = y := by
         have hp := congrArg Prod.snd hz
-        simpa only [TwoIdealQuotientEqualizer.flatComponentPair_apply] using hp
+        simpa only [TwoIdealQuotientEqualizer.flatComponentPair_apply] using! hp
       calc
         TEᶜ Side.right z =
             nativeTensorComparison O π hπ R₀ R M₀ G Chart I h D Side.right
@@ -553,7 +553,7 @@ theorem overlapTensorComparison_one_tmul (z : M²) :
       rw [TensorProduct.tmul_add]
       change (overlapTensorComparison O π hπ R₀ R M₀ G Chart I h D).toRingHom
           ((1 : Sᵒ) ⊗ₜ[R] x + (1 : Sᵒ) ⊗ₜ[R] y) = _
-      simpa only [map_add] using congrArg₂ (.+.) hx hy
+      simpa only [map_add] using! congrArg₂ (.+.) hx hy
 
 @[simp]
 theorem overlapTensorComparison_tmul (r : Sᵒ) (z : M²) :
@@ -684,7 +684,7 @@ theorem overlapTensorEvaluation_left (z : M²) :
       simp only [ScalarExtensionAlgHom.tensorMap_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul]
       exact (ScalarExtensionAlgHom.tensorMap_tmul _ _ _ _).symm
-  | add x y hx hy => simpa only [map_add] using congrArg₂ (.+.) hx hy
+  | add x y hx hy => simpa only [map_add] using! congrArg₂ (.+.) hx hy
 
 theorem overlapTensorEvaluation_right (z : M²) :
     (overlapEvaluation O π hπ R₀ R M₀ G Chart I h D).tensorMap
@@ -709,7 +709,7 @@ theorem overlapTensorEvaluation_right (z : M²) :
           (quotientRestrictRightOfReduced O π hπ R₀ R M₀ G Chart I h
             D.left D.right D.reducedOverlap D.thickening b.1.2)
       exact congrArg₂ (fun x y => x ⊗ₜ[Sᵒ] y) a.2 b.2
-  | add x y hx hy => simpa only [map_add] using congrArg₂ (.+.) hx hy
+  | add x y hx hy => simpa only [map_add] using! congrArg₂ (.+.) hx hy
 
 theorem overlapTensorComparison_left (x :
     componentBase I.ideal D.left ⊗[R] M²) :
@@ -732,7 +732,7 @@ theorem overlapTensorComparison_left (x :
       rw [LinearMap.rTensor_tmul, overlapTensorComparison_tmul,
         nativeTensorComparison_tmul', map_mul, overlapTensorEvaluation_left]
       exact congrArg₂ (· * ·) hscalar.symm rfl
-  | add x y hx hy => simpa only [map_add] using congrArg₂ (.+.) hx hy
+  | add x y hx hy => simpa only [map_add] using! congrArg₂ (.+.) hx hy
 
 theorem overlapTensorComparison_right (x :
     componentBase I.ideal D.right ⊗[R] M²) :
@@ -755,7 +755,7 @@ theorem overlapTensorComparison_right (x :
       rw [LinearMap.rTensor_tmul, overlapTensorComparison_tmul,
         nativeTensorComparison_tmul', map_mul, overlapTensorEvaluation_right]
       exact congrArg₂ (· * ·) hscalar.symm rfl
-  | add x y hx hy => simpa only [map_add] using congrArg₂ (.+.) hx hy
+  | add x y hx hy => simpa only [map_add] using! congrArg₂ (.+.) hx hy
 
 /- The two native chart comultiplications agree after restriction to the
 actual represented overlap on the reduced route. -/
@@ -817,7 +817,7 @@ theorem comultiplicationInRange_of_flat_nativeComparisons
       have hzx :
           (Ideal.Quotient.mk (I.ideal D.left) 1) ⊗ₜ[R] z = x := by
         have hp := congrArg Prod.fst hz
-        simpa only [TwoIdealQuotientEqualizer.flatComponentPair_apply] using hp
+        simpa only [TwoIdealQuotientEqualizer.flatComponentPair_apply] using! hp
       calc
         TEᶜ QuotientIndexedTwoChartDiagram.Side.left z =
             nativeTensorComparison O π hπ R₀ R M₀ G Chart I h D
@@ -836,7 +836,7 @@ theorem comultiplicationInRange_of_flat_nativeComparisons
       have hzy :
           (Ideal.Quotient.mk (I.ideal D.right) 1) ⊗ₜ[R] z = y := by
         have hp := congrArg Prod.snd hz
-        simpa only [TwoIdealQuotientEqualizer.flatComponentPair_apply] using hp
+        simpa only [TwoIdealQuotientEqualizer.flatComponentPair_apply] using! hp
       calc
         TEᶜ QuotientIndexedTwoChartDiagram.Side.right z =
             nativeTensorComparison O π hπ R₀ R M₀ G Chart I h D

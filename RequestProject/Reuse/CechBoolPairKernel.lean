@@ -31,7 +31,7 @@ def boolKernelPairEquiv :
         sub_eq_zero.mp z.property
       have h := congrArg (M.presheaf.map
         (homOfLE (show V ⊓ U ≤ U ⊓ V from le_inf inf_le_right inf_le_left)).op) hz
-      simpa only [ModuleLocalGlue.res_comp] using h.symm
+      simpa only [ModuleLocalGlue.res_comp] using! h.symm
     · exact sub_self _⟩
   left_inv c := by
     apply Subtype.ext

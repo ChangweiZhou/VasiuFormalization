@@ -72,7 +72,7 @@ theorem chosenLocalizationAwayProduct_isPushout
     apply RingHom.ext
     intro r
     change l (ix (algebraMap R Sx r)) = s.inl.hom (algebraMap R Sx r)
-    simpa only [hix] using hl r
+    simpa only [hix] using! hl r
   · apply CommRingCat.hom_ext
     apply IsLocalization.ringHom_ext (Submonoid.powers y)
     apply RingHom.ext
@@ -90,7 +90,7 @@ theorem chosenLocalizationAwayProduct_isPushout
     have hm₁' := congrArg
       (fun q : CommRingCat.of Sx ⟶ s.pt => q.hom (algebraMap R Sx r)) hm₁
     change m.hom (ix (algebraMap R Sx r)) = k r at hm₁'
-    simpa only [hix] using hm₁'
+    simpa only [hix] using! hm₁'
 
 end VasiuICM.WeierstrassCubic
 

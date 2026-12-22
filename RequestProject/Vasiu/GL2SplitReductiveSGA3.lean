@@ -85,7 +85,7 @@ theorem gl2_hasReductiveGeometricFibres :
     intro A _ _ g hg
     let rho : AffineGroupHopf.Hom G (StandardGL2 K) := e.symm.toBialgHom
     have h := hunipotent.2 (Fin 2) A g hg rho
-    simpa [rho, MatrixIsUnipotent, pointsMulEquivOfCoordEquiv] using h
+    simpa [rho, MatrixIsUnipotent, pointsMulEquivOfCoordEquiv] using! h
 
 end AnyRing
 

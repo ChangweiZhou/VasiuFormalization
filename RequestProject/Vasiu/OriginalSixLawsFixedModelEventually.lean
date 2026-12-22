@@ -50,7 +50,7 @@ theorem six_laws_fixedModel_eventually
       have H := congrArg
         (fun f => f ≫ pullback.fst p0 ((finiteCoefficientSpecStructure D R).app j))
         (O.groupLaw_ambient r)
-      simpa only [Category.assoc] using H)
+      simpa only [Category.assoc] using! H)
 
 end AbelianSchemeCore.OriginalCoefficientOperationData
 end VasiuICM

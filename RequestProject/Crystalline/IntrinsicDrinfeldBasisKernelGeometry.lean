@@ -46,7 +46,7 @@ theorem isPullback_torsionIdealToTorsion (n : ℕ) {T : Scheme.{u}}
     (G.torsionIdealToTorsion_incl n t).symm (by
       rw [Scheme.IdealSheafData.ker_subschemeι]
       rfl)
-  simpa only [G.torsionIncl_comp_hom, G.torsion_hom] using
+  simpa only [G.torsionIncl_comp_hom, G.torsion_hom] using!
     h.flip.paste_vert (IsPullback.of_hasPullback G.hom t)
 
 theorem torsionIdealStruct_property (P : MorphismProperty Scheme.{u})

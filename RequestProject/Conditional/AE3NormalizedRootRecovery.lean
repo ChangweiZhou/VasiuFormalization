@@ -73,10 +73,10 @@ theorem normalizedRootFamily_eq
     congrArg (fun X : Matrix n n R => X.map (algebraMap R A))
       (D.commonLieRootMatrix α)
   change rootMatrixExp p
-      (fun i hi => by simpa using (D.factorialUnits i hi).map (algebraMap R A))
+      (fun i hi => by simpa using! (D.factorialUnits i hi).map (algebraMap R A))
       ((D.strings₁ α).rootMatrix.map (algebraMap R A)) t =
     rootMatrixExp p
-      (fun i hi => by simpa using (D.factorialUnits i hi).map (algebraMap R A))
+      (fun i hi => by simpa using! (D.factorialUnits i hi).map (algebraMap R A))
       ((D.strings₂ α).rootMatrix.map (algebraMap R A)) t
   rw [hmap]
 

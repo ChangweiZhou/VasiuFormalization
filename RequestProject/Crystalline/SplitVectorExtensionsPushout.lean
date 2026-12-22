@@ -178,7 +178,7 @@ theorem trivialExtension_kerIso_symm_overHom (A : CommGroupSchemeOver S)
   have h2 : (trivialExtension A K).kerIso.overHom = 𝟙 K.toGroup.overObj :=
     GroupSchemeHomOver.overHom_id _
   rw [h2] at h
-  simpa using h
+  simpa using! h
 
 /-- The kernel inclusion of the trivial extension, computed. -/
 theorem trivialExtension_inclK (A : CommGroupSchemeOver S) (K : LocallyFreeVectorGroup S) :

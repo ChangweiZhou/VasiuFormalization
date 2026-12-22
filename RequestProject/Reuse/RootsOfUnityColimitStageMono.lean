@@ -56,7 +56,7 @@ theorem rootsUnityPrimePowerColimitι_mono (p : ℕ) [NeZero p] (r : ℕ) :
   have h : Mono (colimit.ι ((Functor.const ℕ).obj (rootsUnityCommGroupSheaf R (p ^ r)).X) 0 ≫
       colim.map (rootsUnityPrimePowerConstantToTail R p r) ≫
       (rootsUnityPrimePowerTailColimitIso R p r).hom) := inferInstance
-  simpa only [rootsUnityPrimePowerConstantToTail_colimit_stage] using h
+  simpa only [rootsUnityPrimePowerConstantToTail_colimit_stage] using! h
 
 /-- The same canonical stage arrow is mono after bundling in internal commutative groups. -/
 theorem rootsUnityPrimePowerColimitStage_mono (p : ℕ) [NeZero p] (r : ℕ) :

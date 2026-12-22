@@ -16,7 +16,7 @@ open ModularCurveLiteralSemantics StandardModularIntegralComponentBase
     exact Nat.not_dvd_of_pos_of_lt hn hnp (by exact_mod_cast hd)
   have hu := IsLocalization.map_units (IntLocalizedAt p hp) ⟨(n : ℤ), hm⟩
   have h := hu.map (modularBasePrimeRingEquiv p hp).symm.toMonoidHom
-  simpa using h
+  simpa using! h
 
  theorem modularBase_field_two_three_ne_zero (p : ℕ) (hp : p.Prime) (hp5 : 5 ≤ p)
     {F : Type*} [Field F] (f : (basePrime p hp).localRing →+* F) :

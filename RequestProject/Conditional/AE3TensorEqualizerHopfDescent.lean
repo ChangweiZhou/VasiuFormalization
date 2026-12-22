@@ -170,7 +170,7 @@ noncomputable def liftAlgHom : E →ₐ[R] E ⊗[R] E where
     symm
     apply liftFun_unique B T E ev tensorEval localComul h (algebraMap R E r)
     intro j
-    simpa [Algebra.TensorProduct.algebraMap_apply] using (tensorEval j).commutes r
+    simpa [Algebra.TensorProduct.algebraMap_apply] using! (tensorEval j).commutes r
 
 @[simp]
 theorem evaluation_liftAlgHom (a : E) (j : J) :

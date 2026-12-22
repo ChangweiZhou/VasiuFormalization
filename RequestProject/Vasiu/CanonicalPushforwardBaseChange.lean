@@ -37,7 +37,7 @@ theorem pushforwardBaseChangeHom_unit (M : X.Modules) :
         ((Scheme.Modules.pushforward p).obj M) ≫
       (Scheme.Modules.pushforward g).map (pushforwardBaseChangeHom p q f g h M) =
         pushforwardBaseChangeAdjoint p q f g h M := by
-  simpa only [Adjunction.homEquiv_unit] using
+  simpa only [Adjunction.homEquiv_unit] using!
     ((Scheme.Modules.pullbackPushforwardAdjunction g).homEquiv _ _).apply_symm_apply
       (pushforwardBaseChangeAdjoint p q f g h M)
 

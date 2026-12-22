@@ -17,10 +17,10 @@ namespace VasiuICM.ValuationUnitDifferenceSelector
     1 ≤ v (select v U V) := by
   classical
   by_cases hU : 1 ≤ v U
-  · simpa only [select,if_pos hU] using hU
+  · simpa only [select,if_pos hU] using! hU
   · rw [select,if_neg hU]
     have hV : V = U-1 := by linear_combination -h
-    have hsmall : v U < v 1 := by simpa only [map_one] using lt_of_not_ge hU
+    have hsmall : v U < v 1 := by simpa only [map_one] using! lt_of_not_ge hU
     rw [hV,v.map_sub_eq_of_lt_right hsmall,map_one]
 
  theorem select_ne_zero {F : Type*} [Field F]

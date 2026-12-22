@@ -66,6 +66,6 @@ theorem wittCharPOriginalRelativeDifferential_injective :
   have hx := wittCharPOriginalRelativeShift_agreement p A k B l ρA hA ρB hB N M hN hM f t hft g s hgs hgf h2 P Q hIP D F hact hD hproj x
   have hy := wittCharPOriginalRelativeShift_agreement p A k B l ρA hA ρB hB N M hN hM f t hft g s hgs hgf h2 P Q hIP D F hact hD hproj y
   rw [hx, hy]
-  simpa only [neg_sub] using congrArg Neg.neg hxy
+  simpa only [neg_sub] using! congrArg Neg.neg hxy
 
 end VasiuICM

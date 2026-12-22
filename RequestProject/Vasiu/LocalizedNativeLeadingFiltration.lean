@@ -67,7 +67,7 @@ theorem exists_localized_nativeLeadingFiltration (s : Spec (.of R)) :
   intro n hn
   obtain ⟨b⟩ := (hall (n+1)).2
   have hξone : Hom.app (B.one.ker ^ (1 : ℕ)).toModulesι O.1 (ξ 1) = t := by
-    simpa only [pow_one] using hξimage 1
+    simpa only [pow_one] using! hξimage 1
   constructor
   · exact B.identityDivisor_nativeLeadingCoefficient_surjective
       O hO η hη z hz U hcover w n hn b t hI

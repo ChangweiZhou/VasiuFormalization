@@ -64,7 +64,7 @@ def descendedToAllLevel :
     (A.targetHealthyBaseChange.restrict _ (E.sourceComponent_healthy A I.sourceComponent))
     X.extensionProperty
     Q.projection (by
-      simpa only [Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc] using
+      simpa only [Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc] using!
         Q.projection_over)
     (I.componentAction A) Q.projection_isQuotient u hu
 
@@ -81,7 +81,7 @@ theorem descendedToAllLevel_generic :
     (A.targetHealthyBaseChange.restrict _ (E.sourceComponent_healthy A I.sourceComponent))
     X.extensionProperty
     Q.projection (by
-      simpa only [Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc] using
+      simpa only [Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc] using!
         Q.projection_over)
     (I.componentAction A) Q.projection_isQuotient u hu
 
@@ -135,7 +135,7 @@ theorem descendedToAllLevel_equivariant
     (A.targetHealthyBaseChange.restrict _ (E.sourceComponent_healthy A I.sourceComponent))
     X.extensionProperty
     Q.projection (by
-      simpa only [Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc] using
+      simpa only [Va3FiniteGaloisBase.sourceComponentStructure, Category.assoc] using!
         Q.projection_over)
     (I.componentAction A) Q.projection_isQuotient u hu
     (Q.descendedStabilizerAction I A K H) (rho.comp phi)

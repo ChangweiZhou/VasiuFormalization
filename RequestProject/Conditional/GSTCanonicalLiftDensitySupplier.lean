@@ -254,7 +254,7 @@ theorem gst82_ordinary_subset_wittReductions
   obtain ⟨z, upper, hupper, hz⟩ := gst82_ordinary_point_has_normalization_lift D y hy
   let z' := D.lowerWittPoint upper
   refine ⟨z', ?_⟩
-  simpa [z', hupper] using hz
+  simpa [z', hupper] using! hz
 
 /-- **GST Proposition 8.2.2, density conclusion.**  Dense ordinary points are
 contained in the reductions of upper-normalization Witt points, so those

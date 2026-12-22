@@ -13,7 +13,7 @@ theorem polynomialDerivativeAtZero_coefficient (v : ι) (f : MvPolynomial ι R) 
     have hn : (0 : ι →₀ ℕ) ≠ Finsupp.single v 1 := by
       intro h
       have hh := congrArg (fun d : ι →₀ ℕ => d v) h
-      simpa using hh
+      simpa using! hh
     simp [hn]
   | add f g hf hg => simp [hf,hg]
   | mul_X f j hf =>

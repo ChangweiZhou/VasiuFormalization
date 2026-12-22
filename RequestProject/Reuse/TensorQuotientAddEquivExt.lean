@@ -22,7 +22,7 @@ theorem tensorQuotientAddEquiv_ext (E : G ≃+ X ⊗[R] (P ⧸ Q))
   intro z
   have hz := hh (E z)
   change f (E.symm (E z)) = g (E.symm (E z)) at hz
-  simpa only [AddEquiv.symm_apply_apply] using hz
+  simpa only [AddEquiv.symm_apply_apply] using! hz
 end VasiuICM
 set_option pp.universes true
 #check @VasiuICM.tensorQuotientAddEquiv_ext

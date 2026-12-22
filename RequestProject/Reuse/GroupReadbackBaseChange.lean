@@ -19,7 +19,7 @@ namespace VasiuICM.TwoPatchGroupReflection
     (A : CommGroupSchemeOver S) (a : S' ⟶ S) :
     (A.baseChange a).mul ≫ pullback.fst A.hom a =
       baseChangePairProjection A a ≫ A.mul := by
-  simpa only [baseChangePairProjection, pullback.map] using A.baseChange_mul_comp_fst a
+  simpa only [baseChangePairProjection, pullback.map] using! A.baseChange_mul_comp_fst a
 
 namespace Readback
 variable {S T S' T' : Scheme.{u}}

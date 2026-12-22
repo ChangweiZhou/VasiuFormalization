@@ -38,7 +38,7 @@ instance irreducibleClosedComponentScheme_irreducible (Z : IrreducibleClosedComp
   change IrreducibleSpace ((irreducibleClosedComponentIdeal X Z).support : Set X)
   apply isIrreducible_iff_irreducibleSpace.mp
   simpa only [irreducibleClosedComponentIdeal,
-    Scheme.IdealSheafData.coe_support_vanishingIdeal] using Z.2.1
+    Scheme.IdealSheafData.coe_support_vanishingIdeal] using! Z.2.1
 
 theorem irreducibleClosedComponentι_range (Z : IrreducibleClosedComponentIndex X) :
     Set.range (irreducibleClosedComponentι X Z) = Z.1 := by

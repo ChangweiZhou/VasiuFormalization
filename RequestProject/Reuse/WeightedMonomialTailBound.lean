@@ -23,7 +23,7 @@ theorem weightedMonomial_tail_bound {ι : Type*} (s : Finset ι) (d w v : ι →
            _ ≤ d j*v j := Nat.mul_le_mul_right _ (Nat.one_le_iff_ne_zero.mpr hd)
            _ ≤ ∑ i ∈ s, d i*v i := Finset.single_le_sum (f := fun i => d i * v i) (fun i _ => Nat.zero_le _) hj
     have h := Nat.mul_le_mul_left (d j) (hv j hj hjv)
-    simpa only [Nat.mul_left_comm, Nat.mul_assoc] using h
+    simpa only [Nat.mul_left_comm, Nat.mul_assoc] using! h
   exact (Nat.not_lt_of_ge (hw.trans hsum)) (Nat.mul_lt_mul_of_pos_left hn' hC)
 
 end VasiuICM

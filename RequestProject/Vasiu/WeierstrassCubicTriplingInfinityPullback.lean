@@ -19,7 +19,7 @@ private theorem dehomY_base (a : A) :
   rw [← quotientMap_C a1 a3 a, dehomYCubic_quotientMap]
   simp only [yDehomogenize, MvPolynomial.eval₂Hom_C, RingHom.comp_apply]
   have h := (Ideal.Quotient.mkₐ A (yIdeal (curve a1 a3))).commutes a
-  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using h
+  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using! h
 
 private theorem dehomY_coord (i : Fin 3) :
     dehomYCubic (curve a1 a3) (coord (curve a1 a3) i) =
@@ -64,7 +64,7 @@ private def infinityEvaluateAway (f : CoordinateRing (curve a1 a3))
     (v : TriplingZeroYDomain a1 a3) (hv : infinityChartDehom a1 a3 f * v = 1) :
     Away (degree (curve a1 a3)) f →+* TriplingZeroYDomain a1 a3 :=
   (Localization.awayLift (infinityChartDehom a1 a3) f
-    ⟨⟨_, v, hv, by simpa only [mul_comm] using hv⟩, rfl⟩).comp
+    ⟨⟨_, v, hv, by simpa only [mul_comm] using! hv⟩, rfl⟩).comp
       (algebraMap (Away (degree (curve a1 a3)) f) (Localization.Away f))
 
 private theorem infinityEvaluateAway_mk (f : CoordinateRing (curve a1 a3))
@@ -144,7 +144,7 @@ private theorem infinityProductEvaluator_comp_transition :
   calc
     _ = infinityEvaluateAway a1 a3 (y (curve a1 a3)) 1
         (by rw [infinityChartDehom_z, mul_one]) := by
-      simpa only [infinityProductEvaluator, infinityChartTransition, one_mul] using h
+      simpa only [infinityProductEvaluator, infinityChartTransition, one_mul] using! h
     _ = _ := infinityEvaluateAway_z a1 a3
 
 private theorem infinityProductEvaluator_eq :
@@ -172,7 +172,7 @@ private theorem infinityYChartMap_eq_evaluate :
     (infinityChartDehom_imageY_inverse a1 a3) (by rw [infinityChartDehom_z, mul_one])
     (y_mem_degree (curve a1 a3)) (mul_comm _ _)
   rw [infinityYChartMap, ← infinityProductEvaluator_eq]
-  simpa only [mul_one, infinityImageYTransition] using h
+  simpa only [mul_one, infinityImageYTransition] using! h
 
 /-- The actual target-Y coordinate ring pullback. -/
 def infinityTargetYPullback : YAffineRing (curve a1 a3) →+* TriplingZeroYDomain a1 a3 :=
@@ -184,7 +184,7 @@ private theorem triplingAwayMap_yRatio (i : Fin 3) :
       HomogeneousLocalization.Away.mk (degree (curve a1 a3))
         (triplingCoordinate_mem_degree a1 a3 1 _ (y_mem_degree (curve a1 a3)))
         1 (triplingCoordinateHom a1 a3 (coord (curve a1 a3) i))
-        (by simpa using (triplingCoordinate_mem_degree a1 a3 1 _
+        (by simpa using! (triplingCoordinate_mem_degree a1 a3 1 _
           (coord_mem_degree (curve a1 a3) i))) := by
   apply congrArg HomogeneousLocalization.mk
   apply NumDenSameDeg.ext
@@ -202,8 +202,8 @@ private theorem infinityTargetYPullback_ratio (i : Fin 3) :
     (infinityChartDehom_imageY_inverse a1 a3) 9
     ⟨triplingCoordinateHom a1 a3 (coord (curve a1 a3) i),
       triplingCoordinate_mem_degree a1 a3 1 _ (coord_mem_degree (curve a1 a3) i)⟩
-    1 (by simpa only [pow_one] using zeroImageY_mem a1 a3)
-  simpa only [HomogeneousLocalization.Away.mk, pow_one] using h
+    1 (by simpa only [pow_one] using! zeroImageY_mem a1 a3)
+  simpa only [HomogeneousLocalization.Away.mk, pow_one] using! h
 
 /-- Both target-zero coordinates are computed from the actual chart pullback. -/
 theorem infinityTargetYPullback_u :

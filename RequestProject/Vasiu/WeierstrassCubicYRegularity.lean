@@ -20,13 +20,13 @@ private theorem adjoinRoot_root_regular_of_constant {R : Type u} [CommRing R]
     intro z h
     obtain ⟨p,rfl⟩ := AdjoinRoot.mk_surjective z
     have hp : AdjoinRoot.mk f (Polynomial.X*p) = 0 := by
-      simpa only [map_mul,AdjoinRoot.mk_X] using h
+      simpa only [map_mul,AdjoinRoot.mk_X] using! h
     obtain ⟨q,hq⟩ := AdjoinRoot.mk_eq_zero.mp hp
     have hzero : f.coeff 0*q.coeff 0 = 0 := by
       have h0 := congrArg (fun p : R[X] => p.coeff 0) hq
       simpa only [Polynomial.coeff_X_mul_zero, Polynomial.mul_coeff_zero,
         Polynomial.coeff_X_zero, zero_mul] using h0.symm
-    have hq0 : q.coeff 0 = 0 := hf.left (by simpa only [mul_zero] using hzero)
+    have hq0 : q.coeff 0 = 0 := hf.left (by simpa only [mul_zero] using! hzero)
     obtain ⟨q',hq'⟩ := Polynomial.X_dvd_iff.mpr hq0
     have hp' : p = f*q' := by
       apply Polynomial.monic_X.isRegular.left
@@ -55,7 +55,7 @@ theorem affineV_isRegular : IsRegular (affineV W) := by
   change IsRegular (AdjoinRoot.root (yPolynomial W))
   apply adjoinRoot_root_regular_of_constant
   rw [yPolynomial_coeff_zero]
-  simpa only [neg_one_mul] using
+  simpa only [neg_one_mul] using!
     (show IsUnit (-1 : A[X]) from isUnit_neg_one).isRegular.mul
       (Polynomial.monic_X.pow 3).isRegular
 

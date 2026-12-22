@@ -100,7 +100,7 @@ theorem isSMulRegular (I : Ideal A) (a : A) : IsSMulRegular (Ring I a) a := by
   have h : algebraMap A (Localization.Away a) a * (x : Localization.Away a) =
       algebraMap A (Localization.Away a) a * (y : Localization.Away a) := by
     have := congrArg (fun z : Ring I a => (z : Localization.Away a)) hxy
-    simpa [Algebra.smul_def] using this
+    simpa [Algebra.smul_def] using! this
   exact (IsLocalization.Away.algebraMap_isUnit a).mul_left_cancel h
 
 theorem algebraMap_mem_nonZeroDivisors (I : Ideal A) (a : A) :

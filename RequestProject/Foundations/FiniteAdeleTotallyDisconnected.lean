@@ -47,7 +47,7 @@ theorem totallyDisconnectedSpace_of_continuous_injective {X Y : Type*} [Topologi
   refine hinj ?_
   have hmem := Set.mem_image_of_mem f hy
   rw [h] at hmem
-  simpa using hmem
+  simpa using! hmem
 
 /-- **A valuation topology is nonarchimedean**: every neighbourhood of `0`
 contains an open additive subgroup, namely a valuation ball. -/

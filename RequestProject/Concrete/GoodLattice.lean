@@ -207,11 +207,11 @@ noncomputable def IsLattice.finBasis
   letI : Module.IsTorsionFree (IntLocalizedAt p hp) S.W :=
     Module.IsTorsionFree.of_smul_eq_zero fun r x hx => by
       have hx' : (algebraMap (IntLocalizedAt p hp) ℚ r) • x = 0 := by
-        simpa only [IsScalarTower.algebraMap_smul] using hx
+        simpa only [IsScalarTower.algebraMap_smul] using! hx
       rcases smul_eq_zero.mp hx' with hr | hx
       · apply Or.inl
         apply intLocalizedAt_algebraMap_injective p hp
-        simpa using hr
+        simpa using! hr
       · exact Or.inr hx
   letI : Module.Free (IntLocalizedAt p hp) L :=
     Module.free_of_finite_type_torsion_free'
@@ -358,16 +358,16 @@ theorem span_coe_prod_eq_top {K : Type*} [Field K] [Algebra R K]
     | mem y hy =>
         exact Submodule.subset_span (Submodule.mem_prod.mpr ⟨hy, L₂.zero_mem⟩)
     | zero => exact P.zero_mem
-    | add y z _ _ hy hz => simpa using P.add_mem hy hz
-    | smul c y _ hy => simpa using P.smul_mem c hy
+    | add y z _ _ hy hz => simpa using! P.add_mem hy hz
+    | smul c y _ hy => simpa using! P.smul_mem c hy
   have hinr : ∀ y : N, y ∈ Submodule.span K (L₂ : Set N) → (((0 : M), y) ∈ P) := by
     intro y hy
     induction hy using Submodule.span_induction with
     | mem z hz =>
         exact Submodule.subset_span (Submodule.mem_prod.mpr ⟨L₁.zero_mem, hz⟩)
     | zero => exact P.zero_mem
-    | add z w _ _ hz hw => simpa using P.add_mem hz hw
-    | smul c z _ hz => simpa using P.smul_mem c hz
+    | add z w _ _ hz hw => simpa using! P.add_mem hz hw
+    | smul c z _ hz => simpa using! P.smul_mem c hz
   refine eq_top_iff.mpr fun z _ => ?_
   have hz : z = (z.1, 0) + (0, z.2) := by ext <;> simp
   rw [hz]
@@ -518,14 +518,14 @@ def segre (E₁ : SymplecticEmbeddingContext.{u} p hp G₁)
       apply LinearMap.ext
       intro z
       have := congrArg (fun g => (g (z, 0)).1) hab'
-      simpa [segreAut] using this
+      simpa [segreAut] using! this
     · apply E₂.f_injective
       apply Subtype.ext
       apply LinearEquiv.toLinearMap_injective
       apply LinearMap.ext
       intro z
       have := congrArg (fun g => (g (0, z)).2) hab'
-      simpa [segreAut] using this
+      simpa [segreAut] using! this
 
 /-- Transport of an embedding context along an equality of primes.  The
 primality proofs are irrelevant, so this is a pure re-indexing. -/

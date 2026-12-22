@@ -19,7 +19,7 @@ theorem exists_global_of_smoothCurve_to_proper
   letI : Y.IsSeparated := by
     constructor
     have h : IsSeparated (sY ≫ Limits.terminal.from (Spec (.of K))) := inferInstance
-    simpa only [Limits.terminal.comp_from] using h
+    simpa only [Limits.terminal.comp_from] using! h
   apply exists_global_of_all_stalk_lifts sX sY η hη
   intro x
   letI : ValuationRing (X.presheaf.stalk x) := valuationRing_stalk_of_smoothCurve K sX x

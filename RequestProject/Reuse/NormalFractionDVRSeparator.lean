@@ -20,12 +20,12 @@ theorem fraction_not_mem_localization_of_denominator
     IsFractionRing.to_map_eq_zero_iff.not.mpr (fun h => hs (h ▸ q.zero_mem))
   have hcross : algebraMap A K b * algebraMap A K s =
       algebraMap A K n * algebraMap A K a :=
-    (div_eq_div_iff haK hsK).mp (by simpa only [div_eq_mul_inv] using hx)
+    (div_eq_div_iff haK hsK).mp (by simpa only [div_eq_mul_inv] using! hx)
   have hsb : s * b ∈ Ideal.span {a} := by
     apply Ideal.mem_span_singleton'.mpr
     refine ⟨n, ?_⟩
     apply IsFractionRing.injective A K
-    simpa only [map_mul, mul_comm] using hcross.symm
+    simpa only [map_mul, mul_comm] using! hcross.symm
   have hlocal := Ideal.mem_map_of_mem (algebraMap A (Localization.AtPrime q)) hsb
   rw [Ideal.map_span, Set.image_singleton, map_mul] at hlocal
   exact hbad ((Ideal.unit_mul_mem_iff_mem _
@@ -66,7 +66,7 @@ theorem obstruction_prime_contains_clearing_element
   apply hbad
   refine ⟨c, t ^ n, hpow, ?_⟩
   apply (eq_mul_inv_iff_mul_eq₀ hne).mpr
-  simpa only [map_pow, mul_comm] using hc.symm
+  simpa only [map_pow, mul_comm] using! hc.symm
 
 end VasiuICM.NormalFractionSeparator
 #print axioms VasiuICM.NormalFractionSeparator.fraction_not_mem_localization_of_denominator

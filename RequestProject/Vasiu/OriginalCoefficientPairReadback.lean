@@ -60,7 +60,7 @@ theorem mul_canonicalPair_readback :
   apply (cancel_epi (originalProductBaseChangeComparison p0
     (Spec.map (CommRingCat.ofHom (algebraMap D R))) A.hom e he).hom).mp
   rw [← Category.assoc,originalPairToCoefficientStage_comparison]
-  simpa only [Category.assoc,originalToCoefficientStage] using O.mul_full_readback
+  simpa only [Category.assoc,originalToCoefficientStage] using! O.mul_full_readback
 
 end OriginalCoefficientOperationData
 end VasiuICM.AbelianSchemeCore

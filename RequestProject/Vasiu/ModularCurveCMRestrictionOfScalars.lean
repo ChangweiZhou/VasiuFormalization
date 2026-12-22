@@ -148,7 +148,7 @@ theorem tensorToQuadratic_right_inv :
     Function.RightInverse (quadraticToTensor A) (tensorToQuadratic A) := by
   have h : (tensorToQuadratic A).comp (quadraticToTensor A) = AlgHom.id A (QA A) := by
     apply QuadraticAlgebra.algHom_ext
-    simpa [quadraticToTensor, QuadraticAlgebra.lift] using tensorToQuadratic_omega A
+    simpa [quadraticToTensor, QuadraticAlgebra.lift] using! tensorToQuadratic_omega A
   exact fun x => DFunLike.congr_fun h x
 
 /-- The two-coordinate description persists after arbitrary scalar extension. -/
@@ -239,7 +239,7 @@ theorem torusMatrix_range : (torusMatrix A).range = (quadraticMatrixUnits A).ran
     let p := (GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) ℚ).symm g
     have hp : p ∈ (ComplexMultiplicationTorus.closedSubgroup ℚ).points A := by
       apply (ComplexMultiplicationTorus.mem_closedSubgroup_points_iff_matrix_shape ℚ p).mpr
-      simpa [p] using h
+      simpa [p] using! h
     obtain ⟨t, ht⟩ := hp
     change AffineGroupHopf.Hom.pointsMap (ComplexMultiplicationTorus.inclusion ℚ) t = p at ht
     refine ⟨t, ?_⟩

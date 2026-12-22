@@ -71,7 +71,7 @@ theorem exists_distinct_points_same_cover_image :
   · intro hxy
     have heq := congrArg e hxy
     have htorus := congrArg Prod.snd heq
-    exact ht (by simpa [x, y] using htorus)
+    exact ht (by simpa [x, y] using! htorus)
   · change (e x).1 = (e y).1
     simp [x, y, e]
 

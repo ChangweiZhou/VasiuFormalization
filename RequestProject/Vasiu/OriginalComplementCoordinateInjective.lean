@@ -40,7 +40,7 @@ theorem identityComplement_coordinate_injective
   have hW : M.presheaf.map (homOfLE (show W ≤ ⊤ from le_top)).op s =
       M.presheaf.map (homOfLE le_top).op z := by
     have hh := congrArg (M.presheaf.map (homOfLE hWC).op) hC
-    simpa only [ModuleLocalGlue.res_comp] using hh
+    simpa only [ModuleLocalGlue.res_comp] using! hh
   have hU : M.presheaf.map (homOfLE (show U.1 ≤ ⊤ from le_top)).op s =
       M.presheaf.map (homOfLE le_top).op z := by
     apply (frameSelfEquiv η hη).symm.injective

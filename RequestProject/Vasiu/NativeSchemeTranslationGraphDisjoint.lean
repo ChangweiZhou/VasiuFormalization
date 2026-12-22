@@ -24,7 +24,7 @@ theorem sectionTranslation_cancel {T : Scheme.{u}} (f : T ⟶ G.carrier)
     exact h
   have hc := native_mulRight_cancel_section
     (schemeHomOverToOverHom P) (schemeHomOverToOverHom Q) k hk
-  simpa only [Category.assoc] using congrArg
+  simpa only [Category.assoc] using! congrArg
     (fun a : Over.mk (f ≫ G.hom) ⟶ G.overObj => a.left) hc
 
 def sectionTranslationGraph : G.carrier ⟶ pullback G.hom G.hom :=
@@ -47,7 +47,7 @@ theorem sectionTranslationGraph_pullback_isEmpty
     have h := congrArg (fun a => a ≫ pullback.fst G.hom G.hom)
       (pullback.condition (f := G.sectionTranslationGraph P)
         (g := G.sectionTranslationGraph Q))
-    simpa only [Category.assoc, G.sectionTranslationGraph_fst, Category.comp_id] using h
+    simpa only [Category.assoc, G.sectionTranslationGraph_fst, Category.comp_id] using! h
   have ht : f ≫ (G.sectionTranslationIso P).hom =
       f ≫ (G.sectionTranslationIso Q).hom := by
     have h := congrArg (fun a => a ≫ pullback.snd G.hom G.hom)
@@ -55,7 +55,7 @@ theorem sectionTranslationGraph_pullback_isEmpty
         (g := G.sectionTranslationGraph Q))
     have hh : f ≫ (G.sectionTranslationIso P).hom =
         g ≫ (G.sectionTranslationIso Q).hom := by
-      simpa only [Category.assoc, G.sectionTranslationGraph_snd] using h
+      simpa only [Category.assoc, G.sectionTranslationGraph_snd] using! h
     rwa [← hfg] at hh
   have hc := G.sectionTranslation_cancel P Q f ht
   refine ⟨fun z => ?_⟩

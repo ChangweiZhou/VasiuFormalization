@@ -65,9 +65,9 @@ theorem exists_affine_refinement_of_fppf {Y' Y : Scheme.{u}} (q : Y' ⟶ Y) [IsA
     Sigma.desc (fun i : s => Y'.affineCover.f i.1 ≫ q), inferInstance, ?_, ?_, ?_⟩
   · rw [IsZariskiLocalAtSource.iff_of_openCover (P := @Flat) (sigmaOpenCover _)]
     intro i
-    simpa using (inferInstance : Flat (Y'.affineCover.f i.1 ≫ q))
+    simpa using! (inferInstance : Flat (Y'.affineCover.f i.1 ≫ q))
   · refine ⟨fun y => ?_⟩
-    obtain ⟨i, hi, x, hx⟩ := by simpa using hs (Set.mem_univ y)
+    obtain ⟨i, hi, x, hx⟩ := by simpa using! hs (Set.mem_univ y)
     refine ⟨Sigma.ι (fun i : s => Y'.affineCover.X i.1) ⟨i, hi⟩ x, ?_⟩
     rw [← Scheme.Hom.comp_apply, Sigma.ι_desc]
     exact hx

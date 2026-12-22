@@ -25,7 +25,7 @@ lemma dominantFunctionFieldMap_germ (U : Y.Opens)
   have hx : g (genericPoint X) ∈ U := by
     rw [dominant_genericPoint g]
     exact ((genericPoint_spec Y).mem_open_set_iff U.isOpen).mpr
-      (by simpa using (inferInstance : Nonempty U))
+      (by simpa using! (inferInstance : Nonempty U))
   simp only [Scheme.germToFunctionField, dominantFunctionFieldMap,
     ← Category.assoc, TopCat.Presheaf.stalkCongr_inv,
     TopCat.Presheaf.germ_stalkSpecializes]

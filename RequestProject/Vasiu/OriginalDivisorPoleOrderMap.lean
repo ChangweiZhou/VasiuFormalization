@@ -95,7 +95,7 @@ def identityPrincipalPartsPoleOrderMap (n : ℕ) :
     A.identityPrincipalPartsModule 1 ⟶ A.identityPrincipalPartsModule (n+1) :=
   CategoryTheory.Limits.cokernel.map (A.unitToIdentityDivisor 1)
     (A.unitToIdentityDivisor (n+1)) (𝟙 _) (A.identityDivisorPoleOrderMap n)
-    (by simpa using A.unitToIdentityDivisor_comp_poleOrderMap n)
+    (by simpa using! A.unitToIdentityDivisor_comp_poleOrderMap n)
 
 @[reassoc (attr := simp)]
 theorem identityPrincipalPartsProjection_comp_poleOrderMap (n : ℕ) :

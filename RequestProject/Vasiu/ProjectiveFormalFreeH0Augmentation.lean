@@ -21,7 +21,7 @@ theorem orderedLaurentH0Augmentation_injective (hN : 0 < N) :
   have hface : (s (orderedLaurentFace S 0)).val = (t (orderedLaurentFace S 0)).val := by
     apply partialLaurentCoordinateRestriction_injective R
       (orderedLaurentCoordinateSet_face_subset S 0)
-    simpa [orderedLaurentDifferential] using hS
+    simpa [orderedLaurentDifferential] using! hS
   funext T
   have hT : T = orderedLaurentFace S 0 := by
     apply Subtype.ext

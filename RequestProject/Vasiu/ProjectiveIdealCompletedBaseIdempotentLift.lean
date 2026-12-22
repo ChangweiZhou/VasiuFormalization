@@ -29,7 +29,7 @@ theorem projectiveIdealCompletedBase_existsUnique_idempotent (hN : 0 < N)
     (projectiveIdeal_existsUnique_formal_idempotent N R I a hN e he)
   change ∃! s, IsIdempotentElem s ∧
     (projectiveIdealCompletedRingSectionsHom N R I a (E s)).val 0 = e at h
-  simpa only [hE] using h
+  simpa only [hE] using! h
 
 end VasiuICM
 #print axioms VasiuICM.projectiveIdealCompletedBase_existsUnique_idempotent

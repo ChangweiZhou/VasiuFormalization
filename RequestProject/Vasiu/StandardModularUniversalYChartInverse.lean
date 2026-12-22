@@ -67,7 +67,7 @@ theorem yChartVal_mk (n : ℕ) (a : CoordinateRing W) (ha : a ∈ degree W (n �
   congr 1
   have h := IsLocalization.mk'_pow (S := YChartLocalization W) (1 : CoordinateRing W)
     (⟨y W, Submonoid.mem_powers _⟩ : Submonoid.powers (y W)) n
-  simpa only [one_pow] using h
+  simpa only [one_pow] using! h
 
 def yPolynomialToChart : AffinePolynomialRing (A := A) →+* YChartRing W :=
   Polynomial.eval₂RingHom (Polynomial.eval₂RingHom (yChartBaseMap W) (yRatio W 0)) (yRatio W 2)
@@ -77,13 +77,13 @@ private theorem yPolynomialToChart_dehom_val :
       MvPolynomial.eval₂Hom (yLocBase W) (fun i => inverseY W * yLocCoord W i) := by
   apply MvPolynomial.ringHom_ext
   · intro a
-    simpa [yDehomogenize, yPolynomialToChart] using yChartVal_base W a
+    simpa [yDehomogenize, yPolynomialToChart] using! yChartVal_base W a
   · intro i
     fin_cases i
     · simp [yDehomogenize, yPolynomialToChart, yChartVal_yRatio, mul_comm]
     · have h : (1 : YChartLocalization W) = inverseY W * yLocCoord W 1 :=
         ((mul_comm _ _).trans (yLocCoord_one_mul_inverseY W)).symm
-      simpa [yDehomogenize, yPolynomialToChart] using h
+      simpa [yDehomogenize, yPolynomialToChart] using! h
     · simp [yDehomogenize, yPolynomialToChart, yChartVal_yRatio, mul_comm]
 
 private theorem evaluate_homogeneous_coordinates :
@@ -151,7 +151,7 @@ theorem yAffineToChart_yChartToAffine (a : YChartRing W) :
   obtain ⟨n, b, hb, rfl⟩ :=
     HomogeneousLocalization.Away.mk_surjective (degree W) (y_mem_degree W) a
   obtain ⟨p, hp, hpb⟩ := Submodule.mem_map.mp hb
-  have hp' : p.IsHomogeneous n := by simpa using hp
+  have hp' : p.IsHomogeneous n := by simpa using! hp
   subst b
   apply yChartVal_injective W
   rw [yChartToAffine_mk]

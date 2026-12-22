@@ -47,7 +47,7 @@ theorem awayOriginalRationalNormalForm_inverseMatrix :
     (awayIntegralLevelMatrixHom p hp t.U).val
     (g⁻¹).val (weightedDiagonalTwo t.d)
     (algebraMap ℚ (RationalAwayFromPAdeleRing p hp) ((t.a:ℚ)/(t.b:ℚ))) hfac
-  simpa only [map_inv, Subgroup.coe_inv] using hh
+  simpa only [map_inv, Subgroup.coe_inv] using! hh
 
 end VasiuICM
 #print axioms VasiuICM.matrix_outerUnits_scalar_cancel

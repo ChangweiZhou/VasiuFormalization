@@ -158,7 +158,7 @@ theorem smoothen_of_le (n : ℕ) :
         rwa [Category.id_comp] at ha
       have h := hδ R' h1 ⟨a, hx⟩
       simp only [Nat.cast_zero, nonpos_iff_eq_zero] at h
-      simpa only [Category.id_comp] using h
+      simpa only [Category.id_comp] using! h
   | succ n ih =>
     intro X f _ _ hK hδ
 
@@ -176,7 +176,7 @@ theorem smoothen_of_le (n : ℕ) :
       have h := hdrop R' h1 x₁
       have hb : smoothnessDefect f (x₁.1 ≫ v) ≤ (n : ℕ∞) + 1 := by
         have := hδ R' h1 ⟨x₁.1 ≫ v, by rw [Category.assoc, x₁.2]⟩
-        simpa only [Nat.cast_succ] using this
+        simpa only [Nat.cast_succ] using! this
       have h' : smoothnessDefect (v ≫ f) x₁.1 + 1 ≤ (n : ℕ∞) + 1 :=
         h.trans (max_le le_add_self hb)
       exact (WithTop.add_le_add_iff_right WithTop.one_ne_top).mp h'
@@ -196,9 +196,9 @@ theorem smoothen_of_le (n : ℕ) :
     · intro R' _ _ _ _ _ h1 x'
       obtain ⟨a, ha⟩ := x'
       have h2 : a ≫ u' ≫ v ≫ f = Spec.map (CommRingCat.ofHom (algebraMap R R')) := by
-        simpa only [Category.assoc] using ha
+        simpa only [Category.assoc] using! ha
       have h := hzero' R' h1 ⟨a, h2⟩
-      simpa only [Category.assoc] using h
+      simpa only [Category.assoc] using! h
 
 theorem isIso_gfm_smoothLocus_ι {X : Scheme.{u}} (g : X ⟶ Spec (CommRingCat.of R)) [LocallyOfFiniteType g]
     (hK : Smooth (pullback.snd g (specGenericFibreInclusion R K))) :

@@ -156,7 +156,7 @@ theorem translateHom_transitive [Subsingleton Dom.carrier]
   have hpair : (a.1, a.2 * (a.2⁻¹ * b.2)) = b := by
     refine Prod.ext ?_ ?_
     · exact Subsingleton.elim _ _
-    · simpa using mul_inv_cancel_left a.2 b.2
+    · simpa using! mul_inv_cancel_left a.2 b.2
   rw [hpair]
 
 end Translate

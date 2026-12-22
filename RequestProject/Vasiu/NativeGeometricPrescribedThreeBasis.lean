@@ -23,7 +23,7 @@ variable {K : Type u} [Field K] [IsAlgClosed K]
       (schemeHomOverToOverHom A)^(3^r) = schemeHomOverToOverHom P ∧
       (schemeHomOverToOverHom B)^(3^r) = schemeHomOverToOverHom Q := by
   induction r with
-  | zero => exact ⟨P,Q,by simpa using hb,by simp,by simp⟩
+  | zero => exact ⟨P,Q,by simpa using! hb,by simp,by simp⟩
   | succ r ih =>
     obtain ⟨U,V,hu,hU,hV⟩ := ih
     have hn : 2 ≤ 3^(r+1) := by
@@ -32,7 +32,7 @@ variable {K : Type u} [Field K] [IsAlgClosed K]
       omega
     have hd : 3 ∣ 3^(r+1) := ⟨3^r,by rw [pow_succ]; ac_rfl⟩
     have hunit : IsUnit ((3^(r+1):ℕ):K) := by
-      simpa only [Nat.cast_pow, Nat.cast_ofNat] using h3.pow (r+1)
+      simpa only [Nat.cast_pow, Nat.cast_ofNat] using! h3.pow (r+1)
     obtain ⟨A,B,hab,hAU,hBV⟩ :=
       nativeGeometric_exists_drinfeld_triple_lift W (3^(r+1)) hn hd h3 hunit U V hu
     have ha : (schemeHomOverToOverHom A)^3 = schemeHomOverToOverHom U := by
@@ -44,7 +44,7 @@ variable {K : Type u} [Field K] [IsAlgClosed K]
       rw [(projectiveCommGroupScheme W).section_pow_left]
       exact hBV
     refine ⟨A,B,?_,?_,?_⟩
-    · simpa only [pow_succ, Nat.mul_comm, Nat.succ_eq_add_one] using hab
+    · simpa only [pow_succ, Nat.mul_comm, Nat.succ_eq_add_one] using! hab
     · rw [show (3:ℕ)^(r+1)=3*(3^r) by rw [pow_succ]; ac_rfl, pow_mul, ha]
       exact hU
     · rw [show (3:ℕ)^(r+1)=3*(3^r) by rw [pow_succ]; ac_rfl, pow_mul, hb']

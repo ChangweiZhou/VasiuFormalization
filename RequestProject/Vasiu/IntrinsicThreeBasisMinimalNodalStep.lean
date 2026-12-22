@@ -60,7 +60,7 @@ theorem intrinsicThreeBasis_exists_minimal_nodal_step
     intro hz
     apply ht0
     apply IsFractionRing.injective R K
-    simpa only [map_zero] using hz
+    simpa only [map_zero] using! hz
   have hnon : ¬ IsUnit (targetCurve a b).Δ := by
     rw [target_discriminant]
     intro hu

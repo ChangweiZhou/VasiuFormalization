@@ -105,7 +105,7 @@ compact product of all local completion-integer rings. -/
 theorem rationalFiniteAdeleIntegralSet_isCompact :
     IsCompact rationalFiniteAdeleIntegralSet := by
   change IsCompact (Set.range rationalFiniteAdeleIntegralMap)
-  simpa only [Set.image_univ] using
+  simpa only [Set.image_univ] using!
     (isCompact_univ.image
       rationalFiniteAdeleIntegralMap_isOpenEmbedding.continuous)
 

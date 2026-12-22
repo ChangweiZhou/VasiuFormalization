@@ -174,7 +174,7 @@ theorem triplingYU_zero_of_X_V_zero {S : Type*} [CommRing S]
     refine ⟨3, ?_⟩
     rw [mul_pow, cube_zero_of_v_zero a1 a3 f hv, mul_zero]
   have hc : IsUnit (3 : S) := by
-    simpa only [RingHom.comp_apply, map_ofNat] using
+    simpa only [RingHom.comp_apply, map_ofNat] using!
       h3.map (f.comp (algebraMap A (TriplingYRing a1 a3)))
   have he : 3 * f (affineU (curve a1 a3)) *
       (4 * f (algebraMap A (TriplingYRing a1 a3) a1) *
@@ -197,10 +197,10 @@ theorem triplingYV_Q_span_eq_top (h3 : IsUnit (3 : A)) :
   have hu := triplingYQ_isUnit_of_v_zero a1 a3 h3 f hv
   obtain ⟨w, hw⟩ := isUnit_iff_exists_inv.mp hu
   have h10 : (1 : TriplingYRing a1 a3 ⧸ I) = 0 := by
-    simpa only [hq, zero_mul] using hw.symm
+    simpa only [hq, zero_mul] using! hw.symm
   apply (Ideal.eq_top_iff_one I).mpr
   apply Ideal.Quotient.eq_zero_iff_mem.mp
-  simpa only [map_one] using h10
+  simpa only [map_one] using! h10
 
 /-- Source Y-chart intersected with the inverse image of the target Y-chart. -/
 abbrev TriplingZeroYDomain := Localization.Away (triplingYH a1 a3)
@@ -288,7 +288,7 @@ def infinityBaseMap : A →+* TriplingInfinityRing a1 a3 :=
   have he := congrArg (infinityLocalization a1 a3) (zeroYFibreV_mul_Q a1 a3)
   have hu : IsUnit (infinityLocalization a1 a3 (zeroYFibreQ a1 a3)) :=
     IsLocalization.Away.algebraMap_isUnit _
-  exact hu.mul_left_eq_zero.mp (by simpa only [map_mul, map_zero] using he)
+  exact hu.mul_left_eq_zero.mp (by simpa only [map_mul, map_zero] using! he)
 
 @[simp] theorem infinitySourceMap_U (h3 : IsUnit (3 : A)) :
     infinitySourceMap a1 a3 (affineU (curve a1 a3)) = 0 := by
@@ -396,7 +396,7 @@ theorem zeroYFibre_disjoint {S : Type*} [CommRing S]
   have he : f (zeroYFibreV a1 a3) * f (zeroYFibreQ a1 a3) = 0 := by
     rw [← map_mul, zeroYFibreV_mul_Q, map_zero]
   obtain ⟨b, hb⟩ := isUnit_iff_exists_inv.mp (hv.mul hq)
-  simpa only [he, zero_mul] using hb.symm
+  simpa only [he, zero_mul] using! hb.symm
 
 /-- Coordinate ring of the literal intersection D(v) ∩ D(Q) in the fibre. -/
 abbrev TriplingZeroYOverlapRing := Localization.Away (zeroYFibreV a1 a3 * zeroYFibreQ a1 a3)
@@ -407,7 +407,7 @@ theorem triplingZeroYOverlap_one_eq_zero : (1 : TriplingZeroYOverlapRing a1 a3) 
       (TriplingZeroYOverlapRing a1 a3) (zeroYFibreV a1 a3 * zeroYFibreQ a1 a3)) :=
     IsLocalization.Away.algebraMap_isUnit _
   have hz : IsUnit (0 : TriplingZeroYOverlapRing a1 a3) := by
-    simpa only [zeroYFibreV_mul_Q, map_zero] using hu
+    simpa only [zeroYFibreV_mul_Q, map_zero] using! hu
   obtain ⟨u, hu⟩ := hz
   have h := u.val_inv
   rw [hu, zero_mul] at h

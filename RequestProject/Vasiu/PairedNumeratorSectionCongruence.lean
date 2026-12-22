@@ -38,7 +38,7 @@ theorem pairedNumerator_sub_eq_parameter_power
   obtain ⟨f,hf⟩ := A.identityPrincipalPartsProjection_section_kernel n O (a-b) hz
   have hunit : Scheme.Modules.Hom.app (A.unitToIdentityDivisor n) O f =
       f • Scheme.Modules.Hom.app (A.unitToIdentityDivisor n) O (1 : Γ(A.carrier,O)) := by
-    simpa only [smul_eq_mul, mul_one] using
+    simpa only [smul_eq_mul, mul_one] using!
       (Scheme.Modules.Hom.app_smul (A.unitToIdentityDivisor n) f (1 : Γ(A.carrier,O)))
   have he := congrArg (fun z : Γ(A.identityDivisorModule n,O) =>
     (show Γ(A.carrier,O) from Scheme.Modules.localHomEval z ξ)) hf

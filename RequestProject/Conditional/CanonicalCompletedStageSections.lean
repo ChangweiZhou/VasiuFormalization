@@ -59,7 +59,7 @@ noncomputable def stageToDVRAlgHom (z : Open.WittLiftPointData V A)
       show w.mapToCoverDVR (T.stageIncl _ (algebraMap A (T.StageRing _) a)) = z.mapToDVR a
       have : (T.stageIncl (canonicalStageIndex T i))
           (algebraMap A (T.StageRing (canonicalStageIndex T i)) a) = algebraMap A B a := rfl
-      rw [this]; simpa using DFunLike.congr_fun w.restricts a }
+      rw [this]; simpa using! DFunLike.congr_fun w.restricts a }
 
 omit [IsDomain V] [IsDiscreteValuationRing V] in
 @[simp] theorem stageToDVRAlgHom_apply (z : Open.WittLiftPointData V A)

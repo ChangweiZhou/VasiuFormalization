@@ -21,8 +21,8 @@ theorem ringHomTensorMap_range_le_ideal (f : P →ₗ[R] M) (hf : LinearMap.rang
   rintro _ ⟨z, rfl⟩
   letI := σ.toAlgebra
   induction z using TensorProduct.induction_on with
-  | zero => simpa only [map_zero] using (J • (⊤ : Submodule S (ringHomTensorCarrier R S σ M))).zero_mem
-  | add z w hz hw => simpa only [map_add] using (J • (⊤ : Submodule S (ringHomTensorCarrier R S σ M))).add_mem hz hw
+  | zero => simpa only [map_zero] using! (J • (⊤ : Submodule S (ringHomTensorCarrier R S σ M))).zero_mem
+  | add z w hz hw => simpa only [map_add] using! (J • (⊤ : Submodule S (ringHomTensorCarrier R S σ M))).add_mem hz hw
   | tmul a x =>
       change (ringHomTensorMap R S σ P M f) (ringHomTensorTmul R S σ P a x) ∈ _
       rw [ringHomTensorMap_tmul]

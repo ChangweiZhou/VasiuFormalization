@@ -40,7 +40,7 @@ theorem awayPrincipalLevelOriginalLimitGraphCover_surjective :
   let v := w ≫ pullback.snd q q
   have hu : u ≫ b = Spec.map (CommRingCat.ofHom
       (algebraMap (CoordinateRing ((basePrime p hp).localRing)) K)) := by
-    simpa only [u,Category.assoc] using hw
+    simpa only [u,Category.assoc] using! hw
   have hi : u ≫ q = v ≫ q := by
     simp only [u,v,Category.assoc,pullback.condition]
   have hv : v ≫ b = Spec.map (CommRingCat.ofHom

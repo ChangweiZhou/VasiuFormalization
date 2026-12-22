@@ -73,7 +73,7 @@ theorem schemeSections_disjoint_of_injective
   apply hk
   apply Subtype.ext
   apply schemeSection_eq_of_apply_eq f _ _ (k i).2 (k j).2 y
-  simpa only [Subsingleton.elim z y] using h
+  simpa only [Subsingleton.elim z y] using! h
 
 /-- Evaluation identifies the actual sections of a finite scheme over an
 algebraically closed field with all its underlying points. -/

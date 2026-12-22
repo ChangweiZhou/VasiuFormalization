@@ -19,11 +19,11 @@ def atPrimeNativeGroupHomEquiv :
     {f : {f : G₁.carrier ⟶ G₂.carrier // f ≫ G₂.hom = G₁.hom} //
       G₁.one ≫ f.val = G₂.one ∧ G₁.inv ≫ f.val = f.val ≫ G₂.inv ∧
       G₁.mul ≫ f.val = pullback.map G₁.hom G₁.hom G₂.hom G₂.hom f.val f.val (𝟙 _)
-        (by simpa using f.property.symm) (by simpa using f.property.symm) ≫ G₂.mul} ≃
+        (by simpa using! f.property.symm) (by simpa using! f.property.symm) ≫ G₂.mul} ≃
     {F : {F : (E₁).carrier ⟶ (E₂).carrier // F ≫ (E₂).hom = (E₁).hom} //
       (E₁).one ≫ F.val = (E₂).one ∧ (E₁).inv ≫ F.val = F.val ≫ (E₂).inv ∧
       (E₁).mul ≫ F.val = pullback.map (E₁).hom (E₁).hom (E₂).hom (E₂).hom F.val F.val (𝟙 _)
-        (by simpa using F.property.symm) (by simpa using F.property.symm) ≫ (E₂).mul} :=
+        (by simpa using! F.property.symm) (by simpa using! F.property.symm) ≫ (E₂).mul} :=
   (atPrimeNativeOverHomEquiv R q x y G₁.hom G₂.hom).subtypeEquiv fun f =>
     and_congr (atPrimeNativeGroupMorphism_one_iff R q x y G₁ G₂ hx hy hm f.val f.property)
       (and_congr (atPrimeNativeGroupMorphism_inv_iff R q x y G₁ G₂ hx hy hm f.val f.property)

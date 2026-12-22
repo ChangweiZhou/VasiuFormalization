@@ -79,9 +79,9 @@ theorem LaurentWeightSupported.insert {e : Fin N → ℤ} {m : ℕ}
   obtain ⟨a,ha⟩ := ha i hi
   refine Fin.cases ?_ (fun a ha => ?_) a ha
   · intro ha
-    have hki : k = i := by simpa using ha
-    exact False.elim ((not_lt_of_ge hk) (by simpa only [hki] using hi))
-  · exact ⟨a,by simpa using ha⟩
+    have hki : k = i := by simpa using! ha
+    exact False.elim ((not_lt_of_ge hk) (by simpa only [hki] using! hi))
+  · exact ⟨a,by simpa using! ha⟩
 
 theorem LaurentWeightSupported.augmentation_zero {e : Fin N → ℤ}
     {c : (Fin 0 → Fin N) → R} (hc : LaurentWeightSupported e c)

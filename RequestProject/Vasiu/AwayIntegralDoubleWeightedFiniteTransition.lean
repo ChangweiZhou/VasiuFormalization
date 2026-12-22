@@ -65,7 +65,7 @@ theorem awayIntegralDoubleRaised_weighted_finiteWord_transition :
   have hsource := originalCyclicOutgoingMap_equalLevelSource R hle (Subtype.property j2)
     Dj2 Dj Ek2 e' (d'*N) he' hj2 hs2 hk2 (Subtype.property k2)
   rw [hsource] at hcommon
-  simpa only [Category.assoc] using hcommon
+  simpa only [Category.assoc] using! hcommon
 
 end VasiuICM
 #print axioms VasiuICM.awayIntegralDoubleRaised_weighted_finiteWord_transition

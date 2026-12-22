@@ -22,7 +22,7 @@ open EllSequence
 variable {W}
 
 lemma IsEllSequence'.map (h : IsEllSequence' W) : IsEllSequence' (f ∘ W) :=
-  fun m n r => by simpa using congr_arg f (h m n r)
+  fun m n r => by simpa using! congr_arg f (h m n r)
 
 lemma IsDivSequence'.map (h : IsDivSequence' W) : IsDivSequence' (f ∘ W) :=
   (map_dvd f <| h · · ·)

@@ -22,7 +22,7 @@ theorem exists_regular_localized_diagonal_equation
   obtain ⟨τ, hτ, hI⟩ := exists_regular_diagonal_stalk_equation K B q
   refine ⟨e.symm τ, ?_, ?_⟩
   · apply mem_nonZeroDivisors_of_injective (f := e) e.injective
-    simpa only [RingEquiv.apply_symm_apply] using hτ
+    simpa only [RingEquiv.apply_symm_apply] using! hτ
   · have hcomp : e.symm.toRingHom.comp (tensorToDiagonalStalk K B q).hom =
         algebraMap (B ⊗[K] B) (Localization.AtPrime p.asIdeal) := by
       apply RingHom.ext

@@ -29,7 +29,7 @@ theorem matrixFactorization_unitPivot_blocks :
     ext i j
     cases i
     cases j
-    simpa [a, Matrix.toBlocks₁₁] using hu.symm
+    simpa [a, Matrix.toBlocks₁₁] using! hu.symm
   have haa : a * ai = 1 := by
     rw [ha]
     simp [ai, Matrix.smul_mul, Matrix.mul_smul, smul_smul]
@@ -86,7 +86,7 @@ theorem matrixFactorization_unitPivot_blocks :
   have hEscalar : E • (1 : Matrix (PUnit ⊕ Fin n) (PUnit ⊕ Fin n) A) =
       Matrix.fromBlocks (E • (1 : Matrix PUnit PUnit A)) 0 0
         (E • (1 : Matrix (Fin n) (Fin n) A)) := by
-    simpa only [Matrix.fromBlocks_one, smul_zero] using
+    simpa only [Matrix.fromBlocks_one, smul_zero] using!
       (Matrix.fromBlocks_smul E (1 : Matrix PUnit PUnit A)
         (0 : Matrix PUnit (Fin n) A) (0 : Matrix (Fin n) PUnit A)
         (1 : Matrix (Fin n) (Fin n) A))

@@ -39,7 +39,7 @@ theorem homogeneousCubicChartCoefficientMap_evaluation
     (homogeneousCubicChartEvaluation (MvPolynomial.map ρ F) (hF.map ρ) j σ a hj hz).comp
       (homogeneousCubicChartCoefficientMap ρ F hF j) =
     homogeneousCubicChartEvaluation F hF j (σ.comp ρ) a hj
-      (by simpa only [MvPolynomial.eval₂Hom_map_hom] using hz) := by
+      (by simpa only [MvPolynomial.eval₂Hom_map_hom] using! hz) := by
   apply homogeneousCubicChart_ringHom_ext F hF j
   · intro r
     simp only [RingHom.comp_apply,homogeneousCubicChartCoefficientMap_constant,

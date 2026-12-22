@@ -49,7 +49,7 @@ theorem inv : W.refinement.leftModel.inv ≫ W.iso.hom = W.iso.hom ≫ W.refinem
 theorem mul : W.refinement.leftModel.mul ≫ W.iso.hom =
     pullback.map W.refinement.leftModel.hom W.refinement.leftModel.hom
       W.refinement.rightModel.hom W.refinement.rightModel.hom W.iso.hom W.iso.hom (𝟙 _)
-      (by simpa using W.over.symm) (by simpa using W.over.symm) ≫ W.refinement.rightModel.mul :=
+      (by simpa using! W.over.symm) (by simpa using! W.over.symm) ≫ W.refinement.rightModel.mul :=
   W.certificate.mul
 end ActualPairOverlapWitness
 end VasiuICM.ActualStageAtlas

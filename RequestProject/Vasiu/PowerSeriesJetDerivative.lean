@@ -28,7 +28,7 @@ theorem quotient_trunc_mul (N : ℕ) (f g : PowerSeries K) :
       PowerSeries.trunc N
         (((PowerSeries.trunc N f * PowerSeries.trunc N g) : Polynomial K) :
           PowerSeries K) := by
-    simpa only [Polynomial.coe_mul] using
+    simpa only [Polynomial.coe_mul] using!
       (PowerSeries.trunc_trunc_mul_trunc (n := N) f g).symm
   rw [ht]
   exact quotient_trunc_polynomial K N
@@ -36,13 +36,13 @@ theorem quotient_trunc_mul (N : ℕ) (f g : PowerSeries K) :
 
 theorem quotient_trunc_one (N : ℕ) :
     Ideal.Quotient.mk (xPowerIdeal K N) (PowerSeries.trunc N (1 : PowerSeries K)) = 1 := by
-  simpa only [Polynomial.coe_one, map_one] using
+  simpa only [Polynomial.coe_one, map_one] using!
     quotient_trunc_polynomial K N (1 : Polynomial K)
 
 theorem quotient_trunc_C (N : ℕ) (k : K) :
     Ideal.Quotient.mk (xPowerIdeal K N) (PowerSeries.trunc N (PowerSeries.C k)) =
       Ideal.Quotient.mk (xPowerIdeal K N) (Polynomial.C k) := by
-  simpa only [Polynomial.coe_C] using
+  simpa only [Polynomial.coe_C] using!
     quotient_trunc_polynomial K N (Polynomial.C k)
 
 def powerSeriesJet (N : ℕ) :

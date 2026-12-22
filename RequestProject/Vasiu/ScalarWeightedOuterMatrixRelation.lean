@@ -15,7 +15,7 @@ theorem scalarWeightedOuterDiagonalTwo_map
       P.map f*weightedDiagonalTwo e*F.map f*weightedDiagonalTwo d*Q.map f := by
     simp only [Matrix.map_mul, hdg]
   ext i j
-  simpa only [Matrix.map_apply, Matrix.smul_apply, smul_eq_mul, map_mul, map_natCast] using
+  simpa only [Matrix.map_apply, Matrix.smul_apply, smul_eq_mul, map_mul, map_natCast] using!
     congrArg (fun M : Matrix (Fin 2) (Fin 2) S => (b:S)*M i j) hm
 
 theorem scalarWeightedOuterDiagonalTwo_relation_map
@@ -25,7 +25,7 @@ theorem scalarWeightedOuterDiagonalTwo_relation_map
       (b':R) • (P'*weightedDiagonalTwo e'*F'*weightedDiagonalTwo d'*Q')) :
     (b:S) • (P.map f*weightedDiagonalTwo e*F.map f*weightedDiagonalTwo d*Q.map f) =
       (b':S) • (P'.map f*weightedDiagonalTwo e'*F'.map f*weightedDiagonalTwo d'*Q'.map f) := by
-  simpa only [scalarWeightedOuterDiagonalTwo_map] using congrArg (fun M => M.map f) h
+  simpa only [scalarWeightedOuterDiagonalTwo_map] using! congrArg (fun M => M.map f) h
 
 theorem scalarWeightedOuterDiagonalTwo_relation_of_map
     {R S : Type*} [CommRing R] [CommRing S] (f : R →+* S) (hf : Function.Injective f)

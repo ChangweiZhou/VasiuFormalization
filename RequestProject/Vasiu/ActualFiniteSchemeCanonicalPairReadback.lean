@@ -29,7 +29,7 @@ run_cmd Lean.modifyEnv fun env => Lean.LibrarySuggestions.nameDenyListExt.addEnt
 def schemeCanonicalPairGroupReadback (a b : P) :
     Readback ((((M a).model.toCommGroupSchemeOver).baseChange (W.schemePatchBaseMap D a)).baseChange (W.schemePairLeftBase D a b)) ((((M b).model.toCommGroupSchemeOver).baseChange (W.schemePatchBaseMap D b)).baseChange (W.schemePairRightBase D a b)) (𝟙 _) (W.schemeCanonicalPairIso D a b).hom := {
   «over» := (W.schemeCanonicalPairIso_literal_over D a b).trans (Category.comp_id _).symm
-  one := by simpa only [Category.id_comp] using (W.schemeCanonicalPairIso_literal_one D a b).symm
+  one := by simpa only [Category.id_comp] using! (W.schemeCanonicalPairIso_literal_one D a b).symm
   inv := (W.schemeCanonicalPairIso_literal_inv D a b).symm
   mul := (W.schemeCanonicalPairIso_literal_mul D a b).symm }
 

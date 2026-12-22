@@ -216,7 +216,7 @@ theorem isUnit_two_completedBase
   letI := w.basePrime_isPrime π hπ
   have h : IsUnit ((Dbase.baseMap.comp
       (algebraMap A (Localization.AtPrime (w.basePrime π)))) 2) := hTwoA.map _
-  simpa only [RingHom.comp_apply, map_ofNat] using h
+  simpa only [RingHom.comp_apply, map_ofNat] using! h
 
 /-- **The canonical raw completed two-group stage system attached to one Witt
 lift** (`CT`).  This is `RawCompletedTwoGroupStageSystem.ofGlobalTwoGroupTower`

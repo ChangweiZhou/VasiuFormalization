@@ -27,7 +27,7 @@ variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 @[simp] theorem yQuotientMap_C_C (a : A) :
     yQuotientMap W (Polynomial.C (Polynomial.C a)) =
       algebraMap A (YAffineRing W) a := by
-  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using
+  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using!
     (Ideal.Quotient.mkₐ A (yIdeal W)).commutes a
 
 /-- The actual u and v derivatives, obtained from the homogeneous X and Z derivatives. -/
@@ -127,7 +127,7 @@ theorem yPartials_span_eq_top [W.IsElliptic] :
   have hy' : MvPolynomial.eval P V.toProjective.polynomialY = 0 := by
     have hEuler := V.toProjective.polynomial_relation P
     have heq' : MvPolynomial.eval P V.toProjective.polynomial = 0 := heq
-    simpa only [heq', hx', hz', mul_zero, zero_add, add_zero, hPy, one_mul] using
+    simpa only [heq', hx', hz', mul_zero, zero_add, add_zero, hPy, one_mul] using!
       hEuler.symm
   by_cases hPz : P 2 = 0
   · have hPx : P 0 = 0 := V.toProjective.X_eq_zero_of_Z_eq_zero heq hPz

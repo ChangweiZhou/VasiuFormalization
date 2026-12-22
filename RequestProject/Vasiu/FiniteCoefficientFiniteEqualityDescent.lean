@@ -41,7 +41,7 @@ theorem finite_coefficient_stage_morphism_family_eventually_equal
       ((finiteCoefficientBaseChangeDiagram (p r)).map (hk r) ≫ b r) at H
   change (finiteCoefficientBaseChangeDiagram (p r)).map h ≫ a r =
     (finiteCoefficientBaseChangeDiagram (p r)).map h ≫ b r
-  simpa only [← Category.assoc,← Functor.map_comp,hh] using H
+  simpa only [← Category.assoc,← Functor.map_comp,hh] using! H
 
 end VasiuICM
 #print axioms VasiuICM.finite_coefficient_stage_morphism_family_eventually_equal

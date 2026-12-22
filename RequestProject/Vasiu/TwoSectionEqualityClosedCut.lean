@@ -36,7 +36,7 @@ theorem equalityIdeal_comap_eq_bot_iff (P Q : T ⟶ X) (h : P ≫ f = Q ≫ f)
     have hf : (u ≫ P) ≫ d = u ≫ a := by
       apply pullback.hom_ext
       · simp only [d,a,Category.assoc,pullback.diagonal_fst,Category.comp_id,pullback.lift_fst]
-      · simpa only [d,a,Category.assoc,pullback.diagonal_snd,Category.comp_id,pullback.lift_snd] using H
+      · simpa only [d,a,Category.assoc,pullback.diagonal_snd,Category.comp_id,pullback.lift_snd] using! H
     rw [← hf]
     exact (u ≫ P).le_ker_comp d
 

@@ -24,14 +24,14 @@ def originalUniversalCoefficientMap :
 @[reassoc] theorem originalUniversalCoefficientMap_first :
     (universalIntrinsicFirst S).val ≫ originalUniversalCoefficientMap R S =
       Spec.map (CommRingCat.ofHom (coordMap R S)) ≫ (universalIntrinsicFirst R).val := by
-  simpa only [universalIntrinsicFirst_val] using
+  simpa only [universalIntrinsicFirst_val] using!
     (universalMarkedPresentation R).coefficientCarrierMap_first (coordMap R S)
       (universalMarkedPresentation S) (universalMarkedPresentation_map R S)
 
 @[reassoc] theorem originalUniversalCoefficientMap_second :
     (universalIntrinsicSecond S).val ≫ originalUniversalCoefficientMap R S =
       Spec.map (CommRingCat.ofHom (coordMap R S)) ≫ (universalIntrinsicSecond R).val := by
-  simpa only [universalIntrinsicSecond_val] using
+  simpa only [universalIntrinsicSecond_val] using!
     (universalMarkedPresentation R).coefficientCarrierMap_second (coordMap R S)
       (universalMarkedPresentation S) (universalMarkedPresentation_map R S)
 

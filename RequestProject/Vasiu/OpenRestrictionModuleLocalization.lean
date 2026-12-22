@@ -100,15 +100,15 @@ theorem restrict_basicRestriction_isLocalizedModule
     refine ⟨n, y, ?_⟩
     change Y.presheaf.map (homOfLE (Y.basicOpen_le b)).op (b ^ n) • x =
       M.presheaf.map (homOfLE (Y.basicOpen_le b)).op y at hy
-    simpa only [map_pow] using hy.symm
+    simpa only [map_pow] using! hy.symm
   · apply restrict_basicOpen_power_kernel f M U a
     intro x hx
     have hz : originalModuleBasicRestriction M b x =
         originalModuleBasicRestriction M b 0 := by
-      simpa only [map_zero] using hx
+      simpa only [map_zero] using! hx
     obtain ⟨⟨_, n, rfl⟩, hn⟩ := IsLocalizedModule.exists_of_eq
       (S := Submonoid.powers b) (f := originalModuleBasicRestriction M b) hz
-    exact ⟨n, by simpa using hn⟩
+    exact ⟨n, by simpa using! hn⟩
 
 end RestrictClearing
 end VasiuICM

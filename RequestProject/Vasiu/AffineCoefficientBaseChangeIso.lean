@@ -16,7 +16,7 @@ def affineCoefficientBaseChangeIso :
   let β := Spec.map (CommRingCat.ofHom (algebraMap D E))
   let s := Spec.map (CommRingCat.ofHom (algebraMap D Γ(X,⊤)))
   exact asIso (pullback.map p β s β X.isoSpec.hom (𝟙 _) (𝟙 _)
-    (by simpa only [Category.comp_id] using (affineStructural_spec_map p).symm)
+    (by simpa only [Category.comp_id] using! (affineStructural_spec_map p).symm)
     (by simp)) ≪≫ pullbackSymmetry s β ≪≫ pullbackSpecIso D E Γ(X,⊤)
 
 @[reassoc]

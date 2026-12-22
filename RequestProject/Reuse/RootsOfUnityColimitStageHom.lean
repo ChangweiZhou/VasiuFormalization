@@ -76,5 +76,5 @@ def rootsUnityPrimePowerCommGroupCocone (p : ℕ) [NeZero p] :
     { app r := rootsUnityPrimePowerColimitStage R p r
       naturality := by
         intro r s f
-        simpa using rootsUnityPrimePowerColimitStage_naturality R p f }
+        simpa using! rootsUnityPrimePowerColimitStage_naturality R p f }
 end VasiuICM

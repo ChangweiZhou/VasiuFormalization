@@ -46,7 +46,7 @@ theorem partialLaurent_top_residual_generators
       by_contra hh
       simp [a,Finsupp.filter_apply,hh] at hne
     have hcoef : partialLaurentCoefficient R (tupleCoordinateSet id) e (s id) ≠ 0 := by
-      simpa [a,Finsupp.filter_apply,hneg,partialLaurentCoefficient] using hne
+      simpa [a,Finsupp.filter_apply,hneg,partialLaurentCoefficient] using! hne
     exact ⟨hneg,partialLaurentCoefficient_weight_of_ne_zero R _ n _ (hs id) e hcoef⟩
   refine ⟨b,hbw,⟨a,ha⟩,?_⟩
   intro e v

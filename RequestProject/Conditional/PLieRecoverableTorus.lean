@@ -189,7 +189,7 @@ theorem jointProjector_sq (D : PLieRecoverableTorusData p R K M)
         exact h_comm j k) = P a * s.noncommProd P (by
         intro j _ k _ hjk
         exact h_comm j k) := by
-        simp [Finset.noncommProd, Multiset.ndinsert_of_notMem (by simpa using ha)]
+        simp [Finset.noncommProd, Multiset.ndinsert_of_notMem (by simpa using! ha)]
       rw [h_eq]
       -- Now prove (P a * s.noncommProd P)^2 = P a * s.noncommProd P
       -- First prove that P a commutes with s.noncommProd P
@@ -652,7 +652,7 @@ theorem generator_acts_on_jointSpectralSubmodule
             (by intro k _ l _ _; exact generatorProjector_commute D χ χ) =
           D.generatorProjector j χ * s.noncommProd (fun k => D.generatorProjector k χ)
             (by intro k _ l _ _; exact generatorProjector_commute D χ χ) := by
-          simp [Finset.noncommProd, Multiset.ndinsert_of_notMem (by simpa using ha)]
+          simp [Finset.noncommProd, Multiset.ndinsert_of_notMem (by simpa using! ha)]
         rw [h_eq]
         exact ⟨_, rfl⟩
       · -- Case j ∈ s: use IH
@@ -662,7 +662,7 @@ theorem generator_acts_on_jointSpectralSubmodule
             (by intro k _ l _ _; exact generatorProjector_commute D χ χ) =
           D.generatorProjector a χ * s.noncommProd (fun k => D.generatorProjector k χ)
             (by intro k _ l _ _; exact generatorProjector_commute D χ χ) := by
-          simp [Finset.noncommProd, Multiset.ndinsert_of_notMem (by simpa using ha)]
+          simp [Finset.noncommProd, Multiset.ndinsert_of_notMem (by simpa using! ha)]
         rw [h_eq]
         -- Apply generatorProjector a χ to something in the range
         rw [LinearMap.mem_range] at h_s ⊢

@@ -79,7 +79,7 @@ noncomputable def pointsToSimilitudes
   toFun g := ⟨pointsLinearEquiv R A g, by
     let m := GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) R g
     refine ⟨Matrix.GeneralLinearGroup.det m, ?_⟩
-    simpa [pointsLinearEquiv, m] using matrix_isSimilitudeWithFactor m⟩
+    simpa [pointsLinearEquiv, m] using! matrix_isSimilitudeWithFactor m⟩
   map_one' := by
     apply Subtype.ext
     exact map_one (pointsLinearEquiv R A)

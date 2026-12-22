@@ -250,7 +250,7 @@ theorem antipode_mul_identity :
     (A := (universalMatrixUnit n k : Matrix n n C))
     (Matrix.GeneralLinearGroup.det (universalMatrixUnit n k)).isUnit
   have h := congrArg (fun M : Matrix n n C => M i j) hmat
-  simpa [Matrix.mul_apply, universalMatrixUnit_apply, Matrix.one_apply] using h
+  simpa [Matrix.mul_apply, universalMatrixUnit_apply, Matrix.one_apply] using! h
 
 /-- `gg⁻¹ = 1` for the universal invertible matrix, in coordinate-algebra
 form. -/
@@ -266,7 +266,7 @@ theorem identity_mul_antipode :
     (A := (universalMatrixUnit n k : Matrix n n C))
     (Matrix.GeneralLinearGroup.det (universalMatrixUnit n k)).isUnit
   have h := congrArg (fun M : Matrix n n C => M i j) hmat
-  simpa [Matrix.mul_apply, universalMatrixUnit_apply, Matrix.one_apply] using h
+  simpa [Matrix.mul_apply, universalMatrixUnit_apply, Matrix.one_apply] using! h
 
 /-- **The coordinate Hopf algebra of `GL_n`.** -/
 noncomputable def hopfAlgebra : HopfAlgebra k C := by

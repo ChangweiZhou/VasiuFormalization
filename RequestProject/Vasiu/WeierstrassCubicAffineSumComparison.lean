@@ -39,7 +39,7 @@ theorem affinePairSum_compare_normalized
   have hr : Spec.map rmap = S.affineOpenCover.f k ≫ v := Spec.map_preimage _
   have heq : Spec.map lmap ≫ additionChartInclusion W i = Spec.map rmap ≫ F := by
     rw [hl, hr, additionChartInclusion_eq_cover]
-    simpa only [Category.assoc] using congrArg (fun h => S.affineOpenCover.f k ≫ h) hw
+    simpa only [Category.assoc] using! congrArg (fun h => S.affineOpenCover.f k ≫ h) hw
   have hring : lmap.hom.comp (additionChartPairMap W i) = rmap.hom.comp f := by
     simp only [additionChartInclusion, F, ← Spec.map_comp] at heq
     exact congrArg CommRingCat.Hom.hom (Spec.map_injective heq)
@@ -58,16 +58,16 @@ theorem affinePairSum_compare_normalized
         lmap.hom (additionChartPairMap W i
           (affineAdditionTriple W (additionChartTangent i) b)) * rmap.hom (P a)
       rw [he, he]
-      simpa only [map_mul] using congrArg rmap.hom (hc (additionChartTangent i) a b)
+      simpa only [map_mul] using! congrArg rmap.hom (hc (additionChartTangent i) a b)
   rw [NormalizedCubicChart.map_toScheme, NormalizedCubicChart.map_toScheme] at hcmp
   change Spec.map lmap ≫ additionChartSum W i = Spec.map rmap ≫ D.toScheme at hcmp
   rw [hl, hr, ← additionChartSum_eq_restriction] at hcmp
   have h' : S.affineOpenCover.f k ≫
       (r ≫ (clearedAdditionAffinePairCover W).f i) ≫ affinePairSum W =
       S.affineOpenCover.f k ≫ v ≫ D.toScheme := by
-    simpa only [Category.assoc] using hcmp
+    simpa only [Category.assoc] using! hcmp
   rw [hw] at h'
-  simpa only [Category.assoc] using h'
+  simpa only [Category.assoc] using! h'
 
 def normalizedYCoordinates (g : YAffineRing W →+* R) : Fin 3 → R :=
   ![g (affineU W), 1, g (affineV W)]

@@ -25,7 +25,7 @@ theorem schemeTripleFirstOriginalMap_cartesian (a b c : P) :
       (pullback.snd (pullback.snd (M a).model.hom (W.schemePatchBaseMap D a)) (ActualTripleSource.stageFirst R i P s D.stage a b c)) (ActualTripleSource.fullProjection R i P s D.stage a b c) := by
   apply LiteralSchemeLift.doubleLift_cartesian
   have hs : ((ActualTripleSource.fullProjection R i P s D.stage a b c) ≫ (ActualTripleSource.stageFirst R i P s D.stage a b c)) ≫ (W.schemePatchBaseMap D a) = (ActualTripleSource.fullFirst R i P s a b c) ≫ actualLocalizedFullToRefined R i (s a) (M a).atlas.model.modelStage (M a).atlas.model.refinement (M a).refinement := by
-    simpa only [Category.assoc] using W.schemeTripleFirst_full_patch_square D a b c
+    simpa only [Category.assoc] using! W.schemeTripleFirst_full_patch_square D a b c
   rw [hs]
   exact (SameOriginalPatch.restriction_isPullback A.toCommGroupSchemeOver
     (ActualTripleSource.uTriple R i P s uPair a b c) (uP a) (ActualTripleSource.fullFirst R i P s a b c) (ActualTripleSource.uTriple_first R i P s uP uPair hleft a b c)).paste_horiz (M a).original_isPullback

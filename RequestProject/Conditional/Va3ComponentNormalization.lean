@@ -23,7 +23,7 @@ noncomputable def pullbackIdLeftIso {X Y : Scheme.{0}} (f : X ⟶ Y) :
   hom_inv_id := by simp
   inv_hom_id := by
     apply Limits.pullback.hom_ext
-    · simpa using (Limits.pullback.condition :
+    · simpa using! (Limits.pullback.condition :
         Limits.pullback.fst (𝟙 Y) f ≫ 𝟙 Y =
           Limits.pullback.snd (𝟙 Y) f ≫ f).symm
     · simp
@@ -210,7 +210,7 @@ noncomputable def sigmaOpensIso
   haveI : IsOpenImmersion d := by
     apply isOpenImmersion_sigmaDesc
     intro i j hij
-    simpa [Function.onFun_apply, ← TopologicalSpace.Opens.coe_disjoint] using
+    simpa [Function.onFun_apply, ← TopologicalSpace.Opens.coe_disjoint] using!
       (N.opens_pairwise fY hY X u hij)
   have hunion : (⋃ i, Set.range (U i).ι.base) = Set.univ := by
     rw [Set.eq_univ_iff_forall]
@@ -386,7 +386,7 @@ theorem noetherianSpace_locallyConnectedSpace [NoetherianSpace X] :
       exact hZmem.1.isConnected.subset_connectedComponent hyZ
         mem_irreducibleComponent
     exact Filter.mem_of_superset (hVopen.mem_nhds hyV) <| by
-      simpa only [connectedComponent_eq hy] using hVsub
+      simpa only [connectedComponent_eq hy] using! hVsub
   exact hF.isOpenEmbedding_subtypeVal.isOpen_iff_image_isOpen.mp hopen
 
 /-- The underlying topological space of a locally Noetherian scheme is
@@ -427,7 +427,7 @@ noncomputable def representedConnectedComponent (X : Scheme.{0})
   let i : (U : Scheme) ⟶ X := U.ι
   letI : IsClosedImmersion i := by
     apply IsClosedImmersion.of_isPreimmersion
-    simpa only [i, Scheme.Opens.range_ι] using
+    simpa only [i, Scheme.Opens.range_ι] using!
       (isClosed_connectedComponent (x := x))
   exact
     { carrier := U
@@ -511,7 +511,7 @@ noncomputable def SchemeConnectedComponent.mapIso {X Y : Scheme.{0}}
     rw [Set.image_univ,
       Set.range_eq_univ.mpr (Scheme.homeoOfIso e).surjective,
       connectedComponentIn_univ] at h
-    simpa only [connectedComponentIn_univ, Scheme.coe_homeoOfIso] using h
+    simpa only [connectedComponentIn_univ, Scheme.coe_homeoOfIso] using! h
 
 /-- Transporting a covering family of represented components through an
 isomorphism again gives a covering family. -/
@@ -696,7 +696,7 @@ theorem mappedConnectedComponentIndex_injective_of_open_closed
         (f.base ∘ (representedConnectedComponents X c).inclusion.base) = _ at hc
     change Set.range
         (f.base ∘ (representedConnectedComponents X d).inclusion.base) = _ at hd
-    simpa only [Set.range_comp] using hc.trans hd.symm
+    simpa only [Set.range_comp] using! hc.trans hd.symm
   have hrange :
       Set.range (representedConnectedComponents X c).inclusion.base =
         Set.range (representedConnectedComponents X d).inclusion.base := by
@@ -752,7 +752,7 @@ theorem scheme_range_subset_closed_of_denseRange_fac
   apply range_subset_closed_of_denseRange hg w.continuous hj
   rintro _ ⟨x, rfl⟩
   refine ⟨a.base x, ?_⟩
-  simpa only [Scheme.Hom.comp_apply] using
+  simpa only [Scheme.Hom.comp_apply] using!
     (congrArg (fun k : X ⟶ Z => k x) hfac).symm
 
 /-- Componentwise extension over a normal-flat generic clopen decomposition.
@@ -863,18 +863,18 @@ theorem exists_extension_sigma_of_normalFlatGenericClopen
       genericFibreMap (U i).ι rfl ≫ genericFibreMap v hv ≫
           genericFibreProj (Limits.Sigma.desc fM) =
           genericFibreMap (U i).ι rfl ≫ genericFibreProj fY ≫ v := by
-            simpa only [Category.assoc] using congrArg
+            simpa only [Category.assoc] using! congrArg
               (fun z => genericFibreMap (U i).ι rfl ≫ z)
               (genericFibreMap_proj v hv)
       _ =
           genericFibreProj (fU i) ≫ (U i).ι ≫ v := by
-            simpa only [Category.assoc] using congrArg (fun z => z ≫ v)
+            simpa only [Category.assoc] using! congrArg (fun z => z ≫ v)
               (genericFibreMap_proj (U i).ι rfl)
       _ = genericFibreProj (fU i) ≫ vPiece i ≫
           Limits.Sigma.ι M i := by rw [hUv i]
       _ = genericFibreMap (vPiece i) (hvPiece i) ≫
           genericFibreProj (fM i) ≫ Limits.Sigma.ι M i := by
-            simpa only [Category.assoc] using congrArg
+            simpa only [Category.assoc] using! congrArg
               (fun z => z ≫ Limits.Sigma.ι M i)
               (genericFibreMap_proj (vPiece i) (hvPiece i)).symm
       _ = uPiece i ≫ genericFibreProj (fM i) ≫
@@ -935,12 +935,12 @@ theorem hom_ext_sigma_of_normalFlatGenericClopen
     calc
       genericFibreProj (fU i) ≫ (U i).ι ≫ v =
           genericFibreMap (U i).ι rfl ≫ genericFibreProj fY ≫ v := by
-            simpa only [Category.assoc] using congrArg (fun z => z ≫ v)
+            simpa only [Category.assoc] using! congrArg (fun z => z ≫ v)
               (genericFibreMap_proj (U i).ι rfl).symm
       _ = genericFibreMap (U i).ι rfl ≫
           genericFibreMap v hv ≫
             genericFibreProj (Limits.Sigma.desc fM) := by
-              simpa only [Category.assoc] using congrArg
+              simpa only [Category.assoc] using! congrArg
                 (fun z => genericFibreMap (U i).ι rfl ≫ z)
                 (genericFibreMap_proj v hv).symm
       _ = genericFibreMap (U i).ι rfl ≫
@@ -964,12 +964,12 @@ theorem hom_ext_sigma_of_normalFlatGenericClopen
     calc
       genericFibreProj (fU i) ≫ (U i).ι ≫ w =
           genericFibreMap (U i).ι rfl ≫ genericFibreProj fY ≫ w := by
-            simpa only [Category.assoc] using congrArg (fun z => z ≫ w)
+            simpa only [Category.assoc] using! congrArg (fun z => z ≫ w)
               (genericFibreMap_proj (U i).ι rfl).symm
       _ = genericFibreMap (U i).ι rfl ≫
           genericFibreMap w hw ≫
             genericFibreProj (Limits.Sigma.desc fM) := by
-              simpa only [Category.assoc] using congrArg
+              simpa only [Category.assoc] using! congrArg
                 (fun z => genericFibreMap (U i).ι rfl ≫ z)
                 (genericFibreMap_proj w hw).symm
       _ = genericFibreMap (U i).ι rfl ≫
@@ -977,11 +977,11 @@ theorem hom_ext_sigma_of_normalFlatGenericClopen
             genericFibreProj (Limits.Sigma.desc fM) := by rw [hgeneric]
       _ = genericFibreMap (U i).ι rfl ≫
           genericFibreProj fY ≫ v := by
-            simpa only [Category.assoc] using congrArg
+            simpa only [Category.assoc] using! congrArg
               (fun z => genericFibreMap (U i).ι rfl ≫ z)
               (genericFibreMap_proj v hv)
       _ = genericFibreProj (fU i) ≫ (U i).ι ≫ v := by
-            simpa only [Category.assoc] using congrArg (fun z => z ≫ v)
+            simpa only [Category.assoc] using! congrArg (fun z => z ≫ v)
               (genericFibreMap_proj (U i).ι rfl)
       _ = uPiece i ≫ genericFibreProj (fM i) ≫
           Limits.Sigma.ι M i := hgenericV i
@@ -993,7 +993,7 @@ theorem hom_ext_sigma_of_normalFlatGenericClopen
       ((U i).ι ≫ v) (Limits.Sigma.ι M i)
       (isClosed_range_sigma_ι M i)
       (uPiece i ≫ genericFibreProj (fM i))
-      (by simpa only [Category.assoc] using hgenericV i)
+      (by simpa only [Category.assoc] using! hgenericV i)
   have hwRange (i : iota) : Set.range ((U i).ι ≫ w).base ⊆
       Set.range (Limits.Sigma.ι M i).base :=
     scheme_range_subset_closed_of_denseRange_fac
@@ -1002,7 +1002,7 @@ theorem hom_ext_sigma_of_normalFlatGenericClopen
       ((U i).ι ≫ w) (Limits.Sigma.ι M i)
       (isClosed_range_sigma_ι M i)
       (uPiece i ≫ genericFibreProj (fM i))
-      (by simpa only [Category.assoc] using hgenericW i)
+      (by simpa only [Category.assoc] using! hgenericW i)
   let vPiece (i : iota) : (U i : Scheme.{0}) ⟶ M i :=
     IsOpenImmersion.lift (Limits.Sigma.ι M i) ((U i).ι ≫ v) (hvRange i)
   let wPiece (i : iota) : (U i : Scheme.{0}) ⟶ M i :=
@@ -1041,7 +1041,7 @@ theorem hom_ext_sigma_of_normalFlatGenericClopen
             genericFibreProj (fM i) ≫ Limits.Sigma.ι M i =
           genericFibreProj (fU i) ≫ vPiece i ≫
             Limits.Sigma.ι M i := by
-              simpa only [Category.assoc] using congrArg
+              simpa only [Category.assoc] using! congrArg
                 (fun z => z ≫ Limits.Sigma.ι M i)
                 (genericFibreMap_proj (vPiece i) (hvPieceOver i))
         _ = genericFibreProj (fU i) ≫ (U i).ι ≫ v := by
@@ -1054,7 +1054,7 @@ theorem hom_ext_sigma_of_normalFlatGenericClopen
             Limits.Sigma.ι M i := by rw [hwPieceFac i]
         _ = genericFibreMap (wPiece i) (hwPieceOver i) ≫
             genericFibreProj (fM i) ≫ Limits.Sigma.ι M i := by
-              simpa only [Category.assoc] using congrArg
+              simpa only [Category.assoc] using! congrArg
                 (fun z => z ≫ Limits.Sigma.ι M i)
                 (genericFibreMap_proj (wPiece i) (hwPieceOver i)).symm
     · simp
@@ -1124,10 +1124,10 @@ noncomputable def baseChangeIso
       inv := baseChangeMap B e.inv heInv
       hom_inv_id := by
         rw [baseChangeMap_comp]
-        simpa using baseChangeMap_id B fM
+        simpa using! baseChangeMap_id B fM
       inv_hom_id := by
         rw [baseChangeMap_comp]
-        simpa using baseChangeMap_id B fN }
+        simpa using! baseChangeMap_id B fN }
 
 @[reassoc (attr := simp)]
 theorem baseChangeIso_hom_proj
@@ -1671,10 +1671,10 @@ theorem targetGenericFibre_dense (A : E.SourceExtensionData)
     simp [k, fYE, pY]
   have hdenseComp' : DenseRange
       (ICMGeometry.genericFibreProj fYE ≫ pY).base := by
-    simpa only [Scheme.Hom.comp_base] using hdenseComp
+    simpa only [Scheme.Hom.comp_base] using! hdenseComp
   rw [← hk] at hdenseComp'
   exact DenseRange.of_comp (by
-    simpa only [Scheme.Hom.comp_base] using hdenseComp')
+    simpa only [Scheme.Hom.comp_base] using! hdenseComp')
 
 end Va3FiniteGaloisBase.SourceExtensionData
 
@@ -1767,7 +1767,7 @@ theorem componentInducedTargetModel_extensionProperty
     ICMGeometry.HasExtensionProperty
       D.targetGenericShimuraVariety.testClass
       (Q.componentInducedTargetModel I A K H).structureMorphism := by
-  simpa only [componentInducedTargetModel] using
+  simpa only [componentInducedTargetModel] using!
     ICMGeometry.hasExtensionProperty_sigma_of_normalFlatGenericClopen
       N (fun fY hY => A.targetGenericFibre_dense fY hY)
       (fun _ : H.OrbitComponent => Q.descendedComponent.carrier)
@@ -1935,7 +1935,7 @@ theorem componentInducedCompactQuotientModel_extensionProperty
     ICMGeometry.HasExtensionProperty
       D.targetGenericShimuraVariety.testClass
       (Q.componentInducedCompactQuotientModel I A K H R).structureMorphism := by
-  simpa only [componentInducedCompactQuotientModel] using
+  simpa only [componentInducedCompactQuotientModel] using!
     ICMGeometry.hasExtensionProperty_sigma_of_normalFlatGenericClopen
       N (fun fY hY => A.targetGenericFibre_dense fY hY)
       (fun _ : H.OrbitComponent => R.quotient.Q)
@@ -2036,7 +2036,7 @@ theorem genericFibreProj_descendedCompactAction_toAmbient
     have h := congrArg
       (fun z => (Q.descendedTargetGenericComparison I A K).inv ≫ z)
       (Q.descendedTargetGenericComparison_toAmbient I A K)
-    simpa only [Category.assoc, Iso.inv_hom_id_assoc] using h.symm
+    simpa only [Category.assoc, Iso.inv_hom_id_assoc] using! h.symm
   simp only [Category.assoc]
   rw [hInv, P.targetComponentToAmbient_compact_invariant gamma]
   exact Q.descendedTargetGenericComparison_toAmbient I A K
@@ -2247,7 +2247,7 @@ theorem componentInducedTargetGenericIso_toAmbient
         (P.finiteAdelicMap
           (Va3TargetComponentStabilizerData.translatingElement H U))).toHom)
     (Q.descendedTargetGenericComparison_toAmbient I A K)
-  simpa only [Category.assoc, translatedDescendedToAmbient] using h
+  simpa only [Category.assoc, translatedDescendedToAmbient] using! h
 
 /-- The coproduct of the translated compact quotients maps to the actual
 ambient model.  No open-immersion assertion is built into this map. -/
@@ -3203,13 +3203,13 @@ theorem baseChange_isOpenImmersion
         (V.targetComponent U).inclusion.base
             ((V.comparison U).iso.hom.base z) =
           f.base ((V.sourceComponent U).inclusion.base z) := by
-      simpa only [Scheme.Hom.comp_base, Function.comp_apply] using
+      simpa only [Scheme.Hom.comp_base, Function.comp_apply] using!
         congrArg (fun q => q.base z) (V.comparison U).commutes
     have hW (z : (V.sourceComponent W).carrier) :
         (V.targetComponent W).inclusion.base
             ((V.comparison W).iso.hom.base z) =
           f.base ((V.sourceComponent W).inclusion.base z) := by
-      simpa only [Scheme.Hom.comp_base, Function.comp_apply] using
+      simpa only [Scheme.Hom.comp_base, Function.comp_apply] using!
         congrArg (fun q => q.base z) (V.comparison W).commutes
     have htarget :
         (V.targetComponent U).inclusion.base

@@ -53,7 +53,7 @@ theorem actualModularStageCompletion_exists_normalizedRamification
   have hpmem : ι (p : WittVector p (ResidueField C)) ∈ maximalIdeal C :=
     Eq.mpr (congrArg (fun I : Ideal C => ι (p : WittVector p (ResidueField C)) ∈ I) hm)
       (Ideal.subset_span (Set.mem_insert _ _))
-  have hpmem' : (p : C) ∈ maximalIdeal C := by simpa only [map_natCast] using hpmem
+  have hpmem' : (p : C) ∈ maximalIdeal C := by simpa only [map_natCast] using! hpmem
   have hymem : y ∈ maximalIdeal C :=
     Eq.mpr (congrArg (fun I : Ideal C => y ∈ I) hm)
       (Ideal.subset_span (Set.mem_insert_of_mem _ (Set.mem_singleton _)))

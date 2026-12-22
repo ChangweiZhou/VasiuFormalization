@@ -33,7 +33,7 @@ theorem originalPrincipalThree_inverseIndexResidue_lowerLeft
     (originalArithmeticUnitDrinfeldLevel_coprime p hp hp5 j.val)
   have hh := originalPrincipalThree_weightedDiagonal_inverse_residue p hp d g g' d hd hdp h
   have hz := weightedDiagonalTwo_relation_lowerLeft d _ _ hh
-  simpa only [map_inv, ZMod.natCast_self, zero_mul] using hz
+  simpa only [map_inv, ZMod.natCast_self, zero_mul] using! hz
 
 theorem originalPrincipalThree_inverseIndexResidue_three
     (g : generalLinearTwoAwayFromPPrincipalLevel p hp 3) :

@@ -78,7 +78,7 @@ theorem injective_of_surjective_of_rankAtStalk_eq
     free_of_flat_of_isLocalRing
   have h1 : finrank (Localization.AtPrime J) (LocalizedModule J.primeCompl (Fin n → A)) = n := by
     have := congrFun (rankAtStalk_eq_finrank_of_free (R := A) (M := Fin n → A)) ⟨J, hJ.isPrime⟩
-    simpa [rankAtStalk, finrank_fin_fun] using this
+    simpa [rankAtStalk, finrank_fin_fun] using! this
   have h2 : finrank (Localization.AtPrime J) (LocalizedModule J.primeCompl P) = n :=
     h ⟨J, hJ.isPrime⟩
   let e : LocalizedModule J.primeCompl P ≃ₗ[Localization.AtPrime J]

@@ -36,5 +36,5 @@ theorem wittFiniteTarget_kernel_prime_le_jacobson :
       wittRestricted_kernel_prime_le_jacobson p k (Ideal.mem_sup_right (Ideal.subset_span (Set.mem_singleton _)))
     have hm := surjectiveRingHom_map_mem_jacobson _ _ (wittFullToFiniteRestrictedMap p k n hn)
       (wittFullToFiniteRestrictedMap_surjective p k n hn) (p : wittFinTwoRestrictedSubring p k) hj
-    simpa only [map_natCast] using hm
+    simpa only [map_natCast] using! hm
 end VasiuICM

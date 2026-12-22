@@ -39,7 +39,7 @@ theorem existsUnique_scheme_morphism_of_two_open_cover
     · exact hUV
     · have hh := congrArg (fun k =>
         X.homOfLE (show V ⊓ U ≤ U ⊓ V from (inf_comm V U).le) ≫ k) hUV
-      simpa only [← Category.assoc,Scheme.homOfLE_homOfLE] using hh.symm
+      simpa only [← Category.assoc,Scheme.homOfLE_homOfLE] using! hh.symm
     · rfl
   refine ⟨C.glueMorphisms f hcompat,?_,?_⟩
   · exact ⟨C.ι_glueMorphisms f hcompat false,C.ι_glueMorphisms f hcompat true⟩

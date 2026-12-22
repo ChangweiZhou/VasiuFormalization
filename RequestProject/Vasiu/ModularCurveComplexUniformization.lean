@@ -206,7 +206,7 @@ noncomputable def towerToLevel
     intro x y hxy
     obtain ⟨q, hX, hA⟩ := hxy
     refine ⟨q, ⟨1, K.one_mem⟩, hX, ?_⟩
-    simpa using hA)
+    simpa using! hA)
 
 end ModularCurveShimura
 end VasiuICM

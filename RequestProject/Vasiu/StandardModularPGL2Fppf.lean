@@ -70,7 +70,7 @@ theorem two_mem_intPrimeCompl (five_le_p : 5 ≤ p) :
 theorem two_isUnit (five_le_p : 5 ≤ p) : IsUnit (2 : O) := by
   have h := IsLocalization.map_units O
     (⟨(2 : ℤ), two_mem_intPrimeCompl p hp five_le_p⟩ : intPrimeCompl p hp)
-  simpa using h
+  simpa using! h
 
 /-- The inverse of `2` in `Z_(p)`, retained through its actual unit witness. -/
 noncomputable def half (five_le_p : 5 ≤ p) : O :=

@@ -26,7 +26,7 @@ theorem reducedAmitsur_differentialZero
   | tmul s m =>
     obtain ⟨s,rfl⟩ := Ideal.Quotient.mk_surjective s
     simp only [differentialZero_tmul, map_sub, reducedAmitsurZeroEquiv_tmul]
-    simpa only [map_one] using congrArg₂ (fun a b => a-b)
+    simpa only [map_one] using! congrArg₂ (fun a b => a-b)
       (reducedAmitsurOneEquiv_tmul C S I M 1 s m)
       (reducedAmitsurOneEquiv_tmul C S I M s 1 m)
 
@@ -50,7 +50,7 @@ theorem reducedAmitsur_differentialOne
       have h1 := reducedAmitsurTwoEquiv_tmul C S I M 1 s t m
       have h2 := reducedAmitsurTwoEquiv_tmul C S I M s 1 t m
       have h3 := reducedAmitsurTwoEquiv_tmul C S I M s t 1 m
-      simpa only [map_one] using congrArg₂ (fun a b => a+b)
+      simpa only [map_one] using! congrArg₂ (fun a b => a+b)
         (congrArg₂ (fun a b => a-b) h1 h2) h3
 
 end VasiuICM.EtaleDeformation

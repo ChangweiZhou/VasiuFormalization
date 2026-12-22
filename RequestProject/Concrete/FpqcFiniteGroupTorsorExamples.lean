@@ -102,7 +102,7 @@ theorem tmul_one_lmul'_of_surjective (hsur : Function.Surjective (algebraMap R A
           _ = (r • a) ⊗ₜ[R] (1 : A) := by
               rw [TensorProduct.tmul_smul, TensorProduct.smul_tmul']
           _ = (a * algebraMap R A r) ⊗ₜ[R] (1 : A) := by rw [hra]
-      simpa using this.symm
+      simpa using! this.symm
   | add x y hx hy => rw [map_add, TensorProduct.add_tmul, hx, hy]
 
 /-- **The actual trivial group actually gives an actual fpqc torsor when the actual structure

@@ -27,11 +27,11 @@ variable {R K : Type*} [CommRing R] [IsDomain R] [IsDiscreteValuationRing R]
     constructor <;> simp [WeierstrassCurve.map, W.a₁_of_isShortNF,
       W.a₂_of_isShortNF, W.a₃_of_isShortNF]
   have h2f : (2 : IsLocalRing.ResidueField R) ≠ 0 := by
-    simpa only [map_natCast] using (h2.map f).ne_zero
+    simpa only [map_natCast] using! (h2.map f).ne_zero
   have h3f : (3 : IsLocalRing.ResidueField R) ≠ 0 := by
-    simpa only [map_natCast] using (h3.map f).ne_zero
+    simpa only [map_natCast] using! (h3.map f).ne_zero
   have he : W.map f = cusp := short_eq_cusp (W.map f) h2f h3f
-    (by simpa only [map_Δ] using hd) (by simpa only [map_c₄] using hc)
+    (by simpa only [map_Δ] using! hd) (by simpa only [map_c₄] using! hc)
   have ha : IsLocalRing.residue R W.a₄ = 0 :=
     congrArg WeierstrassCurve.a₄ he
   have hb : IsLocalRing.residue R W.a₆ = 0 :=
@@ -55,9 +55,9 @@ theorem nativeMinimal_split_threeDivision_discriminant_or_cFour_unit
   · right
     by_contra hc
     have hdm : W.Δ ∈ IsLocalRing.maximalIdeal R := by
-      simpa only [IsLocalRing.mem_maximalIdeal, mem_nonunits_iff] using hd
+      simpa only [IsLocalRing.mem_maximalIdeal, mem_nonunits_iff] using! hd
     have hcm : W.c₄ ∈ IsLocalRing.maximalIdeal R := by
-      simpa only [IsLocalRing.mem_maximalIdeal, mem_nonunits_iff] using hc
+      simpa only [IsLocalRing.mem_maximalIdeal, mem_nonunits_iff] using! hc
     exact nativeMinimal_split_threeDivision_residue_not_both_zero W hΔ h2 h3 xs ys hs hy
       ⟨(IsLocalRing.residue_eq_zero_iff W.Δ).mpr hdm,
         (IsLocalRing.residue_eq_zero_iff W.c₄).mpr hcm⟩

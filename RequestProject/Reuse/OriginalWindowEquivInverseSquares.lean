@@ -22,12 +22,12 @@ theorem originalWindowEquiv_inverse_squares :
   refine ⟨?_, ?_, ?_⟩
   · intro q
     apply E.injective
-    simpa only [LinearEquiv.apply_symm_apply] using (hcoe (EQ.symm q)).symm
+    simpa only [LinearEquiv.apply_symm_apply] using! (hcoe (EQ.symm q)).symm
   · intro y
     apply E.injective
-    simpa only [LinearEquiv.apply_symm_apply] using (hF (E.symm y)).symm
+    simpa only [LinearEquiv.apply_symm_apply] using! (hF (E.symm y)).symm
   · intro q
     apply E.injective
-    simpa only [LinearEquiv.apply_symm_apply] using (hD (EQ.symm q)).symm
+    simpa only [LinearEquiv.apply_symm_apply] using! (hD (EQ.symm q)).symm
 
 end VasiuICM

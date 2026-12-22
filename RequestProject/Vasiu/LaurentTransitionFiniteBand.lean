@@ -34,7 +34,7 @@ variable {K : Type u} [Field K] {ι : Type v} [Fintype ι] [DecidableEq ι]
   rw [Matrix.mulVec_single]
   change (show LaurentPolynomial K from H j i * LaurentPolynomial.T n) m = 0
   have hc : (show LaurentPolynomial K from H j i * LaurentPolynomial.T n) m = H j i (m-n) := by
-    simpa only [LaurentPolynomial.T, mul_one, sub_eq_add_neg] using
+    simpa only [LaurentPolynomial.T, mul_one, sub_eq_add_neg] using!
       (AddMonoidAlgebra.mul_single_apply (H j i) (1 : K) n m)
   rw [hc]
   exact hN j i (m-n) (by omega)

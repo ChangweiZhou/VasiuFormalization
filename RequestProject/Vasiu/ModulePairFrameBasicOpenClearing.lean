@@ -76,9 +76,9 @@ theorem pair_frame_exists_pow_smul_eq_zero_of_basicOpen
     ∃ n : ℕ, f ^ n • x = 0 := by
   apply pair_frame_exists_pow_smul_eq_zero M T U V hUT hVT hcover ξ hξ hU η hη hV f x
   · have h := congrArg (M.presheaf.map (homOfLE (sectionBasicOpen_restriction_le hUT f)).op) hx
-    simpa only [RGlue.res_res, map_zero] using h
+    simpa only [RGlue.res_res, map_zero] using! h
   · have h := congrArg (M.presheaf.map (homOfLE (sectionBasicOpen_restriction_le hVT f)).op) hx
-    simpa only [RGlue.res_res, map_zero] using h
+    simpa only [RGlue.res_res, map_zero] using! h
 
 end AlgebraicGeometry.Scheme.Modules
 

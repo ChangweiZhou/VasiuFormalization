@@ -18,10 +18,10 @@ theorem span_identity_coordinates_of_unit_numerators
   obtain ⟨u3,rfl⟩ := h3
   have ha' : a = t * ((u2 : R) * (↑u3⁻¹ : R)) := by
     have hh := congrArg (fun z : R => (↑u3⁻¹ : R)*z) ha
-    simpa [mul_assoc,mul_left_comm,mul_comm] using hh
+    simpa [mul_assoc,mul_left_comm,mul_comm] using! hh
   have hb' : b = t * (t^2 * (↑u3⁻¹ : R)) := by
     have hh := congrArg (fun z : R => (↑u3⁻¹ : R)*z) hb
-    simpa [pow_succ,mul_assoc,mul_left_comm,mul_comm] using hh
+    simpa [pow_succ,mul_assoc,mul_left_comm,mul_comm] using! hh
   apply le_antisymm
   · apply Ideal.span_le.mpr
     intro z hz

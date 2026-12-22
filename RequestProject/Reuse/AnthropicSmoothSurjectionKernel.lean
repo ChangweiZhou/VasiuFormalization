@@ -40,7 +40,7 @@ theorem Algebra.ker_algebraMap_eq_bot_of_formallySmooth_of_finrank_le
   have hgs : Function.Surjective g := KaehlerDifferential.mapBaseChange_surjective k P S hPS
   obtain ⟨l, hl⟩ := (Algebra.FormallySmooth.iff_split_injection hPS).mp ‹Algebra.FormallySmooth k S›
   have hlι : ∀ c, l (ι c) = c := fun c => by
-    have := congrArg (fun f => f c) hl; simpa using this
+    have := congrArg (fun f => f c) hl; simpa using! this
   have hιinj : Function.Injective ι := fun a b h => by rw [← hlι a, ← hlι b, h]
 
   set N : Submodule S (S ⊗[P] Ω[P⁄k]) := LinearMap.ker g with hN
@@ -103,7 +103,7 @@ theorem Algebra.ker_algebraMap_eq_bot_of_formallySmooth_of_finrank_le
         have e := TensorProduct.quotTensorEquivQuotSMul N (IsLocalRing.maximalIdeal S)
         have h0 : e.symm (Submodule.Quotient.mk n) = 0 := hKN _
         have h1 : (Submodule.Quotient.mk n : N ⧸ (IsLocalRing.maximalIdeal S • ⊤ : Submodule S N)) = 0 := by
-          simpa using congrArg e h0
+          simpa using! congrArg e h0
         exact (Submodule.Quotient.mk_eq_zero _).mp h1
       intro x hx
       have : (⟨x, hx⟩ : N) ∈ (IsLocalRing.maximalIdeal S • ⊤ : Submodule S N) := by rw [htop]; exact Submodule.mem_top

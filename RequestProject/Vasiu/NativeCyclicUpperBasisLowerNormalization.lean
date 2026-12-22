@@ -25,7 +25,7 @@ theorem nativeCyclicUpperBasis_lower
   letI : SmoothOfRelativeDimension 1 (projectiveCommGroupScheme W).hom :=
     projectiveScheme_structure_smoothOfRelativeDimension W
   have hdunit : IsUnit (d : R) := by
-    have hm : IsUnit ((d : R)*(N : R)) := by simpa only [Nat.cast_mul] using hunit
+    have hm : IsUnit ((d : R)*(N : R)) := by simpa only [Nat.cast_mul] using! hunit
     exact isUnit_of_mul_isUnit_left hm
   letI : Etale ((projectiveCommGroupScheme W).torsion (d*N)).hom :=
     (ellipticCubicAbelianScheme_torsion_finiteEtale W (d*N) hunit).2
@@ -35,7 +35,7 @@ theorem nativeCyclicUpperBasis_lower
     calc d = d*1 := by simp
          _ ≤ d*N := Nat.mul_le_mul_left d (NeZero.pos N))
   have hdiv : d*N/d=N := Nat.mul_div_cancel_left N (NeZero.pos d)
-  simpa only [hdiv] using hupper.lower (projectiveCommGroupScheme W) hbound (dvd_mul_right d N)
+  simpa only [hdiv] using! hupper.lower (projectiveCommGroupScheme W) hbound (dvd_mul_right d N)
 
 theorem nativeCyclicUpperBasis_first_normalization
     {R : Type} [CommRing R] (W : WeierstrassCurve R) [W.IsElliptic]

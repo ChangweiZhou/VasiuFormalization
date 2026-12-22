@@ -116,12 +116,12 @@ private theorem mobius_formula (a b c d α β γ δ e : ℝ) (z : ℂ)
     simp only [Complex.sub_re, Complex.ofReal_re, Complex.mul_re,
       Complex.ofReal_im, zero_mul, add_zero, sub_zero] at hreal
     by_cases hγ : γ = 0
-    · have hδ : δ = 0 := by simpa [hγ] using hreal
+    · have hδ : δ = 0 := by simpa [hγ] using! hreal
       apply he
       rw [heq, hγ, hδ]
       ring
     · have hz_im : z.im = 0 := by
-        have hmul : γ * z.im = 0 := by simpa using him
+        have hmul : γ * z.im = 0 := by simpa using! him
         exact (mul_eq_zero.mp hmul).resolve_left hγ
       have hz_im_eq := congrArg Complex.im hz
       simp [hz_im] at hz_im_eq
@@ -152,12 +152,12 @@ private theorem period_second_eigenvector (J : HodgeDomain) :
       (J.1 : HodgeMatrix) 0 0 * (J.1 : HodgeMatrix) 0 0 +
         (J.1 : HodgeMatrix) 0 1 * (J.1 : HodgeMatrix) 1 0 = -1 := by
     have h := congrArg (fun M : HodgeMatrix => M 0 0) hsq
-    simpa [Matrix.mul_apply, Fin.sum_univ_two] using h
+    simpa [Matrix.mul_apply, Fin.sum_univ_two] using! h
   have hsq10R :
       (J.1 : HodgeMatrix) 1 0 * (J.1 : HodgeMatrix) 0 0 +
         (J.1 : HodgeMatrix) 1 1 * (J.1 : HodgeMatrix) 1 0 = 0 := by
     have h := congrArg (fun M : HodgeMatrix => M 1 0) hsq
-    simpa [Matrix.mul_apply, Fin.sum_univ_two] using h
+    simpa [Matrix.mul_apply, Fin.sum_univ_two] using! h
   have hsq00 :
       ((J.1 : HodgeMatrix) 0 0 : ℂ) * ((J.1 : HodgeMatrix) 0 0 : ℂ) +
         ((J.1 : HodgeMatrix) 0 1 : ℂ) * ((J.1 : HodgeMatrix) 1 0 : ℂ) = -1 := by
@@ -235,10 +235,10 @@ theorem period_rational_conjugation
     rw [hK10, h]
     simp
   have hz : period J * (j 1 0 : ℂ) + (j 0 0 : ℂ) = Complex.I := by
-    simpa [j] using period_mul_lowerLeft_add_diag J
+    simpa [j] using! period_mul_lowerLeft_add_diag J
   have hz2 : (j 0 1 : ℂ) + (j 1 1 : ℂ) * period J =
       Complex.I * period J := by
-    simpa [j] using period_second_eigenvector J
+    simpa [j] using! period_second_eigenvector J
   have hformula := mobius_formula
     (j 0 0) (j 0 1) (j 1 0) (j 1 1)
     (qM 0 0) (qM 0 1) (qM 1 0) (qM 1 1) (Matrix.det qM)

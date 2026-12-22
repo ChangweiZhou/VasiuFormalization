@@ -383,7 +383,7 @@ theorem baseChangeAmbientHopfIdeal_eq_bot :
   have hinj := baseChangeAmbientMap_injective (A := A) I hbot hdist
   have : x = 0 := hinj (by rw [show (baseChangeAmbientMilnorData I hdist).ambientMap x
     = (ambientMap (ambientCompatibility I (A := A))) x from rfl, hker, map_zero])
-  simpa using this
+  simpa using! this
 
 /-! ### The Hopf structure of `A` is the descended one -/
 
@@ -451,7 +451,7 @@ theorem baseChangeDescendedClosedSubgroup_eq_whole :
     baseChangeDescendedClosedSubgroup (A := A) I hbot hdist
       = AffineGroupHopf.ClosedSubgroup.whole (ambientAffineGroup R A) := by
   refine AffineGroupHopf.ClosedSubgroup.ext (HopfIdeal.ext ?_)
-  simpa using baseChangeAmbientHopfIdeal_eq_bot I hbot hdist
+  simpa using! baseChangeAmbientHopfIdeal_eq_bot I hbot hdist
 
 include hbot hdist in
 /-- The coordinate algebra of the descended closed subgroup is the ambient

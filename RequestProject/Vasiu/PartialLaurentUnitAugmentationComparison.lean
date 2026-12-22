@@ -11,8 +11,8 @@ variable (R : Type u) [CommRing R] (N : ℕ) (J : Finset (Fin N))
 def partialLaurentUnitShiftedWeightEquiv (n : ℤ) :
     partialLaurentShiftedWeight N J R (fun _ : Unit => 0) n ≃ₗ[R]
       partialLaurentWeightComponent N J R n where
-  toFun x := ⟨x.val (),by simpa only [sub_zero] using x.property ()⟩
-  invFun x := ⟨fun _ => x.val,by intro j; simpa only [sub_zero] using x.property⟩
+  toFun x := ⟨x.val (),by simpa only [sub_zero] using! x.property ()⟩
+  invFun x := ⟨fun _ => x.val,by intro j; simpa only [sub_zero] using! x.property⟩
   left_inv x := by apply Subtype.ext; funext j; cases j; rfl
   right_inv x := rfl
   map_add' _ _ := rfl

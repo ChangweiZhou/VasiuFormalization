@@ -64,8 +64,8 @@ open GeneralLinearTwoAwayFromPCompactness
     ((C i j).val : ZMod m) = B i j := by
   have h := congrArg (fun D : Matrix.GeneralLinearGroup (Fin 2) (ZMod m) => D i j) hCB
   change (ZMod.castHom hmN (ZMod m)) (C i j) = B i j at h
-  have h' : (ZMod.castHom hmN (ZMod m)) ((C i j).val : ZMod N) = B i j := by simpa using h
-  simpa only [map_natCast] using h'
+  have h' : (ZMod.castHom hmN (ZMod m)) ((C i j).val : ZMod N) = B i j := by simpa using! h
+  simpa only [map_natCast] using! h'
 
  theorem periodLevelMatrixPoint_lower_first (J : HodgeDomain) (m r : ℕ)
     (hm : 0 < m) (hr : 0 < r)
@@ -78,8 +78,8 @@ open GeneralLinearTwoAwayFromPCompactness
   letI : NeZero m := ⟨Nat.ne_of_gt hm⟩
   rw [periodLevelMatrixPoint_first,periodLevelMatrixPoint_first,periodLevelPoint_lower J m r hm hr]
   apply periodLevelPoint_congr J m hm
-  · simpa using periodMatrixEntry_reduce (dvd_mul_left m r) C B hCB 0 0
-  · simpa using periodMatrixEntry_reduce (dvd_mul_left m r) C B hCB 1 0
+  · simpa using! periodMatrixEntry_reduce (dvd_mul_left m r) C B hCB 0 0
+  · simpa using! periodMatrixEntry_reduce (dvd_mul_left m r) C B hCB 1 0
 
  theorem periodLevelMatrixPoint_lower_second (J : HodgeDomain) (m r : ℕ)
     (hm : 0 < m) (hr : 0 < r)
@@ -92,8 +92,8 @@ open GeneralLinearTwoAwayFromPCompactness
   letI : NeZero m := ⟨Nat.ne_of_gt hm⟩
   rw [periodLevelMatrixPoint_second,periodLevelMatrixPoint_second,periodLevelPoint_lower J m r hm hr]
   apply periodLevelPoint_congr J m hm
-  · simpa using periodMatrixEntry_reduce (dvd_mul_left m r) C B hCB 0 1
-  · simpa using periodMatrixEntry_reduce (dvd_mul_left m r) C B hCB 1 1
+  · simpa using! periodMatrixEntry_reduce (dvd_mul_left m r) C B hCB 0 1
+  · simpa using! periodMatrixEntry_reduce (dvd_mul_left m r) C B hCB 1 1
 
  def awayPeriodLevelPoint (p : ℕ) (hp : p.Prime) (J : HodgeDomain)
     (N : ℕ) (hN : 0 < N) (hNp : Nat.Coprime N p)

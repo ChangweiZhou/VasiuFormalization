@@ -80,7 +80,7 @@ theorem clearedYZIntersectionAwayProduct_isPushout {R : Type u} [CommRing R] (x 
         (S := Localization.Away x) (P := Localization.Away (x * y)) x y
           (algebraMap R (Localization.Away x) r)) =
       s.inl.hom (algebraMap R (Localization.Away x) r)
-    simpa only [IsLocalization.Away.awayToAwayRight_eq] using hl r
+    simpa only [IsLocalization.Away.awayToAwayRight_eq] using! hl r
   · apply CommRingCat.hom_ext
     apply IsLocalization.ringHom_ext (Submonoid.powers y)
     apply RingHom.ext
@@ -106,7 +106,7 @@ theorem clearedYZIntersectionAwayProduct_isPushout {R : Type u} [CommRing R] (x 
     change m.hom (IsLocalization.Away.awayToAwayRight
         (S := Localization.Away x) (P := Localization.Away (x * y)) x y
           (algebraMap R (Localization.Away x) r)) = k r at hm₁'
-    simpa only [IsLocalization.Away.awayToAwayRight_eq] using hm₁'
+    simpa only [IsLocalization.Away.awayToAwayRight_eq] using! hm₁'
 
 end VasiuICM.WeierstrassCubic
 

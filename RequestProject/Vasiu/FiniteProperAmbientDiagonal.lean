@@ -38,7 +38,7 @@ private theorem finiteProperAmbientStatement (ι : Type v) [Finite ι] :
     letI : IsProper (q none) := hq none
     let d' : T ⟶ pullback p (q none) := pullback.lift d (a none) (hd.trans (ha none).symm)
     refine ⟨pullback p (q none),pullback.fst p (q none) ≫ p,d',inferInstance,?_,?_⟩
-    · simpa [d',Category.assoc] using hd
+    · simpa [d',Category.assoc] using! hd
     · intro i
       cases i with
       | none =>
@@ -47,7 +47,7 @@ private theorem finiteProperAmbientStatement (ι : Type v) [Finite ι] :
         obtain ⟨ρ,hρq,hdρ⟩ := hρ i
         refine ⟨pullback.fst p (q none) ≫ ρ,?_,?_⟩
         · simpa only [Category.assoc,hρq]
-        · simpa [d',Category.assoc] using hdρ
+        · simpa [d',Category.assoc] using! hdρ
 
 /-- The finite proper ambient is an actual iterated fiber product. These
 are genuine scheme morphisms with exact structural and diagonal readbacks. -/

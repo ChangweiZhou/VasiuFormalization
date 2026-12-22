@@ -62,7 +62,7 @@ theorem specialFibreMinimalPrime_mem (π : V) (p : Ideal A)
   have hpm : specialFibreMinimalPrime π p = pbar := by
     rw [specialFibreMinimalPrime, ← hpc, Ideal.map_comap_of_surjective _ hsurj]
   rw [hpm]
-  simpa [minimalPrimes] using hpbar
+  simpa [minimalPrimes] using! hpbar
 
 /-- **Contraction formula for `specialFibreMinimalPrime` (Prompt 3, §1).**  The
 quotient minimal prime contracts back to `p`. -/

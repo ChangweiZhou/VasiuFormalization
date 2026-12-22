@@ -33,7 +33,7 @@ theorem homogeneousMap_decompose (f : M →+ N)
     | add z w hz hw =>
       simpa only [DirectSum.add_apply,AddMemClass.coe_add,
         DirectSum.decompose_symm_add,map_add,DirectSum.decompose_add] using congrArg₂ (· + ·) hz hw
-  simpa only [Equiv.symm_apply_apply] using H (DirectSum.decompose ℳ x)
+  simpa only [Equiv.symm_apply_apply] using! H (DirectSum.decompose ℳ x)
 
 end VasiuICM
 #print axioms VasiuICM.homogeneousMap_decompose

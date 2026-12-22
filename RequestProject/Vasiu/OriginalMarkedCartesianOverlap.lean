@@ -36,30 +36,30 @@ theorem originalMarkedCartesian_overlap
   let G := (sectionBaseChangeCongrIso p hbase).hom ≫ originalCartesianMapRestriction p b l g
   have HF : IsPullback F (pullback.snd p (k ≫ a)) (structureMorphism M.curve)
       (Spec.map (CommRingCat.ofHom rho)) := by
-    simpa only [ht] using originalCartesianMapRestriction_isPullback p a k f _ t Hf
+    simpa only [ht] using! originalCartesianMapRestriction_isPullback p a k f _ t Hf
   have HG0 : IsPullback (originalCartesianMapRestriction p b l g)
       (pullback.snd p (l ≫ b)) (structureMorphism M.curve)
       (Spec.map (CommRingCat.ofHom rho)) := by
-    simpa only [hv] using originalCartesianMapRestriction_isPullback p b l g _ v Hg
+    simpa only [hv] using! originalCartesianMapRestriction_isPullback p b l g _ v Hg
   have HG : IsPullback G (pullback.snd p (k ≫ a)) (structureMorphism M.curve)
       (Spec.map (CommRingCat.ofHom rho)) := by
     apply HG0.of_iso' (sectionBaseChangeCongrIso p hbase) (Iso.refl _) (Iso.refl _) (Iso.refl _)
     · simp only [Iso.refl_hom,Category.comp_id,G]
-    · simpa only [Iso.refl_hom,Category.comp_id] using sectionBaseChangeCongrIso_over p hbase
+    · simpa only [Iso.refl_hom,Category.comp_id] using! sectionBaseChangeCongrIso_over p hbase
     · simp only [Iso.refl_hom,Category.id_comp,Category.comp_id]
     · simp only [Iso.refl_hom,Category.id_comp,Category.comp_id]
   have hF (s : S ⟶ X) (hs : s ≫ p = 𝟙 _) (z : Spec (.of R) ⟶ projectiveScheme M.curve)
       (hz : sectionBaseChangeLift p s hs a ≫ f = t ≫ z) :
       sectionBaseChangeLift p s hs (k ≫ a) ≫ F = Spec.map (CommRingCat.ofHom rho) ≫ z := by
     have h := originalCartesianMapRestriction_section p a k f s hs (t ≫ z) hz
-    simpa only [← Category.assoc,ht] using h
+    simpa only [← Category.assoc,ht] using! h
   have hG (s : S ⟶ X) (hs : s ≫ p = 𝟙 _) (z : Spec (.of R) ⟶ projectiveScheme M.curve)
       (hz : sectionBaseChangeLift p s hs b ≫ g = v ≫ z) :
       sectionBaseChangeLift p s hs (k ≫ a) ≫ G = Spec.map (CommRingCat.ofHom rho) ≫ z := by
     dsimp only [G]
     rw [← Category.assoc,sectionBaseChangeCongrIso_section]
     have h := originalCartesianMapRestriction_section p b l g s hs (v ≫ z) hz
-    simpa only [← Category.assoc,hv] using h
+    simpa only [← Category.assoc,hv] using! h
   exact markedCartesianComparison_unique M rho (pullback.snd p (k ≫ a)) F HF G HG
     (sectionBaseChangeLift p s0 hs0 (k ≫ a))
     (sectionBaseChangeLift p s1 hs1 (k ≫ a))

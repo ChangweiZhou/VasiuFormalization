@@ -21,7 +21,7 @@ theorem nativeMultiplication_ring_surjective (n : ℕ) (hn : IsUnit (n : R)) :
   intro K hK hclosed hscalar u hu
   let f := algebraMap R K
   let P : SchemeHomOver ((𝟙 (Spec (CommRingCat.of K))) ≫ Spec.map (CommRingCat.ofHom f))
-      (structureMorphism W) := ⟨u,by simpa only [Category.id_comp] using hu⟩
+      (structureMorphism W) := ⟨u,by simpa only [Category.id_comp] using! hu⟩
   let P' := coefficientSectionLift W f (𝟙 _) P
   have hnK : IsUnit (n : K) := by
     have h := hn.map f

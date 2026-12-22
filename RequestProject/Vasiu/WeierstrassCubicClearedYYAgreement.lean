@@ -52,7 +52,7 @@ private theorem clearedYYProductFromLeft_inv (x y : B) :
           (IsLocalization.Away.invSelf (S := Localization.Away x) x) = 1 := by
   have h := congrArg (clearedYYProductFromLeft x y)
     (IsLocalization.Away.mul_invSelf (S := Localization.Away x) x)
-  simpa only [map_mul, map_one, clearedYYProductFromLeft_pair] using h
+  simpa only [map_mul, map_one, clearedYYProductFromLeft_pair] using! h
 
 private theorem clearedYYProductFromRight_inv (x y : B) :
     algebraMap B (clearedYYProductRing x y) y *
@@ -60,7 +60,7 @@ private theorem clearedYYProductFromRight_inv (x y : B) :
           (IsLocalization.Away.invSelf (S := Localization.Away y) y) = 1 := by
   have h := congrArg (clearedYYProductFromRight x y)
     (IsLocalization.Away.mul_invSelf (S := Localization.Away y) y)
-  simpa only [map_mul, map_one, clearedYYProductFromRight_pair] using h
+  simpa only [map_mul, map_one, clearedYYProductFromRight_pair] using! h
 
 private theorem clearedYYProduct_normalized
     (P Q : Fin 3 → B) (i : Fin 3) (h : P i * Q 1 = P 1 * Q i) :
@@ -72,7 +72,7 @@ private theorem clearedYYProduct_normalized
           IsLocalization.Away.invSelf (S := Localization.Away (Q 1)) (Q 1)) := by
   simp only [map_mul, clearedYYProductFromLeft_pair, clearedYYProductFromRight_pair]
   apply clearedCross_normalize
-  · simpa only [map_mul] using
+  · simpa only [map_mul] using!
       congrArg (algebraMap B (clearedYYProductRing (P 1) (Q 1))) h
   · exact clearedYYProductFromLeft_inv (P 1) (Q 1)
   · exact clearedYYProductFromRight_inv (P 1) (Q 1)
@@ -212,8 +212,8 @@ private def clearedYYAffinePairInclusion :
       pullback (structureMorphism W) (structureMorphism W) :=
   pullback.map _ _ _ _ (affineChartInclusion W) (affineChartInclusion W)
     (𝟙 (Spec (CommRingCat.of A)))
-    (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
-    (by simpa only [Category.comp_id] using (affineChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
+    (by simpa only [Category.comp_id] using! (affineChartInclusion_over W).symm)
 
 private instance clearedYYAffinePairInclusion_isOpenImmersion :
     IsOpenImmersion (clearedYYAffinePairInclusion W) := by

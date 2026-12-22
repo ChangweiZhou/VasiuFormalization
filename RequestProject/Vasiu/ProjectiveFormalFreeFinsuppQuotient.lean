@@ -27,7 +27,7 @@ theorem finsupp_mem_ideal_smul_top_iff (p : E →₀ R) :
     intro e he
     have h := Submodule.smul_mem_smul (hp e)
       (Submodule.mem_top : (Finsupp.single e (1 : R) : E →₀ R) ∈ (⊤ : Submodule R (E →₀ R)))
-    simpa only [Finsupp.smul_single,smul_eq_mul,mul_one] using h
+    simpa only [Finsupp.smul_single,smul_eq_mul,mul_one] using! h
 
 def finsuppCoefficientReduction : (E →₀ R) →ₗ[R] E →₀ (R ⧸ I) :=
   Finsupp.mapRange.linearMap (Algebra.linearMap R (R ⧸ I))

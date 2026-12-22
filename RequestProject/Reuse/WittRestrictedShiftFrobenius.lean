@@ -11,11 +11,11 @@ theorem wittIdealRestricted_teichmuller (J : Ideal A) (a : A) (ha : a ∈ J) :
   · intro n
     cases n with
     | zero => exact ha
-    | succ n => simpa only [WittVector.teichmuller_coeff_pos p a _ (Nat.succ_pos n)] using J.zero_mem
+    | succ n => simpa only [WittVector.teichmuller_coeff_pos p a _ (Nat.succ_pos n)] using! J.zero_mem
   · intro N
     refine ⟨1, ?_⟩
     intro n hn
-    simpa only [WittVector.teichmuller_coeff_pos p a n hn] using (J^N).zero_mem
+    simpa only [WittVector.teichmuller_coeff_pos p a n hn] using! (J^N).zero_mem
 
 theorem wittIdealRestricted_shift (J : Ideal A) (w : WittVector p A)
     (hw : wittIdealRestricted p A J w) : wittIdealRestricted p A J (w.shift 1) := by

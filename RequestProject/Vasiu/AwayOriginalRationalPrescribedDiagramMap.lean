@@ -60,7 +60,7 @@ def awayIndependentRationalDiagramMap (hp5 : 5 ≤ p) :
     awayOriginalNumericalIndexFunctor p hp hp5 ⋙
       originalPrescribedDrinfeldRingDiagram (basePrime p hp).localRing ⟶
     awayIndependentRationalRingDiagram p := by
-  simpa only [awayRationalDiagram_reindex] using
+  simpa only [awayRationalDiagram_reindex] using!
     Functor.whiskerLeft (awayOriginalNumericalIndexFunctor p hp hp5)
       (awayOriginalRationalPrescribedDiagramMap p hp)
 end VasiuICM

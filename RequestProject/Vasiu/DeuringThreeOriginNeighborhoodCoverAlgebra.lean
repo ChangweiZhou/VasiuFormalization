@@ -9,7 +9,7 @@ variable {F : Type*} [Field F]
 theorem originH_ne_zero_of_u_zero (a b u v : F)
     (hs : v * originG a b u v = u ^ 3) (hu : u = 0) : originH a b u v ≠ 0 := by
   subst u
-  have hv : v * (1 + b * v) = 0 := by simpa only [originG, mul_zero, add_zero, zero_pow (by decide : (3 : ℕ) ≠ 0)] using hs
+  have hv : v * (1 + b * v) = 0 := by simpa only [originG, mul_zero, add_zero, zero_pow (by decide : (3 : ℕ) ≠ 0)] using! hs
   rcases mul_eq_zero.mp hv with hv | hg
   · subst v
     simp [originH, originG]
@@ -35,7 +35,7 @@ theorem origin_neighborhood_span (a b u v : R)
   have hu : f u = 0 := Ideal.Quotient.eq_zero_iff_mem.mpr (hle (Ideal.subset_span (by simp)))
   have hh : f (originH a b u v) = 0 := Ideal.Quotient.eq_zero_iff_mem.mpr (hle (Ideal.subset_span (by simp)))
   have hs' : f v * originG (f a) (f b) (f u) (f v) = f u ^ 3 := by
-    simpa only [map_mul, map_originG, map_pow] using congrArg f hs
+    simpa only [map_mul, map_originG, map_pow] using! congrArg f hs
   rw [map_originH] at hh
   exact originH_ne_zero_of_u_zero (f a) (f b) (f u) (f v) hs' hu hh
 

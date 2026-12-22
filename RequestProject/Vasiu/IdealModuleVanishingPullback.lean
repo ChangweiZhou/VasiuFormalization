@@ -19,7 +19,7 @@ theorem toModulesι_app_injective (U : X.Opens) :
   have hE (s : Γ(I.toModules, U)) :
       (E s).val = Scheme.Modules.Hom.app I.toModulesι U s := by
     have h := ConcreteCategory.congr_hom (I.toModulesSectionsKernelIso_hom_subtype U) s
-    simpa [E] using h
+    simpa [E] using! h
   intro a b hab
   apply E.injective
   apply Subtype.ext

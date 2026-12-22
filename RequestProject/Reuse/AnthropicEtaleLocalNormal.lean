@@ -60,7 +60,7 @@ theorem smooth_integrallyClosed_in_genericFibre [Algebra.Smooth R S] :
     (TensorProduct.toIntegralClosure_bijective_of_smooth (R := R) (S := S) (B := K)).2 ⟨x, hx⟩
   have hy' : (Algebra.TensorProduct.map (AlgHom.id S S) (integralClosure R K).val) y = x := by
     have h := congrArg Subtype.val hy
-    simpa only [TensorProduct.toIntegralClosure, AlgHom.coe_codRestrict] using h
+    simpa only [TensorProduct.toIntegralClosure, AlgHom.coe_codRestrict] using! h
   rw [← hy']
   exact tensorMap_integralClosure_mem_bot R K S y
 
@@ -76,7 +76,7 @@ theorem algebraMap_genericFibre_injective [Module.Flat R S] :
     (IsFractionRing.injective R K)
   intro a b hab
   apply h
-  simpa [Algebra.TensorProduct.includeLeft_apply, Algebra.TensorProduct.algebraMap_apply] using hab
+  simpa [Algebra.TensorProduct.includeLeft_apply, Algebra.TensorProduct.algebraMap_apply] using! hab
 
 end Core
 
@@ -89,7 +89,7 @@ theorem isIntegrallyClosed_of_integralClosure_eq_bot (T A : Type*) [CommRing T]
     exact (IsFractionRing.injective A (FractionRing A)).comp
       (FaithfulSMul.algebraMap_injective T A)
   have hg' : Function.Injective (Algebra.ofId T (FractionRing A)) := fun a b hab =>
-    hg (by simpa [Algebra.ofId_apply] using hab)
+    hg (by simpa [Algebra.ofId_apply] using! hab)
   let φ : FractionRing T →ₐ[T] FractionRing A :=
     IsFractionRing.liftAlgHom (K := FractionRing T) hg'
   rw [isIntegrallyClosed_iff (FractionRing T)]
@@ -187,9 +187,9 @@ theorem Algebra.Etale.isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime
     intro x hx
     obtain ⟨⟨a, s⟩, rfl⟩ := IsLocalization.mk'_surjective q.primeCompl x
     rw [IsLocalization.lift_mk'] at hx
-    have ha : ρ a = 0 := by simpa using hx
+    have ha : ρ a = 0 := by simpa using! hx
     rw [IsLocalization.mk'_eq_zero_iff]
-    exact ⟨⟨ε i, hi⟩, by simpa [mul_comm] using hker a ha⟩
+    exact ⟨⟨ε i, hi⟩, by simpa [mul_comm] using! hker a ha⟩
   haveI hdom : IsDomain A_q := Function.Injective.isDomain ρ' hρ'inj
   refine ⟨hdom, ?_⟩
 

@@ -176,7 +176,7 @@ theorem smooth
   have hopen :
       ↑(PrimeSpectrum.basicOpen (C.element i)) ⊆ Algebra.smoothLocus k A :=
     Algebra.basicOpen_subset_smoothLocus_iff_smooth.mpr inferInstance
-  exact hopen (by simpa using hi)
+  exact hopen (by simpa using! hi)
 
 /-- Construct a principal smooth cover from actual localized equivalences to
 smooth affine charts.  This is the form needed for the SGA3/Vasiu
@@ -387,7 +387,7 @@ theorem codomain_subsingleton_of_coverElement_maps_zero
     exact hle
   have h1 : (1 : T) = 0 := by
     have hf1 : f (1 : A) = 0 := htop trivial
-    simpa using hf1
+    simpa using! hf1
   exact subsingleton_of_zero_eq_one h1.symm
 
 /-- A root-built principal cover proves actual smoothness of a finitely

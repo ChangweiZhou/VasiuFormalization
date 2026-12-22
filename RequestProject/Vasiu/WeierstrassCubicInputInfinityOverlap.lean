@@ -23,7 +23,7 @@ private theorem infinityMappedInverse_spec (f : B →+* S) (a : B)
     (hg : ∀ b, g (algebraMap B (Localization.Away a) b) = f b) :
     f a * g (IsLocalization.Away.invSelf (S := Localization.Away a) a) = 1 := by
   have h := congrArg g (IsLocalization.Away.mul_invSelf (S := Localization.Away a) a)
-  simpa only [map_mul, map_one, hg] using h
+  simpa only [map_mul, map_one, hg] using! h
 
 end Localization
 
@@ -136,7 +136,7 @@ theorem inputInfinityOverlapE_eq :
       (W.map (inputInfinityOverlapBase W))
       (inputInfinityOverlapU W) (inputInfinityOverlapV W)
       (inputInfinityOverlapX W) (inputInfinityOverlapY W) := by
-  simpa only [WeierstrassCurve.map_map] using
+  simpa only [WeierstrassCurve.map_map] using!
     InputInfinityAlgebra.denominator_map
       (W.map (algebraMap A (InputInfinityPairRing W)))
       (inputInfinityPairLeft W (affineU W)) (inputInfinityPairLeft W (affineV W))
@@ -148,7 +148,7 @@ theorem inputInfinityOverlapCoordinates_eq (i : Fin 3) :
       InputInfinityAlgebra.coordinates (W.map (inputInfinityOverlapBase W))
         (inputInfinityOverlapU W) (inputInfinityOverlapV W)
         (inputInfinityOverlapX W) (inputInfinityOverlapY W) i := by
-  simpa only [WeierstrassCurve.map_map] using
+  simpa only [WeierstrassCurve.map_map] using!
     InputInfinityAlgebra.coordinates_map
       (W.map (algebraMap A (InputInfinityPairRing W)))
       (inputInfinityPairLeft W (affineU W)) (inputInfinityPairLeft W (affineV W))

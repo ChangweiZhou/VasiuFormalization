@@ -92,9 +92,9 @@ theorem primeCompl_map (σ : B ≃ₐ[A] B) (q : Ideal B) [q.IsPrime] :
   simp only [Submonoid.mem_map, Ideal.primeCompl]
   refine ⟨?_, ?_⟩
   · rintro ⟨y, hy, rfl⟩
-    simpa [primeTransform, Ideal.mem_comap] using hy
+    simpa [primeTransform, Ideal.mem_comap] using! hy
   · intro hx
-    exact ⟨σ x, by simpa [primeTransform, Ideal.mem_comap] using hx, by simp⟩
+    exact ⟨σ x, by simpa [primeTransform, Ideal.mem_comap] using! hx, by simp⟩
 
 /-- **The `A`-algebra equivalence of localizations at conjugate primes**
 (protocol §6).

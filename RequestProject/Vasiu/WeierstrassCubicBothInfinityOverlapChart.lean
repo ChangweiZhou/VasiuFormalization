@@ -21,9 +21,9 @@ variable {B C : Type*} [CommRing B] [CommRing C]
 theorem LineData.map (W : WeierstrassCurve B) (u v s t l m r z : B)
     (h : LineData W u v s t l m r z) (f : B →+* C) :
     LineData (W.map f) (f u) (f v) (f s) (f t) (f l) (f m) (f r) (f z) where
-  first := by simpa only [map_add,map_mul] using congrArg f h.first
-  second := by simpa only [map_add,map_mul] using congrArg f h.second
-  third := by simpa only [map_add,map_mul] using congrArg f h.third
+  first := by simpa only [map_add,map_mul] using! congrArg f h.first
+  second := by simpa only [map_add,map_mul] using! congrArg f h.second
+  third := by simpa only [map_add,map_mul] using! congrArg f h.third
   quadratic := by
     simpa [BothInfinityAlgebra.quadraticCoefficient, BothInfinityAlgebra.leadingDenominator,
       WeierstrassCurve.map, map_ofNat] using congrArg f h.quadratic
@@ -124,7 +124,7 @@ theorem bothInfinityLineData_map {K : Type*} [CommRing K]
       (f (bothInfinityDInput W 2)) (f (bothInfinityDInput W 3))
       (f (bothInfinityLineSlope W)) (f (bothInfinityLineIntercept W))
       (f (bothInfinityCoordinates W 0)) (f (bothInfinityCoordinates W 2)) := by
-  simpa only [WeierstrassCurve.map_map] using
+  simpa only [WeierstrassCurve.map_map] using!
     BothInfinityOverlapAlgebra.LineData.map (C := K) _ _ _ _ _ _ _ _ _ (bothInfinityLineData W) f
 
 theorem bothInfinityCoordinates_map_form {K : Type*} [CommRing K]
@@ -310,7 +310,7 @@ theorem bothInfinitySecondAffineYInv_spec :
     bothInfinitySecondAffineCoordinates W 1*bothInfinitySecondAffineYInv W = 1 := by
   have h := congrArg (bothInfinitySecondAffineMap W)
     (IsLocalization.Away.mul_invSelf (S := BothInfinityRing W) (bothInfinityCoordinates W 1))
-  simpa only [RingHom.map_mul, RingHom.map_one] using h
+  simpa only [RingHom.map_mul, RingHom.map_one] using! h
 
 def bothInfinitySecondAffineOutput : YAffineRing W →+* BothInfinitySecondAffineRing W :=
   (bothInfinitySecondAffineMap W).comp (bothInfinitySumRingHom W)

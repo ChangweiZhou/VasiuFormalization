@@ -190,7 +190,7 @@ theorem Algebra.IsInvariant.transport_target_algEquiv
     · intro g
       have h_eq : e ((ρ g) (e.symm y)) = y := by
         aesop;
-      exact e.injective ( by simpa using h_eq )
+      exact e.injective ( by simpa using! h_eq )
 
 end
 

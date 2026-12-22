@@ -41,7 +41,7 @@ theorem variableChange_eq_self_iff (P : MarkedPresentation T)
   constructor
   · intro h
     apply variableChange_injective P
-    simpa only [variableChange_one] using h
+    simpa only [variableChange_one] using! h
   · rintro rfl
     exact variableChange_one P
 

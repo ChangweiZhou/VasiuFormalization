@@ -77,13 +77,13 @@ theorem tendsto_norm_jTau : Tendsto (fun τ : ℍ => ‖jTau τ‖) atImInfty at
       (𝓝 ‖(1728 : ℂ) * (64 * (Real.pi : ℂ) ^ 12 / 27)‖) := hnum.norm
   have h2 : Tendsto (fun τ : ℍ => ‖(tauPair τ).g₂ ^ 3 - 27 * (tauPair τ).g₃ ^ 2‖) atImInfty
       (𝓝[>] 0) := by
-    refine tendsto_nhdsWithin_of_tendsto_nhds_of_eventually_within _ (by simpa using hden.norm) ?_
+    refine tendsto_nhdsWithin_of_tendsto_nhds_of_eventually_within _ (by simpa using! hden.norm) ?_
     filter_upwards with τ using norm_pos_iff.mpr (delta_tauPair_ne_zero τ)
   have h3 : Tendsto (fun τ : ℍ => ‖(tauPair τ).g₂ ^ 3 - 27 * (tauPair τ).g₃ ^ 2‖⁻¹) atImInfty
       atTop := tendsto_inv_nhdsGT_zero.comp h2
   have h4 := Filter.Tendsto.pos_mul_atTop (norm_pos_iff.mpr hC) h1 h3
   simp only [jTau_eq]
-  simpa [norm_div, div_eq_mul_inv] using h4
+  simpa [norm_div, div_eq_mul_inv] using! h4
 
 /-! ### Holomorphy -/
 
@@ -143,7 +143,7 @@ theorem denom_ne_zero (γ : Matrix.SpecialLinearGroup (Fin 2) ℤ) (τ : ℍ) :
     have h := γ.2; rw [Matrix.det_fin_two] at h; exact h
   intro h
   rcases eq_or_ne (γ 1 0) 0 with hc | hc
-  · have hd : ((γ 1 1 : ℤ) : ℂ) = 0 := by simpa [hc] using h
+  · have hd : ((γ 1 1 : ℤ) : ℂ) = 0 := by simpa [hc] using! h
     have hd' : (γ 1 1) = 0 := by exact_mod_cast hd
     rw [hc, hd'] at hdet; simp at hdet
   · have him : (((γ 1 0 : ℤ) : ℂ) * (τ : ℂ) + ((γ 1 1 : ℤ) : ℂ)).im

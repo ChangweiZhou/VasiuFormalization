@@ -33,7 +33,7 @@ theorem pushforwardBaseChangeHom_pullbackLocalSection
     Scheme.Modules.pushforward_map_app,Scheme.Modules.pushforwardComp_hom_app_app,
     Scheme.Modules.pushforwardComp_inv_app_app,Scheme.Modules.pushforwardCongr_hom_app_app,
     Hom.id_app,CategoryTheory.id_apply] at hh
-  simpa only [pullbackLocalSection_def] using hh
+  simpa only [pullbackLocalSection_def] using! hh
 
 /-- Pure scalar multiples have the literal local tensor comparison formula. -/
 theorem pushforwardBaseChangeHom_smul_pullbackLocalSection

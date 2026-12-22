@@ -53,7 +53,7 @@ theorem surjective_of_actual_field_baseChange_surjective
       refine ⟨⟨0,1,?_⟩⟩
       intro he
       have hh := congrArg (Scheme.ΓSpecIso (.of p.asIdeal.ResidueField)).hom he
-      exact zero_ne_one (by simpa using hh : (0 : p.asIdeal.ResidueField) = 1)
+      exact zero_ne_one (by simpa using! hh : (0 : p.asIdeal.ResidueField) = 1)
     exact (rankAtStalk_eq_actual_spec_tensor_finrank S C p).trans
       (Module.finrank_zero_of_subsingleton)
   have hsub : Subsingleton C :=

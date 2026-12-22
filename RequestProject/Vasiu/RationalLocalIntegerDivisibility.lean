@@ -20,7 +20,7 @@ theorem rationalLocal_nat_dvd_of_primary_dvd (v : HeightOneSpectrum ℤ)
       ((q.val ^ N.factorization q.val : ℕ) : v.adicCompletionIntegers ℚ) ∣ x := by
     intro q
     by_cases hq : q.val = (Rat.HeightOneSpectrum.primesEquiv v).val
-    · simpa only [hq,Nat.cast_pow] using h
+    · simpa only [hq,Nat.cast_pow] using! h
     · let r : Nat.Primes := ⟨q.val,Nat.prime_of_mem_primeFactors q.property⟩
       have hv : v ≠ rationalPrimePlace r := by
         intro he
@@ -28,7 +28,7 @@ theorem rationalLocal_nat_dvd_of_primary_dvd (v : HeightOneSpectrum ℤ)
         rw [rationalPrimePlace,Rat.HeightOneSpectrum.primesEquiv.apply_symm_apply] at hh
         exact hq (congrArg Subtype.val hh).symm
       have hu := (rationalLocal_prime_isUnit r v hv).pow (N.factorization q.val)
-      simpa only [r,Nat.cast_pow] using (hu.dvd :
+      simpa only [r,Nat.cast_pow] using! (hu.dvd :
         (r.val : v.adicCompletionIntegers ℚ)^(N.factorization q.val) ∣ x)
   have hc : Pairwise (Function.onFun IsCoprime
       (fun q : N.primeFactors => ((q.val ^ N.factorization q.val : ℕ) : v.adicCompletionIntegers ℚ))) := by

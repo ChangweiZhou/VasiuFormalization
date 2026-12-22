@@ -176,7 +176,7 @@ theorem generalLinear_mod_three_surjective :
       (Matrix.GeneralLinearGroup.map (n := Fin 2) (Int.castRingHom (ZMod 3))) := by
   intro g
   have hd : g.val 0 0 * g.val 1 1 - g.val 0 1 * g.val 1 0 ≠ 0 := by
-    simpa only [Matrix.det_fin_two] using g.det_ne_zero
+    simpa only [Matrix.det_fin_two] using! g.det_ne_zero
   have hsign : ∀ x : ZMod 3, x ≠ 0 → x = 1 ∨ x = -1 := by decide
   rcases hsign _ hd with hpos | hneg
   · obtain ⟨a,b,c,d,hab,ha,hb,hc,hd⟩ := ModularCurve.exists_sl2_int_lift hpos

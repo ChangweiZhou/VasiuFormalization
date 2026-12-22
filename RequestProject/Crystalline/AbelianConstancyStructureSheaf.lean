@@ -136,7 +136,7 @@ theorem properConstancyIntoVectorGroups_of_structureSheafConstancy
       (arrowResLEAppIso A.hom U (A.hom ⁻¹ᵁ U) le_rfl)).mpr (hA U hU)
   have key := Scheme.eq_comp_of_isIso_appTop fU eU hsec happ gU
   have := congrArg (fun t => t ≫ (V.toGroup.hom ⁻¹ᵁ U).ι) key
-  simpa [hfU, heU, hgU, Scheme.Hom.resLE_comp_ι, Scheme.Hom.resLE_comp_ι_assoc] using this
+  simpa [hfU, heU, hgU, Scheme.Hom.resLE_comp_ι, Scheme.Hom.resLE_comp_ι_assoc] using! this
 
 /-- **`Hom(A, V) = 0` over an arbitrary base** (round 6I).
 
@@ -179,7 +179,7 @@ used in round 6I are coherent, the affine-base one being the case `U = ⊤`. -/
 theorem isIso_appTop_of_structureSheafConstancy [IsAffine S]
     (hA : StructureSheafConstancy A) : IsIso (A.hom.appTop) := by
   have h := hA ⊤ (isAffineOpen_top S)
-  simpa [Scheme.Hom.appLE, Scheme.Hom.appTop] using h
+  simpa [Scheme.Hom.appLE, Scheme.Hom.appTop] using! h
 
 /-- **Non-vacuity of `StructureSheafConstancy`.**
 
@@ -192,7 +192,7 @@ theorem structureSheafConstancy_of_isIso_hom (hA : IsIso A.hom) :
     StructureSheafConstancy A := by
   intro U _
   have : IsIso (A.hom.app U) := inferInstance
-  simpa [Scheme.Hom.appLE] using this
+  simpa [Scheme.Hom.appLE] using! this
 
 /-- The zero vector group `𝔸(∅; S)` satisfies `StructureSheafConstancy` over any
 base: a witness that the hypothesis of round 6I is satisfiable. -/

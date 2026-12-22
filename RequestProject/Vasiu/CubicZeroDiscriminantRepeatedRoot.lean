@@ -17,7 +17,7 @@ theorem cubic_exists_root_derivative_of_discr_zero
   have hs : (P.toPoly.map (RingHom.id K)).Splits := IsAlgClosed.splits _
   obtain ⟨x,y,z,hroots⟩ := (Cubic.splits_iff_roots_eq_three ha).mp hs
   have hp : P.toPoly = C P.a * (X-C x) * (X-C y) * (X-C z) := by
-    simpa only [hm,RingHom.id_apply] using Cubic.eq_prod_three_roots ha hroots
+    simpa only [hm,RingHom.id_apply] using! Cubic.eq_prod_three_roots ha hroots
   have heq : x = y ∨ x = z ∨ y = z := by
     by_contra h
     push_neg at h

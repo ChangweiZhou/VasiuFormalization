@@ -18,7 +18,7 @@ theorem normalCoordinateMorphism_injective :
   apply LinearMap.ext
   intro v
   have hv := congrArg (fun z => e' (z (e.symm v))) heq
-  simpa only [normalCoordinateMorphism_readback, LinearEquiv.apply_symm_apply] using hv
+  simpa only [normalCoordinateMorphism_readback, LinearEquiv.apply_symm_apply] using! hv
 
 theorem normalCoordinateQMorphism_injective :
     Function.Injective (normalCoordinateQMorphism A P P' I l t l' t' Q Q' e e' hQ hQ') := by
@@ -28,7 +28,7 @@ theorem normalCoordinateQMorphism_injective :
   have hq := congrArg (fun z =>
     (normalCoordinateSubmoduleEquiv A P' I l' t' Q' e' hQ')
       (z ((normalCoordinateSubmoduleEquiv A P I l t Q e hQ).symm q))) heq
-  simpa only [normalCoordinateQMorphism_readback, LinearEquiv.apply_symm_apply] using hq
+  simpa only [normalCoordinateQMorphism_readback, LinearEquiv.apply_symm_apply] using! hq
 
 theorem normalCoordinateMorphismPair_injective :
     Function.Injective (fun fg : (P →ₗ[A] P') × (Q →ₗ[A] Q') =>

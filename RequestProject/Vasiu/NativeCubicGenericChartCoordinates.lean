@@ -39,7 +39,7 @@ theorem nativeGenericAffineEvaluation_injective :
   genericAffineOpenEvaluation_injective (affineChartInclusion W)
 
 theorem nativeAffineY_ne_zero : affineY W ≠ 0 := by
-  simpa only [WeierstrassCurve.Affine.CoordinateRing.YClass, map_zero, sub_zero] using
+  simpa only [WeierstrassCurve.Affine.CoordinateRing.YClass, map_zero, sub_zero] using!
     (WeierstrassCurve.Affine.CoordinateRing.YClass_ne_zero (W' := W.toAffine)
       (0 : Polynomial K))
 
@@ -54,7 +54,7 @@ theorem nativeGenericChart_coordinates :
     intro h
     apply nativeAffineY_ne_zero W
     apply nativeGenericAffineEvaluation_injective W
-    simpa only [map_zero] using h
+    simpa only [map_zero] using! h
   · change Spec.map (CommRingCat.ofHom
         (genericAffineOpenEvaluation (affineChartInclusion W))) ≫ _ =
       Spec.map (CommRingCat.ofHom

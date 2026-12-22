@@ -16,7 +16,7 @@ theorem finiteCoefficientSpecStructure_naturality {i j : (FiniteCoefficientIndex
     (h : i ⟶ j) :
     (finiteCoefficientSpecDiagram D R).map h ≫ (finiteCoefficientSpecStructure D R).app j =
       (finiteCoefficientSpecStructure D R).app i := by
-  simpa only [Functor.const_obj_map,Category.comp_id] using
+  simpa only [Functor.const_obj_map,Category.comp_id] using!
     (finiteCoefficientSpecStructure D R).naturality h
 
 def finiteCoefficientBaseChangeTransition {i j : (FiniteCoefficientIndex D R)ᵒᵖ}

@@ -61,7 +61,7 @@ lemma mk_of_addCommGroup {M N : Type*} [AddCommGroup M] [AddCommGroup N] [Module
   have : f (x - y) = 0 := by simp [hxy]
   obtain ⟨n, hn⟩ := h₃ _ this
   use n
-  simpa [smul_sub, sub_eq_zero] using hn
+  simpa [smul_sub, sub_eq_zero] using! hn
 
 variable (r) [IsLocalizedModule.Away r f]
 
@@ -122,8 +122,8 @@ lemma exists_finite_of_compactSpace (hu : IsOpenCover u) [CompactSpace X] :
     ∃ (s : Finset ι), IsOpenCover (fun i : s ↦ u i.1) := by
   rw [IsOpenCover, eq_top_iff, ← SetLike.coe_subset_coe] at hu
   obtain ⟨s, hs⟩ := IsCompact.elim_finite_subcover isCompact_univ _ (fun i ↦ (u i).2)
-    (by simpa using hu)
+    (by simpa using! hu)
   use s
-  simpa [IsOpenCover, eq_top_iff, ← SetLike.coe_subset_coe, Set.iUnion_subtype] using hs
+  simpa [IsOpenCover, eq_top_iff, ← SetLike.coe_subset_coe, Set.iUnion_subtype] using! hs
 
 end TopologicalSpace.IsOpenCover

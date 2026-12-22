@@ -107,7 +107,7 @@ theorem clearedAdditionGenerators_not_all_zero [W.IsElliptic]
       f (tangentPairRight W (affineX W)) := by
     apply sub_eq_zero.mp
     change f (tangentPairLeft W (affineX W) - tangentPairRight W (affineX W)) = 0 at hd
-    simpa only [RingHom.map_sub (α := SecantPairRing W) (β := K) f] using hd
+    simpa only [RingHom.map_sub (α := SecantPairRing W) (β := K) f] using! hd
   have hq : f (tangentPairLeft W (affineY W) - tangentPairRight W (affineY W)) = 0 := by
     apply eq_zero_of_pow_eq_zero (n := 3)
     apply neg_eq_zero.mp
@@ -118,7 +118,7 @@ theorem clearedAdditionGenerators_not_all_zero [W.IsElliptic]
   have hy : f (tangentPairLeft W (affineY W)) =
       f (tangentPairRight W (affineY W)) := by
     apply sub_eq_zero.mp
-    simpa only [RingHom.map_sub (α := SecantPairRing W) (β := K) f] using hq
+    simpa only [RingHom.map_sub (α := SecantPairRing W) (β := K) f] using! hq
   have hn : f (tangentNumerator W) = 0 := by
     apply eq_zero_of_pow_eq_zero (n := 3)
     apply neg_eq_zero.mp

@@ -216,7 +216,7 @@ theorem nextRawStageToRelative_transition (x : T.SemilocalStage i) :
   change 1 ⊗ₜ[T.SemilocalStage i]
       (algebraMap (T.SemilocalStage i) (T.SemilocalStage (i + 1)) x) =
     (algebraMap (T.SemilocalStage i) (T.SelectedCompletedStage i) x) ⊗ₜ[T.SemilocalStage i] 1
-  simpa [Algebra.smul_def] using
+  simpa [Algebra.smul_def] using!
     (TensorProduct.smul_tmul x (1 : T.SelectedCompletedStage i)
       (1 : T.SemilocalStage (i + 1))).symm
 
@@ -475,7 +475,7 @@ theorem relativeAdjacentAlternative_of_rawSystem
       (algebraMap (T.SelectedCompletedStage i)
         (FractionRing (T.SelectedCompletedStage i)))
     apply hu.ne_zero
-    simpa only [map_ofNat] using hz
+    simpa only [map_ofNat] using! hz
   have halt := selectedCompletedAdjacent_trivial_or_quadratic
     (P := D.decomposition) D.functoriality (T.relativeAdjacentSection i)
     D.normalFactors.factorDomain (T.relativeAdjacentAction i hi)
@@ -502,7 +502,7 @@ theorem selectedStageFaithful_of_relativeSystem
   rw [faithfulSMul_iff_algebraMap_injective]
   induction' n with n ih
   · intro x y hxy
-    simpa using congrArg T.zeroEquiv hxy
+    simpa using! congrArg T.zeroEquiv hxy
   · have hrel := T.relativeNextSelected_faithful n
       (Dall n (Nat.lt_of_succ_le hn)) (Nat.lt_of_succ_le hn) hTwoR
     intro x y hxy
@@ -519,7 +519,7 @@ theorem selectedStageFaithful_of_relativeSystem
       rw [← e.commutes]
       rw [← eR.commutes]
       congr 1
-    simpa only [hc] using hxy
+    simpa only [hc] using! hxy
 
 
 

@@ -51,7 +51,7 @@ theorem rationalLevelSection_nsmul (m : ℕ) (g : L₃) :
       rationalLevelSection (m • g) := by
   induction m with
   | zero =>
-    simpa only [RelativeGroupLaw.nsmul_zero, zero_nsmul] using rationalLevelSection_zero.symm
+    simpa only [RelativeGroupLaw.nsmul_zero, zero_nsmul] using! rationalLevelSection_zero.symm
   | succ m ih =>
     rw [RelativeGroupLaw.nsmul_succ, ih, rationalLevelSection_mul, succ_nsmul]
 
@@ -96,7 +96,7 @@ theorem intrinsicLevelKernelSection_disjoint : Pairwise fun g h : L₃ =>
   rintro _ ⟨x, rfl⟩ _ ⟨y, rfl⟩ heq
   have heq' : rationalKernelCoproduct (Sigma.ι (fun _ : L₃ => S₃) g x) =
       rationalKernelCoproduct (Sigma.ι (fun _ : L₃ => S₃) h y) := by
-    simpa only [← Scheme.Hom.comp_apply, rationalKernelCoproduct_component] using heq
+    simpa only [← Scheme.Hom.comp_apply, rationalKernelCoproduct_component] using! heq
   have hι := rationalKernelCoproduct.isOpenEmbedding.injective heq'
   have hs := (sigmaι_eq_iff (fun _ : L₃ => S₃) g h x y).mp hι
   exact hgh (congrArg Sigma.fst hs)
@@ -112,7 +112,7 @@ theorem intrinsicLevelKernelSection_cover (x : (K₃).carrier) :
       congrArg (fun q : S₃ ⟶ (K₃).carrier => q y)
         (rationalKernelCoproduct_component g).symm
     _ = rationalKernelCoproduct ((inv rationalKernelCoproduct) x) := by
-      exact congrArg rationalKernelCoproduct (by simpa only [sigmaMk_mk] using hy)
+      exact congrArg rationalKernelCoproduct (by simpa only [sigmaMk_mk] using! hy)
     _ = x := congrArg (fun q : (K₃).carrier ⟶ (K₃).carrier => q x)
       (IsIso.inv_hom_id rationalKernelCoproduct)
 
@@ -134,13 +134,13 @@ theorem rationalLevelThree_isDrinfeldBasis :
     change intrinsicLevelKernelSection (e.symm i) ≫
       projectiveTorsionInclusion universalCurve 3 = _
     rw [intrinsicLevelKernelSection_inclusion]
-    simpa only [e, Equiv.apply_symm_apply] using
+    simpa only [e, Equiv.apply_symm_apply] using!
       (rationalLevelSection_basisTuple (e.symm i)).symm
   · intro i j hij
     exact intrinsicLevelKernelSection_disjoint (fun h => hij (e.symm.injective h))
   · intro x
     obtain ⟨g, y, hy⟩ := intrinsicLevelKernelSection_cover x
-    exact ⟨e g, y, by simpa only [Equiv.symm_apply_apply] using hy⟩
+    exact ⟨e g, y, by simpa only [Equiv.symm_apply_apply] using! hy⟩
 
 end VasiuICM.StandardModularFineLevelThreeScheme
 

@@ -47,10 +47,10 @@ theorem chartIdeal_zero_inf_one_eq_bot :
   obtain ⟨b, hb⟩ := (mem_chartIdeal_iff 1 t).mp ht.2
   have hab : a • dir 0 = b • dir 1 := by
     have h := ha.symm.trans hb
-    simpa using congrArg TrivSqZeroExt.snd h
+    simpa using! congrArg TrivSqZeroExt.snd h
   have ha0 : a = 0 := by
     have h := congrFun hab 0
-    simpa [dir] using h
+    simpa [dir] using! h
   simp only [Submodule.mem_bot]
   rw [ha, ha0]
   simp

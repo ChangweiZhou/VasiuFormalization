@@ -32,11 +32,11 @@ theorem existsUnique_originalPrescribed_point_of_basis_over
   have hP' : ((universalAbelianScheme R).toCommGroupSchemeOver.toAnthropicRelativeGroupLaw.nsmul
       g (i.val / 3) P').val = g ≫ (universalIntrinsicFirst R).val := by
     rw [(universalAbelianScheme R).toCommGroupSchemeOver.native_nsmul_val] at hP ⊢
-    simpa only [P', hg] using hP
+    simpa only [P', hg] using! hP
   have hQ' : ((universalAbelianScheme R).toCommGroupSchemeOver.toAnthropicRelativeGroupLaw.nsmul
       g (i.val / 3) Q').val = g ≫ (universalIntrinsicSecond R).val := by
     rw [(universalAbelianScheme R).toCommGroupSchemeOver.native_nsmul_val] at hQ ⊢
-    simpa only [Q', hg] using hQ
+    simpa only [Q', hg] using! hQ
   obtain ⟨l, hl, hlP, hlQ⟩ := exists_originalPrescribedDrinfeld_point_of_basis R T D P' Q' hb' hP' hQ'
   refine ⟨l, ⟨hl.trans hg, hlP, hlQ⟩, ?_⟩
   intro k hk

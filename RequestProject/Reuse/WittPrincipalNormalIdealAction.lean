@@ -30,6 +30,6 @@ theorem wittPrincipalNormalDividedMap_ideal_action
       wittFinTwoDividedFrobenius p k a • principalNormalFrobenius S L T E σ Ψ z := by
   have h := wittPrincipalNormalDividedMap_ideal_smul p k L T Ψ
     ((principalIdealCoordinateEquiv S E (wittFinTwoRelation_ne_zero p k)).symm a) z
-  simpa only [LinearEquiv.apply_symm_apply] using h
+  simpa only [LinearEquiv.apply_symm_apply] using! h
 
 end VasiuICM

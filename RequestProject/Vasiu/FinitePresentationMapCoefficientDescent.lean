@@ -72,7 +72,7 @@ theorem finite_presentation_map_coefficients_descend
     rintro _ ⟨i,rfl⟩
     change v (e (p i)) = 0
     rw [hv]
-    simpa only [map_zero] using hkill i (Finset.mem_univ i)
+    simpa only [map_zero] using! hkill i (Finset.mem_univ i)
   let g₀ : (MvPolynomial (Fin n) R ⧸ I) →ₐ[R] D ⊗[R] B :=
     Ideal.Quotient.liftₐ I (v.comp e) (fun z hz => hk hz)
   refine ⟨D,hAC.trans hCD,hD,g₀,?_⟩

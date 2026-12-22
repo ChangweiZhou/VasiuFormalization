@@ -19,7 +19,7 @@ theorem iso_app_compatibility
       f ≫ eQ₀.hom.app M ≫ eQ₁.hom.app M) :
     (eP₀.app M).hom ≫ (eP₁.app M).hom ≫ f' =
       f ≫ (eQ₀.app M).hom ≫ (eQ₁.app M).hom := by
-  simpa only [Iso.app_hom] using h
+  simpa only [Iso.app_hom] using! h
 
 end VasiuICM.CategoricalRefinement
 

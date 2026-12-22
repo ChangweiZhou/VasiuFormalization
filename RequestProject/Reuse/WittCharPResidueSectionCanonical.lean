@@ -20,16 +20,16 @@ theorem wittCharPResidueSection_frobenius
   have hx : (e ^ N) (WittVector.map ρ w) = x := by
     rw [hw, RingEquiv.apply_symm_apply]
   have hmap : WittVector.map ρ (f w) = e (WittVector.map ρ w) := by
-    simpa only [pow_one] using wittResidue_frobeniusPower p A k ρ 1 w
+    simpa only [pow_one] using! wittResidue_frobeniusPower p A k ρ 1 w
   have he : e ((e ^ N) (WittVector.map ρ w)) =
       (e ^ N) (e (WittVector.map ρ w)) := by
-    simpa only [RingAut.coe_pow] using
+    simpa only [RingAut.coe_pow] using!
       (Function.Commute.self_iterate (e : WittVector p k → WittVector p k) N
         (WittVector.map ρ w))
   change wittCharPResidueSection p A k ρ hρ N hN (e x) =
     f (wittCharPResidueSection p A k ρ hρ N hN x)
   rw [← hx, he, ← hmap, wittCharPResidueSection_lift, wittCharPResidueSection_lift]
-  simpa only [RingHom.coe_pow] using
+  simpa only [RingHom.coe_pow] using!
     (Function.Commute.iterate_self (f : WittVector p A → WittVector p A) N w)
 
 /-- The constructed section is the unique Frobenius-compatible ring section of this residue map. -/
@@ -51,7 +51,7 @@ theorem wittCharPResidueSection_unique
   have hsem : Function.Semiconj s (e : WittVector p k → WittVector p k)
       (f : WittVector p A → WittVector p A) := hF
   have hi : s ((e ^ N) y) = (f ^ N) (s y) := by
-    simpa only [RingAut.coe_pow, RingHom.coe_pow] using hsem.iterate_right N y
+    simpa only [RingAut.coe_pow, RingHom.coe_pow] using! hsem.iterate_right N y
   exact hi.trans hd.symm
 
 /-- Two valid nilpotence exponents produce exactly the same ring section, without a canonicality premise. -/

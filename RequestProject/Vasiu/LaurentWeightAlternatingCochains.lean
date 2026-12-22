@@ -34,7 +34,7 @@ theorem laurentAlternatingCochain_eq_zero_of_lt {m : ℕ} (hm : N < m)
     (c : LaurentAlternatingCochain R N m) : c = 0 := by
   apply alternatingTupleEval_injective
   funext v
-  obtain ⟨i,j,hij,hv⟩ := Fintype.exists_ne_map_eq_of_card_lt v (by simpa using hm)
+  obtain ⟨i,j,hij,hv⟩ := Fintype.exists_ne_map_eq_of_card_lt v (by simpa using! hm)
   change c (fun a => Pi.basisFun R (Fin N) (v a)) = 0
   exact c.map_eq_zero_of_eq _ (congrArg (Pi.basisFun R (Fin N)) hv) hij
 

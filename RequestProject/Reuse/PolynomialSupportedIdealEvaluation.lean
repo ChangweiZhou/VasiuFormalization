@@ -25,10 +25,10 @@ theorem polynomial_supported_eval_mem_ideal_pow (J : Ideal A) (v : ι → ℕ)
       rw [Finset.prod_insert hi, Finset.sum_insert hi, pow_add]
       apply Ideal.mul_mem_mul
       · have hh := Ideal.pow_mem_pow (hx i) (d i)
-        simpa only [← pow_mul, Nat.mul_comm] using hh
+        simpa only [← pow_mul, Nat.mul_comm] using! hh
       · exact ih
   have he : N ≤ ∑ i ∈ d.support, d i*v i := by
-    simpa only [Finsupp.weight_apply, Finsupp.sum, nsmul_eq_mul, Nat.cast_id] using hf d hd
+    simpa only [Finsupp.weight_apply, Finsupp.sum, nsmul_eq_mul, Nat.cast_id] using! hf d hd
   exact Ideal.pow_le_pow_right he (hprod d.support)
 
 end VasiuICM

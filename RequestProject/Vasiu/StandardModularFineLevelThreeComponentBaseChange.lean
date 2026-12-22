@@ -54,7 +54,7 @@ theorem localizationTensor_isDomain (d : k[X]) (hd : d ≠ 0) :
   intro hz
   apply hd
   apply hinj
-  simpa only [map_zero] using hz
+  simpa only [map_zero] using! hz
 end VasiuICM.PolynomialLocalizationBaseChange
 
 namespace VasiuICM.StandardModularLevelThreeComponentBaseChange

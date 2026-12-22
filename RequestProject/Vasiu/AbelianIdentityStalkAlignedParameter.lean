@@ -53,7 +53,7 @@ theorem exists_identity_stalk_split_augmentation_on_regular_chart
   have hVtop : V.1 = ⊤ := by
     apply top_unique
     intro x hx'
-    simpa only [Subsingleton.elim x s] using hs
+    simpa only [Subsingleton.elim x s] using! hs
   have hfield : IsField Γ(Spec (CommRingCat.of K), V.1) := by
     rw [hVtop]
     exact isField_of_isIntegral_of_subsingleton (Spec (CommRingCat.of K))

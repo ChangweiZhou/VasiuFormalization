@@ -39,7 +39,7 @@ theorem affineInverse_denominator {R : Type u} [CommRing R]
       (f.comp (tangentPairLeft W)).comp (affineNegationRingHom W)) (b : Bool) :
     f (affineAdditionDenominator W b) = 0 := by
   have hx : f (tangentPairRight W (affineX W)) = f (tangentPairLeft W (affineX W)) := by
-    simpa only [RingHom.comp_apply, affineNegationRingHom_X] using
+    simpa only [RingHom.comp_apply, affineNegationRingHom_X] using!
       RingHom.congr_fun hn (affineX W)
   have hy : f (tangentPairRight W (affineY W)) =
       -f (tangentPairLeft W (affineY W))-
@@ -102,14 +102,14 @@ theorem additionChart_scheme_inverse_compare {T : Scheme.{u}} (i : Fin 4)
         Spec.map (CommRingCat.ofHom (tangentPairRight W)) =
       Spec.map f ≫ additionChartInclusion W i ≫
         Spec.map (CommRingCat.ofHom (tangentPairLeft W)) ≫ affineNegation W := by
-      simpa only [hf, Category.assoc] using he
+      simpa only [hf, Category.assoc] using! he
     simp only [additionChartInclusion, affineNegation, ← Spec.map_comp] at he'
     exact congrArg CommRingCat.Hom.hom (Spec.map_injective he')
   have hs := additionChart_inverse_compare W i f.hom hm
   simp only [CommRingCat.ofHom_comp, Spec.map_comp, Category.assoc] at hs
   change Spec.map f ≫ additionChartSum W i = Spec.map f ≫ additionChartInclusion W i ≫
     Spec.map (CommRingCat.ofHom (algebraMap A (SecantPairRing W))) ≫ yOriginSection W at hs
-  simpa only [hf, Category.assoc] using hs
+  simpa only [hf, Category.assoc] using! hs
 
 variable [W.IsElliptic]
 
@@ -130,7 +130,7 @@ theorem affinePairSum_inverse {T : Scheme.{u}}
       k ≫ additionChartInclusion W i ≫ Spec.map (CommRingCat.ofHom (tangentPairLeft W)) ≫
         affineNegation W := by
     simp only [← Category.assoc, hk]
-    simpa only [Category.assoc] using congrArg (fun t => v ≫ t) hn
+    simpa only [Category.assoc] using! congrArg (fun t => v ≫ t) hn
   have hs := additionChart_scheme_inverse_compare W i k hn'
   change v ≫ (l ≫ affinePairSum W) = _
   calc

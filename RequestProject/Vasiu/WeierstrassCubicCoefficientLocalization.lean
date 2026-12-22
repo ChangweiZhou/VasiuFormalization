@@ -44,7 +44,7 @@ theorem coefficientAway_mk (s : CoordinateRing W) (t : CoordinateRing (W.map f))
           ⟨n, ⟨coordinateCoefficientMap W f a,
             coordinateCoefficientMap_mem_degree W f a.property⟩,
             ⟨t ^ i, by
-              simpa only [map_pow, hs] using coordinateCoefficientMap_mem_degree W f hi⟩,
+              simpa only [map_pow, hs] using! coordinateCoefficientMap_mem_degree W f hi⟩,
             ⟨i, rfl⟩⟩ := by
   rw [coefficientAway, HomogeneousLocalization.map_mk]
   apply congrArg HomogeneousLocalization.mk
@@ -97,7 +97,7 @@ theorem coefficientAway_comp_awayMap {e : ℕ} (s r : CoordinateRing W)
         (awayMap (degree W) hdeg (rfl : s * r = s * r)) =
       (awayMap (degree (W.map f))
         (show u ∈ degree (W.map f) e from by
-          simpa only [hr] using coordinateCoefficientMap_mem_degree W f hdeg)
+          simpa only [hr] using! coordinateCoefficientMap_mem_degree W f hdeg)
         (rfl : t * u = t * u)).comp (coefficientAway W f s t hs) := by
   apply RingHom.ext
   intro x

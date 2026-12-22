@@ -119,10 +119,10 @@ lemma natDegree_norm_mk_Y' : (Algebra.norm K[X] (mk W Y)).natDegree = 3 := by
   norm_num
 
 lemma mk_Y_ne_zero' : mk W Y ≠ 0 := by
-  simpa [YClass] using YClass_ne_zero (W' := W) 0
+  simpa [YClass] using! YClass_ne_zero (W' := W) 0
 
 lemma mk_C_X_ne_zero' : mk W (C X) ≠ 0 := by
-  simpa [XClass] using XClass_ne_zero (W' := W) 0
+  simpa [XClass] using! XClass_ne_zero (W' := W) 0
 
 end CoordinateRing
 

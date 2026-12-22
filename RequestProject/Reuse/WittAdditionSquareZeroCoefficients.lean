@@ -20,11 +20,11 @@ theorem wittAddition_squareZero_coeff (A : Type*) [CommRing A]
   have hv (i : Fin 2 × ℕ) : Function.uncurry ![x.coeff,y.coeff] i ∈ J := by
     rcases i with ⟨i,j⟩
     fin_cases i
-    · simpa using hx j
-    · simpa using hy j
+    · simpa using! hx j
+    · simpa using! hy j
   have h := polynomial_squareZero_evaluation A (Fin 2 × ℕ) J hJ
     (Function.uncurry ![x.coeff,y.coeff]) hv f h0 h1
   rw [WittVector.add_coeff]
   apply sub_eq_zero.mp
-  simpa [f,WittVector.peval,aeval_def,algebraMap_int_eq,eval₂_sub,eval₂_add,eval₂_X] using h
+  simpa [f,WittVector.peval,aeval_def,algebraMap_int_eq,eval₂_sub,eval₂_add,eval₂_X] using! h
 end VasiuICM

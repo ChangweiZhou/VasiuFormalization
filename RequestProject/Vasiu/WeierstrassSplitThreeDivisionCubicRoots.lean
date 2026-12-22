@@ -63,8 +63,8 @@ theorem coefficients_eq_zero_of_split_threeDivision_cubic_roots
     convert pow_ne_zero 4 h2 using 1 <;> norm_num
   have hr : r = 0 := eq_zero_of_pow_eq_zero ((mul_eq_zero.mp hrpow).resolve_left h16)
   constructor
-  · simpa [hr] using ha
-  · simpa [hr] using hb
+  · simpa [hr] using! ha
+  · simpa [hr] using! hb
 
 end VasiuICM.WeierstrassSplitThreeDivisionCubicRoots
 #print axioms VasiuICM.WeierstrassSplitThreeDivisionCubicRoots.short_threeDivision_eval

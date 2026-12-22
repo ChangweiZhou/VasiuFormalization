@@ -17,7 +17,7 @@ def pushforwardModuleIso_of_over_base_iso
     (J : (Scheme.Modules.pullback e.hom).obj M ≅ N) :
     (pushforward p).obj M ≅ (pushforward q).obj N := by
   let H : IsPullback q e.hom (𝟙 S) p :=
-    IsPullback.of_vert_isIso ⟨by simpa only [Category.comp_id] using he.symm⟩
+    IsPullback.of_vert_isIso ⟨by simpa only [Category.comp_id] using! he.symm⟩
   exact ((Scheme.Modules.pullbackId S).app ((pushforward p).obj M)).symm ≪≫
     canonicalOpenBaseChangeIso p q e.hom (𝟙 S) H M ≪≫
       (pushforward q).mapIso J

@@ -19,12 +19,12 @@ instance natGradingIntPiece_gradedMul : SetLike.GradedMul (natGradingIntPiece �
         | negSucc j =>
             have hb0 : b = 0 := hb
             subst b
-            simpa only [mul_zero] using
+            simpa only [mul_zero] using!
               (zero_mem (natGradingIntPiece 𝒜 ((i : ℤ) + Int.negSucc j)))
     | negSucc i =>
         have ha0 : a = 0 := ha
         subst a
-        simpa only [zero_mul] using
+        simpa only [zero_mul] using!
           (zero_mem (natGradingIntPiece 𝒜 (Int.negSucc i + j)))
 
 end VasiuICM

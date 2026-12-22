@@ -27,6 +27,6 @@ theorem wittTeichmullerHom_ext (f g : W →+* W)
     exact RingHom.congr_fun he x
   have hc := (WittVector.mem_span_p_pow_iff_le_coeff_eq_zero (f x - g x) (n+1)).mp hz n
     (Nat.lt_succ_self n)
-  simpa only [WittVector.zero_coeff] using hc
+  simpa only [WittVector.zero_coeff] using! hc
 
 end VasiuICM

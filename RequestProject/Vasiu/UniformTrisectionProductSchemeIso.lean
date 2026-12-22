@@ -53,8 +53,8 @@ theorem twoMarking_isPullback :
     (Iso.refl _) L.trisectionFibreSchemeIso L.qMonicFibreSchemeIso (Iso.refl _)
   · simp only [Iso.refl_hom, Category.id_comp, productPProjection]
   · simp only [Iso.refl_hom, Category.id_comp, productQProjection]
-  · simpa only [Iso.refl_hom, Category.comp_id] using L.trisectionFibreSchemeIso_over.symm
-  · simpa only [Iso.refl_hom, Category.comp_id] using L.qMonicFibreSchemeIso_over.symm
+  · simpa only [Iso.refl_hom, Category.comp_id] using! L.trisectionFibreSchemeIso_over.symm
+  · simpa only [Iso.refl_hom, Category.comp_id] using! L.qMonicFibreSchemeIso_over.symm
 
 /-- The actual two-marking comparison on the existing ring used by next. -/
 def twoMarkingFibreSchemeIso : Spec (CommRingCat.of L.T2) ≅

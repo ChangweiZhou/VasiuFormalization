@@ -29,7 +29,7 @@ def markedNormalParameters (W : WeierstrassCurve T) (D : LevelPData T)
   have hd : IsUnit D.xQ := by
     have h := LevelNormalFormBody.isUnit_sub_of_isUnit_indepElt W
       (le_refl 3) hD.isUnit_indepElt_PQ
-    simpa only [hx, sub_zero] using h
+    simpa only [hx, sub_zero] using! h
   have heq : D.xQ ^ 2 + W.a₁ * D.xQ ^ 2 + W.a₃ * D.xQ = D.xQ ^ 3 := by
     have h := hD.equation_Q
     rw [WeierstrassCurve.Affine.equation_iff, ← hq] at h

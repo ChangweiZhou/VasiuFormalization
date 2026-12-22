@@ -48,8 +48,8 @@ theorem originalFullLocalization_isIntegrallyClosed (h3 : IsUnit (3 : R)) :
   have hQkm : Qk.map (originalStageLocalToFull R P k) = q := by
     dsimp only [Qk]
     rw [Polynomial.map_map, originalStageLocalToFull_comp_transition, hQmap]
-  have hA : originalStageLocalToFull R P k A = a := by simpa [A] using hv 0
-  have hB : originalStageLocalToFull R P k B = b := by simpa [B] using hv 1
+  have hA : originalStageLocalToFull R P k A = a := by simpa [A] using! hv 0
+  have hB : originalStageLocalToFull R P k B = b := by simpa [B] using! hv 1
   have hz : originalStageLocalToFull R P k ((Qk.scaleRoots B).eval A) = 0 := by
     rw [map_eval_scaleRoots_monic _ Qk hQk, hQkm, hA, hB]
     exact hclear

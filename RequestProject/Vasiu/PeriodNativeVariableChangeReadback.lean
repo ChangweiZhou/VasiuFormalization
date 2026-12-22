@@ -27,7 +27,7 @@ local instance periodNativeVariableChangeElliptic (J : HodgeDomain) : (model J).
     change (affinePointToSection (model K) (0 : (model K).toAffine.Point)).val ≫
       (projectiveVariableChangeIsoOfCurveEq (model J) C (model K) hC).hom =
       (affinePointToSection (model J) (0 : (model J).toAffine.Point)).val
-    simpa only [affinePointToSection_zero] using
+    simpa only [affinePointToSection_zero] using!
       projectiveVariableChangeIsoOfCurveEq_origin (model J) C (model K) hC
   | @some x y hP =>
     obtain ⟨hQ,hq⟩ := affine_toPoint_of_variableChange C hC

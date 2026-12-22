@@ -30,7 +30,7 @@ theorem dependentNatTransIterate_leftSucc_app (η : 𝟭 C ⟶ F) (n : ℕ) (X :
   rw [(dependentEndofunctorIterate C F n).map_id (F.obj X)]
   rw [← Category.assoc]
   refine (Category.comp_id _).trans ?_
-  simpa only [dependentNatTransIterate_one_app] using
+  simpa only [dependentNatTransIterate_one_app] using!
     (dependentNatTransIterate_add_app_alt C F η 1 n X)
 
 end VasiuICM

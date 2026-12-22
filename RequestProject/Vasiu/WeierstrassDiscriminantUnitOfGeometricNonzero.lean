@@ -32,7 +32,7 @@ theorem weierstrass_discriminant_isUnit_of_geometric_nonzero
     IsUnit W.Δ := by
   apply isUnit_of_nonzero_in_all_algebraicallyClosed_fields
   intro K _ _ f
-  simpa only [WeierstrassCurve.map_Δ] using h K f
+  simpa only [WeierstrassCurve.map_Δ] using! h K f
 
 end VasiuICM
 #print axioms VasiuICM.isUnit_of_nonzero_in_all_algebraicallyClosed_fields

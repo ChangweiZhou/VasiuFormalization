@@ -18,7 +18,7 @@ def specOverNativeAlgHom (F : Spec (.of C) ⟶ Spec (.of B))
       have he : CommRingCat.ofHom (algebraMap R B) ≫ Spec.preimage F =
           CommRingCat.ofHom (algebraMap R C) := by
         apply Spec.map_injective
-        simpa only [Spec.map_comp,Spec.map_preimage] using hF
+        simpa only [Spec.map_comp,Spec.map_preimage] using! hF
       exact congrArg (fun k : CommRingCat.of R ⟶ CommRingCat.of C => k.hom r) he }
 
 theorem specOverNativeAlgHom_spec (F : Spec (.of C) ⟶ Spec (.of B))

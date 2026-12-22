@@ -15,10 +15,10 @@ def matrixUnitSubringLift : Matrix.GeneralLinearGroup n S where
   inv := fun i j => ⟨(g⁻¹).val i j, hinv i j⟩
   val_inv := by
     ext i j
-    by_cases hij : i=j <;> simpa [Matrix.mul_apply, Matrix.one_apply, hij] using congrArg (fun M => M i j) g.val_inv
+    by_cases hij : i=j <;> simpa [Matrix.mul_apply, Matrix.one_apply, hij] using! congrArg (fun M => M i j) g.val_inv
   inv_val := by
     ext i j
-    by_cases hij : i=j <;> simpa [Matrix.mul_apply, Matrix.one_apply, hij] using congrArg (fun M => M i j) g.inv_val
+    by_cases hij : i=j <;> simpa [Matrix.mul_apply, Matrix.one_apply, hij] using! congrArg (fun M => M i j) g.inv_val
 
 theorem matrixUnitSubringLift_map :
     Matrix.GeneralLinearGroup.map S.subtype (matrixUnitSubringLift S g hval hinv) = g := by

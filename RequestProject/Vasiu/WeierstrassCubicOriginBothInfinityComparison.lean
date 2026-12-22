@@ -33,15 +33,15 @@ theorem bothInfinity_origin_output_ringHom {R : Type u} [CommRing R]
       fD (bothInfinityCoordinates W 1)*fD (bothInfinityDInput W 2) := by
     have h := hc 0 1
     change fD (bothInfinityCoordinates W 0)*1 = _ * fD (bothInfinityDInput W 2) at h
-    simpa only [mul_one, WeierstrassCurve.map, ← hy] using h
+    simpa only [mul_one, WeierstrassCurve.map, ← hy] using! h
   have hz : fD (bothInfinityCoordinates W 2) =
       fD (bothInfinityCoordinates W 1)*fD (bothInfinityDInput W 3) := by
     have h := hc 2 1
     change fD (bothInfinityCoordinates W 2)*1 = _ * fD (bothInfinityDInput W 3) at h
-    simpa only [mul_one, WeierstrassCurve.map, ← hy] using h
+    simpa only [mul_one, WeierstrassCurve.map, ← hy] using! h
   let invY := IsLocalization.Away.invSelf (S := BothInfinityRing W) (bothInfinityCoordinates W 1)
   have hY : fD (bothInfinityCoordinates W 1)*f invY = 1 := by
-    simpa only [map_mul, map_one] using congrArg f
+    simpa only [map_mul, map_one] using! congrArg f
       (IsLocalization.Away.mul_invSelf (S := BothInfinityRing W) (bothInfinityCoordinates W 1))
   apply AdjoinRoot.ringHom_ext
   · apply Polynomial.ringHom_ext
@@ -88,13 +88,13 @@ theorem bothInfinitySum_origin_left {T : Scheme.{u}}
     have he : Spec.map f ≫ Spec.map (CommRingCat.ofHom (bothInfinityInputLeft W)) =
         Spec.map g ≫ Spec.map (CommRingCat.ofHom (yOriginRingHom W)) := by
       apply (cancel_mono (inputYChartInclusion W)).mp
-      simpa only [hf, hg, Category.assoc] using h
+      simpa only [hf, hg, Category.assoc] using! h
     simp only [← Spec.map_comp] at he
     exact congrArg CommRingCat.Hom.hom (Spec.map_injective he)
   have hu : f.hom (bothInfinityInputLeft W (affineU W)) = 0 := by
-    simpa only [RingHom.comp_apply, yOriginRingHom_U, map_zero] using RingHom.congr_fun hm (affineU W)
+    simpa only [RingHom.comp_apply, yOriginRingHom_U, map_zero] using! RingHom.congr_fun hm (affineU W)
   have hv : f.hom (bothInfinityInputLeft W (affineV W)) = 0 := by
-    simpa only [RingHom.comp_apply, yOriginRingHom_V, map_zero] using RingHom.congr_fun hm (affineV W)
+    simpa only [RingHom.comp_apply, yOriginRingHom_V, map_zero] using! RingHom.congr_fun hm (affineV W)
   have hs : Spec.map f ≫ bothInfinitySum W = Spec.map f ≫ bothInfinityOpenInclusion W ≫
       pullback.snd (structureMorphism W) (structureMorphism W) := by
     rw [bothInfinityOpenInclusion_snd]
@@ -102,6 +102,6 @@ theorem bothInfinitySum_origin_left {T : Scheme.{u}}
     change Spec.map (CommRingCat.ofHom (f.hom.comp (bothInfinitySumRingHom W))) ≫ _ =
       Spec.map (CommRingCat.ofHom (f.hom.comp (bothInfinityInputRight W))) ≫ _
     rw [bothInfinity_origin_output_ringHom W f.hom hu hv]
-  simpa only [hf, Category.assoc] using hs
+  simpa only [hf, Category.assoc] using! hs
 
 end VasiuICM.WeierstrassCubic

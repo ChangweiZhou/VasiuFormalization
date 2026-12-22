@@ -38,14 +38,14 @@ theorem entry_square_valuation_le_det
       g 0 0 * g 0 0 at h
     exact h
   · apply square_valuation_bound v (-((representation F g) 1 2)) _ _
-      (by simpa only [v.map_neg] using hAd 1 2)
+      (by simpa only [v.map_neg] using! hAd 1 2)
     have h := representation_mul_det g 1 2
     change (representation F g) 1 2 * Matrix.det (g : Matrix (Fin 2) (Fin 2) F) =
       -(g 0 1 * g 0 1) at h
     rw [neg_mul, h, neg_neg]
     rfl
   · apply square_valuation_bound v (-((representation F g) 2 1)) _ _
-      (by simpa only [v.map_neg] using hAd 2 1)
+      (by simpa only [v.map_neg] using! hAd 2 1)
     have h := representation_mul_det g 2 1
     change (representation F g) 2 1 * Matrix.det (g : Matrix (Fin 2) (Fin 2) F) =
       -(g 1 0 * g 1 0) at h
@@ -74,7 +74,7 @@ theorem normalized_det_valuation_eq_one
     · rw [map_mul]
       exact (mul_le_mul' (hg 0 1) (hg 1 0)).trans_eq (one_mul 1)
   · have h := entry_square_valuation_le_det v g hAd i j
-    simpa only [hij, one_mul] using h
+    simpa only [hij, one_mul] using! h
 
 #print axioms entry_square_valuation_le_det
 #print axioms normalized_det_valuation_eq_one

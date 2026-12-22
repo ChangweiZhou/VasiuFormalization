@@ -53,7 +53,7 @@ def wittCharPCompatibleRelativeTensorComposite :
   letI := Module.compHom (wittCharPRestrictedSubring p E n ρE hE O hO) (wittCharPRestrictedMap p A k E n ρA hA ρE hE N O hN hO ((u.comp q).comp f) ((w.comp v).comp t) (wittTestResidueSquare_comp A k B l E n ρA ρB ρE f t hft (u.comp q) (w.comp v) (wittTestResidueSquare_comp B l C m E n ρB ρC ρE q v hqv u w huw)))
   letI := Module.compHom (RingHom.ker (wittCharPRestrictedMap p E n A k ρE hE ρA hA O N hO hN c z hcz)) (wittCharPRestrictedMap p A k E n ρA hA ρE hE N O hN hO ((u.comp q).comp f) ((w.comp v).comp t) (wittTestResidueSquare_comp A k B l E n ρA ρB ρE f t hft (u.comp q) (w.comp v) (wittTestResidueSquare_comp B l C m E n ρB ρC ρE q v hqv u w huw)))
   letI := Module.compHom (wittRestrictedIdeal p E (RingHom.ker c)) (((wittCharPRestrictedSubring p E n ρE hE O hO).subtype).comp (wittCharPRestrictedMap p A k E n ρA hA ρE hE N O hN hO ((u.comp q).comp f) ((w.comp v).comp t) (wittTestResidueSquare_comp A k B l E n ρA ρB ρE f t hft (u.comp q) (w.comp v) (wittTestResidueSquare_comp B l C m E n ρB ρC ρE q v hqv u w huw))))
-  simpa only [RingHom.comp_assoc] using (wittCharPCompatibleRelativeTensorMap p A k C m E n ρA hA ρC hC ρE hE N L O hN hL hO u w huw b s hbs c z hcz hcb (q.comp f) (v.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft q v hqv) P).comp (wittCharPCompatibleRelativeTensorMap p A k B l C m ρA hA ρB hB ρC hC N M L hN hM hL q v hqv a r har b s hbs hba f t hft P)
+  simpa only [RingHom.comp_assoc] using! (wittCharPCompatibleRelativeTensorMap p A k C m E n ρA hA ρC hC ρE hE N L O hN hL hO u w huw b s hbs c z hcz hcb (q.comp f) (v.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft q v hqv) P).comp (wittCharPCompatibleRelativeTensorMap p A k B l C m ρA hA ρB hB ρC hC N M L hN hM hL q v hqv a r har b s hbs hba f t hft P)
 
 theorem wittCharPCompatibleRelativeTensorComposite_eq_map :
   letI := Module.compHom (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft);
@@ -81,7 +81,7 @@ theorem wittCharPCompatibleRelativeTensorComposite_eq_map :
     rw [wittCharPCompatibleRelativeTensorMap_tmul, wittCharPCompatibleRelativeTensorMap_tmul,
       wittCharPCompatibleRelativeTensorMap_tmul]
     congr 1
-  simpa only [wittCharPCompatibleRelativeTensorComposite, LinearMap.comp_apply, RingHom.comp_assoc] using hh
+  simpa only [wittCharPCompatibleRelativeTensorComposite, LinearMap.comp_apply, RingHom.comp_assoc] using! hh
 
 variable
   [Module.Finite (wittCharPRestrictedSubring p A k ρA hA N hN) P] [Module.Projective (wittCharPRestrictedSubring p A k ρA hA N hN) P]
@@ -146,7 +146,7 @@ def wittCharPCompatibleRelativeHodgeComposite :
   letI := ringHomTensorAddCommGroup (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p E n ρE hE O hO) (wittCharPRestrictedMap p A k E n ρA hA ρE hE N O hN hO ((u.comp q).comp f) ((w.comp v).comp t) (wittTestResidueSquare_comp A k B l E n ρA ρB ρE f t hft (u.comp q) (w.comp v) (wittTestResidueSquare_comp B l C m E n ρB ρC ρE q v hqv u w huw))) P
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p E n ρE hE O hO) (wittCharPRestrictedMap p A k E n ρA hA ρE hE N O hN hO ((u.comp q).comp f) ((w.comp v).comp t) (wittTestResidueSquare_comp A k B l E n ρA ρB ρE f t hft (u.comp q) (w.comp v) (wittTestResidueSquare_comp B l C m E n ρB ρC ρE q v hqv u w huw))) P
   letI := ringHomTensorSourceModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p E n ρE hE O hO) (wittCharPRestrictedMap p A k E n ρA hA ρE hE N O hN hO ((u.comp q).comp f) ((w.comp v).comp t) (wittTestResidueSquare_comp A k B l E n ρA ρB ρE f t hft (u.comp q) (w.comp v) (wittTestResidueSquare_comp B l C m E n ρB ρC ρE q v hqv u w huw))) P
-  simpa only [RingHom.comp_assoc] using (wittCharPCompatibleRelativeHodgeMap p A k C m E n ρA hA ρC hC ρE hE N L O hN hL hO u w huw b s hbs c z hcz hcb (q.comp f) (v.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft q v hqv) P Q hIP D F hact hD hproj).comp (wittCharPCompatibleRelativeHodgeMap p A k B l C m ρA hA ρB hB ρC hC N M L hN hM hL q v hqv a r har b s hbs hba f t hft P Q hIP D F hact hD hproj)
+  simpa only [RingHom.comp_assoc] using! (wittCharPCompatibleRelativeHodgeMap p A k C m E n ρA hA ρC hC ρE hE N L O hN hL hO u w huw b s hbs c z hcz hcb (q.comp f) (v.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft q v hqv) P Q hIP D F hact hD hproj).comp (wittCharPCompatibleRelativeHodgeMap p A k B l C m ρA hA ρB hB ρC hC N M L hN hM hL q v hqv a r har b s hbs hba f t hft P Q hIP D F hact hD hproj)
 
 include hact hD in
 theorem wittCharPCompatibleRelativeHodgeComposite_coe :

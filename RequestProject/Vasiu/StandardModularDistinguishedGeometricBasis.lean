@@ -77,7 +77,7 @@ theorem distinguishedGeometricKernelMap_injective :
   apply affinePointToOriginalSection_injective (universalCurve R) f
   apply Subtype.ext
   have hi := congrArg (fun s => s.1 ≫ projectiveTorsionInclusion (universalCurve R) 3) h
-  simpa only [distinguishedGeometricKernelMap_inclusion] using hi
+  simpa only [distinguishedGeometricKernelMap_inclusion] using! hi
 
 /-- The first standard generator is the original first kernel section at `f`. -/
 theorem distinguishedGeometricKernelMap_first :
@@ -92,7 +92,7 @@ theorem distinguishedGeometricKernelMap_first :
     rw [distinguishedGeometricKernelMap_inclusion, Category.assoc,
       firstDistinguishedThreeTorsionSection_inclusion]
     have hp : distinguishedFibreCoefficientMap R f (1, 0) = distinguishedFibreFirst R f := by
-      simpa using distinguishedFibreCoefficientMap_intCast R f 1 0
+      simpa using! distinguishedFibreCoefficientMap_intCast R f 1 0
     rw [hp]
     exact distinguishedFibreFirst_original R f
   · change (distinguishedGeometricKernelMap R f (1, 0)).1 ≫
@@ -115,7 +115,7 @@ theorem distinguishedGeometricKernelMap_second :
     rw [distinguishedGeometricKernelMap_inclusion, Category.assoc,
       secondDistinguishedThreeTorsionSection_inclusion]
     have hp : distinguishedFibreCoefficientMap R f (0, 1) = distinguishedFibreSecond R f := by
-      simpa using distinguishedFibreCoefficientMap_intCast R f 0 1
+      simpa using! distinguishedFibreCoefficientMap_intCast R f 0 1
     rw [hp]
     exact distinguishedFibreSecond_original R f
   · change (distinguishedGeometricKernelMap R f (0, 1)).1 ≫
@@ -130,7 +130,7 @@ theorem distinguishedGeometricKernelMap_bijective [IsAlgClosed K] :
     Function.Bijective (distinguishedGeometricKernelMap R f) := by
   have hc : Nat.card (SchemeHomOver (Spec.map (CommRingCat.ofHom f))
       (projectiveTorsionScheme (universalCurve R) 3).hom) = 9 := by
-    simpa only [StandardModularUniversalProjectiveCurve.universalAbelianScheme_torsion] using
+    simpa only [StandardModularUniversalProjectiveCurve.universalAbelianScheme_torsion] using!
       StandardModularUniversalProjectiveCurve.universalAbelianScheme_torsion_geometricSections_card
         R 3 (coordinateThree_isUnit R) f
   haveI : Finite (SchemeHomOver (Spec.map (CommRingCat.ofHom f))

@@ -30,7 +30,7 @@ theorem identityDivisor_positive_canonicalBaseChange_isIso_of_locallyNoetherian
   have H (U : S.affineOpens) : IsPullback (C U).hom (a U) (k U) A.hom :=
     (IsPullback.of_hasPullback A.hom (k U)).flip
   have hc : (⨆ U : S.affineOpens, (k U).opensRange) = ⊤ := by
-    simpa only [k,IsAffineOpen.opensRange_fromSpec] using (iSup_affineOpens_eq_top S)
+    simpa only [k,IsAffineOpen.opensRange_fromSpec] using! (iSup_affineOpens_eq_top S)
   apply canonicalBaseChange_isIso_of_cartesian_open_cover A.hom
     (A.identityDivisorModule (n+1)) D (fun U => (C U).carrier) k
     (fun U => (C U).hom) a H hc _ g

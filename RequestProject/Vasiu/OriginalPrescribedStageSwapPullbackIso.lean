@@ -72,7 +72,7 @@ theorem originalStageSwapPullbackIso_section
     (originalStageSwap_classifier_square R D)
     (s.val ≫ (OriginalMarkedFamily.classifierPullbackIso R
       (originalStageMarkedFamily R D).swap).hom) hs t.val t.property
-    (by simpa only [OriginalMarkedFamily.classifierProjection,Category.assoc] using h)
+    (by simpa only [OriginalMarkedFamily.classifierProjection,Category.assoc] using! h)
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalStageSwap_classifier_square

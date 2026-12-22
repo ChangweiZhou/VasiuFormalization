@@ -79,7 +79,7 @@ theorem identityHigherQuotient_comparison :
     exact hf ()
   obtain ⟨E,hE,_⟩ := uniqueInvariantDescentComparison_exists_iso (Iso.refl (projectiveScheme W))
     q.left M.hom a a (fun _ => hq) (fun _ => hM) (fun _ => by simp) dq dM
-  exact ⟨E,by simpa using hE⟩
+  exact ⟨E,by simpa using! hE⟩
 end PositiveDiagonalNativePeriodMorphism
 end VasiuICM.StandardModularPeriodUniformization
 #print axioms VasiuICM.StandardModularPeriodUniformization.PositiveDiagonalNativePeriodMorphism.identityHigherQuotient_comparison

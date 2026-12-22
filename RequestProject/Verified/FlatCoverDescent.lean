@@ -71,7 +71,7 @@ theorem Flat.of_flat_tensorProduct_of_faithfullyFlat (S : Type v) [AddCommGroup 
       (TensorProduct.assoc R S M P).toLinearMap ∘ₗ LinearMap.lTensor (S ⊗[R] M) f ∘ₗ
         (TensorProduct.assoc R S M N).symm.toLinearMap := by
     ext; simp
-  simpa [h] using Module.Flat.lTensor_preserves_injective_linearMap (M := S ⊗[R] M) f hf
+  simpa [h] using! Module.Flat.lTensor_preserves_injective_linearMap (M := S ⊗[R] M) f hf
 
 /-- A finite product of flat modules is flat. -/
 theorem Flat.pi_of_fintype {ι : Type t} [Fintype ι] [DecidableEq ι] (N : ι → Type v)

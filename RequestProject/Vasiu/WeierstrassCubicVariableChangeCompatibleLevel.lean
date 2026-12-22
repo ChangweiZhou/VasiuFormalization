@@ -55,7 +55,7 @@ def variableChangeDrinfeldCompatibleLevelMap :
     (variableChangeDrinfeldLevelSchemeIso W v m j₀ Pvm Pm).hom
     (drinfeldLevelForgetScheme_variableChange W v hm hn hmn j₀ Pvm Pvn Pm Pn)
     (by
-      simpa only [Category.id_comp, Equiv.apply_symm_apply] using
+      simpa only [Category.id_comp, Equiv.apply_symm_apply] using!
         drinfeldBasisSection_variableChange W v m j₀ Pvm Pm (Equiv.symm (variableChangeDrinfeldPointsEquiv W v m A) b))
 
 instance variableChangeDrinfeldCompatibleLevelMap_isIso :

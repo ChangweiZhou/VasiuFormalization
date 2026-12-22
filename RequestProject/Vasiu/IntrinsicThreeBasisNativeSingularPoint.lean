@@ -61,7 +61,7 @@ theorem intrinsicThreeBasis_exists_native_singular_residue_point
       Polynomial.eval_map, Polynomial.eval₂_at_apply, map_zero] using hm
   have h2K : (2 : K) ≠ 0 := by
     have hm : algebraMap R K (2 : R) = (2 : K) := map_natCast (algebraMap R K) 2
-    simpa only [hm] using (h2.map (algebraMap R K)).ne_zero
+    simpa only [hm] using! (h2.map (algebraMap R K)).ne_zero
   have ht := nativeShortThreeDivision_three_smul_eq_zero (W.baseChange K) h2K hP hrK
   exact ⟨i, f i, xs i, ys i, hP, hf i, hx i, hy i, ht, hie, his⟩
 

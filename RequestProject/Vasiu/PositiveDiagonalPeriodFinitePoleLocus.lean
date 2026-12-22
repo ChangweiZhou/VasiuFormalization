@@ -23,7 +23,7 @@ open ModularCurveShimura StandardModularEllipticLattice
   have hn : (((-m) / (d:ℤ) : ℤ):ℂ) ∈ periodLattice J :=
     (periodLattice_mem_iff J _).mpr ⟨(-m)/(d:ℤ),0,by simp⟩
   have heZ : r + (d:ℤ)*((-m)/(d:ℤ)) = -m := by
-    simpa only [mul_comm] using Int.emod_add_ediv_mul (-m) (d:ℤ)
+    simpa only [mul_comm] using! Int.emod_add_ediv_mul (-m) (d:ℤ)
   have heC : (r:ℂ) + (d:ℂ)*(((-m)/(d:ℤ):ℤ):ℂ) = -(m:ℂ) := by
     exact_mod_cast heZ
   have hdC : (d:ℂ) ≠ 0 := Nat.cast_ne_zero.mpr (Nat.ne_of_gt hd)

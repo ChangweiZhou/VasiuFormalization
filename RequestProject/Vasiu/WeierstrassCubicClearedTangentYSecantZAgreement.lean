@@ -49,7 +49,7 @@ private theorem mixedInverse_image (f : B →+* R) (x : B)
     (hi : ∀ b, i (algebraMap B (Localization.Away x) b) = f b) :
     f x * i (IsLocalization.Away.invSelf (S := Localization.Away x) x) = 1 := by
   have h := congrArg i (IsLocalization.Away.mul_invSelf (S := Localization.Away x) x)
-  simpa only [map_mul, map_one, hi] using h
+  simpa only [map_mul, map_one, hi] using! h
 
 private theorem mixedProduct_inverse (f : B →+* R) (x y : B) (s t : R)
     (hs : f x * s = 1) (ht : f y * t = 1) :
@@ -211,7 +211,7 @@ theorem clearedTangentYSecantZOverlapFromTangentYZ_pair (r : SecantPairRing W) :
   change clearedTangentYSecantZOverlapFromTangentYZ W
     (clearedTangentYZOverlapFromY W (algebraMap _ _ r)) =
     clearedTangentYSecantZOverlapFromY W (algebraMap _ _ r) at h
-  simpa only [clearedTangentYZOverlapFromY_pair, clearedTangentYSecantZOverlapFromY_pair] using h
+  simpa only [clearedTangentYZOverlapFromY_pair, clearedTangentYSecantZOverlapFromY_pair] using! h
 
 /-- Factor through the already accepted denominator/denominator overlap. -/
 def clearedTangentYSecantZOverlapFromDenominators : TangentSecantOverlapRing W →+* ClearedTangentYSecantZOverlapRing W :=

@@ -32,13 +32,13 @@ theorem normalOriginalSourceTensor_reduction_of_map_eq :
   have hr : normalOriginalSourceBaseChange A B f l t P e
       (ringHomTensorTmul A B f P 1 v) =
       normalOriginalSourceReduction A B f l t P e v := by
-    simpa only [one_smul] using normalOriginalSourceBaseChange_tmul A B f l t P e 1 v
+    simpa only [one_smul] using! normalOriginalSourceBaseChange_tmul A B f l t P e 1 v
   have hs := congrArg (fun z => normalOriginalSourceBaseChange A B f l' t' P' e'
     (z (ringHomTensorTmul A B f P 1 v))) hmap
   have hv : normalOriginalSourceReduction A B f l' t' P' e' (u v) =
       normalOriginalSourceBaseChange A B f l' t' P' e'
         (g (ringHomTensorTmul A B f P 1 v)) := by
-    simpa only [ringHomTensorMap_tmul, normalOriginalSourceBaseChange_tmul, one_smul] using hs
+    simpa only [ringHomTensorMap_tmul, normalOriginalSourceBaseChange_tmul, one_smul] using! hs
   apply (normalOriginalSourceBaseChange A B f l' t' P' e').symm.injective
   rw [hv, LinearEquiv.symm_apply_apply,
     normalCoordinateMorphism_readback B (ringHomTensorCarrier A B f P)

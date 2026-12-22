@@ -24,11 +24,11 @@ theorem identityPrincipalPartsProjection_noetherian_structural_kernel
   obtain ⟨a,ha⟩ := A.identityPrincipalPartsProjection_section_kernel n (A.hom ⁻¹ᵁ V.1) z hz
   obtain ⟨b,hb⟩ := (A.app_bijective_of_locallyNoetherian_affineOpen V).2 a
   refine ⟨b,?_,?_⟩
-  · simpa only [hb] using ha
+  · simpa only [hb] using! ha
   · intro c hc
     apply (A.app_bijective_of_locallyNoetherian_affineOpen V).1
     apply A.unitToIdentityDivisor_app_injective n (A.hom ⁻¹ᵁ V.1)
-    exact hc.trans (by simpa only [hb] using ha.symm)
+    exact hc.trans (by simpa only [hb] using! ha.symm)
 
 theorem identityDivisorBaseSectionComplex_noetherian_exact (n : ℕ) (V : S.affineOpens) :
     Function.Exact (A.identityDivisorBaseConstants n V.1)

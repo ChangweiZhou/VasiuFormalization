@@ -32,7 +32,7 @@ theorem identityHigherComparison_first :
   rw [Category.assoc,he]
   dsimp only [identityHigherFirst]
   rw [periodNativeFirstSection_readback,periodNativeFirstSection_readback]
-  simpa only [Nat.cast_mul] using M.ordered_first (3*N) (Nat.mul_pos (by decide) hN)
+  simpa only [Nat.cast_mul] using! M.ordered_first (3*N) (Nat.mul_pos (by decide) hN)
 
 include he in
 theorem identityHigherComparison_second :
@@ -51,7 +51,7 @@ theorem identityHigherComparison_second :
   rw [Category.assoc,M.mulByN,← Category.assoc]
   dsimp only [B,identityHigherSecond]
   rw [periodNativeSecondSection_readback,periodNativeSecondSection_readback]
-  simpa only [Nat.cast_mul] using M.ordered_second (3*N) (Nat.mul_pos (by decide) hN)
+  simpa only [Nat.cast_mul] using! M.ordered_second (3*N) (Nat.mul_pos (by decide) hN)
 end PositiveDiagonalNativePeriodMorphism
 end VasiuICM.StandardModularPeriodUniformization
 #print axioms VasiuICM.StandardModularPeriodUniformization.PositiveDiagonalNativePeriodMorphism.identityHigherComparison_first

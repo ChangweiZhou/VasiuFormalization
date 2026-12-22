@@ -49,7 +49,7 @@ theorem exists_pointedIso_matched_cartierEquation_at
   obtain ⟨U,hy,t,ht,hI,ξ,hξ,hξeq⟩ :=
     A.identity_ideal_power_module_localFrame 0 (e.hom y)
   refine ⟨U,⟨e.hom ⁻¹ᵁ U.1,U.2.preimage e.hom⟩,le_rfl,t,hy,ht,hI,?_,?_⟩
-  · simpa only [Scheme.Hom.appLE_eq_app] using iso_app_mem_nonZeroDivisors e U.1 t ht
+  · simpa only [Scheme.Hom.appLE_eq_app] using! iso_app_mem_nonZeroDivisors e U.1 t ht
   · rw [pointedIso_ker_ideal_preimage e A.one B.one hpoint U,hI,
       Ideal.map_span,Set.image_singleton]
     simp only [Scheme.Hom.appLE_eq_app]

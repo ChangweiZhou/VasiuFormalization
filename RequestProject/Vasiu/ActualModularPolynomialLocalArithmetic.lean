@@ -27,7 +27,7 @@ theorem actualModularPolynomialLocal_prime_not_mem_square :
   have h := dvrPolynomial_prescribed_not_mem_local_square
     (basePrime p hp).localRing (p : (basePrime p hp).localRing)
     (modularBasePrime_maximalIdeal p hp) hn q
-  simpa only [map_natCast] using h
+  simpa only [map_natCast] using! h
 
 theorem actualModularPolynomialLocal_prime_not_mem_pow :
     (p : Localization.AtPrime q) ∉ maximalIdeal (Localization.AtPrime q) ^ p := by

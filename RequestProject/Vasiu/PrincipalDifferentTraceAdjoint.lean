@@ -50,7 +50,7 @@ variable (P : Type u) [CommRing P] [IsDomain P] [IsIntegrallyClosed P]
     rw [hk]
     exact mul_smul_comm _ _ _
   rw [he]
-  simpa only [Algebra.smul_def, LinearMap.restrictScalars_apply] using
+  simpa only [Algebra.smul_def, LinearMap.restrictScalars_apply] using!
     ((Algebra.trace E F).restrictScalars P).map_smul k
       ((algebraMap B F a / algebraMap B F h) * algebraMap B F c)
 
@@ -65,7 +65,7 @@ variable (P : Type u) [CommRing P] [IsDomain P] [IsIntegrallyClosed P]
       ((Algebra.linearMap B F).restrictScalars P).map_smul k a
     rw [hk, smul_div_assoc, smul_mul_assoc]
   rw [he]
-  simpa only [Algebra.smul_def, LinearMap.restrictScalars_apply] using
+  simpa only [Algebra.smul_def, LinearMap.restrictScalars_apply] using!
     ((Algebra.trace E F).restrictScalars P).map_smul k
       ((algebraMap B F a / algebraMap B F h) * algebraMap B F c)
 
@@ -94,7 +94,7 @@ variable (P : Type u) [CommRing P] [IsDomain P] [IsIntegrallyClosed P]
       rw [← principalDifferentTraceAdjoint_apply P B E F h hd a d,
         ← principalDifferentTraceAdjoint_apply P B E F h hd c d, hac]
     have hh : algebraMap B F h ≠ 0 := by
-      simpa only [map_zero] using (IsFractionRing.injective B F).ne hne
+      simpa only [map_zero] using! (IsFractionRing.injective B F).ne hne
     exact (IsFractionRing.injective B F) ((div_left_inj' hh).mp he)
   · intro ell
     obtain ⟨x,hx⟩ := exists_wholeBasis_traceRepresentative P B E F b ell

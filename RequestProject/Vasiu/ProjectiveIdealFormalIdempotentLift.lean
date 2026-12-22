@@ -14,7 +14,7 @@ theorem idealPowerFamilyInclusion_self {R : Type u} [CommRing R]
     (a : Ideal R) {X : Scheme.{u}} (p : X ⟶ Spec (.of R)) (n : ℕ) :
     idealPowerFamilyInclusion a p (le_refl n) = 𝟙 _ := by
   apply (cancel_mono (idealPowerFamilyInclusion a p (le_refl n))).mp
-  simpa only [Category.id_comp] using
+  simpa only [Category.id_comp] using!
     idealPowerFamilyInclusion_comp a p (le_refl n) (le_refl n)
 
 attribute [local instance] MvPolynomial.gradedAlgebra
@@ -38,7 +38,7 @@ theorem projectiveIdealPowerCompatibleSections_idempotent_unique
     funext n
     exact hz n
   have hzero : z 0 = e := by
-    simpa [idealPowerFamilyInclusion_self] using hbase 0
+    simpa [idealPowerFamilyInclusion_self] using! hbase 0
   refine ⟨t,⟨ht,hzero⟩,?_⟩
   intro x hx
   apply Subtype.ext

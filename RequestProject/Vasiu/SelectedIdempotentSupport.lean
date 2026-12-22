@@ -28,13 +28,13 @@ theorem selectedIdempotent_support
       have hu : IsUnit (f e) :=
         IsLocalization.map_units (Localization.AtPrime q.asIdeal) (⟨e,henot⟩ : q.asIdeal.primeCompl)
       have he' : f e * f e = f e := by
-        simpa only [map_mul] using congrArg f he
-      have h1 : f e = 1 := hu.mul_left_cancel (by simpa only [mul_one] using he')
+        simpa only [map_mul] using! congrArg f he
+      have h1 : f e = 1 := hu.mul_left_cancel (by simpa only [mul_one] using! he')
       change f ((1-e)*c) = 0
       rw [map_mul, map_sub, map_one, h1, sub_self, zero_mul]
     · have hz := hc ⟨J,hJ⟩ (fun hp => h (congrArg MaximalSpectrum.asIdeal hp))
       rw [map_mul, hz, mul_zero]
-  simpa only [sub_mul, one_mul, sub_eq_zero] using hcomp
+  simpa only [sub_mul, one_mul, sub_eq_zero] using! hcomp
 
 end VasiuICM
 #print axioms VasiuICM.selectedIdempotent_support

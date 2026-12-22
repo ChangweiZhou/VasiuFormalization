@@ -39,7 +39,7 @@ theorem awayIntegralLevelOriginalLimitMap_mul
         awayIntegralLevelOriginalStageMap p hp hp5 g i.unop := by
       rw [awayIntegralLevelOriginalLimitMap_projection, awayIntegralLevelOriginalLimitLeg, Category.assoc]
     _ = _ := by
-      simpa only [awayIntegralLevelOriginalLimitLeg, Category.assoc] using
+      simpa only [awayIntegralLevelOriginalLimitLeg, Category.assoc] using!
         congrArg (fun k => awayIntegralLevelOriginalLimitMap p hp hp5 h ≫ k)
           (awayIntegralLevelOriginalLimitMap_projection p hp hp5 g i.unop).symm
 

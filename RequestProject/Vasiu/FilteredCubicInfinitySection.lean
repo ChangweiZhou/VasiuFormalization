@@ -22,7 +22,7 @@ def filteredCubicInfinityChart (S : Scheme.{u}) (a1 a2 a3 a4 a6 : Γ(S,⊤)) :
       (filteredWeierstrassCubic a1 a2 a3 a4 a6)
       (filteredWeierstrassCubic_homogeneous a1 a2 a3 a4 a6) 2)) :=
   homogeneousCoordinatesToCubicChart S (RingHom.id _) ![0,0,1] 2
-    (by simpa using (isUnit_one : IsUnit (1 : Γ(S,⊤))))
+    (by simpa using! (isUnit_one : IsUnit (1 : Γ(S,⊤))))
     _ _ (filteredCubic_infinity_eval_zero a1 a2 a3 a4 a6)
 
 def filteredCubicInfinity (S : Scheme.{u}) (a1 a2 a3 a4 a6 : Γ(S,⊤)) :

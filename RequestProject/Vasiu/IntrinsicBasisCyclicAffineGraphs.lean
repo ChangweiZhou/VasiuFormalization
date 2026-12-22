@@ -36,7 +36,7 @@ def cyclicCosetProductInclusion :
       ((G.cyclicCosetComplement n P Q b).ι ≫ G.hom) ⟶ pullback G.hom G.hom :=
   pullback.lift (pullback.fst _ _ ≫ (G.cyclicCosetComplement n P Q b).ι)
     (pullback.snd _ _ ≫ (G.cyclicCosetComplement n P Q b).ι)
-    (by simpa only [Category.assoc] using (pullback.condition (f :=
+    (by simpa only [Category.assoc] using! (pullback.condition (f :=
       (G.cyclicCosetComplement n P Q b).ι ≫ G.hom) (g :=
       (G.cyclicCosetComplement n P Q b).ι ≫ G.hom)))
 
@@ -67,7 +67,7 @@ theorem cyclicCosetTranslationGraph_pairwise_disjoint
         DrinfeldIndex.pairEquiv (d,0) := by
       intro h
       exact hcd (congrArg Prod.fst (DrinfeldIndex.pairEquiv.injective h))
-    simpa only [s, overHomToSchemeHomOver_coe, G.drinfeldIndexHom_left] using
+    simpa only [s, overHomToSchemeHomOver_coe, G.drinfeldIndexHom_left] using!
       hb.section_ranges_disjoint G hidx
   have hd := G.sectionTranslationGraph_ranges_disjoint (s c) (s d) hs
   apply Set.disjoint_iff_forall_ne.mpr

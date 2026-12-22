@@ -32,7 +32,7 @@ theorem affinePolynomial_isRegular (W : WeierstrassCurve A) (p : A[X])
   constructor
   · intro x y h
     apply hs
-    simpa only [hsmul] using h
+    simpa only [hsmul] using! h
   · intro x y h
     apply hs
     change p • x = p • y
@@ -115,7 +115,7 @@ theorem triplingComparisonPsi_isRegular (h3 : IsUnit (3 : A)) :
     isRegular_iff_mem_nonZeroDivisors.mpr
       (Polynomial.mem_nonzeroDivisors_of_coeff_mem 4
         (hcoeff.symm ▸ h3.isRegular.mem_nonZeroDivisors))
-  simpa only [psiPolynomial_map] using affinePolynomial_isRegular W₃ _ hp
+  simpa only [psiPolynomial_map] using! affinePolynomial_isRegular W₃ _ hp
 
 abbrev TriplingComparisonRing :=
   Localization.Away (triplingComparisonD a1 a3 * triplingComparisonPsi a1 a3)

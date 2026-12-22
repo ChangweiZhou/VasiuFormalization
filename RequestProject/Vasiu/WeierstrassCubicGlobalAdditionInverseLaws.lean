@@ -47,7 +47,7 @@ theorem projectiveInversePair_addition_of_affine_range {T : Scheme.{u}}
       affinePairSum_inverse W l hn
     _ = _ := by
       rw [hb]
-      simpa only [Category.assoc, projectiveInversePair_fst_assoc, Category.id_comp] using
+      simpa only [Category.assoc, projectiveInversePair_fst_assoc, Category.id_comp] using!
         congrArg (fun a => a ≫ pullback.fst (structureMorphism W) (structureMorphism W) ≫
           structureMorphism W ≫ yOriginSection W) hl
 
@@ -71,16 +71,16 @@ theorem projectiveInversePair_addition_of_affine_range {T : Scheme.{u}}
       let k := C.pullbackHom (negationYInclusion W ≫ projectiveInversePair W) false
       have hk : k ≫ atLeastOneAffineAdditionInclusion W =
           (v ≫ negationYInclusion W) ≫ projectiveInversePair W := by
-        simpa only [Category.assoc] using C.pullbackHom_map
+        simpa only [Category.assoc] using! C.pullbackHom_map
           (negationYInclusion W ≫ projectiveInversePair W) false
       have hs := projectiveInversePair_addition_of_affine_range W (v ≫ negationYInclusion W)
         (inversePair_oneAffine_first_affine W _ k hk)
-      simpa only [Category.assoc] using hs
+      simpa only [Category.assoc] using! hs
     · let v := (C.pullback₁ (negationYInclusion W ≫ projectiveInversePair W)).f true
       let k := C.pullbackHom (negationYInclusion W ≫ projectiveInversePair W) true
       have hk : k ≫ bothInfinityOpenInclusion W =
           (v ≫ negationYInclusion W) ≫ projectiveInversePair W := by
-        simpa only [Category.assoc] using C.pullbackHom_map
+        simpa only [Category.assoc] using! C.pullbackHom_map
           (negationYInclusion W ≫ projectiveInversePair W) true
       have hf : k ≫ bothInfinityOpenInclusion W ≫
           pullback.fst (structureMorphism W) (structureMorphism W) = v ≫ negationYInclusion W := by
@@ -95,11 +95,11 @@ theorem projectiveInversePair_addition_of_affine_range {T : Scheme.{u}}
       change v ≫ (negationYInclusion W ≫ (projectiveInversePair W ≫ projectiveAddition W)) = _
       calc
         _ = k ≫ bothInfinitySum W := by
-          simpa only [Category.assoc, projectiveAddition_bothInfinity] using
+          simpa only [Category.assoc, projectiveAddition_bothInfinity] using!
             (congrArg (fun a => a ≫ projectiveAddition W) hk).symm
         _ = _ := by
           rw [hs]
-          simpa only [Category.assoc] using
+          simpa only [Category.assoc] using!
             congrArg (fun a => a ≫ structureMorphism W ≫ yOriginSection W) hf
 
 /-- The actual ordered pair (-P,P), obtained by the genuine input swap. -/

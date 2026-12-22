@@ -61,15 +61,15 @@ def Compatible : Subring ((R ⧸ I) × (R ⧸ J)) where
   add_mem' := by
     intro a b ha hb
     change leftToOverlap I J (a.1 + b.1) = rightToOverlap I J (a.2 + b.2)
-    simpa only [map_add] using congrArg₂ (· + ·) ha hb
+    simpa only [map_add] using! congrArg₂ (· + ·) ha hb
   mul_mem' := by
     intro a b ha hb
     change leftToOverlap I J (a.1 * b.1) = rightToOverlap I J (a.2 * b.2)
-    simpa only [map_mul] using congrArg₂ (· * ·) ha hb
+    simpa only [map_mul] using! congrArg₂ (· * ·) ha hb
   neg_mem' := by
     intro a ha
     change leftToOverlap I J (-a.1) = rightToOverlap I J (-a.2)
-    simpa only [map_neg] using congrArg Neg.neg ha
+    simpa only [map_neg] using! congrArg Neg.neg ha
 
 /-- The canonical compatible pair attached to an element of `R`. -/
 noncomputable def fromBase : R →+* Compatible I J where

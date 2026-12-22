@@ -70,13 +70,13 @@ def Compatible : Subring (∀ i, R ⧸ I i) where
   one_mem' := by intro i j; simp
   add_mem' := by
     intro a b ha hb i j
-    simpa only [Pi.add_apply, map_add] using congrArg₂ (· + ·) (ha i j) (hb i j)
+    simpa only [Pi.add_apply, map_add] using! congrArg₂ (· + ·) (ha i j) (hb i j)
   mul_mem' := by
     intro a b ha hb i j
-    simpa only [Pi.mul_apply, map_mul] using congrArg₂ (· * ·) (ha i j) (hb i j)
+    simpa only [Pi.mul_apply, map_mul] using! congrArg₂ (· * ·) (ha i j) (hb i j)
   neg_mem' := by
     intro a ha i j
-    simpa only [Pi.neg_apply, map_neg] using congrArg Neg.neg (ha i j)
+    simpa only [Pi.neg_apply, map_neg] using! congrArg Neg.neg (ha i j)
 
 /-- The canonical compatible family attached to an element of `R`. -/
 noncomputable def fromBase : R →+* Compatible I where
@@ -114,7 +114,7 @@ theorem fromBase_injective (hbot : ⨅ i, I i = ⊥) :
   intro r hr
   have : r ∈ RingHom.ker (fromBase I) := hr
   rw [ker_fromBase, hbot] at this
-  simpa using this
+  simpa using! this
 
 /-- **`n`-fold patching of the base ring.**  Under the distributivity law
 `(⨅ i ∈ s, I i) ⊔ I a = ⨅ i ∈ s, (I i ⊔ I a)`, every family of chartwise

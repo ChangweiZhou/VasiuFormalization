@@ -50,12 +50,12 @@ theorem intrinsicHigherBasis_exists_aligned_minimal_nodal_step
   letI : SmoothOfRelativeDimension 1 (projectiveCommGroupScheme (W.baseChange K)).hom :=
     projectiveScheme_structure_smoothOfRelativeDimension (W.baseChange K)
   have hmap : algebraMap R K (3 : R) = (3 : K) := map_natCast (algebraMap R K) 3
-  have h3K : IsUnit (3 : K) := by simpa only [hmap] using h3.map (algebraMap R K)
+  have h3K : IsUnit (3 : K) := by simpa only [hmap] using! h3.map (algebraMap R K)
   letI : Etale ((projectiveCommGroupScheme (W.baseChange K)).torsion 3).hom :=
     projectiveCommGroupScheme_torsion_etale (W.baseChange K) 3 h3K
   letI : Etale ((projectiveCommGroupScheme (W.baseChange K)).torsion (3*3^n)).hom :=
     projectiveCommGroupScheme_torsion_etale (W.baseChange K) (3*3^n) (by
-      simpa only [Nat.cast_mul, Nat.cast_pow, Nat.cast_ofNat] using h3K.mul (h3K.pow n))
+      simpa only [Nat.cast_mul, Nat.cast_pow, Nat.cast_ofNat] using! h3K.mul (h3K.pow n))
   have hn : 2 ≤ 3*3^n := by have hp : 0 < 3^n := Nat.pow_pos (by omega : 0 < 3); omega
   have hdiv : (3*3^n)/3 = 3^n := by omega
   have hl := h.lower (projectiveCommGroupScheme (W.baseChange K)) (m := 3) hn

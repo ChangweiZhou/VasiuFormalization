@@ -38,10 +38,10 @@ theorem twistedVerschiebungIterate_range_ideal_succ :
     intro z
     letI := σ.toAlgebra
     induction z using TensorProduct.induction_on with
-    | zero => simpa only [map_zero] using
+    | zero => simpa only [map_zero] using!
         (Submodule.zero_mem (J • (⊤ : Submodule R (ringHomTensorCarrier R R σ (ringHomTensorCarrier R R (twistedCoefficientPower R σ n) P)))))
     | add z z' hz hz' =>
-        simpa only [map_add] using
+        simpa only [map_add] using!
           Submodule.add_mem (J • (⊤ : Submodule R (ringHomTensorCarrier R R σ (ringHomTensorCarrier R R (twistedCoefficientPower R σ n) P)))) hz hz'
     | tmul a x =>
         change (ringHomTensorMap R R σ P (ringHomTensorCarrier R R (twistedCoefficientPower R σ n) P) (twistedVerschiebungIterate R σ P V n)) (ringHomTensorTmul R R σ P a x) ∈ _

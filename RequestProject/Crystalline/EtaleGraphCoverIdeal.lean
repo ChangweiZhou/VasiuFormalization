@@ -57,6 +57,6 @@ theorem prodKerGraph_eq_of_etale_graph_cover
     simp only [Scheme.Hom.comp_apply] at key'
     exact key'.trans hy
   have h := prodKerGraph_eq_ker_of_isIso_sigmaDesc f a ha I.subschemeι b hb hdisj
-  simpa only [Scheme.IdealSheafData.ker_subschemeι] using h
+  simpa only [Scheme.IdealSheafData.ker_subschemeι] using! h
 
 end AlgebraicGeometry

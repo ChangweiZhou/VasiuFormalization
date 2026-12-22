@@ -51,7 +51,7 @@ theorem wittCharPOriginalFrobeniusBaseChange_quotient_finite_projective :
     · intro hv
       have hh := (cQ ⟨e v, hv⟩).property
       rw [hcoe] at hh
-      simpa only [e, LinearEquiv.apply_symm_apply] using hh
+      simpa only [e, LinearEquiv.apply_symm_apply] using! hh
     · intro hv
       have hh := (cQ.symm ⟨v,hv⟩).property
       have he : (cQ.symm ⟨v,hv⟩ : (ringHomTensorCarrier (wittCharPRestrictedSubring p A k ρ hρ n hn) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρ hρ n hn) P)) = e v := by

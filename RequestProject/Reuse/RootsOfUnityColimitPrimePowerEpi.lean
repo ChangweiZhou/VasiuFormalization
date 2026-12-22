@@ -25,7 +25,7 @@ theorem rootsUnityColimitPrimePower_underlying_succ (p : ℕ) [NeZero p] (r : �
       ((𝟙 (rootsUnityPrimePowerColimitCommGroup R p).X) ^ (p ^ r)) ≫
         ((𝟙 (rootsUnityPrimePowerColimitCommGroup R p).X) ^ p) =
       ((𝟙 (rootsUnityPrimePowerColimitCommGroup R p).X) ^ (p ^ r)) ^ p := by
-    simpa only [Category.comp_id] using
+    simpa only [Category.comp_id] using!
       (MonObj.comp_pow (𝟙 (rootsUnityPrimePowerColimitCommGroup R p).X) p
         ((𝟙 (rootsUnityPrimePowerColimitCommGroup R p).X) ^ (p ^ r)))
   rw [pow_succ, pow_mul]
@@ -43,7 +43,7 @@ theorem rootsUnityColimitPrimePower_underlying_epi (p : ℕ) [NeZero p] (r : ℕ
     Epi ((𝟙 (rootsUnityPrimePowerColimitCommGroup R p).X) ^ (p ^ r)) := by
   induction r with
   | zero =>
-      simpa only [pow_zero, pow_one] using
+      simpa only [pow_zero, pow_one] using!
         (inferInstance : Epi (𝟙 (rootsUnityPrimePowerColimitCommGroup R p).X))
   | succ r ih =>
       haveI : Epi ((𝟙 (rootsUnityPrimePowerColimitCommGroup R p).X) ^ (p ^ r)) := ih

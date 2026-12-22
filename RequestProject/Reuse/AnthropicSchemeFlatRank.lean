@@ -51,7 +51,7 @@ lemma anthropic_isPullback_iterated
       (pullback.snd f i) (h ≫ pullback.fst i g) := by
   apply IsPullback.of_right (h₁₂ := pullback.fst f i) (v₁₃ := f) (h₂₂ := i) ?_
     (by simp) (IsPullback.of_hasPullback f i)
-  simpa only [pullback.map, pullback.lift_fst, Category.comp_id, Category.assoc, pullback.condition] using
+  simpa only [pullback.map, pullback.lift_fst, Category.comp_id, Category.assoc, pullback.condition] using!
     (IsPullback.of_hasPullback (pullback.snd f g) (h ≫ pullback.snd i g)).paste_horiz
       (IsPullback.of_hasPullback f g)
 

@@ -25,7 +25,7 @@ theorem wittFiniteTargetRelativeDivided_frobenius_relation (z : K) :
   have hs : (((z:Bup) : WittVector p (Q ⧸ m^(n+1))).coeff 0)^2=0 := by
     have h := wittTargetMaximalQuotientStep_kernel_mul_zero p k n hn
       ⟨_,hc⟩ ⟨_,hc⟩
-    simpa only [pow_two] using h
+    simpa only [pow_two] using! h
   have hp0 := pow_eq_zero_of_le (Fact.out : p.Prime).two_le hs
   have hF := wittFiniteTarget_frobenius_teichmuller p k (n+1)
     (((z:Bup) : WittVector p (Q ⧸ m^(n+1))).coeff 0)

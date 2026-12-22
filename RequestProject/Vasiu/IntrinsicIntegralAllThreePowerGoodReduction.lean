@@ -36,7 +36,7 @@ theorem intrinsicIntegralAllThreePower_isGoodReduction
   have hg := intrinsicAllThreePower_isGoodReduction (C • W) h2 h3 hall
   constructor
   have hv := hg.goodReduction
-  simpa only [WeierstrassCurve.map_Δ, hd] using hv
+  simpa only [WeierstrassCurve.map_Δ, hd] using! hv
 
 end VasiuICM.WeierstrassCubic
 #print axioms VasiuICM.WeierstrassCubic.intrinsicIntegralAllThreePower_isGoodReduction

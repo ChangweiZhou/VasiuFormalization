@@ -23,7 +23,7 @@ theorem wittNegation_weightedHomogeneous (n : ℕ) :
           (C ((p:ℤ)^i) * (X (0,i) : P)^(p^(n-i))) (p^n) := by
       have hh := (isWeightedHomogeneous_X (R := ℤ) (fun j : Fin 1 × ℕ => p^j.2) (0,i)).pow (p^(n-i))
       have he : p^(n-i)*p^i=p^n := by rw [← pow_add, Nat.sub_add_cancel hi]
-      simpa only [nsmul_eq_mul, Nat.cast_id, he] using hh.C_mul ((p:ℤ)^i)
+      simpa only [nsmul_eq_mul, Nat.cast_id, he] using! hh.C_mul ((p:ℤ)^i)
     have hr : IsWeightedHomogeneous (fun j : Fin 1 × ℕ => p^j.2)
         (-(∑ i ∈ Finset.range (n+1), C ((p:ℤ)^i) * (X (0,i) : P)^(p^(n-i)))) (p^n) := by
       apply (weightedHomogeneousSubmodule ℤ (fun j : Fin 1 × ℕ => p^j.2) (p^n)).neg_mem
@@ -35,7 +35,7 @@ theorem wittNegation_weightedHomogeneous (n : ℕ) :
       have hin : i<n := Finset.mem_range.mp hi
       have hh := (ih i hin).pow (p^(n-i))
       have he : p^(n-i)*p^i=p^n := by rw [← pow_add, Nat.sub_add_cancel hin.le]
-      simpa only [nsmul_eq_mul, Nat.cast_id, he] using hh.C_mul ((p:ℤ)^i)
+      simpa only [nsmul_eq_mul, Nat.cast_id, he] using! hh.C_mul ((p:ℤ)^i)
     intro d hd
     by_contra hn
     have hc := congrArg (coeff d) (wittNegationPolynomial_sum p n)

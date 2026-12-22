@@ -31,14 +31,14 @@ theorem originalFullLocalization_flat_of_stage_restrictions
       b • z = (f b) • z := rfl
   have hrel : ∑ t, a t • y t = 0 := by
     simp only [hsmul]
-    simpa only [f,ha] using hcy
+    simpa only [f,ha] using! hcy
   obtain ⟨k,b,z,hy,hb⟩ := Module.Flat.isTrivialRelation_of_sum_smul_eq_zero hrel
   refine ⟨k,(fun t s => f (b t s)),z,?_,?_⟩
   · intro t
-    simpa only [hsmul] using hy t
+    simpa only [hsmul] using! hy t
   · intro s
     have he := congrArg f (hb s)
-    simpa only [map_sum,map_mul,map_zero,f,ha] using he
+    simpa only [map_sum,map_mul,map_zero,f,ha] using! he
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalFullLocalization_flat_of_stage_restrictions

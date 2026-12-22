@@ -21,7 +21,7 @@ theorem wittRestricted_mul_tail (J : Ideal A) (x y : WittVector p A)
     · dsimp [v]
       split_ifs with hi
       · exact hK i hi
-      · simpa only [pow_one] using hx.1 i
+      · simpa only [pow_one] using! hx.1 i
     · simp [v]
   · intro d hd
     have hweight := wittMultiplication_leftWeightedHomogeneous p n (MvPolynomial.mem_support_iff.mp hd)
@@ -39,7 +39,7 @@ theorem wittRestricted_mul_tail (J : Ideal A) (x y : WittVector p A)
         exact Nat.pow_le_pow_right (Fact.out : p.Prime).pos (Nat.le_of_lt (Nat.lt_of_not_ge hnot))
       · simp [v, hj0]
     · have he : (∑ j ∈ d.support, d j * (if j.1=0 then p^j.2 else 0)) = p^n := by
-        simpa only [Finsupp.weight_apply, Finsupp.sum, nsmul_eq_mul, Nat.cast_id] using hweight
+        simpa only [Finsupp.weight_apply, Finsupp.sum, nsmul_eq_mul, Nat.cast_id] using! hweight
       rw [he]
       calc p^K*N ≤ p^K*p^N := Nat.mul_le_mul_left _ (N.lt_pow_self (Fact.out : p.Prime).one_lt).le
            _ = p^(K+N) := (pow_add _ _ _).symm

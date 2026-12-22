@@ -64,7 +64,7 @@ theorem aeval_mem_adjoin_range (g : n × n → A) (p : MatrixPolynomial n k) :
     MvPolynomial.aeval g p ∈ Algebra.adjoin k (Set.range g) := by
   induction p using MvPolynomial.induction_on with
   | C a => simp
-  | add p q hp hq => simpa using add_mem hp hq
+  | add p q hp hq => simpa using! add_mem hp hq
   | mul_X p ij hp =>
       rw [map_mul, MvPolynomial.aeval_X]
       exact mul_mem hp (Algebra.subset_adjoin ⟨ij, rfl⟩)

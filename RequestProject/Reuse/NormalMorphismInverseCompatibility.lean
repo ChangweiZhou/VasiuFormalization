@@ -25,15 +25,15 @@ theorem normalMorphism_inverse_compatibility
   refine ⟨?_, ?_, ?_⟩
   · intro q
     apply g.injective
-    simpa only [g.apply_symm_apply, gq.apply_symm_apply] using
+    simpa only [g.apply_symm_apply, gq.apply_symm_apply] using!
       (hg (gq.symm q)).symm
   · intro q
     apply g.injective
-    simpa only [g.apply_symm_apply, gq.apply_symm_apply] using
+    simpa only [g.apply_symm_apply, gq.apply_symm_apply] using!
       (hgD (gq.symm q)).symm
   · intro v
     apply g.injective
-    simpa only [g.apply_symm_apply] using (hgF (g.symm v)).symm
+    simpa only [g.apply_symm_apply] using! (hgF (g.symm v)).symm
 
 end VasiuICM
 

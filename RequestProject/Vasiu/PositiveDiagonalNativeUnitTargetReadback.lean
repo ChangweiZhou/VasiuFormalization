@@ -25,7 +25,7 @@ local instance positiveDiagonalUnitTargetElliptic (J : HodgeDomain) : (model J).
       change (u.val.val : ZMod m) = (ZMod.castHom (dvd_mul_left m d) (ZMod m)) u.val
       rw [← map_natCast (ZMod.castHom (dvd_mul_left m d) (ZMod m)) u.val.val]
       simp
-    simpa using hu
+    simpa using! hu
   · rfl
 
 namespace PositiveDiagonalNativePeriodMorphism
@@ -53,7 +53,7 @@ variable (M : PositiveDiagonalNativePeriodMorphism J d hd)
       (periodLevelMatrixPoint (positiveDiagonalPeriodHodge J d hd) m hm
         (diagonalUnit (Units.map (ZMod.castHom (dvd_mul_left m d) (ZMod m)) u)) (0,1))).val := by
   rw [periodDiagonalUnit_second,periodDiagonalUnit_second]
-  simpa only [periodLevelPoint,Int.cast_zero,Int.cast_one,zero_add,one_mul,Nat.cast_mul] using
+  simpa only [periodLevelPoint,Int.cast_zero,Int.cast_one,zero_add,one_mul,Nat.cast_mul] using!
     M.ordered_second m hm
 
 end PositiveDiagonalNativePeriodMorphism

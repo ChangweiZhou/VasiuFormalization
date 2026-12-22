@@ -200,7 +200,7 @@ def trivialTorsionIso (k : ℕ) : S ≅ (CommGroupSchemeOver.trivial S).torsionC
     have hcond : (CommGroupSchemeOver.trivial S).torsionIncl k
         = (CommGroupSchemeOver.trivial S).torsionStruct k := by
       have h := (CommGroupSchemeOver.trivial S).torsionIncl_comp_mulByN k
-      simpa [CommGroupSchemeOver.trivial_mulByN] using h
+      simpa [CommGroupSchemeOver.trivial_mulByN] using! h
     apply pullback.hom_ext
     · rw [Category.assoc]
       show _ ≫ pullback.lift (𝟙 S) (𝟙 S) _ ≫ pullback.fst _ _ = _

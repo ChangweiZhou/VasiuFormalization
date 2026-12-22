@@ -75,7 +75,7 @@ theorem le_ringKrullDim_quotient_add (n : ℕ) :
       rwa [Module.annihilator_eq_bot.mpr inferInstance]
     have h1 := Module.depth_le_ringKrullDim_quotient_of_mem_associatedPrimes R hass
     rw [h.2] at h1
-    simpa using h1
+    simpa using! h1
   | succ n ih =>
     intro R _ _ _ d h p _ hp
 

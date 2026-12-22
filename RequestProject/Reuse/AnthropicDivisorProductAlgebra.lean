@@ -41,7 +41,7 @@ theorem colon_span_singleton_mul {t : B} (ht : t ∈ nonZeroDivisors B) (J : Ide
     (Ideal.span {t} * J).colon {t} = J := by
   refine le_antisymm (fun x hx => ?_) fun x hx => ?_
   · have hx' : t * x ∈ Ideal.span {t} * J := by
-      simpa [smul_eq_mul, mul_comm] using Submodule.mem_colon_singleton.mp hx
+      simpa [smul_eq_mul, mul_comm] using! Submodule.mem_colon_singleton.mp hx
     obtain ⟨j, hj, e⟩ := mem_span_singleton_mul.mp hx'
     obtain rfl : j = x := by
       have h0 : (j - x) * t = 0 := by rw [sub_mul, sub_eq_zero, mul_comm j, e, mul_comm]
@@ -100,7 +100,7 @@ theorem map_mkQ_eq_ker_factor {K I : Ideal B} (h : K ≤ I) :
   · rintro ⟨y, hy, e⟩
     have : Ideal.Quotient.mk K y = Ideal.Quotient.mk K x := e
     rw [Ideal.Quotient.eq] at this
-    simpa using I.sub_mem hy (h this)
+    simpa using! I.sub_mem hy (h this)
   · intro hx
     exact ⟨x, hx, rfl⟩
 

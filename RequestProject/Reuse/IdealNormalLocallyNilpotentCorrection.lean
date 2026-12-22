@@ -69,10 +69,10 @@ theorem idealNormalLocallyNilpotent_exists_correction
     (idealNormalKernelColumns A K l t l' t' cols v)) i ∈ K
   cases i with
   | inl i =>
-    simpa [idealNormalKernelVector, Pi.basisFun_repr] using
+    simpa [idealNormalKernelVector, Pi.basisFun_repr] using!
       ((idealNormalKernelColumns A K l t l' t' cols v).1 i).property
   | inr i =>
-    simpa [idealNormalKernelVector, Pi.basisFun_repr] using
+    simpa [idealNormalKernelVector, Pi.basisFun_repr] using!
       ((idealNormalKernelColumns A K l t l' t' cols v).2 i).property
 
 end VasiuICM

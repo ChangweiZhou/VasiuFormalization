@@ -67,12 +67,12 @@ theorem universalGeometric_existsUnique_kernel_matrix
       (G.baseChangeLiftSection g P') =
         (G.baseChange g).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) (m/n) (G.baseChangeLiftSection g P) := by
     apply hinj
-    simpa only [G.baseChangeProjectSection_nsmul,G.baseChangeProjectSection_lift] using hP
+    simpa only [G.baseChangeProjectSection_nsmul,G.baseChangeProjectSection_lift] using! hP
   have hq : (G.baseChange g).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) (m/n)
       (G.baseChangeLiftSection g Q') =
         (G.baseChange g).toAnthropicRelativeGroupLaw.nsmul (𝟙 _) (m/n) (G.baseChangeLiftSection g Q) := by
     apply hinj
-    simpa only [G.baseChangeProjectSection_nsmul,G.baseChangeProjectSection_lift] using hQ
+    simpa only [G.baseChangeProjectSection_nsmul,G.baseChangeProjectSection_lift] using! hQ
   have hb0 := hb.actualBaseChange G g m P Q
   have hb1 := hb'.actualBaseChange G g m P' Q'
   obtain ⟨A,hA,huniq⟩ := (G.baseChange g).geometricBasis_existsUnique_residual_matrix

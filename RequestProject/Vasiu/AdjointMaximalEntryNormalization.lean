@@ -26,7 +26,7 @@ theorem exists_maximal_entry (v : Valuation F ℤᵐ⁰)
     intro a b
     apply (v.zero_iff (x := g a b)).mp
     apply le_antisymm
-    · simpa only [hz, map_zero] using hmax a b
+    · simpa only [hz, map_zero] using! hmax a b
     · exact bot_le
   have hd : Matrix.det (g : Matrix (Fin 2) (Fin 2) F) = 0 := by
     rw [Matrix.det_fin_two, hg0, hg0, hg0, hg0]
@@ -66,10 +66,10 @@ theorem inverse_entries_integral_of_det_valuation_one
   rw [map_mul, hd, one_mul] at hv
   rw [hv]
   fin_cases i <;> fin_cases j
-  · simpa [Matrix.adjugate_fin_two] using hg 1 1
-  · simpa [Matrix.adjugate_fin_two, v.map_neg] using hg 0 1
-  · simpa [Matrix.adjugate_fin_two, v.map_neg] using hg 1 0
-  · simpa [Matrix.adjugate_fin_two] using hg 0 0
+  · simpa [Matrix.adjugate_fin_two] using! hg 1 1
+  · simpa [Matrix.adjugate_fin_two, v.map_neg] using! hg 0 1
+  · simpa [Matrix.adjugate_fin_two, v.map_neg] using! hg 1 0
+  · simpa [Matrix.adjugate_fin_two] using! hg 0 0
 
 /-- The actual maximal-entry scalar corrects a matrix with integral adjoint
 representation to an integral matrix with integral inverse, at every prime. -/
@@ -94,7 +94,7 @@ theorem exists_scalar_integral_of_adjoint_integral
   have hAd' : ∀ a b : Fin 3,
       v ((representation F g' : Matrix (Fin 3) (Fin 3) F) a b) ≤ 1 := by
     intro a b
-    simpa only [g', map_mul, representation_scalar, one_mul] using hAd a b
+    simpa only [g', map_mul, representation_scalar, one_mul] using! hAd a b
   have hunit : v (g' i j) = 1 := by rw [he, div_self hij, map_one]
   exact ⟨u, hg', inverse_entries_integral_of_det_valuation_one v g' hg'
     (normalized_det_valuation_eq_one v g' hg' hAd' i j hunit)⟩

@@ -16,13 +16,13 @@ variable (hk : J.comap k = ⊥)
 
 private def cutToRepresenter : J.subscheme ⟶ D :=
   Classical.choose ((h J.subscheme J.subschemeι).mp (by
-    simpa only [Category.id_comp] using
+    simpa only [Category.id_comp] using!
       AnthropicBasisRepresentationAux.comap_comp_subschemeι_eq_bot J (𝟙 _)))
 
 private theorem cutToRepresenter_spec :
     cutToRepresenter J k h ≫ k = J.subschemeι :=
   (Classical.choose_spec ((h J.subscheme J.subschemeι).mp (by
-    simpa only [Category.id_comp] using
+    simpa only [Category.id_comp] using!
       AnthropicBasisRepresentationAux.comap_comp_subschemeι_eq_bot J (𝟙 _)))).1
 
 private def representerToCut : D ⟶ J.subscheme :=

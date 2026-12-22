@@ -103,7 +103,7 @@ theorem cPoly_ne_zero (h3 : (3 : Extension O) ≠ 0) : cPoly O ≠ 0 := by
   apply zetaExt_sq_sub_one_ne_zero O h3
   have h := cPoly_coeff_one O
   rw [h0] at h
-  simpa using h.symm
+  simpa using! h.symm
 
 /-- The normal form of the universal coefficient `a₃` in the polynomial
 presentation. -/
@@ -306,7 +306,7 @@ theorem algebraMapSubmonoid_le (five_le_p : 5 ≤ p) :
   haveI := hdom
   haveI := (modular_isIntegrallyClosed_coordinateRing p hp five_le_p).1
   rintro _ ⟨m, hm, rfl⟩
-  have hm' : m ≠ 0 := by simpa using hm
+  have hm' : m ≠ 0 := by simpa using! hm
   rw [mem_nonZeroDivisors_iff_ne_zero]
   intro h0
   rw [← map_zero (algebraMap ((basePrime p hp).localRing)

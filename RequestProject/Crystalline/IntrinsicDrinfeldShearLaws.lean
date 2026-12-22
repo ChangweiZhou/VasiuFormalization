@@ -57,7 +57,7 @@ theorem drinfeldPointShear_add {n : ℕ} (hn : 2 ≤ n) (a b : ℕ)
           (Spec.map (CommRingCat.ofHom (algebraMap R T))) x.1.1 x.1.2 1 b) x.1.2 1 a =
       G.toAnthropicRelativeGroupLaw.linCombOver
         (Spec.map (CommRingCat.ofHom (algebraMap R T))) x.1.1 x.1.2 1 (b + a)
-    simpa only [Nat.mul_one] using
+    simpa only [Nat.mul_one] using!
       G.toAnthropicRelativeGroupLaw_linComb_shear _ x.1.1 x.1.2 b 1 a
   · rfl
 

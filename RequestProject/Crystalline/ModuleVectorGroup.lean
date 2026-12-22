@@ -181,7 +181,7 @@ def ptsLinear {Y : Over (Spec R)} (φ : ↥(ptsSubgroup R M Y)) :
     map_smul' := by
       intro r m
       have := φ.2 r m
-      simpa [Algebra.smul_def] using this }
+      simpa [Algebra.smul_def] using! this }
 
 /-- The ring homomorphism `Sym(M) → Γ(Y, O_Y)` attached to a point, by the
 universal property of the symmetric algebra. -/

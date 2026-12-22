@@ -120,7 +120,7 @@ theorem exists_mul_mem_integralFiniteAdeles (y : FiniteAdeleRing R K) :
   · rw [← Finset.prod_erase_mul _ _ hv, map_mul, map_mul, mul_assoc]
     exact mul_mem (algebraMap_mem_adicCompletionIntegers R K v _) (hs v)
   · have hyv : y v ∈ v.adicCompletionIntegers K := by
-      simpa [Set.Finite.mem_toFinset] using hv
+      simpa [Set.Finite.mem_toFinset] using! hv
     exact mul_mem (algebraMap_mem_adicCompletionIntegers R K v _) hyv
 
 omit v in
@@ -133,7 +133,7 @@ theorem exists_forall_valued_sub_le {z : FiniteAdeleRing R K} (hz : z ∈ integr
   classical
 
   have hI : (Ideal.span {s} : Ideal R) ≠ 0 := by
-    simpa [Ideal.zero_eq_bot, Ideal.span_singleton_eq_bot] using hs
+    simpa [Ideal.zero_eq_bot, Ideal.span_singleton_eq_bot] using! hs
   set T := (Ideal.finite_factors hI).toFinset with hT
   let e : HeightOneSpectrum R → ℕ := fun v =>
     (Associates.mk v.asIdeal).count (Associates.mk (Ideal.span {s} : Ideal R)).factors

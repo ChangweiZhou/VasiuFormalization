@@ -28,7 +28,7 @@ private theorem dehomYCubic_algebraMap (a : A) :
   rw [← quotientMap_C a1 a3 a, dehomYCubic_quotientMap]
   simp only [yDehomogenize, MvPolynomial.eval₂Hom_C, RingHom.comp_apply]
   have h := (Ideal.Quotient.mkₐ A (yIdeal (curve a1 a3))).commutes a
-  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using h
+  simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using! h
 
 private theorem dehomYCubic_coord (i : Fin 3) :
     dehomYCubic (curve a1 a3) (coord (curve a1 a3) i) =

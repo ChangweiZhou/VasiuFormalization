@@ -34,7 +34,7 @@ lemma sres_pair_glue {T U V : Opens X} (hU : U ≤ T) (hV : V ≤ T)
     · rfl
     · exact hab
     · have h := congrArg (sres F (show V ⊓ U ≤ U ⊓ V from le_inf inf_le_right inf_le_left)) hab
-      simpa only [sres_sres] using h.symm
+      simpa only [sres_sres] using! h.symm
     · rfl
   obtain ⟨z,hz,_⟩ := (show TopCat.Sheaf AddCommGrpCat.{u} X from F).existsUnique_gluing'
     C T (fun i => homOfLE (hC i)) hc t ht
@@ -82,7 +82,7 @@ theorem cechH1Trivial_of_two_open {ι : Type u} (W : ι → Opens X) (U V : Open
           sres F (triple_le₂₃ WO i j k) (co j k) =
         sres F (triple_le₁₃ WO i j k) (co i k) := by
       intro i j k
-      simpa only [co,WO,sres_sres] using cech_cocycle_on F W c hc i j k
+      simpa only [co,WO,sres_sres] using! cech_cocycle_on F W c hc i j k
         (WO i ⊓ WO j ⊓ WO k)
         ((inf_le_left.trans inf_le_left).trans inf_le_left)
         ((inf_le_left.trans inf_le_right).trans inf_le_left)
@@ -91,7 +91,7 @@ theorem cechH1Trivial_of_two_open {ι : Type u} (W : ι → Opens X) (U V : Open
     refine ⟨b,?_⟩
     intro i j Z hi hj hz
     have h := congrArg (sres F (le_inf (le_inf hi hz) (le_inf hj hz))) (hb i j)
-    simpa only [co,WO,map_sub,sres_sres] using h.symm
+    simpa only [co,WO,map_sub,sres_sres] using! h.symm
   obtain ⟨bU,hbU⟩ := solve U hU
   obtain ⟨bV,hbV⟩ := solve V hV
   let Z := fun i => (U ⊓ V) ⊓ W i
@@ -106,7 +106,7 @@ theorem cechH1Trivial_of_two_open {ι : Type u} (W : ι → Opens X) (U V : Open
     have hv : T ≤ V := (inf_le_left.trans inf_le_left).trans inf_le_right
     have h := (hbU i j T hi hj hu).trans (hbV i j T hi hj hv).symm
     have h' := (sub_swap _ _ _ _ h).symm
-    simpa only [d,Z,T,map_sub,sres_sres] using h'
+    simpa only [d,Z,T,map_sub,sres_sres] using! h'
   have hZ : U ⊓ V ≤ iSup Z :=
     inter_iSup_cover W (U ⊓ V) (by rw [hcover]; exact inf_le_left.trans le_sup_left)
   obtain ⟨d0,hd0,_⟩ := (show TopCat.Sheaf AddCommGrpCat.{u} X from F).existsUnique_gluing'
@@ -124,7 +124,7 @@ theorem cechH1Trivial_of_two_open {ι : Type u} (W : ι → Opens X) (U V : Open
     have habread := congrArg (sres F (le_inf hu hv)) hab
     simp only [d,Z,T,map_sub,sres_sres] at hdread habread
     have h := sub_swap _ _ _ _ (hdread.symm.trans habread.symm)
-    simpa only [tU,tV,map_sub,sres_sres] using h
+    simpa only [tU,tV,map_sub,sres_sres] using! h
   have hWi (i : ι) : W i ≤ (W i ⊓ U) ⊔ (W i ⊓ V) := by
     rw [← inf_sup_left,← hcover]
     exact le_inf le_rfl (le_iSup W i)
@@ -135,11 +135,11 @@ theorem cechH1Trivial_of_two_open {ι : Type u} (W : ι → Opens X) (U V : Open
   have readU (i : ι) (T : Opens X) (hi : T ≤ W i) (hu : T ≤ U) :
       sres F hi (bW i) = sres F (le_inf hi hu) (bU i) - sres F hu a := by
     have h := congrArg (sres F (le_inf hi hu)) (hleft i)
-    simpa only [tU,map_sub,sres_sres] using h
+    simpa only [tU,map_sub,sres_sres] using! h
   have readV (i : ι) (T : Opens X) (hi : T ≤ W i) (hv : T ≤ V) :
       sres F hi (bW i) = sres F (le_inf hi hv) (bV i) - sres F hv b := by
     have h := congrArg (sres F (le_inf hi hv)) (hright i)
-    simpa only [tV,map_sub,sres_sres] using h
+    simpa only [tV,map_sub,sres_sres] using! h
   refine ⟨bW,?_⟩
   intro i j
   apply sres_pair_ext F (U := (W i ⊓ W j) ⊓ U) (V := (W i ⊓ W j) ⊓ V)

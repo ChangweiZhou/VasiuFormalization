@@ -47,7 +47,7 @@ theorem base_relation_R : bBase R ^ 3 = (bBase R + cBase R) ^ 3 := by
 
 theorem coord_relation : bCoord R ^ 3 = (bCoord R + cCoord R) ^ 3 := by
   have h := congrArg (algebraMap (AffineRing R) (CoordinateRing R)) (base_relation_R R)
-  simpa only [bCoord, cCoord, map_pow, map_add] using h
+  simpa only [bCoord, cCoord, map_pow, map_add] using! h
 
 theorem a1Coord_formula : a1Coord R = 3 * cCoord R - 1 := by
   simp only [a1Coord, a1Base, cCoord, map_sub, map_mul, map_ofNat, map_one]

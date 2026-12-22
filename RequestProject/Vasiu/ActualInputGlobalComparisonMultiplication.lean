@@ -16,8 +16,8 @@ def inputGlobalComparisonPairMap :
     pullback (inputFullGroup R i O A I).hom (inputFullGroup R i O A I).hom ⟶
       pullback (inputOriginalGroup R i O A).hom (inputOriginalGroup R i O A).hom :=
   pullback.map _ _ _ _ (inputGlobalComparison R i O A I).hom (inputGlobalComparison R i O A I).hom (𝟙 _)
-    (by simpa using (inputGlobalComparison_group_over R i O A I).symm)
-    (by simpa using (inputGlobalComparison_group_over R i O A I).symm)
+    (by simpa using! (inputGlobalComparison_group_over R i O A I).symm)
+    (by simpa using! (inputGlobalComparison_group_over R i O A I).symm)
 run_cmd Lean.modifyEnv fun env => Lean.LibrarySuggestions.nameDenyListExt.addEntry env "inputGlobalComparison_mul"
 theorem inputGlobalComparison_mul :
     (inputFullGroup R i O A I).mul ≫ (inputGlobalComparison R i O A I).hom =

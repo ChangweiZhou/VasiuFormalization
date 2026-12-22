@@ -42,10 +42,10 @@ theorem integral_inv {g : Group.Points ℚ_[p]}
   constructor
   · rw [AffineGroupHopf.Points.inv_apply]
     erw [LaurentPolynomial.antipode_T]
-    simpa using hg.2
+    simpa using! hg.2
   · rw [AffineGroupHopf.Points.inv_apply]
     erw [LaurentPolynomial.antipode_T]
-    simpa using hg.1
+    simpa using! hg.1
 
 noncomputable def integralSubgroup : Subgroup (Group.Points ℚ_[p]) where
   carrier := {g | integral p g}
@@ -120,7 +120,7 @@ theorem unitPair_zpow_continuous (n : ℤ) :
     Continuous (fun z : UnitPairs p => ((unitPairUnit p z) ^ n).val) := by
   cases n with
   | ofNat n =>
-      simpa [unitPairUnit] using (unitPairFirst_continuous p).pow n
+      simpa [unitPairUnit] using! (unitPairFirst_continuous p).pow n
   | negSucc n =>
       convert (unitPairSecond_continuous p).pow (n + 1) using 1
 
@@ -157,12 +157,12 @@ theorem unitPairPoint_continuous :
 theorem unitPairPoint_T_one (z : UnitPairs p) :
     unitPairPoint p z (LaurentPolynomial.T 1) =
       GeneralLinearTwoPAdicCompactness.integralRingHom p z.1.1 := by
-  simpa [unitPairUnit] using unitPairPoint_T p z 1
+  simpa [unitPairUnit] using! unitPairPoint_T p z 1
 
 theorem unitPairPoint_T_neg_one (z : UnitPairs p) :
     unitPairPoint p z (LaurentPolynomial.T (-1)) =
       GeneralLinearTwoPAdicCompactness.integralRingHom p z.1.2 := by
-  simpa [unitPairUnit] using unitPairPoint_T p z (-1)
+  simpa [unitPairUnit] using! unitPairPoint_T p z (-1)
 
 theorem unitPairPoint_mem (z : UnitPairs p) :
     integral p (unitPairPoint p z) := by
@@ -202,7 +202,7 @@ theorem unitPairPoint_surjective
         rw [ha, hb]
       _ = 1 := hginv
       _ = GeneralLinearTwoPAdicCompactness.integralRingHom p 1 := (map_one _).symm
-  have hba : b * a = 1 := by simpa [mul_comm] using hab
+  have hba : b * a = 1 := by simpa [mul_comm] using! hab
   let z : UnitPairs p := ⟨(a, b), hab, hba⟩
   refine ⟨z, ?_⟩
   apply AffineGroupHopf.Points.ext
@@ -287,7 +287,7 @@ theorem integralSubgroup_isCompact :
       (integralSubgroup p : Set (Group.Points ℚ_[p])) := by
   letI : TopologicalSpace (Group.Points ℚ_[p]) := pointTopology p
   rw [← unitPairPoint_range]
-  simpa only [Set.image_univ] using
+  simpa only [Set.image_univ] using!
     (isCompact_univ.image (unitPairPoint_continuous p))
 
 theorem integralSubgroup_isCompactOpen :
@@ -708,7 +708,7 @@ theorem targetIntegralSubgroup_mem_padicLevel
         AffineGroupHopf.Hom.pointsMap (A := ℤ_[p])
             (fixedTargetIntegralToCover p (Fact.out)) x = xCover := by
       change (eZ x).1 = xCover
-      simpa [x] using congrArg Prod.fst
+      simpa [x] using! congrArg Prod.fst
         (eZ.apply_symm_apply (xCover, xTorus))
     calc
       AffineGroupHopf.Hom.pointsMap (A := ℚ_[p])
@@ -736,7 +736,7 @@ theorem targetIntegralSubgroup_mem_padicLevel
         AffineGroupHopf.Hom.pointsMap (A := ℤ_[p])
             (fixedTargetIntegralToTorus p (Fact.out)) x = xTorus := by
       change (eZ x).2 = xTorus
-      simpa [x] using congrArg Prod.snd
+      simpa [x] using! congrArg Prod.snd
         (eZ.apply_symm_apply (xCover, xTorus))
     calc
       AffineGroupHopf.Hom.pointsMap (A := ℚ_[p])

@@ -25,7 +25,7 @@ theorem minimalPrime_eq_comap_bot_of_localization_isDomain
   have hPle : P ≤ q := by
     intro x hx
     have hx0 : algebraMap A (Localization.AtPrime r) x = 0 := by
-      simpa [hPdef, Ideal.mem_comap] using hx
+      simpa [hPdef, Ideal.mem_comap] using! hx
     obtain ⟨s, hs⟩ :=
       (IsLocalization.map_eq_zero_iff r.primeCompl (Localization.AtPrime r) x).mp hx0
     have hsq : (s : A) ∉ q := fun h => s.2 (hqr h)
@@ -165,7 +165,7 @@ theorem exists_isOpen_isIrreducible_mem_primeSpectrum
   have hclosed : IsClosed ((zeroLocus (q : Set A))ᶜ) := by
     rw [hcompl]
     exact (hfin.subset Set.diff_subset).isClosed_biUnion fun q' _ => isClosed_zeroLocus _
-  refine ⟨zeroLocus (q : Set A), by simpa using hclosed.isOpen_compl, hqle, ?_⟩
+  refine ⟨zeroLocus (q : Set A), by simpa using! hclosed.isOpen_compl, hqle, ?_⟩
   exact (isIrreducible_zeroLocus_iff_of_radical q hq.1.1.isRadical).mpr hq.1.1
 
 /-! ### Scheme layer -/

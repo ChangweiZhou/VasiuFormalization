@@ -41,7 +41,7 @@ theorem exists_augmentation_eq_one_basicOpen_subset
   refine ⟨s, ?_, ?_⟩
   · have hk0 : ε k = 0 := hk
     have h := congrArg ε hsk
-    simpa only [map_add, hk0, add_zero, map_one] using h
+    simpa only [map_add, hk0, add_zero, map_one] using! h
   · intro x hx
     by_contra hxU
     have hxJ : x ∈ PrimeSpectrum.zeroLocus (J : Set B) := by

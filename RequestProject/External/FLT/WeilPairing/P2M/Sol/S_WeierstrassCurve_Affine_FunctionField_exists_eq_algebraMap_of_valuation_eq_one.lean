@@ -83,7 +83,7 @@ theorem solution {F : Type*} [Field F] {W : WeierstrassCurve F} [IsDedekindDomai
   have hM0 : M ≠ ⊥ := fun h =>
     CoordinateRing.XClass_ne_zero (W' := W.toAffine) 0 (by rwa [h, Ideal.mem_bot] at hXM)
   let v₀ : IsDedekindDomain.HeightOneSpectrum W.toAffine.CoordinateRing := ⟨M, hMmax.isPrime, hM0⟩
-  have hf0 : f ≠ 0 := fun h => by simpa [h] using hf v₀
+  have hf0 : f ≠ 0 := fun h => by simpa [h] using! hf v₀
 
   obtain ⟨g, hg⟩ := IsDedekindDomain.HeightOneSpectrum.mem_integers_of_valuation_le_one
     W.toAffine.FunctionField f (fun v => (hf v).le)

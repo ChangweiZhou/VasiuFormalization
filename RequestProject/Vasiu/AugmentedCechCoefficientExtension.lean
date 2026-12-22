@@ -57,7 +57,7 @@ theorem coefficientH0Exact_of_shortExact
     obtain ⟨m,hm⟩ := (hfg n).mp hgn
     have ham : a1 m = 0 := hf0 (by rw [haf,hm,hn,map_zero])
     have hm0 : m = 0 := h1.1 (ham.trans (map_zero a1).symm)
-    simpa only [hm0,map_zero] using hm.symm
+    simpa only [hm0,map_zero] using! hm.symm
   constructor
   · intro x y hxy
     apply sub_eq_zero.mp

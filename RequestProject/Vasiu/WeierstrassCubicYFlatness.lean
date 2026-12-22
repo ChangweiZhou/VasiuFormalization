@@ -44,7 +44,7 @@ private theorem ySwapped_relation_iff {R : Type u} [CommRing R]
 def ySwappedToOriginal : YSwappedRing W →+* YAffineRing W :=
   AdjoinRoot.lift (Polynomial.eval₂RingHom (algebraMap A (YAffineRing W)) (affineV W))
     (affineU W) ((ySwapped_relation_iff W _ _ _).mpr (by
-      simpa only [RingHom.id_comp,RingHom.id_apply] using
+      simpa only [RingHom.id_comp,RingHom.id_apply] using!
         yCoordinateRing_equation_map W (RingHom.id (YAffineRing W))))
 
 @[simp] theorem ySwappedToOriginal_U : ySwappedToOriginal W (ySwappedU W) = affineU W :=

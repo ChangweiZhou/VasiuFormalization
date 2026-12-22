@@ -11,7 +11,7 @@ theorem standardEtaleAway_symm_root {A : Type*} [CommRing A] (P : StandardEtaleP
   have h : P.equivAwayAdjoinRoot P.X =
       algebraMap (AdjoinRoot P.f) (Localization.Away (AdjoinRoot.mk P.f P.g)) (AdjoinRoot.root P.f) := by
     simp [StandardEtalePair.equivAwayAdjoinRoot]
-  simpa only [AlgEquiv.symm_apply_apply] using congrArg P.equivAwayAdjoinRoot.symm h.symm
+  simpa only [AlgEquiv.symm_apply_apply] using! congrArg P.equivAwayAdjoinRoot.symm h.symm
 
 variable (R : Type*) [CommRing R] (F : ℤ[X]) (hF : F.Monic) (a : R)
 variable (ha : (F.map (Int.castRingHom R)).IsRoot a)

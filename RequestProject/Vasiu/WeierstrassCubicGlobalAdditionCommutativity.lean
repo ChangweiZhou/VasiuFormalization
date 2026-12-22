@@ -53,7 +53,7 @@ variable {A : Type u} [CommRing A] (W : WeierstrassCurve A) [W.IsElliptic]
       let k := C.pullbackHom e true
       have hk : k ≫ bothInfinityOpenInclusion W = v ≫ e := C.pullbackHom_map e true
       have hc := bothInfinity_scheme_compare_swap W v k (by
-        simpa only [e, Category.assoc] using hk.symm)
+        simpa only [e, Category.assoc] using! hk.symm)
       change v ≫ (bothInfinityOpenInclusion W ≫ (projectivePairSwap W ≫ projectiveAddition W)) =
         v ≫ bothInfinitySum W
       calc

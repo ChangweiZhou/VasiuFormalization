@@ -76,7 +76,7 @@ theorem fromOfGlobalSections_eq_homogeneousCoordinatesToProjViaChart
     proj_fromOfGlobalSections_of_isUnit
     (MvPolynomial.homogeneousSubmodule (Fin 3) R) X (MvPolynomial.eval₂Hom ρ a) hf
     (MvPolynomial.X j) (show 0 < (1 : ℕ) by decide) (MvPolynomial.isHomogeneous_X R j)
-    (by simpa only [MvPolynomial.eval₂Hom_X'] using ha)
+    (by simpa only [MvPolynomial.eval₂Hom_X'] using! ha)
 
 end VasiuICM
 #print axioms VasiuICM.fromOfGlobalSections_eq_homogeneousCoordinatesToProjViaChart

@@ -54,7 +54,7 @@ theorem Submodule.FG.exists_span_finset_card_eq_spanFinrank {A : Type*} [CommRin
   classical
   obtain ⟨s, hs, hspan⟩ := Submodule.FG.exists_span_set_encard_eq_spanFinrank hJ
   have hfin : s.Finite := Set.finite_of_encard_eq_coe hs
-  refine ⟨hfin.toFinset, ?_, by simpa using hspan⟩
+  refine ⟨hfin.toFinset, ?_, by simpa using! hspan⟩
   have h := hs
   rw [Set.Finite.encard_eq_coe_toFinset_card hfin] at h
   exact_mod_cast h
@@ -102,7 +102,7 @@ theorem IsLocalRing.spanFinrank_maximalIdeal_eq_finrank_cotangentSpace
       rw [Set.Finite.encard_eq_coe_toFinset_card hfin] at h
       exact_mod_cast h
     have h2 := VasiuICM.Foundations.embDim_le_card_of_span_eq_top (R := R) (t := hfin.toFinset)
-      (by simpa using hspan)
+      (by simpa using! hspan)
     rw [hcard] at h2
     exact h2
 
@@ -178,7 +178,7 @@ lemma IsRegularRing.of_ringEquiv {R : Type*} [CommRing R] {R' : Type*} [CommRing
     · rintro ⟨y, hy, rfl⟩
       exact hy
     · intro hx
-      exact ⟨e.symm x, by simpa using hx, by simp⟩
+      exact ⟨e.symm x, by simpa using! hx, by simp⟩
   exact IsRegularLocalRing.of_ringEquiv (R := Localization.AtPrime (p.comap (e : R →+* R')))
     (IsLocalization.ringEquivOfRingEquiv (Localization.AtPrime (p.comap (e : R →+* R')))
       (Localization.AtPrime p) e hcompl)

@@ -35,7 +35,7 @@ theorem etaleSections_geometricUnique_disjoint :
   let u := q ≫ pullback.fst (a i) (a j)
   have huv : q ≫ pullback.snd (a i) (a j) = u := by
     have hh := congrArg (fun f => q ≫ f ≫ p) (pullback.condition (f := a i) (g := a j))
-    simpa only [Category.assoc,ha i,ha j,Category.comp_id] using hh.symm
+    simpa only [Category.assoc,ha i,ha j,Category.comp_id] using! hh.symm
   have he : u ≫ a i = u ≫ a j := by
     dsimp only [u]
     rw [Category.assoc,pullback.condition,← Category.assoc,huv]
@@ -59,7 +59,7 @@ theorem etaleSections_geometricUnique_isIso : IsIso (Sigma.desc a) := by
   letI : Surjective (Sigma.desc a) :=
     surjective_of_algClosed_relativeSpecializations (Sigma.desc a) (p ≫ t) (by
       intro K _ _ _ v hv
-      obtain ⟨i,hi,_⟩ := h K (v ≫ p) (by simpa only [Category.assoc] using hv) v rfl
+      obtain ⟨i,hi,_⟩ := h K (v ≫ p) (by simpa only [Category.assoc] using! hv) v rfl
       refine ⟨(v ≫ p) ≫ Sigma.ι (fun _ : ι => X) i,?_⟩
       rw [Category.assoc,Sigma.ι_desc]
       exact hi)

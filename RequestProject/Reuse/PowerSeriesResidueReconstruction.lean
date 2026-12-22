@@ -25,7 +25,7 @@ theorem powerSeriesResidue_reconstruction (f : MvPowerSeries (Fin d) k) :
   have h := powerSeriesResidueRecombine_coeff d p hp k
     (fun r => powerSeriesResidueComponent d p k r f)
     (exponentResidue d p hp n) (exponentQuotient d p n)
-  simpa only [exponent_split, powerSeriesResidueComponent, coeff_apply] using h
+  simpa only [exponent_split, powerSeriesResidueComponent, coeff_apply] using! h
 
 theorem powerSeriesResidueRecombine_injective :
     Function.Injective (powerSeriesResidueRecombine d p hp k) := by
@@ -33,7 +33,7 @@ theorem powerSeriesResidueRecombine_injective :
   funext r
   ext n
   have h := congrArg (coeff (p • n + residueExponent d p r)) hvw
-  simpa only [powerSeriesResidueRecombine_coeff] using h
+  simpa only [powerSeriesResidueRecombine_coeff] using! h
 
 theorem powerSeriesResidue_existsUnique (f : MvPowerSeries (Fin d) k) :
     ∃! v : (Fin d → Fin p) → MvPowerSeries (Fin d) k,

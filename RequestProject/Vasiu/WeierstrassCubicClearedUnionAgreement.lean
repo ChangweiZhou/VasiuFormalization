@@ -45,7 +45,7 @@ theorem clearedYZUnions_agree :
     dsimp only [l]
     rw [Category.assoc, Scheme.Cover.pullbackHom_map]
   have hr : r ≫ R.f d = v ≫ (L.pullback₁ p).f c ≫ q := by
-    simpa only [Category.assoc] using
+    simpa only [Category.assoc] using!
       (R.pullbackHom_map ((L.pullback₁ p).f c ≫ q) d)
   have hpq : p ≫ clearedSecantYZUnionInclusion W =
       q ≫ clearedTangentYZUnionInclusion W := pullback.condition

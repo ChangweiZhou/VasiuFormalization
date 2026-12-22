@@ -40,7 +40,7 @@ def wittCharPFrobeniusNilThetaHodgeEquiv :
     toFun := fun q => ⟨(wittCharPFrobeniusNilThetaTensorEquiv p A k ρ hρ n hn X d hd P) q, (wittCharPFrobeniusNilThetaTensorEquiv_hodge_mem_iff p A k ρ hρ n hn X d hd P Q hIP hproj q).2 q.property⟩
     invFun := fun q => ⟨(wittCharPFrobeniusNilThetaTensorEquiv p A k ρ hρ n hn X d hd P).symm q, by
       apply (wittCharPFrobeniusNilThetaTensorEquiv_hodge_mem_iff p A k ρ hρ n hn X d hd P Q hIP hproj ((wittCharPFrobeniusNilThetaTensorEquiv p A k ρ hρ n hn X d hd P).symm q)).1
-      simpa only [(wittCharPFrobeniusNilThetaTensorEquiv p A k ρ hρ n hn X d hd P).apply_symm_apply] using q.property⟩
+      simpa only [(wittCharPFrobeniusNilThetaTensorEquiv p A k ρ hρ n hn X d hd P).apply_symm_apply] using! q.property⟩
     left_inv := by intro q; apply Subtype.ext; exact (wittCharPFrobeniusNilThetaTensorEquiv p A k ρ hρ n hn X d hd P).symm_apply_apply q
     right_inv := by intro q; apply Subtype.ext; exact (wittCharPFrobeniusNilThetaTensorEquiv p A k ρ hρ n hn X d hd P).apply_symm_apply q
     map_add' := by intro q r; apply Subtype.ext; exact (wittCharPFrobeniusNilThetaTensorEquiv p A k ρ hρ n hn X d hd P).map_add q r }

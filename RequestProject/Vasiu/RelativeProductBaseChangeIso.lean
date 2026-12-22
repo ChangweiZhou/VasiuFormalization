@@ -11,13 +11,13 @@ variable {X S T : Scheme.{u}} (p : X ⟶ S) (f : T ⟶ S)
 def relativeProductBaseChangeLeft :
     pullback (pullback.fst p p ≫ p) f ⟶ pullback p f :=
   pullback.lift (pullback.fst _ _ ≫ pullback.fst p p) (pullback.snd _ _)
-    (by simpa only [Category.assoc] using pullback.condition (f := pullback.fst p p ≫ p) (g := f))
+    (by simpa only [Category.assoc] using! pullback.condition (f := pullback.fst p p ≫ p) (g := f))
 
 def relativeProductBaseChangeRight :
     pullback (pullback.fst p p ≫ p) f ⟶ pullback p f :=
   pullback.lift (pullback.fst _ _ ≫ pullback.snd p p) (pullback.snd _ _) (by
     rw [Category.assoc,← pullback.condition (f := p) (g := p),← Category.assoc]
-    simpa only [Category.assoc] using
+    simpa only [Category.assoc] using!
       (pullback.condition (f := pullback.fst p p ≫ p) (g := f)))
 
 def relativeProductBaseChangeHom :

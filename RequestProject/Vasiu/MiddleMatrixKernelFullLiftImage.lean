@@ -24,10 +24,10 @@ theorem middleMatrixKernelCoefficientSpan_eq_fullLift_range (e d N : ℕ)
       (pairAddHom (weightedMatrixTwo e d (3*N) A.val)).range := by
   have h0 : (((A.val 0 0).val : ℤ) : ZMod (3*(d*N))) = C 0 0 := by
     have hh := congrArg (fun M : Matrix (Fin 2) (Fin 2) (ZMod (3*(d*N))) => M 0 0) hred
-    simpa only [Matrix.map_apply,ZMod.castHom_apply,ZMod.cast_eq_val,Int.cast_natCast] using hh
+    simpa only [Matrix.map_apply,ZMod.castHom_apply,ZMod.cast_eq_val,Int.cast_natCast] using! hh
   have h1 : (((A.val 1 0).val : ℤ) : ZMod (3*(d*N))) = C 1 0 := by
     have hh := congrArg (fun M : Matrix (Fin 2) (Fin 2) (ZMod (3*(d*N))) => M 1 0) hred
-    simpa only [Matrix.map_apply,ZMod.castHom_apply,ZMod.cast_eq_val,Int.cast_natCast] using hh
+    simpa only [Matrix.map_apply,ZMod.castHom_apply,ZMod.cast_eq_val,Int.cast_natCast] using! hh
   calc
     _ = middleCyclicCoefficientSpan e (3*(d*N)) (3*N) (A.val 0 0).val (A.val 1 0).val :=
       (middleMatrixKernelCoefficientSpan_eq_of_lifts e d N C _ _ h0 h1).symm

@@ -94,7 +94,7 @@ theorem upper_inv_eq :
       upperInverseUnit p hp := by
   apply mul_left_cancel
     (a := GL2SplitReductive.upperUnipotentMatrixUnit (R := O))
-  simpa using (upper_mul_inverseUnit p hp).symm
+  simpa using! (upper_mul_inverseUnit p hp).symm
 
 noncomputable def basisF : Matrix (Fin 2) (Fin 2) (Polynomial O) :=
   !![0, 0; 1, 0]
@@ -215,7 +215,7 @@ theorem lower_inv_eq :
       lowerInverseUnit p hp := by
   apply mul_left_cancel
     (a := GL2SplitReductive.lowerUnipotentMatrixUnit (R := O))
-  simpa using (lower_mul_inverseUnit p hp).symm
+  simpa using! (lower_mul_inverseUnit p hp).symm
 
 noncomputable def basisE : Matrix (Fin 2) (Fin 2) (Polynomial O) :=
   !![0, 1; 0, 0]
@@ -361,7 +361,7 @@ theorem splitTorusOneEquiv_symm_T (n : ℤ) :
     (splitTorusOneEquiv O)
       ((LaurentPolynomial.T n : LaurentPolynomial O) ⊗ₜ[O] (1 : O))
   rw [BialgEquiv.apply_symm_apply]
-  simpa using
+  simpa using!
     (splitTorusOneEquiv_tmul O
       (LaurentPolynomial.T n : LaurentPolynomial O) (1 : O)).symm
 
@@ -479,7 +479,7 @@ theorem oneAxis_inv_entry_11 :
         Matrix.GeneralLinearGroup (Fin 2) TC) :
           Matrix (Fin 2) (Fin 2) TC)) 1 1) =
       (1 : Matrix (Fin 2) (Fin 2) TC) 1 1 at h
-  simpa [Matrix.mul_apply, Fin.sum_univ_two, oneAxisMatrix] using h
+  simpa [Matrix.mul_apply, Fin.sum_univ_two, oneAxisMatrix] using! h
 
 theorem oneAxis_inv_entry_00 :
     (((oneAxisMatrixUnit p hp)⁻¹ : Matrix.GeneralLinearGroup (Fin 2) TC) :
@@ -499,7 +499,7 @@ theorem oneAxis_inv_entry_00 :
       (((oneAxisMatrixUnit p hp)⁻¹ :
         Matrix.GeneralLinearGroup (Fin 2) TC) :
           Matrix (Fin 2) (Fin 2) TC) 0 0 = 1 := by
-    simpa [Matrix.mul_apply, Fin.sum_univ_two, oneAxisMatrix] using h
+    simpa [Matrix.mul_apply, Fin.sum_univ_two, oneAxisMatrix] using! h
   apply (GL2SplitReductive.torusCharacter_isUnit
     (R := O) 1 unitWeight).mul_left_cancel
   calc
@@ -515,13 +515,13 @@ theorem oneAxis_inv_entry_00 :
 
 theorem oneAxis_matrix_inv_entry_11 :
     ((oneAxisMatrixUnit p hp : Matrix (Fin 2) (Fin 2) TC)⁻¹) 1 1 = 1 := by
-  simpa only [Matrix.GeneralLinearGroup.coe_inv] using
+  simpa only [Matrix.GeneralLinearGroup.coe_inv] using!
     (oneAxis_inv_entry_11 p hp)
 
 theorem oneAxis_matrix_inv_entry_00 :
     ((oneAxisMatrixUnit p hp : Matrix (Fin 2) (Fin 2) TC)⁻¹) 0 0 =
       torusCharacter O 1 (-unitWeight) := by
-  simpa only [Matrix.GeneralLinearGroup.coe_inv] using
+  simpa only [Matrix.GeneralLinearGroup.coe_inv] using!
     (oneAxis_inv_entry_00 p hp)
 
 theorem oneAxis_inv_entry_01 :
@@ -541,10 +541,10 @@ theorem oneAxis_inv_entry_01 :
       (((oneAxisMatrixUnit p hp)⁻¹ :
         Matrix.GeneralLinearGroup (Fin 2) TC) :
           Matrix (Fin 2) (Fin 2) TC) 0 1 = 0 := by
-    simpa [Matrix.mul_apply, Fin.sum_univ_two, oneAxisMatrix] using h
+    simpa [Matrix.mul_apply, Fin.sum_univ_two, oneAxisMatrix] using! h
   apply (GL2SplitReductive.torusCharacter_isUnit
     (R := O) 1 unitWeight).mul_left_cancel
-  simpa using hmul
+  simpa using! hmul
 
 theorem oneAxis_inv_entry_10 :
     (((oneAxisMatrixUnit p hp)⁻¹ : Matrix.GeneralLinearGroup (Fin 2) TC) :
@@ -559,16 +559,16 @@ theorem oneAxis_inv_entry_10 :
         Matrix.GeneralLinearGroup (Fin 2) TC) :
           Matrix (Fin 2) (Fin 2) TC)) 1 0) =
       (1 : Matrix (Fin 2) (Fin 2) TC) 1 0 at h
-  simpa [Matrix.mul_apply, Fin.sum_univ_two, oneAxisMatrix] using h
+  simpa [Matrix.mul_apply, Fin.sum_univ_two, oneAxisMatrix] using! h
 
 theorem oneAxis_matrix_inv_entry_01 :
     ((oneAxisMatrixUnit p hp : Matrix (Fin 2) (Fin 2) TC)⁻¹) 0 1 = 0 := by
-  simpa only [Matrix.GeneralLinearGroup.coe_inv] using
+  simpa only [Matrix.GeneralLinearGroup.coe_inv] using!
     (oneAxis_inv_entry_01 p hp)
 
 theorem oneAxis_matrix_inv_entry_10 :
     ((oneAxisMatrixUnit p hp : Matrix (Fin 2) (Fin 2) TC)⁻¹) 1 0 = 0 := by
-  simpa only [Matrix.GeneralLinearGroup.coe_inv] using
+  simpa only [Matrix.GeneralLinearGroup.coe_inv] using!
     (oneAxis_inv_entry_10 p hp)
 
 noncomputable def torusBasisE : Matrix (Fin 2) (Fin 2) TC :=
@@ -858,7 +858,7 @@ theorem splitTorusOneEquiv_character (n : ℤ) :
   change splitTorusOneEquiv O
       ((LaurentPolynomial.T n : LaurentPolynomial O) ⊗ₜ[O] (1 : O)) =
     LaurentPolynomial.T n
-  simpa using splitTorusOneEquiv_tmul O
+  simpa using! splitTorusOneEquiv_tmul O
     (LaurentPolynomial.T n : LaurentPolynomial O) (1 : O)
 
 theorem torusLaurent_T_mem_range (n : ℤ) :
@@ -1218,7 +1218,7 @@ theorem ratioAlgHom_upperCharacter :
       (splitTorusOneEquiv O (torusCharacter O 1 upperWeightOne)) = _
   rw [show splitTorusOneEquiv O (torusCharacter O 1 upperWeightOne) =
       LaurentPolynomial.T 1 by
-    simpa [upperWeightOne, unitWeight] using
+    simpa [upperWeightOne, unitWeight] using!
       (splitTorusOneEquiv_character p hp 1)]
   exact ratioLaurentAlgHom_T_one p hp
 
@@ -1230,7 +1230,7 @@ theorem ratioAlgHom_lowerCharacter :
       (splitTorusOneEquiv O (torusCharacter O 1 lowerWeightOne)) = _
   rw [show splitTorusOneEquiv O (torusCharacter O 1 lowerWeightOne) =
       LaurentPolynomial.T (-1) by
-    simpa [lowerWeightOne, unitWeight] using
+    simpa [lowerWeightOne, unitWeight] using!
       (splitTorusOneEquiv_character p hp (-1))]
   exact ratioLaurentAlgHom_T_neg_one p hp
 
@@ -1272,7 +1272,7 @@ theorem ratioOneAxisMatrixUnit_entry (i j : Fin 2) :
   rw [ratioOneAxisMatrixUnit, Matrix.GeneralLinearGroup.map_apply,
     oneAxisMatrixUnit_entry]
   fin_cases i <;> fin_cases j
-  · simpa [oneAxisMatrix, upperWeightOne] using
+  · simpa [oneAxisMatrix, upperWeightOne] using!
       ratioAlgHom_upperCharacter p hp
   · simp [oneAxisMatrix]
   · simp [oneAxisMatrix]
@@ -1522,7 +1522,7 @@ theorem generated_by_torus_and_roots
   have hmem : Q a ∈ HPull.ideal.toIdeal := Ideal.mem_map_of_mem _ ha
   rw [hPullIdeal] at hmem
   have hzero : Q a = 0 := by
-    simpa only [Ideal.mem_bot] using hmem
+    simpa only [Ideal.mem_bot] using! hmem
   exact (integralAdjointQuotient_injective p hp)
     (hzero.trans (map_zero Q).symm)
 
@@ -1571,10 +1571,10 @@ theorem rootEmbedding_surjective
     (alpha : Fin 1 → ℤ) (halpha : alpha ∈ roots) :
     Function.Surjective (rootEmbedding p hp alpha halpha) := by
   by_cases h : alpha = upperWeightOne
-  · simpa [rootEmbedding, h] using upperRoot_surjective p hp
+  · simpa [rootEmbedding, h] using! upperRoot_surjective p hp
   · have halower : alpha = lowerWeightOne :=
       ((mem_roots_iff alpha).mp halpha).resolve_left h
-    simpa [rootEmbedding, h, halower] using lowerRoot_surjective p hp
+    simpa [rootEmbedding, h, halower] using! lowerRoot_surjective p hp
 
 theorem rootEmbedding_weight
     (alpha : Fin 1 → ℤ) (halpha : alpha ∈ roots) :
@@ -1584,11 +1584,11 @@ theorem rootEmbedding_weight
         (rootEmbedding p hp alpha halpha) := by
   by_cases h : alpha = upperWeightOne
   · subst alpha
-    simpa [rootEmbedding] using upperRoot_weight p hp
+    simpa [rootEmbedding] using! upperRoot_weight p hp
   · have halower : alpha = lowerWeightOne :=
       ((mem_roots_iff alpha).mp halpha).resolve_left h
     subst alpha
-    simpa [rootEmbedding, lowerWeightOne_ne_upperWeightOne] using
+    simpa [rootEmbedding, lowerWeightOne_ne_upperWeightOne] using!
       lowerRoot_weight p hp
 
 noncomputable def splitReductiveDatum :
@@ -1608,10 +1608,10 @@ noncomputable def splitReductiveDatum :
     apply generated_by_torus_and_roots p hp H hTorus
     · intro a ha
       have h := hRoots upperWeightOne (by simp [roots]) a ha
-      simpa [rootEmbedding] using h
+      simpa [rootEmbedding] using! h
     · intro a ha
       have h := hRoots lowerWeightOne (by simp [roots]) a ha
-      simpa [rootEmbedding, lowerWeightOne_ne_upperWeightOne] using h
+      simpa [rootEmbedding, lowerWeightOne_ne_upperWeightOne] using! h
 
 /-- The integral `PGL₂` is weakly (root-generation) reductive (`IsReductive`):
 it carries a weighted root-generation datum.  This is not SGA 3 reductivity. -/

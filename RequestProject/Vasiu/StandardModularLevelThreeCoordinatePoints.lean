@@ -44,9 +44,9 @@ def map (f : T →+* U) (p : CoordinatePoint T) : CoordinatePoint U where
   b := f p.b
   c := f p.c
   relation := by
-    simpa only [map_pow, map_add] using congrArg f p.relation
+    simpa only [map_pow, map_add] using! congrArg f p.relation
   denominator_isUnit := by
-    simpa only [map_mul, map_sub, map_pow, map_neg, map_ofNat, map_one] using
+    simpa only [map_mul, map_sub, map_pow, map_neg, map_ofNat, map_one] using!
       p.denominator_isUnit.map f
 
 @[simp] theorem map_b (f : T →+* U) (p : CoordinatePoint T) :
@@ -144,15 +144,15 @@ theorem coordinatePointEval_unique (p : CoordinatePoint T)
     (hb : f (bCoord R) = p.b) (hc : f (cCoord R) = p.c) :
     f = coordinatePointEval R p := by
   apply coordinateAlgHom_ext R
-  · simpa only [coordinatePointEval_bCoord] using hb
-  · simpa only [coordinatePointEval_cCoord] using hc
+  · simpa only [coordinatePointEval_bCoord] using! hb
+  · simpa only [coordinatePointEval_cCoord] using! hc
 
 /-- Extract the two coordinates of an algebra map. -/
 def coordinatePointOfAlgHom (f : CoordinateRing R →ₐ[R] T) : CoordinatePoint T where
   b := f (bCoord R)
   c := f (cCoord R)
   relation := by
-    simpa only [map_pow, map_add] using congrArg f (coord_relation R)
+    simpa only [map_pow, map_add] using! congrArg f (coord_relation R)
   denominator_isUnit := by
     simpa only [denominatorBase, smoothFactorBase, a1Base, a3Base, bCoord, cCoord,
       map_mul, map_sub, map_pow, map_neg, map_ofNat, map_one] using

@@ -83,7 +83,7 @@ theorem mul_right {p : ℕ} {hp : p.Prime} {N : ℕ}
     (hx : awayFromPIntegralMultiple p hp N x)
     (hy : y ∈ rationalAwayFromPIntegralSet p hp) :
     awayFromPIntegralMultiple p hp N (x * y) := by
-  simpa [mul_comm] using mul_left hy hx
+  simpa [mul_comm] using! mul_left hy hx
 
 theorem sum_fin_two {p : ℕ} {hp : p.Prime} {N : ℕ}
     {f : Fin 2 → RationalAwayFromPAdeleRing p hp}
@@ -111,7 +111,7 @@ theorem generalLinearTwoAwayFromPMatrixPrincipalCongruent_one
   change awayFromPIntegralMultiple p hp N
     ((if i = j then (1 : RationalAwayFromPAdeleRing p hp) else 0) -
       if i = j then 1 else 0)
-  simpa using AwayFromPIntegralMultiple.zero p hp N
+  simpa using! AwayFromPIntegralMultiple.zero p hp N
 
 theorem generalLinearTwoAwayFromPMatrixPrincipalCongruent_mul
     {p : ℕ} {hp : p.Prime} {N : ℕ}
@@ -425,7 +425,7 @@ noncomputable def standardModularCoverPrimeToPPrincipalLevel
 theorem standardModularCoverPrimeToPPrincipalLevel_isCompactOpen
     (p : ℕ) (hp : p.Prime) (c : ModularPrincipalLevelIndex p) :
     (standardModularCoverPrimeToPPrincipalLevel p hp c).IsCompactOpen := by
-  simpa [standardModularCoverPrimeToPPrincipalLevel] using
+  simpa [standardModularCoverPrimeToPPrincipalLevel] using!
     generalLinearTwoAwayFromPPrincipalLevel_isCompactOpen p hp c.1 c.ne_zero
 
 /-- Restriction from full finite adeles to the factors away from `p` is
@@ -540,7 +540,7 @@ noncomputable def standardModularCoverPrimeToPFiniteAdelicLevel
 theorem standardModularCoverPrimeToPFiniteAdelicLevel_isCompactOpen
     (p : ℕ) (hp : p.Prime) (c : ModularPrincipalLevelIndex p) :
     (standardModularCoverPrimeToPFiniteAdelicLevel p hp c).IsCompactOpen := by
-  simpa [standardModularCoverPrimeToPFiniteAdelicLevel] using
+  simpa [standardModularCoverPrimeToPFiniteAdelicLevel] using!
     generalLinearTwoPrimeToPAssembledPrincipalLevel_isCompactOpen
       p hp c.1 c.ne_zero
 

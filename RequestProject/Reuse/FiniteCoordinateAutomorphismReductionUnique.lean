@@ -15,6 +15,6 @@ theorem finiteCoordinateAutomorphismReduction_eq_of_readback
   have hh := (finiteCoordinateAutomorphismReduction_readback A B f l t U
     (((Pi.basisFun A l).prod (Pi.basisFun A t)) i)).symm.trans
       (h (((Pi.basisFun A l).prod (Pi.basisFun A t)) i))
-  simpa only [finiteCoordinateReduction_basis] using hh
+  simpa only [finiteCoordinateReduction_basis] using! hh
 
 end VasiuICM

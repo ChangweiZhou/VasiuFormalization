@@ -57,7 +57,7 @@ theorem associativity_at_common_stage
       _ = E.hom ≫ (mulFirstTwo pk m hm ≫ m ≫ tr) := by simp only [Category.assoc]
       _ = E.hom ≫ (q3 ≫ mulFirstTwo pj O.mul O.mul_hom ≫ O.mul) := congrArg (fun z => E.hom ≫ z) hfword.symm
       _ = _ := by
-        simpa only [Category.assoc] using congrArg
+        simpa only [Category.assoc] using! congrArg
           (fun z => z ≫ (mulFirstTwo pj O.mul O.mul_hom ≫ O.mul)) hcomp
   have hR : (E.hom ≫ mulLastTwo pk m hm ≫ m) ≫ tr =
       finiteCoefficientBaseChangeTransition p3 h ≫ O.groupLawRight (.inr true) := by
@@ -65,11 +65,11 @@ theorem associativity_at_common_stage
       _ = E.hom ≫ (mulLastTwo pk m hm ≫ m ≫ tr) := by simp only [Category.assoc]
       _ = E.hom ≫ (q3 ≫ mulLastTwo pj O.mul O.mul_hom ≫ O.mul) := congrArg (fun z => E.hom ≫ z) hlword.symm
       _ = _ := by
-        simpa only [Category.assoc] using congrArg
+        simpa only [Category.assoc] using! congrArg
           (fun z => z ≫ (mulLastTwo pj O.mul O.mul_hom ≫ O.mul)) hcomp
   have hbase : (E.hom ≫ mulFirstTwo pk m hm ≫ m) ≫ pk =
       (E.hom ≫ mulLastTwo pk m hm ≫ m) ≫ pk := by
-    simpa only [Category.assoc] using congrArg (fun z => E.hom ≫ z)
+    simpa only [Category.assoc] using! congrArg (fun z => E.hom ≫ z)
       ((mulFirstTwo_word_structure pk m hm).trans (mulLastTwo_word_structure pk m hm).symm)
   have hh := coefficient_stage_law_of_fixedModel_equality p0 p3 h
     (O.groupLawLeft (.inr true)) (O.groupLawRight (.inr true))

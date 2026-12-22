@@ -23,7 +23,7 @@ open ModularCurveShimura StandardModularEllipticLattice StandardModularPeriodWei
   apply finiteTypeDomain_eq_zero_of_all_algHom ℂ A
   intro f
   obtain ⟨z,hz,hx,hy⟩ := hreadback f
-  simpa only [map_sub,map_add,map_mul,map_pow,AlgHom.commutes,hx,hy] using
+  simpa only [map_sub,map_add,map_mul,map_pow,AlgHom.commutes,hx,hy] using!
     sub_eq_zero.mpr (positiveDiagonalPeriodTrace_on_target J d hd z hz)
 
 /-- Mapping this actual section equation to the original generic stalk does
@@ -39,7 +39,7 @@ not need a new assumption of analytic algebraicity or a field embedding. -/
     (g Y)^2 = (g X)^3 + g (algebraMap ℂ A
       (model (positiveDiagonalPeriodHodge J d hd)).a₄) * g X +
       g (algebraMap ℂ A (model (positiveDiagonalPeriodHodge J d hd)).a₆) := by
-  simpa only [map_add,map_mul,map_pow] using congrArg g
+  simpa only [map_add,map_mul,map_pow] using! congrArg g
     (periodTrace_regular_coordinate_equation J d hd A X Y hreadback)
 
 end VasiuICM.StandardModularPeriodUniformization

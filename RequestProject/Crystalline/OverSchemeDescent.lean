@@ -88,10 +88,10 @@ theorem descend (hc : IsOverCover c) (g : W ⟶ T)
   set P₂ : Z ⟶ W := Over.homMk p₂ h₂ with hP₂
   have hPc : P₁ ≫ c = P₂ ≫ c := by
     apply Over.OverMorphism.ext
-    simpa [hP₁, hP₂] using hcond
+    simpa [hP₁, hP₂] using! hcond
   have hPg := hg P₁ P₂ hPc
   have hcocycle : p₁ ≫ g.left = p₂ ≫ g.left := by
-    simpa [hP₁, hP₂] using congrArg CommaMorphism.left hPg
+    simpa [hP₁, hP₂] using! congrArg CommaMorphism.left hPg
   obtain ⟨f₀, hf₀⟩ :=
     VasiuICM.FpqcDescent.exists_descent_of_general_target c.left g.left hcocycle
   have hover : f₀ ≫ T.hom = Y.hom := by
@@ -99,11 +99,11 @@ theorem descend (hc : IsOverCover c) (g : W ⟶ T)
     rw [← Category.assoc, hf₀, Over.w g, ← hW]
   refine ⟨Over.homMk f₀ hover, ?_, ?_⟩
   · apply Over.OverMorphism.ext
-    simpa using hf₀
+    simpa using! hf₀
   · intro f' hf'
     refine hc.eq_of_comp_eq (hf'.trans ?_)
     apply Over.OverMorphism.ext
-    simpa using hf₀.symm
+    simpa using! hf₀.symm
 
 /-- **Base change of an affine fpqc cover.**
 
@@ -126,7 +126,7 @@ theorem baseChange {W Y Z : Over S} {c : W ⟶ Y} (hc : IsOverCover c) (h : Z �
   · exact MorphismProperty.pullback_fst (P := @Flat) _ _ hc.flat
   · exact MorphismProperty.pullback_fst (P := @Surjective) _ _ hc.surjective
   · apply Over.OverMorphism.ext
-    simpa using hcond.symm
+    simpa using! hcond.symm
 
 /-- Covers are stable under composition. -/
 theorem comp {W Y Z : Over S} {c : W ⟶ Y} {d : Y ⟶ Z} (hc : IsOverCover c)

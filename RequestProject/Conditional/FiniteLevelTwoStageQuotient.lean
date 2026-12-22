@@ -67,7 +67,7 @@ theorem IsFiniteLevelQuotient.transportIso {ρ : HeckeAction Γ f} {H : Subgroup
     · intro k' hk'
       refine huniq k' ?_
       have hcomp := congrArg (fun z => e.inv ≫ z) hk'
-      simpa using hcomp
+      simpa using! hcomp
 
 /-- **The two-stage quotient of [Va3, §3.4.5] has the expected universal
 property.**

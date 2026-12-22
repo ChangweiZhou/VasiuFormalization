@@ -24,7 +24,7 @@ lemma chartSubopenPolynomialMap_etale (K : Type u) [Field K]
     (Proj.isAffineOpen_basicOpen _ _ (Xc_mem i) one_pos) hVa
     (show V ≤ (𝟙 (P1Proj K)) ⁻¹ᵁ Proj.basicOpen (P1Grading K) (Xc i) from hV)
   have hr' : ((P1Proj K).presheaf.map (homOfLE hV).op).hom.Etale := by
-    simpa only [Scheme.Hom.appLE,Scheme.Hom.id_app,Category.id_comp] using hr
+    simpa only [Scheme.Hom.appLE,Scheme.Hom.id_app,Category.id_comp] using! hr
   exact RingHom.Etale.stableUnderComposition _ _
     (RingHom.Etale.of_bijective (chartPolynomialRingEquiv K i j hij).bijective) hr'
 

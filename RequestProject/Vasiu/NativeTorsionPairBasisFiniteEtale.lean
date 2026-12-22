@@ -21,7 +21,7 @@ theorem torsionPairBasisIdeal_range_subset :
   rw [Scheme.Opens.range_ι]
   apply G.torsionPair_range_subset_basisLocus n (G.torsionPairBasisIdeal n).subschemeι
   apply (G.torsionPairBasisIdeal_comap_iff n _).mp
-  simpa only [Category.id_comp] using
+  simpa only [Category.id_comp] using!
     AnthropicBasisRepresentationAux.comap_comp_subschemeι_eq_bot
       (G.torsionPairBasisIdeal n) (𝟙 _)
 

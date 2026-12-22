@@ -24,7 +24,7 @@ variable {K : Type} [Field K] (f : CoordinateRing R →+* K)
 theorem distinguishedFibreFirst_nonsingular :
     ((universalCurve R).map f).toAffine.Nonsingular 0 0 := by
   rw [← WeierstrassCurve.Affine.equation_iff_nonsingular]
-  simpa only [map_zero] using (firstLevelPoint_onCurve R).map f
+  simpa only [map_zero] using! (firstLevelPoint_onCurve R).map f
 
 theorem distinguishedFibreSecond_nonsingular :
     ((universalCurve R).map f).toAffine.Nonsingular
@@ -137,7 +137,7 @@ theorem distinguishedFibreSecond_notMem_zmultiples :
     distinguishedFibreSecond R f ∉ AddSubgroup.zmultiples (distinguishedFibreFirst R f) := by
   intro hmem
   have h3 : (3 : ℤ) • distinguishedFibreFirst R f = 0 := by
-    simpa only [natCast_zsmul] using distinguishedFibreFirst_three R f
+    simpa only [natCast_zsmul] using! distinguishedFibreFirst_three R f
   rcases eq_zero_or_eq_or_eq_neg_of_mem_zmultiples h3 hmem with h | h | h
   · exact Point.some_ne_zero _ h
   · have hx : f (cCoord R) = 0 := by
@@ -184,13 +184,13 @@ def distinguishedFibreCoefficientMap :
 theorem distinguishedFibreCoefficientMap_natCast (m n : ℕ) :
     distinguishedFibreCoefficientMap R f ((m : ZMod 3), (n : ZMod 3)) =
       m • distinguishedFibreFirst R f + n • distinguishedFibreSecond R f := by
-  simpa only [Int.cast_natCast, natCast_zsmul] using
+  simpa only [Int.cast_natCast, natCast_zsmul] using!
     distinguishedFibreCoefficientMap_intCast R f (m : ℤ) (n : ℤ)
 
 theorem distinguishedFibreCoefficientMap_val (p : ZMod 3 × ZMod 3) :
     distinguishedFibreCoefficientMap R f p =
       p.1.val • distinguishedFibreFirst R f + p.2.val • distinguishedFibreSecond R f := by
-  simpa only [ZMod.natCast_zmod_val, Prod.mk.eta] using
+  simpa only [ZMod.natCast_zmod_val, Prod.mk.eta] using!
     distinguishedFibreCoefficientMap_natCast R f p.1.val p.2.val
 
 theorem distinguishedFibreCoefficientMap_injective :
@@ -211,7 +211,7 @@ theorem distinguishedFibreCoefficientMap_three (p : ZMod 3 × ZMod 3) :
     intro a
     rw [nsmul_eq_mul, ZMod.natCast_self, zero_mul]
   have h3 : (3 : ℕ) • p = 0 :=
-    Prod.ext (by simpa using hz p.1) (by simpa using hz p.2)
+    Prod.ext (by simpa using! hz p.1) (by simpa using! hz p.2)
   rw [← map_nsmul, h3, map_zero]
 
 

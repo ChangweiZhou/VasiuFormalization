@@ -112,7 +112,7 @@ theorem exists_identity_stalk_differential_frame_on_chart
   change Φ 1 = L (Q.symm ωU)
   calc
     Φ 1 = bR 0 := by
-      simpa only [Module.Basis.singleton_apply, Equiv.refl_apply] using
+      simpa only [Module.Basis.singleton_apply, Equiv.refl_apply] using!
         (Module.Basis.equiv_apply (Module.Basis.singleton (Fin 1) R)
           (0 : Fin 1) bR (Equiv.refl (Fin 1)))
     _ = L (b 0) := b.ofIsLocalizedModule_apply R p.primeCompl L 0

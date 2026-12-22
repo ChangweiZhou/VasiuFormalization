@@ -46,14 +46,14 @@ theorem specModule_basicRestriction_isLocalizedModule
       refine ⟨n, y, ?_⟩
       change (Spec R).presheaf.map (homOfLE hO).op (a ^ n) • x =
         M.presheaf.map (homOfLE hO).op y at hy
-      simpa only [map_pow] using hy.symm
+      simpa only [map_pow] using! hy.symm
     · intro x hx
       have hz : originalModuleBasicRestriction M a x =
           originalModuleBasicRestriction M a 0 := by
-        simpa only [map_zero] using hx
+        simpa only [map_zero] using! hx
       obtain ⟨⟨_, n, rfl⟩, hn⟩ := IsLocalizedModule.exists_of_eq
         (S := Submonoid.powers a) (f := originalModuleBasicRestriction M a) hz
-      exact ⟨n, by simpa using hn⟩
+      exact ⟨n, by simpa using! hn⟩
   obtain ⟨hnum, hker⟩ := hclear (PrimeSpectrum.basicOpen r) le_top
     (basicOpen_eq_of_affine r)
   have hcoeff : (Spec R).presheaf.map
@@ -70,7 +70,7 @@ theorem specModule_basicRestriction_isLocalizedModule
     change algebraMap R Γ(Spec R, PrimeSpectrum.basicOpen r) (r ^ n) • x =
       M.presheaf.map (homOfLE (show PrimeSpectrum.basicOpen r ≤ ⊤ from le_top)).op y
     rw [map_pow]
-    simpa only [hcoeff] using hy.symm
+    simpa only [hcoeff] using! hy.symm
   · intro x y hxy
     change Γ(M, ⊤) at x y
     have hz : M.presheaf.map

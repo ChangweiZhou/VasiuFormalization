@@ -85,8 +85,8 @@ theorem identityComplement_cubicChartOriginalSectionMap_injective_of_normalForms
     (A.identityDivisorOffIdentityCoordinate 3 W (fun _ h => h) y)
   · intro r
     exact DFunLike.congr_fun hC r
-  · simpa only [Matrix.cons_val_one] using hcoords 1
-  · simpa only [Matrix.cons_val_fin_one] using hcoords 2
+  · simpa only [Matrix.cons_val_one] using! hcoords 1
+  · simpa only [Matrix.cons_val_fin_one] using! hcoords 2
   · exact hind
 
 end VasiuICM.AbelianSchemeCore

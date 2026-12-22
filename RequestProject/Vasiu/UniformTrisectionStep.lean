@@ -143,7 +143,7 @@ theorem rad_isUnit_tri :
 
 omit hw hR in
 theorem three_isUnit_tri1 : IsUnit (3 : Tri1 YR) := by
-  simpa using h3.map (algebraMap B (Tri1 YR))
+  simpa using! h3.map (algebraMap B (Tri1 YR))
 
 
 /-- **The trisection algebra is étale over `B`.** -/

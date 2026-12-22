@@ -45,6 +45,6 @@ theorem idealNormalRepresentation_exists_correction
     abel
   · intro v
     change f0 v + δ v - f0 v ∈ K
-    simpa only [add_sub_cancel_left] using hδ v
+    simpa only [add_sub_cancel_left] using! hδ v
 
 end VasiuICM

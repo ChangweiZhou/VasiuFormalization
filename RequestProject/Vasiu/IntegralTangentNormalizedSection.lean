@@ -38,7 +38,7 @@ lemma tangentNormalizedZeroEquation (a b : R) :
         (integralTangentChange_baseChange_curve_eq W x s y a b h)).hom =
       affineAlgSection (W.baseChange K) f := by
   apply projectiveVariableChangeIsoOfCurveEq_section
-  · simpa [affineEquationAlgHom_X, integralTangentChange, VariableChange.map] using hx
+  · simpa [affineEquationAlgHom_X, integralTangentChange, VariableChange.map] using! hx
   · simpa [affineEquationAlgHom_X, affineEquationAlgHom_Y,
       integralTangentChange, VariableChange.map] using hy
 

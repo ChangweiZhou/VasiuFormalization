@@ -27,9 +27,9 @@ theorem negativeLaurentWeights_finite (N : ℕ) (d : ℤ) :
         intro j hj
         by_cases hji : j = i
         · simp [hji]
-        · simpa [hji] using (le_of_lt (he.1 j))
+        · simpa [hji] using! (le_of_lt (he.1 j))
       _ = e i := by simp
-  have hlo : d ≤ e i := by simpa only [he.2] using hsum
+  have hlo : d ≤ e i := by simpa only [he.2] using! hsum
   have hhi := he.1 i
   exact ⟨hlo,by omega⟩
 

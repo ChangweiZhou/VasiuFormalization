@@ -41,7 +41,7 @@ private theorem universal_point_product (G : AffineGroupHopf.{0, 0} ℝ) :
         Points.ofAlgHom (Algebra.TensorProduct.includeRight :
           G.Coord →ₐ[ℝ] G.Coord ⊗[ℝ] G.Coord)) =
       Bialgebra.comulAlgHom ℝ G.Coord := by
-  simpa only [AlgHom.comp_id, Algebra.TensorProduct.map_id, AlgHom.id_comp] using
+  simpa only [AlgHom.comp_id, Algebra.TensorProduct.map_id, AlgHom.id_comp] using!
     tensor_pair_point_product G (AlgHom.id ℝ G.Coord)
 
 /-- The actual pullback on coordinate rings of conjugation by a real target point. -/
@@ -83,7 +83,7 @@ private theorem realConjugateCoord_counit (t : T.Points ℝ)
   apply AlgHom.ext
   intro x
   have hx := congrArg (fun p : T.Points ℝ => p x) h
-  simpa using hx
+  simpa using! hx
 
 private theorem realConjugateCoord_comul (t : T.Points ℝ)
     (f : AffineGroupHopf.Hom S T) :

@@ -165,7 +165,7 @@ theorem isRegularLocalRing_atPrime_of_smooth_over_regular
         have : algebraMap O A o - y ∈ p.map (algebraMap O A) :=
           Ideal.Quotient.eq.1 hyeq.symm
         have h2 : algebraMap O A o - y ∈ q := hIq this
-        simpa using q.add_mem h2 hy
+        simpa using! q.add_mem h2 hy
       exact hmem'
     · intro hmem
       have halg : algebraMap (O ⧸ p) (A ⧸ p.map (algebraMap O A)) (Ideal.Quotient.mk p o)

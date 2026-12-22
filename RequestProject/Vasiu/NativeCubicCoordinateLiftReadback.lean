@@ -30,9 +30,9 @@ variable {K A B : Type u} [CommRing K] [CommRing A] [CommRing B]
     e.comp (negationAffineLift W b x y h) = negationAffineLift W c X Y H := by
   apply affineCoordinateRingHom_ext W
   · intro a
-    simpa only [RingHom.comp_apply,negationAffineLift_base] using RingHom.congr_fun hb a
-  · simpa only [RingHom.comp_apply,negationAffineLift_X] using hx
-  · simpa only [RingHom.comp_apply,negationAffineLift_Y] using hy
+    simpa only [RingHom.comp_apply,negationAffineLift_base] using! RingHom.congr_fun hb a
+  · simpa only [RingHom.comp_apply,negationAffineLift_X] using! hx
+  · simpa only [RingHom.comp_apply,negationAffineLift_Y] using! hy
 
  theorem coordinateLift_point_readback (W : WeierstrassCurve K)
     (b : K →+* A) (e : A →+* K) (x y : A) {X Y : K}
@@ -43,7 +43,7 @@ variable {K A B : Type u} [CommRing K] [CommRing A] [CommRing B]
         (affinePointToSection W (.some H)).val := by
   rw [← Category.assoc,← Spec.map_comp,← CommRingCat.ofHom_comp]
   rw [coordinateLift_comp_readback W b (RingHom.id K) e x y X Y h
-    (by simpa using H.1) hb hx hy]
+    (by simpa using! H.1) hb hx hy]
   rfl
 
 end VasiuICM.WeierstrassCubic

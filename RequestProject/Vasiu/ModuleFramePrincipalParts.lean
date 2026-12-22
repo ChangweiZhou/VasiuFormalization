@@ -32,7 +32,7 @@ def frameSelfEquiv (η : Γ(M, U)) (hη : IsFrameOn η U) :
       rw [hid]
       change M.presheaf.map (𝟙 (op U)) η = η
       exact ConcreteCategory.congr_hom (M.presheaf.map_id (op U)) η
-    simpa only [hr] using h)
+    simpa only [hr] using! h)
 
 /-- Frame coordinates compute the cokernel of the literal evaluated map. -/
 def unitMapPrincipalPartsEquiv

@@ -33,7 +33,7 @@ theorem localCompletion_maximalIdeal_smul_ne_top :
     trivial
   have hz := localCompletion_maximalIdeal_smul_le_evalOne_ker H hone
   change AdicCompletion.evalOneₐ (maximalIdeal H) 1 = 0 at hz
-  exact one_ne_zero (by simpa only [map_one] using hz)
+  exact one_ne_zero (by simpa only [map_one] using! hz)
 
 /-- Flat completion over a local ring is faithfully flat, proved from the
 original maximal-ideal-adic inverse limit and its residue evaluation. -/

@@ -303,11 +303,11 @@ theorem coordinateRing_ringHom_ext
         f.comp (algebraMap ℚ CoordinateRing) =
           g.comp (algebraMap ℚ CoordinateRing) :=
       Subsingleton.elim _ _
-    simpa using DFunLike.congr_fun hq q
+    simpa using! DFunLike.congr_fun hq q
   · intro i
     fin_cases i
-    · simpa [b, bBase] using hb
-    · simpa [c, cBase] using hc
+    · simpa [b, bBase] using! hb
+    · simpa [c, cBase] using! hc
 
 end
 end StandardModularFineLevelThreeScheme
@@ -329,7 +329,7 @@ private theorem fibre_admissible (phi : CoordinateRing →ₐ[ℚ] ℂ) :
     rw [← a1_cube_sub_27_a3]
     simp [a1_formula, h3, paramSmoothFactor, map_ofNat]
   refine ⟨?_, fibre_c_ne_zero (phi : CoordinateRing →+* ℂ), ?_, ?_⟩
-  · simpa using congrArg phi coordinate_relation
+  · simpa using! congrArg phi coordinate_relation
   · rw [← h3]
     exact fibre_a3_ne_zero (phi : CoordinateRing →+* ℂ)
   · rw [← hs]
@@ -345,8 +345,8 @@ theorem classifyingMap_unique (phi psi : CoordinateRing →ₐ[ℚ] ℂ)
     (h1x' : variableChangeX V' x1 = psi c) (h1y' : variableChangeY V' x1 y1 = psi (b+c)) :
     phi = psi := by
   obtain ⟨hb,hc⟩ := param_eq_of_variableChange (fibre_admissible phi)
-    (hV.trans (fibre_param phi)) h0x h0y h1x (by simpa using h1y)
-    (hV'.trans (fibre_param psi)) h0x' h0y' h1x' (by simpa using h1y')
+    (hV.trans (fibre_param phi)) h0x h0y h1x (by simpa using! h1y)
+    (hV'.trans (fibre_param psi)) h0x' h0y' h1x' (by simpa using! h1y')
   have hh := coordinateRing_ringHom_ext (phi : CoordinateRing →+* ℂ)
     (psi : CoordinateRing →+* ℂ) hb.symm hc.symm
   exact AlgHom.ext fun t => DFunLike.congr_fun hh t

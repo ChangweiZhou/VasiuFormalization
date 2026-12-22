@@ -49,6 +49,6 @@ theorem normalOriginalSourceTensorDivided_span
   have he : E v ∈ Submodule.span B (Set.range DN) := by rw [hgen]; trivial
   have hm := hle he
   change E.symm (E v) ∈ Submodule.span B (Set.range DB) at hm
-  simpa only [LinearEquiv.symm_apply_apply] using hm
+  simpa only [LinearEquiv.symm_apply_apply] using! hm
 
 end VasiuICM

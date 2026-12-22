@@ -43,13 +43,13 @@ def diagUnit {R : Type} [CommRing R] (u : Rˣ) :
     rw [show (fun i => ![(u : R), 1] i * ![((u⁻¹ : Rˣ) : R), 1] i) = fun _ => (1 : R) by
       funext i
       fin_cases i <;> simp]
-    simpa using (Matrix.diagonal_one (n := Fin 2) (α := R))
+    simpa using! (Matrix.diagonal_one (n := Fin 2) (α := R))
   inv_val := by
     rw [Matrix.diagonal_mul_diagonal]
     rw [show (fun i => ![((u⁻¹ : Rˣ) : R), 1] i * ![(u : R), 1] i) = fun _ => (1 : R) by
       funext i
       fin_cases i <;> simp]
-    simpa using (Matrix.diagonal_one (n := Fin 2) (α := R))
+    simpa using! (Matrix.diagonal_one (n := Fin 2) (α := R))
 
 @[simp] theorem det_diagUnit {R : Type} [CommRing R] (u : Rˣ) :
     Matrix.det (diagUnit u : Matrix (Fin 2) (Fin 2) R) = (u : R) := by
@@ -101,11 +101,11 @@ theorem exists_rational_mul_integralUnit (u : RationalFiniteAdeleRingˣ) :
     Matrix.det ((k⁻¹ : GeneralLinearTwoFiniteAdeleMatrixGroup) :
       Matrix (Fin 2) (Fin 2) RationalFiniteAdeleRing), ?_, ?_⟩, ?_, ?_, ?_⟩
   · rw [← Matrix.det_mul, ← Matrix.GeneralLinearGroup.coe_mul, mul_inv_cancel]
-    simpa using (Matrix.det_one (n := Fin 2) (R := RationalFiniteAdeleRing))
+    simpa using! (Matrix.det_one (n := Fin 2) (R := RationalFiniteAdeleRing))
   · rw [← Matrix.det_mul, ← Matrix.GeneralLinearGroup.coe_mul, inv_mul_cancel]
-    simpa using (Matrix.det_one (n := Fin 2) (R := RationalFiniteAdeleRing))
+    simpa using! (Matrix.det_one (n := Fin 2) (R := RationalFiniteAdeleRing))
   · exact det_mem_integralSet_of_integral hk
-  · exact det_mem_integralSet_of_integral ⟨hk.2, by simpa using hk.1⟩
+  · exact det_mem_integralSet_of_integral ⟨hk.2, by simpa using! hk.1⟩
   · have hq : Matrix.det ((rationalMatrixToFiniteAdeles q :
         FiniteAdeleMatrixGL2) : Matrix (Fin 2) (Fin 2) RationalFiniteAdeleRing) =
         algebraMap ℚ RationalFiniteAdeleRing

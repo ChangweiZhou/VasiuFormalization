@@ -18,7 +18,7 @@ private theorem identity_chart_sections_isField {K : Type u} [Field K]
   have hVtop : V.1 = ⊤ := by
     apply top_unique
     intro x hx
-    simpa only [Subsingleton.elim x s] using hs
+    simpa only [Subsingleton.elim x s] using! hs
   rw [hVtop]
   exact isField_of_isIntegral_of_subsingleton (Spec (CommRingCat.of K))
 

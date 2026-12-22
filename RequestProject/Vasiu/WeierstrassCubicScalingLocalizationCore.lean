@@ -36,7 +36,7 @@ private theorem mapAway_mk (s : R) (t : S) (hst : f s = t)
       (HomogeneousLocalization.mk ⟨n, a, ⟨s ^ i, hi⟩, ⟨i, rfl⟩⟩) =
         HomogeneousLocalization.mk (𝒜 := ℬ) (x := Submonoid.powers t)
           ⟨n, ⟨f a, hf _ _ a.property⟩,
-            ⟨t ^ i, by simpa only [map_pow, hst] using hf _ _ hi⟩,
+            ⟨t ^ i, by simpa only [map_pow, hst] using! hf _ _ hi⟩,
             ⟨i, rfl⟩⟩ := by
   rw [mapAway, HomogeneousLocalization.map_mk]
   apply congrArg HomogeneousLocalization.mk
@@ -68,7 +68,7 @@ private theorem naturality_mk {d : ℕ} (s r : R) (t v : S)
         (awayMap 𝒜 hdeg (rfl : s * r = s * r)
           (HomogeneousLocalization.mk ⟨n, a, ⟨s ^ i, hi⟩, ⟨i, rfl⟩⟩)) =
       awayMap ℬ
-        (show v ∈ ℬ d from by simpa only [hr] using hf _ _ hdeg)
+        (show v ∈ ℬ d from by simpa only [hr] using! hf _ _ hdeg)
         (rfl : t * v = t * v)
         (mapAway 𝒜 ℬ f hf s t hs
           (HomogeneousLocalization.mk ⟨n, a, ⟨s ^ i, hi⟩, ⟨i, rfl⟩⟩)) := by
@@ -86,7 +86,7 @@ theorem mapAway_comp_awayMap {d : ℕ} (s r : R) (t v : S)
     (mapAway 𝒜 ℬ f hf (s * r) (t * v) (by rw [map_mul, hs, hr])).comp
         (awayMap 𝒜 hdeg (rfl : s * r = s * r)) =
       (awayMap ℬ
-        (show v ∈ ℬ d from by simpa only [hr] using hf _ _ hdeg)
+        (show v ∈ ℬ d from by simpa only [hr] using! hf _ _ hdeg)
         (rfl : t * v = t * v)).comp (mapAway 𝒜 ℬ f hf s t hs) := by
   apply RingHom.ext
   intro x

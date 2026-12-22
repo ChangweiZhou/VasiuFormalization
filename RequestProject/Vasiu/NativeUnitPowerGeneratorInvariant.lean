@@ -13,7 +13,7 @@ theorem torsion_unit_power_inverse {G : Type*} [Group G] (n : ℕ) [NeZero n]
     (a^u.val.val)^((u⁻¹).val.val) = a := by
   have hm : (u.val.val * (u⁻¹).val.val) % n = 1 % n := by
     have h := congrArg ZMod.val (Units.mul_inv u)
-    simpa only [ZMod.val_mul,ZMod.val_one_eq_one_mod] using h
+    simpa only [ZMod.val_mul,ZMod.val_one_eq_one_mod] using! h
   rw [← pow_mul,pow_eq_pow_mod _ ha,hm,← pow_eq_pow_mod 1 ha,pow_one]
 
 namespace CommGroupSchemeOver

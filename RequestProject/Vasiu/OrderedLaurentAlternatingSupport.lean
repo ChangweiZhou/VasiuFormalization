@@ -17,7 +17,7 @@ theorem orderedLaurentAlternatingExtension_supported
   classical
   intro v hv
   obtain ⟨k,hk,hkv⟩ : ∃ k, e k < 0 ∧ k ∉ Set.range v := by
-    simpa only [LaurentWeightAdmissible,not_forall,Classical.not_imp,exists_prop] using hv
+    simpa only [LaurentWeightAdmissible,not_forall,Classical.not_imp,exists_prop] using! hv
   change (exteriorPower.alternatingMapLinearEquiv.symm
     (((Pi.basisFun R (Fin N)).exteriorPower m).constr R a))
       (fun i => Pi.basisFun R (Fin N) (v i)) = 0

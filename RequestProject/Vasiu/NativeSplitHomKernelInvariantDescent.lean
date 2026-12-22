@@ -42,7 +42,7 @@ theorem splitHomKernel_invariant_congruence
   have hmap : v ≫ C.f i = u ≫ k := C.pullbackHom_map k i
   have hd : v ≫ (P i).val = u ≫ (x*y⁻¹).left := by
     have h := congrArg (fun a => a ≫ pullback.fst φ.left H.one) hmap
-    simpa only [Category.assoc, hi, hk] using h
+    simpa only [Category.assoc, hi, hk] using! h
   have hbase : v = u ≫ U.hom := by
     have hP : (P i).val ≫ G.hom = 𝟙 (Spec (CommRingCat.of R)) :=
       (P i).property
@@ -64,7 +64,7 @@ theorem splitHomKernel_invariant_congruence
     (j ≫ x) (j ≫ y) hdloc
   change (u ≫ x.left) ≫ f = (u ≫ y.left) ≫ f at hlocal
   change u ≫ (x.left ≫ f) = u ≫ (y.left ≫ f)
-  simpa only [Category.assoc] using hlocal
+  simpa only [Category.assoc] using! hlocal
 
 
 include he in
@@ -78,7 +78,7 @@ theorem splitHomKernel_invariant_cocycle
       (pullback.condition (f := φ.left) (g := φ.left))
     change (a ≫ φ.left) ≫ H.hom = (b ≫ φ.left) ≫ H.hom at h
     have hφ : φ.left ≫ H.hom = G.hom := φ.w
-    simpa only [Category.assoc, hφ] using h
+    simpa only [Category.assoc, hφ] using! h
   let U := Over.mk (a ≫ G.hom)
   let x : U ⟶ G.overObj := Over.homMk a rfl
   let y : U ⟶ G.overObj := Over.homMk b hab.symm

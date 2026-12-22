@@ -63,7 +63,7 @@ theorem projectiveIdealLaurentOverlap_mem_iff_fullIdeal
         (MvPolynomial.isHomogeneous_X_pow i (d a))
       rw [map_pow] at hpw
       have hm := SetLike.GradedMul.mul_mem (x.property a) hpw
-      simpa only [sub_add_cancel] using hm
+      simpa only [sub_add_cancel] using! hm
     let c : κ → partialLaurentWeightComponent N J R 0 := fun a => ⟨_,hc a⟩
     have hs : ∑ a, c a * H a = y := by
       apply Subtype.ext

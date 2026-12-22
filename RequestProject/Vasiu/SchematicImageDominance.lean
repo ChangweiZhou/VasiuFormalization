@@ -19,7 +19,7 @@ theorem schematicImage_ker_eq_bot : f.toImage.ker = ⊥ := by
   apply Scheme.IdealSheafData.ext
   funext U
   rw [Scheme.Hom.ker_apply]
-  simpa using ((RingHom.injective_iff_ker_eq_bot (f.toImage.app U.1).hom).mp (schematicImage_app_injective f U.1))
+  simpa using! ((RingHom.injective_iff_ker_eq_bot (f.toImage.app U.1).hom).mp (schematicImage_app_injective f U.1))
 
 theorem schematicImage_isSchemeTheoreticallyDominant :
     IsSchemeTheoreticallyDominant f.toImage :=

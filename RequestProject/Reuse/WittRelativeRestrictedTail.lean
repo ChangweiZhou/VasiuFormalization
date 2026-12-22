@@ -52,7 +52,7 @@ theorem wittRelativeRestrictedTail_locally_nilpotent (z : J) :
   apply WittVector.ext
   intro n
   rw [wittRelativeRestrictedTail_iterate_coeff]
-  simpa only [Submodule.coe_zero, WittVector.zero_coeff] using hN (n+N) (Nat.le_add_left _ _)
+  simpa only [Submodule.coe_zero, WittVector.zero_coeff] using! hN (n+N) (Nat.le_add_left _ _)
 
 variable (R : Type*) [CommRing R] (s : R →+* WittVector p A) (τ : R →+* R)
   (hτ : ∀ r : R, s (τ r) = WittVector.frobenius (s r))

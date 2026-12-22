@@ -46,14 +46,14 @@ theorem group_cases (g : G) : g = 1 ∨ g = sigma R := by
   rw [ho, Finset.mem_range] at hn
   have hn' : n = 0 ∨ n = 1 := by omega
   rcases hn' with rfl | rfl
-  · left; apply Subtype.ext; simpa using he.symm
-  · right; apply Subtype.ext; simpa [sigma] using he.symm
+  · left; apply Subtype.ext; simpa using! he.symm
+  · right; apply Subtype.ext; simpa [sigma] using! he.symm
 
 theorem rootDifference_unit (h3 : IsUnit (3 : R)) : IsUnit (2*z+1) := by
   have hs : (2*z+1)^2 = -(3 : A) := by
     linear_combination 4 * root_relation R
   have hu : IsUnit (-(3 : A)) := by
-    simpa only [map_ofNat] using (h3.map (algebraMap R A)).neg
+    simpa only [map_ofNat] using! (h3.map (algebraMap R A)).neg
   apply (isUnit_pow_iff (by decide : 2 ≠ 0)).mp
   rw [hs]
   exact hu
@@ -95,7 +95,7 @@ theorem cyclotomic_torsor (h3 : IsUnit (3 : R)) :
       calc
         b = b*((2*z+1)*(↑(u⁻¹) : A)) := by rw [hinv, mul_one]
         _ = 0 := by rw [← mul_assoc, hb0, zero_mul]
-    have ha : a = 0 := by simpa [hb] using h1
+    have ha : a = 0 := by simpa [hb] using! h1
     simp [ha,hb]
   · intro y
     let b : A := (y 1-y (sigma R)) * (↑(u⁻¹) : A)
@@ -222,7 +222,7 @@ instance modularExtension_isDomain (p : ℕ) (hp : p.Prime) :
 theorem modular_three_unit (p : ℕ) (hp : p.Prime) (h : 5 ≤ p) :
     IsUnit (3 : (basePrime p hp).localRing) := by
   apply (isUnit_map_iff (modularBasePrimeRingEquiv p hp) (3 : _)).mp
-  simpa only [map_ofNat] using integral_three_unit p hp h
+  simpa only [map_ofNat] using! integral_three_unit p hp h
 
 def modularCyclotomicGaloisBase (p : ℕ) (hp : p.Prime) (h : 5 ≤ p) :
     Va3FiniteGaloisBase (basePrime p hp).localRing :=

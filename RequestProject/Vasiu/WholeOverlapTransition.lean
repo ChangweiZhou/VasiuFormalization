@@ -45,7 +45,7 @@ theorem exists_wholeOverlapTransition (K : Type u) [Field K]
       resO (g.preimage_mono (show U₀ K ⊓ U₁ K ≤ U₁ K from inf_le_right))
         ((b₁.reindex d) k) := by
     intro k
-    simpa only [Module.Basis.reindex_apply] using he₁ (d.symm k)
+    simpa only [Module.Basis.reindex_apply] using! he₁ (d.symm k)
   refine ⟨d,e₀,e₁.reindex d,he₀,he₁',?_,?_,?_,?_⟩
   · exact e₀.toMatrix_mul_toMatrix_flip (e₁.reindex d)
   · exact (e₁.reindex d).toMatrix_mul_toMatrix_flip e₀

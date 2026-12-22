@@ -74,7 +74,7 @@ theorem iso_comp {X X' A : C} {tau : X ⟶ X} {q : X ⟶ A} (hq : IsQuotientBy t
   intro Z h hh
   have hinv : tau ≫ (i.inv ≫ h) = i.inv ≫ h := by
     have := congrArg (fun z => i.inv ≫ z) hh
-    simpa [Category.assoc] using this
+    simpa [Category.assoc] using! this
   obtain ⟨k, hk, huniq⟩ := hq Z (i.inv ≫ h) hinv
   refine ⟨k, ?_, ?_⟩
   · show (i.hom ≫ q) ≫ k = h

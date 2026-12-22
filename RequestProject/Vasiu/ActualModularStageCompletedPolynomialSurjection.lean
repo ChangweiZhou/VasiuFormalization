@@ -48,7 +48,7 @@ theorem actualModularStageCompletion_exists_completedPolynomialSurjection
   let y := algebraMap L C (finiteStageCoefficientLocalMap (basePrime p hp).localRing i Q yc)
   have hy : maximalIdeal C = Ideal.span {(p : C), y} := hf.2.1
   have hm : maximalIdeal C = Ideal.span {ι (p : WittVector p (ResidueField C)), y} := by
-    simpa only [map_natCast] using hy
+    simpa only [map_natCast] using! hy
   have hs : Function.Surjective ((residue C).comp ι) := by
     exact Eq.mpr (congrArg (fun f : WittVector p (ResidueField C) →+* ResidueField C =>
       Function.Surjective f) hres) (WittVector.constantCoeff_surjective p)

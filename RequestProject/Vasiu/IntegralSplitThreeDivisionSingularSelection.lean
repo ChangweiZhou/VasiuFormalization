@@ -23,9 +23,9 @@ theorem exists_singular_residue_listed_point (W : WeierstrassCurve R) [W.IsShort
     constructor <;> simp [WeierstrassCurve.map, W.a₁_of_isShortNF,
       W.a₂_of_isShortNF, W.a₃_of_isShortNF]
   have h2f : (2 : IsLocalRing.ResidueField R) ≠ 0 := by
-    simpa only [map_natCast] using (h2.map f).ne_zero
+    simpa only [map_natCast] using! (h2.map f).ne_zero
   have h3f : (3 : IsLocalRing.ResidueField R) ≠ 0 := by
-    simpa only [map_natCast] using (h3.map f).ne_zero
+    simpa only [map_natCast] using! (h3.map f).ne_zero
   have hd : (W.map f).Δ = 0 := by
     rw [WeierstrassCurve.map_Δ]
     by_contra hn
@@ -43,7 +43,7 @@ theorem exists_singular_residue_listed_point (W : WeierstrassCurve R) [W.IsShort
     intro i
     have hm := congrArg f ((Affine.equation_iff (xs i) (ys i)).mp (he i))
     apply (Affine.equation_iff _ _).mpr
-    simpa only [map_add, map_mul, map_pow, WeierstrassCurve.map] using hm
+    simpa only [map_add, map_mul, map_pow, WeierstrassCurve.map] using! hm
   obtain ⟨i, hi⟩ := exists_singular_listed_point (W.map f) h2f h3f hd hcf
     (fun i => f (xs i)) (fun i => f (ys i)) hsF heF
   exact ⟨i, heF i, hi⟩

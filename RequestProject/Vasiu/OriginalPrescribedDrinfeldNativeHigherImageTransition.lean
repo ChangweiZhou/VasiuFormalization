@@ -35,7 +35,7 @@ theorem originalStageCyclicCoefficient_higherSecond (d : ℕ) :
       (𝟙 _) (j.val/i.val)
       ((projectiveCommGroupScheme (originalStageNativeCurve R E)).toAnthropicRelativeGroupLaw.nsmul
         (𝟙 _) d (originalStageNativeSecond R E)) := by
-  simpa only [CommGroupSchemeOver.native_nsmul_nested_product] using
+  simpa only [CommGroupSchemeOver.native_nsmul_nested_product] using!
     (originalStageNativeCoefficient_nativeMultiple R hij hthree D E D.second E.second
       (originalPrescribedDrinfeldTransitionMap_second R hij hthree D E)
       d ((j.val/i.val)*d) rfl)

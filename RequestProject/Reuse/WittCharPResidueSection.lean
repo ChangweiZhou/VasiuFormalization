@@ -22,7 +22,7 @@ theorem wittResidueKernel_frobeniusPower_zero (ρ : A →+* k)
     apply Ideal.Quotient.eq_zero_iff_mem.mpr
     change ρ (w.coeff i) = 0
     have h := congrArg (fun z : WittVector p k => z.coeff i) hw
-    simpa only [WittVector.map_coeff, WittVector.zero_coeff] using h
+    simpa only [WittVector.map_coeff, WittVector.zero_coeff] using! h
   exact wittQuotientKernel_frobenius_iterate_zero p A (RingHom.ker ρ) N hN w hq
 
 /-- Frobenius power descends through the actual surjective Witt residue map. -/

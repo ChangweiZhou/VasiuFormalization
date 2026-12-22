@@ -127,7 +127,7 @@ theorem generalLinearTwoMatrixIntegral_inv
     generalLinearTwoMatrixIntegral g⁻¹ := by
   constructor
   · exact hg.2
-  · simpa [generalLinearTwoMatrixIntegral] using hg.1
+  · simpa [generalLinearTwoMatrixIntegral] using! hg.1
 
 /-- The matrix integral subgroup of `GL_2(A_f)`. -/
 noncomputable def generalLinearTwoMatrixIntegralSubgroup :

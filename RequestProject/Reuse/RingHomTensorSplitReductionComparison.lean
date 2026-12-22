@@ -31,7 +31,7 @@ theorem ringHomTensorSplitReduction_tmul (s : S) (x : P) :
   rw [hT] at hh
   change T (ringHomTensorTmul R S i P (s * 1) x) =
     ringHomTensorTmul R R c P (ε s * 1) x at hh
-  simpa only [mul_one] using hh
+  simpa only [mul_one] using! hh
 
 /-- Native canonical reduction agrees pointwise with the split tensor reduction after identity descent. -/
 theorem ringHomTensorSplitReductionComparison (z : ringHomTensorCarrier R S i P) :

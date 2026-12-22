@@ -61,8 +61,8 @@ private theorem residue_entry_iff (x : RationalFiniteAdeleIntegralProduct) (i j 
   change integralFiniteAdeleModThree (x - if i = j then 1 else 0) = 0 ↔
     finiteAdeleIntegralMultiple 3 (integralRingHom (x - if i = j then 1 else 0)) at h
   by_cases hij : i = j
-  · simpa only [if_pos hij, map_sub, map_one, sub_eq_zero] using h
-  · simpa only [if_neg hij, map_sub, map_zero, sub_eq_zero] using h
+  · simpa only [if_pos hij, map_sub, map_one, sub_eq_zero] using! h
+  · simpa only [if_neg hij, map_sub, map_zero, sub_eq_zero] using! h
 
 theorem integralMatrixModThree_eq_one_iff (g : generalLinearTwoMatrixIntegralSubgroup) :
     integralMatrixModThree g = 1 ↔ generalLinearTwoMatrixPrincipalCongruent 3 g.val := by

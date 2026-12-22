@@ -89,7 +89,7 @@ lemma glueSection_naturality {A B : X.Opens} (hAB : A ≤ B) (s : Γ(M,B)) :
     (glueSection_restrict U hcover f hcompat B s i)
   rw [(f i).naturality] at hn
   simp only [res_comp] at hn
-  simpa only [glueSection_restrict, res_comp] using hn
+  simpa only [glueSection_restrict, res_comp] using! hn
 
 def gluedHom : M ⟶ N where
   val :=

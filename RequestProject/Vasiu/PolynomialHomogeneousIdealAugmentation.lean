@@ -34,7 +34,7 @@ theorem polynomialFiniteAugmentationMatrix_homogeneous
     intro i j ai bj ha hb
     exact SetLike.GradedMul.mul_mem ha hb
   intro j
-  simpa only [sub_zero,polynomialFiniteAugmentationMatrix_apply] using
+  simpa only [sub_zero,polynomialFiniteAugmentationMatrix_apply] using!
     shiftedFreeGeneratingMap_homogeneous (polynomialIntegralPiece (Fin N) R)
       (polynomialIntegralPiece (Fin N) R) d F hF n x hx
 

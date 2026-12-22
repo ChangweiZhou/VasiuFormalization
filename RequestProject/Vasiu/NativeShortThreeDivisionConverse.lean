@@ -26,7 +26,7 @@ theorem nativeShortThreeDivision_three_smul_eq_zero
     intro hy
     have hd : 3 * x ^ 2 + W.a₄ = 0 := by
       apply eq_zero_of_pow_eq_zero (n := 2)
-      simpa [hy] using ht
+      simpa [hy] using! ht
     have hdx : W.toAffine.polynomialX.evalEval x y = 0 := by
       rw [Affine.evalEval_polynomialX]
       simp [W.a₁_of_isShortNF, W.a₂_of_isShortNF, hd]

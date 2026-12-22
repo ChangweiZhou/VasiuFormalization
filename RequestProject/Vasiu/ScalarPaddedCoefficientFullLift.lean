@@ -19,7 +19,7 @@ theorem scalarPaddedCoefficientSpan_eq_fullLift_range
       Int.cast_natCast,ZMod.natCast_zmod_val] using hh
   have hd (i : Fin 2) : (((A.val i 0).val:ℤ):ZMod d) = (((C i 0).val:ℤ):ZMod d) := by
     have hh := congrArg (ZMod.castHom hdn (ZMod d)) (hc i)
-    simpa only [map_intCast] using hh
+    simpa only [map_intCast] using! hh
   rw [← scalarPaddedCoefficientSpan_full_matrix]
   exact (scalarPaddedCoefficientSpan_lift_independent m e d s _ _ _ _ (hd 0) (hd 1)).symm
 

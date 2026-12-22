@@ -15,7 +15,7 @@ theorem wittCoordinateQuotient_mem_image_iff (n : ℕ) (f : S) :
     obtain ⟨b,hb,he⟩ := (Ideal.mem_map_iff_of_surjective _ Ideal.Quotient.mk_surjective).mp hf
     have hd : f-b ∈ J^(n+1) := Ideal.Quotient.eq_zero_iff_mem.mp (by rw [map_sub,he,sub_self])
     have hd' : f-b ∈ J^n := (Ideal.pow_le_pow_right (Nat.le_succ n)) hd
-    simpa only [sub_add_cancel] using (J^n).add_mem hd' hb
+    simpa only [sub_add_cancel] using! (J^n).add_mem hd' hb
   · exact Ideal.mem_map_of_mem _
 
 theorem wittCoordinateQuotient_overlap_divided_zero (n : ℕ) (hn : 1 ≤ n)

@@ -24,13 +24,13 @@ theorem local_openMap_closedFibre_preconnected_of_effectivity
   intro W hW
   by_contra hn
   have hboth : W.Nonempty ∧ Wᶜ.Nonempty := by
-    simpa [Set.nonempty_iff_ne_empty] using hn
+    simpa [Set.nonempty_iff_ne_empty] using! hn
   obtain ⟨U, hU, htrace⟩ := heff W hW
   have hleft : ((p.fiberι (IsLocalRing.closedPoint R)) ⁻¹' U).Nonempty := by
     rw [htrace]
     exact hboth.1
   have hright : ((p.fiberι (IsLocalRing.closedPoint R)) ⁻¹' Uᶜ).Nonempty := by
-    simpa only [Set.preimage_compl, htrace] using hboth.2
+    simpa only [Set.preimage_compl, htrace] using! hboth.2
   exact local_openMap_not_preconnected_fibres p hp U hU hleft hright s hs
 
 /-- Flat locally finitely presented specialization; the effectivity premise

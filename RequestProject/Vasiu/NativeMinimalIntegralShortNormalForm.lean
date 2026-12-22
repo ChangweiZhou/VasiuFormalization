@@ -17,15 +17,15 @@ theorem nativeMinimal_variableChange_of_discriminant_eq
     (C : VariableChange K) [IsIntegral R (C • W)]
     (hΔ : (C • W).Δ = W.Δ) : IsMinimal R (C • W) := by
   constructor
-  refine ⟨by simpa only [one_smul] using (inferInstance : IsIntegral R (C • W)), ?_⟩
+  refine ⟨by simpa only [one_smul] using! (inferInstance : IsIntegral R (C • W)), ?_⟩
   intro D hD _
   letI : IsIntegral R (D • (C • W)) := hD
   letI : IsIntegral R ((D * C) • W) := by
-    simpa only [mul_smul] using hD
+    simpa only [mul_smul] using! hD
   have hbound := nativeMinimal_discriminant_valuation_le R W (D * C)
   change (valuation_Δ_aux R (D • (C • W)) : WithZero (Multiplicative ℤ)) ≤
     (valuation_Δ_aux R ((1 : VariableChange K) • (C • W)) : WithZero (Multiplicative ℤ))
-  simpa only [one_smul, valuation_Δ_aux_eq_of_isIntegral, mul_smul, hΔ] using hbound
+  simpa only [one_smul, valuation_Δ_aux_eq_of_isIntegral, mul_smul, hΔ] using! hbound
 
 /-- The preceding receiver applies to coefficient-ring changes before the
 actual fraction-field base change. -/

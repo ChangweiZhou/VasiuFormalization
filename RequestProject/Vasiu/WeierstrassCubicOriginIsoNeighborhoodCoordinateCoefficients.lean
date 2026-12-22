@@ -32,9 +32,9 @@ theorem affineLinearCoordinates_injective (a b c a' b' c' : A)
   have hp := congrArg (fun pq : A[X] × A[X] => pq.1) hpq
   have hq := congrArg (fun pq : A[X] × A[X] => pq.2) hpq
   refine ⟨?_, ?_, ?_⟩
-  · simpa using congrArg (fun p : A[X] => p.coeff 0) hp
-  · simpa using congrArg (fun p : A[X] => p.coeff 1) hp
-  · simpa using congrArg (fun p : A[X] => p.coeff 0) hq
+  · simpa using! congrArg (fun p : A[X] => p.coeff 0) hp
+  · simpa using! congrArg (fun p : A[X] => p.coeff 1) hp
+  · simpa using! congrArg (fun p : A[X] => p.coeff 0) hq
 
 theorem ringHom_linear_substitute {B : Type*} [CommRing B]
     (ι : A →+* B) (x : B) (r b r' b' : A) :

@@ -346,7 +346,7 @@ noncomputable def descendedAntipode :
           Sᶜᵃ QuotientIndexedTwoChartDiagram.Side.left
             (evC QuotientIndexedTwoChartDiagram.Side.left a)
       rw [hev]
-      simpa only [Algebra.smul_def] using
+      simpa only [Algebra.smul_def] using!
         (Sᶜᵃ QuotientIndexedTwoChartDiagram.Side.left).map_smul
           (qC QuotientIndexedTwoChartDiagram.Side.left r)
           (evC QuotientIndexedTwoChartDiagram.Side.left a)
@@ -368,7 +368,7 @@ noncomputable def descendedAntipode :
           Sᶜᵃ QuotientIndexedTwoChartDiagram.Side.right
             (evC QuotientIndexedTwoChartDiagram.Side.right a)
       rw [hev]
-      simpa only [Algebra.smul_def] using
+      simpa only [Algebra.smul_def] using!
         (Sᶜᵃ QuotientIndexedTwoChartDiagram.Side.right).map_smul
           (qC QuotientIndexedTwoChartDiagram.Side.right r)
           (evC QuotientIndexedTwoChartDiagram.Side.right a)

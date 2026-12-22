@@ -48,7 +48,7 @@ theorem boundaryQuotient_rTensor_injective
     E.injective (hd.trans (hE d).symm)
   have hyform : y = c ⊗ₜ[R] d := by
     apply (TensorProduct.comm R Q D).injective
-    simpa only [TensorProduct.comm_tmul] using hEy
+    simpa only [TensorProduct.comm_tmul] using! hEy
   rw [hyform,LinearMap.rTensor_tmul,hqc,TensorProduct.zero_tmul] at hy
   exact hy.symm
 

@@ -13,7 +13,7 @@ theorem nativeDVR_cube_valuation_exponent {d z : K} (hd : d ≠ 0) (hz : d = z ^
       (↑(Multiplicative.ofAdd (3 * m)) : WithZero (Multiplicative ℤ)) := by
   let v := valuation K (maximalIdeal R)
   have hzn : z ≠ 0 := by intro h; simp [h] at hz; exact hd hz
-  have hv : v z ≠ 0 := by simpa using hzn
+  have hv : v z ≠ 0 := by simpa using! hzn
   refine ⟨Multiplicative.toAdd ((v z).unzero hv), ?_⟩
   rw [hz, map_pow]
   rw [show (3 : ℤ) * Multiplicative.toAdd ((v z).unzero hv) =

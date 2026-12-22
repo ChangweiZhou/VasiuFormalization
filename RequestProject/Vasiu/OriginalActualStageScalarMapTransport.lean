@@ -99,7 +99,7 @@ theorem actualStageScalarMapTransport_full
       (f ((1:actualStageRing R j.right) ⊗ₜ[actualStageRing R i] a)) =
       g ((1:originalPrescribedDrinfeldLimitRing R) ⊗ₜ[actualStageRing R i] a) := by
     have hh := DFunLike.congr_fun hf ((1:actualStageRing R j.right) ⊗ₜ[actualStageRing R i] a)
-    simpa [actualStageTensorToFull] using hh
+    simpa [actualStageTensorToFull] using! hh
   apply Algebra.TensorProduct.ext'
   intro r a
   change actualStageTensorToFull R i B k

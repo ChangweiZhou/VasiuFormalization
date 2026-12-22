@@ -32,7 +32,7 @@ theorem polynomialCoordinateOverlapRatio_isUnit (i j : σ) :
     (Away.isLocalizationElem (𝒜 := MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.isHomogeneous_X R i) (MvPolynomial.isHomogeneous_X R j))
     (S := Away (MvPolynomial.homogeneousSubmodule σ R)
       ((MvPolynomial.X i : MvPolynomial σ R) * MvPolynomial.X j))
-  simpa only [Away.isLocalizationElem,pow_one,polynomialCoordinateAwayRatio] using h
+  simpa only [Away.isLocalizationElem,pow_one,polynomialCoordinateAwayRatio] using! h
 
 theorem polynomialCoordinateOverlapRatio_transition (i j k : σ) :
     polynomialCoordinateOverlapLeft (R := R) i j (polynomialCoordinateAwayRatio i k) =

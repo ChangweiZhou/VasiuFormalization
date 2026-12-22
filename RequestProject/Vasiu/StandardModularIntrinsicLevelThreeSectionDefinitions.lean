@@ -13,7 +13,7 @@ local instance : DistribMulAction CoordinateRing CoordinateRing :=
 def universalSectionAlg (i : Fin 4 × Bool) :
     AffineCoordinateRing universalCurve →ₐ[CoordinateRing] CoordinateRing where
   __ := negationAffineLift universalCurve (RingHom.id CoordinateRing) (secX i) (secY i)
-    (by simpa only [WeierstrassCurve.map_id] using sectionEquation i.1 i.2)
+    (by simpa only [WeierstrassCurve.map_id] using! sectionEquation i.1 i.2)
   commutes' a := by
     change negationAffineLift universalCurve (RingHom.id CoordinateRing) (secX i) (secY i)
       _ (algebraMap CoordinateRing (AffineCoordinateRing universalCurve) a) = a
@@ -23,14 +23,14 @@ def universalSectionAlg (i : Fin 4 × Bool) :
 @[simp] theorem universalSectionAlg_X (i : Fin 4 × Bool) :
     universalSectionAlg i (affineX universalCurve) = secX i := by
   change negationAffineLift universalCurve (RingHom.id CoordinateRing) (secX i) (secY i)
-    (by simpa only [WeierstrassCurve.map_id] using sectionEquation i.1 i.2)
+    (by simpa only [WeierstrassCurve.map_id] using! sectionEquation i.1 i.2)
     (affineX universalCurve) = secX i
   exact negationAffineLift_X ..
 
 @[simp] theorem universalSectionAlg_Y (i : Fin 4 × Bool) :
     universalSectionAlg i (affineY universalCurve) = secY i := by
   change negationAffineLift universalCurve (RingHom.id CoordinateRing) (secX i) (secY i)
-    (by simpa only [WeierstrassCurve.map_id] using sectionEquation i.1 i.2)
+    (by simpa only [WeierstrassCurve.map_id] using! sectionEquation i.1 i.2)
     (affineY universalCurve) = secY i
   exact negationAffineLift_Y ..
 

@@ -23,7 +23,7 @@ theorem section_saturated_affine_local_equation_arbitraryBase
     exists_isAffineOpen_mem_and_subset (X := S) (U := ⊤) (x := s) (by trivial)
   have hpoint : ∀ y, p.base (σ.base y) = y := fun y => by
     have h := congrArg (fun k : S ⟶ S => k.base y) hσ
-    simpa using h
+    simpa using! h
   have hsVpre : σ.base s ∈ p ⁻¹ᵁ V₀ := by
     change p.base (σ.base s) ∈ V₀
     rwa [hpoint]

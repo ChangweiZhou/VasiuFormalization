@@ -162,7 +162,7 @@ variable (R S)
 def delta : S →+ Z1 R S where
   toFun b := ⟨cobound b, isCocycle_cobound b⟩
   map_zero' := by ext; simp
-  map_add' b b' := by ext; simpa using cobound_add (R := R) b b'
+  map_add' b b' := by ext; simpa using! cobound_add (R := R) b b'
 
 /-- **The group `B¹` of coboundaries**, an actual subgroup of `Z¹`. -/
 def B1 : AddSubgroup (Z1 R S) := (delta R S).range
@@ -428,7 +428,7 @@ variable {R S : Type u} [CommRing R] [CommRing S] [Algebra R S]
 
 theorem IsCocycle.sub_cobound {a : S ⊗[R] S} (h : IsCocycle a) (b : S) :
     IsCocycle (a - cobound (R := R) b) := by
-  simpa [sub_eq_add_neg] using h.add (isCocycle_cobound (R := R) b).neg
+  simpa [sub_eq_add_neg] using! h.add (isCocycle_cobound (R := R) b).neg
 
 lemma cobound_neg (b : S) : cobound (R := R) (-b) = -cobound (R := R) b := by
   simp [cobound, TensorProduct.tmul_neg, TensorProduct.neg_tmul]

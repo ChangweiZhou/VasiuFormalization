@@ -79,8 +79,8 @@ theorem originalPrescribedLimit_existsUnique_affine_extension_of_normal_maximal_
       exact affineAwayToLocalFraction_algebraMap A (algebraMap O A pi) m
         (flatGround_atPrime_ne_zero O A pi hpi m) (algebraMap O A o)
     obtain ⟨g,hg,_⟩ := originalPrescribedLimitRingHom_exists_DVR_extension O D K
-      (by simpa only [map_ofNat] using h2.map (algebraMap O D))
-      (by simpa only [map_ofNat] using h3.map (algebraMap O D)) (j.comp f) hjf
+      (by simpa only [map_ofNat] using! h2.map (algebraMap O D))
+      (by simpa only [map_ofNat] using! h3.map (algebraMap O D)) (j.comp f) hjf
     refine ⟨g, ?_⟩
     rw [atPrime_mapToFractionRing_eq_algebraMap]
     exact hg

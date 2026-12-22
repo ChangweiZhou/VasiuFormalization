@@ -35,7 +35,7 @@ theorem projectPair_respects {a b : TargetPairs}
       ((mem_productionLevel_iff p hp idx k.val).mp k.property).1⟩, ?_, ?_⟩
   · exact hJ
   · have hh := congrArg (fun x => (pointsEquiv RationalFiniteAdeleRing x).1) ha
-    simpa only [projectPair, map_mul, pointsEquiv_scalar, Prod.fst_mul] using hh
+    simpa only [projectPair, map_mul, pointsEquiv_scalar, Prod.fst_mul] using! hh
 
 theorem includePair_respects {a b : ComplexUniformizationPairs}
     (h : adelicEquivalent rationalGroup modularRationalHodgeDomain HC a b) :
@@ -45,12 +45,12 @@ theorem includePair_respects {a b : ComplexUniformizationPairs}
   let kt := (pointsEquiv RationalFiniteAdeleRing).symm (k.val, 1)
   have hkt : kt ∈ (HT).subgroup := by
     apply (mem_productionLevel_iff p hp idx kt).mpr
-    simpa only [kt, MulEquiv.apply_symm_apply] using
+    simpa only [kt, MulEquiv.apply_symm_apply] using!
       And.intro k.property (multiplicativePrimeToPAssembledPrincipalSubgroup p hp 3).one_mem
   refine ⟨qt, ⟨kt, hkt⟩, ?_, ?_⟩
   · change b.1 = rationalConjugateHodgePoint (pointsEquiv ℚ qt).1 a.1
     change b.1 = rationalConjugateHodgePoint q a.1 at hJ
-    simpa only [qt, MulEquiv.apply_symm_apply] using hJ
+    simpa only [qt, MulEquiv.apply_symm_apply] using! hJ
   · apply (pointsEquiv RationalFiniteAdeleRing).injective
     simp only [includePair, qt, kt, map_mul, pointsEquiv_scalar,
       MulEquiv.apply_symm_apply, Prod.mk_mul_mk, map_one, mul_one, one_mul]
@@ -67,7 +67,7 @@ theorem include_project_rel (a : TargetPairs) :
   let kt := (pointsEquiv RationalFiniteAdeleRing).symm (1, h)
   have hkt : kt ∈ (HT).subgroup := by
     apply (mem_productionLevel_iff p hp idx kt).mpr
-    simpa only [kt, MulEquiv.apply_symm_apply] using And.intro (HC).subgroup.one_mem hh
+    simpa only [kt, MulEquiv.apply_symm_apply] using! And.intro (HC).subgroup.one_mem hh
   refine ⟨qt, ⟨kt, hkt⟩, ?_, ?_⟩
   · change a.1 = rationalConjugateHodgePoint (pointsEquiv ℚ qt).1 a.1
     apply Subtype.ext

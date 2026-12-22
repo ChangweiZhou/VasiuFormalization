@@ -16,7 +16,7 @@ theorem wittFrobeniusLiftHom_injective :
     Function.Injective (wittFrobeniusLiftHom p A σ hp hσ) := by
   intro x y h
   have hc := congrArg (fun w : WittVector p A => w.coeff 0) h
-  simpa only [wittFrobeniusLiftHom_coeff_zero] using hc
+  simpa only [wittFrobeniusLiftHom_coeff_zero] using! hc
 
 theorem wittFrobeniusLiftHom_frobenius (x : A) :
     WittVector.frobenius (wittFrobeniusLiftHom p A σ hp hσ x) =

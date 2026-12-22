@@ -208,7 +208,7 @@ theorem polynomialEval_continuous
     exact continuous_pi fun ij => firstMatrix_continuous.matrix_elem ij.1 ij.2
   have h := (MvPolynomial.continuous_eval
     (q.map (algebraMap ℚ RationalFiniteAdeleRing))).comp hcoords
-  simpa [GeneralLinearCoordinate.polynomialEval] using h
+  simpa [GeneralLinearCoordinate.polynomialEval] using! h
 
 theorem inverseDet_continuous :
     Continuous (fun z : InversePairs =>
@@ -336,7 +336,7 @@ theorem level_isCompact :
       (GeneralLinearTwoFiniteAdeleGroup.Points RationalFiniteAdeleRing) :=
     generalLinearTwoFiniteAdelePointTopology
   rw [← inversePairPoint_range]
-  simpa only [Set.image_univ] using
+  simpa only [Set.image_univ] using!
     (isCompact_univ.image inversePairPoint_continuous)
 
 end GeneralLinearTwoFiniteAdeleCompactness

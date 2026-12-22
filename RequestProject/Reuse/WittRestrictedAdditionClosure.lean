@@ -15,7 +15,7 @@ theorem wittCoefficients_mem_ideal_iff (J : Ideal A) (w : WittVector p A) :
   · intro h n
     have hc := congrArg (fun z : WittVector p (A ⧸ J) => z.coeff n) h
     apply Ideal.Quotient.eq_zero_iff_mem.mp
-    simpa only [WittVector.map_coeff, WittVector.zero_coeff] using hc
+    simpa only [WittVector.map_coeff, WittVector.zero_coeff] using! hc
 
 theorem wittIdealRestricted_add (J : Ideal A) (x y : WittVector p A)
     (hx : wittIdealRestricted p A J x) (hy : wittIdealRestricted p A J y) :

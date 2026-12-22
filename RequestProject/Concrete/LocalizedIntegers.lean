@@ -104,7 +104,7 @@ noncomputable instance instIsLocalRingIntLocalizedAt (p : ℕ) (hp : p.Prime) :
 theorem isUnit_ratCast_of_mem_intPrimeCompl (hp : p.Prime) (y : intPrimeCompl p hp) :
     IsUnit ((algebraMap ℤ ℚ) (y : ℤ)) := by
   refine isUnit_iff_ne_zero.mpr ?_
-  simpa using intPrimeCompl_ne_zero hp y.2
+  simpa using! intPrimeCompl_ne_zero hp y.2
 
 /-- The canonical inclusion `ℤ_(p) → ℚ`: a `ℤ_(p)`-lattice of a rational vector
 space sits inside it along this map. -/

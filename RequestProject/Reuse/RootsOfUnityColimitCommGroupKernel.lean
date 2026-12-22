@@ -17,7 +17,7 @@ theorem rootsUnityColimitPrimePower_isMonHom (p : ℕ) [NeZero p] (r : ℕ) :
   letI : IsCommMonObj L.toMon.X := L.comm
   let a : L.toMon ⟶ L.toMon := (𝟙 L.toMon) ^ (p ^ r)
   have ha : IsMonHom a.hom := a.isMonHom_hom
-  simpa only [a, Mon.Hom.hom_pow, Mon.id_hom'] using ha
+  simpa only [a, Mon.Hom.hom_pow, Mon.id_hom'] using! ha
 
 /-- Bundle the literal native p^r endomorphism, with no new action. -/
 def rootsUnityColimitPrimePower (p : ℕ) [NeZero p] (r : ℕ) :

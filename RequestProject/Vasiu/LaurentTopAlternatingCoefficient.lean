@@ -15,7 +15,7 @@ theorem alternatingCech_top_boundary (k : Fin (m + 1))
     laurentAlternatingCochain_eq_zero_of_lt (Nat.lt_succ_self _) _
   have h := alternatingCech_insert_differential k c
   rw [hz] at h
-  simpa [alternatingCechInsert] using h
+  simpa [alternatingCechInsert] using! h
 
 theorem alternating_top_tuple_det
     (c : LaurentAlternatingCochain R (m + 1) (m + 1))
@@ -30,7 +30,7 @@ theorem alternating_top_tuple_det
     funext i
     simp only [Pi.basisFun_apply]
   rw [hb] at hv
-  simpa [alternatingTupleEval,AlternatingMap.smul_apply,smul_eq_mul,Pi.basisFun_apply] using hv
+  simpa [alternatingTupleEval,AlternatingMap.smul_apply,smul_eq_mul,Pi.basisFun_apply] using! hv
 
 end VasiuICM
 #print axioms VasiuICM.alternatingCech_top_boundary

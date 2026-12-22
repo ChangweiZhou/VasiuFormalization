@@ -41,7 +41,7 @@ theorem fullBasis_multiplication_invariant_cocycle :
   have hab : a ≫ G.hom = b ≫ G.hom := by
     have h := congrArg (fun k => k ≫ G.hom)
       (pullback.condition (f := G.mulByN n) (g := G.mulByN n))
-    simpa only [Category.assoc, G.mulByN_comp_hom] using h
+    simpa only [Category.assoc, G.mulByN_comp_hom] using! h
   let U := Over.mk (a ≫ G.hom)
   let x : U ⟶ G.overObj := Over.homMk a rfl
   let y : U ⟶ G.overObj := Over.homMk b hab.symm

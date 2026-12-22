@@ -41,7 +41,7 @@ theorem exists_sectionStalkAugmentation
   refine ⟨σ, IsLocalRing.ker_eq_maximalIdeal σ.toRingHom ?_⟩
   intro a
   refine ⟨algebraMap K _ a, ?_⟩
-  simpa only [Algebra.algebraMap_self, RingHom.id_apply] using σ.commutes a
+  simpa only [Algebra.algebraMap_self, RingHom.id_apply] using! σ.commutes a
 
 end VasiuICM.RationalExtension
 

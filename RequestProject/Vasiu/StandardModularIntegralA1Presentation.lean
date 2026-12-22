@@ -254,8 +254,8 @@ theorem diagonalTorus_baseChange_to_standard :
       _ = _ := by
         symm
         exact GL2SplitReductive.diagonalTorus_entry (R := S) 0 0
-  · simpa using (GL2SplitReductive.diagonalTorus_entry (R := S) 0 1).symm
-  · simpa using (GL2SplitReductive.diagonalTorus_entry (R := S) 1 0).symm
+  · simpa using! (GL2SplitReductive.diagonalTorus_entry (R := S) 0 1).symm
+  · simpa using! (GL2SplitReductive.diagonalTorus_entry (R := S) 1 0).symm
   · change (splitTorusBaseChangeEquiv R S 2)
       ((1 : S) ⊗ₜ[R]
         ((LaurentPolynomial.T 0 : LaurentPolynomial R) ⊗ₜ[R]

@@ -211,7 +211,7 @@ theorem diagonalTorus_antipode_apply
       HopfAlgebra.antipode R (diagonalTorus x) := by
   have h := LinearMap.congr_fun
     (bialgHom_comp_antipode (R := R) diagonalTorus) x
-  simpa only [LinearMap.comp_apply] using h
+  simpa only [LinearMap.comp_apply] using! h
 
 theorem firstAxisCharacter_mem_range (m : ℤ) :
     ∃ x : GeneralLinearCoordinate.Coordinate (Fin 2) R,
@@ -492,7 +492,7 @@ theorem upperRoot_surjective :
   have h := AlgHom.congr_fun
     (Polynomial.aeval_algHom upperPullback
       (GeneralLinearCoordinate.entry (Fin 2) R 0 1)) q
-  simpa using h.symm
+  simpa using! h.symm
 
 theorem lowerRoot_surjective :
     Function.Surjective (lowerRoot (R := R)) := by
@@ -502,7 +502,7 @@ theorem lowerRoot_surjective :
   have h := AlgHom.congr_fun
     (Polynomial.aeval_algHom lowerPullback
       (GeneralLinearCoordinate.entry (Fin 2) R 1 0)) q
-  simpa using h.symm
+  simpa using! h.symm
 
 def upperWeight : Fin 2 → ℤ
   | 0 => 1
@@ -724,7 +724,7 @@ theorem universalDeterminant_ne_zero :
   have heval := congrArg
     (GeneralLinearCoordinate.polynomialEval (Fin 2) R
       (1 : Matrix.GeneralLinearGroup (Fin 2) R)) h
-  simpa [GeneralLinearCoordinate.polynomialEval_universalDeterminant] using heval
+  simpa [GeneralLinearCoordinate.polynomialEval_universalDeterminant] using! heval
 
 noncomputable def determinantFraction : MatrixFractionQ R :=
   algebraMap (MatrixPolynomialQ R) (MatrixFractionQ R)
@@ -733,13 +733,13 @@ noncomputable def determinantFraction : MatrixFractionQ R :=
 theorem determinantFraction_ne_zero :
     determinantFraction (R := R) ≠ (0 : MatrixFractionQ R) :=
   by
-    simpa [determinantFraction] using
+    simpa [determinantFraction] using!
       (IsFractionRing.injective (MatrixPolynomialQ R) (MatrixFractionQ R)).ne
         universalDeterminant_ne_zero
 
 theorem matrixVariable_zero_zero_ne_zero :
     matrixVariable (R := R) 0 0 ≠ (0 : MatrixFractionQ R) := by
-  simpa [matrixVariable] using
+  simpa [matrixVariable] using!
     (IsFractionRing.injective (MatrixPolynomialQ R) (MatrixFractionQ R)).ne
       (MvPolynomial.X_ne_zero (R := R) (0, 0))
 
@@ -793,7 +793,7 @@ noncomputable def coordinateToFraction :
     (f := IsScalarTower.toAlgHom R (MatrixPolynomialQ R) (MatrixFractionQ R))
     (fun y => by
       rcases y with ⟨_, n, rfl⟩
-      simpa [determinantFraction] using
+      simpa [determinantFraction] using!
         (isUnit_iff_ne_zero.mpr (determinantFraction_ne_zero (R := R))).pow n)
 
 @[simp]
@@ -824,7 +824,7 @@ theorem coordinateToFraction_injective :
   rw [coordinateToFraction_algebraMap] at hp
   have hp0 : p = 0 :=
     (IsFractionRing.injective (MatrixPolynomialQ R) (MatrixFractionQ R))
-      (by simpa using hp)
+      (by simpa using! hp)
   simp [hp0]
 
 theorem determinantFraction_eq :
@@ -867,20 +867,20 @@ theorem bigCellPullback_entry (i j : Fin 2) :
 theorem diagonalTorus_entry_zero_zero :
     diagonalTorus (GeneralLinearCoordinate.entry (Fin 2) R 0 0) =
       torusCharacter R 2 firstWeight := by
-  simpa using diagonalTorus_entry 0 0
+  simpa using! diagonalTorus_entry 0 0
 
 theorem diagonalTorus_entry_zero_one :
     diagonalTorus (GeneralLinearCoordinate.entry (Fin 2) R 0 1) = 0 := by
-  simpa using diagonalTorus_entry 0 1
+  simpa using! diagonalTorus_entry 0 1
 
 theorem diagonalTorus_entry_one_zero :
     diagonalTorus (GeneralLinearCoordinate.entry (Fin 2) R 1 0) = 0 := by
-  simpa using diagonalTorus_entry 1 0
+  simpa using! diagonalTorus_entry 1 0
 
 theorem diagonalTorus_entry_one_one :
     diagonalTorus (GeneralLinearCoordinate.entry (Fin 2) R 1 1) =
       torusCharacter R 2 secondWeight := by
-  simpa using diagonalTorus_entry 1 1
+  simpa using! diagonalTorus_entry 1 1
 
 theorem diagonalTorusScheme_entry_zero_zero :
     diagonalTorus.toSchemeHom (GeneralLinearCoordinate.entry (Fin 2) R 0 0) =
@@ -977,7 +977,7 @@ theorem bigCellEval_comp :
       (GeneralLinearCoordinate.entry (Fin 2) R 0 0)) = _
     rw [bigCellPullback_entry_zero_zero]
     rw [bigCellEval_tmul]
-    simpa using torusEval_firstWeight
+    simpa using! torusEval_firstWeight
   · change bigCellEval (R := R) (bigCellPullback (R := R)
       (GeneralLinearCoordinate.entry (Fin 2) R 0 1)) = _
     rw [bigCellPullback_entry_zero_one]
@@ -1161,10 +1161,10 @@ noncomputable def rootEmbedding (alpha : Fin 2 → ℤ) (_ : alpha ∈ roots) :
 theorem rootEmbedding_surjective (alpha : Fin 2 → ℤ) (halpha : alpha ∈ roots) :
     Function.Surjective (rootEmbedding (R := R) alpha halpha) := by
   by_cases h : alpha = upperWeight
-  · simpa [rootEmbedding, h] using upperRoot_surjective
+  · simpa [rootEmbedding, h] using! upperRoot_surjective
   · have halower : alpha = lowerWeight :=
       ((mem_roots_iff alpha).mp halpha).resolve_left h
-    simpa [rootEmbedding, h, halower] using lowerRoot_surjective
+    simpa [rootEmbedding, h, halower] using! lowerRoot_surjective
 
 theorem rootEmbedding_weight (alpha : Fin 2 → ℤ) (halpha : alpha ∈ roots) :
     AffineGroupHopf.torusConjugationMap (diagonalTorus (R := R))
@@ -1173,11 +1173,11 @@ theorem rootEmbedding_weight (alpha : Fin 2 → ℤ) (halpha : alpha ∈ roots) 
         (rootEmbedding (R := R) alpha halpha) := by
   by_cases h : alpha = upperWeight
   · subst alpha
-    simpa [rootEmbedding] using upperRoot_weight
+    simpa [rootEmbedding] using! upperRoot_weight
   · have halower : alpha = lowerWeight :=
       ((mem_roots_iff alpha).mp halpha).resolve_left h
     subst alpha
-    simpa [rootEmbedding, lowerWeight_ne_upperWeight] using lowerRoot_weight
+    simpa [rootEmbedding, lowerWeight_ne_upperWeight] using! lowerRoot_weight
 
 noncomputable def splitReductiveDatum :
     AffineGroupHopf.SplitReductiveDatum
@@ -1197,10 +1197,10 @@ noncomputable def splitReductiveDatum :
     apply generated_by_diagonal_and_roots H hTorus
     · intro a ha
       have h := hRoots upperWeight (by simp [roots]) a ha
-      simpa [rootEmbedding] using h
+      simpa [rootEmbedding] using! h
     · intro a ha
       have h := hRoots lowerWeight (by simp [roots]) a ha
-      simpa [rootEmbedding, lowerWeight_ne_upperWeight] using h
+      simpa [rootEmbedding, lowerWeight_ne_upperWeight] using! h
 
 /-- `GL₂` is weakly (root-generation) reductive (`IsReductive`): it carries a
 weighted root-generation datum.  This is not SGA 3 reductivity. -/

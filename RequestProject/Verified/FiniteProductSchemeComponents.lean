@@ -167,7 +167,7 @@ preconnected spectrum.** -/
 theorem isPreconnected_range_comap_eval (i : ι) (hR : PreconnectedSpace (PrimeSpectrum (R i))) :
     _root_.IsPreconnected (Set.range (PrimeSpectrum.comap (Pi.evalRingHom R i))) := by
   have := hR
-  simpa using
+  simpa using!
     (isPreconnected_univ (α := PrimeSpectrum (R i))).image
       (PrimeSpectrum.comap (Pi.evalRingHom R i))
       (PrimeSpectrum.continuous_comap _).continuousOn

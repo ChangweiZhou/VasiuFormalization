@@ -338,7 +338,7 @@ theorem not_isFppfSurjective_mu_inclusion' {k : Type u} [CommRing k] [Nontrivial
   intro h
   have hmem : (LaurentPolynomial.T ((n : ℕ) : ℤ) - 1 : LaurentPolynomial k)
       ∈ (mu k n).ideal.toIdeal := by
-    simpa using
+    simpa using!
       Ideal.mem_span_singleton_self (LaurentPolynomial.T ((n : ℕ) : ℤ) - 1 : LaurentPolynomial k)
   have hzero : ((mu k n).inclusion) (LaurentPolynomial.T ((n : ℕ) : ℤ) - 1 : LaurentPolynomial k)
       = ((mu k n).inclusion) (0 : LaurentPolynomial k) := by

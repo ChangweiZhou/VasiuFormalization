@@ -118,7 +118,7 @@ theorem piComponent_inf (J K : Ideal (∀ i, R i)) (i : ι) :
   have hmem : Pi.single (M := R) i a ∈ J ⊓ K :=
     ⟨hwy ▸ _root_.Ideal.mul_mem_left _ _ hy, hwz ▸ _root_.Ideal.mul_mem_left _ _ hz⟩
   have hmap := _root_.Ideal.mem_map_of_mem (Pi.evalRingHom R i) hmem
-  simpa [piComponent] using hmap
+  simpa [piComponent] using! hmap
 
 /-- **The ideal lattice of a finite product of rings with distributive ideal
 lattices is distributive.**  This generalizes `Ideal.sup_inf_le_prod` from two

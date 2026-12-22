@@ -30,7 +30,7 @@ theorem intrinsicNativeAllThreePower_exists_etaleThreeExtension
   letI := hmin
   letI := hgood
   have ht := nativeGoodReductionAbelianModel_torsion_finiteEtale R (C • W) 3
-    (by simpa only [Nat.cast_ofNat] using h3)
+    (by simpa only [Nat.cast_ofNat] using! h3)
   exact ⟨nativeGoodReductionAbelianModel R (C • W),
     nativeGoodReductionAbelianModel_relativeOne R W C,ht.1,ht.2,
     ⟨nativeGoodReductionOriginalGroupIso R W C⟩⟩

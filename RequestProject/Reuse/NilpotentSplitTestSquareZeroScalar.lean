@@ -11,7 +11,7 @@ theorem squareZero_mul_eq_zero (x y : X) : x * y = 0 := by
   have hy : (y : Unitization A X) ∈ RingHom.ker (augmentation A X) := rfl
   have hm : (x : Unitization A X) * (y : Unitization A X) ∈
       (RingHom.ker (augmentation A X)) ^ 2 := by
-    simpa only [pow_two] using Ideal.mul_mem_mul hx hy
+    simpa only [pow_two] using! Ideal.mul_mem_mul hx hy
   rw [h2] at hm
   apply Unitization.inr_injective (R := A)
   calc

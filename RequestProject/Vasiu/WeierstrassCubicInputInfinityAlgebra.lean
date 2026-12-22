@@ -89,7 +89,7 @@ theorem coordinates_equation (W : WeierstrassCurve R) (u v x y : R)
     linear_combination -c ^ 3 * hd - c ^ 2 * e * he
   have hthird' : homogeneousExpression W (x * e - d * c)
       (y * e - q * c) e = 0 := by
-    simpa only [mul_neg, ← sub_eq_add_neg] using hthird
+    simpa only [mul_neg, ← sub_eq_add_neg] using! hthird
   rw [WeierstrassCurve.Projective.equation_iff]
   change homogeneousExpression W (x * e - d * c)
     (-(y * e - q * c) - W.a₁ * (x * e - d * c) - W.a₃ * e) e = 0

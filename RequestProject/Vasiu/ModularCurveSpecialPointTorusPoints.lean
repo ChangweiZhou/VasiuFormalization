@@ -98,7 +98,7 @@ theorem unitsToPoints_range :
     apply pointsEquiv.injective
     apply Units.ext
     rw [unitsToPoints_matrix]
-    simpa using hy
+    simpa using! hy
 
 /-- **The rational points of the CM torus of a special point are the units of
 its CM field.** -/

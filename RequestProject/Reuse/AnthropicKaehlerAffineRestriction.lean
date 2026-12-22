@@ -32,7 +32,7 @@ theorem AlgebraicGeometry.Scheme.Hom.exists_basis_kaehlerDifferential_map_of_isA
 
   have hEt : RingHom.Etale (X.presheaf.map (homOfLE hle).op).hom := by
     have h := HasRingHomProperty.appLE (P := @Etale) (Q := @RingHom.Etale) (𝟙 X) inferInstance
-      ⟨W, hW⟩ ⟨W', hW'⟩ (by simpa using hle)
+      ⟨W, hW⟩ ⟨W', hW'⟩ (by simpa using! hle)
     simp [Scheme.Hom.appLE] at h
     exact h
   haveI : Algebra.FormallyEtale Γ(X, W) Γ(X, W') := hEt.formallyEtale

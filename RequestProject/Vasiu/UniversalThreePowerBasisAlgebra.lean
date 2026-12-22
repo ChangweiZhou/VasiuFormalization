@@ -34,7 +34,7 @@ theorem universalAbelianScheme_exists_threePower_basisAlgebra
     rw [pow_succ]
     omega
   have hu : IsUnit ((3^(r+1) : ℕ) : CoordinateRing R) := by
-    simpa only [Nat.cast_pow, Nat.cast_ofNat] using
+    simpa only [Nat.cast_pow, Nat.cast_ofNat] using!
       (coordinateThree_isUnit R).pow (r+1)
   exact universalAbelianScheme_exists_moduleFinite_represents_isDrinfeldBasisOver
     R (3^(r+1)) hn hu

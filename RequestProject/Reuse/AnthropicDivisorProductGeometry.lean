@@ -179,7 +179,7 @@ theorem exists_affineOpen_le_span_nonZeroDivisor {r : ℕ} (D : RelEffCartierDiv
     have hreg : IsSMulRegular Γ(pullback c t, V.1) g := fun a b hab => by
       have h0 : (a - b) * g = 0 := by
         rw [sub_mul, sub_eq_zero]
-        simpa [smul_eq_mul, mul_comm] using hab
+        simpa [smul_eq_mul, mul_comm] using! hab
       exact sub_eq_zero.mp ((mem_nonZeroDivisors_iff.mp hgnzd).2 _ h0)
     have hreg' := hreg.of_isLocalization
       Γ(pullback c t, (pullback c t).basicOpen f) (Submonoid.powers f)
@@ -191,7 +191,7 @@ theorem exists_affineOpen_le_span_nonZeroDivisor {r : ℕ} (D : RelEffCartierDiv
           algebraMap Γ(pullback c t, V.1)
             Γ(pullback c t, (pullback c t).basicOpen f) g • (0 : Γ(pullback c t,
               (pullback c t).basicOpen f)) := by
-        simpa [smul_eq_mul, mul_comm] using hy
+        simpa [smul_eq_mul, mul_comm] using! hy
       exact hreg' h2
     exact mem_nonZeroDivisors_iff.mpr
       ⟨fun y hy => hcancel y (by rwa [mul_comm] at hy), hcancel⟩
@@ -257,7 +257,7 @@ theorem isFinite_mul {r s : ℕ} (D : RelEffCartierDiv c r t) (E : RelEffCartier
     intro z hz
     obtain ⟨w, rfl⟩ := cov.surjective z
     refine ⟨w, ?_, rfl⟩
-    simpa [Scheme.Hom.comp_apply] using hz
+    simpa [Scheme.Hom.comp_apply] using! hz
   exact IsFinite.of_isProper_of_locallyQuasiFinite pK
 
 

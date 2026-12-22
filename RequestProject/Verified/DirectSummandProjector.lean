@@ -63,7 +63,7 @@ theorem projector_idempotent : D.projector.comp D.projector = D.projector := by
     change (D.summandProjection y : E) ∈ D.summand
     exact Submodule.coe_mem _
   · intro hx
-    exact ⟨x, by simpa using D.projector_apply_summand ⟨x, hx⟩⟩
+    exact ⟨x, by simpa using! D.projector_apply_summand ⟨x, hx⟩⟩
 
 /-- **Kernel formula `ker(π₀) = C` from Proposition
 `prop:lie-recovery`.** -/
@@ -74,12 +74,12 @@ theorem projector_idempotent : D.projector.comp D.projector = D.projector := by
 /-- **Fixed-point characterization of `𝔤_R` for `π₀` in Proposition
 `prop:lie-recovery`.** -/
 @[simp] theorem projector_eq_self_iff (x : E) : D.projector x = x ↔ x ∈ D.summand := by
-  simpa [projector, summandProjection] using D.isCompl.projection_eq_self_iff x
+  simpa [projector, summandProjection] using! D.isCompl.projection_eq_self_iff x
 
 /-- **Zero characterization of `C` for `π₀` in Proposition
 `prop:lie-recovery`.** -/
 @[simp] theorem projector_eq_zero_iff (x : E) : D.projector x = 0 ↔ x ∈ D.complement := by
-  simpa [projector, summandProjection] using D.isCompl.projection_apply_eq_zero_iff (x := x)
+  simpa [projector, summandProjection] using! D.isCompl.projection_apply_eq_zero_iff (x := x)
 
 end DirectSummandData
 

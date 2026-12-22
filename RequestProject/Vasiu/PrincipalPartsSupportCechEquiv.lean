@@ -59,7 +59,7 @@ neighborhood restriction is bijective by the checked original support lemma. -/
 theorem identityPrincipalPartsSupportToC1_bijective
     (hpre : A.one ⁻¹ᵁ W none = ⊤) :
     Function.Bijective (A.identityPrincipalPartsSupportToC1 n W) := by
-  have hdiag : A.one ⁻¹ᵁ (W none ⊓ W none) = ⊤ := by simpa only [inf_idem] using hpre
+  have hdiag : A.one ⁻¹ᵁ (W none ⊓ W none) = ⊤ := by simpa only [inf_idem] using! hpre
   have hr : Function.Bijective
       (restrict A.hom (A.identityPrincipalPartsModule n)
         (show W none ⊓ W none ≤ ⊤ from le_top)) :=

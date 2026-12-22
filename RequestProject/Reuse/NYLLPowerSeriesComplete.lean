@@ -110,7 +110,7 @@ theorem mem_pow_span_X_of_coeff_eq_zero [Finite σ] (k : ℕ) (φ : MvPowerSerie
           split_ifs with hmi
           · refine hs m fun hsub => hm fun j hj => ?_
             rcases Finset.mem_insert.mp (hsub hj) with rfl | h
-            · exact absurd hmi (by simpa [Finsupp.mem_support_iff] using hj)
+            · exact absurd hmi (by simpa [Finsupp.mem_support_iff] using! hj)
             · exact h
           · rfl
       have : ψ = dropVar i ψ + X i * q := by rw [← hq]; ring
@@ -161,7 +161,7 @@ theorem coeff_mem_pow_of_mem_pow (n : ℕ) (x : MvPowerSeries σ R) (hx : x ∈ 
       rw [Finset.HasAntidiagonal.mem_antidiagonal] at hp
       have hdeg : p.1.degree + p.2.degree = m.degree := by rw [← map_add, hp]
       by_cases hp2 : p.2 = 0
-      · have hp1 : p.1 = m := by simpa [hp2] using hp
+      · have hp1 : p.1 = m := by simpa [hp2] using! hp
         have hz0 : coeff p.2 z ∈ 𝔪 := by
           rw [hp2, coeff_zero_eq_constantCoeff_apply]
           rw [maximalIdeal_eq_comap, Ideal.mem_comap] at hz
@@ -231,7 +231,7 @@ theorem mem_pow_of_coeff_mem_pow (n : ℕ) (x : MvPowerSeries σ R)
     simp only [MvPolynomial.coeToMvPowerSeries.ringHom_apply, MvPolynomial.coe_monomial]
   rw [hcoe]
   refine Ideal.sum_mem _ fun m hm => monomial_mem_pow n m _ (hx m ?_)
-  simpa using hm
+  simpa using! hm
 
 theorem isAdicComplete_maximalIdeal [IsAdicComplete (maximalIdeal R) R] :
     IsAdicComplete 𝔐 (MvPowerSeries σ R) := by

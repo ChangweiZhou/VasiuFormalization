@@ -230,7 +230,7 @@ theorem NeronModelInfra.exists_antitone_isClosed_forall_indexOne_chart_of_smooth
         apply hyi1
         have : (z : X) = y := by
           have := congrArg (fun q => hU.fromSpec.base q) hzy
-          simpa only [IsAffineOpen.fromSpec_primeIdealOf] using this
+          simpa only [IsAffineOpen.fromSpec_primeIdealOf] using! this
         rw [← this]; exact hz
       have hnot : ¬ ((PrimeSpectrum.vanishingIdeal T : Ideal Γ(X, U)) ≤ (hU.primeIdealOf ⟨y, hyU⟩).asIdeal) := by
         intro hle

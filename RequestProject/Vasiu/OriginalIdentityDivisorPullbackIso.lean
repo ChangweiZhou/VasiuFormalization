@@ -80,7 +80,7 @@ theorem exists_identityDivisor_pullback_iso (n : ℕ) :
       change a • N.presheaf.map (homOfLE (show W ≤ ⊤ from le_top)).op
         (Hom.app ν ⊤ (1 : Γ(B.carrier,⊤))) = _
       rw [restrict_unit_image_one]
-      simpa only [smul_eq_mul, mul_one] using (Hom.app_smul ν a (1 : Γ(B.carrier,W))).symm
+      simpa only [smul_eq_mul, mul_one] using! (Hom.app_smul ν a (1 : Γ(B.carrier,W))).symm
     intro a b hab
     apply B.unitToIdentityDivisor_app_injective n W
     rw [← he a, ← he b]

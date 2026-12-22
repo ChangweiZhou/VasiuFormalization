@@ -95,7 +95,7 @@ theorem isUnit_two_intLocalizedAt (p : ℕ) (hp : p.Prime) (hp5 : 5 ≤ p) :
     have hd' : p ∣ 2 := by exact_mod_cast hd
     have hle := Nat.le_of_dvd (by decide : 0 < 2) hd'
     omega
-  simpa using IsLocalization.map_units (IntLocalizedAt p hp)
+  simpa using! IsLocalization.map_units (IntLocalizedAt p hp)
     (⟨2, hm⟩ : intPrimeCompl p hp)
 
 /-- At the actual arithmetic ring `ℤ_(p)`, the generic quotient algebra is

@@ -52,8 +52,8 @@ theorem differentialTrace_localization (e : Module.Basis ι P B) (ω : Ω[B⁄K]
         simp only [smul_add, map_add, ihω b, ihη b]
     | smul a ω hω ih =>
         intro b
-        simpa only [smul_smul] using ih (b*a)
-  simpa only [one_smul] using hω 1
+        simpa only [smul_smul] using! ih (b*a)
+  simpa only [one_smul] using! hω 1
 
 theorem differentialTrace_eq_genericTrace [Algebra.IsSeparable E F]
     (e : Module.Basis ι P B) (ω : Ω[B⁄K]) :

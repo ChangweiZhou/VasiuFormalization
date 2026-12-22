@@ -15,7 +15,7 @@ theorem originalPositiveDegreeLimitMap_scalarWord (a : originalInvertiblePositiv
       originalPositiveDegreeLimitMap R a ≫ originalPrescribedSwapLimitMap R = 𝟙 _ := by
   have h := (originalPositiveDegreeLimitIso R a).hom_inv_id
   rw [originalPositiveDegreeLimitIso_hom,originalPositiveDegreeLimitIso_inv] at h
-  simpa only [Category.assoc] using h
+  simpa only [Category.assoc] using! h
 
 theorem originalPositiveDegreeLimitMap_twoStageEncoding
     (f a : originalInvertiblePositiveDegrees R) :

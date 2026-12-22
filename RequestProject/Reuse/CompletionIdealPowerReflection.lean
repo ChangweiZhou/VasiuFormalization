@@ -18,7 +18,7 @@ theorem completion_map_mem_extended_pow_iff (n : ℕ) (x : A) :
       change AdicCompletion.evalₐ I n (algebraMap A (AdicCompletion I A) r) = 0
       rw [AlgHom.commutes]
       exact Ideal.Quotient.eq_zero_iff_mem.mpr hr
-    have hz := hle (by simpa only [Ideal.map_pow] using hx)
+    have hz := hle (by simpa only [Ideal.map_pow] using! hx)
     change AdicCompletion.evalₐ I n (algebraMap A (AdicCompletion I A) x) = 0 at hz
     rw [AlgHom.commutes] at hz
     exact Ideal.Quotient.eq_zero_iff_mem.mp hz
@@ -29,7 +29,7 @@ theorem completion_map_mem_extended_pow_iff (n : ℕ) (x : A) :
 /-- No Noetherianity, flatness, or completion injectivity premise is needed. -/
 theorem completion_natCast_not_mem_extended_pow (p n : ℕ) (hp : (p : A) ∉ I ^ n) :
     (p : AdicCompletion I A) ∉ (I.map (algebraMap A (AdicCompletion I A))) ^ n := by
-  simpa only [map_natCast] using (completion_map_mem_extended_pow_iff A I n (p : A)).not.mpr hp
+  simpa only [map_natCast] using! (completion_map_mem_extended_pow_iff A I n (p : A)).not.mpr hp
 end VasiuICM
 #print axioms VasiuICM.completion_map_mem_extended_pow_iff
 #print axioms VasiuICM.completion_natCast_not_mem_extended_pow

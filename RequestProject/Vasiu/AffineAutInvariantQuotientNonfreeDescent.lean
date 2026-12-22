@@ -50,7 +50,7 @@ theorem affineAutInvariantQuotient_nonfree_descent {Z : Scheme}
     have hc := congrArg (fun k : X ⟶ Z => X.isoSpec.inv ≫ k) hh'
     change X.isoSpec.inv ≫ ((X.isoSpec.hom ≫ quotientProj O Γ(X,⊤) G) ≫ h') =
       X.isoSpec.inv ≫ f at hc
-    simpa only [Category.assoc,Iso.inv_hom_id_assoc] using hc
+    simpa only [Category.assoc,Iso.inv_hom_id_assoc] using! hc
 
 /-- The projection is integral and surjective independently of freeness.
 This does NOT assert finite etaleness for ramified/stabilized actions. -/

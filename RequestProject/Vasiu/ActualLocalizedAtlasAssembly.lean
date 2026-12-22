@@ -178,9 +178,9 @@ structure ProducedRebasedLocalizedRingDiagram (R : Type) [CommRing R]
     exact (congrArg (E a.1.2) hx).trans ((E a.1.2).apply_symm_apply _)
   let D := ringDiagramOfPointwiseData A U (actualLocalizedLaterRing R i s j k) B'
     (fun a => F0 (arrow a.1.1 a.1.2 a.2))
-    (fun x => by simpa only [arrow] using hid0 x)
+    (fun x => by simpa only [arrow] using! hid0 x)
     (fun x y z hyx hzy => by
-      simpa only [arrow] using (hcomp0 (arrow x y hyx) (arrow y z hzy)).symm)
+      simpa only [arrow] using! (hcomp0 (arrow x y hyx) (arrow y z hzy)).symm)
     coeff hnat cmp hleft hright
   exact ⟨{ modelStage := j, refinement := k
            compositeImage := actualLocalizedCompositeIndex_image R i j k s

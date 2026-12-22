@@ -36,7 +36,7 @@ theorem weighted_coefficients_residue_zero (f : R →+* k)
     intro i
     obtain ⟨w, _, hw⟩ := scaled_point_cubic W V π hπ hA hB (hx i) (hy i)
     have hm := congrArg f hw
-    simpa [WeierstrassCurve.map, hfπ] using hm
+    simpa [WeierstrassCurve.map, hfπ] using! hm
   exact coefficients_eq_zero_of_split_threeDivision_cubic_roots
     (V.map f) h2 h3 (fun i => f (zs i)) hsF hcubic
 
@@ -60,9 +60,9 @@ theorem coefficients_divisibility_upgrade [IsDiscreteValuationRing R]
     rw [hspan]
     exact Ideal.subset_span (by simp)
   have h2f : (2 : IsLocalRing.ResidueField R) ≠ 0 := by
-    simpa only [map_natCast] using (h2.map (IsLocalRing.residue R)).ne_zero
+    simpa only [map_natCast] using! (h2.map (IsLocalRing.residue R)).ne_zero
   have h3f : (3 : IsLocalRing.ResidueField R) ≠ 0 := by
-    simpa only [map_natCast] using (h3.map (IsLocalRing.residue R)).ne_zero
+    simpa only [map_natCast] using! (h3.map (IsLocalRing.residue R)).ne_zero
   have hv := weighted_coefficients_residue_zero (IsLocalRing.residue R) h2f h3f
     W V π hπ ((IsLocalRing.residue_eq_zero_iff π).mpr hπmem) ha hb xs ys zs hz hs hy
   have hva : π ∣ a := by

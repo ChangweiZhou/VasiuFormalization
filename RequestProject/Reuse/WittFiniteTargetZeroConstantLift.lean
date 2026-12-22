@@ -21,7 +21,7 @@ theorem wittFiniteTarget_zeroConstant_lift (n : ℕ) (hn : 1≤n)
   change WittVector.map (Ideal.Quotient.mk (m^n)) (u : WittVector p Q) = w at he
   have hc : Ideal.Quotient.mk (m^n) ((u : WittVector p Q).coeff 0) = 0 := by
     have h := congrArg (fun z : WittVector p (Q ⧸ m^n) => z.coeff 0) he
-    simpa only [WittVector.map_coeff,h0] using h
+    simpa only [WittVector.map_coeff,h0] using! h
   have hcm : (u : WittVector p Q).coeff 0 ∈ m :=
     (Ideal.pow_le_self (Nat.ne_of_gt hn)) ((Ideal.Quotient.eq_zero_iff_mem).mp hc)
   have ht : WittVector.teichmuller p ((u : WittVector p Q).coeff 0) ∈ wittFinTwoRestrictedSubring p k := by

@@ -33,7 +33,7 @@ namespace VasiuICM.WeierstrassCubic
   · intro i
     dsimp only [k,q]
     rw [geometricKernelSectionEquiv_incl]
-    simpa only [G,d,Equiv.apply_symm_apply] using
+    simpa only [G,d,Equiv.apply_symm_apply] using!
       (geometricBasisSection_basisTuple W e (d.symm i)).symm
   · intro i j hij
     exact schemeSections_disjoint_of_injective (G.torsion N).hom

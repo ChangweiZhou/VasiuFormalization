@@ -48,8 +48,8 @@ lemma ringHom_surjective_of_spec_closedImmersion
     by
       have hR := (ConcreteCategory.bijective_of_isIso (Scheme.ΓSpecIso (.of R)).inv).2
       have hB := (ConcreteCategory.bijective_of_isIso (Scheme.ΓSpecIso (.of B)).hom).2
-      simpa only [CommRingCat.hom_comp,RingHom.coe_comp] using hB.comp (hs.comp hR)
-  simpa only [hn] using hsurj
+      simpa only [CommRingCat.hom_comp,RingHom.coe_comp] using! hB.comp (hs.comp hR)
+  simpa only [hn] using! hsurj
 
 /-- The actual restricted Spec morphism, not a supplied localization-map
 hypothesis, forces surjectivity of the literal Localization.awayMap. -/
@@ -117,7 +117,7 @@ theorem awayMap_surjective_comp_of_surjective
   obtain ⟨b,rfl⟩ := hσ c
   obtain ⟨a,n,ha⟩ := hθ b
   refine ⟨a,n,?_⟩
-  simpa only [RingHom.comp_apply,map_mul,map_pow] using congrArg σ ha
+  simpa only [RingHom.comp_apply,map_mul,map_pow] using! congrArg σ ha
 
 end VasiuICM
 #print axioms VasiuICM.away_nativeCoefficientMap_surjective_of_closedRestriction

@@ -22,7 +22,7 @@ theorem weierstrass_exists_singular_of_discriminant_zero_charTwo_aOne_zero
     (x^3 + W.a₂*x^2 + W.a₄*x + W.a₆) (by decide : 0 < (2 : ℕ))
   refine ⟨x,y,?_,?_,?_⟩
   · rw [WeierstrassCurve.Affine.equation_iff']
-    simpa only [ha1,ha3,zero_mul,add_zero] using sub_eq_zero.mpr hy
+    simpa only [ha1,ha3,zero_mul,add_zero] using! sub_eq_zero.mpr hy
   · rw [WeierstrassCurve.Affine.evalEval_polynomialX,ha1,zero_mul]
     linear_combination -3 * hx - (W.a₂*x + 2*W.a₄) * CharP.cast_eq_zero K 2
   · rw [WeierstrassCurve.Affine.evalEval_polynomialY,ha1,ha3]

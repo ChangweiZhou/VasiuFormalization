@@ -45,7 +45,7 @@ def intrinsicTorsionNineCoproductIso :
       (fun _ : TorsionComponentIndex => S) i
   have hw := congrArg (fun f => f ≫ (intrinsicTorsionCoproductIso R).hom ≫
     projectiveTorsionInclusion (universalCurve R) 3) h
-  simpa only [intrinsicTorsionNineCoproductIso, Iso.trans_hom, Category.assoc] using
+  simpa only [intrinsicTorsionNineCoproductIso, Iso.trans_hom, Category.assoc] using!
     hw.trans (intrinsicTorsionCoproductIso_label R (nineSectionIndex i))
 
 @[reassoc] theorem intrinsicTorsionNineCoproductIso_basisTuple (i : Fin (3*3)) :

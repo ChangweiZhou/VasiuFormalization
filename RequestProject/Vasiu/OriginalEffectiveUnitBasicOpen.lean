@@ -63,7 +63,7 @@ theorem identityDivisor_effectiveUnit_coordinate_basicOpen
     have hr' : M.presheaf.map (homOfLE hWU).op
         (Hom.app (A.unitToIdentityDivisor n) U.1 (1 : Γ(A.carrier,U.1))) =
         Hom.app (A.unitToIdentityDivisor n) W (1 : Γ(A.carrier,W)) := by
-      simpa only [map_one] using hr.symm
+      simpa only [map_one] using! hr.symm
     rw [hr',M.map_smul,map_pow] at hh
     exact hh
   rw [huW,_root_.map_smul,smul_eq_mul,A.carrier.basicOpen_mul,
@@ -98,7 +98,7 @@ theorem identityDivisor_orderThree_localProj_zero_open_image
   have h0 : (A.identityDivisorModule 3).presheaf.map (homOfLE le_top).op
       (A.identityDivisorOrderThreeSections x y 0) =
       Hom.app (A.unitToIdentityDivisor 3) W (1 : Γ(A.carrier,W)) := by
-    simpa only [identityDivisorOrderThreeSections,if_pos rfl] using
+    simpa only [identityDivisorOrderThreeSections,if_pos rfl] using!
       A.identityDivisor_unit_global_restrict 3 W
   rw [h0]
   exact A.identityDivisor_effectiveUnit_coordinate_basicOpen 3 (by decide) U t hI ξ hξ he W hWU η hη

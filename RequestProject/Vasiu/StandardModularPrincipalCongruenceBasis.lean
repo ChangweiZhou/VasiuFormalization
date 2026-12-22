@@ -52,7 +52,7 @@ theorem principalLevel_intersection_eq_one (p : ℕ) (hp : p.Prime)
     change _ ∧ generalLinearThreeAwayFromPMatrixPrincipalCongruent p hp c.1 _ at hh
     exact awayFromPIntegralMultiple_of_dvd (show N ∣ c.1 from ⟨p + 1, rfl⟩)
       (hh.2 i j)
-  simpa using sub_eq_zero.mp hzero
+  simpa using! sub_eq_zero.mp hzero
 
 /-- Every identity neighbourhood contains an actual principal congruence level. -/
 theorem principalLevelsNhdsBasis (p : ℕ) (hp : p.Prime) :

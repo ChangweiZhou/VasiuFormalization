@@ -160,7 +160,7 @@ private theorem partialAdditionChartSum_compatible (i j : Bool) :
       pullback.snd (secantToUnion W) (tangentNeighborhoodToUnion W) ≫
         tangentNeighborhoodSum W
     apply partialAddition_agrees_of_comp_eq W
-    simpa only [Category.assoc, secantToUnion_open, tangentNeighborhoodToUnion_open] using
+    simpa only [Category.assoc, secantToUnion_open, tangentNeighborhoodToUnion_open] using!
       congrArg (fun k => k ≫ secantTangentUnionInclusion W)
         (pullback.condition (f := secantToUnion W) (g := tangentNeighborhoodToUnion W))
   · change pullback.fst (tangentNeighborhoodToUnion W) (secantToUnion W) ≫
@@ -168,7 +168,7 @@ private theorem partialAdditionChartSum_compatible (i j : Bool) :
       pullback.snd (tangentNeighborhoodToUnion W) (secantToUnion W) ≫ secantSum W
     symm
     apply partialAddition_agrees_of_comp_eq W
-    simpa only [Category.assoc, secantToUnion_open, tangentNeighborhoodToUnion_open] using
+    simpa only [Category.assoc, secantToUnion_open, tangentNeighborhoodToUnion_open] using!
       congrArg (fun k => k ≫ secantTangentUnionInclusion W)
         (pullback.condition (f := tangentNeighborhoodToUnion W) (g := secantToUnion W)).symm
   · change pullback.fst (tangentNeighborhoodToUnion W) (tangentNeighborhoodToUnion W) ≫
@@ -210,7 +210,7 @@ def secantTangentSum : secantTangentUnionScheme W ⟶ projectiveScheme W :=
   · change secantToUnion W ≫ (secantTangentSum W ≫ structureMorphism W) =
       secantToUnion W ≫ (secantTangentUnionInclusion W ≫
         pullback.fst (structureMorphism W) (structureMorphism W) ≫ structureMorphism W)
-    simpa only [← Category.assoc, secantToUnion_sum, secantToUnion_open] using secantSum_over W
+    simpa only [← Category.assoc, secantToUnion_sum, secantToUnion_open] using! secantSum_over W
   · change tangentNeighborhoodToUnion W ≫ (secantTangentSum W ≫ structureMorphism W) =
       tangentNeighborhoodToUnion W ≫ (secantTangentUnionInclusion W ≫
         pullback.fst (structureMorphism W) (structureMorphism W) ≫ structureMorphism W)

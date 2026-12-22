@@ -17,7 +17,7 @@ def rootsUnityInclusionAlgHom : rootsUnityAlgebra R n →ₐ[R] rootsUnityAlgebr
       have hp : AdjoinRoot.root ((X : R[X]) ^ m - 1) ^ n = 1 := by
         obtain ⟨d, rfl⟩ := hmn
         rw [pow_mul, rootsUnityAlgebra_root_pow, one_pow]
-      simpa using sub_eq_zero.mpr hp)
+      simpa using! sub_eq_zero.mpr hp)
 
 @[simp] theorem rootsUnityInclusionAlgHom_root :
     rootsUnityInclusionAlgHom R hmn (AdjoinRoot.root ((X : R[X]) ^ n - 1)) =

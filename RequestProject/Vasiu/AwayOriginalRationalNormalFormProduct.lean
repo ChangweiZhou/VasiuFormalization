@@ -47,7 +47,7 @@ theorem awayOriginalRationalNormalForm_schemeCandidate_product :
       awayIntegralOuterInverseMatrix p hp th.d tg.d th.L (tg.L*th.U) tg.U =
     ((tgh.a*(th.b*tg.b):ℕ):RationalAwayFromPAdeleRing p hp) •
       awayIntegralOuterInverseMatrix p hp tgh.d 1 tgh.L 1 tgh.U := by
-    simpa only [awayIntegralOuterInverseMatrix_single, Nat.cast_mul] using hclear
+    simpa only [awayIntegralOuterInverseMatrix_single, Nat.cast_mul] using! hclear
   have hwords := awayIntegralPositiveOuterWord_comparison p hp hp5
     ((th.a*tg.a)*tgh.b) th.d tg.d (tgh.a*(th.b*tg.b)) tgh.d 1
     (Nat.mul_pos (Nat.mul_pos th.a_pos tg.a_pos) tgh.b_pos) th.d_pos tg.d_pos

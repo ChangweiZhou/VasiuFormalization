@@ -21,7 +21,7 @@ theorem torsionStruct_baseChange_isPullback (n : ℕ) :
   change IsPullback (G.torsionBaseChange n g)
     ((G.baseChange g).torsionIncl n ≫ (G.baseChange g).hom)
     (G.torsionIncl n ≫ G.hom) g at h
-  simpa only [torsionIncl_comp_hom, torsion_hom] using h
+  simpa only [torsionIncl_comp_hom, torsion_hom] using! h
 
 theorem IsDrinfeldBasisOver.lower_affineTest
     [IsSeparated G.hom] [SmoothOfRelativeDimension 1 G.hom]
@@ -47,7 +47,7 @@ theorem IsDrinfeldBasisOver.lower_affineTest
   have hu := IsDrinfeldBasisOver.actualBaseChange G g n P Q h
   have hl := IsDrinfeldBasisOver.lower (G.baseChange g) hn hmn hu
   have hp := (G.isDrinfeldBasisOver_actualBaseChange_iff g m _ _).mp hl
-  simpa only [baseChangeProjectSection_nsmul, baseChangeProjectSection_lift] using hp
+  simpa only [baseChangeProjectSection_nsmul, baseChangeProjectSection_lift] using! hp
 
 end VasiuICM.CommGroupSchemeOver
 #print axioms VasiuICM.CommGroupSchemeOver.torsionStruct_baseChange_isPullback

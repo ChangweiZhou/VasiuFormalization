@@ -15,7 +15,7 @@ def coefficientPointAffineHom (f : R →+* S) (b c : S)
     rw [levelIdeal, Ideal.span_le]
     rintro x (rfl : x = levelRelation R)
     change MvPolynomial.eval₂Hom f ![b,c] (levelRelation R) = 0
-    simpa [levelRelation,bPolynomial,cPolynomial] using hr)
+    simpa [levelRelation,bPolynomial,cPolynomial] using! hr)
 
 @[simp] theorem coefficientPointAffineHom_b (f : R →+* S) (b c : S) (hr) :
     coefficientPointAffineHom R f b c hr (bBase R) = b := by

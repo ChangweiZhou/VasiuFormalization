@@ -58,7 +58,7 @@ theorem pointsDirectProductEquiv_symm_continuous_evaluationTopology :
   intro x
   induction x using TensorProduct.induction_on with
   | zero =>
-      simpa using (continuous_const : Continuous
+      simpa using! (continuous_const : Continuous
         (fun _ : G.Points A × H.Points A => (0 : A)))
   | tmul a b =>
       change Continuous (fun p : G.Points A × H.Points A => p.1 a * p.2 b)

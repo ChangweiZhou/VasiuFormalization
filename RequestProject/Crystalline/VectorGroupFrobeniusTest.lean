@@ -208,7 +208,7 @@ theorem pow_eq_of_isLinear_frob {p : ℕ} {S : Scheme.{u}} (r : Γ(S, ⊤))
       ≫ scalarMul lineIdx.{u} S).appTop (coord S (PUnit.unit : lineIdx.{u})) = r * r := by
     have h4 := coord_lift_scalarMul (constPt S r) (constPt S r) hcompat
       (PUnit.unit : lineIdx.{u})
-    simpa using h4
+    simpa using! h4
   rw [h3] at h1
   have h2 : (r * r) ^ p = r ^ (2 * p) := by
     rw [← pow_two, ← pow_mul, mul_comm]
@@ -235,7 +235,7 @@ theorem not_isLinear_frob {p : ℕ} (hp : p.Prime) :
       = ((Polynomial.X : Polynomial (ZMod p)) ^ (p + 1)) := by
     have h1 := congrArg
       (fun s => (Scheme.ΓSpecIso (CommRingCat.of (Polynomial (ZMod p)))).hom s) hpow
-    simpa [← CommRingCat.comp_apply] using h1
+    simpa [← CommRingCat.comp_apply] using! h1
   haveI : Fact p.Prime := ⟨hp⟩
   have hdeg := congrArg Polynomial.natDegree himg
   rw [Polynomial.natDegree_X_pow, Polynomial.natDegree_X_pow] at hdeg

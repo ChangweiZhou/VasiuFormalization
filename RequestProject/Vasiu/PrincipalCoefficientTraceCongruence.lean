@@ -42,7 +42,7 @@ theorem polynomialCoefficient_differentialTrace_lowJet_congr
     (KaehlerDifferential.polynomialEquiv K).toLinearMap.comp (differentialTrace K e)
   have hm : c-d ∈ Ideal.span {algebraMap (Polynomial K) B (Polynomial.X ^ N)} := by
     have hh := Ideal.Quotient.eq.mp h
-    simpa only [xPowerIdeal, Ideal.map_span, Set.image_singleton] using hh
+    simpa only [xPowerIdeal, Ideal.map_span, Set.image_singleton] using! hh
   exact principalCoefficient_linearMap_quotient_congr L (Polynomial.X ^ N) c d ω hm
 
 theorem polynomialCoefficient_differentialTrace_replace_selectedLift

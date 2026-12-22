@@ -23,14 +23,14 @@ include E F in
   have hn : (FractionalIdeal.dual P E (1 : FractionalIdeal B⁰ F))⁻¹ ≠ 0 :=
     inv_ne_zero (FractionalIdeal.dual_ne_zero P E one_ne_zero)
   apply hn
-  simpa only [FractionalIdeal.coeIdeal_bot] using he.symm
+  simpa only [FractionalIdeal.coeIdeal_bot] using! he.symm
 
 include E F in
  theorem principalDifferent_generator_ne_zero_actualFields
     (h : B) (hd : differentIdeal P B = Ideal.span {h}) : h ≠ 0 := by
   intro hz
   apply differentIdeal_ne_bot_actualFields P B E F
-  simpa only [hz, Ideal.span_singleton_zero] using hd
+  simpa only [hz, Ideal.span_singleton_zero] using! hd
 
 end VasiuICM
 #print axioms VasiuICM.principalDifferent_generator_ne_zero_actualFields

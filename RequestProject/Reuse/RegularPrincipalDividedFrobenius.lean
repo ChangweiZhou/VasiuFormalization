@@ -34,7 +34,7 @@ theorem regularPrincipalDividedFrobenius_span_range :
   intro a ha
   have h1 : (1:A) ∈ Submodule.span A (Set.range (regularPrincipalDividedFrobenius A E hE σ)) :=
     Submodule.subset_span ⟨principalIdealGenerator A E, regularPrincipalDividedFrobenius_generator A E hE σ⟩
-  simpa only [smul_eq_mul,mul_one] using
+  simpa only [smul_eq_mul,mul_one] using!
     (Submodule.span A (Set.range (regularPrincipalDividedFrobenius A E hE σ))).smul_mem a h1
 
 end VasiuICM

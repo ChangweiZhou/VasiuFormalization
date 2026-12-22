@@ -60,6 +60,6 @@ theorem generic_kummer_root_forces_exponent_zero
     refine' ⟨ Polynomial.X ^ ℓ - Polynomial.C ( u * π ^ a ), _, _ ⟩;
     · exact Polynomial.monic_X_pow_sub_C _ ( by positivity );
     · simp +decide [ hb ];
-  have := kummer_specialization_forces_exponent_zero hπ hu hℓ ( show b₀ ^ ℓ = u * π ^ a from by simpa [ ← hb₀, ← map_pow, ← map_mul ] using hb ) halt; aesop;
+  have := kummer_specialization_forces_exponent_zero hπ hu hℓ ( show b₀ ^ ℓ = u * π ^ a from by simpa [ ← hb₀, ← map_pow, ← map_mul ] using! hb ) halt; aesop;
 
 end VasiuICM.Verified

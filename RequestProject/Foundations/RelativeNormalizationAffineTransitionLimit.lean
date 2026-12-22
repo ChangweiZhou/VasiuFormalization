@@ -151,7 +151,7 @@ theorem isIntegrallyClosedIn_app_of_generic_chart_normalization
     have hh := SchemeNormalization.IsNormalizationOfIn.generic_precompose_iso
       j hsource (genericRestrictIso q U).symm
     dsimp only [j] at hh
-    simpa only [Iso.symm_hom, genericRestrictIso_inv_proj] using hh
+    simpa only [Iso.symm_hom, genericRestrictIso_inv_proj] using! hh
   haveI : IsAffine U.toScheme := hU
   have hclosed := SchemeNormalization.isIntegrallyClosedIn_of_isNormalizationOfIn_id
     (p ∣_ U) hres (isAffineOpen_top _)

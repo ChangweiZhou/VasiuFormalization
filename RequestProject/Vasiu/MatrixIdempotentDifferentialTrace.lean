@@ -37,7 +37,7 @@ lemma tracePair_idempotent_derivative_zero (D : Derivation K P M)
   exact add_left_cancel (show
     tracePair (E * C) (entryDerivative D E) +
       tracePair (E * C) (entryDerivative D E) =
-    tracePair (E * C) (entryDerivative D E) + 0 by simpa using h.symm)
+    tracePair (E * C) (entryDerivative D E) + 0 by simpa using! h.symm)
 
 lemma tracePair_idempotent_scalar_block (D : Derivation K P M)
     (E C B : Matrix ι ι P) (a : P)
@@ -52,7 +52,7 @@ lemma tracePair_idempotent_scalar_block (D : Derivation K P M)
     rw [← mul_assoc, hBE, hEB, Matrix.smul_mul]
   have hzero := tracePair_idempotent_derivative_zero D E C hE hCE
   have hscalar : E * B = (a • (1 : Matrix ι ι P)) * E := by
-    simpa only [Matrix.smul_mul, one_mul] using hEB
+    simpa only [Matrix.smul_mul, one_mul] using! hEB
   calc
     tracePair (E * C) (entryDerivative D B) =
         tracePair (E * C) (entryDerivative D (E * B)) := by

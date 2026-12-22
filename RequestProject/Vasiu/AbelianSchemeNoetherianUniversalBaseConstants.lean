@@ -106,7 +106,7 @@ theorem baseChange_appTop_bijective_of_noetherian_affine_source :
     have htarget : E0D (d ⊗ₜ[R] c) = k.val := by
       have h := congrArg E0 hd
       change E0D (d ⊗ₜ[R] c) = E0 (E0.symm k.val) at h
-      simpa only [E0.apply_symm_apply] using h
+      simpa only [E0.apply_symm_apply] using! h
     refine ⟨d,?_⟩
     apply EJ.symm.injective
     apply ET.injective

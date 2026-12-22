@@ -547,7 +547,7 @@ theorem lieTangentMap_ker_le_range (X : MessingVectorExtension A) :
   have hvMap : lieTangentMap X.proj v = 0 := LinearMap.mem_ker.mp hv
   have hvHom : v.hom ≫ X.proj = 1 := by
     have h := congrArg LieTangent.hom hvMap
-    simpa only [lieTangentMap_hom, LieTangent.hom_zero] using h
+    simpa only [lieTangentMap_hom, LieTangent.hom_zero] using! h
   obtain ⟨g, hg, -⟩ := X.incl_isKernel v.hom hvHom
   have hgTangent : IsTangentVector g := by
     apply (cancel_mono X.incl).mp
@@ -699,7 +699,7 @@ theorem dualMap_surjective_of_exact [Module.Projective Rr W]
     have hq0 : q (i v) = i v := by rw [hqapp, hpi]; simp
     have h2 : q' (i v) = (LinearEquiv.ofInjective i hi) v := by
       apply Subtype.ext
-      simpa [hq'] using hq0
+      simpa [hq'] using! hq0
     rw [hr]
     simp [h2]
   intro phi

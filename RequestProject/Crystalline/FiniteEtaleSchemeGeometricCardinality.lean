@@ -101,6 +101,6 @@ theorem finiteEtale_geometricFibre_rank [IsAlgClosed K]
   have e := schemeHomOverPullbackEquiv
     (CategoryTheory.Limits.pullback.fst f b) (CategoryTheory.Limits.pullback.snd f b)
     f b (CategoryTheory.IsPullback.of_hasPullback f b) (𝟙 _)
-  simpa only [Category.id_comp] using Nat.card_congr e
+  simpa only [Category.id_comp] using! Nat.card_congr e
 
 end VasiuICM

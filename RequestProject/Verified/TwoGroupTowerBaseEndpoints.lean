@@ -110,7 +110,7 @@ noncomputable def zeroBaseAlgEquiv (T : TwoGroupTower B G)
     apply Dquot.algebraMap_injective
     have h2 : stageIncl T 0 (algebraMap A (StageRing T 0) a)
         = stageIncl T 0 (algebraMap A (StageRing T 0) a') := congrArg _ h
-    simpa [Algebra.ofId, stageBaseHom] using h2
+    simpa [Algebra.ofId, stageBaseHom] using! h2
   · -- surjectivity
     haveI := Dquot.isInvariant
     rintro s
@@ -119,7 +119,7 @@ noncomputable def zeroBaseAlgEquiv (T : TwoGroupTower B G)
       intro g
       have : (⟨g, by rw [T.H_zero]; trivial⟩ : T.H 0) • (s : B) = (s : B) :=
         s.2 ⟨g, by rw [T.H_zero]; trivial⟩
-      simpa using this
+      simpa using! this
     obtain ⟨a, ha⟩ := Algebra.IsInvariant.isInvariant (A := A) (G := G) (s : B) hfix
     refine ⟨a, Subtype.ext ?_⟩
     show ((stageBaseHom T 0 a : StageRing T 0) : B) = (s : B)

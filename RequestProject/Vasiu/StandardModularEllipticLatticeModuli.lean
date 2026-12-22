@@ -93,7 +93,7 @@ theorem periodLatticeModuliClass_integral_invariant
     refine ⟨((z 1 1 : ℤ) : ℂ) - ((z 1 0 : ℤ) : ℂ) * period J, ?_, ?_⟩
     · exact integral_period_denominator_ne_zero z J
     · intro w
-      simpa [periodPair, periodLattice, mul_comm] using
+      simpa [periodPair, periodLattice, mul_comm] using!
         (scaled_periodLattice_mem_iff z J (w := w))
   exact isHomothetic_symm h
 

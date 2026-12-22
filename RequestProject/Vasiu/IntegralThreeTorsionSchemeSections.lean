@@ -17,7 +17,7 @@ local instance : (universalCurve R).IsElliptic := universalCurve_isElliptic R
 
 theorem coordinate_onCurve (k : Fin 4) (s : Bool) : (universalCurve R).toAffine.Equation (x k) (y k s) := by
   rw [WeierstrassCurve.Affine.equation_iff]
-  simpa only [universalCurve,zero_mul,add_zero] using sectionEquation R k s
+  simpa only [universalCurve,zero_mul,add_zero] using! sectionEquation R k s
 
 def coordinateAlgHom (k : Fin 4) (s : Bool) : AffineCoordinateRing W →ₐ[CoordinateRing R] CoordinateRing R :=
   affineEquationAlgHom W (coordinate_onCurve R k s)
@@ -62,21 +62,21 @@ theorem coordinateSection_plus :
     affineAlgSectionPair W (coordinateAlgHom R 0 false) (coordinateAlgHom R 1 false) ≫
       projectiveAddition W = coordinateSection R 2 false := by
   apply affineAlgSection_add_secant
-  · simpa only [coordinateAlgHom_X] using xc_sub_isUnit R (by decide : (0 : Fin 4) ≠ 1)
+  · simpa only [coordinateAlgHom_X] using! xc_sub_isUnit R (by decide : (0 : Fin 4) ≠ 1)
   · simp only [coordinateAlgHom_X,coordinateAlgHom_Y]
-    simpa only [universalCurve,add_zero] using plus_secant_x R
+    simpa only [universalCurve,add_zero] using! plus_secant_x R
   · simp only [coordinateAlgHom_X,coordinateAlgHom_Y]
-    simpa only [universalCurve,add_zero] using plus_secant_y R
+    simpa only [universalCurve,add_zero] using! plus_secant_y R
 
 theorem coordinateSection_minus :
     affineAlgSectionPair W (coordinateAlgHom R 0 false) (coordinateAlgHom R 1 true) ≫
       projectiveAddition W = coordinateSection R 3 false := by
   apply affineAlgSection_add_secant
-  · simpa only [coordinateAlgHom_X] using xc_sub_isUnit R (by decide : (0 : Fin 4) ≠ 1)
+  · simpa only [coordinateAlgHom_X] using! xc_sub_isUnit R (by decide : (0 : Fin 4) ≠ 1)
   · simp only [coordinateAlgHom_X,coordinateAlgHom_Y]
-    simpa only [universalCurve,add_zero] using minus_secant_x R
+    simpa only [universalCurve,add_zero] using! minus_secant_x R
   · simp only [coordinateAlgHom_X,coordinateAlgHom_Y]
-    simpa only [universalCurve,add_zero] using minus_secant_y R
+    simpa only [universalCurve,add_zero] using! minus_secant_y R
 
 end VasiuICM.StandardModularIntegralLevelThree.IntegralTorsionSections
 #print axioms VasiuICM.StandardModularIntegralLevelThree.IntegralTorsionSections.coordinate_onCurve

@@ -37,5 +37,5 @@ theorem wittTargetMaximalQuotientStep_kernel_prime_zero (n : ℕ)
   have hp : (p:Q) ∈ m := by
     rw [wittLinearQuotient_maximalIdeal]
     exact Ideal.subset_span (Set.mem_insert _ _)
-  simpa only [map_natCast] using idealPowerQuotientStep_kernel_annihilator Q m n (p:Q) hp x
+  simpa only [map_natCast] using! idealPowerQuotientStep_kernel_annihilator Q m n (p:Q) hp x
 end VasiuICM

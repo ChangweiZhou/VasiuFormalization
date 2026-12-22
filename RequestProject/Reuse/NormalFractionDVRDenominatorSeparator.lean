@@ -71,7 +71,7 @@ theorem exists_dvr_denominator_separator
   letI : FaithfulSMul A (Localization.AtPrime q) := IsLocalization.AtPrime.faithfulSMul (S := Localization.AtPrime q) A q
   have haL : algebraMap A (Localization.AtPrime q) a ≠ 0 :=
     fun h => ha ((FaithfulSMul.algebraMap_injective A (Localization.AtPrime q))
-      (by simpa using h))
+      (by simpa using! h))
   have hcL := localization_not_mem_principal_of_denominator A q a c
     (fun r hr => (hqc r).mpr hr)
   have hdvr := dvr_of_denominator (Localization.AtPrime q)

@@ -98,7 +98,7 @@ theorem exists_positiveDiagonalNativeTraceKernelOriginOpen
   have hu0 : ε0 u0 = 0 := traceOriginNeighborhoodU_evaluation W s hsu
   have hD0 : ε0 D0 = 1 := traceOriginNeighborhoodD_evaluation W s hsu
   have hdC : (d : ℂ) ≠ 0 := by exact_mod_cast (Nat.ne_of_gt hd)
-  have hq0 : ε0 q0 ≠ 0 := by simpa only [q0,map_natCast] using hdC
+  have hq0 : ε0 q0 ≠ 0 := by simpa only [q0,map_natCast] using! hdC
   have hker0 : RingHom.ker ε0 = Ideal.span {u0} := nativeTraceFirstAugmentation_ker W s hsu
   have hfyU : fy (affineU V) = traceOriginOutputU u0 D0 A0 B0 q0 :=
     traceOriginTargetYRingHom_U V b f hf u v X Y hE hX hY

@@ -21,8 +21,8 @@ theorem nativeWeierstrassCoordinateMap_injective_of_normalForms
     apply Polynomial.ringHom_ext'
     · apply RingHom.ext
       intro r
-      simpa only [RingHom.comp_apply,Polynomial.coe_eval₂RingHom,Polynomial.eval₂_C] using hC r
-    · simpa only [RingHom.comp_apply,Polynomial.coe_eval₂RingHom,Polynomial.eval₂_X] using hx
+      simpa only [RingHom.comp_apply,Polynomial.coe_eval₂RingHom,Polynomial.eval₂_C] using! hC r
+    · simpa only [RingHom.comp_apply,Polynomial.coe_eval₂RingHom,Polynomial.eval₂_X] using! hx
   have hp (p : R[X]) : f (WeierstrassCurve.Affine.CoordinateRing.mk W (C p)) = p.eval₂ σ x :=
     DFunLike.congr_fun heval p
   apply (injective_iff_map_eq_zero f).mpr
@@ -77,7 +77,7 @@ theorem filteredCubicChartZeroMap_injective_of_normalForms
   apply e.injective
   apply hi
   change f (e.symm (e a)) = f (e.symm (e b))
-  simpa only [RingEquiv.symm_apply_apply] using hab
+  simpa only [RingEquiv.symm_apply_apply] using! hab
 
 end VasiuICM
 #print axioms VasiuICM.nativeWeierstrassCoordinateMap_injective_of_normalForms

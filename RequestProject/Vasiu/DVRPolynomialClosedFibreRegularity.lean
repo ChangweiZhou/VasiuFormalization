@@ -41,7 +41,7 @@ theorem dvrPolynomial_closedFibre_spanFinrank_le_two
   obtain ⟨π, f, hq⟩ := dvrPolynomial_exists_two_generators O q hmq
   rw [hq]
   refine (Submodule.spanFinrank_span_le_ncard_of_finite (by simp)).trans ?_
-  simpa using Set.ncard_insert_le (Polynomial.C π) ({f} : Set O[X])
+  simpa using! Set.ncard_insert_le (Polynomial.C π) ({f} : Set O[X])
 
 /-- Closed points of the special fibre have height two and at most two
 localized maximal-ideal generators, so their local rings satisfy the criterion. -/

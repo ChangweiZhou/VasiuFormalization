@@ -154,7 +154,7 @@ theorem kaehlerPullbackMap_id {A : Type u} [CommRing A] {X : Scheme.{u}}
     (Scheme.Modules.pullbackPushforwardAdjunction (𝟙 X))
     (Scheme.Modules.pullbackId X).hom gX.kaehler
   rw [Scheme.Modules.conjugateEquiv_pullbackId_hom] at h
-  simpa using h
+  simpa using! h
 
 /-- The actual Kähler pullback map composes using the actual pullback
 associativity isomorphism. This needs neither smoothness nor cartesianness. -/
@@ -183,7 +183,7 @@ theorem kaehlerPullbackMap_comp
       (Scheme.Modules.pushforwardComp φ ψ).hom.app gX.kaehler
   rw [Adjunction.homEquiv_naturality_left, kaehlerPullbackMap_homEquiv,
     Adjunction.homEquiv_naturality_right, kaehlerPullbackMap_homEquiv]
-  simpa only [Category.assoc] using k1_comp gZ gY gX ψ φ hψ hφ
+  simpa only [Category.assoc] using! k1_comp gZ gY gX ψ φ hψ hφ
 
 end AlgebraicGeometry.Scheme.Hom
 

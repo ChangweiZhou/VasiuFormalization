@@ -39,7 +39,7 @@ local notation "S" => Spec (CommRingCat.of R)
   have hlt : z.1.val < d*N := lt_of_lt_of_le z.1.val_lt hle
   have hdiv : N ∣ d*N := dvd_mul_left N d
   have hd : d*N/N = d := by
-    simpa only [Nat.mul_comm] using (Nat.mul_div_cancel_left d (NeZero.pos N))
+    simpa only [Nat.mul_comm] using! (Nat.mul_div_cancel_left d (NeZero.pos N))
   simp only [RelativeGroupLaw.basisTupleOver, DrinfeldIndex.pairEquiv_val_div,
     DrinfeldIndex.pairEquiv_val_mod, DrinfeldIndex.cyclicDegreeUpperIndex,
     ZMod.val_natCast_of_lt hlt, DrinfeldIndex.lower_val hdiv, hd]

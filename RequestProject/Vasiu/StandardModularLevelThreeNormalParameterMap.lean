@@ -33,14 +33,14 @@ def map (p : Parameters A) (f : A →+* B) : Parameters B where
   b := f p.b
   d := f p.d
   b_formula := by
-    simpa only [map_mul, map_sub, map_one] using congrArg f p.b_formula
+    simpa only [map_mul, map_sub, map_one] using! congrArg f p.b_formula
   level_relation := by
     simpa only [normalRelation, map_add, map_sub, map_mul, map_pow,
       map_ofNat, map_zero] using congrArg f p.level_relation
   d_isUnit := p.d_isUnit.map f
   b_isUnit := p.b_isUnit.map f
   smooth_isUnit := by
-    simpa only [map_sub, map_pow, map_mul, map_ofNat] using p.smooth_isUnit.map f
+    simpa only [map_sub, map_pow, map_mul, map_ofNat] using! p.smooth_isUnit.map f
 
 @[simp] theorem map_a (p : Parameters A) (f : A →+* B) : (p.map f).a = f p.a := rfl
 
@@ -63,7 +63,7 @@ theorem map_scalingUnit (p : Parameters A) (f : A →+* B) :
   apply (p.map f).scaleDenominator_isUnit.mul_right_cancel
   change f (p.scalingUnit : A) * (3 * (f p.d + 1)) = _
   have h : f (p.scalingUnit : A) * (3 * (f p.d + 1)) = f p.a + 3 := by
-    simpa only [map_mul, map_add, map_ofNat, map_one] using
+    simpa only [map_mul, map_add, map_ofNat, map_one] using!
       congrArg f p.scalingUnit_mul_denominator
   exact h.trans (p.map f).scalingUnit_mul_denominator.symm
 

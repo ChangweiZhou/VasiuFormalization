@@ -154,7 +154,7 @@ theorem originalBoundary_paired_weighted_readback
     U ⟨W,hW⟩ (A.one s) hx hxW τ b hb t rfl hbτ ξ hinc z aU w.left haU
     w.left_projection ω σK ht hJ
   have hboundaryZ := hbound ω hω z w
-  simpa only [Nat.add_sub_cancel] using
+  simpa only [Nat.add_sub_cancel] using!
     hboundaryZ.trans (hcompare.symm.trans hreadU.symm)
 
 end VasiuICM.AbelianSchemeCore

@@ -34,7 +34,7 @@ theorem principalAugmentationDividedRemainder_parameter_mul (x : C) :
     change t ∈ RingHom.ker σ.toRingHom
     rw [hI]
     exact Ideal.mem_span_singleton_self t
-  simpa [ht0] using principalAugmentationDividedRemainder_spec σ ht hI (t * x)
+  simpa [ht0] using! principalAugmentationDividedRemainder_spec σ ht hI (t * x)
 
 /-- The literal divided remainder satisfies its one-sided product rule. -/
 theorem principalAugmentationDividedRemainder_mul (x y : C) :

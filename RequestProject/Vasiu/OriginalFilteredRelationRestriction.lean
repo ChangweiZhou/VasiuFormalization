@@ -92,7 +92,7 @@ theorem identityDivisor_filtered_relation_restrict
         (homOfLE (show W ≤ ⊤ from le_top)).op) (1 : Γ(A.carrier,⊤))
     change Hom.app (A.unitToIdentityDivisor n) W
       (A.carrier.presheaf.map (homOfLE le_top).op (1 : Γ(A.carrier,⊤))) = _ at hn
-    simpa only [map_one] using hn.symm
+    simpa only [map_one] using! hn.symm
   have hlocal := congrArg (r 6) hrel
   simp only [radd,rsub,rsmul,rord,rconst] at hlocal
   simp only [rprod 3 3,rprod 2 4,rprod 2 2,rprod 2 3] at hlocal

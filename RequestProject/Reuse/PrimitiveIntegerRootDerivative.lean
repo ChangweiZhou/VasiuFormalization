@@ -22,7 +22,7 @@ theorem primitiveIntegerRoot_derivative_isUnit :
     simp
   have hmapd : (F.map (Int.castRingHom R)).derivative.map (residue R) =
       (minpoly (ZMod p) α).derivative.map (algebraMap (ZMod p) (ResidueField R)) := by
-    simpa only [Polynomial.derivative_map] using congrArg Polynomial.derivative hmap
+    simpa only [Polynomial.derivative_map] using! congrArg Polynomial.derivative hmap
   apply (residue_ne_zero_iff_isUnit _).mp
   rw [← Polynomial.eval_map_apply, hres, hmapd, Polynomial.eval_map, ← Polynomial.aeval_def]
   exact (PerfectField.separable_of_irreducible

@@ -84,7 +84,7 @@ theorem existsUnique_proj_of_map_to_local
         have h_zero : (Pi.single j (x j) - x) * Pi.single j 1 = 0 := by
           ext i; by_cases hi : i = j <;> simp +decide [ hi ] ;
           aesop
-        simpa [ hj ] using congr_arg f h_zero;
+        simpa [ hj ] using! congr_arg f h_zero;
       rw [ ← neg_sub, map_neg, h_zero, neg_zero ];
   · rintro k ⟨ g, hg ⟩;
     by_cases hk : k = j <;> simp_all +decide

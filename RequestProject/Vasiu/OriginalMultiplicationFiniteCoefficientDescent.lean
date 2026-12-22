@@ -41,7 +41,7 @@ theorem multiplication_descends_to_finite_coefficient_stage
       _ = e2.hom ≫ pullback.fst A.hom A.hom ≫ A.hom ≫ β := by
         rw [← Category.assoc A.mul,A.mul_hom,Category.assoc]
       _ = pullback.snd p2 β ≫ β := by
-        simpa only [Category.assoc] using congrArg (fun z => z ≫ β)
+        simpa only [Category.assoc] using! congrArg (fun z => z ≫ β)
           (originalProductBaseChangeComparison_hom_structure p0 β A.hom e he)
       _ = pullback.fst p2 β ≫ p2 := pullback.condition.symm
   obtain ⟨E,hE,aE,hread,hp⟩ := exists_finite_coefficient_stage_morphism p2 p0 a ha
@@ -55,7 +55,7 @@ theorem multiplication_descends_to_finite_coefficient_stage
     rw [show lE ≫ pullback.snd p0 βE = pullback.snd p2 βE from pullback.lift_snd ..]
     apply (cancel_epi eE.hom).mp
     simp only [← Category.assoc,eE.hom_inv_id,Category.id_comp]
-    simpa only [Category.assoc] using
+    simpa only [Category.assoc] using!
       (relativeProductBaseChangeIso_hom_fst_snd p0 βE).symm
   · change finiteCoefficientBaseChangeProjection p2 (op ⟨E,hE⟩) ≫
       eE.hom ≫ (eE.inv ≫ lE) ≫ pullback.fst p0 βE = a

@@ -41,12 +41,12 @@ theorem coefficient_stage_common_inverse_maps
       (((h.comp f).restrictScalars R).comp iC) = (coefficientStageMap hAD).comp iC := by
     have hpush := congrArg (fun k => (coefficientStageMap (B := C)
       (show D₁ ≤ D from le_sup_left)).comp k) h₁
-    simpa only [← AlgHom.comp_assoc, coefficient_stage_map_comp] using hpush
+    simpa only [← AlgHom.comp_assoc, coefficient_stage_map_comp] using! hpush
   have hB' : (coefficientStageMap hAD).comp
       (((f.comp h).restrictScalars R).comp iB) = (coefficientStageMap hAD).comp iB := by
     have hpush := congrArg (fun k => (coefficientStageMap (B := B)
       (show D₂ ≤ D from le_sup_right)).comp k) h₂
-    simpa only [← AlgHom.comp_assoc, coefficient_stage_map_comp] using hpush
+    simpa only [← AlgHom.comp_assoc, coefficient_stage_map_comp] using! hpush
   exact ⟨D,hAD,hD₁.sup hD₂,
     coefficientStageScalarMapExtension_leftInverse hAD f h hC',
     coefficientStageScalarMapExtension_leftInverse hAD h f hB'⟩

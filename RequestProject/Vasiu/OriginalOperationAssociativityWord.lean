@@ -52,7 +52,7 @@ theorem associativity_word_ambient :
   have hh' := congrArg (fun f =>
     (originalTripleBaseChangeComparison p0
       (Spec.map (CommRingCat.ofHom (algebraMap D R))) A.hom e he).hom ≫ f) hh
-  simpa only [← Category.assoc,originalTripleToCoefficientStage_comparison] using hh'
+  simpa only [← Category.assoc,originalTripleToCoefficientStage_comparison] using! hh'
 
 end OriginalCoefficientOperationData
 end VasiuICM.AbelianSchemeCore

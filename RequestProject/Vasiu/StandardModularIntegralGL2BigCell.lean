@@ -721,7 +721,7 @@ theorem forward_comp_secondTorusToL :
   have ha :
       forward R (laurentEval R (secondDiagonalUnit R) a) =
         secondLaurentToBC R a := by
-    simpa only [AlgHom.comp_apply] using DFunLike.congr_fun
+    simpa only [AlgHom.comp_apply] using! DFunLike.congr_fun
       (forward_comp_laurentEval_secondDiagonal R) a
   rw [ha]
   have htmul :
@@ -752,7 +752,7 @@ theorem forward_comp_secondTorusToL :
           (AffineGroupHopf.pow
             (AffineGroupHopf.multiplicativeGroup R) 0).Coord)).commutes r]
     symm
-    simpa only [Algebra.TensorProduct.lift_tmul, AlgHom.id_apply] using hid
+    simpa only [Algebra.TensorProduct.lift_tmul, AlgHom.id_apply] using! hid
   calc
     secondLaurentToBC R a * algebraMap R (BC R) r =
         secondTorusToBC R (secondLaurentToTorusOne R a) *
@@ -779,10 +779,10 @@ theorem forward_comp_torusToL :
   have ha :
       forward R (laurentEval R (upperLeftUnit R) a) =
         firstLaurentToBC R a := by
-    simpa only [AlgHom.comp_apply] using DFunLike.congr_fun
+    simpa only [AlgHom.comp_apply] using! DFunLike.congr_fun
       (forward_comp_laurentEval_upperLeft R) a
   have hb : forward R (secondTorusToL R b) = secondTorusToBC R b := by
-    simpa only [AlgHom.comp_apply] using
+    simpa only [AlgHom.comp_apply] using!
       DFunLike.congr_fun (forward_comp_secondTorusToL R) b
   rw [ha, hb]
   have htmul :
@@ -797,7 +797,7 @@ theorem forward_comp_torusToL :
     have hprod :
         firstLaurentToTorus R a * secondTorusToTorus R b =
           a ⊗ₜ[R] b := by
-      simpa only [Algebra.TensorProduct.lift_tmul, AlgHom.id_apply] using hid
+      simpa only [Algebra.TensorProduct.lift_tmul, AlgHom.id_apply] using! hid
     exact hprod.symm
   calc
     firstLaurentToBC R a * secondTorusToBC R b =
@@ -819,10 +819,10 @@ theorem forward_comp_torusUpperToL :
     rw [torusUpperToL, Algebra.TensorProduct.lift_tmul]
   rw [hlift, map_mul]
   have ht : forward R (torusToL R t) = torusToBC R t := by
-    simpa only [AlgHom.comp_apply] using
+    simpa only [AlgHom.comp_apply] using!
       DFunLike.congr_fun (forward_comp_torusToL R) t
   have hq : forward R (upperEval R q) = upperToBC R q := by
-    simpa only [AlgHom.comp_apply] using
+    simpa only [AlgHom.comp_apply] using!
       DFunLike.congr_fun (forward_comp_upperEval R) q
   rw [ht, hq]
   have htmul :
@@ -862,10 +862,10 @@ theorem forward_comp_inverse :
   intro p tq
   rw [AlgHom.comp_apply, inverse, Algebra.TensorProduct.lift_tmul, map_mul]
   have hp : forward R (lowerEval R p) = lowerToBC R p := by
-    simpa only [AlgHom.comp_apply] using
+    simpa only [AlgHom.comp_apply] using!
       DFunLike.congr_fun (forward_comp_lowerEval R) p
   have htq : forward R (torusUpperToL R tq) = torusUpperToBC R tq := by
-    simpa only [AlgHom.comp_apply] using
+    simpa only [AlgHom.comp_apply] using!
       DFunLike.congr_fun (forward_comp_torusUpperToL R) tq
   rw [hp, htq]
   change

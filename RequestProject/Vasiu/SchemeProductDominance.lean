@@ -21,7 +21,7 @@ theorem schemeTheoreticallyDominant_pullback_map_left
     IsSchemeTheoreticallyDominant
       (pullback.map fU fV fX fV i (𝟙 V) (𝟙 S) hi (by simp)) := by
   let p := pullback.map fU fV fX fV i (𝟙 V) (𝟙 S) hi (by simp)
-  have hi' : fU = i ≫ fX := by simpa using hi
+  have hi' : fU = i ≫ fX := by simpa using! hi
   have H : IsPullback p (pullback.fst fU fV) (pullback.fst fX fV) i := by
     refine IsPullback.of_right
       (t := (IsPullback.of_hasPullback fX fV).flip) ?_ ?_
@@ -39,7 +39,7 @@ theorem schemeTheoreticallyDominant_pullback_map_right
     IsSchemeTheoreticallyDominant
       (pullback.map fX fV fX fY (𝟙 X) j (𝟙 S) (by simp) hj) := by
   let p := pullback.map fX fV fX fY (𝟙 X) j (𝟙 S) (by simp) hj
-  have hj' : fV = j ≫ fY := by simpa using hj
+  have hj' : fV = j ≫ fY := by simpa using! hj
   have H : IsPullback p (pullback.snd fX fV) (pullback.snd fX fY) j := by
     refine IsPullback.of_right
       (t := IsPullback.of_hasPullback fX fY) ?_ ?_

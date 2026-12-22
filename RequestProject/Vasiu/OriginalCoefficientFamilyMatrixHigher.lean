@@ -14,7 +14,7 @@ private theorem equalModulusGL_entry_val {n m : ℕ} (h : n = m)
     (r s : Fin 2) : (B.val r s).val = (A.val r s).val := by
   subst m
   have hentry := congrArg (fun C : Matrix.GeneralLinearGroup (Fin 2) (ZMod n) => C.val r s) hBA
-  have hentry' : B.val r s = A.val r s := by simpa using hentry
+  have hentry' : B.val r s = A.val r s := by simpa using! hentry
   exact congrArg ZMod.val hentry'
 
 variable (R S : Type) [CommRing R] [CommRing S] [Algebra R S]

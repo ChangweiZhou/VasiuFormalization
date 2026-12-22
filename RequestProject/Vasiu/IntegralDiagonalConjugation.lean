@@ -30,10 +30,10 @@ theorem secondDiagonalMatrix_left_injective (d : R)
   ext i j
   fin_cases i
   · have hi := congrArg (fun H : Matrix (Fin 2) (Fin 2) R => H 0 j) h
-    simpa [secondDiagonalMatrix,Matrix.mul_apply,Fin.sum_univ_two] using hi
+    simpa [secondDiagonalMatrix,Matrix.mul_apply,Fin.sum_univ_two] using! hi
   · apply hd
     have hi := congrArg (fun H : Matrix (Fin 2) (Fin 2) R => H 1 j) h
-    simpa [secondDiagonalMatrix,Matrix.mul_apply,Fin.sum_univ_two] using hi
+    simpa [secondDiagonalMatrix,Matrix.mul_apply,Fin.sum_univ_two] using! hi
 
 def integralDiagonalConjugate (d : R) (hd : Function.Injective (fun x : R => d*x))
     (H : Matrix.GeneralLinearGroup (Fin 2) R) (c c' : R)

@@ -21,12 +21,12 @@ theorem wittCharPResidueSection_verschiebung
     rw [hw, RingEquiv.apply_symm_apply]
   have he : WittVector.verschiebung ((e ^ N) (WittVector.map ρ w)) =
       (e ^ N) (WittVector.verschiebung (WittVector.map ρ w)) := by
-    simpa only [RingAut.coe_pow] using
+    simpa only [RingAut.coe_pow] using!
       ((WittVector.verschiebung_frobenius_comm (p := p) (R := k)).iterate_right N
         (WittVector.map ρ w))
   rw [← hx, he, ← WittVector.map_verschiebung,
     wittCharPResidueSection_lift, wittCharPResidueSection_lift]
-  simpa only [RingHom.coe_pow] using
+  simpa only [RingHom.coe_pow] using!
     ((WittVector.verschiebung_frobenius_comm (p := p) (R := A)).iterate_right N w).symm
 
 /-- Frobenius stability uses characteristic-p coefficients, without an impossible p-regularity premise. -/

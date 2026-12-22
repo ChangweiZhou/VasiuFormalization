@@ -69,7 +69,7 @@ theorem orderedLaurentTopGeneratorToQuotient_injective :
     have hdet : alternatingTupleEval (Pi.basisFun R (Fin (m+1))).det id = 1 := by
       unfold alternatingTupleEval
       exact (Pi.basisFun R (Fin (m+1))).det_self
-    simpa only [hdet,mul_one,Finsupp.zero_apply] using hc
+    simpa only [hdet,mul_one,Finsupp.zero_apply] using! hc
   · exact Finsupp.notMem_support_iff.mp he
 
 def orderedLaurentTopQuotientEquiv :

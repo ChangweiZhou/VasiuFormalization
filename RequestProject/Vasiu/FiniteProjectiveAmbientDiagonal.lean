@@ -65,7 +65,7 @@ private theorem finiteProjectiveAmbientStatement (ι : Type v) [Finite ι] :
       projectiveClosedEmbeddingProduct p (q none) cP (c none) hcbase (hbase none),
       inferInstance,inferInstance,
       projectiveClosedEmbeddingProduct_structure p (q none) cP (c none) hcbase (hbase none),?_,?_⟩
-    · simpa [d',Category.assoc] using hd
+    · simpa [d',Category.assoc] using! hd
     · intro i
       cases i with
       | none => exact ⟨pullback.snd p (q none),pullback.condition.symm,by simp [d']⟩
@@ -73,7 +73,7 @@ private theorem finiteProjectiveAmbientStatement (ι : Type v) [Finite ι] :
         obtain ⟨ρ,hρq,hdρ⟩ := hρ i
         refine ⟨pullback.fst p (q none) ≫ ρ,?_,?_⟩
         · simpa only [Category.assoc,hρq]
-        · simpa [d',Category.assoc] using hdρ
+        · simpa [d',Category.assoc] using! hdρ
 
 theorem exists_finite_projective_ambient_diagonal {ι : Type v} [Finite ι]
     (Z : ι → Scheme.{u}) (q : ∀ i, Z i ⟶ Spec (.of R)) (a : ∀ i, T ⟶ Z i)

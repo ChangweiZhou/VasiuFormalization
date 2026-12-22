@@ -32,7 +32,7 @@ variable (W : WeierstrassCurve A) (v : WeierstrassCurve.VariableChange A)
   have hs := spec_square_of_ring_square (affineVariableChangeRingHom W v)
     (secantSumRingHom (v • W)) (secantSumRingHom W) (secantVariableChangeMap W v)
     (secantSumRingHom_variableChange W v).symm
-  simpa only [Category.assoc] using
+  simpa only [Category.assoc] using!
     congrArg (fun f : Spec (CommRingCat.of (SecantRing (v • W))) ⟶
       Spec (CommRingCat.of (AffineCoordinateRing W)) => f ≫ affineChartInclusion W) hs
 

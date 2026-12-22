@@ -44,7 +44,7 @@ local notation "S" => Spec (CommRingCat.of R)
     (Multiplicative.ofAdd (DrinfeldIndex.cyclicTargetUpperIndex N w))
   simp only [div_eq_mul_inv] at hh
   rw [← hh]
-  simpa only [sub_eq_add_neg] using
+  simpa only [sub_eq_add_neg] using!
     G.drinfeldIndexHom_left (𝟙 S) A B hA hB
       (DrinfeldIndex.cyclicTargetUpperIndex N z - DrinfeldIndex.cyclicTargetUpperIndex N w)
 

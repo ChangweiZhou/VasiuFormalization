@@ -70,7 +70,7 @@ theorem swap_adjoint_not_mem :
       norm_num [Matrix.GeneralLinearGroup.map_apply, integerSwapMatrix]
   rw [representation_swap_entry _ hm] at hc
   apply not_awayFromPIntegralMultiple_neg_two p hp hp5
-  simpa only [ite_true, show (-1 : RationalAwayFromPAdeleRing p hp) - 1 = -2 by ring] using hc
+  simpa only [ite_true, show (-1 : RationalAwayFromPAdeleRing p hp) - 1 = -2 by ring] using! hc
 
 theorem deck_adjoint_not_mem :
     Hom.pointsMap GL2Adjoint.adjointQuotient deckCoverPoint ∉
@@ -92,7 +92,7 @@ theorem deck_adjoint_not_mem :
     fin_cases i <;> fin_cases j <;> norm_num [deckIntMatrix]
   rw [representation_deck_entry _ hm] at hc
   apply not_awayFromPIntegralMultiple_neg_two p hp hp5
-  simpa only [ite_true, show (-1 : RationalAwayFromPAdeleRing p hp) - 1 = -2 by ring] using hc
+  simpa only [ite_true, show (-1 : RationalAwayFromPAdeleRing p hp) - 1 = -2 by ring] using! hc
 
 #print axioms awayCoverPoint_matrix_entry
 #print axioms adjoint_level_implies_away_congruence

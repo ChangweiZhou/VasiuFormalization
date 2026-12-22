@@ -86,7 +86,7 @@ theorem exists_localizedFixedInclusion_eq (z : S)
   refine ⟨IsLocalization.mk' T af den, ?_⟩
   unfold localizedFixedInclusion IsLocalization.Away.map
   rw [IsLocalization.map_mk']
-  simpa only [af, den, fixedDenominator] using hza.symm
+  simpa only [af, den, fixedDenominator] using! hza.symm
 
 theorem localizedFixedInclusion_range :
     (localizedFixedInclusion (S:=S) s hs T).range = localizedFixedSubring (S:=S) s hs := by

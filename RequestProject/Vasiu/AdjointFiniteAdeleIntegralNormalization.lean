@@ -130,7 +130,7 @@ theorem integralNormalization_integral (g : AdelicGL2)
     have hi := inverse_entries_integral_of_det_valuation_one
       (Valued.v : Valuation (v.adicCompletion ℚ) ℤᵐ⁰)
       (localMatrix (integralNormalization g) v) (hg v) (hd v) i j
-    simpa only [localMatrix, ← map_inv, Matrix.GeneralLinearGroup.map_apply] using hi
+    simpa only [localMatrix, ← map_inv, Matrix.GeneralLinearGroup.map_apply] using! hi
 
 #print axioms maximalEntryUnit
 #print axioms integralNormalization_adjoint

@@ -42,7 +42,7 @@ private theorem image_s_unit :
   change IsUnit ((Algebra.TensorProduct.includeRight : B →ₐ[D] L ⊗[D] B)
     (algebraMap C B (algebraMap D C s))) at h
   rw [← IsScalarTower.algebraMap_apply D C B, AlgHom.commutes] at h
-  simpa only [AlgHom.commutes] using h
+  simpa only [AlgHom.commutes] using! h
 
 def localizedLeft : K →+* L ⊗[D] B :=
   IsLocalization.Away.lift (algebraMap D L s) (image_s_unit D C L B s)
@@ -133,7 +133,7 @@ def comparison : L ⊗[D] B ≃+* K ⊗[C] B :=
 @[simp] theorem comparison_right (b : B) :
     comparison D C L K B s ((Algebra.TensorProduct.includeRight : B →ₐ[D] L ⊗[D] B) b) =
       (Algebra.TensorProduct.includeRight : B →ₐ[C] K ⊗[C] B) b := by
-  simpa using comparison_tmul D C L K B s 1 b
+  simpa using! comparison_tmul D C L K B s 1 b
 end VasiuICM.LocalizedTensor
 #print axioms VasiuICM.LocalizedTensor.comparison
 #print axioms VasiuICM.LocalizedTensor.comparison_left

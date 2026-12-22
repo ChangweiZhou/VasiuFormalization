@@ -23,7 +23,7 @@ theorem specPi_hom_ext {X : Scheme.{u}}
   apply (cancel_epi (sigmaSpec (fun _ : ι => CommRingCat.of A))).mp
   apply Sigma.hom_ext
   intro i
-  simpa only [ι_sigmaSpec_assoc] using h i
+  simpa only [ι_sigmaSpec_assoc] using! h i
 
 def splitStructure : Spec (CommRingCat.of (ι → A)) ⟶ Spec (CommRingCat.of A) :=
   Spec.map (CommRingCat.ofHom (algebraMap A (ι → A)))
@@ -105,6 +105,6 @@ theorem splitPullback_hom_ext {X : Scheme.{u}}
   apply (cancel_epi (pullbackSpecIso A (ι → A) (ι → A)).inv).mp
   apply specTensor_hom_ext A ι
   intro i j
-  simpa only [tensorEvaluation_pair_assoc] using h i j
+  simpa only [tensorEvaluation_pair_assoc] using! h i j
 
 end VasiuICM.FiniteSplitSchemeComparison

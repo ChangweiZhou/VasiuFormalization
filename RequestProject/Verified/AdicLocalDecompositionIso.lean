@@ -173,7 +173,7 @@ theorem localDecompositionMap_bijective [FiniteDimensional ℚ L] [Module.Finite
       have := coefficients_eq_zero_of_sum_eq_zero v (primes s.1) (hcomap s.1) hAB ℚ L
         (n := ff s.1) (e := ee s.1) rfl (bb s.1) (hbb s.1) (pp s.1) (hpp s.1)
         (fun x => c ⟨s.1, x⟩) hcomp s.2
-      simpa using this
+      simpa using! this
     · intro i _ hne
       refine Finset.sum_eq_zero fun x _ => ?_
       rw [hcompapp]

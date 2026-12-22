@@ -21,14 +21,14 @@ theorem polynomialCoordinatesToProj_naturality
       MvPolynomial.eval₂Hom ρ' b := by
     apply MvPolynomial.ringHom_ext
     · intro r
-      simpa only [RingHom.comp_apply,MvPolynomial.eval₂Hom_C] using RingHom.congr_fun hρ r
+      simpa only [RingHom.comp_apply,MvPolynomial.eval₂Hom_C] using! RingHom.congr_fun hρ r
     · intro i
-      simpa only [RingHom.comp_apply,MvPolynomial.eval₂Hom_X'] using hab i
+      simpa only [RingHom.comp_apply,MvPolynomial.eval₂Hom_X'] using! hab i
   have hn := Proj.fromOfGlobalSections_naturality
     (MvPolynomial.homogeneousSubmodule σ R) h (MvPolynomial.eval₂Hom ρ a) ha
     (Proj.map_irrelevant_comp_appTop_eq_top
       (MvPolynomial.homogeneousSubmodule σ R) h (MvPolynomial.eval₂Hom ρ a) ha)
-  simpa only [polynomialCoordinatesToProj,he] using hn
+  simpa only [polynomialCoordinatesToProj,he] using! hn
 
 end VasiuICM
 #print axioms VasiuICM.polynomialCoordinatesToProj_naturality

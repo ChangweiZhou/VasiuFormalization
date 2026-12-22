@@ -55,7 +55,7 @@ theorem filteredCubicChartTwo_ringHom_ext
   ext z
   have hz := DFunLike.congr_fun hh (e z)
   change f (e.symm (e z)) = g (e.symm (e z)) at hz
-  simpa only [RingEquiv.symm_apply_apply] using hz
+  simpa only [RingEquiv.symm_apply_apply] using! hz
 
 end VasiuICM
 #print axioms VasiuICM.filteredCubicChartTwo_ringHom_ext

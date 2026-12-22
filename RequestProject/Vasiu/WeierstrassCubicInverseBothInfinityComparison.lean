@@ -32,19 +32,19 @@ theorem bothInfinity_inverse_output_ringHom {R : Type u} [CommRing R]
   have hu0 : u = g (negationYU W) := RingHom.congr_fun hleft (affineU W)
   have hv0 : v = g (negationYV W) := RingHom.congr_fun hleft (affineV W)
   have hs : s = g (negationYU W)*g (negationYInv W) := by
-    simpa only [RingHom.comp_apply, negationYOutput_U, map_mul] using
+    simpa only [RingHom.comp_apply, negationYOutput_U, map_mul] using!
       RingHom.congr_fun hright (affineU W)
   have ht : t = g (negationYV W)*g (negationYInv W) := by
-    simpa only [RingHom.comp_apply, negationYOutput_V, map_mul] using
+    simpa only [RingHom.comp_apply, negationYOutput_V, map_mul] using!
       RingHom.congr_fun hright (affineV W)
   have hn : n = -1-(W.map b).a₁*u-(W.map b).a₃*v := by
     have he := congrArg g (negationYN_formula W)
     simp only [RingHom.map_sub g, RingHom.map_neg g, RingHom.map_one g,
       RingHom.map_mul g] at he
     rw [← hu0, ← hv0] at he
-    simpa only [WeierstrassCurve.map, hb, RingHom.comp_apply] using he
+    simpa only [WeierstrassCurve.map, hb, RingHom.comp_apply] using! he
   have hni : n*g (negationYInv W) = 1 := by
-    simpa only [map_mul, map_one] using congrArg g (negationYInv_spec W)
+    simpa only [map_mul, map_one] using! congrArg g (negationYInv_spec W)
   have hu : s*n = u := by rw [hs, hu0]; linear_combination g (negationYU W)*hni
   have hv : t*n = v := by rw [ht, hv0]; linear_combination g (negationYV W)*hni
   have hline := bothInfinityLineData_map W fD
@@ -110,7 +110,7 @@ theorem bothInfinitySum_inverse {T : Scheme.{u}}
     have he' : Spec.map f ≫ Spec.map (CommRingCat.ofHom (bothInfinityInputLeft W)) =
         Spec.map g ≫ Spec.map (CommRingCat.ofHom (negationYMap W)) := by
       apply (cancel_mono (inputYChartInclusion W)).mp
-      simpa only [hf, hg, Category.assoc] using he
+      simpa only [hf, hg, Category.assoc] using! he
     simp only [← Spec.map_comp] at he'
     exact congrArg CommRingCat.Hom.hom (Spec.map_injective he')
   have hr : f.hom.comp (bothInfinityInputRight W) = g.hom.comp (negationYOutput W) := by
@@ -126,7 +126,7 @@ theorem bothInfinitySum_inverse {T : Scheme.{u}}
     have he' : Spec.map f ≫ Spec.map (CommRingCat.ofHom (bothInfinityInputRight W)) =
         Spec.map g ≫ Spec.map (CommRingCat.ofHom (negationYOutput W)) := by
       apply (cancel_mono (inputYChartInclusion W)).mp
-      simpa only [hf, hg, Category.assoc, ← hn] using he
+      simpa only [hf, hg, Category.assoc, ← hn] using! he
     simp only [← Spec.map_comp] at he'
     exact congrArg CommRingCat.Hom.hom (Spec.map_injective he')
   have hs : Spec.map f ≫ bothInfinitySum W =
@@ -136,6 +136,6 @@ theorem bothInfinitySum_inverse {T : Scheme.{u}}
       Spec.map (CommRingCat.ofHom ((f.hom.comp (bothInfinityBaseMap W)).comp (yOriginRingHom W))) ≫ _
     rw [bothInfinity_inverse_output_ringHom W f.hom g.hom hl hr]
   rw [← bothInfinityOpenInclusion_over] at hs
-  simpa only [hf, Category.assoc] using hs
+  simpa only [hf, Category.assoc] using! hs
 
 end VasiuICM.WeierstrassCubic

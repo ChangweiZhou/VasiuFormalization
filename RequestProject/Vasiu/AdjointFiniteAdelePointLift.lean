@@ -13,7 +13,7 @@ open AffineGroupHopf FiniteAdeleUnitDifferenceSelector
 theorem point_chart_difference (x : pgl2.Points RationalFiniteAdeleRing) :
     x chartU - x chartV = 1 := by
   have h := congrArg (Points.toAlgHom x) chartU_sub_chartV
-  simpa only [map_sub, map_one] using h
+  simpa only [map_sub, map_one] using! h
 
 def finiteAdeleLiftPoint (x : pgl2.Points RationalFiniteAdeleRing) :
     gl2.Points RationalFiniteAdeleRing :=

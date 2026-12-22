@@ -33,7 +33,7 @@ theorem isLocalizedModule_comap_surjective
     rw [Module.End.isUnit_iff] at hu ⊢
     change Function.Bijective (fun n : N => f (c : C) • n) at hu
     change Function.Bijective (fun n : N => (c : C) • n)
-    simpa only [hN] using hu
+    simpa only [hN] using! hu
   surj y := by
     obtain ⟨⟨m,s⟩,hs⟩ := IsLocalizedModule.surj q.primeCompl g y
     obtain ⟨c,hc⟩ := hf (s : B)

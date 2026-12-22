@@ -348,7 +348,7 @@ theorem dense_of_generic_fibre_subset {R : Type u} [CommRing R] [IsDomain R] [Is
   have hne : η ≠ IsLocalRing.closedPoint R := by
     intro h
     have := congrArg PrimeSpectrum.asIdeal h
-    exact IsDiscreteValuationRing.not_a_field R (by simpa [IsLocalRing.closedPoint] using this.symm)
+    exact IsDiscreteValuationRing.not_a_field R (by simpa [IsLocalRing.closedPoint] using! this.symm)
   have hx'V : x' ∈ (V : Set T) := hVη x' (by rw [htx']; exact hne)
   exact closure_mono (Set.singleton_subset_iff.mpr hx'V) hx'.mem_closure
 
@@ -491,7 +491,7 @@ theorem exists_mem_specializes {R : Type u} [CommRing R] [IsDomain R] [IsDiscret
   have hne : η ≠ IsLocalRing.closedPoint R := by
     intro h
     have := congrArg PrimeSpectrum.asIdeal h
-    exact IsDiscreteValuationRing.not_a_field R (by simpa [IsLocalRing.closedPoint] using this.symm)
+    exact IsDiscreteValuationRing.not_a_field R (by simpa [IsLocalRing.closedPoint] using! this.symm)
   exact ⟨θ, hVη θ (by rw [htθ]; exact hne), hθ⟩
 
 theorem exists_rationalMap_component_affine

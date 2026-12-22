@@ -37,7 +37,7 @@ theorem wittCharPOriginalFullWittVerschiebung_comp_frobenius :
   letI := ringHomTensorTargetModule (WittVector p A) (WittVector p A) (WittVector.frobenius (p := p) (R := A)) (ringHomTensorCarrier (wittCharPRestrictedSubring p A k ρ hρ n hn) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρ hρ n hn) P)
   apply verschiebungLinearization_comp_frobenius_of_readback (WittVector p A) (WittVector.frobenius (p := p) (R := A)) (ringHomTensorCarrier (wittCharPRestrictedSubring p A k ρ hρ n hn) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρ hρ n hn) P) (wittCharPOriginalFullWittOperators p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 (p : (WittVector p A)) (wittCharPOriginalFullWittVerschiebung p A k ρ hρ n hn P Q hIP D F hact hD hproj)
   intro x
-  simpa only [one_smul] using (wittCharPOriginalFullWittVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).2 1 x
+  simpa only [one_smul] using! (wittCharPOriginalFullWittVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).2 1 x
 
 include hact hD in
 theorem wittCharPOriginalFullWittFrobenius_comp_verschiebung :
@@ -62,6 +62,6 @@ theorem wittCharPOriginalFullWittFrobenius_comp_verschiebung :
     (wittCharPOriginalFullWittOperators_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).1.2.2.2
     (wittCharPOriginalFullWittOperators_hodgeFrobeniusRelation p A k ρ hρ n hn P Q hIP D F hact hD hproj) (wittCharPOriginalFullWittVerschiebung p A k ρ hρ n hn P Q hIP D F hact hD hproj)
   intro q
-  simpa only [one_smul] using (wittCharPOriginalFullWittVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 1 q
+  simpa only [one_smul] using! (wittCharPOriginalFullWittVerschiebung_spec p A k ρ hρ n hn P Q hIP D F hact hD hproj).1 1 q
 
 end VasiuICM

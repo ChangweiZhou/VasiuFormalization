@@ -28,7 +28,7 @@ theorem quasiCompactTargetMap_eventually_closedImmersion
   letI := hs.fintype
   let U (i : s) : Y.Opens := i.1.1
   have hcov : (⨆ i, U i) = ⊤ := by
-    simpa only [U,iSup_subtype] using hcover.symm
+    simpa only [U,iSup_subtype] using! hcover.symm
   let XS (i : s) : Scheme := (f ⁻¹ᵁ U i).toScheme
   let YS (i : s) : Scheme := (U i).toScheme
   let ps (i : s) : XS i ⟶ Spec (.of D) := (f ⁻¹ᵁ U i).ι ≫ p

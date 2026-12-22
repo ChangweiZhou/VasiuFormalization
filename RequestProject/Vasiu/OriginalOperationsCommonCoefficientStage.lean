@@ -74,14 +74,14 @@ theorem originalOperationToFixedModel_over (i : OriginalOperationIndex) :
     calc
       (e2.hom ≫ A.mul ≫ e.inv ≫ pullback.fst p0 β) ≫ p0 =
           e2.hom ≫ A.mul ≫ e.inv ≫ pullback.snd p0 β ≫ β := by
-        simpa only [Category.assoc] using congrArg
+        simpa only [Category.assoc] using! congrArg
           (fun z => e2.hom ≫ A.mul ≫ e.inv ≫ z)
           (pullback.condition (f := p0) (g := β))
       _ = e2.hom ≫ A.mul ≫ A.hom ≫ β := by rw [← Category.assoc e.inv,he]
       _ = e2.hom ≫ pullback.fst A.hom A.hom ≫ A.hom ≫ β := by
         rw [← Category.assoc A.mul,A.mul_hom,Category.assoc]
       _ = pullback.snd p2 β ≫ β := by
-        simpa only [Category.assoc] using congrArg (fun z => z ≫ β)
+        simpa only [Category.assoc] using! congrArg (fun z => z ≫ β)
           (originalProductBaseChangeComparison_hom_structure p0 β A.hom e he)
       _ = pullback.fst p2 β ≫ p2 := pullback.condition.symm
 

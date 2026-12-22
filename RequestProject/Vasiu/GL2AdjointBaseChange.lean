@@ -320,7 +320,7 @@ theorem ker_tensorProductMap_of_flat
           (RingHom.ker f.toRingHom)).restrictScalars k := by
       rw [Ideal.map_includeRight_eq]
       refine ⟨z, ?_⟩
-      simpa only [TensorProduct.AlgebraTensorModule.coe_lTensor] using hz
+      simpa only [TensorProduct.AlgebraTensorModule.coe_lTensor] using! hz
     exact hx
   · intro hx
     have hx' : x ∈
@@ -330,7 +330,7 @@ theorem ker_tensorProductMap_of_flat
     rw [Ideal.map_includeRight_eq] at hx'
     obtain ⟨z, hz⟩ := hx'
     refine ⟨z, ?_⟩
-    simpa only [TensorProduct.AlgebraTensorModule.coe_lTensor] using hz
+    simpa only [TensorProduct.AlgebraTensorModule.coe_lTensor] using! hz
 
 end FlatBaseChangeKernel
 
@@ -379,14 +379,14 @@ noncomputable def kernelHopfIdealOfFlatQuotient
       TensorProduct.map_injective_of_flat_flat e.toLinearMap e.toLinearMap
         (Ideal.kerLiftAlg_injective (f : A →ₐ[k] B))
         (Ideal.kerLiftAlg_injective (f : A →ₐ[k] B))
-    exact hinjective (by simpa [z] using hz)
+    exact hinjective (by simpa [z] using! hz)
   counit_zero := by
     intro a ha
     have hc := LinearMap.congr_fun
       (CoalgHomClass.counit_comp (R := k) f) a
     simp only [LinearMap.comp_apply, LinearMap.coe_coe] at hc
     rw [show f a = 0 from ha] at hc
-    simpa using hc.symm
+    simpa using! hc.symm
   antipode_mem := by
     intro a ha
     change (f : A →ₐ[k] B) (HopfAlgebra.antipode k a) = 0
@@ -395,7 +395,7 @@ noncomputable def kernelHopfIdealOfFlatQuotient
     calc
       (f : A →ₐ[k] B) (HopfAlgebra.antipode k a) =
           HopfAlgebra.antipode k ((f : A →ₐ[k] B) a) := by
-        simpa using hS
+        simpa using! hS
       _ = 0 := by
         rw [show (f : A →ₐ[k] B) a = 0 from ha]
         exact map_zero (HopfAlgebra.antipode k)

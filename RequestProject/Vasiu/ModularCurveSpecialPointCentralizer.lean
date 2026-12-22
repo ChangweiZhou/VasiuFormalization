@@ -173,11 +173,11 @@ theorem inverse_commutator_matrix_identity
   let M : Matrix (Fin 2) (Fin 2) A := U
   let N : Matrix (Fin 2) (Fin 2) A := U⁻¹
   have hMN : M * N = 1 := by
-    simpa [M, N, Matrix.GeneralLinearGroup.coe_mul] using
+    simpa [M, N, Matrix.GeneralLinearGroup.coe_mul] using!
       congrArg (fun g : Matrix.GeneralLinearGroup (Fin 2) A =>
         (g : Matrix (Fin 2) (Fin 2) A)) (mul_inv_cancel U)
   have hNM : N * M = 1 := by
-    simpa [M, N, Matrix.GeneralLinearGroup.coe_mul] using
+    simpa [M, N, Matrix.GeneralLinearGroup.coe_mul] using!
       congrArg (fun g : Matrix.GeneralLinearGroup (Fin 2) A =>
         (g : Matrix (Fin 2) (Fin 2) A)) (inv_mul_cancel U)
   change N * scalarMatrix Q - scalarMatrix Q * N =
@@ -345,7 +345,7 @@ theorem exists_eq_scalar_add_smul_of_commutes_of_not_scalar
       let b := (X 0 0 - X 1 1) / (Q 0 0 - Q 1 1)
       let a := X 0 0 - b * Q 0 0
       have hbmul : b * (Q 0 0 - Q 1 1) = X 0 0 - X 1 1 := by
-        simpa [b] using
+        simpa [b] using!
           div_mul_cancel₀ (X 0 0 - X 1 1) (sub_ne_zero.mpr had)
       refine ⟨a, b, ?_⟩
       ext i j
@@ -367,7 +367,7 @@ theorem exists_eq_scalar_add_smul_of_commutes_of_not_scalar
       fin_cases i <;> fin_cases j
       · simp [a, b]
       · simp [a, b, hb, hx01z]
-      · simpa [b] using (div_mul_cancel₀ (X 1 0) hc).symm
+      · simpa [b] using! (div_mul_cancel₀ (X 1 0) hc).symm
       · simp [a, b]
         field_simp [hc]
         nlinarith [hx10]
@@ -447,7 +447,7 @@ theorem commute_of_commutes_of_not_scalar
         fin_cases i <;> fin_cases j
         · simp [αX, βX]
         · simp [αX, βX, hb, hx01z]
-        · simpa [βX] using (div_mul_cancel₀ (X 1 0) hc).symm
+        · simpa [βX] using! (div_mul_cancel₀ (X 1 0) hc).symm
         · simp [αX, βX]
           field_simp [hc]
           nlinarith [hx10]
@@ -463,7 +463,7 @@ theorem commute_of_commutes_of_not_scalar
         fin_cases i <;> fin_cases j
         · simp [αY, βY]
         · simp [αY, βY, hb, hy01z]
-        · simpa [βY] using (div_mul_cancel₀ (Y 1 0) hc).symm
+        · simpa [βY] using! (div_mul_cancel₀ (Y 1 0) hc).symm
         · simp [αY, βY]
           field_simp [hc]
           nlinarith [hy10]
@@ -515,7 +515,7 @@ noncomputable def commutantAlgebra
   zero_mem' := by simp
   add_mem' := by
     intro X Y hX hY
-    simpa [Matrix.add_mul, Matrix.mul_add] using congrArg₂ (.+.) hX hY
+    simpa [Matrix.add_mul, Matrix.mul_add] using! congrArg₂ (.+.) hX hY
   mul_mem' := by
     intro X Y hX hY
     calc
@@ -639,7 +639,7 @@ theorem hodgeLinearCombination_commutes (J : HodgeDomain)
   have hJQ :
       J.1 * (witnessMatrix J hJ).map (algebraMap ℚ ℝ) =
         (witnessMatrix J hJ).map (algebraMap ℚ ℝ) * J.1 := by
-    simpa only [hodgeRealPoint, MulEquiv.apply_symm_apply] using
+    simpa only [hodgeRealPoint, MulEquiv.apply_symm_apply] using!
       (RationalMatrixCentralizer.mem_closedSubgroup_points_iff_commutes
         (witnessMatrix J hJ) (hodgeRealPoint J)).mp
           (hodgeRealPoint_mem_centralizer J hJ)
@@ -681,7 +681,7 @@ theorem hodgeMatrix_eq_conjugation (J : HodgeDomain) (z : ℂ) :
         (g : Matrix (Fin 2) (Fin 2) ℝ) *
           (hImaginaryMatrix : Matrix (Fin 2) (Fin 2) ℝ) *
           (g⁻¹ : Matrix (Fin 2) (Fin 2) ℝ) := by
-    simpa using congrArg (fun u : RealGL2 =>
+    simpa using! congrArg (fun u : RealGL2 =>
       (u : Matrix (Fin 2) (Fin 2) ℝ)) hJ
   rw [hodgeMatrix, hJ_matrix]
   have hconj :
@@ -733,7 +733,7 @@ noncomputable def hodgeAlgebraHom (J : HodgeDomain) :
     module
   map_mul' := hodgeMatrix_mul J
   commutes' r := by
-    simpa [hodgeMatrix] using
+    simpa [hodgeMatrix] using!
       (Algebra.algebraMap_eq_smul_one r :
         algebraMap ℝ (Matrix (Fin 2) (Fin 2) ℝ) r = r • 1).symm
 
@@ -1210,7 +1210,7 @@ theorem hodgeMatrix_det (J : HodgeDomain) (z : ℂ) :
         (g : Matrix (Fin 2) (Fin 2) ℝ) *
           (hImaginaryMatrix : Matrix (Fin 2) (Fin 2) ℝ) *
           (g⁻¹ : Matrix (Fin 2) (Fin 2) ℝ) := by
-    simpa using congrArg (fun u : RealGL2 =>
+    simpa using! congrArg (fun u : RealGL2 =>
       (u : Matrix (Fin 2) (Fin 2) ℝ)) hJ
   rw [hodgeMatrix, hJ_matrix]
   have hconj :
@@ -1264,8 +1264,8 @@ theorem hodgeMatrix_det_ne_zero (J : HodgeDomain) (z : ℂˣ) :
     nlinarith [sq_nonneg ((z : ℂ).re), sq_nonneg ((z : ℂ).im)]
   apply z.ne_zero
   apply Complex.ext
-  · simpa using hre
-  · simpa using him
+  · simpa using! hre
+  · simpa using! him
 
 /-- Complex units act through the arbitrary Hodge complex structure `J` by
 actual invertible real matrices.  Unlike the standard imaginary-point map,
@@ -1310,7 +1310,7 @@ theorem hodgeUnitsToAmbientPoints_mem_centralizer (J : HodgeDomain)
     (hJ : IsSpecialHodgePoint J) (z : ℂˣ) :
     hodgeUnitsToAmbientPoints J z ∈ (closedSubgroup J hJ).points ℝ := by
   rw [RationalMatrixCentralizer.mem_closedSubgroup_points_iff_commutes]
-  simpa only [hodgeUnitsToAmbientPoints_matrix, hodgeMatrix] using
+  simpa only [hodgeUnitsToAmbientPoints_matrix, hodgeMatrix] using!
     hodgeLinearCombination_commutes J hJ (z : ℂ).re (z : ℂ).im
 
 /-- The full arbitrary-`J` Hodge action lifted multiplicatively from ambient
@@ -1323,7 +1323,7 @@ noncomputable def hodgeUnitsToRationalTorusPoints (J : HodgeDomain)
   map_one' := by
     apply AffineGroupHopf.ClosedSubgroup.inclusion_pointsMap_injective
       (closedSubgroup J hJ) ℝ
-    simpa using Classical.choose_spec
+    simpa using! Classical.choose_spec
       (hodgeUnitsToAmbientPoints_mem_centralizer J hJ 1)
   map_mul' z w := by
     apply AffineGroupHopf.ClosedSubgroup.inclusion_pointsMap_injective
@@ -1362,7 +1362,7 @@ theorem realInclusion_hodgeUnitsToRealTorus (J : HodgeDomain)
   apply (AffineGroupHopf.pointsBaseChangeEquiv
     RationalMatrixCentralizer.ambientGroup ℝ ℝ).injective
   rw [AffineGroupHopf.pointsBaseChangeEquiv_naturality]
-  simpa [hodgeUnitsToRealTorus, hodgeUnitsToRationalTorusPoints] using
+  simpa [hodgeUnitsToRealTorus, hodgeUnitsToRationalTorusPoints] using!
     Classical.choose_spec
       (hodgeUnitsToAmbientPoints_mem_centralizer J hJ z)
 
@@ -1389,7 +1389,7 @@ theorem realInclusion_hodgeTorusPoint (J : HodgeDomain)
   apply (AffineGroupHopf.pointsBaseChangeEquiv
     RationalMatrixCentralizer.ambientGroup ℝ ℝ).injective
   rw [AffineGroupHopf.pointsBaseChangeEquiv_naturality]
-  simpa [hodgeTorusPoint, realInclusion] using
+  simpa [hodgeTorusPoint, realInclusion] using!
     (Classical.choose_spec (hodgeRealPoint_mem_centralizer J hJ))
 
 /-- The full lifted Hodge action sends the Deligne imaginary unit to the
@@ -1418,7 +1418,7 @@ theorem hodgeUnitsToRealTorus_imaginary (J : HodgeDomain)
       (AffineGroupHopf.pointsBaseChangeEquiv
         (rationalTorus J hJ) ℝ ℝ) (hodgeTorusPoint J hJ) =
         Classical.choose (hodgeRealPoint_mem_centralizer J hJ) := by
-    simpa only [hodgeTorusPoint] using
+    simpa only [hodgeTorusPoint] using!
       (AffineGroupHopf.pointsBaseChangeEquiv
         (rationalTorus J hJ) ℝ ℝ).apply_symm_apply
           (Classical.choose (hodgeRealPoint_mem_centralizer J hJ))
@@ -1615,7 +1615,7 @@ theorem specialQuadraticFieldUnitsToAmbient_mem
                 (witnessMatrix J hJ)) :=
     (specialQuadraticFieldEquivCommutant J hJ (u :
       SpecialQuadraticField J hJ)).2
-  simpa only [U, Units.coe_map] using hc
+  simpa only [U, Units.coe_map] using! hc
 
 /-- The represented rational points of the special centralizer are obtained
 from quadratic-field units. -/

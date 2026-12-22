@@ -40,7 +40,7 @@ theorem wittCharPRestrictedMap_kernel_finite_support (w : (wittCharPRestrictedSu
     change ρB (f ((w : WittVector p A).coeff i)) = t (ρA ((w : WittVector p A).coeff i)) at he
     rw [← he, show f ((w : WittVector p A).coeff i) = 0 from hc i, map_zero]
   have ht := (wittCharPRestrictedSubring_mem_iff p A k ρA hA N hN (w : WittVector p A)).mp w.property
-  simpa only [hz, map_zero, sub_zero] using ht
+  simpa only [hz, map_zero, sub_zero] using! ht
 
 /-- Every finite-support Witt vector in the underlying kernel is in the actual restricted kernel. -/
 theorem wittCharPRestrictedMap_kernel_of_coeff_finite (w : WittVector p A)
@@ -58,7 +58,7 @@ theorem wittCharPRestrictedMap_kernel_of_coeff_finite (w : WittVector p A)
     rw [← he, show f (w.coeff i) = 0 from hc i, map_zero]
   have hmem : w ∈ (wittCharPRestrictedSubring p A k ρA hA N hN) := by
     apply (wittCharPRestrictedSubring_mem_iff p A k ρA hA N hN w).mpr
-    simpa only [hz, map_zero, sub_zero] using ht
+    simpa only [hz, map_zero, sub_zero] using! ht
   refine ⟨⟨w,hmem⟩, rfl, ?_⟩
   exact (wittCharPRestrictedMap_kernel_coeff_iff p A k B l ρA hA ρB hB N M hN hM f t hft ⟨w,hmem⟩).mpr hc
 
@@ -88,7 +88,7 @@ theorem wittCharPRestrictedRelative_mem (w : WittVector p A)
     simp only [WittVector.map_coeff, WittVector.zero_coeff]
     exact hk (hw.1 i)
   apply (wittCharPRestrictedSubring_mem_iff p A k ρA hA N hN w).mpr
-  simpa only [hz, map_zero, sub_zero] using ht
+  simpa only [hz, map_zero, sub_zero] using! ht
 
 
 /-- Literal additive comparison with the relative finite-support restricted Witt ideal. -/

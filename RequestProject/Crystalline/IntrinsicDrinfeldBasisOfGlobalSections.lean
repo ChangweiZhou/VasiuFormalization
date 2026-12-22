@@ -35,7 +35,7 @@ theorem isDrinfeldBasisOver_id_of_kernel_sections
   let ha := G.toAnthropicRelativeGroupLaw.basisTupleOver_over n t P Q
   let hpb := G.isPullback_torsionIdealToTorsion n t
   let b (i : Fin (n * n)) : Spec (CommRingCat.of R) ⟶ I.subscheme :=
-    hpb.lift (k i) (𝟙 _) (by simpa only [Category.id_comp] using hk i)
+    hpb.lift (k i) (𝟙 _) (by simpa only [Category.id_comp] using! hk i)
   have hb (i : Fin (n * n)) : b i ≫ I.subschemeι = graphOver G.hom (a i) (ha i) := by
     apply pullback.hom_ext
     · rw [Category.assoc, graphOver_fst,

@@ -29,7 +29,7 @@ theorem range_subset_labelLocus_of_labeledIso
       rw [heval,heval]
       exact hxy
     have hh : (Sigma.mk i x : Σ _ : ι,T)=Sigma.mk j y :=
-      (sigmaMk (fun _ : ι => T)).injective (by simpa only [sigmaMk_mk] using h)
+      (sigmaMk (fun _ : ι => T)).injective (by simpa only [sigmaMk_mk] using! h)
     exact hij (congrArg Sigma.fst hh)
   · intro z
     obtain ⟨⟨i,x⟩,hx⟩ := (sigmaMk (fun _ : ι => T)).surjective (e.inv z)

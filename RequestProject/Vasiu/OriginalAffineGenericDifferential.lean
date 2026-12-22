@@ -54,7 +54,7 @@ theorem originalAffineGenericDifferential_restrict (f : X ⟶ Spec (.of K))
     change X.germToFunctionField U a =
       X.germToFunctionField V (X.presheaf.map (homOfLE h).op a)
     exact (X.presheaf.germ_res_apply (homOfLE h) (genericPoint X)
-      ((genericPoint_spec X).mem_open_set_iff V.isOpen |>.mpr (by simpa using (inferInstance : Nonempty V))) a).symm
+      ((genericPoint_spec X).mem_open_set_iff V.isOpen |>.mpr (by simpa using! (inferInstance : Nonempty V))) a).symm
   change KaehlerDifferential.map K K Γ(X,V) X.functionField
       ((affineKaehlerSectionsEquiv f V hV).symm
         (f.kaehler.presheaf.map (homOfLE h).op s)) =

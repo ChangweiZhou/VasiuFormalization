@@ -20,7 +20,7 @@ def polynomialCoordinateAwayConstants {R : Type u} [CommRing R] (j : σ) :
 def polynomialCoordinateAwayRatio {R : Type u} [CommRing R] (j i : σ) :
     Away (MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.X j) :=
   Away.mk _ (MvPolynomial.isHomogeneous_X R j) 1 (MvPolynomial.X i)
-    (by simpa only [smul_eq_mul,mul_one] using MvPolynomial.isHomogeneous_X R i)
+    (by simpa only [smul_eq_mul,mul_one] using! MvPolynomial.isHomogeneous_X R i)
 
 theorem polynomialCoordinateAwayRatio_self {R : Type u} [CommRing R] (j : σ) :
     polynomialCoordinateAwayRatio (R := R) j j = 1 := by
@@ -35,7 +35,7 @@ theorem polynomialCoordinateAway_homogeneous_eval
     MvPolynomial.eval₂Hom (polynomialCoordinateAwayConstants j)
       (polynomialCoordinateAwayRatio j) F = (Away.mk (MvPolynomial.homogeneousSubmodule σ R)
         (MvPolynomial.isHomogeneous_X R j) n F
-        (by simpa only [smul_eq_mul,mul_one] using hF)) := by
+        (by simpa only [smul_eq_mul,mul_one] using! hF)) := by
   let P := MvPolynomial σ R
   let L := Localization.Away (MvPolynomial.X j : P)
   let H := Away (MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.X j)
@@ -60,7 +60,7 @@ theorem polynomialCoordinateAway_homogeneous_eval
       (polynomialCoordinateAwayRatio (R := R) j i).val =
       algebraMap P L (MvPolynomial.X i)
     rw [polynomialCoordinateAwayRatio,Away.val_mk,Localization.mk_eq_mk']
-    simpa only [pow_one] using
+    simpa only [pow_one] using!
       IsLocalization.mk'_spec' L (MvPolynomial.X i : P)
         (⟨MvPolynomial.X j,⟨1,by simp⟩⟩ : Submonoid.powers (MvPolynomial.X j : P))
   have heval : MvPolynomial.eval₂Hom ρ (fun i => algebraMap P L (MvPolynomial.X i)) =
@@ -71,19 +71,19 @@ theorem polynomialCoordinateAway_homogeneous_eval
   rw [hafun,heval] at hr
   have hmk : c^n * f ((Away.mk (MvPolynomial.homogeneousSubmodule σ R)
         (MvPolynomial.isHomogeneous_X R j) n F
-        (by simpa only [smul_eq_mul,mul_one] using hF))) = algebraMap P L F := by
+        (by simpa only [smul_eq_mul,mul_one] using! hF))) = algebraMap P L F := by
     change (algebraMap P L (MvPolynomial.X j))^n *
       ((Away.mk (MvPolynomial.homogeneousSubmodule σ R)
         (MvPolynomial.isHomogeneous_X R j) n F
-        (by simpa only [smul_eq_mul,mul_one] using hF))).val = algebraMap P L F
+        (by simpa only [smul_eq_mul,mul_one] using! hF))).val = algebraMap P L F
     rw [Away.val_mk,Localization.mk_eq_mk']
-    simpa only [map_pow] using
+    simpa only [map_pow] using!
       IsLocalization.mk'_spec' L F
         (⟨MvPolynomial.X j ^ n,⟨n,rfl⟩⟩ : Submonoid.powers (MvPolynomial.X j : P))
   have hfinal : f (MvPolynomial.eval₂Hom (polynomialCoordinateAwayConstants j)
       (polynomialCoordinateAwayRatio j) F) = f ((Away.mk (MvPolynomial.homogeneousSubmodule σ R)
         (MvPolynomial.isHomogeneous_X R j) n F
-        (by simpa only [smul_eq_mul,mul_one] using hF))) := by
+        (by simpa only [smul_eq_mul,mul_one] using! hF))) := by
     apply (hc.pow n).mul_left_cancel
     rw [MvPolynomial.map_eval₂Hom,hscalar]
     exact hr.symm.trans hmk.symm
@@ -100,7 +100,7 @@ theorem polynomialCoordinateAway_eval_surjective
     (MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.isHomogeneous_X R j) z
   refine ⟨p,?_⟩
   exact polynomialCoordinateAway_homogeneous_eval p n
-    (by simpa only [smul_eq_mul,mul_one] using hp) j
+    (by simpa only [smul_eq_mul,mul_one] using! hp) j
 
 end VasiuICM
 #print axioms VasiuICM.polynomialCoordinateAwayRatio_self

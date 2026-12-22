@@ -45,7 +45,7 @@ theorem affineX_sub_base_isRegular (c : A) :
   constructor
   · intro x y h
     apply hscalar
-    simpa only [hsmul, hmap] using h
+    simpa only [hsmul, hmap] using! h
   · intro x y h
     apply hscalar
     change (Polynomial.X-Polynomial.C c) • x = (Polynomial.X-Polynomial.C c) • y

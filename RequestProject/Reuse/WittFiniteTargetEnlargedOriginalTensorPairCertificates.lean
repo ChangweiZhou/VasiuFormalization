@@ -100,7 +100,7 @@ theorem wittFiniteTargetEnlargedOriginal_tensorPair_certificates_of_readbacks :
     refine ⟨hcontain, hpure.1, hpure.2, ?_, ?_, ?_, ?_, hfinite, hfree, hprojective, ?_⟩
     · intro b v
       have hb : b • ringHomTensorTmul A B f P 1 v = ringHomTensorTmul A B f P b v := by
-        simpa only [mul_one] using ringHomTensorTarget_smul A B f P b 1 v
+        simpa only [mul_one] using! ringHomTensorTarget_smul A B f P b 1 v
       exact (congrArg (fun x => ops.1 x) hb.symm).trans
         (semilinear_map_smul_eq_of_eq (hpure.1 v))
     · intro b q

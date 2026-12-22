@@ -95,7 +95,7 @@ theorem dense_basicOpen_appTop_of_flat {O : Type} [CommRing O] {Y : Scheme.{0}}
     by_contra h
     exact hne2 ((Opens.not_nonempty_iff_eq_bot _).1 h)
   rw [hres] at hnonempty
-  simpa using hnonempty
+  simpa using! hnonempty
 
 end VasiuICM.Foundations
 

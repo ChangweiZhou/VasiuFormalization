@@ -19,7 +19,7 @@ theorem completion_extendedIdeal_comap :
     (I.map (algebraMap A (AdicCompletion I A))).comap
       (algebraMap A (AdicCompletion I A)) = I := by
   ext x
-  simpa only [Ideal.mem_comap, pow_one] using
+  simpa only [Ideal.mem_comap, pow_one] using!
     completion_map_mem_extended_pow_iff A I 1 x
 
 /-- The same maximal ideal is the kernel of the actual residue evaluation. -/

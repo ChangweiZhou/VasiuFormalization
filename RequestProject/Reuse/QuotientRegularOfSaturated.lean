@@ -16,6 +16,6 @@ theorem quotient_regular_of_saturated (A : Type*) [CommRing A] (I : Ideal A) (E 
     apply hE
     apply Ideal.Quotient.eq_zero_iff_mem.mp
     rw [map_mul,map_sub,mul_sub,h,sub_self]
-  exact ⟨hl, fun x y h => hl (by simpa only [mul_comm] using h)⟩
+  exact ⟨hl, fun x y h => hl (by simpa only [mul_comm] using! h)⟩
 
 end VasiuICM

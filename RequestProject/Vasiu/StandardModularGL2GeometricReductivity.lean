@@ -52,7 +52,7 @@ theorem trace_eq_two_of_matrixIsUnipotent
   have hdetSq : Matrix.det N ^ 2 = 0 := by
     calc
       Matrix.det N ^ 2 = Matrix.det (N ^ 2) := by
-        simpa only [pow_two] using (Matrix.det_mul N N).symm
+        simpa only [pow_two] using! (Matrix.det_mul N N).symm
       _ = Matrix.det 0 := congrArg Matrix.det hN
       _ = 0 := by rw [Matrix.det_fin_two]; simp
   have hdet : Matrix.det N = 0 := eq_zero_of_pow_eq_zero hdetSq
@@ -66,7 +66,7 @@ theorem trace_eq_two_of_matrixIsUnipotent
   have htrace : Matrix.trace N = 0 := eq_zero_of_pow_eq_zero htraceSq
   have htrace' :
       Matrix.trace (g : Matrix (Fin 2) (Fin 2) A) - 2 = 0 := by
-    simpa [N, Matrix.trace, Fin.sum_univ_two] using htrace
+    simpa [N, Matrix.trace, Fin.sum_univ_two] using! htrace
   exact sub_eq_zero.mp htrace'
 
 /-- The upper elementary root point with parameter one. -/
@@ -100,7 +100,7 @@ theorem upper_commutator_trace_sub_two_mul_det
   have hdetInvEntries :
       Ring.inverse (Matrix.det (g : Matrix (Fin 2) (Fin 2) A)) *
           (g 0 0 * g 1 1 - g 0 1 * g 1 0) = 1 := by
-    simpa [Matrix.det_fin_two] using hdetInv
+    simpa [Matrix.det_fin_two] using! hdetInv
   have huinv :
       (((upperOne A)⁻¹ : GL2Point A) : Matrix (Fin 2) (Fin 2) A) =
         !![1, -1; 0, 1] := by
@@ -151,7 +151,7 @@ theorem lower_commutator_trace_sub_two_mul_det
   have hdetInvEntries :
       Ring.inverse (Matrix.det (g : Matrix (Fin 2) (Fin 2) A)) *
           (g 0 0 * g 1 1 - g 0 1 * g 1 0) = 1 := by
-    simpa [Matrix.det_fin_two] using hdetInv
+    simpa [Matrix.det_fin_two] using! hdetInv
   have hlinv :
       (((lowerOne A)⁻¹ : GL2Point A) : Matrix (Fin 2) (Fin 2) A) =
         !![1, 0; -1, 1] := by
@@ -283,10 +283,10 @@ theorem smooth_normal_unipotent_closedSubgroup_eq_trivial
   have heqMem : e q ∈ S := ⟨q, hqMem, rfl⟩
   have heqOne : e q = 1 := by
     have : e q ∈ (⊥ : Subgroup (GL2Point B)) := hS ▸ heqMem
-    simpa using this
+    simpa using! this
   have hqOne : q = 1 := by
     apply e.injective
-    simpa using heqOne
+    simpa using! heqOne
   have hqApply (a : (StandardGL2 K).Coord) :
       H.ideal.mkAlgHom a =
         algebraMap K B (Coalgebra.counit (R := K) a) := by

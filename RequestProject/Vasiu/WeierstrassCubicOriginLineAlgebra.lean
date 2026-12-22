@@ -11,7 +11,7 @@ variable {R : Type*} [CommRing R]
 
 theorem LineData.origin_intercept (W : WeierstrassCurve R)
     (s t l m r z : R) (h : LineData W 0 0 s t l m r z) : m = 0 := by
-  simpa only [mul_zero, zero_add] using h.first.symm
+  simpa only [mul_zero, zero_add] using! h.first.symm
 
 theorem LineData.origin_coordinates_cross (W : WeierstrassCurve R)
     (s t l m r z j : R) (h : LineData W 0 0 s t l m r z)
@@ -20,7 +20,7 @@ theorem LineData.origin_coordinates_cross (W : WeierstrassCurve R)
       (![r,-1-W.a₁*r-W.a₃*z,z] k)*(![s,1,t] i) := by
   have hm := LineData.origin_intercept W s t l m r z h
   have hq : W.a₁*l+W.a₃*l^2 = leadingDenominator W l*(s+r) := by
-    simpa only [quadraticCoefficient,hm,mul_zero,sub_zero,zero_add] using h.quadratic
+    simpa only [quadraticCoefficient,hm,mul_zero,sub_zero,zero_add] using! h.quadratic
   have hl : l = -leadingDenominator W l*(s*r) := by
     simpa only [linearCoefficient,hm,mul_zero,zero_mul,zero_pow (by decide : 2 ≠ 0),
       add_zero,sub_zero,zero_add] using h.linear

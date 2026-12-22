@@ -30,7 +30,7 @@ theorem awaySubgroupOriginalLimit_quotient_descent
   · intro k' hk'
     apply hkuniq k'
     apply hguniq (awaySubgroupOriginalStageQuotientMap p hp hp5 U hU i ≫ k')
-    simpa only [awaySubgroupOriginalLimitQuotientMap,Category.assoc] using hk'
+    simpa only [awaySubgroupOriginalLimitQuotientMap,Category.assoc] using! hk'
 
 end VasiuICM
 #print axioms VasiuICM.awaySubgroupOriginalLimit_quotient_descent

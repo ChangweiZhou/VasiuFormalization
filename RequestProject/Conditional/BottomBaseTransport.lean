@@ -138,7 +138,7 @@ noncomputable def transportBaseEquivToBottom
     (e : S ≃ₐ[R] R) : QuadraticGenericFiberData (R := R) (E := E) :=
   { z := fractionRingBaseEquivToBottom e Q.z
     z_ne_zero := by
-      simpa using (fractionRingBaseEquivToBottom e).injective.ne Q.z_ne_zero
+      simpa using! (fractionRingBaseEquivToBottom e).injective.ne Q.z_ne_zero
     root := Q.root
     root_sq := transportBase_root_sq Q e
     generates := transportBase_generates Q e }

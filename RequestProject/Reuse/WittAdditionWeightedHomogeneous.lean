@@ -15,7 +15,7 @@ theorem wittAddition_weightedHomogeneous (n : ℕ) :
         IsWeightedHomogeneous (fun j : Fin 2 × ℕ => p ^ j.2) (C ((p:ℤ)^i) * (X (j,i) : P)^(p^(n-i))) (p^n) := by
       have hh := (isWeightedHomogeneous_X (R := ℤ) (fun j : Fin 2 × ℕ => p ^ j.2) (j,i)).pow (p^(n-i))
       have he : p^(n-i) * p^i = p^n := by rw [← pow_add, Nat.sub_add_cancel hi]
-      simpa only [nsmul_eq_mul, Nat.cast_id, he] using hh.C_mul ((p:ℤ)^i)
+      simpa only [nsmul_eq_mul, Nat.cast_id, he] using! hh.C_mul ((p:ℤ)^i)
     have hr : IsWeightedHomogeneous (fun j : Fin 2 × ℕ => p ^ j.2)
         ((∑ i ∈ Finset.range (n+1), C ((p:ℤ)^i) * (X (0,i) : P)^(p^(n-i))) +
          ∑ i ∈ Finset.range (n+1), C ((p:ℤ)^i) * (X (1,i) : P)^(p^(n-i))) (p^n) :=
@@ -28,7 +28,7 @@ theorem wittAddition_weightedHomogeneous (n : ℕ) :
       have hin : i < n := Finset.mem_range.mp hi
       have hh := (ih i hin).pow (p^(n-i))
       have he : p^(n-i) * p^i = p^n := by rw [← pow_add, Nat.sub_add_cancel hin.le]
-      simpa only [nsmul_eq_mul, Nat.cast_id, he] using hh.C_mul ((p:ℤ)^i)
+      simpa only [nsmul_eq_mul, Nat.cast_id, he] using! hh.C_mul ((p:ℤ)^i)
     intro d hd
     by_contra hn
     have hc := congrArg (coeff d) (wittAdditionPolynomial_sum p n)

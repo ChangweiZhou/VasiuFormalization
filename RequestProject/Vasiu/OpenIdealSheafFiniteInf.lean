@@ -37,7 +37,7 @@ theorem idealSheaf_comap_map_self_open
     IsPullback.of_vert_isIso_mono ⟨by simp⟩
   have h := idealSheaf_ker_comap_of_isPullback_open
     (I.subschemeι ≫ f) I.subschemeι (𝟙 I.subscheme) f H
-  simpa only [Scheme.IdealSheafData.map,Scheme.IdealSheafData.ker_subschemeι] using h
+  simpa only [Scheme.IdealSheafData.map,Scheme.IdealSheafData.ker_subschemeι] using! h
 
 end VasiuICM
 #print axioms VasiuICM.idealSheaf_comap_iInf_of_isOpenImmersion

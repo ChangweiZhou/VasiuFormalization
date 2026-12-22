@@ -28,7 +28,7 @@ theorem positiveRationalMatrixScalarClearing
     algebraMap ℚ S ((b:ℚ)*(b':ℚ)) • Z) h
   dsimp only at hs
   rw [smul_smul, smul_smul, ← map_mul, ← map_mul, hl, hr, map_natCast, map_natCast] at hs
-  simpa only [Nat.cast_mul] using hs
+  simpa only [Nat.cast_mul] using! hs
 
 theorem orderedMatrix_scalar_mul
     {S : Type*} [CommRing S] {ι κ ν : Type*} [Fintype κ]

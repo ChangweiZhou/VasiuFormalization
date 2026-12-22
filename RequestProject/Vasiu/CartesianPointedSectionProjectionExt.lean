@@ -20,7 +20,7 @@ theorem cartesianNativeSection_ext (t : U ⟶ T)
   apply Subtype.ext
   apply (cancel_mono e.inv).mp
   apply pullback.hom_ext
-  · simpa only [Category.assoc] using h
+  · simpa only [Category.assoc] using! h
   · have hinv : e.inv ≫ pullback.snd p g = q := by
       rw [← he, Iso.inv_hom_id_assoc]
     simpa only [Category.assoc,hinv,P.property,Q.property]
