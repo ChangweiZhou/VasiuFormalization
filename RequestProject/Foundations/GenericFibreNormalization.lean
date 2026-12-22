@@ -104,7 +104,8 @@ theorem smooth_genericFibreProj_isNormalization_id
     exact Limits.pullbackSymmetry_hom_comp_snd q i
   convert SchemeNormalization.IsNormalizationOfIn.generic_precompose_iso
     j' hj' s using 1
-  exact hs.symm
+  -- (Mathlib v4.31.0) `convert` may leave the morphism goal after a type goal.
+  all_goals first | exact hs.symm | rfl
 
 
 end VasiuICM.GenericFibreNormalization

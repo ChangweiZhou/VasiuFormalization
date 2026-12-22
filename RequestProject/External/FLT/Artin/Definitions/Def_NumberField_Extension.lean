@@ -126,7 +126,8 @@ theorem isExtension_or_isExtension_conjugate :
     convert Or.inl <| hl ▸ congrArg InfinitePlace.embedding w.mk_embedding
   | inr hr =>
     convert Or.inr <| hr ▸ congrArg InfinitePlace.embedding w.mk_embedding
-    -- PORT: trailing `rfl` not needed on v4.28
+    -- PORT: trailing `rfl` not needed on v4.28; on v4.31.0 the leftover goal is closed here.
+    all_goals first | rfl | (ext; simp)
 
 theorem isExtension_conjugate_of_not_isExtension (h : ¬IsExtension v.embedding w.1.embedding) :
     IsExtension v.embedding (conjugate w.1.embedding) :=

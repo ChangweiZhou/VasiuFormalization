@@ -19,9 +19,9 @@ theorem mayerVietoris_localLift_class
     (z : S.X₃.val.obj (op M.X₄))
     (a : S.X₂.val.obj (op M.X₂)) (b : S.X₂.val.obj (op M.X₃))
     (c : S.X₁.val.obj (op M.X₁))
-    (ha : S.g.val.app (op M.X₂) a = S.X₃.val.map M.f₂₄.op z)
-    (hb : S.g.val.app (op M.X₃) b = S.X₃.val.map M.f₃₄.op z)
-    (hc : S.f.val.app (op M.X₁) c =
+    (ha : S.g.hom.app (op M.X₂) a = S.X₃.val.map M.f₂₄.op z)
+    (hb : S.g.hom.app (op M.X₃) b = S.X₃.val.map M.f₃₄.op z)
+    (hc : S.f.hom.app (op M.X₁) c =
       S.X₂.val.map M.f₁₂.op a - S.X₂.val.map M.f₁₃.op b) :
     M.δ S.X₁ 0 1 (by omega)
         (Ext.mk₀ ((freeAbelianOpenHomEquiv M.X₁ S.X₁).symm c)) =

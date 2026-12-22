@@ -34,7 +34,7 @@ variable {C : Type u} [Category.{v} C] {J : GrothendieckTopology C}
 `I(U) → Q(U)` is surjective, then `H¹(U, F) = 0`. -/
 theorem H1_subsingleton_of_surjective {S : ShortComplex (Sheaf J AddCommGrpCat.{v})}
     (hS : S.ShortExact) [Injective S.X₂] (U : C)
-    (hsurj : Function.Surjective (S.g.val.app (op U))) :
+    (hsurj : Function.Surjective (S.g.hom.app (op U))) :
     Subsingleton (S.X₁.H' 1 U) := by
   refine subsingleton_of_forall_eq 0 fun x₁ => ?_
   have h0 : x₁.comp (Ext.mk₀ S.f) (add_zero 1) = 0 := Ext.eq_zero_of_injective _
