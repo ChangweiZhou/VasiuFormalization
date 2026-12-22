@@ -14,7 +14,8 @@ namespace VasiuICM
 
 open scoped TensorProduct
 
-universe uR uK uM uA uX uB uT
+universe uR uK uM uA uX uB uT uAuxW
+-- uAuxW: universe that Lean 4.28 added to the structure below automatically (Lean 4.31 needs it named).
 
 variable {R : Type uR} [CommRing R] [Nontrivial R]
 variable {K : Type uK} [Field K] [Algebra R K]
@@ -32,7 +33,7 @@ structure StandardRootCorootWeightRecoveryData (R : Type uR) (K : Type uK)
   characterFintype : Fintype Character
   pairing : Character → SimpleRoot → ℤ
   pairing_injective : Function.Injective pairing
-  rootData : SimpleRoot → StandardSl2CorootWeightData (R := R) (M := M)
+  rootData : SimpleRoot → StandardSl2CorootWeightData.{uR, uM, uAuxW} (R := R) (M := M)
   BasisIndex : Type uB
   basisIndexFintype : Fintype BasisIndex
   genericBasis : Module.Basis BasisIndex K (K ⊗[R] M)

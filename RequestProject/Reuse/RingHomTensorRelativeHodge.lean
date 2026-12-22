@@ -14,7 +14,7 @@ def ringHomTensorSourceModule :
     letI := ringHomTensorAddCommGroup R S i P;
     Module R (ringHomTensorCarrier R S i P) :=
   letI := i.toAlgebra
-  inferInstanceAs (Module R (S ⊗[R] P))
+  (inferInstance : Module R (S ⊗[R] P))
 
 /-- The source action is exactly the tensor action used with Module.compHom S i. -/
 theorem ringHomTensorSourceModule_eq_compHomTensor :
