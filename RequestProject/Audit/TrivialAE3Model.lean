@@ -1,3 +1,4 @@
+import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 import RequestProject.Audit.Attributes
 import RequestProject.MoonenClaim592ActualSourceCore
 

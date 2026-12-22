@@ -1,4 +1,4 @@
-import Mathlib.Algebra.TrivSqZeroExt
+import Mathlib.Algebra.DualNumber
 import RequestProject.Concrete.FiniteGroupQuotientTransition
 
 /-!
