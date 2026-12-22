@@ -49,7 +49,7 @@ theorem integralMatrix_column (hs : s ≠ 0)
   have hc := congrArg (fun w : L.lattice => (w : ℂ)) h
   simpa only [Fin.sum_univ_two, Submodule.coe_add, Submodule.coe_smul_of_tower,
     PeriodPair.latticeBasis_zero, PeriodPair.latticeBasis_one, zsmul_eq_mul,
-    integralMatrix, LinearMap.toMatrix_apply, scalingEquiv] using hc
+    integralMatrix, LinearMap.toMatrix_apply, scalingEquiv] using! hc
 
 theorem integralMatrix_periods (hs : s ≠ 0)
     (hmem : ∀ w : ℂ, w ∈ K.lattice ↔ s * w ∈ L.lattice) :

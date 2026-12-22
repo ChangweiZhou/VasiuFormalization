@@ -323,25 +323,25 @@ def GroupSchemeHomOver.baseChangeHom (f : GroupSchemeHomOver G H) :
     rw [pullback.lift_snd, Category.comp_id]
   map_one := by
     apply pullback.hom_ext
-    · over_dsimp
+    · try over_dsimp
       rw [Category.assoc, pullback.lift_fst, ← Category.assoc,
         CommGroupSchemeOver.baseChange_one_comp_fst, Category.assoc, f.map_one,
         CommGroupSchemeOver.baseChange_one_comp_fst]
-    · over_dsimp
+    · try over_dsimp
       rw [Category.assoc, pullback.lift_snd, Category.comp_id]
       show (G.baseChange g).one ≫ (G.baseChange g).hom = _
       rw [(G.baseChange g).one_hom]
       exact ((H.baseChange g).one_hom).symm
   map_mul := by
     apply pullback.hom_ext
-    · over_dsimp
+    · try over_dsimp
       simp only [Category.assoc, pullback.lift_fst,
         CommGroupSchemeOver.baseChange_mul_comp_fst_assoc, f.map_mul,
         CommGroupSchemeOver.baseChange_mul_comp_fst]
       simp only [← Category.assoc]
       congr 1
       apply pullback.hom_ext <;> simp [prodMap]
-    · over_dsimp
+    · try over_dsimp
       simp only [Category.assoc, pullback.lift_snd, Category.comp_id]
       rw [show (G.baseChange g).mul ≫ pullback.snd G.hom g
             = pullback.fst (pullback.snd G.hom g) (pullback.snd G.hom g) ≫ pullback.snd G.hom g

@@ -776,7 +776,7 @@ theorem y_mem_fiberYPolynomial_roots
 
 /-- The actual subgroup of points annihilated by three in a field-valued
 fibre of the fixed universal elliptic curve. -/
-abbrev threeTorsionInFiber
+noncomputable abbrev threeTorsionInFiber
     {K : Type*} [Field K] [DecidableEq K]
     (f : CoordinateRing →+* K) :
     AddSubgroup (universalCurve.map f).toAffine.Point :=

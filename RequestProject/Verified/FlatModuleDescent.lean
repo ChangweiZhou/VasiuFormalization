@@ -105,7 +105,7 @@ namespace DescentDatum
 variable (D : DescentDatum R S N)
 
 /-- **The descended `R`-module**, the equalizer `{n : N | γ n = 1 ⊗ₜ n}`. -/
-def desc : Submodule R N := LinearMap.ker (D.gamma.restrictScalars R - eta)
+noncomputable def desc : Submodule R N := LinearMap.ker (D.gamma.restrictScalars R - eta)
 
 lemma mem_desc {n : N} : n ∈ D.desc ↔ D.gamma n = (1 : S) ⊗ₜ[R] n := by
   simp [desc, LinearMap.sub_apply, sub_eq_zero]
@@ -283,7 +283,7 @@ lemma mul_mem_desc {x y : C} (hx : x ∈ D.toDescentDatum.desc)
 
 /-- **The descended `R`-algebra**: the equalizer `{c : C | γ c = 1 ⊗ₜ c}`, which
 is an `R`-subalgebra of `C` because `γ` is a ring homomorphism. -/
-def descAlg : Subalgebra R C :=
+noncomputable def descAlg : Subalgebra R C :=
   D.toDescentDatum.desc.toSubalgebra D.one_mem_desc
     (fun _ _ hx hy => D.mul_mem_desc hx hy)
 

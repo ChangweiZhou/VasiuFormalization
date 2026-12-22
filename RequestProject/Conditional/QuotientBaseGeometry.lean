@@ -507,14 +507,14 @@ open QuotientBaseGeometry MvPolynomial
 abbrev R2 : Type := MvPolynomial (Fin 2) ℚ
 
 /-- The example chart ideal `I₁ = (x)`. -/
-def xIdeal : Ideal R2 := Ideal.span {X 0}
+noncomputable def xIdeal : Ideal R2 := Ideal.span {X 0}
 
 /-- The example chart ideal `I₂ = (y)`. -/
-def yIdeal : Ideal R2 := Ideal.span {X 1}
+noncomputable def yIdeal : Ideal R2 := Ideal.span {X 1}
 
 /-- The two chart ideals as a family indexed by `Fin 2`, so that the generic
 quotient-base layer applies verbatim. -/
-def exampleFamily : Fin 2 → Ideal R2 := ![xIdeal, yIdeal]
+noncomputable def exampleFamily : Fin 2 → Ideal R2 := ![xIdeal, yIdeal]
 
 @[simp] theorem exampleFamily_zero : exampleFamily 0 = xIdeal := rfl
 

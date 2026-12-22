@@ -15,7 +15,7 @@ theorem tensor_scalarMap_ne_zero_of_unit_coordinate
     Algebra.TensorProduct.map f (AlgHom.id k A) z ≠ 0 := by
   intro hz
   have hc := congrArg (fun x : D ⊗[k] A => (b.baseChange D).repr x i) hz
-  dsimp only at hc
+  try dsimp only at hc
   rw [tensorBasis_scalarMap_repr] at hc
   simp only [map_zero,Finsupp.zero_apply] at hc
   exact (hi.map f).ne_zero hc

@@ -22,9 +22,9 @@ def monicIntegerEtaleRootMap (F : ℤ[X]) (hF : F.Monic) (a : R)
     (monicIntegerEtalePair F hF).Ring →ₐ[ℤ] R :=
   (monicIntegerEtalePair F hF).lift a ⟨by
     simpa only [monicIntegerEtalePair, Polynomial.IsRoot, Polynomial.eval_map,
-      Polynomial.aeval_def] using ha, by
+      Polynomial.aeval_def] using! ha, by
     simpa only [monicIntegerEtalePair, Polynomial.derivative_map, Polynomial.eval_map,
-      Polynomial.aeval_def] using hu⟩
+      Polynomial.aeval_def] using! hu⟩
 
 theorem monicIntegerEtaleRootMap_root (F : ℤ[X]) (hF : F.Monic) (a : R)
     (ha : (F.map (Int.castRingHom R)).IsRoot a)

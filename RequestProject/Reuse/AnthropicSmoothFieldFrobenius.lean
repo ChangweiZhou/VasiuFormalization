@@ -94,7 +94,7 @@ theorem Algebra.FormallySmooth.linearIndepOn_pow_aux29
           have h0 : B.repr (KaehlerDifferential.D k₀ k (c x₀)) j • x₀ ^ p = 0 := by
             rw [hc₀, Derivation.map_one_eq_zero, map_zero, Finsupp.zero_apply, zero_smul]
           have := Finset.add_sum_erase s (fun x => B.repr (KaehlerDifferential.D k₀ k (c x)) j • x ^ p) hx₀
-          dsimp only at this
+          try dsimp only at this
           rw [hcoord j, h0, zero_add] at this
           exact this
       intro x hx

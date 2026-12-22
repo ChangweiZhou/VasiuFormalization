@@ -18,7 +18,7 @@ variable {R : CommRingCat.{u}} (M : (Spec R).Modules)
 
 /-- Abstract affine sheaf morphisms are detected on actual basic opens. -/
 theorem isIso_of_affine_basicOpen_components {N : (Spec R).Modules} (f : M ⟶ N)
-    (h : ∀ r : R, IsIso ((modulesSpecToSheaf.map f).val.app
+    (h : ∀ r : R, IsIso ((modulesSpecToSheaf.map f).hom.app
       (op (PrimeSpectrum.basicOpen r)))) : IsIso f := by
   letI : IsIso (modulesSpecToSheaf.map f) :=
     TopCat.Sheaf.isIso_of_basis_components
@@ -33,7 +33,7 @@ theorem isIso_fromTildeΓ_basicOpen (r : R)
     (h : IsLocalizedModule (Submonoid.powers r)
       (((modulesSpecToSheaf.obj M).presheaf.map
         (homOfLE (show PrimeSpectrum.basicOpen r ≤ ⊤ from le_top)).op).hom)) :
-    IsIso ((modulesSpecToSheaf.map M.fromTildeΓ).val.app (op (PrimeSpectrum.basicOpen r))) := by
+    IsIso ((modulesSpecToSheaf.map M.fromTildeΓ).hom.app (op (PrimeSpectrum.basicOpen r))) := by
   letI := h
   let f := (tilde.toOpen ((modulesSpecToSheaf.obj M).presheaf.obj (op ⊤))
     (PrimeSpectrum.basicOpen r)).hom
@@ -41,16 +41,16 @@ theorem isIso_fromTildeΓ_basicOpen (r : R)
     (homOfLE (show PrimeSpectrum.basicOpen r ≤ ⊤ from le_top)).op).hom
   let e := IsLocalizedModule.linearEquiv (Submonoid.powers r) f g
   have he : e.toLinearMap =
-      ((modulesSpecToSheaf.map M.fromTildeΓ).val.app (op (PrimeSpectrum.basicOpen r))).hom := by
+      ((modulesSpecToSheaf.map M.fromTildeΓ).hom.app (op (PrimeSpectrum.basicOpen r))).hom := by
     apply IsLocalizedModule.ext (Submonoid.powers r) f (IsLocalizedModule.map_units g)
     ext x
     change e (f x) =
-      ((modulesSpecToSheaf.map M.fromTildeΓ).val.app (op (PrimeSpectrum.basicOpen r))) (f x)
+      ((modulesSpecToSheaf.map M.fromTildeΓ).hom.app (op (PrimeSpectrum.basicOpen r))) (f x)
     rw [IsLocalizedModule.linearEquiv_apply]
     exact (ConcreteCategory.congr_hom (M.toOpen_fromTildeΓ_app (PrimeSpectrum.basicOpen r)) x).symm
   apply (ConcreteCategory.isIso_iff_bijective _).mpr
   change Function.Bijective
-    (((modulesSpecToSheaf.map M.fromTildeΓ).val.app (op (PrimeSpectrum.basicOpen r))).hom)
+    (((modulesSpecToSheaf.map M.fromTildeΓ).hom.app (op (PrimeSpectrum.basicOpen r))).hom)
   rw [← he]
   exact e.bijective
 

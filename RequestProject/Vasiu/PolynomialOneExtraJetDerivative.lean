@@ -8,7 +8,7 @@ New adapter; focused verification recorded separately. -/
 namespace VasiuICM.PolynomialJet
 variable {K : Type*} [CommRing K]
 
-def xPowerIdeal (K : Type*) [CommRing K] (N : ℕ) : Ideal (Polynomial K) :=
+noncomputable def xPowerIdeal (K : Type*) [CommRing K] (N : ℕ) : Ideal (Polynomial K) :=
   Ideal.span {(Polynomial.X : Polynomial K) ^ N}
 
 theorem derivative_mem_xPowerIdeal (N : ℕ) {p : Polynomial K}

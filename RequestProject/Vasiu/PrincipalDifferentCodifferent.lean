@@ -23,7 +23,7 @@ variable (P : Type u) [CommRing P] [IsDomain P] [IsIntegrallyClosed P]
   have he := coeIdeal_differentIdeal P E F B
   rw [hd, FractionalIdeal.coeIdeal_span_singleton] at he
   have hi := congrArg (fun I : FractionalIdeal B⁰ F => I⁻¹) he
-  dsimp only at hi
+  try dsimp only at hi
   rw [FractionalIdeal.spanSingleton_inv, inv_inv] at hi
   exact hi.symm
 
