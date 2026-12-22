@@ -18,6 +18,8 @@ theorem nativeChartNumerator_restrict (A : CommRingCat.{u}) (U : (Spec A).Opens)
         (Spec A).presheaf.map (homOfLE (show V ≤ ⊤ from le_top)).op).hom a))
     (U.ι.naturality (homOfLE h).op)
   refine hn.symm.trans ?_
+  -- (Mathlib v4.31.0) spell out the remaining restriction step.
+  rw [ConcreteCategory.comp_apply]
   congr 1
 
 /-- Any produced chart values with literal numerator readbacks have the literal restriction square. -/
