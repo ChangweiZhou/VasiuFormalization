@@ -12,7 +12,7 @@ def powerSeriesOrderIdeal (u : ℕ∞) : Ideal (MvPowerSeries (Fin d) k) where
   add_mem' hf hg := (le_min hf hg).trans min_order_le_add
   smul_mem' a f hf := by
     change u ≤ (a * f).order
-    exact hf.trans ((le_add_of_nonneg_left (zero_le a.order)).trans le_order_mul)
+    exact hf.trans ((le_add_of_nonneg_left (show (0 : ℕ∞) ≤ a.order from zero_le)).trans le_order_mul)
 
 theorem powerSeriesOrderIdeal_mem (u : ℕ∞) (f : MvPowerSeries (Fin d) k) :
     f ∈ powerSeriesOrderIdeal d k u ↔ u ≤ f.order := Iff.rfl

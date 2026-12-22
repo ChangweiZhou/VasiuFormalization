@@ -19,7 +19,7 @@ theorem exists_associated_denominator_prime
     exact hb (Ideal.Quotient.eq_zero_iff_mem.mp h)
   obtain ⟨q, hq, hle⟩ := exists_le_isAssociatedPrime_of_isNoetherianRing A
     (Ideal.Quotient.mk J b) hclass
-  obtain ⟨z, hz⟩ := hq.2
+  obtain ⟨z, hz⟩ := (isAssociatedPrime_iff.mp hq).2
   obtain ⟨c, rfl⟩ := Ideal.Quotient.mk_surjective z
   have hqc (r : A) : r ∈ q ↔ r * c ∈ J := by
     rw [hz, Submodule.mem_colon_singleton, Submodule.mem_bot]

@@ -11,7 +11,7 @@ def powerSeriesOrderIdeal (n : ℕ) : Ideal (MvPowerSeries σ R) where
   add_mem' hf hg := le_trans (le_min hf hg) min_order_le_add
   smul_mem' a f hf := by
     change (n : ℕ∞) ≤ (a*f).order
-    exact le_trans hf (le_trans (le_add_of_nonneg_left (zero_le a.order)) le_order_mul)
+    exact le_trans hf (le_trans (le_add_of_nonneg_left (show (0 : ℕ∞) ≤ a.order from zero_le)) le_order_mul)
 
 theorem powerSeries_order_of_mem_variableIdeal_pow (n : ℕ) (f : MvPowerSeries σ R)
     (hf : f ∈ (Ideal.span (Set.range (X : σ → MvPowerSeries σ R)))^n) :
@@ -24,7 +24,7 @@ theorem powerSeries_order_of_mem_variableIdeal_pow (n : ℕ) (f : MvPowerSeries 
       powerSeriesOrderIdeal σ R n := by
     intro n
     induction n with
-    | zero => intro g hg; exact (zero_le g.order)
+    | zero => intro g hg; exact (show (0 : ℕ∞) ≤ g.order from zero_le)
     | succ n ih =>
       rw [pow_succ]
       apply Ideal.mul_le.mpr
