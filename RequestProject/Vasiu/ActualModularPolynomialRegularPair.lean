@@ -27,7 +27,7 @@ theorem actualModularPolynomial_exists_regular_pair
   have hm : maximalIdeal O = Ideal.span {(p : O)} := modularBasePrime_maximalIdeal p hp
   have hker : RingHom.ker F = Ideal.span {(p : O[X])} := by
     simp only [F, Polynomial.ker_mapRingHom, ker_residue, hm,
-      Ideal.map_span, Set.image_singleton, map_natCast]
+      Ideal.map_span, Set.image_singleton, map_natCast, Polynomial.C_eq_natCast]
   have hmq : (maximalIdeal O).map Polynomial.C ≤ q := by
     rw [hm, Ideal.map_span, Set.image_singleton, map_natCast]
     exact (Ideal.span_singleton_le_iff_mem _).mpr hpq
@@ -40,7 +40,8 @@ theorem actualModularPolynomial_exists_regular_pair
     have he : q = (maximalIdeal O).map Polynomial.C := by
       rw [hf, Ideal.span_insert, sup_eq_left.mpr
         ((Ideal.span_singleton_le_iff_mem _).mpr hfmem)]
-      simp only [hm, Ideal.map_span, Set.image_singleton, map_natCast]
+      simp only [hm, Ideal.map_span, Set.image_singleton]
+      congr 2
     have hh : q.height = 1 := by
       rw [he, Polynomial.height_map_C]
       exact IsPrincipalIdealRing.height_eq_one_of_isMaximal

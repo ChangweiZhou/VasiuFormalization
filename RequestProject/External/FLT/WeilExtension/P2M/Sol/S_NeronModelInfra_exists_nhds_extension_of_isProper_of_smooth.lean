@@ -132,7 +132,7 @@ theorem solution
     exact hZne ((hcomp Z hZ hηZ).trans hZ₀eq.symm)
   have hξU₀ : ξ ∈ U₀ := hξη.mem_open U₀.2 hηU₀
   have hU₀Z₀ : (U₀ : Set T) ⊆ irreducibleComponent η := by
-    rw [← closure_sUnion_irreducibleComponents_diff_singleton
+    rw [← closure_sUnion_irreducibleComponents_sdiff_singleton
       TopologicalSpace.NoetherianSpace.finite_irreducibleComponents (irreducibleComponent η) hZ₀]
     exact subset_closure
   have hU₀irr : IsIrreducible (U₀ : Set T) :=

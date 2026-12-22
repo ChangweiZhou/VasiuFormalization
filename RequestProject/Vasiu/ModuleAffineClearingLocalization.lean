@@ -37,7 +37,7 @@ theorem affine_basicOpenRestriction_isLocalizedModule
   constructor
   · rintro ⟨_, n, rfl⟩
     rw [map_pow]
-    exact (tilde.isUnit_algebraMap_end_basicOpen M r).pow n
+    exact (Scheme.Modules.isUnit_algebraMap_end_of_le_basicOpen (M := M) r le_rfl).pow n
   · intro x
     obtain ⟨n, y, hy⟩ := h.1 c (M.presheaf.map j.op x)
     refine ⟨⟨y, ⟨r ^ n, n, rfl⟩⟩, ?_⟩

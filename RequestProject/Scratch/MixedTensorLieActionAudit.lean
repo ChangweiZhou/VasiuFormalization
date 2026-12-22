@@ -50,6 +50,10 @@ unfolding the bracket.
 #check PiTensorProduct.ext
 #check PiTensorProduct.induction_on
 
+-- (Mathlib v4.31.0) the commutator Lie structure on an associative algebra is no longer a
+-- global instance; it is enabled here locally, as Mathlib itself does.
+attribute [local instance 100] LieRing.ofAssociativeRing LieAlgebra.ofAssociativeAlgebra
+
 example {k M : Type*} [Field k] [AddCommGroup M] [Module k M] :
     LieRing (Module.End k M) := inferInstance
 
