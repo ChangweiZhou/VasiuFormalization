@@ -52,12 +52,17 @@ def orderedLaurentCanonicalTopIndex (N : ℕ) : OrderedLaurentIndex N N :=
 
 theorem orderedLaurentTopGeneratorToQuotient_injective :
     Function.Injective (orderedLaurentTopGeneratorToQuotient R m n) := by
-  apply (injective_iff_map_eq_zero
-    (orderedLaurentTopGeneratorToQuotient R m n).toAddMonoidHom).mpr
-  intro a ha
-  have hr : orderedLaurentTopGenerator R m n a ∈
-      LinearMap.range (orderedLaurentWeightDifferential R (m+1) m n) :=
-    (Submodule.Quotient.mk_eq_zero _).mp ha
+  -- Mathlib v4.31: the quotient's additive structures no longer unify with the generic
+  -- `AddMonoidHomClass` lemmas here, so compare two points directly.
+  intro a₁ a₂ h12
+  change Submodule.Quotient.mk (orderedLaurentTopGenerator R m n a₁) =
+    Submodule.Quotient.mk (orderedLaurentTopGenerator R m n a₂) at h12
+  have hr : orderedLaurentTopGenerator R m n (a₁ - a₂) ∈
+      LinearMap.range (orderedLaurentWeightDifferential R (m+1) m n) := by
+    erw [LinearMap.map_sub]
+    exact (Submodule.Quotient.eq _).mp h12
+  rw [← sub_eq_zero]
+  generalize a₁ - a₂ = a at hr ⊢
   obtain ⟨b,hb⟩ := hr
   apply Subtype.ext
   apply Finsupp.ext
