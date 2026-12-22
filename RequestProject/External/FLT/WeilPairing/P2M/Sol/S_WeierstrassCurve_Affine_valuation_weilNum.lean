@@ -114,7 +114,7 @@ theorem intValuation_of_span_eq_prod (s : Finset (W⁄K).Point) {r : (W⁄K).Coo
       exact placeOf_injective W K hP0 hP₁ (HeightOneSpectrum.ext heq)
   by_cases hmem : P₁ ∈ s
   · rw [if_pos hmem]
-    have hsplit := Finset.prod_eq_mul_prod_sdiff_singleton hmem (fun P => placeIdeal W K P)
+    have hsplit := Finset.prod_eq_mul_prod_sdiff_singleton_of_mem hmem (fun P => placeIdeal W K P)
     have hmem1 : r ∈ v.asIdeal ^ 1 := by
       rw [pow_one, ← Ideal.span_singleton_le_iff_mem, hr, hsplit, hv, ← placeIdeal_of_ne_zero W K hP₁]
       exact Ideal.mul_le_right

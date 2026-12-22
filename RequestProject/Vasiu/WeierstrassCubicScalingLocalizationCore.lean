@@ -27,8 +27,13 @@ private theorem powers_le (s : R) (t : S) (hst : f s = t) :
   rw [map_pow, hst]
   exact ⟨n, rfl⟩
 
+/-- The graded ring hom given by `f` and `hf` (Mathlib v4.31.0 `HomogeneousLocalization.map`
+takes a bundled `GradedRingHom`). -/
+def gradedHom : 𝒜 →+*ᵍ ℬ :=
+  { f with map_mem := fun {i x} hx => hf i x hx }
+
 def mapAway (s : R) (t : S) (hst : f s = t) : Away 𝒜 s →+* Away ℬ t :=
-  HomogeneousLocalization.map 𝒜 ℬ f (powers_le f s t hst) hf
+  HomogeneousLocalization.map (gradedHom 𝒜 ℬ f hf) (powers_le f s t hst)
 
 private theorem mapAway_mk (s : R) (t : S) (hst : f s = t)
     (n : ℕ) (a : 𝒜 n) (i : ℕ) (hi : s ^ i ∈ 𝒜 n) :

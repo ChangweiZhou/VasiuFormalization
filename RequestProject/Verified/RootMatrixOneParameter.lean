@@ -299,7 +299,7 @@ theorem rootMatrixExp_coordinate {p : ℕ} (hp : 2 ≤ p)
     rw [hvanish]
     ring
   -- Now combine: sum = f 0 + f 1 + sum_{≥2} = 0 + t * X + 0 = t * X
-  rw [Finset.sum_eq_add_sum_sdiff_singleton (Finset.mem_univ ⟨1, by omega⟩)]
+  rw [Finset.sum_eq_add_sum_sdiff_singleton_of_mem (Finset.mem_univ ⟨1, by omega⟩)]
   -- Show the sum over the rest is 0
   have h_rest : ∑ x ∈ Finset.univ \ {⟨1, by omega⟩}, f x = 0 := by
     rw [Finset.sum_eq_zero]
@@ -599,11 +599,11 @@ pullback. -/
 structure RootMatrixAffineClosedImmersionInterface where
   ClosedInMatrix : ∀ {R : Type uR} [CommRing R] {n : Type uN}
     [Fintype n] [DecidableEq n],
-    RootMatrixOneParameterFamily R n →
+    RootMatrixOneParameterFamily.{uR, uN, uA} R n →
       (MvPolynomial (n × n) R →ₐ[R] Polynomial R) → Prop
   of_surjective : ∀ {R : Type uR} [CommRing R] {n : Type uN}
     [Fintype n] [DecidableEq n]
-    (family : RootMatrixOneParameterFamily R n)
+    (family : RootMatrixOneParameterFamily.{uR, uN, uA} R n)
     (pullback : MvPolynomial (n × n) R →ₐ[R] Polynomial R),
     RootMatrixPullbackRepresents family pullback → Function.Surjective pullback →
       ClosedInMatrix family pullback
@@ -614,11 +614,11 @@ structure RootMatrixOpenFactorizationInterface
     (affine : RootMatrixAffineClosedImmersionInterface) where
   ClosedInGL : ∀ {R : Type uR} [CommRing R] {n : Type uN}
     [Fintype n] [DecidableEq n],
-    RootMatrixOneParameterFamily R n →
+    RootMatrixOneParameterFamily.{uR, uN, uA} R n →
       (MvPolynomial (n × n) R →ₐ[R] Polynomial R) → Prop
   of_factorization : ∀ {R : Type uR} [CommRing R] {n : Type uN}
     [Fintype n] [DecidableEq n]
-    (family : RootMatrixOneParameterFamily R n)
+    (family : RootMatrixOneParameterFamily.{uR, uN, uA} R n)
     (pullback : MvPolynomial (n × n) R →ₐ[R] Polynomial R),
     affine.ClosedInMatrix family pullback →
     (∀ (A : Type uA) [CommRing A] [Algebra R A] (t : A),
