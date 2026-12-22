@@ -52,8 +52,8 @@ theorem exists_sqrtGenerator_of_orderTwo_aut
   obtain ⟨ x, hx ⟩ := hne;
   refine' ⟨ x - σ x, _, _, _, _ ⟩ <;> norm_num [ hinv ];
   · exact sub_ne_zero_of_ne hx.symm;
-  · convert hfix _ _;
-    grind +qlia;
+  · obtain ⟨z, hz⟩ := hfix ((x - σ x) ^ 2) (by rw [map_pow, map_sub, hinv]; ring)
+    exact ⟨z, hz⟩
   · -- Let $a = \frac{y + \sigma y}{2}$ and $b = \frac{y - \sigma y}{2t}$.
     have h_decomp : ∀ y : L, ∃ a b : K, y = algebraMap K L a + algebraMap K L b * (x - σ x) := by
       intro y

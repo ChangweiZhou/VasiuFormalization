@@ -187,12 +187,12 @@ noncomputable def twoVarToNested :
 
 /-- **Coefficient of inner degree `a` and outer degree `b` in the nested
 polynomial realization used for the corrected AE.3 additive law.** -/
-def nestedCoeff (a b : ℕ) (q : Polynomial (Polynomial R)) : R :=
+noncomputable def nestedCoeff (a b : ℕ) (q : Polynomial (Polynomial R)) : R :=
   (q.coeff b).coeff a
 
 /-- **Entrywise nested coefficient extraction for universal matrix
 polynomials in the corrected AE.3 argument.** -/
-def matrixNestedCoeff (a b : ℕ)
+noncomputable def matrixNestedCoeff (a b : ℕ)
     (Q : Matrix n n (Polynomial (Polynomial R))) : Matrix n n R :=
   fun i j => nestedCoeff a b (Q i j)
 

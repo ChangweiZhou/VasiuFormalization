@@ -131,13 +131,19 @@ theorem factorIdempotent_isIdempotent (j : P.Index) :
 -/
 theorem factorIdempotent_orthogonal {j k : P.Index} (h : j ≠ k) :
     P.factorIdempotent j * P.factorIdempotent k = 0 := by
-  convert P.decomposition.injective.eq_iff.mp _;
-  convert P.decomposition.map_mul ( P.factorIdempotent j ) ( P.factorIdempotent k );
-  simp +decide [ HenselianFiniteAlgebraDecomposition.factorIdempotent ];
-  ext i; by_cases hi : i = j <;> by_cases hi' : i = k <;> simp_all +decide ;
-  · convert map_zero ( P.decomposition.toAlgHom ) |> congr_arg ( fun x => x i );
-  · convert map_zero ( P.decomposition.toAlgHom ) |> congr_arg ( fun x => x i ) using 1;
-  · convert map_zero ( P.decomposition.toAlgHom ) |> congr_arg ( fun x => x i ) using 1
+  -- (Mathlib v4.31.0) direct proof; the generated `convert` script no longer closed the goals.
+  letI := fun i => P.factor_commRing i
+  letI := fun i => P.factor_algebra i
+  letI := P.indexDecEq
+  apply P.decomposition.injective
+  rw [map_mul, map_zero]
+  unfold factorIdempotent
+  simp only [AlgEquiv.apply_symm_apply]
+  ext i
+  by_cases hij : i = j
+  · subst hij
+    simp [Pi.single_apply, h]
+  · simp [Pi.single_apply, hij]
 
 /-
 **New-prompt §3: the factor idempotents sum to `1`.**
@@ -189,12 +195,18 @@ theorem existsUnique_factor_of_map_to_local {V : Type*} [CommRing V] [IsLocalRin
     · use g;
       ext; simp [hg];
       congr! 1;
-      convert P.decomposition.apply_symm_apply _ |> congr_arg ( fun x => x j ) using 1;
+      first
+        | rfl
+        | convert P.decomposition.apply_symm_apply _ |> congr_arg ( fun x => x j ) using 1
+      all_goals first | rfl | simp [factorProjection]
     · refine' ⟨ g, _ ⟩;
       convert congr_arg ( fun f => f.comp P.decomposition.toRingHom ) hg using 1;
       obtain ⟨ n, hn ⟩ := P;
       ext; simp +decide ;
-      exact congr_arg f ( Eq.symm ( AlgEquiv.symm_apply_apply _ _ ) );
+      first
+        | exact congr_arg f ( Eq.symm ( AlgEquiv.symm_apply_apply _ _ ) )
+        | rfl
+        | simp
   · exact P.indexFintype;
   · exact P.indexDecEq
 
