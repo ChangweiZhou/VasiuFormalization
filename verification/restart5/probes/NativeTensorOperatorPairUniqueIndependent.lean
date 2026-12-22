@@ -1,3 +1,0 @@
-import RequestProject.Reuse.NativeTensorOperatorPairUnique
-#check VasiuICM.nativeTensorOperatorPair_existsUnique_of_exists
-#print axioms VasiuICM.nativeTensorOperatorPair_existsUnique_of_exists

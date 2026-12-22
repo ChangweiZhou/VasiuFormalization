@@ -1,2 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteSchemeCanonicalPairGroupOver
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeCanonicalPairIso_literal_over

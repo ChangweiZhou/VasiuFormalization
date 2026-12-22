@@ -1,9 +1,0 @@
-import RequestProject.Reuse.IntLocalizedEtalePointMap
-#check VasiuICM.intLocalizedEtalePoint_complement
-#print axioms VasiuICM.intLocalizedEtalePoint_complement
-#check VasiuICM.intLocalizedEtalePointMap
-#print axioms VasiuICM.intLocalizedEtalePointMap
-#check VasiuICM.intLocalizedEtalePointMap_algebraMap
-#print axioms VasiuICM.intLocalizedEtalePointMap_algebraMap
-#check VasiuICM.intLocalizedEtalePointMap_isLocalHom
-#print axioms VasiuICM.intLocalizedEtalePointMap_isLocalHom

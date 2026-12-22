@@ -1,9 +1,0 @@
-# M381 — Original local pointed elliptic models over arbitrary base schemes
-
-Every point of the base of the original smooth relative-dimension-one abelian core, over ANY scheme, now has an actual affine open-immersion neighborhood on which the DIRECT original base-changed family admits a pointed cubic scheme isomorphism over that neighborhood. Its original identity maps to the native infinity section, and the SAME coefficient tuple has native Weierstrass IsElliptic (hence unit discriminant).
-
-No source noetherianity, reducedness, base flatness, perfectness, supplied model, supplied scalar-basechange theorem, or supplied geometric-connectedness premise remains. The sole explicit scalar-basechange premise of the earlier conditional assemblers is discharged by the produced actual pointed affine cubic base-change theorem. Positive relative H0 local finite freeness/expected rank and arbitrary base change were already closed in M373–374.
-
-Checks: actual pointed-model affine base-change preservation 6.31 seconds; final original-only arbitrary-source endpoint 12.31 seconds. The immediate imported global conditional assembler was built only for this consumer, passing in 72.39 seconds. Fixed 180-second/200000-heartbeat/6500-MB limits unchanged; only propext, Classical.choice and Quot.sound.
-
-Scope: local neighborhoods, not one global equation. This does not itself compare the original group law with a separately defined cubic group law, construct intrinsic marked classifiers/fine moduli for arbitrary families, prove canonical Shimura comparison, or establish healthy-regular full-tower EP. The recovered original roadmap identifies marked local-presentation/classifier descent as the next actual M1 consumer. Finite quotients must not be assigned unrestricted EP; M1 and Target M are not claimed complete.

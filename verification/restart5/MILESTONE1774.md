@@ -1,3 +1,0 @@
-# M1774 — Actual relative cokernel equivalence naturality
-
-The actual restricted/full finite-support cokernel equivalences commute with the independently defined actual quotient maps for compatible test morphisms. Typed cached objects/maps denote the same native constructions; quotient induction and four accepted generator readbacks reduce the proof to the actual tensor E-square. No additional square premise, conjugation-defined map or resource increase. One declaration/three gates. Genuine nil-algebra full functor/natural-isomorphism packaging remains separate; no hat removal or purity claim. Private beyond M1686.

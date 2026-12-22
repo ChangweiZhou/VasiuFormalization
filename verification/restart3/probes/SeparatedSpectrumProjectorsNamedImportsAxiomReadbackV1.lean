@@ -1,7 +1,0 @@
-import RequestProject.Verified.SeparatedSpectrumProjectors
-
-#print axioms VasiuICM.separatedSpectrum_projector_mul_projector
-#print axioms VasiuICM.separatedSpectrum_sum_projectors
-#print axioms VasiuICM.separatedSpectrum_projector_sq
-#print axioms VasiuICM.separatedSpectrum_decomposition
-#print axioms VasiuICM.separatedSpectrum_acts_as_weight

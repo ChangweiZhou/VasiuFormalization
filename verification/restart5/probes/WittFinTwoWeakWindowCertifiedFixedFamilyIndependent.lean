@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittFinTwoWeakWindowCertifiedFixedFamily
-set_option pp.universes true in
-#check VasiuICM.wittFinTwoWeakWindows_exists_certifiedFixedFamily
-#print axioms VasiuICM.wittFinTwoWeakWindows_exists_certifiedFixedFamily

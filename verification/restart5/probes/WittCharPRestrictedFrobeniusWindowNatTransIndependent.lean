@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowNatTrans
-set_option pp.universes true
-#check @VasiuICM.wittCharPRestrictedFrobeniusWindowNatTrans
-#print axioms VasiuICM.wittCharPRestrictedFrobeniusWindowNatTrans
-#check @VasiuICM.wittCharPRestrictedFrobeniusWindowNatTrans_app
-#print axioms VasiuICM.wittCharPRestrictedFrobeniusWindowNatTrans_app
-#check @VasiuICM.wittCharPRestrictedFrobeniusWindowNatTrans_app_linear
-#print axioms VasiuICM.wittCharPRestrictedFrobeniusWindowNatTrans_app_linear

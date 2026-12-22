@@ -1,3 +1,0 @@
-# M1729 — Actual genuine-kernel Hodge equivalence
-
-A normalized actual compatible inclusion square and named native inclusion/normal-target-change objects give the genuine kernel ambient bridge through accepted tensor and nested factorizations. One normal decomposition is produced internally from original weak-window data; ambient constant-map reflection yields actual Hodge membership equivalence and a native Hodge linear equivalence with literal tensor readback. Eight full declarations/twelve gates. Original D/F,hact/hD and projectivity/residue/augmentation bounds remain explicit; no supplied coordinates or Hodge equivalence, no phi-surjectivity. Actual differential and cokernel comparisons remain separate. Private beyond M1686.

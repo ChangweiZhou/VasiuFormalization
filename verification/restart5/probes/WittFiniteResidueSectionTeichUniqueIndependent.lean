@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteResidueSectionTeichUnique
-#check VasiuICM.wittFiniteResidueSection_teich_unique
-#print axioms VasiuICM.wittFiniteResidueSection_teich_unique

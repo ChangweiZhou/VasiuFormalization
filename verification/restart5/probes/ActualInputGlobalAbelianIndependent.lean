@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputGlobalAbelian
-#check VasiuICM.TypedActualInputGlue.inputGlobalAbelian
-#print axioms VasiuICM.TypedActualInputGlue.inputGlobalAbelian

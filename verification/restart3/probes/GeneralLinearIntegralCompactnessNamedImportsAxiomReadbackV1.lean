@@ -1,7 +1,0 @@
-import RequestProject.Concrete.GeneralLinearIntegralCompactness
-
-#print axioms VasiuICM.GeneralLinearIntegralCompactness.mem_pointIntegralSubgroup_iff
-#print axioms VasiuICM.GeneralLinearIntegralCompactness.pointIntegralSubgroup_isOpen
-#print axioms VasiuICM.GeneralLinearIntegralCompactness.inversePairPoint_continuous
-#print axioms VasiuICM.GeneralLinearIntegralCompactness.inversePairPoint_range
-#print axioms VasiuICM.GeneralLinearIntegralCompactness.pointIntegralSubgroup_isCompact

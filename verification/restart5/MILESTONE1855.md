@@ -1,3 +1,0 @@
-# M1855 — Mixed-base Verschiebung iteration comparison
-
-For a supplied commuting scalar square and supplied one-tensor V compatibility, indexed mixed-twist maps intertwine the genuine twisted V steps. The resulting all-index comparison follows by the established dependent zero/successor recursion. Both conditional premises remain explicit, and tensor induction preserves the native coefficient-power order and outer actions. Two declarations/six gates. No actual Witt specialization, inverse, flatness, nilpotence reflection or ordinary self-map iteration is asserted. Private beyond fixed publication cutoff M1834.

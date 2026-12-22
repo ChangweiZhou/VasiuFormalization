@@ -1,4 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteSchemePairRightFoundation
-
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemePatchPairRight_square
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemePatchPairRightOriginalMap

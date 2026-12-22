@@ -1,3 +1,0 @@
-import RequestProject.Reuse.NormalOriginalSourceTensorMorphismLiftComposition
-#check VasiuICM.normalOriginalSourceTensor_existsUnique_morphism_lift_of_normal
-#print axioms VasiuICM.normalOriginalSourceTensor_existsUnique_morphism_lift_of_normal

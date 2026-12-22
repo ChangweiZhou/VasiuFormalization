@@ -1,6 +1,0 @@
-import RequestProject.Reuse.ModuleCoefficientHodgeCoordinates
-set_option pp.universes true
-#check @VasiuICM.moduleCoefficientTensor_coordinates
-#print axioms VasiuICM.moduleCoefficientTensor_coordinates
-#check @VasiuICM.moduleCoefficientTensor_hodge_mem
-#print axioms VasiuICM.moduleCoefficientTensor_hodge_mem

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.SurjectiveDimensionKernelZero
-#check VasiuICM.surjective_dimension_two_injective
-#print axioms VasiuICM.surjective_dimension_two_injective

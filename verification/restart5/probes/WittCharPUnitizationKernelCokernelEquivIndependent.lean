@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationKernelCokernelEquiv
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationNestedCokernelMap
-#print axioms VasiuICM.wittCharPUnitizationNestedCokernelMap
-#check @VasiuICM.wittCharPUnitizationKernelCokernelEquiv
-#print axioms VasiuICM.wittCharPUnitizationKernelCokernelEquiv
-#check @VasiuICM.wittCharPUnitizationKernelCokernelEquiv_mk
-#print axioms VasiuICM.wittCharPUnitizationKernelCokernelEquiv_mk

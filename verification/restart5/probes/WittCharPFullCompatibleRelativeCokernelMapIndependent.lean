@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPFullCompatibleRelativeCokernelMap
-set_option pp.universes true
-#check @VasiuICM.wittCharPFullCompatibleRelativeCokernelMap
-#print axioms VasiuICM.wittCharPFullCompatibleRelativeCokernelMap
-#check @VasiuICM.wittCharPFullCompatibleRelativeCokernelMap_mk
-#print axioms VasiuICM.wittCharPFullCompatibleRelativeCokernelMap_mk

@@ -1,5 +1,0 @@
-import RequestProject.Reuse.AtPrimeOverlapChartSquares
-#print axioms VasiuICM.atPrimeLeftChartValue_overlap_basicOpen
-#print axioms VasiuICM.atPrimeRightChartValue_overlap_basicOpen
-#print axioms VasiuICM.atPrimeLeftChartValue_overlap_square
-#print axioms VasiuICM.atPrimeRightChartValue_overlap_square

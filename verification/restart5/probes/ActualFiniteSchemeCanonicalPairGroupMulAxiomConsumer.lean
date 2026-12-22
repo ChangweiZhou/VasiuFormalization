@@ -1,2 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteSchemeCanonicalPairGroupMul
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeCanonicalPairIso_literal_mul

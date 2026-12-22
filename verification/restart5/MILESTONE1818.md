@@ -1,3 +1,0 @@
-# M1818 — Actual chosen window natural transformation
-
-Original restricted weak-window morphisms induce a natural transformation between the existing chosen augmentation-nilpotent algebra cokernel functors. Components are literal actual chosen window maps, and naturality is the checked actual test square. One declaration/three gates with complete constructor, component and naturality consumers. Categorical source module carriers share uP; raw independent-universe covariance is unchanged. No functorial window category, Frobenius test identification, nilpotence or geometric conclusion. Private beyond M1686.

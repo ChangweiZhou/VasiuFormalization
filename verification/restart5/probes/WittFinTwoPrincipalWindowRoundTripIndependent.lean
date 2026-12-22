@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittFinTwoPrincipalWindowRoundTrip
-set_option pp.universes true in
-#check VasiuICM.wittFinTwoPrincipalWindow_exists_rangeRoundTrip
-#print axioms VasiuICM.wittFinTwoPrincipalWindow_exists_rangeRoundTrip

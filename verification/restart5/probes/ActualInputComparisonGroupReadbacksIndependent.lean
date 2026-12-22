@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.ActualInputComparisonGroupReadbacks
-#check VasiuICM.TypedActualInputGlue.inputOriginalToFullGroupReadback
-#print axioms VasiuICM.TypedActualInputGlue.inputOriginalToFullGroupReadback
-#check VasiuICM.TypedActualInputGlue.inputOriginalRestrictionGroupReadback
-#print axioms VasiuICM.TypedActualInputGlue.inputOriginalRestrictionGroupReadback

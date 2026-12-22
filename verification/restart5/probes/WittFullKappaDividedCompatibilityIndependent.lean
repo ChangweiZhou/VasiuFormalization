@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFullKappaDividedCompatibility
-#check VasiuICM.wittFullKappaIdealElement
-#print axioms VasiuICM.wittFullKappaIdealElement
-#check VasiuICM.wittFullKappa_divided_compatibility
-#print axioms VasiuICM.wittFullKappa_divided_compatibility

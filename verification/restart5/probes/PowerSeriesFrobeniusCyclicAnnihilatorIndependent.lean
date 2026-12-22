@@ -1,3 +1,0 @@
-import RequestProject.Reuse.PowerSeriesFrobeniusCyclicAnnihilator
-#check VasiuICM.powerSeriesFrobenius_cyclicAnnihilator
-#print axioms VasiuICM.powerSeriesFrobenius_cyclicAnnihilator

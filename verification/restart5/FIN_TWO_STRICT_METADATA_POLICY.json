@@ -1,8 +1,0 @@
-{
-  "modules": [
-    "Reuse.FinTwoStrictFrobeniusVanishing",
-    "Vasiu.ActualModularStageStrictFrobeniusVanishing"
-  ],
-  "excluded_declarations": [],
-  "policy": "Exact named+independent checks; generic independent probe also prints transparent full definition. Actual module universe u explicitly retained. Canonical self action only."
-}

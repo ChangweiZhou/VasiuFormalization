@@ -1,8 +1,0 @@
-import RequestProject.Reuse.TensorTargetCanonicalDirectSum
-set_option pp.universes true
-#check @VasiuICM.tensorTargetDirectSumLeft_map_inclusion
-#print axioms VasiuICM.tensorTargetDirectSumLeft_map_inclusion
-#check @VasiuICM.tensorTargetCanonicalDirectSum_square
-#print axioms VasiuICM.tensorTargetCanonicalDirectSum_square
-#check @VasiuICM.tensorTargetCanonicalDirectSum_bijective
-#print axioms VasiuICM.tensorTargetCanonicalDirectSum_bijective

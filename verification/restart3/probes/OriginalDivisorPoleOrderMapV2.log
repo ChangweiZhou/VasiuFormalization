@@ -1,7 +1,0 @@
-/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/OriginalDivisorPoleOrderMapV2.lean:98:8: warning: try 'simp' instead of 'simpa'
-
-Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
-'VasiuICM.AbelianSchemeCore.identityDivisorPoleOrderMap' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.AbelianSchemeCore.identityPrincipalPartsPoleOrderMap' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

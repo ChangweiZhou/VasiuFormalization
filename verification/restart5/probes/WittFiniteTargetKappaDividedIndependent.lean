@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetKappaDivided
-#check VasiuICM.wittFiniteTargetKappaIdealMap_projection
-#print axioms VasiuICM.wittFiniteTargetKappaIdealMap_projection
-#check VasiuICM.wittFiniteTargetKappa_divided_compatibility
-#print axioms VasiuICM.wittFiniteTargetKappa_divided_compatibility

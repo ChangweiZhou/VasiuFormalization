@@ -1,5 +1,0 @@
-import RequestProject.Reuse.PrincipalLocalFiniteMultiplicity
-#check VasiuICM.principalLocal_finiteMultiplicity
-#print axioms VasiuICM.principalLocal_finiteMultiplicity
-#check VasiuICM.principalLocal_pow_mul_unit
-#print axioms VasiuICM.principalLocal_pow_mul_unit

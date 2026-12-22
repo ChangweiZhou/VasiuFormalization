@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittTeichmullerShiftDecomposition
-#check VasiuICM.wittTeichmuller_shift_decomposition
-#print axioms VasiuICM.wittTeichmuller_shift_decomposition
-#check VasiuICM.wittFrobenius_teichmuller_regular
-#print axioms VasiuICM.wittFrobenius_teichmuller_regular

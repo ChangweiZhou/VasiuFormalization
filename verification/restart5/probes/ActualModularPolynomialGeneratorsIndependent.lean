@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualModularPolynomialGenerators
-#check @VasiuICM.StandardModularIntegralComponentBase.actualModularPolynomial_exists_prime_generators
-#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularPolynomial_exists_prime_generators

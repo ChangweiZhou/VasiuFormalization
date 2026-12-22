@@ -1,6 +1,0 @@
-'VasiuICM.WeierstrassCubic.tripling_bezout_identity' depends on axioms: [propext, Quot.sound]
-'VasiuICM.WeierstrassCubic.tripling_psi3_npoly_isCoprime' depends on axioms: [propext, Quot.sound]
-'VasiuICM.WeierstrassCubic.tripling_psi3_npoly_span_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.WeierstrassCubic.tripling_coordinates_span_eq_top_of_relation' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

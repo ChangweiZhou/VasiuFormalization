@@ -1,7 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetEnlargedFrame
-#check VasiuICM.wittFiniteTargetEnlarged_jacobson
-#print axioms VasiuICM.wittFiniteTargetEnlarged_jacobson
-#check VasiuICM.wittFiniteTargetEnlargedDivided_span_range
-#print axioms VasiuICM.wittFiniteTargetEnlargedDivided_span_range
-#check VasiuICM.wittFiniteTargetEnlargedFrameData
-#print axioms VasiuICM.wittFiniteTargetEnlargedFrameData

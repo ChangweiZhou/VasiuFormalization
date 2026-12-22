@@ -1,5 +1,0 @@
-import RequestProject.Reuse.SplitAugmentationCotangentBaseChange
-#print VasiuICM.splitAugmentationCotangentBaseChange
-#print axioms VasiuICM.splitAugmentationCotangentBaseChange
-#print VasiuICM.splitAugmentationCotangentBaseChange_tmul_toCotangent
-#print axioms VasiuICM.splitAugmentationCotangentBaseChange_tmul_toCotangent

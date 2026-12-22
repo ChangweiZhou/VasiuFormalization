@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalCanonicalKernelStability
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalCanonicalTestMaps_kernel_operators
-#print axioms VasiuICM.wittCharPOriginalCanonicalTestMaps_kernel_operators
-#check @VasiuICM.wittCharPOriginalCanonicalTestMaps_kernel_differential
-#print axioms VasiuICM.wittCharPOriginalCanonicalTestMaps_kernel_differential

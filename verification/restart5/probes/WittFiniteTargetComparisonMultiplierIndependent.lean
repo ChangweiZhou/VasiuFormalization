@@ -1,9 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetComparisonMultiplier
-#check VasiuICM.wittFiniteTargetComparisonMultiplier
-#print axioms VasiuICM.wittFiniteTargetComparisonMultiplier
-#check VasiuICM.wittFiniteTargetComparisonMultiplier_isUnit
-#print axioms VasiuICM.wittFiniteTargetComparisonMultiplier_isUnit
-#check VasiuICM.wittFiniteTargetComparisonMultiplier_coe
-#print axioms VasiuICM.wittFiniteTargetComparisonMultiplier_coe
-#check VasiuICM.wittFiniteTargetComparisonMultiplier_verschiebung
-#print axioms VasiuICM.wittFiniteTargetComparisonMultiplier_verschiebung

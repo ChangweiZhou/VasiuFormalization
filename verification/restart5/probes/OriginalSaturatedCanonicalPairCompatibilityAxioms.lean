@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.OriginalSaturatedCanonicalPairCompatibility
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.fullPair_routes
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.originalPair_right

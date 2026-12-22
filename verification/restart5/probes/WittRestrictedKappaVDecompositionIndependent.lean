@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittRestrictedKappaVDecomposition
-#check VasiuICM.wittRestricted_kappa_V_decomposition
-#print axioms VasiuICM.wittRestricted_kappa_V_decomposition
-#check VasiuICM.wittRestricted_verschiebung_mul
-#print axioms VasiuICM.wittRestricted_verschiebung_mul

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetNormalObjectLift
-#check VasiuICM.wittFiniteTargetNormal_exists_object_lift
-#print axioms VasiuICM.wittFiniteTargetNormal_exists_object_lift

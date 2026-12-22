@@ -1,3 +1,0 @@
-# M1727 — Actual Unitization Hodge and differential maps
-
-Native compatible Hodge maps and the actual relative differential square are normalized by eliminating proved source-map equalities. Genuine Unitization specialization supplies its section and residue triangles internally, with Hodge coercion equal to the existing tensor map and actual differential square. Seven full declarations/nine gates, including the literal native preimage object. Original weak-window and augmentation/residue bounds remain; no kernel Hodge equivalence, supplied differential square or formal-group conclusion. Private beyond M1686.

@@ -1,8 +1,0 @@
-import RequestProject.Reuse.RootsOfUnityPowerKernelIso
-set_option pp.universes true
-#check @VasiuICM.rootsUnityKernelInclusion_comp_power
-#print axioms VasiuICM.rootsUnityKernelInclusion_comp_power
-#check @VasiuICM.rootsUnityPowerKernel_existsUnique_lift
-#print axioms VasiuICM.rootsUnityPowerKernel_existsUnique_lift
-#check @VasiuICM.rootsUnity_exists_powerKernelIso
-#print axioms VasiuICM.rootsUnity_exists_powerKernelIso

@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.ModularCurveAdjointReflexField
-#check VasiuICM.ModularCurveShimura.adjointReflexField
-#print axioms VasiuICM.ModularCurveShimura.adjointReflexField
-#check VasiuICM.ModularCurveShimura.adjointReflexField_eq_rat
-#print axioms VasiuICM.ModularCurveShimura.adjointReflexField_eq_rat

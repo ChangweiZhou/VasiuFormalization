@@ -1,7 +1,0 @@
-# M416 — Checked literal universal abelian-scheme geometry
-
-The actual native universal abelian scheme is now verified through its focused properness/geometric-fibre cone, with standard-axiom readback6.80s. Its smooth relative dimension-one provider checks3.67s with standard-axiom readback4.07s. The new instance joins these facts for the LITERAL universalAbelianScheme R (6.66s), without supplying any geometric property as a premise. The native carrier, structure map and independent group operations are unchanged. Named existing-source receipts are retained; this is not a whole-project build.
-
-This supplies the inverse object's geometry, NOT its prescribed integral full three-basis. The located explicit constant-nine splitting currently specializes to the rational model; it cannot be transported to arbitrary integral/nonreduced bases by assertion. The remaining precise join is an integral producer of the generic split-torsion algebra's root/unit/equation data, then actual generic intrinsic tripling identification and full graph-ideal basis readback. Existing arbitrary-basis representation is not that producer. No full moduli functor equivalence or independent Shimura comparison is claimed.
-
-Fixed limits unchanged; failed candidates/binaries excluded. P0 live-consumer migration and full source/healthy-regular extension remain open. Packet locally frozen pending publication authorization.

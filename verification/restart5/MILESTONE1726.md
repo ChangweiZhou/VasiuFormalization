@@ -1,3 +1,0 @@
-# M1726 — Actual kernel tensor factorization
-
-Specializing the genuine kernel tensor equivalence to the actual restricted base ring retains its literal coefficient readback. Its composite with the nested ideal inclusion equals the existing actual compatible Unitization tensor map. Separately, an isomorphism of additive differential diagrams yields a derived additive cokernel equivalence and the existing quotient-map readback. Seven full declarations/six gates. The actual Hodge equivalence and differential comparison are not yet established; the generic cokernel donor does not supply them. Private beyond M1686.

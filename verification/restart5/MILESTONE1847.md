@@ -1,3 +1,0 @@
-# M1847 — Actual bounded Frobenius quotient maps
-
-Two existing bounded additive quotient maps are exposed literally: theta comparison after the genuine test Frobenius map, and window covariance for the actual canonical restricted Verschiebung morphism. Their pure-tensor readbacks are respectively finite-support Frobenius(z) tensor eta(x), and z tensor V(x). Canonical target data and required operator squares are derived from original inputs. Four declarations/six gates with literal-body consumers. Equality of these maps, chosen-bound transport, nilpotence and p-divisibility remain separate. Private beyond fixed publication cutoff M1834.

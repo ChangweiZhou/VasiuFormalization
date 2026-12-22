@@ -1,3 +1,0 @@
-import RequestProject.Reuse.HenselianFiniteResiduePrimitiveLift
-#check VasiuICM.henselianFiniteResidue_primitiveLift
-#print axioms VasiuICM.henselianFiniteResidue_primitiveLift

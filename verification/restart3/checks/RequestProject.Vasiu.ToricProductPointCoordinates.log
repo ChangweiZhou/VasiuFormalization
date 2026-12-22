@@ -1,8 +1,0 @@
-'VasiuICM.ToricProductPointCoordinates.pointsEquiv_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.ToricProductPointCoordinates.pointsEquiv_symm_scalar' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.ToricProductPointCoordinates.mem_productionLevel_iff' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.ToricProductPointCoordinates.hodgeDomain' depends on axioms: [propext, Classical.choice, Quot.sound]

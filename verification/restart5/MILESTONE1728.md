@@ -1,3 +1,0 @@
-# M1728 — Actual Unitization nested complex and reflection donors
-
-The genuine kernel inclusion has actual restricted-Witt scalar/constant squares and coefficient-kernel containment. Generic full-ambient Hodge reflection is derived from normal coordinates and an injective constant-map square. A typed literal q-relative Hodge preimage supports actual Unitization nested Hodge maps, their derived differential square and tensor inclusion injectivity. Ten full declarations/twelve gates. The actual original-data kernel Hodge equivalence, its differential comparison and kernel cokernel identification remain unproved here. No phi surjectivity is required. Private beyond M1686.

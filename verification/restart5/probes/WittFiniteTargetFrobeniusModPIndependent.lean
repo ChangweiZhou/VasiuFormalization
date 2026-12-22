@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetFrobeniusModP
-#check VasiuICM.wittFiniteTarget_frobenius_mod_p
-#print axioms VasiuICM.wittFiniteTarget_frobenius_mod_p

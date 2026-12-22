@@ -1,3 +1,0 @@
-# M1065 — Reviewed degree-image and restricted S/D relation status
-
-Documentation only: additive checked/published status for degree-group image and actual SAME-limit S/K3 and restricted D/K3 relations. Verified endpoint anchors and renewed publication evidence retained without rewriting historical cache-only milestone notes. Degree-action Noetherian ground/unit hypotheses and both represented K3 elements in restricted D relation explicit; full integral GL2 extension, full adelic word/action, independent source, healthy extension and reciprocity remain open. All historical bytes preserved; no mathematical source edits. Exact main review approved before freeze.

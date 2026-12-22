@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetNormalFrobeniusReduction
-#check VasiuICM.wittFiniteTargetNormal_frobenius_reduction
-#print axioms VasiuICM.wittFiniteTargetNormal_frobenius_reduction

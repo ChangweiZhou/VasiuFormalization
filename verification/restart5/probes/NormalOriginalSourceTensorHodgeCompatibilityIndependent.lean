@@ -1,5 +1,0 @@
-import RequestProject.Reuse.NormalOriginalSourceTensorHodgeCompatibility
-#check VasiuICM.normalOriginalSourceTensorHodgeEquiv_coe
-#print axioms VasiuICM.normalOriginalSourceTensorHodgeEquiv_coe
-#check VasiuICM.normalOriginalSourceTensorHodgeEquiv_symm_coe
-#print axioms VasiuICM.normalOriginalSourceTensorHodgeEquiv_symm_coe

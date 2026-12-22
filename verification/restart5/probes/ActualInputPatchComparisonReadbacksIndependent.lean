@@ -1,9 +1,0 @@
-import RequestProject.Vasiu.ActualInputPatchComparisonReadbacks
-#check VasiuICM.TypedActualInputGlue.inputPatchFullIso_over
-#print axioms VasiuICM.TypedActualInputGlue.inputPatchFullIso_over
-#check VasiuICM.TypedActualInputGlue.inputPatchOriginalMap_original
-#print axioms VasiuICM.TypedActualInputGlue.inputPatchOriginalMap_original
-#check VasiuICM.TypedActualInputGlue.inputPatchOriginalMap_ground
-#print axioms VasiuICM.TypedActualInputGlue.inputPatchOriginalMap_ground
-#check VasiuICM.TypedActualInputGlue.inputPatchOriginalMap_eq
-#print axioms VasiuICM.TypedActualInputGlue.inputPatchOriginalMap_eq

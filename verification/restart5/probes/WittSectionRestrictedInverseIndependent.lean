@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittSectionRestrictedInverse
-#check VasiuICM.wittSectionRestrictedSubring_inverse_mem
-#print axioms VasiuICM.wittSectionRestrictedSubring_inverse_mem
-#check VasiuICM.wittSectionRestrictedSubring_isUnit
-#print axioms VasiuICM.wittSectionRestrictedSubring_isUnit

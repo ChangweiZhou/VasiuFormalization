@@ -1,9 +1,0 @@
-{
-  "source": "vasiu-rebuilt3-20261027/RequestProject/Conditional/NilpotentLayerQuotient.lean",
-  "original_copy": "source-drafts/p0-migration/source-review-provenance/NilpotentLayerQuotient.original.lean",
-  "original_sha256": "4e23a7735d617e0925c9ccced7bac87fecb49d9f2a2a6ee1757e241e00e4746f",
-  "draft": "source-drafts/p0-migration/NilpotentLayerQuotientNamedImportsV1.lean",
-  "draft_sha256": "e8852396410c2e564a0ea2e24bfd9c4bba8e560efbbe6bb9b73f1dd339479651",
-  "change": "Only replace aggregate with Ideal.Operations, Ideal.Quotient.Defs and core Lean.Elab.Tactic.Omega. All proof bodies and existing axiom print retained.",
-  "status": "source-only uncompiled"
-}

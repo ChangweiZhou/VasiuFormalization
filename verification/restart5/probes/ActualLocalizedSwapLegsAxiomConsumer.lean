@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.ActualLocalizedSwapLegs
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageSwap_left
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageSwap_right
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedFullSwap_left
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedFullSwap_right

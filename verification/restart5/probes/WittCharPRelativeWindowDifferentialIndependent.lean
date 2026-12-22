@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPRelativeWindowDifferential
-set_option pp.universes true
-#check @VasiuICM.wittCharPRelativeWindowDifferential_square
-#print axioms VasiuICM.wittCharPRelativeWindowDifferential_square

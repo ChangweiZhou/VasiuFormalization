@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetFrobeniusVerschiebung
-#check VasiuICM.wittFiniteTargetRestrictedSubring_frobenius_mem
-#print axioms VasiuICM.wittFiniteTargetRestrictedSubring_frobenius_mem
-#check VasiuICM.wittFiniteTargetRestrictedSubring_verschiebung_mem
-#print axioms VasiuICM.wittFiniteTargetRestrictedSubring_verschiebung_mem

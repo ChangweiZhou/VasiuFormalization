@@ -1,3 +1,0 @@
-import RequestProject.Reuse.OriginalTripleComparisonMap
-#check VasiuICM.originalTripleComparison_map
-#print axioms VasiuICM.originalTripleComparison_map

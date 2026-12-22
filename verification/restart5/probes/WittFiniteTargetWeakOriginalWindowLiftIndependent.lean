@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetWeakOriginalWindowLift
-#check VasiuICM.wittFiniteTargetWeakOriginalWindow_exists_lift
-#print axioms VasiuICM.wittFiniteTargetWeakOriginalWindow_exists_lift

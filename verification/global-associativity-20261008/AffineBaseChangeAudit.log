@@ -1,8 +1,0 @@
-'VasiuICM.WeierstrassCubic.affineBaseChangeRingEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.WeierstrassCubic.affineBaseChangeBackward_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.WeierstrassCubic.affineBaseChangeForward_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.WeierstrassCubic.affineBaseChangeX_sub_isRegular' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.WeierstrassCubic.affineBaseChangeX_sub_localization_injective' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-elapsed 3.141 seconds; user 2.619; system 0.520

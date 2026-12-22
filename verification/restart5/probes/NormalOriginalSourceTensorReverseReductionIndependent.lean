@@ -1,5 +1,0 @@
-import RequestProject.Reuse.NormalOriginalSourceTensorReverseReduction
-#check VasiuICM.normalOriginalSourceTensor_reduction_of_map_eq
-#print axioms VasiuICM.normalOriginalSourceTensor_reduction_of_map_eq
-#check VasiuICM.normalOriginalSourceTensor_normal_reduction_of_map_eq
-#print axioms VasiuICM.normalOriginalSourceTensor_normal_reduction_of_map_eq

@@ -1,3 +1,0 @@
-# M1757 — Actual full Witt morphism extension
-
-Canonical full-Witt operators are selected with their complete checked unique specification. The literal W tensor a map restricts to enlarged Hodge submodules, and actual Fprime/Dprime intertwining is derived from source Q preservation and original operator intertwining. Nine declarations/twelve gates. Generic operator specifications are discharged in the actual canonical specialization, not assumed target squares. Identity/composition and bundled window categories remain separate; no equivalence/classification or purity claim. Private beyond M1686.

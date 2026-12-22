@@ -1,8 +1,0 @@
-import RequestProject.Reuse.TwistedVerschiebungIterationCoherence
-set_option pp.universes true
-#check @VasiuICM.ringHomTensorFlatten_identity_outer
-#print axioms VasiuICM.ringHomTensorFlatten_identity_outer
-#check @VasiuICM.twistedVerschiebungIterate_one
-#print axioms VasiuICM.twistedVerschiebungIterate_one
-#check @VasiuICM.twistedVerschiebungIterate_two
-#print axioms VasiuICM.twistedVerschiebungIterate_two

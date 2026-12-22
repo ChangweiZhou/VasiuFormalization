@@ -1,7 +1,0 @@
-import RequestProject.Reuse.IdealNormalFiniteDecomposition
-#check VasiuICM.idealNormalScalarElement_single
-#print axioms VasiuICM.idealNormalScalarElement_single
-#check VasiuICM.idealNormalFiniteDecomposition
-#print axioms VasiuICM.idealNormalFiniteDecomposition
-#check VasiuICM.idealNormalSubmoduleFiniteDecomposition
-#print axioms VasiuICM.idealNormalSubmoduleFiniteDecomposition

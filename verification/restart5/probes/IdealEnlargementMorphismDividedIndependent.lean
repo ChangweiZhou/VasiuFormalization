@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealEnlargementMorphismDivided
-#check VasiuICM.idealEnlargement_morphism_divided
-#print axioms VasiuICM.idealEnlargement_morphism_divided

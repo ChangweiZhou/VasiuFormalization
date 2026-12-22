@@ -1,6 +1,0 @@
-import RequestProject.Reuse.NativePairScalarReadbacks
-#print axioms VasiuICM.pairLeftChartEquiv_numerator
-#print axioms VasiuICM.pairRightChartEquiv_numerator
-#print axioms VasiuICM.pairOverlapChartEquiv_numerator
-#print axioms VasiuICM.pairLeftChartEquiv_overlap_square
-#print axioms VasiuICM.pairRightChartEquiv_overlap_square

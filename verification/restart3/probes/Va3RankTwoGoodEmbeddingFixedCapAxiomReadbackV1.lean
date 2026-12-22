@@ -1,8 +1,0 @@
-import RequestProject.Vasiu.Va3RankTwoGoodEmbedding
-
-#print axioms VasiuICM.Va3RankTwoGoodEmbedding.standardGL2_hasReductiveRankTwoFibres
-#print axioms VasiuICM.Va3RankTwoGoodEmbedding.coordinateMap_injective
-#print axioms VasiuICM.Va3RankTwoGoodEmbedding.StandardModular.genericImageIdeal_eq_bot
-#print axioms VasiuICM.Va3RankTwoGoodEmbedding.StandardModular.closureIdeal_eq_bot
-#print axioms VasiuICM.Va3RankTwoGoodEmbedding.StandardModular.realization_isWellPositioned
-#print axioms VasiuICM.Va3RankTwoGoodEmbedding.StandardModular.isGoodEmbedding

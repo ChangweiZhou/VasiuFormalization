@@ -1,3 +1,0 @@
-import RequestProject.Reuse.SemilinearSupCompatibleRelation
-#check VasiuICM.semilinearSupCompatibleExtension_relation
-#print axioms VasiuICM.semilinearSupCompatibleExtension_relation

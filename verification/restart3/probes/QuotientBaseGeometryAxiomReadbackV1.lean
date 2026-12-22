@@ -1,7 +1,0 @@
-import RequestProject.Conditional.QuotientBaseGeometry
-
-#print axioms VasiuICM.QuotientBaseGeometry.IsCodimensionZeroComponentIdeal.eq_bot_or_eq_top
-#print axioms VasiuICM.QuotientBaseGeometry.ker_componentToOverlapLeft
-#print axioms VasiuICM.QuotientBaseGeometry.overlapBaseComm
-#print axioms VasiuICM.QuotientBaseGeometry.overlapToTripleLeft_comp_componentToOverlapLeft
-#print axioms VasiuICM.QuotientBaseAntiCollapse.antiCollapse_summary

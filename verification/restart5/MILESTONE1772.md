@@ -1,3 +1,0 @@
-# M1772 — Quotient naturality donor and original-bound injectivity
-
-A generic quotient-generator proof derives naturality of differential-cokernel equivalences from explicit differential squares and the ambient map comparison. Separately, full relative differential injectivity is derived from the original characteristic-p residue-bound hypotheses through the established restricted injectivity and E/E_Q; no additional kernel-bound input is required. Two declarations/six gates. Generic naturality remains conditional and is not yet the actual full relative cokernel naturality theorem. No hat removal, window equivalence or purity claim. Private beyond M1686.

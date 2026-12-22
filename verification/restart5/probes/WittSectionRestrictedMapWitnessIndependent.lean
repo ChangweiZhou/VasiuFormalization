@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittSectionRestrictedMapWitness
-#check VasiuICM.wittSectionRestricted_map_witness
-#print axioms VasiuICM.wittSectionRestricted_map_witness

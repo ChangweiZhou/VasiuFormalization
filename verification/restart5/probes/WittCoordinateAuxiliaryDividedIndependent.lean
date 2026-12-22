@@ -1,9 +1,0 @@
-import RequestProject.Reuse.WittCoordinateAuxiliaryDivided
-#check VasiuICM.wittCoordinateAuxiliaryDivided
-#print axioms VasiuICM.wittCoordinateAuxiliaryDivided
-#check VasiuICM.wittCoordinateAuxiliaryDivided_add
-#print axioms VasiuICM.wittCoordinateAuxiliaryDivided_add
-#check VasiuICM.wittCoordinateAuxiliaryDivided_left
-#print axioms VasiuICM.wittCoordinateAuxiliaryDivided_left
-#check VasiuICM.wittCoordinateAuxiliaryDivided_right
-#print axioms VasiuICM.wittCoordinateAuxiliaryDivided_right

@@ -1,7 +1,0 @@
-{
-  "verdict": "PASS",
-  "reviewer": "source_iso_design",
-  "scope": "Same original q and completion, denominator units and ideal containment produced, canonical completed map with original numerator residue readbacks. No injection/iso.",
-  "repairs": "Comp-application readback explicit change before rw; membership placeholder replaced literal Ideal.span. Rejected evidence retained.",
-  "next": "Prove completed-map injectivity from principal Hausdorff factorization and Witt p-power nonvanishing, then residue-surjectivity lift. No assumed iso/Cohen."
-}

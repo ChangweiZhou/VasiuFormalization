@@ -1,3 +1,0 @@
-# M1760 — Actual full Witt coefficient-extension functor
-
-The actual restricted weak-window object extends to the full-Witt tensor carrier with literal enlarged Hodge submodule, native quotient projectivity and canonical F/D. Arrows are the actual tensor maps with derived Hodge/F/D compatibility. Native tensor identity/composition establish a genuine functor, with target carrier universe max uA uP. Six declarations/six gates, expanded consumers check all native object fields and functor object/map/identity/composition. This is a coefficient-extension functor, not an equivalence or classification; finite-support relative comparison and realization remain separate. Private beyond M1686.

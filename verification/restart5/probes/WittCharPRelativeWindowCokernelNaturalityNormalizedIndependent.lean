@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPRelativeWindowCokernelNaturalityNormalized
-set_option pp.universes true
-#check @VasiuICM.wittCharPRelativeWindowCokernelMap_natural_normalized
-#print axioms VasiuICM.wittCharPRelativeWindowCokernelMap_natural_normalized

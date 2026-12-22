@@ -1,9 +1,0 @@
-# M1123 — Full-action quotient integration and actual degree generators
-
-The unchanged original compact-open quotient schemes for U contained in K(3) are now genuine FiniteLevelQuotient objects for the FULL represented action. The actual invariance and unique descent against every scheme target come from the checked original quotients and exact principal-three action restriction. Their derived structure morphisms agree with the original arithmetic ground maps. No quotients outside K(3) or full continuity is asserted.
-
-The actual positive-degree generator is constructed as the inverse of a rational diagonal GL unit mapped into the away adeles, then transported to the existing represented points. Its full action equals the already constructed original positive-degree action, including degree one. No inversion is performed in the original integral coefficient ring.
-
-Integration exposed duplicate declarations of matrixUnitPi in MatrixUnitPiAssembly and AwayIntegralMatrixLocalAssembly. The latter now imports and uses the canonical former helper, without redeclaring it. This explicitly updates RequestProject/Vasiu/AwayIntegralMatrixLocalAssembly.lean. All nine affected actual-action consumer imports were rechecked at unchanged fixed caps, and their prior receipts preserved locally. This is a necessary focused compatibility repair, not a broad audit. All accepted source/probe bytes and successful receipts were matched; standard axioms only; failed candidates excluded.
-
-Both new endpoints are terminal probe-only. TASK_STATE records verified M1122 full algebraic action and the checked quotient scope here. Remaining: all-compact-open quotient construction/limit presentation (including nonfree finite group arbitrary-scheme descent), independent generic source identification, higher-dimensional healthy-regular extension, arithmetic descent/reciprocity, M1 and Target M.

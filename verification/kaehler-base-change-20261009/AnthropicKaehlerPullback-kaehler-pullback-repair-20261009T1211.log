@@ -1,9 +1,0 @@
-RequestProject/Reuse/AnthropicKaehlerPullback.lean:62:0: warning: automatically included section variable(s) unused in theorem `AnthropicKaehlerPullback.OmegaPull.unit1_apply`:
-  [CommRing A]
-  [Algebra A B]
-  hφ
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [CommRing A] [Algebra A B] hφ in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-elapsed 10.399 seconds; user 9.549; system 0.843

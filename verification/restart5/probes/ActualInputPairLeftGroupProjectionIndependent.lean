@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputPairLeftGroupProjection
-#check VasiuICM.TypedActualInputGlue.inputPairLeftGroupProjection
-#print axioms VasiuICM.TypedActualInputGlue.inputPairLeftGroupProjection

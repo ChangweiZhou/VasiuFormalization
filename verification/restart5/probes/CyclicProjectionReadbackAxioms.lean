@@ -1,3 +1,0 @@
-import RequestProject.Reuse.CyclicProjectionReadback
-#print axioms CategoryTheory.cyclic_ground_readback
-#print axioms CategoryTheory.cyclic_original_readback

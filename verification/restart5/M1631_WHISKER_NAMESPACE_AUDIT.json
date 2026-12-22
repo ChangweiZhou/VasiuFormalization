@@ -1,7 +1,0 @@
-{
-  "status": "proposed-unexecuted namespace qualification repair",
-  "old_source_sha256": "219f3f758b0569b83da1757e4e981d40f501f40cf2b02352974ebd4ca9635b19",
-  "new_source_sha256": "3328f6b100f6e0d6521e35a57222374c30b7f1630846336333f50a7e48fe04cb",
-  "original_run": "4583 named terminal1; probes not executed",
-  "change": "Qualify existing whiskerRight as Functor.whiskerRight, matching installed namespace. No change to map intent, site, type universes, consumer, proof actions or caps; downstream errors not presumed resolved until recheck."
-}

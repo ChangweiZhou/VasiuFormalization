@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetStepResidue
-#check VasiuICM.wittFiniteTargetStep_residue
-#print axioms VasiuICM.wittFiniteTargetStep_residue
-#check VasiuICM.wittFiniteTargetStep_witt_residue
-#print axioms VasiuICM.wittFiniteTargetStep_witt_residue

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetKappaKernel
-#check VasiuICM.wittFiniteTargetKappaMap_coordinate_power_le_kernel
-#print axioms VasiuICM.wittFiniteTargetKappaMap_coordinate_power_le_kernel

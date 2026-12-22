@@ -1,3 +1,0 @@
-import RequestProject.Reuse.BasisIdealMultipleCoordinates
-#check VasiuICM.basis_mem_ideal_smul_top_iff
-#print axioms VasiuICM.basis_mem_ideal_smul_top_iff

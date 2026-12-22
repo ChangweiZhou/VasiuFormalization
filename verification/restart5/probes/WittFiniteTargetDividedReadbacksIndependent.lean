@@ -1,9 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetDividedReadbacks
-#check VasiuICM.wittFiniteTargetVOne
-#print axioms VasiuICM.wittFiniteTargetVOne
-#check VasiuICM.wittFiniteTargetDividedFrobenius_VOne
-#print axioms VasiuICM.wittFiniteTargetDividedFrobenius_VOne
-#check VasiuICM.wittFiniteTargetDividedFrobenius_span_range
-#print axioms VasiuICM.wittFiniteTargetDividedFrobenius_span_range
-#check VasiuICM.wittFiniteTargetDividedFrobenius_relation
-#print axioms VasiuICM.wittFiniteTargetDividedFrobenius_relation

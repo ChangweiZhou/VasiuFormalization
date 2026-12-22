@@ -1,9 +1,0 @@
-import RequestProject.Vasiu.ModularCurveCocharacter
-
-#print axioms VasiuICM.ModularCurveCocharacter.linear_entry
-#print axioms VasiuICM.ModularCurveCocharacter.adjoint_factorization
-#print axioms VasiuICM.ModularCurveCocharacter.conjugator_mul_inv
-#print axioms VasiuICM.ModularCurveCocharacter.conjugator_inv_mul
-#print axioms VasiuICM.ModularCurveCocharacter.complexifiedHodgeMatrix_isConjugate
-#print axioms VasiuICM.ModularCurveCocharacter.galoisStabilizer_eq_top
-#print axioms VasiuICM.ModularCurveCocharacter.reflexField_eq_rat

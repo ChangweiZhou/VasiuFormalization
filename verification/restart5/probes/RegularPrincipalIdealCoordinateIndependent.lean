@@ -1,9 +1,0 @@
-import RequestProject.Reuse.RegularPrincipalIdealCoordinate
-#check VasiuICM.regularPrincipalIdealCoordinateEquiv
-#print axioms VasiuICM.regularPrincipalIdealCoordinateEquiv
-#check VasiuICM.regularPrincipalIdealCoordinateEquiv_apply
-#print axioms VasiuICM.regularPrincipalIdealCoordinateEquiv_apply
-#check VasiuICM.regularPrincipalIdealCoordinateEquiv_symm_mul
-#print axioms VasiuICM.regularPrincipalIdealCoordinateEquiv_symm_mul
-#check VasiuICM.regularPrincipalIdealCoordinateEquiv_one
-#print axioms VasiuICM.regularPrincipalIdealCoordinateEquiv_one

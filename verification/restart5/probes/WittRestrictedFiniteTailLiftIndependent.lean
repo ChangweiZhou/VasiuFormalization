@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittRestrictedFiniteTailLift
-#check VasiuICM.wittRestrictedIdeal_lift_finite_tail
-#print axioms VasiuICM.wittRestrictedIdeal_lift_finite_tail

@@ -1,3 +1,0 @@
-# M1848 — Actual Unitization cokernel Hodge-generator relation
-
-For each actual finite-support relative coefficient z and original Hodge element q, the quotient classes of Frobenius(z) tensor D(q) and z tensor q agree. The proof constructs the literal relative Hodge witness internally, invokes the accepted actual differential-generator readback, and uses the quotient by its range. No Hodge witness or relation is assumed. Original weak-window and test bounds remain explicit; no square-zero hypothesis is added. One declaration/three gates. Frobenius-window specialization and map equality remain separate. Private beyond fixed publication cutoff M1834.

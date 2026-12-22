@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputGlobalComparisonUnit
-#check VasiuICM.TypedActualInputGlue.inputGlobalComparison_one
-#print axioms VasiuICM.TypedActualInputGlue.inputGlobalComparison_one

@@ -1,5 +1,0 @@
-import RequestProject.Reuse.IdealProductQuotientEquiv
-#check VasiuICM.idealProductQuotientEquiv
-#print axioms VasiuICM.idealProductQuotientEquiv
-#check VasiuICM.idealProductQuotientEquiv_mk
-#print axioms VasiuICM.idealProductQuotientEquiv_mk

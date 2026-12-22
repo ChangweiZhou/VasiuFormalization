@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittTargetRestrictedKernelCoordinates
-#check VasiuICM.wittTargetMaximalStep_restricted_kernel_iff
-#print axioms VasiuICM.wittTargetMaximalStep_restricted_kernel_iff

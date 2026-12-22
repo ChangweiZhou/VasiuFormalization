@@ -1,6 +1,0 @@
-VasiuICM.StandardModularDistinguishedCompatible.finiteEtaleTower (R : Type) [CommRing R] :
-  VasiuICM.ProEtale.FiniteEtaleTower
-    (Spec
-      { carrier := VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R,
-        commRing := OreLocalization.instCommRing })
-elapsed 4.186 seconds; user 3.202; system 0.985

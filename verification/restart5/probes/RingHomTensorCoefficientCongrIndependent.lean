@@ -1,6 +1,0 @@
-import RequestProject.Reuse.RingHomTensorCoefficientCongr
-set_option pp.universes true
-#check @VasiuICM.ringHomTensorCoefficientCongr
-#print axioms VasiuICM.ringHomTensorCoefficientCongr
-#check @VasiuICM.ringHomTensorCoefficientCongr_tmul
-#print axioms VasiuICM.ringHomTensorCoefficientCongr_tmul

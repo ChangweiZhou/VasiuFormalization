@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealNormalGeneration
-#check VasiuICM.idealNormalDivided_span_range
-#print axioms VasiuICM.idealNormalDivided_span_range

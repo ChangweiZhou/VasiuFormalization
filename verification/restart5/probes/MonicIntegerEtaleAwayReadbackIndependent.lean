@@ -1,5 +1,0 @@
-import RequestProject.Reuse.MonicIntegerEtaleAwayReadback
-#check VasiuICM.standardEtaleAway_symm_root
-#print axioms VasiuICM.standardEtaleAway_symm_root
-#check VasiuICM.monicIntegerEtaleRootMap_away_numerators
-#print axioms VasiuICM.monicIntegerEtaleRootMap_away_numerators

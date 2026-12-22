@@ -1,6 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicInputSquareCover
-#print axioms VasiuICM.WeierstrassCubic.inputSquareChartInclusion_range
-#print axioms VasiuICM.WeierstrassCubic.inputSquareChartInclusion_fst
-#print axioms VasiuICM.WeierstrassCubic.inputSquareChartInclusion_snd
-#print axioms VasiuICM.WeierstrassCubic.inputSquareOpenCover
-#print axioms VasiuICM.WeierstrassCubic.inputSquareOpenCover_iSup_range

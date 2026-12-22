@@ -1,8 +1,0 @@
-import RequestProject.Reuse.RingHomCoefficientTensorEquiv
-set_option pp.universes true
-#print VasiuICM.ringHomCoefficientTensorEquiv
-#print axioms VasiuICM.ringHomCoefficientTensorEquiv
-#print VasiuICM.ringHomCoefficientTensorEquiv_tmul
-#print axioms VasiuICM.ringHomCoefficientTensorEquiv_tmul
-#print VasiuICM.ringHomCoefficientTensorEquiv_symm_tmul
-#print axioms VasiuICM.ringHomCoefficientTensorEquiv_symm_tmul

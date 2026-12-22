@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealNormalGivenRepresentationSpan
-#check VasiuICM.idealNormalGivenRepresentation_span
-#print axioms VasiuICM.idealNormalGivenRepresentation_span

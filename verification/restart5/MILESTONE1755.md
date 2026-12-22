@@ -1,3 +1,0 @@
-# M1755 — Original full Witt operator extension
-
-Produced normal coordinates and invertible U from original weak-window data construct the actual full-Witt tensor F and divided operator on image(W tensor Q)+I_W Pprime. Uniqueness, original-generator and literal Verschiebung generator readbacks, ideal action and divided generation are derived. Six declarations/twelve gates. No supplied normal presentation/target operators, no flatness or Artinian premise. Kernel identification, morphisms/coherence, equivalence and classification remain separate. No scheme realization, p-divisibility or Vasiu purity conclusion. Private beyond M1686.

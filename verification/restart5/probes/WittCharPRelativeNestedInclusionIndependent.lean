@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPRelativeNestedInclusion
-set_option pp.universes true
-#check @VasiuICM.wittCharPRelativeNestedTensor_inclusion
-#print axioms VasiuICM.wittCharPRelativeNestedTensor_inclusion

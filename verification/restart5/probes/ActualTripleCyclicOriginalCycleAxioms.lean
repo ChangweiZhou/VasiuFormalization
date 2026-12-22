@@ -1,2 +1,0 @@
-import RequestProject.Vasiu.ActualTripleCyclicOriginalCycle
-#print axioms VasiuICM.ActualTripleSource.cycleOriginalMap_three

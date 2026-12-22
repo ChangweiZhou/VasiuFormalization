@@ -1,6 +1,0 @@
-import RequestProject.Reuse.VerschiebungLinearizationUniqueness
-set_option pp.universes true
-#check @VasiuICM.verschiebungLinearization_unique
-#print axioms VasiuICM.verschiebungLinearization_unique
-#check @VasiuICM.verschiebungLinearization_natural
-#print axioms VasiuICM.verschiebungLinearization_natural

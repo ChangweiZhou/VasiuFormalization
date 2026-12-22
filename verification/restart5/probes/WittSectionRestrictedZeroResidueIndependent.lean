@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittSectionRestrictedZeroResidue
-#check VasiuICM.wittSectionRestricted_restricted_of_residue_zero
-#print axioms VasiuICM.wittSectionRestricted_restricted_of_residue_zero
-#check VasiuICM.wittSectionRestricted_mem_of_restricted
-#print axioms VasiuICM.wittSectionRestricted_mem_of_restricted

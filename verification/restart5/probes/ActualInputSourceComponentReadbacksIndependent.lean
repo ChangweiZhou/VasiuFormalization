@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.ActualInputSourceComponentReadbacks
-#check VasiuICM.TypedActualInputGlue.inputOriginalComponentIso_original
-#print axioms VasiuICM.TypedActualInputGlue.inputOriginalComponentIso_original
-#check VasiuICM.TypedActualInputGlue.inputOriginalComponentIso_full
-#print axioms VasiuICM.TypedActualInputGlue.inputOriginalComponentIso_full

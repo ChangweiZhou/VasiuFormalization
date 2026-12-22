@@ -1,9 +1,0 @@
-'VasiuICM.WeierstrassCubic.nativeCyclicQuotientOverlap_exists_iso' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.WeierstrassCubic.nativeCyclicQuotientOverlapIso_hom' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.WeierstrassCubic.nativeCyclicQuotientOverlapIso_inv' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPFrobeniusNilThetaFrobeniusCoefficient
-set_option pp.universes true
-#check @VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_frobeniusHom
-#print axioms VasiuICM.wittCharPFrobeniusNilThetaLinearEquiv_frobeniusHom

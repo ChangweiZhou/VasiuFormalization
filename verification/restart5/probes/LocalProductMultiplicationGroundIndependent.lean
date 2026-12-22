@@ -1,3 +1,0 @@
-import RequestProject.Reuse.LocalProductMultiplicationGround
-#check VasiuICM.localProductMultiplicationGround
-#print axioms VasiuICM.localProductMultiplicationGround

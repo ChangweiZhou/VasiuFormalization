@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.PolynomialPrescribedGenerator
-#check VasiuICM.dvrPolynomial_exists_two_generators_prescribed
-#print axioms VasiuICM.dvrPolynomial_exists_two_generators_prescribed

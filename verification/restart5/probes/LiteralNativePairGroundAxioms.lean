@@ -1,2 +1,0 @@
-import RequestProject.Reuse.LiteralNativePairGround
-#print axioms VasiuICM.literalNativePair_ground

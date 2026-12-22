@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalRelativeHodgeQuotientLift
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalCanonicalRelativeHodge_quotient_lift
-#print axioms VasiuICM.wittCharPOriginalCanonicalRelativeHodge_quotient_lift

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinateOriginalMorphismLift
-#check VasiuICM.wittCoordinateAuxiliaryOriginal_morphism_existsUnique_lift
-#print axioms VasiuICM.wittCoordinateAuxiliaryOriginal_morphism_existsUnique_lift

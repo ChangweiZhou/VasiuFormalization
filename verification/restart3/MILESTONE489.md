@@ -1,7 +1,0 @@
-# M489 — Finite cover normalization without invalid EP obligations
-
-Four corrected finite-only modules now check at the fixed resource limits, with standard-axiom endpoint readbacks and exact importer receipts. ModelGeometryBoundaryTestClass retags the explicitly supplied test class while preserving carriers and structure morphisms (6.93s, importer 5.72s). StandardModularFiniteCoverMap constructs the represented GL2-to-adjoint finite Shimura map (7.76s, importer 7.01s). StandardModularFiniteCoverNormalization constructs the generic-to-model map and actual relative normalization from an explicit finite generic-fibre identification (13.13s, importer 14.72s). StandardModularFiniteCoverPresentation proves that a supplied smooth finite cover presentation is that normalization (12.10s, importer 10.84s).
-
-The presentation retains actual model, integral morphism, finite smoothness, generic identification over the base, and factorization premises. It assumes neither finite-level full EP nor smoothness of the infinite-level object, and never makes the cover-to-adjoint map an isomorphism. Retagging does not construct healthy regularity or EP. The coordinated legacy shim and live consumer migration remain unapplied; these new checked constructors are not yet the P0 live integration or a construction of missing modular source geometry. K0 semantics are unchanged.
-
-Checked locally only; publication blocked pending fresh exact-destination approval. No compiled artifacts or failed candidates.

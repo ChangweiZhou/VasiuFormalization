@@ -1,9 +1,0 @@
-import RequestProject.Reuse.PrincipalNormalPreservingBlocks
-#check VasiuICM.principalNormalPreservingLeftLift
-#print axioms VasiuICM.principalNormalPreservingLeftLift
-#check VasiuICM.principalNormalPreservingLowerBlock
-#print axioms VasiuICM.principalNormalPreservingLowerBlock
-#check VasiuICM.principalNormalPreservingLowerBlock_readback
-#print axioms VasiuICM.principalNormalPreservingLowerBlock_readback
-#check VasiuICM.principalNormalPreserving_exists_blocks
-#print axioms VasiuICM.principalNormalPreserving_exists_blocks

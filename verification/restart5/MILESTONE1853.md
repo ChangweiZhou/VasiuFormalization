@@ -1,3 +1,0 @@
-# M1853 — Actual restricted/full Verschiebung comparison
-
-On each original generator 1 tensor x of the full coefficient extension, actual canonical full Verschiebung equals the mixed-twist comparison applied to actual canonical restricted Verschiebung. The proof compares two native restricted-ring-linear maps using original D-span, canonical full D-generator readbacks, and both actual V/D identities. No normal coordinates, full Hodge-generation premise, flatness or supplied V square is added. One declaration/three gates. Global tensor-square packaging, genuine iterate/reduction compatibility and optional nilpotence transfer remain separate. Private beyond fixed publication cutoff M1834.

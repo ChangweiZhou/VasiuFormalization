@@ -1,4 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicNormalizedComparison
-#print axioms VasiuICM.WeierstrassCubic.normalizedYY_compare
-#print axioms VasiuICM.WeierstrassCubic.normalizedZZ_compare
-#print axioms VasiuICM.WeierstrassCubic.normalizedYZ_compare

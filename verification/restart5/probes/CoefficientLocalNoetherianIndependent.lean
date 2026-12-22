@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.CoefficientLocalNoetherian
-#check VasiuICM.StandardModularIntegralLevelThree.coefficientLocal_noetherian_of_base
-#print axioms VasiuICM.StandardModularIntegralLevelThree.coefficientLocal_noetherian_of_base

@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetFeedbackCorrection
-#check VasiuICM.wittFiniteTargetFeedback_locally_nilpotent
-#print axioms VasiuICM.wittFiniteTargetFeedback_locally_nilpotent
-#check VasiuICM.wittFiniteTargetFeedbackCorrection_existsUnique
-#print axioms VasiuICM.wittFiniteTargetFeedbackCorrection_existsUnique

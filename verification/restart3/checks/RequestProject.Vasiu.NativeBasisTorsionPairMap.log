@@ -1,8 +1,0 @@
-VasiuICM.CommGroupSchemeOver.torsionSectionLift.{u} {R : Type u} [CommRing R]
-  (G : CommGroupSchemeOver (Spec { carrier := R, commRing := inst✝ })) {T : Scheme}
-  (t : T ⟶ Spec { carrier := R, commRing := inst✝ }) (n : ℕ) (P : SchemeHomOver t G.hom)
-  (hP : schemeHomOverToOverHom P ^ n = 1) : T ⟶ (G.torsion n).carrier
-'VasiuICM.CommGroupSchemeOver.basisTorsionPairMap_first' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.CommGroupSchemeOver.basisTorsionPairMap_second' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.CommGroupSchemeOver.basisTorsionPairMap_over' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.CommGroupSchemeOver.basisTorsionPairMap_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

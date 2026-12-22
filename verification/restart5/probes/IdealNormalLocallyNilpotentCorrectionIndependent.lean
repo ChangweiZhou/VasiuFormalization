@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealNormalLocallyNilpotentCorrection
-#check VasiuICM.idealNormalLocallyNilpotent_exists_correction
-#print axioms VasiuICM.idealNormalLocallyNilpotent_exists_correction

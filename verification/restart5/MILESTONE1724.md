@@ -1,3 +1,0 @@
-# M1724 — Genuine kernel restricted-Witt linear comparison
-
-Coefficient-ideal lifts replace full ring surjectivity, preserve finite support and zero head, and give native linear equivalence under injectivity and target ideal nilpotence. The genuine Unitization kernel inherits the original augmentation bound; its augmentation-relative Witt ideal is linearly equivalent to the actual Unitization-map kernel ideal, with literal Witt-map readback and native compatible scalar actions. Seventeen full declarations/twelve gates. No tensor/Hodge/differential comparison or kernel-cokernel identification is yet claimed. Private beyond M1686.

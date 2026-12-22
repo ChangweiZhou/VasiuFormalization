@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeQuotient
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalFrobeniusBaseChange_quotient_finite_projective
-#print axioms VasiuICM.wittCharPOriginalFrobeniusBaseChange_quotient_finite_projective

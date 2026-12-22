@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPFrobeniusQuotientDividedAgreement
-set_option pp.universes true
-#check @VasiuICM.wittCharPFrobeniusQuotientMaps_agree_divided
-#print axioms VasiuICM.wittCharPFrobeniusQuotientMaps_agree_divided

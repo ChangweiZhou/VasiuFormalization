@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetNormalDividedReduction
-#check VasiuICM.wittFiniteTargetNormal_divided_reduction
-#print axioms VasiuICM.wittFiniteTargetNormal_divided_reduction

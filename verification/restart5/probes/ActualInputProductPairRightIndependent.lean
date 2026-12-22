@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputProductPairRight
-#check VasiuICM.TypedActualInputGlue.inputProductPairIso_snd_inclusion
-#print axioms VasiuICM.TypedActualInputGlue.inputProductPairIso_snd_inclusion

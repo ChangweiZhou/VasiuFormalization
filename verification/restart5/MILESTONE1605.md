@@ -1,3 +1,0 @@
-# M1605 — Actual full-S Breuil isogeny cokernel
-
-For a genuine compatible full-S Breuil-window morphism with canonical p-localized bijection and independent finite bases, derives actual p-regularity, original injectivity, one p-power annihilator of coker(g), and the concrete exact finite-free resolution. Reverse pairs and descended native cokernel operators with both E-product identities and literal readbacks are produced internally. Five independent universes. Initial missing-import rejection retained; only the explicit Flat.TorsionFree import changed before all3 original gates passed. E-torsion coker(phi) remains distinct from p-torsion coker(g). No group realization or categorical projective-dimension claim. Private after M1595 cutoff.

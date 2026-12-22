@@ -1,4 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicDoubleSecantGeometry
-#print axioms VasiuICM.WeierstrassCubic.secantOpenInclusion_isSchemeTheoreticallyDominant
-#print axioms VasiuICM.WeierstrassCubic.doubleSecantTripleInclusion_isSchemeTheoreticallyDominant
-#print axioms VasiuICM.WeierstrassCubic.doubleSecantTripleInclusion_leftAssociated

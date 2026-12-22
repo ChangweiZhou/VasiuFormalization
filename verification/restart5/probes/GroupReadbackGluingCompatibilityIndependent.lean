@@ -1,4 +1,0 @@
-import RequestProject.Reuse.GroupReadbackGluingCompatibility
-#print axioms VasiuICM.readbackUnitCompatibility
-#print axioms VasiuICM.readbackInverseCompatibility
-#print axioms VasiuICM.pullbackCompatibility_of_isPullback

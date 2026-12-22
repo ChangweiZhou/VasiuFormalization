@@ -1,3 +1,0 @@
-import RequestProject.Reuse.DVRPolynomialHeightTwoMaximal
-#check VasiuICM.dvrPolynomial_height_two_isMaximal
-#print axioms VasiuICM.dvrPolynomial_height_two_isMaximal

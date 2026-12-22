@@ -1,3 +1,0 @@
-# M1761 — Same finite-support relative tensor comparison
-
-Actual restricted/full coefficient actions on the same finite-support Witt ideal are compatible. Tensor base change gives the native linear equivalence with forward and inverse pure-tensor readbacks. The finite-support ideal is not identified with the full Witt-map kernel. Separate generic donors identify an enlarged tensor Hodge kernel from explicit coefficient/module-map surjectivity and Q=ker d, and normalize residue targets using an explicit epimorphism and towers. Eleven declarations/nine gates. Actual Hodge specialization, relative differential preservation and complex comparison remain unproved here. No equivalence of window categories, realization or purity claim. Private beyond M1686.

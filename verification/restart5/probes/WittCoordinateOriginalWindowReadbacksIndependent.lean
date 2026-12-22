@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinateOriginalWindowReadbacks
-#check VasiuICM.wittCoordinatePrincipalWindow_exists_canonicalReadbacks
-#print axioms VasiuICM.wittCoordinatePrincipalWindow_exists_canonicalReadbacks

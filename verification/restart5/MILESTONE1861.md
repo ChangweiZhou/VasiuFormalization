@@ -1,3 +1,0 @@
-# M1861 — Actual restricted/full optional nilpotence equivalence
-
-The actual restricted optional V-nilpotence predicate uses the genuine twisted iterate and outer ideal I+(p). Its characteristic-p constant-coefficient calculation identifies this ideal with I and yields the explicit existential range criterion. The unchanged actual full optional predicate is proved equivalent by the checked fixed-index range comparison. Five declarations/nine gates with native expanded and literal-predicate consumers. Neither predicate is asserted to hold automatically, and no iteration exponent is identified with the residue bound. Iterated window morphisms, Prop88 factorization and p-divisibility remain separate. Private beyond fixed publication cutoff M1834.

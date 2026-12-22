@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittCoordinateAuxiliaryNormalOperatorReduction
-#check VasiuICM.wittCoordinateAuxiliaryNormal_divided_reduction
-#print axioms VasiuICM.wittCoordinateAuxiliaryNormal_divided_reduction
-#check VasiuICM.wittCoordinateAuxiliaryNormal_frobenius_reduction
-#print axioms VasiuICM.wittCoordinateAuxiliaryNormal_frobenius_reduction

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetEnlargedNormalOriginalWindowCertificates
-#check VasiuICM.wittFiniteTargetEnlargedNormal_originalWindow_certificates
-#print axioms VasiuICM.wittFiniteTargetEnlargedNormal_originalWindow_certificates

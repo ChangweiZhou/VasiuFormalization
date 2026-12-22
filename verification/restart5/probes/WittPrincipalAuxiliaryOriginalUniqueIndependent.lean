@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittPrincipalAuxiliaryOriginalUnique
-#check VasiuICM.wittPrincipalAuxiliaryOriginal_existsUnique_enlargement
-#print axioms VasiuICM.wittPrincipalAuxiliaryOriginal_existsUnique_enlargement

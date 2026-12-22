@@ -1,9 +1,0 @@
-import RequestProject.Reuse.WittKernelDividedFrobenius
-#check VasiuICM.wittKernelTail
-#print axioms VasiuICM.wittKernelTail
-#check VasiuICM.wittKernelTail_verschiebung
-#print axioms VasiuICM.wittKernelTail_verschiebung
-#check VasiuICM.wittKernelDividedFrobenius
-#print axioms VasiuICM.wittKernelDividedFrobenius
-#check VasiuICM.wittKernelDividedFrobenius_verschiebung
-#print axioms VasiuICM.wittKernelDividedFrobenius_verschiebung

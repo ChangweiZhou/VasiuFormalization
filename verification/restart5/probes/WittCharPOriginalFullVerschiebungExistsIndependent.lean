@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalFullVerschiebungExists
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginal_exists_fullWittVerschiebung
-#print axioms VasiuICM.wittCharPOriginal_exists_fullWittVerschiebung

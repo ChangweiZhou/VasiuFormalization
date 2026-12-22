@@ -1,4 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteSchemeNativePairSquare
-#check VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativePairSquareMap
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativePairSquareMap_fst
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativePairSquareMap_snd

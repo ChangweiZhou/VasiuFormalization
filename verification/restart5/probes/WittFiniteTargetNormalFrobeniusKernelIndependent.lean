@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetNormalFrobeniusKernel
-#check VasiuICM.wittFiniteTargetNormalFrobenius_kernel_coordinates
-#print axioms VasiuICM.wittFiniteTargetNormalFrobenius_kernel_coordinates

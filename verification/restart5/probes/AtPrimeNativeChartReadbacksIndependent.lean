@@ -1,5 +1,0 @@
-import RequestProject.Reuse.AtPrimeNativeChartReadbacks
-#check @VasiuICM.atPrimeLeftChartValue_algebraMap
-#check @VasiuICM.atPrimeRightChartValue_algebraMap
-#print axioms VasiuICM.atPrimeLeftChartValue_algebraMap
-#print axioms VasiuICM.atPrimeRightChartValue_algebraMap

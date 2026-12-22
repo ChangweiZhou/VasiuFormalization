@@ -1,7 +1,0 @@
-import RequestProject.Reuse.MatrixPivotReindexCokernel
-set_option pp.universes true in
-#check VasiuICM.matrixPivotReindex_exists_cokernelEquiv
-#print axioms VasiuICM.matrixPivotReindex_exists_cokernelEquiv
-set_option pp.universes true in
-#check VasiuICM.matrixPivotReindex_exists_companionCokernelEquiv
-#print axioms VasiuICM.matrixPivotReindex_exists_companionCokernelEquiv

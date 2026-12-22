@@ -1,3 +1,0 @@
-# M1758 — Actual full Witt finite/projective quotient
-
-Base change preserves the corresponding finite and projective hypotheses on P. The literal enlarged full-Witt Hodge quotient is semilinearly equivalent to P/Q along the actual full residue ring equivalence, retaining the native W/I action and literal quotient readback. Its projectivity is derived from original WA/I-projectivity via the established A-action, not from WA-projectivity of P/Q. Eight declarations/nine gates. No flatness, coefficient inclusion surjectivity, or D/F assumption is added. No category equivalence, realization or purity claim. Private beyond M1686.

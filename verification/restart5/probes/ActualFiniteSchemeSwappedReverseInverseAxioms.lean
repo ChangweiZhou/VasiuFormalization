@@ -1,2 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteSchemeSwappedReverseInverse
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeSwappedReverseIso_eq_inverse

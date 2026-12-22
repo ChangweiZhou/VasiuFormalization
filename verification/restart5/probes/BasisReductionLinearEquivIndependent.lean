@@ -1,5 +1,0 @@
-import RequestProject.Reuse.BasisReductionLinearEquiv
-#check VasiuICM.basisReductionLinearEquiv
-#print axioms VasiuICM.basisReductionLinearEquiv
-#check VasiuICM.basisReductionLinearEquiv_reduction
-#print axioms VasiuICM.basisReductionLinearEquiv_reduction

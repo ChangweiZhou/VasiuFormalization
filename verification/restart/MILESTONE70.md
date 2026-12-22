@@ -1,9 +1,0 @@
-# Milestone 70 — normalized original paired principal-parts readback
-
-The actual original Γ(V)-linear paired principal-parts quotient now has a normalized weighted-residue readback in the SAME retained stalk augmentation through the explicit ΓSpecIso coefficient equivalence. The supplied regular Cartier parameter and global differential are retained. A differential presentation and its weight are chosen once before all orders, with explicit power-series coefficient-map equality to the SAME original stalk differential's Taylor factor. Each order obtains its actual paired ideal frame and quotient equivalence; literal lifts give the stated normalized numerator formula. No scalar, augmentation, or differential comparison is assumed in this original geometric receiver.
-
-The original global differential's stalk value is proved independent of affine neighborhood via an actual affine refinement, without an affine-intersection hypothesis. Consequently actual weighted residues of the supplied-chart and whole-chart numerators agree for possibly different lifts of the SAME original principal part. A tiny power-series ring-equivalence helper reflects units; no uniformizer or weight-change invariance is assumed.
-
-Four exact source modules are focused checked under fixed Lean 4.28 limits (200000/20000 heartbeats, 6500 MB, one thread); all printed axioms are propext, Classical.choice, Quot.sound. Successful receipts, exact source hashes and genuinely needed named checks are included. No global build or CI pass is claimed. These are rebuilt, not recovered lost-package results.
-
-Remaining: the final direct original-boundary-to-normalized-weighted-functional assembly is being checked separately and is excluded here. The Mittag–Leffler converse/detection remains a genuine further gate; unit weight and numerical trace identities alone do not prove it. Arbitrary support and relative H0 base change are not claimed.

@@ -1,4 +1,0 @@
-import RequestProject.Reuse.GroupAugmentationSquareZeroNsmul
-set_option pp.universes true in
-#check GoodReductionJacobian.RelativeGroupLaw.augmentationSquareZeroPoint_nsmul_readback
-#print axioms GoodReductionJacobian.RelativeGroupLaw.augmentationSquareZeroPoint_nsmul_readback

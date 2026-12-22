@@ -1,6 +1,0 @@
-import RequestProject.Reuse.NormalTensorEnlargedHodge
-set_option pp.universes true
-#check @VasiuICM.normalTensorEnlargedHodge_image
-#print axioms VasiuICM.normalTensorEnlargedHodge_image
-#check @VasiuICM.normalTensorEnlargedHodge_native
-#print axioms VasiuICM.normalTensorEnlargedHodge_native

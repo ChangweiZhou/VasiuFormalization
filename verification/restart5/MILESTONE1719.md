@@ -1,3 +1,0 @@
-# M1719 — Actual relative cokernel short exactness
-
-Under a=b composed with surjective q, the actual relative cokernel map from ker q to ker a is injective, its range equals the kernel of the actual map to ker b, and that right map is surjective. Actual differential compatibility, tensor/Hodge exact rows, target differential injectivity and quotient lifts are all derived from original test/weak-window data. No supplied exactness, coordinates, section or nilpotence bound beyond the original residue bounds. Three full native declarations/three gates reviewed. This is nested-kernel additive exactness, not yet a bound-independent Nil_A Unitization functor, tangent identification or representability. Private beyond M1686.

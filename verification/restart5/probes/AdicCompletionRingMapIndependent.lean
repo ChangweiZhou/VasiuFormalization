@@ -1,9 +1,0 @@
-import RequestProject.Reuse.AdicCompletionRingMap
-#check VasiuICM.adicCompletionQuotientMap_compatible
-#print axioms VasiuICM.adicCompletionQuotientMap_compatible
-#check VasiuICM.adicCompletionRingMap
-#print axioms VasiuICM.adicCompletionRingMap
-#check VasiuICM.adicCompletionRingMap_eval
-#print axioms VasiuICM.adicCompletionRingMap_eval
-#check VasiuICM.adicCompletionRingMap_of
-#print axioms VasiuICM.adicCompletionRingMap_of

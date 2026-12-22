@@ -1,7 +1,0 @@
-import RequestProject.Vasiu.StandardModularFineLevelThreeTorsion
-
-#print axioms VasiuICM.StandardModularFineLevelThreeScheme.firstFibreSection_addOrderOf
-#print axioms VasiuICM.StandardModularFineLevelThreeScheme.secondFibreSection_addOrderOf
-#print axioms VasiuICM.StandardModularFineLevelThreeScheme.fibreSections_independent
-#print axioms VasiuICM.StandardModularFineLevelThreeScheme.fibre_levelThreeStructure
-#print axioms VasiuICM.StandardModularFineLevelThreeScheme.param_levelThreeStructure

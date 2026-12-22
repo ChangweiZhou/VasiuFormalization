@@ -1,3 +1,0 @@
-import RequestProject.Reuse.FiniteCoordinateKernelMembership
-#check VasiuICM.finiteCoordinateReduction_mem_kernel_product
-#print axioms VasiuICM.finiteCoordinateReduction_mem_kernel_product

@@ -1,3 +1,0 @@
-# M1464 — Normal correction existence and defect-range producer
-
-A locally nilpotent scalar operator yields a produced ambient correction and Q restriction with literal corrected representation compatibility. Initial lift and ideal-valued defect remain explicit in this generic theorem. Separate checked readbacks identify the reduction kernel and normal Ψ, and produce defect range from genuine reduction diagrams and downstairs morphism laws. Four named and independent audits pass on first attempt. Actual finite-step diagrams/lift specialization, uniqueness and group association remain separate. Private beyond publication cutoff M1460.

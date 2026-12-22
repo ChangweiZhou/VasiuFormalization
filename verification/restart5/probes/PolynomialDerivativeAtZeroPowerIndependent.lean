@@ -1,3 +1,0 @@
-import RequestProject.Reuse.PolynomialDerivativeAtZeroPower
-#check VasiuICM.polynomialDerivativeAtZero_power
-#print axioms VasiuICM.polynomialDerivativeAtZero_power

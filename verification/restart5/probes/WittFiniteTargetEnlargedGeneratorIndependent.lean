@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetEnlargedGenerator
-#check VasiuICM.wittFiniteTargetEnlargedGenerator
-#print axioms VasiuICM.wittFiniteTargetEnlargedGenerator
-#check VasiuICM.wittFiniteTargetEnlargedGenerator_divided
-#print axioms VasiuICM.wittFiniteTargetEnlargedGenerator_divided

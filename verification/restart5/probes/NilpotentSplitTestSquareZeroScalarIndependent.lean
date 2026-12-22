@@ -1,8 +1,0 @@
-import RequestProject.Reuse.NilpotentSplitTestSquareZeroScalar
-set_option pp.universes true
-#check @VasiuNilpotentSplitTest.squareZero_mul_eq_zero
-#print axioms VasiuNilpotentSplitTest.squareZero_mul_eq_zero
-#check @VasiuNilpotentSplitTest.squareZeroScalarMap
-#print axioms VasiuNilpotentSplitTest.squareZeroScalarMap
-#check @VasiuNilpotentSplitTest.squareZeroScalarMap_apply
-#print axioms VasiuNilpotentSplitTest.squareZeroScalarMap_apply

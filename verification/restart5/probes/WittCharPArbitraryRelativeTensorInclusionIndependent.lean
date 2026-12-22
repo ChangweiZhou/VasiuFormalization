@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPArbitraryRelativeTensorInclusion
-set_option pp.universes true
-#check @VasiuICM.wittCharPArbitraryRelativeKernelEquiv
-#print axioms VasiuICM.wittCharPArbitraryRelativeKernelEquiv
-#check @VasiuICM.wittCharPArbitraryRelativeTensorInclusion
-#print axioms VasiuICM.wittCharPArbitraryRelativeTensorInclusion
-#check @VasiuICM.wittCharPArbitraryRelativeTensorInclusion_tmul
-#print axioms VasiuICM.wittCharPArbitraryRelativeTensorInclusion_tmul

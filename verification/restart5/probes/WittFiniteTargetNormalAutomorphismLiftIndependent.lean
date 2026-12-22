@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetNormalAutomorphismLift
-#check VasiuICM.wittFiniteTargetNormalAutomorphism_exists_lift
-#print axioms VasiuICM.wittFiniteTargetNormalAutomorphism_exists_lift

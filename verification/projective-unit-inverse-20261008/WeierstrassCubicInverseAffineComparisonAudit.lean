@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicInverseAffineComparison
-#print axioms VasiuICM.WeierstrassCubic.affineInverse_denominator
-#print axioms VasiuICM.WeierstrassCubic.additionChart_inverse_compare
-#print axioms VasiuICM.WeierstrassCubic.additionChart_scheme_inverse_compare
-#print axioms VasiuICM.WeierstrassCubic.affinePairSum_inverse

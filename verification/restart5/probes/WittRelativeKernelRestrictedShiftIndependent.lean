@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittRelativeKernelRestrictedShift
-#check VasiuICM.wittRelativeKernelDividedFrobenius_restricted
-#print axioms VasiuICM.wittRelativeKernelDividedFrobenius_restricted
-#check VasiuICM.wittRelativeKernelDividedFrobenius_restricted_nilpotent
-#print axioms VasiuICM.wittRelativeKernelDividedFrobenius_restricted_nilpotent

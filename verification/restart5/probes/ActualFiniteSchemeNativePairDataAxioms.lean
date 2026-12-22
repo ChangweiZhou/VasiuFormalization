@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteSchemeNativePairData
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativePairBaseIso
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativePairIso

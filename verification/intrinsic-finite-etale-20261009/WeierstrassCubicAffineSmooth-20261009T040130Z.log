@@ -1,6 +1,0 @@
-RequestProject/Vasiu/WeierstrassCubicAffineSmooth.lean:118:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
-
-Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-'VasiuICM.WeierstrassCubic.affinePartials_span_eq_top' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.WeierstrassCubic.affineCoordinateRing_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
-elapsed 16.908 seconds; user 16.393; system 0.521

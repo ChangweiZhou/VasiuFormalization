@@ -1,3 +1,0 @@
-import RequestProject.Reuse.GenericComparisonRestrictionTriangle
-#check VasiuICM.genericComparisonRestrictionTriangle
-#print axioms VasiuICM.genericComparisonRestrictionTriangle

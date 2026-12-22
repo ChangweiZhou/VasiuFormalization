@@ -1,2 +1,0 @@
-import RequestProject.Reuse.AtPrimeNativeKernelCompatibility
-#print axioms VasiuICM.atPrimeNativeTransition_compatible_iff

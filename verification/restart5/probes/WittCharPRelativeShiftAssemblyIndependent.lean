@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPRelativeShiftAssembly
-set_option pp.universes true
-#check @VasiuICM.wittCharPRelativeShift_agreement_of_generators
-#print axioms VasiuICM.wittCharPRelativeShift_agreement_of_generators

@@ -1,2 +1,0 @@
-import RequestProject.Vasiu.ActualModularStageNativeGlobalSectionsFree
-#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_nativeGlobalSections_finite_free

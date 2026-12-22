@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteNativePatchOpenLift
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativePatchOpenLift_fac
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativePatchOpenLift_compat

@@ -1,9 +1,0 @@
-{
-  "status": "frozen source-only uncompiled",
-  "original": "vasiu-publication-20261027/roadmap-recovery/source-review/RequestProject/Vasiu/PeriodLatticeRigidity.lean",
-  "original_sha256": "56e2f83049c5eac402d199c14d29ae37d98101c02eaeb56b2a2f3e1bcaeb95e7",
-  "source_theorem": "PeriodLatticeRigidity.variableChange_short",
-  "candidate_sha256": "0007bc18402f4adbf5bdf6b278e63bbd325783971d3b486961f3e2e83d942904",
-  "change": "Expose original proof hs0/hr0/ht0. Remove only unused a4/a6 coefficient equalities and their rewrites. No replacement variable change/scalars or new hypotheses.",
-  "import_cone": "Same sole PeriodLatticeRigidity root as MinimalV2."
-}

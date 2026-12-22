@@ -1,7 +1,0 @@
-import RequestProject.Reuse.QuotientHodgeNormalStatement
-#check VasiuICM.QuotientHodgeNormalStatement
-#print axioms VasiuICM.QuotientHodgeNormalStatement
-#check VasiuICM.quotientHodgeNormalStatement_readback
-#print axioms VasiuICM.quotientHodgeNormalStatement_readback
-#check VasiuICM.localQuotientHodgeNormalStatement
-#print axioms VasiuICM.localQuotientHodgeNormalStatement

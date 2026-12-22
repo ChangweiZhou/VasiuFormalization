@@ -1,9 +1,0 @@
-# Milestone 67 — SAME global frame and explicit coefficient normalization kernels
-
-The supplied ORIGINAL global differential frame now gives an actual stalk differential-module basis, with image of 1 equal to the literal originalGlobalStalkDifferential. This is derived from the actual affine frame and actual germ localization, not a supplied stalk basis. Consequently the formal Taylor factor of the SAME differential is a unit for the retained augmentation and regular parameter. No assertion that algebraic differentials of a power-series ring are rank one is used.
-
-Two narrow normalization owners are also checked. The literal nonempty field-base open Γ(V) is normalized by ΓSpecIso, with the original structure-map/scalar square proved. A heterogeneous Taylor coefficient/weighted-residue change-of-base lemma retains the SAME augmented ring and regular parameter; its scalar and augmentation compatibility hypotheses are explicit intermediate data, not yet claimed to be supplied by the original geometry.
-
-Focused Lean 4.28 checks used unchanged 200000/20000 heartbeat limits, 6500 MB, one thread; all printed endpoint axioms are propext, Classical.choice, Quot.sound only. Exact sources, successful receipts and logs are included. Native/genuine downstream dependencies only were checked; no aggregate build or CI pass is claimed. These are rebuilt results, not recovered lost-415 files.
-
-Remaining: derive the actual retained chart-to-stalk augmentation square and differential/Taylor normalization, compare the two actual local-lift numerators modulo the parameter power, and attach the named original weighted principal-parts functional to the checked boundary trace. Mittag–Leffler converse/detection and relative H0 base change remain open. Unit factor alone does not establish detection.

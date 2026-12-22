@@ -1,6 +1,0 @@
-import RequestProject.Concrete.LocalizedIntegers
-#check VasiuICM.IntLocalizedAt
-#check VasiuICM.instIsLocalizationAtPrimeIntLocalizedAt
-#print axioms VasiuICM.instIsLocalizationAtPrimeIntLocalizedAt
-#print axioms VasiuICM.intLocalizedAt_structureMap_injective
-#print axioms VasiuICM.instIsFractionRingIntLocalizedAtRat

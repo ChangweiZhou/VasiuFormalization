@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetEnlargedOriginalTensorOperatorLaws
-#check VasiuICM.wittFiniteTargetEnlargedOriginal_exists_tensorOperatorLaws
-#print axioms VasiuICM.wittFiniteTargetEnlargedOriginal_exists_tensorOperatorLaws

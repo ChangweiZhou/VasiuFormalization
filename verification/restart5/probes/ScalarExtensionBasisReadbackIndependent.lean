@@ -1,3 +1,0 @@
-import RequestProject.Reuse.ScalarExtensionBasisReadback
-#check VasiuICM.ringHomTensorBasesEquiv_tmul_readback
-#print axioms VasiuICM.ringHomTensorBasesEquiv_tmul_readback

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFrobeniusReducedCokernel
-#check VasiuICM.wittFrobeniusReducedMap_cokernel
-#print axioms VasiuICM.wittFrobeniusReducedMap_cokernel

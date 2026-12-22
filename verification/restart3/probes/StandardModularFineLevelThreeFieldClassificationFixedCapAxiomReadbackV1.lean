@@ -1,6 +1,0 @@
-import RequestProject.Vasiu.StandardModularFineLevelThreeFieldClassification
-
-#print axioms VasiuICM.StandardModularFineLevelThreeScheme.exists_deuringCurve_of_addOrderOf_three
-#print axioms VasiuICM.StandardModularFineLevelThreeScheme.existsUnique_param_of_deuring
-#print axioms VasiuICM.StandardModularFineLevelThreeScheme.existsUnique_param_of_levelThreeBasis
-#print axioms VasiuICM.StandardModularFineLevelThreeScheme.param_isNormalized

@@ -1,4 +1,0 @@
-import RequestProject.Foundations.ExtensionFlatBaseChange
-
-#print axioms VasiuICM.FlatBaseChange.bcCotangentSpaceEquiv
-#print axioms VasiuICM.FlatBaseChange.bcCotangentSpace_eq

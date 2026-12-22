@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPRestrictedFullTwistComparison
-set_option pp.universes true
-#check @VasiuICM.wittCharPRestrictedFullTwistComparison
-#print axioms VasiuICM.wittCharPRestrictedFullTwistComparison
-#check @VasiuICM.wittCharPRestrictedFullTwistComparison_tmul
-#print axioms VasiuICM.wittCharPRestrictedFullTwistComparison_tmul

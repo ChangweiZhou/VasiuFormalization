@@ -1,7 +1,0 @@
-# M1155 — Actual full-integral equivariance and genuine scalar/kernel invariance
-
-At every full finite-adelic representative the SAME canonical original limit period point intertwines arbitrary full integral right multiplication with the original independently constructed native integral action, including its full represented-action readback. The inverse parameter is explicit. Full integral factors whose actual away restriction is one act trivially on this period map; this supplies the required excluded-prime correction bridge, rather than treating p-data as absent by definition.
-
-Every full rational central scalar preserves the SAME point by actual rational-left descent, scalar Hodge conjugation and genuine matrix centrality. The rational scalar in normal forms is therefore not silently discarded. Actual full positive equivariance also has its necessary first importer. All exact probes and importers succeeded with standard axioms and unchanged resource caps. The initial integral probe with a missing required object and initial scalar extensionality candidate are excluded.
-
-Literal away-to-full identity-at-p embedding and its positive/scalar corrections remain under focused verification before the complete normalform/tower equivariance theorem. No bijectivity or full original-target completion is claimed. Healthy-regular EP, arithmetic descent/reciprocity, M1 and Target M remain open.

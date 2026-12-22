@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalFullNormalOperators
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalFullWittOperators_exists_normalCoordinates
-#print axioms VasiuICM.wittCharPOriginalFullWittOperators_exists_normalCoordinates

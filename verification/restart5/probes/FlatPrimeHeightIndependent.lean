@@ -1,5 +1,0 @@
-import RequestProject.Reuse.FlatPrimeHeight
-#check VasiuICM.FlatPrimeHeight.comap_height_le
-#print axioms VasiuICM.FlatPrimeHeight.comap_height_le
-#check VasiuICM.FlatPrimeHeight.affineStalk_ringKrullDim_le
-#print axioms VasiuICM.FlatPrimeHeight.affineStalk_ringKrullDim_le

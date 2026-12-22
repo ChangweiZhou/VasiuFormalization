@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinateAuxiliaryNormalReductionLift
-#check VasiuICM.wittCoordinateAuxiliaryNormal_exists_reduction_lift
-#print axioms VasiuICM.wittCoordinateAuxiliaryNormal_exists_reduction_lift

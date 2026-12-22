@@ -1,5 +1,0 @@
-import RequestProject.Reuse.AtPrimeNativeGlobalSpecComparison
-#print axioms VasiuICM.atPrimeNativeGlobalSpec_isPullback
-#print axioms VasiuICM.atPrimeNativeGlobalSpecComparison
-#print axioms VasiuICM.atPrimeNativeGlobalSpecComparison_fst
-#print axioms VasiuICM.atPrimeNativeGlobalSpecComparison_snd

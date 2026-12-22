@@ -1,6 +1,0 @@
-import RequestProject.Reuse.NormalTensorEnlargedOriginalReadbackAdditiveMap
-set_option pp.universes true
-#check @VasiuICM.normalTensorEnlargedOriginalReadbackAdditiveMap
-#print axioms VasiuICM.normalTensorEnlargedOriginalReadbackAdditiveMap
-#check @VasiuICM.normalTensorEnlargedOriginalReadbackAdditiveMap_mk
-#print axioms VasiuICM.normalTensorEnlargedOriginalReadbackAdditiveMap_mk

@@ -1,5 +1,0 @@
-VasiuICM.StandardModularDistinguishedCompatible.points_nonempty (R : Type) [CommRing R]
-  (i : VasiuICM.StandardModularDistinguishedCompatible.Level R) (K : Type) [Field K] [IsAlgClosed K]
-  [Algebra (VasiuICM.StandardModularIntegralLevelThree.CoordinateRing R) K] :
-  Nonempty (VasiuICM.StandardModularDistinguishedCompatible.Points R i K)
-elapsed 4.320 seconds; user 3.302; system 1.017

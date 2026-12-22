@@ -1,9 +1,0 @@
-import RequestProject.Reuse.CanonicalScalarExtensionAction
-#check VasiuICM.scalarExtensionTargetModule
-#print axioms VasiuICM.scalarExtensionTargetModule
-#check VasiuICM.scalarExtensionTarget_smul
-#print axioms VasiuICM.scalarExtensionTarget_smul
-#check VasiuICM.scalarExtensionTarget_balance
-#print axioms VasiuICM.scalarExtensionTarget_balance
-#check VasiuICM.scalarExtensionTarget_cyclicAnnihilator
-#print axioms VasiuICM.scalarExtensionTarget_cyclicAnnihilator

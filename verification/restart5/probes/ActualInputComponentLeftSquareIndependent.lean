@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputComponentLeftSquare
-#check VasiuICM.TypedActualInputGlue.inputComponent_left_square
-#print axioms VasiuICM.TypedActualInputGlue.inputComponent_left_square

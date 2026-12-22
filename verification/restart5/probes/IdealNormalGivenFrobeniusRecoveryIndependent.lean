@@ -1,5 +1,0 @@
-import RequestProject.Reuse.IdealNormalGivenFrobeniusRecovery
-#check VasiuICM.idealNormalScalarElement_split
-#print axioms VasiuICM.idealNormalScalarElement_split
-#check VasiuICM.idealNormalGivenRepresentation_recover_frobenius
-#print axioms VasiuICM.idealNormalGivenRepresentation_recover_frobenius

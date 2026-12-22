@@ -1,6 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicIntrinsicTorsion
-#print axioms VasiuICM.WeierstrassCubic.projectiveMultiplicationBy
-#print axioms VasiuICM.WeierstrassCubic.projectiveTorsionScheme
-#print axioms VasiuICM.WeierstrassCubic.projectiveTorsionScheme_carrier
-#print axioms VasiuICM.WeierstrassCubic.projectiveTorsionInclusion_multiplication
-#print axioms VasiuICM.WeierstrassCubic.projectiveTorsionInclusion_isClosedImmersion

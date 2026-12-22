@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationRelativeCokernelZero
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationRelativeCokernel_subsingleton
-#print axioms VasiuICM.wittCharPUnitizationRelativeCokernel_subsingleton

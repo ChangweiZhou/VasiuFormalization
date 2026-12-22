@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittFinTwoWeakWindowCrossFamilyNaturality
-set_option pp.universes true in
-#check VasiuICM.wittFinTwoWeakWindow_validFamilies_exists_naturalComparison
-#print axioms VasiuICM.wittFinTwoWeakWindow_validFamilies_exists_naturalComparison

@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittUnitOfGhostUnits
-#check VasiuICM.wittUnit_of_ghost_units
-#print axioms VasiuICM.wittUnit_of_ghost_units
-#check VasiuICM.wittUnit_iff_ghost_units
-#print axioms VasiuICM.wittUnit_iff_ghost_units

@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.ActualInputComparisonPatchCartesian
-#check VasiuICM.TypedActualInputGlue.inputPatchOriginalGroup_isPullback
-#print axioms VasiuICM.TypedActualInputGlue.inputPatchOriginalGroup_isPullback
-#check VasiuICM.TypedActualInputGlue.inputOriginalToFullGroup_isPullback
-#print axioms VasiuICM.TypedActualInputGlue.inputOriginalToFullGroup_isPullback

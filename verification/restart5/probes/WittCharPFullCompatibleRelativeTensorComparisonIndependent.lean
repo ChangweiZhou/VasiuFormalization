@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPFullCompatibleRelativeTensorComparison
-set_option pp.universes true
-#check @VasiuICM.wittCharPFullCompatibleRelativeTensorMap_comparison
-#print axioms VasiuICM.wittCharPFullCompatibleRelativeTensorMap_comparison

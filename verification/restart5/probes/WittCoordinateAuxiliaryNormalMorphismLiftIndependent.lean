@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinateAuxiliaryNormalMorphismLift
-#check VasiuICM.wittCoordinateAuxiliaryNormal_morphism_exists_lift
-#print axioms VasiuICM.wittCoordinateAuxiliaryNormal_morphism_exists_lift

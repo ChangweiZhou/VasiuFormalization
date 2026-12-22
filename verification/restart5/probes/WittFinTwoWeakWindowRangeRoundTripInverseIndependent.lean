@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittFinTwoWeakWindowRangeRoundTripInverse
-set_option pp.universes true in
-#check VasiuICM.wittFinTwoWeakWindow_exists_rangeRoundTripInverse
-#print axioms VasiuICM.wittFinTwoWeakWindow_exists_rangeRoundTripInverse

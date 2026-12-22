@@ -1,3 +1,0 @@
-# M1551 — Constructed principal Breuil operator pair
-
-From actual principal normal operators and a finite basis, construct phi and psi using the inverse divided-map linearization and coordinate diagonal maps. Both products are E times identity; phi is injective, E annihilates its actual cokernel, and literal Q-coordinate inclusion is read back. Four independent universes. Named/public standard axioms and unchanged full-Type consumer passed; prior quotient API failure retained privately. This is the forward principal-window construction, not group association, reverse classification, or a p-power isogeny cokernel.

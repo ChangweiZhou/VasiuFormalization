@@ -1,3 +1,0 @@
-# M1844 — Actual theta nil-functor natural isomorphism
-
-The actual chosen theta additive equivalences assemble a natural isomorphism from the genuine test-twist precomposition of the original nil functor to the nil functor of the independently canonical restricted Frobenius window. Both functors and component maps are the existing actual constructions, with derived naturality. Three declarations/three gates and full component, inverse-law, naturality and isomorphism constructor consumers. Independent carrier and base universes are retained. Identification of the induced test Frobenius with the V-window map remains separate, as do p-divisibility and geometry. Private beyond fixed publication cutoff M1834.

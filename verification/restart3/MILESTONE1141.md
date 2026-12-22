@@ -1,7 +1,0 @@
-# M1141 — Actual positive-diagonal scheme morphism from original trace coordinates
-
-The unconditional original-function-field target equation from M1140 now produces an actual generic map to the target ORIGINAL period model. Its structural scalar square is proved for the original function-field constant map. Original smooth-curve/proper-target extension produces an actual over-ℂ scheme morphism model J → model dτ retaining the exact generic finite-trace formula, for every d>0.
-
-No target equation/algebraicity/comparison premise is added to the final theorem. The reusable coordinate-extension helper is conditional only as a helper; the actual period endpoint discharges its equation with the checked producer. Generic regular-open readback is available in that helper. The final extension endpoint is probe-only, with standard axioms; its original-field equation and reusable helper have necessary importer receipts. All accepted source hashes match successful immutable fixed-cap checks; no failed candidates or compiled artifacts included.
-
-Pointedness, actual pointwise period comparison everywhere, native group law, degree/kernel and analytic Hecke/right-action convention remain separate genuine obligations. A regular origin-local formula is being built; no dense-point shortcut to zero is asserted. No healthy-regular EP, canonical descent/reciprocity, M1 or Target M completion is claimed. TASK_STATE records this checked scope and preserves history.

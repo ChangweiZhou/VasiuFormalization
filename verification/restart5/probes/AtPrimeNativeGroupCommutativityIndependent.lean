@@ -1,5 +1,0 @@
-import RequestProject.Reuse.AtPrimeNativeGroupCommutativity
-#check VasiuICM.atPrimeNativeGroup_swap_restriction
-#print axioms VasiuICM.atPrimeNativeGroup_swap_restriction
-#check VasiuICM.atPrimeNativeGroup_mul_comm
-#print axioms VasiuICM.atPrimeNativeGroup_mul_comm

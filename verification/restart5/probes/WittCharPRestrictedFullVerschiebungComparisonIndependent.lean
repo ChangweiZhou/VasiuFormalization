@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPRestrictedFullVerschiebungComparison
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalFullWittVerschiebung_one_tmul
-#print axioms VasiuICM.wittCharPOriginalFullWittVerschiebung_one_tmul

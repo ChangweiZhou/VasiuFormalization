@@ -1,7 +1,0 @@
-'VasiuICM.StandardModularIntegralAdjointQuotient.span_one_c_eq_top' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.StandardModularIntegralAdjointQuotient.isIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.StandardModularIntegralAdjointQuotient.adjoint_universal_property_ring' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

@@ -1,2 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteSchemeTripleCycleThree
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleCycleIso_three

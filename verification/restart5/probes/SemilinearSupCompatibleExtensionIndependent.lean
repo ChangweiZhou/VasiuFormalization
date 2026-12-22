@@ -1,9 +1,0 @@
-import RequestProject.Reuse.SemilinearSupCompatibleExtension
-#check VasiuICM.semilinearSupCompatiblePair
-#print axioms VasiuICM.semilinearSupCompatiblePair
-#check VasiuICM.semilinearSupCompatiblePair_kernel
-#print axioms VasiuICM.semilinearSupCompatiblePair_kernel
-#check VasiuICM.semilinearSupCompatibleExtension
-#print axioms VasiuICM.semilinearSupCompatibleExtension
-#check VasiuICM.semilinearSupCompatibleExtension_add
-#print axioms VasiuICM.semilinearSupCompatibleExtension_add

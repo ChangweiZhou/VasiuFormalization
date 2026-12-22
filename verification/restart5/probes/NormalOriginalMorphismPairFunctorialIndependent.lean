@@ -1,5 +1,0 @@
-import RequestProject.Reuse.NormalOriginalMorphismPairFunctorial
-#check VasiuICM.normalOriginalMorphismPair_identity
-#print axioms VasiuICM.normalOriginalMorphismPair_identity
-#check VasiuICM.normalOriginalMorphismPair_composition
-#print axioms VasiuICM.normalOriginalMorphismPair_composition

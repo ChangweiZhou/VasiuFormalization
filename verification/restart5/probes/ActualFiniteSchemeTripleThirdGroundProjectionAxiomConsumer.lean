@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteSchemeTripleThirdGroundProjection
-
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleThirdOriginalMap_ground

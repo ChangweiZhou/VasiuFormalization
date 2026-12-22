@@ -1,5 +1,0 @@
-import RequestProject.Verified.FppfMorphismDescent
-
-#print axioms VasiuICM.FpqcDescent.exists_affine_refinement_of_fppf
-#print axioms VasiuICM.FpqcDescent.exists_descent_of_fppf_of_isAffine
-#print axioms VasiuICM.FpqcDescent.exists_descent_of_fppf

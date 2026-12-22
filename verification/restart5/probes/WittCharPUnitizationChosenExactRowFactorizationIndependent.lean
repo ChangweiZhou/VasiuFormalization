@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationChosenExactRowFactorization
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationChosenExactRow_factorization
-#print axioms VasiuICM.wittCharPUnitizationChosenExactRow_factorization

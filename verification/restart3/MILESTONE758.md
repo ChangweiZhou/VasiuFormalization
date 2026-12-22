@@ -1,7 +1,0 @@
-# M758 — Proof-preserving repair of incompatible lowering theorem names
-
-The original general scheme-test lowering theorem is renamed `IsDrinfeldBasisOver.lower_schemeTest`; its sole existing call in IntrinsicDrinfeldLevelForget is updated. Exact byte comparison verifies that the theorem signature, proof body and all hypotheses are unchanged except this declaration/call name; axiom-print commands are appended. The earlier identity-test Vasiu `lower` API remains unchanged, including its genuine lower-level-one support. The two different signatures are not substituted for each other.
-
-Replacement probes checked exit 0: IntrinsicDrinfeldLevelLoweringSchemeTest V1 5.42 s (production 7.85 s); IntrinsicDrinfeldLevelForgetSchemeTest V1 18.64 s (production 17.55 s). All 12 transitive dependents in the two exact live importer cones StandardModularUniversalDrinfeldEtaleTower and OriginalPrescribedDrinfeldBasisClassifier were forcibly rechecked successfully, preserving old receipts first. This is not a repository rebuild. Original source bytes, rename verification, original receipts, new exact receipts and the bounded dependency inventory are retained.
-
-All checks use unchanged 180-second, 200000-heartbeat, 20000-synthesis-heartbeat, 6500-MB, one-worker limits. The repaired original-D open-cut probe has also passed, but its production importer and joint geometric-point join are separate pending checks and excluded here. No theorem hypotheses weakened, no native m=1 result removed, and no full-source or healthy-extension conclusion inferred.

@@ -1,7 +1,0 @@
-'VasiuICM.ProEtale.VasiuProEtaleCoverData.formallyEtale_appTop_of_finiteStages' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.ProEtale.FiniteTransitionProEtaleCoverData.formallyEtale_appTop_baseChange' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.FiniteLevel.proj_formallyEtale_appTop_affineChart' depends on axioms: [propext, Classical.choice, Quot.sound]

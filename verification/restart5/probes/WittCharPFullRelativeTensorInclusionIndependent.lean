@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPFullRelativeTensorInclusion
-set_option pp.universes true
-#check @VasiuICM.wittCharPFullRelativeTensorInclusion
-#print axioms VasiuICM.wittCharPFullRelativeTensorInclusion
-#check @VasiuICM.wittCharPFullRelativeTensorInclusion_tmul
-#print axioms VasiuICM.wittCharPFullRelativeTensorInclusion_tmul
-#check @VasiuICM.wittCharPFullRelativeTensorInclusion_injective
-#print axioms VasiuICM.wittCharPFullRelativeTensorInclusion_injective

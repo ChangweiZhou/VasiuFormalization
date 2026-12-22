@@ -1,9 +1,0 @@
-'VasiuICM.TwoPatchGroupReflection.Readback.targetLiftOfEq_isPullback' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.TwoPatchGroupReflection.Readback.targetLiftOfEqMap_epi' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.TwoPatchGroupReflection.Readback.targetLiftOfEqPair_epi' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

@@ -1,9 +1,0 @@
-import RequestProject.Reuse.WittKappaRestrictedSubring
-#check VasiuICM.wittFinTwoRestrictedSubring
-#print axioms VasiuICM.wittFinTwoRestrictedSubring
-#check VasiuICM.wittFinTwoRestrictedKappa
-#print axioms VasiuICM.wittFinTwoRestrictedKappa
-#check VasiuICM.wittFinTwoRestrictedKappa_coe
-#print axioms VasiuICM.wittFinTwoRestrictedKappa_coe
-#check VasiuICM.wittFinTwoRestrictedSubring_section_independent
-#print axioms VasiuICM.wittFinTwoRestrictedSubring_section_independent

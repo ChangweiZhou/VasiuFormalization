@@ -1,5 +1,0 @@
-import RequestProject.Reuse.NormalOriginalSourceMorphismReduction
-#check VasiuICM.normalOriginalSourceMorphismReduction
-#print axioms VasiuICM.normalOriginalSourceMorphismReduction
-#check VasiuICM.normalOriginalSourceMorphismReduction_readback
-#print axioms VasiuICM.normalOriginalSourceMorphismReduction_readback

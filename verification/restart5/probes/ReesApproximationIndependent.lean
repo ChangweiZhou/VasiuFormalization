@@ -1,5 +1,0 @@
-import RequestProject.Reuse.NYLLCompletion.ReesApproximation
-#check AdicCompletion.NoetherianCriterion.residualRees_isNoetherianRing
-#print axioms AdicCompletion.NoetherianCriterion.residualRees_isNoetherianRing
-#check AdicCompletion.NoetherianCriterion.exists_finite_approximation
-#print axioms AdicCompletion.NoetherianCriterion.exists_finite_approximation

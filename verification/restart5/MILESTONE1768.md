@@ -1,3 +1,0 @@
-# M1768 — Actual full finite-support relative differential comparison
-
-The independent full-B divided operator minus literal inclusion is realized on the actual full relative Hodge domain in the flattened ambient module. Its finite-support range is proved using the independent ambient comparison square, actual E/E_Q and restricted relative differential readback. AdditiveRangeLift through the injective literal flattened inclusion defines the full relative differential, with exact ambient readback; E delta_restricted = delta_full E_Q is then derived. Nine declarations/twelve gates. The full differential is not defined by conjugation. No full-Witt kernel identification, hat removal, cokernel/naturality or purity claim in this boundary. Private beyond M1686.

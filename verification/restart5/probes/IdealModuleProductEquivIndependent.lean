@@ -1,5 +1,0 @@
-import RequestProject.Reuse.IdealModuleProductEquiv
-#check VasiuICM.idealModuleProduct_map_le
-#print axioms VasiuICM.idealModuleProduct_map_le
-#check VasiuICM.idealModuleProduct_equiv_map
-#print axioms VasiuICM.idealModuleProduct_equiv_map

@@ -1,9 +1,0 @@
-import RequestProject.Reuse.MonicIntegerEtaleResiduePoint
-#check VasiuICM.monicIntegerEtaleResiduePrime_isMaximal
-#print axioms VasiuICM.monicIntegerEtaleResiduePrime_isMaximal
-#check VasiuICM.monicIntegerEtaleResidueQuotientEquiv
-#print axioms VasiuICM.monicIntegerEtaleResidueQuotientEquiv
-#check VasiuICM.monicIntegerEtaleResidueQuotientEquiv_mk
-#print axioms VasiuICM.monicIntegerEtaleResidueQuotientEquiv_mk
-#check VasiuICM.monicIntegerEtaleResiduePrime_contains_prime
-#print axioms VasiuICM.monicIntegerEtaleResiduePrime_contains_prime

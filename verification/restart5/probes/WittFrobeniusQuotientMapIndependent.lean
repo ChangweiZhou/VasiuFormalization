@@ -1,9 +1,0 @@
-import RequestProject.Reuse.WittFrobeniusQuotientMap
-#check VasiuICM.wittFinTwoFullWittKappa
-#print axioms VasiuICM.wittFinTwoFullWittKappa
-#check VasiuICM.wittFinTwoFullWittKappa_coeff_zero
-#print axioms VasiuICM.wittFinTwoFullWittKappa_coeff_zero
-#check VasiuICM.wittFinTwoFullWittKappa_frobenius
-#print axioms VasiuICM.wittFinTwoFullWittKappa_frobenius
-#check VasiuICM.wittFinTwoFullWittKappa_ideal
-#print axioms VasiuICM.wittFinTwoFullWittKappa_ideal

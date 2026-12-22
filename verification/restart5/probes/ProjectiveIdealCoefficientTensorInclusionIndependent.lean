@@ -1,4 +1,0 @@
-import RequestProject.Reuse.ProjectiveIdealCoefficientTensorInclusion
-set_option pp.universes true
-#check @VasiuICM.projectiveIdealCoefficientTensorInclusion_injective
-#print axioms VasiuICM.projectiveIdealCoefficientTensorInclusion_injective

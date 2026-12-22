@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetStepKernelRestricted
-#check VasiuICM.wittFiniteTargetStepKernelToFull
-#print axioms VasiuICM.wittFiniteTargetStepKernelToFull
-#check VasiuICM.wittFiniteTargetStepKernel_restricted
-#print axioms VasiuICM.wittFiniteTargetStepKernel_restricted

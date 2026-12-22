@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicAffineRegularity
-#print axioms VasiuICM.WeierstrassCubic.affineCoordinateRing_free_over_polynomial
-#print axioms VasiuICM.WeierstrassCubic.affineX_sub_base_isRegular
-#print axioms VasiuICM.WeierstrassCubic.affineX_sub_base_localization_injective
-#print axioms VasiuICM.WeierstrassCubic.affineCoordinateRing_flat_over_base

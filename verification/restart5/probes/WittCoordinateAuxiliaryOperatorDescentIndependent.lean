@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinateAuxiliaryOperatorDescent
-#check VasiuICM.wittCoordinateAuxiliaryNormal_exists_operator_descent
-#print axioms VasiuICM.wittCoordinateAuxiliaryNormal_exists_operator_descent

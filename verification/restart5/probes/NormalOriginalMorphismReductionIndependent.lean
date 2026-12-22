@@ -1,3 +1,0 @@
-import RequestProject.Reuse.NormalOriginalMorphismReduction
-#check VasiuICM.normalOriginalMorphismReduction_iff
-#print axioms VasiuICM.normalOriginalMorphismReduction_iff

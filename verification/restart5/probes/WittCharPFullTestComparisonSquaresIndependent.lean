@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPFullTestComparisonSquares
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalFullTestComparisonMaps_operators
-#print axioms VasiuICM.wittCharPOriginalFullTestComparisonMaps_operators

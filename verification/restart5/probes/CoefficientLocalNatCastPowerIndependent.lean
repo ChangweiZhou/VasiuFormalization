@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.CoefficientLocalNatCastPower
-#check VasiuICM.StandardModularIntegralLevelThree.coefficientLocal_natCast_not_mem_pow
-#print axioms VasiuICM.StandardModularIntegralLevelThree.coefficientLocal_natCast_not_mem_pow

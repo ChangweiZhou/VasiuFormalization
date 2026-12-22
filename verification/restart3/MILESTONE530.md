@@ -1,5 +1,0 @@
-# M530 — Actual arbitrary residual marking lattice congruences
-
-Represented arbitrary residual matrix entries by their canonical integer values and proved that both actual residual marked points are the corresponding literal third-period columns. No invertible integral lift of a residual matrix is asserted or assumed. Equality of actual residual classifiers then constructs the same variable change C from both chosen classifier specifications and proves the two exact scaled marked-column lattice congruences.
-
-Only the exact one-root ResidualPeriodMarking dependency was restored and checked12.87 seconds. Columns candidate11.82/importer11.72 and equality-congruence candidate11.49/importer8.55 passed with standard axioms under fixed limits. This extends beyond standard marking without adding a comparison premise; residual matrix/Hodge action and full adelic quotient conventions still require their joins. Checked locally only; publication blocked pending fresh approval. No remote retry or compiled artifacts.

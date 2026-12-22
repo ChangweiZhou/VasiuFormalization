@@ -1,4 +1,0 @@
-import RequestProject.Reuse.BreuilPairInverseComparison
-set_option pp.universes true in
-#check VasiuICM.breuilPair_inverseComparison
-#print axioms VasiuICM.breuilPair_inverseComparison

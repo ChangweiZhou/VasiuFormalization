@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittEtaleCompletedInjection
-#check VasiuICM.wittEtaleCompletedMap_injective
-#print axioms VasiuICM.wittEtaleCompletedMap_injective

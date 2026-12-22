@@ -1,2 +1,0 @@
-import RequestProject.Vasiu.ActualLocalizedTriplePullback
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageTriple_isPullback

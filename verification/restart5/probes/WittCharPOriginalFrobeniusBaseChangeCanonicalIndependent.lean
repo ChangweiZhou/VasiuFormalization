@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalFrobeniusBaseChangeCanonical
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalFrobeniusBaseChangeOperators
-#print axioms VasiuICM.wittCharPOriginalFrobeniusBaseChangeOperators
-#check @VasiuICM.wittCharPOriginalFrobeniusBaseChangeOperators_spec
-#print axioms VasiuICM.wittCharPOriginalFrobeniusBaseChangeOperators_spec
-#check @VasiuICM.wittCharPOriginalFrobeniusBaseChangeOperators_unique
-#print axioms VasiuICM.wittCharPOriginalFrobeniusBaseChangeOperators_unique

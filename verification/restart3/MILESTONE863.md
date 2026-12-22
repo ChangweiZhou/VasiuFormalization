@@ -1,5 +1,0 @@
-# M863 — Actual global cyclic kernel-pair graph isomorphism
-
-The kernel pair of the same constructed global cyclic quotient is identified scheme-theoretically with the coproduct of its original inverse-labelled cyclic translation graphs. Actual chart fibre-product maps are open immersions; their joint coverage is derived from the exact chart preimages. Local graph coverage and disjointness are transported through these open immersions, not through an invalid point-pair injectivity shortcut. Finite étaleness then identifies the global graph coproduct with the entire fibre product.
-
-All native charts, local graphs, coverage, disjointness and finite-étale properties are produced from the original elliptic curve/full level-n basis/unit-n data. No global kernel relation or graph isomorphism is supplied. Final native quotient-group and separated-target applications, smoothness/properness/ellipticity and isogeny/adelic-action conclusions remain separate. Exact successful fixed-cap sources/importers only.

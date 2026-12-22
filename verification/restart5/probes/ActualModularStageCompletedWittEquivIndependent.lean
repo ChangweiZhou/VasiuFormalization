@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualModularStageCompletedWittEquiv
-#check VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_completedWittEquiv
-#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_completedWittEquiv

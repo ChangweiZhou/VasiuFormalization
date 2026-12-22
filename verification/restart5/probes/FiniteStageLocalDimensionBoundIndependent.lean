@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.FiniteStageLocalDimensionBound
-#check VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_dimension_le_two
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_dimension_le_two

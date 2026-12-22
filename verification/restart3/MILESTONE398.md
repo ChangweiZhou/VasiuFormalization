@@ -1,7 +1,0 @@
-# M398 — Actual original-family overlap isomorphism
-
-Two pointed native coefficient models of the SAME original family now produce an actual overlap isomorphism by composing their checked coefficient-restriction isomorphisms through the original direct base change. The genuine equality of overlap base maps gives the canonical middle comparison. Exact over-base, original identity, and uniform original-section readbacks are proved (6.04s, standard axioms). No overlap isomorphism is supplied as a premise. The uniform section clause still requires the corresponding literal native coefficient section laws; the specific marked P/Q application and classifier descent remain pending.
-
-The pending P0 TotallyRealSourceField dependency now uses explicit named imports while retaining its exact declarations, and both historical source-local instance-heartbeat settings were lowered from200000 to20000. Exact probe18.72s and module19.29s passed, standard axioms; original higher-cap and intermediate lowered bytes are preserved. The nine named Mathlib import roots required734 missing official cached outputs, restored from verified local archives with no compiler invocation or aggregate Mathlib-root build. No cached binaries are published. This dependency recovery is not the actual live consumer migration.
-
-Native intrinsic marking checking continues; the final original local marked presentation, marked overlap/classifier assembly, source construction and healthy-regular extension are not claimed complete. Fixed limits remain unchanged; failed candidates excluded.

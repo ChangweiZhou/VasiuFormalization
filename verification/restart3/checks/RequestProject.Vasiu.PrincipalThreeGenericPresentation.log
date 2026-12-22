@@ -1,9 +1,0 @@
-'VasiuICM.StandardModularGenericMapPackageCore.principalThreeGenericPresentation' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.StandardModularGenericMapPackageCore.PrincipalThreeGenericPresentation.projection_commutes' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.StandardModularGenericMapPackageCore.principalThreeGenericPresentation_adjointObject' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

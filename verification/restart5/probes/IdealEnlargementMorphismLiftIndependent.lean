@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealEnlargementMorphismLift
-#check VasiuICM.idealEnlargement_morphism_existsUnique
-#print axioms VasiuICM.idealEnlargement_morphism_existsUnique

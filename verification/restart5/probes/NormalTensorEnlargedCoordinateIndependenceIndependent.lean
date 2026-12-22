@@ -1,4 +1,0 @@
-import RequestProject.Reuse.NormalTensorEnlargedCoordinateIndependence
-set_option pp.universes true
-#check @VasiuICM.normalTensorEnlargedOperators_coordinate_independent
-#print axioms VasiuICM.normalTensorEnlargedOperators_coordinate_independent

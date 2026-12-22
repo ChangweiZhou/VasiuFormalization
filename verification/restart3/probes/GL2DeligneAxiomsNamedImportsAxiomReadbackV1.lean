@@ -1,8 +1,0 @@
-import RequestProject.Vasiu.GL2DeligneAxioms
-
-#print axioms VasiuICM.GL2DeligneAxioms.J_deligneHodgeCondition
-#print axioms VasiuICM.GL2DeligneAxioms.J_isCartanInvolution
-#print axioms VasiuICM.GL2DeligneAxioms.scalarComplexStructure_not_isCartanInvolution
-#print axioms VasiuICM.GL2DeligneAxioms.sl2Q_ideal_eq_bot_or_top
-#print axioms VasiuICM.GL2DeligneAxioms.sl2Q_non_abelian
-#print axioms VasiuICM.GL2DeligneAxioms.hasNoCompactRationalFactor

@@ -1,4 +1,0 @@
-import RequestProject.Reuse.AwayLocalizedSurjectionCokernelTorsion
-set_option pp.universes true in
-#check VasiuICM.awayLocalizedSurjection_exists_cokernelPowerTorsion
-#print axioms VasiuICM.awayLocalizedSurjection_exists_cokernelPowerTorsion

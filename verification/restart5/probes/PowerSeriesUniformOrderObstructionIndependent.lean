@@ -1,3 +1,0 @@
-import RequestProject.Reuse.PowerSeriesUniformOrderObstruction
-#check VasiuICM.powerSeries_uniformOrder_image_obstruction
-#print axioms VasiuICM.powerSeries_uniformOrder_image_obstruction

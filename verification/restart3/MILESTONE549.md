@@ -1,7 +1,0 @@
-# M549 — Genuine actual S-Hecke certificate at production level three
-
-Produced actualModularCoverSwapHecke, filling the native CanonicalModelHeckeEquivariance interface for the existing actual modular boundary, exact cover index, constructed original uniformization and actual integral S element. The algebraic map is the concrete coordinate involution over the actual arithmetic base; the point square is proved from the actual period classifier. The target uniformization is only equality-transport of the SAME original certificate along the proved conjugate-level equality, never defined to force equivariance.
-
-The exact normalized level, native Spec(sigma) arithmetic map, unchanged representative readbacks and arithmetic S square are all checked inputs. Equality-transport helpers retain explicit square premises; the final concrete theorem discharges them. Final candidate13.94s, standard axioms; exact successful source/importer receipts accompany all used modules. Local failed normalization/sigma/cast draft variants are excluded. Fixed caps unchanged.
-
-This proves one genuine S self-correspondence, not an all-level Hecke system. Unmodified D comparison, arithmetic reciprocity/canonical descent, full source/tower construction and actual healthy-regular extension are not asserted. Checked locally only; publication blocked pending fresh approval, no remote retry or compiled artifacts.

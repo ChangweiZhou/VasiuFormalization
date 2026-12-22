@@ -1,9 +1,0 @@
-import RequestProject.Reuse.WittCoordinateQuotientFrameProjection
-#check VasiuICM.wittCoordinateQuotientIdealElement
-#print axioms VasiuICM.wittCoordinateQuotientIdealElement
-#check VasiuICM.wittCoordinateQuotientIdealElement_coe
-#print axioms VasiuICM.wittCoordinateQuotientIdealElement_coe
-#check VasiuICM.wittCoordinateQuotientFrame_projection_divided
-#print axioms VasiuICM.wittCoordinateQuotientFrame_projection_divided
-#check VasiuICM.wittCoordinateQuotientFrame_projection_frobenius
-#print axioms VasiuICM.wittCoordinateQuotientFrame_projection_frobenius

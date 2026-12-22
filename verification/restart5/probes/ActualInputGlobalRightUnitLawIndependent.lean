@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputGlobalRightUnitLaw
-#check VasiuICM.TypedActualInputGlue.inputGlobalRightUnit
-#print axioms VasiuICM.TypedActualInputGlue.inputGlobalRightUnit

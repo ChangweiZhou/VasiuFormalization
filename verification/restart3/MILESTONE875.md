@@ -1,5 +1,0 @@
-# M875 — Produced cyclic dual multiplication map and native group homomorphism
-
-Multiplication by n on the original cubic is proved invariant under the actual cyclic translation action. The actual finite-etale-surjective global quotient and its produced kernel-pair graphs then give a unique descended morphism from the SAME quotient back to the original cubic. Both composites with the literal quotient map equal multiplication by n on their respective native group schemes, and the ground triangle is proved. Native group-hom cancellation along the actual covering product yields the descended map's group-hom structure.
-
-No dual morphism, factorization, quotient group or supplied invariance is assumed. The original ellipticity, invertible n, n≥2 and full-basis hypotheses remain. Target smoothness/ellipticity, dual finiteness/etaleness and full adelic-action assembly are separate: a composition's finiteness is not used backwards through an incorrectly oriented API. Only exact successful fixed-cap probes and importers are eligible; failed drafts excluded.

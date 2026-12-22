@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalCanonicalCoordinates
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalCanonicalTestMaps_eq_normalTargetChange
-#print axioms VasiuICM.wittCharPOriginalCanonicalTestMaps_eq_normalTargetChange
-#check @VasiuICM.wittCharPOriginalCanonicalTestMaps_coordinates
-#print axioms VasiuICM.wittCharPOriginalCanonicalTestMaps_coordinates

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetFeedbackIdentification
-#check VasiuICM.wittFiniteTargetFeedback_identification
-#print axioms VasiuICM.wittFiniteTargetFeedback_identification

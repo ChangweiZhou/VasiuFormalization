@@ -1,5 +1,0 @@
-# M772 — Actual integral principal readbacks and reduction-kernel identities
-
-The native integral inverse-pair neighborhood refinement and both principal matrix-coordinate readbacks are proved for the existing represented away-from-p GL2 topology/scalars. Separately, actual reduction-kernel matrices fix lowered sections on arbitrary test schemes, and the geometric residual change matrix reduces to identity when the lowered full bases agree. No scheme torsor is inferred from geometric points alone.
-
-Successful probes/importers: AwayIntegralInversePairNeighborhood V2 14.03s/11.86s; AwayIntegralPrincipalCongruenceReadback V1 6.97s/8.16s; DrinfeldReductionKernelSectionReadback V2 6.54s/4.60s; GeometricResidualMatrixLowerIdentity V1 7.87s/7.21s. Exact hashes/standard axioms and unchanged fixed 180s/200000 heartbeats/20000 synthesis/6500MB/single-worker caps. Failed inverse-pair V1 and self-classifier V1 excluded. Final compact-open cofinality, actual scheme torsor and full source/action/healthy extension remain separate.

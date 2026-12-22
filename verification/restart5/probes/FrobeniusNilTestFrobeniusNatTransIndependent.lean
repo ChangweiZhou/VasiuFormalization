@@ -1,6 +1,0 @@
-import RequestProject.Reuse.FrobeniusNilTestFrobeniusNatTrans
-set_option pp.universes true
-#check @VasiuFrobeniusNilTest.frobeniusNatTrans
-#print axioms VasiuFrobeniusNilTest.frobeniusNatTrans
-#check @VasiuFrobeniusNilTest.frobeniusNatTrans_app
-#print axioms VasiuFrobeniusNilTest.frobeniusNatTrans_app

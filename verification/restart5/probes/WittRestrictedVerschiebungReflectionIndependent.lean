@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittRestrictedVerschiebungReflection
-#check VasiuICM.wittSectionRestrictedSubring_verschiebung_reflect
-#print axioms VasiuICM.wittSectionRestrictedSubring_verschiebung_reflect

@@ -1,7 +1,0 @@
-# M396 — Direct original coefficient restriction and origin readbacks
-
-The constructed native coefficient restriction isomorphism now has a direct-original-family version along the literal composite coefficient/base map, using the actual iterated/direct pullback comparison (6.95s). Actual sections have direct/iterated lift equality (3.99s), and the same coefficient-restricted carrier isomorphism preserves the actual restricted canonical origin (3.74s). No arbitrary overlap isomorphism or section compatibility is smuggled into these conclusions.
-
-For the pending P0 dependency cone, GoodLattice's original source-local1.6m heartbeat setting was guarded before compilation and reduced to200000. Explicit named lattice/finite-product imports restore declarations previously obtained transitively from aggregate Mathlib; theorem bodies are unchanged. Exact candidate10.41s and module10.75s passed, standard axioms. Original higher-cap bytes, intermediate lowered bytes, and final hash/receipt provenance are all preserved. This does not complete P0 migration.
-
-The donor localization proof still requires an opaque-lemma split under fixed limits; failed split candidates are excluded. Native local marking, marked overlap/classifier assembly, actual modular source construction and healthy-regular extension remain open. No global build, resource increase, binaries or unfinished proof candidates are included.

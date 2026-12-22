@@ -1,5 +1,0 @@
-# M1212 — actual original-A triple maps and fpqc cancellation
-
-All three canonical q3 maps now share the literal original A restricted along the fixed parenthesized triple localization ((s a*s b)*s c). Their original-patch and ground projections are proved from the actual scalar triangles. The first q3 map is proved Cartesian and an epimorphism using actual fpqc projection, not an added hypothesis. All 15 modules have successful named exports and independent axiom checks under unchanged limits; actual declarations use only standard Lean axioms.
-
-Original R, A, U, common admissible index and both localization scalar legs are preserved. No assumption that arbitrary U is quasi-compact. This supplies the actual cancellation map for the upcoming triple cocycle, not that cocycle itself. Remaining: actual triple isomorphism readbacks/cocycle, group reflection, global gluing, all-U extension and universal purity. M1 and Target M remain incomplete. Logical predecessor M1211; remote M1155 unchanged, publication blocked. Checked-local/private backup only.

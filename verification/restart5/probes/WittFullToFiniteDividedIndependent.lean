@@ -1,7 +1,0 @@
-import RequestProject.Reuse.WittFullToFiniteDivided
-#check VasiuICM.wittFullToFiniteKernelMap
-#print axioms VasiuICM.wittFullToFiniteKernelMap
-#check VasiuICM.wittFullToFiniteKernelMap_coe
-#print axioms VasiuICM.wittFullToFiniteKernelMap_coe
-#check VasiuICM.wittFullToFiniteRestrictedMap_divided
-#print axioms VasiuICM.wittFullToFiniteRestrictedMap_divided

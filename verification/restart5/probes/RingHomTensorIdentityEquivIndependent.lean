@@ -1,8 +1,0 @@
-import RequestProject.Reuse.RingHomTensorIdentityEquiv
-set_option pp.universes true
-#check @VasiuICM.ringHomTensorIdentityEquiv
-#print axioms VasiuICM.ringHomTensorIdentityEquiv
-#check @VasiuICM.ringHomTensorIdentityEquiv_tmul
-#print axioms VasiuICM.ringHomTensorIdentityEquiv_tmul
-#check @VasiuICM.ringHomTensorIdentityEquiv_injective
-#print axioms VasiuICM.ringHomTensorIdentityEquiv_injective

@@ -1,9 +1,0 @@
-RequestProject/Foundations/FormallyEtaleColimit.lean:75:48: warning: This simp argument is unused:
-  Category.comp_id
-
-Hint: Omit it from the simp argument list.
-  simp only [Functor.const_obj_map,̵ ̵C̵a̵t̵e̵g̵o̵r̵y̵.̵c̵o̵m̵p̵_̵i̵d̵]
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-'VasiuICM.FormallyEtaleColimit.formallyEtale_of_isColimit' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.FormallyEtaleColimit.formallySmooth_of_isColimit' depends on axioms: [propext, Classical.choice, Quot.sound]

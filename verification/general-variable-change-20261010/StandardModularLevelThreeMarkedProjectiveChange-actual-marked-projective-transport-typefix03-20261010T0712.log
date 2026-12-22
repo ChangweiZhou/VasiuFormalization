@@ -1,5 +1,0 @@
-VasiuICM.StandardModularIntegralLevelThree.MarkedPresentation.firstSection_projectiveChangeIso.{u_1} {A : Type u_1}
-  [CommRing A] (P : VasiuICM.StandardModularIntegralLevelThree.MarkedPresentation A)
-  (v : WeierstrassCurve.VariableChange A) :
-  CategoryTheory.CategoryStruct.comp (P.variableChange v).firstSection (P.projectiveChangeIso v).hom = P.firstSection
-elapsed 4.741 seconds; user 3.739; system 1.001

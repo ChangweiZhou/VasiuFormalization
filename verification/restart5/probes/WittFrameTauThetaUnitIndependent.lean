@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFrameTauThetaUnit
-#check VasiuICM.wittFrameTauTheta_unit_constant
-#print axioms VasiuICM.wittFrameTauTheta_unit_constant
-#check VasiuICM.wittFrameTauTheta_exists_unit
-#print axioms VasiuICM.wittFrameTauTheta_exists_unit

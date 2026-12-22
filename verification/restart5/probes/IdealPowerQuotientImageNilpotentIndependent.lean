@@ -1,5 +1,0 @@
-import RequestProject.Reuse.IdealPowerQuotientImageNilpotent
-#check VasiuICM.idealPowerQuotient_image_pow_zero
-#print axioms VasiuICM.idealPowerQuotient_image_pow_zero
-#check VasiuICM.idealPowerQuotientStep_kernel_le_image
-#print axioms VasiuICM.idealPowerQuotientStep_kernel_le_image

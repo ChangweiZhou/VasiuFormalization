@@ -1,6 +1,0 @@
-import RequestProject.Verified.NilpotentConjugationLinearization
-
-#print axioms VasiuICM.oneAddUnit
-#print axioms VasiuICM.nilpotent_conjugation_linearization_unit
-#print axioms VasiuICM.nilpotent_conjugation_mapsTo_submodule
-#print axioms VasiuICM.quadratic_mem_nextLayer

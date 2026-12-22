@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealNormalRepresentationCorrection
-#check VasiuICM.idealNormalRepresentation_exists_correction
-#print axioms VasiuICM.idealNormalRepresentation_exists_correction

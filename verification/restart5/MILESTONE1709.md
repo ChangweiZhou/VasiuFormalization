@@ -1,3 +1,0 @@
-# M1709 — Canonical relative Hodge naturality
-
-The actual ideal-tensor Hodge preimage has an explicit native linear coordinate equivalence. The canonical ambient test map equals the normal-coordinate coefficient change, and the constructed ideal tensor/Hodge maps commute with actual canonical ambient and Hodge maps after inclusion. Generic Hodge surjectivity is derived from the two coefficient/intersection lift hypotheses. Common normal coordinates remain explicit for these generic/naturality statements; no map equality is assumed. Sixteen declarations, fifteen gates and independent review pass. Actual quotient lifts and full nilpotent differential induction remain separate. Private beyond M1686.

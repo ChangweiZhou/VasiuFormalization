@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittFinTwoBreuilCokernelResidueBasis
-set_option pp.universes true in
-#check VasiuICM.wittFinTwoBreuilCokernel_exists_nativeResidueBasis
-#print axioms VasiuICM.wittFinTwoBreuilCokernel_exists_nativeResidueBasis

@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetKappaMap
-#check VasiuICM.wittFiniteTargetKappaMap
-#print axioms VasiuICM.wittFiniteTargetKappaMap
-#check VasiuICM.wittFiniteTargetKappaMap_coe
-#print axioms VasiuICM.wittFiniteTargetKappaMap_coe

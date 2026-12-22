@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalCanonicalTestDividedGenerators
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalCanonicalTestDivided_hodge_tmul
-#print axioms VasiuICM.wittCharPOriginalCanonicalTestDivided_hodge_tmul
-#check @VasiuICM.wittCharPOriginalCanonicalTestDivided_ideal_tmul
-#print axioms VasiuICM.wittCharPOriginalCanonicalTestDivided_ideal_tmul

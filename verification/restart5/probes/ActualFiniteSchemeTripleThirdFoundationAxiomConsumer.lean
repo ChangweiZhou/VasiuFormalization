@@ -1,4 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteSchemeTripleThirdFoundation
-
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleThird_square
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleThirdOriginalMap

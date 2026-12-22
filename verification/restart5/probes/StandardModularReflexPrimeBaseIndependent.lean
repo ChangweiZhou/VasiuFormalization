@@ -1,4 +1,0 @@
-import RequestProject.Vasiu.StandardModularReflexPrimeBase
-#check VasiuICM.StandardModularIntegralComponentBase.modularBasePrimeRingEquiv
-#print axioms VasiuICM.ModularCurveLiteralSemantics.basePrime_eq_transport
-#print axioms VasiuICM.StandardModularIntegralComponentBase.modularBasePrimeRingEquiv

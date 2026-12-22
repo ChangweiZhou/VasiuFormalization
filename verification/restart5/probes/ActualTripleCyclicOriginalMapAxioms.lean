@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.ActualTripleCyclicOriginalMap
-#print axioms VasiuICM.ActualTripleSource.cycleOriginalMap
-#print axioms VasiuICM.ActualTripleSource.cycleOriginalMap_fst
-#print axioms VasiuICM.ActualTripleSource.cycleOriginalMap_snd
-#print axioms VasiuICM.ActualTripleSource.cycleOriginalMap_ground

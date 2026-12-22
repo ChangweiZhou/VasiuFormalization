@@ -1,9 +1,0 @@
-import RequestProject.Reuse.IdealNormalTargetRepresentation
-#check VasiuICM.idealNormalTargetRepresentation
-#print axioms VasiuICM.idealNormalTargetRepresentation
-#check VasiuICM.idealNormalTargetRepresentation_left
-#print axioms VasiuICM.idealNormalTargetRepresentation_left
-#check VasiuICM.idealNormalTargetRepresentation_right
-#print axioms VasiuICM.idealNormalTargetRepresentation_right
-#check VasiuICM.idealNormalTargetRepresentation_divided_expansion
-#print axioms VasiuICM.idealNormalTargetRepresentation_divided_expansion

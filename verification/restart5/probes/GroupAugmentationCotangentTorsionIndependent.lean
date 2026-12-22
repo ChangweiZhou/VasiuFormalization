@@ -1,4 +1,0 @@
-import RequestProject.Reuse.GroupAugmentationCotangentTorsion
-set_option pp.universes true in
-#check GoodReductionJacobian.RelativeGroupLaw.augmentationCotangent_nsmul_eq_zero_of_schemeNsmul_eq_zero
-#print axioms GoodReductionJacobian.RelativeGroupLaw.augmentationCotangent_nsmul_eq_zero_of_schemeNsmul_eq_zero

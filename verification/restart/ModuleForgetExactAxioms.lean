@@ -1,2 +1,0 @@
-import RequestProject.Vasiu.ModuleForgetExact
-#print axioms VasiuICM.moduleForget_preservesFiniteColimits

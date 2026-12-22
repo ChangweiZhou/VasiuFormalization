@@ -1,7 +1,0 @@
-import RequestProject.Reuse.WittCoordinateIntersectionDivided
-#check VasiuICM.wittCoordinateIntersection_coordinate_mem
-#print axioms VasiuICM.wittCoordinateIntersection_coordinate_mem
-#check VasiuICM.wittCoordinateIntersection_divided_mem
-#print axioms VasiuICM.wittCoordinateIntersection_divided_mem
-#check VasiuICM.wittCoordinateIntersection_divided_zero
-#print axioms VasiuICM.wittCoordinateIntersection_divided_zero

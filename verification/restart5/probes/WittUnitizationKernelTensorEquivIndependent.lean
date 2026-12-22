@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittUnitizationKernelTensorEquiv
-set_option pp.universes true
-#check @VasiuICM.wittUnitizationKernelTensorEquiv
-#print axioms VasiuICM.wittUnitizationKernelTensorEquiv
-#check @VasiuICM.wittUnitizationKernelTensorEquiv_tmul
-#print axioms VasiuICM.wittUnitizationKernelTensorEquiv_tmul

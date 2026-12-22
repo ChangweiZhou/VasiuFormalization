@@ -1,5 +1,0 @@
-import RequestProject.Reuse.FlatLocalNumericalRegularityTransfer
-#check VasiuICM.flatLocal_maximalIdeal_height
-#print axioms VasiuICM.flatLocal_maximalIdeal_height
-#check VasiuICM.flatLocal_generator_height_eq
-#print axioms VasiuICM.flatLocal_generator_height_eq

@@ -1,9 +1,0 @@
-import RequestProject.Reuse.WittCoordinateAuxiliaryFrame
-#check VasiuICM.wittCoordinateIdeal_le_jacobson
-#print axioms VasiuICM.wittCoordinateIdeal_le_jacobson
-#check VasiuICM.wittCoordinateAuxiliary_prime_le_jacobson
-#print axioms VasiuICM.wittCoordinateAuxiliary_prime_le_jacobson
-#check VasiuICM.wittCoordinateAuxiliaryDivided_span_range
-#print axioms VasiuICM.wittCoordinateAuxiliaryDivided_span_range
-#check VasiuICM.wittCoordinateAuxiliaryFrameData
-#print axioms VasiuICM.wittCoordinateAuxiliaryFrameData

@@ -1,8 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicOriginGeometry
-#print axioms VasiuICM.WeierstrassCubic.yOriginSection_preimage_affine_eq_bot
-#print axioms VasiuICM.WeierstrassCubic.isEmpty_of_origin_eq_affine
-#print axioms VasiuICM.WeierstrassCubic.origin_affine_hom_ext
-#print axioms VasiuICM.WeierstrassCubic.leftOriginPair_fst
-#print axioms VasiuICM.WeierstrassCubic.leftOriginPair_snd
-#print axioms VasiuICM.WeierstrassCubic.rightOriginPair_fst
-#print axioms VasiuICM.WeierstrassCubic.rightOriginPair_snd

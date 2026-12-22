@@ -1,2 +1,0 @@
-import RequestProject.Reuse.LiteralDiagonalBaseRestriction
-#print axioms VasiuICM.literalDiagonalBaseRestriction_identity

@@ -1,3 +1,0 @@
-# M1540 — Unique native identity lift
-
-Two independent universes. For an arbitrary original upper weak object with the full finite-projective, quotient-projective, ideal-action and generation hypotheses, the five-law lift predicate for native identity holds exactly for the literal original identity pair. Uniqueness is supplied internally by M1539; native identity laws reuse existing donors. Normal named/public standard-axiom and unchanged full-Type* consumer gates passed. One documented exact-basename suggestion exclusion; no theorem/action/cap change. Composition and group association remain separate.

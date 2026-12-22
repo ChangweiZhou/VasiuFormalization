@@ -1,8 +1,0 @@
-import RequestProject.External.FLT.PeriodPairUniformizationDefinitions
-
-#print axioms PeriodPair.weierstrassCurve_Δ
-#print axioms PeriodPair.equation_weierstrassP
-#print axioms PeriodPair.toPoint_zero
-#print axioms PeriodPair.jLattice_eq_c₄_pow_three_div_Δ
-#print axioms PeriodPair.linearIndependent_coe_upperHalfPlane_one
-#print axioms PeriodPair.scale_indep

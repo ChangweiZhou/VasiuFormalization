@@ -1,9 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicAtLeastOneAffineSymmetry
-#check VasiuICM.WeierstrassCubic.atLeastOneAffineSwap_sum
-#print axioms VasiuICM.WeierstrassCubic.projectivePairSwap_involutive
-#print axioms VasiuICM.WeierstrassCubic.firstProjectiveToSecond_inclusion
-#print axioms VasiuICM.WeierstrassCubic.atLeastOneAffineSwap
-#print axioms VasiuICM.WeierstrassCubic.atLeastOneAffineSwap_inclusion
-#print axioms VasiuICM.WeierstrassCubic.atLeastOneAffineSwap_involutive
-#print axioms VasiuICM.WeierstrassCubic.atLeastOneAffineSwapIso
-#print axioms VasiuICM.WeierstrassCubic.atLeastOneAffineSwap_sum

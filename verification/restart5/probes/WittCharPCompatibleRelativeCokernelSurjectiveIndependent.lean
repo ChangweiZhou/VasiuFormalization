@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPCompatibleRelativeCokernelSurjective
-set_option pp.universes true
-#check @VasiuICM.wittCharPCompatibleRelativeCokernelMap_surjective
-#print axioms VasiuICM.wittCharPCompatibleRelativeCokernelMap_surjective

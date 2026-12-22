@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputGlobalForwardGround
-#check VasiuICM.TypedActualInputGlue.inputGlobalForward_over
-#print axioms VasiuICM.TypedActualInputGlue.inputGlobalForward_over

@@ -1,9 +1,0 @@
-'GoodReductionJacobian.RelativeGroupLaw.evaluatedTranslationSourceRefinementIso_eq_composite' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'GoodReductionJacobian.RelativeGroupLaw.evaluatedTranslationTargetRefinementIso_eq_composite' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'GoodReductionJacobian.RelativeGroupLaw.translation_refinement_compatibility_app' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

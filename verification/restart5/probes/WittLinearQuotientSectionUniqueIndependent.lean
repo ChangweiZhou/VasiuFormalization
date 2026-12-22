@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittLinearQuotientSectionUnique
-#check VasiuICM.wittLinearQuotient_isNoetherianRing
-#print axioms VasiuICM.wittLinearQuotient_isNoetherianRing
-#check VasiuICM.wittLinearQuotientSection_unique
-#print axioms VasiuICM.wittLinearQuotientSection_unique

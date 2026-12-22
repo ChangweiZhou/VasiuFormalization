@@ -1,8 +1,0 @@
-VasiuICM.WeierstrassCubic.isUnit_tangent_denominator_of_disjoint_inverse.{u} {A : Type u} [CommRing A]
-  (W : WeierstrassCurve A) (f : VasiuICM.WeierstrassCubic.AffineCoordinateRing W →ₐ[A] A)
-  (hdis :
-    Disjoint (Set.range ⇑(VasiuICM.WeierstrassCubic.affineAlgSection W f))
-      (Set.range
-        ⇑(CategoryTheory.CategoryStruct.comp (VasiuICM.WeierstrassCubic.affineAlgSection W f)
-            (VasiuICM.WeierstrassCubic.projectiveNegation W)))) :
-  IsUnit (2 * f (VasiuICM.WeierstrassCubic.affineY W) + W.a₁ * f (VasiuICM.WeierstrassCubic.affineX W) + W.a₃)

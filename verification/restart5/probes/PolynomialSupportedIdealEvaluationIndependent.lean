@@ -1,3 +1,0 @@
-import RequestProject.Reuse.PolynomialSupportedIdealEvaluation
-#check VasiuICM.polynomial_supported_eval_mem_ideal_pow
-#print axioms VasiuICM.polynomial_supported_eval_mem_ideal_pow

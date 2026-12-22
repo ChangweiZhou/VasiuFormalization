@@ -1,9 +1,0 @@
-{
-  "source": "vasiu-rebuilt3-20261027/RequestProject/Conditional/SchemeNormalization.lean",
-  "original_copy": "source-drafts/p0-migration/source-review-provenance/SchemeNormalization.original.lean",
-  "original_sha256": "f9b02b2ec11a2686545eddbad5d4d2ebbe666c2991e4e05d8df6846dc2e6c43d",
-  "draft": "source-drafts/p0-migration/SchemeNormalizationFixedCapV1.lean",
-  "draft_sha256": "29b32e0d4f88aedb2abdd9219454c98ae6383c5b59dc34be2db7f73e514dd03b",
-  "change": "Only three scoped maxHeartbeats values lowered from 1000000 to 200000; all bodies/imports/statements unchanged",
-  "status": "source-only pending sole compiler; not applied"
-}

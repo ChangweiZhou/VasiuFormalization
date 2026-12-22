@@ -1,7 +1,0 @@
-{
-  "predecessor": "source-drafts/p0-migration/CorrectedHodgeCoverSourceDataFixedCapV1.lean",
-  "draft": "source-drafts/p0-migration/CorrectedHodgeCoverSourceDataFixedCapV2.lean",
-  "sha256": "260a156fd9f9c61c7013f008123f99fde13fa347dda47a473c17d0fef9a0fd7b",
-  "change": "Only represented satisfiability numeral proof by norm_num replaced by exact native Nat.prime_five; previous fixed caps retained; actual source hypotheses and guards unchanged",
-  "status": "source-only uncompiled"
-}

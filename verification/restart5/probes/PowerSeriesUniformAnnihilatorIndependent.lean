@@ -1,3 +1,0 @@
-import RequestProject.Reuse.PowerSeriesUniformAnnihilator
-#check VasiuICM.powerSeries_uniformAnnihilator_witness
-#print axioms VasiuICM.powerSeries_uniformAnnihilator_witness

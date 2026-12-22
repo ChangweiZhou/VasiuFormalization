@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualModularStageCompletionEtaleLocalPoint
-#check VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_etaleLocalPoint
-#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_etaleLocalPoint

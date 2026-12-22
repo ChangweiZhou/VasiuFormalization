@@ -1,4 +1,0 @@
-import RequestProject.Reuse.RingHomTensorMapIdealImage
-set_option pp.universes true
-#check @VasiuICM.ringHomTensorMap_range_le_ideal
-#print axioms VasiuICM.ringHomTensorMap_range_le_ideal

@@ -1,9 +1,0 @@
-{
-  "utc": "2026-11-04T15:21:54.995998+00:00",
-  "status": "Isolated named check stopped exit1 before elaboration: Lean chooses namespace root, missing unchanged import in sparse overlay. Not a theorem rejection.",
-  "repair": "Populate overlay with read-only symlinks for unchanged project artifacts; changed modules never symlinked.",
-  "links": 1271,
-  "caps_changed": false,
-  "source_or_proof_changed": false,
-  "retry": "not executed; await stopped source backup"
-}

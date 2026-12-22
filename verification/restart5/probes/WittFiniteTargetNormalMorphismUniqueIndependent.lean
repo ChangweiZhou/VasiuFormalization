@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetNormalMorphismUnique
-#check VasiuICM.wittFiniteTargetNormal_morphism_unique
-#print axioms VasiuICM.wittFiniteTargetNormal_morphism_unique

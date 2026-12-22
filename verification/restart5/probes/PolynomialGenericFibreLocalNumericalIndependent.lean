@@ -1,7 +1,0 @@
-import RequestProject.Reuse.PolynomialGenericFibreLocalNumerical
-#check VasiuICM.PolynomialGenericFibre.localPID_generator_height
-#print axioms VasiuICM.PolynomialGenericFibre.localPID_generator_height
-#check VasiuICM.PolynomialGenericFibre.genericFibreLocalEquiv
-#print axioms VasiuICM.PolynomialGenericFibre.genericFibreLocalEquiv
-#check VasiuICM.PolynomialGenericFibre.genericFibreLocal_generator_height
-#print axioms VasiuICM.PolynomialGenericFibre.genericFibreLocal_generator_height

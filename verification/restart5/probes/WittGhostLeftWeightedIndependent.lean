@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittGhostLeftWeighted
-#check VasiuICM.wittGhost_leftWeightedHomogeneous
-#print axioms VasiuICM.wittGhost_leftWeightedHomogeneous

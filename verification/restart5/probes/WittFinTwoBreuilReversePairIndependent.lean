@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittFinTwoBreuilReversePair
-set_option pp.universes true in
-#check VasiuICM.wittFinTwoBreuilCokernel_existsUnique_reversePair
-#print axioms VasiuICM.wittFinTwoBreuilCokernel_existsUnique_reversePair

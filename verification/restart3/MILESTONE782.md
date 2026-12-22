@@ -1,7 +1,0 @@
-# M782 — Actual compatible-kernel action on the same original limit
-
-The literal compatible residual kernel group now acts by actual base-preserving automorphisms on the SAME original affine Spec-colimit limit. Actual finite-stage maps and proved transition equivariance produce the diagram morphism; the existing genuine limit universal property produces the limit map. Identity, composition, literal stage-projection and coefficient-base readbacks are proved. Inversion correctly converts the right marking action to the native Aut multiplication convention, yielding a genuine monoid hom into Aut(Over.mk originalLimitBase).
-
-Successful probes/importers: OriginalPrescribedLimitDiagramMap V2 16.11s/19.27s; OriginalCompatibleKernelLimitMaps V3 16.78s/16.22s; OriginalCompatibleKernelLimitAction V1 25.51s/22.23s. Exact hashes/standard axioms, unchanged fixed 180s/200000 heartbeats/20000 synthesis/6500MB/single-worker caps. Failed projection/functional extensionality/object-alias drafts excluded. Concrete action receives no supplied scheme compatibility or replacement limit.
-
-This group is the literal coherent residual kernel group, NOT yet identified with the actual integral adelic principal subgroup or full prime-to-p adelic group. Arbitrary-away residue compatibility, reverse original-unit-index characterization, full nonintegral action, generic model/reciprocity and healthy EP remain distinct obligations. No infinite smoothness is asserted.

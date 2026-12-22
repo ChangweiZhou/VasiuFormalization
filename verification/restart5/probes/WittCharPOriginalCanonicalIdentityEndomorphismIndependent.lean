@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalCanonicalIdentityEndomorphism
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalCanonicalIdentityEndomorphism
-#print axioms VasiuICM.wittCharPOriginalCanonicalIdentityEndomorphism
-#check @VasiuICM.wittCharPOriginalCanonicalIdentityEndomorphism_mk
-#print axioms VasiuICM.wittCharPOriginalCanonicalIdentityEndomorphism_mk
-#check @VasiuICM.wittCharPOriginalCanonicalIdentityEndomorphism_eq_id
-#print axioms VasiuICM.wittCharPOriginalCanonicalIdentityEndomorphism_eq_id

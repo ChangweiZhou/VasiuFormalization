@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalFullWittMorphism
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalFullWittOperators_intertwine
-#print axioms VasiuICM.wittCharPOriginalFullWittOperators_intertwine

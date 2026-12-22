@@ -1,4 +1,0 @@
-import RequestProject.Reuse.IdealCoefficientHodgeInduction
-set_option pp.universes true
-#check @VasiuICM.idealCoefficientHodge_induction
-#print axioms VasiuICM.idealCoefficientHodge_induction

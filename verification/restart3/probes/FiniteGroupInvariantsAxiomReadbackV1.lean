@@ -1,9 +1,0 @@
-import RequestProject.Concrete.FiniteGroupInvariants
-
-#print axioms VasiuICM.FiniteGroupQuotient.existsUnique_lift_of_invariant
-#print axioms VasiuICM.FiniteGroupQuotient.orbitPolynomial_monic
-#print axioms VasiuICM.FiniteGroupQuotient.orbitPolynomial_eval
-#print axioms VasiuICM.FiniteGroupQuotient.orbitPolynomial_coeff_mem
-#print axioms VasiuICM.FiniteGroupQuotient.isIntegral_over_invariantSubalgebra
-#print axioms VasiuICM.FiniteGroupQuotient.moduleFinite_of_moduleFinite_base
-#print axioms VasiuICM.FiniteGroupQuotient.moduleFinite_invariantSubalgebra

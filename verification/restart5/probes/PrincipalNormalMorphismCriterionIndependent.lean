@@ -1,7 +1,0 @@
-import RequestProject.Reuse.PrincipalNormalMorphismCriterion
-#check VasiuICM.principalNormalBlock_divided_iff
-#print axioms VasiuICM.principalNormalBlock_divided_iff
-#check VasiuICM.principalNormalBlockRestriction_ideal_one
-#print axioms VasiuICM.principalNormalBlockRestriction_ideal_one
-#check VasiuICM.principalNormalBlock_frobenius_of_divided
-#print axioms VasiuICM.principalNormalBlock_frobenius_of_divided

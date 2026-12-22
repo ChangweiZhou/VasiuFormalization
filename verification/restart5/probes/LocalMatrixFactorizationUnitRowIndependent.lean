@@ -1,4 +1,0 @@
-import RequestProject.Reuse.LocalMatrixFactorizationUnitRow
-set_option pp.universes true in
-#check VasiuICM.localMatrixFactorization_exists_unit_in_row
-#print axioms VasiuICM.localMatrixFactorization_exists_unit_in_row

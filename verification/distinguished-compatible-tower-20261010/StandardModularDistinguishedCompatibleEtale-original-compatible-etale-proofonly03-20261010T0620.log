@@ -1,6 +1,0 @@
-VasiuICM.StandardModularDistinguishedCompatible.struct_finite_etale_surjective (R : Type) [CommRing R]
-  (i : VasiuICM.StandardModularDistinguishedCompatible.Level R) :
-  IsFinite (VasiuICM.StandardModularDistinguishedCompatible.struct R i) ∧
-    Etale (VasiuICM.StandardModularDistinguishedCompatible.struct R i) ∧
-      Surjective (VasiuICM.StandardModularDistinguishedCompatible.struct R i)
-elapsed 4.134 seconds; user 3.156; system 0.964

@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPModuleChosenTangentTensorEquiv
-set_option pp.universes true
-#check @VasiuICM.wittCharPModuleChosenTangentTensorEquiv
-#print axioms VasiuICM.wittCharPModuleChosenTangentTensorEquiv

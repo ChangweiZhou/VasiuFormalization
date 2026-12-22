@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittGhostResidueFormula
-#check VasiuICM.wittGhost_residue_formula
-#print axioms VasiuICM.wittGhost_residue_formula

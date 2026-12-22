@@ -1,9 +1,0 @@
-import RequestProject.Vasiu.ChosenInputLocalComparisonReadbacks
-#check VasiuICM.TypedActualInputGlue.chosenInputNativeComponent_eq
-#print axioms VasiuICM.TypedActualInputGlue.chosenInputNativeComponent_eq
-#check VasiuICM.TypedActualInputGlue.chosenInputLocalComparison_eq
-#print axioms VasiuICM.TypedActualInputGlue.chosenInputLocalComparison_eq
-#check VasiuICM.TypedActualInputGlue.chosenInputLocalForward_eq
-#print axioms VasiuICM.TypedActualInputGlue.chosenInputLocalForward_eq
-#check VasiuICM.TypedActualInputGlue.chosenInputLocalInverse_eq
-#print axioms VasiuICM.TypedActualInputGlue.chosenInputLocalInverse_eq

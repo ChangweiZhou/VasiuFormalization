@@ -1,9 +1,0 @@
-# M1129 — Actual principal-three generic fibre meets the independent rational source
-
-The produced full-system principal-three quotient is canonically isomorphic to the SAME original prescribed level-three stage and then to its original coefficient scheme. The level-three inverse is produced by its genuine Drinfeld basis classifier and both inverse laws are proved by prescribed-point extensionality. The actual original limit projection reads back exactly as the original coefficient map.
-
-The specified arithmetic generic field is identified with rational numbers via the EXISTING map, with the AtPrime/Ore algebra diamond resolved by a proved algebra equality, not by silently changing the generic inclusion. Actual coefficient localization supplies the tensor/pushout equivalence. The resulting actual coefficient generic fibre is isomorphic to the independently fixed rational principal-three scheme with exact arithmetic base compatibility. Base change of the actual full-system K3 comparison composes these results and preserves both generic-base and coefficient-projection readbacks.
-
-This is a finite principal-three generic-source identification, NOT the full generic inverse-limit Shimura source or its independent Hecke action. The rational tower must be restricted to prime-to-p levels; unrestricted originalPrescribedDrinfeldLimitScheme rational would include p-divisible levels and is not substituted. Higher marked stage base-change comparisons, rational tower/limit/action equivariance, higher-dimensional healthy-regular EP, arithmetic descent/reciprocity, M1 and Target M remain open.
-
-Final full-system finite generic adapter is terminal probe-only; all preceding modules have genuine-consumer importer receipts. Fixed caps unchanged, immutable source/probe hashes matched, standard axioms only; failed candidates excluded.

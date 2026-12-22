@@ -1,9 +1,0 @@
-RequestProject/Crystalline/IntrinsicDrinfeldBasisSplitAffine.lean:64:58: warning: This simp argument is unused:
-  Category.assoc
-
-Hint: Omit it from the simp argument list.
-  simp only [e, Iso.trans_hom, Iso.symm_hom, asIso_inv, C̵a̵t̵e̵g̵o̵r̵y̵.̵a̵s̵s̵o̵c̵,̵
-  ̵ ̵ ̵ ̵ ̵ ̵ ̵IsIso.hom_inv_id_assoc]
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-elapsed 4.580 seconds; user 3.575; system 1.003

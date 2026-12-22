@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPAugmentationNilDef80
-set_option pp.universes true
-#check @VasiuICM.wittCharPAugmentationNil_def80
-#print axioms VasiuICM.wittCharPAugmentationNil_def80

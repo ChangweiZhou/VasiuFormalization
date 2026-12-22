@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPFullCompatibleRelativeHodgePreservation
-set_option pp.universes true
-#check @VasiuICM.wittCharPFullCompatibleRelativeTensorMap_hodge
-#print axioms VasiuICM.wittCharPFullCompatibleRelativeTensorMap_hodge

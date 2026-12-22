@@ -1,3 +1,0 @@
-# M1455 — Finite kappa Frobenius, ideal and multiplier readbacks
-
-The existing finite kappa quotient map commutes with the literal source and target Frobenius. Its constant-coefficient formula proves the source principal ideal maps into the target ordinary kernel, with produced semilinear ideal map and underlying-value readback. The comparison multiplier is the literal image of the existing full multiplier, is a unit, and satisfies V(u_n)=kappa_n(Ebar). Three named and independent leaves at unchanged caps. The unit multiplier is not asserted equal to one; no strictness, crystalline equivalence, inverse-limit or group classification is inferred. Same linear model and existing M1317 actual-stage presentation. Private after M1299.

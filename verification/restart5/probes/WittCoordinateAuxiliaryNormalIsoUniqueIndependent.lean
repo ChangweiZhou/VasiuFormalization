@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinateAuxiliaryNormalIsoUnique
-#check VasiuICM.wittCoordinateAuxiliaryNormal_iso_existsUnique_pair
-#print axioms VasiuICM.wittCoordinateAuxiliaryNormal_iso_existsUnique_pair

@@ -1,5 +1,0 @@
-# M753 — Literal original-package prescribed algebra and scalar readbacks
-
-The produced finite prescribed-lower-three cut is now chosen once as OriginalPrescribedDrinfeldAlgebra over the EXACT original universalDrinfeldPackage algebra. Its coefficient ring map and algebra tower, finite module, actual Spec cut/base maps, native two sections, full higher basis, lower original level-three equations and arbitrary-scheme unique lifting criterion are exposed with literal readbacks. No replacement higher-level representing algebra is introduced.
-
-OriginalPrescribedDrinfeldAlgebraChoice V1 checked exit 0 in 30.29 seconds; exact production importer checked exit 0 in 41.37 seconds, with standard axioms and unchanged 180-second / 200000-heartbeat / 20000-synthesis-heartbeat / 6500-MB / one-worker limits. This is the chosen-algebra API for the already proved finite cut, not proof that the cut is nonempty, flat, étale or surjective. Classification/geometric prescribed-basis application, full prime-to-p source and healthy EP remain separate. Failed residual-matrix drafts are excluded.

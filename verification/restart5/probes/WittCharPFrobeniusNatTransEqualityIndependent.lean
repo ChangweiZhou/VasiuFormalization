@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPFrobeniusNatTransEquality
-set_option pp.universes true
-#check @VasiuICM.wittCharPFrobeniusTestNatTrans_eq_window
-#print axioms VasiuICM.wittCharPFrobeniusTestNatTrans_eq_window

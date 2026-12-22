@@ -1,9 +1,0 @@
-{
-  "source": "vasiu-rebuilt3-20261027/RequestProject/Conditional/IntegralChevalleyRootStrings.lean",
-  "original_copy": "source-drafts/p0-migration/source-review-provenance/IntegralChevalleyRootStrings.original.lean",
-  "original_sha256": "cf5c2356e34851ddac6bbbb89871f18aa5d4744bd38ef0c73cc38de3a5fe8e29",
-  "draft": "source-drafts/p0-migration/IntegralChevalleyRootStringsNamedImportsV1.lean",
-  "draft_sha256": "b0dfec8544b9e96dd89bd47853874e8f8171163eeb7504f80c653a64cf868f80",
-  "change": "Aggregate replaced by Polynomial.Degree.Defs and Tactic.SplitIfs; existing exact predecessors supply matrix, polynomial evaluation, omega/ring. All root-string hypotheses/bodies preserved.",
-  "status": "source-only uncompiled"
-}

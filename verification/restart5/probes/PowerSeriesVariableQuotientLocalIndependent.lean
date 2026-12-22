@@ -1,5 +1,0 @@
-import RequestProject.Reuse.PowerSeriesVariableQuotientLocal
-#check VasiuICM.powerSeries_variablePower_ne_top
-#print axioms VasiuICM.powerSeries_variablePower_ne_top
-#check VasiuICM.powerSeries_variableQuotient_local
-#print axioms VasiuICM.powerSeries_variableQuotient_local

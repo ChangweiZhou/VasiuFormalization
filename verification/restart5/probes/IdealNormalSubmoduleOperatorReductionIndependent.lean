@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealNormalSubmoduleOperatorReduction
-#check VasiuICM.idealNormalSubmoduleDivided_reduction
-#print axioms VasiuICM.idealNormalSubmoduleDivided_reduction

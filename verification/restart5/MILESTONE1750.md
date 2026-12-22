@@ -1,3 +1,0 @@
-# M1750 — Chosen and fixed tangent comparison
-
-A genuine ModuleCat-to-augmentation-nil-algebra embedding uses the zero-product wrapper with derived bound2. The actual chosen functor tangent has object/map readbacks, actual bound equivalence to fixed2, map/scalar naturality and pure-head generator readback. Fourteen declarations/fifteen gates, including generic and common-universe categorical map readbacks. Cross-universe unbundled comparison remains separate. Classical choice is not reduced to the displayed witness; no literal ring/action equality assumed. Chosen linear/directsum transfer and final source criterion remain separate. Original weak-window/base-residue hypotheses remain where required. Private beyond M1686.

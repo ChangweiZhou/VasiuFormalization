@@ -1,5 +1,0 @@
-# M879 — A produced etale faithfully-flat lift of the actual reduced cover
-
-Native local standard-etale structure and finite ideal-span extraction produce a finite standard-etale principal-open covering of an actual etale algebra. Each standard presentation is lifted to the original ring, and the finite product has the proved literal tensor reduction to the actual covering product. Square-zero reduction reflects faithful flatness for an already flat algebra by a genuine prime-spectrum lifting argument. Applied to the constructed etale product, this produces an original etale faithfully-flat covering algebra.
-
-The original input is an etale faithfully-flat algebra over C/I with I square-zero; no lifted cover, faithful-flatness of its lift, global standard presentation, or Noetherian condition is supplied. The original smooth source algebra, its test pullback, and this lifted cover are not conflated. The original-source local lift, overlap correction and final target smoothness still require their separate joins. Exact successful fixed-cap sources/importers only; failed predecessors excluded and warnings preserved.

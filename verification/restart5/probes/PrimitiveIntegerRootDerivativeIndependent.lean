@@ -1,3 +1,0 @@
-import RequestProject.Reuse.PrimitiveIntegerRootDerivative
-#check VasiuICM.primitiveIntegerRoot_derivative_isUnit
-#print axioms VasiuICM.primitiveIntegerRoot_derivative_isUnit

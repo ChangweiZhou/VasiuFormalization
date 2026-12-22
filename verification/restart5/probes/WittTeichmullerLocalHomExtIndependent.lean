@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittTeichmullerLocalHomExt
-#check VasiuICM.wittTeichmullerLocalHom_ext
-#print axioms VasiuICM.wittTeichmullerLocalHom_ext

@@ -1,5 +1,0 @@
-import RequestProject.Reuse.SemilinearSupCompatibleReadbacks
-#check VasiuICM.semilinearSupCompatibleExtension_left
-#print axioms VasiuICM.semilinearSupCompatibleExtension_left
-#check VasiuICM.semilinearSupCompatibleExtension_right
-#print axioms VasiuICM.semilinearSupCompatibleExtension_right

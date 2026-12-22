@@ -1,9 +1,0 @@
-import RequestProject.Reuse.NativeTensorMorphismFunctorial
-#check VasiuICM.ringHomTensorMap_id
-#print axioms VasiuICM.ringHomTensorMap_id
-#check VasiuICM.ringHomTensorMap_comp
-#print axioms VasiuICM.ringHomTensorMap_comp
-#check VasiuICM.normalOriginalSourceTensorHodgeMorphism_id
-#print axioms VasiuICM.normalOriginalSourceTensorHodgeMorphism_id
-#check VasiuICM.normalOriginalSourceTensorHodgeMorphism_comp
-#print axioms VasiuICM.normalOriginalSourceTensorHodgeMorphism_comp

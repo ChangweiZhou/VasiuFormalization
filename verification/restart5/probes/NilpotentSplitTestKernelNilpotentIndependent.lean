@@ -1,8 +1,0 @@
-import RequestProject.Reuse.NilpotentSplitTestKernelNilpotent
-set_option pp.universes true
-#check @VasiuNilpotentSplitTest.map_kernel_le_augmentation
-#print axioms VasiuNilpotentSplitTest.map_kernel_le_augmentation
-#check @VasiuNilpotentSplitTest.map_kernel_pow_eq_bot
-#print axioms VasiuNilpotentSplitTest.map_kernel_pow_eq_bot
-#check @VasiuNilpotentSplitTest.kernel_augmentation_pow_eq_bot
-#print axioms VasiuNilpotentSplitTest.kernel_augmentation_pow_eq_bot

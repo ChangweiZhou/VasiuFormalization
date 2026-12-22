@@ -1,9 +1,0 @@
-import RequestProject.Reuse.WittRestrictedSubringFrobenius
-#check VasiuICM.wittFinTwoRestrictedSubring_frobenius_mem
-#print axioms VasiuICM.wittFinTwoRestrictedSubring_frobenius_mem
-#check VasiuICM.wittFinTwoRestrictedFrobenius
-#print axioms VasiuICM.wittFinTwoRestrictedFrobenius
-#check VasiuICM.wittFinTwoRestrictedFrobenius_coe
-#print axioms VasiuICM.wittFinTwoRestrictedFrobenius_coe
-#check VasiuICM.wittFinTwoRestrictedKappa_frobenius
-#print axioms VasiuICM.wittFinTwoRestrictedKappa_frobenius

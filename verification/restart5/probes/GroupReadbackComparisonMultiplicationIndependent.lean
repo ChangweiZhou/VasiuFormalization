@@ -1,3 +1,0 @@
-import RequestProject.Reuse.GroupReadbackComparisonMultiplication
-#check VasiuICM.TwoPatchGroupReflection.readbackComparison_mul
-#print axioms VasiuICM.TwoPatchGroupReflection.readbackComparison_mul

@@ -1,6 +1,0 @@
-import RequestProject.Reuse.FiniteCoordinateTargetComposition
-set_option pp.universes true
-#check @VasiuICM.finiteCoordinateReduction_comp_apply
-#print axioms VasiuICM.finiteCoordinateReduction_comp_apply
-#check @VasiuICM.finiteCoordinateAutomorphismReduction_target_comp
-#print axioms VasiuICM.finiteCoordinateAutomorphismReduction_target_comp

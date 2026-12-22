@@ -1,7 +1,0 @@
-import RequestProject.Reuse.RingHomScalarExtensionSquare
-#check VasiuICM.ringHomScalarExtensionSquare
-#print axioms VasiuICM.ringHomScalarExtensionSquare
-#check VasiuICM.ringHomScalarExtensionSquare_tmul
-#print axioms VasiuICM.ringHomScalarExtensionSquare_tmul
-#check VasiuICM.ringHomScalarExtensionSquare_symm_tmul
-#print axioms VasiuICM.ringHomScalarExtensionSquare_symm_tmul

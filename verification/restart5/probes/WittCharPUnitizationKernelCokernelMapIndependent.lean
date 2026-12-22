@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationKernelCokernelMap
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationKernelCokernelMap
-#print axioms VasiuICM.wittCharPUnitizationKernelCokernelMap

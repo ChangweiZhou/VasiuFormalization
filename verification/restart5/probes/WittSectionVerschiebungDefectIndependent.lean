@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittSectionVerschiebungDefect
-#check VasiuICM.wittSection_verschiebung_defect
-#print axioms VasiuICM.wittSection_verschiebung_defect
-#check VasiuICM.wittSectionRestrictedSubring_verschiebung_mem
-#print axioms VasiuICM.wittSectionRestrictedSubring_verschiebung_mem

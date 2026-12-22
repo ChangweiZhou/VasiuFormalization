@@ -1,5 +1,0 @@
-import RequestProject.Reuse.IdealNormalCoordinatePreimage
-#check VasiuICM.idealNormalInclusion_mem_iff
-#print axioms VasiuICM.idealNormalInclusion_mem_iff
-#check VasiuICM.idealNormalCoordinate_preimage
-#print axioms VasiuICM.idealNormalCoordinate_preimage

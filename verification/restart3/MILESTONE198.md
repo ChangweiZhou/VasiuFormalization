@@ -1,9 +1,0 @@
-# M198 — Original-family global cubic closed immersion
-
-The SAME original-family filtered cubic factor is proved to be a GLOBAL CLOSED IMMERSION into the genuine homogeneous cubic scheme. The proof starts from shared normalized original divisor frames/filtration, the actual filtered relation, supported original projective readbacks and the actual factorization over the base. It produces finiteness, the entire complement chart's closed immersion and Cartesian square, the original affine chart-two source, its finite Cartesian chart map, actual overlap localization surjectivity, and the literal chart-two Nakayama conclusion. Genuine target-cover descent finishes the global statement. No chart immersion or localization-surjectivity premise is supplied to this final consumer.
-
-The original noetherian Spec-point producer chooses ONE neighborhood and ONE normalized low-pole tuple, retains its filtered relation and supported projective readbacks, constructs the same cubic factor, and concludes BOTH its closed immersion into the cubic and the original projective map's closed immersion. The actual bases, coefficients and over-base equalities remain in its result.
-
-For the next model-comparison step, restriction of every original global pole section to the entire identity complement is proved injective using the original regular Cartier parameter and affine localization. This does not assume a reduced base. A homogeneous degree-n fraction evaluation identity is also checked for literal chart dehomogenization.
-
-This milestone does NOT prove the original family is isomorphic to the entire cubic model. That injectivity/model-comparison step remains open. Arbitrary nonnoetherian-source relative H0 freeness/base change also remains open. Exact focused checks use fixed caps and only standard axioms; failed candidates and compiled artifacts are excluded. Remote CI has no configured checks.

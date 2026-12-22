@@ -1,3 +1,0 @@
-import RequestProject.Reuse.FinTwoLinearQuotient
-#check VasiuICM.finTwoLinearQuotientEquiv
-#print axioms VasiuICM.finTwoLinearQuotientEquiv

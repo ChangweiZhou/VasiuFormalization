@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealNormalMorphismCorrection
-#check VasiuICM.idealNormalMorphism_exists_correction
-#print axioms VasiuICM.idealNormalMorphism_exists_correction

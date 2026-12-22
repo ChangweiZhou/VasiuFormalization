@@ -1,9 +1,0 @@
-import RequestProject.Reuse.NormalCoordinateMorphismTransport
-#check VasiuICM.normalCoordinateMorphism
-#print axioms VasiuICM.normalCoordinateMorphism
-#check VasiuICM.normalCoordinateQMorphism
-#print axioms VasiuICM.normalCoordinateQMorphism
-#check VasiuICM.normalCoordinateMorphism_readback
-#print axioms VasiuICM.normalCoordinateMorphism_readback
-#check VasiuICM.normalCoordinateQMorphism_coe
-#print axioms VasiuICM.normalCoordinateQMorphism_coe

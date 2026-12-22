@@ -1,5 +1,0 @@
-import RequestProject.Reuse.SquareZeroSurjectionMatrixLift
-#check VasiuICM.squareZeroSurjection_unit_reflect
-#print axioms VasiuICM.squareZeroSurjection_unit_reflect
-#check VasiuICM.squareZeroSurjection_matrix_lift
-#print axioms VasiuICM.squareZeroSurjection_matrix_lift

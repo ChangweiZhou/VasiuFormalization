@@ -1,3 +1,0 @@
-import RequestProject.Reuse.LocalNormalCoordinatePresentation
-#check VasiuICM.localNormalDecomposition_exists_coordinatePresentation
-#print axioms VasiuICM.localNormalDecomposition_exists_coordinatePresentation

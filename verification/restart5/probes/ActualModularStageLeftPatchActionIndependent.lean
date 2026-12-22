@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualModularStageLeftPatchAction
-#check @VasiuICM.StandardModularIntegralComponentBase.actualModularStageLeftPatch_baseAction
-#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStageLeftPatch_baseAction

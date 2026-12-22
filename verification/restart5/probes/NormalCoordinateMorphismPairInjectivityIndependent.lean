@@ -1,7 +1,0 @@
-import RequestProject.Reuse.NormalCoordinateMorphismPairInjectivity
-#check VasiuICM.normalCoordinateMorphism_injective
-#print axioms VasiuICM.normalCoordinateMorphism_injective
-#check VasiuICM.normalCoordinateQMorphism_injective
-#print axioms VasiuICM.normalCoordinateQMorphism_injective
-#check VasiuICM.normalCoordinateMorphismPair_injective
-#print axioms VasiuICM.normalCoordinateMorphismPair_injective

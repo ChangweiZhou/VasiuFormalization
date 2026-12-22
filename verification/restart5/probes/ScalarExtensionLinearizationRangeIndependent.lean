@@ -1,9 +1,0 @@
-import RequestProject.Reuse.ScalarExtensionLinearizationRange
-#check VasiuICM.ringHomTensorLinearization_range
-#print axioms VasiuICM.ringHomTensorLinearization_range
-#check VasiuICM.ringHomTensorLinearization_surjective_iff
-#print axioms VasiuICM.ringHomTensorLinearization_surjective_iff
-#check VasiuICM.ringHomTensorSemilinear_linearization
-#print axioms VasiuICM.ringHomTensorSemilinear_linearization
-#check VasiuICM.ringHomTensorLinearization_semilinear
-#print axioms VasiuICM.ringHomTensorLinearization_semilinear

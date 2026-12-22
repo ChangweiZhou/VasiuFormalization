@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetWindowNormalOperators
-#check VasiuICM.wittFiniteTargetWindow_exists_normalOperators
-#print axioms VasiuICM.wittFiniteTargetWindow_exists_normalOperators

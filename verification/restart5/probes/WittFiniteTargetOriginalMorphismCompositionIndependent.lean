@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetOriginalMorphismComposition
-#check VasiuICM.wittFiniteTargetOriginal_morphism_pair_composition
-#print axioms VasiuICM.wittFiniteTargetOriginal_morphism_pair_composition

@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationKernelHodgeObject
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationKernelRelativeHodge
-#print axioms VasiuICM.wittCharPUnitizationKernelRelativeHodge

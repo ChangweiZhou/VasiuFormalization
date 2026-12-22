@@ -1,5 +1,0 @@
-import RequestProject.Reuse.OddPrimeWittDefectExponent
-#check VasiuICM.oddPrime_power_lower_bound
-#print axioms VasiuICM.oddPrime_power_lower_bound
-#check VasiuICM.oddPrime_witt_defect_exponent
-#print axioms VasiuICM.oddPrime_witt_defect_exponent

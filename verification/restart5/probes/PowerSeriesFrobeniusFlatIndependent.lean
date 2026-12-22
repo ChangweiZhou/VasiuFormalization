@@ -1,5 +1,0 @@
-import RequestProject.Reuse.PowerSeriesFrobeniusFlat
-#check VasiuICM.powerSeriesFrobenius_module_flat
-#print axioms VasiuICM.powerSeriesFrobenius_module_flat
-#check VasiuICM.powerSeriesFrobenius_ringHom_flat
-#print axioms VasiuICM.powerSeriesFrobenius_ringHom_flat

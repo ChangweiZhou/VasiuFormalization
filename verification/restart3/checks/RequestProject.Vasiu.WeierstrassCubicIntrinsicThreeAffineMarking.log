@@ -1,8 +1,0 @@
-VasiuICM.WeierstrassCubic.isLevelPStructure_of_affineIntrinsicThreeBasis.{u} {A : Type u} [CommRing A]
-  (W : WeierstrassCurve A) [W.IsElliptic] (h3 : IsUnit 3)
-  (f g : VasiuICM.WeierstrassCubic.AffineCoordinateRing W →ₐ[A] A)
-  (h :
-    (VasiuICM.WeierstrassCubic.projectiveCommGroupScheme W).IsDrinfeldBasisOver 3
-      (CategoryTheory.CategoryStruct.id (AlgebraicGeometry.Spec { carrier := A, commRing := inst✝ }))
-      (VasiuICM.WeierstrassCubic.affineGroupSection W f) (VasiuICM.WeierstrassCubic.affineGroupSection W g)) :
-  VasiuFLT.ModularCurve.IsLevelPStructure W 3 (VasiuICM.WeierstrassCubic.affineCoordinateMarking W f g)

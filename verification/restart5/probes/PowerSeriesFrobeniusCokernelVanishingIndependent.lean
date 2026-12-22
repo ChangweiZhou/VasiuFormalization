@@ -1,3 +1,0 @@
-import RequestProject.Reuse.PowerSeriesFrobeniusCokernelVanishing
-#check VasiuICM.powerSeriesFrobenius_cokernel_vanishing
-#print axioms VasiuICM.powerSeriesFrobenius_cokernel_vanishing

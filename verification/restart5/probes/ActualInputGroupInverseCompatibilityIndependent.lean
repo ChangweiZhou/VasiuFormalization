@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputGroupInverseCompatibility
-#print axioms VasiuICM.TypedActualInputGlue.inputLocalGroupInverse_pair
-#print axioms VasiuICM.TypedActualInputGlue.inputLocalGroupInverse_overlap

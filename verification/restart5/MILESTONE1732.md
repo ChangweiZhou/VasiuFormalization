@@ -1,3 +1,0 @@
-# M1732 — Actual bounded kernel cokernel sequence
-
-Actual target-normalization preserves cokernel kernels and surjectivity. Derived actual quotient-generator compatibility and the genuine nonunital-kernel cokernel equivalence transfer the accepted nested short exact sequence to the actual bounded Unitization sequence G(kernel phi) to G(X) to G(Y). Ten declarations/twelve gates, including derived actual quotient-generator compatibility and generic surjective-generator transfer lemmas. Phi-surjectivity is retained where required for exactness/right surjectivity; original weak-window and explicit nilpotence bounds remain. No bound-independent Nil_A functor, tangent comparison, representability or global purity conclusion. Private beyond M1686.

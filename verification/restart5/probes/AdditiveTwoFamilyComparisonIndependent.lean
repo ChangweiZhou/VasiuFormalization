@@ -1,4 +1,0 @@
-import RequestProject.Reuse.AdditiveTwoFamilyComparison
-set_option pp.universes true
-#check @VasiuICM.additiveTwoFamilyComparison
-#print axioms VasiuICM.additiveTwoFamilyComparison

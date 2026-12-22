@@ -1,4 +1,0 @@
-import RequestProject.Vasiu.ActualControlledNativePatchLift
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativePatchGround_controlled_range
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeControlledNativePatchMap_fac
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeControlledNativePatchMap_compat

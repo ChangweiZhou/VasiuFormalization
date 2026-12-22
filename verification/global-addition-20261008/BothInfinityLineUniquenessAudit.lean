@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicBothInfinityLineUniqueness
-#print axioms VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.LineData.slope_equation
-#print axioms VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.LineData.unique

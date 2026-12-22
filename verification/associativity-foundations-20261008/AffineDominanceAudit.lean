@@ -1,7 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicAffineDominance
-
-#print axioms VasiuICM.WeierstrassCubic.affineYOverlapInclusion_isSchemeTheoreticallyDominant
-#print axioms VasiuICM.WeierstrassCubic.affineYOverlap_isPullback
-#print axioms VasiuICM.WeierstrassCubic.affineChartInclusion_isSchemeTheoreticallyDominant
-#print axioms VasiuICM.WeierstrassCubic.affineChartInclusion_quasiCompact
-#print axioms VasiuICM.WeierstrassCubic.affineChartInclusion_flat_baseChange

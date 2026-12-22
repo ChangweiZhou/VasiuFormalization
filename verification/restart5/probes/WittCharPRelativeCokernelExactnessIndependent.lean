@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPRelativeCokernelExactness
-set_option pp.universes true
-#check @VasiuICM.wittCharPRelativeNestedCokernelMap_injective
-#print axioms VasiuICM.wittCharPRelativeNestedCokernelMap_injective
-#check @VasiuICM.wittCharPRelativeNestedCokernelMap_range_kernel
-#print axioms VasiuICM.wittCharPRelativeNestedCokernelMap_range_kernel
-#check @VasiuICM.wittCharPRelativeCokernel_shortExact
-#print axioms VasiuICM.wittCharPRelativeCokernel_shortExact

@@ -1,9 +1,0 @@
-'VasiuICM.AbelianSchemeCore.FiniteAffineFamilyPolynomialModelData.stageModel_commRing' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.AbelianSchemeCore.FiniteAffineFamilyPolynomialModelData.stageModel_algebra' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.AbelianSchemeCore.FiniteAffineFamilyPolynomialModelData.stageRightModel_commRing' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

@@ -1,5 +1,0 @@
-import RequestProject.Reuse.JacobsonSurjectionMatrixLift
-#check VasiuICM.jacobsonSurjection_unit_reflect
-#print axioms VasiuICM.jacobsonSurjection_unit_reflect
-#check VasiuICM.jacobsonSurjection_matrix_lift
-#print axioms VasiuICM.jacobsonSurjection_matrix_lift

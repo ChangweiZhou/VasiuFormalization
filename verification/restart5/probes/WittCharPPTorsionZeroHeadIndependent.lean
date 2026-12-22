@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPPTorsionZeroHead
-set_option pp.universes true
-#check @VasiuICM.wittCharP_pTorsion_mul_zeroHead
-#print axioms VasiuICM.wittCharP_pTorsion_mul_zeroHead

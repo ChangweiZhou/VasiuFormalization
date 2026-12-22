@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationKernelCokernelFactorization
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationKernelCokernelEquiv_factorization_mk
-#print axioms VasiuICM.wittCharPUnitizationKernelCokernelEquiv_factorization_mk

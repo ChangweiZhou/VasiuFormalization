@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalRestrictedWindow
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalRestrictedWindow
-#print axioms VasiuICM.wittCharPOriginalRestrictedWindow

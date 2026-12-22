@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationRelativeHodgeCoordinates
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationRelativeHodge_coordinates
-#print axioms VasiuICM.wittCharPUnitizationRelativeHodge_coordinates

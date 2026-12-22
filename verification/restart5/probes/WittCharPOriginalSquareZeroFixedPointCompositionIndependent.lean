@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalSquareZeroFixedPointComposition
-
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalCanonicalSquareZero_fixedPoint_composition
-#print axioms VasiuICM.wittCharPOriginalCanonicalSquareZero_fixedPoint_composition

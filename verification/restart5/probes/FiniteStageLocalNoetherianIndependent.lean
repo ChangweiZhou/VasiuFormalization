@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.FiniteStageLocalNoetherian
-#check VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_noetherian_of_base
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.finiteStageLocal_noetherian_of_base

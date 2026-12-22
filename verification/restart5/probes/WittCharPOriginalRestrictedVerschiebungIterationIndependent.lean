@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalRestrictedVerschiebungIteration
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalRestrictedVerschiebungIterate
-#print axioms VasiuICM.wittCharPOriginalRestrictedVerschiebungIterate
-#check @VasiuICM.wittCharPOriginalRestrictedVerschiebungIterate_zero
-#print axioms VasiuICM.wittCharPOriginalRestrictedVerschiebungIterate_zero
-#check @VasiuICM.wittCharPOriginalRestrictedVerschiebungIterate_succ
-#print axioms VasiuICM.wittCharPOriginalRestrictedVerschiebungIterate_succ

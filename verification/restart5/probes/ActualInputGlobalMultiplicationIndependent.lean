@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.ActualInputGlobalMultiplication
-#check VasiuICM.TypedActualInputGlue.inputGlobalMultiplication
-#print axioms VasiuICM.TypedActualInputGlue.inputGlobalMultiplication
-#check VasiuICM.TypedActualInputGlue.inputGlobalMultiplication_patch
-#print axioms VasiuICM.TypedActualInputGlue.inputGlobalMultiplication_patch

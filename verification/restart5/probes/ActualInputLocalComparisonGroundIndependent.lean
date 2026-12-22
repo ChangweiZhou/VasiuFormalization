@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputLocalComparisonGround
-#check VasiuICM.TypedActualInputGlue.inputLocalComparison_over
-#print axioms VasiuICM.TypedActualInputGlue.inputLocalComparison_over

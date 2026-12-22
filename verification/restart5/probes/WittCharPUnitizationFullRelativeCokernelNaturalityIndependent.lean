@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationFullRelativeCokernelNaturality
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationFullRelativeCokernelEquiv_natural
-#print axioms VasiuICM.wittCharPUnitizationFullRelativeCokernelEquiv_natural

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.OriginalWeakHodgeNormalCoordinates
-#check VasiuICM.originalWeakHodge_exists_normalCoordinates
-#print axioms VasiuICM.originalWeakHodge_exists_normalCoordinates

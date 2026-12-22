@@ -1,3 +1,0 @@
-import RequestProject.Reuse.CompletionPrincipalInjection
-#check VasiuICM.completionPrincipal_natCastMap_injective
-#print axioms VasiuICM.completionPrincipal_natCastMap_injective

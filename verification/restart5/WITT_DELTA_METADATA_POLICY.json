@@ -1,9 +1,0 @@
-{
-  "modules": [
-    "Reuse.WittFrobeniusLiftHom",
-    "Reuse.WittFrobeniusLiftReadbacks",
-    "Reuse.WittFinTwoCanonicalDelta"
-  ],
-  "excluded_declarations": [],
-  "policy": "All declarations named plus independent; exact produced unique ghost lift. Actual literal Witt Fin2 S, no supplied delta or p-regularity premise in specialization."
-}

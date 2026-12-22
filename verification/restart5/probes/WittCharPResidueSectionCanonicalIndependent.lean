@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPResidueSectionCanonical
-set_option pp.universes true
-#check @VasiuICM.wittCharPResidueSection_frobenius
-#print axioms VasiuICM.wittCharPResidueSection_frobenius
-#check @VasiuICM.wittCharPResidueSection_unique
-#print axioms VasiuICM.wittCharPResidueSection_unique
-#check @VasiuICM.wittCharPResidueSection_exponent_independent
-#print axioms VasiuICM.wittCharPResidueSection_exponent_independent

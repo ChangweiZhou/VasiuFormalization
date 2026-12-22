@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPRelativeDifferentialMap
-set_option pp.universes true
-#check @VasiuICM.wittCharPRelativeDifferential_mem_range
-#print axioms VasiuICM.wittCharPRelativeDifferential_mem_range
-#check @VasiuICM.wittCharPRelativeDifferential
-#print axioms VasiuICM.wittCharPRelativeDifferential
-#check @VasiuICM.wittCharPRelativeDifferential_readback
-#print axioms VasiuICM.wittCharPRelativeDifferential_readback

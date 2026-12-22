@@ -1,9 +1,0 @@
-{
-  "status": "Named failure preserved, generated sorry warnings failure-only; no promotion; repair unexecuted",
-  "original_source_sha256": "00ad7a87542ddcb79d28997546c96c0e94b5f6251c9bdb26ef6d61ef36f1cee5",
-  "consumer_sha256": "e2e2b438331c9c4a3057e04e1f38ad4b987afb34d333f4b4f9341b85b329254a",
-  "quarantine": "/workspace/scratch/cbb599bc73b9/vasiu-isolated5-20261031/verification/restart5/rejected/20261104T230843Z-M1667SubringProjectionFailure",
-  "error": "Unknown B.subtype notation projection line36; dependent definitions generate sorry warnings and line73 change failure.",
-  "proposal": "Replace only B.subtype with (wittCharPRestrictedSubring p A k \u03c1 h\u03c1 N hN).subtype. Recheck all gates, no inference downstream solved until checked.",
-  "preserved": "Actual subring/ideal/scalar actions, definitions statements/universes, full consumer and caps."
-}

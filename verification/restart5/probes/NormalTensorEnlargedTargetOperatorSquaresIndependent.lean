@@ -1,6 +1,0 @@
-import RequestProject.Reuse.NormalTensorEnlargedTargetOperatorSquares
-set_option pp.universes true
-#check @VasiuICM.normalTensorEnlargedTargetChange_divided
-#print axioms VasiuICM.normalTensorEnlargedTargetChange_divided
-#check @VasiuICM.normalTensorTargetChange_frobenius
-#print axioms VasiuICM.normalTensorTargetChange_frobenius

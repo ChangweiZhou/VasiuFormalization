@@ -1,9 +1,0 @@
-RequestProject/Vasiu/ActualLocalizedFiniteFamily.lean:40:11: warning: unused variable `actualLocalizedFiniteFamilyGroundInstance`
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-'VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalized_exists_actualStage_finiteFamily_models' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalized_exists_stage_polynomialFamily_lifts' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFullComparisonMultiplierUnit
-#check VasiuICM.wittFullComparisonMultiplier_ghost
-#print axioms VasiuICM.wittFullComparisonMultiplier_ghost
-#check VasiuICM.wittFullComparisonMultiplier_isUnit
-#print axioms VasiuICM.wittFullComparisonMultiplier_isUnit

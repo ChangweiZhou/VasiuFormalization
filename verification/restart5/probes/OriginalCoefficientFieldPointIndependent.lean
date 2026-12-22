@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.OriginalCoefficientFieldPoint
-#check VasiuICM.exists_levelThree_coefficient_fieldPoint
-#print axioms VasiuICM.exists_levelThree_coefficient_fieldPoint

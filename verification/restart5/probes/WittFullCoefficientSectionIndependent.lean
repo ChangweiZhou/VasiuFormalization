@@ -1,7 +1,0 @@
-import RequestProject.Reuse.WittFullCoefficientSection
-#check VasiuICM.wittFullCoefficientSection
-#print axioms VasiuICM.wittFullCoefficientSection
-#check VasiuICM.wittFullCoefficientSection_map
-#print axioms VasiuICM.wittFullCoefficientSection_map
-#check VasiuICM.wittFullCoefficientSection_splitting
-#print axioms VasiuICM.wittFullCoefficientSection_splitting

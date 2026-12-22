@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittFinTwoBreuilRangeNormalCoordinates
-set_option pp.universes true in
-#check VasiuICM.wittFinTwoBreuil_exists_rangeNormalCoordinates
-#print axioms VasiuICM.wittFinTwoBreuil_exists_rangeNormalCoordinates

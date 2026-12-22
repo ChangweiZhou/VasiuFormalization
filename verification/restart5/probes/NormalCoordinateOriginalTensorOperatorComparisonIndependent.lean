@@ -1,3 +1,0 @@
-import RequestProject.Reuse.NormalCoordinateOriginalTensorOperatorComparison
-#check VasiuICM.normalCoordinateOriginalTensorOperators_comparison
-#print axioms VasiuICM.normalCoordinateOriginalTensorOperators_comparison

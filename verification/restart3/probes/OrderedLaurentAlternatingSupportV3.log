@@ -1,9 +1,0 @@
-/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/OrderedLaurentAlternatingSupportV3.lean:45:35: warning: This simp argument is unused:
-  hi
-
-Hint: Omit it from the simp argument list.
-  simp [Module.Basis.coord_apply,h̵i̵,̵ ̲Ne.symm hi]
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-'VasiuICM.orderedLaurentAlternatingExtension_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.actual_orderedLaurent_coefficients_realized' depends on axioms: [propext, Classical.choice, Quot.sound]

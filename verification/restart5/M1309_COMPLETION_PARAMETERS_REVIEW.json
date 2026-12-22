@@ -1,6 +1,0 @@
-{
-  "verdict": "Produced actual parameter, not assumed",
-  "scope": "Same f/y from M1259, maximal ideal mapped by canonical completion map; membership equality elimination no ring unfold.",
-  "diagnostic": "Exact type0.711s, steps0-11 passed; final rw hcmax hit200k isDefEq. Explicit Eq.mpr(congrArg membership hcmax) passed named+independent. First diagnostic input truncated inner by; corrected harness preserved separately.",
-  "next": "Completion of W[X] at(p,X) canonical eval and surj is candidate avoiding unavailable source PowerSeries mixed-ideal completeness; no presentation claim."
-}

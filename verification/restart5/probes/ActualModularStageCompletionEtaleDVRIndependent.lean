@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualModularStageCompletionEtaleDVR
-#check VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_etaleLocalDVR
-#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_etaleLocalDVR

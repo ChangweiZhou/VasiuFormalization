@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteSchemePairPatchReadback
-
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeCanonicalPairIso_patch_readback

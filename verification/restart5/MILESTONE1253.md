@@ -1,7 +1,0 @@
-# M1253 — polynomial local numerical donor recovery and literal prescribed generators
-
-Five exact pre-existing polynomial-local numerical modules are byte-identical to preserved sources and freshly named/independently checked. They cover generic-fibre primes (including zero and horizontal primes), the special-fibre generic point, and special-fibre closed points. Their output is exactly maximal-ideal spanFinrank=height, not a renamed regularity class or purity conclusion. Only four identified pinned Mathlib leaves were newly compiled, independently checked and separately classified as official dependencies. No full-limit or completion closure was introduced.
-
-The new prescribed-generator producer uses the original residue-polynomial surjection/kernel proof with a supplied known equality maximalIdeal O=span{r}, and produces q=span{C r,f} for every ideal q containing the extended base maximal ideal. It does not choose an arbitrary uniformizer. Its canonical original-base specialization sets r=(p:basePrime.localRing) using M1249 and map_natCast, yielding literal q=span{p,f}. All prime p are allowed numerically; this does not broaden the M1 p=2/3 production scope or assert new levels exist.
-
-Seven named Project modules plus four official leaves have independent standard-axiom/type checks. STOP before new Nakayama nonmembership, all-prime p-condition assembly, coefficient/stage regularity transport or purity. Existing numerical donor recovery is distinguished from those unproved new conclusions.

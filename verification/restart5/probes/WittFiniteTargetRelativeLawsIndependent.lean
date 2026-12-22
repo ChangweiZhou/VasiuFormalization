@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetRelativeLaws
-#check VasiuICM.wittFiniteTargetRelativeDividedValue_add
-#print axioms VasiuICM.wittFiniteTargetRelativeDividedValue_add
-#check VasiuICM.wittFiniteTargetRelativeDividedValue_smul
-#print axioms VasiuICM.wittFiniteTargetRelativeDividedValue_smul

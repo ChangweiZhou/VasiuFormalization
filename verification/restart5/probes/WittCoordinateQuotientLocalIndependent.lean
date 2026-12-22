@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinateQuotientLocal
-#check VasiuICM.wittCoordinateQuotient_local
-#print axioms VasiuICM.wittCoordinateQuotient_local

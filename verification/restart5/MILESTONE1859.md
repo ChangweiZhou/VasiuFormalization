@@ -1,3 +1,0 @@
-# M1859 — Actual restricted/full twist ideal reflection
-
-For every Frobenius-twist index, the actual restricted/full mixed-twist map reflects membership in the outer zero-head ideal times the target module. The actual coefficient commutation and both constant-coefficient surjectivities are derived internally. The ideal on the restricted source is the actual kernel of its constant coefficient map. One declaration/three gates. No finite/projective module, Hodge, F/D or V hypothesis is required, and no iteration-range or optional nilpotence conclusion is yet asserted. Private beyond fixed publication cutoff M1834.

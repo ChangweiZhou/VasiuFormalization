@@ -1,3 +1,0 @@
-import RequestProject.Reuse.NormalMorphismInverseCompatibility
-#check VasiuICM.normalMorphism_inverse_compatibility
-#print axioms VasiuICM.normalMorphism_inverse_compatibility

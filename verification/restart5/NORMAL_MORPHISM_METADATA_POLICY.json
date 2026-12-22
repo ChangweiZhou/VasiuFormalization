@@ -1,9 +1,0 @@
-{
-  "modules": [
-    "Reuse.PrincipalNormalBlockMaps",
-    "Reuse.PrincipalNormalMorphismCriterion",
-    "Reuse.PrincipalNormalPreservingBlocks"
-  ],
-  "excluded_declarations": [],
-  "policy": "All named+independent. Block existence, not uniqueness. Q restriction produced, exact g/gHat and D readbacks. No assumed lift or flat/free conditions."
-}

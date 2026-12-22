@@ -1,3 +1,0 @@
-# M1477 — Actual finite-target localness and original-operator normalization
-
-Localness is produced through the canonical surjection from the full restricted ring, with nontriviality supplied by the residue hom. Original operators on finite-projective P with explicit legitimate normal decomposition and ideal-action/generation laws are normalized using produced finite coordinates and a recovered automorphism, with exact original D/F readbacks. The normal decomposition is input, not silently produced from weaker quotient axioms. No crystalline equivalence or original-group association claimed. Private beyond cutoff M1460.

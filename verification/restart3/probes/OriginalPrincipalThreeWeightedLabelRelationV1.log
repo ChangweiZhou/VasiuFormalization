@@ -1,8 +1,0 @@
-/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/OriginalPrincipalThreeWeightedLabelRelationV1.lean:11:2: warning: 'congr 1' tactic does nothing
-
-Note: This linter can be disabled with `set_option linter.unusedTactic false`
-'VasiuICM.degreeDiagonal_eq_weightedDiagonalTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.originalPrincipalThree_weightedLabel_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.originalPrincipalThree_weightedLabel_inverse_relation' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

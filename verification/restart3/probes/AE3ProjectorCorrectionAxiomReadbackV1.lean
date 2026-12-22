@@ -1,4 +1,0 @@
-import RequestProject.Conditional.AE3ProjectorCorrection
-
-#print axioms VasiuICM.AE3ProjectorCorrectionData.projector_image_kernel_split
-#print axioms VasiuICM.AE3ProjectorCorrectionData.linearized_conjugation_replace_by_projector

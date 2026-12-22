@@ -1,7 +1,0 @@
-import RequestProject.Reuse.WittCoordinateAuxiliaryNormalGeneration
-#check VasiuICM.wittCoordinateAuxiliaryGenerator
-#print axioms VasiuICM.wittCoordinateAuxiliaryGenerator
-#check VasiuICM.wittCoordinateAuxiliaryGenerator_divided
-#print axioms VasiuICM.wittCoordinateAuxiliaryGenerator_divided
-#check VasiuICM.wittCoordinateAuxiliaryNormal_span
-#print axioms VasiuICM.wittCoordinateAuxiliaryNormal_span

@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPFullRelativeHodgeComparison
-set_option pp.universes true
-#check @VasiuICM.wittCharPFullRelative_commonReduction
-#print axioms VasiuICM.wittCharPFullRelative_commonReduction
-#check @VasiuICM.wittCharPFullRelative_hodge_iff
-#print axioms VasiuICM.wittCharPFullRelative_hodge_iff

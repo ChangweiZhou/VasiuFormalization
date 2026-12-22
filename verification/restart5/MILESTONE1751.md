@@ -1,3 +1,0 @@
-# M1751 — Actual chosen arbitrary exact row
-
-An injective nonunital algebra map with image the kernel of the next map is identified with the genuine kernel by actual codRestriction and its inverse. The actual chosen functor maps preserve this inverse and first-map factorization, transferring chosen-kernel injection and range=kernel to the original supplied exact row. Eleven declarations/fifteen gates. The bundled actual functor exact-row wrapper also assembles right surjectivity from the checked chosen-kernel result under surjective next map. No representation/purity claim. Original weak-window/base-residue hypotheses remain where required. Private beyond M1686.

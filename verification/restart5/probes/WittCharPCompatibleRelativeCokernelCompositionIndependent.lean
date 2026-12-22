@@ -1,9 +1,0 @@
-import RequestProject.Reuse.WittCharPCompatibleRelativeCokernelComposition
-
-set_option pp.universes true
-#check @VasiuICM.wittCharPCompatibleRelativeCokernelComposite
-#print axioms VasiuICM.wittCharPCompatibleRelativeCokernelComposite
-#check @VasiuICM.wittCharPCompatibleRelativeCokernelComposite_mk
-#print axioms VasiuICM.wittCharPCompatibleRelativeCokernelComposite_mk
-#check @VasiuICM.wittCharPCompatibleRelativeCokernelComposite_eq_map
-#print axioms VasiuICM.wittCharPCompatibleRelativeCokernelComposite_eq_map

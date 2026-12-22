@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPFullAugmentationNilFunctor
-set_option pp.universes true
-#check @VasiuICM.wittCharPFullAugmentationNilFunctor
-#print axioms VasiuICM.wittCharPFullAugmentationNilFunctor
-#check @VasiuICM.wittCharPFullAugmentationNilFunctorIso
-#print axioms VasiuICM.wittCharPFullAugmentationNilFunctorIso

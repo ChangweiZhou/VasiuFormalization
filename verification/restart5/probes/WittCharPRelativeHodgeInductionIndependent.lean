@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPRelativeHodgeInduction
-set_option pp.universes true
-#check @VasiuICM.wittCharPRestrictedZeroHead_sectionReduction
-#print axioms VasiuICM.wittCharPRestrictedZeroHead_sectionReduction
-#check @VasiuICM.wittCharPRelativeHodge_induction
-#print axioms VasiuICM.wittCharPRelativeHodge_induction

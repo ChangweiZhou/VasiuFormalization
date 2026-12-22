@@ -1,4 +1,0 @@
-VasiuICM.WeierstrassCubic.projectiveScheme_structure_flat.{u} {A : Type u} [CommRing A] (W : WeierstrassCurve A) :
-  AlgebraicGeometry.Flat (VasiuICM.WeierstrassCubic.structureMorphism W)
-'VasiuICM.WeierstrassCubic.projectiveScheme_structure_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
-elapsed 3.228 seconds; user 2.734; system 0.486

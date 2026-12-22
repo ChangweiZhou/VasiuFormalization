@@ -1,4 +1,0 @@
-import RequestProject.Reuse.BreuilWindowComparisonChoiceCoherence
-set_option pp.universes true in
-#check VasiuICM.breuilWindowComparisons_exists_coherentFamily
-#print axioms VasiuICM.breuilWindowComparisons_exists_coherentFamily

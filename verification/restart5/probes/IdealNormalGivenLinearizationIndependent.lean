@@ -1,9 +1,0 @@
-import RequestProject.Reuse.IdealNormalGivenLinearization
-#check VasiuICM.idealNormalGivenLinearization
-#print axioms VasiuICM.idealNormalGivenLinearization
-#check VasiuICM.idealNormalGivenLinearization_tmul
-#print axioms VasiuICM.idealNormalGivenLinearization_tmul
-#check VasiuICM.idealNormalGivenAutomorphism
-#print axioms VasiuICM.idealNormalGivenAutomorphism
-#check VasiuICM.idealNormalGivenAutomorphism_basis
-#print axioms VasiuICM.idealNormalGivenAutomorphism_basis

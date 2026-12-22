@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicOriginLineAlgebra
-#print axioms VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.LineData.origin_intercept
-#print axioms VasiuICM.WeierstrassCubic.BothInfinityOverlapAlgebra.LineData.origin_coordinates_cross

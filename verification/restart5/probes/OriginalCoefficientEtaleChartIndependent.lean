@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.OriginalCoefficientEtaleChart
-#check VasiuICM.StandardModularIntegralLevelThree.originalCoefficientEtaleChartEquiv
-#print axioms VasiuICM.StandardModularIntegralLevelThree.originalCoefficientEtaleChartEquiv

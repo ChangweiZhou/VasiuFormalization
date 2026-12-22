@@ -1,4 +1,0 @@
-import RequestProject.Reuse.GenericNativeComponent
-#print axioms VasiuICM.nativeCoverComponentIso
-#print axioms VasiuICM.nativeCoverComponentIso_fst
-#print axioms VasiuICM.nativeCoverComponentIso_snd_ka

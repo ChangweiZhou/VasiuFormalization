@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealNormalMorphismDefectRange
-#check VasiuICM.idealNormalMorphismDefect_mem_kernel_product
-#print axioms VasiuICM.idealNormalMorphismDefect_mem_kernel_product

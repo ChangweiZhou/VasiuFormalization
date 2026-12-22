@@ -1,9 +1,0 @@
-import RequestProject.Reuse.NormalCoordinateSubmoduleEquiv
-#check VasiuICM.normalCoordinateSubmoduleEquiv
-#print axioms VasiuICM.normalCoordinateSubmoduleEquiv
-#check VasiuICM.normalCoordinateSubmoduleEquiv_coe
-#print axioms VasiuICM.normalCoordinateSubmoduleEquiv_coe
-#check VasiuICM.normalCoordinateSubmoduleEquiv_scalar_coe
-#print axioms VasiuICM.normalCoordinateSubmoduleEquiv_scalar_coe
-#check VasiuICM.normalCoordinate_ideal_smul_mem
-#print axioms VasiuICM.normalCoordinate_ideal_smul_mem

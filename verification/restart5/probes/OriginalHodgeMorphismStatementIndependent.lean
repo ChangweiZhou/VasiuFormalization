@@ -1,7 +1,0 @@
-import RequestProject.Reuse.OriginalHodgeMorphismStatement
-#check VasiuICM.OriginalHodgeMorphismStatement
-#print axioms VasiuICM.OriginalHodgeMorphismStatement
-#check VasiuICM.originalHodgeMorphismStatement_readback
-#print axioms VasiuICM.originalHodgeMorphismStatement_readback
-#check VasiuICM.originalHodgeMorphismStatement_of_normalCoordinates
-#print axioms VasiuICM.originalHodgeMorphismStatement_of_normalCoordinates

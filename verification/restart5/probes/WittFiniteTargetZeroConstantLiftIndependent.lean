@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetZeroConstantLift
-#check VasiuICM.wittFiniteTarget_zeroConstant_lift
-#print axioms VasiuICM.wittFiniteTarget_zeroConstant_lift

@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPFullTestMapsSquares
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalFullTestMaps_operators
-#print axioms VasiuICM.wittCharPOriginalFullTestMaps_operators

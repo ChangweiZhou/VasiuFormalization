@@ -1,9 +1,0 @@
-{
-  "source": "vasiu-rebuilt3-20261027/RequestProject/Verified/FlatCoverDescent.lean",
-  "original_copy": "source-drafts/p0-migration/source-review-provenance/FlatCoverDescent.original.lean",
-  "original_sha256": "0e812df5b4b50dfb01cc9c76fe0589e2c7c82d356781821f40f9b50bb0614c40",
-  "draft": "source-drafts/p0-migration/FlatCoverDescentNamedImportsV1.lean",
-  "draft_sha256": "9df4f681e38e423a5c5fc4770f7f8b4b6f8c152366c55c8aca85c0d3b63c70fd",
-  "change": "Only tactic aggregate replaced by Ext, Push, FinCases for exact used tactic extensions. All bodies/nontactic imports unchanged.",
-  "status": "source-only uncompiled"
-}

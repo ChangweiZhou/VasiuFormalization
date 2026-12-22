@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationWindowBoundEquivNaturality
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationCokernelBoundEquiv_window_natural
-#print axioms VasiuICM.wittCharPUnitizationCokernelBoundEquiv_window_natural

@@ -1,6 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicDoubleSecantAlgebra
-#print axioms VasiuICM.WeierstrassCubic.doubleSecantDifference_isRegular
-#print axioms VasiuICM.WeierstrassCubic.doubleSecant_localization_injective
-#print axioms VasiuICM.WeierstrassCubic.doubleSecantOuter
-#print axioms VasiuICM.WeierstrassCubic.doubleSecantOuter_left
-#print axioms VasiuICM.WeierstrassCubic.doubleSecantOuter_right

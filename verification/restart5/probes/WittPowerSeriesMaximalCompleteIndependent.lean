@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittPowerSeriesMaximalComplete
-#check VasiuICM.witt_maximalIdeal_complete
-#print axioms VasiuICM.witt_maximalIdeal_complete
-#check VasiuICM.witt_powerSeries_maximalIdeal_complete
-#print axioms VasiuICM.witt_powerSeries_maximalIdeal_complete

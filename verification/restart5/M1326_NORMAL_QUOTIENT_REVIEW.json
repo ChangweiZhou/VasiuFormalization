@@ -1,9 +1,0 @@
-{
-  "utc": "2026-11-03T05:49:29.593280+00:00",
-  "status": "PASS four named and independent",
-  "review": "source_iso_design PASS exact projection/kernel, quotient action and tensor basis semantics",
-  "construction": "Projection (l,t) to [t] has kernel range D_E and is surjective. E-torsion produces canonical A/(E) action on P/Q. Upgrade quotient and tensor comparisons to A/(E)-linear with literal mk readbacks. Base-changed T basis gives exact P/Q basis [(0,b_i)] and finite/free over A/(E).",
-  "hypotheses": "Quotient comparisons use no regularity, flatness or freeness. Final basis construction requires T basis; finite conclusion requires finite index. No assumptions on L beyond module.",
-  "repair": "Missing Pointwise scope caused HSMul synthesis failure and dependent timeout; exact scope restored under unchanged caps, failed evidence retained.",
-  "limits": "No group-associated window, classification or exactness. Window axioms/normal representation source audit remains next."
-}

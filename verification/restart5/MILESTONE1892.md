@@ -1,3 +1,0 @@
-# M1892 — Nilpotent Ideal Nil Algebra Adapter
-
-A genuinely nilpotent ideal in a commutative A-algebra is constructed as an object of the existing augmentation-nilpotent algebra category, preserving its native nonunital ring and restricted module action. Unitization.lift is used with injection only on the augmentation ideal; idealwise nilpotence transport gives the stated positive or successor exponent. No global Unitization injection, flatness, finite/projective or noetherian premise is added. This prepares universal truncated-polynomial tests; it is not a coordinate bijection, formal representation or geometric realization theorem. Private beyond publication M1834.

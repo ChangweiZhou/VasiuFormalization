@@ -1,3 +1,0 @@
-import RequestProject.Reuse.FiniteStageResidueFiniteTransfer
-#check VasiuICM.finiteStage_residue_finite_of_parameter
-#print axioms VasiuICM.finiteStage_residue_finite_of_parameter

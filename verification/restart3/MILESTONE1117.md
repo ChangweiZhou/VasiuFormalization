@@ -1,9 +1,0 @@
-# M1117 — Actual original source-prefix/two-quotient/final-matrix readbacks
-
-For an arbitrary actual original classifier point, its coefficient and both section readbacks propagate through the outgoing cyclic quotient, arbitrary middle matrix, and second quotient. The native coefficient comparison preserves final marking and both higher labels, producing final classifier and projected-section readbacks.
-
-Specializing to the ORIGINAL transition/source-matrix prefix now uses the actual upper native curve and its produced reduced matrix-column basis. The actual original matrix classifier group isomorphism supplies both source alignments; a carrier-level receiver and existential packaging avoid expensive full group-object/Over equality conversion without introducing assumptions or increasing limits. The actual original prefix/outgoing-e/middle-C/outgoing-d algebra has its exact coefficient and two section readbacks. Appending the actual final Qi matrix yields its genuinely changed level-three family/classifier and both Qi-column sections. The right factor is not discarded by kernel-range invariance.
-
-The final outer readbacks are terminal probe-only until their point-comparison importer is required. The previously terminal M1116 source classifier is now imported for this real consumer. Comments of two new source-input helpers were narrowed to their actual claims and rechecked; failed resource/typing candidates remain excluded. Accepted endpoints have standard axioms only. No full build or limit increase.
-
-Next: normalize the equal source modulus and full-right matrix reduction to match the native outer prescribed point, obtain original finite/limit outer-word equality under scalar-balanced total matrices, then discharge arbitrary nonintegral independence/composition. M1 and Target M remain unfinished.

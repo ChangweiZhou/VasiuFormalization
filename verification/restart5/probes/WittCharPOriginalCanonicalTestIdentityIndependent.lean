@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalCanonicalTestIdentity
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalCanonicalTestMaps_id_apply
-#print axioms VasiuICM.wittCharPOriginalCanonicalTestMaps_id_apply
-#check @VasiuICM.wittCharPOriginalCanonicalTestMaps_id_hodge
-#print axioms VasiuICM.wittCharPOriginalCanonicalTestMaps_id_hodge

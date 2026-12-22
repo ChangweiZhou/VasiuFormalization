@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittAdditionWeightedIdeal
-#check VasiuICM.wittAddition_coeff_mem_weighted_ideal
-#print axioms VasiuICM.wittAddition_coeff_mem_weighted_ideal

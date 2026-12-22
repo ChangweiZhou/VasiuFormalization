@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetNormalNativeMorphismLift
-#check VasiuICM.wittFiniteTargetNormal_existsUnique_nativeMorphism_lift
-#print axioms VasiuICM.wittFiniteTargetNormal_existsUnique_nativeMorphism_lift

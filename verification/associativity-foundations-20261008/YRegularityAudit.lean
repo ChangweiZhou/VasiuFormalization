@@ -1,4 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicYRegularity
-#print axioms VasiuICM.WeierstrassCubic.yPolynomial_coeff_zero
-#print axioms VasiuICM.WeierstrassCubic.affineV_isRegular
-#print axioms VasiuICM.WeierstrassCubic.affineV_localization_injective

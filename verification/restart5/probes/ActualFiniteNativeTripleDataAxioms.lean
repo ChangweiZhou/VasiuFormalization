@@ -1,2 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteNativeTripleData
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeNativeTripleMap

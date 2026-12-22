@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPRestrictedRelativeKernelLinear
-set_option pp.universes true
-#check @VasiuICM.wittCharPRestrictedRelativeKernelLinearEquiv
-#print axioms VasiuICM.wittCharPRestrictedRelativeKernelLinearEquiv
-#check @VasiuICM.wittCharPRestrictedRelativeKernelLinearEquiv_coe
-#print axioms VasiuICM.wittCharPRestrictedRelativeKernelLinearEquiv_coe
-#check @VasiuICM.wittCharPRestrictedRelativeKernelLinearEquiv_symm_coe
-#print axioms VasiuICM.wittCharPRestrictedRelativeKernelLinearEquiv_symm_coe

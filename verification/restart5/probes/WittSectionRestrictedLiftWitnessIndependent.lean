@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittSectionRestrictedLiftWitness
-#check VasiuICM.wittSectionRestricted_lift_witness
-#print axioms VasiuICM.wittSectionRestricted_lift_witness

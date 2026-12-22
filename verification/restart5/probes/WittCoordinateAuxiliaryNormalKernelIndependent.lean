@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittCoordinateAuxiliaryNormalKernel
-#check VasiuICM.wittCoordinateAuxiliaryNormal_frobenius_kernel
-#print axioms VasiuICM.wittCoordinateAuxiliaryNormal_frobenius_kernel
-#check VasiuICM.wittCoordinateAuxiliaryNormal_divided_kernel
-#print axioms VasiuICM.wittCoordinateAuxiliaryNormal_divided_kernel

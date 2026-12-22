@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputInverseOverlapCompatibility
-#check VasiuICM.TypedActualInputGlue.inputInverse_overlap_compatibility
-#print axioms VasiuICM.TypedActualInputGlue.inputInverse_overlap_compatibility

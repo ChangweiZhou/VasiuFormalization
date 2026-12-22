@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicInverseBothInfinityComparison
-#print axioms VasiuICM.WeierstrassCubic.bothInfinity_inverse_output_ringHom
-#print axioms VasiuICM.WeierstrassCubic.bothInfinitySum_inverse

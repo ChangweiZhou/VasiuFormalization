@@ -1,4 +1,0 @@
-import RequestProject.Reuse.RingHomCoefficientTensorCoordinates
-set_option pp.universes true
-#check @VasiuICM.ringHomCoefficientTensorEquiv_coordinates
-#print axioms VasiuICM.ringHomCoefficientTensorEquiv_coordinates

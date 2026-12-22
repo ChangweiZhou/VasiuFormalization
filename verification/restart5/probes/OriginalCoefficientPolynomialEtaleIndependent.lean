@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.OriginalCoefficientPolynomialEtale
-#check VasiuICM.StandardModularIntegralLevelThree.originalCoordinateRing_polynomialEtale
-#print axioms VasiuICM.StandardModularIntegralLevelThree.originalCoordinateRing_polynomialEtale

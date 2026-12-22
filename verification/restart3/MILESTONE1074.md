@@ -1,5 +1,0 @@
-# M1074 — Actual whole represented integral action on the SAME limit
-
-The existing represented whole integral GL2 subgroup now acts through native automorphisms over the original ground on the SAME original inverse limit. Actual finite-stage identity and multiplication, inverse-residue arithmetic, and literal limit projection extensionality produce the identity and contravariant multiplication laws. The native automorphism construction uses these proved laws and the proved ground square, not supplied action or compatibility assumptions. Projection readbacks identify the action with the constructed original-stage matrix maps.
-
-This closes the whole-integral action gate. Exact agreement with the earlier principal-three and unsigned-swap actions is being checked separately. This does not construct the full nonintegral adelic action or establish word independence, independent source identification, healthy extension or reciprocity. No old-coordinate linearity or infinite-base Noetherianity/smoothness is asserted. All three exact probes/importers succeeded at unchanged limits.

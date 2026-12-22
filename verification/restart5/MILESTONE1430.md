@@ -1,3 +1,0 @@
-# M1430 — Ghost-weighted multiplication on square-zero Witt coefficients
-
-For arbitrary commutative A, J²=0, and x with coefficients in J, (x*y)_n equals x_n times the nth ghost polynomial of arbitrary y. The pinned integer remainder is left-weight homogeneous and supported below n; a checked weighted degree bound forces at least two x-family factors, so its evaluation vanishes. Lower ghost powers of x vanish, and ordinary ring arithmetic cancels matching cross terms. All six named/independent checks pass with standard axioms at unchanged caps. Rejected C/map_pow spelling preserved. No pJ=0, CharP, p-regularity or target p-cancellation is assumed. Relative left shift/frame, kappa/inverse-limit and group association remain open. Private after M1299.

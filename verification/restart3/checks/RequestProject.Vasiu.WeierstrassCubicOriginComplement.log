@@ -1,8 +1,0 @@
-VasiuICM.WeierstrassCubic.exists_affineAlgSection_of_disjoint_origin.{u} {A : Type u} [CommRing A]
-  (W : WeierstrassCurve A)
-  (s :
-    NeronModelInfra.SchemeHomOver
-      (CategoryTheory.CategoryStruct.id (AlgebraicGeometry.Spec { carrier := A, commRing := inst✝ }))
-      (VasiuICM.WeierstrassCubic.structureMorphism W))
-  (hdis : Disjoint (Set.range ⇑↑s) (Set.range ⇑(VasiuICM.WeierstrassCubic.yOriginSection W))) :
-  ∃ f, VasiuICM.WeierstrassCubic.affineAlgSection W f = ↑s

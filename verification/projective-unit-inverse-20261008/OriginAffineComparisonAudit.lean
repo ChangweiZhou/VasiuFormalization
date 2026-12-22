@@ -1,4 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicOriginAffineComparison
-#print axioms VasiuICM.WeierstrassCubic.inputInfinity_origin_output_ringHom
-#print axioms VasiuICM.WeierstrassCubic.inputInfinityPairSum_origin_left
-#print axioms VasiuICM.WeierstrassCubic.inputInfinityPairSum_scheme_origin_left

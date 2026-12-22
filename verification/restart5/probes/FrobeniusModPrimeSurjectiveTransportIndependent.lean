@@ -1,3 +1,0 @@
-import RequestProject.Reuse.FrobeniusModPrimeSurjectiveTransport
-#check VasiuICM.frobeniusModPrime_surjective_transport
-#print axioms VasiuICM.frobeniusModPrime_surjective_transport

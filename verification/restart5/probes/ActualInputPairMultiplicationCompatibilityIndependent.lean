@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputPairMultiplicationCompatibility
-#check VasiuICM.TypedActualInputGlue.inputPairMultiplication_compatibility
-#print axioms VasiuICM.TypedActualInputGlue.inputPairMultiplication_compatibility

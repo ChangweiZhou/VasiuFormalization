@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalRestrictedVerschiebungCanonical
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalRestrictedVerschiebung
-#print axioms VasiuICM.wittCharPOriginalRestrictedVerschiebung
-#check @VasiuICM.wittCharPOriginalRestrictedVerschiebung_spec
-#print axioms VasiuICM.wittCharPOriginalRestrictedVerschiebung_spec
-#check @VasiuICM.wittCharPOriginalRestrictedVerschiebung_unique
-#print axioms VasiuICM.wittCharPOriginalRestrictedVerschiebung_unique

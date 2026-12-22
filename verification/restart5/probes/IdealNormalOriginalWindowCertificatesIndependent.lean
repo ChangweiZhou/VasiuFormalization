@@ -1,5 +1,0 @@
-import RequestProject.Reuse.IdealNormalOriginalWindowCertificates
-#check VasiuICM.idealNormal_originalQuotientModule_eq
-#print axioms VasiuICM.idealNormal_originalQuotientModule_eq
-#check VasiuICM.idealNormal_originalWindow_certificates
-#print axioms VasiuICM.idealNormal_originalWindow_certificates

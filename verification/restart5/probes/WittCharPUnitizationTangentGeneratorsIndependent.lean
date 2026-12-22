@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationTangentGenerators
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationTangentCoefficientMap
-#print axioms VasiuICM.wittCharPUnitizationTangentCoefficientMap
-#check @VasiuICM.wittCharPUnitizationRelativeTensorMap_pureHead
-#print axioms VasiuICM.wittCharPUnitizationRelativeTensorMap_pureHead
-#check @VasiuICM.wittCharPUnitizationSquareZeroTangentEquiv_map_pureHead
-#print axioms VasiuICM.wittCharPUnitizationSquareZeroTangentEquiv_map_pureHead

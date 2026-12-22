@@ -1,3 +1,0 @@
-# M1586 — Actual full-S principal window round trip
-
-Instantiates the generic identification theorem on S=W(k)[[X0,X1]], E=p-X0 and actual Witt Frobenius with canonical finite coordinate basis and regularity internally discharged. Constructs carrier and operator comparison and retains identification of every valid independently produced reverse tuple. Initial explicit-only draft and exact strengthening diffs retained. Normal named, independent and full original consumer pass unchanged first execution. Arbitrary original-window normal-decomposition/ambient transport remains separate. No S/Jn or group-equivalence claim.

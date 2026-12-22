@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPResidueSectionNaturality
-set_option pp.universes true
-#check @VasiuICM.wittCharP_perfectLift_unique
-#print axioms VasiuICM.wittCharP_perfectLift_unique
-#check @VasiuICM.wittCharPResidueSection_naturality
-#print axioms VasiuICM.wittCharPResidueSection_naturality

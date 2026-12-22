@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetRelativeDivided
-#check VasiuICM.wittFiniteTargetRelativeDivided
-#print axioms VasiuICM.wittFiniteTargetRelativeDivided
-#check VasiuICM.wittFiniteTargetRelativeDivided_coeff
-#print axioms VasiuICM.wittFiniteTargetRelativeDivided_coeff

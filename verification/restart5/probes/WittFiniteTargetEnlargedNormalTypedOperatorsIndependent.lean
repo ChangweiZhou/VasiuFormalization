@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetEnlargedNormalTypedOperators
-#check VasiuICM.wittFiniteTargetEnlargedNormalDivided
-#print axioms VasiuICM.wittFiniteTargetEnlargedNormalDivided
-#check VasiuICM.wittFiniteTargetEnlargedNormalFrobenius
-#print axioms VasiuICM.wittFiniteTargetEnlargedNormalFrobenius

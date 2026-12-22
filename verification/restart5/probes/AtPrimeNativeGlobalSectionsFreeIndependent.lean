@@ -1,2 +1,0 @@
-import RequestProject.Reuse.AtPrimeNativeGlobalSectionsFree
-#print axioms VasiuICM.atPrimeNativeGlobalSections_finite_free

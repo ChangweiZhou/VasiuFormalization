@@ -1,5 +1,0 @@
-import RequestProject.Reuse.AtPrimeNativeGroupMorphismPair
-#check VasiuICM.atPrimeNativeGroupMorphism_over
-#print axioms VasiuICM.atPrimeNativeGroupMorphism_over
-#check VasiuICM.atPrimeNativeGroupMorphism_pair_naturality
-#print axioms VasiuICM.atPrimeNativeGroupMorphism_pair_naturality

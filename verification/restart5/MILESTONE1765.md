@@ -1,3 +1,0 @@
-# M1765 — Actual full-test comparison squares
-
-Actual restricted-B to independent full-B ambient and Hodge maps are constructed with original-generator readbacks. Their F/D intertwining is derived from original readbacks, actual frame compatibility and ideal actions, rather than supplied as a desired square. Four declarations/nine gates. The independent full-B operators remain those constructed from original data. This is an ambient comparison; finite-support relative preservation, Hodge identification and differential comparison remain separate. No equivalence, hat removal or purity claim. Private beyond M1686.

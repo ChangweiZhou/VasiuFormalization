@@ -1,4 +1,0 @@
-import RequestProject.Reuse.NativeTensorCokernelComparison
-set_option pp.universes true in
-#check VasiuICM.ringHomTensor_exists_cokernelComparison
-#print axioms VasiuICM.ringHomTensor_exists_cokernelComparison

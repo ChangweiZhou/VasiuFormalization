@@ -1,7 +1,0 @@
-import RequestProject.Reuse.CompletionExtendedMaximalIdeal
-#check VasiuICM.completion_extendedIdeal_isMaximal
-#print axioms VasiuICM.completion_extendedIdeal_isMaximal
-#check VasiuICM.completion_extendedIdeal_comap
-#print axioms VasiuICM.completion_extendedIdeal_comap
-#check VasiuICM.completion_extendedIdeal_residue_kernel
-#print axioms VasiuICM.completion_extendedIdeal_residue_kernel

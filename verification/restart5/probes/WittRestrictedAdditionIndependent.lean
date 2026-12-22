@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittRestrictedAddition
-#check VasiuICM.wittRestricted_add_tail
-#print axioms VasiuICM.wittRestricted_add_tail

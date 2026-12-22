@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationCokernelBoundRoundTrip
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationCokernelBound_roundTrip
-#print axioms VasiuICM.wittCharPUnitizationCokernelBound_roundTrip

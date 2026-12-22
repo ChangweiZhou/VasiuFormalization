@@ -1,6 +1,0 @@
-import RequestProject.Reuse.TwistedVerschiebungStepNaturality
-set_option pp.universes true
-#check @VasiuICM.ringHomTensorFlatten_map_natural
-#print axioms VasiuICM.ringHomTensorFlatten_map_natural
-#check @VasiuICM.twistedVerschiebungStep_natural
-#print axioms VasiuICM.twistedVerschiebungStep_natural

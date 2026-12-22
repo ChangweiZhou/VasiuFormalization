@@ -1,4 +1,0 @@
-import RequestProject.Reuse.MatrixFactorizationUnitPivot
-set_option pp.universes true in
-#check VasiuICM.matrixFactorization_unitPivot_blocks
-#print axioms VasiuICM.matrixFactorization_unitPivot_blocks

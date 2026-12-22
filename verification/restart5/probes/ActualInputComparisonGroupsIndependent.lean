@@ -1,9 +1,0 @@
-import RequestProject.Vasiu.ActualInputComparisonGroups
-#check VasiuICM.TypedActualInputGlue.inputFullGroup
-#print axioms VasiuICM.TypedActualInputGlue.inputFullGroup
-#check VasiuICM.TypedActualInputGlue.inputOriginalGroup
-#print axioms VasiuICM.TypedActualInputGlue.inputOriginalGroup
-#check VasiuICM.TypedActualInputGlue.inputOriginalToFullGroupMap
-#print axioms VasiuICM.TypedActualInputGlue.inputOriginalToFullGroupMap
-#check VasiuICM.TypedActualInputGlue.inputOriginalRestrictionGroupMap
-#print axioms VasiuICM.TypedActualInputGlue.inputOriginalRestrictionGroupMap

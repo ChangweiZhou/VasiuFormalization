@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPFrobeniusQuotientGenerators
-set_option pp.universes true
-#check @VasiuICM.wittCharPFrobeniusQuotientTestMap_tmul
-#print axioms VasiuICM.wittCharPFrobeniusQuotientTestMap_tmul
-#check @VasiuICM.wittCharPFrobeniusQuotientWindowMap_tmul
-#print axioms VasiuICM.wittCharPFrobeniusQuotientWindowMap_tmul

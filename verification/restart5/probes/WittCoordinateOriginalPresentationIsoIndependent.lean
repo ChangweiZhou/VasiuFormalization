@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinateOriginalPresentationIso
-#check VasiuICM.wittCoordinateAuxiliaryOriginal_presentations_uniqueIso
-#print axioms VasiuICM.wittCoordinateAuxiliaryOriginal_presentations_uniqueIso

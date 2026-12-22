@@ -1,9 +1,0 @@
-import RequestProject.Reuse.PinnedCompletionFGKernel
-#check VasiuICM.PinnedCompletion.map_power_subtype_smul
-#print axioms VasiuICM.PinnedCompletion.map_power_subtype_smul
-#check VasiuICM.PinnedCompletion.exists_power_completion_preimage
-#print axioms VasiuICM.PinnedCompletion.exists_power_completion_preimage
-#check VasiuICM.PinnedCompletion.power_completion_image_mem
-#print axioms VasiuICM.PinnedCompletion.power_completion_image_mem
-#check VasiuICM.PinnedCompletion.ker_eval_eq_power_smul
-#print axioms VasiuICM.PinnedCompletion.ker_eval_eq_power_smul

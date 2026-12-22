@@ -1,7 +1,0 @@
-import RequestProject.Reuse.ScalarExtensionAnnihilators
-#check VasiuICM.scalarExtension_smul_tmul
-#print axioms VasiuICM.scalarExtension_smul_tmul
-#check VasiuICM.scalarExtension_annihilator
-#print axioms VasiuICM.scalarExtension_annihilator
-#check VasiuICM.scalarExtension_cokernel_annihilator
-#print axioms VasiuICM.scalarExtension_cokernel_annihilator

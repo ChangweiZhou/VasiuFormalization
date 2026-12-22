@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPFullCoefficientWindow
-set_option pp.universes true
-#check @VasiuICM.wittCharPFullCoefficientWindow
-#print axioms VasiuICM.wittCharPFullCoefficientWindow
-#check @VasiuICM.wittCharPFullCoefficientWindow_carrier
-#print axioms VasiuICM.wittCharPFullCoefficientWindow_carrier
-#check @VasiuICM.wittCharPFullCoefficientWindow_hodge
-#print axioms VasiuICM.wittCharPFullCoefficientWindow_hodge

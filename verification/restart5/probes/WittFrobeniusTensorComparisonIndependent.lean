@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFrobeniusTensorComparison
-#check VasiuICM.wittPowerSeriesFrobenius_square
-#print axioms VasiuICM.wittPowerSeriesFrobenius_square
-#check VasiuICM.wittFrobeniusTensorComparison
-#print axioms VasiuICM.wittFrobeniusTensorComparison

@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualLocalizedSquareSpecNaturality
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedSquareSpec_full
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedSquareSpec_transition

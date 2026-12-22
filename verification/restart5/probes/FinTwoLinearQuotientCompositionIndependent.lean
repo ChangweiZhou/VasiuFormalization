@@ -1,3 +1,0 @@
-import RequestProject.Reuse.FinTwoLinearQuotientComposition
-#check VasiuICM.finTwoLinearQuotientComposition_readbacks
-#print axioms VasiuICM.finTwoLinearQuotientComposition_readbacks

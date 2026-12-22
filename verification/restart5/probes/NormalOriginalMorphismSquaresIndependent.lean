@@ -1,7 +1,0 @@
-import RequestProject.Reuse.NormalOriginalMorphismSquares
-#check VasiuICM.normalOriginalMorphism_divided_square
-#print axioms VasiuICM.normalOriginalMorphism_divided_square
-#check VasiuICM.normalOriginalMorphism_frobenius_square
-#print axioms VasiuICM.normalOriginalMorphism_frobenius_square
-#check VasiuICM.normalOriginalMorphism_reduction_square
-#print axioms VasiuICM.normalOriginalMorphism_reduction_square

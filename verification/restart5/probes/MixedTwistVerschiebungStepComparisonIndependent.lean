@@ -1,4 +1,0 @@
-import RequestProject.Reuse.MixedTwistVerschiebungStepComparison
-set_option pp.universes true
-#check @VasiuICM.mixedTwistScalarExtensionPower_step
-#print axioms VasiuICM.mixedTwistScalarExtensionPower_step

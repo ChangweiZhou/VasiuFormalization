@@ -1,9 +1,0 @@
-import RequestProject.Reuse.OriginalHodgeMorphismRestriction
-#check VasiuICM.originalHodgeMorphism_preserves
-#print axioms VasiuICM.originalHodgeMorphism_preserves
-#check VasiuICM.originalHodgeMorphismRestriction
-#print axioms VasiuICM.originalHodgeMorphismRestriction
-#check VasiuICM.originalHodgeMorphismRestriction_coe
-#print axioms VasiuICM.originalHodgeMorphismRestriction_coe
-#check VasiuICM.originalHodgeMorphismRestriction_unique
-#print axioms VasiuICM.originalHodgeMorphismRestriction_unique

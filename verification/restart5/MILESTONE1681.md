@@ -1,3 +1,0 @@
-# M1681 — Actual additive target map and naturality
-
-Derived changing-target Hodge and divided squares preserve the actual additive differential range, inducing the native quotient target map with literal coefficient-change readbacks. Original quotient-to-test maps commute with it. Six declarations/two modules, all original gates and independent review passed. A minimal proof conversion resolves the local elaborator recursion with unchanged resource caps and statements; failure diagnostics retained. No quotient isomorphism, module action, representability, general group realization or purity conclusion.

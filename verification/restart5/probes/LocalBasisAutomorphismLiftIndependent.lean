@@ -1,3 +1,0 @@
-import RequestProject.Reuse.LocalBasisAutomorphismLift
-#check VasiuICM.localBasisAutomorphism_exists_lift
-#print axioms VasiuICM.localBasisAutomorphism_exists_lift

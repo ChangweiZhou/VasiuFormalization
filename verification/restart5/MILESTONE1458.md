@@ -1,3 +1,0 @@
-# M1458 — Actual scalar inclusion and normal Frobenius coordinates
-
-The exact split scalar kernel inclusion and actual normal Frobenius-coordinate declarations pass named/independent at unchanged caps. Their statements and proof bodies match the prior combined candidate. The D-coordinate leaf still hit the 180-second wall cap with import-only output; it is quarantined and not promoted. A same-statement marked no-export diagnostic is next and unexecuted. No phase cause is inferred from timeout alone. Actual window-feedback identification, crystalline equivalence, inverse limits and group association remain open. Private after M1299.

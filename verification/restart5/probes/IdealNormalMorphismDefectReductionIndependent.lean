@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealNormalMorphismDefectReduction
-#check VasiuICM.idealNormalMorphismDefect_reduction_zero
-#print axioms VasiuICM.idealNormalMorphismDefect_reduction_zero

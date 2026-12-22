@@ -1,7 +1,0 @@
-import RequestProject.Reuse.WittCoordinateIdealFrobenius
-#check VasiuICM.wittCoordinateIdeal_frobenius_le
-#print axioms VasiuICM.wittCoordinateIdeal_frobenius_le
-#check VasiuICM.wittCoordinateIdeal_frobenius_pow_le
-#print axioms VasiuICM.wittCoordinateIdeal_frobenius_pow_le
-#check VasiuICM.wittCoordinateIdeal_frobenius_mem
-#print axioms VasiuICM.wittCoordinateIdeal_frobenius_mem

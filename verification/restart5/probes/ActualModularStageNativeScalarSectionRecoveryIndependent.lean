@@ -1,2 +1,0 @@
-import RequestProject.Vasiu.ActualModularStageNativeScalarSectionRecovery
-#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStage_exists_nativeScalarSectionRecovery

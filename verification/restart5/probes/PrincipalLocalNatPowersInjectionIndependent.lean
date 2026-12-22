@@ -1,3 +1,0 @@
-import RequestProject.Reuse.PrincipalLocalNatPowersInjection
-#check VasiuICM.principalLocal_natPowersMap_injective
-#print axioms VasiuICM.principalLocal_natPowersMap_injective

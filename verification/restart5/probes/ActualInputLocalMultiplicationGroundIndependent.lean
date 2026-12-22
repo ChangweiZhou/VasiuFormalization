@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputLocalMultiplicationGround
-#check VasiuICM.TypedActualInputGlue.inputLocalMultiplication_over
-#print axioms VasiuICM.TypedActualInputGlue.inputLocalMultiplication_over

@@ -1,7 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicGlobalAdditionCoverage
-
-#print axioms VasiuICM.WeierstrassCubic.bothInfinityPairOpenInclusion_opensRange
-#print axioms VasiuICM.WeierstrassCubic.bothInfinityPair_firstAffine_preimage
-#print axioms VasiuICM.WeierstrassCubic.bothInfinityPair_secondAffine_preimage
-#print axioms VasiuICM.WeierstrassCubic.bothInfinityPairOpenInclusion_le_finalDomains
-#print axioms VasiuICM.WeierstrassCubic.globalAdditionDomains_sup_eq_top

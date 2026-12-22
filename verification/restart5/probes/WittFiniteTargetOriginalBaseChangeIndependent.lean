@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetOriginalBaseChange
-#check VasiuICM.wittFiniteTargetOriginalBaseChange
-#print axioms VasiuICM.wittFiniteTargetOriginalBaseChange
-#check VasiuICM.wittFiniteTargetOriginalBaseChange_tmul
-#print axioms VasiuICM.wittFiniteTargetOriginalBaseChange_tmul

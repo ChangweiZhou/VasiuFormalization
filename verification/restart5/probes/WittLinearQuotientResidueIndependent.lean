@@ -1,7 +1,0 @@
-import RequestProject.Reuse.WittLinearQuotientResidue
-#check VasiuICM.wittLinearQuotientResidue
-#print axioms VasiuICM.wittLinearQuotientResidue
-#check VasiuICM.wittLinearQuotientResidue_mk
-#print axioms VasiuICM.wittLinearQuotientResidue_mk
-#check VasiuICM.wittLinearQuotientResidue_C
-#print axioms VasiuICM.wittLinearQuotientResidue_C

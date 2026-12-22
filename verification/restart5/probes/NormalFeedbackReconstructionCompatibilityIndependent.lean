@@ -1,5 +1,0 @@
-import RequestProject.Reuse.NormalFeedbackReconstructionCompatibility
-#check VasiuICM.semilinearCorrection_reconstruction_comp
-#print axioms VasiuICM.semilinearCorrection_reconstruction_comp
-#check VasiuICM.idealNormalFeedback_add_representation
-#print axioms VasiuICM.idealNormalFeedback_add_representation

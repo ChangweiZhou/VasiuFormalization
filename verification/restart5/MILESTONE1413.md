@@ -1,3 +1,0 @@
-# M1413 — Finite Hodge restriction certificate
-
-Canonical quotient factor-image compatibility produces QH+IP=QI and HP inclusion. Original divided ideal action/generation and a principal generator with divided value one yield generation and H-action for the exact restriction D.comp inclusion, with the same F. Combining the independently produced normal coordinates gives a transparent fully quantified coordinate-window restriction certificate and exact rfl expansion. Localness/Jacobson, scalar compatibility and generator-one are explicit honest generic premises; actual Witt specialization remains uncompiled. No arbitrary-original-P adaptation, target comparison or group classification. Private after M1299.

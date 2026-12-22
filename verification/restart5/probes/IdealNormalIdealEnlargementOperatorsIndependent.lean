@@ -1,5 +1,0 @@
-import RequestProject.Reuse.IdealNormalIdealEnlargementOperators
-#check VasiuICM.idealNormalIdealInclusion_coordinate
-#print axioms VasiuICM.idealNormalIdealInclusion_coordinate
-#check VasiuICM.idealNormalSubmoduleDivided_ideal_restriction
-#print axioms VasiuICM.idealNormalSubmoduleDivided_ideal_restriction

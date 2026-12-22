@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittAuxiliaryOriginalHodgeRestriction
-#check VasiuICM.wittAuxiliaryOriginalHodge_restriction
-#print axioms VasiuICM.wittAuxiliaryOriginalHodge_restriction

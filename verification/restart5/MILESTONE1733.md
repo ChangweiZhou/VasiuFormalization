@@ -1,3 +1,0 @@
-# M1733 — Actual augmentation head comparison
-
-The finite-support augmentation-relative Witt ideal has a native linear head map to the nonunital algebra, with source action through the genuine section and target action through constant coefficient. Literal readback, surjectivity by a set-theoretic Teich lift and head-zero iff full zeroth coefficient-zero are proved, generically over R and explicitly for the actual restricted base ring. Eight declarations/six gates. No square-zero premise or additive Teich section is needed. No tangent tensor/cokernel comparison is claimed. Private beyond M1686.

@@ -1,9 +1,0 @@
-{
-  "utc": "2026-11-03T06:54:08.792772+00:00",
-  "reviewer": "source_iso_design",
-  "verdict": "PASS",
-  "scope": "Actual kernel equals J by coordinate division; residue surjectivity via Teich lifts; maximality/localness produced on literal quotient; augmentation decay in genuine maximal ideal. No canonical Zink section identification.",
-  "next": "Produced-section-relative restricted carrier membership only. Ring closure, canonical section identification and stability remain obligations.",
-  "primary_source": "https://msp.org/ant/2014/8-9/ant-v8-n9-s.pdf sections1B,1E: unique residue section for admissible rings; complete topological construction by inverse limit.",
-  "failures": "Quotient induction API replaced by actual mk_surjective; remaining map_mul readback; notation-dot syntax; all preserved."
-}

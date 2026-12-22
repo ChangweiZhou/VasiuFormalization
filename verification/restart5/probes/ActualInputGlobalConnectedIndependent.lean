@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputGlobalConnected
-#check VasiuICM.TypedActualInputGlue.inputStructure_connected_fibres
-#print axioms VasiuICM.TypedActualInputGlue.inputStructure_connected_fibres

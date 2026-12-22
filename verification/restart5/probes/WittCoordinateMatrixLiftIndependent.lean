@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittCoordinateMatrixLift
-#check VasiuICM.wittCoordinateQuotientStep_kernel_mul
-#print axioms VasiuICM.wittCoordinateQuotientStep_kernel_mul
-#check VasiuICM.wittCoordinateQuotientStep_matrix_lift
-#print axioms VasiuICM.wittCoordinateQuotientStep_matrix_lift

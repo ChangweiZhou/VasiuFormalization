@@ -1,3 +1,0 @@
-# M1499 — Native tensor module and quotient coordinates
-
-A basis and finite/free certificates for the native tensor module are transported from the supplied source coordinate equivalence. The literal tensor-image quotient has a B-linear and canonical B/J-linear equivalence with normal quotient coordinates, plus its exact quotient-mk readback. Five independent universes retained; all six gates passed without metadata exclusions. The missing section include was repaired to retain the coordinate-equivalence premise already present in the original consumer. Native quotient finite/free and actual complete window assembly remain separate.

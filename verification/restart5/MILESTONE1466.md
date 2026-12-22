@@ -1,3 +1,0 @@
-# M1466 — Canonical reduction-square prerequisites
-
-Generic canonical basis reduction supplies normal D/F squares from scalar diagrams. The actual enlarged finite-target ideal contains the literal V(1) generator with divided value one. Both modules pass named and complete independent checks. Actual joint normal-square specialization is excluded: an exact argument-inference repair was followed by unchanged 180s wall timeout; its proof/export phase is not yet diagnosed. Failed artifacts and an unexecuted exact-source no-output diagnostic are preserved. No actual square, lift or crystalline/group claim. Private beyond publication cutoff M1460.

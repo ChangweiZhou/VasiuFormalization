@@ -1,9 +1,0 @@
-import RequestProject.Reuse.PowerSeriesPrincipalReduction
-#check VasiuICM.powerSeriesMap_surjective
-#print axioms VasiuICM.powerSeriesMap_surjective
-#check VasiuICM.powerSeriesMap_ker
-#print axioms VasiuICM.powerSeriesMap_ker
-#check VasiuICM.powerSeriesPrincipalReductionEquiv
-#print axioms VasiuICM.powerSeriesPrincipalReductionEquiv
-#check VasiuICM.powerSeriesPrincipalReductionEquiv_mk
-#print axioms VasiuICM.powerSeriesPrincipalReductionEquiv_mk

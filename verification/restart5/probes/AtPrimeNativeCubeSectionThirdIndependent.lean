@@ -1,3 +1,0 @@
-import RequestProject.Reuse.AtPrimeNativeCubeSectionThird
-#check VasiuICM.atPrimeNativeCubeSectionMap_third
-#print axioms VasiuICM.atPrimeNativeCubeSectionMap_third

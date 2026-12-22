@@ -1,7 +1,0 @@
-import RequestProject.Reuse.WittFrobeniusTensorComparisonReadbacks
-#check VasiuICM.wittFrobeniusTensorComparison_tmul
-#print axioms VasiuICM.wittFrobeniusTensorComparison_tmul
-#check VasiuICM.wittFrobeniusTensorComparison_symm_tmul
-#print axioms VasiuICM.wittFrobeniusTensorComparison_symm_tmul
-#check VasiuICM.wittFrobeniusTensorComparison_smul
-#print axioms VasiuICM.wittFrobeniusTensorComparison_smul

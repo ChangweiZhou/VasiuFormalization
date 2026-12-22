@@ -1,7 +1,0 @@
-import RequestProject.Reuse.AtPrimeNativeGroupHomEquiv
-#check VasiuICM.atPrimeNativeGroupHomEquiv
-#print axioms VasiuICM.atPrimeNativeGroupHomEquiv
-#check VasiuICM.atPrimeNativeGroupHomEquiv_apply
-#print axioms VasiuICM.atPrimeNativeGroupHomEquiv_apply
-#check VasiuICM.atPrimeNativeGroupHomEquiv_symm_apply
-#print axioms VasiuICM.atPrimeNativeGroupHomEquiv_symm_apply

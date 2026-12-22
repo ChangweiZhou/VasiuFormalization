@@ -1,9 +1,0 @@
-import RequestProject.Reuse.CompletionPrincipalLocalData
-#check VasiuICM.principalMaximal_finitelyGenerated
-#print axioms VasiuICM.principalMaximal_finitelyGenerated
-#check VasiuICM.completionPrincipalLocalRing
-#print axioms VasiuICM.completionPrincipalLocalRing
-#check VasiuICM.completionPrincipal_maximalIdeal
-#print axioms VasiuICM.completionPrincipal_maximalIdeal
-#check VasiuICM.completionPrincipal_hausdorff
-#print axioms VasiuICM.completionPrincipal_hausdorff

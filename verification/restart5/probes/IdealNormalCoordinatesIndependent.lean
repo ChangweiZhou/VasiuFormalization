@@ -1,9 +1,0 @@
-import RequestProject.Reuse.IdealNormalCoordinates
-#check VasiuICM.idealNormalInclusion
-#print axioms VasiuICM.idealNormalInclusion
-#check VasiuICM.idealNormalInclusion_injective
-#print axioms VasiuICM.idealNormalInclusion_injective
-#check VasiuICM.idealNormalScalarElement
-#print axioms VasiuICM.idealNormalScalarElement
-#check VasiuICM.idealNormalScalarElement_inclusion
-#print axioms VasiuICM.idealNormalScalarElement_inclusion

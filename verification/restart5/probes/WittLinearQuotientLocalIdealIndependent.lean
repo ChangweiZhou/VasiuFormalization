@@ -1,7 +1,0 @@
-import RequestProject.Reuse.WittLinearQuotientLocalIdeal
-#check VasiuICM.wittLinearQuotient_isLocalRing
-#print axioms VasiuICM.wittLinearQuotient_isLocalRing
-#check VasiuICM.wittLinearQuotient_maximalIdeal
-#print axioms VasiuICM.wittLinearQuotient_maximalIdeal
-#check VasiuICM.wittKappa_augmentation_maximalIdeal_decay
-#print axioms VasiuICM.wittKappa_augmentation_maximalIdeal_decay

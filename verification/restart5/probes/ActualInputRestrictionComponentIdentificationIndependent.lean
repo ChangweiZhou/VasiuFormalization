@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputRestrictionComponentIdentification
-#check VasiuICM.TypedActualInputGlue.inputOriginalRestrictionGroupMap_component
-#print axioms VasiuICM.TypedActualInputGlue.inputOriginalRestrictionGroupMap_component

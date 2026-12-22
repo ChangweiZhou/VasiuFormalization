@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCoordinatePrincipalWindowBreuilCokernel
-set_option pp.universes true in
-#check VasiuICM.wittCoordinatePrincipalWindow_exists_breuilCokernel
-#print axioms VasiuICM.wittCoordinatePrincipalWindow_exists_breuilCokernel

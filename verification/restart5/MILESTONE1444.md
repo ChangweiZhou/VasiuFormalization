@@ -1,3 +1,0 @@
-# M1444 — Actual relative divided semilinear operator
-
-The same literal value now has checked additive/semilinear laws and a bundled self-map of the actual finite restricted step kernel, with coefficient shift readback. Let-bound inputs and inferred coe equalities repaired the measured expected-type elaboration boundary without changing any action or premise. Two named/independent checks pass. Direct iteration readbacks failed a rewrite cap; existing Semiconj transfer repair remains uncompiled. No enlarged relative frame, crystalline equivalence or group association promoted. Private after M1299.

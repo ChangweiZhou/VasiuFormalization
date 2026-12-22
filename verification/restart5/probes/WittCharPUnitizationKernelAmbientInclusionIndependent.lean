@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationKernelAmbientInclusion
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationKernelTensor_normal_inclusion
-#print axioms VasiuICM.wittCharPUnitizationKernelTensor_normal_inclusion

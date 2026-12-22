@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualTripleCyclicNativeSourceSquare
-#print axioms VasiuICM.ActualTripleSource.nativePairSwap_source
-#print axioms VasiuICM.ActualTripleSource.cycleOriginalMap_nativePair_square

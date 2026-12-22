@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPFullTestComparisonMapsExists
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginal_existsUnique_fullTestComparisonMaps
-#print axioms VasiuICM.wittCharPOriginal_existsUnique_fullTestComparisonMaps

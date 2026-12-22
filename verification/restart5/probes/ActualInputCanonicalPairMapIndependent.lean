@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.ActualInputCanonicalPairMap
-#check VasiuICM.TypedActualInputGlue.inputCanonicalPairMap
-#print axioms VasiuICM.TypedActualInputGlue.inputCanonicalPairMap
-#check VasiuICM.TypedActualInputGlue.inputCanonicalPairMap_comparison
-#print axioms VasiuICM.TypedActualInputGlue.inputCanonicalPairMap_comparison

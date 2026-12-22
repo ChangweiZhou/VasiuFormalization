@@ -1,3 +1,0 @@
-import RequestProject.Reuse.QuotientHodgeRestrictedGeneration
-#check VasiuICM.quotientHodge_restrictedDivided_generation
-#print axioms VasiuICM.quotientHodge_restrictedDivided_generation

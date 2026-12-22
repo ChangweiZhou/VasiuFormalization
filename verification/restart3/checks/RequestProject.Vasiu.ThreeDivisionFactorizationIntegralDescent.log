@@ -1,7 +1,0 @@
-/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/RequestProject/Vasiu/ThreeDivisionFactorizationIntegralDescent.lean:12:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.threeDivision_factorization_integral_descent`:
-  [IsDomain R]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [IsDomain R] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-'VasiuICM.threeDivision_factorization_integral_descent' depends on axioms: [propext, Classical.choice, Quot.sound]

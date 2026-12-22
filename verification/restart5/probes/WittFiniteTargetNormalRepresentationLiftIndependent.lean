@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetNormalRepresentationLift
-#check VasiuICM.wittFiniteTargetNormal_exists_representation_lift
-#print axioms VasiuICM.wittFiniteTargetNormal_exists_representation_lift

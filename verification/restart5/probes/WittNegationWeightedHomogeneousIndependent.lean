@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittNegationWeightedHomogeneous
-#check VasiuICM.wittNegationPolynomial_sum
-#print axioms VasiuICM.wittNegationPolynomial_sum
-#check VasiuICM.wittNegation_weightedHomogeneous
-#print axioms VasiuICM.wittNegation_weightedHomogeneous

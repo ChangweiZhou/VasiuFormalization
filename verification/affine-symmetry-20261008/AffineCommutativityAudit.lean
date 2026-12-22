@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicAffineCommutativity
-#check VasiuICM.WeierstrassCubic.affinePairSwap_sum
-#print axioms VasiuICM.WeierstrassCubic.additionChart_compare_swap
-#print axioms VasiuICM.WeierstrassCubic.additionChart_scheme_compare_swap
-#print axioms VasiuICM.WeierstrassCubic.affinePairSwap_sum

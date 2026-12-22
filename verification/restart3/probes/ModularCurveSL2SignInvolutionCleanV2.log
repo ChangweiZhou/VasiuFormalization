@@ -1,9 +1,0 @@
-'VasiuICM.ModularCurveSL2SignInvolution.slSignHom_involutive' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.ModularCurveSL2SignInvolution.slSignHom_fixes_adjointImage' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.ModularCurveSL2SignInvolution.span_gen_top' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.ModularCurveSL2SignInvolution.parityEven_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.ModularCurveSL2SignInvolution.parityOdd_mul_entry_mem' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

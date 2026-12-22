@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualModularStageCompletionMaximalComplete
-#check VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_maximalComplete
-#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_maximalComplete

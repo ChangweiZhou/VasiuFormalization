@@ -1,4 +1,0 @@
-import RequestProject.Reuse.LiteralBaseIsoGroupReadback
-#check VasiuICM.literalBaseIsoGroupReadback
-#print axioms VasiuICM.literalBaseIsoGroupReadback
-#print axioms VasiuICM.TwoPatchGroupReflection.Readback.compId

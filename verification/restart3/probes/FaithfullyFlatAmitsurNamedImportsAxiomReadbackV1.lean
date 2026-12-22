@@ -1,4 +1,0 @@
-import RequestProject.Verified.FaithfullyFlatAmitsur
-#print axioms VasiuICM.FaithfullyFlatAmitsur.exact_amitsur
-#print axioms VasiuICM.FaithfullyFlatAmitsur.existsUnique_of_tmul_eq
-#print axioms VasiuICM.FaithfullyFlatAmitsur.existsUnique_ringHom_lift

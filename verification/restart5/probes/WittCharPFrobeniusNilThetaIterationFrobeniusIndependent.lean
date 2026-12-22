@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPFrobeniusNilThetaIterationFrobenius
-set_option pp.universes true
-#check @VasiuICM.wittCharPFrobeniusNilThetaIterate_frobenius_app
-#print axioms VasiuICM.wittCharPFrobeniusNilThetaIterate_frobenius_app

@@ -1,9 +1,0 @@
-import RequestProject.Reuse.RootsOfUnitySheafQuotientDescent
-set_option pp.universes true
-open scoped VasiuICM.RootsUnityKernel
-#check @VasiuICM.rootsUnityPowerSheaf_effectiveEpi
-#print axioms VasiuICM.rootsUnityPowerSheaf_effectiveEpi
-#check @VasiuICM.rootsUnitySheafQuotient_fibre_invariance
-#print axioms VasiuICM.rootsUnitySheafQuotient_fibre_invariance
-#check @VasiuICM.rootsUnitySheafQuotient_existsUnique_desc
-#print axioms VasiuICM.rootsUnitySheafQuotient_existsUnique_desc

@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittLinearQuotientResidueMaximal
-#check VasiuICM.wittLinearQuotientResidue_surjective
-#print axioms VasiuICM.wittLinearQuotientResidue_surjective
-#check VasiuICM.wittLinearQuotientResidue_ideal_isMaximal
-#print axioms VasiuICM.wittLinearQuotientResidue_ideal_isMaximal

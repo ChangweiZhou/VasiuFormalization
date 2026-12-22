@@ -1,8 +1,0 @@
-import RequestProject.Reuse.MixedTwistScalarExtensionPowers
-set_option pp.universes true
-#check @VasiuICM.twistedCoefficientPower_commutes
-#print axioms VasiuICM.twistedCoefficientPower_commutes
-#check @VasiuICM.mixedTwistScalarExtensionPower
-#print axioms VasiuICM.mixedTwistScalarExtensionPower
-#check @VasiuICM.mixedTwistScalarExtensionPower_tmul
-#print axioms VasiuICM.mixedTwistScalarExtensionPower_tmul

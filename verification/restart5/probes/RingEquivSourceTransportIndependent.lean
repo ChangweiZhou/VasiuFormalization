@@ -1,7 +1,0 @@
-import RequestProject.Reuse.RingEquivSourceTransport
-#check VasiuICM.ringEquivSourceTransport
-#print axioms VasiuICM.ringEquivSourceTransport
-#check VasiuICM.ringEquivSourceTransport_heq
-#print axioms VasiuICM.ringEquivSourceTransport_heq
-#check VasiuICM.ringEquivSourceTransport_apply
-#print axioms VasiuICM.ringEquivSourceTransport_apply

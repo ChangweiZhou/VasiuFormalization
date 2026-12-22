@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WeakFrameWindowFactorDefects
-set_option pp.universes true
-#check @VasiuICM.weakFrameWindowFactor_frobenius
-#print axioms VasiuICM.weakFrameWindowFactor_frobenius
-#check @VasiuICM.weakFrameWindowFactor_divided
-#print axioms VasiuICM.weakFrameWindowFactor_divided

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinateOriginalWindowLift
-#check VasiuICM.wittCoordinatePrincipalWindow_exists_auxiliaryLift
-#print axioms VasiuICM.wittCoordinatePrincipalWindow_exists_auxiliaryLift

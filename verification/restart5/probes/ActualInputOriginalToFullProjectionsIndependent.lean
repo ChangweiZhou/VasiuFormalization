@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.ActualInputOriginalToFullProjections
-#check VasiuICM.TypedActualInputGlue.inputOriginalToFullGroupMap_fst
-#print axioms VasiuICM.TypedActualInputGlue.inputOriginalToFullGroupMap_fst
-#check VasiuICM.TypedActualInputGlue.inputOriginalToFullGroupMap_snd
-#print axioms VasiuICM.TypedActualInputGlue.inputOriginalToFullGroupMap_snd

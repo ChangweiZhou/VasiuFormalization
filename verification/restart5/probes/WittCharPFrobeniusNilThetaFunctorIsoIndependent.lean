@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPFrobeniusNilThetaFunctorIso
-set_option pp.universes true
-#check @VasiuICM.wittCharPFrobeniusNilThetaFunctorIso
-#print axioms VasiuICM.wittCharPFrobeniusNilThetaFunctorIso
-#check @VasiuICM.wittCharPFrobeniusNilThetaFunctorIso_hom_app
-#print axioms VasiuICM.wittCharPFrobeniusNilThetaFunctorIso_hom_app
-#check @VasiuICM.wittCharPFrobeniusNilThetaFunctorIso_inv_app
-#print axioms VasiuICM.wittCharPFrobeniusNilThetaFunctorIso_inv_app

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetWeakOriginalNativeMorphismIdentity
-#check VasiuICM.wittFiniteTargetWeakOriginal_nativeMorphism_identity_iff
-#print axioms VasiuICM.wittFiniteTargetWeakOriginal_nativeMorphism_identity_iff

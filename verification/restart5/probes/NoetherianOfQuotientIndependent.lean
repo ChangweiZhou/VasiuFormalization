@@ -1,5 +1,0 @@
-import RequestProject.Reuse.NYLLCompletion.NoetherianOfQuotient
-#check AdicCompletion.NoetherianCriterion.isNoetherianRing_of_isAdicComplete
-#print axioms AdicCompletion.NoetherianCriterion.isNoetherianRing_of_isAdicComplete
-#check AdicCompletion.isNoetherianRing_of_noetherian_quotient
-#print axioms AdicCompletion.isNoetherianRing_of_noetherian_quotient

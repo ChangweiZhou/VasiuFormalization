@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.ActualInputComponentIsos
-#check VasiuICM.TypedActualInputGlue.inputNativeComponentIso
-#print axioms VasiuICM.TypedActualInputGlue.inputNativeComponentIso
-#check VasiuICM.TypedActualInputGlue.inputOriginalComponentIso
-#print axioms VasiuICM.TypedActualInputGlue.inputOriginalComponentIso

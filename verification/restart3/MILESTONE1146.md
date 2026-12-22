@@ -1,7 +1,0 @@
-# M1146 — Actual arbitrary-marked original finite points and local scheme kernel
-
-The explicit period matrix torsion basis is now a literal original native Drinfeld graph-ideal basis. For every away-integral adelic marking, the actual period cubic with its residual ordered three-basis produces points of the ORIGINAL prescribed Drinfeld algebra at every admissible level. Both generator and base-classifier projections are proved. No analytic-to-original classifier premise or surrogate model is substituted.
-
-The produced local kernel ideal now gives the literal original target-origin fiber Spec C, with its exact source projection; its local-to-global kernel map is an open immersion. A separate checked helper recovers a finite geometric-field scheme from its actual open labeled sections. Actual killed-section translations transfer any produced open identity chart to every kernel section. The global unconditional origin-chart assembly is not yet asserted here.
-
-All exact sources match successful fixed-cap probes; the basis, finite point and local scheme modules have necessary importers. The open-labeled-scheme and translation helpers are probe-only at freeze. Failed candidates are excluded. Actual coherent limit points, arbitrary-k action compatibility, global scheme-kernel splitting, native cyclic quotient identification, healthy-regular EP and canonical arithmetic descent remain in progress. M1 and Target M are not claimed complete.

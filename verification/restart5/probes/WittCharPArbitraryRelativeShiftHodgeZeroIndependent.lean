@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittCharPArbitraryRelativeShiftHodgeZero
-
-set_option pp.universes true
-#check @VasiuICM.wittCharPArbitraryRelativeTensorShift_hodge_tmul_zero
-#print axioms VasiuICM.wittCharPArbitraryRelativeTensorShift_hodge_tmul_zero

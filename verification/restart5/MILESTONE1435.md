@@ -1,3 +1,0 @@
-# M1435 — Actual canonical full-to-finite surjectivity
-
-The same canonical full-to-finite restricted Witt ring map is surjective onto the intrinsic target for n>=1. Image(m) nilpotence derives finite tails; the generic witness lifts them and adds the same section. Both named and independent checks pass at unchanged caps with standard axioms. Earlier actual WHNF/isDefEq failures and bounded diagnostic harness outcomes remain distinct. Inferring the target from the literal quotient map and partial donor elaboration resolves the measured boundary without changing actions or targets. No finite-target p cancellation, F/V/frame or classification claim. Private after M1299.

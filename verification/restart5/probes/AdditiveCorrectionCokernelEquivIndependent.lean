@@ -1,8 +1,0 @@
-import RequestProject.Reuse.AdditiveCorrectionCokernelEquiv
-set_option pp.universes true
-#check @VasiuICM.additiveCorrection_subtype_range
-#print axioms VasiuICM.additiveCorrection_subtype_range
-#check @VasiuICM.additiveCorrectionCokernelEquiv
-#print axioms VasiuICM.additiveCorrectionCokernelEquiv
-#check @VasiuICM.additiveCorrectionCokernelEquiv_mk
-#print axioms VasiuICM.additiveCorrectionCokernelEquiv_mk

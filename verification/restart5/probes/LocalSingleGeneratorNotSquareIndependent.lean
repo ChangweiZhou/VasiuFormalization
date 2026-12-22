@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.LocalSingleGeneratorNotSquare
-#check VasiuICM.local_single_generator_not_mem_square
-#print axioms VasiuICM.local_single_generator_not_mem_square

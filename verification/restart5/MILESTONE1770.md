@@ -1,3 +1,0 @@
-# M1770 — Actual full relative cokernel equivalence
-
-The full relative cokernel is the literal quotient by the range of the independently realized full relative differential. Accepted E/E_Q and the proved differential square induce an additive equivalence from the actual restricted relative cokernel, with literal generator formula [z] maps to [E z]. The separate full differential injectivity theorem retains explicit kernel nilpotence d/hpow. Five declarations/nine gates. The cokernel equivalence needs no additional kernel-nilpotence hypothesis. Full quotient universe is max uA uB uP; no identification of distinct universes is assumed. Actual-map naturality, hat removal, window equivalence and purity remain separate. Private beyond M1686.

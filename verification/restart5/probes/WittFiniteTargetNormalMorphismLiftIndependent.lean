@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetNormalMorphismLift
-#check VasiuICM.wittFiniteTargetNormal_exists_morphism_lift
-#print axioms VasiuICM.wittFiniteTargetNormal_exists_morphism_lift

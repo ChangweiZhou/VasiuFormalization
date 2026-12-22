@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPFullTestComparisonTmul
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalFullTestComparisonMaps_tmul
-#print axioms VasiuICM.wittCharPOriginalFullTestComparisonMaps_tmul

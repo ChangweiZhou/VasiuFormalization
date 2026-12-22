@@ -1,3 +1,0 @@
-# M1834 — Actual relative differential generator readbacks
-
-The independently defined Unitization relative differential has literal readbacks on the original Hodge-generator family and the explicit zero-head coefficient family. Both are derived from actual inclusion injectivity and canonical operator specifications. Four declarations/six gates. A named canonical test D-generator prerequisite is separately proved from the actual specifications. Hodge elements and their pure-tensor coercion equalities remain explicit; no square-zero assumption or supplied operator equation. Actual theta differential comparison remains separate. Private beyond M1686.

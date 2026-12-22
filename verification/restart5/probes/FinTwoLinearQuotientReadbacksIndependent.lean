@@ -1,9 +1,0 @@
-import RequestProject.Reuse.FinTwoLinearQuotientReadbacks
-#check VasiuICM.finTwoLinearQuotientEquiv_mk
-#print axioms VasiuICM.finTwoLinearQuotientEquiv_mk
-#check VasiuICM.finTwoLinearQuotientEquiv_C
-#print axioms VasiuICM.finTwoLinearQuotientEquiv_C
-#check VasiuICM.finTwoLinearQuotientEquiv_X_zero
-#print axioms VasiuICM.finTwoLinearQuotientEquiv_X_zero
-#check VasiuICM.finTwoLinearQuotientEquiv_X_one
-#print axioms VasiuICM.finTwoLinearQuotientEquiv_X_one

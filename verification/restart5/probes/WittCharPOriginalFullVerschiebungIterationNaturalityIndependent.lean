@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalFullVerschiebungIterationNaturality
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalFullWittVerschiebungIterate_natural
-#print axioms VasiuICM.wittCharPOriginalFullWittVerschiebungIterate_natural

@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteSchemePairLeftGroundProjection
-
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemePatchPairLeftOriginalMap_ground

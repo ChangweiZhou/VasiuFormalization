@@ -1,3 +1,0 @@
-# M1841 — Actual chosen theta cokernel equivalence
-
-The actual chosen source quotient on the Frobenius-twisted test is compared by the established identity-induced bound equivalence to the inherited successor bound, then by the bounded theta equivalence to the actual chosen quotient of the canonical Frobenius window. No equality of chosen exponents is assumed. The generator formula retains the literal source bound-change tensor map. Two declarations/three gates with complete additive-equivalence fields and literal composite-body consumers. Chosen naturality remains separate. Private beyond fixed publication cutoff M1834.

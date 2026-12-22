@@ -1,5 +1,0 @@
-import RequestProject.Reuse.MonicIntegerEtaleLocalResidue
-#check VasiuICM.monicIntegerEtaleLocalResidueEquiv
-#print axioms VasiuICM.monicIntegerEtaleLocalResidueEquiv
-#check VasiuICM.monicIntegerEtaleLocalResidueEquiv_residue
-#print axioms VasiuICM.monicIntegerEtaleLocalResidueEquiv_residue

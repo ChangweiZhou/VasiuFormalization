@@ -1,9 +1,0 @@
-# Milestone 72 — original-A producer of the unit-weight boundary readback
-
-The fixed supplied-Cartier-chart theorem now produces the actual finite, surjective, separating projective-line map from the literal germ of the SAME regular parameter. It retains the actual structural, generic and full-stalk equations and origin image before every supplied global differential frame and every positive order; no map or separability premise remains.
-
-The original-A wrapper then chooses the actual identity Cartier chart once, from the checked section-Cartier producer. The resulting chart, parameter and finite map are shared by all supplied global frames and positive orders. For each supplied frame it produces one unit Taylor weight, with actual paired ideal frames and Γ(V)-linear principal-parts quotient equivalences by order. For every original global principal part, the numerical trace of its ORIGINAL differential boundary equals the explicitly ΓSpecIso-normalized named weighted residue of that quotient image. No local lift, Mayer–Vietoris witness, scalar comparison, pole identity, or replacement parameter/frame is assumed.
-
-Both exact modules passed focused Lean 4.28 checks under unchanged 200000/20000 heartbeat limits, 6500 MB and one thread, with only propext, Classical.choice, Quot.sound. The supplied-chart module's needed named check is included. The original-A endpoint retains a harmless unused proof-binder warning. No global build or CI pass is claimed; rebuilt, not recovered lost-package work.
-
-The Mittag–Leffler converse/detection remains unproved. The next genuine gates are whole-chart trace perfectness and actual two-chart Laurent finite-band duality; a unit weighted residue and trace formula alone do not identify the original lifting kernel. Arbitrary-support and relative H0 base-change results are not claimed.

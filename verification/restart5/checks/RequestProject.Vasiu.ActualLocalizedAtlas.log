@@ -1,6 +1,0 @@
-RequestProject/Vasiu/ActualLocalizedAtlas.lean:29:9: warning: unused variable `localizedObjectGround`
-
-Note: This linter can be disabled with `set_option linter.unusedVariables false`
-'VasiuICM.ActualStageAtlas.finite_actualLocalizedAtlas_objectModels' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

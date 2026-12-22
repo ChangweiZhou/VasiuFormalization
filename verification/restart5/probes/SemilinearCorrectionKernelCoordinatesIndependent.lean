@@ -1,7 +1,0 @@
-import RequestProject.Reuse.SemilinearCorrectionKernelCoordinates
-#check VasiuICM.semilinearCorrection_basis_mem
-#print axioms VasiuICM.semilinearCorrection_basis_mem
-#check VasiuICM.semilinearCorrectionKernelCoordinates
-#print axioms VasiuICM.semilinearCorrectionKernelCoordinates
-#check VasiuICM.semilinearCorrectionKernelCoordinates_coe
-#print axioms VasiuICM.semilinearCorrectionKernelCoordinates_coe

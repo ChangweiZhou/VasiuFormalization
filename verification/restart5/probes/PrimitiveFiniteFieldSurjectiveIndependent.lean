@@ -1,3 +1,0 @@
-import RequestProject.Reuse.PrimitiveFiniteFieldSurjective
-#check VasiuICM.primitiveFiniteField_surjective
-#print axioms VasiuICM.primitiveFiniteField_surjective

@@ -1,4 +1,0 @@
-import RequestProject.Reuse.LiteralRestrictionReadback
-#print axioms VasiuICM.literalRestriction_readback
-#print axioms VasiuICM.originalRestriction_square
-#print axioms CategoryTheory.native_leg_of_readbacks

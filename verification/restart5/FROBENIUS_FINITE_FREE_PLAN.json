@@ -1,9 +1,0 @@
-{
-  "status": "Seven normal named and independent modules accepted",
-  "meaning": "Exponent division/residue uniqueness, coefficient decomposition and finite monomial-times-expand reconstruction. For positive p and a perfect coefficient ring of exponential characteristic p: unique finite decomposition as sum monomial(r)*a_r^p; explicit monomial basis of the literal Frobenius restriction-of-scalars module, finite/free certificates, Module.Flat and literal frobenius RingHom.Flat.",
-  "hypotheses": "Any d including zero; 0<p. First four leaves only CommRing k; last three ExpChar k p and PerfectRing k p. No supplied finite/free/flat premise.",
-  "exact_action": "Module.compHom of the literal frobenius ring hom; explicit SMul projection readback a\u2022b=a^p*b. No identity Algebra S S substituted. Failed bare-smul auxiliary statements are rejected, never cached.",
-  "scope": "Frobenius flatness prerequisite only, not Breuil-module classification, ramification-sensitive finite-flat group exactness, p-divisible or Abelian extension.",
-  "restoration": "14 exact official cached dependency artifacts restored from independently hash-verified pinned archives; no new locally built official modules.",
-  "repairs": "Proof-only hp inclusion, exact Nat division/subtraction names, explicit selector arguments, missing produced power-series ExpChar and Module.Basis namespace, and explicit canonical SMul. All rejected receipts/source preserved outside accepted packet."
-}

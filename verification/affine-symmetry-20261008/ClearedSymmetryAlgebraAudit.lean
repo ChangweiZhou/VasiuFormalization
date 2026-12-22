@@ -1,4 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicClearedSymmetryAlgebra
-#print axioms VasiuICM.WeierstrassCubic.clearedAdditionPolynomialTriple_swap_points
-#print axioms VasiuICM.WeierstrassCubic.clearedAdditionPolynomialTriple_neg_pair
-#print axioms VasiuICM.WeierstrassCubic.clearedAdditionPolynomialTriple_cross_swapped

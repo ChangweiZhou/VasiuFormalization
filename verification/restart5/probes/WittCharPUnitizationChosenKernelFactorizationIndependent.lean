@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationChosenKernelFactorization
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationChosenKernelMap_factorization
-#print axioms VasiuICM.wittCharPUnitizationChosenKernelMap_factorization

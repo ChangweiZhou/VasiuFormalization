@@ -1,6 +1,0 @@
-'VasiuICM.WeierstrassCubic.clearedSecantYZOverlapFromY_base' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.WeierstrassCubic.clearedSecantYZOverlapFromSecant_base' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.WeierstrassCubic.clearedSecantYZOverlap_isPushout' depends on axioms: [propext, Classical.choice, Quot.sound]
-elapsed 4.183 seconds; user 3.687; system 0.500

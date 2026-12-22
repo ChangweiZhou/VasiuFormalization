@@ -1,3 +1,0 @@
-# M1600 — Certified fixed reconstruction family
-
-Retains the full M1592 fixed-family reconstruction, morphism and coherence body and appends certificates for the same produced Breuil objects: literal phi injectivity, E-torsion of the native cokernel, residue basis and finite/free instances under the exact produced ht.module. No new freeness or torsion premise. Three independent universes, all original gates pass. The uncompiled drafting-status token was removed before execution with exact comment-only provenance. Group realization and p-isogeny cokernel construction remain separate. Private after M1595 cutoff.

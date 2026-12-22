@@ -1,7 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicInverseGeometry
-#print axioms VasiuICM.WeierstrassCubic.projectiveInversePair
-#print axioms VasiuICM.WeierstrassCubic.projectiveInversePair_fst
-#print axioms VasiuICM.WeierstrassCubic.projectiveInversePair_snd
-#print axioms VasiuICM.WeierstrassCubic.projectiveNegation_mem_affine_iff
-#print axioms VasiuICM.WeierstrassCubic.projectiveInversePair_mem_affinePair
-#print axioms VasiuICM.WeierstrassCubic.inversePair_oneAffine_first_affine

@@ -1,3 +1,0 @@
-# M1831 — Actual theta relative Hodge membership
-
-The actual additive tensor comparison preserves and reflects membership in the two existing relative Hodge preimages, using internally derived original and inherited Frobenius-target normal coordinates and relative-only zero-head reflection. Two declarations/six gates. A separate actual Unitization coordinate criterion retains supplied e/hQ; the final comparison derives them internally. Source twist augmentation bound d+1 and target bound d remain explicit. No transported definition of target Hodge, global coefficient reflection, ordinary linearity, differential or cokernel comparison is inferred. Private beyond M1686.

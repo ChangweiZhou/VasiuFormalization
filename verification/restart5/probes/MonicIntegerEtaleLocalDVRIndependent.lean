@@ -1,3 +1,0 @@
-import RequestProject.Reuse.MonicIntegerEtaleLocalDVR
-#check VasiuICM.monicIntegerEtaleLocal_dvr
-#print axioms VasiuICM.monicIntegerEtaleLocal_dvr

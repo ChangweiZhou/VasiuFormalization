@@ -1,4 +1,0 @@
-import RequestProject.Reuse.RingHomTensorSemilinearTargetExt
-set_option pp.universes true
-#check @VasiuICM.ringHomTensorSemilinearTarget_ext_tmul_one
-#print axioms VasiuICM.ringHomTensorSemilinearTarget_ext_tmul_one

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealNormalGivenRepresentationReadback
-#check VasiuICM.idealNormalGivenRepresentation_normal
-#print axioms VasiuICM.idealNormalGivenRepresentation_normal

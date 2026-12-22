@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinateAuxiliaryNormalCompositeIdentity
-#check VasiuICM.wittCoordinateAuxiliaryNormal_composite_eq_id
-#print axioms VasiuICM.wittCoordinateAuxiliaryNormal_composite_eq_id

@@ -1,3 +1,0 @@
-# M1606 — Actual commutative group scheme kernels
-
-Constructs the literal pullback kernel of an arbitrary group-preserving morphism, its representing equivalence, derived commutative group structure and group-preserving inclusion, plus unique literal pullback lifts. Arbitrary scheme universe retained as required by the existing Over/Scheme APIs. Initial projection rewrite failure preserved; only an explicit typed form of Over.w repairs the proof, with original statements/consumer unchanged. All3 gates passed. No flatness, p-divisible, display or group-classification conclusion. Private after M1595 cutoff.

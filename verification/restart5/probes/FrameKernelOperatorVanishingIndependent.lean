@@ -1,5 +1,0 @@
-import RequestProject.Reuse.FrameKernelOperatorVanishing
-#check VasiuICM.semilinear_ideal_smul_le_ker
-#print axioms VasiuICM.semilinear_ideal_smul_le_ker
-#check VasiuICM.divided_ideal_smul_le_kernel_image
-#print axioms VasiuICM.divided_ideal_smul_le_kernel_image

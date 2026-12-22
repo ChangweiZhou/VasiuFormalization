@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputGlobalCommutativity
-#check VasiuICM.TypedActualInputGlue.inputGlobalCommutativity
-#print axioms VasiuICM.TypedActualInputGlue.inputGlobalCommutativity

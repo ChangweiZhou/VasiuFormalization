@@ -1,3 +1,0 @@
-import RequestProject.Reuse.LinearDistinguishedPolynomial
-#check VasiuICM.polynomial_X_sub_C_distinguished
-#print axioms VasiuICM.polynomial_X_sub_C_distinguished

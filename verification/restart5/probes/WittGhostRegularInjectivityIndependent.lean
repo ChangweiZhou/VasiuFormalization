@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittGhostRegularInjectivity
-#check VasiuICM.wittGhost_injective_of_regular
-#print axioms VasiuICM.wittGhost_injective_of_regular

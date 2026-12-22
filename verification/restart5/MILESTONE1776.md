@@ -1,3 +1,0 @@
-# M1776 — Genuine Unitization full-cokernel adapters
-
-Actual full finite-support relative quotient objects, generator maps and restricted/full additive equivalences specialize to genuine Unitization with the original nonunital multiplication and explicit augmentation-ideal nilpotence bounds. Independent full tensor/cokernel maps are normalized through proved section/composition identities by equality elimination. Ten declarations/twelve gates. The n*d residue bounds and native coefficient/quotient actions remain explicit; maps are not defined by conjugation. Bounded naturality and chosen full functor/natural-isomorphism packaging remain separate. No hat removal or purity claim. Private beyond M1686.

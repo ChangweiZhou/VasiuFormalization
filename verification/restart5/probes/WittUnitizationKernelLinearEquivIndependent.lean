@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittUnitizationKernelLinearEquiv
-set_option pp.universes true
-#check @VasiuICM.wittUnitizationKernel_scalar_square
-#print axioms VasiuICM.wittUnitizationKernel_scalar_square
-#check @VasiuICM.wittUnitizationKernelLinearEquiv
-#print axioms VasiuICM.wittUnitizationKernelLinearEquiv
-#check @VasiuICM.wittUnitizationKernelLinearEquiv_coe
-#print axioms VasiuICM.wittUnitizationKernelLinearEquiv_coe

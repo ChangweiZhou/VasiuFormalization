@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicGlobalAdditionCommutativity
-
-#print axioms VasiuICM.WeierstrassCubic.bothInfinitySumRingHom_compare_swap
-#print axioms VasiuICM.WeierstrassCubic.bothInfinity_scheme_compare_swap
-#print axioms VasiuICM.WeierstrassCubic.projectivePairSwap_addition

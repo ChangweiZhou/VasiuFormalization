@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFrobeniusLiftTeichmuller
-#check VasiuICM.wittFrobeniusLiftHom_teichmuller
-#print axioms VasiuICM.wittFrobeniusLiftHom_teichmuller

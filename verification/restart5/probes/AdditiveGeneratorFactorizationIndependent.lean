@@ -1,8 +1,0 @@
-import RequestProject.Reuse.AdditiveGeneratorFactorization
-set_option pp.universes true
-#check @VasiuICM.additiveGeneratorFactorization
-#print axioms VasiuICM.additiveGeneratorFactorization
-#check @VasiuICM.additiveGeneratorFactorization_injective
-#print axioms VasiuICM.additiveGeneratorFactorization_injective
-#check @VasiuICM.additiveGeneratorFactorization_range
-#print axioms VasiuICM.additiveGeneratorFactorization_range

@@ -1,9 +1,0 @@
-# M1137 — Full native independent rational action and genuine generic equivariance
-
-The independently constructed numerical prime-to-p rational moduli limit now carries the FULL original represented prime-to-p adelic GL2 algebraic action. Each map is defined by a native rational integral/positive/integral word using arithmetic normal-form data. Genuine matrix and cyclic generator coefficient-change squares from M1135–1136 prove equivariance of every word with the SAME original full arithmetic model. Faithfulness of the actual arithmetic generic-fibre iso proves independence, identity and arbitrary multiplication. The final action packages these proved laws and transports only the fixed group-presentation equivalence, never the geometric action definition.
-
-Full represented-action equivariance is literal on the original group. Its restrictions are proved equal to the directly constructed rational integral action and native positive-degree generators. Ground structure and underlying independently defined rational scheme are unchanged.
-
-The interrupted NormalFormLawsV1 has only a preserved snapshot/empty log and no receipt; it is EXCLUDED. After confirming no compiler process remained, identical bytes were checked as immutable V2 successfully. Positive-equivariance and normal-form intermediates have necessary importer receipts. Final full-action endpoint is probe-only. All accepted sources match successful fixed-cap standard-axiom checks; no failed candidates/compiled artifacts included.
-
-Full algebraic action and generic equivariance do not assert analytic Shimura/canonical-source Hecke identification, continuity/topology, higher-dimensional healthy-regular EP, or arithmetic descent/reciprocity. Those and exact source-faithful finite consumer wiring remain open; M1 and Target M are not claimed. TASK_STATE records current checked scope and preserves historical entries.

@@ -1,7 +1,0 @@
-import RequestProject.Reuse.ScalarExtensionSemilinear
-#check VasiuICM.ringHomTensorSemilinear
-#print axioms VasiuICM.ringHomTensorSemilinear
-#check VasiuICM.ringHomTensorSemilinear_tmul
-#print axioms VasiuICM.ringHomTensorSemilinear_tmul
-#check VasiuICM.ringHomTensorSemilinear_span
-#print axioms VasiuICM.ringHomTensorSemilinear_span

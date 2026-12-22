@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualModularStageParameterResidueFinite
-#check VasiuICM.StandardModularIntegralComponentBase.actualModularStage_parameterResidue_finite
-#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStage_parameterResidue_finite

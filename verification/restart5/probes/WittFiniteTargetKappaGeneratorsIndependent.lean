@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetKappaGenerators
-#check VasiuICM.wittFiniteTargetKappaMap_X
-#print axioms VasiuICM.wittFiniteTargetKappaMap_X
-#check VasiuICM.wittFiniteTargetKappa_variable_mem_maximal
-#print axioms VasiuICM.wittFiniteTargetKappa_variable_mem_maximal

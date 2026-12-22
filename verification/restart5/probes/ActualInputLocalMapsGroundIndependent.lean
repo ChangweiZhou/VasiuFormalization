@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.ActualInputLocalMapsGround
-#check VasiuICM.TypedActualInputGlue.inputLocalForward_over
-#print axioms VasiuICM.TypedActualInputGlue.inputLocalForward_over
-#check VasiuICM.TypedActualInputGlue.inputLocalInverse_over
-#print axioms VasiuICM.TypedActualInputGlue.inputLocalInverse_over

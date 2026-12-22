@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteSchemeTripleFirstEpi
-
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTripleFirstOriginalMap_epi

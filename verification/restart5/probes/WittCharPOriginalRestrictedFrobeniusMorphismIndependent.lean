@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalRestrictedFrobeniusMorphism
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalRestrictedFrobeniusOperators_intertwine
-#print axioms VasiuICM.wittCharPOriginalRestrictedFrobeniusOperators_intertwine

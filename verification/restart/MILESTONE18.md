@@ -1,9 +1,0 @@
-# Rebuilt milestone 18: original abelian curve and SAME identity parameter
-
-The ORIGINAL abelian scheme over an arbitrary field, of smooth relative dimension one, is now proved integral internally. Every original stalk is proved a domain by actual standard-smooth charts (without an integral-source premise), and connectedness/reducedness from the original abelian scheme supply integrality. No circular domain/integrality assumption or residue-separability assumption is used.
-
-`A.exists_finite_surjective_identity_parameter` retains the SAME supplied nonzero nonunit t in the ORIGINAL identity stalk and constructs ONE map to the actual projective line, finite and surjective, over the original base, with exact generic and original-stalk evaluation equations and image of the identity equal to the actual rational origin. Source integrality and transcendence/finite-fibre/dominance gates are produced, not supplied. The hypothesis that the supplied t is nonzero and nonunit remains explicit; existence of a chosen original uniformizer is a separate next attachment.
-
-Five new modules passed focused fixed-cap checks and standard three axioms only (propext, Classical.choice, Quot.sound). Four exact durable baseline reduced/connected prerequisites also passed unchanged; their focused receipts are included. The connected-domain-stalk donor is a narrow source-attributed extraction, with umbrella import and old enlarged instance-search cap removed; the extracted proof passed the fixed caps.
-
-This is newly rebuilt work, not recovery of the lost package. No trace, residue identity, Mittag-Leffler converse, relative H0 base change or full Vasiu completion is claimed. No CI assertion. Next: actual original principal-parts MV witnesses from the checked affine lifts and SAME finite-g cover; exact identity-parameter existence and generic separability remain separate.

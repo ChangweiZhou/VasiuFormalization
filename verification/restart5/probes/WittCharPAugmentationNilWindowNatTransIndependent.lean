@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPAugmentationNilWindowNatTrans
-set_option pp.universes true
-#print VasiuICM.wittCharPAugmentationNilWindowNatTrans
-#print axioms VasiuICM.wittCharPAugmentationNilWindowNatTrans

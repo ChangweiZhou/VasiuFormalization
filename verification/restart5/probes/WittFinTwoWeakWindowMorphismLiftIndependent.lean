@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittFinTwoWeakWindowMorphismLift
-set_option pp.universes true in
-#check VasiuICM.wittFinTwoWeakWindows_exists_morphismLift
-#print axioms VasiuICM.wittFinTwoWeakWindows_exists_morphismLift

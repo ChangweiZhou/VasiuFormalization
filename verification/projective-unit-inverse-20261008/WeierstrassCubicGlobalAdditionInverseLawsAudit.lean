@@ -1,7 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicGlobalAdditionInverseLaws
-#print axioms VasiuICM.WeierstrassCubic.projectiveInversePair_addition_of_affine_range
-#print axioms VasiuICM.WeierstrassCubic.projectiveInversePair_addition
-#print axioms VasiuICM.WeierstrassCubic.projectiveOppositeInversePair
-#print axioms VasiuICM.WeierstrassCubic.projectiveOppositeInversePair_fst
-#print axioms VasiuICM.WeierstrassCubic.projectiveOppositeInversePair_snd
-#print axioms VasiuICM.WeierstrassCubic.projectiveOppositeInversePair_addition

@@ -1,4 +1,0 @@
-import RequestProject.Vasiu.ActualControlledStageOpen
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualControlledStageMap
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualControlledStageOpen
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.OriginalSaturatedPrincipalCover.controlled_mem_iff

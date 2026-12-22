@@ -1,4 +1,0 @@
-import RequestProject.Reuse.NilpotentSplitTestSquareZeroScalarTensor
-set_option pp.universes true
-#check @VasiuNilpotentSplitTest.squareZeroScalarTensor_apply
-#print axioms VasiuNilpotentSplitTest.squareZeroScalarTensor_apply

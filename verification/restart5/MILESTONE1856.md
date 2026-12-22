@@ -1,3 +1,0 @@
-# M1856 — Actual restricted/full Verschiebung iteration
-
-The actual canonical restricted Verschiebung defines a genuine dependent twisted iterate family, with literal zero and successor readbacks. For every iteration index, the established full canonical iterate on 1 tensor x equals the indexed mixed-twist comparison of the restricted iterate. The actual coefficient and one-tensor V squares are supplied internally by accepted results, not added premises. Residue exponent and iteration index remain independent. Four declarations/six gates. No ordinary self-iteration, quotient reflection or optional nilpotence transfer is asserted. Private beyond fixed publication cutoff M1834.

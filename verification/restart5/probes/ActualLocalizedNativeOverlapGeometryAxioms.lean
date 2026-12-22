@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualLocalizedNativeOverlapGeometry
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageProductLeft_open
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedStageProductLeft_self_isIso

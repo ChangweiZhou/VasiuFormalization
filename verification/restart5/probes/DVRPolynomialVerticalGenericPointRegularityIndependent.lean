@@ -1,7 +1,0 @@
-import RequestProject.Vasiu.DVRPolynomialVerticalGenericPointRegularity
-#check VasiuICM.dvr_maximalIdeal_spanFinrank
-#print axioms VasiuICM.dvr_maximalIdeal_spanFinrank
-#check VasiuICM.dvrPolynomial_verticalGenericPoint_generator_height_eq
-#print axioms VasiuICM.dvrPolynomial_verticalGenericPoint_generator_height_eq
-#check VasiuICM.polynomial_zeroPrime_generator_height_eq
-#print axioms VasiuICM.polynomial_zeroPrime_generator_height_eq

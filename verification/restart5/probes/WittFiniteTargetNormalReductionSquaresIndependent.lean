@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetNormalReductionSquares
-#check VasiuICM.wittFiniteTargetNormal_reduction_squares
-#print axioms VasiuICM.wittFiniteTargetNormal_reduction_squares

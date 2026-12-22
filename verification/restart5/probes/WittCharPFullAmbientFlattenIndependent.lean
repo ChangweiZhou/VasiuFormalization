@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPFullAmbientFlatten
-set_option pp.universes true
-#check @VasiuICM.wittCharPFullAmbientFlatten
-#print axioms VasiuICM.wittCharPFullAmbientFlatten
-#check @VasiuICM.wittCharPFullAmbientFlatten_tmul
-#print axioms VasiuICM.wittCharPFullAmbientFlatten_tmul
-#check @VasiuICM.wittCharPFullAmbientFlatten_symm_tmul
-#print axioms VasiuICM.wittCharPFullAmbientFlatten_symm_tmul

@@ -1,9 +1,0 @@
-# M1131 — Actual marked stage coefficient base-change isomorphisms
-
-The actual original universal native family after coefficient base change is identified with the independently constructed universal family over the new coefficient ring. Both intrinsic sections and identity are preserved; the produced pointed iso respects the separately constructed native group laws.
-
-For every original permissible integer level, the independently chosen rational prescribed stage maps to the unchanged original integral stage via its genuine basis classifier, retaining the exact coefficient and BOTH marking maps. The inverse affine-test lifting is produced from the cartesian universal-family section lift, basis preservation, and exact lower-marking equations. Actual prescribed-point uniqueness proves the full affine-test universal property. The actual affine pullback then yields the scheme isomorphism with both inverse laws and projection/marking readbacks. The explicit arithmetic-local-ring to rational specialization is included. No cartesian square or comparison iso is assumed.
-
-An independent rational prescribed-moduli diagram is constructed at numerical levels n>=2, divisible by3 and coprime to p. Its objects are constructed directly over rational numbers, NOT defined as integral generic fibres. The unrestricted rational all-level tower, which would include p-divisible levels, is not substituted.
-
-This is coefficient-base change of original stages, not yet arithmetic generic-fibre reassociation, full inverse-limit comparison, independently specified generic Hecke action/equivariance or full Shimura source conclusion. Those, higher-dimensional healthy-regular EP, arithmetic descent/reciprocity, M1 and Target M remain open. Final cartesian specialization probe-only; preceding modules have necessary consumer importer receipts. Fixed caps unchanged, exact immutable source/probe matches and standard axioms only.

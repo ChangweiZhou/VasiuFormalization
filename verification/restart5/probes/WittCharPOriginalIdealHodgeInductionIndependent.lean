@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalIdealHodgeInduction
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalIdealTensor_injective
-#print axioms VasiuICM.wittCharPOriginalIdealTensor_injective
-#check @VasiuICM.wittCharPOriginalIdealHodge_induction
-#print axioms VasiuICM.wittCharPOriginalIdealHodge_induction

@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationRelativeWindowCokernelNsmul
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationRelativeWindowCokernelMap_nsmul_of_eq
-#print axioms VasiuICM.wittCharPUnitizationRelativeWindowCokernelMap_nsmul_of_eq

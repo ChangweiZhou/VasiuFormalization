@@ -1,9 +1,0 @@
-import RequestProject.Reuse.WittRestrictedComparisonMultiplierUnit
-#check VasiuICM.wittRestrictedComparisonMultiplier
-#print axioms VasiuICM.wittRestrictedComparisonMultiplier
-#check VasiuICM.wittRestrictedComparisonMultiplier_coe
-#print axioms VasiuICM.wittRestrictedComparisonMultiplier_coe
-#check VasiuICM.wittRestrictedComparisonMultiplier_isUnit
-#print axioms VasiuICM.wittRestrictedComparisonMultiplier_isUnit
-#check VasiuICM.wittRestrictedComparisonMultiplier_verschiebung
-#print axioms VasiuICM.wittRestrictedComparisonMultiplier_verschiebung

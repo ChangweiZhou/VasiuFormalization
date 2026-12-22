@@ -1,3 +1,0 @@
-import RequestProject.Reuse.AtPrimeOverlapChartValue
-#print axioms VasiuICM.atPrimeOverlapChartValue
-#print axioms VasiuICM.atPrimeOverlapChartValue_algebraMap

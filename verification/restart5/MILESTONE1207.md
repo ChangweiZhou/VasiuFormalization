@@ -1,9 +1,0 @@
-# M1207 — original-A comparison constructed over its base
-
-The blocked posthoc concrete ground-equality proof is replaced by construction of the comparison in Over K from the outset. Existing literal pullback associators and Cartesian-square isomorphisms are individually equipped with their checked ground identities, composed over K, and only then forgotten to schemes. No equality with the rejected prior composite is assumed or needed.
-
-The actual specialization retains the original coefficient ring R, original admissible index, independently given two actual one-patch models, their common original-stage witness D, the same original abelian scheme A restricted by u, both actual principal-product restriction equalities, literal nested pullback carriers and scalar maps. Both original-A maps, forward and inverse comparison readbacks, their double-fst projections to the original product maps, and their ground maps are proved. No new descent, iso, epimorphism, group-law or purity premise is introduced.
-
-Focused actual-source check:52.86s total, kernel337ms, unchanged180s/6500MiB/one-thread/200000-heartbeat/20000-synthesis caps. All seven axiom prints contain only propext, Classical.choice, Quot.sound. Both modules have necessary focused importers. The first generic candidate had ordinary inference errors; prior concrete ground candidates failed the kernel memory gate and exposed fallback axioms. All failed candidates are excluded from this checked packet and retained privately with failure labels. No fallback axiom is accepted.
-
-This repairs the actual comparison interface. It does NOT establish finite-cover pair transport/cocycle coherence, group reflection at a common finite stage, global gluing, extension to all original U, universal purity, M1, or Target M. M1206's checked two-patch group theorem remains unchanged. Logical predecessor M1206; last remote branch remains M1155 with separate Vasiu publication blocked. Private backup only.

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittSeriesStrictOrderVanishing
-#check VasiuICM.wittSeriesStrictOrder_vanishing
-#print axioms VasiuICM.wittSeriesStrictOrder_vanishing

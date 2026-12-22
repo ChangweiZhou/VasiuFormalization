@@ -1,4 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteSchemePairCanonicalIsoMaps
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeCanonicalPairIso
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeCanonicalLeftOriginalMap
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeCanonicalRightOriginalMap

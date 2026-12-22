@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPFrobeniusNilThetaChosenWindowCokernelEquiv
-set_option pp.universes true
-#check @VasiuICM.wittCharPFrobeniusNilThetaChosenWindowCokernelEquiv
-#print axioms VasiuICM.wittCharPFrobeniusNilThetaChosenWindowCokernelEquiv

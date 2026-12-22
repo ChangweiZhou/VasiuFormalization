@@ -1,3 +1,0 @@
-# M1539 — Arbitrary upper weak-object native morphism lifting
-
-Three independent universes. For arbitrary original upper weak objects satisfying the stated finite-projective, quotient-projective, ideal-action and generation hypotheses, arbitrary native downstairs morphisms between their chosen tensor operator pairs lift uniquely to original upper pairs with coe, D/F and literal ambient/Hodge restriction laws. Normal coordinates and readbacks are produced internally once per object. The unchanged full-Type* original consumer and exact two-private-alias inventory passed. The transparent cached proposition and scoped unfolding only preserve canonical instances and original actions. No group association or full crystalline equivalence asserted.

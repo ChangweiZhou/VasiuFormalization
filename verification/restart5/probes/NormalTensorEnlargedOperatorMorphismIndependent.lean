@@ -1,4 +1,0 @@
-import RequestProject.Reuse.NormalTensorEnlargedOperatorMorphism
-set_option pp.universes true
-#check @VasiuICM.normalTensorEnlargedOperators_intertwine
-#print axioms VasiuICM.normalTensorEnlargedOperators_intertwine

@@ -1,6 +1,0 @@
-import RequestProject.Reuse.IdealwiseInjectiveNilpotence
-set_option pp.universes true
-#print VasiuICM.ideal_pow_eq_bot_of_injOn
-#print axioms VasiuICM.ideal_pow_eq_bot_of_injOn
-#print VasiuICM.ideal_pow_succ_eq_bot_of_injOn
-#print axioms VasiuICM.ideal_pow_succ_eq_bot_of_injOn

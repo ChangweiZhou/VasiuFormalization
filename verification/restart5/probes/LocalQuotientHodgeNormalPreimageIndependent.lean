@@ -1,3 +1,0 @@
-import RequestProject.Reuse.LocalQuotientHodgeNormalPreimage
-#check VasiuICM.localQuotientHodge_exists_normalPreimage
-#print axioms VasiuICM.localQuotientHodge_exists_normalPreimage

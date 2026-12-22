@@ -1,3 +1,0 @@
-# M1698 — Genuine nilpotent split test algebra
-
-Native Unitization retains the nonunital algebra multiplication, with actual augmentation and section, additive splitting and kernel coordinates. Derived characteristic and residue surjectivity, together with base and augmentation kernel nilpotence, give residue-kernel bound n*m. Fifteen declarations with all full native consumers, printed universes and independent review pass. Assumes augmentation ideal nilpotence, not square-zero and not a proved equivalence with another nilpotence definition. Actual restricted-Witt integration remains separate. Private beyond M1686.

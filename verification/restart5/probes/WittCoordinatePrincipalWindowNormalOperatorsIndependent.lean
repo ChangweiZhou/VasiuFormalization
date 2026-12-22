@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinatePrincipalWindowNormalOperators
-#check VasiuICM.wittCoordinatePrincipalWindow_exists_normalOperators
-#print axioms VasiuICM.wittCoordinatePrincipalWindow_exists_normalOperators

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittNormalizedQuotientVanishing
-#check VasiuICM.wittNormalizedQuotient_vanishing
-#print axioms VasiuICM.wittNormalizedQuotient_vanishing

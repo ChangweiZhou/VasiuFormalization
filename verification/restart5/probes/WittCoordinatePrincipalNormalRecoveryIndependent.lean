@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinatePrincipalNormalRecovery
-#check VasiuICM.wittCoordinatePrincipalNormal_exists_recovery
-#print axioms VasiuICM.wittCoordinatePrincipalNormal_exists_recovery

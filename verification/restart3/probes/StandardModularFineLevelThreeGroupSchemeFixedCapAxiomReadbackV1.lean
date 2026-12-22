@@ -1,7 +1,0 @@
-import RequestProject.Vasiu.StandardModularFineLevelThreeGroupScheme
-
-#print axioms VasiuICM.StandardModularFineLevelThreeScheme.totalPhi_injective
-#print axioms VasiuICM.StandardModularFineLevelThreeScheme.totalPhi_surjective
-#print axioms VasiuICM.StandardModularFineLevelThreeScheme.levelBasisMorphism_over
-#print axioms VasiuICM.StandardModularFineLevelThreeScheme.levelPairing_basis
-#print axioms VasiuICM.StandardModularFineLevelThreeScheme.levelPairing_nondegenerate

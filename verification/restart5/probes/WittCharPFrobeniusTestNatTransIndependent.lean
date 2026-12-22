@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPFrobeniusTestNatTrans
-set_option pp.universes true
-#check @VasiuICM.wittCharPFrobeniusTestNatTrans
-#print axioms VasiuICM.wittCharPFrobeniusTestNatTrans
-#check @VasiuICM.wittCharPFrobeniusTestNatTrans_app
-#print axioms VasiuICM.wittCharPFrobeniusTestNatTrans_app

@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalRelativeShiftAgreement
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalRelativeShift_agreement
-#print axioms VasiuICM.wittCharPOriginalRelativeShift_agreement

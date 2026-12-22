@@ -1,7 +1,0 @@
-import RequestProject.Vasiu.ActualInputComparisonCovers
-#check VasiuICM.TypedActualInputGlue.inputNativeCover
-#check VasiuICM.TypedActualInputGlue.inputOriginalCover
-#print axioms VasiuICM.TypedActualInputGlue.inputNativeCover
-#print axioms VasiuICM.TypedActualInputGlue.inputOriginalCover
-#print axioms VasiuICM.TypedActualInputGlue.inputNativeCover_map
-#print axioms VasiuICM.TypedActualInputGlue.inputOriginalCover_map

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealEnlargementDividedGeneration
-#check VasiuICM.idealEnlargement_restrictedDivided_generation
-#print axioms VasiuICM.idealEnlargement_restrictedDivided_generation

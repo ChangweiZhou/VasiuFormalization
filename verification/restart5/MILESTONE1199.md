@@ -1,7 +1,0 @@
-# M1199 — compatible proper smooth commutative group at a genuine original stage
-
-`nonempty_originalActualStageCompatibleCommGroup` produces, above any prescribed original stage, an actual original stage, a proper native-Smooth commutative group scheme, and a literal full-base pullback isomorphism to the ORIGINAL abelian scheme. The witness retains its original-to-stage map q, identifies it with the pullback projection, and proves its ground equation and exact unit, inverse and multiplication compatibility. The final endpoint does not discard group compatibility or transport/redefine the original target group law.
-
-Both refinements are genuine original indices. Properness/smoothness survive the explicit base change; all six group laws hold for the same descended operations at their single common stage. No law or group-descent certificate is assumed. Five necessary importers and terminal compatible-witness focused probe, standard axioms only, fixed caps. Logical predecessor M1198, actual remote M1155/publication blocked.
-
-Geometric connectedness has NOT been established for the descended group, so this is not yet an AbelianSchemeCore descent theorem. Source-level connectedness reuse audit is next. Arbitrary extensible-open universal abelian purity, genuine healthiness/test inclusion, actual cover membership and original M1/Target M remain open. No target or test predicate changed.

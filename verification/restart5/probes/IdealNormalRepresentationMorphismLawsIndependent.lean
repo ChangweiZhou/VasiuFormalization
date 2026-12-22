@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealNormalRepresentationMorphismLaws
-#check VasiuICM.idealNormalRepresentation_morphism_laws
-#print axioms VasiuICM.idealNormalRepresentation_morphism_laws

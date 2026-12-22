@@ -1,9 +1,0 @@
-import RequestProject.Reuse.AwayDictionaryFamily
-#check VasiuICM.awayDictionary_carrier_eq
-#print axioms VasiuICM.awayDictionary_carrier_eq
-#check VasiuICM.awayDictionary_mul_heq
-#print axioms VasiuICM.awayDictionary_mul_heq
-#check VasiuICM.awayDictionary_add_heq
-#print axioms VasiuICM.awayDictionary_add_heq
-#check VasiuICM.awayDictionary_image_heq
-#print axioms VasiuICM.awayDictionary_image_heq

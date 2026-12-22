@@ -1,2 +1,0 @@
-import RequestProject.Reuse.TransportedThreeCycleEpi
-#print axioms CategoryTheory.transported_threeCycle_of_epi

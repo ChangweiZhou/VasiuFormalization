@@ -1,9 +1,0 @@
-import RequestProject.Reuse.WittRelativeKernelQuotientEquiv
-#check VasiuICM.wittRelativeKernel_eq_quotientKernel
-#print axioms VasiuICM.wittRelativeKernel_eq_quotientKernel
-#check VasiuICM.wittRelativeKernelQuotientEquiv
-#print axioms VasiuICM.wittRelativeKernelQuotientEquiv
-#check VasiuICM.wittRelativeKernelQuotientEquiv_coe
-#print axioms VasiuICM.wittRelativeKernelQuotientEquiv_coe
-#check VasiuICM.wittRelativeKernelQuotientEquiv_symm_coe
-#print axioms VasiuICM.wittRelativeKernelQuotientEquiv_symm_coe

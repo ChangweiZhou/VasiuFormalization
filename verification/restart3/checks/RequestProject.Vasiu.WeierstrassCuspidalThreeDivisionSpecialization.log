@@ -1,9 +1,0 @@
-'VasiuICM.WeierstrassCuspidalThreeDivisionSpecialization.cusp_threeDivision_point_origin' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.WeierstrassCuspidalThreeDivisionSpecialization.short_threeDivision_specializes_to_origin' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.WeierstrassCuspidalThreeDivisionSpecialization.short_threeDivision_coordinates_mem_maximalIdeal' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

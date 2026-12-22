@@ -1,3 +1,0 @@
-import RequestProject.Reuse.NativePairQuasiAffine
-#print axioms VasiuICM.pairOpen_quasiAffine
-#print axioms VasiuICM.finitePairSource_quasiAffine

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.PolynomialClosedResidueFinite
-#check VasiuICM.polynomialClosedResidue_finite
-#print axioms VasiuICM.polynomialClosedResidue_finite

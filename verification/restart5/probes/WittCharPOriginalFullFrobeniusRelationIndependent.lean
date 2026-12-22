@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalFullFrobeniusRelation
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalFullWittOperators_hodgeFrobeniusRelation
-#print axioms VasiuICM.wittCharPOriginalFullWittOperators_hodgeFrobeniusRelation

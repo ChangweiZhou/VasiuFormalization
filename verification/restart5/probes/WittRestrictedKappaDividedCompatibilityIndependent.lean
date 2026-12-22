@@ -1,7 +1,0 @@
-import RequestProject.Reuse.WittRestrictedKappaDividedCompatibility
-#check VasiuICM.wittRestrictedKappaIdealElement
-#print axioms VasiuICM.wittRestrictedKappaIdealElement
-#check VasiuICM.wittRestrictedKappa_divided_compatibility
-#print axioms VasiuICM.wittRestrictedKappa_divided_compatibility
-#check VasiuICM.wittRestrictedKappaIdealElement_coe
-#print axioms VasiuICM.wittRestrictedKappaIdealElement_coe

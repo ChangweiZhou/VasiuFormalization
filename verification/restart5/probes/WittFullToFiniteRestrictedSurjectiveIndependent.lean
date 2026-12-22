@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFullToFiniteRestrictedSurjective
-#check VasiuICM.wittFullToFiniteRestrictedMap_surjective
-#print axioms VasiuICM.wittFullToFiniteRestrictedMap_surjective

@@ -1,3 +1,0 @@
-# M1746 — Genuine augmentation-nil algebra functor
-
-A project category bundles the actual nonunital commutative algebra and native module/scalar compatibility with an existential Unitization augmentation-ideal nilpotence witness. Its morphisms are actual NonUnitalAlgHom maps. The actual chosen-bound cokernel construction is packaged as a functor to AddCommGrpCat using its proved identity/composition laws. Eight explicit declarations plus generated field/native-instance consumers and independent constructor check with checked .of realization, six gates. Base residue data fixed. Exactness for arbitrary rows, zero/tangent adapters to this functor and formal-group criterion remain separate. Private beyond M1686.

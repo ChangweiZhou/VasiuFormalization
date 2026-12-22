@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetStepKernelShift
-#check VasiuICM.wittFiniteTargetStepKernel_shift_restricted
-#print axioms VasiuICM.wittFiniteTargetStepKernel_shift_restricted
-#check VasiuICM.wittFiniteTargetStepKernel_shift_nilpotent
-#print axioms VasiuICM.wittFiniteTargetStepKernel_shift_nilpotent

@@ -1,7 +1,0 @@
-# M395 — Full intrinsic basis on actual basechanged families
-
-The exact intrinsic basis predicate on the actual basechanged commutative group over Spec B, evaluated at its identity test map, is equivalent to the original predicate evaluated at the actual map Spec B → Spec R with the literal projected sections (6.57s). The graph-lift section producer then gives preservation for the full original basis under actual base change (6.69s). The proof compares actual graph-product ideals and actual multiplication-kernel ideals via the canonical identity-test pullback-fst isomorphism. It is not merely torsion preservation; no reducedness/flatness/etaleness shortcut is imposed.
-
-The actual native projective coefficient Cartesian square now gives a carrier isomorphism from the pullback of an original-family model to the native curve with mapped coefficients, with literal structure/projection and section readbacks (5.31s). Its exact eleven newly required native dependency modules passed focused checks under unchanged limits.
-
-Remaining local native marking consumer is blocked on splitting a restored donor's long localization proof under the fixed200000 heartbeat limit. The failed lowered-cap candidate is not included. Original-only local marked presentation, marked overlap/classifier descent and actual P0 consumer migration remain open. All successful new endpoints use standard axioms only; no compiled artifacts or unfinished candidates are published.

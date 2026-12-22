@@ -1,7 +1,0 @@
-import RequestProject.Reuse.IdealNormalKernelColumnRepresentation
-#check VasiuICM.idealNormalKernelColumnRepresentation
-#print axioms VasiuICM.idealNormalKernelColumnRepresentation
-#check VasiuICM.idealNormalKernelColumnRepresentation_left
-#print axioms VasiuICM.idealNormalKernelColumnRepresentation_left
-#check VasiuICM.idealNormalKernelColumnRepresentation_right
-#print axioms VasiuICM.idealNormalKernelColumnRepresentation_right

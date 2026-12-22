@@ -1,3 +1,0 @@
-import RequestProject.Reuse.NormalOriginalSourceTensorHodgeIdealContainment
-#check VasiuICM.normalOriginalSourceTensorHodge_ideal_smul_le
-#print axioms VasiuICM.normalOriginalSourceTensorHodge_ideal_smul_le

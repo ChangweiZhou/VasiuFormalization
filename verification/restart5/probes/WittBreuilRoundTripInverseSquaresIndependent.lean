@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittBreuilRoundTripInverseSquares
-set_option pp.universes true in
-#check VasiuICM.wittBreuil_exists_roundTripInverseSquares
-#print axioms VasiuICM.wittBreuil_exists_roundTripInverseSquares

@@ -1,7 +1,0 @@
-# M759 — Actual arbitrary invertible prescribed stages are finite étale surjective
-
-For every original invertible level n≥2 divisible by three, the finite refinement of the SAME original universalDrinfeldPackage algebra is an open cut over that original algebra, is finite étale over the coefficient ring, and its coefficient scheme map is surjective. Geometric points are produced from the actual arbitrary-level prescribed-basis theorem and original package classification. No basis, alignment, point, nonempty fibre, flatness or étaleness premise is supplied.
-
-Exact successful probes/importers: OriginalPrescribedDrinfeldOpenCut V3 21.55 / 18.57 s; OriginalPrescribedDrinfeldGeometricPoint V2 10.18 / 11.37 s; OriginalPrescribedDrinfeldSurjective V1 28.25 / 17.16 s; OriginalPrescribedDrinfeldFiniteEtale V1 21.05 / 20.07 s. These jointly import the proof-preserving M758 name repair; prior failed joint-import candidates are excluded. All source hashes and standard axioms retained at unchanged 180s/200000 heartbeats/20000 synthesis/6500MB/single-worker limits.
-
-This extends finite-stage geometry beyond three powers, but does not identify the 3-divisible unit-level index with all compact-open prime-to-p levels. Actual compatible transitions, infinite full-source realization, level action/quotient identification, higher-dimensional healthy extension and reciprocity remain separate. No infinite-level smoothness or finite-level full extension property is claimed.

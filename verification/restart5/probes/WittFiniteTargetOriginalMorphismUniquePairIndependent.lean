@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetOriginalMorphismUniquePair
-#check VasiuICM.wittFiniteTargetOriginal_morphism_existsUnique_pair
-#print axioms VasiuICM.wittFiniteTargetOriginal_morphism_existsUnique_pair

@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputGlobalInverseGround
-#check VasiuICM.TypedActualInputGlue.inputGlobalInverse_over
-#print axioms VasiuICM.TypedActualInputGlue.inputGlobalInverse_over

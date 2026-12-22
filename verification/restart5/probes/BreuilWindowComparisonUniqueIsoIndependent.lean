@@ -1,4 +1,0 @@
-import RequestProject.Reuse.BreuilWindowComparisonUniqueIso
-set_option pp.universes true in
-#check VasiuICM.breuilWindowComparisons_existsUnique_iso
-#print axioms VasiuICM.breuilWindowComparisons_existsUnique_iso

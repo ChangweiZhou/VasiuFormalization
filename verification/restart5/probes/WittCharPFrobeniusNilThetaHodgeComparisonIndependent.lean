@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPFrobeniusNilThetaHodgeComparison
-set_option pp.universes true
-#check @VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv_hodge_mem_iff
-#print axioms VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv_hodge_mem_iff

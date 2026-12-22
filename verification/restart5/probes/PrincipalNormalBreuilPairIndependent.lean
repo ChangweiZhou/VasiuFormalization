@@ -1,4 +1,0 @@
-import RequestProject.Reuse.PrincipalNormalBreuilPair
-set_option pp.universes true in
-#check VasiuICM.principalNormalOperators_exists_breuilPair
-#print axioms VasiuICM.principalNormalOperators_exists_breuilPair

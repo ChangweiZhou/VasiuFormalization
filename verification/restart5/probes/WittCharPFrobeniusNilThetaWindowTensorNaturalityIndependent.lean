@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPFrobeniusNilThetaWindowTensorNaturality
-set_option pp.universes true
-#check @VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv_window_natural
-#print axioms VasiuICM.wittCharPFrobeniusNilThetaTensorEquiv_window_natural

@@ -1,9 +1,0 @@
-'VasiuICM.StandardModularAdjointGenericObject.rationalAffineComplexPointEquiv' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.StandardModularAdjointGenericObject.adjointComplexSchemePointMap_surjective' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.StandardModularAdjointGenericObject.adjointComplexSchemePointMap_eq_iff_deck' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

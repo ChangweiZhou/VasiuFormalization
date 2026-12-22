@@ -1,3 +1,0 @@
-import RequestProject.Reuse.NormalMorphismSubmoduleInverse
-#check VasiuICM.normalMorphism_submodule_comp_eq_id
-#print axioms VasiuICM.normalMorphism_submodule_comp_eq_id

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinatePrincipalAuxiliaryHodge
-#check VasiuICM.wittCoordinatePrincipalAuxiliary_standardHodge
-#print axioms VasiuICM.wittCoordinatePrincipalAuxiliary_standardHodge

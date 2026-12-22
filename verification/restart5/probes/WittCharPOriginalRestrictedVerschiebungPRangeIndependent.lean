@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalRestrictedVerschiebungPRange
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalRestrictedVerschiebungIterate_range_p_succ
-#print axioms VasiuICM.wittCharPOriginalRestrictedVerschiebungIterate_range_p_succ
-#check @VasiuICM.wittCharPOriginalRestrictedOptionalNilpotent_exists_p_range
-#print axioms VasiuICM.wittCharPOriginalRestrictedOptionalNilpotent_exists_p_range

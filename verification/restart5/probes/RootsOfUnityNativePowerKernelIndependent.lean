@@ -1,8 +1,0 @@
-import RequestProject.Reuse.RootsOfUnityNativePowerKernel
-set_option pp.universes true
-#check VasiuICM.rootsUnityNativeSheafInclusion_mono
-#print axioms VasiuICM.rootsUnityNativeSheafInclusion_mono
-#check VasiuICM.rootsUnityNativeSheafPower_comp_inclusion
-#print axioms VasiuICM.rootsUnityNativeSheafPower_comp_inclusion
-#check VasiuICM.rootsUnityNativePowerKernel_isPullback
-#print axioms VasiuICM.rootsUnityNativePowerKernel_isPullback

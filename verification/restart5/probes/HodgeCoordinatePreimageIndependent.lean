@@ -1,3 +1,0 @@
-import RequestProject.Reuse.HodgeCoordinatePreimage
-#check VasiuICM.hodgeCoordinate_preimage
-#print axioms VasiuICM.hodgeCoordinate_preimage

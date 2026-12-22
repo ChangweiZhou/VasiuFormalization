@@ -1,8 +1,0 @@
-RequestProject/Vasiu/ConstantFiniteGroupSchemeOperations.lean:52:31: warning: This simp argument is unused:
-  ite_mul
-
-Hint: Omit it from the simp argument list.
-  simp [mul_ite,̵ ̵i̵t̵e̵_̵m̵u̵l̵]
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-elapsed 3.494 seconds; user 2.979; system 0.515

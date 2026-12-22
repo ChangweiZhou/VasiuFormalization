@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputProductPairRightComparison
-#check VasiuICM.TypedActualInputGlue.inputProductPairRight_comparison
-#print axioms VasiuICM.TypedActualInputGlue.inputProductPairRight_comparison

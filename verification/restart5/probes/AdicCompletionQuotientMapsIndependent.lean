@@ -1,9 +1,0 @@
-import RequestProject.Reuse.AdicCompletionQuotientMaps
-#check VasiuICM.idealPower_le_comap_of_le
-#print axioms VasiuICM.idealPower_le_comap_of_le
-#check VasiuICM.adicCompletionQuotientMap
-#print axioms VasiuICM.adicCompletionQuotientMap
-#check VasiuICM.adicCompletion_factorPow_eval
-#print axioms VasiuICM.adicCompletion_factorPow_eval
-#check VasiuICM.adicCompletionQuotientMap_of
-#print axioms VasiuICM.adicCompletionQuotientMap_of

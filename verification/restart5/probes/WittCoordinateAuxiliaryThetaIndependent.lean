@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinateAuxiliaryTheta
-#check VasiuICM.wittCoordinateAuxiliary_theta_relation
-#print axioms VasiuICM.wittCoordinateAuxiliary_theta_relation

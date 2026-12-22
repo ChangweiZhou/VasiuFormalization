@@ -1,3 +1,0 @@
-import RequestProject.Reuse.FrobeniusGhostNextDivisibility
-#check VasiuICM.frobeniusGhost_next_dvd
-#print axioms VasiuICM.frobeniusGhost_next_dvd

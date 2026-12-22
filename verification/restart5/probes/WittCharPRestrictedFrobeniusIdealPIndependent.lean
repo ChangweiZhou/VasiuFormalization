@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPRestrictedFrobeniusIdealP
-set_option pp.universes true
-#check @VasiuICM.wittCharPRestrictedConstantKernel_le_comap_frobenius_p
-#print axioms VasiuICM.wittCharPRestrictedConstantKernel_le_comap_frobenius_p

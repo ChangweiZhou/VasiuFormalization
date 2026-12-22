@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPFrobeniusNilThetaDifferentialMaps
-set_option pp.universes true
-#check @VasiuICM.wittCharPFrobeniusNilThetaSourceDifferential
-#print axioms VasiuICM.wittCharPFrobeniusNilThetaSourceDifferential
-#check @VasiuICM.wittCharPFrobeniusNilThetaTargetDifferential
-#print axioms VasiuICM.wittCharPFrobeniusNilThetaTargetDifferential

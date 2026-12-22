@@ -1,7 +1,0 @@
-# M1211 — canonical original-A pair identification and actual ground reflection
-
-The transported original-A maps of M1210 are now proved equal to the canonical patch-only Cartesian maps of M1209, using their exact original-patch and ground projections. Consequently the actual common-stage pair isomorphism preserves those canonical maps in both directions. Its ground square is proved by cancellation with the produced actual fpqc epimorphism; no compatibility or epimorphism hypothesis is added.
-
-All five primary endpoint statements/proofs have successful fixed-cap singleton named exports, independent axiom consumers, and final facade joint consumer. The small abstract equality-transport/epi-ground certificate is axiom-free; actual endpoints use only propext, Classical.choice, Quot.sound. Generic opaque certificate applications replace concrete rewrites that exceeded elaboration heartbeats; exact singleton source boundaries avoid measured serialization cost, without cap changes. No sorry or added axiom accepted. Failed predecessors remain private provenance only.
-
-Original R, A, U, admissible index and both localization scalar legs are preserved. This closes the actual pair-comparison interface needed for fixed-triple descent, not the triple cocycle itself. Remaining: actual q3 maps and triple pair readbacks/cocycle; final group reflection; global gluing; all-original-U extension; universal purity. M1 and Target M remain incomplete. Logical predecessor M1210; actual remote M1155 unchanged/publication blocked. Checked-local/private backup only.

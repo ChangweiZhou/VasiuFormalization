@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.ActualInputGlobalInverseLaws
-#check VasiuICM.TypedActualInputGlue.inputGlobalForward_inverse
-#check VasiuICM.TypedActualInputGlue.inputGlobalInverse_forward
-#print axioms VasiuICM.TypedActualInputGlue.inputGlobalForward_inverse
-#print axioms VasiuICM.TypedActualInputGlue.inputGlobalInverse_forward

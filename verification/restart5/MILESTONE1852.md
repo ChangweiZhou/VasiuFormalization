@@ -1,3 +1,0 @@
-# M1852 — Mixed-twist scalar-extension comparison
-
-A commuting scalar/Frobenius square gives the coordinate-free linear comparison from R tensor along sigma P to S tensor along tau of S tensor over R P. The outer S-action is restricted through the actual scalar map, and the pure-tensor formula is literal. The restricted/full Witt specialization supplies the scalar Frobenius square internally. Four declarations/six gates with complete native linear-map consumers. No normal coordinates, operators, projectivity, flatness, V comparison or nilpotence transfer is asserted. Private beyond fixed publication cutoff M1834.

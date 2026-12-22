@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealRestrictionAction
-#check VasiuICM.idealRestriction_action
-#print axioms VasiuICM.idealRestriction_action

@@ -1,7 +1,0 @@
-# M429 — The literal rational cover represents actual marked families
-
-The exact literal rational fine-level-three scheme now represents actual original marked-family isomorphism classes on affine rational test schemes: an equivalence identifies the genuine Type 1 quotient with morphisms OVER Spec Q into that scheme (37.49s). The inverse is the actual universal marked AbelianSchemeCore pullback, not a coordinate presentation. The forward map is exactly the original canonical classifier. The integral coordinate ring specialized to Q is definitionally the existing rational ring; no changed scalar action or unproved normalization is inserted.
-
-The actual geometric-pullback quotient functor on CommAlgCat R0 is also naturally isomorphic to the native coordinate-algebra coyoneda functor, with Hom sets lifted to Type 1 (22.45s). The original quotient is not replaced by coordinate presentations or assumed small. The explicit Over-Spec form of rational naturality is still pending a final readback proof; scalar naturality was checked in M428.
-
-This establishes the algebraic affine moduli interpretation of the existing cover carrier. It does not identify that carrier with the canonical Shimura variety via complex uniformization/reciprocity, prove Hecke/deck compatibility, supply a tower, repair the still-unapplied P0 live consumer, or establish healthy-regular extension. Standard axioms only; fixed caps unchanged. Locally checked and frozen only, publication pending fresh approval. Failed candidates and binaries excluded.

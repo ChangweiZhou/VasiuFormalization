@@ -1,3 +1,0 @@
-import RequestProject.Reuse.SurjectiveRingHomJacobson
-#check VasiuICM.surjectiveRingHom_map_mem_jacobson
-#print axioms VasiuICM.surjectiveRingHom_map_mem_jacobson

@@ -1,7 +1,0 @@
-import RequestProject.Reuse.CompletionExtendedResidueEquiv
-#check VasiuICM.completionExtendedResidueEquiv
-#print axioms VasiuICM.completionExtendedResidueEquiv
-#check VasiuICM.completionExtendedResidueEquiv_mk
-#print axioms VasiuICM.completionExtendedResidueEquiv_mk
-#check VasiuICM.completionExtendedResidueEquiv_algebraMap
-#print axioms VasiuICM.completionExtendedResidueEquiv_algebraMap

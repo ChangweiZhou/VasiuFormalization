@@ -1,7 +1,0 @@
-import RequestProject.Reuse.WittFrameTauTheta
-#check VasiuICM.wittFrameFrobenius_constantCoeff
-#print axioms VasiuICM.wittFrameFrobenius_constantCoeff
-#check VasiuICM.wittFrameTheta_constantCoeff
-#print axioms VasiuICM.wittFrameTheta_constantCoeff
-#check VasiuICM.wittFrameTauTheta_exists
-#print axioms VasiuICM.wittFrameTauTheta_exists

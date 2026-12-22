@@ -1,5 +1,0 @@
-import RequestProject.Reuse.AdicRingMapContinuity
-#check VasiuICM.adicRingMap_continuous
-#print axioms VasiuICM.adicRingMap_continuous
-#check VasiuICM.adic_mem_topologicallyNilpotent
-#print axioms VasiuICM.adic_mem_topologicallyNilpotent

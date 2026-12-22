@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualLocalizedCycleSpecNaturality
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedCycle_full
-#print axioms VasiuICM.StandardModularUniversalProjectiveCurve.actualLocalizedCycleSpec_full

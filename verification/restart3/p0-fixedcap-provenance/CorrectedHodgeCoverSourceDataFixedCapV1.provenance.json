@@ -1,9 +1,0 @@
-{
-  "source": "vasiu-rebuilt3-20261027/RequestProject/Conditional/CorrectedHodgeCoverSourceData.lean",
-  "source_sha256": "35ac59ffe969739a7acdf2e3a2c1aeb5c27c2f864cc3d1e76655814ad3f91c08",
-  "draft_sha256": "7c72dc9839f8437d428f1149fd9fa4de85b77e62bcb9e5d7a9cdebbfa99be309",
-  "intended_module": "RequestProject.Conditional.CorrectedHodgeCoverSourceData",
-  "change": "sole scoped synth cap line592 lowered200000->20000; all imports/declarations/proofs/guards preserved",
-  "status": "source-only, uncompiled",
-  "review": "No obvious renamed native Mathlib API identified; first actual next root per Boundary DFS. The represented trivial-group satisfiability model remains labeled and is not production."
-}

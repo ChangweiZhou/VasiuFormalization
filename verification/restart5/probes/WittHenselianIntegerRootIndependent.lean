@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittHenselianIntegerRoot
-#check VasiuICM.wittHenselian_integerRoot
-#print axioms VasiuICM.wittHenselian_integerRoot

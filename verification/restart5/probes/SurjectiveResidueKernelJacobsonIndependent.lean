@@ -1,3 +1,0 @@
-import RequestProject.Reuse.SurjectiveResidueKernelJacobson
-#check VasiuICM.surjectiveResidueKernel_le_jacobson
-#print axioms VasiuICM.surjectiveResidueKernel_le_jacobson

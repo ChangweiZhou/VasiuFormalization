@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputGlobalCommGroup
-#check VasiuICM.TypedActualInputGlue.inputGlobalCommGroup
-#print axioms VasiuICM.TypedActualInputGlue.inputGlobalCommGroup

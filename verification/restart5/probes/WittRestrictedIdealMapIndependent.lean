@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittRestrictedIdealMap
-#check VasiuICM.wittRestrictedIdeal_map
-#print axioms VasiuICM.wittRestrictedIdeal_map

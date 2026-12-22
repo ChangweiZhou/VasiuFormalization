@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalFullWittReadbacks
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginal_existsUnique_fullWittOperators_readbacks
-#print axioms VasiuICM.wittCharPOriginal_existsUnique_fullWittOperators_readbacks

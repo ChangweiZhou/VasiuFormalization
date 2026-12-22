@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittFinTwoWeakWindowChoiceCoherence
-set_option pp.universes true in
-#check VasiuICM.wittFinTwoWeakWindow_validChoices_exists_coherentFamily
-#print axioms VasiuICM.wittFinTwoWeakWindow_validChoices_exists_coherentFamily

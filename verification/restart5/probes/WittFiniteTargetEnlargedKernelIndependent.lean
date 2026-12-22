@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetEnlargedKernel
-#check VasiuICM.wittFiniteTargetEnlargedIdeal_eq_kernel
-#print axioms VasiuICM.wittFiniteTargetEnlargedIdeal_eq_kernel

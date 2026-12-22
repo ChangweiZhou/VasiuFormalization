@@ -1,5 +1,0 @@
-import RequestProject.Reuse.OriginalSubmoduleQuotientImage
-#check VasiuICM.originalSubmodule_quotientImage_preimage
-#print axioms VasiuICM.originalSubmodule_quotientImage_preimage
-#check VasiuICM.normalCoordinate_idealModuleProduct_le
-#print axioms VasiuICM.normalCoordinate_idealModuleProduct_le

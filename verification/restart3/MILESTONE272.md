@@ -1,7 +1,0 @@
-# M272 — Actual component chart data and finite-family properness receiver
-
-Each actual closed irreducible component of a finite-type separated scheme over a noetherian ring inherits literal locally finitely presented, quasi-compact and separated structure. On an irreducible qcqs locally finitely presented scheme, a finite nonempty affine cover and its actual common dense intersection are produced. The SAME charts now receive constructed open compactifications into proper finitely presented schemes, with exact structural equalities.
-
-Universal closedness descends through a finite jointly-surjective family when all composites are universally closed. Joint surjectivity after arbitrary base change is proved from actual Cartesian squares, and finite unions of closed images prove the result. With explicit separation/local finite type, this gives properness; a specialization uses the produced actual closed component cover. Properness of the component composites is still an explicit premise in that receiver.
-
-Five exact focused sources succeeded with standard printed axioms and unchanged caps. No claim that separate chart compactifications already glue, that components stay irreducible after base change, or that the original stage is proper. The global ambient immersion/Chow join, geometrically connected fibres and unrestricted-source relative H0/Weierstrass remain open. Failed drafts and binaries excluded; no configured remote CI checks claimed.

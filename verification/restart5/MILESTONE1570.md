@@ -1,3 +1,0 @@
-# M1570 — Actual full-S reverse normal Hodge coordinates
-
-Constructs actual range D/F from a full-S Witt Breuil map, derives native residue quotient projectivity from M1568, proves equality of its supplied torsion action and canonical Hodge quotient action, and produces normal Hodge coordinates internally. Actual Jacobson containment discharged; original D/F readbacks and ideal action preserved. No extra freeness, normal-form or p>=3 premise. Proof-local letI parser repairs only; full consumer and independent universes unchanged. Coordinate operator automorphism and group realization remain separate.

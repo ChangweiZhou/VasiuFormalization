@@ -1,4 +1,0 @@
-import RequestProject.Reuse.AffineCommGroupAugmentationCotangentTorsion
-set_option pp.universes true in
-#check VasiuICM.affineCommGroup_augmentationCotangent_nsmul_eq_zero
-#print axioms VasiuICM.affineCommGroup_augmentationCotangent_nsmul_eq_zero

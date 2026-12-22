@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalRestrictedFrobeniusOperators
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginal_existsUnique_restrictedFrobeniusOperators
-#print axioms VasiuICM.wittCharPOriginal_existsUnique_restrictedFrobeniusOperators

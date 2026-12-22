@@ -1,3 +1,0 @@
-# M1495 — Actual original native tensor operators
-
-The actual enlarged-source normalization is produced once and supplies the literal native tensor F/D operators and all four pure/scaled readbacks for the same tuple. Original two-universe theorem statement and consumer preserved. Goal-directed scalar equality helper removes the final proof-conversion bottleneck; one documented exact-basename suggestion exclusion is used, with normal named, independent standard axioms and unchanged original consumer checks. Target-window certificates, coordinate independence and group association remain separate.

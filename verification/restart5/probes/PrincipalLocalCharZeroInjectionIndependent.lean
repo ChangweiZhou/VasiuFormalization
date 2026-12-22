@@ -1,3 +1,0 @@
-import RequestProject.Reuse.PrincipalLocalCharZeroInjection
-#check VasiuICM.principalLocal_charZeroMap_injective
-#print axioms VasiuICM.principalLocal_charZeroMap_injective

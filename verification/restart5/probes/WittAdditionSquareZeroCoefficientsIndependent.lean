@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittAdditionSquareZeroCoefficients
-#check VasiuICM.wittAddition_squareZero_coeff
-#print axioms VasiuICM.wittAddition_squareZero_coeff

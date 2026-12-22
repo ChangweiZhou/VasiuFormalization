@@ -1,7 +1,0 @@
-import RequestProject.Reuse.AtPrimeNativeCubeSections
-#check VasiuICM.atPrimeNativeCubeSectionMap
-#print axioms VasiuICM.atPrimeNativeCubeSectionMap
-#check VasiuICM.atPrimeNativeCubeSectionMap_scalar
-#print axioms VasiuICM.atPrimeNativeCubeSectionMap_scalar
-#check VasiuICM.atPrimeNativeCubeSectionMap_bijective
-#print axioms VasiuICM.atPrimeNativeCubeSectionMap_bijective

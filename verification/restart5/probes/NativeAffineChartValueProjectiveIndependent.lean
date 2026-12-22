@@ -1,5 +1,0 @@
-import RequestProject.Reuse.NativeAffineChartValueProjective
-#check @VasiuICM.nativeAffineSections_viaChartValue_finite_projective
-#print axioms VasiuICM.nativeAffineSections_viaChartValue_finite_projective
-#print axioms VasiuICM.nativeAffineSections_viaChartValue_algebraMap
-#print axioms VasiuICM.nativeAffineSections_viaChartValue_smul

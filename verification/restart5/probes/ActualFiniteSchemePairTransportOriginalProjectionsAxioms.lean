@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteSchemePairTransportOriginalProjections
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTransportedLeftOriginalMap_original
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeTransportedRightOriginalMap_original

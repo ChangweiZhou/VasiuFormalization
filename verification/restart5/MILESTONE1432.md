@@ -1,3 +1,0 @@
-# M1432 — Actual finite-target relative kernel shift
-
-Exact coefficient-kernel equality and canonical LinearEquiv.ofEq transport the square-zero shift to ker(Witt.map f), preserving underlying vectors and existing actions. The literal Q/m^(n+1)→Q/m^n step internally supplies square-zero for n>=1. The actual Frobenius-semilinear operator has coefficient n+1 readback, preserves the genuine restricted image(m) ideal, and is locally nilpotent there. Nilpotence/containment and eventual-zero tails are derived, not assumed. All seven named/independent checks pass with standard axioms at unchanged caps. No failed candidate in this batch. No target p cancellation, replacement ring, uniform nilpotence or complete relative frame/classification claim. Private after M1299.

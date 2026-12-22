@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPFullRelativeDifferentialMap
-set_option pp.universes true
-#check @VasiuICM.wittCharPFullRelativeDifferential
-#print axioms VasiuICM.wittCharPFullRelativeDifferential
-#check @VasiuICM.wittCharPFullRelativeDifferential_readback
-#print axioms VasiuICM.wittCharPFullRelativeDifferential_readback
-#check @VasiuICM.wittCharPFullRelativeDifferential_comparison
-#print axioms VasiuICM.wittCharPFullRelativeDifferential_comparison

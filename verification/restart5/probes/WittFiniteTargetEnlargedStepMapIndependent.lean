@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetEnlargedStepMap
-#check VasiuICM.wittFiniteTargetEnlargedStepMap
-#print axioms VasiuICM.wittFiniteTargetEnlargedStepMap
-#check VasiuICM.wittFiniteTargetEnlargedStepMap_coe
-#print axioms VasiuICM.wittFiniteTargetEnlargedStepMap_coe

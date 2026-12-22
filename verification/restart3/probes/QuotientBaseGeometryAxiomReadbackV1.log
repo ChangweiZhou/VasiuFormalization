@@ -1,9 +1,0 @@
-'VasiuICM.QuotientBaseGeometry.IsCodimensionZeroComponentIdeal.eq_bot_or_eq_top' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.QuotientBaseGeometry.ker_componentToOverlapLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.QuotientBaseGeometry.overlapBaseComm' depends on axioms: [propext, Classical.choice, Quot.sound]
-'VasiuICM.QuotientBaseGeometry.overlapToTripleLeft_comp_componentToOverlapLeft' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]
-'VasiuICM.QuotientBaseAntiCollapse.antiCollapse_summary' depends on axioms: [propext, Classical.choice, Quot.sound]

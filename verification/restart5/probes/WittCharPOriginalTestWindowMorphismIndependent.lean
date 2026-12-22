@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalTestWindowMorphism
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalCanonicalTestOperators_window_intertwine
-#print axioms VasiuICM.wittCharPOriginalCanonicalTestOperators_window_intertwine

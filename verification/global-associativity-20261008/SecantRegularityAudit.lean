@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicSecantRegularity
-#print axioms VasiuICM.WeierstrassCubic.secantDifference_isRegular
-#print axioms VasiuICM.WeierstrassCubic.secant_localization_injective

@@ -1,3 +1,0 @@
-# M1473 — Actual finite-target normal morphism uniqueness
-
-Two genuine normal morphisms with equal actual step reductions coincide on ambient and Q maps. The difference kernel range and representation identity are derived from the original morphism laws; the coordinate fixed-point equation is derived, not assumed. Actual scalar relations and pointwise nilpotence are discharged. The prior generic ambiguous map_sub heartbeat failure is preserved; exact-map inference repair passes unchanged caps. Named/independent and actual original-type checks retained. No crystalline equivalence, essential surjectivity or group association claimed. Private beyond cutoffM1460.

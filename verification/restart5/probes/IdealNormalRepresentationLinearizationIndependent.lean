@@ -1,9 +1,0 @@
-import RequestProject.Reuse.IdealNormalRepresentationLinearization
-#check VasiuICM.idealNormalRepresentation
-#print axioms VasiuICM.idealNormalRepresentation
-#check VasiuICM.idealNormalRepresentation_span
-#print axioms VasiuICM.idealNormalRepresentation_span
-#check VasiuICM.idealNormalRepresentationLinearization
-#print axioms VasiuICM.idealNormalRepresentationLinearization
-#check VasiuICM.idealNormalRepresentationLinearization_tmul
-#print axioms VasiuICM.idealNormalRepresentationLinearization_tmul

@@ -1,3 +1,0 @@
-import RequestProject.Reuse.GroupReadbackMultiplicationCompatibility
-#check VasiuICM.readbackMultiplicationCompatibility
-#print axioms VasiuICM.readbackMultiplicationCompatibility

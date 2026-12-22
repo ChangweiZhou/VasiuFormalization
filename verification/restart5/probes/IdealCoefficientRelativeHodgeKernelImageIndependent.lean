@@ -1,4 +1,0 @@
-import RequestProject.Reuse.IdealCoefficientRelativeHodgeKernelImage
-set_option pp.universes true
-#check @VasiuICM.idealCoefficientRelativeHodgeMap_kernel_image
-#print axioms VasiuICM.idealCoefficientRelativeHodgeMap_kernel_image

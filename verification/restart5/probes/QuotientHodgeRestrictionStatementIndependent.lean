@@ -1,7 +1,0 @@
-import RequestProject.Reuse.QuotientHodgeRestrictionStatement
-#check VasiuICM.QuotientHodgeRestrictionStatement
-#print axioms VasiuICM.QuotientHodgeRestrictionStatement
-#check VasiuICM.quotientHodgeRestrictionStatement_readback
-#print axioms VasiuICM.quotientHodgeRestrictionStatement_readback
-#check VasiuICM.localQuotientHodgeRestrictionStatement
-#print axioms VasiuICM.localQuotientHodgeRestrictionStatement

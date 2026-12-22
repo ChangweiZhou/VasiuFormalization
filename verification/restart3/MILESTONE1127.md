@@ -1,7 +1,0 @@
-# M1127 — Actual arithmetic tower and per-level pro-etale presentations
-
-The produced all-compact-open quotient system has affine, separated, locally finitely presented arithmetic quotients for every compact open. Arbitrary quotients are not asserted smooth or etale. Below the ACTUAL principal-three compact-open base level, canonical quotient comparisons prove smooth finite-type stages and finite etale surjective transitions.
-
-The unchanged original full limit realizes the genuine old below-K3 finite-etale tower over the coefficient base. The actual per-compact-level projection is proved flat and surjective, and the above-level tower gives its finite-transition pro-etale presentation. Transport along the produced canonical quotient iso gives the exact projection of the NEW all-compact-open system, without changing the apex or supplying a presentation. The actual principal-three base level, smooth tower, per-level presentation interface and pro-etale-at-base-level theorem are produced without a supplied good level.
-
-Terminal arithmetic adapter and arbitrary-level geometry are probe-only; intermediate modules have genuine-consumer importer receipts. Fixed caps unchanged; immutable sources match checked candidates, standard axioms only. No generic Shimura identification, healthy-regular extension, arithmetic descent/reciprocity, M1 or Target M completion is claimed. Publication held: logical predecessor M1126; actual last remote M1122.

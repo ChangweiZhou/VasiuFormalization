@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealNormalRepresentationBasis
-#check VasiuICM.idealNormalRepresentation_basis
-#print axioms VasiuICM.idealNormalRepresentation_basis

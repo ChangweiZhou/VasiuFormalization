@@ -1,9 +1,0 @@
-import RequestProject.Reuse.NativeSourceAffinizationIso
-#check VasiuICM.nativeSourceAffinizationIso
-#print axioms VasiuICM.nativeSourceAffinizationIso
-#check VasiuICM.nativeSourceAffinizationIso_inv
-#print axioms VasiuICM.nativeSourceAffinizationIso_inv
-#check VasiuICM.nativeSourceAffinizationIso_hom
-#print axioms VasiuICM.nativeSourceAffinizationIso_hom
-#check VasiuICM.nativeSourceAffinizationIso_restriction
-#print axioms VasiuICM.nativeSourceAffinizationIso_restriction

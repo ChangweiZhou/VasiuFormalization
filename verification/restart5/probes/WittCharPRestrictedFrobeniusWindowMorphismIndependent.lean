@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPRestrictedFrobeniusWindowMorphism
-set_option pp.universes true
-#check @VasiuICM.wittCharPRestrictedFrobeniusWindowMorphism
-#print axioms VasiuICM.wittCharPRestrictedFrobeniusWindowMorphism
-#check @VasiuICM.wittCharPRestrictedFrobeniusWindowMorphism_linear
-#print axioms VasiuICM.wittCharPRestrictedFrobeniusWindowMorphism_linear

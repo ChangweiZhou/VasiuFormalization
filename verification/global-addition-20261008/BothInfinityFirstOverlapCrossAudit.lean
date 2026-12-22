@@ -1,6 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicBothInfinityFirstOverlapCross
-#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstAffineToMixed_coordinates
-#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstAffineOutput_map_form
-#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstAffine_mixed_cross
-#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstAffine_affine_cross
-#print axioms VasiuICM.WeierstrassCubic.bothInfinityFirstAffine_affine_normalized_cross

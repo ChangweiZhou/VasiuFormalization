@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittSeriesStrictOrderVanishingSource
-#check VasiuICM.wittSeriesStrictOrder_vanishing_source
-#print axioms VasiuICM.wittSeriesStrictOrder_vanishing_source

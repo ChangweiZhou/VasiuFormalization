@@ -1,9 +1,0 @@
-import RequestProject.Reuse.WittFullKappaTeichmullerGenerators
-#check VasiuICM.wittFinTwoCanonicalDelta_X
-#print axioms VasiuICM.wittFinTwoCanonicalDelta_X
-#check VasiuICM.wittFinTwoFullWittKappa_X
-#print axioms VasiuICM.wittFinTwoFullWittKappa_X
-#check VasiuICM.wittFinTwoFullWittKappa_X_zero
-#print axioms VasiuICM.wittFinTwoFullWittKappa_X_zero
-#check VasiuICM.wittFinTwoFullWittKappa_monomial
-#print axioms VasiuICM.wittFinTwoFullWittKappa_monomial

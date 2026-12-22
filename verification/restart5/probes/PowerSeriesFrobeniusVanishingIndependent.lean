@@ -1,3 +1,0 @@
-import RequestProject.Reuse.PowerSeriesFrobeniusVanishing
-#check VasiuICM.powerSeriesFrobenius_order_vanishing
-#print axioms VasiuICM.powerSeriesFrobenius_order_vanishing

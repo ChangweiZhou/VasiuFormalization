@@ -1,3 +1,0 @@
-import RequestProject.Reuse.FrobeniusModPrimeSquareDecomposition
-#check VasiuICM.frobenius_mod_prime_of_square_decomposition
-#print axioms VasiuICM.frobenius_mod_prime_of_square_decomposition

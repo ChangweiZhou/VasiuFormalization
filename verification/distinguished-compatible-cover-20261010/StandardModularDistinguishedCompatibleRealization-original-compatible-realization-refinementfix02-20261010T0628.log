@@ -1,9 +1,0 @@
-VasiuICM.StandardModularDistinguishedCompatible.realization (R : Type) [CommRing R] :
-  VasiuICM.ProEtale.ProEtaleRealization (VasiuICM.StandardModularDistinguishedCompatible.finiteEtaleTower R)
-VasiuICM.StandardModularDistinguishedCompatible.proj_flat_and_surjective (R : Type) [CommRing R]
-  (i : VasiuICM.StandardModularDistinguishedCompatible.Level R) :
-  Flat (VasiuICM.StandardModularDistinguishedCompatible.proj R i) ∧
-    Surjective (VasiuICM.StandardModularDistinguishedCompatible.proj R i)
-VasiuICM.StandardModularDistinguishedCompatible.limitStruct_proEtaleCover (R : Type) [CommRing R] :
-  VasiuICM.ProEtale.IsVasiuProEtaleCover (VasiuICM.StandardModularDistinguishedCompatible.limitStruct R)
-elapsed 4.456 seconds; user 3.434; system 1.014

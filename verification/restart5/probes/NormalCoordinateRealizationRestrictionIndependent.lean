@@ -1,5 +1,0 @@
-import RequestProject.Reuse.NormalCoordinateRealizationRestriction
-#check VasiuICM.normalCoordinateSubmoduleEquiv_inclusion
-#print axioms VasiuICM.normalCoordinateSubmoduleEquiv_inclusion
-#check VasiuICM.normalCoordinateDividedRealization_restriction
-#print axioms VasiuICM.normalCoordinateDividedRealization_restriction

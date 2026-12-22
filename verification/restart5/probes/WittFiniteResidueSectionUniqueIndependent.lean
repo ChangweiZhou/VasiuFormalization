@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteResidueSectionUnique
-#check VasiuICM.wittFiniteResidueSection_unique
-#print axioms VasiuICM.wittFiniteResidueSection_unique

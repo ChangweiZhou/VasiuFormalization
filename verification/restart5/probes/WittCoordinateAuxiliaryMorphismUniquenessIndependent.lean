@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinateAuxiliaryMorphismUniqueness
-#check VasiuICM.wittCoordinateAuxiliaryNormal_morphism_unique
-#print axioms VasiuICM.wittCoordinateAuxiliaryNormal_morphism_unique

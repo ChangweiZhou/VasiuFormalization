@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationKernelAmbientObjects
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationKernelSourceInclusion
-#print axioms VasiuICM.wittCharPUnitizationKernelSourceInclusion
-#check @VasiuICM.wittCharPUnitizationKernelTargetInclusion
-#print axioms VasiuICM.wittCharPUnitizationKernelTargetInclusion
-#check @VasiuICM.wittCharPUnitizationKernelAmbientChange
-#print axioms VasiuICM.wittCharPUnitizationKernelAmbientChange

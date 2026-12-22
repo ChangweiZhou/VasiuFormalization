@@ -1,7 +1,0 @@
-import RequestProject.Reuse.BasisReductionLinearMap
-#check VasiuICM.basisReductionLinearMap
-#print axioms VasiuICM.basisReductionLinearMap
-#check VasiuICM.basisReductionLinearMap_basis
-#print axioms VasiuICM.basisReductionLinearMap_basis
-#check VasiuICM.basisReductionLinearMap_reduction
-#print axioms VasiuICM.basisReductionLinearMap_reduction

@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputGlobalMultiplicationGround
-#check VasiuICM.TypedActualInputGlue.inputGlobalMultiplication_over
-#print axioms VasiuICM.TypedActualInputGlue.inputGlobalMultiplication_over

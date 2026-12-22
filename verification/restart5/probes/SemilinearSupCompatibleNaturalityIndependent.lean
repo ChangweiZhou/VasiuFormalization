@@ -1,3 +1,0 @@
-import RequestProject.Reuse.SemilinearSupCompatibleNaturality
-#check VasiuICM.semilinearSupCompatibleExtension_naturality
-#print axioms VasiuICM.semilinearSupCompatibleExtension_naturality

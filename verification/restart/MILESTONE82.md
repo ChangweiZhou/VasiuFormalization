@@ -1,9 +1,0 @@
-# Milestone 82 — genuine integral trace adjoint intermediate and actual localized conormal
-
-Every linear functional on the original finite whole-algebra lattice has a genuine ordinary field-trace representative constructed from the SAME localized basis and native trace-dual basis. Testing ordinary trace on the original lattice separates field elements. This does not assert that the representative itself is integral.
-
-Combining this representation with the checked native principal-codifferent lattice yields a genuine P-linear equivalence B ≃ Hom_P(B,P), with exact formula trace((a/h)c). Both trace-integrality and injectivity/surjectivity are proved. This remains an explicitly INTERMEDIATE theorem: native different=(h), h≠0, actual fraction fields, Dedekind and integral-closure data are inputs. The actual original-chart different equality is still being constructed, not assumed in any claimed final geometric theorem.
-
-On the geometric side, the actual tensor diagonal kernel is now proved regular principal in the literal ring C localized at the inverse-image prime. The localization comparison preserves the original algebra map. The actual localized conormal quotient map is also proved surjective onto Omega[B_q/K], sending the literal original difference to the exact differential of the image of b. Its full localized-ring linearity is the next explicit adapter, not silently assumed.
-
-Four source probes and needed named dependency checks passed focused Lean 4.28 checks at unchanged 200000/20000 heartbeat limits, one thread per invocation and 6500 MB, with only propext, Classical.choice, Quot.sound. No aggregate build or CI pass claimed. Genuine remaining gates: localized original-frame coefficient and Noether=(h), noncircular Noether=native different, actual chart normality/integral closure, overlap trace separation and dual-function gluing, then original numerical boundary detection and ML converse.

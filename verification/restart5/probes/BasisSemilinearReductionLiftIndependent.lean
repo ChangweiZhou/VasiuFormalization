@@ -1,3 +1,0 @@
-import RequestProject.Reuse.BasisSemilinearReductionLift
-#check VasiuICM.exists_linear_lift_of_basis
-#print axioms VasiuICM.exists_linear_lift_of_basis

@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittRelativeKernelDividedFrobenius
-#check VasiuICM.wittRelativeKernelDividedFrobenius
-#print axioms VasiuICM.wittRelativeKernelDividedFrobenius
-#check VasiuICM.wittRelativeKernelDividedFrobenius_coeff
-#print axioms VasiuICM.wittRelativeKernelDividedFrobenius_coeff

@@ -1,7 +1,0 @@
-# M426 — Actual marked isomorphism classes, not presentation substitutes
-
-The canonical fixed-ground classifier is now proved invariant under actual marked original carrier isomorphisms; equal classifiers produce a UNIQUE actual carrier isomorphism preserving structure, identity and the prescribed ordered marks (34.79s). The resulting isomorphism respects the independently specified native group laws, with exact marks and every multiplication-by-n readback. Composition/uniqueness of literal marked comparisons is checked separately (6.50s).
-
-A minimal actual OriginalMarkedFamily T bundle and its literal isomorphism-class quotient are checked (8.53s). The bundle contains the original AbelianSchemeCore, relative dimension one, ordered sections, full intrinsic basis and three-unit proof. Its relation is EXISTENCE of an actual marked carrier isomorphism, with direct reflexive/symmetric/transitive proofs; it is NOT defined by equality of classifiers. The bundle and quotient explicitly live in Type 1. No premature Small/Shrink, fixed-group marking substitution or globally presented equation substitution is used.
-
-The quotient-to-scalar-AlgHom equivalence and appropriate smallness/naturality packaging are next. Standard axioms only, fixed caps unchanged. P0 live-consumer migration, later source/tower and healthy-regular gaps remain open. Locally checked/frozen only; publication pending approval. Failed candidates and binaries excluded.

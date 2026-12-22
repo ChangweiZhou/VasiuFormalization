@@ -1,3 +1,0 @@
-import RequestProject.Reuse.LiteralBaseIsoRestriction
-#print axioms VasiuICM.literalBaseIsoRestriction
-#print axioms VasiuICM.literalBaseIsoRestriction_readback

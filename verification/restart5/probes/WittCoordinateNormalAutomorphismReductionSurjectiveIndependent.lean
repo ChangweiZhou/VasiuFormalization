@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinateNormalAutomorphismReductionSurjective
-#check VasiuICM.wittCoordinateNormalAutomorphismReduction_surjective
-#print axioms VasiuICM.wittCoordinateNormalAutomorphismReduction_surjective

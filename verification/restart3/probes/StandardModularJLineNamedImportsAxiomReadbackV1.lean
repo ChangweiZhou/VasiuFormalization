@@ -1,7 +1,0 @@
-import RequestProject.Vasiu.StandardModularJLine
-
-#print axioms VasiuICM.StandardModularJLine.complexPointsEquiv_galois
-#print axioms VasiuICM.StandardModularJLine.moduliJInvariant_surjective
-#print axioms VasiuICM.StandardModularJLine.moduliJInvariant_injective
-#print axioms VasiuICM.StandardModularJLine.complexEllipticModuliEquiv
-#print axioms VasiuICM.StandardModularJLine.complexPointsEquivModuli

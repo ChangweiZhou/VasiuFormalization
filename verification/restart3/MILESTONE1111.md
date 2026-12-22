@@ -1,5 +1,0 @@
-# M1111 — Original transition-prefixed finite-point identification
-
-Actual first-quotient coefficient comparison preserves the matrix-remarked full-three family and both ordered higher columns. Classifier and projected-section naturality are proved for an arbitrary ground-algebra coefficient map with actual curve/section alignment. Original level transitions produce the scalar-lowered source basis. Their composite with the actual first outgoing map and middle matrix action supplies the three exact coefficient/section readbacks. Existing second-quotient comparison then identifies the actual transition-prefixed finite word with its native prescribed point.
-
-Only focused probes and necessary importers at unchanged fixed caps; standard axioms. Rejected candidates (including an exit0 elaboration with sorryAx) are excluded. Combining with scalar-balanced prescribed-point equality proves actual transition-prefixed finite-word equality on one common original source. Next: specialize inverse integral residues and descend to actual limit words. Arbitrary Cartan multiplication still needs outer source-basis/final-marking extension; full adelic action is not claimed.

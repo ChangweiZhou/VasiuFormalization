@@ -1,7 +1,0 @@
-import RequestProject.Reuse.WittRestrictedNilpotentIdeal
-#check VasiuICM.wittRestrictedIdeal_mem_of_finite_support
-#print axioms VasiuICM.wittRestrictedIdeal_mem_of_finite_support
-#check VasiuICM.wittRestrictedIdeal_nilpotent_finite_support
-#print axioms VasiuICM.wittRestrictedIdeal_nilpotent_finite_support
-#check VasiuICM.wittRestrictedIdeal_nilpotent_iff
-#print axioms VasiuICM.wittRestrictedIdeal_nilpotent_iff

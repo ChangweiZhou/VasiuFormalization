@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPOriginalCoefficientKernel
-set_option pp.universes true
-#check @VasiuICM.wittCharPOriginalCoefficientTensor_range_kernel
-#print axioms VasiuICM.wittCharPOriginalCoefficientTensor_range_kernel

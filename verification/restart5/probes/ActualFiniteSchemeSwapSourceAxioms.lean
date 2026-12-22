@@ -1,8 +1,0 @@
-import RequestProject.Vasiu.ActualFiniteSchemeSwapSource
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeSwapStage_left
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeSwapStage_right
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeSwapFull_left
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeSwapFull_right
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeSwapFull_square
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeSwap_source
-#print axioms VasiuICM.ActualStageAtlas.ActualFinitePairWitnesses.schemeSwapOriginalMap_ground

@@ -1,3 +1,0 @@
-# M1446 — Produced finite step-kernel Jacobson containment
-
-The literal finite residue ring homomorphism has exact full-reduction and step squares. Its kernel lies in the Jacobson radical by the produced full restricted-ring surjection and full-source local residue certificate. The actual finite step kernel consequently lies in the upper Jacobson radical. Three named/independent checks pass at unchanged caps, without assuming finite-target localness or regularity. Enlarged F1/frame assembly and quotient/strict-comparison readbacks remain uncompiled; no crystalline/group association claim. Private after M1299.

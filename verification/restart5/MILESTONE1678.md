@@ -1,3 +1,0 @@
-# M1678 — Actual additive quotient base change
-
-The original one-tensor map preserves the actual range of divided Frobenius minus Hodge inclusion, using the derived original divided-operator readback. It therefore induces an additive homomorphism from the original window cokernel to the native enlarged test cokernel, with literal [x] to [1 tensor x] readback. Three declarations/five universes; named/full-type/axiom gates and independent review passed. Original e, hQ, hIJ, D, heD and hi/hσ/hδ remain required. No isomorphism, tensor-cokernel commutation, module quotient action or representability is claimed.

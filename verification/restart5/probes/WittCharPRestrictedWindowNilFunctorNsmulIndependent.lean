@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittCharPRestrictedWindowNilFunctorNsmul
-set_option pp.universes true
-#check @VasiuICM.wittCharPRestrictedWindowNilFunctor_map_app_nsmul_of_eq
-#print axioms VasiuICM.wittCharPRestrictedWindowNilFunctor_map_app_nsmul_of_eq

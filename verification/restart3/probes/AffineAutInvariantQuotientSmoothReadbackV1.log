@@ -1,9 +1,0 @@
-/workspace/scratch/cbb599bc73b9/vasiu-rebuilt3-20261027/verification/restart3/probes/AffineAutInvariantQuotientSmoothReadbackV1.lean:15:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.affineAutInvariantQuotientStructure_smooth_of_invariantAlgebra`:
-  [IsAffine X]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [IsAffine X] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-'VasiuICM.affineAutInvariantQuotientStructure_smooth_of_invariantAlgebra' depends on axioms: [propext,
- Classical.choice,
- Quot.sound]

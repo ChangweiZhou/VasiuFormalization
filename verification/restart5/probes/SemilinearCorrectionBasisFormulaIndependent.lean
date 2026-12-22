@@ -1,3 +1,0 @@
-import RequestProject.Reuse.SemilinearCorrectionBasisFormula
-#check VasiuICM.semilinearLinearizationCorrection_basis_formula
-#print axioms VasiuICM.semilinearLinearizationCorrection_basis_formula

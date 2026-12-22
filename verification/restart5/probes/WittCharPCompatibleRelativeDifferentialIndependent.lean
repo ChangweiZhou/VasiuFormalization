@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPCompatibleRelativeDifferential
-set_option pp.universes true
-#check @VasiuICM.wittCharPCompatibleRelativeDifferential_square
-#print axioms VasiuICM.wittCharPCompatibleRelativeDifferential_square
-#check @VasiuICM.wittCharPCompatibleRelativeCokernelMap
-#print axioms VasiuICM.wittCharPCompatibleRelativeCokernelMap
-#check @VasiuICM.wittCharPCompatibleRelativeCokernelMap_mk
-#print axioms VasiuICM.wittCharPCompatibleRelativeCokernelMap_mk

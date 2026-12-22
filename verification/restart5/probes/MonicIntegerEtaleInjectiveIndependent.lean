@@ -1,5 +1,0 @@
-import RequestProject.Reuse.MonicIntegerEtaleInjective
-#check VasiuICM.monicIntegerEtaleRootMap_injective
-#print axioms VasiuICM.monicIntegerEtaleRootMap_injective
-#check VasiuICM.monicIntegerEtaleLocalMap_injective
-#print axioms VasiuICM.monicIntegerEtaleLocalMap_injective

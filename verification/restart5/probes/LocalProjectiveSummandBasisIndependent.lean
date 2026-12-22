@@ -1,3 +1,0 @@
-import RequestProject.Reuse.LocalProjectiveSummandBasis
-#check VasiuICM.localProjectiveSummand_exists_finBasis
-#print axioms VasiuICM.localProjectiveSummand_exists_finBasis

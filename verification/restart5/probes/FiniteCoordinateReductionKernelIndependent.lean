@@ -1,5 +1,0 @@
-import RequestProject.Reuse.FiniteCoordinateReductionKernel
-#check VasiuICM.finiteCoordinateReduction
-#print axioms VasiuICM.finiteCoordinateReduction
-#check VasiuICM.finiteCoordinateReduction_kernel
-#print axioms VasiuICM.finiteCoordinateReduction_kernel

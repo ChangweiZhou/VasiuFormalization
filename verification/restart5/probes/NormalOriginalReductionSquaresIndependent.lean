@@ -1,5 +1,0 @@
-import RequestProject.Reuse.NormalOriginalReductionSquares
-#check VasiuICM.normalOriginalReduction_divided_square
-#print axioms VasiuICM.normalOriginalReduction_divided_square
-#check VasiuICM.normalOriginalReduction_frobenius_square
-#print axioms VasiuICM.normalOriginalReduction_frobenius_square

@@ -1,8 +1,0 @@
-RequestProject/Crystalline/IntrinsicDrinfeldCompatibleLevel.lean:111:0: warning: automatically included section variable(s) unused in theorem `VasiuICM.CommGroupSchemeOver.drinfeldBasisSection_over`:
-  [SmoothOfRelativeDimension 1 G.hom]
-  [Etale (G.torsion m).hom]
-consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
-  omit [SmoothOfRelativeDimension 1 G.hom] [Etale (G.torsion m).hom] in theorem ...
-
-Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
-elapsed 6.122 seconds; user 5.083; system 1.038

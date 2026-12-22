@@ -1,4 +1,0 @@
-import RequestProject.Reuse.WittBreuilRoundTripLinearization
-set_option pp.universes true in
-#check VasiuICM.wittBreuil_exists_roundTripLinearization
-#print axioms VasiuICM.wittBreuil_exists_roundTripLinearization

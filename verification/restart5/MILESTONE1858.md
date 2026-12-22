@@ -1,3 +1,0 @@
-# M1858 — Mixed-twist reduction reflection
-
-Native coefficient equality and inverse tensor flattening construct an actual linear equivalence between the two reduction targets of the mixed-twist comparison. Its pure-tensor formula yields the actual reduction square. Surjectivity of both coefficient reductions, together with their exact native kernels, proves ideal-membership reflection for the mixed-twist map. Six declarations/nine gates with complete native equivalence consumers. Supplied coefficient commutation and reduction surjectivity remain explicit where needed; no flatness, projectivity, global scalar-map injectivity, V map or nilpotence transfer is assumed or concluded. Private beyond fixed publication cutoff M1834.

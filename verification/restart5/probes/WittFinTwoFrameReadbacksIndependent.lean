@@ -1,7 +1,0 @@
-import RequestProject.Reuse.WittFinTwoFrameReadbacks
-#check VasiuICM.wittFinTwoDividedFrobenius_add
-#print axioms VasiuICM.wittFinTwoDividedFrobenius_add
-#check VasiuICM.wittFinTwoDividedFrobenius_smul
-#print axioms VasiuICM.wittFinTwoDividedFrobenius_smul
-#check VasiuICM.wittFinTwoDividedFrobenius_span_range
-#print axioms VasiuICM.wittFinTwoDividedFrobenius_span_range

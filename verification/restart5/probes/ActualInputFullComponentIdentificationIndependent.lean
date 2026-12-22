@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualInputFullComponentIdentification
-#check VasiuICM.TypedActualInputGlue.inputOriginalToFullGroupMap_component
-#print axioms VasiuICM.TypedActualInputGlue.inputOriginalToFullGroupMap_component

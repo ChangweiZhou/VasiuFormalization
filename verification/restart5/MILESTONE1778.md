@@ -1,3 +1,0 @@
-# M1778 — Actual full nil-algebra functor and natural isomorphism
-
-Chosen augmentation bounds specialize actual full finite-support quotient objects and independently defined maps. Derived bounded naturality and generic independent-map coherence assemble a genuine full nil-algebra functor and a natural isomorphism from the existing restricted functor. Actual object/map, iso hom/inverse components, inverse laws and both naturality fields have complete checked consumers with native quotient action. Six declarations/six gates. Full maps remain literal actual maps, not defined by conjugation. Same finite-support ideal is retained; no hat removal, full faithfulness of window extension, p-divisibility, classification or purity claim. Private beyond M1686.

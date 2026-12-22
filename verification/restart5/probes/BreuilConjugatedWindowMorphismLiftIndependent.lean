@@ -1,4 +1,0 @@
-import RequestProject.Reuse.BreuilConjugatedWindowMorphismLift
-set_option pp.universes true in
-#check VasiuICM.breuilWindowComparison_existsUnique_originalMorphism
-#print axioms VasiuICM.breuilWindowComparison_existsUnique_originalMorphism

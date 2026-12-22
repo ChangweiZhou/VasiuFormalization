@@ -1,3 +1,0 @@
-# M1550 — Augmentation cotangent base change
-
-Constructed the actual conormal base-change equivalence S tensor K/K² to the tensor augmentation cotangent, with literal generator formula s tensor [x] mapping to s times [1 tensor x]. Three independent ring universes; no flatness, principal kernel or finiteness premise. Canonical action caches only. Normal export, independent standard axioms and full-Type consumer passed. Initial invalid consumer remains in private recovery only; its subtype proof was corrected without changing mathematical type. Failed production candidates remain private. No group-to-window association asserted.

@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.WeierstrassCubicSecantAssociativityAlgebra
-#print axioms VasiuICM.WeierstrassCubic.secant_associativity_of_unit_differences
-#print axioms VasiuICM.WeierstrassCubic.secant_associativity_cyclic_of_unit_differences

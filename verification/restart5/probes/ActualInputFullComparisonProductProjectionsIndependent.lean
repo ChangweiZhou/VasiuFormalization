@@ -1,5 +1,0 @@
-import RequestProject.Vasiu.ActualInputFullComparisonProductProjections
-#check VasiuICM.TypedActualInputGlue.inputFullOriginalProductIso_fst
-#print axioms VasiuICM.TypedActualInputGlue.inputFullOriginalProductIso_fst
-#check VasiuICM.TypedActualInputGlue.inputFullOriginalProductIso_snd
-#print axioms VasiuICM.TypedActualInputGlue.inputFullOriginalProductIso_snd

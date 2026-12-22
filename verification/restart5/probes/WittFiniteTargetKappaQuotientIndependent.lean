@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetKappaQuotient
-#check VasiuICM.wittFiniteTargetKappaQuotient
-#print axioms VasiuICM.wittFiniteTargetKappaQuotient
-#check VasiuICM.wittFiniteTargetKappaQuotient_mk
-#print axioms VasiuICM.wittFiniteTargetKappaQuotient_mk

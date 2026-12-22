@@ -1,3 +1,0 @@
-import RequestProject.Vasiu.ActualModularStageCompletionResidueCharacteristic
-#check VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_residue_charP
-#print axioms VasiuICM.StandardModularIntegralComponentBase.actualModularStageCompletion_residue_charP

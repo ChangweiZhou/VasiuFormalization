@@ -1,9 +1,0 @@
-# Rebuilt milestone 20: original-data finite-map MV witnesses for all orders
-
-`A.exists_finiteMap_principalPartsMVWitness` now has ONLY the ORIGINAL abelian scheme over an arbitrary field and its smooth-relative-dimension-one hypothesis. It produces one actual finite surjective map to P1 over the original base, chosen BEFORE all orders n and all original global principal parts z, and produces each literal original MV witness. No supplied parameter, map, cover, local lift, H1 vanishing or comparison premise remains.
-
-The actual identity Cartier chart is produced once; its SAME literal germ is proved regular, generates the original stalk maximal ideal, and is nonzero/nonunit. Fixed-chart lemmas retain the supplied parameter unchanged for subsequent separability work. Nine exact baseline Cartier/augmentation prerequisite sources passed unchanged under fixed caps; individual receipts and source/blob provenance are included. Required baseline Anthropic LICENSE/NOTICE remain preserved remotely.
-
-Separately, actual P1 integrality is proved from its two polynomial charts and actual dense zero homogeneous point. A narrow algebraic generic-separability receiver is checked: an essentially-finite-type local map with genuine residue separability and equality of mapped maximal ideals gives separability of its actual fraction-field extension. Those local hypotheses are EXPLICIT in this intermediate receiver; the final original geometric separability attachment is still pending. Arbitrary nonzero/nonunit t alone does not imply separability (e.g. p-th powers).
-
-Four new named modules passed fixed-cap focused checks and standard three axioms only. Rebuilt, not recovered lost work. No numerical trace/residue identity, Mittag-Leffler converse, relative H0 base change or full Vasiu completion; no CI assertion.

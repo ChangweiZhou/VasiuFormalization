@@ -1,9 +1,0 @@
-RequestProject/Vasiu/WeierstrassCubicInputInfinityAddition.lean:119:47: warning: This simp argument is unused:
-  Category.id_comp
-
-Hint: Omit it from the simp argument list.
-  simp only [inputInfinityPairSum, Category.assoc, inputInfinityUnionSum_over,
-      inputInfinityWholeToUnion_inclusion_assoc,̵ ̵C̵a̵t̵e̵g̵o̵r̵y̵.̵i̵d̵_̵c̵o̵m̵p̵]
-
-Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-elapsed 5.898 seconds; user 5.311; system 0.608

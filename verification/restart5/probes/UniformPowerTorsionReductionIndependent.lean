@@ -1,3 +1,0 @@
-import RequestProject.Reuse.UniformPowerTorsionReduction
-#check VasiuICM.uniformPowerTorsion_subsingleton_of_quotSMulTop
-#print axioms VasiuICM.uniformPowerTorsion_subsingleton_of_quotSMulTop

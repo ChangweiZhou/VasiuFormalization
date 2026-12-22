@@ -1,4 +1,0 @@
-import RequestProject.Reuse.BreuilMorphismCokernelOperators
-set_option pp.universes true in
-#check VasiuICM.breuilMorphism_exists_cokernelOperators
-#print axioms VasiuICM.breuilMorphism_exists_cokernelOperators

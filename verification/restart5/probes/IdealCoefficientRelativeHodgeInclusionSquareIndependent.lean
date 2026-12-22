@@ -1,8 +1,0 @@
-import RequestProject.Reuse.IdealCoefficientRelativeHodgeInclusionSquare
-set_option pp.universes true
-
-set_option pp.universes true
-#check @VasiuICM.idealCoefficientChangeTensor_inclusion
-#print axioms VasiuICM.idealCoefficientChangeTensor_inclusion
-#check @VasiuICM.idealCoefficientRelativeHodgeMap_inclusion
-#print axioms VasiuICM.idealCoefficientRelativeHodgeMap_inclusion

@@ -1,6 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationRelativeTensorCoherence
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationRelativeTensorMap_id
-#print axioms VasiuICM.wittCharPUnitizationRelativeTensorMap_id
-#check @VasiuICM.wittCharPUnitizationRelativeTensorMap_comp
-#print axioms VasiuICM.wittCharPUnitizationRelativeTensorMap_comp

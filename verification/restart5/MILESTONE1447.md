@@ -1,3 +1,0 @@
-# M1447 — Compatible enlarged finite target divided value
-
-The actual ordinary divided Frobenius and relative kernel operator agree on their intersection and glue to a semilinear map on the sum ideal, with exact addition readback. Three named/independent leaves pass at unchanged caps. Initial direct left/right readback rewrites reached isDefEq limits; a combined inferred-equality repair reached the180second wall cap. Those versions are quarantined. The unchanged value/addition declarations then passed as their own module. Left/right readbacks, frame assembly, quotient identification, theta=p and strict step readbacks remain unproved here. No crystalline comparison or group association claim. Private after M1299.

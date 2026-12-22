@@ -1,4 +1,0 @@
-import RequestProject.Reuse.NormalTensorEnlargedOriginalReadbackSquares
-set_option pp.universes true
-#check @VasiuICM.normalTensorEnlarged_original_readback_squares
-#print axioms VasiuICM.normalTensorEnlarged_original_readback_squares

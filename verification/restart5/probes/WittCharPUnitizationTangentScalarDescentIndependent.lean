@@ -1,8 +1,0 @@
-import RequestProject.Reuse.WittCharPUnitizationTangentScalarDescent
-set_option pp.universes true
-#check @VasiuICM.wittCharPUnitizationSquareZeroATangentEquiv
-#print axioms VasiuICM.wittCharPUnitizationSquareZeroATangentEquiv
-#check @VasiuICM.wittCharPUnitizationSquareZeroATangentEquiv_pureHead
-#print axioms VasiuICM.wittCharPUnitizationSquareZeroATangentEquiv_pureHead
-#check @VasiuICM.wittCharPUnitizationSquareZeroATangentEquiv_natural
-#print axioms VasiuICM.wittCharPUnitizationSquareZeroATangentEquiv_natural

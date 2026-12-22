@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittCoordinatePrincipalAuxiliaryDividedRestriction
-#check VasiuICM.wittCoordinatePrincipalAuxiliary_divided_restriction
-#print axioms VasiuICM.wittCoordinatePrincipalAuxiliary_divided_restriction

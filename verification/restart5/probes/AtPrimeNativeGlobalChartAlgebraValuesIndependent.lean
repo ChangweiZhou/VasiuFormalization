@@ -1,5 +1,0 @@
-import RequestProject.Reuse.AtPrimeNativeGlobalChartAlgebraValues
-#print axioms VasiuICM.atPrimeNativeLeftGlobalChartAlgEquiv
-#print axioms VasiuICM.atPrimeNativeLeftGlobalChartAlgEquiv_algebraMap
-#print axioms VasiuICM.atPrimeNativeRightGlobalChartAlgEquiv
-#print axioms VasiuICM.atPrimeNativeRightGlobalChartAlgEquiv_algebraMap

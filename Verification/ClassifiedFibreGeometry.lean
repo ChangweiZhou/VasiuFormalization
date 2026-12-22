@@ -1,8 +1,0 @@
-import RequestProject.Vasiu.StandardModularLevelThreeClassifiedFibreEtale
-import RequestProject.Vasiu.StandardModularLevelThreeClassifiedTransitionGeometry
-
-/-! Focused signatures for the reused actual finite-etale-surjective geometry. -/
-
-#check VasiuICM.StandardModularIntegralLevelThree.classifiedInputCompatibleFibreStruct_finite_etale_surjective
-#check VasiuICM.StandardModularIntegralLevelThree.classifiedOriginalPullbackTransition_isPullback
-#check VasiuICM.StandardModularIntegralLevelThree.classifiedInputCompatibleTransition_finite_etale_surjective

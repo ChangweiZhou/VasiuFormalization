@@ -1,3 +1,0 @@
-import RequestProject.Reuse.LocalSurjectionBasisLift
-#check VasiuICM.localSurjection_exists_basis_lift
-#print axioms VasiuICM.localSurjection_exists_basis_lift

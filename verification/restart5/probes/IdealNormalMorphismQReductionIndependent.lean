@@ -1,3 +1,0 @@
-import RequestProject.Reuse.IdealNormalMorphismQReduction
-#check VasiuICM.idealNormalMorphism_q_reduction
-#print axioms VasiuICM.idealNormalMorphism_q_reduction

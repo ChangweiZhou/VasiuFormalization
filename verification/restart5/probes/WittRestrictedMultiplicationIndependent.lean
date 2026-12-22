@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittRestrictedMultiplication
-#check VasiuICM.wittRestricted_mul_tail
-#print axioms VasiuICM.wittRestricted_mul_tail

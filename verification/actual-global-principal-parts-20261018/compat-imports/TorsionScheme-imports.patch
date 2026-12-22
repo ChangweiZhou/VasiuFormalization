@@ -1,7 +1,0 @@
---- published/RequestProject/Crystalline/TorsionScheme.lean
-+++ compatibility/RequestProject/Crystalline/TorsionScheme.lean
-@@ -1,3 +1,4 @@
-+import Mathlib.AlgebraicGeometry.Morphisms.Separated
- import RequestProject.Crystalline.MultiplicationByN
- import RequestProject.Crystalline.KernelGroupObject
- 

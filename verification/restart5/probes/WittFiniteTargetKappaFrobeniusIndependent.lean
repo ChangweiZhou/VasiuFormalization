@@ -1,5 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetKappaFrobenius
-#check VasiuICM.wittFiniteTargetKappaMap_frobenius
-#print axioms VasiuICM.wittFiniteTargetKappaMap_frobenius
-#check VasiuICM.wittFiniteTargetKappaQuotient_frobenius
-#print axioms VasiuICM.wittFiniteTargetKappaQuotient_frobenius

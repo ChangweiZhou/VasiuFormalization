@@ -1,8 +1,0 @@
-{
-  "modules": [
-    "Reuse.FinTwoQuotientRamification",
-    "Vasiu.ActualModularStageNormalizedRamification"
-  ],
-  "excluded_declarations": [],
-  "policy": "Exact names; named+independent standard axioms. Explicit Monoid.toMulAction selects existing canonical multiplication only."
-}

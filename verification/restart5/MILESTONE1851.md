@@ -1,3 +1,0 @@
-# M1851 — Actual Frobenius natural-transformation equality
-
-The actual natural transformation induced by genuine test Frobenius, followed by the actual theta natural isomorphism, equals the independently constructed natural transformation induced by canonical restricted Verschiebung window covariance. The former uses literal whiskering and functor-unit maps; the latter uses existing chosen window maps and their derived naturality. Equality follows from the checked actual chosen component comparison. Five declarations/nine gates with full constructors, components, naturality and literal-body consumers. Independent source/base/test universes remain; no V-nilpotence, p-divisibility or geometric conclusion is added. Private beyond fixed publication cutoff M1834.

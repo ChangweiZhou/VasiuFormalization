@@ -1,3 +1,0 @@
-import RequestProject.Reuse.WittFiniteTargetMatrixNilpotence
-#check VasiuICM.wittFiniteTargetMatrix_locally_nilpotent
-#print axioms VasiuICM.wittFiniteTargetMatrix_locally_nilpotent

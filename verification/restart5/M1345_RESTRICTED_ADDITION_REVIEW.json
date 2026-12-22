@@ -1,7 +1,0 @@
-{
-  "utc": "2026-11-03T07:09:04.566330+00:00",
-  "reviewer": "source_iso_design",
-  "verdict": "PASS four leaves",
-  "scope": "Arbitrary restricted Witt addition closure, correct cutoff max(Kx,Ky)+N including N=0; generic commring target; kernel membership via quotient Witt map, not coordinatewise addition. No neg/mul/ideal claim.",
-  "failures": "Missing unnecessary Nat import preflight, explicit ordered-sum import/function argument, eval sum/submodule sum API corrections preserved. Premature dependent preflight compiler not invoked."
-}

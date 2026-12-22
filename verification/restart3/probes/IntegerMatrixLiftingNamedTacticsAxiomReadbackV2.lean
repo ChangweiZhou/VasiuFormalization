@@ -1,4 +1,0 @@
-import RequestProject.External.FLT.IntegerMatrixLifting
-
-#print axioms VasiuICM.IntegerMatrixLifting.specialLinear_mod_surjective
-#print axioms VasiuICM.IntegerMatrixLifting.generalLinear_mod_three_surjective
