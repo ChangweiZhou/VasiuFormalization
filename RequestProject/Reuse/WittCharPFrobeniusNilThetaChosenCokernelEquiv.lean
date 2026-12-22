@@ -55,6 +55,8 @@ def wittCharPFrobeniusNilThetaChosenCokernelEquiv :
   let hpσ := (wittCharPOriginalRestrictedFrobenius_quotient_finite_projective p A k ρ hρ n hn P Q hIP D F hact hD hproj).2
   exact (wittCharPUnitizationCokernelBoundEquiv p A k ρ hρ n hn (VasiuFrobeniusNilTest.Carrier A p X) (Classical.choose (VasiuFrobeniusNilTest.augmentation_nilpotent A p X hNX)) (Classical.choose_spec (VasiuFrobeniusNilTest.augmentation_nilpotent A p X hNX)) P Q hIP D F hact hD ((Classical.choose hNX)+1) (VasiuFrobeniusNilTest.augmentation_pow_succ_eq_bot A p X (Classical.choose hNX) (Classical.choose_spec hNX)) hproj).trans (wittCharPFrobeniusNilThetaCokernelEquiv p A k ρ hρ n hn X (Classical.choose hNX) (Classical.choose_spec hNX) P Q hIP D F hact hD hproj)
 
+-- Raised for the full build: the statement's elaboration exceeds the default 200000 heartbeats.
+set_option maxHeartbeats 1000000 in
 include hact hD in
 theorem wittCharPFrobeniusNilThetaChosenCokernelEquiv_mk :
   letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) Q hIP
