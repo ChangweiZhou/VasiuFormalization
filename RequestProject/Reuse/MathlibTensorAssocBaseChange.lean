@@ -13,13 +13,6 @@ import Mathlib.Algebra.Module.TransferInstance
 noncomputable section
 open TensorProduct
 namespace AddEquiv
-@[simps]
-def linearEquiv {α β : Type*} [AddCommMonoid α]
-    [AddCommMonoid β] (A : Type*) [Semiring A] [Module A β]
-    (e : α ≃+ β) : letI := e.module A; α ≃ₗ[A] β :=
-  letI := e.module A
-  { __ := e
-    map_smul' _ _ := e.apply_symm_apply _ }
 end AddEquiv
 
 namespace IsTensorProduct
@@ -73,71 +66,15 @@ private lemma assocAux_tmul (x₁ : M₁) (x₂ : M₂) (x₃ : M₃) :
   have : hf.equiv.symm (f x₁ x₂) = x₁ ⊗ₜ x₂ := hf.equiv_symm_apply _ _
   simp [IsTensorProduct.assocAux, this]
 
-/--
-This is the canonical isomorphism `(M₁ ⊗[R] M₂) ⊗[S] M₃ ≃ₗ[T] M₁ ⊗[R] (M₂ ⊗[S] M₃)`.
-We state this for a general `M₁₂ = M₁ ⊗[R] M₂` and `M₂₃ = M₂ ⊗[R] M₃`.
-For the version where `R` and `S` are flipped, see `TensorProduct.AlgebraTensorModule.assoc`.
--/
-noncomputable def assoc {T : Type*} [CommSemiring T] [Algebra R T] [Module T M₁]
-    [IsScalarTower R T M₁] [Module T M₁₂] [SMulCommClass S T M₁₂] [IsScalarTower R T M₁₂]
-    (f : M₁ →ₗ[T] M₂ →ₗ[S] M₁₂) (hf : IsTensorProduct (f.restrictScalars₁₂ R R))
-    (g : M₂ →ₗ[S] M₃ →ₗ[S] M₂₃) (hg : IsTensorProduct g) :
-    M₁₂ ⊗[S] M₃ ≃ₗ[T] M₁ ⊗[R] M₂₃ where
-  toAddEquiv := IsTensorProduct.assocAux (f.restrictScalars₁₂ R S) hf g hg
-  map_smul' t x := by
-    induction x with
-    | zero => simp
-    | add x y _ _ => simp_all
-    | tmul x y =>
-    obtain ⟨x, rfl⟩ := hf.equiv.surjective x
-    induction x with
-    | zero => simp
-    | add x y _ _ => simp_all [add_tmul]
-    | tmul x z =>
-      have : t • (f x) z = f (t • x) z := by simp
-      dsimp
-      rw [smul_tmul', this, ← f.restrictScalars₁₂_apply_apply R S,
-        ← f.restrictScalars₁₂_apply_apply R S, IsTensorProduct.assocAux_tmul,
-        IsTensorProduct.assocAux_tmul, TensorProduct.smul_tmul']
-
 variable {T : Type*} [CommSemiring T] [Algebra R T] [Module T M₁] [IsScalarTower R T M₁]
   [Module T M₁₂] [SMulCommClass S T M₁₂] [IsScalarTower R T M₁₂]
   (f : M₁ →ₗ[T] M₂ →ₗ[S] M₁₂) (hf : IsTensorProduct (f.restrictScalars₁₂ R R))
   (g : M₂ →ₗ[S] M₃ →ₗ[S] M₂₃) (hg : IsTensorProduct g)
 
-@[simp]
-lemma assoc_tmul (x₁ : M₁) (x₂ : M₂) (x₃ : M₃) :
-    assoc f hf g hg (f x₁ x₂ ⊗ₜ x₃) = x₁ ⊗ₜ g x₂ x₃ :=
-  assocAux_tmul (f.restrictScalars₁₂ R S) hf g hg _ _ _
-
-@[simp]
-lemma assoc_symm_tmul (x₁ : M₁) (x₂ : M₂) (x₃ : M₃) :
-    (assoc f hf g hg).symm (x₁ ⊗ₜ g x₂ x₃) = f x₁ x₂ ⊗ₜ x₃ :=
-  assocAux_symm_tmul (f.restrictScalars₁₂ R S) hf g hg _ _ _
-
-/-- Variant of `IsTensorProduct.assoc` taking an `R`-bilinear map `f` and proofs that
-`f` is `T` linear in the first and `S`-linear in the second argument. -/
-noncomputable def assocOfMapSMul (f : M₁ →ₗ[R] M₂ →ₗ[R] M₁₂) (hf : IsTensorProduct f)
-    (g : M₂ →ₗ[S] M₃ →ₗ[S] M₂₃) (hg : IsTensorProduct g)
-    (h₁ : ∀ (t : T) (x : M₁) (y : M₂), f (t • x) y = t • f x y)
-    (h₂ : ∀ (s : S) (x : M₁) (y : M₂), f x (s • y) = s • f x y) :
-    M₁₂ ⊗[S] M₃ ≃ₗ[T] M₁ ⊗[R] M₂₃ :=
-  IsTensorProduct.assoc (.mk₂' _ _ (f ·) (by simp) (by simp [h₁]) (by simp) (by simp [h₂])) hf g hg
-
 variable (f : M₁ →ₗ[R] M₂ →ₗ[R] M₁₂) (hf : IsTensorProduct f)
   (g : M₂ →ₗ[S] M₃ →ₗ[S] M₂₃) (hg : IsTensorProduct g)
   (h₁ : ∀ (t : T) (x : M₁) (y : M₂), f (t • x) y = t • f x y)
   (h₂ : ∀ (s : S) (x : M₁) (y : M₂), f x (s • y) = s • f x y)
-
-@[simp]
-lemma assocOfMapSMul_tmul (x₁ : M₁) (x₂ : M₂) (x₃ : M₃) :
-    assocOfMapSMul f hf g hg h₁ h₂ (f x₁ x₂ ⊗ₜ x₃) = x₁ ⊗ₜ g x₂ x₃ :=
-  IsTensorProduct.assoc_tmul ..
-
-@[simp]
-lemma assocOfMapSMul_symm_tmul (x₁ : M₁) (x₂ : M₂) (x₃ : M₃) :
-    (assocOfMapSMul f hf g hg h₁ h₂).symm (x₁ ⊗ₜ g x₂ x₃) = f x₁ x₂ ⊗ₜ x₃ :=
-  IsTensorProduct.assoc_symm_tmul ..
 
 end
 

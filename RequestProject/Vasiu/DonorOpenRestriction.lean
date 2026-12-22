@@ -145,10 +145,6 @@ end TopologicalSpace.Opens
 
 namespace SheafOfModules
 variable {C : Type*} [Category* C] {J : GrothendieckTopology C}
-/-- Actual restriction to the over site, as a functor. -/
-abbrev overFunctor (R : Sheaf J RingCat.{u}) (U : C) :
-    SheafOfModules.{u} R ⥤ SheafOfModules.{u} (R.over U) :=
-  pushforward (𝟙 (R.over U))
 end SheafOfModules
 
 /-- Scoped backport of Mathlib ModuleCat/Basic.isoMk.

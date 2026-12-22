@@ -15,26 +15,4 @@ open CategoryTheory CategoryTheory.Limits
 
 namespace AlgebraicGeometry
 
-lemma isPushout_appTop_of_isPullback
-    {P X Y Z : Scheme.{u}} {fst : P ⟶ X} {snd : P ⟶ Y}
-    {f : X ⟶ Z} {g : Y ⟶ Z} [IsAffine X] [IsAffine Y] [IsAffine Z]
-    (h : IsPullback fst snd f g) :
-    IsPushout f.appTop g.appTop fst.appTop snd.appTop := by
-  letI : ∀ j, IsAffine ((cospan f g).obj j) := fun j => by
-    cases j with
-    | none => change IsAffine Z; infer_instance
-    | some j =>
-      cases j with
-      | left => change IsAffine X; infer_instance
-      | right => change IsAffine Y; infer_instance
-  exact (IsPullback.map Scheme.Γ.rightOp h).unop.flip
-
-lemma Scheme.Hom.resLE_app_top
-    {X Y : Scheme.{u}} (f : X ⟶ Y) {U : Y.Opens} {V : X.Opens}
-    (e : V ≤ f ⁻¹ᵁ U) :
-    (f.resLE U V e).app ⊤ = U.topIso.hom ≫ f.appLE U V e ≫ V.topIso.inv := by
-  rw [← cancel_mono V.topIso.hom]
-  simpa only [Category.assoc, Iso.inv_hom_id, Category.comp_id] using
-    (arrowResLEAppIso f U V e).hom.w.symm
-
 end AlgebraicGeometry

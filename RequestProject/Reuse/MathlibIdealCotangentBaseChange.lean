@@ -33,42 +33,12 @@ open TensorProduct
 
 namespace Ideal
 
-lemma cotangentToQuotientSquare_injective {R : Type*} [CommRing R] (I : Ideal R) :
-    Function.Injective I.cotangentToQuotientSquare := by
-  rw [injective_iff_map_eq_zero]
-  intro x hx
-  obtain ⟨x, rfl⟩ := I.toCotangent_surjective x
-  rw [toCotangent_to_quotient_square] at hx
-  rwa [Ideal.toCotangent_eq_zero, ← Submodule.Quotient.mk_eq_zero (I ^ 2)]
-
 namespace Cotangent
 variable {R : Type*} [CommRing R]
 section
 variable {S : Type*} [CommRing S] [Algebra R S] {I : Ideal S}
 variable {M : Type*} [AddCommGroup M] [Module R M]
-def lift (f : I →ₗ[R] M) (hf : ∀ (x y : I), f (x * y) = 0) :
-    I.Cotangent →ₗ[R] M where
-  __ := QuotientAddGroup.lift _ f.toAddMonoidHom <| fun x hx ↦ by
-    simp only [Submodule.mem_toAddSubgroup, AddMonoidHom.mem_ker] at hx ⊢
-    refine Submodule.smul_induction_on hx (fun r hr y _ ↦ hf ⟨r, hr⟩ y) fun x y hx hy ↦ ?_
-    simp only [map_add, hx, hy, add_zero]
-  map_smul' r x := by
-    obtain ⟨x, rfl⟩ := I.toCotangent_surjective x
-    exact map_smul f _ _
-@[simp]
-lemma lift_toCotangent (f : I →ₗ[R] M) (hf : ∀ (x y : I), f (x * y) = 0) (x : I) :
-    Cotangent.lift f hf (I.toCotangent x) = f x := rfl
 end
-def equivOfEq (I J : Ideal R) (hIJ : I = J) : I.Cotangent ≃ₗ[R] J.Cotangent := by
-  subst hIJ
-  exact LinearEquiv.refl R I.Cotangent
-
-@[simp]
-lemma equivOfEq_toCotangent (I J : Ideal R) (hIJ : I = J) (x : I) :
-    Cotangent.equivOfEq I J hIJ (I.toCotangent x) =
-      J.toCotangent (LinearEquiv.ofEq I J hIJ x) := by
-  subst hIJ
-  rfl
 end Cotangent
 
 variable (R : Type*) {S : Type*} [CommRing R] [CommRing S] [Algebra R S]

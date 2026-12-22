@@ -25,61 +25,14 @@ section
 variable {R : Type*} [CommSemiring R] (S : Submonoid R)
 variable {M M' M'' : Type*} [AddCommMonoid M] [AddCommMonoid M'] [AddCommMonoid M'']
 variable [Module R M] [Module R M'] [Module R M'']
-lemma IsLocalizedModule.comp_iff_of_bijective_left {f : M →ₗ[R] M'} (e : M' →ₗ[R] M'')
-    (he : Function.Bijective e) :
-    IsLocalizedModule S (e ∘ₗ f) ↔ IsLocalizedModule S f := by
-  refine ⟨fun h ↦ ?_, fun h ↦ .of_linearEquiv _ _ (.ofBijective _ he)⟩
-  have : (LinearEquiv.ofBijective _ he).symm.toLinearMap ∘ₗ e ∘ₗ f = f := by ext; simp
-  rw [← this]
-  exact .of_linearEquiv _ _ _
-
-lemma IsLocalizedModule.comp_iff_of_bijective_right (e : M →ₗ[R] M') {f : M' →ₗ[R] M''}
-    (he : Function.Bijective e) :
-    IsLocalizedModule S (f ∘ₗ e) ↔ IsLocalizedModule S f := by
-  refine ⟨fun h ↦ ?_, fun h ↦ .of_linearEquiv_right _ _ (.ofBijective _ he)⟩
-  have : (f ∘ₗ e) ∘ₗ (LinearEquiv.ofBijective _ he).symm.toLinearMap = f := by ext; simp
-  rw [← this]
-  exact .of_linearEquiv_right _ _ _
-
-
 variable (f : M →ₗ[R] M') [IsLocalizedModule S f]
 namespace IsLocalizedModule
-lemma linearEquiv_of_isLocalizedModule_comp (g : M' →ₗ[R] M'') [IsLocalizedModule S (g ∘ₗ f)] :
-    linearEquiv S f (g ∘ₗ f) = g  := by
-  refine ext S f (IsLocalizedModule.map_units (g ∘ₗ f)) ?_
-  ext
-  simp
-
 end IsLocalizedModule
 end
 
 section
 variable {R A M : Type*} [CommSemiring R] [CommSemiring A] [Algebra R A]
 variable [AddCommMonoid M] [Module R M] (S : Submonoid R)
-lemma IsLocalizedModule.restrictScalars (S : Submonoid R) [Module A M]
-    {N : Type*} [AddCommMonoid N] [Module R N] [Module A N]
-    [IsScalarTower R A M] [IsScalarTower R A N]
-    (f : M →ₗ[A] N) [h : IsLocalizedModule (Algebra.algebraMapSubmonoid A S) f] :
-    IsLocalizedModule S (f.restrictScalars R) where
-  map_units s := by
-    have := h.1 ⟨algebraMap R A s, Algebra.mem_algebraMapSubmonoid_of_mem s⟩
-    simp only [← IsScalarTower.algebraMap_apply, Module.End.isUnit_iff] at this ⊢
-    exact this
-  surj y := by
-    obtain ⟨⟨x, ⟨_, ⟨r, ⟨hr₁, rfl⟩⟩⟩⟩, hx⟩ := h.2 y
-    exact ⟨⟨x, ⟨r, hr₁⟩⟩, by simpa [Submonoid.smul_def] using hx⟩
-  exists_of_eq {x₁ x₂} e := by
-    obtain ⟨⟨_, ⟨r, ⟨hr, rfl⟩⟩⟩, hc⟩ := h.3 e
-    exact ⟨⟨r, hr⟩, by simpa [Submonoid.smul_def] using hc⟩
-
-lemma IsLocalizedModule.restrictScalars_powers [Module A M]
-    {N : Type*} [AddCommMonoid N] [Module R N] [Module A N]
-    [IsScalarTower R A M] [IsScalarTower R A N]
-    (r : R) (f : M →ₗ[A] N) [h : IsLocalizedModule (.powers (algebraMap R A r)) f] :
-    IsLocalizedModule (.powers r) (f.restrictScalars R) := by
-  rw [← Algebra.algebraMapSubmonoid_powers] at h
-  exact IsLocalizedModule.restrictScalars _ f
-
 end
 
 namespace IsLocalizedModule.Away
@@ -130,14 +83,6 @@ end IsLocalizedModule.Away
 
 namespace ModuleCat
 variable {R : Type*} [CommRing R]
-lemma isIso_of_isLocalizedModule_comp {S : Submonoid R} {M₁ M₂ M₃ : ModuleCat R} {f₁ : M₁ ⟶ M₂}
-    {f₂ : M₂ ⟶ M₃} (h₁ : IsLocalizedModule S f₁.hom) (h₂ : IsLocalizedModule S (f₁ ≫ f₂).hom) :
-    IsIso f₂ := by
-  have : Function.Bijective f₂.hom := by
-    rw [← IsLocalizedModule.linearEquiv_of_isLocalizedModule_comp S f₁.hom f₂.hom]
-    exact (IsLocalizedModule.linearEquiv ..).bijective
-  simpa [ConcreteCategory.isIso_iff_bijective]
-
 end ModuleCat
 
 namespace TopCat.Sheaf
@@ -145,14 +90,6 @@ open TopCat Opposite TopologicalSpace
 universe u v w
 variable {C : Type u} [Category.{v} C] {X : TopCat.{w}} {ι : Type*} {B : ι → Opens X}
 
-theorem isIso_iff_isIso_basis {F G : Sheaf C X} (h : Opens.IsBasis (Set.range B))
-    {φ : F ⟶ G} (hi : ∀ i, IsIso (φ.val.app (op (B i)))) :
-    IsIso φ := by
-  have : (inducedFunctor B).IsCoverDense (Opens.grothendieckTopology X) :=
-    Opens.coverDense_inducedFunctor h
-  refine Functor.IsCoverDense.iso_of_restrict_iso (G := inducedFunctor B) _ ?_
-  rw [NatTrans.isIso_iff_isIso_app]
-  exact fun _ ↦ hi _
 end TopCat.Sheaf
 
 namespace TopologicalSpace.Opens

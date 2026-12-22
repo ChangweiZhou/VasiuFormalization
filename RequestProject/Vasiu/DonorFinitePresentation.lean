@@ -34,7 +34,7 @@ local instance (V : C) : HasWeakSheafify (J.over V) AddCommGrpCat.{u} :=
 instance {M N : SheafOfModules.{u} R} (f : M ⟶ N) [IsIso f]
     (P : Presentation M) [P.IsFinite] : (P.of_isIso f).IsFinite where
   isFiniteType_generators := ⟨inferInstanceAs (Finite P.generators.I)⟩
-  finite_relations := inferInstanceAs (Finite P.relations.I)
+  isFiniteType_relations := ⟨inferInstanceAs (Finite P.relations.I)⟩
 
 /-- The identity presentation of a free module sheaf has no relations. -/
 def presentationFree (I : Type u) : Presentation (free (R := R) I) :=
@@ -43,7 +43,7 @@ def presentationFree (I : Type u) : Presentation (free (R := R) I) :=
 
 instance (I : Type u) [Finite I] : (presentationFree (R := R) I).IsFinite where
   isFiniteType_generators := ⟨inferInstanceAs (Finite I)⟩
-  finite_relations := inferInstanceAs (Finite PEmpty.{u+1})
+  isFiniteType_relations := ⟨inferInstanceAs (Finite PEmpty.{u+1})⟩
 
 /-- The structure module has one generator and no relations. -/
 def presentationUnit : Presentation (unit R) :=
@@ -64,10 +64,10 @@ local instance : HasWeakSheafify K AddCommGrpCat.{u} := HasSheafify.isRightAdjoi
 
 instance {M : SheafOfModules.{u} R} (P : Presentation M) [P.IsFinite]
     (F : SheafOfModules.{u} R ⥤ SheafOfModules.{u} S)
-    [PreservesColimitsOfSize.{u, u} F] (η : F.obj (unit R) ≅ unit S) :
+    [PreservesColimitsOfSize.{u, u} F] (η : unit S ≅ F.obj (unit R)) :
     (P.map F η).IsFinite where
   isFiniteType_generators := ⟨by simpa using (inferInstance : Finite P.generators.I)⟩
-  finite_relations := by simpa using (inferInstance : Finite P.relations.I)
+  isFiniteType_relations := ⟨by simpa using (inferInstance : Finite P.relations.I)⟩
 end
 
 instance {M : SheafOfModules.{u} R} (P : Presentation M) [P.IsFinite] :
@@ -75,15 +75,6 @@ instance {M : SheafOfModules.{u} R} (P : Presentation M) [P.IsFinite] :
   isFinite_presentation U := by
     dsimp [Presentation.quasicoherentData]
     infer_instance
-
-/-- Transport the actual local presentations along an isomorphism. -/
-def QuasicoherentData.ofIsIso {M N : SheafOfModules.{u} R} (f : M ⟶ N) [IsIso f]
-    (q : QuasicoherentData.{u} M) : QuasicoherentData.{u} N where
-  I := q.I
-  X := q.X
-  coversTop := q.coversTop
-  presentation i := (q.presentation i).of_isIso
-    ((pushforward (F := Over.forget (q.X i)) (𝟙 (R.over (q.X i)))).map f)
 
 instance : (isQuasicoherent R).IsClosedUnderIsomorphisms where
   of_iso e := by
@@ -138,9 +129,10 @@ theorem tilde_isFinitePresentation (M : ModuleCat.{u} R)
       finite := by
         change Finite s
         infer_instance }
-    finite_relations := by
-      change Finite t
-      infer_instance }
+    isFiniteType_relations := {
+      finite := by
+        change Finite t
+        infer_instance } }
   exact isFinitePresentation_of_presentation (tilde.{u} M) P
 
 end ArithCoh.ClosedImmersion
