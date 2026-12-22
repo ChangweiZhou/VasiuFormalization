@@ -23,7 +23,7 @@ variable (K L : Type*) [Field K] [NumberField K] [Field L] [Algebra K L]
 
 def admissibleExpOfDegree (n : ℕ) (v : HeightOneSpectrum (𝓞 K)) : ℕ :=
   1 + ∑ p ∈ n.primeFactors,
-    (n.factorization p + 1) * Ideal.ramificationIdx' (Ideal.span {(p : ℤ)}) v.asIdeal
+    (n.factorization p + 1) * Ideal.ramificationIdxV428 (Ideal.span {(p : ℤ)}) v.asIdeal
 
 def IsAdmissibleModulusOfDegree (n : ℕ) (𝔣 : Ideal (𝓞 K)) : Prop :=
   𝔣 ≠ ⊥ ∧ ∀ v : HeightOneSpectrum (𝓞 K),
@@ -40,7 +40,7 @@ theorem admissibleExpOfDegree_finrank (v : HeightOneSpectrum (𝓞 K)) :
     admissibleExpOfDegree K (Module.finrank K L) v =
       (1 + ∑ p ∈ (Module.finrank K L).primeFactors,
         ((Module.finrank K L).factorization p + 1) *
-          Ideal.ramificationIdx' (Ideal.span {(p : ℤ)}) v.asIdeal : ℕ) :=
+          Ideal.ramificationIdxV428 (Ideal.span {(p : ℤ)}) v.asIdeal : ℕ) :=
   rfl
 
 omit [NumberField K] in

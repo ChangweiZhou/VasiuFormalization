@@ -39,14 +39,6 @@ local instance (X : Scheme.{u}) (V : X.Opens) :
     ((_root_.Opens.grothendieckTopology X).over V).WEqualsLocallyBijective AddCommGrpCat.{u} :=
   inferInstance
 
-
-/-- Pointwise functoriality for abelian-group-valued functors. -/
-lemma CategoryTheory.Functor.map_comp_apply {C : Type*} [Category C]
-    (F : C ⥤ AddCommGrpCat.{u}) {X Y Z : C} (f : X ⟶ Y) (g : Y ⟶ Z) (x : F.obj X) :
-    F.map (f ≫ g) x = F.map g (F.map f x) := by
-  rw [F.map_comp]
-  rfl
-
 namespace AlgebraicGeometry
 variable {R : CommRingCat.{u}}
 
@@ -349,7 +341,6 @@ instance Scheme.Modules.isIso_fromTildeΓ_of_isQuasicoherent (M : (Spec R).Modul
     have : IsIso _ := ArithCoh.ClosedImmersion.isIso_fromTildeΓ_of_presentation (M.restrict _) pres
     rw [isIso_fromTildeΓ_iff_isLocalizing, isLocalizing_iff_aux] at this
     exact aux_basicOpen_of_aux_restrict _ _ this
-
 
 /-- On an affine scheme, Mathlib quasicoherence is exactly the canonical tilde comparison. -/
 theorem isQuasicoherent_iff_isIso_fromTildeΓ (M : (Spec R).Modules) :

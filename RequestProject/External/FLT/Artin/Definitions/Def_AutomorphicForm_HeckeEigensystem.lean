@@ -54,8 +54,8 @@ def IsConstantOnFibers {L : Type*} [Field L] [NumberField L]
   ∃ S : Finset (HeightOneSpectrum (𝓞 L)),
     ∀ 𝔓₁ ∉ S, ∀ 𝔓₂ ∉ S,
       𝔓₁.under (𝓞 E) = 𝔓₂.under (𝓞 E) →
-      (𝔓₁.under (𝓞 E)).asIdeal.inertiaDeg' 𝔓₁.asIdeal
-        = (𝔓₂.under (𝓞 E)).asIdeal.inertiaDeg' 𝔓₂.asIdeal →
+      (𝔓₁.under (𝓞 E)).asIdeal.inertiaDegV428 𝔓₁.asIdeal
+        = (𝔓₂.under (𝓞 E)).asIdeal.inertiaDegV428 𝔓₂.asIdeal →
       Φ.a 𝔓₁ = Φ.a 𝔓₂ ∧ Φ.b 𝔓₁ = Φ.b 𝔓₂
 
 end HeckeEigensystem
@@ -81,9 +81,9 @@ variable {E L : Type*} [Field E] [NumberField E] [Field L] [NumberField L]
 
 def IsBaseChangeAt (π : HeckeEigensystem E R) (Φ : HeckeEigensystem L R)
     (𝔓 : HeightOneSpectrum (𝓞 L)) : Prop :=
-  Φ.a 𝔓 = satakePow ((𝔓.under (𝓞 E)).asIdeal.inertiaDeg' 𝔓.asIdeal)
+  Φ.a 𝔓 = satakePow ((𝔓.under (𝓞 E)).asIdeal.inertiaDegV428 𝔓.asIdeal)
             (π.a (𝔓.under (𝓞 E))) (π.b (𝔓.under (𝓞 E))) ∧
-  Φ.b 𝔓 = (π.b (𝔓.under (𝓞 E))) ^ ((𝔓.under (𝓞 E)).asIdeal.inertiaDeg' 𝔓.asIdeal)
+  Φ.b 𝔓 = (π.b (𝔓.under (𝓞 E))) ^ ((𝔓.under (𝓞 E)).asIdeal.inertiaDegV428 𝔓.asIdeal)
 
 def IsBaseChangeOf (π : HeckeEigensystem E R) (Φ : HeckeEigensystem L R) : Prop :=
   ∃ S : Finset (HeightOneSpectrum (𝓞 L)), ∀ 𝔓 ∉ S, IsBaseChangeAt π Φ 𝔓

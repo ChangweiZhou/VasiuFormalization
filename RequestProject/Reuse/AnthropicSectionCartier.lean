@@ -19,10 +19,6 @@ set_option autoImplicit false
 
 universe u
 
-noncomputable def MvPolynomial.uniqueAlgEquiv (R : Type*) [CommSemiring R]
-    (σ : Type*) [Unique σ] : MvPolynomial σ R ≃ₐ[R] Polynomial R :=
-  (MvPolynomial.renameEquiv R (Equiv.equivPUnit.{_, 1} σ)).trans (MvPolynomial.pUnitAlgEquiv R)
-
 section Engine
 
 open TensorProduct nonZeroDivisors MvPolynomial

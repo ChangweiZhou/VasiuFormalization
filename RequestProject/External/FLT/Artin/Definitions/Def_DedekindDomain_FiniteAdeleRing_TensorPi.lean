@@ -10,11 +10,6 @@ the named Mathlib imports were replaced by `Compat` (which imports all of Mathli
 any further Mathlib v4.33 -> v4.28 adaptations are marked `-- PORT:` below.
 -/
 -- PORT: backport of `DirectSum.sum_apply` (Mathlib v4.33, `Mathlib/Algebra/DirectSum/Basic.lean`).
-theorem DirectSum.sum_apply {ι : Type*} {β : ι → Type*} [∀ i, AddCommMonoid (β i)] {α : Type*}
-    (s : Finset α) (g : α → DirectSum ι β) (i : ι) :
-    (∑ a ∈ s, g a) i = ∑ a ∈ s, g a i := by
-  classical
-  exact DFinsupp.finset_sum_apply s g i
 
 section
 open DirectSum Function

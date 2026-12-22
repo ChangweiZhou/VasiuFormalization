@@ -39,7 +39,7 @@ abbrev modulusExt (𝔠 : Ideal (𝓞 k)) : Ideal (𝓞 E) := 𝔠.map (algebraM
 
 def fracRelNormUnit : (FractionalIdeal ((𝓞 E)⁰) E)ˣ →* (FractionalIdeal ((𝓞 k)⁰) k)ˣ :=
   raySymbolUnitsHom E (fun w =>
-    primeUnit k (placeUnder' k E w) ^ ((placeUnder' k E w).asIdeal.inertiaDeg' w.asIdeal))
+    primeUnit k (placeUnder' k E w) ^ ((placeUnder' k E w).asIdeal.inertiaDegV428 w.asIdeal))
 
 theorem placeUnder'_dvd_iff (𝔠 : Ideal (𝓞 k)) (w : HeightOneSpectrum (𝓞 E)) :
     (placeUnder' k E w).asIdeal ∣ 𝔠 ↔ w.asIdeal ∣ modulusExt k E 𝔠 := by
@@ -49,7 +49,7 @@ theorem placeUnder'_dvd_iff (𝔠 : Ideal (𝓞 k)) (w : HeightOneSpectrum (𝓞
 def gcopNC2 (𝔠 : Ideal (𝓞 k)) (w : HeightOneSpectrum (𝓞 E)) : ↥(coprimeToModulus k 𝔠) := by
   classical
   exact if h : ¬ (placeUnder' k E w).asIdeal ∣ 𝔠
-    then ⟨primeUnit k (placeUnder' k E w) ^ ((placeUnder' k E w).asIdeal.inertiaDeg' w.asIdeal),
+    then ⟨primeUnit k (placeUnder' k E w) ^ ((placeUnder' k E w).asIdeal.inertiaDegV428 w.asIdeal),
       pow_mem (primeUnit_mem_coprimeToModulus k h) _⟩
     else 1
 
@@ -63,7 +63,7 @@ theorem coe_raySymbol_gcop_eq_fracRelNormUnit' {𝔠 : Ideal (𝓞 k)}
     (hasFiniteMulSupport_raySymbol_factors E (gcopNC2 k E 𝔠) _)).trans ?_
   rw [show fracRelNormUnit k E Y
       = ∏ᶠ w, (primeUnit k (placeUnder' k E w)
-            ^ ((placeUnder' k E w).asIdeal.inertiaDeg' w.asIdeal))
+            ^ ((placeUnder' k E w).asIdeal.inertiaDegV428 w.asIdeal))
           ^ FractionalIdeal.count E w (Y : FractionalIdeal ((𝓞 E)⁰) E) from rfl]
   refine finprod_congr (fun w => ?_)
   rw [map_zpow, Subgroup.coe_subtype]
@@ -331,7 +331,7 @@ variable (K L : Type*) [Field K] [NumberField K] [Field L] [NumberField L] [Alge
   [IsGalois K L]
 
 def admissibleExp (v : HeightOneSpectrum (𝓞 K)) : ℕ :=
-  4 * Ideal.ramificationIdx' (Ideal.span {(2 : ℤ)}) v.asIdeal + 2 * Ideal.ramificationIdx' (Ideal.span {(3 : ℤ)}) v.asIdeal + 1
+  4 * Ideal.ramificationIdxV428 (Ideal.span {(2 : ℤ)}) v.asIdeal + 2 * Ideal.ramificationIdxV428 (Ideal.span {(3 : ℤ)}) v.asIdeal + 1
 
 def IsAdmissibleModulus (𝔣 : Ideal (𝓞 K)) : Prop :=
   𝔣 ≠ ⊥ ∧ ∀ v : HeightOneSpectrum (𝓞 K), (primeAbove K L v).inertia (L ≃ₐ[K] L) ≠ ⊥ → v.asIdeal ^ admissibleExp K v ∣ 𝔣
@@ -419,7 +419,7 @@ structure ArtinFieldCore (K L : Type*) [Field K] [NumberField K] [Field L] [Numb
   w : HeightOneSpectrum (𝓞 E)
   hw : ¬ w.asIdeal ∣ modulusExt K E 𝔪
   hwv : w.asIdeal.under (𝓞 K) = v.asIdeal
-  hf : v.asIdeal.inertiaDeg' w.asIdeal = 1
+  hf : v.asIdeal.inertiaDegV428 w.asIdeal = 1
   q : ℕ
   [instNZq : NeZero q]
   ζ : Θ

@@ -386,15 +386,15 @@ lemma adicValued.continuous_algebraMap
   -- PORT: rewritten for v4.28, whose `Valued.hasBasis_nhds_zero` takes radii in `ℤᵐ⁰ˣ` directly
   -- (no `ValueGroup₀`/`restrict` transport is needed).
   subst hvw
-  have he : 0 < (w.under A).asIdeal.ramificationIdx' w.asIdeal := pos_of_ne_zero
+  have he : 0 < (w.under A).asIdeal.ramificationIdxV428 w.asIdeal := pos_of_ne_zero
     (ramificationIdx_ne_zero A B (algebraMap_injective_of_field_isFractionRing A B K L) w)
-  refine ⟨Units.mk0 (exp (log (γL : ℤᵐ⁰) / ((w.under A).asIdeal.ramificationIdx' w.asIdeal : ℤ)))
+  refine ⟨Units.mk0 (exp (log (γL : ℤᵐ⁰) / ((w.under A).asIdeal.ramificationIdxV428 w.asIdeal : ℤ)))
     (by simp), trivial, fun x hx => ?_⟩
   simp only [Units.val_mk0, Set.mem_setOf_eq] at hx ⊢
   rcases eq_or_ne x 0 with rfl | hx₀
   · simp
   have hval : Valued.v (σ (w.under A) w x) =
-      Valued.v x ^ (w.under A).asIdeal.ramificationIdx' w.asIdeal := by
+      Valued.v x ^ (w.under A).asIdeal.ramificationIdxV428 w.asIdeal := by
     show w.valuation L (algebraMap K L (WithVal.equiv _ x)) =
       (w.under A).valuation K (WithVal.equiv _ x) ^ _
     rw [valuation_comap A K L B w]
@@ -460,7 +460,7 @@ open WithZeroTopology in
 
 lemma valued_adicCompletionSemialgHom (x) :
     Valued.v (adicCompletionSemialgHom K L w x) = Valued.v x ^
-      (w.1.under A).asIdeal.ramificationIdx' w.1.asIdeal := by
+      (w.1.under A).asIdeal.ramificationIdxV428 w.1.asIdeal := by
   obtain ⟨y, rfl⟩ := adicCompletion.ofCompletion_surjective K v x
   revert y
   apply funext_iff.mp
@@ -953,8 +953,8 @@ lemma _root_.WithZero.ofAdd_neg_ofNat_pow (n : ℕ) :
   rw [← WithZero.coe_pow, ← ofAdd_nsmul, nsmul_eq_mul, Int.mul_neg_one]
 
 theorem ramificationIdx_eq_ramificationIdx :
-    (v.completionIdeal K).ramificationIdx' (w.1.completionIdeal L) =
-      v.asIdeal.ramificationIdx' w.1.asIdeal := by
+    (v.completionIdeal K).ramificationIdxV428 (w.1.completionIdeal L) =
+      v.asIdeal.ramificationIdxV428 w.1.asIdeal := by
   apply Ideal.ramificationIdx_spec
   · rw [Ideal.map_le_iff_le_comap]
     intro x hx
@@ -976,7 +976,7 @@ theorem ramificationIdx_eq_ramificationIdx :
     simp at hcomap
 
 theorem inertiaDeg_eq_inertiaDeg :
-    v.asIdeal.inertiaDeg' w.1.asIdeal = (v.completionIdeal K).inertiaDeg' (w.1.completionIdeal L) :=
+    v.asIdeal.inertiaDegV428 w.1.asIdeal = (v.completionIdeal K).inertiaDegV428 (w.1.completionIdeal L) :=
   letI := Algebra.compHom (adicCompletionIntegers L w.1) (algebraMap A B)
   have : IsScalarTower A B (adicCompletionIntegers L w.1) :=
     IsScalarTower.of_algebraMap_eq fun _ ↦ rfl
@@ -1000,13 +1000,13 @@ theorem inertiaDeg_eq_inertiaDeg :
         integer_algebraMap_apply, valued_adicCompletionSemialgHom K L, pow_lt_one_iff]
       exact ramificationIdx_ne_zero A B (algebraMap_injective_of_field_isFractionRing A B K L) w.1
   }
-  calc v.asIdeal.inertiaDeg' w.1.asIdeal
-      = v.asIdeal.inertiaDeg' (w.1.completionIdeal L) := by
-        unfold Ideal.inertiaDeg' -- PORT: primed names are abbreviations on v4.28
+  calc v.asIdeal.inertiaDegV428 w.1.asIdeal
+      = v.asIdeal.inertiaDegV428 (w.1.completionIdeal L) := by
+        unfold Ideal.inertiaDegV428 -- PORT: primed names are abbreviations on v4.28
         rw [Ideal.inertiaDeg_algebra_tower v.asIdeal w.1.asIdeal (w.1.completionIdeal L),
           (show Ideal.inertiaDeg _ _ = 1 from inertiaDeg_asIdeal_completionIdeal ..), mul_one]
-    _ = (v.completionIdeal K).inertiaDeg' (w.1.completionIdeal L) := by
-        unfold Ideal.inertiaDeg'
+    _ = (v.completionIdeal K).inertiaDegV428 (w.1.completionIdeal L) := by
+        unfold Ideal.inertiaDegV428
         rw [Ideal.inertiaDeg_algebra_tower v.asIdeal (v.completionIdeal K) (w.1.completionIdeal L),
           (show Ideal.inertiaDeg _ _ = 1 from inertiaDeg_asIdeal_completionIdeal ..), one_mul]
 
@@ -1014,7 +1014,7 @@ noncomputable local instance : MulAction (v.adicCompletionIntegers K) (v.adicCom
   LieAlgebra.ofAssociativeAlgebra.toMulAction
 
 theorem ramificationIdx_mul_inertiaDeg_eq_finrank [FiniteDimensional K L] [Module.Finite A B] :
-    v.asIdeal.ramificationIdx' w.1.asIdeal * v.asIdeal.inertiaDeg' w.1.asIdeal =
+    v.asIdeal.ramificationIdxV428 w.1.asIdeal * v.asIdeal.inertiaDegV428 w.1.asIdeal =
       Module.finrank (adicCompletion K v) (adicCompletion L w.1) := by
   have : IsScalarTower (adicCompletionIntegers K v) (adicCompletionIntegers L w.1)
       (adicCompletion L w.1) := .of_algebraMap_smul fun _ _ ↦ rfl
@@ -1042,8 +1042,8 @@ lemma finrank_tensorProduct_adicCompletion_eq_finrank_pi_adicCompletion :
   letI := Extension.fintype A K L B v
   calc Module.finrank (adicCompletion K v) (L ⊗[K] adicCompletion K v)
     _ = Module.finrank K L := by rw [TensorProduct.finrank_rightAlgebra]
-    _ = ∑ (w : Extension B v), Ideal.ramificationIdx' v.asIdeal w.val.asIdeal *
-        Ideal.inertiaDeg' v.asIdeal w.val.asIdeal := by
+    _ = ∑ (w : Extension B v), Ideal.ramificationIdxV428 v.asIdeal w.val.asIdeal *
+        Ideal.inertiaDegV428 v.asIdeal w.val.asIdeal := by
         rw [Ideal.sum_ramification_inertia_extensions]
     _ = ∑ (w : Extension B v), Module.finrank (adicCompletion K v) (adicCompletion L w.val) :=
         Finset.sum_congr rfl fun w _ ↦ ramificationIdx_mul_inertiaDeg_eq_finrank K L w

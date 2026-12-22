@@ -22,7 +22,7 @@ namespace NumberField.PrimeNormIndex
 variable (K L : Type*) [Field K] [NumberField K] [Field L] [Algebra K L]
 
 def admissibleExpAt (ℓ : ℕ) (v : HeightOneSpectrum (𝓞 K)) : ℕ :=
-  2 * Ideal.ramificationIdx' (Ideal.span {(ℓ : ℤ)}) v.asIdeal + 1
+  2 * Ideal.ramificationIdxV428 (Ideal.span {(ℓ : ℤ)}) v.asIdeal + 1
 
 def IsAdmissibleModulusAt (ℓ : ℕ) (𝔣 : Ideal (𝓞 K)) : Prop :=
   𝔣 ≠ ⊥ ∧ ∀ v : HeightOneSpectrum (𝓞 K),

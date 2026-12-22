@@ -353,8 +353,8 @@ noncomputable def ResidueFieldEquivCompletionResidueField :
 
 attribute [local instance 9999] Algebra.toModule in
 theorem inertiaDeg_asIdeal_completionIdeal :
-    Ideal.inertiaDeg' v.asIdeal (v.completionIdeal K) = 1 := by
-  rw [Ideal.inertiaDeg'_algebraMap]
+    Ideal.inertiaDegV428 v.asIdeal (v.completionIdeal K) = 1 := by
+  rw [Ideal.inertiaDegV428_algebraMap]
   have f : (A ⧸ v.asIdeal) ≃ₗ[A ⧸ v.asIdeal]
       ((adicCompletionIntegers K v) ⧸ completionIdeal K v) := {
     __ := ResidueFieldEquivCompletionResidueField K v

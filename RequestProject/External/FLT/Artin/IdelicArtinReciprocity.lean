@@ -64,7 +64,7 @@ The main blockers, by API family (all are Mathlib v4.29–v4.33 refactors absent
    blocks `Def_GroupCohomology_RepPi`, `Def_GroupCohomology_TateCohomology` and the
    Tate/Herbrand cohomology layer;
 3. the new localisation-based `Ideal.ramificationIdx`/`Ideal.inertiaDeg` (`q.inertiaDeg R`,
-   `inertiaDeg'_eq_inertiaDeg`) — only the primed (classical) names are emulated here;
+   `inertiaDegV428_eq_inertiaDeg`) — only the primed (classical) names are emulated here;
 4. `Valuation.restrict`/`MonoidWithZeroHom.ValueGroup₀`, the `RestrictedProduct` units API and
    `HeightOneSpectrum.exists_valuation_sub_lt_of_integer` — worked around locally where met.
 
