@@ -227,8 +227,8 @@ def affineSpaceGroupIso (b : Module.Basis n R M) :
     GroupSchemeIsoOver (VectorGroup.affineSpaceGroup n (Spec R)) (moduleVectorGroup R M) where
   toGroupSchemeHomOver := GroupSchemeHomOver.ofOverHom (basisHom b)
   isIso_toHom := by
-    have h1 := congrArg CommaMorphism.left (basisHom_comp_basisInv b)
-    have h2 := congrArg CommaMorphism.left (basisInv_comp_basisHom b)
+    have h1 := congrArg Over.Hom.left (basisHom_comp_basisInv b)
+    have h2 := congrArg Over.Hom.left (basisInv_comp_basisHom b)
     rw [Over.comp_left, Over.id_left] at h1
     rw [Over.comp_left, Over.id_left] at h2
     exact ⟨⟨(basisInv b).left, h1, h2⟩⟩

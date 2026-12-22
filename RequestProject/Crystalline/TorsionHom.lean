@@ -76,14 +76,14 @@ lemma torsion_mulByN_comp_torsionIncl (k : ℕ) :
   have h : ((𝟙 (G.torsion n).overObj) ^ k) ≫ G.torsionInclOver n
       = G.torsionInclOver n ≫ ((𝟙 G.overObj) ^ k) := by
     rw [MonObj.pow_comp, MonObj.comp_pow, Category.id_comp, Category.comp_id]
-  simpa [mulByN, mulByNOver] using! congrArg CommaMorphism.left h
+  simpa [mulByN, mulByNOver] using! congrArg Over.Hom.left h
 
 /-- **The identity section of `G[n]` is the identity section of `G`.** -/
 lemma torsion_one_comp_torsionIncl :
     (G.torsion n).one ≫ G.torsionIncl n = G.one := by
   have h : η[(G.torsion n).overObj] ≫ G.torsionInclOver n = η[G.overObj] :=
     IsMonHom.one_hom _
-  have h2 := congrArg CommaMorphism.left h
+  have h2 := congrArg Over.Hom.left h
   rw [Over.comp_left] at h2
   exact h2
 

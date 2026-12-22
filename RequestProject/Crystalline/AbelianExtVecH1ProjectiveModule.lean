@@ -235,7 +235,7 @@ theorem extensionHomBaseChange_over_A
   have h0 : (GroupSchemeHomOver.ofOverHom f).comp
       (GroupSchemeHomOver.ofOverHom Y.proj) =
       GroupSchemeHomOver.ofOverHom X.proj :=
-    GroupSchemeHomOver.ext_toHom (congrArg CommaMorphism.left hfA)
+    GroupSchemeHomOver.ext_toHom (congrArg Over.Hom.left hfA)
   have h1 :
       ((GroupSchemeHomOver.ofOverHom f).baseChangeHom
           (ModuleVectorGroup.specAlg R R')).comp
@@ -281,7 +281,7 @@ theorem extensionKerMapBaseChange_comp_incl
         (GroupSchemeHomOver.ofOverHom Y.incl) =
       (GroupSchemeHomOver.ofOverHom X.incl).comp
         (GroupSchemeHomOver.ofOverHom f) :=
-    GroupSchemeHomOver.ext_toHom (congrArg CommaMorphism.left
+    GroupSchemeHomOver.ext_toHom (congrArg Over.Hom.left
       (X.toMessingVectorExtension.kerMap_comp_incl
         Y.toMessingVectorExtension f hfA))
   have h1 :
@@ -344,7 +344,7 @@ theorem IsMorphismOverLF.baseChangeByProjectiveModule
             Y.toMessingVectorExtension f hf.over_A)).comp
         Y.kerIso.toGroupSchemeHomOver =
       X.kerIso.toGroupSchemeHomOver :=
-    GroupSchemeHomOver.ext_toHom (congrArg CommaMorphism.left hk)
+    GroupSchemeHomOver.ext_toHom (congrArg Over.Hom.left hk)
   have hk1 :
       ((GroupSchemeHomOver.ofOverHom
           (X.toMessingVectorExtension.kerMap

@@ -111,7 +111,7 @@ theorem intrinsicConstantLevelGrpObj_mul :
     MonObj.mul ≫ intrinsicLevelBasisOverIso.inv).left ≫ intrinsicLevelBasisMorphism) = _
   simp only [Over.comp_left, Category.assoc]
   rw [show intrinsicLevelBasisOverIso.inv.left ≫ intrinsicLevelBasisMorphism = 𝟙 _ from
-    congrArg CommaMorphism.left intrinsicLevelBasisOverIso.inv_hom_id]
+    congrArg Over.Hom.left intrinsicLevelBasisOverIso.inv_hom_id]
   rw [Category.comp_id, Over.tensorHom_left]
   rfl
 

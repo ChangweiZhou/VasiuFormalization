@@ -199,7 +199,7 @@ theorem preimage_eq_top_of_isTangentVector
   intro x _hx
   obtain ⟨y, rfl⟩ := (zeroSec_isHomeomorph R).surjective x
   have hv : (zeroSec R).left ≫ w.left = G.one :=
-    congrArg CommaMorphism.left hw
+    congrArg Over.Hom.left hw
   change w.left ((zeroSec R).left y) ∈ U
   rw [← Scheme.Hom.comp_apply, hv]
   exact hU.ge trivial

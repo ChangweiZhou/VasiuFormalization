@@ -57,7 +57,7 @@ theorem epi (hc : IsOverCover c) : Epi c := by
   refine ⟨fun {T} f₁ f₂ h => ?_⟩
   apply Over.OverMorphism.ext
   refine VasiuICM.FpqcDescent.eq_of_comp_eq c.left ?_
-  exact congrArg CommaMorphism.left h
+  exact congrArg Over.Hom.left h
 
 /-- Cancellation along a cover. -/
 theorem eq_of_comp_eq (hc : IsOverCover c) {f₁ f₂ : Y ⟶ T} (h : c ≫ f₁ = c ≫ f₂) : f₁ = f₂ := by
@@ -91,7 +91,7 @@ theorem descend (hc : IsOverCover c) (g : W ⟶ T)
     simpa [hP₁, hP₂] using! hcond
   have hPg := hg P₁ P₂ hPc
   have hcocycle : p₁ ≫ g.left = p₂ ≫ g.left := by
-    simpa [hP₁, hP₂] using! congrArg CommaMorphism.left hPg
+    simpa [hP₁, hP₂] using! congrArg Over.Hom.left hPg
   obtain ⟨f₀, hf₀⟩ :=
     VasiuICM.FpqcDescent.exists_descent_of_general_target c.left g.left hcocycle
   have hover : f₀ ≫ T.hom = Y.hom := by

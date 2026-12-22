@@ -154,7 +154,7 @@ theorem smooth_selfPullback_snd :
     exact MorphismProperty.pullback_snd (P := @Smooth) _ _ K.smooth_hom
   have hcomp : X.underlyingCompare.left ≫ (pullback.snd X.proj X.proj).left
       = (snd K.toGroup.overObj X.E.overObj).left := by
-    exact congrArg CommaMorphism.left X.underlyingCompare_comp_snd
+    exact congrArg Over.Hom.left X.underlyingCompare_comp_snd
   rw [← hcomp] at hsnd
   exact (MorphismProperty.cancel_left_of_respectsIso (P := @Smooth)
     X.underlyingCompare.left _).mp hsnd

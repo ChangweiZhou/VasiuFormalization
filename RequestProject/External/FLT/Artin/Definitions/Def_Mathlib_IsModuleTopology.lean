@@ -212,7 +212,9 @@ theorem continuous_mul : Continuous (fun ab ↦ ab.1 * ab.2 : D × D → D) := b
   letI : TopologicalSpace (D ⊗[R] D) := moduleTopology R _
   haveI : IsModuleTopology R (D ⊗[R] D) := { eq_moduleTopology' := rfl }
   convert continuous_bilinear_of_finite_left <| (LinearMap.mul R D : D →ₗ[R] D →ₗ[R] D)
-  -- PORT: on v4.28 `convert` closes the residual goal (`LinearMap.mul_apply'` step not needed)
+  -- PORT: on v4.28 `convert` closes the residual goal (`LinearMap.mul_apply'` step not needed);
+  -- on v4.31.0 it is left over and closed here.
+  all_goals (funext; simp)
 
 include R in
 lemma Module.topologicalRing : IsTopologicalRing D where

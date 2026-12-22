@@ -192,7 +192,7 @@ theorem uniqueness_kerHom (f g : LinearMessingExtensionHom X Y)
   have h2 : g.kerHom.toGroupSchemeHom.overHom ≫ Y.incl = X.incl ≫ f.toHom := by
     rw [g.kerHom_compat, h]
   have := hu.unique h1 h2
-  exact congrArg CommaMorphism.left this
+  exact congrArg Over.Hom.left this
 
 /-- The identity morphism of extensions. -/
 def id (X : LinearMessingVectorExtension A) : LinearMessingExtensionHom X X where

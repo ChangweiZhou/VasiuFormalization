@@ -111,7 +111,7 @@ lemma fibProdFst_comp_base : fibProdFst f g ≫ f = fibProdSnd f g ≫ g := by
 composites into `A` lifts to the fibre product. -/
 def fibProdLift {Y : Over S} (b : Y ⟶ B.overObj) (e : Y ⟶ E.overObj)
     (h : b ≫ f = e ≫ g) : Y ⟶ fibProdOver f g :=
-  Over.homMk (pullback.lift b.left e.left (congrArg CommaMorphism.left h))
+  Over.homMk (pullback.lift b.left e.left (congrArg Over.Hom.left h))
     (by
       show pullback.lift b.left e.left _ ≫ pullback.fst f.left g.left ≫ B.hom = Y.hom
       rw [← Category.assoc, pullback.lift_fst]

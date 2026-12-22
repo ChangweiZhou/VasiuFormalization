@@ -47,7 +47,7 @@ theorem ext_of_isSchemeTheoreticallyDominant_of_isSeparated {W T X S : Scheme.{u
   have hiso : IsIso (equalizer.ι a' b').left := IsClosedImmersion.isIso_iff_ker_eq_bot.mpr hker
   have hcond : (equalizer.ι a' b').left ≫ a = (equalizer.ι a' b').left ≫ b := by
     have := equalizer.condition a' b'
-    simpa [a', b'] using! congrArg CommaMorphism.left this
+    simpa [a', b'] using! congrArg Over.Hom.left this
   haveI : Epi (equalizer.ι a' b').left := @IsIso.epi_of_iso _ _ _ _ _ hiso
   exact (cancel_epi (equalizer.ι a' b').left).mp hcond
 

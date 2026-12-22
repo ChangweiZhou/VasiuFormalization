@@ -664,7 +664,7 @@ theorem extVecRepresentation_of_isUniversal (H : VectorExtensionPushoutRepresent
     have hcompat : U.kerIso.overHom ≫ φ.overHom = U.kerIso.overHom ≫ ψ.overHom := by
       rw [← h1.ker_compat, ← hψ.1.ker_compat, hkm]
     have : φ.overHom = ψ.overHom := (cancel_epi U.kerIso.overHom).1 hcompat
-    exact GroupSchemeHomOver.ext_toHom (congrArg CommaMorphism.left this)
+    exact GroupSchemeHomOver.ext_toHom (congrArg Over.Hom.left this)
   · refine fun c => Quotient.inductionOn c fun Z => ?_
     obtain ⟨f, ⟨hfmon, hfA⟩, -⟩ := hU Z.toMessingVectorExtension
     haveI := hfmon

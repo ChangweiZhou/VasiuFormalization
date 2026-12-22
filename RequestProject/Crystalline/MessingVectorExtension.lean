@@ -423,8 +423,8 @@ noncomputable def universalTotalSpaceIso {A : CommGroupSchemeOver S}
     { toGroupSchemeHomOver :=
         letI := hf
         GroupSchemeHomOver.ofOverHom f
-      isIso_toHom := ⟨g.left, congrArg CommaMorphism.left hfg,
-        congrArg CommaMorphism.left hgf⟩ }
+      isIso_toHom := ⟨g.left, congrArg Over.Hom.left hfg,
+        congrArg Over.Hom.left hgf⟩ }
 
 /-- **Boundary (existence of Messing's universal vector extension).**
 

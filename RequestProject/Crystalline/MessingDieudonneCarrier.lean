@@ -147,8 +147,8 @@ theorem dMessing_unique {X Y : MessingVectorExtension A}
   haveI := hg
   refine ⟨((Lie.lieTangentCongr (R := R) (G := X.E) (H := Y.E)
     { toGroupSchemeHomOver := GroupSchemeHomOver.ofOverHom f
-      isIso_toHom := ⟨g.left, congrArg CommaMorphism.left hfg,
-        congrArg CommaMorphism.left hgf⟩ }).dualMap).symm⟩
+      isIso_toHom := ⟨g.left, congrArg Over.Hom.left hfg,
+        congrArg Over.Hom.left hgf⟩ }).dualMap).symm⟩
 
 /-! ## 3. Functoriality along a homomorphism of the base group -/
 

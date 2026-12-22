@@ -153,7 +153,7 @@ section is `0`. -/
 lemma fst_coordOf {v : dPt R ⟶ (vecGroup R n).overObj} (hv : IsTangentVector v) (i : n) :
     TrivSqZeroExt.fst (coordOf v i) = 0 := by
   have h : Spec.map (dFst R) ≫ v.left = 𝟙 (Spec R) ≫ VectorGroup.zero n (Spec R) := by
-    have := congrArg CommaMorphism.left hv
+    have := congrArg Over.Hom.left hv
     simpa [one_left] using! this
   have h2 := congrArg
     (fun f : Spec R ⟶ 𝔸(n; Spec R) => (Scheme.ΓSpecIso R).hom (f.appTop (coord (Spec R) i))) h

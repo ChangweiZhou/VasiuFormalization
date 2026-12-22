@@ -380,8 +380,8 @@ theorem universalVectorExtensionBaseChange_of_isUniversal_baseChange
         (A.baseChange (Spec.map phi)) h')
   exact ⟨
     { toGroupSchemeHomOver := GroupSchemeHomOver.ofOverHom f
-      isIso_toHom := ⟨g.left, congrArg CommaMorphism.left hfg,
-        congrArg CommaMorphism.left hgf⟩ }⟩
+      isIso_toHom := ⟨g.left, congrArg Over.Hom.left hfg,
+        congrArg Over.Hom.left hgf⟩ }⟩
 
 /-- **The intrinsic Lie base-change theorem for the universal extension.**
 

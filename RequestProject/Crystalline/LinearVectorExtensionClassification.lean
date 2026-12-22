@@ -662,7 +662,7 @@ theorem linExtVecRepresentation_of_isUniversal
       rw [← h1.ker_compat, ← hψ.1.ker_compat, hkm]
     have hov : φ.overHom = ψ.overHom :=
       (cancel_epi U.kerIso.toGroupSchemeIsoOver.overHom).1 hcompat
-    exact LinearVectorGroupHomOver.ext_toHom (congrArg CommaMorphism.left hov)
+    exact LinearVectorGroupHomOver.ext_toHom (congrArg Over.Hom.left hov)
   · refine fun c => Quotient.inductionOn c fun Z => ?_
     obtain ⟨f, ⟨hfmon, hfA, L, hL⟩, -⟩ := hU Z.toLinearMessingVectorExtension
     haveI := hfmon

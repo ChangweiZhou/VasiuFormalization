@@ -106,7 +106,7 @@ def torsionRepresentableBy :
           exact congrArg (· ≫ G.one) (Over.w h)⟩
       invFun a := Over.homMk
         (pullback.lift a.1.left Y.hom (by
-          have h := congrArg CommaMorphism.left a.2
+          have h := congrArg Over.Hom.left a.2
           rw [Over.comp_left, one_over_left] at h
           exact h))
         (by

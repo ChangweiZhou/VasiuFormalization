@@ -128,7 +128,7 @@ tower. -/
 theorem proj_transition {i j : T.Level} (h : i ≤ j) :
     R.proj j ≫ T.transition h = R.proj i := by
   have := R.cone.w (Quiver.Hom.op (homOfLE h))
-  exact congrArg CommaMorphism.left this
+  exact congrArg Over.Hom.left this
 
 /-- The structure morphism of a realization is actually surjective. -/
 theorem structureMorphism_surjective : Surjective R.structureMorphism :=

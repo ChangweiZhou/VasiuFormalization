@@ -230,7 +230,7 @@ def IsFiniteFree (M : FVModule.{u, v} Λ sigma p) : Prop :=
 /-- The zero module is finite free. -/
 theorem zero_isFiniteFree (Λ : Type u) [CommRing Λ] (sigma : Λ ≃+* Λ) (p : ℕ) :
     (zero.{u, v} Λ sigma p).IsFiniteFree :=
-  ⟨Module.Free.of_subsingleton Λ PUnit, by
+  ⟨Module.Free.of_subsingleton Λ PUnit.{v + 1}, by
     constructor
     refine ⟨∅, ?_⟩
     apply Submodule.eq_top_iff'.2

@@ -279,7 +279,7 @@ theorem baseChangeOverHom_comp_baseChangeOverInv (hbc : IsBaseChange R' jm) :
   apply Over.OverMorphism.ext
   rw [Over.comp_left, Over.id_left]
   apply pullback.hom_ext
-  · have h2 := congrArg CommaMorphism.left
+  · have h2 := congrArg Over.Hom.left
       (restrictBaseHom_baseChangeOverHom_comp_bcCompHom jm hbc)
     rw [Over.comp_left, restrictBaseHom_left] at h2
     rw [Category.assoc, baseChangeOverInv_left_fst, h2, bcFst_left, Category.id_comp]
@@ -369,9 +369,9 @@ def baseChangeIsoModule (hbc : IsBaseChange R' jm) :
     GroupSchemeHomOver.ofOverHom (baseChangeOverHom jm hbc)
   isIso_toHom := by
     refine ⟨(baseChangeOverInv (R := R) (M := M) jm).left, ?_, ?_⟩
-    · have h := congrArg CommaMorphism.left (baseChangeOverHom_comp_baseChangeOverInv jm hbc)
+    · have h := congrArg Over.Hom.left (baseChangeOverHom_comp_baseChangeOverInv jm hbc)
       rwa [Over.comp_left, Over.id_left] at h
-    · have h := congrArg CommaMorphism.left (baseChangeOverInv_comp_baseChangeOverHom jm hbc)
+    · have h := congrArg Over.Hom.left (baseChangeOverInv_comp_baseChangeOverHom jm hbc)
       rwa [Over.comp_left, Over.id_left] at h
 
 end BaseChangeIso

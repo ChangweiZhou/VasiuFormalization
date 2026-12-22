@@ -243,7 +243,7 @@ def VectorExtension.baseChangeOf
         simp [projBaseChange, GroupSchemeHomOver.overHom, homMkOver,
           GroupSchemeHomOver.baseChangeHom]
       have h3 : X.incl.left ≫ X.proj.left = X.ker.hom ≫ A.one :=
-        congrArg CommaMorphism.left X.comp_trivial
+        congrArg Over.Hom.left X.comp_trivial
       rw [Category.assoc, h2, ← Category.assoc, h1, Category.assoc, h3, one_left,
         Category.assoc, CommGroupSchemeOver.baseChange_one_comp_fst]
       show pullback.fst X.ker.hom g ≫ X.ker.hom ≫ A.one
@@ -301,7 +301,7 @@ def VectorExtension.baseChangeOf
       · rw [Category.assoc, hfst_incl, ← Category.assoc]
         show (pullback.lift v.left Z.hom hvw ≫ pullback.fst X.ker.hom g) ≫ X.incl.left = _
         rw [pullback.lift_fst]
-        exact congrArg CommaMorphism.left hv
+        exact congrArg Over.Hom.left hv
       · rw [Category.assoc, hsnd_incl]
         show pullback.lift v.left Z.hom hvw ≫ pullback.snd X.ker.hom g = _
         rw [pullback.lift_snd, hz]
@@ -318,7 +318,7 @@ def VectorExtension.baseChangeOf
             = h.left ≫ pullback.fst X.E.hom g
           rw [Category.assoc, ← hfst_incl, ← Category.assoc]
           exact congrArg (fun m => m.left ≫ pullback.fst X.E.hom g) hy
-        have := congrArg CommaMorphism.left (hvu _ hyv)
+        have := congrArg Over.Hom.left (hvu _ hyv)
         show y.left ≫ pullback.fst X.ker.hom g
           = pullback.lift v.left Z.hom hvw ≫ pullback.fst X.ker.hom g
         rw [pullback.lift_fst]

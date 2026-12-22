@@ -134,9 +134,9 @@ be fed into the constructions of this file. -/
 def ofOverHom (f : G.overObj ⟶ H.overObj) [IsMonHom f] : GroupSchemeHomOver G H where
   toHom := f.left
   hom_over := Over.w f
-  map_one := congrArg CommaMorphism.left (IsMonHom.one_hom f)
+  map_one := congrArg Over.Hom.left (IsMonHom.one_hom f)
   map_mul := by
-    have h := congrArg CommaMorphism.left (IsMonHom.mul_hom f)
+    have h := congrArg Over.Hom.left (IsMonHom.mul_hom f)
     rw [Over.comp_left, Over.comp_left, Over.tensorHom_left] at h
     exact h
 
@@ -207,7 +207,7 @@ variable (G H : CommGroupSchemeOver S) (g : T ⟶ S)
 lemma prod_mul_comp_fst : (G.prod H).mul ≫ pullback.fst G.hom H.hom
     = pullback.map _ _ _ _ (pullback.fst G.hom H.hom) (pullback.fst G.hom H.hom) (𝟙 S)
         (by simp [pullback.condition]) (by simp [pullback.condition]) ≫ G.mul := by
-  have h := congrArg CommaMorphism.left (IsMonHom.mul_hom (fst G.overObj H.overObj))
+  have h := congrArg Over.Hom.left (IsMonHom.mul_hom (fst G.overObj H.overObj))
   rw [Over.comp_left, Over.comp_left, Over.tensorHom_left] at h
   exact h
 
@@ -215,17 +215,17 @@ lemma prod_mul_comp_fst : (G.prod H).mul ≫ pullback.fst G.hom H.hom
 lemma prod_mul_comp_snd : (G.prod H).mul ≫ pullback.snd G.hom H.hom
     = pullback.map _ _ _ _ (pullback.snd G.hom H.hom) (pullback.snd G.hom H.hom) (𝟙 S)
         (by simp [pullback.condition]) (by simp [pullback.condition]) ≫ H.mul := by
-  have h := congrArg CommaMorphism.left (IsMonHom.mul_hom (snd G.overObj H.overObj))
+  have h := congrArg Over.Hom.left (IsMonHom.mul_hom (snd G.overObj H.overObj))
   rw [Over.comp_left, Over.comp_left, Over.tensorHom_left] at h
   exact h
 
 @[reassoc]
 lemma prod_one_comp_fst : (G.prod H).one ≫ pullback.fst G.hom H.hom = G.one :=
-  congrArg CommaMorphism.left (IsMonHom.one_hom (fst G.overObj H.overObj))
+  congrArg Over.Hom.left (IsMonHom.one_hom (fst G.overObj H.overObj))
 
 @[reassoc]
 lemma prod_one_comp_snd : (G.prod H).one ≫ pullback.snd G.hom H.hom = H.one :=
-  congrArg CommaMorphism.left (IsMonHom.one_hom (snd G.overObj H.overObj))
+  congrArg Over.Hom.left (IsMonHom.one_hom (snd G.overObj H.overObj))
 
 end CommGroupSchemeOver
 

@@ -123,7 +123,7 @@ augmentation of the coordinate ring. -/
 lemma tangentPullback_dFst {v : dPt R ⟶ G.overObj} (hv : IsTangentVector v) :
     tangentPullback v ≫ dFst R = G.one.appTop ≫ (Scheme.ΓSpecIso R).hom := by
   have hleft : Spec.map (dFst R) ≫ v.left = G.one := by
-    have := congrArg CommaMorphism.left hv
+    have := congrArg Over.Hom.left hv
     show Spec.map (dFst R) ≫ v.left = _
     simpa using! this
   rw [tangentPullback, Category.assoc, ← Scheme.ΓSpecIso_naturality,
@@ -398,10 +398,10 @@ theorem dPt2_hom_ext_of_common_affineOpen
     apply dPt2_schemeHom_ext_of_isAffine
     · apply (cancel_mono U.ι).mp
       simpa only [Category.assoc, hfl, hgl] using!
-        congrArg CommaMorphism.left hleft
+        congrArg Over.Hom.left hleft
     · apply (cancel_mono U.ι).mp
       simpa only [Category.assoc, hfl, hgl] using!
-        congrArg CommaMorphism.left hright
+        congrArg Over.Hom.left hright
   apply Over.OverMorphism.ext
   rw [← hfl, ← hgl, hlift]
 
@@ -416,8 +416,8 @@ theorem dPt2_hom_ext_of_isAffine [IsAffine G.carrier]
     inferInstanceAs (IsAffine G.carrier)
   apply Over.OverMorphism.ext
   apply dPt2_schemeHom_ext_of_isAffine
-  · exact congrArg CommaMorphism.left hleft
-  · exact congrArg CommaMorphism.left hright
+  · exact congrArg Over.Hom.left hleft
+  · exact congrArg Over.Hom.left hright
 
 /-- Every tangent vector to an affine commutative group scheme is
 infinitesimally additive.  The proof uses the two-axis detection theorem for
@@ -596,7 +596,7 @@ theorem exists_smooth_affine_identity_chart_pair [IsLocalRing R]
     Smooth.exists_isStandardSmooth f.left
       (G.one (IsLocalRing.closedPoint R))
   have hfone : G.one ≫ f.left = H.one := by
-    have h := congrArg CommaMorphism.left (IsMonHom.one_hom f)
+    have h := congrArg Over.Hom.left (IsMonHom.one_hom f)
     change η[G.overObj].left ≫ f.left = η[H.overObj].left at h
     simpa only [GroupSchemeOver.grpObj_one] using! h
   have hxV : H.one (IsLocalRing.closedPoint R) ∈ V := by
@@ -794,7 +794,7 @@ theorem zeroSec_comp_tangentLift [IsLocalRing R]
   apply (cancel_mono U.ι).mp
   rw [Category.assoc, tangentLift_comp_ι,
     identityLift_comp_ι]
-  exact congrArg CommaMorphism.left hw
+  exact congrArg Over.Hom.left hw
 
 /-- Pullback of affine-chart coordinates along an intrinsic tangent vector. -/
 def tangentPullback [IsLocalRing R] (v : LieTangent R G) :
@@ -1153,7 +1153,7 @@ def tangentPairLift [IsLocalRing R] (v w : LieTangent R G) :
       obtain ⟨y, rfl⟩ := (tComb_leftAxis_isHomeomorph R).surjective x
       change (tangentPair v w).left ((tComb R 1 0).left y) ∈ U
       rw [← Scheme.Hom.comp_apply]
-      have haxis := congrArg CommaMorphism.left (tComb_tangentPair_left v w)
+      have haxis := congrArg Over.Hom.left (tComb_tangentPair_left v w)
       simp only [Over.comp_left] at haxis
       rw [haxis]
       exact hvU.ge trivial
@@ -1170,7 +1170,7 @@ theorem tComb_tangentPairLift_left [IsLocalRing R]
       tangentLift U hUone v.isTangentVector := by
   apply (cancel_mono U.ι).mp
   rw [Category.assoc, tangentPairLift_comp_ι, tangentLift_comp_ι]
-  exact congrArg CommaMorphism.left (tComb_tangentPair_left v w)
+  exact congrArg Over.Hom.left (tComb_tangentPair_left v w)
 
 theorem tComb_tangentPairLift_right [IsLocalRing R]
     (v w : LieTangent R G) :
@@ -1178,7 +1178,7 @@ theorem tComb_tangentPairLift_right [IsLocalRing R]
       tangentLift U hUone w.isTangentVector := by
   apply (cancel_mono U.ι).mp
   rw [Category.assoc, tangentPairLift_comp_ι, tangentLift_comp_ι]
-  exact congrArg CommaMorphism.left (tComb_tangentPair_right v w)
+  exact congrArg Over.Hom.left (tComb_tangentPair_right v w)
 
 theorem tComb_tangentPairLift_add [IsLocalRing R]
     (v w : LieTangent R G) :
@@ -1186,7 +1186,7 @@ theorem tComb_tangentPairLift_add [IsLocalRing R]
       tangentLift U hUone (v + w).isTangentVector := by
   apply (cancel_mono U.ι).mp
   rw [Category.assoc, tangentPairLift_comp_ι, tangentLift_comp_ι]
-  exact congrArg CommaMorphism.left (tComb_tangentPair_add v w)
+  exact congrArg Over.Hom.left (tComb_tangentPair_add v w)
 
 /-- Pullback of chart coordinates along the factored two-direction pair. -/
 def tangentPairPullback2 [IsLocalRing R] (v w : LieTangent R G) :
@@ -1321,7 +1321,7 @@ theorem lieTangentMap_surjective_of_smooth [IsLocalRing R]
     have hfv : fUV ≫ V.ι = U.ι ≫ f.left :=
       Scheme.Hom.resLE_comp_ι f.left e
     have hfone : G.one ≫ f.left = H.one := by
-      have h := congrArg CommaMorphism.left (IsMonHom.one_hom f)
+      have h := congrArg Over.Hom.left (IsMonHom.one_hom f)
       change η[G.overObj].left ≫ f.left = η[H.overObj].left at h
       simpa only [GroupSchemeOver.grpObj_one] using! h
     have hident : AffineIdentityChart.identityLift U hUone ≫ fUV =
