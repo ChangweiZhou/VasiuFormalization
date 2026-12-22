@@ -353,25 +353,25 @@ def ofOver (X : Over S) [GrpObj X] : GroupSchemeOver S where
   one_mul := by
     have h : ((λ_ X).inv ≫ (η[X] ▷ X) ≫ μ[X]) = 𝟙 X := by
       rw [MonObj.one_mul]; simp
-    have h' := congrArg CommaMorphism.left h
+    have h' := congrArg Over.Hom.left h
     simp only [Over.comp_left, Over.id_left, whiskerRight_one_left X η[X],
       ← Category.assoc, Over.leftUnitor_inv_left_snd, Category.id_comp] at h'
     exact h'
   mul_one := by
     have h : ((ρ_ X).inv ≫ (X ◁ η[X]) ≫ μ[X]) = 𝟙 X := by
       rw [MonObj.mul_one]; simp
-    have h' := congrArg CommaMorphism.left h
+    have h' := congrArg Over.Hom.left h
     simp only [Over.comp_left, Over.id_left, whiskerLeft_one_left X η[X],
       ← Category.assoc, Over.rightUnitor_inv_left_fst, Category.id_comp] at h'
     exact h'
   mul_assoc := by
-    have h := congrArg CommaMorphism.left (MonObj.mul_assoc X)
+    have h := congrArg Over.Hom.left (MonObj.mul_assoc X)
     rw [Over.comp_left, Over.comp_left, Over.comp_left,
       whiskerRight_mul_left X μ[X], ← Category.assoc,
       assoc_whiskerLeft_mul_left X μ[X]] at h
     exact h
-  inv_mul_cancel := congrArg CommaMorphism.left (GrpObj.left_inv X)
-  mul_inv_cancel := congrArg CommaMorphism.left (GrpObj.right_inv X)
+  inv_mul_cancel := congrArg Over.Hom.left (GrpObj.left_inv X)
+  mul_inv_cancel := congrArg Over.Hom.left (GrpObj.right_inv X)
 
 end GroupSchemeOver
 
@@ -404,7 +404,7 @@ over `S`. -/
 def ofOverComm (X : Over S) [GrpObj X] [IsCommMonObj X] : CommGroupSchemeOver S where
   toGroupSchemeOver := GroupSchemeOver.ofOver X
   mul_comm := by
-    have h := congrArg CommaMorphism.left (IsCommMonObj.mul_comm X)
+    have h := congrArg Over.Hom.left (IsCommMonObj.mul_comm X)
     rw [Over.comp_left, Over.braiding_hom_left] at h
     exact h
 
