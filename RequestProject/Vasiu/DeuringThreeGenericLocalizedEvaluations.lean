@@ -65,12 +65,12 @@ theorem genericLocalizedEvaluations_base (r : K) :
     (genericLocalizedAffineEvaluation_restrict a b)
   have hy := congrArg (fun f : YAffineRing (sourceCurve a b) →+*
       (projectiveScheme (sourceCurve a b)).functionField =>
-      f (algebraMap K (YAffineRing (sourceCurve a b)) r))
+      f ((algebraMap K (YAffineRing (sourceCurve a b)) : K →+* YAffineRing (sourceCurve a b)) r))
     (genericLocalizedOriginEvaluation_restrict a b)
   have hbase := genericAffineOpenEvaluation_base (structureMorphism (sourceCurve a b))
     (affineChartInclusion (sourceCurve a b)) (inputYChartInclusion (sourceCurve a b))
     (algebraMap K (AffineCoordinateRing (sourceCurve a b)))
-    (algebraMap K (YAffineRing (sourceCurve a b)))
+    ((algebraMap K (YAffineRing (sourceCurve a b)) : K →+* YAffineRing (sourceCurve a b)))
     (affineChartInclusion_over (sourceCurve a b)) (inputYChartInclusion_over (sourceCurve a b))
   exact hz.trans ((congrArg (fun f => f r) hbase).trans hy.symm)
 

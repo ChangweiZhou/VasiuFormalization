@@ -51,11 +51,11 @@ def bothInfinityPairRight : YAffineRing W →+* BothInfinityPairRing W :=
     (R := A) (A := YAffineRing W) (B := YAffineRing W)).toRingHom
 
 @[simp] theorem bothInfinityPairLeft_base (a : A) :
-    bothInfinityPairLeft W (algebraMap A (YAffineRing W) a) =
+    bothInfinityPairLeft W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
       algebraMap A (BothInfinityPairRing W) a := rfl
 
 @[simp] theorem bothInfinityPairRight_base (a : A) :
-    bothInfinityPairRight W (algebraMap A (YAffineRing W) a) =
+    bothInfinityPairRight W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
       algebraMap A (BothInfinityPairRing W) a := by
   exact AlgHom.commutes
     (Algebra.TensorProduct.includeRight
@@ -143,7 +143,7 @@ private theorem bothInfinityDLeft_equation :
     (W.map (bothInfinityDBase W)).toProjective.Equation
       ![bothInfinityDInput W 0, 1, bothInfinityDInput W 1] := by
   have h := yCoordinateRing_equation_map W (K := BothInfinityDRing W) (bothInfinityDLeft W)
-  have hb : (bothInfinityDLeft W).comp (algebraMap A (YAffineRing W)) =
+  have hb : (bothInfinityDLeft W).comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)) =
       bothInfinityDBase W := by
     ext a
     simp only [bothInfinityDLeft, RingHom.comp_apply, bothInfinityPairLeft_base]
@@ -155,7 +155,7 @@ private theorem bothInfinityDRight_equation :
     (W.map (bothInfinityDBase W)).toProjective.Equation
       ![bothInfinityDInput W 2, 1, bothInfinityDInput W 3] := by
   have h := yCoordinateRing_equation_map W (K := BothInfinityDRing W) (bothInfinityDRight W)
-  have hb : (bothInfinityDRight W).comp (algebraMap A (YAffineRing W)) =
+  have hb : (bothInfinityDRight W).comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)) =
       bothInfinityDBase W := by
     ext a
     simp only [bothInfinityDRight, RingHom.comp_apply, bothInfinityPairRight_base]
@@ -240,15 +240,15 @@ def bothInfinitySumRingHom : YAffineRing W →+* BothInfinityRing W :=
   exact AdjoinRoot.lift_root _
 
 @[simp] theorem bothInfinitySumRingHom_base (a : A) :
-    bothInfinitySumRingHom W (algebraMap A (YAffineRing W) a) = bothInfinityBaseMap W a := by
+    bothInfinitySumRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) = bothInfinityBaseMap W a := by
   change AdjoinRoot.lift _ _ (bothInfinityOutput_relation W)
     (AdjoinRoot.of (yPolynomial W) (Polynomial.C a)) = _
   rw [AdjoinRoot.lift_of]
   exact Polynomial.eval₂_C _ _
 
 private def bothInfinityPairInclusion :
-    pullback (Spec.map (CommRingCat.ofHom (algebraMap A (YAffineRing W))))
-        (Spec.map (CommRingCat.ofHom (algebraMap A (YAffineRing W)))) ⟶
+    pullback (Spec.map (CommRingCat.ofHom ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))))
+        (Spec.map (CommRingCat.ofHom ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)))) ⟶
       pullback (structureMorphism W) (structureMorphism W) :=
   pullback.map _ _ _ _ (inputYChartInclusion W) (inputYChartInclusion W)
     (𝟙 (Spec (CommRingCat.of A)))
@@ -341,7 +341,7 @@ def yOriginRingHom : YAffineRing W →+* A :=
   exact AdjoinRoot.lift_root _
 
 @[simp] theorem yOriginRingHom_base (a : A) :
-    yOriginRingHom W (algebraMap A (YAffineRing W) a) = a := by
+    yOriginRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) = a := by
   change AdjoinRoot.lift _ _ (yOrigin_relation W)
     (AdjoinRoot.of (yPolynomial W) (Polynomial.C a)) = _
   rw [AdjoinRoot.lift_of]
@@ -372,7 +372,7 @@ def bothInfinityOriginPairRingHom : BothInfinityPairRing W →+* A :=
 @[simp] theorem bothInfinityOriginPairRingHom_base (a : A) :
     bothInfinityOriginPairRingHom W (algebraMap A (BothInfinityPairRing W) a) = a := by
   change bothInfinityOriginPairRingHom W
-    (bothInfinityPairLeft W (algebraMap A (YAffineRing W) a)) = _
+    (bothInfinityPairLeft W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) = _
   rw [bothInfinityOriginPairRingHom_left, yOriginRingHom_base]
 
 @[simp] theorem bothInfinityOriginPairRingHom_input (i : Fin 4) :
@@ -474,8 +474,8 @@ theorem bothInfinityOriginRingHom_sum :
   · apply Polynomial.ringHom_ext
     · intro a
       change bothInfinityOriginRingHom W
-        (bothInfinitySumRingHom W (algebraMap A (YAffineRing W) a)) =
-          yOriginRingHom W (algebraMap A (YAffineRing W) a)
+        (bothInfinitySumRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) =
+          yOriginRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)
       simp
     · change bothInfinityOriginRingHom W (bothInfinitySumRingHom W (affineU W)) =
         yOriginRingHom W (affineU W)
@@ -491,10 +491,10 @@ def yOriginSection : Spec (CommRingCat.of A) ⟶ projectiveScheme W :=
 @[reassoc] theorem yOriginSection_over :
     yOriginSection W ≫ structureMorphism W = 𝟙 (Spec (CommRingCat.of A)) := by
   simp only [yOriginSection, Category.assoc, inputYChartInclusion_over, ← Spec.map_comp]
-  have h : (yOriginRingHom W).comp (algebraMap A (YAffineRing W)) = RingHom.id A :=
+  have h : (yOriginRingHom W).comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)) = RingHom.id A :=
     RingHom.ext (yOriginRingHom_base W)
   change Spec.map (CommRingCat.ofHom ((yOriginRingHom W).comp
-    (algebraMap A (YAffineRing W)))) = _
+    ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)))) = _
   rw [h]
   exact Spec.map_id _
 

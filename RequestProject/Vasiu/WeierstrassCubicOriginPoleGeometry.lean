@@ -34,7 +34,7 @@ theorem puncturedOriginHomogeneous_base (a : A) :
     (dehomYCubic W (quotientMap W (MvPolynomial.C a))) = _
   rw [dehomYCubic_quotientMap]
   simp only [yDehomogenize, MvPolynomial.eval₂Hom_C, RingHom.comp_apply]
-  change puncturedOriginYMap W (algebraMap A (YAffineRing W) a) = _
+  change puncturedOriginYMap W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) = _
   exact puncturedOriginYMap_base W a
 
 /-- The original affine x and y are attached to the actual Y-chart puncture

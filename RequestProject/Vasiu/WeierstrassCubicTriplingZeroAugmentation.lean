@@ -55,7 +55,7 @@ def targetZeroAugmentation : TargetZeroAlgebra a1 a3 →+* A :=
     (fun _ hx => targetZeroIdeal_le_ker a1 a3 hx)
 
 def targetZeroCoefficients : A →+* TargetZeroAlgebra a1 a3 :=
-  (targetZeroQuotient a1 a3).comp (algebraMap A (YAffineRing (curve a1 a3)))
+  (targetZeroQuotient a1 a3).comp ((algebraMap A (YAffineRing (curve a1 a3)) : A →+* YAffineRing (curve a1 a3)))
 
 /-- On the actual quotient, every function is its constant value at zero. -/
 theorem targetZeroCoefficients_comp_augmentation :
@@ -65,7 +65,7 @@ theorem targetZeroCoefficients_comp_augmentation :
   · apply RingHom.ext
     intro a
     change targetZeroCoefficients a1 a3
-      (yAugmentation (curve a1 a3) (algebraMap A (YAffineRing (curve a1 a3)) a)) = _
+      (yAugmentation (curve a1 a3) ((algebraMap A (YAffineRing (curve a1 a3)) : A →+* YAffineRing (curve a1 a3)) a)) = _
     rw [yAugmentation_base]
     rfl
   · change targetZeroCoefficients a1 a3 (yAugmentation (curve a1 a3) (affineU _)) = _

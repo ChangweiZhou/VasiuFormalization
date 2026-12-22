@@ -18,11 +18,11 @@ variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 
 /-- The actual coefficient of V after collecting the full Y-chart equation. -/
 def originParameterDenominator : YAffineRing W :=
-  1 + algebraMap A (YAffineRing W) W.a₁ * affineU W +
-    algebraMap A (YAffineRing W) W.a₃ * affineV W -
-    algebraMap A (YAffineRing W) W.a₂ * affineU W ^ 2 -
-    algebraMap A (YAffineRing W) W.a₄ * affineU W * affineV W -
-    algebraMap A (YAffineRing W) W.a₆ * affineV W ^ 2
+  1 + (algebraMap A (YAffineRing W) : A →+* YAffineRing W) W.a₁ * affineU W +
+    (algebraMap A (YAffineRing W) : A →+* YAffineRing W) W.a₃ * affineV W -
+    (algebraMap A (YAffineRing W) : A →+* YAffineRing W) W.a₂ * affineU W ^ 2 -
+    (algebraMap A (YAffineRing W) : A →+* YAffineRing W) W.a₄ * affineU W * affineV W -
+    (algebraMap A (YAffineRing W) : A →+* YAffineRing W) W.a₆ * affineV W ^ 2
 
 theorem affineV_mul_originParameterDenominator :
     affineV W * originParameterDenominator W = affineU W ^ 3 := by

@@ -29,7 +29,7 @@ variable {A : Type u} [CommRing A] (W W' : WeierstrassCurve A)
 theorem originParameterAugmentation_surjective :
     Function.Surjective (originParameterAugmentation W) := by
   intro a
-  exact ⟨originParameterMap W (algebraMap A (YAffineRing W) a),
+  exact ⟨originParameterMap W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a),
     originParameterAugmentation_base W a⟩
 
 /-- The open on the source parameter chart that maps into the target parameter chart. -/

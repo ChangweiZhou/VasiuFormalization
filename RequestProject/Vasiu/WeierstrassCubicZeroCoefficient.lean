@@ -27,8 +27,8 @@ private theorem yAugmentation_coefficient :
   · apply Polynomial.ringHom_ext
     · intro a
       change yAugmentation (W.map f)
-          (yAffineCoefficientMap W f (algebraMap A (YAffineRing W) a)) =
-        f (yAugmentation W (algebraMap A (YAffineRing W) a))
+          (yAffineCoefficientMap W f ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) =
+        f (yAugmentation W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a))
       rw [yAffineCoefficientMap_base, yAugmentation_base, yAugmentation_base]
     · change yAugmentation (W.map f) (yAffineCoefficientMap W f (affineU W)) =
         f (yAugmentation W (affineU W))

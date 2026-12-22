@@ -56,7 +56,7 @@ def negationYLift : YAffineRing W →+* R :=
 @[simp] theorem negationYLift_V : negationYLift W b x y hy (affineV W) = y := by
   exact AdjoinRoot.lift_root _
 @[simp] theorem negationYLift_base (a : A) :
-    negationYLift W b x y hy (algebraMap A (YAffineRing W) a) = b a := by
+    negationYLift W b x y hy ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) = b a := by
   change AdjoinRoot.lift _ _ _ (AdjoinRoot.of (yPolynomial W) (Polynomial.C a)) = _
   rw [AdjoinRoot.lift_of]
   exact Polynomial.eval₂_C _ _
@@ -96,8 +96,8 @@ theorem affineNegationRingHom_involutive :
 
 /-- The Y-coordinate of the negated normalized Y-chart point. -/
 def negationYDenominator : YAffineRing W :=
-  -1 - algebraMap A (YAffineRing W) W.a₁ * affineU W -
-    algebraMap A (YAffineRing W) W.a₃ * affineV W
+  -1 - (algebraMap A (YAffineRing W) : A →+* YAffineRing W) W.a₁ * affineU W -
+    (algebraMap A (YAffineRing W) : A →+* YAffineRing W) W.a₃ * affineV W
 
 theorem negationY_cover_span :
     Ideal.span ({affineV W, negationYDenominator W} : Set (YAffineRing W)) = ⊤ := by
@@ -105,7 +105,7 @@ theorem negationY_cover_span :
   let I := Ideal.span ({affineV W, negationYDenominator W} : Set (YAffineRing W))
   have hv : affineV W ∈ I := Ideal.subset_span (by simp)
   have hn : negationYDenominator W ∈ I := Ideal.subset_span (by simp)
-  let a := algebraMap A (YAffineRing W)
+  let a := (algebraMap A (YAffineRing W) : A →+* YAffineRing W)
   let u := affineU W
   let v := affineV W
   let e := 1 - a W.a₁ * u + (a W.a₁)^2 * u^2
@@ -119,7 +119,7 @@ theorem negationY_cover_span :
     linear_combination -h
   have he : 1 = -(negationYDenominator W) * e - v*((a W.a₁)^3*q + a W.a₃*e) := by
     dsimp only [negationYDenominator, e, a, u, v] at *
-    linear_combination -(algebraMap A (YAffineRing W) W.a₁)^3 * hu
+    linear_combination -((algebraMap A (YAffineRing W) : A →+* YAffineRing W) W.a₁)^3 * hu
   rw [he]
   exact I.sub_mem (I.mul_mem_right e (I.neg_mem hn))
     (I.mul_mem_right _ hv)
@@ -129,7 +129,7 @@ private instance negationYRing_commRing : CommRing (NegationYRing W) :=
   inferInstanceAs (CommRing (Localization.Away (negationYDenominator W)))
 def negationYMap : YAffineRing W →+* NegationYRing W := algebraMap _ _
 def negationYBase : A →+* NegationYRing W :=
-  (negationYMap W).comp (algebraMap A (YAffineRing W))
+  (negationYMap W).comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))
 def negationYU : NegationYRing W := negationYMap W (affineU W)
 def negationYV : NegationYRing W := negationYMap W (affineV W)
 def negationYN : NegationYRing W := negationYMap W (negationYDenominator W)
@@ -174,7 +174,7 @@ def negationYOutput : YAffineRing W →+* NegationYRing W :=
 @[simp] theorem negationYOutput_V : negationYOutput W (affineV W) = negationYV W * negationYInv W :=
   negationYLift_V ..
 @[simp] theorem negationYOutput_base (a : A) :
-    negationYOutput W (algebraMap A (YAffineRing W) a) = negationYBase W a :=
+    negationYOutput W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) = negationYBase W a :=
   negationYLift_base ..
 
 theorem negationYOutput_N : negationYOutput W (negationYDenominator W) = negationYInv W := by
@@ -211,9 +211,9 @@ theorem negationYEnd_involutive : (negationYEnd W).comp (negationYEnd W) = RingH
   · apply Polynomial.ringHom_ext
     · intro a
       change negationYEnd W (negationYEnd W (negationYMap W
-        (algebraMap A (YAffineRing W) a))) = negationYBase W a
+        ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a))) = negationYBase W a
       simp only [negationYEnd_map, negationYOutput_base]
-      change negationYEnd W (negationYMap W (algebraMap A (YAffineRing W) a)) = _
+      change negationYEnd W (negationYMap W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) = _
       rw [negationYEnd_map, negationYOutput_base]
     · change negationYEnd W (negationYEnd W (negationYMap W (affineU W))) = negationYU W
       rw [negationYEnd_map, negationYOutput_U, map_mul, negationYEnd_inv]

@@ -77,7 +77,7 @@ pair. Only coefficient equality and the two families of cross minors remain
 to be supplied by the caller's own explicit formulas. -/
 theorem affinePairSum_compare_Y
     (f : SecantPairRing W →+* R) (g : YAffineRing W →+* R)
-    (hb : ∀ a, g (algebraMap A (YAffineRing W) a) =
+    (hb : ∀ a, g ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
       f (algebraMap A (SecantPairRing W) a))
     (hc : ∀ (b : Bool) (i j : Fin 3),
       f (affineAdditionTriple W b i) * normalizedYCoordinates W g j =

@@ -12,7 +12,7 @@ variable {A F : Type u} [CommRing A] [CommRing F] (W : WeierstrassCurve A)
 theorem affineYChart_compare
     (fz : AffineCoordinateRing W →+* F) (fy : YAffineRing W →+* F)
     (hb : ∀ a, fz (algebraMap A (AffineCoordinateRing W) a) =
-      fy (algebraMap A (YAffineRing W) a))
+      fy ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a))
     (hx : fz (affineX W) * fy (affineV W) = fy (affineU W))
     (hy : fz (affineY W) * fy (affineV W) = 1) :
     Spec.map (CommRingCat.ofHom fz) ≫ affineChartInclusion W =
@@ -23,7 +23,7 @@ theorem affineYChart_compare
     fin_cases i <;>
       simp [φ, coord, dehomYCubic_quotientMap, yDehomogenize, affineU, affineV]
   have hbase (a : A) : φ (quotientMap W (MvPolynomial.C a)) =
-      fy (algebraMap A (YAffineRing W) a) := by
+      fy ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) := by
     change fy (dehomYCubic W (quotientMap W (MvPolynomial.C a))) = _
     rw [dehomYCubic_quotientMap]
     simp only [yDehomogenize, MvPolynomial.eval₂Hom_C, RingHom.comp_apply]

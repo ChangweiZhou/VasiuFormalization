@@ -16,7 +16,7 @@ open scoped Polynomial.Bivariate
 
 -- Mathlib v4.31: the direct quotient `Semiring` instance does not unify with the one
 -- through `CommRing` in the ring maps below, so use only the `CommRing` path here.
-attribute [-instance] Ideal.Quotient.semiring
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
 
 universe u
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
@@ -108,7 +108,7 @@ def yRatio (i : Fin 3) : YChartRing W :=
 
 /-- The coefficient map in dehomogenization is the original coefficient map. -/
 @[simp] theorem yChartToAffine_base (a : A) :
-    yChartToAffine W (yChartBaseMap W a) = @algebraMap A (YAffineRing W) _ (inferInstanceAs (Semiring (YAffineRing W))) (Ideal.Quotient.algebra A) a := by
+    yChartToAffine W (yChartBaseMap W a) = (algebraMap A (YAffineRing W) : A →+* YAffineRing W) a := by
   change yChartToAffine W
     (HomogeneousLocalization.Away.mk (degree W) (y_mem_degree W) 0
       (quotientMap W (C a))

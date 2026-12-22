@@ -26,7 +26,7 @@ def negativeKernelYEvaluation : YAffineRing (sourceCurve a b) →+* K :=
   negationYLift (sourceCurve a b) (RingHom.id K) 0 (-b⁻¹) (negativeKernel_yEquation a b)
 
 @[simp] theorem negativeKernelYEvaluation_base (r : K) :
-    negativeKernelYEvaluation a b (algebraMap K (YAffineRing (sourceCurve a b)) r) = r :=
+    negativeKernelYEvaluation a b ((algebraMap K (YAffineRing (sourceCurve a b)) : K →+* YAffineRing (sourceCurve a b)) r) = r :=
   negationYLift_base _ _ _ _ (negativeKernel_yEquation a b) r
 @[simp] theorem negativeKernelYEvaluation_U :
     negativeKernelYEvaluation a b (affineU (sourceCurve a b)) = 0 :=
@@ -67,11 +67,11 @@ theorem negativeKernelEvaluation_target :
   · apply Polynomial.ringHom_ext
     · intro r
       change negativeKernelEvaluation a b (localizedOriginMap a b
-        (algebraMap K (YAffineRing (targetCurve a b)) r)) =
-          yOriginRingHom (targetCurve a b) (algebraMap K (YAffineRing (targetCurve a b)) r)
+        ((algebraMap K (YAffineRing (targetCurve a b)) : K →+* YAffineRing (targetCurve a b)) r)) =
+          yOriginRingHom (targetCurve a b) ((algebraMap K (YAffineRing (targetCurve a b)) : K →+* YAffineRing (targetCurve a b)) r)
       rw [(localizedOriginMap a b).commutes]
       change negativeKernelEvaluation a b (originLocalizationMap a b
-        (algebraMap K (YAffineRing (sourceCurve a b)) r)) = _
+        ((algebraMap K (YAffineRing (sourceCurve a b)) : K →+* YAffineRing (sourceCurve a b)) r)) = _
       rw [negativeKernelEvaluation_map, negativeKernelYEvaluation_base, yOriginRingHom_base]
     · change negativeKernelEvaluation a b (localizedOriginMap a b (affineU (targetCurve a b))) =
         yOriginRingHom (targetCurve a b) (affineU (targetCurve a b))

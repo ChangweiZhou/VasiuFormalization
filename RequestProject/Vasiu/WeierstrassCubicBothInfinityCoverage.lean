@@ -71,10 +71,10 @@ theorem bothInfinityOriginPairRingHom_universal {K : Type*} [CommRing K]
     apply AdjoinRoot.ringHom_ext
     · apply Polynomial.ringHom_ext
       · intro a
-        change f (bothInfinityPairLeft W (algebraMap A (YAffineRing W) a)) =
+        change f (bothInfinityPairLeft W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) =
           f (algebraMap A (BothInfinityPairRing W)
             (bothInfinityOriginPairRingHom W
-              (bothInfinityPairLeft W (algebraMap A (YAffineRing W) a))))
+              (bothInfinityPairLeft W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a))))
         rw [bothInfinityPairLeft_base, bothInfinityOriginPairRingHom_base]
       · change f (bothInfinityInput W 0) =
           f (algebraMap A (BothInfinityPairRing W)
@@ -90,10 +90,10 @@ theorem bothInfinityOriginPairRingHom_universal {K : Type*} [CommRing K]
     apply AdjoinRoot.ringHom_ext
     · apply Polynomial.ringHom_ext
       · intro a
-        change f (bothInfinityPairRight W (algebraMap A (YAffineRing W) a)) =
+        change f (bothInfinityPairRight W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) =
           f (algebraMap A (BothInfinityPairRing W)
             (bothInfinityOriginPairRingHom W
-              (bothInfinityPairRight W (algebraMap A (YAffineRing W) a))))
+              (bothInfinityPairRight W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a))))
         rw [bothInfinityPairRight_base, bothInfinityOriginPairRingHom_base]
       · change f (bothInfinityInput W 2) =
           f (algebraMap A (BothInfinityPairRing W)

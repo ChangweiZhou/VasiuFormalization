@@ -24,9 +24,15 @@ open WeierstrassCubic
 universe u
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
+
+
 @[simp] theorem yQuotientMap_C_C (a : A) :
     yQuotientMap W (Polynomial.C (Polynomial.C a)) =
-      algebraMap A (YAffineRing W) a := by
+      (algebraMap A (YAffineRing W) : A →+* YAffineRing W) a := by
   simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using!
     (Ideal.Quotient.mkₐ A (yIdeal W)).commutes a
 
@@ -40,10 +46,10 @@ def yPartial (i : Fin 2) : YAffineRing W :=
 private theorem yQuotient_dehom_eval (p : PolynomialRing (A := A)) :
     yQuotientMap W (yDehomogenize p) =
       MvPolynomial.eval ![affineU W, 1, affineV W]
-        (MvPolynomial.map (algebraMap A (YAffineRing W)) p) := by
+        (MvPolynomial.map ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)) p) := by
   rw [MvPolynomial.eval_map]
   have hc : (yQuotientMap W).comp (Polynomial.C.comp Polynomial.C) =
-      algebraMap A (YAffineRing W) := by
+      (algebraMap A (YAffineRing W) : A →+* YAffineRing W) := by
     apply RingHom.ext
     intro a
     exact yQuotientMap_C_C W a
@@ -62,7 +68,7 @@ private theorem yQuotient_dehom_eval (p : PolynomialRing (A := A)) :
   rfl
 
 private theorem y_equation :
-    (W.map (algebraMap A (YAffineRing W))).toProjective.Equation
+    (W.map ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))).toProjective.Equation
       ![affineU W, 1, affineV W] := by
   rw [WeierstrassCurve.Projective.Equation,
     WeierstrassCurve.Projective.map_polynomial, ← yQuotient_dehom_eval]
@@ -71,33 +77,33 @@ private theorem y_equation :
 
 private theorem y_partial_zero :
     MvPolynomial.eval ![affineU W, 1, affineV W]
-      (W.map (algebraMap A (YAffineRing W))).toProjective.polynomialX = yPartial W 0 := by
+      (W.map ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))).toProjective.polynomialX = yPartial W 0 := by
   rw [WeierstrassCurve.Projective.map_polynomialX, ← yQuotient_dehom_eval]
   rfl
 
 private theorem y_partial_one :
     MvPolynomial.eval ![affineU W, 1, affineV W]
-      (W.map (algebraMap A (YAffineRing W))).toProjective.polynomialZ = yPartial W 1 := by
+      (W.map ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))).toProjective.polynomialZ = yPartial W 1 := by
   rw [WeierstrassCurve.Projective.map_polynomialZ, ← yQuotient_dehom_eval]
   rfl
 
 theorem universal_yPartial_zero (R : Type) [CommRing R] :
     yPartial (StandardModularIntegralLevelThree.universalCurve R) 0 =
-      algebraMap _ _ (StandardModularIntegralLevelThree.a1Coord R) *
+      (algebraMap (StandardModularIntegralLevelThree.CoordinateRing R) (YAffineRing (StandardModularIntegralLevelThree.universalCurve R)) : StandardModularIntegralLevelThree.CoordinateRing R →+* YAffineRing (StandardModularIntegralLevelThree.universalCurve R)) (StandardModularIntegralLevelThree.a1Coord R) *
         affineV (StandardModularIntegralLevelThree.universalCurve R) -
       3 * affineU (StandardModularIntegralLevelThree.universalCurve R) ^ 2 := by
   rw [← y_partial_zero, WeierstrassCurve.Projective.eval_polynomialX]
-  simp [StandardModularIntegralLevelThree.universalCurve, WeierstrassCurve.map]
+  simp [StandardModularIntegralLevelThree.universalCurve, WeierstrassCurve.map, RingHom.map_zero, RingHom.map_one]
   ring
 
 theorem universal_yPartial_one (R : Type) [CommRing R] :
     yPartial (StandardModularIntegralLevelThree.universalCurve R) 1 =
-      1 + algebraMap _ _ (StandardModularIntegralLevelThree.a1Coord R) *
+      1 + (algebraMap (StandardModularIntegralLevelThree.CoordinateRing R) (YAffineRing (StandardModularIntegralLevelThree.universalCurve R)) : StandardModularIntegralLevelThree.CoordinateRing R →+* YAffineRing (StandardModularIntegralLevelThree.universalCurve R)) (StandardModularIntegralLevelThree.a1Coord R) *
         affineU (StandardModularIntegralLevelThree.universalCurve R) +
-      2 * algebraMap _ _ (StandardModularIntegralLevelThree.a3Coord R) *
+      2 * (algebraMap (StandardModularIntegralLevelThree.CoordinateRing R) (YAffineRing (StandardModularIntegralLevelThree.universalCurve R)) : StandardModularIntegralLevelThree.CoordinateRing R →+* YAffineRing (StandardModularIntegralLevelThree.universalCurve R)) (StandardModularIntegralLevelThree.a3Coord R) *
         affineV (StandardModularIntegralLevelThree.universalCurve R) := by
   rw [← y_partial_one, WeierstrassCurve.Projective.eval_polynomialZ]
-  simp [StandardModularIntegralLevelThree.universalCurve, WeierstrassCurve.map]
+  simp [StandardModularIntegralLevelThree.universalCurve, WeierstrassCurve.map, RingHom.map_zero, RingHom.map_one]
   ring
 
 /-- No maximal quotient of the actual Y-chart can kill both partial derivatives. -/
@@ -110,7 +116,7 @@ theorem yPartials_span_eq_top [W.IsElliptic] :
   let Q := YAffineRing W ⧸ M
   letI : Field Q := Ideal.Quotient.field M
   let q : YAffineRing W →+* Q := Ideal.Quotient.mk M
-  let V := (W.map (algebraMap A (YAffineRing W))).map q
+  let V := (W.map ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))).map q
   let P : Fin 3 → Q := q ∘ ![affineU W, 1, affineV W]
   have hPy : P 1 = 1 := by simp [P]
   have heq : V.toProjective.Equation P := (y_equation W).map q
@@ -210,7 +216,7 @@ theorem yPartial_smooth (i : Fin 2) :
 theorem yAffineRing_smooth [W.IsElliptic] : Algebra.Smooth A (YAffineRing W) := by
   rw [← RingHom.smooth_algebraMap]
   apply RingHom.Smooth.ofLocalizationSpanTarget
-    (algebraMap A (YAffineRing W))
+    ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))
     ({yPartial W 0, yPartial W 1} : Set (YAffineRing W))
     (yPartials_span_eq_top W)
   rintro ⟨r, hr⟩
@@ -249,7 +255,7 @@ theorem yPartial_standardSmoothOfRelativeDimension (i : Fin 2) :
 /-- The derivative opens certify relative dimension one for the genuine chart. -/
 theorem yAffineRing_locally_standardSmoothOfRelativeDimension [W.IsElliptic] :
     RingHom.Locally (RingHom.IsStandardSmoothOfRelativeDimension 1)
-      (algebraMap A (YAffineRing W)) := by
+      ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)) := by
   refine ⟨{yPartial W 0, yPartial W 1}, yPartials_span_eq_top W, ?_⟩
   intro r hr
   simp only [Set.mem_insert_iff, Set.mem_singleton_iff] at hr

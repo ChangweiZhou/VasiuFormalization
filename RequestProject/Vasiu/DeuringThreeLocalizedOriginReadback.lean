@@ -31,12 +31,12 @@ theorem originEvaluation_target :
   · apply Polynomial.ringHom_ext
     · intro r
       change originEvaluation a b (localizedOriginMap a b
-        (algebraMap R (YAffineRing (targetCurve a b)) r)) =
-          yOriginRingHom (targetCurve a b) (algebraMap R (YAffineRing (targetCurve a b)) r)
+        ((algebraMap R (YAffineRing (targetCurve a b)) : R →+* YAffineRing (targetCurve a b)) r)) =
+          yOriginRingHom (targetCurve a b) ((algebraMap R (YAffineRing (targetCurve a b)) : R →+* YAffineRing (targetCurve a b)) r)
       rw [(localizedOriginMap a b).commutes]
       change originEvaluation a b (originLocalizationMap a b
-        (algebraMap R (YAffineRing (sourceCurve a b)) r)) =
-          yOriginRingHom (targetCurve a b) (algebraMap R (YAffineRing (targetCurve a b)) r)
+        ((algebraMap R (YAffineRing (sourceCurve a b)) : R →+* YAffineRing (sourceCurve a b)) r)) =
+          yOriginRingHom (targetCurve a b) ((algebraMap R (YAffineRing (targetCurve a b)) : R →+* YAffineRing (targetCurve a b)) r)
       rw [originEvaluation_map, yOriginRingHom_base, yOriginRingHom_base]
     · change originEvaluation a b (localizedOriginMap a b (affineU (targetCurve a b))) =
         yOriginRingHom (targetCurve a b) (affineU (targetCurve a b))

@@ -20,6 +20,10 @@ namespace VasiuICM.WeierstrassCubicYChart
 
 open CategoryTheory Limits Polynomial
 
+-- Mathlib v4.31: the direct quotient `Semiring` instance does not unify with the one
+-- through `CommRing` that `CommRingCat.ofHom` expects, so use only the `CommRing` path here.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
 universe u
 variable {A B : Type u} [CommRing A] [CommRing B]
 variable (W : WeierstrassCurve A) (f : A →+* B)
@@ -37,8 +41,8 @@ def yAffineCoefficientMap : YAffineRing W →+* YAffineRing (W.map f) :=
 
 /-- The original base maps commute with the actual coefficient map. -/
 @[simp] theorem yAffineCoefficientMap_base (a : A) :
-    yAffineCoefficientMap W f (algebraMap A (YAffineRing W) a) =
-      algebraMap B (YAffineRing (W.map f)) (f a) := by
+    yAffineCoefficientMap W f ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
+      (algebraMap B (YAffineRing (W.map f)) : B →+* YAffineRing (W.map f)) (f a) := by
   change AdjoinRoot.map (Polynomial.mapRingHom f) (yPolynomial W)
       (yPolynomial (W.map f)) _
       (AdjoinRoot.of (yPolynomial W) (Polynomial.C a)) =
@@ -75,8 +79,8 @@ private theorem yPolynomialCoefficient_isPushout :
 /-- The original Y-chart affine quotient is the coefficient pushout. -/
 theorem yAffineCoefficient_isPushout :
     IsPushout (CommRingCat.ofHom f)
-      (CommRingCat.ofHom (algebraMap A (YAffineRing W)))
-      (CommRingCat.ofHom (algebraMap B (YAffineRing (W.map f))))
+      (CommRingCat.ofHom ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)))
+      (CommRingCat.ofHom ((algebraMap B (YAffineRing (W.map f)) : B →+* YAffineRing (W.map f))))
       (CommRingCat.ofHom (yAffineCoefficientMap W f)) := by
   have hroot := AlgebraicBaseChange.adjoinRoot_coefficient_isPushout
     (Polynomial.mapRingHom f) (yPolynomial W) (yPolynomial (W.map f))

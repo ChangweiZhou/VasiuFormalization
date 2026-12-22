@@ -31,7 +31,7 @@ theorem inputInfinityOverlapHomogeneous_base (a : A) :
     (dehomYCubic W (quotientMap W (MvPolynomial.C a))) = _
   rw [dehomYCubic_quotientMap]
   simp only [yDehomogenize, MvPolynomial.eval₂Hom_C, RingHom.comp_apply]
-  change inputInfinityOverlapLeft W (algebraMap A (YAffineRing W) a) = _
+  change inputInfinityOverlapLeft W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) = _
   exact inputInfinityOverlapLeft_base W a
 
 /-- Normalizing the first input by v agrees as a morphism into the original

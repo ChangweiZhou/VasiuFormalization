@@ -16,7 +16,7 @@ def originDenominator : YAffineRing (sourceCurve a b) :=
 abbrev LocalizedOrigin := Localization.Away (originDenominator a b)
 def originLocalizationMap : YAffineRing (sourceCurve a b) →+* LocalizedOrigin a b := algebraMap _ _
 def originLocalizedBase : R →+* LocalizedOrigin a b :=
-  (originLocalizationMap a b).comp (algebraMap R (YAffineRing (sourceCurve a b)))
+  (originLocalizationMap a b).comp ((algebraMap R (YAffineRing (sourceCurve a b)) : R →+* YAffineRing (sourceCurve a b)))
 instance originLocalizedAlgebra : Algebra R (LocalizedOrigin a b) := (originLocalizedBase a b).toAlgebra
 
 def originLocalizedU : LocalizedOrigin a b := originLocalizationMap a b (affineU (sourceCurve a b))
@@ -31,8 +31,8 @@ theorem originLocalized_inverse :
       originH (originLocalizedBase a b a) (originLocalizedBase a b b)
         (originLocalizedU a b) (originLocalizedV a b) := by
     exact map_originH (originLocalizationMap a b)
-      (algebraMap R (YAffineRing (sourceCurve a b)) a)
-      (algebraMap R (YAffineRing (sourceCurve a b)) b)
+      ((algebraMap R (YAffineRing (sourceCurve a b)) : R →+* YAffineRing (sourceCurve a b)) a)
+      ((algebraMap R (YAffineRing (sourceCurve a b)) : R →+* YAffineRing (sourceCurve a b)) b)
       (affineU (sourceCurve a b)) (affineV (sourceCurve a b))
   rw [← hh]
   exact IsLocalization.Away.mul_invSelf (S := LocalizedOrigin a b) _

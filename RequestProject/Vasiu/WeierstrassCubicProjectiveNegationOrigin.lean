@@ -32,7 +32,7 @@ theorem negationOriginRingHom_output :
   · apply Polynomial.ringHom_ext
     · intro a
       change negationOriginRingHom W (negationYOutput W
-        (algebraMap A (YAffineRing W) a)) = _
+        ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) = _
       rw [negationYOutput_base]
       exact negationOriginRingHom_map W _
     · change negationOriginRingHom W (negationYOutput W (affineU W)) = yOriginRingHom W (affineU W)

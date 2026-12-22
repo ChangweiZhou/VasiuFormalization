@@ -27,11 +27,11 @@ theorem bothInfinitySumRingHom_compare_swap {R : Type u} [CommRing R]
   have hb : fD.comp (bothInfinityDBase W) = gD.comp (bothInfinityDBase W) := by
     apply RingHom.ext
     intro a
-    have h := RingHom.congr_fun hl (algebraMap A (YAffineRing W) a)
+    have h := RingHom.congr_fun hl ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)
     change f (bothInfinityToRing W (bothInfinityPairLeft W
-      (algebraMap A (YAffineRing W) a))) =
+      ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a))) =
       g (bothInfinityToRing W (bothInfinityPairRight W
-        (algebraMap A (YAffineRing W) a))) at h
+        ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a))) at h
     simp only [bothInfinityPairLeft_base, bothInfinityPairRight_base] at h
     exact h
   have hu : fD (bothInfinityDInput W 0) = gD (bothInfinityDInput W 2) :=
@@ -84,8 +84,8 @@ theorem bothInfinitySumRingHom_compare_swap {R : Type u} [CommRing R]
   apply AdjoinRoot.ringHom_ext
   · apply Polynomial.ringHom_ext
     · intro a
-      change f (bothInfinitySumRingHom W (algebraMap A (YAffineRing W) a)) =
-        g (bothInfinitySumRingHom W (algebraMap A (YAffineRing W) a))
+      change f (bothInfinitySumRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) =
+        g (bothInfinitySumRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a))
       rw [bothInfinitySumRingHom_base]
       exact RingHom.congr_fun hb a
     · change f (bothInfinitySumRingHom W (affineU W)) = g (bothInfinitySumRingHom W (affineU W))

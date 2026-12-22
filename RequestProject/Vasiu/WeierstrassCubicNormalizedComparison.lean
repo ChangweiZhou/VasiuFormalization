@@ -21,8 +21,8 @@ theorem normalizedYY_compare
     (hs : P 1 * s = 1) (ht : Q 1 * t = 1)
     (hc : ∀ i j, P i * Q j = P j * Q i)
     (f g : YAffineRing W →+* R)
-    (hb : ∀ a, f (algebraMap A (YAffineRing W) a) =
-      g (algebraMap A (YAffineRing W) a))
+    (hb : ∀ a, f ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
+      g ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a))
     (fx : f (affineU W) = P 0 * s) (fz : f (affineV W) = P 2 * s)
     (gx : g (affineU W) = Q 0 * t) (gz : g (affineV W) = Q 2 * t) :
     Spec.map (CommRingCat.ofHom f) ≫
@@ -101,7 +101,7 @@ theorem normalizedYZ_compare
     (hs : P 1 * s = 1) (ht : Q 2 * t = 1)
     (hc : ∀ i j, P i * Q j = P j * Q i)
     (f : YAffineRing W →+* R) (g : AffineCoordinateRing W →+* R)
-    (hb : ∀ a, f (algebraMap A (YAffineRing W) a) =
+    (hb : ∀ a, f ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
       g (algebraMap A (AffineCoordinateRing W) a))
     (fx : f (affineU W) = P 0 * s) (fz : f (affineV W) = P 2 * s)
     (gx : g (affineX W) = Q 0 * t) (gy : g (affineY W) = Q 1 * t) :

@@ -18,8 +18,8 @@ universe u
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 
 private def coverageYYPairMap :
-    pullback (Spec.map (CommRingCat.ofHom (algebraMap A (YAffineRing W))))
-        (Spec.map (CommRingCat.ofHom (algebraMap A (YAffineRing W)))) ⟶
+    pullback (Spec.map (CommRingCat.ofHom ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))))
+        (Spec.map (CommRingCat.ofHom ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)))) ⟶
       pullback (structureMorphism W) (structureMorphism W) :=
   pullback.map _ _ _ _ (inputYChartInclusion W) (inputYChartInclusion W)
     (𝟙 (Spec (CommRingCat.of A)))
@@ -40,8 +40,8 @@ theorem bothInfinityPairOpenInclusion_opensRange :
   rw [Scheme.Hom.opensRange_comp_of_isIso]
   apply SetLike.coe_injective
   exact Scheme.Pullback.range_map
-    (Spec.map (CommRingCat.ofHom (algebraMap A (YAffineRing W))))
-    (Spec.map (CommRingCat.ofHom (algebraMap A (YAffineRing W))))
+    (Spec.map (CommRingCat.ofHom ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))))
+    (Spec.map (CommRingCat.ofHom ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))))
     (structureMorphism W) (structureMorphism W)
     (inputYChartInclusion W) (inputYChartInclusion W) (𝟙 (Spec (CommRingCat.of A)))
     (by simpa only [Category.comp_id] using! (inputYChartInclusion_over W).symm)

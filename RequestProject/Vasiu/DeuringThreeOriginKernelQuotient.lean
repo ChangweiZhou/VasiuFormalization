@@ -60,12 +60,12 @@ def negativeOriginKernelEvaluation : OriginKernelQuotient a b →+* K :=
 @[simp] theorem originKernelEvaluation_base (r : K) :
     originKernelEvaluation a b (originKernelBase a b r) = r := by
   change originEvaluation a b (originLocalizationMap a b
-    (algebraMap K (YAffineRing (sourceCurve a b)) r)) = r
+    ((algebraMap K (YAffineRing (sourceCurve a b)) : K →+* YAffineRing (sourceCurve a b)) r)) = r
   rw [originEvaluation_map, yOriginRingHom_base]
 @[simp] theorem negativeOriginKernelEvaluation_base (r : K) :
     negativeOriginKernelEvaluation a b (originKernelBase a b r) = r := by
   change negativeKernelEvaluation a b (originLocalizationMap a b
-    (algebraMap K (YAffineRing (sourceCurve a b)) r)) = r
+    ((algebraMap K (YAffineRing (sourceCurve a b)) : K →+* YAffineRing (sourceCurve a b)) r)) = r
   rw [negativeKernelEvaluation_map, negativeKernelYEvaluation_base]
 @[simp] theorem originKernelEvaluation_V :
     originKernelEvaluation a b (originKernelV a b) = 0 := by

@@ -23,7 +23,7 @@ def targetZeroPullbackQuotient : S →+* TargetZeroPullbackRing a1 a3 θ :=
 
 def targetZeroPullbackBase : A →+* TargetZeroPullbackRing a1 a3 θ :=
   (targetZeroPullbackQuotient a1 a3 θ).comp
-    (θ.comp (algebraMap A (YAffineRing (curve a1 a3))))
+    (θ.comp ((algebraMap A (YAffineRing (curve a1 a3)) : A →+* YAffineRing (curve a1 a3))))
 
 /-- The square uses the actual coefficient section of the target augmentation. -/
 theorem targetZeroPullback_condition :
@@ -32,7 +32,7 @@ theorem targetZeroPullback_condition :
   apply triplingY_ringHom_ext a1 a3
   · ext a
     change _ = targetZeroPullbackBase a1 a3 θ
-      (yAugmentation (curve a1 a3) (algebraMap A (YAffineRing (curve a1 a3)) a))
+      (yAugmentation (curve a1 a3) ((algebraMap A (YAffineRing (curve a1 a3)) : A →+* YAffineRing (curve a1 a3)) a))
     rw [yAugmentation_base]
     rfl
   · change targetZeroPullbackQuotient a1 a3 θ (θ (affineU _)) =
@@ -75,11 +75,11 @@ theorem targetZeroPullback_isPushout :
   · ext b
     rfl
   · ext a
-    change s.inl (θ (algebraMap A (YAffineRing (curve a1 a3)) a)) = s.inr a
+    change s.inl (θ ((algebraMap A (YAffineRing (curve a1 a3)) : A →+* YAffineRing (curve a1 a3)) a)) = s.inr a
     have hw := DFunLike.congr_fun (congrArg CommRingCat.Hom.hom s.condition)
-      (algebraMap A (YAffineRing (curve a1 a3)) a)
-    change s.inl (θ (algebraMap A (YAffineRing (curve a1 a3)) a)) =
-      s.inr (yAugmentation (curve a1 a3) (algebraMap A (YAffineRing (curve a1 a3)) a)) at hw
+      ((algebraMap A (YAffineRing (curve a1 a3)) : A →+* YAffineRing (curve a1 a3)) a)
+    change s.inl (θ ((algebraMap A (YAffineRing (curve a1 a3)) : A →+* YAffineRing (curve a1 a3)) a)) =
+      s.inr (yAugmentation (curve a1 a3) ((algebraMap A (YAffineRing (curve a1 a3)) : A →+* YAffineRing (curve a1 a3)) a)) at hw
     rwa [yAugmentation_base] at hw
   · intro h hleft _
     apply CommRingCat.hom_ext

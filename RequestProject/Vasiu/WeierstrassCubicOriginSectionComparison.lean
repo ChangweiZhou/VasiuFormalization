@@ -17,8 +17,8 @@ theorem yOriginRingHom_eq_yAugmentation : yOriginRingHom W = yAugmentation W := 
   apply AdjoinRoot.ringHom_ext
   · apply Polynomial.ringHom_ext
     · intro a
-      change yOriginRingHom W (algebraMap A (YAffineRing W) a) =
-        yAugmentation W (algebraMap A (YAffineRing W) a)
+      change yOriginRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
+        yAugmentation W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)
       rw [yOriginRingHom_base, yAugmentation_base]
     · change yOriginRingHom W (affineU W) = yAugmentation W (affineU W)
       rw [yOriginRingHom_U, yAugmentation_affineU]

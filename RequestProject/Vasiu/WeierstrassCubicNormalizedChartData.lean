@@ -23,7 +23,7 @@ instance (b : Bool) : CommRing (normalizedChartRing W b) := by
 def normalizedChartBase (b : Bool) : A →+* normalizedChartRing W b :=
   match b with
   | false => algebraMap A (AffineCoordinateRing W)
-  | true => algebraMap A (YAffineRing W)
+  | true => (algebraMap A (YAffineRing W) : A →+* YAffineRing W)
 
 def normalizedChartCoord : (b : Bool) → Fin 3 → normalizedChartRing W b
   | false => ![affineX W, affineY W, 1]

@@ -25,8 +25,8 @@ theorem bothInfinity_inverse_output_ringHom {R : Type u} [CommRing R]
   have hb : b = g.comp (negationYBase W) := by
     apply RingHom.ext
     intro a
-    have he := RingHom.congr_fun hleft (algebraMap A (YAffineRing W) a)
-    change fD (bothInfinityDInputLeft W (algebraMap A (YAffineRing W) a)) = _ at he
+    have he := RingHom.congr_fun hleft ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)
+    change fD (bothInfinityDInputLeft W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) = _ at he
     rw [bothInfinityDInputLeft_base] at he
     exact he
   have hu0 : u = g (negationYU W) := RingHom.congr_fun hleft (affineU W)
@@ -74,8 +74,8 @@ theorem bothInfinity_inverse_output_ringHom {R : Type u} [CommRing R]
   apply AdjoinRoot.ringHom_ext
   · apply Polynomial.ringHom_ext
     · intro a
-      change f (bothInfinitySumRingHom W (algebraMap A (YAffineRing W) a)) =
-        f (bothInfinityBaseMap W (yOriginRingHom W (algebraMap A (YAffineRing W) a)))
+      change f (bothInfinitySumRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) =
+        f (bothInfinityBaseMap W (yOriginRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)))
       rw [bothInfinitySumRingHom_base, yOriginRingHom_base]
     · change f (bothInfinitySumRingHom W (affineU W)) = _
       rw [bothInfinitySumRingHom_U, bothInfinityOutput, map_mul]

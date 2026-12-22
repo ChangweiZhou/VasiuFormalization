@@ -70,7 +70,7 @@ theorem coeff_mul_affineX_hasOriginPoleNear_one_iff (a : A) :
     have he : puncturedOriginAffine W
         (algebraMap A (AffineCoordinateRing W) a * affineX W) * puncturedOriginU W ^ 2 =
         puncturedOriginMap W
-          (originParameterMap W (algebraMap A (YAffineRing W) a) * originParameterD W) := by
+          (originParameterMap W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) * originParameterD W) := by
       rw [map_mul, puncturedOriginAffine_base, mul_assoc,
         puncturedOriginAffine_X_mul_U_sq, map_mul]
       rfl
@@ -89,7 +89,7 @@ theorem coeff_mul_affineY_hasOriginPoleNear_two_iff (a : A) :
     have he : puncturedOriginAffine W
         (algebraMap A (AffineCoordinateRing W) a * affineY W) * puncturedOriginU W ^ 3 =
         puncturedOriginMap W
-          (originParameterMap W (algebraMap A (YAffineRing W) a) * originParameterD W) := by
+          (originParameterMap W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) * originParameterD W) := by
       rw [map_mul, puncturedOriginAffine_base, mul_assoc,
         puncturedOriginAffine_Y_mul_U_cube, map_mul]
       rfl

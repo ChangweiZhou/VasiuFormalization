@@ -94,7 +94,7 @@ private theorem clearedYRingHom_V (P : Fin 3 → SecantPairRing W)
 
 private theorem clearedYRingHom_base (P : Fin 3 → SecantPairRing W)
     (hP : (W.map (algebraMap A (SecantPairRing W))).toProjective.Equation P) (a : A) :
-    clearedYRingHom W P hP (algebraMap A (YAffineRing W) a) =
+    clearedYRingHom W P hP ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
       clearedYBaseMap W P a := by
   change AdjoinRoot.lift _ _ (clearedY_relation W P hP)
     (AdjoinRoot.of (yPolynomial W) (Polynomial.C a)) = clearedYBaseMap W P a
@@ -223,7 +223,7 @@ def clearedTangentYRingHom : YAffineRing W →+* ClearedTangentYRing W :=
   clearedYRingHom_V W (clearedSecantCoordinates W) (clearedSecantCoordinates_equation W)
 
 @[simp] theorem clearedSecantYRingHom_base (a : A) :
-    clearedSecantYRingHom W (algebraMap A (YAffineRing W) a) = clearedSecantYBaseMap W a :=
+    clearedSecantYRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) = clearedSecantYBaseMap W a :=
   clearedYRingHom_base W (clearedSecantCoordinates W) (clearedSecantCoordinates_equation W) a
 
 @[simp] theorem clearedTangentYRingHom_U :
@@ -235,7 +235,7 @@ def clearedTangentYRingHom : YAffineRing W →+* ClearedTangentYRing W :=
   clearedYRingHom_V W (clearedTangentCoordinates W) (clearedTangentCoordinates_equation W)
 
 @[simp] theorem clearedTangentYRingHom_base (a : A) :
-    clearedTangentYRingHom W (algebraMap A (YAffineRing W) a) = clearedTangentYBaseMap W a :=
+    clearedTangentYRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) = clearedTangentYBaseMap W a :=
   clearedYRingHom_base W (clearedTangentCoordinates W) (clearedTangentCoordinates_equation W) a
 
 def clearedSecantYScheme : Scheme := Spec (CommRingCat.of (ClearedSecantYRing W))

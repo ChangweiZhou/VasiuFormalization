@@ -47,8 +47,8 @@ theorem yOriginRingHom_coefficient :
   · apply Polynomial.ringHom_ext
     · intro a
       change yOriginRingHom (W.map f)
-        (yAffineCoefficientMap W f (algebraMap A (YAffineRing W) a)) =
-          f (yOriginRingHom W (algebraMap A (YAffineRing W) a))
+        (yAffineCoefficientMap W f ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) =
+          f (yOriginRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a))
       simp only [yAffineCoefficientMap_base, yOriginRingHom_base]
     · change yOriginRingHom (W.map f) (yAffineCoefficientMap W f (affineU W)) =
         f (yOriginRingHom W (affineU W))

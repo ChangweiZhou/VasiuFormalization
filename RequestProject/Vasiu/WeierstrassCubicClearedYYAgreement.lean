@@ -141,9 +141,9 @@ theorem clearedSecantTangentYYOverlap_sumRingHom :
   · apply Polynomial.ringHom_ext
     · intro a
       change clearedSecantTangentYYOverlapFromSecant W
-          (clearedSecantYRingHom W (algebraMap A (YAffineRing W) a)) =
+          (clearedSecantYRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) =
         clearedSecantTangentYYOverlapFromTangent W
-          (clearedTangentYRingHom W (algebraMap A (YAffineRing W) a))
+          (clearedTangentYRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a))
       simp only [clearedSecantYRingHom_base, clearedTangentYRingHom_base,
         clearedSecantYBaseMap, clearedTangentYBaseMap, RingHom.comp_apply,
         clearedSecantTangentYYOverlapFromSecant_pair,

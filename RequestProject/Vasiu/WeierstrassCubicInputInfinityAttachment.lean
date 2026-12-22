@@ -54,7 +54,7 @@ private instance attachmentAffinePairMap_isOpenImmersion :
   infer_instance
 
 private def attachmentMixedPairMap :
-    pullback (Spec.map (CommRingCat.ofHom (algebraMap A (YAffineRing W))))
+    pullback (Spec.map (CommRingCat.ofHom ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))))
         (Spec.map (CommRingCat.ofHom (algebraMap A (AffineCoordinateRing W)))) ⟶
       pullback (structureMorphism W) (structureMorphism W) :=
   pullback.map _ _ _ _ (inputYChartInclusion W) (affineChartInclusion W)
@@ -96,7 +96,7 @@ theorem inputInfinityPairOpenInclusion_opensRange :
   rw [Scheme.Hom.opensRange_comp_of_isIso]
   apply SetLike.coe_injective
   exact Scheme.Pullback.range_map
-    (Spec.map (CommRingCat.ofHom (algebraMap A (YAffineRing W))))
+    (Spec.map (CommRingCat.ofHom ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))))
     (Spec.map (CommRingCat.ofHom (algebraMap A (AffineCoordinateRing W))))
     (structureMorphism W) (structureMorphism W)
     (inputYChartInclusion W) (affineChartInclusion W) (𝟙 (Spec (CommRingCat.of A)))
@@ -181,7 +181,7 @@ private theorem inputInfinityAffineHomogeneous_base (a : A) :
   change inputInfinityAffineLeft W (dehomYCubic W (quotientMap W (MvPolynomial.C a))) = _
   rw [dehomYCubic_quotientMap]
   simp only [yDehomogenize, MvPolynomial.eval₂Hom_C, RingHom.comp_apply]
-  change inputInfinityAffineLeft W (algebraMap A (YAffineRing W) a) = _
+  change inputInfinityAffineLeft W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) = _
   exact inputInfinityAffineLeft_base W a
 
 theorem inputInfinityAffine_first_projective :

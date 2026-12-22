@@ -46,8 +46,8 @@ variable {A : Type u} [CommRing A] (a b : A)
 
 theorem originY_source_equation :
     affineV (sourceCurve a b) * originG
-        (algebraMap A (YAffineRing (sourceCurve a b)) a)
-        (algebraMap A (YAffineRing (sourceCurve a b)) b)
+        ((algebraMap A (YAffineRing (sourceCurve a b)) : A →+* YAffineRing (sourceCurve a b)) a)
+        ((algebraMap A (YAffineRing (sourceCurve a b)) : A →+* YAffineRing (sourceCurve a b)) b)
         (affineU (sourceCurve a b)) (affineV (sourceCurve a b)) =
       affineU (sourceCurve a b) ^ 3 := by
   have h := yCoordinateRing_equation_map (sourceCurve a b)

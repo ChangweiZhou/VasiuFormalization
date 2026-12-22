@@ -70,7 +70,7 @@ variable (W : WeierstrassCurve A) (f : A →+* B)
 
 private theorem yQuotientMap_constant (a : A) :
     yQuotientMap W (Polynomial.C (Polynomial.C a)) =
-      algebraMap A (YAffineRing W) a := by
+      (algebraMap A (YAffineRing W) : A →+* YAffineRing W) a := by
   have h := (Ideal.Quotient.mkₐ A (yIdeal W)).commutes a
   simpa only [Polynomial.algebraMap_apply, Algebra.algebraMap_self] using! h
 

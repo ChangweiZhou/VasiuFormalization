@@ -50,12 +50,12 @@ def yAugmentation : YAffineRing W →+* A :=
 
 /-- Evaluation retains the original coefficient ring without any base change. -/
 @[simp] theorem yAugmentation_base (a : A) :
-    yAugmentation W (algebraMap A (YAffineRing W) a) = a := by
+    yAugmentation W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) = a := by
   change yEvalZero (Polynomial.C (Polynomial.C a)) = a
   simp [yEvalZero]
 
 theorem yAugmentation_comp_algebraMap :
-    (yAugmentation W).comp (algebraMap A (YAffineRing W)) = RingHom.id A := by
+    (yAugmentation W).comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)) = RingHom.id A := by
   apply RingHom.ext
   exact yAugmentation_base W
 
@@ -78,7 +78,7 @@ def zeroSection : Spec (CommRingCat.of A) ⟶ projectiveScheme W :=
     zeroSection W ≫ structureMorphism W = 𝟙 (Spec (CommRingCat.of A)) := by
   simp only [zeroSection, Category.assoc, yChartIso_over]
   rw [← Spec.map_comp]
-  have h : CommRingCat.ofHom (algebraMap A (YAffineRing W)) ≫
+  have h : CommRingCat.ofHom ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)) ≫
       CommRingCat.ofHom (yAugmentation W) = 𝟙 (CommRingCat.of A) := by
     apply CommRingCat.hom_ext
     exact yAugmentation_comp_algebraMap W

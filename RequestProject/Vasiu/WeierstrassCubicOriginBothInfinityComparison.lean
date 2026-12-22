@@ -46,11 +46,11 @@ theorem bothInfinity_origin_output_ringHom {R : Type u} [CommRing R]
   apply AdjoinRoot.ringHom_ext
   · apply Polynomial.ringHom_ext
     · intro a
-      change f (bothInfinitySumRingHom W (algebraMap A (YAffineRing W) a)) =
-        f (bothInfinityInputRight W (algebraMap A (YAffineRing W) a))
+      change f (bothInfinitySumRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) =
+        f (bothInfinityInputRight W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a))
       rw [bothInfinitySumRingHom_base]
       change fD (bothInfinityDBase W a) =
-        fD (bothInfinityDInputRight W (algebraMap A (YAffineRing W) a))
+        fD (bothInfinityDInputRight W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a))
       rw [bothInfinityDInputRight_base]
     · change f (bothInfinitySumRingHom W (affineU W)) =
         f (bothInfinityInputRight W (affineU W))

@@ -35,8 +35,8 @@ theorem puncturedOriginMap_injective : Function.Injective (puncturedOriginMap W)
 
 @[simp] theorem originParameterAugmentation_base (a : A) :
     originParameterAugmentation W
-      (originParameterMap W (algebraMap A (YAffineRing W) a)) = a := by
-  exact (originParameterAugmentation_map W (algebraMap A (YAffineRing W) a)).trans
+      (originParameterMap W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) = a := by
+  exact (originParameterAugmentation_map W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)).trans
     (yAugmentation_base W a)
 
 /-- The image of the original affine function becomes regular after multiplication
@@ -86,7 +86,7 @@ theorem coeff_mul_hasOriginPoleAtMost_iff
         puncturedOriginAffine W (algebraMap A (AffineCoordinateRing W) a * f) *
             puncturedOriginU W ^ (n + 1) =
           puncturedOriginMap W
-            (originParameterMap W (algebraMap A (YAffineRing W) a) *
+            (originParameterMap W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) *
               originParameterD W) := by
       rw [map_mul, puncturedOriginAffine_base, mul_assoc, hf, map_mul]
       rfl

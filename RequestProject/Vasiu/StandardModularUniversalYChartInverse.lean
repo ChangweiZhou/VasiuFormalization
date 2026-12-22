@@ -12,6 +12,7 @@ open MvPolynomial WeierstrassCubic
 universe u
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 
+
 private theorem homogeneous_eval_scale {S : Type*} [CommRing S]
     (f : A →+* S) (v : Fin 3 → S) (t : S)
     {p : PolynomialRing (A := A)} {n : ℕ} (hp : p.IsHomogeneous n) :
@@ -129,7 +130,7 @@ def yAffineToChart : YAffineRing W →+* YChartRing W :=
   simp [affineV, yPolynomialToChart]
 
 @[simp] theorem yAffineToChart_base (a : A) :
-    yAffineToChart W (algebraMap A (YAffineRing W) a) = yChartBaseMap W a := by
+    yAffineToChart W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) = yChartBaseMap W a := by
   change yPolynomialToChart W (Polynomial.C (Polynomial.C a)) = _
   simp [yPolynomialToChart]
 
@@ -140,7 +141,7 @@ theorem yChartToAffine_yAffineToChart (a : YAffineRing W) :
     · apply Polynomial.ringHom_ext
       · intro r
         simpa [yPolynomialToChart, yChartToAffine_base, Polynomial.algebraMap_apply]
-          using ((Ideal.Quotient.mkₐ A (yIdeal W)).commutes r).symm
+          using! ((Ideal.Quotient.mkₐ A (yIdeal W)).commutes r).symm
       · simp [yPolynomialToChart, affineU]
     · simp [yPolynomialToChart, affineV]
   obtain ⟨p, rfl⟩ := Ideal.Quotient.mk_surjective a
@@ -180,7 +181,7 @@ def yChartIso : (Proj.basicOpen (degree W) (y W)).toScheme ≅
 open AlgebraicGeometry CategoryTheory in
 @[reassoc] theorem yChartIso_over :
     (yChartIso W).inv ≫ (Proj.basicOpen (degree W) (y W)).ι ≫ structureMorphism W =
-      Spec.map (CommRingCat.ofHom (algebraMap A (YAffineRing W))) := by
+      Spec.map (CommRingCat.ofHom ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))) := by
   have h :
       (Proj.basicOpenIsoSpec (degree W) (y W) (y_mem_degree W) (by decide)).inv ≫
         (Proj.basicOpen (degree W) (y W)).ι ≫ structureMorphism W =
@@ -192,8 +193,9 @@ open AlgebraicGeometry CategoryTheory in
     rfl
   simp only [yChartIso, Iso.trans_inv, Iso.symm_inv, Category.assoc]
   rw [h]
-  change Spec.map (CommRingCat.ofHom (yChartToAffine W)) ≫
-    Spec.map (CommRingCat.ofHom (yChartBaseMap W)) = _
+  -- Mathlib v4.31: unfold the isomorphism with `simp` instead of a slow `change`.
+  simp only [Scheme.Spec_obj, Functor.mapIso_hom, Iso.op_hom, Scheme.Spec_map,
+    Quiver.Hom.unop_op]
   rw [← Spec.map_comp]
   apply congrArg Spec.map
   apply CommRingCat.hom_ext

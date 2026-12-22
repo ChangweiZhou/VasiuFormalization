@@ -63,7 +63,7 @@ def affinePoleMonomial (i j : ℕ) : AffineCoordinateRing W :=
 
 /-- Its coefficient-sensitive regular numerator on the constructed D(d). -/
 def originPoleMonomialNumerator (a : A) (i j : ℕ) : OriginParameterRing W :=
-  originParameterMap W (algebraMap A (YAffineRing W) a) *
+  originParameterMap W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) *
     originParameterD W ^ (i + j)
 
 theorem affinePoleMonomial_clear (i j : ℕ) :

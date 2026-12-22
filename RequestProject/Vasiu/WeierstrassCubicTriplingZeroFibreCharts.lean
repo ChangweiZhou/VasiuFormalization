@@ -101,7 +101,7 @@ def zeroInfinityChartFibreIso :
     (zeroInfinityChartFibreIso a1 a3 hΔ).hom ≫ pullback.snd _ _ =
       Spec.map (CommRingCat.ofHom ((zeroYQuotient a1 a3).comp
         ((infinityTargetYPullback a1 a3).comp
-          (algebraMap A (YAffineRing (curve a1 a3)))))) := by
+          ((algebraMap A (YAffineRing (curve a1 a3)) : A →+* YAffineRing (curve a1 a3)))))) := by
   simp only [zeroInfinityChartFibreIso, Iso.trans_hom, Category.assoc,
     pullback.congrHom_hom, pullback.map, pullback.lift_snd, Category.comp_id,
     targetZeroProjectivePullbackIso_over]

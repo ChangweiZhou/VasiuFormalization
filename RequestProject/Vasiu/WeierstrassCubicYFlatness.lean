@@ -42,7 +42,7 @@ private theorem ySwapped_relation_iff {R : Type u} [CommRing R]
     linear_combination -h
 
 def ySwappedToOriginal : YSwappedRing W →+* YAffineRing W :=
-  AdjoinRoot.lift (Polynomial.eval₂RingHom (algebraMap A (YAffineRing W)) (affineV W))
+  AdjoinRoot.lift (Polynomial.eval₂RingHom ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)) (affineV W))
     (affineU W) ((ySwapped_relation_iff W _ _ _).mpr (by
       simpa only [RingHom.id_comp,RingHom.id_apply] using!
         yCoordinateRing_equation_map W (RingHom.id (YAffineRing W))))
@@ -51,12 +51,12 @@ def ySwappedToOriginal : YSwappedRing W →+* YAffineRing W :=
   AdjoinRoot.lift_root _
 @[simp] theorem ySwappedToOriginal_of (p : A[X]) :
     ySwappedToOriginal W (AdjoinRoot.of (ySwappedPolynomial W) p) =
-      Polynomial.eval₂ (algebraMap A (YAffineRing W)) (affineV W) p :=
+      Polynomial.eval₂ ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)) (affineV W) p :=
   AdjoinRoot.lift_of _
 @[simp] theorem ySwappedToOriginal_V : ySwappedToOriginal W (ySwappedV W) = affineV W := by
   rw [ySwappedV,ySwappedToOriginal_of,Polynomial.eval₂_X]
 @[simp] theorem ySwappedToOriginal_base (a : A) :
-    ySwappedToOriginal W (ySwappedBase W a) = algebraMap A (YAffineRing W) a := by
+    ySwappedToOriginal W (ySwappedBase W a) = (algebraMap A (YAffineRing W) : A →+* YAffineRing W) a := by
   change ySwappedToOriginal W (AdjoinRoot.of (ySwappedPolynomial W) (Polynomial.C a)) = _
   rw [ySwappedToOriginal_of,Polynomial.eval₂_C]
 
@@ -82,7 +82,7 @@ def yOriginalToSwapped : YAffineRing W →+* YSwappedRing W :=
 @[simp] theorem yOriginalToSwapped_V : yOriginalToSwapped W (affineV W) = ySwappedV W :=
   negationYLift_V ..
 @[simp] theorem yOriginalToSwapped_base (a : A) :
-    yOriginalToSwapped W (algebraMap A (YAffineRing W) a) = ySwappedBase W a :=
+    yOriginalToSwapped W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) = ySwappedBase W a :=
   negationYLift_base ..
 
 theorem ySwappedToOriginal_left_inv :
@@ -102,8 +102,8 @@ theorem ySwappedToOriginal_right_inv :
   apply AdjoinRoot.ringHom_ext
   · apply Polynomial.ringHom_ext
     · intro a
-      change ySwappedToOriginal W (yOriginalToSwapped W (algebraMap A (YAffineRing W) a)) =
-        algebraMap A (YAffineRing W) a
+      change ySwappedToOriginal W (yOriginalToSwapped W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) =
+        (algebraMap A (YAffineRing W) : A →+* YAffineRing W) a
       rw [yOriginalToSwapped_base,ySwappedToOriginal_base]
     · change ySwappedToOriginal W (yOriginalToSwapped W (affineU W)) = affineU W
       rw [yOriginalToSwapped_U,ySwappedToOriginal_U]
@@ -125,7 +125,7 @@ theorem yAffineRing_flat_over_base : Module.Flat A (YAffineRing W) := by
   let e : YSwappedRing W ≃ₐ[A] YAffineRing W :=
     { __ := ySwappedRingEquiv W
       commutes' := fun a => by
-        change ySwappedToOriginal W (ySwappedBase W a) = algebraMap A (YAffineRing W) a
+        change ySwappedToOriginal W (ySwappedBase W a) = (algebraMap A (YAffineRing W) : A →+* YAffineRing W) a
         exact ySwappedToOriginal_base W a }
   exact Module.Flat.of_linearEquiv e.toLinearEquiv.symm
 

@@ -80,7 +80,7 @@ theorem fieldMorphism_factors_inputChart
 /-- The only Y-chart field point with V = 0 is the literal origin evaluation. -/
 theorem yFieldAlgHom_eq_origin (f : YAffineRing W →ₐ[K] K)
     (hv : f (affineV W) = 0) : f.toRingHom = yOriginRingHom W := by
-  have hb : f.toRingHom.comp (algebraMap K (YAffineRing W)) = RingHom.id K := by
+  have hb : f.toRingHom.comp ((algebraMap K (YAffineRing W) : K →+* YAffineRing W)) = RingHom.id K := by
     ext a
     exact f.commutes a
   have he : W.toProjective.Equation ![f (affineU W), 1, f (affineV W)] := by
@@ -93,8 +93,8 @@ theorem yFieldAlgHom_eq_origin (f : YAffineRing W →ₐ[K] K)
   apply AdjoinRoot.ringHom_ext
   · apply Polynomial.ringHom_ext
     · intro a
-      change f (algebraMap K (YAffineRing W) a) =
-        yOriginRingHom W (algebraMap K (YAffineRing W) a)
+      change f ((algebraMap K (YAffineRing W) : K →+* YAffineRing W) a) =
+        yOriginRingHom W ((algebraMap K (YAffineRing W) : K →+* YAffineRing W) a)
       rw [f.commutes, yOriginRingHom_base, Algebra.algebraMap_self, RingHom.id_apply]
     · exact hu.trans (yOriginRingHom_U W).symm
   · exact hv.trans (yOriginRingHom_V W).symm
@@ -106,7 +106,7 @@ theorem fieldSection_eq_origin_or_affine
       ∃ f : AffineCoordinateRing W →ₐ[K] K, affineAlgSection W f = s.1 := by
   rcases fieldMorphism_factors_inputChart W s.1 with ⟨g, hg⟩ | ⟨g, hg⟩
   · have hover : g ≫ Spec.map (CommRingCat.ofHom
-        (algebraMap K (YAffineRing W))) = 𝟙 _ := by
+        ((algebraMap K (YAffineRing W) : K →+* YAffineRing W))) = 𝟙 _ := by
       rw [← inputYChartInclusion_over W, ← Category.assoc, hg]
       exact s.2
     let f := algHomOfSpecSection g hover

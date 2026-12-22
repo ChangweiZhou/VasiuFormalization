@@ -88,7 +88,7 @@ theorem affinePolynomialPair_linear_zero (a b : A) :
 
 theorem base_hasOriginPoleAtMost_zero (a : A) :
     HasOriginPoleAtMost W (algebraMap A (AffineCoordinateRing W) a) 0 := by
-  refine ⟨originParameterMap W (algebraMap A (YAffineRing W) a), ?_⟩
+  refine ⟨originParameterMap W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a), ?_⟩
   rw [pow_zero, mul_one, puncturedOriginAffine_base]
   rfl
 

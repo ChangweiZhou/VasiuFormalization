@@ -35,7 +35,7 @@ theorem genericOriginAgreement :
       change genericLocalizedAffineEvaluation a b
           (localizedAffineRingHom a b (algebraMap K (AffineCoordinateRing (targetCurve a b)) r)) =
         genericLocalizedOriginEvaluation a b
-          (localizedOriginMap a b (algebraMap K (YAffineRing (targetCurve a b)) r))
+          (localizedOriginMap a b ((algebraMap K (YAffineRing (targetCurve a b)) : K →+* YAffineRing (targetCurve a b)) r))
       rw [localizedAffineRingHom_base, (localizedOriginMap a b).commutes]
       exact genericLocalizedEvaluations_base a b r
     · change genericLocalizedAffineEvaluation a b (localizedAffineRingHom a b

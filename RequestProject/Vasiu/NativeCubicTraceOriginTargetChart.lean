@@ -50,7 +50,7 @@ def traceOriginTargetYRingHom : YAffineRing V →+* R :=
   negationYLift_V _ _ _ _ _
 @[simp] theorem traceOriginTargetYRingHom_base (a : K) :
     traceOriginTargetYRingHom V b f hf u v X Y hE hX hY
-      (algebraMap K (YAffineRing V) a) = b a :=
+      ((algebraMap K (YAffineRing V) : K →+* YAffineRing V) a) = b a :=
   negationYLift_base _ _ _ _ _ a
 
 /-- Exact affine/Y-chart generic comparison, ready for proper-extension
@@ -77,7 +77,7 @@ theorem traceOriginTargetY_originEvaluation (ε : R →+* K)
   · apply Polynomial.ringHom_ext
     · intro a
       change ε (traceOriginTargetYRingHom V b f hf u v X Y hE hX hY
-        (algebraMap K (YAffineRing V) a)) = yOriginRingHom V (algebraMap K (YAffineRing V) a)
+        ((algebraMap K (YAffineRing V) : K →+* YAffineRing V) a)) = yOriginRingHom V ((algebraMap K (YAffineRing V) : K →+* YAffineRing V) a)
       rw [traceOriginTargetYRingHom_base,yOriginRingHom_base]
       exact RingHom.congr_fun hεb a
     · change ε (traceOriginTargetYRingHom V b f hf u v X Y hE hX hY (affineU V)) = yOriginRingHom V (affineU V)

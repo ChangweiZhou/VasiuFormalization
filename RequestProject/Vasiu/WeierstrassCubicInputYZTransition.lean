@@ -101,7 +101,7 @@ private theorem inputYzCommonMap_zBase (a : A) :
 
 theorem inputYz_compare
     (fy : YAffineRing W →+* S) (fz : AffineCoordinateRing W →+* S)
-    (hyb : ∀ a, fy (algebraMap A (YAffineRing W) a) =
+    (hyb : ∀ a, fy ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
       φ (quotientMap W (MvPolynomial.C a)))
     (hyu : fy (affineU W) = φ (coord W 0) * ν)
     (hyv : fy (affineV W) = φ (coord W 2) * ν)
@@ -117,8 +117,8 @@ theorem inputYz_compare
     apply AdjoinRoot.ringHom_ext
     · apply Polynomial.ringHom_ext
       · intro a
-        change g (inputYzFromY W (yAffineToChart W (algebraMap A (YAffineRing W) a))) =
-          fy (algebraMap A (YAffineRing W) a)
+        change g (inputYzFromY W (yAffineToChart W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a))) =
+          fy ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)
         rw [yAffineToChart_base, hyb]
         exact inputYzCommonMap_yBase W φ ν κ hy hz a
       · change g (inputYzFromY W (yAffineToChart W (affineU W))) = fy (affineU W)

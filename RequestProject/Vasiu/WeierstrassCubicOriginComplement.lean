@@ -34,12 +34,12 @@ theorem yPrime_in_origin_of_V_mem (x : PrimeSpectrum (YAffineRing W))
   let q : YAffineRing W →+* B := Ideal.Quotient.mk x.asIdeal
   have hv' : q (affineV W) = 0 := Ideal.Quotient.eq_zero_iff_mem.mpr hv
   have hu' : q (affineU W) = 0 := yMap_U_zero_of_V_zero W q hv'
-  let b : A →+* B := q.comp (algebraMap A (YAffineRing W))
+  let b : A →+* B := q.comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))
   have hq : b.comp (yOriginRingHom W) = q := by
     apply AdjoinRoot.ringHom_ext
     · apply Polynomial.ringHom_ext
       · intro a
-        change b (yOriginRingHom W (algebraMap A (YAffineRing W) a)) = _
+        change b (yOriginRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) = _
         rw [yOriginRingHom_base]
         rfl
       · change b (yOriginRingHom W (affineU W)) = q (affineU W)

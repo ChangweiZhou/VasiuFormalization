@@ -15,7 +15,7 @@ def inverseOriginNormalizedChart {R : Type u} [CommRing R] (b : A →+* R) :
   inverse := 1
   inverse_spec := by simp [normalizedChartPivot]
   base_spec a := by
-    change b (yOriginRingHom W (algebraMap A (YAffineRing W) a)) = b a
+    change b (yOriginRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) = b a
     rw [yOriginRingHom_base]
   coord_spec i := by
     fin_cases i

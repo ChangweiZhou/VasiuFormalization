@@ -51,7 +51,7 @@ def negationY : negationYScheme W ⟶ negationYScheme W :=
   apply CommRingCat.hom_ext
   apply RingHom.ext
   intro a
-  change negationYEnd W (negationYMap W (algebraMap A (YAffineRing W) a)) = _
+  change negationYEnd W (negationYMap W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) = _
   rw [negationYEnd_map, negationYOutput_base]
   rfl
 

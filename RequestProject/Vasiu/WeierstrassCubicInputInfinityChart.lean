@@ -26,10 +26,10 @@ variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 equation. No simplification of a₂, a₄ or a₆ is used. -/
 theorem yCoordinateRing_equation_map {K : Type*} [CommRing K]
     (f : YAffineRing W →+* K) :
-    (W.map (f.comp (algebraMap A (YAffineRing W)))).toProjective.Equation
+    (W.map (f.comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)))).toProjective.Equation
       ![f (affineU W), 1, f (affineV W)] := by
   have he : Polynomial.eval₂RingHom
-      (Polynomial.eval₂RingHom (f.comp (algebraMap A (YAffineRing W)))
+      (Polynomial.eval₂RingHom (f.comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)))
         (f (affineU W))) (f (affineV W)) =
       f.comp (yQuotientMap W) := by
     apply Polynomial.ringHom_ext'
@@ -43,7 +43,7 @@ theorem yCoordinateRing_equation_map {K : Type*} [CommRing K]
   have hq : yQuotientMap W (yPolynomial W) = 0 :=
     Ideal.Quotient.eq_zero_iff_mem.mpr (Ideal.subset_span (Set.mem_singleton _))
   have h : (Polynomial.eval₂RingHom
-      (Polynomial.eval₂RingHom (f.comp (algebraMap A (YAffineRing W)))
+      (Polynomial.eval₂RingHom (f.comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)))
         (f (affineU W))) (f (affineV W))) (yPolynomial W) = 0 := by
     rw [he]
     change f (yQuotientMap W (yPolynomial W)) = 0
@@ -78,7 +78,7 @@ def inputInfinityPairRight : AffineCoordinateRing W →+* InputInfinityPairRing 
     (R := A) (A := YAffineRing W) (B := AffineCoordinateRing W)).toRingHom
 
 @[simp] theorem inputInfinityPairLeft_base (a : A) :
-    inputInfinityPairLeft W (algebraMap A (YAffineRing W) a) =
+    inputInfinityPairLeft W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
       algebraMap A (InputInfinityPairRing W) a := rfl
 
 @[simp] theorem inputInfinityPairRight_base (a : A) :
@@ -93,7 +93,7 @@ theorem inputInfinityPairLeft_equation :
       ![inputInfinityPairLeft W (affineU W), 1,
         inputInfinityPairLeft W (affineV W)] := by
   have h := yCoordinateRing_equation_map W (inputInfinityPairLeft W)
-  have hb : (inputInfinityPairLeft W).comp (algebraMap A (YAffineRing W)) =
+  have hb : (inputInfinityPairLeft W).comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)) =
       algebraMap A (InputInfinityPairRing W) :=
     RingHom.ext (inputInfinityPairLeft_base W)
   rwa [hb] at h
@@ -264,11 +264,11 @@ instance inputYChartInclusion_isOpenImmersion :
 
 @[reassoc] theorem inputYChartInclusion_over :
     inputYChartInclusion W ≫ structureMorphism W =
-      Spec.map (CommRingCat.ofHom (algebraMap A (YAffineRing W))) :=
+      Spec.map (CommRingCat.ofHom ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))) :=
   yChartIso_over W
 
 private def inputInfinityPairInclusion :
-    pullback (Spec.map (CommRingCat.ofHom (algebraMap A (YAffineRing W))))
+    pullback (Spec.map (CommRingCat.ofHom ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))))
         (Spec.map (CommRingCat.ofHom (algebraMap A (AffineCoordinateRing W)))) ⟶
       pullback (structureMorphism W) (structureMorphism W) :=
   pullback.map _ _ _ _ (inputYChartInclusion W) (affineChartInclusion W)

@@ -25,7 +25,7 @@ def nativeYOriginPullbackQuotient : S →+* NativeYOriginPullbackRing W θ :=
   Ideal.Quotient.mk ((nativeYOriginIdeal W).map θ)
 
 def nativeYOriginPullbackBase : A →+* NativeYOriginPullbackRing W θ :=
-  (nativeYOriginPullbackQuotient W θ).comp (θ.comp (algebraMap A (YAffineRing W)))
+  (nativeYOriginPullbackQuotient W θ).comp (θ.comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)))
 
 theorem nativeYOriginPullback_condition :
     (nativeYOriginPullbackQuotient W θ).comp θ =
@@ -66,11 +66,11 @@ theorem nativeYOriginPullback_isPushout :
   · ext r
     rfl
   · ext a
-    change s.inl (θ (algebraMap A (YAffineRing W) a)) = s.inr a
+    change s.inl (θ ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) = s.inr a
     have hw := DFunLike.congr_fun (congrArg CommRingCat.Hom.hom s.condition)
-      (algebraMap A (YAffineRing W) a)
-    change s.inl (θ (algebraMap A (YAffineRing W) a)) =
-      s.inr (yOriginRingHom W (algebraMap A (YAffineRing W) a)) at hw
+      ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)
+    change s.inl (θ ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) =
+      s.inr (yOriginRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) at hw
     rwa [yOriginRingHom_base] at hw
   · intro h hleft _
     apply CommRingCat.hom_ext

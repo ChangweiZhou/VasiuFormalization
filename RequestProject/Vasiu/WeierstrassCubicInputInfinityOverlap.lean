@@ -46,7 +46,7 @@ def inputInfinityOverlapRight : AffineCoordinateRing W →+* InputInfinityOverla
   (inputInfinityOverlapMap W).comp (inputInfinityPairRight W)
 
 @[simp] theorem inputInfinityOverlapLeft_base (a : A) :
-    inputInfinityOverlapLeft W (algebraMap A (YAffineRing W) a) =
+    inputInfinityOverlapLeft W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
       inputInfinityOverlapBase W a := by
   simp only [inputInfinityOverlapLeft, inputInfinityOverlapBase,
     RingHom.comp_apply, inputInfinityPairLeft_base]
@@ -159,7 +159,7 @@ theorem inputInfinityOverlapFirst_equation :
     (W.map (inputInfinityOverlapBase W)).toAffine.Equation
       (inputInfinityOverlapU W * inputInfinityOverlapInvV W) (inputInfinityOverlapInvV W) := by
   have h := yCoordinateRing_equation_map W (inputInfinityOverlapLeft W)
-  have hb : (inputInfinityOverlapLeft W).comp (algebraMap A (YAffineRing W)) =
+  have hb : (inputInfinityOverlapLeft W).comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)) =
       inputInfinityOverlapBase W := RingHom.ext (inputInfinityOverlapLeft_base W)
   rw [hb] at h
   exact InputInfinityAlgebra.affine_of_yChart _ _ _ _ h (inputInfinityOverlapInvV_spec W)

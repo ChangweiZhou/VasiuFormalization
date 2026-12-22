@@ -32,7 +32,7 @@ theorem originNeighborhood_parameter_span_of_augmented_epi
     Ideal.span ({f (originParameterU W')} : Set (OriginNeighborhoodRing W s)) =
       Ideal.span ({originNeighborhoodParameter W s} : Set (OriginNeighborhoodRing W s)) := by
   let r : A →+* OriginParameterRing W' :=
-    (originParameterMap W').comp (algebraMap A (YAffineRing W'))
+    (originParameterMap W').comp ((algebraMap A (YAffineRing W') : A →+* YAffineRing W'))
   have hr : (originParameterAugmentation W').comp r = RingHom.id A := by
     apply RingHom.ext
     intro a

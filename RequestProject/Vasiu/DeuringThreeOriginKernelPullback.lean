@@ -58,7 +58,7 @@ def originKernelPullbackIso :
   intro r
   change Ideal.quotEquivOfEq (originKernelIdeal_eq_mapped a b)
       (nativeYOriginPullbackQuotient (targetCurve a b) (localizedOriginMap a b).toRingHom
-        (localizedOriginMap a b (algebraMap K (YAffineRing (targetCurve a b)) r))) =
+        (localizedOriginMap a b ((algebraMap K (YAffineRing (targetCurve a b)) : K →+* YAffineRing (targetCurve a b)) r))) =
     originKernelQuotientMap a b (originLocalizedBase a b r)
   rw [(localizedOriginMap a b).commutes]
   rfl

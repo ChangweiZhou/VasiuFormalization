@@ -25,7 +25,7 @@ def inputInfinityAffineRight : AffineCoordinateRing W →+* InputInfinityAffineR
   (inputInfinityAffineMap W).comp (inputInfinityPairRight W)
 
 @[simp] theorem inputInfinityAffineLeft_base (a : A) :
-    inputInfinityAffineLeft W (algebraMap A (YAffineRing W) a) = inputInfinityAffineBase W a := by
+    inputInfinityAffineLeft W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) = inputInfinityAffineBase W a := by
   simp only [inputInfinityAffineLeft, inputInfinityAffineBase,
     RingHom.comp_apply, inputInfinityPairLeft_base]
 
@@ -51,7 +51,7 @@ theorem inputInfinityAffineFirst_equation :
     (W.map (inputInfinityAffineBase W)).toAffine.Equation
       (inputInfinityAffineU W * inputInfinityAffineInv W) (inputInfinityAffineInv W) := by
   have h := yCoordinateRing_equation_map W (inputInfinityAffineLeft W)
-  have hb : (inputInfinityAffineLeft W).comp (algebraMap A (YAffineRing W)) =
+  have hb : (inputInfinityAffineLeft W).comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)) =
       inputInfinityAffineBase W := RingHom.ext (inputInfinityAffineLeft_base W)
   rw [hb] at h
   exact InputInfinityAlgebra.affine_of_yChart _ _ _ _ h (inputInfinityAffineInv_spec W)

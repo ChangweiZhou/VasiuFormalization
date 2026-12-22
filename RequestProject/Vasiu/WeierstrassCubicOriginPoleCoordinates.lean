@@ -32,7 +32,7 @@ def puncturedOriginYMap : YAffineRing W →+* PuncturedOriginRing W :=
   (puncturedOriginMap W).comp (originParameterMap W)
 
 def puncturedOriginBase : A →+* PuncturedOriginRing W :=
-  (puncturedOriginYMap W).comp (algebraMap A (YAffineRing W))
+  (puncturedOriginYMap W).comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))
 
 def puncturedOriginU : PuncturedOriginRing W :=
   puncturedOriginMap W (originParameterU W)
@@ -50,7 +50,7 @@ def puncturedOriginD : PuncturedOriginRing W :=
     puncturedOriginYMap W (affineV W) = puncturedOriginV W := rfl
 
 @[simp] theorem puncturedOriginYMap_base (a : A) :
-    puncturedOriginYMap W (algebraMap A (YAffineRing W) a) =
+    puncturedOriginYMap W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
       puncturedOriginBase W a := rfl
 
 theorem puncturedOriginV_mul_D :

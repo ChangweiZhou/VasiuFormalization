@@ -17,23 +17,23 @@ def yAffineScalingMap : YAffineRing W →+* YAffineRing (scalingCurve W u) :=
     (yAffineToChart W)
 
 @[simp] theorem yAffineScalingMap_base (a : A) :
-    yAffineScalingMap W u (algebraMap A (YAffineRing W) a) =
-      algebraMap A (YAffineRing (scalingCurve W u)) a := by
+    yAffineScalingMap W u ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
+      (algebraMap A (YAffineRing (scalingCurve W u)) : A →+* YAffineRing (scalingCurve W u)) a := by
   simp only [yAffineScalingMap, RingHom.comp_apply, yAffineToChart_base,
     yChartScalingMap_base, yChartToAffine_base]
 
 @[simp] theorem yAffineScalingMap_U :
     yAffineScalingMap W u (affineU W) =
-      algebraMap A (YAffineRing (scalingCurve W u)) ((u : A) ^ 2) *
+      (algebraMap A (YAffineRing (scalingCurve W u)) : A →+* YAffineRing (scalingCurve W u)) ((u : A) ^ 2) *
         affineU (scalingCurve W u) *
-        algebraMap A (YAffineRing (scalingCurve W u)) ((↑u⁻¹ : A) ^ 3) := by
+        (algebraMap A (YAffineRing (scalingCurve W u)) : A →+* YAffineRing (scalingCurve W u)) ((↑u⁻¹ : A) ^ 3) := by
   simp only [yAffineScalingMap, RingHom.comp_apply, yAffineToChart_x,
     yChartScalingMap_dehom_x]
 
 @[simp] theorem yAffineScalingMap_V :
     yAffineScalingMap W u (affineV W) =
       affineV (scalingCurve W u) *
-        algebraMap A (YAffineRing (scalingCurve W u)) ((↑u⁻¹ : A) ^ 3) := by
+        (algebraMap A (YAffineRing (scalingCurve W u)) : A →+* YAffineRing (scalingCurve W u)) ((↑u⁻¹ : A) ^ 3) := by
   simp only [yAffineScalingMap, RingHom.comp_apply, yAffineToChart_y,
     yChartScalingMap_dehom_z]
 
@@ -67,8 +67,8 @@ theorem yOriginRingHom_scaling :
   · apply Polynomial.ringHom_ext
     · intro a
       change yOriginRingHom (scalingCurve W u)
-        (yAffineScalingMap W u (algebraMap A (YAffineRing W) a)) =
-          yOriginRingHom W (algebraMap A (YAffineRing W) a)
+        (yAffineScalingMap W u ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) =
+          yOriginRingHom W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)
       rw [yAffineScalingMap_base, yOriginRingHom_base, yOriginRingHom_base]
     · change yOriginRingHom (scalingCurve W u) (yAffineScalingMap W u (affineU W)) =
         yOriginRingHom W (affineU W)

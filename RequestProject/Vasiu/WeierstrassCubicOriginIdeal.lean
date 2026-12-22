@@ -17,17 +17,17 @@ variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 theorem yMap_factor_augmentation {B : Type*} [CommRing B]
     (f : YAffineRing W →+* B) (hu : f (affineU W) = 0)
     (hv : f (affineV W) = 0) :
-    (f.comp (algebraMap A (YAffineRing W))).comp (yAugmentation W) = f := by
+    (f.comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W))).comp (yAugmentation W) = f := by
   apply AdjoinRoot.ringHom_ext
   · apply Polynomial.ringHom_ext
     · intro a
-      change f (algebraMap A (YAffineRing W)
-        (yAugmentation W (algebraMap A (YAffineRing W) a))) =
-          f (algebraMap A (YAffineRing W) a)
+      change f ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)
+        (yAugmentation W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a))) =
+          f ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)
       rw [yAugmentation_base]
-    · change f (algebraMap A (YAffineRing W) (yAugmentation W (affineU W))) = f (affineU W)
+    · change f ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) (yAugmentation W (affineU W))) = f (affineU W)
       rw [yAugmentation_affineU, map_zero, map_zero, hu]
-  · change f (algebraMap A (YAffineRing W) (yAugmentation W (affineV W))) = f (affineV W)
+  · change f ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) (yAugmentation W (affineV W))) = f (affineV W)
     rw [yAugmentation_affineV, map_zero, map_zero, hv]
 
 theorem yAugmentation_ker :
@@ -44,7 +44,7 @@ theorem yAugmentation_ker :
       Ideal.Quotient.eq_zero_iff_mem.mpr (Ideal.subset_span (by simp))
     have h := congrArg (fun f : YAffineRing W →+* YAffineRing W ⧸ I => f a)
       (yMap_factor_augmentation W q hu hv)
-    change q (algebraMap A (YAffineRing W) (yAugmentation W a)) = q a at h
+    change q ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) (yAugmentation W a)) = q a at h
     rw [ha, map_zero, map_zero] at h
     exact Ideal.Quotient.eq_zero_iff_mem.mp h.symm
   · apply Ideal.span_le.mpr

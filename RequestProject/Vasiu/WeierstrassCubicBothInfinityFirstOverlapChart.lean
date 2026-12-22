@@ -79,13 +79,13 @@ def bothInfinityFirstAffineRight : YAffineRing W →+* BothInfinityFirstAffineRi
   (bothInfinityFirstAffineFromPair W).comp (bothInfinityPairLeft W)
 
 @[simp] theorem bothInfinityFirstAffineLeft_base (a : A) :
-    bothInfinityFirstAffineLeft W (algebraMap A (YAffineRing W) a) =
+    bothInfinityFirstAffineLeft W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
       bothInfinityFirstAffineBase W a := by
   simp only [bothInfinityFirstAffineLeft, RingHom.comp_apply, bothInfinityPairRight_base,
     bothInfinityFirstAffineFromPair_base]
 
 @[simp] theorem bothInfinityFirstAffineRight_base (a : A) :
-    bothInfinityFirstAffineRight W (algebraMap A (YAffineRing W) a) =
+    bothInfinityFirstAffineRight W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
       bothInfinityFirstAffineBase W a := by
   simp only [bothInfinityFirstAffineRight, RingHom.comp_apply, bothInfinityPairLeft_base,
     bothInfinityFirstAffineFromPair_base]
@@ -102,7 +102,7 @@ theorem bothInfinityFirstAffineRight_equation :
       ![bothInfinityFirstAffineInput W 2,1,bothInfinityFirstAffineInput W 3] := by
   have h := yCoordinateRing_equation_map W (K := BothInfinityFirstAffineRing W)
     (bothInfinityFirstAffineRight W)
-  have hb : (bothInfinityFirstAffineRight W).comp (algebraMap A (YAffineRing W)) =
+  have hb : (bothInfinityFirstAffineRight W).comp ((algebraMap A (YAffineRing W) : A →+* YAffineRing W)) =
       bothInfinityFirstAffineBase W := RingHom.ext (bothInfinityFirstAffineRight_base W)
   rw [hb] at h
   exact h
@@ -179,7 +179,7 @@ def bothInfinityFirstAffineToMixed : InputInfinityPairRing W →+* BothInfinityF
     bothInfinityFirstAffineToMixed W (algebraMap A (InputInfinityPairRing W) a) =
       bothInfinityFirstAffineBase W a := by
   change bothInfinityFirstAffineToMixed W
-    (inputInfinityPairLeft W (algebraMap A (YAffineRing W) a)) = _
+    (inputInfinityPairLeft W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a)) = _
   rw [bothInfinityFirstAffineToMixed_left, bothInfinityFirstAffineLeft_base]
 
 def bothInfinityFirstAffineCoordinates (i : Fin 3) : BothInfinityFirstAffineRing W :=
@@ -199,7 +199,7 @@ def bothInfinityFirstAffineOutput : YAffineRing W →+* BothInfinityFirstAffineR
   (bothInfinityFirstAffineMap W).comp (bothInfinitySumRingHom W)
 
 @[simp] theorem bothInfinityFirstAffineOutput_base (a : A) :
-    bothInfinityFirstAffineOutput W (algebraMap A (YAffineRing W) a) =
+    bothInfinityFirstAffineOutput W ((algebraMap A (YAffineRing W) : A →+* YAffineRing W) a) =
       bothInfinityFirstAffineBase W a := by
   simp only [bothInfinityFirstAffineOutput, RingHom.comp_apply, bothInfinitySumRingHom_base]
   rfl

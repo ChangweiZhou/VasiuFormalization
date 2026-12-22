@@ -116,17 +116,17 @@ theorem nativeTraceFirstAugmentation_ker (hs : IsUnit (originParameterAugmentati
   originNeighborhoodAugmentation_ker W s hs
 def nativeTraceFirstScalarMap : K →+* OriginNeighborhoodRing W s :=
   (algebraMap (OriginParameterRing W) (OriginNeighborhoodRing W s)).comp
-    ((originParameterMap W).comp (algebraMap K (YAffineRing W)))
+    ((originParameterMap W).comp ((algebraMap K (YAffineRing W) : K →+* YAffineRing W)))
 
 theorem nativeTraceFirstScalarMap_split (hs : IsUnit (originParameterAugmentation W s)) :
     (originNeighborhoodAugmentation W s hs).comp (nativeTraceFirstScalarMap W s) = RingHom.id K := by
   ext k
   change originNeighborhoodAugmentation W s hs
     (algebraMap (OriginParameterRing W) (OriginNeighborhoodRing W s)
-      (originParameterMap W (algebraMap K (YAffineRing W) k))) = k
+      (originParameterMap W ((algebraMap K (YAffineRing W) : K →+* YAffineRing W) k))) = k
   rw [originNeighborhoodAugmentation_map]
   change originParameterAugmentation W
-    (algebraMap (YAffineRing W) (OriginParameterRing W) (algebraMap K (YAffineRing W) k)) = k
+    (algebraMap (YAffineRing W) (OriginParameterRing W) ((algebraMap K (YAffineRing W) : K →+* YAffineRing W) k)) = k
   rw [originParameterAugmentation_map, yAugmentation_base]
 
 end VasiuICM.WeierstrassCubic
