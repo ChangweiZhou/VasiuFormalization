@@ -81,15 +81,16 @@ level-three families over `A` modulo isomorphisms of marked families, and a
 sections. -/
 def moduliFunctor : CommAlgCat.{0} ℚ ⥤ Type where
   obj A := Quotient (markedSetoid A)
-  map {A B} f :=
-    Quotient.map (fun M => M.mapData (f.hom : A →+* B))
+  -- Mathlib v4.31: morphisms in `Type` are a structure, built with `TypeCat.ofHom`.
+  map {A B} f := TypeCat.ofHom <|
+    Quotient.map (fun M : MarkedLevelThree A => M.mapData (f.hom : A →+* B))
       fun _ _ h => MarkedIso.mapData _ h
   map_id A := by
-    funext q
+    ext q
     refine Quotient.inductionOn q fun M => ?_
     rfl
   map_comp {A B C} f g := by
-    funext q
+    ext q
     refine Quotient.inductionOn q fun M => ?_
     rfl
 
@@ -137,7 +138,7 @@ marked family `universalMarked` with its two universal sections. -/
 def moduliFunctorNatIso : moduliFunctor ≅ pointsFunctor :=
   NatIso.ofComponents (fun A => (moduliEquivHom A).toIso) (by
     intro A B f
-    funext q
+    ext q
     refine Quotient.inductionOn q fun M => ?_
     show CommAlgCat.ofHom (classify (M.mapData (f.hom : A →+* B)))
       = CommAlgCat.ofHom (classify M) ≫ f

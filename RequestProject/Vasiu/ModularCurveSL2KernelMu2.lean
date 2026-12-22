@@ -60,7 +60,7 @@ theorem det_matrix_point (g : ModularCurveShimura.rationalGroup.Points A) :
       AffineGroupHopf.Points.toAlgHom g ModularCurveDerived.determinantElement := by
   have := GeneralLinearCoordinate.det_matrixOfPoint (n := Fin 2) (k := ℚ)
     (A := A) (AffineGroupHopf.Points.toAlgHom g)
-  convert this using 2
+  convert this using 2 <;> first | rfl | (funext; rfl)
 
 /-- **A point of the represented `SL₂` has determinant one.**
 

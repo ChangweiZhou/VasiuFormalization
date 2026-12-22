@@ -36,8 +36,8 @@ noncomputable def rationalComplexPointsMap {X Y : RationalScheme}
   fun x ↦ ⟨complexPointsMap f.left x.1, by
     change (x.1 ≫ f.left) ≫ Y.hom = complexToRationalBase
     rw [Category.assoc]
-    change x.1 ≫ ((𝟭 Scheme).map f.left ≫ Y.hom) = complexToRationalBase
-    rw [f.w]
+    -- Mathlib v4.31: `Over.w` is stated without the identity functor.
+    rw [Over.w f]
     simpa using! x.2⟩
 
 /-- A level-indexed family of rational modular models whose algebraic Hecke

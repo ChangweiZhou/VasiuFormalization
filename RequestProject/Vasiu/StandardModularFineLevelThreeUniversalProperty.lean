@@ -3,6 +3,12 @@ import RequestProject.Vasiu.CanonicalShimuraModelComplexPoints
 import RequestProject.Vasiu.StandardModularFieldClassifierUniqueness
 import RequestProject.Vasiu.StandardModularFineLevelThreeExactOrder
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 open CategoryTheory
 open AlgebraicGeometry
 
@@ -113,6 +119,12 @@ theorem affineParameterEval_of_coordinateRingMap
       Subsingleton.elim _ _
     convert DFunLike.congr_fun hq q using 1 <;>
       simp [affineParameterEval, parameterEval]
+    -- Mathlib v4.31: `simp` no longer finishes this; use the scalar tower by hand.
+    all_goals first
+      | (rw [show (Ideal.Quotient.mk levelIdeal) (MvPolynomial.C q) = algebraMap ℚ AffineRing q
+            from rfl, ← IsScalarTower.algebraMap_apply]
+         exact (DFunLike.congr_fun hq q).symm)
+      | skip
   · intro i
     fin_cases i
     · simp [affineParameterEval, parameterEval, b, bBase, bPolynomial]

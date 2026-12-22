@@ -138,8 +138,10 @@ theorem targetConjugate_eq_of_matrix_conj_eq
     rw [Hom.realConjugate_postcomp, Hom.realConjugate_postcomp,
       ModularCurveToricTarget.h_projects_to_modular_h]
     have hh := realConjugate_h_eq_of_hImaginary_eq hJ
-    simpa only [targetCoverMatrix, MonoidHom.comp_apply, MulEquiv.coe_toMonoidHom,
-      realCoverPoint_coverMatrix] using hh
+    have hSimpa := hh
+    simp only [targetCoverMatrix, MonoidHom.comp_apply, MulEquiv.coe_toMonoidHom,
+      realCoverPoint_coverMatrix] at hSimpa ⊢
+    exact hSimpa
   · change Hom.comp (directProductSnd realBaseChange (multiplicativeGroup ℝ))
         (Hom.realConjugate t ModularCurveToricTarget.h) =
       Hom.comp (directProductSnd realBaseChange (multiplicativeGroup ℝ))

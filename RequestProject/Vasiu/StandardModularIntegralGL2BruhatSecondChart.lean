@@ -82,13 +82,14 @@ theorem rootBuiltWeylBasePoint_entry (i j : Fin 2) :
       (M : Matrix (Fin 2) (Fin 2) R) i j)
     (StandardModularIntegralA1WeylAction.rootBuiltWeylPoint_matrix
       R (A := R))
-  simpa [rootBuiltWeylBasePoint,
+  have hSimpa := h
+  simp [rootBuiltWeylBasePoint,
     GeneralLinearCoordinate.affineGroupPointsMulEquiv,
     GeneralLinearCoordinate.affineGroupPointsEquiv,
     GeneralLinearCoordinate.pointsEquiv,
     GeneralLinearCoordinate.matrixUnitOfPoint_apply,
-    StandardModularIntegralA1WeylAction.rootBuiltWeylPointMatrix_entries]
-    using h
+    StandardModularIntegralA1WeylAction.rootBuiltWeylPointMatrix_entries] at hSimpa ⊢
+  exact hSimpa
 
 /-- Entry formula for the inverse of the actual root-built Weyl point. -/
 theorem rootBuiltWeylBasePoint_inv_entry (i j : Fin 2) :
@@ -106,12 +107,13 @@ theorem rootBuiltWeylBasePoint_inv_entry (i j : Fin 2) :
     (fun M : Matrix.GeneralLinearGroup (Fin 2) R =>
       (M : Matrix (Fin 2) (Fin 2) R) i j)
     hmatrix
-  simpa [GeneralLinearCoordinate.affineGroupPointsMulEquiv,
+  have hSimpa := h
+  simp [GeneralLinearCoordinate.affineGroupPointsMulEquiv,
     GeneralLinearCoordinate.affineGroupPointsEquiv,
     GeneralLinearCoordinate.pointsEquiv,
     GeneralLinearCoordinate.matrixUnitOfPoint_apply,
-    StandardModularIntegralA1WeylAction.weylPointMatrixInv]
-    using h
+    StandardModularIntegralA1WeylAction.weylPointMatrixInv] at hSimpa ⊢
+  exact hSimpa
 
 /-- Pullback by left multiplication with the actual root-built Weyl point. -/
 noncomputable def weylLeftTranslation : C R →ₐ[R] C R :=
