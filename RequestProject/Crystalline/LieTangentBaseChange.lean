@@ -98,31 +98,31 @@ def dnum2Map (phi : R ⟶ R') : dnum2 R ⟶ dnum2 R' :=
       map_add' := by intro x y; ext <;> simp }
 
 lemma dInl_dnumMap (phi : R ⟶ R') : dInl R ≫ dnumMap phi = phi ≫ dInl R' := by
-  ext x <;> simp [dInl, dnumMap]
+  ext x <;> simp [dInl, dnumMap, TrivSqZeroExt.algebraMap_eq_inl]
 
 lemma dInl2_dnum2Map (phi : R ⟶ R') : dInl2 R ≫ dnum2Map phi = phi ≫ dInl2 R' := by
-  ext x <;> simp [dInl2, dnum2Map]
+  ext x <;> simp [dInl2, dnum2Map, TrivSqZeroExt.algebraMap_eq_inl]
 
 lemma dnumMap_dFst (phi : R ⟶ R') : dnumMap phi ≫ dFst R' = dFst R ≫ phi := by
-  ext x; simp [dFst, dnumMap]
+  ext x <;> simp [dFst, dnumMap, TrivSqZeroExt.algebraMap_eq_inl]
 
 lemma dnumMap_dmap12_lDiag (phi : R ⟶ R') :
     dnumMap phi ≫ dmap12 R' (lDiag R') = dmap12 R (lDiag R) ≫ dnum2Map phi := by
-  ext x <;> simp [dmap12, lDiag, dnumMap, dnum2Map]
+  ext x <;> simp [dmap12, lDiag, dnumMap, dnum2Map, TrivSqZeroExt.algebraMap_eq_inl]
 
 lemma dnumMap_dmap12_inl (phi : R ⟶ R') :
     dnumMap phi ≫ dmap12 R' (LinearMap.inl R' R' R')
       = dmap12 R (LinearMap.inl R R R) ≫ dnum2Map phi := by
-  ext x <;> simp [dmap12, dnumMap, dnum2Map]
+  ext x <;> simp [dmap12, dnumMap, dnum2Map, TrivSqZeroExt.algebraMap_eq_inl]
 
 lemma dnumMap_dmap12_inr (phi : R ⟶ R') :
     dnumMap phi ≫ dmap12 R' (LinearMap.inr R' R' R')
       = dmap12 R (LinearMap.inr R R R) ≫ dnum2Map phi := by
-  ext x <;> simp [dmap12, dnumMap, dnum2Map]
+  ext x <;> simp [dmap12, dnumMap, dnum2Map, TrivSqZeroExt.algebraMap_eq_inl]
 
 lemma dnumMap_dmap11_lScale (phi : R ⟶ R') (r : R) :
     dnumMap phi ≫ dmap11 R' (lScale R' (phi r)) = dmap11 R (lScale R r) ≫ dnumMap phi := by
-  ext x <;> simp [dmap11, lScale, dnumMap]
+  ext x <;> simp [dmap11, lScale, dnumMap, TrivSqZeroExt.algebraMap_eq_inl]
 
 /-! ## 2. The base-change functor and the dual-number points -/
 

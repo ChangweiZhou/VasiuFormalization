@@ -43,7 +43,7 @@ run_cmd liftTermElabM do
   let some val :=
       (env.find?
         `VasiuICM.AffineGroupHopf.SplitReductiveDatum.baseChange_torusConjugationMap).bind
-          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+          (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused split-reductive base-change regression: torus-conjugation \
       comparison became opaque"
   let used := constsOf val
@@ -62,7 +62,7 @@ run_cmd liftTermElabM do
   let some val :=
       (env.find?
         `VasiuICM.AffineGroupHopf.SplitReductiveDatum.baseChange_root_weight).bind
-          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+          (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused split-reductive base-change regression: root-weight \
       transport became opaque"
   let used := constsOf val
@@ -81,7 +81,7 @@ run_cmd liftTermElabM do
   let env <- getEnv
   let some val :=
       (env.find? `VasiuICM.isReductive_baseChange_of_generated).bind
-        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+        (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused split-reductive base-change regression: generated-only \
       reductivity theorem became opaque"
   let used := constsOf val
@@ -126,7 +126,7 @@ run_cmd liftTermElabM do
   let env <- getEnv
   let some val :=
       (env.find? `VasiuICM.isReductive_baseChange_of_closedSubgroupDescent).bind
-        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+        (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused split-reductive base-change regression: closed-subgroup \
       descent reductivity theorem became opaque"
   let used := constsOf val
@@ -143,7 +143,7 @@ run_cmd liftTermElabM do
   let env <- getEnv
   let some injVal :=
       (env.find? `VasiuICM.AffineGroupHopf.toBaseChange_injective_of_faithfullyFlat).bind
-        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+        (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused split-reductive base-change regression: coordinate \
       injectivity lemma became opaque"
   unless (constsOf injVal).contains ``Module.FaithfullyFlat.tensorProduct_mk_injective do
@@ -153,7 +153,7 @@ run_cmd liftTermElabM do
   let some ffVal :=
       (env.find?
         `VasiuICM.isReductive_baseChange_of_closedSubgroupDescent_faithfullyFlat).bind
-          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+          (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused split-reductive base-change regression: faithful-flat \
       reductivity theorem became opaque"
   let used := constsOf ffVal
@@ -180,7 +180,7 @@ run_cmd liftTermElabM do
 
   let some val :=
       (env.find? `VasiuICM.isReductive_baseChange_of_hopfIdealDescent_faithfullyFlat).bind
-        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+        (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused split-reductive base-change regression: Hopf-ideal \
       descent reductivity theorem became opaque"
   let used := constsOf val

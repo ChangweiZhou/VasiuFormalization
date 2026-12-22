@@ -71,7 +71,7 @@ run_cmd liftTermElabM do
   let env <- getEnv
   let some ambientVal :=
       (env.find? `VasiuICM.AE3RepresentedPiClosure.integralAmbient).bind
-        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+        (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused represented-pi-closure regression: integral ambient became opaque"
   unless (constsOf ambientVal).contains
       `VasiuICM.GeneralLinearCoordinate.affineGroup do
@@ -80,7 +80,7 @@ run_cmd liftTermElabM do
 
   let some comparisonVal :=
       (env.find? `VasiuICM.AE3RepresentedPiClosure.ambientGenericEquiv).bind
-        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+        (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused represented-pi-closure regression: ambient comparison became opaque"
   let comparisonUsed := constsOf comparisonVal
   let baseChangeName :=
@@ -95,7 +95,7 @@ run_cmd liftTermElabM do
   let env <- getEnv
   let some genericVal :=
       (env.find? `VasiuICM.AE3RepresentedPiClosure.genericIdeal).bind
-        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+        (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused represented-pi-closure regression: generic ideal became opaque"
   let genericUsed := constsOf genericVal
   unless genericUsed.contains `VasiuICM.HopfIdeal.map &&
@@ -107,7 +107,7 @@ run_cmd liftTermElabM do
 
   let some closureVal :=
       (env.find? `VasiuICM.AE3RepresentedPiClosure.closureInput).bind
-        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+        (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused represented-pi-closure regression: closure input became opaque"
   let closureUsed := constsOf closureVal
   unless closureUsed.contains
@@ -135,7 +135,7 @@ run_cmd liftTermElabM do
 
   let some smoothVal :=
       (env.find? `VasiuICM.AE3RepresentedPiClosure.H0PrimeFlat_of_smooth).bind
-        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+        (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused represented-pi-closure regression: smooth-flat theorem became opaque"
   unless (constsOf smoothVal).contains ``Algebra.Smooth.flat do
     throwError "focused represented-pi-closure regression: smoothness must imply H0Prime \

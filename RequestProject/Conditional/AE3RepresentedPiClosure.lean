@@ -103,7 +103,7 @@ noncomputable def schematicClosureIdeal :
     Ideal (integralAmbient O π R₀ R M₀ G).Coord :=
   (closureInput O π hπ R₀ R M₀ G).contractedIdeal
 
-omit [IsDiscreteValuationRing O] in
+-- Lean 4.31: the statement now references this instance, so it is no longer omitted.
 /-- The contracted ideal has exactly the transported constructed `H'` as its
 π-localized generic fibre. -/
 theorem closureInput_genericFibre :
@@ -163,7 +163,7 @@ noncomputable def genericQuotientEquiv :
     (ambientGenericEquiv O π R₀ R M₀ G).toAlgEquiv
   rfl
 
-omit [IsDiscreteValuationRing O] in
+-- Lean 4.31: the statement now references this instance, so it is no longer omitted.
 /-- Flatness of the constructed generic subgroup follows from flatness of
 `H₀'` by the closed-subgroup base-change theorem and quotient transport. -/
 theorem genericFibreFlat_of_H0PrimeFlat

@@ -30,12 +30,12 @@ private def diag : Name :=
 /-- The constants occurring in the value of `n`, together with those occurring
 in the auxiliary proof declarations that Lean extracted out of it. -/
 private def deepConsts (env : Environment) (n : Name) : NameSet := Id.run do
-  let some val := (env.find? n).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true)) | return {}
+  let some val := (env.find? n).bind (fun c => ConstantInfo.value? c (allowOpaque := true)) | return {}
   let direct := constsOf val
   let mut acc := direct
   for m in direct.toList do
     if n.isPrefixOf m then
-      if let some v2 := (env.find? m).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true)) then
+      if let some v2 := (env.find? m).bind (fun c => ConstantInfo.value? c (allowOpaque := true)) then
         for k in (constsOf v2).toList do
           acc := acc.insert k
   return acc
@@ -70,7 +70,7 @@ comultiplication and counit, with all three structure equations proved here. -/
 run_cmd liftTermElabM do
   let env ← getEnv
   let some bialgVal := (env.find? (diag ++ `descendedBialgebra)).bind
-      (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+      (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused quotient affine-group regression: bialgebra opaque"
   let used := constsOf bialgVal
   unless used.contains ``Bialgebra.ofAlgHom &&
@@ -87,7 +87,7 @@ antipode identities. -/
 run_cmd liftTermElabM do
   let env ← getEnv
   unless (env.find? (diag ++ `descendedHopfAlgebra)).bind
-      (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true)) |>.isSome do
+      (fun c => ConstantInfo.value? c (allowOpaque := true)) |>.isSome do
     throwError "focused quotient affine-group regression: Hopf algebra opaque"
   let used := deepConsts env (diag ++ `descendedHopfAlgebra)
   unless used.contains (diag ++ `descendedAntipode) &&
@@ -129,7 +129,7 @@ run_cmd liftTermElabM do
         diag ++ `restrictionCounitCompatibility),
        (diag ++ `antipodeOverlapCompatibility_proved,
         diag ++ `restrictionAntipodeCompatibility)] do
-    let some val := (env.find? n).bind (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+    let some val := (env.find? n).bind (fun c => ConstantInfo.value? c (allowOpaque := true))
       | throwError "focused quotient affine-group regression: `{n}` became opaque"
     unless (constsOf val).contains source do
       throwError "focused quotient affine-group regression: `{n}` is no longer derived \
@@ -140,7 +140,7 @@ comparison, proved bijective rather than assumed. -/
 run_cmd liftTermElabM do
   let env ← getEnv
   unless (env.find? (diag ++ `chartCoordinateBaseChangeEquiv)).bind
-      (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true)) |>.isSome do
+      (fun c => ConstantInfo.value? c (allowOpaque := true)) |>.isSome do
     throwError "focused quotient affine-group regression: base-change equivalence opaque"
   let used := deepConsts env (diag ++ `chartCoordinateBaseChangeEquiv)
   unless used.contains (diag ++ `nativeCoordinateComparison) &&

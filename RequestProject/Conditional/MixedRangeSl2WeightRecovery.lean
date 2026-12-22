@@ -15,7 +15,7 @@ namespace VasiuICM
 
 open scoped TensorProduct
 
-universe uR uK uM uA uX uB uT
+universe uR uK uM uA uX uB uT uL
 
 variable {R : Type uR} [CommRing R] [Nontrivial R] [IsLocalRing R]
 variable {K : Type uK} [Field K] [Algebra R K]
@@ -39,7 +39,7 @@ structure MixedRangeSl2WeightRecoveryData (p s : ℕ)
   Character : Type uX
   characterFintype : Fintype Character
   characterDecidableEq : DecidableEq Character
-  stringData : Root → BasedSl2StringSumData R M
+  stringData : Root → BasedSl2StringSumData.{uR, uM, uL} R M
   string_dimension_le_s : ∀ α σ, (stringData α).dimension σ ≤ s
   torusLieOperator : Root → Module.End R M
   H_eq_torusLieOperator : ∀ α, (stringData α).H = torusLieOperator α

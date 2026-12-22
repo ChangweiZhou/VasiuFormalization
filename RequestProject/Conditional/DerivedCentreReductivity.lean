@@ -67,7 +67,7 @@ actual represented affine group.  See
 
 namespace VasiuICM
 
-universe u v
+universe u v uX uY
 
 open AffineGroupHopf
 
@@ -148,7 +148,7 @@ structure DerivedCentreGeometry (B : DerivedCentreBase.{u}) where
   actual closed subgroup of an actual represented group, and `F` is the actual
   character-lattice map of `RequestProject/Verified/SplitTorusCharacterKernel`. -/
   IsCharacterKernel :
-    {G : AffineGroupHopf.{u, v} B.R} → G.ClosedSubgroup → SplitTorusCharacterMap → Prop
+    {G : AffineGroupHopf.{u, v} B.R} → G.ClosedSubgroup → SplitTorusCharacterMap.{uX, uY} → Prop
 
 namespace DerivedCentreGeometry
 

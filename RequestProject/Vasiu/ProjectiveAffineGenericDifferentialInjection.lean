@@ -34,11 +34,11 @@ lemma chartSubopenPolynomialMap_comp_C (K : Type u) [Field K]
     (chartSubopenPolynomialMap K i j hij V hV).comp Polynomial.C =
       structuralSectionMap K (p1Struct K) V := by
   ext k
-  have he : (chartEquiv (R := K) i j hij).symm (Polynomial.C k) = cst (Xc i) k := by
+  have he : (chartEquiv (R := K) i j hij).symm (Polynomial.C k) = cst (R := K) (Xc i) k := by
     apply (chartEquiv (R := K) i j hij).injective
     rw [RingEquiv.apply_symm_apply,chartEquiv_cst]
   have hc := ConcreteCategory.congr_hom (chart_constant_structure K i) k
-  change Proj.awayToSection (P1Grading K) (Xc i) (cst (Xc i) k) =
+  change Proj.awayToSection (P1Grading K) (Xc i) (cst (R := K) (Xc i) k) =
     structuralSectionMap K (p1Struct K) (Proj.basicOpen (P1Grading K) (Xc i)) k at hc
   have hn : ((Scheme.ΓSpecIso (.of K)).inv ≫
       (p1Struct K).appLE ⊤ (Proj.basicOpen (P1Grading K) (Xc i)) (by simp)) ≫

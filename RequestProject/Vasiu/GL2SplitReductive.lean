@@ -337,7 +337,7 @@ theorem diagonalTorus_surjective :
           rw [map_add, hx₁, hx₂, TensorProduct.add_tmul]
       | C_mul_T m a =>
           induction q using TensorProduct.induction_on with
-          | zero => exact ⟨0, by simp⟩
+          | zero => exact ⟨0, by simp; try exact map_zero _⟩
           | add q₁ q₂ hq₁ hq₂ =>
               obtain ⟨x₁, hx₁⟩ := hq₁
               obtain ⟨x₂, hx₂⟩ := hq₂
@@ -523,7 +523,7 @@ theorem inverseDiagonal_entry (i j : Fin 2) :
   split_ifs with hij hi
   · exact torusCharacter_antipode 2 firstWeight
   · exact torusCharacter_antipode 2 secondWeight
-  · simp
+  · simp; try exact map_zero _
 
 theorem gl2_comul_entry (i j : Fin 2) :
     (GeneralLinearCoordinate.affineGroup (Fin 2) R).comulAlgHom
@@ -636,7 +636,7 @@ theorem upperRootWeightMap_entry (i j : Fin 2) :
     (torusCharacter R 2 upperWeight ⊗ₜ[R] Polynomial.X))
       (upperPullback (GeneralLinearCoordinate.entry (Fin 2) R i j)) = _
   rw [upperPullback_entry]
-  fin_cases i <;> fin_cases j <;> simp
+  fin_cases i <;> fin_cases j <;> simp <;> first | exact map_one _ | exact map_zero _
 
 theorem lowerRootWeightMap_entry (i j : Fin 2) :
     AffineGroupHopf.rootWeightMap lowerWeight lowerRoot
@@ -649,7 +649,7 @@ theorem lowerRootWeightMap_entry (i j : Fin 2) :
     (torusCharacter R 2 lowerWeight ⊗ₜ[R] Polynomial.X))
       (lowerPullback (GeneralLinearCoordinate.entry (Fin 2) R i j)) = _
   rw [lowerPullback_entry]
-  fin_cases i <;> fin_cases j <;> simp
+  fin_cases i <;> fin_cases j <;> simp <;> first | exact map_one _ | exact map_zero _
 
 theorem upperRoot_weight :
     AffineGroupHopf.torusConjugationMap (diagonalTorus (R := R))

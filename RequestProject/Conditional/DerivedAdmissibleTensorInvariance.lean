@@ -14,6 +14,9 @@ needed for admissibility, not exact generic-locus recovery.
 
 open VasiuICM
 
+-- Mathlib v4.31: the commutator Lie ring on an associative ring is no longer a global instance.
+attribute [local instance 100] LieRing.ofAssociativeRing
+
 universe uK uM
 
 noncomputable section

@@ -17,7 +17,7 @@ reduced-overlap theorem.
 
 namespace VasiuICM
 
-universe uB uM uH uA uL uK uR uT uX uP
+universe uB uM uH uA uL uK uR uT uX uP uBC1 uBC2 uBC3 uBC4 uBC5 uBC6 uBC7
 
 /-- A genuine central isogeny of abstract groups.  This is the group-level
 content of the standard rank-one theorem used in corrected AE.3. -/
@@ -228,7 +228,7 @@ structure GeometricSpecialFibreBigCellTheorem (D : AE3AUTssSpecialFibreData)
     (T₁ : D.MaximalTorus₁) (T₂ : D.MaximalTorus₂)
     (N : NormalizedRootBigCellAdapter D T₁ T₂) where
   algebraicallyClosed : N.Point → Prop
-  bigCell : N.Point → CommonAmbientBigCellData
+  bigCell : N.Point → CommonAmbientBigCellData.{uBC1, uBC2, uBC3, uBC4, uBC5, uBC6, uBC7}
   torusFactor_eq_of_representedTorus_eq :
     D.representedTorus₁ T₁ = D.representedTorus₂ T₂ → ∀ x,
       (bigCell x).torusFactor₁ = (bigCell x).torusFactor₂

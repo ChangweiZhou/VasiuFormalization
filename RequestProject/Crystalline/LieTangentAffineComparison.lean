@@ -150,8 +150,10 @@ def affineDerivation : (AffineCoords.coordAug R G).carrier →ₗ[R] R where
     have hr : tangentPullback v.hom (algebraMap R (AffineCoords.coordAug R G).carrier r)
         = TrivSqZeroExt.inl r := by
       have := congrArg (fun m : R ⟶ dnum R => m.hom r) (tangentPullback_algebraMap v.hom)
-      simpa [AffineCoords.coordAug, AffineCoords.coordAlgebra,
-        RingHom.algebraMap_toAlgebra] using this
+      have hSimpa := this
+      simp [AffineCoords.coordAug, AffineCoords.coordAlgebra,
+        RingHom.algebraMap_toAlgebra] at hSimpa ⊢
+      exact hSimpa
     rw [hr]
     simp [TrivSqZeroExt.snd_mul]
 
@@ -227,8 +229,10 @@ theorem snd_tangentPullback_eq_comparison_universalDerivation
       (fun m : R ⟶ dnum R =>
         m.hom ((AffineCoords.coordAug R G).aug a))
       (tangentPullback_algebraMap v.hom)
-    simpa [AffineCoords.coordAug, AffineCoords.coordAlgebra,
-      RingHom.algebraMap_toAlgebra] using h
+    have hSimpa := h
+    simp [AffineCoords.coordAug, AffineCoords.coordAlgebra,
+      RingHom.algebraMap_toAlgebra] at hSimpa ⊢
+    exact hSimpa
   rw [hscalar]
   simp
 
@@ -567,6 +571,7 @@ theorem affinePointOfRingHom_pullback
       affinePointOfRingHom_comp_toSpecΓ]
   rw [Scheme.ΓSpecIso_naturality]
   simp only [Scheme.toSpecΓ_appTop]
+  all_goals try rfl
 
 /-- A map into an affine scheme is determined by the induced map from global
 coordinates to the source affine ring. -/
@@ -996,10 +1001,11 @@ theorem fromLieAlgChartLeft_over (hUaff : IsAffineOpen U)
   apply CommRingCat.hom_ext
   apply RingHom.ext
   intro r
-  simpa only [Category.assoc, Iso.inv_hom_id_assoc,
+  have hSimpa := ((coordAug (R := R) (G := G) U hUone).tangentAlgHom ell).commutes r
+  simp only [Category.assoc, Iso.inv_hom_id_assoc,
       CommRingCat.comp_apply, CommRingCat.coe_of,
-      coordAug, coordAlgebra, dInl] using
-    ((coordAug (R := R) (G := G) U hUone).tangentAlgHom ell).commutes r
+      coordAug, coordAlgebra, dInl] at hSimpa ⊢
+  exact hSimpa
 
 /-- The chart point reduces to the factored identity section. -/
 theorem fromLieAlgChartLeft_based (hUaff : IsAffineOpen U)
@@ -1032,6 +1038,7 @@ theorem fromLieAlgChartLeft_based (hUaff : IsAffineOpen U)
   rw [← cancel_epi (Scheme.ΓSpecIso Γ(U, ⊤)).inv]
   simp only [Category.assoc, Iso.inv_hom_id_assoc,
     Scheme.toSpecΓ_appTop]
+  try erw [Iso.inv_hom_id_assoc]
   apply CommRingCat.hom_ext
   apply RingHom.ext
   intro a
@@ -1089,6 +1096,7 @@ theorem tangentPullback_fromLieAlg [IsLocalRing R]
       fromLieAlgChartLeft_comp_toSpecΓ]
   rw [Scheme.ΓSpecIso_naturality]
   simp only [Scheme.toSpecΓ_appTop]
+  all_goals try rfl
 
 /-- The chart comparison maps the constructed tangent vector back to the
 original cotangent functional. -/
@@ -1485,10 +1493,11 @@ theorem affineTangentLeft_over [IsAffine G.carrier]
   apply CommRingCat.hom_ext
   apply RingHom.ext
   intro r
-  simpa only [Category.assoc, Iso.inv_hom_id_assoc,
+  have hSimpa := ((AffineCoords.coordAug R G).tangentAlgHom ell).commutes r
+  simp only [Category.assoc, Iso.inv_hom_id_assoc,
       CommRingCat.comp_apply, CommRingCat.coe_of,
-      AffineCoords.coordAug, AffineCoords.coordAlgebra, dInl] using
-    ((AffineCoords.coordAug R G).tangentAlgHom ell).commutes r
+      AffineCoords.coordAug, AffineCoords.coordAlgebra, dInl] at hSimpa ⊢
+  exact hSimpa
 
 /-- The dual-number morphism, now regarded as a morphism over `Spec R`. -/
 def affineTangentOver [IsAffine G.carrier]
@@ -1516,6 +1525,7 @@ theorem tangentPullback_affineTangentOver [IsAffine G.carrier]
       affineTangentLeft_comp_toSpecΓ]
   rw [Scheme.ΓSpecIso_naturality]
   simp only [Scheme.toSpecΓ_appTop, AffineCoords.coordAug]
+  all_goals try rfl
 
 /-- The constructed affine morphism is based at the identity: reducing the
 dual number to zero gives the unit section. -/

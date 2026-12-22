@@ -62,7 +62,7 @@ run_cmd liftTermElabM do
       throwError "focused π-closure regression: `{needed}` is missing"
   let some genericVal :=
       (env.find? `VasiuICM.AE3ConstructedPiClosureData.genericIdeal).bind
-        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+        (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused π-closure regression: `genericIdeal` became opaque"
   let genericUsed := constsOf genericVal
   unless genericUsed.contains `VasiuICM.HopfIdeal.map &&
@@ -71,7 +71,7 @@ run_cmd liftTermElabM do
       from the constructed `HPrime`"
   let some closureVal :=
       (env.find? `VasiuICM.AE3ConstructedPiClosureData.schematicClosureIdeal).bind
-        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+        (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused π-closure regression: contraction became opaque"
   unless (constsOf closureVal).contains
       `VasiuICM.AE3ConstructedPiClosureData.closureInput do

@@ -47,7 +47,7 @@ run_cmd liftTermElabM do
   let some baseChangeVal :=
       (env.find?
         `VasiuICM.AffineGroupHopf.ClosedSubgroup.baseChange_toAffineGroup_flat).bind
-          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+          (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused constructed-flat-closure regression: base-change theorem became opaque"
   let baseChangeUsed := constsOf baseChangeVal
   unless baseChangeUsed.contains ``Module.Flat.baseChange &&
@@ -60,7 +60,7 @@ run_cmd liftTermElabM do
   let some quotientVal :=
       (env.find?
         `VasiuICM.AE3ConstructedPiClosureData.genericQuotientEquiv).bind
-          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+          (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused constructed-flat-closure regression: generic quotient transport \
         became opaque"
   let quotientUsed := constsOf quotientVal
@@ -73,7 +73,7 @@ run_cmd liftTermElabM do
   let some genericVal :=
       (env.find?
         `VasiuICM.AE3ConstructedPiClosureData.genericFibreFlat_of_H0PrimeFlat).bind
-          (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+          (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused constructed-flat-closure regression: generic-flatness derivation \
         became opaque"
   let genericUsed := constsOf genericVal

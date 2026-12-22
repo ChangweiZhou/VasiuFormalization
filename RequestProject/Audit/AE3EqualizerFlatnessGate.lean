@@ -69,7 +69,7 @@ reduction theorem, not from the smoothness or projectivity criteria. -/
 run_cmd liftTermElabM do
   let env ← getEnv
   let some val := (env.find? (diag ++ `descendedAffineGroupOfChartFlat)).bind
-      (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+      (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused equalizer-flatness regression: construction opaque"
   let used := constsOf val
   unless used.contains (diag ++ `coordinateEqualizer_flat_of_chartFlat_of_overlapFlat) do
@@ -86,7 +86,7 @@ run_cmd liftTermElabM do
   let env ← getEnv
   let some val :=
       (env.find? (diag ++ `coordinateEqualizer_flat_of_chartFlat_of_overlapFlat)).bind
-        (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+        (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused equalizer-flatness regression: reduction opaque"
   let used := constsOf val
   unless used.contains `Module.Flat.of_inf_eq_bot_of_quotient_flat do
@@ -102,7 +102,7 @@ flat modules, and not through any geometric criterion. -/
 run_cmd liftTermElabM do
   let env ← getEnv
   let some val := (env.find? (diag ++ `descendedAffineGroupOfChartFlatOnly)).bind
-      (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+      (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused equalizer-flatness regression: construction opaque"
   let used := constsOf val
   unless used.contains (diag ++ `coordinateEqualizer_flat_of_chartFlat) do
@@ -116,7 +116,7 @@ run_cmd liftTermElabM do
 run_cmd liftTermElabM do
   let env ← getEnv
   let some val := (env.find? (diag ++ `coordinateEqualizer_flat_of_chartFlat)).bind
-      (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+      (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused equalizer-flatness regression: reduction opaque"
   let used := constsOf val
   unless used.contains `Module.Flat.of_inf_eq_bot_of_chart_flat do

@@ -418,7 +418,7 @@ theorem polynomialBaseChangeAlgEquiv_one_tmul_X :
   rw [show (Polynomial.toFinsuppIsoAlg k) (Polynomial.X : Polynomial k)
         = AddMonoidAlgebra.single 1 (1 : k) from rfl,
     AddMonoidAlgebra.scalarTensorEquiv_tmul, one_smul,
-    show (AddMonoidAlgebra.mapRangeAlgHom ℕ (Algebra.ofId k S))
+    show (AddMonoidAlgebra.mapAlgHom ℕ (Algebra.ofId k S))
         (AddMonoidAlgebra.single 1 (1 : k)) = AddMonoidAlgebra.single 1 (1 : S) from
       mapRangeRingHom_single_one k S ℕ 1]
   rfl

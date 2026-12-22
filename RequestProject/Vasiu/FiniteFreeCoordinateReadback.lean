@@ -26,8 +26,10 @@ theorem finiteFreeSheafSectionsEquiv_apply (X : Scheme.{u}) (U : X.Opens)
       ModuleCat.piIsoPi_hom_ker_subtype,piComparison_comp_π]
     rw [← F.map_comp]
     congr 1
-    simpa only [Iso.trans_hom,Iso.symm_hom,Category.assoc,
-      biproduct.isoProduct_hom,limit.lift_π] using hc
+    have hSimpa := hc
+    simp only [Iso.trans_hom,Iso.symm_hom,Category.assoc,
+      biproduct.isoProduct_hom,limit.lift_π] at hSimpa ⊢
+    exact hSimpa
   exact ConcreteCategory.congr_hom he s
 
 end VasiuICM

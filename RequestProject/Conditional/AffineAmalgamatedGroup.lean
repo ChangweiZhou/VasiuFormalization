@@ -192,7 +192,7 @@ structure LocalAffineGroupDescentData (D : FiniteAffineAmalgamDiagram) where
   universe, because `AffineGroupHopf.Hom` is universe-homogeneous, whereas the
   descended coordinate algebra is the equalizer inside `∀ i, D.Local i`.  The
   identification with `D.Local i` is `localCoordEquiv`, which is heterogeneous. -/
-  LocalAffineGroup : D.Index → AffineGroupHopf D.R
+  LocalAffineGroup : D.Index → AffineGroupHopf.{_, uG} D.R
   /-- The diagram's local coordinate algebra **is** the coordinate algebra of
   the local affine group, via an actual `D.R`-algebra equivalence. -/
   localCoordEquiv : ∀ i : D.Index, D.Local i ≃ₐ[D.R] (LocalAffineGroup i).Coord
@@ -250,7 +250,7 @@ family at the chart `i`.  They are therefore not free-floating maps. -/
 structure AffineGroupDescentEffectivity (D : FiniteAffineAmalgamDiagram)
     (L : LocalAffineGroupDescentData D) where
   /-- The descended object: one actual finite-type affine group over `D.R`. -/
-  DescendedAffineGroup : AffineGroupHopf D.R
+  DescendedAffineGroup : AffineGroupHopf.{_, uG} D.R
   /-- Its coordinate algebra **is** the compatible-family equalizer of the
   diagram, as a `D.R`-algebra. -/
   coordinateEquiv : D.Equalizer ≃ₐ[D.R] DescendedAffineGroup.Coord

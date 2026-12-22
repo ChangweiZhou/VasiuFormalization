@@ -86,7 +86,7 @@ example {A : CommGroupSchemeOver (Spec R)} (X : MessingVectorExtension A) : Type
   dMessing X
 
 /-- Guard: the carrier is an actual `R`-module, again with no affineness. -/
-example {A : CommGroupSchemeOver (Spec R)} (X : MessingVectorExtension A) :
+noncomputable example {A : CommGroupSchemeOver (Spec R)} (X : MessingVectorExtension A) :
     Module R (dMessing X) :=
   inferInstance
 

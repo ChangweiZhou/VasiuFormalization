@@ -177,7 +177,7 @@ theorem NeronModelInfra.exists_hom_isIso_smoothnessDefect_add_one_le_of_smooth_p
           rw [Scheme.Hom.comp_apply, IsAffineOpen.fromSpec_primeIdealOf]; exact hYs _ hy0
         rw [hfS] at h1
         have h2 : π ∈ ((Spec.map (CommRingCat.ofHom (algebraMap R Γ(X, U)))) (hU.primeIdealOf y)).asIdeal := by
-          rw [h1]
+          erw [h1]
           change π ∈ maximalIdeal R
           rw [hπ]; exact Ideal.mem_span_singleton_self π
         exact h2

@@ -74,7 +74,7 @@ re-proof. -/
 run_cmd liftTermElabM do
   let env ← getEnv
   let some val := (env.find? (fbc ++ `exists_tmul_of_compatible)).bind
-      (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+      (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused comultiplication-range regression: patching opaque"
   let used := constsOf val
   unless used.contains
@@ -90,7 +90,7 @@ comultiplication. -/
 run_cmd liftTermElabM do
   let env ← getEnv
   let some val := (env.find? (cbd ++ `comultiplicationInRange_of_patching)).bind
-      (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+      (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused comultiplication-range regression: range theorem opaque"
   let used := constsOf val
   unless used.contains (fbc ++ `exists_tmul_of_compatible) do
@@ -106,7 +106,7 @@ comultiplication. -/
 run_cmd liftTermElabM do
   let env ← getEnv
   let some val := (env.find? (diag ++ `familyDescendedAffineGroupOfOverlapCompatible)).bind
-      (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+      (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused comultiplication-range regression: construction opaque"
   let used := constsOf val
   unless used.contains (diag ++ `comulInRange_of_overlapCompatible) do
@@ -121,7 +121,7 @@ run_cmd liftTermElabM do
 run_cmd liftTermElabM do
   let env ← getEnv
   let some val := (env.find? (taut ++ `taut_comulOverlapCompatible)).bind
-      (fun c => (ConstantInfo.value? (allowOpaque := true)) c (allowOpaque := true))
+      (fun c => ConstantInfo.value? c (allowOpaque := true))
     | throwError "focused comultiplication-range regression: non-vacuity opaque"
   let used := constsOf val
   unless used.contains (fce ++ `comulOverlapCompatible_of_comulInRange) do

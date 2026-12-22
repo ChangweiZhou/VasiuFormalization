@@ -73,8 +73,10 @@ is the single external interface at that boundary.  Its predicate is indexed
 by the actual character map, and its only theorem says that a finite character
 cokernel represents a finite flat diagonalizable kernel. -/
 structure DiagonalizableKernelTheorem where
-  HasFiniteFlatKernel : SplitTorusCharacterMap → Prop
-  finiteFlat_of_finiteCokernel : ∀ F : SplitTorusCharacterMap,
+  -- Lean 4.31 no longer turns free universes of fields into structure
+  -- universe parameters, so name them to keep the interface universe-polymorphic.
+  HasFiniteFlatKernel : SplitTorusCharacterMap.{uX, uY} → Prop
+  finiteFlat_of_finiteCokernel : ∀ F : SplitTorusCharacterMap.{uX, uY},
     Finite F.characterCokernel → HasFiniteFlatKernel F
 
 /-- **Split-torus finite-kernel conclusion in Vasiu Lemma 3.1.6.**  Rational

@@ -17,8 +17,13 @@ local notation "S" => MvPowerSeries (Fin 2) W
 local notation "E" => ((p : S) - MvPowerSeries.X (0 : Fin 2))
 local notation "Q" => S ⧸ Ideal.span {E}
 
-theorem wittLinearQuotient_isNoetherianRing : IsNoetherianRing Q :=
-  isNoetherianRing_of_ringEquiv (PowerSeries W) (finTwoLinearQuotientEquiv p k).symm
+theorem wittLinearQuotient_isNoetherianRing : IsNoetherianRing Q := by
+  -- Mathlib v4.31: route the Noetherian instance through the DVR structure explicitly.
+  haveI hW : IsNoetherianRing W :=
+    @PrincipalIdealRing.isNoetherianRing _ _
+      (WittVector.isDiscreteValuationRing (p := p) (k := k)).toIsPrincipalIdealRing
+  haveI hN : IsNoetherianRing (PowerSeries W) := inferInstance
+  exact isNoetherianRing_of_ringEquiv (PowerSeries W) (finTwoLinearQuotientEquiv p k).symm
 
 theorem wittLinearQuotientSection_unique [Fintype k]
     (s : W →+* WittVector p Q)

@@ -1,6 +1,9 @@
 import RequestProject.Vasiu.OriginalAffineRestrictionMapData
 import RequestProject.Vasiu.OriginalAffineModelRestrictionFunctoriality
 
+-- Mathlib v4.31: unfolding the restriction maps of the affine family is slower.
+set_option maxHeartbeats 1000000
+
 noncomputable section
 universe u v
 open CategoryTheory AlgebraicGeometry TensorProduct
