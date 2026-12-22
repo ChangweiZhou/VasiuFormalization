@@ -56,14 +56,14 @@ theorem integral_transition_of_classifyingMap_eq (J K : HodgeDomain)
   · obtain ⟨hR,hr⟩ := hpoints
       (residualBasisChange h (1,0)).1.val (residualBasisChange h (1,0)).2.val x0' y0' hP' hp'
     rw [← residual_adjugate_formula J z h (1,0)] at hr
-    have he : Affine.Point.some hR = Affine.Point.some hP := by
+    have he : Affine.Point.some _ _ hR = Affine.Point.some _ _ hP := by
       rw [Affine.Point.some.injEq]
       exact ⟨hc0,hc1⟩
     exact hp.symm.trans (he.symm.trans hr)
   · obtain ⟨hR,hr⟩ := hpoints
       (residualBasisChange h (0,1)).1.val (residualBasisChange h (0,1)).2.val x1' y1' hQ' hq'
     rw [← residual_adjugate_formula J z h (0,1)] at hr
-    have he : Affine.Point.some hR = Affine.Point.some hQ := by
+    have he : Affine.Point.some _ _ hR = Affine.Point.some _ _ hQ := by
       rw [Affine.Point.some.injEq]
       exact ⟨hc2,hc3⟩
     exact hq.symm.trans (he.symm.trans hr)

@@ -55,9 +55,9 @@ theorem residualPeriodClassifyingMap_integral (z : IntegralMatrixGL2)
     (residualBasisChange g (1,0)).1.val (residualBasisChange g (1,0)).2.val x0 y0 hP hp
   obtain ⟨hQnew,hqnew⟩ := hpoints
     (residualBasisChange g (0,1)).1.val (residualBasisChange g (0,1)).2.val x1 y1 hQ hq
-  have hpEq : Affine.Point.some hPnew = Affine.Point.some hP' :=
+  have hpEq : Affine.Point.some _ _ hPnew = Affine.Point.some _ _ hP' :=
     hpnew.trans ((residual_adjugate_formula J z g (1,0)).symm.trans hp'.symm)
-  have hqEq : Affine.Point.some hQnew = Affine.Point.some hQ' :=
+  have hqEq : Affine.Point.some _ _ hQnew = Affine.Point.some _ _ hQ' :=
     hqnew.trans ((residual_adjugate_formula J z g (0,1)).symm.trans hq'.symm)
   have hx0 : variableChangeX V x0 = x0' := by cases hpEq; rfl
   have hy0 : variableChangeY V x0 y0 = y0' := by cases hpEq; rfl

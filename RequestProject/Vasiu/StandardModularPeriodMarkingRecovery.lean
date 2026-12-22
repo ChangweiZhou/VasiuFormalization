@@ -9,10 +9,10 @@ theorem addOrderOf_three_of_tangent {W : WeierstrassCurve K} {x y : K}
     (hns : W.toAffine.Nonsingular x y)
     (hy : y ≠ W.toAffine.negY x y)
     (ht : W.toAffine.addX x x (W.toAffine.slope x x y y) = x) :
-    addOrderOf (Point.some hns) = 3 := by
+    addOrderOf (Point.some _ _ hns) = 3 := by
   have hY : W.toAffine.negAddY x x y (W.toAffine.slope x x y y) = y := by
     simp only [negAddY, ht, sub_self, mul_zero, zero_add]
-  have hd : Point.some hns + Point.some hns = -Point.some hns := by
+  have hd : Point.some _ _ hns + Point.some _ _ hns = -Point.some _ _ hns := by
     rw [Point.add_self_of_Y_ne' hy]
     congr 1
     rw [Point.some.injEq]
@@ -23,9 +23,9 @@ theorem addOrderOf_three_of_tangent {W : WeierstrassCurve K} {x y : K}
 
 theorem variableChange_preserves_order_three {W : WeierstrassCurve K}
     {x y : K} (hns : W.toAffine.Nonsingular x y)
-    (h3 : addOrderOf (Point.some hns) = 3) (V : VariableChange K) :
+    (h3 : addOrderOf (Point.some _ _ hns) = 3) (V : VariableChange K) :
     ∃ hns' : (V • W).toAffine.Nonsingular (variableChangeX V x) (variableChangeY V x y),
-      addOrderOf (Point.some hns') = 3 := by
+      addOrderOf (Point.some _ _ hns') = 3 := by
   obtain ⟨hy,ht,_⟩ := tangent_of_addOrderOf_three hns h3
   have hy' := variableChange_Y_ne (V := V) hy
   have hn : (V • W).toAffine.Nonsingular (variableChangeX V x) (variableChangeY V x y) := by

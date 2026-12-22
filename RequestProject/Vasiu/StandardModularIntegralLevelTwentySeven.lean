@@ -45,7 +45,7 @@ variable {F : Type} [Field F] [DecidableEq F] (p : FieldParams F)
 
 /-- A point with `3P = T` is not `(0, 0)`, so its `y`-coordinate is nonzero. -/
 theorem y_ne_zero_of_three {x y : F} (h : p.curve.toAffine.Nonsingular x y)
-    (h3 : (3 : ℕ) • Point.some h ≠ 0) : y ≠ 0 := by
+    (h3 : (3 : ℕ) • Point.some _ _ h ≠ 0) : y ≠ 0 := by
   intro hy0
   subst hy0
   have e := h.left
@@ -54,19 +54,19 @@ theorem y_ne_zero_of_three {x y : F} (h : p.curve.toAffine.Nonsingular x y)
     FieldParams.curve_a₄, FieldParams.curve_a₆] at e
   have hx : x = 0 := pow_eq_zero_iff (n := 3) (by norm_num) |>.mp (by linear_combination -e)
   subst hx
-  have hT : Point.some h = p.T := rfl
+  have hT : Point.some _ _ h = p.T := rfl
   rw [hT] at h3
   exact h3 p.T_three
 
 /-- A point of exact order nine (in the sense of independence) is not `2`-torsion. -/
 theorem D_ne_zero_of_indep {x y : F} (h : p.curve.toAffine.Nonsingular x y)
-    (h9 : ∀ m : ℤ, m • Point.some h = 0 → (9 : ℤ) ∣ m) : 2 * y + p.a1 * x + p.a3 ≠ 0 := by
+    (h9 : ∀ m : ℤ, m • Point.some _ _ h = 0 → (9 : ℤ) ∣ m) : 2 * y + p.a1 * x + p.a3 ≠ 0 := by
   intro hD
   have hy : p.curve.toAffine.negY x y = y := by
     simp only [negY, FieldParams.curve_a₁, FieldParams.curve_a₃]; linear_combination -hD
-  have hneg : -Point.some h = Point.some h := by
+  have hneg : -Point.some _ _ h = Point.some _ _ h := by
     rw [Point.neg_some]; exact FieldParams.some_eq_some p _ _ rfl hy
-  have h2 : (2 : ℤ) • Point.some h = 0 := by
+  have h2 : (2 : ℤ) • Point.some _ _ h = 0 := by
     rw [two_zsmul]; nth_rewrite 2 [← hneg]; exact add_neg_cancel _
   have := h9 2 h2
   norm_num at this
@@ -74,13 +74,13 @@ theorem D_ne_zero_of_indep {x y : F} (h : p.curve.toAffine.Nonsingular x y)
 /-- Generic final step: trisections of an order-nine basis are a level-27 basis. -/
 theorem levelTwentySeven_of_trisect {xP yP xQ yQ : F}
     (hP : p.curve.toAffine.Nonsingular xP yP) (hQ : p.curve.toAffine.Nonsingular xQ yQ)
-    (h9 : ∀ m n : ℤ, m • Point.some hP + n • Point.some hQ = 0 → (9 : ℤ) ∣ m ∧ (9 : ℤ) ∣ n)
-    (P' Q' : (TripleFormula.W p.a1 p.a3).toAffine.Point) (eP : 3 • P' = Point.some hP)
-    (eQ : 3 • Q' = Point.some hQ) :
-    ∃ P Q : p.curve.toAffine.Point, (3 : ℕ) • P = Point.some hP ∧
-      (3 : ℕ) • Q = Point.some hQ ∧ IndepOfOrder 27 P Q := by
+    (h9 : ∀ m n : ℤ, m • Point.some _ _ hP + n • Point.some _ _ hQ = 0 → (9 : ℤ) ∣ m ∧ (9 : ℤ) ∣ n)
+    (P' Q' : (TripleFormula.W p.a1 p.a3).toAffine.Point) (eP : 3 • P' = Point.some _ _ hP)
+    (eQ : 3 • Q' = Point.some _ _ hQ) :
+    ∃ P Q : p.curve.toAffine.Point, (3 : ℕ) • P = Point.some _ _ hP ∧
+      (3 : ℕ) • Q = Point.some _ _ hQ ∧ IndepOfOrder 27 P Q := by
   refine ⟨P', Q', eP, eQ, ?_⟩
-  have hi : IndepOfOrder (3 ^ (1 + 1)) (Point.some hP) (Point.some hQ) := fun m n h => by
+  have hi : IndepOfOrder (3 ^ (1 + 1)) (Point.some _ _ hP) (Point.some _ _ hQ) := fun m n h => by
     have := h9 m n h
     norm_num; exact this
   have := IndepOfOrder.lift hi

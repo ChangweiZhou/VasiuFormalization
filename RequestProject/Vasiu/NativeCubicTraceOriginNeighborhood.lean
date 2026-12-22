@@ -16,7 +16,7 @@ theorem nonzero_affinePointToSection_range (P : W.toAffine.Point) (hP : P ≠ 0)
     Set.range (affinePointToSection W P).val ⊆ Set.range (affineChartInclusion W) := by
   cases P with
   | zero => exact False.elim (hP rfl)
-  | some h =>
+  | some _ _ h =>
     rintro _ ⟨a,rfl⟩
     exact ⟨Spec.map (CommRingCat.ofHom (affineEquationAlgHom W h.1).toRingHom) a,rfl⟩
 

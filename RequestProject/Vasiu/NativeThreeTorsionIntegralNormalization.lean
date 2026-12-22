@@ -34,7 +34,7 @@ lemma integralTangentChange_map (W : WeierstrassCurve R) (xR sR yR : R)
 lemma integralTangentChange_coefficients (W : WeierstrassCurve R) (xR sR yR : R)
     (hP : (W.baseChange K).toAffine.Nonsingular
       (algebraMap R K xR) (algebraMap R K yR))
-    (hP3 : 3 • Affine.Point.some hP = 0)
+    (hP3 : 3 • Affine.Point.some _ _ hP = 0)
     (hs : algebraMap R K sR = (W.baseChange K).toAffine.slope
       (algebraMap R K xR) (algebraMap R K xR)
       (algebraMap R K yR) (algebraMap R K yR)) :
@@ -61,7 +61,7 @@ its translations and tangent lift are witnesses, not extra assumptions. -/
 theorem exists_integral_tangent_normalization (W : WeierstrassCurve R) [W.IsShortNF]
     [IsMinimal R (W.baseChange K)] (h3 : IsUnit (3 : R)) {x y : K}
     (hP : (W.baseChange K).toAffine.Nonsingular x y)
-    (hP3 : 3 • Affine.Point.some hP = 0) :
+    (hP3 : 3 • Affine.Point.some _ _ hP = 0) :
     ∃ xR sR yR : R, algebraMap R K xR = x ∧ algebraMap R K yR = y ∧
       algebraMap R K sR = (W.baseChange K).toAffine.slope x x y y ∧
       (integralTangentChange xR sR yR • W).a₂ = 0 ∧

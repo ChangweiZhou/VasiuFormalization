@@ -42,7 +42,7 @@ theorem fibreSection_nonsingular (k : Fin 4) (s : Bool) :
 
 /-- The universal section `(k, s)` in the fibre over `phi`. -/
 def fibreSection (k : Fin 4) (s : Bool) : (fibreCurve phi).toAffine.Point :=
-  Point.some (fibreSection_nonsingular phi k s)
+  Point.some _ _ (fibreSection_nonsingular phi k s)
 
 theorem yc_zero_false_eq : yc 0 false = 0 := rfl
 

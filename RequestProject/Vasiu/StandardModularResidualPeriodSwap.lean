@@ -47,9 +47,9 @@ theorem residualPeriodClassifyingMap_swap (J : HodgeDomain) (g : ResidualLevelTh
     residualPeriodClassifyingMap_spec J g
   obtain ⟨V',x0',y0',x1',y1',hP',hQ',hp',hq',hV',h0x',h0y',h1x',h1y'⟩ :=
     residualPeriodClassifyingMap_spec J (g * residualSwapMatrix)
-  have hpEq : Affine.Point.some hP' = Affine.Point.some hQ :=
+  have hpEq : Affine.Point.some _ _ hP' = Affine.Point.some _ _ hQ :=
     hp'.trans ((residualPeriodPoint_swap_first J g).trans hq.symm)
-  have hqEq : Affine.Point.some hQ' = Affine.Point.some hP :=
+  have hqEq : Affine.Point.some _ _ hQ' = Affine.Point.some _ _ hP :=
     hq'.trans ((residualPeriodPoint_swap_second J g).trans hp.symm)
   have hx0 : x0' = x1 := by cases hpEq; rfl
   have hy0 : y0' = y1 := by cases hpEq; rfl

@@ -73,8 +73,8 @@ theorem residualPeriodPoints_affine (J : HodgeDomain) (g : ResidualLevelThreeBas
     ∃ x0 y0 x1 y1 : ℂ,
       ∃ hP : (model J).toAffine.Nonsingular x0 y0,
       ∃ hQ : (model J).toAffine.Nonsingular x1 y1,
-        Affine.Point.some hP = residualPeriodPoint J g (1,0) ∧
-        Affine.Point.some hQ = residualPeriodPoint J g (0,1) ∧ x1 ≠ x0 := by
+        Affine.Point.some _ _ hP = residualPeriodPoint J g (1,0) ∧
+        Affine.Point.some _ _ hQ = residualPeriodPoint J g (0,1) ∧ x1 ≠ x0 := by
   have hp : residualPeriodPoint J g (1,0) ≠ 0 := by
     simp only [ne_eq, residualPeriodPoint_eq_zero_iff]; decide
   have hq : residualPeriodPoint J g (0,1) ≠ 0 := by
@@ -113,8 +113,8 @@ theorem exists_residualPeriodClassifyingMap (J : HodgeDomain) (g : ResidualLevel
       ∃ V : VariableChange ℂ, ∃ x0 y0 x1 y1 : ℂ,
       ∃ hP : (model J).toAffine.Nonsingular x0 y0,
       ∃ hQ : (model J).toAffine.Nonsingular x1 y1,
-        Affine.Point.some hP = residualPeriodPoint J g (1,0) ∧
-        Affine.Point.some hQ = residualPeriodPoint J g (0,1) ∧
+        Affine.Point.some _ _ hP = residualPeriodPoint J g (1,0) ∧
+        Affine.Point.some _ _ hQ = residualPeriodPoint J g (0,1) ∧
         V • model J = fibreCurve phi ∧
         variableChangeX V x0 = 0 ∧ variableChangeY V x0 y0 = 0 ∧
         variableChangeX V x1 = phi c ∧ variableChangeY V x1 y1 = phi (b+c) := by
@@ -141,8 +141,8 @@ theorem residualPeriodClassifyingMap_spec (J : HodgeDomain) (g : ResidualLevelTh
     ∃ V : VariableChange ℂ, ∃ x0 y0 x1 y1 : ℂ,
       ∃ hP : (model J).toAffine.Nonsingular x0 y0,
       ∃ hQ : (model J).toAffine.Nonsingular x1 y1,
-        Affine.Point.some hP = residualPeriodPoint J g (1,0) ∧
-        Affine.Point.some hQ = residualPeriodPoint J g (0,1) ∧
+        Affine.Point.some _ _ hP = residualPeriodPoint J g (1,0) ∧
+        Affine.Point.some _ _ hQ = residualPeriodPoint J g (0,1) ∧
         V • model J = fibreCurve (residualPeriodClassifyingMap J g) ∧
         variableChangeX V x0 = 0 ∧ variableChangeY V x0 y0 = 0 ∧
         variableChangeX V x1 = residualPeriodClassifyingMap J g c ∧

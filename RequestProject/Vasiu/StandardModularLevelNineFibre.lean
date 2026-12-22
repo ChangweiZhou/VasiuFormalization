@@ -124,7 +124,7 @@ def Q0 : p.curve.toAffine.Point := .some p.Q0_nonsingular
 
 theorem some_eq_some {x₁ y₁ x₂ y₂ : F} (h₁ : p.curve.toAffine.Nonsingular x₁ y₁)
     (h₂ : p.curve.toAffine.Nonsingular x₂ y₂) (hx : x₁ = x₂) (hy : y₁ = y₂) :
-    Point.some h₁ = Point.some h₂ := by
+    Point.some _ _ h₁ = Point.some _ _ h₂ := by
   subst hx; subst hy; rfl
 
 variable [DecidableEq F]
@@ -133,8 +133,8 @@ theorem three_nsmul_of_double {x y : F} (h : p.curve.toAffine.Nonsingular x y)
     (hy : y ≠ p.curve.toAffine.negY x y)
     (hX : p.curve.toAffine.addX x x (p.curve.toAffine.slope x x y y) = x)
     (hY : p.curve.toAffine.negAddY x x y (p.curve.toAffine.slope x x y y) = y) :
-    (3 : ℕ) • Point.some h = 0 := by
-  have h2 : Point.some h + Point.some h = -Point.some h := by
+    (3 : ℕ) • Point.some _ _ h = 0 := by
+  have h2 : Point.some _ _ h + Point.some _ _ h = -Point.some _ _ h := by
     rw [Point.add_self_of_Y_ne' hy]
     exact congrArg Neg.neg (p.some_eq_some _ _ hX hY)
   rw [three_nsmul, ← add_assoc, h2, neg_add_cancel]
@@ -232,7 +232,7 @@ theorem add_chord {X₁ Y₁ X₂ Y₂ Zn Kz M K X₃ Y₃ : F}
     (hY : M * (X₃ - X₁) + Y₁ * K = Y₃ * K) :
     ∃ h₃ : p.curve.toAffine.Nonsingular (X₃ / p.lam ^ 2)
         (p.curve.toAffine.negY (X₃ / p.lam ^ 2) (Y₃ / p.lam ^ 3)),
-      Point.some h₁ + Point.some h₂ = Point.some h₃ := by
+      Point.some _ _ h₁ + Point.some _ _ h₂ = Point.some _ _ h₃ := by
   have hl := p.lam_ne_zero
   have hX12 : X₁ - X₂ ≠ 0 := fun h => hKz (by rw [← hZ, h, zero_mul])
   have hx : X₁ / p.lam ^ 2 ≠ X₂ / p.lam ^ 2 := by
@@ -267,7 +267,7 @@ theorem add_tangent {X Y Dn Kd M K X₃ Y₃ : F}
     (hY : M * (X₃ - X) + Y * K = Y₃ * K) :
     ∃ h₃ : p.curve.toAffine.Nonsingular (X₃ / p.lam ^ 2)
         (p.curve.toAffine.negY (X₃ / p.lam ^ 2) (Y₃ / p.lam ^ 3)),
-      Point.some h₁ + Point.some h₁ = Point.some h₃ := by
+      Point.some _ _ h₁ + Point.some _ _ h₁ = Point.some _ _ h₃ := by
   have hl := p.lam_ne_zero
   have hDne : 2 * Y + p.lam * p.a1 * X + p.lam ^ 3 * p.a3 ≠ 0 :=
     fun h => hKd (by rw [← hD, h, zero_mul])
@@ -372,9 +372,9 @@ theorem Q0_scaled : p.curve.toAffine.Nonsingular (zXq0.eval p.w p.c / p.lam ^ 2)
     mul_div_cancel_left₀ _ (pow_ne_zero _ hl)]
   exact p.Q0_nonsingular
 
-theorem T_eq_scaled : p.T = Point.some p.T_scaled := p.some_eq_some _ _ (by simp) (by simp)
+theorem T_eq_scaled : p.T = Point.some _ _ p.T_scaled := p.some_eq_some _ _ (by simp) (by simp)
 
-theorem Q0_eq_scaled : p.Q0 = Point.some p.Q0_scaled := by
+theorem Q0_eq_scaled : p.Q0 = Point.some _ _ p.Q0_scaled := by
   have hl := p.lam_ne_zero
   refine p.some_eq_some _ _ ?_ ?_
   · rw [zXq0_eval, mul_div_cancel_left₀ _ (pow_ne_zero _ hl)]
@@ -423,7 +423,7 @@ def mulV : p.PRoots :=
 theorem double_eq : ∃ h₃ : p.curve.toAffine.Nonsingular (XdblP.eval p.w p.c r.u r.v / p.lam ^ 2)
       (p.curve.toAffine.negY (XdblP.eval p.w p.c r.u r.v / p.lam ^ 2)
         (YdblP.eval p.w p.c r.u r.v / p.lam ^ 3)),
-    r.point + r.point = Point.some h₃ := by
+    r.point + r.point = Point.some _ _ h₃ := by
   have ht := P_tinv p.hw r.hu r.hv
   have hs := P_slopeT p.hw r.hu r.hv
   have hx := P_dblX p.hw r.hu r.hv
@@ -439,7 +439,7 @@ theorem double_eq : ∃ h₃ : p.curve.toAffine.Nonsingular (XdblP.eval p.w p.c 
 theorem chord_eq : ∃ h₃ : p.curve.toAffine.Nonsingular (XdblP.eval p.w p.c r.u r.v / p.lam ^ 2)
       (p.curve.toAffine.negY (XdblP.eval p.w p.c r.u r.v / p.lam ^ 2)
         (YdblP.eval p.w p.c r.u r.v / p.lam ^ 3)),
-    p.T + -r.point = Point.some h₃ := by
+    p.T + -r.point = Point.some _ _ h₃ := by
   have hxi := P_xinv p.hw r.hu r.hv
   have hs := P_slopeC p.hw r.hu r.hv
   have hx := P_chdX p.hw r.hu r.hv
@@ -448,7 +448,7 @@ theorem chord_eq : ∃ h₃ : p.curve.toAffine.Nonsingular (XdblP.eval p.w p.c r
   have hneg : p.curve.toAffine.Nonsingular (r.X / p.lam ^ 2)
       ((-r.Y - p.lam * p.a1 * r.X - p.lam ^ 3 * p.a3) / p.lam ^ 3) := by
     rw [← negY_scaled]; exact (nonsingular_neg _ _).mpr r.nonsingular
-  have hnegpt : -r.point = Point.some hneg := by
+  have hnegpt : -r.point = Point.some _ _ hneg := by
     rw [point, Point.neg_some]; exact p.some_eq_some _ _ rfl (negY_scaled _ _ _)
   rw [T_eq_scaled, hnegpt]
   exact p.add_chord p.T_scaled hneg (Zn := -XnP.eval p.w p.c r.u r.v)
@@ -480,7 +480,7 @@ theorem point_mulU : r.mulU.point = r.point + p.T := by
     (by (try simp only [X, Y]); linear_combination hxi) (p.unitMonomial_ne_zero _ _ _ _)
     (p.unitMonomial_ne_zero _ _ _ _) (by (try simp only [X, Y]); linear_combination (YP.eval p.w p.c r.u r.v) * hxi)
     (by (try simp only [X, Y]); linear_combination hx) (by (try simp only [X, Y]); linear_combination -hy)
-  rw [T_eq_scaled, show r.point = Point.some r.nonsingular from rfl, hsum]
+  rw [T_eq_scaled, show r.point = Point.some _ _ r.nonsingular from rfl, hsum]
   refine p.some_eq_some _ _ rfl ?_
   rw [negY_scaled]; simp only [mulU, Y]; field_simp [p.lam_ne_zero]; ring
 
@@ -501,7 +501,7 @@ theorem point_mulV : r.mulV.point = r.point + p.Q0 := by
     (p.unitMonomial_ne_zero _ _ _ _)
     (by (try simp only [X, Y]); linear_combination (YP.eval p.w p.c r.u r.v - zYq0.eval p.w p.c) * hzi)
     (by (try simp only [X, Y]); linear_combination hx) (by (try simp only [X, Y]); linear_combination -hy)
-  rw [Q0_eq_scaled, show r.point = Point.some r.nonsingular from rfl, hsum]
+  rw [Q0_eq_scaled, show r.point = Point.some _ _ r.nonsingular from rfl, hsum]
   refine p.some_eq_some _ _ rfl ?_
   rw [negY_scaled]; simp only [mulV, Y]; field_simp [p.lam_ne_zero]; ring
 
@@ -549,7 +549,7 @@ def mulV : p.QRoots :=
 theorem double_eq : ∃ h₃ : p.curve.toAffine.Nonsingular (XdblQ.eval p.w p.c r.u r.v / p.lam ^ 2)
       (p.curve.toAffine.negY (XdblQ.eval p.w p.c r.u r.v / p.lam ^ 2)
         (YdblQ.eval p.w p.c r.u r.v / p.lam ^ 3)),
-    r.point + r.point = Point.some h₃ := by
+    r.point + r.point = Point.some _ _ h₃ := by
   have ht := Q_tinv p.hw r.hu r.hv
   have hs := Q_slopeT p.hw r.hu r.hv
   have hx := Q_dblX p.hw r.hu r.hv
@@ -565,7 +565,7 @@ theorem double_eq : ∃ h₃ : p.curve.toAffine.Nonsingular (XdblQ.eval p.w p.c 
 theorem chord_eq : ∃ h₃ : p.curve.toAffine.Nonsingular (XdblQ.eval p.w p.c r.u r.v / p.lam ^ 2)
       (p.curve.toAffine.negY (XdblQ.eval p.w p.c r.u r.v / p.lam ^ 2)
         (YdblQ.eval p.w p.c r.u r.v / p.lam ^ 3)),
-    p.Q0 + -r.point = Point.some h₃ := by
+    p.Q0 + -r.point = Point.some _ _ h₃ := by
   have hzi := Q_zinv p.hw r.hu r.hv
   have hs := Q_slopeC p.hw r.hu r.hv
   have hx := Q_chdX p.hw r.hu r.hv
@@ -574,7 +574,7 @@ theorem chord_eq : ∃ h₃ : p.curve.toAffine.Nonsingular (XdblQ.eval p.w p.c r
   have hneg : p.curve.toAffine.Nonsingular (r.X / p.lam ^ 2)
       ((-r.Y - p.lam * p.a1 * r.X - p.lam ^ 3 * p.a3) / p.lam ^ 3) := by
     rw [← negY_scaled]; exact (nonsingular_neg _ _).mpr r.nonsingular
-  have hnegpt : -r.point = Point.some hneg := by
+  have hnegpt : -r.point = Point.some _ _ hneg := by
     rw [point, Point.neg_some]; exact p.some_eq_some _ _ rfl (negY_scaled _ _ _)
   rw [Q0_eq_scaled, hnegpt]
   exact p.add_chord p.Q0_scaled hneg (Zn := -ZnQ.eval p.w p.c r.u r.v)
@@ -606,7 +606,7 @@ theorem point_mulU : r.mulU.point = r.point + p.T := by
     (by (try simp only [X, Y]); linear_combination hxi) (p.unitMonomial_ne_zero _ _ _ _)
     (p.unitMonomial_ne_zero _ _ _ _) (by (try simp only [X, Y]); linear_combination (YQ.eval p.w p.c r.u r.v) * hxi)
     (by (try simp only [X, Y]); linear_combination hx) (by (try simp only [X, Y]); linear_combination -hy)
-  rw [T_eq_scaled, show r.point = Point.some r.nonsingular from rfl, hsum]
+  rw [T_eq_scaled, show r.point = Point.some _ _ r.nonsingular from rfl, hsum]
   refine p.some_eq_some _ _ rfl ?_
   rw [negY_scaled]; simp only [mulU, Y]; field_simp [p.lam_ne_zero]; ring
 
@@ -627,7 +627,7 @@ theorem point_mulV : r.mulV.point = r.point + p.Q0 := by
     (p.unitMonomial_ne_zero _ _ _ _)
     (by (try simp only [X, Y]); linear_combination (YQ.eval p.w p.c r.u r.v - zYq0.eval p.w p.c) * hzi)
     (by (try simp only [X, Y]); linear_combination hx) (by (try simp only [X, Y]); linear_combination -hy)
-  rw [Q0_eq_scaled, show r.point = Point.some r.nonsingular from rfl, hsum]
+  rw [Q0_eq_scaled, show r.point = Point.some _ _ r.nonsingular from rfl, hsum]
   refine p.some_eq_some _ _ rfl ?_
   rw [negY_scaled]; simp only [mulV, Y]; field_simp [p.lam_ne_zero]; ring
 

@@ -13,7 +13,7 @@ variable {K : Type*} [Field K] (W : WeierstrassCurve K) {x y : K}
 local instance tangentNormalizationDecidableEq : DecidableEq K := Classical.decEq K
 
 lemma tangent_monic_relation (hP : W.toAffine.Nonsingular x y)
-    (h3 : 3 • (Point.some hP) = 0) :
+    (h3 : 3 • (Point.some _ _ hP) = 0) :
     (W.toAffine.slope x x y y) ^ 2 + W.a₁ * W.toAffine.slope x x y y -
       (W.a₂ + 3 * x) = 0 := by
   have hy := WeierstrassCubic.nativeAffineThreeTorsion_y_ne_negY W hP h3
@@ -25,7 +25,7 @@ lemma tangent_monic_relation (hP : W.toAffine.Nonsingular x y)
   linear_combination hx
 
 lemma tangent_cleared_relation (hP : W.toAffine.Nonsingular x y)
-    (h3 : 3 • (Point.some hP) = 0) :
+    (h3 : 3 • (Point.some _ _ hP) = 0) :
     W.toAffine.slope x x y y * (2 * y + W.a₁ * x + W.a₃) =
       3 * x ^ 2 + 2 * W.a₂ * x + W.a₄ - W.a₁ * y := by
   have hy := WeierstrassCubic.nativeAffineThreeTorsion_y_ne_negY W hP h3
@@ -42,7 +42,7 @@ def tangentChange (x y : K) : VariableChange K :=
 lemma tangentChange_u (x y : K) : (tangentChange W x y).u = 1 := rfl
 
 lemma tangentChange_coefficients (hP : W.toAffine.Nonsingular x y)
-    (h3 : 3 • (Point.some hP) = 0) :
+    (h3 : 3 • (Point.some _ _ hP) = 0) :
     (tangentChange W x y • W).a₂ = 0 ∧
       (tangentChange W x y • W).a₄ = 0 ∧ (tangentChange W x y • W).a₆ = 0 := by
   have hm := tangent_monic_relation W hP h3

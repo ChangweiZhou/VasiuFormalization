@@ -19,7 +19,7 @@ theorem exists_nodal_normalization_of_singular_threeTorsion
     (hc : IsUnit W.c₄) (xR yR : R)
     (hP : (W.baseChange K).toAffine.Nonsingular
       (algebraMap R K xR) (algebraMap R K yR))
-    (hP3 : 3 • Affine.Point.some hP = 0)
+    (hP3 : 3 • Affine.Point.some _ _ hP = 0)
     (he : (W.map (IsLocalRing.residue R)).toAffine.Equation
       (IsLocalRing.residue R xR) (IsLocalRing.residue R yR))
     (hsing : ¬ (W.map (IsLocalRing.residue R)).toAffine.Nonsingular

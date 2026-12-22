@@ -53,7 +53,7 @@ are removed by the single condition t² != 3r. -/
 abbrev Slope := {t : k // t ^ 2 ≠ 3 * r}
 
 def slopePoint (h2 : (2 : k) ≠ 0) (t : Slope r) : (node r).toAffine.Point :=
-  Point.some ((node_nonsingular_iff r h2 (t.val ^ 2 - 3 * r)
+  Point.some _ _ ((node_nonsingular_iff r h2 (t.val ^ 2 - 3 * r)
     (t.val * (t.val ^ 2 - 3 * r))).mpr ⟨by
     rw [node_equation]
     ring, sub_ne_zero.mpr t.property⟩)
@@ -72,7 +72,7 @@ def pointSlope (h2 : (2 : k) ≠ 0) : (node r).toAffine.Point → Option (Slope 
 
 def slopeToPoint (h2 : (2 : k) ≠ 0) : Option (Slope r) → (node r).toAffine.Point
   | none => 0
-  | some t => slopePoint r h2 t
+  | some _ _ t => slopePoint r h2 t
 
 lemma pointSlope_slopePoint (h2 : (2 : k) ≠ 0) (t : Slope r) :
     pointSlope r h2 (slopePoint r h2 t) = some t := by
@@ -83,7 +83,7 @@ lemma pointSlope_slopePoint (h2 : (2 : k) ≠ 0) (t : Slope r) :
 
 lemma slopePoint_pointSlope (h2 : (2 : k) ≠ 0) {x y : k}
     (h : (node r).toAffine.Nonsingular x y) :
-    slopePoint r h2 ⟨y / x, pointSlope_valid r h2 h⟩ = Point.some h := by
+    slopePoint r h2 ⟨y / x, pointSlope_valid r h2 h⟩ = Point.some _ _ h := by
   have hx := ((node_nonsingular_iff r h2 x y).mp h).2
   have hx' : (y / x) ^ 2 - 3 * r = x := by
     rw [slope_square r h2 h]
@@ -103,12 +103,12 @@ def nodeSlopeEquiv (h2 : (2 : k) ≠ 0) : (node r).toAffine.Point ≃ Option (Sl
     intro P
     cases P with
     | zero => rfl
-    | some h => exact slopePoint_pointSlope r h2 h
+    | some _ _ h => exact slopePoint_pointSlope r h2 h
   right_inv := by
     intro t
     cases t with
     | none => rfl
-    | some t => exact pointSlope_slopePoint r h2 t
+    | some _ _ t => exact pointSlope_slopePoint r h2 t
 
 end VasiuICM.NativeNodeSlopeParameterization
 #print axioms VasiuICM.NativeNodeSlopeParameterization.node_nonsingular_iff

@@ -241,25 +241,25 @@ theorem deuringCurve_Δ (a1 a3 : K) :
 meets the curve again at the point itself. -/
 theorem tangent_of_addOrderOf_three [DecidableEq K] {W : WeierstrassCurve K}
     {x y : K} (hns : W.toAffine.Nonsingular x y)
-    (horder : addOrderOf (Point.some hns) = 3) :
+    (horder : addOrderOf (Point.some _ _ hns) = 3) :
     y ≠ W.toAffine.negY x y ∧
       W.toAffine.addX x x (W.toAffine.slope x x y y) = x ∧
       W.toAffine.negAddY x x y (W.toAffine.slope x x y y) = y := by
-  have hP3 : (3 : ℕ) • (Point.some hns) = 0 := by
+  have hP3 : (3 : ℕ) • (Point.some _ _ hns) = 0 := by
     rw [← horder]; exact addOrderOf_nsmul_eq_zero _
   have hy : y ≠ W.toAffine.negY x y := by
     intro hcon
-    have h2 : Point.some hns + Point.some hns = 0 := Point.add_self_of_Y_eq hcon
-    have hz : Point.some hns = 0 := by
-      have h1 : (3 : ℕ) • (Point.some hns) = Point.some hns := by
+    have h2 : Point.some _ _ hns + Point.some _ _ hns = 0 := Point.add_self_of_Y_eq hcon
+    have hz : Point.some _ _ hns = 0 := by
+      have h1 : (3 : ℕ) • (Point.some _ _ hns) = Point.some _ _ hns := by
         rw [show (3 : ℕ) = 2 + 1 from rfl, add_smul, two_nsmul, h2, one_nsmul, zero_add]
       rw [hP3] at h1
       exact h1.symm
     exact Point.some_ne_zero hns hz
   refine ⟨hy, ?_, ?_⟩ <;>
-  · have hdouble : Point.some hns + Point.some hns = -Point.some hns := by
-      have h1 : (3 : ℕ) • (Point.some hns)
-          = Point.some hns + Point.some hns + Point.some hns := by
+  · have hdouble : Point.some _ _ hns + Point.some _ _ hns = -Point.some _ _ hns := by
+      have h1 : (3 : ℕ) • (Point.some _ _ hns)
+          = Point.some _ _ hns + Point.some _ _ hns + Point.some _ _ hns := by
         rw [show (3 : ℕ) = 2 + 1 from rfl, add_smul, two_nsmul, one_nsmul]
       rw [hP3] at h1
       exact eq_neg_of_add_eq_zero_left h1.symm
@@ -310,7 +310,7 @@ variables to a curve `Y² + a₁XY + a₃Y = X³` with `a₃ ≠ 0`, taking that
 the origin. -/
 theorem exists_deuringCurve_of_addOrderOf_three [DecidableEq K]
     {W : WeierstrassCurve K} {x0 y0 : K} (hns : W.toAffine.Nonsingular x0 y0)
-    (horder : addOrderOf (Point.some hns) = 3) :
+    (horder : addOrderOf (Point.some _ _ hns) = 3) :
     ∃ (a1 a3 : K) (V : VariableChange K), a3 ≠ 0 ∧ V • W = deuringCurve a1 a3 ∧
       (∀ x : K, variableChangeX V x = x - x0) ∧
       (∀ x y : K, variableChangeY V x y
@@ -389,8 +389,8 @@ omit [CharZero K] in
 curves. -/
 theorem exists_nonsingular_addOrderOf_three_of_eq [DecidableEq K]
     {W W' : WeierstrassCurve K} (hWW : W = W') {x y : K}
-    {hns : W.toAffine.Nonsingular x y} (h3 : addOrderOf (Point.some hns) = 3) :
-    ∃ hns' : W'.toAffine.Nonsingular x y, addOrderOf (Point.some hns') = 3 := by
+    {hns : W.toAffine.Nonsingular x y} (h3 : addOrderOf (Point.some _ _ hns) = 3) :
+    ∃ hns' : W'.toAffine.Nonsingular x y, addOrderOf (Point.some _ _ hns') = 3 := by
   subst hWW
   exact ⟨hns, h3⟩
 
@@ -403,7 +403,7 @@ theorem paramCurve_secondPoint_addOrderOf [DecidableEq K]
     (hgamma : gamma ≠ 0) (ha3 : paramA3 beta gamma ≠ 0)
     (hsf : paramSmoothFactor beta gamma ≠ 0) :
     ∃ hns : (paramCurve beta gamma).toAffine.Nonsingular gamma (beta + gamma),
-      addOrderOf (Point.some hns) = 3 := by
+      addOrderOf (Point.some _ _ hns) = 3 := by
   set phi := paramHom beta gamma hrel hgamma ha3 hsf with hphi
   have hco : phi c = gamma := paramHom_c beta gamma hrel hgamma ha3 hsf
   have hco2 : phi (b + c) = beta + gamma := by
@@ -411,7 +411,7 @@ theorem paramCurve_secondPoint_addOrderOf [DecidableEq K]
   have hns0 : (fibreCurve phi).toAffine.Nonsingular gamma (beta + gamma) := by
     rw [← hco2, ← hco]
     exact secondFibrePoint_nonsingular phi
-  have h3 : addOrderOf (Point.some hns0) = 3 := by
+  have h3 : addOrderOf (Point.some _ _ hns0) = 3 := by
     rw [WeierstrassPoint_some_eq_some hns0 (secondFibrePoint_nonsingular phi)
       hco.symm hco2.symm]
     exact secondFibreSection_addOrderOf phi
@@ -464,7 +464,7 @@ omit [CharZero K] in
 `X`-coordinate satisfies the cubic factor of the three-division polynomial. -/
 theorem deuring_cubic_of_order_three [DecidableEq K] {a1 a3 x y : K} (hx : x ≠ 0)
     (hns : (deuringCurve a1 a3).toAffine.Nonsingular x y)
-    (horder : addOrderOf (Point.some hns) = 3) :
+    (horder : addOrderOf (Point.some _ _ hns) = 3) :
     3 * x ^ 3 + a1 ^ 2 * x ^ 2 + 3 * a1 * a3 * x + 3 * a3 ^ 2 = 0 :=
   let h := tangent_of_addOrderOf_three hns horder
   deuring_cubic_of_tangent hx hns.1 h.1 h.2.1
@@ -606,7 +606,7 @@ universal section. -/
 theorem existsUnique_param_of_deuring [DecidableEq K] {a1 a3 x y : K}
     (ha3 : a3 ≠ 0) (hsm : a1 ^ 3 - 27 * a3 ≠ 0) (hx : x ≠ 0)
     (hns : (deuringCurve a1 a3).toAffine.Nonsingular x y)
-    (horder : addOrderOf (Point.some hns) = 3) :
+    (horder : addOrderOf (Point.some _ _ hns) = 3) :
     ∃! p : K × K, IsAdmissibleParam p.1 p.2 ∧
       ∃ V : VariableChange K, V • deuringCurve a1 a3 = paramCurve p.1 p.2 ∧
         variableChangeX V 0 = 0 ∧ variableChangeY V 0 0 = 0 ∧
@@ -634,8 +634,8 @@ change of variables carrying `W` to the fibre of the universal family at
 the second universal section. -/
 theorem existsUnique_param_of_levelThreeBasis [DecidableEq K]
     {W : WeierstrassCurve K} {x0 y0 x1 y1 : K} (hd : W.Δ ≠ 0)
-    (hP : W.toAffine.Nonsingular x0 y0) (hPorder : addOrderOf (Point.some hP) = 3)
-    (hQ : W.toAffine.Nonsingular x1 y1) (hQorder : addOrderOf (Point.some hQ) = 3)
+    (hP : W.toAffine.Nonsingular x0 y0) (hPorder : addOrderOf (Point.some _ _ hP) = 3)
+    (hQ : W.toAffine.Nonsingular x1 y1) (hQorder : addOrderOf (Point.some _ _ hQ) = 3)
     (hne : x1 ≠ x0) :
     ∃! p : K × K, IsAdmissibleParam p.1 p.2 ∧
       ∃ V : VariableChange K, V • W = paramCurve p.1 p.2 ∧

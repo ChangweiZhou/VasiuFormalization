@@ -13,7 +13,7 @@ local instance : DecidableEq K := Classical.decEq K
 
  theorem aeval_psiThree_eq_zero (W : WeierstrassCurve R) {x y : K}
     (hP : (W.baseChange K).toAffine.Nonsingular x y)
-    (hP3 : 3 • Affine.Point.some hP = 0) : aeval x W.Ψ₃ = 0 := by
+    (hP3 : 3 • Affine.Point.some _ _ hP = 0) : aeval x W.Ψ₃ = 0 := by
   have h := WeierstrassCubic.nativeAffineThreeTorsion_psiThree_eq_zero
     (W.baseChange K) hP hP3
   change (W.map (algebraMap R K)).Ψ₃.eval x = 0 at h
@@ -23,7 +23,7 @@ local instance : DecidableEq K := Classical.decEq K
 theorem exists_integral_point (W : WeierstrassCurve R) [W.IsShortNF]
     (h3 : IsUnit (3 : R)) {x y : K}
     (hP : (W.baseChange K).toAffine.Nonsingular x y)
-    (hP3 : 3 • Affine.Point.some hP = 0) :
+    (hP3 : 3 • Affine.Point.some _ _ hP = 0) :
     ∃ xR yR : R, algebraMap R K xR = x ∧ algebraMap R K yR = y ∧
       W.Ψ₃.eval xR = 0 ∧ W.toAffine.Equation xR yR :=
   WeierstrassThreeDivisionIntegralSpecialization.exists_integral_point W h3
@@ -34,7 +34,7 @@ theorem exists_integral_point_in_maximalIdeal (W : WeierstrassCurve R) [W.IsShor
     (hA : W.a₄ ∈ IsLocalRing.maximalIdeal R)
     (hB : W.a₆ ∈ IsLocalRing.maximalIdeal R) {x y : K}
     (hP : (W.baseChange K).toAffine.Nonsingular x y)
-    (hP3 : 3 • Affine.Point.some hP = 0) :
+    (hP3 : 3 • Affine.Point.some _ _ hP = 0) :
     ∃ xR yR : R, algebraMap R K xR = x ∧ algebraMap R K yR = y ∧
       xR ∈ IsLocalRing.maximalIdeal R ∧ yR ∈ IsLocalRing.maximalIdeal R :=
   WeierstrassThreeDivisionIntegralSpecialization.exists_integral_point_in_maximalIdeal

@@ -77,8 +77,8 @@ theorem nodeUnitEquiv_add (P Q : (node r).toAffine.Point) :
   | @some x y hP =>
     cases Q with
     | zero =>
-      change nodeUnitEquiv r s h2 hs hS (Point.some hP) =
-        nodeUnitEquiv r s h2 hs hS (Point.some hP) * 1
+      change nodeUnitEquiv r s h2 hs hS (Point.some _ _ hP) =
+        nodeUnitEquiv r s h2 hs hS (Point.some _ _ hP) * 1
       exact (mul_one _).symm
     | @some x' y' hQ =>
       rw [← slopePoint_pointSlope r h2 hP, ← slopePoint_pointSlope r h2 hQ]

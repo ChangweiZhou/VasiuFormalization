@@ -162,7 +162,7 @@ theorem three_nsmul_trisect {a1 a3 lam al w u v xR yR : F}
     (hv : v ^ 3 = rad al w u (lam ^ 2 * xR / u)) :
     ∃ hP : (W a1 a3).toAffine.Nonsingular (xP al w u (lam ^ 2 * xR / u) v / lam ^ 2)
         (yP al w u (lam ^ 2 * xR / u) v / lam ^ 3),
-      3 • Point.some hP = Point.some hR := by
+      3 • Point.some _ _ hP = Point.some _ _ hR := by
   set t := lam ^ 2 * xR / u with ht_def
   have hu0 : u ≠ 0 := by
     intro h; apply hyR

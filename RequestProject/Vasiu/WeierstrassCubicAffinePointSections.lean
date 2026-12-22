@@ -60,7 +60,7 @@ theorem affineEquationAlgHom_coordinates (f : AffineCoordinateRing W →ₐ[A] A
 def affinePointToSection : W.toAffine.Point → SchemeHomOver
     (𝟙 (Spec (CommRingCat.of A))) (structureMorphism W)
   | .zero => ⟨yOriginSection W, yOriginSection_over W⟩
-  | .some h => ⟨affineAlgSection W (affineEquationAlgHom W h.1), affineAlgSection_over W _⟩
+  | .some _ _ h => ⟨affineAlgSection W (affineEquationAlgHom W h.1), affineAlgSection_over W _⟩
 
 @[simp] theorem affinePointToSection_zero :
     (affinePointToSection W 0).1 = yOriginSection W := rfl
@@ -77,7 +77,7 @@ theorem affinePointToSection_injective [Nontrivial A] :
   | zero =>
     cases Q with
     | zero => rfl
-    | some hQ =>
+    | some _ _ hQ =>
       haveI := isEmpty_of_origin_eq_affine W (𝟙 _)
         (Spec.map (CommRingCat.ofHom (affineEquationAlgHom W hQ.1).toRingHom))
         (by simpa only [Category.id_comp] using! he)

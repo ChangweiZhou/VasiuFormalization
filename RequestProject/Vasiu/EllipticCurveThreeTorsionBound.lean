@@ -89,11 +89,11 @@ theorem tangent_numerator_eq_neg_psiThree {x y : F}
 /-- **The `X`-coordinate of a nonzero three-torsion point is a root of the
 three-division polynomial.** -/
 theorem psiThree_eval_eq_zero_of_three_nsmul_eq_zero [DecidableEq F] {x y : F}
-    (h : W.Nonsingular x y) (h3 : (3 : ℕ) • Point.some h = 0) :
+    (h : W.Nonsingular x y) (h3 : (3 : ℕ) • Point.some _ _ h = 0) :
     W.Ψ₃.eval x = 0 := by
-  have hsum : Point.some h + Point.some h + Point.some h = 0 := by
+  have hsum : Point.some _ _ h + Point.some _ _ h + Point.some _ _ h = 0 := by
     rw [three_nsmul, ← add_assoc] at h3; exact h3
-  have hself : Point.some h + Point.some h = -Point.some h :=
+  have hself : Point.some _ _ h + Point.some _ _ h = -Point.some _ _ h :=
     eq_neg_of_add_eq_zero_left hsum
   by_cases hy : y = W.negY x y
   · rw [Point.add_of_Y_eq rfl hy] at hself

@@ -16,7 +16,7 @@ local instance integralTangentDecidableEq : DecidableEq K := Classical.decEq K
  theorem exists_integral_tangent (W : WeierstrassCurve R) (xR yR : R)
     (hP : (W.baseChange K).toAffine.Nonsingular
       (algebraMap R K xR) (algebraMap R K yR))
-    (hP3 : 3 • Affine.Point.some hP = 0) :
+    (hP3 : 3 • Affine.Point.some _ _ hP = 0) :
     ∃ sR : R, algebraMap R K sR = (W.baseChange K).toAffine.slope
       (algebraMap R K xR) (algebraMap R K xR)
       (algebraMap R K yR) (algebraMap R K yR) := by
@@ -37,7 +37,7 @@ three-torsion point; no supplied integral root or tangent is used. -/
 theorem exists_integral_point_and_tangent (W : WeierstrassCurve R) [W.IsShortNF]
     (h3 : IsUnit (3 : R)) {x y : K}
     (hP : (W.baseChange K).toAffine.Nonsingular x y)
-    (hP3 : 3 • Affine.Point.some hP = 0) :
+    (hP3 : 3 • Affine.Point.some _ _ hP = 0) :
     ∃ xR yR sR : R, algebraMap R K xR = x ∧ algebraMap R K yR = y ∧
       algebraMap R K sR = (W.baseChange K).toAffine.slope x x y y ∧
       W.toAffine.Equation xR yR := by

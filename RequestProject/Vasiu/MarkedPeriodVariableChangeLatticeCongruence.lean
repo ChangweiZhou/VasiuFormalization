@@ -13,14 +13,14 @@ open StandardModularFineLevelThreeScheme WeierstrassCurve
     (w z x y x' y' : ℂ)
     (hP : (model J).toAffine.Nonsingular x y)
     (hQ : (model K).toAffine.Nonsingular x' y')
-    (hp : Affine.Point.some hP = uniformizationAddHom J w)
-    (hq : Affine.Point.some hQ = uniformizationAddHom K z)
+    (hp : Affine.Point.some _ _ hP = uniformizationAddHom J w)
+    (hq : Affine.Point.some _ _ hQ = uniformizationAddHom K z)
     (hx : variableChangeX C x = x') (hy : variableChangeY C x y = y') :
     (C.u : ℂ)*w-z ∈ (periodPair K).lattice := by
   obtain ⟨hQ',hscaled⟩ := PeriodLatticeVariableChangeWitness.affine_toPoint_of_variableChange
     (L := periodPair J) (K := periodPair K) C hC
     (periodPair_discriminantNeZero J) (periodPair_discriminantNeZero K) hP hp
-  have hpoint : Affine.Point.some hQ' = Affine.Point.some hQ := by
+  have hpoint : Affine.Point.some _ _ hQ' = Affine.Point.some _ _ hQ := by
     cases hx
     cases hy
     rfl
@@ -34,8 +34,8 @@ open StandardModularFineLevelThreeScheme WeierstrassCurve
     (m n a b : ℤ) (x y x' y' : ℂ)
     (hP : (model J).toAffine.Nonsingular x y)
     (hQ : (model K).toAffine.Nonsingular x' y')
-    (hp : Affine.Point.some hP = thirdPeriodPoint J m n)
-    (hq : Affine.Point.some hQ = thirdPeriodPoint K a b)
+    (hp : Affine.Point.some _ _ hP = thirdPeriodPoint J m n)
+    (hq : Affine.Point.some _ _ hQ = thirdPeriodPoint K a b)
     (hx : variableChangeX C x = x') (hy : variableChangeY C x y = y') :
     ((C.u : ℂ)*((m : ℂ)+n*StandardModularHodgePeriod.period J) -
       ((a : ℂ)+b*StandardModularHodgePeriod.period K))/3 ∈ (periodPair K).lattice := by

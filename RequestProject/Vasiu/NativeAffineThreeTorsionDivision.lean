@@ -11,14 +11,14 @@ variable {K : Type*} [Field K] (W : WeierstrassCurve K)
 local instance : DecidableEq K := Classical.decEq K
 
 theorem nativeAffineThreeTorsion_double_eq_neg
-    (h3 : 3 • (Point.some hP) = 0) :
-    Point.some hP + Point.some hP = -Point.some hP := by
+    (h3 : 3 • (Point.some _ _ hP) = 0) :
+    Point.some _ _ hP + Point.some _ _ hP = -Point.some _ _ hP := by
   apply eq_neg_of_add_eq_zero_left
   simpa only [show (3 : ℕ) = 2 + 1 from rfl, add_nsmul,
     two_nsmul, one_nsmul] using h3
 
 theorem nativeAffineThreeTorsion_y_ne_negY
-    (h3 : 3 • (Point.some hP) = 0) : y ≠ W.toAffine.negY x y := by
+    (h3 : 3 • (Point.some _ _ hP) = 0) : y ≠ W.toAffine.negY x y := by
   intro hy
   have h2 := Point.add_self_of_Y_eq (h₁ := hP) hy
   have h := nativeAffineThreeTorsion_double_eq_neg W hP h3
@@ -26,7 +26,7 @@ theorem nativeAffineThreeTorsion_y_ne_negY
   exact Point.some_ne_zero hP (neg_eq_zero.mp h.symm)
 
 theorem nativeAffineThreeTorsion_tangent_ne_zero
-    (h3 : 3 • (Point.some hP) = 0) : 2 * y + W.a₁ * x + W.a₃ ≠ 0 := by
+    (h3 : 3 • (Point.some _ _ hP) = 0) : 2 * y + W.a₁ * x + W.a₃ ≠ 0 := by
   have h := sub_ne_zero.mpr (nativeAffineThreeTorsion_y_ne_negY W hP h3)
   have he : y - W.toAffine.negY x y = 2 * y + W.a₁ * x + W.a₃ := by
     simp only [WeierstrassCurve.Affine.negY]
@@ -34,7 +34,7 @@ theorem nativeAffineThreeTorsion_tangent_ne_zero
   exact he ▸ h
 
 theorem nativeAffineThreeTorsion_psiThree_eq_zero
-    (h3 : 3 • (Point.some hP) = 0) : W.Ψ₃.eval x = 0 := by
+    (h3 : 3 • (Point.some _ _ hP) = 0) : W.Ψ₃.eval x = 0 := by
   classical
   have hy := nativeAffineThreeTorsion_y_ne_negY W hP h3
   have hd := nativeAffineThreeTorsion_tangent_ne_zero W hP h3

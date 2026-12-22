@@ -131,8 +131,8 @@ omit [DecidableEq F] in
 theorem WeierstrassPoint_some_eq_some {x₁ y₁ x₂ y₂ : F}
     (h₁ : W.Nonsingular x₁ y₁) (h₂ : W.Nonsingular x₂ y₂)
     (hx : x₁ = x₂) (hy : y₁ = y₂) :
-    WeierstrassCurve.Affine.Point.some h₁
-      = WeierstrassCurve.Affine.Point.some h₂ := by
+    WeierstrassCurve.Affine.Point.some _ _ h₁
+      = WeierstrassCurve.Affine.Point.some _ _ h₂ := by
   subst hx; subst hy; rfl
 
 /-- If the tangent line at a nonsingular affine point `(x, y)` meets the curve
@@ -141,9 +141,9 @@ theorem WeierstrassPoint_add_self_eq_neg {x y : F} (h : W.Nonsingular x y)
     (hy : y ≠ W.negY x y)
     (hX : W.addX x x (W.slope x x y y) = x)
     (hY : W.negAddY x x y (W.slope x x y y) = y) :
-    WeierstrassCurve.Affine.Point.some h
-        + WeierstrassCurve.Affine.Point.some h
-      = -WeierstrassCurve.Affine.Point.some h := by
+    WeierstrassCurve.Affine.Point.some _ _ h
+        + WeierstrassCurve.Affine.Point.some _ _ h
+      = -WeierstrassCurve.Affine.Point.some _ _ h := by
   rw [WeierstrassCurve.Affine.Point.add_self_of_Y_ne' hy]
   exact congrArg Neg.neg (WeierstrassPoint_some_eq_some _ _ hX hY)
 
@@ -152,8 +152,8 @@ theorem WeierstrassPoint_addOrderOf_eq_three {x y : F} (h : W.Nonsingular x y)
     (hy : y ≠ W.negY x y)
     (hX : W.addX x x (W.slope x x y y) = x)
     (hY : W.negAddY x x y (W.slope x x y y) = y) :
-    addOrderOf (WeierstrassCurve.Affine.Point.some h) = 3 := by
-  have h3 : (3 : ℕ) • WeierstrassCurve.Affine.Point.some h = 0 := by
+    addOrderOf (WeierstrassCurve.Affine.Point.some _ _ h) = 3 := by
+  have h3 : (3 : ℕ) • WeierstrassCurve.Affine.Point.some _ _ h = 0 := by
     rw [three_nsmul, ← add_assoc, WeierstrassPoint_add_self_eq_neg h hy hX hY,
       neg_add_cancel]
   exact addOrderOf_eq_prime h3
@@ -273,11 +273,11 @@ theorem secondFibre_Y_ne :
 
 /-- The first universal section, in the fibre over `phi`. -/
 def firstFibreSection : (fibreCurve phi).toAffine.Point :=
-  Point.some (firstFibrePoint_nonsingular phi)
+  Point.some _ _ (firstFibrePoint_nonsingular phi)
 
 /-- The second universal section, in the fibre over `phi`. -/
 def secondFibreSection : (fibreCurve phi).toAffine.Point :=
-  Point.some (secondFibrePoint_nonsingular phi)
+  Point.some _ _ (secondFibrePoint_nonsingular phi)
 
 end Fibre
 

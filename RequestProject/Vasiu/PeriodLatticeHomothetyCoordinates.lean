@@ -88,11 +88,11 @@ theorem affine_toPoint_of_homothety {L K : PeriodPair} {s : ℂ}
     (hs : s ≠ 0) (hmem : ∀ w : ℂ, w ∈ K.lattice ↔ s*w ∈ L.lattice)
     (hK : K.DiscriminantNeZero) (hL : L.DiscriminantNeZero)
     {z x y : ℂ} (hP : K.weierstrassCurve.toAffine.Nonsingular x y)
-    (hp : Affine.Point.some hP = K.toPoint hK z) :
+    (hp : Affine.Point.some _ _ hP = K.toPoint hK z) :
     let V : VariableChange ℂ := ⟨Units.mk0 s hs,0,0,0⟩
     ∃ hQ : L.weierstrassCurve.toAffine.Nonsingular (variableChangeX V x)
         (variableChangeY V x y),
-      Affine.Point.some hQ = L.toPoint hL (s*z) := by
+      Affine.Point.some _ _ hQ = L.toPoint hL (s*z) := by
   have hz : z ∉ K.lattice := by
     intro hz
     rw [K.toPoint_of_mem hK hz] at hp

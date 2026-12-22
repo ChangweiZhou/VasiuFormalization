@@ -94,7 +94,7 @@ theorem three_nsmul_some_eq_zero_of_psiThree_eval_eq_zero
     (W : WeierstrassCurve K) [W.IsElliptic]
     {x y : K} (hxy : W.toAffine.Nonsingular x y)
     (hpsi : W.Ψ₃.eval x = 0) :
-    3 • WeierstrassCurve.Affine.Point.some hxy = 0 := by
+    3 • WeierstrassCurve.Affine.Point.some _ _ hxy = 0 := by
   have heq : W.toAffine.Equation x y :=
     WeierstrassCurve.Affine.equation_iff_nonsingular.mpr hxy
   have hphi :
@@ -173,12 +173,12 @@ theorem three_nsmul_some_eq_zero_of_psiThree_eval_eq_zero
   let hdoubled := W.toAffine.nonsingular_add hxy hxy
     (fun h ↦ hy h.2)
   have hcases :
-      WeierstrassCurve.Affine.Point.some hxy +
-            WeierstrassCurve.Affine.Point.some hxy =
-          WeierstrassCurve.Affine.Point.some hxy ∨
-        WeierstrassCurve.Affine.Point.some hxy +
-            WeierstrassCurve.Affine.Point.some hxy =
-          -WeierstrassCurve.Affine.Point.some hxy := by
+      WeierstrassCurve.Affine.Point.some _ _ hxy +
+            WeierstrassCurve.Affine.Point.some _ _ hxy =
+          WeierstrassCurve.Affine.Point.some _ _ hxy ∨
+        WeierstrassCurve.Affine.Point.some _ _ hxy +
+            WeierstrassCurve.Affine.Point.some _ _ hxy =
+          -WeierstrassCurve.Affine.Point.some _ _ hxy := by
     rw [WeierstrassCurve.Affine.Point.add_self_of_Y_ne hy]
     rcases WeierstrassCurve.Affine.Y_eq_of_X_eq
         hdoubled.1 hxy.1 hxdouble with hY | hY
@@ -190,22 +190,22 @@ theorem three_nsmul_some_eq_zero_of_psiThree_eval_eq_zero
         WeierstrassCurve.Affine.Point.some.injEq]
       exact ⟨hxdouble, hY⟩
   rcases hcases with hsame | hneg
-  · have hpzero : WeierstrassCurve.Affine.Point.some hxy = 0 := by
-      apply add_right_cancel (b := WeierstrassCurve.Affine.Point.some hxy)
+  · have hpzero : WeierstrassCurve.Affine.Point.some _ _ hxy = 0 := by
+      apply add_right_cancel (b := WeierstrassCurve.Affine.Point.some _ _ hxy)
       rw [zero_add]
       exact hsame
     exact (WeierstrassCurve.Affine.Point.some_ne_zero hxy hpzero).elim
   · calc
-      3 • WeierstrassCurve.Affine.Point.some hxy =
-          2 • WeierstrassCurve.Affine.Point.some hxy +
-            WeierstrassCurve.Affine.Point.some hxy := by
+      3 • WeierstrassCurve.Affine.Point.some _ _ hxy =
+          2 • WeierstrassCurve.Affine.Point.some _ _ hxy +
+            WeierstrassCurve.Affine.Point.some _ _ hxy := by
               rw [show (3 : Nat) = Nat.succ 2 by rfl, succ_nsmul]
-      _ = (WeierstrassCurve.Affine.Point.some hxy +
-            WeierstrassCurve.Affine.Point.some hxy) +
-              WeierstrassCurve.Affine.Point.some hxy := by
+      _ = (WeierstrassCurve.Affine.Point.some _ _ hxy +
+            WeierstrassCurve.Affine.Point.some _ _ hxy) +
+              WeierstrassCurve.Affine.Point.some _ _ hxy := by
                 rw [two_nsmul]
-      _ = -WeierstrassCurve.Affine.Point.some hxy +
-            WeierstrassCurve.Affine.Point.some hxy := by rw [hneg]
+      _ = -WeierstrassCurve.Affine.Point.some _ _ hxy +
+            WeierstrassCurve.Affine.Point.some _ _ hxy := by rw [hneg]
       _ = 0 := neg_add_cancel _
 
 /-- Conversely, a nonsingular affine point annihilated by three has
@@ -216,7 +216,7 @@ theorem psiThree_eval_eq_zero_of_three_nsmul_some_eq_zero
     {K : Type*} [Field K] [DecidableEq K]
     (W : WeierstrassCurve K) [W.IsElliptic]
     {x y : K} (hxy : W.toAffine.Nonsingular x y)
-    (hthree : 3 • WeierstrassCurve.Affine.Point.some hxy = 0) :
+    (hthree : 3 • WeierstrassCurve.Affine.Point.some _ _ hxy = 0) :
     W.Ψ₃.eval x = 0 := by
   have heq : W.toAffine.Equation x y :=
     WeierstrassCurve.Affine.equation_iff_nonsingular.mpr hxy
@@ -225,33 +225,33 @@ theorem psiThree_eval_eq_zero_of_three_nsmul_some_eq_zero
   change y ^ 2 + W.a₁ * x * y + W.a₃ * y =
     x ^ 3 + W.a₂ * x ^ 2 + W.a₄ * x + W.a₆ at heq'
   have htwo :
-      2 • WeierstrassCurve.Affine.Point.some hxy =
-        -WeierstrassCurve.Affine.Point.some hxy := by
+      2 • WeierstrassCurve.Affine.Point.some _ _ hxy =
+        -WeierstrassCurve.Affine.Point.some _ _ hxy := by
     rw [eq_neg_iff_add_eq_zero]
     calc
-      2 • WeierstrassCurve.Affine.Point.some hxy +
-          WeierstrassCurve.Affine.Point.some hxy =
-          (2 + 1) • WeierstrassCurve.Affine.Point.some hxy := by
+      2 • WeierstrassCurve.Affine.Point.some _ _ hxy +
+          WeierstrassCurve.Affine.Point.some _ _ hxy =
+          (2 + 1) • WeierstrassCurve.Affine.Point.some _ _ hxy := by
             rw [add_nsmul, one_nsmul]
-      _ = 3 • WeierstrassCurve.Affine.Point.some hxy := by norm_num
+      _ = 3 • WeierstrassCurve.Affine.Point.some _ _ hxy := by norm_num
       _ = 0 := hthree
   have hy : y ≠ W.toAffine.negY x y := by
     intro hy_eq
     have hneg :
-        -WeierstrassCurve.Affine.Point.some hxy =
-          WeierstrassCurve.Affine.Point.some hxy := by
+        -WeierstrassCurve.Affine.Point.some _ _ hxy =
+          WeierstrassCurve.Affine.Point.some _ _ hxy := by
       rw [WeierstrassCurve.Affine.Point.neg_some,
         WeierstrassCurve.Affine.Point.some.injEq]
       exact ⟨rfl, hy_eq.symm⟩
     have hadd :
-        WeierstrassCurve.Affine.Point.some hxy +
-            WeierstrassCurve.Affine.Point.some hxy =
-          WeierstrassCurve.Affine.Point.some hxy := by
+        WeierstrassCurve.Affine.Point.some _ _ hxy +
+            WeierstrassCurve.Affine.Point.some _ _ hxy =
+          WeierstrassCurve.Affine.Point.some _ _ hxy := by
       rw [← two_nsmul, htwo, hneg]
     have hcancel :
-        WeierstrassCurve.Affine.Point.some hxy +
-            WeierstrassCurve.Affine.Point.some hxy =
-          WeierstrassCurve.Affine.Point.some hxy + 0 := by
+        WeierstrassCurve.Affine.Point.some _ _ hxy +
+            WeierstrassCurve.Affine.Point.some _ _ hxy =
+          WeierstrassCurve.Affine.Point.some _ _ hxy + 0 := by
       rw [add_zero]
       exact hadd
     exact WeierstrassCurve.Affine.Point.some_ne_zero hxy
@@ -309,14 +309,14 @@ curve group. -/
 noncomputable def firstLevelPointInFiber
     {K : Type*} [Field K] (f : CoordinateRing →+* K) :
     (universalCurve.map f).toAffine.Point :=
-  WeierstrassCurve.Affine.Point.some (firstLevelPoint_map_nonsingular f)
+  WeierstrassCurve.Affine.Point.some _ _ (firstLevelPoint_map_nonsingular f)
 
 /-- The second fixed section as an actual point of the specialized elliptic
 curve group. -/
 noncomputable def secondLevelPointInFiber
     {K : Type*} [Field K] (f : CoordinateRing →+* K) :
     (universalCurve.map f).toAffine.Point :=
-  WeierstrassCurve.Affine.Point.some (secondLevelPoint_map_nonsingular f)
+  WeierstrassCurve.Affine.Point.some _ _ (secondLevelPoint_map_nonsingular f)
 
 theorem firstLevelPointInFiber_ne_zero
     {K : Type*} [Field K] (f : CoordinateRing →+* K) :
@@ -416,8 +416,8 @@ theorem firstLevelPointInFiber_ne_secondLevelPointInFiber
     {K : Type*} [Field K] (f : CoordinateRing →+* K) :
     firstLevelPointInFiber f ≠ secondLevelPointInFiber f := by
   intro h
-  change WeierstrassCurve.Affine.Point.some (firstLevelPoint_map_nonsingular f) =
-    WeierstrassCurve.Affine.Point.some (secondLevelPoint_map_nonsingular f) at h
+  change WeierstrassCurve.Affine.Point.some _ _ (firstLevelPoint_map_nonsingular f) =
+    WeierstrassCurve.Affine.Point.some _ _ (secondLevelPoint_map_nonsingular f) at h
   injection h with hx hy
   exact map_c_ne_zero f (by simpa [firstLevelPoint, secondLevelPoint] using! hx.symm)
 
@@ -428,8 +428,8 @@ theorem firstLevelPointInFiber_ne_neg_secondLevelPointInFiber
     {K : Type*} [Field K] (f : CoordinateRing →+* K) :
     firstLevelPointInFiber f ≠ -secondLevelPointInFiber f := by
   intro h
-  change WeierstrassCurve.Affine.Point.some (firstLevelPoint_map_nonsingular f) =
-    -WeierstrassCurve.Affine.Point.some (secondLevelPoint_map_nonsingular f) at h
+  change WeierstrassCurve.Affine.Point.some _ _ (firstLevelPoint_map_nonsingular f) =
+    -WeierstrassCurve.Affine.Point.some _ _ (secondLevelPoint_map_nonsingular f) at h
   rw [WeierstrassCurve.Affine.Point.neg_some] at h
   injection h with hx hy
   exact map_c_ne_zero f (by simpa [firstLevelPoint, secondLevelPoint] using! hx.symm)
@@ -813,7 +813,7 @@ noncomputable def levelThreeTorsionHom
       calc
         3 • levelThreeCombinationHom f ab =
             levelThreeCombinationHom f (3 • ab) :=
-          ((levelThreeCombinationHom f).map_nsmul ab 3).symm
+          ((levelThreeCombinationHom f).map_nsmul 3 ab).symm
         _ = levelThreeCombinationHom f 0 := by
           rw [show 3 • ab = 0 by
             rw [← Nat.cast_smul_eq_nsmul (ZMod 3) 3 ab]
@@ -892,11 +892,11 @@ theorem threeTorsionCoordinateCode_injective
   | zero =>
       cases Q with
       | zero => rfl
-      | some hxy => simp [threeTorsionCoordinateCode] at hPQ
-  | some hPxy =>
+      | some _ _ hxy => simp [threeTorsionCoordinateCode] at hPQ
+  | some _ _ hPxy =>
       cases Q with
       | zero => simp [threeTorsionCoordinateCode] at hPQ
-      | some hQxy =>
+      | some _ _ hQxy =>
           simp only [threeTorsionCoordinateCode, Sum.inr.injEq,
             Sigma.ext_iff, Subtype.ext_iff] at hPQ
           obtain ⟨rfl, hy⟩ := hPQ

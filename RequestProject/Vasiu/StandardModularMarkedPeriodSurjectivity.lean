@@ -29,8 +29,8 @@ theorem exists_period_fibre_marking (phi : CoordinateRing →ₐ[ℚ] ℂ) :
     ∃ (J : HodgeDomain) (V : VariableChange ℂ) (x0 y0 x1 y1 : ℂ),
       ∃ hP : (model J).toAffine.Nonsingular x0 y0,
       ∃ hQ : (model J).toAffine.Nonsingular x1 y1,
-        addOrderOf (Affine.Point.some hP) = 3 ∧
-        addOrderOf (Affine.Point.some hQ) = 3 ∧ x1 ≠ x0 ∧
+        addOrderOf (Affine.Point.some _ _ hP) = 3 ∧
+        addOrderOf (Affine.Point.some _ _ hQ) = 3 ∧ x1 ≠ x0 ∧
         V • model J = fibreCurve phi ∧
         variableChangeX V x0 = 0 ∧ variableChangeY V x0 y0 = 0 ∧
         variableChangeX V x1 = phi c ∧ variableChangeY V x1 y1 = phi (b+c) := by
@@ -42,12 +42,12 @@ theorem exists_period_fibre_marking (phi : CoordinateRing →ₐ[ℚ] ℂ) :
   have hP0 : W.toAffine.Nonsingular (0 : ℂ) (0 : ℂ) := by
     simpa only [firstLevelPoint, map_zero] using!
       firstLevelPoint_map_nonsingular (phi : CoordinateRing →+* ℂ)
-  have hP03 : addOrderOf (Affine.Point.some hP0) = 3 := by
+  have hP03 : addOrderOf (Affine.Point.some _ _ hP0) = 3 := by
     simpa only [firstLevelPointInFiber, firstLevelPoint, map_zero] using!
       firstLevelPointInFiber_addOrderOf_eq_three (phi : CoordinateRing →+* ℂ)
   have hQ0 : W.toAffine.Nonsingular (phi c) (phi (b+c)) :=
     secondLevelPoint_map_nonsingular (phi : CoordinateRing →+* ℂ)
-  have hQ03 : addOrderOf (Affine.Point.some hQ0) = 3 :=
+  have hQ03 : addOrderOf (Affine.Point.some _ _ hQ0) = 3 :=
     secondLevelPointInFiber_addOrderOf_eq_three (phi : CoordinateRing →+* ℂ)
   obtain ⟨hPv,hPv3⟩ := variableChange_preserves_order_three
     (W := W) hP0 hP03 V⁻¹
@@ -71,32 +71,32 @@ theorem residualPeriodClassifyingMap_surjective :
   intro phi
   obtain ⟨J,V,x0,y0,x1,y1,hP,hQ,hP3,hQ3,hx,hV,h0x,h0y,h1x,h1y⟩ :=
     exists_period_fibre_marking phi
-  let P : periodThreeTorsion J := ⟨Affine.Point.some hP, by
-    change (3 : ℕ) • Affine.Point.some hP = 0
+  let P : periodThreeTorsion J := ⟨Affine.Point.some _ _ hP, by
+    change (3 : ℕ) • Affine.Point.some _ _ hP = 0
     rw [← hP3]
     exact addOrderOf_nsmul_eq_zero _⟩
-  let Q : periodThreeTorsion J := ⟨Affine.Point.some hQ, by
-    change (3 : ℕ) • Affine.Point.some hQ = 0
+  let Q : periodThreeTorsion J := ⟨Affine.Point.some _ _ hQ, by
+    change (3 : ℕ) • Affine.Point.some _ _ hQ = 0
     rw [← hQ3]
     exact addOrderOf_nsmul_eq_zero _⟩
   have hp : P ≠ 0 := fun h => Affine.Point.some_ne_zero hP (congrArg Subtype.val h)
   have hq : Q ≠ 0 := fun h => Affine.Point.some_ne_zero hQ (congrArg Subtype.val h)
   have hpq : P ≠ Q := by
     intro h
-    have he : Affine.Point.some hP = Affine.Point.some hQ := congrArg Subtype.val h
+    have he : Affine.Point.some _ _ hP = Affine.Point.some _ _ hQ := congrArg Subtype.val h
     rw [Affine.Point.some.injEq] at he
     exact hx he.1.symm
   have hn : P ≠ -Q := by
     intro h
-    have he : Affine.Point.some hP = -Affine.Point.some hQ := congrArg Subtype.val h
+    have he : Affine.Point.some _ _ hP = -Affine.Point.some _ _ hQ := congrArg Subtype.val h
     rw [Affine.Point.neg_some, Affine.Point.some.injEq] at he
     exact hx he.1.symm
   obtain ⟨g,hg0,hg1⟩ := exists_residualPeriodPoint_basis J P Q hp hq hpq hn
   refine ⟨(J,g), ?_⟩
   obtain ⟨U,x0',y0',x1',y1',hP',hQ',hp',hq',hU,hu0,hu1,hu2,hu3⟩ :=
     residualPeriodClassifyingMap_spec J g
-  have he0 : Affine.Point.some hP' = Affine.Point.some hP := hp'.trans hg0
-  have he1 : Affine.Point.some hQ' = Affine.Point.some hQ := hq'.trans hg1
+  have he0 : Affine.Point.some _ _ hP' = Affine.Point.some _ _ hP := hp'.trans hg0
+  have he1 : Affine.Point.some _ _ hQ' = Affine.Point.some _ _ hQ := hq'.trans hg1
   rw [Affine.Point.some.injEq] at he0 he1
   obtain ⟨rfl,rfl⟩ := he0
   obtain ⟨rfl,rfl⟩ := he1

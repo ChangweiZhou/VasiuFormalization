@@ -15,7 +15,7 @@ local instance shortDivisionConverseDecidableEq : DecidableEq K := Classical.dec
 theorem nativeShortThreeDivision_three_smul_eq_zero
     (W : WeierstrassCurve K) [W.IsShortNF] (h2 : (2 : K) ≠ 0)
     {x y : K} (hP : W.toAffine.Nonsingular x y) (hp : W.Ψ₃.eval x = 0) :
-    3 • Point.some hP = 0 := by
+    3 • Point.some _ _ hP = 0 := by
   have he : y ^ 2 = x ^ 3 + W.a₄ * x + W.a₆ := by
     simpa [Affine.equation_iff, W.a₁_of_isShortNF, W.a₂_of_isShortNF,
       W.a₃_of_isShortNF] using hP.1
@@ -51,7 +51,7 @@ theorem nativeShortThreeDivision_three_smul_eq_zero
     simp only [W.a₁_of_isShortNF, W.a₂_of_isShortNF, zero_mul, add_zero, sub_zero]
     field_simp [hy0, h2]
     linear_combination ht
-  have hdbl : Point.some hP + Point.some hP = -Point.some hP := by
+  have hdbl : Point.some _ _ hP + Point.some _ _ hP = -Point.some _ _ hP := by
     rw [Point.add_self_of_Y_ne hy, Point.neg_some, Point.some.injEq]
     refine ⟨hx, ?_⟩
     change W.toAffine.addY x x y (W.toAffine.slope x x y y) = W.toAffine.negY x y

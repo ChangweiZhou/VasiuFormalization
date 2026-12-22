@@ -37,9 +37,9 @@ variable {F : Type} [Field F] [DecidableEq F] (p : FieldParams F)
 theorem indep_transport {a1 a3 x y x' y' x0 y0 x0' y0' : F} (ha1 : a1 = p.a1) (ha3 : a3 = p.a3)
     (hx : x = x0) (hy : y = y0) (hx' : x' = x0') (hy' : y' = y0')
     (hP0 : p.curve.toAffine.Nonsingular x0 y0) (hQ0 : p.curve.toAffine.Nonsingular x0' y0')
-    (h9 : ∀ m n : ℤ, m • Point.some hP0 + n • Point.some hQ0 = 0 → (9 : ℤ) ∣ m ∧ (9 : ℤ) ∣ n)
+    (h9 : ∀ m n : ℤ, m • Point.some _ _ hP0 + n • Point.some _ _ hQ0 = 0 → (9 : ℤ) ∣ m ∧ (9 : ℤ) ∣ n)
     (hP : (W a1 a3).toAffine.Nonsingular x y) (hQ : (W a1 a3).toAffine.Nonsingular x' y') :
-    IndepOfOrder (3 ^ (1 + 1)) (Point.some hP) (Point.some hQ) := by
+    IndepOfOrder (3 ^ (1 + 1)) (Point.some _ _ hP) (Point.some _ _ hQ) := by
   subst ha1 ha3 hx hy hx' hy'
   intro m n h
   have := h9 m n h

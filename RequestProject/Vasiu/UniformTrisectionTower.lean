@@ -63,12 +63,12 @@ section FieldW
 variable {F : Type} [Field F] [DecidableEq F] {a1 a3 : F}
 
 theorem origin_three (ha3 : a3 ≠ 0) (h : (W a1 a3).toAffine.Nonsingular 0 0) :
-    3 • Point.some h = 0 := by
+    3 • Point.some _ _ h = 0 := by
   have hy : (0 : F) ≠ (W a1 a3).toAffine.negY 0 0 := by
     simp only [negY, W_a₁, W_a₃]; intro h0; exact ha3 (by linear_combination h0)
   have hslope : (W a1 a3).toAffine.slope 0 0 0 0 = 0 := by
     rw [slope_of_Y_ne rfl hy]; simp
-  have h2 : Point.some h + Point.some h = -Point.some h := by
+  have h2 : Point.some _ _ h + Point.some _ _ h = -Point.some _ _ h := by
     rw [Point.add_self_of_Y_ne' hy]
     exact congrArg Neg.neg (some_eq_some' a1 a3 _ _ (by simp [hslope]) (by simp [hslope]))
   rw [show (3 : ℕ) = 2 + 1 from rfl, succ_nsmul, two_nsmul, h2, neg_add_cancel]
@@ -76,7 +76,7 @@ theorem origin_three (ha3 : a3 ≠ 0) (h : (W a1 a3).toAffine.Nonsingular 0 0) :
 /-- A trisection of an affine point has nonzero `y`. -/
 theorem y_ne_zero_of_trisect (ha3 : a3 ≠ 0) {x y xR yR : F}
     (h : (W a1 a3).toAffine.Nonsingular x y) (hR : (W a1 a3).toAffine.Nonsingular xR yR)
-    (e : 3 • Point.some h = Point.some hR) : y ≠ 0 := by
+    (e : 3 • Point.some _ _ h = Point.some _ _ hR) : y ≠ 0 := by
   intro hy0
   subst hy0
   have eq := h.left
@@ -90,14 +90,14 @@ theorem y_ne_zero_of_trisect (ha3 : a3 ≠ 0) {x y xR yR : F}
 /-- A trisection of a point that is not `2`-torsion is not `2`-torsion. -/
 theorem D_ne_zero_of_trisect {x y xR yR : F}
     (h : (W a1 a3).toAffine.Nonsingular x y) (hR : (W a1 a3).toAffine.Nonsingular xR yR)
-    (e : 3 • Point.some h = Point.some hR) (hDR : 2 * yR + a1 * xR + a3 ≠ 0) :
+    (e : 3 • Point.some _ _ h = Point.some _ _ hR) (hDR : 2 * yR + a1 * xR + a3 ≠ 0) :
     2 * y + a1 * x + a3 ≠ 0 := by
   intro hD
   have hy : (W a1 a3).toAffine.negY x y = y := by
     simp only [negY, W_a₁, W_a₃]; linear_combination -hD
-  have hneg : -Point.some h = Point.some h := by
+  have hneg : -Point.some _ _ h = Point.some _ _ h := by
     rw [Point.neg_some]; exact some_eq_some' a1 a3 _ _ rfl hy
-  have h3 : 3 • Point.some h = Point.some h := by
+  have h3 : 3 • Point.some _ _ h = Point.some _ _ h := by
     rw [show (3 : ℕ) = 2 + 1 from rfl, succ_nsmul, two_nsmul]
     nth_rewrite 2 [← hneg]; rw [add_neg_cancel, zero_add]
   rw [h3] at e
@@ -274,7 +274,7 @@ theorem tri_fibre (φ : Tri al w XR YR hY →+* F) {lam a1 a3 : B} (h3 : IsUnit 
       (φ (algebraMap B _ YR) / φ (algebraMap B _ lam) ^ 3)) :
     ∃ hPn : (W (φ (algebraMap B _ a1)) (φ (algebraMap B _ a3))).toAffine.Nonsingular
         (φ (XN hY) / φ (algebraMap B _ lam) ^ 2) (φ (YN hY) / φ (algebraMap B _ lam) ^ 3),
-      3 • Point.some hPn = Point.some hRn := by
+      3 • Point.some _ _ hPn = Point.some _ _ hRn := by
   set φ0 : B →+* F := φ.comp (algebraMap B (Tri al w XR YR hY)) with hφ0
   have hl : φ0 lam ≠ 0 := (hlam.map φ0).ne_zero
   have h3F : (3 : F) ≠ 0 := by have := (h3.map φ0).ne_zero; rwa [map_ofNat] at this
@@ -473,7 +473,7 @@ def Indep (k : ℕ) : Prop :=
       (φ L.YP / φ L.lam ^ 3))
     (hQ : (W (φ L.a1) (φ L.a3)).toAffine.Nonsingular (φ L.XQ / φ L.lam ^ 2)
       (φ L.YQ / φ L.lam ^ 3)),
-    IndepOfOrder (3 ^ k) (Point.some hP) (Point.some hQ)
+    IndepOfOrder (3 ^ k) (Point.some _ _ hP) (Point.some _ _ hQ)
 
 /-- The marked points are nonsingular at every field point. -/
 theorem nonsingularP {F : Type} [Field F] [DecidableEq F] (φ : L.S →+* F) :
@@ -496,8 +496,8 @@ theorem next_trisect {F : Type} [Field F] [DecidableEq F] (φ' : L.T2 →+* F)
     (hQ' : (W (φ' (algebraMap L.S L.T2 L.a1)) (φ' (algebraMap L.S L.T2 L.a3))).toAffine.Nonsingular
       (φ' (L.toT2 (XN (L.uQ.map (algebraMap L.S L.T)))) / φ' (algebraMap L.S L.T2 L.lam) ^ 2)
       (φ' (L.toT2 (YN (L.uQ.map (algebraMap L.S L.T)))) / φ' (algebraMap L.S L.T2 L.lam) ^ 3)) :
-    3 • Point.some hP' = Point.some (L.nonsingularP (φ'.comp (algebraMap L.S L.T2))) ∧
-      3 • Point.some hQ' = Point.some (L.nonsingularQ (φ'.comp (algebraMap L.S L.T2))) := by
+    3 • Point.some _ _ hP' = Point.some _ _ (L.nonsingularP (φ'.comp (algebraMap L.S L.T2))) ∧
+      3 • Point.some _ _ hQ' = Point.some _ _ (L.nonsingularQ (φ'.comp (algebraMap L.S L.T2))) := by
   constructor
   · obtain ⟨hPn, e⟩ := tri_fibre L.uP (φ'.comp (algebraMap L.T L.T2)) L.h3 L.hlam L.hA1 L.hA3
       L.hA L.hw L.dP (L.nonsingularP (φ'.comp (algebraMap L.S L.T2)))

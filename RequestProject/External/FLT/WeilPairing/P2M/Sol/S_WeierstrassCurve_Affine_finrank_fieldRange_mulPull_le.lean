@@ -57,7 +57,7 @@ theorem solution {F K : Type*} [Field F] [Field K] [Algebra F K] [DecidableEq K]
     WeierstrassCurve.Affine.Point.zsmul_some_eq_some_div (W⁄L) (generic_nonsingular W K) hψ
   have hxn : mulPull W K n gX = ((W⁄L).Φ n).eval gX / ((W⁄L).ΨSq n).eval gX := by
     rw [hXdef, mulPull_genericX' W K hgood]
-    show (n • Point.some (generic_nonsingular W K)).xc = _
+    show (n • Point.some _ _ (generic_nonsingular W K)).xc = _
     rw [hmul, Point.xc_some]
 
   set A : L := (W⁄L).a₁ * gX + (W⁄L).a₃ with hA

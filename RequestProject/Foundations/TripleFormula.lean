@@ -36,7 +36,7 @@ variable (a1 a3 lam : F)
 
 theorem some_eq_some' {x₁ y₁ x₂ y₂ : F} (h₁ : (W a1 a3).toAffine.Nonsingular x₁ y₁)
     (h₂ : (W a1 a3).toAffine.Nonsingular x₂ y₂) (hx : x₁ = x₂) (hy : y₁ = y₂) :
-    Point.some h₁ = Point.some h₂ := by
+    Point.some _ _ h₁ = Point.some _ _ h₂ := by
   subst hx; subst hy; rfl
 
 variable {lam}
@@ -81,7 +81,7 @@ theorem add_chord' (hl : lam ≠ 0) {X₁ Y₁ X₂ Y₂ M K X₃ Y₃ : F}
     (hY : M * (X₃ - X₁) + Y₁ * K = Y₃ * K) :
     ∃ h₃ : (W a1 a3).toAffine.Nonsingular (X₃ / lam ^ 2)
         ((W a1 a3).toAffine.negY (X₃ / lam ^ 2) (Y₃ / lam ^ 3)),
-      Point.some h₁ + Point.some h₂ = Point.some h₃ := by
+      Point.some _ _ h₁ + Point.some _ _ h₂ = Point.some _ _ h₃ := by
   have hx : X₁ / lam ^ 2 ≠ X₂ / lam ^ 2 := by
     intro h; apply hX12; field_simp at h; linear_combination h
   have hslope : (W a1 a3).toAffine.slope (X₁ / lam ^ 2) (X₂ / lam ^ 2) (Y₁ / lam ^ 3)
@@ -113,7 +113,7 @@ theorem add_tangent' (hl : lam ≠ 0) {X Y M K X₃ Y₃ : F}
     (hY : M * (X₃ - X) + Y * K = Y₃ * K) :
     ∃ h₃ : (W a1 a3).toAffine.Nonsingular (X₃ / lam ^ 2)
         ((W a1 a3).toAffine.negY (X₃ / lam ^ 2) (Y₃ / lam ^ 3)),
-      Point.some h₁ + Point.some h₁ = Point.some h₃ := by
+      Point.some _ _ h₁ + Point.some _ _ h₁ = Point.some _ _ h₃ := by
   have hden : Y / lam ^ 3 - (W a1 a3).toAffine.negY (X / lam ^ 2) (Y / lam ^ 3) =
       (2 * Y + lam * a1 * X + lam ^ 3 * a3) / lam ^ 3 := by
     rw [negY_scaled' _ _ hl]; field_simp; ring
@@ -160,7 +160,7 @@ theorem three_nsmul_core (hl : lam ≠ 0) {X Y d M1 X2 Y2 Mn ψ N Ω : F}
     (g3 : Mn * (N * d * d - X2 * ψ * ψ) + Y2 * ψ ^ 3 + lam * a1 * N * d ^ 3 * ψ +
       lam ^ 3 * a3 * d ^ 3 * ψ ^ 3 + Ω * d ^ 3 = 0) :
     ∃ h₃ : (W a1 a3).toAffine.Nonsingular (N / ψ ^ 2 / lam ^ 2) (Ω / ψ ^ 3 / lam ^ 3),
-      3 • Point.some h = Point.some h₃ := by
+      3 • Point.some _ _ h = Point.some _ _ h₃ := by
   -- doubling
   obtain ⟨h₂, e₂⟩ := add_tangent' a1 a3 hl h (hd ▸ hd0) hd0 (M := M1)
     (X₃ := X2 / d ^ 2) (Y₃ := (Y * d ^ 3 - M1 * ψ) / d ^ 3)
@@ -171,7 +171,7 @@ theorem three_nsmul_core (hl : lam ≠ 0) {X Y d M1 X2 Y2 Mn ψ N Ω : F}
     rw [negY_scaled' _ _ hl, hY2]; field_simp; ring
   have h₂' : (W a1 a3).toAffine.Nonsingular (X2 / d ^ 2 / lam ^ 2) (Y2 / d ^ 3 / lam ^ 3) :=
     en ▸ h₂
-  have e₂' : Point.some h + Point.some h = Point.some h₂' := e₂.trans (some_eq_some' _ _ _ _ rfl en)
+  have e₂' : Point.some _ _ h + Point.some _ _ h = Point.some _ _ h₂' := e₂.trans (some_eq_some' _ _ _ _ rfl en)
   -- chord
   obtain ⟨h₃, e₃⟩ := add_chord' a1 a3 hl h₂' h (M := Mn) (K := d * ψ)
     (X₃ := N / ψ ^ 2) (Y₃ := -(lam * a1) * N / ψ ^ 2 - lam ^ 3 * a3 - Ω / ψ ^ 3)
@@ -202,7 +202,7 @@ theorem three_nsmul_scaled (hl : lam ≠ 0) {X Y : F}
         (npoly (lam * a1) (lam ^ 3 * a3) X / psi3 (lam * a1) (lam ^ 3 * a3) X ^ 2 / lam ^ 2)
         (omegaPoly (lam * a1) (lam ^ 3 * a3) X Y / psi3 (lam * a1) (lam ^ 3 * a3) X ^ 3 /
           lam ^ 3),
-      3 • Point.some h = Point.some h₃ := by
+      3 • Point.some _ _ h = Point.some _ _ h₃ := by
   have hE := (equation_scaled_iff a1 a3 hl X Y).mp h.left
   exact three_nsmul_core a1 a3 hl h rfl hD hψ rfl rfl rfl rfl (G1 hE) (G2 hE) (G3 hE)
 
@@ -214,7 +214,7 @@ theorem three_nsmul_eq (hl : lam ≠ 0) {X Y Xt Yt : F}
     (hψ : psi3 (lam * a1) (lam ^ 3 * a3) X ≠ 0)
     (hN : npoly (lam * a1) (lam ^ 3 * a3) X = Xt * psi3 (lam * a1) (lam ^ 3 * a3) X ^ 2)
     (hΩ : omegaPoly (lam * a1) (lam ^ 3 * a3) X Y = Yt * psi3 (lam * a1) (lam ^ 3 * a3) X ^ 3) :
-    3 • Point.some h = Point.some ht := by
+    3 • Point.some _ _ h = Point.some _ _ ht := by
   obtain ⟨h₃, e⟩ := three_nsmul_scaled a1 a3 hl h hD hψ
   rw [e]
   exact some_eq_some' _ _ _ _ (by rw [hN]; field_simp) (by rw [hΩ]; field_simp)

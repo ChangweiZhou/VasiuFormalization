@@ -20,9 +20,9 @@ open WeierstrassCurve StandardModularFineLevelThreeScheme PeriodLatticeRigidity
     (C : VariableChange ℂ) (hC : C • L.weierstrassCurve = K.weierstrassCurve)
     (hL : L.DiscriminantNeZero) (hK : K.DiscriminantNeZero)
     {w x y : ℂ} (hP : L.weierstrassCurve.toAffine.Nonsingular x y)
-    (hp : Affine.Point.some hP = L.toPoint hL w) :
+    (hp : Affine.Point.some _ _ hP = L.toPoint hL w) :
     ∃ hQ : K.weierstrassCurve.toAffine.Nonsingular (variableChangeX C x) (variableChangeY C x y),
-      Affine.Point.some hQ = K.toPoint hK ((C.u : ℂ)*w) := by
+      Affine.Point.some _ _ hQ = K.toPoint hK ((C.u : ℂ)*w) := by
   obtain ⟨hs,hr,ht⟩ := variableChange_short_coefficients_vanish C
     (-L.g₂/4) (-L.g₃/4) (-K.g₂/4) (-K.g₃/4) hC
   have hv : (⟨Units.mk0 (C.u : ℂ) (Units.ne_zero C.u),0,0,0⟩ : VariableChange ℂ) = C := by

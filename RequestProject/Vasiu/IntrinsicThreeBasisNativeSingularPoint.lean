@@ -29,7 +29,7 @@ theorem intrinsicThreeBasis_exists_native_singular_residue_point
         ((projectiveCommGroupScheme (W.baseChange K)).threeFourSection P Q i).val ∧
       algebraMap R K x = f (affineX (W.baseChange K)) ∧
       algebraMap R K y = f (affineY (W.baseChange K)) ∧
-      3 • Affine.Point.some hP = 0 ∧
+      3 • Affine.Point.some _ _ hP = 0 ∧
       (W.map (IsLocalRing.residue R)).toAffine.Equation
         (IsLocalRing.residue R x) (IsLocalRing.residue R y) ∧
       ¬ (W.map (IsLocalRing.residue R)).toAffine.Nonsingular

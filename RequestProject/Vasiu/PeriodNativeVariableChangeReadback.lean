@@ -32,7 +32,7 @@ local instance periodNativeVariableChangeElliptic (J : HodgeDomain) : (model J).
   | @some x y hP =>
     obtain ⟨hQ,hq⟩ := affine_toPoint_of_variableChange C hC
       (periodPair_discriminantNeZero J) (periodPair_discriminantNeZero K) hP hp.symm
-    change WeierstrassCurve.Affine.Point.some hQ = uniformizationAddHom K ((C.u:ℂ)*z) at hq
+    change WeierstrassCurve.Affine.Point.some _ _ hQ = uniformizationAddHom K ((C.u:ℂ)*z) at hq
     rw [← hq,affinePointToSection_some,affinePointToSection_some]
     apply projectiveVariableChangeIsoOfCurveEq_equationSection (model J) C (model K) hC
       (variableChangeX C x) (variableChangeY C x y) x y hQ.left hP.left

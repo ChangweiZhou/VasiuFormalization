@@ -23,8 +23,8 @@ open StandardModularIntegralLevelThree
       ∃ x0 y0 x1 y1 : ℂ,
       ∃ hP : (model J).toAffine.Nonsingular x0 y0,
       ∃ hQ : (model J).toAffine.Nonsingular x1 y1,
-        Affine.Point.some hP = thirdPeriodPoint J 1 0 ∧
-        Affine.Point.some hQ = thirdPeriodPoint J 0 1 ∧
+        Affine.Point.some _ _ hP = thirdPeriodPoint J 1 0 ∧
+        Affine.Point.some _ _ hQ = thirdPeriodPoint J 0 1 ∧
         affineAlgSection (model J) (affineEquationAlgHom (model J) hP.1) ≫ e.hom =
           (universalMarkedPullbackFirst ℚ (markedPeriodClassifyingMap J)).val ∧
         affineAlgSection (model J) (affineEquationAlgHom (model J) hQ.1) ≫ e.hom =

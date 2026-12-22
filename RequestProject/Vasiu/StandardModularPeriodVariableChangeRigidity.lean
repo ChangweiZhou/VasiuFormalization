@@ -198,9 +198,9 @@ theorem integralMatrix_of_periodVariableChange {J K : HodgeDomain}
     ∃ z : IntegralMatrixGL2,
       K = rationalConjugateHodgePoint (integralMatrixPoint z) J ∧
       ∀ (m n : ℤ) (x y : ℂ) (hP : (model K).toAffine.Nonsingular x y),
-        Affine.Point.some hP = thirdPeriodPoint K m n →
+        Affine.Point.some _ _ hP = thirdPeriodPoint K m n →
         ∃ hQ : (model J).toAffine.Nonsingular (variableChangeX C x) (variableChangeY C x y),
-          Affine.Point.some hQ =
+          Affine.Point.some _ _ hQ =
             thirdPeriodPoint J (z 1 1*m-z 0 1*n) (z 0 0*n-z 1 0*m) := by
   have hs : (C.u : ℂ) ≠ 0 := Units.ne_zero _
   have hm := lattice_scaling_of_variableChange (L := periodPair K) (K := periodPair J) C hC

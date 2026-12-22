@@ -196,8 +196,8 @@ theorem thirdPeriodPoints_affine (J : HodgeDomain) :
     ∃ x0 y0 x1 y1 : ℂ,
       ∃ hP : (model J).toAffine.Nonsingular x0 y0,
       ∃ hQ : (model J).toAffine.Nonsingular x1 y1,
-        WeierstrassCurve.Affine.Point.some hP = thirdPeriodPoint J 1 0 ∧
-        WeierstrassCurve.Affine.Point.some hQ = thirdPeriodPoint J 0 1 ∧ x1 ≠ x0 := by
+        WeierstrassCurve.Affine.Point.some _ _ hP = thirdPeriodPoint J 1 0 ∧
+        WeierstrassCurve.Affine.Point.some _ _ hQ = thirdPeriodPoint J 0 1 ∧ x1 ≠ x0 := by
   have hp : thirdPeriodPoint J 1 0 ≠ 0 := by
     simp only [ne_eq, thirdPeriodPoint_eq_zero_iff]
     norm_num
@@ -231,8 +231,8 @@ theorem exists_markedPeriodClassifyingMap (J : HodgeDomain) :
       ∃ V : VariableChange ℂ, ∃ x0 y0 x1 y1 : ℂ,
       ∃ hP : (model J).toAffine.Nonsingular x0 y0,
       ∃ hQ : (model J).toAffine.Nonsingular x1 y1,
-        Affine.Point.some hP = thirdPeriodPoint J 1 0 ∧
-        Affine.Point.some hQ = thirdPeriodPoint J 0 1 ∧
+        Affine.Point.some _ _ hP = thirdPeriodPoint J 1 0 ∧
+        Affine.Point.some _ _ hQ = thirdPeriodPoint J 0 1 ∧
         V • model J = fibreCurve phi ∧
         variableChangeX V x0 = 0 ∧ variableChangeY V x0 y0 = 0 ∧
         variableChangeX V x1 = phi c ∧ variableChangeY V x1 y1 = phi (b+c) := by
@@ -259,8 +259,8 @@ theorem markedPeriodClassifyingMap_spec (J : HodgeDomain) :
     ∃ V : VariableChange ℂ, ∃ x0 y0 x1 y1 : ℂ,
       ∃ hP : (model J).toAffine.Nonsingular x0 y0,
       ∃ hQ : (model J).toAffine.Nonsingular x1 y1,
-        Affine.Point.some hP = thirdPeriodPoint J 1 0 ∧
-        Affine.Point.some hQ = thirdPeriodPoint J 0 1 ∧
+        Affine.Point.some _ _ hP = thirdPeriodPoint J 1 0 ∧
+        Affine.Point.some _ _ hQ = thirdPeriodPoint J 0 1 ∧
         V • model J = fibreCurve (markedPeriodClassifyingMap J) ∧
         variableChangeX V x0 = 0 ∧ variableChangeY V x0 y0 = 0 ∧
         variableChangeX V x1 = markedPeriodClassifyingMap J c ∧

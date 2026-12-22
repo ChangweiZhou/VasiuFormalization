@@ -198,7 +198,7 @@ theorem fibre_trisect (φ : Tri al w XR YR hY →+* F) (h3 : (3 : F) ≠ 0) {a1 
           (lam ^ 2 * xR / φ (u2 hY)) (φ (vv al w XR YR hY)) / lam ^ 2)
         (yP (φ (algebraMap B _ al)) (φ (algebraMap B _ w)) (φ (u2 hY))
           (lam ^ 2 * xR / φ (u2 hY)) (φ (vv al w XR YR hY)) / lam ^ 3),
-      3 • Point.some hP = Point.some hRn := by
+      3 • Point.some _ _ hP = Point.some _ _ hRn := by
   set ψ1 : Tri1 YR →+* F := φ.comp (algebraMap (Tri1 YR) (Tri al w XR YR hY)) with hψ1
   have hsc : ∀ b : B, ψ1 (algebraMap B (Tri1 YR) b) = φ (algebraMap B _ b) := fun b => by
     rw [hψ1, RingHom.comp_apply, ← IsScalarTower.algebraMap_apply]
@@ -323,7 +323,7 @@ theorem fibre_trisect2 (ψ : Tri2 al w XP YP XQ YQ hP hQ →+* F) (h3 : (3 : F) 
     (hXQ : ψ (algebraMap B _ XQ) = lam ^ 2 * xQ) (hYQ : ψ (algebraMap B _ YQ) = lam ^ 3 * yQ)
     (hRP : (W a1 a3).toAffine.Nonsingular xP yP) (hDP : 2 * yP + a1 * xP + a3 ≠ 0)
     (hRQ : (W a1 a3).toAffine.Nonsingular xQ yQ) (hDQ : 2 * yQ + a1 * xQ + a3 ≠ 0) :
-    ∃ P' Q' : (W a1 a3).toAffine.Point, 3 • P' = Point.some hRP ∧ 3 • Q' = Point.some hRQ := by
+    ∃ P' Q' : (W a1 a3).toAffine.Point, 3 • P' = Point.some _ _ hRP ∧ 3 • Q' = Point.some _ _ hRQ := by
   have e : ∀ x : B, ψ (algebraMap (Tri al w XP YP hP) (Tri2 al w XP YP XQ YQ hP hQ)
       (algebraMap B (Tri al w XP YP hP) x)) = ψ (algebraMap B _ x) := fun x =>
     (congrArg ψ (IsScalarTower.algebraMap_apply B (Tri al w XP YP hP)
