@@ -73,8 +73,7 @@ theorem identityDivisorOpenSections_finite_projective (n : ℕ) (V : S.Opens)
     Module.Projective Γ(S,V) Γ((pushforward A.hom).obj (A.identityDivisorModule n),V) := by
   let e := A.identityDivisorOpenSectionsSemilinearEquiv n V J
   exact ⟨Module.Finite.of_surjective e.toLinearMap e.surjective,
-    Module.Projective.of_ringEquiv
-      (openRestrictionCoefficientIso V).commRingCatIsoToRingEquiv e⟩
+    Module.Projective.of_equiv e⟩
 
 end VasiuICM.AbelianSchemeCore
 #print axioms VasiuICM.AbelianSchemeCore.identityDivisorOpenSectionsSemilinearEquiv

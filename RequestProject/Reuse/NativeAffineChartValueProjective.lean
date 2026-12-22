@@ -29,7 +29,7 @@ theorem nativeAffineSections_viaChartValue_finite_projective
         intro r m
         change (g.app V).hom r * m = (g.app V).hom (e (e.symm r)) * m
         rw [e.apply_symm_apply] }
-  letI : Module.Projective A Γ(D,g ⁻¹ᵁ V) := Module.Projective.of_ringEquiv e.symm l
+  letI : Module.Projective A Γ(D,g ⁻¹ᵁ V) := Module.Projective.of_equiv l
   exact ⟨inferInstance, Module.finitePresentation_of_projective _ _, inferInstance⟩
 
 theorem nativeAffineSections_viaChartValue_algebraMap

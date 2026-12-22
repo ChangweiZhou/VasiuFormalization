@@ -39,6 +39,6 @@ theorem semilinearResidueQuotient_projective [Module.Projective A N] :
     letI := originalSubmoduleQuotientModule S M (RingHom.ker c) Q hIQ;
     Module.Projective (S ⧸ RingHom.ker c) (M ⧸ Q) := by
   letI := originalSubmoduleQuotientModule S M (RingHom.ker c) Q hIQ
-  exact Module.Projective.of_ringEquiv (c.quotientKerEquivOfSurjective hc).symm
+  exact Module.Projective.of_equiv
     (semilinearResidueQuotientEquiv S A c hc M N r hr Q hQ hIQ).symm
 end VasiuICM

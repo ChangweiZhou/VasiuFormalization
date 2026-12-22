@@ -63,7 +63,7 @@ theorem wittCharPOriginalTangentQuotient_projective :
   intro hproj
   letI := (wittCharPOriginalTangentModule p A k ρ hρ n hn P Q hIP)
   letI := hproj
-  exact Module.Projective.of_ringEquiv (wittCharPRestrictedQuotientEquiv p A k ρ hρ n hn) (wittCharPOriginalTangentQuotientEquiv p A k ρ hρ n hn P Q hIP)
+  exact Module.Projective.of_equiv (wittCharPOriginalTangentQuotientEquiv p A k ρ hρ n hn P Q hIP)
 
 def wittCharPOriginalTangentBaseChangeEquiv :
   letI := (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn).toAlgebra;

@@ -35,7 +35,7 @@ theorem nativeOpenBasicChart_finite_projective
         change (g.app V).hom r * m = (g.app V).hom (e (e.symm r)) * m
         rw [e.apply_symm_apply] }
   letI : Module.Projective (Localization.Away x) Γ(D,g ⁻¹ᵁ V) :=
-    Module.Projective.of_ringEquiv e.symm l
+    Module.Projective.of_equiv l
   exact ⟨inferInstance, Module.finitePresentation_of_projective _ _, inferInstance⟩
 
 end VasiuICM
