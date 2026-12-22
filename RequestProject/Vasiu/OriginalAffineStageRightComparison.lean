@@ -2,6 +2,12 @@ import RequestProject.Vasiu.OriginalAffineRestrictionMapExtension
 import RequestProject.Vasiu.OriginalAffineStageModelInstances
 import RequestProject.Vasiu.CoefficientStageRightCancel
 
+-- Mathlib v4.31: elaboration here is slower.
+set_option maxHeartbeats 1000000
+
+-- Mathlib v4.31: instance search for these tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-! Literal right-tensor comparisons for the actual chosen affine models.
 The tensor commutation and cancellation are explicit, not definitional. -/
 noncomputable section

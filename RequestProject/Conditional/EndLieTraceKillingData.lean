@@ -16,6 +16,10 @@ universe uK uM
 
 noncomputable section
 
+-- Mathlib v4.31: the commutator Lie ring on an associative ring is no longer a global instance.
+attribute [local instance 100] LieRing.ofAssociativeRing
+
+
 variable (k : Type uK) (M : Type uM) [CommRing k] [AddCommGroup M] [Module k M]
   [Module.Free k M] [Module.Finite k M]
 
@@ -33,9 +37,6 @@ structure EndLieTraceKillingData where
       restrictedTraceEquiv x
   killingEquiv : g ≃ₗ[k] Module.Dual k g
   killing_compatibility : killingEquiv.toLinearMap = actualKillingForm k g
-
--- Mathlib v4.31: the commutator Lie ring on an associative ring is no longer a global instance.
-attribute [local instance 100] LieRing.ofAssociativeRing
 
 namespace EndLieTraceKillingData
 

@@ -59,7 +59,10 @@ theorem orderedLaurentTopGeneratorToQuotient_injective :
     Submodule.Quotient.mk (orderedLaurentTopGenerator R m n a₂) at h12
   have hr : orderedLaurentTopGenerator R m n (a₁ - a₂) ∈
       LinearMap.range (orderedLaurentWeightDifferential R (m+1) m n) := by
-    erw [LinearMap.map_sub]
+    have hsub : orderedLaurentTopGenerator R m n (a₁ - a₂) =
+        orderedLaurentTopGenerator R m n a₁ - orderedLaurentTopGenerator R m n a₂ :=
+      (orderedLaurentTopGenerator R m n).map_sub a₁ a₂
+    rw [hsub]
     exact (Submodule.Quotient.eq _).mp h12
   rw [← sub_eq_zero]
   generalize a₁ - a₂ = a at hr ⊢

@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalAffineRestrictionMapExtension
 import RequestProject.Vasiu.FiniteTensorRingElementDescent
 
+-- Mathlib v4.31: elaboration here is slower.
+set_option maxHeartbeats 1000000
+
+-- Mathlib v4.31: instance search for these tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-! Genuine original section denominators lift while the SAME chosen
 restriction map is extended, retaining both literal original readbacks. -/
 noncomputable section

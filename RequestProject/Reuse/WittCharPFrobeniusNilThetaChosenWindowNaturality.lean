@@ -4,6 +4,12 @@ import RequestProject.Reuse.WittCharPFrobeniusNilThetaWindowCokernelNaturality
 import RequestProject.Reuse.WittCharPUnitizationWindowBoundEquivNaturality
 import RequestProject.Reuse.WittCharPRestrictedWindowNilFunctor
 import RequestProject.Reuse.FrobeniusNilTestFunctor
+
+-- Mathlib v4.31: elaboration here is slower.
+set_option maxHeartbeats 1000000
+
+-- Mathlib v4.31: instance search for these tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
 noncomputable section
 namespace VasiuICM
 open CategoryTheory TensorProduct

@@ -306,7 +306,7 @@ theorem orderTwoAction_trivial_or_quadratic
           exact eq_one_or_eq_of_card_two q hq.1 hcard g;
         cases hg <;> simp_all +decide;
         simp +decide [ IsFractionRing.fieldEquivOfAlgEquiv ];
-        simp +decide [ IsFractionRing.ringEquivOfRingEquiv ];
+        try simp +decide [ IsFractionRing.ringEquivOfRingEquiv ];
         simp +decide [ IsLocalization.map ];
       have := @isInvariant_fractionRing R E Q;
       convert this.isInvariant y ( fun g => ?_ ) using 1;

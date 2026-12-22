@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalAffineStageRing
 import RequestProject.Vasiu.CoherentSquareTensorMap
 
+-- Mathlib v4.31: elaboration here is slower.
+set_option maxHeartbeats 1000000
+
+-- Mathlib v4.31: instance search for these tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-! Finite presentation of the actual relative tensor domain, using named
 stage rings to keep polynomial presentations opaque to instance synthesis. -/
 noncomputable section

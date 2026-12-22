@@ -90,17 +90,27 @@ noncomputable instance rationalAwayFromPAdeleRingIsTopologicalRing
   RestrictedProduct.isTopologicalRing
     (fun v : RationalAwayFromPPlaces p => v.1.adicCompletion ℚ)
 
+-- Mathlib v4.31: unifying the restricted-product ring instances is slow here.
+set_option maxHeartbeats 1600000 in
 /-- Restriction of a finite adele to its components away from `p`. -/
 noncomputable def rationalFiniteAdeleAwayRestriction
     (p : ℕ) (hp : p.Prime) :
     RationalFiniteAdeleRing →+* RationalAwayFromPAdeleRing p hp :=
-  RestrictedProduct.mapAlongRingHom
+  -- Mathlib v4.31: state the map on the bare restricted products first, so the
+  -- elaborator does not unfold the carrier definitions while checking the arguments.
+  (RestrictedProduct.mapAlongRingHom
+    (B₁ := fun v : HeightOneSpectrum ℤ => v.adicCompletionIntegers ℚ)
+    (B₂ := fun v : RationalAwayFromPPlaces p => v.1.adicCompletionIntegers ℚ)
+    (𝓕₁ := Filter.cofinite) (𝓕₂ := Filter.cofinite)
     (fun v : HeightOneSpectrum ℤ => v.adicCompletion ℚ)
     (fun v : RationalAwayFromPPlaces p => v.1.adicCompletion ℚ)
     (fun v : RationalAwayFromPPlaces p => v.1)
     Subtype.val_injective.tendsto_cofinite
     (fun v => RingHom.id (v.1.adicCompletion ℚ))
-    (Filter.Eventually.of_forall fun _ _ h => h)
+    (Filter.Eventually.of_forall fun _ _ h => by simpa using h) :
+    (Πʳ v : HeightOneSpectrum ℤ, [v.adicCompletion ℚ, v.adicCompletionIntegers ℚ]) →+*
+      Πʳ v : RationalAwayFromPPlaces p,
+        [v.1.adicCompletion ℚ, v.1.adicCompletionIntegers ℚ])
 
 /-- The diagonal `Q`-algebra structure on the away-from-`p` finite adeles. -/
 noncomputable instance rationalAwayFromPAdeleRingAlgebra

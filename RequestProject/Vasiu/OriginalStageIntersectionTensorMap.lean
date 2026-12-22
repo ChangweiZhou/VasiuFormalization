@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.OriginalAffineStageRing
 import RequestProject.Vasiu.CoherentSquareTensorMap
 
+-- Mathlib v4.31: elaboration here is slower.
+set_option maxHeartbeats 1000000
+
+-- Mathlib v4.31: instance search for these tensor products is slower.
+set_option synthInstance.maxHeartbeats 400000
+
 /-! The SAME canonical triple tensor map of the actual descended restriction
 functor. Its square is proved from F.composition. The four maps are the
 literal stage restrictions; bijectivity is NOT assumed. -/
