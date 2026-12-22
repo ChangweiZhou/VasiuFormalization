@@ -48,7 +48,7 @@ def Scheme.Modules.presentationRestrict {X Y : Scheme.{u}} (f : Y ⟶ X)
     (M.restrict f).Presentation :=
   have : PreservesColimitsOfSize.{u, u} (Scheme.Modules.restrictFunctor f) :=
     inferInstance
-  pres.map (Scheme.Modules.restrictFunctor.{u} f) (Scheme.Modules.restrictUnitIso _)
+  pres.map (Scheme.Modules.restrictFunctor.{u} f) (Scheme.Modules.restrictUnitIso _).symm
 
 lemma Scheme.Modules.exists_isOpenCover_presentation {X : Scheme.{u}} (M : X.Modules)
     [M.IsQuasicoherent] :
@@ -65,7 +65,7 @@ lemma Scheme.Modules.exists_isOpenCover_presentation {X : Scheme.{u}} (M : X.Mod
         Functor.isoWhiskerRight (Scheme.Modules.overFunctorEquiv _) _ ≪≫
         (restrictFunctorComp _ _).symm ≪≫ (restrictFunctorCongr (by simp [u]))
     exact SheafOfModules.Presentation.of_isIso.{u, u, u} (iso.app M).hom <|
-      (pres i.1).map F (Scheme.Modules.restrictUnitIso _)
+      (pres i.1).map F (Scheme.Modules.restrictUnitIso _).symm
   · rw [Opens.coversTop_iff, IsOpenCover] at cov
     rw [IsOpenCover, iSup_sigma, ← cov]
     refine iSup_congr fun i ↦ ?_
