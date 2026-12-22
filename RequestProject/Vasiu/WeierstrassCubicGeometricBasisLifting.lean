@@ -1,3 +1,4 @@
+import RequestProject.Crystalline.IntrinsicDrinfeldLevelLowering
 import RequestProject.Vasiu.WeierstrassCubicGeometricBasisCombinations
 import RequestProject.Crystalline.IntrinsicDrinfeldBasisChange
 import RequestProject.Crystalline.DrinfeldLinearEquivLifting
@@ -40,7 +41,7 @@ theorem exists_geometricDrinfeldBasis_lifting
     geometricTorsionBasis_isDrinfeldBasis W f n e
   let Pm := (G).toAnthropicRelativeGroupLaw.nsmul t (n / m) (s (1, 0))
   let Qm := (G).toAnthropicRelativeGroupLaw.nsmul t (n / m) (s (0, 1))
-  have hl : (G).IsDrinfeldBasisOver m t Pm Qm := h0.lower (G) t hm hn hmn
+  have hl : (G).IsDrinfeldBasisOver m t Pm Qm := h0.lower_schemeTest (G) t hm hn hmn
   let a := (G).drinfeldBasisChangeLinearEquiv t hl hPQ hm
   obtain ⟨b, hb1, hb2⟩ := DrinfeldIndex.exists_linearEquiv_lift_generators hmn a
   let e' := b.toAddEquiv.trans e
