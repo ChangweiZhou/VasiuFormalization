@@ -250,6 +250,7 @@ theorem apply_mem (d : D f Y hY hπ hYs) (hd : f (p f Y hY hπ hYs d) = IsLocalR
   have h1 : p f Y hY hπ hYs (chart f Y hY hπ hYs U z) =
       U.2.fromSpec (Spec.map (CommRingCat.ofHom (algebraMap Γ(X, U.1) (objRing f Y hY π U))) z) := by
     rw [← Scheme.Hom.comp_apply, chart_p, Scheme.Hom.comp_apply]
+    all_goals rfl
   rw [h1] at hd ⊢
   set q := Spec.map (CommRingCat.ofHom (algebraMap Γ(X, U.1) (objRing f Y hY π U))) z with hq
   have hyU := fromSpec_mem U.2 q

@@ -120,6 +120,7 @@ theorem comap_primeIdealOf_basicOpen {X : Scheme.{u}} {U : X.Opens} (hU : IsAffi
         X.presheaf.germ U z hz :=
       TopCat.Presheaf.germ_res X.presheaf (homOfLE (X.basicOpen_le h)) z hz'
     rw [hg]
+    all_goals rfl
   exact congrArg PrimeSpectrum.asIdeal key
 
 theorem algebraMap_mem_primeIdealOf_of_mem_maximalIdeal

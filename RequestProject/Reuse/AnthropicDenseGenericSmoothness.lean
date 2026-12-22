@@ -46,6 +46,7 @@ theorem isSmoothAt_of_forall_linearIndepOn_pow
     have : Algebra.IsSeparable
         ↥(IntermediateField.adjoin k (Set.range ((↑) : s → Localization.AtPrime 𝔮))) (Localization.AtPrime 𝔮) := by
       convert hsep <;> try simp
+      all_goals rfl
     exact Algebra.FormallySmooth.of_algebraicIndependent_of_isSeparable hs.1
 
 end NeronDenseGenericSmoothness
