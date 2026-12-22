@@ -33,7 +33,7 @@ noncomputable def decomposition : E ≃ₗ[R] D.summand × D.complement :=
 /-- **Summand-valued projection used for `π₀` in Proposition
 `prop:lie-recovery`.** -/
 noncomputable def summandProjection : E →ₗ[R] D.summand :=
-  D.summand.linearProjOfIsCompl D.complement D.isCompl
+  D.summand.projectionOnto D.complement D.isCompl
 
 /-- **Integral projector `π₀` from Proposition `prop:lie-recovery`.**  This is
 the composite `E → 𝔤_R → E`. -/
@@ -74,12 +74,12 @@ theorem projector_idempotent : D.projector.comp D.projector = D.projector := by
 /-- **Fixed-point characterization of `𝔤_R` for `π₀` in Proposition
 `prop:lie-recovery`.** -/
 @[simp] theorem projector_eq_self_iff (x : E) : D.projector x = x ↔ x ∈ D.summand := by
-  simpa [projector, summandProjection] using! D.isCompl.projection_eq_self_iff x
+  simpa [projector, summandProjection] using! Submodule.projection_eq_self_iff D.isCompl x
 
 /-- **Zero characterization of `C` for `π₀` in Proposition
 `prop:lie-recovery`.** -/
 @[simp] theorem projector_eq_zero_iff (x : E) : D.projector x = 0 ↔ x ∈ D.complement := by
-  simpa [projector, summandProjection] using! D.isCompl.projection_apply_eq_zero_iff (x := x)
+  simpa [projector, summandProjection] using! Submodule.projection_apply_eq_zero_iff D.isCompl (x := x)
 
 end DirectSummandData
 

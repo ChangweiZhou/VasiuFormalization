@@ -37,6 +37,7 @@ theorem comap_notMem_support_of_notMem_support_baseChange [Module.Flat S S']
     q'.comap (algebraMap S S') ∉ Module.support S M := by
   set q := q'.comap (algebraMap S S') with hq
   haveI : q'.asIdeal.LiesOver q.asIdeal := ⟨rfl⟩
+  letI := Localization.AtPrime.algebraOfLiesOver q.asIdeal q'.asIdeal
   haveI : IsLocalHom (algebraMap (Localization.AtPrime q.asIdeal) (Localization.AtPrime q'.asIdeal)) :=
     Localization.isLocalHom_localRingHom q.asIdeal q'.asIdeal (algebraMap S S') Ideal.LiesOver.over
   haveI : Module.FaithfullyFlat (Localization.AtPrime q.asIdeal) (Localization.AtPrime q'.asIdeal) :=
@@ -59,6 +60,7 @@ theorem comap_mem_freeLocus_of_mem_freeLocus_baseChange [Module.Flat S S']
     q'.comap (algebraMap S S') ∈ Module.freeLocus S N := by
   set q := q'.comap (algebraMap S S') with hq
   haveI : q'.asIdeal.LiesOver q.asIdeal := ⟨rfl⟩
+  letI := Localization.AtPrime.algebraOfLiesOver q.asIdeal q'.asIdeal
   haveI : IsLocalHom (algebraMap (Localization.AtPrime q.asIdeal) (Localization.AtPrime q'.asIdeal)) :=
     Localization.isLocalHom_localRingHom q.asIdeal q'.asIdeal (algebraMap S S') Ideal.LiesOver.over
   haveI : Module.FaithfullyFlat (Localization.AtPrime q.asIdeal) (Localization.AtPrime q'.asIdeal) :=

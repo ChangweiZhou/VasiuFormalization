@@ -1033,8 +1033,7 @@ def axiomReport : CoreM (String × Array Finding) := do
   s := s ++ "Shimura varieties.  See Gate G1 in `SEMANTIC_GATE_SPECIFICATION.md`.\n\n"
   s := s ++ "| endpoint | axioms |\n| --- | --- |\n"
   for ep in publicEndpoints env do
-    let (_, st) := ((CollectAxioms.collect ep).run env).run {}
-    let axs := st.axioms
+    let axs ← Lean.collectAxioms ep
     s := s ++ s!"| `{ep}` | {axs.toList} |\n"
     for a in axs do
       if !permittedAxioms.contains a then
