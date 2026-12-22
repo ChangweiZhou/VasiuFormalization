@@ -8,7 +8,7 @@ open IsLocalRing
 variable (p : ℕ) [Fact p.Prime] (k : Type*) [Field k] [CharP k p] [PerfectRing k p]
 local notation "A" => PowerSeries (WittVector p k)
 local instance wittIteratedOuterCoefficientAlgebra : Algebra A (PowerSeries A) :=
-  PowerSeries.instAlgebra
+  MvPowerSeries.instAlgebra
 
 theorem witt_powerSeries_p_mem_maximal : (p : A) ∈ maximalIdeal A := by
   have hr : maximalIdeal (WittVector p k) = Ideal.span {(p : WittVector p k)} :=

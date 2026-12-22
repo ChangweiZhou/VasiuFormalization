@@ -10,7 +10,7 @@ local notation "W" => WittVector p k
 local notation "A" => PowerSeries W
 local notation "S" => MvPowerSeries (Fin 2) W
 local notation "T" => PowerSeries A
-local instance finTwoQuotientOuterCoefficientAlgebra : Algebra A T := PowerSeries.instAlgebra
+local instance finTwoQuotientOuterCoefficientAlgebra : Algebra A T := MvPowerSeries.instAlgebra
 
 def finTwoLinearQuotientEquiv :
     (S ⧸ Ideal.span {((p : S) - MvPowerSeries.X 0)}) ≃+* A := by

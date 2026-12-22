@@ -52,7 +52,7 @@ theorem coefficientCompletedFamilyPowerRestriction_original_section (n : ℕ) (b
       ((pullback.fst p (coefficientCompletedBaseStructure a)).appTop.hom b) =
         (pullback.fst p (idealPowerCoefficientStructure a n)).appTop.hom b := by
   have h := congrArg (fun f => f.appTop) (coefficientCompletedFamilyPowerRestriction_fst a p n)
-  dsimp only at h
+  try dsimp only at h
   rw [Scheme.Hom.comp_appTop] at h
   exact ConcreteCategory.congr_hom h b
 
@@ -63,7 +63,7 @@ theorem coefficientCompletedFamilyPowerRestriction_base_section (n : ℕ)
         (pullback.snd p (idealPowerCoefficientStructure a n)).appTop.hom
           ((coefficientCompletedPowerBaseRestriction a n).appTop.hom d) := by
   have h := congrArg (fun f => f.appTop) (coefficientCompletedFamilyPowerRestriction_snd a p n)
-  dsimp only at h
+  try dsimp only at h
   rw [Scheme.Hom.comp_appTop,Scheme.Hom.comp_appTop] at h
   exact ConcreteCategory.congr_hom h d
 

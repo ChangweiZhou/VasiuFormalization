@@ -9,7 +9,7 @@ local notation "W" => WittVector p k
 local notation "A" => PowerSeries W
 local notation "S" => MvPowerSeries (Fin 2) W
 local notation "T" => PowerSeries A
-local instance finTwoOuterCoefficientAlgebra : Algebra A T := PowerSeries.instAlgebra
+local instance finTwoOuterCoefficientAlgebra : Algebra A T := MvPowerSeries.instAlgebra
 
 theorem finTwoLinearRelation_map :
     (finTwoSeriesEquiv : S ≃+* T) ((p : S) - MvPowerSeries.X 0) =

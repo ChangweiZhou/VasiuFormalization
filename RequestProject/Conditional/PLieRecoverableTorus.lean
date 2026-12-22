@@ -798,7 +798,7 @@ theorem actionCharacter_eq_of_lieAction_eq_H
     rw [hLie j, h2] at h1
     apply smul_left_injective K (D.genericBasis.ne_zero b)
     simpa [ElementaryPLieRecoverableData.integralWeight,
-      torusCharacterDifferential] using h1.symm
+      torusCharacterDifferential] using! h1.symm
   apply D.restrictions_injective
   funext j
   have hweight_eq :

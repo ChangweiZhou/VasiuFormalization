@@ -25,7 +25,7 @@ original finite-type local algebra, because no such theorem was found.
 #check AdicCompletion.ofAlgEquiv
 #check MvPowerSeries
 #check PowerSeries
-#check PowerSeries.instIsLocalRing
+#check (inferInstance : ∀ {k : Type} [Field k], IsLocalRing (PowerSeries k))
 
 /-- **Regression typecheck for the residue-field map in equation (6.4),
 Proposition `prop:completed-local`.**

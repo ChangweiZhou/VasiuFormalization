@@ -45,14 +45,14 @@ lemma freeAbelianTopToModuleUnit_comp {M : X.Modules} (z : Γ(M,⊤)) :
   apply (freeAbelianOpenHomEquiv (⊤ : X.Opens)
     ((SheafOfModules.toSheaf.{u} X.ringCatSheaf).obj M)).injective
   rw [Equiv.apply_symm_apply,freeAbelianOpenHomEquiv_apply]
-  have hunit : (freeAbelianTopToModuleUnit X).val.app (op (⊤ : X.Opens))
+  have hunit : (freeAbelianTopToModuleUnit X).hom.app (op (⊤ : X.Opens))
       (gen (J := _root_.Opens.grothendieckTopology X) (⊤ : X.Opens)) =
         (1 : Γ(X,⊤)) := by
     exact (freeAbelianOpenHomEquiv (⊤ : X.Opens)
       ((SheafOfModules.toSheaf.{u} X.ringCatSheaf).obj
         (SheafOfModules.unit X.ringCatSheaf : X.Modules))).apply_symm_apply _
   change Scheme.Modules.Hom.app (Scheme.Modules.globalSectionHomEquiv z) ⊤
-    ((freeAbelianTopToModuleUnit X).val.app (op (⊤ : X.Opens)) (gen ⊤)) = z
+    ((freeAbelianTopToModuleUnit X).hom.app (op (⊤ : X.Opens)) (gen ⊤)) = z
   rw [hunit,Scheme.Modules.globalSectionHomEquiv_app_one]
 
 /-- Equality of the original connecting class and the native abelian class. -/

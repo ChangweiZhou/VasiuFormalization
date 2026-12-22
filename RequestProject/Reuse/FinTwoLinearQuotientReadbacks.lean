@@ -7,7 +7,7 @@ local notation "W" => WittVector p k
 local notation "A" => PowerSeries W
 local notation "S" => MvPowerSeries (Fin 2) W
 local notation "T" => PowerSeries A
-local instance finTwoReadbackOuterCoefficientAlgebra : Algebra A T := PowerSeries.instAlgebra
+local instance finTwoReadbackOuterCoefficientAlgebra : Algebra A T := MvPowerSeries.instAlgebra
 
 theorem finTwoLinearQuotientEquiv_mk (z : S) :
     finTwoLinearQuotientEquiv p k (Ideal.Quotient.mk _ z) =
