@@ -34,7 +34,7 @@ theorem zeroChartPolynomialFunctionField_comp_C (K : Type u) [Field K] :
   have hc : (chartPolynomialRingEquiv K 0 1 (by decide)).toRingHom.comp Polynomial.C =
       structuralSectionMap K (p1Struct K) (Proj.basicOpen (P1Grading K) (Xc 0)) := by
     ext k
-    have he : (chartEquiv (R := K) 0 1 (by decide)).symm (Polynomial.C k) = cst (Xc 0) k := by
+    have he : (chartEquiv (R := K) 0 1 (by decide)).symm (Polynomial.C k) = cst (R := K) (Xc 0) k := by
       apply (chartEquiv (R := K) 0 1 (by decide)).injective
       rw [RingEquiv.apply_symm_apply,chartEquiv_cst]
     change Proj.awayToSection _ _ ((chartEquiv (R := K) 0 1 (by decide)).symm (Polynomial.C k)) = _

@@ -10,7 +10,12 @@ local notation "Q" => S ⧸ Ideal.span {E}
 local instance targetMaximalStepLocal : IsLocalRing Q := wittLinearQuotient_isLocalRing p k
 local notation "m" => IsLocalRing.maximalIdeal Q
 
-def wittTargetMaximalQuotientStep (n : ℕ) : (Q ⧸ m^(n+1)) →+* (Q ⧸ m^n) :=
+-- Mathlib v4.31: state the ring structures through `Ideal.Quotient.commRing`, so that the
+-- map can be fed to `WittVector.map` (which expects the commutative ring structures).
+def wittTargetMaximalQuotientStep (n : ℕ) :
+    @RingHom (Q ⧸ m^(n+1)) (Q ⧸ m^n)
+      (Ideal.Quotient.commRing (m^(n+1))).toCommSemiring.toSemiring.toNonAssocSemiring
+      (Ideal.Quotient.commRing (m^n)).toCommSemiring.toSemiring.toNonAssocSemiring :=
   idealPowerQuotientStep Q m n
 
 theorem wittTargetMaximalQuotientStep_mk (n : ℕ) (x : Q) :

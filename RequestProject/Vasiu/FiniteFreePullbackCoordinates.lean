@@ -13,7 +13,8 @@ def freePullbackIso {X Y : Scheme.{u}} (f : X ⟶ Y) (ι : Type u) :
     (Scheme.Modules.pullback f).obj (SheafOfModules.free (R := Y.ringCatSheaf) ι) ≅
       SheafOfModules.free (R := X.ringCatSheaf) ι :=
   have : PreservesColimitsOfSize.{u,u} (Scheme.Modules.pullback f) := inferInstance
-  SheafOfModules.mapFree (Scheme.Modules.pullback f) (pullbackUnitIso f) ι
+  -- Mathlib v4.31: `mapFree` is now a morphism; the isomorphism is `mapFreeIso`.
+  (SheafOfModules.mapFreeIso (Scheme.Modules.pullback f) ι (pullbackUnitIso f).symm).symm
 
 /-- The actual i-th coordinate morphism, defined by its values on coproduct
 inclusions. No section equivalence or tensor comparison is supplied. -/
@@ -42,7 +43,7 @@ theorem pullback_freeCoordinate {X Y : Scheme.{u}} (f : X ⟶ Y)
       ((freePullbackIso f ι).inv ≫ ((Scheme.Modules.pullback f).map (freeCoordinate Y i) ≫ (pullbackUnitIso f).hom))
   simp only [freePullbackIso] 
   simp only [Category.assoc, Iso.inv_hom_id_assoc,
-    SheafOfModules.ιFree_mapFree_inv_assoc, ιFree_freeCoordinate]
+    Iso.symm_inv, SheafOfModules.ιFree_mapFreeIso_hom_assoc, Iso.symm_hom, ιFree_freeCoordinate]
   rw [← Functor.map_comp_assoc, ιFree_freeCoordinate]
   by_cases hij : j = i
   · rw [if_pos hij, if_pos hij, (Scheme.Modules.pullback f).map_id, Category.id_comp, Iso.inv_hom_id]

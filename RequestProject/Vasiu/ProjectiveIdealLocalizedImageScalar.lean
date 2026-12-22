@@ -12,7 +12,7 @@ variable {R σ : Type u} [CommRing R]
 the localized polynomial quotient. -/
 theorem homogeneousQuotientLocalizedChartMap_constants
     (J : Ideal (MvPolynomial σ R)) (i : σ) (r : R) :
-    homogeneousQuotientLocalizedChartMap J i (generalHomogeneousCoordinateAwayConstants i r) =
+    homogeneousQuotientLocalizedChartMap J i (generalHomogeneousCoordinateAwayConstants (R := R) i r) =
       polynomialToQuotientChartLocalization J i (MvPolynomial.C r) := by
   have h := homogeneousQuotientLocalizedChartMap_denominator J i 0 (MvPolynomial.C r)
     (MvPolynomial.isHomogeneous_C σ r)
@@ -26,7 +26,7 @@ not by transporting an action through a chosen section equivalence. -/
 def homogeneousQuotientLocalizedImageConstants (J : Ideal (MvPolynomial σ R)) (i : σ) :
     R →+* (homogeneousQuotientLocalizedChartMap J i).range :=
   (homogeneousQuotientLocalizedChartMap J i).rangeRestrict.comp
-    (generalHomogeneousCoordinateAwayConstants i)
+    (generalHomogeneousCoordinateAwayConstants (R := R) i)
 
 /-- Every actual section/image comparison having its literal section
 readback preserves the ORIGINAL structural sectionsAlgebra. -/
@@ -48,7 +48,7 @@ theorem projectiveIdealLocalizedImage_scalar_readback
   intro r
   have hs := projectiveIdealChartSectionMap_constant_structure σ R I i r
   change projectiveIdealChartSectionMap _ I _ _ _
-      (generalHomogeneousCoordinateAwayConstants i r) = algebraMap R _ r at hs
+      (generalHomogeneousCoordinateAwayConstants (R := R) i r) = algebraMap R _ r at hs
   rw [← hs,hE,homogeneousQuotientLocalizedChartMap_constants]
 
 /-- The ring comparison upgrades to an R-algebra comparison with independently
@@ -75,7 +75,7 @@ def projectiveIdealLocalizedImageAlgEquiv
   intro r
   apply Subtype.ext
   change (E (algebraMap R _ r) : PolynomialQuotientChartLocalization J i) =
-    homogeneousQuotientLocalizedChartMap J i (generalHomogeneousCoordinateAwayConstants i r)
+    homogeneousQuotientLocalizedChartMap J i (generalHomogeneousCoordinateAwayConstants (R := R) i r)
   rw [homogeneousQuotientLocalizedChartMap_constants]
   exact projectiveIdealLocalizedImage_scalar_readback I J i E hE r
 

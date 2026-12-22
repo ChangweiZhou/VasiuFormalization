@@ -49,7 +49,7 @@ noncomputable def y : L := LaurentPolynomial.C (-imaginary / 2) *
 noncomputable def matrix : Matrix (Fin 2) (Fin 2) L := !![x, -y; y, x]
 
 noncomputable def complexCoefficients : L →+* LaurentPolynomial ℂ :=
-  AddMonoidAlgebra.mapRangeRingHom ℤ
+  AddMonoidAlgebra.mapRingHom (M := ℤ)
     DeligneComplexSplitting.specialCocharacterField.subtype
 
 theorem complexCoefficients_injective : Function.Injective complexCoefficients := by
@@ -60,11 +60,11 @@ theorem complexCoefficients_injective : Function.Injective complexCoefficients :
 
 @[simp] theorem complexCoefficients_C (a : K) :
     complexCoefficients (LaurentPolynomial.C a) = LaurentPolynomial.C (a : ℂ) := by
-  exact AddMonoidAlgebra.mapRangeRingHom_single _ _ _
+  exact AddMonoidAlgebra.mapRingHom_single _ _ _
 @[simp] theorem complexCoefficients_T (n : ℤ) :
     complexCoefficients (LaurentPolynomial.T n) = LaurentPolynomial.T n := by
   change complexCoefficients (AddMonoidAlgebra.single n 1) = _
-  rw [complexCoefficients, AddMonoidAlgebra.mapRangeRingHom_single]
+  rw [complexCoefficients, AddMonoidAlgebra.mapRingHom_single]
   rfl
 
 @[simp] theorem complexCoefficients_x :

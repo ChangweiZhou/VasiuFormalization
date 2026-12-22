@@ -23,7 +23,8 @@ theorem matrixFirstSection_nat_scalar (b : ℕ) (A : Matrix (Fin 2) (Fin 2) (ZMo
     (Multiplicative.ofAdd (A 0 0,A 1 0)) b
   rw [← ofAdd_nsmul] at hh
   simpa only [drinfeldIndexHom_apply,matrixFirstSection,toAnthropicRelativeGroupLaw_nsmul,
-    Prod.smul_fst,Prod.smul_snd,nsmul_eq_mul,Matrix.smul_apply,smul_eq_mul] using hh
+    Prod.smul_fst,Prod.smul_snd,nsmul_eq_mul,Matrix.smul_apply,smul_eq_mul,
+    Prod.fst_mul,Prod.snd_mul,Prod.fst_natCast,Prod.snd_natCast] using hh
 
 include hP hQ in
 theorem matrixSecondSection_nat_scalar (b : ℕ) (A : Matrix (Fin 2) (Fin 2) (ZMod n)) :
@@ -35,7 +36,8 @@ theorem matrixSecondSection_nat_scalar (b : ℕ) (A : Matrix (Fin 2) (Fin 2) (ZM
     (Multiplicative.ofAdd (A 0 1,A 1 1)) b
   rw [← ofAdd_nsmul] at hh
   simpa only [drinfeldIndexHom_apply,matrixSecondSection,toAnthropicRelativeGroupLaw_nsmul,
-    Prod.smul_fst,Prod.smul_snd,nsmul_eq_mul,Matrix.smul_apply,smul_eq_mul] using hh
+    Prod.smul_fst,Prod.smul_snd,nsmul_eq_mul,Matrix.smul_apply,smul_eq_mul,
+    Prod.fst_mul,Prod.snd_mul,Prod.fst_natCast,Prod.snd_natCast] using hh
 
 end VasiuICM.CommGroupSchemeOver
 #print axioms VasiuICM.CommGroupSchemeOver.matrixFirstSection_nat_scalar

@@ -36,7 +36,7 @@ theorem dualSection_eq_eval_smul_dualFrame (f : Γ(dual M, U))
     rw [hid]
     change (localLinearHomPresheaf M (SheafOfModules.unit X.ringCatSheaf)).map
       (𝟙 (op U)) (frameLocalHom ξ hξ) = frameLocalHom ξ hξ
-    exact congrFun
+    exact ConcreteCategory.congr_hom
       ((localLinearHomPresheaf M (SheafOfModules.unit X.ringCatSheaf)).map_id (op U))
       (frameLocalHom ξ hξ)
   rw [hresξ, hresη] at h

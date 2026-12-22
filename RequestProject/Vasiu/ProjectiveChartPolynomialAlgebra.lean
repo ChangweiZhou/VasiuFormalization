@@ -14,7 +14,7 @@ def chartPolynomialAlgEquiv (K : Type u) [Field K]
   letI := (p1Struct K).sectionsAlgebra (Proj.basicOpen (P1Grading K) (Xc i))
   refine { chartPolynomialRingEquiv K i j hij with commutes' := ?_ }
   intro k
-  have hc : (chartEquiv (R := K) i j hij).symm (Polynomial.C k) = cst (Xc i) k := by
+  have hc : (chartEquiv (R := K) i j hij).symm (Polynomial.C k) = cst (R := K) (Xc i) k := by
     apply (chartEquiv (R := K) i j hij).injective
     rw [RingEquiv.apply_symm_apply, chartEquiv_cst]
   change Proj.awayToSection (P1Grading K) (Xc i)

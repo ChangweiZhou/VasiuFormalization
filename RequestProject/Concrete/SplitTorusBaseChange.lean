@@ -80,11 +80,11 @@ variable (k : Type u) [CommRing k] (S : Type u) [CommRing S] [Algebra k S]
 /-- Coefficient extension takes the character `T^n` of `𝔾ₘ` over `k` to the
 character `T^n` of `𝔾ₘ` over `S`. -/
 theorem mapRangeRingHom_single_one (M : Type*) [AddMonoid M] [DecidableEq M] (n : M) :
-    (AddMonoidAlgebra.mapRangeRingHom M (algebraMap k S))
+    (AddMonoidAlgebra.mapRingHom (M := M) (algebraMap k S))
         (AddMonoidAlgebra.single n (1 : k))
       = AddMonoidAlgebra.single n (1 : S) := by
   ext m
-  rw [AddMonoidAlgebra.mapRangeRingHom_apply]
+  rw [AddMonoidAlgebra.mapRingHom_apply]
   simp only [apply_ite, Finsupp.single_apply, map_one, map_zero]
   split_ifs with h <;> simp
 

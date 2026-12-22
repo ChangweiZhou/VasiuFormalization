@@ -10,7 +10,7 @@ The preferred source boundary is now `HodgeRawTensorActionComparison`, which
 derives that kernel identity from a raw action.
 -/
 
-universe uO uR uS uH
+universe uO uR uS uH uAuxH
 
 namespace VasiuICM
 
@@ -38,7 +38,7 @@ structure HodgeTensorEquationComparison
   sliceTransverse :
     IsCompl SliceLie (LieParabolicSubmodule TensorLie SiegelParabolicLie)
   sourceTensorEquationData :
-    HodgeLocusTensorEquationData TensorLie SiegelParabolicLie (ClosedPointTangent R)
+    HodgeLocusTensorEquationData.{uR, uH, uR, uAuxH} TensorLie SiegelParabolicLie (ClosedPointTangent R)
   targetSliceIdentification :
     TransportedClosedPointTangent R S theta Hlocal.local_map Hres
       ≃ₗ[IsLocalRing.ResidueField R] SliceLie

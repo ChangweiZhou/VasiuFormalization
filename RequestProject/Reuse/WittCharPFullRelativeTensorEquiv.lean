@@ -42,14 +42,14 @@ def wittCharPFullRelativeTensorEquiv :
   letI := (wittCharPFullCoefficientInclusion p A k ρA hA N hN).toAlgebra;
   letI := Module.compHom (wittRestrictedIdeal p B K) (WittVector.map (p := p) f);
   letI := Module.compHom (wittRestrictedIdeal p B K) (((wittCharPRestrictedSubring p B l ρB hB M hM).subtype).comp (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft));
-  letI := (wittCharPFullRelativeScalarTower p A k B ρA hA N hN f K);
+  letI := (wittCharPFullRelativeScalarTower p A k B l ρA hA ρB hB N M hN hM f t hft K);
   letI := ringHomTensorAddCommGroup (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρA hA N hN) P;
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρA hA N hN) P;
   (wittRestrictedIdeal p B K) ⊗[(wittCharPRestrictedSubring p A k ρA hA N hN)] P ≃ₗ[(wittCharPRestrictedSubring p A k ρA hA N hN)] (wittRestrictedIdeal p B K) ⊗[(WittVector p A)] (ringHomTensorCarrier (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρA hA N hN) P) := by
   letI := (wittCharPFullCoefficientInclusion p A k ρA hA N hN).toAlgebra
   letI := Module.compHom (wittRestrictedIdeal p B K) (WittVector.map (p := p) f)
   letI := Module.compHom (wittRestrictedIdeal p B K) (((wittCharPRestrictedSubring p B l ρB hB M hM).subtype).comp (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft))
-  letI := (wittCharPFullRelativeScalarTower p A k B ρA hA N hN f K)
+  letI := (wittCharPFullRelativeScalarTower p A k B l ρA hA ρB hB N M hN hM f t hft K)
   letI := ringHomTensorAddCommGroup (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρA hA N hN) P
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρA hA N hN) P
   exact ((TensorProduct.AlgebraTensorModule.cancelBaseChange (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (WittVector p A) (wittRestrictedIdeal p B K) P).symm).restrictScalars (wittCharPRestrictedSubring p A k ρA hA N hN)
@@ -58,7 +58,7 @@ theorem wittCharPFullRelativeTensorEquiv_tmul (z : (wittRestrictedIdeal p B K)) 
   letI := (wittCharPFullCoefficientInclusion p A k ρA hA N hN).toAlgebra;
   letI := Module.compHom (wittRestrictedIdeal p B K) (WittVector.map (p := p) f);
   letI := Module.compHom (wittRestrictedIdeal p B K) (((wittCharPRestrictedSubring p B l ρB hB M hM).subtype).comp (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft));
-  letI := (wittCharPFullRelativeScalarTower p A k B ρA hA N hN f K);
+  letI := (wittCharPFullRelativeScalarTower p A k B l ρA hA ρB hB N M hN hM f t hft K);
   letI := ringHomTensorAddCommGroup (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρA hA N hN) P;
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρA hA N hN) P;
   (wittCharPFullRelativeTensorEquiv p A k B l ρA hA ρB hB N M hN hM f t hft K P) (z ⊗ₜ[(wittCharPRestrictedSubring p A k ρA hA N hN)] x) =
@@ -66,7 +66,7 @@ theorem wittCharPFullRelativeTensorEquiv_tmul (z : (wittRestrictedIdeal p B K)) 
   letI := (wittCharPFullCoefficientInclusion p A k ρA hA N hN).toAlgebra
   letI := Module.compHom (wittRestrictedIdeal p B K) (WittVector.map (p := p) f)
   letI := Module.compHom (wittRestrictedIdeal p B K) (((wittCharPRestrictedSubring p B l ρB hB M hM).subtype).comp (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft))
-  letI := (wittCharPFullRelativeScalarTower p A k B ρA hA N hN f K)
+  letI := (wittCharPFullRelativeScalarTower p A k B l ρA hA ρB hB N M hN hM f t hft K)
   letI := ringHomTensorAddCommGroup (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρA hA N hN) P
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρA hA N hN) P
   exact TensorProduct.AlgebraTensorModule.cancelBaseChange_symm_tmul (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (WittVector p A) z x
@@ -75,7 +75,7 @@ theorem wittCharPFullRelativeTensorEquiv_symm_tmul (z : (wittRestrictedIdeal p B
   letI := (wittCharPFullCoefficientInclusion p A k ρA hA N hN).toAlgebra;
   letI := Module.compHom (wittRestrictedIdeal p B K) (WittVector.map (p := p) f);
   letI := Module.compHom (wittRestrictedIdeal p B K) (((wittCharPRestrictedSubring p B l ρB hB M hM).subtype).comp (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft));
-  letI := (wittCharPFullRelativeScalarTower p A k B ρA hA N hN f K);
+  letI := (wittCharPFullRelativeScalarTower p A k B l ρA hA ρB hB N M hN hM f t hft K);
   letI := ringHomTensorAddCommGroup (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρA hA N hN) P;
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρA hA N hN) P;
   (wittCharPFullRelativeTensorEquiv p A k B l ρA hA ρB hB N M hN hM f t hft K P).symm (z ⊗ₜ[(WittVector p A)] (ringHomTensorTmul (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρA hA N hN) P w x)) =
@@ -83,7 +83,7 @@ theorem wittCharPFullRelativeTensorEquiv_symm_tmul (z : (wittRestrictedIdeal p B
   letI := (wittCharPFullCoefficientInclusion p A k ρA hA N hN).toAlgebra
   letI := Module.compHom (wittRestrictedIdeal p B K) (WittVector.map (p := p) f)
   letI := Module.compHom (wittRestrictedIdeal p B K) (((wittCharPRestrictedSubring p B l ρB hB M hM).subtype).comp (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft))
-  letI := (wittCharPFullRelativeScalarTower p A k B ρA hA N hN f K)
+  letI := (wittCharPFullRelativeScalarTower p A k B l ρA hA ρB hB N M hN hM f t hft K)
   letI := ringHomTensorAddCommGroup (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρA hA N hN) P
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (wittCharPFullCoefficientInclusion p A k ρA hA N hN) P
   exact TensorProduct.AlgebraTensorModule.cancelBaseChange_tmul (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p A) (WittVector p A) z x w

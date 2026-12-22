@@ -19,12 +19,12 @@ theorem polynomialSegreChartMap_surjective (i : σ) (j : τ) :
   let φ := polynomialSegreChartMap (R := R) i j
   let L : A →+* T := Algebra.TensorProduct.includeLeftRingHom
   let K : B →+* T := (Algebra.TensorProduct.includeRight : B →ₐ[R] T).toRingHom
-  have hLconst (r : R) : L (polynomialCoordinateAwayConstants i r) = algebraMap R T r :=
+  have hLconst (r : R) : L (polynomialCoordinateAwayConstants (R := R) i r) = algebraMap R T r :=
     (Algebra.TensorProduct.includeLeft : A →ₐ[R] T).commutes r
-  have hKconst (r : R) : K (polynomialCoordinateAwayConstants j r) = algebraMap R T r :=
+  have hKconst (r : R) : K (polynomialCoordinateAwayConstants (R := R) j r) = algebraMap R T r :=
     (Algebra.TensorProduct.includeRight : B →ₐ[R] T).commutes r
   have hc (r : R) : algebraMap R T r ∈ φ.range :=
-    ⟨polynomialCoordinateAwayConstants (i,j) r,polynomialSegreChartMap_constant i j r⟩
+    ⟨polynomialCoordinateAwayConstants (R := R) (i,j) r,polynomialSegreChartMap_constant i j r⟩
   have hLratio (s : σ) : L (polynomialCoordinateAwayRatio i s) ∈ φ.range := by
     refine ⟨polynomialCoordinateAwayRatio (i,j) (s,j),?_⟩
     simpa only [polynomialCoordinateAwayRatio_self] using! polynomialSegreChartMap_ratio (R := R) i j s j
@@ -36,7 +36,7 @@ theorem polynomialSegreChartMap_surjective (i : σ) (j : τ) :
     rw [MvPolynomial.map_eval₂Hom]
     apply MvPolynomial.eval₂_mem
     · intro k hk
-      change L (polynomialCoordinateAwayConstants i (p.coeff k)) ∈ φ.range
+      change L (polynomialCoordinateAwayConstants (R := R) i (p.coeff k)) ∈ φ.range
       rw [hLconst]
       exact hc _
     · exact hLratio
@@ -45,7 +45,7 @@ theorem polynomialSegreChartMap_surjective (i : σ) (j : τ) :
     rw [MvPolynomial.map_eval₂Hom]
     apply MvPolynomial.eval₂_mem
     · intro k hk
-      change K (polynomialCoordinateAwayConstants j (p.coeff k)) ∈ φ.range
+      change K (polynomialCoordinateAwayConstants (R := R) j (p.coeff k)) ∈ φ.range
       rw [hKconst]
       exact hc _
     · exact hKratio

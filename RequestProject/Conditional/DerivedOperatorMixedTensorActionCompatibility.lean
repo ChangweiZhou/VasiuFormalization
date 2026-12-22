@@ -304,31 +304,33 @@ theorem mem_derivedOperatorFamily_stabilizer_iff
   · intro h
     constructor
     · rw [← DerivedOperatorMixedTensors.projectorTensor_fixed_iff D X]
-      simpa [AmbientLinearRepresentation.tensorVariation,
+      have hSimpa := h 0
+      simp [AmbientLinearRepresentation.tensorVariation,
         AmbientLinearRepresentation.mixedTensorAction,
-        standardAmbientLinearRepresentation] using h 0
+        standardAmbientLinearRepresentation] at hSimpa ⊢
+      exact hSimpa
     · constructor
       · rw [← DerivedOperatorMixedTensors.killingTensor_fixed_iff D X]
         simpa [AmbientLinearRepresentation.tensorVariation,
           AmbientLinearRepresentation.mixedTensorAction,
-          standardAmbientLinearRepresentation] using h 1
+          standardAmbientLinearRepresentation] using! h 1
       · rw [← DerivedOperatorMixedTensors.inverseKillingTensor_fixed_iff D X]
         simpa [AmbientLinearRepresentation.tensorVariation,
           AmbientLinearRepresentation.mixedTensorAction,
-          standardAmbientLinearRepresentation] using h 2
+          standardAmbientLinearRepresentation] using! h 2
   · rintro ⟨hP, hB, hQ⟩ i
     fin_cases i
     · simpa [AmbientLinearRepresentation.tensorVariation,
         AmbientLinearRepresentation.mixedTensorAction,
-        standardAmbientLinearRepresentation] using
+        standardAmbientLinearRepresentation] using!
         (DerivedOperatorMixedTensors.projectorTensor_fixed_iff D X).2 hP
     · simpa [AmbientLinearRepresentation.tensorVariation,
         AmbientLinearRepresentation.mixedTensorAction,
-        standardAmbientLinearRepresentation] using
+        standardAmbientLinearRepresentation] using!
         (DerivedOperatorMixedTensors.killingTensor_fixed_iff D X).2 hB
     · simpa [AmbientLinearRepresentation.tensorVariation,
         AmbientLinearRepresentation.mixedTensorAction,
-        standardAmbientLinearRepresentation] using
+        standardAmbientLinearRepresentation] using!
         (DerivedOperatorMixedTensors.inverseKillingTensor_fixed_iff D X).2 hQ
 
 #print axioms killingCarrierToMixedTensorEquiv_action_compatible

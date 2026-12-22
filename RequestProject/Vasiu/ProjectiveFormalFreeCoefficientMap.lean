@@ -13,20 +13,20 @@ variable {N : ℕ} (φ : R →+* A)
 
 def partialLaurentCoefficientRingMap (J : Finset (Fin N)) :
     PartialLaurentRing N J R →+* PartialLaurentRing N J A :=
-  AddMonoidAlgebra.mapRangeRingHom (partialLaurentExponent N J) φ
+  AddMonoidAlgebra.mapRingHom (M := partialLaurentExponent N J) φ
 
 @[simp] theorem partialLaurentCoefficientRingMap_apply
     (J : Finset (Fin N)) (p : PartialLaurentRing N J R)
     (e : partialLaurentExponent N J) :
     partialLaurentCoefficientRingMap φ J p e = φ (p e) :=
-  AddMonoidAlgebra.mapRangeRingHom_apply φ p e
+  AddMonoidAlgebra.mapRingHom_apply φ p e
 
 theorem partialLaurentCoefficientRingMap_restriction {J K : Finset (Fin N)}
     (hJK : J ⊆ K) (p : PartialLaurentRing N J R) :
     partialLaurentCoefficientRingMap φ K (partialLaurentCoordinateRestriction R hJK p) =
       partialLaurentCoordinateRestriction A hJK (partialLaurentCoefficientRingMap φ J p) := by
   exact congrArg (fun h : PartialLaurentRing N J R →+* PartialLaurentRing N K A => h p)
-    (AddMonoidAlgebra.mapRangeRingHom_comp_mapDomainRingHom φ
+    (AddMonoidAlgebra.mapRingHom_comp_mapDomainRingHom φ
       (partialLaurentExponentInclusion hJK))
 
 theorem partialLaurentCoefficientRingMap_weight (J : Finset (Fin N)) (n : ℤ)

@@ -41,8 +41,9 @@ theorem isDrinfeldBasisOver_of_labeledSplit {n : ℕ} {T : Scheme.{u}}
     (G.toAnthropicRelativeGroupLaw.basisTupleOver_over n t P Q) j hj
   apply (G.isDrinfeldBasisOver_iff n t P Q).mpr
   change _ = G.torsionIdealOver n t
-  simpa only [j, Scheme.Hom.ker_comp_of_isIso,
-    Scheme.IdealSheafData.ker_subschemeι] using h
+  simp only [j, Scheme.Hom.ker_comp_of_isIso,
+    Scheme.IdealSheafData.ker_subschemeι] at h
+  exact h
 
 end VasiuICM.CommGroupSchemeOver
 #print axioms VasiuICM.CommGroupSchemeOver.isDrinfeldBasisOver_of_labeledSplit

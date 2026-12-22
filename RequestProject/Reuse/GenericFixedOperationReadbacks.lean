@@ -99,8 +99,10 @@ include he in
       rw [← he,← Category.assoc,e.hom_inv_id,Category.id_comp]
     apply pullback.hom_ext
     · rw [Category.assoc,hif]
-      simpa only [originalOperationToFixedModel,originalToStage,Category.assoc,
-        compatibleBaseChangeProjection_fst] using hread .inv
+      have hSimpa := hread .inv
+      simp only [originalOperationToFixedModel,originalToStage,Category.assoc,
+        compatibleBaseChangeProjection_fst] at hSimpa ⊢
+      exact hSimpa
     · simp only [Category.assoc,hi,compatibleBaseChangeProjection_snd,originalToStage]
       rw [← Category.assoc e.inv,he,← Category.assoc A.inv,A.inv_hom,
         ← Category.assoc e.hom,heh]
@@ -116,7 +118,7 @@ include he in
     apply pullback.hom_ext
     · rw [Category.assoc,Category.assoc,hmf]
       simpa only [originalOperationToFixedModel,originalToStage,Category.assoc,
-        compatibleBaseChangeProjection_fst] using hread .mul
+        compatibleBaseChangeProjection_fst] using! hread .mul
     · simp only [Category.assoc,hm,relativeProductBaseChangeIso_hom_fst_snd,
         compatibleBaseChangeProjection_snd,originalToStage]
       rw [← Category.assoc e.inv,he,← Category.assoc A.mul,A.mul_hom]

@@ -28,7 +28,7 @@ theorem powerSeries_uniformAnnihilator_witness
     have hz : u = 0 := Nat.eq_zero_of_not_pos hn
     obtain ⟨c, hc⟩ := exists_ne (0 : M)
     obtain ⟨g, hg, hgc⟩ := hu c
-    have hgo : g.order = 0 := le_antisymm (by simpa [hz] using! hg) (zero_le _)
+    have hgo : g.order = 0 := le_antisymm (by simpa [hz] using! hg) zero_le
     have hconst : g.constantCoeff ≠ 0 := by
       intro h
       exact (order_ne_zero_iff_constCoeff_eq_zero.mpr h) hgo

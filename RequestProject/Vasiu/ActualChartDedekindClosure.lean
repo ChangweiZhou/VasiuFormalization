@@ -41,8 +41,11 @@ theorem actualChart_dedekind_integralClosure
   letI : Algebra.IsIntegral (Polynomial K) Γ(X, W) := inferInstance
   letI : IsIntegralClosure Γ(X, W) (Polynomial K) X.functionField :=
     IsIntegralClosure.of_isIntegrallyClosed Γ(X, W) (Polynomial K) X.functionField
+  -- Mathlib v4.31: `DimensionLEOne.isIntegralClosure` became `of_isIntegral`.
+  haveI : Algebra.IsIntegral (Polynomial K) Γ(X, W) :=
+    IsIntegralClosure.isIntegral_algebra (Polynomial K) X.functionField
   letI : Ring.DimensionLEOne Γ(X, W) :=
-    Ring.DimensionLEOne.isIntegralClosure (Polynomial K) X.functionField Γ(X, W)
+    Ring.DimensionLEOne.of_isIntegral (R := Polynomial K) Γ(X, W)
   letI : IsNoetherianRing Γ(X, W) :=
     IsNoetherianRing.of_finite (Polynomial K) Γ(X, W)
   have hD : IsDedekindDomain Γ(X, W) :=

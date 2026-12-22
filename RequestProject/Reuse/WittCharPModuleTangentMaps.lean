@@ -99,9 +99,11 @@ theorem wittCharPModuleTangentEquiv_natural :
     exact TensorProduct.congr_refl_refl
   have hN : ((VasiuSquareZeroModule.linearEquiv A N).rTensor (A ⊗[(wittCharPRestrictedSubring p A k ρ hρ n hn)] (P ⧸ Q))) = LinearEquiv.refl A (N ⊗[A] (A ⊗[(wittCharPRestrictedSubring p A k ρ hρ n hn)] (P ⧸ Q))) := by
     exact TensorProduct.congr_refl_refl
-  simpa only [wittCharPModuleTangentEquiv, wittCharPModuleTangentMap,
+  have hSimpa := hh
+  simp only [wittCharPModuleTangentEquiv, wittCharPModuleTangentMap,
     AddEquiv.trans_apply, LinearEquiv.coe_toAddEquiv, hM, hN,
-    LinearEquiv.refl_apply, VasiuSquareZeroModule.map] using hh
+    LinearEquiv.refl_apply, VasiuSquareZeroModule.map] at hSimpa ⊢
+  exact hSimpa
 
 end VasiuICM
 set_option pp.universes true

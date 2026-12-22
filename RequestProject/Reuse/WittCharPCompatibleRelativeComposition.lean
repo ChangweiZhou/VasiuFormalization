@@ -207,8 +207,10 @@ theorem wittCharPCompatibleRelativeHodgeComposite_coe :
   have h1 := wittCharPCompatibleRelativeHodgeMap_coe p A k B l C m ρA hA ρB hB ρC hC N M L hN hM hL q v hqv a r har b s hbs hba f t hft P Q hIP D F hact hD hproj jj
   have h2 := wittCharPCompatibleRelativeHodgeMap_coe p A k C m E n ρA hA ρC hC ρE hE N L O hN hL hO u w huw b s hbs c z hcz hcb (q.comp f) (v.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft q v hqv) P Q hIP D F hact hD hproj ((wittCharPCompatibleRelativeHodgeMap p A k B l C m ρA hA ρB hB ρC hC N M L hN hM hL q v hqv a r har b s hbs hba f t hft P Q hIP D F hact hD hproj) jj)
   have hh := h2.trans (congrArg (wittCharPCompatibleRelativeTensorMap p A k C m E n ρA hA ρC hC ρE hE N L O hN hL hO u w huw b s hbs c z hcz hcb (q.comp f) (v.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft q v hqv) P) h1)
-  simpa only [wittCharPCompatibleRelativeHodgeComposite, wittCharPCompatibleRelativeTensorComposite,
-    LinearMap.comp_apply, RingHom.comp_assoc] using hh
+  have hSimpa := hh
+  simp only [wittCharPCompatibleRelativeHodgeComposite, wittCharPCompatibleRelativeTensorComposite,
+    LinearMap.comp_apply, RingHom.comp_assoc] at hSimpa ⊢
+  exact hSimpa
 
 include hact hD in
 theorem wittCharPCompatibleRelativeHodgeComposite_eq_map :

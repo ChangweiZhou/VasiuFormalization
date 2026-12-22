@@ -102,17 +102,17 @@ theorem ambientEval_snd_mul (x y : imageIdeal A σ n) :
 def evaluation : object A σ n →ₙₐ[A] X where
   toFun x := (ambientEval A σ X v n hpow (x : quotient A σ n)).snd
   map_zero' := by
-    change (Unitization.sndHom A X) (ambientEval A σ X v n hpow 0) = 0
+    change (Unitization.sndHom A A X) (ambientEval A σ X v n hpow 0) = 0
     rw [map_zero, map_zero]
   map_add' x y := by
-    change (Unitization.sndHom A X) (ambientEval A σ X v n hpow
+    change (Unitization.sndHom A A X) (ambientEval A σ X v n hpow
       ((x : quotient A σ n) + (y : quotient A σ n))) = _
     simp only [map_add]
     rfl
 
   map_mul' x y := ambientEval_snd_mul A σ X v n hpow x y
   map_smul' a x := by
-    change (Unitization.sndHom A X) (ambientEval A σ X v n hpow (a • (x : quotient A σ n))) = _
+    change (Unitization.sndHom A A X) (ambientEval A σ X v n hpow (a • (x : quotient A σ n))) = _
     simp only [map_smul]
     rfl
 
