@@ -58,7 +58,7 @@ theorem awayAdelicMatrix_integral_diagonalization :
     have hv := congrArg (fun M => M a b) (heval v)
     fin_cases a <;> fin_cases b <;>
       simpa [awayAdelicLocalMatrix, Matrix.GeneralLinearGroup.map, X, T,
-        awayAdeleUnitOfEventuallyOne] using hv
+        awayAdeleUnitOfEventuallyOne] using! hv
   · exact h1.mono (fun v h => ⟨h.1, by change (t v : v.1.adicCompletion ℚ)=1; rw [h.2]; rfl⟩)
 
 end VasiuICM

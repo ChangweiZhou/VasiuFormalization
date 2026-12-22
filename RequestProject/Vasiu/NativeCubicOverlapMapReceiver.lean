@@ -16,7 +16,7 @@ local instance nativeZYOverlapAlgebra : Algebra (ZChartRing W) (NativeZYOverlapR
 local instance nativeZYOverlapLocalization :
     IsLocalization.Away (ratio W 1) (NativeZYOverlapRing W) := by
   simpa only [Away.isLocalizationElem,pow_one,ratio,y,nativeZYOverlapAlgebra,
-    nativeZYOverlapLeft] using
+    nativeZYOverlapLeft] using!
     (Away.isLocalization_mul (z_mem_degree W) (y_mem_degree W)
       (rfl : z W * y W = z W * y W) (by decide : (1:ℕ) ≠ 0))
 

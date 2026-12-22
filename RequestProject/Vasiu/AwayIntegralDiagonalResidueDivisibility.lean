@@ -2,6 +2,12 @@ import RequestProject.Vasiu.AwayIntegralMatrixResidue
 import RequestProject.Vasiu.RationalAwayIntegralResidueKernel
 import RequestProject.Vasiu.GeneralLinearDiagonalUnit
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Exact original integral-product divisibility from a diagonal high residue.
 Both off-diagonal entries of the matrix and its inverse are divisible by the
 HIGH level; this supplies the needed denominator cancellation for D^-1 h D. -/

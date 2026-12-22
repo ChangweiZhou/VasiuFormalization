@@ -47,7 +47,7 @@ theorem hodgeMatrix_sq (J : HodgeDomain) :
       rw [show ((g⁻¹ : RealGL2) : HodgeMatrix) * (g : HodgeMatrix) =
         (1 : HodgeMatrix) by
           simpa only [Matrix.GeneralLinearGroup.coe_mul,
-            Matrix.GeneralLinearGroup.coe_inv] using
+            Matrix.GeneralLinearGroup.coe_inv] using!
             congrArg (fun z : RealGL2 => (z : HodgeMatrix))
               (inv_mul_cancel g)]
       simp

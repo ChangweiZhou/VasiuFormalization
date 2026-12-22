@@ -203,7 +203,7 @@ theorem inputInfinitySum_equation :
       (fun i => algebraMap (InputInfinityPairRing W) (InputInfinityRing W)
         (inputInfinityCoordinates W i)) := by
     simpa only [WeierstrassCurve.toProjective, WeierstrassCurve.map_map,
-      inputInfinityBaseMap] using hmap
+      inputInfinityBaseMap, Function.comp_def] using! hmap
   have hs : (W.map (inputInfinityBaseMap W)).toProjective.Equation
       (fun i => algebraMap (InputInfinityPairRing W) (InputInfinityRing W)
         (inputInfinityCoordinates W i) * inputInfinityInverse W) := by

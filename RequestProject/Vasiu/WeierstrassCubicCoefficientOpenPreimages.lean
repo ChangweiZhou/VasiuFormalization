@@ -77,11 +77,11 @@ theorem projectiveCoefficientMap_preimage_coord (i : Fin 3) :
   apply opens_eq_of_y_z_preimage (W.map f)
   · rw [← Scheme.Hom.comp_preimage, yAwayι_projectiveCoefficientMap]
     simpa only [Scheme.Hom.comp_preimage, yAwayι_preimage_coord,
-      SpecMap_preimage_basicOpen] using
+      SpecMap_preimage_basicOpen] using!
       congrArg PrimeSpectrum.basicOpen (yChartCoefficientMap_ratio W f i)
   · rw [← Scheme.Hom.comp_preimage, zAwayι_projectiveCoefficientMap]
     simpa only [Scheme.Hom.comp_preimage, zAwayι_preimage_coord,
-      SpecMap_preimage_basicOpen] using
+      SpecMap_preimage_basicOpen] using!
       congrArg PrimeSpectrum.basicOpen (zChartCoefficientMap_ratio W f i)
 
 /-- The inverse image of the target Y-open is exactly the source Y-open. -/
