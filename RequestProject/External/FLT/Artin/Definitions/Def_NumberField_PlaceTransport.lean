@@ -10,6 +10,9 @@ the named Mathlib imports were replaced by `Compat` (which imports all of Mathli
 any further Mathlib v4.33 -> v4.28 adaptations are marked `-- PORT:` below.
 -/
 set_option autoImplicit false
+-- Mathlib v4.31: instance search on `WithVal` and adic completions is slower.
+set_option synthInstance.maxHeartbeats 400000
+set_option maxHeartbeats 1000000
 
 open IsDedekindDomain NumberField
 
@@ -25,12 +28,21 @@ theorem uniformContinuous_congr_of_forall_eq (v : Valuation R Γ₀) (v' : Valua
   rw [ContinuousAt, map_zero]
   intro s hs
   rw [Filter.mem_map]
-  -- PORT: v4.28 `Valued.mem_nhds_zero` is stated with `v x < γ` directly (no `restrict` /
-  -- `ValueGroup₀`), so the surjectivity hypothesis `hv` is not needed.
+  -- Mathlib v4.31: `Valued.mem_nhds_zero` takes a unit of the value group of `restrict`;
+  -- the surjectivity hypothesis `hv` lets us move that radius from `v'` to `v`.
   obtain ⟨γ, hγ⟩ := Valued.mem_nhds_zero.1 hs
-  refine Valued.mem_nhds_zero.2 ⟨γ, fun x hx => hγ ?_⟩
-  show Valued.v (WithVal.congr v v' f x) < γ
-  rw [WithVal.congr_apply, WithVal.valued_toVal, h, WithVal.apply_ofVal]
+  obtain ⟨x₀, hx₀⟩ := hv (MonoidWithZeroHom.ValueGroup₀.embedding γ.val)
+  have hx₀0 : (Valued.v : Valuation (WithVal v) Γ₀).restrict (WithVal.toVal v x₀) ≠ 0 := by
+    intro h0
+    have := congrArg MonoidWithZeroHom.ValueGroup₀.embedding h0
+    rw [Valuation.embedding_restrict, WithVal.valued_toVal, map_zero, hx₀] at this
+    exact γ.ne_zero (MonoidWithZeroHom.ValueGroup₀.embedding_strictMono.injective
+      (this.trans (map_zero _).symm))
+  refine Valued.mem_nhds_zero.2 ⟨Units.mk0 _ hx₀0, fun x hx => hγ ?_⟩
+  simp only [Set.mem_setOf_eq, Valuation.restrict_lt_iff_lt_embedding, Units.val_mk0,
+    Valuation.embedding_restrict, WithVal.valued_toVal] at hx ⊢
+  show Valued.v (WithVal.congr v v' f x) < _
+  rw [WithVal.congr_apply, WithVal.valued_toVal, h, WithVal.apply_ofVal, ← hx₀]
   exact hx
 
 end general
