@@ -58,14 +58,13 @@ include hA in
 theorem nativeCyclicHigherSourceIso_inverse_factor :
     ∃! g : (JV).family.carrier ⟶ (JW).family.carrier,
       (qV).left ≫ g = (ec).inv ≫ (qW).left := by
-  have hk : schemeHomOverToOverHom (nativeCyclicHigherKernelFirst V N A') ≫
-      (E.inv.hom.hom ≫ qW) = 1 := by
-    rw [←Category.assoc,nativeCyclicHigherSourceIso_inverseKernel W V N A A' E hA,
-      nativeCyclicHigherMarkedHom_first_killed]
+  -- Mathlib v4.34: prove the killed hypothesis in place, so its type is the lemma's own.
+  have hf := (GV).sectionTranslation_comp_of_killed (JW).family.toCommGroupSchemeOver
+      (E.inv.hom.hom ≫ qW) (nativeCyclicHigherKernelFirst V N A') (by
+        rw [←Category.assoc,nativeCyclicHigherSourceIso_inverseKernel W V N A A' E hA,
+          nativeCyclicHigherMarkedHom_first_killed])
   exact nativeCyclicHigherMarkedHom_generator_descent V d N hd hu A' B' hb'
-    (E.inv.hom.hom ≫ qW).left
-    ((GV).sectionTranslation_comp_of_killed (JW).family.toCommGroupSchemeOver
-      (E.inv.hom.hom ≫ qW) (nativeCyclicHigherKernelFirst V N A') hk)
+    (E.inv.hom.hom ≫ qW).left hf
 
 include hA in
 theorem nativeCyclicHigherSourceIso_exists :
