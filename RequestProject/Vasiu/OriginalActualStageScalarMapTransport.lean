@@ -24,7 +24,7 @@ def actualStageTailAlgHom {j k : Under i} (h : j ⟶ k) :
   __ := ((originalPrescribedDrinfeldRingDiagram R).map h.right).hom
   commutes' x := by
     have hw := congrArg (fun a => (originalPrescribedDrinfeldRingDiagram R).map a) (Under.w h)
-    dsimp only at hw
+    try dsimp only at hw
     rw [Functor.map_comp] at hw
     exact congrArg (fun a : actualStageRing R i ⟶ actualStageRing R k.right => a x) hw
 

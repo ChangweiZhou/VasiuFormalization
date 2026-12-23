@@ -99,11 +99,11 @@ theorem originalActualStage_scalarMap_descends
           ej.hom ≫ CommRingCat.ofHom (actualStageTensorToFull R i B j).toRingHom := by
       simpa only [ej, e, C, b, Category.assoc, Iso.hom_inv_id_assoc] using!
         congrArg (fun t => ej.hom ≫ t) hc
-    dsimp only at hh
+    try dsimp only at hh
     simp only [Category.assoc] at hh
     rw [hc'] at hh
     simpa only [g', Category.assoc, Iso.inv_hom_id, Category.comp_id,
-      CommRingCat.hom_comp] using (congrArg (fun t : S ⟶ CommRingCat.of
+      CommRingCat.hom_comp] using! (congrArg (fun t : S ⟶ CommRingCat.of
       (originalPrescribedDrinfeldLimitRing R ⊗[actualStageRing R i] B) => t.hom) hh).symm
   have hright (x : A) : actualStageTensorToFull R i B j (hj x) =
       f ((1 : originalPrescribedDrinfeldLimitRing R) ⊗ₜ[actualStageRing R i] x) := by
