@@ -247,7 +247,7 @@ theorem torsorInv_torsorMap
       CoordinateRing R) :
     torsorInv R h2 (torsorMap (invariantSubalgebra R (CoordinateRing R) DeckGroup)
       (CoordinateRing R) DeckGroup x) = x := by
-  induction x with
+  induction x using TensorProduct.induction_on with
   | zero => rw [map_zero, torsorInv_zero]
   | add x y hx hy => rw [map_add, torsorInv_add, hx, hy]
   | tmul a b =>

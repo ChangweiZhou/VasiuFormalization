@@ -150,7 +150,7 @@ theorem blockProjection_tensorMap (v : HeightOneSpectrum ℤ)
     (z : K ⊗[ℚ] RationalFiniteAdeles) :
     blockProjection v (tensorMap z) =
       gaussianLocalDecompositionMap v (tensorEvalPlace v z) := by
-  induction z with
+  induction z using TensorProduct.induction_on with
   | zero => simp
   | tmul x a =>
     funext i
@@ -168,7 +168,7 @@ surjective onto `K ⊗_ℚ ℚ_v`. -/
 theorem tensorEvalPlace_surjective (v : HeightOneSpectrum ℤ) :
     Function.Surjective (tensorEvalPlace v) := by
   intro u
-  induction u with
+  induction u using TensorProduct.induction_on with
   | zero => exact ⟨0, map_zero _⟩
   | tmul x c =>
     obtain ⟨a, ha⟩ := evalPlace_surjective ℤ ℚ v c
@@ -226,7 +226,7 @@ theorem coordProjLocal_tmul (v : HeightOneSpectrum ℤ) (i : Fin 2) (x : K)
 /-- Every element of the tensor source is the sum of its basis coordinates. -/
 theorem sum_coordProj (z : K ⊗[ℚ] RationalFiniteAdeles) :
     ∑ i, cmFieldBasis i ⊗ₜ[ℚ] coordProj i z = z := by
-  induction z with
+  induction z using TensorProduct.induction_on with
   | zero => simp
   | tmul x a =>
     have hx : ∑ i, cmFieldBasis.coord i x • cmFieldBasis i = x :=
@@ -250,7 +250,7 @@ place. -/
 theorem coordProj_apply_place (v : HeightOneSpectrum ℤ) (i : Fin 2)
     (z : K ⊗[ℚ] RationalFiniteAdeles) :
     coordProj i z v = coordProjLocal v i (tensorEvalPlace v z) := by
-  induction z with
+  induction z using TensorProduct.induction_on with
   | zero =>
     rw [map_zero, map_zero, map_zero]
     rfl

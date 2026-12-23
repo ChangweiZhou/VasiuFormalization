@@ -283,7 +283,7 @@ theorem ambientComulCompatibility :
             (TensorProduct.map (ambientMap (ambientCompatibility I)).toLinearMap
               (ambientMap (ambientCompatibility I)).toLinearMap z) := by
     intro z
-    induction z with
+    induction z using TensorProduct.induction_on with
     | zero => simp
     | tmul x y =>
         rw [tensorEvaluation_map_ambientMap, Algebra.TensorProduct.one_def,
@@ -336,7 +336,7 @@ theorem baseChangeComulInRange :
         = TensorProduct.map (ambientMap (ambientCompatibility I (A := A))).toLinearMap
             (ambientMap (ambientCompatibility I (A := A))).toLinearMap z := by
     intro z
-    induction z with
+    induction z using TensorProduct.induction_on with
     | zero => simp
     | tmul x y => rfl
     | add u v hu hv => rw [map_add, map_add, hu, hv]

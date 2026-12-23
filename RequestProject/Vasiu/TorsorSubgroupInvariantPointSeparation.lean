@@ -39,7 +39,7 @@ theorem subgroup_mem_of_invariant_point_agreement
   have h : ∀ x : A ⊗[R] (FixedPoints.subalgebra R A H),
       u (e x (QuotientGroup.mk c)) = u (e x (QuotientGroup.mk (1 : Γ))) := by
     intro x
-    induction x with
+    induction x using TensorProduct.induction_on with
     | zero => simp only [map_zero, Pi.zero_apply]
     | tmul a b =>
         change u (torsorSubgroupInvariantBaseChangeEquiv R A Γ H ht _ _) =

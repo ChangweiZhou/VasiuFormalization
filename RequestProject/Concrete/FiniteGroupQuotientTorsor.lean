@@ -83,7 +83,7 @@ theorem torsorMap_tmul (a b : A) (γ : Γ) : torsorMap R A Γ (a ⊗ₜ[R] b) γ
 `A ⊗_R A → A`, whose actual kernel is the actual diagonal ideal. -/
 theorem eval_one_torsorMap (x : A ⊗[R] A) :
     torsorMap R A Γ x 1 = Algebra.TensorProduct.lmul' R x := by
-  induction x with
+  induction x using TensorProduct.induction_on with
   | zero => simp
   | tmul a b => simp
   | add x y hx hy => simp [hx, hy]

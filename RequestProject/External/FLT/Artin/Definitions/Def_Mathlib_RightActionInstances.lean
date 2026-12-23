@@ -38,7 +38,7 @@ scoped instance : Module S (M ⊗[R] S) where
 scoped instance : Algebra S (B ⊗[R] S) where
   algebraMap := Algebra.TensorProduct.includeRight.toRingHom
   commutes' s bs := by
-    induction bs with
+    induction bs using TensorProduct.induction_on with
     | zero => simp only [AlgHom.toRingHom_eq_coe, RingHom.coe_coe,
       Algebra.TensorProduct.includeRight_apply, mul_zero, zero_mul]
     | tmul x y =>
@@ -49,7 +49,7 @@ scoped instance : Algebra S (B ⊗[R] S) where
         simp_all only [AlgHom.toRingHom_eq_coe, RingHom.coe_coe,
           Algebra.TensorProduct.includeRight_apply, mul_add, add_mul]
   smul_def' s bs := by
-    induction bs with
+    induction bs using TensorProduct.induction_on with
     | zero => simp only [smul_zero, AlgHom.toRingHom_eq_coe, RingHom.coe_coe,
       Algebra.TensorProduct.includeRight_apply, mul_zero]
     | tmul b s =>
@@ -78,7 +78,7 @@ variable {A B} in
 def Module.TensorProduct.comm : A ⊗[R] M ≃ₗ[A] M ⊗[R] A where
   __ := (_root_.TensorProduct.comm R A M).toAddEquiv
   map_smul' a am := by
-    induction am with
+    induction am using TensorProduct.induction_on with
     | zero => simp only [smul_zero, AddHom.toFun_eq_coe, LinearMap.coe_toAddHom,
       map_zero, RingHom.id_apply]
     | tmul x y =>

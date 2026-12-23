@@ -1077,7 +1077,7 @@ open scoped TensorProduct.RightActions in
 private lemma rightActions_smul_eq_one_tmul_mul {R S M : Type*} [CommSemiring R]
     [CommSemiring S] [Algebra R S] [CommSemiring M] [Algebra R M] (s : S) (x : M ⊗[R] S) :
     s • x = (1 ⊗ₜ[R] s) * x := by
-  induction x with
+  induction x using TensorProduct.induction_on with
   | zero => simp
   | add a b ha hb => rw [smul_add, mul_add, ha, hb]
   | tmul m t => rw [rightActions_smul_tmul_right, Algebra.TensorProduct.tmul_mul_tmul, one_mul]

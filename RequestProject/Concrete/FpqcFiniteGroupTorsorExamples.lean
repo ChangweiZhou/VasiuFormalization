@@ -64,7 +64,7 @@ variable {R A : Type u} [CommRing R] [CommRing A] [Algebra R A]
 multiplication map `A ⊗_R A → A` in every component. -/
 theorem torsorMap_punit_apply (x : A ⊗[R] A) (γ : PUnit.{v + 1}) :
     torsorMap R A PUnit.{v + 1} x γ = Algebra.TensorProduct.lmul' R x := by
-  induction x with
+  induction x using TensorProduct.induction_on with
   | zero => simp
   | tmul a b => simp
   | add x y hx hy => simp [hx, hy]
@@ -91,7 +91,7 @@ map `A ⊗_R A → A` is actually split by `a ↦ a ⊗ 1`: every actual pure te
 `(a·b) ⊗ 1`. -/
 theorem tmul_one_lmul'_of_surjective (hsur : Function.Surjective (algebraMap R A))
     (x : A ⊗[R] A) : (Algebra.TensorProduct.lmul' R x) ⊗ₜ[R] (1 : A) = x := by
-  induction x with
+  induction x using TensorProduct.induction_on with
   | zero => simp
   | tmul a b =>
       obtain ⟨r, rfl⟩ := hsur b
@@ -130,7 +130,7 @@ theorem torsorMap_zmod_two_apply (x : ZMod 2 ⊗[ℤ] ZMod 2) (γ : PUnit.{1}) :
 the actual multiplication map is actually split by `a ↦ a ⊗ 1`. -/
 theorem tmul_one_lmul' (x : ZMod 2 ⊗[ℤ] ZMod 2) :
     (Algebra.TensorProduct.lmul' ℤ x) ⊗ₜ[ℤ] (1 : ZMod 2) = x := by
-  induction x with
+  induction x using TensorProduct.induction_on with
   | zero => simp
   | tmul a b =>
       have hb : b = 0 ∨ b = 1 := by revert b; decide

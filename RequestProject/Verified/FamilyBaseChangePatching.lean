@@ -112,7 +112,7 @@ theorem quotTensorEquivQuotSMul_overlapLeft (I : ι → Ideal R) (i j : ι)
     TensorProduct.quotTensorEquivQuotSMul M (I i ⊔ I j) (overlapLeft I M i j x) =
       smulProj M (le_sup_left : I i ≤ I i ⊔ I j)
         (TensorProduct.quotTensorEquivQuotSMul M (I i) x) := by
-  induction x with
+  induction x using TensorProduct.induction_on with
   | zero => simp
   | tmul q m =>
       obtain ⟨r, rfl⟩ := Ideal.Quotient.mk_surjective q
@@ -127,7 +127,7 @@ theorem quotTensorEquivQuotSMul_overlapRight (I : ι → Ideal R) (i j : ι)
     TensorProduct.quotTensorEquivQuotSMul M (I i ⊔ I j) (overlapRight I M i j x) =
       smulProj M (le_sup_right : I j ≤ I i ⊔ I j)
         (TensorProduct.quotTensorEquivQuotSMul M (I j) x) := by
-  induction x with
+  induction x using TensorProduct.induction_on with
   | zero => simp
   | tmul q m =>
       obtain ⟨r, rfl⟩ := Ideal.Quotient.mk_surjective q

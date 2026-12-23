@@ -33,7 +33,7 @@ theorem invariant_torsorMap_surjective_of_ground_comaximal
   let q := Algebra.TensorProduct.mapOfCompatibleSMul (invariantSubalgebra O A Γ) O O A A
   have hq (z : A ⊗[O] A) :
       torsorMap (invariantSubalgebra O A Γ) A Γ (q z) = torsorMap O A Γ z := by
-    induction z with
+    induction z using TensorProduct.induction_on with
     | zero => simp only [map_zero]
     | tmul a b => rfl
     | add x y hx hy => simp only [map_add,hx,hy]

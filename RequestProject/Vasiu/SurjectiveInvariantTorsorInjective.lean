@@ -19,7 +19,7 @@ theorem invariant_delta_tensor_reconstruction
     ∑ k, (∑ γ : Γ, torsorMap (invariantSubalgebra O A Γ) A Γ z γ * (γ • y k))
       ⊗ₜ[invariantSubalgebra O A Γ] x k = z := by
   classical
-  induction z with
+  induction z using TensorProduct.induction_on with
   | zero => simp
   | tmul a b =>
     simp only [torsorMap_tmul]

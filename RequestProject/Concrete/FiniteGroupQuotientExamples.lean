@@ -94,7 +94,7 @@ theorem not_isFiniteGroupTorsor_of_trivial {R : Type u} [CommRing R] [Algebra R 
   intro h
   have hconst : ∀ (x : A ⊗[R] A) (γ : Γ), torsorMap R A Γ x γ = torsorMap R A Γ x 1 := by
     intro x
-    induction x with
+    induction x using TensorProduct.induction_on with
     | zero => simp
     | tmul a b => intro γ; simp [htriv]
     | add x y hx hy => intro γ; simp [hx, hy]

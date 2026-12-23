@@ -75,7 +75,7 @@ theorem range_idealTensorSmul :
     LinearMap.range (idealTensorSmul 𝔞 M) = 𝔞 • (⊤ : Submodule R M) := by
   apply le_antisymm
   · rintro x ⟨u, rfl⟩
-    induction u with
+    induction u using TensorProduct.induction_on with
     | zero => simp
     | tmul a m => exact Submodule.smul_mem_smul a.2 Submodule.mem_top
     | add u₁ u₂ h₁ h₂ => simpa using! Submodule.add_mem _ h₁ h₂
@@ -110,7 +110,7 @@ theorem range_idealTensorSmul_subtype (𝔞 : Ideal R) :
         ((idealTensorSmul 𝔞 N) ∘ₗ (LinearMap.lTensor 𝔞 P.subtype)) = 𝔞 • P := by
   apply le_antisymm
   · rintro x ⟨u, rfl⟩
-    induction u with
+    induction u using TensorProduct.induction_on with
     | zero => simp
     | tmul a p =>
         simpa using! Submodule.smul_mem_smul a.2 p.2

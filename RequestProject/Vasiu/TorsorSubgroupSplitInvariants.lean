@@ -37,7 +37,7 @@ local instance : SMulCommClass H A (Γ → A) := ⟨fun _ _ _ => rfl⟩
 theorem torsorLeftAlgEquiv_subgroup_equivariant
     (ht : Function.Bijective (torsorMap R A Γ)) (h : H) (x : A ⊗[R] A) :
     torsorLeftAlgEquiv R A Γ ht (h • x) = h • torsorLeftAlgEquiv R A Γ ht x := by
-  induction x with
+  induction x using TensorProduct.induction_on with
   | zero =>
       funext c
       change torsorMapLeft R A Γ (tensorInvariantActionMap R A A H h 0) c =

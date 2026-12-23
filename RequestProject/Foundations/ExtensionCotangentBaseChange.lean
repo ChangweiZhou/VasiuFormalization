@@ -490,12 +490,12 @@ noncomputable def bcTensorCotangentInvFun :
       LinearMap.coe_comp, LinearEquiv.coe_coe, Function.comp_apply,
       LinearEquiv.symm_apply_apply, f']
     clear hx ha
-    induction x with
+    induction x using TensorProduct.induction_on with
     | zero => simp only [map_zero, ZeroMemClass.coe_zero, zero_smul]
     | add x y _ _ =>
       simp only [map_add, Submodule.coe_add, add_smul, zero_add, *]
     | tmul a b =>
-      induction y with
+      induction y using TensorProduct.induction_on with
       | zero => simp only [map_zero, smul_zero]
       | add x y hx hy => simp only [LinearMap.map_add, smul_add, hx, hy, zero_add]
       | tmul c d =>
@@ -562,7 +562,7 @@ noncomputable def bcExtCotangentEquivT :
   invFun := bcTensorCotangentInvFun (T := T) P
   left_inv z := by
     simp only [AddHom.toFun_eq_coe, LinearMap.coe_toAddHom]
-    induction z with
+    induction z using TensorProduct.induction_on with
     | zero => simp only [map_zero]
     | add x y _ _ => simp only [map_add, *]
     | tmul a b =>
@@ -576,7 +576,7 @@ noncomputable def bcExtCotangentEquivT :
     obtain ⟨z, rfl⟩ := Extension.Cotangent.mk_surjective z
     obtain ⟨z, rfl⟩ := (bcKerMapT_bijective (T := T) P).surjective z
     simp only [AddHom.toFun_eq_coe, LinearMap.coe_toAddHom]
-    induction z with
+    induction z using TensorProduct.induction_on with
     | zero => simp only [map_zero]
     | add x y _ _ => simp only [map_add, *]
     | tmul a b =>

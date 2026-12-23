@@ -44,7 +44,7 @@ noncomputable def transportBialgHom :
       have h : ∀ w : D ⊗[S] D, TensorProduct.map e.toLinearMap e.toLinearMap
           (TensorProduct.map e.symm.toLinearMap e.symm.toLinearMap w) = w := by
         intro w
-        induction w with
+        induction w using TensorProduct.induction_on with
         | zero => simp
         | tmul a b =>
           rw [TensorProduct.map_tmul, TensorProduct.map_tmul]

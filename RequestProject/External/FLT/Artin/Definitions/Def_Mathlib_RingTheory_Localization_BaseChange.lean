@@ -67,7 +67,7 @@ noncomputable def leftModuleTensorEquiv {R : Type*} (M' : Type*)
     M₁ ⊗[A] M₂ ≃ₗ[M'] M₁ ⊗[R] M₂ where
   __ := IsLocalization.moduleTensorEquiv S A M₁ M₂
   map_smul' r x := by
-    induction x with
+    induction x using TensorProduct.induction_on with
     | zero => simp
     | tmul m₁ m₂ => simp [TensorProduct.smul_tmul']
     | add => simp_all

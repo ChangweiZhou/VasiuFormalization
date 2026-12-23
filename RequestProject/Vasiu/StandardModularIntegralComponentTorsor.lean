@@ -61,7 +61,7 @@ theorem rootDifference_unit (h3 : IsUnit (3 : R)) : IsUnit (2*z+1) := by
 
 theorem tensor_expansion (x : A ⊗[R] A) :
     ∃ a b : A, x = a ⊗ₜ[R] (1 : A) + b ⊗ₜ[R] z := by
-  induction x with
+  induction x using TensorProduct.induction_on with
   | zero => exact ⟨0, 0, by simp⟩
   | tmul a b =>
     refine ⟨(basis R).repr b 0 • a, (basis R).repr b 1 • a, ?_⟩

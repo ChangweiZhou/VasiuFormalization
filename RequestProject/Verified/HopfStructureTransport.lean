@@ -78,7 +78,7 @@ theorem rTensor_transportComul_map (z : D ⊗[S] D) :
         (TensorProduct.map e.symm.toLinearMap e.symm.toLinearMap z) =
       TensorProduct.map (TensorProduct.map e.symm.toLinearMap e.symm.toLinearMap)
         e.symm.toLinearMap ((Coalgebra.comul (R := S)).rTensor D z) := by
-  induction z with
+  induction z using TensorProduct.induction_on with
   | zero => simp
   | tmul d₁ d₂ => simp [transportComul_symm_apply]
   | add a b ha hb => simp [ha, hb]
@@ -89,7 +89,7 @@ theorem lTensor_transportComul_map (z : D ⊗[S] D) :
       TensorProduct.map e.symm.toLinearMap
         (TensorProduct.map e.symm.toLinearMap e.symm.toLinearMap)
         ((Coalgebra.comul (R := S)).lTensor D z) := by
-  induction z with
+  induction z using TensorProduct.induction_on with
   | zero => simp
   | tmul d₁ d₂ => simp [transportComul_symm_apply]
   | add a b ha hb => simp [ha, hb]
@@ -99,7 +99,7 @@ theorem rTensor_transportCounit_map (z : D ⊗[S] D) :
         (TensorProduct.map e.symm.toLinearMap e.symm.toLinearMap z) =
       TensorProduct.map LinearMap.id e.symm.toLinearMap
         ((Coalgebra.counit (R := S)).rTensor D z) := by
-  induction z with
+  induction z using TensorProduct.induction_on with
   | zero => simp
   | tmul d₁ d₂ => simp [transportCounit_symm_apply]
   | add a b ha hb => simp [ha, hb]
@@ -109,7 +109,7 @@ theorem lTensor_transportCounit_map (z : D ⊗[S] D) :
         (TensorProduct.map e.symm.toLinearMap e.symm.toLinearMap z) =
       TensorProduct.map e.symm.toLinearMap LinearMap.id
         ((Coalgebra.counit (R := S)).lTensor D z) := by
-  induction z with
+  induction z using TensorProduct.induction_on with
   | zero => simp
   | tmul d₁ d₂ => simp [transportCounit_symm_apply]
   | add a b ha hb => simp [ha, hb]
@@ -154,7 +154,7 @@ noncomputable def transportCoalgebra : Coalgebra S C where
 theorem map_symm_eq_algMap (z : D ⊗[S] D) :
     TensorProduct.map e.symm.toLinearMap e.symm.toLinearMap z
       = Algebra.TensorProduct.map (e.symm : D →ₐ[S] C) (e.symm : D →ₐ[S] C) z := by
-  induction z with
+  induction z using TensorProduct.induction_on with
   | zero => simp
   | tmul x y => simp
   | add x y hx hy => simp [hx, hy]
@@ -205,7 +205,7 @@ theorem rTensor_transportAntipode_map (z : D ⊗[S] D) :
         (TensorProduct.map e.symm.toLinearMap e.symm.toLinearMap z) =
       TensorProduct.map e.symm.toLinearMap e.symm.toLinearMap
         ((HopfAlgebra.antipode S).rTensor D z) := by
-  induction z with
+  induction z using TensorProduct.induction_on with
   | zero => simp
   | tmul d₁ d₂ => simp [transportAntipode_symm_apply]
   | add a b ha hb => simp [ha, hb]
@@ -215,7 +215,7 @@ theorem lTensor_transportAntipode_map (z : D ⊗[S] D) :
         (TensorProduct.map e.symm.toLinearMap e.symm.toLinearMap z) =
       TensorProduct.map e.symm.toLinearMap e.symm.toLinearMap
         ((HopfAlgebra.antipode S).lTensor D z) := by
-  induction z with
+  induction z using TensorProduct.induction_on with
   | zero => simp
   | tmul d₁ d₂ => simp [transportAntipode_symm_apply]
   | add a b ha hb => simp [ha, hb]
@@ -224,7 +224,7 @@ theorem lTensor_transportAntipode_map (z : D ⊗[S] D) :
 theorem mul'_map_symm (z : D ⊗[S] D) :
     LinearMap.mul' S C (TensorProduct.map e.symm.toLinearMap e.symm.toLinearMap z) =
       e.symm (LinearMap.mul' S D z) := by
-  induction z with
+  induction z using TensorProduct.induction_on with
   | zero => simp
   | tmul d₁ d₂ => simp
   | add a b ha hb => simp [ha, hb]
