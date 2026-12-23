@@ -52,6 +52,8 @@ theorem nativeCyclicHigherSourceIso_inverseKernel :
   simp only [nativeCyclicHigherKernelFirst,CommGroupSchemeOver.toAnthropicRelativeGroupLaw_nsmul,
     MonObj.pow_comp,nativeCyclicHigherSourceIso_inverseSection W V A A' E hA]
 
+-- Mathlib v4.31: unifying the kernel hypothesis needs more unfolding.
+set_option maxHeartbeats 1000000 in
 include hA in
 theorem nativeCyclicHigherSourceIso_inverse_factor :
     ∃! g : (JV).family.carrier ⟶ (JW).family.carrier,
