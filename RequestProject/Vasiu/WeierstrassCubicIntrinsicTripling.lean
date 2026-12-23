@@ -34,7 +34,7 @@ theorem triplingComparisonFromPsi_inversePsi :
   simpa only [RingHom.map_mul (α := TriplingAffineDomain a1 a3) (β := L₃)
       (triplingComparisonFromPsi a1 a3),
     RingHom.map_one (triplingComparisonFromPsi a1 a3), triplingComparisonFromPsi_map,
-    triplingPsi_mul_inverse] using h
+    triplingPsi_mul_inverse] using! h
 
 @[reassoc] theorem triplingComparisonFromPsi_source :
     Spec.map (CommRingCat.ofHom (triplingComparisonFromPsi a1 a3)) ≫

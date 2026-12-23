@@ -95,7 +95,11 @@ theorem overlapTensorComparison_one_tmul (z : M²) :
       (overlapEvaluation O π hπ R₀ R M₀ G Chart I h D).tensorMap
         (overlapQuotient I.ideal D.left D.right) z := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul a b =>
       change (Algebra.TensorProduct.map
           (overlapCoordinateComparison O π hπ R₀ R M₀ G Chart I h D)
@@ -247,7 +251,11 @@ theorem overlapTensorEvaluation_left (z : M²) :
           (componentToOverlapLeft I.ideal D.left D.right).toRingHom
           (TEᶜ Side.left z) := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul a b =>
       simp only [ScalarExtensionAlgHom.tensorMap_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul]
@@ -264,7 +272,11 @@ theorem overlapTensorEvaluation_right (z : M²) :
           (componentToOverlapRight I.ideal D.left D.right).toRingHom
           (TEᶜ Side.right z) := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul a b =>
       simp only [ScalarExtensionAlgHom.tensorMap_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul]
@@ -293,7 +305,11 @@ theorem overlapTensorComparison_left (x :
           (componentToOverlapLeft I.ideal D.left D.right).toRingHom
           (nativeTensorComparison O π hπ R₀ R M₀ G Chart I h D Side.left x) := by
   induction x using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul r z =>
       have hscalar := ScalarExtensionAlgHom.commutes
         (componentToOverlapLeft I.ideal D.left D.right).toRingHom
@@ -316,7 +332,11 @@ theorem overlapTensorComparison_right (x :
           (componentToOverlapRight I.ideal D.left D.right).toRingHom
           (nativeTensorComparison O π hπ R₀ R M₀ G Chart I h D Side.right x) := by
   induction x using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul r z =>
       have hscalar := ScalarExtensionAlgHom.commutes
         (componentToOverlapRight I.ideal D.left D.right).toRingHom
@@ -538,7 +558,11 @@ theorem overlapTensorComparison_one_tmul (z : M²) :
       (overlapEvaluation O π hπ R₀ R M₀ G Chart I h D).tensorMap
         (overlapQuotient I.ideal D.left D.right) z := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul a b =>
       change (Algebra.TensorProduct.map
           (overlapCoordinateComparison O π hπ R₀ R M₀ G Chart I h D)
@@ -679,7 +703,11 @@ theorem overlapTensorEvaluation_left (z : M²) :
           (componentToOverlapLeft I.ideal D.left D.right).toRingHom
           (TEᶜ QuotientIndexedTwoChartDiagram.Side.left z) := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul a b =>
       simp only [ScalarExtensionAlgHom.tensorMap_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul]
@@ -694,7 +722,11 @@ theorem overlapTensorEvaluation_right (z : M²) :
           (componentToOverlapRight I.ideal D.left D.right).toRingHom
           (TEᶜ QuotientIndexedTwoChartDiagram.Side.right z) := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul a b =>
       simp only [ScalarExtensionAlgHom.tensorMap_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul]
@@ -722,7 +754,11 @@ theorem overlapTensorComparison_left (x :
           (nativeTensorComparison O π hπ R₀ R M₀ G Chart I h D
             QuotientIndexedTwoChartDiagram.Side.left x) := by
   induction x using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul r z =>
       have hscalar := ScalarExtensionAlgHom.commutes
         (componentToOverlapLeft I.ideal D.left D.right).toRingHom
@@ -745,7 +781,11 @@ theorem overlapTensorComparison_right (x :
           (nativeTensorComparison O π hπ R₀ R M₀ G Chart I h D
             QuotientIndexedTwoChartDiagram.Side.right x) := by
   induction x using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul r z =>
       have hscalar := ScalarExtensionAlgHom.commutes
         (componentToOverlapRight I.ideal D.left D.right).toRingHom
