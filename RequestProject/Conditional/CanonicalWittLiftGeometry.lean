@@ -18,6 +18,8 @@ open RawCompletedTwoGroupStageSystem
 noncomputable section
 
 universe uV uA uB uR uG
+-- Lean 4.31: the relative-data field universe is no longer inferred; name it.
+universe uRel
 
 /-- **Oddness normalization for the source-derived finite-level GST theorem.**
 The source's assumption that two is a unit in the DVR maps forward to the base
@@ -88,7 +90,7 @@ structure CanonicalWittLiftGeometry
     letI := completedBaseData.evaluationAlgebra
     ∀ i, i < (canonicalWittTower Dquot T z coverLift π hπ completedBaseData
       completedEvaluation_restricts positiveStageDecomposition hTwoA).length →
-      RelativeAdjacentStandardData
+      RelativeAdjacentStandardData.{uRel, uR, uV, uG, max (max uA uB) uR, uR}
         (canonicalWittTower Dquot T z coverLift π hπ completedBaseData
           completedEvaluation_restricts positiveStageDecomposition hTwoA) i
   /-- Strict-henselian finite-étale triviality. -/

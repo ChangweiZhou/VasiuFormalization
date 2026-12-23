@@ -26,7 +26,12 @@ namespace Conditional
 open Verified
 open RawCompletedTwoGroupStageSystem
 
+-- Mathlib v4.31: the localization map between prime localizations is no longer an instance.
+attribute [local instance] Localization.AtPrime.algebraOfLiesOver
+
 universe uV uA uB uR uGroup uG uStage uFactor
+-- Lean 4.31: the relative-data field universe is no longer inferred; name it.
+universe uRel
 
 /-- **Genuine completed-cover data attached to one Witt lift in the source.**
 Every field is now primitive construction data or a narrow standard input
@@ -85,7 +90,8 @@ structure WittLiftToCoverData
     letI := completedBaseData.local_R
     letI := completedBaseData.henselian_R
     letI := completedBaseData.evaluationAlgebra
-    ∀ i, i < tower.length → RelativeAdjacentStandardData tower i
+    ∀ i, i < tower.length →
+      RelativeAdjacentStandardData.{uRel, uR, uV, uGroup, uStage, uFactor} tower i
   /-- Strict-henselian finite étale triviality at the completed base. -/
   strictHenselianTriviality :
     letI := completedBaseCommRing

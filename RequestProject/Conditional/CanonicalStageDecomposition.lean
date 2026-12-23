@@ -34,6 +34,8 @@ variable (T : TwoGroupTower B G) (p : Ideal A) [p.IsPrime]
   (R : Type*) [CommRing R] [IsLocalRing R] [HenselianLocalRing R]
   [Algebra (Localization.AtPrime p) R]
 
+-- Lean 4.31: structure field universes are no longer inferred; name the factor universe.
+universe uCPF in
 /-- **Narrow positive-stage standard decomposition data (Prompt 2, §5).**
 
 For the current assembly round this bundles *only* the henselian factor
@@ -45,7 +47,7 @@ injectivity, finiteness of adjacent maps, selected-factor comparisons, or
 structure CanonicalPositiveStageDecompositionData where
   /-- Henselian factor decomposition at each positive stage. -/
   decomposition : ∀ i, 0 < i →
-    HenselianFiniteAlgebraDecomposition R (CanonicalRawCompletedStage T p R i)
+    HenselianFiniteAlgebraDecomposition.{_, _, uCPF} R (CanonicalRawCompletedStage T p R i)
   /-- Factor functoriality at each positive stage. -/
   functoriality : ∀ i (hi : 0 < i),
     HenselianFactorFunctoriality (decomposition i hi)
@@ -64,6 +66,8 @@ variable (T : TwoGroupTower B G) (Dquot : FiniteGroupQuotientData A B G)
   [Algebra (Localization.AtPrime p) R]
   (posData : CanonicalPositiveStageDecompositionData T p R)
 
+-- Lean 4.31: structure field universes are no longer inferred; name the factor universe.
+universe uSDB in
 /-- **Bundled stage decomposition data** for a single carrier `C`: the henselian
 decomposition together with its factor functoriality and normal-factor package.
 Bundling the three keeps every case of the `i = 0` split internally consistent,
@@ -71,7 +75,7 @@ avoiding cross-definition unification. -/
 structure StageDecompBundle (R C : Type*) [CommRing R] [IsLocalRing R]
     [HenselianLocalRing R] [CommRing C] [Algebra R C] where
   /-- The henselian factor decomposition. -/
-  decomp : HenselianFiniteAlgebraDecomposition R C
+  decomp : HenselianFiniteAlgebraDecomposition.{_, _, uSDB} R C
   /-- Its factor functoriality. -/
   funct : HenselianFactorFunctoriality decomp
   /-- Its normal-factor package. -/

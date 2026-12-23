@@ -151,7 +151,7 @@ local instance : FaithfulSMul R A :=
 local instance : Algebra (FractionRing R) (FractionRing A) :=
   FractionRing.liftAlgebra R (FractionRing A)
 local instance : MulSemiringAction G (FractionRing A) :=
-  FractionRing.mulSemiringAction_of_isGaloisGroup G R A
+  IsFractionRing.mulSemiringAction G R A (FractionRing R) (FractionRing A)
 local instance : IsGaloisGroup G (FractionRing R) (FractionRing A) :=
   IsGaloisGroup.toFractionRing G R A
 
@@ -194,7 +194,7 @@ def cyclotomicGaloisBase (h3 : IsUnit (3 : R)) : Va3FiniteGaloisBase R where
     apply (eq_of_smul_eq_smul (α := Extension R))
     intro a
     have hm := congrArg (fun e => e.toHom) he
-    simp only [specAction_toHom] at hm
+    try simp only [specAction_toHom] at hm
     have hr := Spec.map_inj.mp hm
     exact congrArg (fun f => f.hom a) hr
   base_isQuotient := cyclotomic_scheme_quotient R h3

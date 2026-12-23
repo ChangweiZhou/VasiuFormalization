@@ -1374,7 +1374,10 @@ theorem tensorEvaluation_ambientCoordinateMap_comul_entry
           (GeneralLinearCoordinate.comulAlgHom G.Index (componentBase I.ideal D.left)
             (GeneralLinearCoordinate.entry G.Index (componentBase I.ideal D.left) i j)) at hK
       rw [GeneralLinearCoordinate.comulAlgHom_entry] at hK
-      simpa [K, map_sum, TensorProduct.map_tmul] using! hK.symm
+      -- Mathlib v4.31: `simp` no longer pushes the quotient maps through the sum.
+      rw [map_sum] at hK
+      simp only [TensorProduct.map_tmul] at hK
+      exact hK.symm
   | right =>
       rw [GeneralLinearCoordinate.comulAlgHom_entry]
       simp only [map_sum, Algebra.TensorProduct.map_tmul]
@@ -1419,7 +1422,10 @@ theorem tensorEvaluation_ambientCoordinateMap_comul_entry
           (GeneralLinearCoordinate.comulAlgHom G.Index (componentBase I.ideal D.right)
             (GeneralLinearCoordinate.entry G.Index (componentBase I.ideal D.right) i j)) at hK
       rw [GeneralLinearCoordinate.comulAlgHom_entry] at hK
-      simpa [K, map_sum, TensorProduct.map_tmul] using! hK.symm
+      -- Mathlib v4.31: `simp` no longer pushes the quotient maps through the sum.
+      rw [map_sum] at hK
+      simp only [TensorProduct.map_tmul] at hK
+      exact hK.symm
 
 /-- Flatness of the reduced coordinate equalizer and the already proved native
 chart comparison bijectivity make tensor evaluation jointly injective for the
@@ -1502,9 +1508,13 @@ theorem ambientCoordinateMap_comul
         | QuotientIndexedTwoChartDiagram.Side.right =>
             ambientToRight O π hπ R₀ R M₀ G Chart I h D
               (GeneralLinearCoordinate.entry G.Index R i j)) := by
-          simpa [AlgHom.comp_apply] using!
-            tensorEvaluation_ambientCoordinateMap_comul_entry
-              O π hπ R₀ R M₀ G Chart I h D hcompat s i j
+          -- Mathlib v4.31: both sides agree definitionally; `simp` now overshoots.
+          first
+            | exact tensorEvaluation_ambientCoordinateMap_comul_entry
+                O π hπ R₀ R M₀ G Chart I h D hcompat s i j
+            | simpa only [AlgHom.comp_apply] using!
+                tensorEvaluation_ambientCoordinateMap_comul_entry
+                  O π hπ R₀ R M₀ G Chart I h D hcompat s i j
     _ =
       chartComul O π hπ R₀ R M₀ G Chart I h D s
         (chartEvaluation O π hπ R₀ R M₀ G Chart I h D s

@@ -214,8 +214,10 @@ structure ModularPrimeToPICM (p : ℕ) (hp : p.Prime) where
   /-- The witness actually moves the projection to the finer level. -/
   witness_moves : (action witness).toHom ≫ (levels fineLevel).proj ≠ (levels fineLevel).proj
 
-attribute [instance] ModularPrimeToPICM.topGroup ModularPrimeToPICM.locallyCompact
-  ModularPrimeToPICM.totallyDisconnected
+-- Mathlib v4.31 (Lean 4.31) rejects these as instances: their structure argument
+-- `self` can never be found by instance search, so they never fired under 4.28 either.
+-- attribute [instance] ModularPrimeToPICM.topGroup ModularPrimeToPICM.locallyCompact
+--   ModularPrimeToPICM.totallyDisconnected
 
 /-- The modular reflex-prime local ring is a discrete valuation ring: it is
 ring-isomorphic to `ℤ_(p)`, the localization of the Dedekind domain `ℤ` at the

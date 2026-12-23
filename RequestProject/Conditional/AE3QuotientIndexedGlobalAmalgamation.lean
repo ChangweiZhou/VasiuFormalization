@@ -176,11 +176,13 @@ theorem componentGroupsSplit_of_actualLocalReductive
     D.leftGroup.IsSplitReductive ∧ D.rightGroup.IsSplitReductive :=
   ⟨hleft, hright⟩
 
+-- Lean 4.31: structure field universes are no longer inferred; name the model universe.
+universe uSGA in
 /- Concrete SGA3 uniqueness/amalgam identification data: a split reductive
 model over the global base together with the coordinate equivalence identifying
 it with the descended quotient-indexed amalgam. -/
 structure SGA3AmalgamIdentificationData where
-  splitModel : AffineGroupHopf R
+  splitModel : AffineGroupHopf.{_, uSGA} R
   splitModel_split : splitModel.IsSplitReductive
   descendedCoordEquiv : splitModel.Coord ≃ₐc[R] E.DescendedAffineGroup.Coord
 
@@ -193,6 +195,8 @@ theorem descended_isReductive
 
 end SGA3AmalgamIdentificationData
 
+-- Lean 4.31: structure field universes are no longer inferred; name them.
+universe uCCA uCGA in
 /- Concrete componentwise closed-embedding data for the quotient-indexed
 amalgam.  The chart embeddings live over the actual component bases
 `R/I_left` and `R/I_right`; the global embedding is a closed subgroup of an
@@ -200,12 +204,12 @@ ambient affine group over `R` whose quotient coordinate Hopf algebra is the
 descended group. -/
 structure ComponentwiseClosedEmbeddingIdentificationData
     (U : SGA3AmalgamIdentificationData O π hπ R₀ R M₀ G Chart I h D E) where
-  chartAmbient : (s : Side) → AffineGroupHopf (Sᶜ s)
+  chartAmbient : (s : Side) → AffineGroupHopf.{_, uCCA} (Sᶜ s)
   chartIdeal : (s : Side) → HopfIdeal (Sᶜ s) (chartAmbient s).Coord
   chartCoordEquiv : (s : Side) →
     ((chartAmbient s).Coord ⧸ (chartIdeal s).toIdeal) ≃ₐc[Sᶜ s]
       (chartAffineGroup O π hπ R₀ R M₀ G Chart I h D s).Coord
-  globalAmbient : AffineGroupHopf R
+  globalAmbient : AffineGroupHopf.{_, uCGA} R
   globalIdeal : HopfIdeal R globalAmbient.Coord
   globalCoordEquiv :
     (globalAmbient.Coord ⧸ globalIdeal.toIdeal) ≃ₐc[R]
@@ -643,6 +647,8 @@ noncomputable def smoothCoverOfOppositeCoordinateIdealMem
 
 end GlobalRootChartComparisonData
 
+-- Lean 4.31: structure field universes are no longer inferred; name them.
+universe uIA uIC uIG in
 /- Source-shaped form of Va3 §4.3.6's final IND/amalgamated-sum step.  The
 overlap group is the actual represented overlap group already built in the
 reduced two-chart diagram; the component groups are the actual quotient-base
@@ -686,15 +692,15 @@ structure INDAmalgamatedReductivityData
   sga3AmalgamIdentification :
     E.DescendedAffineGroup.HasConnectedFibres →
     (D.leftGroup.IsSplitReductive ∧ D.rightGroup.IsSplitReductive) →
-    SGA3AmalgamIdentificationData O π hπ R₀ R M₀ G Chart I h D E
+    SGA3AmalgamIdentificationData.{u, uIA} O π hπ R₀ R M₀ G Chart I h D E
   /-- Source: the morphism from the SGA3 split model to `GL(M)` is a closed
   embedding because it is a closed embedding after pullback to each component
   base `R/I_i`. -/
   componentwiseClosedEmbeddingIdentifiesClosure :
     (hconnected : E.DescendedAffineGroup.HasConnectedFibres) →
     (hsplit : D.leftGroup.IsSplitReductive ∧ D.rightGroup.IsSplitReductive) →
-    (U : SGA3AmalgamIdentificationData O π hπ R₀ R M₀ G Chart I h D E) →
-    ComponentwiseClosedEmbeddingIdentificationData
+    (U : SGA3AmalgamIdentificationData.{u, uIA} O π hπ R₀ R M₀ G Chart I h D E) →
+    ComponentwiseClosedEmbeddingIdentificationData.{u, uIC, uIG, uIA}
       O π hπ R₀ R M₀ G Chart I h D E U
   /-- Adapter from the actual represented affine-group reductivity predicate
   to the endpoint predicate used by the caller.  For the source-faithful
@@ -707,11 +713,11 @@ structure INDAmalgamatedReductivityData
       O π hπ R₀ R M₀ G Chart I h D E
       componentFibresConnected.1 componentFibresConnected.2
   sga3AmalgamIdentification_proof :
-    SGA3AmalgamIdentificationData O π hπ R₀ R M₀ G Chart I h D E :=
+    SGA3AmalgamIdentificationData.{u, uIA} O π hπ R₀ R M₀ G Chart I h D E :=
     sga3AmalgamIdentification
       descendedFibresConnected_proof componentGroupsSplit
   componentwiseClosedEmbeddingIdentifiesClosure_proof :
-    ComponentwiseClosedEmbeddingIdentificationData
+    ComponentwiseClosedEmbeddingIdentificationData.{u, uIC, uIG, uIA}
       O π hπ R₀ R M₀ G Chart I h D E
       sga3AmalgamIdentification_proof :=
     componentwiseClosedEmbeddingIdentifiesClosure
@@ -1092,13 +1098,15 @@ theorem H_RPrime_smooth_reductive :
 
 variable [IsLocalRing R]
 
+-- Lean 4.31: structure field universes are no longer inferred; name them.
+universe uSHA in
 /- The faithfully-flat/strict-henselian descent boundary for the
 quotient-indexed reduced global group.  This is indexed by the actual
 source group `G.toSourceData` and the constructed global group over `R`. -/
 structure StrictHenselianDescentBoundary
     (X : AffineGroupHopf R)
     (IsReductiveR : AffineGroupHopf R → Prop) where
-  ambient0Integral : AffineGroupHopf R₀
+  ambient0Integral : AffineGroupHopf.{_, uSHA} R₀
   closure0 : ambient0Integral.ClosedSubgroup
   genericAmbientEquiv :
     (ambient0Integral.baseChange (R0PiLocalization O π R₀)).Coord ≃ₐc[
@@ -1109,7 +1117,7 @@ structure StrictHenselianDescentBoundary
         G.toSourceData.H0Prime.ideal
   globalComparison :
     (closure0.toAffineGroup.baseChange R).Coord ≃ₐc[R] X.Coord
-  IsReductive0 : AffineGroupHopf R₀ → Prop
+  IsReductive0 : AffineGroupHopf.{_, uSHA} R₀ → Prop
   reductive_of_faithfullyFlat_strictHenselian :
     Module.FaithfullyFlat R₀ R →
       HenselianLocalRing R →

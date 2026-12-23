@@ -828,7 +828,7 @@ theorem descendedGenericOverExtensionIso_proj_projection
   have hmapAll := congrArg (fun z =>
     (ICMBaseChange.genericFibreBaseChangeIso E.base
       Q.descendedComponent.structureMorphism).symm.hom ≫ z) hmapQ
-  dsimp only at hmapAll
+  try dsimp only at hmapAll
   simp only [Category.assoc]
   rw [hmapAll]
   have hp := Q.baseChangeIso_projection
@@ -867,7 +867,7 @@ theorem descendedGenericOverExtensionIso_equivariant
       simp only [Category.assoc] at hactQ
       have hactAll := congrArg (fun z =>
         (Q.descendedGenericOverExtensionIso I A K).hom ≫ z) hactQ
-      dsimp only at hactAll
+      try dsimp only at hactAll
       simp only [Category.assoc]
       rw [Q.descendedGenericOverExtensionIso_proj_projection I A K]
       rw [hactAll]
@@ -897,14 +897,14 @@ theorem descendedGenericOverExtensionIso_equivariant
         (E.genericBaseChangeAction
           (ICMGeometry.genericFibreStruct
             Q.descendedComponent.structureMorphism) sigma).toHom ≫ z) hoverI
-      dsimp only at hoverAll
+      try dsimp only at hoverAll
       have hsem := I.genericAction_semilinear sigma
       have hsemI := congrArg (fun z =>
         z ≫ ICMGeometry.genericInclusion E.extensionRing) hsem
       simp only [Category.assoc] at hsemI
       have hsemAll := congrArg (fun z =>
         (Q.descendedGenericOverExtensionIso I A K).hom ≫ z) hsemI
-      dsimp only at hsemAll
+      try dsimp only at hsemAll
       have hoverAct := congrArg (fun z => z ≫
         (E.genericAction sigma).toHom ≫
           ICMGeometry.genericInclusion E.extensionRing) hover
@@ -921,11 +921,11 @@ theorem descendedGenericOverExtensionIso_equivariant
       (E.genericBaseChangeAction
         (ICMGeometry.genericFibreStruct
           Q.descendedComponent.structureMorphism) sigma).toHom ≫ z) hover
-    dsimp only at hoverAll
+    try dsimp only at hoverAll
     have hsem := I.genericAction_semilinear sigma
     have hsemAll := congrArg (fun z =>
       (Q.descendedGenericOverExtensionIso I A K).hom ≫ z) hsem
-    dsimp only at hsemAll
+    try dsimp only at hsemAll
     have hoverAct := congrArg (fun z =>
       z ≫ (E.genericAction sigma).toHom) hover
     simp only [Category.assoc] at hoverAct
@@ -978,7 +978,7 @@ theorem descendedTargetGenericComparisonOverExtension_equivariant
   have hT' := congrArg (fun z =>
     (Q.descendedGenericOverExtensionIso I A K).hom ≫ I.genericIso.hom ≫
       C.comparison.iso.inv ≫ z) hT
-  dsimp only at hT'
+  try dsimp only at hT'
   change _ ≫ (Q.descendedGenericOverExtensionIso I A K).hom ≫
       I.genericIso.hom ≫ C.comparison.iso.inv ≫
         C.targetComponentBaseChangeIso.inv = _
@@ -1665,7 +1665,7 @@ theorem descendedComponent_genericFibre_isNormalization
   haveI : QuasiSeparated jC := by dsimp [jC, ICMGeometry.genericFibreProj]; infer_instance
   have hq : Q.projection ≫ r = rC := by
     simpa only [r, rC, Va3FiniteGaloisBase.sourceComponentStructure,
-      Category.assoc] using Q.projection_over
+      Category.assoc] using! Q.projection_over
   have hpb := GenericFibreNormalization.isPullback_genericFibreMap Q.projection hq
   have hcomp : hpb.isoPullback.inv ≫ jC = Limits.pullback.snd j Q.projection :=
     hpb.isoPullback_inv_snd
@@ -1674,7 +1674,10 @@ theorem descendedComponent_genericFibre_isNormalization
     have h := SchemeNormalization.IsNormalizationOfIn.generic_precompose_iso
       jC hcomponent hpb.isoPullback.symm
     convert h using 1
-    exact hcomp.symm
+    -- Mathlib v4.31: `convert` also leaves the (definitional) object equality.
+    all_goals first
+      | exact hcomp.symm
+      | rfl
   letI : IsFinite Q.projection := Q.projection_isFinite I A K
   letI : Etale Q.projection := Q.projection_etale I A K
   letI : Surjective Q.projection := Q.projection_surjective I A K
@@ -1717,7 +1720,10 @@ theorem descendedToAmbient_isNormalization
   letI : IsIntegralHom q := Q.descendedToAmbient_integral I A K
   have h := SchemeNormalization.IsNormalizationOfIn.comp_integral_id j q hj
   convert h using 1
-  exact Q.descendedGenericComponent_inclusion_toAmbient I A K
+  -- Mathlib v4.31: `convert` also leaves the (definitional) object equality.
+  all_goals first
+    | exact Q.descendedGenericComponent_inclusion_toAmbient I A K
+    | rfl
 
 /-- The canonical map from the relative normalization of the ambient model in
 the selected generic component to the Mumford-descended integral component.

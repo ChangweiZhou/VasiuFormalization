@@ -19,11 +19,11 @@ def filteredAffineWeierstrassCurve (a1 a2 a3 a4 a6 : R) : WeierstrassCurve.Affin
   a₆ := a6
 
 theorem chartZeroPolynomialEquiv_filteredCubicElement (a1 a2 a3 a4 a6 : R) :
-    homogeneousChartZeroPolynomialEquiv
+    homogeneousChartZeroPolynomialEquiv (R := R)
       (homogeneousCubicChartElement (filteredWeierstrassCubic a1 a2 a3 a4 a6)
         (filteredWeierstrassCubic_homogeneous a1 a2 a3 a4 a6) 0) =
       (filteredAffineWeierstrassCurve a1 a2 a3 a4 a6).polynomial := by
-  change chartZeroAwayToPolynomial (Away.mk _ _ 3 _ _) = _
+  change chartZeroAwayToPolynomial (R := R) (Away.mk _ _ 3 _ _) = _
   rw [chartZeroAwayToPolynomial_mk]
   simp only [filteredWeierstrassCubic,filteredAffineWeierstrassCurve,
     WeierstrassCurve.Affine.polynomial,map_sub,map_mul,map_pow,map_add,map_neg,map_one,
@@ -41,7 +41,7 @@ def filteredCubicChartZeroEquivCoordinateRing (a1 a2 a3 a4 a6 : R) :
     (homogeneousCubicChartIdeal (filteredWeierstrassCubic a1 a2 a3 a4 a6)
       (filteredWeierstrassCubic_homogeneous a1 a2 a3 a4 a6) 0)
     (Ideal.span {(filteredAffineWeierstrassCurve a1 a2 a3 a4 a6).polynomial})
-    homogeneousChartZeroPolynomialEquiv (by
+    (homogeneousChartZeroPolynomialEquiv (R := R)) (by
       rw [homogeneousCubicChartIdeal,Ideal.map_span,Set.image_singleton]
       exact congrArg (fun z : R[X][X] => Ideal.span {z})
         (chartZeroPolynomialEquiv_filteredCubicElement a1 a2 a3 a4 a6).symm)
@@ -56,7 +56,7 @@ theorem filteredCubicChartZeroEquivCoordinateRing_x (a1 a2 a3 a4 a6 : R) :
   change Ideal.quotientEquiv _ _ _ _
     (Ideal.Quotient.mk _ (homogeneousCoordinateAwayRatio (R := R) 0 1)) = _
   rw [Ideal.quotientEquiv_mk]
-  change Ideal.Quotient.mk _ (chartZeroAwayToPolynomial
+  change Ideal.Quotient.mk _ (chartZeroAwayToPolynomial (R := R)
     (homogeneousCoordinateAwayRatio (R := R) 0 1)) = _
   rw [chartZeroAwayToPolynomial_ratio]
   rfl
@@ -70,7 +70,7 @@ theorem filteredCubicChartZeroEquivCoordinateRing_y (a1 a2 a3 a4 a6 : R) :
   change Ideal.quotientEquiv _ _ _ _
     (Ideal.Quotient.mk _ (homogeneousCoordinateAwayRatio (R := R) 0 2)) = _
   rw [Ideal.quotientEquiv_mk]
-  change Ideal.Quotient.mk _ (chartZeroAwayToPolynomial
+  change Ideal.Quotient.mk _ (chartZeroAwayToPolynomial (R := R)
     (homogeneousCoordinateAwayRatio (R := R) 0 2)) = _
   rw [chartZeroAwayToPolynomial_ratio]
   rfl
@@ -84,7 +84,7 @@ theorem filteredCubicChartZeroEquivCoordinateRing_constant (a1 a2 a3 a4 a6 r : R
   change Ideal.quotientEquiv _ _ _ _
     (Ideal.Quotient.mk _ (homogeneousCoordinateAwayConstants (R := R) 0 r)) = _
   rw [Ideal.quotientEquiv_mk]
-  change Ideal.Quotient.mk _ (chartZeroAwayToPolynomial
+  change Ideal.Quotient.mk _ (chartZeroAwayToPolynomial (R := R)
     (homogeneousCoordinateAwayConstants (R := R) 0 r)) = _
   rw [chartZeroAwayToPolynomial_constant]
   rfl

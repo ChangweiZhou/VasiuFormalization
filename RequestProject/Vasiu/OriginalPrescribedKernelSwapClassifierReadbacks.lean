@@ -17,7 +17,8 @@ open StandardModularIntegralLevelThree OriginalMarkedFamily
 variable (R : Type) [CommRing R] {i j : UnitDrinfeldLevel R}
   (hij : i ≤ j) (hthree : 3 ∣ i.val)
   (D : OriginalPrescribedDrinfeldAlgebra R j) (C : drinfeldReductionKernel hij)
-local instance kernelSwapReadbackLevel : NeZero j.val := ⟨by have := j.two_le; omega⟩
+local instance kernelSwapReadbackLevel : NeZero j.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) j.two_le)⟩
 local instance kernelSwapReadbackGround : Algebra R D.carrier := outgoingSourceGroundAlgebra R D
 
 private theorem kernelSwap_classifier_input :

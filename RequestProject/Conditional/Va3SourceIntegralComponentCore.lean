@@ -436,7 +436,7 @@ theorem sigmaPullbackCoverMap_ranges_pairwise :
           (Limits.pullback.fst
             (Limits.Sigma.ι X₀ j ≫ Limits.Sigma.desc f₀) g₀ y) := by
     simpa only [sigmaPullbackCover, Scheme.Pullback.openCoverOfLeft_f,
-      ← Scheme.Hom.comp_apply, Limits.pullback.lift_fst] using hfst.symm
+      ← Scheme.Hom.comp_apply, Limits.pullback.lift_fst] using! hfst.symm
   have hmk := (sigmaι_eq_iff X₀ i j _ _).mp hsigma
   exact hij (congrArg Sigma.fst hmk)
 

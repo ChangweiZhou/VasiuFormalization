@@ -30,7 +30,7 @@ theorem identityDivisor_positive_canonicalBaseChange_isIso_affineOriginal
   letI := hA0
   let q := Spec.map (CommRingCat.ofHom (algebraMap B R))
   have hunit : (pullback.lift (q ≫ A0.one) (𝟙 _)
-      (by simp [Category.assoc,A0.one_hom])) = (A0.baseChange q).one := by
+      (by simp [Category.assoc,A0.one_hom] <;> exact Category.comp_id _)) = (A0.baseChange q).one := by
     apply pullback.hom_ext
     · simp only [pullback.lift_fst,A0.baseChange_one_comp_fst]
     · simp only [pullback.lift_snd,A0.baseChange_one_comp_snd]

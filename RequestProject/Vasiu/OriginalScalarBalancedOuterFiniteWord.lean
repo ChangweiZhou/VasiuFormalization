@@ -26,8 +26,10 @@ variable (Tgt : OriginalPrescribedDrinfeldAlgebra R i)
 local instance balancedOuterNoethH : IsNoetherianRing H.carrier := originalPrescribedDrinfeldAlgebra_isNoetherian R H
 local instance balancedOuterGroundH : Algebra R H.carrier := outgoingSourceGroundAlgebra R H
 local instance balancedOuterGroundTgt : Algebra R Tgt.carrier := outgoingSourceGroundAlgebra R Tgt
-local instance balancedOuterUpperLevel : NeZero j.val := ⟨by have := j.two_le; omega⟩
-local instance balancedOuterTargetLevel : NeZero i.val := ⟨by have := i.two_le; omega⟩
+local instance balancedOuterUpperLevel : NeZero j.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) j.two_le)⟩
+local instance balancedOuterTargetLevel : NeZero i.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) i.two_le)⟩
 variable (e d b e' d' b' N : ℕ)
 variable [NeZero e] [NeZero d] [NeZero b] [NeZero e'] [NeZero d'] [NeZero b'] [NeZero N]
 variable (he : 2≤e) (hd : 2≤d) (hb : 2≤b)

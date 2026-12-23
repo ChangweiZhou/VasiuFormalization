@@ -30,8 +30,8 @@ theorem homogeneousCoordinateAwayRatio_self {R : Type u} [CommRing R] (j : Fin 3
 theorem homogeneousCubicChartElement_eq_eval
     {R : Type u} [CommRing R] (F : MvPolynomial (Fin 3) R)
     (hF : F.IsHomogeneous 3) (j : Fin 3) :
-    MvPolynomial.eval₂Hom (homogeneousCoordinateAwayConstants j)
-      (homogeneousCoordinateAwayRatio j) F = homogeneousCubicChartElement F hF j := by
+    (MvPolynomial.eval₂Hom (homogeneousCoordinateAwayConstants j)
+      (homogeneousCoordinateAwayRatio j) : MvPolynomial (Fin 3) R →+* _) F = homogeneousCubicChartElement F hF j := by
   let P := MvPolynomial (Fin 3) R
   let L := Localization.Away (MvPolynomial.X j : P)
   let H := Away (MvPolynomial.homogeneousSubmodule (Fin 3) R) (MvPolynomial.X j)
@@ -72,8 +72,8 @@ theorem homogeneousCubicChartElement_eq_eval
     simpa only [map_pow] using!
       IsLocalization.mk'_spec' L F
         (⟨MvPolynomial.X j ^ 3,⟨3,rfl⟩⟩ : Submonoid.powers (MvPolynomial.X j : P))
-  have hfinal : f (MvPolynomial.eval₂Hom (homogeneousCoordinateAwayConstants j)
-      (homogeneousCoordinateAwayRatio j) F) = f (homogeneousCubicChartElement F hF j) := by
+  have hfinal : f ((MvPolynomial.eval₂Hom (homogeneousCoordinateAwayConstants j)
+      (homogeneousCoordinateAwayRatio j) : MvPolynomial (Fin 3) R →+* _) F) = f (homogeneousCubicChartElement F hF j) := by
     apply (hc.pow 3).mul_left_cancel
     rw [MvPolynomial.map_eval₂Hom,hscalar]
     exact hr.symm.trans hmk.symm

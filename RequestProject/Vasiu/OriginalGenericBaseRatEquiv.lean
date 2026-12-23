@@ -1,4 +1,5 @@
 import RequestProject.Vasiu.StandardModularArithmeticGenericCarrier
+import RequestProject.Reuse.AtPrimeFractionRingAlgebra
 
 -- Mathlib v4.31: instance search on these stage tensor products is slower.
 set_option synthInstance.maxHeartbeats 400000
@@ -41,11 +42,13 @@ by
   -- This is the existing AtPrime/Ore algebra diamond, resolved by equality;
   -- the result's algebra remains the original arithmetic AtPrime algebra.
   convert rationalFractionLiftAlgEquiv (basePrime p hp).localRing using 1
-  ext
-  simp [instAlgebraAtPrimeFractionRing]
-  convert rfl
-  exact Algebra.algebra_ext OreLocalization.instAlgebra
-    OreLocalization.numeratorRingHom.toAlgebra (congrFun rfl)
+  -- Mathlib v4.31: the remaining goals compare the two (equal) algebra structures.
+  all_goals first
+    | rfl
+    | exact VasiuICM.AtPrimeFractionRingAlgebra.algebra_eq _
+    | exact (VasiuICM.AtPrimeFractionRingAlgebra.algebra_eq _).symm
+    | exact heq_of_eq (VasiuICM.AtPrimeFractionRingAlgebra.algebra_eq _)
+    | with_unfolding_all rfl
 
 @[simp] theorem originalGenericBaseRatEquiv_apply
     (x : FractionRing (basePrime p hp).localRing) :

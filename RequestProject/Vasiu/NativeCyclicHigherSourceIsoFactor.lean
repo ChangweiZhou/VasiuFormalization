@@ -33,6 +33,8 @@ theorem nativeCyclicHigherSourceIso_kernel :
   simp only [nativeCyclicHigherKernelFirst,CommGroupSchemeOver.toAnthropicRelativeGroupLaw_nsmul,
     MonObj.pow_comp,hA]
 
+-- Mathlib v4.31: unifying the kernel hypothesis needs more unfolding.
+set_option maxHeartbeats 1000000 in
 include hA in
 theorem nativeCyclicHigherSourceIso_factor :
     ∃! f : (JW).family.carrier ⟶ (JV).family.carrier,

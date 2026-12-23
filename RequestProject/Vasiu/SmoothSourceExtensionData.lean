@@ -180,7 +180,7 @@ def trivialGaloisBase_sourceExtensionData
   sourceCartesian := by
     have h := D.arithmeticBaseMap_cartesian
     simpa [Va3FiniteGaloisBase.sourceBase, ICMBaseChange.ArithmeticBaseMap.comp,
-      ICMBaseChange.IsCartesian, ICMBaseChange.ArithmeticBaseMap.id] using h
+      ICMBaseChange.IsCartesian, ICMBaseChange.ArithmeticBaseMap.id] using! h
   sourceHealthyBaseChange := by
     rw [hcover]
     refine ICMBaseChange.healthyRegularBaseChange_smooth _ ?_

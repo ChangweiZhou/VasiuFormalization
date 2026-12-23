@@ -18,7 +18,12 @@ include R in
 theorem nativeGoodReduction_generic_isElliptic : W.IsElliptic := by
   letI := nativeGoodReduction_integralModel_isElliptic R W
   rw [← WeierstrassCurve.baseChange_integralModel_eq R W]
-  infer_instance
+  -- Mathlib v4.31: `baseChange` is a plain definition; unfold to reach the `map` instance.
+  first
+    | infer_instance
+    | (unfold WeierstrassCurve.baseChange; infer_instance)
+    | exact (inferInstance :
+        ((WeierstrassCurve.integralModel R W).map (algebraMap R K)).IsElliptic)
 
 theorem nativeGoodReduction_generic_smoothOfRelativeDimension :
     SmoothOfRelativeDimension 1

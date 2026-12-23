@@ -27,7 +27,8 @@ variable (e d N : ℕ) [NeZero e] [NeZero d] [NeZero N] (he : 2 ≤ e) (hd : 2 �
 variable (hj : j.val=e*(3*(d*N))) (hk : k.val=3*(d*N))
 
 variable (hthree : 3 ∣ k.val) (C : Matrix.GeneralLinearGroup (Fin 2) (ZMod k.val))
-local instance middleStageClassifierLevel : NeZero k.val := ⟨by have := k.two_le; omega⟩
+local instance middleStageClassifierLevel : NeZero k.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) k.two_le)⟩
 local notation "WD" => originalStageNativeCurve R D
 local notation "AD" => originalStageNativeFirst R D
 local notation "BD" => originalStageNativeSecond R D

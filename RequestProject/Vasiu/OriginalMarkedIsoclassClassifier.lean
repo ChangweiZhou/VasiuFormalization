@@ -33,7 +33,7 @@ theorem classifierAlgHom_eq_iff (A B : OriginalMarkedFamily T) :
   · intro h
     have hs := congrArg (fun f : CoordinateRing R0 →ₐ[R0] T =>
       Spec.map (CommRingCat.ofHom f.toRingHom)) h
-    dsimp only at hs
+    try dsimp only at hs
     rw [classifierAlgHom_spec,classifierAlgHom_spec] at hs
     obtain ⟨e,he,_⟩ := existsUnique_markedIso_of_originalMarkedGroundClassifier_eq R0
       A.family B.family A.first A.second B.first B.second A.basis B.basis A.three_isUnit hs

@@ -90,6 +90,8 @@ theorem localizedAdjacentAction_mk
             _ = ρ g (y : B) := congrArg (ρ g) hn⟩ :
           Submonoid.powers (algebraMap A B s)) := by
   convert localization_pi_equiv_of_algEquiv_mk ( ρ g ) s x y using 1
+  -- Mathlib v4.31: `convert` leaves the definitional comparison.
+  all_goals try with_unfolding_all rfl
 
 /-
 The localized action agrees with the original action on algebra-map
@@ -217,8 +219,11 @@ theorem moduleFinite_localizationAway_of_moduleFinite
       (Localization.Away (algebraMap R B π)) := by
   convert ( Module.Finite.of_isLocalization R B ( Submonoid.powers π ) ) using 1;
   all_goals try exact?;
-  convert IsScalarTower.of_algebraMap_eq' _;
-  ext; simp +decide [ awayMap_algebraMap_compat ] ;
+  -- Mathlib v4.31: the search above may already close every goal.
+  all_goals
+    convert IsScalarTower.of_algebraMap_eq' _
+    ext
+    simp +decide [ awayMap_algebraMap_compat ]
 
 variable {R : Type u} {V : Type v} [CommRing R] [IsLocalRing R] [HenselianLocalRing R]
   [CommRing V] [Algebra R V] [IsLocalRing V]

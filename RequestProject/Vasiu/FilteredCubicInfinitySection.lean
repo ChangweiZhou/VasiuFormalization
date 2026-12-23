@@ -59,6 +59,11 @@ theorem filteredCubicInfinity_over_affine
     threeProjectiveSpaceOverAffine,← Category.assoc,threeCoordinatesToProj_toSpec]
   simp only [CommRingCat.ofHom_id,Spec.map_id,Category.comp_id,
     ← Scheme.isoSpec_hom,Iso.hom_inv_id]
+  -- Mathlib v4.31: `simp` no longer finishes the identity bookkeeping.
+  all_goals first
+    | exact S.isoSpec.hom_inv_id
+    | (erw [Category.comp_id]; exact S.isoSpec.hom_inv_id)
+    | simp
 
 end VasiuICM
 #print axioms VasiuICM.filteredCubicInfinityChart_app_coordinate

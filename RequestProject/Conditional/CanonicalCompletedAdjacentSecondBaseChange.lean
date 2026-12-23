@@ -129,14 +129,15 @@ theorem canonicalCompletedAdjacentAction_fixes_lower (T : TwoGroupTower B G) (i 
     letI := T.stageBaseAlgebra (A := A) (canonicalStageIndex T (i + 1))
     letI := canonicalGlobalStageAlgebra (A := A) T i
     letI := canonicalGlobalStage_isScalarTower (A := A) T i
-    letI := SimultaneousBaseChange.simultaneousBaseChangeAlgebra
+    letI hAlg := SimultaneousBaseChange.simultaneousBaseChangeAlgebra
       (A := Localization.AtPrime p) (A' := R)
       (B₀ := CanonicalLocalizedStage T p i) (B₁ := CanonicalLocalizedStage T p (i + 1))
     canonicalCompletedAdjacentAction T i hi p R q
-        (algebraMap (CanonicalRawCompletedStage T p R i)
-          (CanonicalRawCompletedStage T p R (i + 1)) y)
-      = algebraMap (CanonicalRawCompletedStage T p R i)
-          (CanonicalRawCompletedStage T p R (i + 1)) y := by
+        -- Lean 4.31: name the algebra structure; instance search gets stuck on it here.
+        (@algebraMap (CanonicalRawCompletedStage T p R i)
+          (CanonicalRawCompletedStage T p R (i + 1)) _ _ hAlg y)
+      = @algebraMap (CanonicalRawCompletedStage T p R i)
+          (CanonicalRawCompletedStage T p R (i + 1)) _ _ hAlg y := by
   letI := T.stageBaseAlgebra (A := A) (canonicalStageIndex T i)
   letI := T.stageBaseAlgebra (A := A) (canonicalStageIndex T (i + 1))
   letI := canonicalGlobalStageAlgebra (A := A) T i

@@ -13,7 +13,8 @@ open StandardModularIntegralLevelThree AbelianSchemeCore OriginalMarkedFamily
 variable (R : Type) [CommRing R] {i : UnitDrinfeldLevel R}
   (D : OriginalPrescribedDrinfeldAlgebra R i)
 local instance classifierPointMatrixReadbacksGround : Algebra R D.carrier := outgoingSourceGroundAlgebra R D
-local instance classifierPointMatrixReadbacksLevel : NeZero i.val := ⟨by have := i.two_le; omega⟩
+local instance classifierPointMatrixReadbacksLevel : NeZero i.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) i.two_le)⟩
 variable {T : Type} [CommRing T] [Algebra R T]
 variable (M : OriginalMarkedFamily T) (φ : D.carrier →ₐ[R] T)
 variable (hc : Spec.map (CommRingCat.ofHom (classifierAlgHom R M).toRingHom) =

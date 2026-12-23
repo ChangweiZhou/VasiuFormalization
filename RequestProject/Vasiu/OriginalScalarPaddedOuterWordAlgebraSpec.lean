@@ -25,7 +25,8 @@ variable (D : OriginalPrescribedDrinfeldAlgebra R l)
 variable (H : OriginalPrescribedDrinfeldAlgebra R j)
 variable (E : OriginalPrescribedDrinfeldAlgebra R k)
 variable (Tgt : OriginalPrescribedDrinfeldAlgebra R i)
-local instance prefixWordSpecUpperLevel : NeZero j.val := ⟨by have := j.two_le; omega⟩
+local instance prefixWordSpecUpperLevel : NeZero j.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) j.two_le)⟩
 local instance prefixWordSpecGroundD : Algebra R D.carrier := outgoingSourceGroundAlgebra R D
 local instance prefixWordSpecGroundH : Algebra R H.carrier := outgoingSourceGroundAlgebra R H
 local instance prefixWordSpecGroundE : Algebra R E.carrier := outgoingSourceGroundAlgebra R E

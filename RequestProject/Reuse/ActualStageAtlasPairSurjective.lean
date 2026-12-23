@@ -64,6 +64,15 @@ theorem stagePairDiagonal_surjective [Module.FaithfullyFlat D R] (i j k : ι)
   have hs := tensorLift_leftCoefficient_surjective l r hfull
   have hs' : Function.Surjective (q.toLinearMap.lTensor R) := by
     convert hs using 1
+    -- Mathlib v4.31: `convert` leaves the comparison of the two tensor maps.
+    all_goals first
+      | rfl
+      | with_unfolding_all rfl
+      | (funext x
+         induction x using TensorProduct.induction_on with
+         | zero => simp
+         | tmul a b => rfl
+         | add x y hx hy => simp only [map_add, hx, hy])
   exact (Module.FaithfullyFlat.lTensor_surjective_iff_surjective D R q.toLinearMap).mp hs'
 
 end VasiuICM.ActualStageAtlas.RingDiagram

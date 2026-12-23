@@ -125,7 +125,7 @@ noncomputable def correctedPreabelianTransferData
     standardTargetIntegralModel p hp
   targetIntegralModel_isUnramifiedAtP := by
     simpa [IntegralModelAtP.IsUnramified, standardTargetIntegralModel,
-      StandardModularUnramifiedHyperspecial.ExactTargetIsUnramifiedAtP] using
+      StandardModularUnramifiedHyperspecial.ExactTargetIsUnramifiedAtP] using!
       StandardModularUnramifiedHyperspecial.exactTarget_isUnramifiedAtP p hp
   targetPAdicLevel := fixedTargetPAdicLevel p hp
   targetPAdicLevel_isHyperspecial := by

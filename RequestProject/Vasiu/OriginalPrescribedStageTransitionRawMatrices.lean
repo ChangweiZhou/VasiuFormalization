@@ -18,8 +18,10 @@ variable (R : Type) [CommRing R]
   (D : OriginalPrescribedDrinfeldAlgebra R i) (E : OriginalPrescribedDrinfeldAlgebra R j)
   (A : Matrix.GeneralLinearGroup (Fin 2) (ZMod i.val))
   (B : Matrix.GeneralLinearGroup (Fin 2) (ZMod j.val))
-local instance stageRawMatrixLevelI : NeZero i.val := ⟨by have := i.two_le; omega⟩
-local instance stageRawMatrixLevelJ : NeZero j.val := ⟨by have := j.two_le; omega⟩
+local instance stageRawMatrixLevelI : NeZero i.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) i.two_le)⟩
+local instance stageRawMatrixLevelJ : NeZero j.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) j.two_le)⟩
 
 theorem originalStageTransition_rawMatrixFirst
     (hAB : Matrix.GeneralLinearGroup.map (ZMod.castHom hij (ZMod i.val)) B = A) :

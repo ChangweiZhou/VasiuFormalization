@@ -11,7 +11,7 @@ attribute [local instance] MvPolynomial.gradedAlgebra
 theorem homogeneousCoordinateAway_homogeneous_eval
     {R : Type u} [CommRing R] (F : MvPolynomial (Fin 3) R)
     (n : ℕ) (hF : F.IsHomogeneous n) (j : Fin 3) :
-    MvPolynomial.eval₂Hom (homogeneousCoordinateAwayConstants j)
+    MvPolynomial.eval₂Hom (homogeneousCoordinateAwayConstants (R := R) j)
       (homogeneousCoordinateAwayRatio j) F = (Away.mk (MvPolynomial.homogeneousSubmodule (Fin 3) R)
         (MvPolynomial.isHomogeneous_X R j) n F
         (by simpa only [smul_eq_mul,mul_one] using! hF)) := by
@@ -59,7 +59,7 @@ theorem homogeneousCoordinateAway_homogeneous_eval
     simpa only [map_pow] using!
       IsLocalization.mk'_spec' L F
         (⟨MvPolynomial.X j ^ n,⟨n,rfl⟩⟩ : Submonoid.powers (MvPolynomial.X j : P))
-  have hfinal : f (MvPolynomial.eval₂Hom (homogeneousCoordinateAwayConstants j)
+  have hfinal : f (MvPolynomial.eval₂Hom (homogeneousCoordinateAwayConstants (R := R) j)
       (homogeneousCoordinateAwayRatio j) F) = f ((Away.mk (MvPolynomial.homogeneousSubmodule (Fin 3) R)
         (MvPolynomial.isHomogeneous_X R j) n F
         (by simpa only [smul_eq_mul,mul_one] using! hF))) := by

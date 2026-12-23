@@ -23,14 +23,16 @@ variable {R K : Type u} [CommRing R] [IsDomain R] [IsDiscreteValuationRing R]
       (projectiveCommGroupScheme (W.baseChange K)).IsDrinfeldBasisOver (3^(n+1)) (𝟙 _) P Q) :
     HasGoodReduction R (W.baseChange K) := by
   constructor
-  rw [WeierstrassCurve.map_Δ]
+  erw [WeierstrassCurve.map_Δ]
   by_cases hu : IsUnit W.Δ
   · rw [valuation_of_algebraMap, intValuation_eq_one_iff]
     intro hm
     exact (IsDiscreteValuationRing.maximalIdeal R).isPrime.ne_top
       ((IsDiscreteValuationRing.maximalIdeal R).asIdeal.eq_top_of_isUnit_mem hm hu)
   · have hd : algebraMap R K W.Δ ≠ 0 := by
-      simpa only [WeierstrassCurve.map_Δ] using! (W.baseChange K).isUnit_Δ.ne_zero
+      have h := (W.baseChange K).isUnit_Δ.ne_zero
+      erw [WeierstrassCurve.map_Δ] at h
+      exact h
     apply nativeValue_eq_one_of_all_threePower_roots
       (valuation K (IsDiscreteValuationRing.maximalIdeal R) (algebraMap R K W.Δ))
       (by simpa using! hd)

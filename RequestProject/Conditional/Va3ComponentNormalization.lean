@@ -707,7 +707,7 @@ theorem mappedConnectedComponentIndex_injective_of_open_closed
   simpa only [
     (representedConnectedComponents X c).range_eq_connectedComponent,
     (representedConnectedComponents X d).range_eq_connectedComponent]
-    using hrange
+    using! hrange
 
 /-- A summand of an actual scheme coproduct has closed underlying image.
 This is the topological half of the fact that coproduct summands are clopen. -/

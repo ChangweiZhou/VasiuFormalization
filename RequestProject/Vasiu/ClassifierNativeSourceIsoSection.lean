@@ -24,10 +24,12 @@ theorem classifierNativeSourceGroupIso_section
       (classifierNativeSourceGroupIso R0 M L E).hom.hom.hom =
         schemeHomOverToOverHom (classifierNativeSection R0 L V) := by
   rw [classifierNativeSection_overHom,classifierNativeSection_overHom]
+  -- Mathlib v4.31: a single `change` here times out; rewrite through named equalities.
   let SW := (Grp.forget _).mapIso (classifierNativeGroupIso R0 M)
-  change (schemeHomOverToOverHom U ≫ SW.hom) ≫
-    (SW.inv ≫ E.hom.hom.hom ≫ (classifierNativeGroupIso R0 L).hom.hom.hom) = _
-  rw [Category.assoc,SW.hom_inv_id_assoc,←Category.assoc,hU]
+  have hSh : (classifierNativeGroupIso R0 M).hom.hom.hom = SW.hom := rfl
+  have hS : (classifierNativeSourceGroupIso R0 M L E).hom.hom.hom =
+      SW.inv ≫ E.hom.hom.hom ≫ (classifierNativeGroupIso R0 L).hom.hom.hom := rfl
+  rw [hSh,hS,Category.assoc,SW.hom_inv_id_assoc,←Category.assoc,hU]
 
 end VasiuICM.OriginalMarkedFamily
 #print axioms VasiuICM.OriginalMarkedFamily.classifierNativeSourceGroupIso_section

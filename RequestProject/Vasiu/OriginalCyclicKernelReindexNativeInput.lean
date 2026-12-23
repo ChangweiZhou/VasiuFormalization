@@ -20,7 +20,8 @@ variable (R : Type) [CommRing R] [IsNoetherianRing R]
   {i j : UnitDrinfeldLevel R} (hij : i ≤ j) (hthree : 3 ∣ i.val)
   (D : OriginalPrescribedDrinfeldAlgebra R j) (C : drinfeldReductionKernel hij)
   (d N : ℕ) [NeZero d] [NeZero N] (hd : 2 ≤ d) (hj : j.val = d*(3*N))
-local instance kernelReindexInputLevelNeZero : NeZero j.val := ⟨by have := j.two_le; omega⟩
+local instance kernelReindexInputLevelNeZero : NeZero j.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) j.two_le)⟩
 local instance kernelReindexInputNoetherian : IsNoetherianRing D.carrier :=
   originalPrescribedDrinfeldAlgebra_isNoetherian R D
 local instance kernelReindexInputSeparated : IsSeparated (projectiveCommGroupScheme (originalStageNativeCurve R D)).hom := by

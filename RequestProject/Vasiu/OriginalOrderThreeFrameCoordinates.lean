@@ -83,7 +83,7 @@ theorem identityDivisor_orderThree_dualFrame_coordinates
         ((A.identityDivisorModule 2).presheaf.map (homOfLE le_top).op
           (x : Γ(A.identityDivisorModule 2,⊤))) := by
     simpa only [identityDivisorOrderThreeSections,if_neg (by decide : (1 : Fin 3) ≠ 0),
-      if_pos rfl] using A.identityDivisorBaseOrderMap_restrict (show 2 ≤ 3 by decide) x U.1
+      if_pos rfl] using! A.identityDivisorBaseOrderMap_restrict (show 2 ≤ 3 by decide) x U.1
   have h2 : A.identityDivisorOrderThreeSections x y 2 =
       (y : Γ(A.identityDivisorModule 3,⊤)) := by
     simp only [identityDivisorOrderThreeSections,if_neg (by decide : (2 : Fin 3) ≠ 0),

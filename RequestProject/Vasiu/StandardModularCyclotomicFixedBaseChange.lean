@@ -144,9 +144,11 @@ theorem fixedTensorMultiplication_bijective (h2 : IsUnit (2 : R)) :
     exact span_one_zeta_eq_top R h2
 
 /-- The existing cycMap supplies the cyclotomic scalar structure used below. -/
-def cycAlgebra : Algebra (Extension R) (CoordinateRing R) := (cycMap R).toRingHom.toAlgebra
+@[reducible] def cycAlgebra : Algebra (Extension R) (CoordinateRing R) := (cycMap R).toRingHom.toAlgebra
 attribute [local instance] cycAlgebra
 
+-- Mathlib v4.31: instance search for the scalar action is slower here.
+set_option synthInstance.maxHeartbeats 400000 in
 def cycScalarTower : IsScalarTower R (Extension R) (CoordinateRing R) :=
   IsScalarTower.of_algebraMap_eq' (cycMap_comp_algebraMap R).symm
 attribute [local instance] cycScalarTower

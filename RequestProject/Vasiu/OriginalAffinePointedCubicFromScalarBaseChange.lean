@@ -39,7 +39,8 @@ theorem exists_original_affine_local_pointed_cubic_of_scalar_baseChange
     simp only [← Category.assoc,Iso.hom_inv_id,Category.id_comp]
     rfl
   have hlift : (A0.baseChange q).one =
-      pullback.lift (q ≫ A0.one) (𝟙 _) (by simp [Category.assoc,A0.one_hom]) := by
+      pullback.lift (q ≫ A0.one) (𝟙 _)
+        (by simp [Category.assoc,A0.one_hom] <;> exact Category.comp_id _) := by
     apply pullback.hom_ext <;>
       simp only [baseChange_one_comp_fst,baseChange_one_comp_snd,
         pullback.lift_fst,pullback.lift_snd]

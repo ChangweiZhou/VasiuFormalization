@@ -51,7 +51,7 @@ theorem closedSubgroup_eq_trivial_of_points_eq_one
         algebraMap K B (Coalgebra.counit (R := K) a) := by
     have h := congrArg (fun z : G.Points B => z a) hqOne
     simpa [q, u, AffineGroupHopf.Hom.pointsMap_apply,
-      AffineGroupHopf.Points.one_apply] using h
+      AffineGroupHopf.Points.one_apply] using! h
   have hIdeal : H.ideal.toIdeal =
       HopfIdeal.augmentationIdeal K G.Coord := by
     apply le_antisymm

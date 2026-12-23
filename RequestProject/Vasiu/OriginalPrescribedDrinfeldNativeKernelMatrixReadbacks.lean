@@ -16,7 +16,8 @@ open StandardModularIntegralLevelThree WeierstrassCubic
 variable (R : Type) [CommRing R]
   {i j : UnitDrinfeldLevel R} (hij : i ≤ j) (hthree : 3 ∣ i.val)
   (E : OriginalPrescribedDrinfeldAlgebra R j) (C : drinfeldReductionKernel hij)
-local instance nativeKernelMatrixReadbackLevelNeZero : NeZero j.val := ⟨by have := j.two_le; omega⟩
+local instance nativeKernelMatrixReadbackLevelNeZero : NeZero j.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) j.two_le)⟩
 
 theorem originalStageNativeKernelCoefficientSection_matrixFirst :
     originalStageNativeKernelCoefficientSection R hij hthree E C E.first =

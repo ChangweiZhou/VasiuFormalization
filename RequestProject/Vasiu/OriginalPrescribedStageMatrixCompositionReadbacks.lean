@@ -19,7 +19,8 @@ open StandardModularIntegralLevelThree OriginalMarkedFamily
 variable (R : Type) [CommRing R] {j : UnitDrinfeldLevel R}
   (D : OriginalPrescribedDrinfeldAlgebra R j) (hthree : 3 ∣ j.val)
   (A B : Matrix.GeneralLinearGroup (Fin 2) (ZMod j.val))
-local instance stageMatrixCompositionLevel : NeZero j.val := ⟨by have := j.two_le; omega⟩
+local instance stageMatrixCompositionLevel : NeZero j.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) j.two_le)⟩
 local instance stageMatrixCompositionGround : Algebra R D.carrier := outgoingSourceGroundAlgebra R D
 
 theorem originalStageMatrixMap_composite_classifier :

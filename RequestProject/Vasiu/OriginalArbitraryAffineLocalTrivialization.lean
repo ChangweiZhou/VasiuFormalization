@@ -41,7 +41,7 @@ theorem exists_identityDivisor_positive_original_local_trivialization_arbitrary_
     rw [← he]
     exact e.hom_inv_id_assoc _
   have hone : C.one = (pullback.lift (q ≫ A0.one) (𝟙 _)
-      (by simp [Category.assoc,A0.one_hom])) := by
+      (by simp [Category.assoc,A0.one_hom] <;> exact Category.comp_id _)) := by
     apply pullback.hom_ext
     · exact (A0.baseChange_one_comp_fst q).trans (pullback.lift_fst _ _ _).symm
     · exact (A0.baseChange_one_comp_snd q).trans (pullback.lift_snd _ _ _).symm

@@ -331,7 +331,11 @@ theorem hom_baseChange_injective {A B : AffineGroupHopf.{0, 0} ℚ}
         LinearMap.lTensor S (AlgHomClass.toAlgHom phi).toLinearMap x := by
     intro x
     induction x using TensorProduct.induction_on with
-    | zero => simp
+    | zero =>
+        (try simp) <;> first
+          | exact (map_zero _).trans (map_zero _).symm
+          | exact map_zero _
+          | rfl
     | tmul s b =>
         simp only [LinearMap.lTensor_tmul]
         exact AffineGroupHopf.Hom.baseChange_tmul S phi s b

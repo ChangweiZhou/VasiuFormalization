@@ -32,6 +32,8 @@ local notation "hbN" => classifierNativeHigher_basis ℚ M d N U V hb
 local notation "FT" => classifierNativeHigherFamily ℚ M d N hd2 hu U V hb
 local notation "FJ" => periodMatrixHigherFamily J d N hd hN hd2 hu C
 
+-- Mathlib v4.31: unifying the transported section equalities needs more unfolding.
+set_option maxHeartbeats 1000000 in
  theorem exists_awayPeriodClassifierNativeHigherComparison :
     ∃ T : Grp.mk (FT).family.toCommGroupSchemeOver.overObj ≅
       Grp.mk (FJ).family.toCommGroupSchemeOver.overObj,

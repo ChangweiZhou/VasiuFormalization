@@ -76,7 +76,7 @@ def homogeneousCubicChartTensorEquiv :
 
 theorem homogeneousCubicChartTensorEquiv_tmul (s : S) (x : HomogeneousCubicChartRing F hF j) :
     homogeneousCubicChartTensorEquiv S F hF j (s ⊗ₜ[R] x) =
-      homogeneousCubicChartConstants _ _ j s *
+      homogeneousCubicChartConstants (R := S) _ _ j s *
         homogeneousCubicChartCoefficientMap (algebraMap R S) F hF j x :=
   homogeneousCubicChartTensorForward_tmul S F hF j s x
 end VasiuICM

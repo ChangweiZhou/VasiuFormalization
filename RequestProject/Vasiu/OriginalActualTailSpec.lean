@@ -72,7 +72,7 @@ theorem actualTailSpecCone_structure :
     Spec.map ((originalPrescribedDrinfeldRingDiagram O).map j.unop.hom) =
     Spec.map (colimit.ι (originalPrescribedDrinfeldRingDiagram O) b)
   rw [← Spec.map_comp,colimit.w]
-  rfl
+  all_goals rfl
 end VasiuICM
 #print axioms VasiuICM.actualTailSpecConeIsLimit
 #print axioms VasiuICM.actualTailSpecCone_structure
