@@ -17,6 +17,11 @@ open WeierstrassCubicYChart
 universe u
 variable {A : Type u} [CommRing A] (a1 a3 : A)
 
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
+
 local instance : DistribMulAction (TriplingYRing a1 a3)
     (TriplingYRing a1 a3) :=
   (Semiring.toModule : Module (TriplingYRing a1 a3)
@@ -24,7 +29,7 @@ local instance : DistribMulAction (TriplingYRing a1 a3)
 
 private theorem dehomYCubic_algebraMap (a : A) :
     dehomYCubic (curve a1 a3) (algebraMap A (CoordinateRing (curve a1 a3)) a) =
-      algebraMap A (TriplingYRing a1 a3) a := by
+      (algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a := by
   rw [← quotientMap_C a1 a3 a, dehomYCubic_quotientMap]
   simp only [yDehomogenize, MvPolynomial.eval₂Hom_C, RingHom.comp_apply]
   have h := (Ideal.Quotient.mkₐ A (yIdeal (curve a1 a3))).commutes a
@@ -196,7 +201,7 @@ theorem infinityChartι_eq_affine :
   intro a
   change zeroYMap a1 a3
     (yChartToAffine (curve a1 a3) (yChartBaseMap (curve a1 a3) a)) =
-      zeroYMap a1 a3 (algebraMap A (TriplingYRing a1 a3) a)
+      zeroYMap a1 a3 ((algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a)
   rw [yChartToAffine_base]
 
 end VasiuICM.WeierstrassCubic.Tripling
