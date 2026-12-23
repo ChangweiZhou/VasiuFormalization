@@ -62,22 +62,24 @@ theorem originalStageMatrixNativeGroupIso_first :
     schemeHomOverToOverHom AP ≫ (originalStageMatrixNativeGroupIso R D hthree P).hom.hom.hom =
       schemeHomOverToOverHom (classifierNativeSection R M (originalStageMatrixFirst R D P)) := by
   rw [classifierNativeSection_overHom]
-  change _ ≫ ((S).inv.hom.hom ≫ (classifierNativeGroupIso R M).hom.hom.hom) = _
+  -- Lean v4.34: `change` here times out; rewrite with the definition instead.
+  rw [show (originalStageMatrixNativeGroupIso R D hthree P).hom.hom.hom =
+    (S).inv.hom.hom ≫ (classifierNativeGroupIso R M).hom.hom.hom from rfl]
   rw [← originalStageMatrixFirst_native_overHom R D P]
   let S0 := (Grp.forget _).mapIso (originalStageNativeGroupIso R D)
-  change (schemeHomOverToOverHom (originalStageMatrixFirst R D P) ≫ S0.hom) ≫
-    (S0.inv ≫ (classifierNativeGroupIso R M).hom.hom.hom) = _
+  rw [show (S).inv.hom.hom = S0.inv from rfl, show (S).hom.hom.hom = S0.hom from rfl]
   rw [Category.assoc,S0.hom_inv_id_assoc]
 
 theorem originalStageMatrixNativeGroupIso_second :
     schemeHomOverToOverHom BP ≫ (originalStageMatrixNativeGroupIso R D hthree P).hom.hom.hom =
       schemeHomOverToOverHom (classifierNativeSection R M (originalStageMatrixSecond R D P)) := by
   rw [classifierNativeSection_overHom]
-  change _ ≫ ((S).inv.hom.hom ≫ (classifierNativeGroupIso R M).hom.hom.hom) = _
+  -- Lean v4.34: `change` here times out; rewrite with the definition instead.
+  rw [show (originalStageMatrixNativeGroupIso R D hthree P).hom.hom.hom =
+    (S).inv.hom.hom ≫ (classifierNativeGroupIso R M).hom.hom.hom from rfl]
   rw [← originalStageMatrixSecond_native_overHom R D P]
   let S0 := (Grp.forget _).mapIso (originalStageNativeGroupIso R D)
-  change (schemeHomOverToOverHom (originalStageMatrixSecond R D P) ≫ S0.hom) ≫
-    (S0.inv ≫ (classifierNativeGroupIso R M).hom.hom.hom) = _
+  rw [show (S).inv.hom.hom = S0.inv from rfl, show (S).hom.hom.hom = S0.hom from rfl]
   rw [Category.assoc,S0.hom_inv_id_assoc]
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
