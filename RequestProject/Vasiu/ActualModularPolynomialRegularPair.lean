@@ -1,3 +1,4 @@
+import Mathlib.Algebra.Module.Submodule.Pointwise
 import RequestProject.Vasiu.ActualModularPolynomialGenerators
 import RequestProject.Vasiu.DVRPolynomialPrimeClassification
 import RequestProject.Reuse.RegularPairSyzygy
