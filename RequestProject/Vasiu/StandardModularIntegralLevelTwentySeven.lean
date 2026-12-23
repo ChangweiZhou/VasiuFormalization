@@ -325,6 +325,9 @@ theorem fieldParams_a3 (φ : A →+* F) : (fieldParams R φ).a3 = φ (a3Coord R)
   simp only [WeierstrassCurve.map_a₃, universalCurve, FieldParams.curve_a₃] at this
   exact this.symm
 
+-- Mathlib v4.34: this proof needs the old project-wide transparency setting.
+set_option backward.isDefEq.respectTransparency false in
+set_option maxHeartbeats 4000000 in
 /-- The field-level data of the uniform step at a point `ψ₉` of `Y(9)`. -/
 theorem fibre_data (ψ9 : L9 →+* F) :
     ψ9 (lamU R) ≠ 0 ∧ (3 : F) ≠ 0 ∧
