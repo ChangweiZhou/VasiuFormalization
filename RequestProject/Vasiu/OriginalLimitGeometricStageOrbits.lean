@@ -27,7 +27,7 @@ theorem originalLimit_projection_three_eq_of_projection_eq
     (i := (originalUnitDrinfeldLevelThree R).val) i.property (dvd_refl 3)
     (originalPrescribedDrinfeldAlgebra R (originalUnitDrinfeldLevelThree R).val (dvd_refl 3))
     (originalPrescribedDrinfeldAlgebra R i.val i.property)) hi
-  dsimp only at hh
+  try dsimp only at hh
   have hc := originalPrescribedDrinfeldLimitProjection_compat R
     (i := originalUnitDrinfeldLevelThree R) (j := i) i.property
   simp only [Category.assoc] at hh

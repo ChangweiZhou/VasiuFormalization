@@ -62,7 +62,8 @@ structure ProducedRebasedLocalizedRingDiagram (R : Type) [CommRing R]
       Algebra (actualLocalizedFullRing R i s) Γ(A.carrier,(U z).1) :=
     A.hom.sectionsAlgebra (U z).1
   let J := InducedCategory A.carrier.Opensᵒᵖ (fun z : ι => Opposite.op (U z).1)
-  letI rebasedAtlasIndexFintype : Fintype J := inferInstanceAs (Fintype ι)
+  -- Lean 4.31: `inferInstanceAs` here makes an auxiliary definition that the kernel rejects.
+  letI rebasedAtlasIndexFintype : Fintype J := (inferInstance : Fintype ι)
   letI rebasedAtlasHomSubsingleton : ∀ X Y : J, Subsingleton (X ⟶ Y) := fun X Y =>
     ⟨fun f g => InducedCategory.hom_ext (Subsingleton.elim _ _)⟩
   letI rebasedAtlasHomFintype : ∀ X Y : J, Fintype (X ⟶ Y) := fun X Y => Fintype.ofFinite _
