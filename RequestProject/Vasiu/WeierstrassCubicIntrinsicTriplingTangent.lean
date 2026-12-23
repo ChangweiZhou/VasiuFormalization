@@ -135,7 +135,11 @@ theorem triplingTangentPullback_inverse :
       rw [triplingComparisonMap_D]
       convert h using 1 <;> simp only [IntrinsicTriplingAlgebra.denominator] <;> ring
     _ = triplingDInverse a1 a3 * j₃ (triplingComparisonD a1 a3) := by
-      rw [mul_comm, triplingD_mul_inverse]
+      -- Mathlib v4.31: rewriting under the localization's `One` is no longer type correct.
+      first
+        | (rw [mul_comm, triplingD_mul_inverse])
+        | exact ((mul_comm _ _).trans (triplingD_mul_inverse ..)).symm
+        | exact (triplingD_mul_inverse ..).symm
 
 theorem triplingTangentPullback_slope :
     triplingTangentPullback a1 a3 (tangentNeighborhoodSlope W₃) =
