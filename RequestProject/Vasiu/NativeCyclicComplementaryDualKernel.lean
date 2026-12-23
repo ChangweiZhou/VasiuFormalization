@@ -51,7 +51,8 @@ theorem cyclicComplementaryNativeDual_first_killed :
     ((nativeCyclicHigherKernel_basis W d (d*N) hd hu A B hb).generators_pow_eq_one G (𝟙 _) hd).2
   have hcomp : f1 ≫ psi = G.mulByNOver d :=
     nativeCyclicHigherMarkedHom_dual W d (d*N) hd hu A B hb
-  change _ ≫ (e.inv ≫ psi) = 1
+  -- Lean v4.34: `change` here times out; rewrite with the definition instead.
+  rw [show cyclicComplementaryNativeDualHom R0 W d N hd hu A B hb = e.inv ≫ psi from rfl]
   rw [he,Category.assoc,Iso.hom_inv_id_assoc,Category.assoc,hcomp]
   change schemeHomOverToOverHom Q0 ≫ ((𝟙 G.overObj)^d) = 1
   rw [MonObj.comp_pow,Category.comp_id]
