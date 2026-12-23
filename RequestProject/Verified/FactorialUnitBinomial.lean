@@ -1,4 +1,6 @@
 import Mathlib.RingTheory.DividedPowers.RatAlgebra
+import Mathlib.Algebra.Order.Antidiag.Prod
+import Mathlib.Data.Finset.NatAntidiagonal
 
 /-!
 # Integral factorial-unit binomial identities
@@ -69,9 +71,9 @@ theorem truncatedExp_coefficient_convolution
     {n : ℕ} (hn : n < p) (s t : R) :
     ∑ ij : (Finset.antidiagonal n),
       (factorialInverseCoefficient hfac ⟨ij.1.1, lt_of_le_of_lt
-          (Finset.antidiagonal.fst_le ij.2) hn⟩ * s ^ ij.1.1) *
+          (Finset.HasAntidiagonal.antidiagonal.fst_le ij.2) hn⟩ * s ^ ij.1.1) *
         (factorialInverseCoefficient hfac ⟨ij.1.2, lt_of_le_of_lt
-          (Finset.antidiagonal.snd_le ij.2) hn⟩ * t ^ ij.1.2) =
+          (Finset.HasAntidiagonal.antidiagonal.snd_le ij.2) hn⟩ * t ^ ij.1.2) =
       factorialInverseCoefficient hfac ⟨n, hn⟩ * (s + t) ^ n := by
   rw [add_pow]
   rw [Finset.mul_sum]

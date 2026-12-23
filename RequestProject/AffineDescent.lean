@@ -33,7 +33,7 @@ variable (B G : Type*) [CommRing B] [Group G] [Finite G] [MulSemiringAction G B]
 /-- The natural algebra structure of `B` over its invariant subring `B^G`. -/
 noncomputable instance fixedSubringAlgebra :
     Algebra (FixedPoints.subring B G) B :=
-  Algebra.ofSubring (FixedPoints.subring B G)
+  Algebra.ofSubsemiring (FixedPoints.subring B G)
 
 /-- Every fixed point of `B` under `G` lies in the invariant subring `B^G`
 (indeed, by definition).  This exhibits the `Algebra.IsInvariant` property that

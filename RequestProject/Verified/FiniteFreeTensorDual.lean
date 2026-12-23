@@ -1,3 +1,4 @@
+import Mathlib.LinearAlgebra.Contraction
 import Mathlib.LinearAlgebra.Dual.Lemmas
 
 /-!
@@ -45,7 +46,11 @@ noncomputable def finiteFreeTensorDualEquiv :
 theorem finiteFreeTensorDualEquiv_toLinearMap :
     (finiteFreeTensorDualEquiv R U V).toLinearMap =
       tensorDualToDualTensor R U V := by
-  rfl
+  -- Mathlib v4.34: `dualDistribEquiv` is now built from `homTensorHomEquiv`.
+  first
+    | rfl
+    | exact TensorProduct.toLinearMap_dualDistribEquiv
+    | (simp only [finiteFreeTensorDualEquiv]; exact TensorProduct.toLinearMap_dualDistribEquiv)
 
 /-- **Inverse orientation of the source's finite-free tensor-dual bridge.** -/
 noncomputable def finiteFreeDualTensorEquiv :
@@ -58,4 +63,7 @@ noncomputable def finiteFreeDualTensorEquiv :
 theorem finiteFreeTensorDualEquiv_tmul_apply_tmul
     (a : Module.Dual R U) (b : Module.Dual R V) (u : U) (v : V) :
     finiteFreeTensorDualEquiv R U V (a ⊗ₜ[R] b) (u ⊗ₜ[R] v) = a u * b v := by
-  rfl
+  -- Mathlib v4.34: the new construction evaluates to `b v * a u`.
+  first
+    | rfl
+    | exact (TensorProduct.dualDistribEquiv_tmul_tmul a b u v).trans (mul_comm _ _)
