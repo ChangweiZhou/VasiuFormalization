@@ -75,6 +75,8 @@ private theorem away_comp_transition {e : ℕ}
   subst hq
   exact scalingAwayMap_comp_awayMap W V f hf s r t v hs hr hdeg
 
+-- Mathlib v4.34: the rewrite takes longer to elaborate.
+set_option maxHeartbeats 1000000 in
 private theorem spec_transition {e : ℕ}
     (s r x : CoordinateRing W) (t v q : CoordinateRing V)
     (hs : f s = t) (hr : f r = v) (hxq : f x = q) (hdeg : r ∈ degree W e)
@@ -138,6 +140,8 @@ def coverMap : projectiveScheme V ⟶ projectiveScheme W :=
         chartι W (s i) (hs i) :=
   (chartCover V t ht hcover).ι_glueMorphisms _ _ i
 
+-- Mathlib v4.34: the statement takes longer to elaborate.
+set_option maxHeartbeats 800000 in
 @[reassoc] theorem coverMap_over
     (hbase : ∀ a : A, f (quotientMap W (MvPolynomial.C a)) =
       quotientMap V (MvPolynomial.C a)) :

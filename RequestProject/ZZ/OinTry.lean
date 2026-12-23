@@ -1,5 +1,6 @@
 import RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodModuleDescent
 import RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodAffineSections
+set_option backward.isDefEq.respectTransparency true
 
 /-! # Descent of compatible isomorphisms on the actual affine pullbacks -/
 
@@ -92,7 +93,6 @@ theorem refinement_fromSpec_preimage (i : V ⟶ U) :
     trivial
   exact hxV
 
-set_option maxHeartbeats 0 in
 theorem refinementIso_toTop (M : X.Modules) (s : Γ(M, U.toOpens)) :
     (refinementIso i M).hom.app ⊤
       (toTop (refinement i) ((Scheme.Modules.pullback U.2.fromSpec).obj M) ⊤
