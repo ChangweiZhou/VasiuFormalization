@@ -9,6 +9,8 @@ rev = "6b934b0b2183659763bd0716608b0d4dd9a81cb4"
 [[lean_lib]]
 name = "RequestProject"
 globs = ["RequestProject.+"]
+# Lake v4.37 warns on every non-`module` file importing Mathlib; those warnings filled the disk.
+allowNonModules = true
 # Migration aids for Lean v4.29+ (the same options Mathlib uses while porting):
 # rewrite/defeq checks keep the pre-v4.29 transparency behaviour.
 leanOptions = { backward.isDefEq.respectTransparency = false, backward.defeqAttrib.useBackward = true }
