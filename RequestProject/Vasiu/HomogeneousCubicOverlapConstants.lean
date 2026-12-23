@@ -14,9 +14,9 @@ theorem homogeneousCubicOverlapQuotient_constants
     homogeneousCubicOverlapQuotientRight F hF i j
       (homogeneousCubicChartConstants F hF j r) := by
   change Ideal.Quotient.mk (homogeneousCubicOverlapIdeal F hF i j)
-      (homogeneousCoordinateOverlapLeft i j (homogeneousCoordinateAwayConstants i r)) =
+      (homogeneousCoordinateOverlapLeft (R := R) i j (homogeneousCoordinateAwayConstants (R := R) i r)) =
     Ideal.Quotient.mk (homogeneousCubicOverlapIdeal F hF i j)
-      (homogeneousCoordinateOverlapRight i j (homogeneousCoordinateAwayConstants j r))
+      (homogeneousCoordinateOverlapRight (R := R) i j (homogeneousCoordinateAwayConstants (R := R) j r))
   congr 1
   simp only [homogeneousCoordinateOverlapLeft,homogeneousCoordinateOverlapRight,
     homogeneousCoordinateAwayConstants,RingHom.comp_apply,awayMap_fromZeroRingHom]
