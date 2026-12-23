@@ -2,6 +2,10 @@ import RequestProject.Vasiu.StandardModularFineLevelThreeComponentSplit
 import RequestProject.Vasiu.StandardModularFineLevelThreeUniversalProperty
 import Mathlib.RingTheory.Localization.Integral
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-!
 Explicit affine-line localization presentation of the first cyclotomic factor.
 The inverse maps identify the actual quotient, rather than merely a point or
