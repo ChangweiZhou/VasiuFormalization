@@ -123,6 +123,10 @@ theorem unitPair_zpow_continuous (n : ℤ) :
       simpa [unitPairUnit] using! (unitPairFirst_continuous p).pow n
   | negSucc n =>
       convert (unitPairSecond_continuous p).pow (n + 1) using 1
+      -- Mathlib v4.31: `convert` no longer closes the remaining definitional goal.
+      all_goals first
+        | with_unfolding_all rfl
+        | (funext z; with_unfolding_all rfl)
 
 theorem unitPairPoint_eval_continuous (x : LaurentPolynomial ℚ) :
     Continuous (fun z : UnitPairs p => unitPairPoint p z x) := by

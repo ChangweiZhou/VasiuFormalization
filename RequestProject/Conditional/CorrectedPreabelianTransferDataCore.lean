@@ -680,10 +680,11 @@ theorem genericBaseMap_compat
     genericBaseMap, ← Spec.map_comp, ← Spec.map_comp]
   congr 1
   ext x
+  -- Mathlib v4.31: compare the two algebra structures on the fraction fields first.
+  have h := (ReflexPrimeDatum.fractionRingHom_algebraMap D.targetPrime_liesOver x).symm
+  try simp only [atPrime_fractionRing_algebraMap_eq_v431'] at h ⊢
   simpa [CommRingCat.hom_comp, CommRingCat.hom_ofHom,
-    instAlgebraAtPrimeFractionRing] using
-    (ReflexPrimeDatum.fractionRingHom_algebraMap
-      D.targetPrime_liesOver x).symm
+    instAlgebraAtPrimeFractionRing] using! h
 
 /-- The reflex-prime extension as the existing base-change package: both its
 integral and generic scheme morphisms are constructed from the actual field
@@ -1251,12 +1252,15 @@ theorem coverAllLevelToBaseOverTargetPrime_isPullback
     (IsPullback.of_hasPullback D.baseModel.structureMorphism g)
   rw [D.coverAllLevelToBase_over]
   convert IsPullback.of_hasPullback D.coverAllLevel.structureMorphism g using 1
-  change D.coverAllLevelToBaseOverTargetPrime ≫
-      Limits.pullback.snd D.baseModel.structureMorphism
-        (Spec.map (CommRingCat.ofHom D.localizationHom)) =
-    Limits.pullback.snd D.coverAllLevel.structureMorphism
-      (Spec.map (CommRingCat.ofHom D.localizationHom))
-  simp only [coverAllLevelToBaseOverTargetPrime, Limits.pullback.lift_snd]
+  -- Mathlib v4.31: `convert` also leaves the (definitional) object equality.
+  all_goals first
+    | rfl
+    | (change D.coverAllLevelToBaseOverTargetPrime ≫
+          Limits.pullback.snd D.baseModel.structureMorphism
+            (Spec.map (CommRingCat.ofHom D.localizationHom)) =
+        Limits.pullback.snd D.coverAllLevel.structureMorphism
+          (Spec.map (CommRingCat.ofHom D.localizationHom))
+       simp only [coverAllLevelToBaseOverTargetPrime, Limits.pullback.lift_snd])
 
 theorem coverAllLevelToBaseOverTargetPrime_integral
     (D : CorrectedPreabelianTransferData p hp S Lb B) :

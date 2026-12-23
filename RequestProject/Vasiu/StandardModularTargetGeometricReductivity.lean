@@ -29,6 +29,8 @@ namespace StandardModularTargetGeometricReductivity
 open StandardModularGL2GeometricReductivity
 open StandardModularClosureGeometricReductivity
 
+
+
 noncomputable local instance integralGL2Hopf (p : ℕ) (hp : p.Prime) :
     HopfAlgebra (IntLocalizedAt p hp)
       (GeneralLinearCoordinate.Coordinate (Fin 2) (IntLocalizedAt p hp)) :=
@@ -122,7 +124,7 @@ theorem smooth_normal_unipotent_closedSubgroup_eq_trivial_via
         algebraMap K B (Coalgebra.counit (R := K) a) := by
     have h := congrArg (fun z : G.Points B => z a) hqOne
     simpa [q, u, AffineGroupHopf.Hom.pointsMap_apply,
-      AffineGroupHopf.Points.one_apply] using h
+      AffineGroupHopf.Points.one_apply] using! h
   have hIdeal : H.ideal.toIdeal =
       HopfIdeal.augmentationIdeal K G.Coord := by
     apply le_antisymm
@@ -249,10 +251,10 @@ theorem exactTarget_hasIntrinsicReductiveGeometricFibres
   constructor
   · have h := hunipotent.2 (Fin 2) A g hg rho
     simpa [rho, theta, e, AffineGroupHopf.Hom.pointsMap_comp,
-      targetPointsEquiv, MatrixIsUnipotent] using h
+      targetPointsEquiv, MatrixIsUnipotent] using! h
   · have h := hunipotent.1 A g hg chi
     simpa [chi, theta, e, AffineGroupHopf.Hom.pointsMap_comp,
-      targetPointsEquiv] using h
+      targetPointsEquiv] using! h
 
 end StandardModularTargetGeometricReductivity
 end VasiuICM

@@ -631,6 +631,11 @@ theorem standardModularCoverPrimeToPFiniteAdelicLevel_mapsTo_adjoint
   · have hAway := standardModularCoverPrimeToPPrincipalLevel_mapsTo_adjoint
       p hp c ⟨_, hg.2, rfl⟩
     convert hAway using 1
+    -- Mathlib v4.31: `convert` leaves the definitional membership comparison.
+    all_goals first
+      | rfl
+      | exact Iff.rfl
+      | with_unfolding_all exact Iff.rfl
 
 theorem toricTargetPrimeToPFiniteAdelicLevel_mapsTo_adjoint
     (p : ℕ) (hp : p.Prime) (c : ModularPrincipalLevelIndex p) :
