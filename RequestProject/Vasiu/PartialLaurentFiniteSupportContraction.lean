@@ -11,7 +11,7 @@ variable {N : ℕ} (R : Type u) [CommRing R]
 def partialLaurentTupleSupport {m : ℕ}
     (s : ∀ v : Fin m → Fin N, PartialLaurentRing N (tupleCoordinateSet v) R) :
     Finset (Fin N → ℤ) :=
-  Finset.univ.biUnion (fun v => (partialLaurentFullMap R (tupleCoordinateSet v) (s v)).support)
+  Finset.univ.biUnion (fun v => (partialLaurentFullMap R (tupleCoordinateSet v) (s v)).coeff.support)
 
 def partialLaurentInsertionCoefficient {m : ℕ}
     (s : ∀ v : Fin (m + 1) → Fin N, PartialLaurentRing N (tupleCoordinateSet v) R)
@@ -69,7 +69,7 @@ theorem exists_partialLaurent_finiteSupport_insertion {m : ℕ}
       apply he
       exact ⟨⟨e,(partialLaurentExponent_tuple_iff v e).mpr ha⟩,rfl⟩
     obtain ⟨b,hb⟩ := ht
-    refine ⟨b,fun e => ?_⟩
+    refine ⟨AddMonoidAlgebra.ofCoeff b,fun e => ?_⟩
     exact congrArg (fun z : (Fin N → ℤ) →₀ R => z e) hb
   choose b hb using hv
   exact ⟨b,fun e v => hb v e⟩
