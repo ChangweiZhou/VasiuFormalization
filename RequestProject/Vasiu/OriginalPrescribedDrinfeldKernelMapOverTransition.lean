@@ -17,8 +17,8 @@ open StandardModularIntegralLevelThree
 variable (R : Type) [CommRing R] {i j : UnitDrinfeldLevel R}
   (hij : i ≤ j) (hthree : 3 ∣ i.val)
   (D : OriginalPrescribedDrinfeldAlgebra R i) (E : OriginalPrescribedDrinfeldAlgebra R j)
-local instance : NeZero i.val := ⟨by have := i.two_le; omega⟩
-local instance : NeZero j.val := ⟨by have := j.two_le; omega⟩
+local instance : NeZero i.val := ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) i.two_le)⟩
+local instance : NeZero j.val := ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) j.two_le)⟩
 
 theorem originalReductionKernelMap_transition (C : drinfeldReductionKernel hij) :
     originalReductionKernelMap R hij hthree E C ≫

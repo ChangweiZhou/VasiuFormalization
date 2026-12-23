@@ -17,8 +17,10 @@ namespace VasiuICM.StandardModularUniversalProjectiveCurve
 open StandardModularIntegralLevelThree
 variable (R : Type) [CommRing R] {i j : UnitDrinfeldLevel R}
   (hij : i ≤ j) (hthree : 3 ∣ i.val) (E : OriginalPrescribedDrinfeldAlgebra R j)
-local instance : NeZero i.val := ⟨by have := i.two_le; omega⟩
-local instance : NeZero j.val := ⟨by have := j.two_le; omega⟩
+-- Lean 4.31: a tactic proof here would pull the unrelated section hypotheses into these
+-- local instances, so give the proofs as terms.
+local instance : NeZero i.val := ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) i.two_le)⟩
+local instance : NeZero j.val := ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) j.two_le)⟩
 
 include hthree in
 theorem originalReductionKernel_exists_selfMap (C : drinfeldReductionKernel hij) :
