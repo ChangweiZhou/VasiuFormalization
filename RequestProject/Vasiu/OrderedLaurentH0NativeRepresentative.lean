@@ -1,6 +1,9 @@
 import RequestProject.Vasiu.CochainZeroKernelRepresentative
 import RequestProject.Vasiu.OrderedLaurentCompletedNativeH0
 
+-- Mathlib v4.34: unification in this file takes longer.
+set_option maxHeartbeats 3000000
+
 /-! Actual native H0 kernel-model inclusions are the canonical native
 first-zero homology inclusions, before and after completion. -/
 noncomputable section
