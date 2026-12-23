@@ -131,6 +131,8 @@ theorem existsUnique_affineChartIso_of_originPreserving
   apply (cancel_mono (affineChartInclusion W')).mp
   exact hAff.trans (affineChartIsoOfOriginPreservingIso_inclusion W W' e hO).symm
 
+-- Mathlib v4.34: the rewrites here run away under the project-wide `respectTransparency := false`.
+set_option backward.isDefEq.respectTransparency true in
 /-- An isomorphism over the original coefficient base restricts over that same base. -/
 @[reassoc] theorem affineChartIsoOfOriginPreservingIso_over
     (e : projectiveScheme W ≅ projectiveScheme W')
