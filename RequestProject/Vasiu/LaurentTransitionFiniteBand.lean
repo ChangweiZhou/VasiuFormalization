@@ -9,9 +9,9 @@ namespace VasiuICM.LaurentDuality
 variable {K : Type u} [Field K] {ι : Type v} [Fintype ι] [DecidableEq ι]
 
  theorem matrix_coeff_upper_bound (H : Matrix ι ι (LaurentPolynomial K)) :
-    ∃ N : ℕ, 0 < N ∧ ∀ i j m, (N : ℤ) ≤ m → H i j m = 0 := by
+    ∃ N : ℕ, 0 < N ∧ ∀ i j m, (N : ℤ) ≤ m → (H i j).coeff m = 0 := by
   classical
-  let s : Finset ℤ := Finset.univ.biUnion fun i => Finset.univ.biUnion fun j => (H i j).support
+  let s : Finset ℤ := Finset.univ.biUnion fun i => Finset.univ.biUnion fun j => (H i j).coeff.support
   let N := s.sup Int.toNat + 1
   refine ⟨N,by omega,?_⟩
   intro i j m hm
@@ -24,18 +24,19 @@ variable {K : Type u} [Field K] {ι : Type v} [Fintype ι] [DecidableEq ι]
 
  theorem inverseTransition_monomial_is_inversePolynomial
     (H : Matrix ι ι (LaurentPolynomial K)) (N : ℕ)
-    (hN : ∀ i j m, (N : ℤ) ≤ m → H i j m = 0)
+    (hN : ∀ i j m, (N : ℤ) ≤ m → (H i j).coeff m = 0)
     (i : ι) (n : ℤ) (hn : n ≤ -(N : ℤ)) :
     ∃ p : ι → Polynomial K,
       inversePolynomialVector p = H.mulVec (monomialVector i n) := by
   apply inversePolynomialVector_of_nonpositive
   intro j m hm
-  change (H.mulVec (Pi.single i (LaurentPolynomial.T n)) j) m = 0
+  change (H.mulVec (Pi.single i (LaurentPolynomial.T n)) j).coeff m = 0
   rw [Matrix.mulVec_single]
-  change (show LaurentPolynomial K from H j i * LaurentPolynomial.T n) m = 0
-  have hc : (show LaurentPolynomial K from H j i * LaurentPolynomial.T n) m = H j i (m-n) := by
-    simpa only [LaurentPolynomial.T, mul_one, sub_eq_add_neg] using!
-      (AddMonoidAlgebra.mul_single_apply (H j i) (1 : K) n m)
+  change (show LaurentPolynomial K from H j i * LaurentPolynomial.T n).coeff m = 0
+  have hc : (show LaurentPolynomial K from H j i * LaurentPolynomial.T n).coeff m =
+      (H j i).coeff (m-n) := by
+    have := AddMonoidAlgebra.coeff_mul_single_add (H j i) (1 : K) n (m - n)
+    simpa only [LaurentPolynomial.T, mul_one, sub_add_cancel] using this
   rw [hc]
   exact hN j i (m-n) (by omega)
 

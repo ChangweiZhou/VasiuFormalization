@@ -20,9 +20,9 @@ open LaurentDuality
 theorem residuePair_eq_dot_coefficient {K : Type u} [Field K]
     {ι : Type v} [Fintype ι] [DecidableEq ι]
     (r v : ι → LaurentPolynomial K) :
-    residuePair r v = (dotProduct r v) (-1) := by
-  change (∑ i, (r i*v i) (-1)) = (∑ i, r i*v i) (-1)
-  exact (Finsupp.finset_sum_apply _ _ _).symm
+    residuePair r v = (dotProduct r v).coeff (-1) := by
+  change (∑ i, (r i*v i).coeff (-1)) = (∑ i, r i*v i).coeff (-1)
+  rw [AddMonoidAlgebra.coeff_sum, Finsupp.finset_sum_apply]
 
 theorem originalTraceResidue_eq_residuePair_of_coefficient
     (K : Type u) [Field K] {X : Scheme.{u}}

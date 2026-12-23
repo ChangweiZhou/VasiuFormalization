@@ -82,8 +82,8 @@ theorem span_sum_lifts_eq_top
       rw [hsupLeft, hsupRight]
     _ ≤ L := by
       rw [Ideal.sup_mul, Ideal.mul_sup, Ideal.mul_sup]
-      refine sup_le (sup_le Ideal.mul_le_right Ideal.mul_le_right)
-        (sup_le Ideal.mul_le_left ?_)
+      refine sup_le (sup_le Ideal.mul_le_left Ideal.mul_le_left)
+        (sup_le Ideal.mul_le_right ?_)
       exact Ideal.mul_le_inf.trans (by rw [hker]; exact bot_le)
 
 /-- A surjective ring map remains surjective after localizing away from an

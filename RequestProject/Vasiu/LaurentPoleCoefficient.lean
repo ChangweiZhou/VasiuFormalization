@@ -11,13 +11,11 @@ namespace VasiuICM
 lemma laurent_pole_residue (K : Type u) [Field K]
     (p : Polynomial K) (n : ℕ) (hn : 0 < n) :
     ((LaurentPolynomial.T (-(n : ℤ)) : LaurentPolynomial K) *
-      Polynomial.toLaurent p) (-1) = p.coeff (n - 1) := by
-  have hdegree : - -(n : ℤ) + (-1 : ℤ) = ((n - 1 : ℕ) : ℤ) := by omega
-  rw [LaurentPolynomial.T, AddMonoidAlgebra.single_mul_apply, one_mul, hdegree,
-    Polynomial.toLaurent_apply]
-  change (Finsupp.mapDomain (fun k : ℕ => (k : ℤ)) p.toFinsupp)
-    ((n - 1 : ℕ) : ℤ) = p.coeff (n - 1)
-  exact Finsupp.mapDomain_apply Int.ofNat_injective p.toFinsupp (n - 1)
+      Polynomial.toLaurent p).coeff (-1) = p.coeff (n - 1) := by
+  have hdegree : -(n : ℤ) + ((n - 1 : ℕ) : ℤ) = -1 := by omega
+  rw [← hdegree, LaurentPolynomial.T, AddMonoidAlgebra.coeff_single_mul_add, one_mul,
+    LaurentPolynomial.coeff_toLaurent]
+  exact Finsupp.mapDomain_apply_of_injective Nat.castEmbedding.injective _ (n - 1)
 
 namespace ProjectiveLine
 
