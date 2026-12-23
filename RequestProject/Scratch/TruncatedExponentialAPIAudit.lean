@@ -1,3 +1,4 @@
+import Mathlib.Algebra.Order.Antidiag.Prod
 import Mathlib
 
 /-!
@@ -26,8 +27,8 @@ truncated-exponential step of Proposition `prop:lie-recovery`, §3.2 of
 
 -- Additional APIs actually used by the formalization.
 #check Finset.antidiagonal
-#check Finset.antidiagonal.fst_le
-#check Finset.antidiagonal.snd_le
+#check Finset.HasAntidiagonal.antidiagonal.fst_le
+#check Finset.HasAntidiagonal.antidiagonal.snd_le
 #check Nat.exists_eq_add_of_le
 #check LinearEquiv.ofLinear
 #check IsUnit.unit_spec

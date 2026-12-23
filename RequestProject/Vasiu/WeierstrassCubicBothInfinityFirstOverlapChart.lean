@@ -31,7 +31,8 @@ def bothInfinityFirstZ : BothInfinityRing W :=
 
 abbrev BothInfinityFirstAffineRing := Localization.Away (bothInfinityFirstZ W)
 
-private instance bothInfinityFirstAffineRing_commRing : CommRing (BothInfinityFirstAffineRing W) :=
+-- Mathlib v4.34: public, so later files elaborate through the same instance (was private).
+instance bothInfinityFirstAffineRing_commRing : CommRing (BothInfinityFirstAffineRing W) :=
   inferInstanceAs (CommRing (Localization.Away (bothInfinityFirstZ W)))
 
 def bothInfinityFirstAffineMap : BothInfinityRing W →+* BothInfinityFirstAffineRing W :=
@@ -46,19 +47,21 @@ def bothInfinityFirstAffineFromPair : BothInfinityPairRing W →+* BothInfinityF
 def bothInfinityFirstAffineBase : A →+* BothInfinityFirstAffineRing W :=
   (bothInfinityFirstAffineFromD W).comp (bothInfinityDBase W)
 
-private instance bothInfinityFirstAffineRing_algebra : Algebra A (BothInfinityFirstAffineRing W) :=
+-- Mathlib v4.34: public, so later files elaborate through the same instance (was private).
+instance bothInfinityFirstAffineRing_algebra : Algebra A (BothInfinityFirstAffineRing W) :=
   (bothInfinityFirstAffineBase W).toAlgebra
 
-private instance (priority := 2000) bothInfinityFirstAffineRing_smul :
+instance (priority := 2000) bothInfinityFirstAffineRing_smul :
     SMul A (BothInfinityFirstAffineRing W) :=
   (bothInfinityFirstAffineRing_algebra W).toSMul
 
-private instance (priority := 2000) bothInfinityFirstAffineRing_module : Module A (BothInfinityFirstAffineRing W) :=
+instance (priority := 2000) bothInfinityFirstAffineRing_module : Module A (BothInfinityFirstAffineRing W) :=
   @Algebra.toModule A (BothInfinityFirstAffineRing W)
     (inferInstance : CommSemiring A) (inferInstance : Semiring (BothInfinityFirstAffineRing W))
     (bothInfinityFirstAffineRing_algebra W)
 
-private instance bothInfinityFirstAffineRing_selfTower :
+-- Mathlib v4.34: public, so later files elaborate through the same instance (was private).
+instance bothInfinityFirstAffineRing_selfTower :
     IsScalarTower A A (BothInfinityFirstAffineRing W) :=
   IsScalarTower.of_algebraMap_eq (R := A) (S := A)
     (A := BothInfinityFirstAffineRing W) (fun _ => rfl)

@@ -36,7 +36,8 @@ Not claimed: representability of the level-nine moduli functor over arbitrary ba
 noncomputable section
 
 set_option synthInstance.maxHeartbeats 400000
-set_option maxHeartbeats 1600000
+-- Mathlib v4.34: these proofs need more room again.
+set_option maxHeartbeats 6400000
 set_option linter.unusedSectionVars false
 
 attribute [local instance] MvPolynomial.algebraMvPolynomial

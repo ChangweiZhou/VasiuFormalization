@@ -43,7 +43,8 @@ open CyclotomicThreeSplit
 noncomputable section
 
 set_option synthInstance.maxHeartbeats 400000
-set_option maxHeartbeats 800000
+-- Mathlib v4.34: these proofs need more room again.
+set_option maxHeartbeats 4000000
 
 /-- The fine level-three base is a `ℚ(ζ₃)`-algebra: the tautological cube root of
 unity of `ℚ(ζ₃)` is sent to the universal pairing value `zeta`. -/
