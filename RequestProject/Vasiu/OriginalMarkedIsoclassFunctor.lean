@@ -20,9 +20,14 @@ variable (R0 : Type) [CommRing R0]
 
 def isoclassFunctor : CommAlgCat.{0} R0 ⥤ Type 1 where
   obj T := Isoclass T
-  map f := isoclassMap R0 f.hom
-  map_id T := funext (isoclassMap_id R0)
-  map_comp f g := funext (isoclassMap_comp R0 f.hom g.hom)
+  -- Mathlib v4.31: morphisms in `Type` are a structure, not bare functions.
+  map f := TypeCat.ofHom (isoclassMap R0 f.hom)
+  map_id T := by
+    ext q
+    exact isoclassMap_id R0 q
+  map_comp f g := by
+    ext q
+    exact isoclassMap_comp R0 f.hom g.hom q
 
 def coordinateAlgebraObject : CommAlgCat.{0} R0 := CommAlgCat.of R0 (CoordinateRing R0)
 
@@ -42,7 +47,7 @@ def isoclassRepresentableEquiv (T : CommAlgCat.{0} R0) :
 def isoclassFunctorRepresentable : isoclassFunctor R0 ≅ liftedCoordinateFunctor R0 :=
   NatIso.ofComponents (fun T => (isoclassRepresentableEquiv R0 T).toIso) (by
     intro T U f
-    funext q
+    ext q
     apply ULift.ext
     apply CommAlgCat.hom_ext
     exact isoclassEquiv_natural R0 f.hom q)
