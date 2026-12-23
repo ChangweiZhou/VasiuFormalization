@@ -1,5 +1,9 @@
 import RequestProject.Crystalline.AffineEffectiveDescent
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search on
+-- `S ⊗[R] Polynomial S` runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-!
 # From additive Čech `1`-cocycles to actual `G_a`-torsors, over an affine base
 
@@ -518,6 +522,8 @@ lemma torsorSchemeIsoOfCobound_hom_proj {a a' : S ⊗[R] S} (h : IsCocycle a)
     (torsorSchemeIsoOfCobound h h' b hb).hom ≫ torsorProj h = torsorProj h' := by
   simp only [torsorSchemeIsoOfCobound, torsorProj, FlatDescent.AlgebraDescentDatum.descendedHom,
     Functor.mapIso_hom, Scheme.Spec_map, ← Spec.map_comp]
+  -- Mathlib v4.34: `simp only` no longer unfolds the `mapIso` here.
+  try (show Spec.map _ ≫ _ = _; rw [← Spec.map_comp])
   congr 1
   refine CommRingCat.hom_ext (RingHom.ext fun r => ?_)
   exact (torsorAlgEquivOfCobound h h' b hb).symm.commutes r
