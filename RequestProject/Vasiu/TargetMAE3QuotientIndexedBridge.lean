@@ -479,7 +479,7 @@ noncomputable def ofQuotientIndexedCompatibleGenericFibre
     J
   · simpa [J, IntegralQuotientIndexedAE3Data.genericClosureData,
       IntegralQuotientIndexedAE3Data.descendedAmbientKernel,
-      HopfIdeal.kerOfSurjective_toIdeal] using
+      HopfIdeal.kerOfSurjective_toIdeal] using!
         (AffineGroupHopf.Hom.ker_baseChange_of_isClosedImmersion
           X.descendedToIntegralAmbient hAE ℚ).symm
   · have hbaseHodge :=
@@ -491,7 +491,7 @@ noncomputable def ofQuotientIndexedCompatibleGenericFibre
         (hodgeToAmbient.baseChange ℚ) genericComparison genericComparison_isIso
           genericComparison_compatible
     simpa [J, IntegralQuotientIndexedAE3Data.genericClosureData,
-      HopfIdeal.kerOfSurjective_toIdeal] using
+      HopfIdeal.kerOfSurjective_toIdeal] using!
         hbaseHodge.symm.trans hgenericKernel.symm
 
 /-- **R2A attachment from an AE.3 generic-fibre identification with the

@@ -41,7 +41,8 @@ variable {R : Type u} [CommRing R]
 theorem toAnthropicRelativeGroupLaw_identitySection :
     G.toAnthropicRelativeGroupLaw.identitySection = G.one := by
   change (1 : Over.mk (𝟙 (Spec (CommRingCat.of R))) ⟶ G.overObj).left = G.one
-  rw [G.one_over_left, Over.mk_hom]
+  rw [G.one_over_left]
+  -- Mathlib v4.31: `Over.mk_hom` no longer rewrites here; the identity is definitional.
   exact Category.id_comp
     (show Spec (CommRingCat.of R) ⟶ G.carrier from G.one)
 
