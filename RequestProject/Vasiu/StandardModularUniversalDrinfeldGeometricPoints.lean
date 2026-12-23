@@ -140,7 +140,7 @@ instance universalDrinfeldPackage_faithfullyFlat (i : UnitDrinfeldLevel R) :
 
 instance universalDrinfeldTower_obj_nonempty [Nontrivial (CoordinateRing R)]
     (i : UnitDrinfeldLevel R) : Nonempty ((universalDrinfeldTower R).obj i) := by
-  obtain ⟨x⟩ := inferInstanceAs (Nonempty (Spec (CommRingCat.of (CoordinateRing R))))
+  obtain ⟨x⟩ := (inferInstance : Nonempty (Spec (CommRingCat.of (CoordinateRing R))))
   obtain ⟨y, _⟩ := universalDrinfeldTower_struct_surjective R i x
   exact ⟨y⟩
 

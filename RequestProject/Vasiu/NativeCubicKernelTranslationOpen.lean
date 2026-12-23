@@ -3,6 +3,12 @@ import RequestProject.Vasiu.NativeKilledSectionTranslationInvariant
 import RequestProject.Vasiu.WeierstrassCubicFieldPointClassification
 import RequestProject.Vasiu.FiniteGeometricFieldSchemePoints
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! Translate the actual open identity chart in the SCHEME kernel.
 No reducedness or geometric point-cardinality inference is used. -/
 noncomputable section

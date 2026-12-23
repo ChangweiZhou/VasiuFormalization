@@ -23,7 +23,7 @@ private theorem exists_basis_of_variableChange_eq
   subst W'
   simpa only [projectiveVariableChangeIsoOfCurveEq, eqToIso_refl, Iso.trans_hom,
     Iso.refl_hom, Category.id_comp]
-    using exists_variableChange_basis_with_readback W C P Q hb
+    using! exists_variableChange_basis_with_readback W C P Q hb
 
 variable (R : Type u) [CommRing R] [IsDomain R] [IsDiscreteValuationRing R]
   [Invertible (2 : R)] [Invertible (3 : R)]

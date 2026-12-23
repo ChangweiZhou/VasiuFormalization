@@ -46,7 +46,7 @@ theorem intrinsicThreeBasis_exists_minimal_nodal_step
     intro hz
     have hn := (W.baseChange K).isUnit_Δ.ne_zero
     apply hn
-    rw [WeierstrassCurve.map_Δ, hz, map_zero]
+    erw [WeierstrassCurve.map_Δ]; rw [hz, map_zero]
   have hb0 : b ≠ 0 := by
     intro hz
     apply hW
@@ -57,7 +57,7 @@ theorem intrinsicThreeBasis_exists_minimal_nodal_step
   have hell : ((targetCurve a b).baseChange K).IsElliptic := by
     apply ((targetCurve a b).baseChange K).isElliptic_iff.mpr
     apply isUnit_iff_ne_zero.mpr
-    rw [WeierstrassCurve.map_Δ]
+    erw [WeierstrassCurve.map_Δ]
     intro hz
     apply ht0
     apply IsFractionRing.injective R K

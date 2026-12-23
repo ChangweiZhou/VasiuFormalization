@@ -37,7 +37,7 @@ theorem coefficientCarrierMap_commutativeSquare (P : MarkedPresentation A)
   subst Q
   simpa only [coefficientCarrierMap, coefficientFamilyIsoOfEq, coefficientFamilyIso,
     Iso.trans_hom, eqToIso_refl, Iso.refl_hom, Category.id_comp,
-    IsPullback.isoPullback_hom_fst, Category.assoc] using
+    IsPullback.isoPullback_hom_fst, Category.assoc] using!
     projectiveCoefficientMap_commutativeSquare P.curve q f g k hc hcurve
 
 end VasiuICM.StandardModularIntegralLevelThree.MarkedPresentation

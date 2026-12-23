@@ -20,7 +20,8 @@ lemma integralTangentChange_baseChange_curve_eq (W : WeierstrassCurve R)
     (x s y a b : R) (h : integralTangentChange x s y • W = sourceCurve a b) :
     (integralTangentChange x s y).map (algebraMap R K) • W.baseChange K =
       (sourceCurve a b).baseChange K := by
-  rw [map_variableChange, h]
+  erw [map_variableChange, h]
+  rfl
 
 lemma tangentNormalizedZeroEquation (a b : R) :
     ((sourceCurve a b).baseChange K).toAffine.Equation 0 0 := by

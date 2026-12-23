@@ -27,15 +27,15 @@ theorem exists_integralShort_minimal_higher_basis
         (projectiveCommGroupScheme ((C • W).baseChange K)).IsDrinfeldBasisOver m (𝟙 _) P' Q' ∧
         P'.val ≫ (projectiveVariableChangeIsoOfCurveEq (W.baseChange K)
           (C.map (algebraMap R K)) ((C • W).baseChange K)
-          (map_variableChange W (algebraMap R K) C)).hom = P.val ∧
+          (map_variableChange W C (algebraMap R K))).hom = P.val ∧
         Q'.val ≫ (projectiveVariableChangeIsoOfCurveEq (W.baseChange K)
           (C.map (algebraMap R K)) ((C • W).baseChange K)
-          (map_variableChange W (algebraMap R K) C)).hom = Q.val := by
+          (map_variableChange W C (algebraMap R K))).hom = Q.val := by
   letI : Invertible (2 : R) := h2.invertible
   letI : Invertible (3 : R) := h3.invertible
   let C := W.toShortNF
   have he : C.map (algebraMap R K) • W.baseChange K = (C • W).baseChange K :=
-    map_variableChange W (algebraMap R K) C
+    map_variableChange W C (algebraMap R K)
   letI : ((C • W).baseChange K).IsElliptic := by
     rw [← he]
     infer_instance

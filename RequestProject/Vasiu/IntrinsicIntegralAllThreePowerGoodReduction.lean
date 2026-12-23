@@ -26,7 +26,7 @@ theorem intrinsicIntegralAllThreePower_isGoodReduction
   letI := hshort
   letI := hmin
   letI := hell
-  have he := map_variableChange W (algebraMap R K) C
+  have he := map_variableChange W C (algebraMap R K)
   have hall : ∀ n : ℕ, ∃ A B : SchemeHomOver (𝟙 (Spec (CommRingCat.of K)))
       (projectiveCommGroupScheme ((C • W).baseChange K)).hom,
       (projectiveCommGroupScheme ((C • W).baseChange K)).IsDrinfeldBasisOver (3^n) (𝟙 _) A B := by
