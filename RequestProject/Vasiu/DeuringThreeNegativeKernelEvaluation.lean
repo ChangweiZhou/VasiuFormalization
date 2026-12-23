@@ -10,6 +10,11 @@ namespace VasiuICM.DeuringThreeCandidate
 open WeierstrassCubic WeierstrassCubicYChart
 variable {K : Type u} [Field K] (a b : K) [(sourceCurve a b).IsElliptic]
 
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
+
 include a in
 theorem source_b_ne_zero : b ≠ 0 :=
   isUnit_iff_ne_zero.mp (source_elliptic_units a b).1

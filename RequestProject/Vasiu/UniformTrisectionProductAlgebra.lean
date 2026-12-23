@@ -13,6 +13,11 @@ namespace VasiuICM.UniformTrisection.TowerLevel
 open CategoryTheory Limits WeierstrassCubic WeierstrassCubic.Tripling
 variable (L : TowerLevel)
 
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
+
 abbrev QFibreAlgebra := AffineMarkedFibreRing L.a1 L.a3 L.markedQx
 abbrev QFibreAfterPAlgebra := AffineMarkedFibreRing
   (algebraMap L.S L.T L.a1) (algebraMap L.S L.T L.a3) (algebraMap L.S L.T L.markedQx)
@@ -135,7 +140,7 @@ theorem qFibreToT2_y_next :
     have h := congrArg γ (fibreY_omega L.a1 L.a3 L.markedQx L.markedQy
       L.qLevel.discriminant_isUnit L.qLevel.markedP_ring_equation L.qLevel.markedP_D_isUnit)
     simpa only [γ, map_omegaPoly, map_psi3, map_mul, map_pow, qFibreToT2_base,
-      qFibreToT2_root] using h
+      qFibreToT2_root] using! h
   have hΩ : TripleFormula.omegaPoly (algebraMap L.S L.T2 L.a1)
       (algebraMap L.S L.T2 L.a3) L.qLiftPx L.qLiftPy =
         algebraMap L.S L.T2 L.markedQy * TripleFormula.psi3 (algebraMap L.S L.T2 L.a1)

@@ -77,19 +77,19 @@ local instance : DistribMulAction (TriplingYRing a1 a3) (TriplingYRing a1 a3) :=
     (TriplingYRing a1 a3)).toDistribMulAction
 
 def triplingYX : TriplingYRing a1 a3 :=
-  hx (algebraMap A _ a1) (algebraMap A _ a3)
+  hx ((algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a1) ((algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a3)
     (affineU (curve a1 a3)) 1 (affineV (curve a1 a3))
 
 def triplingYH : TriplingYRing a1 a3 :=
-  hy (algebraMap A _ a1) (algebraMap A _ a3)
+  hy ((algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a1) ((algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a3)
     (affineU (curve a1 a3)) 1 (affineV (curve a1 a3))
 
 def triplingYZ : TriplingYRing a1 a3 :=
-  hz (algebraMap A _ a1) (algebraMap A _ a3)
+  hz ((algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a1) ((algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a3)
     (affineU (curve a1 a3)) 1 (affineV (curve a1 a3))
 
 def triplingYQ : TriplingYRing a1 a3 :=
-  hzQuotient (algebraMap A _ a1) (algebraMap A _ a3)
+  hzQuotient ((algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a1) ((algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a3)
     (affineU (curve a1 a3)) (affineV (curve a1 a3))
 
 theorem triplingYZ_eq :
@@ -98,9 +98,9 @@ theorem triplingYZ_eq :
 
 /-- The source relation in the existing dehomogenized cubic quotient. -/
 theorem triplingY_relation :
-    affineV (curve a1 a3) + algebraMap A (TriplingYRing a1 a3) a1 *
+    affineV (curve a1 a3) + (algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a1 *
         affineU (curve a1 a3) * affineV (curve a1 a3) +
-      algebraMap A (TriplingYRing a1 a3) a3 * affineV (curve a1 a3) ^ 2 =
+      (algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a3 * affineV (curve a1 a3) ^ 2 =
         affineU (curve a1 a3) ^ 3 := by
   have h : yQuotientMap (curve a1 a3) (yPolynomial (curve a1 a3)) = 0 :=
     Ideal.Quotient.eq_zero_iff_mem.mpr (Ideal.subset_span (Set.mem_singleton _))
@@ -117,7 +117,7 @@ theorem triplingY_relation :
 /-- Maps out of the actual chart ring are determined by coefficients and u,v. -/
 theorem triplingY_ringHom_ext {S : Type*} [CommRing S]
     {f g : TriplingYRing a1 a3 →+* S}
-    (hc : f.comp (algebraMap A _) = g.comp (algebraMap A _))
+    (hc : f.comp (algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) = g.comp (algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3))
     (hu : f (affineU (curve a1 a3)) = g (affineU (curve a1 a3)))
     (hv : f (affineV (curve a1 a3)) = g (affineV (curve a1 a3))) : f = g := by
   apply Ideal.Quotient.ringHom_ext
@@ -155,7 +155,7 @@ private theorem cube_zero_of_v_zero {S : Type*} [CommRing S]
 theorem triplingYQ_isUnit_of_v_zero {S : Type*} [CommRing S]
     (h3 : IsUnit (3 : A)) (f : TriplingYRing a1 a3 →+* S)
     (hv : f (affineV (curve a1 a3)) = 0) : IsUnit (f (triplingYQ a1 a3)) := by
-  let b := f (algebraMap A (TriplingYRing a1 a3) a1)
+  let b := f ((algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a1)
   let t := f (affineU (curve a1 a3))
   have ht : t ^ 3 = 0 := cube_zero_of_v_zero a1 a3 f hv
   have hn : IsNilpotent (t * (4 * b + 7 * b ^ 2 * t)) := by
@@ -180,7 +180,7 @@ theorem triplingYU_zero_of_X_V_zero {S : Type*} [CommRing S]
     (hv : f (affineV (curve a1 a3)) = 0) (hx : f (triplingYX a1 a3) = 0) :
     f (affineU (curve a1 a3)) = 0 := by
   have hn : IsNilpotent
-      (4 * f (algebraMap A (TriplingYRing a1 a3) a1) *
+      (4 * f ((algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a1) *
         f (affineU (curve a1 a3))) := by
     refine ⟨3, ?_⟩
     rw [mul_pow, cube_zero_of_v_zero a1 a3 f hv, mul_zero]
@@ -188,7 +188,7 @@ theorem triplingYU_zero_of_X_V_zero {S : Type*} [CommRing S]
     simpa only [RingHom.comp_apply, map_ofNat] using!
       h3.map (f.comp (algebraMap A (TriplingYRing a1 a3)))
   have he : 3 * f (affineU (curve a1 a3)) *
-      (4 * f (algebraMap A (TriplingYRing a1 a3) a1) *
+      (4 * f ((algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a1) *
         f (affineU (curve a1 a3)) + 1) = 0 := by
     simpa only [triplingYX, map_hx, map_one, hv, hx_at_z_zero, one_pow, mul_one]
       using hx

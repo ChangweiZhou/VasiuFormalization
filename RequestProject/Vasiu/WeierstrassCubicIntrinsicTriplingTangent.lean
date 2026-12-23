@@ -7,6 +7,11 @@ namespace VasiuICM.WeierstrassCubic
 open scoped TensorProduct
 universe u
 variable {A : Type u} [CommRing A] (a1 a3 : A)
+
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
 local notation "W₃" => (WeierstrassCurve.mk a1 0 a3 0 0)
 local notation "j₃" => triplingComparisonMap a1 a3
 local notation "L₃" => TriplingComparisonRing a1 a3

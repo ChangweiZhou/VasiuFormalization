@@ -15,6 +15,11 @@ open AlgebraicGeometry CategoryTheory WeierstrassCubicYChart
 universe u
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
+
 theorem bothInfinityFirstAffineToMixed_coordinates (i : Fin 3) :
     bothInfinityFirstAffineToMixed W (inputInfinityCoordinates W i) =
       InputInfinityAlgebra.coordinates (W.map (bothInfinityFirstAffineBase W))
@@ -31,7 +36,7 @@ theorem bothInfinityFirstAffineToMixed_coordinates (i : Fin 3) :
     (bothInfinityFirstAffineToMixed W) i
   simpa only [WeierstrassCurve.map_map,hb,bothInfinityFirstAffineToMixed_left,
     bothInfinityFirstAffineToMixed_right,bothInfinityFirstAffineSecond_X,
-    bothInfinityFirstAffineSecond_Y] using h
+    bothInfinityFirstAffineSecond_Y] using! h
 
 variable {K : Type u} [CommRing K]
 

@@ -6,6 +6,11 @@ calculation on the native source ring, not an assumed global kernel cover. -/
 namespace VasiuICM.DeuringThreeCandidate
 variable {F : Type*} [Field F]
 
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
+
 theorem originH_ne_zero_of_u_zero (a b u v : F)
     (hs : v * originG a b u v = u ^ 3) (hu : u = 0) : originH a b u v ≠ 0 := by
   subst u
