@@ -9,9 +9,9 @@ lemma origin_stalk_maximalIdeal_at (K : Type u) [Field K]
     (y : P1Proj K) (hy : y = origin K)
     (hx : y ∈ Proj.basicOpen (P1Grading K) (Xc 0)) :
     IsLocalRing.maximalIdeal ((P1Proj K).presheaf.stalk y) =
-      Ideal.span {(P1Proj K).presheaf.germ
+      Ideal.span {((P1Proj K).presheaf.germ
         (Proj.basicOpen (P1Grading K) (Xc 0)) y hx
-        (Proj.awayToSection (P1Grading K) (Xc 0) (chartVar 0 1))} := by
+        (Proj.awayToSection (P1Grading K) (Xc 0) (chartVar 0 1)))} := by
   subst y
   exact origin_stalk_maximalIdeal K
 

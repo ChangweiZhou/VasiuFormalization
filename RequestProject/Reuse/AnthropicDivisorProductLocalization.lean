@@ -183,9 +183,9 @@ theorem localized_kernel_span_of_chart
       (Algebra.linearMap
         Γ((D.I * E.I).subscheme, ((D.I * E.I).subschemeι ≫ pullback.snd c t) ⁻¹ᵁ U.1)
         Γ((D.I * E.I).subscheme, (D.I * E.I).subscheme.basicOpen h)) =
-      Ideal.span {((D.I * E.I).subscheme.presheaf.map (eqToHom hDh.symm).op).hom
+      Ideal.span {(((D.I * E.I).subscheme.presheaf.map (eqToHom hDh.symm).op).hom
         (((D.I * E.I).subschemeObjIso Wt).inv.hom
-          (Ideal.Quotient.mk ((D.I * E.I).ideal Wt) gt))} := by
+          (Ideal.Quotient.mk ((D.I * E.I).ideal Wt) gt)))} := by
   let VD : (D.I * E.I).subscheme.affineOpens :=
     ⟨((D.I * E.I).subschemeι ≫ pullback.snd c t) ⁻¹ᵁ U.1,
       U.2.preimage ((D.I * E.I).subschemeι ≫ pullback.snd c t)⟩
@@ -329,8 +329,8 @@ theorem localized_principal_middle (W : (pullback c t).affineOpens)
     exact inf_eq_right.mpr hhle
 
   have hkerWt : D.I.ideal ((pullback c t).affineBasicOpen htil) =
-      Ideal.span {((pullback c t).presheaf.map (homOfLE
-        ((pullback c t).basicOpen_le htil)).op).hom g} := by
+      Ideal.span {(((pullback c t).presheaf.map (homOfLE
+        ((pullback c t).basicOpen_le htil)).op).hom g)} := by
     rw [← D.I.map_ideal_basicOpen W htil, hgspan, Ideal.map_span,
       Set.image_singleton]
 

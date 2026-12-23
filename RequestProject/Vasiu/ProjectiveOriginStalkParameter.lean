@@ -21,9 +21,9 @@ lemma origin_mem_zeroChart (K : Type u) [Field K] :
 parameter, generates the maximal ideal of the actual P¹ stalk at [1:0]. -/
 theorem origin_stalk_maximalIdeal (K : Type u) [Field K] :
     IsLocalRing.maximalIdeal ((P1Proj K).presheaf.stalk (origin K)) =
-      Ideal.span {(P1Proj K).presheaf.germ
+      Ideal.span {((P1Proj K).presheaf.germ
         (Proj.basicOpen (P1Grading K) (Xc 0)) (origin K) (origin_mem_zeroChart K)
-        (Proj.awayToSection (P1Grading K) (Xc 0) (chartVar 0 1))} := by
+        (Proj.awayToSection (P1Grading K) (Xc 0) (chartVar 0 1)))} := by
   let U := Proj.basicOpen (P1Grading K) (Xc 0)
   let hU : IsAffineOpen U := Proj.isAffineOpen_basicOpen _ _ (Xc_mem 0) one_pos
   let x := origin K
