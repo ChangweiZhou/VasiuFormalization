@@ -38,7 +38,8 @@ theorem partialLaurent_top_residual_generators
     rw [hb] at hne
     exact partialLaurentInsertionCoefficient_weight_of_ne_zero R s n hs e.val w hne
   let a : (Fin (m + 1) → ℤ) →₀ R :=
-    (partialLaurentFullMap R (tupleCoordinateSet id) (s id)).filter (fun e => ∀ i, e i < 0)
+    -- Mathlib v4.34: Laurent rings are a structure; filter their coefficients.
+    (partialLaurentFullMap R (tupleCoordinateSet id) (s id)).coeff.filter (fun e => ∀ i, e i < 0)
   have ha : a ∈ negativeLaurentWeightModule R (m + 1) n := by
     intro e he
     have hne : a e ≠ 0 := Finsupp.mem_support_iff.mp he
