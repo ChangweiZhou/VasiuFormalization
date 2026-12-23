@@ -38,7 +38,8 @@ theorem positiveDiagonalPeriodDerivativeTrace_identity
       (periodPair (positiveDiagonalPeriodHodge J d hd)).weierstrassP ((d:ℂ)*w))
       ((d:ℂ)^3 * (periodPair (positiveDiagonalPeriodHodge J d hd)).derivWeierstrassP ((d:ℂ)*z)) z := by
     convert (ht.comp z ((hasDerivAt_id z).const_mul (d:ℂ))).const_mul ((d:ℂ)^2) using 1 <;>
-      simp only [PeriodPair.deriv_weierstrassP, mul_one] <;> ring
+      -- Mathlib v4.31: `convert` also leaves instance goals, closed by `rfl`.
+      (try simp only [PeriodPair.deriv_weierstrassP, mul_one]) <;> first | rfl | ring
   have hf : positiveDiagonalPeriodTrace J d = fun w : ℂ => (d:ℂ)^2 *
       (periodPair (positiveDiagonalPeriodHodge J d hd)).weierstrassP ((d:ℂ)*w) :=
     funext (positiveDiagonalPeriodTrace_identity J d hd)

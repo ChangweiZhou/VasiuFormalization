@@ -48,7 +48,13 @@ theorem universalDeligneMatrix_span :
   ext i j
   fin_cases i <;> fin_cases j <;>
     simp [Matrix.add_apply, Matrix.smul_apply, Matrix.map_apply,
-      complexUnitsToGL2, complexImaginaryUnit, complexMultiplicationMatrix, hs.1, hs.2]
+      complexUnitsToGL2, complexImaginaryUnit, complexMultiplicationMatrix, hs.1, hs.2] <;>
+    -- Mathlib v4.31: `simp` leaves `algebraMap ℝ D 0` and `algebraMap ℝ D 1` unreduced.
+    (try erw [(algebraMap ℝ D).map_zero]) <;>
+    (try erw [(algebraMap ℝ D).map_neg]) <;>
+    (try erw [(algebraMap ℝ D).map_one]) <;>
+    first | rfl | exact mul_zero _ | exact zero_mul _ | exact mul_one _ |
+      exact one_mul _ | (rw [mul_zero]) | (rw [mul_one]) | (erw [mul_zero]) | (erw [mul_one]) | (erw [mul_neg, mul_one]) | ring
 
 theorem hodgeUniversalMatrix_span (J : HodgeDomain) :
     (hodgeUniversalRealGL2 J : Matrix (Fin 2) (Fin 2) D) =
