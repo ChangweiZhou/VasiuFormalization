@@ -21,7 +21,7 @@ theorem awayOriginalRationalStageMap_scheme_naturality
   have h := congrArg Spec.map ((awayOriginalRationalPrescribedDiagramMap p hp).naturality f.unop)
   simpa only [Spec.map_comp, awayOriginalRationalPrescribedDiagramMap_spec,
     awayRationalPrescribedSchemeDiagram, originalPrescribedDrinfeldDiagram,
-    Functor.comp_map, Functor.op_map] using h.symm
+    Functor.comp_map, Functor.op_map] using! h.symm
 
 /-- Every component is the produced original/rational cartesian iso, over the
 same rational coefficient scheme. Naturality is the actual transition theorem. -/

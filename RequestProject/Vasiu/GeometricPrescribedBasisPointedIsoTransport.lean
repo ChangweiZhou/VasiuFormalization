@@ -58,7 +58,7 @@ theorem exists_geometric_prescribedBasis_of_pointedNativeIso
     rw [CommGroupSchemeOver.native_nsmul_val,Category.assoc,
       A.pointedMorphism_mulByN H e.hom he' hp,← Category.assoc,hu]
     have hh := congrArg (fun f : Over.mk (𝟙 (Spec (CommRingCat.of K))) ⟶ H.overObj => f.left) hU
-    dsimp only at hh
+    try dsimp only at hh
     rw [H.section_pow_left] at hh
     exact hh
   · apply Subtype.ext
@@ -66,7 +66,7 @@ theorem exists_geometric_prescribedBasis_of_pointedNativeIso
     rw [CommGroupSchemeOver.native_nsmul_val,Category.assoc,
       A.pointedMorphism_mulByN H e.hom he' hp,← Category.assoc,hv]
     have hh := congrArg (fun f : Over.mk (𝟙 (Spec (CommRingCat.of K))) ⟶ H.overObj => f.left) hV
-    dsimp only at hh
+    try dsimp only at hh
     rw [H.section_pow_left] at hh
     exact hh
 
