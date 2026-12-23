@@ -5,7 +5,7 @@ import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Cases
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.LinearCombinationPrime
+import Mathlib.Tactic.LinearCombination
 import RequestProject.Verified.SectionedQuadraticNormalization
 import RequestProject.Verified.KummerEtale
 
@@ -226,7 +226,7 @@ theorem one_e_linearIndependent
     rw [ map_div₀, map_neg, div_eq_iff ];
     · apply_fun algebraMap E ( FractionRing E ) at hab;
       simp_all +decide [ mul_comm, ← IsScalarTower.algebraMap_apply ];
-      linear_combination' -hab;
+      linear_combination -hab;
     · simp +decide [ hb, IsFractionRing.to_map_eq_zero_iff ]
 
 /-
@@ -369,7 +369,7 @@ theorem minpoly_frac_eq_quad
     constructor;
     · rw [ Polynomial.isUnit_iff ];
       rintro ⟨ r, hr, hr' ⟩;
-      replace hr' := congr_arg ( fun p => Polynomial.coeff p 2 ) hr'; simp_all +decide [ Polynomial.coeff_eq_zero_of_natDegree_lt ] ;
+      replace hr' := congr_arg ( fun p => AddMonoidAlgebra.coeff p 2 ) hr'; simp_all +decide [ Polynomial.coeff_eq_zero_of_natDegree_lt ] ;
     · intro p q hpq
       have h_deg : p.degree + q.degree = 2 := by
         rw [ ← Polynomial.degree_mul, ← hpq, Polynomial.degree_add_C ] <;> rw [ Polynomial.degree_sub_eq_left_of_degree_lt ] <;> norm_num; all_goals exact lt_of_le_of_lt ( add_le_add_three ( Polynomial.degree_C_le ) ( Polynomial.degree_C_le ) le_rfl ) ( by norm_num );
@@ -435,7 +435,7 @@ theorem coords_mem_range
         exact h_a ▸ h_coeff.1;
       obtain ⟨ s, hs ⟩ := hTwo.exists_left_inv; use -s * ra; simp +decide [ *, mul_assoc, mul_left_comm ] ;
       replace hs := congr_arg ( algebraMap R ( FractionRing R ) ) hs; simp_all +decide [ mul_assoc, mul_comm, mul_left_comm ] ;
-      erw [ map_ofNat ] at hs; linear_combination' hs * a;
+      erw [ map_ofNat ] at hs; linear_combination hs * a;
     have h_b : ∃ rb : R, algebraMap R (FractionRing R) rb = b := by
       have h_b_sq : ∃ rb : R, algebraMap R (FractionRing R) rb = b ^ 2 := by
         have h_b_sq : ∃ rb : R, algebraMap R (FractionRing R) rb = a ^ 2 - b ^ 2 * algebraMap R (FractionRing R) (u : R) := by

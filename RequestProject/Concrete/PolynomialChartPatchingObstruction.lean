@@ -61,7 +61,7 @@ theorem zxInfDvd (p : ℤ[X]) (hp : p ∈ I₀ ⊓ I₁) : (4 : ℤ) ∣ p.eval 
   have hc : p.coeff 0 = 0 := Polynomial.X_dvd_iff.mp (Ideal.mem_span_singleton.mp hX)
   have hk0 : k.coeff 0 = 0 := by
     have h2k : (2 : ℤ) * k.coeff 0 = 0 := by
-      have := congrArg (fun q => Polynomial.coeff q 0) hk
+      have := congrArg (fun q => AddMonoidAlgebra.coeff q 0) hk
       simpa [hc] using! this.symm
     omega
   obtain ⟨m, hm⟩ := Polynomial.X_dvd_iff.mpr hk0
