@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.WeierstrassCubicFieldPointClassification
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! # A section disjoint from the original origin has affine coordinates
 
 The actual Y/Z cover proves that every point outside the affine chart lies
@@ -14,6 +20,11 @@ open AlgebraicGeometry CategoryTheory NeronModelInfra WeierstrassCubicYChart
 
 universe u
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
+
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
 
 private theorem yMap_U_zero_of_V_zero {B : Type u} [CommRing B] [IsDomain B]
     (f : YAffineRing W →+* B) (hv : f (affineV W) = 0) : f (affineU W) = 0 := by

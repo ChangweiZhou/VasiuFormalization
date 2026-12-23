@@ -35,7 +35,7 @@ theorem intrinsicThreeBasis_exists_four_affine_roots
       yOriginSection W := by
     change (G.toAnthropicRelativeGroupLaw.linCombOver (𝟙 _) P Q 0 0).val = _
     simpa only [RelativeGroupLaw.linCombOver, RelativeGroupLaw.nsmul_zero,
-      RelativeGroupLaw.one_mul] using (show G.one = yOriginSection W from rfl)
+      RelativeGroupLaw.one_mul] using! (show G.one = yOriginSection W from rfl)
   have hi0 : ∀ k : Fin 4, threeFourIndex k false ≠ (0 : Fin 9) := by decide
   have hi : Function.Injective (fun k : Fin 4 => threeFourIndex k false) := by decide
   have hin : ∀ k l : Fin 4, threeFourIndex k false ≠ threeFourIndex l true := by decide

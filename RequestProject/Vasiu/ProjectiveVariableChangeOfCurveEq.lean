@@ -19,14 +19,14 @@ def projectiveVariableChangeIsoOfCurveEq : projectiveScheme W' ≅ projectiveSch
       structureMorphism W' := by
   subst W'
   simpa only [projectiveVariableChangeIsoOfCurveEq, eqToIso_refl, Iso.trans_hom,
-    Iso.refl_hom, Category.id_comp] using projectiveVariableChange_over W v
+    Iso.refl_hom, Category.id_comp] using! projectiveVariableChange_over W v
 
 @[reassoc] theorem projectiveVariableChangeIsoOfCurveEq_origin [W.IsElliptic] :
     yOriginSection W' ≫ (projectiveVariableChangeIsoOfCurveEq W v W' h).hom =
       yOriginSection W := by
   subst W'
   simpa only [projectiveVariableChangeIsoOfCurveEq, eqToIso_refl, Iso.trans_hom,
-    Iso.refl_hom, Category.id_comp] using projectiveVariableChange_origin_of_addition W v
+    Iso.refl_hom, Category.id_comp] using! projectiveVariableChange_origin_of_addition W v
 
 @[reassoc] theorem projectiveVariableChangeIsoOfCurveEq_section
     (f : AffineCoordinateRing W' →ₐ[A] A) (g : AffineCoordinateRing W →ₐ[A] A)
@@ -37,7 +37,7 @@ def projectiveVariableChangeIsoOfCurveEq : projectiveScheme W' ≅ projectiveSch
       affineAlgSection W g := by
   subst W'
   simpa only [projectiveVariableChangeIsoOfCurveEq, eqToIso_refl, Iso.trans_hom,
-    Iso.refl_hom, Category.id_comp] using
+    Iso.refl_hom, Category.id_comp] using!
     affineAlgSection_projectiveVariableChange_of_coordinates W v f g hx hy
 
 end VasiuICM.WeierstrassCubic

@@ -45,7 +45,7 @@ theorem cyclicBasisTranslation_zero :
       (F (Multiplicative.ofAdd (b,0))))
   rw [hm] at hh
   simpa only [cyclicBasisTranslation, sectionTranslationIso,
-    schemeHomOverToOverHom_overHomToSchemeHomOver] using hh
+    schemeHomOverToOverHom_overHomToSchemeHomOver] using! hh
 
 def cyclicBasisTranslationAction : Multiplicative (ZMod n) →* Aut G.carrier where
   toFun c := G.cyclicBasisTranslation n P Q hP hQ c.toAdd

@@ -52,7 +52,7 @@ theorem coefficientDrinfeldLevelHom_marking
   have hr := congrArg AlgHom.toRingHom hc
   simpa only [AlgHom.toRingHom_eq_coe, AlgHom.comp_toRingHom,
     coefficientDrinfeldTestAlgHom_toRingHom, Algebra.toRingHom_ofId,
-    RingHom.id_comp] using hr
+    RingHom.id_comp] using! hr
 
 @[reassoc] theorem drinfeldBasisSection_coefficient
     (b : (projectiveCommGroupScheme W).DrinfeldPoints (R := A) n A) :

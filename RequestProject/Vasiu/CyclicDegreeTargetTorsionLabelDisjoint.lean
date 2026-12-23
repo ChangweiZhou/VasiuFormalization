@@ -26,7 +26,7 @@ local notation "S" => Spec (CommRingCat.of R)
   have he := congrArg (fun q : Over.mk (𝟙 S) ⟶ H.overObj => q.left)
     (G.cyclicDegreeTargetSourceSection_image H φ d N A B z)
   simpa only [RelativeGroupLaw.basisTupleOver, DrinfeldIndex.pairEquiv_val_div,
-    DrinfeldIndex.pairEquiv_val_mod] using he
+    DrinfeldIndex.pairEquiv_val_mod] using! he
 
  theorem cyclicDegreeTargetTorsionLabels_disjoint
     [IsSeparated G.hom] [SmoothOfRelativeDimension 1 G.hom]

@@ -35,7 +35,7 @@ theorem affinePointToSection_mulByN (n : ℕ) (P : W.toAffine.Point) :
       (affinePointToSection W (n • P)).1 := by
   have h := congrArg (fun p : Over.mk (𝟙 S) ⟶ (G).overObj => p.left)
     ((G).toAnthropicRelativeGroupLaw_nsmul (𝟙 S) n (affinePointToSection W P))
-  dsimp only at h
+  try dsimp only at h
   rw [(G).section_pow_left] at h
   exact h.symm.trans (congrArg Subtype.val (affinePointToSection_nsmul W n P))
 

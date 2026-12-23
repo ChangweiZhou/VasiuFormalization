@@ -50,7 +50,7 @@ def coefficientProjectSection (s : SchemeHomOver t (structureMorphism Q.curve)) 
         (P.coefficientProjectSection f Q h t s) (P.coefficientProjectSection f Q h t u) := by
   subst Q
   simpa [coefficientProjectSection, coefficientCarrierMap, coefficientFamilyIsoOfEq,
-    coefficientFamilyIso, coefficientSectionOver] using
+    coefficientFamilyIso, coefficientSectionOver] using!
     isDrinfeldBasisOver_projectiveCoefficient_iff P.curve f t n s u
 
  theorem coefficientProjectSection_nsmul (n : ℕ)
@@ -62,7 +62,7 @@ def coefficientProjectSection (s : SchemeHomOver t (structureMorphism Q.curve)) 
         (P.coefficientProjectSection f Q h t s)).val := by
   subst Q
   simpa [coefficientProjectSection, coefficientCarrierMap, coefficientFamilyIsoOfEq,
-    coefficientFamilyIso, coefficientSectionOver] using
+    coefficientFamilyIso, coefficientSectionOver] using!
     congrArg Subtype.val (coefficientSectionOver_nsmul P.curve f t n s)
 end VasiuICM.StandardModularIntegralLevelThree.MarkedPresentation
 #print axioms VasiuICM.StandardModularIntegralLevelThree.MarkedPresentation.coefficientProjectSection_basis_iff

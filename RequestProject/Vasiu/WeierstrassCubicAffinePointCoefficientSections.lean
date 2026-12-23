@@ -134,7 +134,7 @@ theorem affinePoint_nsmul_eq_zero_of_original_section
   apply Subtype.ext
   have hm := congrArg (fun q : Over.mk t ⟶ G.overObj => q.left)
     (G.toAnthropicRelativeGroupLaw_nsmul t n (affinePointToOriginalSection W f P))
-  dsimp only at hm
+  try dsimp only at hm
   rw [G.section_pow_left] at hm
   change (G.toAnthropicRelativeGroupLaw.nsmul t n (affinePointToOriginalSection W f P)).1 =
     (affinePointToOriginalSection W f P).1 ≫ G.mulByN n at hm
