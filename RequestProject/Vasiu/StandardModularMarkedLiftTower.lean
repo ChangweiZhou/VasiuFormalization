@@ -69,7 +69,7 @@ coefficient maps retained explicitly. -/
   have h := congrArg (fun f => f ≫ Spec.map (CommRingCat.ofHom
     (algebraMap R (StandardModularIntegralLevelThree.CoordinateRing R))))
     (towerMarkedLiftSchemeIso_over_moduliBase R n)
-  dsimp only at h
+  try dsimp only at h
   rw [← Spec.map_comp] at h
   simpa only [Category.assoc] using! h
 

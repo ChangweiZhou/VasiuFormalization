@@ -34,7 +34,7 @@ theorem imaginary_eval_hodgeUniversal (J : HodgeDomain) (i j : Fin 2) :
   rw [hodgeUniversalAmbientPullback_entry]
   have hm := congrArg (fun M : Matrix (Fin 2) (Fin 2) DeligneTorus.affineGroup.Coord => M i j)
     (hodgeUniversalMatrix_span J)
-  dsimp only at hm
+  try dsimp only at hm
   rw [hm]
   simp only [Matrix.add_apply, Matrix.smul_apply, Matrix.map_apply, smul_eq_mul]
   change (AffineGroupHopf.Points.toAlgHom DeligneTorus.imaginaryRealPoint)
