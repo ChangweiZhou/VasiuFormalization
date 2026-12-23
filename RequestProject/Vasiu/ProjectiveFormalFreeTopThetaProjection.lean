@@ -2,6 +2,9 @@ import RequestProject.Vasiu.ProjectiveFormalFreeTopOpcyclesCoordinates
 import RequestProject.Vasiu.CoefficientTensorCompletionExact
 import RequestProject.Vasiu.ProjectiveFormalFreeTopCompletionPureClass
 
+-- Mathlib v4.34: the homology naturality squares here unify much more slowly.
+set_option maxHeartbeats 30000000
+
 /-! Actual tensor-to-completion top-class projection, using the native
 flat tensor homology isomorphism and literal quotient classes. -/
 noncomputable section
