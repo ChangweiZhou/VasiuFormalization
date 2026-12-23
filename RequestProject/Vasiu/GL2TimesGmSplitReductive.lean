@@ -732,8 +732,9 @@ theorem upperRoot_weight :
     rw [AffineGroupHopf.fst_apply, AffineGroupHopf.snd_apply,
       Algebra.TensorProduct.tmul_mul_tmul, mul_one, one_mul]
   rw [hab, map_mul, map_mul]
-  exact congrArg₂ (fun x y => x * y)
-    (upperRoot_weight_fst (R := R) a) (upperRoot_weight_snd (R := R) b)
+  -- Mathlib v4.34: rewrite the two factors instead of elaborating `congrArg₂`.
+  erw [upperRoot_weight_fst (R := R) a, upperRoot_weight_snd (R := R) b]
+  rfl
 
 theorem lowerRoot_weight :
     AffineGroupHopf.torusConjugationMap (torusEmb (R := R)) lowerRoot =
@@ -746,8 +747,9 @@ theorem lowerRoot_weight :
     rw [AffineGroupHopf.fst_apply, AffineGroupHopf.snd_apply,
       Algebra.TensorProduct.tmul_mul_tmul, mul_one, one_mul]
   rw [hab, map_mul, map_mul]
-  exact congrArg₂ (fun x y => x * y)
-    (lowerRoot_weight_fst (R := R) a) (lowerRoot_weight_snd (R := R) b)
+  -- Mathlib v4.34: rewrite the two factors instead of elaborating `congrArg₂`.
+  erw [lowerRoot_weight_fst (R := R) a, lowerRoot_weight_snd (R := R) b]
+  rfl
 
 theorem sum_smul_counit
     {A : Type u} [CommRing A] [Algebra R A] [Coalgebra R A]

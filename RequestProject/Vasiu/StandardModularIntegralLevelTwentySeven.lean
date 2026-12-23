@@ -2,6 +2,10 @@ import RequestProject.Vasiu.StandardModularIntegralLevelNine
 import RequestProject.Vasiu.UniformTrisectionStep
 import RequestProject.Foundations.IndependenceLift
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-!
 # `Y(27) → Y(9)` by the uniform trisection step
 
