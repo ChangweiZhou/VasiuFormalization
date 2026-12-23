@@ -29,7 +29,8 @@ def orderedLaurentTopGenerator : negativeLaurentWeightModule R (m+1) n →ₗ[R]
       r • (alternatingTupleEval (Pi.basisFun R (Fin (m+1))).det
         (orderedLaurentTuple (m+1) (m+1) S) •
         partialLaurentFullCoordinateMap R _ (orderedLaurentTopCoordinateSet S) (AddMonoidAlgebra.ofCoeff a.val))
-    rw [map_smul]
+    rw [show AddMonoidAlgebra.ofCoeff (r • a.val) = r • AddMonoidAlgebra.ofCoeff a.val from rfl,
+      map_smul]
     exact smul_comm _ _ _
 
 theorem orderedLaurentTopGenerator_coefficient
