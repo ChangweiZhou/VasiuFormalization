@@ -30,7 +30,7 @@ def faithfullyFlatIdealMapOrderEmbedding : Ideal A ↪o Ideal B where
  theorem isNoetherianRing_of_faithfullyFlat [hB : IsNoetherianRing B] :
     IsNoetherianRing A :=
   isNoetherian_mk
-    ⟨OrderEmbedding.wellFounded (faithfullyFlatIdealMapOrderEmbedding A B).dual hB.wf⟩
+    (OrderEmbedding.wellFounded (faithfullyFlatIdealMapOrderEmbedding A B).dual hB.wf)
 
 end VasiuICM
 #print axioms VasiuICM.faithfullyFlatIdealMapOrderEmbedding
