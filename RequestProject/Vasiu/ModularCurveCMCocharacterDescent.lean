@@ -56,7 +56,8 @@ theorem complexCoefficients_injective : Function.Injective complexCoefficients :
   intro f g h
   ext n
   apply Subtype.ext
-  exact congrArg (fun p : LaurentPolynomial ℂ => p n) h
+  -- Mathlib v4.34: Laurent polynomials are a structure; read coefficients through `.coeff`.
+  exact congrArg (fun p : LaurentPolynomial ℂ => p.coeff n) h
 
 @[simp] theorem complexCoefficients_C (a : K) :
     complexCoefficients (LaurentPolynomial.C a) = LaurentPolynomial.C (a : ℂ) := by

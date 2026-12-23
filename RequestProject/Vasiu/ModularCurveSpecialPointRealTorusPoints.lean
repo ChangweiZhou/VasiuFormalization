@@ -97,8 +97,10 @@ noncomputable def realPointsMulEquiv :
 theorem realPointsMulEquiv_apply (z : ℂˣ) :
     (realPointsMulEquiv J hJ z : RationalMatrixCentralizer.ambientGroup.Points ℝ) =
       unitsToRealPoints J hJ z := by
+  -- Mathlib v4.34: `simp` stops at the set-equality equivalence; it is the identity on values.
   simp [realPointsMulEquiv, MonoidHom.ofInjective, MulEquiv.subgroupCongr,
     Equiv.setCongr, Equiv.subtypeEquivProp, Equiv.subtypeEquiv]
+  rfl
 
 /-- **The Hodge structure of the point is a real point of its own CM torus.**
 This is the factorization required of a special pair: the Hodge morphism of the

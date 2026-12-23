@@ -3,6 +3,9 @@ import RequestProject.Vasiu.OrderedLaurentH0CompletionReadbackPositive
 import RequestProject.Vasiu.OrderedLaurentOneChartH0Readback
 import RequestProject.Vasiu.AdicCompletionKernelComparisonInclusion
 
+-- Mathlib v4.34: unification in this file takes longer.
+set_option maxHeartbeats 3000000
+
 /-! Both actual free H0 completion comparisons satisfy the canonical native
 homology inclusion square, the required input for H(theta) compatibility. -/
 noncomputable section

@@ -1,6 +1,9 @@
 import RequestProject.Vasiu.ProjectiveFormalFreeTopNaturalTransformation
 import RequestProject.Vasiu.OrderedLaurentCompletedNativeTop
 
+-- Mathlib v4.34: unification in this file takes longer.
+set_option maxHeartbeats 3000000
+
 /-! Native opcycles coordinates and projection readback for the original
 and completed positive top terms. This aligns the native sc homology API
 with the checked explicit sc' range-quotient models. -/
