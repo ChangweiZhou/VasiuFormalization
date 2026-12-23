@@ -19,8 +19,9 @@ theorem partialLaurent_weightZero_of_cleared
   rw [partialLaurentPolynomialMap_denominator,AddMonoidAlgebra.single_pow,one_pow] at h
   intro e he
   have hsupport : e + n • partialLaurentDenominatorExponent N J ∈
-      (f * AddMonoidAlgebra.single (n • partialLaurentDenominatorExponent N J) (1 : R)).support := by
-    rw [AddMonoidAlgebra.support_mul_single f 1 (by intro y; simp)]
+      (f * AddMonoidAlgebra.single (n • partialLaurentDenominatorExponent N J) (1 : R)).coeff.support := by
+    -- Mathlib v4.34: the support is read through `.coeff`.
+    rw [AddMonoidAlgebra.support_coeff_mul_single f 1 (by intro y; simp)]
     exact Finset.mem_map.mpr ⟨e,he,rfl⟩
   have hw := h _ hsupport
   simp only [map_add,map_nsmul,partialLaurentWeight_denominator,nsmul_eq_mul] at hw

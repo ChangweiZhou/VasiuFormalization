@@ -14,7 +14,8 @@ theorem partialLaurent_coefficients_ext (J : Finset (Fin N))
     (h : ∀ e, partialLaurentCoefficient R J e p = partialLaurentCoefficient R J e q) : p = q := by
   have hi : Function.Injective (partialLaurentFullMap R J) :=
     AddMonoidAlgebra.mapDomain_injective Subtype.val_injective
-  exact hi (Finsupp.ext h)
+  -- Mathlib v4.34: Laurent rings are a structure; compare through their coefficients.
+  exact hi (AddMonoidAlgebra.ext (Finsupp.ext h))
 
 theorem partialLaurentCoefficient_allNegative_zero {m : ℕ} (hm : m < N)
     (v : Fin m → Fin N) (p : PartialLaurentRing N (tupleCoordinateSet v) R)
