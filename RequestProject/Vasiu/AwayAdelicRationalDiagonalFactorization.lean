@@ -40,7 +40,7 @@ theorem awayAdelicMatrix_rational_diagonal_factorization :
       show UU=awayIntegralMatrixLocalAssembly p hp U from rfl,
       awayIntegralMatrixLocalAssembly_evaluate, awayIntegralMatrixLocalAssembly_evaluate]
     exact hlocal v
-  ext i j v
+  ext i j v : 2
   have hv := congrArg (fun M => M i j) (heval v)
   have hscalar : (algebraMap ℚ (RationalAwayFromPAdeleRing p hp) ((a:ℚ)/(b:ℚ))) v =
       (a : v.1.adicCompletion ℚ)/(b : v.1.adicCompletion ℚ) := by

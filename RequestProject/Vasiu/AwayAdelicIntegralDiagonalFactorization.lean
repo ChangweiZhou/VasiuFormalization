@@ -21,8 +21,8 @@ def awayAdeleUnitOfEventuallyOne
     (RationalAwayFromPAdeleRing p hp)ˣ where
   val := ⟨x, h1.mono (fun v h => by rw [h]; exact one_mem _)⟩
   inv := ⟨fun v => (x v)⁻¹, h1.mono (fun v h => by change (x v)⁻¹ ∈ v.1.adicCompletionIntegers ℚ; rw [h,inv_one]; exact one_mem _)⟩
-  val_inv := by ext v; exact mul_inv_cancel₀ (hx v)
-  inv_val := by ext v; exact inv_mul_cancel₀ (hx v)
+  val_inv := by ext v : 1; exact mul_inv_cancel₀ (hx v)
+  inv_val := by ext v : 1; exact inv_mul_cancel₀ (hx v)
 
 variable (g : GeneralLinearTwoAwayFromPMatrixGroup (q:=p) (hq:=hp))
 
@@ -54,7 +54,7 @@ theorem awayAdelicMatrix_integral_diagonalization :
         show UU=awayIntegralMatrixLocalAssembly p hp U from rfl,
         awayIntegralMatrixLocalAssembly_evaluate, awayIntegralMatrixLocalAssembly_evaluate]
       exact (hlocal v).2.2
-    ext a b v
+    ext a b v : 2
     have hv := congrArg (fun M => M a b) (heval v)
     fin_cases a <;> fin_cases b <;>
       simpa [awayAdelicLocalMatrix, Matrix.GeneralLinearGroup.map, X, T,
