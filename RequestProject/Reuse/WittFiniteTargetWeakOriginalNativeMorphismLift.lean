@@ -91,6 +91,8 @@ def wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift_cachedProposit
         ∃ hu : ∀ q : Q, uv.1 (q:P) ∈ Q',
           normalOriginalSourceTensorHodgeMorphism A B f P P' Q Q' uv.1 hu = gq
 
+-- Mathlib v4.31: the instance-coherence step needs more recursion depth.
+set_option maxRecDepth 8000 in
 theorem wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift
   (p : ℕ) [Fact p.Prime] (k : Type uK) [Field k] [CharP k p] [PerfectRing k p]
   (n : ℕ) (hn : 1 ≤ n) (hp : 3 ≤ p)
@@ -172,25 +174,23 @@ theorem wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift
             normalOriginalSourceTensorHodgeMorphism A B f P P' Q Q' uv.1 hu = gq
     have htransport := congrArg₂ LiftPred heq heq'
     refine Eq.mp htransport ?_
-    dsimp only [nativeGroupQ, nativeGroupP, nativeGroupQprime, nativeGroupPprime,
+    try dsimp only [nativeGroupQ, nativeGroupP, nativeGroupQprime, nativeGroupPprime,
       nativeModuleQ, nativeModuleP, nativeModuleQprime, nativeModulePprime,
       A, B, f, I, J, hIJ, hf, σ, τ, δA, δB, LiftPred] at horiginalLift ⊢
-    simp only [nativeLift_private_canonicalSubring_commSemiring_coherence,
+    try simp only [nativeLift_private_canonicalSubring_commSemiring_coherence,
       nativeLift_private_canonicalSubring_ring_coherence, inferInstance] at horiginalLift ⊢
     intro g gq hg hgD hgF
     apply horiginalLift g gq
     · exact hg
     · intro q
       have hq := hgD q
-      dsimp only [weakLiftNativeHodgeModule, weakLiftNativeHodgeModulePrime,
+      try dsimp only [weakLiftNativeHodgeModule, weakLiftNativeHodgeModulePrime,
         weakLiftHodgeModule, weakLiftHodgeModulePrime, inferInstance] at hq ⊢
-      simp only [nativeLift_private_canonicalSubring_commSemiring_coherence,
+      try simp only [nativeLift_private_canonicalSubring_commSemiring_coherence,
         nativeLift_private_canonicalSubring_ring_coherence, inferInstance] at hq ⊢
-      delta wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift_cachedProposition._proof_2
-        wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift_cachedProposition._proof_3
-        wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift_cachedProposition._proof_5
-        wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift_cachedProposition._proof_4 at hq
-      dsimp only [weakLiftOriginalModule, weakLiftOriginalModulePrime,
+      -- Mathlib v4.31: these auxiliary proof names may no longer exist.
+      try (delta wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift_cachedProposition._proof_2 wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift_cachedProposition._proof_3 wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift_cachedProposition._proof_5 wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift_cachedProposition._proof_4 at hq)
+      try dsimp only [weakLiftOriginalModule, weakLiftOriginalModulePrime,
         weakLiftUpperRing, weakLiftLowerRing, inferInstance] at hq ⊢
       try unfold weakLiftNativeHodgeModule at hq
       try unfold weakLiftNativeHodgeModulePrime at hq
@@ -229,7 +229,7 @@ theorem wittFiniteTargetWeakOriginal_existsUnique_nativeMorphism_lift
       try unfold weakLiftOriginalModulePrime
       try unfold weakLiftUpperRing
       try unfold weakLiftLowerRing
-      try delta inferInstance
+      delta inferInstance
       try unfold A at hq
       try unfold A
       try unfold B at hq

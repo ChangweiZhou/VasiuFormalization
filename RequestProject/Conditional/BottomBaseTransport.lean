@@ -54,6 +54,8 @@ local `(2)`-group argument in `Vasiu_integral_models_streamlined.tex`).**
     fractionRingBaseEquivToBottom e (algebraMap S (FractionRing S) s) =
       algebraMap R (FractionRing R) (e s) := by
   convert IsFractionRing.fieldEquivOfAlgEquiv_algebraMap ( FractionRing R ) ( FractionRing S ) ( FractionRing R ) e s using 1
+  -- Mathlib v4.31: `convert` no longer closes this definitional goal itself.
+  all_goals try with_unfolding_all rfl
 
 /-
 **Compatibility of fraction-field structural maps (completed local

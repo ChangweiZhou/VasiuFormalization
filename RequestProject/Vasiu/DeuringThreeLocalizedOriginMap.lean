@@ -16,7 +16,7 @@ attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
 
 
 def originDenominator : YAffineRing (sourceCurve a b) :=
-  originH (algebraMap R _ a) (algebraMap R _ b)
+  originH ((algebraMap R (YAffineRing (sourceCurve a b)) : R →+* YAffineRing (sourceCurve a b)) a) ((algebraMap R (YAffineRing (sourceCurve a b)) : R →+* YAffineRing (sourceCurve a b)) b)
     (affineU (sourceCurve a b)) (affineV (sourceCurve a b))
 abbrev LocalizedOrigin := Localization.Away (originDenominator a b)
 def originLocalizationMap : YAffineRing (sourceCurve a b) →+* LocalizedOrigin a b := algebraMap _ _
