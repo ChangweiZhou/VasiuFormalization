@@ -21,7 +21,7 @@ private theorem square_valuation_bound (v : Valuation F ℤᵐ⁰) (x a d : F)
     v a * v a = v (a * a) := (map_mul v a a).symm
     _ = v (x * d) := congrArg v h.symm
     _ = v x * v d := map_mul v x d
-    _ ≤ 1 * v d := mul_le_mul_right' hx _
+    _ ≤ 1 * v d := by gcongr
     _ = v d := one_mul _
 
 /-- All four entry squares are bounded by the determinant if the actual
