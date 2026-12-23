@@ -123,7 +123,10 @@ theorem overlapTensorComparison_tmul (r : Sᵒ) (z : M²) :
         (overlapEvaluation O π hπ R₀ R M₀ G Chart I h D).tensorMap
           (overlapQuotient I.ideal D.left D.right) z := by
   rw [show r ⊗ₜ[R] z =
-      algebraMap Sᵒ (Sᵒ ⊗[R] M²) r * ((1 : Sᵒ) ⊗ₜ[R] z) by simp]
+      algebraMap Sᵒ (Sᵒ ⊗[R] M²) r * ((1 : Sᵒ) ⊗ₜ[R] z) by
+        -- Mathlib v4.34: plain `simp` no longer closes this.
+        erw [Algebra.TensorProduct.algebraMap_apply, Algebra.TensorProduct.tmul_mul_tmul, mul_one]
+        rw [Algebra.algebraMap_self, RingHom.id_apply, one_mul]]
   rw [map_mul, AlgHom.commutes, overlapTensorComparison_one_tmul]
 
 local notation "Sᶜ" => chartBase O π hπ R₀ R M₀ G Chart I h D
@@ -139,7 +142,9 @@ theorem nativeTensorComparison_tmul' (s : Side) (r : Sᶜ s) (z : M²) :
       algebraMap (Sᶜ s) (Bᶜ s ⊗[Sᶜ s] Bᶜ s) r * TEᶜ s z := by
   rw [show r ⊗ₜ[R] z =
       algebraMap (Sᶜ s) (Sᶜ s ⊗[R] M²) r * ((1 : Sᶜ s) ⊗ₜ[R] z) by
-        simp]
+        -- Mathlib v4.34: plain `simp` no longer closes this.
+        erw [Algebra.TensorProduct.algebraMap_apply, Algebra.TensorProduct.tmul_mul_tmul, mul_one]
+        rw [Algebra.algebraMap_self, RingHom.id_apply, one_mul]]
   rw [map_mul, AlgHom.commutes, nativeTensorComparison_one_tmul]
 
 /- The constructed left restriction becomes an equivalence after scalar
@@ -586,7 +591,10 @@ theorem overlapTensorComparison_tmul (r : Sᵒ) (z : M²) :
         (overlapEvaluation O π hπ R₀ R M₀ G Chart I h D).tensorMap
           (overlapQuotient I.ideal D.left D.right) z := by
   rw [show r ⊗ₜ[R] z =
-      algebraMap Sᵒ (Sᵒ ⊗[R] M²) r * ((1 : Sᵒ) ⊗ₜ[R] z) by simp]
+      algebraMap Sᵒ (Sᵒ ⊗[R] M²) r * ((1 : Sᵒ) ⊗ₜ[R] z) by
+        -- Mathlib v4.34: plain `simp` no longer closes this.
+        erw [Algebra.TensorProduct.algebraMap_apply, Algebra.TensorProduct.tmul_mul_tmul, mul_one]
+        rw [Algebra.algebraMap_self, RingHom.id_apply, one_mul]]
   rw [map_mul, AlgHom.commutes, overlapTensorComparison_one_tmul]
 
 @[simp]
@@ -595,7 +603,9 @@ theorem nativeTensorComparison_tmul' (s : Side) (r : Sᶜ s) (z : M²) :
       algebraMap (Sᶜ s) (Bᶜ s ⊗[Sᶜ s] Bᶜ s) r * TEᶜ s z := by
   rw [show r ⊗ₜ[R] z =
       algebraMap (Sᶜ s) (Sᶜ s ⊗[R] M²) r * ((1 : Sᶜ s) ⊗ₜ[R] z) by
-        simp]
+        -- Mathlib v4.34: plain `simp` no longer closes this.
+        erw [Algebra.TensorProduct.algebraMap_apply, Algebra.TensorProduct.tmul_mul_tmul, mul_one]
+        rw [Algebra.algebraMap_self, RingHom.id_apply, one_mul]]
   rw [map_mul, AlgHom.commutes, nativeTensorComparison_one_tmul]
 
 /- The constructed left restriction becomes an equivalence after scalar
