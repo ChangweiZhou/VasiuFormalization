@@ -111,9 +111,11 @@ noncomputable def rationalPointsMulEquiv :
 theorem rationalPointsMulEquiv_apply (x : (SpecialQuadraticField J hJ)ˣ) :
     (rationalPointsMulEquiv J hJ x : RationalMatrixCentralizer.ambientGroup.Points ℚ) =
       unitsToPoints J hJ x := by
+  -- Mathlib v4.34: `simp` stops at the set-equality equivalence; it is the identity on values.
   simp [rationalPointsMulEquiv, MonoidHom.ofInjective, MulEquiv.subgroupCongr,
     Equiv.setCongr, Equiv.subtypeEquivProp,
     Equiv.subtypeEquiv]
+  rfl
 
 end ModularCurveSpecialCentralizer
 
