@@ -29,7 +29,15 @@ theorem modularCoordinate_coprime_of_natCast_isUnit (p : ℕ) (hp : p.Prime)
   apply Nat.Coprime.symm
   apply hp.coprime_iff_not_dvd.mpr
   rintro ⟨d,rfl⟩
-  exact hn0 (by simp only [Nat.cast_mul,hp0,zero_mul])
+  exact hn0 (by
+    first
+      | simp only [Nat.cast_mul,hp0,zero_mul]
+      | (rw [Nat.cast_mul, hp0, zero_mul])
+      | (push_cast; simp [hp0])
+      | simp [hp0]
+      | exact (Nat.cast_mul p d).trans (mul_eq_zero_of_left hp0 _)
+      | (erw [Nat.cast_mul]; exact mul_eq_zero_of_left hp0 _)
+      | exact (by rw [Nat.cast_mul]; exact mul_eq_zero_of_left hp0 _ : ((p * d : ℕ) : K) = 0))
 
 theorem modularCoordinate_natCast_isUnit_iff_coprime (p : ℕ) (hp : p.Prime)
     (hp5 : 5 ≤ p) (n : ℕ) :

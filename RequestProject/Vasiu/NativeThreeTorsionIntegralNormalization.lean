@@ -43,8 +43,8 @@ lemma integralTangentChange_coefficients (W : WeierstrassCurve R) (xR sR yR : R)
     (integralTangentChange xR sR yR • W).a₄ = 0 ∧
     (integralTangentChange xR sR yR • W).a₆ = 0 := by
   have hc := tangentChange_coefficients (W.baseChange K) hP hP3
-  rw [← integralTangentChange_map W xR sR yR hs,
-    map_variableChange] at hc
+  rw [← integralTangentChange_map W xR sR yR hs] at hc
+  erw [map_variableChange] at hc
   have hinj := IsFractionRing.injective R K
   refine ⟨hinj ?_, hinj ?_, hinj ?_⟩
   · simpa only [WeierstrassCurve.map, map_zero] using! hc.1
