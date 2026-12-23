@@ -53,7 +53,7 @@ theorem originalSectionMap_comp_constants_of_over_base
     exact Iso.inv_hom_id _
   rw [ht,Category.id_comp] at hh
   have hc := congrArg (fun k => k ≫ (openRestrictionCoefficientIso U).hom) hh
-  dsimp only at hc
+  try dsimp only at hc
   rw [← Scheme.Hom.comp_appTop U.ι p,openRestrictionCoefficientIso_structure] at hc
   simp only [Category.assoc] at hc
   exact congrArg CommRingCat.Hom.hom hc
@@ -74,7 +74,7 @@ theorem cubicChartOriginalSectionMap_comp_constants
       p ≫ S.toSpecΓ := by
     have hh := congrArg (fun k => k ≫ S.isoSpec.hom) hover
     simpa only [threeProjectiveSpaceOverAffine,Category.assoc,
-      Scheme.isoSpec_hom,Scheme.isoSpec_inv_toSpecΓ,Category.comp_id] using hh
+      Scheme.isoSpec_hom,Scheme.isoSpec_inv_toSpecΓ,Category.comp_id] using! hh
   rw [← homogeneousCubicChartToScheme_toSpec F hF j]
   rw [← Category.assoc ψ, hψ]
   simp only [Category.assoc]

@@ -15,7 +15,7 @@ abbrev HomogeneousChartTwoAway (R : Type u) [CommRing R] :=
 
 def chartTwoPolynomialToAway : R[X][X] →+* HomogeneousChartTwoAway R :=
   Polynomial.eval₂RingHom
-    (Polynomial.eval₂RingHom (homogeneousCoordinateAwayConstants 2)
+    (Polynomial.eval₂RingHom (homogeneousCoordinateAwayConstants (R := R) 2)
       (homogeneousCoordinateAwayRatio 2 0)) (homogeneousCoordinateAwayRatio 2 1)
 
 def chartTwoAwayToPolynomial : HomogeneousChartTwoAway R →+* R[X][X] :=
@@ -25,7 +25,7 @@ def chartTwoAwayToPolynomial : HomogeneousChartTwoAway R →+* R[X][X] :=
 theorem chartTwoAwayToPolynomial_mk
     (n : ℕ) (p : MvPolynomial (Fin 3) R)
     (hp : p ∈ MvPolynomial.homogeneousSubmodule (Fin 3) R (n • (1 : ℕ))) :
-    chartTwoAwayToPolynomial (Away.mk _ (MvPolynomial.isHomogeneous_X R 2) n p hp) =
+    chartTwoAwayToPolynomial (R := R) (Away.mk _ (MvPolynomial.isHomogeneous_X R 2) n p hp) =
       MvPolynomial.eval₂Hom (Polynomial.C.comp Polynomial.C)
         ![Polynomial.C Polynomial.X,Polynomial.X,1] p := by
   simpa only [chartTwoAwayToPolynomial,Matrix.cons_val_two, Matrix.cons_val_zero, Matrix.vecHead, Matrix.vecTail, Function.comp_apply, Fin.succ_zero_eq_one, Matrix.cons_val_one,one_pow,one_mul] using!
@@ -35,7 +35,7 @@ theorem chartTwoAwayToPolynomial_mk
       (by change IsUnit (1 : R[X][X]); exact isUnit_one) n p hp
 
 @[simp] theorem chartTwoAwayToPolynomial_constant (r : R) :
-    chartTwoAwayToPolynomial (homogeneousCoordinateAwayConstants 2 r) =
+    chartTwoAwayToPolynomial (R := R) (homogeneousCoordinateAwayConstants (R := R) 2 r) =
       Polynomial.C (Polynomial.C r) := by
   have hC : homogeneousCoordinateAwayConstants (R := R) 2 r =
       Away.mk (MvPolynomial.homogeneousSubmodule (Fin 3) R)
@@ -49,40 +49,40 @@ theorem chartTwoAwayToPolynomial_mk
   simp only [MvPolynomial.eval₂Hom_C,RingHom.comp_apply]
 
 @[simp] theorem chartTwoAwayToPolynomial_ratio (i : Fin 3) :
-    chartTwoAwayToPolynomial (homogeneousCoordinateAwayRatio (R := R) 2 i) =
+    chartTwoAwayToPolynomial (R := R) (homogeneousCoordinateAwayRatio (R := R) 2 i) =
       ![Polynomial.C Polynomial.X,Polynomial.X,1] i := by
   rw [homogeneousCoordinateAwayRatio,chartTwoAwayToPolynomial_mk]
   exact MvPolynomial.eval₂Hom_X' _ _ _
 
 @[simp] theorem chartTwoPolynomialToAway_CC (r : R) :
-    chartTwoPolynomialToAway (Polynomial.C (Polynomial.C r)) =
+    chartTwoPolynomialToAway (R := R) (Polynomial.C (Polynomial.C r)) =
       homogeneousCoordinateAwayConstants (R := R) 2 r := by
   simp only [chartTwoPolynomialToAway,Polynomial.coe_eval₂RingHom,Polynomial.eval₂_C]
 
 @[simp] theorem chartTwoPolynomialToAway_CX :
-    chartTwoPolynomialToAway (Polynomial.C Polynomial.X : R[X][X]) =
+    chartTwoPolynomialToAway (R := R) (Polynomial.C Polynomial.X : R[X][X]) =
       homogeneousCoordinateAwayRatio (R := R) 2 0 := by
   simp only [chartTwoPolynomialToAway,Polynomial.coe_eval₂RingHom,Polynomial.eval₂_C,Polynomial.eval₂_X]
 
 @[simp] theorem chartTwoPolynomialToAway_X :
-    chartTwoPolynomialToAway (Polynomial.X : R[X][X]) =
+    chartTwoPolynomialToAway (R := R) (Polynomial.X : R[X][X]) =
       homogeneousCoordinateAwayRatio (R := R) 2 1 := by
   simp only [chartTwoPolynomialToAway,Polynomial.coe_eval₂RingHom,Polynomial.eval₂_X]
 
 theorem chartTwoAwayToPolynomial_leftInverse :
-    Function.LeftInverse (chartTwoAwayToPolynomial (R := R)) chartTwoPolynomialToAway := by
-  have h : chartTwoAwayToPolynomial.comp chartTwoPolynomialToAway = RingHom.id (R[X][X]) := by
+    Function.LeftInverse (chartTwoAwayToPolynomial (R := R)) (chartTwoPolynomialToAway (R := R)) := by
+  have h : (chartTwoAwayToPolynomial (R := R)).comp (chartTwoPolynomialToAway (R := R)) = RingHom.id (R[X][X]) := by
     ext r <;> simp
   intro p
   exact DFunLike.congr_fun h p
 
 theorem chartTwoAwayToPolynomial_rightInverse :
-    Function.RightInverse (chartTwoAwayToPolynomial (R := R)) chartTwoPolynomialToAway := by
+    Function.RightInverse (chartTwoAwayToPolynomial (R := R)) (chartTwoPolynomialToAway (R := R)) := by
   intro z
   obtain ⟨n,p,hp,rfl⟩ := Away.mk_surjective
     (MvPolynomial.homogeneousSubmodule (Fin 3) R) (MvPolynomial.isHomogeneous_X R 2) z
   rw [chartTwoAwayToPolynomial_mk,MvPolynomial.map_eval₂Hom]
-  have hc : chartTwoPolynomialToAway.comp (Polynomial.C.comp Polynomial.C) =
+  have hc : (chartTwoPolynomialToAway (R := R)).comp (Polynomial.C.comp Polynomial.C) =
       homogeneousCoordinateAwayConstants (R := R) 2 := by
     apply RingHom.ext
     intro r
@@ -97,8 +97,8 @@ theorem chartTwoAwayToPolynomial_rightInverse :
     (by simpa only [smul_eq_mul,mul_one] using! hp) 2
 
 def homogeneousChartTwoPolynomialEquiv : HomogeneousChartTwoAway R ≃+* R[X][X] :=
-  { chartTwoAwayToPolynomial with
-    invFun := chartTwoPolynomialToAway
+  { chartTwoAwayToPolynomial (R := R) with
+    invFun := chartTwoPolynomialToAway (R := R)
     left_inv := chartTwoAwayToPolynomial_rightInverse
     right_inv := chartTwoAwayToPolynomial_leftInverse }
 
