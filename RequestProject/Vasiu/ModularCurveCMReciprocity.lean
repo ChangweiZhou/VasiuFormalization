@@ -2,6 +2,7 @@ import RequestProject.Vasiu.ModularCurveCMSpecialPair
 import RequestProject.Vasiu.ModularCurveSpecialPoints
 import Mathlib.Topology.Algebra.Group.TopologicalAbelianization
 import Mathlib.Topology.Instances.Matrix
+import Mathlib.Topology.Algebra.Group.Units
 
 /-!
 # The standard modular CM reciprocity carrier
@@ -97,6 +98,7 @@ theorem finiteAdelicCMTorus_mul_comm (x y : finiteAdelicCMTorus) :
 noncomputable instance : CommGroup finiteAdelicCMTorus :=
   { (inferInstanceAs (Group finiteAdelicCMTorus) : Group finiteAdelicCMTorus) with
     mul_comm := finiteAdelicCMTorus_mul_comm }
+
 
 /-- Rational points of the constructed standard CM torus. -/
 noncomputable abbrev rationalTorusPoints :=
