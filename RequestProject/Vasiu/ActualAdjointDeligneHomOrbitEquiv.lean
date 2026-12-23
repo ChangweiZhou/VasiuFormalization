@@ -6,7 +6,8 @@ import RequestProject.Vasiu.AdjointExplicitFieldPointLift
 /-! Surjectivity onto the full actual Deligne-Hom conjugacy orbit uses
 universal-algebra independence, not merely the faithful 1+i evaluation. -/
 noncomputable section
-set_option maxHeartbeats 200000
+-- Mathlib v4.34: the change steps take longer to elaborate.
+set_option maxHeartbeats 2000000
 -- Mathlib v4.31: instance search here is slower.
 set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM
