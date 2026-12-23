@@ -14,28 +14,9 @@ import Mathlib
 # Localization at a prime lying over a prime (backport)
 -/
 
-namespace Localization.AtPrime
-
-section
-
-variable {R A B C : Type*} [CommSemiring R] [CommSemiring A] [CommSemiring B] [Algebra R A]
-  [Algebra R B] [Algebra A B] [IsScalarTower R A B]
-
-instance (p : Ideal A) [p.IsPrime] (P : Ideal B) [P.IsPrime] [P.LiesOver p] :
-    letI := algebraOfLiesOver p P; IsLiesOverAlgebra p P :=
-  letI := algebraOfLiesOver p P; ⟨rfl⟩
-
-instance (p : Ideal A) [p.IsPrime] (P : Ideal B) [P.IsPrime] [P.LiesOver p]
-    [Algebra (Localization.AtPrime p) (Localization.AtPrime P)] [IsLiesOverAlgebra p P] :
-    IsScalarTower R (Localization.AtPrime p) (Localization.AtPrime P) :=
-  .of_algebraMap_eq <| by
-    simp [IsScalarTower.algebraMap_apply R A (Localization.AtPrime p),
-      Localization.localRingHom_to_map, IsScalarTower.algebraMap_apply R B (Localization.AtPrime P),
-      IsScalarTower.algebraMap_apply R A B, IsLiesOverAlgebra.algebraMap_eq]
-
-end
-
-end Localization.AtPrime
+-- Mathlib v4.34 ships both instances of this backport itself (`IsLiesOverAlgebra` is now an
+-- abbreviation of `IsScalarTower A (Localization.AtPrime p) (Localization.AtPrime P)`), so the
+-- copies here were removed.
 
 /-!
 ## Localization of a quotient
