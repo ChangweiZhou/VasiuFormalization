@@ -462,8 +462,7 @@ theorem T_ne_one {m : ℤ} (hm : m ≠ 0) [Nontrivial k] :
   intro h
   have h0 : (T (0 : ℤ) : LaurentPolynomial k) = 1 := rfl
   rw [← h0] at h
-  have := (Finsupp.single_eq_single_iff m 0 (1 : k) (1 : k)).1 h
-  simp [hm] at this
+  exact hm ((AddMonoidAlgebra.single_left_inj (one_ne_zero (α := k))).1 h)
 
 /-- **`μₙ` is not all of `𝔾ₘ`.**  Over a nontrivial base the Hopf ideal of `μₙ`
 contains the nonzero element `Tⁿ - 1`, so it is not the zero ideal, and hence

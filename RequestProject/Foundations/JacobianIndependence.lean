@@ -1,5 +1,9 @@
 import Mathlib
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 -- Mathlib v4.31: instance search here is slower.
 set_option synthInstance.maxHeartbeats 400000
 

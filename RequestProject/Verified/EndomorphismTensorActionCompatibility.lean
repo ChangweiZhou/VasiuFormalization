@@ -88,7 +88,12 @@ theorem dualEndomorphismTensorEquiv_dualAdjoint (X : Module.End k M)
           (finiteFreeReflexivityEquiv k M)) (l ⊗ₜ[k] m))
         ((endomorphismTensorEquiv k M).symm T) := by
     intro l m T
-    simp only [dualEndomorphismTensorEquiv]
+    simp only [dualEndomorphismTensorEquiv, LinearEquiv.trans_symm, LinearEquiv.trans_apply,
+      finiteFreeDualTensorEquiv, finiteFreeTensorDualEquiv, LinearEquiv.symm_symm,
+      TensorProduct.congr_symm, LinearEquiv.refl_symm]
+    -- Mathlib v4.34: `dualDistribEquiv` is no longer definitionally `dualDistrib`.
+    rw [← LinearEquiv.coe_toLinearMap (TensorProduct.dualDistribEquiv k _ _),
+      TensorProduct.toLinearMap_dualDistribEquiv]
     rfl
   -- Use the evaluation lemma: finiteFreeTensorDualEquiv k M (Module.Dual k M) (F (e phi)) (m' ⊗ₜ l')
   --                                = phi (endomorphismTensorEquiv k M (m' ⊗ₜ l'))

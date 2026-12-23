@@ -1,6 +1,10 @@
 import RequestProject.Concrete.AffineGroupHopf
 import Mathlib.Algebra.Polynomial.AlgebraMap
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-!
 # The represented additive group
 
@@ -125,6 +129,7 @@ noncomputable def hopfAlgebra : HopfAlgebra k C := by
           (unitCounitAlgHom k).toLinearMap
         exact congrArg AlgHom.toLinearMap (identity_mul_antipode k) }
 
+set_option backward.isDefEq.respectTransparency false in
 /-- **The represented additive group `𝔾ₐ` over `k`.** -/
 noncomputable def affineGroup : AffineGroupHopf.{u, u} k where
   Coord := C
