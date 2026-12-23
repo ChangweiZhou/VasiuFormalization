@@ -20,6 +20,22 @@ open scoped TensorProduct PiLocalizationBase
 open PiLocalizationBase PiLocalizedAE3Group QuotientBaseGeometry
   ComponentAE3Groups OverlapAE3Groups
 
+namespace AffineGroupHopf.ClosedSubgroup
+
+/- Lean 4.31: the kernel can no longer check this pointwise agreement by `rfl`
+at the concrete overlap groups in reasonable time, so it is proved once here for
+abstract data and then applied. -/
+theorem transport_trans_cast_apply_v431 {R : Type u} [CommRing R]
+    {G : AffineGroupHopf.{u, v} R} {G' : AffineGroupHopf.{u, w} R}
+    (H : G.ClosedSubgroup) (e : G.Coord ≃ₐc[R] G'.Coord)
+    {L : G'.ClosedSubgroup} (h : H.transport e = L)
+    (x : H.toAffineGroup.Coord) :
+    ((transportQuotientEquiv e H).trans
+        (AlgEquiv.cast (A := fun J : G'.ClosedSubgroup => J.toAffineGroup.Coord) h)) x =
+      ((transportQuotientBialgEquiv H e).trans (castBialgEquiv h)) x := rfl
+
+end AffineGroupHopf.ClosedSubgroup
+
 namespace AE3RepresentedComponentPiClosure
 
 variable (O : Type u) [CommRing O] [IsDomain O] [IsDiscreteValuationRing O]
@@ -264,7 +280,8 @@ theorem quotientRestrictRightBialgHom_one_tmul (i j : Chart)
       heq.symm
   exact AffineGroupHopf.ClosedSubgroup.quotientScalarExtensionBialgHom_one_tmul_eq_hom
     (D.HLocal j) (OverlapRing R Chart I i j) (eb.trans castb) (ea.trans casta)
-    (fun _ => rfl) a
+    (fun x => AffineGroupHopf.ClosedSubgroup.transport_trans_cast_apply_v431
+      _ _ heq.symm x) a
 
 /- The reduced-overlap bialgebra restriction evaluates to the right
 restriction datum constructed from reduced equality plus nilpotent
@@ -311,7 +328,8 @@ theorem quotientRestrictRightBialgHomOfReduced_one_tmul (i j : Chart)
       heq.symm
   exact AffineGroupHopf.ClosedSubgroup.quotientScalarExtensionBialgHom_one_tmul_eq_hom
     (D.HLocal j) (OverlapRing R Chart I i j) (eb.trans castb) (ea.trans casta)
-    (fun _ => rfl) a
+    (fun x => AffineGroupHopf.ClosedSubgroup.transport_trans_cast_apply_v431
+      _ _ heq.symm x) a
 
 /- Restricting a represented global `GL` coordinate through the right component
 closure and the reduced-overlap comparison gives the same coordinate in the
