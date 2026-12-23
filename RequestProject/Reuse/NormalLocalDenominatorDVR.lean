@@ -74,7 +74,7 @@ theorem dvr_of_denominator
     apply hb
     rw [Ideal.span_singleton_eq_top.mpr hu]
     trivial
-  exact ((IsDiscreteValuationRing.TFAE A hnf).out 6 2 rfl rfl).mp
+  exact ((IsDiscreteValuationRing.TFAE A hnf).out 5 1 rfl rfl).mp
     (maximalIdeal_principal_of_denominator A a b ha hb hcolon)
 
 end VasiuICM.NormalFractionSeparator
