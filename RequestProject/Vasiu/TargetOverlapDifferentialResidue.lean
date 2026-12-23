@@ -50,14 +50,15 @@ def targetOverlapResidue (K : Type u) [Field K] :
   letI := (p1Struct K).sectionsAlgebra (targetOverlap K)
   letI : Module K Γ((p1Struct K).kaehler,targetOverlap K) :=
     Module.compHom _ (algebraMap K Γ(P1Proj K,targetOverlap K))
-  exact (Finsupp.lapply (-1 : ℤ)).comp (targetOverlapDifferentialCoefficient K)
+  exact (Finsupp.lapply (-1 : ℤ)).comp
+    ((AddMonoidAlgebra.coeffLinearEquiv K).toLinearMap.comp (targetOverlapDifferentialCoefficient K))
 
 theorem targetOverlapResidue_apply (K : Type u) [Field K]
     (s : Γ((p1Struct K).kaehler,targetOverlap K)) :
     letI := (p1Struct K).sectionsAlgebra (targetOverlap K)
     letI : Module K Γ((p1Struct K).kaehler,targetOverlap K) :=
       Module.compHom _ (algebraMap K Γ(P1Proj K,targetOverlap K))
-    targetOverlapResidue K s = targetOverlapDifferentialCoefficient K s (-1) := rfl
+    targetOverlapResidue K s = (targetOverlapDifferentialCoefficient K s).coeff (-1) := rfl
 
 end VasiuICM.ProjectiveLine
 #print axioms VasiuICM.ProjectiveLine.targetOverlapCoefficientInSectionRing
