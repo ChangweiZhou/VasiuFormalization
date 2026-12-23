@@ -55,7 +55,7 @@ variable {Γ : Type v} [Group Γ] {S M : Scheme.{u}} {f : M ⟶ S}
 
 /-- For `g` normalizing the level, `g ≫ π` is level-invariant. -/
 theorem translate_invariant (h : IsFiniteLevelQuotient ρ K π)
-    (g : K.normalizer) :
+    (g : (Subgroup.normalizer (K : Set Γ))) :
     ∀ k ∈ K, (ρ k).toHom ≫ (ρ g.1).toHom ≫ π = (ρ g.1).toHom ≫ π := by
   intro k hk
   have hconj : g.1 * k * g.1⁻¹ ∈ K := (Subgroup.mem_normalizer_iff.mp g.2 k).mp hk
@@ -69,13 +69,13 @@ theorem translate_invariant (h : IsFiniteLevelQuotient ρ K π)
 
 /-- The map `𝓜/K ⟶ 𝓜/K` induced by an element of the normalizer of `K`. -/
 def normalizerMap (h : IsFiniteLevelQuotient ρ K π)
-    (g : K.normalizer) : Q ⟶ Q :=
+    (g : (Subgroup.normalizer (K : Set Γ))) : Q ⟶ Q :=
   h.desc ((ρ g.1).toHom ≫ π) (h.translate_invariant g)
 
 /-- **Equivariance of the projection**: `π ≫ ḡ = g ≫ π`. -/
 @[reassoc]
 theorem proj_normalizerMap (h : IsFiniteLevelQuotient ρ K π)
-    (g : K.normalizer) :
+    (g : (Subgroup.normalizer (K : Set Γ))) :
     π ≫ h.normalizerMap g = (ρ g.1).toHom ≫ π :=
   h.proj_desc _ _
 
@@ -86,7 +86,7 @@ theorem normalizerMap_one (h : IsFiniteLevelQuotient ρ K π) :
   simp
 
 theorem normalizerMap_mul (h : IsFiniteLevelQuotient ρ K π)
-    (g₁ g₂ : K.normalizer) :
+    (g₁ g₂ : (Subgroup.normalizer (K : Set Γ))) :
     h.normalizerMap (g₁ * g₂) = h.normalizerMap g₂ ≫ h.normalizerMap g₁ := by
   apply h.hom_ext
   rw [proj_normalizerMap, proj_normalizerMap_assoc, proj_normalizerMap]
@@ -94,7 +94,7 @@ theorem normalizerMap_mul (h : IsFiniteLevelQuotient ρ K π)
 
 /-- The induced maps lie over the base: `ḡ ≫ f̄ = f̄` for the derived structure morphism. -/
 theorem normalizerMap_over (h : IsFiniteLevelQuotient ρ K π)
-    (g : K.normalizer) :
+    (g : (Subgroup.normalizer (K : Set Γ))) :
     h.normalizerMap g ≫ h.structMor = h.structMor := by
   apply h.hom_ext
   rw [proj_normalizerMap_assoc, proj_structMor, AutOver.toHom_over]
@@ -102,7 +102,7 @@ theorem normalizerMap_over (h : IsFiniteLevelQuotient ρ K π)
 /-- **The normalizer of the level acts on the quotient `𝓜/K`**, over the base, by descent
 through the universal property alone. -/
 def normalizerAction (h : IsFiniteLevelQuotient ρ K π) :
-    HeckeAction (K.normalizer) h.structMor where
+    HeckeAction ((Subgroup.normalizer (K : Set Γ))) h.structMor where
   toFun g := Over.isoMk
     { hom := h.normalizerMap g
       inv := h.normalizerMap g⁻¹
@@ -118,13 +118,13 @@ def normalizerAction (h : IsFiniteLevelQuotient ρ K π) :
 
 @[simp]
 theorem normalizerAction_toHom (h : IsFiniteLevelQuotient ρ K π)
-    (g : K.normalizer) :
+    (g : (Subgroup.normalizer (K : Set Γ))) :
     (h.normalizerAction g).toHom = h.normalizerMap g := rfl
 
 /-- `π` intertwines the all-level action and the finite-level normalizer action. -/
 @[reassoc]
 theorem proj_normalizerAction (h : IsFiniteLevelQuotient ρ K π)
-    (g : K.normalizer) :
+    (g : (Subgroup.normalizer (K : Set Γ))) :
     π ≫ (h.normalizerAction g).toHom = (ρ g.1).toHom ≫ π :=
   h.proj_normalizerMap g
 
@@ -191,7 +191,7 @@ theorem structMor_eq : A.isQuotient.structMor = f := by
 
 /-- **The normalizer of the level acts integrally on the finite model**, over `Spec O`,
 by descent from `𝓜`.  No finite-level extension property is used. -/
-def finiteAction : FiniteLevel.HeckeAction (A.level.normalizer) f where
+def finiteAction : FiniteLevel.HeckeAction (Subgroup.normalizer (A.level : Set Γ)) f where
   toFun g := Over.isoMk
     { hom := A.isQuotient.normalizerMap g
       inv := A.isQuotient.normalizerMap g⁻¹
@@ -214,12 +214,12 @@ def finiteAction : FiniteLevel.HeckeAction (A.level.normalizer) f where
     exact A.isQuotient.normalizerMap_mul g₁ g₂
 
 @[simp]
-theorem finiteAction_toHom (g : A.level.normalizer) :
+theorem finiteAction_toHom (g : Subgroup.normalizer (A.level : Set Γ)) :
     (A.finiteAction g).toHom = A.isQuotient.normalizerMap g := rfl
 
 /-- **Equivariance of `𝓜 ⟶ M`** for the all-level action and the finite normalizer action. -/
 @[reassoc]
-theorem proj_finiteAction (g : A.level.normalizer) :
+theorem proj_finiteAction (g : Subgroup.normalizer (A.level : Set Γ)) :
     A.proj ≫ (A.finiteAction g).toHom = (A.action g.1).toHom ≫ A.proj :=
   A.isQuotient.proj_normalizerMap g
 
