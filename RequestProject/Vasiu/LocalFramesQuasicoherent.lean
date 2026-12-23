@@ -36,7 +36,7 @@ local instance (X : C) : HasWeakSheafify (J.over X) AddCommGrpCat.{u} :=
 
 private instance presentation_of_iso_finite {M N : SheafOfModules.{u} R}
     (f : M ⟶ N) [IsIso f] (P : SheafOfModules.Presentation M) [P.IsFinite] :
-    (P.of_isIso f).IsFinite where
+    (P.ofIsIso f).IsFinite where
   isFiniteType_generators := ⟨inferInstanceAs (Finite P.generators.I)⟩
   isFiniteType_relations := ⟨inferInstanceAs (Finite P.relations.I)⟩
 
@@ -51,7 +51,7 @@ private instance (I : Type u) [Finite I] : (presentationFree (R := R) I).IsFinit
   isFiniteType_relations := ⟨inferInstanceAs (Finite PEmpty.{u+1})⟩
 
 private def presentationUnit : SheafOfModules.Presentation (SheafOfModules.unit R) :=
-  (presentationFree (R := R) PUnit.{u+1}).of_isIso
+  (presentationFree (R := R) PUnit.{u+1}).ofIsIso
     (coproductUniqueIso (fun _ : PUnit.{u+1} => SheafOfModules.unit R)).hom
 
 private instance : (presentationUnit (R := R)).IsFinite := by
@@ -88,7 +88,7 @@ private def localFramesData {X : Scheme.{u}} (M : X.Modules)
     I := X
     X := U
     coversTop := coversTop_of_pointwise U hx
-    presentation x := SheafOfModules.Presentation.of_isIso.{u,u,u}
+    presentation x := SheafOfModules.Presentation.ofIsIso.{u,u,u}
       (frameOverIsoUnit (ξ x) (hξ x)).inv
       (presentationUnit (R := X.ringCatSheaf.over (U x))) }
 

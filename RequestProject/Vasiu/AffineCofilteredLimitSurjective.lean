@@ -35,10 +35,10 @@ private def residueLimitCone (s : S) : Cone (residueLimitDiagram D t s) where
 private def residueLimitCone_isLimit (hc : IsLimit c) (s : S) :
     IsLimit (residueLimitCone D t c p hp s) := by
   apply isLimitOfIsPullbackOfIsConnected (residueLimitDiagramι D t s) _ c
-    (show (Cones.postcompose (residueLimitDiagramι D t s)).obj
+    (show (Cone.postcompose (residueLimitDiagramι D t s)).obj
       (residueLimitCone D t c p hp s) ⟶ c from
       { hom := pullback.fst _ _
-        w i := by first | rfl | simp [residueLimitCone, residueLimitDiagramι, Cones.postcompose] })
+        w i := by first | rfl | simp [residueLimitCone, residueLimitDiagramι, Cone.postcompose] })
     _ hc
   intro i
   have hs : IsPullback (pullback.fst p (S.fromSpecResidueField s))

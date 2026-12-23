@@ -257,7 +257,7 @@ noncomputable def baseChange (g : Y' ⟶ Y) : FiniteEtaleTower Y' where
           (by simp [T.transition_over h]) (by simp) := by
       apply Limits.pullback.hom_ext <;> simp
     rw [this]
-    exact MorphismProperty.pullback_map (P := @Surjective) (T.transition_surjective h)
+    exact MorphismProperty.pullbackMap (P := @Surjective) (T.transition_surjective h)
       inferInstance (T.transition_over h).symm (Category.id_comp g).symm
   transition_over _ := by simp
   transition_id i := by apply Limits.pullback.hom_ext <;> simp [T.transition_id]

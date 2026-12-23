@@ -141,7 +141,7 @@ theorem sup_inf_le_localization (M : Submonoid R) (S : Type v) [CommRing S]
     (J K L : Ideal S) : (J ⊔ L) ⊓ (K ⊔ L) ≤ (J ⊓ K) ⊔ L := by
   set f := algebraMap R S with hf
   have e : ∀ I : Ideal S, _root_.Ideal.map f (_root_.Ideal.comap f I) = I :=
-    IsLocalization.map_comap M S
+    IsLocalization.map_under M S
   calc (J ⊔ L) ⊓ (K ⊔ L)
       = _root_.Ideal.map f ((_root_.Ideal.comap f J ⊔ _root_.Ideal.comap f L)
           ⊓ (_root_.Ideal.comap f K ⊔ _root_.Ideal.comap f L)) := by

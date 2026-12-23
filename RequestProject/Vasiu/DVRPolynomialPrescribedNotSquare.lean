@@ -34,9 +34,9 @@ theorem dvrPolynomial_prescribed_not_mem_local_square
         rw [hr, Ideal.map_span, Set.image_singleton, Ideal.map_span, Set.image_singleton] at he
         exact he
       have hh : (maximalIdeal (Localization.AtPrime q)).height = 1 := by
-        have h := IsLocalization.height_comap q.primeCompl
+        have h := IsLocalization.height_under q.primeCompl
           (maximalIdeal (Localization.AtPrime q))
-        rw [Localization.AtPrime.comap_maximalIdeal] at h
+        rw [Localization.AtPrime.under_maximalIdeal] at h
         rw [← h, hv, Polynomial.height_map_C]
         exact IsPrincipalIdealRing.height_eq_one_of_isMaximal
           (maximalIdeal O) (IsDiscreteValuationRing.not_isField O)
@@ -53,9 +53,9 @@ theorem dvrPolynomial_prescribed_not_mem_local_square
         rw [Ideal.map_span, Set.image_insert_eq, Set.image_singleton] at he
         exact he
       have hh : (maximalIdeal (Localization.AtPrime q)).height = 2 := by
-        have h := IsLocalization.height_comap q.primeCompl
+        have h := IsLocalization.height_under q.primeCompl
           (maximalIdeal (Localization.AtPrime q))
-        rw [Localization.AtPrime.comap_maximalIdeal] at h
+        rw [Localization.AtPrime.under_maximalIdeal] at h
         rw [← h, Polynomial.height_eq_height_add_one (maximalIdeal O) q,
           IsPrincipalIdealRing.height_eq_one_of_isMaximal
             (maximalIdeal O) (IsDiscreteValuationRing.not_isField O)]

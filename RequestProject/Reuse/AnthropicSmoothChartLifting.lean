@@ -91,7 +91,7 @@ theorem centre_localized_smooth_and_rank
   let 𝔮' : Ideal L := 𝔮.map (algebraMap T L)
   haveI h𝔮' : 𝔮'.IsPrime := IsLocalization.isPrime_of_isPrime_disjoint (Submonoid.powers t) L 𝔮 inferInstance hdisj
   have hcomap : 𝔮'.comap (algebraMap T L) = 𝔮 :=
-    IsLocalization.comap_map_of_isPrime_disjoint (Submonoid.powers t) L inferInstance hdisj
+    IsLocalization.under_map_of_isPrime_disjoint (Submonoid.powers t) L inferInstance hdisj
   refine ⟨𝔮', h𝔮', hcomap, ?_, ?_⟩
   ·
     have hpt : PrimeSpectrum.comap (algebraMap T L) ⟨𝔮', h𝔮'⟩ = ⟨𝔮, inferInstance⟩ :=

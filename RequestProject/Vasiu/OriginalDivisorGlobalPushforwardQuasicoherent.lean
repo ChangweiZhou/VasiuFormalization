@@ -42,7 +42,7 @@ def presentationOverOfRestrict {X : Scheme.{u}} (M : X.Modules) (U : X.Opens)
   let J : e.inverse.obj (M.restrict U.ι) ≅ M.over U :=
     e.inverse.mapIso ((Scheme.Modules.overFunctorEquiv U).app M).symm ≪≫
       e.unitIso.symm.app (M.over U)
-  exact SheafOfModules.Presentation.of_isIso.{u,u,u} J.hom
+  exact SheafOfModules.Presentation.ofIsIso.{u,u,u} J.hom
     (pres.map e.inverse ηinv.symm)
 
 /-- Concrete affine-open presentations imply native quasicoherence. -/
@@ -83,7 +83,7 @@ def identityDivisor_pushforward_affineRestriction_presentation
     let E := openPushforwardPullbackIso A.hom B.hom f g
       (IsPullback.of_hasPullback A.hom g).flip (A.identityDivisorModule n) ≪≫
       (Scheme.Modules.pushforward B.hom).mapIso J
-    exact ⟨SheafOfModules.Presentation.of_isIso.{u,u,u} E.inv pres⟩)
+    exact ⟨SheafOfModules.Presentation.ofIsIso.{u,u,u} E.inv pres⟩)
 
 /-- Original identity-divisor pushforward is quasicoherent on arbitrary bases. -/
 theorem identityDivisor_pushforward_isQuasicoherent (n : ℕ) :

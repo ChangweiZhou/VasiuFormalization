@@ -29,13 +29,13 @@ def prescribedThreePowerOverLimitCone : Cone (prescribedFiniteEtaleTower R).over
 def prescribedThreePowerOverLimitCone_isLimit :
     IsLimit (prescribedThreePowerOverLimitCone R) := by
   apply isLimitOfReflects (Over.forget (Spec (CommRingCat.of (CoordinateRing R))))
-  let c := (Cones.postcompose (prescribedFiniteEtaleTowerDiagramIso R).inv).obj
+  let c := (Cone.postcompose (prescribedFiniteEtaleTowerDiagramIso R).inv).obj
     (prescribedThreePowerLimitCone R)
   have hc : IsLimit c :=
     (IsLimit.postcomposeInvEquiv (prescribedFiniteEtaleTowerDiagramIso R)
       (prescribedThreePowerLimitCone R)).symm (prescribedThreePowerLimitCone_isLimit R)
   apply hc.ofIsoLimit
-  refine Cones.ext (Iso.refl _) ?_
+  refine Cone.ext (Iso.refl _) ?_
   intro j
   change (prescribedThreePowerLimitCone R).π.app j ≫ 𝟙 _ =
     (𝟙 (prescribedThreePowerLimitScheme R)) ≫ prescribedThreePowerLimitProjection R j.unop

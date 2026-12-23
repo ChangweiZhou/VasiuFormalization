@@ -168,7 +168,7 @@ theorem family_coe_eq_evalOver
   rw [hpoly]
   simp only [BoundedMatrixPolynomialFamily.universalPolynomial,
     BoundedMatrixPolynomialFamily.evalOver, Matrix.sum_apply, Matrix.smul_apply,
-    Polynomial.eval₂_finset_sum, Matrix.map_apply]
+    Polynomial.eval₂_finsetSum, Matrix.map_apply]
   apply Finset.sum_congr rfl
   intro k _
   rw [smul_eq_mul, smul_eq_mul, Polynomial.eval₂_mul,

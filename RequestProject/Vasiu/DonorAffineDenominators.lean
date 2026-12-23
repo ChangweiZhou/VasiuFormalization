@@ -45,7 +45,7 @@ theorem restrict_isQuasicoherent {X Y : Scheme.{u}} (F : X.Modules)
           (Scheme.Modules.restrictFunctorCongr (morphismRestrict_ι g (V i))).app F ≪≫
           (Scheme.Modules.restrictFunctorComp (g ⁻¹ᵁ V i).ι g).app F
       exact Scheme.Modules.presentationOverOfRestrict _ _
-        (SheafOfModules.Presentation.of_isIso.{u, u, u} e.hom
+        (SheafOfModules.Presentation.ofIsIso.{u, u, u} e.hom
           (Scheme.Modules.presentationRestrict (g ∣_ V i) (P i))) }
   exact D.isQuasicoherent
 

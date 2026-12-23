@@ -32,7 +32,7 @@ local instance (V : C) : HasWeakSheafify (J.over V) AddCommGrpCat.{u} :=
   HasSheafify.isRightAdjoint
 
 instance {M N : SheafOfModules.{u} R} (f : M ⟶ N) [IsIso f]
-    (P : Presentation M) [P.IsFinite] : (P.of_isIso f).IsFinite where
+    (P : Presentation M) [P.IsFinite] : (P.ofIsIso f).IsFinite where
   isFiniteType_generators := ⟨inferInstanceAs (Finite P.generators.I)⟩
   isFiniteType_relations := ⟨inferInstanceAs (Finite P.relations.I)⟩
 
@@ -47,7 +47,7 @@ instance (I : Type u) [Finite I] : (presentationFree (R := R) I).IsFinite where
 
 /-- The structure module has one generator and no relations. -/
 def presentationUnit : Presentation (unit R) :=
-  (presentationFree (R := R) PUnit.{u+1}).of_isIso
+  (presentationFree (R := R) PUnit.{u+1}).ofIsIso
     (coproductUniqueIso (fun _ : PUnit.{u+1} ↦ unit R)).hom
 
 instance : (presentationUnit (R := R)).IsFinite := by

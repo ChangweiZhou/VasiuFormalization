@@ -59,7 +59,7 @@ theorem isRegularLocalRing_atPrime_of_smooth_over_domain_of_comap_eq_bot
   haveI hq' : (q.map (algebraMap A A')).IsPrime :=
     IsLocalization.isPrime_of_isPrime_disjoint M A' q hq hdisj
   have hcm : (q.map (algebraMap A A')).comap (algebraMap A A') = q :=
-    IsLocalization.comap_map_of_isPrime_disjoint M A' hq hdisj
+    IsLocalization.under_map_of_isPrime_disjoint M A' hq hdisj
   haveI hregq' : _root_.IsRegularLocalRing (Localization.AtPrime (q.map (algebraMap A A'))) :=
     smoothFieldFiberRegularStalksInput (FractionRing O) A' hsm (q.map (algebraMap A A'))
   have htrans : IsLocalization.AtPrime

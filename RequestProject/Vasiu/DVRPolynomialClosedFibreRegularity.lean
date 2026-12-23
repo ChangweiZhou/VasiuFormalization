@@ -58,9 +58,9 @@ theorem dvrPolynomial_closedFibre_generator_height_eq
         (maximalIdeal O) (IsDiscreteValuationRing.not_isField O)]
     norm_num
   have hlocheight : (maximalIdeal (Localization.AtPrime q)).height = 2 := by
-    have h := IsLocalization.height_comap q.primeCompl
+    have h := IsLocalization.height_under q.primeCompl
       (maximalIdeal (Localization.AtPrime q))
-    rw [Localization.AtPrime.comap_maximalIdeal] at h
+    rw [Localization.AtPrime.under_maximalIdeal] at h
     exact h.symm.trans hqheight
   have hlocgen : (maximalIdeal (Localization.AtPrime q)).spanFinrank ≤ 2 := by
     rw [← Localization.AtPrime.map_eq_maximalIdeal]

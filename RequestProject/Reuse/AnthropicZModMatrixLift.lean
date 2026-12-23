@@ -36,7 +36,7 @@ private lemma dvd_primeSel {c d : ℤ} {p : ℕ} (hc : c ≠ 0) (hp : p.Prime)
 private lemma not_dvd_primeSel {c d : ℤ} {p : ℕ} (hp : p.Prime) (hpd : (p : ℤ) ∣ d) :
     ¬p ∣ primeSel c d := by
   intro hdvd
-  obtain ⟨q, hq, hpq⟩ := (Nat.Prime.prime hp).dvd_finset_prod_iff _ |>.mp hdvd
+  obtain ⟨q, hq, hpq⟩ := (Nat.Prime.prime hp).dvd_finsetProd_iff _ |>.mp hdvd
   by_cases hqd : q ∣ d.natAbs
   · rw [if_pos hqd] at hpq
     exact hp.one_lt.ne' (Nat.dvd_one.mp hpq)

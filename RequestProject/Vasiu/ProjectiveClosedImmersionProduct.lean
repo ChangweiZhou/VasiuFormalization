@@ -24,7 +24,7 @@ def projectiveClosedEmbeddingProductMap : pullback p q ⟶ PolynomialProjectiveP
 instance projectiveClosedEmbeddingProductMap_isClosedImmersion
     [IsClosedImmersion c] [IsClosedImmersion d] :
     IsClosedImmersion (projectiveClosedEmbeddingProductMap p q c d hc hd) := by
-  exact MorphismProperty.pullback_map (P := @IsClosedImmersion)
+  exact MorphismProperty.pullbackMap (P := @IsClosedImmersion)
     (inferInstance : IsClosedImmersion c) (inferInstance : IsClosedImmersion d) hc.symm hd.symm
 
 @[reassoc] theorem projectiveClosedEmbeddingProductMap_fst :

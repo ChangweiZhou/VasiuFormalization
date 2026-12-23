@@ -91,7 +91,7 @@ theorem principal_le_quotientNorm_ker : principalTensorUnits.range ≤ quotientN
   exact quotientNorm_principal k
 
 local instance : CommGroup (K ⊗[ℚ] FiniteAdeles)ˣ := inferInstance
-instance principalTensorUnits_normal : principalTensorUnits.range.Normal := Subgroup.normal_of_comm _
+instance principalTensorUnits_normal : principalTensorUnits.range.Normal := Subgroup.normal_of_isMulCommutative _
 
 /-- Descent modulo actual diagonal field units, with no supplied kernel hypothesis. -/
 def normModuloPrincipal :

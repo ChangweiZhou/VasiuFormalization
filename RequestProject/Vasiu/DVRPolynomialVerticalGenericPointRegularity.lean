@@ -29,9 +29,9 @@ theorem dvrPolynomial_verticalGenericPoint_generator_height_eq
     exact IsPrincipalIdealRing.height_eq_one_of_isMaximal
       (maximalIdeal O) (IsDiscreteValuationRing.not_isField O)
   have hlocheight : (maximalIdeal (Localization.AtPrime q)).height = 1 := by
-    have h := IsLocalization.height_comap q.primeCompl
+    have h := IsLocalization.height_under q.primeCompl
       (maximalIdeal (Localization.AtPrime q))
-    rw [Localization.AtPrime.comap_maximalIdeal] at h
+    rw [Localization.AtPrime.under_maximalIdeal] at h
     exact h.symm.trans hqheight
   have hqgen : q.spanFinrank ≤ 1 := by
     rw [hq, ← dvr_maximalIdeal_spanFinrank O]

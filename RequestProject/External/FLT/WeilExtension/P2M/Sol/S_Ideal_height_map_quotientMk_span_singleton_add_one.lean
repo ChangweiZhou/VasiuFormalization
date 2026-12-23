@@ -44,7 +44,7 @@ theorem solution
     let q : Ideal R := Q.comap (algebraMap R Rp)
     have hqp : q ≤ p := by
       have : Q ≤ maximalIdeal Rp := IsLocalRing.le_maximalIdeal (Ideal.IsPrime.ne_top hQp)
-      simpa [q, IsLocalization.AtPrime.comap_maximalIdeal Rp p] using! Ideal.comap_mono (f := algebraMap R Rp) this
+      simpa [q, IsLocalization.AtPrime.under_maximalIdeal Rp p] using! Ideal.comap_mono (f := algebraMap R Rp) this
     have hqmin : q ∈ minimalPrimes R := by
       rw [minimalPrimes_eq_minimals]
       refine ⟨Ideal.comap_isPrime _ Q, fun q' hq' hq'q => ?_⟩
@@ -58,7 +58,7 @@ theorem solution
         IsLocalization.isPrime_of_isPrime_disjoint p.primeCompl Rp q' hq' hdisj
       have hle : q'.map (algebraMap R Rp) ≤ Q := by
         calc q'.map (algebraMap R Rp) ≤ q.map (algebraMap R Rp) := Ideal.map_mono hq'q
-          _ = Q := IsLocalization.map_comap p.primeCompl Rp Q
+          _ = Q := IsLocalization.map_under p.primeCompl Rp Q
       have hge : Q ≤ q'.map (algebraMap R Rp) := hQ.2 ⟨hQ'p, bot_le⟩ hle
       intro r hr
       have : algebraMap R Rp r ∈ q'.map (algebraMap R Rp) := hge hr

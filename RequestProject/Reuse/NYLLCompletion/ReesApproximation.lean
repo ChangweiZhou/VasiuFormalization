@@ -166,7 +166,7 @@ theorem exists_finite_approximation (hI : I.FG) [IsNoetherianRing (R ⧸ I)] (J 
     change (v F).coeff n = x - ∑ i, a' i * g i
     dsimp only [F]
     rw [map_sub (G := ↥S) (H := R[X]) v, map_sum (M := ↥S) (N := R[X]) v,
-      Polynomial.coeff_sub, Polynomial.finset_sum_coeff]
+      Polynomial.coeff_sub, Polynomial.finsetSum_coeff]
     change (Polynomial.monomial n x).coeff n -
       ∑ i, (v (p i * reesMonomial I (d i) (g i) (hgI i))).coeff n = _
     rw [Polynomial.coeff_monomial, if_pos rfl]

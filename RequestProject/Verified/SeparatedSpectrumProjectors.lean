@@ -188,7 +188,7 @@ theorem splitSpectrumPolynomial_dvd_sum_lagrange_sub_one
     rw [Finset.sum_eq_single k
       (f := fun i => (separatedSpectrumPolynomial weights pairwiseUnit i).eval (weights k)) h1 h2]
     exact separatedSpectrumPolynomial_eval_self weights pairwiseUnit k
-  rw [Polynomial.eval_sub, Polynomial.eval_finset_sum, hsum]
+  rw [Polynomial.eval_sub, Polynomial.eval_finsetSum, hsum]
   simp
 
 /-- **The idempotence error of a Lagrange polynomial is divisible by the split

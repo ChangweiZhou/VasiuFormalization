@@ -101,7 +101,7 @@ theorem isRegularLocalRing_localization_atPrime_of_smooth_notMem
   haveI hq : (p.map (algebraMap A A')).IsPrime :=
     IsLocalization.isPrime_of_isPrime_disjoint (Submonoid.powers (algebraMap O A ϖ)) A' p hp hdisj
   have hcomap : (p.map (algebraMap A A')).comap (algebraMap A A') = p :=
-    IsLocalization.comap_map_of_isPrime_disjoint (Submonoid.powers (algebraMap O A ϖ)) A' hp hdisj
+    IsLocalization.under_map_of_isPrime_disjoint (Submonoid.powers (algebraMap O A ϖ)) A' hp hdisj
   haveI : _root_.IsRegularLocalRing (Localization.AtPrime (p.map (algebraMap A A'))) :=
     hinput (FractionRing O) A' hsm (p.map (algebraMap A A'))
   haveI : IsLocalization p.primeCompl (Localization.AtPrime (p.map (algebraMap A A'))) :=

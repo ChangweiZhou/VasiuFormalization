@@ -78,7 +78,7 @@ theorem Algebra.FormallySmooth.linearIndepOn_pow_aux29
       have hcoord : ∀ j, ∑ x ∈ s, (B.repr (KaehlerDifferential.D k₀ k (c x)) j) • x ^ p = 0 := by
         intro j
         have := congrArg (fun t => BK.repr t j) hT0
-        simp only [hT, map_sum, map_zero, Finsupp.coe_zero, Pi.zero_apply, Finsupp.finset_sum_apply,
+        simp only [hT, map_sum, map_zero, Finsupp.coe_zero, Pi.zero_apply, Finsupp.finsetSum_apply,
           Module.Basis.baseChange_repr_tmul, BK] at this
         exact this
 

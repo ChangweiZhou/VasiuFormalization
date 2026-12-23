@@ -143,11 +143,11 @@ theorem tensor {W Y W' Y' : Over S} {c : W ⟶ Y} {c' : W' ⟶ Y'} (hc : IsOverC
       = pullback.map W.hom W'.hom Y.hom Y'.hom c.left c'.left (𝟙 _)
         (by simp) (by simp) := rfl
   refine ⟨?_, ?_, ?_⟩ <;> rw [hleft]
-  · exact MorphismProperty.pullback_map (P := @IsAffineHom) hc.isAffineHom hc'.isAffineHom
+  · exact MorphismProperty.pullbackMap (P := @IsAffineHom) hc.isAffineHom hc'.isAffineHom
       (Over.w c).symm (Over.w c').symm
-  · exact MorphismProperty.pullback_map (P := @Flat) hc.flat hc'.flat
+  · exact MorphismProperty.pullbackMap (P := @Flat) hc.flat hc'.flat
       (Over.w c).symm (Over.w c').symm
-  · exact MorphismProperty.pullback_map (P := @Surjective) hc.surjective hc'.surjective
+  · exact MorphismProperty.pullbackMap (P := @Surjective) hc.surjective hc'.surjective
       (Over.w c).symm (Over.w c').symm
 
 /-- The identity is a cover. -/

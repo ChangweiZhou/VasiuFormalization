@@ -31,12 +31,12 @@ def awayBelowThreeOverLimitCone_isLimit :
   apply isLimitOfReflects
     (Over.forget (Spec (.of (CoordinateRing ((basePrime p hp).localRing)))))
   let e := awayBelowThreeFiniteEtaleTowerDiagramIso p hp hp5
-  let c := (Cones.postcompose e.inv).obj (awayBelowThreeOriginalLimitCone p hp hp5)
+  let c := (Cone.postcompose e.inv).obj (awayBelowThreeOriginalLimitCone p hp hp5)
   have hc : IsLimit c :=
     (IsLimit.postcomposeInvEquiv e (awayBelowThreeOriginalLimitCone p hp hp5)).symm
       (awayBelowThreeOriginalLimitCone_isLimit p hp hp5)
   apply hc.ofIsoLimit
-  refine Cones.ext (Iso.refl _) ?_
+  refine Cone.ext (Iso.refl _) ?_
   intro U
   change awayBelowThreeLevelProjection p hp hp5 U.unop ≫ 𝟙 _ =
     (𝟙 _) ≫ awayBelowThreeLevelProjection p hp hp5 U.unop

@@ -94,7 +94,7 @@ theorem map_finsupp_functional (f : (ι → R) →ₗ[R] R)
     intro y
     apply Finsupp.ext
     intro a
-    rw [LinearMap.sum_apply, Finsupp.finset_sum_apply]
+    rw [LinearMap.sum_apply, Finsupp.finsetSum_apply]
     change f (y a) = ∑ i : ι, f (fun j => if i = j then 1 else 0) * y a i
     rw [LinearMap.pi_apply_eq_sum_univ]
     apply Finset.sum_congr rfl

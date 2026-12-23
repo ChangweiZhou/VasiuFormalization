@@ -77,7 +77,7 @@ def actualTailBaseChangeConeIsLimit : IsLimit (actualTailBaseChangeCone (O := O)
   let α := actualTailBaseChangeStructure (O := O) (b := b) p
   let cF := actualTailBaseChangeCone (O := O) (b := b) p
   let cG := actualTailSpecCone O b
-  let f : (Cones.postcompose α).obj cF ⟶ cG :=
+  let f : (Cone.postcompose α).obj cF ⟶ cG :=
     { hom := pullback.snd _ _
       w := fun i => (actualTailBaseChangeProjection_snd p i).symm }
   exact isLimitOfIsPullbackOfIsConnected α cF cG f

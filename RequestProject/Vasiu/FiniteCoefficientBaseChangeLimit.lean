@@ -68,7 +68,7 @@ def finiteCoefficientBaseChangeConeIsLimit : IsLimit (finiteCoefficientBaseChang
   let α := finiteCoefficientBaseChangeStructure (R := R) p
   let cF := finiteCoefficientBaseChangeCone (R := R) p
   let cG := finiteCoefficientSpecCone D R
-  let f : (Cones.postcompose α).obj cF ⟶ cG :=
+  let f : (Cone.postcompose α).obj cF ⟶ cG :=
     { hom := pullback.snd _ _
       w := fun i => (finiteCoefficientBaseChangeProjection_snd p i).symm }
   exact isLimitOfIsPullbackOfIsConnected α cF cG f

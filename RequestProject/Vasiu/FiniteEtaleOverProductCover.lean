@@ -34,15 +34,15 @@ def finiteEtaleOverProductMap : pullback f₁ f₂ ⟶ pullback g₁ g₂ :=
 
 instance finiteEtaleOverProductMap_isFinite [IsFinite q₁] [IsFinite q₂] :
     IsFinite (finiteEtaleOverProductMap f₁ f₂ g₁ g₂ q₁ q₂ h₁ h₂) :=
-  MorphismProperty.pullback_map (P := @IsFinite) inferInstance inferInstance h₁.symm h₂.symm
+  MorphismProperty.pullbackMap (P := @IsFinite) inferInstance inferInstance h₁.symm h₂.symm
 
 instance finiteEtaleOverProductMap_etale [Etale q₁] [Etale q₂] :
     Etale (finiteEtaleOverProductMap f₁ f₂ g₁ g₂ q₁ q₂ h₁ h₂) :=
-  MorphismProperty.pullback_map (P := @Etale) inferInstance inferInstance h₁.symm h₂.symm
+  MorphismProperty.pullbackMap (P := @Etale) inferInstance inferInstance h₁.symm h₂.symm
 
 instance finiteEtaleOverProductMap_surjective [Surjective q₁] [Surjective q₂] :
     Surjective (finiteEtaleOverProductMap f₁ f₂ g₁ g₂ q₁ q₂ h₁ h₂) :=
-  MorphismProperty.pullback_map (P := @Surjective) inferInstance inferInstance h₁.symm h₂.symm
+  MorphismProperty.pullbackMap (P := @Surjective) inferInstance inferInstance h₁.symm h₂.symm
 
 instance finiteEtaleOverProductMap_epi [Etale q₁] [Etale q₂]
     [Surjective q₁] [Surjective q₂] :

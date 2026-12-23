@@ -99,7 +99,7 @@ theorem algebraMap_X_sub_C_mem_nonZeroDivisors {A E : Type*} [CommRing A] [CommR
   have hreg : X 0 - C φ ∈ (MvPolynomial (Fin 1) A)⁰ := by
     let e := MvPolynomial.uniqueAlgEquiv A (Fin 1)
     have he : e (X 0 - C φ) = Polynomial.X - Polynomial.C φ := by
-      simp [e, MvPolynomial.uniqueAlgEquiv, MvPolynomial.pUnitAlgEquiv]
+      simp [e, MvPolynomial.uniqueAlgEquiv, MvPolynomial.uniqueAlgEquiv]
     refine mem_nonZeroDivisors_iff_right.mpr fun q hq => ?_
     have : e q * (Polynomial.X - Polynomial.C φ) = 0 := by rw [← he, ← map_mul, hq, map_zero]
     rw [mul_comm, (Polynomial.monic_X_sub_C φ).mul_right_eq_zero_iff] at this
@@ -112,7 +112,7 @@ noncomputable def quotientXSubCAlgEquiv (A : Type*) [CommRing A] (φ : A) :
     (MvPolynomial (Fin 1) A ⧸ Ideal.span {(X 0 - C φ : MvPolynomial (Fin 1) A)}) ≃ₐ[A] A :=
   let e := MvPolynomial.uniqueAlgEquiv A (Fin 1)
   have he : e (X 0 - C φ) = Polynomial.X - Polynomial.C φ := by
-    simp [e, MvPolynomial.uniqueAlgEquiv, MvPolynomial.pUnitAlgEquiv]
+    simp [e, MvPolynomial.uniqueAlgEquiv, MvPolynomial.uniqueAlgEquiv]
   (Ideal.quotientEquivAlg (Ideal.span {(X 0 - C φ : MvPolynomial (Fin 1) A)})
     (Ideal.span {Polynomial.X - Polynomial.C φ}) e
       (by rw [Ideal.map_span, Set.image_singleton]; exact congrArg _ (congrArg _ he.symm))).trans

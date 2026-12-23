@@ -216,7 +216,7 @@ theorem surjective_comap_of_isUnit_three :
       rw [← RingHom.ker_eq_comap_bot]
       exact Ideal.mk_ker
     rw [h2]
-    exact IsLocalization.AtPrime.comap_maximalIdeal Oq q.asIdeal
+    exact IsLocalization.AtPrime.under_maximalIdeal Oq q.asIdeal
   -- `3` is invertible in `L`, so the level-three curve has an `L`-point
   have h3L : (3 : L) ≠ 0 := by
     have : IsUnit (algebraMap O L 3) := h3.map _

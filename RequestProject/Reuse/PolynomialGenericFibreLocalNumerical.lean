@@ -17,7 +17,7 @@ theorem localization_principal (R S : Type*) [CommRing R] [CommRing S]
     [IsPrincipalIdealRing R] : IsPrincipalIdealRing S := by
   constructor
   intro J
-  rw [← IsLocalization.map_comap M S J]
+  rw [← IsLocalization.map_under M S J]
   exact (inferInstance : (J.comap (algebraMap R S)).IsPrincipal).map_ringHom
     (algebraMap R S)
 
@@ -77,7 +77,7 @@ local instance genericPrime_isPrime : (genericPrime O q hq).IsPrime :=
     (constants_disjoint O q hq)
 
 theorem genericPrime_comap : (genericPrime O q hq).comap (algebraMap O[X] (FractionRing O)[X]) = q :=
-  IsLocalization.comap_map_of_isPrime_disjoint (constantDenominators O) (FractionRing O)[X] inferInstance
+  IsLocalization.under_map_of_isPrime_disjoint (constantDenominators O) (FractionRing O)[X] inferInstance
     (constants_disjoint O q hq)
 
 /-- Exact O[X]-algebra comparison, not a replacement of the original local ring. -/

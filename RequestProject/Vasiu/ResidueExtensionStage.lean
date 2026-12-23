@@ -51,7 +51,7 @@ theorem residueExtensionStage_maximal_comap :
       (algebraMap R (residueExtensionStage f)) = IsLocalRing.maximalIdeal R := by
   rw [IsScalarTower.algebraMap_eq R (MvPolynomial (Fin n) R), ← Ideal.comap_comap,
     ← Ideal.under_def (A := MvPolynomial (Fin n) R),
-    IsLocalization.AtPrime.comap_maximalIdeal (residueExtensionStage f)
+    IsLocalization.AtPrime.under_maximalIdeal (residueExtensionStage f)
       (RingHom.ker f.toRingHom)]
   ext r
   change f (algebraMap R (MvPolynomial (Fin n) R) r) = 0 ↔

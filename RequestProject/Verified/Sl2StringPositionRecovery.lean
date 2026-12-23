@@ -258,11 +258,11 @@ theorem F_pow_basis_eq_zero_iff (D : BasedSl2StringData R M)
     simp [key]
 
 /-- The upper tail of the based string beginning at position `r`. -/
-def upperTail (D : BasedSl2StringData R M) (r : Fin D.dimension) : Submodule R M :=
+noncomputable def upperTail (D : BasedSl2StringData R M) (r : Fin D.dimension) : Submodule R M :=
   Submodule.span R (D.basis '' {i | r.val ≤ i.val})
 
 /-- The lower tail of the based string ending at position `r`. -/
-def lowerTail (D : BasedSl2StringData R M) (r : Fin D.dimension) : Submodule R M :=
+noncomputable def lowerTail (D : BasedSl2StringData R M) (r : Fin D.dimension) : Submodule R M :=
   Submodule.span R (D.basis '' {i | i.val ≤ r.val})
 
 /-- **Exact raising-kernel filtration in the rank-one string of corrected

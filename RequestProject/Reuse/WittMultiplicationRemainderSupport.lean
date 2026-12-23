@@ -16,7 +16,7 @@ theorem wittMultiplication_remainder_support (n : ℕ) (d : (Fin 2 × ℕ) →�
     simpa only [Finsupp.weight_apply,Finsupp.sum,nsmul_eq_mul,Nat.cast_id] using! hh
   have hv (j : Fin 2 × ℕ) (hj : j ∈ d.support) :
       (if j.1=0 then p^j.2 else 0) ≤ p^n * (if j.1=0 then 1 else 0) := by
-    have hjv : j ∈ (WittVector.polyOfInterest p n).vars := (mem_vars j).mpr ⟨d,hd,hj⟩
+    have hjv : j ∈ (WittVector.polyOfInterest p n).vars := (mem_vars_iff_mem_support j).mpr ⟨d,hd,hj⟩
     have hjb := WittVector.polyOfInterest_vars p n hjv
     have hjn : j.2 ≤ n := Nat.le_of_lt_succ (Finset.mem_range.mp (Finset.mem_product.mp hjb).2)
     by_cases h : j.1=0

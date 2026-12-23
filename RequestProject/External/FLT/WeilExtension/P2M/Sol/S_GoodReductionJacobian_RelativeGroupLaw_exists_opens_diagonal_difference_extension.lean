@@ -268,7 +268,7 @@ theorem ringKrullDim_stalk_fromSpecStalk {X : Scheme.{u}} (x : X) (p : ↥(Spec 
   letI : Algebra Γ(X, U) (X.presheaf.stalk x) :=
     TopCat.Presheaf.algebra_section_stalk X.presheaf ⟨x, hxU⟩
   haveI := hU.isLocalization_stalk ⟨x, hxU⟩
-  exact_mod_cast IsLocalization.height_comap (hU.primeIdealOf ⟨x, hxU⟩).asIdeal.primeCompl p.asIdeal
+  exact_mod_cast IsLocalization.height_under (hU.primeIdealOf ⟨x, hxU⟩).asIdeal.primeCompl p.asIdeal
 
 theorem exists_specializes_diagonal_of_ringKrullDim_le_one_of_quotient_add_height
     {R : Type u} [CommRing R] {T : Scheme.{u}} [IsLocallyNoetherian T]

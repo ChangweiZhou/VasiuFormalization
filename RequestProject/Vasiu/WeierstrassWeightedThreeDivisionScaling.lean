@@ -33,7 +33,7 @@ lemma scaled_threeDivision_split (W V : WeierstrassCurve R)
     _ = (C 3 * ∏ i : Fin 4, (X - C (xs i))).eval₂ C (C π * X) :=
       congrArg (fun p : R[X] => p.eval₂ C (C π * X)) hs
     _ = (C π) ^ 4 * (C 3 * ∏ i : Fin 4, (X - C (zs i))) := by
-      simp only [eval₂_one, eval₂_mul, eval₂_C, eval₂_finset_prod, eval₂_sub, eval₂_X,
+      simp only [eval₂_one, eval₂_mul, eval₂_C, eval₂_finsetProd, eval₂_sub, eval₂_X,
         hx, C_mul, Fin.prod_univ_succ, Fin.prod_univ_zero]
       ring
 

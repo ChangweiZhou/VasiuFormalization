@@ -11,7 +11,7 @@ variable (R : Type*) [CommRing R] [IsDomain R] [IsDiscreteValuationRing R]
 theorem nativeGoodReduction_integralModel_isElliptic :
     (WeierstrassCurve.integralModel R W).IsElliptic := by
   have hred : (W.reduction R).IsElliptic :=
-    (WeierstrassCurve.isGoodReduction_iff_isElliptic_reduction R).mp inferInstance
+    (WeierstrassCurve.hasGoodReduction_iff_isElliptic_reduction R).mp inferInstance
   have hu := (W.reduction R).isElliptic_iff.mp hred
   have hn : IsLocalRing.residue R (WeierstrassCurve.integralModel R W).Δ ≠ 0 := by
     simpa only [WeierstrassCurve.reduction, WeierstrassCurve.map_Δ,

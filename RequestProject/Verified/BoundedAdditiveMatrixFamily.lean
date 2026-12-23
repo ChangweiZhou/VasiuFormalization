@@ -288,9 +288,9 @@ theorem matrixNestedCoeff_bivariateAdd
   simp_rw [Matrix.map_apply]
   simp_rw [twoVarToNested_C]
   unfold nestedCoeff
-  rw [Polynomial.finset_sum_coeff]
+  rw [Polynomial.finsetSum_coeff]
   simp_rw [Polynomial.coeff_mul_C]
-  rw [Polynomial.finset_sum_coeff]
+  rw [Polynomial.finsetSum_coeff]
   simp_rw [Polynomial.coeff_mul_C]
   have h : ∀ x : Fin p, (((Polynomial.C (Polynomial.X : Polynomial R) + Polynomial.X) ^ (x : ℕ)).coeff b).coeff a = 
       nestedCoeff a b ((Polynomial.C (Polynomial.X : Polynomial R) + Polynomial.X) ^ (x : ℕ)) := by
@@ -327,9 +327,9 @@ theorem matrixNestedCoeff_bivariateAdd_eq_zero
   simp_rw [Matrix.map_apply]
   simp_rw [twoVarToNested_C]
   unfold nestedCoeff
-  rw [Polynomial.finset_sum_coeff]
+  rw [Polynomial.finsetSum_coeff]
   simp_rw [Polynomial.coeff_mul_C]
-  rw [Polynomial.finset_sum_coeff]
+  rw [Polynomial.finsetSum_coeff]
   simp_rw [Polynomial.coeff_mul_C]
   have h : ∀ x : Fin p, (((Polynomial.C (Polynomial.X : Polynomial R) + Polynomial.X) ^ (x : ℕ)).coeff b).coeff a = 
       nestedCoeff a b ((Polynomial.C (Polynomial.X : Polynomial R) + Polynomial.X) ^ (x : ℕ)) := by
@@ -402,7 +402,7 @@ theorem twoVarToNested_bivariateAt_zero_nestedCoeff
   unfold bivariateAt
   simp [Matrix.map_apply, Matrix.sum_apply, Matrix.smul_apply, twoVarToNested_X_zero, twoVarToNested_C]
   unfold nestedCoeff
-  rw [Polynomial.finset_sum_coeff]
+  rw [Polynomial.finsetSum_coeff]
   have h3 : ∀ x : Fin p, (Polynomial.C (Polynomial.X : Polynomial R) ^ x.val).coeff 0 = Polynomial.X ^ x.val := by
     intro x
     rw [← Polynomial.C_pow, Polynomial.coeff_C]
@@ -414,7 +414,7 @@ theorem twoVarToNested_bivariateAt_zero_nestedCoeff
     rw [Polynomial.coeff_mul, Finset.Nat.sum_antidiagonal_eq_sum_range_succ_mk]
     simp [h3]
   rw [Finset.sum_congr rfl (fun x _ => by rw [h2])]
-  rw [Polynomial.finset_sum_coeff]
+  rw [Polynomial.finsetSum_coeff]
   simp_rw [Polynomial.coeff_mul_C, Polynomial.coeff_X_pow]
   rw [Finset.sum_eq_single ⟨a, ha⟩]
   · simp
@@ -466,7 +466,7 @@ theorem matrixNestedCoeff_bivariateAt_mul
   ext i j
   simp [matrixNestedCoeff]
   rw [Matrix.mul_apply]
-  simp only [nestedCoeff, Polynomial.finset_sum_coeff]
+  simp only [nestedCoeff, Polynomial.finsetSum_coeff]
   apply Finset.sum_congr rfl
   intro k _
   rw [twoVarToNested_bivariateAt_zero_apply]
@@ -477,7 +477,7 @@ theorem matrixNestedCoeff_bivariateAt_mul
   -- Now need to show: (F.universalPolynomial i k).coeff a = F.coeff ⟨a, ha⟩ i k
   congr 1
   unfold universalPolynomial
-  simp [Matrix.sum_apply, Matrix.smul_apply, Polynomial.finset_sum_coeff]
+  simp [Matrix.sum_apply, Matrix.smul_apply, Polynomial.finsetSum_coeff]
   rw [Finset.sum_eq_single ⟨a, ha⟩] <;> simp [Finset.mem_univ, Fin.ext_iff]
   intro b _ hab; exact absurd hab.symm ‹_›
 

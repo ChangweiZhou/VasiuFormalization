@@ -23,7 +23,7 @@ def overLimitBaseChange_isLimit :
 
 /-- The rational/changed-base cone transported to the pulled-back diagram. -/
 def overLimitBaseChange_comparisonCone : Cone (F ⋙ Over.pullback f) :=
-  (Cones.postcompose α.hom).obj cG
+  (Cone.postcompose α.hom).obj cG
 
 def overLimitBaseChange_comparisonCone_isLimit :
     IsLimit (overLimitBaseChange_comparisonCone f cG α) :=

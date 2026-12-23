@@ -12,7 +12,7 @@ def commutingImageSubgroup (f : M →* G) : Subgroup G :=
   Subgroup.closure (Set.range f)
 
 def commutingImageCommGroup (f : M →* G) : CommGroup (commutingImageSubgroup f) :=
-  Subgroup.closureCommGroupOfComm (by
+  Subgroup.isMulCommutative_closure (by
     rintro x ⟨a,rfl⟩ y ⟨b,rfl⟩
     intro _
     show f a * f b = f b * f a

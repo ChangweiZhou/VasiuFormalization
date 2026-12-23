@@ -17,7 +17,7 @@ theorem localizationAtPointSpecMap_closedPoint
     localizationAtPointSpecMap B s
       (IsLocalRing.closedPoint (Localization.AtPrime s.asIdeal)) = s := by
   apply PrimeSpectrum.ext
-  exact IsLocalization.AtPrime.comap_maximalIdeal
+  exact IsLocalization.AtPrime.under_maximalIdeal
     (Localization.AtPrime s.asIdeal) s.asIdeal
 
 theorem proper_affine_geometricallyConnected_fibre_of_localization_good_fibre

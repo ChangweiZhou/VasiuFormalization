@@ -36,13 +36,13 @@ def originalPrescribedDrinfeldOverLimitCone :
 def originalPrescribedDrinfeldOverLimitCone_isLimit :
     IsLimit (originalPrescribedDrinfeldOverLimitCone R) := by
   apply isLimitOfReflects (Over.forget (Spec (CommRingCat.of (CoordinateRing R))))
-  let c := (Cones.postcompose (originalPrescribedFiniteEtaleTowerDiagramIso R).inv).obj
+  let c := (Cone.postcompose (originalPrescribedFiniteEtaleTowerDiagramIso R).inv).obj
     (originalPrescribedDrinfeldLimitCone R)
   have hc : IsLimit c :=
     (IsLimit.postcomposeInvEquiv (originalPrescribedFiniteEtaleTowerDiagramIso R)
       (originalPrescribedDrinfeldLimitCone R)).symm (originalPrescribedDrinfeldLimitCone_isLimit R)
   apply hc.ofIsoLimit
-  refine Cones.ext (Iso.refl _) ?_
+  refine Cone.ext (Iso.refl _) ?_
   intro j
   change (originalPrescribedDrinfeldLimitCone R).π.app j ≫ 𝟙 _ =
     (𝟙 (originalPrescribedDrinfeldLimitScheme R)) ≫ originalPrescribedDrinfeldLimitProjection R j.unop

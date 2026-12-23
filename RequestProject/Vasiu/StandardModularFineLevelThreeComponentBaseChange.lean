@@ -20,10 +20,10 @@ namespace VasiuICM.PolynomialLocalizationBaseChange
 universe u v
 variable (k : Type u) (K : Type v) [Field k] [Field K] [Algebra k K]
 def polynomialTensorEquiv : k[X] ⊗[k] K ≃ₐ[k] K[X] :=
-  (Algebra.TensorProduct.congr (MvPolynomial.pUnitAlgEquiv.{u,0} k).symm
+  (Algebra.TensorProduct.congr (MvPolynomial.uniqueAlgEquiv.{u,0} k).symm
     (AlgEquiv.refl : K ≃ₐ[k] K)).trans
     (MvPolynomial.scalarRTensorAlgEquiv.trans
-      ((MvPolynomial.pUnitAlgEquiv K).restrictScalars k))
+      ((MvPolynomial.uniqueAlgEquiv K).restrictScalars k))
 theorem localizationTensor_isDomain (d : k[X]) (hd : d ≠ 0) :
     IsDomain (Localization.Away d ⊗[k] K) := by
   let A := k[X] ⊗[k] K

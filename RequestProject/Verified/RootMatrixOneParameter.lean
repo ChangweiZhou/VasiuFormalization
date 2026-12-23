@@ -382,7 +382,7 @@ theorem rootMatrixCoordinatePullback_represents_family {p : ℕ} (hp : 0 < p)
   unfold rootMatrixCoordinatePullback
   simp only [MvPolynomial.aeval_X]
   -- Evaluate the polynomial sum
-  rw [Polynomial.eval₂_finset_sum]
+  rw [Polynomial.eval₂_finsetSum]
   simp only [Polynomial.eval₂_mul, Polynomial.eval₂_C, Polynomial.eval₂_X_pow]
   -- Now unfold rootMatrixOneParameter_natural and rootMatrixExpGL
   unfold rootMatrixOneParameter_natural rootMatrixExpGL
@@ -418,7 +418,7 @@ theorem rootMatrixCoordinatePullback_represents_family {p : ℕ} (hp : 0 < p)
   -- Distribute Matrix.toLinAlgEquiv'.symm inside the sum on RHS  
   have h_symm_sum : Matrix.toLinAlgEquiv'.symm (∑ x : Fin p, t ^ (x : ℕ) • factorialInverseCoefficient fa x • Matrix.toLinAlgEquiv' ((X.map (algebraMap R A)) ^ (x : ℕ))) = 
     ∑ x : Fin p, Matrix.toLinAlgEquiv'.symm (t ^ (x : ℕ) • factorialInverseCoefficient fa x • Matrix.toLinAlgEquiv' ((X.map (algebraMap R A)) ^ (x : ℕ))) := by
-    exact Matrix.toLinAlgEquiv'.symm.map_sum _ _
+    exact map_sum Matrix.toLinAlgEquiv'.symm _ _
   rw [h_symm_sum]
   -- Now both sides are sums, need to distribute the indexing
   simp only [Matrix.sum_apply]

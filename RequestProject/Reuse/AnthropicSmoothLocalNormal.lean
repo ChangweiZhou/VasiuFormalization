@@ -42,7 +42,7 @@ theorem Algebra.Smooth.isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime
   set q : Ideal Sf := p.map (algebraMap S Sf) with hq
   haveI hqp : q.IsPrime := IsLocalization.isPrime_of_isPrime_disjoint (Submonoid.powers f) Sf p hp hdisj
   have hcomap : q.comap (algebraMap S Sf) = p :=
-    IsLocalization.comap_map_of_isPrime_disjoint (Submonoid.powers f) Sf hp hdisj
+    IsLocalization.under_map_of_isPrime_disjoint (Submonoid.powers f) Sf hp hdisj
 
   have hunit : IsUnit (algebraMap S Sₚ f) := IsLocalization.map_units Sₚ (⟨f, hf⟩ : p.primeCompl)
   letI : Algebra Sf Sₚ := (IsLocalization.Away.lift f hunit).toAlgebra

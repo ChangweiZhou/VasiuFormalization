@@ -398,7 +398,7 @@ noncomputable def ProEtaleRealization.above {T : FiniteEtaleTower Y}
     refine isLimitOfReflects (Over.forget (T.obj i₀)) ?_
     have hR := (R.reindex (upperInclusion i₀) (upperInclusion_cofinal i₀)).isLimit
     have h2 := isLimitOfPreserves (Over.forget Y) hR
-    refine IsLimit.ofIsoLimit h2 (Cones.ext (Iso.refl _) ?_)
+    refine IsLimit.ofIsoLimit h2 (Cone.ext (Iso.refl _) ?_)
     intro j
     simp [ProEtaleRealization.reindex, ProEtaleRealization.proj,
       FiniteEtaleTower.reindexFunctor, upperInclusion]

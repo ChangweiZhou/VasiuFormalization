@@ -83,7 +83,7 @@ theorem kmf2_polyasc_isRegularLocalRing_localization_atPrime_of_comap_C_eq_bot
       (Polynomial (FractionRing D)) Q inferInstance hdisj
   have hcom : (Q.map (algebraMap (Polynomial D) (Polynomial (FractionRing D)))).comap
       (algebraMap (Polynomial D) (Polynomial (FractionRing D))) = Q :=
-    IsLocalization.comap_map_of_isPrime_disjoint
+    IsLocalization.under_map_of_isPrime_disjoint
       ((nonZeroDivisors D).map (Polynomial.C : D →+* Polynomial D))
       (Polynomial (FractionRing D)) inferInstance hdisj
   have htrans := IsLocalization.isLocalization_isLocalization_atPrime_isLocalization

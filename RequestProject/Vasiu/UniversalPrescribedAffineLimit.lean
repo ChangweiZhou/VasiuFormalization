@@ -21,7 +21,7 @@ def prescribedThreePowerRawLimitCone : Cone ((prescribedThreePowerRingDiagram R)
   Scheme.Spec.mapCone (colimit.cocone (prescribedThreePowerRingDiagram R)).op
 
 def prescribedThreePowerLimitCone : Cone (prescribedThreePowerDiagram R) :=
-  (Cones.postcompose (prescribedThreePowerSpecComparisonIso R).inv).obj
+  (Cone.postcompose (prescribedThreePowerSpecComparisonIso R).inv).obj
     (prescribedThreePowerRawLimitCone R)
 
 def prescribedThreePowerLimitCone_isLimit : IsLimit (prescribedThreePowerLimitCone R) :=

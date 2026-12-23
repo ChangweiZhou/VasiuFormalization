@@ -41,7 +41,7 @@ theorem transition_isFinite_baseChange (T : FiniteEtaleTower Y) (g : Y' ⟶ Y)
     (Limits.pullback.fst (T.toBase j) g ≫ T.transition h)
     (Limits.pullback.snd (T.toBase j) g)
     (by rw [Category.assoc, T.transition_over h, Limits.pullback.condition]))
-  exact MorphismProperty.baseChange_map' (P := @IsFinite) g
+  exact MorphismProperty.pullbackLift_fst_snd (P := @IsFinite) g
     (T.transition_over h).symm hf
 
 end FiniteEtaleTower

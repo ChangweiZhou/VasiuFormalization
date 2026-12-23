@@ -26,7 +26,7 @@ abbrev sqMap (i : 𝒲.I₀) : pullback (𝒲.f i ≫ v) (𝒲.f i ≫ v) ⟶ pu
   pullback.map _ _ _ _ (𝒲.f i) (𝒲.f i) (𝟙 X) (Category.comp_id _) (Category.comp_id _)
 
 scoped instance (i : 𝒲.I₀) : IsOpenImmersion (sqMap v 𝒲 i) :=
-  MorphismProperty.pullback_map (P := @IsOpenImmersion) inferInstance inferInstance rfl rfl
+  MorphismProperty.pullbackMap (P := @IsOpenImmersion) inferInstance inferInstance rfl rfl
 
 theorem isSeparated_of_openCover [∀ i, IsSeparated (𝒲.f i ≫ v)]
     (h : ∀ z₁ z₂ : X₁, v z₁ = v z₂ → ∃ i, z₁ ∈ Set.range (𝒲.f i) ∧ z₂ ∈ Set.range (𝒲.f i)) :

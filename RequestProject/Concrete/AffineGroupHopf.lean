@@ -110,13 +110,13 @@ theorem bialgHom_comp_antipode (f : A →ₐc[R] B) :
   have hmG : m * G = 1 := by
     have h := LinearMap.convMul_comp_coalgHom_distrib (R := R)
       (toConv (LinearMap.id (R := R) (M := B))) (toConv (HopfAlgebra.antipode R (A := B)))
-      (f : A →ₗc[R] B)
+      f.toCoalgHom
     rw [convMul_id_antipode] at h
     apply toConv_injective.eq_iff.mpr
     refine LinearMap.ext fun a => ?_
     have h2 := LinearMap.congr_fun h a
     have hc : Coalgebra.counit (R := R) ((f : A →ₗ[R] B) a) = Coalgebra.counit (R := R) a :=
-      LinearMap.congr_fun (CoalgHomClass.counit_comp (f : A →ₗc[R] B)) a
+      LinearMap.congr_fun (CoalgHomClass.counit_comp f.toCoalgHom) a
     simp only [hG, hm, LinearMap.convOne_def, LinearMap.comp_apply, LinearMap.convMul_apply,
       LinearMap.id_comp, Algebra.linearMap_apply] at h2 ⊢
     rw [← hc]

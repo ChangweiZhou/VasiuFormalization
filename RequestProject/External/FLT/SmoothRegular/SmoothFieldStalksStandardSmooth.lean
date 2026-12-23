@@ -48,7 +48,7 @@ theorem kmf2_fiber_input_of_standardSmooth_case
       (Localization.Away f) p hp hdisj
   have hcomap : (p.map (algebraMap A (Localization.Away f))).comap
       (algebraMap A (Localization.Away f)) = p :=
-    IsLocalization.comap_map_of_isPrime_disjoint (Submonoid.powers f)
+    IsLocalization.under_map_of_isPrime_disjoint (Submonoid.powers f)
       (Localization.Away f) hp hdisj
 
   haveI : IsRegularLocalRing

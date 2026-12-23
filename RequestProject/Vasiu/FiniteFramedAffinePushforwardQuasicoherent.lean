@@ -27,13 +27,13 @@ theorem finite_framed_affine_pushforward_isQuasicoherent
         (p ≫ e.hom) M U hcover η hη haff r)
   letI : IsIso N.fromTildeΓ := (isIso_fromTildeΓ_iff_isLocalizing N).mpr hloc
   let presN : N.Presentation :=
-    SheafOfModules.Presentation.of_isIso.{u,u,u} N.fromTildeΓ
+    SheafOfModules.Presentation.ofIsIso.{u,u,u} N.fromTildeΓ
       (presentationTilde.{u} (moduleSpecΓFunctor.obj N) .univ (by simp) _ (Submodule.span_eq _))
   let J : N.restrict e.hom ≅ P :=
     (Scheme.Modules.restrictFunctor e.hom).mapIso
         ((Scheme.Modules.pushforwardComp p e.hom).app M).symm ≪≫
       (Scheme.Modules.restrictFunctorAdjCounitIso e.hom).app P
-  exact (SheafOfModules.Presentation.of_isIso.{u,u,u} J.hom
+  exact (SheafOfModules.Presentation.ofIsIso.{u,u,u} J.hom
     (Scheme.Modules.presentationRestrict e.hom presN)).isQuasicoherent
 
 namespace AbelianSchemeCore

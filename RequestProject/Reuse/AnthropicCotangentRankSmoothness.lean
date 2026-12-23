@@ -206,7 +206,7 @@ theorem isDomain_localization_of_isSmoothAt
     IsLocalization.isPrime_of_isPrime_disjoint (Submonoid.powers f) _ P ‹_› hdisj
   have hcomap : (P.map (algebraMap C (Localization.Away f))).comap
       (algebraMap C (Localization.Away f)) = P :=
-    IsLocalization.comap_map_of_isPrime_disjoint (Submonoid.powers f) _ ‹_› hdisj
+    IsLocalization.under_map_of_isPrime_disjoint (Submonoid.powers f) _ ‹_› hdisj
   haveI : IsDomain (Localization.AtPrime (P.map (algebraMap C (Localization.Away f)))) :=
     (Algebra.Smooth.isDomain_and_isIntegrallyClosed_of_isLocalization_atPrime R (Localization.Away f)
       (P.map (algebraMap C (Localization.Away f))) _).1

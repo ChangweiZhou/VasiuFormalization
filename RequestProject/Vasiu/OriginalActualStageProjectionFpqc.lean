@@ -24,7 +24,7 @@ theorem originalPrescribedLimitProjection_fpqc
     QuasiCompact (originalPrescribedDrinfeldLimitProjection R i) := by
   let T := originalPrescribedFiniteEtaleTower R
   let e := originalPrescribedFiniteEtaleTowerDiagramIso R
-  let c := (Cones.postcompose e.inv).obj (originalPrescribedDrinfeldLimitCone R)
+  let c := (Cone.postcompose e.inv).obj (originalPrescribedDrinfeldLimitCone R)
   have hc : IsLimit c :=
     (IsLimit.postcomposeInvEquiv e (originalPrescribedDrinfeldLimitCone R)).symm
       (originalPrescribedDrinfeldLimitCone_isLimit R)
