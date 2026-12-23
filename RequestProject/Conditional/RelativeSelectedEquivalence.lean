@@ -30,7 +30,9 @@ local instance : Algebra R (T.SelectedCompletedStage i) :=
   (T.stageDecomposition i).factor_algebra _
 local instance : IsLocalRing (T.SelectedCompletedStage i) :=
   (T.stageDecomposition i).factor_local _
-local instance selectedBaseHenselian : HenselianLocalRing (T.SelectedCompletedStage i) :=
+-- Lean 4.31 refuses an instance whose argument `D` cannot be inferred (it could never
+-- fire before either); the proofs below install it with `letI`.
+abbrev selectedBaseHenselian : HenselianLocalRing (T.SelectedCompletedStage i) :=
   D.selectedBaseHenselian
 local instance : CommRing (T.SemilocalStage (i + 1)) := T.stageCommRing (i + 1)
 local instance : Algebra R (T.SemilocalStage (i + 1)) := T.stageAlgebra (i + 1)
@@ -110,7 +112,9 @@ noncomputable def nextSelectedSectionOverBase :
       -- By definition of `algebraMap`, we know that it is the composition of the selected factor map and the section map.
       simp [algebraMap];
       intro r;
-      convert selectedFactorMap_section_compatible ( T.stageDecomposition i ) ( T.stageDecomposition ( i + 1 ) ) ( T.semilocalStageMap i ) ( T.stageSection i ) ( T.stageSection ( i + 1 ) ) ( T.sectionCompatible i ) |> congrArg ( fun f => f r ) using 1 }
+      convert selectedFactorMap_section_compatible ( T.stageDecomposition i ) ( T.stageDecomposition ( i + 1 ) ) ( T.semilocalStageMap i ) ( T.stageSection i ) ( T.stageSection ( i + 1 ) ) ( T.sectionCompatible i ) |> congrArg ( fun f => f r ) using 1 <;> try with_unfolding_all rfl
+      -- Mathlib v4.31: `convert` no longer closes this definitional goal itself.
+      all_goals try with_unfolding_all rfl }
 
 /-
 **Compatibility of the two selected-base maps with the relative section.**
@@ -118,9 +122,10 @@ noncomputable def nextSelectedSectionOverBase :
 theorem nextSelectedSectionOverBase_comp :
     (nextSelectedSectionOverBase T i).comp
       (relativeToNextSelectedOverBase T i D) = T.relativeAdjacentSection i := by
-  convert T.relativeToNextSelected_section_compatible i using 1;
+  convert T.relativeToNextSelected_section_compatible i using 1 <;> try with_unfolding_all rfl;
   simp +decide [AlgHom.ext_iff];
   convert Iff.rfl
+  all_goals try with_unfolding_all rfl
 
 /-- **The forward selected-factor map `α : Fᵢ → Sᵢ₁`.** -/
 noncomputable def relativeSelectedToNextSelected :
@@ -156,7 +161,7 @@ noncomputable def nextRawToRelativeSelected :
   let f := p.toRingHom.comp (T.nextRawStageToRelative i).toRingHom
   refine { f with commutes' := ?_ }
   intro r;
-  convert p.commutes ( algebraMap R ( T.SelectedCompletedStage i ) r ) using 1;
+  convert p.commutes ( algebraMap R ( T.SelectedCompletedStage i ) r ) using 1 <;> try with_unfolding_all rfl;
   simp +decide [f]
 
 /-- **Section compatibility of the raw map used for `β`.** -/
@@ -206,7 +211,10 @@ theorem nextSelectedToRelativeSelected_comp_projection :
       ((T.stageDecomposition (i + 1)).factorProjection
         (selectedFactorIndex (P := T.stageDecomposition (i + 1))
           (T.stageSection (i + 1)))) = nextRawToRelativeSelected T i D := by
-  grind +locals
+  -- Mathlib v4.31: `grind` no longer finds this; it is the chosen map's defining property.
+  delta nextSelectedToRelativeSelected
+  generalize_proofs hp
+  exact hp.choose_spec.1
 
 /-- **Balancing identity for the two descriptions of a raw transition in the
 relative tensor algebra.** -/
@@ -231,21 +239,21 @@ theorem nextSelectedToRelativeSelected_commutes_selectedStageMap
     algebraMap (T.SelectedCompletedStage i) (T.RelativeSelectedFactor i D) s := by
   obtain ⟨x, hx⟩ : ∃ x : T.SemilocalStage i, s = T.rawStageToSelected i x := by
     have h_surjective : Function.Surjective (T.rawStageToSelected i) := by
-      convert ( T.stageDecomposition i ).factorProjection_surjective _ using 1;
+      convert ( T.stageDecomposition i ).factorProjection_surjective _ using 1 <;> try with_unfolding_all rfl;
     exact h_surjective s |> Exists.imp fun x hx => hx.symm;
   have h_comm : T.nextSelectedToRelativeSelected i D (selectedStageMap T i (T.rawStageToSelected i x)) = T.nextRawToRelativeSelected i D (T.semilocalStageMap i x) := by
-    convert congr_arg ( fun f => f x ) ( selectedFactorMap_of_compatible_sections ( T.stageDecomposition i ) ( T.stageDecomposition ( i + 1 ) ) ( T.semilocalStageMap i ) ( T.stageSection i ) ( T.stageSection ( i + 1 ) ) ( T.sectionCompatible i ) |> Exists.choose_spec |> And.left ) using 1;
+    convert congr_arg ( fun f => f x ) ( selectedFactorMap_of_compatible_sections ( T.stageDecomposition i ) ( T.stageDecomposition ( i + 1 ) ) ( T.semilocalStageMap i ) ( T.stageSection i ) ( T.stageSection ( i + 1 ) ) ( T.sectionCompatible i ) |> Exists.choose_spec |> And.left ) using 1 <;> try with_unfolding_all rfl;
     simp +decide [ ← nextSelectedToRelativeSelected_comp_projection ];
     apply Iff.intro;
     · intro h;
-      convert congr_arg ( fun f => f x ) ( selectedFactorMap_of_compatible_sections ( T.stageDecomposition i ) ( T.stageDecomposition ( i + 1 ) ) ( T.semilocalStageMap i ) ( T.stageSection i ) ( T.stageSection ( i + 1 ) ) ( T.sectionCompatible i ) |> Exists.choose_spec |> And.left ) using 1;
+      convert congr_arg ( fun f => f x ) ( selectedFactorMap_of_compatible_sections ( T.stageDecomposition i ) ( T.stageDecomposition ( i + 1 ) ) ( T.semilocalStageMap i ) ( T.stageSection i ) ( T.stageSection ( i + 1 ) ) ( T.sectionCompatible i ) |> Exists.choose_spec |> And.left ) using 1 <;> try with_unfolding_all rfl;
     · exact fun h => congr_arg _ h;
-  convert h_comm using 1;
+  convert h_comm using 1 <;> try with_unfolding_all rfl;
   · exact hx.symm ▸ rfl;
   · simp +decide [ hx, nextRawToRelativeSelected ];
     rw [ nextRawStageToRelative_transition ];
     · convert rfl;
-      convert ( D.decomposition.factorProjection ( selectedFactorIndex ( T.relativeAdjacentSection i ) ) ).commutes ( T.rawStageToSelected i x ) using 1;
+      convert ( D.decomposition.factorProjection ( selectedFactorIndex ( T.relativeAdjacentSection i ) ) ).commutes ( T.rawStageToSelected i x ) using 1 <;> try with_unfolding_all rfl;
     · exact D
 
 /-- **The reverse map `β`, bundled over the selected base without changing its
@@ -299,7 +307,7 @@ theorem relativeSelectedToNextSelected_comp :
   -- By factorProjection_surjective for stage i+1 choose d with rawStageToSelected(i+1)d=y.
   obtain ⟨d, hd⟩ : ∃ d : T.SemilocalStage (i + 1), x = T.rawStageToSelected (i + 1) d := by
     have h_surjective : Function.Surjective (T.rawStageToSelected (i + 1)) := by
-      convert ( T.stageDecomposition ( i + 1 ) ).factorProjection_surjective _ using 1;
+      convert ( T.stageDecomposition ( i + 1 ) ).factorProjection_surjective _ using 1 <;> try with_unfolding_all rfl;
     exact h_surjective x |> Exists.imp fun d hd => hd.symm;
   exact hx ( hd ▸ relativeSelectedToNextSelected_comp_on_projection T i D d )
 
@@ -411,7 +419,7 @@ theorem relativeSelectedFactor_faithful
   have := @selectedFactor_faithful_of_pretransitive;
   convert this ( D.functoriality ) ( T.relativeAdjacentAction i hi ) _ _ _;
   · exact T.adjacentFintype i;
-  · convert factorIndexAction_isPretransitive D.functoriality ( T.relativeAdjacentAction i hi ) ( T.relativeAdjacent_isInvariant i hi hTwoR ) D.faithful using 1;
+  · convert factorIndexAction_isPretransitive D.functoriality ( T.relativeAdjacentAction i hi ) ( T.relativeAdjacent_isInvariant i hi hTwoR ) D.faithful using 1 <;> try with_unfolding_all rfl;
     exact T.adjacentFintype i;
   · convert D.faithful
 
@@ -426,10 +434,10 @@ theorem relativeNextSelected_faithful
     FaithfulSMul (T.SelectedCompletedStage i)
       (T.SelectedCompletedStage (i + 1)) := by
   have := relativeSelectedFactor_faithful T i D hi hTwoR;
-  convert this using 1;
+  convert this using 1 <;> try with_unfolding_all rfl;
   constructor <;> intro h;
-  · convert this using 1;
-  · convert h.of_injective ( relativeSelectedEquivNextSelectedOverBase T i D |> AlgEquiv.toAlgHom |> AlgHom.toLinearMap ) ( relativeSelectedEquivNextSelectedOverBase T i D |> AlgEquiv.injective ) using 1
+  · convert this using 1 <;> try with_unfolding_all rfl;
+  · convert h.of_injective ( relativeSelectedEquivNextSelectedOverBase T i D |> AlgEquiv.toAlgHom |> AlgHom.toLinearMap ) ( relativeSelectedEquivNextSelectedOverBase T i D |> AlgEquiv.injective ) using 1 <;> try with_unfolding_all rfl
 
 /-- **Relative adjacent alternative derived from the raw order-two system.**
 The section selects the relevant factor, while all faithfulness is supplied by
