@@ -14,8 +14,8 @@ variable {R : Type u} {S : Type v} [CommRing R] [CommRing S]
   (ρ : R →+* S) (F : MvPolynomial (Fin 3) R) (hF : F.IsHomogeneous 3)
 
 theorem polynomialCoordinateCoefficientMap_constants (j : Fin 3) (r : R) :
-    polynomialCoordinateCoefficientMap ρ j (homogeneousCoordinateAwayConstants j r) =
-      homogeneousCoordinateAwayConstants j (ρ r) := by
+    polynomialCoordinateCoefficientMap ρ j (homogeneousCoordinateAwayConstants (R := R) j r) =
+      homogeneousCoordinateAwayConstants (R := S) j (ρ r) := by
   unfold polynomialCoordinateCoefficientMap homogeneousCoordinateAwayConstants fromZeroRingHom
   dsimp only [RingHom.comp_apply,RingHom.coe_mk,MonoidHom.coe_mk,OneHom.coe_mk]
   rw [HomogeneousLocalization.map_mk]
@@ -52,7 +52,7 @@ theorem homogeneousCubicChartCoefficientNative_eq (j : Fin 3) :
   · intro r
     rw [homogeneousCubicChartCoefficientMap_constant]
     change Ideal.quotientMap _ _ _
-      (Ideal.Quotient.mk _ (homogeneousCoordinateAwayConstants j r)) = _
+      (Ideal.Quotient.mk _ (homogeneousCoordinateAwayConstants (R := R) j r)) = _
     rw [Ideal.quotientMap_mk,polynomialCoordinateCoefficientMap_constants]
     rfl
   · intro i
