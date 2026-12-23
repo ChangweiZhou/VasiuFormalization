@@ -483,13 +483,13 @@ theorem descended_mul_antipode_rTensor_comul_apply
     | left =>
         simpa only [chartBase, chartCoord, chartComul, chartAntipode,
           chartCounit, AffineGroupHopf.comulAlgHom, AffineGroupHopf.antipode,
-          AffineGroupHopf.counitAlgHom] using
+          AffineGroupHopf.counitAlgHom] using!
             LinearMap.congr_fun (D.leftGroup.mul_antipode_rTensor_comul)
               (evC QuotientIndexedTwoChartDiagram.Side.left a)
     | right =>
         simpa only [chartBase, chartCoord, chartComul, chartAntipode,
           chartCounit, AffineGroupHopf.comulAlgHom, AffineGroupHopf.antipode,
-          AffineGroupHopf.counitAlgHom] using
+          AffineGroupHopf.counitAlgHom] using!
             LinearMap.congr_fun (D.rightGroup.mul_antipode_rTensor_comul)
               (evC QuotientIndexedTwoChartDiagram.Side.right a)
   rw [hlocal, (evC s).commutes,
@@ -519,13 +519,13 @@ theorem descended_mul_antipode_lTensor_comul_apply
     | left =>
         simpa only [chartBase, chartCoord, chartComul, chartAntipode,
           chartCounit, AffineGroupHopf.comulAlgHom, AffineGroupHopf.antipode,
-          AffineGroupHopf.counitAlgHom] using
+          AffineGroupHopf.counitAlgHom] using!
             LinearMap.congr_fun (D.leftGroup.mul_antipode_lTensor_comul)
               (evC QuotientIndexedTwoChartDiagram.Side.left a)
     | right =>
         simpa only [chartBase, chartCoord, chartComul, chartAntipode,
           chartCounit, AffineGroupHopf.comulAlgHom, AffineGroupHopf.antipode,
-          AffineGroupHopf.counitAlgHom] using
+          AffineGroupHopf.counitAlgHom] using!
             LinearMap.congr_fun (D.rightGroup.mul_antipode_lTensor_comul)
               (evC QuotientIndexedTwoChartDiagram.Side.right a)
   rw [hlocal, (evC s).commutes,
@@ -621,7 +621,11 @@ theorem nativeRightTripleComparisonAdd_tmul
         (t ⊗ₜ[R] z) =
       t • rightTripleEvaluation O π hπ R₀ R M₀ G Chart I h D s z := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul a y =>
       induction y using TensorProduct.induction_on with
       | zero => simp
@@ -776,7 +780,11 @@ theorem rightTripleEvaluation_assoc_tmul
         (CrossBaseTensorDescent.tensorEvaluation
           Sᶜ Bᶜ D.coordinateEqualizer qC evC s x ⊗ₜ[Sᶜ s] evC s b) := by
   induction x using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul a c =>
       rw [TensorProduct.assoc_tmul, rightTripleEvaluation_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul,
@@ -850,14 +858,14 @@ theorem descendedComul_coassoc
   cases s with
   | left =>
       simpa only [chartBase, chartCoord, chartComul,
-        AffineGroupHopf.comulAlgHom, Bialgebra.comulAlgHom] using
+        AffineGroupHopf.comulAlgHom, Bialgebra.comulAlgHom] using!
         (Coalgebra.coassoc_apply
           (R := componentBase I.ideal D.left)
           (A := D.leftGroup.Coord)
           (evC QuotientIndexedTwoChartDiagram.Side.left a))
   | right =>
       simpa only [chartBase, chartCoord, chartComul,
-        AffineGroupHopf.comulAlgHom, Bialgebra.comulAlgHom] using
+        AffineGroupHopf.comulAlgHom, Bialgebra.comulAlgHom] using!
         (Coalgebra.coassoc_apply
           (R := componentBase I.ideal D.right)
           (A := D.rightGroup.Coord)

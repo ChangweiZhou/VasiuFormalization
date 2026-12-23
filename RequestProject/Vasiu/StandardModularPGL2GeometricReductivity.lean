@@ -977,7 +977,7 @@ theorem smooth_normal_adjointUnipotent_closedSubgroup_eq_trivial
     intro a
     have ha := congrArg (fun y : G.Points K ↦ y a) hiz
     simpa [f, e, iz, hz, AffineGroupHopf.Hom.pointsMap_apply,
-      AffineGroupHopf.Points.one_apply] using ha
+      AffineGroupHopf.Points.one_apply] using! ha
   have hIdeal : H.ideal.toIdeal =
       HopfIdeal.augmentationIdeal K G.Coord := by
     apply le_antisymm

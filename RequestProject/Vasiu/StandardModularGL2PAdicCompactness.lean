@@ -610,6 +610,10 @@ theorem inverseDet_continuous :
       Matrix.det (((inversePairMatrixUnit p z)⁻¹ : MatrixGroup p) :
         Matrix (Fin 2) (Fin 2) ℚ_[p])) := by
   convert (secondMatrix_continuous p).matrix_det using 1
+  -- Mathlib v4.31: `convert` no longer closes the remaining definitional goal.
+  all_goals first
+    | with_unfolding_all rfl
+    | (funext z; with_unfolding_all rfl)
 
 theorem inversePairPoint_eval_eq
     (x : GeneralLinearCoordinate.Coordinate (Fin 2) ℚ)

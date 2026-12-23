@@ -120,7 +120,7 @@ theorem smooth_normal_unipotent_closedSubgroup_eq_trivial_via
         algebraMap K B (Coalgebra.counit (R := K) a) := by
     have h := congrArg (fun z : G.Points B => z a) hqOne
     simpa [q, u, AffineGroupHopf.Hom.pointsMap_apply,
-      AffineGroupHopf.Points.one_apply] using h
+      AffineGroupHopf.Points.one_apply] using! h
   have hIdeal : H.ideal.toIdeal =
       HopfIdeal.augmentationIdeal K G.Coord := by
     apply le_antisymm

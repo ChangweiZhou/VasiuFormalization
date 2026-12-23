@@ -17,7 +17,8 @@ variable {A S : Type u} [CommRing A] [CommRing S] (a1 a3 : A)
 
 instance zeroTargetYι_isOpenImmersion : IsOpenImmersion (zeroTargetYι a1 a3) := by
   unfold zeroTargetYι
-  let e := Scheme.Spec.mapIso (yChartRingEquiv (curve a1 a3)).toCommRingCatIso.op
+  let e := Scheme.Spec.mapIso (RingEquiv.toCommRingCatIso (R := YChartRing (curve a1 a3))
+    (S := YAffineRing (curve a1 a3)) (yChartRingEquiv (curve a1 a3))).op
   change IsOpenImmersion (e.hom ≫ _)
   infer_instance
 

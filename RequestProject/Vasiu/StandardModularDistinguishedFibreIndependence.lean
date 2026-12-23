@@ -33,10 +33,10 @@ theorem distinguishedFibreSecond_nonsingular :
   exact (secondLevelPoint_onCurve R).map f
 
 def distinguishedFibreFirst : ((universalCurve R).map f).toAffine.Point :=
-  .some (distinguishedFibreFirst_nonsingular R f)
+  .some _ _ (distinguishedFibreFirst_nonsingular R f)
 
 def distinguishedFibreSecond : ((universalCurve R).map f).toAffine.Point :=
-  .some (distinguishedFibreSecond_nonsingular R f)
+  .some _ _ (distinguishedFibreSecond_nonsingular R f)
 
 /-- This is the original first section, evaluated at the geometric point. -/
 theorem distinguishedFibreFirst_original :
