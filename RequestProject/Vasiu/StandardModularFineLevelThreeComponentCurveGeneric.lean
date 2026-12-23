@@ -44,6 +44,11 @@ open StandardModularFineLevelThreeScheme StandardModularLevelThreeComponentSplit
 open Polynomial
 open scoped TensorProduct
 
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
+
 section Generic
 
 variable {K : Type} [Field K] [CharZero K] [Algebra ℚ K]
@@ -68,6 +73,8 @@ def componentIdeal : Ideal (Base K) := Ideal.span {factor w}
 
 /-- The coordinate ring of the component attached to `w`. -/
 abbrev Comp := Base K ⧸ componentIdeal w
+-- Mathlib v4.31: `algebraMap K (Comp w)` is written with its ring-hom type below, so the
+-- quotient's semiring instance is found before the `Algebra` search runs.
 
 /-- The tautological map from the rational coordinate ring to the component. -/
 def qMap : CoordinateRing →ₐ[ℚ] Comp w :=
@@ -103,7 +110,7 @@ theorem lam_ne_zero : lam w ≠ 0 := by
 omit hw
 
 omit [CharZero K] in
-theorem qMap_zeta : qMap w zeta = algebraMap K (Comp w) w := by
+theorem qMap_zeta : qMap w zeta = (algebraMap K (Comp w) : K →+* Comp w) w := by
   have h : Ideal.Quotient.mk (componentIdeal w) (factor w) = 0 :=
     Ideal.Quotient.eq_zero_iff_mem.mpr (Ideal.subset_span (Set.mem_singleton _))
   change Ideal.Quotient.mk (componentIdeal w) (universalRootBase K - algebraMap K (Base K) w) = 0 at h
@@ -112,7 +119,7 @@ theorem qMap_zeta : qMap w zeta = algebraMap K (Comp w) w := by
 
 include hw
 
-theorem qMap_b : qMap w b = algebraMap K (Comp w) (lam w) * qMap w c := by
+theorem qMap_b : qMap w b = (algebraMap K (Comp w) : K →+* Comp w) (lam w) * qMap w c := by
   have h : zeta * (b + c) = b := by
     unfold zeta
     calc b * bcInv * (b + c) = b * ((b + c) * bcInv) := by ring
@@ -122,17 +129,17 @@ theorem qMap_b : qMap w b = algebraMap K (Comp w) (lam w) * qMap w c := by
   have he : (1 - w) * lam w = w := by
     unfold lam
     exact mul_div_cancel₀ w (one_sub_ne_zero hw)
-  have heq := congrArg (algebraMap K (Comp w)) he
+  have heq := congrArg (algebraMap K (Comp w) : K →+* Comp w) he
   simp only [map_mul, map_sub, map_one] at heq
-  have hu : IsUnit (1 - algebraMap K (Comp w) w) := by
+  have hu : IsUnit (1 - (algebraMap K (Comp w) : K →+* Comp w) w) := by
     simpa only [map_sub, map_one] using!
-      (isUnit_iff_ne_zero.mpr (one_sub_ne_zero hw)).map (algebraMap K (Comp w))
+      (isUnit_iff_ne_zero.mpr (one_sub_ne_zero hw)).map (algebraMap K (Comp w) : K →+* Comp w)
   apply hu.mul_left_cancel
   calc
-    _ = algebraMap K (Comp w) w * qMap w c := by linear_combination -hq
-    _ = (1 - algebraMap K (Comp w) w) * (algebraMap K (Comp w) (lam w) * qMap w c) :=
+    _ = (algebraMap K (Comp w) : K →+* Comp w) w * qMap w c := by linear_combination -hq
+    _ = (1 - (algebraMap K (Comp w) : K →+* Comp w) w) * (algebraMap K (Comp w) (lam w) * qMap w c) :=
       (congrArg (fun t : Comp w => t * qMap w c) heq).symm.trans
-        (mul_assoc (1 - algebraMap K (Comp w) w) (algebraMap K (Comp w) (lam w)) (qMap w c))
+        (mul_assoc (1 - (algebraMap K (Comp w) : K →+* Comp w) w) (algebraMap K (Comp w) (lam w)) (qMap w c))
 
 omit hw
 
@@ -314,7 +321,7 @@ theorem from_to : (fromCurveAlg hw).comp (toCurve hw) = AlgHom.id K (Comp w) := 
   apply Algebra.TensorProduct.ext
   · apply AlgHom.ext
     intro z
-    change fromCurveAlg hw (toCurve hw (algebraMap K (Comp w) z)) = algebraMap K (Comp w) z
+    change fromCurveAlg hw (toCurve hw ((algebraMap K (Comp w) : K →+* Comp w) z)) = (algebraMap K (Comp w) : K →+* Comp w) z
     rw [(toCurve hw).commutes, (fromCurveAlg hw).commutes]
   · apply AlgHom.ext
     intro x

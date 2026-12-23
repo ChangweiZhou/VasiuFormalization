@@ -14,7 +14,7 @@ descent conclusion is added here.
 
 namespace VasiuICM
 
-universe u
+universe u uLAG
 
 open QuotientBaseGeometry
 
@@ -30,7 +30,8 @@ variable {R Index : Type u} [CommRing R] [Fintype Index] [DecidableEq Index]
 legacy descent interface, its `i`th group is genuinely over `R/Iᵢ`; no global
 `R`-Hopf structure is inferred by restriction of scalars. -/
 structure ComponentBaseAffineGroupData (I : ComponentIdealFamily R Index) where
-  localAffineGroup : ∀ i, AffineGroupHopf (componentBase I.ideal i)
+  -- Lean 4.31: name the coordinate universe, no longer inferred for fields.
+  localAffineGroup : ∀ i, AffineGroupHopf.{_, uLAG} (componentBase I.ideal i)
 
 namespace ComponentBaseAffineGroupData
 
