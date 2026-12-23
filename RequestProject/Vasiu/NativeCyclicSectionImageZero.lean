@@ -23,7 +23,7 @@ theorem quotientInvariantSection_image_zero {I : Type} [Group I]
     E.sectionImageZero a q i := by
   change (a i).left ≫ q = E.one ≫ q
   have h := congrArg (fun f : E.carrier ⟶ Y => E.one ≫ f) (hi i)
-  dsimp only at h
+  try dsimp only at h
   rw [← Category.assoc] at h
   unfold quotientLabelTranslation at h
   rw [E.one_nativeTranslation] at h
