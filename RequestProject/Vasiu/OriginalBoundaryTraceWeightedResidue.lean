@@ -79,7 +79,7 @@ theorem exists_identity_boundary_trace_weightedResidue
   intro n hn
   obtain ⟨hx,hb,hresidue⟩ := hlocal n hn
   refine ⟨hx,hb,?_⟩
-  dsimp only
+  try dsimp only
   intro ω hω z w
   obtain ⟨f0,hf0,hres⟩ := hresidue ω w.left
   rw [A.parameterMapDifferentialExtTrace_principalPartsMV g hbase hsep ω hω n z w]
