@@ -166,7 +166,7 @@ theorem isDiscreteValuationRing_localization_XYIdeal' {x y : F} (h : W.Nonsingul
     (Localization.AtPrime (XYIdeal W x (C y)))
   haveI : IsNoetherianRing (Localization.AtPrime (XYIdeal W x (C y))) :=
     IsLocalization.isNoetherianRing (XYIdeal W x (C y)).primeCompl _ inferInstance
-  exact ((IsDiscreteValuationRing.TFAE _ hnf).out 0 4).mpr
+  exact ((IsDiscreteValuationRing.TFAE _ hnf).out 1 5).mpr
     (isPrincipal_maximalIdeal_localization h)
 
 scoped instance : Module.Finite F[X] W.CoordinateRing := Module.Finite.of_basis (CoordinateRing.basis W)

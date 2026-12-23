@@ -66,15 +66,21 @@ instance : Module.Finite R (Extension R) := (monic R).finite_adjoinRoot
 
 theorem root_relation :
     AdjoinRoot.root (polynomial R) ^ 2 + AdjoinRoot.root (polynomial R) + 1 = 0 := by
-  simpa [polynomial] using! AdjoinRoot.eval₂_root (polynomial R)
+  -- Mathlib v4.34: `simp` no longer unfolds `eval₂` of the explicit polynomial on its own.
+  have h := AdjoinRoot.eval₂_root (polynomial R)
+  rw [polynomial, Polynomial.eval₂_add, Polynomial.eval₂_add, Polynomial.eval₂_pow,
+    Polynomial.eval₂_X, Polynomial.eval₂_one] at h
+  exact h
 
 def conjugationHom : Extension R →ₐ[R] Extension R :=
   AdjoinRoot.liftAlgHom (polynomial R) (Algebra.ofId R (Extension R))
     (-AdjoinRoot.root (polynomial R) - 1) (by
-      simp only [polynomial, eval₂_add, eval₂_pow, eval₂_X, eval₂_one]
-      convert root_relation R using 1
-      unfold polynomial
-      ring)
+      -- Mathlib v4.34: `simp` does not rewrite `eval₂` here; rewrite step by step.
+      show eval₂ _ _ (X ^ 2 + X + 1 : R[X]) = 0
+      rw [eval₂_add, eval₂_add, eval₂_pow, eval₂_X, eval₂_one]
+      first
+        | linear_combination root_relation R
+        | (convert root_relation R using 1; unfold polynomial; ring))
 
 @[simp] theorem conjugationHom_root :
     conjugationHom R (AdjoinRoot.root (polynomial R)) =
@@ -232,7 +238,7 @@ theorem conjugation_sq : conjugation R ^ 2 = 1 := by
 instance : Finite (galoisGroup R) := by
   have h : IsOfFinOrder (conjugation R) :=
     isOfFinOrder_iff_pow_eq_one.mpr ⟨2, by decide, conjugation_sq R⟩
-  exact h.finite_zpowers.to_subtype
+  exact Set.Finite.to_subtype h.finite_zpowers
 
 instance : MulSemiringAction (galoisGroup R) (Extension R) :=
   inferInstanceAs (MulSemiringAction (Subgroup.zpowers (conjugation R)) (Extension R))

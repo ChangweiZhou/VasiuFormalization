@@ -42,7 +42,7 @@ theorem completionPrincipal_dvr (f : AdicCompletion (maximalIdeal A) A →+* B) 
   have hprincipal : (maximalIdeal C).IsPrincipal := by
     rw [hmax]
     infer_instance
-  exact ((IsDiscreteValuationRing.TFAE C hnot).out 4 0).mp hprincipal
+  exact ((IsDiscreteValuationRing.TFAE C hnot).out 5 1).mp hprincipal
 end VasiuICM
 #print axioms VasiuICM.completionPrincipalDomain
 #print axioms VasiuICM.completionPrincipal_noetherian

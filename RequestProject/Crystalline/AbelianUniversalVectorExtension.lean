@@ -627,7 +627,7 @@ theorem finite_middle_of_exact_of_projective_right
     (hp : Function.Surjective p) : Module.Finite Rr L := by
   obtain ⟨s, hs⟩ := p.exists_rightInverse_of_surjective
     (LinearMap.range_eq_top.mpr hp)
-  obtain ⟨e, -, -⟩ := ((Function.Exact.split_tfae' hexact).out 0 2 rfl rfl).mp
+  obtain ⟨e, -, -⟩ := ((Function.Exact.split_tfae' hexact).out 1 3 rfl rfl).mp
     ⟨hi, s, hs⟩
   exact Module.Finite.equiv e.symm
 
@@ -643,7 +643,7 @@ theorem projective_middle_of_exact_of_projective_ends
     (hp : Function.Surjective p) : Module.Projective Rr L := by
   obtain ⟨s, hs⟩ := p.exists_rightInverse_of_surjective
     (LinearMap.range_eq_top.mpr hp)
-  obtain ⟨e, -, -⟩ := ((Function.Exact.split_tfae' hexact).out 0 2 rfl rfl).mp
+  obtain ⟨e, -, -⟩ := ((Function.Exact.split_tfae' hexact).out 1 3 rfl rfl).mp
     ⟨hi, s, hs⟩
   exact Module.Projective.of_equiv e.symm
 

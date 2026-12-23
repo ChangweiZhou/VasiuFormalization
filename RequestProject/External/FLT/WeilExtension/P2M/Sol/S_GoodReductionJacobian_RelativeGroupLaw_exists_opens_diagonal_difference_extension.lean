@@ -149,7 +149,7 @@ theorem exists_isPrime_map_le_height_le_one
   have hKle : K ≤ maximalIdeal B := by
     rw [hK, Ideal.map_le_iff_le_comap]
     exact (le_maximalIdeal hpP.ne_top).trans
-      (((IsLocalRing.local_hom_TFAE φ).out 0 3).mp ‹IsLocalHom φ›)
+      (((IsLocalRing.local_hom_TFAE φ).out 1 4).mp ‹IsLocalHom φ›)
   have hKne : K ≠ ⊤ := fun h => (maximalIdeal.isMaximal B).ne_top (top_le_iff.mp (h ▸ hKle))
   haveI : Nontrivial (B ⧸ K) := ⟨⟨0, 1, fun h => hKne (Ideal.Quotient.zero_eq_one_iff.mp h)⟩⟩
   obtain ⟨dBK, hdBK⟩ : ∃ d : ℕ, ringKrullDim (B ⧸ K) = d :=

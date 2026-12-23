@@ -20,7 +20,7 @@ theorem actualModularStageCompletion_isLocalHom :
     IsLocalHom (algebraMap L C) := by
   letI := actualModularStageCompletion_localRing p hp h5 i Q
   have hm := (actualModularStageCompletion_maximalIdeal_readback p hp h5 i Q).symm
-  exact ((IsLocalRing.local_hom_TFAE (algebraMap L C)).out 2 0).mp hm.le
+  exact ((IsLocalRing.local_hom_TFAE (algebraMap L C)).out 3 1).mp hm.le
 
 include h5 in
 theorem actualModularStageCompletion_generator_height_eq :

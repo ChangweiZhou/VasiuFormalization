@@ -30,6 +30,6 @@ theorem monicIntegerEtaleLocal_dvr (p : ℕ) (hp : p.Prime) [CharP (ResidueField
   have hprincipal : (maximalIdeal T).IsPrincipal := by
     rw [hm]
     infer_instance
-  exact ((IsDiscreteValuationRing.TFAE T hnot).out 4 0).mp hprincipal
+  exact ((IsDiscreteValuationRing.TFAE T hnot).out 5 1).mp hprincipal
 end VasiuICM
 #print axioms VasiuICM.monicIntegerEtaleLocal_dvr

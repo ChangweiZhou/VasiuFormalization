@@ -125,7 +125,7 @@ theorem solution
   have h03 : IsDiscreteValuationRing (T.presheaf.stalk η) ↔
       IsIntegrallyClosed (T.presheaf.stalk η) ∧
         ∃! P : Ideal (T.presheaf.stalk η), P ≠ ⊥ ∧ P.IsPrime :=
-    (IsDiscreteValuationRing.TFAE (T.presheaf.stalk η) hnf).out 0 3
+    (IsDiscreteValuationRing.TFAE (T.presheaf.stalk η) hnf).out 1 4
   refine h03.mpr ⟨hic, ?_⟩
   refine ⟨IsLocalRing.maximalIdeal _, ⟨hm0, inferInstance⟩, ?_⟩
   rintro P ⟨hP0, hPp⟩

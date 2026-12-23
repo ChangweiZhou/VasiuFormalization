@@ -37,7 +37,7 @@ theorem map_maximalIdeal_of_surjective {A B : Type*} [CommRing A] [CommRing B] [
     (maximalIdeal A).map f = maximalIdeal B := by
   haveI : IsLocalHom f := IsLocalHom.of_surjective f hf
   have hcomap : Ideal.comap f (maximalIdeal B) = maximalIdeal A :=
-    ((local_hom_TFAE f).out 0 4).mp ‹IsLocalHom f›
+    ((local_hom_TFAE f).out 1 5).mp ‹IsLocalHom f›
   rw [← hcomap, Ideal.map_comap_of_surjective f hf]
 
 theorem isLocalRing_quotient_span_singleton [IsLocalRing R] {x : R}

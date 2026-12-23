@@ -26,6 +26,8 @@ theorem monicIntegerRootMap_injective (R : Type*) [CommRing R] [CharZero R]
   letI := hF.finite_adjoinRoot
   apply (RingHom.injective_iff_ker_eq_bot _).mpr
   apply Ideal.eq_bot_of_comap_eq_bot (R := ℤ)
+  -- Mathlib v4.34: the goal is stated with `Ideal.under`.
+  show Ideal.comap (algebraMap ℤ (AdjoinRoot F)) (RingHom.ker _) = ⊥
   rw [RingHom.comap_ker]
   change RingHom.ker ((monicIntegerRootMap R F a ha).comp (AdjoinRoot.of F)) = ⊥
   rw [monicIntegerRootMap_scalar]

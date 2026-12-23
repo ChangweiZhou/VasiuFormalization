@@ -82,7 +82,7 @@ theorem isDiscreteValuationRing_of_regular_principal_maximal {t : R}
       exact Ideal.mem_span_singleton_self t
     rw [isField_iff_maximalIdeal_eq.mp hfield] at htm
     exact nonZeroDivisors.ne_zero ht (Ideal.mem_bot.mp htm)
-  apply ((IsDiscreteValuationRing.TFAE R hnfield).out 0 4).mpr
+  apply ((IsDiscreteValuationRing.TFAE R hnfield).out 1 5).mpr
   exact ⟨t, hmax⟩
 
 end VasiuICM

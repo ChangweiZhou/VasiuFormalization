@@ -37,7 +37,7 @@ theorem valuationRing_of_quasiFinite_of_normal
   letI : Ring.DimensionLEOne S := dimensionLEOne_of_quasiFinite R S
   letI : IsDedekindDomain S := { ‹IsDomain S›, ‹IsNoetherianRing S›,
     ‹Ring.DimensionLEOne S›, ‹IsIntegrallyClosed S› with }
-  exact ((tfae_of_isNoetherianRing_of_isLocalRing_of_isDomain S).out 2 1).mp
+  exact ((tfae_of_isNoetherianRing_of_isLocalRing_of_isDomain S).out 3 2).mp
     (inferInstance : IsDedekindDomain S)
 
 end VasiuICM.RationalExtension

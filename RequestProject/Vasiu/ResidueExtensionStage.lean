@@ -62,7 +62,7 @@ theorem residueExtensionStage_maximal_comap :
 
 theorem residueExtensionStage_isLocalHom :
     IsLocalHom (algebraMap R (residueExtensionStage f)) :=
-  ((IsLocalRing.local_hom_TFAE _).out 4 0).mp (residueExtensionStage_maximal_comap f)
+  ((IsLocalRing.local_hom_TFAE _).out 5 1).mp (residueExtensionStage_maximal_comap f)
 
 theorem residueExtensionStage_faithfullyFlat :
     Module.FaithfullyFlat R (residueExtensionStage f) := by

@@ -94,7 +94,7 @@ theorem spanFinrank_maximalIdeal_le_of_surjective [IsLocalRing A] [IsLocalRing B
     (maximalIdeal A).spanFinrank ≤ (maximalIdeal B).spanFinrank + (RingHom.ker f).spanFinrank := by
   haveI : IsLocalHom f := IsLocalHom.of_surjective f hf
   have hcomap : Ideal.comap f (maximalIdeal B) = maximalIdeal A :=
-    ((local_hom_TFAE f).out 0 4).mp ‹IsLocalHom f›
+    ((local_hom_TFAE f).out 1 5).mp ‹IsLocalHom f›
   calc (maximalIdeal A).spanFinrank
       = (Ideal.comap f (maximalIdeal B)).spanFinrank := by rw [hcomap]
     _ ≤ (maximalIdeal B).spanFinrank + (RingHom.ker f).spanFinrank :=
