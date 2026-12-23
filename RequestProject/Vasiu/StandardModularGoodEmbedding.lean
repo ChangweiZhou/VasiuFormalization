@@ -615,7 +615,7 @@ theorem rankTwoBasisMatrixMappedGL2Point_pointsMapAlg
 
 /-- The alternating form on a free rank-two module transported from its
 chosen basis coordinates. -/
-def rankTwoAlternatingFormInBasis
+noncomputable def rankTwoAlternatingFormInBasis
     (R : Type) [CommRing R]
     (M : Type) [AddCommGroup M] [Module R M]
     (e : Module.Basis (Fin 2) R M) : LinearMap.BilinForm R M :=
@@ -2194,6 +2194,8 @@ noncomputable abbrev
   AffineGroupHopf.pointsFunctor
     (rankTwoSection51ScalarExtendedRepresentedAmbient p hp R)
 
+-- Mathlib v4.31: elaborating the naturality fields needs a deeper recursion limit.
+set_option maxRecDepth 8000 in
 /-- The genuine stabilizers of the scalar-extended arbitrary lattice are
 naturally equivalent to the represented points of the base-changed ambient
 affine group. -/
