@@ -53,7 +53,7 @@ noncomputable def castBialgEquiv {K L : G.ClosedSubgroup} (h : K = L) :
           rfl).toLinearMap
           (Coalgebra.comul (R := R) x) = Coalgebra.comul (R := R) x
       induction Coalgebra.comul (R := R) x using TensorProduct.induction_on with
-      | zero => simp
+      | zero => exact map_zero _
       | tmul a b => rfl
       | add a b ha hb => simpa only [map_add] using! congrArg₂ (.+.) ha hb)
 
