@@ -17,7 +17,7 @@ theorem partialLaurent_clear (f : PartialLaurentRing N J R) :
     ∃ (n : ℕ) (a : MvPolynomial (Fin N) R),
       f * (partialLaurentPolynomialMap N J R (partialLaurentDenominator N J R)) ^ n =
         partialLaurentPolynomialMap N J R a := by
-  induction f using Finsupp.induction_linear with
+  induction f using AddMonoidAlgebra.induction_linear with
   | zero => exact ⟨0,0,by simp⟩
   | single e r =>
       obtain ⟨n,d,h⟩ := partialLaurentMonomial_clear N J R e r
