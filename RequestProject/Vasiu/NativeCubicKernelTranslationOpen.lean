@@ -27,17 +27,16 @@ include hover in
  theorem affinePointTranslation_comp_of_killed (Q : W.toAffine.Point)
     (hQ : (affinePointToSection W Q).val ≫ g = yOriginSection V) :
     (affinePointTranslationIso W Q).hom ≫ g = g := by
-  let F : (projectiveCommGroupScheme W).overObj ⟶ (projectiveCommGroupScheme V).overObj :=
-    Over.homMk g hover
-  letI : IsMonHom F := inferInstanceAs (IsMonHom
-    (Over.homMk g hover : (projectiveCommGroupScheme W).overObj ⟶
-      (projectiveCommGroupScheme V).overObj))
-  have hk : schemeHomOverToOverHom (affinePointToSection W Q) ≫ F = 1 := by
-    apply Over.OverMorphism.ext
-    exact hQ
-  exact CommGroupSchemeOver.sectionTranslation_comp_of_killed
-    (projectiveCommGroupScheme W) (projectiveCommGroupScheme V) F
-      (affinePointToSection W Q) hk
+  -- Mathlib v4.34: the local `IsMonHom` copy through `inferInstanceAs` never finishes; the
+  -- section variable is used directly.
+  have h := CommGroupSchemeOver.sectionTranslation_comp_of_killed
+    (projectiveCommGroupScheme W) (projectiveCommGroupScheme V) (Over.homMk g hover)
+      (affinePointToSection W Q) (by
+        apply Over.OverMorphism.ext
+        exact hQ)
+  change _ ≫ g = g at h
+  unfold affinePointTranslationIso
+  exact h
 
  def nativeKernelPointTranslation (Q : W.toAffine.Point)
     (hQ : (affinePointToSection W Q).val ≫ g = yOriginSection V) :

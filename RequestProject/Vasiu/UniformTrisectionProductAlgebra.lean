@@ -76,6 +76,8 @@ def qFibreToT2 : L.QFibreAlgebra →+* L.T2 :=
   rw [qFibreToT2, RingHom.comp_apply, fibreCoefficientMap_root]
   exact L.qAfterPAlgebraEquiv_root
 
+-- Mathlib v4.34: this declaration takes longer to elaborate.
+set_option maxHeartbeats 1600000 in
 /-- Actual ring pushout for the second marking over the actual first extension. -/
 theorem twoMarking_isPushout :
     IsPushout (CommRingCat.ofHom (algebraMap L.S L.T))
