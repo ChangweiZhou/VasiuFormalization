@@ -8,21 +8,23 @@ See LICENSE, NOTICE, and ATTRIBUTION.md in this directory.
 -/
 import Mathlib.NumberTheory.EllipticDivisibilitySequence
 
+-- Mathlib v4.34: the sequence predicates were renamed (IsDivSequence is now IsDvdSequence).
+
 universe u
 variable {R : Type u} [CommRing R]
 
-abbrev IsEllSequence' (W : ℤ → R) : Prop := IsEllSequence W
-abbrev IsDivSequence' (W : ℤ → R) : Prop := IsDivSequence W
-abbrev IsEllDivSequence' (W : ℤ → R) : Prop := IsEllDivSequence W
+abbrev IsEllSequence' (W : ℤ → R) : Prop := IsEllipticSequence W
+abbrev IsDivSequence' (W : ℤ → R) : Prop := IsDvdSequence W
+abbrev IsEllDivSequence' (W : ℤ → R) : Prop := IsEllipticDvdSequence W
 
-lemma isEllSequence'_id : IsEllSequence' id := isEllSequence_id
-lemma isDivSequence'_id : IsDivSequence' id := isDivSequence_id
-theorem isEllDivSequence'_id : IsEllDivSequence' id := isEllDivSequence_id
+lemma isEllSequence'_id : IsEllSequence' id := IsEllipticSequence.id
+lemma isDivSequence'_id : IsDivSequence' id := IsDvdSequence.id ℤ
+theorem isEllDivSequence'_id : IsEllDivSequence' id := IsEllipticDvdSequence.id
 
 variable {W : ℤ → R}
 lemma IsEllSequence'.smul (h : IsEllSequence' W) (x : R) : IsEllSequence' (x • W) :=
-  IsEllSequence.smul h x
+  IsEllipticSequence.smul h x
 lemma IsDivSequence'.smul (h : IsDivSequence' W) (x : R) : IsDivSequence' (x • W) :=
-  IsDivSequence.smul h x
+  IsDvdSequence.smul x h
 lemma IsEllDivSequence'.smul (h : IsEllDivSequence' W) (x : R) : IsEllDivSequence' (x • W) :=
-  IsEllDivSequence.smul h x
+  IsEllipticDvdSequence.smul h x

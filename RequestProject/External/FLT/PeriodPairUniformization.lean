@@ -1076,8 +1076,8 @@ private theorem _root_.PeriodPair.kw_elliptic_Liouville_zero (hw : w ∉ L.latti
         exact fun _ => ⟨fun h1 h2 => h1 (eq_neg_of_add_eq_zero_left h2),
           fun h1 h2 => h1 (by rw [h2, _root_.neg_add_cancel])⟩
       rw [hpre, ← Set.preimage_compl]
-      refine (continuous_add_right w).continuousAt.preimage_mem_nhds ?_
-      rw [_root_.neg_add_cancel]; exact L.compl_lattice_diff_singleton_mem_nhds 0
+      refine (continuous_id.add continuous_const : Continuous fun u : ℂ => u + w).continuousAt.preimage_mem_nhds ?_
+      show _ ∈ 𝓝 (-w + w); rw [_root_.neg_add_cancel]; exact L.compl_lattice_diff_singleton_mem_nhds 0
     have hs_diff : s \ {-w} = L.kwAddΦDomain w ∩ s := by
       ext u; simp only [hs_def, mem_diff, mem_inter_iff, mem_compl_iff, mem_singleton_iff,
         mem_setOf_eq, kwAddΦDomain]
