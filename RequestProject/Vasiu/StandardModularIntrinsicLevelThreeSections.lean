@@ -38,7 +38,7 @@ private theorem universalProjectiveSection_double (i k : Fin 4 × Bool)
   simp only [IsChordSum, slopeDen_eq rfl, slopeNum_eq rfl] at hs
   apply affineAlgSection_double_tangent universalCurve
   · simpa only [universalSectionAlg_X, universalSectionAlg_Y,
-      slopeDen_eq (i := i) (j := i) rfl] using slopeDen_isUnit i i
+      slopeDen_eq (i := i) (j := i) rfl] using! slopeDen_isUnit i i
   · simp only [universalSectionAlg_X, universalSectionAlg_Y]
     simpa only [universalCurve, mul_zero, zero_mul, add_zero, two_mul, add_assoc] using! hs.1
   · simp only [universalSectionAlg_X, universalSectionAlg_Y]
