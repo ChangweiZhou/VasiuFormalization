@@ -29,17 +29,19 @@ theorem partialLaurentHomogeneousAwayMap_surjective_weightZero
     (f : PartialLaurentRing N J R) (hf : f ∈ partialLaurentWeightComponent N J R 0) :
     ∃ u : PartialLaurentHomogeneousAway N J R, partialLaurentHomogeneousAwayMap N J R u = f := by
   classical
-  have hs : ∀ e : f.support, ∃ u : PartialLaurentHomogeneousAway N J R,
-      partialLaurentHomogeneousAwayMap N J R u = AddMonoidAlgebra.single e.val (f e.val) := by
+  -- Mathlib v4.34: Laurent rings are a structure; read support and coefficients through `.coeff`.
+  have hs : ∀ e : f.coeff.support, ∃ u : PartialLaurentHomogeneousAway N J R,
+      partialLaurentHomogeneousAwayMap N J R u = AddMonoidAlgebra.single e.val (f.coeff e.val) := by
     intro e
-    exact partialLaurentHomogeneousAwayMap_monomial_preimage N J R e.val (hf _ e.property) (f e.val)
+    exact partialLaurentHomogeneousAwayMap_monomial_preimage N J R e.val (hf _ e.property) (f.coeff e.val)
   choose u hu using hs
-  refine ⟨∑ e : f.support,u e,?_⟩
+  refine ⟨∑ e : f.coeff.support,u e,?_⟩
   rw [map_sum]
   simp_rw [hu]
-  exact (Finset.sum_coe_sort (s := f.support)
-    (f := fun e : partialLaurentExponent N J => (Finsupp.single e (f e) : PartialLaurentRing N J R))).trans
-      (Finsupp.sum_single f)
+  exact (Finset.sum_coe_sort (s := f.coeff.support)
+    (f := fun e : partialLaurentExponent N J =>
+      (AddMonoidAlgebra.single e (f.coeff e) : PartialLaurentRing N J R))).trans
+      (AddMonoidAlgebra.sum_coeff_single f)
 
 def partialLaurentHomogeneousAwayToWeightZero :
     PartialLaurentHomogeneousAway N J R →+* partialLaurentWeightComponent N J R 0 where
