@@ -24,7 +24,7 @@ theorem moduleDerivedRestriction_naturality {M N : Y.Modules} (f : M ⟶ N)
 @[simp] theorem moduleDerivedRestriction_mk₀ (M : Y.Modules)
     (f : (SheafOfModules.unit Y.ringCatSheaf : Y.Modules) ⟶ M) :
     moduleDerivedRestriction j M 0 (Ext.mk₀ f) =
-      Ext.mk₀ ((restrictUnitIso j).inv ≫ (restrictFunctor j).map f) := by
+      Ext.mk₀ ((restrictUnitIsoPullback j).inv ≫ (restrictFunctor j).map f) := by
   simp only [moduleDerivedRestriction_apply, Ext.mapExactFunctor_mk₀, Ext.mk₀_comp_mk₀]
 
 end AlgebraicGeometry.Scheme.Modules

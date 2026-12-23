@@ -42,37 +42,6 @@ local instance (X : Scheme.{u}) (V : X.Opens) :
 namespace AlgebraicGeometry
 variable {R : CommRingCat.{u}}
 
-/-- The presentation of `M.restrict f` by restricting a presentation of `M`. -/
-def Scheme.Modules.presentationRestrict {X Y : Scheme.{u}} (f : Y ⟶ X)
-    [IsOpenImmersion f] {M : X.Modules} (pres : M.Presentation) :
-    (M.restrict f).Presentation :=
-  have : PreservesColimitsOfSize.{u, u} (Scheme.Modules.restrictFunctor f) :=
-    inferInstance
-  pres.map (Scheme.Modules.restrictFunctor.{u} f) (Scheme.Modules.restrictUnitIso _).symm
-
-lemma Scheme.Modules.exists_isOpenCover_presentation {X : Scheme.{u}} (M : X.Modules)
-    [M.IsQuasicoherent] :
-    ∃ (ι : Type u) (U : ι → X.Opens) (_ : ∀ i, (M.restrict (U i).ι).Presentation),
-      IsOpenCover U ∧ (∀ i, IsAffineOpen (U i)) := by
-  obtain ⟨⟨I, W, cov, pres⟩⟩ := SheafOfModules.IsQuasicoherent.nonempty_quasicoherentData (M := M)
-  choose κ hsub heq using fun i ↦ Opens.isBasis_iff_cover.mp X.isBasis_affineOpens (W i)
-  refine ⟨Σ (i : I), κ i, fun j ↦ j.2, fun i ↦ ?_, ?_, ?_⟩
-  · let u := X.homOfLE (U := i.2) (V := W i.1) (by simp [heq, le_sSup])
-    have : PreservesColimitsOfSize.{u, u} (restrictFunctor u) := inferInstance
-    let F := (overEquiv (W i.1)).functor ⋙ restrictFunctor u
-    let iso : SheafOfModules.overFunctor X.ringCatSheaf _ ⋙ F ≅ restrictFunctor
-      (Scheme.Opens.ι i.2.1) := (Functor.associator _ _ _).symm ≪≫
-        Functor.isoWhiskerRight (Scheme.Modules.overFunctorEquiv _) _ ≪≫
-        (restrictFunctorComp _ _).symm ≪≫ (restrictFunctorCongr (by simp [u]))
-    exact SheafOfModules.Presentation.of_isIso.{u, u, u} (iso.app M).hom <|
-      (pres i.1).map F (Scheme.Modules.restrictUnitIso _).symm
-  · rw [Opens.coversTop_iff, IsOpenCover] at cov
-    rw [IsOpenCover, iSup_sigma, ← cov]
-    refine iSup_congr fun i ↦ ?_
-    rw [heq i, sSup_eq_iSup']
-  · intro j
-    exact hsub _ j.2.2
-
 namespace QuasicoherentTilde
 
 variable (M : (Spec R).Modules)
@@ -317,38 +286,6 @@ private lemma aux_basicOpen_of_aux_restrict (M : (Spec R).Modules) (g : R)
 end QuasicoherentTilde
 
 open QuasicoherentTilde in
-/-- If `M` is a quasi-coherent `𝒪_{Spec R}` module, it is isomorphic to `Γ(M)^~`. -/
-instance Scheme.Modules.isIso_fromTildeΓ_of_isQuasicoherent (M : (Spec R).Modules)
-    [M.IsQuasicoherent] : IsIso M.fromTildeΓ := by
-  rw [isIso_fromTildeΓ_iff_isLocalizing, isLocalizing_iff_aux]
-  obtain ⟨ι, U, pres, hU, hU'⟩ := M.exists_isOpenCover_presentation
-  obtain ⟨s, hs⟩ := hU.exists_finite_of_compactSpace
-  choose κ hκ a ha using fun i : s ↦
-    PrimeSpectrum.isBasis_basic_opens.exists_iSup_eq_of_isCompact (U i) (hU' i).isCompact
-  refine Aux.of_eq_iSup_basicOpen _ (fun i : Sigma κ ↦ a _ i.2) ?_ ?_
-  · rw [IsOpenCover] at hs
-    rw [eq_comm, iSup_sigma, ← hs]
-    exact iSup_congr fun i ↦ (ha i).symm
-  · intro i
-    let t := (Spec R).homOfLE (U := PrimeSpectrum.basicOpen (a _ i.2)) (V := U i.1)
-      (by rw [ha]; exact le_iSup_of_le _ le_rfl)
-    let iso : restrictFunctor (U i.1).ι ⋙ restrictFunctor ((basicOpenIsoSpecAway _).inv ≫ t) ≅
-        restrictFunctor (Spec.map (CommRingCat.ofHom <| algebraMap _ _)) :=
-      (restrictFunctorComp _ _).symm ≪≫
-        restrictFunctorCongr (by simp [t, basicOpenIsoSpecAway])
-    let pres := SheafOfModules.Presentation.of_isIso.{u, u, u} (iso.app M).hom <|
-      presentationRestrict ((basicOpenIsoSpecAway _).inv ≫ t) (pres i.1)
-    have : IsIso _ := ArithCoh.ClosedImmersion.isIso_fromTildeΓ_of_presentation (M.restrict _) pres
-    rw [isIso_fromTildeΓ_iff_isLocalizing, isLocalizing_iff_aux] at this
-    exact aux_basicOpen_of_aux_restrict _ _ this
-
-/-- On an affine scheme, Mathlib quasicoherence is exactly the canonical tilde comparison. -/
-theorem isQuasicoherent_iff_isIso_fromTildeΓ (M : (Spec R).Modules) :
-    M.IsQuasicoherent ↔ IsIso M.fromTildeΓ := by
-  refine ⟨fun h ↦ inferInstance, fun h ↦ ?_⟩
-  exact (SheafOfModules.isQuasicoherent (Spec R).ringCatSheaf).prop_of_iso
-    (asIso M.fromTildeΓ) inferInstance
-
 /-- Actual Spec-map pushforward preserves quasicoherence. -/
 theorem affine_pushforward_isQuasicoherent {S : CommRingCat.{u}} (φ : R ⟶ S)
     (M : (Spec S).Modules) [M.IsQuasicoherent] :

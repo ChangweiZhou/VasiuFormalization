@@ -19,7 +19,7 @@ namespace AlgebraicGeometry.Scheme.Modules
 variable {X Y : Scheme.{u}} (j : X ⟶ Y) [IsOpenImmersion j]
 
 /-- The actual restricted unit identifies with the unit on the open subscheme. -/
-def restrictUnitIso :
+def restrictUnitIsoPullback :
     (restrictFunctor j).obj (SheafOfModules.unit Y.ringCatSheaf : Y.Modules) ≅
       (SheafOfModules.unit X.ringCatSheaf : X.Modules) :=
   (restrictFunctorIsoPullback j).app _ ≪≫ pullbackUnitIso j
@@ -27,14 +27,14 @@ def restrictUnitIso :
 /-- Restriction of the actual derived global sections along an open immersion. -/
 def moduleDerivedRestriction (M : Y.Modules) (n : ℕ) :
     moduleDerivedSections M n →+ moduleDerivedSections (M.restrict j) n :=
-  ((Ext.mk₀ (restrictUnitIso j).inv).precomp (M.restrict j) (zero_add n)).comp
+  ((Ext.mk₀ (restrictUnitIsoPullback j).inv).precomp (M.restrict j) (zero_add n)).comp
     ((restrictFunctor j).mapExtAddHom
       (SheafOfModules.unit Y.ringCatSheaf : Y.Modules) M n)
 
 @[simp] theorem moduleDerivedRestriction_apply (M : Y.Modules) (n : ℕ)
     (e : moduleDerivedSections M n) :
     moduleDerivedRestriction j M n e =
-      (Ext.mk₀ (restrictUnitIso j).inv).comp
+      (Ext.mk₀ (restrictUnitIsoPullback j).inv).comp
         (e.mapExactFunctor (restrictFunctor j)) (zero_add n) := rfl
 
 end AlgebraicGeometry.Scheme.Modules
