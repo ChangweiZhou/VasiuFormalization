@@ -23,7 +23,7 @@ theorem awayOriginalRationalNormalForm_product_inverseMatrix :
   have hh := congrArg₂ (fun X Y : Matrix (Fin 2) (Fin 2) (RationalAwayFromPAdeleRing p hp) => X*Y)
     (awayOriginalRationalNormalForm_inverseMatrix p hp h th)
     (awayOriginalRationalNormalForm_inverseMatrix p hp g tg)
-  dsimp only at hh
+  try dsimp only at hh
   rw [orderedMatrix_rationalScalar_mul] at hh
   have hrat : ((th.a:ℚ)/(th.b:ℚ))*((tg.a:ℚ)/(tg.b:ℚ)) =
       (((th.a*tg.a:ℕ):ℚ)/((th.b*tg.b:ℕ):ℚ)) := by
