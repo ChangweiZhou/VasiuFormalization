@@ -25,7 +25,7 @@ abbrev partialLaurentWeightComponent (n : ℤ) : Submodule R (PartialLaurentRing
 def partialLaurentWeightComponentEquiv (n : ℤ) :
     partialLaurentWeightComponent N J R n ≃ₗ[R]
       ({e : partialLaurentExponent N J | partialLaurentWeight N J e = n} →₀ R) :=
-  Finsupp.supportedEquivFinsupp (R := R) (M := R) {e | partialLaurentWeight N J e = n}
+  AddMonoidAlgebra.supportedEquivFinsupp (R := R) (S := R) {e | partialLaurentWeight N J e = n}
 
 def partialLaurentWeightComponentBasis (n : ℤ) :
     Module.Basis {e : partialLaurentExponent N J | partialLaurentWeight N J e = n}

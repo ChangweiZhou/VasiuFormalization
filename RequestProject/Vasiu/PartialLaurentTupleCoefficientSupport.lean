@@ -15,18 +15,19 @@ def partialLaurentFullMap (J : Finset (Fin N)) :
 
 def partialLaurentCoefficient (J : Finset (Fin N))
     (e : Fin N → ℤ) (p : PartialLaurentRing N J R) : R :=
-  partialLaurentFullMap R J p e
+  (partialLaurentFullMap R J p).coeff e
 
 theorem partialLaurentCoefficient_admissible (J : Finset (Fin N))
     (e : partialLaurentExponent N J) (p : PartialLaurentRing N J R) :
-    partialLaurentCoefficient R J e.val p = p e :=
-  Finsupp.mapDomain_apply Subtype.val_injective p e
+    partialLaurentCoefficient R J e.val p = p.coeff e :=
+  Finsupp.mapDomain_apply_of_injective Subtype.val_injective p.coeff e
 
 theorem partialLaurentCoefficient_zero_of_not_mem (J : Finset (Fin N))
     (e : Fin N → ℤ) (p : PartialLaurentRing N J R)
     (he : e ∉ partialLaurentExponent N J) :
     partialLaurentCoefficient R J e p = 0 := by
-  apply Finsupp.mapDomain_notin_range
+  show Finsupp.mapDomain _ p.coeff e = 0
+  apply Finsupp.mapDomain_of_notMem_range
   rintro ⟨a,ha⟩
   exact he (ha ▸ a.property)
 
@@ -42,7 +43,7 @@ theorem partialLaurentCoefficient_restriction {J K : Finset (Fin N)} (hJK : J �
     partialLaurentCoefficient R K e (partialLaurentCoordinateRestriction R hJK p) =
       partialLaurentCoefficient R J e p := by
   exact congrArg (fun f : PartialLaurentRing N J R →ₐ[R]
-    AddMonoidAlgebra R (Fin N → ℤ) => f p e) (partialLaurentFullMap_restriction R hJK)
+    AddMonoidAlgebra R (Fin N → ℤ) => (f p).coeff e) (partialLaurentFullMap_restriction R hJK)
 
 def tupleCoordinateSet {m : ℕ} (v : Fin m → Fin N) : Finset (Fin N) :=
   Finset.univ.image v
