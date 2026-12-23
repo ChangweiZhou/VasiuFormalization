@@ -34,11 +34,11 @@ theorem positiveDiagonalPeriodDiscrepancy_analyticAt_off_kernel
     apply Finset.analyticAt_fun_sum
     intro k hk
     exact ((periodPair J).analyticOnNhd_weierstrassP _
-      (positiveDiagonalPeriod_shift_not_mem J d hd z hz k)).comp'
+      (positiveDiagonalPeriod_shift_not_mem J d hd z hz k)).comp
         (f := fun w : ℂ => w+(k.val:ℂ)/(d:ℂ)) (x := z) (by fun_prop)
   have ht : AnalyticAt ℂ (fun w : ℂ =>
       (periodPair (positiveDiagonalPeriodHodge J d hd)).weierstrassP ((d:ℂ)*w)) z :=
-    ((periodPair (positiveDiagonalPeriodHodge J d hd)).analyticOnNhd_weierstrassP _ hz).comp'
+    ((periodPair (positiveDiagonalPeriodHodge J d hd)).analyticOnNhd_weierstrassP _ hz).comp
       (f := fun w : ℂ => (d:ℂ)*w) (x := z) (by fun_prop)
   have hc := (hs.sub (analyticAt_const (v := ∑ k : Fin d,
     (periodPair J).weierstrassP ((k.val:ℂ)/(d:ℂ))))).sub ((analyticAt_const (v := (d:ℂ)^2)).mul ht)
