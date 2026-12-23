@@ -79,7 +79,7 @@ theorem exists_factor_of_det_eq_one {A : Type} [CommRing A] [Algebra ℚ A]
     rw [this, map_zpow, hunit, one_zpow, Units.val_one]
   have hcomp : f.comp ModularCurveDerived.determinantAlgHom =
       (Algebra.ofId ℚ A).comp (Bialgebra.counitAlgHom ℚ (LaurentPolynomial ℚ)) := by
-    apply AddMonoidAlgebra.algHom_ext
+    refine AddMonoidAlgebra.algHom_ext ?_ (Subsingleton.elim _ _) -- Mathlib v4.34: base-ring part split off
     intro n
     have hsingle : (AddMonoidAlgebra.single n (1 : ℚ) : LaurentPolynomial ℚ) =
         LaurentPolynomial.T n := rfl

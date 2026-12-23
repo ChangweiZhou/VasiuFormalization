@@ -291,7 +291,7 @@ theorem forward_upperCoordinate :
 theorem forward_comp_torusToL :
     (forward K).comp (torusToL K) =
       IsScalarTower.toAlgHom K (LaurentPolynomial K) (BC K) := by
-  apply AddMonoidAlgebra.algHom_ext
+  refine AddMonoidAlgebra.algHom_ext ?_ (Subsingleton.elim _ _) -- Mathlib v4.34: base-ring part split off
   intro n
   rw [AlgHom.comp_apply, show AddMonoidAlgebra.single n (1 : K) =
       LaurentPolynomial.T n by rfl, torusToL_T]
@@ -312,7 +312,7 @@ theorem forward_comp_torusToL :
 theorem forward_comp_inverse :
     (forward K).comp (inverse K) = AlgHom.id K (BC K) := by
   apply MvPolynomial.algHom_ext'
-  · apply AddMonoidAlgebra.algHom_ext
+  · refine AddMonoidAlgebra.algHom_ext ?_ (Subsingleton.elim _ _) -- Mathlib v4.34: base-ring part split off
     intro n
     rw [show AddMonoidAlgebra.single n (1 : K) =
       LaurentPolynomial.T n by rfl]

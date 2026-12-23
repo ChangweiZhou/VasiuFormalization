@@ -119,7 +119,7 @@ noncomputable def determinantAlgHom : LaurentPolynomial K →ₐ[K] C K :=
 theorem determinantAlgHom_counit :
     (Bialgebra.counitAlgHom K (C K)).comp (determinantAlgHom K) =
       Bialgebra.counitAlgHom K (LaurentPolynomial K) := by
-  apply AddMonoidAlgebra.algHom_ext
+  refine AddMonoidAlgebra.algHom_ext ?_ (Subsingleton.elim _ _) -- Mathlib v4.34: base-ring part split off
   intro n
   rw [show AddMonoidAlgebra.single n (1 : K) = LaurentPolynomial.T n by rfl]
   rw [AlgHom.comp_apply, determinantAlgHom_T]
@@ -219,7 +219,7 @@ theorem determinantAlgHom_comul :
     (Algebra.TensorProduct.map (determinantAlgHom K) (determinantAlgHom K)).comp
         (Bialgebra.comulAlgHom K (LaurentPolynomial K)) =
       (Bialgebra.comulAlgHom K (C K)).comp (determinantAlgHom K) := by
-  apply AddMonoidAlgebra.algHom_ext
+  refine AddMonoidAlgebra.algHom_ext ?_ (Subsingleton.elim _ _) -- Mathlib v4.34: base-ring part split off
   intro n
   rw [show AddMonoidAlgebra.single n (1 : K) = LaurentPolynomial.T n by rfl]
   rw [AlgHom.comp_apply, AlgHom.comp_apply, laurent_comul_T,
@@ -348,7 +348,7 @@ theorem determinantQuotient_algHom_eq_counit
     (Ideal.Quotient.mkₐ K I).comp (determinantAlgHom K) =
       (Algebra.ofId K (C K ⧸ I)).comp
         (Bialgebra.counitAlgHom K (LaurentPolynomial K)) := by
-  apply AddMonoidAlgebra.algHom_ext
+  refine AddMonoidAlgebra.algHom_ext ?_ (Subsingleton.elim _ _) -- Mathlib v4.34: base-ring part split off
   intro n
   rw [show AddMonoidAlgebra.single n (1 : K) = LaurentPolynomial.T n by rfl]
   exact determinantQuotient_algHom_T K I hdet n
@@ -414,34 +414,23 @@ theorem toPolynomialPresentation_entry (ij : Fin 2 × Fin 2) :
       | (0, 1) => Polynomial.C (MvPolynomial.X 1 : MvPolynomial (Fin 3) K)
       | (1, 0) => Polynomial.C (MvPolynomial.X 2 : MvPolynomial (Fin 3) K)
       | (1, 1) => Polynomial.X) := by
+  -- Mathlib v4.34: rewrite `rename` on a variable directly.
   fin_cases ij
   · rw [toPolynomialPresentation, AlgEquiv.trans_apply,
-      MvPolynomial.renameEquiv_apply, MvPolynomial.rename,
-      MvPolynomial.finSuccEquiv_apply, MvPolynomial.aeval_def,
-      MvPolynomial.eval₂_X]
-    simp only [Function.comp_apply]
-    rw [MvPolynomial.eval₂Hom_X']
+      MvPolynomial.renameEquiv_apply, MvPolynomial.rename_X,
+      MvPolynomial.finSuccEquiv_apply, MvPolynomial.eval₂Hom_X']
     exact Fin.cases_succ (0 : Fin 3)
   · rw [toPolynomialPresentation, AlgEquiv.trans_apply,
-      MvPolynomial.renameEquiv_apply, MvPolynomial.rename,
-      MvPolynomial.finSuccEquiv_apply, MvPolynomial.aeval_def,
-      MvPolynomial.eval₂_X]
-    simp only [Function.comp_apply]
-    rw [MvPolynomial.eval₂Hom_X']
+      MvPolynomial.renameEquiv_apply, MvPolynomial.rename_X,
+      MvPolynomial.finSuccEquiv_apply, MvPolynomial.eval₂Hom_X']
     exact Fin.cases_succ (1 : Fin 3)
   · rw [toPolynomialPresentation, AlgEquiv.trans_apply,
-      MvPolynomial.renameEquiv_apply, MvPolynomial.rename,
-      MvPolynomial.finSuccEquiv_apply, MvPolynomial.aeval_def,
-      MvPolynomial.eval₂_X]
-    simp only [Function.comp_apply]
-    rw [MvPolynomial.eval₂Hom_X']
+      MvPolynomial.renameEquiv_apply, MvPolynomial.rename_X,
+      MvPolynomial.finSuccEquiv_apply, MvPolynomial.eval₂Hom_X']
     exact Fin.cases_succ (2 : Fin 3)
   · rw [toPolynomialPresentation, AlgEquiv.trans_apply,
-      MvPolynomial.renameEquiv_apply, MvPolynomial.rename,
-      MvPolynomial.finSuccEquiv_apply, MvPolynomial.aeval_def,
-      MvPolynomial.eval₂_X]
-    simp only [Function.comp_apply]
-    rw [MvPolynomial.eval₂Hom_X']
+      MvPolynomial.renameEquiv_apply, MvPolynomial.rename_X,
+      MvPolynomial.finSuccEquiv_apply, MvPolynomial.eval₂Hom_X']
     exact Fin.cases_zero
 
 noncomputable def polynomialDetRel : Polynomial (MvPolynomial (Fin 3) K) :=
@@ -708,7 +697,7 @@ theorem upperRoot_comp_determinant :
         (determinantAlgHom K) =
       (Algebra.ofId K (Polynomial K)).comp
         (Bialgebra.counitAlgHom K (LaurentPolynomial K)) := by
-  apply AddMonoidAlgebra.algHom_ext
+  refine AddMonoidAlgebra.algHom_ext ?_ (Subsingleton.elim _ _) -- Mathlib v4.34: base-ring part split off
   intro n
   rw [show AddMonoidAlgebra.single n (1 : K) = LaurentPolynomial.T n by rfl]
   change GL2SplitReductive.upperRoot (R := K)
@@ -737,7 +726,7 @@ theorem lowerRoot_comp_determinant :
         (determinantAlgHom K) =
       (Algebra.ofId K (Polynomial K)).comp
         (Bialgebra.counitAlgHom K (LaurentPolynomial K)) := by
-  apply AddMonoidAlgebra.algHom_ext
+  refine AddMonoidAlgebra.algHom_ext ?_ (Subsingleton.elim _ _) -- Mathlib v4.34: base-ring part split off
   intro n
   rw [show AddMonoidAlgebra.single n (1 : K) = LaurentPolynomial.T n by rfl]
   change GL2SplitReductive.lowerRoot (R := K)
@@ -910,7 +899,7 @@ theorem coroot_comp_determinant :
     (coroot K).toSchemeHom.comp (determinantAlgHom K) =
       (Algebra.ofId K (LaurentPolynomial K)).comp
         (Bialgebra.counitAlgHom K (LaurentPolynomial K)) := by
-  apply AddMonoidAlgebra.algHom_ext
+  refine AddMonoidAlgebra.algHom_ext ?_ (Subsingleton.elim _ _) -- Mathlib v4.34: base-ring part split off
   intro n
   rw [show AddMonoidAlgebra.single n (1 : K) = LaurentPolynomial.T n by rfl]
   change coroot K (determinantAlgHom K (LaurentPolynomial.T n)) =

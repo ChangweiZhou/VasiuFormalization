@@ -180,7 +180,7 @@ theorem unitOfPoint_injective :
     Function.Injective (unitOfPoint : (multiplicativeGroup ℚ).Points A → Aˣ) := by
   intro g h hgh
   apply AffineGroupHopf.Points.toAlgHom_injective
-  apply AddMonoidAlgebra.algHom_ext
+  refine AddMonoidAlgebra.algHom_ext ?_ (Subsingleton.elim _ _) -- Mathlib v4.34: base-ring part split off
   intro n
   show g (T n) = h (T n)
   rw [point_T_eq_zpow, point_T_eq_zpow, hgh]

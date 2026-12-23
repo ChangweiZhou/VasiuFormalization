@@ -98,7 +98,7 @@ noncomputable def determinantAlgHom : LaurentPolynomial ℚ →ₐ[ℚ] C :=
 theorem determinantAlgHom_counit :
     (Bialgebra.counitAlgHom ℚ C).comp determinantAlgHom =
       Bialgebra.counitAlgHom ℚ (LaurentPolynomial ℚ) := by
-  apply AddMonoidAlgebra.algHom_ext
+  refine AddMonoidAlgebra.algHom_ext ?_ (Subsingleton.elim _ _) -- Mathlib v4.34: base-ring part split off
   intro n
   rw [show AddMonoidAlgebra.single n (1 : ℚ) = LaurentPolynomial.T n by rfl]
   rw [AlgHom.comp_apply, determinantAlgHom_T]
@@ -196,7 +196,7 @@ theorem determinantAlgHom_comul :
     (Algebra.TensorProduct.map determinantAlgHom determinantAlgHom).comp
         (Bialgebra.comulAlgHom ℚ (LaurentPolynomial ℚ)) =
       (Bialgebra.comulAlgHom ℚ C).comp determinantAlgHom := by
-  apply AddMonoidAlgebra.algHom_ext
+  refine AddMonoidAlgebra.algHom_ext ?_ (Subsingleton.elim _ _) -- Mathlib v4.34: base-ring part split off
   intro n
   rw [show AddMonoidAlgebra.single n (1 : ℚ) = LaurentPolynomial.T n by rfl]
   rw [AlgHom.comp_apply, AlgHom.comp_apply, laurent_comul_T,

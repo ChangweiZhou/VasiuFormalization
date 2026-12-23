@@ -678,7 +678,7 @@ theorem forward_laurentEval_upperLeft_T (n : ℤ) :
 theorem forward_comp_laurentEval_upperLeft :
     (forward R).comp (laurentEval R (upperLeftUnit R)) =
       firstLaurentToBC R := by
-  apply AddMonoidAlgebra.algHom_ext
+  refine AddMonoidAlgebra.algHom_ext ?_ (Subsingleton.elim _ _) -- Mathlib v4.34: base-ring part split off
   intro n
   change forward R
       (laurentEval R (upperLeftUnit R) (LaurentPolynomial.T n)) =
@@ -698,7 +698,7 @@ theorem forward_laurentEval_secondDiagonal_T (n : ℤ) :
 theorem forward_comp_laurentEval_secondDiagonal :
     (forward R).comp (laurentEval R (secondDiagonalUnit R)) =
       secondLaurentToBC R := by
-  apply AddMonoidAlgebra.algHom_ext
+  refine AddMonoidAlgebra.algHom_ext ?_ (Subsingleton.elim _ _) -- Mathlib v4.34: base-ring part split off
   intro n
   change forward R
       (laurentEval R (secondDiagonalUnit R) (LaurentPolynomial.T n)) =

@@ -990,8 +990,12 @@ noncomputable def integralChartVAlgEquiv : LV ≃ₐ[AV] BV where
 
 theorem integralChartV_faithfullyFlat :
     Module.FaithfullyFlat AV BV := by
-  letI : Module.FaithfullyFlat AV LV :=
+  -- Mathlib v4.34: Laurent polynomials are a structure, so go through the coefficient equivalence.
+  haveI : Module.FaithfullyFlat AV (ℤ →₀ AV) :=
     Module.FaithfullyFlat.finsupp (R := AV) ℤ
+  letI : Module.FaithfullyFlat AV LV :=
+    Module.FaithfullyFlat.of_linearEquiv AV (ℤ →₀ AV)
+      (AddMonoidAlgebra.coeffLinearEquiv AV (S := AV) (M := ℤ))
   exact Module.FaithfullyFlat.of_linearEquiv AV LV
     (integralChartVAlgEquiv p hp five_le_p).symm.toLinearEquiv
 
