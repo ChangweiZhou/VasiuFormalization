@@ -136,9 +136,17 @@ theorem hopfComul_coassoc_algHom
         ((Algebra.TensorProduct.map Δ (AlgHom.id R (Equalizer B Q rl rr))).comp Δ) =
       (Algebra.TensorProduct.map (AlgHom.id R (Equalizer B Q rl rr)) Δ).comp Δ := by
   refine AlgHom.ext fun a => ?_
-  rw [AlgHom.comp_apply, AlgHom.comp_apply, AlgHom.comp_apply, AlgEquiv.toAlgHom_apply,
-    algMap_rTensor_apply, algAssoc_apply_eq, algMap_lTensor_apply]
-  exact hopfComul_coassoc_of_coordinate_flat I B Q rl rr hΔ hbot hbij a
+  rw [AlgHom.comp_apply, AlgHom.comp_apply, AlgHom.comp_apply, AlgEquiv.toAlgHom_apply]
+  -- Mathlib v4.31: `rw` no longer matches these local lemmas; state the target directly.
+  have h := hopfComul_coassoc_of_coordinate_flat I B Q rl rr hΔ hbot hbij a
+  convert h using 2
+  all_goals first
+    | rfl
+    | exact algMap_rTensor_apply _ _
+    | exact algMap_lTensor_apply _ _
+    | exact algAssoc_apply_eq _
+    | (congr 1; exact algMap_rTensor_apply _ _)
+    | (rw [algAssoc_apply_eq]; congr 1; exact algMap_rTensor_apply _ _)
 
 /-- **The descended bialgebra** of the `n`-chart coordinate equalizer. -/
 noncomputable def familyBialgebra
