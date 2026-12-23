@@ -1,5 +1,8 @@
 import RequestProject.Vasiu.ProjectiveFormalFreeTopThetaProjection
 
+-- Mathlib v4.34: unification in this file takes longer.
+set_option maxHeartbeats 30000000
+
 /-! The ACTUAL canonical tensor-to-completion morphism is an isomorphism
 on native positive-top free Laurent homology. Equality with the explicit
 comparison is proved on literal pure-tensor quotient classes. -/
@@ -31,9 +34,10 @@ theorem orderedLaurentTopTheta_homologyMap_eq :
         ((orderedLaurentWeightCochainComplex R (q+2) n).homology (q+1)))
   apply LinearMap.ext
   intro w
-  refine TensorProduct.induction_on w ?_ ?_ ?_
-  · simp only [map_zero]
-  · intro r h
+  -- Mathlib v4.34: induct on the tensor through the `induction` tactic.
+  induction w using TensorProduct.induction_on with
+  | zero => simp only [map_zero]
+  | tmul r h =>
     obtain ⟨z,hz⟩ := (orderedLaurentTopBoundary R (q+1) n).mkQ_surjective
       (orderedLaurentPositiveTopHomologyQuotientEquiv R q n h)
     have he : (orderedLaurentPositiveTopHomologyQuotientEquiv R q n).symm
@@ -43,7 +47,7 @@ theorem orderedLaurentTopTheta_homologyMap_eq :
       rw [hz,LinearEquiv.symm_apply_apply]
     rw [← he]
     exact orderedLaurentTopTheta_pureClass R I q n r z
-  · intro x y hx hy
+  | add x y hx hy =>
     simp only [map_add,hx,hy]
 
 theorem orderedLaurentTopTheta_homologyMap_isIso :
