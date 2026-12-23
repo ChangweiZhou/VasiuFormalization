@@ -90,13 +90,15 @@ algebra, used to compare coefficients of `Δ f` with those of
 noncomputable def coeffPairing (x y : G) :
     (MonoidAlgebra k G ⊗[k] MonoidAlgebra k G) →ₗ[k] k :=
   (TensorProduct.lid k k).toLinearMap ∘ₗ
-    TensorProduct.map (Finsupp.lapply x) (Finsupp.lapply y)
+    -- Mathlib v4.34: `MonoidAlgebra` is its own structure; read coefficients through `coeff`.
+    TensorProduct.map (Finsupp.lapply x ∘ₗ (MonoidAlgebra.coeffLinearEquiv k).toLinearMap)
+      (Finsupp.lapply y ∘ₗ (MonoidAlgebra.coeffLinearEquiv k).toLinearMap)
 
 omit [Group G] in
 @[simp]
 theorem coeffPairing_tmul (x y : G) (a b : MonoidAlgebra k G) :
-    coeffPairing k G x y (a ⊗ₜ b) = a x * b y := by
-  simp [coeffPairing, Finsupp.lapply]
+    coeffPairing k G x y (a ⊗ₜ b) = a.coeff x * b.coeff y := by
+  first | rfl | simp [coeffPairing, Finsupp.lapply]
 
 omit [Group G] in
 theorem comul_single (m : G) (a : k) :
@@ -108,27 +110,27 @@ theorem comul_single (m : G) (a : k) :
 
 omit [Group G] in
 theorem coeffPairing_comul_self (x : G) (f : MonoidAlgebra k G) :
-    coeffPairing k G x x (Coalgebra.comul (R := k) f) = f x := by
-  induction f using Finsupp.induction_linear with
+    coeffPairing k G x x (Coalgebra.comul (R := k) f) = f.coeff x := by
+  induction f using MonoidAlgebra.induction_linear with
   | zero => simp
-  | add f₁ f₂ h₁ h₂ => simp only [map_add, h₁, h₂, Finsupp.add_apply]
+  | add f₁ f₂ h₁ h₂ => simp only [map_add, h₁, h₂, MonoidAlgebra.coeff_add, Finsupp.add_apply]
   | single m a =>
       rw [comul_single, coeffPairing_tmul]
       by_cases hm : x = m
-      · subst hm; simp
-      · simp [hm]
+      · subst hm; simp [MonoidAlgebra.coeff_single]
+      · simp [hm, MonoidAlgebra.coeff_single, Finsupp.single_apply]
 
 omit [Group G] in
 theorem coeffPairing_comul_of_ne {x y : G} (hxy : x ≠ y) (f : MonoidAlgebra k G) :
     coeffPairing k G x y (Coalgebra.comul (R := k) f) = 0 := by
-  induction f using Finsupp.induction_linear with
+  induction f using MonoidAlgebra.induction_linear with
   | zero => simp
   | add f₁ f₂ h₁ h₂ => simp only [map_add, h₁, h₂, add_zero]
   | single m a =>
       rw [comul_single, coeffPairing_tmul]
       by_cases hm : x = m
-      · subst hm; simp [Ne.symm hxy]
-      · simp [hm]
+      · subst hm; simp [Ne.symm hxy, MonoidAlgebra.coeff_single, Finsupp.single_apply]
+      · simp [hm, MonoidAlgebra.coeff_single, Finsupp.single_apply]
 
 /-- **A group algebra has no nonzero primitive element.**
 
@@ -140,6 +142,7 @@ theorem primitive_eq_zero (f : MonoidAlgebra k G) (hf : IsPrimitiveElt k f) : f 
   have hf' : Coalgebra.comul (R := k) f = f ⊗ₜ[k] (1 : MonoidAlgebra k G)
       + (1 : MonoidAlgebra k G) ⊗ₜ[k] f := hf
   have hone : (1 : MonoidAlgebra k G) = MonoidAlgebra.single (1 : G) (1 : k) := rfl
+  apply MonoidAlgebra.coeff_injective
   ext x
   by_cases hx : x = 1
   · subst hx
