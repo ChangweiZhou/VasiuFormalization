@@ -38,12 +38,8 @@ theorem zChartCoefficientMap_comp (W : WeierstrassCurve A)
   apply RingHom.ext
   intro x
   apply (zChartCurveCast (W.map_map f g)).injective
-  change zChartCurveCast (W.map_map f g)
-    (zChartCoefficientMap (W.map f) g (zChartCoefficientMap W f x)) =
-    zChartCurveCast (W.map_map f g)
-      ((zChartCurveCast (W.map_map f g)).symm
-        (zChartCoefficientMap W (g.comp f) x))
-  rw [RingEquiv.apply_symm_apply]
+  simp only [RingHom.comp_apply, RingEquiv.toRingHom_eq_coe, RingEquiv.coe_toRingHom,
+    RingEquiv.apply_symm_apply]
   exact zChartCoefficientMap_comp_cast_apply W f g x
 
 def yChartCurveCast {U V : WeierstrassCurve C} (h : U = V) :
@@ -76,12 +72,8 @@ theorem yChartCoefficientMap_comp (W : WeierstrassCurve A)
   apply RingHom.ext
   intro x
   apply (yChartCurveCast (W.map_map f g)).injective
-  change yChartCurveCast (W.map_map f g)
-    (yChartCoefficientMap (W.map f) g (yChartCoefficientMap W f x)) =
-    yChartCurveCast (W.map_map f g)
-      ((yChartCurveCast (W.map_map f g)).symm
-        (yChartCoefficientMap W (g.comp f) x))
-  rw [RingEquiv.apply_symm_apply]
+  simp only [RingHom.comp_apply, RingEquiv.toRingHom_eq_coe, RingEquiv.coe_toRingHom,
+    RingEquiv.apply_symm_apply]
   exact yChartCoefficientMap_comp_cast_apply W f g x
 
 end VasiuICM.WeierstrassCubic
