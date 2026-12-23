@@ -96,7 +96,7 @@ theorem ringOfIntegers_ramificationIdx_eq_one_of_discr_not_dvd
     (hp : p.Prime) (h : IsUnramifiedNumberFieldAt F p)
     (P : Ideal (NumberField.RingOfIntegers F)) [P.IsPrime]
     (hP : P.LiesOver (Ideal.span ({(p : ℤ)} : Set ℤ))) :
-    Ideal.ramificationIdx
+    Ideal.ramificationIdx'
         (Ideal.span ({(p : ℤ)} : Set ℤ)) P = 1 := by
   letI : Algebra.IsUnramifiedAt ℤ P :=
     ringOfIntegers_isUnramifiedAt_of_discr_not_dvd h P hP
@@ -111,8 +111,13 @@ theorem ringOfIntegers_ramificationIdx_eq_one_of_discr_not_dvd
     apply hspan
     rw [hP.over, heq]
     simp
-  rw [hP.over]
-  exact Ideal.ramificationIdx_eq_one_of_isUnramifiedAt hPbot
+  -- Mathlib v4.34: the classical ramification index is now `Ideal.ramificationIdx'`;
+  -- it agrees with the new `P.ramificationIdx ℤ` for nonzero `p` in a Dedekind domain.
+  have hmap : (Ideal.span ({(p : ℤ)} : Set ℤ)).map
+      (algebraMap ℤ (NumberField.RingOfIntegers F)) ≠ ⊥ :=
+    Ideal.map_ne_bot_of_ne_bot hspan
+  rw [Ideal.ramificationIdx'_eq_ramificationIdx' _ P hmap]
+  exact Ideal.ramificationIdx_eq_one_of_isUnramifiedAt
 
 /-- **The maximal discriminant-complement étale locus.**  After inverting the
 absolute discriminant, the ring of integers of a number field is étale over

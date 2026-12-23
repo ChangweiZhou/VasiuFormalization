@@ -586,7 +586,7 @@ theorem field_primeAbove_ramificationIdx_eq_one
     (C : CorrectedGoodHodgeCoverSourceData p hp S L)
     (P : Ideal (NumberField.RingOfIntegers C.totallyRealField.carrier)) [P.IsPrime]
     (hP : P.LiesOver (Ideal.span ({(p : ℤ)} : Set ℤ))) :
-    Ideal.ramificationIdx
+    Ideal.ramificationIdx'
         (Ideal.span ({(p : ℤ)} : Set ℤ)) P = 1 :=
   ringOfIntegers_ramificationIdx_eq_one_of_discr_not_dvd
     hp C.field_unramifiedAtP P hP

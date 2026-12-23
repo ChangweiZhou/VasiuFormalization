@@ -63,8 +63,11 @@ noncomputable def sigmaAux : S ⊗[R] S →ₗ[R] S ⊗[R] R :=
           map_add' := by intros; simp [mul_add, TensorProduct.add_tmul]
           map_smul' := by
             intros; simp [Algebra.mul_smul_comm, TensorProduct.smul_tmul'] }
-      map_add' := by intros; ext; simp [add_mul, TensorProduct.add_tmul]
-      map_smul' := by intros; ext; simp [Algebra.smul_mul_assoc, TensorProduct.smul_tmul'] }
+      map_add' := by intros; ext; simp [add_mul, TensorProduct.add_tmul, LinearMap.add_apply, LinearMap.coe_mk, AddHom.coe_mk]; try rfl
+      map_smul' := by
+        intros; ext; simp [Algebra.smul_mul_assoc, TensorProduct.smul_tmul', LinearMap.smul_apply,
+          LinearMap.coe_mk, AddHom.coe_mk]
+        try rfl }
 
 @[simp]
 lemma sigmaAux_tmul (t u : S) : sigmaAux R S (t ⊗ₜ[R] u) = (t * u) ⊗ₜ[R] (1 : R) := rfl
@@ -84,7 +87,7 @@ lemma psiAux_tmul (t u v : S) : psiAux R S (t ⊗ₜ[R] (u ⊗ₜ[R] v)) = (t * 
 lemma psiAux_lTensor_dDiff (x : S ⊗[R] S) :
     psiAux R S (LinearMap.lTensor S (dDiff R S) x)
       = LinearMap.lTensor S (Algebra.linearMap R S) (sigmaAux R S x) - x := by
-  induction x with
+  induction x using TensorProduct.induction_on with
   | zero => simp
   | tmul t u => simp [dDiff, dLeft, dRight]
   | add x y hx hy => simp [map_add, hx, hy]; abel

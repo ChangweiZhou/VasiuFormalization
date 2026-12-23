@@ -157,7 +157,7 @@ def bot [DiscreteTopology Γ] [CompactSpace Γ] : CompactOpenSubgroup Γ where
   toSubgroup := ⊥
   isCompact' := by
     show IsCompact ((⊥ : Subgroup Γ) : Set Γ)
-    exact (Subgroup.isClosed_of_discrete (H := (⊥ : Subgroup Γ))).isCompact
+    exact (Subgroup.isClosed_of_discrete (U := (⊥ : Subgroup Γ))).isCompact
   isOpen' := isOpen_discrete _
 
 end CompactOpenSubgroup
@@ -594,9 +594,9 @@ theorem isSmoothLevelTower_trivialSystem (Γ : Type v) [Group Γ] [TopologicalSp
     {S M : Scheme.{u}} (f : M ⟶ S) (H₀ : CompactOpenSubgroup Γ) [Smooth f]
     [LocallyOfFiniteType f] [QuasiCompact f] :
     IsSmoothLevelTower (trivialSystem Γ f) H₀ where
-  smooth := by intro H _; rw [trivialSystem_structMor]; infer_instance
-  locallyOfFiniteType := by intro H _; rw [trivialSystem_structMor]; infer_instance
-  quasiCompact := by intro H _; rw [trivialSystem_structMor]; infer_instance
+  smooth := by intro H _; rw [trivialSystem_structMor]; first | infer_instance | assumption | (simp only [trivialSystem_structMor]; assumption)
+  locallyOfFiniteType := by intro H _; rw [trivialSystem_structMor]; first | infer_instance | assumption | (simp only [trivialSystem_structMor]; assumption)
+  quasiCompact := by intro H _; rw [trivialSystem_structMor]; first | infer_instance | assumption | (simp only [trivialSystem_structMor]; assumption)
   etale := by
     intro H₁ H₂ h _
     rw [trivialSystem_transition]
