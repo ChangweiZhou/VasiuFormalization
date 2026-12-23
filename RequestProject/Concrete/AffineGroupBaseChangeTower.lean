@@ -47,7 +47,8 @@ private theorem baseChangeTower_counit :
       Bialgebra.counitAlgHom T ((G.baseChange S).baseChange T).Coord := by
   refine Algebra.TensorProduct.ext (by ext) ?_
   refine AlgHom.restrictScalars_injective S ?_
-  refine Algebra.TensorProduct.ext (by ext) (by ext; simp [baseChangeTowerCancel])
+  refine Algebra.TensorProduct.ext (by ext) (by
+    ext; simp [baseChangeTowerCancel, Algebra.smul_def, IsScalarTower.algebraMap_apply R S T])
 
 /-- Tensor-square calculation used by `baseChangeTower_comul`.  Keeping it as
 a separate declaration prevents the bialgebra compatibility proof from asking
