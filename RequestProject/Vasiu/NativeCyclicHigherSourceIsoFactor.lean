@@ -39,14 +39,13 @@ include hA in
 theorem nativeCyclicHigherSourceIso_factor :
     ∃! f : (JW).family.carrier ⟶ (JV).family.carrier,
       (qW).left ≫ f = (ec).hom ≫ (qV).left := by
-  have hk : schemeHomOverToOverHom (nativeCyclicHigherKernelFirst W N A) ≫
-      (E.hom.hom.hom ≫ qV) = 1 := by
-    rw [← Category.assoc,nativeCyclicHigherSourceIso_kernel W V N A A' E hA,
-      nativeCyclicHigherMarkedHom_first_killed]
+  -- Mathlib v4.34: prove the killed hypothesis in place, so its type is the lemma's own.
+  have hf := (GW).sectionTranslation_comp_of_killed (JV).family.toCommGroupSchemeOver
+      (E.hom.hom.hom ≫ qV) (nativeCyclicHigherKernelFirst W N A) (by
+        rw [← Category.assoc,nativeCyclicHigherSourceIso_kernel W V N A A' E hA,
+          nativeCyclicHigherMarkedHom_first_killed])
   exact nativeCyclicHigherMarkedHom_generator_descent W d N hd hu A B hb
-    (E.hom.hom.hom ≫ qV).left
-    ((GW).sectionTranslation_comp_of_killed (JV).family.toCommGroupSchemeOver
-      (E.hom.hom.hom ≫ qV) (nativeCyclicHigherKernelFirst W N A) hk)
+    (E.hom.hom.hom ≫ qV).left hf
 
 end VasiuICM.WeierstrassCubic
 #print axioms VasiuICM.WeierstrassCubic.nativeCyclicHigherSourceIso_kernel
