@@ -1,5 +1,8 @@
 import RequestProject.Vasiu.OrderedLaurentH0ThetaSquare
 
+-- Mathlib v4.34: unification in this file takes longer.
+set_option maxHeartbeats 30000000
+
 /-! The canonical tensor-to-completion cochain map is an isomorphism on
 actual free H0 over a noetherian coefficient ring. This uses the proved
 representative square, not freeness alone or an arbitrary chosen H0 iso. -/
