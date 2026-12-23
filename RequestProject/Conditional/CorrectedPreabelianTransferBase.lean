@@ -307,6 +307,41 @@ theorem ReflexPrimeDatum.fractionRing_isLocalization_map_nonZeroDivisors
     (S := FractionRing w.localRing) (nonZeroDivisors w.localRing)
     hle hcofinal).mpr Localization.isLocalization
 
+/- Mathlib v4.31: instance search now gives `FractionRing (Localization.AtPrime p)` its
+`Localization.AtPrime p`-algebra structure through the instance for fraction rings of
+algebras over `R`, not the localization's own one.  The two agree. -/
+theorem atPrime_fractionRing_algebraMap_eq_v431'
+    {R : Type*} [CommRing R] [IsDomain R] (p : Ideal R) [p.IsPrime]
+    (a : Localization.AtPrime p) :
+    algebraMap (Localization.AtPrime p) (FractionRing (Localization.AtPrime p)) a =
+      @algebraMap (Localization.AtPrime p) (FractionRing (Localization.AtPrime p)) _ _
+        OreLocalization.instAlgebra a := by
+  let A := Localization.AtPrime p
+  have h := IsLocalization.ringHom_ext (M := p.primeCompl) (S := A)
+    (j := algebraMap A (FractionRing A))
+    (k := @algebraMap A (FractionRing A) _ _ OreLocalization.instAlgebra) (by
+      ext r
+      simp only [RingHom.comp_apply, RingHom.algebraMap_toAlgebra, IsLocalization.lift_eq]
+      rw [← IsScalarTower.algebraMap_apply]
+      all_goals rfl)
+  exact congrArg (fun f : A →+* FractionRing A => f a) h
+
+theorem atPrime_fractionRing_nonempty_v431
+    {R : Type*} [CommRing R] [IsDomain R] (p : Ideal R) [p.IsPrime] :
+    Nonempty (FractionRing (Localization.AtPrime p) ≃ₐ[Localization.AtPrime p]
+      FractionRing R) := by
+  classical
+  let A := Localization.AtPrime p
+  have key := atPrime_fractionRing_algebraMap_eq_v431' p
+  have hE : ∃ E : FractionRing A ≃+* FractionRing R, ∀ a : A,
+      E (@algebraMap A (FractionRing A) _ _ OreLocalization.instAlgebra a) =
+        algebraMap A (FractionRing R) a := by
+    letI : Algebra A (FractionRing A) := OreLocalization.instAlgebra
+    let e := IsLocalization.algEquiv (nonZeroDivisors A) (FractionRing A) (FractionRing R)
+    exact ⟨e.toRingEquiv, fun a => e.commutes a⟩
+  obtain ⟨E, hE⟩ := hE
+  exact ⟨AlgEquiv.ofRingEquiv (f := E) (fun a => by rw [key a]; exact hE a)⟩
+
 /-- The fraction field of a prime localization is canonically equivalent to
 the fraction field of the original domain, with Mathlib's distinguished
 `AtPrime` algebra structure. -/
@@ -316,13 +351,7 @@ noncomputable def ReflexPrimeDatum.localFractionEquiv {E : ReflexNumberField}
   (Classical.choice (show Nonempty
       (FractionRing v.localRing ≃ₐ[v.localRing]
         FractionRing (𝓞 E.field)) by
-    refine ⟨?_⟩
-    convert FractionRing.algEquiv v.localRing (FractionRing (𝓞 E.field)) using 1
-    ext
-    simp [instAlgebraAtPrimeFractionRing]
-    convert rfl
-    exact Algebra.algebra_ext OreLocalization.instAlgebra
-      OreLocalization.numeratorRingHom.toAlgebra (congrFun rfl))).toRingEquiv
+    exact atPrime_fractionRing_nonempty_v431 v.prime)).toRingEquiv
 
 /-- The local fraction-field equivalence respects the canonical map from the
 prime localization. -/
@@ -334,13 +363,7 @@ theorem ReflexPrimeDatum.localFractionEquiv_algebraMap
   (Classical.choice (show Nonempty
       (FractionRing v.localRing ≃ₐ[v.localRing]
         FractionRing (𝓞 E.field)) by
-    refine ⟨?_⟩
-    convert FractionRing.algEquiv v.localRing (FractionRing (𝓞 E.field)) using 1
-    ext
-    simp [instAlgebraAtPrimeFractionRing]
-    convert rfl
-    exact Algebra.algebra_ext OreLocalization.instAlgebra
-      OreLocalization.numeratorRingHom.toAlgebra (congrFun rfl))).commutes x
+    exact atPrime_fractionRing_nonempty_v431 v.prime)).commutes x
 
 /-- The induced map on the actual fraction fields used by
 `ICMGeometry.genericBase`.  It is constructed through the canonical
@@ -418,8 +441,10 @@ theorem ReflexPrimeDatum.fractionRing_isPushout
     (ReflexPrimeDatum.fractionRingHom hvw) ?_
     (nonZeroDivisors v.localRing)
   ext x
-  simpa [instAlgebraAtPrimeFractionRing] using!
-    (ReflexPrimeDatum.fractionRingHom_algebraMap hvw x)
+  -- Mathlib v4.31: compare the two algebra structures on the fraction fields first.
+  have h := ReflexPrimeDatum.fractionRingHom_algebraMap hvw x
+  try simp only [atPrime_fractionRing_algebraMap_eq_v431'] at h
+  simpa [instAlgebraAtPrimeFractionRing] using! h
 
 /-- A prime always exists: every ring of integers of a number field is
 nontrivial, hence has a maximal — in particular prime — ideal.  Used to inhabit
@@ -517,6 +542,11 @@ theorem ReflexPrimeDatum.localizationHom_refl {E : ReflexNumberField}
       RingHom.id v.localRing := by
   unfold ReflexPrimeDatum.localizationHom
   convert Localization.localRingHom_id v.prime using 1
+  -- Mathlib v4.31: `convert` leaves the identity comparison of the base maps.
+  all_goals first
+    | rfl
+    | (congr 1; ext x; rfl)
+    | with_unfolding_all rfl
 
 /-- Equal reflex-prime records have canonically equivalent local rings. -/
 noncomputable def ReflexPrimeDatum.localRingEquivOfEq
@@ -536,6 +566,10 @@ theorem ReflexPrimeDatum.localizationHom_eq_localRingEquivOfEq
   have hh : h = le_refl E.field := Subsingleton.elim _ _
   subst h
   convert ReflexPrimeDatum.localizationHom_refl v using 1
+  all_goals first
+    | rfl
+    | (ext x; rfl)
+    | with_unfolding_all rfl
 
 /-! ## 2. The actual normalization operation
 
@@ -1121,7 +1155,8 @@ theorem AlgebraicComplexUniformization.equiv_galoisAction
     (U : AlgebraicComplexUniformization Q V)
     (σ : ComplexGaloisAtBasePoint U.basePoint) (q : Q) :
     U.equiv ((U.galoisAction).smul σ q) = σ • U.equiv q := by
-  simp [AlgebraicComplexUniformization.galoisAction]
+  -- Mathlib v4.31: `simp` no longer unfolds the action; it is `equiv.symm` by definition.
+  exact U.equiv.apply_symm_apply _
 
 /-- The generic Shimura-variety functoriality used in GST §8.2.4.  A map of
 Shimura pairs with compatible level gives a morphism from the target Shimura
@@ -1310,7 +1345,9 @@ theorem smooth_genericFibreProj_isNormalization_id
     exact Limits.pullbackSymmetry_hom_comp_snd q i
   convert SchemeNormalization.IsNormalizationOfIn.generic_precompose_iso
     j' hj' s using 1
-  exact hs.symm
+  all_goals first
+    | exact hs.symm
+    | rfl
 
 /-- The exact arithmetic index of a finite-level Shimura variety.
 
