@@ -42,7 +42,7 @@ def homogeneousCubicChartTensorForward :
 
 theorem homogeneousCubicChartTensorForward_tmul (s : S) (x : HomogeneousCubicChartRing F hF j) :
     homogeneousCubicChartTensorForward S F hF j (s ⊗ₜ[R] x) =
-      homogeneousCubicChartConstants (R := R) _ _ j s *
+      homogeneousCubicChartConstants (R := S) _ _ j s *
         homogeneousCubicChartCoefficientMap (algebraMap R S) F hF j x := rfl
 
 def homogeneousCubicChartTensorInverse :
