@@ -3,6 +3,10 @@ import Mathlib.Algebra.Module.LocalizedModule.Submodule
 import Mathlib.RingTheory.Filtration
 import Mathlib.RingTheory.Polynomial.Basic
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-! A uniform polynomial Artin--Rees exponent survives on the SAME actual
 partial-Laurent matrix on every chart. The ambient Laurent modules are NOT
 asserted finite over R. This is not yet fixed-weight pro-exactness or formal
