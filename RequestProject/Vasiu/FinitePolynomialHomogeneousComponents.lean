@@ -14,7 +14,7 @@ theorem polynomial_homogeneous_component_finite (n : ℕ) :
     Module.Finite R (MvPolynomial.homogeneousSubmodule σ R n) := by
   apply Module.Finite.of_fg
   rw [MvPolynomial.homogeneousSubmodule_eq_finsupp_supported,
-    Finsupp.supported_eq_span_single]
+    AddMonoidAlgebra.supported_eq_span_single]
   apply Submodule.fg_span
   apply Set.Finite.image
   exact (Finsupp.finite_of_degree_le (σ := σ) n).subset

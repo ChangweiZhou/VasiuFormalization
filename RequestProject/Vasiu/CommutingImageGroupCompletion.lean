@@ -14,6 +14,8 @@ def commutingImageSubgroup (f : M →* G) : Subgroup G :=
 def commutingImageCommGroup (f : M →* G) : CommGroup (commutingImageSubgroup f) :=
   Subgroup.closureCommGroupOfComm (by
     rintro x ⟨a,rfl⟩ y ⟨b,rfl⟩
+    intro _
+    show f a * f b = f b * f a
     rw [← f.map_mul, ← f.map_mul, mul_comm a b])
 
 def commutingImageHom (f : M →* G) : M →* commutingImageSubgroup f where
