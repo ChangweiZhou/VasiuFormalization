@@ -788,8 +788,12 @@ noncomputable def chartVAlgEquiv : LV ≃ₐ[AV] BV where
   commutes' := laurentToBV.commutes
 
 theorem chartV_faithfullyFlat : Module.FaithfullyFlat AV BV := by
-  letI : Module.FaithfullyFlat AV LV :=
+  -- Mathlib v4.34: Laurent polynomials are a structure, so go through the coefficient equivalence.
+  haveI : Module.FaithfullyFlat AV (ℤ →₀ AV) :=
     Module.FaithfullyFlat.finsupp (R := AV) ℤ
+  letI : Module.FaithfullyFlat AV LV :=
+    Module.FaithfullyFlat.of_linearEquiv AV (ℤ →₀ AV)
+      (AddMonoidAlgebra.coeffLinearEquiv AV (S := AV) (M := ℤ))
   exact Module.FaithfullyFlat.of_linearEquiv AV LV
     chartVAlgEquiv.symm.toLinearEquiv
 
