@@ -12,7 +12,7 @@ theorem polynomial_squareZero_evaluation (A : Type*) [CommRing A] (ι : Type*)
     eval₂ (Int.castRingHom A) x f = 0 := by
   classical
   have hs (d : ι →₀ ℕ) (hd : d ∈ f.support) : 2 ≤ d.degree := by
-    have hc : coeff d f ≠ 0 := mem_support_iff.mp hd
+    have hc : f.coeff d ≠ 0 := mem_support_iff.mp hd
     by_contra h
     have hl : d.degree < 2 := Nat.lt_of_not_ge h
     have hcases : d.degree = 0 ∨ d.degree = 1 := by omega

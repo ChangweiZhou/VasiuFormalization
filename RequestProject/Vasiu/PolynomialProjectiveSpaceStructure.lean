@@ -11,7 +11,7 @@ attribute [local instance] MvPolynomial.gradedAlgebra
 variable (σ R : Type u) [CommRing R]
 
 theorem polynomial_degreeZero_eq_constant (b : MvPolynomial σ R) :
-    b ∈ MvPolynomial.homogeneousSubmodule σ R 0 ↔ b = MvPolynomial.C (MvPolynomial.coeff 0 b) := by
+    b ∈ MvPolynomial.homogeneousSubmodule σ R 0 ↔ b = MvPolynomial.C (b.coeff 0) := by
   rw [MvPolynomial.mem_homogeneousSubmodule,← MvPolynomial.totalDegree_zero_iff_isHomogeneous,
     MvPolynomial.totalDegree_eq_zero_iff_eq_C]
 
@@ -21,7 +21,7 @@ theorem polynomial_degreeZero_algebraMap_bijective :
   · intro r s h
     exact MvPolynomial.C_injective σ R (congrArg Subtype.val h)
   · intro b
-    refine ⟨MvPolynomial.coeff 0 b.1,Subtype.ext ?_⟩
+    refine ⟨b.1.coeff 0,Subtype.ext ?_⟩
     exact ((polynomial_degreeZero_eq_constant σ R b.1).mp b.2).symm
 
 def polynomialDegreeZeroEquiv : R ≃+* (MvPolynomial.homogeneousSubmodule σ R 0) :=

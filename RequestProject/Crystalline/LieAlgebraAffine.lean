@@ -1132,9 +1132,9 @@ lemma augIdeal_mvPolynomialAug :
       rw [Finsupp.single_le_iff]
       simp only [Finsupp.coe_zero, Pi.zero_apply] at hi
       omega
-    have heq : MvPolynomial.monomial m (MvPolynomial.coeff m f)
+    have heq : MvPolynomial.monomial m (f.coeff m)
         = MvPolynomial.X i * MvPolynomial.monomial (m - Finsupp.single i 1)
-            (MvPolynomial.coeff m f) := by
+            (f.coeff m) := by
       rw [MvPolynomial.X, MvPolynomial.monomial_mul, one_mul, add_tsub_cancel_of_le hle]
     rw [heq]
     exact Ideal.mul_mem_right _ _ (Ideal.subset_span ⟨i, rfl⟩)

@@ -43,7 +43,7 @@ lemma Xc_mem' (i : Fin 2) : Xc (R := R) i ∈ P1Grading R (1 • 1) := by
   simpa using! Xc_mem (R := R) i
 
 lemma mem_grading_zero_iff (b : MvPolynomial (Fin 2) R) :
-    b ∈ P1Grading R 0 ↔ b = C (coeff 0 b) := by
+    b ∈ P1Grading R 0 ↔ b = C (b.coeff 0) := by
   rw [mem_homogeneousSubmodule, ← totalDegree_zero_iff_isHomogeneous,
     totalDegree_eq_zero_iff_eq_C]
 
@@ -128,7 +128,7 @@ lemma chartToAway_surjective {i j : Fin 2} (hij : i ≠ j) :
       add_mem' := by rintro _ _ ⟨a, rfl⟩ ⟨b, rfl⟩; exact ⟨a + b, map_add _ _ _⟩
       algebraMap_mem' := by
         intro b
-        refine ⟨Polynomial.C (coeff 0 (b : MvPolynomial (Fin 2) R)), ?_⟩
+        refine ⟨Polynomial.C ((b : MvPolynomial (Fin 2) R).coeff 0), ?_⟩
         simp only [chartToAway, Polynomial.coe_eval₂RingHom, Polynomial.eval₂_C, cst,
           RingHom.coe_comp, Function.comp_apply]
         congr 1
@@ -193,7 +193,7 @@ variable (R : Type u) [CommRing R]
 
 lemma constZero_bijective : Function.Bijective (constZero (R := R)) := by
   refine ⟨fun r s h => C_injective _ _ (congrArg Subtype.val h), fun b => ?_⟩
-  refine ⟨coeff 0 b.1, Subtype.ext ?_⟩
+  refine ⟨b.1.coeff 0, Subtype.ext ?_⟩
   exact ((mem_grading_zero_iff b.1).1 b.2).symm
 
 /-- `R ≃+* (R[X₀,X₁])₀`. -/
