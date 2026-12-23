@@ -95,11 +95,10 @@ theorem natCast_apply (p : ℕ) (hp : p.Prime) (N : ℕ) (v : RationalAwayFromPP
 valuation of that natural number in `ℚ`. -/
 theorem valued_natCast (v : IsDedekindDomain.HeightOneSpectrum ℤ) (m : ℕ) :
     Valued.v ((m : v.adicCompletion ℚ)) = HeightOneSpectrum.valuation ℚ v (m : ℚ) := by
-  have h := map_natCast
-    (UniformSpace.Completion.coeRingHom (α := WithVal (HeightOneSpectrum.valuation ℚ v))) m
-  have h2 : ((m : ℕ) : v.adicCompletion ℚ) =
-      (((m : ℕ) : WithVal (HeightOneSpectrum.valuation ℚ v)) : v.adicCompletion ℚ) := h.symm
-  rw [h2, Valued.valuedCompletion_apply]
+  -- Mathlib v4.34: adic completions wrap their elements; go through the field's coercion.
+  have h := HeightOneSpectrum.valuedAdicCompletion_eq_valuation' (R := ℤ) (K := ℚ) (v := v) (m : ℚ)
+  convert h using 2
+  rw [← map_natCast (algebraMap ℚ (v.adicCompletion ℚ)) m]
   rfl
 
 /-! ## 3. The intersection of all congruence neighbourhoods is trivial -/
