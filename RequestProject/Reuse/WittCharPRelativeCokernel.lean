@@ -59,7 +59,7 @@ abbrev wittCharPRelativeCokernel :
   letI := ringHomTensorAddCommGroup (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p C m ρC hC L hL) (wittCharPRestrictedMap p A k C m ρA hA ρC hC N L hN hL (g.comp f) (s.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft g s hgs)) P
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p C m ρC hC L hL) (wittCharPRestrictedMap p A k C m ρA hA ρC hC N L hN hL (g.comp f) (s.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft g s hgs)) Q
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p C m ρC hC L hL) (wittCharPRestrictedMap p A k C m ρA hA ρC hC N L hN hL (g.comp f) (s.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft g s hgs)) P
-  exact ((wittRestrictedIdeal p B (RingHom.ker g)) ⊗[(wittCharPRestrictedSubring p A k ρA hA N hN)] P) ⧸ (wittCharPRelativeDifferential p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj).range
+  exact ((wittRestrictedIdeal p B (RingHom.ker g)) ⊗[(wittCharPRestrictedSubring p A k ρA hA N hN)] P) ⧸ (@AddMonoidHom.range (wittCharPRelativeDifferentialDomain p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj) (wittCharPRelativeDifferentialDomainAddCommGroup p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj).toAddGroup _ _ (wittCharPRelativeDifferential p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj))
 
 include hact hD in
 def wittCharPRelativeCokernelMk :
@@ -91,7 +91,7 @@ def wittCharPRelativeCokernelMk :
   letI := ringHomTensorAddCommGroup (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p C m ρC hC L hL) (wittCharPRestrictedMap p A k C m ρA hA ρC hC N L hN hL (g.comp f) (s.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft g s hgs)) P
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p C m ρC hC L hL) (wittCharPRestrictedMap p A k C m ρA hA ρC hC N L hN hL (g.comp f) (s.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft g s hgs)) Q
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p C m ρC hC L hL) (wittCharPRestrictedMap p A k C m ρA hA ρC hC N L hN hL (g.comp f) (s.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft g s hgs)) P
-  exact QuotientAddGroup.mk' (wittCharPRelativeDifferential p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj).range
+  exact QuotientAddGroup.mk' (@AddMonoidHom.range (wittCharPRelativeDifferentialDomain p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj) (wittCharPRelativeDifferentialDomainAddCommGroup p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj).toAddGroup _ _ (wittCharPRelativeDifferential p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj))
 
 end VasiuICM
 set_option pp.universes true

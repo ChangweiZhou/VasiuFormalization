@@ -77,8 +77,8 @@ theorem wittCharPRelativeCokernel_subsingleton_of_injective :
     | add x y hx hy => rw [hx, hy, add_zero]
   have hquot : ∀ z : (wittCharPRelativeCokernel p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj), z = 0 := by
     intro z
-    obtain ⟨x, rfl⟩ := QuotientAddGroup.mk'_surjective (wittCharPRelativeDifferential p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj).range z
-    exact (congrArg (QuotientAddGroup.mk' (wittCharPRelativeDifferential p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj).range) (htensor x)).trans (map_zero _)
+    obtain ⟨x, rfl⟩ := QuotientAddGroup.mk'_surjective (@AddMonoidHom.range (wittCharPRelativeDifferentialDomain p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj) (wittCharPRelativeDifferentialDomainAddCommGroup p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj).toAddGroup _ _ (wittCharPRelativeDifferential p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj)) z
+    exact (congrArg (QuotientAddGroup.mk' (@AddMonoidHom.range (wittCharPRelativeDifferentialDomain p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj) (wittCharPRelativeDifferentialDomainAddCommGroup p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj).toAddGroup _ _ (wittCharPRelativeDifferential p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj))) (htensor x)).trans (map_zero _)
   exact ⟨fun x y => (hquot x).trans (hquot y).symm⟩
 end VasiuICM
 set_option pp.universes true
