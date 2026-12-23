@@ -248,7 +248,7 @@ theorem kw_rglcktfm_fourTerm_tensorPair (ε₀ : B →ₐ[R] R) {J : Ideal C} (h
     kwTensorPair p q z - kwTensorPair p (kwTrivLift ε₀) z
       - kwTensorPair (kwTrivLift ε₀) q z
       + kwTensorPair (kwTrivLift ε₀) (kwTrivLift ε₀) z = 0 := by
-  induction z with
+  induction z using TensorProduct.induction_on with
   | zero => simp
   | add x y hx hy => simp only [map_add]; linear_combination hx + hy
   | tmul b c =>
@@ -272,7 +272,7 @@ theorem kw_rglcktfm_tensorPair_lifts_trivLift (ε₀ : B →ₐ[R] R) {S' : Type
     (z : B ⊗[R] B) :
     φ (kwTensorPair p q z)
       = φ (kwTrivLift (kwTensorPair ε₀ ε₀) z) := by
-  induction z with
+  induction z using TensorProduct.induction_on with
   | zero => simp
   | add x y hx hy => simp only [map_add, hx, hy]
   | tmul b c =>

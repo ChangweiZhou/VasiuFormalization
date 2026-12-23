@@ -65,7 +65,7 @@ theorem range_mu {P : Type*} [AddCommGroup P] [Module R P] (f : P →ₗ[R] R) :
   · rw [LinearMap.range_le_iff_comap]
     ext t
     simp only [Submodule.mem_comap, Submodule.mem_top, iff_true]
-    induction t with
+    induction t using TensorProduct.induction_on with
     | zero => simp
     | tmul p m => exact Submodule.smul_mem_smul ⟨p, rfl⟩ Submodule.mem_top
     | add x y hx hy => simpa using! Submodule.add_mem _ hx hy

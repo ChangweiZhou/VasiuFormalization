@@ -136,7 +136,7 @@ theorem map_smul_top_tensor {S : Type v} [CommRing S] [Algebra R S]
     (m : Ideal R) (hm : m • (⊤ : Submodule R M) = ⊤) :
     (Ideal.map (algebraMap R S) m) • (⊤ : Submodule S (S ⊗[R] M)) = ⊤ := by
   refine le_antisymm le_top fun z _ => ?_
-  induction z with
+  induction z using TensorProduct.induction_on with
   | zero => exact zero_mem _
   | add a b ha hb => exact add_mem (ha Submodule.mem_top) (hb Submodule.mem_top)
   | tmul s x =>

@@ -53,7 +53,7 @@ noncomputable def baseChangeEquivOfSurjective (h : Function.Surjective (algebraM
   · have hinv : ∀ x : S ⊗[R] M,
         (TensorProduct.mk R S M) 1 ((LinearMap.id : M →ₗ[R] M).liftBaseChange S x) = x := by
       intro x
-      induction x with
+      induction x using TensorProduct.induction_on with
       | zero => simp
       | add x y hx hy => simp [map_add, hx, hy]
       | tmul s m =>
