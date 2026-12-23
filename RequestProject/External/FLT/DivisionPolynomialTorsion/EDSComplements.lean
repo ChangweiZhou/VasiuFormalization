@@ -186,7 +186,7 @@ section Map
 variable {b c d}
 
 lemma map_compl₂EDS (n : ℤ) : f (compl₂EDS b c d n) = compl₂EDS (f b) (f c) (f d) n :=
-  map_complEDS₂ b c d (RingHomClass.toRingHom f) n
+  map_complEDS₂ (RingHomClass.toRingHom f) b c d n
 
 lemma EllSequence.map_compl' (W₁ compl₂ : ℤ → R) (m : ℤ) (n : ℕ) :
     f (compl' W₁ compl₂ m n) = compl' (f ∘ W₁) (f ∘ compl₂) m n := by
@@ -206,7 +206,7 @@ lemma EllSequence.map_compl (W₁ compl₂ : ℤ → R) (m n : ℤ) :
   simp [compl, map_compl']
 
 private lemma map_normEDS_fl (n : ℤ) : f (normEDS b c d n) = normEDS (f b) (f c) (f d) n :=
-  map_normEDS b c d (RingHomClass.toRingHom f) n
+  map_normEDS (RingHomClass.toRingHom f) b c d n
 
 lemma EllSequence.map_complEDS (m n : ℤ) :
     f (EllSequence.complEDS b c d m n) = EllSequence.complEDS (f b) (f c) (f d) m n := by

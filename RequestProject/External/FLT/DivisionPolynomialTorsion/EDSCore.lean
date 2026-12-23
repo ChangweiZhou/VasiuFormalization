@@ -216,17 +216,17 @@ lemma map_compl₂EDSAux : f (compl₂EDSAux b c d m) = compl₂EDSAux (f b) (f 
   have mp : ∀ n : ℤ, f (preNormEDS (b ^ 4) c d n) = preNormEDS (f b ^ 4) (f c) (f d) n :=
     fun n ↦ by
       rw [show f b ^ 4 = f (b ^ 4) from (map_pow f b 4).symm]
-      exact map_preNormEDS (b ^ 4) c d (RingHomClass.toRingHom f) n
+      exact map_preNormEDS (RingHomClass.toRingHom f) (b ^ 4) c d n
   simp [compl₂EDSAux, apply_ite f, mp]
 
 lemma map_redInvarNum : f (redInvarNum b c d m) = redInvarNum (f b) (f c) (f d) m := by
   have mn : ∀ n : ℤ, f (normEDS b c d n) = normEDS (f b) (f c) (f d) n :=
-    fun n ↦ map_normEDS b c d (RingHomClass.toRingHom f) n
+    fun n ↦ map_normEDS (RingHomClass.toRingHom f) b c d n
   simp [redInvarNum, map_compl₂EDS, mn, map_compl₂EDSAux, map_ofNat]
 
 lemma map_redInvarDenom : f (redInvarDenom b c d m) = redInvarDenom (f b) (f c) (f d) m := by
   have mn : ∀ n : ℤ, f (normEDS b c d n) = normEDS (f b) (f c) (f d) n :=
-    fun n ↦ map_normEDS b c d (RingHomClass.toRingHom f) n
+    fun n ↦ map_normEDS (RingHomClass.toRingHom f) b c d n
   simp [redInvarDenom, apply_ite f, mn, map_complEDS]
 
 end EllSequence
