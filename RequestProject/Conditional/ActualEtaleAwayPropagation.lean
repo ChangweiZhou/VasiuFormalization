@@ -188,6 +188,11 @@ theorem etaleAway_propagates_to_constructedSelectedTower
   intro i hi
   rw [selectedTower_length] at hi
   convert etaleAway_propagates_to_selectedStage T π hTwoR L F Lprod Eprod hFinal i hi using 2
+  -- Mathlib v4.31: `convert` leaves the definitional comparison of the stages.
+  all_goals first
+    | rfl
+    | exact Iff.rfl
+    | with_unfolding_all exact Iff.rfl
 
 end
 
