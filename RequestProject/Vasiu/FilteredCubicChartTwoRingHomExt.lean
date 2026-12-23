@@ -14,8 +14,8 @@ theorem filteredCubicChartTwo_ringHom_ext
     (f g : HomogeneousCubicChartRing
       (filteredWeierstrassCubic a1 a2 a3 a4 a6)
       (filteredWeierstrassCubic_homogeneous a1 a2 a3 a4 a6) 2 →+* B)
-    (hc : ∀ r, f (homogeneousCubicChartConstants _ _ 2 r) =
-      g (homogeneousCubicChartConstants _ _ 2 r))
+    (hc : ∀ r, f (homogeneousCubicChartConstants (R := R) _ _ 2 r) =
+      g (homogeneousCubicChartConstants (R := R) _ _ 2 r))
     (hv : f (homogeneousCubicChartCoordinate _ _ 2 0) =
       g (homogeneousCubicChartCoordinate _ _ 2 0))
     (hu : f (homogeneousCubicChartCoordinate _ _ 2 1) =
@@ -23,7 +23,7 @@ theorem filteredCubicChartTwo_ringHom_ext
   let e := filteredCubicChartTwoEquivMonicQuotient a1 a2 a3 a4 a6
   let P := filteredCubicChartTwoMonicPolynomial a1 a2 a3 a4 a6
   have hc' (r : R) : e.symm (AdjoinRoot.mk P (Polynomial.C (Polynomial.C r))) =
-      homogeneousCubicChartConstants _ _ 2 r := by
+      homogeneousCubicChartConstants (R := R) _ _ 2 r := by
     apply e.injective
     rw [e.apply_symm_apply]
     exact (filteredCubicChartTwoEquivMonicQuotient_constant a1 a2 a3 a4 a6 r).symm

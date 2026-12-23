@@ -36,14 +36,14 @@ def filteredCubicInfinityCoefficientMap (S : Scheme.{u})
 theorem filteredCubicInfinityCoefficientMap_constant (S : Scheme.{u})
     (a1 a2 a3 a4 a6 r : Γ(S,⊤)) :
     filteredCubicInfinityCoefficientMap S a1 a2 a3 a4 a6
-      (homogeneousCubicChartConstants _ _ 2 r) = r := by
+      (homogeneousCubicChartConstants (R := R) _ _ 2 r) = r := by
   have hh := ConcreteCategory.congr_hom
     (homogeneousCoordinatesToCubicChart_appTop S (RingHom.id _) ![0,0,1] 2
       (by simpa using! (isUnit_one : IsUnit (1 : Γ(S,⊤))))
       (filteredWeierstrassCubic a1 a2 a3 a4 a6)
       (filteredWeierstrassCubic_homogeneous a1 a2 a3 a4 a6)
       (filteredCubic_infinity_eval_zero a1 a2 a3 a4 a6))
-    (homogeneousCubicChartConstants _ _ 2 r)
+    (homogeneousCubicChartConstants (R := R) _ _ 2 r)
   refine hh.trans ?_
   change homogeneousCoordinateAwayEvaluation (RingHom.id _) ![0,0,1] 2
     (by change IsUnit (1 : Γ(S,⊤)); exact isUnit_one)
