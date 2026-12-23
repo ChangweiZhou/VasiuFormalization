@@ -233,6 +233,8 @@ theorem localizedStageDecomposition_selectedComponent
   unfold localizedStageDecomposition;
   simp +decide [ localization_pi_equiv_of_algEquiv_algebraMap, Localization.Away ];
   convert L.localizationEquiv_algebraMap _ _ using 1
+  -- Mathlib v4.31: `convert` leaves definitional goals.
+  all_goals try with_unfolding_all rfl
 
 /-- A genuine localized product factor of an étale algebra is étale. -/
 theorem etaleAway_factor_of_localizedEquiv
