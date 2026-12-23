@@ -61,7 +61,8 @@ theorem ringDiagram_from_actualModels
     Nonempty (ProducedRingDiagram R i A U) := by
   classical
   let J := InducedCategory A.carrier.Opensᵒᵖ (fun z : ι => Opposite.op (U z).1)
-  letI : Fintype J := inferInstanceAs (Fintype ι)
+  -- Lean 4.31: `inferInstanceAs` here makes an auxiliary definition that the kernel rejects.
+  letI : Fintype J := (inferInstance : Fintype ι)
   letI : ∀ X Y : J, Subsingleton (X ⟶ Y) := fun X Y =>
     ⟨fun f g => InducedCategory.hom_ext (Subsingleton.elim _ _)⟩
   letI : ∀ X Y : J, Fintype (X ⟶ Y) := fun X Y => Fintype.ofFinite _
