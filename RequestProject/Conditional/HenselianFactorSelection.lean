@@ -68,7 +68,12 @@ theorem existsUnique_proj_of_map_to_local
       have h_idempotent : IsIdempotentElem (f (Pi.single j 1)) := by
         simp +decide [ IsIdempotentElem ];
         rw [ ← map_mul, ← Pi.single_mul ] ; aesop;
-      grind +suggestions;
+      -- Lean v4.37: `grind +suggestions` needs a suggestions engine; argue directly instead.
+      rcases IsLocalRing.isUnit_or_isUnit_one_sub_self (f (Pi.single j 1)) with hu | hu
+      · right
+        exact hu.mul_left_cancel (by rw [h_idempotent.eq, mul_one])
+      · left
+        exact hu.mul_left_cancel (by rw [mul_zero, sub_mul, one_mul, h_idempotent.eq, sub_self])
     contrapose! h_sum; aesop;
   refine' ⟨ j, _, _ ⟩;
   · refine' ⟨ _, _ ⟩;

@@ -73,7 +73,7 @@ theorem finalTransport
             D R (Localization.Away g) (algebraMap C (Localization.Away g) (z j)) := by
   classical
 
-  let θ : C →ₐ[R] (Localization.Away g₁) := ⟨algebraMap C (Localization.Away g₁), fun r' => (IsScalarTower.algebraMap_apply R C (Localization.Away g₁) r').symm⟩
+  let θ : C →ₐ[R] (Localization.Away g₁) := IsScalarTower.toAlgHom R C (Localization.Away g₁)
   haveI hAwayθc : IsLocalization.Away (θ c) (Localization.Away (algebraMap A (Localization.Away g₁) a)) := by
     change IsLocalization.Away (algebraMap C (Localization.Away g₁) c) (Localization.Away (algebraMap A (Localization.Away g₁) a)); rw [hca]; infer_instance
   let φT : (Localization.Away c) →ₐ[R] (Localization.Away (algebraMap A (Localization.Away g₁) a)) := IsLocalization.Away.mapₐ (Localization.Away c) (Localization.Away (algebraMap A (Localization.Away g₁) a)) θ c

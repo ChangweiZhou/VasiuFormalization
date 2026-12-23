@@ -20,7 +20,7 @@ variable [Nontrivial R]
 /-- The degree is exactly n over a nonzero base ring. -/
 theorem rootsUnityCoordinatePowerBasis_dim : (rootsUnityCoordinatePowerBasis R n).dim = n := by
   change ((X : R[X]) ^ n - 1).natDegree = n
-  simpa using! (natDegree_X_pow_sub_C (R := R) (n := n) (r := (1 : R)))
+  simpa using! (natDegree_X_pow_sub_C (R := R) (n := n) (1 : R))
 
 /-- A basis indexed by Fin n, with no coordinate change in its elements. -/
 def rootsUnityCoordinateBasis : Module.Basis (Fin n) R (rootsUnityAlgebra R n) :=

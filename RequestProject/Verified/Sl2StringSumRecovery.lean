@@ -63,13 +63,13 @@ attribute [instance] labelFintype labelDecidableEq
 
 /-- The labelled string summand in the finite direct sum occurring in corrected
 AE.3. -/
-def stringSubmodule (D : BasedSl2StringSumData R M) (σ : D.Label) : Submodule R M :=
+noncomputable def stringSubmodule (D : BasedSl2StringSumData R M) (σ : D.Label) : Submodule R M :=
   Submodule.span R (D.basis '' {i | i.1 = σ})
 
 /-- **Position inside a supplied labelled finite root-`sl₂` string sum.**
 The supplied `stringSubmodule σ` retains the multiplicity label; the two kernel
 factors recover only the position within that supplied label. -/
-def positionSubmodule (D : BasedSl2StringSumData R M)
+noncomputable def positionSubmodule (D : BasedSl2StringSumData R M)
     (σ : D.Label) (r : Fin (D.dimension σ)) : Submodule R M :=
   D.stringSubmodule σ ⊓ LinearMap.ker (D.E ^ (D.dimension σ - r.val)) ⊓
     LinearMap.ker (D.F ^ (r.val + 1))

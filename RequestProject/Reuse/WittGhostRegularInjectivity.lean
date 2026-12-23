@@ -11,7 +11,7 @@ theorem wittGhost_injective_of_regular (hp : IsRegular (p : A)) :
   apply WittVector.ext
   intro n
   induction n using Nat.strong_induction_on with
-  | h n ih =>
+  | ind n ih =>
     have hn := congrFun h n
     change WittVector.ghostComponent n x = WittVector.ghostComponent n y at hn
     simp only [WittVector.ghostComponent_apply, aeval_wittPolynomial,

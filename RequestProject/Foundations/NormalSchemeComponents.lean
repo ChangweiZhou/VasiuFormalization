@@ -118,7 +118,7 @@ theorem isIntegral_of_connectedSpace (hX : ∀ x : X, IsDomain (X.presheaf.stalk
   exact isIntegral_of_irreducibleSpace_of_isReduced X
 
 /-- The irreducible component of `x`, packaged as an open subset of the scheme. -/
-def irreducibleComponentOpen (hX : ∀ x : X, IsDomain (X.presheaf.stalk x))
+noncomputable def irreducibleComponentOpen (hX : ∀ x : X, IsDomain (X.presheaf.stalk x))
     (x : X) : X.Opens :=
   ⟨irreducibleComponent x, isOpen_irreducibleComponent hX x⟩
 
