@@ -35,7 +35,7 @@ theorem filteredCubicNativeOrigin_away_readback
   change yAugmentation _ (filteredCubicChartTwoEquivNativeYAffine a1 a2 a3 a4 a6
     ((filteredCubicChartTwoEquivNativeYChart a1 a2 a3 a4 a6).symm x)) = _ at h
   simpa only [filteredCubicChartTwoEquivNativeYChart,RingEquiv.symm_trans_apply,
-    RingEquiv.symm_symm,RingEquiv.apply_symm_apply] using h.symm
+    RingEquiv.symm_symm,RingEquiv.apply_symm_apply] using! h.symm
 
 @[reassoc] theorem filteredCubicToNativeProjective_chartTwo
     {R : Type u} [CommRing R] (a1 a2 a3 a4 a6 : R) :
