@@ -201,7 +201,7 @@ theorem transportedIntegralAdjointClosedSubgroup_eq :
         ((GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
           (Fin 3) O ℚ).symm x)) = adjointBialgHom ℚ x
     simpa only [transportedBaseChangeAdjoint, adjointHom,
-      AffineGroupHopf.Hom.baseChange] using hnat
+      AffineGroupHopf.Hom.baseChange] using! hnat
   change F (E3.symm x) = 0 ↔ adjointBialgHom ℚ x = 0
   constructor
   · intro hx
@@ -332,7 +332,7 @@ theorem integralAdjointQuotient_baseChange_map_mk
           (integralAdjointKernel p hp).mkAlgHom z) =
       (adjointHom O).baseChange ℚ z := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero => simp <;> first | exact map_zero _ | exact (map_zero _).trans (map_zero _).symm | rfl
   | tmul s a =>
       rw [Algebra.TensorProduct.map_tmul,
         AffineGroupHopf.Hom.baseChange_tmul,
@@ -364,7 +364,7 @@ theorem integralAdjointQuotient_genericFibre_native :
     AffineGroupHopf.Hom.comp
         (integralPGL2GenericFibreNativeEquiv p hp).symm.toBialgHom
         ((integralAdjointQuotient p hp).baseChange ℚ) =
-      AffineGroupHopf.Hom.comp GL2Adjoint.adjointQuotient
+      AffineGroupHopf.Hom.comp (G := (gl2 O).baseChange ℚ) GL2Adjoint.adjointQuotient
         (GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
           (Fin 2) O ℚ).symm.toBialgHom := by
   apply AffineGroupHopf.Hom.ext
@@ -416,7 +416,7 @@ theorem integralAdjointQuotient_genericFibre :
     AffineGroupHopf.Hom.comp
         (integralPGL2GenericFibreEquiv p hp).symm.toBialgHom
         ((integralAdjointQuotient p hp).baseChange ℚ) =
-      AffineGroupHopf.Hom.comp GL2Adjoint.adjointQuotient
+      AffineGroupHopf.Hom.comp (G := (gl2 O).baseChange ℚ) GL2Adjoint.adjointQuotient
         (GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
           (Fin 2) O ℚ).symm.toBialgHom := by
   exact integralAdjointQuotient_genericFibre_native p hp

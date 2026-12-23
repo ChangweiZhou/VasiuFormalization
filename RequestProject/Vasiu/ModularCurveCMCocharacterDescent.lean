@@ -281,7 +281,7 @@ theorem descendedCocharacter_complex_entry (i j : Fin 2) :
     DeligneComplexSplitting.fromActualHodge_entry]
 
 noncomputable def coefficientAlgHom : L →ₐ[ℚ] LaurentPolynomial ℂ :=
-  AddMonoidAlgebra.mapRangeAlgHom ℤ
+  AddMonoidAlgebra.mapAlgHom ℤ
     (show K →ₐ[ℚ] ℂ from DeligneComplexSplitting.specialCocharacterField.val)
 
 noncomputable def descendedRationalPullback :
