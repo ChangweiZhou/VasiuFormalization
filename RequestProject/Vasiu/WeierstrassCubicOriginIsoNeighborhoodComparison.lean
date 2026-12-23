@@ -1,6 +1,10 @@
 import RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodPunctureGeometry
 import RequestProject.Vasiu.WeierstrassCubicOriginPreservingAffineRestriction
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-! # Agreement with the actual affine restriction on the original puncture
 
 Both maps into the target affine chart compose to the same original

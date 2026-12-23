@@ -2,6 +2,10 @@ import RequestProject.Vasiu.ActualModularPolynomialRegularPair
 import RequestProject.Reuse.FlatRegularPair
 import RequestProject.Reuse.QuotSMulRegularEq
 import Mathlib.RingTheory.Flat.Localization
+
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
 noncomputable section
 namespace VasiuICM.StandardModularIntegralComponentBase
 open ModularCurveLiteralSemantics IsLocalRing Polynomial
