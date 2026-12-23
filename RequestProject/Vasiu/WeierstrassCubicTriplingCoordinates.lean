@@ -1,3 +1,4 @@
+import Mathlib.Algebra.MvPolynomial.CommRing
 import RequestProject.Foundations.TripleFormulaChecks
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 import Mathlib.Data.Fin.VecNotation
@@ -204,15 +205,15 @@ theorem HZ_homogeneous (a1 a3 : A) : (HZ a1 a3).IsHomogeneous 9 := by
 
 @[simp] theorem eval_HX (a1 a3 x y z : A) :
     MvPolynomial.eval ![x, y, z] (HX a1 a3) = hx a1 a3 x y z := by
-  simp [HX, polyTerm, hx, map_ofNat]
+  simp [HX, polyTerm, hx, map_ofNat, MvPolynomial.eval₂_neg]
 
 @[simp] theorem eval_HY (a1 a3 x y z : A) :
     MvPolynomial.eval ![x, y, z] (HY a1 a3) = hy a1 a3 x y z := by
-  simp [HY, polyTerm, hy, map_ofNat]
+  simp [HY, polyTerm, hy, map_ofNat, MvPolynomial.eval₂_neg]
 
 @[simp] theorem eval_HZ (a1 a3 x y z : A) :
     MvPolynomial.eval ![x, y, z] (HZ a1 a3) = hz a1 a3 x y z := by
-  simp [HZ, polyTerm, hz, map_ofNat]
+  simp [HZ, polyTerm, hz, map_ofNat, MvPolynomial.eval₂_neg]
 
 @[simp] theorem map_hx {B : Type*} [CommRing B] (f : A →+* B)
     (a1 a3 x y z : A) :
@@ -222,7 +223,7 @@ theorem HZ_homogeneous (a1 a3 : A) : (HZ a1 a3).IsHomogeneous 9 := by
 @[simp] theorem eval₂_HX {B : Type*} [CommRing B] (f : A →+* B)
     (v : Fin 3 → B) (a1 a3 : A) :
     MvPolynomial.eval₂ f v (HX a1 a3) = hx (f a1) (f a3) (v 0) (v 1) (v 2) := by
-  simp [HX, polyTerm, hx, map_ofNat]
+  simp [HX, polyTerm, hx, map_ofNat, MvPolynomial.eval₂_neg]
 
 @[simp] theorem map_hy {B : Type*} [CommRing B] (f : A →+* B)
     (a1 a3 x y z : A) :
@@ -232,7 +233,7 @@ theorem HZ_homogeneous (a1 a3 : A) : (HZ a1 a3).IsHomogeneous 9 := by
 @[simp] theorem eval₂_HY {B : Type*} [CommRing B] (f : A →+* B)
     (v : Fin 3 → B) (a1 a3 : A) :
     MvPolynomial.eval₂ f v (HY a1 a3) = hy (f a1) (f a3) (v 0) (v 1) (v 2) := by
-  simp [HY, polyTerm, hy, map_ofNat]
+  simp [HY, polyTerm, hy, map_ofNat, MvPolynomial.eval₂_neg]
 
 @[simp] theorem map_hz {B : Type*} [CommRing B] (f : A →+* B)
     (a1 a3 x y z : A) :
@@ -242,7 +243,7 @@ theorem HZ_homogeneous (a1 a3 : A) : (HZ a1 a3).IsHomogeneous 9 := by
 @[simp] theorem eval₂_HZ {B : Type*} [CommRing B] (f : A →+* B)
     (v : Fin 3 → B) (a1 a3 : A) :
     MvPolynomial.eval₂ f v (HZ a1 a3) = hz (f a1) (f a3) (v 0) (v 1) (v 2) := by
-  simp [HZ, polyTerm, hz, map_ofNat]
+  simp [HZ, polyTerm, hz, map_ofNat, MvPolynomial.eval₂_neg]
 
 theorem hx_scale (a1 a3 x y z t : A) :
     hx a1 a3 (t * x) (t * y) (t * z) = t ^ 9 * hx a1 a3 x y z := by
