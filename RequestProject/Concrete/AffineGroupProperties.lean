@@ -349,7 +349,7 @@ theorem not_isFppfSurjective_mu_inclusion' {k : Type u} [CommRing k] [Nontrivial
     rwa [sub_eq_zero] at hcancel
   have hT0 : (LaurentPolynomial.T (0 : ℤ) : LaurentPolynomial k) = 1 := rfl
   rw [← hT0] at hone
-  have := (Finsupp.single_eq_single_iff ((n : ℕ) : ℤ) 0 (1 : k) (1 : k)).1 hone
+  have := (AddMonoidAlgebra.single_left_inj (one_ne_zero (α := k))).1 hone
   simp at this
 
 /-- **The inclusion `μₙ ↪ 𝔾ₘ` is not an fppf epimorphism**, in the source-facing

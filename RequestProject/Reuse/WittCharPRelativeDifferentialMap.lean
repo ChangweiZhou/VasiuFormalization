@@ -117,6 +117,8 @@ def wittCharPRelativeDifferential :
     (wittCharPOriginalArbitraryRelativeTensor_injective p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP hproj) delta (fun q => wittCharPRelativeDifferential_mem_range p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj q)
 
 include hact hD in
+-- Mathlib v4.34: this declaration takes longer to elaborate.
+set_option maxHeartbeats 1600000 in
 theorem wittCharPRelativeDifferential_readback :
   letI := originalSubmoduleQuotientModule (wittCharPRestrictedSubring p A k ρA hA N hN) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρA hA N hN)) Q hIP;
   (hproj : Module.Projective ((wittCharPRestrictedSubring p A k ρA hA N hN) ⧸ (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρA hA N hN))) (P ⧸ Q)) →
