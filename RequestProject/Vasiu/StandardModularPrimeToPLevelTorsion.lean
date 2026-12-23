@@ -83,7 +83,12 @@ theorem rational_mem_awayFromPIntegralSet_isInt_of_coprime_den
     rw [HeightOneSpectrum.mem_adicCompletionIntegers] at hv
     rw [HeightOneSpectrum.algebraMap_adicCompletion] at hv
     simp only [Function.comp_apply, Algebra.algebraMap_self_apply] at hv
-    simpa only [HeightOneSpectrum.valuedAdicCompletion_eq_valuation'] using! hv
+    -- Mathlib v4.31: the completion coercion now goes through `WithVal.equiv`.
+    first
+      | simpa only [HeightOneSpectrum.valuedAdicCompletion_eq_valuation'] using! hv
+      | (rw [Valued.valuedCompletion_apply] at hv; exact hv)
+      | exact (HeightOneSpectrum.valuedAdicCompletion_eq_valuation' (v := vr) q) ▸ hv
+      | exact (Valued.valuedCompletion_apply _).symm ▸ hv
   have hr' : Rat.padicValuation r q ≤ 1 := by
     have he := Rat.HeightOneSpectrum.valuation_equiv_padicValuation vr
     have h := he.le_one_iff_le_one.mp hv'

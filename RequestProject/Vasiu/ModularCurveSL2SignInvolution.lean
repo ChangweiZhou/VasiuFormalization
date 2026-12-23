@@ -277,9 +277,12 @@ theorem parityEven_add_parityOdd (x : SLCoord) : parityEven x + parityOdd x = x 
   simp only [parityOdd, map_add]
   ring
 
-@[simp] theorem parityEven_zero : parityEven 0 = 0 := by simp [parityEven]
+@[simp] theorem parityEven_zero : parityEven 0 = 0 := by
+  -- Mathlib v4.31: `simp` no longer rewrites `slSignHom 0` itself.
+  rw [parityEven, show slSignHom 0 = 0 from map_zero slSignHom, add_zero, mul_zero]
 
-@[simp] theorem parityOdd_zero : parityOdd 0 = 0 := by simp [parityOdd]
+@[simp] theorem parityOdd_zero : parityOdd 0 = 0 := by
+  rw [parityOdd, show slSignHom 0 = 0 from map_zero slSignHom, sub_zero, mul_zero]
 
 theorem parityEven_smul {s : SLCoord} (hs : s ∈ S) (x : SLCoord) :
     parityEven (s * x) = s * parityEven x := by
@@ -297,7 +300,8 @@ theorem parityOdd_smul {s : SLCoord} (hs : s ∈ S) (x : SLCoord) :
   rw [h]
   exact half_mul 1
 
-@[simp] theorem parityOdd_one : parityOdd 1 = 0 := by simp [parityOdd]
+@[simp] theorem parityOdd_one : parityOdd 1 = 0 := by
+  rw [parityOdd, show slSignHom 1 = 1 from map_one slSignHom, sub_self, mul_zero]
 
 /-! ### The four entries and their products -/
 
