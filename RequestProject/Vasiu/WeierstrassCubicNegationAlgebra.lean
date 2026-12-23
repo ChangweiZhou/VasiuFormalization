@@ -10,6 +10,9 @@ through the original quotient equations.
 -/
 noncomputable section
 namespace VasiuICM.WeierstrassCubic
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
 open AlgebraicGeometry CategoryTheory WeierstrassCubicYChart
 universe u
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
@@ -17,6 +20,8 @@ variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 section Constructors
 variable {R : Type u} [CommRing R] (b : A →+* R) (x y : R)
 variable (h : (W.map b).toAffine.Equation x y)
+
+
 include h in
 private theorem negationAffine_relation :
     W.toAffine.polynomial.eval₂ (Polynomial.eval₂RingHom b x) y = 0 := by
@@ -121,6 +126,8 @@ theorem negationY_cover_span :
     dsimp only [negationYDenominator, e, a, u, v] at *
     linear_combination -((algebraMap A (YAffineRing W) : A →+* YAffineRing W) W.a₁)^3 * hu
   rw [he]
+  -- Mathlib v4.31: the two-sided instance for `I` is not found through the quotient path.
+  haveI : I.IsTwoSided := ⟨fun b ha => mul_comm b _ ▸ I.mul_mem_left b ha⟩
   exact I.sub_mem (I.mul_mem_right e (I.neg_mem hn))
     (I.mul_mem_right _ hv)
 

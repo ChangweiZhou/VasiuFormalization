@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.WeierstrassCubicBothInfinityAlgebra
 import RequestProject.Vasiu.WeierstrassCubicInputInfinityChart
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! # An actual addition neighborhood of (O,O)
 
 The input ring is the actual Y-chart tensor square. Three successive principal
@@ -19,6 +25,11 @@ namespace VasiuICM.WeierstrassCubic
 
 open AlgebraicGeometry CategoryTheory Limits WeierstrassCubicYChart
 open scoped TensorProduct Polynomial.Bivariate
+
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
 
 private theorem bothInfinityMapPow {B C : Type*} [CommRing B] [CommRing C]
     (f : B →+* C) (x : B) (n : ℕ) : f (x ^ n) = f x ^ n := map_pow f x n
@@ -200,7 +211,7 @@ theorem bothInfinityOutput_relation :
       (fun i => algebraMap (BothInfinityDRing W) (BothInfinityRing W)
         (bothInfinityCoordinates W i)) := by
     simpa only [WeierstrassCurve.toProjective, WeierstrassCurve.map_map,
-      bothInfinityBaseMap] using hmap
+      bothInfinityBaseMap] using! hmap
   have hs : (W.map (bothInfinityBaseMap W)).toProjective.Equation
       (bothInfinityOutput W) := by
     rw [WeierstrassCurve.Projective.equation_iff] at hm ⊢
