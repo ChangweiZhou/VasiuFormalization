@@ -10,8 +10,8 @@ namespace VasiuICM
 
 theorem powerSeries_map_derivative {B K : Type*} [CommRing B] [CommRing K]
     (β : B →+* K) (f : PowerSeries B) :
-    PowerSeries.map β (PowerSeries.derivative B f) =
-      PowerSeries.derivative K (PowerSeries.map β f) := by
+    PowerSeries.map β ((PowerSeries.derivative (R := B)) f) =
+      (PowerSeries.derivative (R := K)) (PowerSeries.map β f) := by
   ext n
   simp only [PowerSeries.coeff_map, PowerSeries.coeff_derivative, map_mul, map_add, map_one, map_natCast]
 
@@ -62,9 +62,9 @@ theorem principalAugmentationTaylorDifferential_of_heterogeneousTaylor
       principalAugmentationTaylorDifferential_D]
     change PowerSeries.map β
         (principalAugmentationTaylor σ ht hI c *
-          PowerSeries.derivative B (principalAugmentationTaylor σ ht hI d)) =
+          (PowerSeries.derivative (R := B)) (principalAugmentationTaylor σ ht hI d)) =
       principalAugmentationTaylor τ htS hJ (algebraMap C S c) *
-        PowerSeries.derivative K (principalAugmentationTaylor τ htS hJ (algebraMap C S d))
+        (PowerSeries.derivative (R := K)) (principalAugmentationTaylor τ htS hJ (algebraMap C S d))
     rw [map_mul, hT c, powerSeries_map_derivative, hT d]
   intro w
   have hw : w ∈ Submodule.span C (Set.range (KaehlerDifferential.D B C)) := by

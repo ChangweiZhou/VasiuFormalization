@@ -38,7 +38,7 @@ def principalAugmentationTaylorDerivation :
   letI : Algebra C (PowerSeries B) := T.toRingHom.toAlgebra
   letI : IsScalarTower B C (PowerSeries B) :=
     IsScalarTower.of_algebraMap_eq (fun b => (T.commutes b).symm)
-  exact (PowerSeries.derivative B).compAlgebraMap C
+  exact ((PowerSeries.derivative (R := B))).compAlgebraMap C
 
 /-- Universal attachment of original algebraic differentials to formal
     differential coefficients; no assertion about Omega of the target. -/
@@ -58,7 +58,7 @@ theorem principalAugmentationTaylorDifferential_D (x : C) :
       (principalAugmentationTaylor sigma ht hI).toRingHom.toAlgebra
     principalAugmentationTaylorDifferential sigma ht hI
         (KaehlerDifferential.D B C x) =
-      PowerSeries.derivative B (principalAugmentationTaylor sigma ht hI x) := by
+      (PowerSeries.derivative (R := B)) (principalAugmentationTaylor sigma ht hI x) := by
   let T := principalAugmentationTaylor sigma ht hI
   letI : Algebra C (PowerSeries B) := T.toRingHom.toAlgebra
   letI : IsScalarTower B C (PowerSeries B) :=

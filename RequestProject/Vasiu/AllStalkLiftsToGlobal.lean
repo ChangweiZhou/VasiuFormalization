@@ -1,4 +1,4 @@
-import Mathlib.AlgebraicGeometry.RationalMap
+import Mathlib.AlgebraicGeometry.Birational.RationalMap
 
 /-! Rebuilt all-stalk extension adapter using pinned native rational-map APIs.
 Only constructs a global map from actual compatible lifts on EVERY stalk.

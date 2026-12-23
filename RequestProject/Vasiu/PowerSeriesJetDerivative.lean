@@ -71,12 +71,12 @@ theorem jetReduction_powerSeriesJet (N : ℕ) (f : PowerSeries K) :
 theorem jetDerivative_powerSeriesJet (N : ℕ) (f : PowerSeries K) :
     letI := (jetReduction K N).toRingHom.toAlgebra
     jetDerivative K N (powerSeriesJet K (N + 1) f) =
-      powerSeriesJet K N (PowerSeries.derivative K f) := by
+      powerSeriesJet K N ((PowerSeries.derivative (R := K)) f) := by
   letI := (jetReduction K N).toRingHom.toAlgebra
   change Ideal.Quotient.mk (xPowerIdeal K N)
       (Polynomial.derivative (PowerSeries.trunc (N + 1) f)) =
     Ideal.Quotient.mk (xPowerIdeal K N)
-      (PowerSeries.trunc N (PowerSeries.derivative K f))
+      (PowerSeries.trunc N ((PowerSeries.derivative (R := K)) f))
   rw [PowerSeries.trunc_derivative]
 
 end VasiuICM.PolynomialJet

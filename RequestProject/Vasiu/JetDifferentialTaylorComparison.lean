@@ -57,7 +57,7 @@ theorem jetDifferential_eq_taylorDifferential_of_augmentation
     map_smul, principalAugmentationTaylorDifferential_D]
   change powerSeriesJet K N
       (principalAugmentationTaylor σ ht hI (algebraMap B S c) *
-        PowerSeries.derivative K
+        (PowerSeries.derivative (R := K))
           (principalAugmentationTaylor σ ht hI (algebraMap B S d))) =
     jetReduction K N (α c) * jetDerivative K N (α d)
   rw [map_mul, hα c, hα d, jetReduction_powerSeriesJet, jetDerivative_powerSeriesJet]
