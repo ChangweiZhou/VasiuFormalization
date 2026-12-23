@@ -25,16 +25,16 @@ def constToPresheaf : (Functor.const (X.Opens)ᵒᵖ).obj (CommRingCat.of A) ⟶
   app U := (Scheme.ΓSpecIso (CommRingCat.of A)).inv ≫ f.appLE ⊤ U.unop le_top
   naturality U V i := by
     simp only [Functor.const_obj_obj, Functor.const_obj_map, Category.id_comp, Category.assoc]
-    rw [Scheme.Hom.appLE_map]
+    first | rw [Scheme.Hom.appLE_map] | erw [Scheme.Hom.appLE_map] | (rw [← Scheme.Hom.appLE_map]; rfl) | simp [Scheme.Hom.appLE_map]
 
 @[reducible] def sectionsAlgebra (U : X.Opens) : Algebra A Γ(X, U) :=
   (f.constToPresheaf.app (op U)).hom.toAlgebra
 
 def kaehlerPresheaf : X.PresheafOfModules :=
-  PresheafOfModules.DifferentialsConstruction.relativeDifferentials' f.constToPresheaf
+  _root_.PresheafOfModulesOfCommRing.DifferentialsConstruction.relativeDifferentials' f.constToPresheaf
 
 def kaehler : X.Modules :=
-  (PresheafOfModules.sheafification (𝟙 X.ringCatSheaf.val)).obj f.kaehlerPresheaf
+  (_root_.PresheafOfModules.sheafification (𝟙 X.ringCatSheaf.val)).obj f.kaehlerPresheaf
 
 def topDifferentials (d : ℕ) : X.Modules :=
   Scheme.Modules.det d f.kaehler
@@ -44,6 +44,12 @@ abbrev topPresheaf (d : ℕ) : X.PresheafOfModules :=
 
 @[simp] lemma kaehlerPresheaf_obj (U : (X.Opens)ᵒᵖ) :
     f.kaehlerPresheaf.obj U = CommRingCat.KaehlerDifferential (f.constToPresheaf.app U) := rfl
+
+/-- Mathlib v4.34: the module structure of a presheaf of modules over the sections of the
+structure sheaf is no longer found automatically; it is the module's own structure. -/
+instance kaehlerPresheafModule (U : X.Opens) :
+    Module Γ(X, U) (f.kaehlerPresheaf.obj (op U)) :=
+  (f.kaehlerPresheaf.obj (op U)).isModule
 
 def kaehlerToSections (U : X.Opens) :
     (f.kaehlerPresheaf.obj (op U) : Type u) → (Γ(f.kaehler, U) : Type u) :=
@@ -83,6 +89,7 @@ theorem kaehlerPresheaf_nontrivial_polynomial (A : Type u) [CommRing A] [Nontriv
       ((f.appLE ⊤ ⊤ le_top).hom ((Scheme.ΓSpecIso (CommRingCat.of A)).inv.hom a)) = algebraMap A (Polynomial A) a
     have h1 : f.appLE ⊤ ⊤ le_top = f.appTop := by
       simp [Scheme.Hom.appLE, Scheme.Hom.appTop]
+      try exact Category.comp_id _
     rw [h1]
     have h2 := Scheme.ΓSpecIso_naturality (CommRingCat.ofHom (algebraMap A (Polynomial A)))
     rw [← hf] at h2
