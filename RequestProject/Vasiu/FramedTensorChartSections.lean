@@ -78,7 +78,7 @@ theorem exists_framed_tensorChart_sections
     openTensorChart_parameter_readback q k W
       (CommRingCat.ofHom (algebraMap D Q)) hO₂ hk₂ d
   let Ealg : Γ(Y,O.1) ≃ₐ[D] Q :=
-    { E₀ with commutes' := hD }
+    (AlgEquiv.ofCommutes (E₀) (hD))
   have hC (c : C) : E₀ ((f.appLE U.1 O.1 hO₁).hom c) =
       (1 : D) ⊗ₜ[B] c :=
     openTensorChart_parameter_readback f k U

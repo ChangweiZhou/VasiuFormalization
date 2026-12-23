@@ -33,8 +33,7 @@ theorem selectedJetFactor_overBase
   obtain ⟨e, he, hq, hp, E, hE⟩ := hselected
   let G : (R ⧸ I) ≃ₐ[R ⧸ I]
       ((B ⧸ I.map (algebraMap R B)) ⧸ Ideal.span {1-e}) :=
-    { F.trans E.symm with
-      commutes' := by
+    (AlgEquiv.ofCommutes (F.trans E.symm) (by
         intro a
         change E.symm (F a) = algebraMap (R ⧸ I)
           ((B ⧸ I.map (algebraMap R B)) ⧸ Ideal.span {1-e}) a
@@ -45,7 +44,7 @@ theorem selectedJetFactor_overBase
         change Ideal.Quotient.mk _ (γ (algebraMap R B r)) =
           E (Ideal.Quotient.mk _ (algebraMap (R ⧸ I)
             (B ⧸ I.map (algebraMap R B)) (Ideal.Quotient.mk I r)))
-        rw [Ideal.Quotient.algebraMap_quotient_map_quotient, hE] }
+        rw [Ideal.Quotient.algebraMap_quotient_map_quotient, hE]))
   exact ⟨e,he,hq,hp,E,hE,⟨G⟩⟩
 
 end VasiuICM

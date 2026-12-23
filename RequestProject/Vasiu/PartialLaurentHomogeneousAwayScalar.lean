@@ -27,10 +27,11 @@ theorem partialLaurentHomogeneousAwayMap_constants (r : R) :
 
 def partialLaurentHomogeneousAwayAlgEquiv :
     letI := (partialLaurentHomogeneousAwayConstants N J R).toAlgebra
-    PartialLaurentHomogeneousAway N J R ≃ₐ[R] partialLaurentWeightComponent N J R 0 := by
+    -- Mathlib Dec 2026: name the algebra actions, which `≃ₐ[R]` no longer picks by itself.
+    @AlgEquiv R (PartialLaurentHomogeneousAway N J R) (partialLaurentWeightComponent N J R 0)
+      _ _ _ _ Algebra.toSMul Algebra.toSMul := by
   letI := (partialLaurentHomogeneousAwayConstants N J R).toAlgebra
-  exact { partialLaurentHomogeneousAwayEquiv N J R with
-    commutes' := fun r => Subtype.ext (partialLaurentHomogeneousAwayMap_constants N J R r) }
+  exact (AlgEquiv.ofCommutes (partialLaurentHomogeneousAwayEquiv N J R) (fun r => Subtype.ext (partialLaurentHomogeneousAwayMap_constants N J R r)))
 
 end VasiuICM
 #print axioms VasiuICM.partialLaurentHomogeneousAwayMap_constants

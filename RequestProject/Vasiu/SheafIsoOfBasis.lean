@@ -22,19 +22,19 @@ theorem isIso_of_basis_components (h : ∀ i, IsIso (f.hom.app (op (B i)))) :
   let fb := Functor.whiskerLeft (inducedFunctor B).op f.hom
   letI : ∀ i, IsIso (fb.app i) := fun i => h i.unop
   letI : IsIso fb := NatIso.isIso_of_isIso_app fb
-  let g : G ⟶ F := ⟨restrictHomEquivHom G.val F hB (inv fb)⟩
+  let g : G ⟶ F := ⟨restrictHomEquivHom G.obj F hB (inv fb)⟩
   refine ⟨⟨g, ?_, ?_⟩⟩
   · apply CategoryTheory.Sheaf.hom_ext
-    apply TopCat.Sheaf.hom_ext F.val F hB
+    apply TopCat.Sheaf.hom_ext F.obj F hB
     intro i
     change f.hom.app (op (B i)) ≫
-      (restrictHomEquivHom G.val F hB (inv fb)).app (op (B i)) = 𝟙 _
+      (restrictHomEquivHom G.obj F hB (inv fb)).app (op (B i)) = 𝟙 _
     rw [extend_hom_app]
     exact congrArg (fun t => t.app (op i)) (IsIso.hom_inv_id fb)
   · apply CategoryTheory.Sheaf.hom_ext
-    apply TopCat.Sheaf.hom_ext G.val G hB
+    apply TopCat.Sheaf.hom_ext G.obj G hB
     intro i
-    change (restrictHomEquivHom G.val F hB (inv fb)).app (op (B i)) ≫
+    change (restrictHomEquivHom G.obj F hB (inv fb)).app (op (B i)) ≫
       f.hom.app (op (B i)) = 𝟙 _
     rw [extend_hom_app]
     exact congrArg (fun t => t.app (op i)) (IsIso.inv_hom_id fb)

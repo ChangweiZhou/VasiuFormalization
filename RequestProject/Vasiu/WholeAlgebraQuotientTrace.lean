@@ -22,7 +22,7 @@ def quotientAlgebraBaseChangeEquiv (I : Ideal R) :
   let e : (B ⧸ I.map (algebraMap R B)) ≃+* (R ⧸ I) ⊗[R] B :=
     (Algebra.TensorProduct.quotIdealMapEquivTensorQuot B I).toRingEquiv.trans
       (Algebra.TensorProduct.comm R B (R ⧸ I)).toRingEquiv
-  refine { e with commutes' := ?_ }
+  refine (AlgEquiv.ofCommutes (e) (?_))
   intro q
   obtain ⟨r, rfl⟩ := Ideal.Quotient.mk_surjective q
   rw [Ideal.Quotient.algebraMap_quotient_map_quotient]

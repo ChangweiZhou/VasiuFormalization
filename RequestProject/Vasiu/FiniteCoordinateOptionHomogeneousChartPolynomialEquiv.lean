@@ -106,10 +106,10 @@ theorem optionHomogeneousChartPolynomialEquiv_constants :
 
 def optionHomogeneousChartPolynomialAlgEquiv :
     letI := (polynomialCoordinateAwayConstants (R := R) (none : Option ι)).toAlgebra
-    OptionHomogeneousChartAway ι R ≃ₐ[R] MvPolynomial ι R := by
+    -- Mathlib Dec 2026: name the algebra actions, which `≃ₐ[R]` no longer picks by itself.
+    @AlgEquiv R (OptionHomogeneousChartAway ι R) (MvPolynomial ι R) _ _ _ _ Algebra.toSMul Algebra.toSMul := by
   letI := (polynomialCoordinateAwayConstants (R := R) (none : Option ι)).toAlgebra
-  exact { optionHomogeneousChartPolynomialEquiv with
-    commutes' := fun r => optionChartAwayToPolynomial_constant r }
+  exact (AlgEquiv.ofCommutes (optionHomogeneousChartPolynomialEquiv) (fun r => optionChartAwayToPolynomial_constant r))
 
 end VasiuICM.FiniteCoordinate
 #print axioms VasiuICM.FiniteCoordinate.optionHomogeneousChartPolynomialEquiv
