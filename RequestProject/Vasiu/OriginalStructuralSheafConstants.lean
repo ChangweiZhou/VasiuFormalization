@@ -30,10 +30,10 @@ theorem structural_app_bijective_of_affine_basis
       S.isBasis_affineOpens (fun V hV => (h ⟨V,hV⟩).1) x
   · intro t
     obtain ⟨V,hxV,hV,s,rfl⟩ :=
-      TopCat.Presheaf.germ_exist_of_isBasis S.isBasis_affineOpens G.presheaf x t
+      TopCat.Presheaf.exists_mem_germ_eq_of_isBasis S.isBasis_affineOpens G.presheaf x t
     obtain ⟨r,hr⟩ := (h ⟨V,hV⟩).2 s
     refine ⟨S.presheaf.germ V x hxV r,?_⟩
-    exact (TopCat.Presheaf.stalkFunctor_map_germ_apply V x hxV α.val r).trans
+    exact (TopCat.Presheaf.stalkFunctor_map_germ_apply V x hxV α.hom r).trans
       (congrArg (G.presheaf.germ V x hxV) hr)
 
 namespace AbelianSchemeCore
