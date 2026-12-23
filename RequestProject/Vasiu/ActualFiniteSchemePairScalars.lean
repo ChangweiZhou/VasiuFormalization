@@ -69,7 +69,7 @@ theorem schemePairLeftFourTwo_scalar (a b : P) :
   simpa only [schemePairToCommonRingMap, schemePatchRingMap,
     ActualLocalizedAbelianCommonStage.firstProductMap,
     ActualLocalizedAbelianCommonStage.firstMap, actualPairNormalizedRefinementMap,
-    RingHom.comp_assoc] using hr
+    RingHom.comp_assoc] using! hr
 
 
 theorem schemePairRightFourTwo_scalar (a b : P) :
@@ -98,7 +98,7 @@ theorem schemePairRightFourTwo_scalar (a b : P) :
   simpa only [schemePairToCommonRingMap, schemePatchRingMap,
     ActualLocalizedAbelianCommonStage.secondProductMap,
     ActualLocalizedAbelianCommonStage.secondMap, actualPairNormalizedRefinementMap,
-    RingHom.comp_assoc] using hr
+    RingHom.comp_assoc] using! hr
 
 
 theorem schemePairToCommonFull_square (a b : P) :
