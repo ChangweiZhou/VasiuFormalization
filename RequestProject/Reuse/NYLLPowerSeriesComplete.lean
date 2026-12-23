@@ -128,7 +128,7 @@ noncomputable def truncTotal [Finite σ] (k : ℕ) (φ : MvPowerSeries σ R) : M
 
 theorem coeff_truncTotal [Finite σ] (φ : MvPowerSeries σ R) {k : ℕ}
     {m : σ →₀ ℕ} (hm : m.degree < k) :
-    MvPolynomial.coeff m (truncTotal k φ) = coeff m φ := by
+    (truncTotal k φ).coeff m = coeff m φ := by
   classical
   simp [truncTotal, MvPolynomial.coeff_sum, MvPolynomial.coeff_monomial, hm]
 

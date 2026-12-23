@@ -31,8 +31,9 @@ theorem wittAddition_weightedHomogeneous (n : ℕ) :
       simpa only [nsmul_eq_mul, Nat.cast_id, he] using! hh.C_mul ((p:ℤ)^i)
     intro d hd
     by_contra hn
-    have hc := congrArg (coeff d) (wittAdditionPolynomial_sum p n)
-    rw [Finset.sum_range_succ, Nat.sub_self, pow_zero, pow_one, coeff_add,
+    have hc := congrArg (fun q => q.coeff d) (wittAdditionPolynomial_sum p n)
+    beta_reduce at hc
+    rw [Finset.sum_range_succ, Nat.sub_self, pow_zero, pow_one, AddMonoidAlgebra.coeff_add, Finsupp.add_apply,
       hl.coeff_eq_zero d hn, hr.coeff_eq_zero d hn, zero_add, coeff_C_mul] at hc
     have hp : (p:ℤ)^n ≠ 0 := pow_ne_zero n (by exact_mod_cast (Fact.out : p.Prime).ne_zero)
     exact hd ((mul_eq_zero.mp hc).resolve_left hp)

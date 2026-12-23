@@ -6,7 +6,7 @@ open MvPolynomial
 variable (R : Type*) [CommRing R] (ι : Type*)
 
 theorem polynomialDerivativeAtZero_coefficient (v : ι) (f : MvPolynomial ι R) :
-    constantCoeff (pderiv v f) = coeff (Finsupp.single v 1) f := by
+    constantCoeff (pderiv v f) = f.coeff (Finsupp.single v 1) := by
   classical
   induction f using MvPolynomial.induction_on with
   | C a =>
