@@ -203,6 +203,10 @@ theorem horizontalLocalization_algebraMap
         (algebraMap R (Localization.AtPrime p) r) =
       algebraMap E (Localization.AtPrime P) (algebraMap R E r) := by
   convert ( IsScalarTower.algebraMap_apply R ( Localization.AtPrime p ) ( Localization.AtPrime P ) r ).symm using 1
+  -- Mathlib v4.31: the remaining goal is the scalar tower through `E`.
+  all_goals first
+    | exact (IsScalarTower.algebraMap_apply R E (Localization.AtPrime P) r).symm
+    | rfl
 
 /-
 **Horizontal localization, ring-hom form of integral compatibility.**
@@ -214,8 +218,9 @@ theorem horizontalLocalization_algebraMap_comp
     (algebraMap (Localization.AtPrime p) (Localization.AtPrime P)).comp
         (algebraMap R (Localization.AtPrime p)) =
       (algebraMap E (Localization.AtPrime P)).comp (algebraMap R E) := by
-  ext x; exact (by
-  convert horizontalLocalization_algebraMap p P x using 1);
+  ext x
+  -- Mathlib v4.31: `convert` leaves the `comp_apply` goals; they hold by definition.
+  exact horizontalLocalization_algebraMap p P x
 
 /-
 **Horizontal localization, injectivity of the actual localized map.**
