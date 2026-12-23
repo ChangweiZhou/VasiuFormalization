@@ -47,7 +47,7 @@ theorem originalPrescribedLimit_hasExtensionProperty_of_test_inclusion
     apply huniq w'.1
     refine ⟨?_, ?_⟩
     · have hh := congrArg (fun a => a ≫ genericFibreProj f) hw'
-      dsimp only at hh
+      try dsimp only at hh
       rw [genericFibreMap_proj] at hh
       exact hh
     · simpa only [Category.assoc] using! w'.2
