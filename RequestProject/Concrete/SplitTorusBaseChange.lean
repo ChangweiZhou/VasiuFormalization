@@ -62,15 +62,16 @@ theorem baseChange_laurent_algHom_ext {B : Type*} [Semiring B] [Algebra S B]
     (h : ∀ n : ℤ, f (1 ⊗ₜ[k] (LaurentPolynomial.T n : LaurentPolynomial k))
       = g (1 ⊗ₜ[k] (LaurentPolynomial.T n : LaurentPolynomial k))) : f = g := by
   refine baseChange_algHom_ext (fun a => ?_)
-  induction a using Finsupp.induction_linear with
+  -- Mathlib v4.34: Laurent polynomials are a structure; induct through `AddMonoidAlgebra`.
+  induction a using AddMonoidAlgebra.induction_linear with
   | zero => simp
   | add p q hp hq => rw [TensorProduct.tmul_add, map_add, map_add, hp, hq]
   | single n c =>
-      have hsingle : ((1 : S) ⊗ₜ[k] (Finsupp.single n c : LaurentPolynomial k))
+      have hsingle : ((1 : S) ⊗ₜ[k] (AddMonoidAlgebra.single n c : LaurentPolynomial k))
           = (algebraMap k S c) •
             ((1 : S) ⊗ₜ[k] (LaurentPolynomial.T n : LaurentPolynomial k)) := by
         rw [TensorProduct.smul_tmul', smul_eq_mul, mul_one, Algebra.algebraMap_eq_smul_one,
-          TensorProduct.smul_tmul, LaurentPolynomial.T, Finsupp.smul_single, smul_eq_mul,
+          TensorProduct.smul_tmul, LaurentPolynomial.T, AddMonoidAlgebra.smul_single, smul_eq_mul,
           mul_one]
       rw [hsingle, map_smul, map_smul, h]
 
@@ -86,10 +87,7 @@ theorem mapRangeRingHom_single_one (M : Type*) [AddMonoid M] [DecidableEq M] (n 
     (AddMonoidAlgebra.mapRingHom (M := M) (algebraMap k S))
         (AddMonoidAlgebra.single n (1 : k))
       = AddMonoidAlgebra.single n (1 : S) := by
-  ext m
-  rw [AddMonoidAlgebra.mapRingHom_apply]
-  simp only [apply_ite, Finsupp.single_apply, map_one, map_zero]
-  split_ifs with h <;> simp
+  rw [AddMonoidAlgebra.mapRingHom_single, map_one]
 
 /-- The scalar-extension comparison `S ⊗[k] k[T,T⁻¹] ≅ S[T,T⁻¹]` sends the
 base-changed character `1 ⊗ T^n` to `T^n`. -/
@@ -492,6 +490,9 @@ noncomputable def additiveGroupBaseChangeEquiv :
               (Polynomial.X : (AdditiveGroupCoordinate.affineGroup k).Coord)))
           = Polynomial.X ⊗ₜ[S] (1 : Polynomial S)
             + (1 : Polynomial S) ⊗ₜ[S] Polynomial.X := by
+        -- Mathlib v4.34: instance search for this ring structure loops, so give it directly.
+        letI : NonUnitalNonAssocSemiring (S ⊗[k] Polynomial k) :=
+          Algebra.TensorProduct.instNonUnitalNonAssocSemiring
         rw [comul_one_tmul_primitive k S _ (additiveGroup_comul_X k), map_add,
           Algebra.TensorProduct.map_tmul, Algebra.TensorProduct.map_tmul,
           show ((polynomialBaseChangeAlgEquiv k S).toAlgHom)
