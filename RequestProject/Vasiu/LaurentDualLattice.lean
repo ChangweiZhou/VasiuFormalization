@@ -14,7 +14,8 @@ variable {K : Type u} [Field K] {ι : Type v} [Fintype ι] [DecidableEq ι]
   have h := Matrix.dotProduct_mulVec r G v
   rw [← Matrix.mulVec_transpose] at h
   let c : LaurentPolynomial K →+ K :=
-    { toFun := fun f => f (-1)
+    -- Mathlib v4.34: Laurent polynomials are a structure; read coefficients through `.coeff`.
+    { toFun := fun f => f.coeff (-1)
       map_zero' := rfl
       map_add' := fun f g => laurent_coeff_add f g (-1) }
   have hc := congrArg c h
@@ -28,7 +29,7 @@ variable {K : Type u} [Field K] {ι : Type v} [Fintype ι] [DecidableEq ι]
   intro j m hm
   by_cases hj : j = i
   · subst j
-    simp only [monomialVector, Pi.single_eq_same, LaurentPolynomial.T]
+    simp only [monomialVector, Pi.single_eq_same, LaurentPolynomial.T, AddMonoidAlgebra.coeff_single]
     exact Finsupp.single_eq_of_ne (by omega)
   · simp [monomialVector, Pi.single_eq_of_ne hj]
 
@@ -37,7 +38,7 @@ variable {K : Type u} [Field K] {ι : Type v} [Fintype ι] [DecidableEq ι]
     (h : ∀ p : ι → Polynomial K,
       residuePair r (G.mulVec (inversePolynomialVector p)) = 0)
     (i : ι) (m : ℤ) (hm : -1 ≤ m) :
-    (G.transpose.mulVec r) i m = 0 := by
+    ((G.transpose.mulVec r) i).coeff m = 0 := by
   obtain ⟨p,hp⟩ := monomialVector_nonpositive (K:=K) i (-1-m) (by omega)
   have hz := h p
   rw [hp, residuePair_mulVec, residuePair_monomial] at hz
@@ -52,11 +53,11 @@ variable {K : Type u} [Field K] {ι : Type v} [Fintype ι] [DecidableEq ι]
         fun i => -LaurentPolynomial.T (2 : ℤ) * (G.transpose.mulVec r) i := by
   apply inversePolynomialVector_of_nonpositive
   intro i m hm
-  change (show LaurentPolynomial K from (-LaurentPolynomial.T (2 : ℤ)) * (G.transpose.mulVec r) i) m = 0
-  rw [neg_mul, AddMonoidAlgebra.neg_apply]
-  have hs : (show LaurentPolynomial K from LaurentPolynomial.T (2 : ℤ) * (G.transpose.mulVec r) i) m =
-      (G.transpose.mulVec r) i (m-2) := by
-    simp only [LaurentPolynomial.T, AddMonoidAlgebra.single_mul_apply, one_mul]
+  change (show LaurentPolynomial K from (-LaurentPolynomial.T (2 : ℤ)) * (G.transpose.mulVec r) i).coeff m = 0
+  rw [neg_mul, AddMonoidAlgebra.coeff_neg, Finsupp.neg_apply]
+  have hs : (show LaurentPolynomial K from LaurentPolynomial.T (2 : ℤ) * (G.transpose.mulVec r) i).coeff m =
+      ((G.transpose.mulVec r) i).coeff (m-2) := by
+    simp only [LaurentPolynomial.T, AddMonoidAlgebra.coeff_single_mul_apply, one_mul]
     congr 1 <;> omega
   rw [hs, dualInfinity_coeff_vanish G r h i (m-2) (by omega), neg_zero]
 
