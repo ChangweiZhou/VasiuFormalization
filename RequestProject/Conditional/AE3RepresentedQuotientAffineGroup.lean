@@ -86,7 +86,11 @@ theorem chartEvaluation_lid_rTensor_descendedCounit
       TensorProduct.lid (Sᶜ s) (Bᶜ s)
         ((εᶜ s).toLinearMap.rTensor (Bᶜ s) (TEᶜ s z)) := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul a b =>
       rw [LinearMap.rTensor_tmul, TensorProduct.lid_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul, LinearMap.rTensor_tmul,
@@ -104,7 +108,11 @@ theorem chartEvaluation_rid_lTensor_descendedCounit
       TensorProduct.rid (Sᶜ s) (Bᶜ s)
         ((εᶜ s).toLinearMap.lTensor (Bᶜ s) (TEᶜ s z)) := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul a b =>
       rw [LinearMap.lTensor_tmul, TensorProduct.rid_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul, LinearMap.lTensor_tmul,
@@ -135,14 +143,14 @@ theorem descendedComul_rTensor_counit (a : D.coordinateEqualizer) :
       | left =>
           simpa only [chartBase, chartCoord, chartComul, chartCounit,
             AffineGroupHopf.comulAlgHom, AffineGroupHopf.counitAlgHom,
-            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using
+            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using!
             (Coalgebra.rTensor_counit_comul
               (R := componentBase I.ideal D.left)
               (A := D.leftGroup.Coord) (evᶜ Side.left a))
       | right =>
           simpa only [chartBase, chartCoord, chartComul, chartCounit,
             AffineGroupHopf.comulAlgHom, AffineGroupHopf.counitAlgHom,
-            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using
+            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using!
             (Coalgebra.rTensor_counit_comul
               (R := componentBase I.ideal D.right)
               (A := D.rightGroup.Coord) (evᶜ Side.right a))
@@ -174,14 +182,14 @@ theorem descendedComul_lTensor_counit (a : D.coordinateEqualizer) :
       | left =>
           simpa only [chartBase, chartCoord, chartComul, chartCounit,
             AffineGroupHopf.comulAlgHom, AffineGroupHopf.counitAlgHom,
-            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using
+            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using!
             (Coalgebra.lTensor_counit_comul
               (R := componentBase I.ideal D.left)
               (A := D.leftGroup.Coord) (evᶜ Side.left a))
       | right =>
           simpa only [chartBase, chartCoord, chartComul, chartCounit,
             AffineGroupHopf.comulAlgHom, AffineGroupHopf.counitAlgHom,
-            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using
+            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using!
             (Coalgebra.lTensor_counit_comul
               (R := componentBase I.ideal D.right)
               (A := D.rightGroup.Coord) (evᶜ Side.right a))
@@ -207,7 +215,11 @@ theorem descendedComul_counit_left :
         (εᴰ).toLinearMap.rTensor D.coordinateEqualizer z := by
     intro z
     induction z using TensorProduct.induction_on with
-    | zero => simp
+    | zero =>
+        (try simp) <;> first
+          | exact (map_zero _).trans (map_zero _).symm
+          | exact map_zero _
+          | rfl
     | tmul x y => rfl
     | add x y hx hy => rw [map_add, map_add, hx, hy]
   change Algebra.TensorProduct.map (εᴰ) (AlgHom.id R D.coordinateEqualizer)
@@ -226,7 +238,11 @@ theorem descendedComul_counit_right :
         (εᴰ).toLinearMap.lTensor D.coordinateEqualizer z := by
     intro z
     induction z using TensorProduct.induction_on with
-    | zero => simp
+    | zero =>
+        (try simp) <;> first
+          | exact (map_zero _).trans (map_zero _).symm
+          | exact map_zero _
+          | rfl
     | tmul x y => rfl
     | add x y hx hy => rw [map_add, map_add, hx, hy]
   change Algebra.TensorProduct.map (AlgHom.id R D.coordinateEqualizer) (εᴰ)
@@ -260,7 +276,11 @@ private theorem algMap_comul_id_apply
     Algebra.TensorProduct.map (Δᴰ) (AlgHom.id R D.coordinateEqualizer) z =
       (Δᴰ).toLinearMap.rTensor D.coordinateEqualizer z := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul x y => rfl
   | add x y hx hy => rw [map_add, map_add, hx, hy]
 
@@ -271,7 +291,11 @@ private theorem algMap_id_comul_apply
     Algebra.TensorProduct.map (AlgHom.id R D.coordinateEqualizer) (Δᴰ) z =
       (Δᴰ).toLinearMap.lTensor D.coordinateEqualizer z := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul x y => rfl
   | add x y hx hy => rw [map_add, map_add, hx, hy]
 
@@ -503,7 +527,11 @@ theorem chartCounit_nativeCoordinateComparison (s : Side)
     εᶜ s (nativeCoordinateComparison O π hπ R₀ R M₀ G Chart I h D s w) =
       TensorProduct.rid R (Sᶜ s) ((εᴾ).toLinearMap.lTensor (Sᶜ s) w) := by
   induction w using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul r a =>
       rw [nativeCoordinateComparison_tmul, map_mul, AlgHom.commutes,
         LinearMap.lTensor_tmul, TensorProduct.rid_tmul]
@@ -521,7 +549,11 @@ theorem chartAntipode_nativeCoordinateComparison (s : Side)
       nativeCoordinateComparison O π hπ R₀ R M₀ G Chart I h D s
         ((Sᴾ).lTensor (Sᶜ s) w) := by
   induction w using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul r a =>
       rw [nativeCoordinateComparison_tmul, LinearMap.lTensor_tmul,
         nativeCoordinateComparison_tmul, chartEvaluation_descendedAntipode]
@@ -545,7 +577,11 @@ theorem nativeTensorComparison_lTensor_descendedComul (s : Side)
       chartComul O π hπ R₀ R M₀ G Chart I h D s
         (nativeCoordinateComparison O π hπ R₀ R M₀ G Chart I h D s w) := by
   induction w using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul r a =>
       rw [LinearMap.lTensor_tmul, nativeTensorComparison_tmul',
         nativeCoordinateComparison_tmul, map_mul, AlgHom.commutes,
@@ -662,7 +698,11 @@ theorem chartEvaluation_lid_rTensor_descendedCounit
       TensorProduct.lid (Sᶜ s) (Bᶜ s)
         ((εᶜ s).toLinearMap.rTensor (Bᶜ s) (TEᶜ s z)) := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul a b =>
       rw [LinearMap.rTensor_tmul, TensorProduct.lid_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul, LinearMap.rTensor_tmul,
@@ -680,7 +720,11 @@ theorem chartEvaluation_rid_lTensor_descendedCounit
       TensorProduct.rid (Sᶜ s) (Bᶜ s)
         ((εᶜ s).toLinearMap.lTensor (Bᶜ s) (TEᶜ s z)) := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul a b =>
       rw [LinearMap.lTensor_tmul, TensorProduct.rid_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul, LinearMap.lTensor_tmul,
@@ -711,7 +755,7 @@ theorem descendedComul_rTensor_counit (a : D.coordinateEqualizer) :
       | left =>
           simpa only [chartBase, chartCoord, chartComul, chartCounit,
             AffineGroupHopf.comulAlgHom, AffineGroupHopf.counitAlgHom,
-            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using
+            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using!
             (Coalgebra.rTensor_counit_comul
               (R := componentBase I.ideal D.left)
               (A := D.leftGroup.Coord)
@@ -719,7 +763,7 @@ theorem descendedComul_rTensor_counit (a : D.coordinateEqualizer) :
       | right =>
           simpa only [chartBase, chartCoord, chartComul, chartCounit,
             AffineGroupHopf.comulAlgHom, AffineGroupHopf.counitAlgHom,
-            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using
+            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using!
             (Coalgebra.rTensor_counit_comul
               (R := componentBase I.ideal D.right)
               (A := D.rightGroup.Coord)
@@ -752,7 +796,7 @@ theorem descendedComul_lTensor_counit (a : D.coordinateEqualizer) :
       | left =>
           simpa only [chartBase, chartCoord, chartComul, chartCounit,
             AffineGroupHopf.comulAlgHom, AffineGroupHopf.counitAlgHom,
-            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using
+            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using!
             (Coalgebra.lTensor_counit_comul
               (R := componentBase I.ideal D.left)
               (A := D.leftGroup.Coord)
@@ -760,7 +804,7 @@ theorem descendedComul_lTensor_counit (a : D.coordinateEqualizer) :
       | right =>
           simpa only [chartBase, chartCoord, chartComul, chartCounit,
             AffineGroupHopf.comulAlgHom, AffineGroupHopf.counitAlgHom,
-            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using
+            Bialgebra.comulAlgHom, Bialgebra.counitAlgHom] using!
             (Coalgebra.lTensor_counit_comul
               (R := componentBase I.ideal D.right)
               (A := D.rightGroup.Coord)
@@ -786,7 +830,11 @@ theorem descendedComul_counit_left :
         (εᴰ).toLinearMap.rTensor D.coordinateEqualizer z := by
     intro z
     induction z using TensorProduct.induction_on with
-    | zero => simp
+    | zero =>
+        (try simp) <;> first
+          | exact (map_zero _).trans (map_zero _).symm
+          | exact map_zero _
+          | rfl
     | tmul x y => rfl
     | add x y hx hy => rw [map_add, map_add, hx, hy]
   change Algebra.TensorProduct.map (εᴰ) (AlgHom.id R D.coordinateEqualizer)
@@ -805,7 +853,11 @@ theorem descendedComul_counit_right :
         (εᴰ).toLinearMap.lTensor D.coordinateEqualizer z := by
     intro z
     induction z using TensorProduct.induction_on with
-    | zero => simp
+    | zero =>
+        (try simp) <;> first
+          | exact (map_zero _).trans (map_zero _).symm
+          | exact map_zero _
+          | rfl
     | tmul x y => rfl
     | add x y hx hy => rw [map_add, map_add, hx, hy]
   change Algebra.TensorProduct.map (AlgHom.id R D.coordinateEqualizer) (εᴰ)
@@ -839,7 +891,11 @@ private theorem algMap_comul_id_apply
     Algebra.TensorProduct.map (Δᴰ) (AlgHom.id R D.coordinateEqualizer) z =
       (Δᴰ).toLinearMap.rTensor D.coordinateEqualizer z := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul x y => rfl
   | add x y hx hy => rw [map_add, map_add, hx, hy]
 
@@ -850,7 +906,11 @@ private theorem algMap_id_comul_apply
     Algebra.TensorProduct.map (AlgHom.id R D.coordinateEqualizer) (Δᴰ) z =
       (Δᴰ).toLinearMap.lTensor D.coordinateEqualizer z := by
   induction z using TensorProduct.induction_on with
-  | zero => simp
+  | zero =>
+      (try simp) <;> first
+        | exact (map_zero _).trans (map_zero _).symm
+        | exact map_zero _
+        | rfl
   | tmul x y => rfl
   | add x y hx hy => rw [map_add, map_add, hx, hy]
 
