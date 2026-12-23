@@ -16,7 +16,7 @@ lemma originalDifferentialPresheafMap_D {K : Type u} [Field K]
     letI := f.sectionsAlgebra V
     AnthropicKaehlerAffineSections.pmap f h (KaehlerDifferential.D K Γ(X,U) c) =
       KaehlerDifferential.D K Γ(X,V) (X.presheaf.map (homOfLE h).op c) := by
-  exact PresheafOfModules.DifferentialsConstruction.relativeDifferentials'_map_d
+  exact _root_.PresheafOfModulesOfCommRing.DifferentialsConstruction.relativeDifferentials'_map_d
     f.constToPresheaf (homOfLE h).op c
 
 abbrev overlapX (K : Type u) [Field K] : Γ(P1Proj K,targetOverlap K) :=
