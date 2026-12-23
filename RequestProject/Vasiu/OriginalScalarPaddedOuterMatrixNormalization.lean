@@ -20,7 +20,8 @@ namespace StandardModularUniversalProjectiveCurve
 open StandardModularIntegralLevelThree WeierstrassCubic
 variable (R : Type) [CommRing R] {j : UnitDrinfeldLevel R}
 variable (H : OriginalPrescribedDrinfeldAlgebra R j)
-local instance outerMatrixNormalizationUpperLevel : NeZero j.val := ⟨by have := j.two_le; omega⟩
+local instance outerMatrixNormalizationUpperLevel : NeZero j.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) j.two_le)⟩
 variable (M : ℕ) [NeZero M] (hJM : j.val=M)
 variable (PJ : Matrix.GeneralLinearGroup (Fin 2) (ZMod j.val))
 local notation "W" => originalStageNativeCurve R H

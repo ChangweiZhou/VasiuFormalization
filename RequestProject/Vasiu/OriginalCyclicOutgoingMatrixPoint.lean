@@ -25,7 +25,8 @@ variable (E : OriginalPrescribedDrinfeldAlgebra R i) (hi : i.val = 3*N)
 local instance outgoingMatrixPointGroundE : Algebra R E.carrier := outgoingSourceGroundAlgebra R E
 
 variable (hthree : 3 ∣ i.val) (C : Matrix.GeneralLinearGroup (Fin 2) (ZMod i.val))
-local instance outgoingMatrixLevel : NeZero i.val := ⟨by have := i.two_le; omega⟩
+local instance outgoingMatrixLevel : NeZero i.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) i.two_le)⟩
 local notation "M0" => originalCyclicOutgoingFamily R D d N hd hj
 local notation "U0" => originalCyclicOutgoingFirst R D d N hd hj
 local notation "V0" => originalCyclicOutgoingSecond R D d N hd hj

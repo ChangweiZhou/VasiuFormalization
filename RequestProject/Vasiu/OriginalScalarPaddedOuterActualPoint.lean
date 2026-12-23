@@ -25,8 +25,10 @@ variable (D : OriginalPrescribedDrinfeldAlgebra R l)
 variable (H : OriginalPrescribedDrinfeldAlgebra R j)
 variable (E : OriginalPrescribedDrinfeldAlgebra R k)
 variable (Tgt : OriginalPrescribedDrinfeldAlgebra R i)
-local instance outerActualTargetLevel : NeZero i.val := ⟨by have := i.two_le; omega⟩
-local instance outerActualUpperLevel : NeZero j.val := ⟨by have := j.two_le; omega⟩
+local instance outerActualTargetLevel : NeZero i.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) i.two_le)⟩
+local instance outerActualUpperLevel : NeZero j.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) j.two_le)⟩
 local instance outerActualGroundD : Algebra R D.carrier := outgoingSourceGroundAlgebra R D
 local instance outerActualGroundH : Algebra R H.carrier := outgoingSourceGroundAlgebra R H
 local instance outerActualGroundE : Algebra R E.carrier := outgoingSourceGroundAlgebra R E

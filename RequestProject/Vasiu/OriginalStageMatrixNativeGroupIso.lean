@@ -20,7 +20,8 @@ open WeierstrassCubic OriginalMarkedFamily
 variable (R : Type) [CommRing R] {j : UnitDrinfeldLevel R}
   (D : OriginalPrescribedDrinfeldAlgebra R j) (hthree : 3∣j.val)
 local instance originalStageMatrixNativeGroupIso_ground : Algebra R D.carrier := outgoingSourceGroundAlgebra R D
-local instance originalStageMatrixNativeGroupIso_level : NeZero j.val := ⟨by have := j.two_le; omega⟩
+local instance originalStageMatrixNativeGroupIso_level : NeZero j.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) j.two_le)⟩
 variable (P : Matrix.GeneralLinearGroup (Fin 2) (ZMod j.val))
 local notation "M" => originalStageMatrixMarkedFamily R D hthree P
 local notation "W" => originalStageNativeCurve R D

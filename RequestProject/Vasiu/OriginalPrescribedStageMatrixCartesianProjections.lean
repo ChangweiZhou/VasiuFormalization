@@ -17,7 +17,8 @@ open StandardModularIntegralLevelThree OriginalMarkedFamily
 variable (R : Type) [CommRing R] {j : UnitDrinfeldLevel R}
   (D : OriginalPrescribedDrinfeldAlgebra R j)
   (A : Matrix.GeneralLinearGroup (Fin 2) (ZMod j.val))
-local instance stageMatrixCartesianProjectionLevel : NeZero j.val := ⟨by have := j.two_le; omega⟩
+local instance stageMatrixCartesianProjectionLevel : NeZero j.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) j.two_le)⟩
 local instance stageMatrixCartesianProjectionGround : Algebra R D.carrier := outgoingSourceGroundAlgebra R D
 
 theorem originalStageMatrix_rawFirst_projection :

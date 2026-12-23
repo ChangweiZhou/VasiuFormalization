@@ -19,7 +19,8 @@ open StandardModularIntegralLevelThree WeierstrassCubic OriginalMarkedFamily
 variable (R : Type) [CommRing R] {j : UnitDrinfeldLevel R}
 variable (H : OriginalPrescribedDrinfeldAlgebra R j) (hthree : 3∣j.val)
 local instance scalarPaddedMatrixPrefixNativeBasisGround : Algebra R H.carrier := outgoingSourceGroundAlgebra R H
-local instance scalarPaddedMatrixPrefixNativeBasisLevel : NeZero j.val := ⟨by have := j.two_le; omega⟩
+local instance scalarPaddedMatrixPrefixNativeBasisLevel : NeZero j.val :=
+  ⟨Nat.pos_iff_ne_zero.mp (Nat.lt_of_lt_of_le (by decide) j.two_le)⟩
 variable (PJ : Matrix.GeneralLinearGroup (Fin 2) (ZMod j.val)) (b : ℕ) [NeZero b]
 local notation "W" => originalStageNativeCurve R H
 local notation "GW" => projectiveCommGroupScheme W
