@@ -18,7 +18,7 @@ namespace AlgebraicGeometry.Scheme.Modules
 variable {X : Scheme.{u}} (M N : X.Modules)
 
 local instance : MonoidalCategory X.PresheafOfModules :=
-  PresheafOfModules.monoidalCategory (R := X.presheaf)
+  PresheafOfModulesOfCommRing.monoidalCategory (R := X.presheaf)
 
 /-- The actual pointwise tensor presheaf is trivialized by the given frame. -/
 def tensorGlobalFramePresheafIso (ω : Γ(N, ⊤)) (hω : IsFrameOn ω ⊤) :
@@ -31,7 +31,7 @@ def tensorGlobalFramePresheafIso (ω : Γ(N, ⊤)) (hω : IsFrameOn ω ⊤) :
 def tensorWithGlobalFrame (ω : Γ(N, ⊤)) (hω : IsFrameOn ω ⊤) : X.Modules where
   val := M.val ⊗ N.val
   isSheaf := (CategoryTheory.Presheaf.isSheaf_of_iso_iff
-    ((PresheafOfModules.toPresheaf X.ringCatSheaf.val).mapIso
+    ((_root_.PresheafOfModules.toPresheaf X.ringCatSheaf.val).mapIso
       (tensorGlobalFramePresheafIso M N ω hω))).2 M.isSheaf
 
 /-- The resulting isomorphism is an isomorphism of actual module sheaves. -/
