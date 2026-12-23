@@ -127,13 +127,13 @@ theorem forall_mem_finrank_eq_iff {Z Y : Scheme.{u}} (q : Z ⟶ Y) [Flat q] [IsF
 theorem mul_le_fst {X : Scheme.{u}} (I J : X.IdealSheafData) : I * J ≤ I :=
   Scheme.IdealSheafData.le_def.mpr fun U => by
     rw [Scheme.IdealSheafData.ideal_mul, Pi.mul_apply]
-    exact Ideal.mul_le_right (I := I.ideal U) (J := J.ideal U)
+    exact Ideal.mul_le_left (I := I.ideal U) (J := J.ideal U)
 
 
 theorem mul_le_snd {X : Scheme.{u}} (I J : X.IdealSheafData) : I * J ≤ J :=
   Scheme.IdealSheafData.le_def.mpr fun U => by
     rw [Scheme.IdealSheafData.ideal_mul, Pi.mul_apply]
-    exact Ideal.mul_le_left (I := I.ideal U) (J := J.ideal U)
+    exact Ideal.mul_le_right (I := I.ideal U) (J := J.ideal U)
 
 
 theorem map_mem_nonZeroDivisors_basicOpen {X : Scheme.{u}} (V : X.affineOpens) (f : Γ(X, V.1))
