@@ -27,7 +27,8 @@ theorem exists_noetherian_pointed_abelianScheme_relativeOne_model
           ∃ e : pullback A0.hom q ≅ A.carrier,
             e.inv ≫ pullback.snd _ _ = A.hom ∧
             (pullback.lift (q ≫ A0.one) (𝟙 _)
-              (by simp [Category.assoc,A0.one_hom])) ≫ e.hom = A.one := by
+              (by simp [Category.assoc,A0.one_hom] <;> exact Category.comp_id _)) ≫ e.hom =
+                A.one := by
   obtain ⟨R0,hR0,hN,D,hD,hDn,E,hE,hEn,X0,p0,e,he,j,O,k,h,heq,hc,A0,hA0⟩ :=
     A.exists_finiteStage_abelianScheme_relativeOne_model
   have hstage := O.coefficientAbelianSchemeCore_noetherian_relativeOne h heq hc
