@@ -523,7 +523,8 @@ theorem no_torus_closed_immersion_into_additiveGroup
     (splitTorusFirstProj k r).comp ι with hρdef
   have hsurj : Function.Surjective ρ := (splitTorusFirstProj_surjective k r).comp hι
   have hzero : ρ (Polynomial.X : Polynomial k) = 0 :=
-    MonoidAlgebraPrimitive.primitive_eq_zero k (Multiplicative ℤ) _
+    -- Mathlib v4.34: Laurent polynomials are `AddMonoidAlgebra k ℤ`, a separate structure.
+    AddMonoidAlgebraPrimitive.primitive_eq_zero k ℤ _
       ((additiveGroup_X_isPrimitive k).map ρ)
   let ρ' : (AdditiveGroupCoordinate.affineGroup k).Coord →ₐ[k] LaurentPolynomial k := ρ
   have hρ' : ∀ f, ρ' f = ρ f := fun _ => rfl
@@ -540,13 +541,13 @@ theorem no_torus_closed_immersion_into_additiveGroup
     rw [hρ']
     exact hf
   rw [← Polynomial.coeff_zero_eq_aeval_zero' f] at hval
-  have e1 : (LaurentPolynomial.T 1 : LaurentPolynomial k) 1 = 1 := by
-    show (Finsupp.single (1 : ℤ) (1 : k)) 1 = 1
-    simp
-  have e2 : ((algebraMap k (LaurentPolynomial k)) (f.coeff 0)) 1 = 0 := by
-    show (Finsupp.single (0 : ℤ) (f.coeff 0)) 1 = 0
-    simp
-  have h1 := congrArg (fun g : LaurentPolynomial k => g 1) hval
+  -- Mathlib v4.34: Laurent polynomials are a structure; read coefficients through `.coeff`.
+  have e1 : (LaurentPolynomial.T 1 : LaurentPolynomial k).coeff 1 = 1 := by
+    rw [LaurentPolynomial.T, AddMonoidAlgebra.coeff_single, Finsupp.single_eq_same]
+  have e2 : ((algebraMap k (LaurentPolynomial k)) (f.coeff 0)).coeff 1 = 0 := by
+    rw [LaurentPolynomial.algebraMap_apply, ← LaurentPolynomial.single_eq_C,
+      AddMonoidAlgebra.coeff_single, Finsupp.single_eq_of_ne (by decide)]
+  have h1 := congrArg (fun g : LaurentPolynomial k => g.coeff 1) hval
   simp only [e1, e2] at h1
   exact one_ne_zero h1.symm
 

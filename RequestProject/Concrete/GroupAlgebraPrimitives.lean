@@ -157,8 +157,85 @@ theorem primitive_eq_zero (f : MonoidAlgebra k G) (hf : IsPrimitiveElt k f) : f 
 
 end MonoidAlgebraPrimitive
 
+/-! ## Additive group algebras have no nonzero primitive element
+
+Mathlib v4.34 makes `MonoidAlgebra` and `AddMonoidAlgebra` separate structures, so
+`LaurentPolynomial k = k[ℤ]` is no longer definitionally `MonoidAlgebra k (Multiplicative ℤ)`.
+This section repeats the argument above for `AddMonoidAlgebra`. -/
+
+namespace AddMonoidAlgebraPrimitive
+
+variable (k : Type u) (G : Type v) [CommRing k] [AddGroup G]
+
+/-- The coefficient pairing `(f, g) ↦ f(x) · g(y)` on a tensor square of an
+additive group algebra. -/
+noncomputable def coeffPairing (x y : G) :
+    (AddMonoidAlgebra k G ⊗[k] AddMonoidAlgebra k G) →ₗ[k] k :=
+  (TensorProduct.lid k k).toLinearMap ∘ₗ
+    TensorProduct.map (Finsupp.lapply x ∘ₗ (AddMonoidAlgebra.coeffLinearEquiv k).toLinearMap)
+      (Finsupp.lapply y ∘ₗ (AddMonoidAlgebra.coeffLinearEquiv k).toLinearMap)
+
+omit [AddGroup G] in
+@[simp]
+theorem coeffPairing_tmul (x y : G) (a b : AddMonoidAlgebra k G) :
+    coeffPairing k G x y (a ⊗ₜ b) = a.coeff x * b.coeff y := by
+  first | rfl | simp [coeffPairing, Finsupp.lapply]
+
+omit [AddGroup G] in
+theorem comul_single (m : G) (a : k) :
+    Coalgebra.comul (R := k) (AddMonoidAlgebra.single m a)
+      = (AddMonoidAlgebra.single m (1 : k) : AddMonoidAlgebra k G) ⊗ₜ[k]
+          (AddMonoidAlgebra.single m a : AddMonoidAlgebra k G) := by
+  rw [AddMonoidAlgebra.comul_single]
+  simp [CommSemiring.comul_apply, AddMonoidAlgebra.lsingle_apply]
+
+omit [AddGroup G] in
+theorem coeffPairing_comul_self (x : G) (f : AddMonoidAlgebra k G) :
+    coeffPairing k G x x (Coalgebra.comul (R := k) f) = f.coeff x := by
+  induction f using AddMonoidAlgebra.induction_linear with
+  | zero => simp
+  | add f₁ f₂ h₁ h₂ => simp only [map_add, h₁, h₂, AddMonoidAlgebra.coeff_add, Finsupp.add_apply]
+  | single m a =>
+      rw [comul_single, coeffPairing_tmul]
+      by_cases hm : x = m
+      · subst hm; simp [AddMonoidAlgebra.coeff_single]
+      · simp [hm, AddMonoidAlgebra.coeff_single, Finsupp.single_apply]
+
+omit [AddGroup G] in
+theorem coeffPairing_comul_of_ne {x y : G} (hxy : x ≠ y) (f : AddMonoidAlgebra k G) :
+    coeffPairing k G x y (Coalgebra.comul (R := k) f) = 0 := by
+  induction f using AddMonoidAlgebra.induction_linear with
+  | zero => simp
+  | add f₁ f₂ h₁ h₂ => simp only [map_add, h₁, h₂, add_zero]
+  | single m a =>
+      rw [comul_single, coeffPairing_tmul]
+      by_cases hm : x = m
+      · subst hm; simp [Ne.symm hxy, AddMonoidAlgebra.coeff_single, Finsupp.single_apply]
+      · simp [hm, AddMonoidAlgebra.coeff_single, Finsupp.single_apply]
+
+/-- **An additive group algebra has no nonzero primitive element.** -/
+theorem primitive_eq_zero (f : AddMonoidAlgebra k G) (hf : IsPrimitiveElt k f) : f = 0 := by
+  have hf' : Coalgebra.comul (R := k) f = f ⊗ₜ[k] (1 : AddMonoidAlgebra k G)
+      + (1 : AddMonoidAlgebra k G) ⊗ₜ[k] f := hf
+  have hone : (1 : AddMonoidAlgebra k G) = AddMonoidAlgebra.single (0 : G) (1 : k) := rfl
+  apply AddMonoidAlgebra.coeff_injective
+  ext x
+  by_cases hx : x = 0
+  · subst hx
+    have h := coeffPairing_comul_self k G (0 : G) f
+    rw [hf'] at h
+    simp [hone] at h
+    simpa using! h
+  · have h := coeffPairing_comul_of_ne k G (x := x) (y := (0 : G)) hx f
+    rw [hf'] at h
+    simp [hone, hx] at h
+    simpa using! h
+
+end AddMonoidAlgebraPrimitive
+
 end VasiuICM
 
 #print axioms VasiuICM.IsPrimitiveElt.counit_eq_zero
 #print axioms VasiuICM.IsPrimitiveElt.map
 #print axioms VasiuICM.MonoidAlgebraPrimitive.primitive_eq_zero
+#print axioms VasiuICM.AddMonoidAlgebraPrimitive.primitive_eq_zero
