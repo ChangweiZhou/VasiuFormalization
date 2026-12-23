@@ -21,7 +21,7 @@ theorem moduleForget_preservesFiniteColimits (X : Scheme.{u}) :
   haveI : HasWeakSheafify (Opens.grothendieckTopology X) AddCommGrpCat.{u} :=
     HasSheafify.isRightAdjoint
   let R := X.ringCatSheaf
-  let L := PresheafOfModules.sheafification.{u} (𝟙 R.val)
+  let L := PresheafOfModules.sheafification.{u} (𝟙 R.obj)
   let I := SheafOfModules.forget.{u} R
   let U := SheafOfModules.toSheaf.{u} R
   let adj : L ⊣ I := PresheafOfModules.sheafificationAdjunction.{u} (𝟙 R.val)

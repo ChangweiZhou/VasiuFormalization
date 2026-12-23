@@ -20,9 +20,9 @@ variable {X : Scheme.{u}} (M N : X.Modules)
 /-- Local linear maps with their actual structure-sheaf module structure. -/
 def localHomPresheafOfModules : X.PresheafOfModules := by
   letI (U : X.Opensᵒᵖ) :
-      Module (X.ringCatSheaf.val.obj U) ((localLinearHomAbPresheaf M N).obj U) :=
+      Module (X.ringCatSheaf.obj.obj U) ((localLinearHomAbPresheaf M N).obj U) :=
     inferInstanceAs (Module Γ(X, U.unop) (LocalLinearHom M N U.unop))
-  exact PresheafOfModules.ofPresheaf (R := X.ringCatSheaf.val)
+  exact PresheafOfModules.ofPresheaf (R := X.ringCatSheaf.obj)
     (localLinearHomAbPresheaf M N)
     (fun _ _ i r f => localLinearHomAbPresheaf_map_smul i r f)
 

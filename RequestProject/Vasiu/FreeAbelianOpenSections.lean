@@ -23,13 +23,13 @@ abbrev freeAbelianOpen (J : GrothendieckTopology C) [HasSheafify J AddCommGrpCat
   (presheafToSheaf J _).obj (yoneda.obj U ⋙ AddCommGrpCat.free)
 
 /-- The tautological section `1_U ∈ ℤ[U](U)`. -/
-def gen (U : C) : (freeAbelianOpen J U).val.obj (op U) :=
+def gen (U : C) : (freeAbelianOpen J U).obj.obj (op U) :=
   (toSheafify J (yoneda.obj U ⋙ AddCommGrpCat.free)).app (op U) (FreeAbelianGroup.of (𝟙 U))
 
 /-- `Hom(ℤ[U], F) ≃ F(U)`, the composite of the sheafification adjunction, `free ⊣ forget` and
 the Yoneda lemma. -/
 def freeAbelianOpenHomEquiv (U : C) (F : Sheaf J AddCommGrpCat.{v}) :
-    (freeAbelianOpen J U ⟶ F) ≃ F.val.obj (op U) :=
+    (freeAbelianOpen J U ⟶ F) ≃ F.obj.obj (op U) :=
   ((sheafificationAdjunction J _).homEquiv _ _).trans
     (((AddCommGrpCat.adj.whiskerRight Cᵒᵖ).homEquiv _ _).trans yonedaEquiv)
 
@@ -40,7 +40,7 @@ lemma freeAbelianOpenHomEquiv_apply (U : C) (F : Sheaf J AddCommGrpCat.{v})
 
 /-- `Hom(ℤ[U], F) ≃+ F(U)`, given by `φ ↦ φ(1_U)`. -/
 def freeAbelianOpenHomAddEquiv (U : C) (F : Sheaf J AddCommGrpCat.{v}) :
-    (freeAbelianOpen J U ⟶ F) ≃+ F.val.obj (op U) where
+    (freeAbelianOpen J U ⟶ F) ≃+ F.obj.obj (op U) where
   toEquiv := freeAbelianOpenHomEquiv U F
   map_add' φ ψ := by
     simp only [Equiv.toFun_as_coe, freeAbelianOpenHomEquiv_apply]

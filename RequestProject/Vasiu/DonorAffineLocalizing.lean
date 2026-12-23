@@ -41,7 +41,7 @@ namespace Scheme.Modules
 variable {M : (Spec R).Modules} {U V : (Spec R).Opens}
 
 instance : Module R Γ(M, U) :=
-  inferInstanceAs <| Module R ((modulesSpecToSheaf.obj M).val.obj (.op U))
+  inferInstanceAs <| Module R ((modulesSpecToSheaf.obj M).obj.obj (.op U))
 
 instance : IsScalarTower R Γ(Spec R, U) Γ(M, U) :=
   IsScalarTower.of_compHom R Γ(Spec R, U) Γ(M, U)
