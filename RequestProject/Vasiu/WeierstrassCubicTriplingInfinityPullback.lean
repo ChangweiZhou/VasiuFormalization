@@ -15,7 +15,7 @@ variable {A : Type u} [CommRing A] (a1 a3 : A)
 
 private theorem dehomY_base (a : A) :
     dehomYCubic (curve a1 a3) (algebraMap A (CoordinateRing (curve a1 a3)) a) =
-      algebraMap A (TriplingYRing a1 a3) a := by
+      (algebraMap A (TriplingYRing a1 a3) : A →+* TriplingYRing a1 a3) a := by
   rw [← quotientMap_C a1 a3 a, dehomYCubic_quotientMap]
   simp only [yDehomogenize, MvPolynomial.eval₂Hom_C, RingHom.comp_apply]
   have h := (Ideal.Quotient.mkₐ A (yIdeal (curve a1 a3))).commutes a

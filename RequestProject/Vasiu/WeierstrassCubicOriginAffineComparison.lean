@@ -24,7 +24,7 @@ private theorem originMixedLift_inverse : originMixedLift W f hu hv (inputInfini
   have h := congrArg (originMixedLift W f hu hv)
     (IsLocalization.Away.mul_invSelf (S := InputInfinityRing W) (inputInfinityDenominator W))
   simpa only [RingHom.map_mul, RingHom.map_one, originMixedLift_pair,
-    inputInfinityDenominator_map_eq_one W f hu hv, one_mul] using h
+    inputInfinityDenominator_map_eq_one W f hu hv, one_mul] using! h
 
 /-- Literal equality of output maps on the original affine coordinate ring. -/
 theorem inputInfinity_origin_output_ringHom :

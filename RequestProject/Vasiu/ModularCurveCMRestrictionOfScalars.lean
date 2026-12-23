@@ -322,7 +322,7 @@ theorem restrictionOfScalarsPointsEquiv_natural (f : A →ₐ[ℚ] B)
         (AlgHom.id ℚ CMCocharacterDescent.K) f).toMonoidHom u))
   have hr := congrArg (fun M : Matrix (Fin 2) (Fin 2) A => M i j)
     (restrictionOfScalarsPointsEquiv_matrix A u)
-  dsimp only at hl hr
+  try dsimp only at hl hr
   rw [hl, hr]
   change quadraticMatrix B (cmTensorEquiv B
     (Algebra.TensorProduct.map (AlgHom.id ℚ CMCocharacterDescent.K) f

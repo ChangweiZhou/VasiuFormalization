@@ -96,11 +96,13 @@ theorem isFlat {p : ℕ} {hp : p.Prime}
 
 end FixedStandardIntegralModelIdentification
 
+-- Lean 4.31: structure field universes are no longer inferred; name it.
+universe uFSM in
 /-- An integral model on the narrow modular route, certified by an actual
 standard-model identification instead of the legacy reductivity predicate. -/
 structure FixedStandardIntegralModelAtP (p : ℕ) (hp : p.Prime)
     (G : AffineGroupHopf ℚ) where
-  model : AffineGroupHopf (IntLocalizedAt p hp)
+  model : AffineGroupHopf.{0, uFSM} (IntLocalizedAt p hp)
   standardModel : FixedStandardIntegralModelIdentification p hp model
   genericFibreEquiv : (model.baseChange ℚ).Coord ≃ₐc[ℚ] G.Coord
 

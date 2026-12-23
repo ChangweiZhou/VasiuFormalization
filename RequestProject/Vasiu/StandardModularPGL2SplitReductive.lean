@@ -404,7 +404,9 @@ theorem oneAxisDiagonal_entry (i j : Fin 2) :
   split_ifs with hij hi
   · exact firstAxis_firstCharacter p hp
   · exact firstAxis_secondCharacter p hp
-  · simp
+  · try simp
+    all_goals (repeat erw [map_zero])
+    all_goals try rfl
 
 abbrev TorusCoord := (splitTorus O 1).Coord
 
@@ -442,8 +444,12 @@ theorem oneAxisMatrixUnit_entry (i j : Fin 2) :
     oneAxisMatrix p hp i j
   fin_cases i <;> fin_cases j
   · exact firstAxis_firstCharacter p hp
-  · simp [GL2SplitReductive.diagonalMatrix, oneAxisMatrix]
-  · simp [GL2SplitReductive.diagonalMatrix, oneAxisMatrix]
+  · try simp [GL2SplitReductive.diagonalMatrix, oneAxisMatrix]
+    all_goals (repeat erw [map_zero])
+    all_goals try rfl
+  · try simp [GL2SplitReductive.diagonalMatrix, oneAxisMatrix]
+    all_goals (repeat erw [map_zero])
+    all_goals try rfl
   · exact firstAxis_secondCharacter p hp
 
 theorem map_universalMatrix_oneAxis :
@@ -950,7 +956,9 @@ theorem inverseOneAxisDiagonal_entry (i j : Fin 2) :
     exact firstAxis_neg_firstCharacter p hp
   · rw [GL2SplitReductive.torusCharacter_antipode]
     exact firstAxis_neg_secondCharacter p hp
-  · simp
+  · try simp
+    all_goals (repeat erw [map_zero])
+    all_goals try rfl
 
 theorem multiplyThreeMaps_entry_oneAxis
     (f : GeneralLinearCoordinate.Coordinate (Fin 2) O →ₐ[O] TC)
@@ -1036,7 +1044,8 @@ theorem upperRootWeightMap_entry_oneAxis (i j : Fin 2) :
       (GL2SplitReductive.upperPullback
         (GeneralLinearCoordinate.entry (Fin 2) O i j)) = _
   rw [GL2SplitReductive.upperPullback_entry]
-  fin_cases i <;> fin_cases j <;> simp
+  fin_cases i <;> fin_cases j <;> simp <;>
+    first | exact map_one _ | exact map_zero _
 
 theorem lowerRootWeightMap_entry_oneAxis (i j : Fin 2) :
     AffineGroupHopf.rootWeightMap lowerWeightOne
@@ -1051,7 +1060,8 @@ theorem lowerRootWeightMap_entry_oneAxis (i j : Fin 2) :
       (GL2SplitReductive.lowerPullback
         (GeneralLinearCoordinate.entry (Fin 2) O i j)) = _
   rw [GL2SplitReductive.lowerPullback_entry]
-  fin_cases i <;> fin_cases j <;> simp
+  fin_cases i <;> fin_cases j <;> simp <;>
+    first | exact map_one _ | exact map_zero _
 
 theorem oneAxis_upperRoot_weight :
     AffineGroupHopf.torusConjugationMap (oneAxisDiagonal p hp)
