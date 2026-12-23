@@ -1,6 +1,9 @@
 import RequestProject.Vasiu.OrderedLaurentCompletedNativeTop
 import Mathlib.RingTheory.AdicCompletion.AsTensorProduct
 
+-- Mathlib v4.34: unification in this file takes longer.
+set_option maxHeartbeats 3000000
+
 /-! Canonical completed positive-top comparison on scalar multiples of
 original quotient classes. This is the pure-tensor representative input
 for identifying the actual tensor-to-completion homology map. -/

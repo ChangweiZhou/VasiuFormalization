@@ -2,6 +2,9 @@ import RequestProject.Vasiu.ProjectiveFormalFreeRestrictedHomology
 import RequestProject.Vasiu.CoefficientCompletionCochainEvaluation
 import RequestProject.Vasiu.OrderedLaurentCompletedNativeTop
 
+-- Mathlib v4.34: unification in this file takes longer.
+set_option maxHeartbeats 3000000
+
 /-! Native scalar-restriction bridge and actual completed-cochain
 coordinate evaluation on homology. These maps are not defined by transport
 through a chosen finite free module. Their comparison with completed
