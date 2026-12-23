@@ -108,13 +108,16 @@ theorem q_diag : q (GeneralLinearCoordinate.entry (Fin 2) ℂ 0 0) =
     q (GeneralLinearCoordinate.entry (Fin 2) ℂ 1 1) := by
   have h := Ideal.Quotient.eq_zero_iff_mem.mpr (diagonalRelation_mem ℂ)
   change q (diagonalRelation ℂ) = 0 at h
-  simpa [diagonalRelation, sub_eq_zero] using! h
+  -- Mathlib v4.31: `simp` no longer pushes `q` through the relation.
+  rw [diagonalRelation, map_sub, sub_eq_zero] at h
+  exact h
 
 theorem q_off : q (GeneralLinearCoordinate.entry (Fin 2) ℂ 0 1) =
     -q (GeneralLinearCoordinate.entry (Fin 2) ℂ 1 0) := by
   have h := Ideal.Quotient.eq_zero_iff_mem.mpr (offDiagonalRelation_mem ℂ)
   change q (offDiagonalRelation ℂ) = 0 at h
-  simpa [offDiagonalRelation, add_eq_zero_iff_eq_neg] using! h
+  rw [offDiagonalRelation, map_add, add_eq_zero_iff_eq_neg] at h
+  exact h
 
 theorem eigen_mul : eigenU * eigenV =
     q (algebraMap (GeneralLinearCoordinate.MatrixPolynomial (Fin 2) ℂ)
@@ -210,7 +213,8 @@ noncomputable def fromSplit : S →ₐ[ℂ] A :=
     evalV (splitTorusOneEquiv ℂ (1 ⊗ₜ[ℂ] (1 : ℂ))) = _
   rw [splitTorusOneEquiv_tmul]
   rw [evalU_T]
-  simp
+  -- Mathlib v4.31: `simp` no longer rewrites `evalV 1`.
+  rw [one_smul, map_one, mul_one]
 
 @[simp] theorem fromSplit_V : fromSplit V = eigenV := by
   change fromSplit ((LaurentPolynomial.T 0 : L) ⊗ₜ[ℂ]
@@ -225,7 +229,8 @@ noncomputable def fromSplit : S →ₐ[ℂ] A :=
   rw [splitTorusOneEquiv_tmul]
   simp only [one_smul]
   rw [evalV_T]
-  simp
+  -- Mathlib v4.31: `simp` no longer rewrites `evalU 1`.
+  rw [LaurentPolynomial.T_zero, map_one, one_mul]
 
 theorem algebraMap_half_mul_two :
     algebraMap ℂ A (1 / 2) * (2 : A) = 1 := by
