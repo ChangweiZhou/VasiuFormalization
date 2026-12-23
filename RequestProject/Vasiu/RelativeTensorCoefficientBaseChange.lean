@@ -52,12 +52,11 @@ theorem exists_relativeTensorCoefficientBaseChangeEquiv :
       CommRingCat.of ((B ⊗[A] C) ⊗[R] S) => k.hom z)
       (H₀.inr_isoIsPushout_hom _ _ H')
   let E : ((B ⊗[R] S) ⊗[A ⊗[R] S] (C ⊗[R] S)) ≃ₐ[S] ((B ⊗[A] C) ⊗[R] S) :=
-    { e with
-      commutes' := fun s => by
+    AlgEquiv.ofCommutes (e) (fun s => by
         change e (((1 : B) ⊗ₜ[R] s) ⊗ₜ[A ⊗[R] S] 1) =
           (1 : B ⊗[A] C) ⊗ₜ[R] s
         rw [hleft]
-        rfl }
+        rfl)
   refine ⟨E,?_,?_⟩
   · intro b s
     exact hleft (b ⊗ₜ[R] s)

@@ -17,11 +17,10 @@ namespace VasiuICM
   letI : IsLocalization.Away b (Localization.Away (φ b)) :=
     isLocalization_of_canonicalAwayMap_bijective φ b hb
   let e0 := IsLocalization.atUnit C (Localization.Away (φ b)) (φ b) hu
-  let e : Localization.Away (φ b) ≃ₐ[B] C :=
-    { e0.symm.toRingEquiv with
-      commutes' := by
+  let e :=
+    AlgEquiv.ofCommutes (R := B) (e0.symm.toRingEquiv) (by
         intro x
-        exact e0.symm.commutes (φ x) }
+        exact e0.symm.commutes (φ x))
   exact IsLocalization.isLocalization_of_algEquiv (Submonoid.powers b) e
 
  theorem spec_principal_image_of_unit_canonicalAway_bijective

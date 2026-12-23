@@ -153,8 +153,7 @@ and it is `C₀`-linear because it fixes the image of `C₀`. -/
 noncomputable def simultaneousBaseChangeAction (ρ : Q →* (B₁ ≃ₐ[B₀] B₁)) :
     Q →* (TensorProduct A A' B₁ ≃ₐ[TensorProduct A A' B₀] TensorProduct A A' B₁) where
   toFun q :=
-    { simultaneousBaseChangeActionA' (A := A) (A' := A') ρ q with
-      commutes' := fun x => simultaneousBaseChangeActionA'_fixes_map ρ q x }
+    AlgEquiv.ofCommutes (simultaneousBaseChangeActionA' (A := A) (A' := A') ρ q) (fun x => simultaneousBaseChangeActionA'_fixes_map ρ q x)
   map_one' := by
     apply AlgEquiv.ext; intro x
     show simultaneousBaseChangeActionA' (A := A) (A' := A') ρ 1 x = x

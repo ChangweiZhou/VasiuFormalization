@@ -34,7 +34,7 @@ def doubleAwayLeftEquiv :
     apply IsLocalization.ringHom_ext (Submonoid.powers y)
     ext a
     simpa only [RingHom.comp_apply, ← IsScalarTower.algebraMap_apply, IsLocalization.Away.awayToAwayLeft_eq, IsLocalization.Away.awayToAwayRight_eq] using! e.commutes a
-  exact { e.toRingEquiv with commutes' := fun a => congrArg (fun f => f a) he }
+  exact AlgEquiv.ofCommutes (e.toRingEquiv) (fun a => congrArg (fun f => f a) he)
 
 /-- Exact double-localization equivalence, linear over the literal x-chart. -/
 def doubleAwayRightEquiv :
@@ -53,7 +53,7 @@ def doubleAwayRightEquiv :
     apply IsLocalization.ringHom_ext (Submonoid.powers x)
     ext a
     simpa only [RingHom.comp_apply, ← IsScalarTower.algebraMap_apply, IsLocalization.Away.awayToAwayLeft_eq, IsLocalization.Away.awayToAwayRight_eq] using! e.commutes a
-  exact { e.toRingEquiv with commutes' := fun a => congrArg (fun f => f a) he }
+  exact AlgEquiv.ofCommutes (e.toRingEquiv) (fun a => congrArg (fun f => f a) he)
 
 end VasiuICM
 #print axioms VasiuICM.doubleAwayLeftEquiv

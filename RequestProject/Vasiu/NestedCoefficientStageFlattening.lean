@@ -33,7 +33,7 @@ theorem flattenCoefficientStage_fg (D : Subalgebra C R) (hD : D.FG)
 /-- Identity on the actual ambient elements, retaining the C-algebra structure. -/
 def flattenCoefficientStageEquiv (D : Subalgebra C R) (E : Subalgebra D R) :
     E ≃ₐ[C] flattenCoefficientStage D E :=
-  { RingEquiv.refl E with commutes' := fun _ => rfl }
+  AlgEquiv.ofCommutes (RingEquiv.refl E) (fun _ => rfl)
 
 @[simp] theorem flattenCoefficientStageEquiv_apply (D : Subalgebra C R)
     (E : Subalgebra D R) (x : E) :

@@ -149,12 +149,11 @@ noncomputable def lastBaseAlgEquiv (T : TwoGroupTower B G) :
     StageRing T T.n ≃ₐ[A] B := by
   letI := T.stageBaseAlgebra (A := A) T.n
   exact
-    { T.lastEquiv with
-      commutes' := fun a => by
+    AlgEquiv.ofCommutes (T.lastEquiv) (fun a => by
         show T.lastEquiv (algebraMap A (StageRing T T.n) a) = algebraMap A B a
         rw [show (algebraMap A (StageRing T T.n) a) = stageBaseHom T T.n a from rfl]
         rw [lastEquiv_apply]
-        exact stageBaseHom_coe T T.n a }
+        exact stageBaseHom_coe T T.n a)
 
 @[simp] theorem lastBaseAlgEquiv_apply (T : TwoGroupTower B G)
     (x : StageRing T T.n) :

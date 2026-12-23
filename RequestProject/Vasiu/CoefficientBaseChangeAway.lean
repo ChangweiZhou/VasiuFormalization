@@ -43,10 +43,9 @@ theorem exists_coefficientBaseChangeAwayEquiv (f : B) :
     simpa [RingHom.algebraMap_toAlgebra, φ] using! e.commutes (b ⊗ₜ[R] s)
   let E : (Localization.Away f ⊗[R] S) ≃ₐ[S]
       Localization.Away (f ⊗ₜ[R] (1 : S)) :=
-    { e.toRingEquiv with
-      commutes' := by
+    AlgEquiv.ofCommutes (e.toRingEquiv) (by
         intro s
-        simpa using! he 1 s }
+        simpa using! he 1 s)
   exact ⟨E,he⟩
 
 end VasiuICM

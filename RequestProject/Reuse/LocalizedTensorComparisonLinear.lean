@@ -20,9 +20,11 @@ def targetLAlgebra : Algebra L (K ⊗[C] B) :=
 
 def comparisonAlgEquiv :
     letI := targetLAlgebra C L K B
-    L ⊗[D] B ≃ₐ[L] K ⊗[C] B := by
+    -- Mathlib Dec 2026: `≃ₐ[L]` now takes the scalar actions by instance search, which finds
+    -- the tensor product's own action instead of `targetLAlgebra`'s; name the algebra actions
+    -- so that the statement keeps its meaning.
+    @AlgEquiv L (L ⊗[D] B) (K ⊗[C] B) _ _ _ _ Algebra.toSMul Algebra.toSMul := by
   letI := targetLAlgebra C L K B
-  exact { comparison D C L K B s with
-    commutes' := comparison_left D C L K B s }
+  exact AlgEquiv.ofCommutes (comparison D C L K B s) (comparison_left D C L K B s)
 end VasiuICM.LocalizedTensor
 #print axioms VasiuICM.LocalizedTensor.comparisonAlgEquiv

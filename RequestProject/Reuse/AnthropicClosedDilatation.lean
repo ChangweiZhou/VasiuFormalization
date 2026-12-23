@@ -148,7 +148,7 @@ theorem coequifibered : (toDiagram f Y hY π).Coequifibered := by
         (algebraMap Γ(X, U.1) Γ(X, X.basicOpen r) (sec f π U.1))) := hM ▸ hφ
   exact IsLocalization.isLocalization_of_algEquiv
     (Submonoid.powers (algebraMap Γ(X, U.1) (objRing f Y hY π U) r))
-    { e.toRingEquiv with commutes' := fun x => rfl }
+    (AlgEquiv.ofCommutes (e.toRingEquiv) (fun x => rfl))
 
 def glueData : (directedCover X).RelativeGluingData :=
   relativeGluingData (coequifibered f Y hY hπ hYs)
