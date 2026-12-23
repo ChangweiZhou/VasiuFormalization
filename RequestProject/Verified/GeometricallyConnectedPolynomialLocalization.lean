@@ -1,5 +1,9 @@
 import Mathlib
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-!
 # Geometric connectedness of a component presented as a localization of the affine line
 
