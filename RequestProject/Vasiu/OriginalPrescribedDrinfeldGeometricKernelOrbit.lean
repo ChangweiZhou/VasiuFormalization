@@ -38,7 +38,7 @@ theorem originalPrescribedDrinfeld_geometric_unique_kernel_orbit
       G.toAnthropicRelativeGroupLaw.nsmul g (j.val/i.val) P := by
     apply Subtype.ext
     have hh := congrArg (fun f => f ≫ D.first.val) he
-    dsimp only at hh
+    try dsimp only at hh
     rw [Category.assoc,Category.assoc,originalPrescribedDrinfeldTransitionMap_first] at hh
     change u ≫ (G.toAnthropicRelativeGroupLaw.nsmul E.baseMap (j.val/i.val) E.first).val =
       v ≫ (G.toAnthropicRelativeGroupLaw.nsmul E.baseMap (j.val/i.val) E.first).val at hh
@@ -48,7 +48,7 @@ theorem originalPrescribedDrinfeld_geometric_unique_kernel_orbit
       G.toAnthropicRelativeGroupLaw.nsmul g (j.val/i.val) Q := by
     apply Subtype.ext
     have hh := congrArg (fun f => f ≫ D.second.val) he
-    dsimp only at hh
+    try dsimp only at hh
     rw [Category.assoc,Category.assoc,originalPrescribedDrinfeldTransitionMap_second] at hh
     change u ≫ (G.toAnthropicRelativeGroupLaw.nsmul E.baseMap (j.val/i.val) E.second).val =
       v ≫ (G.toAnthropicRelativeGroupLaw.nsmul E.baseMap (j.val/i.val) E.second).val at hh
@@ -73,7 +73,7 @@ theorem originalPrescribedDrinfeld_geometric_unique_kernel_orbit
       constructor
       · apply Subtype.ext
         have ht := congrArg (fun f => f ≫ E.first.val) hh
-        dsimp only at ht
+        try dsimp only at ht
         rw [Category.assoc,originalReductionKernelMap_first] at ht
         change u ≫ (G.toAnthropicRelativeGroupLaw.linCombOver E.baseMap E.first E.second
           (C.val.val 0 0).val (C.val.val 1 0).val).val = _ at ht
@@ -81,7 +81,7 @@ theorem originalPrescribedDrinfeld_geometric_unique_kernel_orbit
         exact ht
       · apply Subtype.ext
         have ht := congrArg (fun f => f ≫ E.second.val) hh
-        dsimp only at ht
+        try dsimp only at ht
         rw [Category.assoc,originalReductionKernelMap_second] at ht
         change u ≫ (G.toAnthropicRelativeGroupLaw.linCombOver E.baseMap E.first E.second
           (C.val.val 0 1).val (C.val.val 1 1).val).val = _ at ht

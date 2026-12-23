@@ -98,7 +98,7 @@ theorem actualLocalizedStage_cocone (j : Under i) :
     (actualLocalizedFullTensorEquiv R i s).toRingEquiv.toCommRingCatIso.hom)
     (actualStageTensor_cocone R i (Localization.Away s) j)
   simpa only [actualLocalizedStageIso,actualLocalizedFullIso,Iso.trans_inv,Iso.trans_hom,
-    Category.assoc] using h
+    Category.assoc] using! h
 
 /-- Actual later-stage map, transported through the exact localization tensor
 identifications; no stage-injectivity assumption is used. -/
