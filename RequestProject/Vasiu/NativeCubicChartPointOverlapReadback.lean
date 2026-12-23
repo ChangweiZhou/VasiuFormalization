@@ -27,7 +27,12 @@ theorem affineYChart_coordinates_of_spec_eq
       Proj.awayι (degree W) (z W) (z_mem_degree W) (by decide) =
       Spec.map (CommRingCat.ofHom (fy.comp (yChartToAffine W))) ≫
       Proj.awayι (degree W) (y W) (y_mem_degree W) (by decide) := by
-    simpa only [CommRingCat.ofHom_comp, Spec.map_comp, Category.assoc] using! he
+    -- Mathlib v4.31: `simp` rewrites only one side here, so split the chain.
+    refine Eq.trans ?_ (he.trans ?_)
+    · conv_lhs => rw [CommRingCat.ofHom_comp, Spec.map_comp, Category.assoc]
+    · rw [show CommRingCat.ofHom (fy.comp (yChartToAffine W)) =
+          CommRingCat.ofHom (yChartToAffine W) ≫ CommRingCat.ofHom fy from rfl,
+        Spec.map_comp, Category.assoc]
   have hy' : IsUnit ((fz.comp (chartToAffine W)) (ratio W 1)) := by
     simpa only [RingHom.comp_apply, chartToAffine_ratio_one] using! hy
   have h0 := nativeZYChart_ratios_of_spec_eq W (fz.comp (chartToAffine W))

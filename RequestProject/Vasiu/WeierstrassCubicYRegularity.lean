@@ -14,6 +14,11 @@ open scoped Polynomial
 open WeierstrassCubicYChart
 universe u
 
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
+
 private theorem adjoinRoot_root_regular_of_constant {R : Type u} [CommRing R]
     (f : R[X]) (hf : IsRegular (f.coeff 0)) : IsRegular (AdjoinRoot.root f) := by
   have hz : ∀ z : AdjoinRoot f, AdjoinRoot.root f*z = 0 → z = 0 := by
@@ -59,8 +64,10 @@ theorem affineV_isRegular : IsRegular (affineV W) := by
     (show IsUnit (-1 : A[X]) from isUnit_neg_one).isRegular.mul
       (Polynomial.monic_X.pow 3).isRegular
 
+-- Mathlib v4.31: state the map with its ring-hom type so the quotient instance resolves.
 theorem affineV_localization_injective : Function.Injective
-    (algebraMap (YAffineRing W) (Localization.Away (affineV W))) :=
+    (algebraMap (YAffineRing W) (Localization.Away (affineV W)) :
+      YAffineRing W →+* Localization.Away (affineV W)) :=
   IsLocalization.injective (M := Submonoid.powers (affineV W)) _
     (Submonoid.powers_le.mpr (affineV_isRegular W).mem_nonZeroDivisors)
 

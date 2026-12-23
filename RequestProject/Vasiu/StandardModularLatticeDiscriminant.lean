@@ -103,12 +103,12 @@ theorem deriv_derivWeierstrassP {L : PeriodPair} {z : ℂ} (hz : z ∉ L.lattice
         (2 * ℘'[L] w * deriv ℘'[L] w) w := by
       have := h2.pow 2
       convert this using 1
-      ring
+      all_goals first | rfl | ring | (push_cast; ring) | (norm_num; ring) | (simp; ring) | norm_num | simp
     have hT : HasDerivAt (fun z => 4 * ℘[L] z ^ 3 - L.g₂ * ℘[L] z - L.g₃)
         ((12 * ℘[L] w ^ 2 - L.g₂) * ℘'[L] w) w := by
       have h3 := (((h1.pow 3).const_mul (4 : ℂ)).sub (h1.const_mul L.g₂)).sub_const L.g₃
       convert h3 using 1
-      ring
+      all_goals first | rfl | ring | (push_cast; ring) | (norm_num; ring) | (simp; ring) | norm_num | simp
     have heq : (fun z => ℘'[L] z ^ 2) =ᶠ[𝓝 w]
         (fun z => 4 * ℘[L] z ^ 3 - L.g₂ * ℘[L] z - L.g₃) := by
       filter_upwards [(isOpen_compl_lattice L).mem_nhds hw] with x hx
