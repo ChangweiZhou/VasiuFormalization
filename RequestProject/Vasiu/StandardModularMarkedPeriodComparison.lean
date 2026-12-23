@@ -2,6 +2,12 @@ import RequestProject.Vasiu.StandardModularPeriodUniformization
 import RequestProject.Vasiu.StandardModularFineLevelThreeFieldClassification
 import Mathlib.Algebra.Algebra.Hom.Rat
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-!
 # Ordered level-three marking of the represented period curve
 

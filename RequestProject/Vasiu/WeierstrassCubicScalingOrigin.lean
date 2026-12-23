@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.WeierstrassCubicScalingYChart
 import RequestProject.Vasiu.WeierstrassCubicBothInfinityChart
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! # The projective scaling isomorphism preserves the actual origin section -/
 
 noncomputable section
@@ -10,6 +16,11 @@ open AlgebraicGeometry CategoryTheory WeierstrassCubicYChart
 
 universe u
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A) (u : Aˣ)
+
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
 
 /-- The actual Y-equation quotient map obtained from the homogeneous chart map. -/
 def yAffineScalingMap : YAffineRing W →+* YAffineRing (scalingCurve W u) :=

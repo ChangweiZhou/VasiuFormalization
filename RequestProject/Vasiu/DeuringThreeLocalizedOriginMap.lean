@@ -10,6 +10,11 @@ namespace VasiuICM.DeuringThreeCandidate
 open WeierstrassCubic WeierstrassCubicYChart
 variable {R : Type u} [CommRing R] (a b : R)
 
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
+
 def originDenominator : YAffineRing (sourceCurve a b) :=
   originH (algebraMap R _ a) (algebraMap R _ b)
     (affineU (sourceCurve a b)) (affineV (sourceCurve a b))

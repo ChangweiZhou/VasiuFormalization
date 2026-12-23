@@ -14,6 +14,11 @@ universe u
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 variable (R : Type u) [CommRing R] [Algebra A R]
 
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
+
 abbrev BaseChangedAffineRing := AffineCoordinateRing (W.map (algebraMap A R))
 abbrev AffineBaseChangeTensor :=
   letI : Module A (AffineCoordinateRing W) :=
@@ -91,7 +96,7 @@ private theorem affineBaseChange_tensor_equation :
     exact (Algebra.TensorProduct.includeRight (R := A) (A := R) (B := AffineCoordinateRing W)).commutes a
   rw [hb] at h
   simpa only [WeierstrassCurve.map_map,
-    ← IsScalarTower.algebraMap_eq A R (AffineBaseChangeTensor W R)] using h
+    ← IsScalarTower.algebraMap_eq A R (AffineBaseChangeTensor W R)] using! h
 
 def affineBaseChangeBackward : BaseChangedAffineRing W R →+* AffineBaseChangeTensor W R :=
   negationAffineLift (W.map (algebraMap A R)) (algebraMap R (AffineBaseChangeTensor W R))

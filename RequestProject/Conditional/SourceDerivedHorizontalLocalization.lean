@@ -2,6 +2,12 @@ import RequestProject.Conditional.ActualCompletedLocalTheorem
 import Mathlib.RingTheory.Localization.LocalizationLocalization
 import Mathlib.RingTheory.Ideal.GoingUp
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-!
 # Source-derived horizontal localization
 
@@ -12,6 +18,11 @@ wrappers by constructions from factorization and standard localization facts.
 namespace VasiuICM.Conditional
 
 open VasiuICM.Verified
+
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
 
 /-
 **Horizontal localization, UFD factor extraction.**  This is the explicit

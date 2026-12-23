@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.ModularCurveSpecialPointQuadraticField
 import RequestProject.Concrete.AffineClosedSubgroup
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 namespace VasiuICM
 namespace RationalMatrixCentralizer
 
@@ -197,7 +203,7 @@ theorem antipode_relation (Q : Matrix (Fin 2) (Fin 2) ℚ)
   have h := congrArg (fun Z : Matrix (Fin 2) (Fin 2) A => Z i j)
     (inverse_commutator_matrix_identity Q)
   simpa only [Matrix.neg_apply, Matrix.mul_apply,
-    ← relation_eq_matrix_apply] using h
+    ← relation_eq_matrix_apply] using! h
 
 theorem antipode_relation_mem (Q : Matrix (Fin 2) (Fin 2) ℚ)
     (i j : Fin 2) :

@@ -1,5 +1,11 @@
 import RequestProject.Vasiu.WeierstrassCubicTriplingCoordinateMap
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! # The actual target-zero augmentation and its two-generator kernel
 
 The point [0:1:0] in the existing Y-chart has ideal (u,v). This identifies its
@@ -11,6 +17,11 @@ namespace VasiuICM.WeierstrassCubic.Tripling
 open WeierstrassCubicYChart
 universe u
 variable {A : Type u} [CommRing A] (a1 a3 : A)
+
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
 
 private theorem yRingHom_ext {S : Type*} [CommRing S]
     {f g : YAffineRing (curve a1 a3) →+* S}

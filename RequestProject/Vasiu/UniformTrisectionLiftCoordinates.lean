@@ -14,6 +14,11 @@ namespace VasiuICM.UniformTrisection.TowerLevel
 open TripleFormula WeierstrassCubic WeierstrassCubic.Tripling Polynomial
 variable (L : TowerLevel)
 
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
+
 /-- The existing lifted P coordinate, over the original curve coefficients. -/
 def liftPx : L.T := L.xPT * algebraMap L.S L.T L.inverseLambda ^ 2
 def liftPy : L.T := L.yPT * algebraMap L.S L.T L.inverseLambda ^ 3
@@ -127,7 +132,7 @@ def fibreToTrisection : L.PFibreAlgebra →ₐ[L.S] L.T :=
         Polynomial.eval₂_add, Polynomial.eval₂_mul, Polynomial.eval₂_pow,
         Polynomial.eval₂_C, Polynomial.eval₂_X, Polynomial.eval₂_ofNat,
         Algebra.ofId_apply, map_ofNat, sub_eq_zero]
-        using L.liftPx_numerator)
+        using! L.liftPx_numerator)
 
 @[simp] theorem fibreToTrisection_root :
     L.fibreToTrisection (fibreRoot L.a1 L.a3 L.markedPx) = L.liftPx :=
