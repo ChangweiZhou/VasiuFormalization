@@ -96,6 +96,8 @@ def yChartScalingMap : YChartRing W →+* YChartRing (scalingCurve W u) :=
       (fun _ _ ha => scalingCoordinateEquiv_mem_degree W u ha)
       (y W) (scalingCoordinateEquiv W u (y W)) rfl)
 
+-- Mathlib v4.34: this declaration takes longer to elaborate.
+set_option maxHeartbeats 1600000 in
 @[reassoc] theorem yAwayι_projectiveScaling :
     Proj.awayι (degree (scalingCurve W u)) (y (scalingCurve W u))
         (y_mem_degree (scalingCurve W u)) (by decide) ≫ projectiveScaling W u =
