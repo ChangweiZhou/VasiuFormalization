@@ -3,6 +3,10 @@ import RequestProject.Vasiu.ActualModularPolynomialGenerators
 import RequestProject.Vasiu.DVRPolynomialPrimeClassification
 import RequestProject.Reuse.RegularPairSyzygy
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 noncomputable section
 open scoped Pointwise
 namespace VasiuICM.StandardModularIntegralComponentBase

@@ -1195,8 +1195,12 @@ noncomputable def integralChartUAlgEquiv : LU ≃ₐ[AU] BU where
 
 theorem integralChartU_faithfullyFlat :
     Module.FaithfullyFlat AU BU := by
-  letI : Module.FaithfullyFlat AU LU :=
+  -- Mathlib v4.34: Laurent polynomials are a structure, so go through the coefficient equivalence.
+  haveI : Module.FaithfullyFlat AU (ℤ →₀ AU) :=
     Module.FaithfullyFlat.finsupp (R := AU) ℤ
+  letI : Module.FaithfullyFlat AU LU :=
+    Module.FaithfullyFlat.of_linearEquiv AU (ℤ →₀ AU)
+      (AddMonoidAlgebra.coeffLinearEquiv AU (S := AU) (M := ℤ))
   exact Module.FaithfullyFlat.of_linearEquiv AU LU
     (integralChartUAlgEquiv p hp five_le_p).symm.toLinearEquiv
 
