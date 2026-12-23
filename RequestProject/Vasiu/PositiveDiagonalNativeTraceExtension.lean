@@ -22,7 +22,10 @@ theorem positiveDiagonalNativeTrace_affineEquation :
       (periodNativeScaledTraceX J d (fun k : Fin d => (k.val : ℂ)/(d : ℂ)))
       (periodNativeScaledTraceY J d (fun k : Fin d => (k.val : ℂ)/(d : ℂ))) := by
   rw [WeierstrassCurve.Affine.equation_iff]
-  simpa only [model, WeierstrassCurve.map, map_zero, zero_mul, add_zero] using!
+  -- Mathlib v4.31: `map_zero` no longer fires through this ring homomorphism by itself.
+  have h0 : nativeFunctionFieldConstant (model J) 0 = 0 := map_zero _
+  simp only [model] at h0
+  simpa only [model, WeierstrassCurve.map, map_zero, h0, zero_mul, add_zero] using!
     positiveDiagonalNativeTrace_equation J d hd
 
 def positiveDiagonalNativeTraceGenericMap :
