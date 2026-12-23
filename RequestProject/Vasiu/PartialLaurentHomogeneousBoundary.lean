@@ -16,7 +16,8 @@ theorem partialLaurentCoefficient_weight_of_ne_zero
     (∑ i, e i) = n := by
   classical
   by_cases ha : e ∈ partialLaurentExponent N J
-  · have hcoeff : p ⟨e,ha⟩ ≠ 0 := by
+  · -- Mathlib v4.34: Laurent rings are a structure; read coefficients through `.coeff`.
+    have hcoeff : p.coeff ⟨e,ha⟩ ≠ 0 := by
       rwa [partialLaurentCoefficient_admissible R J ⟨e,ha⟩ p] at he
     exact hp ⟨e,ha⟩ (Finsupp.mem_support_iff.mpr hcoeff)
   · exact False.elim (he (partialLaurentCoefficient_zero_of_not_mem R J e p ha))
