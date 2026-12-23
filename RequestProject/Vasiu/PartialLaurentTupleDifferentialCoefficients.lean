@@ -10,7 +10,8 @@ variable {N : ℕ} (R : Type u) [CommRing R]
 
 def partialLaurentCoefficientLinear (J : Finset (Fin N)) (e : Fin N → ℤ) :
     PartialLaurentRing N J R →ₗ[R] R :=
-  (Finsupp.lapply e).comp (partialLaurentFullMap R J).toLinearMap
+  (Finsupp.lapply e).comp
+    ((AddMonoidAlgebra.coeffLinearEquiv R).toLinearMap.comp (partialLaurentFullMap R J).toLinearMap)
 
 @[simp] theorem partialLaurentCoefficientLinear_apply (J : Finset (Fin N))
     (e : Fin N → ℤ) (p : PartialLaurentRing N J R) :

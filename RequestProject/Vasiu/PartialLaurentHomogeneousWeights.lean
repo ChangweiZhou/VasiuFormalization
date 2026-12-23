@@ -28,7 +28,7 @@ theorem partialLaurentPolynomialMap_homogeneous (n : ℕ) (p : MvPolynomial (Fin
   rw [MvPolynomial.homogeneousSubmodule_eq_finsupp_supported] at hp
   change ∀ d ∈ p.support, d.degree = n at hp
   intro e he
-  change e ∈ (Finsupp.mapDomain (partialLaurentNatExponent N J) p).support at he
+  change e ∈ (Finsupp.mapDomain (partialLaurentNatExponent N J) p.coeff).support at he
   obtain ⟨d,hd,rfl⟩ := Finset.mem_image.mp (Finsupp.mapDomain_support he)
   rw [partialLaurentWeight_natExponent,hp d hd]
 
