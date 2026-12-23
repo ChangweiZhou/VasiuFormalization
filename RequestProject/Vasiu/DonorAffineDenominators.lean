@@ -37,7 +37,7 @@ theorem restrict_isQuasicoherent {X Y : Scheme.{u}} (F : X.Modules)
   let D : SheafOfModules.QuasicoherentData.{u, u, u, u} (F.restrict g) := {
     I := ι
     X := fun i ↦ g ⁻¹ᵁ V i
-    coversTop := (Opens.coversTop_iff _).mpr (g.iSup_preimage_eq_top hV)
+    coversTop := (Opens.coversTop_iff _ _).mpr (g.iSup_preimage_eq_top hV)
     presentation i := by
       let e : (F.restrict (V i).ι).restrict (g ∣_ V i) ≅
           (F.restrict g).restrict (g ⁻¹ᵁ V i).ι :=
