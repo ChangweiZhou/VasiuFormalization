@@ -14,6 +14,11 @@ open WeierstrassCubicYChart
 universe u
 variable {A : Type u} [CommRing A] (W : WeierstrassCurve A)
 
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
+
 theorem yMap_factor_augmentation {B : Type*} [CommRing B]
     (f : YAffineRing W →+* B) (hu : f (affineU W) = 0)
     (hv : f (affineV W) = 0) :
@@ -62,7 +67,7 @@ def originParameterAugmentation : OriginParameterRing W →+* A :=
       exact isUnit_one)
 
 @[simp] theorem originParameterAugmentation_map (a : YAffineRing W) :
-    originParameterAugmentation W (algebraMap (YAffineRing W) (OriginParameterRing W) a) =
+    originParameterAugmentation W ((algebraMap (YAffineRing W) (OriginParameterRing W) : YAffineRing W →+* OriginParameterRing W) a) =
       yAugmentation W a := IsLocalization.Away.lift_eq _ _ _
 
 @[simp] theorem originParameterAugmentation_U :
@@ -95,9 +100,9 @@ theorem originParameterAugmentation_ker :
         exact Ideal.subset_span (by simp)
     have hri : originParameterMap W r ∈ I :=
       hgen (by rw [← yAugmentation_ker]; exact haug)
-    have hzi : z * algebraMap (YAffineRing W) (OriginParameterRing W)
+    have hzi : z * (algebraMap (YAffineRing W) (OriginParameterRing W) : YAffineRing W →+* OriginParameterRing W)
         (originParameterDenominator W ^ n) ∈ I := by rw [map_pow, hr]; exact hri
-    have hd : IsUnit (algebraMap (YAffineRing W) (OriginParameterRing W)
+    have hd : IsUnit ((algebraMap (YAffineRing W) (OriginParameterRing W) : YAffineRing W →+* OriginParameterRing W)
         (originParameterDenominator W ^ n)) := by
       rw [map_pow]
       exact (IsLocalization.Away.algebraMap_isUnit (originParameterDenominator W)).pow n

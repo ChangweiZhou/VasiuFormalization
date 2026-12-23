@@ -345,8 +345,8 @@ noncomputable def QuotientCompatibleCoordinates (i j : Chart)
       quotientRestrictLeft O π hπ R₀ R M₀ G Chart I h i j (x.1 + y.1) =
         quotientRestrictRight O π hπ R₀ R M₀ G Chart I h i j E (x.2 + y.2)
     simpa only [map_add] using! congrArg₂ (· + ·) hx hy
-  zero_mem' := by simp
-  one_mem' := by simp
+  zero_mem' := by simp <;> exact (map_zero _).trans (map_zero _).symm
+  one_mem' := by simp <;> exact (map_one _).trans (map_one _).symm
   neg_mem' := by
     intro x hx
     change
@@ -385,8 +385,8 @@ noncomputable def QuotientCompatibleCoordinatesOfReduced (i j : Chart)
         quotientRestrictRightOfReduced O π hπ R₀ R M₀ G Chart I h
           i j reduced thickening (x.2 + y.2)
     simpa only [map_add] using! congrArg₂ (· + ·) hx hy
-  zero_mem' := by simp
-  one_mem' := by simp
+  zero_mem' := by simp <;> exact (map_zero _).trans (map_zero _).symm
+  one_mem' := by simp <;> exact (map_one _).trans (map_one _).symm
   neg_mem' := by
     intro x hx
     change
