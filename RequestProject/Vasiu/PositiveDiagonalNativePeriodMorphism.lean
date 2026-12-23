@@ -17,6 +17,9 @@ local instance nativePeriodMorphismElliptic (J : HodgeDomain) : (model J).IsElli
 local instance nativePeriodMorphismIntegral (J : HodgeDomain) :
     IsIntegral (projectiveScheme (model J)) := projectiveScheme_isIntegral (model J)
 
+-- Lean v4.34: generating this structure's auxiliary definitions unfolds `projectiveScheme`
+-- of the period cubic and never finishes; keep it folded here.
+attribute [local irreducible] VasiuICM.WeierstrassCubic.projectiveScheme in
 structure PositiveDiagonalNativePeriodMorphism (J : HodgeDomain) (d : ℕ) (hd : 0 < d) where
   hom : projectiveScheme (model J) ⟶ projectiveScheme (model (positiveDiagonalPeriodHodge J d hd))
   over_base : hom ≫ structureMorphism (model (positiveDiagonalPeriodHodge J d hd)) = structureMorphism (model J)
