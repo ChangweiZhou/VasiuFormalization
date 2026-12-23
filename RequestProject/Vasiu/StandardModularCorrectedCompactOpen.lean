@@ -160,7 +160,7 @@ theorem correctedCompactOpen_isCompact
   have hK := toricTargetPrimeToPFiniteAdelicLevel_isCompactOpen p hp
     (ModularPrincipalLevelIndex.three p hp hp5)
   rw [correctedCompactOpen_coe]
-  exact hK.1.union (hK.1.image (continuous_mul_left deckLift))
+  exact hK.1.union (hK.1.image (continuous_const_mul deckLift))
 
 theorem correctedCompactOpen_isOpen
     (htop : @IsTopologicalGroup AmbientGroup toricTargetFiniteAdelePointTopology _) :
