@@ -2,6 +2,9 @@ import RequestProject.Vasiu.OrderedLaurentCompletedH0Kernel
 import RequestProject.Vasiu.ProjectiveFormalFreeNativeH0
 import RequestProject.Vasiu.CoefficientCompletionCochainFunctor
 
+-- Mathlib v4.34: unification in this file takes longer.
+set_option maxHeartbeats 3000000
+
 /-! Native free H0 completion comparison for N>1. The N=1 sole-chart case
 is separate; no augmented quotient or vanishing is substituted for H0. -/
 noncomputable section

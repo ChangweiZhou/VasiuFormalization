@@ -2,6 +2,9 @@ import RequestProject.Vasiu.OrderedLaurentCompletedTopQuotient
 import RequestProject.Vasiu.ProjectiveFormalFreeNativeTop
 import RequestProject.Vasiu.CoefficientCompletionCochainFunctor
 
+-- Mathlib v4.34: unification in this file takes longer.
+set_option maxHeartbeats 3000000
+
 /-! Canonical comparison for the actual POSITIVE top homology of a single
 ordered fixed-weight Laurent complex (N=q+2). This excludes N=1/H0 and does
 not assert a formal-functions theorem for arbitrary coherent coefficients. -/

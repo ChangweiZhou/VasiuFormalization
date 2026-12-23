@@ -2,6 +2,9 @@ import RequestProject.Vasiu.OrderedLaurentCompletedMiddleContraction
 import RequestProject.Vasiu.CoefficientCompletionCochainFunctor
 import RequestProject.Vasiu.OrderedLaurentWeightHomologyFinite
 
+-- Mathlib v4.34: unification in this file takes longer.
+set_option maxHeartbeats 3000000
+
 /-! Native positive middle homology of the actual completed ordered Laurent
 complex is zero, using its explicit completed insertion boundary witness. -/
 noncomputable section
