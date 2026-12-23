@@ -39,7 +39,7 @@ def originalPrescribedToThreePowerLimit :
       originalPrescribedDrinfeldLimitProjection R (originalThreePowerIndex R r) ≫
         originalToThreePowerStage R r := by
   simpa only [prescribedThreePowerLimitCone_projection, originalToThreePowerLimitCone,
-    NatTrans.ofOpSequence_app] using (prescribedThreePowerLimitCone_isLimit R).fac (originalToThreePowerLimitCone R) (op r)
+    NatTrans.ofOpSequence_app] using! (prescribedThreePowerLimitCone_isLimit R).fac (originalToThreePowerLimitCone R) (op r)
 
 @[reassoc] theorem originalPrescribedToThreePowerLimit_over :
     originalPrescribedToThreePowerLimit R ≫ prescribedThreePowerLimitBase R =
