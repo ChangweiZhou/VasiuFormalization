@@ -21,6 +21,8 @@ variable {ι : Type v} [Fintype ι] {U : ι → A.carrier.affineOpens}
   {R0 : Subalgebra ℤ R} {M : A.FiniteAffineFamilyPolynomialModelData U R0}
   {D : Subalgebra R0 R} (F : A.FiniteAffineRestrictionFunctorData M D)
 
+-- Mathlib v4.34: this declaration takes longer to elaborate.
+set_option maxHeartbeats 4000000 in
 theorem intersection_flattened_isPushout (E : Subalgebra D R) (i j k l : ι)
     (hji : (U j).1 ≤ (U i).1) (hki : (U k).1 ≤ (U i).1)
     (hlj : (U l).1 ≤ (U j).1) (hlk : (U l).1 ≤ (U k).1) :
