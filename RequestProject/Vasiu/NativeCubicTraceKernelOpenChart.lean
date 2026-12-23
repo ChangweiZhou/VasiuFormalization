@@ -14,6 +14,11 @@ variable {K R : Type u} [Field K] [CommRing R]
   (θ : YAffineRing V →+* R)
   (hj : j ≫ g = Spec.map (CommRingCat.ofHom θ) ≫ inputYChartInclusion V)
 
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
+
 /-- The canonical base change map from the literal local fiber to the global kernel. -/
 def nativeTraceLocalKernelToGlobal :
     pullback (Spec.map (CommRingCat.ofHom θ) ≫ inputYChartInclusion V) (yOriginSection V) ⟶

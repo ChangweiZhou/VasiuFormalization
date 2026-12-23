@@ -22,7 +22,8 @@ include hf hE hX hY in
 theorem traceOrigin_targetYEquation :
     (V.map b).toProjective.Equation ![u,1,v] := by
   apply (WeierstrassCurve.Projective.map_equation (W' := (V.map b).toProjective)
-    ![u,1,v] hf).mp
+    hf ![u,1,v]).mp
+  change ((V.map b).map f).toProjective.Equation (f ∘ ![u,1,v])
   rw [WeierstrassCurve.map_map]
   have hv : IsUnit (f v) := isUnit_iff_ne_zero.mpr (by
     intro hz

@@ -45,7 +45,7 @@ theorem drinfeldPointsEquivOfChange_first (P Q : MarkedPresentation A)
   subst Q
   simpa only [drinfeldPointsEquivOfChange, projectiveIsoOfChange,
     eqToIso_refl, Iso.trans_hom, Iso.refl_hom, Category.id_comp,
-    projectiveChangeIso] using
+    projectiveChangeIso] using!
       variableChangeDrinfeldPointsEquiv_fst P.curve C n x
 
 /-- This is the literal postcomposition on the second section. -/
@@ -58,7 +58,7 @@ theorem drinfeldPointsEquivOfChange_second (P Q : MarkedPresentation A)
   subst Q
   simpa only [drinfeldPointsEquivOfChange, projectiveIsoOfChange,
     eqToIso_refl, Iso.trans_hom, Iso.refl_hom, Category.id_comp,
-    projectiveChangeIso] using
+    projectiveChangeIso] using!
       variableChangeDrinfeldPointsEquiv_snd P.curve C n x
 
 /-- The constructed point comparison commutes with every scalar extension. -/

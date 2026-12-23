@@ -64,7 +64,8 @@ theorem nativeTraceOriginFinalGeneric_coordinates (d : ℕ)
   let invL := f (traceOriginInverse (traceOriginNeighborhoodU W s)
     (traceOriginNeighborhoodD W s) (traceOriginRemainderY W s P hr))
   have hfmap : ∀ r : OriginNeighborhoodRing W s,
-      f (algebraMap (OriginNeighborhoodRing W s) (NativeTraceOriginFinalRing W s P hr) r) = E r := by
+      f ((algebraMap (OriginNeighborhoodRing W s) (NativeTraceOriginFinalRing W s P hr) :
+        OriginNeighborhoodRing W s →+* NativeTraceOriginFinalRing W s P hr) r) = E r := by
     intro r
     exact nativeTraceOriginFinalGenericEvaluation_map W s P hr r
   have hfloc : ∀ r : OriginNeighborhoodRing W s,
@@ -76,7 +77,7 @@ theorem nativeTraceOriginFinalGeneric_coordinates (d : ℕ)
     have h := congrArg f (IsLocalization.Away.mul_invSelf
       (S := NativeTraceOriginFinalRing W s P hr) (nativeTraceOriginDenominator W s P hr))
     simpa only [map_mul,map_one,nativeTraceOriginDenominator,traceOriginDenominator,
-      hfmap,hfloc,map_add,map_mul,map_pow] using h
+      hfmap,hfloc,map_add,map_mul,map_pow] using! h
   have hU : f (nativeTraceOriginOutputU W s P hr d) =
       (d : (projectiveScheme W).functionField)*u*(D+u^2*A)*invL := by
     simp only [nativeTraceOriginOutputU,traceOriginOutputU,map_mul,
