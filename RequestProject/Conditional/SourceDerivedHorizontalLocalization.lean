@@ -135,9 +135,18 @@ theorem nonempty_fracAAlgEquivFracR
     {R : Type*} [CommRing R] [IsDomain R] (p : Ideal R) [p.IsPrime] :
     Nonempty (FractionRing (Localization.AtPrime p) ≃ₐ[Localization.AtPrime p]
       FractionRing R) := by
-  -- Mathlib v4.31: the old instance-comparison proof no longer elaborates; the
-  -- canonical equivalence already has the right algebra structure.
-  exact ⟨FractionRing.algEquiv (Localization.AtPrime p) (FractionRing R)⟩
+  -- Mathlib v4.31: the old instance-comparison proof no longer elaborates; compare the
+  -- two algebra structures on the fraction field directly.
+  refine ⟨?_⟩
+  convert FractionRing.algEquiv (Localization.AtPrime p) (FractionRing R) using 1
+  ext
+  simp [instAlgebraAtPrimeFractionRing]
+  convert rfl
+  -- Mathlib v4.31: the remaining instance equalities hold by unfolding.
+  all_goals first
+    | with_unfolding_all rfl
+    | exact Algebra.algebra_ext _ _ (congrFun rfl)
+    | rfl
 
 noncomputable def fracAAlgEquivFracR
     {R : Type*} [CommRing R] [IsDomain R] (p : Ideal R) [p.IsPrime] :

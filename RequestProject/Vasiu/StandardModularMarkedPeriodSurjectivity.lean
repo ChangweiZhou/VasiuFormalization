@@ -2,6 +2,12 @@ import RequestProject.Vasiu.StandardModularPeriodMarkingRecovery
 import RequestProject.Vasiu.StandardModularPeriodClassifierEquivariance
 import RequestProject.Vasiu.LatticeJSurjectivity
 import RequestProject.Vasiu.StandardModularPeriodCoordinate
+
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
 namespace VasiuICM.StandardModularPeriodUniformization
 open ModularCurveShimura StandardModularPeriodWeierstrass
 open StandardModularPeriodCoordinate StandardModularEllipticLattice
