@@ -10,7 +10,7 @@ attribute [local instance] MvPolynomial.gradedAlgebra
 theorem homogeneousCoordinateAwayEvaluation_constant
     {R : Type u} {B : Type v} [CommRing R] [CommRing B]
     (ρ : R →+* B) (a : Fin 3 → B) (j : Fin 3) (ha : IsUnit (a j)) (r : R) :
-    homogeneousCoordinateAwayEvaluation ρ a j ha (homogeneousCoordinateAwayConstants j r) = ρ r := by
+    homogeneousCoordinateAwayEvaluation ρ a j ha (homogeneousCoordinateAwayConstants (R := R) j r) = ρ r := by
   have hC : homogeneousCoordinateAwayConstants (R := R) j r =
       Away.mk (MvPolynomial.homogeneousSubmodule (Fin 3) R)
         (MvPolynomial.isHomogeneous_X R j) 0 (MvPolynomial.C r)
@@ -36,18 +36,18 @@ def filteredCubicInfinityCoefficientMap (S : Scheme.{u})
 theorem filteredCubicInfinityCoefficientMap_constant (S : Scheme.{u})
     (a1 a2 a3 a4 a6 r : Γ(S,⊤)) :
     filteredCubicInfinityCoefficientMap S a1 a2 a3 a4 a6
-      (homogeneousCubicChartConstants (R := R) _ _ 2 r) = r := by
+      (homogeneousCubicChartConstants (R := Γ(S,⊤)) _ _ 2 r) = r := by
   have hh := ConcreteCategory.congr_hom
     (homogeneousCoordinatesToCubicChart_appTop S (RingHom.id _) ![0,0,1] 2
       (by simpa using! (isUnit_one : IsUnit (1 : Γ(S,⊤))))
       (filteredWeierstrassCubic a1 a2 a3 a4 a6)
       (filteredWeierstrassCubic_homogeneous a1 a2 a3 a4 a6)
       (filteredCubic_infinity_eval_zero a1 a2 a3 a4 a6))
-    (homogeneousCubicChartConstants (R := R) _ _ 2 r)
+    (homogeneousCubicChartConstants (R := Γ(S,⊤)) _ _ 2 r)
   refine hh.trans ?_
-  change homogeneousCoordinateAwayEvaluation (RingHom.id _) ![0,0,1] 2
+  change homogeneousCoordinateAwayEvaluation (RingHom.id Γ(S,⊤)) ![0,0,1] 2
     (by change IsUnit (1 : Γ(S,⊤)); exact isUnit_one)
-    (homogeneousCoordinateAwayConstants 2 r) = r
+    (homogeneousCoordinateAwayConstants (R := Γ(S,⊤)) 2 r) = r
   exact homogeneousCoordinateAwayEvaluation_constant _ _ _ _ r
 
 theorem filteredCubicInfinityCoefficientMap_coordinate (S : Scheme.{u})
