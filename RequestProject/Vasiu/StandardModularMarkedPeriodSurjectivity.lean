@@ -3,6 +3,10 @@ import RequestProject.Vasiu.StandardModularPeriodClassifierEquivariance
 import RequestProject.Vasiu.LatticeJSurjectivity
 import RequestProject.Vasiu.StandardModularPeriodCoordinate
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 -- Mathlib v4.31: instance search on adic completions of Q is slower.
 set_option synthInstance.maxHeartbeats 400000
 
