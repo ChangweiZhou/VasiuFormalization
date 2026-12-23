@@ -2,6 +2,9 @@ import RequestProject.Vasiu.OrderedLaurentH0CompletionInclusion
 import RequestProject.Vasiu.FirstZeroHomologyNaturalTransformation
 import RequestProject.Vasiu.CoefficientTensorCompletionExact
 
+-- Mathlib v4.34: unification in this file takes longer.
+set_option maxHeartbeats 3000000
+
 /-! The ACTUAL H0 map of tensor-to-completion equals the canonical free H0
 completion comparison after the native exact-tensor homology isomorphism.
 The N>1 and N=1 cases retain their distinct genuine constructions. -/
