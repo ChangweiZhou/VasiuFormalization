@@ -43,6 +43,8 @@ theorem rootsUnityNativeSheafPower_comp_inclusion (m n : ℕ) [NeZero m] [NeZero
   have hi : F.map (𝟙 G.X) = 𝟙 (F.obj G.X) := F.map_id G.X
   exact hp.trans (congrArg (fun z : F.obj G.X ⟶ F.obj G.X => z ^ m) hi)
 
+-- Mathlib v4.34: this declaration takes longer to elaborate.
+set_option maxHeartbeats 1600000 in
 /-- The actual finite inclusion is a pullback of native power against the native identity section. -/
 theorem rootsUnityNativePowerKernel_isPullback (m n : ℕ) [NeZero m] [NeZero n] :
     IsPullback
