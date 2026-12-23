@@ -1,5 +1,8 @@
 import RequestProject.Vasiu.StandardModularFullLevelReduction
 import Mathlib.Algebra.Module.Lattice
+
+-- Mathlib Dec 2026: the old `Submodule.IsLattice` (finitely generated and spanning) is now
+-- `Submodule.IsFullLattice`; the statements below use it to keep their meaning.
 import Mathlib.LinearAlgebra.Dimension.Free
 import Mathlib.LinearAlgebra.Matrix.ToLin
 
@@ -85,10 +88,11 @@ theorem rationalIntegerVectorSubmodule_eq_span :
     exact integerBasisVector_mem i
 
 instance rationalIntegerVectorSubmodule_isLattice :
-    Submodule.IsLattice ℚ rationalIntegerVectorSubmodule where
+    Submodule.IsFullLattice ℚ rationalIntegerVectorSubmodule where
   fg := by
     rw [rationalIntegerVectorSubmodule_eq_span]
     exact Submodule.fg_span (Set.finite_range integerBasisVector)
+  linearIndepOn _ _ := (LinearIndependent.iff_fractionRing ℤ ℚ).mp
   span_eq_top := by
     apply top_unique
     intro x hx
@@ -120,10 +124,11 @@ theorem scaledRationalIntegerVectorSubmodule_finite (q : ℚˣ) :
     (unitScalarLinearMap q)
 
 instance scaledRationalIntegerVectorSubmodule_isLattice (q : ℚˣ) :
-    Submodule.IsLattice ℚ (scaledRationalIntegerVectorSubmodule q) where
+    Submodule.IsFullLattice ℚ (scaledRationalIntegerVectorSubmodule q) where
   fg := by
     rw [← Module.Finite.iff_fg]
     exact scaledRationalIntegerVectorSubmodule_finite q
+  linearIndepOn _ _ := (LinearIndependent.iff_fractionRing ℤ ℚ).mp
   span_eq_top := by
     apply top_unique
     intro x hx
@@ -435,7 +440,7 @@ theorem rationalAdelicLattice_le_scaledInteger
 
 theorem rationalAdelicLattice_isLattice
     (g : FiniteAdeleMatrixGL2) :
-    Submodule.IsLattice ℚ (rationalAdelicLattice g) := by
+    Submodule.IsFullLattice ℚ (rationalAdelicLattice g) := by
   obtain ⟨n, m, hn, hm, hgn, hmg⟩ :=
     exists_two_sided_matrix_denominators g
   have hmg' : ∀ i j : Fin 2,
@@ -446,7 +451,7 @@ theorem rationalAdelicLattice_isLattice
     simpa only [Matrix.GeneralLinearGroup.coe_inv] using! hmg i j
   have hupper := rationalAdelicLattice_le_scaledInteger g n hn hgn
   have hlower := scaledInteger_le_rationalAdelicLattice g m hm hmg'
-  constructor
+  refine ⟨Submodule.IsLattice.of_fg ℚ ?_, ?_⟩
   · rw [← Module.Finite.iff_fg]
     letI : Module.Finite ℤ
         (scaledRationalIntegerVectorSubmodule
@@ -468,7 +473,7 @@ an integral inverse; that is deliberately kept separate below. -/
 
 noncomputable def rationalAdelicLatticeBasis (g : FiniteAdeleMatrixGL2) :
     Module.Basis (Fin 2) ℤ (rationalAdelicLattice g) := by
-  letI : Submodule.IsLattice ℚ (rationalAdelicLattice g) :=
+  letI : Submodule.IsFullLattice ℚ (rationalAdelicLattice g) :=
     rationalAdelicLattice_isLattice g
   letI : Module.Free ℤ (rationalAdelicLattice g) := inferInstance
   letI : Module.Finite ℤ (rationalAdelicLattice g) := inferInstance
@@ -478,7 +483,7 @@ noncomputable def rationalAdelicLatticeBasis (g : FiniteAdeleMatrixGL2) :
 
 noncomputable def rationalAdelicLatticeQBasis (g : FiniteAdeleMatrixGL2) :
     Module.Basis (Fin 2) ℚ RationalVector := by
-  letI : Submodule.IsLattice ℚ (rationalAdelicLattice g) :=
+  letI : Submodule.IsFullLattice ℚ (rationalAdelicLattice g) :=
     rationalAdelicLattice_isLattice g
   exact (rationalAdelicLatticeBasis g).extendOfIsLattice ℚ
 
@@ -486,7 +491,7 @@ noncomputable def rationalAdelicLatticeQBasis (g : FiniteAdeleMatrixGL2) :
     (g : FiniteAdeleMatrixGL2) (j : Fin 2) :
     rationalAdelicLatticeQBasis g j =
       (rationalAdelicLatticeBasis g j).val := by
-  letI : Submodule.IsLattice ℚ (rationalAdelicLattice g) :=
+  letI : Submodule.IsFullLattice ℚ (rationalAdelicLattice g) :=
     rationalAdelicLattice_isLattice g
   exact Module.Basis.extendOfIsLattice_apply ℚ
     (rationalAdelicLatticeBasis g) j

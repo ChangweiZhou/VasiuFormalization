@@ -226,7 +226,9 @@ noncomputable def IsLattice.rationalBasis
     (L : Submodule (IntLocalizedAt p hp) S.W)
     (hL : S.IsLattice L) :
     Module.Basis (Fin (Module.finrank (IntLocalizedAt p hp) L)) ℚ S.W := by
-  letI : Submodule.IsLattice ℚ L := ⟨hL.fg, hL.spans⟩
+  -- Mathlib Dec 2026: a spanning lattice is now `Submodule.IsFullLattice`.
+  letI : Submodule.IsFullLattice ℚ L :=
+    { toIsLattice := Submodule.IsLattice.of_fg ℚ hL.fg, span_eq_top := hL.spans }
   exact (hL.finBasis S L).extendOfIsLattice ℚ
 
 /-- A lattice has the same finite rank over `ℤ_(p)` as its ambient rational
@@ -237,10 +239,10 @@ theorem IsLattice.finrank_eq
     (L : Submodule (IntLocalizedAt p hp) S.W)
     (hL : S.IsLattice L) :
     Module.finrank (IntLocalizedAt p hp) L = Module.finrank ℚ S.W := by
-  letI : Submodule.IsLattice ℚ L := ⟨hL.fg, hL.spans⟩
-  have hr := Submodule.IsLattice.rank' ℚ L
-  rw [← Module.finrank_eq_rank, ← Module.finrank_eq_rank] at hr
-  exact_mod_cast hr
+  -- Mathlib Dec 2026: a spanning lattice is now `Submodule.IsFullLattice`.
+  letI : Submodule.IsFullLattice ℚ L :=
+    { toIsLattice := Submodule.IsLattice.of_fg ℚ hL.fg, span_eq_top := hL.spans }
+  exact Submodule.IsFullLattice.finrank_eq (K := ℚ) (M := L)
 
 /-- **Condition (1) of Vasiu §5.8.3**: `ψ` induces a *perfect* form
 `L ⊗ L → ℤ_(p)`.

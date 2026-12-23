@@ -174,12 +174,16 @@ theorem ringOfIntegers_localizationAwayDiscriminant_finite_etale
       Submonoid.powers (algebraMap ℤ O d) := by
     simp [Algebra.algebraMapSubmonoid]
   letI : IsLocalization (Submonoid.powers (algebraMap ℤ O d)) B := hM ▸ inferInstance
-  let e : B ≃ₐ[ℤ] Localization.Away (algebraMap ℤ O d) :=
-    (IsLocalization.algEquiv (Submonoid.powers (algebraMap ℤ O d)) B _).restrictScalars ℤ
-  letI : Algebra.Etale ℤ (Localization.Away (algebraMap ℤ O d)) :=
-    ringOfIntegers_localizationAwayDiscriminant_etale F
-  letI : Algebra.FormallyEtale ℤ B :=
-    (Algebra.Etale.of_equiv e.symm).formallyEtale
+  -- Mathlib Dec 2026: `B` is literally `Localization.Away (algebraMap ℤ O d)` after `hM`, so
+  -- transport the étale instance along that equality (an algebra equivalence restricted to `ℤ`
+  -- now carries a different `ℤ`-action than the synthesized one).
+  letI : Algebra.FormallyEtale ℤ B := by
+    have h : Algebra.Etale ℤ (Localization (Submonoid.powers (algebraMap ℤ O d))) :=
+      ringOfIntegers_localizationAwayDiscriminant_etale F
+    have h2 : Algebra.Etale ℤ B := by
+      change Algebra.Etale ℤ (Localization (Algebra.algebraMapSubmonoid O (Submonoid.powers d)))
+      rw [hM]; exact h
+    exact h2.formallyEtale
   exact
     ⟨⟨Algebra.FormallyEtale.localization_base (Submonoid.powers d), inferInstance⟩,
       inferInstance⟩
