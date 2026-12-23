@@ -23,7 +23,7 @@ theorem exists_orderedLaurent_finiteSupport_realization
     partialLaurentCoefficient R (tupleCoordinateSet (orderedLaurentTuple N m S)) e (s S)
   let c := fun e => orderedLaurentAlternatingExtension R N m (a e)
   let T : Finset (Fin N → ℤ) := Finset.univ.biUnion (fun S : OrderedLaurentIndex N m =>
-    (partialLaurentFullMap R (tupleCoordinateSet (orderedLaurentTuple N m S)) (s S)).support)
+    (partialLaurentFullMap R (tupleCoordinateSet (orderedLaurentTuple N m S)) (s S)).coeff.support)
   have hfinite (e : Fin N → ℤ) (v : Fin m → Fin N)
       (hne : alternatingTupleEval (c e) v ≠ 0) : e ∈ T := by
     by_contra he
@@ -55,7 +55,8 @@ theorem exists_orderedLaurent_finiteSupport_realization
       intro ha
       exact he ⟨⟨e,(partialLaurentExponent_tuple_iff v e).mpr ha⟩,rfl⟩
     obtain ⟨p,hp⟩ := ht
-    exact ⟨p,fun e => congrArg (fun z : (Fin N → ℤ) →₀ R => z e) hp⟩
+    -- Mathlib v4.34: Laurent rings are a structure; build one from its coefficients.
+    exact ⟨AddMonoidAlgebra.ofCoeff p,fun e => congrArg (fun z : (Fin N → ℤ) →₀ R => z e) hp⟩
   choose b hb using hv
   refine ⟨b,?_,fun e v => hb v e⟩
   intro S
