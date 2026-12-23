@@ -4,6 +4,10 @@ import RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.AlgebraicGeometry.Pullbacks
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 -- Mathlib v4.31: instance search on these stage tensor products is slower.
 set_option synthInstance.maxHeartbeats 400000
 
@@ -103,6 +107,8 @@ theorem originalCoefficientGenericFiberIso_inv_over :
     (nonZeroDivisors ((basePrime p hp).localRing)) (originalGenericBaseRatEquiv p hp)
 
 
+-- Mathlib v4.34: this proof needs the old project-wide transparency setting.
+set_option backward.isDefEq.respectTransparency false in
 theorem originalCoefficientGenericFiberIso_hom_over :
     (originalCoefficientGenericFiberIso p hp).hom ≫
       fixedGenericStructureMorphism p hp =

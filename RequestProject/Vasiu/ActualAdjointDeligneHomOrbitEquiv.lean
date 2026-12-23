@@ -3,10 +3,6 @@ import RequestProject.Vasiu.DeligneConjugatedHomIndependence
 import RequestProject.Vasiu.AffineGroupInnerHomNaturality
 import RequestProject.Vasiu.AdjointExplicitFieldPointLift
 
--- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
--- here runs away; this file uses the Lean default.
-set_option backward.isDefEq.respectTransparency true
-
 /-! Surjectivity onto the full actual Deligne-Hom conjugacy orbit uses
 universal-algebra independence, not merely the faithful 1+i evaluation. -/
 noncomputable section
