@@ -2,6 +2,10 @@ import RequestProject.Vasiu.StandardModularIntegralUniversalCurve
 import RequestProject.Vasiu.StandardModularLevelNineStructure
 import RequestProject.Foundations.CubeRootExtension
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-!
 # The explicit cover `Y(9) → Y(3)` over the integral level-three model
 
@@ -37,7 +41,7 @@ noncomputable section
 
 set_option synthInstance.maxHeartbeats 400000
 -- Mathlib v4.34: these proofs need more room again.
-set_option maxHeartbeats 6400000
+set_option maxHeartbeats 1600000
 set_option linter.unusedSectionVars false
 
 attribute [local instance] MvPolynomial.algebraMvPolynomial
@@ -424,6 +428,8 @@ theorem fibre_levelNine (ψ : LevelNine R →+* F) :
   ⟨(rootsP R ψ).three_nsmul, (rootsQ R ψ).three_nsmul,
     (fieldParams R (ψ.comp ι)).levelNine_indep _ _⟩
 
+-- Mathlib v4.34: this proof needs the project-wide transparency setting.
+set_option backward.isDefEq.respectTransparency false in
 /-- **Every choice of cube roots over a field-valued point `φ` of `Y(3)` is realised by a
 point of `Y(9)` over `φ`.** -/
 theorem exists_point (φ : A →+* F) (r : (fieldParams R φ).PRoots)
