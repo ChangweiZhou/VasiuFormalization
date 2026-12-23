@@ -715,6 +715,11 @@ abbrev MatrixPolynomialQ (R : Type u) [CommRing R] :=
 abbrev MatrixFractionQ (R : Type u) [CommRing R] [IsDomain R] :=
   FractionRing (MatrixPolynomialQ R)
 
+-- Mathlib v4.34: instance search for this no longer finishes, so give it directly.
+instance matrixFractionQ_faithfulSMul : FaithfulSMul (MatrixPolynomialQ R) (MatrixFractionQ R) :=
+  (faithfulSMul_iff_algebraMap_injective _ _).mpr
+    (IsFractionRing.injective (MatrixPolynomialQ R) (MatrixFractionQ R))
+
 noncomputable def matrixVariable (i j : Fin 2) : MatrixFractionQ R :=
   algebraMap (MatrixPolynomialQ R) (MatrixFractionQ R) (MvPolynomial.X (i, j))
 
@@ -730,18 +735,22 @@ noncomputable def determinantFraction : MatrixFractionQ R :=
   algebraMap (MatrixPolynomialQ R) (MatrixFractionQ R)
     (GeneralLinearCoordinate.universalDeterminant (Fin 2) R)
 
+-- Mathlib v4.34: `simp` now looks for `FaithfulSMul` here; argue through injectivity directly.
 theorem determinantFraction_ne_zero :
-    determinantFraction (R := R) ≠ (0 : MatrixFractionQ R) :=
-  by
-    simpa [determinantFraction] using!
-      (IsFractionRing.injective (MatrixPolynomialQ R) (MatrixFractionQ R)).ne
-        universalDeterminant_ne_zero
+    determinantFraction (R := R) ≠ (0 : MatrixFractionQ R) := by
+  intro h
+  apply universalDeterminant_ne_zero (R := R)
+  apply IsFractionRing.injective (MatrixPolynomialQ R) (MatrixFractionQ R)
+  rw [map_zero]
+  exact h
 
 theorem matrixVariable_zero_zero_ne_zero :
     matrixVariable (R := R) 0 0 ≠ (0 : MatrixFractionQ R) := by
-  simpa [matrixVariable] using!
-    (IsFractionRing.injective (MatrixPolynomialQ R) (MatrixFractionQ R)).ne
-      (MvPolynomial.X_ne_zero (R := R) (0, 0))
+  intro h
+  apply MvPolynomial.X_ne_zero (R := R) ((0 : Fin 2), (0 : Fin 2))
+  apply IsFractionRing.injective (MatrixPolynomialQ R) (MatrixFractionQ R)
+  rw [map_zero]
+  exact h
 
 noncomputable def firstDiagonalUnit : (MatrixFractionQ R)ˣ :=
   Units.mk0 (matrixVariable 0 0) matrixVariable_zero_zero_ne_zero
@@ -793,8 +802,9 @@ noncomputable def coordinateToFraction :
     (f := IsScalarTower.toAlgHom R (MatrixPolynomialQ R) (MatrixFractionQ R))
     (fun y => by
       rcases y with ⟨_, n, rfl⟩
-      simpa [determinantFraction] using!
-        (isUnit_iff_ne_zero.mpr (determinantFraction_ne_zero (R := R))).pow n)
+      have h := (isUnit_iff_ne_zero.mpr (determinantFraction_ne_zero (R := R))).pow n
+      rw [determinantFraction, ← map_pow] at h
+      exact h)
 
 @[simp]
 theorem coordinateToFraction_algebraMap (p : MatrixPolynomialQ R) :
