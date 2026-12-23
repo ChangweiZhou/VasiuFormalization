@@ -57,7 +57,7 @@ theorem identityDivisor_offIdentity_native_coordinates
       Hom.app (A.identityDivisorOrderMap (show 2 ≤ 3 by decide)) W
         ((A.identityDivisorModule 2).presheaf.map (homOfLE le_top).op x) := by
     simpa only [s,identityDivisorOrderThreeSections,if_neg (by decide : (1 : Fin 3) ≠ 0),
-      if_pos rfl] using A.identityDivisorBaseOrderMap_restrict (show 2 ≤ 3 by decide) x W
+      if_pos rfl] using! A.identityDivisorBaseOrderMap_restrict (show 2 ≤ 3 by decide) x W
   funext i
   fin_cases i
   · change framedThreeSectionCoordinates (A.identityDivisorModule 3) s W (η 3) (hη 3) 0 =
