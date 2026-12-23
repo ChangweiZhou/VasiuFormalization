@@ -31,7 +31,8 @@ lemma anthropic_isPullback_iterated
       (pullback.snd (pullback.snd f g) (h ≫ pullback.snd i g))
       (pullback.snd f i) (h ≫ pullback.fst i g) := by
   apply IsPullback.of_right (h₁₂ := pullback.fst f i) (v₁₃ := f) (h₂₂ := i) ?_
-    (by simp) (IsPullback.of_hasPullback f i)
+    (by first | simp | (rw [pullback.map]; exact pullback.lift_snd _ _ _) | (unfold pullback.map; exact pullback.lift_snd _ _ _))
+    (IsPullback.of_hasPullback f i)
   simpa only [pullback.map, pullback.lift_fst, Category.comp_id, Category.assoc, pullback.condition] using!
     (IsPullback.of_hasPullback (pullback.snd f g) (h ≫ pullback.snd i g)).paste_horiz
       (IsPullback.of_hasPullback f g)
@@ -163,7 +164,7 @@ lemma Scheme.Hom.finrank_eq_one_of_isIso (f : X ⟶ Y) [IsIso f] : finrank f = 1
   rw [← finrank_pullback_snd, ← Category.comp_id (pullback.snd f g), finrank_comp_left_of_isIso,
     ← Spec.map_id, finrank_SpecMap_eq_finrank, CommRingCat.hom_id, Pi.one_apply,
     ← Algebra.algebraMap_self, RingHom.finrank_algebraMap]
-  · simp
+  · first | exact congrFun Module.rankAtStalk_self y | simp
   · exact RingHom.Finite.id R
   · exact RingHom.Flat.id ↑R
 
