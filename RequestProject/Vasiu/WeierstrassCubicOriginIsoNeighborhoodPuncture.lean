@@ -52,6 +52,8 @@ theorem originIsoPuncturedMap_comp (s : OriginParameterRing W)
       (originNeighborhoodPuncture W s).comp f :=
   RingHom.ext (originIsoPuncturedMap_map W W' s f a ha)
 
+-- Mathlib v4.34: these `Spec.map` rewrites take longer to elaborate.
+set_option maxHeartbeats 1000000 in
 @[reassoc] theorem originIsoPuncturedMap_spec_parameter (s : OriginParameterRing W)
     (f : OriginParameterRing W' →+* OriginNeighborhoodRing W s)
     (a : (OriginNeighborhoodRing W s)ˣ)
