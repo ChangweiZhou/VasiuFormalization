@@ -1,6 +1,10 @@
 import RequestProject.Vasiu.StandardModularFineLevelThreeComponentCurve
 import RequestProject.Verified.PlaneConicKernel
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-!
 # The fine level-three modular base is irreducible over `ℚ`
 
