@@ -21,18 +21,19 @@ def partialLaurentFullCoordinateMap (J : Finset (Fin N)) (hJ : J = Finset.univ) 
 
 theorem partialLaurentFullCoordinateMap_coefficient (J : Finset (Fin N)) (hJ : J = Finset.univ)
     (p : AddMonoidAlgebra R (Fin N → ℤ)) (e : Fin N → ℤ) :
-    partialLaurentCoefficient R J e (partialLaurentFullCoordinateMap R J hJ p) = p e := by
+    -- Mathlib v4.34: Laurent rings are a structure; read coefficients through `.coeff`.
+    partialLaurentCoefficient R J e (partialLaurentFullCoordinateMap R J hJ p) = p.coeff e := by
   have he : e = (partialLaurentAllExponent J hJ e).val := rfl
   rw [he,partialLaurentCoefficient_admissible]
-  apply Finsupp.mapDomain_apply
-  intro a b h
-  exact congrArg Subtype.val h
+  exact Finsupp.mapDomain_apply_of_injective (fun a b h => congrArg Subtype.val h) p.coeff e
 
 theorem partialLaurentFullCoordinateMap_weight (J : Finset (Fin N)) (hJ : J = Finset.univ)
     (n : ℤ) (p : (Fin N → ℤ) →₀ R) (hp : ∀ e ∈ p.support, (∑ i, e i) = n) :
-    partialLaurentFullCoordinateMap R J hJ p ∈ partialLaurentWeightComponent N J R n := by
+    partialLaurentFullCoordinateMap R J hJ (AddMonoidAlgebra.ofCoeff p) ∈
+      partialLaurentWeightComponent N J R n := by
   intro e he
-  have hne : partialLaurentCoefficient R J e.val (partialLaurentFullCoordinateMap R J hJ p) ≠ 0 := by
+  have hne : partialLaurentCoefficient R J e.val
+      (partialLaurentFullCoordinateMap R J hJ (AddMonoidAlgebra.ofCoeff p)) ≠ 0 := by
     rw [partialLaurentCoefficient_admissible]
     exact Finsupp.mem_support_iff.mp he
   rw [partialLaurentFullCoordinateMap_coefficient] at hne

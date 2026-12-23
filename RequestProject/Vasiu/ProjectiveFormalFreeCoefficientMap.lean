@@ -18,8 +18,9 @@ def partialLaurentCoefficientRingMap (J : Finset (Fin N)) :
 @[simp] theorem partialLaurentCoefficientRingMap_apply
     (J : Finset (Fin N)) (p : PartialLaurentRing N J R)
     (e : partialLaurentExponent N J) :
-    partialLaurentCoefficientRingMap φ J p e = φ (p e) :=
-  AddMonoidAlgebra.mapRingHom_apply φ p e
+    -- Mathlib v4.34: Laurent rings are a structure; read coefficients through `.coeff`.
+    (partialLaurentCoefficientRingMap φ J p).coeff e = φ (p.coeff e) :=
+  AddMonoidAlgebra.coeff_mapRingHom φ p e
 
 theorem partialLaurentCoefficientRingMap_restriction {J K : Finset (Fin N)}
     (hJK : J ⊆ K) (p : PartialLaurentRing N J R) :

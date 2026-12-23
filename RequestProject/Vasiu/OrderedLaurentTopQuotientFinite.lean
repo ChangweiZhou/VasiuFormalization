@@ -10,9 +10,10 @@ variable (R : Type u) [CommRing R] (m : ℕ) (n : ℤ)
 
 def orderedLaurentTopGenerator : negativeLaurentWeightModule R (m+1) n →ₗ[R]
     OrderedLaurentWeightTerm R (m+1) (m+1) n where
+  -- Mathlib v4.34: Laurent rings are a structure; build one from the coefficients `a.val`.
   toFun a S := ⟨alternatingTupleEval (Pi.basisFun R (Fin (m+1))).det
       (orderedLaurentTuple (m+1) (m+1) S) •
-      partialLaurentFullCoordinateMap R _ (orderedLaurentTopCoordinateSet S) a.val,
+      partialLaurentFullCoordinateMap R _ (orderedLaurentTopCoordinateSet S) (AddMonoidAlgebra.ofCoeff a.val),
     Submodule.smul_mem _ _ (partialLaurentFullCoordinateMap_weight R _ _ n a.val
       (fun e he => (a.property he).2))⟩
   map_add' a b := by
@@ -24,10 +25,10 @@ def orderedLaurentTopGenerator : negativeLaurentWeightModule R (m+1) n →ₗ[R]
     apply Subtype.ext
     change alternatingTupleEval (Pi.basisFun R (Fin (m+1))).det
       (orderedLaurentTuple (m+1) (m+1) S) •
-      partialLaurentFullCoordinateMap R _ (orderedLaurentTopCoordinateSet S) (r • a.val) =
+      partialLaurentFullCoordinateMap R _ (orderedLaurentTopCoordinateSet S) (AddMonoidAlgebra.ofCoeff (r • a.val)) =
       r • (alternatingTupleEval (Pi.basisFun R (Fin (m+1))).det
         (orderedLaurentTuple (m+1) (m+1) S) •
-        partialLaurentFullCoordinateMap R _ (orderedLaurentTopCoordinateSet S) a.val)
+        partialLaurentFullCoordinateMap R _ (orderedLaurentTopCoordinateSet S) (AddMonoidAlgebra.ofCoeff a.val))
     rw [map_smul]
     exact smul_comm _ _ _
 
@@ -41,7 +42,7 @@ theorem orderedLaurentTopGenerator_coefficient
   change partialLaurentCoefficientLinear R (orderedLaurentCoordinateSet S) e
     (alternatingTupleEval (Pi.basisFun R (Fin (m+1))).det
       (orderedLaurentTuple (m+1) (m+1) S) •
-      partialLaurentFullCoordinateMap R _ (orderedLaurentTopCoordinateSet S) a.val) = _
+      partialLaurentFullCoordinateMap R _ (orderedLaurentTopCoordinateSet S) (AddMonoidAlgebra.ofCoeff a.val)) = _
   rw [map_smul,partialLaurentCoefficientLinear_apply,partialLaurentFullCoordinateMap_coefficient]
   exact mul_comm _ _
 
