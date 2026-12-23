@@ -37,6 +37,11 @@ universe u v w
 
 open FamilyIdealQuotientEqualizer
 
+-- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
+-- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
+attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
+
+
 set_option maxHeartbeats 1000000
 set_option synthInstance.maxHeartbeats 800000
 
@@ -251,6 +256,7 @@ theorem nativeRightTripleComparisonAdd_tmul (i : ι) (t : R ⧸ I i)
             chartScalarEvaluation_apply,
             LinearMap.toAddMonoidHom_coe, LinearMap.coe_comp, Function.comp_apply,
             LinearEquiv.coe_coe, distribBaseChange_tmul_tmul,
+            TensorProduct.AlgebraTensorModule.distribBaseChange_tmul,
             TensorProduct.congr_tmul, LinearEquiv.refl_apply,
             TensorProduct.map_tmul, AlgHom.toLinearMap_apply,
             chartComparison_tmul, map_one, one_mul]
