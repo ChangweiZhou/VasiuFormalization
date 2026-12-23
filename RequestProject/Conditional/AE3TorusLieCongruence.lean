@@ -130,7 +130,8 @@ theorem projectorKernel_commutator_mem_nextLayer_of_invariance
   constructor
   · have hA := I.displacement_mem_Lie x hx
     have hPi := I.projected_commutator_mem_Lie x hx
-    convert D.Lie.sub_mem hA hPi using 1 <;> first | noncomm_ring | abel | rfl
+    convert D.Lie.sub_mem hA hPi using 1 <;>
+      first | (noncomm_ring; done) | (noncomm_ring; exact Iff.rfl) | (noncomm_ring; simp only [SetLike.mem_coe]) | abel | rfl | exact Iff.rfl
   · exact I.kernel_commutator_mem_kernel x hx
 
 /-- Exact smooth square-zero lifting theorem, indexed by the actual smooth

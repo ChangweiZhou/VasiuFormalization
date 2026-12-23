@@ -17,6 +17,7 @@ theorem exists_prime_over_specialization
     (hq : q.comap (algebraMap A B) = p) :
     ∃ q' : Ideal B, q ≤ q' ∧ q'.IsPrime ∧
       q'.comap (algebraMap A B) = r := by
-  exact Ideal.exists_ideal_over_prime_of_isIntegral_of_isPrime r q (hq ▸ hpr)
+  exact Ideal.exists_ideal_over_prime_of_isIntegral_of_isPrime r q
+    (by change q.comap (algebraMap A B) ≤ r; rw [hq]; exact hpr)
 
 end VasiuICM.Verified

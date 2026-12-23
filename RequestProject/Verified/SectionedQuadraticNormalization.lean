@@ -126,7 +126,8 @@ theorem quadratic_squareclass_normalForm
     (hram : ∀ q : R, Prime q → ¬ Associated q π → Even (multiplicity q z)) :
     ∃ (u : Rˣ) (s : R), z = u * s ^ 2 ∨ z = π * u * s ^ 2 := by
   classical
-  letI : NormalizationMonoid R := UniqueFactorizationMonoid.normalizationMonoid
+  letI : NormalizationMonoid R :=
+    UniqueFactorizationMonoid.normalizationMonoid.toNormalizationMonoid
   set nf := UniqueFactorizationMonoid.normalizedFactors z
   have hsplit : nf.filter (fun x => Associated x π) + nf.filter (fun x => ¬ Associated x π) = nf :=
     Multiset.filter_add_not _ nf

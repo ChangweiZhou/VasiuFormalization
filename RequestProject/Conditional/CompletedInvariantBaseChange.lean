@@ -89,7 +89,7 @@ theorem isInvariant_baseChange_of_card_isUnit [Fintype Q]
       have h_sum : ∑ q : Q, completedAdjacentAction (A := A) (R := R) ρ q x = (Fintype.card Q : R) • x := by
         convert Finset.sum_const x;
         · exact hx _;
-        · ext; simp +decide [ Algebra.smul_def ] ;
+        · first | (ext; simp +decide [ Algebra.smul_def ]) | (rw [Finset.card_univ, Nat.cast_smul_eq_nsmul]) | simp [Finset.card_univ, Nat.cast_smul_eq_nsmul];
       simp +decide [ h_sum, smul_smul ];
     -- By definition of $IsInvariant$, we know that $\sum_{q \in Q} q • (a ⊗ 1)$ lies in the image of $R$.
     have h_sum_image : ∀ x : CompletedBaseChange A R B, ∃ r : R, ∑ q : Q, completedAdjacentAction (A := A) (R := R) ρ q x = (algebraMap R (CompletedBaseChange A R B)) r := by

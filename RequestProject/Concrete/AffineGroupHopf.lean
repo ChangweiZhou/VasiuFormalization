@@ -312,8 +312,9 @@ theorem multiplicativeGroup_coord_nontrivial (k : Type u) [CommRing k] [Nontrivi
   intro h
   have h0 : (LaurentPolynomial.T (0 : ℤ) : LaurentPolynomial k) = 1 := rfl
   rw [← h0] at h
-  have := (Finsupp.single_eq_single_iff (1 : ℤ) 0 (1 : k) (1 : k)).1 h
-  simp at this
+  -- Mathlib v4.34: `LaurentPolynomial.T` is `AddMonoidAlgebra.single`, no longer a `Finsupp`.
+  have := (AddMonoidAlgebra.single_left_inj (one_ne_zero : (1 : k) ≠ 0)).1 h
+  exact one_ne_zero this
 
 end AffineGroupHopf
 
