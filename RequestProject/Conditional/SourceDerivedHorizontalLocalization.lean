@@ -19,6 +19,11 @@ namespace VasiuICM.Conditional
 
 open VasiuICM.Verified
 
+-- Mathlib v4.31 made this algebra structure a definition rather than an instance;
+-- it was the instance used here before, so keep it as a local instance.
+attribute [local instance] Localization.AtPrime.algebraOfLiesOver
+
+
 -- Mathlib v4.31: the direct quotient `Semiring`/`CommSemiring` instances do not unify with
 -- the ones through `CommRing` used by the Y-chart ring maps, so use only the `CommRing` path.
 attribute [-instance] Ideal.Quotient.semiring Ideal.Quotient.commSemiring
@@ -85,7 +90,9 @@ def horizontalPrimeIdeal {R : Type*} [CommRing R] (q : R) : Ideal R :=
 
 /-- **Horizontal localization, primality of `(q)`.**  A horizontal prime element
 defines the prime ideal at which the source is localized. -/
-instance horizontalPrimeIdeal_isPrime
+-- Lean 4.31 refuses an instance whose argument `hq` cannot be inferred (it could never
+-- fire before either), so this is a theorem used explicitly.
+theorem horizontalPrimeIdeal_isPrime
     {R : Type*} [CommRing R] [IsDomain R] {q : R} (hq : Prime q) :
     (horizontalPrimeIdeal q).IsPrime :=
   (Ideal.span_singleton_prime hq.ne_zero).2 hq
@@ -128,13 +135,9 @@ theorem nonempty_fracAAlgEquivFracR
     {R : Type*} [CommRing R] [IsDomain R] (p : Ideal R) [p.IsPrime] :
     Nonempty (FractionRing (Localization.AtPrime p) ≃ₐ[Localization.AtPrime p]
       FractionRing R) := by
-  refine ⟨?_⟩
-  convert FractionRing.algEquiv (Localization.AtPrime p) (FractionRing R) using 1
-  ext
-  simp [instAlgebraAtPrimeFractionRing]
-  convert rfl
-  exact Algebra.algebra_ext OreLocalization.instAlgebra
-    OreLocalization.numeratorRingHom.toAlgebra (congrFun rfl)
+  -- Mathlib v4.31: the old instance-comparison proof no longer elaborates; the
+  -- canonical equivalence already has the right algebra structure.
+  exact ⟨FractionRing.algEquiv (Localization.AtPrime p) (FractionRing R)⟩
 
 noncomputable def fracAAlgEquivFracR
     {R : Type*} [CommRing R] [IsDomain R] (p : Ideal R) [p.IsPrime] :

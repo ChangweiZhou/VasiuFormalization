@@ -542,11 +542,12 @@ noncomputable def commutantGenerator
 
 /-- A non-scalar rational `2 × 2` matrix has a commutative matrix
 commutant. -/
-noncomputable def commutantCommRing
+-- Lean 4.31: instance-valued definitions must be reducible to unfold during instance checks.
+@[reducible] noncomputable def commutantCommRing
     (Q : Matrix (Fin 2) (Fin 2) ℚ)
     (hQ : Q ∉ Set.range (Matrix.scalar (Fin 2))) :
     CommRing (commutantAlgebra Q) :=
-  { inferInstanceAs (Ring (commutantAlgebra Q)) with
+  { (inferInstance : Ring (commutantAlgebra Q)) with
     mul_comm := fun X Y => Subtype.ext
       (commute_of_commutes_of_not_scalar Q X Y hQ X.2 Y.2) }
 
@@ -834,7 +835,7 @@ theorem hodgeUniversalRealGL2_apply (J : HodgeDomain) (i j : Fin 2) :
     GeneralLinearCoordinate.affineGroupPointsEquiv,
     GeneralLinearCoordinate.pointsEquiv, mul_assoc]
   congr 2
-  exact hmapInv b j
+  try exact hmapInv b j
 
 /-- The coordinate-algebra pullback candidate for the arbitrary-`J`
 represented Hodge morphism into direct real `GL₂`.  Its remaining upgrade to
@@ -1416,7 +1417,7 @@ theorem hodgeUnitsToRealTorus_imaginary (J : HodgeDomain)
           (hodgeUnitsToRealTorus J hJ complexImaginaryUnit) =
         hodgeUnitsToRationalTorusPoints J hJ complexImaginaryUnit := by
     simpa only [hodgeUnitsToRealTorus, MonoidHom.coe_comp,
-      Function.comp_apply] using
+      Function.comp_apply] using!
         (AffineGroupHopf.pointsBaseChangeEquiv
           (rationalTorus J hJ) ℝ ℝ).apply_symm_apply
             (hodgeUnitsToRationalTorusPoints J hJ complexImaginaryUnit)
