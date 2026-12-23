@@ -53,7 +53,9 @@ variable [Algebra R S] [Algebra R B] [Algebra R C]
 attribute [local instance] Algebra.TensorProduct.rightAlgebra
 variable [Algebra.FinitePresentation R B] [Algebra.FinitePresentation R C]
 
- theorem finite_canonicalAway_cover_eventually
+-- Mathlib v4.34: elaborating the tensor-product cover needs more unfolding.
+set_option maxHeartbeats 1000000 in
+theorem finite_canonicalAway_cover_eventually
     {ι : Type v} [Fintype ι] (ψ : B →ₐ[R] C) (b : ι → B)
     (A : Subalgebra R S) (hA : A.FG)
     (hcover : Ideal.span (Set.range (fun i =>
