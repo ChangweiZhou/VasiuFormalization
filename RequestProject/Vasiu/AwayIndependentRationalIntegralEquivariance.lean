@@ -102,7 +102,7 @@ theorem awayIndependentRationalIntegralLimitMap_equivariant
     have h := congrArg (fun f => e.hom ≫ f)
       (awayIndependentRationalIntegralLimitMap_forget p hp hp5 g)
     simpa only [e, awayIndependentRationalToOriginalLimit, Category.assoc,
-      Iso.hom_inv_id_assoc] using h.symm
+      Iso.hom_inv_id_assoc] using! h.symm
   · simp only [Category.assoc, Category.comp_id, ICMGeometry.genericFibreMap_struct]
     change ICMGeometry.genericFibreStruct (awayOriginalLimitArithmeticMap p hp) =
       e.hom ≫ awayIndependentRationalIntegralLimitMap p hp g ≫

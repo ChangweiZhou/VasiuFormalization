@@ -69,8 +69,8 @@ local instance residualCoreFinite : Finite (U.toSubgroup ⧸ D.subgroup) := D.qu
       (awayCompactOpenOriginalQuotientStructureMorphism p hp hp5 D.ambient D.ambient_le) :=
   groundActionOfContravariantMaps _
     (fun g => (awayOriginalCoreResidualDerivedAction p hp hp5 U D g).toHom)
-    (by dsimp only; rw [map_one, AutOver.toHom_one])
-    (by intro g h; dsimp only; rw [map_mul, AutOver.toHom_mul])
+    (by (try dsimp only); rw [map_one, AutOver.toHom_one])
+    (by intro g h; (try dsimp only); rw [map_mul, AutOver.toHom_mul])
     (by
       intro g
       rw [← awayOriginalCoreRestrictedQuotient_structure p hp hp5 U D]
