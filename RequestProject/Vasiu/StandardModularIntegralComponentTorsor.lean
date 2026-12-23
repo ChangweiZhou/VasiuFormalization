@@ -151,7 +151,8 @@ local instance : FaithfulSMul R A :=
 local instance : Algebra (FractionRing R) (FractionRing A) :=
   FractionRing.liftAlgebra R (FractionRing A)
 local instance : MulSemiringAction G (FractionRing A) :=
-  IsFractionRing.mulSemiringAction G R A (FractionRing R) (FractionRing A)
+  -- Mathlib v4.34: the action only needs the ring and its fraction field.
+  IsFractionRing.mulSemiringAction G A (FractionRing A)
 local instance : IsGaloisGroup G (FractionRing R) (FractionRing A) :=
   IsGaloisGroup.toFractionRing G R A
 
