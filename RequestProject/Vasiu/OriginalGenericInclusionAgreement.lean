@@ -1,4 +1,5 @@
 import RequestProject.Vasiu.OriginalGenericBaseRatEquiv
+import RequestProject.Reuse.AtPrimeFractionRingAlgebra
 
 -- Mathlib v4.31: instance search on these stage tensor products is slower.
 set_option synthInstance.maxHeartbeats 400000
@@ -22,10 +23,10 @@ theorem originalGenericInclusion_eq :
   apply congrArg (fun f : (basePrime p hp).localRing →+*
       FractionRing (basePrime p hp).localRing => Spec.map (CommRingCat.ofHom f))
   ext x
-  simp [instAlgebraAtPrimeFractionRing]
-  convert rfl
-  exact Algebra.algebra_ext OreLocalization.instAlgebra
-    OreLocalization.numeratorRingHom.toAlgebra (congrFun rfl)
+  -- Mathlib v4.31: the two algebra structures on the fraction field agree.
+  first
+    | exact VasiuICM.AtPrimeFractionRingAlgebra.algebraMap_eq _ x
+    | exact (VasiuICM.AtPrimeFractionRingAlgebra.algebraMap_eq _ x).symm
 
 end VasiuICM
 #print axioms VasiuICM.originalGenericInclusion_eq
