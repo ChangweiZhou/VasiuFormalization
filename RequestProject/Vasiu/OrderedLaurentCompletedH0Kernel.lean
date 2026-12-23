@@ -8,6 +8,8 @@ universe u
 namespace VasiuICM
 variable (R : Type u) [CommRing R] (N : ℕ) (n : ℤ) (I : Ideal R)
 
+-- Mathlib v4.34: unifying the two completed differentials takes longer.
+set_option maxHeartbeats 3000000 in
 def orderedLaurentCompletedAugmentationKernelEquiv (hN : 1 < N) :
     AdicCompletion I (OrderedLaurentWeightTerm R N 0 n) ≃ₗ[AdicCompletion I R]
       LinearMap.ker (AdicCompletion.map I (orderedLaurentWeightDifferential R N 1 n)) :=
