@@ -3,6 +3,10 @@ import RequestProject.Vasiu.LevelThreeNormalForm
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 -- Mathlib v4.31: instance search on adic completions of Q is slower.
 set_option synthInstance.maxHeartbeats 400000
 
