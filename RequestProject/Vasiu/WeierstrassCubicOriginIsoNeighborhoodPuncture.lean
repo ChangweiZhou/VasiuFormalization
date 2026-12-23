@@ -1,6 +1,10 @@
 import RequestProject.Vasiu.WeierstrassCubicOriginIsoNeighborhoodParameter
 import RequestProject.Vasiu.WeierstrassCubicOriginPoleLocalization
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-! # The actual isomorphism on a localized punctured origin neighbourhood
 
 The derived unit comparison makes the target parameter invertible on the
@@ -62,7 +66,7 @@ set_option maxHeartbeats 1000000 in
         Spec.map (CommRingCat.ofHom (puncturedOriginMap W')) =
       Spec.map (CommRingCat.ofHom (originNeighborhoodPuncture W s)) ≫
         Spec.map (CommRingCat.ofHom f) := by
-  simp only [← Spec.map_comp]
+  rw [← Spec.map_comp, ← Spec.map_comp]
   change Spec.map (CommRingCat.ofHom
       ((originIsoPuncturedMap W W' s f a ha).comp (puncturedOriginMap W'))) =
     Spec.map (CommRingCat.ofHom ((originNeighborhoodPuncture W s).comp f))
