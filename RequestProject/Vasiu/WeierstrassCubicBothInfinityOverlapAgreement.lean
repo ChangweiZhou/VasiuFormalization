@@ -280,7 +280,7 @@ theorem bothInfinitySecondCover_span :
   have h := congrArg (Ideal.map (bothInfinitySecondAffineToMixed W))
     (inputInfinityCoverGenerators_span_eq_top W)
   simpa only [Ideal.map_span,Set.image_insert_eq,Set.image_singleton,Ideal.map_top,
-    bothInfinitySecondAffineToMixed_left] using h
+    bothInfinitySecondAffineToMixed_left] using! h
 
 def bothInfinitySecondCoverGenerators : Fin 2 → BothInfinitySecondAffineRing W :=
   ![bothInfinitySecondV W,bothInfinitySecondE W]

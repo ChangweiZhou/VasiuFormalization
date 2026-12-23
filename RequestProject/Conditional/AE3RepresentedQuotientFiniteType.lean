@@ -112,6 +112,7 @@ theorem pullback_finiteType_of_surjective
       · intro k hk
         simpa using! hliftK_mem k hk
       · convert U.zero_mem using 1
+        all_goals try with_unfolding_all rfl
       · intro a b ha hb hma hmb
         convert U.add_mem hma hmb using 1
         apply Subtype.ext

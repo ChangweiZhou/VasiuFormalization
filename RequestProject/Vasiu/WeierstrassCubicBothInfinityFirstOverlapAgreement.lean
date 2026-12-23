@@ -1,6 +1,12 @@
 import RequestProject.Vasiu.WeierstrassCubicBothInfinityFirstOverlapCross
 import RequestProject.Vasiu.WeierstrassCubicAffineSumComparison
 
+-- Mathlib v4.31: instance search on adic completions of Q is slower.
+set_option synthInstance.maxHeartbeats 400000
+
+-- Mathlib v4.31: unfolding adic completions of Q is slower.
+set_option maxHeartbeats 1000000
+
 /-! # Agreement with reversed Y×Z addition on the actual D(v) overlap
 
 The actual mixed-input two-open cover is pulled back by its explicit tensor
@@ -280,7 +286,7 @@ theorem bothInfinityFirstCover_span :
   have h := congrArg (Ideal.map (bothInfinityFirstAffineToMixed W))
     (inputInfinityCoverGenerators_span_eq_top W)
   simpa only [Ideal.map_span,Set.image_insert_eq,Set.image_singleton,Ideal.map_top,
-    bothInfinityFirstAffineToMixed_left] using h
+    bothInfinityFirstAffineToMixed_left] using! h
 
 def bothInfinityFirstCoverGenerators : Fin 2 → BothInfinityFirstAffineRing W :=
   ![bothInfinityFirstV W,bothInfinityFirstE W]
