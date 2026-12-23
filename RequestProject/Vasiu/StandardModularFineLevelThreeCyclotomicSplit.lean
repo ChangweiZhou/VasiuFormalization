@@ -1,6 +1,10 @@
 import RequestProject.Vasiu.StandardModularFineLevelThreeGaloisComponents
 import RequestProject.Vasiu.CyclotomicThreeBaseChangeSplit
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-!
 # The fine level-three base splits into two components over `ℚ(ζ₃)`
 
@@ -44,7 +48,7 @@ noncomputable section
 
 set_option synthInstance.maxHeartbeats 400000
 -- Mathlib v4.34: these proofs need more room again.
-set_option maxHeartbeats 4000000
+set_option maxHeartbeats 800000
 
 /-- The fine level-three base is a `ℚ(ζ₃)`-algebra: the tautological cube root of
 unity of `ℚ(ζ₃)` is sent to the universal pairing value `zeta`. -/
@@ -53,6 +57,8 @@ def cycToCoordinateRing : Cyc →ₐ[ℚ] CoordinateRing :=
     simp [phiThree]
     linear_combination zeta_cyclotomic)
 
+-- Mathlib v4.34: this proof needs the project-wide transparency setting.
+set_option backward.isDefEq.respectTransparency false in
 @[simp]
 theorem cycToCoordinateRing_zeta3 : cycToCoordinateRing zeta3 = zeta := by
   simp [cycToCoordinateRing, zeta3]
