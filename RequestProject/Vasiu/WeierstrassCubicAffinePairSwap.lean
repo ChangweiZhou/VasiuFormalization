@@ -35,7 +35,7 @@ def affinePairSwapRingHom : SecantPairRing W →+* SecantPairRing W :=
 @[simp] theorem affinePairSwapRingHom_involutive (a : SecantPairRing W) :
     affinePairSwapRingHom W (affinePairSwapRingHom W a) = a := by
   simpa only [affinePairSwapRingHom, affinePairSwapRingEquiv,
-    Algebra.TensorProduct.comm_symm] using
+    Algebra.TensorProduct.comm_symm] using!
     (Algebra.TensorProduct.comm A (AffineCoordinateRing W)
       (AffineCoordinateRing W)).symm_apply_apply a
 

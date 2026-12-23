@@ -120,7 +120,7 @@ theorem inputInfinityOverlap_relation :
     RingHom.map_sub (α := InputInfinityPairRing W) (β := InputInfinityOverlapRing W)
       (inputInfinityOverlapMap W),
     RingHom.map_pow (α := InputInfinityPairRing W) (β := InputInfinityOverlapRing W)
-      (inputInfinityOverlapMap W)] using h
+      (inputInfinityOverlapMap W)] using! h
 
 def inputInfinityOverlapInvD : InputInfinityOverlapRing W :=
   inputInfinityOverlapD W ^ 2 * inputInfinityOverlapInvV W * inputInfinityOverlapInvE W

@@ -72,7 +72,7 @@ theorem specialQuadraticField_finrank (J : HodgeDomain)
   have hfin := @finrank_quotient_span_eq_natDegree ℚ _
     (specialWitnessPolynomial (specialWitness J hJ))
   simpa only [SpecialQuadraticField, specialQuadraticFieldField,
-    specialQuadraticFieldAlgebra, hdeg] using hfin
+    specialQuadraticFieldAlgebra, hdeg] using! hfin
 
 end ModularCurveShimura
 end VasiuICM
