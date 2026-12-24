@@ -43,7 +43,7 @@ noncomputable def stageCongrAlgEquiv (T : TwoGroupTower B G) {a b : ℕ} (h : a 
   letI := T.stageBaseAlgebra (A := A) a
   letI := T.stageBaseAlgebra (A := A) b
   { RingEquiv.subringCongr (by rw [h]) with
-    commutes' := fun r => by apply Subtype.ext; rfl }
+    map_smul' := fun r x => by apply Subtype.ext; rfl }
 
 /-- **The whole zero raw stage is `R`** (Prompt 2, §7).
 

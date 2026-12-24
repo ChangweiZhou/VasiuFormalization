@@ -43,7 +43,7 @@ noncomputable def permAlgEquiv (e : Equiv.Perm (Fin 2)) :
   right_inv f := by funext i; simp
   map_mul' _ _ := rfl
   map_add' _ _ := rfl
-  commutes' _ := rfl
+  map_smul' _ _ := rfl
 
 /-- The coordinate permutation action of `Equiv.Perm (Fin 2)` on `Fin 2 → ℚ`, as a group
 homomorphism into the `ℚ`-algebra automorphisms — the shape required by

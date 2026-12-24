@@ -1191,7 +1191,7 @@ noncomputable def integralChartUAlgEquiv : LU ≃ₐ[AU] BU where
     (integralLaurentToBU_comp_integralBUToLaurent p hp five_le_p)
   map_mul' := map_mul (integralLaurentToBU p hp five_le_p)
   map_add' := map_add (integralLaurentToBU p hp five_le_p)
-  commutes' := (integralLaurentToBU p hp five_le_p).commutes
+  map_smul' := map_smul (integralLaurentToBU p hp five_le_p)
 
 theorem integralChartU_faithfullyFlat :
     Module.FaithfullyFlat AU BU := by
