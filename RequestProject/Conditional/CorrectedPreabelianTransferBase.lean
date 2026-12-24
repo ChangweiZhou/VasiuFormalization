@@ -340,7 +340,10 @@ theorem atPrime_fractionRing_nonempty_v431
     let e := IsLocalization.algEquiv (nonZeroDivisors A) (FractionRing A) (FractionRing R)
     exact ⟨e.toRingEquiv, fun a => e.commutes a⟩
   obtain ⟨E, hE⟩ := hE
-  exact ⟨AlgEquiv.ofCommutes (e := E) (fun a => by rw [key a]; exact hE a)⟩
+  -- Mathlib Dec 2026: `AlgEquiv` records the scalar action itself; the statement's action is the
+  -- localization's own, so build the equivalence with that algebra structure.
+  letI : Algebra A (FractionRing A) := OreLocalization.instAlgebra
+  exact ⟨AlgEquiv.ofCommutes (e := E) hE⟩
 
 /-- The fraction field of a prime localization is canonically equivalent to
 the fraction field of the original domain, with Mathlib's distinguished
@@ -359,8 +362,12 @@ theorem ReflexPrimeDatum.localFractionEquiv_algebraMap
     {E : ReflexNumberField} (v : ReflexPrimeDatum E) (x : v.localRing) :
     v.localFractionEquiv
         (algebraMap v.localRing (FractionRing v.localRing) x) =
-      algebraMap v.localRing (FractionRing (𝓞 E.field)) x :=
-  (Classical.choice (show Nonempty
+      algebraMap v.localRing (FractionRing (𝓞 E.field)) x := by
+  -- Mathlib Dec 2026: the equivalence carries the localization's own algebra structure.
+  unfold ReflexPrimeDatum.localFractionEquiv
+  rw [atPrime_fractionRing_algebraMap_eq_v431' v.prime x]
+  letI : Algebra v.localRing (FractionRing v.localRing) := OreLocalization.instAlgebra
+  exact (Classical.choice (show Nonempty
       (FractionRing v.localRing ≃ₐ[v.localRing]
         FractionRing (𝓞 E.field)) by
     exact atPrime_fractionRing_nonempty_v431 v.prime)).commutes x
