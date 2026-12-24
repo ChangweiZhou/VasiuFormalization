@@ -33,17 +33,26 @@ theorem existsUnique_algFactor_of_map_to_local (sec : C →ₐ[R] V) :
           P.Factor j →ₐ[R] V),
         letI := P.factor_commRing j; letI := P.factor_algebra j
         sec = g.comp (P.factorProjection j) := by
-  obtain ⟨ j, hj ⟩ := P.existsUnique_factor_of_map_to_local sec.toRingHom;
-  use j; simp_all +decide [ funext_iff, AlgHom.ext_iff ] ;
-  refine' ⟨ ⟨ _, _ ⟩, _ ⟩;
-  use hj.1.choose;
-  all_goals norm_num [ funext_iff, AlgHom.ext_iff ] at *;
-  · intro r
-    have := congrArg (fun f => f (algebraMap R C r)) hj.left.choose_spec
-    simp at this
-    exact this.symm ▸ by simp +decide [ Algebra.smul_def ] ;
-  · exact fun x => congr_arg ( fun f => f x ) hj.1.choose_spec;
-  · exact fun y x hx => hj.2 y x ( by ext; exact hx _ )
+  -- Mathlib Dec 2026: algebra maps carry a scalar field too, so the factor map is built
+  -- explicitly from the ring map and its compatibility with `R`.
+  obtain ⟨j, ⟨g, hg⟩, huniq⟩ := P.existsUnique_factor_of_map_to_local sec.toRingHom
+  letI := P.factor_commRing j
+  letI := P.factor_algebra j
+  have hcomm : ∀ r : R, g (algebraMap R (P.Factor j) r) = algebraMap R V r := by
+    intro r
+    have h1 := congrArg (fun f : C →+* V => f (algebraMap R C r)) hg
+    simp only [RingHom.comp_apply, AlgHom.toRingHom_eq_coe, RingHom.coe_coe,
+      AlgHom.commutes] at h1
+    exact h1.symm
+  refine ⟨j, ⟨{ g with commutes' := hcomm }, ?_⟩, ?_⟩
+  · ext x
+    exact congrArg (fun f : C →+* V => f x) hg
+  · rintro y ⟨g', hg'⟩
+    letI := P.factor_commRing y
+    letI := P.factor_algebra y
+    exact huniq y ⟨g'.toRingHom, by
+      ext x
+      exact congrArg (fun f : C →ₐ[R] V => f x) hg'⟩
 
 /-- **Selected completed factor index (§7).**  This is the unique local factor
 through which the actual completed section factors. -/
@@ -103,19 +112,21 @@ noncomputable def oneFactorEquiv (sec : C →ₐ[R] V)
   letI := P.factor_commRing i
   letI := P.factor_algebra i
   apply AlgEquiv.ofBijective (P.factorProjection i)
-  have := Fintype.card_eq_one_iff.mp hIndex;
-  obtain ⟨ x, hx ⟩ := this;
-  convert P.decomposition.bijective;
-  unfold HenselianFiniteAlgebraDecomposition.factorProjection;
-  simp +decide [ Function.bijective_iff_existsUnique, hx ];
-  constructor <;> intro h;
-  · convert P.decomposition.bijective;
-    rw [ Function.bijective_iff_existsUnique ];
-  · intro b;
-    convert h ( fun j => if h : j = i then h ▸ b else 0 ) using 1;
-    ext a; simp +decide [ funext_iff, hx ] ;
-    · grind;
-    · exact fun j hj => by rw [ hx j, hx i ] at hj; contradiction;
+  -- Mathlib Dec 2026: proved directly; with one index, evaluation at it is bijective.
+  obtain ⟨x, hx⟩ := Fintype.card_eq_one_iff.mp hIndex
+  have hU : ∀ j, j = i := fun j => (hx j).trans (hx i).symm
+  letI := fun i => P.factor_commRing i
+  letI := fun i => P.factor_algebra i
+  have hev : Function.Bijective (fun z : (j : P.Index) → P.Factor j => z i) := by
+    constructor
+    · intro z w hzw
+      funext j
+      obtain rfl := hU j
+      exact hzw
+    · intro b
+      refine ⟨fun j => (hU j) ▸ b, ?_⟩
+      rfl
+  exact hev.comp P.decomposition.bijective
 
 /-- **Transported one-factor action (§10).**  The actual quotient action on the
 completed algebra is conjugated across the derived one-factor equivalence. -/
