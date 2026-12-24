@@ -10,6 +10,10 @@ variable {K : Type u} [Field K] (a b : K) [(sourceCurve a b).IsElliptic]
 local instance originKernelExplicitModule : Module K (OriginKernelQuotient a b) :=
   @Algebra.toModule K (OriginKernelQuotient a b) inferInstance inferInstance
     (originKernelBase a b).toAlgebra
+-- Mathlib Dec 2026: `≃ₐ` and linear maps now search the scalar action on their own, and would
+-- pick the quotient-module action; keep it the action of the literal coefficient algebra.
+local instance (priority := high) originKernelExplicitSMul : SMul K (OriginKernelQuotient a b) :=
+  (originKernelBase a b).toAlgebra.toSMul
 
 def originKernelProductAlgEquiv :
     letI := (originKernelBase a b).toAlgebra
