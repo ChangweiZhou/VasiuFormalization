@@ -27,9 +27,11 @@ theorem monicIntegerEtale_domain : IsDomain (monicIntegerEtalePair F hF).Ring :=
   letI : IsDomain (Localization.Away (AdjoinRoot.mk F F.derivative)) :=
     IsLocalization.isDomain_of_le_nonZeroDivisors _
       (powers_le_nonZeroDivisors_of_noZeroDivisors hd)
-  let e : (monicIntegerEtalePair F hF).Ring ≃ₐ[ℤ]
+  -- Mathlib Dec 2026: only the ring equivalence is used; its integer actions are taken by
+  -- unification because of the integer-action clash on the localization.
+  let e : (monicIntegerEtalePair F hF).Ring ≃+*
       Localization.Away (AdjoinRoot.mk F F.derivative) :=
-    (monicIntegerEtalePair F hF).equivAwayAdjoinRoot
+    @AlgEquiv.toRingEquiv _ _ _ _ _ _ _ (_) (_) (monicIntegerEtalePair F hF).equivAwayAdjoinRoot
   exact e.toMulEquiv.isDomain _
 
 variable [IsLocalRing R]

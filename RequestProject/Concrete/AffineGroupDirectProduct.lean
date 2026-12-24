@@ -60,13 +60,13 @@ variable (A B : Type v) [CommRing A] [CommRing B] [Bialgebra k A] [Bialgebra k B
 the first projection of the product of affine groups. -/
 noncomputable def tensorIncludeLeft : A →ₐc[k] (A ⊗[k] B) :=
   (Bialgebra.TensorProduct.map (BialgHom.id k A) (Bialgebra.unitBialgHom k B)).comp
-    ((Bialgebra.TensorProduct.rid k k A).symm : A →ₐc[k] A ⊗[k] k)
+    (Bialgebra.TensorProduct.rid k k A).symm.toBialgHom
 
 /-- The bialgebra map `B →ₐc[k] A ⊗[k] B`, `b ↦ 1 ⊗ b`.  Contravariantly this is
 the second projection of the product of affine groups. -/
 noncomputable def tensorIncludeRight : B →ₐc[k] (A ⊗[k] B) :=
   (Bialgebra.TensorProduct.map (Bialgebra.unitBialgHom k A) (BialgHom.id k B)).comp
-    ((Bialgebra.TensorProduct.lid k B).symm : B →ₐc[k] k ⊗[k] B)
+    (Bialgebra.TensorProduct.lid k B).symm.toBialgHom
 
 variable {k A B}
 

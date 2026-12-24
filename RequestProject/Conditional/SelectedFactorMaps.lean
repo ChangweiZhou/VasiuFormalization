@@ -1,4 +1,6 @@
 import RequestProject.Conditional.CompletedAdjacentAlternative
+-- Lean v4.37: `grind +suggestions` needs a premise-suggestion engine to be imported.
+import Lean.LibrarySuggestions.Default
 
 /-!
 # Functorial maps between section-selected henselian factors
