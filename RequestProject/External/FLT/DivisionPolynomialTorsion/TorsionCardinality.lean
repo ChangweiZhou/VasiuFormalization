@@ -183,9 +183,12 @@ theorem card_nTorsion_two [W.IsElliptic] (h2 : (2 : K) ≠ 0) :
     fun x hx =>
       equation_iff_nonsingular.mp (hEq x ((hroot_iff x).mp (Multiset.mem_toFinset.mp hx)))
 
-  set T : Finset (W.toAffine⟮K⟯) :=
-    insert 0 ((E.twoTorsionPolynomial.roots.toFinset.attach).image
-      fun p => Point.some (x := p.1) (y := (yy p.1)) (hns p.1 p.2)) with hT
+  -- Mathlib Dec 2026: elaborating the point map inline times out, so it gets an explicit type;
+  -- and `set` times out abstracting the finset, so it is named by an equation.
+  let g : {x // x ∈ E.twoTorsionPolynomial.roots.toFinset} → W.toAffine⟮K⟯ :=
+    fun p => Point.some p.1 (yy p.1) (hns p.1 p.2)
+  obtain ⟨T, hT⟩ : ∃ T : Finset (W.toAffine⟮K⟯), T =
+      insert 0 ((E.twoTorsionPolynomial.roots.toFinset.attach).image g) := ⟨_, rfl⟩
   have hsetEq : ((nTorsion W (K := K) 2 : AddSubgroup (W.toAffine⟮K⟯)) :
       Set (W.toAffine⟮K⟯)) = ↑T := by
     ext P
@@ -200,7 +203,8 @@ theorem card_nTorsion_two [W.IsElliptic] (h2 : (2 : K) ≠ 0) :
         obtain ⟨hx0, hyx⟩ := hEval x y h.left hy
         refine Or.inr ⟨⟨x, Multiset.mem_toFinset.mpr ((hroot_iff x).mpr hx0)⟩,
           Finset.mem_attach _ _, ?_⟩
-        simp [hyx.symm]
+        subst hyx
+        rfl
       · rintro (h0 | ⟨⟨x', hx'⟩, -, hPeq⟩)
         · exact absurd h0 (Point.some_ne_zero h)
         · rw [Point.some.injEq] at hPeq
@@ -214,7 +218,7 @@ theorem card_nTorsion_two [W.IsElliptic] (h2 : (2 : K) ≠ 0) :
   rw [hcount, hsetEq, Set.ncard_coe_finset]
   have h0T : (0 : W.toAffine⟮K⟯) ∉
       (E.twoTorsionPolynomial.roots.toFinset.attach).image
-        (fun p => Point.some (x := p.1) (y := (yy p.1)) (hns p.1 p.2)) := by
+        g := by
     simp only [Finset.mem_image]
     rintro ⟨p, -, hp⟩
     exact Point.some_ne_zero _ hp
