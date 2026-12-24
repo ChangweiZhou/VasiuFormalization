@@ -182,6 +182,8 @@ noncomputable def inverse : BC R →ₐ[R] L R :=
   rw [localizedEntry, upperLeftUnit_val]
   rfl
 
+-- Mathlib Dec 2026: instance search on polynomial rings needs Mathlib default transparency.
+set_option backward.isDefEq.respectTransparency true in
 theorem determinantElement_eq_entries :
     determinantElement R =
       GeneralLinearCoordinate.entry (Fin 2) R 0 0 *
@@ -534,6 +536,7 @@ theorem bigCellPullback_entry_zero_one_factor :
     Algebra.TensorProduct.tmul_mul_tmul,
     Algebra.TensorProduct.tmul_mul_tmul]
   simp
+  all_goals first | (erw [mul_one]; done) | (erw [one_mul]; done) | skip
 
 theorem bigCellPullback_entry_one_zero_factor :
     GL2SplitReductive.bigCellPullback (R := R)
@@ -543,6 +546,7 @@ theorem bigCellPullback_entry_one_zero_factor :
     lowerToBC_apply, firstBCUnit_val, torusToBC_apply,
     Algebra.TensorProduct.tmul_mul_tmul]
   simp
+  all_goals first | (erw [mul_one]; done) | (erw [one_mul]; done) | skip
 
 theorem bigCellPullback_entry_one_one_factor :
     GL2SplitReductive.bigCellPullback (R := R)
