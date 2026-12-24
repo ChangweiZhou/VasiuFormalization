@@ -416,7 +416,8 @@ noncomputable def genericBaseChangeAut
         apply Limits.pullback.hom_ext
         · simp
         · simp [a, aInv] }
-  exact Over.isoMk e (by simp [e, a])
+  -- Mathlib Dec 2026: `Aut` is a structure around the isomorphism.
+  exact Aut.of <| Over.isoMk (f := Over.mk (Limits.pullback.snd xK E.base.genericMap ≫ E.base.genericMap)) (g := Over.mk (Limits.pullback.snd xK E.base.genericMap ≫ E.base.genericMap)) e (by simp [e, a])
 
 @[simp]
 theorem genericBaseChangeAut_toHom
@@ -810,7 +811,8 @@ noncomputable def sourceModelBaseChangeAut
         apply Limits.pullback.hom_ext
         · simp
         · simp [a, aInv] }
-  exact Over.isoMk e (by
+  -- Mathlib Dec 2026: `Aut` is a structure around the isomorphism.
+  exact Aut.of <| Over.isoMk (f := Over.mk (E.sourceModel.structureMorphism ≫ E.sourceBase.baseMap)) (g := Over.mk (E.sourceModel.structureMorphism ≫ E.sourceBase.baseMap)) e (by
     change e.hom ≫
         Limits.pullback.snd D.coverAllLevel.structureMorphism
           E.sourceBase.baseMap ≫ E.sourceBase.baseMap =
