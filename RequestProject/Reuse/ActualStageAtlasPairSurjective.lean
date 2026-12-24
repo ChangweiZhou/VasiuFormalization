@@ -20,12 +20,11 @@ local instance actualStagePairSectionAlgebra (i : ι) : Algebra R Γ(A.carrier,(
   A.hom.sectionsAlgebra (U i).1
 
 /-- Canonical left-tensor comparison retaining the original R-action. -/
-def stageOriginalLeftTensorEquiv (i : ι) : R ⊗[D] B i ≃ₐ[R] Γ(A.carrier,(U i).1) where
-  __ := (Algebra.TensorProduct.comm D R (B i)).toRingEquiv.trans
-    (F.stageOriginalTensorIso i).commRingCatIsoToRingEquiv
-  commutes' r := by
+def stageOriginalLeftTensorEquiv (i : ι) : R ⊗[D] B i ≃ₐ[R] Γ(A.carrier,(U i).1) :=
+  AlgEquiv.ofCommutes (e := (Algebra.TensorProduct.comm D R (B i)).toRingEquiv.trans
+    (F.stageOriginalTensorIso i).commRingCatIsoToRingEquiv) (fun r => by
     exact congrArg (fun q : CommRingCat.of R ⟶ Γ(A.carrier,(U i).1) => q r)
-      (F.stageOriginalTensorIso_right i)
+      (F.stageOriginalTensorIso_right i))
 
 theorem stageOriginalLeftTensorEquiv_naturality (i j : ι) (hji : (U j).1 ≤ (U i).1)
     (z : R ⊗[D] B i) :

@@ -38,8 +38,8 @@ theorem filteredCubic_coordinateRing_smooth
   let e : HomogeneousCubicChartRing F hF 0 ≃ₐ[Γ(S,⊤)]
       WeierstrassCurve.Affine.CoordinateRing
         (filteredAffineWeierstrassCurve a1 a2 a3 a4 a6) :=
-    { filteredCubicChartZeroEquivCoordinateRing a1 a2 a3 a4 a6 with
-      commutes' := fun r => filteredCubicChartZeroEquivCoordinateRing_constant a1 a2 a3 a4 a6 r }
+    AlgEquiv.ofCommutes (e := filteredCubicChartZeroEquivCoordinateRing a1 a2 a3 a4 a6)
+      (fun r => filteredCubicChartZeroEquivCoordinateRing_constant a1 a2 a3 a4 a6 r)
   exact Algebra.Smooth.of_equiv e
 
 end VasiuICM
