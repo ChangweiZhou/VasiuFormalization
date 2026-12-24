@@ -514,8 +514,9 @@ theorem movingLemma {𝔣 : Ideal (𝓞 K)} (h𝔣 : 𝔣 ≠ ⊥) : MovingLemma
       rw [← Ideal.finprod_heightOneSpectrum_factorization h𝔣0,
         finprod_eq_prod_of_mulSupport_subset _ (s := T) ?_]
       · refine Finset.prod_congr rfl fun v hv => ?_
-        rw [he v, if_pos ((hT v).mp hv)]
-        rfl
+        rw [he v, if_pos ((hT v).mp hv),
+          IsDedekindDomain.HeightOneSpectrum.maxPowDividing_eq_pow_multiplicity,
+          Ideal.count_associates_factors_eq_multiplicity]
       · intro v hv
         rw [Function.mem_mulSupport] at hv
         rw [Finset.mem_coe, hT]
@@ -524,8 +525,8 @@ theorem movingLemma {𝔣 : Ideal (𝓞 K)} (h𝔣 : 𝔣 ≠ ⊥) : MovingLemma
         have hcnt : (Associates.mk v.asIdeal).count (Associates.mk 𝔣).factors = 0 := by
           by_contra hne
           exact hndvd ((Associates.count_ne_zero_iff_dvd h𝔣0 v.irreducible).mp hne)
-        show v.asIdeal ^ (Associates.mk v.asIdeal).count (Associates.mk 𝔣).factors = 1
-        rw [hcnt, pow_zero]
+        rw [IsDedekindDomain.HeightOneSpectrum.maxPowDividing_eq_pow_multiplicity,
+          ← Ideal.count_associates_factors_eq_multiplicity, hcnt, pow_zero]
     have hβ1 : β - 1 ∈ 𝔣 := by
       have hle : Ideal.span {β - 1} ≤ T.inf fun v => v.asIdeal ^ e v :=
         Finset.le_inf fun v hv => (Ideal.span_singleton_le_iff_mem _).mpr (hβT v hv)
