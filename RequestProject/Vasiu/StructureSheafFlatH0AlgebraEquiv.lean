@@ -59,7 +59,7 @@ theorem structureSheaf_flat_H0_algebraEquiv
         | tmul e t =>
             rw [Algebra.TensorProduct.tmul_mul_tmul,hL,hL,hL,map_mul,map_mul]
             ac_rfl
-  exact ⟨AlgEquiv.ofLinearEquiv L hone hmul,hL⟩
+  exact ⟨AlgEquiv.ofLinearEquiv L hmul,hL⟩
 
 end VasiuICM.ActualCech
 #print axioms VasiuICM.ActualCech.structureSheaf_flat_H0_algebraEquiv

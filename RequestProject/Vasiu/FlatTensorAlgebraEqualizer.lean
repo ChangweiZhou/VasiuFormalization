@@ -32,7 +32,6 @@ def flatTensorEqualizerAlgEquiv :
     S ⊗[R] (AlgHom.equalizer f g) ≃ₐ[S]
       AlgHom.equalizer (tensorAlgebraMap R S f) (tensorAlgebraMap R S g) :=
   AlgEquiv.ofLinearEquiv (flatTensorEqualizerLinearEquiv R S f g)
-    (by apply Subtype.ext; rw [flatTensorEqualizerLinearEquiv_coe, map_one]; rfl)
     (by intro x y; apply Subtype.ext
         change (flatTensorEqualizerLinearEquiv R S f g (x*y)).val =
           (flatTensorEqualizerLinearEquiv R S f g x).val *

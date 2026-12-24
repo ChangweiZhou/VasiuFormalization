@@ -239,21 +239,20 @@ structure AlgebraDescentDatum where
 which is `s ⊗ₜ m ↦ s • m` on pure tensors is an isomorphism of `S`-algebras. -/
 noncomputable def algEquivAux (P : Subalgebra R C) (e : S ⊗[R] ↥P ≃ₗ[S] C)
     (he : ∀ (s : S) (m : P), e (s ⊗ₜ[R] m) = s • (m : C)) : S ⊗[R] ↥P ≃ₐ[S] C := by
-  refine AlgEquiv.ofLinearEquiv e ?_ ?_
-  · rw [Algebra.TensorProduct.one_def, he]
-    simp
-  · intro x y
-    induction x using TensorProduct.induction_on with
-    | zero => rw [zero_mul, map_zero, zero_mul]
-    | tmul s m =>
-        induction y using TensorProduct.induction_on with
-        | zero => rw [mul_zero, map_zero, mul_zero]
-        | tmul t n =>
-            rw [Algebra.TensorProduct.tmul_mul_tmul, he, he, he]
-            push_cast
-            simp [Algebra.smul_def, mul_comm, mul_assoc, mul_left_comm]
-        | add a b ha hb => rw [mul_add, map_add, map_add, ha, hb, mul_add]
-    | add a b ha hb => rw [add_mul, map_add, map_add, ha, hb, add_mul]
+  -- Mathlib Dec 2026: `ofLinearEquiv` no longer asks for the unit, only for products.
+  refine AlgEquiv.ofLinearEquiv e ?_
+  intro x y
+  induction x using TensorProduct.induction_on with
+  | zero => rw [zero_mul, map_zero, zero_mul]
+  | tmul s m =>
+      induction y using TensorProduct.induction_on with
+      | zero => rw [mul_zero, map_zero, mul_zero]
+      | tmul t n =>
+          rw [Algebra.TensorProduct.tmul_mul_tmul, he, he, he]
+          push_cast
+          simp [Algebra.smul_def, mul_comm, mul_assoc, mul_left_comm]
+      | add a b ha hb => rw [mul_add, map_add, map_add, ha, hb, mul_add]
+  | add a b ha hb => rw [add_mul, map_add, map_add, ha, hb, add_mul]
 
 omit [IsScalarTower R S C] in
 @[simp] lemma algEquivAux_apply (P : Subalgebra R C) (e : S ⊗[R] ↥P ≃ₗ[S] C)

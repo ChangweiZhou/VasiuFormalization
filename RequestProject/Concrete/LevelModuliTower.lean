@@ -144,7 +144,8 @@ def packageEquiv (P Q : LevelModuliPackageAbs A D) : P.B₀ ≃ₐ[A] Q.B₀ whe
     exact congrArg (fun φ => (φ : Q.B₀ →ₐ[A] Q.B₀) x) h
   map_mul' := map_mul _
   map_add' := map_add _
-  commutes' := AlgHom.commutes _
+  -- Mathlib Dec 2026: algebra equivalences record scalar compatibility instead of `commutes'`.
+  map_smul' := fun r x => map_smul (P.classify Q.univ) r x
 
 /-! ## 3. The principal-level tower -/
 
