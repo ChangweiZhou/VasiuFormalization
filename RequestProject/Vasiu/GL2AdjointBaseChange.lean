@@ -360,7 +360,7 @@ noncomputable def kernelHopfIdealOfFlatQuotient
     let z := TensorProduct.map q.toLinearMap q.toLinearMap
       (Coalgebra.comul (R := k) a)
     have heq : e.toLinearMap.comp q.toLinearMap =
-        (f : A →ₗc[k] B).toLinearMap := by
+        f.toCoalgHom.toLinearMap := by
       ext x
       rfl
     have hz : TensorProduct.map e.toLinearMap e.toLinearMap z = 0 := by
@@ -373,8 +373,8 @@ noncomputable def kernelHopfIdealOfFlatQuotient
       have hcm := LinearMap.congr_fun
         (CoalgHomClass.map_comp_comul (R := k) f) a
       simp only [LinearMap.comp_apply, LinearMap.coe_coe] at hcm
-      change TensorProduct.map (f : A →ₗc[k] B).toLinearMap
-          (f : A →ₗc[k] B).toLinearMap (Coalgebra.comul (R := k) a) =
+      change TensorProduct.map f.toCoalgHom.toLinearMap
+          f.toCoalgHom.toLinearMap (Coalgebra.comul (R := k) a) =
         Coalgebra.comul (R := k) (f a) at hcm
       rw [hcm, show f a = 0 from ha]
       simp

@@ -322,9 +322,9 @@ noncomputable def tensorBialgEquivCongr {A A' B B' : Type u} [CommRing A] [CommR
     [Bialgebra S B'] (e : A ≃ₐc[S] A') (f : B ≃ₐc[S] B') :
     (A ⊗[S] B) ≃ₐc[S] (A' ⊗[S] B') :=
   BialgEquiv.ofBijective
-    (Bialgebra.TensorProduct.map (e : A →ₐc[S] A') (f : B →ₐc[S] B'))
+    (Bialgebra.TensorProduct.map e.toBialgHom f.toBialgHom)
     (by
-      have hcoe : ⇑(Bialgebra.TensorProduct.map (e : A →ₐc[S] A') (f : B →ₐc[S] B'))
+      have hcoe : ⇑(Bialgebra.TensorProduct.map e.toBialgHom f.toBialgHom)
           = ⇑(Algebra.TensorProduct.congr (e : A ≃ₐ[S] A') (f : B ≃ₐ[S] B')) := rfl
       rw [hcoe]
       exact (Algebra.TensorProduct.congr (e : A ≃ₐ[S] A') (f : B ≃ₐ[S] B')).bijective)
@@ -454,6 +454,8 @@ theorem additiveGroup_counit_X :
   show AdditiveGroupCoordinate.counitAlgHom k Polynomial.X = 0
   simp
 
+-- Mathlib Dec 2026: instance search on polynomial rings needs Mathlib default transparency.
+set_option backward.isDefEq.respectTransparency true in
 /-- **Base change of the additive group.**  The coordinate algebra of the base
 change of `𝔾ₐ` is the polynomial algebra over `S`, with its primitive
 comultiplication. -/
@@ -493,7 +495,9 @@ noncomputable def additiveGroupBaseChangeEquiv :
         -- Mathlib v4.34: instance search for this ring structure loops, so give it directly.
         letI : NonUnitalNonAssocSemiring (S ⊗[k] Polynomial k) :=
           Algebra.TensorProduct.instNonUnitalNonAssocSemiring
-        rw [comul_one_tmul_primitive k S _ (additiveGroup_comul_X k), map_add,
+        rw [comul_one_tmul_primitive k S _ (additiveGroup_comul_X k)]
+        erw [map_add]
+        erw [
           Algebra.TensorProduct.map_tmul, Algebra.TensorProduct.map_tmul,
           show ((polynomialBaseChangeAlgEquiv k S).toAlgHom)
               ((1 : S) ⊗ₜ[k] (Polynomial.X : Polynomial k)) = Polynomial.X from
