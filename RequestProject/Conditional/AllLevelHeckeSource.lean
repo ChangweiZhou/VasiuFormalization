@@ -103,7 +103,7 @@ theorem normalizerMap_over (h : IsFiniteLevelQuotient ρ K π)
 through the universal property alone. -/
 def normalizerAction (h : IsFiniteLevelQuotient ρ K π) :
     HeckeAction ((Subgroup.normalizer (K : Set Γ))) h.structMor where
-  toFun g := Over.isoMk
+  toFun g := Aut.of <| Over.isoMk (f := Over.mk h.structMor) (g := Over.mk h.structMor)
     { hom := h.normalizerMap g
       inv := h.normalizerMap g⁻¹
       hom_inv_id := by rw [← normalizerMap_mul, inv_mul_cancel, normalizerMap_one]
@@ -192,7 +192,7 @@ theorem structMor_eq : A.isQuotient.structMor = f := by
 /-- **The normalizer of the level acts integrally on the finite model**, over `Spec O`,
 by descent from `𝓜`.  No finite-level extension property is used. -/
 def finiteAction : FiniteLevel.HeckeAction (Subgroup.normalizer (A.level : Set Γ)) f where
-  toFun g := Over.isoMk
+  toFun g := Aut.of <| Over.isoMk (f := Over.mk f) (g := Over.mk f)
     { hom := A.isQuotient.normalizerMap g
       inv := A.isQuotient.normalizerMap g⁻¹
       hom_inv_id := by
