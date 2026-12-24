@@ -17,10 +17,10 @@ local notation "R" => ReflexPrimeDatum.localRing (basePrime p hp)
 
 include h in
 theorem awayIntegralCyclic_groundIntertwining :
-    (awayIntegralLevelOriginalLimitAction p hp hp5 g).trans
+    (awayIntegralLevelOriginalLimitAction p hp hp5 g).asIso.trans
       (originalCyclicOutgoingLimitOverIso R d hd hu) =
     (originalCyclicOutgoingLimitOverIso R d hd hu).trans
-      (awayIntegralLevelOriginalLimitAction p hp hp5 g') := by
+      (awayIntegralLevelOriginalLimitAction p hp hp5 g').asIso := by
   apply Iso.ext
   apply Over.OverMorphism.ext
   exact awayIntegralCyclic_intertwining p hp hp5 d hd hu g g' h
