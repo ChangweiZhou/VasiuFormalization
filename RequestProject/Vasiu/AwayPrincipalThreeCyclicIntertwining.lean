@@ -17,10 +17,10 @@ variable (h : weightedDiagonalTwo d * (awayPrincipalThreeIntegralMatrixHom p hp 
   (awayPrincipalThreeIntegralMatrixHom p hp g).val.val * weightedDiagonalTwo d)
 include h in
 theorem awayPrincipalThreeCyclic_intertwining :
-    (awayPrincipalThreeOriginalLimitAction p hp hp5 g).hom.left ≫
+    (awayPrincipalThreeOriginalLimitAction p hp hp5 g).asIso.hom.left ≫
       originalCyclicOutgoingLimitMap ((basePrime p hp).localRing) d hd hu =
     originalCyclicOutgoingLimitMap ((basePrime p hp).localRing) d hd hu ≫
-      (awayPrincipalThreeOriginalLimitAction p hp hp5 g').hom.left := by
+      (awayPrincipalThreeOriginalLimitAction p hp hp5 g').asIso.hom.left := by
   apply awayPrincipalThreeCyclic_intertwining_of_finiteRelation p hp hp5 d hd hu g g'
   intro i
   exact awayPrincipalThreeCyclic_finiteIntertwining p hp hp5 d hd hu g g' h i

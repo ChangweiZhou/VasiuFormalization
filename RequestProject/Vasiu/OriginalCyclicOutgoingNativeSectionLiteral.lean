@@ -15,10 +15,12 @@ namespace VasiuICM.StandardModularUniversalProjectiveCurve
 open WeierstrassCubic OriginalMarkedFamily
 variable (R : Type) [CommRing R] [IsNoetherianRing R]
 variable {j k : UnitDrinfeldLevel R} (D : OriginalPrescribedDrinfeldAlgebra R j)
-local instance outgoingLiteralGroundD : Algebra R D.carrier := outgoingSourceGroundAlgebra R D
+-- Dec 2 Mathlib: reuse the ground instances of `OriginalCyclicOutgoingNativeInput` itself, so the
+-- kernel compares identical instance constants.
+attribute [local instance] outgoingNativeGroundD
 variable (e L : ℕ) [NeZero e] [NeZero L] (he : 2 ≤ e)
 variable (hj : j.val=e*(3*L)) (E : OriginalPrescribedDrinfeldAlgebra R k) (hk : k.val=3*L)
-local instance outgoingLiteralGroundE : Algebra R E.carrier := outgoingSourceGroundAlgebra R E
+attribute [local instance] outgoingNativeGroundE
 local notation "α" => AlgHom.toRingHom (originalCyclicOutgoingAlgebra R D e L he hj E hk)
 
 theorem originalCyclicOutgoingNativeSection_literal

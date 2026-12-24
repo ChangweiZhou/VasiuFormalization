@@ -24,7 +24,7 @@ theorem awayIntegralLevelOriginalLimitMap_unsignedSwap :
     originalPrescribedSwapLimitLeg]
 
 theorem awayIntegralLevelOriginalLimitAction_unsignedSwap :
-    (awayIntegralLevelOriginalLimitAction p hp hp5 (awayIntegralLevelUnsignedSwap p hp)).hom.left =
+    (awayIntegralLevelOriginalLimitAction p hp hp5 (awayIntegralLevelUnsignedSwap p hp)).asIso.hom.left =
       originalPrescribedSwapLimitMap ((basePrime p hp).localRing) :=
   awayIntegralLevelOriginalLimitMap_unsignedSwap p hp hp5
 

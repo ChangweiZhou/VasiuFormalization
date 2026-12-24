@@ -14,15 +14,15 @@ variable (p : ℕ) (hp : p.Prime) (hp5 : 5 ≤ p)
 
 theorem awayPrincipalThreeSwap_intertwining
     (g : generalLinearTwoAwayFromPPrincipalLevel p hp 3) :
-    (awayPrincipalThreeOriginalLimitAction p hp hp5 g).hom.left ≫
+    (awayPrincipalThreeOriginalLimitAction p hp hp5 g).asIso.hom.left ≫
       originalPrescribedSwapLimitMap ((basePrime p hp).localRing) =
     originalPrescribedSwapLimitMap ((basePrime p hp).localRing) ≫
       (awayPrincipalThreeOriginalLimitAction p hp hp5
-        (originalPrincipalThreeUnsignedSwapConjugate p hp hp5 g)).hom.left :=
+        (originalPrincipalThreeUnsignedSwapConjugate p hp hp5 g)).asIso.hom.left :=
   originalSwapLimit_intertwining ((basePrime p hp).localRing)
-    (awayPrincipalThreeOriginalLimitAction p hp hp5 g).hom.left
+    (awayPrincipalThreeOriginalLimitAction p hp hp5 g).asIso.hom.left
     (awayPrincipalThreeOriginalLimitAction p hp hp5
-      (originalPrincipalThreeUnsignedSwapConjugate p hp hp5 g)).hom.left
+      (originalPrincipalThreeUnsignedSwapConjugate p hp hp5 g)).asIso.hom.left
     (awayPrincipalThreeInverseResidueStageMap p hp hp5 g)
     (awayPrincipalThreeInverseResidueStageMap p hp hp5
       (originalPrincipalThreeUnsignedSwapConjugate p hp hp5 g))

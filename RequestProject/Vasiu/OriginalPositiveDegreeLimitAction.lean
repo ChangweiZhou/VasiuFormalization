@@ -40,7 +40,12 @@ theorem originalPositiveDegreeLimitIso_inv (a : originalInvertiblePositiveDegree
 def originalPositiveDegreeLimitOverIso (a : originalInvertiblePositiveDegrees R) :
     Aut (Over.mk (originalPrescribedDrinfeldLimitBase R ≫
       Spec.map (CommRingCat.ofHom (algebraMap R (CoordinateRing R))))) :=
-  Over.isoMk (originalPositiveDegreeLimitIso R a) (by
+  Aut.of <| Over.isoMk
+    (f := Over.mk (originalPrescribedDrinfeldLimitBase R ≫
+      Spec.map (CommRingCat.ofHom (algebraMap R (CoordinateRing R)))))
+    (g := Over.mk (originalPrescribedDrinfeldLimitBase R ≫
+      Spec.map (CommRingCat.ofHom (algebraMap R (CoordinateRing R)))))
+    (originalPositiveDegreeLimitIso R a) (by
     rw [originalPositiveDegreeLimitIso_hom]
     exact originalPositiveDegreeLimitMap_ground R a)
 
@@ -50,11 +55,13 @@ def originalPositiveDegreeLimitAction :
         Spec.map (CommRingCat.ofHom (algebraMap R (CoordinateRing R))))) where
   toFun := originalPositiveDegreeLimitOverIso R
   map_one' := by
+    apply Aut.ext
     apply Iso.ext
     apply Over.OverMorphism.ext
     change (originalPositiveDegreeLimitIso R 1).hom = 𝟙 _
     rw [originalPositiveDegreeLimitIso_hom,originalPositiveDegreeLimitMap_one]
   map_mul' a b := by
+    apply Aut.ext
     apply Iso.ext
     apply Over.OverMorphism.ext
     change (originalPositiveDegreeLimitIso R (a*b)).hom =
@@ -64,11 +71,11 @@ def originalPositiveDegreeLimitAction :
       (originalPositiveDegreeLimitMap_mul R b a)
 
 @[simp] theorem originalPositiveDegreeLimitAction_hom (a : originalInvertiblePositiveDegrees R) :
-    (originalPositiveDegreeLimitAction R a).hom.left = originalPositiveDegreeLimitMap R a :=
+    (originalPositiveDegreeLimitAction R a).asIso.hom.left = originalPositiveDegreeLimitMap R a :=
   originalPositiveDegreeLimitIso_hom R a
 
 theorem originalPositiveDegreeLimitAction_inverse (a : originalInvertiblePositiveDegrees R) :
-    ((originalPositiveDegreeLimitAction R a)⁻¹).hom.left =
+    ((originalPositiveDegreeLimitAction R a)⁻¹).asIso.hom.left =
     originalPrescribedSwapLimitMap R ≫ originalPositiveDegreeLimitMap R a ≫
       originalPrescribedSwapLimitMap R := originalPositiveDegreeLimitIso_inv R a
 

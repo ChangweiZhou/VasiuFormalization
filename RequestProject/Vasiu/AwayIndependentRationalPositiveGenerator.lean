@@ -74,12 +74,14 @@ theorem awayIndependentRationalPositiveLimitIso_ground
 def awayIndependentRationalPositiveLimitAut
     (d : ℕ) (hd : 0 < d) (hdp : Nat.Coprime d p) :
     Aut (Over.mk (awayIndependentRationalGenericStructure p hp hp5)) :=
-  Over.isoMk (awayIndependentRationalPositiveLimitIso p d hd hdp)
+  Aut.of <| Over.isoMk (f := Over.mk (awayIndependentRationalGenericStructure p hp hp5))
+    (g := Over.mk (awayIndependentRationalGenericStructure p hp hp5))
+    (awayIndependentRationalPositiveLimitIso p d hd hdp)
     (awayIndependentRationalPositiveLimitIso_ground p hp hp5 d hd hdp)
 
 @[simp] theorem awayIndependentRationalPositiveLimitAut_hom
     (d : ℕ) (hd : 0 < d) (hdp : Nat.Coprime d p) :
-    (awayIndependentRationalPositiveLimitAut p hp hp5 d hd hdp).hom.left =
+    (awayIndependentRationalPositiveLimitAut p hp hp5 d hd hdp).asIso.hom.left =
       (awayIndependentRationalPositiveLimitIso p d hd hdp).hom := rfl
 end VasiuICM
 #print axioms VasiuICM.awayIndependentRationalPositiveLimitIso
