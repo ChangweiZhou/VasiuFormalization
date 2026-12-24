@@ -23,7 +23,7 @@ theorem awayPrincipalLevelOriginalLimit_geometric_orbit
       v ≫ originalPrescribedDrinfeldLimitProjection ((basePrime p hp).localRing) i) :
     ∃ g : generalLinearTwoAwayFromPPrincipalLevel p hp i.val.val,
       u ≫ (awayPrincipalThreeOriginalLimitAction p hp hp5
-        (awayPrincipalLevelToThree p hp i.val.val i.property g)).hom.left = v := by
+        (awayPrincipalLevelToThree p hp i.val.val i.property g)).asIso.hom.left = v := by
   have h3 := originalLimit_projection_three_eq_of_projection_eq
     ((basePrime p hp).localRing) K u v i hi
   obtain ⟨c,hc,hci⟩ := originalLimit_geometric_exists_coherent_orbit

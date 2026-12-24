@@ -43,7 +43,7 @@ theorem nativeCyclicQuotientOverlap_preimage (b d : ZMod n) :
   let hsurj : Surjective (Sigma.desc (affineAutInvariantQuotientGraph p ρ)) :=
     ⟨(Sigma.desc (affineAutInvariantQuotientGraph p ρ)).homeomorph.surjective⟩
   exact @graphStableOpen_preimage_openImage _ _ q (Multiplicative (ZMod n))
-    (fun c => (ρ c⁻¹).hom.left)
+    (fun c => (ρ c⁻¹).asIso.hom.left)
     (affineAutInvariantQuotientGraph p ρ)
     (affineAutInvariantQuotientGraph_fst p ρ)
     (affineAutInvariantQuotientGraph_snd p ρ)
