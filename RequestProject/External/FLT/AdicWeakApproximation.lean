@@ -68,7 +68,7 @@ theorem exists_mul_sub_small {a b : A} {gamma : ℤᵐ⁰} (hg : gamma ≠ 0)
       (ENat.coe_le_coe.mpr hga)
   have hb : b ∈ v.asIdeal ^ multiplicity v.asIdeal (Ideal.span {a}) := by
     rwa [← v.intValuation_le_pow_iff_mem, ← intValuation_multiplicity v ha]
-  rw [← Ideal.irreducible_pow_sup_of_ge hI v.irreducible n hm] at hb
+  rw [← Ideal.irreducible_pow_sup_of_ge v.irreducible n hm] at hb
   obtain ⟨x, hx, z, hz, hxz⟩ := Submodule.mem_sup.mp hb
   obtain ⟨y, hy⟩ := Ideal.mem_span_singleton'.mp hz
   refine ⟨y, ?_⟩
@@ -94,25 +94,49 @@ theorem approximate_integral_fraction (x : F) (hx : v.valuation F x ≤ 1)
     div_lt_iff₀ (WithZero.pos_iff_ne_zero.mpr hvd)]
   exact ha.trans_lt (by simpa [mul_comm] using! hgg)
 
+/-- Mathlib Dec 2026: `Valued.mem_nhds` is stated with the restricted valuation, so a ball of
+radius `gamma : ℤᵐ⁰ˣ` is shown to be a neighbourhood through a point of valuation `gamma`. -/
+theorem adicBall_mem_nhds (w : HeightOneSpectrum A) (x : w.adicCompletion F) (gamma : ℤᵐ⁰ˣ) :
+    {y : w.adicCompletion F | Valued.v (y - x) < gamma} ∈ nhds x := by
+  obtain ⟨z, hz⟩ := HeightOneSpectrum.valuedAdicCompletion_surjective (K := F) w (gamma : ℤᵐ⁰)
+  have hz0 : (Valued.v : Valuation (w.adicCompletion F) ℤᵐ⁰).restrict z ≠ 0 :=
+    ((Valuation.restrict_pos_iff _ z).mpr (by rw [hz]; exact zero_lt_iff.mpr gamma.ne_zero)).ne'
+  rw [Valued.mem_nhds]
+  refine ⟨Units.mk0 _ hz0, fun y hy => ?_⟩
+  simpa [hz] using hy
+
 theorem approximate_completion_integer (x : v.adicCompletion F)
     (hx : Valued.v x ≤ 1) (gamma : ℤᵐ⁰ˣ) :
     ∃ a : A, Valued.v (algebraMap A (v.adicCompletion F) a - x) < gamma := by
   have hball : {y : v.adicCompletion F | Valued.v (y - x) < gamma} ∈ nhds x :=
-    Valued.mem_nhds.mpr ⟨gamma, fun _ h => h⟩
-  have hint : {y : v.adicCompletion F | Valued.v y ≤ 1} ∈ nhds x :=
-    (Valued.isOpen_closedBall _ one_ne_zero).mem_nhds hx
-  obtain ⟨y, hy, hyint⟩ := UniformSpace.Completion.denseRange_coe.mem_nhds
-    (Filter.inter_mem hball hint)
+    adicBall_mem_nhds F v x gamma
+  have hint : {y : v.adicCompletion F | Valued.v y ≤ 1} ∈ nhds x := by
+    refine Filter.mem_of_superset
+      ((Valued.isOpen_closedBall (v.adicCompletion F) one_ne_zero).mem_nhds ?_) fun y hy => ?_
+    · simpa [Valuation.restrict_le_iff_le_embedding] using hx
+    · simpa [Valuation.restrict_le_iff_le_embedding] using hy
+  -- Mathlib Dec 2026: the adic completion is a structure around the uniform completion.
+  have hdense : DenseRange (fun y : WithVal (v.valuation F) => (y : v.adicCompletion F)) :=
+    (HeightOneSpectrum.adicCompletion.ofCompletion_surjective F v).denseRange.comp
+      UniformSpace.Completion.denseRange_coe (HeightOneSpectrum.adicCompletion.continuous_ofCompletion F v)
+  obtain ⟨y, hy, hyint⟩ := hdense.mem_nhds (Filter.inter_mem hball hint)
   have hy' : v.valuation F ((WithVal.equiv (v.valuation F)) y) ≤ 1 := by
     change Valued.v (y : v.adicCompletion F) ≤ 1 at hyint
-    rwa [Valued.valuedCompletion_apply] at hyint
+    change Valued.v (HeightOneSpectrum.adicCompletion.ofCompletion (y : (v.valuation F).Completion)) ≤ 1 at hyint
+    rwa [HeightOneSpectrum.adicCompletion.valued_ofCompletion_apply, Valued.valuedCompletion_apply] at hyint
   obtain ⟨a, ha⟩ := approximate_integral_fraction v F _ hy' gamma
   refine ⟨a, ?_⟩
   have ha' : Valued.v (algebraMap A (v.adicCompletion F) a -
       (y : v.adicCompletion F)) < gamma := by
     change Valued.v ((algebraMap A (WithVal (v.valuation F)) a : v.adicCompletion F) -
       (y : v.adicCompletion F)) < gamma
-    rw [← UniformSpace.Completion.coe_sub, Valued.valuedCompletion_apply]
+    change Valued.v ((HeightOneSpectrum.adicCompletion.equiv F v).symm
+      ((algebraMap A (WithVal (v.valuation F)) a : (v.valuation F).Completion)) -
+      (HeightOneSpectrum.adicCompletion.equiv F v).symm (y : (v.valuation F).Completion)) < gamma
+    rw [← map_sub]
+    change Valued.v (HeightOneSpectrum.adicCompletion.ofCompletion (_ : (v.valuation F).Completion)) < _
+    rw [HeightOneSpectrum.adicCompletion.valued_ofCompletion_apply, ← UniformSpace.Completion.coe_sub,
+      Valued.valuedCompletion_apply]
     exact ha
   have hh := Valuation.map_add_lt Valued.v ha' hy
   simpa only [sub_add_sub_cancel] using! hh
@@ -144,7 +168,7 @@ theorem approximate_integer_family {ι : Type*} (s : Finset ι)
       gamma i := by
     change Valued.v ((algebraMap A (WithVal ((primes i).valuation F))
       (a - f ⟨i,hi⟩)) : (primes i).adicCompletion F) < gamma i
-    rw [Valued.valuedCompletion_apply]
+    rw [HeightOneSpectrum.adicCompletion.valued_ofCompletion_apply, Valued.valuedCompletion_apply]
     change (primes i).valuation F (algebraMap A F (a - f ⟨i,hi⟩)) < gamma i
     rw [(primes i).valuation_of_algebraMap]
     exact hval.trans_lt (hn i)
@@ -195,10 +219,16 @@ theorem diagonal_dense {ι : Type*} [Fintype ι]
   rw [nhds_pi, Filter.mem_pi'] at ht
   obtain ⟨s, u, hu, hut⟩ := ht
   choose gamma hgamma using fun i => Valued.mem_nhds.mp (hu i)
-  obtain ⟨a, ha⟩ := approximate_completion_family F primes hinj x gamma
+  -- Mathlib Dec 2026: the radii live in the value group of the valuation; pass to `ℤᵐ⁰ˣ`.
+  obtain ⟨a, ha⟩ := approximate_completion_family F primes hinj x
+    (fun i => Units.map (MonoidWithZeroHom.ValueGroup₀.embedding :
+      _ →*₀ ℤᵐ⁰).toMonoidHom (gamma i))
   refine ⟨algebraMap F _ a, hut ?_, ⟨a, rfl⟩⟩
   intro i hi
-  exact hgamma i (ha i)
+  apply hgamma i
+  have h := ha i
+  simp only [Set.mem_setOf_eq, Valuation.restrict_lt_iff_lt_embedding]
+  exact h
 
 end VasiuICM.CMIntegralApproximation
 
