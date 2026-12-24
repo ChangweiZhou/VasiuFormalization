@@ -766,6 +766,8 @@ theorem restrictRightAlgHom_ambientToRight_entry (p q : G.Index) :
   exact AE3RepresentedComponentPiClosure.quotientRestrictRightDataOfReduced_mk_coordinateMap_entry
     O π hπ R₀ R M₀ G Chart I h D.left D.right D.reducedOverlap D.thickening p q
 
+-- Mathlib Dec 2026: instance search on polynomial rings needs Mathlib default transparency.
+set_option backward.isDefEq.respectTransparency true in
 /-- Pointwise polynomial-level compatibility of the two reduced overlap
 composites before localizing the represented `GL` coordinate ring at the
 determinant. -/
@@ -790,7 +792,7 @@ theorem restrictAlgHom_ambientToLeft_eq_ambientToRight_matrixPolynomial_apply
           D.restrictRightAlgHom O π hπ R₀ R M₀ G Chart I h
             (ambientToRight O π hπ R₀ R M₀ G Chart I h D
               (algebraMap R (GeneralLinearCoordinate.Coordinate G.Index R) a))
-      rw [AlgHom.commutes, AlgHom.commutes, AlgHom.commutes, AlgHom.commutes]
+      erw [AlgHom.commutes, AlgHom.commutes, AlgHom.commutes, AlgHom.commutes]
   | add p q hp hq =>
       calc
         D.restrictLeftAlgHom O π hπ R₀ R M₀ G Chart I h
