@@ -12,7 +12,7 @@ variable (p : X ⟶ Spec (.of O)) {G : Type} [Group G]
 variable (ρ : G →* Aut (Over.mk p))
 
 @[reassoc] theorem affineAutInvariantQuotientProjection_invariant (g : G) :
-    (ρ g).hom.left ≫ affineAutInvariantQuotientProjection p ρ =
+    (ρ g).asIso.hom.left ≫ affineAutInvariantQuotientProjection p ρ =
       affineAutInvariantQuotientProjection p ρ := by
   letI := p.sectionsAlgebra ⊤
   letI := affineAutSectionsAction p ρ
@@ -25,7 +25,7 @@ variable (ρ : G →* Aut (Over.mk p))
   have hs := affineAutSectionsRingMap_spec p ρ g⁻¹
   simp only [inv_inv] at hs
   apply (cancel_epi X.isoSpec.inv).mp
-  change X.isoSpec.inv ≫ ((ρ g).hom.left ≫ (X.isoSpec.hom ≫ quotientProj O Γ(X,⊤) G)) =
+  change X.isoSpec.inv ≫ ((ρ g).asIso.hom.left ≫ (X.isoSpec.hom ≫ quotientProj O Γ(X,⊤) G)) =
     X.isoSpec.inv ≫ (X.isoSpec.hom ≫ quotientProj O Γ(X,⊤) G)
   simp only [← Category.assoc]
   rw [← hs]

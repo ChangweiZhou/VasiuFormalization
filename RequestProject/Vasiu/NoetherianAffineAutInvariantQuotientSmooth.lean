@@ -17,7 +17,7 @@ variable {G : Type} [Group G] [Finite G] (ρ : G →* Aut (Over.mk p))
 theorem affineAutInvariantQuotientStructure_smooth_noetherian
     (l : G → (X ⟶ pullback p p))
     (hlfst : ∀ g, l g ≫ pullback.fst p p = 𝟙 X)
-    (hlsnd : ∀ g, l g ≫ pullback.snd p p = (ρ g).hom.left)
+    (hlsnd : ∀ g, l g ≫ pullback.snd p p = (ρ g).asIso.hom.left)
     (hd : Pairwise (fun g h => Disjoint (Set.range (l g)) (Set.range (l h)))) :
     Smooth (affineAutInvariantQuotientStructure p ρ) := by
   letI := p.sectionsAlgebra ⊤
