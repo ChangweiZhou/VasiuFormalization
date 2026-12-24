@@ -47,7 +47,7 @@ def awayIndependentRationalFullMatrixAction :
 
 @[simp] theorem awayIndependentRationalFullMatrixAction_hom
     (g : GeneralLinearTwoAwayFromPMatrixGroup (q := p) (hq := hp)) :
-    (awayIndependentRationalFullMatrixAction p hp hp5 g).hom.left =
+    (awayIndependentRationalFullMatrixAction p hp hp5 g).asIso.hom.left =
       awayIndependentRationalFullMatrixMap p hp g := rfl
 
 include hp5 in
@@ -61,11 +61,11 @@ theorem awayIndependentRationalFullMatrixMap_of_normalForm
 
 theorem awayIndependentRationalFullMatrixAction_equivariant
     (g : GeneralLinearTwoAwayFromPMatrixGroup (q := p) (hq := hp)) :
-    ICMGeometry.genericFibreMap (awayOriginalRationalLimitAction p hp hp5 g).hom.left
-      (awayOriginalRationalLimitAction p hp hp5 g).hom.w ≫
+    ICMGeometry.genericFibreMap (awayOriginalRationalLimitAction p hp hp5 g).asIso.hom.left
+      (awayOriginalRationalLimitAction p hp hp5 g).asIso.hom.w ≫
       (awayOriginalFullIndependentGenericIso p hp hp5).hom =
     (awayOriginalFullIndependentGenericIso p hp hp5).hom ≫
-      (awayIndependentRationalFullMatrixAction p hp hp5 g).hom.left :=
+      (awayIndependentRationalFullMatrixAction p hp hp5 g).asIso.hom.left :=
   awayIndependentRationalNormalFormSchemeCandidate_equivariant p hp hp5 g _
 
 /-- Transport of the GROUP PRESENTATION only, through the already-fixed
@@ -79,11 +79,11 @@ def awayIndependentRationalFullRepresentedAction :
 /-- Literal full-action equivariance on the fixed original represented group. -/
 theorem awayIndependentRationalFullRepresentedAction_equivariant
     (g : GeneralLinearTwoAwayFromPGroup.Points (RationalAwayFromPAdeleRing p hp)) :
-    ICMGeometry.genericFibreMap (awayOriginalRepresentedLimitAction p hp hp5 g).hom.left
-      (awayOriginalRepresentedLimitAction p hp hp5 g).hom.w ≫
+    ICMGeometry.genericFibreMap (awayOriginalRepresentedLimitAction p hp hp5 g).asIso.hom.left
+      (awayOriginalRepresentedLimitAction p hp hp5 g).asIso.hom.w ≫
       (awayOriginalFullIndependentGenericIso p hp hp5).hom =
     (awayOriginalFullIndependentGenericIso p hp hp5).hom ≫
-      (awayIndependentRationalFullRepresentedAction p hp hp5 g).hom.left :=
+      (awayIndependentRationalFullRepresentedAction p hp hp5 g).asIso.hom.left :=
   awayIndependentRationalFullMatrixAction_equivariant p hp hp5
     (GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) ℚ g)
 
@@ -93,6 +93,7 @@ theorem awayIndependentRationalFullRepresentedAction_integral
     (g : generalLinearTwoAwayFromPIntegralLevel (q := p) (hq := hp)) :
     awayIndependentRationalFullRepresentedAction p hp hp5 g.val =
       awayIndependentRationalIntegralLimitAction p hp hp5 g := by
+  apply Aut.ext
   apply Iso.ext
   apply Over.OverMorphism.ext
   apply (cancel_epi (awayOriginalFullIndependentGenericIso p hp hp5).hom).mp
@@ -104,6 +105,7 @@ theorem awayIndependentRationalFullRepresentedAction_positive
     (d : ℕ) (hd : 0 < d) (hdp : Nat.Coprime d p) :
     awayIndependentRationalFullRepresentedAction p hp hp5 (awayOriginalPositiveDegreePoint p hp d hd) =
       awayIndependentRationalPositiveLimitAut p hp hp5 d hd hdp := by
+  apply Aut.ext
   apply Iso.ext
   apply Over.OverMorphism.ext
   apply (cancel_epi (awayOriginalFullIndependentGenericIso p hp hp5).hom).mp
