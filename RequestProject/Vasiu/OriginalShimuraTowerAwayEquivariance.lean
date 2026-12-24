@@ -27,7 +27,7 @@ theorem originalShimuraTowerPeriodMap_away_equivariant
     (x : ComplexShimuraTowerPoints)
     (h : GeneralLinearTwoAwayFromPGroup.Points (RationalAwayFromPAdeleRing p hp)) :
     originalShimuraTowerPeriodMap p hp h3p x ≫
-      (awayIndependentRationalFullRepresentedAction p hp hp5 h).hom.left =
+      (awayIndependentRationalFullRepresentedAction p hp hp5 h).asIso.hom.left =
     originalShimuraTowerPeriodMap p hp h3p
       (towerRightTranslate (originalAwayNativeRightParameter p hp h) x) := by
   induction x using Quotient.inductionOn with
