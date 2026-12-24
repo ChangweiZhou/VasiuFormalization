@@ -54,6 +54,28 @@ theorem cube_rel_of_sq_zero {D : Type*} [CommRing D] (x y u v n : D)
   linear_combination hxy + (3 * n) * huv
     + (3 * x * u ^ 2 - 3 * (x + y) * (u + v) ^ 2 + n * (u ^ 3 - (u + v) ^ 3)) * hn
 
+-- Dec 2 Mathlib: with all of Mathlib imported, the right self-action
+-- `Module CoordinateRingᵐᵒᵖ CoordinateRing` that the dual numbers need was searched
+-- through unrelated algebras until timeout; these are Mathlib's own instances, given once.
+local instance (priority := high) coordinateRing_smulOpSelf :
+    SMul CoordinateRingᵐᵒᵖ CoordinateRing :=
+  Mul.toSMulMulOpposite CoordinateRing
+local instance (priority := high) coordinateRing_moduleOpSelf :
+    Module CoordinateRingᵐᵒᵖ CoordinateRing :=
+  @Semiring.toOppositeModule CoordinateRing (CommSemiring.toSemiring)
+local instance (priority := high) coordinateRing_isCentralScalarSelf :
+    IsCentralScalar CoordinateRing CoordinateRing :=
+  ⟨fun m x => mul_comm x m⟩
+local instance (priority := high) coordinateRing_distribMulActionSelf' :
+    DistribMulAction CoordinateRing CoordinateRing :=
+  (@Semiring.toModule CoordinateRing (CommSemiring.toSemiring)).toDistribMulAction
+local instance (priority := high) coordinateRing_distribMulActionOpSelf :
+    DistribMulAction CoordinateRingᵐᵒᵖ CoordinateRing :=
+  coordinateRing_moduleOpSelf.toDistribMulAction
+local instance (priority := high) coordinateRing_smulCommClassOpSelf :
+    SMulCommClass CoordinateRing CoordinateRingᵐᵒᵖ CoordinateRing :=
+  ⟨fun r s x => (mul_assoc r x (MulOpposite.unop s)).symm⟩
+
 /-- The dual numbers over the fine level-three coordinate ring: a non-reduced
 `ℚ`-algebra. -/
 abbrev DualCoord : Type := DualNumber CoordinateRing
