@@ -284,7 +284,14 @@ lemma summable_bound : Summable (bound N) := by
     have := hg.comp_injective PNat.coe_injective
     simp at this
     exact this
-  exact h1.mul_of_nonneg h2 (fun p => by positivity) (fun p => by positivity)
+  -- Mathlib Dec 2026: the nonnegativity side goals are stated pointwise to avoid a `whnf`
+  -- timeout on the function order.
+  have hf' : (0 : ℕ+ → ℝ) ≤ fun p : ℕ+ => 4 * ρ N ^ ((p : ℕ) - 1) := fun p => by
+    simp only [Pi.zero_apply]; positivity
+  have hg' : (0 : ℕ+ → ℝ) ≤ fun p : ℕ+ => ((p : ℕ) : ℝ) * ρ N ^ (p : ℕ) := fun p => by
+    simp only [Pi.zero_apply]; positivity
+  have h3 := Summable.mul_of_nonneg (ι := ℕ+) (ι' := ℕ+) h1 h2 hf' hg'
+  exact h3
 
 lemma exp_le (a₁ : ℕ) (ha₁ : a₁ < N) (p : ℕ+ × ℕ+) :
     (p.1 : ℕ) - 1 + (p.2 : ℕ) ≤ ((p.1 : ℕ) * N - a₁) * (p.2 : ℕ) ∧
