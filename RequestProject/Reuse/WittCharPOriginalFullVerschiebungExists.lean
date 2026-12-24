@@ -54,16 +54,16 @@ theorem wittCharPOriginal_exists_fullWittVerschiebung :
       (p : (WittVector p A)) (wittFullKernelDivided_relation p A) U a v
   refine ⟨V, ?_, ?_⟩
   · intro a q
-    dsimp only [V, LinearMap.comp_apply, LinearEquiv.coe_coe]
-    rw [c.map_smul, hDc, hDcV]
-    rw [ringHomTensorLinearEquiv_tmul]
+    dsimp only [V, LinearMap.comp_apply, LinearEquiv.coe_coe, LinearMap.coe_ofClass]
+    erw [c.map_smul, hDc, hDcV]
+    erw [ringHomTensorLinearEquiv_tmul]
     congr 1
     rw [hcoe]
     exact c.symm_apply_apply _
   · intro a x
-    dsimp only [V, LinearMap.comp_apply, LinearEquiv.coe_coe]
-    rw [c.map_smul, hFc]
+    dsimp only [V, LinearMap.comp_apply, LinearEquiv.coe_coe, LinearMap.coe_ofClass]
+    erw [c.map_smul, hFc]
     rw [idealNormalVerschiebungLinearization_frobenius]
-    rw [T.map_smul, ringHomTensorLinearEquiv_tmul]
+    erw [T.map_smul, ringHomTensorLinearEquiv_tmul]
     rw [c.symm_apply_apply]
 end VasiuICM

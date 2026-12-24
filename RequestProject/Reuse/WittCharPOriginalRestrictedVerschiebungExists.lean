@@ -48,16 +48,16 @@ theorem wittCharPOriginal_exists_restrictedVerschiebung :
   · intro a q
     obtain ⟨q0, rfl⟩ := (normalCoordinateSubmoduleEquiv (wittCharPRestrictedSubring p A k ρ hρ n hn) P (RingHom.ker (wittCharPRestrictedConstantCoeff p A k ρ hρ n hn)) (Fin r) (Fin s) Q e hc).surjective q
     rw [← heD]
-    dsimp only [V, LinearMap.comp_apply, LinearEquiv.coe_coe]
-    rw [e.symm.map_smul, e.symm_apply_apply, hDcV, ringHomTensorLinearEquiv_tmul]
+    dsimp only [V, LinearMap.comp_apply, LinearEquiv.coe_coe, LinearMap.coe_ofClass]
+    erw [e.symm.map_smul, e.symm_apply_apply, hDcV, ringHomTensorLinearEquiv_tmul]
     rw [normalCoordinateSubmoduleEquiv_coe]
   · intro a x
     obtain ⟨v, rfl⟩ := e.surjective x
     rw [← heF]
-    dsimp only [V, LinearMap.comp_apply, LinearEquiv.coe_coe]
-    rw [e.symm.map_smul, e.symm_apply_apply]
+    dsimp only [V, LinearMap.comp_apply, LinearEquiv.coe_coe, LinearMap.coe_ofClass]
+    erw [e.symm.map_smul, e.symm_apply_apply]
     rw [idealNormalVerschiebungLinearization_frobenius]
-    rw [T.map_smul, ringHomTensorLinearEquiv_tmul]
+    erw [T.map_smul, ringHomTensorLinearEquiv_tmul]
 end VasiuICM
 set_option pp.universes true
 #check @VasiuICM.wittCharPOriginal_exists_restrictedVerschiebung

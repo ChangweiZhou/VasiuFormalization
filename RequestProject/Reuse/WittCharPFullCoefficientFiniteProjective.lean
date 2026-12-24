@@ -2,6 +2,7 @@ import RequestProject.Reuse.WittCharPFullCoefficientFrame
 import RequestProject.Reuse.RingHomScalarExtensionData
 import Mathlib.RingTheory.TensorProduct.Finite
 import Mathlib.Algebra.Module.Projective
+import Mathlib.LinearAlgebra.TensorProduct.Projective
 noncomputable section
 open TensorProduct
 namespace VasiuICM
