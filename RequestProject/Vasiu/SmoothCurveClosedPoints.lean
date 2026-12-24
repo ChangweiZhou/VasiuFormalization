@@ -18,7 +18,7 @@ theorem dimensionLEOne_of_standardSmoothCurve
   letI : Algebra.Etale P S := hg
   let e : P ≃ₐ[K] Polynomial K :=
     (MvPolynomial.renameEquiv K (Equiv.ofUnique (Fin 1) PUnit.{1})).trans
-      (MvPolynomial.uniqueAlgEquiv K)
+      (MvPolynomial.uniqueAlgEquiv K PUnit.{1})
   letI : IsPrincipalIdealRing P :=
     IsPrincipalIdealRing.of_surjective e.symm.toRingHom e.symm.surjective
   exact dimensionLEOne_of_quasiFinite P S
