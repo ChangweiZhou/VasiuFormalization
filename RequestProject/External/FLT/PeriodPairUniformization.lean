@@ -933,7 +933,9 @@ private theorem _root_.PeriodPair.kw_analyticOnNhd_addΦ : AnalyticOnNhd ℂ (L.
   have hP' := L.analyticOnNhd_derivWeierstrassP z hz
   have hPw := L.kw_analyticAt_weierstrassP_add hzw
   unfold kwAddΦ
-  fun_prop
+  -- Mathlib Dec 2026: `fun_prop` times out here; the same analyticity, assembled by hand.
+  exact ((analyticAt_const.mul ((hP.sub analyticAt_const).pow 2)).mul
+    ((hPw.add hP).add analyticAt_const)).sub ((hP'.sub analyticAt_const).pow 2)
 
 p2m_export "PeriodPair" "kw_analyticOnNhd_addΦ"
 
@@ -993,7 +995,11 @@ private theorem _root_.PeriodPair.kw_addΦ_removable_at_neg (hw : w ∉ L.lattic
         (-w) (by simp)
     have hP := L.analyticOnNhd_weierstrassP (-w) hnw
     have hP' := L.analyticOnNhd_derivWeierstrassP (-w) hnw
-    fun_prop
+    -- Mathlib Dec 2026: `fun_prop` times out here; the same analyticity, assembled by hand.
+    have hzw2 : AnalyticAt ℂ (fun z : ℂ => (z + w) ^ 2) (-w) :=
+      (analyticAt_id.add analyticAt_const).pow 2
+    exact ((analyticAt_const.mul (hg_an.pow 2)).mul ((analyticAt_const.add (hzw2.mul hE')).add
+      (hzw2.mul (hP.add analyticAt_const)))).sub ((hP'.sub analyticAt_const).pow 2)
   ·
     have hmem : (L.lattice : Set ℂ)ᶜ ∈ 𝓝 (-w) := L.isClosed_lattice.isOpen_compl.mem_nhds hnw
     filter_upwards [mem_nhdsWithin_of_mem_nhds hmem, self_mem_nhdsWithin,
@@ -1170,7 +1176,9 @@ private theorem _root_.PeriodPair.kw_analyticOnNhd_addΨ : AnalyticOnNhd ℂ (L.
   have hPw := L.kw_analyticAt_weierstrassP_add hzw
   have hP'w := L.kw_analyticAt_derivWeierstrassP_add hzw
   unfold kwAddΨ
-  fun_prop
+  -- Mathlib Dec 2026: `fun_prop` times out here; the same analyticity, assembled by hand.
+  exact ((((hP.sub analyticAt_const).mul hP'w).add ((hP'.sub analyticAt_const).mul hPw)).add
+    (hP.mul analyticAt_const)).sub (analyticAt_const.mul hP')
 
 p2m_export "PeriodPair" "kw_analyticOnNhd_addΨ"
 
