@@ -287,6 +287,7 @@ theorem generalLinearThreeAwayFromPIntegralLevel_isClosed
               (StandardModularAdjointCompactness.AwayFromP.integralRingHom p hp))} by
         ext g
         exact GeneralLinearIntegralCompactness.mem_pointIntegralSubgroup_iff _ g]
+  rw [Set.setOf_and]
   apply IsClosed.inter
   · change IsClosed
       {g : GeneralLinearThreeAwayFromPGroup.Points

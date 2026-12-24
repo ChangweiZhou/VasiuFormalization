@@ -13,5 +13,9 @@ import RequestProject.External.FLT.P2MUtil
 import RequestProject.External.FLT.WeilPairing.P2M.Sol.S_WeierstrassCurve_Affine_finrank_fieldRange_mulPull_le
 import RequestProject.External.FLT.WeilPairing.Compat
 
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 open WeierstrassCurve WeierstrassCurve.Affine WeierstrassCurve.Affine.Point
 theorem WeierstrassCurve.Affine.finrank_fieldRange_mulPull_le {F K : Type*} [Field F] [Field K] [Algebra F K] [DecidableEq K] [IsAlgClosed K] (W : WeierstrassCurve F) [W.IsElliptic] {n : ℤ} (hgood : MulGood W K n) : FiniteDimensional (mulPull W K n).fieldRange (W⁄K).FunctionField ∧ Module.finrank (mulPull W K n).fieldRange (W⁄K).FunctionField ≤ n.natAbs ^ 2 := by p2m_exact_reverting @_root_.P2MW.S_WeierstrassCurve_Affine_finrank_fieldRange_mulPull_le.solution

@@ -74,6 +74,7 @@ def unitPairSet : Set (ℤ_[p] × ℤ_[p]) :=
   {z | z.1 * z.2 = 1 ∧ z.2 * z.1 = 1}
 
 theorem unitPairSet_isClosed : IsClosed (unitPairSet p) := by
+  rw [unitPairSet, Set.setOf_and]
   apply IsClosed.inter
   · exact isClosed_eq (continuous_fst.mul continuous_snd) continuous_const
   · exact isClosed_eq (continuous_snd.mul continuous_fst) continuous_const
