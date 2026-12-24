@@ -19,13 +19,18 @@ variable (hQ : (schemeHomOverToOverHom Q)^n=1) (b : ZMod n)
 
 def cyclicCosetTranslationOverAction : Multiplicative (ZMod n) →*
     Aut (Over.mk ((G.cyclicCosetComplement n P Q b).ι ≫ G.hom)) where
-  toFun c := Over.isoMk (G.cyclicCosetTranslationIso n P Q hP hQ b c.toAdd)
+  toFun c := Aut.of <| Over.isoMk
+    (f := Over.mk ((G.cyclicCosetComplement n P Q b).ι ≫ G.hom))
+    (g := Over.mk ((G.cyclicCosetComplement n P Q b).ι ≫ G.hom))
+    (G.cyclicCosetTranslationIso n P Q hP hQ b c.toAdd)
     (G.cyclicCosetTranslationMap_over n P Q hP hQ b c.toAdd)
   map_one' := by
+    apply Aut.ext
     apply Iso.ext
     apply Over.OverMorphism.ext
     exact G.cyclicCosetTranslationMap_zero n P Q hP hQ b
   map_mul' c d := by
+    apply Aut.ext
     apply Iso.ext
     apply Over.OverMorphism.ext
     change G.cyclicCosetTranslationMap n P Q hP hQ b (c.toAdd+d.toAdd) =
@@ -35,7 +40,7 @@ def cyclicCosetTranslationOverAction : Multiplicative (ZMod n) →*
 
 @[simp] theorem cyclicCosetTranslationOverAction_hom_left
     (c : Multiplicative (ZMod n)) :
-    (G.cyclicCosetTranslationOverAction n P Q hP hQ b c).hom.left =
+    (G.cyclicCosetTranslationOverAction n P Q hP hQ b c).asIso.hom.left =
       G.cyclicCosetTranslationMap n P Q hP hQ b c.toAdd := rfl
 
 #print axioms cyclicCosetTranslationOverAction

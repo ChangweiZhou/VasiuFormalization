@@ -18,7 +18,7 @@ local instance actualArithmeticReadbackCompatibleKernelMulOne :
 @[reassoc] theorem awayPrincipalThreeOriginalLimitAction_projection
     (g : generalLinearTwoAwayFromPPrincipalLevel p hp 3)
     (i : ThreeDivisibleUnitDrinfeldLevel ((basePrime p hp).localRing)) :
-    (awayPrincipalThreeOriginalLimitAction p hp hp5 g).hom.left ≫
+    (awayPrincipalThreeOriginalLimitAction p hp hp5 g).asIso.hom.left ≫
         originalPrescribedDrinfeldLimitProjection ((basePrime p hp).localRing) i =
       originalPrescribedDrinfeldLimitProjection ((basePrime p hp).localRing) i ≫
         originalReductionKernelMap ((basePrime p hp).localRing)
