@@ -20,10 +20,10 @@ local instance : (SheafOfModules.toSheaf.{u} X.ringCatSheaf).PreservesZeroMorphi
 lemma abelianConnectingClass_transport
     {S : ShortComplex (Sheaf (_root_.Opens.grothendieckTopology X) AddCommGrpCat.{u})}
     (hS : S.ShortExact) {U V : X.Opens} (h : U = V)
-    (z : S.X₃.val.obj (op V)) :
+    (z : S.X₃.obj.obj (op V)) :
     cast (congrArg (fun W => ↥(S.X₁.H' 1 W)) h)
       ((Ext.mk₀ ((freeAbelianOpenHomEquiv U S.X₃).symm
-        (S.X₃.val.map (eqToHom h).op z))).comp hS.extClass (zero_add 1)) =
+        (S.X₃.obj.map (eqToHom h).op z))).comp hS.extClass (zero_add 1)) =
       (Ext.mk₀ ((freeAbelianOpenHomEquiv V S.X₃).symm z)).comp
         hS.extClass (zero_add 1) := by
   subst V
@@ -57,18 +57,18 @@ theorem moduleExtToAbelianH_exists_mayerVietoris_class
       (SheafOfModules.toSheaf.{u} X.ringCatSheaf)
       (moduleForget_preservesZeroMorphisms (X := X))
   let M := _root_.Opens.mayerVietorisSquare U V
-  let zUV : T.X₃.val.obj (op (U ⊔ V)) :=
-    T.X₃.val.map (eqToHom hcover).op z
-  have ha' : T.g.hom.app (op M.X₂) a = T.X₃.val.map M.f₂₄.op zUV := by
+  let zUV : T.X₃.obj.obj (op (U ⊔ V)) :=
+    T.X₃.obj.map (eqToHom hcover).op z
+  have ha' : T.g.hom.app (op M.X₂) a = T.X₃.obj.map M.f₂₄.op zUV := by
     change Scheme.Modules.Hom.app S.g U a =
-      (T.X₃.val.map (eqToHom hcover).op ≫
-        T.X₃.val.map (homOfLE le_sup_left).op) z
+      (T.X₃.obj.map (eqToHom hcover).op ≫
+        T.X₃.obj.map (homOfLE le_sup_left).op) z
     rw [← Functor.map_comp]
     exact ha
-  have hb' : T.g.hom.app (op M.X₃) b = T.X₃.val.map M.f₃₄.op zUV := by
+  have hb' : T.g.hom.app (op M.X₃) b = T.X₃.obj.map M.f₃₄.op zUV := by
     change Scheme.Modules.Hom.app S.g V b =
-      (T.X₃.val.map (eqToHom hcover).op ≫
-        T.X₃.val.map (homOfLE le_sup_right).op) z
+      (T.X₃.obj.map (eqToHom hcover).op ≫
+        T.X₃.obj.map (homOfLE le_sup_right).op) z
     rw [← Functor.map_comp]
     exact hb
   obtain ⟨c, hc, hclass⟩ := mayerVietoris_exists_localLift_class

@@ -44,7 +44,7 @@ theorem affineAutInvariantQuotientProjection_finiteEtale_surjective
     [Finite G] [LocallyOfFinitePresentation p]
     (l : G → (X ⟶ pullback p p))
     (hlfst : ∀ g, l g ≫ pullback.fst p p = 𝟙 X)
-    (hlsnd : ∀ g, l g ≫ pullback.snd p p = (ρ g).hom.left)
+    (hlsnd : ∀ g, l g ≫ pullback.snd p p = (ρ g).asIso.hom.left)
     (hd : Pairwise (fun g h => Disjoint (Set.range (l g)) (Set.range (l h)))) :
     IsFinite (affineAutInvariantQuotientProjection p ρ) ∧
       Etale (affineAutInvariantQuotientProjection p ρ) ∧
