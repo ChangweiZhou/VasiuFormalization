@@ -31,10 +31,10 @@ def LocalLinearHom.precompose {U : X.Opens} (φ : M ⟶ N)
 /-- Actual sheaf morphism of custom internal Hom objects. -/
 def localHomPrecompose (φ : M ⟶ N) : localHom N P ⟶ localHom M P := by
   letI (U : X.Opensᵒᵖ) :
-      Module (X.ringCatSheaf.val.obj U) ((localLinearHomAbPresheaf N P).obj U) :=
+      Module (X.ringCatSheaf.obj.obj U) ((localLinearHomAbPresheaf N P).obj U) :=
     inferInstanceAs (Module Γ(X,U.unop) (LocalLinearHom N P U.unop))
   letI (U : X.Opensᵒᵖ) :
-      Module (X.ringCatSheaf.val.obj U) ((localLinearHomAbPresheaf M P).obj U) :=
+      Module (X.ringCatSheaf.obj.obj U) ((localLinearHomAbPresheaf M P).obj U) :=
     inferInstanceAs (Module Γ(X,U.unop) (LocalLinearHom M P U.unop))
   exact {
     val :=

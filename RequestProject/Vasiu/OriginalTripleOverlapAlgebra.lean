@@ -47,12 +47,11 @@ theorem exists_affineAtlas_triple_tensorAlgEquiv
   obtain ⟨e,heL,heR⟩ := A.exists_affineAtlas_triple_tensorSections U V W
   let E : (Γ(A.carrier,UV) ⊗[Γ(A.carrier,U.1)] Γ(A.carrier,UW)) ≃ₐ[R]
       Γ(A.carrier,UV ⊓ UW) :=
-    { e with
-      commutes' := by
+    AlgEquiv.ofCommutes (e := e) (by
         intro r
         change e (algebraMap R (Γ(A.carrier,UV) ⊗[Γ(A.carrier,U.1)] Γ(A.carrier,UW)) r) = _
         rw [Algebra.TensorProduct.algebraMap_apply, heL]
-        exact (A.affineAtlasRestriction UV (UV ⊓ UW) inf_le_left).commutes r }
+        exact (A.affineAtlasRestriction UV (UV ⊓ UW) inf_le_left).commutes r)
   exact ⟨E,heL,heR⟩
 
 /-- Equality transport retains the literal structural scalar action. -/
@@ -62,7 +61,7 @@ def affineAtlasOpenSectionsCongr {U V : A.carrier.Opens} (h : U = V) :
     Γ(A.carrier,U) ≃ₐ[R] Γ(A.carrier,V) := by
   letI := A.hom.sectionsAlgebra U
   letI := A.hom.sectionsAlgebra V
-  refine { openSectionsCongr h with commutes' := ?_ }
+  refine AlgEquiv.ofCommutes (e := openSectionsCongr h) ?_
   intro r
   subst V
   simp [openSectionsCongr]
