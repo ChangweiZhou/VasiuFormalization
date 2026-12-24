@@ -44,9 +44,13 @@ theorem valued_algebraMap (r : R) :
 theorem ball_mem_nhds (x t : v.adicCompletion K) (ht : t ≠ 0) :
     {z : v.adicCompletion K | Valued.v (z - x) < Valued.v t} ∈ nhds x := by
   -- PORT: v4.28 `Valued.mem_nhds` takes the radius in `ℤᵐ⁰ˣ` directly (no `restrict`).
-  refine Valued.mem_nhds.mpr ⟨Units.mk0 (Valued.v t)
-    ((Valuation.ne_zero_iff (Valued.v : Valuation (v.adicCompletion K) _)).mpr ht), fun z hz => ?_⟩
-  rwa [Set.mem_setOf_eq, Units.val_mk0] at hz
+  -- Mathlib Dec 2026: `Valued.mem_nhds` takes the radius in the value group of `v.restrict`.
+  have ht0 : (Valued.v : Valuation (v.adicCompletion K) (WithZero (Multiplicative ℤ))).restrict t ≠ 0 :=
+    ((Valuation.restrict_pos_iff _ t).mpr
+      (zero_lt_iff.mpr ((Valuation.ne_zero_iff _).mpr ht))).ne'
+  rw [Valued.mem_nhds]
+  refine ⟨Units.mk0 _ ht0, fun z hz => ?_⟩
+  simpa [Valuation.restrict_lt_iff_lt_embedding] using hz
 
 theorem exists_valued_sub_algebraMap_lt (x t : v.adicCompletion K) (ht : t ≠ 0) :
     ∃ c : K, Valued.v (x - algebraMap K (v.adicCompletion K) c) < Valued.v t := by
