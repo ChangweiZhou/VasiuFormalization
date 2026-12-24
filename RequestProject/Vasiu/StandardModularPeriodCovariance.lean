@@ -44,7 +44,7 @@ theorem weierstrass_coordinates_of_homothety {L K : PeriodPair} {s : ℂ}
     ring
   · unfold PeriodPair.derivWeierstrassP
     rw [← e.tsum_eq, mul_neg, ← tsum_mul_left]
-    congr 1
+    refine congrArg (fun t => -t) ?_
     apply tsum_congr
     intro w
     change 2 / (s*z-s*(w:ℂ))^3 = _

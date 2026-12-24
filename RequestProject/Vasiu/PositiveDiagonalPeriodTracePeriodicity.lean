@@ -34,7 +34,7 @@ theorem positiveDiagonalPeriodTrace_periodic_small :
   intro z
   rw [positiveDiagonalPeriodTrace_eq_sum J d hd,
     positiveDiagonalPeriodTrace_eq_sum J d hd]
-  congr 1
+  refine congrArg (· - _) ?_
   rw [Fin.sum_univ_eq_sum_range
     (fun k : ℕ => (periodPair J).weierstrassP (z+1/(d:ℂ)+(k:ℂ)/(d:ℂ))) d,
     Fin.sum_univ_eq_sum_range
@@ -58,7 +58,7 @@ theorem positiveDiagonalPeriodTrace_periodic_tau :
   intro z
   rw [positiveDiagonalPeriodTrace_eq_sum J d hd,
     positiveDiagonalPeriodTrace_eq_sum J d hd]
-  congr 1
+  refine congrArg (· - _) ?_
   apply Finset.sum_congr rfl
   intro k hk
   have h := (periodPair J).weierstrassP_add_coe (z+(k.val:ℂ)/(d:ℂ))
