@@ -11,6 +11,13 @@ import RequestProject.Reuse.AnthropicAffineDilatationDefectDrop
 import RequestProject.Reuse.AnthropicStratumDilatation
 import RequestProject.Reuse.AnthropicDefectStratification
 
+/-- Mathlib Dec 2026: `AlgHom.mk` now also asks for `map_smul'`; this fills it with its default. -/
+private abbrev algHomMkC {R A B : Type*} [CommSemiring R] [Semiring A] [Semiring B]
+    [Algebra R A] [Algebra R B] (f : A →+* B)
+    (h : ∀ r : R, f (algebraMap R A r) = algebraMap R B r) : A →ₐ[R] B :=
+  { toRingHom := f, commutes' := h }
+
+
 set_option autoImplicit false
 
 attribute [local instance]
@@ -139,10 +146,10 @@ theorem NeronModelInfra.exists_hom_isIso_smoothnessDefect_add_one_le_of_smooth_p
       have hcompat' : CommRingCat.ofHom (algebraMap Γ(X, U) A') ≫ φ'r = φr := by
         apply Spec.map_injective
         rw [Spec.map_comp, hzφ, hza, haφ]
-      let φ : Γ(X, U) →ₐ[R] R' := AlgHom.mk φr.hom fun r => by
+      let φ : Γ(X, U) →ₐ[R] R' := algHomMkC φr.hom fun r => by
         have := congrArg (fun ψ => ψ.hom r) hcompat
         first | exact this | simpa only [CommRingCat.hom_comp, CommRingCat.hom_ofHom, RingHom.coe_comp, Function.comp_apply] using! this
-      let φ' : A' →ₐ[R] R' := AlgHom.mk φ'r.hom fun r => by
+      let φ' : A' →ₐ[R] R' := algHomMkC φ'r.hom fun r => by
         have h1 := congrArg (fun ψ => ψ.hom (algebraMap R Γ(X, U) r)) hcompat'
         have h2 := congrArg (fun ψ => ψ.hom r) hcompat
         simp only [CommRingCat.hom_comp, CommRingCat.hom_ofHom, RingHom.coe_comp, Function.comp_apply] at h1 h2

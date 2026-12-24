@@ -10,6 +10,13 @@ import RequestProject.Reuse.AnthropicWeakModelFamily
 import RequestProject.Reuse.AnthropicSmoothnessDefect
 import Mathlib.AlgebraicGeometry.Stalk
 
+/-- Mathlib Dec 2026: `AlgHom.mk` now also asks for `map_smul'`; this fills it with its default. -/
+private abbrev algHomMkC {R A B : Type*} [CommSemiring R] [Semiring A] [Semiring B]
+    [Algebra R A] [Algebra R B] (f : A →+* B)
+    (h : ∀ r : R, f (algebraMap R A r) = algebraMap R B r) : A →ₐ[R] B :=
+  { toRingHom := f, commutes' := h }
+
+
 set_option autoImplicit false
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry NeronModelInfra TensorProduct
@@ -72,7 +79,7 @@ theorem NeronModelInfra.exists_algHom_comap_maximalIdeal_eq_primeIdealOf_of_appl
     have h1 : ∀ t, φU.appTop.hom (U.ι.appTop.hom (f.appTop.hom t)) = ((φU ≫ U.ι) ≫ f).appTop.hom t := fun t => by
       simp only [Scheme.Hom.comp_appTop, CommRingCat.hom_comp, RingHom.comp_apply]
     rw [h1, hφU, x.2, ΓSpecIso_nat_apply, ΓSpecIso_inv_hom_apply]
-  let c : Γ(X, U) →ₐ[R] R' := AlgHom.mk c₀ hc₀
+  let c : Γ(X, U) →ₐ[R] R' := algHomMkC c₀ hc₀
   refine ⟨c, ?_⟩
 
   have hSpec : Spec.map (CommRingCat.ofHom c₀) = φU ≫ U.toSpecΓ := by

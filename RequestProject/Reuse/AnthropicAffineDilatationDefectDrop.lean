@@ -20,6 +20,13 @@ import RequestProject.Reuse.AnthropicAffineDilatationQuotient
 import Mathlib.RingTheory.Smooth.Flat
 import Mathlib.Tactic.Ring
 
+/-- Mathlib Dec 2026: `AlgHom.mk` now also asks for `map_smul'`; this fills it with its default. -/
+private abbrev algHomMkC {R A B : Type*} [CommSemiring R] [Semiring A] [Semiring B]
+    [Algebra R A] [Algebra R B] (f : A →+* B)
+    (h : ∀ r : R, f (algebraMap R A r) = algebraMap R B r) : A →ₐ[R] B :=
+  { toRingHom := f, commutes' := h }
+
+
 set_option autoImplicit false
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry NeronModelInfra TensorProduct
@@ -91,7 +98,7 @@ theorem NeronModelInfra.smoothnessDefect_affineDilatation_add_one_le_of_isSmooth
       · have hu : IsUnit (c.toRingHom g) := IsLocalRing.notMem_maximalIdeal.mp hcg
         let cg : Ag →+* R'' := IsLocalization.Away.lift g (g := c.toRingHom) hu
         have hcg_eq : ∀ a, cg (algebraMap A Ag a) = c a := IsLocalization.Away.lift_eq g hu
-        let ct : C →ₐ[R] R'' := AlgHom.mk (cg.comp (algebraMap C Ag)) (fun r' => by
+        let ct : C →ₐ[R] R'' := algHomMkC (cg.comp (algebraMap C Ag)) (fun r' => by
           change cg (algebraMap C Ag (algebraMap R C r')) = algebraMap R R'' r'
           rw [← IsScalarTower.algebraMap_apply R C Ag, IsScalarTower.algebraMap_apply R A Ag, hcg_eq,
             AlgHom.commutes])

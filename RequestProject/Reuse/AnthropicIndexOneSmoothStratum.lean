@@ -12,6 +12,13 @@ import RequestProject.Reuse.AnthropicUniformSmoothnessDefect
 import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 import Mathlib.AlgebraicGeometry.Noetherian
 
+/-- Mathlib Dec 2026: `AlgHom.mk` now also asks for `map_smul'`; this fills it with its default. -/
+private abbrev algHomMkC {R A B : Type*} [CommSemiring R] [Semiring A] [Semiring B]
+    [Algebra R A] [Algebra R B] (f : A →+* B)
+    (h : ∀ r : R, f (algebraMap R A r) = algebraMap R B r) : A →ₐ[R] B :=
+  { toRingHom := f, commutes' := h }
+
+
 set_option autoImplicit false
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry NeronModelInfra TensorProduct
@@ -200,7 +207,7 @@ theorem NeronModelInfra.exists_opens_inter_closure_eq_setOf_isSmoothAt_and_mem_f
       change IsLocalRing.residue R' (c (algebraMap R Γ(X, U) r)) = _
       rw [AlgHom.commutes]
       simp
-    let ψ : Γ(X, U) ⧸ J →ₐ[IsLocalRing.ResidueField R] IsLocalRing.ResidueField R' := AlgHom.mk ψ₀ hψcomm
+    let ψ : Γ(X, U) ⧸ J →ₐ[IsLocalRing.ResidueField R] IsLocalRing.ResidueField R' := algHomMkC ψ₀ hψcomm
     have hψ : ∀ a, ψ (Ideal.Quotient.mk J a) = IsLocalRing.residue R' (c a) := fun a => rfl
     refine ⟨IsLocalRing.ResidueField R', inferInstance, inferInstance, hfs,
       ⟨Ideal.ResidueField.liftₐ 𝔰.asIdeal ψ ?_ ?_⟩⟩
