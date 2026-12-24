@@ -14,13 +14,13 @@ variable (p : X ⟶ Spec (.of O)) [LocallyOfFinitePresentation p]
 variable {G : Type} [Group G] [Finite G] (ρ : G →* Aut (Over.mk p))
 variable (l : G → (X ⟶ pullback p p))
   (hlfst : ∀ g, l g ≫ pullback.fst p p = 𝟙 X)
-  (hlsnd : ∀ g, l g ≫ pullback.snd p p = (ρ g).hom.left)
+  (hlsnd : ∀ g, l g ≫ pullback.snd p p = (ρ g).asIso.hom.left)
 
 include hlfst hlsnd in
 theorem affineAutInvariantQuotient_descent
     (hd : Pairwise (fun g h => Disjoint (Set.range (l g)) (Set.range (l h))))
     {Z : Scheme} (f : X ⟶ Z)
-    (hf : ∀ g : G, (ρ g).hom.left ≫ f = f) :
+    (hf : ∀ g : G, (ρ g).asIso.hom.left ≫ f = f) :
     ∃! h : affineAutInvariantQuotient p ρ ⟶ Z,
       affineAutInvariantQuotientProjection p ρ ≫ h = f := by
   let q := affineAutInvariantQuotientProjection p ρ

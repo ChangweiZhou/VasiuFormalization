@@ -766,7 +766,7 @@ noncomputable def chartUAlgEquiv : LU ≃ₐ[AU] BU where
     laurentToBU_comp_buToLaurent
   map_mul' := map_mul laurentToBU
   map_add' := map_add laurentToBU
-  commutes' := laurentToBU.commutes
+  map_smul' := map_smul laurentToBU
 
 theorem chartU_faithfullyFlat : Module.FaithfullyFlat AU BU := by
   -- Mathlib v4.34: Laurent polynomials are a structure, so go through the coefficient equivalence.
