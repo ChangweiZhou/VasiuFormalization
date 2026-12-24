@@ -280,8 +280,8 @@ theorem closureAlgebraMapIntegers_eq_prodIntegers {ι : Type*}
     rw [Pi.zero_def, nhds_pi, Filter.mem_pi'] at hU
     obtain ⟨I, t, htn, hts⟩ := hU
     choose g' hg' using fun w => (Valued.is_topological_valuation (t w)).mp (htn w)
-    -- PORT: v4.28 `Valued.is_topological_valuation` gives radii in `ℤᵐ⁰ˣ` directly.
-    let g := g'
+    -- Mathlib Dec 2026: the radii live in the value group; pass to `ℤᵐ⁰ˣ`.
+    let g := fun w => Units.map (MonoidWithZeroHom.ValueGroup₀.embedding : _ →*₀ WithZero (Multiplicative ℤ)).toMonoidHom (g' w)
     obtain ⟨a, ha⟩ :=
       exists_forall_adicValued_sub_lt K I g v injective (fun w => ⟨f w, hf w ⟨⟩⟩)
     use algebraMap A _ a
@@ -289,7 +289,9 @@ theorem closureAlgebraMapIntegers_eq_prodIntegers {ι : Type*}
     · rw [RingHom.coe_range]
       exact Set.mem_range_self a
     · refine hts fun w hw ↦ hg' w ?_
-      exact ha w hw
+      have h := ha w hw
+      rw [Set.mem_setOf_eq, Valuation.restrict_lt_iff_lt_embedding]
+      exact h
 
 theorem denseRange_of_prodAlgebraMap {ι : Type*} [Finite ι]
     {valuation : ι → HeightOneSpectrum A} (injective : Function.Injective valuation) :
@@ -380,30 +382,11 @@ attribute [local instance] continuousAdd_withVal_pin addMonoidHomClass_withVal_p
 lemma adicValued.continuous_algebraMap
    (w : HeightOneSpectrum B) (hvw : w.under A = v) :
     Continuous (σ v w) := by
-  refine continuous_of_continuousAt_zero _ ?_
-  rw [ContinuousAt, map_zero, (Valued.hasBasis_nhds_zero _ _).tendsto_iff
-    (Valued.hasBasis_nhds_zero _ _)]
-  intro γL _
-  -- PORT: rewritten for v4.28, whose `Valued.hasBasis_nhds_zero` takes radii in `ℤᵐ⁰ˣ` directly
-  -- (no `ValueGroup₀`/`restrict` transport is needed).
-  subst hvw
-  have he : 0 < (w.under A).asIdeal.ramificationIdxV428 w.asIdeal := pos_of_ne_zero
-    (ramificationIdx_ne_zero A B (algebraMap_injective_of_field_isFractionRing A B K L) w)
-  refine ⟨Units.mk0 (exp (log (γL : ℤᵐ⁰) / ((w.under A).asIdeal.ramificationIdxV428 w.asIdeal : ℤ)))
-    (by simp), trivial, fun x hx => ?_⟩
-  simp only [Units.val_mk0, Set.mem_setOf_eq] at hx ⊢
-  rcases eq_or_ne x 0 with rfl | hx₀
-  · simp
-  have hval : Valued.v (σ (w.under A) w x) =
-      Valued.v x ^ (w.under A).asIdeal.ramificationIdxV428 w.asIdeal := by
-    show w.valuation L (algebraMap K L (WithVal.equiv _ x)) =
-      (w.under A).valuation K (WithVal.equiv _ x) ^ _
-    rw [valuation_comap A K L B w]
-  have hx0 : Valued.v x ≠ 0 := (Valuation.ne_zero_iff _).2 hx₀
-  rw [hval]
-  rw [← log_lt_log hx0 (by simp), log_exp] at hx
-  rw [← log_lt_log (pow_ne_zero _ hx0) (by simp), log_pow, nsmul_eq_mul, mul_comm]
-  exact Int.mul_lt_of_lt_ediv (mod_cast he) hx
+  -- Mathlib Dec 2026: `uniformContinuous_algebraMap_liesOver` gives this directly.
+  haveI : w.asIdeal.LiesOver v.asIdeal := ⟨by subst hvw; rfl⟩
+  haveI : Module.IsTorsionFree A B := Module.isTorsionFree_iff_algebraMap_injective.mpr
+    (algebraMap_injective_of_field_isFractionRing A B K L)
+  exact (uniformContinuous_algebraMap_liesOver (K := K) L v w).continuous
 
 namespace Extension
 
@@ -417,9 +400,6 @@ def _root_.WithVal.semialgebraMap {R S Γ₀ Γ₀' : Type*} [CommRing R]
   __ := algebraMap (WithVal v) (WithVal w)
   map_smul' r x := by
     simp [WithVal.algebraMap_left_apply, WithVal.algebraMap_right_apply, Algebra.smul_def]
-    -- PORT: on v4.28 the accessors are identities; finish with multiplicativity.
-    rw [WithVal.ofVal_mul, map_mul]
-    rfl
 
 noncomputable def adicCompletionSemialgHomCompletion :
     (v.valuation K).Completion →ₛₐ[algebraMap K L] (w.1.valuation L).Completion :=
@@ -467,19 +447,20 @@ lemma valued_adicCompletionSemialgHom (x) :
   apply funext_iff.mp
   symm
   apply UniformSpace.Completion.ext
-  · exact ((Valued.continuous_valuation).comp
+  · exact ((Valued.continuous_valuation_of_surjective
+      (valuedAdicCompletion_surjective (K := K) v)).comp
       (adicCompletion.continuous_ofCompletion K v)).pow _
-  · exact (Valued.continuous_valuation).comp
+  · exact (Valued.continuous_valuation_of_surjective
+      (valuedAdicCompletion_surjective (K := L) w.1)).comp
       ((adicCompletion.continuous_ofCompletion L w.1).comp
         (UniformSpace.Completion.continuous_map.comp
           ((adicCompletion.continuous_toCompletion K v).comp (adicCompletion.continuous_ofCompletion K v))))
   intro a
   change Valued.v (a : v.adicCompletion K) ^ _ = Valued.v (w.adicCompletionSemialgHom K L a)
-  rw [adicCompletionSemialgHom_coe, adicCompletion.valued_coe, ← valuation_comap A K L B w.1]
+  rw [adicCompletionSemialgHom_coe, adicCompletion.valued_coe,
+    adicCompletion.valued_ofCompletion_apply, Valued.valuedCompletion_apply, WithVal.valued_toVal]
+  rw [← valuation_comap A K L B w.1]
   simp only [w.2]
-  congr 1
-  rw [Valued.valuedCompletion_apply] -- PORT: coercion not wrapped in `ofCompletion`
-  rfl
 
 lemma adicCompletionSemialgHom_image_adicCompletionIntegers :
     w.adicCompletionSemialgHom K L '' (v.adicCompletionIntegers K) ⊆
@@ -674,10 +655,6 @@ lemma tensorAdicCompletionIntegersTo_range_subset_closure [FiniteDimensional K L
     closure (algebraMap B (L ⊗[K] adicCompletion K v)).range := by
   rintro _ ⟨s, rfl⟩
   induction s with
-    | zero =>
-        apply subset_closure
-        use 0
-        simp
     | add x y hx hy =>
 
         rw [RingHom.map_add]
@@ -704,7 +681,7 @@ lemma tensorAdicCompletionIntegersTo_range_subset_closure [FiniteDimensional K L
         have hcf : ContinuousAt f a' := by
           apply Continuous.continuousAt
           rw [hfval]
-          exact continuous_subtype_val.smul continuous_const -- PORT: `fun_smul` is `smul` on v4.28
+          exact continuous_subtypeVal.fun_smul continuous_const
 
         have hy : a' ∈ closure (Set.range (algebraMap A _)) := by
           apply denseRange_of_integerAlgebraMap
@@ -790,8 +767,7 @@ lemma pi_adicCompletionIntegers_eq_closure_range_algebraMap :
     (Set.univ.pi (fun (w : Extension B v) ↦ (w.1.adicCompletionIntegers L).carrier)) =
       closure (Set.range (algebraMap B _)) := by
   let val := fun (w : Extension B v) ↦ w.1
-  have hinj : Function.Injective val :=
-    (Set.injective_codRestrict Subtype.property).mp fun _ _ a ↦ a
+  have hinj : Function.Injective val := Subtype.val_injective
   rw [← closureAlgebraMapIntegers_eq_prodIntegers L _ hinj]
   rfl
 
@@ -1007,12 +983,12 @@ theorem inertiaDeg_eq_inertiaDeg :
   calc v.asIdeal.inertiaDegV428 w.1.asIdeal
       = v.asIdeal.inertiaDegV428 (w.1.completionIdeal L) := by
         unfold Ideal.inertiaDegV428 -- PORT: primed names are abbreviations on v4.28
-        rw [Ideal.inertiaDeg_algebra_tower v.asIdeal w.1.asIdeal (w.1.completionIdeal L),
-          (show Ideal.inertiaDeg _ _ = 1 from inertiaDeg_asIdeal_completionIdeal ..), mul_one]
+        rw [Ideal.inertiaDeg'_algebra_tower v.asIdeal w.1.asIdeal (w.1.completionIdeal L),
+          (show Ideal.inertiaDeg' _ _ = 1 from inertiaDeg_asIdeal_completionIdeal ..), mul_one]
     _ = (v.completionIdeal K).inertiaDegV428 (w.1.completionIdeal L) := by
         unfold Ideal.inertiaDegV428
-        rw [Ideal.inertiaDeg_algebra_tower v.asIdeal (v.completionIdeal K) (w.1.completionIdeal L),
-          (show Ideal.inertiaDeg _ _ = 1 from inertiaDeg_asIdeal_completionIdeal ..), one_mul]
+        rw [Ideal.inertiaDeg'_algebra_tower v.asIdeal (v.completionIdeal K) (w.1.completionIdeal L),
+          (show Ideal.inertiaDeg' _ _ = 1 from inertiaDeg_asIdeal_completionIdeal ..), one_mul]
 
 noncomputable local instance : MulAction (v.adicCompletionIntegers K) (v.adicCompletion K) :=
   LieAlgebra.ofAssociativeAlgebra.toMulAction
