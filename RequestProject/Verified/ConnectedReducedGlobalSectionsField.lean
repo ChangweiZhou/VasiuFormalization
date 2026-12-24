@@ -110,6 +110,9 @@ theorem isField_of_isIntegral_of_trivialIdempotents (K B : Type*) [Field K] [Com
         = (x ^ f.rootMultiplicity 0 * aeval x g) * (x * aeval x g ^ f.rootMultiplicity 0) := by
           ring
       _ = 0 := by rw [h0]; ring
+  -- Mathlib Dec 2026: instance search for Bezout on `K[X]` times out, so give the path.
+  have : IsBezout K[X] :=
+    @IsBezout.of_isPrincipalIdealRing K[X] _ (EuclideanDomain.instIsPrincipalIdealRing)
   obtain ⟨u, v, huv⟩ := Polynomial.irreducible_X.coprime_iff_not_dvd.mpr hgd
   have heval : aeval x u * x + aeval x v * aeval x g = 1 := by
     have := congrArg (aeval x) huv
