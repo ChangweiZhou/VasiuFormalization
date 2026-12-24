@@ -73,12 +73,14 @@ theorem sigmaHom_surjective : Function.Surjective sigmaHom := by
   | add f g hf hg =>
       obtain ⟨F, rfl⟩ := hf
       obtain ⟨G, rfl⟩ := hg
-      exact ⟨F + G, by simp⟩
+      -- Mathlib Dec 2026: the generic `map_*` lemmas with an unnamed map search for a module
+      -- structure and time out on iterated polynomials, so the map is named.
+      exact ⟨F + G, RingHom.map_add _ _ _⟩
   | mul_X f i hf =>
       obtain ⟨F, rfl⟩ := hf
       fin_cases i
-      · exact ⟨F * Polynomial.X, by simp⟩
-      · exact ⟨F * Polynomial.C Polynomial.X, by simp⟩
+      · exact ⟨F * Polynomial.X, by rw [RingHom.map_mul, sigmaHom_X]; rfl⟩
+      · exact ⟨F * Polynomial.C Polynomial.X, by rw [RingHom.map_mul, sigmaHom_C_X]; rfl⟩
 
 /-- The conic, scaled by the unit `3`, as a *monic* quadratic in `B` over
 `ℚ[C]`. -/
@@ -209,7 +211,8 @@ theorem exists_eq_conic_mul (lam : L) (hlam : 3 * lam ^ 2 + 3 * lam + 1 = 0)
   have hr0 : evalHom lam (sigmaHom r) = 0 := by
     have : evalHom lam (sigmaHom r) + evalHom lam (sigmaHom qtilde) * evalHom lam (sigmaHom s)
         = 0 := by
-      rw [← map_mul, ← map_mul, ← map_add, ← map_add, hdiv]
+      rw [← map_mul (evalHom lam), ← RingHom.map_mul, ← map_add (evalHom lam), ← RingHom.map_add,
+        hdiv]
       exact hf
     rw [hq0, zero_mul, add_zero] at this
     exact this
@@ -226,8 +229,8 @@ theorem exists_eq_conic_mul (lam : L) (hlam : 3 * lam ^ 2 + 3 * lam + 1 = 0)
   have hexp : P * (Polynomial.C lam * Polynomial.X) + Q = 0 := by
     have := hr0
     rw [hr] at this
-    rw [map_add, map_mul, map_add, map_mul, evalHom_sigmaHom_C, evalHom_sigmaHom_C,
-      sigmaHom_X, evalHom_X0] at this
+    simp only [RingHom.map_add, RingHom.map_mul, map_add (evalHom lam), map_mul (evalHom lam),
+      evalHom_sigmaHom_C, sigmaHom_X, evalHom_X0] at this
     exact this
   -- coefficientwise vanishing
   have hcoeff : ∀ k : ℕ, (P * (Polynomial.C lam * Polynomial.X)).coeff k + Q.coeff k = 0 := by

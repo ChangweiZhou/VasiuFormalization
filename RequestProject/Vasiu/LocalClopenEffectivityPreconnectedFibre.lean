@@ -24,7 +24,8 @@ theorem local_openMap_closedFibre_preconnected_of_effectivity
   intro W hW
   by_contra hn
   have hboth : W.Nonempty ∧ Wᶜ.Nonempty := by
-    simpa [Set.nonempty_iff_ne_empty] using! hn
+    push_neg at hn
+    exact ⟨hn.1, Set.nonempty_compl.mpr hn.2⟩
   obtain ⟨U, hU, htrace⟩ := heff W hW
   have hleft : ((p.fiberι (IsLocalRing.closedPoint R)) ⁻¹' U).Nonempty := by
     rw [htrace]
