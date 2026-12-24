@@ -69,14 +69,14 @@ end Psh
 variable (X : Scheme.{u})
 
 noncomputable abbrev shf : X.PresheafOfModules ⥤ X.Modules :=
-  PresheafOfModules.sheafification (𝟙 X.ringCatSheaf.val)
+  PresheafOfModules.sheafification (𝟙 X.ringCatSheaf.obj)
 
 noncomputable abbrev adj : shf X ⊣ Scheme.Modules.toPresheafOfModules X :=
-  PresheafOfModules.sheafificationAdjunction (𝟙 X.ringCatSheaf.val)
+  PresheafOfModules.sheafificationAdjunction (𝟙 X.ringCatSheaf.obj)
 
 noncomputable def natIso : Scheme.Modules.exteriorPower X 1 ≅ 𝟭 X.Modules :=
   Functor.isoWhiskerLeft (Scheme.Modules.toPresheafOfModules X)
-      (Functor.isoWhiskerRight (Psh.natIso X.sheaf.val) (shf X) ≪≫ (shf X).leftUnitor) ≪≫
+      (Functor.isoWhiskerRight (Psh.natIso X.sheaf.obj) (shf X) ≪≫ (shf X).leftUnitor) ≪≫
     asIso (adj X).counit
 
 end AnthropicDifferentialsOne

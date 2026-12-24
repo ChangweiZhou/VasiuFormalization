@@ -28,7 +28,7 @@ theorem moduleForget_preservesFiniteColimits (X : Scheme.{u}) :
   haveI : IsIso adj.counit := Adjunction.counit_isIso_of_R_fully_faithful adj
   haveI : PreservesFiniteColimits (L ⋙ U) := by
     change PreservesFiniteColimits
-      (PresheafOfModules.toPresheaf R.val ⋙ presheafToSheaf _ AddCommGrpCat.{u})
+      (PresheafOfModules.toPresheaf R.obj ⋙ presheafToSheaf _ AddCommGrpCat.{u})
     infer_instance
   refine ⟨fun J _ _ => ⟨fun {K} => ?_⟩⟩
   haveI : PreservesColimit ((K ⋙ I) ⋙ L) U :=

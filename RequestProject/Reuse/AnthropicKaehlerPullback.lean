@@ -57,7 +57,7 @@ def kdMap (U : Y.Opens) :
   CommRingCat.KaehlerDifferential.map (fac gY gX φ hφ U)
 
 abbrev unit1 (V : X.Opens) : gX.kaehlerPresheaf.obj (op V) ⟶ gX.kaehler.val.obj (op V) :=
-  ((PresheafOfModules.sheafificationAdjunction (𝟙 X.ringCatSheaf.val)).unit.app gX.kaehlerPresheaf).app (op V)
+  ((PresheafOfModules.sheafificationAdjunction (𝟙 X.ringCatSheaf.obj)).unit.app gX.kaehlerPresheaf).app (op V)
 
 lemma unit1_apply (V : X.Opens) (x : gX.kaehlerPresheaf.obj (op V)) :
     unit1 gX V x = gX.kaehlerToSections V x := rfl
@@ -86,7 +86,7 @@ omit hφ in
 lemma map_unit1 {V V' : X.Opens} (j : op V ⟶ op V') (x : gX.kaehlerPresheaf.obj (op V)) :
     gX.kaehler.val.map j (unit1 gX V x) = unit1 gX V' (gX.kaehlerPresheaf.map j x) :=
   (PresheafOfModules.naturality_apply
-    ((PresheafOfModules.sheafificationAdjunction (𝟙 X.ringCatSheaf.val)).unit.app gX.kaehlerPresheaf) j x).symm
+    ((PresheafOfModules.sheafificationAdjunction (𝟙 X.ringCatSheaf.obj)).unit.app gX.kaehlerPresheaf) j x).symm
 
 omit hφ in
 lemma φ_naturality_apply {U U' : Y.Opens} (i : op U ⟶ op U') (b : Γ(Y, U)) :
@@ -116,7 +116,7 @@ def k1pre : gY.kaehlerPresheaf ⟶ ((Scheme.Modules.pushforward φ).obj gX.kaehl
         (k1app gY gX φ hφ U (dK gY U b))
     rw [kp_map_dK, k1app_dK, k1app_dK, map_unit1, kp_map_dK, φ_naturality_apply]
 
-abbrev adjY := PresheafOfModules.sheafificationAdjunction (𝟙 Y.ringCatSheaf.val)
+abbrev adjY := PresheafOfModules.sheafificationAdjunction (𝟙 Y.ringCatSheaf.obj)
 
 def k1 : gY.kaehler ⟶ (Scheme.Modules.pushforward φ).obj gX.kaehler :=
   ((adjY (Y := Y)).homEquiv gY.kaehlerPresheaf ((Scheme.Modules.pushforward φ).obj gX.kaehler)).symm

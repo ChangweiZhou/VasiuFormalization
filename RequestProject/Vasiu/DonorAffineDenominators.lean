@@ -102,7 +102,7 @@ theorem affine_exists_pow_smul_lift (f : Γ(X, U)) (s : Γ(F, X.basicOpen f)) :
   let ρ : op (⊤ : (Spec Γ(X, U)).Opens) ⟶ op (PrimeSpectrum.basicOpen f) :=
     (homOfLE (show (PrimeSpectrum.basicOpen f : (Spec Γ(X, U)).Opens) ≤ ⊤ from le_top)).op
   have hloc : IsLocalizedModule.Away f
-      ((modulesSpecToSheaf.obj M).val.map ρ).hom :=
+      ((modulesSpecToSheaf.obj M).obj.map ρ).hom :=
     (isIso_fromTildeΓ_iff_isLocalizing M).mp inferInstance f
   have htop : U = hU.fromSpec ''ᵁ ⊤ := by simp
   let e₀ : Γ(M, ⊤) ≅ Γ(F, U) := affineSectionsIso F hU ⊤ U htop
@@ -142,7 +142,7 @@ theorem affine_exists_pow_smul_eq_zero (f : Γ(X, U)) (t : Γ(F, U))
   let ρ : op (⊤ : (Spec Γ(X, U)).Opens) ⟶ op (PrimeSpectrum.basicOpen f) :=
     (homOfLE (show (PrimeSpectrum.basicOpen f : (Spec Γ(X, U)).Opens) ≤ ⊤ from le_top)).op
   have hloc : IsLocalizedModule.Away f
-      ((modulesSpecToSheaf.obj M).val.map ρ).hom :=
+      ((modulesSpecToSheaf.obj M).obj.map ρ).hom :=
     (isIso_fromTildeΓ_iff_isLocalizing M).mp inferInstance f
   have htop : U = hU.fromSpec ''ᵁ ⊤ := by simp
   let e₀ : Γ(M, ⊤) ≅ Γ(F, U) := affineSectionsIso F hU ⊤ U htop

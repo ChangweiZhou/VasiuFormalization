@@ -17,14 +17,14 @@ def affineAutSectionsRingMap (g : G) :
     letI := p.sectionsAlgebra ⊤
     Γ(X,⊤) →ₐ[O] Γ(X,⊤) := by
   letI := p.sectionsAlgebra ⊤
-  exact affineStructuralSectionMap p p (ρ g⁻¹).hom.left (Over.w (ρ g⁻¹).hom)
+  exact affineStructuralSectionMap p p (ρ g⁻¹).asIso.hom.left (Over.w (ρ g⁻¹).asIso.hom)
 
 theorem affineAutSectionsRingMap_one :
     letI := p.sectionsAlgebra ⊤
     affineAutSectionsRingMap p ρ 1 = AlgHom.id _ _ := by
   letI := p.sectionsAlgebra ⊤
   ext a
-  change ((ρ (1 : G)⁻¹).hom.left).appTop.hom a = a
+  change ((ρ (1 : G)⁻¹).asIso.hom.left).appTop.hom a = a
   rw [inv_one,map_one]
   change (Scheme.Hom.appTop (𝟙 X)).hom a = a
   rw [Scheme.Hom.id_appTop]
@@ -36,10 +36,10 @@ theorem affineAutSectionsRingMap_mul (g h : G) :
       (affineAutSectionsRingMap p ρ g).comp (affineAutSectionsRingMap p ρ h) := by
   letI := p.sectionsAlgebra ⊤
   ext a
-  change ((ρ (g*h)⁻¹).hom.left).appTop.hom a =
-    ((ρ g⁻¹).hom.left).appTop.hom (((ρ h⁻¹).hom.left).appTop.hom a)
+  change ((ρ (g*h)⁻¹).asIso.hom.left).appTop.hom a =
+    ((ρ g⁻¹).asIso.hom.left).appTop.hom (((ρ h⁻¹).asIso.hom.left).appTop.hom a)
   rw [mul_inv_rev,map_mul]
-  change ((ρ g⁻¹).hom.left ≫ (ρ h⁻¹).hom.left).appTop.hom a = _
+  change ((ρ g⁻¹).asIso.hom.left ≫ (ρ h⁻¹).asIso.hom.left).appTop.hom a = _
   rw [Scheme.Hom.comp_appTop]
   rfl
 
@@ -73,18 +73,18 @@ def affineAutSectionsSMulCommClass :
 theorem affineAutSectionsRingMap_spec [IsAffine X] (g : G) :
     letI := p.sectionsAlgebra ⊤
     Spec.map (CommRingCat.ofHom (affineAutSectionsRingMap p ρ g).toRingHom) ≫
-      X.isoSpec.inv = X.isoSpec.inv ≫ (ρ g⁻¹).hom.left := by
+      X.isoSpec.inv = X.isoSpec.inv ≫ (ρ g⁻¹).asIso.hom.left := by
   letI := p.sectionsAlgebra ⊤
-  change Spec.map ((ρ g⁻¹).hom.left).appTop ≫ X.isoSpec.inv = _
+  change Spec.map ((ρ g⁻¹).asIso.hom.left).appTop ≫ X.isoSpec.inv = _
   exact Scheme.isoSpec_inv_naturality (X := X) (Y := X)
-    (show X ⟶ X from (ρ g⁻¹).hom.left)
+    (show X ⟶ X from (ρ g⁻¹).asIso.hom.left)
 
 theorem affineAutSectionsAction_spec [IsAffine X] (g : G) :
     letI := p.sectionsAlgebra ⊤
     letI := affineAutSectionsAction p ρ
     letI := affineAutSectionsSMulCommClass p ρ
     Spec.map (CommRingCat.ofHom (MulSemiringAction.toAlgHom O Γ(X,⊤) g).toRingHom) ≫
-      X.isoSpec.inv = X.isoSpec.inv ≫ (ρ g⁻¹).hom.left := by
+      X.isoSpec.inv = X.isoSpec.inv ≫ (ρ g⁻¹).asIso.hom.left := by
   letI := p.sectionsAlgebra ⊤
   letI := affineAutSectionsAction p ρ
   letI := affineAutSectionsSMulCommClass p ρ

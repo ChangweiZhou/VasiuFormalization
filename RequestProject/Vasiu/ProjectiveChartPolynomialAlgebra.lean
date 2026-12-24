@@ -12,7 +12,7 @@ def chartPolynomialAlgEquiv (K : Type u) [Field K]
     letI := (p1Struct K).sectionsAlgebra (Proj.basicOpen (P1Grading K) (Xc i))
     Polynomial K ≃ₐ[K] Γ(P1Proj K, Proj.basicOpen (P1Grading K) (Xc i)) := by
   letI := (p1Struct K).sectionsAlgebra (Proj.basicOpen (P1Grading K) (Xc i))
-  refine { chartPolynomialRingEquiv K i j hij with commutes' := ?_ }
+  refine (AlgEquiv.ofCommutes (chartPolynomialRingEquiv K i j hij) (?_))
   intro k
   have hc : (chartEquiv (R := K) i j hij).symm (Polynomial.C k) = cst (R := K) (Xc i) k := by
     apply (chartEquiv (R := K) i j hij).injective

@@ -43,7 +43,7 @@ def projectiveIdealLaurentQuotientSectionsAlgEquiv
       ProjectiveIdealLaurentQuotient N R I J hJ := by
   letI := (I.subschemeι ≫ polynomialProjectiveStructure N R).sectionsAlgebra
     (I.subschemeι ⁻¹ᵁ (projectiveLaurentAffineOpen N R J hJ).1)
-  refine { projectiveIdealLaurentQuotientSectionsEquiv N R I J hJ with commutes' := ?_ }
+  refine (AlgEquiv.ofCommutes (projectiveIdealLaurentQuotientSectionsEquiv N R I J hJ) (?_))
   intro r
   exact (congrArg (projectiveIdealLaurentQuotientSectionsEquiv N R I J hJ)
     (projectiveIdealLaurent_structural_constants N R I J hJ r).symm).trans

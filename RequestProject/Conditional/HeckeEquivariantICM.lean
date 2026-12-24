@@ -84,16 +84,16 @@ theorem heckeBaseChange_apply {Γ : Type v} [Group Γ] (g : S' ⟶ S) {f : M ⟶
 morphism over `S'` is the actual base-changed morphism. -/
 @[simp]
 theorem baseChangeAut_hom (g : S' ⟶ S) (f : M ⟶ S) (γ : AutOver f) :
-    (baseChangeAut g f γ).hom = (Over.pullback g).map γ.hom := rfl
+    (baseChangeAut g f γ).asIso.hom = (Over.pullback g).map γ.asIso.hom := rfl
 
 /-- **Level-invariance is preserved by arithmetic base change**: if a morphism of `S`-schemes
 out of the model is invariant under an automorphism, its base change is invariant under the
 base-changed automorphism.  Applied to the projections `𝓜 ⟶ 𝓜/H^(p)` of [Va3, 3.2.3 2)], this
 says that the finite-level projections base change. -/
 theorem baseChangeAut_invariant (g : S' ⟶ S) {A B : Over S} (γ : Aut A) (π : A ⟶ B)
-    (hinv : γ.hom ≫ π = π) :
-    ((Over.pullback g).mapAut A γ).hom ≫ (Over.pullback g).map π = (Over.pullback g).map π := by
-  show (Over.pullback g).map γ.hom ≫ _ = _
+    (hinv : γ.asIso.hom ≫ π = π) :
+    ((Over.pullback g).mapAut A γ).asIso.hom ≫ (Over.pullback g).map π = (Over.pullback g).map π := by
+  show (Over.pullback g).map γ.asIso.hom ≫ _ = _
   rw [← Functor.map_comp, hinv]
 
 /-- **The transition morphisms of the finite-level tower commute with arithmetic base change**:
@@ -126,11 +126,11 @@ theorem genericAut_toHom (f : M ⟶ baseScheme O) (γ : AutOver f) :
     (genericAut f γ).toHom = genericFibreMap γ.toHom (AutOver.toHom_over γ) := by
   refine genericFibre_hom_ext ?_ ?_
   · rw [genericFibreMap_proj]
-    show ((Over.pullback (genericInclusion O)).map γ.hom).left ≫
-      pullback.fst f (genericInclusion O) = pullback.fst f (genericInclusion O) ≫ γ.hom.left
+    show ((Over.pullback (genericInclusion O)).map γ.asIso.hom).left ≫
+      pullback.fst f (genericInclusion O) = pullback.fst f (genericInclusion O) ≫ γ.asIso.hom.left
     simp [Over.pullback]
   · rw [genericFibreMap_struct]
-    show ((Over.pullback (genericInclusion O)).map γ.hom).left ≫
+    show ((Over.pullback (genericInclusion O)).map γ.asIso.hom).left ≫
       pullback.snd f (genericInclusion O) = pullback.snd f (genericInclusion O)
     simp [Over.pullback]
 
@@ -530,8 +530,10 @@ homomorphism `Γ →* (R ≃ₐ[O] R)` this produces an actual `HeckeAction`, sh
 carrier of [Va3, 3.2.3 1)] is genuinely inhabited by nontrivial actions (in the source the
 model is not affine, but the structure of the datum is the same). -/
 noncomputable def algAutAction : (R ≃ₐ[O] R) →* AutOver (affineModel O R) where
-  toFun a := Over.isoMk (specIso a) (specIso_over a)
+  -- Mathlib Dec 2026: `Aut` is a structure wrapping the isomorphism.
+  toFun a := .of (Over.isoMk (specIso a) (specIso_over a))
   map_one' := by
+    apply Aut.ext
     apply Iso.ext
     apply Over.OverMorphism.ext
     show (specIso (1 : R ≃ₐ[O] R)).hom = 𝟙 _
@@ -539,6 +541,7 @@ noncomputable def algAutAction : (R ≃ₐ[O] R) →* AutOver (affineModel O R) 
     rw [show CommRingCat.ofHom (1 : R ≃ₐ[O] R).symm.toRingHom = 𝟙 (CommRingCat.of R) from rfl,
       Spec.map_id]
   map_mul' a b := by
+    apply Aut.ext
     apply Iso.ext
     apply Over.OverMorphism.ext
     show (specIso (a * b)).hom = (specIso b).hom ≫ (specIso a).hom

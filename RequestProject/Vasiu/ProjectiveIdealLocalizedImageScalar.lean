@@ -71,7 +71,7 @@ def projectiveIdealLocalizedImageAlgEquiv
   letI := (I.subschemeι ≫ polynomialProjectiveSpaceToSpec σ R).sectionsAlgebra
     (I.subschemeι ⁻¹ᵁ Proj.basicOpen (MvPolynomial.homogeneousSubmodule σ R) (MvPolynomial.X i))
   letI := (homogeneousQuotientLocalizedImageConstants J i).toAlgebra
-  refine { E with commutes' := ?_ }
+  refine (AlgEquiv.ofCommutes (E) (?_))
   intro r
   apply Subtype.ext
   change (E (algebraMap R _ r) : PolynomialQuotientChartLocalization J i) =
