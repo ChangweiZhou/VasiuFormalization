@@ -17,8 +17,8 @@ def awayOriginalMatrixGenericMap
     (g : GeneralLinearTwoAwayFromPMatrixGroup (q := p) (hq := hp)) :
     ICMGeometry.genericFibre (awayOriginalLimitArithmeticMap p hp) ⟶
       ICMGeometry.genericFibre (awayOriginalLimitArithmeticMap p hp) :=
-  ICMGeometry.genericFibreMap (awayOriginalRationalLimitAction p hp hp5 g).hom.left
-    (awayOriginalRationalLimitAction p hp hp5 g).hom.w
+  ICMGeometry.genericFibreMap (awayOriginalRationalLimitAction p hp hp5 g).asIso.hom.left
+    (awayOriginalRationalLimitAction p hp hp5 g).asIso.hom.w
 
 theorem awayOriginalMatrixGenericMap_one :
     awayOriginalMatrixGenericMap p hp hp5 1 =
@@ -34,7 +34,7 @@ theorem awayOriginalMatrixGenericMap_mul
   unfold awayOriginalMatrixGenericMap
   rw [← ICMGeometry.genericFibreMap_comp]
   apply ICMGeometry.genericFibreMap_congr
-  exact congrArg (fun a : awayOriginalLimitGroundAut p hp => a.hom.left) (map_mul (awayOriginalRationalLimitAction p hp hp5) g h)
+  exact congrArg (fun a : awayOriginalLimitGroundAut p hp => a.asIso.hom.left) (map_mul (awayOriginalRationalLimitAction p hp hp5) g h)
 
 variable (g : GeneralLinearTwoAwayFromPMatrixGroup (q := p) (hq := hp))
 variable (t : AwayOriginalRationalNormalFormData p hp g)
@@ -67,8 +67,8 @@ theorem awayIndependentRationalNormalFormSchemeCandidate_equivariant :
       (awayOriginalFullIndependentGenericIso p hp hp5).hom =
     (awayOriginalFullIndependentGenericIso p hp hp5).hom ≫
       awayIndependentRationalNormalFormSchemeCandidate p hp g t := by
-  change ICMGeometry.genericFibreMap (awayOriginalRationalLimitAction p hp hp5 g).hom.left
-      (awayOriginalRationalLimitAction p hp hp5 g).hom.w ≫
+  change ICMGeometry.genericFibreMap (awayOriginalRationalLimitAction p hp hp5 g).asIso.hom.left
+      (awayOriginalRationalLimitAction p hp hp5 g).asIso.hom.w ≫
       (awayOriginalFullIndependentGenericIso p hp hp5).hom =
     (awayOriginalFullIndependentGenericIso p hp hp5).hom ≫
       awayIndependentRationalNormalFormSchemeCandidate p hp g t
