@@ -15,6 +15,10 @@ import Mathlib.FieldTheory.IsAlgClosed.Basic
 import Mathlib.Tactic.LinearCombination
 import RequestProject.External.FLT.P2MUtil
 import RequestProject.External.FLT.WeilPairing.Compat
+
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
 namespace P2MW.S_WeierstrassCurve_Affine_CoordinateRing_isDedekindDomain
 
 p2m_open "Polynomial WeierstrassCurve P2MW.S_WeierstrassCurve_Affine_CoordinateRing_isDedekindDomain.WeierstrassCurve WeierstrassCurve.Affine P2MW.S_WeierstrassCurve_Affine_CoordinateRing_isDedekindDomain.WeierstrassCurve.Affine WeierstrassCurve.Affine.CoordinateRing P2MW.S_WeierstrassCurve_Affine_CoordinateRing_isDedekindDomain.WeierstrassCurve.Affine.CoordinateRing"
@@ -173,17 +177,16 @@ scoped instance : Module.Finite F[X] W.CoordinateRing := Module.Finite.of_basis 
 
 lemma isMaximal_of_isPrime_of_ne_bot (P : Ideal W.CoordinateRing) [P.IsPrime] (hP : P ≠ ⊥) :
     P.IsMaximal :=
-  Ideal.isMaximal_of_isIntegral_of_isMaximal_comap (R := F[X]) P <|
+  Ideal.isMaximal_of_isIntegral_of_isMaximal_under (R := F[X]) P <|
     IsPrime.to_maximal_ideal (Ideal.under_ne_bot F[X] hP)
 
 theorem isDedekindDomain_of_isAlgClosed' [IsAlgClosed F] [W.IsElliptic] :
     IsDedekindDomain W.CoordinateRing := by
-  have : IsDedekindDomainDvr W.CoordinateRing := by
-    refine ⟨fun P hP hPp => ?_⟩
-    have hmax : P.IsMaximal := isMaximal_of_isPrime_of_ne_bot P hP
-    obtain ⟨x, y, hxy, rfl⟩ := (isMaximal_iff_exists_eq_XYIdeal' P).mp hmax
-    exact isDiscreteValuationRing_localization_XYIdeal' (equation_iff_nonsingular.mp hxy)
-  infer_instance
+  -- Mathlib Dec 2026: `IsDedekindDomainDvr` is gone; use the characterization by localizations.
+  refine isDedekindDomain_iff_isDiscreteValuationRing_atPrime.2 ⟨inferInstance, fun P hP hPp => ?_⟩
+  have hmax : P.IsMaximal := isMaximal_of_isPrime_of_ne_bot P hP
+  obtain ⟨x, y, hxy, rfl⟩ := (isMaximal_iff_exists_eq_XYIdeal' P).mp hmax
+  exact isDiscreteValuationRing_localization_XYIdeal' (equation_iff_nonsingular.mp hxy)
 
 end WeierstrassCurve.Affine.CoordinateRing.DetInfra
 p2m_reactivate "P2MW.S_WeierstrassCurve_Affine_CoordinateRing_isDedekindDomain.WeierstrassCurve P2MW.S_WeierstrassCurve_Affine_CoordinateRing_isDedekindDomain.WeierstrassCurve.Affine P2MW.S_WeierstrassCurve_Affine_CoordinateRing_isDedekindDomain.WeierstrassCurve.Affine.CoordinateRing P2MW.S_WeierstrassCurve_Affine_CoordinateRing_isDedekindDomain.WeierstrassCurve.Affine.CoordinateRing.DetInfra"
