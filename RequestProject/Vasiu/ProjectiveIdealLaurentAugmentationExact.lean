@@ -1,6 +1,10 @@
 import RequestProject.Vasiu.ProjectiveIdealLaurentQuotientScalar
 import RequestProject.Vasiu.ProjectiveIdealProducedLaurentAugmentation
 
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 noncomputable section
 universe u v
 open CategoryTheory AlgebraicGeometry

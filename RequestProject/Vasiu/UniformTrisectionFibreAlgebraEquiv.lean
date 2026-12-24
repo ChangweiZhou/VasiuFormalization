@@ -2,6 +2,10 @@ import RequestProject.Vasiu.UniformTrisectionRecoveredGenerators
 import Mathlib.LinearAlgebra.Dimension.Free
 import Mathlib.RingTheory.FiniteType
 
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-! # The actual canonical marked-fibre algebra map is an isomorphism
 
 The two reconstructed elements map to the existing Kummer generators, proving
