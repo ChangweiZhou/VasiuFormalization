@@ -255,12 +255,7 @@ theorem overlapTensorEvaluation_left (z : M²) :
         D.left D.right).tensorMap
           (componentToOverlapLeft I.ideal D.left D.right).toRingHom
           (TEᶜ Side.left z) := by
-  induction z using TensorProduct.induction_on with
-  | zero =>
-      (try simp) <;> first
-        | exact (map_zero _).trans (map_zero _).symm
-        | exact map_zero _
-        | rfl
+  induction z using TensorProduct.inductionOn with
   | tmul a b =>
       simp only [ScalarExtensionAlgHom.tensorMap_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul]
@@ -276,12 +271,7 @@ theorem overlapTensorEvaluation_right (z : M²) :
         D.left D.right D.fullOverlap).tensorMap
           (componentToOverlapRight I.ideal D.left D.right).toRingHom
           (TEᶜ Side.right z) := by
-  induction z using TensorProduct.induction_on with
-  | zero =>
-      (try simp) <;> first
-        | exact (map_zero _).trans (map_zero _).symm
-        | exact map_zero _
-        | rfl
+  induction z using TensorProduct.inductionOn with
   | tmul a b =>
       simp only [ScalarExtensionAlgHom.tensorMap_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul]
@@ -712,12 +702,7 @@ theorem overlapTensorEvaluation_left (z : M²) :
         D.left D.right).tensorMap
           (componentToOverlapLeft I.ideal D.left D.right).toRingHom
           (TEᶜ QuotientIndexedTwoChartDiagram.Side.left z) := by
-  induction z using TensorProduct.induction_on with
-  | zero =>
-      (try simp) <;> first
-        | exact (map_zero _).trans (map_zero _).symm
-        | exact map_zero _
-        | rfl
+  induction z using TensorProduct.inductionOn with
   | tmul a b =>
       simp only [ScalarExtensionAlgHom.tensorMap_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul]
@@ -731,12 +716,7 @@ theorem overlapTensorEvaluation_right (z : M²) :
         D.left D.right D.reducedOverlap D.thickening).tensorMap
           (componentToOverlapRight I.ideal D.left D.right).toRingHom
           (TEᶜ QuotientIndexedTwoChartDiagram.Side.right z) := by
-  induction z using TensorProduct.induction_on with
-  | zero =>
-      (try simp) <;> first
-        | exact (map_zero _).trans (map_zero _).symm
-        | exact map_zero _
-        | rfl
+  induction z using TensorProduct.inductionOn with
   | tmul a b =>
       simp only [ScalarExtensionAlgHom.tensorMap_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul]
