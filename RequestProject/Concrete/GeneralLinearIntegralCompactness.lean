@@ -149,6 +149,7 @@ theorem pointIntegralSubgroup_isOpen
             g (HopfAlgebra.antipode ℚ (entry n ℚ i j)) ∈ Set.range ι)} by
       ext g
       exact mem_pointIntegralSubgroup_iff ι g]
+  rw [Set.setOf_and]
   apply IsOpen.inter
   · change IsOpen
       {g : (Group (n := n)).Points A |
@@ -211,6 +212,7 @@ def inversePairSet :
 
 theorem inversePairSet_isClosed :
     IsClosed (inversePairSet (n := n) (O := O)) := by
+  rw [inversePairSet, Set.setOf_and]
   apply IsClosed.inter
   · exact isClosed_eq (continuous_fst.mul continuous_snd) continuous_const
   · exact isClosed_eq (continuous_snd.mul continuous_fst) continuous_const

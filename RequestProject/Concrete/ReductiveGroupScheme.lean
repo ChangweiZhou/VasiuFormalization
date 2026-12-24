@@ -484,7 +484,7 @@ noncomputable def multiplicativeGroupDatum (k : Type u) [CommRing k] :
     intro H hT _
     refine le_antisymm (fun a ha => ?_) bot_le
     have h0 := hT a ha
-    have ha0 : a = 0 := (splitTorusOneEquiv k).symm.injective (by simpa using! h0)
+    have ha0 : a = 0 := (splitTorusOneEquiv k).symm.injective (h0.trans (map_zero _).symm)
     simpa using! ha0
 
 theorem multiplicativeGroup_isReductive (k : Type u) [CommRing k] :
