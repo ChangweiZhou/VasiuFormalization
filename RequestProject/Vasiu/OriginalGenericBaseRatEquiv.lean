@@ -35,6 +35,14 @@ local instance originalLocalCharZero : CharZero (basePrime p hp).localRing := by
     simpa only [map_natCast] using! congrArg (localRingToRat p hp) h
   exact Nat.cast_injective hq
 
+-- Mathlib Dec 2026: `≃ₐ` now asks for bare `Add`/`Mul`/`SMul`, and would take the Ore
+-- localization's own ones; keep the ring structure and the algebra found by instance search,
+-- as in the v4.34 statement (`instAlgebraAtPrimeFractionRing`).
+local instance : Add (FractionRing (basePrime p hp).localRing) := Distrib.toAdd
+local instance : Mul (FractionRing (basePrime p hp).localRing) := Distrib.toMul
+local instance (priority := high) :
+    SMul (basePrime p hp).localRing (FractionRing (basePrime p hp).localRing) := Algebra.toSMul
+
 /-- The actual specified generic-base map, bundled as an algebra equivalence. -/
 def originalGenericBaseRatEquiv :
     FractionRing (basePrime p hp).localRing ≃ₐ[(basePrime p hp).localRing] ℚ :=
@@ -49,6 +57,8 @@ by
     | exact (VasiuICM.AtPrimeFractionRingAlgebra.algebra_eq _).symm
     | exact heq_of_eq (VasiuICM.AtPrimeFractionRingAlgebra.algebra_eq _)
     | with_unfolding_all rfl
+    | exact congrArg (fun A : Algebra _ _ => A.toSMul)
+        (VasiuICM.AtPrimeFractionRingAlgebra.algebra_eq _)
 
 @[simp] theorem originalGenericBaseRatEquiv_apply
     (x : FractionRing (basePrime p hp).localRing) :

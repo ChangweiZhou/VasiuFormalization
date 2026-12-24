@@ -54,6 +54,13 @@ noncomputable section
 set_option maxHeartbeats 1600000
 set_option synthInstance.maxHeartbeats 800000
 
+-- Mathlib Dec 2026: searching `Add`/`Mul`/`Sub`/`Neg` on this localization explores far too much
+-- (one subtraction took minutes); read them off its ring structure.
+local instance : Add CoordinateRing := Distrib.toAdd
+local instance : Mul CoordinateRing := Distrib.toMul
+local instance : Sub CoordinateRing := Ring.toSub
+local instance : Neg CoordinateRing := Ring.toNeg
+
 /-! ## Tangent lines at the universal sections -/
 
 /-- The tangent line of the universal curve at the section `i`, normalised by
