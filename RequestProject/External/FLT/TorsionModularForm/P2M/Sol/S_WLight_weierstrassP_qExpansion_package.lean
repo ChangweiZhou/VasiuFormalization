@@ -164,7 +164,8 @@ theorem lipschitz_two_closed_of_im_neg {x : ℂ} (hx : x.im < 0) :
     rw [eq_comm, inv_eq_one] at this
     simp [this]
   rw [lipschitz_two_of_im_neg hx, tsum_coe_mul_geometric_of_norm_lt_one hr]
-  congr 1
+  -- Mathlib Dec 2026: `congr 1` times out here.
+  refine congrArg ((2 * π * I) ^ 2 * ·) ?_
   rw [Complex.exp_neg] at hr1 ⊢
   rw [div_eq_div_iff (pow_ne_zero 2 hr1) (pow_ne_zero 2 hq1)]
   field_simp
@@ -180,7 +181,9 @@ theorem lipschitz_two_closed {x : ℂ} (hx : x ∈ Complex.integerComplement) :
   swap
   · exact lipschitz_two_closed_of_im_pos h
   obtain ⟨ε, hε, hball⟩ := Metric.isOpen_iff.mp Complex.isOpen_compl_range_intCast x hx
-  set U : Set ℂ := ball x (ε / 2) with hUdef
+  -- Mathlib Dec 2026: `set` times out abstracting this ball.
+  let U : Set ℂ := ball x (ε / 2)
+  have hUdef : U = ball x (ε / 2) := rfl
   have hUsub : U ⊆ Complex.integerComplement :=
     (ball_subset_ball (half_le_self hε.le)).trans hball
 
@@ -206,11 +209,15 @@ theorem lipschitz_two_closed {x : ℂ} (hx : x ∈ Complex.integerComplement) :
     calc ‖y‖ = ‖x + (y - x)‖ := by ring_nf
       _ ≤ ‖x‖ + ‖y - x‖ := norm_add_le _ _
       _ ≤ ‖x‖ + ε / 2 := by linarith
-  set R : ℝ := ‖x‖ + ε / 2 with hRdef
-  set K : ℕ := ⌈2 * R⌉₊ with hKdef
+  let R : ℝ := ‖x‖ + ε / 2
+  have hRdef : R = ‖x‖ + ε / 2 := rfl
+  let K : ℕ := ⌈2 * R⌉₊
+  have hKdef : K = ⌈2 * R⌉₊ := rfl
 
-  set u : ℤ → ℝ := fun n ↦
-    (if n ∈ Finset.Icc (-(K : ℤ)) K then 4 / ε ^ 2 else 0) + 4 * (1 / (n : ℝ) ^ 2) with hudef
+  let u : ℤ → ℝ := fun n ↦
+    (if n ∈ Finset.Icc (-(K : ℤ)) K then 4 / ε ^ 2 else 0) + 4 * (1 / (n : ℝ) ^ 2)
+  have hudef : u = fun n ↦
+    (if n ∈ Finset.Icc (-(K : ℤ)) K then 4 / ε ^ 2 else 0) + 4 * (1 / (n : ℝ) ^ 2) := rfl
   have hu : Summable u := by
     refine Summable.add ?_ ((summable_one_div_int_pow.mpr one_lt_two).mul_left 4)
     exact summable_of_ne_finset_zero (s := Finset.Icc (-(K : ℤ)) K) (by intro b hb; simp [hb])
@@ -247,17 +254,21 @@ theorem lipschitz_two_closed {x : ℂ} (hx : x ∈ Complex.integerComplement) :
       rw [show (4 : ℝ) * (1 / (n : ℝ) ^ 2) = 1 / (|(n : ℝ)| / 2) ^ 2 by
         rw [div_pow, sq_abs]; field_simp; ring]
       exact one_div_le_one_div_of_le (by positivity) (by gcongr)
+  have hUopen : IsOpen U := isOpen_ball
   have hF : DifferentiableOn ℂ (fun y : ℂ ↦ ∑' n : ℤ, 1 / (y + n) ^ 2) U := by
-    refine differentiableOn_tsum_of_summable_norm hu (fun n ↦ ?_) isOpen_ball hbound
-    exact DifferentiableOn.div (by fun_prop) (by fun_prop) fun y hy ↦ pow_ne_zero _ (hne y hy n)
+    refine differentiableOn_tsum_of_summable_norm (U := U) (F := fun (n : ℤ) (y : ℂ) ↦ 1 / (y + n) ^ 2)
+      hu (fun n ↦ ?_) hUopen hbound
+    -- Mathlib Dec 2026: `DifferentiableOn.div` is stated for `c / d`; use the pointwise form.
+    exact DifferentiableOn.fun_div (by fun_prop) (by fun_prop) fun y hy ↦ pow_ne_zero _ (hne y hy n)
   have hG : DifferentiableOn ℂ
       (fun y : ℂ ↦ (2 * π * I) ^ 2 * (cexp (2 * π * I * y) / (1 - cexp (2 * π * I * y)) ^ 2))
       U := by
-    refine DifferentiableOn.mul (by fun_prop) (DifferentiableOn.div (by fun_prop) (by fun_prop) ?_)
+    refine DifferentiableOn.fun_mul (by fun_prop) (DifferentiableOn.fun_div (by fun_prop) (by fun_prop) ?_)
     intro y hy
     exact pow_ne_zero _ (sub_ne_zero.mpr (cexp_two_pi_I_mul_ne_one (hUsub hy)).symm)
 
-  set z₀ : ℂ := x + (ε / 4 : ℝ) * I with hz₀def
+  let z₀ : ℂ := x + (ε / 4 : ℝ) * I
+  have hz₀def : z₀ = x + (ε / 4 : ℝ) * I := rfl
   have hz₀U : z₀ ∈ U := by
     rw [hUdef, mem_ball, dist_eq_norm, hz₀def, add_sub_cancel_left, norm_mul, Complex.norm_real,
       Complex.norm_I, mul_one, Real.norm_eq_abs, abs_of_pos (by positivity)]
@@ -265,7 +276,8 @@ theorem lipschitz_two_closed {x : ℂ} (hx : x ∈ Complex.integerComplement) :
   have hz₀im : 0 < z₀.im := by simp [hz₀def, h, hε]
   have hfg : (fun y : ℂ ↦ ∑' n : ℤ, 1 / (y + n) ^ 2) =ᶠ[𝓝 z₀]
       (fun y : ℂ ↦ (2 * π * I) ^ 2 * (cexp (2 * π * I * y) / (1 - cexp (2 * π * I * y)) ^ 2)) := by
-    filter_upwards [(isOpen_lt continuous_const Complex.continuous_im).mem_nhds hz₀im] with y hy
+    filter_upwards [(isOpen_lt continuous_const Complex.continuous_im).mem_nhds
+      (show z₀ ∈ {b : ℂ | (0 : ℝ) < b.im} from hz₀im)] with y hy
     exact lipschitz_two_closed_of_im_pos hy
   exact (hF.analyticOnNhd isOpen_ball).eqOn_of_preconnected_of_eventuallyEq
     (hG.analyticOnNhd isOpen_ball) (convex_ball x _).isPreconnected hz₀U hfg
@@ -758,11 +770,11 @@ theorem differentiableOn_wpTorsionSeries {N a₁ a₂ : ℕ} (ha₁ : a₁ < N) 
   have hhead : DifferentiableOn ℂ
       (fun τ ↦ zetaN N ^ a₂ * qN N τ ^ a₁ / (1 - zetaN N ^ a₂ * qN N τ ^ a₁) ^ 2) U := by
     have := differentiable_qN N
-    refine DifferentiableOn.div (by fun_prop) (by fun_prop) fun τ hτ ↦ pow_ne_zero _ ?_
+    refine DifferentiableOn.fun_div (by fun_prop) (by fun_prop) fun τ hτ ↦ pow_ne_zero _ ?_
     exact one_sub_zetaN_pow_mul_qN_pow_ne_zero ha₁ ha₂ h0 (hUsub hτ)
   have hall : DifferentiableOn ℂ (wpTorsionSeries N a₁ a₂) U := by
     unfold wpTorsionSeries
-    exact DifferentiableOn.mul (differentiableOn_const _)
+    exact DifferentiableOn.fun_mul (differentiableOn_const _)
       ((hhead.add (differentiableOn_const _)).add htail)
   exact ((hall τ₀ hτ₀U).differentiableAt (hUopen.mem_nhds hτ₀U)).differentiableWithinAt
 
