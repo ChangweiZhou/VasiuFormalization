@@ -17,6 +17,10 @@ import Mathlib.RingTheory.Localization.FractionRing
 import Mathlib.Tactic.FieldSimp
 import RequestProject.External.FLT.WeilPairing.Compat
 
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 -- Mathlib v4.31: instance search here is slower.
 set_option synthInstance.maxHeartbeats 400000
 
@@ -41,7 +45,7 @@ theorem isMaximal_of_isPrime {P : Ideal W.CoordinateRing} (hP : P ≠ ⊥) [P.Is
     hP (Ideal.eq_bot_of_comap_eq_bot h)
   haveI : (P.comap (algebraMap K[X] W.CoordinateRing)).IsMaximal :=
     IsPrime.to_maximal_ideal hc
-  exact Ideal.isMaximal_of_isIntegral_of_isMaximal_comap (R := K[X]) P inferInstance
+  exact Ideal.isMaximal_of_isIntegral_of_isMaximal_under (R := K[X]) P inferInstance
 
 theorem exists_comap_eq_span [IsAlgClosed K] {P : Ideal W.CoordinateRing} (hP : P ≠ ⊥)
     [P.IsPrime] :
@@ -228,8 +232,13 @@ theorem generic_equation :
 theorem generic_nonsingular [W.IsElliptic] :
     (W⁄(W⁄K).FunctionField).Nonsingular (genericX W K) (genericY W K) := by
   haveI : (W⁄(W⁄K).FunctionField).IsElliptic := by
-    dsimp only [Affine.baseChange, WeierstrassCurve.baseChange]; infer_instance
-  exact (equation_iff_nonsingular (W := W⁄(W⁄K).FunctionField)).mp (generic_equation W K)
+    first
+      | infer_instance
+      | (dsimp only [Affine.baseChange, WeierstrassCurve.baseChange]; infer_instance)
+      | exact inferInstanceAs (W.map (algebraMap R (W⁄K).FunctionField)).IsElliptic
+  -- Mathlib Dec 2026: pass the discriminant directly (the instance is not found through `⁄`).
+  exact (equation_iff_nonsingular_of_Δ_ne_zero
+    ((WeierstrassCurve.isElliptic_iff _).mp this).ne_zero).mp (generic_equation W K)
 
 noncomputable def genericPoint [W.IsElliptic] : (W⁄(W⁄K).FunctionField).Point :=
   .some _ _ (generic_nonsingular W K)
@@ -294,8 +303,8 @@ theorem pointHom_genericPoint [W.IsElliptic] :
     pointHom (genericPoint W K) (Point.some_ne_zero _) =
       IsScalarTower.toAlgHom K (W⁄K).CoordinateRing (W⁄K).FunctionField := by
   apply CoordinateRing.algHom_ext'
-  · rw [pointHom_mk_C_X, IsScalarTower.coe_toAlgHom', genericPoint, Point.xc_some]; rfl
-  · rw [pointHom_mk_Y, IsScalarTower.coe_toAlgHom', genericPoint, Point.yc_some]; rfl
+  · erw [pointHom_mk_C_X, IsScalarTower.coe_toAlgHom', genericPoint, Point.xc_some]; rfl
+  · erw [pointHom_mk_Y, IsScalarTower.coe_toAlgHom', genericPoint, Point.yc_some]; rfl
 
 theorem Point.xc_map {F' L' : Type*} [Field F'] [Field L'] [Algebra R F'] [Algebra K F']
     [IsScalarTower R K F'] [Algebra R L'] [Algebra K L'] [IsScalarTower R K L']
