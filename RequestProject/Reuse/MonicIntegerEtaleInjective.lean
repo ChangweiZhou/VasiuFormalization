@@ -14,15 +14,17 @@ variable (hu : IsUnit ((F.map (Int.castRingHom R)).derivative.eval a))
 include hirr in
 theorem monicIntegerEtaleRootMap_injective :
     Function.Injective (monicIntegerEtaleRootMap R F hF a ha hu) := by
-  let e : (monicIntegerEtalePair F hF).Ring ≃ₐ[ℤ]
+  -- Mathlib Dec 2026: only the ring equivalence is used; its integer actions are taken by
+  -- unification because of the integer-action clash on the localization.
+  let e : (monicIntegerEtalePair F hF).Ring ≃+*
       Localization.Away (AdjoinRoot.mk F F.derivative) :=
-    (monicIntegerEtalePair F hF).equivAwayAdjoinRoot
+    (@AlgEquiv.toRingEquiv _ _ _ _ _ _ _ (_) (_) (monicIntegerEtalePair F hF).equivAwayAdjoinRoot)
   let g : Localization.Away (AdjoinRoot.mk F F.derivative) →+* R :=
     (monicIntegerEtaleRootMap R F hF a ha hu).toRingHom.comp e.symm.toRingHom
   have hg : Function.Injective g := by
     apply localizationMap_injective_of_numerators (Submonoid.powers (AdjoinRoot.mk F F.derivative))
     change Function.Injective (((monicIntegerEtaleRootMap R F hF a ha hu).toRingHom.comp
-      (monicIntegerEtalePair F hF).equivAwayAdjoinRoot.symm.toRingHom).comp _)
+      (@AlgEquiv.toRingEquiv _ _ _ _ _ _ _ (_) (_) (monicIntegerEtalePair F hF).equivAwayAdjoinRoot).symm.toRingHom).comp _)
     rw [monicIntegerEtaleRootMap_away_numerators]
     exact monicIntegerRootMap_injective R F hF hirr a ha
   intro x y h
@@ -30,7 +32,7 @@ theorem monicIntegerEtaleRootMap_injective :
   apply hg
   change monicIntegerEtaleRootMap R F hF a ha hu (e.symm (e x)) =
     monicIntegerEtaleRootMap R F hF a ha hu (e.symm (e y))
-  simpa only [AlgEquiv.symm_apply_apply] using! h
+  simpa only [RingEquiv.symm_apply_apply] using! h
 
 variable [IsLocalRing R]
 local instance integerEtaleInjectionPrime :

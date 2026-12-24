@@ -172,8 +172,9 @@ def extendedActionAutOfHealthyQuotient (gamma : Gamma) : FiniteLevel.AutOver f :
         simpa [extendedActionMapOfHealthyQuotient_one] using!
           (extendedActionMapOfHealthyQuotient_mul T f fY hY hep π hπ delta hq rho
             gamma gamma⁻¹).symm }
-  exact Over.isoMk e
-    (extendedActionMapOfHealthyQuotient T f fY hY hep π hπ delta hq rho gamma).2
+  -- Mathlib Dec 2026: `Aut` is a structure wrapping the isomorphism.
+  exact .of (Over.isoMk e
+    (extendedActionMapOfHealthyQuotient T f fY hY hep π hπ delta hq rho gamma).2)
 
 @[simp]
 theorem extendedActionAutOfHealthyQuotient_toHom (gamma : Gamma) :
