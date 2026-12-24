@@ -111,11 +111,17 @@ def targetMatrixPoint (g : RealGL2) : ModularCurveToricTarget.realGroup.Points �
     (Coalgebra.counit (R := ℝ) x)) = algebraMap ℝ A (Coalgebra.counit (R := ℝ) x)
   exact (Points.toAlgHom s).commutes _
 
+/-- Mathlib Dec 2026 helper (clean instances for `exact`). -/
+private theorem conj_one_points_aux {A : Type} [CommRing A] [Algebra ℝ A]
+    (s : (multiplicativeGroup ℝ).Points A) : s * 1 * s⁻¹ = 1 := by
+  rw [mul_one, mul_inv_cancel]
+
 private theorem conjugate_trivialTorusH (t : (multiplicativeGroup ℝ).Points ℝ) :
     Hom.realConjugate t ModularCurveToricTarget.trivialTorusH =
       ModularCurveToricTarget.trivialTorusH := by
   apply Hom.ext_of_pointsMap_universal
   simp
+  all_goals exact conj_one_points_aux _
 
 private theorem target_h_snd :
     Hom.comp (directProductSnd realBaseChange (multiplicativeGroup ℝ))
@@ -164,7 +170,8 @@ def imaginaryMatrix (f : AffineGroupHopf.Hom DeligneTorus.affineGroup ModularCur
     imaginaryMatrix (Hom.realConjugate t ModularCurveToricTarget.h) =
       targetCoverMatrix t * hImaginaryMatrix * (targetCoverMatrix t)⁻¹ := by
   simp only [imaginaryMatrix, Hom.realConjugate_realPoint, map_mul, map_inv]
-  congr 2
+  -- Mathlib Dec 2026: `congr 2` times out here; peel the two outer factors directly.
+  refine congrArg (· * _) (congrArg (_ * ·) ?_)
   change coverMatrix (Hom.pointsMap
     (Hom.comp (directProductFst realBaseChange (multiplicativeGroup ℝ))
       ModularCurveToricTarget.h) DeligneTorus.imaginaryRealPoint) = hImaginaryMatrix
