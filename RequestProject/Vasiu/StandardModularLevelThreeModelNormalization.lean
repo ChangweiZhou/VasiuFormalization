@@ -52,6 +52,19 @@ section General
 
 variable (O : Type) [CommRing O] (Q : Type) [CommRing Q] [Algebra O Q] [IsFractionRing O Q]
 
+-- Dec 2 Mathlib: with all of Mathlib imported, `Module O (CoordinateRing O)` searched the self
+-- action of `AffineRing O` through unrelated module instances until timeout; this is that
+-- self action, given once (as `affineRing_distribMulActionSelf` does over `ℚ`).
+local instance affineRing_distribMulActionSelf' (R : Type) [CommRing R] :
+    DistribMulAction (AffineRing R) (AffineRing R) :=
+  (Semiring.toModule : Module (AffineRing R) (AffineRing R)).toDistribMulAction
+-- Dec 2 Mathlib: `≃ₐ` now takes its `SMul` on its own, and this search did not finish; these are
+-- the actions of the coordinate-ring algebras (`Algebra.toSMul`), given once.
+local instance (priority := high) coordinateRing_smulQ :
+    SMul (CoordinateRing O) (CoordinateRing Q) := Algebra.toSMul
+local instance (priority := high) coordinateRing_smulFrac :
+    SMul (CoordinateRing O) (CoordinateRing (FractionRing O)) := Algebra.toSMul
+
 /-- **The generic-fibre projection of the integral level-three model is the
 spectrum of the structure map of coordinate algebras.**
 
