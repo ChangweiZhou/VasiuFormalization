@@ -28,13 +28,13 @@ theorem linear_entry (i j : Fin 2) :
       ((1 : LaurentPolynomial ℚ) ⊗ₜ[ℚ] (1 : ℚ)) •
         (LaurentPolynomial.T 1 : LaurentPolynomial ℚ) =
           (LaurentPolynomial.T 1 : LaurentPolynomial ℚ)
-    simp
-  · simp
-  · simp
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord]
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord]
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord]
   · change Coalgebra.counit (R := ℚ)
       ((LaurentPolynomial.T 1 : LaurentPolynomial ℚ) ⊗ₜ[ℚ] (1 : ℚ)) •
         (1 : LaurentPolynomial ℚ) = 1
-    simp
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord]
 
 /-- The adjoint Hodge cocharacter in the represented `PGL₂`. -/
 noncomputable def adjoint :
@@ -69,13 +69,13 @@ noncomputable def conjugatorInv : Matrix (Fin 2) (Fin 2) ℂ :=
 theorem conjugator_mul_inv : conjugator * conjugatorInv = 1 := by
   ext i j
   fin_cases i <;> fin_cases j <;>
-    simp [conjugator, conjugatorInv, Matrix.mul_apply, Fin.sum_univ_two] <;>
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, conjugator, conjugatorInv, Matrix.mul_apply, Fin.sum_univ_two] <;>
     ring_nf <;> norm_num
 
 theorem conjugator_inv_mul : conjugatorInv * conjugator = 1 := by
   ext i j
   fin_cases i <;> fin_cases j <;>
-    simp [conjugator, conjugatorInv, Matrix.mul_apply, Fin.sum_univ_two] <;>
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, conjugator, conjugatorInv, Matrix.mul_apply, Fin.sum_univ_two] <;>
     ring_nf <;> norm_num
 
 /-- The complexified modular-curve Hodge cocharacter is conjugate to the
@@ -85,7 +85,7 @@ theorem complexifiedHodgeMatrix_isConjugate (z : ℂ) :
       complexifiedHodgeMatrix z := by
   ext i j
   fin_cases i <;> fin_cases j <;>
-    simp [conjugator, rationalMatrix, conjugatorInv,
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, conjugator, rationalMatrix, conjugatorInv,
       complexifiedHodgeMatrix, Matrix.mul_apply, Fin.sum_univ_two] <;>
     ring_nf <;> norm_num
 
