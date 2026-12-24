@@ -99,8 +99,8 @@ def traceOriginKernelEvaluation (hu : ε u = 0) (hD : ε D = 1) (hq : ε q ≠ 0
 theorem traceOriginKernelEvaluation_ker (hu : ε u = 0) (hD : ε D = 1)
     (hq : ε q ≠ 0) (hker : RingHom.ker ε = Ideal.span {u}) :
     RingHom.ker (traceOriginKernelEvaluation ε u D A B q hu hD hq) =
-      Ideal.span ({algebraMap (TraceOriginLocalized u D B) (TraceOriginKernelLocalized u D A B q)
-        (traceOriginLocalizationMap u D B u)} : Set (TraceOriginKernelLocalized u D A B q)) := by
+      Ideal.span ({(algebraMap (TraceOriginLocalized u D B) (TraceOriginKernelLocalized u D A B q)
+        (traceOriginLocalizationMap u D B u))} : Set (TraceOriginKernelLocalized u D A B q)) := by
   have ht : IsUnit ((traceOriginLocalizedEvaluation ε u D B hu hD)
       (traceOriginLinearCoefficient u D A B q)) := by
     rw [traceOriginLinearCoefficient_evaluation ε u D A B q hu hD]
@@ -115,12 +115,12 @@ theorem traceOriginKernelEvaluation_ker (hu : ε u = 0) (hD : ε D = 1)
 /-- Both actual target origin coordinates generate exactly the original
 source parameter ideal after the produced coefficient localization. -/
 theorem traceOriginKernel_coordinateIdeal :
-    Ideal.span ({algebraMap (TraceOriginLocalized u D B) (TraceOriginKernelLocalized u D A B q)
-        (traceOriginOutputU u D A B q),
-      algebraMap (TraceOriginLocalized u D B) (TraceOriginKernelLocalized u D A B q)
-        (traceOriginOutputV u D B q)} : Set (TraceOriginKernelLocalized u D A B q)) =
-    Ideal.span ({algebraMap (TraceOriginLocalized u D B) (TraceOriginKernelLocalized u D A B q)
-        (traceOriginLocalizationMap u D B u)} : Set (TraceOriginKernelLocalized u D A B q)) := by
+    Ideal.span ({(algebraMap (TraceOriginLocalized u D B) (TraceOriginKernelLocalized u D A B q)
+        (traceOriginOutputU u D A B q)),
+      (algebraMap (TraceOriginLocalized u D B) (TraceOriginKernelLocalized u D A B q)
+        (traceOriginOutputV u D B q))} : Set (TraceOriginKernelLocalized u D A B q)) =
+    Ideal.span ({(algebraMap (TraceOriginLocalized u D B) (TraceOriginKernelLocalized u D A B q)
+        (traceOriginLocalizationMap u D B u))} : Set (TraceOriginKernelLocalized u D A B q)) := by
   let f := algebraMap (TraceOriginLocalized u D B) (TraceOriginKernelLocalized u D A B q)
   let a := f (traceOriginLocalizationMap u D B u)
   let c := f (traceOriginLinearCoefficient u D A B q)
