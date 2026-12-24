@@ -102,6 +102,7 @@ theorem torusEmb_surjective : Function.Surjective (torusEmb (R := R)) := by
         AffineGroupHopf.fst_apply GM T2 b
       rw [hgl, ha, hsnd, hgm]
       simp [Algebra.TensorProduct.tmul_mul_tmul]
+      erw [Algebra.TensorProduct.tmul_mul_tmul, one_mul, mul_one]
 
 def liftWeight (alpha : Fin 2 → ℤ) : Fin 3 → ℤ :=
   Fin.cases 0 alpha
@@ -123,7 +124,7 @@ theorem upperWeight_ne_zero : upperWeight ≠ 0 := by
   have htail : GL2SplitReductive.upperWeight = 0 := by
     funext i
     have hi := congrFun h i.succ
-    simpa [upperWeight, liftWeight] using! hi
+    simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, upperWeight, liftWeight] using! hi
   exact GL2SplitReductive.upperWeight_ne_zero htail
 
 theorem lowerWeight_ne_zero : lowerWeight ≠ 0 := by
@@ -131,14 +132,14 @@ theorem lowerWeight_ne_zero : lowerWeight ≠ 0 := by
   have htail : GL2SplitReductive.lowerWeight = 0 := by
     funext i
     have hi := congrFun h i.succ
-    simpa [lowerWeight, liftWeight] using! hi
+    simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, lowerWeight, liftWeight] using! hi
   exact GL2SplitReductive.lowerWeight_ne_zero htail
 
 theorem lowerWeight_eq_neg_upperWeight : lowerWeight = -upperWeight := by
   funext i
   refine Fin.cases ?_ (fun j => ?_) i
-  · simp [upperWeight, lowerWeight, liftWeight]
-  · simp [upperWeight, lowerWeight, liftWeight,
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, upperWeight, lowerWeight, liftWeight]
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, upperWeight, lowerWeight, liftWeight,
       GL2SplitReductive.lowerWeight]
 
 theorem lowerWeight_ne_upperWeight : lowerWeight ≠ upperWeight := by
@@ -147,7 +148,7 @@ theorem lowerWeight_ne_upperWeight : lowerWeight ≠ upperWeight := by
       GL2SplitReductive.upperWeight := by
     funext i
     have hi := congrFun h i.succ
-    simpa [upperWeight, lowerWeight, liftWeight] using! hi
+    simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, upperWeight, lowerWeight, liftWeight] using! hi
   exact GL2SplitReductive.lowerWeight_ne_upperWeight htail
 
 @[simp]
@@ -187,7 +188,7 @@ theorem torusToGM_apply (t : LaurentPolynomial R) :
 theorem identitySection_T (n : ℤ) :
     identitySection (AdditiveGroupCoordinate.affineGroup R) GM
         (LaurentPolynomial.T n) = 1 := by
-  simp [identitySection, LaurentPolynomial.counit_T]
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, identitySection, LaurentPolynomial.counit_T]
 
 @[simp]
 theorem inverseTorusToGM_T (n : ℤ) :
@@ -229,7 +230,7 @@ theorem torusToGL2_entry (i j : Fin 2) :
     rfl
   · rw [snd_torus_apply]
     rfl
-  · simp <;> first | exact map_zero _ | exact map_one _ | skip
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord] <;> first | exact map_zero _ | exact map_one _ | (erw [map_zero]; done) | (erw [map_one]; done) | skip
 
 @[simp]
 theorem inverseTorusToGL2_entry (i j : Fin 2) :
@@ -252,7 +253,7 @@ theorem inverseTorusToGL2_entry (i j : Fin 2) :
   · rw [GL2SplitReductive.torusCharacter_antipode]
     rw [AffineGroupHopf.snd_apply]
     exact torusCharacter_neg_liftWeight GL2SplitReductive.secondWeight |>.symm
-  · simp <;> first | exact map_zero _ | exact map_one _ | skip
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord] <;> first | exact map_zero _ | exact map_one _ | (erw [map_zero]; done) | (erw [map_one]; done) | skip
 
 theorem gl2_comul_entry (i j : Fin 2) :
     (GL2).comulAlgHom (GeneralLinearCoordinate.entry (Fin 2) R i j) =
@@ -285,7 +286,7 @@ theorem duplicateTorusFactor_tmul
     (s t : (T3).Coord) (q : Polynomial R) :
     duplicateTorusFactor R 3 (s ⊗ₜ[R] (q ⊗ₜ[R] t)) =
       (s * t) ⊗ₜ[R] q := by
-  simp [duplicateTorusFactor, Algebra.TensorProduct.tmul_mul_tmul]
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, duplicateTorusFactor, Algebra.TensorProduct.tmul_mul_tmul]
 
 @[simp]
 theorem torusCharacter_mul_neg (alpha : Fin 3 → ℤ) :
@@ -360,8 +361,8 @@ theorem upperRootWeightMap_entry (i j : Fin 2) :
       (GL2SplitReductive.upperPullback
         (GeneralLinearCoordinate.entry (Fin 2) R i j)) = _
   rw [GL2SplitReductive.upperPullback_entry]
-  fin_cases i <;> fin_cases j <;> simp
-  all_goals first | exact map_zero _ | exact map_one _ | skip
+  fin_cases i <;> fin_cases j <;> simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord]
+  all_goals first | exact map_zero _ | exact map_one _ | (erw [map_zero]; done) | (erw [map_one]; done) | skip
 
 theorem lowerRootWeightMap_entry (i j : Fin 2) :
     AffineGroupHopf.rootWeightMap lowerWeight
@@ -376,8 +377,8 @@ theorem lowerRootWeightMap_entry (i j : Fin 2) :
       (GL2SplitReductive.lowerPullback
         (GeneralLinearCoordinate.entry (Fin 2) R i j)) = _
   rw [GL2SplitReductive.lowerPullback_entry]
-  fin_cases i <;> fin_cases j <;> simp
-  all_goals first | exact map_zero _ | exact map_one _ | skip
+  fin_cases i <;> fin_cases j <;> simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord]
+  all_goals first | exact map_zero _ | exact map_one _ | (erw [map_zero]; done) | (erw [map_one]; done) | skip
 
 theorem upperRoot_weight_onGL2 :
     AffineGroupHopf.torusConjugationMap (torusToGL2 (R := R))
@@ -565,36 +566,36 @@ theorem left_diagonal_factor :
         (GL2SplitReductive.diagonalTorus (R := R)) =
       AffineGroupHopf.Hom.comp torusEmb tailSection := by
   apply AffineGroupHopf.hom_ext GL2 GM
-  · simp [leftInclusion, torusEmb, tailSection, torusToGL2,
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, leftInclusion, torusEmb, tailSection, torusToGL2,
       ← AffineGroupHopf.Hom.comp_assoc]
     rw [AffineGroupHopf.Hom.comp_assoc, AffineGroupHopf.snd_comp_pair,
       AffineGroupHopf.Hom.id_comp]
-  · simp [leftInclusion, torusEmb, tailSection, torusToGM,
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, leftInclusion, torusEmb, tailSection, torusToGM,
       ← AffineGroupHopf.Hom.comp_assoc]
 
 theorem left_upper_factor :
     AffineGroupHopf.Hom.comp leftInclusion
         (GL2SplitReductive.upperRoot (R := R)) = upperRoot := by
   apply AffineGroupHopf.hom_ext GL2 GM
-  · simp [leftInclusion, upperRoot, ← AffineGroupHopf.Hom.comp_assoc]
-  · simp [leftInclusion, upperRoot, ← AffineGroupHopf.Hom.comp_assoc]
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, leftInclusion, upperRoot, ← AffineGroupHopf.Hom.comp_assoc]
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, leftInclusion, upperRoot, ← AffineGroupHopf.Hom.comp_assoc]
 
 theorem left_lower_factor :
     AffineGroupHopf.Hom.comp leftInclusion
         (GL2SplitReductive.lowerRoot (R := R)) = lowerRoot := by
   apply AffineGroupHopf.hom_ext GL2 GM
-  · simp [leftInclusion, lowerRoot, ← AffineGroupHopf.Hom.comp_assoc]
-  · simp [leftInclusion, lowerRoot, ← AffineGroupHopf.Hom.comp_assoc]
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, leftInclusion, lowerRoot, ← AffineGroupHopf.Hom.comp_assoc]
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, leftInclusion, lowerRoot, ← AffineGroupHopf.Hom.comp_assoc]
 
 theorem right_torus_factor :
     rightInclusion (R := R) =
       AffineGroupHopf.Hom.comp torusEmb headSection := by
   apply AffineGroupHopf.hom_ext GL2 GM
-  · simp [rightInclusion, torusEmb, headSection, torusToGL2,
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, rightInclusion, torusEmb, headSection, torusToGL2,
       ← AffineGroupHopf.Hom.comp_assoc]
     rw [AffineGroupHopf.Hom.comp_assoc, AffineGroupHopf.snd_comp_pair,
       comp_identitySection]
-  · simp [rightInclusion, torusEmb, headSection, torusToGM,
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, rightInclusion, torusEmb, headSection, torusToGM,
       ← AffineGroupHopf.Hom.comp_assoc]
 
 @[simp]
@@ -974,14 +975,14 @@ theorem upperRoot_surjective : Function.Surjective (upperRoot (R := R)) := by
   obtain ⟨a, ha⟩ := GL2SplitReductive.upperRoot_surjective (R := R) q
   refine ⟨a ⊗ₜ[R] (1 : LaurentPolynomial R), ?_⟩
   rw [upperRoot, AffineGroupHopf.pair_tmul, ha]
-  simp
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord]
 
 theorem lowerRoot_surjective : Function.Surjective (lowerRoot (R := R)) := by
   intro q
   obtain ⟨a, ha⟩ := GL2SplitReductive.lowerRoot_surjective (R := R) q
   refine ⟨a ⊗ₜ[R] (1 : LaurentPolynomial R), ?_⟩
   rw [lowerRoot, AffineGroupHopf.pair_tmul, ha]
-  simp
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord]
 
 noncomputable def roots : Finset (Fin 3 → ℤ) :=
   {upperWeight, lowerWeight}
@@ -1009,11 +1010,11 @@ theorem rootEmbedding_surjective
     (alpha : Fin 3 → ℤ) (halpha : alpha ∈ roots) :
     Function.Surjective (rootEmbedding (R := R) alpha halpha) := by
   by_cases h : alpha = upperWeight
-  · simpa [rootEmbedding, h] using! upperRoot_surjective (R := R)
+  · simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, rootEmbedding, h] using! upperRoot_surjective (R := R)
   · have halower : alpha = lowerWeight := by
       simpa only [roots, Finset.mem_insert, Finset.mem_singleton, h,
         false_or] using halpha
-    simpa [rootEmbedding, h, halower] using! lowerRoot_surjective (R := R)
+    simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, rootEmbedding, h, halower] using! lowerRoot_surjective (R := R)
 
 theorem rootEmbedding_weight
     (alpha : Fin 3 → ℤ) (halpha : alpha ∈ roots) :
@@ -1023,12 +1024,12 @@ theorem rootEmbedding_weight
         (rootEmbedding (R := R) alpha halpha) := by
   by_cases h : alpha = upperWeight
   · subst alpha
-    simpa [rootEmbedding] using! upperRoot_weight (R := R)
+    simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, rootEmbedding] using! upperRoot_weight (R := R)
   · have halower : alpha = lowerWeight := by
       simpa only [roots, Finset.mem_insert, Finset.mem_singleton, h,
         false_or] using halpha
     subst alpha
-    simpa [rootEmbedding, lowerWeight_ne_upperWeight] using!
+    simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, rootEmbedding, lowerWeight_ne_upperWeight] using!
       lowerRoot_weight (R := R)
 
 noncomputable def splitReductiveDatum :
@@ -1063,11 +1064,11 @@ noncomputable def splitReductiveDatum :
     intro H hTorus hRoots
     apply generated_by_torus_and_roots H hTorus
     · intro a ha
-      have h := hRoots upperWeight (by simp [roots]) a ha
-      simpa [rootEmbedding] using! h
+      have h := hRoots upperWeight (by simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, roots]) a ha
+      simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, rootEmbedding] using! h
     · intro a ha
-      have h := hRoots lowerWeight (by simp [roots]) a ha
-      simpa [rootEmbedding, lowerWeight_ne_upperWeight] using! h
+      have h := hRoots lowerWeight (by simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, roots]) a ha
+      simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, rootEmbedding, lowerWeight_ne_upperWeight] using! h
 
 /-- `GL₂ × 𝔾ₘ` is weakly (root-generation) reductive (`IsReductive`).  The
 strong statement over `ℤ_(p)` is `GL2TimesGmSGA3.isSplitReductiveSGA3`
