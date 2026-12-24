@@ -98,8 +98,8 @@ noncomputable def canonicalPaddedAdjacentAction (T : TwoGroupTower B G) (i : ℕ
     IsScalarTower.of_algebraMap_eq (fun a => ((T.adjacentAlgHom hi).commutes a).symm)
   letI := canonicalGlobalStageAlgebra (A := A) T i
   refine
-    { toFun := fun q => AlgEquiv.ofRingEquiv
-        (f := (AlgEquiv.autCongr
+    { toFun := fun q => AlgEquiv.ofCommutes
+        (e := (AlgEquiv.autCongr
             (stageCongrAlgEquiv T (canonicalStageIndex_succ_eq T hi)).symm
             ((canonicalGlobalAdjacentAction T i hi q).restrictScalars A)).toRingEquiv)
         (fun x => ?_)
