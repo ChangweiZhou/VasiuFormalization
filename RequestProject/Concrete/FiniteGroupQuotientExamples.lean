@@ -50,6 +50,7 @@ theorem invariantSubalgebra_eq_top_of_trivial : invariantSubalgebra O A Γ = ⊤
 
 /-- For an actual trivial action the actual induced action on `Spec A` is actually trivial. -/
 theorem specAction_eq_one_of_trivial (γ : Γ) : specAction O A Γ γ = 1 := by
+  apply Aut.ext
   apply Iso.ext
   apply Over.OverMorphism.ext
   show Spec.map (CommRingCat.ofHom
@@ -117,7 +118,8 @@ def swapEquiv : (ℚ × ℚ) ≃ₐ[ℚ] (ℚ × ℚ) where
   right_inv _ := rfl
   map_mul' _ _ := rfl
   map_add' _ _ := rfl
-  commutes' _ := rfl
+  -- Mathlib Dec 2026: algebra equivalences record scalar compatibility instead of `commutes'`.
+  map_smul' _ _ := rfl
 
 /-- The actual swap is actually not the identity: the action is genuinely nontrivial. -/
 theorem swapEquiv_ne_one : swapEquiv ≠ 1 := by

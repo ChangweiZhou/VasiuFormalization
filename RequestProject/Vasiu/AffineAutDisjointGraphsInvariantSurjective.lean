@@ -14,7 +14,7 @@ variable (p : X ⟶ Spec (.of O)) {G : Type} [Group G] [Finite G]
 variable (ρ : G →* Aut (Over.mk p))
 variable (l : G → (X ⟶ pullback p p))
   (hlfst : ∀ g, l g ≫ pullback.fst p p = 𝟙 X)
-  (hlsnd : ∀ g, l g ≫ pullback.snd p p = (ρ g).hom.left)
+  (hlsnd : ∀ g, l g ≫ pullback.snd p p = (ρ g).asIso.hom.left)
 
 include hlfst hlsnd in
 theorem affineAutSections_invariant_torsorMap_surjective
@@ -33,10 +33,10 @@ theorem affineAutSections_invariant_torsorMap_surjective
     simp only [← Category.assoc,Iso.inv_hom_id,Category.id_comp]
     rfl
   let m (g : G) := Spec.map (CommRingCat.ofHom (affineAutSectionsRingMap p ρ g).toRingHom)
-  have hm (g : G) : m g ≫ X.isoSpec.inv = X.isoSpec.inv ≫ (ρ g⁻¹).hom.left :=
+  have hm (g : G) : m g ≫ X.isoSpec.inv = X.isoSpec.inv ≫ (ρ g⁻¹).asIso.hom.left :=
     affineAutSectionsRingMap_spec p ρ g
   have hmo (g : G) : m g ≫ q = q := by
-    have ho : (ρ g⁻¹).hom.left ≫ p = p := Over.w (ρ g⁻¹).hom
+    have ho : (ρ g⁻¹).asIso.hom.left ≫ p = p := Over.w (ρ g⁻¹).asIso.hom
     rw [← hb,← Category.assoc,hm,Category.assoc,ho]
   let a (g : G) := pullback.lift (𝟙 _) (m g)
     (by simpa only [Category.id_comp] using! (hmo g).symm)

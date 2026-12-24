@@ -319,15 +319,17 @@ extension property of a finite level nor smoothness of the full object. -/
 noncomputable def descendedAutOver (γ : Γ)
     (hγ : ∀ h ∈ P.baseLevel.toSubgroup, γ * h * γ⁻¹ ∈ P.baseLevel.toSubgroup)
     (hγ' : ∀ h ∈ P.baseLevel.toSubgroup, γ⁻¹ * h * γ⁻¹⁻¹ ∈ P.baseLevel.toSubgroup) :
-    AutOver P.finiteStruct where
-  hom := Over.homMk (P.descend γ hγ) (P.descend_over γ hγ)
-  inv := Over.homMk (P.descend γ⁻¹ hγ') (P.descend_over γ⁻¹ hγ')
-  hom_inv_id := by
-    apply Over.OverMorphism.ext
-    simpa using! P.descend_comp_inv γ hγ hγ'
-  inv_hom_id := by
-    apply Over.OverMorphism.ext
-    simpa using! P.descend_comp_inv γ⁻¹ hγ' (by simpa using! hγ)
+    AutOver P.finiteStruct :=
+  -- Mathlib Dec 2026: `Aut` is a structure wrapping the isomorphism.
+  .of
+  { hom := Over.homMk (P.descend γ hγ) (P.descend_over γ hγ)
+    inv := Over.homMk (P.descend γ⁻¹ hγ') (P.descend_over γ⁻¹ hγ')
+    hom_inv_id := by
+      apply Over.OverMorphism.ext
+      simpa using! P.descend_comp_inv γ hγ hγ'
+    inv_hom_id := by
+      apply Over.OverMorphism.ext
+      simpa using! P.descend_comp_inv γ⁻¹ hγ' (by simpa using! hγ) }
 
 /-- The descended automorphism is compatible with the action on the full member
 through the bridge. -/

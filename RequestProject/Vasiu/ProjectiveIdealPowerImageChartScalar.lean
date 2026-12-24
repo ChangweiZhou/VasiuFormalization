@@ -36,7 +36,7 @@ def projectiveIdealPowerImageChartSectionsAlgEquiv (n : ℕ)
       ((projectiveIdealPowerKernel N R I a n).subschemeι ≫ polynomialProjectiveStructure N R) = _
     rw [← Category.assoc,projectiveIdealPowerImageIso_hom_subschemeι]
     rfl
-  refine { projectiveIdealPowerImageChartSectionsEquiv N R I a n U with commutes' := ?_ }
+  refine (AlgEquiv.ofCommutes (projectiveIdealPowerImageChartSectionsEquiv N R I a n U) (?_))
   intro r
   change (e.hom.appLE V W (projectiveIdealPowerImageChart_open N R I a n U).le).hom
       (algebraMap R Γ((projectiveIdealPowerKernel N R I a n).subscheme,V) r) = _

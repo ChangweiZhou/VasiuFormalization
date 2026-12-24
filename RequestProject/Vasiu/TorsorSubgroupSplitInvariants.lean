@@ -70,7 +70,8 @@ def torsorSplitFixedAlgEquiv (ht : Function.Bijective (torsorMap R A Γ)) :
   right_inv y := by apply Subtype.ext; exact (torsorLeftAlgEquiv R A Γ ht).apply_symm_apply y.val
   map_mul' x y := by apply Subtype.ext; exact (torsorLeftAlgEquiv R A Γ ht).map_mul x.val y.val
   map_add' x y := by apply Subtype.ext; exact (torsorLeftAlgEquiv R A Γ ht).map_add x.val y.val
-  commutes' r := by apply Subtype.ext; exact (torsorLeftAlgEquiv R A Γ ht).commutes r
+  -- Mathlib Dec 2026: algebra equivalences record scalar compatibility instead of `commutes'`.
+  map_smul' r x := by apply Subtype.ext; exact map_smul (torsorLeftAlgEquiv R A Γ ht) r x.val
 
 variable [Fintype H] [DecidableEq H] [Module.Flat R A]
 

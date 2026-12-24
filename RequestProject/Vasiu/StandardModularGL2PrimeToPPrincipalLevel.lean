@@ -32,7 +32,7 @@ theorem neg_mem' {p : ℕ} {hp : p.Prime}
   intro v
   exact (v.1.adicCompletionIntegers ℚ).neg_mem (x v) (hx v)
 
-def addSubgroup (p : ℕ) (hp : p.Prime) :
+noncomputable def addSubgroup (p : ℕ) (hp : p.Prime) :
     AddSubgroup (RationalAwayFromPAdeleRing p hp) where
   carrier := rationalAwayFromPIntegralSet p hp
   zero_mem' := zero_mem
@@ -294,6 +294,8 @@ theorem generalLinearTwoAwayFromPIntegralLevel_isClosed'
               rationalAwayFromPIntegralSet p hp)} by
         ext g
         exact mem_generalLinearTwoAwayFromPIntegralLevel_iff g]
+  -- Mathlib Dec 2026: a set of conjunctions no longer unfolds to an intersection by itself.
+  rw [Set.setOf_and]
   apply IsClosed.inter
   · change IsClosed
       {g : GeneralLinearTwoAwayFromPGroup.Points
