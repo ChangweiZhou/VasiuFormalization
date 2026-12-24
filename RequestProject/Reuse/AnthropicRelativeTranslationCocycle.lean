@@ -171,13 +171,19 @@ theorem translationEndomorphism_kaehler_cocycle :
         (pullback.snd g (Spec.map (CommRingCat.ofHom (algebraMap R B))))
         (pullback.snd g (Spec.map (CommRingCat.ofHom (algebraMap R B))))
         (LG.translationEndomorphism b) (LG.translationEndomorphism_square b) := by
-  let p := pullback.snd g (Spec.map (CommRingCat.ofHom (algebraMap R B)))
-  rw [kaehlerPullbackMap_congr p p (LG.translationEndomorphism_comp a b)
-    (comp_square p p p (LG.translationEndomorphism a) (LG.translationEndomorphism b)
-      (LG.translationEndomorphism_square a) (LG.translationEndomorphism_square b))]
-  exact kaehlerPullbackMap_comp p p p
-    (LG.translationEndomorphism a) (LG.translationEndomorphism b)
-    (LG.translationEndomorphism_square a) (LG.translationEndomorphism_square b)
+  -- Mathlib Dec 2026: a `rw` here makes the kernel re-check the rewrite motive through the
+  -- module pullbacks and time out; the same two lemmas chained by `Eq.trans` check at once.
+  exact Eq.trans
+    (kaehlerPullbackMap_congr
+      (pullback.snd g (Spec.map (CommRingCat.ofHom (algebraMap R B))))
+      (pullback.snd g (Spec.map (CommRingCat.ofHom (algebraMap R B))))
+      (LG.translationEndomorphism_comp a b) _ _)
+    (kaehlerPullbackMap_comp
+      (pullback.snd g (Spec.map (CommRingCat.ofHom (algebraMap R B))))
+      (pullback.snd g (Spec.map (CommRingCat.ofHom (algebraMap R B))))
+      (pullback.snd g (Spec.map (CommRingCat.ofHom (algebraMap R B))))
+      (LG.translationEndomorphism a) (LG.translationEndomorphism b)
+      (LG.translationEndomorphism_square a) (LG.translationEndomorphism_square b))
 
 end GoodReductionJacobian.RelativeGroupLaw
 
