@@ -21,12 +21,18 @@ theorem positiveDiagonalPeriodDerivativeTrace_identity
   have hs : HasDerivAt
       (fun w : ℂ => ∑ k : Fin d, (periodPair J).weierstrassP (w+(k.val:ℂ)/(d:ℂ)))
       (positiveDiagonalPeriodDerivativeTrace J d z) z := by
-    apply HasDerivAt.fun_sum
-    intro k hk
+    -- Mathlib Dec 2026: `apply HasDerivAt.fun_sum` times out on unification; name the summands.
+    refine HasDerivAt.fun_sum (u := Finset.univ)
+      (A := fun (k : Fin d) (w : ℂ) => (periodPair J).weierstrassP (w+(k.val:ℂ)/(d:ℂ)))
+      (A' := fun (k : Fin d) => (periodPair J).derivWeierstrassP (z+(k.val:ℂ)/(d:ℂ)))
+      (fun k hk => ?_)
     have h := ((periodPair J).analyticOnNhd_weierstrassP _
       (positiveDiagonalPeriod_shift_not_mem J d hd z hz k)).differentiableAt.hasDerivAt
-    simpa only [PeriodPair.deriv_weierstrassP, mul_one] using!
-      h.comp z ((hasDerivAt_id z).add_const ((k.val:ℂ)/(d:ℂ)))
+    have h2 : HasDerivAt (fun w : ℂ => (periodPair J).weierstrassP (w+(k.val:ℂ)/(d:ℂ)))
+        (deriv (periodPair J).weierstrassP (z+(k.val:ℂ)/(d:ℂ)) * 1) z :=
+      HasDerivAt.comp (h := fun w : ℂ => w+(k.val:ℂ)/(d:ℂ)) z h
+        ((hasDerivAt_id' z).add_const ((k.val:ℂ)/(d:ℂ)))
+    simpa only [PeriodPair.deriv_weierstrassP, mul_one] using! h2
   have hl : HasDerivAt (positiveDiagonalPeriodTrace J d)
       (positiveDiagonalPeriodDerivativeTrace J d z) z := by
     change HasDerivAt (fun w => positiveDiagonalPeriodTrace J d w) _ z

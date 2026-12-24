@@ -329,11 +329,17 @@ noncomputable def data :
   targetFiniteAdelicLevel := FiniteAdelicLevel.top
   targetToBasePAdicLevelCompatibility := by
     simp [PAdicLevel.MapsTo, PAdicLevel.top, RepresentedHodgeCoverModel.data]
+    -- Mathlib Dec 2026: `simp` no longer closes `map f ⊤ ≤ ⊤` here.
+    all_goals exact fun x _ => Subgroup.mem_top x
   targetToBaseAwayFromPLevelCompatibility := by
     simp [AwayFromPLevel.MapsTo, AwayFromPLevel.top, RepresentedHodgeCoverModel.data]
+    -- Mathlib Dec 2026: `simp` no longer closes `map f ⊤ ≤ ⊤` here.
+    all_goals exact fun x _ => Subgroup.mem_top x
   targetToBaseFiniteAdelicLevelCompatibility := by
     simp [FiniteAdelicLevel.MapsTo, FiniteAdelicLevel.top,
       RepresentedHodgeCoverModel.data]
+    -- Mathlib Dec 2026: `simp` no longer closes `map f ⊤ ≤ ⊤` here.
+    all_goals exact fun x _ => Subgroup.mem_top x
   targetToCover := AffineGroupHopf.Hom.id G
   targetToCover_mapsDatum := trivial
   targetToCover_coverDerivedEmbedding_commutes := by
@@ -353,11 +359,17 @@ noncomputable def data :
             (AffineGroupHopf.ClosedSubgroup.whole G).toAffineGroup.Coord).commutes r).symm
   targetToCoverPAdicLevelCompatibility := by
     simp [PAdicLevel.MapsTo, PAdicLevel.top, RepresentedHodgeCoverModel.data]
+    -- Mathlib Dec 2026: `simp` no longer closes `map f ⊤ ≤ ⊤` here.
+    all_goals exact fun x _ => Subgroup.mem_top x
   targetToCoverAwayFromPLevelCompatibility := by
     simp [AwayFromPLevel.MapsTo, AwayFromPLevel.top, RepresentedHodgeCoverModel.data]
+    -- Mathlib Dec 2026: `simp` no longer closes `map f ⊤ ≤ ⊤` here.
+    all_goals exact fun x _ => Subgroup.mem_top x
   targetToCoverFiniteAdelicLevelCompatibility := by
     simp [FiniteAdelicLevel.MapsTo, FiniteAdelicLevel.top,
       RepresentedHodgeCoverModel.data]
+    -- Mathlib Dec 2026: `simp` no longer closes `map f ⊤ ≤ ⊤` here.
+    all_goals exact fun x _ => Subgroup.mem_top x
   toricReflexField_le_adjoint := le_rfl
   baseReflexField_le := le_rfl
   basePrime := prime

@@ -147,7 +147,7 @@ theorem trivialSpace_inducesPerfectForm :
     simp only [alternatingPairingMap, hy, LinearMap.coe_mk, AddHom.coe_mk,
       LinearMap.zero_apply]
     exact (map_zero f).symm
-  · simp [trivialSpace]
+  · simp [trivialSpace] <;> rfl
 
 /-- All similitude factors of the trivial embedding are `1`, vacuously. -/
 theorem trivialSpace_similitude_one {G : Type} [Group G]
