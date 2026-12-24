@@ -1,6 +1,7 @@
 import RequestProject.Reuse.RingHomScalarExtensionData
 import Mathlib.RingTheory.TensorProduct.Finite
 import Mathlib.Algebra.Module.Projective
+import Mathlib.LinearAlgebra.TensorProduct.Projective
 noncomputable section
 namespace VasiuICM
 open TensorProduct

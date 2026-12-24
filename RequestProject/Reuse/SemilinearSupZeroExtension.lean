@@ -42,7 +42,8 @@ theorem semilinearSupZeroExtension_add (F : H →ₛₗ[σ] N)
     semilinearSupZeroExtension R M N σ H K F hF (submoduleSupAddition R M H K (h,k)) = F h := by
   dsimp only [semilinearSupZeroExtension,LinearMap.comp_apply,LinearEquiv.coe_coe]
   rw [← LinearMap.quotKerEquivOfSurjective_apply_mk (submoduleSupAddition R M H K)
-    (submoduleSupAddition_surjective R M H K) (h,k),LinearEquiv.symm_apply_apply]
+    (submoduleSupAddition_surjective R M H K) (h,k)]
+  erw [LinearEquiv.symm_apply_apply]
   rfl
 
 end VasiuICM
