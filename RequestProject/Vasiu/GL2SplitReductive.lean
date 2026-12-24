@@ -21,7 +21,7 @@ theorem torusCharacter_mul (r : ℕ) (α β : Fin r → ℤ) :
     torusCharacter R r α * torusCharacter R r β =
       torusCharacter R r (α + β) := by
   induction r with
-  | zero => simp [torusCharacter]
+  | zero => simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, torusCharacter]
   | succ r ih =>
       simp only [torusCharacter]
       rw [Algebra.TensorProduct.tmul_mul_tmul]
@@ -49,20 +49,20 @@ theorem torusCharacter_isUnit (r : ℕ) (α : Fin r → ℤ) :
 theorem torusCharacter_counit (r : ℕ) (α : Fin r → ℤ) :
     Coalgebra.counit (R := R) (torusCharacter R r α) = 1 := by
   induction r with
-  | zero => simp [torusCharacter]
+  | zero => simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, torusCharacter]
   | succ r ih =>
       simp only [torusCharacter]
       change Coalgebra.counit (R := R)
         ((LaurentPolynomial.T (α 0) : LaurentPolynomial R) ⊗ₜ[R]
           torusCharacter R r (fun i => α i.succ)) = 1
       rw [TensorProduct.counit_tmul, LaurentPolynomial.counit_T, ih]
-      simp
+      simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord]
 
 theorem torusCharacter_comul (r : ℕ) (α : Fin r → ℤ) :
     Coalgebra.comul (R := R) (torusCharacter R r α) =
       torusCharacter R r α ⊗ₜ[R] torusCharacter R r α := by
   induction r with
-  | zero => simp [torusCharacter]
+  | zero => simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, torusCharacter]
   | succ r ih =>
       simp only [torusCharacter]
       change Coalgebra.comul (R := R)
@@ -75,7 +75,7 @@ theorem torusCharacter_antipode (r : ℕ) (α : Fin r → ℤ) :
     HopfAlgebra.antipode R (torusCharacter R r α) =
       torusCharacter R r (-α) := by
   induction r with
-  | zero => simp [torusCharacter]
+  | zero => simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, torusCharacter]
   | succ r ih =>
       simp only [torusCharacter]
       change HopfAlgebra.antipode R
@@ -120,7 +120,7 @@ theorem diagonalMatrix_det :
     Matrix.det diagonalMatrix =
       torusCharacter R 2 firstWeight * torusCharacter R 2 secondWeight := by
   rw [Matrix.det_fin_two]
-  simp [diagonalMatrix]
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, diagonalMatrix]
 
 noncomputable def diagonalMatrixUnit :
     Matrix.GeneralLinearGroup (Fin 2) (splitTorus R 2).Coord :=
@@ -143,7 +143,7 @@ theorem diagonalPullback_entry (i j : Fin 2) :
       else 0 := by
   rw [diagonalPullback, GeneralLinearCoordinate.pointOfMatrix_entry]
   change diagonalMatrix i j = _
-  fin_cases i <;> fin_cases j <;> simp [diagonalMatrix]
+  fin_cases i <;> fin_cases j <;> simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, diagonalMatrix]
 
 theorem diagonalPullback_counit :
     (Bialgebra.counitAlgHom R (splitTorus R 2).Coord).comp diagonalPullback =
@@ -241,7 +241,7 @@ theorem firstAxisCharacter_mem_range (m : ℤ) :
           rw [torusCharacter_pow, torusCharacter_antipode]
           congr
           funext i
-          fin_cases i <;> simp [firstWeight] <;> omega
+          fin_cases i <;> simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, firstWeight] <;> omega
 
 theorem secondAxisCharacter_mem_range (m : ℤ) :
     ∃ x : GeneralLinearCoordinate.Coordinate (Fin 2) R,
@@ -271,7 +271,7 @@ theorem secondAxisCharacter_mem_range (m : ℤ) :
           rw [torusCharacter_pow, torusCharacter_antipode]
           congr
           funext i
-          fin_cases i <;> simp [secondWeight] <;> omega
+          fin_cases i <;> simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, secondWeight] <;> omega
 
 theorem torusCharacter_mem_range (α : Fin 2 → ℤ) :
     ∃ x : GeneralLinearCoordinate.Coordinate (Fin 2) R,
@@ -282,7 +282,7 @@ theorem torusCharacter_mem_range (α : Fin 2 → ℤ) :
   rw [map_mul, hx, hy, torusCharacter_mul]
   congr
   funext i
-  fin_cases i <;> simp [firstWeight, secondWeight]
+  fin_cases i <;> simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, firstWeight, secondWeight]
 
 theorem nested_tmul_scalars (a b c : R)
     (x y : LaurentPolynomial R) :
@@ -290,7 +290,7 @@ theorem nested_tmul_scalars (a b c : R)
       (a • x) ⊗ₜ[R] ((b • y) ⊗ₜ[R] c) := by
   have hc : y ⊗ₜ[R] c = c • (y ⊗ₜ[R] (1 : R)) := by
     calc
-      y ⊗ₜ[R] c = y ⊗ₜ[R] (c • (1 : R)) := by simp
+      y ⊗ₜ[R] c = y ⊗ₜ[R] (c • (1 : R)) := by simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord]
       _ = (c • y) ⊗ₜ[R] (1 : R) :=
         TensorProduct.tmul_smul c y 1
       _ = c • (y ⊗ₜ[R] (1 : R)) :=
@@ -337,7 +337,7 @@ theorem diagonalTorus_surjective :
           rw [map_add, hx₁, hx₂, TensorProduct.add_tmul]
       | C_mul_T m a =>
           induction q using TensorProduct.induction_on with
-          | zero => exact ⟨0, by simp; try exact map_zero _⟩
+          | zero => exact ⟨0, by simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord]; try exact map_zero _⟩
           | add q₁ q₂ hq₁ hq₂ =>
               obtain ⟨x₁, hx₁⟩ := hq₁
               obtain ⟨x₂, hx₂⟩ := hq₂
@@ -379,13 +379,13 @@ noncomputable def upperUnipotentMatrixUnit :
     Matrix.GeneralLinearGroup (Fin 2) (Polynomial R) :=
   Matrix.GeneralLinearGroup.mk'' upperUnipotentMatrix (by
     rw [Matrix.det_fin_two]
-    simp [upperUnipotentMatrix])
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, upperUnipotentMatrix])
 
 noncomputable def lowerUnipotentMatrixUnit :
     Matrix.GeneralLinearGroup (Fin 2) (Polynomial R) :=
   Matrix.GeneralLinearGroup.mk'' lowerUnipotentMatrix (by
     rw [Matrix.det_fin_two]
-    simp [lowerUnipotentMatrix])
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, lowerUnipotentMatrix])
 
 noncomputable def upperPullback :
     GeneralLinearCoordinate.Coordinate (Fin 2) R →ₐ[R] Polynomial R :=
@@ -401,7 +401,7 @@ theorem upperPullback_entry (i j : Fin 2) :
       if i = j then 1 else if i = 0 ∧ j = 1 then Polynomial.X else 0 := by
   rw [upperPullback, GeneralLinearCoordinate.pointOfMatrix_entry]
   change upperUnipotentMatrix i j = _
-  fin_cases i <;> fin_cases j <;> simp [upperUnipotentMatrix]
+  fin_cases i <;> fin_cases j <;> simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, upperUnipotentMatrix]
 
 @[simp]
 theorem lowerPullback_entry (i j : Fin 2) :
@@ -409,7 +409,7 @@ theorem lowerPullback_entry (i j : Fin 2) :
       if i = j then 1 else if i = 1 ∧ j = 0 then Polynomial.X else 0 := by
   rw [lowerPullback, GeneralLinearCoordinate.pointOfMatrix_entry]
   change lowerUnipotentMatrix i j = _
-  fin_cases i <;> fin_cases j <;> simp [lowerUnipotentMatrix]
+  fin_cases i <;> fin_cases j <;> simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, lowerUnipotentMatrix]
 
 theorem upperPullback_counit :
     (AdditiveGroupCoordinate.counitAlgHom R).comp upperPullback =
@@ -417,7 +417,7 @@ theorem upperPullback_counit :
   apply GeneralLinearCoordinate.algHom_ext_entry
   intro i j
   fin_cases i <;> fin_cases j <;>
-    simp [GeneralLinearCoordinate.counitAlgHom_entry]
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, GeneralLinearCoordinate.counitAlgHom_entry]
 
 theorem lowerPullback_counit :
     (AdditiveGroupCoordinate.counitAlgHom R).comp lowerPullback =
@@ -425,7 +425,7 @@ theorem lowerPullback_counit :
   apply GeneralLinearCoordinate.algHom_ext_entry
   intro i j
   fin_cases i <;> fin_cases j <;>
-    simp [GeneralLinearCoordinate.counitAlgHom_entry]
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, GeneralLinearCoordinate.counitAlgHom_entry]
 
 theorem upperPullback_comul :
     (Algebra.TensorProduct.map upperPullback upperPullback).comp
@@ -434,7 +434,7 @@ theorem upperPullback_comul :
   apply GeneralLinearCoordinate.algHom_ext_entry
   intro i j
   fin_cases i <;> fin_cases j <;>
-    simp [GeneralLinearCoordinate.comulAlgHom_entry, Fin.sum_univ_two]
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, GeneralLinearCoordinate.comulAlgHom_entry, Fin.sum_univ_two]
   all_goals
     first
     | exact Algebra.TensorProduct.one_def.symm
@@ -447,7 +447,7 @@ theorem lowerPullback_comul :
   apply GeneralLinearCoordinate.algHom_ext_entry
   intro i j
   fin_cases i <;> fin_cases j <;>
-    simp [GeneralLinearCoordinate.comulAlgHom_entry, Fin.sum_univ_two]
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, GeneralLinearCoordinate.comulAlgHom_entry, Fin.sum_univ_two]
   all_goals exact Algebra.TensorProduct.one_def.symm
 
 noncomputable def upperRoot :
@@ -523,7 +523,7 @@ theorem inverseDiagonal_entry (i j : Fin 2) :
   split_ifs with hij hi
   · exact torusCharacter_antipode 2 firstWeight
   · exact torusCharacter_antipode 2 secondWeight
-  · simp; try exact map_zero _
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord]; try exact map_zero _
 
 theorem gl2_comul_entry (i j : Fin 2) :
     (GeneralLinearCoordinate.affineGroup (Fin 2) R).comulAlgHom
@@ -562,7 +562,7 @@ theorem duplicateTorusFactor_tmul' (s t : (splitTorus R 2).Coord)
     (p : Polynomial R) :
     duplicateTorusFactor R 2 (s ⊗ₜ[R] (p ⊗ₜ[R] t)) =
       (s * t) ⊗ₜ[R] p := by
-  simp [duplicateTorusFactor, Algebra.TensorProduct.tmul_mul_tmul]
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, duplicateTorusFactor, Algebra.TensorProduct.tmul_mul_tmul]
 
 theorem torusConjugationMap_entry
     (u : AffineGroupHopf.Hom (AdditiveGroupCoordinate.affineGroup R)
@@ -614,7 +614,7 @@ theorem firstWeight_mul_neg_secondWeight :
   rw [torusCharacter_mul]
   congr
   funext i
-  fin_cases i <;> simp [firstWeight, secondWeight, upperWeight]
+  fin_cases i <;> simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, firstWeight, secondWeight, upperWeight]
 
 @[simp]
 theorem secondWeight_mul_neg_firstWeight :
@@ -623,7 +623,7 @@ theorem secondWeight_mul_neg_firstWeight :
   rw [torusCharacter_mul]
   congr
   funext i
-  fin_cases i <;> simp [firstWeight, secondWeight, lowerWeight, upperWeight]
+  fin_cases i <;> simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, firstWeight, secondWeight, lowerWeight, upperWeight]
 
 theorem upperRootWeightMap_entry (i j : Fin 2) :
     AffineGroupHopf.rootWeightMap upperWeight upperRoot
@@ -636,7 +636,7 @@ theorem upperRootWeightMap_entry (i j : Fin 2) :
     (torusCharacter R 2 upperWeight ⊗ₜ[R] Polynomial.X))
       (upperPullback (GeneralLinearCoordinate.entry (Fin 2) R i j)) = _
   rw [upperPullback_entry]
-  fin_cases i <;> fin_cases j <;> simp <;> first | exact map_one _ | exact map_zero _
+  fin_cases i <;> fin_cases j <;> simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord] <;> first | exact map_one _ | exact map_zero _
 
 theorem lowerRootWeightMap_entry (i j : Fin 2) :
     AffineGroupHopf.rootWeightMap lowerWeight lowerRoot
@@ -649,7 +649,7 @@ theorem lowerRootWeightMap_entry (i j : Fin 2) :
     (torusCharacter R 2 lowerWeight ⊗ₜ[R] Polynomial.X))
       (lowerPullback (GeneralLinearCoordinate.entry (Fin 2) R i j)) = _
   rw [lowerPullback_entry]
-  fin_cases i <;> fin_cases j <;> simp <;> first | exact map_one _ | exact map_zero _
+  fin_cases i <;> fin_cases j <;> simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord] <;> first | exact map_one _ | exact map_zero _
 
 theorem upperRoot_weight :
     AffineGroupHopf.torusConjugationMap (diagonalTorus (R := R))
@@ -729,7 +729,7 @@ theorem universalDeterminant_ne_zero :
   have heval := congrArg
     (GeneralLinearCoordinate.polynomialEval (Fin 2) R
       (1 : Matrix.GeneralLinearGroup (Fin 2) R)) h
-  simpa [GeneralLinearCoordinate.polynomialEval_universalDeterminant] using! heval
+  simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, GeneralLinearCoordinate.polynomialEval_universalDeterminant] using! heval
 
 noncomputable def determinantFraction : MatrixFractionQ R :=
   algebraMap (MatrixPolynomialQ R) (MatrixFractionQ R)
@@ -835,13 +835,15 @@ theorem coordinateToFraction_injective :
   have hp0 : p = 0 :=
     (IsFractionRing.injective (MatrixPolynomialQ R) (MatrixFractionQ R))
       (by simpa using! hp)
-  simp [hp0]
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, hp0]
 
+-- Mathlib Dec 2026: instance search on polynomial rings needs Mathlib default transparency.
+set_option backward.isDefEq.respectTransparency true in
 theorem determinantFraction_eq :
     determinantFraction (R := R) =
       matrixVariable (R := R) 0 0 * matrixVariable (R := R) 1 1 -
         matrixVariable (R := R) 0 1 * matrixVariable (R := R) 1 0 := by
-  simp [determinantFraction, GeneralLinearCoordinate.universalDeterminant,
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, determinantFraction, GeneralLinearCoordinate.universalDeterminant,
     GeneralLinearCoordinate.universalMatrix, Matrix.det_fin_two, matrixVariable,
     Matrix.mvPolynomialX]
 
@@ -915,7 +917,7 @@ theorem bigCellPullback_entry_zero_zero :
       (1 : Polynomial R) ⊗ₜ[R]
         (torusCharacter R 2 firstWeight ⊗ₜ[R] (1 : Polynomial R)) := by
   rw [bigCellPullback_entry]
-  simp [Fin.sum_univ_two, diagonalPullback,
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, Fin.sum_univ_two, diagonalPullback,
     GeneralLinearCoordinate.pointOfMatrix_entry, diagonalMatrixUnit, diagonalMatrix]
 
 theorem bigCellPullback_entry_zero_one :
@@ -923,7 +925,7 @@ theorem bigCellPullback_entry_zero_one :
       (1 : Polynomial R) ⊗ₜ[R]
         (torusCharacter R 2 firstWeight ⊗ₜ[R] Polynomial.X) := by
   rw [bigCellPullback_entry]
-  simp [Fin.sum_univ_two, diagonalPullback,
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, Fin.sum_univ_two, diagonalPullback,
     GeneralLinearCoordinate.pointOfMatrix_entry, diagonalMatrixUnit, diagonalMatrix]
 
 theorem bigCellPullback_entry_one_zero :
@@ -931,7 +933,7 @@ theorem bigCellPullback_entry_one_zero :
       Polynomial.X ⊗ₜ[R]
         (torusCharacter R 2 firstWeight ⊗ₜ[R] (1 : Polynomial R)) := by
   rw [bigCellPullback_entry]
-  simp [Fin.sum_univ_two, diagonalPullback,
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, Fin.sum_univ_two, diagonalPullback,
     GeneralLinearCoordinate.pointOfMatrix_entry, diagonalMatrixUnit, diagonalMatrix]
 
 theorem bigCellPullback_entry_one_one :
@@ -941,20 +943,20 @@ theorem bigCellPullback_entry_one_one :
         (1 : Polynomial R) ⊗ₜ[R]
           (torusCharacter R 2 secondWeight ⊗ₜ[R] (1 : Polynomial R)) := by
   rw [bigCellPullback_entry]
-  simp [Fin.sum_univ_two, diagonalPullback,
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, Fin.sum_univ_two, diagonalPullback,
     GeneralLinearCoordinate.pointOfMatrix_entry, diagonalMatrixUnit, diagonalMatrix]
 
 @[simp]
 theorem lowerParameterEval_X :
     lowerParameterEval (R := R) Polynomial.X =
       matrixVariable (R := R) 1 0 / matrixVariable (R := R) 0 0 := by
-  simp [lowerParameterEval, polynomialEval]
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, lowerParameterEval, polynomialEval]
 
 @[simp]
 theorem upperParameterEval_X :
     upperParameterEval (R := R) Polynomial.X =
       matrixVariable (R := R) 0 1 / matrixVariable (R := R) 0 0 := by
-  simp [upperParameterEval, polynomialEval]
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, upperParameterEval, polynomialEval]
 
 @[simp]
 theorem torusEval_firstWeight :
@@ -1124,7 +1126,7 @@ theorem generated_by_diagonal_and_roots
   have ha0 : a = 0 := by
     apply bigCellPullback_injective
     exact hBig.trans (bigCellPullback (R := R)).map_zero.symm
-  simp [ha0]
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, ha0]
 
 /-! ### The complete split reductive datum -/
 
@@ -1133,7 +1135,7 @@ noncomputable def roots : Finset (Fin 2 → ℤ) :=
 
 theorem mem_roots_iff (alpha : Fin 2 → ℤ) :
     alpha ∈ roots ↔ alpha = upperWeight ∨ alpha = lowerWeight := by
-  simp [roots]
+  simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, roots]
 
 theorem upperWeight_ne_zero : upperWeight ≠ 0 := by
   intro h
@@ -1161,7 +1163,7 @@ theorem roots_neg (alpha : Fin 2 → ℤ) (halpha : alpha ∈ roots) :
   rw [mem_roots_iff] at halpha ⊢
   rcases halpha with rfl | rfl
   · exact Or.inr rfl
-  · exact Or.inl (by simp [lowerWeight])
+  · exact Or.inl (by simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, lowerWeight])
 
 noncomputable def rootEmbedding (alpha : Fin 2 → ℤ) (_ : alpha ∈ roots) :
     AffineGroupHopf.Hom (AdditiveGroupCoordinate.affineGroup R)
@@ -1171,10 +1173,10 @@ noncomputable def rootEmbedding (alpha : Fin 2 → ℤ) (_ : alpha ∈ roots) :
 theorem rootEmbedding_surjective (alpha : Fin 2 → ℤ) (halpha : alpha ∈ roots) :
     Function.Surjective (rootEmbedding (R := R) alpha halpha) := by
   by_cases h : alpha = upperWeight
-  · simpa [rootEmbedding, h] using! upperRoot_surjective
+  · simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, rootEmbedding, h] using! upperRoot_surjective
   · have halower : alpha = lowerWeight :=
       ((mem_roots_iff alpha).mp halpha).resolve_left h
-    simpa [rootEmbedding, h, halower] using! lowerRoot_surjective
+    simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, rootEmbedding, h, halower] using! lowerRoot_surjective
 
 theorem rootEmbedding_weight (alpha : Fin 2 → ℤ) (halpha : alpha ∈ roots) :
     AffineGroupHopf.torusConjugationMap (diagonalTorus (R := R))
@@ -1183,11 +1185,11 @@ theorem rootEmbedding_weight (alpha : Fin 2 → ℤ) (halpha : alpha ∈ roots) 
         (rootEmbedding (R := R) alpha halpha) := by
   by_cases h : alpha = upperWeight
   · subst alpha
-    simpa [rootEmbedding] using! upperRoot_weight
+    simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, rootEmbedding] using! upperRoot_weight
   · have halower : alpha = lowerWeight :=
       ((mem_roots_iff alpha).mp halpha).resolve_left h
     subst alpha
-    simpa [rootEmbedding, lowerWeight_ne_upperWeight] using! lowerRoot_weight
+    simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, rootEmbedding, lowerWeight_ne_upperWeight] using! lowerRoot_weight
 
 noncomputable def splitReductiveDatum :
     AffineGroupHopf.SplitReductiveDatum
@@ -1206,11 +1208,11 @@ noncomputable def splitReductiveDatum :
     intro H hTorus hRoots
     apply generated_by_diagonal_and_roots H hTorus
     · intro a ha
-      have h := hRoots upperWeight (by simp [roots]) a ha
-      simpa [rootEmbedding] using! h
+      have h := hRoots upperWeight (by simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, roots]) a ha
+      simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, rootEmbedding] using! h
     · intro a ha
-      have h := hRoots lowerWeight (by simp [roots]) a ha
-      simpa [rootEmbedding, lowerWeight_ne_upperWeight] using! h
+      have h := hRoots lowerWeight (by simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, roots]) a ha
+      simpa [-splitTorus_succ_Coord, -splitTorus_zero_Coord, rootEmbedding, lowerWeight_ne_upperWeight] using! h
 
 /-- `GL₂` is weakly (root-generation) reductive (`IsReductive`): it carries a
 weighted root-generation datum.  This is not SGA 3 reductivity. -/
