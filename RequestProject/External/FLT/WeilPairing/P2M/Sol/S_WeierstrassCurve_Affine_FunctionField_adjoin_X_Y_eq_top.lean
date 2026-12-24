@@ -11,6 +11,10 @@ import Mathlib.AlgebraicGeometry.EllipticCurve.Affine.Point
 import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 import RequestProject.External.FLT.P2MUtil
 import RequestProject.External.FLT.WeilPairing.Compat
+
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
 namespace P2MW.S_WeierstrassCurve_Affine_FunctionField_adjoin_X_Y_eq_top
 
 open Polynomial

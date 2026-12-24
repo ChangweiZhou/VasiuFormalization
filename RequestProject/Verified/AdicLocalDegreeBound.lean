@@ -28,6 +28,8 @@ over `F_v` is expressed concretely, through the completion embedding, so that no
 noncomputable section
 
 set_option maxHeartbeats 1000000
+-- Mathlib Dec 2026: `ramificationIdx'`/`inertiaDeg'` keep this file's (v4.28) meaning.
+set_option linter.deprecated false
 
 open IsDedekindDomain
 open scoped WithZero
@@ -73,9 +75,9 @@ theorem completionEmbedding_algebraMap (a : A) :
       (algebraMap A (v.adicCompletion F) a) =
       algebraMap B (w.adicCompletion L) (algebraMap A B a) := by
   have h1 : algebraMap A (v.adicCompletion F) a =
-      ((algebraMap A F a : WithVal (v.valuation F)) : v.adicCompletion F) := rfl
+      (((WithVal.equiv (v.valuation F)).symm (algebraMap A F a)) : v.adicCompletion F) := rfl
   rw [h1, VasiuICM.CMValuationBaseChange.completionEmbedding_coe]
-  show ((algebraMap F L (algebraMap A F a) : WithVal (w.valuation L)) : w.adicCompletion L) = _
+  show (((WithVal.equiv (w.valuation L)).symm (algebraMap F L (algebraMap A F a))) : w.adicCompletion L) = _
   rw [← IsScalarTower.algebraMap_apply A F L, IsScalarTower.algebraMap_apply A B L]
   rfl
 
@@ -131,7 +133,7 @@ theorem valuation_sum_eq_one {n : ℕ} (b : Fin n → B)
     refine Valuation.map_sum_lt _ one_ne_zero fun i _ => ?_
     rw [map_mul, ← map_sub]
     have h1 : Valued.v (ce (c i - al i)) =
-        Valued.v (c i - al i) ^ Ideal.ramificationIdx v.asIdeal w.asIdeal :=
+        Valued.v (c i - al i) ^ Ideal.ramificationIdx' v.asIdeal w.asIdeal :=
       VasiuICM.CMValuationBaseChange.completionEmbedding_valuation v w hvw hAB F L _
     have h2 : Valued.v (c i - al i) < 1 := by
       rw [← neg_sub, Valuation.map_neg]
@@ -162,10 +164,10 @@ theorem exists_valuation_eq_exp {n : ℕ} (b : Fin n → B)
     (c : Fin n → v.adicCompletion F) (i1 : Fin n) (hc : c i1 ≠ 0) :
     ∃ m : ℤ, Valued.v (∑ i, VasiuICM.CMValuationBaseChange.completionEmbedding v w hvw hAB F L (c i)
         * algebraMap B (w.adicCompletion L) (b i)) =
-      WithZero.exp ((Ideal.ramificationIdx v.asIdeal w.asIdeal : ℤ) * m) := by
+      WithZero.exp ((Ideal.ramificationIdx' v.asIdeal w.asIdeal : ℤ) * m) := by
   classical
   set ce := VasiuICM.CMValuationBaseChange.completionEmbedding v w hvw hAB F L with hce
-  set e := Ideal.ramificationIdx v.asIdeal w.asIdeal with hedef
+  set e := Ideal.ramificationIdx' v.asIdeal w.asIdeal with hedef
   set S : Finset (Fin n) := Finset.univ.filter (fun i => c i ≠ 0) with hSdef
   have hS : S.Nonempty := ⟨i1, by simp [hSdef, hc]⟩
   obtain ⟨i0, hi0S, hi0max⟩ :=
@@ -230,7 +232,6 @@ theorem exists_valuation_eq_exp {n : ℕ} (b : Fin n → B)
     rw [← WithZero.exp_add]
     simp
   have h2 := congrArg (fun t => WithZero.exp ((e : ℤ) * k0) * t) hone
-  simp only at h2
   rw [← mul_assoc, mul_comm (WithZero.exp ((e : ℤ) * k0)), hmul, one_mul, mul_one] at h2
   exact h2
 
@@ -267,7 +268,7 @@ linearly independent over `F_v` inside `L_w`, independence being expressed
 through the completion embedding.  This is the classical `e · f ≤ [L_w : F_v]`
 argument. -/
 theorem coefficients_eq_zero_of_sum_eq_zero {n e : ℕ}
-    (he : e = Ideal.ramificationIdx v.asIdeal w.asIdeal)
+    (he : e = Ideal.ramificationIdx' v.asIdeal w.asIdeal)
     (b : Fin n → B)
     (hb : ∀ a : Fin n → A, (∑ i, algebraMap A B (a i) * b i) ∈ w.asIdeal → ∀ i, a i ∈ v.asIdeal)
     (pi : B) (hpi : w.intValuation pi = WithZero.exp (-1 : ℤ))
@@ -364,7 +365,7 @@ include hvw in
 /-- **Existence of residue lifts.**  There are `f = inertiaDeg v w` elements of
 `B` whose classes are `A/v`-linearly independent in `B/w`, in the concrete form
 used by the independence argument. -/
-theorem exists_residue_lift (n : ℕ) (hn : n = Ideal.inertiaDeg v.asIdeal w.asIdeal) :
+theorem exists_residue_lift (n : ℕ) (hn : n = Ideal.inertiaDeg' v.asIdeal w.asIdeal) :
     ∃ b : Fin n → B,
       ∀ a : Fin n → A, (∑ i, algebraMap A B (a i) * b i) ∈ w.asIdeal → ∀ i, a i ∈ v.asIdeal := by
   classical

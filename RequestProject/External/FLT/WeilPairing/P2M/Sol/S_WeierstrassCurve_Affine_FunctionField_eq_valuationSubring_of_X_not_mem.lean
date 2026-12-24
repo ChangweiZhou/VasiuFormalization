@@ -13,6 +13,10 @@ import Mathlib.RingTheory.Norm.Basic
 import Mathlib.Algebra.Polynomial.Degree.SmallDegree
 import RequestProject.External.FLT.P2MUtil
 import RequestProject.External.FLT.WeilPairing.Compat
+
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
 namespace P2MW.S_WeierstrassCurve_Affine_FunctionField_eq_valuationSubring_of_X_not_mem
 
 open scoped Polynomial.Bivariate WithZero nonZeroDivisors
