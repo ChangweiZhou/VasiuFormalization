@@ -22,13 +22,8 @@ private instance {R : Type*} [CommRing R] [IsDedekindDomain R] (K : Type*) [Fiel
     [Algebra R K] [IsFractionRing R K] (v : HeightOneSpectrum R) :
     TopologicalSpace.SeparableSpace (v.adicCompletion K) where
   exists_countable_dense :=
-    -- PORT: v4.28 has no `HeightOneSpectrum.denseRange_algebraMap`; use the completion's
-    -- dense coercion directly.
-    haveI : Countable (WithVal (v.valuation K)) :=
-      Countable.of_equiv K (WithVal.equiv (v.valuation K)).symm.toEquiv
-    ⟨_, Set.countable_range
-      (UniformSpace.Completion.coe' : WithVal (v.valuation K) → (v.valuation K).Completion),
-      UniformSpace.Completion.denseRange_coe (α := WithVal (v.valuation K))⟩
+    -- Mathlib Dec 2026: `HeightOneSpectrum.denseRange_algebraMap` is available.
+    ⟨_, Set.countable_range (algebraMap K (v.adicCompletion K)), denseRange_algebraMap (K := K) v⟩
 
 private lemma intValuation_eq_coe_neg_multiplicity {A : Type*} [CommRing A] [IsDedekindDomain A]
     (v : HeightOneSpectrum A) {a : A} (hnz : a ≠ 0) :
@@ -162,7 +157,7 @@ lemma exists_adicValued_mul_sub_le {a b : A} {γ : WithZero (Multiplicative ℤ)
   have hb : b ∈ v.asIdeal ^ multiplicity v.asIdeal (Ideal.span {a}) := by
     rwa [← intValuation_le_pow_iff_mem, ← intValuation_eq_coe_neg_multiplicity _ hnz]
 
-  rw [← irreducible_pow_sup_of_ge hnb (irreducible v) n hm] at hb
+  rw [← Ideal.irreducible_pow_sup_of_ge (irreducible v) n hm] at hb
 
   obtain ⟨x, hx, z, hz, hxz⟩ := Submodule.mem_sup.mp hb
   obtain ⟨y, hy⟩ := Ideal.mem_span_singleton'.mp hz
@@ -204,10 +199,13 @@ lemma exists_adicValued_sub_lt_of_adicValued_le_one {x : (WithVal (v.valuation K
   obtain ⟨a, hval⟩ := exists_adicValued_mul_sub_le v hγ hγv.le hge
   use a
   rw [← eq_div_iff_mul_eq hdz] at hnd
-  -- PORT: `toCompletion` is the identity on v4.28; unfold it instead of distributing `equiv`.
-  rw [adicCompletion.valuedAdicCompletion_def]
-  simp only [adicCompletion.toCompletion]
-  rw [← UniformSpace.Completion.coe_sub, Valued.extensionValuation_apply_coe, hnd, sub_div' hdz,
+  -- Mathlib Dec 2026: the adic completion wraps the uniform completion; pass to it.
+  have hsub : ((algebraMap A K a : v.adicCompletion K) - (x : v.adicCompletion K)) =
+      adicCompletion.ofCompletion (((algebraMap A K a : K) : (v.valuation K).Completion) -
+        (x : (v.valuation K).Completion)) :=
+    (map_sub (adicCompletion.equiv K v).symm _ _).symm
+  rw [hsub, adicCompletion.valued_ofCompletion_apply]
+  rw [← UniformSpace.Completion.coe_sub, Valued.valuedCompletion_apply, hnd, sub_div' hdz,
     map_div₀]
   rw [← Valuation.pos_iff Valued.v, WithVal.algebraMap_right_apply, WithVal.valued_toVal] at hdz
   simp only [WithVal.algebraMap_right_apply, WithVal.equiv_symm_apply',
@@ -216,8 +214,7 @@ lemma exists_adicValued_sub_lt_of_adicValued_le_one {x : (WithVal (v.valuation K
   -- Mathlib v4.31: normalise both sides to `intValuation`.
   simp only [valuation_of_algebraMap] at hγu ⊢
   refine lt_of_le_of_lt (le_of_eq_of_le ?_ hval) hγu
-  show v.valuation K (algebraMap A K a * algebraMap A K d - algebraMap A K n) = _
-  rw [← map_mul, ← map_sub, valuation_of_algebraMap]
+  rfl
 
 open scoped WithZero
 
@@ -226,15 +223,9 @@ local notation "vK" => (Valued.v : Valuation (v.adicCompletion K) ℤᵐ⁰)
 instance : Valuation.IsRankOneDiscrete vK where
   exists_generator_lt_one' := by
     have h : (v.valuation K).IsRankOneDiscrete := Valuation.IsRankOneDiscrete.mk' (valuation K v)
-    -- PORT: v4.28 lacks `adicCompletion_valueGroup_eq`; both value groups are `⊤` by
-    -- surjectivity of the two valuations.
-    have hK : MonoidWithZeroHom.valueGroup (v.valuation K) = ⊤ :=
-      eq_top_iff.2 fun b _ => MonoidWithZeroHom.mem_valueGroup _ (v.valuation_surjective K b)
-    have hC : MonoidWithZeroHom.valueGroup vK = ⊤ :=
-      eq_top_iff.2 fun b _ => MonoidWithZeroHom.mem_valueGroup _
-        (valuedAdicCompletion_surjective K v b)
+    -- Mathlib Dec 2026: `adicCompletion_valueGroup_eq` is available.
     exact ⟨Valuation.IsRankOneDiscrete.generator (v.valuation K), by
-      rw [Valuation.IsRankOneDiscrete.generator_zpowers_eq_valueGroup, hK, hC],
+      rw [Valuation.IsRankOneDiscrete.generator_zpowers_eq_valueGroup, adicCompletion_valueGroup_eq],
       Valuation.IsRankOneDiscrete.generator_lt_one (v.valuation K)⟩
 
 open Valuation.IsRankOneDiscrete in
@@ -261,19 +252,20 @@ theorem closureAlgebraMapIntegers_eq_integers :
     rintro k ⟨x, hx, rfl⟩
     unfold f at hx
     rw [Set.mem_preimage, SetLike.mem_coe, mem_adicCompletionIntegers,
-        Valued.valuedCompletion_apply] at hx -- PORT: coercion not wrapped in `ofCompletion`
+        adicCompletion.valued_ofCompletion_apply, Valued.valuedCompletion_apply] at hx -- PORT: coercion not wrapped in `ofCompletion`
     rw [mem_closure_iff_nhds_zero]
     intro U hU
     rw [Valued.mem_nhds] at hU
     obtain ⟨γ, hγ⟩ := hU
-    -- PORT: v4.28 `Valued.mem_nhds` is stated with `γ : ℤᵐ⁰ˣ` directly (no `ValueGroup₀`).
-    obtain ⟨a, ha⟩ := exists_adicValued_sub_lt_of_adicValued_le_one K v γ hx
+    -- Mathlib Dec 2026: `Valued.mem_nhds` gives a radius in the value group; pass to `ℤᵐ⁰ˣ`.
+    obtain ⟨a, ha⟩ := exists_adicValued_sub_lt_of_adicValued_le_one K v
+      (Units.map (MonoidWithZeroHom.ValueGroup₀.embedding : _ →*₀ ℤᵐ⁰).toMonoidHom γ) hx
     use algebraMap A K a
     constructor
     · use a
       rfl
     · apply hγ
-      simpa only [sub_zero, Set.mem_setOf_eq] using! ha
+      simpa only [sub_zero, Set.mem_setOf_eq, Valuation.restrict_lt_iff_lt_embedding] using! ha
 
 theorem denseRange_of_integerAlgebraMap :
     DenseRange (algebraMap A (v.adicCompletionIntegers K)) := by
@@ -299,9 +291,13 @@ theorem exists_adicValued_sub_lt_of_adicCompletionInteger
   simp_rw [RingHom.coe_range, Subtype.coe_prop, iff_true, mem_closure_iff_nhds] at h
   specialize h { y | Valued.v (y  - (x : v.adicCompletion K)) < γ.val }
   have hn : {y | Valued.v (y - (x : v.adicCompletion K)) < γ.val} ∈ nhds x.val := by
+    -- Mathlib Dec 2026: `Valued.mem_nhds` uses the restricted valuation; take a point of
+    -- valuation `γ` as the radius.
+    obtain ⟨z, hz⟩ := valuedAdicCompletion_surjective K v (γ : ℤᵐ⁰)
+    have hz0 : (Valued.v : Valuation (v.adicCompletion K) ℤᵐ⁰).restrict z ≠ 0 :=
+      ((Valuation.restrict_pos_iff _ z).mpr (by rw [hz]; exact zero_lt_iff.mpr γ.ne_zero)).ne'
     rw [Valued.mem_nhds]
-    -- PORT: v4.28 `Valued.mem_nhds` takes `γ : ℤᵐ⁰ˣ` directly.
-    exact ⟨γ, fun y hy => hy⟩
+    exact ⟨Units.mk0 _ hz0, fun y hy => by simpa [hz] using hy⟩
   obtain ⟨z, ⟨hz, a, ha⟩⟩ := h hn
   use a
   rw [algebraMap_adicCompletion, Function.comp_apply] at ha
