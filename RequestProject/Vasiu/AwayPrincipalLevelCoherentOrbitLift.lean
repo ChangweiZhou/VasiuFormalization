@@ -25,7 +25,7 @@ theorem awayPrincipalLevel_exists_coherent_orbit_lift
     (hc : originalCompatibleThreeKernelEval ((basePrime p hp).localRing) i c = 1) :
     ∃ g : generalLinearTwoAwayFromPPrincipalLevel p hp i.val.val,
       (awayPrincipalThreeOriginalLimitAction p hp hp5
-        (awayPrincipalLevelToThree p hp i.val.val i.property g)).hom.left =
+        (awayPrincipalLevelToThree p hp i.val.val i.property g)).asIso.hom.left =
       originalCompatibleKernelLimitMap ((basePrime p hp).localRing) c := by
   let g3 := (awayPrincipalThreeCompatibleKernelEquiv p hp hp5).symm c⁻¹
   have hres : awayPrincipalThreeOriginalIndexResidue p hp hp5 i g3 = 1 := by

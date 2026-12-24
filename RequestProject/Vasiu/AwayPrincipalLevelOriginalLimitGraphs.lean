@@ -18,7 +18,7 @@ def awayPrincipalLevelOriginalLimitGraph
       pullback (originalPrescribedDrinfeldLimitProjection ((basePrime p hp).localRing) i)
         (originalPrescribedDrinfeldLimitProjection ((basePrime p hp).localRing) i) :=
   pullback.lift (𝟙 _) (awayPrincipalThreeOriginalLimitAction p hp hp5
-    (awayPrincipalLevelToThree p hp i.val.val i.property g)).hom.left
+    (awayPrincipalLevelToThree p hp i.val.val i.property g)).asIso.hom.left
       (by simpa only [Category.id_comp] using!
         (awayPrincipalLevelOriginalLimitAction_projection p hp hp5 i g).symm)
 
@@ -31,7 +31,7 @@ def awayPrincipalLevelOriginalLimitGraph
     (g : generalLinearTwoAwayFromPPrincipalLevel p hp i.val.val) :
     awayPrincipalLevelOriginalLimitGraph p hp hp5 i g ≫ pullback.snd _ _ =
       (awayPrincipalThreeOriginalLimitAction p hp hp5
-        (awayPrincipalLevelToThree p hp i.val.val i.property g)).hom.left :=
+        (awayPrincipalLevelToThree p hp i.val.val i.property g)).asIso.hom.left :=
   pullback.lift_snd _ _ _
 
 theorem awayPrincipalLevelOriginalLimitGraph_flat
@@ -42,11 +42,11 @@ theorem awayPrincipalLevelOriginalLimitGraph_flat
     originalPrescribedDrinfeldLimitProjection_diagonal_flat ((basePrime p hp).localRing) i
   let a := awayPrincipalThreeOriginalLimitAction p hp hp5
     (awayPrincipalLevelToThree p hp i.val.val i.property g)
-  letI : IsIso a.hom.left :=
-    show IsIso ((Over.forget _).map a.hom) from inferInstance
+  letI : IsIso a.asIso.hom.left :=
+    show IsIso ((Over.forget _).map a.asIso.hom) from inferInstance
   exact flatDiagonal_automorphismGraph_flat
     (originalPrescribedDrinfeldLimitProjection ((basePrime p hp).localRing) i)
-    a.hom.left (awayPrincipalLevelOriginalLimitAction_projection p hp hp5 i g)
+    a.asIso.hom.left (awayPrincipalLevelOriginalLimitAction_projection p hp hp5 i g)
 
 end VasiuICM
 #print axioms VasiuICM.awayPrincipalLevelOriginalLimitGraph_fst

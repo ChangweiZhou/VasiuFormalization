@@ -30,7 +30,7 @@ instance nativeCyclicChartOverlap_isAffine (b d : ZMod n) :
 theorem nativeCyclicChartOverlap_stable (hn : 2 ≤ n)
     (hb : (projectiveCommGroupScheme W).IsDrinfeldBasisOver n (𝟙 _) P Q)
     (b d : ZMod n) (c : Multiplicative (ZMod n)) :
-    (nativeCyclicChartAction W n hu P Q hn hb b c).hom.left ⁻¹ᵁ
+    (nativeCyclicChartAction W n hu P Q hn hb b c).asIso.hom.left ⁻¹ᵁ
       nativeCyclicChartOverlap W n hu P Q b d = nativeCyclicChartOverlap W n hu P Q b d := by
   let G := projectiveCommGroupScheme W
   letI : IsProper (structureMorphism W) := structureMorphism_isProper W
