@@ -27,7 +27,7 @@ variable {A : Type*} [CommRing A] [IsDedekindDomain A] (v : HeightOneSpectrum A)
 theorem intValuation_multiplicity {a : A} (ha : a ≠ 0) :
     v.intValuation a = exp (-(multiplicity v.asIdeal (Ideal.span {a}) : ℤ)) := by
   have hI : Ideal.span {a} ≠ ⊥ := by rwa [ne_eq, Ideal.span_singleton_eq_bot]
-  rw [v.intValuation_if_neg ha, count_associates_factors_eq hI v.isPrime v.ne_bot]
+  rw [v.intValuation_if_neg ha, Ideal.count_associates_factors_eq hI v.isPrime v.ne_bot]
   nth_rw 1 [← normalize_eq v.asIdeal]
   congr
   symm
@@ -53,7 +53,7 @@ theorem emultiplicity_of_valuation {a : A} {n : ℕ}
   have hI : Ideal.span {a} ≠ ⊥ := by rwa [ne_eq, Ideal.span_singleton_eq_bot]
   simp only [v.intValuation_if_neg ha, exp_injective.eq_iff, neg_inj, Nat.cast_inj] at h
   rw [← h, UniqueFactorizationMonoid.emultiplicity_eq_count_normalizedFactors v.irreducible hI,
-    count_associates_factors_eq hI v.isPrime v.ne_bot, normalize_eq]
+    Ideal.count_associates_factors_eq hI v.isPrime v.ne_bot, normalize_eq]
 
 theorem exists_mul_sub_small {a b : A} {gamma : ℤᵐ⁰} (hg : gamma ≠ 0)
     (hga : gamma ≤ v.intValuation a) (hba : v.intValuation b ≤ v.intValuation a) :

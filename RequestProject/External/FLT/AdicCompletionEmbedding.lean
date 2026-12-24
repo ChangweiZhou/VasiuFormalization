@@ -19,6 +19,10 @@ No completion comparison or valuation formula is assumed.
 -/
 
 noncomputable section
+-- Mathlib Dec 2026: the classical ramification index this port uses is now the deprecated
+-- primed definition (same meaning).
+set_option linter.deprecated false
+
 open scoped Classical
 open scoped WithZero
 open IsDedekindDomain
@@ -33,7 +37,7 @@ include hvw hAB
 
 theorem count_factors_map (I : Ideal A) :
     (Associates.mk w.asIdeal).count (Associates.mk (Ideal.map (algebraMap A B) I)).factors =
-    Ideal.ramificationIdx v.asIdeal w.asIdeal *
+    Ideal.ramificationIdx' v.asIdeal w.asIdeal *
       (Associates.mk v.asIdeal).count (Associates.mk I).factors := by
   classical
   induction I using UniqueFactorizationMonoid.induction_on_prime with
@@ -63,8 +67,8 @@ theorem count_factors_map (I : Ideal A) :
       rw [hw, Associates.factors_self hi, Associates.count_some hi]
       simp only [Multiset.nodup_singleton, Multiset.mem_singleton, Multiset.count_eq_one_of_mem,
         mul_one]
-      rw [count_associates_factors_eq hp_bot' w.2 w.3,
-        Ideal.IsDedekindDomain.ramificationIdx_eq_normalizedFactors_count hp_bot' w.2 w.3]
+      rw [Ideal.count_associates_factors_eq hp_bot' w.2 w.3,
+        Ideal.IsDedekindDomain.ramificationIdx'_eq_normalizedFactors_count hp_bot' w.2 w.3]
     · have hz : (Associates.mk v.asIdeal).count (Associates.mk p).factors = 0 :=
         Associates.count_eq_zero_of_ne v.associates_irreducible
           (Associates.irreducible_mk.mpr hp.irreducible)
@@ -77,13 +81,13 @@ theorem count_factors_map (I : Ideal A) :
 
 omit [IsDedekindDomain A] in
 theorem ramification_ne_zero :
-    Ideal.ramificationIdx v.asIdeal w.asIdeal ≠ 0 :=
-  Ideal.IsDedekindDomain.ramificationIdx_ne_zero
+    Ideal.ramificationIdx' v.asIdeal w.asIdeal ≠ 0 :=
+  Ideal.IsDedekindDomain.ramificationIdx'_ne_zero
     ((Ideal.map_eq_bot_iff_of_injective hAB).not.mpr v.3) w.2
     (by rw [← hvw]; exact Ideal.map_comap_le)
 
 theorem intValuation_restrict (x : A) :
-    v.intValuation x ^ Ideal.ramificationIdx v.asIdeal w.asIdeal =
+    v.intValuation x ^ Ideal.ramificationIdx' v.asIdeal w.asIdeal =
       w.intValuation (algebraMap A B x) := by
   classical
   have he := ramification_ne_zero v w hvw hAB
@@ -102,7 +106,7 @@ variable (F L : Type*) [Field F] [Field L] [Algebra A F] [IsFractionRing A F]
   [IsScalarTower A F L] [IsScalarTower A B L]
 
 theorem valuation_restrict (x : F) :
-    v.valuation F x ^ Ideal.ramificationIdx v.asIdeal w.asIdeal =
+    v.valuation F x ^ Ideal.ramificationIdx' v.asIdeal w.asIdeal =
       w.valuation L (algebraMap F L x) := by
   obtain ⟨a, b, hb, rfl⟩ := IsFractionRing.div_surjective (A := A) x
   rw [map_div₀, map_div₀, div_pow]
@@ -119,34 +123,50 @@ theorem continuous_valued_embedding :
   exact (HeightOneSpectrum.uniformContinuous_algebraMap_liesOver (A := A) (B := B) (K := F)
     (L := L) (v := v) (w := w)).continuous
 
+-- Mathlib Dec 2026: `adicCompletion` is a one-field structure over the uniform completion, so the
+-- embedding is the completion map transported along `HeightOneSpectrum.adicCompletion.equiv` on both sides.
 def completionEmbedding : v.adicCompletion F →+* w.adicCompletion L :=
-  UniformSpace.Completion.mapRingHom
-    (algebraMap (WithVal (v.valuation F)) (WithVal (w.valuation L)))
-    (continuous_valued_embedding v w hvw hAB F L)
+  (HeightOneSpectrum.adicCompletion.equiv L w).symm.toRingHom.comp
+    ((UniformSpace.Completion.mapRingHom
+      (algebraMap (WithVal (v.valuation F)) (WithVal (w.valuation L)))
+      (continuous_valued_embedding v w hvw hAB F L)).comp (HeightOneSpectrum.adicCompletion.equiv F v).toRingHom)
 
 theorem completionEmbedding_coe (x : WithVal (v.valuation F)) :
     completionEmbedding v w hvw hAB F L x =
       (algebraMap (WithVal (v.valuation F)) (WithVal (w.valuation L)) x :
         w.adicCompletion L) :=
-  UniformSpace.Completion.mapRingHom_coe _ x
+  congrArg HeightOneSpectrum.adicCompletion.ofCompletion
+    (UniformSpace.Completion.mapRingHom_coe (continuous_valued_embedding v w hvw hAB F L) x)
 
 theorem completionEmbedding_continuous :
     Continuous (completionEmbedding v w hvw hAB F L) :=
-  UniformSpace.Completion.continuous_map
+  (HeightOneSpectrum.adicCompletion.continuous_ofCompletion L w).comp
+    (UniformSpace.Completion.continuous_map.comp (HeightOneSpectrum.adicCompletion.continuous_toCompletion F v))
 
 open WithZeroTopology in
 theorem completionEmbedding_valuation (x : v.adicCompletion F) :
     Valued.v (completionEmbedding v w hvw hAB F L x) =
-      Valued.v x ^ Ideal.ramificationIdx v.asIdeal w.asIdeal := by
-  refine UniformSpace.Completion.induction_on x
-    (isClosed_eq ((Valued.continuous_valuation_of_surjective
+      Valued.v x ^ Ideal.ramificationIdx' v.asIdeal w.asIdeal := by
+  obtain ⟨y, rfl⟩ := HeightOneSpectrum.adicCompletion.ofCompletion_surjective F v x
+  refine UniformSpace.Completion.induction_on y
+    (isClosed_eq (((Valued.continuous_valuation_of_surjective
         (HeightOneSpectrum.valuedAdicCompletion_surjective (K := L) w)).comp
-      (completionEmbedding_continuous v w hvw hAB F L))
-      ((Valued.continuous_valuation_of_surjective
-        (HeightOneSpectrum.valuedAdicCompletion_surjective (K := F) v)).pow _)) ?_
+      (completionEmbedding_continuous v w hvw hAB F L)).comp
+        (HeightOneSpectrum.adicCompletion.continuous_ofCompletion F v))
+      (((Valued.continuous_valuation_of_surjective
+        (HeightOneSpectrum.valuedAdicCompletion_surjective (K := F) v)).pow _).comp
+          (HeightOneSpectrum.adicCompletion.continuous_ofCompletion F v))) ?_
   intro a
-  rw [completionEmbedding_coe, Valued.valuedCompletion_apply,
-    Valued.valuedCompletion_apply]
+  have h := completionEmbedding_coe v w hvw hAB F L a
+  change Valued.v (completionEmbedding v w hvw hAB F L (a : v.adicCompletion F)) =
+    Valued.v (a : v.adicCompletion F) ^ _
+  rw [h]
+  change Valued.v (HeightOneSpectrum.adicCompletion.ofCompletion
+      ((algebraMap (WithVal (v.valuation F)) (WithVal (w.valuation L)) a :
+        (w.valuation L).Completion)) : w.adicCompletion L) =
+    Valued.v (HeightOneSpectrum.adicCompletion.ofCompletion (a : (v.valuation F).Completion) : v.adicCompletion F) ^ _
+  rw [HeightOneSpectrum.adicCompletion.valued_ofCompletion_apply, HeightOneSpectrum.adicCompletion.valued_ofCompletion_apply,
+    Valued.valuedCompletion_apply, Valued.valuedCompletion_apply]
   exact (valuation_restrict v w hvw hAB F L a.ofVal).symm
 
 theorem completionEmbedding_integral_iff (x : v.adicCompletion F) :
