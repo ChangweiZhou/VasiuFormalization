@@ -65,6 +65,12 @@ abbrev LevelCoord : Type := ConstantGroupHopf.Coord CoordinateRing (ZMod 3 × ZM
 
 /-! ## Evaluation at the nine sections, indexed by the group `SecIdx` -/
 
+-- Mathlib Dec 2026: `≃ₐ` now asks for bare `Add`/`Mul`/`SMul`; searching them on this product
+-- ring directly times out, so they are read off its ring and algebra structure.
+local instance : Add threeTorsionAlgebra := Distrib.toAdd
+local instance : Mul threeTorsionAlgebra := Distrib.toMul
+local instance : SMul CoordinateRing threeTorsionAlgebra := Algebra.toSMul
+
 /-- Evaluation at the nine universal sections, indexed by `SecIdx`. -/
 def secPhi : threeTorsionAlgebra →+* SecCoord :=
   Pi.ringHom fun i => (Pi.evalRingHom _ (ofIdx i)).comp totalPhi
@@ -97,9 +103,10 @@ theorem secPhi_algebraMap (r : CoordinateRing) :
 /-- Evaluation at the nine universal sections, as an isomorphism of
 `CoordinateRing`-algebras onto the functions on the index group. -/
 def secAlgEquiv : threeTorsionAlgebra ≃ₐ[CoordinateRing] SecCoord :=
-  AlgEquiv.ofBijective
-    { secPhi with commutes' := secPhi_algebraMap }
-    ⟨secPhi_injective, secPhi_surjective⟩
+  -- Mathlib Dec 2026: building the `AlgHom` first makes Lean unfold `SecCoord` to fill the new
+  -- `map_smul'` field and time out; start from the ring equivalence instead (same map).
+  AlgEquiv.ofCommutes (e := RingEquiv.ofBijective secPhi ⟨secPhi_injective, secPhi_surjective⟩)
+    secPhi_algebraMap
 
 @[simp] theorem secAlgEquiv_apply (z : threeTorsionAlgebra) :
     secAlgEquiv z = secPhi z := rfl
@@ -132,6 +139,13 @@ def constantLevelGroupScheme' : AffineGroupHopf CoordinateRing where
     constantLevelGroupScheme'.Coord = LevelCoord := rfl
 
 /-! ## The splitting is a morphism of Hopf algebras -/
+
+-- Mathlib Dec 2026: instance search for the transported coalgebra structure on this product ring
+-- times out; read it (and its additive structure) off the Hopf algebra structure directly.
+local instance : AddCommMonoid threeTorsionAlgebra := NonUnitalNonAssocSemiring.toAddCommMonoid
+local instance : Module CoordinateRing threeTorsionAlgebra := Algebra.toModule
+local instance : CoalgebraStruct CoordinateRing threeTorsionAlgebra :=
+  threeTorsionHopf.toBialgebra.toCoalgebra.toCoalgebraStruct
 
 /-- Evaluation at the nine sections is a morphism of Hopf algebras: by
 construction, the group law of `E[3]` is the group law of the nine sections. -/
