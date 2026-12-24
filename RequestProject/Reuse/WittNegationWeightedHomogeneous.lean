@@ -11,7 +11,8 @@ theorem wittNegationPolynomial_sum (n : ℕ) :
       -(∑ i ∈ Finset.range (n+1), C ((p:ℤ)^i) * (X (0,i) : P) ^ (p^(n-i))) := by
   have h := wittStructureInt_prop p (-X (0 : Fin 1)) n
   simpa only [wittPolynomial_eq_sum_C_mul_X_pow, map_sum, map_mul, map_pow,
-    bind₁_C_right, bind₁_X_right, map_neg, rename_C, rename_X, WittVector.wittNeg] using h
+    bind₁_C_right, bind₁_X_right, map_neg, rename_C, rename_X, WittVector.wittNeg,
+    aeval_C, aeval_X, MvPolynomial.algebraMap_eq] using h
 
 theorem wittNegation_weightedHomogeneous (n : ℕ) :
     IsWeightedHomogeneous (fun j : Fin 1 × ℕ => p^j.2) (WittVector.wittNeg p n) (p^n) := by

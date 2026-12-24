@@ -34,7 +34,7 @@ theorem surjective_levelHom_of_geometric
       S.fromSpecResidueField x
   let f := (Spec.preimage s).hom
   letI : Algebra A K := (f.comp (algebraMap A P.B₀)).toAlgebra
-  let ψ : P.B₀ →ₐ[A] K := ⟨f, by intro a; rfl⟩
+  let ψ : P.B₀ →ₐ[A] K := { toRingHom := f, commutes' := by intro a; rfl }
   obtain ⟨y, hy⟩ := hF K (D.map ψ P.univ)
   let q := P'.classify y
   have hq : q.comp (levelHom P P' F) = ψ := by

@@ -88,7 +88,8 @@ instance belowBaseLevelCofiltered (X : FullPrimeToPICM Γ O T) :
     refine ⟨⟨i.1.inf j.1, le_trans (CompactOpenSubgroup.inf_le_left _ _) i.2⟩, ?_, ?_⟩
     · exact CompactOpenSubgroup.inf_le_left _ _
     · exact CompactOpenSubgroup.inf_le_right _ _
-  exact isCofiltered_of_directed_ge_nonempty _
+  -- Mathlib Dec 2026: the named instance is gone; instance search finds it from directedness.
+  infer_instance
 
 /-- **The level `H^p ∩ H₀`**, viewed as an index below the base level.  It is the
 witness of cofinality of the subsystem below `H₀` inside the full system of
