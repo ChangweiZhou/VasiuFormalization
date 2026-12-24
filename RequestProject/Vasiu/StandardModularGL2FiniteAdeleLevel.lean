@@ -226,6 +226,8 @@ theorem generalLinearTwoFiniteAdeleIntegralLevel_isOpen :
               rationalFiniteAdeleIntegralSet)} by
         ext p
         exact mem_generalLinearTwoFiniteAdeleIntegralLevel_iff p]
+  -- Mathlib Dec 2026: a set of conjunctions no longer unfolds to an intersection by itself.
+  rw [Set.setOf_and]
   apply IsOpen.inter
   · change IsOpen
       {p : GeneralLinearTwoFiniteAdeleGroup.Points RationalFiniteAdeleRing |

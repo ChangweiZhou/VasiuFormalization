@@ -222,6 +222,8 @@ theorem generalLinearTwoAwayFromPIntegralLevel_isOpen :
               rationalAwayFromPIntegralSet q hq)} by
         ext p
         exact mem_generalLinearTwoAwayFromPIntegralLevel_iff p]
+  -- Mathlib Dec 2026: a set of conjunctions no longer unfolds to an intersection by itself.
+  rw [Set.setOf_and]
   apply IsOpen.inter
   · change IsOpen
       {p : GeneralLinearTwoAwayFromPGroup.Points (RationalAwayFromPAdeleRing q hq) |
