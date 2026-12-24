@@ -986,7 +986,7 @@ noncomputable def integralChartVAlgEquiv : LV ≃ₐ[AV] BV where
     (integralLaurentToBV_comp_integralBVToLaurent p hp five_le_p)
   map_mul' := map_mul (integralLaurentToBV p hp five_le_p)
   map_add' := map_add (integralLaurentToBV p hp five_le_p)
-  commutes' := (integralLaurentToBV p hp five_le_p).commutes
+  map_smul' := map_smul (integralLaurentToBV p hp five_le_p)
 
 theorem integralChartV_faithfullyFlat :
     Module.FaithfullyFlat AV BV := by
