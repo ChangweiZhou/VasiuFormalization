@@ -12,6 +12,15 @@ set_option synthInstance.maxHeartbeats 400000
 namespace VasiuICM.StandardModularLevelThreeComponentConjugate
 open StandardModularFineLevelThreeScheme StandardModularLevelThreeComponentSplit
 open scoped TensorProduct
+-- Mathlib Dec 2026: `≃ₐ` asks for bare `Add`/`Mul`/`SMul`; searching them on these localized and
+-- tensor rings directly times out, so read them off the ring and algebra structures.
+local instance : Add CoordinateRing := Distrib.toAdd
+local instance : Mul CoordinateRing := Distrib.toMul
+local instance : SMul ℚ CoordinateRing := Algebra.toSMul
+local instance : Add R := Distrib.toAdd
+local instance : Mul R := Distrib.toMul
+local instance : SMul ℚ R := Algebra.toSMul
+
 def conjugation : ℂ ≃ₐ[ℚ] ℂ :=
   AlgEquiv.ofCommutes (e := (starRingAut : ℂ ≃+* ℂ)) (by intro x; simp)
 def tensorConjugation : R ≃ₐ[ℚ] R :=
