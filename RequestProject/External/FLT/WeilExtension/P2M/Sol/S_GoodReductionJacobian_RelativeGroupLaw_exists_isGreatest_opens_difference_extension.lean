@@ -294,13 +294,13 @@ theorem main (G : RelativeGroupLaw R f) [IsSeparated f]
   letI : A.Over (Spec (CommRingCat.of R)) := ⟨f⟩
   have hDd : Dense ((prodOpen t V : (pullback t t).Opens) : Set ↑(pullback t t)) := dense_prodOpen t V hVη
   let pΦ : (pullback t t).PartialMap A := ⟨prodOpen t V, hDd, (diffMap G t V v).1⟩
-  have hpΦ : pΦ.IsOver (Spec (CommRingCat.of R)) := by
+  have hpΦ : pΦ.IsOver (pullback.fst t t ≫ t) f := by
     rw [Scheme.PartialMap.isOver_iff, Scheme.PartialMap.compHom_hom]
     exact (diffMap G t V v).2
   let u := pΦ.toRationalMap
-  haveI hu : u.IsOver (Spec (CommRingCat.of R)) := ⟨⟨pΦ, hpΦ, rfl⟩⟩
+  haveI hu : u.IsOver (pullback.fst t t ≫ t) f := ⟨⟨pΦ, hpΦ, rfl⟩⟩
   let dW := u.toPartialMap
-  have hdWover : dW.IsOver (Spec (CommRingCat.of R)) :=
+  have hdWover : dW.IsOver (pullback.fst t t ≫ t) f :=
     Scheme.PartialMap.isOver_toRationalMap_iff_of_isSeparated.mp
       (by rw [Scheme.RationalMap.toRationalMap_toPartialMap]; exact hu)
   have hdW : dW.hom ≫ f = dW.domain.ι ≫ pullback.fst t t ≫ t := by

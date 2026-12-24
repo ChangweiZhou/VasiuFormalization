@@ -86,7 +86,8 @@ theorem solution
       t.base y = IsLocalRing.closedPoint R → y = (ηZ Z).1 := by
     intro Z y hy hys
     let y' : Ts := ⟨y, hys⟩
-    have hy' : y' ⤳ ηZ Z := Topology.IsInducing.subtypeVal.specializes_iff.mp hy
+    have hy' : y' ⤳ ηZ Z :=
+      (subtype_specializes_iff y' (ηZ Z)).mpr hy
     have h1 : (Z.1 : Set Ts) ⊆ closure {y'} := by
       rw [← (hηZ Z).def]
       exact closure_minimal (Set.singleton_subset_iff.mpr (specializes_iff_mem_closure.mp hy'))

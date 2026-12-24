@@ -236,7 +236,7 @@ theorem dense_kernelPair_fstV [Smooth t]
   intro k
   let g := pullback.fst (pZ t V W) (pZ t V W) ≫ pZ t V W ≫ t
   haveI : Flat g := inferInstance
-  let η : ↥(Spec (CommRingCat.of R)) := (⟨⊥, Ideal.bot_prime⟩ : PrimeSpectrum R)
+  let η : ↥(Spec (CommRingCat.of R)) := (⟨⊥, Ideal.isPrime_bot⟩ : PrimeSpectrum R)
   have hη : η ⤳ g.base k :=
     (PrimeSpectrum.le_iff_specializes (x := η) (y := g.base k)).mp bot_le
   obtain ⟨k', hk', hgk'⟩ := Flat.generalizingMap g hη
