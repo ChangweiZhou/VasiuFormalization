@@ -22,6 +22,6 @@ def wittFiniteTargetEnlargedQuotientEquiv : Bup ⧸ (Iup ⊔ K) ≃+* (Q ⧸ m^n
 theorem wittFiniteTargetEnlargedQuotientEquiv_mk (x : Bup) :
     wittFiniteTargetEnlargedQuotientEquiv p k n hn hp (Ideal.Quotient.mk (Iup ⊔ K) x) =
       wittFiniteTargetConstantCoeff p k n hn (wittFiniteTargetStepMap p k n hn x) := by
-  simp only [wittFiniteTargetEnlargedQuotientEquiv,RingEquiv.trans_apply,
-    Ideal.quotEquivOfEq_mk,RingHom.quotientKerEquivOfSurjective_apply_mk,RingHom.comp_apply]
+  -- Mathlib Dec 2026: `simp` times out matching the quotient; the equation holds by definition.
+  rfl
 end VasiuICM
