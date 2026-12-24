@@ -21,6 +21,10 @@ import RequestProject.External.FLT.WeilPairing.Theorems.Thm_WeierstrassCurve_Aff
 import RequestProject.External.FLT.WeilPairing.Theorems.Thm_WeierstrassCurve_Affine_Point_two_smul_some_eq_zero_iff
 import RequestProject.External.FLT.P2MUtil
 import RequestProject.External.FLT.WeilPairing.Compat
+
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
 namespace P2MW.S_WeierstrassCurve_Affine_finrank_fieldRange_mulPull_le
 
 open WeierstrassCurve WeierstrassCurve.Affine WeierstrassCurve.Affine.Point
