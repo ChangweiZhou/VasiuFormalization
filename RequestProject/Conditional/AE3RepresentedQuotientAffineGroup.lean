@@ -526,12 +526,7 @@ theorem chartCounit_nativeCoordinateComparison (s : Side)
     (w : Sᶜ s ⊗[R] D.coordinateEqualizer) :
     εᶜ s (nativeCoordinateComparison O π hπ R₀ R M₀ G Chart I h D s w) =
       TensorProduct.rid R (Sᶜ s) ((εᴾ).toLinearMap.lTensor (Sᶜ s) w) := by
-  induction w using TensorProduct.induction_on with
-  | zero =>
-      (try simp) <;> first
-        | exact (map_zero _).trans (map_zero _).symm
-        | exact map_zero _
-        | rfl
+  induction w using TensorProduct.inductionOn with
   | tmul r a =>
       rw [nativeCoordinateComparison_tmul, map_mul, AlgHom.commutes,
         LinearMap.lTensor_tmul, TensorProduct.rid_tmul]
@@ -548,12 +543,7 @@ theorem chartAntipode_nativeCoordinateComparison (s : Side)
         (nativeCoordinateComparison O π hπ R₀ R M₀ G Chart I h D s w) =
       nativeCoordinateComparison O π hπ R₀ R M₀ G Chart I h D s
         ((Sᴾ).lTensor (Sᶜ s) w) := by
-  induction w using TensorProduct.induction_on with
-  | zero =>
-      (try simp) <;> first
-        | exact (map_zero _).trans (map_zero _).symm
-        | exact map_zero _
-        | rfl
+  induction w using TensorProduct.inductionOn with
   | tmul r a =>
       rw [nativeCoordinateComparison_tmul, LinearMap.lTensor_tmul,
         nativeCoordinateComparison_tmul, chartEvaluation_descendedAntipode]
@@ -576,12 +566,7 @@ theorem nativeTensorComparison_lTensor_descendedComul (s : Side)
         ((Δᴾ).toLinearMap.lTensor (Sᶜ s) w) =
       chartComul O π hπ R₀ R M₀ G Chart I h D s
         (nativeCoordinateComparison O π hπ R₀ R M₀ G Chart I h D s w) := by
-  induction w using TensorProduct.induction_on with
-  | zero =>
-      (try simp) <;> first
-        | exact (map_zero _).trans (map_zero _).symm
-        | exact map_zero _
-        | rfl
+  induction w using TensorProduct.inductionOn with
   | tmul r a =>
       rw [LinearMap.lTensor_tmul, nativeTensorComparison_tmul',
         nativeCoordinateComparison_tmul, map_mul, AlgHom.commutes,

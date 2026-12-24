@@ -90,6 +90,7 @@ theorem standardCorootCocharacter_surjective :
   refine ⟨z ⊗ₜ[R] (1 : (splitTorus R 1).Coord), ?_⟩
   rw [standardCorootCocharacter_tmul]
   simp
+  all_goals first | exact (congrArg (z * ·) (map_one (standardCorootSecond R))).trans (mul_one z) | skip
 
 /-! ## The reduced integral `A₁` root datum
 
