@@ -1170,8 +1170,11 @@ lemma linearPart_mul_eq_zero (a : MvPolynomial σ R)
   have hb' : MvPolynomial.constantCoeff b = 0 := by
     simpa using! (AugmentedAlgebra.mem_augIdeal.mp hb)
   funext i
-  rw [linearPart_apply, Derivation.leibniz]
-  simp [smul_eq_mul, ha', hb']
+  -- Mathlib Dec 2026: the derivation form times out searching for a `ℚ≥0`-module, so use the
+  -- product rule for partial derivatives directly.
+  rw [linearPart_apply, MvPolynomial.pderiv_mul, Pi.zero_apply, RingHom.map_add, RingHom.map_mul,
+    RingHom.map_mul, ha', hb',
+    zero_mul, mul_zero, add_zero]
 
 /-- The `R`-linear map `ω(R[x_i]) → R^σ` induced by the linear part. -/
 def coordsOfOmega : (mvPolynomialAug σ R).omega →ₗ[R] (σ → R) :=
