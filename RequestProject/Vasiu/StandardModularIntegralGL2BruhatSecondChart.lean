@@ -260,6 +260,8 @@ coordinate algebra to the Weyl translation. -/
     firstToSecondLocalizationEquiv_algebraMap,
     AlgEquiv.apply_symm_apply]
 
+-- Mathlib Dec 2026: instance search on polynomial rings needs Mathlib default transparency.
+set_option backward.isDefEq.respectTransparency true in
 /-- The second integral Bruhat chart `D(c)`, obtained by transporting the
 proved `D(a)` big-cell equivalence through the actual Weyl translation. -/
 noncomputable def secondBigCellAlgEquiv :
@@ -269,6 +271,8 @@ noncomputable def secondBigCellAlgEquiv :
   (firstToSecondLocalizationEquiv R).symm.trans
     (StandardModularIntegralGL2BigCell.bigCellAlgEquiv R)
 
+-- Mathlib Dec 2026: instance search on polynomial rings needs Mathlib default transparency.
+set_option backward.isDefEq.respectTransparency true in
 /-- On the unlocalized coordinate algebra, the second chart is the existing
 represented big-cell pullback precomposed with inverse Weyl translation. -/
 @[simp] theorem secondBigCellAlgEquiv_algebraMap (x : C R) :
