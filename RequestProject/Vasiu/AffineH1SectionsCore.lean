@@ -76,10 +76,10 @@ lemma freeYoneda_map_gen {U V : C} (f : V ⟶ U) :
     ((toSheafify J (yoneda.obj U ⋙ AddCommGrpCat.free)).naturality f.op) (FreeAbelianGroup.of (𝟙 U))
   simp only [NatTrans.comp_app, ConcreteCategory.comp_apply] at h1 h2
   refine h1.symm.trans (Eq.trans ?_ h2)
-  congr 1
+  refine congrArg (ConcreteCategory.hom ((toSheafify J (yoneda.obj U ⋙ AddCommGrpCat.free)).app (op V))) ?_
   change FreeAbelianGroup.map _ (FreeAbelianGroup.of _) = FreeAbelianGroup.map _ (FreeAbelianGroup.of _)
   simp only [FreeAbelianGroup.map_of_apply]
-  congr 1
+  refine congrArg FreeAbelianGroup.of ?_
   simp
 
 variable [HasExt.{w} (Sheaf J AddCommGrpCat.{v})]

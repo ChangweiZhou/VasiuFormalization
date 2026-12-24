@@ -281,12 +281,13 @@ theorem coordinateRing_algHom_ext {A : Type*} [CommRing A] [Algebra ℚ A]
       show f (algebraMap ℚ CoordinateRing q) = g (algebraMap ℚ CoordinateRing q)
       rw [f.commutes, g.commutes]
     | add p q hp hq =>
-      simp only [map_add, RingHom.coe_comp, Function.comp_apply] at hp hq ⊢
-      rw [hp, hq]
+      rw [RingHom.map_add (Ideal.Quotient.mk levelIdeal), RingHom.map_add, RingHom.map_add, hp, hq]
     | mul_X p n hp =>
-      simp only [map_mul, RingHom.coe_comp, Function.comp_apply] at hp ⊢
-      rw [hp]
-      congr 1
+      have hm : (Ideal.Quotient.mk levelIdeal) (p * MvPolynomial.X n)
+          = (Ideal.Quotient.mk levelIdeal) p * (Ideal.Quotient.mk levelIdeal) (MvPolynomial.X n) :=
+        RingHom.map_mul (Ideal.Quotient.mk levelIdeal) p (MvPolynomial.X n)
+      rw [hm, RingHom.map_mul, RingHom.map_mul, hp]
+      refine congrArg (HMul.hMul _) ?_
       match n with
       | 0 => exact hb
       | 1 => exact hc
