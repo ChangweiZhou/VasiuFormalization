@@ -102,8 +102,12 @@ theorem finrank_quotient_eq_finsum {I : Ideal R} (hI : I ≠ ⊥) [Module.Finite
     (Ideal.finite_factors hI).mem_toFinset.mpr ((Associates.count_ne_zero_iff_dvd hI v.irreducible).mp hv)
 
   have hprod : ∏ v : T, (v : HeightOneSpectrum R).asIdeal ^ c v = I := by
-    rw [Finset.prod_coe_sort T fun v => v.asIdeal ^ c v, ← Ideal.finprod_heightOneSpectrum_factorization hI]
-    refine (finprod_eq_prod_of_mulSupport_subset _ fun v hv => ?_).symm
+    rw [Finset.prod_coe_sort (s := T) (f := fun v => v.asIdeal ^ c v)]
+    -- Mathlib Dec 2026: the factorization is stated with `maxPowDividing`.
+    conv_rhs => rw [← Ideal.finprod_heightOneSpectrum_factorization hI]
+    simp only [HeightOneSpectrum.maxPowDividing_eq_pow_multiplicity,
+      ← Ideal.count_associates_factors_eq_multiplicity, hc]
+    refine (finprod_eq_prod_of_mulSupport_subset (fun v : HeightOneSpectrum R => v.asIdeal ^ c v) fun v hv => ?_).symm
     refine hcT v fun h0 => hv ?_
     simp only [h0, pow_zero]
 
@@ -168,6 +172,8 @@ variable {K : Type*} [Field K] [IsAlgClosed K] (W : Affine K) [IsDedekindDomain 
 
 open scoped Classical in
 
+-- Mathlib Dec 2026: instance search on polynomial rings needs Mathlib default transparency.
+set_option backward.isDefEq.respectTransparency true in
 theorem natDegree_norm_eq_finsum_count_aux {a : W.CoordinateRing} (ha : a ≠ 0) :
     ((Algebra.norm K[X] a).natDegree : ℤ) =
       ∑ᶠ v : HeightOneSpectrum W.CoordinateRing, FractionalIdeal.count W.FunctionField v
