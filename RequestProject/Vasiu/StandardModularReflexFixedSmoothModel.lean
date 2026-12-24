@@ -2,6 +2,10 @@ import RequestProject.Vasiu.StandardModularCyclotomicFixedBaseChange
 import RequestProject.Foundations.ExtensionCotangentBaseChange
 import RequestProject.Conditional.AllLevelCoverWithEP
 
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-!
 # Smooth finite-model geometry of the actual reflex-prime fixed quotient
 
