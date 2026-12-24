@@ -50,7 +50,7 @@ noncomputable def corootPullback : C R →ₐ[R] LaurentPolynomial R :=
       else LaurentPolynomial.T (-1) else 0 := by
   rw [corootPullback, GeneralLinearCoordinate.pointOfMatrix_entry]
   change corootMatrix R i j = _
-  fin_cases i <;> fin_cases j <;> simp [corootMatrix]
+  fin_cases i <;> fin_cases j <;> simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, corootMatrix]
 
 theorem corootPullback_counit :
     (Bialgebra.counitAlgHom R (LaurentPolynomial R)).comp
@@ -59,7 +59,7 @@ theorem corootPullback_counit :
   apply GeneralLinearCoordinate.algHom_ext_entry
   intro i j
   fin_cases i <;> fin_cases j <;>
-    simp [GeneralLinearCoordinate.counitAlgHom_entry]
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, GeneralLinearCoordinate.counitAlgHom_entry]
 
 theorem corootPullback_comul :
     (Algebra.TensorProduct.map (corootPullback R) (corootPullback R)).comp
@@ -69,7 +69,7 @@ theorem corootPullback_comul :
   apply GeneralLinearCoordinate.algHom_ext_entry
   intro i j
   fin_cases i <;> fin_cases j <;>
-    simp [GeneralLinearCoordinate.comulAlgHom_entry, Fin.sum_univ_two]
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, GeneralLinearCoordinate.comulAlgHom_entry, Fin.sum_univ_two]
 
 noncomputable def coroot :
     AffineGroupHopf.Hom (AffineGroupHopf.multiplicativeGroup R)
@@ -95,6 +95,11 @@ noncomputable local instance : HopfAlgebra R
 noncomputable local instance : HopfAlgebra S
     (GeneralLinearCoordinate.Coordinate (Fin 2) S) :=
   GeneralLinearCoordinate.hopfAlgebra (Fin 2) S
+omit [IsDomain R] [IsDomain S] in
+/-- Mathlib Dec 2026 helper: the base-change identification sends `1 ⊗ 0` to `0`. -/
+theorem laurentBaseChange_one_tmul_zero :
+    laurentBaseChangeBialgEquiv R S ((1 : S) ⊗ₜ[R] (0 : LaurentPolynomial R)) = 0 := by
+  rw [TensorProduct.tmul_zero, map_zero]
 
 /-- The integral coroot is unchanged by the canonical represented scalar
 extension identifications for the multiplicative group and `GL₂`. -/
@@ -123,8 +128,15 @@ theorem coroot_baseChange_to_standard :
   rw [AffineGroupHopf.Hom.baseChange_tmul, coroot_entry]
   change _ = coroot S (GeneralLinearCoordinate.entry (Fin 2) S i j)
   rw [coroot_entry]
+  -- Mathlib Dec 2026: the closing simp needs Mathlib's default transparency.
+  set_option backward.isDefEq.respectTransparency true in
   fin_cases i <;> fin_cases j <;>
-    simp [multiplicativeGroupBaseChangeEquiv]
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, multiplicativeGroupBaseChangeEquiv,
+      laurentBaseChangeBialgEquiv_one_tmul_T]
+  · exact laurentBaseChangeBialgEquiv_one_tmul_T R S 1
+  · exact laurentBaseChange_one_tmul_zero (R := R) (S := S)
+  · exact laurentBaseChange_one_tmul_zero (R := R) (S := S)
+  · exact laurentBaseChangeBialgEquiv_one_tmul_T R S (-1)
 
 end ScalarExtension
 
@@ -149,20 +161,20 @@ noncomputable def upperPointMatrix (x : A) :
     Matrix.GeneralLinearGroup (Fin 2) A :=
   Matrix.GeneralLinearGroup.mk'' !![1, x; 0, 1] (by
     rw [Matrix.det_fin_two]
-    simp)
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord])
 
 noncomputable def lowerPointMatrix (x : A) :
     Matrix.GeneralLinearGroup (Fin 2) A :=
   Matrix.GeneralLinearGroup.mk'' !![1, 0; x, 1] (by
     rw [Matrix.det_fin_two]
-    simp)
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord])
 
 noncomputable def corootPointMatrix (t : Aˣ) :
     Matrix.GeneralLinearGroup (Fin 2) A :=
   Matrix.GeneralLinearGroup.mk''
     !![(t : A), 0; 0, ((t⁻¹ : Aˣ) : A)] (by
       rw [Matrix.det_fin_two]
-      simp)
+      simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord])
 
 theorem upperRoot_point_matrix (x : A) :
     GeneralLinearCoordinate.affineGroupPointsEquiv (Fin 2) R
@@ -177,7 +189,7 @@ theorem upperRoot_point_matrix (x : A) :
   rw [GL2SplitReductive.upperRoot_entry]
   fin_cases i <;> fin_cases j <;>
     change (Polynomial.aeval x) _ = _ <;>
-    simp [upperPointMatrix]
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, upperPointMatrix]
 
 theorem lowerRoot_point_matrix (x : A) :
     GeneralLinearCoordinate.affineGroupPointsEquiv (Fin 2) R
@@ -192,7 +204,7 @@ theorem lowerRoot_point_matrix (x : A) :
   rw [GL2SplitReductive.lowerRoot_entry]
   fin_cases i <;> fin_cases j <;>
     change (Polynomial.aeval x) _ = _ <;>
-    simp [lowerPointMatrix]
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, lowerPointMatrix]
 
 theorem coroot_point_matrix (t : Aˣ) :
     GeneralLinearCoordinate.affineGroupPointsEquiv (Fin 2) R
@@ -205,7 +217,7 @@ theorem coroot_point_matrix (t : Aˣ) :
   rw [coroot_entry]
   fin_cases i <;> fin_cases j <;>
     change multiplicativePointAlgHom R t _ = _ <;>
-    simp [multiplicativePointAlgHom, corootPointMatrix,
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, multiplicativePointAlgHom, corootPointMatrix,
       LaurentPolynomial.eval₂_T]
 
 theorem coroot_conjugates_upper_matrix (t : Aˣ) (x : A) :
@@ -235,18 +247,18 @@ theorem opposite_root_gauss_matrix_of_unit
   apply Matrix.GeneralLinearGroup.ext
   intro i j
   fin_cases i <;> fin_cases j
-  · simp [upperPointMatrix, lowerPointMatrix, corootPointMatrix,
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, upperPointMatrix, lowerPointMatrix, corootPointMatrix,
       Matrix.mul_apply, Fin.sum_univ_two]
     exact hs.symm
-  · simp [upperPointMatrix, lowerPointMatrix, corootPointMatrix,
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, upperPointMatrix, lowerPointMatrix, corootPointMatrix,
       Matrix.mul_apply, Fin.sum_univ_two]
     calc
       u = ((s : A) * ((s⁻¹ : Aˣ) : A)) * u := by
         rw [Units.mul_inv, one_mul]
       _ = (s : A) * (u * ((s⁻¹ : Aˣ) : A)) := by ring
-  · simp [upperPointMatrix, lowerPointMatrix, corootPointMatrix,
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, upperPointMatrix, lowerPointMatrix, corootPointMatrix,
       Matrix.mul_apply, Fin.sum_univ_two]
-  · simp [upperPointMatrix, lowerPointMatrix, corootPointMatrix,
+  · simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, upperPointMatrix, lowerPointMatrix, corootPointMatrix,
       Matrix.mul_apply, Fin.sum_univ_two]
     calc
       1 = (1 + u * v) * ((s⁻¹ : Aˣ) : A) := by
@@ -271,7 +283,7 @@ theorem weyl_coroot_relation (t : Aˣ) :
   apply Matrix.GeneralLinearGroup.ext
   intro i j
   fin_cases i <;> fin_cases j <;>
-    simp [upperPointMatrix, lowerPointMatrix, corootPointMatrix,
+    simp [-splitTorus_succ_Coord, -splitTorus_zero_Coord, upperPointMatrix, lowerPointMatrix, corootPointMatrix,
       Matrix.mul_apply, Fin.sum_univ_two]
 
 noncomputable def upperImagePoint (x : A) :
