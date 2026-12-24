@@ -20,8 +20,8 @@ local instance : _root_.IsReduced (LocalizedSource a b) := by
 
 theorem nativeGenericImage_not_isClosed
     (z : Spec (projectiveScheme (sourceCurve a b)).functionField) :
-    ¬ IsClosed ({nativeLocalizedAffineGenericMap (sourceCurve a b) (targetCurve a b)
-      (canonicalLocalizedAffineMap a b) z} : Set (projectiveScheme (targetCurve a b))) := by
+    ¬ IsClosed ({(nativeLocalizedAffineGenericMap (sourceCurve a b) (targetCurve a b)
+      (canonicalLocalizedAffineMap a b) z)} : Set (projectiveScheme (targetCurve a b))) := by
   let F := (projectiveScheme (sourceCurve a b)).functionField
   let ev : LocalizedSource a b →+* F := genericLocalizedAffineEvaluation a b
   letI : Algebra K F := (ev.comp (localizedBase a b)).toAlgebra
