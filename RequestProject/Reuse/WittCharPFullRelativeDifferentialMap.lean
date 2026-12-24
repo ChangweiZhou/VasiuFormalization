@@ -93,7 +93,12 @@ def wittCharPFullRelativeDifferential :
   letI := ringHomTensorAddCommGroup (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p B) ((WittVector.map (p := p) f).comp (wittCharPFullCoefficientInclusion p A k ρA hA N hN)) P
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p B) ((WittVector.map (p := p) f).comp (wittCharPFullCoefficientInclusion p A k ρA hA N hN)) P
   letI := ringHomTensorSourceTargetTower (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P
-  exact additiveRangeLift (wittCharPFullRelativeFlattenedInclusion p A k ρA hA N hN B f (RingHom.ker g) P) (wittCharPFullRelativeFlattenedInclusion_injective p A k ρA hA N hN B f (RingHom.ker g) P) (wittCharPFullRelativeAmbientDifferential p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj) (wittCharPFullRelativeAmbientDifferential_mem_range p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj)
+  -- Mathlib Dec 2026: the ambient differential lands in the tensor carrier for the test
+  -- coefficient map, which is by definition the composite used by the flattened inclusion; state
+  -- that codomain so the range lift elaborates.
+  let dF : _ →+ ringHomTensorCarrier (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p B) ((WittVector.map (p := p) f).comp (wittCharPFullCoefficientInclusion p A k ρA hA N hN)) P := (wittCharPFullRelativeAmbientDifferential p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj)
+  have hdF : ∀ q, dF q ∈ ((wittCharPFullRelativeFlattenedInclusion p A k ρA hA N hN B f (RingHom.ker g) P)).range := (wittCharPFullRelativeAmbientDifferential_mem_range p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj)
+  exact (AddMonoidHom.ofInjective (wittCharPFullRelativeFlattenedInclusion_injective p A k ρA hA N hN B f (RingHom.ker g) P)).symm.toAddMonoidHom.comp (dF.codRestrict ((wittCharPFullRelativeFlattenedInclusion p A k ρA hA N hN B f (RingHom.ker g) P)).range hdF)
 
 include hact hD in
 theorem wittCharPFullRelativeDifferential_readback :
@@ -161,7 +166,8 @@ theorem wittCharPFullRelativeDifferential_readback :
   letI := ringHomTensorTargetModule (wittCharPRestrictedSubring p A k ρA hA N hN) (WittVector p B) ((WittVector.map (p := p) f).comp (wittCharPFullCoefficientInclusion p A k ρA hA N hN)) P
   letI := ringHomTensorSourceTargetTower (wittCharPRestrictedSubring p A k ρA hA N hN) (wittCharPRestrictedSubring p B l ρB hB M hM) (wittCharPRestrictedMap p A k B l ρA hA ρB hB N M hN hM f t hft) P
   intro q
-  exact additiveRangeLift_readback (wittCharPFullRelativeFlattenedInclusion p A k ρA hA N hN B f (RingHom.ker g) P) (wittCharPFullRelativeFlattenedInclusion_injective p A k ρA hA N hN B f (RingHom.ker g) P) (wittCharPFullRelativeAmbientDifferential p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj) (wittCharPFullRelativeAmbientDifferential_mem_range p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj) q
+  -- Mathlib Dec 2026: the map is the range lift written out, so read it back directly.
+  exact AddMonoidHom.apply_ofInjective_symm (wittCharPFullRelativeFlattenedInclusion_injective p A k ρA hA N hN B f (RingHom.ker g) P) ⟨_, (wittCharPFullRelativeAmbientDifferential_mem_range p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL g s hgs P Q hIP D F hact hD hproj) q⟩
 
 include hact hD in
 theorem wittCharPFullRelativeDifferential_comparison :
