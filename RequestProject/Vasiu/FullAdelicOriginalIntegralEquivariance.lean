@@ -76,7 +76,7 @@ theorem fullAdelicOriginalLimitPoint_integral_fullAction (hp5 : 5 ≤ p)
     (u : generalLinearTwoMatrixIntegralSubgroup) :
     fullAdelicOriginalLimitPoint p hp h3p J g ≫
       (awayIndependentRationalFullRepresentedAction p hp hp5
-        (fullIntegralRightNativeParameter p hp u).val).hom.left =
+        (fullIntegralRightNativeParameter p hp u).val).asIso.hom.left =
     fullAdelicOriginalLimitPoint p hp h3p J (g*u.val) := by
   rw [awayIndependentRationalFullRepresentedAction_integral]
   exact fullAdelicOriginalLimitPoint_integral p hp h3p J g u
