@@ -82,6 +82,14 @@ theorem wittCharPRelativeNestedCokernelMap_injective :
   let X0 := ((wittRestrictedIdeal p B (RingHom.ker q)) ⊗[(wittCharPRestrictedSubring p A k ρA hA N hN)] P)
   let X1 := ((wittRestrictedIdeal p B (RingHom.ker a)) ⊗[(wittCharPRestrictedSubring p A k ρA hA N hN)] P)
   let X2 := ((wittRestrictedIdeal p C (RingHom.ker b)) ⊗[(wittCharPRestrictedSubring p A k ρA hA N hN)] P)
+  -- Mathlib Dec 2026: fix one additive group structure on each carrier, so that the maps below and
+  -- the cokernel lemmas use the same instance path.
+  letI : AddCommGroup H0 := inferInstance
+  letI : AddCommGroup H1 := inferInstance
+  letI : AddCommGroup H2 := inferInstance
+  letI : AddCommGroup X0 := inferInstance
+  letI : AddCommGroup X1 := inferInstance
+  letI : AddCommGroup X2 := inferInstance
   let delta0 : H0 →+ X0 := (wittCharPRelativeDifferential p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL q v hqv P Q hIP D F hact hD hproj)
   let delta1 : H1 →+ X1 := (wittCharPRelativeDifferential p A k B l ρA hA ρB hB N M hN hM f t hft A k ρA hA N hN a r har P Q hIP D F hact hD hproj)
   let delta2 : H2 →+ X2 := (wittCharPRelativeDifferential p A k C m ρA hA ρC hC N L hN hL (q.comp f) (v.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft q v hqv) A k ρA hA N hN b s hbs P Q hIP D F hact hD hproj)
@@ -149,6 +157,14 @@ theorem wittCharPRelativeNestedCokernelMap_range_kernel :
   let X0 := ((wittRestrictedIdeal p B (RingHom.ker q)) ⊗[(wittCharPRestrictedSubring p A k ρA hA N hN)] P)
   let X1 := ((wittRestrictedIdeal p B (RingHom.ker a)) ⊗[(wittCharPRestrictedSubring p A k ρA hA N hN)] P)
   let X2 := ((wittRestrictedIdeal p C (RingHom.ker b)) ⊗[(wittCharPRestrictedSubring p A k ρA hA N hN)] P)
+  -- Mathlib Dec 2026: fix one additive group structure on each carrier, so that the maps below and
+  -- the cokernel lemmas use the same instance path.
+  letI : AddCommGroup H0 := inferInstance
+  letI : AddCommGroup H1 := inferInstance
+  letI : AddCommGroup H2 := inferInstance
+  letI : AddCommGroup X0 := inferInstance
+  letI : AddCommGroup X1 := inferInstance
+  letI : AddCommGroup X2 := inferInstance
   let delta0 : H0 →+ X0 := (wittCharPRelativeDifferential p A k B l ρA hA ρB hB N M hN hM f t hft C m ρC hC L hL q v hqv P Q hIP D F hact hD hproj)
   let delta1 : H1 →+ X1 := (wittCharPRelativeDifferential p A k B l ρA hA ρB hB N M hN hM f t hft A k ρA hA N hN a r har P Q hIP D F hact hD hproj)
   let delta2 : H2 →+ X2 := (wittCharPRelativeDifferential p A k C m ρA hA ρC hC N L hN hL (q.comp f) (v.comp t) (wittTestResidueSquare_comp A k B l C m ρA ρB ρC f t hft q v hqv) A k ρA hA N hN b s hbs P Q hIP D F hact hD hproj)
