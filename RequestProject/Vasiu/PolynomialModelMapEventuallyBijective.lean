@@ -9,6 +9,8 @@ open TensorProduct
 namespace VasiuICM
 variable {R : Type u} {S : Type v} [CommRing R] [CommRing S] [Algebra R S]
 
+-- Mathlib Dec 2026: the tensor-map comparisons take longer to check; about a minute in all.
+set_option maxHeartbeats 2000000 in
 theorem polynomial_model_map_eventually_bijective
     (n m r s : ℕ)
     (p : Fin r → MvPolynomial (Fin n) R)

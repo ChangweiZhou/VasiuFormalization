@@ -169,7 +169,7 @@ theorem exists_finite_approximation (hI : I.FG) [IsNoetherianRing (R ⧸ I)] (J 
       Polynomial.coeff_sub, Polynomial.finsetSum_coeff]
     change (Polynomial.monomial n x).coeff n -
       ∑ i, (v (p i * reesMonomial I (d i) (g i) (hgI i))).coeff n = _
-    rw [Polynomial.coeff_monomial, if_pos rfl]
+    rw [Polynomial.coeff_monomial_same]
     congr 1
     apply Finset.sum_congr rfl
     intro i _
