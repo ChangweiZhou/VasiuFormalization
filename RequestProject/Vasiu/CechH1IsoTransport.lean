@@ -12,7 +12,7 @@ variable {X : TopCat.{u}}
 theorem cechH1Trivial_of_iso (e : F ≅ G) {ι : Type u}
     (W : ι → Opens X) (hG : CechH1Trivial G W) : CechH1Trivial F W := by
   intro c hc
-  let d : ∀ i j, G.val.obj (op (W i ⊓ W j)) :=
+  let d : ∀ i j, G.obj.obj (op (W i ⊓ W j)) :=
     fun i j => e.hom.hom.app (op (W i ⊓ W j)) (c i j)
   have hd : ∀ i j k,
       sres G (triple_le₁₂ W i j k) (d i j) +
@@ -22,8 +22,8 @@ theorem cechH1Trivial_of_iso (e : F ≅ G) {ι : Type u}
     have h := congrArg (e.hom.hom.app (op (W i ⊓ W j ⊓ W k))) (hc i j k)
     simpa only [map_add,sres_naturality,d] using! h
   obtain ⟨b,hb⟩ := hG d hd
-  let a : ∀ i, F.val.obj (op (W i)) := fun i => e.inv.hom.app (op (W i)) (b i)
-  have hinv (U : Opens X) (x : F.val.obj (op U)) :
+  let a : ∀ i, F.obj.obj (op (W i)) := fun i => e.inv.hom.app (op (W i)) (b i)
+  have hinv (U : Opens X) (x : F.obj.obj (op U)) :
       e.inv.hom.app (op U) (e.hom.hom.app (op U) x) = x :=
     Iso.hom_inv_id_apply (((sheafToPresheaf _ _).mapIso e).app (op U)) x
   refine ⟨a,?_⟩

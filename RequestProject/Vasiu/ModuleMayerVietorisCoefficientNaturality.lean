@@ -33,7 +33,7 @@ theorem H1_cast_postcomp (φ : F ⟶ G) {U V : X.Opens} (h : U = V) (z : F.H' 1 
 
 theorem mayerVietorisSectionClass_postcomp
     (S : (_root_.Opens.grothendieckTopology X).MayerVietorisSquare)
-    (φ : F ⟶ G) (c : F.val.obj (op S.X₁)) :
+    (φ : F ⟶ G) (c : F.obj.obj (op S.X₁)) :
     (mayerVietorisSectionClass S F c).comp (Ext.mk₀ φ) (add_zero 1) =
       mayerVietorisSectionClass S G (φ.hom.app (op S.X₁) c) := by
   rw [mayerVietorisSectionClass_eq_mk₀,mayerVietorisSectionClass_eq_mk₀]

@@ -13,7 +13,7 @@ variable {X : TopCat.{u}}
 
 /-- A cocycle equation can be read on any subordinate open. -/
 lemma cech_cocycle_on
-    (c : ∀ i j, F.val.obj (op (W i ⊓ W j)))
+    (c : ∀ i j, F.obj.obj (op (W i ⊓ W j)))
     (hc : ∀ i j k, sres F (triple_le₁₂ W i j k) (c i j) +
       sres F (triple_le₂₃ W i j k) (c j k) =
       sres F (triple_le₁₃ W i j k) (c i k))
@@ -34,7 +34,7 @@ theorem cechH1Trivial_of_refinement (V : κ → Opens X) (r : κ → ι)
     (href : ∀ a, V a ≤ W (r a)) (hcover : ∀ i, W i ≤ iSup V)
     (hV : CechH1Trivial F V) : CechH1Trivial F W := by
   intro c hc
-  let cr : ∀ a b, F.val.obj (op (V a ⊓ V b)) := fun a b =>
+  let cr : ∀ a b, F.obj.obj (op (V a ⊓ V b)) := fun a b =>
     sres F (le_inf (inf_le_left.trans (href a)) (inf_le_right.trans (href b)))
       (c (r a) (r b))
   have hcr : ∀ a b d,
@@ -47,7 +47,7 @@ theorem cechH1Trivial_of_refinement (V : κ → Opens X) (r : κ → ι)
         ((inf_le_left.trans inf_le_left).trans (href a))
         ((inf_le_left.trans inf_le_right).trans (href b)) (inf_le_right.trans (href d))
   obtain ⟨b,hb⟩ := hV cr hcr
-  let t (i : ι) (a : κ) : F.val.obj (op (W i ⊓ V a)) :=
+  let t (i : ι) (a : κ) : F.obj.obj (op (W i ⊓ V a)) :=
     sres F inf_le_right (b a) +
       sres F (le_inf (inf_le_right.trans (href a)) inf_le_left) (c (r a) i)
   have ht (i : ι) (a d : κ) :
@@ -67,7 +67,7 @@ theorem cechH1Trivial_of_refinement (V : κ → Opens X) (r : κ → ι)
         sres F (le_inf (hd.trans (href d)) hi) (c (r d) i)
     rw [← htri,hbad]
     abel
-  have hglue (i : ι) : ∃ s : F.val.obj (op (W i)), ∀ a,
+  have hglue (i : ι) : ∃ s : F.obj.obj (op (W i)), ∀ a,
       sres F inf_le_left s = t i a := by
     obtain ⟨s,hs,_⟩ := (show TopCat.Sheaf AddCommGrpCat.{u} X from F).existsUnique_gluing'
       (fun a => W i ⊓ V a) (W i) (fun a => homOfLE inf_le_left)
