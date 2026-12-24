@@ -85,7 +85,8 @@ def gaussianQuadraticEquiv : GaussianInt ≃ₐ[ℤ] QuadraticAlgebra ℤ (-1) 0
   map_mul' z w := by
     ext <;> simp [Zsqrtd.re_mul, Zsqrtd.im_mul]
   map_add' z w := rfl
-  commutes' z := rfl
+  map_smul' n z := by
+    ext <;> simp [zsmul_eq_mul, Zsqrtd.re_mul, Zsqrtd.im_mul]
 
 def gaussianIntegralBasis : Module.Basis (Fin 2) ℤ GaussianInt :=
   (QuadraticAlgebra.basis (-1 : ℤ) 0).map gaussianQuadraticEquiv.symm.toLinearEquiv

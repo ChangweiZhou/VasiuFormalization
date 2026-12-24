@@ -573,7 +573,7 @@ noncomputable def extendedActionAut (gamma : Gamma) :
       inv_hom_id := by
         simpa [extendedActionMap_one] using!
           (extendedActionMap_mul T f hsm hep rho gamma gamma⁻¹).symm }
-  exact Over.isoMk e (extendedActionMap T f hsm hep rho gamma).2
+  exact Aut.of <| Over.isoMk (f := Over.mk f) (g := Over.mk f) e (extendedActionMap T f hsm hep rho gamma).2
 
 @[simp]
 theorem extendedActionAut_toHom (gamma : Gamma) :
@@ -1710,7 +1710,9 @@ noncomputable def componentAut
       inv_hom_id := by
         simpa [I.componentSemilinearMap_one A] using!
           (I.componentSemilinearMap_mul A sigma sigma⁻¹).symm }
-  exact Over.isoMk e (by
+  exact Aut.of <| Over.isoMk
+      (f := Over.mk (E.sourceComponentStructure I.sourceComponent ≫ E.base.baseMap))
+      (g := Over.mk (E.sourceComponentStructure I.sourceComponent ≫ E.base.baseMap)) e (by
     change I.componentSemilinearMap A sigma ≫
         (E.sourceComponentStructure I.sourceComponent ≫ E.base.baseMap) =
       E.sourceComponentStructure I.sourceComponent ≫ E.base.baseMap

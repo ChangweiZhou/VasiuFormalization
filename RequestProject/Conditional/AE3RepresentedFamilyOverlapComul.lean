@@ -127,12 +127,7 @@ theorem overlapTensorComparison_one_tmul (i j : Chart) (z : (Eᶠ) ⊗[R] (Eᶠ)
         ((1 : OverlapRing R Chart I i j) ⊗ₜ[R] z) =
       (overlapEvaluation O π hπ R₀ R M₀ G Chart I h F i j).tensorMap
         (overlapQuotient I.ideal i j) z := by
-  induction z using TensorProduct.induction_on with
-  | zero =>
-      (try simp) <;> first
-        | exact (map_zero _).trans (map_zero _).symm
-        | exact map_zero _
-        | rfl
+  induction z using TensorProduct.inductionOn with
   | tmul a b =>
       change (Algebra.TensorProduct.map
           (overlapCoordinateComparison O π hπ R₀ R M₀ G Chart I h F i j)
@@ -299,12 +294,7 @@ theorem overlapTensorEvaluation_left (i j : Chart) (z : (Eᶠ) ⊗[R] (Eᶠ)) :
         (overlapQuotient I.ideal i j) z =
       (quotientRestrictLeftData O π hπ R₀ R M₀ G Chart I h i j).tensorMap
         (componentToOverlapLeft I.ideal i j).toRingHom (TEᶠ i z) := by
-  induction z using TensorProduct.induction_on with
-  | zero =>
-      (try simp) <;> first
-        | exact (map_zero _).trans (map_zero _).symm
-        | exact map_zero _
-        | rfl
+  induction z using TensorProduct.inductionOn with
   | tmul a b =>
       rw [ScalarExtensionAlgHom.tensorMap_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul,
@@ -321,12 +311,7 @@ theorem overlapTensorEvaluation_right (i j : Chart) (z : (Eᶠ) ⊗[R] (Eᶠ)) :
       (quotientRestrictRightData O π hπ R₀ R M₀ G Chart I h i j
         (F.overlapEvidence i j)).tensorMap
         (componentToOverlapRight I.ideal i j).toRingHom (TEᶠ j z) := by
-  induction z using TensorProduct.induction_on with
-  | zero =>
-      (try simp) <;> first
-        | exact (map_zero _).trans (map_zero _).symm
-        | exact map_zero _
-        | rfl
+  induction z using TensorProduct.inductionOn with
   | tmul a b =>
       rw [ScalarExtensionAlgHom.tensorMap_tmul,
         CrossBaseTensorDescent.tensorEvaluation_tmul,
@@ -347,12 +332,7 @@ theorem overlapTensorComparison_left (i j : Chart)
         (componentToOverlapLeft I.ideal i j).toRingHom
         (FamilyChartEqualizer.nativeTensorComparisonAdd I.ideal (Bᶠ) (Qᶠ) (rlᶠ)
           (rrᶠ) i x) := by
-  induction x using TensorProduct.induction_on with
-  | zero =>
-      (try simp) <;> first
-        | exact (map_zero _).trans (map_zero _).symm
-        | exact map_zero _
-        | rfl
+  induction x using TensorProduct.inductionOn with
   | tmul t z =>
       obtain ⟨r, rfl⟩ := Ideal.Quotient.mk_surjective t
       have hscalar := ScalarExtensionAlgHom.commutes
@@ -378,12 +358,7 @@ theorem overlapTensorComparison_right (i j : Chart)
         (componentToOverlapRight I.ideal i j).toRingHom
         (FamilyChartEqualizer.nativeTensorComparisonAdd I.ideal (Bᶠ) (Qᶠ) (rlᶠ)
           (rrᶠ) j y) := by
-  induction y using TensorProduct.induction_on with
-  | zero =>
-      (try simp) <;> first
-        | exact (map_zero _).trans (map_zero _).symm
-        | exact map_zero _
-        | rfl
+  induction y using TensorProduct.inductionOn with
   | tmul t z =>
       obtain ⟨r, rfl⟩ := Ideal.Quotient.mk_surjective t
       have hscalar := ScalarExtensionAlgHom.commutes

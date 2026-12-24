@@ -170,6 +170,7 @@ theorem canonicalAdjacentMapInjective (T : TwoGroupTower B G) (i : ℕ)
     (A := Localization.AtPrime p) (A' := R)
     (canonicalLocalizedAdjacentInjective T i p)
 
+-- Mathlib Dec 2026: instance search on polynomial rings needs Mathlib default transparency.
 set_option synthInstance.maxHeartbeats 4000000 in
 /-- **The completed adjacent invariant identity** (Prompt 2, §6).
 
@@ -195,6 +196,19 @@ theorem canonicalAdjacentInvariant (T : TwoGroupTower B G) (i : ℕ)
       SimultaneousBaseChange.simultaneousBaseChangeAlgebra
         (A := Localization.AtPrime p) (A' := R)
         (B₀ := CanonicalLocalizedStage T p i) (B₁ := CanonicalLocalizedStage T p (i + 1))
+    letI : MulSemiringAction (CanonicalRawCompletedStage T p R (i + 1)
+        ≃ₐ[CanonicalRawCompletedStage T p R i] CanonicalRawCompletedStage T p R (i + 1))
+        (CanonicalRawCompletedStage T p R (i + 1)) :=
+      -- Mathlib Dec 2026: `AlgEquiv` carries bare `Add`/`Mul`/`SMul` arguments, so the library
+      -- instance `AlgEquiv.applyMulSemiringAction` no longer unifies here; this is the same
+      -- application action, written out.
+      { smul := fun g x => g x
+        one_smul := fun _ => rfl
+        mul_smul := fun _ _ _ => rfl
+        smul_zero := fun g => map_zero g
+        smul_add := fun g => map_add g
+        smul_one := fun g => map_one g
+        smul_mul := fun g => map_mul g }
     letI : MulSemiringAction (CanonicalAdjacentQuotient T i)
         (CanonicalRawCompletedStage T p R (i + 1)) :=
       MulSemiringAction.compHom _ (canonicalCompletedAdjacentAction T i hi p R)
