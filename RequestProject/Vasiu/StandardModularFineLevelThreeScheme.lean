@@ -55,6 +55,12 @@ def levelIdeal : Ideal PolynomialRing := Ideal.span {levelRelation}
 
 abbrev AffineRing := PolynomialRing ⧸ levelIdeal
 
+-- Mathlib Dec 2026: with all of Mathlib imported, every `+` on `CoordinateRing` (an Ore
+-- localization of `AffineRing`) searched `DistribMulAction AffineRing AffineRing` through module
+-- and algebra instances for minutes; this is the self-action, given once.
+noncomputable instance affineRing_distribMulActionSelf : DistribMulAction AffineRing AffineRing :=
+  (Semiring.toModule : Module AffineRing AffineRing).toDistribMulAction
+
 def bBase : AffineRing := Ideal.Quotient.mk levelIdeal bPolynomial
 def cBase : AffineRing := Ideal.Quotient.mk levelIdeal cPolynomial
 
