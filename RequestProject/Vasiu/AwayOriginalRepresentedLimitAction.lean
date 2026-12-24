@@ -71,7 +71,7 @@ theorem awayOriginalRepresentedLimitAction_integral
 
 theorem awayOriginalRepresentedLimitAction_integral_hom
     (k : generalLinearTwoAwayFromPIntegralLevel (q:=p) (hq:=hp)) :
-    (awayOriginalRepresentedLimitAction p hp hp5 k.val).hom.left =
+    (awayOriginalRepresentedLimitAction p hp hp5 k.val).asIso.hom.left =
       awayIntegralLevelOriginalLimitMap p hp hp5 k := by
   rw [awayOriginalRepresentedLimitAction_integral,
     awayIntegralLevelOriginalLimitAction_hom]
