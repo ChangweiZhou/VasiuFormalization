@@ -102,8 +102,11 @@ theorem isInvariant_baseChange_of_card_isUnit [Fintype Q]
             exact Equiv.sum_comp ( Equiv.mulLeft g ) fun q => ( ρ q ) b
           generalize_proofs at *;
           convert h_sum using 1;
-          simp +decide [Finset.smul_sum];
-          exact Finset.sum_congr rfl fun _ _ => rfl );
+          change (ρ g) (∑ q : Q, (ρ q) b) = _
+          rw [map_sum]
+          refine Finset.sum_congr rfl fun q _ => ?_
+          rw [map_mul]
+          rfl );
         use r * (algebraMap A R) a;
         simp +decide [completedAdjacentAction_tmul];
         rw [ show ( r * ( algebraMap A R ) a ) ⊗ₜ[A] 1 = r ⊗ₜ[A] ( algebraMap A B ) a by
