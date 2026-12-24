@@ -627,8 +627,7 @@ theorem nativeRightTripleComparisonAdd_tmul
         | exact map_zero _
         | rfl
   | tmul a y =>
-      induction y using TensorProduct.induction_on with
-      | zero => simp
+      induction y using TensorProduct.inductionOn with
       | tmul b c =>
           simp [nativeRightTripleComparisonAdd, rightTripleEvaluation,
             TensorProduct.AlgebraTensorModule.distribBaseChange,
