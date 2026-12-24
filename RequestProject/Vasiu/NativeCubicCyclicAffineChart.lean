@@ -76,7 +76,7 @@ def nativeCyclicChartGraph (b : ZMod n) (c : Multiplicative (ZMod n)) :
 
 @[reassoc] theorem nativeCyclicChartGraph_snd (b : ZMod n) (c : Multiplicative (ZMod n)) :
     nativeCyclicChartGraph W n hu P Q hn hb b c ≫ pullback.snd _ _ =
-      (nativeCyclicChartAction W n hu P Q hn hb b c).hom.left := by
+      (nativeCyclicChartAction W n hu P Q hn hb b c).asIso.hom.left := by
   letI : Etale ((projectiveCommGroupScheme W).torsion n).hom :=
     (ellipticCubicAbelianScheme_torsion_finiteEtale W n hu).2
   exact (projectiveCommGroupScheme W).cyclicCosetTranslationGraph_snd n P Q _ _ b c.toAdd

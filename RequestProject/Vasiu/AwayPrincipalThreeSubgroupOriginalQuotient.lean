@@ -39,7 +39,7 @@ def awaySubgroupOriginalLimitQuotientMap :
     awaySubgroupOriginalStageQuotientMap p hp hp5 U hU i
 
 theorem awaySubgroupOriginalLimitQuotientMap_invariant (u : U) :
-    (awayPrincipalThreeOriginalLimitAction p hp hp5 (Subgroup.inclusion hU u)).hom.left ≫
+    (awayPrincipalThreeOriginalLimitAction p hp hp5 (Subgroup.inclusion hU u)).asIso.hom.left ≫
       awaySubgroupOriginalLimitQuotientMap p hp hp5 U hU i =
         awaySubgroupOriginalLimitQuotientMap p hp hp5 U hU i := by
   have hm : awayPrincipalThreeOriginalIndexResidue p hp hp5 i (Subgroup.inclusion hU u)⁻¹ ∈

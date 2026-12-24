@@ -33,7 +33,7 @@ theorem awayPrincipalLevel_inverse_indexResidue_eq_one
     (i : ThreeDivisibleUnitDrinfeldLevel ((basePrime p hp).localRing))
     (g : generalLinearTwoAwayFromPPrincipalLevel p hp i.val.val) :
     (awayPrincipalThreeOriginalLimitAction p hp hp5
-      (awayPrincipalLevelToThree p hp i.val.val i.property g)).hom.left ≫
+      (awayPrincipalLevelToThree p hp i.val.val i.property g)).asIso.hom.left ≫
         originalPrescribedDrinfeldLimitProjection ((basePrime p hp).localRing) i =
       originalPrescribedDrinfeldLimitProjection ((basePrime p hp).localRing) i := by
   rw [awayPrincipalThreeOriginalLimitAction_projection,
