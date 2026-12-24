@@ -80,8 +80,11 @@ theorem actualStage_localized_finiteDiagram_descends
     finitePresentation_of_localizedScalars (actualStageRing R i) C (A X) s
   letI (X : J) : Algebra (originalPrescribedDrinfeldLimitRing R) (K ⊗[C] A X) :=
     LocalizedTensor.targetLAlgebra C (originalPrescribedDrinfeldLimitRing R) K (A X)
-  let e (X : J) : originalPrescribedDrinfeldLimitRing R ⊗[actualStageRing R i] A X
-      ≃ₐ[originalPrescribedDrinfeldLimitRing R] K ⊗[C] A X :=
+  -- Dec 2 Mathlib: `≃ₐ`/`→ₐ` now synthesize their `SMul` separately; this keeps it the action of
+  -- the local `Algebra` above instead of `TensorProduct.leftHasSMul`.
+  letI (X : J) : SMul (originalPrescribedDrinfeldLimitRing R) (K ⊗[C] A X) :=
+    (LocalizedTensor.targetLAlgebra C (originalPrescribedDrinfeldLimitRing R) K (A X)).toSMul
+  let e (X : J) :=
     LocalizedTensor.comparisonAlgEquiv (actualStageRing R i) C
       (originalPrescribedDrinfeldLimitRing R) K (A X) s
   let FL {X Y : J} (f : X ⟶ Y) : K ⊗[C] A X →ₐ[

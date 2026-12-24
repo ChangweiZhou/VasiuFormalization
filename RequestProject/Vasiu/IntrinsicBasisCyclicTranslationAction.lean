@@ -48,11 +48,13 @@ theorem cyclicBasisTranslation_zero :
     schemeHomOverToOverHom_overHomToSchemeHomOver] using! hh
 
 def cyclicBasisTranslationAction : Multiplicative (ZMod n) →* Aut G.carrier where
-  toFun c := G.cyclicBasisTranslation n P Q hP hQ c.toAdd
+  toFun c := Aut.of (G.cyclicBasisTranslation n P Q hP hQ c.toAdd)
   map_one' := by
+    apply Aut.ext
     apply Iso.ext
     exact G.cyclicBasisTranslation_zero n P Q hP hQ
   map_mul' a b := by
+    apply Aut.ext
     apply Iso.ext
     change (G.cyclicBasisTranslation n P Q hP hQ (a.toAdd+b.toAdd)).hom =
       (G.cyclicBasisTranslation n P Q hP hQ b.toAdd).hom ≫

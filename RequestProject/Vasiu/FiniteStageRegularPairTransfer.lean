@@ -36,8 +36,8 @@ theorem finiteStage_regularPair_of_polynomialLocal
   have hyL := quotSMulTop_regular_of_eq (Localization.AtPrime Q) _ (n : (Localization.AtPrime Q))
     (finiteStageCoefficientLocalMap R i Q
       (coefficientParameterLocalMap R (finiteStageCoefficientPrime R i Q) (algebraMap R[X] (CoefficientParameterLocalRing R (finiteStageCoefficientPrime R i Q)) f))) (map_natCast _ n) hl.2
-  have hmL : maximalIdeal (Localization.AtPrime Q) = Ideal.span {(n : (Localization.AtPrime Q)), finiteStageCoefficientLocalMap R i Q
-      (coefficientParameterLocalMap R (finiteStageCoefficientPrime R i Q) (algebraMap R[X] (CoefficientParameterLocalRing R (finiteStageCoefficientPrime R i Q)) f))} := by
+  have hmL : maximalIdeal (Localization.AtPrime Q) = Ideal.span {(n : (Localization.AtPrime Q)), (finiteStageCoefficientLocalMap R i Q
+      (coefficientParameterLocalMap R (finiteStageCoefficientPrime R i Q) (algebraMap R[X] (CoefficientParameterLocalRing R (finiteStageCoefficientPrime R i Q)) f)))} := by
     have he := congrArg (Ideal.map (algebraMap (FiniteStageCoefficientLocalRing R i Q) (Localization.AtPrime Q))) hmC
     rw [finiteStageCoefficientLocal_map_maximalIdeal R i Q] at he
     simpa only [Ideal.map_span, Set.image_insert_eq, Set.image_singleton, map_natCast] using! he
