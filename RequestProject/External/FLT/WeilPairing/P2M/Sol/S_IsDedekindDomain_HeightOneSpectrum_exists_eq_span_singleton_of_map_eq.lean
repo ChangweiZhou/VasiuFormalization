@@ -144,7 +144,7 @@ theorem exists_eq_span_of_eq_pullback (μ : K →+* K)
     rw [sq, ← hw]
     nth_rewrite 1 [hw]
     exact hrw
-  · exact h3 w hw (Ideal.mul_le_left (I := t₀.asIdeal) hrw)
+  · exact h3 w hw (Ideal.mul_le_left (I := w.asIdeal) (J := t₀.asIdeal) (by rwa [mul_comm] at hrw))
 
 end WeilPairingND
 
