@@ -55,7 +55,7 @@ protected lemma IsEllSequence'.ext (one : W 1 ∈ R⁰) (two : W 2 ∈ R⁰)
       convert congr($h₄ * $h₂ ^ 3 - $h₁ * $h₃ ^ 3) <;> omega
   | neg ih n => rw [ellW.neg one two, ellU.neg (h1 ▸ one) (h2 ▸ two), ih]
 
-lemma normEDS_two_three_two : normEDS 2 3 2 = id := by
+lemma normEDS_two_three_two_eq_id : normEDS 2 3 2 = id := by
   apply IsEllSequence'.normEDS.ext isEllSequence'_id <;>
     simp only [normEDS_one, normEDS_two, normEDS_three, normEDS_four]
   exacts [mem_nonZeroDivisors_of_ne_zero one_ne_zero,
@@ -65,14 +65,14 @@ lemma compl₂EDS_two_three_two (n : ℤ) : compl₂EDS (2 : ℤ) 3 2 n = 2 := b
   obtain rfl | hn := eq_or_ne n 0
   · exact compl₂EDS_zero ..
   · have := normEDS_mul_compl₂EDS (2 : ℤ) 3 2 n
-    rwa [normEDS_two_three_two, id_eq, id_eq, mul_comm,
+    rwa [normEDS_two_three_two_eq_id, id_eq, id_eq, mul_comm,
       mul_cancel_right_mem_nonZeroDivisors (mem_nonZeroDivisors_of_ne_zero hn)] at this
 
 lemma universalNormEDS_ne_zero {n : ℤ} (hn : n ≠ 0) : universalNormEDS n ≠ 0 := by
   intro h
   refine hn ?_
   apply_fun aeval (Param.rec (2 : ℤ) 3 2) at h
-  simpa [universalNormEDS, map_normEDS, normEDS_two_three_two] using! h
+  simpa [universalNormEDS, map_normEDS, normEDS_two_three_two_eq_id] using! h
 
 lemma universalNormEDS_mem_nonZeroDivisors {n : ℤ} (hn : n ≠ 0) :
     universalNormEDS n ∈ (MvPolynomial Param ℤ)⁰ :=
@@ -132,7 +132,7 @@ lemma IsEllSequence'.mul_compl_eq_apply_mul_of_mem_nonZeroDivisors (mem : W m �
     rw [Nat.cast_mul]; ring_nf
   | neg hn n => rw [neg_mul, ellW.neg one two, compl_neg, mul_neg, hn]
 
-lemma normEDS_mul_complEDS (m n : ℤ) :
+lemma normEDS_mul_complEDS_compat (m n : ℤ) :
     normEDS b c d m * EllSequence.complEDS b c d m n = normEDS b c d (n * m) := by
   obtain rfl|hm := eq_or_ne m 0
   · simp
@@ -144,7 +144,7 @@ lemma normEDS_mul_complEDS (m n : ℤ) :
 lemma normEDS_mul_complEDS_div (hm : m ≠ 0) (n : ℤ) (dvd : m ∣ n) :
     normEDS b c d m * EllSequence.complEDS b c d m (n / m) = normEDS b c d n := by
   obtain ⟨n, rfl⟩ := dvd
-  rw [Int.mul_ediv_cancel_left _ hm, normEDS_mul_complEDS, mul_comm]
+  rw [Int.mul_ediv_cancel_left _ hm, normEDS_mul_complEDS_compat, mul_comm]
 
 namespace EllSequence
 
@@ -235,7 +235,7 @@ end Complement
 
 protected theorem IsDivSequence'.normEDS : IsDivSequence' (normEDS b c d) := by
   rintro m _ ⟨n, rfl⟩
-  rw [Nat.cast_mul, mul_comm (m : ℤ), ← normEDS_mul_complEDS]
+  rw [Nat.cast_mul, mul_comm (m : ℤ), ← normEDS_mul_complEDS_compat]
   exact dvd_mul_right _ _
 
 protected theorem IsEllDivSequence'.normEDS : IsEllDivSequence' (normEDS b c d) :=

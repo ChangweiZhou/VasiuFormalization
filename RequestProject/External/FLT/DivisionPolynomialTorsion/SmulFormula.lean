@@ -58,7 +58,7 @@ lemma cusp_preΨ₄ : cusp.preΨ₄ = 2 * X ^ 6 := by simp [cusp, preΨ₄, b₂
 
 lemma polyEval_cusp_ψ : polyEval cusp 1 1 (curve.ψ n) = n := by
   rw [ψ, map_normEDS, ← evalEval_ψ₂, ← evalEval_Ψ₃, ← evalEval_preΨ₄, cusp_ψ₂, cusp_Ψ₃, cusp_preΨ₄]
-  simp [evalEval, normEDS_two_three_two]
+  simp [evalEval, normEDS_two_three_two_eq_id]
 
 lemma polyEval_cusp_φ : polyEval cusp 1 1 (curve.φ n) = 1 := by
   simp_rw [φ, map_sub, map_mul, map_pow, polyEval_cusp_ψ, polyEval]
