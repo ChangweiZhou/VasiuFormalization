@@ -34,7 +34,9 @@ def rationalPrime (w : HeightOneSpectrum GaussianInt) : HeightOneSpectrum ℤ wh
   ne_bot := Ideal.under_ne_bot ℤ w.ne_bot
 
 def ramificationIndex (w : HeightOneSpectrum GaussianInt) : ℕ :=
-  Ideal.ramificationIdx (rationalPrime w).asIdeal w.asIdeal
+  -- Mathlib Dec 2026: the classical ramification index is now `Ideal.ramificationIdx'`
+  -- (the unprimed name is a new localisation-based index); same quantity as at the baseline.
+  Ideal.ramificationIdx' (rationalPrime w).asIdeal w.asIdeal
 
 theorem ramificationIndex_ne_zero (w : HeightOneSpectrum GaussianInt) :
     ramificationIndex w ≠ 0 :=
