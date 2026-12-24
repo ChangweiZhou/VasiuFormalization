@@ -38,22 +38,22 @@ variable {X : TopCat.{u}}
 
 /-- Restriction of sections of an abelian sheaf on `X`. -/
 def sres (F : Sheaf (Opens.grothendieckTopology X) AddCommGrpCat.{u}) {W W' : Opens X} (h : W' ≤ W) :
-    F.val.obj (op W) →+ F.val.obj (op W') :=
-  (F.val.map (homOfLE h).op).hom
+    F.obj.obj (op W) →+ F.obj.obj (op W') :=
+  (F.obj.map (homOfLE h).op).hom
 
 @[simp] lemma sres_sres (F : Sheaf (Opens.grothendieckTopology X) AddCommGrpCat.{u}) {W W' W'' : Opens X} (h : W' ≤ W)
-    (h' : W'' ≤ W') (s : F.val.obj (op W)) : sres F h' (sres F h s) = sres F (h'.trans h) s := by
+    (h' : W'' ≤ W') (s : F.obj.obj (op W)) : sres F h' (sres F h s) = sres F (h'.trans h) s := by
   simp only [sres, ← ConcreteCategory.comp_apply, ← Functor.map_comp]
   rfl
 
 @[simp] lemma sres_refl (F : Sheaf (Opens.grothendieckTopology X) AddCommGrpCat.{u}) {W : Opens X} (h : W ≤ W)
-    (s : F.val.obj (op W)) : sres F h s = s := by
+    (s : F.obj.obj (op W)) : sres F h s = s := by
   simp only [sres]
-  rw [show homOfLE h = 𝟙 W from rfl, op_id, F.val.map_id]
+  rw [show homOfLE h = 𝟙 W from rfl, op_id, F.obj.map_id]
   rfl
 
 lemma sres_naturality {F G : Sheaf (Opens.grothendieckTopology X) AddCommGrpCat.{u}} (φ : F ⟶ G) {W W' : Opens X}
-    (h : W' ≤ W) (s : F.val.obj (op W)) :
+    (h : W' ≤ W) (s : F.obj.obj (op W)) :
     φ.hom.app (op W') (sres F h s) = sres G h (φ.hom.app (op W) s) :=
   ConcreteCategory.congr_hom (φ.hom.naturality (homOfLE h).op) s
 
@@ -68,10 +68,10 @@ lemma triple_le₁₃ {κ : Type*} (W : κ → Opens X) (i j k : κ) :
 `c_{ij} ∈ F(W_i ∩ W_j)` with `c_{ij} + c_{jk} = c_{ik}` on triple overlaps; it is a coboundary if
 `c_{ij} = b_j - b_i` for some `b_i ∈ F(W_i)`. -/
 def CechH1Trivial (F : Sheaf (Opens.grothendieckTopology X) AddCommGrpCat.{u}) {κ : Type u} (W : κ → Opens X) : Prop :=
-  ∀ c : ∀ i j, F.val.obj (op (W i ⊓ W j)),
+  ∀ c : ∀ i j, F.obj.obj (op (W i ⊓ W j)),
     (∀ i j k, sres F (triple_le₁₂ W i j k) (c i j) + sres F (triple_le₂₃ W i j k) (c j k) =
       sres F (triple_le₁₃ W i j k) (c i k)) →
-    ∃ b : ∀ i, F.val.obj (op (W i)), ∀ i j,
+    ∃ b : ∀ i, F.obj.obj (op (W i)), ∀ i j,
       c i j = sres F inf_le_right (b j) - sres F inf_le_left (b i)
 
 /-- Every open cover of `U` (given by a property `P` of opens that covers `U`) can be refined by
@@ -91,14 +91,14 @@ lemma sections_f_injective (W : Opens X) : Function.Injective (S.f.hom.app (op W
   have : Mono ((sheafToPresheaf _ _ ⋙ (evaluation _ _).obj (op W)).map S.f) := inferInstance
   exact (AddCommGrpCat.mono_iff_injective _).1 this
 
-lemma sections_exact (W : Opens X) (x : S.X₂.val.obj (op W))
+lemma sections_exact (W : Opens X) (x : S.X₂.obj.obj (op W))
     (hx : S.g.hom.app (op W) x = 0) : ∃ y, S.f.hom.app (op W) y = x := by
   have h := hS.exact.map_of_mono_of_preservesKernel
     (sheafToPresheaf _ _ ⋙ (evaluation _ _).obj (op W)) hS.mono_f inferInstance
   rw [ShortComplex.ab_exact_iff] at h
   exact h x hx
 
-lemma locally_liftable (U : Opens X) (q : S.X₃.val.obj (op U)) (x : X) (hx : x ∈ U) :
+lemma locally_liftable (U : Opens X) (q : S.X₃.obj.obj (op U)) (x : X) (hx : x ∈ U) :
     ∃ V, V ≤ U ∧ (∃ hV : V ≤ U, ∃ p, S.g.hom.app (op V) p = sres S.X₃ hV q) ∧ x ∈ V := by
   have hls : Sheaf.IsLocallySurjective S.g :=
     (Sheaf.isLocallySurjective_iff_epi' _ (φ := S.g)).2 hS.epi_g
@@ -113,7 +113,7 @@ theorem sections_g_surjective_of_cechRefinable (U : Opens X) (hF : CechRefinable
   choose hWU V hV hWV using hW
   choose hVU p hp using hV
   -- local lifts on the refined cover
-  obtain ⟨y, hy⟩ : ∃ y : ∀ k, S.X₂.val.obj (op (W k)),
+  obtain ⟨y, hy⟩ : ∃ y : ∀ k, S.X₂.obj.obj (op (W k)),
       ∀ k, S.g.hom.app (op (W k)) (y k) = sres S.X₃ (hWU k) q :=
     ⟨fun k => sres S.X₂ (hWV k) (p k), fun k => by rw [sres_naturality, hp, sres_sres]⟩
   -- differences lie in `F`
@@ -132,7 +132,7 @@ theorem sections_g_surjective_of_cechRefinable (U : Opens X) (hF : CechRefinable
     abel
   obtain ⟨b, hb⟩ := hcech c hcoc
   -- corrected lifts agree on overlaps
-  obtain ⟨z, hz_def⟩ : ∃ z : ∀ k, S.X₂.val.obj (op (W k)),
+  obtain ⟨z, hz_def⟩ : ∃ z : ∀ k, S.X₂.obj.obj (op (W k)),
       ∀ k, z k = y k - S.f.hom.app _ (b k) := ⟨_, fun _ => rfl⟩
   have hz : ∀ k l, sres S.X₂ inf_le_left (z k) = sres S.X₂ inf_le_right (z l) := by
     intro k l
@@ -153,7 +153,7 @@ theorem sections_g_surjective_of_cechRefinable (U : Opens X) (hF : CechRefinable
   refine ⟨s, (show TopCat.Sheaf AddCommGrpCat.{u} X from S.X₃).eq_of_locally_eq' W U (fun k => homOfLE (hWU k)) hcover _ _ fun k => ?_⟩
   change sres S.X₃ (hWU k) (S.g.hom.app (op U) s) = sres S.X₃ (hWU k) q
   rw [← sres_naturality]
-  change S.g.hom.app _ (S.X₂.val.map (homOfLE (hWU k)).op s) = _
+  change S.g.hom.app _ (S.X₂.obj.map (homOfLE (hWU k)).op s) = _
   rw [hs k, hz_def]
   simp only [map_sub, hy]
   rw [← ConcreteCategory.comp_apply, ← NatTrans.comp_app, ← InducedCategory.comp_hom, S.zero]

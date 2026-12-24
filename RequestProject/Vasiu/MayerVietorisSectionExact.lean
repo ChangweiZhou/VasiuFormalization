@@ -15,10 +15,10 @@ variable {C : Type u} [Category.{v} C] {J : GrothendieckTopology C}
   [HasExt.{w} (Sheaf J AddCommGrpCat.{v})]
   (S : J.MayerVietorisSquare) (F : Sheaf J AddCommGrpCat.{v})
 
-def mayerVietorisSectionClass (c : F.val.obj (op S.X₁)) : F.H' 1 S.X₄ :=
+def mayerVietorisSectionClass (c : F.obj.obj (op S.X₁)) : F.H' 1 S.X₄ :=
   S.δ F 0 1 rfl ((H0AddEquiv F S.X₁).symm c)
 
-theorem mayerVietorisSectionClass_eq_mk₀ (c : F.val.obj (op S.X₁)) :
+theorem mayerVietorisSectionClass_eq_mk₀ (c : F.obj.obj (op S.X₁)) :
     mayerVietorisSectionClass S F c =
       S.δ F 0 1 rfl (Ext.mk₀ ((freeAbelianOpenHomEquiv S.X₁ F).symm c)) := rfl
 
@@ -36,10 +36,10 @@ theorem mayerVietorisSectionClass_surjective
   exact ⟨H0AddEquiv F S.X₁ c, by
     simpa only [mayerVietorisSectionClass, AddEquiv.symm_apply_apply] using! hc⟩
 
-theorem mayerVietorisSectionClass_eq_zero_iff (c : F.val.obj (op S.X₁)) :
+theorem mayerVietorisSectionClass_eq_zero_iff (c : F.obj.obj (op S.X₁)) :
     mayerVietorisSectionClass S F c = 0 ↔
-      ∃ (a : F.val.obj (op S.X₂)) (b : F.val.obj (op S.X₃)),
-        F.val.map S.f₁₂.op a - F.val.map S.f₁₃.op b = c := by
+      ∃ (a : F.obj.obj (op S.X₂)) (b : F.obj.obj (op S.X₃)),
+        F.obj.map S.f₁₂.op a - F.obj.map S.f₁₃.op b = c := by
   constructor
   · intro hc
     have he := (S.sequence_exact F 0 1 rfl).exact 1
@@ -59,7 +59,7 @@ theorem mayerVietorisSectionClass_eq_zero_iff (c : F.val.obj (op S.X₁)) :
     let z := (AddCommGrpCat.biprodIsoProd _ _).inv
       ⟨(H0AddEquiv F S.X₂).symm a,(H0AddEquiv F S.X₃).symm b⟩
     have hz : S.fromBiprod F 0 z =
-        (H0AddEquiv F S.X₁).symm (F.val.map S.f₁₂.op a - F.val.map S.f₁₃.op b) := by
+        (H0AddEquiv F S.X₁).symm (F.obj.map S.f₁₂.op a - F.obj.map S.f₁₃.op b) := by
       apply (H0AddEquiv F S.X₁).injective
       simp only [z,S.fromBiprod_biprodIsoProd_inv_apply,map_sub,H0AddEquiv_naturality,
         AddEquiv.apply_symm_apply]
