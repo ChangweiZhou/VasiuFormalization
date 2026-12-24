@@ -39,7 +39,7 @@ theorem coefficientStageLeftFlattenEquiv_one_tmul (y : E ⊗[R0] B) :
 theorem coefficientStageLeftFlattenEquiv_tmul (t : T) (y : E ⊗[R0] B) :
     coefficientStageLeftFlattenEquiv E T B (t ⊗ₜ[E] y) =
       t • (show T ⊗[R0] B from coefficientStageMap (le_flattenCoefficientStage E T) y) := by
-  have h := (coefficientStageLeftFlattenEquiv E T B).toLinearMap.map_smul t (1 ⊗ₜ[E] y)
+  have h := map_smul (coefficientStageLeftFlattenEquiv E T B) t (1 ⊗ₜ[E] y)
   change coefficientStageLeftFlattenEquiv E T B (t • (1 ⊗ₜ[E] y)) =
     t • coefficientStageLeftFlattenEquiv E T B (1 ⊗ₜ[E] y) at h
   simpa only [TensorProduct.smul_tmul',smul_eq_mul,mul_one,

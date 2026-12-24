@@ -26,7 +26,7 @@ theorem rootsUnityPowerRootCover_faithfullyFlat (hm : m ≠ 0) :
     let pb := AdjoinRoot.powerBasis' hmonic
     have hdim : pb.dim = m := by
       change ((X : B[X]) ^ m - Polynomial.C (AdjoinRoot.root ((X : R[X]) ^ n - 1))).natDegree = m
-      exact natDegree_X_pow_sub_C
+      exact natDegree_X_pow_sub_C _
     letI : Nonempty (Fin pb.dim) := ⟨⟨0, by rw [hdim]; exact Nat.pos_of_ne_zero hm⟩⟩
     exact Module.FaithfullyFlat.of_linearEquiv B (Fin pb.dim →₀ B) pb.basis.repr
 

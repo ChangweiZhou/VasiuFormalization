@@ -27,7 +27,7 @@ theorem residueExtensionStage_residueEquiv_polynomial (p : MvPolynomial (Fin n) 
       (RingHom.ker f.toRingHom) (residueExtensionStage f)).symm
       (Ideal.Quotient.mk _ (algebraMap (MvPolynomial (Fin n) R)
         (residueExtensionStage f) p))) = f p
-  rw [← h, RingEquiv.symm_apply_apply]
+  rw [← h, AlgEquiv.symm_apply_apply]
   rfl
 
 theorem residueExtensionStage_residueEquiv_scalar (r : R) :

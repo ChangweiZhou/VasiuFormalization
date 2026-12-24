@@ -126,7 +126,8 @@ theorem Algebra.exists_smooth_surjective_localizationAway_basis_kaehlerDifferent
       ← IsScalarTower.algebraMap_apply R C A₁, IsScalarTower.algebraMap_apply R A A₁, hlam₁,
       IsScalarTower.algebraMap_apply k (A ⧸ J) L, ← IsScalarTower.algebraMap_apply R k (A ⧸ J),
       IsScalarTower.algebraMap_apply R A (A ⧸ J), Ideal.Quotient.algebraMap_eq]
-  let ψ : B →ₐ[k] L := AlgHom.mk ψ₁ hψ₁k
+  -- Mathlib Dec 2026: build the algebra map from its fields; the scalar law is derived.
+  let ψ : B →ₐ[k] L := { toRingHom := ψ₁, commutes' := hψ₁k }
   have e1 : lam₁ (algebraMap A A₁ g₁) = algebraMap (A ⧸ J) L gb₁ :=
     (hlam₁ g₁).trans (congrArg (algebraMap (A ⧸ J) L) hgb₁).symm
   have hlam₁surj : Function.Surjective lam₁ := by
