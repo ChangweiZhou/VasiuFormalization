@@ -1,5 +1,5 @@
 import RequestProject.Vasiu.IdentityPrincipalPartsStructuralKernel
-import Mathlib.Algebra.Exact
+import Mathlib.Algebra.Exact.Basic
 
 /-! # The actual base-linear divisor section complex
 

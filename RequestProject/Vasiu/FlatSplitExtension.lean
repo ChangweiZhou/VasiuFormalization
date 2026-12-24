@@ -1,4 +1,4 @@
-import Mathlib.Algebra.Exact
+import Mathlib.Algebra.Exact.Basic
 import Mathlib.Algebra.Module.Projective
 import Mathlib.RingTheory.Flat.Basic
 import Mathlib.LinearAlgebra.Pi

@@ -1,4 +1,4 @@
-import Mathlib.CategoryTheory.Monoidal.Mon_
+import Mathlib.CategoryTheory.Monoidal.Mon
 
 /-! A native monoid morphism is reflected along a native monoid morphism
 whose tensor square is epi. This is the exact cancellation used for the

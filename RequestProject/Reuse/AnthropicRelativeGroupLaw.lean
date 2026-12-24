@@ -12,7 +12,7 @@ RequestProject/Reuse/Anthropic/.
 -/
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
-import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp_
+import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 set_option autoImplicit false
 noncomputable section

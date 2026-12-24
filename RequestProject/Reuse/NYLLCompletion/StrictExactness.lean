@@ -14,7 +14,7 @@ No donor scripts, newer Mathlib installation, or toolchain upgrade was performed
 -/
 
 
-import Mathlib.Algebra.Exact
+import Mathlib.Algebra.Exact.Basic
 import Mathlib.RingTheory.AdicCompletion.Functoriality
 import Mathlib.RingTheory.Ideal.Maps
 import Mathlib.Tactic.Abel

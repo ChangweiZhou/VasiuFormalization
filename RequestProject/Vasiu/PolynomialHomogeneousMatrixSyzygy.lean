@@ -1,7 +1,7 @@
 import RequestProject.Vasiu.FiniteHomogeneousSyzygyStep
 import RequestProject.Vasiu.PolynomialIntegralGrading
 import Mathlib.RingTheory.Polynomial.Basic
-import Mathlib.Algebra.Exact
+import Mathlib.Algebra.Exact.Basic
 
 /-! One produced consecutive finite polynomial matrix. Its range is the
 actual kernel of the given matrix; the kernel is never assumed free. -/

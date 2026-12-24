@@ -1,5 +1,5 @@
 import RequestProject.Vasiu.ModuleOpenImmersionSections
-import Mathlib.Algebra.Exact
+import Mathlib.Algebra.Exact.Basic
 
 /-! # Actual section exactness descends across an open-immersion chart -/
 

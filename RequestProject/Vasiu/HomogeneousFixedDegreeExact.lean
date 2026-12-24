@@ -1,5 +1,5 @@
 import RequestProject.Vasiu.HomogeneousMapComponentCommutation
-import Mathlib.Algebra.Exact
+import Mathlib.Algebra.Exact.Basic
 
 /-! Exact extraction of one homogeneous degree from actual exact maps.
 No localization or existence of a localized grading is assumed or asserted. -/

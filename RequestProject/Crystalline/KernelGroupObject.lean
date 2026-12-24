@@ -1,4 +1,4 @@
-import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp_
+import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-!
 # Kernels of homomorphisms of group objects
