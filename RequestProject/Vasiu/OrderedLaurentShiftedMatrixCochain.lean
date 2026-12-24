@@ -61,7 +61,7 @@ def orderedLaurentShiftedMatrixCochainMap :
       intro q
       simp only [orderedLaurentShiftedCochainComplex, CochainComplex.of_d]
       apply ModuleCat.hom_ext
-      exact orderedLaurentShiftedMatrixTerm_differential R N d e f hf n (q+1))
+      exact (orderedLaurentShiftedMatrixTerm_differential R N d e f hf n (q+1)).symm)
 
 end VasiuICM
 #print axioms VasiuICM.orderedLaurentShiftedMatrixTerm_differential

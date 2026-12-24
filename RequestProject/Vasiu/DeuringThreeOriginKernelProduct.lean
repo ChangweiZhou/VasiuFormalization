@@ -1,6 +1,10 @@
 import RequestProject.Vasiu.DeuringThreeOriginKernelQuotient
 import RequestProject.Vasiu.IdempotentPairInterpolation
 
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-! The actual H-local kernel quotient is the product of its original
 origin and negative-kernel evaluations. No reducedness assumption is used. -/
 noncomputable section
