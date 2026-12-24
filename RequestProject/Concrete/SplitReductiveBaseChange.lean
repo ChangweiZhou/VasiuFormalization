@@ -227,6 +227,11 @@ theorem polyTorusBaseChangeEquiv_tmul (r : ℕ) (s : S) (p : Polynomial k)
       = (additiveGroupBaseChangeEquiv k S) (s ⊗ₜ[k] p) ⊗ₜ[S]
         (splitTorusBaseChangeEquiv k S r) ((1 : S) ⊗ₜ[k] x) := rfl
 
+section AlgSMul
+-- Mathlib Dec 2026: `≃ₐ[S]` records the scalar action; elaborate it as the algebra's own
+-- action, which is what the uses below expect (definitionally the same action).
+attribute [local instance 2000] Algebra.toSMul
+
 /-- The comparison `S ⊗[k] (O(T) ⊗ (O(𝔾ₐ) ⊗ O(T)))
 ≅ O(T_S) ⊗ (O(𝔾ₐ over S) ⊗ O(T_S))`, the domain of the three-fold product
 entering the conjugation map. -/
@@ -239,6 +244,8 @@ noncomputable def torusPolyTorusBaseChangeEquiv (r : ℕ) :
       ((AdditiveGroupCoordinate.affineGroup k).Coord ⊗[k] (splitTorus k r).Coord)).trans
     (Algebra.TensorProduct.congr (splitTorusBaseChangeEquiv k S r).toAlgEquiv
       (polyTorusBaseChangeEquiv k S r))
+
+end AlgSMul
 
 @[simp]
 theorem torusPolyTorusBaseChangeEquiv_tmul (r : ℕ) (s : S) (x : (splitTorus k r).Coord)
@@ -274,6 +281,8 @@ theorem torusPolyBaseChangeEquiv_generator (r : ℕ) (α : Fin r → ℤ) :
   rw [torusPolyBaseChangeEquiv_tmul, splitTorusBaseChangeEquiv_torusCharacter,
     additiveGroupBaseChangeEquiv_one_tmul_X]
 
+-- Mathlib Dec 2026: instance search on polynomial rings needs Mathlib default transparency.
+set_option backward.isDefEq.respectTransparency true in
 /-- Evaluation at the weight generator commutes with base change. -/
 theorem aeval_torusCharacter_baseChange (r : ℕ) (α : Fin r → ℤ) (p : Polynomial k) :
     Polynomial.aeval (torusCharacter S r α ⊗ₜ[S] (Polynomial.X : Polynomial S))
@@ -282,8 +291,9 @@ theorem aeval_torusCharacter_baseChange (r : ℕ) (α : Fin r → ℤ) (p : Poly
         (Polynomial.aeval (torusCharacter k r α ⊗ₜ[k] (Polynomial.X : Polynomial k)) p)) := by
   induction p using Polynomial.induction_on' with
   | add p q hp hq =>
-      rw [TensorProduct.tmul_add, map_add, map_add, hp, hq, map_add, TensorProduct.tmul_add,
+      erw [TensorProduct.tmul_add, map_add, map_add, hp, hq, map_add, TensorProduct.tmul_add,
         map_add]
+      rfl
   | monomial n c =>
       have hmon : ((1 : S) ⊗ₜ[k] (Polynomial.monomial n c : Polynomial k))
           = (algebraMap k S c) • (((1 : S) ⊗ₜ[k] (Polynomial.X : Polynomial k)) ^ n) := by
@@ -304,9 +314,10 @@ theorem aeval_torusCharacter_baseChange (r : ℕ) (α : Fin r → ℤ) (p : Poly
             (((1 : S) ⊗ₜ[k]
               (torusCharacter k r α ⊗ₜ[k] (Polynomial.X : Polynomial k))) ^ n) := by
         rw [h1, TensorProduct.tmul_smul, ← algebraMap_smul (R := k) S]
-      rw [hmon, map_smul, map_pow, additiveGroupBaseChangeEquiv_one_tmul_X, map_smul,
+      erw [hmon, map_smul, map_pow, additiveGroupBaseChangeEquiv_one_tmul_X, map_smul,
         map_pow, Polynomial.aeval_X, hk, hstep, map_smul, map_pow,
         torusPolyBaseChangeEquiv_generator]
+      rfl
 
 set_option maxHeartbeats 1000000 in
 set_option synthInstance.maxHeartbeats 1000000 in
@@ -369,6 +380,11 @@ theorem baseChange_multiplyMaps (A : Type*) [CommRing A] [Bialgebra k A]
   refine baseChange_algHom_ext (fun a => ?_)
   exact baseChange_multiplyMaps_tmul k S A X Y f g a
 
+section AlgSMul
+-- Mathlib Dec 2026: `≃ₐ[S]` records the scalar action; elaborate it as the algebra's own
+-- action, which is what the uses below expect (definitionally the same action).
+attribute [local instance 2000] Algebra.toSMul
+
 /-- The target comparison for a three-fold product is obtained by first
 comparing the outer factor and then the parenthesized inner pair.  This names
 the actual reassociation map required by base-changed torus conjugation. -/
@@ -381,6 +397,8 @@ noncomputable def tripleTensorBaseChangeAlgEquiv
   (tensorBaseChangeAlgEquiv k S X (Y ⊗[k] Z)).trans
     (Algebra.TensorProduct.congr (AlgEquiv.refl : (S ⊗[k] X) ≃ₐ[S] (S ⊗[k] X))
       (tensorBaseChangeAlgEquiv k S Y Z))
+
+end AlgSMul
 
 @[simp]
 theorem tripleTensorBaseChangeAlgEquiv_tmul
@@ -418,36 +436,42 @@ theorem torusPolyTorusBaseChangeEquiv_eq_map_triple (r : ℕ)
         (AdditiveGroupCoordinate.affineGroup k).Coord (splitTorus k r).Coord q)
       =
     torusPolyTorusBaseChangeEquiv k S r q := by
-  let F := (Algebra.TensorProduct.map
+  -- Mathlib Dec 2026: the two algebra structures do not compose as algebra maps any more,
+  -- so `F` is the composite as a function.
+  let F := fun q => (Algebra.TensorProduct.map
       (splitTorusBaseChangeEquiv k S r).toAlgEquiv.toAlgHom
       (Algebra.TensorProduct.map
         (additiveGroupBaseChangeEquiv k S).toAlgEquiv.toAlgHom
-        (splitTorusBaseChangeEquiv k S r).toAlgEquiv.toAlgHom)).comp
-    (tripleTensorBaseChangeAlgEquiv k S (splitTorus k r).Coord
-      (AdditiveGroupCoordinate.affineGroup k).Coord (splitTorus k r).Coord).toAlgHom
-  let G := (torusPolyTorusBaseChangeEquiv k S r).toAlgHom
+        (splitTorusBaseChangeEquiv k S r).toAlgEquiv.toAlgHom))
+      (tripleTensorBaseChangeAlgEquiv k S (splitTorus k r).Coord
+        (AdditiveGroupCoordinate.affineGroup k).Coord (splitTorus k r).Coord q)
+  have hF0 : F 0 = 0 := by simp only [F, map_zero]
+  have hFadd : ∀ a b, F (a + b) = F a + F b := fun a b => by simp only [F, map_add]
+  let G := fun q => torusPolyTorusBaseChangeEquiv k S r q
+  have hG0 : G 0 = 0 := by simp only [G, map_zero]
+  have hGadd : ∀ a b, G (a + b) = G a + G b := fun a b => by simp only [G, map_add]
   change F q = G q
   induction q using TensorProduct.induction_on with
   | zero =>
       calc
-        F 0 = 0 := F.map_zero
-        _ = G 0 := (G.map_zero).symm
+        F 0 = 0 := hF0
+        _ = G 0 := hG0.symm
   | tmul s t =>
       induction t using TensorProduct.induction_on with
       | zero =>
           rw [TensorProduct.tmul_zero]
           calc
-            F 0 = 0 := F.map_zero
-            _ = G 0 := (G.map_zero).symm
+            F 0 = 0 := hF0
+            _ = G 0 := hG0.symm
       | tmul x z =>
           induction z using TensorProduct.induction_on with
           | zero =>
               rw [TensorProduct.tmul_zero, TensorProduct.tmul_zero]
               calc
-                F 0 = 0 := F.map_zero
-                _ = G 0 := (G.map_zero).symm
+                F 0 = 0 := hF0
+                _ = G 0 := hG0.symm
           | tmul p y =>
-              dsimp only [F, G, AlgHom.comp_apply]
+              dsimp only [F, G]
               change (Algebra.TensorProduct.map
                     (splitTorusBaseChangeEquiv k S r).toAlgEquiv.toAlgHom
                     (Algebra.TensorProduct.map
@@ -468,25 +492,25 @@ theorem torusPolyTorusBaseChangeEquiv_eq_map_triple (r : ℕ)
               calc
                 F (s ⊗ₜ[k] (x ⊗ₜ[k] p) + s ⊗ₜ[k] (x ⊗ₜ[k] q))
                     = F (s ⊗ₜ[k] (x ⊗ₜ[k] p)) + F (s ⊗ₜ[k] (x ⊗ₜ[k] q)) :=
-                  F.map_add _ _
+                  hFadd _ _
                 _ = G (s ⊗ₜ[k] (x ⊗ₜ[k] p)) + G (s ⊗ₜ[k] (x ⊗ₜ[k] q)) :=
                   congrArg₂ HAdd.hAdd hp hq
                 _ = G (s ⊗ₜ[k] (x ⊗ₜ[k] p) + s ⊗ₜ[k] (x ⊗ₜ[k] q)) :=
-                  (G.map_add _ _).symm
+                  (hGadd _ _).symm
       | add p q hp hq =>
           rw [TensorProduct.tmul_add]
           calc
             F (s ⊗ₜ[k] p + s ⊗ₜ[k] q) = F (s ⊗ₜ[k] p) + F (s ⊗ₜ[k] q) :=
-              F.map_add _ _
+              hFadd _ _
             _ = G (s ⊗ₜ[k] p) + G (s ⊗ₜ[k] q) :=
               congrArg₂ HAdd.hAdd hp hq
             _ = G (s ⊗ₜ[k] p + s ⊗ₜ[k] q) :=
-              (G.map_add _ _).symm
+              (hGadd _ _).symm
   | add p q hp hq =>
       calc
-        F (p + q) = F p + F q := F.map_add _ _
+        F (p + q) = F p + F q := hFadd _ _
         _ = G p + G q := congrArg₂ HAdd.hAdd hp hq
-        _ = G (p + q) := (G.map_add _ _).symm
+        _ = G (p + q) := (hGadd _ _).symm
 
 /-- The inverse factor of the base-changed torus embedding is the scalar
 extension of the original inverse factor, followed by the split-torus
@@ -566,6 +590,8 @@ theorem duplicateTorusFactor_tmul (r : ℕ) (x : (splitTorus k r).Coord)
     duplicateTorusFactor k r (x ⊗ₜ[k] (p ⊗ₜ[k] y)) = (x * y) ⊗ₜ[k] p := by
   simp [duplicateTorusFactor, Algebra.TensorProduct.tmul_mul_tmul]
 
+-- Mathlib Dec 2026: instance search on polynomial rings needs Mathlib default transparency.
+set_option backward.isDefEq.respectTransparency true in
 /-- Collapsing the repeated torus factor commutes with scalar extension. -/
 theorem duplicateTorusFactor_baseChange (r : ℕ)
     (q : (splitTorus k r).Coord ⊗[k]
@@ -574,55 +600,66 @@ theorem duplicateTorusFactor_baseChange (r : ℕ)
       (torusPolyTorusBaseChangeEquiv k S r ((1 : S) ⊗ₜ[k] q))
       = torusPolyBaseChangeEquiv k S r ((1 : S) ⊗ₜ[k]
         (duplicateTorusFactor k r q)) := by
-  let F := (duplicateTorusFactor S r).comp (torusPolyTorusBaseChangeEquiv k S r).toAlgHom
-  let G := (torusPolyBaseChangeEquiv k S r).toAlgHom.comp
-    (Algebra.TensorProduct.map (AlgHom.id S S) (duplicateTorusFactor k r))
+  -- Mathlib Dec 2026: the composites are taken as functions (see above).
+  let F := fun q => duplicateTorusFactor S r (torusPolyTorusBaseChangeEquiv k S r q)
+  have hF0 : F 0 = 0 := by simp only [F]; repeat erw [map_zero]
+  have hFadd : ∀ a b, F (a + b) = F a + F b := fun a b => by simp only [F]; repeat erw [map_add]
+  let G : S ⊗[k] ((splitTorus k r).Coord ⊗[k] (Polynomial k ⊗[k] (splitTorus k r).Coord)) →
+      (splitTorus S r).Coord ⊗[S] Polynomial S := fun q => torusPolyBaseChangeEquiv k S r
+    (Algebra.TensorProduct.map (AlgHom.id S S) (duplicateTorusFactor k r) q)
+  have hG0 : G 0 = 0 := by
+    simp only [G]; repeat erw [map_zero]
+    rfl
+  have hGadd : ∀ a b, G (a + b) = G a + G b := fun a b => by
+    simp only [G]; repeat erw [map_add]
+    rfl
   change F ((1 : S) ⊗ₜ[k] q) = G ((1 : S) ⊗ₜ[k] q)
   induction q using TensorProduct.induction_on with
   | zero =>
       rw [TensorProduct.tmul_zero]
       calc
-        F 0 = 0 := F.map_zero
-        _ = G 0 := (G.map_zero).symm
+        F 0 = 0 := hF0
+        _ = G 0 := hG0.symm
   | tmul x t =>
       induction t using TensorProduct.induction_on with
       | zero =>
           rw [TensorProduct.tmul_zero, TensorProduct.tmul_zero]
           calc
-            F 0 = 0 := F.map_zero
-            _ = G 0 := (G.map_zero).symm
+        F 0 = 0 := hF0
+        _ = G 0 := hG0.symm
       | tmul p y =>
-          dsimp only [F, G, AlgHom.comp_apply]
+          dsimp only [F, G]
           rw [Algebra.TensorProduct.map_tmul, AlgHom.id_apply]
           change duplicateTorusFactor S r
               (torusPolyTorusBaseChangeEquiv k S r
                 ((1 : S) ⊗ₜ[k] (x ⊗ₜ[k] (p ⊗ₜ[k] y))))
             = torusPolyBaseChangeEquiv k S r
               ((1 : S) ⊗ₜ[k] (duplicateTorusFactor k r (x ⊗ₜ[k] (p ⊗ₜ[k] y))))
-          rw [torusPolyTorusBaseChangeEquiv_tmul, polyTorusBaseChangeEquiv_tmul,
+          erw [torusPolyTorusBaseChangeEquiv_tmul, polyTorusBaseChangeEquiv_tmul,
             duplicateTorusFactor_tmul, duplicateTorusFactor_tmul,
             torusPolyBaseChangeEquiv_tmul]
-          rw [← map_mul, Algebra.TensorProduct.tmul_mul_tmul]
+          erw [← map_mul, Algebra.TensorProduct.tmul_mul_tmul]
           simp only [one_mul]
+          rfl
       | add p q hp hq =>
           rw [TensorProduct.tmul_add, TensorProduct.tmul_add]
           calc
             F (1 ⊗ₜ[k] (x ⊗ₜ[k] p) + 1 ⊗ₜ[k] (x ⊗ₜ[k] q))
                 = F (1 ⊗ₜ[k] (x ⊗ₜ[k] p)) + F (1 ⊗ₜ[k] (x ⊗ₜ[k] q)) :=
-              F.map_add _ _
+              hFadd _ _
             _ = G (1 ⊗ₜ[k] (x ⊗ₜ[k] p)) + G (1 ⊗ₜ[k] (x ⊗ₜ[k] q)) := by
-              rw [hp, hq]
+              erw [hp, hq]
             _ = G (1 ⊗ₜ[k] (x ⊗ₜ[k] p) + 1 ⊗ₜ[k] (x ⊗ₜ[k] q)) :=
-              (G.map_add _ _).symm
+              (hGadd _ _).symm
   | add p q hp hq =>
-      rw [TensorProduct.tmul_add]
+      erw [TensorProduct.tmul_add]
       calc
         F (1 ⊗ₜ[k] p + 1 ⊗ₜ[k] q) = F (1 ⊗ₜ[k] p) + F (1 ⊗ₜ[k] q) :=
-          F.map_add _ _
+          hFadd _ _
         _ = G (1 ⊗ₜ[k] p) + G (1 ⊗ₜ[k] q) := by
-          rw [hp, hq]
+          erw [hp, hq]
         _ = G (1 ⊗ₜ[k] p + 1 ⊗ₜ[k] q) :=
-          (G.map_add _ _).symm
+          (hGadd _ _).symm
 
 set_option maxHeartbeats 5000000 in
 set_option synthInstance.maxHeartbeats 1000000 in
