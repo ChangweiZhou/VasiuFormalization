@@ -93,7 +93,7 @@ theorem intValuation_smul_apply (σ : K ≃ₐ[E] K) (w : HeightOneSpectrum (�
     (σ • w).intValuation (σ • r) = w.intValuation r := by
   rcases eq_or_ne r 0 with rfl | hr
   · rw [smul_zero, Valuation.map_zero, Valuation.map_zero]
-  · have hσr : σ • r ≠ 0 := fun h0 => hr (by rw [← inv_smul_smul σ r, h0, smul_zero])
+  · have hσr : σ • r ≠ 0 := fun h0 => hr (by rw [← inv_smul_smul σ r, h0]; exact smul_zero (A := 𝓞 K) σ⁻¹)
     apply le_antisymm
     · obtain ⟨n, hn⟩ : ∃ n : ℕ, w.intValuation r = WithZero.exp (-(n : ℤ)) := ⟨_, w.intValuation_if_neg hr⟩
       rw [hn, HeightOneSpectrum.intValuation_le_pow_iff_mem, smul_mem_smul_asIdeal_pow_iff,
@@ -192,9 +192,10 @@ theorem valued_transport (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)
       (hclosed.preimage (HeightOneSpectrum.adicCompletion.continuous_ofCompletion K w)) fun a => ?_
     -- Mathlib v4.31: the goal is stated through `ofCompletion`.
     erw [transport_coe]
-    rw [ Valued.valuedCompletion_apply, Valued.valuedCompletion_apply, ← WithVal.apply_ofVal, ← WithVal.apply_ofVal,
+    rw [HeightOneSpectrum.adicCompletion.valued_ofCompletion_apply,
+      HeightOneSpectrum.adicCompletion.valued_ofCompletion_apply,
+      Valued.valuedCompletion_apply, Valued.valuedCompletion_apply, ← WithVal.apply_ofVal, ← WithVal.apply_ofVal,
       WithVal.congr_apply, WithVal.ofVal_toVal, AlgEquiv.coe_ringEquiv, valuation_apply_of_smul_eq h]
-    exact Iff.rfl -- PORT: closing `rfl` needs default transparency on v4.28
   rcases eq_or_ne x 0 with rfl | hx
   · rw [map_zero, Valuation.map_zero, Valuation.map_zero]
   · have h0 : Valued.v x ≠ 0 := (Valuation.ne_zero_iff _).2 hx
