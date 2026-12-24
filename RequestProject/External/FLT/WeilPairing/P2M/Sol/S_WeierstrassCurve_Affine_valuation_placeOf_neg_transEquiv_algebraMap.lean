@@ -15,6 +15,10 @@ import RequestProject.External.FLT.WeilPairing.Theorems.Thm_WeierstrassCurve_Aff
 import RequestProject.External.FLT.WeilPairing.Theorems.Thm_WeierstrassCurve_Affine_FunctionField_eq_valuationSubring_of_X_not_mem
 import RequestProject.External.FLT.P2MUtil
 import RequestProject.External.FLT.WeilPairing.Compat
+
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
 namespace P2MW.S_WeierstrassCurve_Affine_valuation_placeOf_neg_transEquiv_algebraMap
 
 open scoped WithZero Polynomial.Bivariate
@@ -52,7 +56,7 @@ theorem eq_of_valuationSubring_eq_aux' (v w : Valuation L ℤᵐ⁰)
       rw [← WithZero.exp_log hvρ0, WithZero.exp_inj]
       omega
     rw [← hρ]
-    exact (heq.val_eq.mp hvρ).symm
+    exact (heq.eq_iff.mp hvρ).symm
   ext x
   by_cases hx : x = 0
   · simp [hx]
@@ -61,7 +65,7 @@ theorem eq_of_valuationSubring_eq_aux' (v w : Valuation L ℤᵐ⁰)
   have hvx : v x = v (π ^ (-k)) := by
     rw [map_zpow₀, hπ, ← WithZero.exp_zsmul, smul_eq_mul, mul_neg, mul_one, neg_neg, hk,
       WithZero.exp_log hvx0]
-  have hwx : w x = w (π ^ (-k)) := heq.val_eq.mp hvx
+  have hwx : w x = w (π ^ (-k)) := heq.eq_iff.mp hvx
   rw [hwx, map_zpow₀, hwπ, hvx, map_zpow₀, hπ]
 
 end Valuation

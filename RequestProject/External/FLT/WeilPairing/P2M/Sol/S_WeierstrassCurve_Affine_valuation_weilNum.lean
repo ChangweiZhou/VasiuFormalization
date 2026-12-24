@@ -18,6 +18,10 @@ import RequestProject.External.FLT.WeilPairing.Theorems.Thm_WeierstrassCurve_sum
 import RequestProject.External.FLT.WeilPairing.Theorems.Thm_WeierstrassCurve_Affine_fibSet_finite
 import RequestProject.External.FLT.P2MUtil
 import RequestProject.External.FLT.WeilPairing.Compat
+
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
 namespace P2MW.S_WeierstrassCurve_Affine_valuation_weilNum
 
 open WeierstrassCurve WeierstrassCurve.Affine IsDedekindDomain IsDedekindDomain.HeightOneSpectrum WithZero
@@ -117,7 +121,7 @@ theorem intValuation_of_span_eq_prod (s : Finset (W⁄K).Point) {r : (W⁄K).Coo
     have hsplit := Finset.prod_eq_mul_prod_sdiff_singleton_of_mem hmem (fun P => placeIdeal W K P)
     have hmem1 : r ∈ v.asIdeal ^ 1 := by
       rw [pow_one, ← Ideal.span_singleton_le_iff_mem, hr, hsplit, hv, ← placeIdeal_of_ne_zero W K hP₁]
-      exact Ideal.mul_le_right
+      exact Ideal.mul_le_left
     have hnot2 : r ∉ v.asIdeal ^ 2 := by
       intro h2
       rw [← Ideal.dvd_span_singleton, hr, hsplit, placeIdeal_of_ne_zero W K hP₁, ← hv, sq] at h2
