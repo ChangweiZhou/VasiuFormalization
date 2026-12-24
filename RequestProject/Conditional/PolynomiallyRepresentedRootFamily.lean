@@ -66,7 +66,7 @@ theorem coordinatePolynomial_eq_universalPolynomial
   ext i j
   simp [BoundedMatrixPolynomialFamily.universalPolynomial, toBoundedMatrixPolynomialFamily]
   rename_i k
-  simp [Matrix.sum_apply, Matrix.smul_apply, Matrix.map_apply]
+  -- Mathlib Dec 2026: the first `simp` already reaches the coefficient sum.
   by_cases hdeg : k < p
   · rw [Finset.sum_eq_single ⟨k, hdeg⟩]
     · simp
