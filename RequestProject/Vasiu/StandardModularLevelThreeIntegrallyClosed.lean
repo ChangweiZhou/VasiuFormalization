@@ -3,6 +3,10 @@ import RequestProject.Vasiu.StandardModularCyclotomicOrderIntegrallyClosed
 import RequestProject.Vasiu.StandardModularIntegralLevelThreeProduction
 import RequestProject.Concrete.AffineNormalization
 
+-- Mathlib v4.34: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-!
 # The integral fine level-three model is normal, hence its own normalization
 
