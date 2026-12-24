@@ -75,7 +75,8 @@ def AlgEquiv.piCongrFiberwise {α : Type*} {β : Type*} {R : Type*} {γ₁ : α 
   __ := Equiv.piCongrFiberwise fun _ => (e _).toEquiv
   map_add' _ _ := by funext b; simp [← Pi.add_def]
   map_mul' _ _ := by funext b; simp [← Pi.mul_def]
-  commutes' r := by funext b; simp [← (e b).commutes' r, Pi.algebraMap_def]
+  -- Mathlib Dec 2026: `AlgEquiv` asks for `map_smul'` in place of `commutes'`.
+  map_smul' r x := by funext b; exact map_smul (e b) r (fun a : { x : α // f x = b } => x a.1)
 
 section
 open scoped TensorProduct
@@ -568,8 +569,11 @@ open WithZeroMulInt Valued in
 noncomputable local instance :
     Valuation.RankOne (Valued.v : Valuation (adicCompletion K v) ℤᵐ⁰) where
   -- PORT: v4.28 `Valuation.RankOne` has a `hom : Γ₀ →*₀ ℝ≥0` field on `ℤᵐ⁰` itself.
-  hom := toNNReal (by norm_num : (2 : NNReal) ≠ 0)
-  strictMono' := toNNReal_strictMono (by norm_num)
+  -- Mathlib Dec 2026: the map to `ℝ≥0` is defined on the value group; it is `toNNReal 2` after
+  -- the inclusion of the value group, so the induced norm is unchanged.
+  hom' := (toNNReal (by norm_num : (2 : NNReal) ≠ 0)).comp MonoidWithZeroHom.ValueGroup₀.embedding
+  strictMono' := (toNNReal_strictMono (by norm_num)).comp
+    MonoidWithZeroHom.ValueGroup₀.embedding_strictMono
   exists_val_nontrivial := by
     obtain ⟨x, hx1, hx2⟩ := Submodule.exists_mem_ne_zero_of_ne_bot v.ne_bot
     use algebraMap A K x

@@ -85,8 +85,11 @@ open WithZeroMulInt in
 -- `Def_DedekindDomain_Completion_BaseChange`.
 noncomputable local instance rankOne_adicCompletion :
     Valuation.RankOne (Valued.v : Valuation (v.adicCompletion K) (WithZero (Multiplicative ℤ))) where
-  hom := toNNReal (by norm_num : (2 : NNReal) ≠ 0)
-  strictMono' := toNNReal_strictMono (by norm_num)
+  -- Mathlib Dec 2026: the map to `ℝ≥0` is defined on the value group; it is `toNNReal 2` after
+  -- the inclusion of the value group, so the induced norm is unchanged.
+  hom' := (toNNReal (by norm_num : (2 : NNReal) ≠ 0)).comp MonoidWithZeroHom.ValueGroup₀.embedding
+  strictMono' := (toNNReal_strictMono (by norm_num)).comp
+    MonoidWithZeroHom.ValueGroup₀.embedding_strictMono
   exists_val_nontrivial := by
     obtain ⟨x, hx1, hx2⟩ := Submodule.exists_mem_ne_zero_of_ne_bot v.ne_bot
     use algebraMap R K x
