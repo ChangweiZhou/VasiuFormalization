@@ -65,7 +65,12 @@ scoped instance : Algebra S (B ⊗[R] S) where
 
 def Algebra.TensorProduct.comm : A ⊗[R] B ≃ₐ[A] B ⊗[R] A where
   __ := _root_.Algebra.TensorProduct.comm R A B
-  commutes' _ := rfl
+  -- Mathlib Dec 2026: `AlgEquiv` asks for `map_smul'` in place of `commutes'`.
+  map_smul' a x := by
+    induction x using TensorProduct.induction_on with
+    | zero => simp
+    | tmul x y => simp [smul_def, TensorProduct.smul_tmul']
+    | add x y hx hy => simp_all [smul_add]
 
 variable {A B} in
 @[simp] lemma Algebra.TensorProduct.comm_apply_tmul (a : A) (b : B) :
@@ -163,6 +168,12 @@ noncomputable def AlgebraMap.baseChange (R : Type*) [CommRing R]
     (φ : B →ₐ[R] C) : B ⊗[R] A →ₐ[A] C ⊗[R] A where
   __ := Algebra.TensorProduct.map φ (.id R A)
   commutes' a := by simp
+  -- Mathlib Dec 2026: `AlgHom` has a `map_smul'` field; the spread one is over `R`.
+  map_smul' a x := by
+    induction x using TensorProduct.induction_on with
+    | zero => simp
+    | tmul x y => simp [smul_def, TensorProduct.smul_tmul']
+    | add x y hx hy => simp_all [smul_add]
 
 def Algebra.TensorProduct.basis {R : Type*} (A : Type*) {M : Type*} {ι : Type*}
     [CommSemiring R] [CommSemiring A] [Algebra R A] [AddCommMonoid M] [Module R M]
