@@ -159,11 +159,11 @@ theorem awayIndependentRationalPositiveLimitMap_equivariant
 theorem awayIndependentRationalPositiveAction_fullEquivariant
     (d : ℕ) (hd : 0 < d) (hdp : Nat.Coprime d p) :
     ICMGeometry.genericFibreMap
-      (awayOriginalRepresentedLimitAction p hp hp5 (awayOriginalPositiveDegreePoint p hp d hd)).hom.left
-      (awayOriginalRepresentedLimitAction p hp hp5 (awayOriginalPositiveDegreePoint p hp d hd)).hom.w ≫
+      (awayOriginalRepresentedLimitAction p hp hp5 (awayOriginalPositiveDegreePoint p hp d hd)).asIso.hom.left
+      (awayOriginalRepresentedLimitAction p hp hp5 (awayOriginalPositiveDegreePoint p hp d hd)).asIso.hom.w ≫
       (awayOriginalFullIndependentGenericIso p hp hp5).hom =
     (awayOriginalFullIndependentGenericIso p hp hp5).hom ≫
-      (awayIndependentRationalPositiveLimitAut p hp hp5 d hd hdp).hom.left := by
+      (awayIndependentRationalPositiveLimitAut p hp hp5 d hd hdp).asIso.hom.left := by
   simpa only [awayOriginalRepresentedLimitAction_positiveDegree_hom p hp hp5 d hd hdp,
     awayIndependentRationalPositiveLimitAut_hom] using
     awayIndependentRationalPositiveLimitMap_equivariant p hp hp5 d hd hdp

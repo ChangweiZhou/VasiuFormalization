@@ -79,7 +79,7 @@ local instance residualCoreFinite : Finite (U.toSubgroup ⧸ D.subgroup) := D.qu
 @[reassoc] theorem awayOriginalCompactOpenResidualAction_projection (g : U.toSubgroup) :
     awayCompactOpenOriginalLimitQuotientMap p hp hp5 D.ambient D.ambient_le ≫
       (awayOriginalCompactOpenResidualAction p hp hp5 U D (QuotientGroup.mk g)).toHom =
-    (awayOriginalRepresentedLimitAction p hp hp5 g.val).hom.left ≫
+    (awayOriginalRepresentedLimitAction p hp hp5 g.val).asIso.hom.left ≫
       awayCompactOpenOriginalLimitQuotientMap p hp hp5 D.ambient D.ambient_le :=
   normalQuotientResidualAction_projection
     ((awayOriginalRepresentedLimitAction p hp hp5).comp U.toSubgroup.subtype)
