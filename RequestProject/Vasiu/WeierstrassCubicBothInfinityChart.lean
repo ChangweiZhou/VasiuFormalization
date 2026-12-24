@@ -54,6 +54,12 @@ private instance bothInfinityPairRing_commRing : CommRing (BothInfinityPairRing 
 -- exponentially with the depth; this keeps the next level's monoid one projection from `CommRing`.
 private instance (priority := high) bothInfinityPairRing_commMonoid : CommMonoid (BothInfinityPairRing W) :=
   @CommRing.toCommMonoid _ (bothInfinityPairRing_commRing W)
+private instance (priority := high) bothInfinityPairRing_ring : Ring (BothInfinityPairRing W) :=
+  @CommRing.toRing _ (bothInfinityPairRing_commRing W)
+private instance (priority := high) bothInfinityPairRing_commSemiring : CommSemiring (BothInfinityPairRing W) :=
+  @CommRing.toCommSemiring _ (bothInfinityPairRing_commRing W)
+private instance (priority := high) bothInfinityPairRing_semiring : Semiring (BothInfinityPairRing W) :=
+  @CommSemiring.toSemiring _ (bothInfinityPairRing_commSemiring W)
 
 private instance bothInfinityPairRing_algebra : Algebra A (BothInfinityPairRing W) :=
   Algebra.TensorProduct.instAlgebra
@@ -96,6 +102,12 @@ private instance bothInfinityARing_commRing : CommRing (BothInfinityARing W) :=
 -- exponentially with the depth; this keeps the next level's monoid one projection from `CommRing`.
 private instance (priority := high) bothInfinityARing_commMonoid : CommMonoid (BothInfinityARing W) :=
   @CommRing.toCommMonoid _ (bothInfinityARing_commRing W)
+private instance (priority := high) bothInfinityARing_ring : Ring (BothInfinityARing W) :=
+  @CommRing.toRing _ (bothInfinityARing_commRing W)
+private instance (priority := high) bothInfinityARing_commSemiring : CommSemiring (BothInfinityARing W) :=
+  @CommRing.toCommSemiring _ (bothInfinityARing_commRing W)
+private instance (priority := high) bothInfinityARing_semiring : Semiring (BothInfinityARing W) :=
+  @CommSemiring.toSemiring _ (bothInfinityARing_commSemiring W)
 
 def bothInfinityABase : A →+* BothInfinityARing W :=
   (algebraMap (BothInfinityPairRing W) (BothInfinityARing W)).comp
@@ -125,6 +137,12 @@ private instance bothInfinityDRing_commRing : CommRing (BothInfinityDRing W) :=
 -- exponentially with the depth; this keeps the next level's monoid one projection from `CommRing`.
 private instance (priority := high) bothInfinityDRing_commMonoid : CommMonoid (BothInfinityDRing W) :=
   @CommRing.toCommMonoid _ (bothInfinityDRing_commRing W)
+private instance (priority := high) bothInfinityDRing_ring : Ring (BothInfinityDRing W) :=
+  @CommRing.toRing _ (bothInfinityDRing_commRing W)
+private instance (priority := high) bothInfinityDRing_commSemiring : CommSemiring (BothInfinityDRing W) :=
+  @CommRing.toCommSemiring _ (bothInfinityDRing_commRing W)
+private instance (priority := high) bothInfinityDRing_semiring : Semiring (BothInfinityDRing W) :=
+  @CommSemiring.toSemiring _ (bothInfinityDRing_commSemiring W)
 
 def bothInfinityDBase : A →+* BothInfinityDRing W :=
   (algebraMap (BothInfinityARing W) (BothInfinityDRing W)).comp (bothInfinityABase W)
@@ -215,6 +233,12 @@ private instance bothInfinityRing_commRing : CommRing (BothInfinityRing W) :=
 -- exponentially with the depth; this keeps the next level's monoid one projection from `CommRing`.
 private instance (priority := high) bothInfinityRing_commMonoid : CommMonoid (BothInfinityRing W) :=
   @CommRing.toCommMonoid _ (bothInfinityRing_commRing W)
+private instance (priority := high) bothInfinityRing_ring : Ring (BothInfinityRing W) :=
+  @CommRing.toRing _ (bothInfinityRing_commRing W)
+private instance (priority := high) bothInfinityRing_commSemiring : CommSemiring (BothInfinityRing W) :=
+  @CommRing.toCommSemiring _ (bothInfinityRing_commRing W)
+private instance (priority := high) bothInfinityRing_semiring : Semiring (BothInfinityRing W) :=
+  @CommSemiring.toSemiring _ (bothInfinityRing_commSemiring W)
 
 def bothInfinityBaseMap : A →+* BothInfinityRing W :=
   (algebraMap (BothInfinityDRing W) (BothInfinityRing W)).comp (bothInfinityDBase W)

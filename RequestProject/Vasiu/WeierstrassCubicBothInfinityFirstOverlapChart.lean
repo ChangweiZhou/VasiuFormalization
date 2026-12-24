@@ -40,6 +40,12 @@ instance bothInfinityFirstAffineRing_commRing : CommRing (BothInfinityFirstAffin
 -- exponentially with the depth; this keeps the next level's monoid one projection from `CommRing`.
 instance (priority := high) bothInfinityFirstAffineRing_commMonoid : CommMonoid (BothInfinityFirstAffineRing W) :=
   @CommRing.toCommMonoid _ (bothInfinityFirstAffineRing_commRing W)
+instance (priority := high) bothInfinityFirstAffineRing_ring : Ring (BothInfinityFirstAffineRing W) :=
+  @CommRing.toRing _ (bothInfinityFirstAffineRing_commRing W)
+instance (priority := high) bothInfinityFirstAffineRing_commSemiring : CommSemiring (BothInfinityFirstAffineRing W) :=
+  @CommRing.toCommSemiring _ (bothInfinityFirstAffineRing_commRing W)
+instance (priority := high) bothInfinityFirstAffineRing_semiring : Semiring (BothInfinityFirstAffineRing W) :=
+  @CommSemiring.toSemiring _ (bothInfinityFirstAffineRing_commSemiring W)
 
 def bothInfinityFirstAffineMap : BothInfinityRing W →+* BothInfinityFirstAffineRing W :=
   algebraMap _ _

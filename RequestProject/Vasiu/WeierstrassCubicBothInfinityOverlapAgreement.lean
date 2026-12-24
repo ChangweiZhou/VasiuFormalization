@@ -24,6 +24,31 @@ def bothInfinitySecondE : BothInfinitySecondAffineRing W :=
 abbrev BothInfinitySecondVRing := Localization.Away (bothInfinitySecondV W)
 abbrev BothInfinitySecondERing := Localization.Away (bothInfinitySecondE W)
 
+-- Dec 2 Mathlib: `CommRing` and `CommMonoid` read off one instance, so the kernel does not
+-- compare two copies of the nested-localization monoid structure.
+instance bothInfinitySecondVRing_commRing : CommRing (BothInfinitySecondVRing W) :=
+  @OreLocalization.instCommRing (BothInfinitySecondAffineRing W) (bothInfinitySecondAffineRing_commRing W)
+    (Submonoid.powers (bothInfinitySecondV W)) (OreLocalization.oreSetComm _)
+instance (priority := high) bothInfinitySecondVRing_commMonoid : CommMonoid (BothInfinitySecondVRing W) :=
+  @CommRing.toCommMonoid _ (bothInfinitySecondVRing_commRing W)
+instance (priority := high) bothInfinitySecondVRing_ring : Ring (BothInfinitySecondVRing W) :=
+  @CommRing.toRing _ (bothInfinitySecondVRing_commRing W)
+instance (priority := high) bothInfinitySecondVRing_commSemiring : CommSemiring (BothInfinitySecondVRing W) :=
+  @CommRing.toCommSemiring _ (bothInfinitySecondVRing_commRing W)
+instance (priority := high) bothInfinitySecondVRing_semiring : Semiring (BothInfinitySecondVRing W) :=
+  @CommSemiring.toSemiring _ (bothInfinitySecondVRing_commSemiring W)
+instance bothInfinitySecondERing_commRing : CommRing (BothInfinitySecondERing W) :=
+  @OreLocalization.instCommRing (BothInfinitySecondAffineRing W) (bothInfinitySecondAffineRing_commRing W)
+    (Submonoid.powers (bothInfinitySecondE W)) (OreLocalization.oreSetComm _)
+instance (priority := high) bothInfinitySecondERing_commMonoid : CommMonoid (BothInfinitySecondERing W) :=
+  @CommRing.toCommMonoid _ (bothInfinitySecondERing_commRing W)
+instance (priority := high) bothInfinitySecondERing_ring : Ring (BothInfinitySecondERing W) :=
+  @CommRing.toRing _ (bothInfinitySecondERing_commRing W)
+instance (priority := high) bothInfinitySecondERing_commSemiring : CommSemiring (BothInfinitySecondERing W) :=
+  @CommRing.toCommSemiring _ (bothInfinitySecondERing_commRing W)
+instance (priority := high) bothInfinitySecondERing_semiring : Semiring (BothInfinitySecondERing W) :=
+  @CommSemiring.toSemiring _ (bothInfinitySecondERing_commSemiring W)
+
 -- Mathlib v4.34: the private `CommRing` shortcut instance `bothInfinitySecondVRing_commRing` on this abbreviation never
 -- finishes elaborating; the instance is found through `Localization.Away` directly.
 

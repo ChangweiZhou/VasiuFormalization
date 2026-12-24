@@ -150,14 +150,21 @@ def bothInfinitySecondZ : BothInfinityRing W :=
 
 abbrev BothInfinitySecondAffineRing := Localization.Away (bothInfinitySecondZ W)
 
-private instance bothInfinitySecondAffineRing_commRing : CommRing (BothInfinitySecondAffineRing W) :=
+-- Dec 2 Mathlib: public, so the agreement file can build its rings over the same instance (was private).
+instance bothInfinitySecondAffineRing_commRing : CommRing (BothInfinitySecondAffineRing W) :=
   inferInstanceAs (CommRing (Localization.Away (bothInfinitySecondZ W)))
 
 -- Dec 2 Mathlib: without this, `Localization.Away` over this ring takes its `CommMonoid` from
 -- `OreLocalization.instCommMonoid` at every nesting level, and the kernel's instance check grows
 -- exponentially with the depth; this keeps the next level's monoid one projection from `CommRing`.
-private instance (priority := high) bothInfinitySecondAffineRing_commMonoid : CommMonoid (BothInfinitySecondAffineRing W) :=
+instance (priority := high) bothInfinitySecondAffineRing_commMonoid : CommMonoid (BothInfinitySecondAffineRing W) :=
   @CommRing.toCommMonoid _ (bothInfinitySecondAffineRing_commRing W)
+instance (priority := high) bothInfinitySecondAffineRing_ring : Ring (BothInfinitySecondAffineRing W) :=
+  @CommRing.toRing _ (bothInfinitySecondAffineRing_commRing W)
+instance (priority := high) bothInfinitySecondAffineRing_commSemiring : CommSemiring (BothInfinitySecondAffineRing W) :=
+  @CommRing.toCommSemiring _ (bothInfinitySecondAffineRing_commRing W)
+instance (priority := high) bothInfinitySecondAffineRing_semiring : Semiring (BothInfinitySecondAffineRing W) :=
+  @CommSemiring.toSemiring _ (bothInfinitySecondAffineRing_commSemiring W)
 
 def bothInfinitySecondAffineMap : BothInfinityRing W →+* BothInfinitySecondAffineRing W :=
   algebraMap _ _
