@@ -389,6 +389,7 @@ theorem firstAxis_secondCharacter :
             (1 : O)))) = 1
   rw [splitTorusFirstProj_tmul]
   simp
+  all_goals first | exact map_one (splitTorusOneEquiv O).symm | skip
 
 @[simp]
 theorem oneAxisDiagonal_entry (i j : Fin 2) :
@@ -938,6 +939,13 @@ theorem firstAxis_neg_secondCharacter :
   change (LaurentPolynomial.T 0 : LaurentPolynomial O) ⊗ₜ[O] (1 : O) = 1
   rw [LaurentPolynomial.T_zero, Algebra.TensorProduct.one_def]
 
+/-- Mathlib Dec 2026 helper (clean instances for `exact`). -/
+theorem firstAxis_antipodeMap_zero :
+    firstAxis p hp ((TensorProduct.AlgebraTensorModule.map (HopfAlgebraStruct.antipode O)
+      (TensorProduct.AlgebraTensorModule.map (HopfAlgebraStruct.antipode O) LinearMap.id))
+        (0 : (splitTorus O 2).Coord)) = 0 := by
+  rw [map_zero, map_zero]
+
 @[simp]
 theorem inverseOneAxisDiagonal_entry (i j : Fin 2) :
     AffineGroupHopf.inverseSchemeHom (oneAxisDiagonal p hp)
@@ -957,8 +965,7 @@ theorem inverseOneAxisDiagonal_entry (i j : Fin 2) :
   · rw [GL2SplitReductive.torusCharacter_antipode]
     exact firstAxis_neg_secondCharacter p hp
   · try simp
-    all_goals (repeat erw [map_zero])
-    all_goals try rfl
+    all_goals first | exact firstAxis_antipodeMap_zero p hp | skip
 
 theorem multiplyThreeMaps_entry_oneAxis
     (f : GeneralLinearCoordinate.Coordinate (Fin 2) O →ₐ[O] TC)
@@ -1031,6 +1038,13 @@ def upperWeightOne : Fin 1 → ℤ := unitWeight
 
 def lowerWeightOne : Fin 1 → ℤ := -unitWeight
 
+/-- Mathlib Dec 2026 helpers (clean instances for `exact`). -/
+theorem aevalTC_one (y : TC ⊗[O] Polynomial O) : Polynomial.aeval y (1 : Polynomial O) = 1 :=
+  map_one _
+
+theorem aevalTC_zero (y : TC ⊗[O] Polynomial O) : Polynomial.aeval y (0 : Polynomial O) = 0 :=
+  map_zero _
+
 theorem upperRootWeightMap_entry_oneAxis (i j : Fin 2) :
     AffineGroupHopf.rootWeightMap upperWeightOne
         (GL2SplitReductive.upperRoot (R := O))
@@ -1045,7 +1059,7 @@ theorem upperRootWeightMap_entry_oneAxis (i j : Fin 2) :
         (GeneralLinearCoordinate.entry (Fin 2) O i j)) = _
   rw [GL2SplitReductive.upperPullback_entry]
   fin_cases i <;> fin_cases j <;> simp <;>
-    first | exact map_one _ | exact map_zero _
+    first | exact aevalTC_one p hp _ | exact aevalTC_zero p hp _ | exact map_one _ | exact map_zero _
 
 theorem lowerRootWeightMap_entry_oneAxis (i j : Fin 2) :
     AffineGroupHopf.rootWeightMap lowerWeightOne
@@ -1061,7 +1075,7 @@ theorem lowerRootWeightMap_entry_oneAxis (i j : Fin 2) :
         (GeneralLinearCoordinate.entry (Fin 2) O i j)) = _
   rw [GL2SplitReductive.lowerPullback_entry]
   fin_cases i <;> fin_cases j <;> simp <;>
-    first | exact map_one _ | exact map_zero _
+    first | exact aevalTC_one p hp _ | exact aevalTC_zero p hp _ | exact map_one _ | exact map_zero _
 
 theorem oneAxis_upperRoot_weight :
     AffineGroupHopf.torusConjugationMap (oneAxisDiagonal p hp)
@@ -1200,6 +1214,9 @@ noncomputable def ratioLaurentAlgHom : LaurentPolynomial O →ₐ[O] TC2 :=
     ((Units.coeHom TC2).comp
       (zpowersHom TC2ˣ (ratioCharacterUnit p hp)))
 
+/-- Mathlib Dec 2026 helper: `1 • x = x` on the rank-two torus coordinates. -/
+theorem one_smul_TC2 (x : TC2) : (1 : O) • x = x := one_smul _ _
+
 @[simp]
 theorem ratioLaurentAlgHom_T_one :
     ratioLaurentAlgHom p hp (LaurentPolynomial.T 1) =
@@ -1207,6 +1224,7 @@ theorem ratioLaurentAlgHom_T_one :
   rw [LaurentPolynomial.T, ratioLaurentAlgHom,
     AddMonoidAlgebra.lift_single]
   simp [ratioCharacterUnit]
+  all_goals first | exact one_smul_TC2 p hp _ | exact (one_smul_TC2 p hp _).trans ((congrArg Units.val (zpow_neg_one _)).trans rfl) | exact one_smul _ _ | skip
 
 @[simp]
 theorem ratioLaurentAlgHom_T_neg_one :
@@ -1215,6 +1233,7 @@ theorem ratioLaurentAlgHom_T_neg_one :
   rw [LaurentPolynomial.T, ratioLaurentAlgHom,
     AddMonoidAlgebra.lift_single]
   simp [ratioCharacterUnit]
+  all_goals first | exact one_smul_TC2 p hp _ | exact (one_smul_TC2 p hp _).trans ((congrArg Units.val (zpow_neg_one _)).trans rfl) | exact one_smul _ _ | skip
 
 noncomputable def ratioAlgHom : TC →ₐ[O] TC2 :=
   (ratioLaurentAlgHom p hp).comp
@@ -1284,9 +1303,9 @@ theorem ratioOneAxisMatrixUnit_entry (i j : Fin 2) :
   fin_cases i <;> fin_cases j
   · simpa [oneAxisMatrix, upperWeightOne] using!
       ratioAlgHom_upperCharacter p hp
-  · simp [oneAxisMatrix]
-  · simp [oneAxisMatrix]
-  · simp [oneAxisMatrix]
+  · simp [oneAxisMatrix]; first | exact map_zero (ratioAlgHom p hp) | exact map_one (ratioAlgHom p hp) | skip
+  · simp [oneAxisMatrix]; first | exact map_zero (ratioAlgHom p hp) | exact map_one (ratioAlgHom p hp) | skip
+  · simp [oneAxisMatrix]; first | exact map_zero (ratioAlgHom p hp) | exact map_one (ratioAlgHom p hp) | skip
 
 theorem secondCharacter_mul_upperCharacter :
     torusCharacter O 2 GL2SplitReductive.secondWeight *
@@ -1298,6 +1317,9 @@ theorem secondCharacter_mul_upperCharacter :
   fin_cases i <;>
     simp [GL2SplitReductive.firstWeight, GL2SplitReductive.secondWeight,
       GL2SplitReductive.upperWeight]
+
+/-- Mathlib Dec 2026 helper (clean instances for `exact`). -/
+theorem zero_add_mul_one_TC2 (c : TC2) : 0 + c * 1 = c := by rw [zero_add, mul_one]
 
 theorem scalarSecond_mul_ratioOneAxis :
     scalarSecondMatrixUnit p hp * ratioOneAxisMatrixUnit p hp =
@@ -1311,7 +1333,10 @@ theorem scalarSecond_mul_ratioOneAxis :
     simp only [Matrix.mul_apply, Fin.sum_univ_two]
   all_goals simp [GL2SplitReductive.diagonalMatrixUnit,
     GL2SplitReductive.diagonalMatrix]
-  exact secondCharacter_mul_upperCharacter p hp
+  all_goals first | exact add_zero (0 : TC2) | exact zero_add_mul_one_TC2 p hp _ | skip
+  first
+    | exact secondCharacter_mul_upperCharacter p hp
+    | exact (add_zero _).trans (secondCharacter_mul_upperCharacter p hp)
 
 theorem scalarSecond_conjugate (X : GL2Adjoint.sl2 TC2) :
     GL2Adjoint.conjugate (scalarSecondMatrixUnit p hp) X = X := by
