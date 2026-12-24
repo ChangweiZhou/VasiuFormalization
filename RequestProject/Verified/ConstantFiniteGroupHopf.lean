@@ -419,7 +419,8 @@ def congrAlg (e : G ≃+ H) : Coord R H ≃ₐ[R] Coord R G where
     rw [e.symm_apply_apply]
   map_mul' _ _ := rfl
   map_add' _ _ := rfl
-  commutes' _ := rfl
+  -- Mathlib Dec 2026: algebra equivalences record scalar compatibility instead of `commutes'`.
+  map_smul' _ _ := rfl
 
 @[simp] theorem congrAlg_apply (e : G ≃+ H) (f : Coord R H) (g : G) :
     congrAlg (R := R) e f g = f (e g) := rfl
