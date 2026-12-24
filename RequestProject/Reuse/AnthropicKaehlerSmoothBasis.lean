@@ -32,7 +32,7 @@ noncomputable abbrev res {W' W : X.Opens} (i : W' ≤ W) (s : (Γ(f.kaehler, W) 
 
 lemma res_toSh {W' W : X.Opens} (i : W' ≤ W) (w : (f.kaehlerPresheaf.obj (op W) : Type u)) :
     res f i (f.kaehlerToSections W w) = f.kaehlerToSections W' (pmap f i w) := by
-  have hnat := (((PresheafOfModules.sheafificationAdjunction (𝟙 X.ringCatSheaf.val)).unit.app
+  have hnat := (((PresheafOfModules.sheafificationAdjunction (𝟙 X.ringCatSheaf.obj)).unit.app
     f.kaehlerPresheaf)).naturality (homOfLE i).op
   exact (congrArg (fun φ => φ.hom w) hnat).symm
 

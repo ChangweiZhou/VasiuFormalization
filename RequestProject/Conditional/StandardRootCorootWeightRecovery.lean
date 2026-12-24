@@ -50,7 +50,7 @@ attribute [instance] simpleRootFintype characterFintype basisIndexFintype
 /-- **Full-character candidate from all simple-coroot aggregate weights in
 corrected AE.3.**  Its only character index is `χ`; multiplicity labels occur
 solely inside each supplied rank-one aggregate. -/
-def fullCharacterSubmodule
+noncomputable def fullCharacterSubmodule
     (D : StandardRootCorootWeightRecoveryData R K M) (χ : D.Character) :
     Submodule R M :=
   ⨅ α, (D.rootData α).corootWeightSubmodule (D.pairing χ α)

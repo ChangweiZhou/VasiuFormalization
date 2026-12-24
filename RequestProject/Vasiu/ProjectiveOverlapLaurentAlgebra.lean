@@ -25,7 +25,7 @@ def overlapLaurentAlgEquiv (K : Type u) [Field K] :
     Γ(P1Proj K,U₀ K ⊓ U₁ K) ≃ₐ[K] LaurentPolynomial K := by
   letI := (p1Struct K).sectionsAlgebra (U₀ K ⊓ U₁ K)
   letI := (p1Struct K).sectionsAlgebra (U₀ K)
-  refine { secEquiv₀₁ K with commutes' := ?_ }
+  refine (AlgEquiv.ofCommutes (secEquiv₀₁ K) (?_))
   intro k
   have hn := congrArg (fun f => f.hom k)
     ((p1Struct K).constToPresheaf.naturality

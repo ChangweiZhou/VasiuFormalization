@@ -44,7 +44,7 @@ theorem exists_originalAffine_coefficientQuotient_sections_algEquiv
   have hs (r : R) := structuralAppLE_constants p (pullback.fst p g) U.1 O.1 hO r
   let Ealg : Γ(pullback p g,O.1) ≃ₐ[R]
       Γ(X,U.1) ⧸ I.map (algebraMap R Γ(X,U.1)) := by
-    refine { E with commutes' := ?_ }
+    refine (AlgEquiv.ofCommutes (E) (?_))
     intro r
     rw [← hs r]
     exact hE (algebraMap R Γ(X,U.1) r)

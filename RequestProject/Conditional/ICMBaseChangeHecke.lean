@@ -61,7 +61,7 @@ the projection to the original scheme.  This is the actual content of the transp
 @[reassoc (attr := simp)]
 theorem baseChangeAut_toHom_fst (g : S' ⟶ S) (f : M ⟶ S) (γ : AutOver f) :
     (baseChangeAut g f γ).toHom ≫ pullback.fst f g = pullback.fst f g ≫ γ.toHom := by
-  show ((Over.pullback g).map γ.hom).left ≫ pullback.fst f g = _
+  show ((Over.pullback g).map γ.asIso.hom).left ≫ pullback.fst f g = _
   simp [Over.pullback, AutOver.toHom]
 
 /-- The base change of an automorphism over the base is again an automorphism over the new
