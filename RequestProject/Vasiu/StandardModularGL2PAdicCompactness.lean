@@ -295,6 +295,7 @@ theorem integralLevel_isOpen :
               rationalPadicIntegralSet p)} by
         ext g
         exact mem_integralLevel_iff p g]
+  rw [Set.setOf_and]
   apply IsOpen.inter
   · change IsOpen
         {g : ModularCurveShimura.rationalGroup.Points ℚ_[p] |
@@ -476,6 +477,7 @@ def inversePairSet : Set (IntegralMatrix p × IntegralMatrix p) :=
   {z | z.1 * z.2 = 1 ∧ z.2 * z.1 = 1}
 
 theorem inversePairSet_isClosed : IsClosed (inversePairSet p) := by
+  rw [inversePairSet, Set.setOf_and]
   apply IsClosed.inter
   · exact isClosed_eq (continuous_fst.mul continuous_snd) continuous_const
   · exact isClosed_eq (continuous_snd.mul continuous_fst) continuous_const
