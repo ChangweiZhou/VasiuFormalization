@@ -91,10 +91,10 @@ theorem overlapEquiv_resRight (z : Away (P1Grading R) (Xc 1)) :
       simp only [RingHom.coe_comp, Function.comp_apply, chartToAway, Polynomial.coe_eval₂RingHom,
         Polynomial.eval₂_C, RingEquiv.toRingHom_eq_coe, RingEquiv.coe_toRingHom,
         resRight_cst, overlapEquiv_resLeft, chartEquiv_cst, Polynomial.toLaurent_C,
-        AlgEquiv.toRingEquiv_eq_coe, AlgEquiv.coe_ringEquiv, LaurentPolynomial.invert_C]
+        AlgEquiv.coe_toRingEquiv, LaurentPolynomial.invert_C]
     · simp only [RingHom.coe_comp, Function.comp_apply, chartToAway, Polynomial.coe_eval₂RingHom,
         Polynomial.eval₂_X, RingEquiv.toRingHom_eq_coe, RingEquiv.coe_toRingHom,
-        Polynomial.toLaurent_X, AlgEquiv.toRingEquiv_eq_coe, AlgEquiv.coe_ringEquiv,
+        Polynomial.toLaurent_X, AlgEquiv.coe_toRingEquiv,
         LaurentPolynomial.invert_T]
       have h := congrArg (overlapEquiv (R := R)) (resRight_chartVar_mul (R := R))
       rw [map_mul, map_one, overlapEquiv_resLeft, chartEquiv_chartVar,

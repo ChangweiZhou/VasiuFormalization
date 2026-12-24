@@ -31,7 +31,7 @@ theorem valuationRing_of_standardSmoothCurve_localization
   letI : IsScalarTower P S T := IsScalarTower.of_algebraMap_eq fun _ => rfl
   let e : P ≃ₐ[K] Polynomial K :=
     (MvPolynomial.renameEquiv K (Equiv.ofUnique (Fin 1) PUnit.{1})).trans
-      (MvPolynomial.uniqueAlgEquiv K)
+      (MvPolynomial.uniqueAlgEquiv K PUnit.{1})
   letI : IsPrincipalIdealRing P :=
     IsPrincipalIdealRing.of_surjective e.symm.toRingHom e.symm.surjective
   letI : Algebra.QuasiFinite P T :=
