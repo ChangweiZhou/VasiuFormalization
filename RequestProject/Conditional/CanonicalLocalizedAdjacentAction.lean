@@ -131,6 +131,8 @@ theorem canonicalLocalizedAdjacentInvariant (T : TwoGroupTower B G) (i : ℕ)
       (B₁ := T.StageRing (canonicalStageIndex T (i + 1)))
     letI : MulSemiringAction (CanonicalAdjacentQuotient T i)
         (CanonicalLocalizedStage T p (i + 1)) :=
+      letI := AlgEquiv.applyMulSemiringAction (R := CanonicalLocalizedStage T p i)
+        (A₁ := CanonicalLocalizedStage T p (i + 1))
       MulSemiringAction.compHom _ (canonicalLocalizedAdjacentAction T i hi p)
     Algebra.IsInvariant (CanonicalLocalizedStage T p i)
       (CanonicalLocalizedStage T p (i + 1)) (CanonicalAdjacentQuotient T i) := by
