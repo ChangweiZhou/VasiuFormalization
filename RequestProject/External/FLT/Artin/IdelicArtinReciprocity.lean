@@ -77,6 +77,9 @@ open NumberField IsDedekindDomain LanglandsTunnell.P2.Artin
 
 namespace VasiuFLT.ArtinReciprocity
 
+-- Mathlib Dec 2026: `ramificationIdx'` keeps this file's (v4.28) ramification index.
+set_option linter.deprecated false
+
 variable (E F : Type*) [Field E] [NumberField E] [Field F] [NumberField F] [Algebra E F]
   [IsGalois E F]
 
@@ -85,12 +88,14 @@ attribute [local instance] Ideal.Quotient.field in
 the ramification index is at least `2`. -/
 theorem two_le_ramificationIdx (v : HeightOneSpectrum (𝓞 E))
     (h : (primeAbove E F v).inertia (F ≃ₐ[E] F) ≠ ⊥) :
-    2 ≤ Ideal.ramificationIdx v.asIdeal (primeAbove E F v) := by
-  have hcard := Ideal.card_inertia_eq_ramificationIdxIn (G := F ≃ₐ[E] F) v.asIdeal v.ne_bot
+    2 ≤ Ideal.ramificationIdx' v.asIdeal (primeAbove E F v) := by
+  -- Mathlib Dec 2026: `ramificationIdx'` is the v4.28 ramification index; compare it with the
+  -- new intrinsic one, which the inertia count gives.
+  have hcard := Ideal.card_inertia_eq_ramificationIdxIn (G := F ≃ₐ[E] F) v.asIdeal
     (primeAbove E F v)
   rw [Ideal.ramificationIdxIn_eq_ramificationIdx v.asIdeal (primeAbove E F v) (F ≃ₐ[E] F)]
     at hcard
-  rw [← hcard]
+  rw [Ideal.ramificationIdx'_eq_ramificationIdx v.asIdeal (primeAbove E F v) v.ne_bot, ← hcard]
   have := (Subgroup.one_lt_card_iff_ne_bot _).2 h
   omega
 
@@ -99,10 +104,10 @@ theorem primeAbove_dvd_differentIdeal (v : HeightOneSpectrum (𝓞 E))
     (h : (primeAbove E F v).inertia (F ≃ₐ[E] F) ≠ ⊥) :
     primeAbove E F v ∣ differentIdeal (𝓞 E) (𝓞 F) := by
   have he := two_le_ramificationIdx E F v h
-  have hP : primeAbove E F v ^ Ideal.ramificationIdx v.asIdeal
+  have hP : primeAbove E F v ^ Ideal.ramificationIdx' v.asIdeal
       (primeAbove E F v) ∣ v.asIdeal.map (algebraMap (𝓞 E) (𝓞 F)) :=
-    Ideal.dvd_iff_le.mpr Ideal.le_pow_ramificationIdx
-  have := pow_sub_one_dvd_differentIdeal_aux (𝓞 E) E F (primeAbove E F v) (by omega) v.ne_bot hP
+    Ideal.dvd_iff_le.mpr Ideal.le_pow_ramificationIdx'
+  have := pow_sub_one_dvd_differentIdeal_aux (𝓞 E) E F (primeAbove E F v) v.ne_bot hP
   exact (dvd_pow_self _ (by omega)).trans this
 
 /-- The relative different of `𝓞 F / 𝓞 E` is nonzero. -/
