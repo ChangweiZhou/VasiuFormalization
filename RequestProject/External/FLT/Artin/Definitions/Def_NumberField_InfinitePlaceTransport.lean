@@ -39,31 +39,36 @@ theorem uniformContinuous_congr_of_smul_eq {σ : K ≃ₐ[E] K} {w w' : Infinite
   uniformContinuous_congr_of_forall_eq w.1 w'.1 _ (apply_apply_of_smul_eq h)
 
 noncomputable def transport (σ : K ≃ₐ[E] K) {w w' : InfinitePlace K} (h : σ • w = w') : w.Completion ≃+* w'.Completion :=
-  (InfinitePlace.Completion.equiv w).trans
+  -- Mathlib Dec 2026: `w.Completion` is `w.1.Completion`, a one-field structure around the
+  -- uniform completion of `WithAbs w.1`.
+  (AbsoluteValue.Completion.equiv w.1).trans
     ((UniformSpace.Completion.mapRingEquiv (WithAbs.congr w.1 w'.1 ((σ : K ≃ₐ[E] K) : K ≃+* K))
       (uniformContinuous_congr_of_smul_eq h).continuous
       ((uniformContinuous_congr_of_smul_eq (inv_smul_eq_of_smul_eq h)).continuous.congr fun _ => rfl)).trans
-    (InfinitePlace.Completion.equiv w').symm)
+    (AbsoluteValue.Completion.equiv w'.1).symm)
 
 theorem transport_apply (σ : K ≃ₐ[E] K) {w w' : InfinitePlace K} (h : σ • w = w') (x : w.Completion) :
-    transport σ h x = .ofCompletion
-      (UniformSpace.Completion.map (WithAbs.congr w.1 w'.1 ((σ : K ≃ₐ[E] K) : K ≃+* K)) x.toCompletion) :=
+    transport σ h x = AbsoluteValue.Completion.ofCompletion
+      (UniformSpace.Completion.map (WithAbs.congr w.1 w'.1 ((σ : K ≃ₐ[E] K) : K ≃+* K)) (AbsoluteValue.Completion.toCompletion x)) := by
+  simp only [transport, RingEquiv.trans_apply, AbsoluteValue.Completion.equiv_apply, AbsoluteValue.Completion.equiv_symm_apply]
   rfl
 
 theorem toCompletion_transport (σ : K ≃ₐ[E] K) {w w' : InfinitePlace K} (h : σ • w = w') (x : w.Completion) :
-    (transport σ h x).toCompletion
-      = UniformSpace.Completion.map (WithAbs.congr w.1 w'.1 ((σ : K ≃ₐ[E] K) : K ≃+* K)) x.toCompletion :=
-  rfl
+    AbsoluteValue.Completion.toCompletion (transport σ h x)
+      = UniformSpace.Completion.map (WithAbs.congr w.1 w'.1 ((σ : K ≃ₐ[E] K) : K ≃+* K)) (AbsoluteValue.Completion.toCompletion x) := by
+  rw [transport_apply, AbsoluteValue.Completion.toCompletion_ofCompletion]
 
 theorem transport_coe (σ : K ≃ₐ[E] K) {w w' : InfinitePlace K} (h : σ • w = w') (x : WithAbs w.1) :
     transport σ h (x : w.Completion) = ((WithAbs.congr w.1 w'.1 ((σ : K ≃ₐ[E] K) : K ≃+* K) x : WithAbs w'.1) : w'.Completion) := by
-  rw [transport_apply, InfinitePlace.Completion.coe_toCompletion,
-    UniformSpace.Completion.map_coe (uniformContinuous_congr_of_smul_eq h)]
-  rfl -- PORT: `ofCompletion` is the identity on v4.28, not a structure constructor
+  rw [transport_apply, AbsoluteValue.Completion.toCompletion_coe,
+    UniformSpace.Completion.map_coe (uniformContinuous_congr_of_smul_eq h), AbsoluteValue.Completion.ofCompletion_coe]
 
 theorem continuous_transport (σ : K ≃ₐ[E] K) {w w' : InfinitePlace K} (h : σ • w = w') : Continuous (transport σ h) :=
-  (InfinitePlace.Completion.continuous_ofCompletion w').comp
-    (UniformSpace.Completion.continuous_map.comp (InfinitePlace.Completion.continuous_toCompletion w))
+  ((AbsoluteValue.Completion.continuous_ofCompletion (v := w'.1)).comp
+    ((UniformSpace.Completion.continuous_map
+      (f := WithAbs.congr w.1 w'.1 ((σ : K ≃ₐ[E] K) : K ≃+* K))).comp
+      (AbsoluteValue.Completion.continuous_toCompletion (v := w.1)))).congr
+    fun x => (transport_apply σ h x).symm
 
 noncomputable abbrev transportUnits (σ : K ≃ₐ[E] K) {w w' : InfinitePlace K} (h : σ • w = w') :
     (w.Completion)ˣ ≃* (w'.Completion)ˣ :=
