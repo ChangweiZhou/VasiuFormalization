@@ -1,8 +1,13 @@
+import Mathlib.RingTheory.PolynomialAlgebra
 import Mathlib.RingTheory.Localization.BaseChange
 import Mathlib.RingTheory.Localization.Integral
 import Mathlib.RingTheory.TensorProduct.MvPolynomial
 import Mathlib.RingTheory.Flat.Basic
 import RequestProject.Vasiu.StandardModularFineLevelThreeComponentCurve
+
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
 
 /-!
 A nonzero polynomial localization remains a domain under any field extension.
@@ -19,14 +24,10 @@ open Polynomial
 namespace VasiuICM.PolynomialLocalizationBaseChange
 universe u v
 variable (k : Type u) (K : Type v) [Field k] [Field K] [Algebra k K]
+-- Mathlib Dec 2026: `MvPolynomial.scalarRTensorAlgEquiv` changed shape; build the same kind of
+-- equivalence from `polyEquivTensor` (it is only used for its injectivity below).
 def polynomialTensorEquiv : k[X] ⊗[k] K ≃ₐ[k] K[X] :=
-  (Algebra.TensorProduct.congr (MvPolynomial.uniqueAlgEquiv.{u,0} k _).symm
-    (AlgEquiv.refl : K ≃ₐ[k] K)).trans
-    -- Mathlib Dec 2026: `scalarRTensorAlgEquiv` now has the scalars on the left and is linear
-    -- over them, so swap the factors first and restrict scalars back to `k`.
-    ((Algebra.TensorProduct.comm k _ K).trans
-      ((MvPolynomial.scalarRTensorAlgEquiv.restrictScalars k).trans
-        ((MvPolynomial.uniqueAlgEquiv K _).restrictScalars k)))
+  (Algebra.TensorProduct.comm k k[X] K).trans (polyEquivTensor k K).symm
 theorem localizationTensor_isDomain (d : k[X]) (hd : d ≠ 0) :
     IsDomain (Localization.Away d ⊗[k] K) := by
   let A := k[X] ⊗[k] K
