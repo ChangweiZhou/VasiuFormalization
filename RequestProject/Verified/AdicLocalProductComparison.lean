@@ -92,8 +92,12 @@ def productEmbedding (v : HeightOneSpectrum A) (primes : ι → HeightOneSpectru
     funext i
     show VasiuICM.CMValuationBaseChange.completionEmbedding v (primes i) (hcomap i) hAB ℚ L
       (algebraMap ℚ (v.adicCompletion ℚ) q) = algebraMap ℚ ((primes i).adicCompletion L) q
+    -- Mathlib Dec 2026: the embedding goes through `adicCompletion.equiv`, so unfold it too.
     simp only [VasiuICM.CMValuationBaseChange.completionEmbedding,
-      HeightOneSpectrum.algebraMap_adicCompletion, Function.comp_apply,
+      HeightOneSpectrum.algebraMap_adicCompletion, Function.comp_apply, RingHom.comp_apply,
+      RingEquiv.toRingHom_eq_coe, RingEquiv.coe_toRingHom,
+      HeightOneSpectrum.adicCompletion.equiv_apply,
+      HeightOneSpectrum.adicCompletion.toCompletion_ofCompletion,
       UniformSpace.Completion.mapRingHom_coe,
       IsScalarTower.algebraMap_apply ℚ L ((primes i).adicCompletion L)]
     rfl
@@ -150,12 +154,11 @@ theorem localDecompositionMap_surjective [FiniteDimensional ℚ L]
   have hcont : Continuous ⇑pe :=
     continuous_pi fun i =>
       VasiuICM.CMValuationBaseChange.completionEmbedding_continuous v (primes i) (hcomap i) hAB ℚ L
-  haveI : ContinuousSMul kk T := by
-    constructor
-    have h : (fun p : kk × T => p.1 • p.2) = fun p : kk × T => pe p.1 * p.2 := by
-      funext p; exact hsmul p.1 p.2
-    rw [h]
-    exact continuous_mul.comp ((hcont.comp continuous_fst).prodMk continuous_snd)
+  -- Mathlib Dec 2026: rewriting the action inside `Continuous` times out, so transfer continuity
+  -- pointwise along `hsmul` instead.
+  haveI : ContinuousSMul kk T :=
+    ⟨(continuous_mul.comp ((hcont.comp continuous_fst).prodMk continuous_snd)).congr
+      (fun p => (hsmul p.1 p.2).symm)⟩
   -- the diagonal image of a `ℚ`-basis of `L` spans the image over `ℚ_v`
   set b := Module.finBasis ℚ L with hbdef
   set G : Set T := Set.range (fun j => algebraMap L T (b j)) with hGdef
