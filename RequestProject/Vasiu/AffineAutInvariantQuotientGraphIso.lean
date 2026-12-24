@@ -15,7 +15,7 @@ variable (ρ : G →* Aut (Over.mk p))
 theorem affineAutInvariantQuotientGraphs_isIso
     (l : G → (X ⟶ pullback p p))
     (hlfst : ∀ g, l g ≫ pullback.fst p p = 𝟙 X)
-    (hlsnd : ∀ g, l g ≫ pullback.snd p p = (ρ g).hom.left)
+    (hlsnd : ∀ g, l g ≫ pullback.snd p p = (ρ g).asIso.hom.left)
     (hd : Pairwise (fun g h => Disjoint (Set.range (l g)) (Set.range (l h)))) :
     IsIso (Sigma.desc (affineAutInvariantQuotientGraph p ρ)) := by
   classical
@@ -38,7 +38,7 @@ theorem affineAutInvariantQuotientGraphs_isIso
         (MulSemiringAction.toAlgHom (invariantSubalgebra O Γ(X,⊤) G) Γ(X,⊤) g).toRingHom) := by
     simp only [s,F,q,Category.assoc,pullback.map,pullback.lift_snd,
       affineAutInvariantQuotientGraph_snd_assoc]
-    change X.isoSpec.inv ≫ (ρ g⁻¹).hom.left ≫ X.isoSpec.hom =
+    change X.isoSpec.inv ≫ (ρ g⁻¹).asIso.hom.left ≫ X.isoSpec.hom =
       Spec.map (CommRingCat.ofHom (affineAutSectionsRingMap p ρ g).toRingHom)
     have hh := congrArg (fun f => f ≫ X.isoSpec.hom) (affineAutSectionsRingMap_spec p ρ g)
     simpa only [Category.assoc,Iso.inv_hom_id,Category.comp_id] using! hh.symm
