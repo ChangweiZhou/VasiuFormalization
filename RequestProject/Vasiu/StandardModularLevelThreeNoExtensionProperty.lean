@@ -68,6 +68,15 @@ open StandardModularLevelThreeEvaluation
 
 attribute [local instance 0] instAlgebraAtPrimeFractionRing
 
+-- Dec 2 Mathlib: with all of Mathlib imported, these searches did not finish (the self action of
+-- `AffineRing R` behind every module structure on `CoordinateRing R`, and the `SMul` that `≃ₐ`
+-- now takes on its own); these are the intended instances, given once.
+local instance affineRing_distribMulActionSelf' (R : Type) [CommRing R] :
+    DistribMulAction (AffineRing R) (AffineRing R) :=
+  (Semiring.toModule : Module (AffineRing R) (AffineRing R)).toDistribMulAction
+local instance (priority := high) coordinateRing_smulFrac (O : Type) [CommRing O] :
+    SMul (CoordinateRing O) (CoordinateRing (FractionRing O)) := Algebra.toSMul
+
 /-! ## 1. The non-integral level-three point over a quadratic cyclotomic field -/
 
 section Point
