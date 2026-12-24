@@ -83,7 +83,11 @@ def AlgEquiv.extendScalars {A C D : Type*} (B : Type*) [CommSemiring A] [CommSem
   __ := (f.toAlgHom.restrictDomain B).toRingHom.toAlgebra
   __ := f
   invFun := f.symm
-  commutes' := fun _ => rfl
+  -- Mathlib Dec 2026: `AlgEquiv` asks for `map_smul'` in place of `commutes'`.
+  map_smul' b c := by
+    show f (b • c) = (f.toAlgHom.restrictDomain B).toRingHom b * f c
+    rw [Algebra.smul_def, map_mul]
+    rfl
 
 theorem IsBiscalar.commutes {S : Type*} (S' : Type*) {A B : Type*} [CommSemiring S']
     [CommSemiring S] [Semiring A] [Semiring B] [Algebra S' A] [Algebra S' B] [Algebra S A]
@@ -99,6 +103,10 @@ def AlgHom.changeScalars (f : A →ₐ[S] B) [IsBiscalar S S' f] :
     A →ₐ[S'] B where
   __ := f
   commutes' (r : _) := by simp [IsBiscalar.commutes]
+  -- Mathlib Dec 2026: `AlgHom` has a `map_smul'` field, taken from `f` over the other scalars.
+  map_smul' r a := by
+    show f (r • a) = r • f a
+    rw [Algebra.smul_def, Algebra.smul_def, map_mul, IsBiscalar.commutes]
 
 theorem AlgHom.changeScalars_apply (f : A →ₐ[S] B) [IsBiscalar S S' f] (a : A) :
     changeScalars S' f a = f a := by
@@ -110,7 +118,6 @@ def AlgEquiv.changeScalars (f : A ≃ₐ[S] B) [IsBiscalar S S' f.toAlgHom] :
   invFun := f.invFun
   left_inv (a : A) := by simp [AlgHom.changeScalars_apply]
   right_inv (b : B) := by simp [AlgHom.changeScalars_apply]
-  commutes' := fun _ => by simp
 
 end algebra
 
