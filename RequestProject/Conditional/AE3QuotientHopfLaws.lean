@@ -506,11 +506,9 @@ theorem nativeRightTripleComparisonAdd_tmul
     nativeRightTripleComparisonAdd O π hπ R₀ R M₀ G Chart I h D s
         (t ⊗ₜ[R] z) =
       t • rightTripleEvaluation O π hπ R₀ R M₀ G Chart I h D s z := by
-  induction z using TensorProduct.induction_on with
-  | zero => simp
+  induction z using TensorProduct.inductionOn with
   | tmul a y =>
-      induction y using TensorProduct.induction_on with
-      | zero => simp
+      induction y using TensorProduct.inductionOn with
       | tmul b c =>
           simp [nativeRightTripleComparisonAdd, rightTripleEvaluation,
             TensorProduct.AlgebraTensorModule.distribBaseChange,
