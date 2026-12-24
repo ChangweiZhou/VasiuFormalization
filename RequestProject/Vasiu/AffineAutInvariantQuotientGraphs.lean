@@ -12,7 +12,7 @@ variable (ρ : G →* Aut (Over.mk p))
 def affineAutInvariantQuotientGraph (g : G) :
     X ⟶ pullback (affineAutInvariantQuotientProjection p ρ)
       (affineAutInvariantQuotientProjection p ρ) :=
-  pullback.lift (𝟙 X) (ρ g⁻¹).hom.left
+  pullback.lift (𝟙 X) (ρ g⁻¹).asIso.hom.left
     (by simpa only [Category.id_comp] using!
       (affineAutInvariantQuotientProjection_invariant p ρ g⁻¹).symm)
 
@@ -21,7 +21,7 @@ def affineAutInvariantQuotientGraph (g : G) :
   pullback.lift_fst _ _ _
 
 @[reassoc] theorem affineAutInvariantQuotientGraph_snd (g : G) :
-    affineAutInvariantQuotientGraph p ρ g ≫ pullback.snd _ _ = (ρ g⁻¹).hom.left :=
+    affineAutInvariantQuotientGraph p ρ g ≫ pullback.snd _ _ = (ρ g⁻¹).asIso.hom.left :=
   pullback.lift_snd _ _ _
 
 end VasiuICM

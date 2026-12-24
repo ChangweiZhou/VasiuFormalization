@@ -208,7 +208,7 @@ noncomputable def coordinateEqualizerEquivFiniteTypePullback :
   right_inv _ := rfl
   map_mul' _ _ := rfl
   map_add' _ _ := rfl
-  commutes' _ := rfl
+  map_smul' _ _ := rfl
 
 /- Finite type of the two actual quotient-chart coordinate algebras over
 their native bases implies finite type of the represented global equalizer.
@@ -309,7 +309,7 @@ noncomputable def coordinateEqualizerEquivFiniteTypePullback :
   right_inv _ := rfl
   map_mul' _ _ := rfl
   map_add' _ _ := rfl
-  commutes' _ := rfl
+  map_smul' _ _ := rfl
 
 /- Finite type of the reduced-path represented global equalizer follows from
 the two quotient-chart finite-type algebras and the actual reduced-path

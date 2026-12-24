@@ -16,7 +16,7 @@ variable (ρ : G →* Aut (Over.mk p))
 /-- The two inverses in coordinate action and Spec action cancel, so the
 transported morphism is invariant under exactly the original group action. -/
 theorem affineAutInvariant_original_invariant_to_spec {Z : Scheme}
-    (f : X ⟶ Z) (hf : ∀ g : G, (ρ g).hom.left ≫ f = f) :
+    (f : X ⟶ Z) (hf : ∀ g : G, (ρ g).asIso.hom.left ≫ f = f) :
     letI := p.sectionsAlgebra ⊤
     letI := affineAutSectionsAction p ρ
     letI := affineAutSectionsSMulCommClass p ρ
@@ -34,7 +34,7 @@ theorem affineAutInvariant_original_invariant_to_spec {Z : Scheme}
 /-- Actual arbitrary-target universality of the original affine quotient,
 including possibly nonfree finite actions. -/
 theorem affineAutInvariantQuotient_nonfree_descent {Z : Scheme}
-    (f : X ⟶ Z) (hf : ∀ g : G, (ρ g).hom.left ≫ f = f) :
+    (f : X ⟶ Z) (hf : ∀ g : G, (ρ g).asIso.hom.left ≫ f = f) :
     ∃! h : affineAutInvariantQuotient p ρ ⟶ Z,
       affineAutInvariantQuotientProjection p ρ ≫ h = f := by
   letI := p.sectionsAlgebra ⊤

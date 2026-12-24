@@ -77,7 +77,7 @@ noncomputable def coordinateEqualizerEquivPullback :
   right_inv _ := rfl
   map_mul' _ _ := rfl
   map_add' _ _ := rfl
-  commutes' _ := rfl
+  map_smul' _ _ := rfl
 
 /-- The constructed left restriction becomes an equivalence after base
 change to the overlap. -/
@@ -1051,7 +1051,7 @@ noncomputable def coordinateEqualizerEquivPullback :
   right_inv _ := rfl
   map_mul' _ _ := rfl
   map_add' _ _ := rfl
-  commutes' _ := rfl
+  map_smul' _ _ := rfl
 
 /- The reduced-path constructed left restriction becomes an equivalence after
 base change to the overlap. -/
@@ -2706,7 +2706,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_kernelPower_of_evaluation
           (cover₁.coordinateMap y) hleftZero) with ⟨n, hn⟩
       have hchartZero :
           cover₁.coordinateMap (cover₁.coverElement i ^ n * y) = 0 := by
-        simpa [map_mul, map_pow] using! hn
+        rw [map_mul, map_pow]; exact hn
       rcases (Localization.awayMap_injective_iff.mp
           (cover₁.localizedBigCell_bijective i).1
           (cover₁.coverElement i ^ n * y) hchartZero) with ⟨m, hm⟩
@@ -2753,7 +2753,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_kernelPower_of_evaluation
           (cover₂.coordinateMap y) hrightZero) with ⟨n, hn⟩
       have hchartZero :
           cover₂.coordinateMap (cover₂.coverElement i ^ n * y) = 0 := by
-        simpa [map_mul, map_pow] using! hn
+        rw [map_mul, map_pow]; exact hn
       rcases (Localization.awayMap_injective_iff.mp
           (cover₂.localizedBigCell_bijective i).1
           (cover₂.coverElement i ^ n * y) hchartZero) with ⟨m, hm⟩
@@ -2874,7 +2874,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_kernelPower_of_evaluation_lifts
           (cover₁.coordinateMap y) hleftZero) with ⟨n, hn⟩
       have hchartZero :
           cover₁.coordinateMap (cover₁.coverElement i ^ n * y) = 0 := by
-        simpa [map_mul, map_pow] using! hn
+        rw [map_mul, map_pow]; exact hn
       rcases (Localization.awayMap_injective_iff.mp
           (cover₁.localizedBigCell_bijective i).1
           (cover₁.coverElement i ^ n * y) hchartZero) with ⟨m, hm⟩
@@ -2917,7 +2917,7 @@ theorem rootCoordinateMapOfCompatibleChartCovers_kernelPower_of_evaluation_lifts
           (cover₂.coordinateMap y) hrightZero) with ⟨n, hn⟩
       have hchartZero :
           cover₂.coordinateMap (cover₂.coverElement i ^ n * y) = 0 := by
-        simpa [map_mul, map_pow] using! hn
+        rw [map_mul, map_pow]; exact hn
       rcases (Localization.awayMap_injective_iff.mp
           (cover₂.localizedBigCell_bijective i).1
           (cover₂.coverElement i ^ n * y) hchartZero) with ⟨m, hm⟩
