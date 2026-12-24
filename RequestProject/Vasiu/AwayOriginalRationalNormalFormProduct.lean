@@ -71,11 +71,12 @@ theorem awayOriginalRationalNormalForm_autCandidate_product :
     AwayOriginalRationalNormalFormData.autCandidate p hp (g*h) hp5 tgh =
       AwayOriginalRationalNormalFormData.autCandidate p hp g hp5 tg *
         AwayOriginalRationalNormalFormData.autCandidate p hp h hp5 th := by
+  apply Aut.ext
   apply Iso.ext
   apply Over.OverMorphism.ext
-  change (AwayOriginalRationalNormalFormData.autCandidate p hp (g*h) hp5 tgh).hom.left =
-    (AwayOriginalRationalNormalFormData.autCandidate p hp h hp5 th).hom.left ≫
-      (AwayOriginalRationalNormalFormData.autCandidate p hp g hp5 tg).hom.left
+  change (AwayOriginalRationalNormalFormData.autCandidate p hp (g*h) hp5 tgh).asIso.hom.left =
+    (AwayOriginalRationalNormalFormData.autCandidate p hp h hp5 th).asIso.hom.left ≫
+      (AwayOriginalRationalNormalFormData.autCandidate p hp g hp5 tg).asIso.hom.left
   rw [AwayOriginalRationalNormalFormData.autCandidate_hom,
     AwayOriginalRationalNormalFormData.autCandidate_hom,
     AwayOriginalRationalNormalFormData.autCandidate_hom]
