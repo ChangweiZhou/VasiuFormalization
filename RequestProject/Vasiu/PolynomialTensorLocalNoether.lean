@@ -21,8 +21,8 @@ theorem polynomial_tensor_local_noether_eq
     let μD := (Algebra.TensorProduct.lmul' (Polynomial K) : D →ₐ[Polynomial K] B).toRingHom
     noetherDiagonalImage
       (Localization.localRingHom (q.asIdeal.comap μD) q.asIdeal μD rfl) =
-      Ideal.span {algebraMap B (Localization.AtPrime q.asIdeal)
-        (e (KaehlerDifferential.D K B (algebraMap (Polynomial K) B Polynomial.X)))} := by
+      Ideal.span {(algebraMap B (Localization.AtPrime q.asIdeal)
+        (e (KaehlerDifferential.D K B (algebraMap (Polynomial K) B Polynomial.X))))} := by
   let C := B ⊗[K] B
   let D := B ⊗[Polynomial K] B
   let μC := (Algebra.TensorProduct.lmul' K : C →ₐ[K] B).toRingHom
