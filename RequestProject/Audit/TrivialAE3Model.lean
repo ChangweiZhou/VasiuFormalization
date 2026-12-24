@@ -39,12 +39,12 @@ noncomputable def residueFieldEquiv (K : Type) [Field K] :
 
 /-- Hence the residue field of an algebraically closed field is algebraically
 closed, and in particular separably closed. -/
-instance residueField_isAlgClosed (K : Type) [Field K] [IsAlgClosed K] :
+noncomputable instance residueField_isAlgClosed (K : Type) [Field K] [IsAlgClosed K] :
     IsAlgClosed (IsLocalRing.ResidueField K) :=
   IsAlgClosed.of_ringEquiv K _ (residueFieldEquiv K)
 
 /-- The base field of the trivial AE.3 interpretation. -/
-abbrev Base : Type := AlgebraicClosure ℚ
+noncomputable abbrev Base : Type := AlgebraicClosure ℚ
 
 /-! ## The trivial corrected AE.3 source package -/
 
@@ -206,6 +206,11 @@ noncomputable def trivialLocalData :
 /-- On the one-chart trivial cover every family is compatible, so the
 compatible-family equalizer is the base field itself.  This is the actual
 algebra equivalence the represented descended group needs. -/
+-- Lean v4.37: instance search no longer unfolds `trivialDiagram` to see that its base ring is
+-- `Base`, so the equalizer's `Base`-algebra structure is supplied here (it is the same one).
+noncomputable local instance trivialEqualizerAlgebra : Algebra Base trivialDiagram.Equalizer :=
+  (inferInstance : Algebra trivialDiagram.R trivialDiagram.Equalizer)
+
 noncomputable def trivialEqualizerEquiv : trivialDiagram.Equalizer ≃ₐ[Base] Base where
   toFun a := a.1 PUnit.unit
   invFun b := ⟨fun _ => b, fun _ _ => rfl⟩
@@ -213,7 +218,7 @@ noncomputable def trivialEqualizerEquiv : trivialDiagram.Equalizer ≃ₐ[Base] 
   right_inv _ := rfl
   map_mul' _ _ := rfl
   map_add' _ _ := rfl
-  commutes' _ := rfl
+  map_smul' _ _ := rfl
 
 /-- The trivial effectivity data: the descended object is the trivial affine
 group `Spec Base`, whose coordinate algebra is the equalizer. -/
