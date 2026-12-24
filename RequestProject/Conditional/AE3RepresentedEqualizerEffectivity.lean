@@ -42,6 +42,11 @@ theorem globalCoordinateSubalgebra_eq :
 
 /-- Canonical algebra equivalence between the public diagram equalizer and the
 represented pilot equalizer. -/
+-- Lean v4.37: instance search no longer unfolds `toDiagram` to see that the diagram's base ring
+-- is `P.R`, so the equalizer's `P.R`-algebra structure is supplied here (it is the same one).
+local instance diagramEqualizerAlgebra : Algebra P.R P.toDiagram.Equalizer :=
+  (inferInstance : Algebra P.toDiagram.R P.toDiagram.Equalizer)
+
 def diagramEqualizerEquiv :
     P.toDiagram.Equalizer ≃ₐ[P.R] P.Equalizer where
   toFun a := ⟨a.1, a.2⟩
@@ -50,7 +55,7 @@ def diagramEqualizerEquiv :
   right_inv _ := rfl
   map_mul' _ _ := rfl
   map_add' _ _ := rfl
-  commutes' _ := rfl
+  map_smul' _ _ := rfl
 
 /-- The coordinate comparison for the constructed descended group.  It is the
 canonical identity-on-functions equivalence; `algebra_compat` is used only to
@@ -64,7 +69,7 @@ noncomputable def descendedCoordinateEquiv (Q : P.EqualizerHopfDescent) :
   right_inv _ := rfl
   map_mul' _ _ := rfl
   map_add' _ _ := rfl
-  commutes' r := by
+  map_smul' r x := by
     rw [Q.algebra_compat]
     rfl
 

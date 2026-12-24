@@ -78,7 +78,7 @@ theorem singletonHenselianDecomposition_factorProjection (e : C ≃ₐ[R] R)
   refine AlgHom.ext fun x => ?_
   simp only [HenselianFiniteAlgebraDecomposition.factorProjection,
     singletonHenselianDecomposition, AlgHom.comp_apply, Pi.evalAlgHom_apply,
-    AlgEquiv.toAlgHom_eq_coe, AlgHom.coe_coe, AlgEquiv.trans_apply,
+    AlgEquiv.coe_toAlgHom, AlgEquiv.trans_apply,
     singletonPiAlgEquiv_symm_apply]
   all_goals try rfl
 
