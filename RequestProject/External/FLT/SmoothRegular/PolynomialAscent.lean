@@ -11,6 +11,10 @@ import RequestProject.External.FLT.SmoothRegular.FlatLocalAscent
 import RequestProject.External.FLT.SmoothRegular.LocalizationCompat
 import RequestProject.External.FLT.SmoothRegular.SmoothFieldStalksStandardSmooth
 
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, instance search
+-- here runs away; this file uses the Lean default.
+set_option backward.isDefEq.respectTransparency true
+
 /-!
 # Polynomial ascent of regularity
 
