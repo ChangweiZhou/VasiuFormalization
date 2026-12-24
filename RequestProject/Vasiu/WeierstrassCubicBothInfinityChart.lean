@@ -49,6 +49,12 @@ private instance bothInfinityPairRing_commRing : CommRing (BothInfinityPairRing 
   Algebra.TensorProduct.instCommRing
     (R := A) (A := YAffineRing W) (B := YAffineRing W)
 
+-- Dec 2 Mathlib: without this, `Localization.Away` over this ring takes its `CommMonoid` from
+-- `OreLocalization.instCommMonoid` at every nesting level, and the kernel's instance check grows
+-- exponentially with the depth; this keeps the next level's monoid one projection from `CommRing`.
+private instance (priority := high) bothInfinityPairRing_commMonoid : CommMonoid (BothInfinityPairRing W) :=
+  @CommRing.toCommMonoid _ (bothInfinityPairRing_commRing W)
+
 private instance bothInfinityPairRing_algebra : Algebra A (BothInfinityPairRing W) :=
   Algebra.TensorProduct.instAlgebra
     (R := A) (A := YAffineRing W) (B := YAffineRing W)
@@ -85,6 +91,12 @@ abbrev BothInfinityARing := Localization.Away (bothInfinityA W)
 private instance bothInfinityARing_commRing : CommRing (BothInfinityARing W) :=
   inferInstanceAs (CommRing (Localization.Away (bothInfinityA W)))
 
+-- Dec 2 Mathlib: without this, `Localization.Away` over this ring takes its `CommMonoid` from
+-- `OreLocalization.instCommMonoid` at every nesting level, and the kernel's instance check grows
+-- exponentially with the depth; this keeps the next level's monoid one projection from `CommRing`.
+private instance (priority := high) bothInfinityARing_commMonoid : CommMonoid (BothInfinityARing W) :=
+  @CommRing.toCommMonoid _ (bothInfinityARing_commRing W)
+
 def bothInfinityABase : A →+* BothInfinityARing W :=
   (algebraMap (BothInfinityPairRing W) (BothInfinityARing W)).comp
     (algebraMap A (BothInfinityPairRing W))
@@ -107,6 +119,12 @@ abbrev BothInfinityDRing := Localization.Away (bothInfinityD W)
 
 private instance bothInfinityDRing_commRing : CommRing (BothInfinityDRing W) :=
   inferInstanceAs (CommRing (Localization.Away (bothInfinityD W)))
+
+-- Dec 2 Mathlib: without this, `Localization.Away` over this ring takes its `CommMonoid` from
+-- `OreLocalization.instCommMonoid` at every nesting level, and the kernel's instance check grows
+-- exponentially with the depth; this keeps the next level's monoid one projection from `CommRing`.
+private instance (priority := high) bothInfinityDRing_commMonoid : CommMonoid (BothInfinityDRing W) :=
+  @CommRing.toCommMonoid _ (bothInfinityDRing_commRing W)
 
 def bothInfinityDBase : A →+* BothInfinityDRing W :=
   (algebraMap (BothInfinityARing W) (BothInfinityDRing W)).comp (bothInfinityABase W)
@@ -191,6 +209,12 @@ abbrev BothInfinityRing := Localization.Away (bothInfinityCoordinates W 1)
 
 private instance bothInfinityRing_commRing : CommRing (BothInfinityRing W) :=
   inferInstanceAs (CommRing (Localization.Away (bothInfinityCoordinates W 1)))
+
+-- Dec 2 Mathlib: without this, `Localization.Away` over this ring takes its `CommMonoid` from
+-- `OreLocalization.instCommMonoid` at every nesting level, and the kernel's instance check grows
+-- exponentially with the depth; this keeps the next level's monoid one projection from `CommRing`.
+private instance (priority := high) bothInfinityRing_commMonoid : CommMonoid (BothInfinityRing W) :=
+  @CommRing.toCommMonoid _ (bothInfinityRing_commRing W)
 
 def bothInfinityBaseMap : A →+* BothInfinityRing W :=
   (algebraMap (BothInfinityDRing W) (BothInfinityRing W)).comp (bothInfinityDBase W)

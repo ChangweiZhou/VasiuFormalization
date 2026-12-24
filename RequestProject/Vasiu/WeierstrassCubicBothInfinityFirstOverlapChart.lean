@@ -35,6 +35,12 @@ abbrev BothInfinityFirstAffineRing := Localization.Away (bothInfinityFirstZ W)
 instance bothInfinityFirstAffineRing_commRing : CommRing (BothInfinityFirstAffineRing W) :=
   inferInstanceAs (CommRing (Localization.Away (bothInfinityFirstZ W)))
 
+-- Dec 2 Mathlib: without this, `Localization.Away` over this ring takes its `CommMonoid` from
+-- `OreLocalization.instCommMonoid` at every nesting level, and the kernel's instance check grows
+-- exponentially with the depth; this keeps the next level's monoid one projection from `CommRing`.
+instance (priority := high) bothInfinityFirstAffineRing_commMonoid : CommMonoid (BothInfinityFirstAffineRing W) :=
+  @CommRing.toCommMonoid _ (bothInfinityFirstAffineRing_commRing W)
+
 def bothInfinityFirstAffineMap : BothInfinityRing W →+* BothInfinityFirstAffineRing W :=
   algebraMap _ _
 

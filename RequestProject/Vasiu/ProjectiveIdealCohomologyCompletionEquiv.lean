@@ -35,7 +35,8 @@ theorem projectiveIdealCohomologyCompletionComparison_bijective
 
 def projectiveIdealCohomologyCompletionEquiv (hN : 0 < N) (q : ℕ) :
     AdicCompletion a ((projectiveIdealQuotientCechComplex N R I).homology q) ≃ₗ[AdicCompletion a R]
-      (coefficientCompletedCochainComplex R a (projectiveIdealQuotientCechComplex N R I)).homology q :=
+      completedComplexHomology R a
+        (coefficientCompletedCochainComplex R a (projectiveIdealQuotientCechComplex N R I)) q :=
   LinearEquiv.ofBijective (projectiveIdealCohomologyCompletionComparison N R I a hN q)
     (projectiveIdealCohomologyCompletionComparison_bijective N R I a hN q)
 
