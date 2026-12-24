@@ -74,9 +74,9 @@ theorem chartIdeals_iInf_eq_bot : (⨅ i, chartIdeals i) = ⊥ := by
       ⊓ (Ideal.span {(5 : ZMod 30)}) = ⊥
   have e1 : (Ideal.span {(2 : ZMod 30)}) ⊓ (Ideal.span {(3 : ZMod 30)})
       = Ideal.span {(6 : ZMod 30)} := by
-    rw [Ideal.mul_eq_inf_of_isCoprime h23, Ideal.span_singleton_mul_span_singleton]
+    rw [← Ideal.mul_eq_inf_of_isCoprime h23, Ideal.span_singleton_mul_span_singleton]
     norm_num
-  rw [e1, Ideal.mul_eq_inf_of_isCoprime h65, Ideal.span_singleton_mul_span_singleton,
+  rw [e1, ← Ideal.mul_eq_inf_of_isCoprime h65, Ideal.span_singleton_mul_span_singleton,
     Ideal.span_singleton_eq_bot]
   decide
 

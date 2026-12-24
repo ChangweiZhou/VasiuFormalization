@@ -185,7 +185,7 @@ noncomputable def comparisonOfClosedImmersionsWithSameKernel
     (HopfIdeal.quotientKerOfSurjectiveBialgEquiv ψ hψ).symm |>.trans
       ((HopfIdeal.quotientCongrBialg hK.symm).trans
         (HopfIdeal.quotientKerOfSurjectiveBialgEquiv φ hφ))
-  exact (e : H.Coord →ₐc[k] G.Coord)
+  exact e.toBialgHom
 
 /-- The same-kernel comparison is an isomorphism, with no further geometric
 input beyond the two closed immersions and equality of their schematic
@@ -255,7 +255,7 @@ theorem kernel_comp_isomorphism_eq_transport
 affine groups `H → G`. -/
 noncomputable def IsIsomorphism.inv {φ : AffineGroupHopf.Hom G H}
     (h : φ.IsIsomorphism) : AffineGroupHopf.Hom H G :=
-  (h.coordEquiv.symm : G.Coord →ₐc[k] H.Coord)
+  h.coordEquiv.symm.toBialgHom
 
 @[simp]
 theorem IsIsomorphism.coordEquiv_apply {φ : AffineGroupHopf.Hom G H}
