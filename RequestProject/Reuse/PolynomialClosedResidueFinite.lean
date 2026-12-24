@@ -28,7 +28,7 @@ theorem polynomialClosedResidue_finite
     exact (Ideal.comap_map_of_surjective' F hF q).trans (sup_eq_left.mpr hk)
   let e : O[X] ⧸ q ≃+* ((ResidueField O)[X] ⧸ qbar) :=
     (Ideal.quotEquivOfEq hker.symm).trans (h.quotientKerEquivOfSurjective hh)
-  let er := (IsLocalization.AtPrime.equivQuotMaximalIdeal q (Localization.AtPrime q)).symm.trans e
+  let er := (IsLocalization.AtPrime.equivQuotMaximalIdeal q (Localization.AtPrime q)).toRingEquiv.symm.trans e
   exact Finite.of_injective er er.injective
 end VasiuICM
 #print axioms VasiuICM.polynomialClosedResidue_finite

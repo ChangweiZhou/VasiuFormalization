@@ -77,7 +77,7 @@ theorem isSmoothAt_comap_algEquiv {R A B : Type*} [CommRing R] [CommRing A] [Com
     IsLocalization.ringEquivOfRingEquiv (Localization.AtPrime (Q.comap e.toRingHom)) (Localization.AtPrime Q)
       e.toRingEquiv H
   let ae : Localization.AtPrime (Q.comap e.toRingHom) ≃ₐ[R] Localization.AtPrime Q :=
-    AlgEquiv.ofRingEquiv (f := re) fun r => by
+    AlgEquiv.ofCommutes (e := re) fun r => by
       rw [IsScalarTower.algebraMap_apply R A (Localization.AtPrime (Q.comap e.toRingHom)),
         IsScalarTower.algebraMap_apply R B (Localization.AtPrime Q)]
       simp only [re]

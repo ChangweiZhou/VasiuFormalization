@@ -9,7 +9,7 @@ variable (hq : q = RingHom.ker ((residue R).comp f))
 variable (hs : Function.Surjective ((residue R).comp f))
 
 def residuePointLocalResidueEquiv : ResidueField (Localization.AtPrime q) ≃+* ResidueField R :=
-  (IsLocalization.AtPrime.equivQuotMaximalIdeal q (Localization.AtPrime q)).symm.trans
+  (IsLocalization.AtPrime.equivQuotMaximalIdeal q (Localization.AtPrime q)).toRingEquiv.symm.trans
     ((Ideal.quotEquivOfEq hq).trans
       (((residue R).comp f).quotientKerEquivOfSurjective hs))
 
@@ -26,7 +26,7 @@ theorem residuePointLocalResidueEquiv_algebraMap (s : S) :
       ((IsLocalization.AtPrime.equivQuotMaximalIdeal q (Localization.AtPrime q)).symm
         ((IsLocalization.AtPrime.equivQuotMaximalIdeal q (Localization.AtPrime q))
           (Ideal.Quotient.mk q s)))) = _
-  rw [RingEquiv.symm_apply_apply]
+  rw [AlgEquiv.symm_apply_apply]
   rfl
 
 theorem residuePointLocalResidueEquiv_residue (z : Localization.AtPrime q) :

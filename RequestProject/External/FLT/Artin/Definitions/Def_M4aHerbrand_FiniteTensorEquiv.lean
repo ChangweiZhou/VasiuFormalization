@@ -370,7 +370,7 @@ def finiteTensorEquiv :
     letI := (finiteConorm A K L B).toAlgebra
     ((FiniteAdeleRing A K) ⊗[K] L) ≃ₐ[FiniteAdeleRing A K] (FiniteAdeleRing B L) :=
   letI := (finiteConorm A K L B).toAlgebra
-  AlgEquiv.ofRingEquiv (f := finiteBaseChangeRingEquiv A K L B) (fun x => by
+  AlgEquiv.ofCommutes (e := finiteBaseChangeRingEquiv A K L B) (fun x => by
     rw [show algebraMap (FiniteAdeleRing A K) ((FiniteAdeleRing A K) ⊗[K] L) x = x ⊗ₜ 1 from rfl]
     rw [finiteBaseChangeRingEquiv_tmul_one]
     rfl)

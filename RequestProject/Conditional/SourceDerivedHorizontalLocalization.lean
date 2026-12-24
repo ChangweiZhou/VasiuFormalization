@@ -174,7 +174,7 @@ theorem nonempty_fracAAlgEquivFracR
     let e := IsLocalization.algEquiv (nonZeroDivisors A) (FractionRing A) (FractionRing R)
     exact ⟨e.toRingEquiv, fun a => e.commutes a⟩
   obtain ⟨E, hE⟩ := hE
-  exact ⟨AlgEquiv.ofRingEquiv (f := E) (fun a => by rw [key a]; exact hE a)⟩
+  exact ⟨AlgEquiv.ofCommutes (e := E) (fun a => by rw [key a]; exact hE a)⟩
 
 noncomputable def fracAAlgEquivFracR
     {R : Type*} [CommRing R] [IsDomain R] (p : Ideal R) [p.IsPrime] :

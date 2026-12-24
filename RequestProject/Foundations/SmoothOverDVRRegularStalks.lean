@@ -64,7 +64,7 @@ theorem smooth_specialFibre (O A : Type u) [CommRing O] [CommRing A]
     Algebra.Smooth (O ⧸ I) (A ⧸ I.map (algebraMap O A)) := by
   haveI : Algebra.Smooth (O ⧸ I) ((O ⧸ I) ⊗[O] A) := Algebra.Smooth.baseChange O A (O ⧸ I)
   refine Algebra.Smooth.of_equiv (A := (O ⧸ I) ⊗[O] A)
-    (AlgEquiv.ofRingEquiv (f := (Algebra.TensorProduct.comm O (O ⧸ I) A).toRingEquiv.trans
+    (AlgEquiv.ofCommutes (e := (Algebra.TensorProduct.comm O (O ⧸ I) A).toRingEquiv.trans
       (Algebra.TensorProduct.quotIdealMapEquivTensorQuot A I).symm.toRingEquiv) ?_)
   intro x
   obtain ⟨o, rfl⟩ := Ideal.Quotient.mk_surjective x

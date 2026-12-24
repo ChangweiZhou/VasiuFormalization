@@ -108,7 +108,7 @@ theorem finrank_quotient_eq_finsum {I : Ideal R} (hI : I ≠ ⊥) [Module.Finite
     simp only [h0, pow_zero]
 
   let e : (R ⧸ I) ≃ₐ[K] ∀ v : T, R ⧸ (v : HeightOneSpectrum R).asIdeal ^ c v :=
-    AlgEquiv.ofRingEquiv (f := IsDedekindDomain.quotientEquivPiOfProdEq I
+    AlgEquiv.ofCommutes (e := IsDedekindDomain.quotientEquivPiOfProdEq I
       (fun v : T => (v : HeightOneSpectrum R).asIdeal) (fun v => c v) (fun v => v.1.prime)
       (fun _ _ h heq => h (Subtype.ext (HeightOneSpectrum.ext heq))) hprod) (fun _ => rfl)
   haveI : Module.Finite K (∀ v : T, R ⧸ (v : HeightOneSpectrum R).asIdeal ^ c v) :=

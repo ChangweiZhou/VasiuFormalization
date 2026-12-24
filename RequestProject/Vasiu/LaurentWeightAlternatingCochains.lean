@@ -28,7 +28,7 @@ theorem alternatingTupleEval_injective {m : ℕ} :
     exact congrFun h v
   apply AlternatingMap.ext
   intro v
-  exact congrArg (fun f : MultilinearMap R (fun _ : Fin m => Fin N → R) R => f v) hh
+  exact congrArg (fun f : MultilinearMap (RingHom.id R) (fun _ : Fin m => Fin N → R) R => f v) hh
 
 theorem laurentAlternatingCochain_eq_zero_of_lt {m : ℕ} (hm : N < m)
     (c : LaurentAlternatingCochain R N m) : c = 0 := by

@@ -45,7 +45,7 @@ theorem exists_algebra_formallyEtale
       ← Algebra.algebraMap_eq_smul_one, IsScalarTower.algebraMap_apply P C (C ⊗[P] P') p, AlgEquiv.commutes,
       ← IsScalarTower.algebraMap_apply]
   haveI hT : IsScalarTower P P' C' := IsScalarTower.of_algebraMap_eq fun p => (hPP'C' p).symm
-  let θ' : P' ⊗[P] C ≃ₐ[P'] C' := AlgEquiv.ofRingEquiv (f := θ.toRingEquiv) fun p' => by
+  let θ' : P' ⊗[P] C ≃ₐ[P'] C' := AlgEquiv.ofCommutes (e := θ.toRingEquiv) fun p' => by
     rw [Algebra.TensorProduct.algebraMap_apply, Algebra.algebraMap_self, RingHom.id_apply, hψ]; rfl
   haveI : Algebra.FormallyEtale P' C' := Algebra.FormallyEtale.of_equiv θ'
   exact ⟨alg, hT, inferInstance, fun p' => by rw [hψ, hθ]⟩
@@ -79,7 +79,7 @@ theorem exists_basis_of_algEquiv
   haveI : IsScalarTower R Q A := IsScalarTower.of_algebraMap_eq fun r => by
     change algebraMap R A r = e.symm (algebraMap R Q r)
     rw [AlgEquiv.commutes]
-  let e' : Q ≃ₐ[Q] A := AlgEquiv.ofRingEquiv (f := e.symm.toRingEquiv) fun c => rfl
+  let e' : Q ≃ₐ[Q] A := AlgEquiv.ofCommutes (e := e.symm.toRingEquiv) fun c => rfl
   haveI : Algebra.FormallyEtale Q Q := Algebra.FormallyEtale.of_formallyUnramified_and_formallySmooth
   haveI : Algebra.FormallyEtale Q A := Algebra.FormallyEtale.of_equiv e'
   exact exists_basis_of_formallyEtale (S := Q) (T := A) q b hb

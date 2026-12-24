@@ -76,7 +76,7 @@ def residueExtensionStage_residueEquiv (hf : Function.Surjective f) :
   letI : (RingHom.ker f.toRingHom).IsMaximal :=
     RingHom.ker_isMaximal_of_surjective f hf
   exact (IsLocalization.AtPrime.equivQuotMaximalIdeal
-    (RingHom.ker f.toRingHom) (residueExtensionStage f)).symm.trans
+    (RingHom.ker f.toRingHom) (residueExtensionStage f)).toRingEquiv.symm.trans
       (RingHom.quotientKerEquivOfSurjective hf)
 end VasiuICM
 

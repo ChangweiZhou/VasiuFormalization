@@ -167,7 +167,7 @@ def baseChangeAlgEquiv :
     letI := D.adeleAlgebra
     ((InfiniteAdeleRing K) ⊗[K] L) ≃ₐ[InfiniteAdeleRing K] InfiniteAdeleRing L :=
   letI := D.adeleAlgebra
-  AlgEquiv.ofRingEquiv (f := D.baseChangeRingEquiv) (fun x => by
+  AlgEquiv.ofCommutes (e := D.baseChangeRingEquiv) (fun x => by
     rw [show algebraMap (InfiniteAdeleRing K) ((InfiniteAdeleRing K) ⊗[K] L) x
         = x ⊗ₜ[K] (1 : L) from rfl]
     rw [D.baseChangeRingEquiv_tmul_one]

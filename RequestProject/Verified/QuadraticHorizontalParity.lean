@@ -30,7 +30,7 @@ theorem etale_quotient_map
       (Algebra.TensorProduct.quotIdealMapEquivTensorQuot B I).symm.toRingEquiv
   let e : TensorProduct A (A ⧸ I) B ≃ₐ[A ⧸ I]
       (B ⧸ Ideal.map (algebraMap A B) I) :=
-    AlgEquiv.ofRingEquiv (f := er) (fun x => by
+    AlgEquiv.ofCommutes (e := er) (fun x => by
       obtain ⟨a, rfl⟩ := Ideal.Quotient.mk_surjective x
       change (Algebra.TensorProduct.quotIdealMapEquivTensorQuot B I).symm
         (1 ⊗ₜ[A] Ideal.Quotient.mk I a) = _

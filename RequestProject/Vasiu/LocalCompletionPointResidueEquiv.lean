@@ -11,7 +11,7 @@ def localCompletionPointResidueEquiv :
     IsLocalRing.ResidueField (LocalCompletionPointRing B) ≃+*
       (B ⧸ IsLocalRing.maximalIdeal B) :=
   (IsLocalization.AtPrime.equivQuotMaximalIdeal
-    (localCompletionResiduePoint B) (LocalCompletionPointRing B)).symm.trans
+    (localCompletionResiduePoint B) (LocalCompletionPointRing B)).toRingEquiv.symm.trans
       (RingHom.quotientKerEquivOfSurjective
         (AdicCompletion.evalOneₐ_surjective (IsLocalRing.maximalIdeal B)))
 
@@ -28,7 +28,7 @@ theorem localCompletionPointResidueEquiv_completion (x : LocalMaximalCompletion 
       (localCompletionResiduePoint B) (LocalCompletionPointRing B)).symm
       (Ideal.Quotient.mk _ (algebraMap (LocalMaximalCompletion B)
         (LocalCompletionPointRing B) x))) = localCompletionResidueMap B x
-  rw [← h,RingEquiv.symm_apply_apply]
+  rw [← h, AlgEquiv.symm_apply_apply]
   rfl
 
 def localCompletionPointResidueMap :

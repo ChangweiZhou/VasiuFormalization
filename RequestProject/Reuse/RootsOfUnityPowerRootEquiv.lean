@@ -79,7 +79,7 @@ def rootsUnityPowerRootRelativeEquiv :
     letI := rootsUnityPowerAlgebra R m n
     rootsUnityPowerRootCover R m n ≃ₐ[rootsUnityAlgebra R n] rootsUnityAlgebra R (m * n) := by
   letI := rootsUnityPowerAlgebra R m n
-  exact AlgEquiv.ofRingEquiv (f := (rootsUnityPowerRootEquiv R m n).toRingEquiv)
+  exact AlgEquiv.ofCommutes (e := (rootsUnityPowerRootEquiv R m n).toRingEquiv)
     (fun b => rootsUnityPowerRootDesc_algebraMap R m n b)
 
 /-- The relative upgrade does not replace either underlying map. -/

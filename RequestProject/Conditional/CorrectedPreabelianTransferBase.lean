@@ -340,7 +340,7 @@ theorem atPrime_fractionRing_nonempty_v431
     let e := IsLocalization.algEquiv (nonZeroDivisors A) (FractionRing A) (FractionRing R)
     exact ⟨e.toRingEquiv, fun a => e.commutes a⟩
   obtain ⟨E, hE⟩ := hE
-  exact ⟨AlgEquiv.ofRingEquiv (f := E) (fun a => by rw [key a]; exact hE a)⟩
+  exact ⟨AlgEquiv.ofCommutes (e := E) (fun a => by rw [key a]; exact hE a)⟩
 
 /-- The fraction field of a prime localization is canonically equivalent to
 the fraction field of the original domain, with Mathlib's distinguished

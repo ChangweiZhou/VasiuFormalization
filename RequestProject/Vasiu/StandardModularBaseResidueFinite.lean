@@ -11,8 +11,10 @@ def modularBasePrime_residueEquivZMod : ResidueField (basePrime p hp).localRing 
   letI : Fact p.Prime := ⟨hp⟩
   letI : (intPrimeIdeal p hp).IsMaximal := Int.ideal_span_isMaximal_of_prime p
   exact (ResidueField.mapEquiv (modularBasePrimeRingEquiv p hp)).trans
-    ((IsLocalization.AtPrime.equivQuotMaximalIdeal (intPrimeIdeal p hp)
-      (IntLocalizedAt p hp)).symm.trans (Int.quotientSpanNatEquivZMod p))
+    -- Mathlib Dec 2026: the integer actions in the equivalence's type are taken by unification,
+    -- because instance search finds a different but equal integer action on the quotient.
+    ((@AlgEquiv.toRingEquiv _ _ _ _ _ _ _ (_) (_) (IsLocalization.AtPrime.equivQuotMaximalIdeal
+      (intPrimeIdeal p hp) (IntLocalizedAt p hp))).symm.trans (Int.quotientSpanNatEquivZMod p))
 
 theorem modularBasePrime_residue_finite : Finite (ResidueField (basePrime p hp).localRing) := by
   letI : NeZero p := ⟨hp.ne_zero⟩

@@ -13,7 +13,7 @@ namespace VasiuICM.StandardModularLevelThreeComponentConjugate
 open StandardModularFineLevelThreeScheme StandardModularLevelThreeComponentSplit
 open scoped TensorProduct
 def conjugation : ℂ ≃ₐ[ℚ] ℂ :=
-  AlgEquiv.ofRingEquiv (f := (starRingAut : ℂ ≃+* ℂ)) (by intro x; simp)
+  AlgEquiv.ofCommutes (e := (starRingAut : ℂ ≃+* ℂ)) (by intro x; simp)
 def tensorConjugation : R ≃ₐ[ℚ] R :=
   Algebra.TensorProduct.congr conjugation (AlgEquiv.refl : CoordinateRing ≃ₐ[ℚ] CoordinateRing)
 theorem conjugation_root : tensorConjugation universalRoot = universalRoot := by

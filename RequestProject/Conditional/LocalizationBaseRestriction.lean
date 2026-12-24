@@ -55,7 +55,7 @@ bottom-base localization argument. -/
 noncomputable def AlgEquiv.restrictScalarsLocalizationOfTower
     (e : L₁ ≃ₐ[B] L₂) :
     L₁ ≃ₐ[Localization.Away π] L₂ := by
-  exact AlgEquiv.ofRingEquiv (f := e.toRingEquiv) (by
+  exact AlgEquiv.ofCommutes (e := e.toRingEquiv) (by
     intro x
     exact DFunLike.congr_fun
       (localizationBaseMap_comp_equiv (π := π) e) x)

@@ -13,7 +13,7 @@ variable (M : Type*) [AddCommGroup M] [Module R M]
 def principalReductionAlgEquiv : (R ⧸ Ideal.span {r}) ≃ₐ[R] K :=
   let e := (Ideal.quotEquivOfEq hker.symm).trans
     (RingHom.quotientKerEquivOfSurjective hsurj)
-  AlgEquiv.ofRingEquiv (f := e) (fun _ => rfl)
+  AlgEquiv.ofCommutes (e := e) (fun _ => rfl)
 
 theorem principalReductionAlgEquiv_mk (a : R) :
     principalReductionAlgEquiv R K r hsurj hker (Ideal.Quotient.mk _ a) =

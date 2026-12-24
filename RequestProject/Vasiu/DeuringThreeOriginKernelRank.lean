@@ -15,7 +15,7 @@ def originKernelProductAlgEquiv :
     letI := (originKernelBase a b).toAlgebra
     OriginKernelQuotient a b ≃ₐ[K] K × K := by
   letI := (originKernelBase a b).toAlgebra
-  apply AlgEquiv.ofRingEquiv (f := originKernelProductRingEquiv a b)
+  apply AlgEquiv.ofCommutes (e := originKernelProductRingEquiv a b)
   intro r
   change (originKernelEvaluation a b (originKernelBase a b r),
     negativeOriginKernelEvaluation a b (originKernelBase a b r)) = (r, r)

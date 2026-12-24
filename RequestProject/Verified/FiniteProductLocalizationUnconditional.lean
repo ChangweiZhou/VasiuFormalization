@@ -110,7 +110,7 @@ noncomputable def finiteProductLocalizationPackage :
     exact congrArg (fun f : Localization.Away π →+* _ => f x) key
   exact
     { localizationEquiv :=
-        AlgEquiv.ofRingEquiv (f := (piAwayAlgEquiv R ι F π).toRingEquiv) hcomm
+        AlgEquiv.ofCommutes (e := (piAwayAlgEquiv R ι F π).toRingEquiv) hcomm
       localizationEquiv_algebraMap := by
         intro x j
         show (piAwayAlgEquiv R ι F π

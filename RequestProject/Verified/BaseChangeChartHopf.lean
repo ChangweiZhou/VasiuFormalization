@@ -81,7 +81,7 @@ theorem chartRingEquiv_mk (i : ι) (a : A) :
 base `R ⧸ I i`. -/
 noncomputable def chartTensorEquiv (i : ι) :
     Chart A I i ≃ₐ[R ⧸ I i] ((R ⧸ I i) ⊗[R] A) :=
-  AlgEquiv.ofRingEquiv (f := chartRingEquiv I i) (by
+  AlgEquiv.ofCommutes (e := chartRingEquiv I i) (by
     intro s
     obtain ⟨r, rfl⟩ := Ideal.Quotient.mk_surjective s
     rw [algebraMap_chart_mk, chartRingEquiv_mk,
