@@ -31,6 +31,14 @@ local instance (X : C) : HasWeakSheafify (J.over X) AddCommGrpCat.{u} :=
 local instance (X : C) (Y : Over X) :
     HasWeakSheafify ((J.over X).over Y) AddCommGrpCat.{u} := HasSheafify.isRightAdjoint
 
+-- Mathlib Dec 2026: the preimage of an isomorphism under a fully faithful functor is no
+-- longer found to be an isomorphism by instance search, so the slice gluing needs it here.
+omit [HasBinaryProducts C] [HasPullbacks C] in
+local instance isIso_fullyFaithful_preimage {D E : Type*} [Category D] [Category E]
+    {F : D ⥤ E} (hF : F.FullyFaithful) {X Y : D} (f : F.obj X ⟶ F.obj Y) [IsIso f] :
+    IsIso (hF.preimage f) :=
+  inferInstanceAs (IsIso (hF.preimageIso (asIso f)).hom)
+
 /-- Gluing actual finite local presentations preserves their finite generators and relations. -/
 instance QuasicoherentData.bind_isFinitePresentation
     (M : SheafOfModules.{u} R) {I : Type u}
