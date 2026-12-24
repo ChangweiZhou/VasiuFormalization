@@ -350,27 +350,24 @@ theorem split_algHom_ext {B : Type*} [CommRing B] [Algebra ℂ B]
     simpa [V, secondLaurentToSplit, torusCharacter, secondWeight]
   apply AlgHom.ext
   intro z
-  induction z using TensorProduct.induction_on with
-  | zero => simp
+  induction z using TensorProduct.inductionOn with
   | add x y hx hy => rw [map_add, map_add, hx, hy]
   | tmul x y =>
       let l : L := splitTorusOneEquiv ℂ y
       have hyl : (splitTorusOneEquiv ℂ).symm l = y :=
         (splitTorusOneEquiv ℂ).symm_apply_apply y
       rw [← hyl]
-      let xl : S := (Algebra.TensorProduct.includeLeft : L →ₐ[ℂ] S) x
-      let yr : S := (Algebra.TensorProduct.includeRight :
-        (splitTorus ℂ 1).Coord →ₐ[ℂ] S) ((splitTorusOneEquiv ℂ).symm l)
+      -- Mathlib Dec 2026: the two factors are written as pure tensors.
+      let xl : S := x ⊗ₜ[ℂ] (1 : (splitTorus ℂ 1).Coord)
+      let yr : S := (1 : L) ⊗ₜ[ℂ] (splitTorusOneEquiv ℂ).symm l
       have htensor : x ⊗ₜ[ℂ] (splitTorusOneEquiv ℂ).symm l =
           xl * yr := by
-        change x ⊗ₜ[ℂ] (splitTorusOneEquiv ℂ).symm l =
-          ((x ⊗ₜ[ℂ] 1 : S) *
-            (1 ⊗ₜ[ℂ] (splitTorusOneEquiv ℂ).symm l : S))
-        rw [Algebra.TensorProduct.tmul_mul_tmul]
-        simp
+        simp only [xl, yr]
+        rw [Algebra.TensorProduct.tmul_mul_tmul, mul_one, one_mul]
+      have hxl : xl = (Algebra.TensorProduct.includeLeft : L →ₐ[ℂ] S) x := rfl
       have hsecond :
           yr = secondLaurentToSplit l := rfl
-      rw [htensor, map_mul, map_mul, hsecond]
+      rw [htensor, map_mul, map_mul, hsecond, hxl]
       exact congrArg₂ (· * ·) (AlgHom.congr_fun hleft x)
         (AlgHom.congr_fun hright l)
 
