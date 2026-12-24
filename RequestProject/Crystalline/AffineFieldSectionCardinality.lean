@@ -52,9 +52,10 @@ theorem algebraPointToSchemeSection_bijective :
         exact q.2
       exact congrArg CommRingCat.Hom.hom he
     let ψ : C →ₐ[K] K :=
-      ⟨ψ₀, fun a => by
-        change ψ₀ (algebraMap K C a) = a
-        exact DFunLike.congr_fun hbase a⟩
+      { toRingHom := ψ₀
+        commutes' := fun a => by
+          change ψ₀ (algebraMap K C a) = a
+          exact DFunLike.congr_fun hbase a }
     refine ⟨ψ, ?_⟩
     apply Subtype.ext
     exact hmap

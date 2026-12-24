@@ -150,7 +150,7 @@ theorem GoodReductionJacobian.RelativeGroupLaw.exists_moduleFinite_represents_is
         rw [← RingHom.comp_apply, ← CommRingCat.hom_comp, Iso.inv_hom_id, CommRingCat.hom_id, RingHom.id_apply]
       rw [h4] at h3
       exact h3
-    exact ⟨⟨ψ₀, hcomm⟩, hψ₀⟩
+    exact ⟨{ toRingHom := ψ₀, commutes' := hcomm }, hψ₀⟩
   constructor
   · intro hPQ
     obtain ⟨⟨p, hp⟩, ⟨p', hp'⟩⟩ :=

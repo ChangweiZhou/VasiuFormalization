@@ -128,10 +128,9 @@ theorem yAffineRing_flat_over_base : Module.Flat A (YAffineRing W) := by
   letI : Module.Flat A (YSwappedRing W) :=
     Module.Flat.trans A A[X] (YSwappedRing W)
   let e : YSwappedRing W ≃ₐ[A] YAffineRing W :=
-    { __ := ySwappedRingEquiv W
-      commutes' := fun a => by
+    AlgEquiv.ofCommutes (e := ySwappedRingEquiv W) (fun a => by
         change ySwappedToOriginal W (ySwappedBase W a) = (algebraMap A (YAffineRing W) : A →+* YAffineRing W) a
-        exact ySwappedToOriginal_base W a }
+        exact ySwappedToOriginal_base W a)
   exact Module.Flat.of_linearEquiv e.toLinearEquiv.symm
 
 end VasiuICM.WeierstrassCubic

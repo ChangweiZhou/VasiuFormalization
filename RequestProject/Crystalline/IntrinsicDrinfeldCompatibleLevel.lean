@@ -244,7 +244,7 @@ private theorem compatibleLevel_specMap_surjective_over
       exact hf
     exact congrArg CommRingCat.Hom.hom he
   let ψ : C →ₐ[R] T :=
-    ⟨ψ₀, fun r => DFunLike.congr_fun hbase r⟩
+    { toRingHom := ψ₀, commutes' := fun r => DFunLike.congr_fun hbase r }
   exact ⟨ψ, hmap⟩
 
 /-- Every actual fibre point comes from exactly one compatible genuine basis. -/
