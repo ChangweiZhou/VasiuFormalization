@@ -32,7 +32,7 @@ def nativeCyclicAmbientTranslation (c : Multiplicative (ZMod n)) :
 
 @[reassoc] theorem nativeCyclicChartAction_ambient (b : ZMod n)
     (c : Multiplicative (ZMod n)) :
-    (nativeCyclicChartAction W n hu P Q hn hb b c).hom.left ≫
+    (nativeCyclicChartAction W n hu P Q hn hb b c).asIso.hom.left ≫
       (nativeCyclicChartOpen W n hu P Q b).ι =
     (nativeCyclicChartOpen W n hu P Q b).ι ≫
       nativeCyclicAmbientTranslation W n P Q hn hb c := by

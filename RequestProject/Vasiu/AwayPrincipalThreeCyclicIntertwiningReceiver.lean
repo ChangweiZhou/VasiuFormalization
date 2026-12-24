@@ -30,13 +30,13 @@ def AwayPrincipalThreeCyclicFiniteRelation
 theorem awayPrincipalThreeCyclic_intertwining_of_finiteRelation
     (g g' : generalLinearTwoAwayFromPPrincipalLevel p hp 3)
     (hfinite : AwayPrincipalThreeCyclicFiniteRelation p hp hp5 d hd hu g g') :
-    (awayPrincipalThreeOriginalLimitAction p hp hp5 g).hom.left ≫
+    (awayPrincipalThreeOriginalLimitAction p hp hp5 g).asIso.hom.left ≫
       originalCyclicOutgoingLimitMap ((basePrime p hp).localRing) d hd hu =
     originalCyclicOutgoingLimitMap ((basePrime p hp).localRing) d hd hu ≫
-      (awayPrincipalThreeOriginalLimitAction p hp hp5 g').hom.left :=
+      (awayPrincipalThreeOriginalLimitAction p hp hp5 g').asIso.hom.left :=
   originalCyclicLimit_intertwining ((basePrime p hp).localRing) d hd hu
-    (awayPrincipalThreeOriginalLimitAction p hp hp5 g).hom.left
-    (awayPrincipalThreeOriginalLimitAction p hp hp5 g').hom.left
+    (awayPrincipalThreeOriginalLimitAction p hp hp5 g).asIso.hom.left
+    (awayPrincipalThreeOriginalLimitAction p hp hp5 g').asIso.hom.left
     (awayPrincipalThreeInverseResidueStageMap p hp hp5 g)
     (awayPrincipalThreeInverseResidueStageMap p hp hp5 g')
     (awayPrincipalThreeOriginalLimitAction_projection p hp hp5 g)

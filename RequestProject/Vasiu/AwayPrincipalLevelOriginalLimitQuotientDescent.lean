@@ -18,7 +18,7 @@ theorem awayPrincipalLevelOriginalLimit_quotient_descent {Z : Scheme}
     (f : originalPrescribedDrinfeldLimitScheme ((basePrime p hp).localRing) ⟶ Z)
     (hf : ∀ g : generalLinearTwoAwayFromPPrincipalLevel p hp i.val.val,
       (awayPrincipalThreeOriginalLimitAction p hp hp5
-        (awayPrincipalLevelToThree p hp i.val.val i.property g)).hom.left ≫ f = f) :
+        (awayPrincipalLevelToThree p hp i.val.val i.property g)).asIso.hom.left ≫ f = f) :
     ∃! h : Spec (CommRingCat.of
         (originalPrescribedDrinfeldAlgebra ((basePrime p hp).localRing) i.val i.property).carrier) ⟶ Z,
       originalPrescribedDrinfeldLimitProjection ((basePrime p hp).localRing) i ≫ h = f := by

@@ -20,10 +20,10 @@ theorem awaySubgroupOriginal_restrict_invariance
     (hKi : generalLinearTwoAwayFromPPrincipalLevel p hp i.val.val ≤ U)
     (f : originalPrescribedDrinfeldLimitScheme ((basePrime p hp).localRing) ⟶ Z)
     (hf : ∀ u : U,
-      (awayPrincipalThreeOriginalLimitAction p hp hp5 (Subgroup.inclusion hU u)).hom.left ≫ f = f) :
+      (awayPrincipalThreeOriginalLimitAction p hp hp5 (Subgroup.inclusion hU u)).asIso.hom.left ≫ f = f) :
     ∀ g : generalLinearTwoAwayFromPPrincipalLevel p hp i.val.val,
       (awayPrincipalThreeOriginalLimitAction p hp hp5
-        (awayPrincipalLevelToThree p hp i.val.val i.property g)).hom.left ≫ f = f := by
+        (awayPrincipalLevelToThree p hp i.val.val i.property g)).asIso.hom.left ≫ f = f := by
   intro g
   have he : awayPrincipalLevelToThree p hp i.val.val i.property g =
       Subgroup.inclusion hU ⟨g.val,hKi g.property⟩ := by
@@ -35,7 +35,7 @@ theorem awaySubgroupOriginal_restrict_invariance
 theorem awaySubgroupOriginal_stage_invariance
     (f : originalPrescribedDrinfeldLimitScheme ((basePrime p hp).localRing) ⟶ Z)
     (hf : ∀ u : U,
-      (awayPrincipalThreeOriginalLimitAction p hp hp5 (Subgroup.inclusion hU u)).hom.left ≫ f = f)
+      (awayPrincipalThreeOriginalLimitAction p hp hp5 (Subgroup.inclusion hU u)).asIso.hom.left ≫ f = f)
     (g : Spec (CommRingCat.of
       (originalPrescribedDrinfeldAlgebra ((basePrime p hp).localRing) i.val i.property).carrier) ⟶ Z)
     (hg : originalPrescribedDrinfeldLimitProjection ((basePrime p hp).localRing) i ≫ g = f) :

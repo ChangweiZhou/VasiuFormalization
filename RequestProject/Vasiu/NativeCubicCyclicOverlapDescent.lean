@@ -41,7 +41,7 @@ theorem nativeCyclicOverlapProjection_descent (b d : ZMod n) {Z : Scheme}
     (nativeCyclicChartGraphs_disjoint W n hu P Q hn hb b)
   letI : Surjective (Sigma.desc l) := ⟨(Sigma.desc l).homeomorph.surjective⟩
   have hdesc := saturatedOpenRestriction_descent q U V hUV
-    (fun c : Multiplicative (ZMod n) => (ρ c⁻¹).hom.left)
+    (fun c : Multiplicative (ZMod n) => (ρ c⁻¹).asIso.hom.left)
     (fun c => affineAutInvariantQuotientProjection_invariant p ρ c⁻¹)
     (fun c => nativeCyclicChartOverlap_stable W n hu P Q hn hb b d c⁻¹)
     l (affineAutInvariantQuotientGraph_fst p ρ)

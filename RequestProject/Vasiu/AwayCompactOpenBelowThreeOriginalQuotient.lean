@@ -39,7 +39,7 @@ def awayCompactOpenOriginalLimitQuotientMap :
     (awayCompactOpenOriginalQuotientIndex p hp hp5 U)
 
 theorem awayCompactOpenOriginalLimitQuotientMap_invariant (u : U.toSubgroup) :
-    (awayPrincipalThreeOriginalLimitAction p hp hp5 (Subgroup.inclusion hU u)).hom.left ≫
+    (awayPrincipalThreeOriginalLimitAction p hp hp5 (Subgroup.inclusion hU u)).asIso.hom.left ≫
       awayCompactOpenOriginalLimitQuotientMap p hp hp5 U hU =
         awayCompactOpenOriginalLimitQuotientMap p hp hp5 U hU :=
   awaySubgroupOriginalLimitQuotientMap_invariant p hp hp5 U.toSubgroup hU _ u
@@ -47,7 +47,7 @@ theorem awayCompactOpenOriginalLimitQuotientMap_invariant (u : U.toSubgroup) :
 theorem awayCompactOpenOriginalLimit_quotient_descent {Z : Scheme}
     (f : originalPrescribedDrinfeldLimitScheme ((basePrime p hp).localRing) ⟶ Z)
     (hf : ∀ u : U.toSubgroup,
-      (awayPrincipalThreeOriginalLimitAction p hp hp5 (Subgroup.inclusion hU u)).hom.left ≫ f = f) :
+      (awayPrincipalThreeOriginalLimitAction p hp hp5 (Subgroup.inclusion hU u)).asIso.hom.left ≫ f = f) :
     ∃! k : awayCompactOpenOriginalQuotientScheme p hp hp5 U hU ⟶ Z,
       awayCompactOpenOriginalLimitQuotientMap p hp hp5 U hU ≫ k = f :=
   awaySubgroupOriginalLimit_quotient_descent p hp hp5 U.toSubgroup hU _

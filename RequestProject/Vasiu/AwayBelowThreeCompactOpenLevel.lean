@@ -53,7 +53,7 @@ theorem awayBelowThreeLevelProjection_hom_ext (U : AwayBelowThreeCompactOpenLeve
     (awayBelowThreeLevelProjection p hp hp5 U ≫ f) (by
       intro u
       change (awayPrincipalThreeOriginalLimitAction p hp hp5
-        (Subgroup.inclusion U.property u)).hom.left ≫
+        (Subgroup.inclusion U.property u)).asIso.hom.left ≫
         (awayCompactOpenOriginalLimitQuotientMap p hp hp5 U.val U.property ≫ f) = _
       rw [← Category.assoc,awayCompactOpenOriginalLimitQuotientMap_invariant]
       rfl)

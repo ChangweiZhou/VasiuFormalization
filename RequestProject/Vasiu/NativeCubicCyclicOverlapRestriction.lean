@@ -34,7 +34,7 @@ def nativeCyclicOverlapActionMap (b d : ZMod n) (c : Multiplicative (ZMod n)) :
     (nativeCyclicChartOverlap W n hu P Q b d).toScheme ⟶
       (nativeCyclicChartOverlap W n hu P Q b d).toScheme :=
   stableOpenMap (nativeCyclicChartOverlap W n hu P Q b d)
-    (nativeCyclicChartAction W n hu P Q hn hb b c⁻¹).hom.left
+    (nativeCyclicChartAction W n hu P Q hn hb b c⁻¹).asIso.hom.left
     (nativeCyclicChartOverlap_stable W n hu P Q hn hb b d c⁻¹)
 
 @[reassoc] theorem nativeCyclicOverlapActionMap_ι (b d : ZMod n)
@@ -42,7 +42,7 @@ def nativeCyclicOverlapActionMap (b d : ZMod n) (c : Multiplicative (ZMod n)) :
     nativeCyclicOverlapActionMap W n hu P Q hn hb b d c ≫
       (nativeCyclicChartOverlap W n hu P Q b d).ι =
     (nativeCyclicChartOverlap W n hu P Q b d).ι ≫
-      (nativeCyclicChartAction W n hu P Q hn hb b c⁻¹).hom.left :=
+      (nativeCyclicChartAction W n hu P Q hn hb b c⁻¹).asIso.hom.left :=
   stableOpenMap_ι _ _ _
 
 @[reassoc] theorem nativeCyclicOverlapProjection_invariant (b d : ZMod n)

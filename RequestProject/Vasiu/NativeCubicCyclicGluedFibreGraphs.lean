@@ -44,7 +44,7 @@ def nativeCyclicLocalFibreGraph (b : Fin 2) (c : Multiplicative (ZMod n)) :
 
 @[reassoc] theorem nativeCyclicLocalFibreGraph_snd (b : Fin 2) (c : Multiplicative (ZMod n)) :
     nativeCyclicLocalFibreGraph W n hu P Q hn hb b c ≫ pullback.snd _ _ =
-      (nativeCyclicChartAction W n hu P Q hn hb (b.val : ZMod n) c⁻¹).hom.left :=
+      (nativeCyclicChartAction W n hu P Q hn hb (b.val : ZMod n) c⁻¹).asIso.hom.left :=
   affineAutInvariantQuotientGraph_snd _ _ _
 
 theorem nativeCyclicLocalFibreGraphs_isIso (b : Fin 2) :

@@ -16,7 +16,7 @@ theorem awaySubgroupOriginalLimit_quotient_descent
     (hKi : generalLinearTwoAwayFromPPrincipalLevel p hp i.val.val ≤ U)
     {Z : Scheme} (f : originalPrescribedDrinfeldLimitScheme ((basePrime p hp).localRing) ⟶ Z)
     (hf : ∀ u : U,
-      (awayPrincipalThreeOriginalLimitAction p hp hp5 (Subgroup.inclusion hU u)).hom.left ≫ f = f) :
+      (awayPrincipalThreeOriginalLimitAction p hp hp5 (Subgroup.inclusion hU u)).asIso.hom.left ≫ f = f) :
     ∃! k : awaySubgroupOriginalQuotientScheme p hp hp5 U hU i ⟶ Z,
       awaySubgroupOriginalLimitQuotientMap p hp hp5 U hU i ≫ k = f := by
   obtain ⟨g,hg,hguniq⟩ := awayPrincipalLevelOriginalLimit_quotient_descent p hp hp5 i f

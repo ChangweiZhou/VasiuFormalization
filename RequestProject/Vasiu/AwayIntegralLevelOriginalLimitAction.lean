@@ -23,18 +23,18 @@ def awayIntegralLevelOriginalLimitAction :
 
 @[simp] theorem awayIntegralLevelOriginalLimitAction_hom
     (g : generalLinearTwoAwayFromPIntegralLevel (q := p) (hq := hp)) :
-    (awayIntegralLevelOriginalLimitAction p hp hp5 g).hom.left =
+    (awayIntegralLevelOriginalLimitAction p hp hp5 g).asIso.hom.left =
       awayIntegralLevelOriginalLimitMap p hp hp5 g := rfl
 
 @[simp] theorem awayIntegralLevelOriginalLimitAction_inv
     (g : generalLinearTwoAwayFromPIntegralLevel (q := p) (hq := hp)) :
-    (awayIntegralLevelOriginalLimitAction p hp hp5 g).inv.left =
+    (awayIntegralLevelOriginalLimitAction p hp hp5 g).asIso.inv.left =
       awayIntegralLevelOriginalLimitMap p hp hp5 g⁻¹ := rfl
 
 @[reassoc] theorem awayIntegralLevelOriginalLimitAction_projection
     (g : generalLinearTwoAwayFromPIntegralLevel (q := p) (hq := hp))
     (i : ThreeDivisibleUnitDrinfeldLevel ((basePrime p hp).localRing)) :
-    (awayIntegralLevelOriginalLimitAction p hp hp5 g).hom.left ≫
+    (awayIntegralLevelOriginalLimitAction p hp hp5 g).asIso.hom.left ≫
       originalPrescribedDrinfeldLimitProjection ((basePrime p hp).localRing) i =
       awayIntegralLevelOriginalLimitLeg p hp hp5 g i :=
   awayIntegralLevelOriginalLimitMap_projection p hp hp5 g i

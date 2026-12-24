@@ -15,7 +15,7 @@ variable (hb : (projectiveCommGroupScheme W).IsDrinfeldBasisOver n (𝟙 _) P Q)
 
 @[reassoc] theorem nativeCyclicLocalQuotientProjection_invariant (b : Fin 2)
     (c : Multiplicative (ZMod n)) :
-    (nativeCyclicChartAction W n hu P Q hn hb (b.val : ZMod n) c).hom.left ≫
+    (nativeCyclicChartAction W n hu P Q hn hb (b.val : ZMod n) c).asIso.hom.left ≫
       nativeCyclicLocalQuotientProjection W n hu P Q hn hb b =
         nativeCyclicLocalQuotientProjection W n hu P Q hn hb b := by
   unfold nativeCyclicLocalQuotientProjection nativeCyclicChartQuotientProjection
