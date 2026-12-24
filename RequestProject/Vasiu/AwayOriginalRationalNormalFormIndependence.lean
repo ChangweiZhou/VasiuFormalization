@@ -61,6 +61,7 @@ theorem awayOriginalRationalNormalForm_schemeCandidate_independent :
 theorem awayOriginalRationalNormalForm_autCandidate_independent :
     AwayOriginalRationalNormalFormData.autCandidate p hp g hp5 t =
       AwayOriginalRationalNormalFormData.autCandidate p hp g hp5 t' := by
+  apply Aut.ext
   apply Iso.ext
   apply Over.OverMorphism.ext
   rw [AwayOriginalRationalNormalFormData.autCandidate_hom,
