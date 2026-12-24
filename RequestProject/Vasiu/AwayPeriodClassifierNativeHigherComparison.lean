@@ -32,20 +32,25 @@ local notation "hbN" => classifierNativeHigher_basis ℚ M d N U V hb
 local notation "FT" => classifierNativeHigherFamily ℚ M d N hd2 hu U V hb
 local notation "FJ" => periodMatrixHigherFamily J d N hd hN hd2 hu C
 
--- Mathlib v4.31: unifying the transported section equalities needs more unfolding.
-set_option maxHeartbeats 1000000 in
- theorem exists_awayPeriodClassifierNativeHigherComparison :
-    ∃ T : Grp.mk (FT).family.toCommGroupSchemeOver.overObj ≅
-      Grp.mk (FJ).family.toCommGroupSchemeOver.overObj,
+/-- The statement below with both families written as `nativeCyclicHigherMarkedFamily` (Dec 2
+Mathlib: rewriting with the group-isomorphism lemma is fast only when the families appear in
+this form; `classifierNativeHigherFamily` and `periodMatrixHigherFamily` unfold to them). -/
+private theorem exists_awayPeriodClassifierNativeHigherComparison_native :
+    ∃ T : Grp.mk (nativeCyclicHigherMarkedFamily W d N hd2 hu UN VN hbN).family.toCommGroupSchemeOver.overObj ≅
+      Grp.mk (nativeCyclicHigherMarkedFamily (model J) d N hd2 hu U V hb).family.toCommGroupSchemeOver.overObj,
       (nativeCyclicHigherMarkedFirst W d N hd2 hu UN VN hbN).val ≫ T.hom.hom.hom.left =
         (nativeCyclicHigherMarkedFirst (model J) d N hd2 hu U V hb).val ∧
       (nativeCyclicHigherMarkedSecond W d N hd2 hu UN VN hbN).val ≫ T.hom.hom.hom.left =
         (nativeCyclicHigherMarkedSecond (model J) d N hd2 hu U V hb).val ∧
-      (FT).first.val ≫ T.hom.hom.hom.left=(FJ).first.val ∧
-      (FT).second.val ≫ T.hom.hom.hom.left=(FJ).second.val := by
-  let E : Grp.mk (projectiveCommGroupScheme W).overObj ≅
-      Grp.mk (projectiveCommGroupScheme (model J)).overObj := (classifierNativeGroupIso ℚ M).symm
+      (nativeCyclicHigherMarkedFamily W d N hd2 hu UN VN hbN).first.val ≫ T.hom.hom.hom.left=(nativeCyclicHigherMarkedFamily (model J) d N hd2 hu U V hb).first.val ∧
+      (nativeCyclicHigherMarkedFamily W d N hd2 hu UN VN hbN).second.val ≫ T.hom.hom.hom.left=(nativeCyclicHigherMarkedFamily (model J) d N hd2 hu U V hb).second.val := by
+  -- Dec 2 Mathlib: keep `E` opaque (a `let` lets the kernel see its value's own type, which
+  -- names the original marked family, wherever `E` is used).
+  obtain ⟨E, hEdef⟩ : ∃ E : Grp.mk (projectiveCommGroupScheme W).overObj ≅
+      Grp.mk (projectiveCommGroupScheme (model J)).overObj, E = (classifierNativeGroupIso ℚ M).symm :=
+    ⟨_, rfl⟩
   have hE : E.hom.hom.hom.left=(classifierNativeIso ℚ M).inv := by
+    rw [hEdef]
     exact classifierNativeGroupIso_inv_left ℚ M
   have hU : schemeHomOverToOverHom UN ≫ E.hom.hom.hom=schemeHomOverToOverHom U := by
     apply Over.OverMorphism.ext
@@ -58,17 +63,29 @@ set_option maxHeartbeats 1000000 in
   let T := nativeCyclicHigherSourceGroupIso W (model J) d N hd2 hu UN VN U V hbN hb E hU
   refine ⟨T,?_,?_,?_,?_⟩
   · dsimp only [T]
-    rw [nativeCyclicHigherSourceGroupIso_hom_left]
+    rw [nativeCyclicHigherSourceGroupIso_hom_left W (model J) d N hd2 hu UN VN U V hbN hb E hU]
     exact nativeCyclicHigherSourceIso_higher_first W (model J) d N hd2 hu UN VN U V hbN hb E hU
   · dsimp only [T]
-    rw [nativeCyclicHigherSourceGroupIso_hom_left]
+    rw [nativeCyclicHigherSourceGroupIso_hom_left W (model J) d N hd2 hu UN VN U V hbN hb E hU]
     exact nativeCyclicHigherSourceIso_higher_second W (model J) d N hd2 hu UN VN U V hbN hb E hU hV
   · dsimp only [T]
-    rw [nativeCyclicHigherSourceGroupIso_hom_left]
+    rw [nativeCyclicHigherSourceGroupIso_hom_left W (model J) d N hd2 hu UN VN U V hbN hb E hU]
     exact nativeCyclicHigherSourceIso_marked_first W (model J) d N hd2 hu UN VN U V hbN hb E hU
   · dsimp only [T]
-    rw [nativeCyclicHigherSourceGroupIso_hom_left]
+    rw [nativeCyclicHigherSourceGroupIso_hom_left W (model J) d N hd2 hu UN VN U V hbN hb E hU]
     exact nativeCyclicHigherSourceIso_marked_second W (model J) d N hd2 hu UN VN U V hbN hb E hU hV
+
+
+ theorem exists_awayPeriodClassifierNativeHigherComparison :
+    ∃ T : Grp.mk (FT).family.toCommGroupSchemeOver.overObj ≅
+      Grp.mk (FJ).family.toCommGroupSchemeOver.overObj,
+      (nativeCyclicHigherMarkedFirst W d N hd2 hu UN VN hbN).val ≫ T.hom.hom.hom.left =
+        (nativeCyclicHigherMarkedFirst (model J) d N hd2 hu U V hb).val ∧
+      (nativeCyclicHigherMarkedSecond W d N hd2 hu UN VN hbN).val ≫ T.hom.hom.hom.left =
+        (nativeCyclicHigherMarkedSecond (model J) d N hd2 hu U V hb).val ∧
+      (FT).first.val ≫ T.hom.hom.hom.left=(FJ).first.val ∧
+      (FT).second.val ≫ T.hom.hom.hom.left=(FJ).second.val :=
+  exists_awayPeriodClassifierNativeHigherComparison_native p hp h3p J k d N hd hN hd2 hu hprod
 
 end VasiuICM.StandardModularPeriodUniformization
 #print axioms VasiuICM.StandardModularPeriodUniformization.exists_awayPeriodClassifierNativeHigherComparison
