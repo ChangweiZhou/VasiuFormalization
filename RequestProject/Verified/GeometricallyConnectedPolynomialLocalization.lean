@@ -114,7 +114,8 @@ theorem isDomain_tensorProduct_of_isLocalizationAway_polynomial
   let e2 : ((K[X] ⊗[K] L) ⊗[K[X]] A) ≃ₐ[K[X]] A ⊗[K] L :=
     (Algebra.TensorProduct.comm _ _ _).trans
       (Algebra.TensorProduct.cancelBaseChange K K[X] K[X] A L)
-  exact MulEquiv.isDomain _ e2.symm.toRingEquiv.toMulEquiv
+  -- Mathlib Dec 2026: the target ring is named so its semiring is found by instance search.
+  exact MulEquiv.isDomain ((K[X] ⊗[K] L) ⊗[K[X]] A) e2.symm.toRingEquiv.toMulEquiv
 
 /-- **A component presented as `Spec K[X]_f` is geometrically connected over `K`.**
 
