@@ -35,7 +35,7 @@ theorem isModuleTopology_of_continuous_algebraMap_of_sigmaCompact
       rw [b.equivFun_symm_apply]
       simp_rw [Algebra.smul_def]
     rw [he]
-    exact continuous_finset_sum _ fun i -- PORT: v4.28 name
+    exact continuous_finsetSum _ fun i -- PORT: v4.28 name
       _ => (hβ.comp (continuous_apply i)).mul continuous_const
   have hopen : IsOpenMap Φ :=
     AddMonoidHom.isOpenMap_of_sigmaCompact Φ.toLinearMap.toAddMonoidHom Φ.surjective hΦ

@@ -89,7 +89,9 @@ theorem kmf2_fiber_isRegularLocalRing_localization_atPrime_of_isPrincipalIdealRi
 
 theorem kmf2_fiber_isRegularRing_polynomial (k : Type*) [Field k] :
     IsRegularRing (Polynomial k) := by
-  haveI : IsDedekindDomain (Polynomial k) := inferInstance
+  -- Mathlib Dec 2026: instance search for this times out, so give the path through the PID.
+  haveI : IsDedekindDomain (Polynomial k) :=
+    @IsPrincipalIdealRing.isDedekindDomain (Polynomial k) _ _ _ EuclideanDomain.instIsPrincipalIdealRing
   infer_instance
 
 theorem kmf2_fiber_isRegularLocalRing_localization_atPrime_polynomial
