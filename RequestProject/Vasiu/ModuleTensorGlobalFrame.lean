@@ -31,7 +31,7 @@ def tensorGlobalFramePresheafIso (ω : Γ(N, ⊤)) (hω : IsFrameOn ω ⊤) :
 def tensorWithGlobalFrame (ω : Γ(N, ⊤)) (hω : IsFrameOn ω ⊤) : X.Modules where
   val := M.val ⊗ N.val
   isSheaf := (CategoryTheory.Presheaf.isSheaf_of_iso_iff
-    ((_root_.PresheafOfModules.toPresheaf X.ringCatSheaf.val).mapIso
+    ((_root_.PresheafOfModules.toPresheaf X.ringCatSheaf.obj).mapIso
       (tensorGlobalFramePresheafIso M N ω hω))).2 M.isSheaf
 
 /-- The resulting isomorphism is an isomorphism of actual module sheaves. -/

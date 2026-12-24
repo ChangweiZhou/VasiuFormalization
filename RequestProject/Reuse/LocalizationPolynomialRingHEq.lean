@@ -7,10 +7,10 @@ theorem localization_polynomial_commRing_heq (A : Type*) [CommRing A]
     HEq
       (show CommRing (@Polynomial (OreLocalization S A)
           (OreLocalization.instCommRing (R := A) (S := S)).toCommSemiring.toSemiring) from
-        @Polynomial.commRing (OreLocalization S A) (OreLocalization.instCommRing (R := A) (S := S)))
+        @AddMonoidAlgebra.commRing (OreLocalization S A) ℕ (OreLocalization.instCommRing (R := A) (S := S)) _)
       (show CommRing (@Polynomial (OreLocalization S A)
           (OreLocalization.instSemiring (R := A) (S := S))) from
-        @Polynomial.commRing (OreLocalization S A) (OreLocalization.instCommRing (R := A) (S := S))) := by
+        @AddMonoidAlgebra.commRing (OreLocalization S A) ℕ (OreLocalization.instCommRing (R := A) (S := S)) _) := by
   rfl
 end VasiuICM
 #print axioms VasiuICM.localization_polynomial_commRing_heq
