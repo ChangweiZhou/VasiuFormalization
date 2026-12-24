@@ -241,6 +241,8 @@ noncomputable def specialLinear :
 written in its four matrix-entry generators.  Keeping this equality explicit
 is useful when the determinant-kernel coordinate algebra is presented as the
 four-variable hypersurface in the principal-density argument. -/
+-- Mathlib Dec 2026: instance search on polynomial rings needs Mathlib default transparency.
+set_option backward.isDefEq.respectTransparency true in
 theorem determinantElement_eq_entry_formula :
     determinantElement K =
       GeneralLinearCoordinate.entry (Fin 2) K 0 0 *
@@ -437,6 +439,8 @@ noncomputable def polynomialDetRel : Polynomial (MvPolynomial (Fin 3) K) :=
   Polynomial.C (MvPolynomial.X 0) * Polynomial.X +
     Polynomial.C (-(MvPolynomial.X 1 * MvPolynomial.X 2 + 1))
 
+-- Mathlib Dec 2026: instance search on polynomial rings needs Mathlib default transparency.
+set_option backward.isDefEq.respectTransparency true in
 theorem toPolynomialPresentation_detRel :
     toPolynomialPresentation K (D K - 1) = polynomialDetRel K := by
   rw [detP_eq_entry_formula, polynomialDetRel, map_sub, map_sub, map_mul,
@@ -447,6 +451,8 @@ theorem toPolynomialPresentation_detRel :
     Polynomial.C_mul, Polynomial.C_1]
   ring
 
+-- Mathlib Dec 2026: instance search on polynomial rings needs Mathlib default transparency.
+set_option backward.isDefEq.respectTransparency true in
 theorem x0_not_dvd_q : ¬ (MvPolynomial.X 0 : MvPolynomial (Fin 3) K) ∣
     MvPolynomial.X 1 * MvPolynomial.X 2 + 1 := by
   let killFirst : MvPolynomial (Fin 3) K →+* MvPolynomial (Fin 2) K :=
