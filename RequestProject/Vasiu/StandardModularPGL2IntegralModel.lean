@@ -304,8 +304,7 @@ theorem integralPGL2GenericFibreNativeEquiv_map_mk
       rationalAdjointClosedSubgroup.ideal.mkAlgHom
         ((GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
           (Fin 3) O ℚ) z) := by
-  induction z using TensorProduct.induction_on with
-  | zero => simp
+  induction z using TensorProduct.inductionOn with
   | tmul s a =>
       rw [Algebra.TensorProduct.map_tmul]
       change integralPGL2GenericFibreNativeEquiv p hp
