@@ -30,7 +30,7 @@ theorem exists_above (v : HeightOneSpectrum (𝓞 E)) :
     (by rw [(RingHom.injective_iff_ker_eq_bot _).1 hinj]; exact bot_le)
   have hW0 : W ≠ ⊥ := by
     rintro rfl
-    exact v.ne_bot (by rw [← hWv, Ideal.comap_bot_of_injective _ hinj])
+    exact v.ne_bot (by rw [← hWv, Ideal.under_def, Ideal.comap_bot_of_injective _ hinj])
   exact ⟨⟨W, hWmax.isPrime, hW0⟩, hWv⟩
 
 noncomputable def above (v : HeightOneSpectrum (𝓞 E)) : HeightOneSpectrum (𝓞 K) := (exists_above E K v).choose

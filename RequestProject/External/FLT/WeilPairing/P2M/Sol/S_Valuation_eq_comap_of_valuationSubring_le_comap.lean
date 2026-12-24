@@ -51,7 +51,7 @@ theorem eq_of_valuationSubring_eq_aux (v w : Valuation L ℤᵐ⁰)
       rw [← WithZero.exp_log hvρ0, WithZero.exp_inj]
       omega
     rw [← hρ]
-    exact (heq.val_eq.mp hvρ).symm
+    exact ((Valuation.IsEquiv.eq_iff heq).mp hvρ).symm
 
   ext x
   by_cases hx : x = 0
@@ -61,7 +61,7 @@ theorem eq_of_valuationSubring_eq_aux (v w : Valuation L ℤᵐ⁰)
   have hvx : v x = v (π ^ (-k)) := by
     rw [map_zpow₀, hπ, ← WithZero.exp_zsmul, smul_eq_mul, mul_neg, mul_one, neg_neg, hk,
       WithZero.exp_log hvx0]
-  have hwx : w x = w (π ^ (-k)) := heq.val_eq.mp hvx
+  have hwx : w x = w (π ^ (-k)) := (Valuation.IsEquiv.eq_iff heq).mp hvx
   rw [hwx, map_zpow₀, hwπ, hvx, map_zpow₀, hπ]
 
 /-- [port] Replaces the newer-Mathlib `ValuationSubring.eq_of_le_of_ne_top` at its single use:
