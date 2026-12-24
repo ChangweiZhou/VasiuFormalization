@@ -42,8 +42,7 @@ theorem exists_projectiveIdealPowerLaurentModuleEquiv_mk (n : ℕ)
   let eK := projectiveIdealLaurentQuotientSectionsAlgEquiv N R K S hS
   let eImage : Γ(K.subscheme,K.subschemeι ⁻¹ᵁ U.1) ≃ₐ[R]
       Γ(pullback p g,pullback.fst p g ⁻¹ᵁ V.1) := by
-    refine { projectiveIdealPowerImageChartSectionsEquiv N R I a n U.1 with
-      commutes' := ?_ }
+    refine (AlgEquiv.ofCommutes (projectiveIdealPowerImageChartSectionsEquiv N R I a n U.1) (?_))
     intro r
     letI := (projectiveIdealPowerOriginalStructure N R I a n).sectionsAlgebra
       (projectiveIdealPowerClosedMap N R I a n ⁻¹ᵁ U.1)

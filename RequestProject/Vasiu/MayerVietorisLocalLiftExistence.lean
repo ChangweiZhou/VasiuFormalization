@@ -11,8 +11,8 @@ variable {C : Type u} [Category.{v} C] {J : GrothendieckTopology C}
 
 lemma shortExact_sections_kernel
     {S : ShortComplex (Sheaf J AddCommGrpCat.{v})} (hS : S.ShortExact)
-    (U : C) (d : S.X₂.val.obj (op U)) (hd : S.g.hom.app (op U) d = 0) :
-    ∃ c : S.X₁.val.obj (op U), S.f.hom.app (op U) c = d := by
+    (U : C) (d : S.X₂.obj.obj (op U)) (hd : S.g.hom.app (op U) d = 0) :
+    ∃ c : S.X₁.obj.obj (op U), S.f.hom.app (op U) c = d := by
   let k := (freeAbelianOpenHomEquiv U S.X₂).symm d
   have hk : k ≫ S.g = 0 := by
     apply (freeAbelianOpenHomAddEquiv U S.X₃).injective
@@ -31,26 +31,26 @@ variable [HasWeakSheafify J (Type v)] [HasExt.{w} (Sheaf J AddCommGrpCat.{v})]
 theorem mayerVietoris_exists_localLift_class
     (M : J.MayerVietorisSquare)
     {S : ShortComplex (Sheaf J AddCommGrpCat.{v})} (hS : S.ShortExact)
-    (z : S.X₃.val.obj (op M.X₄))
-    (a : S.X₂.val.obj (op M.X₂)) (b : S.X₂.val.obj (op M.X₃))
-    (ha : S.g.hom.app (op M.X₂) a = S.X₃.val.map M.f₂₄.op z)
-    (hb : S.g.hom.app (op M.X₃) b = S.X₃.val.map M.f₃₄.op z) :
-    ∃ c : S.X₁.val.obj (op M.X₁),
+    (z : S.X₃.obj.obj (op M.X₄))
+    (a : S.X₂.obj.obj (op M.X₂)) (b : S.X₂.obj.obj (op M.X₃))
+    (ha : S.g.hom.app (op M.X₂) a = S.X₃.obj.map M.f₂₄.op z)
+    (hb : S.g.hom.app (op M.X₃) b = S.X₃.obj.map M.f₃₄.op z) :
+    ∃ c : S.X₁.obj.obj (op M.X₁),
       S.f.hom.app (op M.X₁) c =
-        S.X₂.val.map M.f₁₂.op a - S.X₂.val.map M.f₁₃.op b ∧
+        S.X₂.obj.map M.f₁₂.op a - S.X₂.obj.map M.f₁₃.op b ∧
       M.δ S.X₁ 0 1 (by omega)
           (Ext.mk₀ ((freeAbelianOpenHomEquiv M.X₁ S.X₁).symm c)) =
         (Ext.mk₀ ((freeAbelianOpenHomEquiv M.X₄ S.X₃).symm z)).comp
           hS.extClass (zero_add 1) := by
   have hd : S.g.hom.app (op M.X₁)
-      (S.X₂.val.map M.f₁₂.op a - S.X₂.val.map M.f₁₃.op b) = 0 := by
+      (S.X₂.obj.map M.f₁₂.op a - S.X₂.obj.map M.f₁₃.op b) = 0 := by
     rw [map_sub]
     have hleft := ConcreteCategory.congr_hom (S.g.hom.naturality M.f₁₂.op) a
     have hright := ConcreteCategory.congr_hom (S.g.hom.naturality M.f₁₃.op) b
     simp only [ConcreteCategory.comp_apply] at hleft hright
     rw [hleft, hright, ha, hb]
-    change (S.X₃.val.map M.f₂₄.op ≫ S.X₃.val.map M.f₁₂.op) z -
-      (S.X₃.val.map M.f₃₄.op ≫ S.X₃.val.map M.f₁₃.op) z = 0
+    change (S.X₃.obj.map M.f₂₄.op ≫ S.X₃.obj.map M.f₁₂.op) z -
+      (S.X₃.obj.map M.f₃₄.op ≫ S.X₃.obj.map M.f₁₃.op) z = 0
     rw [← Functor.map_comp, ← Functor.map_comp]
     simp only [← op_comp, M.fac, sub_self]
   obtain ⟨c, hc⟩ := shortExact_sections_kernel hS M.X₁ _ hd

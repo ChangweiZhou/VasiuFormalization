@@ -15,7 +15,7 @@ variable (p : X ⟶ Spec (.of O)) [LocallyOfFinitePresentation p]
 variable {G : Type} [Group G] [Finite G] (ρ : G →* Aut (Over.mk p))
 variable (l : G → (X ⟶ pullback p p))
   (hlfst : ∀ g, l g ≫ pullback.fst p p = 𝟙 X)
-  (hlsnd : ∀ g, l g ≫ pullback.snd p p = (ρ g).hom.left)
+  (hlsnd : ∀ g, l g ≫ pullback.snd p p = (ρ g).asIso.hom.left)
 
 include hlfst hlsnd in
 theorem affineAutSections_invariants_finiteEtale_faithfullyFlat
