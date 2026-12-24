@@ -70,7 +70,7 @@ theorem toTop_comp_congr_restrict (f : Y ⟶ Z) (h : X ⟶ Y) (k : X ⟶ Z)
 
 variable {U V : X.AffineZariskiSite} (i : V ⟶ U)
 
-def refinement : Spec Γ(X, V.toOpens) ⟶ Spec Γ(X, U.toOpens) :=
+def refinement : Spec Γ(X, V.1) ⟶ Spec Γ(X, U.1) :=
   Spec.map (X.presheaf.map ((Scheme.AffineZariskiSite.toOpensFunctor X).map i).op)
 
 theorem refinement_fromSpec : refinement i ≫ U.2.fromSpec = V.2.fromSpec :=
@@ -84,7 +84,7 @@ def refinementIso (M : X.Modules) :
     (Scheme.Modules.pullbackCongr (refinement_fromSpec i)).app M
 
 theorem refinement_fromSpec_preimage (i : V ⟶ U) :
-    (⊤ : (Spec Γ(X, V.toOpens)).Opens) ≤ V.2.fromSpec ⁻¹ᵁ U.toOpens := by
+    (⊤ : (Spec Γ(X, V.1)).Opens) ≤ V.2.fromSpec ⁻¹ᵁ U.toOpens := by
   intro x hx
   apply ((Scheme.AffineZariskiSite.toOpensFunctor X).map i).le
   have hxV : x ∈ V.2.fromSpec ⁻¹ᵁ V.toOpens := by
@@ -100,15 +100,15 @@ theorem refinementIso_toTop (M : X.Modules) (s : Γ(M, U.toOpens)) :
         (M.presheaf.map ((Scheme.AffineZariskiSite.toOpensFunctor X).map i).op s) := by
   let j : V.toOpens ⟶ U.toOpens :=
     (Scheme.AffineZariskiSite.toOpensFunctor X).map i
-  have hf : (⊤ : (Spec Γ(X, U.toOpens)).Opens) ≤ U.2.fromSpec ⁻¹ᵁ U.toOpens := by
+  have hf : (⊤ : (Spec Γ(X, U.1)).Opens) ≤ U.2.fromSpec ⁻¹ᵁ U.toOpens := by
     rw [U.2.fromSpec_preimage_self]
-  have hh : (⊤ : (Spec Γ(X, V.toOpens)).Opens) ≤
-      refinement i ⁻¹ᵁ (⊤ : (Spec Γ(X, U.toOpens)).Opens) := by
+  have hh : (⊤ : (Spec Γ(X, V.1)).Opens) ≤
+      refinement i ⁻¹ᵁ (⊤ : (Spec Γ(X, U.1)).Opens) := by
     intro x hx
     trivial
-  have hU : (⊤ : (Spec Γ(X, V.toOpens)).Opens) ≤ V.2.fromSpec ⁻¹ᵁ U.toOpens :=
+  have hU : (⊤ : (Spec Γ(X, V.1)).Opens) ≤ V.2.fromSpec ⁻¹ᵁ U.toOpens :=
     refinement_fromSpec_preimage i
-  have hV : (⊤ : (Spec Γ(X, V.toOpens)).Opens) ≤ V.2.fromSpec ⁻¹ᵁ V.toOpens := by
+  have hV : (⊤ : (Spec Γ(X, V.1)).Opens) ≤ V.2.fromSpec ⁻¹ᵁ V.toOpens := by
     rw [V.2.fromSpec_preimage_self]
   exact toTop_comp_congr_restrict U.2.fromSpec (refinement i) V.2.fromSpec
     (refinement_fromSpec i) M j hf hh hU hV
@@ -131,7 +131,7 @@ theorem sectionIso_affine (U : X.AffineZariskiSite) (s : Γ(M, U.toOpens)) :
   simp only [Category.assoc, Iso.inv_hom_id, Category.comp_id]
   rfl
 
-theorem sectionIso_smul (U : X.AffineZariskiSite) (r : Γ(X, U.toOpens))
+theorem sectionIso_smul (U : X.AffineZariskiSite) (r : Γ(X, U.1))
     (s : Γ(M, U.toOpens)) :
     (sectionIso M N e U).hom (r • s) =
       r • (show Γ(N, U.toOpens) from (sectionIso M N e U).hom s) := by
@@ -142,6 +142,15 @@ theorem sectionIso_smul (U : X.AffineZariskiSite) (r : Γ(X, U.toOpens))
   rw [toTop_smul, Scheme.Modules.Hom.app_smul, toTop_smul]
   congr 1
   exact (sectionIso_affine M N e U s).symm
+
+/-- A commuting square of module morphisms, applied to one section. Stated over free variables
+so that the kernel never unfolds the concrete sheaves (Mathlib Dec 2026 port). -/
+theorem square_app_aux {Y : Scheme.{u}} {P Q R S : Y.Modules} (α : P ⟶ Q) (β : Q ⟶ S)
+    (γ : P ⟶ R) (δ : R ⟶ S) (h : α ≫ β = γ ≫ δ) (W : Y.Opens) (x : Γ(P, W)) (y : Γ(Q, W))
+    (hy : α.app W x = y) : δ.app W (γ.app W x) = β.app W y := by
+  subst hy
+  rw [← ConcreteCategory.comp_apply, ← ConcreteCategory.comp_apply,
+    ← Scheme.Modules.Hom.comp_app, ← Scheme.Modules.Hom.comp_app, h]
 
 theorem sectionIso_naturality
     (he : ∀ {U V : X.AffineZariskiSite} (i : V ⟶ U),
@@ -157,14 +166,7 @@ theorem sectionIso_naturality
   apply (ConcreteCategory.bijective_of_isIso (affine N V)).1
   rw [← refinementIso_toTop, sectionIso_affine, sectionIso_affine,
     toTop_app]
-  have h := congrArg (fun k :
-      (Scheme.Modules.pullback (refinement i)).obj
-        ((Scheme.Modules.pullback U.2.fromSpec).obj M) ⟶
-          (Scheme.Modules.pullback V.2.fromSpec).obj N => k.app ⊤
-    (toTop (refinement i) ((Scheme.Modules.pullback U.2.fromSpec).obj M) ⊤
-      (by intro x hx; trivial) (affine M U s))) (he i)
-  simp only [Scheme.Modules.Hom.comp_app, ConcreteCategory.comp_apply] at h
-  rw [← h, refinementIso_toTop]
+  exact square_app_aux _ _ _ _ (he i) _ _ _ (refinementIso_toTop i M s)
 
 def affineNaturalIso
     (he : ∀ {U V : X.AffineZariskiSite} (i : V ⟶ U),
