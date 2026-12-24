@@ -76,6 +76,8 @@ def inversePairSet : Set ((IntegralMatrix (ell := ell)) × (IntegralMatrix (ell 
   {z | z.1 * z.2 = 1 ∧ z.2 * z.1 = 1}
 
 theorem inversePairSet_isClosed : IsClosed (inversePairSet (ell := ell)) := by
+  -- Mathlib Dec 2026: a set of conjunctions no longer unfolds to an intersection by itself.
+  rw [inversePairSet, Set.setOf_and]
   apply IsClosed.inter
   · exact isClosed_eq (continuous_fst.mul continuous_snd) continuous_const
   · exact isClosed_eq (continuous_snd.mul continuous_fst) continuous_const

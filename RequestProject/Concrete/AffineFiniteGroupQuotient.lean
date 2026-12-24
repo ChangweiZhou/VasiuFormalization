@@ -98,7 +98,8 @@ theorem specAlgEquivIso_hom (e : A ≃ₐ[O] A) :
 /-- **`Spec` of an actual `O`-algebra automorphism of `A`**, as an actual automorphism of
 `Spec A` **over `Spec O`**. -/
 noncomputable def specAutOver (e : A ≃ₐ[O] A) : AutOver (affineStructMap O A) :=
-  Over.isoMk (specAlgEquivIso e) (by
+  -- Mathlib Dec 2026: `Aut` is a structure wrapping the isomorphism.
+  .of <| Over.isoMk (specAlgEquivIso e) (by
     show Spec.map (CommRingCat.ofHom (e : A →+* A)) ≫ affineStructMap O A = affineStructMap O A
     rw [affineStructMap, ← Spec.map_comp]
     congr 1
@@ -119,6 +120,7 @@ action of `Γ` on `A` induces the actual left action `γ ↦ Spec(γ⁻¹·)` on
 noncomputable def specAction : HeckeAction Γ (affineStructMap O A) where
   toFun γ := specAutOver (MulSemiringAction.toAlgEquiv O A γ⁻¹)
   map_one' := by
+    apply Aut.ext
     apply Iso.ext
     apply Over.OverMorphism.ext
     show Spec.map (CommRingCat.ofHom
@@ -129,6 +131,7 @@ noncomputable def specAction : HeckeAction Γ (affineStructMap O A) where
     show (1 : Γ)⁻¹ • x = x
     simp
   map_mul' γ δ := by
+    apply Aut.ext
     apply Iso.ext
     apply Over.OverMorphism.ext
     show Spec.map (CommRingCat.ofHom

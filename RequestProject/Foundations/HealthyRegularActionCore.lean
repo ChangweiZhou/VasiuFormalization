@@ -69,7 +69,8 @@ def extendedActionAutOfHealthyRegular (gamma : Gamma) : FiniteLevel.AutOver f :=
       inv_hom_id := by
         simpa [extendedActionMapOfHealthyRegular_one] using!
           (extendedActionMapOfHealthyRegular_mul T f hhr hep rho gamma gamma⁻¹).symm }
-  exact Over.isoMk e (extendedActionMapOfHealthyRegular T f hhr hep rho gamma).2
+  -- Mathlib Dec 2026: `Aut` is a structure wrapping the isomorphism.
+  exact .of (Over.isoMk e (extendedActionMapOfHealthyRegular T f hhr hep rho gamma).2)
 
 @[simp]
 theorem extendedActionAutOfHealthyRegular_toHom (gamma : Gamma) :

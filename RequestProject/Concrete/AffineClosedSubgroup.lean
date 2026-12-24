@@ -135,7 +135,7 @@ noncomputable def factorMap {K : AffineGroupHopf.{u, v} k}
         (Coalgebra.comul (R := k) (H.ideal.mkAlgHom a)) =
       Coalgebra.comul (R := k) (g (H.ideal.mkAlgHom a))
     have hlin : (g : (G.Coord ⧸ H.ideal.toIdeal) →ₗ[k] K.Coord).comp
-        H.ideal.mkLin = (f : G.Coord →ₗc[k] K.Coord).toLinearMap := by
+        H.ideal.mkLin = f.toCoalgHom.toLinearMap := by
       ext z
       rfl
     rw [HopfIdeal.comul_mk, TensorProduct.map_map, hlin]
