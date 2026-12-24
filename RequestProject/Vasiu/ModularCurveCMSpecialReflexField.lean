@@ -67,7 +67,7 @@ theorem splitMatrix_fixed_iff (s : ComplexGalois) :
     fin_cases i <;> fin_cases j
     · exact hx
     · change s • (-splitY) = -splitY
-      rw [smul_neg, hy]
+      exact (smul_neg s splitY).trans (congrArg Neg.neg hy)
     · exact hy
     · exact hx
 

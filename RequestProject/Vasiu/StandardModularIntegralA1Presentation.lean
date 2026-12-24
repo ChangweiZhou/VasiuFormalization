@@ -77,6 +77,24 @@ noncomputable local instance fieldGL2Hopf :
     HopfAlgebra S (GeneralLinearCoordinate.Coordinate (Fin 2) S) :=
   GeneralLinearCoordinate.hopfAlgebra (Fin 2) S
 
+omit [IsDomain R] [IsDomain S] in
+/-- Mathlib Dec 2026 helper (clean instances for `exact`). -/
+theorem additiveGroupBaseChange_one_tmul_one :
+    additiveGroupBaseChangeEquiv R S ((1 : S) ⊗ₜ[R] (1 : Polynomial R)) = 1 := by
+  rw [← Algebra.TensorProduct.one_def, map_one]
+
+omit [IsDomain R] [IsDomain S] in
+/-- Mathlib Dec 2026 helper (clean instances for `exact`). -/
+theorem additiveGroupBaseChange_one_tmul_zero :
+    additiveGroupBaseChangeEquiv R S ((1 : S) ⊗ₜ[R] (0 : Polynomial R)) = 0 := by
+  rw [TensorProduct.tmul_zero, map_zero]
+
+omit [IsDomain R] [IsDomain S] in
+/-- Mathlib Dec 2026 helper (clean instances for `exact`). -/
+theorem additiveGroupBaseChange_zero :
+    additiveGroupBaseChangeEquiv R S (0 : S ⊗[R] Polynomial R) = 0 :=
+  map_zero _
+
 /-! The two opposite root maps commute with the canonical represented scalar
 extension equivalences.  These equalities are proved on the actual matrix
 coordinate generators, so they can be used to transport the integral
@@ -109,13 +127,12 @@ theorem upperRoot_baseChange_to_standard :
   rw [GL2SplitReductive.upperRoot_entry]
   fin_cases i <;> fin_cases j
   all_goals simp
-  · exact
-      (Algebra.TensorProduct.one_def (R := R) (A := S)
-        (B := Polynomial R)).symm
-  · exact additiveGroupBaseChangeEquiv_one_tmul_X R S
-  · exact
-      (Algebra.TensorProduct.one_def (R := R) (A := S)
-        (B := Polynomial R)).symm
+  all_goals first
+    | exact additiveGroupBaseChange_one_tmul_one (R := R) (S := S)
+    | exact additiveGroupBaseChangeEquiv_one_tmul_X R S
+    | exact additiveGroupBaseChange_one_tmul_zero (R := R) (S := S)
+    | exact additiveGroupBaseChange_zero (R := R) (S := S)
+    | exact (Algebra.TensorProduct.one_def (R := R) (A := S) (B := Polynomial R)).symm
 
 theorem lowerRoot_baseChange_to_standard :
     AffineGroupHopf.Hom.comp
@@ -145,13 +162,12 @@ theorem lowerRoot_baseChange_to_standard :
   rw [GL2SplitReductive.lowerRoot_entry]
   fin_cases i <;> fin_cases j
   all_goals simp
-  · exact
-      (Algebra.TensorProduct.one_def (R := R) (A := S)
-        (B := Polynomial R)).symm
-  · exact additiveGroupBaseChangeEquiv_one_tmul_X R S
-  · exact
-      (Algebra.TensorProduct.one_def (R := R) (A := S)
-        (B := Polynomial R)).symm
+  all_goals first
+    | exact additiveGroupBaseChange_one_tmul_one (R := R) (S := S)
+    | exact additiveGroupBaseChangeEquiv_one_tmul_X R S
+    | exact additiveGroupBaseChange_one_tmul_zero (R := R) (S := S)
+    | exact additiveGroupBaseChange_zero (R := R) (S := S)
+    | exact (Algebra.TensorProduct.one_def (R := R) (A := S) (B := Polynomial R)).symm
 
 theorem splitTorusBaseChange_zero_one :
     splitTorusBaseChangeEquiv R S 0
