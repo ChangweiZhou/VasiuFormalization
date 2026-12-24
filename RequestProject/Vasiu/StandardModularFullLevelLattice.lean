@@ -105,6 +105,11 @@ instance rationalIntegerVectorSubmodule_isLattice :
         (show integerBasisVector i ∈ rationalIntegerVectorSubmodule from
           integerBasisVector_mem i))
 
+/-- Mathlib Dec 2026: `Submodule.IsLattice.finite` is no longer an instance. -/
+instance rationalIntegerVectorSubmodule_finite :
+    Module.Finite ℤ rationalIntegerVectorSubmodule :=
+  Submodule.IsLattice.finite ℚ rationalIntegerVectorSubmodule
+
 noncomputable def integerScalarUnit (d : ℤ) (hd : d ≠ 0) : ℚˣ :=
   Units.mk0 (d : ℚ) (by exact_mod_cast hd)
 
@@ -451,7 +456,7 @@ theorem rationalAdelicLattice_isLattice
     simpa only [Matrix.GeneralLinearGroup.coe_inv] using! hmg i j
   have hupper := rationalAdelicLattice_le_scaledInteger g n hn hgn
   have hlower := scaledInteger_le_rationalAdelicLattice g m hm hmg'
-  refine ⟨Submodule.IsLattice.of_fg ℚ ?_, ?_⟩
+  refine { toIsLattice := Submodule.IsLattice.of_fg ℚ ?_, span_eq_top := ?_ }
   · rw [← Module.Finite.iff_fg]
     letI : Module.Finite ℤ
         (scaledRationalIntegerVectorSubmodule
@@ -475,8 +480,11 @@ noncomputable def rationalAdelicLatticeBasis (g : FiniteAdeleMatrixGL2) :
     Module.Basis (Fin 2) ℤ (rationalAdelicLattice g) := by
   letI : Submodule.IsFullLattice ℚ (rationalAdelicLattice g) :=
     rationalAdelicLattice_isLattice g
-  letI : Module.Free ℤ (rationalAdelicLattice g) := inferInstance
-  letI : Module.Finite ℤ (rationalAdelicLattice g) := inferInstance
+  -- Mathlib Dec 2026: freeness and finiteness of lattices are no longer instances.
+  letI : Module.Free ℤ (rationalAdelicLattice g) :=
+    Submodule.IsLattice.free ℚ (rationalAdelicLattice g)
+  letI : Module.Finite ℤ (rationalAdelicLattice g) :=
+    Submodule.IsLattice.finite ℚ (rationalAdelicLattice g)
   exact Module.finBasisOfFinrankEq ℤ (rationalAdelicLattice g) (by
     rw [Submodule.IsLattice.finrank_of_pi ℚ]
     simp)
