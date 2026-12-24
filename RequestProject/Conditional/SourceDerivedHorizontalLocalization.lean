@@ -174,7 +174,10 @@ theorem nonempty_fracAAlgEquivFracR
     let e := IsLocalization.algEquiv (nonZeroDivisors A) (FractionRing A) (FractionRing R)
     exact ⟨e.toRingEquiv, fun a => e.commutes a⟩
   obtain ⟨E, hE⟩ := hE
-  exact ⟨AlgEquiv.ofCommutes (e := E) (fun a => by rw [key a]; exact hE a)⟩
+  -- Mathlib Dec 2026: `AlgEquiv` records the scalar action itself; the statement's action is the
+  -- localization's own, so build the equivalence with that algebra structure.
+  letI : Algebra A (FractionRing A) := OreLocalization.instAlgebra
+  exact ⟨AlgEquiv.ofCommutes (e := E) hE⟩
 
 noncomputable def fracAAlgEquivFracR
     {R : Type*} [CommRing R] [IsDomain R] (p : Ideal R) [p.IsPrime] :
@@ -203,6 +206,10 @@ theorem fracAEquivFracR_algebraMap
     fracAEquivFracR p (algebraMap (Localization.AtPrime p)
       (FractionRing (Localization.AtPrime p)) a) =
       algebraMap (Localization.AtPrime p) (FractionRing R) a := by
+  -- Mathlib Dec 2026: `commutes` needs the algebra behind the equivalence's scalar action.
+  rw [atPrime_fractionRing_algebraMap_eq_v431 p a]
+  letI : Algebra (Localization.AtPrime p) (FractionRing (Localization.AtPrime p)) :=
+    OreLocalization.instAlgebra
   exact (fracAAlgEquivFracR p).commutes a
 
 /-- **Horizontal localization, normality pullback.**  Normality of the target
@@ -366,8 +373,12 @@ theorem actualFracLocalMap_eq_rawFracLocalMap
     [CommRing E] [IsDomain E] [Algebra R E] [FaithfulSMul R E]
     (p : Ideal R) [p.IsPrime] (P : Ideal E) [P.IsPrime] [P.LiesOver p] :
     actualFracLocalMap p P = rawFracLocalMap p P := by
-  unfold actualFracLocalMap rawFracLocalMap;
-  grind +suggestions
+  -- Mathlib Dec 2026: `grind +suggestions` does not finish; the lift is the generic map.
+  have h := actualFracLift_eq_genericMap p P
+  simp only at h
+  unfold actualFracLocalMap rawFracLocalMap
+  simp only
+  rw [h]
 
 /-- **Horizontal localization, actual fraction-field algebra.** -/
 noncomputable def actualFracLocalAlgebra
