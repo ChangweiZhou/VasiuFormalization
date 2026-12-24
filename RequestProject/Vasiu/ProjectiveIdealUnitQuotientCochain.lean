@@ -19,7 +19,7 @@ def projectiveIdealUnitQuotientCochainProjection :
   CochainComplex.ofHom
     (fun q => ModuleCat.ofHom (projectiveIdealUnitQuotientTerm N R I q))
     (by intro q; simp only [orderedLaurentShiftedCochainComplex, projectiveIdealQuotientCechComplex, CochainComplex.of_d]; apply ModuleCat.hom_ext; apply LinearMap.ext; intro s
-        exact (projectiveIdealUnitQuotientTerm_differential N R I q s).symm)
+        exact projectiveIdealUnitQuotientTerm_differential N R I q s)
 
 end VasiuICM
 #print axioms VasiuICM.projectiveIdealUnitQuotientCochainProjection

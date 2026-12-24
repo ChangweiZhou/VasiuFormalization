@@ -70,8 +70,8 @@ def orderedLaurentImageCochainProjection :
       apply LinearMap.ext
       intro s
       apply Subtype.ext
-      exact LinearMap.congr_fun
-        (orderedLaurentShiftedMatrixTerm_differential R N d e f hf n (q+1)) s)
+      exact (LinearMap.congr_fun
+        (orderedLaurentShiftedMatrixTerm_differential R N d e f hf n (q+1)) s).symm)
 
 end VasiuICM
 #print axioms VasiuICM.orderedLaurentImageCochainComplex

@@ -76,8 +76,8 @@ def orderedLaurentShiftedKernelCochainSurjection :
       apply LinearMap.ext
       intro x
       apply Subtype.ext
-      exact LinearMap.congr_fun
-        (orderedLaurentShiftedMatrixTerm_differential R N d e f hf n (q+1)) x)
+      exact (LinearMap.congr_fun
+        (orderedLaurentShiftedMatrixTerm_differential R N d e f hf n (q+1)) x).symm)
 
 end VasiuICM
 #print axioms VasiuICM.orderedLaurentShiftedKernelSurjectionTerm_surjective

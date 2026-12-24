@@ -46,12 +46,12 @@ theorem framedCubicChart_factor_map_identityIdeal
   unfold homogeneousCubicIdentityChartIdeal
   rw [Ideal.map_span]
   simp only [Set.image_insert_eq,Set.image_singleton]
-  change Ideal.span { (openRestrictionCoefficientIso W).hom
+  change Ideal.span {((openRestrictionCoefficientIso W).hom
       (ψ.appTop ((Scheme.ΓSpecIso (.of (HomogeneousCubicChartRing F hF 2))).inv
-        (homogeneousCubicChartCoordinate F hF 2 1))),
-      (openRestrictionCoefficientIso W).hom
+        (homogeneousCubicChartCoordinate F hF 2 1)))),
+      ((openRestrictionCoefficientIso W).hom
       (ψ.appTop ((Scheme.ΓSpecIso (.of (HomogeneousCubicChartRing F hF 2))).inv
-        (homogeneousCubicChartCoordinate F hF 2 0))) } = _
+        (homogeneousCubicChartCoordinate F hF 2 0))))} = _
   rw [h1,h0]
 
 end VasiuICM

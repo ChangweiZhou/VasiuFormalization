@@ -31,8 +31,8 @@ def filteredCubicMonicQuotientEquivNativeYAffine :
       WeierstrassCubicYChart.YAffineRing (filteredAffineWeierstrassCurve a1 a2 a3 a4 a6) :=
   Ideal.quotientEquiv _ _ Polynomial.Bivariate.swap.toRingEquiv (by
     rw [WeierstrassCubicYChart.yIdeal,Ideal.map_span,Set.image_singleton]
-    change Ideal.span {WeierstrassCubicYChart.yPolynomial
-      (filteredAffineWeierstrassCurve a1 a2 a3 a4 a6)} =
+    change Ideal.span {(WeierstrassCubicYChart.yPolynomial
+      (filteredAffineWeierstrassCurve a1 a2 a3 a4 a6))} =
       Ideal.span {Polynomial.Bivariate.swap (filteredCubicChartTwoMonicPolynomial a1 a2 a3 a4 a6)}
     rw [filteredCubicChartTwoMonicPolynomial_swap,Ideal.span_singleton_neg])
 

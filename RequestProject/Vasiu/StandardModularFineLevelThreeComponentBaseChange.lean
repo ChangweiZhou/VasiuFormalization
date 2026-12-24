@@ -22,8 +22,11 @@ variable (k : Type u) (K : Type v) [Field k] [Field K] [Algebra k K]
 def polynomialTensorEquiv : k[X] ⊗[k] K ≃ₐ[k] K[X] :=
   (Algebra.TensorProduct.congr (MvPolynomial.uniqueAlgEquiv.{u,0} k _).symm
     (AlgEquiv.refl : K ≃ₐ[k] K)).trans
-    (MvPolynomial.scalarRTensorAlgEquiv.trans
-      ((MvPolynomial.uniqueAlgEquiv K _).restrictScalars k))
+    -- Mathlib Dec 2026: `scalarRTensorAlgEquiv` now has the scalars on the left and is linear
+    -- over them, so swap the factors first and restrict scalars back to `k`.
+    ((Algebra.TensorProduct.comm k _ K).trans
+      ((MvPolynomial.scalarRTensorAlgEquiv.restrictScalars k).trans
+        ((MvPolynomial.uniqueAlgEquiv K _).restrictScalars k)))
 theorem localizationTensor_isDomain (d : k[X]) (hd : d ≠ 0) :
     IsDomain (Localization.Away d ⊗[k] K) := by
   let A := k[X] ⊗[k] K

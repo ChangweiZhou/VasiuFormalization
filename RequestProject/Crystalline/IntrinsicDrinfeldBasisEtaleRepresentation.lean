@@ -116,7 +116,7 @@ theorem exists_finiteEtale_represents_isDrinfeldBasisOver
         rw [← RingHom.comp_apply, ← CommRingCat.hom_comp, Iso.inv_hom_id, CommRingCat.hom_id, RingHom.id_apply]
       rw [h4] at h3
       exact h3
-    exact ⟨⟨ψ₀, hcomm⟩, hψ₀⟩
+    exact ⟨{ toRingHom := ψ₀, commutes' := hcomm }, hψ₀⟩
   constructor
   · intro hPQ
     obtain ⟨hP, hQ⟩ := hPQ.generators_pow_eq_one G _ hq

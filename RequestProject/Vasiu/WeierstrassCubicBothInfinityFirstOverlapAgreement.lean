@@ -30,11 +30,11 @@ def bothInfinityFirstE : BothInfinityFirstAffineRing W :=
 abbrev BothInfinityFirstVRing := Localization.Away (bothInfinityFirstV W)
 abbrev BothInfinityFirstERing := Localization.Away (bothInfinityFirstE W)
 
-private instance bothInfinityFirstVRing_commRing : CommRing (BothInfinityFirstVRing W) :=
-  inferInstanceAs (CommRing (Localization.Away (bothInfinityFirstV W)))
+-- Mathlib v4.34: the private `CommRing` shortcut instance `bothInfinityFirstVRing_commRing` on this abbreviation never
+-- finishes elaborating; the instance is found through `Localization.Away` directly.
 
-private instance bothInfinityFirstERing_commRing : CommRing (BothInfinityFirstERing W) :=
-  inferInstanceAs (CommRing (Localization.Away (bothInfinityFirstE W)))
+-- Mathlib v4.34: the private `CommRing` shortcut instance `bothInfinityFirstERing_commRing` on this abbreviation never
+-- finishes elaborating; the instance is found through `Localization.Away` directly.
 
 def bothInfinityFirstVMap : BothInfinityFirstAffineRing W →+* BothInfinityFirstVRing W := algebraMap _ _
 def bothInfinityFirstEMap : BothInfinityFirstAffineRing W →+* BothInfinityFirstERing W := algebraMap _ _

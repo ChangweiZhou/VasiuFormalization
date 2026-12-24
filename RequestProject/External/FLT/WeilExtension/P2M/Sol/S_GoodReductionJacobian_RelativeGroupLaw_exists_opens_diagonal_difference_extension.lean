@@ -343,7 +343,7 @@ theorem dense_of_generic_fibre_subset {R : Type u} [CommRing R] [IsDomain R] [Is
     {T : Scheme.{u}} (t : T ⟶ Spec (CommRingCat.of R)) [Flat t] (V : T.Opens)
     (hVη : ∀ x : T, t.base x ≠ IsLocalRing.closedPoint R → x ∈ V) : Dense (V : Set T) := by
   intro x
-  let η : ↥(Spec (CommRingCat.of R)) := (⟨⊥, Ideal.bot_prime⟩ : PrimeSpectrum R)
+  let η : ↥(Spec (CommRingCat.of R)) := (⟨⊥, Ideal.isPrime_bot⟩ : PrimeSpectrum R)
   have hη : η ⤳ t.base x := (PrimeSpectrum.le_iff_specializes (x := η) (y := t.base x)).mp bot_le
   obtain ⟨x', hx', htx'⟩ := Flat.generalizingMap t hη
   have hne : η ≠ IsLocalRing.closedPoint R := by
@@ -486,7 +486,7 @@ theorem exists_mem_specializes {R : Type u} [CommRing R] [IsDomain R] [IsDiscret
     {T : Scheme.{u}} (t : T ⟶ Spec (CommRingCat.of R)) [Flat t] (V : T.Opens)
     (hVη : ∀ x : T, t.base x ≠ IsLocalRing.closedPoint R → x ∈ V) (y : T) :
     ∃ θ : T, θ ∈ V ∧ θ ⤳ y := by
-  let η : ↥(Spec (CommRingCat.of R)) := (⟨⊥, Ideal.bot_prime⟩ : PrimeSpectrum R)
+  let η : ↥(Spec (CommRingCat.of R)) := (⟨⊥, Ideal.isPrime_bot⟩ : PrimeSpectrum R)
   have hη : η ⤳ t.base y := (PrimeSpectrum.le_iff_specializes (x := η) (y := t.base y)).mp bot_le
   obtain ⟨θ, hθ, htθ⟩ := Flat.generalizingMap t hη
   have hne : η ≠ IsLocalRing.closedPoint R := by
