@@ -98,7 +98,7 @@ theorem fullAdelicOriginalLimitPoint_fullMatrix (hp5 : 5≤p)
     (J : HodgeDomain) (g : FiniteAdeleMatrixGL2)
     (h : GeneralLinearTwoAwayFromPMatrixGroup (q:=p) (hq:=hp)) :
     fullAdelicOriginalLimitPoint p hp h3p J g ≫
-      (awayIndependentRationalFullMatrixAction p hp hp5 h).hom.left =
+      (awayIndependentRationalFullMatrixAction p hp hp5 h).asIso.hom.left =
     fullAdelicOriginalLimitPoint p hp h3p J (g*awayMatrixFullLift p hp h⁻¹) := by
   let t := awayOriginalRationalNormalFormData_chosen p hp h
   let r := originalPeriodNormalFormScalar p hp h t
@@ -131,7 +131,7 @@ theorem fullAdelicOriginalLimitPoint_fullRepresented (hp5 : 5≤p)
     (J : HodgeDomain) (g : FiniteAdeleMatrixGL2)
     (h : GeneralLinearTwoAwayFromPGroup.Points (RationalAwayFromPAdeleRing p hp)) :
     fullAdelicOriginalLimitPoint p hp h3p J g ≫
-      (awayIndependentRationalFullRepresentedAction p hp hp5 h).hom.left =
+      (awayIndependentRationalFullRepresentedAction p hp hp5 h).asIso.hom.left =
     fullAdelicOriginalLimitPoint p hp h3p J
       (g*awayMatrixFullLift p hp
         ((GeneralLinearCoordinate.affineGroupPointsMulEquiv (Fin 2) ℚ h)⁻¹)) :=
