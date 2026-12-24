@@ -54,7 +54,8 @@ theorem hodgeAdjointHom_eq_conjugate_of_spec (J : HodgeDomain) (g : RealGL2)
   change Hom.comp (innerHom pgl2Real
     (realAdjointMatrixPoint (hodgeConjugator J.val J.property))) adjointH = _
   rw [adjointConjugatedHom_direct, adjointConjugatedHom_direct]
-  congr 1
+  -- Mathlib Dec 2026: `congr 1` times out here.
+  refine congrArg (Hom.comp (Hom.comp adjointQuotientReal realLinearToBaseChange)) ?_
   apply directDeligneConjugate_eq_of_complexStructure
   exact (hodgeConjugator_spec J.val J.property).symm.trans hJ
 
@@ -87,7 +88,8 @@ theorem hodgeToActualAdjointHomOrbit_surjective :
   change Hom.comp (innerHom pgl2Real
     (realAdjointMatrixPoint (hodgeConjugator J.val J.property))) adjointH = _
   rw [adjointConjugatedHom_direct, adjointConjugatedHom_direct]
-  congr 1
+  -- Mathlib Dec 2026: `congr 1` times out here.
+  refine congrArg (Hom.comp (Hom.comp adjointQuotientReal realLinearToBaseChange)) ?_
   apply directDeligneConjugate_eq_of_complexStructure
   exact (hodgeConjugator_spec J.val J.property).symm
 
