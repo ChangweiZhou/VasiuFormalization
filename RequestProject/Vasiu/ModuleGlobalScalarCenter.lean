@@ -45,19 +45,20 @@ def globalScalarEnd (r : Γ(X, ⊤)) (M : X.Modules) : M ⟶ M where
       (X.presheaf.map (homOfLE (show U ≤ ⊤ from le_top)).op r) • x := rfl
 
 /-- The original multiplication maps commute with every original module morphism. -/
-def globalScalarCenter (r : Γ(X, ⊤)) : CatCenter X.Modules where
-  app M := globalScalarEnd r M
-  naturality := by
-    intro M N f
-    apply Scheme.Modules.hom_ext
-    intro U
-    apply ConcreteCategory.hom_ext
-    intro x
-    change (X.presheaf.map (homOfLE (show U ≤ ⊤ from le_top)).op r) •
-        Scheme.Modules.Hom.app f U x =
-      Scheme.Modules.Hom.app f U
-        ((X.presheaf.map (homOfLE (show U ≤ ⊤ from le_top)).op r) • x)
-    exact (Scheme.Modules.Hom.app_smul f _ x).symm
+-- Mathlib Dec 2026: `End` is a structure now, so the centre element wraps the transformation.
+def globalScalarCenter (r : Γ(X, ⊤)) : CatCenter X.Modules := .of
+  { app M := globalScalarEnd r M
+    naturality := by
+      intro M N f
+      apply Scheme.Modules.hom_ext
+      intro U
+      apply ConcreteCategory.hom_ext
+      intro x
+      change (X.presheaf.map (homOfLE (show U ≤ ⊤ from le_top)).op r) •
+          Scheme.Modules.Hom.app f U x =
+        Scheme.Modules.Hom.app f U
+          ((X.presheaf.map (homOfLE (show U ≤ ⊤ from le_top)).op r) • x)
+      exact (Scheme.Modules.Hom.app_smul f _ x).symm }
 
 /-- The actual global section ring maps to the centre of the module-sheaf category. -/
 def globalScalarCenterRingHom : Γ(X, ⊤) →+* CatCenter X.Modules where

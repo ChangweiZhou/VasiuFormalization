@@ -178,17 +178,17 @@ namespace AutOver
 variable {f : M ⟶ S}
 
 /-- The underlying actual scheme morphism `𝓜 ⟶ 𝓜` of an automorphism over the base. -/
-def toHom (γ : AutOver f) : M ⟶ M := γ.hom.left
+def toHom (γ : AutOver f) : M ⟶ M := γ.asIso.hom.left
 
 /-- The underlying actual scheme automorphism `𝓜 ≅ 𝓜`. -/
 noncomputable def toIso (γ : AutOver f) : M ≅ M :=
-  ((Over.forget S).mapAut (Over.mk f) γ)
+  ((Over.forget S).mapAut (Over.mk f) γ).asIso
 
 @[simp] theorem toIso_hom (γ : AutOver f) : (toIso γ).hom = γ.toHom := rfl
 
 /-- **Every element of the acting group acts by an actual morphism over `Spec O`.** -/
 @[reassoc (attr := simp)]
-theorem toHom_over (γ : AutOver f) : γ.toHom ≫ f = f := Over.w γ.hom
+theorem toHom_over (γ : AutOver f) : γ.toHom ≫ f = f := Over.w γ.asIso.hom
 
 @[simp] theorem toHom_one : (1 : AutOver f).toHom = 𝟙 M := rfl
 
@@ -205,6 +205,8 @@ theorem toHom_inv_hom (γ : AutOver f) : (γ⁻¹).toHom ≫ γ.toHom = 𝟙 M :
 
 theorem toHom_injective : Function.Injective (toHom (f := f)) := by
   intro γ δ h
+  -- Mathlib Dec 2026: `Aut` is a structure wrapping the isomorphism.
+  apply Aut.ext
   apply Iso.ext
   apply Over.OverMorphism.ext
   exact h
