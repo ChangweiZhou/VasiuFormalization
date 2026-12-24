@@ -785,7 +785,7 @@ noncomputable def chartVAlgEquiv : LV ≃ₐ[AV] BV where
     laurentToBV_comp_bvToLaurent
   map_mul' := map_mul laurentToBV
   map_add' := map_add laurentToBV
-  commutes' := laurentToBV.commutes
+  map_smul' := map_smul laurentToBV
 
 theorem chartV_faithfullyFlat : Module.FaithfullyFlat AV BV := by
   -- Mathlib v4.34: Laurent polynomials are a structure, so go through the coefficient equivalence.

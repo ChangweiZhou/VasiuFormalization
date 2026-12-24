@@ -89,7 +89,7 @@ noncomputable def localization_pi_equiv_of_algEquiv
   let fR : Localization.Away (algebraMap R B π) ≃ₐ[R]
       Localization.Away (algebraMap R C π) :=
     IsLocalization.algEquivOfAlgEquiv _ _ e (by rw [Submonoid.map_powers, he])
-  refine { fR with commutes' := ?_ }
+  refine (AlgEquiv.ofCommutes (fR) (?_))
   intro x
   have hh : fR.toRingHom.comp (algebraMap (Localization.Away π)
       (Localization.Away (algebraMap R B π))) =
