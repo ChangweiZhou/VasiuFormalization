@@ -76,11 +76,11 @@ def AwayOriginalRationalNormalFormData.autCandidate : awayOriginalLimitGroundAut
     awayIntegralLevelOriginalLimitAction p hp hp5 t.L
 
 theorem AwayOriginalRationalNormalFormData.autCandidate_hom :
-    (AwayOriginalRationalNormalFormData.autCandidate p hp g hp5 t).hom.left = AwayOriginalRationalNormalFormData.schemeCandidate p hp g hp5 t := by
-  change (awayIntegralLevelOriginalLimitAction p hp hp5 t.L).hom.left ≫
+    (AwayOriginalRationalNormalFormData.autCandidate p hp g hp5 t).asIso.hom.left = AwayOriginalRationalNormalFormData.schemeCandidate p hp g hp5 t := by
+  change (awayIntegralLevelOriginalLimitAction p hp hp5 t.L).asIso.hom.left ≫
       ((originalPositiveDegreeLimitAction ((basePrime p hp).localRing)
-        (AwayOriginalRationalNormalFormData.positiveDegree p hp g t)).hom.left ≫
-        (awayIntegralLevelOriginalLimitAction p hp hp5 t.U).hom.left) = _
+        (AwayOriginalRationalNormalFormData.positiveDegree p hp g t)).asIso.hom.left ≫
+        (awayIntegralLevelOriginalLimitAction p hp hp5 t.U).asIso.hom.left) = _
   rw [awayIntegralLevelOriginalLimitAction_hom, originalPositiveDegreeLimitAction_hom,
     awayIntegralLevelOriginalLimitAction_hom]
   rfl

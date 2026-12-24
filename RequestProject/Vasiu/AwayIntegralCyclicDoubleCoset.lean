@@ -18,7 +18,7 @@ local notation "F" => awayIntegralLevelOriginalLimitAction p hp hp5
 def awayCyclicOriginalLimitAut :
     Aut (Over.mk (originalPrescribedDrinfeldLimitBase R ≫
       Spec.map (CommRingCat.ofHom (algebraMap R (CoordinateRing R))))) :=
-  originalCyclicOutgoingLimitOverIso R d hd hu
+  Aut.of (originalCyclicOutgoingLimitOverIso R d hd hu)
 local notation "T" => awayCyclicOriginalLimitAut p hp d hd hu
 
 theorem awayIntegralCyclic_sameDegree_doubleCoset
@@ -36,7 +36,7 @@ theorem awayIntegralCyclic_sameDegree_doubleCoset
         (H a).val⁻¹.val * ((H a).val.val * M) = M := by
       rw [← mul_assoc, Units.inv_mul, one_mul]
     simpa only [mul_assoc, Units.inv_mul, Units.mul_inv, one_mul, mul_one, hcancel] using! hh
-  exact awayIntegralCyclic_groundIntertwining p hp hp5 d hd hu (a⁻¹*c) (b*e⁻¹) hm
+  exact Aut.ext (awayIntegralCyclic_groundIntertwining p hp hp5 d hd hu (a⁻¹*c) (b*e⁻¹) hm)
 
 end VasiuICM
 #print axioms VasiuICM.awayIntegralCyclic_sameDegree_doubleCoset

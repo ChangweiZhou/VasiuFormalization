@@ -34,24 +34,24 @@ theorem originalDegreeGroupAction_fraction (a b : originalInvertiblePositiveDegr
   commutingImageGroupCompletionLift_fraction (originalPositiveDegreeLimitAction R) a b
 
 theorem originalDegreeGroupAction_of_hom (a : originalInvertiblePositiveDegrees R) :
-    (originalDegreeGroupAction R (Algebra.GrothendieckGroup.of a)).hom.left =
+    (originalDegreeGroupAction R (Algebra.GrothendieckGroup.of a)).asIso.hom.left =
       originalPositiveDegreeLimitMap R a := by
   rw [originalDegreeGroupAction_of, originalPositiveDegreeLimitAction_hom]
 
 theorem originalDegreeGroupAction_of_inverse (a : originalInvertiblePositiveDegrees R) :
-    (originalDegreeGroupAction R ((Algebra.GrothendieckGroup.of a)⁻¹)).hom.left =
+    (originalDegreeGroupAction R ((Algebra.GrothendieckGroup.of a)⁻¹)).asIso.hom.left =
       originalPrescribedSwapLimitMap R ≫ originalPositiveDegreeLimitMap R a ≫
         originalPrescribedSwapLimitMap R := by
   rw [map_inv,originalDegreeGroupAction_of]
   exact originalPositiveDegreeLimitAction_inverse R a
 
 theorem originalDegreeGroupAction_ground (g : OriginalDegreeGroup R) :
-    (originalDegreeGroupAction R g).hom.left ≫
+    (originalDegreeGroupAction R g).asIso.hom.left ≫
       (originalPrescribedDrinfeldLimitBase R ≫
         Spec.map (CommRingCat.ofHom (algebraMap R (CoordinateRing R)))) =
       originalPrescribedDrinfeldLimitBase R ≫
         Spec.map (CommRingCat.ofHom (algebraMap R (CoordinateRing R))) :=
-  (originalDegreeGroupAction R g).hom.w
+  (originalDegreeGroupAction R g).asIso.hom.w
 
 end VasiuICM.StandardModularUniversalProjectiveCurve
 #print axioms VasiuICM.StandardModularUniversalProjectiveCurve.originalDegreeGroupAction
