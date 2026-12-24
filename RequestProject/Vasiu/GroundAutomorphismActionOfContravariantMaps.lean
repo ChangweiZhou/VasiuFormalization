@@ -19,21 +19,24 @@ def groundIsoOfContravariantMaps (g : G) : X ≅ X where
   inv_hom_id := by rw [← hmul, mul_inv_cancel, h1]
 
 def groundActionOfContravariantMaps : G →* Aut (Over.mk r) where
-  toFun g := Over.isoMk (groundIsoOfContravariantMaps f h1 hmul g) (hover g)
+  -- Mathlib Dec 2026: `Aut` is a structure wrapping the isomorphism.
+  toFun g := .of (Over.isoMk (groundIsoOfContravariantMaps f h1 hmul g) (hover g))
   map_one' := by
+    apply Aut.ext
     apply Iso.ext
     apply Over.OverMorphism.ext
     exact h1
   map_mul' g h := by
+    apply Aut.ext
     apply Iso.ext
     apply Over.OverMorphism.ext
     exact hmul g h
 
 @[simp] theorem groundActionOfContravariantMaps_hom (g : G) :
-    (groundActionOfContravariantMaps r f h1 hmul hover g).hom.left = f g := rfl
+    (groundActionOfContravariantMaps r f h1 hmul hover g).asIso.hom.left = f g := rfl
 
 @[simp] theorem groundActionOfContravariantMaps_inv (g : G) :
-    (groundActionOfContravariantMaps r f h1 hmul hover g).inv.left = f g⁻¹ := rfl
+    (groundActionOfContravariantMaps r f h1 hmul hover g).asIso.inv.left = f g⁻¹ := rfl
 
 end VasiuICM
 #print axioms VasiuICM.groundActionOfContravariantMaps

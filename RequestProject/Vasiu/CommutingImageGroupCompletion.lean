@@ -11,12 +11,14 @@ variable {M G : Type*} [CommMonoid M] [Group G]
 def commutingImageSubgroup (f : M →* G) : Subgroup G :=
   Subgroup.closure (Set.range f)
 
+-- Mathlib Dec 2026: the closure lemma gives unbundled commutativity, which is then bundled.
 def commutingImageCommGroup (f : M →* G) : CommGroup (commutingImageSubgroup f) :=
-  Subgroup.isMulCommutative_closure (by
+  haveI : IsMulCommutative (commutingImageSubgroup f) := Subgroup.isMulCommutative_closure (by
     rintro x ⟨a,rfl⟩ y ⟨b,rfl⟩
     intro _
     show f a * f b = f b * f a
     rw [← f.map_mul, ← f.map_mul, mul_comm a b])
+  open scoped IsMulCommutative in inferInstance
 
 def commutingImageHom (f : M →* G) : M →* commutingImageSubgroup f where
   toFun a := ⟨f a, Subgroup.subset_closure ⟨a,rfl⟩⟩
