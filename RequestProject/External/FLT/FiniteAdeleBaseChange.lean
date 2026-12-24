@@ -178,17 +178,17 @@ def mapAdeles : FiniteAdeleRing A F →+* FiniteAdeleRing B L where
     simp only [Set.mem_setOf_eq] at hw
     simpa [Set.mem_preimage, localEmbedding_integral_iff] using! hw⟩
   map_one' := by
-    ext w
-    exact map_one (localEmbedding F L w)
+    ext w : 1
+    exact map_one (localEmbedding (A := A) F L w)
   map_mul' x y := by
-    ext w
-    exact map_mul (localEmbedding F L w) _ _
+    ext w : 1
+    exact map_mul (localEmbedding (A := A) F L w) _ _
   map_zero' := by
-    ext w
-    exact map_zero (localEmbedding F L w)
+    ext w : 1
+    exact map_zero (localEmbedding (A := A) F L w)
   map_add' x y := by
-    ext w
-    exact map_add (localEmbedding F L w) _ _
+    ext w : 1
+    exact map_add (localEmbedding (A := A) F L w) _ _
 
 @[simp]
 theorem mapAdeles_apply (x : FiniteAdeleRing A F) (w : HeightOneSpectrum B) :
@@ -212,8 +212,8 @@ diagonal embeddings**: the square formed by `F → L`, `F → A_{F,f}`,
 theorem mapAdeles_diagonal (t : F) :
     mapAdeles F L (algebraMap F (FiniteAdeleRing A F) t) =
       algebraMap L (FiniteAdeleRing B L) (algebraMap F L t) := by
-  ext w
-  exact localEmbedding_coe F L w t
+  ext w : 1
+  exact localEmbedding_coe (A := A) F L w t
 
 /-- Each local embedding is continuous (`AdicCompletionEmbedding`). -/
 theorem localEmbedding_continuous (w : HeightOneSpectrum B) :
