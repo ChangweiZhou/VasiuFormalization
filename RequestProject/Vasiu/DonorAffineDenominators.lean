@@ -118,7 +118,7 @@ theorem affine_exists_pow_smul_lift (f : Γ(X, U)) (s : Γ(F, X.basicOpen f)) :
     congr 1
   letI := hloc
   obtain ⟨⟨t, ⟨_, n, rfl⟩⟩, ht⟩ := IsLocalizedModule.surj
-    (Submonoid.powers f) ((modulesSpecToSheaf.obj M).val.map ρ).hom (e₁.inv s)
+    (Submonoid.powers f) ((modulesSpecToSheaf.obj M).obj.map ρ).hom (e₁.inv s)
   change f ^ n • e₁.inv s = M.presheaf.map ρ t at ht
   refine ⟨n, e₀.hom t, ?_⟩
   have hr := congrArg (fun k : Γ(M, ⊤) ⟶ Γ(F, X.basicOpen f) ↦ k t) hres
@@ -164,7 +164,7 @@ theorem affine_exists_pow_smul_eq_zero (f : Γ(X, U)) (t : Γ(F, U))
     simpa only [Iso.inv_hom_id_apply, ht, map_zero] using! hr
   letI := hloc
   obtain ⟨⟨_, n, rfl⟩, hn⟩ := (IsLocalizedModule.eq_zero_iff (.powers f)
-    ((modulesSpecToSheaf.obj M).val.map ρ).hom).mp hz
+    ((modulesSpecToSheaf.obj M).obj.map ρ).hom).mp hz
   refine ⟨n, ?_⟩
   have hs := affineSectionsIso_smul F hU ⊤ U htop le_rfl (f ^ n) (e₀.inv t)
   change e₀.hom (f ^ n • e₀.inv t) =
