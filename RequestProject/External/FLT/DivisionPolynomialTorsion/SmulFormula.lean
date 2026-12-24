@@ -177,7 +177,9 @@ def slopeOne : Univ.Field :=
 lemma slopeOne_eq_neg_div : slopeOne = -polyToField curve.polynomialX / ψᵤ 2 := by
   rw [slopeOne, Affine.slope_of_Y_ne rfl smulY_one_ne_negY, smulY_one_sub_negY, Affine.polynomialX]
   congr
-  simp [algebraMap_field_eq_comp, Polynomial.algebraMap_apply, map_ofNat]
+  -- Mathlib Dec 2026: simp leaves the constants as `single 0 _`, which is `C _` by definition.
+  simp [algebraMap_field_eq_comp, map_ofNat]
+  rfl
 
 private lemma addX_smul_one_smul_one_aux {F} [Field F] {a₁ a₂ x dx dy : F} (h0 : dy ≠ 0) :
     (-dx / dy) ^ 2 + a₁ * (-dx / dy) - a₂ - x - x - x =
