@@ -180,9 +180,12 @@ theorem det_mul_repr_mem {α : L} (hαA : α ∈ A) (hα : IsNB A, α) {a : L} (
   have hWc : W *ᵥ cv = v := by
     funext ρ
     simp only [hv, Matrix.mulVec, dotProduct, hW, conjMatrix, Matrix.of_apply, hcv]
-    conv_rhs => rw [← hsum, Finset.smul_sum]
+    -- Mathlib Dec 2026: the action of `G` on `L` is found as a plain `SMulZeroClass`, so
+    -- distribute it over the sum by the automorphisms themselves.
+    have hρ : ∀ x : L, ρ • x = ((ρ : Gal(L/K)) : L ≃ₐ[K] L) x := fun _ => rfl
+    conv_rhs => rw [← hsum, hρ, map_sum]
     refine Finset.sum_congr rfl fun σ _ => ?_
-    rw [smul_mul', smul_coe_fixed, mul_smul, mul_comm]
+    rw [← hρ, smul_mul', smul_coe_fixed, mul_smul, mul_comm]
   have hadj : W.adjugate *ᵥ v = W.det • cv := by
     rw [← hWc, Matrix.mulVec_mulVec, Matrix.adjugate_mul, Matrix.smul_mulVec, Matrix.one_mulVec]
   have hσ := congr_fun hadj σ
