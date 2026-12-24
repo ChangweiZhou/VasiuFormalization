@@ -23,8 +23,8 @@ def traceOriginKernelTargetMap : YAffineRing V →+* TraceOriginKernelLocalized 
 include hU hV in
 theorem traceOriginKernelTargetMap_ideal :
     (nativeYOriginIdeal V).map (traceOriginKernelTargetMap V u D A B q θ) =
-      Ideal.span ({algebraMap (TraceOriginLocalized u D B) (TraceOriginKernelLocalized u D A B q)
-        (traceOriginLocalizationMap u D B u)} : Set (TraceOriginKernelLocalized u D A B q)) := by
+      Ideal.span ({(algebraMap (TraceOriginLocalized u D B) (TraceOriginKernelLocalized u D A B q)
+        (traceOriginLocalizationMap u D B u))} : Set (TraceOriginKernelLocalized u D A B q)) := by
   rw [nativeYOriginIdeal, Ideal.map_span, Set.image_insert_eq, Set.image_singleton]
   change Ideal.span ({algebraMap _ _ (θ (affineU V)),
     algebraMap _ _ (θ (affineV V))} : Set (TraceOriginKernelLocalized u D A B q)) = _

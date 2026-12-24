@@ -59,8 +59,8 @@ theorem identityDivisorModule_field_cechH1Trivial (n : ℕ)
     infer_instance
   letI := hsubH1
   letI : Subsingleton (F.H' 1 (_root_.Opens.mayerVietorisSquare U V).X₄) := hsubH1
-  have hdiff : ∀ d : F.val.obj (op (U ⊓ V)),
-      ∃ (a : F.val.obj (op U)) (b : F.val.obj (op V)),
+  have hdiff : ∀ d : F.obj.obj (op (U ⊓ V)),
+      ∃ (a : F.obj.obj (op U)) (b : F.obj.obj (op V)),
         sres F inf_le_left a - sres F inf_le_right b = d := by
     intro d
     exact (mayerVietorisSectionClass_eq_zero_iff

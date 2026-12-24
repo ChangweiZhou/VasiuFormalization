@@ -65,11 +65,13 @@ def cyclicCosetTranslationIso (c : ZMod n) :
 
 def cyclicCosetTranslationAction : Multiplicative (ZMod n) →*
     Aut (G.cyclicCosetComplement n P Q b).toScheme where
-  toFun c := G.cyclicCosetTranslationIso n P Q hP hQ b c.toAdd
+  toFun c := Aut.of (G.cyclicCosetTranslationIso n P Q hP hQ b c.toAdd)
   map_one' := by
+    apply Aut.ext
     apply Iso.ext
     exact G.cyclicCosetTranslationMap_zero n P Q hP hQ b
   map_mul' c d := by
+    apply Aut.ext
     apply Iso.ext
     change G.cyclicCosetTranslationMap n P Q hP hQ b (c.toAdd+d.toAdd) =
       G.cyclicCosetTranslationMap n P Q hP hQ b d.toAdd ≫

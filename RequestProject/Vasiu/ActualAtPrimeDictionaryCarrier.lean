@@ -9,15 +9,15 @@ abbrev actualPolynomialExpected (p : ℕ) (hp : p.Prime) :=
 abbrev actualPolynomialDirect (p : ℕ) (hp : p.Prime) :=
   @Polynomial (basePrime p hp).localRing (actualBaseDirectSemiring p hp)
 abbrev actualPolynomialExpectedRing (p : ℕ) (hp : p.Prime) : CommRing (actualPolynomialExpected p hp) :=
-  @Polynomial.commRing (basePrime p hp).localRing
+  @AddMonoidAlgebra.commRing (basePrime p hp).localRing ℕ
     (OreLocalization.instCommRing
       (R := NumberField.RingOfIntegers ModularCurveShimura.adjointReflexField.field)
-      (S := (basePrime p hp).prime.primeCompl))
+      (S := (basePrime p hp).prime.primeCompl)) _
 abbrev actualPolynomialDirectRing (p : ℕ) (hp : p.Prime) : CommRing (actualPolynomialDirect p hp) :=
-  @Polynomial.commRing (basePrime p hp).localRing
+  @AddMonoidAlgebra.commRing (basePrime p hp).localRing ℕ
     (OreLocalization.instCommRing
       (R := NumberField.RingOfIntegers ModularCurveShimura.adjointReflexField.field)
-      (S := (basePrime p hp).prime.primeCompl))
+      (S := (basePrime p hp).prime.primeCompl)) _
 
 variable (p : ℕ) (hp : p.Prime)
 variable (i : ThreeDivisibleUnitDrinfeldLevel (basePrime p hp).localRing)

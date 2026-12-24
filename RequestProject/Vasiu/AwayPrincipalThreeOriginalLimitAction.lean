@@ -25,7 +25,7 @@ def awayPrincipalThreeOriginalLimitAction :
 
 @[reassoc] theorem awayPrincipalThreeOriginalLimitAction_over
     (g : generalLinearTwoAwayFromPPrincipalLevel p hp 3) :
-    (awayPrincipalThreeOriginalLimitAction p hp hp5 g).hom.left ≫
+    (awayPrincipalThreeOriginalLimitAction p hp hp5 g).asIso.hom.left ≫
       originalPrescribedDrinfeldLimitBase ((basePrime p hp).localRing) =
       originalPrescribedDrinfeldLimitBase ((basePrime p hp).localRing) :=
   originalCompatibleKernelLimitAction_over ((basePrime p hp).localRing)

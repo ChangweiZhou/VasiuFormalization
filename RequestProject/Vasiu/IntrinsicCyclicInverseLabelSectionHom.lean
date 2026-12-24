@@ -49,7 +49,7 @@ theorem cyclicInverseLabelSectionHom_translation (c : Multiplicative (ZMod n)) :
 
 theorem cyclicInverseLabelSectionHom_action (c : Multiplicative (ZMod n)) :
     G.quotientLabelTranslation (G.cyclicInverseLabelSectionHom n P Q hP hQ) c =
-      (G.cyclicBasisTranslationAction n P Q hP hQ c⁻¹).hom := by
+      (G.cyclicBasisTranslationAction n P Q hP hQ c⁻¹).asIso.hom := by
   exact G.cyclicInverseLabelSectionHom_translation n P Q hP hQ c
 
 end VasiuICM.CommGroupSchemeOver

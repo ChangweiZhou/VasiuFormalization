@@ -22,7 +22,7 @@ local instance compositionReadbackKernelDivisionMonoid :
 theorem originalCompatibleKernelLimitAction_comp_projection
     (ρ : Γ →* OriginalCompatibleThreeKernelGroup R) (g : Γ)
     (i : ThreeDivisibleUnitDrinfeldLevel R) :
-    ((originalCompatibleKernelLimitAction R).comp ρ g).hom.left ≫
+    ((originalCompatibleKernelLimitAction R).comp ρ g).asIso.hom.left ≫
         originalPrescribedDrinfeldLimitProjection R i =
       originalPrescribedDrinfeldLimitProjection R i ≫
         originalReductionKernelMap R (i := (originalUnitDrinfeldLevelThree R).val)
