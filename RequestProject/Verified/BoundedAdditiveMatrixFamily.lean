@@ -345,13 +345,10 @@ theorem twoVarToNested_bivariateAt_zero_apply
     (F.bivariateAt 0).map twoVarToNested i j =
       Polynomial.C (F.universalPolynomial i j) := by
   unfold bivariateAt universalPolynomial
-  simp
-  simp only [Matrix.sum_apply]
-  rw [map_sum]
-  congr 1
-  simp
+  -- Mathlib Dec 2026: unfold the matrix entries first, then compare term by term.
+  simp only [Matrix.map_apply, Matrix.sum_apply, Matrix.smul_apply, map_sum, smul_eq_mul]
   refine Finset.sum_congr rfl fun k _ => ?_
-  rw [mul_comm]
+  simp only [map_mul, map_pow, twoVarToNested_X_zero, twoVarToNested_C]
 
 /-- **The one-variable factor in the corrected AE.3 argument becomes an outer
 polynomial with constant inner coefficients.** -/

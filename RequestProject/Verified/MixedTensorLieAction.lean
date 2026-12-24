@@ -43,16 +43,24 @@ theorem rTensorHom_lie {U V : Type*} [AddCommGroup U] [Module k U]
     [AddCommGroup V] [Module k V] (P Q : Module.End k U) :
     ⁅LinearMap.rTensorHom V P, LinearMap.rTensorHom V Q⁆ =
       LinearMap.rTensorHom V ⁅P, Q⁆ := by
-  ext
-  simp [Module.End.lie_apply, TensorProduct.sub_tmul]
+  -- Mathlib Dec 2026: `ext` stops at elements of the tensor product, so induct on them.
+  refine LinearMap.ext fun x => ?_
+  induction x using TensorProduct.induction_on with
+  | zero => simp
+  | tmul u v => simp [Module.End.lie_apply, TensorProduct.sub_tmul]
+  | add x y hx hy => rw [map_add, map_add, hx, hy]
 
 /-- Left tensoring an endomorphism preserves commutators. -/
 theorem lTensorHom_lie {U V : Type*} [AddCommGroup U] [Module k U]
     [AddCommGroup V] [Module k V] (P Q : Module.End k V) :
     ⁅LinearMap.lTensorHom U P, LinearMap.lTensorHom U Q⁆ =
       LinearMap.lTensorHom U ⁅P, Q⁆ := by
-  ext
-  simp [Module.End.lie_apply, TensorProduct.tmul_sub]
+  -- Mathlib Dec 2026: `ext` stops at elements of the tensor product, so induct on them.
+  refine LinearMap.ext fun x => ?_
+  induction x using TensorProduct.induction_on with
+  | zero => simp
+  | tmul u v => simp [Module.End.lie_apply, TensorProduct.tmul_sub]
+  | add x y hx hy => rw [map_add, map_add, hx, hy]
 
 /-- **Commutator of sums used in §3.1.**  If the two cross pairs of
 endomorphisms commute, the commutator of the two sums is the sum of the two
