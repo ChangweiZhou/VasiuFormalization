@@ -65,7 +65,7 @@ theorem awayOriginalRationalLimitAction_of_normalForm
 theorem awayOriginalRationalLimitAction_hom
     (g : GeneralLinearTwoAwayFromPMatrixGroup (q:=p) (hq:=hp))
     (t : AwayOriginalRationalNormalFormData p hp g) :
-    (awayOriginalRationalLimitAction p hp hp5 g).hom.left =
+    (awayOriginalRationalLimitAction p hp hp5 g).asIso.hom.left =
       AwayOriginalRationalNormalFormData.schemeCandidate p hp g hp5 t := by
   rw [awayOriginalRationalLimitAction_of_normalForm p hp hp5 g t,
     AwayOriginalRationalNormalFormData.autCandidate_hom]
