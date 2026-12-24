@@ -17,7 +17,7 @@ theorem wittNegation_weightedHomogeneous (n : ℕ) :
     IsWeightedHomogeneous (fun j : Fin 1 × ℕ => p^j.2) (WittVector.wittNeg p n) (p^n) := by
   classical
   induction n using Nat.strong_induction_on with
-  | h n ih =>
+  | ind n ih =>
     have hterm (i : ℕ) (hi : i ≤ n) :
         IsWeightedHomogeneous (fun j : Fin 1 × ℕ => p^j.2)
           (C ((p:ℤ)^i) * (X (0,i) : P)^(p^(n-i))) (p^n) := by

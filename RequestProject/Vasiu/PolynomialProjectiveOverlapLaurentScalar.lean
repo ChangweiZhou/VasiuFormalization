@@ -43,8 +43,7 @@ def polynomialProjectiveOverlapLaurentAlgEquiv (hJ : J.Nonempty) :
       Proj.basicOpen (MvPolynomial.homogeneousSubmodule (Fin N) R) (partialLaurentDenominator N J R)) ≃ₐ[R]
         partialLaurentWeightComponent N J R 0 := by
   letI := (polynomialProjectiveOverlapConstants N J R).toAlgebra
-  exact { polynomialProjectiveOverlapLaurentEquiv N J R hJ with
-    commutes' := polynomialProjectiveOverlapLaurentEquiv_constants N J R hJ }
+  exact (AlgEquiv.ofCommutes (polynomialProjectiveOverlapLaurentEquiv N J R hJ) (polynomialProjectiveOverlapLaurentEquiv_constants N J R hJ))
 
 end VasiuICM
 #print axioms VasiuICM.polynomialProjectiveOverlap_chart_structure

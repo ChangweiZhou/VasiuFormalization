@@ -86,7 +86,7 @@ theorem standardRootSignatures_injective
 /-- **Explicit integral candidate for a full mixed-range character in
 corrected AE.3.**  It is the intersection, over actual standard roots, of the
 operator-recovered labelled string-position submodules. -/
-def mixedCharacterSubmodule (D : MixedRangeSl2WeightRecoveryData p s R K M)
+noncomputable def mixedCharacterSubmodule (D : MixedRangeSl2WeightRecoveryData p s R K M)
     (χ : D.Character) : Submodule R M :=
   ⨅ α, (D.stringData α).positionSubmodule
     (D.stringLabel α χ) (D.stringPosition α χ)

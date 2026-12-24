@@ -80,7 +80,7 @@ theorem identityDivisorOffIdentityCoordinate_mem_subring
         A.identityDivisorOffIdentityCoordinate n W hW s ∈ T := by
     intro n
     induction n using Nat.strong_induction_on with
-    | h n ih =>
+    | ind n ih =>
       intro hn s
       by_cases h1 : n = 1
       · subst n

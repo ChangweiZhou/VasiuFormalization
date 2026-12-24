@@ -62,7 +62,7 @@ theorem corootWeight_natAbs_le_two_mul_s
 /-- **Aggregate integral coroot-weight submodule in corrected AE.3.**  It is
 the span of every supplied basis position of integer weight `m`, across all
 multiplicity labels.  Its public index is only `m`. -/
-def corootWeightSubmodule
+noncomputable def corootWeightSubmodule
     (D : StandardSl2CorootWeightData (R := R) (M := M)) (m : ℤ) :
     Submodule R M :=
   Submodule.span R (D.strings.basis ''

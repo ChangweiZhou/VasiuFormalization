@@ -19,7 +19,7 @@ theorem wittMultiplication_leftWeightedHomogeneous (n : ℕ) :
       (WittVector.wittMul p n) (p^n) := by
   classical
   induction n using Nat.strong_induction_on with
-  | h n ih =>
+  | ind n ih =>
     have hterm (j : Fin 2) (i : ℕ) (hi : i ≤ n) :
         IsWeightedHomogeneous (fun j : Fin 2 × ℕ => if j.1=0 then p^j.2 else 0)
           (C ((p:ℤ)^i) * (X (j,i) : P)^(p^(n-i))) (if j=0 then p^n else 0) := by

@@ -9,7 +9,7 @@ theorem oddPrime_witt_ghostZero_coeff_dvd (p : ℕ) [Fact p.Prime] (hp : 3 ≤ p
     ∀ n : ℕ, (p : ℤ)^(n+1) ∣ x.coeff n := by
   intro n
   induction n using Nat.strong_induction_on with
-  | h n ih =>
+  | ind n ih =>
     by_cases hn : n = 0
     · subst n
       simpa using! h0

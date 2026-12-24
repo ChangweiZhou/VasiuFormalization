@@ -10,7 +10,7 @@ theorem wittAddition_weightedHomogeneous (n : ℕ) :
     IsWeightedHomogeneous (fun j : Fin 2 × ℕ => p ^ j.2) (WittVector.wittAdd p n) (p^n) := by
   classical
   induction n using Nat.strong_induction_on with
-  | h n ih =>
+  | ind n ih =>
     have hterm (j : Fin 2) (i : ℕ) (hi : i ≤ n) :
         IsWeightedHomogeneous (fun j : Fin 2 × ℕ => p ^ j.2) (C ((p:ℤ)^i) * (X (j,i) : P)^(p^(n-i))) (p^n) := by
       have hh := (isWeightedHomogeneous_X (R := ℤ) (fun j : Fin 2 × ℕ => p ^ j.2) (j,i)).pow (p^(n-i))

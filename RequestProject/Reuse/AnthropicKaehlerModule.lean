@@ -34,7 +34,7 @@ def kaehlerPresheaf : X.PresheafOfModules :=
   _root_.PresheafOfModulesOfCommRing.DifferentialsConstruction.relativeDifferentials' f.constToPresheaf
 
 def kaehler : X.Modules :=
-  (_root_.PresheafOfModules.sheafification (𝟙 X.ringCatSheaf.val)).obj f.kaehlerPresheaf
+  (_root_.PresheafOfModules.sheafification (𝟙 X.ringCatSheaf.obj)).obj f.kaehlerPresheaf
 
 def topDifferentials (d : ℕ) : X.Modules :=
   Scheme.Modules.det d f.kaehler
@@ -53,17 +53,17 @@ instance kaehlerPresheafModule (U : X.Opens) :
 
 def kaehlerToSections (U : X.Opens) :
     (f.kaehlerPresheaf.obj (op U) : Type u) → (Γ(f.kaehler, U) : Type u) :=
-  fun s => (((PresheafOfModules.sheafificationAdjunction (𝟙 X.ringCatSheaf.val)).unit.app
+  fun s => (((PresheafOfModules.sheafificationAdjunction (𝟙 X.ringCatSheaf.obj)).unit.app
     f.kaehlerPresheaf).app (op U)).hom s
 
 def kaehlerToSectionsₗ (U : X.Opens) :
     (f.kaehlerPresheaf.obj (op U)) →ₗ[Γ(X, U)] (Γ(f.kaehler, U) : Type u) :=
-  (((PresheafOfModules.sheafificationAdjunction (𝟙 X.ringCatSheaf.val)).unit.app
+  (((PresheafOfModules.sheafificationAdjunction (𝟙 X.ringCatSheaf.obj)).unit.app
     f.kaehlerPresheaf).app (op U)).hom
 
 def topToSections (d : ℕ) (U : X.Opens) :
     (⋀[Γ(X, U)]^d (f.kaehlerPresheaf.obj (op U)) : Type u) → (Γ(f.topDifferentials d, U) : Type u) :=
-  fun s => (((PresheafOfModules.sheafificationAdjunction (𝟙 X.ringCatSheaf.val)).unit.app
+  fun s => (((PresheafOfModules.sheafificationAdjunction (𝟙 X.ringCatSheaf.obj)).unit.app
       ((Scheme.Modules.presheafExteriorPower X d).obj f.kaehler.val)).app (op U)).hom
     (exteriorPower.map d (f.kaehlerToSectionsₗ U) s)
 

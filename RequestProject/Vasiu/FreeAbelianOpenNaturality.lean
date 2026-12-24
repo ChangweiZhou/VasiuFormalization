@@ -19,7 +19,7 @@ abbrev freeAbelianOpenMap {U V : C} (f : V ⟶ U) :
 lemma freeAbelianOpen_map_gen {U V : C} (f : V ⟶ U) :
     ((yoneda ⋙ (Functor.whiskeringRight _ _ _).obj AddCommGrpCat.free ⋙
       presheafToSheaf J _).map f).hom.app (op V) (gen V) =
-      (freeAbelianOpen J U).val.map f.op (gen U) := by
+      (freeAbelianOpen J U).obj.map f.op (gen U) := by
   have h1 := ConcreteCategory.congr_hom (NatTrans.congr_app (toSheafify_naturality J
     (Functor.whiskerRight (yoneda.map f) AddCommGrpCat.free)) (op V)) (FreeAbelianGroup.of (𝟙 V))
   have h2 := ConcreteCategory.congr_hom
@@ -36,7 +36,7 @@ lemma freeAbelianOpen_map_gen {U V : C} (f : V ⟶ U) :
 lemma freeAbelianOpenHomEquiv_precomp {U V : C} (f : V ⟶ U)
     (F : Sheaf J AddCommGrpCat.{v}) (φ : freeAbelianOpen J U ⟶ F) :
     freeAbelianOpenHomEquiv V F (freeAbelianOpenMap f ≫ φ) =
-      F.val.map f.op (freeAbelianOpenHomEquiv U F φ) := by
+      F.obj.map f.op (freeAbelianOpenHomEquiv U F φ) := by
   rw [freeAbelianOpenHomEquiv_apply, freeAbelianOpenHomEquiv_apply]
   change φ.hom.app (op V) ((freeAbelianOpenMap f).hom.app (op V) (gen V)) = _
   erw [freeAbelianOpen_map_gen f]

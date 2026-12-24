@@ -194,7 +194,7 @@ private lemma Aux.of_eq_iSup_basicOpen {M : (Spec R).Modules} (V : (Spec R).Open
 
 private lemma isLocalizing_iff_aux (M : (Spec R).Modules) :
     IsLocalizing (modulesSpecToSheaf.obj M) ↔ Aux M ⊤ := by
-  let φ (f : R) := ((modulesSpecToSheaf.obj M).val.map (basicOpen f).leTop.op).hom
+  let φ (f : R) := ((modulesSpecToSheaf.obj M).obj.map (basicOpen f).leTop.op).hom
   refine ⟨fun h ↦ ?_, fun h f ↦ IsLocalizedModule.Away.mk_of_addCommGroup ?_ ?_ ?_⟩
   · have hf (f : R) : IsLocalizedModule.Away f (φ f) := h f
     refine ⟨fun f hle s ↦ ?_, fun f hle s hs ↦ ?_⟩
@@ -242,10 +242,10 @@ private lemma aux_basicOpen_of_aux_restrict (M : (Spec R).Modules) (g : R)
     simp only [Category.assoc, ← M.presheaf.map_comp]
     congr 1
   letI (V : (Spec R).Opens) : Module R Γ(M, V) :=
-    inferInstanceAs (Module R ((modulesSpecToSheaf.obj M).val.obj (op V)))
+    inferInstanceAs (Module R ((modulesSpecToSheaf.obj M).obj.obj (op V)))
   letI (V : (Spec (CommRingCat.of (Localization.Away g))).Opens) :
       Module (Localization.Away g) Γ(M', V) :=
-    inferInstanceAs (Module (Localization.Away g) ((modulesSpecToSheaf.obj M').val.obj (op V)))
+    inferInstanceAs (Module (Localization.Away g) ((modulesSpecToSheaf.obj M').obj.obj (op V)))
   have he_smul (f : R) (hf : basicOpen f ≤ basicOpen g) (r : R)
       (s : Γ(M', basicOpen (a f))) : (e f hf).hom (a r • s : Γ(M', basicOpen (a f))) =
         (r • (e f hf).hom s : Γ(M, basicOpen f)) := by

@@ -17,16 +17,18 @@ variable (R : Type*) [CommRing R] (F : ℤ[X]) (hF : F.Monic) (a : R)
 variable (ha : (F.map (Int.castRingHom R)).IsRoot a)
 variable (hu : IsUnit ((F.map (Int.castRingHom R)).derivative.eval a))
 
+-- Mathlib Dec 2026: the integer actions in the equivalence's type are taken by unification,
+-- because instance search finds a different but equal integer action on the localization.
 theorem monicIntegerEtaleRootMap_away_numerators :
     ((monicIntegerEtaleRootMap R F hF a ha hu).toRingHom.comp
-      (monicIntegerEtalePair F hF).equivAwayAdjoinRoot.symm.toRingHom).comp
+      (@AlgEquiv.toRingEquiv _ _ _ _ _ _ _ (_) (_) (monicIntegerEtalePair F hF).equivAwayAdjoinRoot).symm.toRingHom).comp
         (algebraMap (AdjoinRoot F) (Localization.Away (AdjoinRoot.mk F F.derivative))) =
       monicIntegerRootMap R F a ha := by
   apply AdjoinRoot.ringHom_ext
   · ext n
     simp
   · change monicIntegerEtaleRootMap R F hF a ha hu
-      ((monicIntegerEtalePair F hF).equivAwayAdjoinRoot.symm
+      ((@AlgEquiv.toRingEquiv _ _ _ _ _ _ _ (_) (_) (monicIntegerEtalePair F hF).equivAwayAdjoinRoot).symm
         (algebraMap (AdjoinRoot F) (Localization.Away (AdjoinRoot.mk F F.derivative)) (AdjoinRoot.root F))) = _
     have hr := standardEtaleAway_symm_root (monicIntegerEtalePair F hF)
     have hm := congrArg (monicIntegerEtaleRootMap R F hF a ha hu) hr

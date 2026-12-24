@@ -50,7 +50,7 @@ section Summands
 variable {ι : Type} (X : ι → Scheme.{0})
 
 /-- The open image in `∐ X` of the `i`-th summand. -/
-def summandRange (i : ι) : Set (∐ X : Scheme.{0}) :=
+noncomputable def summandRange (i : ι) : Set (∐ X : Scheme.{0}) :=
   Set.range (Limits.Sigma.ι X i).base
 
 theorem isOpen_summandRange (i : ι) : IsOpen (summandRange X i) :=
@@ -76,7 +76,7 @@ section Grouping
 variable {G : Scheme.{0}} {ι : Type} {X : ι → Scheme.{0}}
 
 /-- The preimage in `G` of the `i`-th summand under `u`. -/
-def summandPreimage (u : G ⟶ ∐ X) (i : ι) : Set G :=
+noncomputable def summandPreimage (u : G ⟶ ∐ X) (i : ι) : Set G :=
   u.base ⁻¹' summandRange X i
 
 theorem isOpen_summandPreimage (u : G ⟶ ∐ X) (i : ι) :
@@ -119,7 +119,7 @@ section ComponentGrouping
 variable {Y G : Scheme.{0}} [IsLocallyNoetherian Y] {ι : Type} {X : ι → Scheme.{0}}
 
 /-- The preimage in `G` of the irreducible component of `y ∈ Y`. -/
-def componentPreimage (q : G ⟶ Y) (y : Y) : Set G :=
+noncomputable def componentPreimage (q : G ⟶ Y) (y : Y) : Set G :=
   q.base ⁻¹' irreducibleComponent y
 
 /-- With dense image, the preimage of an irreducible component is nonempty:

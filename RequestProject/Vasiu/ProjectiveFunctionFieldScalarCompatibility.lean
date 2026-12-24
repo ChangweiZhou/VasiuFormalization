@@ -64,14 +64,13 @@ theorem exists_projectiveFunctionField_ratFuncAlgEquiv (K : Type u) [Field K] :
   letI := (zeroChartPolynomialFunctionFieldMap K).toAlgebra
   obtain ⟨e,he,hX⟩ := exists_projectiveFunctionField_ratFuncEquiv K
   let eK : (P1Proj K).functionField ≃ₐ[K] RatFunc K :=
-    { e.toRingEquiv with
-      commutes' := fun k => by
+    (AlgEquiv.ofCommutes (e.toRingEquiv) (fun k => by
         have hk := RingHom.congr_fun (zeroChartPolynomialFunctionField_comp_C K) k
         change e ((Spec.preimage ((P1Proj K).fromSpecStalk (genericPoint (P1Proj K)) ≫ p1Struct K)).hom k) = _
         rw [← hk]
         change e (zeroChartPolynomialFunctionFieldMap K (Polynomial.C k)) = _
         rw [he]
-        exact RatFunc.algebraMap_C k }
+        exact RatFunc.algebraMap_C k))
   exact ⟨eK,he,hX⟩
 
 end VasiuICM.ProjectiveLine

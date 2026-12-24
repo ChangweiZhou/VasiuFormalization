@@ -24,7 +24,7 @@ theorem moduleForget_preservesFiniteColimits (X : Scheme.{u}) :
   let L := PresheafOfModules.sheafification.{u} (𝟙 R.obj)
   let I := SheafOfModules.forget.{u} R
   let U := SheafOfModules.toSheaf.{u} R
-  let adj : L ⊣ I := PresheafOfModules.sheafificationAdjunction.{u} (𝟙 R.val)
+  let adj : L ⊣ I := PresheafOfModules.sheafificationAdjunction.{u} (𝟙 R.obj)
   haveI : IsIso adj.counit := Adjunction.counit_isIso_of_R_fully_faithful adj
   haveI : PreservesFiniteColimits (L ⋙ U) := by
     change PreservesFiniteColimits
