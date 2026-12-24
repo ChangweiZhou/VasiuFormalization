@@ -90,6 +90,7 @@ theorem cmFieldBasis_zero : cmFieldBasis 0 = 1 := by
   simp [cmFieldBasis, QuadraticAlgebra.basis, Module.Basis.map_apply,
     QuadraticAlgebra.linearEquivTuple,
     quadraticFieldEquiv, toCMField, QuadraticAlgebra.lift]
+  all_goals simp [QuadraticAlgebra.re_one, QuadraticAlgebra.im_one]
 theorem cmFieldBasis_one : cmFieldBasis 1 = imaginary := by
   simp [cmFieldBasis, QuadraticAlgebra.basis, Module.Basis.map_apply,
     QuadraticAlgebra.linearEquivTuple,
@@ -286,16 +287,16 @@ theorem cmTensorEquiv_tmul (k : CMCocharacterDescent.K) (a : A) :
         a * algebraMap ℚ A (quadraticFieldEquiv.symm k).im⟩ := by
   change tensorToQuadratic A (a ⊗ₜ[ℚ] quadraticFieldEquiv.symm k) = _
   have hr (r : ℚ) : algebraMap ℚ (QA A) r = ⟨algebraMap ℚ A r, 0⟩ := rfl
-  ext <;> simp [tensorToQuadratic, extendCoefficients, QuadraticAlgebra.lift,
-    Algebra.smul_def, hr]
+  -- Mathlib Dec 2026: `Algebra.smul_def` with `hr` loops in simp; finish by hand.
+  ext <;> simp [tensorToQuadratic, extendCoefficients, QuadraticAlgebra.lift]
+  all_goals rw [Algebra.smul_def, mul_comm]
 
 variable {B : Type*} [CommRing B] [Algebra ℚ B]
 
 theorem cmTensorEquiv_natural (f : A →ₐ[ℚ] B) (x : CMCocharacterDescent.K ⊗[ℚ] A) :
     cmTensorEquiv B (Algebra.TensorProduct.map (AlgHom.id ℚ CMCocharacterDescent.K) f x) =
       ⟨f (cmTensorEquiv A x).re, f (cmTensorEquiv A x).im⟩ := by
-  induction x using TensorProduct.induction_on with
-  | zero => simp; rfl
+  induction x using TensorProduct.inductionOn with
   | tmul k a => simp [cmTensorEquiv_tmul]
   | add x y hx hy => simp [hx, hy]; rfl
 
