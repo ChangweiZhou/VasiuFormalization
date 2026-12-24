@@ -16,8 +16,8 @@ variable (p : ℕ) (hp : p.Prime) (hp5 : 5 ≤ p)
 
  theorem awayOriginalRepresentedLimitAction_principalThree_hom
     (g : generalLinearTwoAwayFromPPrincipalLevel p hp 3) :
-    (awayOriginalRepresentedLimitAction p hp hp5 g.val).hom.left =
-      (awayPrincipalThreeOriginalLimitAction p hp hp5 g).hom.left := by
+    (awayOriginalRepresentedLimitAction p hp hp5 g.val).asIso.hom.left =
+      (awayPrincipalThreeOriginalLimitAction p hp hp5 g).asIso.hom.left := by
   calc
     _ = awayIntegralLevelOriginalLimitMap p hp hp5
         (awayPrincipalThreeToIntegralLevel p hp g) :=
@@ -37,7 +37,7 @@ variable (U : FiniteLevel.CompactOpenSubgroup
       U.toSubgroup (awayCompactOpenOriginalLimitQuotientMap p hp hp5 U hU) where
   invariant := by
     intro g hg
-    change (awayOriginalRepresentedLimitAction p hp hp5 g).hom.left ≫ _ = _
+    change (awayOriginalRepresentedLimitAction p hp hp5 g).asIso.hom.left ≫ _ = _
     rw [awayOriginalRepresentedLimitAction_principalThree_hom p hp hp5
       (⟨g, hU hg⟩ : generalLinearTwoAwayFromPPrincipalLevel p hp 3)]
     exact awayCompactOpenOriginalLimitQuotientMap_invariant p hp hp5 U hU ⟨g, hg⟩
@@ -46,7 +46,7 @@ variable (U : FiniteLevel.CompactOpenSubgroup
     apply awayCompactOpenOriginalLimit_quotient_descent p hp hp5 U hU f
     intro u
     have h := hf u.val u.property
-    change (awayOriginalRepresentedLimitAction p hp hp5 u.val).hom.left ≫ f = f at h
+    change (awayOriginalRepresentedLimitAction p hp hp5 u.val).asIso.hom.left ≫ f = f at h
     exact (congrArg (fun k => k ≫ f)
       (awayOriginalRepresentedLimitAction_principalThree_hom p hp hp5
         (Subgroup.inclusion hU u))).symm.trans h

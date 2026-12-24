@@ -92,7 +92,7 @@ variable (d : ℕ) (hd : 0 < d) (hdp : Nat.Coprime d p)
 
  theorem awayOriginalRepresentedLimitAction_positiveDegree_hom :
     (awayOriginalRepresentedLimitAction p hp hp5
-      (awayOriginalPositiveDegreePoint p hp d hd)).hom.left =
+      (awayOriginalPositiveDegreePoint p hp d hd)).asIso.hom.left =
     originalPositiveDegreeLimitMap ((basePrime p hp).localRing)
       (awayPrimePositiveDegree p hp d hd hdp) := by
   rw [awayOriginalRepresentedLimitAction_positiveDegree,

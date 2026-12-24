@@ -114,7 +114,7 @@ theorem awayIndependentRationalIntegralLimitMap_equivariant
 used above, not a newly supplied integral-subgroup homomorphism. -/
 theorem awayIndependentRationalIntegralLimitMap_fullRestriction
     (g : generalLinearTwoAwayFromPIntegralLevel (q := p) (hq := hp)) :
-    (awayOriginalRepresentedLimitAction p hp hp5 g.val).hom.left =
+    (awayOriginalRepresentedLimitAction p hp hp5 g.val).asIso.hom.left =
       awayIntegralLevelOriginalLimitMap p hp hp5 g :=
   awayOriginalRepresentedLimitAction_integral_hom p hp hp5 g
 /-- Equivariance stated literally for the already-constructed FULL represented
@@ -122,11 +122,11 @@ original action, evaluated on an integral subgroup element. -/
 theorem awayIndependentRationalIntegralAction_fullEquivariant
     (g : generalLinearTwoAwayFromPIntegralLevel (q := p) (hq := hp)) :
     ICMGeometry.genericFibreMap
-      (awayOriginalRepresentedLimitAction p hp hp5 g.val).hom.left
-      (awayOriginalRepresentedLimitAction p hp hp5 g.val).hom.w ≫
+      (awayOriginalRepresentedLimitAction p hp hp5 g.val).asIso.hom.left
+      (awayOriginalRepresentedLimitAction p hp hp5 g.val).asIso.hom.w ≫
         (awayOriginalFullIndependentGenericIso p hp hp5).hom =
     (awayOriginalFullIndependentGenericIso p hp hp5).hom ≫
-      (awayIndependentRationalIntegralLimitAction p hp hp5 g).hom.left := by
+      (awayIndependentRationalIntegralLimitAction p hp hp5 g).asIso.hom.left := by
   simpa only [awayOriginalRepresentedLimitAction_integral_hom] using!
     awayIndependentRationalIntegralLimitMap_equivariant p hp hp5 g
 
