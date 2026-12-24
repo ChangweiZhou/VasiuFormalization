@@ -15,9 +15,10 @@ local notation "T" => awayCyclicOriginalLimitAut p hp d hd hu
 local notation "S" => awayIntegralLevelOriginalLimitAction p hp hp5 (awayIntegralLevelUnsignedSwap p hp)
 
 theorem awayIntegralCyclic_swapInverse : S*T*S = T⁻¹ := by
+  apply Aut.ext
   apply Iso.ext
   apply Over.OverMorphism.ext
-  change (S).hom.left ≫ ((T).hom.left ≫ (S).hom.left) = (T).inv.left
+  change (S).asIso.hom.left ≫ ((T).asIso.hom.left ≫ (S).asIso.hom.left) = (T).asIso.inv.left
   rw [awayIntegralLevelOriginalLimitAction_unsignedSwap]
   rfl
 
