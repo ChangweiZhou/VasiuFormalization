@@ -68,7 +68,7 @@ theorem exists_mul_sub_small {a b : A} {gamma : ℤᵐ⁰} (hg : gamma ≠ 0)
       (ENat.coe_le_coe.mpr hga)
   have hb : b ∈ v.asIdeal ^ multiplicity v.asIdeal (Ideal.span {a}) := by
     rwa [← v.intValuation_le_pow_iff_mem, ← intValuation_multiplicity v ha]
-  rw [← irreducible_pow_sup_of_ge hI v.irreducible n hm] at hb
+  rw [← Ideal.irreducible_pow_sup_of_ge hI v.irreducible n hm] at hb
   obtain ⟨x, hx, z, hz, hxz⟩ := Submodule.mem_sup.mp hb
   obtain ⟨y, hy⟩ := Ideal.mem_span_singleton'.mp hz
   refine ⟨y, ?_⟩

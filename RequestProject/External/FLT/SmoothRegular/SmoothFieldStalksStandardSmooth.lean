@@ -87,13 +87,16 @@ theorem kmf2_fiber_isRegularLocalRing_localization_atPrime_of_isPrincipalIdealRi
   haveI : IsRegularRing A := inferInstance
   exact IsRegularRing.isRegularLocalRing_localization p
 
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, the instance search for
+-- `k[X]` (now an `AddMonoidAlgebra`) does not finish; Mathlib's default setting finds it at once.
+set_option backward.isDefEq.respectTransparency true in
 theorem kmf2_fiber_isRegularRing_polynomial (k : Type*) [Field k] :
     IsRegularRing (Polynomial k) := by
-  -- Mathlib Dec 2026: instance search for this times out, so give the path through the PID.
-  haveI : IsDedekindDomain (Polynomial k) :=
-    @IsPrincipalIdealRing.isDedekindDomain (Polynomial k) _ _ _ EuclideanDomain.instIsPrincipalIdealRing
   infer_instance
 
+-- Mathlib Dec 2026: with the project-wide `respectTransparency := false`, the instance search for
+-- `k[X]` (now an `AddMonoidAlgebra`) does not finish; Mathlib's default setting finds it at once.
+set_option backward.isDefEq.respectTransparency true in
 theorem kmf2_fiber_isRegularLocalRing_localization_atPrime_polynomial
     (k : Type*) [Field k] (p : Ideal (Polynomial k)) [p.IsPrime] :
     IsRegularLocalRing (Localization.AtPrime p) :=
