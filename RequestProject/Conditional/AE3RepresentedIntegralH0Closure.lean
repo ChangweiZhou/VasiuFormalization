@@ -1,6 +1,8 @@
 import RequestProject.Conditional.AE3RepresentedPiClosure
 import RequestProject.Conditional.AE3ContractedQuotientFlatness
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # Integral represented closure of the source group H0'
 
@@ -72,9 +74,9 @@ theorem map_genericIdeal_eq :
   apply HopfIdeal.ext
   simp only [HopfIdeal.map_toIdeal, genericIdeal]
   change Ideal.map
-    (ambientGenericEquiv O π R₀ M₀ G).toAlgEquiv.toAlgHom
+    (RingHomClass.toRingHom (ambientGenericEquiv O π R₀ M₀ G).toAlgEquiv.toAlgHom)
     (Ideal.map
-      (ambientGenericEquiv O π R₀ M₀ G).symm.toAlgEquiv.toAlgHom
+      (RingHomClass.toRingHom (ambientGenericEquiv O π R₀ M₀ G).symm.toAlgEquiv.toAlgHom)
       G.H0Prime.ideal.toIdeal) = G.H0Prime.ideal.toIdeal
   simpa using! Ideal.map_of_equiv
     (I := G.H0Prime.ideal.toIdeal)
@@ -94,7 +96,7 @@ noncomputable def schematicClosureIdeal :
 omit [IsDiscreteValuationRing O] in
 /-- Exact recovery of the transported `H0'` generic ideal. -/
 theorem closureInput_genericFibre :
-    Ideal.map (closureInput O π hπ R₀ M₀ G).toPiGeneric
+    Ideal.map (closureInput O π hπ R₀ M₀ G).toPiGeneric.toRingHom
         (schematicClosureIdeal O π hπ R₀ M₀ G) =
       (genericIdeal O π R₀ M₀ G).toIdeal :=
   (closureInput O π hπ R₀ M₀ G).map_contractedIdeal_eq
@@ -122,8 +124,8 @@ theorem closedSubgroup_genericIdeal_eq
   simp only [HopfIdeal.map_toIdeal,
     AffineGroupHopf.ClosedSubgroup.baseChange_ideal, HopfIdeal.baseChange]
   change Ideal.map
-    (ambientGenericEquiv O π R₀ M₀ G).toAlgEquiv.toAlgHom
-    (Ideal.map (closureInput O π hπ R₀ M₀ G).toPiGeneric
+    (RingHomClass.toRingHom (ambientGenericEquiv O π R₀ M₀ G).toAlgEquiv.toAlgHom)
+    (Ideal.map (closureInput O π hπ R₀ M₀ G).toPiGeneric.toRingHom
       (schematicClosureIdeal O π hπ R₀ M₀ G)) = G.H0Prime.ideal.toIdeal
   rw [closureInput_genericFibre O π hπ R₀ M₀ G]
   exact congrArg HopfIdeal.toIdeal (map_genericIdeal_eq O π R₀ M₀ G)

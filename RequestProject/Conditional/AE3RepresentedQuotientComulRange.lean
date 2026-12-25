@@ -1,6 +1,8 @@
 import RequestProject.Conditional.AE3RepresentedQuotientRestrictions
 import RequestProject.Conditional.AE3QuotientChartInstances
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # Comultiplication on the quotient-indexed represented equalizer
 
@@ -220,7 +222,7 @@ theorem overlapCoordinateComparison_bijective_of_left
     IsScalarTower.of_algebraMap_eq (fun _ => rfl)
   rw [← overlapCoordinateComparisonViaLeft_eq]
   unfold overlapCoordinateComparisonViaLeft
-  simp only [AlgHom.coe_comp, AlgEquiv.coe_algHom]
+  simp only [AlgHom.coe_comp, AlgEquiv.coe_toAlgHom]
   letI : Algebra (Sᶜ Side.left) Sᵒ :=
     OverlapAE3Groups.leftOverlapAlgebra R Chart I D.left D.right
   refine Function.Bijective.comp ?_ (Function.Bijective.comp ?_ ?_)
@@ -670,7 +672,7 @@ theorem overlapCoordinateComparison_bijective_of_left
     IsScalarTower.of_algebraMap_eq (fun _ => rfl)
   rw [← overlapCoordinateComparisonViaLeft_eq]
   unfold overlapCoordinateComparisonViaLeft
-  simp only [AlgHom.coe_comp, AlgEquiv.coe_algHom]
+  simp only [AlgHom.coe_comp, AlgEquiv.coe_toAlgHom]
   letI : Algebra (Sᶜ QuotientIndexedTwoChartDiagram.Side.left) Sᵒ :=
     OverlapAE3Groups.leftOverlapAlgebra R Chart I D.left D.right
   refine Function.Bijective.comp ?_ (Function.Bijective.comp ?_ ?_)

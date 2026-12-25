@@ -3,6 +3,8 @@ import RequestProject.Vasiu.GL2SplitReductive
 import RequestProject.Concrete.AffineGroupTransport
 import RequestProject.Conditional.AE3QuotientBialgBaseChange
 
+set_option backward.isDefEq.respectTransparency false
+
 namespace VasiuICM.CMDirectTorusSplit
 
 open scoped TensorProduct
@@ -328,7 +330,7 @@ theorem fromSplit_toSplit : fromSplit.comp toSplit = AlgHom.id ℂ A := by
 theorem laurent_algHom_ext_T {B : Type*} [CommRing B] [Algebra ℂ B]
     {f g : L →ₐ[ℂ] B}
     (hT : f (LaurentPolynomial.T 1) = g (LaurentPolynomial.T 1)) : f = g := by
-  apply AlgHom.coe_ringHom_injective
+  apply AlgHom.toRingHom_injective
   apply IsLocalization.ringHom_ext (Submonoid.powers (Polynomial.X : Polynomial ℂ))
   apply Polynomial.ringHom_ext
   · intro z
@@ -627,16 +629,16 @@ theorem ambientBaseChangeEquiv_offDiagonalRelation :
   rfl
 
 theorem ambientBaseChangeEquiv_shapeIdeal :
-    Ideal.map ambientBaseChangeEquiv.toAlgEquiv.toAlgHom
+    Ideal.map (RingHomClass.toRingHom ambientBaseChangeEquiv.toAlgEquiv.toAlgHom)
       complexClosedSubgroup.ideal.toIdeal =
         ComplexMultiplicationTorus.shapeIdeal ℂ := by
   rw [AffineGroupHopf.ClosedSubgroup.baseChange_ideal,
     HopfIdeal.baseChange_toIdeal]
-  change Ideal.map ambientBaseChangeEquiv.toAlgEquiv.toAlgHom
+  change Ideal.map (RingHomClass.toRingHom ambientBaseChangeEquiv.toAlgEquiv.toAlgHom)
       (Ideal.map
         (Algebra.TensorProduct.includeRight :
           (ComplexMultiplicationTorus.ambientGroup ℚ).Coord →ₐ[ℚ]
-            ((ComplexMultiplicationTorus.ambientGroup ℚ).baseChange ℂ).Coord)
+            ((ComplexMultiplicationTorus.ambientGroup ℚ).baseChange ℂ).Coord).toRingHom
         (ComplexMultiplicationTorus.shapeIdeal ℚ)) =
       ComplexMultiplicationTorus.shapeIdeal ℂ
   apply le_antisymm
@@ -659,19 +661,19 @@ theorem ambientBaseChangeEquiv_shapeIdeal :
     intro r hr
     simp only [Set.mem_insert_iff, Set.mem_singleton_iff] at hr
     rcases hr with rfl | rfl
-    · have hmem := Ideal.mem_map_of_mem ambientBaseChangeEquiv.toAlgEquiv.toAlgHom
+    · have hmem := Ideal.mem_map_of_mem (RingHomClass.toRingHom ambientBaseChangeEquiv.toAlgEquiv.toAlgHom)
           (Ideal.mem_map_of_mem
             (Algebra.TensorProduct.includeRight :
               (ComplexMultiplicationTorus.ambientGroup ℚ).Coord →ₐ[ℚ]
-                ((ComplexMultiplicationTorus.ambientGroup ℚ).baseChange ℂ).Coord)
+                ((ComplexMultiplicationTorus.ambientGroup ℚ).baseChange ℂ).Coord).toRingHom
             (ComplexMultiplicationTorus.diagonalRelation_mem ℚ))
       rw [← ambientBaseChangeEquiv_diagonalRelation]
       exact hmem
-    · have hmem := Ideal.mem_map_of_mem ambientBaseChangeEquiv.toAlgEquiv.toAlgHom
+    · have hmem := Ideal.mem_map_of_mem (RingHomClass.toRingHom ambientBaseChangeEquiv.toAlgEquiv.toAlgHom)
           (Ideal.mem_map_of_mem
             (Algebra.TensorProduct.includeRight :
               (ComplexMultiplicationTorus.ambientGroup ℚ).Coord →ₐ[ℚ]
-                ((ComplexMultiplicationTorus.ambientGroup ℚ).baseChange ℂ).Coord)
+                ((ComplexMultiplicationTorus.ambientGroup ℚ).baseChange ℂ).Coord).toRingHom
             (ComplexMultiplicationTorus.offDiagonalRelation_mem ℚ))
       rw [← ambientBaseChangeEquiv_offDiagonalRelation]
       exact hmem

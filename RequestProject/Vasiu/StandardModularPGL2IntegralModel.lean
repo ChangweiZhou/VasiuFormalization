@@ -3,6 +3,8 @@ import RequestProject.Concrete.LocalizedIntegers
 import RequestProject.Vasiu.StandardModularGroupModels
 import RequestProject.Conditional.AE3QuotientBialgBaseChange
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # The standard integral PGL2 model on the modular path
 
@@ -171,8 +173,8 @@ theorem transportedIntegralAdjointClosedSubgroup_eq :
   rw [AffineGroupHopf.ClosedSubgroup.transport_ideal]
   ext x
   change x ∈ Ideal.map
-      (GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
-        (Fin 3) O ℚ).toAlgEquiv.toAlgHom
+      (RingHomClass.toRingHom (GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
+        (Fin 3) O ℚ).toAlgEquiv.toAlgHom)
       (HopfIdeal.baseChangeIdeal (R := O) ℚ
         (integralAdjointKernel p hp).toIdeal) ↔
     x ∈ GL2Adjoint.adjointKernel.toIdeal
@@ -185,7 +187,7 @@ theorem transportedIntegralAdjointClosedSubgroup_eq :
   rw [integralAdjointKernel_baseChange_eq_ker p hp]
   have hmap : Ideal.map E3.toAlgEquiv.toAlgHom
       (RingHom.ker F.toRingHom) =
-      Ideal.comap E3.symm.toAlgEquiv.toAlgHom
+      Ideal.comap (RingHomClass.toRingHom E3.symm.toAlgEquiv.toAlgHom)
         (RingHom.ker F.toRingHom) := by
     simpa only using!
       (Ideal.map_comap_of_equiv E3.toAlgEquiv.toRingEquiv

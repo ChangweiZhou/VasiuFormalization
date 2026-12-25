@@ -1,6 +1,8 @@
 import RequestProject.Conditional.AE3PiClosureSource
 import RequestProject.Conditional.AE3PiLocalizedGroup
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # The constructed `H₀' → H'` input to π-localized schematic closure
 
@@ -108,7 +110,7 @@ noncomputable def closureInput : PiGenericFibreSubgroupData.{u, u} :=
 constructed `HPrime`. -/
 theorem closureInput_genericFibre :
     Ideal.map (closureInput (D := D) (O := O) (π := π) (M₀ := M₀)
-        (G := G) (hπ := hπ) (C := C)).toPiGeneric
+        (G := G) (hπ := hπ) (C := C)).toPiGeneric.toRingHom
         (closureInput (D := D) (O := O) (π := π) (M₀ := M₀)
           (G := G) (hπ := hπ) (C := C)).contractedIdeal =
       C.genericIdeal.toIdeal := by
