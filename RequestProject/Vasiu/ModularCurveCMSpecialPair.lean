@@ -3,6 +3,8 @@ import RequestProject.Vasiu.ModularCurveHodgeMorphism
 import RequestProject.Concrete.AffineGroupBaseChange
 import RequestProject.Concrete.AffineGroupMorphismProperties
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # The standard modular CM special pair
 
@@ -88,16 +90,16 @@ theorem ambientBaseChangeEquiv_offDiagonalRelation :
   rfl
 
 theorem ambientBaseChangeEquiv_shapeIdeal :
-    Ideal.map ambientBaseChangeEquiv.toAlgEquiv.toAlgHom
+    Ideal.map ambientBaseChangeEquiv.toAlgEquiv.toAlgHom.toRingHom
       realClosedSubgroup.ideal.toIdeal =
         ComplexMultiplicationTorus.shapeIdeal ℝ := by
   rw [AffineGroupHopf.ClosedSubgroup.baseChange_ideal,
     HopfIdeal.baseChange_toIdeal]
-  change Ideal.map ambientBaseChangeEquiv.toAlgEquiv.toAlgHom
+  change Ideal.map ambientBaseChangeEquiv.toAlgEquiv.toAlgHom.toRingHom
       (Ideal.map
         (Algebra.TensorProduct.includeRight :
           (ComplexMultiplicationTorus.ambientGroup ℚ).Coord →ₐ[ℚ]
-            ModularCurveShimura.realBaseChange.Coord)
+            ModularCurveShimura.realBaseChange.Coord).toRingHom
         (ComplexMultiplicationTorus.shapeIdeal ℚ)) =
       ComplexMultiplicationTorus.shapeIdeal ℝ
   apply le_antisymm
@@ -122,19 +124,19 @@ theorem ambientBaseChangeEquiv_shapeIdeal :
     intro r hr
     simp only [Set.mem_insert_iff, Set.mem_singleton_iff] at hr
     rcases hr with rfl | rfl
-    · have hmem := Ideal.mem_map_of_mem ambientBaseChangeEquiv.toAlgEquiv.toAlgHom
+    · have hmem := Ideal.mem_map_of_mem (ambientBaseChangeEquiv.toAlgEquiv.toAlgHom).toRingHom
           (Ideal.mem_map_of_mem
             (Algebra.TensorProduct.includeRight :
               (ComplexMultiplicationTorus.ambientGroup ℚ).Coord →ₐ[ℚ]
-                ModularCurveShimura.realBaseChange.Coord)
+                ModularCurveShimura.realBaseChange.Coord).toRingHom
             (ComplexMultiplicationTorus.diagonalRelation_mem ℚ))
       rw [← ambientBaseChangeEquiv_diagonalRelation]
       exact hmem
-    · have hmem := Ideal.mem_map_of_mem ambientBaseChangeEquiv.toAlgEquiv.toAlgHom
+    · have hmem := Ideal.mem_map_of_mem (ambientBaseChangeEquiv.toAlgEquiv.toAlgHom).toRingHom
           (Ideal.mem_map_of_mem
             (Algebra.TensorProduct.includeRight :
               (ComplexMultiplicationTorus.ambientGroup ℚ).Coord →ₐ[ℚ]
-                ModularCurveShimura.realBaseChange.Coord)
+                ModularCurveShimura.realBaseChange.Coord).toRingHom
             (ComplexMultiplicationTorus.offDiagonalRelation_mem ℚ))
       rw [← ambientBaseChangeEquiv_offDiagonalRelation]
       exact hmem
@@ -199,11 +201,11 @@ theorem h_kills_realClosedSubgroupIdeal
   have hle : Ideal.map
       (Algebra.TensorProduct.includeRight :
         (ComplexMultiplicationTorus.ambientGroup ℚ).Coord →ₐ[ℚ]
-          ModularCurveShimura.realBaseChange.Coord)
+          ModularCurveShimura.realBaseChange.Coord).toRingHom
       (ComplexMultiplicationTorus.shapeIdeal ℚ) ≤
         RingHom.ker (ModularCurveShimura.h :
           ModularCurveShimura.realBaseChange.Coord →ₐ[ℝ]
-            DeligneTorus.affineGroup.Coord) := by
+            DeligneTorus.affineGroup.Coord).toRingHom := by
     rw [Ideal.map_le_iff_le_comap,
       ComplexMultiplicationTorus.shapeIdeal, Ideal.span_le]
     intro r hr
