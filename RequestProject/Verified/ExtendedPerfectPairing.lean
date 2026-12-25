@@ -62,7 +62,7 @@ theorem B_comp_Bstar :
   unfold B Bstar
   have h1 : P.directSummand.summandProjection.comp P.directSummand.summand.subtype = LinearMap.id := by
     ext x
-    simp [DirectSummandData.summandProjection, Submodule.linearProjOfIsCompl_apply_left P.directSummand.isCompl x]
+    simp [DirectSummandData.summandProjection, Submodule.projectionOnto_apply_left P.directSummand.isCompl x]
   have h2 : P.pairingEquiv.toLinearMap.comp P.pairingEquiv.symm.toLinearMap = LinearMap.id := by
     ext x y
     show P.pairingEquiv (P.pairingEquiv.symm x) y = x y
@@ -105,7 +105,7 @@ theorem B_comp_Bstar_eq_projector_dualMap :
   rw [show P.B x = P.directSummand.extendFunctional
     (P.pairingEquiv (P.directSummand.summandProjection x)) by rfl]
   have h : P.directSummand.summandProjection (x : E) = 0 := by
-    exact Submodule.linearProjOfIsCompl_apply_right P.directSummand.isCompl x
+    exact Submodule.projectionOnto_apply_right P.directSummand.isCompl x
   rw [h, map_zero, map_zero]
 
 /-- **Formula for `B*` on a functional extended from `𝔤_R*` in Proposition
@@ -133,7 +133,7 @@ theorem B_comp_Bstar_eq_projector_dualMap :
   · intro hx
     rw [LinearMap.mem_ker]
     have hproj : P.directSummand.summandProjection x = 0 :=
-      (Submodule.linearProjOfIsCompl_apply_eq_zero_iff P.directSummand.isCompl).2 hx
+      (Submodule.projectionOnto_apply_eq_zero_iff P.directSummand.isCompl).2 hx
     simp [B, hproj]
 
 /-- **Image `im(B*) = 𝔤_R` for the inverse extended pairing in Proposition

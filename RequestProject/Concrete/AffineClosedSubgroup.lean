@@ -1,5 +1,7 @@
 import RequestProject.Concrete.HopfIdeal
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # Closed subgroups and kernels of affine groups
 
@@ -242,7 +244,7 @@ theorem mem_kernel_points_iff (φ : AffineGroupHopf.Hom G H) {A : Type w} [CommR
     simpa using! key
   · intro h a ha
     have hle : Ideal.map (φ : H.Coord →ₐc[k] G.Coord) (HopfIdeal.augmentationIdeal k H.Coord)
-        ≤ RingHom.ker (Points.toAlgHom g) := by
+        ≤ RingHom.ker (Points.toAlgHom g).toRingHom := by
       refine Ideal.map_le_iff_le_comap.mpr ?_
       intro x hx
       have hx1 := DFunLike.congr_fun h x
@@ -318,8 +320,8 @@ noncomputable def muPowerIdeal (n : ℤ) : HopfIdeal k (LaurentPolynomial k) whe
       rintro x hx
       rw [Set.mem_singleton_iff] at hx
       subst hx
-      simp only [SetLike.mem_coe, Ideal.mem_comap, AffineGroupPoints.antipodeAlgHom_apply,
-        map_sub, antipode_T, map_one]
+      simp only [SetLike.mem_coe, Ideal.mem_comap, AlgHom.coe_toRingHom,
+        AffineGroupPoints.antipodeAlgHom_apply, map_sub, antipode_T, map_one]
       refine Ideal.mem_span_singleton'.mpr ⟨-T (-n), ?_⟩
       have h1 : (T (-n) * T n : LaurentPolynomial k) = 1 := by
         rw [← T_add, neg_add_cancel, T_zero]
@@ -383,7 +385,7 @@ theorem mem_muPowerSubgroup_points_iff (n : ℤ) {A : Type w} [CommRing A] [Alge
   · intro h a ha
     have h1 : (Points.toAlgHom g) (T n : LaurentPolynomial k) = 1 := h
     have hle : Ideal.span {(T n - 1 : LaurentPolynomial k)}
-        ≤ RingHom.ker (Points.toAlgHom g) := by
+        ≤ RingHom.ker (Points.toAlgHom g).toRingHom := by
       rw [Ideal.span_le]
       rintro x hx
       rw [Set.mem_singleton_iff] at hx

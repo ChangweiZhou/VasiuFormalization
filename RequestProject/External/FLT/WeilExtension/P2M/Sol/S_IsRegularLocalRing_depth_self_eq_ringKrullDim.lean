@@ -13,6 +13,8 @@ import RequestProject.External.FLT.WeilExtension.Compat2
 import RequestProject.External.FLT.SmoothRegular.Base
 import RequestProject.External.FLT.WeilExtension.Definitions.Def_Patching_SystemTypes
 import RequestProject.External.FLT.P2MUtil
+
+set_option backward.isDefEq.respectTransparency false
 namespace P2MW.S_IsRegularLocalRing_depth_self_eq_ringKrullDim
 
 open IsLocalRing RingTheory
@@ -1280,7 +1282,7 @@ theorem Module.depth_eq_zero_iff_maximalIdeal_mem_associatedPrimes :
   · intro hmem
     by_contra hne
     have hpos : 0 < Module.depth R M :=
-      zero_lt_one.trans_le (ENat.one_le_iff_ne_zero.mpr hne)
+      zero_lt_one.trans_le (Order.one_le_iff_ne_zero.mpr hne)
     exact Module.maximalIdeal_notMem_associatedPrimes_of_depth_pos R M hpos hmem
 
 theorem Module.depth_pos_iff_not_isAssociatedPrime_maximalIdeal :
@@ -2401,7 +2403,7 @@ theorem exists_parameter_notMem_minimalPrimes
         (IsLocalRing.maximalIdeal_le_jacobson _))
       rwa [Ideal.smul_eq_mul, ← pow_two]
     ·
-      have hp_prime : I.IsPrime := Ideal.minimalPrimes_isPrime hI
+      have hp_prime : I.IsPrime := (hI).isPrime
       have heq : I = maximalIdeal R :=
         (IsLocalRing.le_maximalIdeal hp_prime.ne_top).antisymm hle
       rw [heq] at hI
@@ -2416,7 +2418,7 @@ theorem exists_parameter_notMem_minimalPrimes
     rw [Set.Finite.mem_toFinset, Set.mem_insert_iff] at hIs
     rcases hIs with rfl | hI
     · exact absurd rfl hI₁
-    · exact Ideal.minimalPrimes_isPrime hI
+    · exact (hI).isPrime
 
   rw [hfin.coe_toFinset] at havoid
   obtain ⟨x, hxm, hxout⟩ := Set.not_subset.mp havoid
@@ -2595,7 +2597,7 @@ theorem isDomain_of_isRegularLocalRing_aux :
     haveI := hprime
     obtain ⟨p, hp_min, hp_le⟩ :=
       Ideal.exists_minimalPrimes_le (I := (⊥ : Ideal R)) (J := Ideal.span {x}) bot_le
-    have hp_prime : p.IsPrime := Ideal.minimalPrimes_isPrime hp_min
+    have hp_prime : p.IsPrime := (hp_min).isPrime
     have hxp : x ∉ p := hx_min p hp_min
 
     have hple : p ≤ (maximalIdeal R) • p := by

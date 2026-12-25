@@ -1,5 +1,7 @@
 import RequestProject.Vasiu.AbelianIdentityCartierChart
 
+set_option backward.isDefEq.respectTransparency false
+
 /-! Arbitrary-base strengthening of the actual saturated Cartier-chart
 producer. First restrict the original regular equation to lie over an affine
 base neighborhood, then perform the original principal saturation there.
@@ -68,7 +70,7 @@ theorem section_saturated_affine_local_equation_arbitraryBase
       σ.ker.ideal W = (σ.ker.ideal U).map φ :=
         (σ.ker.map_ideal_basicOpen U f).symm
       _ = (Ideal.span {ψ t}).map φ := by rw [hI₁]
-      _ = Ideal.span {φ (ψ t)} := by rw [Ideal.map_span, Set.image_singleton]; rfl
+      _ = Ideal.span {φ (ψ t)} := by rw [Ideal.map_span, Set.image_singleton]; all_goals rfl
 
 end VasiuICM
 #print axioms VasiuICM.section_saturated_affine_local_equation_arbitraryBase

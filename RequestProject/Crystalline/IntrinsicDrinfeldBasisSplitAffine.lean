@@ -20,7 +20,7 @@ theorem isIso_sigmaSpec_fin (r : ℕ) (A : Type u) [CommRing A] :
     Fan.mk (CommRingCat.of (Fin r → A))
       (fun i => CommRingCat.ofHom (Pi.evalRingHom (fun _ : Fin r => A) i))
   let hc : IsLimit c :=
-    { lift s := CommRingCat.ofHom (Pi.ringHom fun i => (s.π.app ⟨i⟩).hom)
+    { lift s := CommRingCat.ofHom (RingHom.pi fun i => (s.π.app ⟨i⟩).hom)
       fac s i := by rfl
       uniq s q h := CommRingCat.hom_ext (DFunLike.ext _ _ fun x => funext fun i =>
         DFunLike.congr_fun (congrArg CommRingCat.Hom.hom (h ⟨i⟩)) x) }

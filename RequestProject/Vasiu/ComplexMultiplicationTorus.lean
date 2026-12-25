@@ -1,6 +1,8 @@
 import RequestProject.Concrete.AffineClosedSubgroup
 import RequestProject.Concrete.GeneralLinearHopf
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # The represented complex-multiplication torus
 
@@ -233,7 +235,7 @@ theorem mem_closedSubgroup_points_iff_relations
       h (offDiagonalRelation k) (offDiagonalRelation_mem k)⟩
   · rintro ⟨hdiag, hoff⟩ a ha
     have hle : shapeIdeal k ≤
-        RingHom.ker (AffineGroupHopf.Points.toAlgHom g) := by
+        RingHom.ker (AffineGroupHopf.Points.toAlgHom g).toRingHom := by
       rw [shapeIdeal, Ideal.span_le]
       intro r hr
       simp only [Set.mem_insert_iff, Set.mem_singleton_iff] at hr

@@ -26,7 +26,7 @@ theorem rationalResidueFactorPrime_ne (p : ℕ) (hp : p.Prime) (N : ℕ)
 def rationalAwayIntegralResidue (p : ℕ) (hp : p.Prime) (N : ℕ)
     (hN : N ≠ 0) (hNp : Nat.Coprime N p) :
     RationalAwayFromPIntegralProduct p →+* ZMod N :=
-  (ZMod.equivPi N hN).symm.toRingHom.comp (Pi.ringHom fun q : N.primeFactors =>
+  (ZMod.equivPi N hN).symm.toRingHom.comp (RingHom.pi fun q : N.primeFactors =>
     rationalAwayIntegralPrimePowerResidue p hp (rationalResidueFactorPrime N q)
       (rationalResidueFactorPrime_ne p hp N hNp q) (N.factorization q.val))
 

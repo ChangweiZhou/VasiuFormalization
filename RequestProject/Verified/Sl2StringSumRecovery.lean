@@ -451,8 +451,7 @@ noncomputable def sl2StringSum_positionDecomposition
       intro j
       rw [← hc]
       simp [D.basis.repr_self, Finsupp.single_apply]
-      congr 1
-      simp [eq_comm]
+      all_goals (congr 1; simp [eq_comm])
     -- Now show (basis.repr (∑ j, (f j).1) i) • basis i = c • basis i = (f i).1
     have h_fwd_repr : (∑ x : Σ σ, Fin (D.dimension σ), D.basis.repr ↑(f x)) i = c := by
       -- Finsupp.sum_apply: (∑ x, g x) i = ∑ x, g x i
@@ -472,7 +471,7 @@ noncomputable def sl2StringSum_positionDecomposition
         have hj_repr : (D.basis.repr (f j)) i = if i = j then cj else 0 := by
           rw [← hcj]
           simp [D.basis.repr_self, Finsupp.single_apply]
-          simp [eq_comm]
+          all_goals simp [eq_comm]
         rw [hj_repr]
         simp [hj_ne_i.symm]
       · intro hi

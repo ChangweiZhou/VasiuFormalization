@@ -2,6 +2,8 @@ import RequestProject.Concrete.AffineClosedSubgroup
 import RequestProject.Concrete.GeneralLinearHopf
 import RequestProject.Vasiu.DeligneTorusMatrix
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # The Deligne torus as a closed subgroup of `GL_2/R`
 
@@ -227,7 +229,7 @@ theorem mem_closedSubgroup_points_iff_relations
     exact ⟨h diagonalRelation diagonalRelation_mem,
       h offDiagonalRelation offDiagonalRelation_mem⟩
   · rintro ⟨hdiag, hoff⟩ a ha
-    have hle : shapeIdeal ≤ RingHom.ker (AffineGroupHopf.Points.toAlgHom g) := by
+    have hle : shapeIdeal ≤ RingHom.ker (AffineGroupHopf.Points.toAlgHom g).toRingHom := by
       rw [shapeIdeal, Ideal.span_le]
       intro r hr
       simp only [Set.mem_insert_iff, Set.mem_singleton_iff] at hr

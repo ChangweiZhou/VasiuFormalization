@@ -13,6 +13,8 @@ import RequestProject.External.FLT.WeilPairing.Definitions.Def_EllipticCurve_Fun
 import RequestProject.External.FLT.WeilPairing.Definitions.Def_FLTPrelim_GaloisRep
 import RequestProject.External.FLT.P2MUtil
 import RequestProject.External.FLT.WeilPairing.Compat
+
+set_option backward.isDefEq.respectTransparency false
 namespace P2MW.S_WeierstrassCurve_Affine_valuation_placeOf_smul_of_algEquiv
 
 p2m_open "Polynomial WeierstrassCurve P2MW.S_WeierstrassCurve_Affine_valuation_placeOf_smul_of_algEquiv.WeierstrassCurve WeierstrassCurve.Affine P2MW.S_WeierstrassCurve_Affine_valuation_placeOf_smul_of_algEquiv.WeierstrassCurve.Affine"
@@ -90,6 +92,7 @@ theorem mem_comap_pow_iff (e : R ≃+* S) (v : HeightOneSpectrum S) (r : R) (n :
     r ∈ (v.comap (e : R →+* S) e.surjective).asIdeal ^ n ↔ e r ∈ v.asIdeal ^ n := by
   show r ∈ (v.asIdeal.comap e) ^ n ↔ e r ∈ v.asIdeal ^ n
   rw [← Ideal.map_symm, ← Ideal.map_pow, Ideal.map_symm, Ideal.mem_comap]
+  all_goals exact Iff.rfl
 
 theorem intValuation_comap_ringEquiv (e : R ≃+* S) (v : HeightOneSpectrum S) (r : R) :
     (v.comap (e : R →+* S) e.surjective).intValuation r = v.intValuation (e r) := by

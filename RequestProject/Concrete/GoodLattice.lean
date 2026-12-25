@@ -503,7 +503,7 @@ def segre (E₁ : SymplecticEmbeddingContext.{u} p hp G₁)
         apply LinearMap.ext
         intro z
         simp [segreAut]
-        rfl
+        all_goals rfl
       map_mul' := by
         intro a b
         apply Subtype.ext

@@ -172,7 +172,7 @@ theorem exists_parameter_notMem_minimalPrimes
         (IsLocalRing.maximalIdeal_le_jacobson _))
       rwa [Ideal.smul_eq_mul, ← pow_two]
     ·
-      have hp_prime : I.IsPrime := Ideal.minimalPrimes_isPrime hI
+      have hp_prime : I.IsPrime := (hI).isPrime
       have heq : I = maximalIdeal R :=
         (IsLocalRing.le_maximalIdeal hp_prime.ne_top).antisymm hle
       rw [heq] at hI
@@ -187,7 +187,7 @@ theorem exists_parameter_notMem_minimalPrimes
     rw [Set.Finite.mem_toFinset, Set.mem_insert_iff] at hIs
     rcases hIs with rfl | hI
     · exact absurd rfl hI₁
-    · exact Ideal.minimalPrimes_isPrime hI
+    · exact (hI).isPrime
 
   rw [hfin.coe_toFinset] at havoid
   obtain ⟨x, hxm, hxout⟩ := Set.not_subset.mp havoid
@@ -363,7 +363,7 @@ theorem isDomain_of_isRegularLocalRing_aux :
     haveI := hprime
     obtain ⟨p, hp_min, hp_le⟩ :=
       Ideal.exists_minimalPrimes_le (I := (⊥ : Ideal R)) (J := Ideal.span {x}) bot_le
-    have hp_prime : p.IsPrime := Ideal.minimalPrimes_isPrime hp_min
+    have hp_prime : p.IsPrime := (hp_min).isPrime
     have hxp : x ∉ p := hx_min p hp_min
 
     have hple : p ≤ (maximalIdeal R) • p := by

@@ -68,7 +68,7 @@ theorem smooth_specialFibre (O A : Type u) [CommRing O] [CommRing A]
       (Algebra.TensorProduct.quotIdealMapEquivTensorQuot A I).symm.toRingEquiv) ?_)
   intro x
   obtain ⟨o, rfl⟩ := Ideal.Quotient.mk_surjective x
-  simp only [RingEquiv.trans_apply, AlgEquiv.coe_ringEquiv,
+  simp only [RingEquiv.trans_apply, AlgEquiv.coe_toRingEquiv,
     Algebra.algebraMap_eq_smul_one, Algebra.TensorProduct.one_def, smul_tmul',
     Algebra.TensorProduct.comm_tmul]
   rw [smul_eq_mul, mul_one, Algebra.TensorProduct.quotIdealMapEquivTensorQuot_symm_tmul]

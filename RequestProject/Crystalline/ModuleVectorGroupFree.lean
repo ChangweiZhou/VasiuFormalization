@@ -3,6 +3,8 @@ import RequestProject.Crystalline.VectorGroupPredicate
 import RequestProject.Crystalline.LocallyFreeVectorExtensionClassification
 import Mathlib.LinearAlgebra.Basis.Defs
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # `V(M)` is a vector group when `M` is finite free
 
@@ -90,7 +92,7 @@ theorem freePt_basis (b : Module.Basis n R M) (Y : Over (Spec R)) (v : n → Γ(
   rw [Finset.sum_eq_single i]
   · rw [b.repr_self, Finsupp.single_eq_same, map_one, one_mul]
   · intro j _ hj
-    rw [b.repr_self, Finsupp.single_apply, if_neg (Ne.symm hj), map_zero, zero_mul]
+    rw [b.repr_self, Finsupp.single_apply, if_neg hj, map_zero, zero_mul]
   · intro h
     exact absurd (Finset.mem_univ i) h
 
