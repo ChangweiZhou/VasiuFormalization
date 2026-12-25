@@ -82,7 +82,7 @@ theorem modularLevelwiseExtension_of_normal
     rw [genericFibreMap_comp v hv₁ L.proj L.proj_structMor, hvu]
   refine ⟨⟨v ≫ L.proj, hw⟩, hwu, ?_⟩
   rintro ⟨w, hw'⟩ hwu'
-  exact Subtype.ext (hom_ext_over_base_of_flat hw' hw (hwu'.trans hwu.symm))
+  exact Subtype.ext (GenericDominance.hom_ext_over_base_of_flat hw' hw (hwu'.trans hwu.symm))
 
 end VasiuICM
 #print axioms VasiuICM.modularFullStructure_hasDVRPointExtension
