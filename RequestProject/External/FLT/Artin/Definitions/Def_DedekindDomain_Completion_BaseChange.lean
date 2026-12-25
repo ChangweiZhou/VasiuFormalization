@@ -36,8 +36,8 @@ def Pi.semialgHom {I : Type*} {R S : Type*} (f : I → Type*) [CommSemiring R] [
     (φ : R →+* S) [s : (i : I) → Semiring (f i)] [(i : I) → Algebra S (f i)] {A : Type*}
     [Semiring A] [Algebra R A] (g : (i : I) → A →ₛₐ[φ] f i) :
     A →ₛₐ[φ] (i : I) → f i where
-  __ := Pi.ringHom fun i ↦ (g i).toRingHom -- PORT: `RingHom.pi` is `Pi.ringHom` on v4.28
-  map_smul' r a := by ext; simp [Pi.ringHom]
+  __ := RingHom.pi fun i ↦ (g i).toRingHom
+  map_smul' r a := by ext; simp [RingHom.pi]
 
 @[simp]
 theorem Pi.semialgHom_apply {I : Type*} {R S : Type*} (f : I → Type*) [CommSemiring R]
@@ -98,19 +98,33 @@ def SemialgHom.baseChange_of_algebraMap [Semiring A] [Algebra R S] [Algebra R A]
 theorem SemialgHom.baseChange_of_algebraMap_tmul [Semiring A] [Algebra R S] [Algebra R A]
     [Semiring B] [Algebra S B] (ψ : A →ₛₐ[algebraMap R S] B) (s : S) (a : A) :
     ψ.baseChange_of_algebraMap (s ⊗ₜ[R] a) = algebraMap _ _ s * ψ a := by
-  simp [baseChange_of_algebraMap, SemialgHom.toLinearMap_eq_coe, Algebra.ofId_apply]
+  letI : Algebra R B := Algebra.compHom _ (algebraMap R S)
+  haveI : IsScalarTower R S B := .of_algebraMap_eq fun _ ↦ rfl
+  unfold baseChange_of_algebraMap
+  erw [Algebra.TensorProduct.lift_tmul]
+  rfl
 
 @[simp]
 theorem SemialgHom.baseChange_of_algebraMap_tmul_right [Semiring A] [Algebra R S] [Algebra R A]
     [Semiring B] [Algebra S B] (ψ : A →ₛₐ[algebraMap R S] B) (a : A) :
     ψ.baseChange_of_algebraMap (1 ⊗ₜ[R] a) = ψ a := by
-  simp [baseChange_of_algebraMap, SemialgHom.toLinearMap_eq_coe]
+  letI : Algebra R B := Algebra.compHom _ (algebraMap R S)
+  haveI : IsScalarTower R S B := .of_algebraMap_eq fun _ ↦ rfl
+  unfold baseChange_of_algebraMap
+  erw [Algebra.TensorProduct.lift_tmul]
+  change algebraMap S B 1 * ψ a = ψ a
+  rw [map_one, one_mul]
 
 @[simp]
 theorem SemialgHom.baseChange_of_algebraMap_tmul_left [Semiring A] [Algebra R S] [Algebra R A]
     [Semiring B] [Algebra S B] (ψ : A →ₛₐ[algebraMap R S] B) (s : S) :
     ψ.baseChange_of_algebraMap (s ⊗ₜ[R] 1) = algebraMap _ _ s := by
-  simp [baseChange_of_algebraMap, SemialgHom.toLinearMap_eq_coe, Algebra.ofId_apply]
+  letI : Algebra R B := Algebra.compHom _ (algebraMap R S)
+  haveI : IsScalarTower R S B := .of_algebraMap_eq fun _ ↦ rfl
+  unfold baseChange_of_algebraMap
+  erw [Algebra.TensorProduct.lift_tmul]
+  change algebraMap S B s * ψ 1 = _
+  rw [map_one, mul_one]
 
 open scoped TensorProduct.RightActions in
 

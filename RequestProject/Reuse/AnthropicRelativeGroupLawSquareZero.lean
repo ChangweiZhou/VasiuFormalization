@@ -13,6 +13,8 @@ argument, not a caller-supplied infinitesimal-rigidity assumption.
 import RequestProject.Reuse.AnthropicRelativeGroupLawKernel
 import Mathlib.Tactic.LinearCombination
 
+set_option backward.isDefEq.respectTransparency false
+
 open CategoryTheory AlgebraicGeometry NeronModelInfra GoodReductionJacobian
 
 set_option autoImplicit false
@@ -142,15 +144,15 @@ theorem kw_rglcktf_trivLift_apply (x : B) :
 
 theorem kw_rglcktf_mem_kerφ_of_mem_augIdeal (kR : B →ₐ[R] R')
     (hk : ∀ x, φ (kR x) = φ (kwTrivLift ε₀ x))
-    {a : B} (ha : a ∈ RingHom.ker ε₀) : kR a ∈ RingHom.ker φ := by
+    {a : B} (ha : a ∈ RingHom.ker (ε₀).toRingHom) : kR a ∈ RingHom.ker φ := by
   have _ := kw_rglcktf_axiomAnchor
   rw [RingHom.mem_ker, hk a, kw_rglcktf_trivLift_apply]
   rw [RingHom.mem_ker] at ha
-  rw [ha, map_zero, map_zero]
+  rw [show ε₀ a = 0 from ha, map_zero, map_zero]
 
 theorem kw_rglcktf_eq_zero_of_mem_sq (hkerφ : RingHom.ker φ ^ 2 = ⊥)
     (kR : B →ₐ[R] R') (hk : ∀ x, φ (kR x) = φ (kwTrivLift ε₀ x))
-    {a : B} (ha : a ∈ (RingHom.ker ε₀) ^ 2) : kR a = 0 := by
+    {a : B} (ha : a ∈ (RingHom.ker (ε₀).toRingHom) ^ 2) : kR a = 0 := by
   rw [pow_two] at ha
   refine Submodule.mul_induction_on ha (fun x hx y hy => ?_) (fun x y hx hy => ?_)
   · have : kR x * kR y ∈ RingHom.ker φ ^ 2 := by
@@ -162,12 +164,12 @@ theorem kw_rglcktf_eq_zero_of_mem_sq (hkerφ : RingHom.ker φ ^ 2 = ⊥)
   · rw [map_add, hx, hy, add_zero]
 
 theorem kw_rglcktf_sub_algebraMap_mem_augIdeal (x : B) :
-    x - algebraMap R B (ε₀ x) ∈ RingHom.ker ε₀ := by
+    x - algebraMap R B (ε₀ x) ∈ RingHom.ker (ε₀).toRingHom := by
   have _ := kw_rglcktf_axiomAnchor
   simp [RingHom.mem_ker, map_sub, AlgHom.commutes]
 
 theorem kw_rglcktf_eq_trivLift_of_forall_augIdeal_eq_zero (kR : B →ₐ[R] R')
-    (h0 : ∀ a ∈ RingHom.ker ε₀, kR a = 0) : kR = kwTrivLift ε₀ := by
+    (h0 : ∀ a ∈ RingHom.ker (ε₀).toRingHom, kR a = 0) : kR = kwTrivLift ε₀ := by
   have _ := kw_rglcktf_axiomAnchor
   ext x
   have key : kR (x - algebraMap R B (ε₀ x)) = 0 :=
@@ -243,8 +245,8 @@ abbrev kwTensorPair (p q : B →ₐ[R] C) : (B ⊗[R] B) →ₐ[R] C :=
   Algebra.TensorProduct.lift p q (fun _ _ => mul_comm _ _)
 
 theorem kw_rglcktfm_fourTerm_tensorPair (ε₀ : B →ₐ[R] R) {J : Ideal C} (hJ2 : J ^ 2 = ⊥)
-    (p q : B →ₐ[R] C) (hp : ∀ a ∈ RingHom.ker ε₀, p a ∈ J)
-    (hq : ∀ a ∈ RingHom.ker ε₀, q a ∈ J) (z : B ⊗[R] B) :
+    (p q : B →ₐ[R] C) (hp : ∀ a ∈ RingHom.ker (ε₀).toRingHom, p a ∈ J)
+    (hq : ∀ a ∈ RingHom.ker (ε₀).toRingHom, q a ∈ J) (z : B ⊗[R] B) :
     kwTensorPair p q z - kwTensorPair p (kwTrivLift ε₀) z
       - kwTensorPair (kwTrivLift ε₀) q z
       + kwTensorPair (kwTrivLift ε₀) (kwTrivLift ε₀) z = 0 := by

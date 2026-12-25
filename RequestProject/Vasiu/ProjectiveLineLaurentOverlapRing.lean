@@ -1,6 +1,8 @@
 import RequestProject.Vasiu.ProjectiveLineModel
 import Mathlib.Algebra.Polynomial.Laurent
 
+set_option backward.isDefEq.respectTransparency false
+
 /-! Narrow exact donor slice: ChangweiZhou/arithmetic-cohomology,
 commit bacd8e777db85d54809ede1730f61c6b8a5e5809,
 Geometry/P1Scheme.lean lines 217–309, git blob
@@ -92,10 +94,12 @@ theorem overlapEquiv_resRight (z : Away (P1Grading R) (Xc 1)) :
         Polynomial.eval₂_C, RingEquiv.toRingHom_eq_coe, RingEquiv.coe_toRingHom,
         resRight_cst, overlapEquiv_resLeft, chartEquiv_cst, Polynomial.toLaurent_C,
         AlgEquiv.coe_toRingEquiv, LaurentPolynomial.invert_C]
+      erw [overlapEquiv_resLeft, chartEquiv_cst, Polynomial.toLaurent_C, LaurentPolynomial.invert_C]
     · simp only [RingHom.coe_comp, Function.comp_apply, chartToAway, Polynomial.coe_eval₂RingHom,
         Polynomial.eval₂_X, RingEquiv.toRingHom_eq_coe, RingEquiv.coe_toRingHom,
         Polynomial.toLaurent_X, AlgEquiv.coe_toRingEquiv,
         LaurentPolynomial.invert_T]
+      erw [LaurentPolynomial.invert_T]
       have h := congrArg (overlapEquiv (R := R)) (resRight_chartVar_mul (R := R))
       rw [map_mul, map_one, overlapEquiv_resLeft, chartEquiv_chartVar,
         Polynomial.toLaurent_X] at h

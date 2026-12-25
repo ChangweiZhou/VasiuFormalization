@@ -12,6 +12,8 @@ import RequestProject.External.FLT.WeilExtension.Compat
 import RequestProject.External.FLT.WeilExtension.Compat2
 import RequestProject.External.FLT.WeilExtension.Definitions.Def_Patching_SystemTypes
 import RequestProject.External.FLT.P2MUtil
+
+set_option backward.isDefEq.respectTransparency false
 namespace P2MW.S_Module_depth_quotSMulTop_succ_eq
 
 open IsLocalRing RingTheory
@@ -1259,7 +1261,7 @@ theorem Module.depth_eq_zero_iff_maximalIdeal_mem_associatedPrimes :
   · intro hmem
     by_contra hne
     have hpos : 0 < Module.depth R M :=
-      zero_lt_one.trans_le (ENat.one_le_iff_ne_zero.mpr hne)
+      zero_lt_one.trans_le (Order.one_le_iff_ne_zero.mpr hne)
     exact Module.maximalIdeal_notMem_associatedPrimes_of_depth_pos R M hpos hmem
 
 theorem Module.depth_pos_iff_not_isAssociatedPrime_maximalIdeal :

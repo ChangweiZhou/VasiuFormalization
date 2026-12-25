@@ -269,7 +269,7 @@ lemma exists_mem_maximalIdeal_notMem_sq_notMem_minimalPrimes [IsNoetherianRing R
     rw [hs, Finset.mem_insert] at hi
     rcases hi with h | h
     · exact absurd h h1
-    · exact Ideal.minimalPrimes_isPrime (hfin.mem_toFinset.1 h)
+    · exact ((hfin.mem_toFinset.1 h)).isPrime
   have hnot : ¬ ((maximalIdeal R : Set R) ⊆ ⋃ i ∈ (s : Set (Ideal R)), (i : Set R)) := by
     intro hsub
     obtain ⟨i, his, hle⟩ :=
@@ -286,7 +286,7 @@ lemma exists_mem_maximalIdeal_notMem_sq_notMem_minimalPrimes [IsNoetherianRing R
       have hfield : IsField R := IsLocalRing.isField_iff_maximalIdeal_eq.2 hbot
       simpa [embDim] using! IsLocalRing.finrank_cotangentSpace_eq_zero_iff.2 hfield
     · have hmem := hfin.mem_toFinset.1 hmin
-      haveI : i.IsPrime := Ideal.minimalPrimes_isPrime hmem
+      haveI : i.IsPrime := (hmem).isPrime
       have hip : i = maximalIdeal R :=
         le_antisymm (IsLocalRing.le_maximalIdeal (Ideal.IsPrime.ne_top inferInstance)) hle
       subst hip
@@ -309,7 +309,7 @@ lemma isDomain_of_span_singleton_isPrime [IsNoetherianRing R] {x : R} (hx : x �
   haveI := hprime
   obtain ⟨p, hpmin, hple⟩ :=
     Ideal.exists_minimalPrimes_le (I := (⊥ : Ideal R)) (J := Ideal.span ({x} : Set R)) bot_le
-  haveI hpp : p.IsPrime := Ideal.minimalPrimes_isPrime hpmin
+  haveI hpp : p.IsPrime := (hpmin).isPrime
   have hxp : x ∉ p := hxmin p hpmin
   have hkey : p ≤ maximalIdeal R • p := by
     intro a ha

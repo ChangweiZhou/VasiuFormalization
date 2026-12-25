@@ -2,6 +2,8 @@ import RequestProject.Foundations.FormallyEtaleColimit
 import Mathlib.AlgebraicGeometry.AffineTransitionLimit
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # Infinitesimal étaleness on the actual affine inverse limit
 
@@ -43,12 +45,12 @@ def isColimit_of_underlying
         simpa only [AlgHom.commutes] using! h }
   fac s j := by
     apply CommAlgCat.hom_ext
-    apply AlgHom.coe_ringHom_injective
+    apply AlgHom.toRingHom_injective
     exact congrArg CommRingCat.Hom.hom
       (hc.fac ((forget₂ (CommAlgCat R) CommRingCat).mapCocone s) j)
   uniq s a ha := by
     apply CommAlgCat.hom_ext
-    apply AlgHom.coe_ringHom_injective
+    apply AlgHom.toRingHom_injective
     have h := hc.uniq ((forget₂ (CommAlgCat R) CommRingCat).mapCocone s)
       ((forget₂ (CommAlgCat R) CommRingCat).map a)
       (fun j => congrArg ((forget₂ (CommAlgCat R) CommRingCat).map) (ha j))

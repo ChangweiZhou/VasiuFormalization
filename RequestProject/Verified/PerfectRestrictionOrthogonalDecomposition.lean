@@ -118,7 +118,7 @@ constructed from perfect trace restriction in Proposition
 `prop:lie-recovery`.** -/
 theorem toDirectSummandData_summandProjection :
     P.toDirectSummandData.summandProjection = P.summandProjection := by
-  exact LinearMap.linearProjOfIsCompl_of_proj P.summandProjection
+  exact LinearMap.projectionOnto_of_proj P.summandProjection
     P.summandProjection_apply_summand
 
 /-- **The ambient projector derived by the old operator package is the

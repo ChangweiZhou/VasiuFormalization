@@ -77,12 +77,14 @@ theorem smul_asIdeal_eq_map (σ : K ≃ₐ[E] K) (w : HeightOneSpectrum (𝓞 K)
     (σ • w).asIdeal = Ideal.map ((MulSemiringAction.toRingEquiv (K ≃ₐ[E] K) (𝓞 K) σ : 𝓞 K ≃+* 𝓞 K) : 𝓞 K →+* 𝓞 K) w.asIdeal := by
   rw [Ideal.map_comap_of_equiv]
   ext x
-  rw [mem_smul_asIdeal_iff, Ideal.mem_comap, MulSemiringAction.toRingEquiv_symm_apply]
+  rw [mem_smul_asIdeal_iff, Ideal.mem_comap]
+  rfl
 
 theorem smul_mem_smul_asIdeal_pow_iff (σ : K ≃ₐ[E] K) (w : HeightOneSpectrum (𝓞 K)) (x : 𝓞 K) (n : ℕ) :
     σ • x ∈ (σ • w).asIdeal ^ n ↔ x ∈ w.asIdeal ^ n := by
-  rw [smul_asIdeal_eq_map, ← Ideal.map_pow, Ideal.map_comap_of_equiv, Ideal.mem_comap, MulSemiringAction.toRingEquiv_symm_apply,
-    inv_smul_smul]
+  rw [smul_asIdeal_eq_map, ← Ideal.map_pow, Ideal.map_comap_of_equiv, Ideal.mem_comap]
+  show σ⁻¹ • σ • x ∈ _ ↔ _
+  rw [inv_smul_smul]
 
 theorem inv_smul_eq_of_smul_eq {σ : K ≃ₐ[E] K} {w w' : HeightOneSpectrum (𝓞 K)} (h : σ • w = w') : σ⁻¹ • w' = w := by
   rw [← h, inv_smul_smul]
@@ -195,7 +197,7 @@ theorem valued_transport (σ : K ≃ₐ[E] K) {w w' : HeightOneSpectrum (𝓞 K)
     rw [HeightOneSpectrum.adicCompletion.valued_ofCompletion_apply,
       HeightOneSpectrum.adicCompletion.valued_ofCompletion_apply,
       Valued.valuedCompletion_apply, Valued.valuedCompletion_apply, ← WithVal.apply_ofVal, ← WithVal.apply_ofVal,
-      WithVal.congr_apply, WithVal.ofVal_toVal, AlgEquiv.coe_ringEquiv, valuation_apply_of_smul_eq h]
+      WithVal.congr_apply, WithVal.ofVal_toVal, AlgEquiv.coe_toRingEquiv, valuation_apply_of_smul_eq h]
   rcases eq_or_ne x 0 with rfl | hx
   · rw [map_zero, Valuation.map_zero, Valuation.map_zero]
   · have h0 : Valued.v x ≠ 0 := (Valuation.ne_zero_iff _).2 hx

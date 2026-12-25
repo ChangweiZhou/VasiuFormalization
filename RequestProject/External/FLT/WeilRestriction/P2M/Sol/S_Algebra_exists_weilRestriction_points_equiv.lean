@@ -8,6 +8,8 @@ Apache-2.0; only the P2M utility import was changed for this standalone port.
 
 import Mathlib
 import RequestProject.External.FLT.P2MUtil
+
+set_option backward.isDefEq.respectTransparency false
 namespace P2MW.S_Algebra_exists_weilRestriction_points_equiv
 
 set_option autoImplicit false
@@ -204,7 +206,7 @@ theorem forall_aeval_rels_eq_zero_iff (x : H → ι → T) :
 theorem aeval_mem_relIdeal_eq_zero (x : H → ι → T) (hx : IsCoords β x) :
     ∀ r ∈ relIdeal β H, aeval (fun p : H × ι => x p.1 p.2) r = 0 := by
   intro r hr
-  have hle : relIdeal β H ≤ RingHom.ker (aeval (R := A) (fun p : H × ι => x p.1 p.2)) := by
+  have hle : relIdeal β H ≤ RingHom.ker (aeval (R := A) (fun p : H × ι => x p.1 p.2)).toRingHom := by
     rw [relIdeal, Ideal.span_le]
     intro r hr
     exact (forall_aeval_rels_eq_zero_iff β x).2 hx r hr

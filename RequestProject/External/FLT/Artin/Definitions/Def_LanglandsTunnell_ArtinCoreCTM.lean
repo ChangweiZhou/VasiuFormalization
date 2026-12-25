@@ -374,7 +374,7 @@ def unitIdeles : Subgroup (AdeleRing (𝓞 K) K)ˣ where
       Valued.v (((projFin K u : (FiniteAdeleRing (𝓞 K) K)ˣ) : FiniteAdeleRing (𝓞 K) K) v - 1) ≤ exp (-((Associates.mk v.asIdeal).count (Associates.mk 𝔣).factors : ℤ))) ∧
     ∀ τ : K →+* ℝ, archSign K τ u}
   one_mem' := ⟨fun v => by rw [map_one, Units.val_one, fad_one_apply, map_one],
-    fun v _ => by rw [map_one, Units.val_one, fad_one_apply, sub_self, map_zero]; exact zero_le', fun τ => archSign_one K τ⟩
+    fun v _ => by rw [map_one, Units.val_one, fad_one_apply, sub_self, map_zero]; exact zero_le, fun τ => archSign_one K τ⟩
   mul_mem' {u u'} hu hu' := by
     refine ⟨fun v => ?_, fun v hv => ?_, fun τ => (archSign_mul K τ u u').mpr (iff_of_true (hu.2.2 τ) (hu'.2.2 τ))⟩
     · rw [map_mul, Units.val_mul, fad_mul_apply, map_mul, hu.1 v, hu'.1 v, one_mul]
@@ -384,7 +384,7 @@ def unitIdeles : Subgroup (AdeleRing (𝓞 K) K)ˣ where
     refine ⟨fun v => ?_, fun v hv => ?_, fun τ => (archSign_inv K τ u).mpr (hu.2.2 τ)⟩
     · rw [map_inv, fad_units_inv_apply, map_inv₀, hu.1 v, inv_one]
     · rw [map_inv, fad_units_inv_apply]
-      have h := unit_cong_div K (a := (1 : v.adicCompletion K)) (by rw [sub_self, map_zero]; exact zero_le') (hu.1 v) (hu.2.1 v hv)
+      have h := unit_cong_div K (a := (1 : v.adicCompletion K)) (by rw [sub_self, map_zero]; exact zero_le) (hu.1 v) (hu.2.1 v hv)
       rwa [one_mul] at h
 
 end UnitIdeles

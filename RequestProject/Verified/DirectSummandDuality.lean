@@ -48,7 +48,7 @@ theorem restrict_extend :
   ext f x
   simp [restrictFunctional, extendFunctional]
   unfold summandProjection
-  rw [Submodule.linearProjOfIsCompl_apply_left]
+  rw [Submodule.projectionOnto_apply_left]
 
 /-- **Dual projector from Proposition `prop:lie-recovery`.**  This is
 `extension ∘ restriction`, requiring no identification of `E` with its bidual. -/

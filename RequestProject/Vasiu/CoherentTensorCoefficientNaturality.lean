@@ -41,7 +41,7 @@ theorem coherentSquareTensorMap_coefficient_naturality
   letI := IsScalarTower.of_algHom (tensorRightCoefficientAlgHom R S f)
   letI := IsScalarTower.of_algHom (tensorRightCoefficientAlgHom R S g)
   intro E hleft hright
-  apply AlgHom.coe_ringHom_injective
+  apply AlgHom.toRingHom_injective
   apply Algebra.TensorProduct.ringHom_ext
   · apply RingHom.ext
     intro z

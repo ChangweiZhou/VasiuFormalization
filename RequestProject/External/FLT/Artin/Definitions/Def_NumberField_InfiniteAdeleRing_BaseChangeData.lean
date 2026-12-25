@@ -44,7 +44,7 @@ structure InfinitePlaceData where
 
 def tensorPiAlgHom :
     ((InfiniteAdeleRing K) ⊗[K] L) →ₐ[K] ((v : InfinitePlace K) → (v.Completion ⊗[K] L)) :=
-  Pi.algHom K (fun v : InfinitePlace K => v.Completion ⊗[K] L)
+  AlgHom.pi (R := K) (A := fun v : InfinitePlace K => v.Completion ⊗[K] L)
     fun v => Algebra.TensorProduct.map (evalAlgHom K v) (AlgHom.id K L)
 
 @[simp] lemma tensorPiAlgHom_tmul_apply (x : InfiniteAdeleRing K) (l : L)

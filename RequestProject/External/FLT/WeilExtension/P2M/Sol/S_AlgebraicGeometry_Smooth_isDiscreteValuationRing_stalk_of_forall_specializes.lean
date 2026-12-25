@@ -56,7 +56,7 @@ theorem solution
         rw [h] at hmem
         exact hϖ.ne_zero (Ideal.mem_bot.mp hmem)
       exact IsLocalRing.eq_maximalIdeal
-        (Ring.DimensionLEOne.maximalOfPrime hne (Ideal.comap_isPrime φ.hom 𝔮.asIdeal))
+        (Ring.DimensionLEOne.maximalOfPrime hne (Ideal.comap_isPrime (f := φ.hom) (K := 𝔮.asIdeal)))
     have hyη : (T.fromSpecStalk η).base 𝔮 ⤳ η := by
       have hmem : (T.fromSpecStalk η).base 𝔮 ∈ Set.range (T.fromSpecStalk η).base := ⟨𝔮, rfl⟩
       rwa [Scheme.range_fromSpecStalk] at hmem

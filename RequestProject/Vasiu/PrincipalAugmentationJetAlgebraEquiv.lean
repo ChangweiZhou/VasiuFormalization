@@ -26,7 +26,7 @@ theorem exists_principalAugmentationJetAlgebraEquiv
     rw [show J = Ideal.span {t} from hI]
     exact Ideal.mem_span_singleton_self t
   have hmap : Ideal.span {(Polynomial.X : Polynomial K) ^ N} ≤
-      (J ^ N).comap (Polynomial.aeval t) := by
+      (J ^ N).comap (Polynomial.aeval t).toRingHom := by
     apply Ideal.span_le.mpr
     intro p hp
     obtain rfl := Set.mem_singleton_iff.mp hp

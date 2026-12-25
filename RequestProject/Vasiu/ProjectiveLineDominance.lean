@@ -60,7 +60,7 @@ theorem isDominant_genericParameterMap
   letI : IsDominant (Spec.map ev) := by
     constructor
     apply (PrimeSpectrum.denseRange_comap_iff_ker_le_nilRadical ev.hom).mpr
-    change RingHom.ker (Polynomial.aeval (R := K) t) ≤ _
+    change RingHom.ker (Polynomial.aeval (R := K) t).toRingHom ≤ _
     rw [transcendental_iff_ker_eq_bot.mp ht]
     exact bot_le
   have hfactor : Spec.map ev ≫ j = genericParameterMap K F t := by
