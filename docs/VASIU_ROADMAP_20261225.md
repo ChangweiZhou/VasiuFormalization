@@ -62,7 +62,7 @@ M1 的终点是 `RequestProject/Vasiu/ModularFullPrimeToPICM.lean` 里的 `modul
 - **为什么仓库里的反例不矛盾**：`StandardModularLevelThreeNoExtensionProperty` 说单个有限层没有延拓性质。这里的输入是**整个极限层**的一般纤维点，所以每个高度 1 处都有好约化。
 - **限制**：对任意谓词 T 这条不成立，必须保留正规性。`FaltingsHealthyTheorem` 只在证明“光滑概形属于 healthy 类”时才用到。如果 M1 先用 smooth 类，就完全不需要它。
 - **完成标准**：`ModularLevelwiseExtension` 对 smooth 类成为无假设的定理，公理标准，并被 M1 终点实际调用。
-- **状态**：仿射核心（第 4 点）已写成 Lean 并**编译通过**：`RequestProject/Scratch/M1Probe.lean` 里的 `M1Probe.existsUnique_extension_of_dvr_extension`，在仓库现在的 Lean 和 Mathlib 上没有报错，`#print axioms` 只有标准三条。它把第 3 点的 DVR 延拓当作假设，对 noetherian 正规整环 A 推出 B → Frac A 唯一地落在 A 里。**还没有写的**：把这个假设接到 `awayOriginalFull_existsUnique_DVR_extension`，以及概形上的粘合和有限层。
+- **状态**：仿射核心（第 4 点）已写成 Lean 并**编译通过**：`RequestProject/Foundations/NormalDomainDVRExtension.lean` 里的 `NormalDVR.existsUnique_extension_of_dvr_extension`，在仓库现在的 Lean 和 Mathlib 上没有报错，`#print axioms` 只有标准三条。它把第 3 点的 DVR 延拓当作假设，对 noetherian 正规整环 A 推出 B → Frac A 唯一地落在 A 里。**还没有写的**：把这个假设接到 `awayOriginalFull_existsUnique_DVR_extension`，以及概形上的粘合和有限层。
 
 ### 第 2 步　level 3 模空间的泛性质（S–M）
 

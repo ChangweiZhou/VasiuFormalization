@@ -4,9 +4,12 @@ import Mathlib.RingTheory.Localization.Integral
 import Mathlib.RingTheory.Ideal.AssociatedPrime.Localization
 import Mathlib.RingTheory.DedekindDomain.Dvr
 import Mathlib.Tactic.FieldSimp
+import Mathlib.RingTheory.Localization.BaseChange
+import Mathlib.RingTheory.LocalProperties.Basic
+import Mathlib.RingTheory.Flat.Localization
 
 /-
-The two sections in the namespace `M1Probe.Donor` are copied from Anthropic's
+The two sections in the namespace `NormalDVR.Donor` are copied from Anthropic's
 `fermats-last-theorem`, commit `6e837e75355538c7f80bab5b956861e86c4eacc2`, files
 `P2M/Sol/S_IsIntegrallyClosed_isDiscreteValuationRing_of_maximalIdeal_mem_associatedPrimes.lean` and
 `P2M/Sol/S_IsIntegrallyClosed_isDiscreteValuationRing_localization_of_mem_associatedPrimes.lean`,
@@ -14,22 +17,23 @@ under Apache-2.0 (Copyright 2026 Anthropic, PBC).
 See `third_party/fermats-last-theorem/{LICENSE,NOTICE,README.md}`.
 Local changes: the namespaces are renamed and the imports narrowed, so this file compiles without
 all of Mathlib. The same lemmas are ported in full in `RequestProject/External/FLT/WeilExtension/`;
-use those copies in production modules.
+those copies import all of Mathlib.
 -/
 
 /-!
-# M1 probe: affine core of the extension argument (roadmap step 1)
+# Extending maps into normal noetherian rings from discrete valuation rings
 
-`M1Probe.existsUnique_extension_of_dvr_extension`: if every generic point `B → L` extends over
-every discrete valuation ring with fraction field `L`, then for a noetherian integrally closed
-domain `A` with fraction field `L`, every `B → L` factors uniquely through `A`.
+* `NormalDVR.existsUnique_extension_of_dvr_extension`: if every `O`-algebra map `B → L` extends over
+  every discrete valuation ring with fraction field `L`, then for a noetherian integrally closed
+  domain `A` with fraction field `L`, every `B → L` factors uniquely through `A`.
+* `NormalDVR.exists_lift_tensor_fractionRing`: the global form. `A` is a noetherian flat algebra
+  over a domain `O` whose local rings at maximal ideals are integrally closed domains (no domain or
+  connectedness hypothesis on `A`). If `O`-algebra maps from `B` to fields extend over discrete
+  valuation rings, then every `B → A ⊗[O] Frac O` factors through `A`.
 
-What this file does **not** do: the DVR extension property is a hypothesis (`hDVR`). It is not yet
-connected to `VasiuICM.awayOriginalFull_existsUnique_DVR_extension`, and the passage to schemes
-(gluing, finite levels) needed for `ModularLevelwiseExtension` is not written.
-See `docs/VASIU_ROADMAP_20261225.md`, step 1.
+These are the algebraic part of step 1 of `docs/VASIU_ROADMAP_20261225.md`.
 -/
-namespace M1Probe.Donor.S_IsIntegrallyClosed_isDiscreteValuationRing_of_maximalIdeal_mem_associatedPrimes
+namespace NormalDVR.Donor.S_IsIntegrallyClosed_isDiscreteValuationRing_of_maximalIdeal_mem_associatedPrimes
 
 open IsLocalRing
 
@@ -183,8 +187,8 @@ theorem solution
     IsDiscreteValuationRing B :=
   Ws10Flat.isDiscreteValuationRing_of_maximalIdeal_mem_associatedPrimes hx h
 
-end M1Probe.Donor.S_IsIntegrallyClosed_isDiscreteValuationRing_of_maximalIdeal_mem_associatedPrimes
-namespace M1Probe.Donor.S_IsIntegrallyClosed_isDiscreteValuationRing_localization_of_mem_associatedPrimes
+end NormalDVR.Donor.S_IsIntegrallyClosed_isDiscreteValuationRing_of_maximalIdeal_mem_associatedPrimes
+namespace NormalDVR.Donor.S_IsIntegrallyClosed_isDiscreteValuationRing_localization_of_mem_associatedPrimes
 
 open IsLocalRing
 
@@ -226,7 +230,7 @@ theorem isDiscreteValuationRing_localization_of_mem_associatedPrimes
       ((Ideal.span {algebraMap B Bp x}).colon {algebraMap B Bp y}).radical by
     -- Vasiu port: the pinned Mathlib's `IsAssociatedPrime` is the exact annihilator, not its
     -- radical, so the donor's radical-colon criterion is applied directly.
-    exact M1Probe.Donor.S_IsIntegrallyClosed_isDiscreteValuationRing_of_maximalIdeal_mem_associatedPrimes.Ws10Flat.isDiscreteValuationRing_of_maximalIdeal_eq_radical_colon
+    exact NormalDVR.Donor.S_IsIntegrallyClosed_isDiscreteValuationRing_of_maximalIdeal_mem_associatedPrimes.Ws10Flat.isDiscreteValuationRing_of_maximalIdeal_eq_radical_colon
       hx' heq
   apply le_antisymm
   ·
@@ -271,9 +275,9 @@ theorem solution
     IsDiscreteValuationRing (Localization.AtPrime P) :=
   Ws10Flat.isDiscreteValuationRing_localization_of_mem_associatedPrimes hx P hP
 
-end M1Probe.Donor.S_IsIntegrallyClosed_isDiscreteValuationRing_localization_of_mem_associatedPrimes
+end NormalDVR.Donor.S_IsIntegrallyClosed_isDiscreteValuationRing_localization_of_mem_associatedPrimes
 
-namespace M1Probe
+namespace NormalDVR
 universe u
 
 /-- Hartogs step: an element of the fraction field lying in every DVR over `A` lies in `A`. -/
@@ -296,7 +300,7 @@ theorem mem_range_of_forall_dvr {A L : Type} [CommRing A] [IsDomain A] [IsNoethe
   obtain ⟨p, hp, hle⟩ := exists_le_isAssociatedPrime_of_isNoetherianRing A _ ha
   haveI := hp.isPrime
   haveI : IsDiscreteValuationRing (Localization.AtPrime p) :=
-    M1Probe.Donor.S_IsIntegrallyClosed_isDiscreteValuationRing_localization_of_mem_associatedPrimes.solution
+    NormalDVR.Donor.S_IsIntegrallyClosed_isDiscreteValuationRing_localization_of_mem_associatedPrimes.solution
       hb0 p hp
   obtain ⟨r, s, hs, hrs⟩ := hx p
   have hsa : s * a = b * r := by
@@ -363,5 +367,110 @@ theorem existsUnique_extension_of_dvr_extension {O A L B : Type} [CommRing O]
   ext b
   exact hinj ((hf' b).trans (hf b).symm)
 
-end M1Probe
-#print axioms M1Probe.existsUnique_extension_of_dvr_extension
+open TensorProduct in
+/-- **Maps to `A ⊗ Frac O` descend to `A`** when `A` is noetherian and flat over the domain `O`
+with integrally closed local domains as localizations, and the source `B` has the extension
+property for discrete valuation rings over `O`. -/
+theorem exists_lift_tensor_fractionRing {O A B : Type} [CommRing O] [IsDomain O]
+    [CommRing A] [IsNoetherianRing A] [Algebra O A] [Module.Flat O A]
+    (hA : ∀ P : Ideal A, ∀ _ : P.IsMaximal, IsDomain (Localization.AtPrime P) ∧
+      IsIntegrallyClosed (Localization.AtPrime P))
+    [CommRing B] [Algebra O B]
+    (hDVR : ∀ (R L : Type) [CommRing R] [IsDomain R] [IsDiscreteValuationRing R] [Field L]
+      [Algebra O R] [Algebra O L] [Algebra R L] [IsFractionRing R L] [IsScalarTower O R L]
+      (h : B →ₐ[O] L), ∃ s : B →ₐ[O] R, ∀ b, algebraMap R L (s b) = h b)
+    (g : B →ₐ[O] A ⊗[O] FractionRing O) (b : B) :
+    ∃ a : A, a ⊗ₜ[O] (1 : FractionRing O) = g b := by
+  classical
+  obtain ⟨⟨a, ⟨_, d, hd, rfl⟩⟩, had⟩ := IsLocalization.surj
+    (Algebra.algebraMapSubmonoid A (nonZeroDivisors O)) (g b)
+  -- `had : g b * (d ⊗ 1) = a ⊗ 1`; it suffices that `d ∣ a` in `A`
+  suffices hdiv : a ∈ Ideal.span {algebraMap O A d} by
+    obtain ⟨c, rfl⟩ := Ideal.mem_span_singleton.mp hdiv
+    refine ⟨c, ?_⟩
+    have hu : IsUnit (algebraMap A (A ⊗[O] FractionRing O) (algebraMap O A d)) :=
+      IsLocalization.map_units (A ⊗[O] FractionRing O)
+        (⟨_, d, hd, rfl⟩ : Algebra.algebraMapSubmonoid A (nonZeroDivisors O))
+    apply hu.mul_right_cancel
+    refine Eq.trans ?_ had.symm
+    change algebraMap A (A ⊗[O] FractionRing O) c * _ = _
+    rw [← map_mul, mul_comm]
+  refine Ideal.mem_of_localization_maximal fun P hP => ?_
+  obtain ⟨hdom, hic⟩ := hA P hP
+  haveI : IsNoetherianRing (Localization.AtPrime P) :=
+    IsLocalization.isNoetherianRing P.primeCompl _ inferInstance
+  haveI : Module.Flat O (Localization.AtPrime P) := Module.Flat.trans O A _
+  let L := FractionRing (Localization.AtPrime P)
+  have hinjL : Function.Injective (algebraMap (Localization.AtPrime P) L) :=
+    IsFractionRing.injective _ _
+  have hOinj : Function.Injective (algebraMap O (Localization.AtPrime P)) := by
+    rw [injective_iff_map_eq_zero]
+    intro x hx
+    by_contra hx0
+    have hreg : Function.Injective
+        (LinearMap.lTensor (Localization.AtPrime P) (LinearMap.lsmul O O x)) :=
+      Module.Flat.lTensor_preserves_injective_linearMap _ (LinearMap.lsmul_injective hx0)
+    have h10 : (1 : Localization.AtPrime P) = 0 := by
+      have h1 : (1 : Localization.AtPrime P) ⊗ₜ[O] (1 : O) = 0 := by
+        apply hreg
+        rw [LinearMap.lTensor_tmul, map_zero, LinearMap.lsmul_apply, smul_eq_mul, mul_one,
+          ← mul_one x, ← smul_eq_mul, ← TensorProduct.smul_tmul, Algebra.smul_def, hx, zero_mul,
+          TensorProduct.zero_tmul]
+      simpa using congrArg (TensorProduct.rid O (Localization.AtPrime P)) h1
+    exact one_ne_zero h10
+  have hunit : ∀ y : nonZeroDivisors O, IsUnit (algebraMap O L y) := fun y => by
+    refine IsUnit.mk0 _ fun h0 => nonZeroDivisors.coe_ne_zero y (hOinj (hinjL ?_))
+    rw [← IsScalarTower.algebraMap_apply, h0, map_zero, map_zero]
+  let k : FractionRing O →ₐ[O] L := IsLocalization.liftAlgHom (M := nonZeroDivisors O)
+    (f := Algebra.ofId O L) hunit
+  let m : A ⊗[O] FractionRing O →ₐ[O] L :=
+    Algebra.TensorProduct.lift (IsScalarTower.toAlgHom O A L) k fun _ _ => Commute.all _ _
+  obtain ⟨f, hf, -⟩ := existsUnique_extension_of_dvr_extension
+    (A := Localization.AtPrime P) (L := L)
+    (fun R _ _ _ _ _ _ _ h => hDVR R L h) (m.comp g)
+  have key : algebraMap A (Localization.AtPrime P) a =
+      f b * algebraMap A (Localization.AtPrime P) (algebraMap O A d) := by
+    apply hinjL
+    have h1 := congrArg m had
+    rw [map_mul] at h1
+    have h2 : ∀ x : A, m (algebraMap A (A ⊗[O] FractionRing O) x) = algebraMap A L x := fun x => by
+      change m (x ⊗ₜ 1) = _
+      simp [m]
+    rw [h2, h2] at h1
+    rw [map_mul, hf b, ← IsScalarTower.algebraMap_apply A, ← IsScalarTower.algebraMap_apply A]
+    exact h1.symm
+  rw [key]
+  exact Ideal.mul_mem_left _ _ (Ideal.mem_map_of_mem _ (Ideal.mem_span_singleton_self _))
+
+open TensorProduct in
+/-- `NormalDVR.exists_lift_tensor_fractionRing`, packaged as an `O`-algebra map `B → A`. -/
+theorem exists_algHom_lift_tensor_fractionRing {O A B : Type} [CommRing O] [IsDomain O]
+    [CommRing A] [IsNoetherianRing A] [Algebra O A] [Module.Flat O A]
+    (hA : ∀ P : Ideal A, ∀ _ : P.IsMaximal, IsDomain (Localization.AtPrime P) ∧
+      IsIntegrallyClosed (Localization.AtPrime P))
+    [CommRing B] [Algebra O B]
+    (hDVR : ∀ (R L : Type) [CommRing R] [IsDomain R] [IsDiscreteValuationRing R] [Field L]
+      [Algebra O R] [Algebra O L] [Algebra R L] [IsFractionRing R L] [IsScalarTower O R L]
+      (h : B →ₐ[O] L), ∃ s : B →ₐ[O] R, ∀ b, algebraMap R L (s b) = h b)
+    (g : B →ₐ[O] A ⊗[O] FractionRing O) :
+    ∃ φ : B →ₐ[O] A, ∀ b, φ b ⊗ₜ[O] (1 : FractionRing O) = g b := by
+  have hinj : Function.Injective
+      (algebraMap A (A ⊗[O] FractionRing O)) := by
+    have h := Module.Flat.lTensor_preserves_injective_linearMap (M := A)
+      (Algebra.linearMap O (FractionRing O)) (IsFractionRing.injective O (FractionRing O))
+    intro a a' haa'
+    refine (TensorProduct.rid O A).symm.injective (h ?_)
+    simpa using haa'
+  choose f hf using exists_lift_tensor_fractionRing hA hDVR g
+  replace hf : ∀ b, algebraMap A (A ⊗[O] FractionRing O) (f b) = g b := hf
+  exact ⟨{ toFun := f, map_one' := hinj (by rw [hf, map_one, map_one]),
+            map_mul' := fun x y => hinj (by rw [map_mul, hf, hf, hf, map_mul]),
+            map_zero' := hinj (by rw [hf, map_zero, map_zero]),
+            map_add' := fun x y => hinj (by rw [map_add, hf, hf, hf, map_add]),
+            commutes' := fun o => hinj (by
+              rw [hf, AlgHom.commutes, ← IsScalarTower.algebraMap_apply]) }, hf⟩
+
+end NormalDVR
+#print axioms NormalDVR.existsUnique_extension_of_dvr_extension
+#print axioms NormalDVR.exists_lift_tensor_fractionRing
+#print axioms NormalDVR.exists_algHom_lift_tensor_fractionRing
