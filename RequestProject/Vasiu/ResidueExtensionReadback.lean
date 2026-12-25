@@ -19,7 +19,7 @@ theorem residueExtensionStage_residueEquiv_polynomial (p : MvPolynomial (Fin n) 
       (IsLocalRing.residue (residueExtensionStage f)
         (algebraMap (MvPolynomial (Fin n) R) (residueExtensionStage f) p)) = f p := by
   letI : (RingHom.ker f.toRingHom).IsMaximal :=
-    RingHom.ker_isMaximal_of_surjective f hf
+    RingHom.ker_isMaximal_of_surjective f.toRingHom hf
   have h := IsLocalization.AtPrime.equivQuotMaximalIdeal_apply_mk
     (RingHom.ker f.toRingHom) (residueExtensionStage f) p
   change (RingHom.quotientKerEquivOfSurjective hf)

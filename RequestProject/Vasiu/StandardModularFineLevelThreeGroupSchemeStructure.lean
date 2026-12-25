@@ -73,7 +73,7 @@ local instance : SMul CoordinateRing threeTorsionAlgebra := Algebra.toSMul
 
 /-- Evaluation at the nine universal sections, indexed by `SecIdx`. -/
 def secPhi : threeTorsionAlgebra →+* SecCoord :=
-  Pi.ringHom fun i => (Pi.evalRingHom _ (ofIdx i)).comp totalPhi
+  RingHom.pi fun i => (Pi.evalRingHom _ (ofIdx i)).comp totalPhi
 
 @[simp] theorem secPhi_apply (z : threeTorsionAlgebra) (i : SecIdx) :
     secPhi z i = totalPhi z (ofIdx i) := rfl

@@ -184,7 +184,7 @@ theorem totalPhi_baseChange (z : threeTorsionAlgebra) :
 /-- The comparison of function algebras induced by `φ`. -/
 def levelFunctionsMap :
     ((ZMod 3 × ZMod 3) → CoordinateRing) →+* ((ZMod 3 × ZMod 3) → R') :=
-  Pi.ringHom fun g => φ.comp (Pi.evalRingHom _ g)
+  RingHom.pi fun g => φ.comp (Pi.evalRingHom _ g)
 
 /-- **The base-change square of evaluation maps commutes.** -/
 theorem totalPhi_baseChange_square :

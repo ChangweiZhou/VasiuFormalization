@@ -18,6 +18,13 @@ namespace VasiuICM.TauCetiBridge
 
 variable (E : Type) [Field E] [NumberField E]
 
+/-- The `ℚ`-algebra structure on `𝔸_{E,f}` through `E`. -/
+noncomputable instance instAlgebraRatFiniteAdeleRing : Algebra ℚ (FiniteAdeleRing (𝓞 E) E) :=
+  Algebra.compHom _ (algebraMap ℚ E)
+
+instance : IsScalarTower ℚ E (FiniteAdeleRing (𝓞 E) E) :=
+  IsScalarTower.of_algebraMap_eq fun _ => rfl
+
 /-- The comparison map `𝔸_f ⊗ E → 𝔸_{E,f}`, `a ⊗ x ↦ a·x`. -/
 def finiteAdeleTensorHom : FiniteAdeleRing ℤ ℚ ⊗[ℚ] E →ₐ[ℚ] FiniteAdeleRing (𝓞 E) E :=
   Algebra.TensorProduct.lift

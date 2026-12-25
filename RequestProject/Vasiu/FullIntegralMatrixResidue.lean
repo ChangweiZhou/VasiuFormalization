@@ -20,7 +20,7 @@ variable (p : ℕ) (hp : p.Prime)
 
 /-- Forget the component at `p` of an integral finite adele. -/
 def integralProductAway : RationalFiniteAdeleIntegralProduct →+* RationalAwayFromPIntegralProduct p :=
-  Pi.ringHom fun v => Pi.evalRingHom _ v.1
+  RingHom.pi fun v => Pi.evalRingHom _ v.1
 
 theorem awayIntegralMatrixLift_restriction
     (z : Matrix.GeneralLinearGroup (Fin 2) RationalFiniteAdeleIntegralProduct)

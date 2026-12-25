@@ -51,7 +51,7 @@ variable {R : Type} [CommRing R] (D : TorsionData R)
 /-- Evaluation at the nine sections of `D`, indexed by the group `SecIdx` of the
 nine sections. -/
 def genSecPhi : genTotalAlgebra D →+* ConstantGroupHopf.Coord R SecIdx :=
-  Pi.ringHom fun i => (Pi.evalRingHom _ (ofIdx i)).comp (genTotalPhi D)
+  RingHom.pi fun i => (Pi.evalRingHom _ (ofIdx i)).comp (genTotalPhi D)
 
 @[simp] theorem genSecPhi_apply (z : genTotalAlgebra D) (i : SecIdx) :
     genSecPhi D z i = genTotalPhi D z (ofIdx i) := rfl

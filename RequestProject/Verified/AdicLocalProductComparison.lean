@@ -78,7 +78,7 @@ def productEmbeddingRingHom (v : HeightOneSpectrum A) (primes : ι → HeightOne
     (hcomap : ∀ i, Ideal.comap (algebraMap A B) (primes i).asIdeal = v.asIdeal)
     (hAB : Function.Injective (algebraMap A B)) :
     v.adicCompletion ℚ →+* LocalProduct primes L :=
-  Pi.ringHom fun i =>
+  RingHom.pi fun i =>
     VasiuICM.CMValuationBaseChange.completionEmbedding v (primes i) (hcomap i) hAB ℚ L
 
 /-- The assembled local embedding of `ℚ_v` into `∏_{w ∣ v} L_w` is a
