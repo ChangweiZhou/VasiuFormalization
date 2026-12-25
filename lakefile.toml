@@ -4,7 +4,7 @@ defaultTargets = ["RequestProject"]
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
-rev = "6b934b0b2183659763bd0716608b0d4dd9a81cb4"
+rev = "b19a33db3379b26e9dd8e640ee93c4f0548fca0a"
 
 [[lean_lib]]
 name = "RequestProject"
@@ -19,4 +19,10 @@ leanOptions = { backward.isDefEq.respectTransparency = false, backward.defeqAttr
 [[require]]
 name = "Stacks"
 git = "https://github.com/AxiomMath/Stacks"
-rev = "0fda22615cc667db43a1f335ab21abba659c976e"
+rev = "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e"
+
+# TauCeti at its tag v4.37.0; only RequestProject/Bridge/TauCeti.lean imports it.
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "8da081f38942c3b2b4930ac863f772106d6ef9d8"
