@@ -1,5 +1,7 @@
 import RequestProject.Vasiu.StandardModularZariskiClosure
 
+set_option backward.isDefEq.respectTransparency false
+
 namespace VasiuICM
 
 open scoped TensorProduct
@@ -414,8 +416,8 @@ theorem generated :
       GL2SplitReductive.diagonalTorus a = 0 := by
     rw [AffineGroupHopf.ClosedSubgroup.transport_ideal]
     intro a ha
-    have hle : Ideal.map e.toAlgEquiv.toAlgHom H.ideal.toIdeal ≤
-        RingHom.ker GL2SplitReductive.diagonalTorus := by
+    have hle : Ideal.map (RingHomClass.toRingHom e.toAlgEquiv.toAlgHom) H.ideal.toIdeal ≤
+        RingHom.ker (RingHomClass.toRingHom GL2SplitReductive.diagonalTorus) := by
       refine Ideal.map_le_iff_le_comap.mpr ?_
       intro a ha
       change torus p hp K a = 0
@@ -425,8 +427,8 @@ theorem generated :
       GL2SplitReductive.upperRoot a = 0 := by
     rw [AffineGroupHopf.ClosedSubgroup.transport_ideal]
     intro a ha
-    have hle : Ideal.map e.toAlgEquiv.toAlgHom H.ideal.toIdeal ≤
-        RingHom.ker GL2SplitReductive.upperRoot := by
+    have hle : Ideal.map (RingHomClass.toRingHom e.toAlgEquiv.toAlgHom) H.ideal.toIdeal ≤
+        RingHom.ker (RingHomClass.toRingHom GL2SplitReductive.upperRoot) := by
       refine Ideal.map_le_iff_le_comap.mpr ?_
       intro a ha
       change closureFibreUpperRoot p hp K a = 0
@@ -436,8 +438,8 @@ theorem generated :
       GL2SplitReductive.lowerRoot a = 0 := by
     rw [AffineGroupHopf.ClosedSubgroup.transport_ideal]
     intro a ha
-    have hle : Ideal.map e.toAlgEquiv.toAlgHom H.ideal.toIdeal ≤
-        RingHom.ker GL2SplitReductive.lowerRoot := by
+    have hle : Ideal.map (RingHomClass.toRingHom e.toAlgEquiv.toAlgHom) H.ideal.toIdeal ≤
+        RingHom.ker (RingHomClass.toRingHom GL2SplitReductive.lowerRoot) := by
       refine Ideal.map_le_iff_le_comap.mpr ?_
       intro a ha
       change closureFibreLowerRoot p hp K a = 0
