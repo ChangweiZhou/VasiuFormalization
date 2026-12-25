@@ -128,7 +128,7 @@ def originalCoefficientEtaleChartEquiv (h3 : IsUnit (3 : R)) :
   let f := P.lift (bCoord R) (coefficientEtale_hasMap R h3)
   let g := coefficientEtaleBackAlg R h3
   refine AlgEquiv.ofAlgHom f g ?_ ?_
-  · apply AlgHom.coe_ringHom_injective
+  · apply AlgHom.toRingHom_injective
     apply coefficientPointHom_ext R
     · intro r
       change f (coefficientEtaleBack R h3 (algebraMap R (CoordinateRing R) r)) = _

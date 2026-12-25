@@ -34,7 +34,7 @@ def affineEquationAlgHom {x y : A} (h : W.toAffine.Equation x y) :
 theorem affineCoordinateAlgHom_ext (f g : AffineCoordinateRing W →ₐ[A] A)
     (hx : f (affineX W) = g (affineX W))
     (hy : f (affineY W) = g (affineY W)) : f = g := by
-  apply AlgHom.coe_ringHom_injective
+  apply AlgHom.toRingHom_injective
   apply AdjoinRoot.ringHom_ext
   · apply Polynomial.ringHom_ext
     · intro a

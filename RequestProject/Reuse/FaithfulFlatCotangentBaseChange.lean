@@ -28,7 +28,7 @@ variable (E : Type*) [CommRing E] [Algebra D E]
     (P.baseChange (T := E)).ker =
       P.ker.map (algebraMap P.Ring (E ⊗[D] P.Ring)) := by
   change RingHom.ker (Algebra.TensorProduct.map (AlgHom.id E E)
-      (IsScalarTower.toAlgHom D P.Ring B)) = _
+      (IsScalarTower.toAlgHom D P.Ring B)).toRingHom = _
   exact Algebra.TensorProduct.lTensor_ker (A := E)
     (IsScalarTower.toAlgHom D P.Ring B) P.algebraMap_surjective
 

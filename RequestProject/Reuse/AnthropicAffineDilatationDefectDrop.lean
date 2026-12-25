@@ -20,6 +20,8 @@ import RequestProject.Reuse.AnthropicAffineDilatationQuotient
 import Mathlib.RingTheory.Smooth.Flat
 import Mathlib.Tactic.Ring
 
+set_option backward.isDefEq.respectTransparency false
+
 /-- Mathlib Dec 2026: `AlgHom.mk` now also asks for `map_smul'`; this fills it with its default. -/
 private abbrev algHomMkC {R A B : Type*} [CommSemiring R] [Semiring A] [Semiring B]
     [Algebra R A] [Algebra R B] (f : A →+* B)
@@ -125,7 +127,7 @@ theorem NeronModelInfra.smoothnessDefect_affineDilatation_add_one_le_of_isSmooth
         have h2 : cg (IsLocalization.mk' Ag a₀ (⟨g ^ m, m, rfl⟩ : Submonoid.powers g)) *
             cg (algebraMap A Ag (g ^ m)) = c a₀ := by
           rw [← map_mul, IsLocalization.mk'_spec, hcg_eq]
-        rw [Ideal.mem_comap, map_mul, ← h2, mul_assoc]
+        rw [Ideal.mem_comap, map_mul, AlgHom.coe_toRingHom, ← h2, mul_assoc]
         exact Ideal.mul_mem_right _ _ h1
 
     have h3 : algebraMap C Ag g₀ =

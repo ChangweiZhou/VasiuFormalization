@@ -7,6 +7,8 @@ import Mathlib.RingTheory.Localization.AtPrime.Basic
 import Mathlib.RingTheory.Localization.Submodule
 import Mathlib.RingTheory.LocalRing.ResidueField.Basic
 
+set_option backward.isDefEq.respectTransparency false
+
 /-! A finite residue-field extension is realized by a localization of a
 polynomial ring. No primitive element, separability, or monic lift is used. -/
 noncomputable section
@@ -74,7 +76,7 @@ theorem residueExtensionStage_faithfullyFlat :
 def residueExtensionStage_residueEquiv (hf : Function.Surjective f) :
     IsLocalRing.ResidueField (residueExtensionStage f) ≃+* L := by
   letI : (RingHom.ker f.toRingHom).IsMaximal :=
-    RingHom.ker_isMaximal_of_surjective f hf
+    RingHom.ker_isMaximal_of_surjective f.toRingHom hf
   exact (IsLocalization.AtPrime.equivQuotMaximalIdeal
     (RingHom.ker f.toRingHom) (residueExtensionStage f)).toRingEquiv.symm.trans
       (RingHom.quotientKerEquivOfSurjective hf)

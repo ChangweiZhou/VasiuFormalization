@@ -12,6 +12,8 @@ import RequestProject.Reuse.AnthropicUniformSmoothnessDefect
 import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 import Mathlib.AlgebraicGeometry.Noetherian
 
+set_option backward.isDefEq.respectTransparency false
+
 /-- Mathlib Dec 2026: `AlgHom.mk` now also asks for `map_smul'`; this fills it with its default. -/
 private abbrev algHomMkC {R A B : Type*} [CommSemiring R] [Semiring A] [Semiring B]
     [Algebra R A] [Algebra R B] (f : A →+* B)
@@ -155,7 +157,7 @@ theorem NeronModelInfra.exists_opens_inter_closure_eq_setOf_isSmoothAt_and_mem_f
     rw [hJ, PrimeSpectrum.mem_vanishingIdeal]
     intro p hp
     obtain ⟨R', _, _, _, _, -, c, hc⟩ := key p hp
-    rw [← hc, Ideal.mem_comap, AlgHom.commutes]
+    rw [← hc, Ideal.mem_comap, AlgHom.coe_toRingHom, AlgHom.commutes]
     exact (IsLocalRing.mem_maximalIdeal _).2
       ((map_mem_nonunits_iff (algebraMap R R') r).2 ((IsLocalRing.mem_maximalIdeal r).1 hr))
   have hmB : ∀ r ∈ IsLocalRing.maximalIdeal R, algebraMap R (Γ(X, U) ⧸ J) r = 0 := by

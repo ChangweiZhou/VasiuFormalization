@@ -6,7 +6,7 @@ P2M/Sol/S_AlgebraicGeometry_exists_ne_zero_forall_exists_mul_appLE_mem_range_alg
 Upstream blob: 8114f05b9d03e60077062270edc0997e69487498.
 Modified 2026-10-09: removed P2M packaging and global attribute suppression;
 selected current Mathlib imports, made scoped activation explicit, and used
-the current Pi.ringHom name for the donor's RingHom.pi.
+the current RingHom.pi name for the donor's RingHom.pi.
 See RequestProject/Reuse/Anthropic/{LICENSE,NOTICE,NOS_BOUNDED_MODELS.md}.
 -/
 import Mathlib.AlgebraicGeometry.ValuativeCriterion
@@ -14,6 +14,8 @@ import Mathlib.Order.Filter.Ultrafilter.Basic
 import Mathlib.Order.Filter.Finite
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Push
+
+set_option backward.isDefEq.respectTransparency false
 
 /-!
 # Uniform denominator bounds from properness
@@ -349,8 +351,8 @@ theorem false_of_badDatum [IsProper f] (hcov : ⨆ i, U i = ⊤)
   let Lc : {c : R // c ≠ 0} → Type u := fun c => (d c).L
   let Lu : Type u := UProd Lc 𝔘
   let Vu : Subring Lu := uSubring (fun c => ((d c).V).toSubring)
-  let φR : R →+* Lu := (cls Lc 𝔘).comp (Pi.ringHom fun c => algebraMap R (d c).L)
-  let φK : K →+* Lu := (cls Lc 𝔘).comp (Pi.ringHom fun c => algebraMap K (d c).L)
+  let φR : R →+* Lu := (cls Lc 𝔘).comp (RingHom.pi fun c => algebraMap R (d c).L)
+  let φK : K →+* Lu := (cls Lc 𝔘).comp (RingHom.pi fun c => algebraMap K (d c).L)
   have hφ : φK.comp (algebraMap R K) = φR := by
     ext r
     change cls Lc 𝔘 _ = cls Lc 𝔘 _

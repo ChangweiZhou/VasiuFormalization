@@ -1,6 +1,8 @@
 import RequestProject.Vasiu.WeierstrassCubicVariableChangeAffineRing
 import RequestProject.Vasiu.WeierstrassCubicAffineSectionAddition
 
+set_option backward.isDefEq.respectTransparency false
+
 /-! # Exact marked-section transport under actual projective variable changes -/
 
 noncomputable section
@@ -48,7 +50,7 @@ variable (W : WeierstrassCurve A) (v : WeierstrassCurve.VariableChange A)
     affineAlgSection (v • W) f ≫ projectiveVariableChange W v = affineAlgSection W g := by
   rw [affineAlgSection_projectiveVariableChange]
   have hg : f.comp (affineVariableChangeAlgHom W v) = g := by
-    apply AlgHom.coe_ringHom_injective
+    apply AlgHom.toRingHom_injective
     apply AdjoinRoot.ringHom_ext
     · apply Polynomial.ringHom_ext
       · intro a

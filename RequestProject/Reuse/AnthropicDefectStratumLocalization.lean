@@ -13,6 +13,8 @@ import Mathlib.RingTheory.Etale.Kaehler
 import Mathlib.RingTheory.Localization.Ideal
 import Mathlib.AlgebraicGeometry.IdealSheaf.Basic
 
+set_option backward.isDefEq.respectTransparency false
+
 set_option autoImplicit false
 
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry NeronModelInfra TensorProduct
@@ -252,7 +254,7 @@ theorem NeronModelInfra.isSmoothAt_and_mem_freeLocus_basicOpen_of_isSmoothAt_of_
 
   set ι' : Γ(X, U) ⧸ J →+* Γ(X, X.basicOpen h) ⧸ J' :=
     Ideal.quotientMap J' (algebraMap Γ(X, U) Γ(X, X.basicOpen h)) hJle with hι'
-  haveI : (𝔮'.comap ι').IsPrime := Ideal.comap_isPrime ι' 𝔮'
+  haveI : (𝔮'.comap ι').IsPrime := Ideal.comap_isPrime (K := 𝔮') ι'
   have h𝔮 : (𝔮'.comap ι').comap (Ideal.Quotient.mk J) = (hU.primeIdealOf ⟨y, hyU⟩).asIdeal := by
     rw [Ideal.comap_comap, hι', Ideal.quotientMap_comp_mk hJle, ← Ideal.comap_comap, h𝔮', hS2 y hyU hyh]
   obtain ⟨hsm, hfr⟩ := hgood (𝔮'.comap ι') h𝔮
