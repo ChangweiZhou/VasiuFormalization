@@ -1,5 +1,7 @@
 import RequestProject.Conditional.AE3RepresentedFamilyComulRange
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # Overlap comultiplication compatibility of the represented `n`-chart diagram
 
@@ -248,7 +250,7 @@ theorem overlapCoordinateComparison_bijective_of_chart (i j : Chart)
     IsScalarTower.of_algebraMap_eq (fun _ => rfl)
   rw [← overlapCoordinateComparisonViaChart_eq O π hπ R₀ R M₀ G Chart I h F i j]
   unfold overlapCoordinateComparisonViaChart
-  simp only [AlgHom.coe_comp, AlgEquiv.coe_algHom]
+  simp only [AlgHom.coe_comp, AlgEquiv.coe_toAlgHom]
   refine Function.Bijective.comp ?_ (Function.Bijective.comp ?_ ?_)
   · exact quotientRestrictLeft_baseChange_bijective O π hπ R₀ R M₀ G Chart I h i j
   · exact (Algebra.TensorProduct.congr

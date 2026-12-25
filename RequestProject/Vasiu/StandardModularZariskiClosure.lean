@@ -5,6 +5,8 @@ import RequestProject.Concrete.GeneralLinearBaseChange
 import RequestProject.Concrete.AffineGroupTransport
 import RequestProject.Vasiu.StandardGL2BigCell
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # The represented Zariski closure of the standard modular embedding
 
@@ -198,7 +200,7 @@ theorem toGeneric_injective (p : ℕ) (hp : p.Prime) :
 /-- The contracted ideal defining the integral schematic closure is zero. -/
 theorem contractedIdeal_eq_bot (p : ℕ) (hp : p.Prime) :
     (input p hp).contractedIdeal = ⊥ := by
-  change Ideal.comap (input p hp).toGeneric
+  change Ideal.comap (RingHomClass.toRingHom (input p hp).toGeneric)
     (genericImageIdeal p hp).toIdeal = ⊥
   rw [genericImageIdeal_eq_bot]
   change RingHom.ker
@@ -333,9 +335,9 @@ theorem closureFibreUpperRoot_kills_specialLinearIdeal
     closureFibreUpperRoot p hp K a = 0 := by
   rw [closureFibreSpecialLinear,
     AffineGroupHopf.ClosedSubgroup.transport_ideal] at ha
-  have hle : Ideal.map (closureFibreEquiv p hp K).symm.toAlgEquiv.toAlgHom
+  have hle : Ideal.map (RingHomClass.toRingHom (closureFibreEquiv p hp K).symm.toAlgEquiv.toAlgHom)
       (StandardGL2RankOne.specialLinear K).ideal.toIdeal ≤
-      RingHom.ker (closureFibreUpperRoot p hp K) := by
+      RingHom.ker (RingHomClass.toRingHom (closureFibreUpperRoot p hp K)) := by
     refine Ideal.map_le_iff_le_comap.mpr ?_
     intro x hx
     rw [Ideal.mem_comap, RingHom.mem_ker]
@@ -352,9 +354,9 @@ theorem closureFibreLowerRoot_kills_specialLinearIdeal
     closureFibreLowerRoot p hp K a = 0 := by
   rw [closureFibreSpecialLinear,
     AffineGroupHopf.ClosedSubgroup.transport_ideal] at ha
-  have hle : Ideal.map (closureFibreEquiv p hp K).symm.toAlgEquiv.toAlgHom
+  have hle : Ideal.map (RingHomClass.toRingHom (closureFibreEquiv p hp K).symm.toAlgEquiv.toAlgHom)
       (StandardGL2RankOne.specialLinear K).ideal.toIdeal ≤
-      RingHom.ker (closureFibreLowerRoot p hp K) := by
+      RingHom.ker (RingHomClass.toRingHom (closureFibreLowerRoot p hp K)) := by
     refine Ideal.map_le_iff_le_comap.mpr ?_
     intro x hx
     rw [Ideal.mem_comap, RingHom.mem_ker]
@@ -415,9 +417,9 @@ theorem closureFibreCoroot_kills_specialLinearIdeal
     closureFibreCoroot p hp K a = 0 := by
   rw [closureFibreSpecialLinear,
     AffineGroupHopf.ClosedSubgroup.transport_ideal] at ha
-  have hle : Ideal.map (closureFibreEquiv p hp K).symm.toAlgEquiv.toAlgHom
+  have hle : Ideal.map (RingHomClass.toRingHom (closureFibreEquiv p hp K).symm.toAlgEquiv.toAlgHom)
       (StandardGL2RankOne.specialLinear K).ideal.toIdeal ≤
-      RingHom.ker (closureFibreCoroot p hp K) := by
+      RingHom.ker (RingHomClass.toRingHom (closureFibreCoroot p hp K)) := by
     refine Ideal.map_le_iff_le_comap.mpr ?_
     intro x hx
     rw [Ideal.mem_comap, RingHom.mem_ker]
@@ -776,7 +778,7 @@ theorem closureFibreSpecialLinear_standard_mem
   rw [closureFibreSpecialLinear,
     AffineGroupHopf.ClosedSubgroup.transport_ideal]
   exact Ideal.mem_map_of_mem
-    (closureFibreEquiv p hp K).symm.toAlgEquiv.toAlgHom ha
+    (RingHomClass.toRingHom (closureFibreEquiv p hp K).symm.toAlgEquiv.toAlgHom) ha
 
 theorem closureFibreSpecialLinearMatrix_det
     (g : (closureFibreSpecialLinear p hp K).toAffineGroup.Points A) :
@@ -1021,7 +1023,7 @@ through the actual closure-fibre equivalence. -/
 abbrev Coord :=
   ((closureData p hp).closureGroup.baseChange K).Coord ⧸
     Ideal.map
-      (closureFibreEquiv p hp K).symm.toAlgEquiv.toAlgHom
+      (RingHomClass.toRingHom (closureFibreEquiv p hp K).symm.toAlgEquiv.toAlgHom)
       (StandardGL2RankOne.specialLinear K).ideal.toIdeal
 
 /-- The quotient-coordinate equivalence defining the exact transported
@@ -1032,7 +1034,7 @@ noncomputable def specialLinearCoordEquiv :
   apply Ideal.quotientEquivAlg
     (StandardGL2RankOne.specialLinear K).ideal.toIdeal
     (Ideal.map
-      (closureFibreEquiv p hp K).symm.toAlgEquiv.toAlgHom
+      (RingHomClass.toRingHom (closureFibreEquiv p hp K).symm.toAlgEquiv.toAlgHom)
       (StandardGL2RankOne.specialLinear K).ideal.toIdeal)
     (closureFibreEquiv p hp K).symm.toAlgEquiv
   rfl
