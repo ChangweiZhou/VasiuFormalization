@@ -1,20 +1,14 @@
 import RequestProject.Vasiu.ModularLevelwiseExtensionNormal
-import RequestProject.Bridge.Stacks
-import RequestProject.Conditional.HealthyRegularScheme
-import RequestProject.Vasiu.StandardModularHeckePrimeToPModel
+import RequestProject.Bridge.StacksSmoothNormal
+import RequestProject.Vasiu.StandardModularPrimeArithmetic
 
 /-!
-# The level-wise extension clause of the modular tower, for smooth and healthy regular test schemes
+# The level-wise extension clause of the modular tower, for smooth test schemes
 
 `modularLevelwiseExtension_smooth` proves `ModularLevelwiseExtension p hp hp5` for the class of all
 smooth schemes over `ℤ_(p)`, with no hypothesis left. Smooth schemes over a discrete valuation ring
 are flat, locally noetherian and normal; normality comes from Stacks through
-`RequestProject/Bridge/Stacks.lean`.
-
-`modularLevelwiseExtension_healthyRegular` proves it for every test class of Vasiu's healthy regular
-schemes. Only regularity, normality and flatness are used, not the extension of abelian schemes.
-Faltings' theorem is still needed to know that smooth schemes are healthy, that is, to *form* the
-test class `healthyRegularTestClass`.
+`RequestProject/Bridge/StacksSmoothNormal.lean`.
 
 `modular_targetMSpine_sourceFaithful_smooth` is the modular endpoint with this input removed. Its
 remaining hypotheses are the identification of the generic fibre with an independently given
@@ -43,6 +37,8 @@ local instance smoothExtensionTopologicalGroup : IsTopologicalGroup
 theorem modularLevelwiseExtension_smooth :
     ModularLevelwiseExtension p hp hp5
       (HealthyRegularTestClass.smoothTestClass ((basePrime p hp).localRing)) := by
+  have : IsDiscreteValuationRing ((basePrime p hp).localRing) :=
+    StandardModularIntegralComponentBase.modularBasePrime_discreteValuationRing p hp
   refine modularLevelwiseExtension_of_normal p hp hp5 _ (fun {Y} fY h => ?_) (fun {Y} fY h => ?_)
     (fun {Y} fY h y =>
       StacksBridge.isDomain_and_isIntegrallyClosed_stalk_of_smooth_over_dvr _ fY h y)
@@ -54,15 +50,7 @@ theorem modularLevelwiseExtension_smooth :
   · have : Smooth fY := h
     infer_instance
 
-/-- The level-wise extension clause for Vasiu's healthy regular schemes [Va3, 3.2.1 2)]. -/
-theorem modularLevelwiseExtension_healthyRegular
-    (T : HealthyRegularTestClass ((basePrime p hp).localRing))
-    (hT : ∀ {Y : Scheme.{0}} (fY : Y ⟶ baseScheme ((basePrime p hp).localRing)),
-      T.IsHealthyRegular fY → IsHealthyRegular fY) :
-    ModularLevelwiseExtension p hp hp5 T :=
-  modularLevelwiseExtension_of_normal p hp hp5 T (fun fY h => (hT fY h).1.1)
-    (fun fY h => (hT fY h).2.2.1) (fun fY h => (hT fY h).2.1)
-
+include hp5 in
 /-- **The full modular model has the extension property for all smooth test schemes.** -/
 theorem modularFull_extensionProperty_smooth :
     HasExtensionProperty (HealthyRegularTestClass.smoothTestClass ((basePrime p hp).localRing))
@@ -95,6 +83,5 @@ theorem modular_targetMSpine_sourceFaithful_smooth
 
 end VasiuICM
 #print axioms VasiuICM.modularLevelwiseExtension_smooth
-#print axioms VasiuICM.modularLevelwiseExtension_healthyRegular
 #print axioms VasiuICM.modularFull_extensionProperty_smooth
 #print axioms VasiuICM.modular_targetMSpine_sourceFaithful_smooth

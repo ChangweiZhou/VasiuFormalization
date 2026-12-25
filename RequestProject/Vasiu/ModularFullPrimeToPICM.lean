@@ -36,17 +36,19 @@ constructor `FullPrimeToPICM.ofFiniteQuotientComparison`.
   derived inside `ofFiniteQuotientComparison` from the smooth tower and the limit
   clause).
 
-## What remains OPEN (explicit hypotheses, not proved anywhere)
+## Explicit hypotheses of this module
 
 1. `ModularLevelwiseExtension p hp hp5 T` — the level-wise healthy-regular
    extension clause for the modular tower at full prime-to-`p` level (classically:
    good reduction of elliptic curves with full prime-to-`p` level structure over
    healthy regular test schemes).  This is the argument `hext` of
-   `modularFullPrimeToPICM`.  It is not proved in this repository; note that the
+   `modularFullPrimeToPICM`.  It is proved in later modules: for all smooth test
+   schemes in `ModularLevelwiseExtensionSmooth`, and for every class of locally
+   noetherian flat normal test schemes in `ModularLevelwiseExtensionNormal`. Note that the
    extension property of a *single* finite modular level is false
    (`StandardModularLevelThreeNoExtensionProperty`), so it cannot be obtained
    from a finite level alone.
-2. For the endpoint `modular_targetMSpine_sourceFaithful`: an actual generic
+2. OPEN: for the endpoint `modular_targetMSpine_sourceFaithful`: an actual generic
    scheme `V ⟶ Spec K` with an isomorphism `genericIso` from the generic fibre of
    the modular full model, over `Spec K`, an action `genericAction` of `Γ` on `V`
    over `Spec K`, and the equivariance `genericIso_equivariant`.  These are the
@@ -125,8 +127,9 @@ theorem modularFullBaseQuotient_surjective :
 
 /-- **The open level-wise extension clause for the modular tower** (the field
 `levelwiseExtension` of `FullPrimeToPICM`, stated for the modular tower and the
-test class `T`).  This is an open hypothesis, not a theorem of this
-repository. -/
+test class `T`).  For an arbitrary `T` this is a hypothesis; see
+`modularLevelwiseExtension_of_normal` and `modularLevelwiseExtension_smooth` for the
+classes where it is a theorem. -/
 def ModularLevelwiseExtension (T : HealthyRegularTestClass ((basePrime p hp).localRing)) :
     Prop :=
   ∀ ⦃Y : Scheme.{0}⦄ (fY : Y ⟶ baseScheme ((basePrime p hp).localRing)),

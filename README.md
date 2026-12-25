@@ -4,7 +4,7 @@ Lean 4 formalization of parts of Vasiu's integral canonical model program.
 
 Toolchain: Lean `v4.37.0-rc1`, Mathlib `6b934b0` (2026-12-02), with
 [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks) as a dependency imported only by
-`RequestProject/Bridge/Stacks.lean` (see [docs/STACKS_DEPENDENCY.md](docs/STACKS_DEPENDENCY.md)).
+the bridge files `RequestProject/Bridge/Stacks*.lean` (see [docs/STACKS_DEPENDENCY.md](docs/STACKS_DEPENDENCY.md)).
 The 68 files listed in `docs/HISTORICAL_CALLERS_EXCLUDED.md` still use an API the project
 retired in October 2026 and are not built; migrating them is planned.
 

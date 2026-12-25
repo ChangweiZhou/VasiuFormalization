@@ -1,5 +1,13 @@
 # Project Status
 
+**Level-wise extension of the modular tower, 2026-12-25.** `ModularLevelwiseExtension`, the first
+of the two open inputs of `modular_targetMSpine_sourceFaithful`, is proved for all smooth test
+schemes (`Vasiu/ModularLevelwiseExtensionSmooth.lean`, no hypothesis left) and for every class of
+locally noetherian flat normal test schemes (`Vasiu/ModularLevelwiseExtensionNormal.lean`). It uses
+the DVR point extension of the full affine model and extension across codimension two; no Néron
+model and no purity theorem occur. The generic identification with the modular Shimura variety and
+its Hecke equivariance remain open, so M1 is not complete.
+
 **Toolchain update, 2026-12-25.** The project moved from Lean/Mathlib `v4.28.0` to Lean
 `v4.37.0-rc1` with Mathlib `6b934b0` (2026-12-02), through Mathlib `v4.31.0` and `v4.34.0`,
 and now depends on AxiomMath/Stacks (`0fda226`) through the single bridge file

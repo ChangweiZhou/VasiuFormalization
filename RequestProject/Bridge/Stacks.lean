@@ -3,7 +3,6 @@ import StacksFrontier.AlgebraicGeometry.Descent.AffineFpqcFamilyEffective
 import StacksFrontier.AlgebraicGeometry.Descent.LocalOnSourceTopologies.Fppf
 import StacksFrontier.AlgebraicGeometry.Picard.SmoothCurveLocalDimension
 import StacksFrontier.RingTheory.Smooth.RegularRing
-import StacksFrontier.RingTheory.IntegrallyClosed.Stability
 import RequestProject.Crystalline.FinitePresentationFppfLocalOnSource
 import RequestProject.Conditional.Va3NormalFlatClopenExtensionFromInputs
 
@@ -35,8 +34,6 @@ proved here from the Stacks statements; consumers can switch to them one at a ti
   regular-local-ring theory of Stacks), the hypothesis `hStalk` of
   `VasiuICM.ICMGeometry.normalFlatGenericClopenExtension_smoothTestClass`, which
   `MATHLIB_GAPS.md` listed as absent ("regular ⇒ normal ⇒ domain stalks").
-* `VasiuICM.StacksBridge.isDomain_and_isIntegrallyClosed_stalk_of_smooth_over_dvr`: such a scheme is
-  normal (Stacks 0567), used for `ModularLevelwiseExtension` on smooth test schemes.
 * `VasiuICM.StacksBridge.normalFlatGenericClopenExtension_smoothTestClass_of_dense`: that theorem
   with `hStalk` discharged; only the generic-fibre density hypothesis remains.
 -/
@@ -117,19 +114,6 @@ theorem isDomain_stalk_of_smooth_over_dvr (O : Type) [CommRing O] [IsDomain O]
   have := hreg.isRegularLocalRing_stalk y
   exact IsRegularLocalRing.isDomain _
 
-/-- **Smooth over a discrete valuation ring ⇒ normal**: every local ring is an integrally closed
-domain. As in `isDomain_stalk_of_smooth_over_dvr` the stalks are regular local rings (Stacks 056S);
-these are integrally closed (Stacks 0567). -/
-theorem isDomain_and_isIntegrallyClosed_stalk_of_smooth_over_dvr (O : Type) [CommRing O]
-    [IsDomain O] [IsDiscreteValuationRing O] {Y : Scheme.{0}} (fY : Y ⟶ ICMGeometry.baseScheme O)
-    (hfY : Smooth fY) (y : Y) :
-    IsDomain (Y.presheaf.stalk y) ∧ IsIntegrallyClosed (Y.presheaf.stalk y) := by
-  let fY' : Y ⟶ Spec (CommRingCat.of O) := fY
-  have : Smooth fY' := hfY
-  have hreg : IsRegular Y := isRegular_of_smooth_over_regularRing (R := O) fY'
-  have := hreg.isRegularLocalRing_stalk y
-  exact ⟨IsRegularLocalRing.isDomain _, isIntegrallyClosed_of_isRegularLocalRing _⟩
-
 /-- `VasiuICM.ICMGeometry.normalFlatGenericClopenExtension_smoothTestClass` with its stalk
 hypothesis proved from Stacks; the density of the generic fibre is the one input left. -/
 theorem normalFlatGenericClopenExtension_smoothTestClass_of_dense (O : Type) [CommRing O]
@@ -148,4 +132,3 @@ end VasiuICM.StacksBridge
 #print axioms VasiuICM.StacksBridge.contractedProductQuotient_inputs
 #print axioms VasiuICM.StacksBridge.isDomain_stalk_of_smooth_over_dvr
 #print axioms VasiuICM.StacksBridge.normalFlatGenericClopenExtension_smoothTestClass_of_dense
-#print axioms VasiuICM.StacksBridge.isDomain_and_isIntegrallyClosed_stalk_of_smooth_over_dvr
