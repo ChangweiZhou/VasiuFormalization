@@ -1,5 +1,15 @@
 # Project Status
 
+**Modular endpoint with every input supplied, 2026-12-25.**
+`modular_targetMSpine_independentGeneric` (`Vasiu/ModularTargetMIndependentGeneric.lean`) is the
+endpoint `modular_targetMSpine_sourceFaithful` for `GL₂`, `p ≥ 5` and smooth test schemes with no
+hypothesis left. Its generic scheme is the independently constructed rational moduli tower
+`awayIndependentRationalLimitScheme p` with its own `GL₂(𝔸_f^p)`-action. M1 is **not** complete: that
+this tower is the canonical model of the modular Shimura variety is not proved. The definition it has
+to satisfy is now `CanonicalShimuraModel.IsCanonicalModel` (`Vasiu/ModularCanonicalModel.lean`):
+holomorphic uniformization at every level, Hecke translations over `ℚ`, and reciprocity at every CM
+point with the actual Artin map.
+
 **Level-wise extension of the modular tower, 2026-12-25.** `ModularLevelwiseExtension`, the first
 of the two open inputs of `modular_targetMSpine_sourceFaithful`, is proved for all smooth test
 schemes (`Vasiu/ModularLevelwiseExtensionSmooth.lean`, no hypothesis left) and for every class of

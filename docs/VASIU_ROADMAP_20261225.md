@@ -71,6 +71,7 @@ M1 的终点是 `RequestProject/Vasiu/ModularFullPrimeToPICM.lean` 里的 `modul
 - **自己做**：证明 TauCeti 的万有曲线环与仓库的 `originalCoefficient` 环同构，并且两边的椭圆曲线、level 结构、Weil 配对约定一致。
 - **可以停掉**：仓库自己证“任意族的泛性质”的工作（旧路线图 §5 的第一项）。
 - **完成标准**：一条同构定理，两边的万有族在同构下对应；塔的转移映射相容。
+- **状态（2026-12-25）**：环同构、曲线的缩放和乘积分解已证（`Bridge/TauCetiLevelThree.lean`、`Bridge/TauCetiLevelThreeProduct.lean`）。任意基上的泛性质 `existsUnique_levelThree` 已写好，等 4.37.0 构建后编译。塔还没做。
 
 ### 第 3 步　真正的 Shimura datum 和典范模型定义（M）
 
@@ -78,6 +79,7 @@ M1 的终点是 `RequestProject/Vasiu/ModularFullPrimeToPICM.lean` 里的 `modul
 - **复用**：TauCeti `Shimura.PureDatum`（SV1–SV3 是真条件）、`SpecialPair`、torus datum；`PureDatum.gl2` 和 `ReflexField` 目录只在 TauCeti HEAD（Lean 4.38-rc2），等下一个对齐的 tag，或先移植这几个文件。仓库的 `Audit/CanonicalModelContractRegression.lean` 里已有互反律的合同，可以沿用。
 - **自己做**：`IsCanonicalModel` 的定义和唯一性（Deligne：special points 稠密，加互反律）。TauCetiRoadmap 计划做典范模型，但还没开始。
 - **完成标准**：旧审计里的 14 个边界字段，与 GL2 有关的都变成定义或定理；加一个反例回归测试，证明平凡数据不满足新定义。
+- **状态（2026-12-25）**：GL2 的定义已写好：`CanonicalShimuraModel.IsCanonicalModel`（`Vasiu/ModularCanonicalModel.lean`），互反律用 TauCeti 的 Artin 映射（几何正规化），对所有 CM 点提出要求；`exists_modularCMPoint` 证明每个 special point 都是 CM 点。唯一性和一般 (G, X) 的版本还没做。
 
 ### 第 4 步　GL2 的典范模型 → **M1 完成**（L）
 
@@ -89,6 +91,7 @@ M1 的终点是 `RequestProject/Vasiu/ModularFullPrimeToPICM.lean` 里的 `modul
   4. 由 3 得到每个 special pair 的互反律，套第 3 步的唯一性。
 - **复用**：TauCeti 的类域论（298 个文件；`ideleClassArtinMap_surjective`、`finiteIdeleArtinMap`、ring class field）；formal-papers PaperLib 的 `complexMultiplication_ringClassField_parametric`（CM 第一主定理加 Shimura 互反律，但只到 ring class field 的 j 不变量，没有挠点；闭包已扫）。PaperLib 不宜作依赖，先只参考或移植这一段。
 - **没有人做过**：adèle 形式、带 level 的 CM 主定理。
+- **状态（2026-12-25）**：仓库里已有的结果足够填满终点的全部输入：`modular_targetMSpine_independentGeneric` 没有任何假设，V 取独立构造的有理模塔 `awayIndependentRationalLimitScheme p`，Hecke 作用等变。还没证的是 V 就是典范模型：各层复点的双射（现在只有 level 3）、全纯性、CM 点的互反律。
 - **可以停掉**：`External/FLT/Artin`（72 个文件，1.16 万行，329 个 donor 模块只移植了 69 个），换成 TauCeti 的类域论。
 - **完成标准**：`modular_targetMSpine_sourceFaithful` 有一个没有假设参数的实例（p ≥ 5，测试类 T 明确写出），全量构建通过，公理标准。
 
