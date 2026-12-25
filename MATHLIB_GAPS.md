@@ -1,3 +1,43 @@
+# Closed by the Stacks and Mathlib bridges (2026-12-24, Dec 2 Mathlib upgrade)
+
+The project now builds on Mathlib `6b934b0` (2026-12-02) with AxiomMath/Stacks at `0fda226`
+as a dependency. Only `RequestProject/Bridge/Stacks.lean` imports Stacks.
+
+* **Effectivity of fpqc descent for affine morphisms over an arbitrary base** (Stacks 0245) and
+  **descent of affineness** (Stacks 02L5), listed below as "the single general obstruction to
+  the contracted product": now available as
+  `VasiuICM.StacksBridge.descentData_isFamilyEffective_of_isAffineHom` and
+  `VasiuICM.StacksBridge.isAffineHom_descendsAlong_fpqc`. Building the general contracted
+  product `E ×^K V` from them (the quotient recorded by `ContractedProductQuotient`) is not done
+  yet; the Stacks statement is phrased with Stacks' `DescentData` for a covering family, and the
+  quotient of the round-6H construction has to be packaged as such a datum first.
+* **Local finite presentation is fppf local on the source** (Stacks 02VM): proved as
+  `VasiuICM.StacksBridge.locallyOfFinitePresentationIsFppfLocalOnSource` from Stacks 036N. The
+  algebraic tower-descent input `FinitePresentationFaithfullyFlatTowerDescent` is no longer
+  needed; `VasiuICM.StacksBridge.contractedProductQuotient_inputs` gives the auxiliary fppf inputs
+  of the contracted product with no general hypothesis left.
+* **Smooth over a discrete valuation ring ⇒ domain stalks** (the hypothesis `hStalk` of
+  `normalFlatGenericClopenExtension_smoothTestClass`, "regular ⇒ normal ⇒ domain stalks"):
+  `VasiuICM.StacksBridge.isDomain_stalk_of_smooth_over_dvr` (Stacks 056S with Mathlib's and
+  Stacks' regular local rings). `normalFlatGenericClopenExtension_smoothTestClass_of_dense`
+  leaves only the generic-fibre density hypothesis.
+* **Geometric connectedness**: Mathlib now has `AlgebraicGeometry.GeometricallyConnected`;
+  `VasiuICM.MathlibBridge.hasGeometricallyConnectedFibres_of_geometricallyConnected`
+  (`RequestProject/Bridge/GeometricallyConnected.lean`) derives the project's
+  `HasGeometricallyConnectedFibres` from it.
+
+Checked and left as they are: the regularity of stalks of a smooth algebra over a field, the
+reducedness of smooth schemes over a field and the decomposition of a locally noetherian scheme
+with domain stalks are already proved in this project (see the entries below); Stacks has
+`isRegularLocalRing_stalk_of_smooth_over_field`, `isReduced_of_smooth_over_field` and
+`isNormal_iff_exists_iso_coproduct`, so those local proofs can be retired later in favour of
+Stacks without changing any statement. Relative Spec (plan item 2) is not an open hypothesis
+here: the project builds the relative spectra it uses itself (`Crystalline/ModuleVectorGroup.lean`,
+`Reuse/RelativeAffineGlobalSectionsEquiv.lean`), so there is nothing to discharge; switching those
+constructions to Stacks is optional. Curve Serre duality (plan item 8) is optional and
+not bridged.
+
+
 # Missing Mathlib infrastructure — regularity of smooth algebras (Va3 6.2.3 field `N`)
 
 ## Built here this round (not in the pinned Mathlib)

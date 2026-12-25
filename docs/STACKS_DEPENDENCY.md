@@ -1,0 +1,51 @@
+# Stacks dependency
+
+Since the 2026-12 upgrade the project depends on
+[AxiomMath/Stacks](https://github.com/AxiomMath/Stacks), pinned in `lakefile.toml` at
+`0fda22615cc667db43a1f335ab21abba659c976e` (the revision built against Mathlib `6b934b0`,
+2026-12-02). The project's own Mathlib pin is that same `6b934b0`; Stacks adds no second copy.
+
+## Rules
+
+* **One bridge file.** Only `RequestProject/Bridge/Stacks.lean` imports Stacks
+  (`StacksFrontier.*`). Every other file that wants a Stacks result imports the bridge and uses
+  the `VasiuICM.StacksBridge.*` name, so a Stacks bump touches one file.
+* **No new axioms.** Each bridge theorem ends with `#print axioms`; the allowed set is
+  `propext`, `Classical.choice`, `Quot.sound`.
+* **Statements are the project's.** A bridge theorem states the project's own hypothesis or
+  input structure and proves it from Stacks; it never weakens a project statement to fit Stacks.
+
+## What the bridge provides
+
+| Bridge theorem | Stacks tag | Discharges |
+|---|---|---|
+| `isAffineHom_descendsAlong_fpqc` | 02L5 | descent of affineness along fpqc covers |
+| `descentData_isFamilyEffective_of_isAffineHom` | 0245 | effectivity of fpqc descent for affine morphisms |
+| `locallyOfFinitePresentationIsFppfLocalOnSource` | 02VM (via 036N) | `Va3.Dieudonne.Messing.LocallyOfFinitePresentationIsFppfLocalOnSource` |
+| `contractedProductQuotient_inputs` | 02VM | the auxiliary fppf inputs of the contracted product |
+| `isDomain_stalk_of_smooth_over_dvr` | 056S | the `hStalk` hypothesis of `normalFlatGenericClopenExtension_smoothTestClass` |
+| `normalFlatGenericClopenExtension_smoothTestClass_of_dense` | — | the same theorem with only the density hypothesis left |
+
+`RequestProject/Bridge/GeometricallyConnected.lean` is a Mathlib (not Stacks) bridge: it
+derives `HasGeometricallyConnectedFibres` from Mathlib's `GeometricallyConnected`.
+
+## Building
+
+`lake build RequestProject.Bridge.Stacks` builds the needed part of Stacks from source (its
+olean cache is not published). On the 4-core cloud machine this took about 20 minutes for the
+descent files and longer for the regular-local-ring files.
+
+The bridge imports single Stacks files, never `StacksFrontier.AlgebraicGeometry.Chow.*`:
+the Chow library's import closure is large enough that loading it exceeds the default Linux
+limit on memory mappings (`vm.max_map_count = 65530`, error "failed to allocate … after mapping
+it failed"). For that reason the bridge repeats the ten-line proof of Stacks'
+`isRegular_of_smooth_over_regular` instead of importing it. If a later bridge lemma needs a
+heavier import, either keep the closure small the same way or raise the limit with
+`sysctl vm.max_map_count=1048576` on the build machine.
+
+## Bumping Stacks
+
+1. Pick a Stacks revision whose `lake-manifest.json` pins the same Mathlib as this project, or
+   bump Mathlib to that revision first.
+2. Change `rev` in `lakefile.toml`, run `lake update Stacks`, rebuild the bridge, and fix only
+   `RequestProject/Bridge/Stacks.lean`.

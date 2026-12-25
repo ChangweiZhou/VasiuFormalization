@@ -14,3 +14,9 @@ allowNonModules = true
 # Migration aids for Lean v4.29+ (the same options Mathlib uses while porting):
 # rewrite/defeq checks keep the pre-v4.29 transparency behaviour.
 leanOptions = { backward.isDefEq.respectTransparency = false, backward.defeqAttrib.useBackward = true }
+
+# Stacks Project formalization (AxiomMath/Stacks); only RequestProject/Bridge/Stacks.lean imports it.
+[[require]]
+name = "Stacks"
+git = "https://github.com/AxiomMath/Stacks"
+rev = "0fda22615cc667db43a1f335ab21abba659c976e"

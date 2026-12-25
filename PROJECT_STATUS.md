@@ -1,5 +1,16 @@
 # Project Status
 
+**Toolchain update, 2026-12-25.** The project moved from Lean/Mathlib `v4.28.0` to Lean
+`v4.37.0-rc1` with Mathlib `6b934b0` (2026-12-02), through Mathlib `v4.31.0` and `v4.34.0`,
+and now depends on AxiomMath/Stacks (`0fda226`) through the single bridge file
+`RequestProject/Bridge/Stacks.lean`. No theorem statement was weakened; the porting changes
+and the statement review are recorded in `docs/UPGRADE_2026-12.md`. The bridge discharges
+`LocallyOfFinitePresentationIsFppfLocalOnSource` (Stacks 02VM) and the domain-stalk hypothesis
+of `normalFlatGenericClopenExtension_smoothTestClass` (Stacks 056S), and makes fpqc descent for
+affine morphisms (Stacks 0245, 02L5) available; see the top of `MATHLIB_GAPS.md`. The 68
+historical-caller files (`docs/HISTORICAL_CALLERS_EXCLUDED.md`) are not built and wait for
+migration. M1 and Target M remain open.
+
 **Controlling update, 2026-11-20 (supersedes the M1-endpoint statements below).**
 The public M1 / Target-M specification is now
 `RequestProject/Vasiu/TargetMSourceFaithful.lean` (`TargetMSourceFaithfulInput`
