@@ -2,6 +2,8 @@ import RequestProject.Conditional.AE3PiLocalizedGroup
 import RequestProject.Conditional.AE3PiSchematicClosure
 import RequestProject.Concrete.AffineGroupProperties
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # Fully represented π-localized closure
 
@@ -107,7 +109,7 @@ noncomputable def schematicClosureIdeal :
 /-- The contracted ideal has exactly the transported constructed `H'` as its
 π-localized generic fibre. -/
 theorem closureInput_genericFibre :
-    Ideal.map (closureInput O π hπ R₀ R M₀ G).toPiGeneric
+    Ideal.map (closureInput O π hπ R₀ R M₀ G).toPiGeneric.toRingHom
         (schematicClosureIdeal O π hπ R₀ R M₀ G) =
       (genericIdeal O π R₀ R M₀ G).toIdeal :=
   (closureInput O π hπ R₀ R M₀ G).map_contractedIdeal_eq
