@@ -44,7 +44,7 @@ def tensorInvariantSMulCommClass : SMulCommClass H S (S ⊗[R] A) :=
 local instance : SMulCommClass H S (S ⊗[R] A) := tensorInvariantSMulCommClass R S A H
 
 def invariantOrbitMap : A →ₐ[R] (H → A) :=
-  Pi.algHom R (fun _ : H => A) (MulSemiringAction.toAlgHom R A)
+  AlgHom.pi (R := R) (A := fun _ : H => A) (MulSemiringAction.toAlgHom R A)
 
 theorem invariantSubalgebra_eq_equalizer :
     FixedPoints.subalgebra R A H =

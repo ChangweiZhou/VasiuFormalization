@@ -30,6 +30,7 @@ theorem zChartCoefficientMap_comp_cast_apply (W : WeierstrassCurve A)
   congr 1
   exact coordinateCoefficientMap_comp_apply W f g a
 
+set_option maxHeartbeats 3200000 in
 theorem zChartCoefficientMap_comp (W : WeierstrassCurve A)
     (f : A →+* B) (g : B →+* C) :
     (zChartCoefficientMap (W.map f) g).comp (zChartCoefficientMap W f) =
@@ -64,6 +65,7 @@ theorem yChartCoefficientMap_comp_cast_apply (W : WeierstrassCurve A)
   congr 1
   exact coordinateCoefficientMap_comp_apply W f g a
 
+set_option maxHeartbeats 3200000 in
 theorem yChartCoefficientMap_comp (W : WeierstrassCurve A)
     (f : A →+* B) (g : B →+* C) :
     (yChartCoefficientMap (W.map f) g).comp (yChartCoefficientMap W f) =

@@ -105,7 +105,7 @@ For *every* ideal `J` of `K ⊗[R] A` the extension of its contraction to `A` is
 a field and no `Nontrivial R`: the elements of `S` are *units* in `K` by
 `IsLocalization.map_units`, which is all that is needed. -/
 theorem map_comap_eq (J : Ideal (K ⊗[R] A)) :
-    Ideal.map (incl K A) (Ideal.comap (incl K A) J) = J := by
+    Ideal.map (incl K A).toRingHom (Ideal.comap (incl K A).toRingHom J) = J := by
   refine le_antisymm Ideal.map_comap_le ?_
   intro t ht
   obtain ⟨s, a, hsa⟩ := exists_smul_eq_one_tmul S K A t
@@ -114,7 +114,7 @@ theorem map_comap_eq (J : Ideal (K ⊗[R] A)) :
     exact Ideal.mul_mem_left _ _ ht
   rw [hsa] at hsmul
   have hone : ((1 : K) ⊗ₜ[R] a : K ⊗[R] A)
-      ∈ Ideal.map (incl K A) (Ideal.comap (incl K A) J) :=
+      ∈ Ideal.map (incl K A).toRingHom (Ideal.comap (incl K A).toRingHom J) :=
     Ideal.mem_map_of_mem _ hsmul
   obtain ⟨u, hu⟩ := IsLocalization.map_units (M := S) K s
   have ht' : t = ((u⁻¹ : Kˣ) : K) • ((1 : K) ⊗ₜ[R] a : K ⊗[R] A) := by
@@ -128,7 +128,7 @@ theorem map_comap_eq (J : Ideal (K ⊗[R] A)) :
 If `t` lies in the extension of an ideal `I` of `A`, then some `S`-multiple of
 `t` is `1 ⊗ₜ a` for an actual element `a` of `I`. -/
 theorem exists_smul_eq_one_tmul_mem (I : Ideal A) {t : K ⊗[R] A}
-    (ht : t ∈ Ideal.map (incl (R := R) K A) I) :
+    (ht : t ∈ Ideal.map (incl (R := R) K A).toRingHom I) :
     ∃ (s : S) (a : A), a ∈ I ∧ (s : R) • t = (1 : K) ⊗ₜ[R] a := by
   rw [Ideal.map, ← Ideal.submodule_span_eq] at ht
   induction ht using Submodule.span_induction with
@@ -165,7 +165,7 @@ of "a flat closed subscheme is determined by its generic fibre", in the
 `π`-localized setting of §4.3.6(3). -/
 theorem comap_map_eq_of_saturated (I : Ideal A)
     (hsat : ∀ (s : S) (a : A), (s : R) • a ∈ I → a ∈ I) :
-    Ideal.comap (incl (R := R) K A) (Ideal.map (incl (R := R) K A) I) = I := by
+    Ideal.comap (incl (R := R) K A).toRingHom (Ideal.map (incl (R := R) K A).toRingHom I) = I := by
   refine le_antisymm ?_ Ideal.le_comap_map
   intro a ha
   obtain ⟨s, b, hb, hsb⟩ := exists_smul_eq_one_tmul_mem S K A I ha

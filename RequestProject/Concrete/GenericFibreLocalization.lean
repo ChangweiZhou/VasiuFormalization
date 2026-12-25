@@ -141,7 +141,7 @@ it does not need a packaged `K ⊗[R] A ≃ (R⁰)⁻¹A`.
 This theorem is what makes the field `closure_generic_fibre` of the old flat
 schematic-closure target unnecessary. -/
 theorem map_comap_eq [Nontrivial R] (J : Ideal (K ⊗[R] A)) :
-    Ideal.map (incl K A) (Ideal.comap (incl K A) J) = J := by
+    Ideal.map (incl K A).toRingHom (Ideal.comap (incl K A).toRingHom J) = J := by
   refine le_antisymm Ideal.map_comap_le ?_
   intro t ht
   obtain ⟨r, a, hra⟩ := exists_smul_eq_one_tmul K A t
@@ -149,7 +149,7 @@ theorem map_comap_eq [Nontrivial R] (J : Ideal (K ⊗[R] A)) :
     rw [Algebra.smul_def]
     exact Ideal.mul_mem_left _ _ ht
   rw [hra] at hsmul
-  have hone : ((1 : K) ⊗ₜ[R] a : K ⊗[R] A) ∈ Ideal.map (incl K A) (Ideal.comap (incl K A) J) :=
+  have hone : ((1 : K) ⊗ₜ[R] a : K ⊗[R] A) ∈ Ideal.map (incl K A).toRingHom (Ideal.comap (incl K A).toRingHom J) :=
     Ideal.mem_map_of_mem _ hsmul
   have hne := algebraMap_ne_zero (R := R) K r
   have ht' : t = (algebraMap R K (r : R))⁻¹ • ((1 : K) ⊗ₜ[R] a : K ⊗[R] A) := by
@@ -163,7 +163,7 @@ theorem map_comap_eq [Nontrivial R] (J : Ideal (K ⊗[R] A)) :
 If `t` lies in the extension of an ideal `I` of `A`, then some nonzero multiple
 of `t` is `1 ⊗ₜ a` for an actual element `a` of `I`. -/
 theorem exists_smul_eq_one_tmul_mem (I : Ideal A) {t : K ⊗[R] A}
-    (ht : t ∈ Ideal.map (incl K A) I) :
+    (ht : t ∈ Ideal.map (incl K A).toRingHom I) :
     ∃ (r : R⁰) (a : A), a ∈ I ∧ (r : R) • t = (1 : K) ⊗ₜ[R] a := by
   rw [Ideal.map, ← Ideal.submodule_span_eq] at ht
   induction ht using Submodule.span_induction with
@@ -203,7 +203,7 @@ its generic fibre", and it is what makes the field `closure_minimal` of the old
 flat schematic-closure target unnecessary. -/
 theorem comap_map_eq_of_saturated (I : Ideal A)
     (hsat : ∀ (r : R⁰) (a : A), (r : R) • a ∈ I → a ∈ I) :
-    Ideal.comap (incl (R := R) K A) (Ideal.map (incl (R := R) K A) I) = I := by
+    Ideal.comap (incl (R := R) K A).toRingHom (Ideal.map (incl (R := R) K A).toRingHom I) = I := by
   refine le_antisymm ?_ Ideal.le_comap_map
   intro a ha
   obtain ⟨r, b, hb, hrb⟩ := exists_smul_eq_one_tmul_mem (R := R) K A I ha

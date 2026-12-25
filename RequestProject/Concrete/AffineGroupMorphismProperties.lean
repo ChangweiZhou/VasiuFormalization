@@ -124,7 +124,7 @@ theorem ker_baseChange_of_isClosedImmersion
         ((φ.baseChange S : AffineGroupHopf.Hom (G.baseChange S) (H.baseChange S)) :
           (H.baseChange S).Coord →ₐ[S] (G.baseChange S).Coord).toRingHom =
       Ideal.map (Algebra.TensorProduct.includeRight :
-        H.Coord →ₐ[k] S ⊗[k] H.Coord)
+        H.Coord →ₐ[k] S ⊗[k] H.Coord).toRingHom
         (RingHom.ker (φ : H.Coord →ₐ[k] G.Coord).toRingHom) := by
   change RingHom.ker
       (Algebra.TensorProduct.map (AlgHom.id S S)
@@ -245,8 +245,8 @@ theorem kernel_comp_isomorphism_eq_transport
     AffineGroupHopf.Hom.kernel_ideal,
     AffineGroupHopf.Hom.kernelIdeal_toIdeal]
   symm
-  change Ideal.map theta
-      (Ideal.map phi (HopfIdeal.augmentationIdeal k A.Coord)) = _
+  change Ideal.map (theta : H.Coord →+* G.Coord)
+      (Ideal.map (phi : A.Coord →+* H.Coord) (HopfIdeal.augmentationIdeal k A.Coord)) = _
   exact Ideal.map_map
     (I := HopfIdeal.augmentationIdeal k A.Coord)
     (phi : A.Coord →+* H.Coord) (theta : H.Coord →+* G.Coord)
@@ -413,7 +413,8 @@ the identity. -/
 theorem augmentationIdeal_le_trivialSubgroup_ideal (G : AffineGroupHopf.{u, v} k) :
     HopfIdeal.augmentationIdeal k G.Coord ≤ (trivialSubgroup G).ideal.toIdeal := by
   intro x hx
-  exact Ideal.mem_map_of_mem (AffineGroupHopf.Hom.id G : G.Coord →ₐc[k] G.Coord) hx
+  exact Ideal.mem_map_of_mem
+    ((AffineGroupHopf.Hom.id G : G.Coord →ₐc[k] G.Coord) : G.Coord →+* G.Coord) hx
 
 /-- **The coordinate algebra of the trivial closed subgroup is the base ring.**
 

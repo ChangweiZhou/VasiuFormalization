@@ -28,7 +28,7 @@ def liftedCoverReductionMap
     Algebra.IsPushout.symm inferInstance
   exact (Algebra.IsPushout.equiv C (C ⧸ I) S
     (S ⧸ I.map (algebraMap C S))).toAlgHom.comp
-      (e.symm.toAlgHom.comp (Pi.algHom (C ⧸ I) (fun x : s => Localization.Away (x : A)) fun x : s =>
+      (e.symm.toAlgHom.comp (AlgHom.pi (R := C ⧸ I) (A := fun x : s => Localization.Away (x : A)) fun x : s =>
         IsScalarTower.toAlgHom (C ⧸ I) A (Localization.Away (x : A))))
 
 @[simp] theorem liftedCoverReductionMap_scalar
