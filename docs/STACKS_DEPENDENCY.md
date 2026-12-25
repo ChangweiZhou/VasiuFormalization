@@ -7,9 +7,11 @@ Since the 2026-12 upgrade the project depends on
 
 ## Rules
 
-* **One bridge file.** Only `RequestProject/Bridge/Stacks.lean` imports Stacks
-  (`StacksFrontier.*`). Every other file that wants a Stacks result imports the bridge and uses
-  the `VasiuICM.StacksBridge.*` name, so a Stacks bump touches one file.
+* **Bridge files only.** Only `RequestProject/Bridge/Stacks.lean` and
+  `RequestProject/Bridge/StacksSmoothNormal.lean` (a light file with the single fact that schemes
+  smooth over a DVR are normal, so the modular endpoint does not pull in the descent files) import
+  Stacks (`StacksFrontier.*`). Every other file that wants a Stacks result imports the bridge and uses
+  the `VasiuICM.StacksBridge.*` name, so a Stacks bump touches only the bridge.
 * **No new axioms.** Each bridge theorem ends with `#print axioms`; the allowed set is
   `propext`, `Classical.choice`, `Quot.sound`.
 * **Statements are the project's.** A bridge theorem states the project's own hypothesis or
@@ -24,6 +26,7 @@ Since the 2026-12 upgrade the project depends on
 | `locallyOfFinitePresentationIsFppfLocalOnSource` | 02VM (via 036N) | `Va3.Dieudonne.Messing.LocallyOfFinitePresentationIsFppfLocalOnSource` |
 | `contractedProductQuotient_inputs` | 02VM | the auxiliary fppf inputs of the contracted product |
 | `isDomain_stalk_of_smooth_over_dvr` | 056S | the `hStalk` hypothesis of `normalFlatGenericClopenExtension_smoothTestClass` |
+| `isDomain_and_isIntegrallyClosed_stalk_of_smooth_over_dvr` (in `StacksSmoothNormal.lean`) | 056S, 0567 | normality of smooth test schemes, for `ModularLevelwiseExtension` |
 | `normalFlatGenericClopenExtension_smoothTestClass_of_dense` | — | the same theorem with only the density hypothesis left |
 
 `RequestProject/Bridge/GeometricallyConnected.lean` is a Mathlib (not Stacks) bridge: it
