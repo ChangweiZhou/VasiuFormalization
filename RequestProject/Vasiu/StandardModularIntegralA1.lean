@@ -2,6 +2,8 @@ import RequestProject.Vasiu.GL2SplitReductive
 import RequestProject.Concrete.GeneralLinearBaseChange
 import RequestProject.Concrete.SplitTorusBaseChange
 
+set_option backward.isDefEq.respectTransparency false
+
 namespace VasiuICM
 namespace StandardModularIntegralA1
 
@@ -111,7 +113,7 @@ theorem coroot_baseChange_to_standard :
           (AffineGroupHopf.Hom.baseChange S (coroot R))
           (multiplicativeGroupBaseChangeEquiv R S).toBialgHom) =
       coroot S := by
-  apply BialgHom.coe_algHom_injective
+  apply BialgHom.coe_toAlgHom_injective
   apply GeneralLinearCoordinate.algHom_ext_entry
   intro i j
   simp only [AffineGroupHopf.Hom.comp, BialgHom.comp_toAlgHom,

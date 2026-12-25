@@ -13,6 +13,8 @@ import RequestProject.External.FLT.WeilExtension.Compat2
 import RequestProject.External.FLT.SmoothRegular.LocalizationCompat
 import RequestProject.External.FLT.WeilExtension.Theorems.Thm_IsLocalRing_ringKrullDim_quotient_span_singleton_add_one_of_forall_minimalPrimes_notMem
 import RequestProject.External.FLT.P2MUtil
+
+set_option backward.isDefEq.respectTransparency false
 namespace P2MW.S_Ideal_height_map_quotientMk_span_singleton_add_one
 
 set_option autoImplicit false
@@ -47,7 +49,7 @@ theorem solution
       simpa [q, IsLocalization.AtPrime.under_maximalIdeal Rp p] using! Ideal.comap_mono (f := algebraMap R Rp) this
     have hqmin : q ∈ minimalPrimes R := by
       rw [minimalPrimes_eq_minimals]
-      refine ⟨Ideal.comap_isPrime _ Q, fun q' hq' hq'q => ?_⟩
+      refine ⟨Ideal.comap_isPrime (K := Q) _, fun q' hq' hq'q => ?_⟩
 
       haveI : q'.IsPrime := hq'
       have hdisj : Disjoint (p.primeCompl : Set R) q' := by

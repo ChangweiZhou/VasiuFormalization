@@ -3,6 +3,8 @@ import RequestProject.Conditional.AE3ComponentGroups
 import RequestProject.Conditional.AE3ComponentPiRegularity
 import RequestProject.Concrete.AffineGroupBaseChangeTower
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # Represented componentwise π-localized closures
 
@@ -146,7 +148,7 @@ noncomputable def schematicClosureIdeal (i : Chart) :
 /-- Each component contraction recovers exactly its transported constructed
 component generic subgroup. -/
 theorem closureInput_genericFibre (i : Chart) :
-    Ideal.map (closureInput O π hπ R₀ R M₀ G Chart I i).toPiGeneric
+    Ideal.map (closureInput O π hπ R₀ R M₀ G Chart I i).toPiGeneric.toRingHom
         (schematicClosureIdeal O π hπ R₀ R M₀ G Chart I i) =
       (genericIdeal O π R₀ R M₀ G Chart I i).toIdeal :=
   (closureInput O π hπ R₀ R M₀ G Chart I i).map_contractedIdeal_eq

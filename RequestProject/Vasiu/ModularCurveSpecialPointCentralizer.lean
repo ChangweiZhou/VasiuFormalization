@@ -1,6 +1,8 @@
 import RequestProject.Vasiu.ModularCurveSpecialPointQuadraticField
 import RequestProject.Concrete.AffineClosedSubgroup
 
+set_option backward.isDefEq.respectTransparency false
+
 -- Mathlib v4.31: instance search on adic completions of Q is slower.
 set_option synthInstance.maxHeartbeats 400000
 
@@ -261,7 +263,7 @@ theorem mem_closedSubgroup_points_iff_relations
     exact h (relation Q i j) (relation_mem Q i j)
   · intro h a ha
     have hle : centralizerIdeal Q ≤
-        RingHom.ker (AffineGroupHopf.Points.toAlgHom g) := by
+        RingHom.ker (AffineGroupHopf.Points.toAlgHom g).toRingHom := by
       rw [centralizerIdeal, Ideal.span_le]
       rintro r ⟨⟨i, j⟩, rfl⟩
       exact h i j

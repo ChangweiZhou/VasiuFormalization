@@ -2,6 +2,8 @@ import Mathlib.Algebra.MvPolynomial.Division
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
 import RequestProject.Vasiu.GL2SplitReductive
 
+set_option backward.isDefEq.respectTransparency false
+
 namespace VasiuICM
 namespace StandardGL2RankOne
 
@@ -266,14 +268,12 @@ theorem determinantElement_sub_one_mem_specialLinearIdeal :
       (LaurentPolynomial K) := by
     rw [HopfIdeal.mem_augmentationIdeal]
     simp
-  have hm := Ideal.mem_map_of_mem (determinant K) hx
-  rw [map_sub] at hm
-  change determinant K (LaurentPolynomial.T 1) - determinant K 1 ∈
-      Ideal.map (determinant K)
-        (HopfIdeal.augmentationIdeal K (LaurentPolynomial K)) at hm
-  change determinantAlgHom K (LaurentPolynomial.T 1) -
-      determinantAlgHom K 1 ∈ _ at hm
-  rw [determinantAlgHom_T, zpow_one, determinantUnit_val, map_one] at hm
+  have hm := Ideal.mem_map_of_mem (RingHomClass.toRingHom (determinant K)) hx
+  have h1 : (RingHomClass.toRingHom (determinant K)) (LaurentPolynomial.T 1) =
+      determinantElement K := by
+    change determinantAlgHom K (LaurentPolynomial.T 1) = _
+    rw [determinantAlgHom_T, zpow_one, determinantUnit_val]
+  rw [map_sub, h1, map_one] at hm
   exact hm
 
 /- The same genuine kernel relation in the four matrix-entry coordinates. -/
@@ -502,19 +502,18 @@ theorem hypersurfaceIdeal_isPrime : (hypersurfaceIdeal K).IsPrime := by
   letI : (Ideal.span {polynomialDetRel K} :
       Ideal (Polynomial (MvPolynomial (Fin 3) K))).IsPrime :=
     (Ideal.span_singleton_prime hpoly).mpr (polynomialDetRel_prime K)
-  have hmap : Ideal.map (toPolynomialPresentation K) (hypersurfaceIdeal K) =
+  have hmap : Ideal.map (toPolynomialPresentation K : P K →+* Polynomial (MvPolynomial (Fin 3) K)) (hypersurfaceIdeal K) =
       Ideal.span {polynomialDetRel K} := by
-    rw [hypersurfaceIdeal, Ideal.map_span, Set.image_singleton,
-      toPolynomialPresentation_detRel]
-  have hcomap : Ideal.comap (toPolynomialPresentation K)
+    rw [hypersurfaceIdeal, Ideal.map_span, Set.image_singleton]
+    erw [toPolynomialPresentation_detRel]
+  have hcomap : Ideal.comap (toPolynomialPresentation K : P K →+* Polynomial (MvPolynomial (Fin 3) K))
       (Ideal.span {polynomialDetRel K}) = hypersurfaceIdeal K := by
-    rw [← hmap, Ideal.comap_map_of_surjective (toPolynomialPresentation K)
+    rw [← hmap, Ideal.comap_map_of_surjective (toPolynomialPresentation K : P K →+* Polynomial (MvPolynomial (Fin 3) K))
       (toPolynomialPresentation K).surjective,
-      Ideal.comap_bot_of_injective (toPolynomialPresentation K)
+      Ideal.comap_bot_of_injective (toPolynomialPresentation K : P K →+* Polynomial (MvPolynomial (Fin 3) K))
         (toPolynomialPresentation K).injective, sup_bot_eq]
   rw [← hcomap]
-  exact Ideal.comap_isPrime (toPolynomialPresentation K)
-    (Ideal.span {polynomialDetRel K})
+  exact Ideal.comap_isPrime (K := Ideal.span {polynomialDetRel K}) (toPolynomialPresentation K : P K →+* Polynomial (MvPolynomial (Fin 3) K))
 
 noncomputable def polynomialToSpecial : P K →ₐ[K] S K :=
   (specialLinear K).ideal.mkAlgHom.comp
@@ -759,9 +758,9 @@ theorem upperRoot_kills_specialLinearIdeal
     GL2SplitReductive.upperRoot (R := K) a = 0 := by
   rw [specialLinear, AffineGroupHopf.Hom.kernel_ideal,
     AffineGroupHopf.Hom.kernelIdeal_toIdeal] at ha
-  have hle : Ideal.map (determinant K)
+  have hle : Ideal.map (RingHomClass.toRingHom (determinant K))
       (HopfIdeal.augmentationIdeal K (LaurentPolynomial K)) ≤
-      RingHom.ker (GL2SplitReductive.upperRoot (R := K)) := by
+      RingHom.ker (RingHomClass.toRingHom (GL2SplitReductive.upperRoot (R := K))) := by
     refine Ideal.map_le_iff_le_comap.mpr ?_
     intro x hx
     rw [Ideal.mem_comap, RingHom.mem_ker]
@@ -778,9 +777,9 @@ theorem lowerRoot_kills_specialLinearIdeal
     GL2SplitReductive.lowerRoot (R := K) a = 0 := by
   rw [specialLinear, AffineGroupHopf.Hom.kernel_ideal,
     AffineGroupHopf.Hom.kernelIdeal_toIdeal] at ha
-  have hle : Ideal.map (determinant K)
+  have hle : Ideal.map (RingHomClass.toRingHom (determinant K))
       (HopfIdeal.augmentationIdeal K (LaurentPolynomial K)) ≤
-      RingHom.ker (GL2SplitReductive.lowerRoot (R := K)) := by
+      RingHom.ker (RingHomClass.toRingHom (GL2SplitReductive.lowerRoot (R := K))) := by
     refine Ideal.map_le_iff_le_comap.mpr ?_
     intro x hx
     rw [Ideal.mem_comap, RingHom.mem_ker]
@@ -929,9 +928,9 @@ theorem coroot_kills_specialLinearIdeal
     coroot K a = 0 := by
   rw [specialLinear, AffineGroupHopf.Hom.kernel_ideal,
     AffineGroupHopf.Hom.kernelIdeal_toIdeal] at ha
-  have hle : Ideal.map (determinant K)
+  have hle : Ideal.map (RingHomClass.toRingHom (determinant K))
       (HopfIdeal.augmentationIdeal K (LaurentPolynomial K)) ≤
-      RingHom.ker (coroot K) := by
+      RingHom.ker (RingHomClass.toRingHom (coroot K)) := by
     refine Ideal.map_le_iff_le_comap.mpr ?_
     intro x hx
     rw [Ideal.mem_comap, RingHom.mem_ker]
