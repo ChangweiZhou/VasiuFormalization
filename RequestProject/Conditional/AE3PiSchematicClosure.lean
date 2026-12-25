@@ -1,6 +1,8 @@
 import RequestProject.Concrete.PiLocalizedFibre
 import RequestProject.Conditional.AE3PiLocalizationBase
 
+set_option backward.isDefEq.respectTransparency false
+
 -- Mathlib v4.31: instance search here is slower.
 set_option synthInstance.maxHeartbeats 400000
 
@@ -198,7 +200,7 @@ theorem map_contractedIdeal_eq :
 theorem counit_eq_zero_of_mem_contractedIdeal (a : D.ambient.Coord)
     (ha : a ∈ D.contractedIdeal) : Coalgebra.counit (R := D.R) a = 0 := by
   have h := D.genericIdeal.counit_zero _ ha
-  rw [D.counit_toPiGeneric] at h
+  erw [D.counit_toPiGeneric] at h
   apply D.algebraMap_piBase_injective
   rw [h, map_zero]
 
@@ -208,7 +210,7 @@ theorem antipode_mem_contractedIdeal (a : D.ambient.Coord)
     (ha : a ∈ D.contractedIdeal) :
     HopfAlgebra.antipode D.R a ∈ D.contractedIdeal := by
   have h := D.genericIdeal.antipode_mem _ ha
-  rw [D.antipode_toPiGeneric] at h
+  erw [D.antipode_toPiGeneric] at h
   exact h
 
 /-- **The contracted ideal is saturated with respect to the uniformizer**, i.e.

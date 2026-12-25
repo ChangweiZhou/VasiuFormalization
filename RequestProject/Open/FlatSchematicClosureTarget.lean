@@ -1,6 +1,8 @@
 import RequestProject.Concrete.GenericFibreLocalization
 import Mathlib.RingTheory.Flat.TorsionFree
 
+set_option backward.isDefEq.respectTransparency false
+
 -- Mathlib v4.31: instance search here is slower.
 set_option synthInstance.maxHeartbeats 400000
 
@@ -204,7 +206,7 @@ theorem map_contractedIdeal_eq :
 theorem counit_eq_zero_of_mem_contractedIdeal (a : D.ambient.Coord)
     (ha : a ∈ D.contractedIdeal) : Coalgebra.counit (R := D.R) a = 0 := by
   have h := D.genericIdeal.counit_zero _ ha
-  rw [D.counit_toGeneric] at h
+  erw [D.counit_toGeneric] at h
   have hinj : Function.Injective (algebraMap D.R D.K) := IsFractionRing.injective D.R D.K
   apply hinj
   rw [h, map_zero]
@@ -215,7 +217,7 @@ theorem antipode_mem_contractedIdeal (a : D.ambient.Coord)
     (ha : a ∈ D.contractedIdeal) :
     HopfAlgebra.antipode D.R a ∈ D.contractedIdeal := by
   have h := D.genericIdeal.antipode_mem _ ha
-  rw [D.antipode_toGeneric] at h
+  erw [D.antipode_toGeneric] at h
   exact h
 
 /-- **The contracted ideal is saturated with respect to nonzero scalars**, i.e.

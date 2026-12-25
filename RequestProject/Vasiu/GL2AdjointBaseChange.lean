@@ -3,6 +3,8 @@ import RequestProject.Concrete.GeneralLinearBaseChange
 import Mathlib.RingTheory.Flat.Equalizer
 import Mathlib.RingTheory.Flat.TorsionFree
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # The GL2 adjoint representation over a general base
 
@@ -265,7 +267,7 @@ noncomputable def transportedBaseChangeAdjoint
 theorem transportedBaseChangeAdjoint_eq
     (S : Type u) [CommRing S] [Algebra R S] :
     transportedBaseChangeAdjoint R S = adjointBialgHom S := by
-  apply BialgHom.coe_algHom_injective
+  apply BialgHom.coe_toAlgHom_injective
   apply GeneralLinearCoordinate.algHom_ext_entry
   intro i j
   change (GeneralLinearCoordinate.coordinateBaseChangeBialgEquiv
@@ -322,7 +324,7 @@ theorem ker_tensorProductMap_of_flat
         (Ideal.map
           (Algebra.TensorProduct.includeRight : A →ₐ[k] S ⊗[k] A)
           (RingHom.ker f.toRingHom)).restrictScalars k := by
-      rw [Ideal.map_includeRight_eq]
+      erw [Ideal.map_includeRight_eq]
       refine ⟨z, ?_⟩
       simpa only [TensorProduct.AlgebraTensorModule.coe_lTensor] using! hz
     exact hx
@@ -331,7 +333,7 @@ theorem ker_tensorProductMap_of_flat
         (Ideal.map
           (Algebra.TensorProduct.includeRight : A →ₐ[k] S ⊗[k] A)
           (RingHom.ker f.toRingHom)).restrictScalars k := hx
-    rw [Ideal.map_includeRight_eq] at hx'
+    erw [Ideal.map_includeRight_eq] at hx'
     obtain ⟨z, hz⟩ := hx'
     refine ⟨z, ?_⟩
     simpa only [TensorProduct.AlgebraTensorModule.coe_lTensor] using! hz
