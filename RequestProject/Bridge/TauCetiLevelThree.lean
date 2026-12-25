@@ -1,6 +1,6 @@
 import TauCeti.AlgebraicGeometry.EllipticCurve.LevelThreeNormalForm
 import RequestProject.Vasiu.LevelThreeParameterComparison
-import RequestProject.Vasiu.StandardModularIntegralLevelThreeAlgebra
+import RequestProject.Vasiu.StandardModularIntegralUniversalCurve
 import Mathlib.RingTheory.TensorProduct.Maps
 
 /-! # Bridge to TauCeti: the level-three coordinate ring
@@ -25,14 +25,8 @@ open LevelThreeParameter StandardModularIntegralLevelThree
 
 variable (R : Type) [CommRing R]
 
-/-- The coordinate `b` of the level-three coordinate ring. -/
-def coordB : CoordinateRing R := algebraMap (AffineRing R) (CoordinateRing R) (bBase R)
-
-/-- The coordinate `c` of the level-three coordinate ring. -/
-def coordC : CoordinateRing R := algebraMap (AffineRing R) (CoordinateRing R) (cBase R)
-
 /-- The coordinates of this project's level-three ring are Katz–Mazur parameters. -/
-theorem isKatzMazur_coord : IsKatzMazur (coordB R) (coordC R) := by
+theorem isKatzMazur_coord : IsKatzMazur (bCoord R) (cCoord R) := by
   have hd : IsUnit (algebraMap (AffineRing R) (CoordinateRing R)
       (cBase R * a3Base R * smoothFactorBase R)) :=
     IsLocalization.Away.algebraMap_isUnit (denominatorBase R)
@@ -44,14 +38,14 @@ theorem isKatzMazur_coord : IsKatzMazur (coordB R) (coordC R) := by
     have h := Ideal.Quotient.eq_zero_iff_mem.mpr
       (Ideal.subset_span (Set.mem_singleton (levelRelation R)) : levelRelation R ∈ levelIdeal R)
     exact h
-  have hrel' : coordB R ^ 3 - (coordB R + coordC R) ^ 3 = 0 := by
-    simpa [coordB, coordC] using congrArg (algebraMap (AffineRing R) (CoordinateRing R)) hrel
+  have hrel' : bCoord R ^ 3 - (bCoord R + cCoord R) ^ 3 = 0 := by
+    simpa [bCoord, cCoord] using congrArg (algebraMap (AffineRing R) (CoordinateRing R)) hrel
   refine ⟨?_, hc, ?_, ?_⟩
   · apply hc.mul_left_cancel
-    change coordC R * _ = coordC R * 0
+    change cCoord R * _ = cCoord R * 0
     linear_combination -hrel'
-  · simpa [a3Base, coordB, coordC, map_ofNat] using ha
-  · simpa [smoothFactorBase, a1Base, a3Base, coordB, coordC, map_ofNat] using hs
+  · simpa [a3Base, bCoord, cCoord, map_ofNat] using ha
+  · simpa [smoothFactorBase, a1Base, a3Base, bCoord, cCoord, map_ofNat] using hs
 
 variable {R} {S : Type*} [CommRing S] [Algebra R S]
 
@@ -82,15 +76,15 @@ def liftKatzMazur {b c : S} (h : IsKatzMazur b c) : CoordinateRing R →ₐ[R] S
   rw [map_pow]
   exact hd.pow n
 
-theorem liftKatzMazur_coordB {b c : S} (h : IsKatzMazur b c) :
-    liftKatzMazur (R := R) h (coordB R) = b := by
+theorem liftKatzMazur_bCoord {b c : S} (h : IsKatzMazur b c) :
+    liftKatzMazur (R := R) h (bCoord R) = b := by
   change IsLocalization.liftAlgHom _ (algebraMap _ _ _) = _
   rw [IsLocalization.liftAlgHom_apply, IsLocalization.lift_eq]
   change MvPolynomial.aeval ![b, c] (MvPolynomial.X 0 : MvPolynomial (Fin 2) R) = b
   simp
 
-theorem liftKatzMazur_coordC {b c : S} (h : IsKatzMazur b c) :
-    liftKatzMazur (R := R) h (coordC R) = c := by
+theorem liftKatzMazur_cCoord {b c : S} (h : IsKatzMazur b c) :
+    liftKatzMazur (R := R) h (cCoord R) = c := by
   change IsLocalization.liftAlgHom _ (algebraMap _ _ _) = _
   rw [IsLocalization.liftAlgHom_apply, IsLocalization.lift_eq]
   change MvPolynomial.aeval ![b, c] (MvPolynomial.X 1 : MvPolynomial (Fin 2) R) = c
@@ -98,7 +92,7 @@ theorem liftKatzMazur_coordC {b c : S} (h : IsKatzMazur b c) :
 
 /-- Algebra maps out of the level-three coordinate ring are determined by the two coordinates. -/
 theorem coordinateRing_algHom_ext {f g : CoordinateRing R →ₐ[R] S}
-    (hb : f (coordB R) = g (coordB R)) (hc : f (coordC R) = g (coordC R)) : f = g := by
+    (hb : f (bCoord R) = g (bCoord R)) (hc : f (cCoord R) = g (cCoord R)) : f = g := by
   apply IsLocalization.algHom_ext (Submonoid.powers (denominatorBase R))
   apply Ideal.Quotient.algHom_ext
   apply MvPolynomial.algHom_ext
@@ -173,7 +167,7 @@ level-three ring**, over every ring in which `3` is a unit; the coordinates corr
 `LevelThreeParameter.Rel`. -/
 theorem exists_coordinateRingEquiv (h3 : IsUnit (3 : R)) :
     ∃ e : CoordinateRing R ≃ₐ[R] R ⊗[ℤ] UniversalRing,
-      Rel (e (coordB R)) (e (coordC R)) (1 ⊗ₜ univMu)
+      Rel (e (bCoord R)) (e (cCoord R)) (1 ⊗ₜ univMu)
         (1 ⊗ₜ univZeta) := by
   have h3T : IsUnit (3 : R ⊗[ℤ] UniversalRing) := by
     simpa [map_ofNat] using h3.map (algebraMap R (R ⊗[ℤ] UniversalRing))
@@ -182,8 +176,8 @@ theorem exists_coordinateRingEquiv (h3 : IsUnit (3 : R)) :
   -- the map to the tensor product
   obtain ⟨b, c, hbc, hrel⟩ := (isNormalForm_tensor R).exists_left h3T
   let f : CoordinateRing R →ₐ[R] R ⊗[ℤ] UniversalRing := liftKatzMazur hbc
-  have hfb : f (coordB R) = b := liftKatzMazur_coordB hbc
-  have hfc : f (coordC R) = c := liftKatzMazur_coordC hbc
+  have hfb : f (bCoord R) = b := liftKatzMazur_bCoord hbc
+  have hfc : f (cCoord R) = c := liftKatzMazur_cCoord hbc
   -- the map back
   obtain ⟨μ, ζ, hμζ, hrel'⟩ := (isKatzMazur_coord R).exists_right h3C
   obtain ⟨g₀, hg₁, hg₂⟩ := exists_liftNormalForm hμζ h3C
@@ -196,9 +190,9 @@ theorem exists_coordinateRingEquiv (h3 : IsUnit (3 : R)) :
     rw [hgμ, hgζ] at h
     obtain ⟨h₁, h₂⟩ := hμζ.eq_left h3C h hrel'
     apply coordinateRing_algHom_ext
-    · change g (f (coordB R)) = coordB R
+    · change g (f (bCoord R)) = bCoord R
       rw [hfb, h₁]
-    · change g (f (coordC R)) = coordC R
+    · change g (f (cCoord R)) = cCoord R
       rw [hfc, h₂]
   have hfg : f.comp g = AlgHom.id R _ := by
     have h := hrel'.map f.toRingHom
@@ -214,7 +208,7 @@ theorem exists_coordinateRingEquiv (h3 : IsUnit (3 : R)) :
       · change f (g (1 ⊗ₜ univZeta)) = 1 ⊗ₜ univZeta
         rw [hgζ, h₂]
   refine ⟨AlgEquiv.ofAlgHom f g hfg hgf, ?_⟩
-  change Rel (f (coordB R)) (f (coordC R)) _ _
+  change Rel (f (bCoord R)) (f (cCoord R)) _ _
   rw [hfb, hfc]
   exact hrel
 
