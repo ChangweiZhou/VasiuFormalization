@@ -255,8 +255,8 @@ noncomputable def coordinateQuotientEquiv {p : ℕ} (hp : 2 ≤ p)
     (Coordinate n R ⧸ RingHom.ker
         (coordinatePullback (Nat.zero_lt_of_lt hp)
           factorialUnits X X_pow_p).toRingHom) ≃ₐ[R] Polynomial R :=
-  Ideal.quotientKerAlgEquivOfSurjective
-    (hom_surjective hp factorialUnits X X_pow_p D)
+  (Ideal.quotientEquivAlgOfEq R (by ext x; exact Iff.rfl)).trans
+    (Ideal.quotientKerAlgEquivOfSurjective (hom_surjective hp factorialUnits X X_pow_p D))
 
 end GeneralLinearRootSubgroup
 

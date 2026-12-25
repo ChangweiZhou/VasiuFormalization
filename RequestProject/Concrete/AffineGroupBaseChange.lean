@@ -3,6 +3,8 @@ import Mathlib.RingTheory.FiniteStability
 import Mathlib.RingTheory.Flat.FaithfullyFlat.Algebra
 import RequestProject.Concrete.AffineClosedSubgroup
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # Base change of affine groups, morphisms and closed subgroups
 
@@ -194,7 +196,7 @@ If `R → S` is surjective with kernel `K`, then the canonical algebra map
 ring-theoretic content of "restricting a chart to a closed subscheme of the
 base kills exactly the equations of that closed subscheme". -/
 theorem ker_includeRight (hS : Function.Surjective (algebraMap R S)) :
-    RingHom.ker (Algebra.TensorProduct.includeRight : A →ₐ[R] S ⊗[R] A) =
+    RingHom.ker (Algebra.TensorProduct.includeRight : A →ₐ[R] S ⊗[R] A).toRingHom =
       Ideal.map (algebraMap R A) (RingHom.ker (algebraMap R S)) := by
   classical
   have hfac :
@@ -203,9 +205,9 @@ theorem ker_includeRight (hS : Function.Surjective (algebraMap R S)) :
           (Algebra.TensorProduct.lid R A).symm.toAlgHom := by
     apply AlgHom.ext; intro a; simp
   have hkerR :
-      RingHom.ker (Algebra.TensorProduct.map (Algebra.ofId R S) (AlgHom.id R A)) =
+      RingHom.ker (Algebra.TensorProduct.map (Algebra.ofId R S) (AlgHom.id R A)).toRingHom =
         Ideal.map (Algebra.TensorProduct.includeLeft :
-            R →ₐ[R] R ⊗[R] A) (RingHom.ker (Algebra.ofId R S)) :=
+            R →ₐ[R] R ⊗[R] A).toRingHom (RingHom.ker (Algebra.ofId R S).toRingHom) :=
     Algebra.TensorProduct.rTensor_ker (Algebra.ofId R S) hS
   have hcomp :
       ((Algebra.TensorProduct.lid R A).toAlgHom.comp
@@ -218,12 +220,12 @@ theorem ker_includeRight (hS : Function.Surjective (algebraMap R S)) :
     simp only [RingHom.mem_ker] at ha
     simp only [hfac, AlgHom.comp_apply] at ha
     have h2 : (Algebra.TensorProduct.lid R A).symm a ∈
-        Ideal.map (Algebra.TensorProduct.includeLeft : R →ₐ[R] R ⊗[R] A)
-          (RingHom.ker (Algebra.ofId R S)) := by
+        Ideal.map (Algebra.TensorProduct.includeLeft : R →ₐ[R] R ⊗[R] A).toRingHom
+          (RingHom.ker (Algebra.ofId R S).toRingHom) := by
       rw [← hkerR]; exact ha
     have hle :
-        Ideal.map (Algebra.TensorProduct.includeLeft : R →ₐ[R] R ⊗[R] A)
-            (RingHom.ker (Algebra.ofId R S)) ≤
+        Ideal.map (Algebra.TensorProduct.includeLeft : R →ₐ[R] R ⊗[R] A).toRingHom
+            (RingHom.ker (Algebra.ofId R S).toRingHom) ≤
           Ideal.comap (Algebra.TensorProduct.lid R A).toAlgHom.toRingHom
             (Ideal.map (algebraMap R A) (RingHom.ker (algebraMap R S))) := by
       rw [Ideal.map_le_iff_le_comap]
@@ -233,7 +235,7 @@ theorem ker_includeRight (hS : Function.Surjective (algebraMap R S)) :
           ((Algebra.TensorProduct.includeLeft : R →ₐ[R] R ⊗[R] A) r) =
           algebraMap R A r :=
         congrArg (fun φ : R →ₐ[R] A => φ r) hcomp
-      rw [hr']
+      erw [hr']
       exact Ideal.mem_map_of_mem _ hr
     have h3 := hle h2
     simp only [Ideal.mem_comap] at h3
@@ -340,7 +342,7 @@ noncomputable def baseChange (I : HopfIdeal R A) : HopfIdeal S (S ⊗[R] A) wher
         show Coalgebra.comul (R := S) ((1 : S) ⊗ₜ[R] b) = _
         rw [TensorProduct.comul_tmul]
         congr 1
-      rw [hcomul]
+      erw [hcomul]
       exact tensorTensorTensorComm_mem_idealTensorSum S (I.comul_mem b hb)
     exact fun a ha => h ha
   counit_zero := by
@@ -639,7 +641,7 @@ theorem mem_baseChange_points_iff (B : Type w) [CommRing B] [Algebra S B] [Algeb
     simpa using! this
   · intro h x hx
     have hle : HopfIdeal.baseChangeIdeal (R := R) S H.ideal.toIdeal
-        ≤ RingHom.ker (Points.toAlgHom f) := by
+        ≤ RingHom.ker (Points.toAlgHom f).toRingHom := by
       refine Ideal.map_le_iff_le_comap.mpr ?_
       intro a ha
       simp only [Ideal.mem_comap, RingHom.mem_ker]
@@ -765,7 +767,7 @@ closed subscheme of the base is the reduction of the chart modulo the equations
 of that closed subscheme". -/
 theorem ker_quotToBaseChangeQuot_le
     (hS : Function.Surjective (algebraMap R S)) :
-    RingHom.ker (quotToBaseChangeQuot H S) ≤
+    RingHom.ker (quotToBaseChangeQuot H S).toRingHom ≤
       Ideal.map (algebraMap R (G.Coord ⧸ H.ideal.toIdeal))
         (RingHom.ker (algebraMap R S)) := by
   intro x hx
@@ -777,12 +779,12 @@ theorem ker_quotToBaseChangeQuot_le
       HopfIdeal.baseChangeIdeal (R := R) S H.ideal.toIdeal :=
     Ideal.Quotient.eq_zero_iff_mem.mp hx'
   have h2 : a ∈ H.ideal.toIdeal ⊔ Ideal.comap
-      (Algebra.TensorProduct.includeRight : G.Coord →ₐ[R] S ⊗[R] G.Coord) ⊥ := by
+      (Algebra.TensorProduct.includeRight : G.Coord →ₐ[R] S ⊗[R] G.Coord).toRingHom ⊥ := by
     rw [← Ideal.comap_map_of_surjective _
       (Algebra.TensorProduct.includeRight_surjective (S := S) G.Coord hS)]
     exact h1
   have hkerEq : Ideal.comap
-      (Algebra.TensorProduct.includeRight : G.Coord →ₐ[R] S ⊗[R] G.Coord) ⊥ =
+      (Algebra.TensorProduct.includeRight : G.Coord →ₐ[R] S ⊗[R] G.Coord).toRingHom ⊥ =
       Ideal.map (algebraMap R G.Coord) (RingHom.ker (algebraMap R S)) :=
     ker_includeRight S hS
   rw [hkerEq] at h2
@@ -835,7 +837,7 @@ noncomputable def baseChangeQuotBackward :
       intro x hx
       have hle : HopfIdeal.baseChangeIdeal (R := R) S H.ideal.toIdeal
           ≤ RingHom.ker (Algebra.TensorProduct.map (AlgHom.id S S)
-              (Ideal.Quotient.mkₐ R H.ideal.toIdeal)) := by
+              (Ideal.Quotient.mkₐ R H.ideal.toIdeal)).toRingHom := by
         refine Ideal.map_le_iff_le_comap.mpr ?_
         intro a ha
         simp only [Ideal.mem_comap, RingHom.mem_ker]
