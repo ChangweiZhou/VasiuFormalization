@@ -49,7 +49,7 @@ theorem positiveDiagonalPeriodTraceTail_analyticAt_zero :
       ((k.val:ℂ)/(d:ℂ)) (positiveDiagonalPeriod_fraction_not_mem J d hd k hzero)
     have hb : AnalyticAt ℂ (fun z : ℂ =>
         (periodPair J).weierstrassP (z+(k.val:ℂ)/(d:ℂ))) 0 :=
-      ha.comp_of_eq' (f := fun z : ℂ => z+(k.val:ℂ)/(d:ℂ))
+      AnalyticAt.comp_of_eq ha (f := fun z : ℂ => z+(k.val:ℂ)/(d:ℂ))
         (x := 0) (by fun_prop) (zero_add _)
     exact hb.sub analyticAt_const
 
@@ -82,7 +82,7 @@ theorem positiveDiagonalPeriodTrace_discrepancy_analyticAt_zero :
   · have ha := (periodPair (positiveDiagonalPeriodHodge J d hd)).analyticAt_weierstrassPExcept 0
     have hb : AnalyticAt ℂ (fun z : ℂ =>
         (periodPair (positiveDiagonalPeriodHodge J d hd)).weierstrassPExcept 0 ((d:ℂ)*z)) 0 :=
-      ha.comp_of_eq' (f := fun z : ℂ => (d:ℂ)*z) (x := 0)
+      AnalyticAt.comp_of_eq ha (f := fun z : ℂ => (d:ℂ)*z) (x := 0)
         (by fun_prop) (mul_zero _)
     exact analyticAt_const.mul hb
 

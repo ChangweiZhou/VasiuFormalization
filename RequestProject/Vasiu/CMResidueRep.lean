@@ -3,6 +3,7 @@ import RequestProject.Vasiu.AwayLiftPrincipal
 import RequestProject.Vasiu.StageHeckePLocal
 import RequestProject.Vasiu.RationalAwayIntegralResidueKernel
 
+
 set_option synthInstance.maxHeartbeats 400000
 set_option maxHeartbeats 1000000
 
@@ -25,7 +26,7 @@ component. -/
 theorem entry_eq_awayLift (k : generalLinearTwoMatrixIntegralSubgroup) (i j : Fin 2)
     (v : HeightOneSpectrum ℤ) (hv : v.asIdeal ≠ Ideal.span {(p : ℤ)}) :
     ((k.val : Matrix (Fin 2) (Fin 2) RationalFiniteAdeleRing) i j) v =
-      (((awayIntegralMatrixLift p hp (fullIntegralAwayMatrixRestriction p hp k) :
+      ((((awayIntegralMatrixLift p hp (fullIntegralAwayMatrixRestriction p hp k)).val :
         Matrix (Fin 2) (Fin 2) (RationalAwayFromPIntegralProduct p)) i j ⟨v, hv⟩ :
           v.adicCompletionIntegers ℚ) : v.adicCompletion ℚ) := by
   have h := congrArg (fun M : Matrix.GeneralLinearGroup (Fin 2) (RationalAwayFromPAdeleRing p hp) =>
@@ -41,7 +42,7 @@ theorem entry_congr_residue (k : generalLinearTwoMatrixIntegralSubgroup) (N : �
       ((k.val : Matrix (Fin 2) (Fin 2) RationalFiniteAdeleRing) i j) v -
         ((((awayIntegralMatrixResidue p hp N hN hNp (fullIntegralAwayMatrixRestriction p hp k) :
           Matrix (Fin 2) (Fin 2) (ZMod N)) i j).val : ℕ) : v.adicCompletion ℚ) = N * y := by
-  set x := ((awayIntegralMatrixLift p hp (fullIntegralAwayMatrixRestriction p hp k) :
+  set x := (((awayIntegralMatrixLift p hp (fullIntegralAwayMatrixRestriction p hp k)).val :
     Matrix (Fin 2) (Fin 2) (RationalAwayFromPIntegralProduct p)) i j)
   set c := ((awayIntegralMatrixResidue p hp N hN hNp (fullIntegralAwayMatrixRestriction p hp k) :
     Matrix (Fin 2) (Fin 2) (ZMod N)) i j)
@@ -85,7 +86,17 @@ theorem integers_of_pInt (v : HeightOneSpectrum ℤ) (hv : v.asIdeal = Ideal.spa
   have hvp : v = RationalPIntegral.pPlace p :=
     HeightOneSpectrum.ext (hv.trans (RationalPIntegral.pPlace_asIdeal p).symm)
   subst hvp
-  exact (RationalPIntegral.algebraMap_mem_integers_iff p x).mpr hx
+  have h := (RationalPIntegral.algebraMap_mem_integers_iff p x).mpr hx
+  rw [eq_ratCast] at h ⊢
+  exact h
+
+include hp in
+theorem ratCast_integers_of_pInt (v : HeightOneSpectrum ℤ) (hv : v.asIdeal = Ideal.span {(p : ℤ)})
+    (x : ℚ) (hx : RationalPIntegral.PInt p x) :
+    ((x : ℚ) : v.adicCompletion ℚ) ∈ v.adicCompletionIntegers ℚ := by
+  have h := integers_of_pInt p hp v hv x hx
+  rw [eq_ratCast] at h
+  exact h
 
 /-- **The residue gives a torsion representative.** -/
 theorem isLatticeRep_residue (q : RationalMatrixGL2) (k : generalLinearTwoMatrixIntegralSubgroup)
@@ -104,33 +115,33 @@ theorem isLatticeRep_residue (q : RationalMatrixGL2) (k : generalLinearTwoMatrix
   let am := algebraMap ℚ RationalFiniteAdeleRing
   let D : Fin 2 → RationalFiniteAdeleRing := fun l => am (((C l j).val : ℚ) / N) - K l j * am (1 / N)
   have hN0 : (N : ℚ) ≠ 0 := Nat.cast_ne_zero.mpr hN
-  have hint : ∀ x : RationalFiniteAdeleRing, x ∈ rationalFiniteAdeleIntegralSet ↔
-      ∀ v, x v ∈ v.adicCompletionIntegers ℚ := RationalFiniteAdeleIntegralSet.mem_iff
+  have hint := RationalFiniteAdeleIntegralSet.mem_iff
   have hD : ∀ l, D l ∈ rationalFiniteAdeleIntegralSet := by
     intro l
     rw [hint]
     intro v
-    change am (((C l j).val : ℚ) / N) v - K l j v * am (1 / N) v ∈ _
-    rw [fa_algebraMap_apply, fa_algebraMap_apply]
+    show (am (((C l j).val : ℚ) / N) - K l j * am (1 / N)) v ∈ _
+    rw [fa_sub_apply, fa_mul_apply]
+    rw [fa_algebraMap_apply, fa_algebraMap_apply, eq_ratCast, eq_ratCast]
     by_cases hv : v.asIdeal = Ideal.span {(p : ℤ)}
-    · refine Subring.sub_mem _ (integers_of_pInt p hp v hv _ (pInt_natCast_div p hp N hNp _))
-        (Subring.mul_mem _ ((hint _).mp (k.property.1 l j) v) ?_)
+    · refine sub_mem (ratCast_integers_of_pInt p hp v hv _ (pInt_natCast_div p hp N hNp _))
+        (mul_mem ((hint _).mp (k.property.1 l j) v) ?_)
       have := pInt_natCast_div p hp N hNp 1
-      simpa using integers_of_pInt p hp v hv _ this
+      simpa using ratCast_integers_of_pInt p hp v hv _ this
     · obtain ⟨y, hy, hxy⟩ := entry_congr_residue p hp k N hN hNp l j v hv
       have hNv : (N : v.adicCompletion ℚ) ≠ 0 := by
         have := (algebraMap ℚ (v.adicCompletion ℚ)).injective.ne hN0
         simpa using this
-      have heq : algebraMap ℚ (v.adicCompletion ℚ) (((C l j).val : ℚ) / N) - K l j v *
-          algebraMap ℚ (v.adicCompletion ℚ) (1 / N) = -y := by
-        rw [map_div₀, map_div₀, map_natCast, map_natCast, map_one]
+      have heq : ((((C l j).val : ℚ) / N : ℚ) : v.adicCompletion ℚ) - K l j v *
+          ((1 / N : ℚ) : v.adicCompletion ℚ) = -y := by
+        push_cast
         have hk : K l j v = N * y + ((C l j).val : v.adicCompletion ℚ) := by
           rw [← hxy]; ring
         rw [hk]
         field_simp
         ring
       rw [heq]
-      exact Subring.neg_mem _ hy
+      exact neg_mem hy
   have hKi : K * Ki = 1 := by
     simp only [K, Ki]
     rw [← Matrix.GeneralLinearGroup.coe_mul, mul_inv_cancel]; rfl
@@ -144,8 +155,8 @@ theorem isLatticeRep_residue (q : RationalMatrixGL2) (k : generalLinearTwoMatrix
       simp [Matrix.mulVec, dotProduct, Fin.sum_univ_two]
     rw [hw]
     change Ki i 0 v * D 0 v + Ki i 1 v * D 1 v ∈ v.adicCompletionIntegers ℚ
-    exact Subring.add_mem _ (Subring.mul_mem _ (hKiv 0) ((hint _).mp (hD 0) v))
-      (Subring.mul_mem _ (hKiv 1) ((hint _).mp (hD 1) v))
+    exact add_mem (mul_mem (hKiv 0) ((hint _).mp (hD 0) v))
+      (mul_mem (hKiv 1) ((hint _).mp (hD 1) v))
   · have hG : (((rationalMatrixToFiniteAdeles q * k.val : FiniteAdeleMatrixGL2)) :
         Matrix (Fin 2) (Fin 2) RationalFiniteAdeleRing) =
         (q : Matrix (Fin 2) (Fin 2) ℚ).map am * K := rfl
