@@ -1,5 +1,7 @@
 import RequestProject.Conditional.AE3RepresentedComponentPiClosure
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # Migration of represented component closures
 
@@ -48,15 +50,15 @@ noncomputable def toComponentClosureData
       HopfIdeal.baseChange]
     rw [closedSubgroup_ideal]
     change Ideal.map
-      (ambientGenericEquiv O π R₀ R M₀ G Chart I i).symm.toBialgHom
-      (Ideal.map (closureInput O π hπ R₀ R M₀ G Chart I i).toPiGeneric
+      (RingHomClass.toRingHom (ambientGenericEquiv O π R₀ R M₀ G Chart I i).symm.toBialgHom)
+      (Ideal.map (closureInput O π hπ R₀ R M₀ G Chart I i).toPiGeneric.toRingHom
         (schematicClosureIdeal O π hπ R₀ R M₀ G Chart I i)) = _
     rw [closureInput_genericFibre O π hπ R₀ R M₀ G Chart I i]
     rw [genericIdeal_toIdeal O π R₀ R M₀ G Chart I i]
     change Ideal.map
-      (ambientGenericEquiv O π R₀ R M₀ G Chart I i).symm.toAlgEquiv.toAlgHom
+      (RingHomClass.toRingHom (ambientGenericEquiv O π R₀ R M₀ G Chart I i).symm.toAlgEquiv.toAlgHom)
       (Ideal.map
-        (ambientGenericEquiv O π R₀ R M₀ G Chart I i).toAlgEquiv.toAlgHom
+        (RingHomClass.toRingHom (ambientGenericEquiv O π R₀ R M₀ G Chart I i).toAlgEquiv.toAlgHom)
         (ComponentGenericGroup O π R₀ R M₀ Chart I G.toSourceData i).ideal.toIdeal) = _
     simpa using! Ideal.map_of_equiv
       (I := (ComponentGenericGroup O π R₀ R M₀ Chart I

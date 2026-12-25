@@ -1,6 +1,8 @@
 import RequestProject.Conditional.VasiuAE3ActualSourceData
 import RequestProject.Conditional.AE3PiSchematicClosure
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # Connecting the corrected AE.3 source package to π-localized closure
 
@@ -65,7 +67,7 @@ noncomputable def schematicClosureIdeal : Ideal D.AmbientGroup.Coord :=
 /-- The constructed closure has exactly the prescribed π-localized generic
 fibre. -/
 theorem schematicClosure_genericFibre :
-    Ideal.map S.closureInput.toPiGeneric S.schematicClosureIdeal
+    Ideal.map (RingHomClass.toRingHom S.closureInput.toPiGeneric) S.schematicClosureIdeal
       = S.genericIdeal.toIdeal :=
   S.closureInput.map_contractedIdeal_eq
 
@@ -119,7 +121,7 @@ noncomputable def flatClosureGroup (h : S.HasFlatClosure) :
 fibre. -/
 theorem flatClosure_unique (I' : Ideal D.AmbientGroup.Coord)
     (hflat : Module.Flat D.R (D.AmbientGroup.Coord ⧸ I'))
-    (hgen : Ideal.map S.closureInput.toPiGeneric I' = S.genericIdeal.toIdeal) :
+    (hgen : Ideal.map (RingHomClass.toRingHom S.closureInput.toPiGeneric) I' = S.genericIdeal.toIdeal) :
     I' = S.schematicClosureIdeal := by
   exact PiFlatClosureGroupData.unique_of_same_generic_fibre
     (D := S.closureInput) I' hflat hgen

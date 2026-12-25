@@ -26,7 +26,7 @@ theorem splitY_coeff (n : ℤ) : splitY.coeff n =
   change (AddMonoidAlgebra.single (1 : ℤ) (-Complex.I / 2) -
     AddMonoidAlgebra.single 0 (-Complex.I / 2) : L).coeff n = _
   simp only [AddMonoidAlgebra.coeff_sub, AddMonoidAlgebra.coeff_single, Finsupp.sub_apply,
-    Finsupp.single_apply, eq_comm (a := (0 : ℤ))]
+    Finsupp.single_apply, eq_comm (a := n) (b := (1 : ℤ))]
 
 theorem splitX_coeff (n : ℤ) : splitX.coeff n =
     (if 1 = n then (1 / 2 : ℂ) else 0) +
@@ -35,7 +35,7 @@ theorem splitX_coeff (n : ℤ) : splitX.coeff n =
   change (AddMonoidAlgebra.single (1 : ℤ) (1 / 2 : ℂ) +
     AddMonoidAlgebra.single 0 (1 / 2 : ℂ) : L).coeff n = _
   simp only [AddMonoidAlgebra.coeff_add, AddMonoidAlgebra.coeff_single, Finsupp.add_apply,
-    Finsupp.single_apply, eq_comm (a := (0 : ℤ))]
+    Finsupp.single_apply, eq_comm (a := n) (b := (1 : ℤ))]
 
 theorem splitY_coeff_one : splitY.coeff 1 = -Complex.I / 2 := by
   rw [splitY_coeff]
