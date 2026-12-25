@@ -18,6 +18,8 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Basic
 import Mathlib.Tactic.Convert
 import Lean.Elab.Tactic.Omega
 
+set_option backward.isDefEq.respectTransparency false
+
 
 set_option autoImplicit false
 
@@ -248,9 +250,9 @@ theorem isSmoothAt_of_relations (g : B →ₐ[R] A) (hg : Function.Surjective g)
   set J₀ : Ideal B := Ideal.span (Set.range z) with hJ₀
   have hJ₀le : ∀ b ∈ J₀, g b = 0 := by
     intro b hb
-    rw [← RingHom.mem_ker]
+    change b ∈ RingHom.ker g.toRingHom
     revert b hb
-    change J₀ ≤ RingHom.ker g
+    change J₀ ≤ RingHom.ker g.toRingHom
     rw [hJ₀, Ideal.span_le]
     rintro _ ⟨i, rfl⟩
     exact hz i
@@ -285,9 +287,9 @@ theorem isSmoothAt_of_relations (g : B →ₐ[R] A) (hg : Function.Surjective g)
   have hχker : RingHom.ker χ = J₀.map (algebraMap B (Localization.AtPrime 𝔓)) := by
     rw [hχ, ker_localRingHom (Ideal.Quotient.mk J₀) Ideal.Quotient.mk_surjective 𝔓C 𝔓 h𝔓',
       Ideal.mk_ker]
-  have hφ'ker : RingHom.ker φ' = (RingHom.ker π).map (algebraMap (B ⧸ J₀) (Localization.AtPrime 𝔓C)) :=
+  have hφ'ker : RingHom.ker φ' = (RingHom.ker π.toRingHom).map (algebraMap (B ⧸ J₀) (Localization.AtPrime 𝔓C)) :=
     ker_localRingHom π.toRingHom hπsurj p 𝔓C rfl
-  have hφqker : RingHom.ker φq = (RingHom.ker π).map (algebraMap (B ⧸ J₀) (Localization.AtPrime 𝔮C)) :=
+  have hφqker : RingHom.ker φq = (RingHom.ker π.toRingHom).map (algebraMap (B ⧸ J₀) (Localization.AtPrime 𝔮C)) :=
     ker_localRingHom π.toRingHom hπsurj q 𝔮C rfl
   have hφ'χ : φ'.comp χ = φ := by
     refine IsLocalization.ringHom_ext 𝔓.primeCompl (RingHom.ext fun b => ?_)
