@@ -118,6 +118,7 @@ lemma splitGens_ker (P : Algebra.Generators K S (σ ⊕ τ))
     show aeval (R := MvPolynomial τ K) (fun s : σ => P.val (Sum.inl s))
       (sumAlgEquiv K σ τ p) = 0 ↔ _
     rw [key]
+    rfl
   rw [← hcomap, Ideal.map_comap_of_surjective _ hsurj]
 
 /-- The presentation of `S` over `K[τ]` obtained by splitting off the

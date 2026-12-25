@@ -242,7 +242,7 @@ theorem IsLattice.finrank_eq
   -- Mathlib Dec 2026: a spanning lattice is now `Submodule.IsFullLattice`.
   letI : Submodule.IsFullLattice ℚ L :=
     { toIsLattice := Submodule.IsLattice.of_fg ℚ hL.fg, span_eq_top := hL.spans }
-  exact Submodule.IsFullLattice.finrank_eq (K := ℚ) (M := L)
+  exact Submodule.IsFullLattice.finrank_eq ℚ L
 
 /-- **Condition (1) of Vasiu §5.8.3**: `ψ` induces a *perfect* form
 `L ⊗ L → ℤ_(p)`.
@@ -399,8 +399,10 @@ theorem InducesPerfectFormOn.prod {S₁ S₂ : SymplecticSpaceContext.{u} p hp}
   obtain ⟨b₂, hb₂, hv₂⟩ := h₂
   refine ⟨_, (hb₁.directSum hb₂).congr (prodSubmoduleEquiv L₁ L₂), ?_⟩
   intro x y
-  simp only [LinearMap.compl₁₂_apply, LinearEquiv.coe_coe, directSumAlternatingForm_apply,
-    map_add, hv₁, hv₂]
+  change algebraMap (IntLocalizedAt p hp) ℚ
+      (b₁ (prodSubmoduleEquiv L₁ L₂ x).1 (prodSubmoduleEquiv L₁ L₂ y).1 +
+        b₂ (prodSubmoduleEquiv L₁ L₂ x).2 (prodSubmoduleEquiv L₁ L₂ y).2) = _
+  rw [map_add, hv₁, hv₂]
   rfl
 
 end SymplecticSpaceContext
@@ -501,6 +503,7 @@ def segre (E₁ : SymplecticEmbeddingContext.{u} p hp G₁)
         apply LinearMap.ext
         intro z
         simp [segreAut]
+        rfl
       map_mul' := by
         intro a b
         apply Subtype.ext

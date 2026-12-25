@@ -33,7 +33,7 @@ theorem IsCodimensionZeroComponentIdeal.isRadical {I : Ideal R}
   rw [sInf_eq_iInf']
   apply Ideal.isRadical_iInf
   intro p
-  exact (Ideal.minimalPrimes_isPrime (hS p.2)).isRadical
+  exact (Ideal.IsMinimalPrime.isPrime (hS p.2)).isRadical
 
 /-- The quotient by an intersection of minimal primes is reduced. -/
 theorem IsCodimensionZeroComponentIdeal.isReduced_quotient {I : Ideal R}
@@ -56,7 +56,7 @@ theorem IsCodimensionZeroComponentIdeal.quotient_mk_mem_nonZeroDivisors
   rw [hIS, Ideal.mem_sInf] at ha ⊢
   intro p hp
   have hpmin : p ∈ minimalPrimes R := hS hp
-  have hprime : p.IsPrime := Ideal.minimalPrimes_isPrime hpmin
+  have hprime : p.IsPrime := Ideal.IsMinimalPrime.isPrime hpmin
   have hr_not_mem : r ∉ p := by
     intro hrp
     exact Set.disjoint_left.mp

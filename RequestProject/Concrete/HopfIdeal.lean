@@ -326,7 +326,7 @@ instance : Bot (HopfIdeal k A) where
 ordinary ideal.  Geometrically this is the ideal of the identity section. -/
 def augmentationIdeal (k : Type u) (A : Type v) [CommRing k] [CommRing A] [HopfAlgebra k A] :
     Ideal A :=
-  RingHom.ker (Bialgebra.counitAlgHom k A)
+  RingHom.ker (Bialgebra.counitAlgHom k A).toRingHom
 
 @[simp]
 theorem mem_augmentationIdeal {a : A} :
@@ -381,7 +381,8 @@ noncomputable def kerOfSurjective {B : Type w} [CommRing B] [HopfAlgebra k B]
               (TensorProduct.map e.toLinearMap e.toLinearMap z) = z := by
         induction z using TensorProduct.induction_on with
         | zero => rw [map_zero, map_zero]
-        | tmul a b => simp
+        | tmul a b =>
+          simp only [TensorProduct.map_tmul, AlgEquiv.toLinearMap_apply, AlgEquiv.symm_apply_apply]
         | add a b ha hb =>
           simp only [map_add]
           rw [ha, hb]
@@ -578,42 +579,47 @@ subgroup cut out by `I`; taking `I` to be the augmentation ideal produces the
 kernel of a morphism of affine groups. -/
 noncomputable def map {B : Type w} [CommRing B] [HopfAlgebra k B]
     (f : B →ₐc[k] A) (I : HopfIdeal k B) : HopfIdeal k A where
-  toIdeal := Ideal.map f I.toIdeal
+  toIdeal := Ideal.map (f : B →+* A) I.toIdeal
   comul_mem := by
-    have h : Ideal.map f I.toIdeal ≤ comulPreimageIdeal k (Ideal.map f I.toIdeal) := by
+    have h : Ideal.map (f : B →+* A) I.toIdeal ≤ comulPreimageIdeal k (Ideal.map (f : B →+* A) I.toIdeal) := by
       refine Ideal.map_le_iff_le_comap.mpr ?_
       intro b hb
       have hcm := LinearMap.congr_fun (CoalgHomClass.map_comp_comul (R := k) f) b
       simp only [LinearMap.comp_apply, LinearMap.coe_coe] at hcm
       simp only [Ideal.mem_comap, mem_comulPreimageIdeal]
+      change Coalgebra.comul (R := k) (f b) ∈ _
       rw [← hcm]
       exact map_map_mem_idealTensorSum _
         (fun x hx => Ideal.mem_map_of_mem _ hx) (I.comul_mem b hb)
     exact fun a ha => h ha
   counit_zero := by
-    have h : Ideal.map f I.toIdeal ≤ augmentationIdeal k A := by
+    have h : Ideal.map (f : B →+* A) I.toIdeal ≤ augmentationIdeal k A := by
       refine Ideal.map_le_iff_le_comap.mpr ?_
       intro b hb
       have hc : Coalgebra.counit (R := k) (f b) = Coalgebra.counit (R := k) b :=
         LinearMap.congr_fun (CoalgHomClass.counit_comp (R := k) f) b
-      simp only [Ideal.mem_comap, mem_augmentationIdeal, hc]
+      simp only [Ideal.mem_comap, mem_augmentationIdeal]
+      change Coalgebra.counit (R := k) (f b) = 0
+      rw [hc]
       exact I.counit_zero b hb
     exact fun a ha => h ha
   antipode_mem := by
-    have h : Ideal.map f I.toIdeal
-        ≤ Ideal.comap (AffineGroupPoints.antipodeAlgHom k A) (Ideal.map f I.toIdeal) := by
+    have h : Ideal.map (f : B →+* A) I.toIdeal
+        ≤ Ideal.comap (AffineGroupPoints.antipodeAlgHom k A) (Ideal.map (f : B →+* A) I.toIdeal) := by
       refine Ideal.map_le_iff_le_comap.mpr ?_
       intro b hb
       have hS : HopfAlgebra.antipode k (f b) = f (HopfAlgebra.antipode k b) := by
         simpa using! (LinearMap.congr_fun (bialgHom_comp_antipode (R := k) f) b).symm
-      simp only [Ideal.mem_comap, Ideal.mem_comap, AffineGroupPoints.antipodeAlgHom_apply, hS]
-      exact Ideal.mem_map_of_mem _ (I.antipode_mem b hb)
+      simp only [Ideal.mem_comap]
+      change AffineGroupPoints.antipodeAlgHom k A (f b) ∈ _
+      rw [AffineGroupPoints.antipodeAlgHom_apply, hS]
+      exact Ideal.mem_map_of_mem (f : B →+* A) (I.antipode_mem b hb)
     exact fun a ha => h ha
 
 @[simp]
 theorem map_toIdeal {B : Type w} [CommRing B] [HopfAlgebra k B]
     (f : B →ₐc[k] A) (I : HopfIdeal k B) :
-    (I.map f).toIdeal = Ideal.map f I.toIdeal := rfl
+    (I.map f).toIdeal = Ideal.map (f : B →+* A) I.toIdeal := rfl
 
 theorem mem_map_of_mem {B : Type w} [CommRing B] [HopfAlgebra k B]
     (f : B →ₐc[k] A) (I : HopfIdeal k B) {b : B} (hb : b ∈ I.toIdeal) :
@@ -855,6 +861,11 @@ noncomputable def quotientHopfAlgebra : HopfAlgebra k (A ⧸ I.toIdeal) :=
 noncomputable instance instHopfAlgebraQuotient : HopfAlgebra k (A ⧸ I.toIdeal) :=
   I.quotientHopfAlgebra
 
+/-- The coalgebra structure of the quotient, stated for the quotient's own `k`-module structure
+(Mathlib v4.37: the bialgebra's module structure is no longer found at instance transparency). -/
+noncomputable instance instCoalgebraQuotient : Coalgebra k (A ⧸ I.toIdeal) :=
+  I.quotientBialgebra.toCoalgebra
+
 @[simp]
 theorem comul_mk (a : A) :
     Coalgebra.comul (R := k) (I.mkAlgHom a)
@@ -941,8 +952,8 @@ noncomputable def quotientKerOfSurjectiveBialgEquiv {B : Type w} [CommRing B]
     change (f : A →ₐ[k] B) (a - b) = 0
     have hag : g (K.mkAlgHom a) = f a := by rfl
     have hbg : g (K.mkAlgHom b) = f b := by rfl
-    rw [hag, hbg] at hxy
-    simpa [map_sub, sub_eq_zero] using! hxy
+    have h2 : f a = f b := hag.symm.trans (hxy.trans hbg)
+    simpa [map_sub, sub_eq_zero] using! h2
   · intro b
     obtain ⟨a, rfl⟩ := hf b
     exact ⟨K.mkAlgHom a, by rfl⟩
@@ -1075,8 +1086,10 @@ theorem augmentationIdeal_multiplicativeGroup_ne_bot (k : Type u) [CommRing k] [
     rw [map_sub]
     erw [LaurentPolynomial.counit_T]
     simp
-  rw [h, Ideal.mem_bot, sub_eq_zero] at hmem
-  exact multiplicativeGroup_coord_nontrivial k hmem
+  have hmem' : (LaurentPolynomial.T 1 - 1 : (multiplicativeGroup k).Coord) ∈
+      (⊥ : Ideal (multiplicativeGroup k).Coord) := h ▸ hmem
+  rw [Ideal.mem_bot] at hmem'
+  exact multiplicativeGroup_coord_nontrivial k (sub_eq_zero.mp hmem')
 
 end AffineGroupHopf
 

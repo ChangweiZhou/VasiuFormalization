@@ -337,7 +337,8 @@ theorem ker_E_pow (D : BasedSl2StringData R M) (r : Fin D.dimension) :
               have hval : x.val + (D.dimension - r.val) = i.val + (D.dimension - r.val) := by
                 have := congr_arg Fin.val heq
                 simp at this
-                exact this
+                have hjv : (j : ℕ) = i.val + (D.dimension - r.val) := rfl
+                omega
               exact absurd (Fin.ext (by omega)) hxi
           · -- x.val + k ≥ dimension, E^k(basis x) = 0
             push_neg at h
@@ -476,7 +477,7 @@ theorem ker_F_pow (D : BasedSl2StringData R M) (r : Fin D.dimension) :
                   have hi' : i.val = (r.val + 1) + (i.val - (r.val + 1)) := (Nat.add_sub_of_le hi_ge).symm
                   rw [hx', hi', hval']
                 exact hxi (Fin.ext hx_eq_i)
-              rw [if_neg hneq, mul_zero]
+              rw [if_neg (Ne.symm hneq), mul_zero]
               have hcond : ¬(x.val ≥ r.val + 1 ∧ x = i) := fun ⟨_, hxeq⟩ => hxi hxeq
               rw [if_neg hcond]
           · -- r.val + 1 > x.val, F^(r.val + 1)(basis x) = 0

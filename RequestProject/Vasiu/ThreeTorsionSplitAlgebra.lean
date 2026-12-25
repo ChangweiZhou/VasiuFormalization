@@ -434,16 +434,22 @@ def evalPt (i : Fin 4 × Bool) : D.Alg →+* R :=
 
 @[simp] theorem evalPt_xgen (i : Fin 4 × Bool) :
     D.evalPt i D.xgen = D.xs i.1 := by
-  simp [evalPt, xgen]
+  unfold evalPt xgen
+  erw [Ideal.Quotient.lift_mk]
+  simp
 
 @[simp] theorem evalPt_ygen (i : Fin 4 × Bool) :
     D.evalPt i D.ygen = D.ys i.1 i.2 := by
-  simp [evalPt, ygen]
+  unfold evalPt ygen
+  erw [Ideal.Quotient.lift_mk]
+  simp
 
 @[simp] theorem evalPt_am (i : Fin 4 × Bool) (r : R) :
     D.evalPt i (D.am r) = r := by
   show D.evalPt i (Ideal.Quotient.mk D.torsionIdeal (C r)) = r
-  simp only [evalPt, Ideal.Quotient.lift_mk, eval₂Hom_C, RingHom.id_apply]
+  unfold evalPt
+  erw [Ideal.Quotient.lift_mk]
+  simp only [eval₂Hom_C, RingHom.id_apply]
 
 @[simp] theorem evalPt_gg (i : Fin 4 × Bool) (j : Fin 4) :
     D.evalPt i (D.gg j) = D.xs i.1 - D.xs j := by
@@ -508,7 +514,7 @@ theorem evalPt_idem (i j : Fin 4 × Bool) :
 /-! ## The splitting isomorphism -/
 
 /-- Evaluation at the eight sections, as a single ring homomorphism. -/
-def Phi : D.Alg →+* (Fin 4 × Bool → R) := Pi.ringHom fun i => D.evalPt i
+def Phi : D.Alg →+* (Fin 4 × Bool → R) := RingHom.pi fun i => D.evalPt i
 
 @[simp] theorem Phi_apply (z : D.Alg) (i : Fin 4 × Bool) :
     D.Phi z i = D.evalPt i z := rfl
