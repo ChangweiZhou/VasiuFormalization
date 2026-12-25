@@ -5,9 +5,10 @@ import TauCeti.Geometry.Shimura.ShimuraData.SpecialPair
 
 /-! # Bridge to TauCeti
 
-This is the only file of `RequestProject` that imports `TauCeti` (TauCetiProject/TauCeti at its tag
-`v4.37.0`, commit `8da081f38942c3b2b4930ac863f772106d6ef9d8`, built on the same Mathlib). It imports
-single files, never the whole library. Consumers import this file, not TauCeti.
+Only the files `RequestProject/Bridge/TauCeti*.lean` import `TauCeti` (TauCetiProject/TauCeti at its
+tag `v4.37.0`, commit `8da081f38942c3b2b4930ac863f772106d6ef9d8`, built on the same Mathlib). They
+import single files, never the whole library; see `docs/TAUCETI_DEPENDENCY.md`. This file is the
+check that the inputs of roadmap steps 2–4 are present with standard axioms.
 
 What it makes available for the roadmap `docs/VASIU_ROADMAP_20261225.md`:
 
@@ -19,7 +20,7 @@ What it makes available for the roadmap `docs/VASIU_ROADMAP_20261225.md`:
   (`TauCeti.Shimura.PureDatum`, `PureDatum.SpecialPair`);
 * step 4: the global Artin map (`TauCeti.ClassFieldTheory.ideleClassArtinMap_surjective`).
 
-No comparison with this project's own level-three scheme is claimed here; that is step 2.
+The comparison with this project's own level-three scheme is in `Bridge/TauCetiLevelThree*.lean`.
 -/
 
 universe u

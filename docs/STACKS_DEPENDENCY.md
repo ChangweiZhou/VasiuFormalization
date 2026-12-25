@@ -2,8 +2,8 @@
 
 Since the 2026-12 upgrade the project depends on
 [AxiomMath/Stacks](https://github.com/AxiomMath/Stacks), pinned in `lakefile.toml` at
-`0fda22615cc667db43a1f335ab21abba659c976e` (the revision built against Mathlib `6b934b0`,
-2026-12-02). The project's own Mathlib pin is that same `6b934b0`; Stacks adds no second copy.
+`d759079eeb1f37f8ae49e7c725b6b6838ac64a9e` (the revision built against Mathlib `b19a33d`, tag
+`v4.37.0`; until 2026-12-25 it was `0fda226`). The project's own Mathlib pin is that same `b19a33d`; Stacks adds no second copy.
 
 ## Rules
 

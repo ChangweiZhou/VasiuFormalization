@@ -8,8 +8,9 @@ import RequestProject.Conditional.Va3NormalFlatClopenExtensionFromInputs
 
 /-! # Bridge to the Stacks Project formalization
 
-This is the only file of `RequestProject` that imports `Stacks` (AxiomMath/Stacks at
-`0fda22615cc667db43a1f335ab21abba659c976e`, built on the same Mathlib). It imports single files,
+With `Bridge/StacksSmoothNormal.lean` this is the only file of `RequestProject` that imports
+`Stacks` (AxiomMath/Stacks at `d759079eeb1f37f8ae49e7c725b6b6838ac64a9e`, built on the same
+Mathlib). It imports single files,
 never a whole library or folder, so the rest of the project depends on as little of Stacks as
 possible. Results that this project carried as named hypotheses, and that Stacks proves, are
 proved here from the Stacks statements; consumers can switch to them one at a time.

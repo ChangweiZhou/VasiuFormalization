@@ -1,7 +1,8 @@
 # Closed by the Stacks and Mathlib bridges (2026-12-24, Dec 2 Mathlib upgrade)
 
-The project now builds on Mathlib `6b934b0` (2026-12-02) with AxiomMath/Stacks at `0fda226`
-as a dependency. Only `RequestProject/Bridge/Stacks.lean` imports Stacks.
+The project now builds on Mathlib `b19a33d` (tag `v4.37.0`) with AxiomMath/Stacks at `d759079` and
+TauCetiProject/TauCeti at `8da081f` (tag `v4.37.0`) as dependencies. Only the files in
+`RequestProject/Bridge/` import them.
 
 * **Effectivity of fpqc descent for affine morphisms over an arbitrary base** (Stacks 0245) and
   **descent of affineness** (Stacks 02L5), listed below as "the single general obstruction to
