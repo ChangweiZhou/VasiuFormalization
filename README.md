@@ -44,6 +44,7 @@ This does not establish a fatal flaw in the main theorem.
 ## Current documents
 
 - [Current frontier](CURRENT_FRONTIER.md)
+- [Step-by-step program from M1 to Target M, 2026-12-25](docs/VASIU_ROADMAP_20261225.md) (in Chinese; notes and evidence in [docs/upgrade-and-roadmap-2026-12](docs/upgrade-and-roadmap-2026-12))
 - [Authoritative roadmap](docs/VASIU_FULL_FORMALIZATION_ROADMAP.md)
 - [Actual application boundary](docs/SOURCE_FAITHFUL_ACTUAL_BOUNDARY.md)
 - [Continuation state](TASK_STATE.md)
