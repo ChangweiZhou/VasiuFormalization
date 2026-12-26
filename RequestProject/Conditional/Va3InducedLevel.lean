@@ -167,3 +167,18 @@ theorem inducedLevel_proj_surjective (K₁ : Subgroup Γ₁) (K₂ : Subgroup Γ
 
 end VasiuICM.FiniteLevel.InducedQuotient
 
+
+namespace VasiuICM.FiniteLevel.InducedQuotient
+
+open AlgebraicGeometry CategoryTheory
+
+/-- Non-vacuity of `IsGood`: for the identity of `Γ` and any `ρ`-stable piece, every level is good
+for itself (through the stabiliser form). -/
+theorem isGood_id {Γ : Type*} [Group Γ] {S M : Scheme} {f : M ⟶ S} (ρ : HeckeAction Γ f)
+    (U : M.Opens)
+    (hU : ∀ γ ∈ (MonoidHom.id Γ).range, ∀ x ∈ (U : Set M), (ρ γ).toHom.base x ∈ (U : Set M))
+    (K : Subgroup Γ) : IsGood ρ (MonoidHom.id Γ) U hU K K :=
+  IsStabilizerGood.isGood ρ (MonoidHom.id Γ) U hU
+    ⟨by simp, fun k hk _ _ _ => ⟨k, hk, rfl⟩⟩
+
+end VasiuICM.FiniteLevel.InducedQuotient
