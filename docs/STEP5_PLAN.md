@@ -824,3 +824,11 @@ input, so it stays after (1) and (2).
   Sh_{K₁}(G₁) → V(K₂)_η is an iso; take limits (P₁.isLimit on one side, isLimitOfLevels of M' on the other).
   The older clopen version (Conditional/Va3InducedFullModel.inducedFullModel, generic := genericFibre,
   genericIso := Iso.refl) has the same gap: it never identified U_η with Sh(G₁)/H_{1,p} inside the theorem.
+- 17:45 UTC done: Foundations/GenericClopenIdempotent.isClopen_closure_of_piNormal (π-normal + torsion-free +
+  generic part dense on affines: closure of a clopen piece of D(π) is clopen and meets D(π) in it; proof by
+  idempotents of Γ(V)[1/π]). This works at EVERY level of a full model with finite transitions (OPEN-7 gives
+  π-normality and reducedness at all levels), so levels for all K₁ can be V(K₂) at a generically admissible K₂
+  (remark3215 at K₁, as hdata_of_towers already assumes for every K₁); invQuot is not needed. Va3/ClosedPieceFamily:
+  Vset/Wset, Wset_mono, Wset_translate (Hecke), directed_W, stable_W (given cofinal admissible levels).
+  Next: (B1) the model M' := inter (W D R) with interAction; (B2) at each admissible K₂ with K₁ = φ⁻¹K₂,
+  q : M' → V(K₂) is geometric (G1-G5 as before, G6 via the generic identification OPEN-9 and π-normality).
