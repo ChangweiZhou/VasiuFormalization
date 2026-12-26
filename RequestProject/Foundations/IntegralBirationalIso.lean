@@ -420,3 +420,32 @@ theorem closed_away_of_localizations {A : Type*} [CommRing A] (s : A)
   exact (m.primeCompl.mul_mem hu t.2) (hIm hut)
 
 end VasiuICM.IntegralBirational
+
+/-! ## The image of `A` is the invariants of `B`
+
+`A → B` injective and integral, `B` without `π`-torsion, `A` integrally closed in `A[1/π]`,
+a group `G` acting on `B` by ring automorphisms fixing the image of `A`. If every invariant
+element becomes, after multiplication by a power of `π`, an element of `A` (the generic Galois
+property), then the image of `A` is exactly the invariants.
+-/
+
+namespace VasiuICM.IntegralBirational
+
+theorem range_eq_invariants {A B : Type*} [CommRing A] [CommRing B] [Algebra A B]
+    [Algebra.IsIntegral A B] {G : Type*} [Monoid G] [MulSemiringAction G B] (π : A)
+    (hinj : Function.Injective (algebraMap A B))
+    (htors : ∀ (n : ℕ) (b : B), algebraMap A B π ^ n * b = 0 → b = 0)
+    (hclosed : ∀ x : Localization.Away π, IsIntegral A x → ∃ a : A, algebraMap A _ a = x)
+    (hfix : ∀ (g : G) (a : A), g • algebraMap A B a = algebraMap A B a)
+    (hgen : ∀ b : B, (∀ g : G, g • b = b) →
+      ∃ (m : ℕ) (a : A), algebraMap A B π ^ m * b = algebraMap A B a) :
+    Set.range (algebraMap A B) = {b | ∀ g : G, g • b = b} := by
+  ext b
+  constructor
+  · rintro ⟨a, rfl⟩ g
+    exact hfix g a
+  · intro hb
+    obtain ⟨m, a, hab⟩ := hgen b hb
+    exact mem_range_of_pow_mul_mem π hinj htors hclosed b m a hab
+
+end VasiuICM.IntegralBirational
