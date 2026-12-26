@@ -92,16 +92,17 @@ theorem proj_invariant (K : CompactOpenSubgroup Γ) (k : K.toSubgroup) :
     σL C K k ≫ (C.levels K).proj = (C.levels K).proj :=
   (C.levels K).isQuotient.invariant k.1 k.2
 
-include hfin in
-/-- **Open stabilisers** of sections of `M` over preimages of affine opens of any level. -/
-theorem proj_isOpen_stab (K : CompactOpenSubgroup Γ) (W : (C.levels K).Q.Opens)
+/-- **Open stabilisers** of sections of `M` over preimages of affine opens of any level, when the
+transitions are affine. -/
+theorem proj_isOpen_stab
+    (hA : ∀ ⦃H H' : CompactOpenSubgroup Γ⦄ (h : H.toSubgroup ≤ H'.toSubgroup),
+      IsAffineHom (C.levels.transition h)) (K : CompactOpenSubgroup Γ) (W : (C.levels K).Q.Opens)
     (hW : IsAffineOpen W) (b : Γ(C.model, (C.levels K).proj ⁻¹ᵁ W)) :
     IsOpen {k : K.toSubgroup | secMap (σL C K)
       (C.levels K).proj (proj_invariant C K) k W b = b} := by
   haveI : ∀ {i j : LevelsBelow K} (h : i ⟶ j),
       IsAffineHom ((belowLevelDiagram C.levels K).map h) := fun {i j} h => by
-    have := hfin (H := i.1) (H' := j.1) (leOfHom h)
-    show IsAffineHom (C.levels.transition (leOfHom h)); infer_instance
+    exact hA (H := i.1) (H' := j.1) (leOfHom h)
   let B : C.model.Opens := (C.levels K).proj ⁻¹ᵁ W
   obtain ⟨j, hji, hfix⟩ := exists_level_fixing_section (D := C.levels) (H₀ := K)
     C.isLimitOfLevels ⟨K, le_rfl⟩ W hW (B.topIso.inv b)
@@ -122,15 +123,16 @@ theorem proj_isOpen_stab (K : CompactOpenSubgroup Γ) (W : (C.levels K).Q.Opens)
       (σL_mul C K) W b := fun k hk => hfixB k.1 hk _
   exact Subgroup.isOpen_mono hNS hN
 
-include hfin in
-theorem proj_finite_orbits (K : CompactOpenSubgroup Γ) (W : (C.levels K).Q.Opens)
+theorem proj_finite_orbits
+    (hA : ∀ ⦃H H' : CompactOpenSubgroup Γ⦄ (h : H.toSubgroup ≤ H'.toSubgroup),
+      IsAffineHom (C.levels.transition h)) (K : CompactOpenSubgroup Γ) (W : (C.levels K).Q.Opens)
     (hW : IsAffineOpen W) (b : Γ(C.model, (C.levels K).proj ⁻¹ᵁ W)) :
     (Set.range fun k => secMap (σL C K)
       (C.levels K).proj (proj_invariant C K) k W b).Finite := by
   have : CompactSpace K.toSubgroup := isCompact_iff_compactSpace.1 K.isCompact'
   exact FiberOrbit.finite_range_secMap _ _ (proj_invariant C K)
     (σL_one C K) (σL_mul C K) W b
-    (proj_isOpen_stab C hfin K W hW b)
+    (proj_isOpen_stab C hA K W hW b)
 
 include hfin in
 /-- **Every level of a full model with finite transitions is regular** (OPEN-7). For a compact
@@ -154,7 +156,8 @@ theorem levelRegular_of_finite (K : CompactOpenSubgroup Γ) : LevelRegular C K :
   have hcat : ∀ {T' : Scheme.{0}} (g : C.model ⟶ T'), (∀ i, σL C K i ≫ g = g) →
       ∃! h : (C.levels K).Q ⟶ T', p ≫ h = g := fun g hg =>
     (C.levels K).isQuotient.universal g (fun γ hγ => hg ⟨γ, hγ⟩)
-  have horb := fun U hU b => proj_finite_orbits C hfin K U hU b
+  have horb := fun U hU b => proj_finite_orbits C (fun _ _ h => have := hfin h; inferInstance)
+    K U hU b
   have hinjp : ∀ W, IsAffineOpen W → Function.Injective (p.app W) := fun W hW =>
     InvariantQuotientScheme.app_injective_of_isQuotient p (σL C K) (proj_invariant C K) horb
       hcat W hW
