@@ -180,7 +180,7 @@ theorem coordinate_algHom_ext (f g : CoordinateRing A →ₐ[A] L)
     refine RingHom.ext fun x => ?_
     obtain ⟨y, rfl⟩ := Ideal.Quotient.mk_surjective (I := levelIdeal A) x
     exact key y
-  exact AlgHom.coe_ringHom_injective
+  exact AlgHom.toRingHom_injective
     (IsLocalization.ringHom_ext (Submonoid.powers (denominatorBase A)) hring)
 
 end Ext

@@ -169,7 +169,7 @@ private lemma weierstrassP_translate_eventuallyEq (L : PeriodPair) {a t : ℂ}
   have hinner : AnalyticAt ℂ (fun z : ℂ => z + t) a := analyticAt_id.add analyticAt_const
   have hanalytic : AnalyticAt ℂ (fun z => ℘[L] (z + t) - ℘[L] z) a := by
     have hA : AnalyticAt ℂ (fun z : ℂ => ℘[L] (z + t)) a :=
-      (L.analyticOnNhd_weierstrassP _ hat).comp_of_eq' hinner rfl
+      (L.analyticOnNhd_weierstrassP _ hat).comp_of_eq hinner rfl
     exact hA.sub (L.analyticOnNhd_weierstrassP _ ha)
   rcases hanalytic.eventually_eq_zero_or_eventually_ne_zero with hz | hz
   · exact hz
@@ -231,7 +231,7 @@ theorem weierstrassP_translation_period (L : PeriodPair) {a t : ℂ}
     intro z hz
     have hinner : AnalyticAt ℂ (fun z : ℂ => z + t) z := analyticAt_id.add analyticAt_const
     have hA : AnalyticAt ℂ (fun z : ℂ => ℘[L] (z + t)) z :=
-      (L.analyticOnNhd_weierstrassP _ hz.2).comp_of_eq' hinner rfl
+      (L.analyticOnNhd_weierstrassP _ hz.2).comp_of_eq hinner rfl
     exact hA.sub (L.analyticOnNhd_weierstrassP _ hz.1)
   have hlocal : (fun z => ℘[L] (z + t) - ℘[L] z) =ᶠ[𝓝 a] 0 := by
     filter_upwards [weierstrassP_translate_eventuallyEq L ha hat h0 h1] with z hz
@@ -262,7 +262,7 @@ theorem weierstrassP_translation_period (L : PeriodPair) {a t : ℂ}
     meromorphicOrderAt_congr (by filter_upwards [hnear] with w hw using hw)
   have hanalytic0 : AnalyticAt ℂ (fun w : ℂ => ℘[L] (w - t)) 0 := by
     have hinner : AnalyticAt ℂ (fun w : ℂ => w - t) 0 := analyticAt_id.sub analyticAt_const
-    exact (L.analyticOnNhd_weierstrassP _ hmt).comp_of_eq' hinner (by ring)
+    exact (L.analyticOnNhd_weierstrassP _ hmt).comp_of_eq hinner (by ring)
   have hnonneg : 0 ≤ meromorphicOrderAt (fun w : ℂ => ℘[L] (w - t)) 0 :=
     AnalyticAt.meromorphicOrderAt_nonneg hanalytic0
   rw [L.order_weierstrassP 0 (Submodule.zero_mem _)] at horder

@@ -68,7 +68,7 @@ theorem coefficientDrinfeldTensorHom_ext
     {T : Type u} [CommRing T] [Algebra B T]
     (φ ψ : (B ⊗[A] K) →ₐ[B] T)
     (h : ∀ k : K, φ (1 ⊗ₜ[A] k) = ψ (1 ⊗ₜ[A] k)) : φ = ψ := by
-  apply AlgHom.coe_ringHom_injective
+  apply AlgHom.toRingHom_injective
   apply Algebra.TensorProduct.ringHom_ext
   · apply RingHom.ext
     intro b

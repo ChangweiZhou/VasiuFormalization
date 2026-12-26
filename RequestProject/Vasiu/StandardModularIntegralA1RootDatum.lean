@@ -2,6 +2,8 @@ import RequestProject.Vasiu.StandardModularIntegralA1Presentation
 import Mathlib.LinearAlgebra.RootSystem.Reduced
 import Mathlib.LinearAlgebra.Matrix.Dual
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # The standard integral `A₁` coroot inside the diagonal torus
 
@@ -261,7 +263,7 @@ theorem diagonalTorus_comp_standardCorootCocharacter :
         (GL2SplitReductive.diagonalTorus (R := R))
         (standardCorootCocharacter R) =
       StandardModularIntegralA1.coroot R := by
-  apply BialgHom.coe_algHom_injective
+  apply BialgHom.coe_toAlgHom_injective
   apply GeneralLinearCoordinate.algHom_ext_entry
   intro i j
   simp only [AffineGroupHopf.Hom.comp, BialgHom.comp_toAlgHom,

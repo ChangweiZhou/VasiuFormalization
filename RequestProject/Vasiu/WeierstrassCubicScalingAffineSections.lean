@@ -1,6 +1,8 @@
 import RequestProject.Vasiu.WeierstrassCubicScalingAffineRing
 import RequestProject.Vasiu.WeierstrassCubicAffineSectionAddition
 
+set_option backward.isDefEq.respectTransparency false
+
 /-! # Transport of actual affine sections under projective scaling -/
 
 noncomputable section
@@ -46,7 +48,7 @@ variable {A : Type u} [CommRing A] (W : WeierstrassCurve A) (u : Aˣ)
     affineAlgSection (scalingCurve W u) f ≫ projectiveScaling W u = affineAlgSection W g := by
   rw [affineAlgSection_projectiveScaling]
   have hg : f.comp (affineScalingAlgHom W u) = g := by
-    apply AlgHom.coe_ringHom_injective
+    apply AlgHom.toRingHom_injective
     apply AdjoinRoot.ringHom_ext
     · apply Polynomial.ringHom_ext
       · intro a
