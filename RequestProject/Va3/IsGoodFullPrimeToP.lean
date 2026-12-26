@@ -37,12 +37,13 @@ theorem isNormalScheme_level {K : CompactOpenSubgroup Γ} (hK : K.toSubgroup ≤
   StacksBridge.isDomain_and_isIntegrallyClosed_stalk_of_smooth_over_dvr O (C.levels K).structMor
     (C.smoothTower.smooth hK) y
 
-/-- **Regularity of one level** `M/K₂` used by the route to `IsGood`: normal, flat over `O`, finite
+/-- **Regularity of one level** `M/K₂` used by the route to `IsGood`: reduced, `π`-normal on affine
+opens for every regular `π` of `O` (what normality and flatness over `O` give), finite
 transitions below `K₂`, surjective projection. Proved below `H₀` (`levelRegular_of_le`); above `H₀`
 it holds in the paper because `M/K₂` is a finite quotient of a smooth level, and is then an input. -/
 structure LevelRegular (K₂ : CompactOpenSubgroup Γ) : Prop where
-  normal : IsNormalScheme (C.levels K₂).Q
-  flat : Flat (C.levels K₂).structMor
+  reduced : IsReduced (C.levels K₂).Q
+  piNormal : ∀ π : Γ(baseScheme O, ⊤), IsRegular π → FlatTorsion.PiNormal (C.levels K₂).structMor π
   finite : ∀ ⦃H H' : CompactOpenSubgroup Γ⦄ (h : H.toSubgroup ≤ H'.toSubgroup),
     H'.toSubgroup ≤ K₂.toSubgroup → IsFinite (C.levels.transition h)
   surj : Function.Surjective (C.levels K₂).proj
@@ -50,8 +51,11 @@ structure LevelRegular (K₂ : CompactOpenSubgroup Γ) : Prop where
 /-- Below `H₀` every level is regular in this sense. -/
 theorem levelRegular_of_le {K₂ : CompactOpenSubgroup Γ}
     (hK₂ : K₂.toSubgroup ≤ C.baseLevel.toSubgroup) : LevelRegular C K₂ where
-  normal := isNormalScheme_level C hK₂
-  flat := by haveI : Smooth (C.levels K₂).structMor := C.smoothTower.smooth hK₂; infer_instance
+  reduced := FlatTorsion.isReduced_of_isNormalScheme (isNormalScheme_level C hK₂)
+  piNormal π hπ := by
+    haveI : IsAffine (baseScheme O) := inferInstanceAs (IsAffine (Spec (CommRingCat.of O)))
+    haveI : Smooth (C.levels K₂).structMor := C.smoothTower.smooth hK₂
+    exact FlatTorsion.piNormal_of_normal_flat _ π hπ (isNormalScheme_level C hK₂)
   finite _ _ h h' := C.smoothTower.finite h (h'.trans hK₂)
   surj := ((C.levelPresentation hK₂).surjective).surj
 
@@ -84,11 +88,11 @@ theorem isGood_of_shimura (ϕ : Γ₁ →* Γ) (hϕ : Continuous ϕ) (U : C.mode
     IsGood C.action ϕ U hU K₁.toSubgroup K₂.toSubgroup := by
   haveI : IsAffine (baseScheme O) := inferInstanceAs (IsAffine (Spec (CommRingCat.of O)))
   haveI : Flat C.structureMorphism := C.core.flat
-  haveI : Flat (C.levels K₂).structMor := hreg.flat
+  haveI : IsReduced (C.levels K₂).Q := hreg.reduced
   haveI : CompactSpace K₁.toSubgroup := isCompact_iff_compactSpace.1 K₁.isCompact'
   exact isGood_fullModel_of_shimura C.levels ϕ U hU K₁.toSubgroup K₂ hK
     (isClosed_translates_model C U hUc K₂) hUc C.isLimitOfLevels
-    hreg.finite π hπ hreg.normal hreg.surj
+    hreg.finite π hπ (hreg.piNormal π hπ) hreg.surj
     (hϕ.comp continuous_subtypeVal) σ' q' hq' hinv' hX j hcomm hσ hrange hη
 
 /-- **The generic-fibre data at a pair of levels** (inputs (L6''), (L2), (L1) with Va3 3.2.15 over

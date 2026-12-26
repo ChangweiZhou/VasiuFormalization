@@ -91,8 +91,8 @@ statement (Gen), in elementwise form, with `π` pulled back to each affine open 
 theorem isGood_fullModel_of_normal (hUc : IsClosed (U : Set M)) (hlim : IsLimitOfAllLevels D)
     (hF : ∀ ⦃H H' : CompactOpenSubgroup Γ⦄ (h : H.toSubgroup ≤ H'.toSubgroup),
       H'.toSubgroup ≤ K₂.toSubgroup → IsFinite (D.transition h))
-    [IsAffine S] (π : Γ(S, ⊤)) (hπ : IsRegular π) [Flat f] [Flat (D K₂).structMor]
-    (hnorm : VasiuICM.ICMGeometry.IsNormalScheme (D K₂).Q)
+    [IsAffine S] (π : Γ(S, ⊤)) (hπ : IsRegular π) [Flat f] [IsReduced (D K₂).Q]
+    (hpn : FlatTorsion.PiNormal (D K₂).structMor π)
     (hs : Function.Surjective (D K₂).proj)
     (hϕc : Continuous (fun k : K₁ => ϕ k))
     (hGen : ∀ W : (V ρ K₂.toSubgroup (translates ρ U K₂.toSubgroup) hWc₂
@@ -109,7 +109,6 @@ theorem isGood_fullModel_of_normal (hUc : IsClosed (U : Set M)) (hlim : IsLimitO
               ⊤ W le_top π) ^ m * b =
         (qU ρ U K₂.toSubgroup hWc₂ (D K₂).isQuotient).app W a) :
     IsGood ρ ϕ U hU K₁ K₂.toSubgroup := by
-  have : IsReduced (D K₂).Q := FlatTorsion.isReduced_of_isNormalScheme hnorm
   have : IsIntegralHom (D K₂).proj := isIntegralHom_proj_of_finite_below hlim K₂ hF
   have hqI := qU_isIntegralHom ρ U K₂.toSubgroup hWc₂ (D K₂).isQuotient hUc
   set Vo := V ρ K₂.toSubgroup (translates ρ U K₂.toSubgroup) hWc₂
@@ -130,11 +129,7 @@ theorem isGood_fullModel_of_normal (hUc : IsClosed (U : Set M)) (hlim : IsLimitO
   refine isGood_fullModel D ϕ U hU K₁ K₂ hK hWc₂ hUc hlim hF hs hϕc
     (fun W => (Vo.ι ≫ (D K₂).structMor).appLE ⊤ W le_top π) (fun W hW => ?_) (fun W hW n b h => ?_)
     hGen
-  · have htors : ∀ (n : ℕ) (a : Γ((V ρ K₂.toSubgroup (translates ρ U K₂.toSubgroup) hWc₂ (translates_stable ρ U K₂.toSubgroup) (D K₂).isQuotient : Scheme), W)),
-        (Vo.ι ≫ (D K₂).structMor).appLE ⊤ W le_top π ^ n * a = 0 → a = 0 :=
-      fun n a h => FlatTorsion.eq_zero_of_pow_mul _ π hπ W hW n a h
-    exact ⟨htors, FlatTorsion.closed_away_of_isNormalScheme
-      (FlatTorsion.isNormalScheme_opens hnorm Vo) W hW _ htors⟩
+  · exact hpn.comp_openImmersion Vo.ι W hW
   · rw [hπq] at h
     exact FlatTorsion.eq_zero_of_pow_mul (U.ι ≫ f) π hπ (q ⁻¹ᵁ W)
       (IsAffineHom.isAffine_preimage W hW) n b h
@@ -148,8 +143,8 @@ the generic fibres with Shimura varieties. -/
 theorem isGood_fullModel_of_generic (hUc : IsClosed (U : Set M)) (hlim : IsLimitOfAllLevels D)
     (hF : ∀ ⦃H H' : CompactOpenSubgroup Γ⦄ (h : H.toSubgroup ≤ H'.toSubgroup),
       H'.toSubgroup ≤ K₂.toSubgroup → IsFinite (D.transition h))
-    [IsAffine S] (π : Γ(S, ⊤)) (hπ : IsRegular π) [Flat f] [Flat (D K₂).structMor]
-    (hnorm : VasiuICM.ICMGeometry.IsNormalScheme (D K₂).Q)
+    [IsAffine S] (π : Γ(S, ⊤)) (hπ : IsRegular π) [Flat f] [IsReduced (D K₂).Q]
+    (hpn : FlatTorsion.PiNormal (D K₂).structMor π)
     (hs : Function.Surjective (D K₂).proj)
     (hϕc : Continuous (fun k : K₁ => ϕ k))
     (hgen : ∀ O : (V ρ K₂.toSubgroup (translates ρ U K₂.toSubgroup) hWc₂
@@ -167,7 +162,7 @@ theorem isGood_fullModel_of_generic (hUc : IsClosed (U : Set M)) (hlim : IsLimit
     IsGood ρ ϕ U hU K₁ K₂.toSubgroup := by
   have : IsIntegralHom (D K₂).proj := isIntegralHom_proj_of_finite_below hlim K₂ hF
   have hqI := qU_isIntegralHom ρ U K₂.toSubgroup hWc₂ (D K₂).isQuotient hUc
-  exact isGood_fullModel_of_normal D ϕ U hU K₁ K₂ hK hWc₂ hUc hlim hF π hπ hnorm hs hϕc
+  exact isGood_fullModel_of_normal D ϕ U hU K₁ K₂ hK hWc₂ hUc hlim hF π hπ hpn hs hϕc
     (fun W hW b hb => GenericFibreInvariants.exists_pow_mul_of_generic _ _ _ _ π hgen W hW b hb)
 
 include hK in
@@ -184,8 +179,8 @@ direction 1, finite level). The generic input is now given by geometric data, ea
 theorem isGood_fullModel_of_shimura (hUc : IsClosed (U : Set M)) (hlim : IsLimitOfAllLevels D)
     (hF : ∀ ⦃H H' : CompactOpenSubgroup Γ⦄ (h : H.toSubgroup ≤ H'.toSubgroup),
       H'.toSubgroup ≤ K₂.toSubgroup → IsFinite (D.transition h))
-    [IsAffine S] (π : Γ(S, ⊤)) (hπ : IsRegular π) [Flat f] [Flat (D K₂).structMor]
-    (hnorm : VasiuICM.ICMGeometry.IsNormalScheme (D K₂).Q)
+    [IsAffine S] (π : Γ(S, ⊤)) (hπ : IsRegular π) [Flat f] [IsReduced (D K₂).Q]
+    (hpn : FlatTorsion.PiNormal (D K₂).structMor π)
     (hs : Function.Surjective (D K₂).proj)
     (hϕc : Continuous (fun k : K₁ => ϕ k))
     {T Z : Scheme.{0}} (σ' : K₁ → (T ⟶ T)) (q' : T ⟶ Z) (hq' : ∀ k, σ' k ≫ q' = q')
@@ -201,7 +196,7 @@ theorem isGood_fullModel_of_shimura (hUc : IsClosed (U : Set M)) (hlim : IsLimit
         (translates_stable ρ U K₂.toSubgroup) (D K₂).isQuotient).ι ≫ (D K₂).structMor) ⁻¹ᵁ
           S.basicOpen π ≤ j.opensRange) :
     IsGood ρ ϕ U hU K₁ K₂.toSubgroup :=
-  isGood_fullModel_of_generic D ϕ U hU K₁ K₂ hK hWc₂ hUc hlim hF π hπ hnorm hs hϕc
+  isGood_fullModel_of_generic D ϕ U hU K₁ K₂ hK hWc₂ hUc hlim hF π hπ hpn hs hϕc
     (fun O hO hOa b hb => GenericFibreInvariants.exists_app_of_openImmersion _ _ _ σ' q' hq' hX j
       hcomm hσ hrange hinv' O (hO.trans hη) hOa b hb)
 
