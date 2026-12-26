@@ -209,3 +209,30 @@ via TauCeti CMAction.surjective_of_isOrdinary, (v) π ∈ 𝔓 via the different
 - (ii-c) next: reduced CM action as a ring hom ι~ : O_E → End(Ẽ_k). O_E = ℤ[α₀] with N(α₀) prime to
   p; reduce ι(α₀) with exists_reduced_isogeny over K₁ = K(E[ℓ]) (unramified, ℓ ≠ p prime with
   ℓ² > deg); f(α₀) = 0 ⇒ f(ψ₀) kills E[ℓ](k̄) by point compatibility ⇒ f(ψ₀) = 0 (kernel size ≤ deg).
+- (Dec 26 ~20:30 UTC) DONE (ii-c) exists_reduced_endomorphism_compat (Bridge/PaperLibVeluIsogeny.lean,
+  commit c95987e): the reduced quadratic endomorphism satisfies the same relation and is compatible
+  on prime-to-p torsion. DONE (iii) Bridge/TauCetiCMOrdinary.lean: isOrdinary_of_quadratic_endomorphism
+  (any field of char p; ψ² − bψ + c = 0, b² − 4c < 0, X² − bX + c with distinct roots mod p ⇒ ordinary),
+  by the separable shift ψ − s of degree divisible by p (as suggested on Dec 26 19:24 UTC). Standard axioms.
+- (Dec 26 ~20:45 UTC) PLAN for (iv)-(vi) in the λ : E → σE form (all point-level, prime-to-p torsion):
+  setting: B ⊂ ℂ number field, Galois over E, E = E_𝔞 and its normalized O_E-action over B, 𝔭 a
+  degree-one prime of E (p split, unramified in B, good reduction of E and σE, p ∤ 6·disc), 𝔓 | 𝔭,
+  N prime to p, M = completion of B(E[N]) at a prime over 𝔓 — unramified over K₀ = E_𝔭 ≅ ℚ_p;
+  σ := TauCeti frobeniusAlgEquiv of M/K₀ (residue action x ↦ x^p), extended to Aut(ℂ/E).
+  (a) red_{σE}(σ P) = F(red_E P), F the relative p-Frobenius Ẽ → Ẽ^(p) = (σE)~ (coordinates ^p;
+      TauCeti NumberTheory/LocalField/ResidueCorrespondence frobeniusAlgEquiv,
+      residueField_toAlgEquiv_frobeniusAlgEquiv; Isogeny/Frobenius/Torsion, RelativeFrobenius).
+  (b) μ ∈ Hom(σE, E) of degree d prime to p (σE ≅ ℂ/𝔟; m ∈ 𝔞𝔟⁻¹ generating an ideal prime to p;
+      needs descent of a two-curve isogeny ℂ → B, generalising TauCetiAnalyticCMDescent);
+      μ̃ by exists_reduced_isogeny; μ̃∘F = ι~(α) (surjective_of_isOrdinary, O_E maximal).
+  (c) ker μ̂ ⊆ ker[ᾱ] on torsion: for R ∈ σẼ[d], R = F(R₀), ᾱ̃ μ̃ F R₀ = ᾱ̃ α̃ R₀ = [N α] R₀ = [pd] R₀ = 0;
+      lift by injectivity of reduction on prime-to-p torsion. Hence (char 0, analytically)
+      [α] = μ ∘ λ for λ ∈ Hom(E, σE) (λ = mult. by α/m between ℂ/𝔞 and ℂ/𝔟), descended to B.
+  (d) μ̃(red λP − F red P) = 0 ⇒ red λP = F red P for P of order prime to pd; a second μ' of degree
+      d' coprime to d gives λ' = λ (agree on infinitely many points), so red λP = F red P on all
+      prime-to-p torsion; with (a) and injectivity: σ P = λ P on prime-to-p torsion.
+  (e) deg λ = N(α)/d = p; ker λ ⊂ E[p] reduces to 0 (λ̃ = F on points), so ker λ = E[𝔮] with
+      𝔮 = 𝔓 ∩ O_E, i.e. σE ≅ E_{𝔭⁻¹𝔞} by z ↦ z and σ = (z ↦ z) on prime-to-p torsion.
+  (f) Chebotarev (TauCeti Density/Chebotarev) to reach every σ|_{B(E[N])}; idele bookkeeping
+      (TauCeti ringClassArtinEquiv_ringClassIdeleQuotient, finiteIdeleArtinMap); route 1 for
+      non-maximal orders; constants c (roots of unity) fixed on E[N], N ≥ 3.
