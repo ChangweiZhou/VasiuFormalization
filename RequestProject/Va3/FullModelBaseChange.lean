@@ -157,4 +157,66 @@ theorem isLimit_bc ⦃Z : Scheme.{0}⦄ (g : ∀ K : CompactOpenSubgroup Γ, Z �
       exact (congrArg (v ≫ ·) (hprojS K₀).symm).trans
         ((Category.assoc _ _ _).symm.trans (congrArg (· ≫ S K₀) (hv K₀)))
 
+omit [IsDomain O] [IsDiscreteValuationRing O] [IsTopologicalGroup Γ] [TotallyDisconnectedSpace Γ] in
+/-- The base-changed generic identification is equivariant for the base-changed actions. -/
+theorem genericIso_equivariant_bc (γ : Γ) :
+    genericFibreMap (heckeBaseChangeOver B C.action γ).toHom (AutOver.toHom_over _) ≫
+        (baseChangeGenericIso B C.genericIso C.core.genericIso_over).hom =
+      (baseChangeGenericIso B C.genericIso C.core.genericIso_over).hom ≫
+        ((baseChangeAut B.genericMap C.genericStruct).comp C.genericAction γ).toHom := by
+  have h1 : genericFibreMap (heckeBaseChangeOver B C.action γ).toHom (AutOver.toHom_over _) ≫
+      (genericFibreBaseChangeIso B C.structureMorphism).hom = _ :=
+    genericFibreBaseChangeIso_equivariant B (C.action γ)
+  have h2 := congrGenericBaseChange_equivariant B C.genericIso C.core.genericIso_over
+    (genericAut C.structureMorphism (C.action γ))
+  have h3 : conjAut C.genericIso C.core.genericIso_over (genericAut C.structureMorphism (C.action γ)) =
+      C.genericAction γ := by
+    apply AutOver.toHom_injective
+    rw [conjAut_toHom, genericAut_toHom, Iso.inv_comp_eq]
+    exact C.genericIso_equivariant γ
+  rw [h3] at h2
+  simp only [baseChangeGenericIso, Iso.trans_hom, MonoidHom.comp_apply]
+  rw [← Category.assoc, h1, Category.assoc, h2, Category.assoc]
+
+variable (hB : IsCartesian B) {T' : HealthyRegularTestClass O'}
+  (hR : ∀ {Y : Scheme.{0}} (fY : Y ⟶ baseScheme O'), T'.IsHealthyRegular fY →
+    T.IsHealthyRegular (fY ≫ B.baseMap))
+
+/-- **Va3 3.2.3.3 for full models (OPEN-10): the base change of a full prime-to-`p` model with finite
+transitions along a flat cartesian map of DVRs is a full prime-to-`p` model.** -/
+def baseChange : FullPrimeToPSourceConclusion Γ T' where
+  model := baseChangeModel B C.structureMorphism
+  structureMorphism := baseChangeStruct B C.structureMorphism
+  generic := pullback C.genericStruct B.genericMap
+  genericStruct := pullback.snd C.genericStruct B.genericMap
+  genericIso := baseChangeGenericIso B C.genericIso C.core.genericIso_over
+  core :=
+    { flat := baseChange_flat B _ C.core.flat
+      surjective := by
+        haveI := C.core.surjective
+        exact inferInstanceAs (Surjective (pullback.snd _ _))
+      quasiCompact := by
+        haveI := C.core.quasiCompact
+        exact inferInstanceAs (QuasiCompact (pullback.snd _ _))
+      genericIso_over := baseChangeGenericIso_over B C.genericIso C.core.genericIso_over
+      extensionProperty :=
+        hasExtensionProperty_baseChange_of_restrict B hB hR C.core.extensionProperty }
+  action := heckeBaseChangeOver B C.action
+  genericAction := (baseChangeAut B.genericMap C.genericStruct).comp C.genericAction
+  genericIso_equivariant := genericIso_equivariant_bc C B
+  levels := bcLevels C hfin B hflat
+  baseLevel := C.baseLevel
+  smoothTower := isSmoothLevelTower_bc C hfin B hflat
+  levelPresentation hK :=
+    finiteTransitionPresentation_proj_of_le _ (isSmoothLevelTower_bc C hfin B hflat)
+      (isLimit_bc C hfin B hflat) hK
+  isLimitOfLevels := isLimit_bc C hfin B hflat
+
+/-- The base change keeps finite transitions. -/
+theorem baseChange_finite ⦃H H' : CompactOpenSubgroup Γ⦄ (h : H.toSubgroup ≤ H'.toSubgroup) :
+    IsFinite ((baseChange C hfin B hflat hB hR).levels.transition h) := by
+  change IsFinite ((bcLevels C hfin B hflat).transition h)
+  rw [bcLevels_transition]
+  exact MorphismProperty.of_isPullback (isPullback_baseChangeMap B _ _) (hfin h)
+
 end VasiuICM.Va3.FullModelBaseChange
