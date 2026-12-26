@@ -72,4 +72,133 @@ theorem exists_not_pow_adicCompletion {N : ℕ} (hN : 0 < N) {ζ : 𝓞 L} (hζ 
   exact hσ ((IsArithFrobAt.apply_eq_self_iff_exists_pow_eq_adicCompletion hQ hζ hwN hwa
     hαN).mpr hpow)
 
+
+/-! ## Step 2: assembly over `K` from a descent field -/
+
+/-- A number field `L ⊇ K` with a primitive `N`-th root of unity, `n ∣ N`, such that an element of
+`K` that is an `N`-th power in `L` is an `n`-th power in `K`. -/
+structure DescentField (K : Type) [Field K] (n : ℕ) where
+  L : Type
+  [field : Field L]
+  [numberField : NumberField L]
+  [algebra : Algebra K L]
+  N : ℕ
+  hN : 0 < N
+  dvd : n ∣ N
+  ζ : 𝓞 L
+  hζ : IsPrimitiveRoot ζ N
+  descent : ∀ x : K, (∃ y : L, y ^ N = algebraMap K L x) → ∃ z : K, z ^ n = x
+
+attribute [instance] DescentField.field DescentField.numberField DescentField.algebra
+
+variable {K : Type} [Field K] [NumberField K]
+
+/-- Saturation: an element of `K` whose `n`-th power (`n ≠ 0`) is a unit of `𝓞 K` is a unit of
+`𝓞 K`. -/
+theorem exists_unit_pow_eq_of_pow_eq {n : ℕ} (hn : n ≠ 0) (u : (𝓞 K)ˣ) {z : K}
+    (hz : z ^ n = ((u : 𝓞 K) : K)) : ∃ y : (𝓞 K)ˣ, y ^ n = u := by
+  have hint : IsIntegral ℤ z := by
+    have hu : IsIntegral ℤ (z ^ n) := by rw [hz]; exact (u : 𝓞 K).isIntegral_coe
+    exact IsIntegral.of_pow (Nat.pos_of_ne_zero hn) hu
+  set z' : 𝓞 K := ⟨z, hint⟩
+  have hz' : z' ^ n = (u : 𝓞 K) := by
+    apply RingOfIntegers.ext
+    have : ((z' ^ n : 𝓞 K) : K) = z ^ n := by push_cast; rfl
+    rw [this, hz]
+  have hunit : IsUnit z' := (isUnit_pow_iff hn).mp (hz' ▸ u.isUnit)
+  exact ⟨hunit.unit, Units.ext (by simpa using hz')⟩
+
+theorem chevalley_of_descentField {n : ℕ} (hn : n ≠ 0) (D : DescentField K n) :
+    ∃ 𝔪 : Ideal (𝓞 K), 𝔪 ≠ ⊥ ∧
+      ∀ u : (𝓞 K)ˣ, (u : 𝓞 K) - 1 ∈ 𝔪 → ∃ y : (𝓞 K)ˣ, y ^ n = u := by
+  classical
+  obtain ⟨m, hm⟩ := D.dvd
+  let G := (𝓞 K)ˣ
+  let H : Subgroup G := (powMonoidHom D.N : G →* G).range
+  have : Finite (G ⧸ H) := by
+    have : IsMulFG (G ⧸ H) := IsMulFG.of_surjective (QuotientGroup.mk' H)
+      (QuotientGroup.mk'_surjective H)
+    refine CommGroup.finite_of_fg_isMulTorsion (G := G ⧸ H) ?_
+    intro q
+    induction q using QuotientGroup.induction_on with
+    | H g =>
+      refine (isOfFinOrder_iff_pow_eq_one).mpr ⟨D.N, D.hN, ?_⟩
+      rw [← QuotientGroup.mk_pow, QuotientGroup.eq_one_iff]
+      exact ⟨g, rfl⟩
+  -- bad classes
+  let bad : Set (G ⧸ H) := {q | ¬∃ z : K, z ^ n = ((q.out : 𝓞 K) : K)}
+  have hbadf : bad.Finite := Set.toFinite _
+  have hw : ∀ q ∈ bad, ∃ w : HeightOneSpectrum (𝓞 D.L), (D.N : 𝓞 D.L) ∉ w.asIdeal ∧
+      ¬∃ b : w.adicCompletion D.L, b ^ D.N =
+        algebraMap D.L (w.adicCompletion D.L) (algebraMap K D.L ((q.out : 𝓞 K) : K)) := by
+    intro q hq
+    have hne : algebraMap K D.L ((q.out : 𝓞 K) : K) ≠ 0 := by
+      rw [_root_.map_ne_zero]; exact_mod_cast (q.out).ne_zero
+    have hnot : ¬∃ y : D.L, y ^ D.N = algebraMap K D.L ((q.out : 𝓞 K) : K) :=
+      fun h => hq (D.descent _ h)
+    obtain ⟨w, -, hwN, -, hwp⟩ := exists_not_pow_adicCompletion D.hN D.hζ hne hnot Set.finite_empty
+    exact ⟨w, hwN, hwp⟩
+  choose! wq hwqN hwqp using hw
+  let 𝔪 : Ideal (𝓞 K) := ⨅ q ∈ hbadf.toFinset, (wq q).asIdeal.under (𝓞 K)
+  refine ⟨𝔪, ?_, ?_⟩
+  · have hI : ∀ q, (wq q).asIdeal.under (𝓞 K) ≠ ⊥ := fun q h =>
+      (wq q).ne_bot (Ideal.eq_bot_of_under_eq_bot h)
+    choose x hxI hx0 using fun q => Submodule.exists_mem_ne_zero_of_ne_bot (hI q)
+    intro h𝔪
+    have hprod : (∏ q ∈ hbadf.toFinset, x q) ∈ 𝔪 := by
+      simp only [𝔪, Submodule.mem_iInf]
+      intro q hq
+      obtain ⟨c, hc⟩ := Finset.dvd_prod_of_mem x hq
+      rw [hc]; exact Ideal.mul_mem_right _ _ (hxI q)
+    rw [h𝔪, Submodule.mem_bot] at hprod
+    exact (Finset.prod_ne_zero_iff.mpr fun q _ => hx0 q) hprod
+  · intro u hu
+    by_contra hnot
+    have hnotK : ¬∃ z : K, z ^ n = ((u : 𝓞 K) : K) := fun ⟨z, hz⟩ =>
+      hnot (exists_unit_pow_eq_of_pow_eq hn u hz)
+    set q : G ⧸ H := QuotientGroup.mk u
+    obtain ⟨h, hh⟩ : ∃ h : G, q.out = u * h ^ D.N := by
+      have : (QuotientGroup.mk q.out : G ⧸ H) = QuotientGroup.mk u := q.out_eq
+      rw [QuotientGroup.eq] at this
+      obtain ⟨h, hh⟩ := this
+      refine ⟨h⁻¹, ?_⟩
+      simp only [powMonoidHom_apply] at hh
+      rw [inv_pow, hh]; group
+    have hqbad : q ∈ bad := by
+      rintro ⟨z, hz⟩
+      apply hnotK
+      refine ⟨z * (((h : 𝓞 K) : K) ^ m)⁻¹, ?_⟩
+      have hcoe : (((u * h ^ D.N : G) : 𝓞 K) : K) =
+          ((u : 𝓞 K) : K) * ((h : 𝓞 K) : K) ^ D.N := by push_cast; rfl
+      rw [hh, hcoe] at hz
+      have hh0 : ((h : 𝓞 K) : K) ≠ 0 := by exact_mod_cast h.ne_zero
+      rw [mul_pow, hz, inv_pow, ← pow_mul, mul_comm m n, ← hm]
+      field_simp
+    have hmem : (u : 𝓞 K) - 1 ∈ (wq q).asIdeal.under (𝓞 K) := by
+      have := hu
+      simp only [𝔪, Submodule.mem_iInf] at this
+      exact this q (by simpa using hqbad)
+    -- `u` is a local `N`-th power at `wq q`
+    set w := wq q
+    set a : 𝓞 D.L := algebraMap (𝓞 K) (𝓞 D.L) (u : 𝓞 K)
+    have ha1 : a - 1 ∈ w.asIdeal := by
+      have : algebraMap (𝓞 K) (𝓞 D.L) ((u : 𝓞 K) - 1) ∈ w.asIdeal := hmem
+      simpa [a] using this
+    have ha : a ∉ w.asIdeal := fun haw => w.isPrime.ne_top
+      ((Ideal.eq_top_iff_one _).mpr (by simpa using w.asIdeal.sub_mem haw ha1))
+    obtain ⟨x, hx⟩ := (w.exists_pow_eq_adicCompletion_iff (K := D.L) (hwqN q hqbad) ha).mpr
+      ⟨1, by rw [one_pow, eq_comm, ← map_one (Ideal.Quotient.mk w.asIdeal),
+        Ideal.Quotient.eq]; exact ha1⟩
+    apply hwqp q hqbad
+    refine ⟨x * algebraMap D.L (w.adicCompletion D.L) (algebraMap K D.L ((h : 𝓞 K) : K)), ?_⟩
+    have hcoe : (((q.out : 𝓞 K) : K)) = ((u : 𝓞 K) : K) * ((h : 𝓞 K) : K) ^ D.N := by
+      rw [hh]; push_cast; rfl
+    have hxa : algebraMap (𝓞 D.L) (w.adicCompletion D.L) a =
+        algebraMap D.L (w.adicCompletion D.L) (algebraMap K D.L ((u : 𝓞 K) : K)) := by
+      rw [IsScalarTower.algebraMap_apply (𝓞 D.L) D.L (w.adicCompletion D.L)]
+      rfl
+    rw [mul_pow, hx]
+    erw [hxa]
+    rw [hcoe, map_mul, map_mul, map_pow, map_pow]
+
 end VasiuICM.Chevalley
