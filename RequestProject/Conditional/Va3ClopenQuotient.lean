@@ -309,7 +309,52 @@ noncomputable def restrictPresentation
     ProEtale.FiniteTransitionProEtaleCoverData (p ρ H U hUc hU hπ) :=
   D.of_isPullback (isPullback_p ρ H U hUc hU hπ)
 
+section FullAction
+
+variable {Γ : Type v} [Group Γ] {S M : Scheme.{u}} {f : M ⟶ S}
+  (ρ : HeckeAction Γ f) (U : M.Opens) (hUc : IsClosed (U : Set M))
+  (hUall : ∀ γ : Γ, ∀ x ∈ (U : Set M), (ρ γ).toHom.base x ∈ (U : Set M))
+
+theorem restrictHom_eq {H₁ H₂ : Subgroup Γ}
+    (h₁ : ∀ γ ∈ H₁, ∀ x ∈ (U : Set M), (ρ γ).toHom.base x ∈ (U : Set M))
+    (h₂ : ∀ γ ∈ H₂, ∀ x ∈ (U : Set M), (ρ γ).toHom.base x ∈ (U : Set M))
+    {γ : Γ} (hγ₁ : γ ∈ H₁) (hγ₂ : γ ∈ H₂) :
+    restrictHom ρ H₁ U h₁ hγ₁ = restrictHom ρ H₂ U h₂ hγ₂ := by
+  rw [← cancel_mono U.ι, restrictHom_ι, restrictHom_ι]
+
+/-- The action of all of `Γ` on a `Γ`-stable piece. -/
+def restrictActionAll : HeckeAction Γ (U.ι ≫ f) :=
+  (restrictAction ρ ⊤ U (fun γ _ => hUall γ)).comp Subgroup.topEquiv.symm.toMonoidHom
+
+theorem restrictActionAll_toHom (γ : Γ) :
+    (restrictActionAll ρ U hUall γ).toHom =
+      restrictHom ρ ⊤ U (fun γ _ => hUall γ) (Subgroup.mem_top γ) := rfl
+
+@[reassoc] theorem restrictActionAll_ι (γ : Γ) :
+    (restrictActionAll ρ U hUall γ).toHom ≫ U.ι = U.ι ≫ (ρ γ).toHom :=
+  restrictHom_ι ρ ⊤ U (fun γ _ => hUall γ) (Subgroup.mem_top γ)
+
+variable {K : Subgroup Γ} {Q : Scheme.{u}} {π : M ⟶ Q} (hπ : IsFiniteLevelQuotient ρ K π)
+
+/-- **The restricted quotient, for the action of all of `Γ` and the level `K`.** -/
+theorem isQuotient_pAll :
+    IsFiniteLevelQuotient (restrictActionAll ρ U hUall) K
+      (p ρ K U hUc (fun γ _ => hUall γ) hπ) where
+  invariant γ hγ := by
+    rw [restrictActionAll_toHom, restrictHom_eq ρ U _ (fun γ _ => hUall γ) (Subgroup.mem_top γ) hγ]
+    exact (isQuotient_p ρ K U hUc (fun γ _ => hUall γ) hπ).invariant ⟨γ, hγ⟩ trivial
+  universal T g hg := by
+    refine (isQuotient_p ρ K U hUc (fun γ _ => hUall γ) hπ).universal g ?_
+    rintro ⟨γ, hγ⟩ -
+    have := hg γ hγ
+    rw [restrictActionAll_toHom, restrictHom_eq ρ U _ (fun γ _ => hUall γ) (Subgroup.mem_top γ) hγ]
+      at this
+    exact this
+
+end FullAction
+
 end VasiuICM.FiniteLevel.ClopenQuotient
+
 
 
 #print axioms VasiuICM.FiniteLevel.ClopenQuotient.isQuotient_p
@@ -319,3 +364,4 @@ end VasiuICM.FiniteLevel.ClopenQuotient
 #print axioms VasiuICM.FiniteLevel.ClopenQuotient.restrictAction
 
 #print axioms VasiuICM.FiniteLevel.ClopenQuotient.restrictPresentation
+#print axioms VasiuICM.FiniteLevel.ClopenQuotient.isQuotient_pAll
