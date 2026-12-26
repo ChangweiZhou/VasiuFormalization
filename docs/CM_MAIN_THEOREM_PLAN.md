@@ -251,3 +251,8 @@ via TauCeti CMAction.surjective_of_isOrdinary, (v) π ∈ 𝔓 via the different
   `PaperLibVelu.exists_integral_root_residue`: roots a ∈ L', r ∈ 𝓀 of X² − bX + c with a² = u², r² = ū², 2b unit mod p ⇒ a integral and r = residue a.
 - SIGN/TRACE CONDITION on α₀ (coordinator 19:56): the sign is fixed ONLY when both c = N(α₀) and b = Tr(α₀) are prime to p (p ≠ 2). Replace α₀ by α₀ + n to get this (b changes by 2n; for p ≥ 5 at most 3 residues of n excluded; p = 3 also works: need n with N(α₀+n) ≢ 0 and b+2n ≢ 0 mod 3, at most 2 bad n). Then diffCoeff(ι~(α₀)) = α₀ mod 𝔓, so the reduced action is right on all of O_E = ℤ[α₀] and 𝔭 := ker(diffCoeff ∘ ι~) = 𝔓 ∩ O_E (no swap with 𝔭̄).
 - NEXT LEMMA: CM-level corollary: for the order action ι over the number field B and a prime 𝔓 of good reduction above split p, the reduced action ι~ : O →+* End(Ẽ) with diffCoeff(ι~ α) = α mod 𝔓 for all α ∈ O (combine exists_reduced_endomorphism_compat for α₀ + exists_integral_root_residue + diffCoeffRingHom on ℤ[α₀]). Needs the local–global step (completion of B at 𝔓 as a nonarchimedean local field, minimal model).
+
+## 2026-12-26 20:07 UTC: PAUSED by the user
+- Stopped after (v'), commit 5951829 on step0/lean-4.37-tauceti; full build of that head was started and stopped, not merged (main still 9ce9a41).
+- Exact next lemma: number-field version of the reduced action at a good prime 𝔓 over split p: ι~ : O →+* End(Ẽ) with diffCoeff(ι~ α) = α mod 𝔓, via adicCompletion (TauCeti isNonarchimedeanLocalField_adicCompletion), a variable change to good reduction, exists_reduced_endomorphism_compat for α₀, exists_integral_root_residue.
+- α₀ must have both N(α₀) and Tr(α₀) prime to p (replace α₀ by α₀ + n), else 𝔭 and 𝔭̄ can swap.
