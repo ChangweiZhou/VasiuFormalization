@@ -731,3 +731,10 @@ input, so it stays after (1) and (2).
   Sh_{H_{1,p}×K₁}(G₁) → Sh_{H_{2,p}×K₂}(G₂)_{E₁} is an open and closed immersion, from (A)–(F).
   Next (c, second half): T3 iso for C at level K₂ and g := P₁.levelIso ≫ remark3214Hom ≫ T3⁻¹; then
   ShimuraGenericData.ofTowerOpen (needs hV and hg: the infinite-level map hX = (T4) and U ⊇ its image).
+- 18:20 UTC (3f8e946, standard axioms): Va3/GenericFibreLink.lean `GenericFibreLink` (T3: generic fibre of C.levels K ≅
+  Sh_{H_{2,p}×K}(G₂) ×_{E₂} E₁, over E₁), `levelMap` (P₁.levelIso ≫ remark3214Hom ≫ T3⁻¹) and
+  `isOpenImmersion_levelMap`. With remark3215_generic_primeToP this is the open immersion g of ofTowerOpen at a
+  prime-to-p level K₂ with ϕ⁻¹K₂ = K₁. Still inputs for the generic data: hX : Sh(G₁) → U open immersion with hσ
+  and hXη (L2: U_E is the image of Sh(G₁), from (T4) and the choice of U as the closure piece), and the two
+  compatibilities hV (image of g in V) and hg (g ∘ proj = proj ∘ hX), which follow from (T4) being compatible
+  with the levels. (T4) itself (infinite-level functoriality) is the next structure to state.
