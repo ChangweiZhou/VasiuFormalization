@@ -30,7 +30,7 @@ theorem secMap_res (i : ι) {O W : Y.Opens} (h : O ≤ W) (b : Γ(X, q ⁻¹ᵁ 
 
 /-- **Invariant sections from the generic fibre.** -/
 theorem exists_pow_mul_of_generic [IsAffineHom q] (g : Y ⟶ S) (π : Γ(S, ⊤))
-    (hgen : ∀ O : Y.Opens, O ≤ g ⁻¹ᵁ S.basicOpen π → ∀ b : Γ(X, q ⁻¹ᵁ O),
+    (hgen : ∀ O : Y.Opens, O ≤ g ⁻¹ᵁ S.basicOpen π → IsAffineOpen O → ∀ b : Γ(X, q ⁻¹ᵁ O),
       (∀ i, secMap σ q hq i O b = b) → ∃ a : Γ(Y, O), q.app O a = b)
     (W : Y.Opens) (hW : IsAffineOpen W) (b : Γ(X, q ⁻¹ᵁ W))
     (hb : ∀ i, secMap σ q hq i W b = b) :
@@ -44,7 +44,7 @@ theorem exists_pow_mul_of_generic [IsAffineHom q] (g : Y ⟶ S) (π : Γ(S, ⊤)
   set res := X.presheaf.map (homOfLE (q.preimage_mono hOW)).op
   have hres : ∀ i, secMap σ q hq i O (res b) = res b := fun i => by
     rw [← secMap_res σ q hq i hOW b, hb i]
-  obtain ⟨a', ha'⟩ := hgen O hOη (res b) hres
+  obtain ⟨a', ha'⟩ := hgen O hOη (hW.basicOpen r) (res b) hres
   -- `Γ(Y, O)` is the localization of `Γ(Y, W)` at `r`
   letI := hW.isLocalization_basicOpen r
   obtain ⟨⟨a, _, ⟨m, rfl⟩⟩, ham⟩ := IsLocalization.surj (Submonoid.powers r) a'
@@ -100,9 +100,10 @@ over `q⁻¹ O` come from `O`. With `T = Sh(G₁)` at infinite level, `Z = Sh_{K
 `Y = V` this is the transport of the generic quotient statement to the integral model. -/
 theorem exists_app_of_openImmersion (hcomm : q' ≫ j = hX ≫ q)
     (hσ : ∀ i, σ' i ≫ hX = hX ≫ σ i) (hrange : q ⁻¹ᵁ j.opensRange ≤ hX.opensRange)
-    (hinv' : ∀ (P : Z.Opens) (b : Γ(T, q' ⁻¹ᵁ P)), (∀ i, secMap σ' q' hq' i P b = b) →
+    (hinv' : ∀ (P : Z.Opens), IsAffineOpen P → ∀ (b : Γ(T, q' ⁻¹ᵁ P)),
+      (∀ i, secMap σ' q' hq' i P b = b) →
       ∃ a, q'.app P a = b)
-    (O : Y.Opens) (hO : O ≤ j.opensRange) (b : Γ(X, q ⁻¹ᵁ O))
+    (O : Y.Opens) (hO : O ≤ j.opensRange) (hOa : IsAffineOpen O) (b : Γ(X, q ⁻¹ᵁ O))
     (hb : ∀ i, secMap σ q hq i O b = b) : ∃ a, q.app O a = b := by
   set P : Z.Opens := j ⁻¹ᵁ O
   have heq : q' ⁻¹ᵁ P = hX ⁻¹ᵁ (q ⁻¹ᵁ O) := by
@@ -135,7 +136,7 @@ theorem exists_app_of_openImmersion (hcomm : q' ≫ j = hX ≫ q)
     have := congrArg (fun ψ => ψ b) (hL.trans ((appLE_congr'' (hσ i) _ _ _ _).trans hR.symm))
     simp only [CommRingCat.comp_apply] at this
     rw [this, hb i]
-  obtain ⟨a', ha'⟩ := hinv' P (φ b) hb'
+  obtain ⟨a', ha'⟩ := hinv' P (hOa.preimage_of_isOpenImmersion j hO) (φ b) hb'
   have hj : IsIso (j.app O) := j.isIso_app O hO
   refine ⟨inv (j.app O) a', hφinj ?_⟩
   have hc : q.app O ≫ φ = j.app O ≫ q'.app P := by

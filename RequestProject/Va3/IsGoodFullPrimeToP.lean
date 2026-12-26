@@ -65,7 +65,7 @@ theorem isGood_of_shimura (ϕ : Γ₁ →* Γ) (hϕ : Continuous ϕ) (U : C.mode
     (hreg : LevelRegular C K₂) (hK : K₁.toSubgroup.map ϕ ≤ K₂.toSubgroup)
     (π : Γ(baseScheme O, ⊤)) (hπ : IsRegular π)
     {Tη Z : Scheme.{0}} (σ' : K₁.toSubgroup → (Tη ⟶ Tη)) (q' : Tη ⟶ Z) (hq' : ∀ k, σ' k ≫ q' = q')
-    (hinv' : ∀ (P : Z.Opens) (b : Γ(Tη, q' ⁻¹ᵁ P)),
+    (hinv' : ∀ (P : Z.Opens), IsAffineOpen P → ∀ (b : Γ(Tη, q' ⁻¹ᵁ P)),
       (∀ k, InvarianceTransfer.secMap σ' q' hq' k P b = b) → ∃ a, q'.app P a = b)
     (hX : Tη ⟶ (U : Scheme)) [IsOpenImmersion hX]
     (j : Z ⟶ (V C.action K₂.toSubgroup (translates C.action U K₂.toSubgroup)
@@ -109,7 +109,7 @@ structure ShimuraGenericData (ϕ : Γ₁ →* Γ) (U : C.model.Opens) (hUc : IsC
   q' : Tη ⟶ Z
   hq' : ∀ k, σ' k ≫ q' = q'
   /-- (L6'') The level-`K₁` variety is the quotient on sections. -/
-  hinv' : ∀ (P : Z.Opens) (b : Γ(Tη, q' ⁻¹ᵁ P)),
+  hinv' : ∀ (P : Z.Opens), IsAffineOpen P → ∀ (b : Γ(Tη, q' ⁻¹ᵁ P)),
     (∀ k, InvarianceTransfer.secMap σ' q' hq' k P b = b) → ∃ a, q'.app P a = b
   /-- (L2) The identification with the generic fibre of `U`. -/
   hX : Tη ⟶ (U : Scheme)

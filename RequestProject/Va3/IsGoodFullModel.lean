@@ -156,7 +156,7 @@ theorem isGood_fullModel_of_generic (hUc : IsClosed (U : Set M)) (hlim : IsLimit
         (translates_stable ρ U K₂.toSubgroup) (D K₂).isQuotient : Scheme).Opens,
       O ≤ ((V ρ K₂.toSubgroup (translates ρ U K₂.toSubgroup) hWc₂
         (translates_stable ρ U K₂.toSubgroup) (D K₂).isQuotient).ι ≫ (D K₂).structMor) ⁻¹ᵁ
-          S.basicOpen π →
+          S.basicOpen π → IsAffineOpen O →
       ∀ b : Γ((U : Scheme), qU ρ U K₂.toSubgroup hWc₂ (D K₂).isQuotient ⁻¹ᵁ O),
       (∀ k, InvarianceTransfer.secMap
         (GeometricLevelQuotient.τ (restrictActionVia ρ ϕ U hU) K₁)
@@ -189,7 +189,7 @@ theorem isGood_fullModel_of_shimura (hUc : IsClosed (U : Set M)) (hlim : IsLimit
     (hs : Function.Surjective (D K₂).proj)
     (hϕc : Continuous (fun k : K₁ => ϕ k))
     {T Z : Scheme.{0}} (σ' : K₁ → (T ⟶ T)) (q' : T ⟶ Z) (hq' : ∀ k, σ' k ≫ q' = q')
-    (hinv' : ∀ (P : Z.Opens) (b : Γ(T, q' ⁻¹ᵁ P)),
+    (hinv' : ∀ (P : Z.Opens), IsAffineOpen P → ∀ (b : Γ(T, q' ⁻¹ᵁ P)),
       (∀ k, InvarianceTransfer.secMap σ' q' hq' k P b = b) → ∃ a, q'.app P a = b)
     (hX : T ⟶ (U : Scheme)) [IsOpenImmersion hX]
     (j : Z ⟶ (V ρ K₂.toSubgroup (translates ρ U K₂.toSubgroup) hWc₂
@@ -202,7 +202,7 @@ theorem isGood_fullModel_of_shimura (hUc : IsClosed (U : Set M)) (hlim : IsLimit
           S.basicOpen π ≤ j.opensRange) :
     IsGood ρ ϕ U hU K₁ K₂.toSubgroup :=
   isGood_fullModel_of_generic D ϕ U hU K₁ K₂ hK hWc₂ hUc hlim hF π hπ hnorm hs hϕc
-    (fun O hO b hb => GenericFibreInvariants.exists_app_of_openImmersion _ _ _ σ' q' hq' hX j
-      hcomm hσ hrange hinv' O (hO.trans hη) b hb)
+    (fun O hO hOa b hb => GenericFibreInvariants.exists_app_of_openImmersion _ _ _ σ' q' hq' hX j
+      hcomm hσ hrange hinv' O (hO.trans hη) hOa b hb)
 
 end VasiuICM.FiniteLevel.InducedQuotient
