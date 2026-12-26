@@ -148,7 +148,10 @@ noncomputable def datumHodge :
   | .target => ModularCurveToricTarget.h
 
 /-- A map of literal modular data is represented after real base change by
-an actual morphism commuting with the actual Deligne morphisms.  The
+an actual morphism commuting with the actual Deligne morphisms (Va3 2.4). The directions
+`adjoint → cover` and `adjoint → target` are stated like the others; that they are empty is a
+theorem (`ModularCurveAdjointMapsNonexistence.not_mapsDatum_adjoint_cover`, `..._target`). The
+direction `cover → target` is still excluded, although it is genuine.  The
 realization includes coordinate equivalences and the pointwise base-change
 diagram, so it does not use `HEq` to tag a rational map with an intended
 constant. -/
@@ -160,12 +163,18 @@ def MapsDatum {G₁ G₂ : AffineGroupHopf ℚ}
   | .cover, .adjoint => Nonempty (HodgeMapRealization f
       (datumRealGroup .cover) (datumRealGroup .adjoint)
       (datumHodge .cover) (datumHodge .adjoint))
-  | .adjoint, .cover => False
+  | .adjoint, .cover => Nonempty (HodgeMapRealization f
+      (datumRealGroup .adjoint) (datumRealGroup .cover)
+      (datumHodge .adjoint) (datumHodge .cover))
   | .adjoint, .adjoint => Nonempty (HodgeMapRealization f
       (datumRealGroup .adjoint) (datumRealGroup .adjoint)
       (datumHodge .adjoint) (datumHodge .adjoint))
+  -- `GL₂ → GL₂ × Gₘ, g ↦ (g, 1)` IS a Hodge-compatible map; this direction is genuine but not
+  -- yet carried by the modular generic families (`DatumMapAllowed`), so it stays excluded here.
   | .cover, .target => False
-  | .adjoint, .target => False
+  | .adjoint, .target => Nonempty (HodgeMapRealization f
+      (datumRealGroup .adjoint) (datumRealGroup .target)
+      (datumHodge .adjoint) (datumHodge .target))
   | .target, .cover => Nonempty (HodgeMapRealization f
       (datumRealGroup .target) (datumRealGroup .cover)
       (datumHodge .target) (datumHodge .cover))

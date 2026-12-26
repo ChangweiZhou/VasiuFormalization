@@ -1,5 +1,6 @@
 import RequestProject.Vasiu.StandardModularGenericBaseHelpers
 import RequestProject.Vasiu.StandardModularExactGenericPackage
+import RequestProject.Vasiu.ModularCurveAdjointMapsNonexistence
 
 /-!
 # Algebraic boundary dispatch for the legacy sigma-invariant package
@@ -60,15 +61,17 @@ def DatumMapAllowed : boundary.Datum → boundary.Datum → Prop
   | .cover, .target => False
   | .adjoint, .target => False
 
-/-- **The chosen literal `MapsDatum` predicate implies an allowed direction.**
-The excluded direction is a statement about that recorded predicate, not a
-classification of all mathematical maps of Shimura data. -/
+/-- **The literal `MapsDatum` predicate implies an allowed direction.** The directions
+`adjoint → cover` and `adjoint → target` are empty by the weight argument
+(`ModularCurveAdjointMapsNonexistence`); `cover → target` is still excluded by the predicate. -/
 theorem allowed_of_mapsDatum {G₁ G₂ : AffineGroupHopf.{0, 0} ℚ}
     (f : AffineGroupHopf.Hom G₁ G₂) {X Y : boundary.Datum}
     (h : boundary.MapsDatum f X Y) : DatumMapAllowed X Y := by
   cases X <;> cases Y <;> first
     | exact trivial
     | exact h
+    | exact (ModularCurveAdjointMapsNonexistence.not_mapsDatum_adjoint_cover f h).elim
+    | exact (ModularCurveAdjointMapsNonexistence.not_mapsDatum_adjoint_target f h).elim
 
 /-! ## Families of generic Shimura schemes with actual morphisms -/
 
@@ -444,16 +447,17 @@ theorem actualModularBoundary_targetToCover_isIso
     exact P.targetToCover_isIso
   exact key _ (familyAt_base P) _
 
-/-- The literal datum predicate used here excludes this direction.
-This is a consequence of `ModularCurveLiteralSemantics.MapsDatum`, not an
-independent geometric classification or justification of the sigma branch. -/
+/-- There is no finite map of Shimura quadruples from the adjoint datum to the cover datum:
+by the weight argument no group morphism carries the adjoint Hodge morphism to the cover one
+(`ModularCurveAdjointMapsNonexistence.not_mapsDatum_adjoint_cover`). -/
 theorem isEmpty_finiteShimuraQuadrupleMap_adjoint_cover
     {G₁ G₂ : AffineGroupHopf.{0, 0} ℚ}
     {H₁ : FiniteAdelicLevel G₁} {H₂ : FiniteAdelicLevel G₂}
     {v₁ : ReflexPrimeDatum (boundary.reflexField (.adjoint))}
     {v₂ : ReflexPrimeDatum (boundary.reflexField (.cover))} :
     IsEmpty (FiniteShimuraQuadrupleMap boundary G₁ G₂ (.adjoint) (.cover) H₁ H₂ v₁ v₂) :=
-  ⟨fun f => f.tripleMap.pairMap.mapsDatum⟩
+  ⟨fun f => ModularCurveAdjointMapsNonexistence.not_mapsDatum_adjoint_cover _
+    f.tripleMap.pairMap.mapsDatum⟩
 
 end StandardModularActualGenericBoundary
 end VasiuICM
