@@ -201,4 +201,111 @@ theorem chevalley_of_descentField {n : ℕ} (hn : n ≠ 0) (D : DescentField K n
     erw [hxa]
     rw [hcoe, map_mul, map_mul, map_pow, map_pow]
 
+/-! ## Step 3: descent fields for prime powers -/
+
+/-- For `p` odd, or `p = 2` with `i ∈ K`: `L = K(μ_{p^e})`, `N = p ^ e`. -/
+def descentFieldCyclotomic (p e : ℕ) [hp : Fact p.Prime] (hK : p ≠ 2 ∨ ∃ i : K, i ^ 2 = -1) :
+    DescentField K (p ^ e) where
+  L := CyclotomicField (p ^ e) K
+  N := p ^ e
+  hN := pow_pos hp.out.pos e
+  dvd := dvd_rfl
+  ζ := (IsCyclotomicExtension.zeta_spec (p ^ e) K (CyclotomicField (p ^ e) K)).toInteger
+  hζ := (IsCyclotomicExtension.zeta_spec (p ^ e) K (CyclotomicField (p ^ e) K)).toInteger_isPrimitiveRoot
+  descent x := by
+    rintro ⟨y, hy⟩
+    exact TauCeti.exists_pow_eq_of_isCyclotomicExtension (M := K) (L := CyclotomicField (p ^ e) K)
+      (e := e) le_rfl hK hy
+
+/-- A primitive fourth root of unity squares to `-1`. -/
+theorem sq_eq_neg_one_of_isPrimitiveRoot_four {F : Type*} [Field F] {ζ : F}
+    (hζ : IsPrimitiveRoot ζ 4) : ζ ^ 2 = -1 :=
+  (hζ.pow_of_dvd (by norm_num) (by norm_num : 2 ∣ 4)).eq_neg_one_of_two_right
+
+/-- The number field `K(i)` contains no primitive `2 ^ (k + 1)`-th root of unity for
+`k = torsionOrder K(i)`. -/
+theorem not_isPrimitiveRoot_two_pow_torsionOrder (F : Type) [Field F] [NumberField F] (ζ : F) :
+    ¬IsPrimitiveRoot ζ (2 ^ (Units.torsionOrder F + 1)) := by
+  intro h
+  have hd := NumberField.Units.dvd_torsionOrder_of_isPrimitiveRoot h
+  have hle := Nat.le_of_dvd (Units.torsionOrder_pos F) hd
+  have hlt : Units.torsionOrder F < 2 ^ (Units.torsionOrder F + 1) :=
+    (Nat.lt_two_pow_self).trans (Nat.pow_lt_pow_right (by norm_num) (Nat.lt_succ_self _))
+  omega
+
+/-- For `p = 2`: `L₁ = K(i)`, `k = torsionOrder L₁`, `L = L₁(μ_{2^(k+e)})`, `N = 2 ^ (k + e)`. -/
+def descentFieldTwo (e : ℕ) : DescentField K (2 ^ e) :=
+  haveI : Fact (Nat.Prime 2) := ⟨Nat.prime_two⟩
+  let L₁ := CyclotomicField 4 K
+  let k := Units.torsionOrder L₁
+  haveI : IsGalois K L₁ := IsCyclotomicExtension.isGalois {4} K L₁
+  { L := CyclotomicField (2 ^ (k + e)) L₁
+    N := 2 ^ (k + e)
+    hN := pow_pos (by norm_num) _
+    dvd := pow_dvd_pow 2 (Nat.le_add_left e k)
+    ζ := (IsCyclotomicExtension.zeta_spec (2 ^ (k + e)) L₁
+      (CyclotomicField (2 ^ (k + e)) L₁)).toInteger
+    hζ := (IsCyclotomicExtension.zeta_spec (2 ^ (k + e)) L₁
+      (CyclotomicField (2 ^ (k + e)) L₁)).toInteger_isPrimitiveRoot
+    descent x := by
+      rintro ⟨y, hy⟩
+      have hi : ∃ i : L₁, i ^ 2 = -1 :=
+        ⟨_, sq_eq_neg_one_of_isPrimitiveRoot_four (IsCyclotomicExtension.zeta_spec 4 K L₁)⟩
+      rw [IsScalarTower.algebraMap_apply K L₁ (CyclotomicField (2 ^ (k + e)) L₁)] at hy
+      obtain ⟨z₁, hz₁⟩ := TauCeti.exists_pow_eq_of_isCyclotomicExtension (p := 2)
+        (M := L₁) (L := CyclotomicField (2 ^ (k + e)) L₁) (e := k + e) le_rfl (Or.inr hi) hy
+      exact TauCeti.exists_pow_eq_of_forall_not_isPrimitiveRoot (K := K) (L := L₁) Nat.prime_two
+        (not_isPrimitiveRoot_two_pow_torsionOrder L₁) hz₁ }
+
+/-- **Chevalley's theorem for a prime power.** -/
+theorem chevalley_primePow (p e : ℕ) [hp : Fact p.Prime] :
+    ∃ 𝔪 : Ideal (𝓞 K), 𝔪 ≠ ⊥ ∧
+      ∀ u : (𝓞 K)ˣ, (u : 𝓞 K) - 1 ∈ 𝔪 → ∃ y : (𝓞 K)ˣ, y ^ (p ^ e) = u := by
+  have hn : p ^ e ≠ 0 := (pow_pos hp.out.pos e).ne'
+  by_cases h2 : p = 2
+  · subst h2; exact chevalley_of_descentField hn (descentFieldTwo e)
+  · exact chevalley_of_descentField hn (descentFieldCyclotomic p e (Or.inl h2))
+
+/-! ## Step 4: general `n` -/
+
+theorem exists_pow_mul_of_coprime {G : Type*} [CommGroup G] {a b : ℕ} (hab : a.Coprime b)
+    {u ya yb : G} (ha : ya ^ a = u) (hb : yb ^ b = u) : ∃ y : G, y ^ (a * b) = u := by
+  refine ⟨yb ^ (Nat.gcdA a b) * ya ^ (Nat.gcdB a b), ?_⟩
+  have hbez : (a : ℤ) * Nat.gcdA a b + b * Nat.gcdB a b = 1 := by
+    have := Nat.gcd_eq_gcd_ab a b
+    rw [hab.gcd_eq_one] at this
+    exact_mod_cast this.symm
+  rw [← zpow_natCast, mul_zpow, ← zpow_mul, ← zpow_mul]
+  calc yb ^ (Nat.gcdA a b * ((a * b : ℕ) : ℤ)) * ya ^ (Nat.gcdB a b * ((a * b : ℕ) : ℤ))
+      = (yb ^ (b : ℤ)) ^ ((a : ℤ) * Nat.gcdA a b) * (ya ^ (a : ℤ)) ^ ((b : ℤ) * Nat.gcdB a b) := by
+        rw [← zpow_mul, ← zpow_mul]; push_cast; ring_nf
+    _ = u ^ ((a : ℤ) * Nat.gcdA a b) * u ^ ((b : ℤ) * Nat.gcdB a b) := by
+        rw [zpow_natCast, zpow_natCast, ha, hb]
+    _ = u := by rw [← zpow_add, hbez, zpow_one]
+
+/-- **Chevalley's congruence theorem for units** (Chevalley 1951; the input [De1, 1.15.2] of
+Deligne's proof of [De1, 1.15], as far as its outline shows). For a number field `K` and `n ≥ 1`
+there is a nonzero ideal `𝔪` of `𝓞 K` such that every unit congruent to `1` modulo `𝔪` is the
+`n`-th power of a unit. -/
+theorem chevalley {n : ℕ} (hn : n ≠ 0) :
+    ∃ 𝔪 : Ideal (𝓞 K), 𝔪 ≠ ⊥ ∧
+      ∀ u : (𝓞 K)ˣ, (u : 𝓞 K) - 1 ∈ 𝔪 → ∃ y : (𝓞 K)ˣ, y ^ n = u := by
+  induction n using Nat.recOnPosPrimePosCoprime with
+  | prime_pow p k hp _ =>
+    haveI : Fact p.Prime := ⟨hp⟩
+    exact chevalley_primePow p k
+  | zero => exact absurd rfl hn
+  | one => exact ⟨⊤, top_ne_bot, fun u _ => ⟨u, pow_one u⟩⟩
+  | coprime a b ha hb hab iha ihb =>
+    obtain ⟨𝔪a, ha0, hma⟩ := iha (by omega)
+    obtain ⟨𝔪b, hb0, hmb⟩ := ihb (by omega)
+    refine ⟨𝔪a ⊓ 𝔪b, ?_, fun u hu => ?_⟩
+    · intro h
+      have : 𝔪a * 𝔪b = ⊥ := le_bot_iff.mp (h ▸ Ideal.mul_le_inf)
+      rcases Ideal.mul_eq_bot.mp this with h' | h'
+      exacts [ha0 h', hb0 h']
+    · obtain ⟨ya, hya⟩ := hma u (Ideal.mem_inf.mp hu).1
+      obtain ⟨yb, hyb⟩ := hmb u (Ideal.mem_inf.mp hu).2
+      exact exists_pow_mul_of_coprime hab hya hyb
+
 end VasiuICM.Chevalley
