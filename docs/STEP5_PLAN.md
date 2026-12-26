@@ -36,3 +36,19 @@ Paper source: repo file arXiv-math0307098v1.gz (Va2.tex, 2003 v1); extracted to 
 2. 3.2.3: a single source-faithful predicate whose generic object is the actual all-level Sh(G,X) of the datum.
 3. 6.2.3: restate as the iff with the component clause; keep the GST 8.2.4 statement under its own name.
 4. Legacy items 1–6 via the new interface; retire sourceComponent_smooth and hcompact consumers.
+
+## Progress (2026-12-26 02:20 UTC)
+- 2.4 PARTLY done (main 55f35df): adjoint→cover and adjoint→target now `Nonempty HodgeMapRealization`
+  and proved empty (ModularCurveAdjointMapsNonexistence). **OPEN item of step 5:** cover→target
+  (g ↦ (g,1), GL2 → GL2 × Gm) is a genuine map but `MapsDatum` still sets it to `False`, because the
+  `DatumMapAllowed` families do not carry the section map. Must be closed before step 5 is called done.
+- 3.2.3 / 6.2.3 statements: new file `RequestProject/Va3/Definition323Lemma623.lean` (builds, standard
+  axioms): `finiteAdelePComponent`, `productLevel` (H_p × K^p), `Quadruple` (hyperspecial level =
+  `padicIntegralLevel`, model split reductive after faithfully flat étale base change, v | p),
+  `IsIntegralCanonicalModelOf` (generic fibre of each 𝓜/K^p ≅ boundary's Sh at H_p × K^p, over L),
+  `ExistsICM`, `Lemma623Comparison` (common derived group with iso over G0, common adjoint quadruple),
+  `CommonStrictHenselization`, `ComponentsEmbedOver`, `Lemma623Statement` (iff + components both ways).
+  Universe 0 only. Not stated: compatibility of levelwise identifications with Shimura-side
+  transitions (boundary has no identity FiniteShimuraQuadrupleMap).
+- Next: relate the old `Va3Lemma623TransferTheorem` (GST 8.2.4) to `Lemma623Statement` (rename/document),
+  then the six transfer items, then the cover→target item.
