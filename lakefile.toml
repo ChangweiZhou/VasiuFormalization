@@ -26,3 +26,11 @@ rev = "d759079eeb1f37f8ae49e7c725b6b6838ac64a9e"
 name = "TauCeti"
 git = "https://github.com/TauCetiProject/TauCeti"
 rev = "8da081f38942c3b2b4930ac863f772106d6ef9d8"
+
+# formal-papers (google-deepmind/formal-papers, Apache-2.0) at a83cc06f, for PaperLib's CM and Vélu
+# reduction results; only RequestProject/Bridge/PaperLib*.lean files import it. PaperLib has a
+# private axiom elsewhere, so every theorem used from it is checked with #print axioms.
+[[require]]
+name = "PaperLib"
+git = "https://github.com/google-deepmind/formal-papers"
+rev = "a83cc06f548cf3e81555fba2de928e8d66fbe8e5"
