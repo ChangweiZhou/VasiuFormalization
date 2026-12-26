@@ -6,7 +6,7 @@ import RequestProject.Vasiu.StandardModularPeriodCoordinate
 
 Bridge between the FLT-ported complex uniformization statements
 (`PeriodPair.jLattice_surjective`,
-`PeriodPair.exists_variableChange_smul_weierstrassCurve_eq`) and Vasiu's represented
+`PeriodPair.exists_variableChange_smul_weierstrassCurveFLT_eq`) and Vasiu's represented
 period curves `StandardModularPeriodWeierstrass.model J`, the curves on which the marked
 period comparison (`StandardModularMarkedPeriodComparison`, `PeriodArbitraryLevelTorsion`)
 constructs its explicit ordered level-`N` torsion bases.
@@ -55,9 +55,9 @@ theorem exists_hodgeDomain_variableChange_smul_model_eq (E : WeierstrassCurve �
   have hL : periodPair J = EisensteinTauLattice.tauPair τ := periodPair_hodgePointOfPeriod τ
   have hΔ : (periodPair J).DiscriminantNeZero :=
     StandardModularLatticeDiscriminant.lattice_delta_ne_zero _
-  have hmodel : model J = (periodPair J).weierstrassCurve := rfl
+  have hmodel : model J = (periodPair J).weierstrassCurveFLT := rfl
   haveI : (model J).IsElliptic :=
-    ⟨isUnit_iff_ne_zero.mpr (hmodel ▸ hΔ.weierstrassCurve_Δ_ne_zero)⟩
+    ⟨isUnit_iff_ne_zero.mpr (hmodel ▸ hΔ.weierstrassCurveFLT_Δ_ne_zero)⟩
   have hjL : (periodPair J).jLattice = E.j := by
     rw [hL, ← hτ, LatticeJSurjectivity.jTau_eq]
     rfl

@@ -248,7 +248,7 @@ theorem exists_markedPeriodClassifyingMap (J : HodgeDomain) :
         variableChangeX V x1 = phi c ∧ variableChangeY V x1 y1 = phi (b+c) := by
   obtain ⟨x0, y0, x1, y1, hP, hQ, hp, hq, hx⟩ := thirdPeriodPoints_affine J
   have hd : (model J).Δ ≠ 0 :=
-    (periodPair_discriminantNeZero J).weierstrassCurve_Δ_ne_zero
+    (periodPair_discriminantNeZero J).weierstrassCurveFLT_Δ_ne_zero
   obtain ⟨p, ⟨had, V, hV, hpx, hpy, hqx, hqy⟩, _⟩ :=
     existsUnique_param_of_levelThreeBasis hd hP
       (hp ▸ firstThirdPeriodPoint_order J) hQ (hq ▸ secondThirdPeriodPoint_order J) hx

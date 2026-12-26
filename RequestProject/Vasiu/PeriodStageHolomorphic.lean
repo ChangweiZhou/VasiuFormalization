@@ -148,7 +148,7 @@ theorem normalizing_values (J : HodgeDomain) (a0 b0 a1 b1 : ℤ)
           nY α₀ β₀ α₁ β₁ ((a : ℝ) / N) ((b : ℝ) / N) (period J) := by
   intro α₀ β₀ α₁ β₁
   classical
-  have hd : (model J).Δ ≠ 0 := (periodPair_discriminantNeZero J).weierstrassCurve_Δ_ne_zero
+  have hd : (model J).Δ ≠ 0 := (periodPair_discriminantNeZero J).weierstrassCurveFLT_Δ_ne_zero
   obtain ⟨hx0, hy0⟩ := periodLevelPoint_coords J 3 a0 b0 hP hp
   obtain ⟨hx1, hy1⟩ := periodLevelPoint_coords J 3 a1 b1 hQ hq
   have hc3 : ((3 : ℕ) : ℝ) = 3 := by norm_num

@@ -24,7 +24,7 @@ the flat local ascent and the regularity of the polynomial fibres over the resid
 
 
 set_option autoImplicit false
-set_option maxHeartbeats 800000
+set_option maxHeartbeats 1600000
 set_option synthInstance.maxHeartbeats 400000
 
 universe u
@@ -119,11 +119,16 @@ theorem kmf2_polyasc_isRegularLocalRing_localization_atPrime_fiberPrime
   have hIP : Ideal.map Polynomial.C (P.under R) ≤ P := by
     rw [Ideal.map_le_iff_le_comap, ← Polynomial.algebraMap_eq]
 
+  haveI hUP : (P.under R).IsPrime := Ideal.comap_isPrime (K := P) _
+  haveI : IsDomain (R ⧸ P.under R) := Ideal.Quotient.isDomain _
+  haveI hQp : ((P.map (Ideal.Quotient.mk (Ideal.map Polynomial.C (P.under R)))).comap
+      (RingHomClass.toRingHom (P.under R).polynomialQuotientEquivQuotientPolynomial)).IsPrime :=
+    Ideal.comap_isPrime (K := P.map (Ideal.Quotient.mk (Ideal.map Polynomial.C (P.under R)))) _
   haveI : IsRegularLocalRing (Localization.AtPrime
       ((P.map (Ideal.Quotient.mk (Ideal.map Polynomial.C (P.under R)))).comap
-        (P.under R).polynomialQuotientEquivQuotientPolynomial)) := by
-    apply kmf2_polyasc_isRegularLocalRing_localization_atPrime_of_comap_C_eq_bot
-      (R ⧸ P.under R)
+        (RingHomClass.toRingHom (P.under R).polynomialQuotientEquivQuotientPolynomial))) := by
+    refine kmf2_polyasc_isRegularLocalRing_localization_atPrime_of_comap_C_eq_bot
+      (R ⧸ P.under R) _ ?_
     intro d hd
     obtain ⟨r, rfl⟩ := Ideal.Quotient.mk_surjective d
     rw [Ideal.mem_comap,
@@ -144,11 +149,11 @@ theorem kmf2_polyasc_isRegularLocalRing_localization_atPrime_fiberPrime
   exact IsRegularLocalRing.of_ringEquiv
     (R := Localization.AtPrime
       ((P.map (Ideal.Quotient.mk (Ideal.map Polynomial.C (P.under R)))).comap
-        (P.under R).polynomialQuotientEquivQuotientPolynomial))
+        (RingHomClass.toRingHom (P.under R).polynomialQuotientEquivQuotientPolynomial)))
     (IsLocalization.ringEquivOfRingEquiv
       (Localization.AtPrime
         ((P.map (Ideal.Quotient.mk (Ideal.map Polynomial.C (P.under R)))).comap
-          (P.under R).polynomialQuotientEquivQuotientPolynomial))
+          (RingHomClass.toRingHom (P.under R).polynomialQuotientEquivQuotientPolynomial)))
       (Localization.AtPrime
         (P.map (Ideal.Quotient.mk (Ideal.map Polynomial.C (P.under R)))))
       (P.under R).polynomialQuotientEquivQuotientPolynomial

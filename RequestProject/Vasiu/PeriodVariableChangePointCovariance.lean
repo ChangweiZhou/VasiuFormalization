@@ -9,7 +9,7 @@ namespace VasiuICM.PeriodLatticeVariableChangeWitness
 open WeierstrassCurve StandardModularFineLevelThreeScheme PeriodLatticeRigidity
 
  theorem lattice_mem_variableChange {L K : PeriodPair}
-    (C : VariableChange ℂ) (hC : C • L.weierstrassCurve = K.weierstrassCurve) (w : ℂ) :
+    (C : VariableChange ℂ) (hC : C • L.weierstrassCurveFLT = K.weierstrassCurveFLT) (w : ℂ) :
     w ∈ L.lattice ↔ (C.u : ℂ)*w ∈ K.lattice := by
   have he := lattice_eq_scalePair_of_variableChange C hC
   have hm := mem_scalePair_iff (↑C.u⁻¹ : ℂ) (Units.ne_zero C.u⁻¹) K ((C.u : ℂ)*w)
@@ -17,11 +17,11 @@ open WeierstrassCurve StandardModularFineLevelThreeScheme PeriodLatticeRigidity
   simpa only [←mul_assoc,Units.inv_mul,one_mul] using! hm.symm
 
  theorem affine_toPoint_of_variableChange {L K : PeriodPair}
-    (C : VariableChange ℂ) (hC : C • L.weierstrassCurve = K.weierstrassCurve)
+    (C : VariableChange ℂ) (hC : C • L.weierstrassCurveFLT = K.weierstrassCurveFLT)
     (hL : L.DiscriminantNeZero) (hK : K.DiscriminantNeZero)
-    {w x y : ℂ} (hP : L.weierstrassCurve.toAffine.Nonsingular x y)
+    {w x y : ℂ} (hP : L.weierstrassCurveFLT.toAffine.Nonsingular x y)
     (hp : Affine.Point.some _ _ hP = L.toPoint hL w) :
-    ∃ hQ : K.weierstrassCurve.toAffine.Nonsingular (variableChangeX C x) (variableChangeY C x y),
+    ∃ hQ : K.weierstrassCurveFLT.toAffine.Nonsingular (variableChangeX C x) (variableChangeY C x y),
       Affine.Point.some _ _ hQ = K.toPoint hK ((C.u : ℂ)*w) := by
   obtain ⟨hs,hr,ht⟩ := variableChange_short_coefficients_vanish C
     (-L.g₂/4) (-L.g₃/4) (-K.g₂/4) (-K.g₃/4) hC

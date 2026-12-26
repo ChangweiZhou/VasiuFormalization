@@ -37,8 +37,8 @@ local instance periodNativeRegularCoordinateModelElliptic (J : HodgeDomain) :
     rw [← map_add]
     exact (uniformizationAddHom_eq_zero_iff J (z+t)).mpr h
   have hns := (WeierstrassCurve.Affine.equation_iff_nonsingular_of_Δ_ne_zero
-    (periodPair_discriminantNeZero J).weierstrassCurve_Δ_ne_zero).mp
-    ((periodPair J).equation_weierstrassP hz)
+    (periodPair_discriminantNeZero J).weierstrassCurveFLT_Δ_ne_zero).mp
+    ((periodPair J).equation_weierstrassP_FLT hz)
   have he : uniformizationAddHom J (z+t) = .some _ _ hns :=
     (periodPair J).toPoint_of_notMem (periodPair_discriminantNeZero J) hz
   refine ⟨hz,?_⟩

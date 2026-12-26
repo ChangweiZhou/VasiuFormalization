@@ -62,7 +62,7 @@ theorem weierstrass_coordinates_of_homothety {L K : PeriodPair} {s : ℂ}
 theorem curve_and_coordinates_of_homothety {L K : PeriodPair} {s : ℂ}
     (hs : s ≠ 0) (hmem : ∀ w : ℂ, w ∈ K.lattice ↔ s*w ∈ L.lattice) :
     let V : VariableChange ℂ := ⟨Units.mk0 s hs,0,0,0⟩
-    V • K.weierstrassCurve = L.weierstrassCurve ∧
+    V • K.weierstrassCurveFLT = L.weierstrassCurveFLT ∧
       ∀ z : ℂ,
         variableChangeX V (K.weierstrassP z) = L.weierstrassP (s*z) ∧
         variableChangeY V (K.weierstrassP z) (K.derivWeierstrassP z / 2) =
@@ -71,7 +71,7 @@ theorem curve_and_coordinates_of_homothety {L K : PeriodPair} {s : ℂ}
   constructor
   · have h₂ := g₂_of_homothety hs hmem
     have h₃ := g₃_of_homothety hs hmem
-    ext <;> simp only [PeriodPair.weierstrassCurve,
+    ext <;> simp only [PeriodPair.weierstrassCurveFLT,
       WeierstrassCurve.variableChange_a₁, WeierstrassCurve.variableChange_a₂,
       WeierstrassCurve.variableChange_a₃, WeierstrassCurve.variableChange_a₄,
       WeierstrassCurve.variableChange_a₆, Units.val_inv_eq_inv_val,
@@ -87,10 +87,10 @@ theorem curve_and_coordinates_of_homothety {L K : PeriodPair} {s : ℂ}
 theorem affine_toPoint_of_homothety {L K : PeriodPair} {s : ℂ}
     (hs : s ≠ 0) (hmem : ∀ w : ℂ, w ∈ K.lattice ↔ s*w ∈ L.lattice)
     (hK : K.DiscriminantNeZero) (hL : L.DiscriminantNeZero)
-    {z x y : ℂ} (hP : K.weierstrassCurve.toAffine.Nonsingular x y)
+    {z x y : ℂ} (hP : K.weierstrassCurveFLT.toAffine.Nonsingular x y)
     (hp : Affine.Point.some _ _ hP = K.toPoint hK z) :
     let V : VariableChange ℂ := ⟨Units.mk0 s hs,0,0,0⟩
-    ∃ hQ : L.weierstrassCurve.toAffine.Nonsingular (variableChangeX V x)
+    ∃ hQ : L.weierstrassCurveFLT.toAffine.Nonsingular (variableChangeX V x)
         (variableChangeY V x y),
       Affine.Point.some _ _ hQ = L.toPoint hL (s*z) := by
   have hz : z ∉ K.lattice := by
@@ -104,7 +104,7 @@ theorem affine_toPoint_of_homothety {L K : PeriodPair} {s : ℂ}
   dsimp only
   rw [hx, hy]
   exact ⟨(Affine.equation_iff_nonsingular_of_Δ_ne_zero
-    hL.weierstrassCurve_Δ_ne_zero).mp (L.equation_weierstrassP hsz),
+    hL.weierstrassCurveFLT_Δ_ne_zero).mp (L.equation_weierstrassP_FLT hsz),
     (L.toPoint_of_notMem hL hsz).symm⟩
 
 

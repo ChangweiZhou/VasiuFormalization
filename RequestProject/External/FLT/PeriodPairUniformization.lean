@@ -53,7 +53,7 @@ namespace Projectivization
 p2m_open "LinearAlgebra.Projectivization LinearAlgebra"
 end LinearAlgebra.Projectivization
 namespace PeriodPair
-p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurve weierstrassCurve_a₁ weierstrassCurve_a₂ weierstrassCurve_a₃ weierstrassCurve_Δ weierstrassCurve_c₄ equation_weierstrassP DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
+p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurveFLT weierstrassCurveFLT_a₁ weierstrassCurveFLT_a₂ weierstrassCurveFLT_a₃ weierstrassCurveFLT_Δ weierstrassCurveFLT_c₄ equation_weierstrassP_FLT DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
 p2m_open "PeriodPair"
 end PeriodPair
 namespace Set
@@ -77,7 +77,7 @@ p2m_open_scoped "PeriodPair P2MW.S_PeriodPair_isUniformization_toPoint.PeriodPai
 p2m_open "Filter P2MW.S_PeriodPair_isUniformization_toPoint.Filter Set P2MW.S_PeriodPair_isUniformization_toPoint.Set"
 
 namespace PeriodPair
-p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurve weierstrassCurve_a₁ weierstrassCurve_a₂ weierstrassCurve_a₃ weierstrassCurve_Δ weierstrassCurve_c₄ equation_weierstrassP DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
+p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurveFLT weierstrassCurveFLT_a₁ weierstrassCurveFLT_a₂ weierstrassCurveFLT_a₃ weierstrassCurveFLT_Δ weierstrassCurveFLT_c₄ equation_weierstrassP_FLT DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
 p2m_open "PeriodPair"
 
 variable (L : PeriodPair)
@@ -163,7 +163,7 @@ p2m_open "Complex P2MW.S_PeriodPair_isUniformization_toPoint.Complex Filter P2MW
 p2m_open_scoped "PeriodPair P2MW.S_PeriodPair_isUniformization_toPoint.PeriodPair"
 
 namespace PeriodPair
-p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurve weierstrassCurve_a₁ weierstrassCurve_a₂ weierstrassCurve_a₃ weierstrassCurve_Δ weierstrassCurve_c₄ equation_weierstrassP DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
+p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurveFLT weierstrassCurveFLT_a₁ weierstrassCurveFLT_a₂ weierstrassCurveFLT_a₃ weierstrassCurveFLT_Δ weierstrassCurveFLT_c₄ equation_weierstrassP_FLT DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
 p2m_open "PeriodPair"
 
 variable (L : PeriodPair)
@@ -231,8 +231,8 @@ private theorem _root_.PeriodPair.toPoint_neg (h : L.DiscriminantNeZero) (z : �
     simp only [WeierstrassCurve.Affine.Point.some.injEq]
     refine ⟨L.weierstrassP_neg z, ?_⟩
     rw [L.derivWeierstrassP_neg]
-    show -℘'[L] z / 2 = L.weierstrassCurve.toAffine.negY (℘[L] z) (℘'[L] z / 2)
-    rw [WeierstrassCurve.Affine.negY, weierstrassCurve_a₁, weierstrassCurve_a₃]
+    show -℘'[L] z / 2 = L.weierstrassCurveFLT.toAffine.negY (℘[L] z) (℘'[L] z / 2)
+    rw [WeierstrassCurve.Affine.negY, weierstrassCurveFLT_a₁, weierstrassCurveFLT_a₃]
     ring
 
 p2m_export "PeriodPair" "toPoint_neg"
@@ -268,7 +268,7 @@ p2m_open_scoped "PeriodPair P2MW.S_PeriodPair_isUniformization_toPoint.PeriodPai
 p2m_open "Filter P2MW.S_PeriodPair_isUniformization_toPoint.Filter Set P2MW.S_PeriodPair_isUniformization_toPoint.Set"
 
 namespace PeriodPair
-p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurve weierstrassCurve_a₁ weierstrassCurve_a₂ weierstrassCurve_a₃ weierstrassCurve_Δ weierstrassCurve_c₄ equation_weierstrassP DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
+p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurveFLT weierstrassCurveFLT_a₁ weierstrassCurveFLT_a₂ weierstrassCurveFLT_a₃ weierstrassCurveFLT_Δ weierstrassCurveFLT_c₄ equation_weierstrassP_FLT DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
 p2m_open "PeriodPair"
 
 variable (L : PeriodPair)
@@ -369,7 +369,7 @@ p2m_open_scoped "PeriodPair P2MW.S_PeriodPair_isUniformization_toPoint.PeriodPai
 p2m_open "Filter P2MW.S_PeriodPair_isUniformization_toPoint.Filter Set P2MW.S_PeriodPair_isUniformization_toPoint.Set Bornology P2MW.S_PeriodPair_isUniformization_toPoint.Bornology Complex P2MW.S_PeriodPair_isUniformization_toPoint.Complex"
 
 namespace PeriodPair
-p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurve weierstrassCurve_a₁ weierstrassCurve_a₂ weierstrassCurve_a₃ weierstrassCurve_Δ weierstrassCurve_c₄ equation_weierstrassP DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
+p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurveFLT weierstrassCurveFLT_a₁ weierstrassCurveFLT_a₂ weierstrassCurveFLT_a₃ weierstrassCurveFLT_Δ weierstrassCurveFLT_c₄ equation_weierstrassP_FLT DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
 p2m_open "PeriodPair"
 
 variable (L : PeriodPair)
@@ -469,10 +469,10 @@ private theorem _root_.PeriodPair.kw_toPoint_surjective (h : L.DiscriminantNeZer
   obtain ⟨z, hz, h℘z⟩ := L.kw_weierstrassP_surjective x₀
 
   have hsq : (℘'[L] z / 2) ^ 2 = y₀ ^ 2 := by
-    have h1 := L.equation_weierstrassP hz
+    have h1 := L.equation_weierstrassP_FLT hz
     have h2 := hP.1
     rw [WeierstrassCurve.Affine.equation_iff] at h1 h2
-    simp only [weierstrassCurve_a₁, weierstrassCurve_a₂, weierstrassCurve_a₃,
+    simp only [weierstrassCurveFLT_a₁, weierstrassCurveFLT_a₂, weierstrassCurveFLT_a₃,
       h℘z, zero_mul, add_zero] at h1 h2
     linear_combination h1 - h2
   rcases sq_eq_sq_iff_eq_or_eq_neg.mp hsq with heq | heq
@@ -508,7 +508,7 @@ p2m_open_scoped "PeriodPair P2MW.S_PeriodPair_isUniformization_toPoint.PeriodPai
 p2m_open "Filter P2MW.S_PeriodPair_isUniformization_toPoint.Filter Set P2MW.S_PeriodPair_isUniformization_toPoint.Set"
 
 namespace PeriodPair
-p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurve weierstrassCurve_a₁ weierstrassCurve_a₂ weierstrassCurve_a₃ weierstrassCurve_Δ weierstrassCurve_c₄ equation_weierstrassP DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
+p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurveFLT weierstrassCurveFLT_a₁ weierstrassCurveFLT_a₂ weierstrassCurveFLT_a₃ weierstrassCurveFLT_Δ weierstrassCurveFLT_c₄ equation_weierstrassP_FLT DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
 p2m_open "PeriodPair"
 
 variable (L : PeriodPair) {w : ℂ}
@@ -734,7 +734,7 @@ p2m_open_scoped "PeriodPair P2MW.S_PeriodPair_isUniformization_toPoint.PeriodPai
 p2m_open "Filter P2MW.S_PeriodPair_isUniformization_toPoint.Filter Set P2MW.S_PeriodPair_isUniformization_toPoint.Set"
 
 namespace PeriodPair
-p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurve weierstrassCurve_a₁ weierstrassCurve_a₂ weierstrassCurve_a₃ weierstrassCurve_Δ weierstrassCurve_c₄ equation_weierstrassP DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
+p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurveFLT weierstrassCurveFLT_a₁ weierstrassCurveFLT_a₂ weierstrassCurveFLT_a₃ weierstrassCurveFLT_Δ weierstrassCurveFLT_c₄ equation_weierstrassP_FLT DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
 p2m_open "PeriodPair"
 
 variable (L : PeriodPair) {w : ℂ}
@@ -881,7 +881,7 @@ p2m_open_scoped "PeriodPair P2MW.S_PeriodPair_isUniformization_toPoint.PeriodPai
 p2m_open "Filter P2MW.S_PeriodPair_isUniformization_toPoint.Filter Set P2MW.S_PeriodPair_isUniformization_toPoint.Set Complex P2MW.S_PeriodPair_isUniformization_toPoint.Complex WeierstrassCurve P2MW.S_PeriodPair_isUniformization_toPoint.WeierstrassCurve"
 
 namespace PeriodPair
-p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurve weierstrassCurve_a₁ weierstrassCurve_a₂ weierstrassCurve_a₃ weierstrassCurve_Δ weierstrassCurve_c₄ equation_weierstrassP DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
+p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurveFLT weierstrassCurveFLT_a₁ weierstrassCurveFLT_a₂ weierstrassCurveFLT_a₃ weierstrassCurveFLT_Δ weierstrassCurveFLT_c₄ equation_weierstrassP_FLT DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
 p2m_open "PeriodPair"
 
 variable (L : PeriodPair) {w : ℂ}
@@ -1139,11 +1139,11 @@ p2m_export "PeriodPair" "kw_addΦ_eq_zero"
 
 private theorem _root_.PeriodPair.kw_weierstrassP_add_eq_addX (hw : w ∉ L.lattice) (h2w : 2 * w ∉ L.lattice)
     {z : ℂ} (hz : z ∉ L.lattice) (hzw : z + w ∉ L.lattice) (hne : ℘[L] z ≠ ℘[L] w) :
-    ℘[L] (z + w) = L.weierstrassCurve.toAffine.addX (℘[L] z) (℘[L] w)
-      (L.weierstrassCurve.toAffine.slope (℘[L] z) (℘[L] w) (℘'[L] z / 2) (℘'[L] w / 2)) := by
+    ℘[L] (z + w) = L.weierstrassCurveFLT.toAffine.addX (℘[L] z) (℘[L] w)
+      (L.weierstrassCurveFLT.toAffine.slope (℘[L] z) (℘[L] w) (℘'[L] z / 2) (℘'[L] w / 2)) := by
   have hΦ := L.kw_addΦ_eq_zero hw h2w hz hzw
   unfold kwAddΦ at hΦ
-  rw [Affine.slope_of_X_ne hne, Affine.addX, weierstrassCurve_a₁, weierstrassCurve_a₂]
+  rw [Affine.slope_of_X_ne hne, Affine.addX, weierstrassCurveFLT_a₁, weierstrassCurveFLT_a₂]
   have hne' : ℘[L] z - ℘[L] w ≠ 0 := sub_ne_zero.mpr hne
   field_simp
   linear_combination hΦ
@@ -1347,8 +1347,8 @@ p2m_export "PeriodPair" "kw_addΨ_eq_zero"
 
 private theorem _root_.PeriodPair.kw_derivWeierstrassP_add_eq_addY (hw : w ∉ L.lattice) (h2w : 2 * w ∉ L.lattice)
     {z : ℂ} (hz : z ∉ L.lattice) (hzw : z + w ∉ L.lattice) (hne : ℘[L] z ≠ ℘[L] w) :
-    ℘'[L] (z + w) / 2 = L.weierstrassCurve.toAffine.addY (℘[L] z) (℘[L] w) (℘'[L] z / 2)
-      (L.weierstrassCurve.toAffine.slope (℘[L] z) (℘[L] w) (℘'[L] z / 2) (℘'[L] w / 2)) := by
+    ℘'[L] (z + w) / 2 = L.weierstrassCurveFLT.toAffine.addY (℘[L] z) (℘[L] w) (℘'[L] z / 2)
+      (L.weierstrassCurveFLT.toAffine.slope (℘[L] z) (℘[L] w) (℘'[L] z / 2) (℘'[L] w / 2)) := by
   have hΨ := L.kw_addΨ_eq_zero hw h2w hz hzw
   have hX := L.kw_weierstrassP_add_eq_addX hw h2w hz hzw hne
   unfold kwAddΨ at hΨ
@@ -1358,7 +1358,7 @@ private theorem _root_.PeriodPair.kw_derivWeierstrassP_add_eq_addY (hw : w ∉ L
       - ℘[L] z * ℘'[L] w + ℘[L] w * ℘'[L] z) / (℘[L] z - ℘[L] w) := by
     rw [eq_div_iff hne']; linear_combination hΨ
   rw [hdw, hX, Affine.addY, Affine.negY, Affine.negAddY, Affine.addX,
-    Affine.slope_of_X_ne hne, weierstrassCurve_a₁, weierstrassCurve_a₂, weierstrassCurve_a₃]
+    Affine.slope_of_X_ne hne, weierstrassCurveFLT_a₁, weierstrassCurveFLT_a₂, weierstrassCurveFLT_a₃]
   field_simp
   ring
 
@@ -1507,7 +1507,7 @@ section
 noncomputable section
 
 namespace PeriodPair
-p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurve weierstrassCurve_a₁ weierstrassCurve_a₂ weierstrassCurve_a₃ weierstrassCurve_Δ weierstrassCurve_c₄ equation_weierstrassP DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
+p2m_export "PeriodPair" "analyticAt_weierstrassPExcept ω₁_div_two_notMem_lattice isClosed_lattice derivWeierstrassP_neg derivWeierstrassPExcept_sub weierstrassP_neg lattice weierstrassPExcept analyticOnNhd_weierstrassPExcept isClosed_of_subset_lattice weierstrassP_add_coe order_weierstrassP lattice_eq_span_range_basis isOpen_compl_lattice_diff ω₁ weierstrassPExcept_zero analyticOnNhd_derivWeierstrassP analyticAt_derivWeierstrassPExcept deriv_weierstrassPExcept_same g₃ weierstrassPExcept_add deriv_weierstrassP derivWeierstrassPExcept_zero_zero derivWeierstrassP_sq ω₂ derivWeierstrassP_add_coe mem_lattice derivWeierstrassPExcept compl_lattice_diff_singleton_mem_nhds G g₂ analyticOnNhd_weierstrassP weierstrassCurveFLT weierstrassCurveFLT_a₁ weierstrassCurveFLT_a₂ weierstrassCurveFLT_a₃ weierstrassCurveFLT_Δ weierstrassCurveFLT_c₄ equation_weierstrassP_FLT DiscriminantNeZero toPoint toPoint_of_mem toPoint_zero toPoint_of_notMem IsUniformization jLattice JSurjective ofTau scale sublatticeIndex discriminant_ne_zero"
 p2m_open "PeriodPair"
 
 private theorem _root_.PeriodPair.kw_isUniformization (L : PeriodPair) :

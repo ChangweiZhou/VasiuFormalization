@@ -50,28 +50,28 @@ lemma evalEval_ωe : (W.ωe n).evalEval x y =  polyEval W x y (curve.ωe n) := b
 
 open WeierstrassCurve (ψ φ ωe)
 
-lemma cusp_ψ₂ : cusp.ψ₂ = 2 * Y := by
-  simp [cusp, ψ₂, Affine.polynomialY, map_ofNat]
+lemma cusp_ψ₂ : intCusp.ψ₂ = 2 * Y := by
+  simp [intCusp, ψ₂, Affine.polynomialY, map_ofNat]
 
-lemma cusp_Ψ₃ : cusp.Ψ₃ = 3 * X ^ 4 := by simp [cusp, Ψ₃, b₂, b₄, b₆, b₈]
-lemma cusp_preΨ₄ : cusp.preΨ₄ = 2 * X ^ 6 := by simp [cusp, preΨ₄, b₂, b₄, b₆, b₈]
+lemma cusp_Ψ₃ : intCusp.Ψ₃ = 3 * X ^ 4 := by simp [intCusp, Ψ₃, b₂, b₄, b₆, b₈]
+lemma cusp_preΨ₄ : intCusp.preΨ₄ = 2 * X ^ 6 := by simp [intCusp, preΨ₄, b₂, b₄, b₆, b₈]
 
-lemma polyEval_cusp_ψ : polyEval cusp 1 1 (curve.ψ n) = n := by
+lemma polyEval_cusp_ψ : polyEval intCusp 1 1 (curve.ψ n) = n := by
   rw [ψ, map_normEDS, ← evalEval_ψ₂, ← evalEval_Ψ₃, ← evalEval_preΨ₄, cusp_ψ₂, cusp_Ψ₃, cusp_preΨ₄]
   simp [evalEval, normEDS_two_three_two_eq_id]
 
-lemma polyEval_cusp_φ : polyEval cusp 1 1 (curve.φ n) = 1 := by
+lemma polyEval_cusp_φ : polyEval intCusp 1 1 (curve.φ n) = 1 := by
   simp_rw [φ, map_sub, map_mul, map_pow, polyEval_cusp_ψ, polyEval]
   simp only [coe_eval₂RingHom, eval₂_C, eval₂_X]; ring
 
-lemma polyEval_cusp_ψc : polyEval cusp 1 1 (curve.ψc n) = 2 := by
+lemma polyEval_cusp_ψc : polyEval intCusp 1 1 (curve.ψc n) = 2 := by
   rw [ψc, map_compl₂EDS, ← evalEval_ψ₂, ← evalEval_Ψ₃, ← evalEval_preΨ₄]
   simp [cusp_ψ₂, cusp_Ψ₃, cusp_preΨ₄, evalEval, compl₂EDS_two_three_two]
 
-lemma polyEval_cusp_ωe : polyEval cusp 1 1 (curve.ωe n) = 1 := by
-  have := congr(polyEval cusp 1 1 $(curve.two_mul_ωe n))
+lemma polyEval_cusp_ωe : polyEval intCusp 1 1 (curve.ωe n) = 1 := by
+  have := congr(polyEval intCusp 1 1 $(curve.two_mul_ωe n))
   simp_rw [map_sub, map_mul, map_ofNat, polyEval_cusp_ψc] at this
-  simpa [cusp, polyEval, specialize, curve] using! this
+  simpa [intCusp, polyEval, specialize, curve] using! this
 
 abbrev ψᵤ (n : ℤ) : Univ.Field := polyToField (curve.ψ n)
 

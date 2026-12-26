@@ -130,8 +130,8 @@ local instance traceRegularReadbackSourceIntegral (J : HodgeDomain) :
       (positiveDiagonalPeriodTraceY_eq J d hd z hnonkernel)
   have hb : a.toRingHom.comp b = RingHom.id ℂ := by ext c; exact a.commutes c
   have hns := (WeierstrassCurve.Affine.equation_iff_nonsingular_of_Δ_ne_zero
-    (periodPair_discriminantNeZero (positiveDiagonalPeriodHodge J d hd)).weierstrassCurve_Δ_ne_zero).mp
-    ((periodPair (positiveDiagonalPeriodHodge J d hd)).equation_weierstrassP hnonkernel)
+    (periodPair_discriminantNeZero (positiveDiagonalPeriodHodge J d hd)).weierstrassCurveFLT_Δ_ne_zero).mp
+    ((periodPair (positiveDiagonalPeriodHodge J d hd)).equation_weierstrassP_FLT hnonkernel)
   have he : uniformizationAddHom (positiveDiagonalPeriodHodge J d hd) ((d:ℂ)*z) = .some _ _ hns :=
     (periodPair (positiveDiagonalPeriodHodge J d hd)).toPoint_of_notMem
       (periodPair_discriminantNeZero (positiveDiagonalPeriodHodge J d hd)) hnonkernel

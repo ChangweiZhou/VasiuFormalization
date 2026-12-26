@@ -124,10 +124,10 @@ lemma curveField_eq : curveField = pointedCurve := rfl
 
 end Univ
 
-def cusp : Affine ℤ := { a₁ := 0, a₂ := 0, a₃ := 0, a₄ := 0, a₆ := 0 }
+def intCusp : Affine ℤ := { a₁ := 0, a₂ := 0, a₃ := 0, a₄ := 0, a₆ := 0 }
 
-lemma cusp_equation_one_one : cusp.Equation 1 1 := by
-  simp [Affine.Equation, Affine.polynomial, cusp, Polynomial.evalEval]
+lemma cusp_equation_one_one : intCusp.Equation 1 1 := by
+  simp [Affine.Equation, Affine.polynomial, intCusp, Polynomial.evalEval]
 
 open Univ
 variable {R} [CommRing R] (W : WeierstrassCurve R)

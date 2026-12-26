@@ -34,8 +34,8 @@ theorem periodPair_discriminantNeZero (J : HodgeDomain) :
 
 /-- The period-pair curve used by the uniformization theorem is definitionally
 Vasiu's represented Weierstrass model. -/
-theorem periodPair_weierstrassCurve_eq_model (J : HodgeDomain) :
-    (periodPair J).weierstrassCurve = model J :=
+theorem periodPair_weierstrassCurveFLT_eq_model (J : HodgeDomain) :
+    (periodPair J).weierstrassCurveFLT = model J :=
   rfl
 
 /-- The represented Weierstrass map, as an additive homomorphism. -/

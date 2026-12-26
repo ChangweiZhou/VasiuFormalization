@@ -25,54 +25,54 @@ namespace PeriodPair
 
 variable (L : PeriodPair)
 
-def weierstrassCurve : WeierstrassCurve ℂ where
+def weierstrassCurveFLT : WeierstrassCurve ℂ where
   a₁ := 0
   a₂ := 0
   a₃ := 0
   a₄ := -L.g₂ / 4
   a₆ := -L.g₃ / 4
 
-@[simp] theorem weierstrassCurve_a₁ : L.weierstrassCurve.a₁ = 0 := rfl
-@[simp] theorem weierstrassCurve_a₂ : L.weierstrassCurve.a₂ = 0 := rfl
-@[simp] theorem weierstrassCurve_a₃ : L.weierstrassCurve.a₃ = 0 := rfl
-@[simp] theorem weierstrassCurve_a₄ : L.weierstrassCurve.a₄ = -L.g₂ / 4 := rfl
-@[simp] theorem weierstrassCurve_a₆ : L.weierstrassCurve.a₆ = -L.g₃ / 4 := rfl
+@[simp] theorem weierstrassCurveFLT_a₁ : L.weierstrassCurveFLT.a₁ = 0 := rfl
+@[simp] theorem weierstrassCurveFLT_a₂ : L.weierstrassCurveFLT.a₂ = 0 := rfl
+@[simp] theorem weierstrassCurveFLT_a₃ : L.weierstrassCurveFLT.a₃ = 0 := rfl
+@[simp] theorem weierstrassCurveFLT_a₄ : L.weierstrassCurveFLT.a₄ = -L.g₂ / 4 := rfl
+@[simp] theorem weierstrassCurveFLT_a₆ : L.weierstrassCurveFLT.a₆ = -L.g₃ / 4 := rfl
 
-theorem weierstrassCurve_Δ : L.weierstrassCurve.Δ = L.g₂ ^ 3 - 27 * L.g₃ ^ 2 := by
+theorem weierstrassCurveFLT_Δ : L.weierstrassCurveFLT.Δ = L.g₂ ^ 3 - 27 * L.g₃ ^ 2 := by
   simp only [WeierstrassCurve.Δ, WeierstrassCurve.b₂, WeierstrassCurve.b₄, WeierstrassCurve.b₆,
-    WeierstrassCurve.b₈, weierstrassCurve_a₁, weierstrassCurve_a₂, weierstrassCurve_a₃,
-    weierstrassCurve_a₄, weierstrassCurve_a₆]
+    WeierstrassCurve.b₈, weierstrassCurveFLT_a₁, weierstrassCurveFLT_a₂, weierstrassCurveFLT_a₃,
+    weierstrassCurveFLT_a₄, weierstrassCurveFLT_a₆]
   ring
 
-theorem weierstrassCurve_c₄ : L.weierstrassCurve.c₄ = 12 * L.g₂ := by
-  simp only [WeierstrassCurve.c₄, WeierstrassCurve.b₂, WeierstrassCurve.b₄, weierstrassCurve_a₁,
-    weierstrassCurve_a₂, weierstrassCurve_a₃, weierstrassCurve_a₄]
+theorem weierstrassCurveFLT_c₄ : L.weierstrassCurveFLT.c₄ = 12 * L.g₂ := by
+  simp only [WeierstrassCurve.c₄, WeierstrassCurve.b₂, WeierstrassCurve.b₄, weierstrassCurveFLT_a₁,
+    weierstrassCurveFLT_a₂, weierstrassCurveFLT_a₃, weierstrassCurveFLT_a₄]
   ring
 
-theorem equation_weierstrassP {z : ℂ} (hz : z ∉ L.lattice) :
-    L.weierstrassCurve.toAffine.Equation (℘[L] z) (℘'[L] z / 2) := by
+theorem equation_weierstrassP_FLT {z : ℂ} (hz : z ∉ L.lattice) :
+    L.weierstrassCurveFLT.toAffine.Equation (℘[L] z) (℘'[L] z / 2) := by
   rw [WeierstrassCurve.Affine.equation_iff]
   have h := L.derivWeierstrassP_sq z hz
-  show (℘'[L] z / 2) ^ 2 + L.weierstrassCurve.a₁ * ℘[L] z * (℘'[L] z / 2) +
-      L.weierstrassCurve.a₃ * (℘'[L] z / 2) = ℘[L] z ^ 3 + L.weierstrassCurve.a₂ * ℘[L] z ^ 2 +
-      L.weierstrassCurve.a₄ * ℘[L] z + L.weierstrassCurve.a₆
-  rw [weierstrassCurve_a₁, weierstrassCurve_a₂, weierstrassCurve_a₃, weierstrassCurve_a₄,
-    weierstrassCurve_a₆]
+  show (℘'[L] z / 2) ^ 2 + L.weierstrassCurveFLT.a₁ * ℘[L] z * (℘'[L] z / 2) +
+      L.weierstrassCurveFLT.a₃ * (℘'[L] z / 2) = ℘[L] z ^ 3 + L.weierstrassCurveFLT.a₂ * ℘[L] z ^ 2 +
+      L.weierstrassCurveFLT.a₄ * ℘[L] z + L.weierstrassCurveFLT.a₆
+  rw [weierstrassCurveFLT_a₁, weierstrassCurveFLT_a₂, weierstrassCurveFLT_a₃, weierstrassCurveFLT_a₄,
+    weierstrassCurveFLT_a₆]
   linear_combination (1 / 4 : ℂ) * h
 
 def DiscriminantNeZero : Prop :=
   L.g₂ ^ 3 - 27 * L.g₃ ^ 2 ≠ 0
 
-theorem DiscriminantNeZero.weierstrassCurve_Δ_ne_zero {L : PeriodPair}
-    (h : L.DiscriminantNeZero) : L.weierstrassCurve.Δ ≠ 0 := by
-  rwa [L.weierstrassCurve_Δ]
+theorem DiscriminantNeZero.weierstrassCurveFLT_Δ_ne_zero {L : PeriodPair}
+    (h : L.DiscriminantNeZero) : L.weierstrassCurveFLT.Δ ≠ 0 := by
+  rwa [L.weierstrassCurveFLT_Δ]
 
 open Classical in
 
-def toPoint (h : L.DiscriminantNeZero) (z : ℂ) : L.weierstrassCurve.toAffine.Point :=
+def toPoint (h : L.DiscriminantNeZero) (z : ℂ) : L.weierstrassCurveFLT.toAffine.Point :=
   if hz : z ∈ L.lattice then 0
   else .some _ _ ((WeierstrassCurve.Affine.equation_iff_nonsingular_of_Δ_ne_zero
-    h.weierstrassCurve_Δ_ne_zero).mp (L.equation_weierstrassP hz))
+    h.weierstrassCurveFLT_Δ_ne_zero).mp (L.equation_weierstrassP_FLT hz))
 
 @[simp]
 theorem toPoint_of_mem (h : L.DiscriminantNeZero) {z : ℂ} (hz : z ∈ L.lattice) :
@@ -84,7 +84,7 @@ theorem toPoint_zero (h : L.DiscriminantNeZero) : L.toPoint h 0 = 0 :=
 
 theorem toPoint_of_notMem (h : L.DiscriminantNeZero) {z : ℂ} (hz : z ∉ L.lattice) :
     L.toPoint h z = .some _ _ ((WeierstrassCurve.Affine.equation_iff_nonsingular_of_Δ_ne_zero
-      h.weierstrassCurve_Δ_ne_zero).mp (L.equation_weierstrassP hz)) := by
+      h.weierstrassCurveFLT_Δ_ne_zero).mp (L.equation_weierstrassP_FLT hz)) := by
   simp [toPoint, hz]
 
 def IsUniformization (h : L.DiscriminantNeZero) : Prop :=
@@ -95,8 +95,8 @@ def IsUniformization (h : L.DiscriminantNeZero) : Prop :=
 def jLattice : ℂ := 1728 * L.g₂ ^ 3 / (L.g₂ ^ 3 - 27 * L.g₃ ^ 2)
 
 theorem jLattice_eq_c₄_pow_three_div_Δ :
-    L.jLattice = L.weierstrassCurve.c₄ ^ 3 / L.weierstrassCurve.Δ := by
-  rw [jLattice, weierstrassCurve_c₄, weierstrassCurve_Δ]
+    L.jLattice = L.weierstrassCurveFLT.c₄ ^ 3 / L.weierstrassCurveFLT.Δ := by
+  rw [jLattice, weierstrassCurveFLT_c₄, weierstrassCurveFLT_Δ]
   by_cases h : L.g₂ ^ 3 - 27 * L.g₃ ^ 2 = 0
   · rw [h, div_zero, div_zero]
   · rw [div_eq_div_iff h h]
