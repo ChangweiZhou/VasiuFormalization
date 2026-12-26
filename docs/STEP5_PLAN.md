@@ -874,3 +874,10 @@ No hypothesis asks 𝓜 to be open in C.model, so the OPEN-8 obstruction does no
 Open after this: (a) state level compatibility of genericIso as a theorem (jV identifies
 Sh_{K₁}(G₁) with the generic part of V K₁; proj_jV is the square); (b) GL2 instance of `Inputs`;
 (c) derive hsurj or keep it named; (d) bridge from the Shimura inputs (A)-(F) to I.embed.
+- 22:40 UTC: full build of b19902e green (37,879 jobs); main = 37ffe53 (read back from GitHub).
+- 22:55 UTC: Va3/ClosedPieceFromTowers.lean (e6a73ef, standard axioms): `embed_of_towers` gives (I2) below
+  every K₀ ⊇ ϕ(K₁) from remark3215_generic_primeToP at K₀ ⊓ K₀(K₁) (inputs (A)-(F) restrict by
+  level_mono / adelicRelating_mono), (T3) GenericFibreLink and (T4) hT4; levelMap is a closed immersion
+  (iso ∘ remark3214Hom ∘ iso). `inputsOfTowers`, `lemma623Direction1` = closedPieceFullModel of these.
+  ψ need not be an open immersion any more and no U is given. Extra named inputs over hdata_of_towers:
+  finiteness of C's transitions, a uniformizer, ϕ⁻¹(compact open) compact, ψ over the generic point.
