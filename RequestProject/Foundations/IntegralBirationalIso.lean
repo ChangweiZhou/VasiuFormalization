@@ -208,3 +208,36 @@ theorem integralClosure_piNormal (π : R) (hπ : IsUnit (algebraMap R C π)) :
     rw [mul_comm]
     exact this
 end VasiuICM.IntegralBirational
+
+/-! ## Transport of `π`-normality along ring isomorphisms and choices of localization -/
+
+namespace VasiuICM.IntegralBirational
+
+theorem closed_of_ringEquiv {A A₂ : Type*} [CommRing A] [CommRing A₂] (e : A ≃+* A₂) (s : A)
+    (h₂ : ∀ x : Localization.Away (e s), IsIntegral A₂ x → ∃ a, algebraMap A₂ _ a = x)
+    (A' : Type*) [CommRing A'] [Algebra A A'] [IsLocalization.Away s A'] :
+    ∀ x : A', IsIntegral A x → ∃ a, algebraMap A A' a = x := by
+  have H : (Submonoid.powers s).map e.toMonoidHom = Submonoid.powers (e s) := by
+    rw [Submonoid.map_powers]; rfl
+  set φ : A' ≃+* Localization.Away (e s) :=
+    IsLocalization.ringEquivOfRingEquiv A' (Localization.Away (e s)) e H
+  have hφ : ∀ a : A, φ (algebraMap A A' a) = algebraMap A₂ _ (e a) := fun a =>
+    IsLocalization.ringEquivOfRingEquiv_eq H a
+  intro x hx
+  have hint : IsIntegral A₂ (φ x) := by
+    obtain ⟨p, hp, hpx⟩ := hx
+    refine ⟨p.map e.toRingHom, hp.map _, ?_⟩
+    rw [Polynomial.eval₂_map]
+    have : (φ : A' →+* _) (Polynomial.eval₂ (algebraMap A A') x p) =
+        Polynomial.eval₂ ((φ : A' →+* _).comp (algebraMap A A')) (φ x) p :=
+      Polynomial.hom_eval₂ _ _ _ _
+    rw [hpx, map_zero] at this
+    have hcomp : (φ : A' →+* _).comp (algebraMap A A') =
+        (algebraMap A₂ (Localization.Away (e s))).comp e.toRingHom := RingHom.ext hφ
+    rw [hcomp] at this
+    exact this.symm
+  obtain ⟨a₂, ha₂⟩ := h₂ _ hint
+  refine ⟨e.symm a₂, φ.injective ?_⟩
+  rw [hφ, RingEquiv.apply_symm_apply, ha₂]
+
+end VasiuICM.IntegralBirational
