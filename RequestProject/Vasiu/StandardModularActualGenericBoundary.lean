@@ -58,12 +58,12 @@ def DatumMapAllowed : boundary.Datum → boundary.Datum → Prop
   | .target, .adjoint => True
   | .target, .target => True
   | .adjoint, .cover => False
-  | .cover, .target => False
+  | .cover, .target => True
   | .adjoint, .target => False
 
 /-- **The literal `MapsDatum` predicate implies an allowed direction.** The directions
 `adjoint → cover` and `adjoint → target` are empty by the weight argument
-(`ModularCurveAdjointMapsNonexistence`); `cover → target` is still excluded by the predicate. -/
+(`ModularCurveAdjointMapsNonexistence`); `cover → target` (`g ↦ (g, 1)`) is allowed. -/
 theorem allowed_of_mapsDatum {G₁ G₂ : AffineGroupHopf.{0, 0} ℚ}
     (f : AffineGroupHopf.Hom G₁ G₂) {X Y : boundary.Datum}
     (h : boundary.MapsDatum f X Y) : DatumMapAllowed X Y := by
@@ -134,7 +134,7 @@ def packageObj (P : ModularGenericPackage p hp) :
 
 /-- The actual comparison morphism of a package in each allowed direction: the
 identity, the cover-to-adjoint quotient, the toric-target-to-cover isomorphism,
-and their composite. -/
+its inverse (the section `g ↦ (g, 1)` on Shimura varieties), and their composite. -/
 def packageMap (P : ModularGenericPackage p hp) :
     (X Y : boundary.Datum) → DatumMapAllowed X Y →
       ((packageObj P X).carrier ⟶ (packageObj P Y).carrier)
@@ -145,7 +145,7 @@ def packageMap (P : ModularGenericPackage p hp) :
   | .target, .adjoint, _ => P.targetToAdjoint
   | .target, .target, _ => 𝟙 _
   | .adjoint, .cover, h => h.elim
-  | .cover, .target, h => h.elim
+  | .cover, .target, _ => haveI := P.targetToCover_isIso; inv P.targetToCover
   | .adjoint, .target, h => h.elim
 
 /-- The chosen algebraic package family. It attaches its three scheme
@@ -164,7 +164,10 @@ def packageFamily (P : ModularGenericPackage p hp) :
     cases X <;> cases Y
     · exact Category.id_comp _
     · exact P.coverToAdjoint_over
-    · exact h.elim
+    · haveI := P.targetToCover_isIso
+      change inv P.targetToCover ≫ P.targetObject.structureMorphism = _
+      rw [← P.targetToCover_over, IsIso.inv_hom_id_assoc]
+      rfl
     · exact h.elim
     · exact Category.id_comp _
     · exact h.elim
@@ -175,7 +178,8 @@ def packageFamily (P : ModularGenericPackage p hp) :
     cases X <;> cases Y
     · exact (inferInstance : IsIntegralHom (𝟙 (packageObj P .cover).carrier))
     · exact P.coverToAdjoint_integral
-    · exact h.elim
+    · haveI := P.targetToCover_isIso
+      exact (inferInstance : IsIntegralHom (inv P.targetToCover))
     · exact h.elim
     · exact (inferInstance : IsIntegralHom (𝟙 (packageObj P .adjoint).carrier))
     · exact h.elim

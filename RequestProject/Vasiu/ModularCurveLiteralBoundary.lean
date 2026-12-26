@@ -151,7 +151,7 @@ noncomputable def datumHodge :
 an actual morphism commuting with the actual Deligne morphisms (Va3 2.4). The directions
 `adjoint → cover` and `adjoint → target` are stated like the others; that they are empty is a
 theorem (`ModularCurveAdjointMapsNonexistence.not_mapsDatum_adjoint_cover`, `..._target`). The
-direction `cover → target` is still excluded, although it is genuine.  The
+direction `cover → target` (`g ↦ (g, 1)`) is genuine and is stated like the others.  The
 realization includes coordinate equivalences and the pointwise base-change
 diagram, so it does not use `HEq` to tag a rational map with an intended
 constant. -/
@@ -169,9 +169,10 @@ def MapsDatum {G₁ G₂ : AffineGroupHopf ℚ}
   | .adjoint, .adjoint => Nonempty (HodgeMapRealization f
       (datumRealGroup .adjoint) (datumRealGroup .adjoint)
       (datumHodge .adjoint) (datumHodge .adjoint))
-  -- `GL₂ → GL₂ × Gₘ, g ↦ (g, 1)` IS a Hodge-compatible map; this direction is genuine but not
-  -- yet carried by the modular generic families (`DatumMapAllowed`), so it stays excluded here.
-  | .cover, .target => False
+  -- `GL₂ → GL₂ × Gₘ, g ↦ (g, 1)` is a Hodge-compatible map: this direction is genuine.
+  | .cover, .target => Nonempty (HodgeMapRealization f
+      (datumRealGroup .cover) (datumRealGroup .target)
+      (datumHodge .cover) (datumHodge .target))
   | .adjoint, .target => Nonempty (HodgeMapRealization f
       (datumRealGroup .adjoint) (datumRealGroup .target)
       (datumHodge .adjoint) (datumHodge .target))

@@ -26,7 +26,7 @@ def packageMap (P : ModularGenericMapPackage p hp) :
   | .target, .adjoint, _ => P.targetToCover ≫ P.coverToAdjoint
   | .target, .target, _ => 𝟙 _
   | .adjoint, .cover, h => h.elim
-  | .cover, .target, h => h.elim
+  | .cover, .target, _ => haveI := P.targetToCover_isIso; inv P.targetToCover
   | .adjoint, .target, h => h.elim
 
 def packageFamily (P : ModularGenericMapPackage p hp) :
@@ -42,7 +42,10 @@ def packageFamily (P : ModularGenericMapPackage p hp) :
     cases X <;> cases Y
     · exact Category.id_comp _
     · exact P.coverToAdjoint_over
-    · exact h.elim
+    · haveI := P.targetToCover_isIso
+      change inv P.targetToCover ≫ P.targetObject.structureMorphism = _
+      rw [← P.targetToCover_over, IsIso.inv_hom_id_assoc]
+      rfl
     · exact h.elim
     · exact Category.id_comp _
     · exact h.elim
@@ -57,7 +60,8 @@ def packageFamily (P : ModularGenericMapPackage p hp) :
     cases X <;> cases Y
     · exact (inferInstance : IsIntegralHom (𝟙 P.coverObject.carrier))
     · exact P.coverToAdjoint_integral
-    · exact h.elim
+    · haveI := P.targetToCover_isIso
+      exact (inferInstance : IsIntegralHom (inv P.targetToCover))
     · exact h.elim
     · exact (inferInstance : IsIntegralHom (𝟙 P.adjointObject.carrier))
     · exact h.elim
