@@ -664,3 +664,21 @@ input, so it stays after (1) and (2).
        compatible with the level isos (generic fibre of C.levels K ≅ Sh_{H_p×K}(G2)_{E(G1)}).
   With (T1)-(T3), B2/B3 are formal (gluing of the open-closed image of 3.2.15 generic through the isos). Not started:
   it fixes the shape of the boundary for step 6 as well, so it is a design choice; recorded.
+- 15:25 UTC: Va3/ShimuraPrimeToPTower.lean `PrimeToPShimuraTower` (T1, T2; cac3270) and
+  Va3/ShimuraGenericTower.lean `ShimuraGenericData.ofTowerGeneric`: hrange and hη are now DERIVED from
+  (L2-gen) hX covers the generic fibre of U and (L1-gen) j lands in the generic fibre of V (plus surjectivity
+  of M → M/K₂, which LevelRegular/hfin gives). Remaining inputs of the generic data: the tower of G₁ (T2),
+  hX with hσ (L2), j with hcomm (L1).
+- Non-vacuity of PrimeToPShimuraTower on GL2: NOT checkable now. The repo has a GL2 ModelGeometryBoundary
+  (Vasiu/StandardModularFixedModelBoundary.lean `modularModelGeometryBoundary`) but no GL2 ShimuraTowerBoundary
+  (hodge domains, level changes, complex uniformization of modular curves are not built). Fields not checked on
+  GL2: all of T1, T2 (levelIso, levelIso_over, levelIso_transition, isLimit, transition_finite). The analogous
+  facts for the integral GL2 tower ARE proved (modular_isFinite_transition, modularFullTower_isLimitOfLevels).
+- Next (B2/B3 derivation of j and L2): fields to add, as inputs with sources:
+  (T3) [De2 2.7, 5.4]: the generic fibre of the full model C of (G₂,X₂) over O_(v₁) is the base change of the
+       prime-to-p tower of G₂ along Frac O_(v₁) ← Frac O_(v₂), Γ₂-equivariantly, compatibly with the levels;
+  (T4) [De2 5.4, Va3 2.4]: the infinite-level functoriality map Sh(G₁)/H_p,1 → Sh(G₂)/H_p,2 ×_{E₂} E₁,
+       ϕ-equivariant, compatible at each level with finiteMapFunctoriality (remark3214Hom).
+  Then: j := 3.2.15-generic open-closed immersion at level K₂ composed with the (T3) level iso and the open
+  immersion of the generic fibre (genericInclusion is open for a DVR); L2 := (T4) composed with (T3), with U
+  defined as the closure of its image (Va3 6.2.3).
