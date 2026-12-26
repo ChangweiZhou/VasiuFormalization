@@ -19,8 +19,7 @@ universe u
 variable {X S : Scheme.{u}} (g : X ⟶ S) (π : Γ(S, ⊤))
 
 theorem resTo_appTop (W : X.Opens) : resTo (g.appTop π) W = g.appLE ⊤ W le_top π := by
-  simp [resTo, Scheme.Hom.appLE, Scheme.Hom.appTop]
-  rfl
+  simp [resTo, Scheme.Hom.appLE, Scheme.Hom.appTop] <;> rfl
 
 theorem htors_of_piNormal (h : PiNormal g π) :
     ∀ V : X.Opens, IsAffineOpen V → ∀ (n : ℕ) (r : Γ(X, V)),
