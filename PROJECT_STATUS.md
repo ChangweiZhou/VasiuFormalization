@@ -18,6 +18,14 @@ the DVR point extension of the full affine model and extension across codimensio
 model and no purity theorem occur. The generic identification with the modular Shimura variety and
 its Hecke equivariance remain open, so M1 is not complete.
 
+**Lean 4.37.0 and TauCeti, 2026-12-26.** The project is on Lean `v4.37.0` with Mathlib `b19a33d`
+and depends on TauCeti `v4.37.0` (`8da081f`) through the bridge files `RequestProject/Bridge/TauCeti*.lean`.
+About 110 files were ported, with no statement changed; see `docs/LEAN_4_37_MIGRATION.md`. On these
+pins, `stage_isCanonicalModel_of_cmMainTheorem` (the generic fibre is the canonical model, given
+the main theorem of complex multiplication with level, `CMMainTheorem`) compiles with the real
+TauCeti Artin map and the standard axioms only. `CMMainTheorem` itself is open; its lemma groups
+1, 2, 4a–4d and 5a are proved.
+
 **Toolchain update, 2026-12-25.** The project moved from Lean/Mathlib `v4.28.0` to Lean
 `v4.37.0-rc1` with Mathlib `6b934b0` (2026-12-02), through Mathlib `v4.31.0` and `v4.34.0`,
 and now depends on AxiomMath/Stacks (`0fda226`) through the single bridge file
