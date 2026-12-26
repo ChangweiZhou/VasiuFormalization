@@ -52,3 +52,21 @@ Paper source: repo file arXiv-math0307098v1.gz (Va2.tex, 2003 v1); extracted to 
   transitions (boundary has no identity FiniteShimuraQuadrupleMap).
 - Next: relate the old `Va3Lemma623TransferTheorem` (GST 8.2.4) to `Lemma623Statement` (rename/document),
   then the six transfer items, then the cover→target item.
+
+## Progress (2026-12-26 02:30 UTC)
+- 2.4 cover→target DONE (2438200): MapsDatum .cover .target = Nonempty HodgeMapRealization;
+  DatumMapAllowed allows it; both package families carry it as inv targetToCover.
+  (Existence of the realization for g ↦ (g,1) is not proved; not needed by any consumer.)
+- Item 1 DONE (9831352): `sourceComponent_smooth` removed from Va3SourceIntegralComponent and
+  Va3GaloisComponentDescentDatum; Va3AmbientIntegralData.hom_ext is now for FLAT sources
+  (ofFiniteLevelEP and its two modular callers now need [IsDomain O_(v2)] [IsSeparated M_(v2)]);
+  legacy endpoint keeps the smoothness as the visible field Va3Lemma623SourceData.legacyComponentSmooth;
+  descendedComponent_smooth / componentInducedTargetModel_smooth / ..._isICM / targetNormalizationModel_isICM
+  take it as an explicit hypothesis.
+- Items 2-3 structural part DONE (b94252a): Va3Remark3215CompactLevelOpenClosed lost the phantom
+  `hcompact` index; T removed from Va3Lemma623SourceData and va3Lemma623TransferTheorem.
+- Remaining: item 3 proof (open-closed comparison at the finite quotient from the ALL-LEVEL
+  open-closed embedding + quotient by H0, per Va3 3.2.15 "M/H0 is open closed in M1/H0"),
+  item 4 (finite quotient = target normalization), items 5-6 (instantiate
+  SourceFaithfulFiniteLevelTransferData, connect to endpoint), and the legacyComponentSmooth field
+  (goes once the endpoint is moved to the finite quotient).
