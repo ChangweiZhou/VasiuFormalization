@@ -832,3 +832,9 @@ input, so it stays after (1) and (2).
   Vset/Wset, Wset_mono, Wset_translate (Hecke), directed_W, stable_W (given cofinal admissible levels).
   Next: (B1) the model M' := inter (W D R) with interAction; (B2) at each admissible K₂ with K₁ = φ⁻¹K₂,
   q : M' → V(K₂) is geometric (G1-G5 as before, G6 via the generic identification OPEN-9 and π-normality).
+- 18:55 UTC done: Va3/ClosedPieceModel (Inputs: finite transitions, uniformizer, ϕ continuous+proper, (I2)
+  GenericLevelEmbedding at every K₁ below any K₀, surjective generic projections, equivariance, liesOver,
+  isLimit + finite transitions of N; admissible_of_embedding, cofinal, model/incl/action/flat/lift) and
+  Va3/ClosedPieceGeneric: OPEN-9 iso genericIso : (generic fibre of the closed piece) ≅ N (θ via N's limit,
+  liftη; standard axioms). Equivariance/level-compatibility of genericIso still to state.
+  Next: levels q_{K₁} : M' → V(K₂(K₁)) and IsFiniteLevelQuotient via GeometricLevelQuotient.
