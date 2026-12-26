@@ -1,5 +1,6 @@
 import RequestProject.Conditional.Va3InducedFullModel
 import RequestProject.Conditional.SourceFaithfulFiniteLevelTransfer
+import RequestProject.Conditional.SchemeNormalization
 
 /-!
 # The source-faithful transfer data of the induced model (Va3 6.2.3; transfer items 3 and 5)
@@ -112,5 +113,51 @@ theorem inducedTransferGeometry (H : CompactOpenSubgroup Γ₁) (hH : H.toSubgro
       hsurj H)
     (inducedToAmbient_isClosedImmersion C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase'
       genericDense hsurj H)
+
+end VasiuICM.ICMGeometry.FullPrimeToPSourceConclusion
+
+/-! ## Transfer item 4: the finite quotient is a normalization in the ambient level
+
+As soon as the finite quotient `C₁/H` is its own normalization in its generic fibre (true for a
+smooth scheme over a DVR; the repository proves this only in examples), it is the normalization of
+`C/K₂` in that generic fibre, through the closed open comparison (`comp_integral_id`). -/
+
+namespace VasiuICM.ICMGeometry.FullPrimeToPSourceConclusion
+
+open AlgebraicGeometry CategoryTheory VasiuICM.FiniteLevel VasiuICM.FiniteLevel.InducedQuotient
+
+variable {O : Type} [CommRing O] {Γ : Type} [Group Γ] [TopologicalSpace Γ] [IsTopologicalGroup Γ]
+  {Γ₁ : Type} [Group Γ₁] [TopologicalSpace Γ₁] [IsTopologicalGroup Γ₁]
+  {T : HealthyRegularTestClass O} (C : FullPrimeToPSourceConclusion Γ T)
+
+attribute [local instance] inducedToAmbient_isClosedImmersion
+
+theorem inducedLevel_isNormalizationOfIn (ϕ : Γ₁ →* Γ) (U : C.model.Opens)
+    (hUc : IsClosed (U : Set C.model))
+    (hU : ∀ γ ∈ ϕ.range, ∀ x ∈ (U : Set C.model), (C.action γ).toHom.base x ∈ (U : Set C.model))
+    (base₁ : CompactOpenSubgroup Γ₁) (hbase : base₁.toSubgroup.map ϕ ≤ C.baseLevel.toSubgroup)
+    (hgood : ∀ K₁ : CompactOpenSubgroup Γ₁, ∃ K₂ : CompactOpenSubgroup Γ,
+      IsGood C.action ϕ U K₁.toSubgroup K₂.toSubgroup)
+    (hϕ : Continuous ϕ) (hprop : ∀ K₂ : CompactOpenSubgroup Γ, IsCompact (ϕ ⁻¹' (K₂ : Set Γ)))
+    (hbase' : ∀ K₂ : CompactOpenSubgroup Γ, K₂.toSubgroup ≤ C.baseLevel.toSubgroup →
+      K₂.toSubgroup.comap ϕ ≤ base₁.toSubgroup)
+    (genericDense : ∀ {Y : Scheme.{0}} (fY : Y ⟶ baseScheme O),
+      T.IsHealthyRegular fY → DenseRange (genericFibreProj fY).base)
+    (hsurj : Surjective (U.ι ≫ C.structureMorphism)) (H : CompactOpenSubgroup Γ₁)
+    [QuasiCompact (genericFibreProj ((C₁ C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase'
+      genericDense hsurj).levels H).structMor)]
+    [QuasiSeparated (genericFibreProj ((C₁ C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase'
+      genericDense hsurj).levels H).structMor)]
+    (hnorm : SchemeNormalization.IsNormalizationOfIn
+      (genericFibreProj ((C₁ C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase' genericDense
+        hsurj).levels H).structMor) (𝟙 _)) :
+    SchemeNormalization.IsNormalizationOfIn
+      (genericFibreProj ((C₁ C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase' genericDense
+        hsurj).levels H).structMor ≫
+        inducedToAmbient C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase' genericDense hsurj H)
+      (inducedToAmbient C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase' genericDense hsurj H) := by
+  have := inducedToAmbient_isClosedImmersion C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase'
+    genericDense hsurj H
+  exact SchemeNormalization.IsNormalizationOfIn.comp_integral_id _ _ hnorm
 
 end VasiuICM.ICMGeometry.FullPrimeToPSourceConclusion
