@@ -337,3 +337,86 @@ theorem mem_range_of_pow_mul_mem {A B : Type*} [CommRing A] [CommRing B] [Algebr
   rw [← hcomm, ha₀, hx]
 
 end VasiuICM.IntegralBirational
+
+/-! ## Local-to-global: a ring whose localizations at maximal ideals are normal domains -/
+
+namespace VasiuICM.IntegralBirational
+
+theorem closed_away_of_localizations {A : Type*} [CommRing A] (s : A)
+    (hs : ∀ (n : ℕ) (a : A), s ^ n * a = 0 → a = 0)
+    (hloc : ∀ (m : Ideal A) [m.IsMaximal],
+      IsDomain (Localization.AtPrime m) ∧ IsIntegrallyClosed (Localization.AtPrime m)) :
+    ∀ x : Localization.Away s, IsIntegral A x → ∃ a : A, algebraMap A _ a = x := by
+  intro x hx
+  let I : Ideal A :=
+    { carrier := {r | ∃ a : A, algebraMap A (Localization.Away s) a = algebraMap A _ r * x}
+      add_mem' := by
+        rintro r r' ⟨a, ha⟩ ⟨a', ha'⟩
+        exact ⟨a + a', by rw [map_add, ha, ha', map_add, add_mul]⟩
+      zero_mem' := ⟨0, by simp⟩
+      smul_mem' := by
+        rintro c r ⟨a, ha⟩
+        exact ⟨c * a, by rw [map_mul, ha, smul_eq_mul, map_mul, mul_assoc]⟩ }
+  suffices hI : I = ⊤ by
+    obtain ⟨a, ha⟩ : (1 : A) ∈ I := hI ▸ Submodule.mem_top
+    exact ⟨a, by rw [ha, map_one, one_mul]⟩
+  by_contra hne
+  obtain ⟨m, hm, hIm⟩ := Ideal.exists_le_maximal I hne
+  obtain ⟨hdom, hic⟩ := hloc m
+  set Am := Localization.AtPrime m
+  set sm := algebraMap A Am s
+  have hsm : sm ≠ 0 := by
+    intro h0
+    rw [← map_zero (algebraMap A Am), IsLocalization.eq_iff_exists m.primeCompl] at h0
+    obtain ⟨⟨u, hu⟩, hu0⟩ := h0
+    have : s ^ 1 * u = 0 := by simpa [mul_comm] using hu0
+    exact hu (by rw [hs 1 u this]; exact m.zero_mem)
+  -- the map `A[1/s] → A_m[1/s]`
+  let φ : Localization.Away s →+* Localization.Away sm := Localization.awayMap (algebraMap A Am) s
+  have hφ : ∀ a : A, φ (algebraMap A _ a) = algebraMap Am _ (algebraMap A Am a) := fun a =>
+    IsLocalization.map_eq _ a
+  have hint : IsIntegral Am (φ x) := by
+    obtain ⟨p, hp, hpx⟩ := hx
+    refine ⟨p.map (algebraMap A Am), hp.map _, ?_⟩
+    have h1 : φ (Polynomial.eval₂ (algebraMap A _) x p) =
+        Polynomial.eval₂ (φ.comp (algebraMap A _)) (φ x) p := Polynomial.hom_eval₂ _ _ _ _
+    rw [hpx, map_zero] at h1
+    have hcomp : φ.comp (algebraMap A (Localization.Away s)) =
+        (algebraMap Am (Localization.Away sm)).comp (algebraMap A Am) := RingHom.ext hφ
+    rw [hcomp] at h1
+    rw [Polynomial.eval₂_map]
+    exact h1.symm
+  obtain ⟨a', ha'⟩ := closed_away_of_isIntegrallyClosed sm hsm (φ x) hint
+  obtain ⟨⟨a, t⟩, hat⟩ := IsLocalization.surj m.primeCompl a'
+  -- `φ (t x - a) = 0`
+  have hzero : φ (algebraMap A _ (t : A) * x - algebraMap A _ a) = 0 := by
+    rw [map_sub, map_mul, hφ, hφ, ← ha', ← map_mul, mul_comm, ← hat, map_mul, sub_self]
+  -- an element of `A[1/s]` killed in `A_m[1/s]` is killed by some `u ∉ m`
+  obtain ⟨n, b, hnb⟩ := IsLocalization.Away.surj s (algebraMap A _ (t : A) * x - algebraMap A _ a)
+  have hb : φ (algebraMap A _ b) = 0 := by rw [← hnb, map_mul, hzero, zero_mul]
+  rw [hφ] at hb
+  obtain ⟨⟨w, k, hwk⟩, hk⟩ := (IsLocalization.map_eq_zero_iff (Submonoid.powers sm) _ _).1 hb
+  change w * algebraMap A Am b = 0 at hk
+  rw [← hwk] at hk
+  change sm ^ k * algebraMap A Am b = 0 at hk
+  rw [← map_pow, ← map_mul, IsLocalization.map_eq_zero_iff m.primeCompl] at hk
+  obtain ⟨⟨u, hu⟩, hu0⟩ := hk
+  -- so `u t ∈ I`
+  have hut : u * t ∈ I := by
+    refine ⟨u * a, ?_⟩
+    have hunit : IsUnit (algebraMap A (Localization.Away s) (s ^ (k + n))) :=
+      by rw [map_pow]; exact (IsLocalization.Away.algebraMap_isUnit s).pow (k + n)
+    apply hunit.mul_left_cancel
+    have hu0' : u * (s ^ k * b) = 0 := hu0
+    have e1 : algebraMap A (Localization.Away s) (u * s ^ k * b) = 0 := by
+      rw [show u * s ^ k * b = u * (s ^ k * b) by ring, hu0', map_zero]
+    have e2 : algebraMap A (Localization.Away s) (u * s ^ k * b) =
+        algebraMap A _ (u * s ^ k) * ((algebraMap A _ (t : A) * x - algebraMap A _ a) *
+          algebraMap A _ s ^ n) := by
+      rw [hnb, map_mul]
+    rw [e2] at e1
+    simp only [map_mul, map_pow, pow_add] at e1 ⊢
+    linear_combination -e1
+  exact (m.primeCompl.mul_mem hu t.2) (hIm hut)
+
+end VasiuICM.IntegralBirational
