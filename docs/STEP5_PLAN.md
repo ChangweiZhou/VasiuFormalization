@@ -305,3 +305,88 @@ not attempted inside step 5. Recorded as OPEN-5 (D2-a..d).
   (K∩K₂)-cosets, since U is (K∩K₂)-invariant), exists_not_mem_translates (Mathlib
   isBasis_preimage_isAffineOpen). inducedFullModel' has only the Shimura input hgood (3.2.14, OPEN-1)
   plus the group inputs hϕ, hprop, hbase, hbase', genericDense, hsurj.
+- DONE e28901b + next (Conditional/Va3InducedTransferData.lean, standard axioms), transfer items on the
+  source-faithful side for the induced model C₁ = inducedFullModel':
+  item 3: inducedToAmbient (C₁/H → C/K₂) is an open AND closed immersion (proved, no hypothesis);
+  item 5: inducedTransferData : SourceFaithfulFiniteLevelTransferData C₁ H … (generic object = the
+    generic fibre of C₁/H itself), inducedTransferGeometry = transferGeometry with hopen/hclosed proved;
+  item 4: inducedLevel_isNormalizationOfIn: C₁/H is the normalization of C/K₂ in its generic fibre,
+    given hnorm (C₁/H is its own normalization in its generic fibre). hnorm is true for smooth
+    schemes over a DVR, but the repo has no general lemma (smooth over DVR ⇒ normal ⇒ integrally closed
+    in the generic fibre); only concrete instances (StandardModularLevelThreeModelNormalization).
+  item 6 (connect to the endpoint ExistsICM / Lemma623Statement) rests on OPEN-2 (generic
+    identification with Sh(G₁), E(G₁)=E(G₂) [De1 3.8]) and on transporting the model from O_(v₂) to
+    O_(v₁): NOT done.
+- 06:15 UTC CLOSED item 4: inducedLevel_isNormalizationOfIn_of_le (bbd3aa2) — for H ≤ base₁ and O an
+  integrally closed domain, hnorm follows from smoothTower.smooth + the repo's
+  Foundations/GenericFibreNormalization.smooth_genericFibreProj_isNormalization_id. (My earlier note
+  that the repo lacked this lemma was wrong.) Full build 37,169 jobs EXIT 0; main fast-forwarded to
+  bbd3aa2 and read back from GitHub.
+  Step 5 still NOT finished: OPEN-1 (3.2.14), OPEN-2 (3.2.15/De1 3.8), OPEN-5 (direction 2), item 6.
+- 06:10 UTC step 6 started: DELIGNE_115_PLAN.md (lemma list for De1 1.15 / 3.2.14 and for 3.3.2).
+  L4, L5, L6a proved (17a78d9). OPEN-1 refinement: hgood is stronger than 3.2.14; plan to replace it
+  by the finite-level open-closed immersion U/K₁ → M₂/K₂ (paper-faithful), see DELIGNE_115_PLAN.
+- 06:14 UTC OPEN-1 RESTATED (8ac1e44, standard axioms). Conditional/Va3InducedLevel.lean:
+  OLD condition (kept, renamed IsStabilizerGood): ϕ(K₁) ≤ K₂ and every k ∈ K₂ moving a point of U
+    into U acts on all of U as some ϕ(γ), γ ∈ K₁. Stronger than Va3; true for neat K₂ only through
+    facts not in Va3 (stabilisers at infinite level lie in the closure of Z(ℚ)∩K₂).
+  NEW condition IsGood ρ ϕ U hU K₁ K₂: ϕ(K₁) ≤ K₂ and for every K₂' ≤ K₂ with ϕ(K₁) ≤ K₂' (and
+    closed translates) the morphism U → (its image V ⊆ M/K₂') is the quotient of U by K₁, i.e.
+    U/K₁ ≅ V. This is Va3 3.2.14 (closed embedding after base change to E(G₁,X₁), for K₂ small)
+    together with the finite-level sentence of 3.2.15 (M/H₀ ⊂ M₁/H₀). Openness and closedness of V
+    in M/K₂' are NOT in the hypothesis: they are proved from U open and closed in M
+    (isClosed_inducedPiece; V open as an image piece) — the 6.2.3 hypothesis G^der = G₁^der via 3.2.15.
+  IsStabilizerGood.isGood: old ⇒ new. All downstream files take the new IsGood; old file content is
+    in the same file, and /tmp copy only (git history has the old version at bbd3aa2).
+
+## 2026-12-26 ~08:20 UTC (thread)
+- 3.2.14 for the tower boundary proved relative to inputs (A)-(E): Va3/Remark3214Boundary.lean `remark3214_of_inputs`
+  (commit 82ae0f2); details in DELIGNE_115_PLAN.md.
+- 3.2.15 generic part (OPEN-2, generic only): Va3/Remark3215Generic.lean `remark3215_generic_of_inputs`: with input
+  (F) flatness of the comparison morphism (G^der = G1^der; [De1 1.15, 3.8]) the closed immersion is also an open
+  immersion (Mathlib IsOpenImmersion.of_flat_of_mono). E(G,X)=E(G1,X1) [De1 3.8] not used. Integral part of 3.2.15 open.
+- Link 3.2.14 -> IsGood (6.2.3 dir. 1): NOT done. What it needs (lemma list):
+  (L1) identify the generic fibre of the integral model tower M/K (FullModel C) with Sh_K(G2,X2) of the boundary,
+       compatibly with transitions/levelChange (IsIntegralCanonicalModel gives an iso per level; compatibility with the
+       tower transitions is not a boundary field yet);
+  (L2) U (clopen in M) has generic fibre = image of Sh(G1) at infinite level (needs infinite-level uniformization of
+       M_eta = lim Sh_K, not in the boundary);
+  (L3) from injectivity of Sh_{K1}(G1)(C) -> Sh_{K2}(G2)(C) (3.2.14) derive IsStabilizerGood (each k in K2 with
+       kU meets U acts on U as phi(gamma), gamma in K1): needs (L2) plus reducedness/density of C-points to pass from
+       points to morphisms on U;
+  (L4) then IsStabilizerGood.isGood (exists) gives IsGood.
+  (L1)-(L2) are new boundary inputs; (L3) is provable once they are stated.
+- Nontrivial instance (CM torus in GL2): NOT done. The repo has no concrete ModelGeometryBoundary instance at all
+  (genericShimuraVariety for every (G,H,X,E,w), healthy-regular test classes, finiteMapFunctoriality); building one
+  for a torus needs Sh_K(T) = T(Q)\T(A_f)/K as a zero-dimensional E-scheme with Galois action (Shimura reciprocity
+  for T, = CM main theorem input). Too much is missing; moved on to 3.2.15.
+
+## 2026-12-26 ~08:40 UTC: IsGood link (6.2.3 dir. 1) — STUCK, analysis
+Tried to derive IsGood from 3.2.14 via (L1) generic fibre of M/K = Sh_K(G2) compatibly with transitions and
+(L2) U_eta = Sh(G1) at infinite level. Findings:
+- The repo's sufficient condition IsStabilizerGood (every k in K2 meeting U acts on ALL of U as one phi(gamma)) is
+  in general FALSE when U is disconnected: from 3.2.14 one only gets, for each point u, k.u = phi(gamma_u).u with
+  gamma_u in K1 depending on u (same orbits, not the same element). So (L3) cannot target IsStabilizerGood.
+- IsGood itself (U/K1 = image piece of M/K2') then needs a further fact about the integral tower: a quotient of a
+  pro-etale Galois tower by a closed subgroup is determined by its orbit relation (if two closed subgroups of K2'
+  have the same orbits on the clopen U, they have the same quotient of U). Not in the repo, Mathlib or TauCeti;
+  in Vasiu it is implicit in the Cartesian squares of 3.4.1 (M -> M/H_i pro-etale) and [Mu1, p.112].
+- Missing for the link, as inputs to state: (L1), (L2), (L5) "orbit relation determines the finite-level quotient
+  of U". With them, (L3) = pointwise orbit equality from 3.2.14 (needs C-points dense in U_eta and U reduced:
+  U is normal, generic fibre of finite type over E at finite level so Jacobson; closed points of a finite level
+  have finite residue fields over E, embed in C — same argument as ComplexPointsSuffice) is provable.
+- Not done now (coordinator: record and move on). Same blocker for the integral part of 3.2.15 and transfer item 6.
+
+## Table of stated inputs (all hypotheses, none proved here) — kept current
+| tag | content | source | used by |
+| (A) | comparison maps Sh_{H1}(G1) -> Sh_K(G2)_E finite, unramified for K <= K0 | Va3 2.4, De1 1.15 step 1 | remark3214_of_inputs, remark3215_generic_of_inputs |
+| (B) | comparison maps compatible with level changes | De2 5.4 | same |
+| (C) | Sh_{H1}(G1) finite type over E; Sh_K(G2) separated (and loc. finite type for 3.2.15) | De2 / canonical models | same |
+| (D) | X1 -> X2 injective | De1 1.15 (f injective) | same |
+| (E) | proper discontinuity at K0: rational elements relating two points finite (centre-free) | arithmetic groups; De1 1.15.2 when centre has infinite arithmetic subgroups (needs Chevalley for tori) | same |
+| (F) | comparison map flat (G^der = G1^der) | De1 1.15, 3.8 | remark3215_generic_of_inputs |
+| SB | ShimuraTowerBoundary fields: hodgeDomain(+Map, equivariance), levelChange(+over), basePoint(+compat), uniformization, uniformization_levelChange, uniformization_finiteMap | De2 2.1-2.5, 5.4 | all of the above |
+| 3.3.2 | Lemma332Statement (Gamma transitive on geometric components) | De1 2.5, MS 3.4 | (not yet consumed) |
+| CM | CMMainTheorem (Shimura 5.4 with level) | Shimura | M1 (step 4) |
+| hgood/IsGood | finite-level content of 3.2.14+3.2.15 on the integral tower | Va3 3.2.14, 3.2.15 | Va3InducedFullModel (6.2.3 dir. 1) — OPEN-1 |
+| (L1),(L2),(L5) | proposed, not yet stated in Lean (see above) | Va3 3.4.1, Mu1 p.112 | would discharge IsGood |
