@@ -725,3 +725,9 @@ input, so it stays after (1) and (2).
   𝒦 i := P₂.level (𝒦' i); prove (h1), (h2) from a product form of the level maps (new fields:
   P.level K = H_p × K, i.e. comap along f and restriction away from p), then g := P₁.levelIso ≫ remark3214Hom ≫
   (T3)⁻¹ and ShimuraGenericData.ofTowerOpen.
+- 17:55 UTC (c, first half) DONE (ed94a26, standard axioms): Va3/PrimeToPLevelLink.lean `PrimeToPLevelLink` (product
+  form H_p × K of the levels: ρ : 𝔸_f → A', ι₁, ι₂, res_mem, comap_level with the p-adic hypothesis), `comap_iInf`
+  (h1), `mapAlg_mem_range` (h2), `remark3215_generic_primeToP`: at prime-to-p levels, ∃ K₂ ⊆ K₀ with ϕ⁻¹K₂ = K₁ where
+  Sh_{H_{1,p}×K₁}(G₁) → Sh_{H_{2,p}×K₂}(G₂)_{E₁} is an open and closed immersion, from (A)–(F).
+  Next (c, second half): T3 iso for C at level K₂ and g := P₁.levelIso ≫ remark3214Hom ≫ T3⁻¹; then
+  ShimuraGenericData.ofTowerOpen (needs hV and hg: the infinite-level map hX = (T4) and U ⊇ its image).
