@@ -881,3 +881,19 @@ Sh_{K₁}(G₁) with the generic part of V K₁; proj_jV is the square); (b) GL2
   (iso ∘ remark3214Hom ∘ iso). `inputsOfTowers`, `lemma623Direction1` = closedPieceFullModel of these.
   ψ need not be an open immersion any more and no U is given. Extra named inputs over hdata_of_towers:
   finiteness of C's transitions, a uniformizer, ϕ⁻¹(compact open) compact, ψ over the generic point.
+- 23:30 UTC (standard axioms, all pushed):
+  * ae60a49 ClosedPieceLevelCompat: genericIso_level (𝓜_L ≅ N compatible with q K₁ and jV), range_jV
+    (jV onto the generic part of V K₁); 0f6e7fd levelGenericIso (generic fibre of V K₁ ≅ Sh_{K₁}(G₁)) and
+    levelGenericIso_over (over L), j_struct. OPEN-9 is now CLOSED (iso, equivariance, levels).
+  * 4ceb0bb ClosedPieceICM.existsICM_of_closedPiece: ExistsICM B Q₁ from a full model C of (G₂,X₂) OVER
+    O_(v₁), the tower P₁ of Q₁ with P₁.level K = H₁ × K, and Inputs. Transfer item 6 = this + OPEN-10.
+  * ClosedPieceRemark3215.remark3215_integral: finite-level integral part of 3.2.15 (𝓜/K₁ open and closed
+    in C/K₂ for some K₂ ≤ K₀ with ϕ⁻¹K₂ = K₁).
+- OPEN-10 (new): base change of a full prime-to-p model along the étale map O_(v₂) → O_(v₁) [Mi3 4.7]
+  (EP, levels as quotients, smooth tower, limit), needed to feed ExistsICM B Q₂ into existsICM_of_closedPiece.
+  Not in the repo; Stacks/Mathlib have flat base change of schemes but not of categorical quotients.
+- GL2 Lean instance of `Inputs` (ϕ = id): NOT done. Missing: a generic tower (FiniteLevelSystem on the
+  generic fibre of the GL2 full model), i.e. that the level projections restricted to the generic fibre
+  are quotients. Route: GeometricLevelQuotient conditions are local on the target, so they restrict to
+  the generic open once they hold for the GL2 levels (invariant sections via qU_exists_app_of_isGood +
+  isGood_id). Recorded; the on-paper G₁ × G_m check covers consistency of every hypothesis meanwhile.
