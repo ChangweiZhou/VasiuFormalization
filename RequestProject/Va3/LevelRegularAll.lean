@@ -2,6 +2,7 @@ import RequestProject.Va3.IsGoodFullPrimeToP
 import RequestProject.Va3.InvariantQuotientScheme
 import RequestProject.Va3.FiniteOrbits
 import RequestProject.Va3.SectionContinuity
+import RequestProject.Va3.GeometricQuotientDescent
 
 /-!
 # Regularity of every level of a full model with finite transitions (OPEN-7)
@@ -130,5 +131,106 @@ theorem proj_finite_orbits (K : CompactOpenSubgroup Γ) (W : (C.levels K).Q.Open
   exact FiberOrbit.finite_range_secMap _ _ (proj_invariant C K)
     (σL_one C K) (σL_mul C K) W b
     (proj_isOpen_stab C hfin K W hW b)
+
+include hfin in
+/-- **Every level of a full model with finite transitions is regular** (OPEN-7). For a compact
+open `K`, also one not contained in `H₀`, the level `M/K` is reduced, `π`-normal on affine opens
+for every regular `π` of `O`, has finite transitions below it and a surjective projection. -/
+theorem levelRegular_of_finite (K : CompactOpenSubgroup Γ) : LevelRegular C K := by
+  haveI : IsAffine (baseScheme O) := inferInstanceAs (IsAffine (Spec (CommRingCat.of O)))
+  haveI : Flat C.structureMorphism := C.core.flat
+  haveI : IsIntegralHom (C.levels K).proj :=
+    isIntegralHom_proj_of_finite C.isLimitOfLevels hfin K
+  let K' := K.inf C.baseLevel
+  have hK'K : K'.toSubgroup ≤ K.toSubgroup := inf_le_left
+  have hK'0 : K'.toSubgroup ≤ C.baseLevel.toSubgroup := inf_le_right
+  have hreg' := levelRegular_of_le C hK'0
+  haveI : IsReduced (C.levels K').Q := hreg'.reduced
+  let t := C.levels.transition hK'K
+  haveI : IsFinite t := hfin hK'K
+  let p' := (C.levels K').proj
+  let p := (C.levels K).proj
+  have hpt : p' ≫ t = p := C.levels.proj_transition hK'K
+  have hcat : ∀ {T' : Scheme.{0}} (g : C.model ⟶ T'), (∀ i, σL C K i ≫ g = g) →
+      ∃! h : (C.levels K).Q ⟶ T', p ≫ h = g := fun g hg =>
+    (C.levels K).isQuotient.universal g (fun γ hγ => hg ⟨γ, hγ⟩)
+  have horb := fun U hU b => proj_finite_orbits C hfin K U hU b
+  have hinjp : ∀ W, IsAffineOpen W → Function.Injective (p.app W) := fun W hW =>
+    InvariantQuotientScheme.app_injective_of_isQuotient p (σL C K) (proj_invariant C K) horb
+      hcat W hW
+  have hle : ∀ W : (C.levels K).Q.Opens, p ⁻¹ᵁ W ≤ p' ⁻¹ᵁ (t ⁻¹ᵁ W) := fun W => by
+    rw [← Scheme.Hom.comp_preimage, hpt]
+  have hcomp : ∀ W : (C.levels K).Q.Opens,
+      t.app W ≫ p'.appLE (t ⁻¹ᵁ W) (p ⁻¹ᵁ W) (hle W) = p.app W := fun W => by
+    rw [Scheme.Hom.app_eq_appLE, Scheme.Hom.appLE_comp_appLE, Scheme.Hom.app_eq_appLE]
+    exact GeometricQuotient.appLE_congr' hpt _ _ _ _
+  have hinjt : ∀ W, IsAffineOpen W → Function.Injective (t.app W) := fun W hW x y hxy => by
+    apply hinjp W hW
+    rw [← hcomp W, CommRingCat.comp_apply, CommRingCat.comp_apply, hxy]
+  -- `t` is scheme-theoretically dominant
+  haveI : IsSchemeTheoreticallyDominant t := by
+    refine ⟨Scheme.IdealSheafData.ext (funext fun U => ?_)⟩
+    rw [t.ker_apply U, Scheme.IdealSheafData.ideal_bot]
+    exact (RingHom.injective_iff_ker_eq_bot _).1 (hinjt U U.2)
+  refine ⟨IsSchemeTheoreticallyDominant.isReduced t, fun π hπ W hW => ?_,
+    fun _ _ h _ => hfin h, ?_⟩
+  · -- `π`-normality
+    let πA := (C.levels K).structMor.appLE ⊤ W le_top π
+    have hW' : IsAffineOpen (t ⁻¹ᵁ W) := IsAffineHom.isAffine_preimage W hW
+    have hpW : IsAffineOpen (p ⁻¹ᵁ W) := IsAffineHom.isAffine_preimage W hW
+    have hfπ : t.app W πA = (C.levels K').structMor.appLE ⊤ (t ⁻¹ᵁ W) le_top π := by
+      rw [Scheme.Hom.app_eq_appLE, ← CommRingCat.comp_apply]
+      exact congrArg (fun φ : Γ(baseScheme O, ⊤) ⟶ _ => φ π)
+        ((Scheme.Hom.appLE_comp_appLE t (C.levels K).structMor ⊤ W (t ⁻¹ᵁ W) le_top le_rfl).trans
+          (GeometricQuotient.appLE_congr' (C.levels.transition_structMor hK'K) _ _ _ _))
+    have hgπ : p.app W πA = C.structureMorphism.appLE ⊤ (p ⁻¹ᵁ W) le_top π := by
+      rw [Scheme.Hom.app_eq_appLE, ← CommRingCat.comp_apply]
+      exact congrArg (fun φ : Γ(baseScheme O, ⊤) ⟶ _ => φ π)
+        ((Scheme.Hom.appLE_comp_appLE p (C.levels K).structMor ⊤ W (p ⁻¹ᵁ W) le_top le_rfl).trans
+          (GeometricQuotient.appLE_congr' (C.levels K).proj_structMor _ _ _ _))
+    have hMtors : ∀ (n : ℕ) (b : Γ(C.model, p ⁻¹ᵁ W)), p.app W πA ^ n * b = 0 → b = 0 :=
+      fun n b h => FlatTorsion.eq_zero_of_pow_mul C.structureMorphism π hπ _ hpW n b
+        (by rw [← hgπ]; exact h)
+    have htorsA : ∀ (n : ℕ) (a : Γ((C.levels K).Q, W)), πA ^ n * a = 0 → a = 0 := fun n a h => by
+      apply hinjp W hW
+      rw [map_zero]
+      apply hMtors n
+      rw [← map_pow, ← map_mul, h, map_zero]
+    refine ⟨htorsA, ?_⟩
+    obtain ⟨hRtors, hRcl⟩ := hreg'.piNormal π hπ (t ⁻¹ᵁ W) hW'
+    rw [← hfπ] at hRtors hRcl
+    refine VasiuICM.IntegralBirational.closed_of_factor (t.app W).hom
+      (p'.appLE (t ⁻¹ᵁ W) (p ⁻¹ᵁ W) (hle W)).hom πA ?_ hRtors hRcl ?_
+    · intro x y hxy
+      apply hinjp W hW
+      rw [← hcomp W]; exact hxy
+    · intro n r a h
+      set b := p'.appLE (t ⁻¹ᵁ W) (p ⁻¹ᵁ W) (hle W) r
+      have hgf : ∀ y, p'.appLE (t ⁻¹ᵁ W) (p ⁻¹ᵁ W) (hle W) (t.app W y) = p.app W y := fun y => by
+        rw [← CommRingCat.comp_apply, hcomp W]
+      have hb : p.app W πA ^ n * b = p.app W a := by
+        have := congrArg (p'.appLE (t ⁻¹ᵁ W) (p ⁻¹ᵁ W) (hle W)) h
+        rw [map_mul, map_pow, hgf, hgf] at this
+        exact this
+      have hinv : ∀ k, secMap (σL C K) p (proj_invariant C K) k W b = b := fun k => by
+        have h1 := congrArg (secMap (σL C K) p (proj_invariant C K) k W) hb
+        rw [map_mul, map_pow, InvariantQuotientScheme.secMap_app_base,
+          InvariantQuotientScheme.secMap_app_base, ← hb] at h1
+        have h2 : p.app W πA ^ n * (secMap (σL C K) p (proj_invariant C K) k W b - b) = 0 := by
+          rw [mul_sub, h1, sub_self]
+        exact sub_eq_zero.1 (hMtors n _ h2)
+      obtain ⟨c, hc⟩ := InvariantQuotientScheme.exists_app_of_isQuotient p (σL C K)
+        (proj_invariant C K) horb hcat W hW b hinv
+      exact ⟨c, by
+        change p'.appLE (t ⁻¹ᵁ W) (p ⁻¹ᵁ W) (hle W) (t.app W c) = b
+        rw [hgf, hc]⟩
+  · -- surjectivity
+    have hrange : Set.range t = Set.univ := by
+      rw [← t.isClosedMap.isClosed_range.closure_eq]
+      exact t.denseRange.closure_eq
+    intro y
+    obtain ⟨x, rfl⟩ := Set.range_eq_univ.1 hrange y
+    obtain ⟨z, rfl⟩ := hreg'.surj x
+    exact ⟨z, by show p z = t (p' z); rw [← Scheme.Hom.comp_apply, hpt]⟩
 
 end VasiuICM.ICMGeometry.FullPrimeToPSourceConclusion
