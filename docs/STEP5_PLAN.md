@@ -714,3 +714,7 @@ input, so it stays after (1) and (2).
   k = Φ((r₁γ₁ g)⁻¹h) ∈ ⨅𝒦 gives (r₁γ₁ g)⁻¹h ∈ H₁ by (h1). Old hinf ⇒ (h1),(h2) (Φ injective), so the old
   theorem stays as a corollary. For the prime-to-p family: (h1) from comap of each level = H_{1,p} × K₁ (needs
   f⁻¹(H_{2,p}) = H_{1,p}), (h2) from the prime-to-p infimum ϕ(K₁) (exists_primeToPLevelFamily).
+- 17:05 UTC (b) DONE (d19a2db, standard axioms): Va3/AdelicDoubleQuotientInjectivityAway.lean
+  `adelicDoubleQuotientMapOfHom_eq_of_forall_away`: hinf replaced by (h1) φ⁻¹(⨅𝒦) = H₁ and (h2) ρ(⨅𝒦) ⊆ φ(G₁(A'))
+  for ρ : 𝔸_f → A' with ℚ ↪ A'. Next: thread it through exists_closedImmersion_remark3214Hom (Remark3214Tower)
+  and remark3215_generic_of_inputs as `_away` variants, then (c).
