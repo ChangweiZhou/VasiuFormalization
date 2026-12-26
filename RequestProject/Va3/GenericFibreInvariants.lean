@@ -82,4 +82,73 @@ theorem exists_pow_mul_of_generic [IsAffineHom q] (g : Y ⟶ S) (π : Γ(S, ⊤)
   refine ⟨k + m, r ^ k * a, ?_⟩
   rw [map_mul, map_pow, pow_add, mul_assoc]
   exact hk
+section Transport
+
+variable {T Z : Scheme.{u}} (σ' : ι → (T ⟶ T)) (q' : T ⟶ Z) (hq' : ∀ i, σ' i ≫ q' = q')
+  (hX : T ⟶ X) [IsOpenImmersion hX] (j : Z ⟶ Y) [IsOpenImmersion j]
+
+omit [IsOpenImmersion hX] [IsOpenImmersion j] in
+private theorem appLE_congr'' {A B : Scheme.{u}} {f f' : A ⟶ B} (h : f = f') (U : B.Opens)
+    (V : A.Opens) (e e') : f.appLE U V e = f'.appLE U V e' := by
+  subst h; rfl
+
+/-- **Invariant sections through open immersions.** Let `q' : T ⟶ Z` be a quotient on sections
+for an action `σ'` (every invariant section over a preimage comes from the base), `hX : T ⟶ X`
+and `j : Z ⟶ Y` open immersions with `q' ≫ j = hX ≫ q`, `hX` intertwining `σ'` and `σ`, and
+`q⁻¹ (range j) ⊆ range hX`. Then over every open `O ⊆ range j` the `σ`-invariant sections of `X`
+over `q⁻¹ O` come from `O`. With `T = Sh(G₁)` at infinite level, `Z = Sh_{K₁}(G₁)`, `X = U`,
+`Y = V` this is the transport of the generic quotient statement to the integral model. -/
+theorem exists_app_of_openImmersion (hcomm : q' ≫ j = hX ≫ q)
+    (hσ : ∀ i, σ' i ≫ hX = hX ≫ σ i) (hrange : q ⁻¹ᵁ j.opensRange ≤ hX.opensRange)
+    (hinv' : ∀ (P : Z.Opens) (b : Γ(T, q' ⁻¹ᵁ P)), (∀ i, secMap σ' q' hq' i P b = b) →
+      ∃ a, q'.app P a = b)
+    (O : Y.Opens) (hO : O ≤ j.opensRange) (b : Γ(X, q ⁻¹ᵁ O))
+    (hb : ∀ i, secMap σ q hq i O b = b) : ∃ a, q.app O a = b := by
+  set P : Z.Opens := j ⁻¹ᵁ O
+  have heq : q' ⁻¹ᵁ P = hX ⁻¹ᵁ (q ⁻¹ᵁ O) := by
+    change (q' ≫ j) ⁻¹ᵁ O = (hX ≫ q) ⁻¹ᵁ O
+    rw [hcomm]
+  have e : q' ⁻¹ᵁ P ≤ hX ⁻¹ᵁ (q ⁻¹ᵁ O) := heq.le
+  set φ := hX.appLE (q ⁻¹ᵁ O) (q' ⁻¹ᵁ P) e
+  have hφinj : Function.Injective φ := by
+    have h1 : IsIso (hX.app (q ⁻¹ᵁ O)) :=
+      hX.isIso_app _ ((q.preimage_mono hO).trans hrange)
+    have h2 : IsIso (T.presheaf.map (homOfLE e).op) := by
+      rw [show (homOfLE e).op = eqToHom (congrArg Opposite.op heq.symm) from Subsingleton.elim _ _]
+      infer_instance
+    have : IsIso φ := by
+      change IsIso (hX.app (q ⁻¹ᵁ O) ≫ T.presheaf.map (homOfLE e).op); infer_instance
+    exact (ConcreteCategory.bijective_of_isIso φ).1
+  -- the pulled back section is invariant
+  have hb' : ∀ i, secMap σ' q' hq' i P (φ b) = φ b := by
+    intro i
+    have hL : φ ≫ secMap σ' q' hq' i P =
+        (σ' i ≫ hX).appLE (q ⁻¹ᵁ O) (q' ⁻¹ᵁ P) (by
+          change q' ⁻¹ᵁ P ≤ σ' i ⁻¹ᵁ (hX ⁻¹ᵁ (q ⁻¹ᵁ O))
+          exact (preimage_le σ' q' hq' i P).trans ((σ' i).preimage_mono e)) := by
+      simp only [φ, secMap, Scheme.Hom.appLE_comp_appLE]
+    have hR : secMap σ q hq i O ≫ φ =
+        (hX ≫ σ i).appLE (q ⁻¹ᵁ O) (q' ⁻¹ᵁ P) (by
+          change q' ⁻¹ᵁ P ≤ hX ⁻¹ᵁ (σ i ⁻¹ᵁ (q ⁻¹ᵁ O))
+          exact e.trans (hX.preimage_mono (preimage_le σ q hq i O))) := by
+      simp only [φ, secMap, Scheme.Hom.appLE_comp_appLE]
+    have := congrArg (fun ψ => ψ b) (hL.trans ((appLE_congr'' (hσ i) _ _ _ _).trans hR.symm))
+    simp only [CommRingCat.comp_apply] at this
+    rw [this, hb i]
+  obtain ⟨a', ha'⟩ := hinv' P (φ b) hb'
+  have hj : IsIso (j.app O) := j.isIso_app O hO
+  refine ⟨inv (j.app O) a', hφinj ?_⟩
+  have hc : q.app O ≫ φ = j.app O ≫ q'.app P := by
+    simp only [φ, Scheme.Hom.app_eq_appLE, Scheme.Hom.appLE_comp_appLE]
+    rw [Scheme.Hom.appLE_comp_appLE]
+    exact (appLE_congr'' hcomm.symm _ _ _ _)
+  have := congrArg (fun ψ => ψ (inv (j.app O) a')) hc
+  simp only [CommRingCat.comp_apply] at this
+  rw [this]
+  have hji : j.app O (inv (j.app O) a') = a' := by
+    rw [← CommRingCat.comp_apply, IsIso.inv_hom_id, CommRingCat.id_apply]
+  rw [hji, ha']
+
+end Transport
+
 end VasiuICM.GenericFibreInvariants

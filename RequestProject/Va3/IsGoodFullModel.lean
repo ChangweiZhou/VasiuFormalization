@@ -170,4 +170,39 @@ theorem isGood_fullModel_of_generic (hUc : IsClosed (U : Set M)) (hlim : IsLimit
   exact isGood_fullModel_of_normal D ϕ U hU K₁ K₂ hK hWc₂ hUc hlim hF π hπ hnorm hs hϕc
     (fun W hW b hb => GenericFibreInvariants.exists_pow_mul_of_generic _ _ _ _ π hgen W hW b hb)
 
+include hK in
+/-- **`IsGood` from normal flat levels and the Shimura generic fibres** (Va3 3.2.15 / 6.2.3,
+direction 1, finite level). The generic input is now given by geometric data, each an input:
+* (L6'') a scheme `T` with a `K₁`-action `σ'` and a map `q' : T ⟶ Z` such that over every open of
+  `Z` the `K₁`-invariant sections of `T` come from `Z` (for `T = Sh(G₁)` at infinite level and
+  `Z = Sh_{K₁}(G₁)`: the level-`K₁` variety is the quotient on sections);
+* (L2) an open immersion `hX : T ⟶ U` intertwining the actions, whose image contains the generic
+  fibre of `U` (the generic fibre of the integral model of `G₁` is `Sh(G₁)`);
+* (L1 with 3.2.15 over `E(G,X)`) an open immersion `j : Z ⟶ V` with `q' ≫ j = hX ≫ q`, whose image
+  contains the generic fibre of `V` (the generic fibre of `M/K₂` is `Sh_{K₂}(G₂)`, and the map from
+  `Sh_{K₁}(G₁)` is an open and closed immersion onto the image of `U`). -/
+theorem isGood_fullModel_of_shimura (hUc : IsClosed (U : Set M)) (hlim : IsLimitOfAllLevels D)
+    (hF : ∀ ⦃H H' : CompactOpenSubgroup Γ⦄ (h : H.toSubgroup ≤ H'.toSubgroup),
+      IsFinite (D.transition h))
+    [IsAffine S] (π : Γ(S, ⊤)) (hπ : IsRegular π) [Flat f] [Flat (D K₂).structMor]
+    (hnorm : VasiuICM.ICMGeometry.IsNormalScheme (D K₂).Q)
+    (hs : Function.Surjective (D K₂).proj)
+    (hϕc : Continuous (fun k : K₁ => ϕ k))
+    {T Z : Scheme.{0}} (σ' : K₁ → (T ⟶ T)) (q' : T ⟶ Z) (hq' : ∀ k, σ' k ≫ q' = q')
+    (hinv' : ∀ (P : Z.Opens) (b : Γ(T, q' ⁻¹ᵁ P)),
+      (∀ k, InvarianceTransfer.secMap σ' q' hq' k P b = b) → ∃ a, q'.app P a = b)
+    (hX : T ⟶ (U : Scheme)) [IsOpenImmersion hX]
+    (j : Z ⟶ (V ρ K₂.toSubgroup (translates ρ U K₂.toSubgroup) hWc₂
+        (translates_stable ρ U K₂.toSubgroup) (D K₂).isQuotient : Scheme)) [IsOpenImmersion j]
+    (hcomm : q' ≫ j = hX ≫ qU ρ U K₂.toSubgroup hWc₂ (D K₂).isQuotient)
+    (hσ : ∀ k, σ' k ≫ hX = hX ≫ GeometricLevelQuotient.τ (restrictActionVia ρ ϕ U hU) K₁ k)
+    (hrange : qU ρ U K₂.toSubgroup hWc₂ (D K₂).isQuotient ⁻¹ᵁ j.opensRange ≤ hX.opensRange)
+    (hη : ((V ρ K₂.toSubgroup (translates ρ U K₂.toSubgroup) hWc₂
+        (translates_stable ρ U K₂.toSubgroup) (D K₂).isQuotient).ι ≫ (D K₂).structMor) ⁻¹ᵁ
+          S.basicOpen π ≤ j.opensRange) :
+    IsGood ρ ϕ U hU K₁ K₂.toSubgroup :=
+  isGood_fullModel_of_generic D ϕ U hU K₁ K₂ hK hWc₂ hUc hlim hF π hπ hnorm hs hϕc
+    (fun O hO b hb => GenericFibreInvariants.exists_app_of_openImmersion _ _ _ σ' q' hq' hX j
+      hcomm hσ hrange hinv' O (hO.trans hη) b hb)
+
 end VasiuICM.FiniteLevel.InducedQuotient
