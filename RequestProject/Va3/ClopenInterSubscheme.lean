@@ -114,7 +114,7 @@ variable {O : Type u} [CommRing O] [IsDedekindDomain O]
 
 /-- **`inter W` is flat** over a Dedekind base when `X` is and the family is directed downwards. -/
 theorem flat_inter [Nonempty ι] (hdir : Directed (· ≥ ·) W)
-    (hc : ∀ i, IsClosed ((W i : X.Opens) : Set X)) (g : X ⟶ Spec (CommRingCat.of O)) [Flat g] :
+    (hc : ∀ i, IsClosed ((W i : X.Opens) : Set X)) (g : X ⟶ Spec (CommRingCat.of O)) [hg : Flat g] :
     Flat (interι W ≫ g) := by
   have hcov : ⨆ U : X.affineOpens, ((⟨interι W ⁻¹ᵁ U.1, U.2.preimage _⟩ :
       (inter W).affineOpens) : (inter W).Opens) = ⊤ := by
