@@ -187,7 +187,7 @@ theorem isFiniteLevelQuotient_q :
     (q_isOpen_stab I E) (q_exists_app I E)
 
 /-- **The levels of the closed piece.** -/
-def levels : FiniteLevelSystem (action I) := fun K₁ =>
+abbrev levels : FiniteLevelSystem (action I) := fun K₁ =>
   ⟨_, q I (emb I K₁).2, isFiniteLevelQuotient_q I (emb I K₁).2⟩
 
 end VasiuICM.Va3.ClosedPieceModel

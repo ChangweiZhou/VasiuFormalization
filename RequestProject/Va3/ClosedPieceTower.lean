@@ -96,4 +96,122 @@ theorem isLimitOfLevels_levels : IsLimitOfLevels (levels I) := by
   intro K₂
   rw [Category.assoc, ← proj_dmap I K₂, ← Category.assoc, hv]
 
+section Res
+
+variable {K₁ K₁' : CompactOpenSubgroup Γ₁} {K₂ K₂' : CompactOpenSubgroup Γ}
+
+/-- **The restriction `V' ⟶ V`** of the transition `C.model/K₂' ⟶ C.model/K₂`. -/
+def res (E' : GenericLevelEmbedding C ϕ DN ψ K₁' K₂') (E : GenericLevelEmbedding C ϕ DN ψ K₁ K₂)
+    (hle : K₂'.toSubgroup ≤ K₂.toSubgroup) : (V I E' : Scheme) ⟶ (V I E : Scheme) :=
+  IsOpenImmersion.lift (V I E).ι ((V I E').ι ≫ C.levels.transition hle) (by
+    rw [Scheme.Opens.range_ι]
+    rintro _ ⟨v, rfl⟩
+    obtain ⟨m, rfl⟩ := q_surjective I E' v
+    have e := congrArg (fun φ : model C ψ ⟶ (C.levels K₂).Q => φ.base m)
+      (show q I E' ≫ (V I E').ι ≫ C.levels.transition hle = incl C ψ ≫ (C.levels K₂).proj by
+        rw [q_ι_assoc, FiniteLevelSystem.proj_transition])
+    simp only [Scheme.Hom.comp_base, TopCat.comp_app] at e
+    show ((V I E').ι ≫ C.levels.transition hle).base ((q I E').base m) ∈ _
+    simp only [Scheme.Hom.comp_base, TopCat.comp_app]
+    rw [e]
+    exact incl_proj_mem I E m)
+
+@[reassoc (attr := simp)] theorem res_ι (E' : GenericLevelEmbedding C ϕ DN ψ K₁' K₂')
+    (E : GenericLevelEmbedding C ϕ DN ψ K₁ K₂) (hle : K₂'.toSubgroup ≤ K₂.toSubgroup) :
+    res I E' E hle ≫ (V I E).ι = (V I E').ι ≫ C.levels.transition hle :=
+  IsOpenImmersion.lift_fac _ _ _
+
+@[reassoc (attr := simp)] theorem q_res (E' : GenericLevelEmbedding C ϕ DN ψ K₁' K₂')
+    (E : GenericLevelEmbedding C ϕ DN ψ K₁ K₂) (hle : K₂'.toSubgroup ≤ K₂.toSubgroup) :
+    q I E' ≫ res I E' E hle = q I E := by
+  refine (cancel_mono (V I E).ι).1 ?_
+  rw [Category.assoc, res_ι, q_ι_assoc, FiniteLevelSystem.proj_transition, q_ι]
+
+theorem res_etale (E' : GenericLevelEmbedding C ϕ DN ψ K₁' K₂')
+    (E : GenericLevelEmbedding C ϕ DN ψ K₁ K₂) (hle : K₂'.toSubgroup ≤ K₂.toSubgroup)
+    (h : Etale (C.levels.transition hle)) : Etale (res I E' E hle) := by
+  have : Etale (res I E' E hle ≫ (V I E).ι) := by rw [res_ι]; infer_instance
+  exact Etale.of_comp _ (V I E).ι
+
+theorem res_finite (E' : GenericLevelEmbedding C ϕ DN ψ K₁' K₂')
+    (E : GenericLevelEmbedding C ϕ DN ψ K₁ K₂) (hle : K₂'.toSubgroup ≤ K₂.toSubgroup)
+    (h : IsFinite (C.levels.transition hle)) : IsFinite (res I E' E hle) := by
+  have : IsFinite (res I E' E hle ≫ (V I E).ι) := by rw [res_ι]; infer_instance
+  exact IsFinite.of_comp _ (V I E).ι
+
+end Res
+
+/-- **The transitions of the levels of `𝓜` are restrictions, up to an isomorphism.** -/
+theorem exists_transition_eq {K₁' K₁ : CompactOpenSubgroup Γ₁} (h : K₁'.toSubgroup ≤ K₁.toSubgroup) :
+    ∃ (K₂'' : CompactOpenSubgroup Γ) (E'' : GenericLevelEmbedding C ϕ DN ψ K₁' K₂'')
+      (hle : K₂''.toSubgroup ≤ (emb I K₁).1.toSubgroup) (s : ((levels I) K₁').Q ⟶ (V I E'' : Scheme)),
+      IsIso s ∧ (levels I).transition h = s ≫ res I E'' (emb I K₁).2 hle := by
+  have hm₁ : K₁'.toSubgroup.map ϕ ≤ (emb I K₁').1.toSubgroup := by
+    rw [Subgroup.map_le_iff_le_comap, (emb I K₁').2.comap_eq]
+  have hm₂ : K₁'.toSubgroup.map ϕ ≤ (emb I K₁).1.toSubgroup := by
+    rw [Subgroup.map_le_iff_le_comap, (emb I K₁).2.comap_eq]; exact h
+  obtain ⟨K₂'', hle, ⟨E''⟩⟩ := I.embed K₁' ((emb I K₁').1.inf (emb I K₁).1) (le_inf hm₁ hm₂)
+  have hle₁ : K₂''.toSubgroup ≤ (emb I K₁').1.toSubgroup :=
+    hle.trans (CompactOpenSubgroup.inf_le_left _ _)
+  have hle₂ : K₂''.toSubgroup ≤ (emb I K₁).1.toSubgroup :=
+    hle.trans (CompactOpenSubgroup.inf_le_right _ _)
+  let s : ((levels I) K₁').Q ⟶ (V I E'' : Scheme) :=
+    ((levels I) K₁').isQuotient.desc (q I E'') (q_invariant I E'')
+  have hs : q I (emb I K₁').2 ≫ s = q I E'' := ((levels I) K₁').isQuotient.proj_desc _ _
+  refine ⟨K₂'', E'', hle₂, s, ⟨res I E'' (emb I K₁').2 hle₁, ?_, ?_⟩, ?_⟩
+  · apply ((levels I) K₁').isQuotient.hom_ext
+    exact (Category.assoc _ _ _).symm.trans ((congrArg (· ≫ res I E'' (emb I K₁').2 hle₁) hs).trans
+      ((q_res I _ _ _).trans (Category.comp_id _).symm))
+  · apply (isFiniteLevelQuotient_q I E'').hom_ext
+    exact (Category.assoc _ _ _).symm.trans ((congrArg (· ≫ s) (q_res I _ _ hle₁)).trans
+      (hs.trans (Category.comp_id _).symm))
+  · apply ((levels I) K₁').isQuotient.hom_ext
+    rw [FiniteLevelSystem.proj_transition]
+    exact ((Category.assoc _ _ _).symm.trans ((congrArg (· ≫ res I E'' (emb I K₁).2 hle₂) hs).trans
+      (q_res I _ _ _))).symm
+
+/-- The structure morphism of a level of `𝓜` is the restriction of that of `C`. -/
+theorem structMor_levels (K₁ : CompactOpenSubgroup Γ₁) :
+    ((levels I) K₁).structMor = (V I (emb I K₁).2).ι ≫ (C.levels (emb I K₁).1).structMor := by
+  apply ((levels I) K₁).isQuotient.hom_ext
+  rw [FiniteLevelQuotient.proj_structMor]
+  change structureMorphism C ψ = q I (emb I K₁).2 ≫ _
+  rw [q_ι_assoc, FiniteLevelQuotient.proj_structMor]
+
+/-- **Below `base₁` the levels of `𝓜` are smooth of finite type, with finite étale surjective
+transitions**, for `ϕ(base₁) ≤ H₀`. -/
+theorem isSmoothLevelTower_levels (base₁ : CompactOpenSubgroup Γ₁)
+    (hbase : base₁.toSubgroup.map ϕ ≤ C.baseLevel.toSubgroup) :
+    IsSmoothLevelTower (levels I) base₁ where
+  smooth K hK := by
+    have hl := emb_le I K ((Subgroup.map_mono hK).trans hbase)
+    have := C.smoothTower.smooth hl
+    rw [structMor_levels]; infer_instance
+  locallyOfFiniteType K hK := by
+    have hl := emb_le I K ((Subgroup.map_mono hK).trans hbase)
+    have := C.smoothTower.locallyOfFiniteType hl
+    rw [structMor_levels]; infer_instance
+  quasiCompact K hK := by
+    have hl := emb_le I K ((Subgroup.map_mono hK).trans hbase)
+    have := C.smoothTower.quasiCompact hl
+    rw [structMor_levels]; infer_instance
+  etale K₁' K₁ h hK := by
+    have hl := emb_le I K₁ ((Subgroup.map_mono hK).trans hbase)
+    obtain ⟨K₂'', E'', hle, s, hs, he⟩ := exists_transition_eq I h
+    have := res_etale I E'' (emb I K₁).2 hle (C.smoothTower.etale hle hl)
+    rw [he]; infer_instance
+  finite K₁' K₁ h hK := by
+    have hl := emb_le I K₁ ((Subgroup.map_mono hK).trans hbase)
+    obtain ⟨K₂'', E'', hle, s, hs, he⟩ := exists_transition_eq I h
+    have := res_finite I E'' (emb I K₁).2 hle (C.smoothTower.finite hle hl)
+    rw [he]; infer_instance
+  surjective K₁' K₁ h _ := by
+    refine ⟨fun y => ?_⟩
+    obtain ⟨m, rfl⟩ := q_surjective I (emb I K₁).2 y
+    refine ⟨(q I (emb I K₁').2).base m, ?_⟩
+    have e := congrArg (fun φ : model C ψ ⟶ ((levels I) K₁).Q => φ.base m)
+      ((levels I).proj_transition h)
+    simp only [Scheme.Hom.comp_base, TopCat.comp_app] at e
+    exact e
+
 end VasiuICM.Va3.ClosedPieceModel
