@@ -195,3 +195,17 @@ via TauCeti CMAction.surjective_of_isOrdinary, (v) π ∈ 𝔓 via the different
   The [π] case is the special case σE = E. Consequence for (ii): reduction with point compatibility is
   needed for prime-to-p isogenies between two curves (μ, and [α] for α prime to p), not only for
   endomorphisms; λ itself (degree p) is obtained from the factorisation, never reduced directly.
+- (Dec 26 19:40 UTC) DONE (ii) local core: formal-papers added as lake dependency (a83cc06f);
+  Bridge/PaperLibVeluIsogeny.lean (port of PaperLib VeluReduction, Apache-2.0, generalised to two
+  curves): exists_reduced_isogeny — ψ : W → W' of degree N prime to p over a local field K, both
+  minimal with good reduction; over an unramified tower K ⊆ L ⊆ L' there is ψ_res between the
+  reductions with red(ψ Q) = ψ_res(red Q) for every point Q over L' killed by some n prime to p.
+  Standard axioms (commit 666d48c). File needs respectTransparency true / useBackward false.
+- Refined (iii) without quaternion algebras: diffCoeff : End(Ẽ) → k is a ring hom (Bridge
+  diffCoeffRingHom, check char p), inseparable ⇔ diffCoeff = 0. If Ẽ supersingular, every
+  endomorphism of p-power degree has trivial kernel on k̄-points, hence is inseparable. With
+  p = 𝔭𝔭̄ split and (α) = 𝔭^h: ι~(α), ι~(ᾱ) inseparable, so α, ᾱ ∈ ker(diffCoeff ∘ ι~), a prime of
+  O_E, which then contains 𝔭^h + 𝔭̄^h = (1). Contradiction ⇒ Ẽ ordinary.
+- (ii-c) next: reduced CM action as a ring hom ι~ : O_E → End(Ẽ_k). O_E = ℤ[α₀] with N(α₀) prime to
+  p; reduce ι(α₀) with exists_reduced_isogeny over K₁ = K(E[ℓ]) (unramified, ℓ ≠ p prime with
+  ℓ² > deg); f(α₀) = 0 ⇒ f(ψ₀) kills E[ℓ](k̄) by point compatibility ⇒ f(ψ₀) = 0 (kernel size ≤ deg).
