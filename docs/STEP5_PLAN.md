@@ -844,3 +844,33 @@ input, so it stays after (1) and (2).
   immersion), exists_app_of_openImmersion, exists_pow_mul_of_generic, π-normality of the level (OPEN-7) and
   flatness of 𝓜. Next: isLimitOfLevels, smoothTower (levels ≤ φ⁻¹(H₀)), levelPresentation, core (surjective,
   quasi-compact, EP), generic action and equivariance of genericIso, then the FullPrimeToPSourceConclusion.
+
+## 2026-12-26 22:05 UTC: 6.2.3 direction 1 rebuilt on the closed piece (OPEN-8 repaired)
+Commit b19902e, file Va3/ClosedPieceFullModel.lean, `closedPieceFullModel`, standard axioms.
+Pieces: ClopenInterSubscheme (closed subscheme ⋂ W, flat over a Dedekind base), ClosedPieceModel
+(Inputs, family, action, flat), ClosedPieceGeneric (OPEN-9: genericIso : 𝓜_L ≅ N),
+ClosedPieceLevel/Quotient (q E : 𝓜 → V E is the quotient by K₁ for EVERY embedding E, all K₁),
+ClosedPieceTower (limit of levels; transitions = restrictions of those of C up to iso; smooth tower
+below base₁), ClopenInterExtension (EP for ⋂ of clopens), ClosedPieceFullModel (assembly,
+equivariance of genericIso).
+`emb` now picks the embedded level below H₀ whenever ϕ(K₁) ≤ H₀ (`emb_le`).
+
+### Hypothesis table of `closedPieceFullModel`
+| input | content | source | holds in G₁×G_m test (on paper) |
+|---|---|---|---|
+| C | full model of (G₂,X₂) (FullPrimeToPSourceConclusion) | Va3 3.2.3 for G₂ | yes (product of model of G₁ with the constant tower S) |
+| I.finite | transitions of C finite | Va3 3.2.3 2) | yes |
+| I.ϖ, irreducible | uniformizer of O | — | yes |
+| I.continuous, I.proper | ϕ continuous, ϕ⁻¹(compact open) compact | (G₁→G₂ closed embedding) | yes |
+| I.embed (I2) | ∀K₁, ∀K₀⊇ϕ(K₁), ∃K₂≤K₀, ϕ⁻¹K₂=K₁ and Sh_{K₁}(G₁)→(C/K₂)_L open immersion, closed range, compatible with ψ | Va3 3.2.14 + 3.2.15 (finite-level, proved relative to (A)-(F) as remark3215_generic_primeToP) | yes: K₂=K₁×K′ by the tube lemma, Sh_{K₂}(G₂)=Sh_{K₁}(G₁)×(finite set), component {1} |
+| I.surj, I.isLimit, I.finite₁ | N=Sh(G₁)/H_{1,p} is the limit of its levels, finite surjective transitions | T2 [De2 2.7] | yes |
+| I.equivariant, I.liesOver | ψ : N → C.model is ϕ-equivariant over L | T4 | yes |
+| I.bound | ϕ(K₁) lies in some level | trivial (ϕ continuous) | yes |
+| base₁, hbase | ϕ(base₁) ≤ H₀ | choice (base₁ := ϕ⁻¹H₀) | yes |
+| genericDense | generic fibre of a healthy regular test scheme is dense | Va3 3.2.1 (flat over O) | yes |
+| hsurj | 𝓜 → Spec O surjective | part of "faithfully flat" in 3.2.3; not argued in 6.2.3 | yes (𝓜 is the model of G₁) |
+| [TotallyDisconnectedSpace Γ₁] | G₁(𝔸_f^{(p)}) totally disconnected | — | yes |
+No hypothesis asks 𝓜 to be open in C.model, so the OPEN-8 obstruction does not arise.
+Open after this: (a) state level compatibility of genericIso as a theorem (jV identifies
+Sh_{K₁}(G₁) with the generic part of V K₁; proj_jV is the square); (b) GL2 instance of `Inputs`;
+(c) derive hsurj or keep it named; (d) bridge from the Shimura inputs (A)-(F) to I.embed.
