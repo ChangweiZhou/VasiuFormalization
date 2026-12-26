@@ -43,3 +43,81 @@ theorem bijective_algebraMap (s : A)
     rw [← hcomm, ha, hx]
 
 end VasiuICM.IntegralBirational
+
+/-!
+## Invariants of an integrally closed ring
+
+If `R` has no `π`-torsion and is integrally closed in `R[1/π]`, and `S ⊆ R` is the subring of
+elements fixed by a family of ring endomorphisms fixing `π`, then `S` has no `π`-torsion and is
+integrally closed in `S[1/π]`. No freeness, finiteness or connectedness is needed.
+-/
+
+namespace VasiuICM.IntegralBirational
+
+variable {R : Type*} [CommRing R] {ι : Type*} (σ : ι → R →+* R) (S : Subring R)
+  (hS : ∀ r, r ∈ S ↔ ∀ i, σ i r = r) (π : S)
+
+include hS in
+theorem invariants_integrallyClosed
+    (hRtors : ∀ (n : ℕ) (r : R), (π : R) ^ n * r = 0 → r = 0)
+    (hRclosed : ∀ x : Localization.Away (π : R), IsIntegral R x →
+      ∃ r : R, algebraMap R _ r = x) :
+    (∀ (n : ℕ) (s : S), π ^ n * s = 0 → s = 0) ∧
+    ∀ x : Localization.Away π, IsIntegral S x → ∃ s : S, algebraMap S _ s = x := by
+  refine ⟨fun n s h => Subtype.ext (hRtors n s (by simpa using congrArg Subtype.val h)), ?_⟩
+  intro x hx
+  set ι' : S →+* R := S.subtype
+  letI : IsLocalization.Away (ι' π) (Localization.Away (π : R)) :=
+    (inferInstance : IsLocalization.Away (π : R) (Localization.Away (π : R)))
+  set e : Localization.Away π →+* Localization.Away (π : R) :=
+    IsLocalization.Away.map (Localization.Away π) (Localization.Away (π : R)) ι' π
+  have hcomm : ∀ s : S, e (algebraMap S _ s) =
+      algebraMap R (Localization.Away (π : R)) (s : R) := fun s => IsLocalization.map_eq _ s
+  have hint : IsIntegral R (e x) := by
+    obtain ⟨p, hp, hpx⟩ := hx
+    refine ⟨p.map ι', hp.map ι', ?_⟩
+    have : e (Polynomial.eval₂ (algebraMap S _) x p) =
+        Polynomial.eval₂ ((algebraMap R _).comp ι') (e x) p := by
+      rw [Polynomial.hom_eval₂]
+      congr 1
+      ext s
+      exact hcomm s
+    rw [Polynomial.eval₂_map, ← this, hpx, map_zero]
+  obtain ⟨r, hr⟩ := hRclosed (e x) hint
+  obtain ⟨n, a, hna⟩ := IsLocalization.Away.surj π x
+  -- `π^n r = a` in `R`
+  have hra : (π : R) ^ n * r = (a : R) := by
+    have h1 : e x * e (algebraMap S _ π) ^ n = e (algebraMap S _ a) := by
+      rw [← map_pow, ← map_mul, hna]
+    rw [hcomm, hcomm, ← hr, ← map_pow, ← map_mul] at h1
+    have h2 : algebraMap R (Localization.Away (π : R)) ((π : R) ^ n * r - a) = 0 := by
+      rw [map_sub, ← h1, mul_comm, sub_self]
+    obtain ⟨⟨_, m, rfl⟩, hm⟩ := (IsLocalization.map_eq_zero_iff (Submonoid.powers (π : R)) _ _).1 h2
+    have := hRtors m _ hm
+    exact sub_eq_zero.1 this
+  have hrS : r ∈ S := by
+    rw [hS]
+    intro i
+    have hπ : σ i π = π := (hS π).1 π.2 i
+    have ha : σ i a = a := (hS a).1 a.2 i
+    apply sub_eq_zero.1
+    apply hRtors n
+    rw [mul_sub]
+    nth_rewrite 1 [← hπ]
+    rw [← map_pow, ← map_mul, hra, ha, sub_self]
+  refine ⟨⟨r, hrS⟩, ?_⟩
+  -- compare in `S[1/π]` using `π^n`
+  have hinjS : Function.Injective (algebraMap S (Localization.Away π)) := by
+    intro s t hst
+    obtain ⟨⟨_, m, rfl⟩, hm⟩ := (IsLocalization.eq_iff_exists (Submonoid.powers π) _).1 hst
+    have : π ^ m * (s - t) = 0 := by rw [mul_sub]; exact sub_eq_zero.2 hm
+    exact sub_eq_zero.1 ((hRtors m _ (by simpa using congrArg Subtype.val this)) |> fun h =>
+      Subtype.ext (by simpa using h))
+  have hunit : IsUnit (algebraMap S (Localization.Away π) π ^ n) :=
+    (IsLocalization.Away.algebraMap_isUnit π).pow n
+  apply hunit.mul_left_cancel
+  rw [← map_pow, ← map_mul, mul_comm _ x, map_pow, hna]
+  congr 1
+  exact Subtype.ext (by simpa using hra)
+
+end VasiuICM.IntegralBirational
