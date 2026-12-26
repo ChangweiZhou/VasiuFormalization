@@ -682,3 +682,9 @@ input, so it stays after (1) and (2).
   Then: j := 3.2.15-generic open-closed immersion at level K₂ composed with the (T3) level iso and the open
   immersion of the generic fibre (genericInclusion is open for a DVR); L2 := (T4) composed with (T3), with U
   defined as the closure of its image (Va3 6.2.3).
+- 16:05 UTC (cdd76c2, standard axioms): `ShimuraGenericData.ofTowerOpen`: j is DERIVED as the lift through V
+  of an open immersion g : Sh_{K₁}(G₁) → (M/K₂)_E (L1 with 3.2.15 generic); hcomm from hg (level compatibility
+  of g with hX); hjη from Va3/GenericLocus.lean `range_genericInclusion_le_basicOpen` (generic point in D(π),
+  π ≠ 0). Inputs of the generic data now: the G₁ tower (T2), hX with hσ and hXη (L2), g open immersion with
+  hV (image in V) and hg (L1 + 3.2.15). Next: build g from remark3215_generic_of_inputs and the (T3) level
+  iso, and hX from (T4) + (T3).
