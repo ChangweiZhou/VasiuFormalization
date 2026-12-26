@@ -1,6 +1,8 @@
 import RequestProject.Vasiu.StandardModularIntegralA1
 import RequestProject.Vasiu.StandardModularGroupModels
 
+set_option backward.isDefEq.respectTransparency false
+
 namespace VasiuICM
 namespace StandardModularIntegralA1Presentation
 
@@ -108,7 +110,7 @@ theorem upperRoot_baseChange_to_standard :
             (GL2SplitReductive.upperRoot (R := R)))
           (additiveGroupBaseChangeEquiv R S).toBialgHom) =
       GL2SplitReductive.upperRoot (R := S) := by
-  apply BialgHom.coe_algHom_injective
+  apply BialgHom.coe_toAlgHom_injective
   apply GeneralLinearCoordinate.algHom_ext_entry
   intro i j
   simp only [AffineGroupHopf.Hom.comp, BialgHom.comp_toAlgHom,
@@ -143,7 +145,7 @@ theorem lowerRoot_baseChange_to_standard :
             (GL2SplitReductive.lowerRoot (R := R)))
           (additiveGroupBaseChangeEquiv R S).toBialgHom) =
       GL2SplitReductive.lowerRoot (R := S) := by
-  apply BialgHom.coe_algHom_injective
+  apply BialgHom.coe_toAlgHom_injective
   apply GeneralLinearCoordinate.algHom_ext_entry
   intro i j
   simp only [AffineGroupHopf.Hom.comp, BialgHom.comp_toAlgHom,
@@ -249,7 +251,7 @@ theorem diagonalTorus_baseChange_to_standard :
             (GL2SplitReductive.diagonalTorus (R := R)))
           (splitTorusBaseChangeEquiv R S 2).toBialgHom) =
       GL2SplitReductive.diagonalTorus (R := S) := by
-  apply BialgHom.coe_algHom_injective
+  apply BialgHom.coe_toAlgHom_injective
   apply GeneralLinearCoordinate.algHom_ext_entry
   intro i j
   simp only [AffineGroupHopf.Hom.comp, BialgHom.comp_toAlgHom,
