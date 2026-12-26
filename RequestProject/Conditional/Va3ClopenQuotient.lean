@@ -1,4 +1,5 @@
 import RequestProject.Conditional.Va3QuotientClopen
+import RequestProject.Conditional.FiniteTransitionProEtaleCover
 
 /-!
 # Restricting a level action and its quotient to a stable closed open piece
@@ -276,10 +277,45 @@ theorem isQuotient_p : IsFiniteLevelQuotient (restrictAction ρ H U hU) ⊤ (p �
             ← Category.assoc, pc_ι, Category.assoc]
       rw [← cancel_mono (coprod.inl : T ⟶ T ⨿ Q), hr, ← hV', hh']
 
+theorem preimage_V : π ⁻¹ᵁ (V ρ H U hUc hU hπ).ι.opensRange = U.ι.opensRange := by
+  have hdisj := (isCompl_range_inl_inr (⊤_ Scheme.{u}) (⊤_ Scheme.{u})).disjoint
+  ext x
+  change π x ∈ Set.range (V ρ H U hUc hU hπ).ι.base ↔ x ∈ Set.range U.ι.base
+  constructor
+  · rintro ⟨y, hy⟩
+    have hyV : (V ρ H U hUc hU hπ).ι y ∈ ((V ρ H U hUc hU hπ : Q.Opens) : Set Q) := by
+      rw [← Scheme.Opens.range_ι]; exact ⟨y, rfl⟩
+    rw [hy] at hyV
+    change e ρ H U hUc hU hπ (π x) ∈ Set.range (coprod.inl : ⊤_ Scheme.{u} ⟶ _).base at hyV
+    rw [← Scheme.Hom.comp_apply, π_e] at hyV
+    by_contra hx
+    have hxc : x ∈ ((compl U hUc : M.Opens) : Set M) := by
+      intro hxU; apply hx; rw [← Scheme.Opens.range_ι] at hxU; exact hxU
+    rw [← Scheme.Opens.range_ι] at hxc
+    obtain ⟨z, rfl⟩ := hxc
+    rw [← Scheme.Hom.comp_apply, compl_indicator, Scheme.Hom.comp_apply] at hyV
+    exact Set.disjoint_iff.mp hdisj ⟨hyV, ⟨_, rfl⟩⟩
+  · rintro ⟨z, rfl⟩
+    rw [← Scheme.Hom.comp_apply, ← p_ι ρ H U hUc hU hπ, Scheme.Hom.comp_apply]
+    exact ⟨_, rfl⟩
+
+theorem isPullback_p : IsPullback U.ι (p ρ H U hUc hU hπ) π (V ρ H U hUc hU hπ).ι :=
+  (IsOpenImmersion.isPullback (p ρ H U hUc hU hπ) U.ι (V ρ H U hUc hU hπ).ι π
+    (p_ι ρ H U hUc hU hπ).symm (preimage_V ρ H U hUc hU hπ)).flip
+
+/-- A finite-transition pro-étale presentation of `π` restricts to one of `p`. -/
+noncomputable def restrictPresentation
+    (D : ProEtale.FiniteTransitionProEtaleCoverData π) :
+    ProEtale.FiniteTransitionProEtaleCoverData (p ρ H U hUc hU hπ) :=
+  D.of_isPullback (isPullback_p ρ H U hUc hU hπ)
+
 end VasiuICM.FiniteLevel.ClopenQuotient
+
 
 #print axioms VasiuICM.FiniteLevel.ClopenQuotient.isQuotient_p
 
 
 
 #print axioms VasiuICM.FiniteLevel.ClopenQuotient.restrictAction
+
+#print axioms VasiuICM.FiniteLevel.ClopenQuotient.restrictPresentation
