@@ -281,3 +281,59 @@ theorem closed_away_of_isIntegrallyClosed {A : Type*} [CommRing A] [IsDomain A]
   rw [map_mul, map_pow, ← this, mul_comm]
 
 end VasiuICM.IntegralBirational
+
+/-! ## Elements generically in `A` are in `A`
+
+Let `A → B` be injective and integral, `B` without `π`-torsion, `A` integrally closed in
+`A[1/π]`. If `π^m b` lies in `A` for some `m`, then `b` lies in `A`. Applied to `B^K` and the
+generic Galois property (invariants of `B[1/π]` come from `A[1/π]`), it gives `A = B^K`.
+-/
+
+namespace VasiuICM.IntegralBirational
+
+theorem mem_range_of_pow_mul_mem {A B : Type*} [CommRing A] [CommRing B] [Algebra A B]
+    [Algebra.IsIntegral A B] (π : A) (hinj : Function.Injective (algebraMap A B))
+    (htors : ∀ (n : ℕ) (b : B), algebraMap A B π ^ n * b = 0 → b = 0)
+    (hclosed : ∀ x : Localization.Away π, IsIntegral A x → ∃ a : A, algebraMap A _ a = x)
+    (b : B) (m : ℕ) (a : A) (hab : algebraMap A B π ^ m * b = algebraMap A B a) :
+    ∃ a₀ : A, algebraMap A B a₀ = b := by
+  -- `x = a / π^m` in `A[1/π]`
+  set x : Localization.Away π := IsLocalization.mk' _ a (⟨π ^ m, m, rfl⟩ : Submonoid.powers π)
+  set e := Localization.awayMap (algebraMap A B) π
+  have hcomm : ∀ c : A, e (algebraMap A _ c) = algebraMap B _ (algebraMap A B c) := fun c =>
+    IsLocalization.map_eq _ c
+  have hBinj : Function.Injective (algebraMap B (Localization.Away (algebraMap A B π))) := by
+    intro y z hyz
+    obtain ⟨⟨_, n, rfl⟩, hn⟩ :=
+      (IsLocalization.eq_iff_exists (Submonoid.powers (algebraMap A B π)) _).1 hyz
+    exact sub_eq_zero.1 (htors n _ (by rw [mul_sub, hn, sub_self]))
+  have he_inj : Function.Injective e := by
+    rw [Localization.awayMap_injective_iff]
+    intro c hc
+    exact ⟨0, by rw [pow_zero, one_mul]; exact hinj (by rw [hc, map_zero])⟩
+  have hunitB : IsUnit (algebraMap B (Localization.Away (algebraMap A B π)) (algebraMap A B π) ^ m) :=
+    (IsLocalization.Away.algebraMap_isUnit _).pow m
+  have hx : e x = algebraMap B _ b := by
+    apply hunitB.mul_left_cancel
+    have h1 : algebraMap A _ π ^ m * x = algebraMap A (Localization.Away π) a := by
+      rw [← map_pow]
+      exact IsLocalization.mk'_spec' (Localization.Away π) a
+        (⟨π ^ m, m, rfl⟩ : Submonoid.powers π)
+    have h2 := congrArg e h1
+    rw [map_mul, map_pow, hcomm, hcomm] at h2
+    rw [h2, ← map_pow, ← map_mul, hab]
+  have hint : IsIntegral A x := by
+    obtain ⟨p, hp, hpb⟩ := Algebra.IsIntegral.isIntegral (R := A) b
+    refine ⟨p, hp, he_inj ?_⟩
+    rw [map_zero]
+    have h1 : e (Polynomial.eval₂ (algebraMap A _) x p) =
+        Polynomial.eval₂ (e.comp (algebraMap A _)) (e x) p := Polynomial.hom_eval₂ _ _ _ _
+    have hcomp : e.comp (algebraMap A (Localization.Away π)) =
+        (algebraMap B (Localization.Away (algebraMap A B π))).comp (algebraMap A B) :=
+      RingHom.ext hcomm
+    rw [h1, hcomp, hx, ← Polynomial.hom_eval₂, hpb, map_zero]
+  obtain ⟨a₀, ha₀⟩ := hclosed x hint
+  refine ⟨a₀, hBinj ?_⟩
+  rw [← hcomm, ha₀, hx]
+
+end VasiuICM.IntegralBirational
