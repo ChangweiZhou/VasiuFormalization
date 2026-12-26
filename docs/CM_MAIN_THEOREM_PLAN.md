@@ -146,3 +146,36 @@ Exact next lemma when CM resumes: the whole order at once over one number field
 End_B → End_ℂ is an injective ring hom whose image contains analyticEnd(α₀), hence analyticEnd(O).
 Then (ii) reduction of the CMAction at good primes (4d), (iii) p split ⇒ ordinary, (iv) Frob = [π]
 via TauCeti CMAction.surjective_of_isOrdinary, (v) π ∈ 𝔓 via the differential, (vi) torsion.
+
+## CM resumed (Dec 26 ~18:30 UTC, after step 5)
+- DONE 4e(i) whole order: Bridge/TauCetiCMOrderNumberField.lean (commit 990f974):
+  finite_leftOrder (O = leftOrder Λ is a finite ℤ-module, via α ↦ αω₁ into Λ),
+  exists_numberField_descent_finset, exists_numberField_cmAction: for algebraic g₂, g₃ and any number
+  field F₀ ⊆ ℂ there is a number field B ⊇ F₀ ∋ g₂, g₃ and a CMAction of O on latticeCurveOver L B
+  whose base change to ℂ is analyticEndRingHom. Standard axioms, Lean 4.37.
+- Non-maximal orders (point raised Dec 26 18:28 UTC): TauCeti CMAction.surjective_of_isOrdinary needs an
+  integrally closed CM ring, and the lattices latticePair P.J G have arbitrary multiplier rings.
+  DECISION: route 1. Prove the Frobenius congruence for O_E-lattices first; for a general lattice 𝔞
+  use the analytic isogeny λ : ℂ/𝔞 → ℂ/𝔞O_E (z ↦ z), of degree [𝔞O_E : 𝔞] (divides a power of the
+  conductor), descended to B; for p prime to that degree λ and its dual λ̂ commute with Frob_𝔓 on
+  prime-to-p torsion, so σ acts on E_𝔞[N] as on E_{𝔞O_E}[N] through λ (N prime to deg λ) and through
+  λ̂ ∘ (·) for the rest. Not route 2 (commutant of O in End(Ẽ)), which needs Deuring's lifting for
+  orders and p ∤ conductor bookkeeping inside End(Ẽ).
+- (ii) design: reduction of the CM action mod 𝔓 with point compatibility. TauCeti has no reduction
+  of isogenies. PaperLib VeluReduction.exists_reduced_endomorphism_of_goodReduction (local field K,
+  good reduction, φ² − bφ + c = 0, c prime to p) gives φ_k over a finite extension of 𝓀[K] but its
+  public statement hides point compatibility. Its proof builds φ_k = (reduced variable change) ∘
+  (reduced Vélu isogeny) and has velu_pointMap_reduction (red(ψ_V Q) = ψ_Vres(red Q) for red Q ∉ Φ_res).
+  Plan: add formal-papers (a83cc06f, Apache-2.0) as a lake dependency behind one bridge file
+  Bridge/PaperLibVelu.lean; port the proof with the extra conclusion
+  ∀ Q, red(φ Q) = φ_k(red Q) on points over finite extensions; #print axioms on everything used.
+  Use it for a generator α₀ of O_E with N(α₀) prime to p (replace α₀ by α₀ + n), so the whole reduced
+  O_E-action is a ring hom ℤ[α₀] → End(Ẽ_k), compatible with points.
+- then (iii) p split in E ⇒ Ẽ ordinary (an O_E-action on a supersingular curve over 𝔽̄_p forces p
+  non-split: End ⊗ ℚ is the quaternion algebra ramified at p, E embeds only if p is not split);
+  (iv) surjective_of_isOrdinary ⇒ base-changed p-Frobenius π_p = reduced [π], π ∈ O_E, ππ̄ = p;
+  (v) π ∈ 𝔭 := 𝔓 ∩ O_E: π_p kills the invariant differential (Isogeny/Frobenius/Differential), and
+  diffCoeff commutes with reduction, diffCoeff[π] = π;
+  (vi) σ_𝔓 acts on prime-to-p torsion as [π]: reduction injective on prime-to-p torsion
+  (PaperLib reductionHom_mapAlong_eq / TauCeti), σ_𝔓 reduces to the p-power map (TauCeti
+  Isogeny/Frobenius/Reduction), compatibility of (ii).
