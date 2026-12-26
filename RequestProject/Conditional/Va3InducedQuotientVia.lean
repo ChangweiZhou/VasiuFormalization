@@ -89,5 +89,99 @@ theorem exists_openClosed_embedding (K₁ : Subgroup Γ₁) (K₂ : Subgroup Γ)
   change (iU U W hUW ≫ p ρ K₂ W hWc hW hπ) ≫ _ = _
   rw [Category.assoc, p_ι, iU_ι_assoc]
 
+/-- **Change of acting group, stabilizer version.** The stabilizer `L` may be larger than
+`ϕ(K₁)` (for instance when `G₂` has more centre than `G₁`), as long as each of its elements acts on
+`U` as an element of `ϕ(K₁)` does. -/
+theorem isQuotient_via_of_actsAs (K₁ : Subgroup Γ₁) (L : Subgroup Γ)
+    (hLU : ∀ l ∈ L, ∀ x ∈ (U : Set M), (ρ l).toHom.base x ∈ (U : Set M))
+    (hϕL : ∀ γ ∈ K₁, ϕ γ ∈ L)
+    (hLϕ : ∀ l ∈ L, ∃ γ ∈ K₁, U.ι ≫ (ρ l).toHom = U.ι ≫ (ρ (ϕ γ)).toHom)
+    {Q : Scheme.{u}} {q : (U : Scheme) ⟶ Q}
+    (hq : IsFiniteLevelQuotient (restrictAction ρ L U hLU) ⊤ q) :
+    IsFiniteLevelQuotient (restrictActionVia ρ ϕ U hU) K₁ q := by
+  have heq : ∀ γ (hγ : γ ∈ K₁), (restrictActionVia ρ ϕ U hU γ).toHom =
+      (restrictAction ρ L U hLU ⟨ϕ γ, hϕL γ hγ⟩).toHom := fun γ hγ =>
+    restrictHom_eq ρ U hU hLU (ϕ.rangeRestrict γ).2 (hϕL γ hγ)
+  refine ⟨fun γ hγ => ?_, fun T g hg => ?_⟩
+  · rw [heq γ hγ]; exact hq.invariant _ trivial
+  · refine hq.universal g ?_
+    rintro ⟨l, hl⟩ -
+    obtain ⟨γ, hγ, hlγ⟩ := hLϕ l hl
+    have : (restrictAction ρ L U hLU ⟨l, hl⟩).toHom = (restrictActionVia ρ ϕ U hU γ).toHom := by
+      rw [← cancel_mono U.ι, restrictAction_ι, restrictActionVia_ι, hlγ]
+    rw [this]; exact hg γ hγ
+
+/-- **Va3 6.2.3, finite level, stabilizer version.** As `exists_openClosed_embedding`, but the
+elements `k ∈ K₂` moving a point of `U` into `U` need only lie in a subgroup `L ≤ K₂` whose elements
+act on `U` as elements of `ϕ(K₁)` do. -/
+theorem exists_openClosed_embedding_of_actsAs (K₁ : Subgroup Γ₁) (K₂ L : Subgroup Γ)
+    (hLK : L ≤ K₂)
+    (hLU : ∀ l ∈ L, ∀ x ∈ (U : Set M), (ρ l).toHom.base x ∈ (U : Set M))
+    (hL : ∀ k ∈ K₂, ∀ x ∈ (U : Set M), (ρ k).toHom.base x ∈ (U : Set M) → k ∈ L)
+    (hϕL : ∀ γ ∈ K₁, ϕ γ ∈ L)
+    (hLϕ : ∀ l ∈ L, ∃ γ ∈ K₁, U.ι ≫ (ρ l).toHom = U.ι ≫ (ρ (ϕ γ)).toHom)
+    (W : M.Opens) (hWc : IsClosed (W : Set M))
+    (hW : ∀ γ ∈ K₂, ∀ x ∈ (W : Set M), (ρ γ).toHom.base x ∈ (W : Set M))
+    (hcover : ∀ x ∈ (W : Set M), ∃ k ∈ K₂, (ρ k).toHom.base x ∈ (U : Set M)) (hUW : U ≤ W)
+    {Q : Scheme.{u}} {π : M ⟶ Q} (hπ : IsFiniteLevelQuotient ρ K₂ π)
+    (D : FiniteLevelQuotient (restrictActionVia ρ ϕ U hU) K₁) :
+    ∃ j : D.Q ⟶ Q, IsOpenImmersion j ∧ IsClosedImmersion j ∧ D.proj ≫ j = U.ι ≫ π := by
+  let D' : FiniteLevelQuotient (restrictActionVia ρ ϕ U hU) K₁ :=
+    ⟨_, iU U W hUW ≫ p ρ K₂ W hWc hW hπ, isQuotient_via_of_actsAs ρ ϕ U hU K₁ L hLU hϕL hLϕ
+      (isQuotient_iU_p ρ K₂ L U W hLU hL hcover hWc hW hUW hLK hπ)⟩
+  have hC : IsClosedImmersion (V ρ K₂ W hWc hW hπ).ι :=
+    IsClosedImmersion.of_isPreimmersion _ (by
+      rw [Scheme.Opens.range_ι]; exact isClosed_V ρ W hWc hW hπ)
+  refine ⟨(FiniteLevelQuotient.comparisonIso D D').hom ≫ (V ρ K₂ W hWc hW hπ).ι,
+    inferInstance, inferInstance, ?_⟩
+  rw [FiniteLevelQuotient.comparisonIso_hom, FiniteLevelQuotient.proj_comparison_assoc]
+  change (iU U W hUW ≫ p ρ K₂ W hWc hW hπ) ≫ _ = _
+  rw [Category.assoc, p_ι, iU_ι_assoc]
+
+/-- The union of the `K₂`-translates of `U`. -/
+def translates (K₂ : Subgroup Γ) : M.Opens := ⨆ k : K₂, (ρ k.1).toHom ⁻¹ᵁ U
+
+theorem mem_translates (K₂ : Subgroup Γ) (x : M) :
+    x ∈ translates ρ U K₂ ↔ ∃ k ∈ K₂, (ρ k).toHom.base x ∈ (U : Set M) := by
+  simp only [translates, TopologicalSpace.Opens.mem_iSup]
+  constructor
+  · rintro ⟨k, hk⟩; exact ⟨k.1, k.2, hk⟩
+  · rintro ⟨k, hk, hx⟩; exact ⟨⟨k, hk⟩, hx⟩
+
+theorem translates_stable (K₂ : Subgroup Γ) :
+    ∀ γ ∈ K₂, ∀ x ∈ ((translates ρ U K₂ : M.Opens) : Set M),
+      (ρ γ).toHom.base x ∈ ((translates ρ U K₂ : M.Opens) : Set M) := by
+  intro γ hγ x hx
+  obtain ⟨k, hk, hkx⟩ := (mem_translates ρ U K₂ x).1 hx
+  refine (mem_translates ρ U K₂ _).2 ⟨k * γ⁻¹, K₂.mul_mem hk (K₂.inv_mem hγ), ?_⟩
+  rw [← Scheme.Hom.comp_apply, ← AutOver.toHom_mul, ← map_mul, inv_mul_cancel_right]
+  exact hkx
+
+theorem le_translates (K₂ : Subgroup Γ) : U ≤ translates ρ U K₂ := by
+  intro x hx
+  refine (mem_translates ρ U K₂ x).2 ⟨1, K₂.one_mem, ?_⟩
+  rw [map_one, AutOver.toHom_one]; exact hx
+
+/-- **Va3 6.2.3, finite level, final form.** Let `Γ₁` act on the open piece `U ⊆ M` through `ϕ`,
+and `π : M → M/K₂` be a quotient. Suppose the union of the `K₂`-translates of `U` is closed, and
+the elements of `K₂` moving a point of `U` into `U` form a subgroup `L` whose elements act on `U` as
+elements of `ϕ(K₁)` do. Then every quotient of `U` by `K₁` is a closed open subscheme of `M/K₂`,
+compatibly with `π`. -/
+theorem exists_openClosed_embedding_of_translates (K₁ : Subgroup Γ₁) (K₂ L : Subgroup Γ)
+    (hLK : L ≤ K₂)
+    (hLU : ∀ l ∈ L, ∀ x ∈ (U : Set M), (ρ l).toHom.base x ∈ (U : Set M))
+    (hL : ∀ k ∈ K₂, ∀ x ∈ (U : Set M), (ρ k).toHom.base x ∈ (U : Set M) → k ∈ L)
+    (hϕL : ∀ γ ∈ K₁, ϕ γ ∈ L)
+    (hLϕ : ∀ l ∈ L, ∃ γ ∈ K₁, U.ι ≫ (ρ l).toHom = U.ι ≫ (ρ (ϕ γ)).toHom)
+    (hWc : IsClosed ((translates ρ U K₂ : M.Opens) : Set M))
+    {Q : Scheme.{u}} {π : M ⟶ Q} (hπ : IsFiniteLevelQuotient ρ K₂ π)
+    (D : FiniteLevelQuotient (restrictActionVia ρ ϕ U hU) K₁) :
+    ∃ j : D.Q ⟶ Q, IsOpenImmersion j ∧ IsClosedImmersion j ∧ D.proj ≫ j = U.ι ≫ π :=
+  exists_openClosed_embedding_of_actsAs ρ ϕ U hU K₁ K₂ L hLK hLU hL hϕL hLϕ _ hWc
+    (translates_stable ρ U K₂) (fun x hx => (mem_translates ρ U K₂ x).1 hx)
+    (le_translates ρ U K₂) hπ D
+
 end VasiuICM.FiniteLevel.InducedQuotient
+
+
 
