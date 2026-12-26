@@ -107,8 +107,18 @@ theorem map_le_of_embedding' {K₁ : CompactOpenSubgroup Γ₁} {K₂ : CompactO
 /-- The chosen embedded level over `K₁`. -/
 def emb (K₁ : CompactOpenSubgroup Γ₁) :
     Σ K₂ : CompactOpenSubgroup Γ, GenericLevelEmbedding C ϕ DN ψ K₁ K₂ :=
-  ⟨(I.embed K₁ _ (I.bound K₁).choose_spec).choose,
-    (I.embed K₁ _ (I.bound K₁).choose_spec).choose_spec.2.some⟩
+  open Classical in
+  if h : K₁.toSubgroup.map ϕ ≤ C.baseLevel.toSubgroup then
+    ⟨(I.embed K₁ _ h).choose, (I.embed K₁ _ h).choose_spec.2.some⟩
+  else
+    ⟨(I.embed K₁ _ (I.bound K₁).choose_spec).choose,
+      (I.embed K₁ _ (I.bound K₁).choose_spec).choose_spec.2.some⟩
+
+/-- Below the base level of `C`, the chosen embedded level is below it too. -/
+theorem emb_le (K₁ : CompactOpenSubgroup Γ₁) (h : K₁.toSubgroup.map ϕ ≤ C.baseLevel.toSubgroup) :
+    (emb I K₁).1.toSubgroup ≤ C.baseLevel.toSubgroup := by
+  classical
+  unfold emb; rw [dif_pos h]; exact (I.embed K₁ _ h).choose_spec.1
 
 /-- The maps to the levels of `N`. -/
 def θlevel (K₁ : CompactOpenSubgroup Γ₁) : genericModel (C := C) (ψ := ψ) ⟶ (DN K₁).Q :=
