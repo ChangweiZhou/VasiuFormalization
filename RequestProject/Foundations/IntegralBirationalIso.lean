@@ -1,3 +1,5 @@
+import Mathlib.RingTheory.IntegralClosure.IntegrallyClosed
+import Mathlib.RingTheory.Localization.FractionRing
 import Mathlib.RingTheory.Localization.Away.Basic
 import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 
@@ -239,5 +241,43 @@ theorem closed_of_ringEquiv {A A₂ : Type*} [CommRing A] [CommRing A₂] (e : A
   obtain ⟨a₂, ha₂⟩ := h₂ _ hint
   refine ⟨e.symm a₂, φ.injective ?_⟩
   rw [hφ, RingEquiv.apply_symm_apply, ha₂]
+
+end VasiuICM.IntegralBirational
+
+/-! ## A normal domain is integrally closed in each localization `A[1/s]`, `s ≠ 0` -/
+
+namespace VasiuICM.IntegralBirational
+
+theorem closed_away_of_isIntegrallyClosed {A : Type*} [CommRing A] [IsDomain A]
+    [IsIntegrallyClosed A] (s : A) (hs : s ≠ 0) :
+    ∀ x : Localization.Away s, IsIntegral A x → ∃ a : A, algebraMap A _ a = x := by
+  intro x hx
+  set K := FractionRing A
+  have hu : IsUnit (algebraMap A K s) :=
+    IsLocalization.map_units K (⟨s, mem_nonZeroDivisors_of_ne_zero hs⟩ : nonZeroDivisors A)
+  let f : Localization.Away s →+* K := IsLocalization.Away.lift s hu
+  have hf : ∀ a : A, f (algebraMap A _ a) = algebraMap A K a := fun a =>
+    IsLocalization.Away.lift_eq s hu a
+  have hint : IsIntegral A (f x) := by
+    obtain ⟨q, hq, hqx⟩ := hx
+    refine ⟨q, hq, ?_⟩
+    have h1 : f (Polynomial.eval₂ (algebraMap A _) x q) =
+        Polynomial.eval₂ (f.comp (algebraMap A _)) (f x) q := Polynomial.hom_eval₂ _ _ _ _
+    rw [hqx, map_zero] at h1
+    have hcomp : f.comp (algebraMap A (Localization.Away s)) = algebraMap A K := RingHom.ext hf
+    rw [hcomp] at h1
+    exact h1.symm
+  obtain ⟨a, ha⟩ := IsIntegrallyClosed.isIntegral_iff.mp hint
+  refine ⟨a, ?_⟩
+  obtain ⟨n, b, hnb⟩ := IsLocalization.Away.surj s x
+  have hunit : IsUnit (algebraMap A (Localization.Away s) s ^ n) :=
+    (IsLocalization.Away.algebraMap_isUnit s).pow n
+  apply hunit.mul_left_cancel
+  rw [← map_pow, ← map_mul, mul_comm _ x, map_pow, hnb]
+  congr 1
+  apply IsFractionRing.injective A K
+  have := congrArg f hnb
+  rw [map_mul, map_pow, hf, hf, ← ha] at this
+  rw [map_mul, map_pow, ← this, mul_comm]
 
 end VasiuICM.IntegralBirational
