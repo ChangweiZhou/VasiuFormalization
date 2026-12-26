@@ -249,12 +249,12 @@ theorem valuation_sum_eq_of_unique_max {R Gamma : Type*} [Ring R]
       intro j hj
       have hj' := hmax j (Finset.mem_of_mem_erase hj) (Finset.ne_of_mem_erase hj)
       rw [h0] at hj'
-      exact absurd hj' (not_lt_of_ge zero_le')
+      exact absurd hj' (not_lt_of_ge zero_le)
     have hs : val (∑ j ∈ s.erase j0, g j) ≤ 0 := Valuation.map_sum_le _ hzero
     have hle : val (g j0 + ∑ j ∈ s.erase j0, g j) ≤ 0 :=
       le_trans (Valuation.map_add _ _ _) (max_le (le_of_eq h0) hs)
     rw [h0]
-    exact le_antisymm hle zero_le'
+    exact le_antisymm hle zero_le
   · have hlt : val (∑ j ∈ s.erase j0, g j) < val (g j0) :=
       Valuation.map_sum_lt _ h0 fun j hj =>
         hmax j (Finset.mem_of_mem_erase hj) (Finset.ne_of_mem_erase hj)

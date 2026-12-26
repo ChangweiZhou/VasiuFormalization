@@ -4,6 +4,8 @@ import RequestProject.Vasiu.Va3RankTwoGoodEmbedding
 import RequestProject.Conditional.CorrectedHodgeCoverSourceData
 import Mathlib.LinearAlgebra.TensorProduct.Basis
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # The represented modular closure in the good-lattice boundary
 
@@ -80,7 +82,7 @@ extension–contraction of the represented generic image ideal is still zero. -/
 theorem contractedIdeal_eq_bot (C : RepresentedClosureModel ctx)
     (hGeneric : Function.Injective C.input.toGeneric) :
     C.input.contractedIdeal = ⊥ := by
-  change Ideal.comap C.input.toGeneric C.genericImageIdeal.toIdeal = ⊥
+  change Ideal.comap (RingHomClass.toRingHom C.input.toGeneric) C.genericImageIdeal.toIdeal = ⊥
   rw [genericImageIdeal_eq_bot C]
   change RingHom.ker (C.input.toGeneric :
     C.input.ambient.Coord →+* C.input.genericGroup.Coord) = ⊥

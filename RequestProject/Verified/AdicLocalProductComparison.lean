@@ -4,6 +4,8 @@ import Mathlib.Data.Int.WithZero
 import Mathlib.RingTheory.TensorProduct.Basic
 import RequestProject.External.FLT.AdicCompletionEmbedding
 
+set_option backward.isDefEq.respectTransparency false
+
 -- Mathlib v4.31: instance search on products of adic completions is slower.
 set_option synthInstance.maxHeartbeats 400000
 
@@ -92,14 +94,10 @@ def productEmbedding (v : HeightOneSpectrum A) (primes : ι → HeightOneSpectru
     funext i
     show VasiuICM.CMValuationBaseChange.completionEmbedding v (primes i) (hcomap i) hAB ℚ L
       (algebraMap ℚ (v.adicCompletion ℚ) q) = algebraMap ℚ ((primes i).adicCompletion L) q
-    -- Mathlib Dec 2026: the embedding goes through `adicCompletion.equiv`, so unfold it too.
-    simp only [VasiuICM.CMValuationBaseChange.completionEmbedding,
-      HeightOneSpectrum.algebraMap_adicCompletion, Function.comp_apply, RingHom.comp_apply,
-      RingEquiv.toRingHom_eq_coe, RingEquiv.coe_toRingHom,
-      HeightOneSpectrum.adicCompletion.equiv_apply,
-      HeightOneSpectrum.adicCompletion.toCompletion_ofCompletion,
-      UniformSpace.Completion.mapRingHom_coe,
-      IsScalarTower.algebraMap_apply ℚ L ((primes i).adicCompletion L)]
+    -- Mathlib Dec 2026: the embedding goes through `adicCompletion.equiv`; use its value on
+    -- elements of the field.
+    erw [VasiuICM.CMValuationBaseChange.completionEmbedding_coe]
+    rw [IsScalarTower.algebraMap_apply ℚ L ((primes i).adicCompletion L)]
     rfl
 
 theorem productEmbedding_apply_eq (v : HeightOneSpectrum A) (primes : ι → HeightOneSpectrum B)
