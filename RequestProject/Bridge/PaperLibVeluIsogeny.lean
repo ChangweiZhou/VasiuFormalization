@@ -8,6 +8,9 @@ import PaperLib.NumberTheory.ClassFieldHecke.VeluPointMap
 import TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.LocalField
 import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Degree
 import TauCeti.NumberTheory.LocalField.Unramified.Reduction
+import RequestProject.Bridge.TauCetiVeluDifferential
+import RequestProject.Bridge.TauCetiDifferentialCoeff
+import TauCeti.AlgebraicGeometry.EllipticCurve.Isogeny.BaseChange.Separability
 
 /-!
 # Reduction of prime-to-`p` isogenies with point compatibility (port of PaperLib VeluReduction)
@@ -1620,6 +1623,102 @@ theorem quadratic_relation_of_reduced_velu_cast.{u}
   exact quadratic_relation_of_reduced_velu W V V_res Φ Φ_res eΦ heΦ hN_pos hΦ_res_tor ψ_V hψV_X
     hψV_Y ψ_Vres hψVres_X hψVres_Y D_int hD hD_res hφ_rel
 
+
+
+/-- A finite group of exponent dividing `n`, with `n` invertible in `F`, has invertible order. -/
+theorem natCard_ne_zero_of_nsmul {G : Type*} [AddCommGroup G] [Finite G] {F : Type*} [Field F]
+    {n : ℕ} (hn : (n : F) ≠ 0) (h : ∀ g : G, n • g = 0) : (Nat.card G : F) ≠ 0 := by
+  intro h0
+  have hpos : 0 < Nat.card G := Nat.card_pos
+  have hchar : ringChar F ∣ Nat.card G := (CharP.cast_eq_zero_iff F (ringChar F) _).1 h0
+  have hc0 : ringChar F ≠ 0 := by
+    intro hc; rw [hc, zero_dvd_iff] at hchar; omega
+  have hp : (ringChar F).Prime := (CharP.char_is_prime_or_zero F (ringChar F)).resolve_right hc0
+  haveI := Fact.mk hp
+  obtain ⟨g, hg⟩ := exists_prime_addOrderOf_dvd_card' (G := G) (ringChar F) hchar
+  have hdvd : ringChar F ∣ n := hg ▸ addOrderOf_dvd_of_nsmul_eq_zero (h g)
+  exact hn ((CharP.cast_eq_zero_iff F (ringChar F) n).2 hdvd)
+
+
+/-- A natural number nonzero in the residue field is nonzero in the field. -/
+theorem natCast_ne_zero_of_residue {L : Type*} [Field L] [ValuativeRel L] (n : ℕ)
+    (h : (n : 𝓀[L]) ≠ 0) : (n : L) ≠ 0 := by
+  intro h0
+  apply h
+  have : (n : 𝒪[L]) = 0 := Subtype.ext (by simpa using h0)
+  rw [← map_natCast (IsLocalRing.residue 𝒪[L]) n, this, map_zero]
+
+
+/-- **Choosing the right root after reduction.** If `a ∈ L` and `r ∈ 𝓀[L]` are roots of
+`X² − bX + c` with `a² = u²` and `r² = ū²` for a unit `u`, and `2b` is a unit mod `p`, then `a` is
+integral and `r` is the residue of `a` (not of `−a`). -/
+theorem exists_integral_root_residue {L : Type*} [Field L] [ValuativeRel L] {a : L} {u : 𝒪[L]}
+    {r : 𝓀[L]} {b c : ℤ} (hu : IsUnit u) (ha : a ^ 2 = (u : L) ^ 2)
+    (hr : r ^ 2 = IsLocalRing.residue 𝒪[L] u ^ 2) (hqa : a ^ 2 - b * a + c = 0)
+    (hqr : r ^ 2 - b * r + c = 0) (h2 : (2 : 𝓀[L]) ≠ 0) (hb : (b : 𝓀[L]) ≠ 0) :
+    ∃ a' : 𝒪[L], (a' : L) = a ∧ r = IsLocalRing.residue 𝒪[L] a' := by
+  obtain ⟨s, hs, hsa⟩ : ∃ s : 𝒪[L], (s = u ∨ s = -u) ∧ (s : L) = a := by
+    rcases sq_eq_sq_iff_eq_or_eq_neg.mp ha with h | h
+    · exact ⟨u, Or.inl rfl, h.symm⟩
+    · exact ⟨-u, Or.inr rfl, by simp [h]⟩
+  refine ⟨s, hsa, ?_⟩
+  have hsu : IsUnit s := by rcases hs with rfl | rfl; exacts [hu, hu.neg]
+  have hs0 : IsLocalRing.residue 𝒪[L] s ≠ 0 :=
+    (IsLocalRing.residue_ne_zero_iff_isUnit s).2 hsu
+  have hsq : IsLocalRing.residue 𝒪[L] s ^ 2 = IsLocalRing.residue 𝒪[L] u ^ 2 := by
+    rcases hs with rfl | rfl <;> simp
+  have hqs : IsLocalRing.residue 𝒪[L] s ^ 2 - b * IsLocalRing.residue 𝒪[L] s + c = 0 := by
+    have h0 : s ^ 2 - b * s + c = 0 := Subtype.ext (by simpa [hsa] using hqa)
+    simpa using congrArg (IsLocalRing.residue 𝒪[L]) h0
+  rcases sq_eq_sq_iff_eq_or_eq_neg.mp (hr.trans hsq.symm) with h | h
+  · exact h
+  · exfalso
+    rw [h] at hqr
+    have : (2 : 𝓀[L]) * b * IsLocalRing.residue 𝒪[L] s = 0 := by linear_combination hqr - hqs
+    rcases mul_eq_zero.1 this with h' | h'
+    · exact (mul_ne_zero h2 hb) h'
+    · exact hs0 h'
+
+/-- The pullback constant of a base-changed Vélu isogeny squares to `1`. -/
+theorem velu_map_coeff_sq {F K : Type*} [Field F] [Field K] [DecidableEq F]
+    (W : WeierstrassCurve.Affine F) [W.IsElliptic]
+    (Φ : AddSubgroup (W⁄F).toAffine.Point) [Finite Φ] (f : F →+* K) (h2 : (2 : F) ≠ 0)
+    (hN : (Nat.card Φ : F) ≠ 0) :
+    ∃ c : K, ((WeierstrassCurve.Affine.veluIsogeny W Φ).map f).pullbackDifferential
+        (WeierstrassCurve.Affine.invariantDifferential ((WeierstrassCurve.Affine.veluCurve W Φ).toAffine.map f)) =
+        c • WeierstrassCurve.Affine.invariantDifferential (W.map f) ∧ c ^ 2 = 1 := by
+  obtain ⟨c, hc, -⟩ := (WeierstrassCurve.Affine.veluIsogeny W Φ)
+    |>.existsUnique_pullbackDifferential_invariantDifferential_eq_smul
+  have hsep : Algebra.IsSeparable (WeierstrassCurve.Affine.veluIsogeny W Φ).fieldPullback.fieldRange
+      W.FunctionField :=
+    isSeparable_of_degree_ne_zero _ (by rwa [WeierstrassCurve.Affine.degree_veluIsogeny])
+  have hc0 : c ≠ 0 :=
+    (Isogeny.isSeparable_iff_ne_zero_of_pullbackDifferential_eq_smul _ hc).1 hsep
+  refine ⟨f c, Isogeny.map_pullbackDifferential_invariantDifferential_eq_smul _ f hc, ?_⟩
+  rw [← map_pow, VasiuICM.TauCetiBridge.sq_eq_one_of_veluIsogeny W Φ h2 hc hc0, map_one]
+
+/-- Pullback constant of a variable change composed with an isogeny. -/
+theorem vc_comp_pullback {F : Type*} [Field F] {W V W' : WeierstrassCurve.Affine F}
+    [W.IsElliptic] [V.IsElliptic] [W'.IsElliptic] (C : VariableChange F) (h : C • V = W')
+    (ψ : Isogeny W V) {c : F}
+    (hc : ψ.pullbackDifferential (WeierstrassCurve.Affine.invariantDifferential V) = c • WeierstrassCurve.Affine.invariantDifferential W) :
+    ((Hom.ofIsogeny (Isogeny.variableChangeIsogeny C h)).comp
+        (Hom.ofIsogeny ψ)).pullbackDifferential (WeierstrassCurve.Affine.invariantDifferential W') =
+      ((C.u : F) * c) • WeierstrassCurve.Affine.invariantDifferential W := by
+  rw [Hom.pullbackDifferential_comp, LinearMap.comp_apply, Hom.pullbackDifferential_ofIsogeny,
+    Hom.pullbackDifferential_ofIsogeny,
+    Isogeny.pullbackDifferential_variableChangeIsogeny_invariantDifferential, LinearMap.map_smul,
+    hc, smul_smul]
+
+/-- The differential coefficient of a morphism transported along an equality of source curves. -/
+theorem diffCoeff_castHomSource {k : Type*} [Field k] {E R : WeierstrassCurve k}
+    [E.IsElliptic] [R.IsElliptic] (h : R = E) (f : Hom E.toAffine R.toAffine) {c : k}
+    (hf : f.pullbackDifferential (WeierstrassCurve.Affine.invariantDifferential R.toAffine) =
+      c • WeierstrassCurve.Affine.invariantDifferential E.toAffine) :
+    VasiuICM.TauCetiBridge.diffCoeff (castHomSource h f) = c := by
+  subst h
+  exact VasiuICM.TauCetiBridge.diffCoeff_eq_of_pullbackDifferential hf
+
 set_option maxHeartbeats 1600000 in
 /-- **Reduction of a prime-to-`p` isogeny between two curves with good reduction**, with point
 compatibility. Let `ψ : W → W'` be an isogeny of degree `N` over a local field `K`, both curves
@@ -1805,6 +1904,7 @@ theorem exists_reduced_endomorphism_compat.{u}
     [IsNonarchimedeanLocalField K] (W : WeierstrassCurve K) [W.IsElliptic]
     [IsMinimal 𝒪[K] W] [(integralModel 𝒪[K] W).IsElliptic]
     {b c : ℤ} (hdisc : b ^ 2 - 4 * c < 0) (hNk : (c.natAbs : 𝓀[K]) ≠ 0)
+    (h2k : (2 : 𝓀[K]) ≠ 0)
     (φ : Hom W.toAffine W.toAffine) (hφ : φ ^ 2 - b • φ + c • 1 = 0) :
     ∃ (L : Type u) (_ : Field L) (_ : ValuativeRel L) (_ : TopologicalSpace L)
       (_ : IsNonarchimedeanLocalField L) (_ : Algebra K L) (_ : ValuativeExtension K L)
@@ -1823,9 +1923,11 @@ theorem exists_reduced_endomorphism_compat.{u}
         (((W⁄L)⁄L').reduction 𝒪[L']).toAffine),
       ψ' = φ.map ((algebraMap L L').comp (algebraMap K L)) ∧
       ψ_res ^ 2 - b • ψ_res + c • 1 = 0 ∧
-      ∀ (Q : ((W⁄L)⁄L').toAffine.Point) (n : ℕ), (n : 𝓀[L']) ≠ 0 → n • Q = 0 →
+      (∀ (Q : ((W⁄L)⁄L').toAffine.Point) (n : ℕ), (n : 𝓀[L']) ≠ 0 → n • Q = 0 →
         WeierstrassCurve.Affine.Point.reductionHom (valuation L') (ψ'.pointMap Q) =
-          ψ_res.pointMap (WeierstrassCurve.Affine.Point.reductionHom (valuation L') Q) := by
+          ψ_res.pointMap (WeierstrassCurve.Affine.Point.reductionHom (valuation L') Q)) ∧
+      ∃ u : 𝒪[L'], VasiuICM.TauCetiBridge.diffCoeff ψ' ^ 2 = ((u : 𝒪[L']) : L') ^ 2 ∧
+        VasiuICM.TauCetiBridge.diffCoeff ψ_res ^ 2 = (IsLocalRing.residue 𝒪[L'] u) ^ 2 := by
   classical
   have ⟨hdeg0, hφ_ne⟩ := degree_eq_of_quadratic hdisc φ hφ
   obtain ⟨ψ, rfl⟩ := (Hom.eq_zero_or_exists_ofIsogeny φ).resolve_left hφ_ne
@@ -1939,11 +2041,37 @@ theorem exists_reduced_endomorphism_compat.{u}
   let ψ'' : Hom ((W⁄L)⁄L').toAffine ((W⁄L)⁄L').toAffine := (Hom.ofIsogeny ψL).map (algebraMap L L')
   have heq' : ψ'' = (Hom.ofIsogeny (Isogeny.variableChangeIsogeny (D_int.baseChange L') hD')).comp
       (Hom.ofIsogeny ψ_V) := heq
+  have h2L : (2 : 𝓀[L]) ≠ 0 := by
+    rw [← map_ofNat (algebraMap 𝓀[K] 𝓀[L]) 2]
+    exact (map_ne_zero_iff _ (algebraMap 𝓀[K] 𝓀[L]).injective).2 h2k
+  have hdiff : ∃ u : 𝒪[L'], VasiuICM.TauCetiBridge.diffCoeff ψ'' ^ 2 = ((u : 𝒪[L']) : L') ^ 2 ∧
+      VasiuICM.TauCetiBridge.diffCoeff ψ_res ^ 2 = (IsLocalRing.residue 𝒪[L'] u) ^ 2 := by
+    have h2L0 : (2 : L) ≠ 0 := by
+      have := natCast_ne_zero_of_residue (L := L) 2 (by exact_mod_cast h2L)
+      exact_mod_cast this
+    have hNL0 : (N : L) ≠ 0 := natCast_ne_zero_of_residue (L := L) N hNL
+    have hcardL : (Nat.card ψL.ker : L) ≠ 0 :=
+      natCard_ne_zero_of_nsmul hNL0 (fun R ↦ Subtype.ext (by simpa using hΦ_tor R))
+    have hcardR : (Nat.card Φ_res : 𝓀[L]) ≠ 0 :=
+      natCard_ne_zero_of_nsmul hNL (fun R ↦ Subtype.ext (by simpa using hΦ_res_tor R))
+    obtain ⟨cV, hcV, hcV2⟩ :=
+      velu_map_coeff_sq (W⁄L).toAffine ψL.ker (algebraMap L L') h2L0 hcardL
+    obtain ⟨cR, hcR, hcR2⟩ :=
+      velu_map_coeff_sq Wres.toAffine Φ_res (algebraMap 𝓀[L] 𝓀[L']) h2L hcardR
+    have h1 := vc_comp_pullback (D_int.baseChange L') hD' ψ_V (c := cV) hcV
+    have h3 := vc_comp_pullback (D_int.map (IsLocalRing.residue 𝒪[L'])) hD_res ψ_Vres
+      (c := cR) hcR
+    refine ⟨(D_int.u : 𝒪[L']), ?_, ?_⟩
+    · rw [heq', VasiuICM.TauCetiBridge.diffCoeff_eq_of_pullbackDifferential h1, mul_pow, hcV2,
+        mul_one]
+      rfl
+    · rw [diffCoeff_castHomSource hWL'_red φ_res0 h3, mul_pow, hcR2, mul_one]
+      rfl
   refine ⟨L, inferInstance, inferInstance, inferInstance, inferInstance, inferInstance,
     inferInstance, inferInstance, inferInstance, inferInstance, L', inferInstance, inferInstance,
     inferInstance, inferInstance, inferInstance, inferInstance, inferInstance, inferInstance,
     inferInstance, hWL'_ell, hWL'_min, hWL'_intEll, hW'L'_ell, hW'L'_min, hW'L'_intEll,
-    hWred_ell, hW'red_ell, ψ'', ψ_res, hψL_map.symm, hquad, ?_⟩
+    hWred_ell, hW'red_ell, ψ'', ψ_res, hψL_map.symm, hquad, ?_, hdiff⟩
   intro Q n hn hnQ
   refine Eq.trans ?_ (hψ_res _).symm
   rw [heq']
