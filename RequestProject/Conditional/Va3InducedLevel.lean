@@ -112,4 +112,28 @@ theorem isClosed_inducedPiece (K₂ : Subgroup Γ)
     IsClosed ((inducedPiece ρ U K₂ hWc hπ : Q.Opens) : Set Q) :=
   isClosed_V ρ _ hWc _ hπ
 
+/-- The projection to an induced level is surjective when `M → M/K₂` is. -/
+theorem inducedLevel_proj_surjective (K₁ : Subgroup Γ₁) (K₂ : Subgroup Γ)
+    (hgood : IsGood ρ ϕ U K₁ K₂) (hWc : IsClosed ((translates ρ U K₂ : M.Opens) : Set M))
+    {Q : Scheme.{u}} {π : M ⟶ Q} (hπ : IsFiniteLevelQuotient ρ K₂ π) (hs : Surjective π) :
+    Surjective (inducedLevel ρ ϕ U hU K₁ K₂ hgood hWc hπ).proj := by
+  constructor
+  intro v
+  obtain ⟨m, hm⟩ := hs.surj ((inducedPiece ρ U K₂ hWc hπ).ι v)
+  have hmW : m ∈ ((translates ρ U K₂ : M.Opens) : Set M) := by
+    have hpre := preimage_V ρ K₂ (translates ρ U K₂) hWc (translates_stable ρ U K₂) hπ
+    have : m ∈ π ⁻¹ᵁ (V ρ K₂ (translates ρ U K₂) hWc (translates_stable ρ U K₂) hπ).ι.opensRange :=
+      ⟨v, hm.symm⟩
+    rw [hpre] at this
+    obtain ⟨w, hw⟩ := this
+    rw [← hw, ← Scheme.Opens.range_ι]; exact ⟨w, rfl⟩
+  obtain ⟨k, hk, hkm⟩ := (mem_translates ρ U K₂ m).1 hmW
+  obtain ⟨z, hz⟩ : (ρ k).toHom.base m ∈ Set.range U.ι := by rw [Scheme.Opens.range_ι]; exact hkm
+  refine ⟨z, (inducedPiece ρ U K₂ hWc hπ).ι.isOpenEmbedding.injective ?_⟩
+  have h1 := congrArg (fun φ => φ.base z) (inducedLevel_proj_ι ρ ϕ U hU K₁ K₂ hgood hWc hπ)
+  simp only [Scheme.Hom.comp_base, TopCat.comp_app] at h1
+  erw [h1, hz]
+  rw [← Scheme.Hom.comp_apply, hπ.invariant k hk, hm]
+
 end VasiuICM.FiniteLevel.InducedQuotient
+
