@@ -268,7 +268,7 @@ Steps: (a) goodSubgroup L(K₁,K₂) = {k ∈ K₂ | ∃ γ ∈ K₁, U.ι ≫ �
   hclosed, hsep (continuity of the Γ₂-action), hϕ, hprop, hbase, hbase', genericDense, hsurj.
   Remaining for ExistsICM B Q₁ from ExistsICM B Q₂: levelGenericIso (OPEN-2: generic fibre of U/K₁ ≅
   Sh_{H₁×K₁}(G₁)), and producing U (N-extension of the generic clopen) — then 6.2.3 dir 1 statement.
-- CHECKED 2026-12-26 05:50 UTC (coordinator asked to prove hclosed, hsep): neither follows from the
+- CHECKED 2026-12-26 05:50 UTC [WRONG, see 94ac476 below: both follow]: first thought neither follows from the
   full-model definition. Missing facts:
   (F1) the finite-level projections are geometric quotients: π_K(x) = π_K(y) ⇒ y ∈ K·x. The definition
        has only CATEGORICAL quotients (IsFiniteLevelQuotient); nothing says fibres are orbits. With F1,
@@ -298,3 +298,10 @@ Missing pieces, none in the repo or its dependencies:
  (D2-d) 3.2.14/3.2.15 again (OPEN-1/2), and E(G₁)_(p) → E(G₂)_(p) étale [Mi3, 4.7].
 Decision: direction 2 depends on roadmap step 6 (3.3.2, 3.2.15) and on descent infrastructure; it is
 not attempted inside step 5. Recorded as OPEN-5 (D2-a..d).
+- SUPERSEDES the 05:50 "CHECKED" note: hclosed and hsep ARE derivable, without orbits (F1) or
+  integrality (F2). DONE 94ac476 (Conditional/Va3TranslatesTopology.lean, standard axioms):
+  exists_level_preimage_eq (U clopen = π_K⁻¹ V, Stacks 01Z4 via Mathlib exists_preimage_eq, M compact
+  by compactSpace_of_isLimit), isClosed_translates (union of K₂-translates = finite union over
+  (K∩K₂)-cosets, since U is (K∩K₂)-invariant), exists_not_mem_translates (Mathlib
+  isBasis_preimage_isAffineOpen). inducedFullModel' has only the Shimura input hgood (3.2.14, OPEN-1)
+  plus the group inputs hϕ, hprop, hbase, hbase', genericDense, hsurj.
