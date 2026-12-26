@@ -108,4 +108,92 @@ theorem isIntegral_j_latticePair (P : ModularCMPoint) (G : FiniteAdeleMatrixGL2)
     UpperHalfPlane.weierstrassCurve_j_periodPair]
   exact TauCeti.ModularForm.isIntegral_j_of_quadratic ha hq
 
+
+/-- **A model over `ℚ(j)`.** Every lattice is homothetic to one whose invariants `g₂, g₃` lie in
+`ℚ(j)`: for `j ≠ 0, 1728` both become `27 j / (j - 1728)`, and for `j = 0` (resp. `1728`) the
+nonzero invariant becomes `1`. -/
+theorem exists_smul_g₂_g₃_mem_adjoin_j (L : PeriodPair) :
+    ∃ c : ℂˣ, (c • L).g₂ ∈ IntermediateField.adjoin ℚ {L.weierstrassCurve.j} ∧
+      (c • L).g₃ ∈ IntermediateField.adjoin ℚ {L.weierstrassCurve.j} := by
+  set F := IntermediateField.adjoin ℚ {L.weierstrassCurve.j}
+  have hjF : L.weierstrassCurve.j ∈ F := IntermediateField.mem_adjoin_simple_self ℚ _
+  have hΔ0 : L.g₂ ^ 3 - 27 * L.g₃ ^ 2 ≠ 0 := by
+    rw [← PeriodPair.weierstrassCurve_Δ]
+    exact L.weierstrassCurve_Δ_ne_zero
+  by_cases h2 : L.g₂ = 0
+  · have h3 : L.g₃ ≠ 0 := fun h3 => hΔ0 (by rw [h2, h3]; ring)
+    obtain ⟨c, hc⟩ := IsAlgClosed.exists_pow_nat_eq L.g₃ (by norm_num : 0 < 6)
+    have hc0 : c ≠ 0 := by
+      rintro rfl
+      exact h3 (by rw [← hc]; ring)
+    refine ⟨Units.mk0 c hc0, ?_, ?_⟩
+    · rw [PeriodPair.g₂_smul, h2, zero_div]
+      exact F.zero_mem
+    · rw [PeriodPair.g₃_smul, Units.val_mk0, hc, div_self h3]
+      exact F.one_mem
+  by_cases h3 : L.g₃ = 0
+  · obtain ⟨c, hc⟩ := IsAlgClosed.exists_pow_nat_eq L.g₂ (by norm_num : 0 < 4)
+    have hc0 : c ≠ 0 := by
+      rintro rfl
+      exact h2 (by rw [← hc]; ring)
+    refine ⟨Units.mk0 c hc0, ?_, ?_⟩
+    · rw [PeriodPair.g₂_smul, Units.val_mk0, hc, div_self h2]
+      exact F.one_mem
+    · rw [PeriodPair.g₃_smul, h3, zero_div]
+      exact F.zero_mem
+  · obtain ⟨c, hc⟩ := IsAlgClosed.exists_pow_nat_eq (L.g₃ / L.g₂) (by norm_num : 0 < 2)
+    have hq0 : L.g₃ / L.g₂ ≠ 0 := div_ne_zero h3 h2
+    have hc0 : c ≠ 0 := by
+      rintro rfl
+      exact hq0 (by rw [← hc]; ring)
+    have hj : L.weierstrassCurve.j = 1728 * L.g₂ ^ 3 / (L.g₂ ^ 3 - 27 * L.g₃ ^ 2) :=
+      PeriodPair.weierstrassCurve_j L
+    have hΔ0' : L.g₂ ^ 3 - L.g₃ ^ 2 * 27 ≠ 0 := by
+      rw [mul_comm]
+      exact hΔ0
+    have e1 : L.weierstrassCurve.j - 1728 =
+        46656 * L.g₃ ^ 2 / (L.g₂ ^ 3 - 27 * L.g₃ ^ 2) := by
+      rw [hj, eq_div_iff hΔ0, sub_mul, div_mul_cancel₀ _ hΔ0]
+      ring
+    have hj1728 : L.weierstrassCurve.j - 1728 ≠ 0 := by
+      rw [e1]
+      exact div_ne_zero (mul_ne_zero (by norm_num) (pow_ne_zero 2 h3)) hΔ0
+    have hval : L.g₂ ^ 3 / L.g₃ ^ 2 =
+        27 * L.weierstrassCurve.j / (L.weierstrassCurve.j - 1728) := by
+      rw [eq_div_iff hj1728, e1, hj]
+      field_simp
+      ring
+    have hmem : L.g₂ ^ 3 / L.g₃ ^ 2 ∈ F := by
+      rw [hval]
+      exact F.div_mem (F.mul_mem (F.algebraMap_mem 27) hjF)
+        (F.sub_mem hjF (F.algebraMap_mem 1728))
+    refine ⟨Units.mk0 c hc0, ?_, ?_⟩
+    · rw [PeriodPair.g₂_smul, Units.val_mk0]
+      have : L.g₂ / c ^ 4 = L.g₂ ^ 3 / L.g₃ ^ 2 := by
+        rw [show c ^ 4 = (c ^ 2) ^ 2 by ring, hc]
+        field_simp
+      rw [this]
+      exact hmem
+    · rw [PeriodPair.g₃_smul, Units.val_mk0]
+      have : L.g₃ / c ^ 6 = L.g₂ ^ 3 / L.g₃ ^ 2 := by
+        rw [show c ^ 6 = (c ^ 2) ^ 3 by ring, hc]
+        field_simp
+      rw [this]
+      exact hmem
+
+
+/-- **CM-4b.** The lattice of a CM point is homothetic to one whose invariants lie in the number
+field `ℚ(j)`. -/
+theorem exists_numberField_model_latticePair (P : ModularCMPoint) (G : FiniteAdeleMatrixGL2) :
+    FiniteDimensional ℚ (IntermediateField.adjoin ℚ {(latticePair P.J G).weierstrassCurve.j}) ∧
+      ∃ c : ℂˣ,
+        (c • latticePair P.J G).g₂ ∈
+          IntermediateField.adjoin ℚ {(latticePair P.J G).weierstrassCurve.j} ∧
+        (c • latticePair P.J G).g₃ ∈
+          IntermediateField.adjoin ℚ {(latticePair P.J G).weierstrassCurve.j} := by
+  have hint : IsIntegral ℚ (latticePair P.J G).weierstrassCurve.j :=
+    (isIntegral_j_latticePair P G).tower_top
+  exact ⟨IntermediateField.adjoin.finiteDimensional hint,
+    exists_smul_g₂_g₃_mem_adjoin_j (latticePair P.J G)⟩
+
 end VasiuICM.CanonicalShimuraModel
