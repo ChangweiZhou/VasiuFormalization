@@ -38,13 +38,12 @@ variable {B : ModelGeometryBoundary.{v} S}
   {C : Va3GenericComponentComparison D E}
   {H : Va3TargetComponentStabilizerData D E C}
 
-/-- Uniqueness into a separated finite-level model. Smoothness here is only
-needed to supply the old ambient interface's test condition; the proof uses
-flatness alone and does not require reducedness or a DVR. -/
+/-- Uniqueness into a separated finite-level model, for flat sources. The
+proof uses flatness alone and does not require reducedness or a DVR. -/
 theorem hom_ext_of_isSeparated [IsDomain D.targetPrime.localRing]
     [IsSeparated D.baseModelOverTargetPrime.structureMorphism]
     ⦃Y : Scheme.{0}⦄ ⦃fY : Y ⟶ ICMGeometry.baseScheme D.targetPrime.localRing⦄
-    (hY : Smooth fY) ⦃v w : Y ⟶ D.baseModelOverTargetPrime.carrier⦄
+    (hY : Flat fY) ⦃v w : Y ⟶ D.baseModelOverTargetPrime.carrier⦄
     (hv : v ≫ D.baseModelOverTargetPrime.structureMorphism = fY)
     (hw : w ≫ D.baseModelOverTargetPrime.structureMorphism = fY)
     (h : ICMGeometry.genericFibreMap v hv = ICMGeometry.genericFibreMap w hw) : v = w := by

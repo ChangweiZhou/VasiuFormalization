@@ -131,6 +131,8 @@ one removed from this signature is one field of Va3 6.2.3 proved at the
 modular indices. -/
 def modularVa3Lemma623SourceData
     (D : CorrectedPreabelianTransferData p hp boundary Lb B) (five_le_p : 5 ≤ p)
+    [IsDomain D.targetPrime.localRing]
+    [IsSeparated D.baseModelOverTargetPrime.structureMorphism]
     (hEP : D.BaseFiniteLevelEP)
     (C : Va3GenericComponentComparison D
       (StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase D))
@@ -153,7 +155,10 @@ def modularVa3Lemma623SourceData
     (V : Va3Remark3215CompactLevelOpenClosed I A K Q H R P
       (Va3AmbientIntegralData.ofFiniteLevelEP (hrestrict D) hEP) G
       (Q.componentInducedCompactQuotientModel_isICM I A K H R N SFF T) (hp2 five_le_p))
-    (F : Va3CompactQuotientProFinite I A K Q H R) :
+    (F : Va3CompactQuotientProFinite I A K Q H R)
+    (hsmooth : Smooth
+      ((StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase D).sourceComponentStructure
+        I.sourceComponent)) :
     Va3Lemma623SourceData D where
   E := StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase D
   C := C
@@ -172,6 +177,7 @@ def modularVa3Lemma623SourceData
   hp2 := hp2 five_le_p
   V := V
   F := F
+  legacyComponentSmooth := hsmooth
 
 end StandardModularVa3SourceFields
 end VasiuICM

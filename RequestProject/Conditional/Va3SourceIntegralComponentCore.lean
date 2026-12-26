@@ -646,11 +646,6 @@ structure Va3SourceIntegralComponent
     genericIso.hom ≫ C.coverComponent.inclusion =
       ICMGeometry.genericFibreMap sourceComponent.inclusion (by rfl) ≫
         ambientGenericIso.hom
-  /-- **The selected component is smooth of finite type** over the Galois base (iteration 4,
-  T2b: an explicit input).  The source model is now the all-level object, which is not of
-  finite type; in Va3 6.2.3 finite type and smoothness belong to the compact quotient
-  `𝒞_p/ℋ₀`, not to `𝒞_p`.  Moving these consumers to the compact quotient is the next step. -/
-  sourceComponent_smooth : Smooth (E.sourceComponentStructure sourceComponent)
 
 namespace Va3GenericComponentComparison
 

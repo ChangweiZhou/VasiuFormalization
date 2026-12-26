@@ -85,8 +85,6 @@ structure Va3GaloisComponentDescentDatum
   orbit_hasAffineOpen : ∀ x : sourceComponent.carrier,
     ∃ U : sourceComponent.carrier.Opens, IsAffineOpen U ∧
       ∀ σ : E.group, (action σ).toHom.base x ∈ U
-  /-- The component is smooth of finite type (see `Va3SourceIntegralComponent.sourceComponent_smooth`). -/
-  sourceComponent_smooth : Smooth (E.sourceComponentStructure sourceComponent)
 
 namespace Va3SourceIntegralComponent
 
@@ -106,7 +104,6 @@ noncomputable def galoisComponentDescentDatum
   action := I.componentAction A
   semilinear := I.componentAction_semilinear A
   orbit_hasAffineOpen := I.componentAction_orbit_hasAffineOpen A K
-  sourceComponent_smooth := I.sourceComponent_smooth
 
 end Va3SourceIntegralComponent
 
@@ -153,28 +150,30 @@ variable {B : ModelGeometryBoundary.{v} S}
   {D : CorrectedPreabelianTransferData p hp S Lb B}
   {E : Va3FiniteGaloisBase D.targetPrime.localRing}
 
-/-- **The legacy smooth-component hypothesis descends to the target reflex
-ring.** This finite-presentation consequence is retained for the remaining
-finite-type consumers. It is stronger than the regular formal smoothness of
-the all-level `C_p` in Va3, Lemma 6.2.3. -/
+/-- **Legacy: smoothness of the all-level component descends to the target
+reflex ring.** The smoothness of the all-level component `C_p` is an explicit
+hypothesis here, not a field of the source objects: in Va3 6.2.3 `C_p` is only
+regular and formally smooth, and finite type belongs to `C_p/ℋ₀`. Only the
+legacy transfer endpoint (`Va3Lemma623SourceData.legacyComponentSmooth`) uses
+this. -/
 theorem descendedComponent_smooth (A : Va3GaloisComponentDescentDatum D E)
-    (Q : Va3EffectiveGaloisComponentDescent A) :
+    (Q : Va3EffectiveGaloisComponentDescent A)
+    (hsmooth : Smooth (E.sourceComponentStructure A.sourceComponent)) :
     Smooth Q.descendedComponent.structureMorphism := by
   apply FlatBaseChange.smooth_of_pullback_snd_of_fppf
     Q.descendedComponent.structureMorphism E.base.baseMap
   change Smooth (ICMBaseChange.baseChangeStruct E.base
     Q.descendedComponent.structureMorphism)
   rw [← Q.baseChangeIso_commutes]
-  letI : Smooth (E.sourceComponentStructure A.sourceComponent) :=
-    A.sourceComponent_smooth
+  letI := hsmooth
   infer_instance
 
 /-- **The Mumford-descended component is flat without component smoothness.**
 
 Upstairs it is an open-and-closed piece of the flat all-level source model.
 Flatness descends along the finite etale Galois cover. In particular, this
-argument does not use `sourceComponent_smooth` or impose finite presentation
-on the all-level component. -/
+argument imposes no smoothness or finite presentation on the all-level
+component (Va3 6.2.3: `C_p` is only regular and formally smooth). -/
 theorem descendedComponent_flat (A : Va3GaloisComponentDescentDatum D E)
     (Q : Va3EffectiveGaloisComponentDescent A) :
     Flat Q.descendedComponent.structureMorphism := by
@@ -1367,17 +1366,19 @@ noncomputable def componentInducedTargetModel
   structureMorphism := Limits.Sigma.desc fun _ : H.OrbitComponent =>
     Q.descendedComponent.structureMorphism
 
-/-- Smoothness of `C_p` assembles over the disjoint component coproduct. -/
+/-- Legacy: smoothness of the all-level `C_p`, taken as a hypothesis,
+assembles over the disjoint component coproduct. -/
 theorem componentInducedTargetModel_smooth
     (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
     (K : I.BaseChangeCompatibility)
     (Q : Va3EffectiveGaloisComponentDescent
       (I.galoisComponentDescentDatum A K))
-    (H : Va3TargetComponentStabilizerData D E C) :
+    (H : Va3TargetComponentStabilizerData D E C)
+    (hsmooth : Smooth (E.sourceComponentStructure I.sourceComponent)) :
     Smooth (Q.componentInducedTargetModel I A K H).structureMorphism := by
   apply IsZariskiLocalAtSource.sigmaDesc
   intro U
-  exact Q.descendedComponent_smooth (I.galoisComponentDescentDatum A K)
+  exact Q.descendedComponent_smooth (I.galoisComponentDescentDatum A K) hsmooth
 
 /-- **The generic fibre of the integral component-induction model is the
 full target Shimura variety.**  Base change first distributes over the

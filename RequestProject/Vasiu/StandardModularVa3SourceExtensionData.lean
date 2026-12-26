@@ -107,6 +107,8 @@ def fixedModularVa3Lemma623SourceData
     (D : CorrectedPreabelianTransferData p hp boundary Lb
       (StandardModularFixedModelBoundary.modularModelGeometryBoundary p hp))
     (five_le_p : 5 ≤ p)
+    [IsDomain D.targetPrime.localRing]
+    [IsSeparated D.baseModelOverTargetPrime.structureMorphism]
     (hEP : D.BaseFiniteLevelEP)
     (C : Va3GenericComponentComparison D
       (StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase D))
@@ -130,10 +132,13 @@ def fixedModularVa3Lemma623SourceData
       (Va3AmbientIntegralData.ofFiniteLevelEP (StandardModularVa3SourceFields.hrestrict D) hEP) G
       (Q.componentInducedCompactQuotientModel_isICM I (modularVa3SourceExtensionData D) K H R N SFF T)
       (StandardModularVa3SourceFields.hp2 five_le_p))
-    (F : Va3CompactQuotientProFinite I (modularVa3SourceExtensionData D) K Q H R) :
+    (F : Va3CompactQuotientProFinite I (modularVa3SourceExtensionData D) K Q H R)
+    (hsmooth : Smooth
+      ((StandardModularVa3ReflexGaloisBase.targetReflexGaloisBase D).sourceComponentStructure
+        I.sourceComponent)) :
     Va3Lemma623SourceData D :=
   StandardModularVa3SourceFields.modularVa3Lemma623SourceData D five_le_p hEP C I
-    (modularVa3SourceExtensionData D) K Q H R P N SFF T G V F
+    (modularVa3SourceExtensionData D) K Q H R P N SFF T G V F hsmooth
 
 end StandardModularVa3SourceExtensionData
 end VasiuICM

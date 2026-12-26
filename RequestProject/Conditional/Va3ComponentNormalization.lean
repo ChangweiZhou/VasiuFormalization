@@ -1,6 +1,7 @@
 import RequestProject.Foundations.RelativeNormalizationCoproduct
 import RequestProject.Conditional.ProFiniteProEtaleIntegral
 import RequestProject.Conditional.CorrectedPreabelianTransferSourceData
+import RequestProject.Conditional.GenericDominanceUniqueness
 
 namespace VasiuICM
 
@@ -1322,11 +1323,11 @@ structure Va3AmbientIntegralData
     ICMGeometry.genericFibreMap (action gamma).toHom
         (FiniteLevel.AutOver.toHom_over (action gamma)) =
       (P.baseGenericAction gamma).toHom
-  /-- Morphisms from smooth test schemes into `M_{O_(v₂)}` are determined by their generic
-  fibres. -/
+  /-- Morphisms from flat schemes into `M_{O_(v₂)}` are determined by their generic
+  fibres (Va3 uses this for the flat, not finite type, component `C_p`). -/
   hom_ext : ∀ ⦃Y : Scheme.{0}⦄
     ⦃fY : Y ⟶ ICMGeometry.baseScheme D.targetPrime.localRing⦄,
-    Smooth fY → ∀ ⦃v w : Y ⟶ D.baseModelOverTargetPrime.carrier⦄
+    Flat fY → ∀ ⦃v w : Y ⟶ D.baseModelOverTargetPrime.carrier⦄
       (hv : v ≫ D.baseModelOverTargetPrime.structureMorphism = fY)
       (hw : w ≫ D.baseModelOverTargetPrime.structureMorphism = fY),
       ICMGeometry.genericFibreMap v hv = ICMGeometry.genericFibreMap w hw → v = w
@@ -1342,7 +1343,9 @@ variable {B : ModelGeometryBoundary.{v} S}
 /-- **The old derivation, from the finite-level extension property of the base model.**
 Used by producers that still carry the old integral-canonical-model predicate; the Va3 6.2.3
 chain itself no longer mentions `BaseFiniteLevelEP`. -/
-noncomputable def ofFiniteLevelEP {P : Va3FiniteAdelicMapCompatibility D E C H}
+noncomputable def ofFiniteLevelEP [IsDomain D.targetPrime.localRing]
+    [IsSeparated D.baseModelOverTargetPrime.structureMorphism]
+    {P : Va3FiniteAdelicMapCompatibility D E C H}
     (hrestrict : ∀ {Y : Scheme.{0}}
       (fY : Y ⟶ ICMGeometry.baseScheme D.targetPrime.localRing),
       D.targetGenericShimuraVariety.testClass.IsHealthyRegular fY →
@@ -1362,9 +1365,9 @@ noncomputable def ofFiniteLevelEP {P : Va3FiniteAdelicMapCompatibility D E C H}
     D.baseModelOverTargetPrime_smooth
     (D.baseModelOverTargetPrime_extensionProperty hrestrict hEP)
     P.baseGenericAction
-  hom_ext := fun _ fY hY _ _ hv hw h =>
-    (D.baseModelOverTargetPrime_extensionProperty hrestrict hEP).hom_ext
-      (D.targetGenericShimuraVariety.testClass.healthy_of_smooth fY hY) hv hw h
+  hom_ext := fun _ fY hY _ _ hv hw h => by
+    haveI := hY
+    exact GenericDominance.hom_ext_over_base_of_flat hv hw h
 
 end Va3AmbientIntegralData
 
@@ -1443,20 +1446,22 @@ theorem normalizationToDescendedComponent_structure
     Q.normalizationToDescendedComponent_toAmbient I A K]
   rfl
 
-/-- The normalization of the descended generic component is smooth because its
-canonical comparison with the effectively descended smooth component is an
+/-- Legacy: with smoothness of the all-level component as a hypothesis, the
+normalization of the descended generic component is smooth, since its
+canonical comparison with the effectively descended component is an
 isomorphism over the target localization. -/
 theorem descendedGenericComponentNormalization_smooth
     (I : Va3SourceIntegralComponent D E C) (A : E.SourceExtensionData)
     (K : I.BaseChangeCompatibility)
     (Q : Va3EffectiveGaloisComponentDescent
-      (I.galoisComponentDescentDatum A K)) :
+      (I.galoisComponentDescentDatum A K))
+    (hsmooth : Smooth (E.sourceComponentStructure I.sourceComponent)) :
     Smooth
       (Q.descendedGenericComponentNormalizationData I A K).structureMorphism := by
   let d := Q.normalizationToDescendedComponent I A K
   letI : IsIso d := Q.normalizationToDescendedComponent_isIso I A K
   letI : Smooth Q.descendedComponent.structureMorphism :=
-    Q.descendedComponent_smooth (I.galoisComponentDescentDatum A K)
+    Q.descendedComponent_smooth (I.galoisComponentDescentDatum A K) hsmooth
   rw [← normalizationToDescendedComponent_structure I A K Q]
   infer_instance
 
@@ -1790,13 +1795,14 @@ theorem componentInducedTargetModel_isICM
     (H : Va3TargetComponentStabilizerData D E C)
     (N : ICMGeometry.NormalFlatGenericClopenExtensionTheorem
       D.targetGenericShimuraVariety.testClass)
-    (F : Va3SelectedSourceComponentFaithfulFlatness I) :
+    (F : Va3SelectedSourceComponentFaithfulFlatness I)
+    (hsmooth : Smooth (E.sourceComponentStructure I.sourceComponent)) :
     ICMGeometry.IsIntegralCanonicalModel
       D.targetGenericShimuraVariety.testClass
       (Q.componentInducedTargetModel I A K H).structureMorphism
       D.targetGenericShimuraVariety.structureMorphism
       (Q.componentInducedTargetGenericIso I A K H) where
-  smooth := Q.componentInducedTargetModel_smooth I A K H
+  smooth := Q.componentInducedTargetModel_smooth I A K H hsmooth
   surjective := Q.componentInducedTargetModel_surjective I A K H F
   genericIso_over := Q.componentInducedTargetGenericIso_over I A K H
   extensionProperty :=
@@ -2063,7 +2069,7 @@ theorem descendedToAmbient_compact_invariant
     exact FiniteLevel.AutOver.toHom_over
       (Q.descendedStabilizerAction I A K H gamma.1)
   apply J.hom_ext
-    (Q.descendedComponent_smooth (I.galoisComponentDescentDatum A K))
+    (Q.descendedComponent_flat (I.galoisComponentDescentDatum A K))
     haOver (Q.descendedToAmbient_over I A K)
   apply ICMGeometry.genericFibre_hom_ext
   · simp only [ICMGeometry.genericFibreMap_proj]
@@ -3811,7 +3817,8 @@ theorem targetNormalizationModel_isICM
     {G hcompact hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
       I A K Q H R P J G hcompact hp2)
-    (F : Va3CompactQuotientProFinite I A K Q H R) :
+    (F : Va3CompactQuotientProFinite I A K Q H R)
+    (hsmooth : Smooth (E.sourceComponentStructure I.sourceComponent)) :
   B.IsIntegralCanonicalModel D.targetGroup
       D.targetFiniteAdelicLevel D.targetDatum
       (S.reflexField D.targetDatum) D.targetPrime
@@ -3822,7 +3829,7 @@ theorem targetNormalizationModel_isICM
       D.targetFiniteAdelicLevel D.targetDatum
       (S.reflexField D.targetDatum) D.targetPrime M :=
     ⟨Q.componentInducedTargetGenericIso I A K H,
-      Q.componentInducedTargetModel_isICM I A K H N SFF⟩
+      Q.componentInducedTargetModel_isICM I A K H N SFF hsmooth⟩
   exact ModelGeometryBoundary.IsIntegralCanonicalModel.of_iso B hM
     (Q.targetNormalizationComponentInducedIso
       I A K H R P J V F).symm
@@ -3856,7 +3863,8 @@ noncomputable def va3Lemma623TransferTheorem
       I A K Q H R P J G
         (Q.componentInducedCompactQuotientModel_isICM
           I A K H R N SFF T) hp2)
-    (F : Va3CompactQuotientProFinite I A K Q H R) :
+    (F : Va3CompactQuotientProFinite I A K Q H R)
+    (hsmooth : Smooth (E.sourceComponentStructure I.sourceComponent)) :
     Va3Lemma623TransferTheorem D where
   apply_theorem := by
     intro _ _ _ _ _
@@ -3870,7 +3878,7 @@ noncomputable def va3Lemma623TransferTheorem
       Q.targetNormalizationCompactQuotientProjection_factorization
         I A K H R P J V F,
       Q.targetNormalizationModel_isICM
-        I A K H R P J N SFF V F⟩
+        I A K H R P J N SFF V F hsmooth⟩
 
 /-- The complete source-shaped input to Va3 Lemma 6.2.3.  Every field is
 either a constructed intermediate object or one of the narrow source clauses
@@ -3903,6 +3911,12 @@ structure Va3Lemma623SourceData
       (Q.componentInducedCompactQuotientModel_isICM
         I A K H R N SFF T) hp2
   F : Va3CompactQuotientProFinite I A K Q H R
+  /-- **Legacy hypothesis, false in Va3's setting:** the all-level component
+  `C_p` is smooth (of finite type) over the Galois base. Va3 6.2.3 has only
+  regularity and formal smoothness for `C_p`; finite type belongs to
+  `C_p/ℋ₀`. It used to be a field of `Va3SourceIntegralComponent`; it is now
+  visible here, at the legacy endpoint that uses it. -/
+  legacyComponentSmooth : Smooth (E.sourceComponentStructure I.sourceComponent)
 
 namespace Va3Lemma623SourceData
 
@@ -3910,7 +3924,7 @@ namespace Va3Lemma623SourceData
 noncomputable def toTransferTheorem
     (X : Va3Lemma623SourceData D) : Va3Lemma623TransferTheorem D :=
   va3Lemma623TransferTheorem X.I X.A X.K X.Q X.H X.R X.P X.J
-    X.N X.SFF X.T X.G X.hp2 X.V X.F
+    X.N X.SFF X.T X.G X.hp2 X.V X.F X.legacyComponentSmooth
 
 end Va3Lemma623SourceData
 
