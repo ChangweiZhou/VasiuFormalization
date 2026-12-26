@@ -42,6 +42,35 @@ theorem bijective_algebraMap (s : A)
     refine ⟨a, hBinj ?_⟩
     rw [← hcomm, ha, hx]
 
+/-- The same with arbitrary localizations `A'` of `A` and `B'` of `B` at `s` and its image, and a
+compatible bijective map `A' → B'`. -/
+theorem bijective_algebraMap_of_isLocalization (s : A) {A' B' : Type*} [CommRing A'] [CommRing B']
+    [Algebra A A'] [IsLocalization.Away s A'] [Algebra B B']
+    [IsLocalization.Away (algebraMap A B s) B'] (e : A' →+* B')
+    (he : ∀ a : A, e (algebraMap A A' a) = algebraMap B B' (algebraMap A B a))
+    (hAinj : Function.Injective (algebraMap A A'))
+    (hBinj : Function.Injective (algebraMap B B'))
+    (hclosed : ∀ x : A', IsIntegral A x → ∃ a : A, algebraMap A A' a = x)
+    (he' : Function.Bijective e) :
+    Function.Bijective (algebraMap A B) := by
+  refine ⟨fun a a' h => hAinj (he'.1 ?_), fun b => ?_⟩
+  · rw [he, he, h]
+  · obtain ⟨x, hx⟩ := he'.2 (algebraMap B B' b)
+    have hint : IsIntegral A x := by
+      obtain ⟨p, hp, hpb⟩ := Algebra.IsIntegral.isIntegral (R := A) b
+      refine ⟨p, hp, he'.1 ?_⟩
+      rw [map_zero]
+      have h1 : e (Polynomial.eval₂ (algebraMap A A') x p) =
+          Polynomial.eval₂ ((algebraMap B B').comp (algebraMap A B)) (algebraMap B B' b) p := by
+        rw [Polynomial.hom_eval₂, hx]
+        congr 1
+        ext a
+        exact he a
+      rw [h1, ← Polynomial.hom_eval₂, hpb, map_zero]
+    obtain ⟨a, ha⟩ := hclosed x hint
+    refine ⟨a, hBinj ?_⟩
+    rw [← he, ha, hx]
+
 end VasiuICM.IntegralBirational
 
 /-!
