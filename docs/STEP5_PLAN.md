@@ -744,3 +744,24 @@ input, so it stays after (1) and (2).
   Remaining inputs on this route: (T1)-(T4) themselves, 3.2.15 inputs (A)-(F), surjectivity of the G₁ level
   projections. Bridge from GenericFibreLink.levelMap to hg: needs (T4) compatible with (T3) and the level isos;
   state as one more field when assembling 6.2.3 direction 1 end-to-end (next).
+
+## 2026-12-26 19:05 UTC: OPEN-8 — U clopen at infinite level is false in general (coordinator's argument, checked)
+- Argument (checked, correct): M is quasi-compact and lim M/K; a clopen U equals π_K^{-1}(V) for some compact open K
+  (exists_level_preimage_eq), so U is K-stable. Standing consistency test (must hold on paper for every hypothesis):
+  G₂ = G₁ × G_m, X₂ = X₁ × {trivial h}, φ = (id, 1), H_{2,p} = H_{1,p} × ℤ_p^×. Same derived group, same reflex field.
+  Sh(G_m, triv) = ℚ^× \ 𝔸_f^× is profinite (ℚ^× is discrete in 𝔸_f^×), Sh(G₂)/H_{2,p} = Sh(G₁)/H_{1,p} × S with
+  S = (Ẑ^p)^×/{±1} infinite profinite. The image of Sh(G₁) is Sh(G₁) × {1}: closed, NOT open. So no clopen U with
+  U_η = image of Sh(G₁), and ψ (T4) is a closed immersion, not open.
+- Va3 3.2.15 text (Va3_2003.tex l.2012-2016) says literally "M is an open closed subscheme of M₁ and for every compact
+  open H₀ of G(𝔸_f^p), M/H₀ is open closed in M₁/H₀". In the test example both are false as written (M₁/H₀ with H₀
+  not open in G₁(𝔸_f^p) is M/H₀ × S). What is true: Sh_{K₁}(G₁) → Sh_{K₂}(G₂) open and closed for small K₂ with
+  φ⁻¹K₂ = K₁ (proved: remark3215_generic_primeToP). The paper's claim is correct only at finite levels in this form.
+- Status: 6.2.3 direction 1 OPEN again. The clopen theorems stay as conditional statements (correct, but their
+  hypothesis hUc + U open fails in the test example, so they do not apply to it).
+- Repair plan (coordinator's, adopted): (R1) finite levels: V_{K₁} := clopen piece of M/K₂ with generic fibre the image
+  of Sh_{K₁}(G₁), φ⁻¹K₂ = K₁; smooth/normal/flat pass to V (open in M/K₂). (R2) U := lim V_{K₁} = ⋂ π_{K₂}^{-1}(V),
+  a closed subscheme stable under φ(G₁(𝔸_f^p)); replace hUc/U open by "U is this limit"; T4: ψ closed immersion,
+  compatible with the level isos, image = U_η; hX from Sh(G₁) ≅ U_η. (R3) EP for closed U: extend to M, then land
+  in U (U closed, generic fibre dense in a reduced test scheme). (R4) find where openness of U is used in
+  isGeometric / IsGood (integral, surjective, injective sections, open stabilisers, invariant sections); flatness and
+  π-normality of U from the levels V_{K₁}.
