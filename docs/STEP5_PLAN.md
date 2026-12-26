@@ -802,3 +802,18 @@ input, so it stays after (1) and (2).
        IsGeometric: integral (closed in M, π integral), surjective (closed image ⊇ generic fibre, V flat),
        sections injective (reduced), open stabilisers (closed immersion: sections are quotients of M's, which
        come from finite levels), invariant sections (generic: M'_η ≅ Sh(G₁)/H_{1,p}, then π-normality of V).
+- 16:55 UTC repair design v2 (done so far: ClopenInterSubscheme (inter W, lift, toW, flat_inter over a Dedekind
+  base), ClopenInterAction (interAction), Foundations/GenericClopenExtension (exists_isClopen_preimage_eq)).
+  Levels for EVERY K₁ (also above φ⁻¹(H₀)): Q_{K₁} := invQuot (Va3/InvariantQuotientScheme, relative Spec of the
+  invariants) of M' → M/K₂ for a chosen K₂ ⊇ φ(K₁). IsGeometric holds by construction (invariant, integral,
+  surjective from integral + injective sections, open stabilisers from finite levels of M, invariant sections
+  by definition), so IsFiniteLevelQuotient via isGoodOfGeometric machinery. No input needed above φ⁻¹(H₀).
+  Admissible pairs (K₁ = φ⁻¹K₂, K₂ ≤ H₀, generic open+closed g): Q_{K₁} ≅ V(K₂) (needed for smoothTower and the
+  uniqueness half of isLimitOfLevels) from G6 at finite level: invariant section on M' comes from an admissible
+  V'' (sections of M come from levels), is K₁/K₁''-invariant there (injective sections), descends generically
+  through Sh_{K₁''}(G₁) → Sh_{K₁}(G₁) (P₁ tower: exists_app_of_invariant), then π-normality of V and flatness.
+  Topology: R := range ψ; V(K₂) := clopen with V ∩ generic = π_{K₂}(R) (= range of g, by hT4 + surjective P₁
+  projections); W(K₂) := π_{K₂}⁻¹V(K₂); monotone, directed (remark3215 with smaller K₀), stable under φ(Γ₁) via
+  heckeTranslate (Conditional/FiniteLevelHeckeTranslations) and equivariance of ψ.
+  ψ is no longer assumed open; its generic identification with M'_η is not needed for this direction
+  (genericIso := refl as before).
