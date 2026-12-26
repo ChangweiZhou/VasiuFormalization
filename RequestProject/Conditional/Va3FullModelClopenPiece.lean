@@ -135,5 +135,83 @@ theorem piece_isSmoothLevelTower : IsSmoothLevelTower (pieceLevels C U hUc hUall
     change ((pieceLevels C U hUc hUall).transition h ≫ (Vp C U hUc hUall K₂).ι) z = _
     rw [pieceTransition_ι, Scheme.Hom.comp_apply]; exact hx
 
+theorem piece_isLimitOfLevels ⦃Z : Scheme.{0}⦄
+    (g : ∀ K : CompactOpenSubgroup Γ, Z ⟶ (pieceLevels C U hUc hUall K).Q)
+    (hg : ∀ ⦃K₁ K₂ : CompactOpenSubgroup Γ⦄ (h : K₁.toSubgroup ≤ K₂.toSubgroup),
+      g K₁ ≫ (pieceLevels C U hUc hUall).transition h = g K₂) :
+    ∃! v : Z ⟶ (U : Scheme.{0}), ∀ K, v ≫ (pieceLevels C U hUc hUall K).proj = g K := by
+  let g' : ∀ K : CompactOpenSubgroup Γ, Z ⟶ (C.levels K).Q := fun K =>
+    g K ≫ (Vp C U hUc hUall K).ι
+  have hg' : ∀ ⦃K₁ K₂ : CompactOpenSubgroup Γ⦄ (h : K₁.toSubgroup ≤ K₂.toSubgroup),
+      g' K₁ ≫ C.levels.transition h = g' K₂ := by
+    intro K₁ K₂ h
+    simp only [g', Category.assoc]
+    rw [← pieceTransition_ι, ← Category.assoc, hg h]
+  obtain ⟨w, hw, hwu⟩ := C.isLimitOfLevels g' hg'
+  have hrange : Set.range w.base ⊆ Set.range U.ι.base := by
+    rintro _ ⟨z, rfl⟩
+    let K := C.baseLevel
+    have hz : (C.levels K).proj (w z) ∈ Set.range (Vp C U hUc hUall K).ι.base := by
+      rw [← Scheme.Hom.comp_apply, hw K]
+      exact ⟨g K z, rfl⟩
+    have := preimage_V C.action K.toSubgroup U hUc (fun γ _ => hUall γ) (C.levels K).isQuotient
+    have hmem : w z ∈ (C.levels K).proj ⁻¹ᵁ (Vp C U hUc hUall K).ι.opensRange := hz
+    rw [this] at hmem
+    exact hmem
+  let v : Z ⟶ (U : Scheme.{0}) := IsOpenImmersion.lift U.ι w hrange
+  have hv : v ≫ U.ι = w := IsOpenImmersion.lift_fac _ _ _
+  refine ⟨v, fun K => ?_, fun v' hv' => ?_⟩
+  · rw [← cancel_mono (Vp C U hUc hUall K).ι, Category.assoc, pieceProj_ι, ← Category.assoc, hv]
+    exact hw K
+  · rw [← cancel_mono U.ι, hv]
+    apply hwu
+    intro K
+    rw [Category.assoc, ← pieceProj_ι, ← Category.assoc, hv' K]
+
+include hUc in
+theorem isClosedImmersion_U : IsClosedImmersion U.ι :=
+  IsClosedImmersion.of_isPreimmersion _ (by rw [Scheme.Opens.range_ι]; exact hUc)
+
+/-- **The closed open piece as a full prime-to-`p` model.** -/
+def clopenPiece
+    (genericDense : ∀ {Y : Scheme.{0}} (fY : Y ⟶ baseScheme O),
+      T.IsHealthyRegular fY → DenseRange (genericFibreProj fY).base)
+    (hsurj : Surjective (U.ι ≫ C.structureMorphism)) :
+    FullPrimeToPSourceConclusion Γ T where
+  model := U
+  structureMorphism := U.ι ≫ C.structureMorphism
+  generic := genericFibre (U.ι ≫ C.structureMorphism)
+  genericStruct := genericFibreStruct (U.ι ≫ C.structureMorphism)
+  genericIso := Iso.refl _
+  core :=
+    { flat := by haveI := C.core.flat; infer_instance
+      surjective := hsurj
+      quasiCompact := by
+        have := C.core.quasiCompact
+        have := isClosedImmersion_U C U hUc
+        infer_instance
+      genericIso_over := by simp
+      extensionProperty :=
+        C.core.extensionProperty.of_isClosed_opens genericDense U hUc }
+  action := restrictActionAll C.action U hUall
+  genericAction := (HeckeICM.genericAut _).comp (restrictActionAll C.action U hUall)
+  genericIso_equivariant γ := by
+    simp [HeckeICM.genericAut_toHom]
+  levels := pieceLevels C U hUc hUall
+  baseLevel := C.baseLevel
+  smoothTower := piece_isSmoothLevelTower C U hUc hUall
+  levelPresentation hK :=
+    restrictPresentation C.action _ U hUc (fun γ _ => hUall γ) _ (C.levelPresentation hK)
+  isLimitOfLevels := piece_isLimitOfLevels C U hUc hUall
+
+@[simp] theorem clopenPiece_model (genericDense) (hsurj) :
+    (C.clopenPiece U hUc hUall genericDense hsurj).model = U := rfl
+
+@[simp] theorem clopenPiece_structureMorphism (genericDense) (hsurj) :
+    (C.clopenPiece U hUc hUall genericDense hsurj).structureMorphism =
+      U.ι ≫ C.structureMorphism := rfl
+
 end VasiuICM.ICMGeometry.FullPrimeToPSourceConclusion
 
+
+#print axioms VasiuICM.ICMGeometry.FullPrimeToPSourceConclusion.clopenPiece
