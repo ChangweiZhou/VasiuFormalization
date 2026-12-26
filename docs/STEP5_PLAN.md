@@ -909,3 +909,47 @@ Sh_{K₁}(G₁) with the generic part of V K₁; proj_jV is the square); (b) GL2
   * Va3/ModularClosedPieceCheck.modularClosedPieceFullModel: the GL2 tower (p ≥ 5, smooth test
     class), every hypothesis proved (genericDense from smoothness). Direction 1 of 6.2.3 is non-vacuous.
   6.2.3 direction 1 is DONE relative to the stated Shimura inputs; transfer item 6 waits on OPEN-10.
+
+## 2026-12-27 ~01:00 UTC: OPEN-10 plan — base change of a full model along O → O' (étale, Cartesian)
+Target: `FullPrimeToPSourceConclusion.baseChange C B : FullPrimeToPSourceConclusion Γ T'` for
+B : ArithmeticBaseMap O O' étale with IsCartesian B (K' = O' ⊗ K), test classes related by
+HealthyRegularBaseChangeTheorem, C with finite transitions. Then ExistsICM B Q₂ over O_(v₂) gives a full
+model of (G₂,X₂) over O_(v₁), and existsICM_of_closedPiece gives ExistsICM B Q₁ (transfer item 6).
+Existing in the repo (Conditional/ICMBaseChangeCore, ICMBaseChangeHecke, ICMExtensionPropertyBaseChange):
+model/structure/generic fibre/generic iso base change, flat/surjective/smooth/étale/finite stability,
+EP base change (hasExtensionProperty_baseChange, test-class boundary proved for smooth classes along étale),
+Hecke action base change, quotient comparison 𝓜'/H → (𝓜/H)' and `isIso_quotientBaseChangeComparison`
+(the iso is NOT proved: it is exactly the missing fact).
+Missing, in order:
+ (B1) commutative algebra: finite-group invariants commute with flat base change ((A ⊗ B)^G = A^G ⊗ B);
+ (B2) continuous profinite version (open stabilisers, A = ⋃ A^U);
+ (B3) invariants commute with localisation at an invariant element (for basic opens);
+ (B4) base-changed projection 𝓜' → (𝓜/K)' satisfies the geometric-quotient conditions on the affine
+      basis D(f) ⊆ W ×_O O' (W affine in 𝓜/K), then on all affines by gluing (or a basis version of
+      GeometricLevelQuotient.isFiniteLevelQuotient); reducedness of (𝓜/K)' (étale over reduced);
+ (B5) levels, transitions, smooth tower, limit (pullback preserves the limit), level presentations,
+      generic action and equivariance; assemble `baseChange`.
+Size: (B1)-(B3) a few hundred lines of algebra; (B4) the longest (sections of a pullback over affine
+products, gluing); (B5) bookkeeping. Starting with (B1).
+- 2026-12-27 OPEN-10 CLOSED (standard axioms, branch step0/lean-4.37-tauceti):
+  * Foundations/InvariantsFlatBaseChange: invariants of finitely many endomorphisms, and of a compact group
+    with open stabilisers, commute with flat base change (B1, B2).
+  * Foundations/QuotientPushout: flat pushout square A→B, A→A', B→B' with B^H = A, A→B injective, open
+    stabilisers ⇒ A'→B' injective, open stabilisers in B', B'^H = A' (ring core; B3 not needed: every
+    affine V ⊆ g⁻¹W gives a flat pushout, open immersions of affines being flat).
+  * Va3/GeometricBasis: section conditions of a geometric quotient can be checked on a basis of the target.
+  * Va3/GeometricFlatBaseChange: for a pullback square with flat bottom and affine q, the conditions pass from
+    all affines of Y to all affines of Y' (isPullback_resLE + isPushout_appTop_of_isPullback).
+  * Va3/LevelQuotientBaseChange: IsGeometric.baseChange; isFiniteLevelQuotient_baseChange (the hypothesis of
+    isIso_quotientBaseChangeComparison, now a theorem).
+  * Va3/FullModelBaseChange: `baseChange C hfin B' hflat hB hR : FullPrimeToPSourceConclusion Γ T'` for a flat
+    cartesian base map; inputs: finite transitions of C, and the trivial half of the test-class base change
+    (hR: healthy regular over O' ⇒ over O, Va3 3.2.3.3 proof "trivial part"). Levels (𝓜/K)_{O'}, same base level,
+    smooth tower, limit, level presentations, generic action and equivariance, EP by restriction. baseChange_finite.
+  * Va3/BaseChangeGenericLink: (T3) GenericFibreLink for the base change, from the identification of the
+    generic fibres of C₂'s levels with Sh_{P₂.level K}(G₂,X₂) and B'.genericMap = reflexBaseMap.
+  * Va3/Transfer623Item6.existsICM_of_baseChange: ExistsICM B Q₁ from C₂ over O_(v₂) (finite transitions,
+    Shimura generic fibres), B' flat cartesian inducing E₂ ⊆ E₁, and the inputsOfTowers Shimura inputs minus
+    (T3) and the model over O_(v₁). Transfer item 6 is DONE relative to the stated inputs.
+  Remaining inputs specific to item 6: the base map B' (O_(v₂) → O_(v₁) flat, cartesian = v₁ unramified over v₂,
+  [Mi3 4.7]) and hR; finite transitions of C₂ at all levels (use RestrictToBase if only below H₀).
