@@ -780,3 +780,10 @@ input, so it stays after (1) and (2).
   (D4) EP for M': extend to M then land in M' (closed, generic fibre dense in reduced test schemes); smooth below H₀
        from V open in M/K₂.
   Next session starts with (D2), then (D1).
+- 19:25 UTC (D2) resolved on paper: no "eventual" lemma is needed. remark3215_generic_primeToP takes K₀ as a parameter
+  and returns K₂ ≤ K₀, so for K₁' ≤ K₁ one can take K₀ := K₂(K₁) ∩ (any other bound). Index the G₁ tower by pairs
+  (K₁, K₂) with φ⁻¹K₂ = K₁ and the open-closed property (directed: intersect K₁'s, then apply with K₀ := K₂ ∩ K₂').
+  Independence of K₂: for (K₁, K₂') ≤ (K₁, K₂) the transition M/K₂' → M/K₂ restricts to V' → V, finite, iso on
+  generic fibres (both Sh_{K₁}(G₁)), V normal flat ⇒ iso (Foundations/IntegralBirationalScheme
+  isIso_of_isIntegralHom). So V_{K₁} is well defined up to canonical iso and the levels of the G₁ model can be
+  indexed by K₁ with a chosen K₂(K₁).
