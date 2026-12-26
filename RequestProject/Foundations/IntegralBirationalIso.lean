@@ -150,3 +150,61 @@ theorem invariants_integrallyClosed
   exact Subtype.ext (by simpa using hra)
 
 end VasiuICM.IntegralBirational
+
+/-!
+## Integral closures in a ring where `π` is invertible are `π`-normal
+
+If `π ∈ R` becomes a unit in `C`, the integral closure `B` of `R` in `C` has no `π`-torsion and is
+integrally closed in `B[1/π]`. (For the normalization `𝓟` of a model in its generic fibre, this gives
+the hypotheses on the target of `isIso_of_isIntegralHom`.)
+-/
+
+namespace VasiuICM.IntegralBirational
+
+variable {R C : Type*} [CommRing R] [CommRing C] [Algebra R C]
+
+theorem integralClosure_piNormal (π : R) (hπ : IsUnit (algebraMap R C π)) :
+    (∀ (n : ℕ) (b : integralClosure R C),
+      (algebraMap R (integralClosure R C) π) ^ n * b = 0 → b = 0) ∧
+    ∀ x : Localization.Away (algebraMap R (integralClosure R C) π),
+      IsIntegral (integralClosure R C) x →
+        ∃ b : integralClosure R C, algebraMap _ _ b = x := by
+  set B := integralClosure R C
+  set p : B := algebraMap R B π
+  have hp : IsUnit (algebraMap B C p) := by
+    simpa [p, ← IsScalarTower.algebraMap_apply] using hπ
+  refine ⟨fun n b h => ?_, fun x hx => ?_⟩
+  · apply Subtype.ext
+    have h' := congrArg (algebraMap B C) h
+    rw [map_mul, map_pow, map_zero] at h'
+    exact ((hp.pow n).mul_right_eq_zero).1 h'
+  · -- the map `B[1/p] → C`
+    let f : Localization.Away p →+* C := IsLocalization.Away.lift p (g := algebraMap B C) hp
+    have hf : ∀ b : B, f (algebraMap B _ b) = algebraMap B C b := fun b =>
+      IsLocalization.Away.lift_eq p hp b
+    have hint : IsIntegral R (f x) := by
+      have : IsIntegral B (f x) := by
+        obtain ⟨q, hq, hqx⟩ := hx
+        refine ⟨q, hq, ?_⟩
+        have : f (Polynomial.eval₂ (algebraMap B _) x q) =
+            Polynomial.eval₂ ((f).comp (algebraMap B _)) (f x) q := Polynomial.hom_eval₂ _ _ _ _
+        rw [hqx, map_zero] at this
+        have hcomp : (f).comp (algebraMap B (Localization.Away p)) = algebraMap B C :=
+          RingHom.ext hf
+        rw [hcomp] at this
+        exact this.symm
+      exact isIntegral_trans (R := R) (A := B) _ this
+    refine ⟨⟨f x, hint⟩, ?_⟩
+    obtain ⟨n, b, hnb⟩ := IsLocalization.Away.surj p x
+    have hunit : IsUnit (algebraMap B (Localization.Away p) p ^ n) :=
+      (IsLocalization.Away.algebraMap_isUnit p).pow n
+    apply hunit.mul_left_cancel
+    rw [← map_pow, ← map_mul, mul_comm _ x, map_pow, hnb]
+    congr 1
+    apply Subtype.ext
+    have := congrArg f hnb
+    rw [map_mul, map_pow, hf, hf] at this
+    simp only [MulMemClass.coe_mul, SubmonoidClass.coe_pow]
+    rw [mul_comm]
+    exact this
+end VasiuICM.IntegralBirational
