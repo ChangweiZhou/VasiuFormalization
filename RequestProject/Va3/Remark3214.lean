@@ -1,5 +1,6 @@
 import RequestProject.Conditional.CorrectedPreabelianTransferBase
 import RequestProject.Concrete.AffineGroupMorphismProperties
+import RequestProject.Foundations.ClosedImmersionFiniteUnramifiedInjective
 
 /-!
 # Va3 Remark 3.2.14, stated for the model boundary (open item of roadmap step 5)
@@ -64,5 +65,57 @@ def Remark3214Statement (B : ModelGeometryBoundary S) : Prop :=
     ∃ (H₂' : FiniteAdelicLevel G₂) (hH₂' : H₁.MapsTo H₂' f.tripleMap.pairMap.hom),
       H₂'.IsCompactOpen ∧ H₂'.subgroup ≤ H₂.subgroup ∧
       IsClosedImmersion (B.finiteMapFunctoriality (FiniteShimuraQuadrupleMap.withTargetLevel f H₂' hH₂')).hom
+
+
+/-! ## Va3 3.2.14 from the three steps of [De1, 1.15]
+
+Deligne's proof of [De1, 1.15] (outline read; the text was not available here) has three steps:
+for small target levels the comparison morphism is (1) finite and unramified, and (2)–(3) injective
+on points (the stabilisation argument and the group-theoretic assertion, which uses Chevalley's
+congruence theorem, [De1, 1.15.2]). `remark3214_of_deligneSteps` derives Va3 3.2.14 for the
+boundary from these three properties, each a separate hypothesis: finiteness (Va3 §2.4
+pro-finiteness), unramifiedness, and injectivity on `K`-points for every field `K`. The last is the
+scheme-theoretic meaning of "injective"; with it the morphism is universally injective
+([Stacks 01S4]), and a finite, unramified, universally injective morphism is a closed immersion. -/
+
+section DeligneSteps
+
+open AlgebraicGeometry
+
+variable (B : ModelGeometryBoundary S)
+
+/-- The comparison morphism of Va3 3.2.14 at a target level `H₂'`. -/
+abbrev remark3214Hom {G₁ G₂ : AffineGroupHopf.{0, v} ℚ} {X₁ X₂ : S.Datum}
+    {H₁ : FiniteAdelicLevel G₁} {H₂ : FiniteAdelicLevel G₂}
+    {v₁ : ReflexPrimeDatum (S.reflexField X₁)} {v₂ : ReflexPrimeDatum (S.reflexField X₂)}
+    (f : FiniteShimuraQuadrupleMap S G₁ G₂ X₁ X₂ H₁ H₂ v₁ v₂) (H₂' : FiniteAdelicLevel G₂)
+    (hH₂' : H₁.MapsTo H₂' f.tripleMap.pairMap.hom) :=
+  (B.finiteMapFunctoriality (FiniteShimuraQuadrupleMap.withTargetLevel f H₂' hH₂')).hom
+
+/-- **Va3 3.2.14 from the steps of [De1, 1.15].** If for every injective finite map of quadruples
+and compact open levels some smaller target level containing the image of the source level makes
+the comparison morphism finite, unramified and injective on `K`-points for every field `K`, then
+`Remark3214Statement B` holds. -/
+theorem remark3214_of_deligneSteps
+    (hsteps : ∀ {G₁ G₂ : AffineGroupHopf.{0, v} ℚ} {X₁ X₂ : S.Datum}
+      {H₁ : FiniteAdelicLevel G₁} {H₂ : FiniteAdelicLevel G₂}
+      {v₁ : ReflexPrimeDatum (S.reflexField X₁)} {v₂ : ReflexPrimeDatum (S.reflexField X₂)}
+      (f : FiniteShimuraQuadrupleMap S G₁ G₂ X₁ X₂ H₁ H₂ v₁ v₂),
+      f.tripleMap.pairMap.hom.IsClosedImmersion → H₁.IsCompactOpen → H₂.IsCompactOpen →
+      ∃ (H₂' : FiniteAdelicLevel G₂) (hH₂' : H₁.MapsTo H₂' f.tripleMap.pairMap.hom),
+        H₂'.IsCompactOpen ∧ H₂'.subgroup ≤ H₂.subgroup ∧
+        IsFinite (remark3214Hom B f H₂' hH₂') ∧
+        FormallyUnramified (remark3214Hom B f H₂' hH₂') ∧
+        ∀ (K : Type) [Field K], Function.Injective
+          (fun g : Spec (CommRingCat.of K) ⟶ _ ↦ g ≫ remark3214Hom B f H₂' hH₂')) :
+    Remark3214Statement B := by
+  intro G₁ G₂ X₁ X₂ H₁ H₂ v₁ v₂ f hf h₁ h₂
+  obtain ⟨H₂', hH₂', hc, hle, hfin, hunr, hinj⟩ := hsteps f hf h₁ h₂
+  refine ⟨H₂', hH₂', hc, hle, ?_⟩
+  have hui : UniversallyInjective (remark3214Hom B f H₂' hH₂') :=
+    ((tfae_universallyInjective (remark3214Hom B f H₂' hH₂')).out 1 2).mpr hinj
+  exact isClosedImmersion_of_isFinite_of_formallyUnramified_of_universallyInjective _
+
+end DeligneSteps
 
 end VasiuICM.Va3
