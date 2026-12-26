@@ -8,12 +8,16 @@ The boundary `ShimuraTowerBoundary` has the finite-level varieties `Sh_H(G,X)` f
 `H ⊆ G(𝔸_f)`. Va3 3.2.3 and 6.2.3 work with the prime-to-`p` tower: the levels `H_p × K` with a fixed
 `H_p` and `K` compact open in `G(𝔸_f^p)`, and its limit `Sh(G,X)/H_p` with the `G(𝔸_f^p)`-action.
 
-`PrimeToPShimuraTower` states these as inputs ([De2, 2.1, 2.7]; Va3 3.2.3):
+`PrimeToPShimuraTower` states these as inputs:
 * (T1) a monotone map `K ↦ H_p × K` from the compact open subgroups of `Γ = G(𝔸_f^p)` to the
-  compact open full adelic levels;
+  compact open full adelic levels (Va3 3.2.1, 3.2.3: `H` is a fixed compact open of `G(ℚ_p)`, the
+  levels are `H × H^p`);
 * (T2) a scheme `M` over `Frac(O_(v))` with a `Γ`-action, whose level quotients (a
   `FiniteLevelSystem`) are identified with the boundary's `Sh_{H_p × K}(G,X)` over `Frac(O_(v))`,
-  compatibly with the level changes, with `M` the limit and finite transitions.
+  compatibly with the level changes, with `M` the limit and finite transitions. Sources: [De2, 2.1.10,
+  2.7.1] (`Sh(G,X)` as the projective limit of the `Sh_K(G,X)` with its `G(𝔸_f)`-action and
+  `Sh_K = Sh/K`), [Mi, Thm. 13.7 and §5] for the canonical model over `E(G,X)`, and Va3 3.2.1 for the
+  quotient by `H_p`; the transitions are finite étale for neat levels ([De2, 2.1], [Mi, §5]).
 
 From (T2), (L6'') of Va3 6.2.3 follows (`exists_app_of_invariant`); (T3), the identification of the
 generic fibre of an integral model with this tower, is stated where it is used.
