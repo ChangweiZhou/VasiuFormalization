@@ -1,5 +1,7 @@
 import Mathlib
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # Pinned API audit: projector and perfect-pairing algebra
 
@@ -8,7 +10,7 @@ of Proposition `prop:lie-recovery` in `Vasiu_integral_models_streamlined.tex`.
 
 Answers:
 
-1. `Submodule.linearProjOfIsCompl p q h : E →ₗ[R] p` is the pinned projection,
+1. `Submodule.projectionOnto p q h : E →ₗ[R] p` is the pinned projection,
    with `linearProjOfIsCompl_apply_left/right` and
    `linearProjOfIsCompl_apply_eq_zero_iff` as usable formulas.
 2. Mathlib gives `(p × q) ≃ₗ[R] E` as `prodEquivOfIsCompl`; the requested
@@ -39,11 +41,11 @@ not the product constructor name in this pinned version.
 #check LinearMap.IsProj
 #check LinearMap.proj
 #check Submodule.prodEquivOfIsCompl
-#check Submodule.linearProjOfIsCompl
-#check Submodule.linearProjOfIsCompl_apply_left
-#check Submodule.linearProjOfIsCompl_apply_right
-#check Submodule.linearProjOfIsCompl_apply_eq_zero_iff
-#check Submodule.linearProjOfIsCompl_ker
+#check Submodule.projectionOnto
+#check Submodule.projectionOnto_apply_left
+#check Submodule.projectionOnto_apply_right
+#check Submodule.projectionOnto_apply_eq_zero_iff
+#check Submodule.ker_projectionOnto
 #check LinearMap.ker_eq_bot
 #check LinearEquiv.ofBijective
 #check LinearEquiv.ofInjective
@@ -70,17 +72,17 @@ noncomputable example : E ≃ₗ[R] p × q :=
   (p.prodEquivOfIsCompl q h).symm
 
 /-- Pinned summand-valued projection. -/
-noncomputable example : E →ₗ[R] p := p.linearProjOfIsCompl q h
+noncomputable example : E →ₗ[R] p := p.projectionOnto q h
 
 /-- Restriction of ambient functionals. -/
 example : Module.Dual R E →ₗ[R] Module.Dual R p := p.subtype.dualMap
 
 /-- Extension of summand functionals by the projection. -/
 noncomputable example : Module.Dual R p →ₗ[R] Module.Dual R E :=
-  (p.linearProjOfIsCompl q h).dualMap
+  (p.projectionOnto q h).dualMap
 
 /-- Dual projector without any finite-dimensional hypothesis. -/
 noncomputable example : Module.Dual R E →ₗ[R] Module.Dual R E :=
-  (p.linearProjOfIsCompl q h).dualMap.comp p.subtype.dualMap
+  (p.projectionOnto q h).dualMap.comp p.subtype.dualMap
 
 end

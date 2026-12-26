@@ -1,6 +1,8 @@
 import RequestProject.Verified.PerfectRestrictionOrthogonalDecomposition
 import RequestProject.Verified.DirectSummandDuality
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # Perfect-restriction and orthogonal-complement API audit
 
@@ -43,8 +45,8 @@ inverse facts live under `Function.LeftInverse` and `Function.RightInverse`.
 #check IsCompl
 #check isCompl_iff
 #check LinearMap.isCompl_of_proj
-#check Submodule.linearProjOfIsCompl
-#check LinearMap.linearProjOfIsCompl_of_proj
+#check Submodule.projectionOnto
+#check LinearMap.projectionOnto_of_proj
 #check Submodule.prodEquivOfIsCompl
 #check Submodule.subtype
 #check Submodule.mkQ
