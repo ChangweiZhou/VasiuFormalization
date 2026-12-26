@@ -706,3 +706,11 @@ input, so it stays after (1) and (2).
   k_p ∈ H_{2,p} ∩ Φ(G₁(ℚ_p)) = Φ(H_{1,p}) by the p-adic hypothesis f⁻¹(H_{2,p}) = H_{1,p}. Needs the product
   decomposition G(𝔸_f) = G(ℚ_p) × G(𝔸_f^p) on points in the AffineGroupHopf framework (check
   Concrete/AdelicLevel.lean PAdicLevel / away-from-p points) — next item.
+- 16:50 UTC (b) precise plan: generalise `adelicDoubleQuotientMapOfHom_eq_of_forall`
+  (Va3/AdelicDoubleQuotientInjectivity.lean) by replacing hinf (⨅𝒦 = Φ(H₁)) with
+  (h1) (⨅𝒦).comap Φ = H₁ and (h2) res^p(⨅𝒦) ⊆ range Φ^p (res^p = mapAlg rationalFiniteAdeleAwayRestrictionAlgHom,
+  Concrete/AdelicLevel.lean awayRestriction). Proof: k ∈ ⨅𝒦 as now; res^p(r₂γ) ∈ range Φ^p by (h2) and
+  naturality of pointsMap with mapAlg; γ = Φ(γ₁) by exists_pointsMap_eq_of_mapAlg for ℚ → 𝔸_f^p; then
+  k = Φ((r₁γ₁ g)⁻¹h) ∈ ⨅𝒦 gives (r₁γ₁ g)⁻¹h ∈ H₁ by (h1). Old hinf ⇒ (h1),(h2) (Φ injective), so the old
+  theorem stays as a corollary. For the prime-to-p family: (h1) from comap of each level = H_{1,p} × K₁ (needs
+  f⁻¹(H_{2,p}) = H_{1,p}), (h2) from the prime-to-p infimum ϕ(K₁) (exists_primeToPLevelFamily).
