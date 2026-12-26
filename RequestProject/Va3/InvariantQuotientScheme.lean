@@ -409,4 +409,59 @@ theorem exists_app_of_isQuotient
     rw [← CommRingCat.comp_apply, Iso.inv_hom_id, CommRingCat.id_apply]
   rw [this]; rfl
 
+include hfin in
+/-- The map `toInvQuot` is injective on the sections over `fromInvQuot⁻¹ U`, `U` affine. -/
+theorem toInvQuot_appLE_injective (U : Y.Opens) (hU : IsAffineOpen U) (e) :
+    Function.Injective ((toInvQuot q σ hq hfin).appLE (fromInvQuot q σ hq hfin ⁻¹ᵁ U) (q ⁻¹ᵁ U) e) := by
+  have hv := invObjIso_hom_val q σ hq hfin hU
+  letI := (q.app U).hom.toAlgebra
+  have : (toInvQuot q σ hq hfin).appLE (fromInvQuot q σ hq hfin ⁻¹ᵁ U) (q ⁻¹ᵁ U) e =
+      (invObjIso q σ hq hfin hU).hom ≫ CommRingCat.ofHom (invSub q σ hq U).val.toRingHom := by
+    rw [hv]
+  rw [this]
+  intro x y hxy
+  simp only [CommRingCat.comp_apply] at hxy
+  exact (ConcreteCategory.bijective_of_isIso (invObjIso q σ hq hfin hU).hom).1 (Subtype.val_injective hxy)
+
+include hfin in
+/-- **For a categorical quotient, the scheme of invariants is the base.** -/
+theorem isIso_fromInvQuot
+    (hcat : ∀ {T : Scheme.{u}} (g : X ⟶ T), (∀ i, σ i ≫ g = g) → ∃! h : Y ⟶ T, q ≫ h = g) :
+    IsIso (fromInvQuot q σ hq hfin) := by
+  obtain ⟨s, hs, -⟩ := hcat (toInvQuot q σ hq hfin) (σ_toInvQuot q σ hq hfin)
+  have hsf : s ≫ fromInvQuot q σ hq hfin = 𝟙 Y := by
+    obtain ⟨h, -, huniq⟩ := hcat q hq
+    exact (huniq _ (show q ≫ (s ≫ _) = q by rw [← Category.assoc, hs, toInvQuot_fromInvQuot])).trans
+      (huniq _ (Category.comp_id q)).symm
+  have hfs : fromInvQuot q σ hq hfin ≫ s = 𝟙 _ := by
+    refine hom_ext_of_appLE (fromInvQuot q σ hq hfin) (fromInvQuot q σ hq hfin) _ _
+      (by rw [Category.assoc, hsf, Category.comp_id]) (Category.id_comp _) (fun U hU e₁ e₂ => ?_)
+    have he : q ⁻¹ᵁ U ≤ toInvQuot q σ hq hfin ⁻¹ᵁ (fromInvQuot q σ hq hfin ⁻¹ᵁ U) := by
+      simp [← Scheme.Hom.comp_preimage]
+    ext x
+    apply toInvQuot_appLE_injective q σ hq hfin U hU he
+    rw [← CommRingCat.comp_apply, ← CommRingCat.comp_apply, Scheme.Hom.appLE_comp_appLE,
+      Scheme.Hom.appLE_comp_appLE]
+    have hc : toInvQuot q σ hq hfin ≫ fromInvQuot q σ hq hfin ≫ s = toInvQuot q σ hq hfin ≫ 𝟙 _ := by
+      rw [← Category.assoc, toInvQuot_fromInvQuot, hs, Category.comp_id]
+    exact congrArg (fun φ : Γ(invQuot q σ hq hfin, fromInvQuot q σ hq hfin ⁻¹ᵁ U) ⟶ Γ(X, q ⁻¹ᵁ U) =>
+      φ x) (GeometricQuotient.appLE_congr' hc _ _ _ _)
+  exact ⟨⟨s, hfs, hsf⟩⟩
+
+include hfin in
+/-- **For a categorical quotient, the pull-back of sections over an affine open is injective.** -/
+theorem app_injective_of_isQuotient
+    (hcat : ∀ {T : Scheme.{u}} (g : X ⟶ T), (∀ i, σ i ≫ g = g) → ∃! h : Y ⟶ T, q ≫ h = g)
+    (U : Y.Opens) (hU : IsAffineOpen U) : Function.Injective (q.app U) := by
+  haveI := isIso_fromInvQuot q σ hq hfin hcat
+  have he : q ⁻¹ᵁ U ≤ toInvQuot q σ hq hfin ⁻¹ᵁ (fromInvQuot q σ hq hfin ⁻¹ᵁ U) := by
+    simp [← Scheme.Hom.comp_preimage]
+  have h : q.app U = (fromInvQuot q σ hq hfin).app U ≫
+      (toInvQuot q σ hq hfin).appLE (fromInvQuot q σ hq hfin ⁻¹ᵁ U) (q ⁻¹ᵁ U) he := by
+    rw [Scheme.Hom.app_eq_appLE, Scheme.Hom.app_eq_appLE, Scheme.Hom.appLE_comp_appLE]
+    exact (GeometricQuotient.appLE_congr' (toInvQuot_fromInvQuot q σ hq hfin) _ _ _ _).symm
+  rw [h]
+  exact (toInvQuot_appLE_injective q σ hq hfin U hU he).comp
+    (ConcreteCategory.bijective_of_isIso _).1
+
 end VasiuICM.InvariantQuotientScheme
