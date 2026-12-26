@@ -129,4 +129,29 @@ theorem comp_eq_of_forall {T : Scheme.{u}} (g : X ⟶ T) (hg : ∀ j, P j → σ
   refine (X.openCoverOfIsOpenCover _ hcov).hom_ext _ _ (fun x => ?_)
   exact restrict_eq σ P q hq hsec g hg i (W x) (V x) (hW x) (hV x) (hWV x)
 
+/-! ## The sections hypothesis from torsion-freeness and the generic statement
+
+If the sections over `q⁻¹ W` have no `π`-torsion and every section fixed by the `σ j` with `P j`
+becomes, after multiplication by a power of `π`, a section pulled back from `W` (the generic
+statement, in ring form), then it is fixed by every `σ i`: each `σ i` fixes pulled-back sections
+because `σ i ≫ q = q`. No normality is needed for this step.
+-/
+
+theorem secMap_app (i : ι) (W : Y.Opens) (a : Γ(Y, W)) :
+    secMap σ q hq i W (q.app W a) = q.app W a := by
+  have h : q.app W ≫ secMap σ q hq i W = q.app W := by
+    rw [secMap, Scheme.Hom.app_eq_appLE, Scheme.Hom.appLE_comp_appLE]
+    congr 1
+    · exact hq i
+  exact congrArg (fun φ => φ a) h
+
+theorem fixed_of_generic (W : Y.Opens) (πW : Γ(Y, W))
+    (htors : ∀ (n : ℕ) (b : Γ(X, q ⁻¹ᵁ W)), q.app W πW ^ n * b = 0 → b = 0)
+    (b : Γ(X, q ⁻¹ᵁ W)) (m : ℕ) (a : Γ(Y, W)) (hab : q.app W πW ^ m * b = q.app W a) (i : ι) :
+    secMap σ q hq i W b = b := by
+  have h := congrArg (secMap σ q hq i W) hab
+  rw [map_mul, map_pow, secMap_app, secMap_app, ← hab] at h
+  apply sub_eq_zero.1
+  exact htors m _ (by rw [mul_sub, h, sub_self])
+
 end VasiuICM.InvarianceTransfer
