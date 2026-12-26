@@ -3,6 +3,8 @@ import RequestProject.Conditional.CorrectedHodgeCoverSourceData
 import RequestProject.Concrete.PerfectAlternating
 import RequestProject.Vasiu.BasedRankTwoSimilitude
 
+set_option backward.isDefEq.respectTransparency false
+
 /-!
 # Va3 §5.8.1: good embeddings with respect to `p`, in symplectic rank two
 
@@ -266,7 +268,7 @@ noncomputable def genericMap (r : RankTwoRealization e) (D : EnvelopingDatum p h
 /-- The scheme-theoretic image ideal of `G_{R[1/p]}` in `GSp(M,ψ)_{R[1/p]}`. -/
 noncomputable def genericImageIdeal (r : RankTwoRealization e)
     (D : EnvelopingDatum p hp) : Ideal ((StandardGL2 D.Rp).Coord) :=
-  RingHom.ker (r.genericMap D)
+  RingHom.ker (RingHomClass.toRingHom (r.genericMap D))
 
 /-- If the represented embedding is injective on coordinate algebras, so is
 its reading in the symplectic basis. -/
@@ -279,7 +281,7 @@ theorem stdEmbedding_injective (r : RankTwoRealization e)
 the contraction of the generic image ideal to `R`. -/
 noncomputable def closureIdeal (r : RankTwoRealization e)
     (D : EnvelopingDatum p hp) : Ideal (Coordinate (Fin 2) D.R) :=
-  Ideal.comap (coordinateMap (Fin 2) D.R D.Rp) (r.genericImageIdeal D)
+  Ideal.comap (RingHomClass.toRingHom (coordinateMap (Fin 2) D.R D.Rp)) (r.genericImageIdeal D)
 
 end RankTwoRealization
 
@@ -420,7 +422,7 @@ theorem closureIdeal_eq_bot (D : EnvelopingDatum p hp) :
     (realization p hp).closureIdeal D = ⊥ := by
   have hcoord : Function.Injective (coordinateMap (Fin 2) D.R D.Rp) :=
     coordinateMap_injective D.R D.Rp D.algebraMap_injective
-  change Ideal.comap (coordinateMap (Fin 2) D.R D.Rp)
+  change Ideal.comap (RingHomClass.toRingHom (coordinateMap (Fin 2) D.R D.Rp))
     ((realization p hp).genericImageIdeal D) = ⊥
   rw [genericImageIdeal_eq_bot, ← RingHom.ker_eq_comap_bot]
   exact (RingHom.injective_iff_ker_eq_bot _).mp hcoord

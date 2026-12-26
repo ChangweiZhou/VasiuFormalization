@@ -1,6 +1,8 @@
 import RequestProject.Vasiu.ToricProductAdelicQuotient
 import RequestProject.Vasiu.ActualModularCoverAlgebraicUniformization
 
+set_option backward.isDefEq.respectTransparency false
+
 /-! Actual toric-target algebraic uniformization: the analytic projection uses
 the proved toric double-coset factorization, and the geometric projection is
 the existing class-set codiagonal isomorphism over the arithmetic base. -/
@@ -82,6 +84,7 @@ theorem targetGenericAlgebraicUniformization_projection (x) :
   change (_ ≫ (StandardModularExactGenericObjects.targetToCoverIso p hp hp5).inv) ≫
     (StandardModularExactGenericObjects.targetToCoverIso p hp hp5).hom = _
   rw [Category.assoc, Iso.inv_hom_id, Category.comp_id]
+  rfl
 
 #print axioms arithmeticComplexPointsEquivOfIso
 #print axioms targetGenericAlgebraicUniformization
