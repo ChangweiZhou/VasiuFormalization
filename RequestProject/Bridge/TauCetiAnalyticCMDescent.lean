@@ -56,18 +56,17 @@ theorem analyticEnd_mk (a : ℂˣ) (h : ∀ z ∈ L.lattice, (a : ℂ) * z ∈ L
   rw [dif_neg a.ne_zero]
   exact congrArg _ (hcongr _ _ _ _ (Units.mk0_val a _))
 
-/-- **Descent of an analytic CM endomorphism to `A`.** -/
-theorem existsUnique_descent_scalarIsogeny (A : IntermediateField ℚ ℂ) (h2 : L.g₂ ∈ A)
-    (h3 : L.g₃ ∈ A) (hAc : ∀ z : ℂ, IsIntegral A z → z ∈ A)
-    (a : ℂˣ) (h : ∀ z ∈ L.lattice, (a : ℂ) * z ∈ L.lattice) :
+/-- **Descent of an analytic CM endomorphism to a subfield `B` over which its `x`-coordinate and
+its differential constant are defined.** -/
+theorem existsUnique_descent_of_model (A : IntermediateField ℚ ℂ) (h2 : L.g₂ ∈ A)
+    (h3 : L.g₃ ∈ A) (a : ℂˣ) (h : ∀ z ∈ L.lattice, (a : ℂ) * z ∈ L.lattice) (N' D' : A[X])
+    (hD'0 : D' ≠ 0)
+    (hND : N'.map (algebraMap A ℂ) * (scalarIsogeny a h).xRatFunc.denom =
+      (scalarIsogeny a h).xRatFunc.num * D'.map (algebraMap A ℂ))
+    (hcA : diffCoeff (Isogeny.Hom.ofIsogeny (scalarIsogeny a h)) ∈ A) :
     ∃! ψ : Isogeny (latticeCurveOver L A h2 h3).toAffine (latticeCurveOver L A h2 h3).toAffine,
       ψ.map (algebraMap A ℂ) = scalarIsogeny a h := by
   classical
-  have hA : ∀ z : ℂ, z ∉ L.lattice → (∃ N : ℕ, N ≠ 0 ∧ (N : ℂ) * z ∈ L.lattice) →
-      L.weierstrassP z ∈ A := by
-    rintro z hz ⟨N, hN, hNz⟩
-    exact hAc _ (isIntegral_weierstrassP_of_torsion L A h2 h3 hN hNz hz).1
-  obtain ⟨N', D', hD'0, hND⟩ := exists_xRatFunc_model A hA a h
   have hD'ℂ : D'.map (algebraMap A ℂ) ≠ 0 :=
     (Polynomial.map_ne_zero_iff (algebraMap A ℂ).injective).mpr hD'0
   have hu : (scalarIsogeny a h).fieldPullback (genericX L.weierstrassCurve.toAffine) =
@@ -78,10 +77,6 @@ theorem existsUnique_descent_scalarIsogeny (A : IntermediateField ℚ ℂ) (h2 :
       ← map_mul, ← map_mul, hND, mul_comm]
   -- the differential constant lies in `A`
   set c := diffCoeff (Isogeny.Hom.ofIsogeny (scalarIsogeny a h))
-  have hcint : IsIntegral ℤ c := by
-    have := isIntegral_diffCoeff_analyticEnd (L := L) ⟨(a : ℂ), Submodule.mem_leftOrder_iff.mpr h⟩
-    rwa [analyticEnd_mk] at this
-  have hcA : c ∈ A := hAc _ hcint.tower_top
   have hc : (scalarIsogeny a h).pullbackDifferential
       (invariantDifferential L.weierstrassCurve.toAffine) =
         c • invariantDifferential L.weierstrassCurve.toAffine := by
@@ -147,5 +142,21 @@ theorem existsUnique_descent_scalarIsogeny (A : IntermediateField ℚ ℂ) (h2 :
   refine Isogeny.existsUnique_map_eq_of_fieldPullback_mem_range W₀ W₀ (K := ℂ)
     (scalarIsogeny a h) fun z ↦ ?_
   exact htop z
+
+/-- **Descent of an analytic CM endomorphism to `A`.** -/
+theorem existsUnique_descent_scalarIsogeny (A : IntermediateField ℚ ℂ) (h2 : L.g₂ ∈ A)
+    (h3 : L.g₃ ∈ A) (hAc : ∀ z : ℂ, IsIntegral A z → z ∈ A)
+    (a : ℂˣ) (h : ∀ z ∈ L.lattice, (a : ℂ) * z ∈ L.lattice) :
+    ∃! ψ : Isogeny (latticeCurveOver L A h2 h3).toAffine (latticeCurveOver L A h2 h3).toAffine,
+      ψ.map (algebraMap A ℂ) = scalarIsogeny a h := by
+  have hA : ∀ z : ℂ, z ∉ L.lattice → (∃ N : ℕ, N ≠ 0 ∧ (N : ℂ) * z ∈ L.lattice) →
+      L.weierstrassP z ∈ A := by
+    rintro z hz ⟨N, hN, hNz⟩
+    exact hAc _ (isIntegral_weierstrassP_of_torsion L A h2 h3 hN hNz hz).1
+  obtain ⟨N', D', hD'0, hND⟩ := exists_xRatFunc_model A hA a h
+  have hcint : IsIntegral ℤ (diffCoeff (Isogeny.Hom.ofIsogeny (scalarIsogeny a h))) := by
+    have := isIntegral_diffCoeff_analyticEnd (L := L) ⟨(a : ℂ), Submodule.mem_leftOrder_iff.mpr h⟩
+    rwa [analyticEnd_mk] at this
+  exact existsUnique_descent_of_model A h2 h3 a h N' D' hD'0 hND (hAc _ hcint.tower_top)
 
 end VasiuICM.TauCetiBridge.AnalyticCM

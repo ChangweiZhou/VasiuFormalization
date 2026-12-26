@@ -122,3 +122,27 @@ Next, descent ℂ → number field F ⊇ K(g₂,g₃), with Qbar := algebraicClo
  (i-b5) Galois descent Qbar → F (Isogeny/Descent existsUnique_map_eq_iff_galoisFixed): σ-conjugate
         has diffCoeff σ(c); c = diffCoeff[α] is a root of α's min. poly, so c ∈ {α, ᾱ} ⊆ F; injectivity
         of diffCoeff ⇒ fixed.
+- (Dec 26 ~03:50 UTC) (i-b1)–(i-b4) DONE: RationalInterpolation, TauCetiAnalyticCMAlgebraic
+  (exists_xRatFunc_model), TauCetiIsogenyY (fieldPullback_genericY_eq), TauCetiAnalyticCMDescent
+  (existsUnique_descent_scalarIsogeny: descent ℂ → A for A ∋ g₂,g₃ closed under integral elements).
+  Changed (i-b5): skip Galois descent. As in Silverman ATAEC II.8 it suffices to have E and End(E)
+  over SOME number field L ⊇ K(j): take L := ℚ(g₂, g₃, coefficients of N', D', c) (finitely many
+  algebraic numbers), descend ℂ → L by the same range criterion (refactor the descent lemma to take
+  the model N', D', c over B as hypotheses). For the whole order O = ℤ[α₀] descend α₀ only; the image
+  of End_L in End_ℂ is a subring containing [α₀].
+
+## CM work parked (Dec 26 ~04:05 UTC; user chose roadmap step 5 first)
+M1 stays conditional on exactly one stated hypothesis, `CMMainTheorem`
+(`stage_isCanonicalModel_of_cmMainTheorem`, standard axioms, Lean 4.37).
+Proved for CM (all on Lean 4.37 / Mathlib b19a33d / TauCeti 8da081f, standard axioms):
+- groups 1, 2 (CMIdealLattice, CMIdelicLattice, CMLatticeIdeal), 4a–4d, 5a (bridges);
+- 4e(i): Bridge/TauCetiAnalyticCM (analyticCMAction over ℂ), TauCetiDifferentialCoeff
+  (diffCoeffRingHom, injective in char 0), RationalInterpolation, TauCetiAnalyticCMAlgebraic
+  (exists_xRatFunc_model), TauCetiIsogenyY (fieldPullback_genericY_eq), TauCetiAnalyticCMDescent
+  (existsUnique_descent_of_model, existsUnique_descent_scalarIsogeny), TauCetiCMNumberField
+  (exists_numberField_descent: [a] is defined over a number field B ⊇ F₀ containing g₂, g₃).
+Exact next lemma when CM resumes: the whole order at once over one number field
+(CMAction O W_B): descend a generator α₀ of O = ℤ[α₀] with exists_numberField_descent, show base change
+End_B → End_ℂ is an injective ring hom whose image contains analyticEnd(α₀), hence analyticEnd(O).
+Then (ii) reduction of the CMAction at good primes (4d), (iii) p split ⇒ ordinary, (iv) Frob = [π]
+via TauCeti CMAction.surjective_of_isOrdinary, (v) π ∈ 𝔓 via the differential, (vi) torsion.
