@@ -634,3 +634,33 @@ Row-by-row consistency shown by the GL2 instance (inducedFullModel_of_shimura's 
 | ShimuraGenericData (L1, L2, L6'') | input; constructed for GL2 at every K₁ |
 | remaining hypotheses of inducedFullModel' | proved for GL2 |
 Open in step 5: OPEN-1, OPEN-2, OPEN-5, transfer item 6, 3.4.1 remainder.
+
+## 2026-12-26 12:45 UTC: plan for the bridge ShimuraGenericData <- 3.2.15 generic (coordinator order (1))
+Order kept as the coordinator suggested; 3.4.1 needs the normal-model notion of step 6 and an excellence
+input, so it stays after (1) and (2).
+- B1 (L6'' from the tower): if the generic G1-tower is a FiniteLevelSystem with limit T_eta and finite (affine)
+  transitions, then sections of T_eta over q'^{-1}P fixed by K1 come from P (exists_app_of_isQuotient + open
+  stabilisers). Generalise proj_isOpen_stab / proj_finite_orbits from C to any FiniteLevelSystem with a limit.
+  Then ShimuraGenericData.ofTower: L6'' is no longer an input, only "Sh(G1) = lim Sh_K(G1), finite transitions".
+- B2 (j, h_eta from 3.2.15 generic + L1): L1 = iso of the generic fibre of C.levels K with Sh_K(G2) over E,
+  compatible with level change and Hecke action (stated as in [De2 5.4], input). With remark3215_generic_of_inputs
+  (image of Sh_{K1}(G1) open and closed in Sh_K(G2)_{E1}) build j : Sh_{K1}(G1) -> V open immersion, hcomm, h_eta.
+- B3 (L2 from L1 at infinite level + the definition of U as the closure piece): hX, h_sigma, hrange.
+- Base field: O = O_(v1) of E(G1); the G2-model base-changed to O (Va3 6.2.3 setting). Record if this needs a
+  separate base-change statement for C.
+- 13:05 UTC B1 DONE (a1d093e, standard axioms expected; full build running): Va3/TowerInvariants.lean
+  `exists_app_of_invariant` (limit of a FiniteLevelSystem with finite transitions: K-invariant sections over the
+  preimage of an affine open of M/K come from M/K), Va3/ShimuraGenericTower.lean `ShimuraGenericData.ofTower`
+  (L6'' is no longer an input; it follows from Sh(G1) = lim Sh_K(G1) with finite transitions).
+- B2/B3 framework gap (found by reading Va3/ShimuraTowerBoundary.lean): the boundary has only finite-level
+  Sh_H(G,X) for FULL adelic levels H ⊆ G(A_f) (FiniteAdelicLevel), with level changes, base point, complex
+  uniformization; it has NO infinite-level Sh(G,X), NO G(A_f^p)-action and NO limit property. C (FullPrimeToPSource-
+  Conclusion) uses abstract prime-to-p levels (CompactOpenSubgroup Γ). To derive j, hη (B2) and hX, hσ, hrange (B3)
+  from remark3215_generic_of_inputs one needs, as stated inputs ([De2 2.1, 2.7, 5.4]):
+  (T1) a level map K ↦ H_p × K from CompactOpenSubgroup Γ to FiniteAdelicLevel G (fixed hyperspecial H_p), monotone;
+  (T2) the infinite-level generic Shimura variety Sh(G,X)/H_p with its Γ-action as a FiniteLevelSystem whose levels
+       are the boundary's Sh_{H_p×K}, limit property, finite transitions;
+  (T3) L1: for the G2 model, an iso of the generic fibre of C over E(G1) with Sh(G2)/H_p,E(G1), Γ-equivariant, and
+       compatible with the level isos (generic fibre of C.levels K ≅ Sh_{H_p×K}(G2)_{E(G1)}).
+  With (T1)-(T3), B2/B3 are formal (gluing of the open-closed image of 3.2.15 generic through the isos). Not started:
+  it fixes the shape of the boundary for step 6 as well, so it is a design choice; recorded.
