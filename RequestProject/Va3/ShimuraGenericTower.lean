@@ -61,4 +61,52 @@ def ShimuraGenericData.ofTower (ϕ : Γ₁ →* Γ) (U : C.model.Opens) (hUc : I
   hrange := hrange
   hη := hη
 
+/-- **The generic-fibre data from the generic tower and the two generic-fibre identifications.**
+Same as `ofTower`, with the two range conditions derived: they follow when `hX` covers the generic
+fibre of `U` (L2: `U_E` is the image of `Sh(G₁)`) and `j` lands in the generic fibre of `V` (L1: `j`
+is an open immersion of `Sh_{K₁}(G₁)` into `(M/K₂)_E`), given that `M → M/K₂` is surjective. -/
+def ShimuraGenericData.ofTowerGeneric (ϕ : Γ₁ →* Γ) (U : C.model.Opens)
+    (hUc : IsClosed (U : Set C.model))
+    (hU : ∀ γ ∈ ϕ.range, ∀ x ∈ (U : Set C.model), (C.action γ).toHom.base x ∈ (U : Set C.model))
+    (K₁ : CompactOpenSubgroup Γ₁) (K₂ : CompactOpenSubgroup Γ) (π : Γ(baseScheme O, ⊤))
+    (hs : Function.Surjective (C.levels K₂).proj)
+    {S₁ M₁ : Scheme.{0}} {f₁ : M₁ ⟶ S₁} {ρ₁ : HeckeAction Γ₁ f₁} (D₁ : FiniteLevelSystem ρ₁)
+    (hlim₁ : IsLimitOfAllLevels D₁)
+    (hfin₁ : ∀ ⦃H H' : CompactOpenSubgroup Γ₁⦄ (h : H.toSubgroup ≤ H'.toSubgroup),
+      IsFinite (D₁.transition h))
+    (hX : M₁ ⟶ (U : Scheme)) [IsOpenImmersion hX]
+    (j : (D₁ K₁).Q ⟶ (V C.action K₂.toSubgroup (translates C.action U K₂.toSubgroup)
+        (isClosed_translates_model C U hUc K₂) (translates_stable C.action U K₂.toSubgroup)
+        (C.levels K₂).isQuotient : Scheme)) [IsOpenImmersion j]
+    (hcomm : (D₁ K₁).proj ≫ j = hX ≫ qU C.action U K₂.toSubgroup
+      (isClosed_translates_model C U hUc K₂) (C.levels K₂).isQuotient)
+    (hσ : ∀ k, TowerInvariants.σT (ρ := ρ₁) K₁ k ≫ hX =
+      hX ≫ GeometricLevelQuotient.τ (restrictActionVia C.action ϕ U hU) K₁.toSubgroup k)
+    (hXη : (U.ι ≫ C.structureMorphism) ⁻¹ᵁ (baseScheme O).basicOpen π ≤ hX.opensRange)
+    (hjη : j.opensRange ≤ ((V C.action K₂.toSubgroup (translates C.action U K₂.toSubgroup)
+        (isClosed_translates_model C U hUc K₂) (translates_stable C.action U K₂.toSubgroup)
+        (C.levels K₂).isQuotient).ι ≫ (C.levels K₂).structMor) ⁻¹ᵁ
+          (baseScheme O).basicOpen π) :
+    ShimuraGenericData C ϕ U hUc hU K₁ K₂ π :=
+  have hc : qU C.action U K₂.toSubgroup (isClosed_translates_model C U hUc K₂)
+      (C.levels K₂).isQuotient ≫ (V C.action K₂.toSubgroup (translates C.action U K₂.toSubgroup)
+        (isClosed_translates_model C U hUc K₂) (translates_stable C.action U K₂.toSubgroup)
+        (C.levels K₂).isQuotient).ι ≫ (C.levels K₂).structMor = U.ι ≫ C.structureMorphism := by
+    rw [← Category.assoc, qU_ι, Category.assoc, FiniteLevelQuotient.proj_structMor]
+  have hgen : ∀ u, qU C.action U K₂.toSubgroup (isClosed_translates_model C U hUc K₂)
+      (C.levels K₂).isQuotient u ∈ ((V C.action K₂.toSubgroup (translates C.action U K₂.toSubgroup)
+        (isClosed_translates_model C U hUc K₂) (translates_stable C.action U K₂.toSubgroup)
+        (C.levels K₂).isQuotient).ι ≫ (C.levels K₂).structMor) ⁻¹ᵁ (baseScheme O).basicOpen π →
+      u ∈ hX.opensRange := fun u hu => hXη (by
+    change (U.ι ≫ C.structureMorphism) u ∈ (baseScheme O).basicOpen π
+    rw [← hc, Scheme.Hom.comp_apply]; exact hu)
+  ShimuraGenericData.ofTower C ϕ U hUc hU K₁ K₂ π D₁ hlim₁ hfin₁ hX j hcomm hσ
+    (fun u hu => hgen u (hjη hu))
+    (fun x hx => by
+      obtain ⟨u, rfl⟩ := qU_surjective C.action U K₂.toSubgroup
+        (isClosed_translates_model C U hUc K₂) (C.levels K₂).isQuotient hs x
+      obtain ⟨m, hm⟩ := hgen u hx
+      refine ⟨(D₁ K₁).proj m, ?_⟩
+      rw [← hm, ← Scheme.Hom.comp_apply, hcomm, Scheme.Hom.comp_apply])
+
 end VasiuICM.ICMGeometry.FullPrimeToPSourceConclusion
