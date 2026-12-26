@@ -2415,12 +2415,6 @@ structure Va3Remark3215CompactLevelOpenClosed
     (J : Va3AmbientIntegralData P)
     (G : Va3CompactLevelGenericClosedEmbedding
       I A K Q H R P J)
-    (hcompact : ICMGeometry.IsIntegralCanonicalModel
-      D.targetGenericShimuraVariety.testClass
-      (Q.componentInducedCompactQuotientModel I A K H R).structureMorphism
-      (ICMGeometry.genericFibreStruct
-        (Q.componentInducedCompactQuotientModel I A K H R).structureMorphism)
-      (Iso.refl _))
     (hp2 : p ≠ 2) : Prop where
   /-- Va3 3.2.15's open immersion on the actual compact quotient. -/
   integral_isOpenImmersion : IsOpenImmersion
@@ -2874,9 +2868,9 @@ theorem strictHenselianCompactQuotientToAmbient_isOpenImmersion_of_remark3215
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
     (Sh : Va3CommonStrictHenselization D)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2) :
+      I A K Q H R P J G hp2) :
     IsOpenImmersion (Q.strictHenselianCompactQuotientToAmbient
       I A K H R P J Sh) := by
   exact MorphismProperty.of_isPullback (P := @IsOpenImmersion)
@@ -2897,9 +2891,9 @@ theorem strictHenselianCompactQuotientToAmbient_isClosedImmersion_of_remark3215
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
     (Sh : Va3CommonStrictHenselization D)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2) :
+      I A K Q H R P J G hp2) :
     IsClosedImmersion (Q.strictHenselianCompactQuotientToAmbient
       I A K H R P J Sh) := by
   exact MorphismProperty.of_isPullback (P := @IsClosedImmersion)
@@ -3003,9 +2997,9 @@ theorem strictHenselianCompactQuotientComponentMap_isIso_of_remark3215
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
     (Sh : Va3CommonStrictHenselization D)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2)
+      I A K Q H R P J G hp2)
     (c : _root_.ConnectedComponents
       (compactQuotientModelOverStrict I A K Q H R Sh).carrier) :
     IsIso (strictHenselianCompactQuotientComponentMap
@@ -3043,9 +3037,9 @@ theorem strictHenselianCompactQuotientComponentIndexMap_injective_of_remark3215
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
     (Sh : Va3CommonStrictHenselization D)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2) :
+      I A K Q H R P J G hp2) :
     Function.Injective (strictHenselianCompactQuotientComponentIndexMap
       I A K Q H R P J Sh) := by
   letI : LocallyConnectedSpace
@@ -3172,9 +3166,9 @@ noncomputable def strictHenselianCompactQuotientComponentComparison_of_remark321
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
     (Sh : Va3CommonStrictHenselization D)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2) :
+      I A K Q H R P J G hp2) :
     Va3StrictHenselianCompactQuotientComponentComparison
       I A K Q H R P J Sh :=
   strictHenselianCompactQuotientComponentComparison_of_maps
@@ -3390,9 +3384,9 @@ theorem componentInducedToAmbient_integral
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2)
+      I A K Q H R P J G hp2)
     (F : Va3CompactQuotientProFinite I A K Q H R) :
     IsIntegralHom
       (Q.componentInducedToAmbient I A K H P J) := by
@@ -3532,9 +3526,9 @@ noncomputable def targetNormalizationToComponentInduced
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2)
+      I A K Q H R P J G hp2)
     (F : Va3CompactQuotientProFinite I A K Q H R) :
     (D.targetNormalizationModel
       (D.targetGenericToBaseChange D.targetGenericFunctoriality)).carrier ⟶
@@ -3559,9 +3553,9 @@ theorem targetNormalizationToComponentInduced_isIso
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2)
+      I A K Q H R P J G hp2)
     (F : Va3CompactQuotientProFinite I A K Q H R) :
     IsIso (targetNormalizationToComponentInduced
       I A K Q H R P J V F) := by
@@ -3595,9 +3589,9 @@ noncomputable def targetNormalizationComponentInducedIso
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2)
+      I A K Q H R P J G hp2)
     (F : Va3CompactQuotientProFinite I A K Q H R) :
     (D.targetNormalizationModel
       (D.targetGenericToBaseChange D.targetGenericFunctoriality)).carrier ≅
@@ -3620,9 +3614,9 @@ theorem targetNormalizationComponentInducedIso_hom_toAmbient
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2)
+      I A K Q H R P J G hp2)
     (F : Va3CompactQuotientProFinite I A K Q H R) :
     (Q.targetNormalizationComponentInducedIso
         I A K H R P J V F).hom ≫
@@ -3653,9 +3647,9 @@ noncomputable def targetNormalizationCompactQuotientProjection
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2)
+      I A K Q H R P J G hp2)
     (F : Va3CompactQuotientProFinite I A K Q H R) :
     (D.targetNormalizationModel
       (D.targetGenericToBaseChange D.targetGenericFunctoriality)).carrier ⟶
@@ -3699,9 +3693,9 @@ theorem targetNormalizationCompactQuotientProjection_isIso
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2)
+      I A K Q H R P J G hp2)
     (F : Va3CompactQuotientProFinite I A K Q H R)
     [IsIso R.quotient.proj] :
     IsIso (Q.targetNormalizationCompactQuotientProjection
@@ -3720,9 +3714,9 @@ theorem targetNormalizationCompactQuotientProjection_proEtale
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2)
+      I A K Q H R P J G hp2)
     (F : Va3CompactQuotientProFinite I A K Q H R) :
     ProEtale.IsVasiuProEtaleCover
       (Q.targetNormalizationCompactQuotientProjection
@@ -3743,9 +3737,9 @@ theorem targetNormalizationCompactQuotientProjection_factorization
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2)
+      I A K Q H R P J G hp2)
     (F : Va3CompactQuotientProFinite I A K Q H R) :
     Q.targetNormalizationCompactQuotientProjection
         I A K H R P J V F ≫
@@ -3769,9 +3763,9 @@ theorem targetNormalizationComponentInducedIso_inv_structure
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2)
+      I A K Q H R P J G hp2)
     (F : Va3CompactQuotientProFinite I A K Q H R) :
     (Q.targetNormalizationComponentInducedIso
         I A K H R P J V F).inv ≫
@@ -3814,9 +3808,9 @@ theorem targetNormalizationModel_isICM
     (N : ICMGeometry.NormalFlatGenericClopenExtensionTheorem
       D.targetGenericShimuraVariety.testClass)
     (SFF : Va3SelectedSourceComponentFaithfulFlatness I)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2)
+      I A K Q H R P J G hp2)
     (F : Va3CompactQuotientProFinite I A K Q H R)
     (hsmooth : Smooth (E.sourceComponentStructure I.sourceComponent)) :
   B.IsIntegralCanonicalModel D.targetGroup
@@ -3855,14 +3849,11 @@ noncomputable def va3Lemma623TransferTheorem
     (N : ICMGeometry.NormalFlatGenericClopenExtensionTheorem
       D.targetGenericShimuraVariety.testClass)
     (SFF : Va3SelectedSourceComponentFaithfulFlatness I)
-    (T : Va3CompactQuotientExtensionPropertyDescent I A K Q H R)
     (G : Va3CompactLevelGenericClosedEmbedding
       I A K Q H R P J)
     (hp2 : p ≠ 2)
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G
-        (Q.componentInducedCompactQuotientModel_isICM
-          I A K H R N SFF T) hp2)
+      I A K Q H R P J G hp2)
     (F : Va3CompactQuotientProFinite I A K Q H R)
     (hsmooth : Smooth (E.sourceComponentStructure I.sourceComponent)) :
     Va3Lemma623TransferTheorem D where
@@ -3903,13 +3894,9 @@ structure Va3Lemma623SourceData
   N : ICMGeometry.NormalFlatGenericClopenExtensionTheorem
     D.targetGenericShimuraVariety.testClass
   SFF : Va3SelectedSourceComponentFaithfulFlatness I
-  T : Va3CompactQuotientExtensionPropertyDescent I A K Q H R
   G : Va3CompactLevelGenericClosedEmbedding I A K Q H R P J
   hp2 : p ≠ 2
-  V : Va3Remark3215CompactLevelOpenClosed
-    I A K Q H R P J G
-      (Q.componentInducedCompactQuotientModel_isICM
-        I A K H R N SFF T) hp2
+  V : Va3Remark3215CompactLevelOpenClosed I A K Q H R P J G hp2
   F : Va3CompactQuotientProFinite I A K Q H R
   /-- **Legacy hypothesis, false in Va3's setting:** the all-level component
   `C_p` is smooth (of finite type) over the Galois base. Va3 6.2.3 has only
@@ -3924,7 +3911,7 @@ namespace Va3Lemma623SourceData
 noncomputable def toTransferTheorem
     (X : Va3Lemma623SourceData D) : Va3Lemma623TransferTheorem D :=
   va3Lemma623TransferTheorem X.I X.A X.K X.Q X.H X.R X.P X.J
-    X.N X.SFF X.T X.G X.hp2 X.V X.F X.legacyComponentSmooth
+    X.N X.SFF X.G X.hp2 X.V X.F X.legacyComponentSmooth
 
 end Va3Lemma623SourceData
 

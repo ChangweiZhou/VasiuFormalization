@@ -125,12 +125,10 @@ def fixedModularVa3Lemma623SourceData
     (N : ICMGeometry.NormalFlatGenericClopenExtensionTheorem
       D.targetGenericShimuraVariety.testClass)
     (SFF : Va3SelectedSourceComponentFaithfulFlatness I)
-    (T : Va3CompactQuotientExtensionPropertyDescent I (modularVa3SourceExtensionData D) K Q H R)
     (G : Va3CompactLevelGenericClosedEmbedding I (modularVa3SourceExtensionData D) K Q H R P
       (Va3AmbientIntegralData.ofFiniteLevelEP (StandardModularVa3SourceFields.hrestrict D) hEP))
     (V : Va3Remark3215CompactLevelOpenClosed I (modularVa3SourceExtensionData D) K Q H R P
       (Va3AmbientIntegralData.ofFiniteLevelEP (StandardModularVa3SourceFields.hrestrict D) hEP) G
-      (Q.componentInducedCompactQuotientModel_isICM I (modularVa3SourceExtensionData D) K H R N SFF T)
       (StandardModularVa3SourceFields.hp2 five_le_p))
     (F : Va3CompactQuotientProFinite I (modularVa3SourceExtensionData D) K Q H R)
     (hsmooth : Smooth
@@ -138,7 +136,7 @@ def fixedModularVa3Lemma623SourceData
         I.sourceComponent)) :
     Va3Lemma623SourceData D :=
   StandardModularVa3SourceFields.modularVa3Lemma623SourceData D five_le_p hEP C I
-    (modularVa3SourceExtensionData D) K Q H R P N SFF T G V F hsmooth
+    (modularVa3SourceExtensionData D) K Q H R P N SFF G V F hsmooth
 
 end StandardModularVa3SourceExtensionData
 end VasiuICM

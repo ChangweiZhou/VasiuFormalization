@@ -86,8 +86,7 @@ theorem va3Remark3215CompactLevelOpenClosed_of_icm
         D.baseModelOverTargetPrime.structureMorphism)
       (Iso.refl _))
     (hp2 : p ≠ 2) :
-    Va3Remark3215CompactLevelOpenClosed I A K Q H R P J G
-      hcompact hp2 := by
+    Va3Remark3215CompactLevelOpenClosed I A K Q H R P J G hp2 := by
   haveI := G.generic_isOpenImmersion
   haveI := G.generic_isClosedImmersion
   exact

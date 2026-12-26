@@ -394,9 +394,9 @@ theorem targetNormalizationCompactQuotientProjection_not_isIso
     (R : Va3TargetComponentCompactQuotientData I A K Q H)
     (P : Va3FiniteAdelicMapCompatibility D E C H)
     (J : Va3AmbientIntegralData P)
-    {G hcompact hp2}
+    {G hp2}
     (V : Va3Remark3215CompactLevelOpenClosed
-      I A K Q H R P J G hcompact hp2)
+      I A K Q H R P J G hp2)
     (F : Va3CompactQuotientProFinite I A K Q H R)
     (hR : ¬ IsIso R.quotient.proj) :
     ¬ IsIso (Q.targetNormalizationCompactQuotientProjection
