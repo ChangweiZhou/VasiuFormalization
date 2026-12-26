@@ -1,0 +1,124 @@
+# CMMainTheorem (Shimura 5.4 with level): lemma list
+
+Target: `VasiuICM.CanonicalShimuraModel.CMMainTheorem` (CMMainTheoremStatement.lean).
+Already proved: `stage_isCanonicalModel_of_cmMainTheorem` (CMStageReciprocity.lean), so this
+theorem is the only open input of M1's canonical-model step.
+
+Order of work (each a Lean statement in RequestProject/Vasiu/CM*.lean):
+
+CM-1 Lattices are ideals (no CFT).  File CMIdealLattice.lean.
+  1a `hodgeVecR_mulVec_J`  : φ_J(J x) = i·φ_J(x).
+  1b `hodgeVec_action`     : φ_J(action(e) x) = embedding(e)·φ_J(x).
+  1c `orbitEquiv v₀`       : E ≃ₗ[ℚ] ℚ², e ↦ action(e) v₀ (v₀ ≠ 0).
+  1d `latticeIdeal G v₀`   : 𝔞_G = {e : action(e)v₀ ∈ q_G ℤ²}, a ℤ-lattice in E, with
+                             φ_J(q_G ℤ²) = φ_J(v₀)·ι(𝔞_G); torsion points likewise.
+CM-2 Idelic action on lattices.  File CMIdelicLattice.lean.
+  2a 𝔞_{h(s)G} = s⁻¹·𝔞_G locally at every ℓ (ℓ-adic completion), from the definition of
+     `adelicAction` (reflex norm) and `rationalAdelicLatticeBasisChange`.
+  2b reduction: the statement for (G, s) follows from the statement for ideals 𝔞 ⊂ E and
+     the idele s; torsion points t ∈ E/𝔞 ↦ s⁻¹t ∈ E/s⁻¹𝔞.
+CM-3 The j part (first main theorem).  Bridge file Bridge/PaperLibShimura.lean.
+  3a port of PaperLib ShimuraReciprocity's private lemma with the Artin isomorphism named
+     (Apache 2.0): Art(g) j(q) = j(g⁻¹·q) for proper classes of discriminant -n.
+  3b transport to proper ideals of an order O ⊂ E and to ideles: j(𝔞)^σ = j(s⁻¹𝔞).
+  3c consequence: ∃ c ≠ 0, σ g₂(𝔞) = c⁴ g₂(s⁻¹𝔞), σ g₃(𝔞) = c⁶ g₃(s⁻¹𝔞).
+  `#print axioms` on every ported theorem before use (PaperLib has a private axiom elsewhere).
+CM-4 The torsion part (second main theorem).  File CMTorsionReciprocity.lean.
+  4a algebraic model: E_𝔞 : y² = 4x³ − g₂x − g₃ over a number field L; analytic iso
+     ℂ/𝔞 ≅ E_𝔞(ℂ) via (℘, ℘') (Mathlib Weierstrass + TauCeti period pairs).
+  4b good reduction at almost all primes (PaperLib PotentialGoodCM) and injectivity of
+     reduction on prime-to-p torsion.
+  4c Frobenius lift: for a degree-one prime 𝔓 of L over 𝔭 ⊂ O_E with good reduction, the
+     isogeny E_𝔞 → E_{𝔭⁻¹𝔞} induced by ℂ/𝔞 → ℂ/𝔭⁻¹𝔞 reduces to Frobenius (PaperLib
+     DeuringReduction / VeluReduction).
+  4d Chebotarev (TauCeti `infinite_frobeniusPrimeSet`, any Galois L/K) to pick 𝔓 with
+     Frob = σ|L, then the root-of-unity ambiguity killed by 4b.
+  4e idele bookkeeping: from σ|L = Frob_𝔓 and s ↦ 𝔭 to the statement for general s.
+CM-5 Assemble `CMMainTheorem`.
+
+Nobody has formalized CM-4 (the torsion half); TauCeti main (Lean 4.38-rc2) has only the
+first half of it (σ acts on division values through a multiplication matrix).
+
+## Progress (Dec 26 00:15 UTC, Lean 4.37 / Mathlib b19a33db / TauCeti 8da081f3)
+- CM-1 done (CMIdealLattice.lean), CM-2a done (CMIdelicLattice.lean), CM-2b done (CMLatticeIdeal.lean):
+  lattice of G = phi_J(v0)*iota(a_G), a_G = {e | G^-1 h(1⊗e) v0 ∈ Ẑ²}; lattice of h(s)G uses s^-1(1⊗e).
+  All compiled on 4.37, #print axioms standard.
+- PaperLib (formal-papers a83cc06f, Apache-2.0, same Lean/Mathlib/TauCeti pins): 33-module closure compiled
+  locally on 4.37 with 0 errors; #print axioms standard for the 12 theorems CM-3/CM-4 would use.
+- CM-3 route: PaperLib's public complexMultiplication_ringClassField_parametric hides e (∃ e);
+  its private lemma uses e from TauCeti ringClassArtinEquiv. TauCeti has
+  ringClassArtinEquiv_ringClassIdeleQuotient (ring-class Artin = idele-class Artin on C_K) and
+  finiteIdeleArtinMap = (absolute Artin ∘ class of finite idele)^-1 (geometric). So CM-3 = bridge copy
+  exposing ψ + idele→Pic bookkeeping + inverse/normalisation check.
+- Next: add formal-papers as a lake dependency (after the current full build finishes), bridge file
+  RequestProject/Bridge/PaperLibShimura.lean.
+
+## Correction (Dec 26 00:25 UTC): PaperLib's j-part leaves the sign open
+Reading the private lemma exists_shimuraReciprocity_embeddedRingClassField: with ψ = ringClassArtinEquiv,
+Kronecker's congruence Φ_p(X,Y) ≡ (X^p−Y)(X−Y^p) is symmetric, so the proof only gets
+act g y = g*y OR act g y = g⁻¹*y, and sign_rigidity_abelian picks one uniformly WITHOUT deciding which
+(cases hpos / hneg). So PaperLib proves: ψ(g) j(q) = j(g^ε q) for a fixed unknown ε = ±1.
+The correct sign (Frob_p j(a) = j(p⁻¹ a), geometric/arithmetic bookkeeping) needs the reduction of the
+isogeny E_a → E_{p⁻¹a} to Frobenius (Deuring), which is the CM-4 machinery anyway.
+Revised route: prove CM-4 (torsion with level) via reduction mod good primes (Silverman ATAEC II.8 /
+Shimura 5.4 proof), which implies the j-part with the correct sign; use PaperLib pieces
+(exists_finiteExtension_goodReduction_of_cm, exists_reduced_endomorphism_of_goodReduction,
+exists_reduced_cm_curve, isUnramified_divisionField_of_goodReduction, reductionHom_mapAlong_eq,
+modPGaloisRepEnd_frobenius_poly) and TauCeti Chebotarev / ringClassArtinEquiv_ringClassIdeleQuotient.
+PaperLib's ±-statement stays useful as a consistency check (it determines ε once one prime is known).
+
+## Progress (Dec 26 01:00 UTC) and the refined CM-4 route
+Done (Lean 4.37, standard axioms): CM-1, CM-2a, CM-2b, CM-5a (Bridge/TauCetiLatticeClassification:
+exists_scale_of_map_j_eq), CM-4a (Bridge/TauCetiCMLattice: isIntegral_j_latticePair), CM-4b
+(exists_numberField_model_latticePair: lattice homothetic to one with g2, g3 in Q(j), Q(j) a number field).
+Name clashes repo-FLT-port vs TauCeti resolved by renaming the repo copies (weierstrassCurveFLT, intCusp).
+
+Remaining CM-4, with TauCeti/PaperLib reuse found:
+ 4c algebraic torsion: for the model W/F (F = Q(j)(E)), points weierstrassPoint(z), Nz ∈ Λ, have
+    coordinates in F^sep ⊂ ℂ. Reuse: TauCeti Analysis/.../Torsion/Basic (complex torsion = (1/N)Λ/Λ),
+    TauCeti GaloisCohomology/DivisionField (divisionField, xCoord_mem_divisionField,
+    natCard_torsionBy_of_divisionField_le), an F-embedding F^sep → ℂ (IsAlgClosed.lift).
+ 4d good reduction away from finitely many primes and unramified division fields:
+    TauCeti TateModule/TorsionCriterion (hasGoodReduction_iff_isUnramified_divisionField),
+    PaperLib exists_finiteExtension_goodReduction_of_cm, VeluPointMap.isUnramified_divisionField_of_goodReduction,
+    reductionHom_mapAlong_eq (reduction injective on prime-to-p torsion).
+ 4e the Frobenius congruence (the crux, nobody has it): at a degree-one prime 𝔓 | p of good reduction,
+    the analytic isogeny E_𝔞 → E_{𝔭⁻¹𝔞} (TauCeti NumberField/.../Ideal/Isogeny: idealIsogeny, its kernel
+    weierstrassPoint_mem_ker_idealIsogeny_iff) reduces to the p-power Frobenius (TauCeti
+    Isogeny/Frobenius/Reduction: Frobenius acts as (x,y) ↦ (x^q, y^q)). Needs: algebraicity of the
+    analytic isogeny (Vélu, PaperLib VeluPointMap / VeluReduction), and the degree/inseparability argument.
+ 4f Chebotarev: TauCeti Density/Chebotarev (infinite_frobeniusPrimeSet) to realise σ|_{F(E[N])} as Frob_𝔓,
+    and TauCeti ringClassArtinEquiv_ringClassIdeleQuotient + finiteIdeleArtinMap for the idele bookkeeping.
+ 4g root-of-unity ambiguity (the c in the theorem) fixed by comparing on E[N] for N ≥ 3.
+
+## CM-4d done; CM-4e route through TauCeti's CM/isogeny library (Dec 26 01:10 UTC)
+- 4d done: Bridge/TauCetiGoodReduction.lean, finite_not_exists_hasGoodReduction (any elliptic curve
+  over a number field F has, after a change of variables over F_u, good reduction at 𝒪[F_u] for all
+  but finitely many u). Standard axioms.
+- 4e (Deuring's argument), pieces TauCeti already has:
+  * TauCeti.CMAction R W (faithful R →+* Isogeny.Hom W W), CMAction.map (base change),
+    CMAction.surjective_of_isOrdinary (on an ordinary curve over a finite field an integrally
+    closed CM ring is all of End): Isogeny/Hom/ComplexMultiplication.lean.
+  * Frobenius as (x,y) ↦ (x^q,y^q): Isogeny/Frobenius/Reduction.lean; Frobenius char. poly on torsion:
+    TateModule/Isogeny.lean (map_map_eq_of_isArithFrobeniusLift).
+  * pullbackDifferential of CM endomorphisms (example ℤ[i]); Isogeny/InvariantDifferential.lean.
+  Missing (to build): (i) algebraicity over F of the analytic CM endomorphisms of E_Λ (a CMAction of
+  the order of Λ on the model over F(j, E)); (ii) reduction of a CMAction mod 𝔓 at good reduction;
+  (iii) p split in O ⇒ reduction ordinary; (iv) Frob_𝔓 = reduction of [π] with π ∈ O (via (iii)
+  and surjective_of_isOrdinary); (v) π ∈ 𝔓 ∩ O from the differential (Frobenius kills ω);
+  (vi) reduction injective on prime-to-p torsion ⇒ σ_𝔓 acts on E[N] as [π].
+
+## CM-4e(i) refined (Dec 26, ~02:30 UTC)
+Done: (i-a) Bridge/TauCetiAnalyticCM.lean: analyticCMAction (multiplier ring acts on E_Λ over ℂ by
+TauCeti endomorphisms; points P(z) ↦ P(αz)). Bridge/TauCetiDifferentialCoeff.lean: diffCoeffRingHom
+End W →+* F, injective in char 0. Both standard axioms, Lean 4.37.
+Next, descent ℂ → number field F ⊇ K(g₂,g₃), with Qbar := algebraicClosure F ℂ:
+ (i-b1) rational interpolation: r ∈ L(X), r(a) ∈ K for infinitely many a ∈ K ⇒ r ∈ K(X)
+        (2d+1 points; K-solution of the homogeneous system; N'D − ND' has 2d+1 roots).
+ (i-b2) x∘[α] = xRatFunc (TauCeti XRatFunc, xCoord_pointMap_ofIsogeny_some) takes torsion x-values
+        (algebraic by 4c) to torsion x-values ⇒ xRatFunc ∈ Qbar(X).
+ (i-b3) y∘[α] = y·s(x), s² ∈ Qbar(x), Qbar alg. closed ⇒ s ∈ Qbar(x).
+ (i-b4) descend ℂ → Qbar by BaseChange/Descent existsUnique_map_eq_of_fieldPullback_mem_range.
+ (i-b5) Galois descent Qbar → F (Isogeny/Descent existsUnique_map_eq_iff_galoisFixed): σ-conjugate
+        has diffCoeff σ(c); c = diffCoeff[α] is a root of α's min. poly, so c ∈ {α, ᾱ} ⊆ F; injectivity
+        of diffCoeff ⇒ fixed.
