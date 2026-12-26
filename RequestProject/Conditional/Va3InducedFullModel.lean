@@ -38,7 +38,7 @@ variable {O : Type} [CommRing O] {Γ : Type} [Group Γ] [TopologicalSpace Γ] [I
   (hU : ∀ γ ∈ ϕ.range, ∀ x ∈ (U : Set C.model), (C.action γ).toHom.base x ∈ (U : Set C.model))
   (base₁ : CompactOpenSubgroup Γ₁) (hbase : base₁.toSubgroup.map ϕ ≤ C.baseLevel.toSubgroup)
   (hgood : ∀ K₁ : CompactOpenSubgroup Γ₁, ∃ K₂ : CompactOpenSubgroup Γ,
-    IsGood C.action ϕ U K₁.toSubgroup K₂.toSubgroup)
+    IsGood C.action ϕ U hU K₁.toSubgroup K₂.toSubgroup)
   (hclosed : ∀ K₂ : CompactOpenSubgroup Γ,
     IsClosed ((translates C.action U K₂.toSubgroup : C.model.Opens) : Set C.model))
 
@@ -136,7 +136,7 @@ def inducedFullModel' (ϕ : Γ₁ →* Γ) (U : C.model.Opens) (hUc : IsClosed (
     (hU : ∀ γ ∈ ϕ.range, ∀ x ∈ (U : Set C.model), (C.action γ).toHom.base x ∈ (U : Set C.model))
     (base₁ : CompactOpenSubgroup Γ₁) (hbase : base₁.toSubgroup.map ϕ ≤ C.baseLevel.toSubgroup)
     (hgood : ∀ K₁ : CompactOpenSubgroup Γ₁, ∃ K₂ : CompactOpenSubgroup Γ,
-      IsGood C.action ϕ U K₁.toSubgroup K₂.toSubgroup)
+      IsGood C.action ϕ U hU K₁.toSubgroup K₂.toSubgroup)
     (hϕ : Continuous ϕ)
     (hprop : ∀ K₂ : CompactOpenSubgroup Γ, IsCompact (ϕ ⁻¹' (K₂ : Set Γ)))
     (hbase' : ∀ K₂ : CompactOpenSubgroup Γ, K₂.toSubgroup ≤ C.baseLevel.toSubgroup →

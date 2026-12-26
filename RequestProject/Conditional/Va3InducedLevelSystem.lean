@@ -27,7 +27,7 @@ variable {Γ : Type u} [Group Γ] [TopologicalSpace Γ] [IsTopologicalGroup Γ]
   (D₂ : FiniteLevelSystem ρ) (base₂ : CompactOpenSubgroup Γ) (base₁ : CompactOpenSubgroup Γ₁)
   (hbase : base₁.toSubgroup.map ϕ ≤ base₂.toSubgroup)
   (hgood : ∀ K₁ : CompactOpenSubgroup Γ₁, ∃ K₂ : CompactOpenSubgroup Γ,
-    IsGood ρ ϕ U K₁.toSubgroup K₂.toSubgroup)
+    IsGood ρ ϕ U hU K₁.toSubgroup K₂.toSubgroup)
   (hclosed : ∀ K₂ : CompactOpenSubgroup Γ, IsClosed ((translates ρ U K₂.toSubgroup : M.Opens) : Set M))
 
 open Classical in
@@ -37,49 +37,49 @@ def chosen (K₁ : CompactOpenSubgroup Γ₁) : CompactOpenSubgroup Γ :=
 
 include hbase in
 theorem chosen_isGood (K₁ : CompactOpenSubgroup Γ₁) :
-    IsGood ρ ϕ U K₁.toSubgroup (chosen ρ ϕ U base₂ base₁ hgood K₁).toSubgroup := by
+    IsGood ρ ϕ U hU K₁.toSubgroup (chosen ρ ϕ U hU base₂ base₁ hgood K₁).toSubgroup := by
   unfold chosen
   split_ifs with h
-  · exact IsGood.mono ρ ϕ U (hgood K₁).choose_spec (CompactOpenSubgroup.inf_le_left _ _)
+  · exact IsGood.mono ρ ϕ U hU (hgood K₁).choose_spec (CompactOpenSubgroup.inf_le_left _ _)
       (le_inf (hgood K₁).choose_spec.1 ((Subgroup.map_mono h).trans hbase))
   · exact (hgood K₁).choose_spec
 
 theorem chosen_le (K₁ : CompactOpenSubgroup Γ₁) (h : K₁.toSubgroup ≤ base₁.toSubgroup) :
-    (chosen ρ ϕ U base₂ base₁ hgood K₁).toSubgroup ≤ base₂.toSubgroup := by
+    (chosen ρ ϕ U hU base₂ base₁ hgood K₁).toSubgroup ≤ base₂.toSubgroup := by
   unfold chosen
   simp only [h, ↓reduceIte]
   exact CompactOpenSubgroup.inf_le_right _ _
 
 /-- **The induced finite-level system of `U`.** -/
 def inducedSystem : FiniteLevelSystem (restrictActionVia ρ ϕ U hU) := fun K₁ =>
-  inducedLevel ρ ϕ U hU K₁.toSubgroup (chosen ρ ϕ U base₂ base₁ hgood K₁).toSubgroup
-    (chosen_isGood ρ ϕ U base₂ base₁ hbase hgood K₁) (hclosed _)
-    (D₂ (chosen ρ ϕ U base₂ base₁ hgood K₁)).isQuotient
+  inducedLevel ρ ϕ U hU K₁.toSubgroup (chosen ρ ϕ U hU base₂ base₁ hgood K₁).toSubgroup
+    (chosen_isGood ρ ϕ U hU base₂ base₁ hbase hgood K₁) (hclosed _)
+    (D₂ (chosen ρ ϕ U hU base₂ base₁ hgood K₁)).isQuotient
 
 /-- The closed open piece of `M/K₂` carrying `U/K₁`. -/
 def systemPiece (K₁ : CompactOpenSubgroup Γ₁) :
-    (D₂ (chosen ρ ϕ U base₂ base₁ hgood K₁)).Q.Opens :=
-  inducedPiece ρ U _ (hclosed (chosen ρ ϕ U base₂ base₁ hgood K₁))
-    (D₂ (chosen ρ ϕ U base₂ base₁ hgood K₁)).isQuotient
+    (D₂ (chosen ρ ϕ U hU base₂ base₁ hgood K₁)).Q.Opens :=
+  inducedPiece ρ U _ (hclosed (chosen ρ ϕ U hU base₂ base₁ hgood K₁))
+    (D₂ (chosen ρ ϕ U hU base₂ base₁ hgood K₁)).isQuotient
 
 theorem systemPiece_isOpenImmersion (K₁ : CompactOpenSubgroup Γ₁) :
-    IsOpenImmersion (systemPiece ρ ϕ U D₂ base₂ base₁ hgood hclosed K₁).ι := inferInstance
+    IsOpenImmersion (systemPiece ρ ϕ U hU D₂ base₂ base₁ hgood hclosed K₁).ι := inferInstance
 
 theorem systemPiece_isClosedImmersion (K₁ : CompactOpenSubgroup Γ₁) :
-    IsClosedImmersion (systemPiece ρ ϕ U D₂ base₂ base₁ hgood hclosed K₁).ι :=
+    IsClosedImmersion (systemPiece ρ ϕ U hU D₂ base₂ base₁ hgood hclosed K₁).ι :=
   IsClosedImmersion.of_isPreimmersion _ (by
     rw [Scheme.Opens.range_ι]; exact isClosed_inducedPiece ρ U _ _ _)
 
 @[reassoc] theorem system_proj_ι (K₁ : CompactOpenSubgroup Γ₁) :
     (inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed K₁).proj ≫
-        (systemPiece ρ ϕ U D₂ base₂ base₁ hgood hclosed K₁).ι =
-      U.ι ≫ (D₂ (chosen ρ ϕ U base₂ base₁ hgood K₁)).proj :=
+        (systemPiece ρ ϕ U hU D₂ base₂ base₁ hgood hclosed K₁).ι =
+      U.ι ≫ (D₂ (chosen ρ ϕ U hU base₂ base₁ hgood K₁)).proj :=
   inducedLevel_proj_ι ρ ϕ U hU _ _ _ _ _
 
 theorem system_structMor (K₁ : CompactOpenSubgroup Γ₁) :
     (inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed K₁).structMor =
-      (systemPiece ρ ϕ U D₂ base₂ base₁ hgood hclosed K₁).ι ≫
-        (D₂ (chosen ρ ϕ U base₂ base₁ hgood K₁)).structMor := by
+      (systemPiece ρ ϕ U hU D₂ base₂ base₁ hgood hclosed K₁).ι ≫
+        (D₂ (chosen ρ ϕ U hU base₂ base₁ hgood K₁)).structMor := by
   apply (inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed K₁).isQuotient.hom_ext
   rw [FiniteLevelQuotient.proj_structMor]
   erw [system_proj_ι_assoc ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed K₁]
@@ -91,23 +91,23 @@ theorem system_smooth (tower₂ : IsSmoothLevelTower D₂ base₂) {K₁ : Compa
     Smooth (inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed K₁).structMor ∧
       LocallyOfFiniteType (inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed K₁).structMor ∧
       QuasiCompact (inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed K₁).structMor := by
-  have hle := chosen_le ρ ϕ U base₂ base₁ hgood K₁ h
-  have h1 : Smooth (D₂ (chosen ρ ϕ U base₂ base₁ hgood K₁)).structMor := tower₂.smooth hle
-  have h2 : LocallyOfFiniteType (D₂ (chosen ρ ϕ U base₂ base₁ hgood K₁)).structMor :=
+  have hle := chosen_le ρ ϕ U hU base₂ base₁ hgood K₁ h
+  have h1 : Smooth (D₂ (chosen ρ ϕ U hU base₂ base₁ hgood K₁)).structMor := tower₂.smooth hle
+  have h2 : LocallyOfFiniteType (D₂ (chosen ρ ϕ U hU base₂ base₁ hgood K₁)).structMor :=
     tower₂.locallyOfFiniteType hle
-  have h3 : QuasiCompact (D₂ (chosen ρ ϕ U base₂ base₁ hgood K₁)).structMor :=
+  have h3 : QuasiCompact (D₂ (chosen ρ ϕ U hU base₂ base₁ hgood K₁)).structMor :=
     tower₂.quasiCompact hle
-  have : IsClosedImmersion (systemPiece ρ ϕ U D₂ base₂ base₁ hgood hclosed K₁).ι :=
+  have : IsClosedImmersion (systemPiece ρ ϕ U hU D₂ base₂ base₁ hgood hclosed K₁).ι :=
     IsClosedImmersion.of_isPreimmersion _ (by
       rw [Scheme.Opens.range_ι]; exact isClosed_inducedPiece ρ U _ _ _)
   rw [system_structMor]
   refine ⟨?_, ?_, ?_⟩
-  · have : Smooth (systemPiece ρ ϕ U D₂ base₂ base₁ hgood hclosed K₁).ι := inferInstance
+  · have : Smooth (systemPiece ρ ϕ U hU D₂ base₂ base₁ hgood hclosed K₁).ι := inferInstance
     exact MorphismProperty.comp_mem _ _ _ this h1
-  · have : LocallyOfFiniteType (systemPiece ρ ϕ U D₂ base₂ base₁ hgood hclosed K₁).ι :=
+  · have : LocallyOfFiniteType (systemPiece ρ ϕ U hU D₂ base₂ base₁ hgood hclosed K₁).ι :=
       inferInstance
     exact MorphismProperty.comp_mem _ _ _ this h2
-  · have : QuasiCompact (systemPiece ρ ϕ U D₂ base₂ base₁ hgood hclosed K₁).ι := inferInstance
+  · have : QuasiCompact (systemPiece ρ ϕ U hU D₂ base₂ base₁ hgood hclosed K₁).ι := inferInstance
     exact MorphismProperty.comp_mem _ _ _ this h3
 
 section transitions
@@ -116,21 +116,21 @@ variable {K₁ K₁' : CompactOpenSubgroup Γ₁} (h : K₁.toSubgroup ≤ K₁'
 
 /-- The common smaller level used to compare `U/K₁` and `U/K₁'`. -/
 def commonLevel (K₁ K₁' : CompactOpenSubgroup Γ₁) : CompactOpenSubgroup Γ :=
-  (chosen ρ ϕ U base₂ base₁ hgood K₁).inf (chosen ρ ϕ U base₂ base₁ hgood K₁')
+  (chosen ρ ϕ U hU base₂ base₁ hgood K₁).inf (chosen ρ ϕ U hU base₂ base₁ hgood K₁')
 
 include hbase h in
 theorem commonLevel_isGood :
-    IsGood ρ ϕ U K₁.toSubgroup (commonLevel ρ ϕ U base₂ base₁ hgood K₁ K₁').toSubgroup :=
-  IsGood.mono ρ ϕ U (chosen_isGood ρ ϕ U base₂ base₁ hbase hgood K₁)
+    IsGood ρ ϕ U hU K₁.toSubgroup (commonLevel ρ ϕ U hU base₂ base₁ hgood K₁ K₁').toSubgroup :=
+  IsGood.mono ρ ϕ U hU (chosen_isGood ρ ϕ U hU base₂ base₁ hbase hgood K₁)
     (CompactOpenSubgroup.inf_le_left _ _)
-    (le_inf (chosen_isGood ρ ϕ U base₂ base₁ hbase hgood K₁).1
-      ((Subgroup.map_mono h).trans (chosen_isGood ρ ϕ U base₂ base₁ hbase hgood K₁').1))
+    (le_inf (chosen_isGood ρ ϕ U hU base₂ base₁ hbase hgood K₁).1
+      ((Subgroup.map_mono h).trans (chosen_isGood ρ ϕ U hU base₂ base₁ hbase hgood K₁').1))
 
 /-- `U/K₁`, realized inside `M/(K₂ ∩ K₂')`. -/
 def commonQuotient : FiniteLevelQuotient (restrictActionVia ρ ϕ U hU) K₁.toSubgroup :=
-  inducedLevel ρ ϕ U hU K₁.toSubgroup (commonLevel ρ ϕ U base₂ base₁ hgood K₁ K₁').toSubgroup
-    (commonLevel_isGood ρ ϕ U base₂ base₁ hbase hgood h) (hclosed _)
-    (D₂ (commonLevel ρ ϕ U base₂ base₁ hgood K₁ K₁')).isQuotient
+  inducedLevel ρ ϕ U hU K₁.toSubgroup (commonLevel ρ ϕ U hU base₂ base₁ hgood K₁ K₁').toSubgroup
+    (commonLevel_isGood ρ ϕ U hU base₂ base₁ hbase hgood h) (hclosed _)
+    (D₂ (commonLevel ρ ϕ U hU base₂ base₁ hgood K₁ K₁')).isQuotient
 
 /-- The map `U/K₁ → U/K₁'` from the common realization. -/
 def commonTransition :
@@ -156,16 +156,16 @@ theorem transition_finite_etale (tower₂ : IsSmoothLevelTower D₂ base₂)
     (h' : K₁'.toSubgroup ≤ base₁.toSubgroup) :
     IsFinite ((inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed).transition h) ∧
       Etale ((inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed).transition h) := by
-  have hle : (commonLevel ρ ϕ U base₂ base₁ hgood K₁ K₁').toSubgroup ≤
-      (chosen ρ ϕ U base₂ base₁ hgood K₁').toSubgroup := CompactOpenSubgroup.inf_le_right _ _
-  have hb := chosen_le ρ ϕ U base₂ base₁ hgood K₁' h'
+  have hle : (commonLevel ρ ϕ U hU base₂ base₁ hgood K₁ K₁').toSubgroup ≤
+      (chosen ρ ϕ U hU base₂ base₁ hgood K₁').toSubgroup := CompactOpenSubgroup.inf_le_right _ _
+  have hb := chosen_le ρ ϕ U hU base₂ base₁ hgood K₁' h'
   have hfin : IsFinite (D₂.transition hle) := tower₂.finite hle hb
   have het : Etale (D₂.transition hle) := tower₂.etale hle hb
   obtain ⟨h1, h2⟩ := inducedLevel_transition_finite_etale ρ ϕ U hU
-    (commonLevel_isGood ρ ϕ U base₂ base₁ hbase hgood h)
-    (chosen_isGood ρ ϕ U base₂ base₁ hbase hgood K₁') (hclosed _) (hclosed _)
-    (D₂ (commonLevel ρ ϕ U base₂ base₁ hgood K₁ K₁')).isQuotient
-    (D₂ (chosen ρ ϕ U base₂ base₁ hgood K₁')).isQuotient (D₂.transition hle)
+    (commonLevel_isGood ρ ϕ U hU base₂ base₁ hbase hgood h)
+    (chosen_isGood ρ ϕ U hU base₂ base₁ hbase hgood K₁') (hclosed _) (hclosed _)
+    (D₂ (commonLevel ρ ϕ U hU base₂ base₁ hgood K₁ K₁')).isQuotient
+    (D₂ (chosen ρ ϕ U hU base₂ base₁ hgood K₁')).isQuotient (D₂.transition hle)
     (FiniteLevelSystem.proj_transition D₂ hle)
     (commonTransition ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed h)
     (IsFiniteLevelQuotient.proj_desc _ _ _)
@@ -180,9 +180,9 @@ theorem transition_surjective (hs₂ : ∀ K₂ : CompactOpenSubgroup Γ,
     (h' : K₁'.toSubgroup ≤ base₁.toSubgroup) :
     Surjective ((inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed).transition h) := by
   have hs := inducedLevel_proj_surjective ρ ϕ U hU _ _
-    (chosen_isGood ρ ϕ U base₂ base₁ hbase hgood K₁') (hclosed _)
-    (D₂ (chosen ρ ϕ U base₂ base₁ hgood K₁')).isQuotient
-    (hs₂ _ (chosen_le ρ ϕ U base₂ base₁ hgood K₁' h'))
+    (chosen_isGood ρ ϕ U hU base₂ base₁ hbase hgood K₁') (hclosed _)
+    (D₂ (chosen ρ ϕ U hU base₂ base₁ hgood K₁')).isQuotient
+    (hs₂ _ (chosen_le ρ ϕ U hU base₂ base₁ hgood K₁' h'))
   have hcomp := FiniteLevelSystem.proj_transition
     (inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed) h
   constructor

@@ -71,15 +71,15 @@ theorem comp_toAmbient {K₁ K₁' : Subgroup Γ₁}
 variable (D₂ : FiniteLevelSystem ρ) (base₂ : CompactOpenSubgroup Γ) (base₁ : CompactOpenSubgroup Γ₁)
   (hbase : base₁.toSubgroup.map ϕ ≤ base₂.toSubgroup)
   (hgood : ∀ K₁ : CompactOpenSubgroup Γ₁, ∃ K₂ : CompactOpenSubgroup Γ,
-    IsGood ρ ϕ U K₁.toSubgroup K₂.toSubgroup)
+    IsGood ρ ϕ U hU K₁.toSubgroup K₂.toSubgroup)
   (hclosed : ∀ K₂ : CompactOpenSubgroup Γ, IsClosed ((translates ρ U K₂.toSubgroup : M.Opens) : Set M))
   (hϕ : Continuous ϕ) (hprop : ∀ K₂ : CompactOpenSubgroup Γ, IsCompact (ϕ ⁻¹' (K₂ : Set Γ)))
 
 theorem toAmbient_system (K₁ : CompactOpenSubgroup Γ₁) :
     toAmbient ρ ϕ U hU (inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed K₁)
-        (chosen_isGood ρ ϕ U base₂ base₁ hbase hgood K₁).1
-        (D₂ (chosen ρ ϕ U base₂ base₁ hgood K₁)).isQuotient =
-      (systemPiece ρ ϕ U D₂ base₂ base₁ hgood hclosed K₁).ι := by
+        (chosen_isGood ρ ϕ U hU base₂ base₁ hbase hgood K₁).1
+        (D₂ (chosen ρ ϕ U hU base₂ base₁ hgood K₁)).isQuotient =
+      (systemPiece ρ ϕ U hU D₂ base₂ base₁ hgood hclosed K₁).ι := by
   apply (inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed K₁).isQuotient.hom_ext
   rw [proj_toAmbient]
   exact (system_proj_ι ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed K₁).symm
@@ -126,9 +126,9 @@ theorem inducedSystem_isLimit
     obtain ⟨K, hKb, hK⟩ := hsep _ hz
     have hcb : (c K).toSubgroup ≤ base₁.toSubgroup := hbase' K hKb
     have hsurj := inducedLevel_proj_surjective ρ ϕ U hU _ _
-      (chosen_isGood ρ ϕ U base₂ base₁ hbase hgood (c K)) (hclosed _)
-      (D₂ (chosen ρ ϕ U base₂ base₁ hgood (c K))).isQuotient
-      (hs₂ _ (chosen_le ρ ϕ U base₂ base₁ hgood (c K) hcb))
+      (chosen_isGood ρ ϕ U hU base₂ base₁ hbase hgood (c K)) (hclosed _)
+      (D₂ (chosen ρ ϕ U hU base₂ base₁ hgood (c K))).isQuotient
+      (hs₂ _ (chosen_le ρ ϕ U hU base₂ base₁ hgood (c K) hcb))
     obtain ⟨u, hu⟩ := hsurj.surj (g (c K) z)
     apply hK
     have hpre := preimage_V ρ K.toSubgroup (translates ρ U K.toSubgroup) (hclosed K)
@@ -160,15 +160,15 @@ theorem inducedSystem_isLimit
   let v : Z ⟶ (U : Scheme) := IsOpenImmersion.lift U.ι v₀ hland
   have hv : v ≫ U.ι = v₀ := IsOpenImmersion.lift_fac _ _ _
   refine ⟨v, fun K₁ => ?_, fun v' hv' => ?_⟩
-  · refine (cancel_mono ((systemPiece ρ ϕ U D₂ base₂ base₁ hgood hclosed K₁).ι :
+  · refine (cancel_mono ((systemPiece ρ ϕ U hU D₂ base₂ base₁ hgood hclosed K₁).ι :
       ((inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed) K₁).Q ⟶ _)).1 ?_
-    set K := chosen ρ ϕ U base₂ base₁ hgood K₁
+    set K := chosen ρ ϕ U hU base₂ base₁ hgood K₁
     have hle : K₁.toSubgroup ≤ (c K).toSubgroup := fun γ hγ =>
-      (chosen_isGood ρ ϕ U base₂ base₁ hbase hgood K₁).1 ⟨γ, hγ, rfl⟩
+      (chosen_isGood ρ ϕ U hU base₂ base₁ hbase hgood K₁).1 ⟨γ, hγ, rfl⟩
     erw [Category.assoc, system_proj_ι, reassoc_of% hv, hv₀ K]
     simp only [g₂]
     rw [← hg hle, Category.assoc, comp_toAmbient ρ ϕ U hU ((inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed) K₁) ((inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed) (c K))
-      (chosen_isGood ρ ϕ U base₂ base₁ hbase hgood K₁).1 (comapLevel_map_le ϕ hϕ hprop K)
+      (chosen_isGood ρ ϕ U hU base₂ base₁ hbase hgood K₁).1 (comapLevel_map_le ϕ hϕ hprop K)
       (D₂ K).isQuotient ((inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed).transition hle) (FiniteLevelSystem.proj_transition (inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed) hle)]
     exact congrArg (g K₁ ≫ ·) (toAmbient_system ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed K₁)
   · rw [← cancel_mono U.ι, hv]

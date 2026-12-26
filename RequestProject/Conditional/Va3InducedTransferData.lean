@@ -29,7 +29,7 @@ variable {O : Type} [CommRing O] {Γ : Type} [Group Γ] [TopologicalSpace Γ] [I
   (hU : ∀ γ ∈ ϕ.range, ∀ x ∈ (U : Set C.model), (C.action γ).toHom.base x ∈ (U : Set C.model))
   (base₁ : CompactOpenSubgroup Γ₁) (hbase : base₁.toSubgroup.map ϕ ≤ C.baseLevel.toSubgroup)
   (hgood : ∀ K₁ : CompactOpenSubgroup Γ₁, ∃ K₂ : CompactOpenSubgroup Γ,
-    IsGood C.action ϕ U K₁.toSubgroup K₂.toSubgroup)
+    IsGood C.action ϕ U hU K₁.toSubgroup K₂.toSubgroup)
   (hϕ : Continuous ϕ)
   (hprop : ∀ K₂ : CompactOpenSubgroup Γ, IsCompact (ϕ ⁻¹' (K₂ : Set Γ)))
   (hbase' : ∀ K₂ : CompactOpenSubgroup Γ, K₂.toSubgroup ≤ C.baseLevel.toSubgroup →
@@ -44,30 +44,30 @@ abbrev C₁ : FullPrimeToPSourceConclusion Γ₁ T :=
 
 /-- The good level of `G₂` carrying the level `H` of `G₁`. -/
 abbrev ambientLevel (H : CompactOpenSubgroup Γ₁) : CompactOpenSubgroup Γ :=
-  chosen C.action ϕ U C.baseLevel base₁ hgood H
+  chosen C.action ϕ U hU C.baseLevel base₁ hgood H
 
 /-- The comparison `C₁/H → C/K₂`: inclusion of a closed open piece. -/
 def inducedToAmbient (H : CompactOpenSubgroup Γ₁) :
     ((C₁ C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase' genericDense hsurj).levels H).Q ⟶
-      (C.levels (ambientLevel C ϕ U base₁ hgood H)).Q :=
-  Scheme.Opens.ι (X := (C.levels (ambientLevel C ϕ U base₁ hgood H)).Q)
-    (systemPiece C.action ϕ U C.levels C.baseLevel base₁ hgood (isClosed_translates_model C U hUc) H)
+      (C.levels (ambientLevel C ϕ U hU base₁ hgood H)).Q :=
+  Scheme.Opens.ι (X := (C.levels (ambientLevel C ϕ U hU base₁ hgood H)).Q)
+    (systemPiece C.action ϕ U hU C.levels C.baseLevel base₁ hgood (isClosed_translates_model C U hUc) H)
 
 theorem inducedToAmbient_isOpenImmersion (H : CompactOpenSubgroup Γ₁) :
     IsOpenImmersion (inducedToAmbient C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase' genericDense
       hsurj H) := by
-  exact systemPiece_isOpenImmersion C.action ϕ U C.levels C.baseLevel base₁ hgood
+  exact systemPiece_isOpenImmersion C.action ϕ U hU C.levels C.baseLevel base₁ hgood
     (isClosed_translates_model C U hUc) H
 
 theorem inducedToAmbient_isClosedImmersion (H : CompactOpenSubgroup Γ₁) :
     IsClosedImmersion (inducedToAmbient C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase' genericDense
       hsurj H) :=
-  systemPiece_isClosedImmersion C.action ϕ U C.levels C.baseLevel base₁ hgood
+  systemPiece_isClosedImmersion C.action ϕ U hU C.levels C.baseLevel base₁ hgood
     (isClosed_translates_model C U hUc) H
 
 theorem inducedToAmbient_over (H : CompactOpenSubgroup Γ₁) :
     inducedToAmbient C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase' genericDense hsurj H ≫
-        (C.levels (ambientLevel C ϕ U base₁ hgood H)).structMor =
+        (C.levels (ambientLevel C ϕ U hU base₁ hgood H)).structMor =
       ((C₁ C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase' genericDense hsurj).levels H).structMor :=
   (system_structMor C.action ϕ U hU C.levels C.baseLevel base₁ hbase hgood
     (isClosed_translates_model C U hUc) H).symm
@@ -82,7 +82,7 @@ def inducedTransferData (H : CompactOpenSubgroup Γ₁) (hH : H.toSubgroup ≤ b
         genericFibreMap ((C₁ C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase' genericDense
           hsurj).levels H).proj ((C₁ C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase' genericDense
           hsurj).levels H).proj_structMor)
-      (C.levels (ambientLevel C ϕ U base₁ hgood H)).structMor
+      (C.levels (ambientLevel C ϕ U hU base₁ hgood H)).structMor
       (genericFibreProj ((C₁ C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase' genericDense
         hsurj).levels H).structMor ≫
         inducedToAmbient C ϕ U hUc hU base₁ hbase hgood hϕ hprop hbase' genericDense hsurj H) where
@@ -138,7 +138,7 @@ theorem inducedLevel_isNormalizationOfIn (ϕ : Γ₁ →* Γ) (U : C.model.Opens
     (hU : ∀ γ ∈ ϕ.range, ∀ x ∈ (U : Set C.model), (C.action γ).toHom.base x ∈ (U : Set C.model))
     (base₁ : CompactOpenSubgroup Γ₁) (hbase : base₁.toSubgroup.map ϕ ≤ C.baseLevel.toSubgroup)
     (hgood : ∀ K₁ : CompactOpenSubgroup Γ₁, ∃ K₂ : CompactOpenSubgroup Γ,
-      IsGood C.action ϕ U K₁.toSubgroup K₂.toSubgroup)
+      IsGood C.action ϕ U hU K₁.toSubgroup K₂.toSubgroup)
     (hϕ : Continuous ϕ) (hprop : ∀ K₂ : CompactOpenSubgroup Γ, IsCompact (ϕ ⁻¹' (K₂ : Set Γ)))
     (hbase' : ∀ K₂ : CompactOpenSubgroup Γ, K₂.toSubgroup ≤ C.baseLevel.toSubgroup →
       K₂.toSubgroup.comap ϕ ≤ base₁.toSubgroup)
@@ -185,7 +185,7 @@ theorem inducedLevel_isNormalizationOfIn_of_le (ϕ : Γ₁ →* Γ) (U : C.model
     (hU : ∀ γ ∈ ϕ.range, ∀ x ∈ (U : Set C.model), (C.action γ).toHom.base x ∈ (U : Set C.model))
     (base₁ : CompactOpenSubgroup Γ₁) (hbase : base₁.toSubgroup.map ϕ ≤ C.baseLevel.toSubgroup)
     (hgood : ∀ K₁ : CompactOpenSubgroup Γ₁, ∃ K₂ : CompactOpenSubgroup Γ,
-      IsGood C.action ϕ U K₁.toSubgroup K₂.toSubgroup)
+      IsGood C.action ϕ U hU K₁.toSubgroup K₂.toSubgroup)
     (hϕ : Continuous ϕ) (hprop : ∀ K₂ : CompactOpenSubgroup Γ, IsCompact (ϕ ⁻¹' (K₂ : Set Γ)))
     (hbase' : ∀ K₂ : CompactOpenSubgroup Γ, K₂.toSubgroup ≤ C.baseLevel.toSubgroup →
       K₂.toSubgroup.comap ϕ ≤ base₁.toSubgroup)

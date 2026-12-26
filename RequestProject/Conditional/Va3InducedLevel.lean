@@ -4,12 +4,15 @@ import RequestProject.Conditional.Va3InducedQuotientVia
 # The induced finite-level models of a closed open piece (Va3 6.2.3, direction 1)
 
 `Γ₁ = G₁(𝔸_f^{(p)})` acts through `ϕ` on a piece `U` of the full model `M` of `(G₂,X₂)`. A level
-`K₂ ⊇ ϕ(K₁)` is *good for `K₁`* when every element of `K₂` moving a point of `U` into `U` acts on
-`U` as an element of `ϕ(K₁)` does. This is the finite-level content of Va3 Remark 3.2.14
-([De1, 1.15]: the map `Sh_{K₁}(G₁) → Sh_{K₂}(G₂)` is a closed embedding for `K₂` small enough), which
-the repository does not prove (open item OPEN-1 of roadmap step 5). For a good level whose
-translates of `U` form a closed set, the quotient `U/K₁` exists and is a closed open subscheme of
-`M/K₂` (`InducedQuotient.exists_openClosed_embedding_of_actsAs`).
+`K₂ ⊇ ϕ(K₁)` is *good for `K₁`* (`IsGood`) when, at `K₂` and every smaller level `K₂' ⊇ ϕ(K₁)`, the
+morphism from `U` onto its image in `M/K₂'` is the quotient of `U` by `K₁`: `U/K₁` is identified
+with its image in `M/K₂'`. This is the finite-level content of Va3 3.2.14 (closed embedding
+`Sh_{K₁}(G₁) → Sh_{K₂}(G₂) ×_{E(G₂,X₂)} E(G₁,X₁)` for `K₂` small, [De1, 1.15]) together with the
+finite-level sentence of Va3 3.2.15; the repository does not prove it (open item OPEN-1 of roadmap
+step 5). That the image is open and closed in `M/K₂'` is not part of the hypothesis: it follows from
+`U` being open and closed in `M` (`isClosed_inducedPiece`), the 6.2.3 situation `G₁^der = G₂^der`.
+
+The stronger stabiliser condition used before (`IsStabilizerGood`) is kept and implies `IsGood`.
 
 Goodness passes to every smaller level `K₂'' ⊇ ϕ(K₁)` (`IsGood.mono`).
 -/
@@ -26,14 +29,34 @@ variable {Γ : Type v} [Group Γ] {Γ₁ : Type w} [Group Γ₁] {S M : Scheme.{
   (ρ : HeckeAction Γ f) (ϕ : Γ₁ →* Γ) (U : M.Opens)
   (hU : ∀ γ ∈ ϕ.range, ∀ x ∈ (U : Set M), (ρ γ).toHom.base x ∈ (U : Set M))
 
-/-- `K₂` is good for `K₁`. -/
-def IsGood (K₁ : Subgroup Γ₁) (K₂ : Subgroup Γ) : Prop :=
+/-- The earlier, stronger form of goodness (kept): every element of `K₂` moving a point of `U` into
+`U` acts on all of `U` as an element of `ϕ(K₁)`. It implies `IsGood` (`IsStabilizerGood.isGood`),
+but it is not what Va3 states; see `IsGood`. -/
+def IsStabilizerGood (K₁ : Subgroup Γ₁) (K₂ : Subgroup Γ) : Prop :=
   K₁.map ϕ ≤ K₂ ∧ ∀ k ∈ K₂, ∀ x ∈ (U : Set M), (ρ k).toHom.base x ∈ (U : Set M) →
     ∃ γ ∈ K₁, U.ι ≫ (ρ k).toHom = U.ι ≫ (ρ (ϕ γ)).toHom
 
-theorem IsGood.mono {K₁ : Subgroup Γ₁} {K₂ K₂' : Subgroup Γ} (h : IsGood ρ ϕ U K₁ K₂)
-    (hle : K₂' ≤ K₂) (hK₁ : K₁.map ϕ ≤ K₂') : IsGood ρ ϕ U K₁ K₂' :=
+theorem IsStabilizerGood.mono {K₁ : Subgroup Γ₁} {K₂ K₂' : Subgroup Γ}
+    (h : IsStabilizerGood ρ ϕ U K₁ K₂) (hle : K₂' ≤ K₂) (hK₁ : K₁.map ϕ ≤ K₂') :
+    IsStabilizerGood ρ ϕ U K₁ K₂' :=
   ⟨hK₁, fun k hk x hx hkx => h.2 k (hle hk) x hx hkx⟩
+
+/-- **`K₂` is good for `K₁`** (Va3 3.2.14 with 3.2.15, finite level): `ϕ(K₁) ⊆ K₂`, and for every
+smaller level `K₂' ⊇ ϕ(K₁)` (with closed union of translates of `U`) the morphism from `U` onto its
+image in `M/K₂'` is the quotient of `U` by `K₁`; that is, `U/K₁ → M/K₂'` is an isomorphism onto its
+image. The image is open and closed in `M/K₂'` because `U` is (`isClosed_inducedPiece`); that part is
+the hypothesis `G₁^der = G₂^der` of Va3 6.2.3 through 3.2.15, not 3.2.14. -/
+def IsGood (K₁ : Subgroup Γ₁) (K₂ : Subgroup Γ) : Prop :=
+  K₁.map ϕ ≤ K₂ ∧ ∀ K₂' : Subgroup Γ, K₂' ≤ K₂ → K₁.map ϕ ≤ K₂' →
+    ∀ (hWc : IsClosed ((translates ρ U K₂' : M.Opens) : Set M)) {Q : Scheme.{u}} {π : M ⟶ Q}
+      (hπ : IsFiniteLevelQuotient ρ K₂' π),
+      IsFiniteLevelQuotient (restrictActionVia ρ ϕ U hU) K₁
+        (iU U (translates ρ U K₂') (le_translates ρ U K₂') ≫
+          p ρ K₂' (translates ρ U K₂') hWc (translates_stable ρ U K₂') hπ)
+
+theorem IsGood.mono {K₁ : Subgroup Γ₁} {K₂ K₂' : Subgroup Γ} (h : IsGood ρ ϕ U hU K₁ K₂)
+    (hle : K₂' ≤ K₂) (hK₁ : K₁.map ϕ ≤ K₂') : IsGood ρ ϕ U hU K₁ K₂' :=
+  ⟨hK₁, fun K₂'' h'' hK h1 _ _ h2 => h.2 K₂'' (h''.trans hle) hK h1 h2⟩
 
 include hU in
 @[reassoc] theorem ι_ρϕ (γ : Γ₁) :
@@ -73,32 +96,39 @@ theorem actsAs_stable (K₁ : Subgroup Γ₁) (K₂ : Subgroup Γ) :
 
 /-- **The induced level.** For `K₂` good for `K₁`, with closed union of translates, the quotient
 `U → V ⊆ M/K₂` of `U` by `K₁`. -/
-def inducedLevel (K₁ : Subgroup Γ₁) (K₂ : Subgroup Γ) (hgood : IsGood ρ ϕ U K₁ K₂)
+def inducedLevel (K₁ : Subgroup Γ₁) (K₂ : Subgroup Γ) (hgood : IsGood ρ ϕ U hU K₁ K₂)
     (hWc : IsClosed ((translates ρ U K₂ : M.Opens) : Set M))
     {Q : Scheme.{u}} {π : M ⟶ Q} (hπ : IsFiniteLevelQuotient ρ K₂ π) :
     FiniteLevelQuotient (restrictActionVia ρ ϕ U hU) K₁ :=
   ⟨_, iU U (translates ρ U K₂) (le_translates ρ U K₂) ≫
       p ρ K₂ (translates ρ U K₂) hWc (translates_stable ρ U K₂) hπ,
-    isQuotient_via_of_actsAs ρ ϕ U hU K₁ (actsAs ρ ϕ U hU K₁ K₂) (actsAs_stable ρ ϕ U hU K₁ K₂)
-      (fun γ hγ => ⟨hgood.1 ⟨γ, hγ, rfl⟩, γ, hγ, rfl⟩) (fun l hl => hl.2)
-      (isQuotient_iU_p ρ K₂ (actsAs ρ ϕ U hU K₁ K₂) U (translates ρ U K₂)
-        (actsAs_stable ρ ϕ U hU K₁ K₂)
-        (fun k hk x hx hkx => ⟨hk, hgood.2 k hk x hx hkx⟩)
-        (fun x hx => (mem_translates ρ U K₂ x).1 hx) hWc (translates_stable ρ U K₂)
-        (le_translates ρ U K₂) (actsAs_le ρ ϕ U hU K₁ K₂) hπ)⟩
+    hgood.2 K₂ le_rfl hgood.1 hWc hπ⟩
+
+/-- The stabiliser form of goodness implies goodness. -/
+theorem IsStabilizerGood.isGood {K₁ : Subgroup Γ₁} {K₂ : Subgroup Γ}
+    (h : IsStabilizerGood ρ ϕ U K₁ K₂) : IsGood ρ ϕ U hU K₁ K₂ := by
+  refine ⟨h.1, fun K₂' hle hK hWc Q π hπ => ?_⟩
+  have h' := h.mono ρ ϕ U hle hK
+  exact isQuotient_via_of_actsAs ρ ϕ U hU K₁ (actsAs ρ ϕ U hU K₁ K₂') (actsAs_stable ρ ϕ U hU K₁ K₂')
+      (fun γ hγ => ⟨h'.1 ⟨γ, hγ, rfl⟩, γ, hγ, rfl⟩) (fun l hl => hl.2)
+      (isQuotient_iU_p ρ K₂' (actsAs ρ ϕ U hU K₁ K₂') U (translates ρ U K₂')
+        (actsAs_stable ρ ϕ U hU K₁ K₂')
+        (fun k hk x hx hkx => ⟨hk, h'.2 k hk x hx hkx⟩)
+        (fun x hx => (mem_translates ρ U K₂' x).1 hx) hWc (translates_stable ρ U K₂')
+        (le_translates ρ U K₂') (actsAs_le ρ ϕ U hU K₁ K₂') hπ)
 
 /-- The closed open piece of `M/K₂` carrying the induced level. -/
 def inducedPiece (K₂ : Subgroup Γ) (hWc : IsClosed ((translates ρ U K₂ : M.Opens) : Set M))
     {Q : Scheme.{u}} {π : M ⟶ Q} (hπ : IsFiniteLevelQuotient ρ K₂ π) : Q.Opens :=
   V ρ K₂ (translates ρ U K₂) hWc (translates_stable ρ U K₂) hπ
 
-theorem inducedLevel_Q (K₁ : Subgroup Γ₁) (K₂ : Subgroup Γ) (hgood : IsGood ρ ϕ U K₁ K₂)
+theorem inducedLevel_Q (K₁ : Subgroup Γ₁) (K₂ : Subgroup Γ) (hgood : IsGood ρ ϕ U hU K₁ K₂)
     (hWc : IsClosed ((translates ρ U K₂ : M.Opens) : Set M))
     {Q : Scheme.{u}} {π : M ⟶ Q} (hπ : IsFiniteLevelQuotient ρ K₂ π) :
     (inducedLevel ρ ϕ U hU K₁ K₂ hgood hWc hπ).Q = (inducedPiece ρ U K₂ hWc hπ : Scheme) := rfl
 
 @[reassoc] theorem inducedLevel_proj_ι (K₁ : Subgroup Γ₁) (K₂ : Subgroup Γ)
-    (hgood : IsGood ρ ϕ U K₁ K₂) (hWc : IsClosed ((translates ρ U K₂ : M.Opens) : Set M))
+    (hgood : IsGood ρ ϕ U hU K₁ K₂) (hWc : IsClosed ((translates ρ U K₂ : M.Opens) : Set M))
     {Q : Scheme.{u}} {π : M ⟶ Q} (hπ : IsFiniteLevelQuotient ρ K₂ π) :
     (inducedLevel ρ ϕ U hU K₁ K₂ hgood hWc hπ).proj ≫ (inducedPiece ρ U K₂ hWc hπ).ι =
       U.ι ≫ π := by
@@ -114,7 +144,7 @@ theorem isClosed_inducedPiece (K₂ : Subgroup Γ)
 
 /-- The projection to an induced level is surjective when `M → M/K₂` is. -/
 theorem inducedLevel_proj_surjective (K₁ : Subgroup Γ₁) (K₂ : Subgroup Γ)
-    (hgood : IsGood ρ ϕ U K₁ K₂) (hWc : IsClosed ((translates ρ U K₂ : M.Opens) : Set M))
+    (hgood : IsGood ρ ϕ U hU K₁ K₂) (hWc : IsClosed ((translates ρ U K₂ : M.Opens) : Set M))
     {Q : Scheme.{u}} {π : M ⟶ Q} (hπ : IsFiniteLevelQuotient ρ K₂ π) (hs : Surjective π) :
     Surjective (inducedLevel ρ ϕ U hU K₁ K₂ hgood hWc hπ).proj := by
   constructor

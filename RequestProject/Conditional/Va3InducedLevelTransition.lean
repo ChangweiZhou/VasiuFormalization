@@ -22,7 +22,7 @@ variable {Γ : Type v} [Group Γ] {Γ₁ : Type w} [Group Γ₁] {S M : Scheme.{
   (hU : ∀ γ ∈ ϕ.range, ∀ x ∈ (U : Set M), (ρ γ).toHom.base x ∈ (U : Set M))
 
 theorem inducedLevel_transition_ι {K₁ K₁' : Subgroup Γ₁} {K₂'' K₂ : Subgroup Γ}
-    (hg'' : IsGood ρ ϕ U K₁ K₂'') (hg : IsGood ρ ϕ U K₁' K₂)
+    (hg'' : IsGood ρ ϕ U hU K₁ K₂'') (hg : IsGood ρ ϕ U hU K₁' K₂)
     (hWc'' : IsClosed ((translates ρ U K₂'' : M.Opens) : Set M))
     (hWc : IsClosed ((translates ρ U K₂ : M.Opens) : Set M))
     {Q'' Q : Scheme.{u}} {π'' : M ⟶ Q''} {π : M ⟶ Q}
@@ -41,7 +41,7 @@ theorem inducedLevel_transition_ι {K₁ K₁' : Subgroup Γ₁} {K₂'' K₂ : 
   erw [inducedLevel_proj_ι_assoc ρ ϕ U hU K₁ K₂'' hg'' hWc'' hπ'' t, ht]
 
 theorem inducedLevel_transition_finite_etale {K₁ K₁' : Subgroup Γ₁} {K₂'' K₂ : Subgroup Γ}
-    (hg'' : IsGood ρ ϕ U K₁ K₂'') (hg : IsGood ρ ϕ U K₁' K₂)
+    (hg'' : IsGood ρ ϕ U hU K₁ K₂'') (hg : IsGood ρ ϕ U hU K₁' K₂)
     (hWc'' : IsClosed ((translates ρ U K₂'' : M.Opens) : Set M))
     (hWc : IsClosed ((translates ρ U K₂ : M.Opens) : Set M))
     {Q'' Q : Scheme.{u}} {π'' : M ⟶ Q''} {π : M ⟶ Q}
