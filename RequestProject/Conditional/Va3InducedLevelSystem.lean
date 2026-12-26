@@ -62,6 +62,14 @@ def systemPiece (K₁ : CompactOpenSubgroup Γ₁) :
   inducedPiece ρ U _ (hclosed (chosen ρ ϕ U base₂ base₁ hgood K₁))
     (D₂ (chosen ρ ϕ U base₂ base₁ hgood K₁)).isQuotient
 
+theorem systemPiece_isOpenImmersion (K₁ : CompactOpenSubgroup Γ₁) :
+    IsOpenImmersion (systemPiece ρ ϕ U D₂ base₂ base₁ hgood hclosed K₁).ι := inferInstance
+
+theorem systemPiece_isClosedImmersion (K₁ : CompactOpenSubgroup Γ₁) :
+    IsClosedImmersion (systemPiece ρ ϕ U D₂ base₂ base₁ hgood hclosed K₁).ι :=
+  IsClosedImmersion.of_isPreimmersion _ (by
+    rw [Scheme.Opens.range_ι]; exact isClosed_inducedPiece ρ U _ _ _)
+
 @[reassoc] theorem system_proj_ι (K₁ : CompactOpenSubgroup Γ₁) :
     (inducedSystem ρ ϕ U hU D₂ base₂ base₁ hbase hgood hclosed K₁).proj ≫
         (systemPiece ρ ϕ U D₂ base₂ base₁ hgood hclosed K₁).ι =
