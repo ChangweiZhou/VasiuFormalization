@@ -390,3 +390,247 @@ Tried to derive IsGood from 3.2.14 via (L1) generic fibre of M/K = Sh_K(G2) comp
 | CM | CMMainTheorem (Shimura 5.4 with level) | Shimura | M1 (step 4) |
 | hgood/IsGood | finite-level content of 3.2.14+3.2.15 on the integral tower | Va3 3.2.14, 3.2.15 | Va3InducedFullModel (6.2.3 dir. 1) — OPEN-1 |
 | (L1),(L2),(L5) | proposed, not yet stated in Lean (see above) | Va3 3.4.1, Mu1 p.112 | would discharge IsGood |
+
+## 2026-12-26 ~09:00 UTC: Va3 3.4.1 — analysis and first piece
+Proof steps (paper l.2101-2162) vs repo:
+1. "M has the EP if M1 has it": REPO HAS IT (NormalizationLifting.normalizationLiftsHealthyRegular,
+   NormalizationFirstExtensionProperty.hasExtensionProperty_normalization).
+2. Choice of H0, K0 with M1/K normal of finite type and etale over M1/K0 (2.11): needs a "normal integral model"
+   tower structure. MISSING: the repo has IsSmoothLevelTower / FullPrimeToPICM (smooth) only; a normal analogue
+   (IsNormalLevelTower: IsNormalScheme levels, finite type, finite etale transitions) is to be defined (step 6 goal).
+3. P_i = normalization of the closure of (M/H_i)_E in M1/H_i; Cartesian right squares: needs the same pro-etale
+   tower fact as the IsGood link ((L5): orbit relation determines the quotient). MISSING.
+4. P_i finite over S_i by excellence: repo proves finiteness of normalization in special cases
+   (ArithmeticSchemeNormalizationFinite: Dedekind/DVR bases, integral algebras, polynomial); general
+   "finite type over Z_(p) is Nagata" is MISSING (not in Mathlib/TauCeti).
+5. g_i iso (integral, same generic fibre, P_i normal, flat source): affine heart PROVED,
+   Foundations/IntegralBirationalIso.lean `bijective_algebraMap` (standard axioms). Scheme-level gluing: next.
+
+## 2026-12-26 ~09:30 UTC: coordinator's route to IsGood via normality (07:12 note)
+- (1) PROVED: Foundations/IntegralBirationalIso.lean `bijective_algebraMap`.
+- (2) PROVED: same file `invariants_integrallyClosed` (fixed subring of a family of ring endomorphisms fixing pi,
+  in a pi-torsion-free ring integrally closed in R[1/pi], is pi-torsion-free and integrally closed in S[1/pi]).
+- (3) reduction found: the repo's `isQuotient_iU_p` already gives U -> V as the quotient by the stabilizer L of U in
+  K2' (restricted action). So IsGood <=> every K1-invariant morphism U -> T is L-invariant. Sub-steps:
+  (3a) invariants commute with localization at an invariant pi (ring lemma, easy);
+  (3b) affine-locally on V (V affine W, preimage Spec R): R^{phi K1} = R^L, from (1),(2),(3a) and the generic iso
+       (generic iso = remark3215_generic_of_inputs + (L1) + (L2): still inputs);
+  (3c) from R^{phi K1} = R^L to L-invariance of K1-invariant morphisms into ARBITRARY T: points via transitivity of
+       the profinite groups phi K1 and L on primes of R over a prime of R^{phi K1} = R^L (Mathlib IsInvariant for
+       finite quotients + compactness), then sheaf maps by restricting to g^{-1}(affine) which is then L-stable.
+  Status: (3a)-(3c) not yet written; (3c) is the long one (gluing). Only the G^der = G1^der case (V open and
+  closed) is covered, as the coordinator noted; 3.2.14 alone gives nothing here.
+- 09:55 UTC: (3c) point part PROVED: Foundations/InvariantsOrbit.lean `exists_smul_eq` (profinite K with invariants A,
+  any L fixing A: l.P = k.P). Scheme form of (1) PROVED: Foundations/IntegralBirationalScheme.lean
+  `isIso_of_isIntegralHom` (integral g, iso over affine opens in D(pi), pi-torsion-free on both sides, target
+  integrally closed in its pi-localization on affine opens => IsIso g). Serves 3.4.1 (g_i) and route (3).
+  Remaining for (3): translate the HeckeAction on U into ring actions on Gamma(U_W) with continuity (open
+  stabilizers of sections: from M = lim M/K), R^{K1}=R^L from the generic iso, then gluing for arbitrary T.
+- 10:05 UTC: coordinator hint (U/K1 as a quotient scheme in the repo): checked — NO. The repo's quotients M/K are
+  fields of the full model (FiniteLevelSystem), finite-group quotients are an external boundary (Mumford), and no
+  quotient of U by K1 exists without IsGood itself. Route (3) therefore still needs, besides (L1),(L2):
+  (L6) the finite-level quotient maps are quotients of structure sheaves: O_{M/K}(W) = Gamma(M, pi^-1 W)^K on opens
+       W (true for Mumford-type quotients; not derivable from the categorical universal property alone), and
+  (L7) continuity: each section of M over pi^-1 W is fixed by an open subgroup (from M = lim M/K).
+  With (L1),(L2),(L6),(L7) the proof is: R^{phi K1} = R^L on affine W (isIso_of_isIntegralHom applied to
+  Spec R^{phi K1} -> W, with invariants_integrallyClosed and the generic iso), orbits on primes agree
+  (exists_smul_eq), then gluing for arbitrary T. Not started (long); recorded, moving on.
+- 10:30 UTC: 3.4.1 step "g_i iso" PROVED at scheme level for relative normalizations:
+  Foundations/NormalizationComparison.lean `isIso_of_isIntegralHom_normalization` (f : X -> Y qc qs, pi in Gamma(Y)
+  a unit on X; q : Q -> normalization of Y in X integral, iso over affine opens in D(pi), Q pi-torsion-free => IsIso q).
+  Uses integralClosure_piNormal, closed_of_ringEquiv, isIso_of_isIntegralHom_of_cover (all proved, standard axioms).
+- 10:45 UTC (after a machine restart; work dir survived): (L7) is now a THEOREM, not an input:
+  Va3/LevelTowerLimit.lean: `levelCone_isLimit` (the levels below H0 with the projections form a Mathlib limit cone,
+  from FullPrimeToPICM.isLimitOfLevels), `exists_level_fixing_section` (a section of M over pi_i^{-1}W, W affine,
+  is fixed by some smaller level H_j), using Mathlib AffineTransitionLimit (isLimitOpensCone,
+  exists_appTop_pi_eq_of_isAffine_of_isLimit). Needs only affine transitions below H0 (finite in IsSmoothLevelTower).
+- (L6) plan: for K' <= K normal and W affine in M/K: Gamma(M/K,W) = Gamma(M/K',W')^{K/K'} by bijective_algebraMap
+  (A -> B^G integral, same generic fibre, A pi-normal). Needs: (i) the K/K' action on M/K' (descends by the
+  universal property), (ii) generic fibre of M/K' -> M/K is the quotient by K/K' (input: Sh_{K'} -> Sh_K Galois for
+  neat K, [De2 2.1] / Mi), (iii) A pi-normal: normal scheme flat over O (lemma to write), (iv) passing to M by the
+  colimit (L7 machinery).
+- 11:05 UTC: (L6) pieces PROVED: closed_away_of_isIntegrallyClosed (normal domain integrally closed in A[1/s]);
+  Va3/FiniteLevelGaloisAction.lean: levelAct (k in K acts on M/K' for K' normal in K), proj_levelAct,
+  levelAct_transition (trivial over M/K), levelAct_of_mem (K' acts trivially). main 8668cfc.
+  Still to do for (L6): ring form (A = B^{K} on affine W, via bijective_algebraMap; needs the generic Galois input
+  (L6') and integral affine covers of normal levels), then passage to M (colimit over K' normal), then IsGood gluing.
+- 11:15 UTC: ring form of (L6) PROVED: Foundations/IntegralBirationalIso.lean `mem_range_of_pow_mul_mem`
+  (A -> B injective integral, B pi-torsion-free, A integrally closed in A[1/pi]; pi^m b in A => b in A). With the
+  generic Galois input stated elementwise ((L6'): for W affine in M/K and b in Gamma(M/K', W') fixed by K/K',
+  pi^m b comes from Gamma(M/K, W)), this gives Gamma(M/K, W) = Gamma(M/K', W')^{K/K'} on integral affine W.
+  Remaining for IsGood: (a) integral affine cover of normal levels; (b) the K/K' action on sections (levelAct);
+  (c) colimit passage to M (exists_level_fixing_section + Mathlib exists_app_map_eq_map_of_isLimit);
+  (d) gluing for arbitrary T. Inputs left on this route: (L1), (L2), (L6').
+- 12:40 UTC: IsGood route, abstract part PROVED (standard axioms, main 8e4aa37):
+  Va3/InvarianceTransfer.lean `comp_eq_of_forall` (gluing to arbitrary T from fibres=orbits, points, sections),
+  `fixed_of_generic`; Va3/FiberOrbit.lean `exists_eq_of_eq` (fibres of affine q are orbits of a profinite K,
+  from invariants + open stabilisers, via Mathlib exists_smul_of_under_eq_of_profinite and primeIdealOf);
+  Va3/InvarianceFromInvariants.lean `comp_eq` (K-invariant morphism to any T is invariant under every sigma_i
+  over Y) and `invariant_of_generic` (invariant sections from: integral, injective, pi-torsion-free,
+  Gamma(Y,W) pi-normal, generic ring statement). Foundations: mem_range_of_pow_mul_mem,
+  closed_away_of_localizations, range_eq_invariants.
+  NEXT: instantiate with X = U, Y = image of U in M/K2' (q = restriction of p), sigma = restricted L-action,
+  tau = phi(K1)-action; supply q affine+universally closed (U -> V: limit of finite maps), open stabilisers
+  (from L7), injectivity/torsion/normality from the levels, and the generic input (L1)+(L2) in ring form.
+  Then IsGood from isQuotient_iU_p (U -> V is the L-quotient) + comp_eq.
+- 13:55 UTC: IsGood link DONE relative to "U -> V is a geometric quotient" (standard axioms, branch 119e029):
+  Va3/GeometricQuotientDescent.lean `existsUnique_desc` (Mumford 0.1: affine, universally closed, surjective,
+  injective on affine sections, fibres = orbits, invariant sections pulled back => categorical quotient; glued
+  along the basis of affine opens whose preimage maps into an affine of T, Mathlib glueMorphismsOfLocallyDirected);
+  `ext_of_surjective`, `ext_restrict` (epimorphism). Va3/GeometricLevelQuotient.lean `IsGeometric`,
+  `IsGeometric.isFiniteLevelQuotient` (fibres = orbits from FiberOrbit). Va3/IsGoodOfGeometric.lean
+  `isGood_of_isGeometric`: IsGood rho phi U hU K1 K2 from IsGeometric (restrictActionVia ...) K1 (iU >> p) at every
+  K2' between phi(K1) and K2. No disjointness of translates, no IsStabilizerGood.
+  IsGeometric components and where they should come from:
+   (G1) invariance of q: from p invariant (provable now);
+   (G2) q affine + universally closed: from pi : M -> M/K2' integral (limit of finite maps; Mathlib lacks
+        "cofiltered limit of integral is integral") -- to prove or state;
+   (G3) q surjective: from pi surjective (hsurj of the full model);
+   (G4) injective on affine sections: V reduced (normal level) + q surjective;
+   (G5) open stabilisers: from L7 (exists_level_fixing_section) transported to U;
+   (G6) invariant sections pulled back: InvarianceFromInvariants.invariant_of_generic from normality of the
+        level + torsion-freeness + integrality + the generic statement (L1)+(L2) in ring form (INPUT).
+- 14:40 UTC: (G1),(G3),(G4) PROVED: Va3/IsGeometricInduced.lean qU_invariant, qU_isIntegralHom (from pi integral,
+  U clopen), qU_surjective (pi surjective), qU_app_injective (Q reduced); isGeometric_qU, isGood_of_sections.
+  (G2) PROVED without input: Va3/LimitIntegral.lean isIntegralHom_pi_app (cofiltered limit with integral
+  transitions has integral projections), Va3/LevelProjIntegral.lean isIntegralHom_proj(_of_finite).
+  Coordinator point (10:50 note): IsGood quantifies over ALL subgroups K2' between phi(K1) and K2; the level
+  conditions (integral, reduced, L7-continuity) are only available for the levels of the full model (compact
+  open K2', where any categorical quotient is iso to the level). All consumers (chosen_isGood, commonLevel via
+  mono, inducedLevel at K2 itself) use only compact open K2'. DECISION: add IsGoodAmong (family of levels),
+  IsGood = IsGoodAmong univ kept, and generalize LevelSystem/FullModel/TransferData/InducedLimit to
+  IsGoodAmong (compact opens). Next.
+- 15:05 UTC: SUPERSEDES the 14:40 DECISION (no refactor needed): Va3/IsGoodOfLevel.lean `isGood_of_level`
+  (standard axioms): if U -> V2 is the K1-quotient at ONE level K2 (one quotient pi2), then K2 is good, i.e.
+  the clause holds at every K2' between phi(K1) and K2 and every quotient pi' (also non-open K2'): existence
+  by descending W' -> W2 -> V2 -> T along p', uniqueness by the pieces k^-1 U covering W'.
+  `isGood_of_level_sections`: IsGood from the level K2 alone (pi2 integral, surjective, Q2 reduced, U clopen,
+  open stabilisers, invariant sections pulled back). So IsGood stays as defined; only the level K2 of the full
+  model (compact open) needs the conditions. Remaining: (G5) open stabilisers from L7, (G6) invariant
+  sections from normality + generic input, at the level D K2 of the full model.
+- 16:00 UTC: (G5) PROVED, no input: Va3/SectionContinuity.lean `qU_isOpen_stab` (sections of U over q^-1 W
+  have open stabilisers in K1): extend the section by zero across U^c (U clopen; sheaf objSupIsoProdEqLocus),
+  apply L7 (exists_level_fixing_section) at the level K2 itself, transport the action from M to U
+  (appLE_restrictHom; sections of U are those of M over U.iota''), stabiliser is a subgroup containing
+  phi^-1(H_j). Needs: hlim (IsLimitOfAllLevels), affine transitions below K2, phi continuous on K1, U clopen.
+  main 1ad18c6. Remaining for IsGood: (G6) K1-invariant sections pulled back.
+- 16:25 UTC: (G6) INTERMEDIATE, marked as such: Va3/IsGoodFullModel.lean `isGood_fullModel` (standard axioms,
+  main 971c226): IsGood rho phi U hU K1 K2 for a clopen phi-stable U of a full model M from
+   hUc (U clopen), hlim (IsLimitOfAllLevels), hF (finite transitions), IsReduced (M/K2), hs (M -> M/K2
+   surjective), hphic (phi continuous on K1, K1 profinite), and on each affine W of the image piece V:
+   (N) Gamma(V,W) pi-torsion-free and integrally closed in Gamma(V,W)[1/pi]  [to derive: normal + flat level]
+   (T) Gamma(U, q^-1 W) pi-torsion-free                                      [to derive: U flat over O]
+   (Gen) elementwise generic statement: K1-invariant b => pi^m b pulled back [INPUT for now]
+  Coordinator 11:08 note: replace (Gen) by geometric inputs (L1) generic fibre of M/K = Sh_K compatibly,
+  (L2) generic fibre of U = image of Sh(G1) phi-equivariantly, (L6'') K-fixed sections of the generic fibre of
+  the limit come from level K, + remark3215_generic_of_inputs. Bridge needed: generic fibre of integral objects
+  as basicOpen pi (Gamma = localization on affines), identification with B.genericShimuraVariety (separate
+  framework), reflex-field base change E(G2) -> E(G1). Planned order: (T),(N) from flat+normal first, then the
+  bridge.
+
+## 2026-12-26 16:50 UTC: IsGood from normal flat levels
+- New: Va3/FlatTorsion.lean (eq_zero_of_pow_mul: flat over affine S, π regular ⇒ sections π-torsion-free; closed_away_of_isNormalScheme; isNormalScheme_opens; isReduced_of_isNormalScheme).
+- New: isGood_fullModel_of_normal (Va3/IsGoodFullModel.lean, commit 5ee2e0f). Hypotheses: U clopen-closed, IsLimitOfAllLevels, finite transitions, S affine with regular π, [Flat f], [Flat (D K₂).structMor], level K₂ normal, proj surjective, ϕ continuous on K₁, and (Gen) elementwise. (N) and (T) no longer inputs. Axioms standard.
+- Left: replace (Gen) by geometric inputs L1, L2, L6'' (coordinator note 11:08 UTC).
+
+## 2026-12-26 ~18:00 UTC: 6.2.3 direction 1 — IsGood closed relative to generic-fibre inputs
+New (all standard axioms):
+- Va3/GenericFibreInvariants.lean: exists_pow_mul_of_generic ((Gen) elementwise from the generic-fibre quotient statement
+  on V_eta = g^{-1} D(pi)); exists_app_of_openImmersion (transport of a quotient on sections T -> Z along open immersions
+  T -> X, Z -> Y).
+- Va3/IsGoodFullModel.lean: isGood_fullModel (INTERMEDIATE, elementwise Gen) -> isGood_fullModel_of_normal ((N),(T) from
+  flat + normal) -> isGood_fullModel_of_generic -> isGood_fullModel_of_shimura. hF now only for transitions below K2.
+- Va3/IsGoodFullPrimeToP.lean: isGood_of_shimura (for C : FullPrimeToPSourceConclusion over a DVR O),
+  structure ShimuraGenericData, hgood_of_shimura, inducedFullModel_of_shimura (= Va3 6.2.3 dir. 1 with hgood replaced).
+  Normality of M/K2 from smoothness via Bridge/StacksSmoothNormal (Stacks 056S, 0567).
+- Va3/LevelTowerLimit names renamed (belowLevelCone, belowLevelDiagram) to avoid a clash with
+  Conditional/LevelProjectionProEtale.levelCone.
+
+### Full hypothesis list of 6.2.3 direction 1 (inducedFullModel_of_shimura)
+| tag | hypothesis | status / source |
+| C | full model of (G2,X2): FullPrimeToPSourceConclusion Γ T over a DVR O (Va3 3.2.3 for G2) | input (the ambient model) |
+| phi | ϕ : Γ1 →* Γ continuous, hprop (preimages of compact opens compact) | group-theoretic, true for G1 ⊂ G2 closed |
+| U | U clopen in M, stable under ϕ(Γ1) (hUc, hU) | geometric choice (closure of Sh(G1)) |
+| base | base1 with ϕ(base1) ≤ H0, hbase' (comap of K2 ≤ H0 lies in base1) | group-theoretic |
+| pi | π ∈ O regular (uniformiser) | trivial for a DVR |
+| genericDense | healthy regular schemes have dense generic fibre | step-1 machinery (theorem for smooth class) |
+| hsurj | U → Spec O surjective | input (U meets the special fibre; Va3 uses 3.3.2 / EP) |
+| hdata (L6'') | Sh_{K1}(G1) is the quotient of Sh(G1) at infinite level on sections | Shimura variety input (De2) |
+| hdata (L2) | open immersion Sh(G1)_inf → U onto ⊇ generic fibre of U, K1-equivariant | Shimura input (generic fibre of U = Sh(G1)) |
+| hdata (L1+3.2.15) | open immersion Sh_{K1}(G1) → V ⊆ M/K2, compatible, image ⊇ generic fibre of V | 3.2.15 generic (remark3215_generic_of_inputs, inputs (A)-(F), SB) + L1 (generic fibre of M/K2 = Sh_{K2}(G2)) |
+| hdata (levels) | for every K1 a K2 ≤ H0 with ϕ(K1) ≤ K2 | OPEN: fails for K1 with ϕ(K1) ⊄ H0; the repo's inducedSystem asks goodness at all K1. Fix: define levels above base1 as finite quotients of level K1 ∩ base1, or restrict FullPrimeToPSourceConclusion's tower to levels below base1. |
+Proved, no longer inputs: hgood itself, hclosed, hsep, (N), (T), integrality of projections, open stabilisers, orbits, gluing.
+Not yet linked in Lean: the identification of ShimuraGenericData.j with remark3214Hom (needs L1 as an iso between the
+generic fibre of C.levels K2 and B.genericShimuraVariety G2 K2 base-changed to E(G1)); recorded as the next bridge.
+
+## 2026-12-26 ~18:40 UTC: levels hypothesis fixed (coordinator note)
+- Va3 3.2.3 (Va3_2003.tex l.1593-1631): the integral model is M with its G(A_f^p)-action; quotients M/H are used for
+  every compact open H (2') "for any compact open H0, M/H0 quasi-projective"); only smoothness is asked below H0.
+  So the repo's all-levels FullPrimeToPSourceConclusion is faithful, and the fix is on the hypothesis side.
+- hdata now: for every K1 some K2 ⊇ ϕ(K1) with LevelRegular C K2 (M/K2 normal, flat, finite transitions below K2,
+  surjective projection) and ShimuraGenericData. levelRegular_of_le proves LevelRegular for K2 <= H0. True for all
+  K1: Deligne 1.15 gives K2 inside any compact open containing ϕ(K1) (our remark3215_generic_of_inputs takes K0 freely);
+  for ϕ(K1) ⊄ H0, LevelRegular at K2 is a true input (M/K2 is a finite quotient of a smooth level). Commit a60a56e.
+- Non-vacuity on the GL2 tower (ϕ = id, U = M): every row except ShimuraGenericData.hinv' (L6'') is satisfiable there
+  (C, phi, U, base, pi, genericDense, hsurj as in InducedModularCheck; LevelRegular by levelRegular_of_le; take
+  Tη := generic open of M, Z := generic open of M/K, hX, j inclusions, hcomm/hσ/hrange/hη by construction).
+  hinv' then says: on the generic fibre, K-invariant sections of M over p^{-1}O come from M/K. Not in the repo for
+  the modular tower (levelPresentation gives finite etale transitions, no Galois/invariant description).
+  Route to prove it for ANY full model C at a LevelRegular level (would discharge L6'' for G2 and make the GL2 check
+  complete): Q' := relative Spec over Q = M/K of the K-invariants of p_* O_M; M -> Q' is geometric (affine, integral,
+  surjective, invariants pulled back by construction, open stabilisers by L7) hence categorical (isGeometric ->
+  isFiniteLevelQuotient, proved); uniqueness of categorical quotients gives Q' = Q, i.e. invariants = O_Q.
+  Missing piece: the relative Spec of a quasi-coherent sheaf of algebras (or gluing Spec of invariant rings over an
+  affine cover of Q). Status: OPEN-6 (new).
+
+## 2026-12-26 ~20:30 UTC: invariant quotients and the GL2 non-vacuity check
+New (standard axioms):
+- Va3/InvariantLocalization, Va3/InvariantQuotientScheme: scheme of invariants of an affine morphism (relative gluing,
+  copied from Mathlib's Scheme.Hom.normalization); exists_app_of_isQuotient: a categorical quotient whose sections
+  have finite orbits is a quotient on sections (OPEN-6 closed in this form).
+- Va3/FiniteOrbits: open stabiliser in a compact group => finite orbit.
+- Va3/IsGoodSections: qU_exists_app_of_isGood (goodness => invariant sections of U come from V).
+- Generic quotient inputs now asked only on affine opens (hgen, hinv'); the proofs only use affine ones.
+- Va3/ModularShimuraCheck: GL2 tower, ϕ = id, U = ⊤, K ≤ H0: modularShimuraGenericData (all fields built, hinv' from
+  isGood_id), modular_isGood_of_shimura_uniformiser (isGood_of_shimura applied with π a uniformiser of Z_(p)).
+  Commit bd2746c.
+Row-by-row consistency shown by the GL2 instance (inducedFullModel_of_shimura's list):
+| C, phi, U, base, hprop, hbase', genericDense, hsurj | yes (InducedModularCheck, unchanged) |
+| pi regular | yes (exists_regular_uniformiser) |
+| LevelRegular C K2 | yes for K2 <= H0 (levelRegular_of_le); NOT shown for K2 above H0 |
+| ShimuraGenericData (L6'', L2, L1+3.2.15) | yes at every K <= H0 |
+| hdata for all K1 | only for K1 <= H0: for K1 above H0 the required K2 ⊇ K1 is above H0, where LevelRegular is
+  not proved for the GL2 tower. Route: LevelRegular at every level of any C from exists_app_of_isQuotient (M/K =
+  invariants of M/K' for K' <= H0 normal in K): normal (invariants of normal), flat (torsion-free over a DVR), finite
+  transitions (integral + finite type), surjective. Status: OPEN-7. |
+
+## OPEN-7 CLOSED (2026-12-26, branch step0/lean-4.37-tauceti, commits 24c2071..d2a324b)
+- `LevelRegular` restated: the fields normal + flat replaced by what the proofs use: `reduced` and
+  `piNormal` (no π-torsion and integrally closed in the localization at π, on affine opens, for every
+  regular π). Below H₀ it still follows from smooth ⇒ normal + flat (`levelRegular_of_le`).
+- `levelRegular_of_finite` (Va3/LevelRegularAll.lean): if ALL transitions of the full model are
+  finite (Va3 3.2.3 2): M/H' is the quotient of M/H by the finite group H'/H), then EVERY level,
+  also above H₀, is regular. Route: open stabilisers ⇒ finite orbits ⇒ affine sections of M/K =
+  K-invariant sections of M (categorical quotient = invariant scheme); π-normality by comparison with
+  the smooth level K ∩ H₀ (ring lemma `closed_of_factor`); reduced and surjective because the transition
+  M/(K∩H₀) → M/K is injective on affine sections (scheme-theoretically dominant) and finite.
+- New hypothesis of the general statements: `hfin : ∀ H ≤ H', IsFinite (transition)`. It is NOT a
+  field of FullPrimeToPSourceConclusion (which records smoothness only below H₀); it is what
+  Va3 3.2.3 2) implies. `hgood_of_shimura_finite`, `inducedFullModel_of_shimura_finite`: 6.2.3 dir. 1
+  with only the generic-fibre data (L1, L2, L6'') and hfin; no LevelRegular input.
+- `isFinite_transition_of_isAffine` (Va3/FiniteTransitionsAffine.lean): hfin holds when M and all
+  levels are affine and the levels are locally of finite type over O (finite orbits ⇒ integral over
+  invariants; integral sandwich; finite = integral + finite type).
+- GL2 (Va3/ModularShimuraCheckAll.lean): `modular_isFinite_transition`, `modular_levelRegular` (every
+  K), `modularShimuraGenericDataAll` (every K), `modularInducedFullModelOfShimura`: all hypotheses of
+  `inducedFullModel_of_shimura_finite` hold together on the GL2 tower (ϕ = id, U = ⊤), at all K₁.
+- Axioms standard (propext, Classical.choice, Quot.sound) for all of these.
+
+### Updated row table (non-vacuity by the GL2 instance)
+| row | status |
+|---|---|
+| hfin (all transitions finite) | input of the general theorem; proved for GL2 |
+| LevelRegular at K₂ | no longer an input (derived from hfin) |
+| ShimuraGenericData (L1, L2, L6'') | input; constructed for GL2 at every K₁ |
+| remaining hypotheses of inducedFullModel' | proved for GL2 |
+Open in step 5: OPEN-1, OPEN-2, OPEN-5, transfer item 6, 3.4.1 remainder.
