@@ -765,3 +765,18 @@ input, so it stays after (1) and (2).
   in U (U closed, generic fibre dense in a reduced test scheme). (R4) find where openness of U is used in
   isGeometric / IsGood (integral, surjective, injective sections, open stabilisers, invariant sections); flatness and
   π-normality of U from the levels V_{K₁}.
+- 19:15 UTC repair scoping: the induced machinery (Conditional/Va3InducedLevel, Va3InducedQuotientVia, Va3ClopenQuotient,
+  Va3InducedFullModel, Va3InducedLevelSystem, Va3InducedTransferData; Va3/IsGeometricInduced, IsGoodFullModel,
+  SectionContinuity: ~1,500 lines) is built on U : M.Opens and the clopen decomposition Q = V ⨿ V' (coprod) of each
+  level. A closed U needs a new design, not a patch. Proposed design (to confirm while writing):
+  (D1) build the Γ₁ model as M' := lim_{K₁} V_{K₁} of finite-level clopen pieces (Mathlib: limits of cofiltered
+       diagrams with affine transitions), not as a subscheme of M; M' → M is then a closed immersion (limit of
+       closed immersions V_{K₁} ↪ M/K₂ base-changed) and the old clopen results apply levelwise to V_{K₁} ⊆ M/K₂.
+  (D2) needs K₂(K₁) chosen monotonically with the open-closed property at all smaller levels of the family: check
+       whether exists_closedImmersion_remark3214Hom gives "for all sufficiently small" (eventual) or only one level;
+       if only one, strengthen (Deligne's argument is eventual: the relating sets stabilise).
+  (D3) the Γ₁-action on M' and M'/K₁ ≅ V_{K₁} as categorical quotients: from the finite-level IsGood statements
+       (V_{K₁} is the quotient of V_{K₁'} by K₁/K₁' for K₁' normal in K₁), reusing InvariantQuotientScheme.
+  (D4) EP for M': extend to M then land in M' (closed, generic fibre dense in reduced test schemes); smooth below H₀
+       from V open in M/K₂.
+  Next session starts with (D2), then (D1).
